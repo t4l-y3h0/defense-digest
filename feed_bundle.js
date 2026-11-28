@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-28-2235",
+ "updated_at": "2026-11-29-0000",
  "dates": [
+  "2026-11-29-0000",
   "2026-11-28-2235",
   "2026-11-28-2200",
   "2026-11-28-1900",
@@ -265,6 +266,459 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-29-0000": {
+   "date": "2026-11-29",
+   "slot": "0000",
+   "wstart": "2026-11-28T20:37:00Z",
+   "wend": "2026-11-28T22:18:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Photos Show Apparent Stern Block of Japan's Second ASEV Missile Defense Ship",
+      "Aselsan Tests GOKDENIZ Naval Air-Defense System Against UAV Target",
+      "Embraer and Brazilian Army Conclude Operational Validation of SABER M200 Vigilante Radar",
+      "Briefly noted: U.S. Army Tests FireAnt Mini UGVs to Deploy Forward Drone-Detection Sensors"
+     ],
+     "he": [
+      "תמונות מיוקוהמה חושפות את מקטע הירכתיים של ספינת ההגנה מטילים השנייה של יפן מדגם ASEV",
+      "אסלסן ביצעה ניסוי ירי במערכת ההגנה האווירית הימית GOKDENIZ נגד מטרת כטב״ם",
+      "אמבראר וצבא ברזיל השלימו פיתוח ותיקוף מבצעי של מכ״ם ההגנה האווירית SABER M200 Vigilante",
+      "בקצרה: צבא ארה״ב בחן רובוטים קרקעיים זעירים מדגם FireAnt לפריסת חיישני גילוי כטב״מים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Naval Missile Defense",
+     "typeHe": "הגנה ימית מפני טילים",
+     "h": {
+      "en": "Photos Show Apparent Stern Block of Japan's Second ASEV Missile Defense Ship",
+      "he": "תמונות מיוקוהמה חושפות את מקטע הירכתיים של ספינת ההגנה מטילים השנייה של יפן מדגם ASEV"
+     },
+     "s": {
+      "en": "New imagery from Japan Marine United's Isogo shipyard in Yokohama reveals a large hull block believed to be the stern section of Japan's second Aegis System Equipped Vessel (ASEV). The sighting marks visible hull fabrication progress on Tokyo's dedicated sea-based ballistic and hypersonic missile defense platforms.",
+      "he": "תמונות חדשות ממספנת איסוגו של JMU ביוקוהמה מציגות מקטע גוף גדול שמוערך כירכתיים של ספינת ההגנה מטילים השנייה של יפן המצוידת במערכת איג׳יס (ASEV). התיעוד מעיד על התקדמות מוחשית בבניית הפלטפורמות הימיות הייעודיות של טוקיו להגנה מפני טילים בליסטיים והיפר-קוליים."
+     },
+     "what": {
+      "en": "Photographs captured at JMU's Isogo shipyard in Yokohama show a major prefabricated hull module identified as the apparent stern block of Japan's second ASEV missile defense ship. The ASEV program provides dedicated, high-capacity Aegis combatant platforms tailored for persistent regional missile defense.",
+      "he": "צילומים ממספנת איסוגו של חברת JMU ביוקוהמה מציגים מקטע גוף טרומי מרכזי המזוהה ככל הנראה כירכתי ספינת ה-ASEV השנייה של יפן. תוכנית ה-ASEV נועדה לספק לכוח ההגנה העצמית הימי של יפן פלטפורמות ייעודיות בעלות קיבולת גבוהה למשימות הגנה אווירית והגנה מפני טילים."
+     },
+     "figs": {
+      "seller": "Japan Marine United (JMU)",
+      "buyer": "Japan Ministry of Defense",
+      "item": "Second Aegis System Equipped Vessel (ASEV) hull block",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-27",
+      "en": "seller: Japan Marine United (JMU) · buyer: Japan Ministry of Defense · item: Second Aegis System Equipped Vessel (ASEV) hull block · val: Not disclosed · rep_date: 2026-11-27",
+      "he": "seller: Japan Marine United (JMU) · buyer: Japan Ministry of Defense · item: Second Aegis System Equipped Vessel (ASEV) hull block · val: Not disclosed · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Dedicated ASEV vessels replace Japan's canceled land-based Aegis Ashore sites, giving the Maritime Self-Defense Force survivable, mobile upper-tier missile defense capacity against North Korean and Chinese ballistic threats.",
+      "he": "ספינות ה-ASEV מחליפות את תוכנית Aegis Ashore הקרקעית שבוטלה, ומעניקות ליפן שכבת הגנה ימית ניידת ושרידה יותר מול איומי טילים בליסטיים ושיוט באזור."
+     },
+     "israel": {
+      "en": "Highlights the global shift toward high-capacity maritime missile defense ships as strategic complements to land-based multi-tier interceptors, an architecture relevant to Israeli naval force planning and layered defense exports.",
+      "he": "מדגיש את המגמה העולמית של פיתוח ספינות ייעודיות בעלות קיבולת יירוט גבוהה כמשלימות למערכי הגנה קרקעיים רב-שכבתיים, תפיסה רלוונטית לתכנון הכוח הימי ולייצוא מערכות ההגנה האווירית של ישראל."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/photos-apparent-stern-block-japans-second-asev/"
+      }
+     ],
+     "geo": {
+      "lat": 35.39,
+      "lng": 139.63,
+      "label_en": "Isogo Shipyard, Yokohama, Japan",
+      "label_he": "מספנת איסוגו, יוקוהמה, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "Aegis System Equipped Vessel (ASEV)",
+       "name_he": "ספינת הגנה מטילים מדגם ASEV",
+       "manufacturer": "Japan Marine United / Mitsubishi Heavy Industries",
+       "country": "Japan",
+       "category_en": "Dedicated Ballistic Missile Defense Cruiser/Destroyer",
+       "category_he": "משחתת/סיירת ייעודית להגנה מפני טילים",
+       "specs_en": "Sea-based Aegis missile defense platform under construction at JMU Isogo.",
+       "specs_he": "פלטפורמה ימית המצוידת במערכת איג׳יס למשימות הגנה מפני טילים בליסטיים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Photo-1-1.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "tier": "full",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "C-UAS / CIWS",
+     "typeHe": "הגנה צמודה ויירוט כטב״מים",
+     "h": {
+      "en": "Aselsan Tests GOKDENIZ Naval Air-Defense System Against UAV Target",
+      "he": "אסלסן ביצעה ניסוי ירי במערכת ההגנה האווירית הימית GOKDENIZ נגד מטרת כטב״ם"
+     },
+     "s": {
+      "en": "Turkish defense contractor Aselsan conducted a live-fire trial of its GOKDENIZ close-in weapon system (CIWS) against an uncrewed aerial vehicle target. The demonstration validated the shipboard system's ability to detect, track, and defeat small aerial drone threats at sea.",
+      "he": "חברת אסלסן הטורקית ביצעה ניסוי ירי חי של מערכת ההגנה האווירית הימית הצמודה GOKDENIZ נגד כטב״ם מטרה. הניסוי הדגים את יכולת המערכת הימית לגלות, לעקוב וליירט איומים אוויריים בלתי מאוישים בסביבה ימית."
+     },
+     "what": {
+      "en": "Aselsan executed a live-fire naval air-defense test of the GOKDENIZ close-in weapon system, engaging a UAV target to demonstrate counter-UAS performance in a maritime environment.",
+      "he": "אסלסן השלימה ניסוי ירי חי של מערכת ה-CIWS הימית GOKDENIZ, שבמהלכו יורטה מטרת כטב״ם כדי להוכיח את כשירות המערכת להתמודדות עם איומי רחפנים וכטב״מים בזירה הימית."
+     },
+     "figs": {
+      "seller": "Aselsan",
+      "buyer": "Turkish Navy / Export Customers",
+      "item": "GOKDENIZ naval CIWS live-fire C-UAS trial",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-24",
+      "en": "seller: Aselsan · buyer: Turkish Navy / Export Customers · item: GOKDENIZ naval CIWS live-fire C-UAS trial · val: Not disclosed · rep_date: 2026-11-24",
+      "he": "seller: Aselsan · buyer: Turkish Navy / Export Customers · item: GOKDENIZ naval CIWS live-fire C-UAS trial · val: Not disclosed · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Navies are rapidly adapting gun-based close-in weapon systems with programmable ammunition and electro-optical/radar tracking to counter low-cost drone swarms without expending scarce surface-to-air missiles.",
+      "he": "ציים בעולם מתאימים במהירות מערכות תותח צמודות (CIWS) ליירוט כטב״מים ונחילים, כדי לשמר טילי נ״מ יקרים לאיומים כבדים יותר."
+     },
+     "israel": {
+      "en": "Turkish naval C-UAS advancements compete directly in export markets with Israeli shipboard point-defense and counter-drone solutions and shape regional Eastern Mediterranean maritime air-defense capabilities.",
+      "he": "התקדמות טורקיה במערכות C-UAS ימיות מתחרה ישירות בשווקי הייצוא מול פתרונות הגנה צמודה של התעשיות הביטחוניות הישראליות ומחזקת את יכולות הצי הטורקי במזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/aselsan-gokdeniz-air-defence/"
+      }
+     ],
+     "geo": {
+      "lat": 39.93,
+      "lng": 32.85,
+      "label_en": "Turkey",
+      "label_he": "טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "GOKDENIZ CIWS",
+       "name_he": "מערכת הגנה ימית GOKDENIZ",
+       "manufacturer": "Aselsan",
+       "country": "Turkey",
+       "category_en": "Naval Close-In Weapon System (CIWS)",
+       "category_he": "מערכת נשק ימית להגנה צמודה (CIWS)",
+       "specs_en": "Twin-barrel 35mm naval air-defense turret tested against UAV threats.",
+       "specs_he": "מערכת תותח דו-קנית ימית בקוטר 35 מ״מ ליירוט מטרות אוויריות וכטב״מים."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/Aselsan-1.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "full",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BR",
+     "countryHe": "ברזיל",
+     "type": "Air Defense Radar",
+     "typeHe": "מכ״ם הגנה אווירית",
+     "h": {
+      "en": "Embraer and Brazilian Army Conclude Operational Validation of SABER M200 Vigilante Radar",
+      "he": "אמבראר וצבא ברזיל השלימו פיתוח ותיקוף מבצעי של מכ״ם ההגנה האווירית SABER M200 Vigilante"
+     },
+     "s": {
+      "en": "Embraer and the Brazilian Army have completed development and operational validation of the SABER M200 Vigilante air-defense radar. Following participation in major anti-aircraft exercises, the indigenous sensor has achieved the technological and operational maturity required for future fielding.",
+      "he": "חברת אמבראר וצבא ברזיל השלימו את הפיתוח והתיקוף המבצעי של מכ״ם ההגנה האווירית SABER M200 Vigilante. המכ״ם השתתף בתרגילי הגנה אווירית מרכזיים והגיע לבשלות טכנולוגית ומבצעית לקראת הצטיידות עתידית."
+     },
+     "what": {
+      "en": "Embraer and the Brazilian Army concluded operational testing of the SABER M200 Vigilante radar during major air and anti-aircraft defense operations, confirming readiness for upcoming medium-range air defense integration.",
+      "he": "אמבראר וצבא ברזיל סיימו את ניסויי התיקוף של מכ״ם ה-SABER M200 Vigilante במסגרת תרגילי הגנה אווירית ונ״מ נרחבים, והכריזו על עמידתו בדרישות המבצעיות להמשך התוכנית."
+     },
+     "figs": {
+      "seller": "Embraer",
+      "buyer": "Brazilian Army",
+      "item": "SABER M200 Vigilante air-defense radar validation",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-27",
+      "en": "seller: Embraer · buyer: Brazilian Army · item: SABER M200 Vigilante air-defense radar validation · val: Not disclosed · rep_date: 2026-11-27",
+      "he": "seller: Embraer · buyer: Brazilian Army · item: SABER M200 Vigilante air-defense radar validation · val: Not disclosed · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Completing validation of a domestic medium-range air-defense radar reduces Brazil's reliance on foreign sensors and anchors its broader medium-altitude air-defense modernization.",
+      "he": "השלמת התיקוף של מכ״ם מתוצרת מקומית מצמצמת את תלות ברזיל בחיישנים זרים ומהווה אבן יסוד במערך ההגנה האווירית הבינוני-טווח שלה."
+     },
+     "israel": {
+      "en": "As Brazil advances domestic radar validation for medium-range air defense, Israeli radar and interceptor manufacturers face both integration opportunities and competition in Latin America.",
+      "he": "התקדמות ברזיל בתיקוף מכ״ם מקומי משפיעה על שוק ההגנה האווירית באמריקה הלטינית, שבו מתמודדות גם תעשיות ישראליות על מיירטים ואינטגרציית מערכות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/embraer-and-brazilian-army-conclude-development-and-operational-validation-of-the-saber-m200-vigilante-radar"
+      }
+     ],
+     "geo": {
+      "lat": -15.79,
+      "lng": -47.88,
+      "label_en": "Brazil",
+      "label_he": "ברזיל"
+     },
+     "systems": [
+      {
+       "name_en": "SABER M200 Vigilante",
+       "name_he": "מכ״ם SABER M200 Vigilante",
+       "manufacturer": "Embraer",
+       "country": "Brazil",
+       "category_en": "Air Defense Surveillance Radar",
+       "category_he": "מכ״ם התרעה ובקרה להגנה אווירית",
+       "specs_en": "Indigenous Brazilian air-defense radar validated in live air-defense exercises.",
+       "specs_he": "מכ״ם הגנה אווירית מתוצרת ברזיל שעבר תיקוף מבצעי בתרגילי נ״מ."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2021/12/Embraer-Saber-M200-Vigilante.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS Sensors",
+     "typeHe": "חיישני גילוי כטב״מים",
+     "h": {
+      "en": "Briefly noted: U.S. Army Tests FireAnt Mini UGVs to Deploy Forward Drone-Detection Sensors",
+      "he": "בקצרה: צבא ארה״ב בחן רובוטים קרקעיים זעירים מדגם FireAnt לפריסת חיישני גילוי כטב״מים"
+     },
+     "s": {
+      "en": "The U.S. Army tested FireAnt miniature uncrewed ground vehicles to emplace drone-detection sensors in hostile forward areas without exposing soldiers.",
+      "he": "צבא ארה״ב בחן רובוטים קרקעיים זעירים מדגם FireAnt לפריסת חיישני גילוי כטב״מים באזורים קדמיים מסוכנים ללא סיכון לוחמים."
+     },
+     "what": {
+      "en": "During U.S. Army testing, small FireAnt uncrewed ground vehicles carried and deployed counter-UAS detection sensors into contested forward zones.",
+      "he": "בניסוי של צבא ארה״ב נשאו ופרסו כלי רכב קרקעיים בלתי מאוישים זעירים מדגם FireAnt חיישני גילוי רחפנים וכטב״מים בעמדות קדמיות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Army",
+      "item": "FireAnt mini UGV C-UAS sensor deployment test",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-24",
+      "en": "buyer: U.S. Army · item: FireAnt mini UGV C-UAS sensor deployment test · val: Not disclosed · rep_date: 2026-11-24",
+      "he": "buyer: U.S. Army · item: FireAnt mini UGV C-UAS sensor deployment test · val: Not disclosed · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Uncrewed emplacement extends early-warning C-UAS coverage ahead of maneuver forces in drone-saturated battlefields.",
+      "he": "פריסה רובוטית של חיישנים מרחיבה את מעטפת ההתרעה נגד כטב״מים לפני כוחות מתמרנים."
+     },
+     "israel": {
+      "en": "Aligned with IDF tactical C-UAS and robotic sensor-emplacement concepts along contested borders.",
+      "he": "תואם לתפיסות צה״ל להרחבת חיישני גילוי כטב״מים באמצעים רובוטיים בגזרות גבול מאוימות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/fireant-mini-uncrewed-ground-vehicles-deploy-drone-detection-sensors-in-u-s-army-test"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "United States",
+      "label_he": "ארצות הברית"
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/fireant-ugv-unattended-ground-sensors.jpg?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-0000__a4",
+       "name_en": "FireAnt mini UGV C-UAS sensor deployment test",
+       "name_he": "FireAnt mini UGV C-UAS sensor deployment test (חיישני גילוי כטב״מים)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: U.S. Army · item: FireAnt mini UGV C-UAS sensor deployment test · val: Not disclosed · rep_date: 2026-11-24",
+       "specs_he": "buyer: U.S. Army · item: FireAnt mini UGV C-UAS sensor deployment test · val: Not disclosed · rep_date: 2026-11-24"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Uncrewed Combat Aircraft",
+     "typeHe": "כטב״ם קרב סילוני",
+     "h": {
+      "en": "Turkish Bayraktar Kizilelma Fighter Drone Declared Operational",
+      "he": "טורקיה הכריזה על כטב״ם הקרב הסילוני Bayraktar Kizilelma כמבצעי"
+     },
+     "s": {
+      "en": "Baykar's jet-powered Kizilelma uncrewed fighter aircraft has been declared operational in Turkey. The milestone places Ankara among the earliest operators to field a supersonic-class autonomous combat aircraft designed for air-to-air and strike missions.",
+      "he": "כטב״ם הקרב הסילוני Bayraktar Kizilelma מתוצרת בייקר הוכרז כמבצעי בטורקיה. אבן הדרך מציבה את אנקרה בין המדינות הראשונות שמכניסות לשירות מבצעי כלי טיס קרב בלתי מאויש מתקדם למשימות תקיפה וקרב אוויר."
+     },
+     "what": {
+      "en": "Turkish authorities declared the Baykar Kizilelma fighter drone operational following its accelerated flight-test campaign, marking a major step in Turkey's transition from propeller-driven armed UAVs to low-observable jet combat drones.",
+      "he": "גורמים בטורקיה הכריזו על כשירות מבצעית של כטב״ם הקרב הסילוני Kizilelma של חברת בייקר, בצעד המבטא מעבר מכטב״מי תקיפה בוכנתיים לכלים סילוניים חמקניים."
+     },
+     "figs": {
+      "seller": "Baykar",
+      "buyer": "Turkish Armed Forces",
+      "item": "Bayraktar Kizilelma fighter drone operational declaration",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-24",
+      "en": "seller: Baykar · buyer: Turkish Armed Forces · item: Bayraktar Kizilelma fighter drone operational declaration · val: Not disclosed · rep_date: 2026-11-24",
+      "he": "seller: Baykar · buyer: Turkish Armed Forces · item: Bayraktar Kizilelma fighter drone operational declaration · val: Not disclosed · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Operational deployment of a jet-powered fighter drone intensifies global competition in Collaborative Combat Aircraft (CCA) and could reshape export markets where Baykar already holds strong market share.",
+      "he": "כניסתו המבצעית של כטב״ם קרב סילוני מעמיקה את התחרות העולמית בתחום ה-CCA ועשויה להשפיע במהירות על שווקי הייצוא של בייקר."
+     },
+     "israel": {
+      "en": "An operational Turkish fighter drone introduces a higher-end autonomous air threat profile in the region and underscores the urgency for Israeli air-defense and CCA countermeasures.",
+      "he": "מבצעיות של כטב״ם קרב סילוני בטורקיה משנה את פרופיל האיומים האוויריים האזורי ומדגישה את הצורך בפתרונות הגנה אווירית ומענה אוטונומי מתקדם עבור ישראל."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/turkish-kizilelma-fighter-drone-declared-operational"
+      }
+     ],
+     "geo": {
+      "lat": 41.01,
+      "lng": 28.97,
+      "label_en": "Turkey",
+      "label_he": "טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "Bayraktar Kizilelma",
+       "name_he": "כטב״ם קרב Bayraktar Kizilelma",
+       "manufacturer": "Baykar",
+       "country": "Turkey",
+       "category_en": "Jet-Powered Uncrewed Fighter Aircraft",
+       "category_he": "כטב״ם קרב סילוני (UCAV)",
+       "specs_en": "Low-observable turbofan uncrewed combat aircraft designed for strike, SEAD, and air-to-air roles.",
+       "specs_he": "כטב״ם קרב סילוני בעל חתימה נמוכה למשימות תקיפה, דיכוי הגנה אווירית וקרב אוויר."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Kizilelma-plan-view.jpg?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 items recovered via JSON self-healer."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים שוחזרו בהצלחה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-11-29-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Photo-1-1.jpg",
+     "outlet": "navalnews.com",
+     "caption_en": "Photos Show Apparent Stern Block of Japan's Second ASEV Missile Defense Ship",
+     "caption_he": "תמונות מיוקוהמה חושפות את מקטע הירכתיים של ספינת ההגנה מטילים השנייה של יפן מדגם ASEV",
+     "credit_en": "Photo via navalnews.com",
+     "credit_he": "תמונה דרך navalnews.com",
+     "local_src": "img/2026-11-29-0000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/Aselsan-1.jpg",
+     "outlet": "naval-technology.com",
+     "caption_en": "Aselsan Tests GOKDENIZ Naval Air-Defense System Against UAV Target",
+     "caption_he": "אסלסן ביצעה ניסוי ירי במערכת ההגנה האווירית הימית GOKDENIZ נגד מטרת כטב״ם",
+     "credit_en": "Photo via naval-technology.com",
+     "credit_he": "תמונה דרך naval-technology.com",
+     "local_src": "img/2026-11-29-0000/A2.jpg"
+    },
+    "A3": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2021/12/Embraer-Saber-M200-Vigilante.jpg",
+     "outlet": "edrmagazine.eu",
+     "caption_en": "Embraer and Brazilian Army Conclude Operational Validation of SABER M200 Vigilante Radar",
+     "caption_he": "אמבראר וצבא ברזיל השלימו פיתוח ותיקוף מבצעי של מכ״ם ההגנה האווירית SABER M200 Vigilante",
+     "credit_en": "Photo via edrmagazine.eu",
+     "credit_he": "תמונה דרך edrmagazine.eu",
+     "local_src": "img/2026-11-29-0000/A3.jpg"
+    },
+    "A4": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/fireant-ugv-unattended-ground-sensors.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "Briefly noted: U.S. Army Tests FireAnt Mini UGVs to Deploy Forward Drone-Detection Sensors",
+     "caption_he": "בקצרה: צבא ארה״ב בחן רובוטים קרקעיים זעירים מדגם FireAnt לפריסת חיישני גילוי כטב״מים",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-29-0000/A4.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Kizilelma-plan-view.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "Turkish Bayraktar Kizilelma Fighter Drone Declared Operational",
+     "caption_he": "טורקיה הכריזה על כטב״ם הקרב הסילוני Bayraktar Kizilelma כמבצעי",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-29-0000/B1.jpg"
+    }
+   }
+  },
   "2026-11-28-2235": {
    "date": "2026-11-28",
    "slot": "2235",
