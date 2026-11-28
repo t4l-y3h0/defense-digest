@@ -1,6 +1,7 @@
 window.DEFENSE_BRIEF_FEED = {
- "updated_at": "2026-11-28",
+ "updated_at": "2026-11-28-1800",
  "dates": [
+  "2026-11-28-1800",
   "2026-11-28",
   "2026-11-28-1130",
   "2026-11-28-0500",
@@ -71,6 +72,721 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-10-31"
  ],
  "digests": {
+  "2026-11-28-1800": {
+   "date": "2026-11-28",
+   "slot": "1800",
+   "wstart": "2026-11-28T08:55:00Z",
+   "wend": "2026-11-28T16:26:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Argentina Selects Elbit Systems' ATMOS Howitzers for Army Modernization",
+      "Israel Increases Defense Budget by USD 5 Billion Amid Regional Tensions",
+      "IDF Foils Weapons and Drug Smuggling Attempt via Balloons from Egypt",
+      "Germany Expresses Interest in Ukrainian 'Flamingo' Cruise Missile"
+     ],
+     "he": [
+      "ארגנטינה בחרה בתותחי ה״אטמוס״ של אלביט מערכות למודרניזציה של הצבא",
+      "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד דולר על רקע המתיחות האזורית",
+      "צה״ל סיכל ניסיון הברחת נשק וסמים באמצעות בלונים ממצרים",
+      "גרמניה מביעה עניין בטיל השיוט האוקראיני ״פלמינגו״"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AR",
+     "countryHe": "ארגנטינה",
+     "type": "Artillery",
+     "typeHe": "ארטילריה",
+     "h": {
+      "en": "Argentina Selects Elbit Systems' ATMOS Howitzers for Army Modernization",
+      "he": "ארגנטינה בחרה בתותחי ה״אטמוס״ של אלביט מערכות למודרניזציה של הצבא"
+     },
+     "s": {
+      "en": "The Argentine Army will replace its aging towed cannons with Israeli-made ATMOS 155mm L52 truck-mounted howitzers. The decision follows extensive live-fire testing against international competitors.",
+      "he": "צבא ארגנטינה יחליף את התותחים הנגררים המיושנים שלו בתותחי ״אטמוס״ 155 מ״מ L52 מתוצרת ישראל. ההחלטה התקבלה לאחר ניסויי ירי חי מקיפים מול מתחרים בינלאומיים."
+     },
+     "what": {
+      "en": "The Argentine Ministry of Defense confirmed the selection of Elbit Systems' ATMOS (Autonomous Truck Mounted Howitzer System). The system provides high mobility, allowing for 'shoot-and-scoot' tactics with a range of up to 41 km. This acquisition is part of a broader effort to modernize the Argentine Army's field artillery capabilities.",
+      "he": "משרד הביטחון הארגנטינאי אישר את בחירת מערכת ה״אטמוס״ של אלביט מערכות. המערכת מספקת ניידות גבוהה, המאפשרת טקטיקות ״ירה וברח״ עם טווח של עד 41 ק״מ. רכישה זו היא חלק ממאמץ רחב יותר למודרניזציה של יכולות ארטילריית השדה של צבא ארגנטינה."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Argentine Army",
+      "item": "ATMOS 155mm L52 Howitzers",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Elbit Systems · buyer: Argentine Army · item: ATMOS 155mm L52 Howitzers · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Elbit Systems · buyer: Argentine Army · item: ATMOS 155mm L52 Howitzers · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "This deal marks a significant penetration for Israeli defense technology into the South American market, showcasing the global demand for highly mobile, truck-mounted artillery over traditional towed systems.",
+      "he": "עסקה זו מסמנת חדירה משמעותית של טכנולוגיה ביטחונית ישראלית לשוק הדרום אמריקאי, ומציגה את הביקוש העולמי לארטילריה ניידת רכובה על משאיות על פני מערכות נגררות מסורתיות."
+     },
+     "israel": {
+      "en": "The contract is a major win for Elbit Systems, reinforcing Israel's position as a leading exporter of advanced land warfare systems.",
+      "he": "החוזה מהווה ניצחון משמעותי לאלביט מערכות, ומחזק את מעמדה של ישראל כייצואנית מובילה של מערכות לחימה יבשתיות מתקדמות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/argentina-to-get-israeli-atmos-truck-mounted-artillery/"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3800.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Budget",
+     "typeHe": "תקציב ביטחון",
+     "h": {
+      "en": "Israel Increases Defense Budget by USD 5 Billion Amid Regional Tensions",
+      "he": "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד דולר על רקע המתיחות האזורית"
+     },
+     "s": {
+      "en": "The Israeli government has approved a USD 5 billion increase to the defense budget to cover ongoing operational costs and procurement. The move comes as officials express concern over long-term funding sustainability.",
+      "he": "ממשלת ישראל אישרה תוספת של 5 מיליארד דולר לתקציב הביטחון לכיסוי עלויות מבצעיות שוטפות ורכש. המהלך מגיע בעוד גורמים רשמיים מביעים דאגה לגבי קיימות המימון לטווח ארוך."
+     },
+     "what": {
+      "en": "The budget hike is intended to replenish munitions, fund advanced technology development, and maintain high readiness levels across all IDF branches. This is the latest in a series of budget adjustments made this year to address evolving security threats.",
+      "he": "הגדלת התקציב נועדה לחידוש מלאי תחמושת, מימון פיתוח טכנולוגיות מתקדמות ושמירה על רמות מוכנות גבוהות בכל זרועות צה״ל. זהו האחרון בסדרת התאמות תקציביות שבוצעו השנה כדי לתת מענה לאיומים ביטחוניים מתפתחים."
+     },
+     "figs": {
+      "seller": "Israel MoD",
+      "buyer": "IDF",
+      "item": "Defense Budget Increase",
+      "val": "USD 5B",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-28",
+      "en": "seller: Israel MoD · buyer: IDF · item: Defense Budget Increase · val: USD 5B · deal_date: 2026-11-25 · rep_date: 2026-11-28",
+      "he": "seller: Israel MoD · buyer: IDF · item: Defense Budget Increase · val: USD 5B · deal_date: 2026-11-25 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The significant increase reflects the high cost of modern conflict and the necessity of maintaining a technological edge, even at the expense of other national priorities.",
+      "he": "העלייה המשמעותית משקפת את העלות הגבוהה של עימותים מודרניים ואת ההכרח בשמירה על יתרון טכנולוגי, גם על חשבון סדרי עדיפויות לאומיים אחרים."
+     },
+     "israel": {
+      "en": "Direct impact on the Israeli defense industry and IDF operational capabilities.",
+      "he": "השפעה ישירה על התעשייה הביטחונית הישראלית ועל היכולות המבצעיות של צה״ל."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/10/israel-tank-scaled-e1696872367451.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Border Security",
+     "typeHe": "ביטחון שוטף",
+     "h": {
+      "en": "IDF Foils Weapons and Drug Smuggling Attempt via Balloons from Egypt",
+      "he": "צה״ל סיכל ניסיון הברחת נשק וסמים באמצעות בלונים ממצרים"
+     },
+     "s": {
+      "en": "Israeli security forces intercepted a shipment of 15 Kalashnikov rifles and over 100 kg of drugs smuggled across the Egyptian border using balloons. The operation involved the 80th Division and YAMAS South units.",
+      "he": "כוחות הביטחון סיכלו הברחה של 15 רובי קלשניקוב ומעל ל-100 ק״ג סמים שהועברו מעבר לגבול מצרים באמצעות בלונים. המבצע כלל את אוגדה 80 ויחידות ימ״ס דרום."
+     },
+     "what": {
+      "en": "Troops identified several balloons crossing from Egypt into Israel overnight. Upon recovery, the balloons were found to be carrying 15 assault rifles and a large quantity of narcotics. The use of balloons represents a low-tech but persistent smuggling method used by criminal and potentially terrorist elements.",
+      "he": "כוחות זיהו מספר בלונים שחצו ממצרים לישראל במהלך הלילה. לאחר איתורם, נמצא כי הבלונים נשאו 15 רובי סער וכמות גדולה של סמים. השימוש בבלונים מייצג שיטת הברחה דלת-טכנולוגיה אך עקבית המשמשת גורמים פליליים ופוטנציאלית חבלניים."
+     },
+     "figs": {
+      "seller": "Smugglers",
+      "buyer": "Intercepted",
+      "item": "15 Kalashnikovs, 100kg drugs",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Smugglers · buyer: Intercepted · item: 15 Kalashnikovs, 100kg drugs · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Smugglers · buyer: Intercepted · item: 15 Kalashnikovs, 100kg drugs · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The incident highlights the ongoing challenges of securing the long border with Egypt against diverse smuggling tactics that bypass traditional ground barriers.",
+      "he": "האירוע מדגיש את האתגרים המתמשכים באבטחת הגבול הארוך עם מצרים מפני טקטיקות הברחה מגוונות העוקפות מכשולים קרקעיים מסורתיים."
+     },
+     "israel": {
+      "en": "Successful interdiction by IDF and Border Police units to prevent illegal weapons from entering Israeli territory.",
+      "he": "סיכול מוצלח של יחידות צה״ל ומג״ב למניעת כניסת נשק לא חוקי לשטח ישראל."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2126604059800981838"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYM3HqWXIAAAANv.jpg",
+     "photo_outlet": "IDF",
+     "photo_credit_en": "Photo: IDF via X",
+     "photo_credit_he": "תמונה: צה״ל דרך X",
+     "photo_caption_en": "Seized Kalashnikov rifles and drugs smuggled via balloons.",
+     "photo_caption_he": "רובי קלשניקוב וסמים שנתפסו לאחר שהוברחו באמצעות בלונים.",
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Missiles",
+     "typeHe": "טילים",
+     "h": {
+      "en": "Germany Expresses Interest in Ukrainian 'Flamingo' Cruise Missile",
+      "he": "גרמניה מביעה עניין בטיל השיוט האוקראיני ״פלמינגו״"
+     },
+     "s": {
+      "en": "The German Bundeswehr is reportedly interested in acquiring test samples of the Ukrainian-developed Flamingo cruise missile. The move signals a potential deepening of defense-industrial cooperation between Berlin and Kyiv.",
+      "he": "הבונדסוור הגרמני מעוניין לכאורה ברכישת דגימות ניסוי של טיל השיוט ״פלמינגו״ שפותח באוקראינה. המהלך מאותת על העמקה פוטנציאלית של שיתוף הפעולה הביטחוני-תעשייתי בין ברלין לקייב."
+     },
+     "what": {
+      "en": "Reports indicate that Germany intends to purchase initial test units of the Flamingo to evaluate its capabilities. The Flamingo is a long-range strike asset developed by Ukraine to counter Russian aggression, and German interest suggests a validation of Ukrainian missile technology.",
+      "he": "דיווחים מצביעים על כך שגרמניה מתכוונת לרכוש יחידות ניסוי ראשוניות של ה״פלמינגו״ כדי להעריך את יכולותיו. ה״פלמינגו״ הוא אמצעי תקיפה לטווח ארוך שפותח על ידי אוקראינה, והעניין הגרמני מרמז על תיקוף של טכנולוגיית הטילים האוקראינית."
+     },
+     "figs": {
+      "seller": "Ukraine",
+      "buyer": "Germany",
+      "item": "Flamingo Cruise Missile (Test units)",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Ukraine · buyer: Germany · item: Flamingo Cruise Missile (Test units) · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Ukraine · buyer: Germany · item: Flamingo Cruise Missile (Test units) · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Acquiring Ukrainian missile tech would allow Germany to diversify its strike options while supporting the Ukrainian defense industry's long-term viability.",
+      "he": "רכישת טכנולוגיית טילים אוקראינית תאפשר לגרמניה לגוון את אפשרויות התקיפה שלה תוך תמיכה בשרידות לטווח ארוך של התעשייה הביטחונית האוקראינית."
+     },
+     "israel": {
+      "en": "No direct connection, but reflects the shifting global market for long-range precision strike systems.",
+      "he": "אין קשר ישיר, אך משקף את השוק העולמי המשתנה למערכות תקיפה מדויקות לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz via X",
+       "u": "https://x.com/Fab_Hinz/status/2126620391745667168"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/profile_images/2004668462858141696/GK8vLj18_400x400.jpg",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C5",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Missile Training",
+     "typeHe": "אימון טילים",
+     "h": {
+      "en": "Japan to Utilize Indian Ranges for Long-Range Missile Training",
+      "he": "יפן תשתמש במטווחים הודיים לאימון בטילים לטווח ארוך"
+     },
+     "s": {
+      "en": "Japan and India have reached an agreement allowing Japanese forces to use Indian missile ranges for training with anti-ship missiles and attack drones. The pact addresses Japan's lack of domestic space for long-range testing.",
+      "he": "יפן והודו הגיעו להסכם המאפשר לכוחות יפניים להשתמש במטווחים הודיים לאימון בטילים נגד ספינות וכטב״מים תוקפים. ההסכם נותן מענה למחסור של יפן בשטח מקומי לניסויים לטווח ארוך."
+     },
+     "what": {
+      "en": "Japanese officials visited India in October to assess ranges capable of accommodating long-range precision weapons. The collaboration strengthens the strategic partnership between the two nations in the Indo-Pacific region, focusing on maritime security and deterrence.",
+      "he": "גורמים יפניים ביקרו בהודו באוקטובר כדי להעריך מטווחים המסוגלים להכיל נשק מדויק לטווח ארוך. שיתוף הפעולה מחזק את השותפות האסטרטגית בין שתי המדינות באזור האינדו-פסיפי, תוך התמקדות בביטחון ימי והרתעה."
+     },
+     "figs": {
+      "seller": "India",
+      "buyer": "Japan",
+      "item": "Missile Range Access",
+      "val": "Strategic Pact",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-28",
+      "en": "seller: India · buyer: Japan · item: Missile Range Access · val: Strategic Pact · deal_date: 2026-11-25 · rep_date: 2026-11-28",
+      "he": "seller: India · buyer: Japan · item: Missile Range Access · val: Strategic Pact · deal_date: 2026-11-25 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "This is a significant step in Indo-Japanese defense ties, providing Japan with critical infrastructure to validate its growing long-range strike capabilities.",
+      "he": "זהו צעד משמעותי ביחסי הביטחון בין הודו ליפן, המספק ליפן תשתית קריטית לתיקוף יכולות התקיפה לטווח ארוך הגדלות שלה."
+     },
+     "israel": {
+      "en": "India is a major partner for Israeli defense firms; increased Indian range activity could offer future opportunities for joint testing of Israeli-Indian systems.",
+      "he": "הודו היא שותפה מרכזית של חברות ביטחוניות ישראליות; פעילות מוגברת במטווחים הודיים עשויה להציע הזדמנויות עתידיות לניסויים משותפים של מערכות ישראליות-הודיות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact/"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2266504569.jpg.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
+      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
+     },
+     "s": {
+      "en": "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
+      "he": "מטוס הקרב הקל ההודי (LCA) Mk2 רשום כחלק מתצוגת הטיסה בתערוכת Aero India 2027 הקרובה. זהו אבן דרך משמעותית בלוח הזמנים של פיתוח התוכנית."
+     },
+     "what": {
+      "en": "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics.",
+      "he": "אתר Aero India 2027 אישר את הכללת ה-LCA Mk2 בתצוגה האווירית. ה-Mk2 הוא אבולוציה חזקה ובעלת יכולות גבוהות יותר של מטוס ה״טג'אס״, הכוללת קיבולת מטען משופרת ואוויוניקה מודרנית."
+     },
+     "figs": {
+      "seller": "HAL",
+      "buyer": "Indian Air Force",
+      "item": "LCA Mk2 Flight Display",
+      "val": "Development Milestone",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The flight display signals confidence in the Mk2's flight testing progress and its readiness for future induction into the Indian Air Force.",
+      "he": "תצוגת הטיסה מאותתת על אמון בהתקדמות ניסויי הטיסה של ה-Mk2 ועל מוכנותו לקליטה עתידית בחיל האוויר ההודי."
+     },
+     "israel": {
+      "en": "Israeli firms like Elta and Rafael provide critical subsystems for the LCA program, including radars and electronic warfare suites.",
+      "he": "חברות ישראליות כמו אלתא ורפאל מספקות תת-מערכות קריטיות לתוכנית ה-LCA, כולל מכ״מים וחליפות לוחמה אלקטרונית."
+     },
+     "src": [
+      {
+       "t": "Livefist via X",
+       "u": "https://x.com/livefist/status/2126693203126734976"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYOIMYMbgAEw3r2?format=webp&amp;name=large",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Six Drones Repelled Over RAF Lakenheath Airbase",
+      "he": "שישה כטב״מים נהדפו מעל בסיס חיל האוויר לקינהית׳"
+     },
+     "s": {
+      "en": "A swarm of six unidentified drones was repelled by security forces over RAF Lakenheath, a key base for U.S. F-35 operations in the UK. The drones were not recovered, and their origin remains unknown.",
+      "he": "נחיל של שישה כטב״מים לא מזוהים נהדף על ידי כוחות הביטחון מעל בסיס חיל האוויר לקינהית׳, בסיס מרכזי לפעילות מטוסי F-35 אמריקאיים בבריטניה. הכטב״מים לא נתפסו, ומקורם נותר לא ידוע."
+     },
+     "what": {
+      "en": "The incident occurred on November 13 but was confirmed today. USAF and RAF security protocols were activated to repel the swarm. The base also reportedly houses U.S. nuclear assets, raising significant security concerns regarding the vulnerability of sensitive sites to drone incursions.",
+      "he": "האירוע התרחש ב-13 בנובמבר אך אושר היום. פרוטוקולי אבטחה של חיל האוויר האמריקאי והבריטי הופעלו כדי להדוף את הנחיל. הבסיס מאכלס לכאורה גם נכסים גרעיניים אמריקאיים, מה שמעלה חששות ביטחוניים משמעותיים לגבי פגיעותם של אתרים רגישים לחדירת כטב״מים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "RAF Lakenheath",
+      "item": "6 UAS Repelled",
+      "val": "Security Breach",
+      "deal_date": "2026-11-13",
+      "rep_date": "2026-11-28",
+      "en": "buyer: RAF Lakenheath · item: 6 UAS Repelled · val: Security Breach · deal_date: 2026-11-13 · rep_date: 2026-11-28",
+      "he": "buyer: RAF Lakenheath · item: 6 UAS Repelled · val: Security Breach · deal_date: 2026-11-13 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "This event underscores the growing threat of drone swarms to high-value military infrastructure and the difficulty in identifying and capturing the operators.",
+      "he": "אירוע זה מדגיש את האיום הגובר של נחילי כטב״מים על תשתיות צבאיות בעלות ערך גבוה ואת הקושי בזיהוי ותפיסת המפעילים."
+     },
+     "israel": {
+      "en": "Israel is a world leader in C-UAS technology; such incidents drive international interest in Israeli solutions like Rafael's Drone Dome.",
+      "he": "ישראל היא מובילה עולמית בטכנולוגיית C-UAS; אירועים כאלה מניעים עניין בינלאומי בפתרונות ישראליים כמו ״כיפת רחפן״ של רפאל."
+     },
+     "src": [
+      {
+       "t": "Financial Times / NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2126612346206572740"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/profile_images/2119419063277338624/67ZX7b0R_400x400.jpg",
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ES",
+     "countryHe": "ספרד",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Destinus Unveils Containerized Hornet Block 2 Drone Interceptors",
+      "he": "דסטינוס חשפה מערכת מכולה למיירטי כטב״מים ״הורנט בלוק 2״"
+     },
+     "s": {
+      "en": "European firm Destinus has integrated 27 Hornet Block 2 drone interceptors into a standard 20-foot container for rapid naval and land deployment. The system is designed to counter mass drone attacks.",
+      "he": "החברה האירופית דסטינוס שילבה 27 מיירטי כטב״מים מסוג ״הורנט בלוק 2״ בתוך מכולה סטנדרטית של 20 רגל לפריסה ימית ויבשתית מהירה. המערכת נועדה להתמודד עם התקפות כטב״מים המוניות."
+     },
+     "what": {
+      "en": "The containerized solution allows warships or ground units to deploy a large number of kinetic interceptors quickly. Destinus is working with the Dutch, Spanish, and French navies to validate the system's effectiveness against asymmetric maritime threats.",
+      "he": "הפתרון במכולה מאפשר לספינות מלחמה או ליחידות קרקעיות לפרוס מספר רב של מיירטים קינטיים במהירות. דסטינוס עובדת עם הצי ההולנדי, הספרדי והצרפתי כדי לתקף את יעילות המערכת מול איומים ימיים א-סימטריים."
+     },
+     "figs": {
+      "seller": "Destinus",
+      "buyer": "EU Navies (Testing)",
+      "item": "27 Hornet Block 2 Interceptors",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Destinus · buyer: EU Navies (Testing) · item: 27 Hornet Block 2 Interceptors · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Destinus · buyer: EU Navies (Testing) · item: 27 Hornet Block 2 Interceptors · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Containerization of C-UAS assets provides a modular and scalable defense capability that can be easily integrated into existing logistics chains.",
+      "he": "זיווד מערכות C-UAS במכולות מספק יכולת הגנה מודולרית וניתנת להרחבה שניתן לשלב בקלות בשרשראות לוגיסטיות קיימות."
+     },
+     "israel": {
+      "en": "Similar to Israeli modular defense concepts, this highlights the global trend toward rapid-deployment C-UAS solutions.",
+      "he": "בדומה לקונספטים של הגנה מודולרית בישראל, הדבר מדגיש את המגמה העולמית לעבר פתרונות C-UAS בפריסה מהירה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.youtube.com/watch?v=jvoc9rOPpS0"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C6",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Hypersonic",
+     "typeHe": "היפר-סוני",
+     "h": {
+      "en": "First U.S. Army Dark Eagle Hypersonic Battery Fully Fielded",
+      "he": "סוללת ה״דארק איגל״ ההיפר-סונית הראשונה של צבא ארה״ב נפרסה במלואה"
+     },
+     "s": {
+      "en": "The U.S. Army has officially fully fielded its first battery of Dark Eagle Long-Range Hypersonic Weapons (LRHW). The milestone comes after years of development delays and testing challenges.",
+      "he": "צבא ארה״ב פרס רשמית ובמלואה את הסוללה הראשונה של נשק היפר-סוני לטווח ארוך (LRHW) מסוג ״דארק איגל״. אבן הדרך מגיעה לאחר שנים של עיכובי פיתוח ואתגרי ניסוי."
+     },
+     "what": {
+      "en": "Lt. Gen. Robert Lozano confirmed the full fielding of the battery, which provides the Army with a strategic, high-speed strike capability. The Dark Eagle is designed to fly at speeds exceeding Mach 5 and penetrate advanced air defense systems.",
+      "he": "לוטננט גנרל רוברט לוזאנו אישר את הפריסה המלאה של הסוללה, המספקת לצבא יכולת תקיפה אסטרטגית במהירות גבוהה. ה״דארק איגל״ נועד לטוס במהירויות העולות על מאך 5 ולחדור מערכות הגנה אווירית מתקדמות."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Dynetics",
+      "buyer": "U.S. Army",
+      "item": "Dark Eagle LRHW Battery",
+      "val": "Strategic Asset",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-28",
+      "en": "seller: Lockheed Martin / Dynetics · buyer: U.S. Army · item: Dark Eagle LRHW Battery · val: Strategic Asset · deal_date: 2026-11-25 · rep_date: 2026-11-28",
+      "he": "seller: Lockheed Martin / Dynetics · buyer: U.S. Army · item: Dark Eagle LRHW Battery · val: Strategic Asset · deal_date: 2026-11-25 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "This marks the U.S. Army's entry into the hypersonic era, significantly enhancing its ability to strike time-sensitive targets at long ranges.",
+      "he": "זהו סימן לכניסת צבא ארה״ב לעידן ההיפר-סוני, מה שמשפר משמעותית את יכולתו לתקוף מטרות רגישות לזמן בטווחים ארוכים."
+     },
+     "israel": {
+      "en": "Israel is closely monitoring hypersonic developments for its own multi-layered missile defense architecture.",
+      "he": "ישראל עוקבת מקרוב אחר פיתוחים היפר-סוניים עבור ארכיטקטורת ההגנה הרב-שכבתית שלה מפני טילים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/09/dark-eagle-2-e1795200668834.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Submarine",
+     "typeHe": "צוללות",
+     "h": {
+      "en": "Russia Commissions Zircon-Armed Yasen-M Submarine 'Perm'",
+      "he": "רוסיה חנכה את הצוללת ״פרם״ מסדרת יאסן-M החמושה בטילי צירקון"
+     },
+     "s": {
+      "en": "The Russian Navy has commissioned the 'Perm', its fifth Yasen-M class nuclear-powered submarine. It is the first vessel designed to carry Zircon hypersonic cruise missiles as standard equipment.",
+      "he": "הצי הרוסי חנך את ה״פרם״, הצוללת החמישית המונעת בגרעין מסדרת יאסן-M. זהו כלי השיט הראשון שתוכנן לשאת טילי שיוט היפר-סוניים מסוג ״צירקון״ כציוד סטנדרטי."
+     },
+     "what": {
+      "en": "President Putin attended the flag-raising ceremony for the Perm at the Sevmash shipyard. The submarine will join the Pacific Fleet, significantly boosting Russia's underwater strike capabilities with hypersonic weapons that are difficult to intercept.",
+      "he": "הנשיא פוטין השתתף בטקס הנפת הדגל של ה״פרם״ במספנת סבמאש. הצוללת תצטרף לצי האוקיינוס השקט, ותחזק משמעותית את יכולות התקיפה התת-ימיות של רוסיה עם נשק היפר-סוני שקשה ליירט."
+     },
+     "figs": {
+      "seller": "Sevmash Shipyard",
+      "buyer": "Russian Navy",
+      "item": "Perm (Yasen-M Submarine)",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-28",
+      "en": "seller: Sevmash Shipyard · buyer: Russian Navy · item: Perm (Yasen-M Submarine) · val: Not disclosed · deal_date: 2026-11-27 · rep_date: 2026-11-28",
+      "he": "seller: Sevmash Shipyard · buyer: Russian Navy · item: Perm (Yasen-M Submarine) · val: Not disclosed · deal_date: 2026-11-27 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The integration of Zircon missiles into the Yasen-M class represents a major leap in naval warfare, challenging existing carrier strike group defenses.",
+      "he": "שילוב טילי הצירקון בסדרת היאסן-M מייצג קפיצת מדרגה משמעותית בלוחמה ימית, המאתגרת את ההגנות הקיימות של קבוצות תקיפה של נושאות מטוסים."
+     },
+     "israel": {
+      "en": "The proliferation of hypersonic naval weapons is a key concern for the Israeli Navy's future surface fleet protection.",
+      "he": "תפוצת נשק ימי היפר-סוני היא דאגה מרכזית להגנת צי השטח העתידי של חיל הים הישראלי."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/putin-raises-flag-on-russias-first-zircon-armed-submarine/"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/russian-ubludok.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EE",
+     "countryHe": "אסטוניה",
+     "type": "USV",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "Stark Unveils Vanta 24 USV for Baltic Undersea Security",
+      "he": "סטארק חשפה את הכשב״ם ״ואנטה 24״ לאבטחה תת-ימית בים הבלטי"
+     },
+     "s": {
+      "en": "European defense firm Stark has unveiled the Vanta 24 Uncrewed Surface Vessel (USV), designed to protect undersea infrastructure and track shadow fleets in the Baltic Sea.",
+      "he": "חברת הביטחון האירופית סטארק חשפה את הכלי השיט הבלתי מאויש (כשב״ם) ״ואנטה 24״, שנועד להגן על תשתיות תת-ימיות ולעקוב אחר ״ציי צללים״ בים הבלטי."
+     },
+     "what": {
+      "en": "The Vanta 24 is optimized for maritime security and countering asymmetric threats. It features advanced sensors for monitoring undersea cables and pipelines, addressing growing concerns over sabotage in the region.",
+      "he": "ה״ואנטה 24״ מותאם לביטחון ימי ולהתמודדות עם איומים א-סימטריים. הוא כולל חיישנים מתקדמים לניטור כבלים וצינורות תת-ימיים, ונותן מענה לחששות הגוברים מפני חבלה באזור."
+     },
+     "figs": {
+      "seller": "Stark",
+      "buyer": "NATO Navies (Target)",
+      "item": "Vanta 24 USV",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Stark · buyer: NATO Navies (Target) · item: Vanta 24 USV · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Stark · buyer: NATO Navies (Target) · item: Vanta 24 USV · val: Not disclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The USV provides a cost-effective way to maintain persistent surveillance over critical undersea infrastructure that is increasingly targeted by hostile actors.",
+      "he": "הכשב״ם מספק דרך חסכונית לשמירה על מעקב רציף אחר תשתיות תת-ימיות קריטיות המהוות מטרה גוברת עבור גורמים עוינים."
+     },
+     "israel": {
+      "en": "Israel's expertise in USVs (e.g., Elbit's Seagull) aligns with this global trend of using autonomous systems for maritime protection.",
+      "he": "המומחיות של ישראל בכשב״מים (למשל ה״סיגאל״ של אלביט) עולה בקנה אחד עם המגמה העולמית של שימוש במערכות אוטונומיות להגנה ימית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 11 items recovered via JSON self-healer."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 11 פריטים שוחזרו בהצלחה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-11-28-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3800.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": "Argentina Selects Elbit Systems' ATMOS Howitzers for Army Modernization",
+     "caption_he": "ארגנטינה בחרה בתותחי ה״אטמוס״ של אלביט מערכות למודרניזציה של הצבא",
+     "credit_en": "Photo via defence-blog.com",
+     "credit_he": "תמונה דרך defence-blog.com",
+     "local_src": "img/2026-11-28-1800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/10/israel-tank-scaled-e1696872367451.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "Israel Increases Defense Budget by USD 5 Billion Amid Regional Tensions",
+     "caption_he": "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד דולר על רקע המתיחות האזורית",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-28-1800/C2.jpg"
+    },
+    "C3": {
+     "url": "https://pbs.twimg.com/media/HYM3HqWXIAAAANv.jpg",
+     "outlet": "IDF",
+     "caption_en": "Seized Kalashnikov rifles and drugs smuggled via balloons.",
+     "caption_he": "רובי קלשניקוב וסמים שנתפסו לאחר שהוברחו באמצעות בלונים.",
+     "credit_en": "Photo: IDF via X",
+     "credit_he": "תמונה: צה״ל דרך X",
+     "local_src": "img/2026-11-28-1800/C3.jpg"
+    },
+    "C4": {
+     "url": "https://pbs.twimg.com/profile_images/2004668462858141696/GK8vLj18_400x400.jpg",
+     "outlet": "pbs.twimg.com",
+     "caption_en": "Germany Expresses Interest in Ukrainian 'Flamingo' Cruise Missile",
+     "caption_he": "גרמניה מביעה עניין בטיל השיוט האוקראיני ״פלמינגו״",
+     "credit_en": "Photo via pbs.twimg.com",
+     "credit_he": "תמונה דרך pbs.twimg.com",
+     "local_src": "img/2026-11-28-1800/C4.jpg"
+    },
+    "C5": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2266504569.jpg.jpg",
+     "outlet": "one.sightlinemg.com",
+     "caption_en": "Japan to Utilize Indian Ranges for Long-Range Missile Training",
+     "caption_he": "יפן תשתמש במטווחים הודיים לאימון בטילים לטווח ארוך",
+     "credit_en": "Photo via one.sightlinemg.com",
+     "credit_he": "תמונה דרך one.sightlinemg.com",
+     "local_src": "img/2026-11-28-1800/C5.jpg"
+    },
+    "A1": {
+     "url": "https://pbs.twimg.com/profile_images/2119419063277338624/67ZX7b0R_400x400.jpg",
+     "outlet": "pbs.twimg.com",
+     "caption_en": "Six Drones Repelled Over RAF Lakenheath Airbase",
+     "caption_he": "שישה כטב״מים נהדפו מעל בסיס חיל האוויר לקינהית׳",
+     "credit_en": "Photo via pbs.twimg.com",
+     "credit_he": "תמונה דרך pbs.twimg.com",
+     "local_src": "img/2026-11-28-1800/A1.jpg"
+    },
+    "C6": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/09/dark-eagle-2-e1795200668834.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "First U.S. Army Dark Eagle Hypersonic Battery Fully Fielded",
+     "caption_he": "סוללת ה״דארק איגל״ ההיפר-סונית הראשונה של צבא ארה״ב נפרסה במלואה",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-28-1800/C6.jpg"
+    },
+    "D1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/russian-ubludok.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": "Russia Commissions Zircon-Armed Yasen-M Submarine 'Perm'",
+     "caption_he": "רוסיה חנכה את הצוללת ״פרם״ מסדרת יאסן-M החמושה בטילי צירקון",
+     "credit_en": "Photo via defence-blog.com",
+     "credit_he": "תמונה דרך defence-blog.com",
+     "local_src": "img/2026-11-28-1800/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+     "outlet": "navalnews.com",
+     "caption_en": "Stark Unveils Vanta 24 USV for Baltic Undersea Security",
+     "caption_he": "סטארק חשפה את הכשב״ם ״ואנטה 24״ לאבטחה תת-ימית בים הבלטי",
+     "credit_en": "Photo via navalnews.com",
+     "credit_he": "תמונה דרך navalnews.com",
+     "local_src": "img/2026-11-28-1800/D2.jpg"
+    }
+   }
+  },
   "2026-11-28": {
    "date": "2026-11-28",
    "doc_id": "2026-11-28",
@@ -7799,7 +8515,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A1",
      "domain": "air",
-     "priority": "std",
+     "priority": "standard",
      "tier": "full",
      "statuses": [
       "UNCONFIRMED"
@@ -7848,7 +8564,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A2",
      "domain": "air",
-     "priority": "std",
+     "priority": "standard",
      "tier": "full",
      "statuses": [
       "UNCONFIRMED"
@@ -7955,7 +8671,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "D1",
      "domain": "naval",
-     "priority": "std",
+     "priority": "standard",
      "tier": "full",
      "statuses": [
       "UNCONFIRMED"
@@ -11651,7 +12367,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B2",
      "domain": "aerial",
-     "priority": "std",
+     "priority": "standard",
      "tier": "full",
      "statuses": [
       "UNCONFIRMED"
@@ -11700,7 +12416,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B3",
      "domain": "aerial",
-     "priority": "std",
+     "priority": "standard",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -11753,7 +12469,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B4",
      "domain": "aerial",
-     "priority": "std",
+     "priority": "standard",
      "tier": "brief",
      "statuses": [
       "CONFIRMED"
@@ -11806,7 +12522,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "std",
+     "priority": "standard",
      "tier": "full",
      "statuses": [
       "UNCONFIRMED"
@@ -11855,7 +12571,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "D1",
      "domain": "naval",
-     "priority": "std",
+     "priority": "standard",
      "tier": "brief",
      "statuses": [
       "UPDATE",
