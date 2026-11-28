@@ -888,20 +888,25 @@
       window.liveFetchLatestFeed = async function(manual = false) {
         if (manual) toast(state.lang === "he" ? "מרענן פיד חי..." : "Refreshing live stream...");
         try {
-          const res = await fetch(`./feed_data.json?t=${Date.now()}`, { cache: "no-store" });
+          const res = await fetch(`./feed_bundle.js?t=${Date.now()}`, { cache: "no-store" });
           if (res.ok) {
-            const fresh = await res.json();
-            if (fresh && fresh.digests) {
-              const prevTop = sortedDates[0];
-              feed = fresh;
-              rebuildTimelineFromFeed();
-              render();
-              if (manual) {
-                toast(state.lang === "he" ? "הפיד מעודכן לזמן אמת" : "Feed is up to date");
-              } else if (prevTop && sortedDates[0] !== prevTop) {
-                toast(state.lang === "he" ? "נוספו דיווחים שעתיים חדשים" : "New hourly reports loaded");
+            const raw = await res.text();
+            const prefix = "window.DEFENSE_BRIEF_FEED = ";
+            if (raw.includes(prefix)) {
+              const jsonStr = raw.split(prefix)[1].trim().replace(/;$/, "").trim();
+              const fresh = JSON.parse(jsonStr);
+              if (fresh && fresh.digests) {
+                const prevTop = sortedDates[0];
+                feed = fresh;
+                rebuildTimelineFromFeed();
+                render();
+                if (manual) {
+                  toast(state.lang === "he" ? "הפיד מעודכן לזמן אמת" : "Feed is up to date");
+                } else if (prevTop && sortedDates[0] !== prevTop) {
+                  toast(state.lang === "he" ? "נוספו דיווחים שעתיים חדשים" : "New hourly reports loaded");
+                }
+                return;
               }
-              return;
             }
           }
         } catch (e) {}
