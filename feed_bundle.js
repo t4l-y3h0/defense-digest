@@ -1,6 +1,7 @@
 window.DEFENSE_BRIEF_FEED = {
- "updated_at": "2026-11-28-1800",
+ "updated_at": "2026-11-28-2200",
  "dates": [
+  "2026-11-28-2200",
   "2026-11-28-1800",
   "2026-11-28",
   "2026-11-28-1130",
@@ -72,6 +73,543 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-10-31"
  ],
  "digests": {
+  "2026-11-28-2200": {
+   "date": "2026-11-28",
+   "slot": "2200",
+   "wstart": "2026-11-28T16:26:00Z",
+   "wend": "2026-11-28T17:07:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel and the U.S. conclude 'Black Sands,' the first joint advanced C-UAS trial held in Israel featuring over 20 systems.",
+      "India advances a USD 1.62 billion plan to acquire 76 utility helicopters for its Navy and Coast Guard.",
+      "China unveils the W8000, its largest autonomous cargo drone to date with an 8-ton payload capacity.",
+      "Saab secures a contract to supply Giraffe 1X multi-mission radars to the Ukrainian Ministry of Defence."
+     ],
+     "he": [
+      "ישראל וארה״ב סיכמו את 'בלק סנדס', הניסוי המשותף הראשון בישראל לפתרונות C-UAS מתקדמים בהשתתפות למעלה מ-20 מערכות.",
+      "הודו מקדמת תוכנית רכש בשווי 1.62 מיליארד דולר עבור 76 מסוקי תובלה עבור הצי ומשמר החופים שלה.",
+      "סין חשפה את ה-W8000, כטב״ם המטען האוטונומי הגדול ביותר שלה עד כה עם יכולת נשיאה של 8 טון.",
+      "חברת סאאב חתמה על חוזה לאספקת מכ״מי Giraffe 1X רב-משימתיים למשרד ההגנה האוקראיני."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Israel and U.S. Conduct First Joint 'Black Sands' C-UAS Trial in Israel",
+      "he": "ישראל וארה״ב ערכו את ניסוי 'בלק סנדס' המשותף הראשון בישראל ליירוט כטב״מים"
+     },
+     "s": {
+      "en": "The Israel Ministry of Defense (MAFAT) and the U.S. Department of Defense completed a large-scale trial of advanced drone interception solutions. The exercise featured 20 different systems testing multi-layered defense capabilities against evolving aerial threats.",
+      "he": "מפא״ת במשרד הביטחון ומשרד ההגנה האמריקני השלימו ניסוי רחב היקף בפתרונות יירוט כטב״מים מתקדמים. התרגיל כלל 20 מערכות שונות שבחנו יכולות הגנה רב-שכבתיות מול איומים אוויריים מתפתחים."
+     },
+     "what": {
+      "en": "The 'Black Sands' campaign was held for the first time in Israel, serving as a technological trial for advanced interception technologies. It involved the integration of various sensors and effectors to counter drone swarms and high-speed UAVs in complex environments. The trial aimed to synchronize Israeli and American operational doctrines for short-range air defense.",
+      "he": "קמפיין 'בלק סנדס' נערך לראשונה בישראל ושימש כניסוי טכנולוגי לטכנולוגיות יירוט מתקדמות. הוא כלל שילוב של חיישנים ואמצעי תקיפה שונים להתמודדות עם נחילי כטב״מים וכטב״מים מהירים בסביבות מורכבות. הניסוי נועד לסנכרן את דוקטרינות ההפעלה הישראליות והאמריקניות להגנה אווירית לטווח קצר."
+     },
+     "figs": {
+      "seller": "Joint Development",
+      "buyer": "Israel/USA",
+      "item": "C-UAS Interception Solutions",
+      "val": "N/A",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-26",
+      "en": "seller: Joint Development · buyer: Israel/USA · item: C-UAS Interception Solutions · deal_date: 2026-11-26 · rep_date: 2026-11-26",
+      "he": "seller: Joint Development · buyer: Israel/USA · item: C-UAS Interception Solutions · deal_date: 2026-11-26 · rep_date: 2026-11-26"
+     },
+     "why": {
+      "en": "This trial underscores the deepening technological alliance between Israel and the U.S. in the face of Iranian-led drone proliferation. It validates new AI-driven detection and kinetic/non-kinetic interception methods.",
+      "he": "ניסוי זה מדגיש את העמקת הברית הטכנולוגית בין ישראל לארה״ב מול תפוצת הכטב״מים בהובלת איראן. הוא מתקף שיטות גילוי מבוססות בינה מלאכותית ושיטות יירוט קינטיות ולא-קינטיות חדשות."
+     },
+     "israel": {
+      "en": "The trial was hosted in Israel and led by MAFAT, showcasing Israeli leadership in the C-UAS domain and its role as a primary testing ground for allied defense tech.",
+      "he": "הניסוי נערך בישראל ונוהל על ידי מפא״ת, מה שמציג את המנהיגות הישראלית בתחום ה-C-UAS ואת תפקידה כשדה ניסויים מרכזי לטכנולוגיות הגנה של בעלות הברית."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/for-the-first-time-in-israel-and-with-20-participating-systems-israel-and-the-u-s-conduct-joint-trial-of-advanced-interception-solutions-against-drone-threats"
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Israel-Black-Sands-reduced.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Leadership",
+     "typeHe": "מינוי פיקודי",
+     "h": {
+      "en": "Lt. Gen. Heico Hübner Appointed New Inspector of the German Army",
+      "he": "לוטננט גנרל הייקו הובנר מונה למפקד זרוע היבשה החדש של גרמניה"
+     },
+     "s": {
+      "en": "German Defense Minister Boris Pistorius has selected Lt. Gen. Heico Hübner to succeed Lt. Gen. Christian Freuding as the Inspector of the Army. Hübner currently serves as the Deputy Inspector and will take over in February 2027.",
+      "he": "שר ההגנה הגרמני בוריס פיסטוריוס בחר בלוטננט גנרל הייקו הובנר לרשת את לוטננט גנרל כריסטיאן פרוידינג כמפקד זרוע היבשה. הובנר מכהן כיום כסגן המפקד וייכנס לתפקידו בפברואר 2027."
+     },
+     "what": {
+      "en": "The leadership change comes as Germany continues its 'Zeitenwende' military modernization. Hübner will oversee the integration of new armored capabilities and the restructuring of land forces for high-intensity European defense.",
+      "he": "שינוי ההנהגה מגיע בעוד גרמניה ממשיכה במודרניזציה הצבאית של ה-'Zeitenwende'. הובנר יפקח על שילוב יכולות משוריינות חדשות וארגון מחדש של כוחות היבשה להגנה אירופית בעצימות גבוהה."
+     },
+     "figs": {
+      "item": "Inspector of the Army",
+      "rep_date": "2026-11-27",
+      "en": "item: Inspector of the Army · rep_date: 2026-11-27",
+      "he": "item: Inspector of the Army · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Hübner's appointment ensures continuity in the German Army's transition toward a more combat-ready force capable of leading NATO's eastern flank defense.",
+      "he": "מינויו של הובנר מבטיח המשכיות במעבר של צבא גרמניה לכוח מוכן יותר ללחימה המסוגל להוביל את הגנת האגף המזרחי של נאט״ו."
+     },
+     "israel": {
+      "en": "The German Army is a major operator of Israeli defense technology, including the Trophy APS and Heron TP drones; Hübner will oversee the continued integration of these systems.",
+      "he": "צבא גרמניה הוא מפעיל מרכזי של טכנולוגיית הגנה ישראלית, כולל מערכת 'מעיל רוח' וכטב״מי 'איתן' (Heron TP); הובנר יפקח על המשך השילוב של מערכות אלו."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/generalleutnant-heico-huebner-wird-neuer-inspekteur-des-deutschen-heeres/"
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Heiko-Huebner_Bild_Bundeswehr.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Helicopters",
+     "typeHe": "מסוקים",
+     "h": {
+      "en": "India Considers USD 1.62 Billion Plan for 76 Navy and Coast Guard Helicopters",
+      "he": "הודו בוחנת תוכנית בשווי 1.62 מיליארד דולר לרכש 76 מסוקים לצי ולמשמר החופים"
+     },
+     "s": {
+      "en": "The Indian Ministry of Defence is evaluating a proposal to acquire 76 utility helicopters to bolster maritime surveillance and search-and-rescue capabilities. The program is estimated at approximately Rs150 billion.",
+      "he": "משרד ההגנה ההודי בוחן הצעה לרכישת 76 מסוקי תובלה לחיזוק יכולות הסיור הימי והחיפוש והצלה. התוכנית מוערכת בכ-150 מיליארד רופי."
+     },
+     "what": {
+      "en": "The acquisition aims to replace aging fleets and fill critical gaps in the Indian Navy and Coast Guard's rotary-wing capacity. The helicopters will be used for utility roles, including transport, medical evacuation, and maritime patrol.",
+      "he": "הרכש נועד להחליף ציים מתיישנים ולמלא פערים קריטיים בקיבולת המסוקים של הצי ההודי ומשמר החופים. המסוקים ישמשו למשימות תובלה, פינוי רפואי וסיור ימי."
+     },
+     "figs": {
+      "buyer": "Indian Navy/Coast Guard",
+      "item": "Utility Helicopters",
+      "val": "USD 1.62bn",
+      "rep_date": "2026-11-24",
+      "en": "buyer: Indian Navy/Coast Guard · item: Utility Helicopters · val: USD 1.62bn · rep_date: 2026-11-24",
+      "he": "buyer: Indian Navy/Coast Guard · item: Utility Helicopters · val: USD 1.62bn · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "This move is part of India's broader effort to modernize its maritime forces amid increasing regional naval competition in the Indian Ocean.",
+      "he": "מהלך זה הוא חלק מהמאמץ הרחב של הודו למודרניזציה של כוחותיה הימיים על רקע התחרות הימית האזורית הגוברת באוקיינוס ההודי."
+     },
+     "israel": {
+      "en": "Israeli defense firms frequently provide advanced avionics, EW suites, and sensors for Indian helicopter platforms, presenting a significant opportunity for industry participation.",
+      "he": "חברות ביטחוניות ישראליות מספקות לעיתים קרובות מערכות אוויוניקה, לוחמה אלקטרונית וחיישנים מתקדמים לפלטפורמות מסוקים הודיות, מה שמהווה הזדמנות משמעותית להשתתפות התעשייה."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/indian-navy-helicopters-coast-guard/"
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/Indian-Navy-6.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "Ukraine Orders Saab Giraffe 1X Radars for Air Defense",
+      "he": "אוקראינה הזמינה מכ״מי Giraffe 1X מחברת סאאב לחיזוק ההגנה האווירית"
+     },
+     "s": {
+      "en": "Saab has signed a contract with the Ukrainian Ministry of Defence for the delivery of Giraffe 1X multi-mission radars. The systems will enhance Ukraine's ability to detect and track drones, missiles, and aircraft.",
+      "he": "חברת סאאב חתמה על חוזה עם משרד ההגנה האוקראיני לאספקת מכ״מי Giraffe 1X רב-משימתיים. המערכות ישפרו את יכולתה של אוקראינה לגלות ולעקוב אחר כטב״מים, טילים ומטוסים."
+     },
+     "what": {
+      "en": "The Giraffe 1X is a lightweight, high-performance 3D radar designed for short-range air defense and C-UAS missions. It can be deployed on mobile platforms or fixed sites to provide continuous situational awareness.",
+      "he": "ה-Giraffe 1X הוא מכ״ם תלת-ממדי קל משקל ובעל ביצועים גבוהים המיועד להגנה אווירית לטווח קצר ומשימות C-UAS. ניתן לפרוס אותו על פלטפורמות ניידות או באתרים קבועים כדי לספק מודעות מצבית רציפה."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine MoD",
+      "item": "Giraffe 1X Radar",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Saab · buyer: Ukraine MoD · item: Giraffe 1X Radar · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Saab · buyer: Ukraine MoD · item: Giraffe 1X Radar · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The acquisition addresses Ukraine's urgent need for persistent low-altitude surveillance to counter Russian loitering munitions and cruise missiles.",
+      "he": "הרכש נותן מענה לצורך הדחוף של אוקראינה במעקב רציף בגובה נמוך כדי להתמודד עם חימושים משוטטים וטילי שיוט רוסיים."
+     },
+     "israel": {
+      "en": "Saab's Giraffe series competes globally with Israeli radars like the ELM-2106; the deployment in Ukraine provides critical performance data for Western radar tech against Iranian-designed threats.",
+      "he": "סדרת ה-Giraffe של סאאב מתחרה בעולם במכ״מים ישראליים כמו ה-ELM-2106; הפריסה באוקראינה מספקת נתוני ביצועים קריטיים לטכנולוגיית מכ״ם מערבית מול איומים בעיצוב איראני."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-receives-order-from-ukraine-for-giraffe-1x"
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Saab-Giraffe-1X-Ukraine.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Cargo Drone",
+     "typeHe": "כטב״ם מטען",
+     "h": {
+      "en": "China Unveils W8000: World's Largest Cargo Drone with 8-Ton Capacity",
+      "he": "סין חשפה את ה-W8000: כטב״ם המטען הגדול בעולם עם קיבולת של 8 טון"
+     },
+     "s": {
+      "en": "Air White Whale has introduced the W8000, its largest autonomous cargo aircraft designed to haul up to eight tons of freight. The drone aims to revolutionize autonomous logistics and military airlift.",
+      "he": "חברת Air White Whale הציגה את ה-W8000, מטוס המטען האוטונומי הגדול ביותר שלה המיועד להובלת עד שמונה טון מטען. הכטב״ם נועד לחולל מהפכה בלוגיסטיקה אוטונומית ובתובלה אווירית צבאית."
+     },
+     "what": {
+      "en": "The W8000 features a large internal bay and advanced autonomous flight control systems. It is part of China's broader push into heavy-lift uncrewed systems for both commercial and strategic military applications.",
+      "he": "ה-W8000 כולל תא פנימי גדול ומערכות בקרת טיסה אוטונומיות מתקדמות. הוא חלק מהדחיפה הרחבה של סין למערכות בלתי מאוישות למשא כבד ליישומים מסחריים ואסטרטגיים-צבאיים כאחד."
+     },
+     "figs": {
+      "seller": "Air White Whale",
+      "item": "W8000 Cargo Drone",
+      "val": "8-ton capacity",
+      "rep_date": "2026-11-25",
+      "en": "seller: Air White Whale · item: W8000 Cargo Drone · val: 8-ton capacity · rep_date: 2026-11-25",
+      "he": "seller: Air White Whale · item: W8000 Cargo Drone · val: 8-ton capacity · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "The development of heavy-lift cargo drones reduces reliance on manned transport and enables rapid logistics in contested or remote environments.",
+      "he": "פיתוח כטב״מי מטען למשא כבד מפחית את ההסתמכות על תובלה מאוישת ומאפשר לוגיסטיקה מהירה בסביבות מאוימות או מרוחקות."
+     },
+     "israel": {
+      "en": "China's progress in autonomous heavy-lift systems challenges the logistics superiority of Western forces and mirrors Israeli interests in uncrewed supply chain technologies.",
+      "he": "התקדמותה של סין במערכות אוטונומיות למשא כבד מאתגרת את העליונות הלוגיסטית של כוחות המערב ומשקפת את האינטרסים הישראליים בטכנולוגיות שרשרת אספקה בלתי מאוישת."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Cargo-Drone-China.jpg?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ID",
+     "countryHe": "אינדונזיה",
+     "type": "USV",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
+      "he": "הצי האינדונזי קלט כלי שיט בלתי מאויש מהיר חמוש בטילים"
+     },
+     "s": {
+      "en": "North Sea Boats has delivered the KSR X33, a high-speed uncrewed surface vessel capable of reaching 58 knots, to the Indonesian Navy. Commissioned as Patkamla Geledek, it is designed for coastal defense and missile strikes.",
+      "he": "חברת North Sea Boats מסרה לצי האינדונזי את ה-KSR X33, כלי שיט בלתי מאויש מהיר המסוגל להגיע ל-58 קשר. הכלי, שזכה לשם Patkamla Geledek, מיועד להגנת חופים ותקיפות טילים."
+     },
+     "what": {
+      "en": "The KSR X33 is a stealth-optimized USV equipped with precision-guided missiles. It provides the Indonesian Navy with a low-observable, high-speed platform for intercepting maritime threats and conducting rapid response missions.",
+      "he": "ה-KSR X33 הוא כשב״ם מותאם לחתימה נמוכה המצויד בטילים מונחים מדויקים. הוא מספק לצי האינדונזי פלטפורמה מהירה וקשה לגילוי ליירוט איומים ימיים וביצוע משימות תגובה מהירה."
+     },
+     "figs": {
+      "seller": "North Sea Boats",
+      "buyer": "Indonesian Navy",
+      "item": "KSR X33 USV",
+      "rep_date": "2026-11-26",
+      "en": "seller: North Sea Boats · buyer: Indonesian Navy · item: KSR X33 USV · rep_date: 2026-11-26",
+      "he": "seller: North Sea Boats · buyer: Indonesian Navy · item: KSR X33 USV · rep_date: 2026-11-26"
+     },
+     "why": {
+      "en": "The introduction of missile-capable USVs marks a shift toward distributed maritime operations and uncrewed strike capabilities in Southeast Asia.",
+      "he": "הכנסת כשב״מים חמושים בטילים מסמנת מעבר לעבר מבצעים ימיים מבוזרים ויכולות תקיפה בלתי מאוישות בדרום-מזרח אסיה."
+     },
+     "israel": {
+      "en": "The proliferation of high-speed strike USVs aligns with naval trends pioneered by Israeli companies like Elbit (Seagull) and Rafael (Protector).",
+      "he": "תפוצת כשב״מי תקיפה מהירים תואמת את המגמות הימיות שחלוצותיהן הן חברות ישראליות כמו אלביט (Seagull) ורפאל (Protector)."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/KSR-X33-Patkamla-Geledek-during-a-sea-trial.-North-Sea-Boats-picture.png",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missiles",
+     "typeHe": "טילים",
+     "h": {
+      "en": "Raytheon Awarded US Navy Contract for SLCM-N Nuclear Cruise Missile",
+      "he": "ריית׳און זכתה בחוזה של הצי האמריקני עבור טיל שיוט גרעיני SLCM-N"
+     },
+     "s": {
+      "en": "Raytheon has received a contract from the U.S. Navy to advance the development of the Sea-Launched Cruise Missile-Nuclear (SLCM-N). The program aims to provide a sub-strategic nuclear option for naval platforms.",
+      "he": "חברת ריית׳און קיבלה חוזה מהצי האמריקני לקידום פיתוח טיל שיוט גרעיני המשוגר מהים (SLCM-N). התוכנית נועדה לספק אופציה גרעינית תת-אסטרטגית לפלטפורמות ימיות."
+     },
+     "what": {
+      "en": "The contract focuses on the design and maturation of the SLCM-N system, which is intended to be launched from attack submarines and surface ships. It represents a key component of the U.S. nuclear triad modernization.",
+      "he": "החוזה מתמקד בתכנון והבשלת מערכת ה-SLCM-N, המיועדת לשיגור מצוללות תקיפה וספינות שטח. היא מהווה מרכיב מרכזי במודרניזציה של השילוש הגרעיני של ארה״ב."
+     },
+     "figs": {
+      "seller": "Raytheon",
+      "buyer": "US Navy",
+      "item": "SLCM-N Development",
+      "rep_date": "2026-11-25",
+      "en": "seller: Raytheon · buyer: US Navy · item: SLCM-N Development · rep_date: 2026-11-25",
+      "he": "seller: Raytheon · buyer: US Navy · item: SLCM-N Development · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "The SLCM-N is designed to deter regional aggression by providing a flexible, low-yield nuclear response capability that does not rely on strategic bombers or ICBMs.",
+      "he": "ה-SLCM-N נועד להרתיע תוקפנות אזורית על ידי מתן יכולת תגובה גרעינית גמישה ובעלת עוצמה נמוכה שאינה מסתמכת על מפציצים אסטרטגיים או טילים בליסטיים בין-יבשתיים."
+     },
+     "israel": {
+      "en": "U.S. strategic deterrence capabilities, including sea-based nuclear options, are fundamental to the regional security architecture that supports Israeli national security.",
+      "he": "יכולות ההרתעה האסטרטגיות של ארה״ב, כולל אופציות גרעיניות מבוססות ים, הן יסודיות לארכיטקטורת הביטחון האזורית התומכת בביטחון הלאומי של ישראל."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/raytheon-us-navy-nuclear-missile/"
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/US-Navy-SLCM-N.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Conflict",
+     "typeHe": "לחימה",
+     "h": {
+      "en": "Russian Missile and Drone Strikes Target Kharkiv and Bila Tserkva",
+      "he": "תקיפות טילים וכטב״מים רוסיות פגעו בחארקוב ובבילה צרקווה"
+     },
+     "s": {
+      "en": "Russian forces launched a missile strike on Kharkiv's Osnovianskyi district and a drone attack on Bila Tserkva, injuring three civilians and damaging energy infrastructure.",
+      "he": "כוחות רוסיים פתחו במתקפת טילים על רובע אוסנוביאנסקי בחארקוב ובמתקפת כטב״מים על בילה צרקווה, פצעו שלושה אזרחים וגרמו נזק לתשתיות אנרגיה."
+     },
+     "what": {
+      "en": "The strikes occurred on the morning of November 28, continuing Russia's campaign against Ukrainian urban centers and power grids using a mix of ballistic missiles and loitering munitions.",
+      "he": "התקיפות התרחשו בבוקר ה-28 בנובמבר, כהמשך למערכה הרוסית נגד מרכזים עירוניים ורשתות חשמל אוקראיניות תוך שימוש בשילוב של טילים בליסטיים וחימושים משוטטים."
+     },
+     "why": {
+      "en": "Persistent strikes on energy infrastructure aim to degrade Ukrainian resilience during the winter months.",
+      "he": "תקיפות מתמשכות על תשתיות אנרגיה נועדו לפגוע בחוסן האוקראיני במהלך חודשי החורף."
+     },
+     "israel": {
+      "en": "Israel monitors these engagement patterns to analyze the effectiveness of multi-layered air defense against combined missile and drone salvos.",
+      "he": "ישראל עוקבת אחר דפוסי תקיפה אלו כדי לנתח את היעילות של הגנה אווירית רב-שכבתית מול מטחים משולבים של טילים וכטב״מים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189500-russian-forces-launch-missile-strike-on-kharkiv.html"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769278340-327.jpg",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים מרכזיים כמפורט במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 1 briefly noted.",
+     "Country focus: Germany (B1), India (B2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (B1), הודו (B2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of AI-native battle management in joint U.S.-Israeli C-UAS trials.",
+     "German Army leadership transition under Lt. Gen. Heico Hübner starting Feb 2027.",
+     "U.S. Navy SLCM-N development milestones and congressional funding debates.",
+     "Proliferation of high-speed, missile-capable USVs in Southeast Asian maritime disputes."
+    ],
+    "he": [
+     "שילוב ניהול קרב מבוסס בינה מלאכותית בניסויי C-UAS משותפים לארה״ב וישראל.",
+     "מעבר הנהגת צבא גרמניה תחת לוטננט גנרל הייקו הובנר החל מפברואר 2027.",
+     "אבני דרך בפיתוח ה-SLCM-N של הצי האמריקני ודיוני תקציב בקונגרס.",
+     "תפוצת כשב״מי תקיפה מהירים חמושים בטילים בסכסוכים ימיים בדרום-מזרח אסיה."
+    ]
+   },
+   "edition_key": "2026-11-28-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Israel-Black-Sands-reduced.jpg",
+     "outlet": "edrmagazine.eu",
+     "caption_en": "Israel and U.S. Conduct First Joint 'Black Sands' C-UAS Trial in Israel",
+     "caption_he": "ישראל וארה״ב ערכו את ניסוי 'בלק סנדס' המשותף הראשון בישראל ליירוט כטב״מים",
+     "credit_en": "Photo via edrmagazine.eu",
+     "credit_he": "תמונה דרך edrmagazine.eu",
+     "local_src": "img/2026-11-28-2200/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Heiko-Huebner_Bild_Bundeswehr.jpeg",
+     "outlet": "hartpunkt.de",
+     "caption_en": "Lt. Gen. Heico Hübner Appointed New Inspector of the German Army",
+     "caption_he": "לוטננט גנרל הייקו הובנר מונה למפקד זרוע היבשה החדש של גרמניה",
+     "credit_en": "Photo via hartpunkt.de",
+     "credit_he": "תמונה דרך hartpunkt.de",
+     "local_src": "img/2026-11-28-2200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/Indian-Navy-6.jpg",
+     "outlet": "naval-technology.com",
+     "caption_en": "India Considers USD 1.62 Billion Plan for 76 Navy and Coast Guard Helicopters",
+     "caption_he": "הודו בוחנת תוכנית בשווי 1.62 מיליארד דולר לרכש 76 מסוקים לצי ולמשמר החופים",
+     "credit_en": "Photo via naval-technology.com",
+     "credit_he": "תמונה דרך naval-technology.com",
+     "local_src": "img/2026-11-28-2200/B2.jpg"
+    },
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Saab-Giraffe-1X-Ukraine.jpg",
+     "outlet": "edrmagazine.eu",
+     "caption_en": "Ukraine Orders Saab Giraffe 1X Radars for Air Defense",
+     "caption_he": "אוקראינה הזמינה מכ״מי Giraffe 1X מחברת סאאב לחיזוק ההגנה האווירית",
+     "credit_en": "Photo via edrmagazine.eu",
+     "credit_he": "תמונה דרך edrmagazine.eu",
+     "local_src": "img/2026-11-28-2200/A2.jpg"
+    },
+    "B3": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Cargo-Drone-China.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "China Unveils W8000: World's Largest Cargo Drone with 8-Ton Capacity",
+     "caption_he": "סין חשפה את ה-W8000: כטב״ם המטען הגדול בעולם עם קיבולת של 8 טון",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-28-2200/B3.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/KSR-X33-Patkamla-Geledek-during-a-sea-trial.-North-Sea-Boats-picture.png",
+     "outlet": "navalnews.com",
+     "caption_en": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
+     "caption_he": "הצי האינדונזי קלט כלי שיט בלתי מאויש מהיר חמוש בטילים",
+     "credit_en": "Photo via navalnews.com",
+     "credit_he": "תמונה דרך navalnews.com",
+     "local_src": "img/2026-11-28-2200/D1.jpg"
+    },
+    "C1": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/US-Navy-SLCM-N.jpg",
+     "outlet": "naval-technology.com",
+     "caption_en": "Raytheon Awarded US Navy Contract for SLCM-N Nuclear Cruise Missile",
+     "caption_he": "ריית׳און זכתה בחוזה של הצי האמריקני עבור טיל שיוט גרעיני SLCM-N",
+     "credit_en": "Photo via naval-technology.com",
+     "credit_he": "תמונה דרך naval-technology.com",
+     "local_src": "img/2026-11-28-2200/C1.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769278340-327.jpg",
+     "outlet": "static.ukrinform.com",
+     "caption_en": "Russian Missile and Drone Strikes Target Kharkiv and Bila Tserkva",
+     "caption_he": "תקיפות טילים וכטב״מים רוסיות פגעו בחארקוב ובבילה צרקווה",
+     "credit_en": "Photo via static.ukrinform.com",
+     "credit_he": "תמונה דרך static.ukrinform.com",
+     "local_src": "img/2026-11-28-2200/A3.jpg"
+    }
+   }
+  },
   "2026-11-28-1800": {
    "date": "2026-11-28",
    "slot": "1800",
