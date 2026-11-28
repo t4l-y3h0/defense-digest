@@ -822,12 +822,12 @@
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-editorial-v5') caches.delete(k);
+            if (k !== 'defense-pulse-editorial-v6') caches.delete(k);
           });
         }).catch(() => {});
       }
       if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-        navigator.serviceWorker.register('./sw.js?v=5').then((reg) => reg.update()).catch(() => {});
+        navigator.serviceWorker.register('./sw.js?v=6').then((reg) => reg.update()).catch(() => {});
       }
 
       let feed = window.DEFENSE_BRIEF_FEED || { dates: [], digests: {}, updated_at: "" };
@@ -1346,6 +1346,7 @@
       // ========================================================================
       let leafletMap = null;
       let leafletTileLayer = null;
+      let leafletLabelsLayer = null;
       let leafletMarkersLayer = null;
 
       const GEO_LOOKUP = [
@@ -1424,16 +1425,24 @@
         all: { center: [31.0, 28.0], zoom: 2 }
       };
 
-      function getTileUrlForScheme() {
+      function getTileUrlsForScheme() {
         const isDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
         return isDark
-          ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-          : "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
+          ? {
+              base: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+              labels: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}"
+            }
+          : {
+              base: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+              labels: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}"
+            };
       }
 
       if (window.matchMedia) {
         window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
-          if (leafletTileLayer) leafletTileLayer.setUrl(getTileUrlForScheme());
+          const urls = getTileUrlsForScheme();
+          if (leafletTileLayer) leafletTileLayer.setUrl(urls.base);
+          if (leafletLabelsLayer) leafletLabelsLayer.setUrl(urls.labels);
         });
       }
 
@@ -1531,10 +1540,14 @@
           worldCopyJump: true
         });
 
-        leafletTileLayer = L.tileLayer(getTileUrlForScheme(), {
-          subdomains: "abcd",
-          maxZoom: 19,
-          attribution: "&copy; OpenStreetMap &copy; CARTO"
+        const tileUrls = getTileUrlsForScheme();
+        leafletTileLayer = L.tileLayer(tileUrls.base, {
+          maxZoom: 16,
+          attribution: "Tiles &copy; Esri"
+        }).addTo(leafletMap);
+        leafletLabelsLayer = L.tileLayer(tileUrls.labels, {
+          maxZoom: 16,
+          pane: "overlayPane"
         }).addTo(leafletMap);
 
         leafletMarkersLayer = L.layerGroup().addTo(leafletMap);
