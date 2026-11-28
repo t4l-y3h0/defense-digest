@@ -18,6 +18,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 
   <style>
     :root {
@@ -77,7 +79,7 @@
     header.apple-header {
       max-inline-size: 720px;
       margin-inline: auto;
-      padding-top: calc(max(14px, env(safe-area-inset-top, 0px)) + 8px);
+      padding-top: calc(max(36px, env(safe-area-inset-top, 0px)) + 10px);
       padding-inline: 20px;
       padding-bottom: 8px;
     }
@@ -500,7 +502,7 @@
       color: var(--crimson);
     }
 
-    /* Clean Tactical Map View */
+    /* Real Interactive Geographic World Map View */
     .map-card-container {
       background: var(--surface);
       border-radius: var(--radius-card);
@@ -512,18 +514,71 @@
       display: flex;
       gap: 6px;
       overflow-x: auto;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-bottom: 0.5px solid var(--hairline);
       scrollbar-width: none;
     }
+    .map-regions-bar::-webkit-scrollbar { display: none; }
     .map-stage-box {
       width: 100%;
-      height: 390px;
-      background: #09101d;
+      height: 410px;
+      background: #0d1117;
       position: relative;
+      z-index: 1;
+      direction: ltr;
+    }
+    .leaflet-container {
+      font-family: var(--font-ios) !important;
+      background: #0d1117 !important;
+    }
+    @media (prefers-color-scheme: light) {
+      .map-stage-box, .leaflet-container { background: #dce6f2 !important; }
+    }
+    .leaflet-control-attribution {
+      font-size: 9px !important;
+      background: rgba(0, 0, 0, 0.45) !important;
+      color: rgba(255, 255, 255, 0.7) !important;
+      border-radius: 6px 0 0 0 !important;
+      padding: 1px 6px !important;
+    }
+    .leaflet-control-attribution a { color: rgba(255, 255, 255, 0.85) !important; }
+    .pulse-map-pin {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .pulse-pin-core {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .pulse-pin-core.selected {
+      width: 20px;
+      height: 20px;
+      border-width: 3px;
+      box-shadow: 0 0 0 5px rgba(250, 45, 72, 0.35), 0 4px 14px rgba(0, 0, 0, 0.65);
+      z-index: 900;
+    }
+    .pulse-pin-ring {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid #ff375f;
+      animation: mapPinRadar 2.1s infinite ease-out;
+      pointer-events: none;
+    }
+    @keyframes mapPinRadar {
+      0% { transform: scale(0.55); opacity: 0.9; }
+      100% { transform: scale(1.55); opacity: 0; }
     }
     .map-drawer-box {
       padding: 16px 18px;
+      border-top: 0.5px solid var(--hairline);
     }
 
     /* Active Filter Pill Strip */
@@ -763,16 +818,16 @@
   <script src="./feed_bundle.js"></script>
   <script>
     (function () {
-      // Purge any legacy v2 Service Worker caches on iPhone Safari immediately
+      // Purge any legacy Service Worker caches on iPhone Safari immediately
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-editorial-v4') caches.delete(k);
+            if (k !== 'defense-pulse-editorial-v5') caches.delete(k);
           });
         }).catch(() => {});
       }
       if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-        navigator.serviceWorker.register('./sw.js?v=4').then((reg) => reg.update()).catch(() => {});
+        navigator.serviceWorker.register('./sw.js?v=5').then((reg) => reg.update()).catch(() => {});
       }
 
       let feed = window.DEFENSE_BRIEF_FEED || { dates: [], digests: {}, updated_at: "" };
@@ -1286,57 +1341,247 @@
         document.getElementById("bluf-sheet").classList.add("open");
       };
 
-      // Map Rendering
-      function renderMapView(he) {
-        const items = globalTimeline.slice(0, 60);
-        if (!state.selectedMapUid && items.length) state.selectedMapUid = items[0]._uid;
-        const bounds = {
-          all: [-135, 155, -45, 70],
-          mideast: [24, 62, 12, 43],
-          europe: [-12, 45, 34, 68],
-          indopac: [65, 148, -10, 48]
-        }[state.mapRegion] || [-135, 155, -45, 70];
+      // ========================================================================
+      // REAL INTERACTIVE GEOGRAPHIC WORLD MAP (Leaflet + Retina CARTO Tiles)
+      // ========================================================================
+      let leafletMap = null;
+      let leafletTileLayer = null;
+      let leafletMarkersLayer = null;
 
-        const pins = items.map(it => {
-          const g = it.geo || { lat: 31.89, lng: 34.81 };
-          const x = Math.max(24, Math.min(976, ((g.lng - bounds[0]) / (bounds[1] - bounds[0])) * 1000));
-          const y = Math.max(24, Math.min(476, ((bounds[3] - g.lat) / (bounds[3] - bounds[2])) * 500));
-          const sel = state.selectedMapUid === it._uid;
-          const col = it.priority === "high" ? "#ff375f" : "#0a84ff";
-          return `<circle cx="${x}" cy="${y}" r="${sel ? 8 : 5}" fill="${col}" stroke="#fff" stroke-width="${sel ? 2.5 : 1.2}" style="cursor:pointer" onclick="window.pickMapPin('${it._uid}')" />`;
-        }).join("");
+      const GEO_LOOKUP = [
+        [/צפון|גליל|חיפה|northern israel|galilee|haifa/i, 32.92, 35.30],
+        [/נגב|דרום|נבטים|אילת|negev|nevatim|eilat/i, 31.18, 34.88],
+        [/פלמחים|palmachim/i, 31.93, 34.73],
+        [/ים סוף|הים האדום|תימן|חות׳ים|חות'ים|red sea|yemen|houthi/i, 15.55, 42.85],
+        [/הים השחור|קרים|black sea|crimea/i, 44.55, 33.52],
+        [/קייב|אוקראינה|חרקוב|ukraine|kyiv|kharkiv/i, 50.45, 30.52],
+        [/הולצדורף|ברלין|גרמניה|בונדסווהר|holzdorf|berlin|germany|bundeswehr/i, 51.77, 13.17],
+        [/אודישה|ניו דלהי|הודו|odisha|new delhi|india|drdo/i, 28.61, 77.21],
+        [/איחוד האמירויות|אבו דאבי|דובאי|\buae\b|abu dhabi|edge group/i, 24.45, 54.38],
+        [/אזרבייג'ן|אזרבייג׳ן|באקו|azerbaijan|baku/i, 40.41, 49.87],
+        [/סינגפור|singapore/i, 1.35, 103.82],
+        [/מרוקו|רבאט|morocco|rabat/i, 34.02, -6.84],
+        [/דרום קוריאה|סיאול|south korea|seoul|\brok\b/i, 37.56, 126.97],
+        [/צפון קוריאה|פיונגיאנג|north korea|pyongyang|dprk/i, 39.04, 125.76],
+        [/טייוואן|טאיפיי|taiwan|taipei/i, 25.03, 121.56],
+        [/ים סין הדרומי|south china sea/i, 16.05, 114.20],
+        [/סין|בייג'ינג|בייג׳ינג|china|beijing|pla\b/i, 39.90, 116.40],
+        [/רוסיה|מוסקבה|russia|moscow/i, 55.75, 37.62],
+        [/איראן|טהרן|iran|tehran|irgc/i, 35.69, 51.39],
+        [/טורקיה|אנקרה|turkey|ankara|baykar/i, 39.93, 32.86],
+        [/צרפת|פריז|france|paris/i, 48.85, 2.35],
+        [/בריטניה|לונדון|united kingdom|\buk\b|london/i, 51.50, -0.12],
+        [/פולין|ורשה|poland|warsaw/i, 52.23, 21.01],
+        [/יפן|טוקיו|japan|tokyo/i, 35.68, 139.69],
+        [/אוסטרליה|קנברה|australia|canberra/i, -35.28, 149.13],
+        [/שוודיה|שטוקהולם|sweden|stockholm|saab/i, 59.33, 18.07],
+        [/איטליה|רומא|italy|rome|leonardo/i, 41.90, 12.49],
+        [/נורווגיה|אוסלו|norway|oslo|kongsberg/i, 59.91, 10.75],
+        [/יוון|אתונה|greece|athens/i, 37.98, 23.73],
+        [/ערב הסעודית|סעודיה|ריאד|saudi|riyadh/i, 24.71, 46.67],
+        [/לבנון|ביירות|lebanon|beirut/i, 33.89, 35.50],
+        [/סוריה|דמשק|syria|damascus/i, 33.51, 36.29],
+        [/פנטגון|וושינגטון|ארה״ב|ארה"ב|ארצות הברית|united states|\busa\b|\bus\b|pentagon/i, 38.87, -77.05],
+        [/ישראל|צה״ל|צה"ל|רפאל|אלביט|תעשייה אווירית|israel|\bil\b|\bidf\b/i, 31.96, 34.93]
+      ];
 
-        const cur = globalTimeline.find(x => x._uid === state.selectedMapUid) || items[0];
-        return `
-          <div class="map-card-container">
-            <div class="map-regions-bar">
-              ${[["all", he ? "עולמי" : "Global"], ["mideast", he ? "המזרח התיכון" : "Middle East"], ["europe", he ? "אירופה" : "Europe"], ["indopac", he ? "אסיה" : "Indo-Pacific"]].map(([id, lbl]) =>
-                `<button type="button" class="topic-pill ${state.mapRegion === id ? 'active' : ''}" onclick="window.setMapReg('${id}')">${lbl}</button>`
-              ).join("")}
+      function hashJitter(uid) {
+        let h = 2166136261;
+        for (let i = 0; i < uid.length; i++) {
+          h ^= uid.charCodeAt(i);
+          h = Math.imul(h, 16777619);
+        }
+        const j1 = (((h >>> 0) % 1000) / 1000 - 0.5) * 0.22;
+        const j2 = ((((h >>> 10) % 1000) / 1000) - 0.5) * 0.22;
+        return [j1, j2];
+      }
+
+      function resolveStoryGeo(it) {
+        const textBlob = `${it.country || ""} ${it.countryHe || ""} ${(it.h && it.h.he) || ""} ${(it.h && it.h.en) || ""}`;
+        for (const [rx, baseLat, baseLng] of GEO_LOOKUP) {
+          if (rx.test(textBlob)) {
+            const [dLat, dLng] = hashJitter(it._uid);
+            // Keep coastal Israel pins strictly east of 34.82 so they never drift into the sea
+            let lng = baseLng + dLng;
+            if (baseLat > 31.0 && baseLat < 33.2 && baseLng > 34.6 && baseLng < 35.6) {
+              lng = Math.max(34.86, lng);
+            }
+            return { lat: baseLat + dLat, lng };
+          }
+        }
+        if (it.geo && typeof it.geo.lat === "number" && typeof it.geo.lng === "number") {
+          return { lat: it.geo.lat, lng: it.geo.lng };
+        }
+        const [dLat, dLng] = hashJitter(it._uid);
+        return { lat: 31.96 + dLat, lng: 34.95 + Math.abs(dLng) };
+      }
+
+      const MAP_VIEWPORTS = {
+        mideast: { center: [31.5, 36.2], zoom: 5 },
+        europe: { center: [50.2, 15.5], zoom: 4 },
+        indopac: { center: [25.0, 110.0], zoom: 3 },
+        americas: { center: [38.0, -92.0], zoom: 3 },
+        all: { center: [31.0, 28.0], zoom: 2 }
+      };
+
+      function getTileUrlForScheme() {
+        const isDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        return isDark
+          ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+          : "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
+      }
+
+      if (window.matchMedia) {
+        window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+          if (leafletTileLayer) leafletTileLayer.setUrl(getTileUrlForScheme());
+        });
+      }
+
+      function renderMapDrawerOnly() {
+        const drawer = document.getElementById("map-drawer-box");
+        if (!drawer) return;
+        const he = state.lang === "he";
+        const items = globalTimeline.slice(0, 75);
+        const cur = items.find(x => x._uid === state.selectedMapUid) || items[0];
+        if (!cur) {
+          drawer.innerHTML = "";
+          return;
+        }
+        const domNames = he
+          ? { air: "הגנה אווירית", aerial: "אווירי ו-CCA", strike: "תקיפה וטילים", naval: "זירה ימית" }
+          : { air: "Air Defense", aerial: "Aerial & CCA", strike: "Strike", naval: "Naval" };
+        drawer.innerHTML = `
+          <div class="mag-eyebrow">
+            <span>${esc(domNames[cur.domain] || cur.domain)} · ${esc(he ? cur.countryHe : cur.country)}</span>
+            <span class="mag-time">${formatShortTime(cur._wend, he)}</span>
+          </div>
+          <h3 class="mag-headline" style="font-size:1.08rem;">${esc(cur.h[state.lang])}</h3>
+          <p class="mag-summary" style="font-size:0.88rem;">${esc(cur.what[state.lang])}</p>
+          <div style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;">
+            <div style="display:flex;gap:8px;">
+              <button type="button" class="quiet-action-btn ai-accent" onclick="openAnalyst('${cur._uid}')">✦ Gemini Analyst</button>
+              <button type="button" class="quiet-action-btn" style="background:var(--surface-sec);color:var(--text);" onclick="jumpToStory('${cur._uid}')">${he ? "פתח כתבה מלאה ←" : "Full Report →"}</button>
             </div>
-            <div class="map-stage-box">
-              <svg viewBox="0 0 1000 500" style="width:100%;height:100%;display:block;" preserveAspectRatio="xMidYMid slice">
-                <path fill="#132036" stroke="rgba(255,255,255,0.12)" stroke-width="0.6" d="M70,90 L260,80 L290,190 L220,250 L140,230 Z M230,275 L315,305 L295,455 L235,435 Z M430,85 L575,75 L590,175 L445,185 Z M445,205 L585,205 L565,395 L465,375 Z M580,85 L885,90 L865,275 L605,260 Z M770,335 L895,335 L885,435 L765,425 Z" />
-                ${pins}
-              </svg>
-            </div>
-            ${cur ? `
-              <div class="map-drawer-box">
-                <div class="mag-eyebrow"><span>${esc(he ? cur.countryHe : cur.country)}</span><span class="mag-time">${formatShortTime(cur._wend, he)}</span></div>
-                <h3 class="mag-headline" style="font-size:1.08rem;">${esc(cur.h[state.lang])}</h3>
-                <p class="mag-summary" style="font-size:0.88rem;">${esc(cur.what[state.lang])}</p>
-                <div style="margin-top:10px;display:flex;gap:8px;">
-                  <button type="button" class="quiet-action-btn ai-accent" onclick="openAnalyst('${cur._uid}')">✦ Gemini Analyst</button>
-                  <button type="button" class="quiet-action-btn" onclick="jumpToStory('${cur._uid}')">${he ? "פתח כתבה ←" : "Read Story →"}</button>
-                </div>
-              </div>
-            ` : ""}
+            <button type="button" class="quiet-action-btn" onclick="shareCard('${cur._uid}')">↗</button>
           </div>
         `;
       }
 
-      window.setMapReg = function(r) { state.mapRegion = r; render(); };
-      window.pickMapPin = function(u) { state.selectedMapUid = u; render(); };
+      function refreshLeafletMarkers() {
+        if (!leafletMap || !leafletMarkersLayer) return;
+        leafletMarkersLayer.clearLayers();
+        const items = globalTimeline.slice(0, 75);
+        if (!state.selectedMapUid && items.length) state.selectedMapUid = items[0]._uid;
+
+        const domainColors = {
+          air: "#0a84ff",
+          aerial: "#30d158",
+          strike: "#ff375f",
+          naval: "#ff9f0a"
+        };
+
+        items.forEach((it) => {
+          const pt = resolveStoryGeo(it);
+          const isSel = state.selectedMapUid === it._uid;
+          const isHigh = it.priority === "high";
+          const color = isHigh ? "#ff375f" : (domainColors[it.domain] || "#0a84ff");
+          const size = isSel ? 28 : 22;
+
+          const icon = L.divIcon({
+            className: "custom-leaflet-div-icon",
+            html: `
+              <div class="pulse-map-pin" style="width:${size}px;height:${size}px;">
+                ${(isHigh || isSel) ? `<span class="pulse-pin-ring" style="border-color:${color};"></span>` : ""}
+                <span class="pulse-pin-core ${isSel ? 'selected' : ''}" style="background:${color};"></span>
+              </div>
+            `,
+            iconSize: [size, size],
+            iconAnchor: [size / 2, size / 2]
+          });
+
+          const marker = L.marker([pt.lat, pt.lng], { icon, zIndexOffset: isSel ? 1000 : (isHigh ? 400 : 100) });
+          marker.on("click", () => {
+            state.selectedMapUid = it._uid;
+            refreshLeafletMarkers();
+            renderMapDrawerOnly();
+            leafletMap.panTo([pt.lat, pt.lng], { animate: true, duration: 0.4 });
+          });
+          leafletMarkersLayer.addLayer(marker);
+        });
+      }
+
+      function mountInteractiveMap() {
+        const container = document.getElementById("live-leaflet-map");
+        if (!container || typeof L === "undefined") return;
+
+        if (leafletMap) {
+          leafletMap.remove();
+          leafletMap = null;
+        }
+
+        const regKey = state.mapRegion === "all" ? "mideast" : state.mapRegion;
+        const vp = MAP_VIEWPORTS[state.mapRegion] || MAP_VIEWPORTS.mideast;
+
+        leafletMap = L.map(container, {
+          center: vp.center,
+          zoom: vp.zoom,
+          minZoom: 2,
+          maxZoom: 12,
+          zoomControl: true,
+          worldCopyJump: true
+        });
+
+        leafletTileLayer = L.tileLayer(getTileUrlForScheme(), {
+          subdomains: "abcd",
+          maxZoom: 19,
+          attribution: "&copy; OpenStreetMap &copy; CARTO"
+        }).addTo(leafletMap);
+
+        leafletMarkersLayer = L.layerGroup().addTo(leafletMap);
+        refreshLeafletMarkers();
+        renderMapDrawerOnly();
+
+        setTimeout(() => {
+          if (leafletMap) leafletMap.invalidateSize();
+        }, 120);
+      }
+
+      function renderMapView(he) {
+        if (!state.mapRegionInitialized) {
+          state.mapRegion = "mideast";
+          state.mapRegionInitialized = true;
+        }
+        return `
+          <div class="map-card-container">
+            <div class="map-regions-bar">
+              ${[
+                ["mideast", he ? "ישראל והמזה״ת" : "Middle East"],
+                ["europe", he ? "אירופה" : "Europe"],
+                ["indopac", he ? "אסיה" : "Indo-Pacific"],
+                ["americas", he ? "ארה״ב" : "Americas"],
+                ["all", he ? "עולמי" : "World"]
+              ].map(([id, lbl]) =>
+                `<button type="button" class="topic-pill ${state.mapRegion === id ? 'active' : ''}" data-reg="${id}" onclick="window.setMapReg('${id}')">${lbl}</button>`
+              ).join("")}
+            </div>
+            <div class="map-stage-box" id="live-leaflet-map"></div>
+            <div class="map-drawer-box" id="map-drawer-box"></div>
+          </div>
+        `;
+      }
+
+      window.setMapReg = function(r) {
+        state.mapRegion = r;
+        document.querySelectorAll(".map-regions-bar .topic-pill").forEach(b => {
+          b.classList.toggle("active", b.getAttribute("data-reg") === r);
+        });
+        const vp = MAP_VIEWPORTS[r] || MAP_VIEWPORTS.all;
+        if (leafletMap) {
+          leafletMap.flyTo(vp.center, vp.zoom, { duration: 0.75 });
+        } else {
+          render();
+        }
+      };
 
       function renderBatch() {
         const stack = document.getElementById("cards-stack");
@@ -1459,10 +1704,18 @@
         document.getElementById("nav-lbl-profile").textContent = he ? "פרופיל" : "Following";
 
         const main = document.getElementById("app-main");
+        const pillsEl = document.getElementById("domain-pills");
+        if (pillsEl) pillsEl.style.display = state.tab === "map" ? "none" : "flex";
+
         if (state.tab === "map") {
           main.innerHTML = renderMapView(he);
+          mountInteractiveMap();
           renderMiniplayer();
           return;
+        }
+        if (leafletMap) {
+          leafletMap.remove();
+          leafletMap = null;
         }
 
         filteredCache = getFilteredItems();
