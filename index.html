@@ -5,941 +5,548 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="referrer" content="no-referrer" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)" />
-  <meta name="theme-color" content="#f9f9fb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Defense Tech Pulse" />
+  <meta name="apple-mobile-web-app-title" content="Defense Pulse" />
+  <link rel="apple-touch-icon" href="./img/brand_preview.jpg" />
+  <link rel="icon" type="image/jpeg" href="./img/brand_preview.jpg" />
   <link rel="manifest" href="./manifest.json" />
-  <title>Defense Tech Pulse — Real-Time Defense Technology Intelligence</title>
+  <title>Defense Pulse</title>
 
-  <!-- Google Fonts: Hebrew (Rubik) & Editorial English (Newsreader) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
       color-scheme: light dark;
-      /* Neo-Editorial Theme Tokens */
-      --bg: #f9f9fb;
-      --card: #ffffff;
-      --card-sec: #f3f4f7;
-      --card-highlight: rgba(0, 102, 204, 0.05);
-      --border: rgba(0, 0, 0, 0.08);
-      --border-subtle: rgba(0, 0, 0, 0.05);
-      --border-accent: #0066cc;
-      --text: #18191c;
-      --text-sec: #565961;
-      --text-ter: #8a8d98;
-      --accent: #0066cc;
-      --accent-rgb: 0, 102, 204;
-      --purple: #7c3aed;
-      --purple-rgb: 124, 58, 237;
-      --red: #d32f2f;
-      --amber: #d97706;
-      --green: #10b981;
-      --capsule-bg: rgba(26, 28, 33, 0.92);
-      --capsule-text: #ffffff;
-      --capsule-border: rgba(255, 255, 255, 0.18);
-      --radius: 18px;
-      --radius-sm: 10px;
-      --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-      --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.08);
-
-      /* Typography Stacks */
-      --font-serif: "Newsreader", Georgia, Cambria, serif;
-      --font-sans: "Segoe UI", "Rubik", -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Assistant", sans-serif;
-      --font-hebrew: "Segoe UI", "Rubik", "Segoe UI Variable", "Assistant", -apple-system, BlinkMacSystemFont, sans-serif;
+      /* Apple News+ Editorial Light Palette */
+      --bg: #f2f2f7;
+      --surface: #ffffff;
+      --surface-sec: #f2f2f7;
+      --surface-glass: rgba(249, 249, 251, 0.84);
+      --text: #111114;
+      --text-sec: #636369;
+      --text-ter: #8e8e93;
+      --crimson: #fa2d48;
+      --crimson-soft: rgba(250, 45, 72, 0.1);
+      --blue: #007aff;
+      --blue-soft: rgba(0, 122, 255, 0.1);
+      --green: #34c759;
+      --hairline: rgba(60, 60, 67, 0.12);
+      --card-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+      --radius-card: 22px;
+      --font-ios: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Rubik", "Segoe UI", sans-serif;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b0c10;
-        --card: #14161f;
-        --card-sec: #1c1f2b;
-        --card-highlight: rgba(59, 130, 246, 0.12);
-        --border: rgba(255, 255, 255, 0.1);
-        --border-subtle: rgba(255, 255, 255, 0.06);
-        --border-accent: #3b82f6;
-        --text: #f0f1f5;
-        --text-sec: #9fa3b0;
-        --text-ter: #686c78;
-        --accent: #3b82f6;
-        --accent-rgb: 59, 130, 246;
-        --purple: #a78bfa;
-        --purple-rgb: 167, 139, 250;
-        --red: #ef4444;
-        --amber: #f59e0b;
-        --green: #10b981;
-        --capsule-bg: rgba(18, 20, 26, 0.94);
-        --capsule-text: #ffffff;
-        --capsule-border: rgba(255, 255, 255, 0.16);
-        --shadow: 0 4px 22px rgba(0, 0, 0, 0.45);
-        --shadow-hover: 0 8px 34px rgba(0, 0, 0, 0.6);
+        /* Apple News+ Pure OLED Dark Palette */
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --surface-sec: #2c2c2e;
+        --surface-glass: rgba(22, 22, 24, 0.84);
+        --text: #f5f5f7;
+        --text-sec: #98989f;
+        --text-ter: #636366;
+        --crimson: #ff375f;
+        --crimson-soft: rgba(255, 55, 95, 0.16);
+        --blue: #0a84ff;
+        --blue-soft: rgba(10, 132, 255, 0.16);
+        --green: #30d158;
+        --hairline: rgba(255, 255, 255, 0.1);
+        --card-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
       }
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html, body { overflow-x: clip; scroll-behavior: smooth; }
+    html, body { margin: 0; padding: 0; overflow-x: clip; scroll-behavior: smooth; }
 
     body {
-      margin: 0;
-      font-family: var(--font-hebrew);
+      font-family: var(--font-ios);
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.55;
-      overflow-wrap: break-word;
-      padding-block-end: calc(95px + max(1rem, env(safe-area-inset-bottom, 0px)));
-      padding-inline-start: env(safe-area-inset-left, 0px);
-      padding-inline-end: env(safe-area-inset-right, 0px);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
     }
 
-    html[lang="en"] body,
-    html[dir="ltr"] body {
-      font-family: var(--font-sans);
-    }
-
-    :where(a, code) { overflow-wrap: anywhere; word-break: break-word; }
-
-    /* Grand Editorial Masthead */
-    header.editorial-masthead {
-      padding-top: max(1.15rem, env(safe-area-inset-top, 0px));
-      padding-inline: 1.25rem;
-      padding-bottom: 0.75rem;
-      max-inline-size: 1120px;
+    /* Apple News+ Large Editorial Header */
+    header.apple-header {
+      max-inline-size: 720px;
       margin-inline: auto;
-      text-align: center;
-      border-block-end: 2px solid var(--border);
+      padding-top: calc(max(14px, env(safe-area-inset-top, 0px)) + 8px);
+      padding-inline: 20px;
+      padding-bottom: 8px;
     }
 
-    .masthead-top-line {
+    .header-eyebrow-row {
       display: flex;
-      justify-content: center;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 0.35rem 0.65rem;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--text-sec);
-      padding-bottom: 0.45rem;
-      border-block-end: 1px solid var(--border-subtle);
-      margin-bottom: 0.75rem;
-      line-height: 1.25;
+      justify-content: space-between;
+      margin-bottom: 2px;
     }
 
-    .meta-tag { white-space: nowrap; }
-    .meta-tag.live-indicator {
+    .date-live-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-sec);
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      color: var(--green);
-      font-weight: 800;
-    }
-    .meta-tag.cadence-pill {
-      background: rgba(var(--accent-rgb), 0.12);
-      color: var(--accent);
-      padding: 2px 8px;
-      border-radius: 10px;
-      font-weight: 800;
+      gap: 7px;
+      letter-spacing: -0.01em;
     }
 
-    .meta-dot {
-      color: var(--accent);
-      opacity: 0.65;
-      font-size: 0.65rem;
-      user-select: none;
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+      box-shadow: 0 0 0 0 rgba(52, 199, 89, 0.6);
+      animation: livePulse 2.2s infinite;
+    }
+    @keyframes livePulse {
+      0% { box-shadow: 0 0 0 0 rgba(52, 199, 89, 0.6); }
+      70% { box-shadow: 0 0 0 7px rgba(52, 199, 89, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(52, 199, 89, 0); }
     }
 
-    .masthead-title {
-      font-family: var(--font-hebrew);
-      font-size: 2.05rem;
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      margin: 0 0 0.3rem 0;
-      line-height: 1.18;
+    .header-util-btns {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
 
-    html[lang="en"] .masthead-title {
-      font-family: var(--font-serif);
-      font-size: 2.25rem;
-      letter-spacing: -0.025em;
-    }
-
-    .masthead-tagline {
-      font-size: 0.88rem;
-      color: var(--text-sec);
-      margin-bottom: 0.9rem;
-      line-height: 1.4;
-    }
-
-    /* Underline Domain & Map Tabs */
-    .editorial-tabs {
-      display: flex;
+    .ios-circle-btn {
+      background: var(--surface);
+      border: 0.5px solid var(--hairline);
+      color: var(--text);
+      height: 32px;
+      padding-inline: 11px;
+      border-radius: 16px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
       justify-content: center;
-      gap: 1.05rem;
+      gap: 4px;
+      font-family: inherit;
+    }
+    .ios-circle-btn:active { opacity: 0.7; transform: scale(0.96); }
+
+    .header-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .apple-large-title {
+      margin: 0;
+      font-size: 2.15rem;
+      font-weight: 900;
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+      color: var(--text);
+    }
+
+    /* Clean Horizontal Topic Pills (No noisy brackets or clutter) */
+    .topic-pills-scroller {
+      display: flex;
+      gap: 8px;
       overflow-x: auto;
       scrollbar-width: none;
       -webkit-overflow-scrolling: touch;
-      padding-block-start: 0.2rem;
+      padding-bottom: 8px;
+      margin-inline: -20px;
+      padding-inline: 20px;
     }
-    .editorial-tabs::-webkit-scrollbar { display: none; }
+    .topic-pills-scroller::-webkit-scrollbar { display: none; }
 
-    .tab-item {
-      background: none;
-      border: none;
-      border-block-end: 3px solid transparent;
-      padding: 0.4rem 0.25rem 0.6rem 0.25rem;
-      font-size: 0.87rem;
-      font-weight: 700;
+    .topic-pill {
+      background: var(--surface);
+      border: 0.5px solid var(--hairline);
       color: var(--text-sec);
-      cursor: pointer;
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 0.84rem;
+      font-weight: 700;
       white-space: nowrap;
-      transition: all 0.15s ease;
+      cursor: pointer;
       font-family: inherit;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
+      transition: all 0.16s ease;
+    }
+    .topic-pill.active {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #ffffff;
     }
 
-    .tab-item.active {
-      color: var(--text);
-      border-block-end-color: var(--accent);
-    }
-
-    .tab-item.map-tab.active {
-      color: var(--accent);
-    }
-
-    /* Main Container */
-    main.editorial-main {
-      max-inline-size: 1120px;
+    /* Main Editorial Stream */
+    main.editorial-stream {
+      max-inline-size: 720px;
       margin-inline: auto;
-      padding: 1.15rem 1rem;
+      padding: 6px 18px 24px 18px;
     }
 
-    /* Non-blocking Personalization & Audio Briefing Command Bar */
-    .pulse-command-bar {
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Option D: Apple News+ Immersive Magazine Card */
+    article.mag-card {
+      background: var(--surface);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      border: 0.5px solid var(--hairline);
+      transition: transform 0.18s ease;
+    }
+
+    .mag-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9.5;
+      background: var(--surface-sec);
+      overflow: hidden;
+    }
+
+    .mag-cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mag-breaking-pill {
+      position: absolute;
+      top: 12px;
+      inset-inline-start: 12px;
+      background: rgba(250, 45, 72, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .mag-body {
+      padding: 16px 18px 16px 18px;
+    }
+
+    .mag-eyebrow {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--crimson);
+      margin-bottom: 6px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px 12px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.75rem 1rem;
-      margin-bottom: 1.1rem;
-      box-shadow: var(--shadow);
-    }
-
-    .live-badge-group {
-      display: inline-flex;
-      align-items: center;
       gap: 8px;
     }
 
-    .live-dot-pulse {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background-color: var(--green);
-      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-      animation: pulseGreen 2s infinite;
-      flex-shrink: 0;
-    }
-
-    @keyframes pulseGreen {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-      70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
-    }
-
-    .live-title-text {
-      font-size: 0.8rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--green);
-    }
-
-    .live-meta-desc {
-      font-size: 0.84rem;
+    .mag-time {
+      color: var(--text-ter);
       font-weight: 600;
-      color: var(--text-sec);
-      flex: 1;
-      min-width: 180px;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.74rem;
     }
-    .live-meta-desc strong { color: var(--text); }
 
-    .command-actions {
+    .mag-headline {
+      margin: 0 0 8px 0;
+      font-size: 1.2rem;
+      font-weight: 800;
+      line-height: 1.32;
+      letter-spacing: -0.018em;
+      color: var(--text);
+    }
+
+    .mag-summary {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.55;
+      color: var(--text-sec);
+    }
+
+    /* Clean Expandable Deep Dive inside Card */
+    details.mag-details {
+      margin-top: 12px;
+      border-top: 0.5px solid var(--hairline);
+      padding-top: 10px;
+    }
+    details.mag-details summary {
+      list-style: none;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-sec);
       display: flex;
       align-items: center;
-      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    details.mag-details summary::-webkit-details-marker { display: none; }
+    .mag-details-content {
+      padding-top: 10px;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
       gap: 8px;
     }
+    .mag-israel-note {
+      background: var(--surface-sec);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+    }
 
-    .cmd-btn {
-      background: var(--card-sec);
-      border: 1px solid var(--border);
+    /* Whisper-Quiet Editorial Card Footer */
+    .mag-footer {
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 0.5px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mag-footer-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .sys-pill-btn {
+      background: var(--surface-sec);
+      border: none;
       color: var(--text);
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      padding: 6px 12px;
-      border-radius: 9px;
+      padding: 4px 10px;
+      border-radius: 12px;
       cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease;
+    }
+    .sys-pill-btn:active { opacity: 0.75; }
+
+    .source-quiet-link {
+      font-size: 0.75rem;
+      color: var(--text-ter);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .source-quiet-link:hover { color: var(--text); }
+
+    .mag-footer-actions {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: all 0.15s ease;
-      font-family: inherit;
-    }
-    .cmd-btn:hover, .cmd-btn:active {
-      background: var(--card-highlight);
-      border-color: var(--accent);
-    }
-    .cmd-btn.primary-ai {
-      background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.14), rgba(var(--purple-rgb), 0.14));
-      border-color: rgba(var(--accent-rgb), 0.35);
-      color: var(--accent);
-      font-weight: 800;
-    }
-    .cmd-btn.active-profile {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
     }
 
-    /* Non-Blocking First-Time Onboarding Callout Banner (content-first-noise-reduction compliant) */
-    .onboarding-inline-banner {
+    .quiet-action-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-sec);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .quiet-action-btn.ai-accent {
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+    .quiet-action-btn:active { opacity: 0.7; }
+
+    /* Sleek Timeline Edition Divider */
+    .edition-label-row {
+      padding: 8px 4px 2px 4px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.09), rgba(var(--purple-rgb), 0.07));
-      border: 1px solid rgba(var(--accent-rgb), 0.28);
-      border-radius: var(--radius);
-      padding: 1rem 1.2rem;
-      margin-bottom: 1.35rem;
-    }
-    .onboarding-banner-text h3 {
-      margin: 0 0 0.25rem 0;
-      font-size: 1.02rem;
+      font-size: 0.78rem;
       font-weight: 800;
-    }
-    .onboarding-banner-text p {
-      margin: 0;
-      font-size: 0.85rem;
-      color: var(--text-sec);
-    }
-    .onboarding-banner-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .btn-setup-profile {
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 8px 16px;
-      border-radius: 10px;
-      font-size: 0.84rem;
-      font-weight: 800;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .btn-dismiss-banner {
-      background: transparent;
-      color: var(--text-sec);
-      border: 1px solid var(--border);
-      padding: 7px 11px;
-      border-radius: 10px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
+      color: var(--text-ter);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
     }
 
-    /* Gemini Audio Briefing Player Bar */
-    .audio-briefing-bar {
+    /* Floating Mini Audio Player (Apple Podcasts Style above Tab Bar) */
+    .ios-audio-miniplayer {
+      position: fixed;
+      bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+      left: 12px;
+      right: 12px;
+      max-inline-size: 696px;
+      margin-inline: auto;
+      z-index: 920;
+      background: var(--surface-glass);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border: 0.5px solid var(--hairline);
+      border-radius: 16px;
+      padding: 10px 14px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
       display: none;
       align-items: center;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      background: var(--card);
-      border: 1.5px solid var(--accent);
-      border-radius: var(--radius);
-      padding: 0.9rem 1.15rem;
-      margin-bottom: 1.35rem;
-      box-shadow: var(--shadow-hover);
+      gap: 10px;
     }
-    .audio-briefing-bar.open { display: flex; }
+    .ios-audio-miniplayer.open { display: flex; }
 
-    .audio-info-col {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex: 1;
-      min-width: 220px;
-    }
-    .audio-wave-box {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: rgba(var(--accent-rgb), 0.12);
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-      flex-shrink: 0;
-    }
-    .wave-bar {
-      width: 3px;
-      height: 10px;
-      background: var(--accent);
-      border-radius: 2px;
-      transition: height 0.2s ease;
-    }
-    .audio-briefing-bar.playing .wave-bar:nth-child(1) { animation: eqBar 0.7s infinite ease-in-out; }
-    .audio-briefing-bar.playing .wave-bar:nth-child(2) { animation: eqBar 0.5s infinite ease-in-out 0.15s; }
-    .audio-briefing-bar.playing .wave-bar:nth-child(3) { animation: eqBar 0.65s infinite ease-in-out 0.3s; }
-    .audio-briefing-bar.playing .wave-bar:nth-child(4) { animation: eqBar 0.55s infinite ease-in-out 0.1s; }
-    @keyframes eqBar {
-      0%, 100% { height: 7px; }
-      50% { height: 22px; }
-    }
-
-    .audio-track-meta { flex: 1; min-width: 0; }
-    .audio-eyebrow {
-      font-size: 0.7rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .audio-track-title {
-      font-size: 0.9rem;
-      font-weight: 800;
+    .miniplayer-title {
+      font-size: 0.84rem;
+      font-weight: 700;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      margin-top: 2px;
+      flex: 1;
     }
 
-    .audio-controls-group {
-      display: flex;
+    .miniplayer-controls {
+      display: inline-flex;
       align-items: center;
       gap: 6px;
+      flex-shrink: 0;
     }
-    .audio-ctrl-btn {
-      background: var(--card-sec);
-      border: 1px solid var(--border);
+    .mp-btn {
+      background: var(--surface-sec);
+      border: none;
       color: var(--text);
-      padding: 6px 11px;
-      border-radius: 9px;
-      font-size: 0.82rem;
-      font-weight: 800;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .audio-ctrl-btn.play-main {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-      padding: 6px 14px;
-    }
-
-    /* Interactive Global Defense Intelligence Map View */
-    .intel-map-wrapper {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      margin-bottom: 1.5rem;
-    }
-    .intel-map-toolbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding: 0.85rem 1.1rem;
-      border-block-end: 1px solid var(--border);
-      background: var(--card-sec);
-    }
-    .map-region-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .map-region-btn {
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--text-sec);
-      padding: 5px 11px;
-      border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .map-region-btn.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    .tactical-map-stage {
-      position: relative;
-      width: 100%;
-      height: 460px;
-      background: #0a111e;
-      overflow: hidden;
-      user-select: none;
-    }
-    .tactical-map-svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-    .map-grid-line {
-      stroke: rgba(59, 130, 246, 0.14);
-      stroke-width: 0.4;
-      stroke-dasharray: 2, 2;
-    }
-    .map-continent {
-      fill: #152238;
-      stroke: rgba(59, 130, 246, 0.35);
-      stroke-width: 0.5;
-    }
-    .map-pin-group {
-      cursor: pointer;
-      transition: transform 0.2s ease;
-    }
-    .map-pin-pulse {
-      animation: mapRadarPulse 2.4s infinite ease-out;
-      transform-origin: center;
-      transform-box: fill-box;
-    }
-    @keyframes mapRadarPulse {
-      0% { r: 3px; opacity: 0.85; }
-      100% { r: 12px; opacity: 0; }
-    }
-    .map-legend-overlay {
-      position: absolute;
-      bottom: 12px;
-      left: 12px;
-      right: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      background: rgba(11, 15, 25, 0.86);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 10px;
       border-radius: 10px;
-      padding: 7px 12px;
-      color: #e2e8f0;
-      font-size: 0.75rem;
-      font-weight: 700;
-    }
-    .legend-items { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-    .legend-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-inline-end: 4px; }
-    .map-selected-drawer {
-      padding: 1.1rem;
-      border-block-start: 1px solid var(--border);
-      background: var(--card);
-    }
-
-    /* Top Carousel */
-    .carousel-section { margin-block-end: 1.8rem; }
-    .section-label {
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--red);
-      margin-bottom: 0.35rem;
-      display: flex;
-      align-items: center;
-      gap: 5px;
+      cursor: pointer;
+      font-family: inherit;
     }
-    .section-label::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-    .section-heading { font-size: 1.4rem; font-weight: 900; margin: 0 0 0.9rem 0; letter-spacing: -0.02em; }
-
-    .carousel-track {
-      display: flex;
-      gap: 1rem;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
-      -webkit-overflow-scrolling: touch;
-      padding-block: 4px;
+    .mp-btn.primary {
+      background: var(--crimson);
+      color: #fff;
     }
-    .carousel-track::-webkit-scrollbar { display: none; }
 
-    .carousel-slide {
-      flex: 0 0 88%;
-      max-inline-size: 420px;
-      scroll-snap-align: center;
-      background: var(--card);
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      overflow: hidden;
-      box-shadow: var(--shadow);
+    /* Native iOS Translucent Bottom Tab Bar (Exact Option D) */
+    nav.ios-tab-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 950;
+      background: var(--surface-glass);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border-top: 0.5px solid var(--hairline);
+      padding-top: 7px;
+      padding-bottom: max(8px, env(safe-area-inset-bottom, 0px));
+    }
+
+    .ios-tab-inner {
+      max-inline-size: 560px;
+      margin-inline: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .ios-tab-item {
+      background: none;
+      border: none;
+      color: var(--text-ter);
       display: flex;
       flex-direction: column;
-      cursor: pointer;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .carousel-slide:active { transform: scale(0.985); }
-
-    .carousel-img-wrap { inline-size: 100%; aspect-ratio: 16 / 9; background: var(--card-sec); position: relative; }
-    .carousel-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .carousel-badge {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: var(--red);
-      color: #fff;
-      font-size: 0.65rem;
-      font-weight: 800;
-      padding: 3px 8px;
-      border-radius: 6px;
-      text-transform: uppercase;
-    }
-    html[dir="ltr"] .carousel-badge { right: auto; left: 10px; }
-
-    .carousel-content { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
-    .carousel-meta { font-size: 0.72rem; font-weight: 700; color: var(--text-sec); text-transform: uppercase; margin-bottom: 0.35rem; display: flex; align-items: center; justify-content: space-between; }
-    .carousel-title { margin: 0 0 0.45rem 0; font-size: 1.06rem; font-weight: 800; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-    .carousel-desc { font-size: 0.84rem; color: var(--text-sec); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-
-    /* Timeline Edition Dividers */
-    .timeline-edition-divider {
-      display: flex;
       align-items: center;
-      gap: 14px;
-      margin-block: 2.2rem 1.25rem;
+      justify-content: center;
+      gap: 3px;
+      padding: 2px 4px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: color 0.15s ease;
+    }
+    .ios-tab-item svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ios-tab-item span {
+      font-size: 0.68rem;
+      font-weight: 700;
+    }
+    .ios-tab-item.active {
+      color: var(--crimson);
+    }
+
+    /* Clean Tactical Map View */
+    .map-card-container {
+      background: var(--surface);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      border: 0.5px solid var(--hairline);
+      box-shadow: var(--card-shadow);
+    }
+    .map-regions-bar {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 12px 14px;
+      border-bottom: 0.5px solid var(--hairline);
+      scrollbar-width: none;
+    }
+    .map-stage-box {
+      width: 100%;
+      height: 390px;
+      background: #09101d;
       position: relative;
     }
-    .timeline-edition-divider:first-of-type { margin-block-start: 0.75rem; }
-    .timeline-divider-line { flex: 1; height: 1px; background: var(--border); }
-    .timeline-edition-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      padding: 7px 16px;
-      border-radius: 30px;
-      font-size: 0.83rem;
-      font-weight: 700;
-      color: var(--text);
-      box-shadow: var(--shadow);
-      white-space: nowrap;
-    }
-    .timeline-edition-tag { color: var(--accent); font-weight: 800; display: inline-flex; align-items: center; gap: 5px; }
-    .timeline-edition-time { font-size: 0.76rem; color: var(--text-sec); font-variant-numeric: tabular-nums; }
-    .timeline-edition-count { background: var(--card-sec); color: var(--text-sec); font-size: 0.73rem; padding: 2px 8px; border-radius: 12px; font-weight: 800; }
-
-    /* Feed Grid / Story Cards */
-    .feed-grid { display: flex; flex-direction: column; gap: 1.35rem; }
-    .story-card {
-      background: var(--card);
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-      padding: 1.25rem;
-      transition: box-shadow 0.2s ease, transform 0.15s ease;
-      position: relative;
-    }
-    .story-card:hover { box-shadow: var(--shadow-hover); }
-    .story-card.high-priority { border-inline-start: 5px solid var(--red); }
-    .story-card.audio-active { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-    .story-top-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-block-end: 0.75rem; flex-wrap: wrap; }
-    .meta-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-    .mini-badge {
-      font-size: 0.73rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 6px;
-      background: var(--card-sec);
-      color: var(--text-sec);
-      text-transform: uppercase;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .mini-badge.priority-high { background: rgba(211, 47, 47, 0.12); color: var(--red); font-weight: 800; }
-    .mini-badge.domain { background: rgba(var(--accent-rgb), 0.1); color: var(--accent); }
-    .mini-badge.timestamp-badge {
-      background: rgba(var(--accent-rgb), 0.08);
-      color: var(--accent);
-      border: 1px solid rgba(var(--accent-rgb), 0.22);
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
+    .map-drawer-box {
+      padding: 16px 18px;
     }
 
-    .share-btn-group {
-      display: inline-flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .story-ai-btn {
-      background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.12), rgba(var(--purple-rgb), 0.14));
-      border: 1px solid rgba(var(--accent-rgb), 0.35);
-      color: var(--accent);
-      font-size: 0.76rem;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 7px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: inherit;
-      transition: all 0.2s ease;
-    }
-    .story-ai-btn:hover {
-      background: var(--accent);
-      color: #fff;
-    }
-    .story-wa-btn {
-      background: #25d366;
-      border: 1px solid #1ebc59;
-      color: #ffffff;
-      font-size: 0.76rem;
-      font-weight: 800;
-      padding: 4px 9px;
-      border-radius: 7px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: inherit;
-      transition: all 0.2s ease;
-    }
-    .story-share-btn {
-      background: var(--card-sec);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 9px;
-      border-radius: 7px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: inherit;
-    }
-
-    .story-title { margin: 0 0 0.7rem 0; font-size: 1.24rem; font-weight: 800; line-height: 1.35; letter-spacing: -0.015em; }
-
-    /* Smart Weapon System Chips Row */
-    .weapon-chips-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 0.85rem;
-    }
-    .weapon-chip {
-      background: var(--card-sec);
-      border: 1px solid rgba(var(--accent-rgb), 0.28);
-      color: var(--text);
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 20px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-family: inherit;
-      transition: all 0.15s ease;
-    }
-    .weapon-chip:hover, .weapon-chip:active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-
-    .story-media-box { margin-block-end: 0.95rem; border-radius: var(--radius-sm); overflow: hidden; background: var(--card-sec); border: 1px solid var(--border-subtle); }
-    .story-media-box img { inline-size: 100%; aspect-ratio: 16 / 9; max-block-size: 295px; object-fit: cover; display: block; }
-    .media-caption { padding: 0.45rem 0.75rem; font-size: 0.75rem; color: var(--text-ter); display: flex; justify-content: space-between; align-items: center; border-block-start: 1px solid var(--border-subtle); }
-    .media-caption a { color: var(--accent); text-decoration: none; font-weight: 600; }
-
-    .story-lead { font-size: 0.97rem; line-height: 1.6; margin: 0 0 0.9rem 0; color: var(--text); }
-
-    /* Pull-Quote Specs & Strategic Implications */
-    .specs-disclosure { margin-block: 0.9rem; border-radius: var(--radius-sm); background: var(--card-sec); border: 1px solid var(--border-subtle); overflow: hidden; }
-    .specs-summary { padding: 0.7rem 0.9rem; font-size: 0.84rem; font-weight: 800; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; color: var(--accent); }
-    .specs-summary::-webkit-details-marker { display: none; }
-    .specs-chevron { transition: transform 0.2s ease; font-size: 0.72rem; }
-    details[open] .specs-chevron { transform: rotate(180deg); }
-    .specs-body { padding: 0.9rem; border-block-start: 1px solid var(--border-subtle); font-size: 0.88rem; line-height: 1.5; }
-    .spec-block { margin-block-end: 0.65rem; }
-    .spec-block:last-child { margin-block-end: 0; }
-    .spec-label { font-weight: 800; color: var(--text); display: block; margin-bottom: 2px; }
-
-    .israel-box {
-      margin-top: 0.65rem;
-      padding: 0.65rem 0.85rem;
-      border-radius: 8px;
-      background: var(--card-highlight);
-      border-inline-start: 3px solid var(--accent);
-    }
-
-    .story-sources { margin-block-start: 0.9rem; padding-block-start: 0.65rem; border-block-start: 1px solid var(--border-subtle); font-size: 0.8rem; color: var(--text-sec); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-    .story-sources a { color: var(--accent); text-decoration: none; font-weight: 700; }
-    .map-pin-jump {
-      background: transparent;
-      border: none;
-      color: var(--text-sec);
-      font-size: 0.76rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-      padding: 2px 6px;
-      border-radius: 6px;
-    }
-    .map-pin-jump:hover { color: var(--accent); background: var(--card-sec); }
-
-    /* Sentinel & Continuous Loader */
-    #feed-scroll-sentinel { width: 100%; height: 20px; margin-block: 1rem; }
-    .feed-loader-box { text-align: center; padding: 1.5rem 1rem; color: var(--text-sec); font-size: 0.88rem; font-weight: 700; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-    .feed-spinner { width: 28px; height: 28px; border: 3px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.75s linear infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-
-    .archive-end-banner { text-align: center; padding: 2.2rem 1rem; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); color: var(--text-sec); margin-block: 1.8rem; }
-    .archive-end-banner h4 { margin: 0 0 0.5rem 0; color: var(--text); font-size: 1.08rem; }
-    .archive-end-banner p { margin: 0 0 1rem 0; font-size: 0.88rem; }
-
-    /* Active Filter Banner */
-    .active-filter-banner {
+    /* Active Filter Pill Strip */
+    .filter-active-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      flex-wrap: wrap;
-      background: rgba(var(--accent-rgb), 0.08);
-      border: 1px solid var(--border-accent);
-      border-radius: 12px;
-      padding: 9px 14px;
-      margin-bottom: 1.2rem;
-      font-size: 0.86rem;
+      background: var(--surface);
+      border: 0.5px solid var(--hairline);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 14px;
+      font-size: 0.82rem;
       font-weight: 600;
-      gap: 10px;
-    }
-    .clear-filter-btn {
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 5px 12px;
-      border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-      white-space: nowrap;
     }
 
-    /* Floating Capsule */
-    .floating-capsule {
-      position: fixed;
-      bottom: max(16px, env(safe-area-inset-bottom, 0px) + 6px);
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 900;
-      background: var(--capsule-bg);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      color: var(--capsule-text);
-      border: 1px solid var(--capsule-border);
-      border-radius: 35px;
-      padding: 5px 10px;
-      display: flex;
-      align-items: center;
-      gap: 3px;
-      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
-      font-family: inherit;
-      max-width: calc(100vw - 16px);
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .floating-capsule::-webkit-scrollbar { display: none; }
-
-    .capsule-btn {
-      background: transparent;
-      border: none;
-      color: #fff;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 6px 8px;
-      border-radius: 18px;
-      touch-action: manipulation;
-      font-family: inherit;
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-    .capsule-btn:active { background: rgba(255, 255, 255, 0.2); }
-    .capsule-btn.active-filter {
-      background: var(--accent);
-      color: #ffffff;
-      box-shadow: 0 0 12px rgba(0, 102, 204, 0.6);
-    }
-    .capsule-divider { width: 1px; height: 14px; background: rgba(255, 255, 255, 0.22); flex-shrink: 0; }
-
-    /* Floating Scroll-to-Top Button */
-    .floating-top-btn {
-      position: fixed;
-      bottom: max(76px, env(safe-area-inset-bottom, 0px) + 66px);
-      left: 18px;
-      z-index: 850;
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--text);
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.05rem;
-      box-shadow: 0 4px 18px rgba(0,0,0,0.2);
-      cursor: pointer;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s ease;
-    }
-    html[dir="rtl"] .floating-top-btn { left: auto; right: 18px; }
-    .floating-top-btn.visible { opacity: 1; pointer-events: auto; }
-
-    /* Bottom Sheets */
+    /* iOS Modal Sheets */
     .sheet-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.58);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      background: rgba(0, 0, 0, 0.48);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
       z-index: 1000;
       display: none;
       align-items: flex-end;
@@ -947,313 +554,211 @@
     }
     .sheet-backdrop.open { display: flex; }
 
-    .bottom-sheet {
-      background: var(--card);
-      border-radius: 22px 22px 0 0;
-      border: 1px solid var(--border);
+    .ios-sheet {
+      background: var(--surface);
+      border-radius: 24px 24px 0 0;
       width: 100%;
-      max-inline-size: 680px;
-      max-block-size: 86vh;
+      max-inline-size: 660px;
+      max-block-size: 84vh;
       overflow-y: auto;
-      padding: 1.2rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom, 0px)) 1.25rem;
-      animation: slideUp 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+      padding: 14px 20px calc(24px + env(safe-area-inset-bottom, 0px)) 20px;
+      animation: iosSlideUp 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
     }
-    @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+    @keyframes iosSlideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
 
-    .sheet-grabber { width: 38px; height: 4px; border-radius: 2px; background: var(--text-ter); margin: 0 auto 0.9rem auto; }
-    .sheet-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; gap: 10px; }
-    .sheet-title { font-size: 1.2rem; font-weight: 800; margin: 0; }
-    .sheet-close-btn { background: var(--card-sec); border: none; color: var(--text); font-weight: 700; padding: 6px 14px; border-radius: 12px; cursor: pointer; font-family: inherit; }
+    .sheet-handle { width: 36px; height: 5px; border-radius: 3px; background: var(--hairline); margin: 0 auto 14px auto; }
+    .sheet-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .sheet-top h2 { margin: 0; font-size: 1.18rem; font-weight: 800; letter-spacing: -0.02em; }
+    .sheet-done-btn { background: var(--surface-sec); border: none; color: var(--crimson); font-weight: 800; font-size: 0.85rem; padding: 6px 14px; border-radius: 16px; cursor: pointer; font-family: inherit; }
 
-    /* Onboarding & Personalization Grid */
-    .onboard-section-title { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-sec); margin: 1rem 0 0.5rem 0; }
-    .onboard-chips-grid { display: flex; flex-wrap: wrap; gap: 8px; }
-    .onboard-chip {
-      background: var(--card-sec);
-      border: 1.5px solid var(--border);
+    .chip-select-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .select-pill {
+      background: var(--surface-sec);
+      border: 1.5px solid transparent;
       color: var(--text);
-      padding: 8px 13px;
-      border-radius: 12px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
-    }
-    .onboard-chip.selected {
-      background: rgba(var(--accent-rgb), 0.14);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    /* Weapon System Dossier Sheet */
-    .dossier-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 10px;
-      margin-bottom: 1rem;
-    }
-    .dossier-stat-box {
-      background: var(--card-sec);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 0.75rem 0.9rem;
-    }
-    .dossier-stat-lbl { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: var(--text-sec); display: block; }
-    .dossier-stat-val { font-size: 0.95rem; font-weight: 800; color: var(--text); margin-top: 2px; display: block; }
-
-    /* Ask Gemini Analyst Chat UI */
-    .analyst-chat-box {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      max-height: 45vh;
-      overflow-y: auto;
-      padding: 0.5rem 0;
-      margin-bottom: 0.85rem;
-    }
-    .chat-msg {
-      padding: 0.85rem 1rem;
-      border-radius: 14px;
-      font-size: 0.9rem;
-      line-height: 1.55;
-    }
-    .chat-msg.user {
-      background: var(--accent);
-      color: #fff;
-      align-self: flex-start;
-      max-width: 88%;
-    }
-    .chat-msg.assistant {
-      background: var(--card-sec);
-      border: 1px solid var(--border);
-      color: var(--text);
-      width: 100%;
-    }
-    .quick-prompts-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 0.85rem;
-    }
-    .quick-prompt-chip {
-      background: var(--card-sec);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      padding: 6px 11px;
-      border-radius: 16px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .quick-prompt-chip:hover { background: var(--card-highlight); border-color: var(--accent); }
-    .analyst-input-row {
-      display: flex;
-      gap: 8px;
-    }
-    .analyst-input {
-      flex: 1;
-      padding: 10px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--card-sec);
-      color: var(--text);
-      font-size: 0.9rem;
-      font-family: inherit;
-      outline: none;
-    }
-    .analyst-input:focus { border-color: var(--accent); }
-    .analyst-send-btn {
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 12px;
-      font-weight: 800;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    /* Country & Date Sheets */
-    .country-search-wrap { margin-bottom: 0.85rem; }
-    .country-search-field { width: 100%; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--card-sec); color: var(--text); font-size: 0.92rem; font-family: inherit; outline: none; }
-    .country-sheet-grid { display: flex; flex-direction: column; gap: 0.5rem; max-height: 55vh; overflow-y: auto; }
-    .country-group-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-ter); margin-top: 0.65rem; margin-bottom: 0.35rem; }
-    .country-chips-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 0.5rem; }
-    .country-btn { background: var(--card-sec); border: 1px solid var(--border); color: var(--text); border-radius: 12px; padding: 9px 12px; font-size: 0.86rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer; font-family: inherit; text-align: start; }
-    .country-btn.active { background: var(--text); color: var(--bg); border-color: var(--text); }
-    .country-btn .c-count { background: rgba(128,128,128,0.15); font-size: 0.74rem; padding: 2px 7px; border-radius: 10px; font-weight: 700; }
-
-    .date-sheet-list { display: flex; flex-direction: column; gap: 8px; max-height: 60vh; overflow-y: auto; padding-block: 4px; }
-    .date-jump-btn { background: var(--card-sec); border: 1px solid var(--border); color: var(--text); border-radius: 12px; padding: 11px 14px; font-size: 0.88rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; cursor: pointer; font-family: inherit; }
-    .date-jump-btn.all-dates-btn { background: var(--accent); color: #fff; border-color: var(--accent); margin-bottom: 6px; }
-    .date-jump-btn.active { border-color: var(--accent); background: var(--card-highlight); }
-
-    .bluf-sheet-list { margin: 0; padding-inline-start: 1.25rem; }
-    .bluf-sheet-list li { margin-block-end: 0.75rem; font-size: 0.94rem; line-height: 1.55; }
-
-    #capsule-toast {
-      position: fixed;
-      bottom: calc(75px + max(1rem, env(safe-area-inset-bottom, 0px)));
-      left: 50%;
-      transform: translateX(-50%) translateY(50px);
-      background: rgba(26, 28, 33, 0.94);
-      backdrop-filter: blur(12px);
-      color: #fff;
-      padding: 8px 18px;
-      border-radius: 20px;
+      padding: 8px 14px;
+      border-radius: 18px;
       font-size: 0.84rem;
       font-weight: 700;
-      z-index: 9999;
-      opacity: 0;
-      transition: all 0.25s ease;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .select-pill.selected {
+      background: var(--crimson-soft);
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+
+    /* Analyst Chat */
+    .chat-list { display: flex; flex-direction: column; gap: 10px; max-height: 44vh; overflow-y: auto; margin-bottom: 12px; }
+    .bubble { padding: 12px 14px; border-radius: 16px; font-size: 0.9rem; line-height: 1.55; }
+    .bubble.user { background: var(--blue); color: #fff; align-self: flex-start; max-width: 86%; }
+    .bubble.ai { background: var(--surface-sec); color: var(--text); }
+    .prompt-scroller { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 8px; scrollbar-width: none; }
+    .prompt-pill { background: var(--blue-soft); border: none; color: var(--blue); padding: 6px 12px; border-radius: 16px; font-size: 0.78rem; font-weight: 700; white-space: nowrap; cursor: pointer; font-family: inherit; }
+
+    #ios-toast {
+      position: fixed;
+      top: max(18px, env(safe-area-inset-top, 0px) + 8px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-80px);
+      background: var(--surface-glass);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 0.5px solid var(--hairline);
+      color: var(--text);
+      padding: 9px 18px;
+      border-radius: 22px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      z-index: 2000;
+      transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1);
       pointer-events: none;
     }
-    #capsule-toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+    #ios-toast.show { transform: translateX(-50%) translateY(0); }
   </style>
 </head>
 <body>
-  <!-- Grand Editorial Masthead -->
-  <header class="editorial-masthead">
-    <div class="masthead-top-line">
-      <span class="meta-tag">OSINT / VERIFIED</span>
-      <span class="meta-dot">•</span>
-      <span class="meta-tag live-indicator">
-        <span class="live-dot-pulse"></span>
-        <span id="ui-meta-live">LIVE HOURLY STREAM</span>
-      </span>
-      <span class="meta-dot">•</span>
-      <span class="meta-tag cadence-pill" id="ui-meta-cadence">24/7 PULSE</span>
-      <span class="meta-dot">•</span>
-      <span class="meta-tag" id="ui-meta-date">NOVEMBER 2026</span>
+  <!-- Option D: Apple News+ Editorial Header -->
+  <header class="apple-header">
+    <div class="header-eyebrow-row">
+      <div class="date-live-eyebrow">
+        <span class="live-dot"></span>
+        <span id="hdr-eyebrow">28 בנובמבר · עדכון חי</span>
+      </div>
+      <div class="header-util-btns">
+        <button type="button" class="ios-circle-btn" onclick="openBlufSheet()">BLUF</button>
+        <button type="button" class="ios-circle-btn" onclick="openCountrySheet()" id="btn-country-pill">מדינה</button>
+        <button type="button" class="ios-circle-btn" onclick="toggleLang()" id="btn-lang-pill">EN</button>
+        <button type="button" class="ios-circle-btn" onclick="liveFetchLatestFeed(true)" title="Refresh">↻</button>
+      </div>
     </div>
-    <h1 class="masthead-title" id="ui-brand-title">Defense Tech Pulse</h1>
-    <div class="masthead-tagline" id="ui-brand-sub">דופק טכנולוגיה ביטחונית בזמן אמת · אמל״ח, יירוט, רכש ומודיעין גלוי</div>
 
-    <nav class="editorial-tabs" aria-label="Domain and Intelligence Tabs">
-      <button type="button" class="tab-item active" data-domain="all"><span id="tab-all-lbl">כל הדיווחים</span></button>
-      <button type="button" class="tab-item" data-domain="air"><span id="tab-air-lbl">הגנה אווירית</span></button>
-      <button type="button" class="tab-item" data-domain="aerial"><span id="tab-aerial-lbl">אווירי</span></button>
-      <button type="button" class="tab-item" data-domain="strike"><span id="tab-strike-lbl">תקיפה</span></button>
-      <button type="button" class="tab-item" data-domain="naval"><span id="tab-naval-lbl">ימי</span></button>
-      <button type="button" class="tab-item map-tab" data-domain="map">🗺️ <span id="tab-map-lbl">מפת מודיעין</span></button>
-    </nav>
+    <div class="header-title-row">
+      <h1 class="apple-large-title">Defense Pulse</h1>
+    </div>
+
+    <div class="topic-pills-scroller" id="domain-pills">
+      <button type="button" class="topic-pill active" data-domain="all" id="pill-all">היום</button>
+      <button type="button" class="topic-pill" data-domain="personal" id="pill-personal">הפיד שלי</button>
+      <button type="button" class="topic-pill" data-domain="air" id="pill-air">הגנה אווירית</button>
+      <button type="button" class="topic-pill" data-domain="aerial" id="pill-aerial">אווירי ו-CCA</button>
+      <button type="button" class="topic-pill" data-domain="strike" id="pill-strike">תקיפה וטילים</button>
+      <button type="button" class="topic-pill" data-domain="naval" id="pill-naval">זירה ימית</button>
+      <button type="button" class="topic-pill" data-domain="archive" id="pill-archive">מהדורות</button>
+    </div>
   </header>
 
-  <main class="editorial-main" id="app-main"></main>
+  <main class="editorial-stream" id="app-main"></main>
 
-  <!-- Floating Scroll-to-Top Button -->
-  <button type="button" class="floating-top-btn" id="btn-scroll-top" title="למעלה / Top" aria-label="Scroll to top">↑</button>
+  <!-- Apple Podcasts-style Floating Audio Miniplayer -->
+  <aside class="ios-audio-miniplayer" id="audio-miniplayer"></aside>
 
-  <!-- Floating Dynamic Island Capsule -->
-  <aside class="floating-capsule" role="navigation" aria-label="Quick Navigation">
-    <button type="button" class="capsule-btn" id="cap-lang" title="Toggle Language">🌐 <span id="cap-lang-text">EN</span></button>
-    <div class="capsule-divider"></div>
-    <button type="button" class="capsule-btn" id="cap-profile" title="Personalize Feed & Alerts">🎯 <span id="cap-profile-text">פרופיל אישי</span></button>
-    <div class="capsule-divider"></div>
-    <button type="button" class="capsule-btn" id="cap-audio" title="Gemini Audio Briefing">🎧 <span id="cap-audio-text">תדרוך קולי</span></button>
-    <div class="capsule-divider"></div>
-    <button type="button" class="capsule-btn" id="cap-country" title="Filter by Country">🌍 <span id="cap-country-text">מדינה</span></button>
-    <div class="capsule-divider"></div>
-    <button type="button" class="capsule-btn" id="cap-date" title="Select Edition or Date">📅 <span id="cap-date-text">ציר זמן</span></button>
-    <div class="capsule-divider"></div>
-    <button type="button" class="capsule-btn" id="cap-bluf" title="View Executive BLUF">⚡ BLUF</button>
-  </aside>
+  <!-- Native iOS Translucent Bottom Tab Bar (Exact Option D) -->
+  <nav class="ios-tab-bar" aria-label="Primary Navigation">
+    <div class="ios-tab-inner">
+      <button type="button" class="ios-tab-item active" id="nav-today" onclick="switchPrimaryTab('today')">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span id="nav-lbl-today">היום</span>
+      </button>
+      <button type="button" class="ios-tab-item" id="nav-audio" onclick="toggleAudioBriefing()">
+        <svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+        <span id="nav-lbl-audio">תדרוך AI</span>
+      </button>
+      <button type="button" class="ios-tab-item" id="nav-map" onclick="switchPrimaryTab('map')">
+        <svg viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+        <span id="nav-lbl-map">מפה</span>
+      </button>
+      <button type="button" class="ios-tab-item" id="nav-profile" onclick="openProfileSheet()">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span id="nav-lbl-profile">פרופיל</span>
+      </button>
+    </div>
+  </nav>
 
-  <!-- Personalized Onboarding & Feed Preferences Sheet -->
+  <!-- Personalized Feed Sheet -->
   <div class="sheet-backdrop" id="profile-sheet">
-    <div class="bottom-sheet">
-      <div class="sheet-grabber"></div>
-      <div class="sheet-header">
-        <h2 class="sheet-title" id="sheet-profile-title">🎯 התאמה אישית של Defense Tech Pulse</h2>
-        <button type="button" class="sheet-close-btn" id="close-profile-sheet">שמור וסגור</button>
+    <div class="ios-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <h2 id="profile-sheet-title">התאמה אישית</h2>
+        <button type="button" class="sheet-done-btn" onclick="closeSheet('profile-sheet')" id="profile-done-btn">סיום</button>
       </div>
-      <p id="sheet-profile-desc" style="margin:0 0 0.85rem 0;font-size:0.88rem;color:var(--text-sec);">
-        בחר את הזירות, המדינות והטכנולוגיות שמעניינות אותך. הפיד הרציף, התדרוך הקולי והתראות ה-Push יתאימו את עצמם לבחירה שלך.
-      </p>
       <div id="profile-sheet-body"></div>
     </div>
   </div>
 
-  <!-- Smart Weapon System Dossier Bottom Sheet -->
+  <!-- Weapon System Dossier Sheet -->
   <div class="sheet-backdrop" id="weapon-sheet">
-    <div class="bottom-sheet">
-      <div class="sheet-grabber"></div>
-      <div class="sheet-header">
-        <h2 class="sheet-title" id="sheet-weapon-title">🛡️ כרטיס מערכת אמל״ח</h2>
-        <button type="button" class="sheet-close-btn" id="close-weapon-sheet">סגור</button>
+    <div class="ios-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <h2 id="weapon-sheet-title">מפרט מערכת</h2>
+        <button type="button" class="sheet-done-btn" onclick="closeSheet('weapon-sheet')">סגור</button>
       </div>
       <div id="weapon-sheet-body"></div>
     </div>
   </div>
 
-  <!-- Ask Gemini Analyst Bottom Sheet -->
+  <!-- Gemini 4 AI Analyst Sheet -->
   <div class="sheet-backdrop" id="analyst-sheet">
-    <div class="bottom-sheet">
-      <div class="sheet-grabber"></div>
-      <div class="sheet-header">
-        <h2 class="sheet-title" id="sheet-analyst-title">🤖 אנליסט מודיעין AI (Gemini 4)</h2>
-        <button type="button" class="sheet-close-btn" id="close-analyst-sheet">סגור</button>
+    <div class="ios-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <h2 id="analyst-sheet-title">✦ Gemini Analyst</h2>
+        <button type="button" class="sheet-done-btn" onclick="closeSheet('analyst-sheet')">סגור</button>
       </div>
-      <div id="analyst-story-context" style="font-size:0.82rem;font-weight:700;color:var(--accent);margin-bottom:0.65rem;padding:8px 12px;background:var(--card-sec);border-radius:10px;"></div>
-      <div class="quick-prompts-row" id="analyst-quick-prompts"></div>
-      <div class="analyst-chat-box" id="analyst-chat-history"></div>
-      <form class="analyst-input-row" id="analyst-form">
-        <input type="text" id="analyst-input-field" class="analyst-input" placeholder="שאל שאלה טכנית או השוואתית על הידיעה..." autocomplete="off" />
-        <button type="submit" class="analyst-send-btn" id="analyst-send-btn">שאל</button>
+      <div id="analyst-story-headline" style="font-size:0.84rem;font-weight:700;color:var(--text-sec);margin-bottom:10px;"></div>
+      <div class="prompt-scroller" id="analyst-prompts"></div>
+      <div class="chat-list" id="analyst-chat"></div>
+      <form id="analyst-form" style="display:flex;gap:8px;">
+        <input type="text" id="analyst-input" style="flex:1;padding:11px 14px;border-radius:16px;border:0.5px solid var(--hairline);background:var(--surface-sec);color:var(--text);font-size:0.9rem;font-family:inherit;outline:none;" placeholder="שאל שאלה טכנית או אסטרטגית..." />
+        <button type="submit" style="background:var(--blue);color:#fff;border:none;padding:0 18px;border-radius:16px;font-weight:800;cursor:pointer;font-family:inherit;" id="analyst-submit">שאל</button>
       </form>
-      <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:0.74rem;color:var(--text-ter);">
-        <span id="analyst-mode-label">מבוסס על ארכיון הידיעות המאומת של Defense Tech Pulse + Gemini AI</span>
-        <button type="button" onclick="configureGeminiKey()" style="background:none;border:none;color:var(--accent);cursor:pointer;font-weight:700;font-size:0.74rem;font-family:inherit;">⚙️ הגדרת מפתח Gemini API חי</button>
+      <div style="margin-top:10px;text-align:end;">
+        <button type="button" onclick="configureGeminiKey()" style="background:none;border:none;color:var(--text-ter);font-size:0.74rem;cursor:pointer;font-family:inherit;">הגדרת מפתח Gemini API חי</button>
       </div>
     </div>
   </div>
 
-  <!-- BLUF Bottom Sheet -->
-  <div class="sheet-backdrop" id="bluf-sheet">
-    <div class="bottom-sheet">
-      <div class="sheet-grabber"></div>
-      <div class="sheet-header">
-        <h2 class="sheet-title" id="sheet-bluf-title">תקציר מנהלים (BLUF)</h2>
-        <button type="button" class="sheet-close-btn" id="close-bluf-sheet">סגור</button>
-      </div>
-      <div id="bluf-edition-selector" style="margin-bottom:12px;font-size:0.85rem;color:var(--text-sec);font-weight:700;"></div>
-      <ul class="bluf-sheet-list" id="bluf-sheet-content"></ul>
-    </div>
-  </div>
-
-  <!-- Date / Timeline Jump Bottom Sheet -->
-  <div class="sheet-backdrop" id="date-sheet">
-    <div class="bottom-sheet">
-      <div class="sheet-grabber"></div>
-      <div class="sheet-header">
-        <h2 class="sheet-title" id="sheet-date-title">ציר זמן ומהדורות</h2>
-        <button type="button" class="sheet-close-btn" id="close-date-sheet">סגור</button>
-      </div>
-      <div class="date-sheet-list" id="date-list-buttons"></div>
-    </div>
-  </div>
-
-  <!-- Country Bottom Sheet -->
+  <!-- Country Filter Sheet -->
   <div class="sheet-backdrop" id="country-sheet">
-    <div class="bottom-sheet">
-      <div class="sheet-grabber"></div>
-      <div class="sheet-header">
-        <h2 class="sheet-title" id="sheet-country-title">סינון לפי מדינה</h2>
-        <button type="button" class="sheet-close-btn" id="close-country-sheet">סגור</button>
+    <div class="ios-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <h2 id="country-sheet-title">סינון לפי מדינה</h2>
+        <button type="button" class="sheet-done-btn" onclick="closeSheet('country-sheet')">סגור</button>
       </div>
-      <div class="country-search-wrap">
-        <input type="search" id="country-search-input" class="country-search-field" placeholder="חיפוש מדינה..." autocomplete="off" />
-      </div>
-      <div id="country-sheet-content" class="country-sheet-grid"></div>
+      <div id="country-sheet-body"></div>
     </div>
   </div>
 
-  <div id="capsule-toast" role="status" aria-live="polite"></div>
+  <!-- Archive Editions Sheet -->
+  <div class="sheet-backdrop" id="archive-sheet">
+    <div class="ios-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <h2 id="archive-sheet-title">מהדורות וציר זמן</h2>
+        <button type="button" class="sheet-done-btn" onclick="closeSheet('archive-sheet')">סגור</button>
+      </div>
+      <div id="archive-sheet-body" style="display:flex;flex-direction:column;gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- Executive BLUF Sheet -->
+  <div class="sheet-backdrop" id="bluf-sheet">
+    <div class="ios-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-top">
+        <h2 id="bluf-sheet-title">תקציר מנהלים (BLUF)</h2>
+        <button type="button" class="sheet-done-btn" onclick="closeSheet('bluf-sheet')">סגור</button>
+      </div>
+      <ul id="bluf-list" style="margin:0;padding-inline-start:18px;line-height:1.65;font-size:0.93rem;"></ul>
+    </div>
+  </div>
+
+  <div id="ios-toast"></div>
 
   <script src="./feed_bundle.js"></script>
   <script>
@@ -1262,105 +767,64 @@
         navigator.serviceWorker.register('./sw.js').catch(() => {});
       }
 
-      const feed = window.DEFENSE_BRIEF_FEED || { dates: [], digests: {}, updated_at: "", weapon_catalog: [] };
-      const urlParams = new URLSearchParams(window.location.search);
+      let feed = window.DEFENSE_BRIEF_FEED || { dates: [], digests: {}, updated_at: "" };
+      let globalTimeline = [];
+      let editionsMeta = {};
+      let sortedDates = [];
 
-      // Firebase Remote Config Feature Entitlements (Ready for future Pro tier switch)
-      const REMOTE_CONFIG = {
-        pro_paywall_enabled: false,
-        feature_audio_briefing_tier: "free",
-        feature_gemini_analyst_tier: "free",
-        feature_intel_map_tier: "free",
-        feature_weapon_cards_tier: "free",
-        update_cadence_mode: "hourly"
-      };
-
-      let initialLang = "he";
-      if (urlParams.get("lang") === "he" || urlParams.get("lang") === "en") {
-        initialLang = urlParams.get("lang");
-      } else {
-        try {
-          const saved = localStorage.getItem("defense_pulse_lang") || localStorage.getItem("defense_brief_lang");
-          if (saved === "he" || saved === "en") initialLang = saved;
-        } catch (e) {}
-      }
-
-      // Load Personalized User Onboarding Profile
       const DEFAULT_PROFILE = {
-        onboarded: false,
-        bannerDismissed: false,
-        filterByProfile: false,
         domains: ["air", "aerial", "strike", "naval"],
-        countries: ["Israel", "United States", "Germany", "India", "UAE", "Ukraine"],
-        techTags: ["cuas", "hypersonic", "cca", "naval_usv"],
-        pushHighPriority: true
+        countries: ["Israel", "United States", "Germany", "India", "UAE", "Ukraine"]
       };
 
-      function loadUserProfile() {
+      function loadProfile() {
         try {
-          const raw = localStorage.getItem("defense_pulse_user_profile");
-          if (raw) return { ...DEFAULT_PROFILE, ...JSON.parse(raw) };
+          const r = localStorage.getItem("defense_pulse_profile_v2");
+          if (r) return { ...DEFAULT_PROFILE, ...JSON.parse(r) };
         } catch (e) {}
         return { ...DEFAULT_PROFILE };
       }
-
-      function saveUserProfile(p) {
-        try {
-          localStorage.setItem("defense_pulse_user_profile", JSON.stringify(p));
-        } catch (e) {}
+      function saveProfile(p) {
+        try { localStorage.setItem("defense_pulse_profile_v2", JSON.stringify(p)); } catch (e) {}
       }
 
-      let userProfile = loadUserProfile();
-
-      let initialDateFilter = urlParams.get("date") || null;
-      if (initialDateFilter === "all" || !feed.digests[initialDateFilter]) {
-        initialDateFilter = null;
-      }
-
+      let userProfile = loadProfile();
       let state = {
-        lang: initialLang,
-        domain: urlParams.get("domain") || "all",
-        country: urlParams.get("country") || null,
-        dateFilter: initialDateFilter,
+        lang: localStorage.getItem("defense_pulse_lang") || "he",
+        tab: "today", // 'today' | 'map'
+        domain: "all", // 'all' | 'personal' | 'air' | 'aerial' | 'strike' | 'naval'
+        country: null,
+        editionFilter: null,
         renderedCount: 25,
         mapRegion: "all",
         selectedMapUid: null,
         audioOpen: false,
         audioPlaying: false,
-        audioTrackIdx: 0,
+        audioIdx: 0,
         audioRate: 1.0,
-        activeAnalystStory: null
+        analystStory: null
       };
 
-      const BATCH_SIZE = 25;
+      function esc(s) {
+        const d = document.createElement("div");
+        d.textContent = s || "";
+        return d.innerHTML;
+      }
 
-      const FLAG_MAP = {
-        "israel": "🇮🇱", "ישראל": "🇮🇱", "il": "🇮🇱",
-        "germany": "🇩🇪", "גרמניה": "🇩🇪", "de": "🇩🇪",
-        "united states": "🇺🇸", "ארצות הברית": "🇺🇸", "ארה\"ב": "🇺🇸", "ארה״ב": "🇺🇸", "usa": "🇺🇸", "us": "🇺🇸",
-        "india": "🇮🇳", "הודו": "🇮🇳", "in": "🇮🇳",
-        "uae": "🇦🇪", "איחוד האמירויות": "🇦🇪", "ae": "🇦🇪",
-        "azerbaijan": "🇦🇿", "אזרבייג'ן": "🇦🇿", "az": "🇦🇿",
-        "singapore": "🇸🇬", "סינגפור": "🇸🇬", "sg": "🇸🇬",
-        "morocco": "🇲🇦", "מרוקו": "🇲🇦", "ma": "🇲🇦",
-        "south korea": "🇰🇷", "דרום קוריאה": "🇰🇷", "kr": "🇰🇷",
-        "france": "🇫🇷", "צרפת": "🇫🇷", "fr": "🇫🇷",
-        "ukraine": "🇺🇦", "אוקראינה": "🇺🇦", "ua": "🇺🇦",
-        "russia": "🇷🇺", "רוסיה": "🇷🇺", "ru": "🇷🇺",
-        "china": "🇨🇳", "סין": "🇨🇳", "cn": "🇨🇳",
-        "iran": "🇮🇷", "איראן": "🇮🇷", "ir": "🇮🇷",
-        "poland": "🇵🇱", "פולין": "🇵🇱", "pl": "🇵🇱",
-        "united kingdom": "🇬🇧", "בריטניה": "🇬🇧", "uk": "🇬🇧", "gb": "🇬🇧",
-        "nato": "🇪🇺", "נאט\"ו": "🇪🇺", "נאט״ו": "🇪🇺",
-        "europe": "🇪🇺", "אירופה": "🇪🇺",
-        "taiwan": "🇹🇼", "טייוואן": "🇹🇼", "tw": "🇹🇼",
-        "turkey": "🇹🇷", "טורקיה": "🇹🇷", "tr": "🇹🇷",
-        "japan": "🇯🇵", "יפן": "🇯🇵", "jp": "🇯🇵",
-        "australia": "🇦🇺", "אוסטרליה": "🇦🇺", "au": "🇦🇺",
-        "sweden": "🇸🇪", "שוודיה": "🇸🇪", "se": "🇸🇪",
-        "italy": "🇮🇹", "איטליה": "🇮🇹", "it": "🇮🇹",
-        "north korea": "🇰🇵", "צפון קוריאה": "🇰🇵", "kp": "🇰🇵"
+      function toast(msg) {
+        const el = document.getElementById("ios-toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        setTimeout(() => el.classList.remove("show"), 2200);
+      }
+
+      window.closeSheet = function(id) {
+        document.getElementById(id).classList.remove("open");
       };
+
+      document.querySelectorAll(".sheet-backdrop").forEach(b => {
+        b.addEventListener("click", (e) => { if (e.target === b) b.classList.remove("open"); });
+      });
 
       function getEditionSortTime(key) {
         const dig = feed.digests[key];
@@ -1370,1609 +834,645 @@
         }
         const mSlot = key.match(/^(\d{4}-\d{2}-\d{2})-(\d{4})$/);
         if (mSlot) {
-          const hh = mSlot[2].slice(0, 2);
-          const mm = mSlot[2].slice(2, 4);
-          return new Date(`${mSlot[1]}T${hh}:${mm}:00Z`).getTime() || 0;
+          return new Date(`${mSlot[1]}T${mSlot[2].slice(0,2)}:${mSlot[2].slice(2,4)}:00Z`).getTime() || 0;
         }
         const base = key.replace("-evening", "");
         const isEv = key.includes("evening");
-        const timePart = isEv ? "T18:50:00Z" : "T15:20:00Z";
-        return new Date(base + timePart).getTime() || 0;
+        return new Date(base + (isEv ? "T18:50:00Z" : "T15:20:00Z")).getTime() || 0;
       }
 
-      const sortedDates = (feed.dates || []).slice().sort((a, b) => getEditionSortTime(b) - getEditionSortTime(a));
+      function rebuildTimelineFromFeed() {
+        sortedDates = (feed.dates || Object.keys(feed.digests || {})).slice().sort((a, b) => getEditionSortTime(b) - getEditionSortTime(a));
+        globalTimeline = [];
+        editionsMeta = {};
 
-      const globalTimeline = [];
-      const editionsMeta = {};
+        sortedDates.forEach((dateKey) => {
+          const dig = feed.digests[dateKey];
+          if (!dig) return;
+          const mSlot = dateKey.match(/^(\d{4}-\d{2}-\d{2})-(\d{4})$/);
+          const slotTag = mSlot ? mSlot[2] : (dig.slot || null);
+          const isEvening = dateKey.includes("evening") || slotTag === "2200";
+          const baseDate = mSlot ? mSlot[1] : dateKey.replace("-evening", "");
+          const wendMs = getEditionSortTime(dateKey);
+          const wendIso = dig.wend || new Date(wendMs).toISOString();
 
-      sortedDates.forEach((dateKey) => {
-        const dig = feed.digests[dateKey];
-        if (!dig) return;
-        const mSlot = dateKey.match(/^(\d{4}-\d{2}-\d{2})-(\d{4})$/);
-        const slotTag = mSlot ? mSlot[2] : (dig.slot || null);
-        const isEvening = dateKey.includes("evening") || slotTag === "2200";
-        const baseDate = mSlot ? mSlot[1] : dateKey.replace("-evening", "");
-        const wendTimeMs = getEditionSortTime(dateKey);
-        const wendIso = dig.wend || new Date(wendTimeMs).toISOString();
+          editionsMeta[dateKey] = {
+            key: dateKey,
+            baseDate,
+            slot: slotTag,
+            isEvening,
+            wend: wendIso,
+            itemCount: (dig.items || []).length,
+            bluf: dig.digest?.bluf || {}
+          };
 
-        editionsMeta[dateKey] = {
-          key: dateKey,
-          baseDate: baseDate,
-          slot: slotTag,
-          isEvening: isEvening,
-          wend: wendIso,
-          wendTimeMs: wendTimeMs,
-          itemCount: (dig.items || []).length,
-          bluf: dig.digest?.bluf || {},
-          photos: dig.photos || {}
-        };
-
-        (dig.items || []).forEach((it, idx) => {
-          globalTimeline.push({
-            ...it,
-            _uid: `${dateKey}__${it.id}`,
-            _editionKey: dateKey,
-            _baseDate: baseDate,
-            _slot: slotTag,
-            _isEvening: isEvening,
-            _wend: wendIso,
-            _timestampMs: wendTimeMs - idx * 1000,
-            _photos: dig.photos || {},
-            _indexInEdition: idx
+          (dig.items || []).forEach((it, idx) => {
+            globalTimeline.push({
+              ...it,
+              _uid: `${dateKey}__${it.id}`,
+              _editionKey: dateKey,
+              _baseDate: baseDate,
+              _slot: slotTag,
+              _isEvening: isEvening,
+              _wend: wendIso,
+              _ts: wendMs - idx * 1000,
+              _photos: dig.photos || {}
+            });
           });
         });
+
+        globalTimeline.sort((a, b) => b._ts - a._ts);
+      }
+
+      // Live Cache-Busting Fetch so iPhone PWA NEVER gets stuck on an old cached script
+      window.liveFetchLatestFeed = async function(manual = false) {
+        if (manual) toast(state.lang === "he" ? "מרענן פיד חי..." : "Refreshing live stream...");
+        try {
+          const res = await fetch(`./feed_data.json?t=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) {
+            const fresh = await res.json();
+            if (fresh && fresh.digests) {
+              const prevTop = sortedDates[0];
+              feed = fresh;
+              rebuildTimelineFromFeed();
+              render();
+              if (manual) {
+                toast(state.lang === "he" ? "הפיד מעודכן לזמן אמת" : "Feed is up to date");
+              } else if (prevTop && sortedDates[0] !== prevTop) {
+                toast(state.lang === "he" ? "נוספו דיווחים שעתיים חדשים" : "New hourly reports loaded");
+              }
+              return;
+            }
+          }
+        } catch (e) {}
+        if (manual) location.reload();
+      };
+
+      // Auto-sync whenever user returns to the iPhone app from background, plus every 5 minutes
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") liveFetchLatestFeed(false);
       });
+      setInterval(() => liveFetchLatestFeed(false), 5 * 60 * 1000);
 
-      globalTimeline.sort((a, b) => b._timestampMs - a._timestampMs);
-
-      function formatHebrewDateTime(isoStr, isEvening, slot) {
+      function formatShortTime(isoStr, he) {
         if (!isoStr) return "";
         try {
           const d = new Date(isoStr);
-          const day = d.getUTCDate();
-          const monthsHe = [
-            "בינואר", "בפברואר", "במרץ", "באפריל", "במאי", "ביוני",
-            "ביולי", "באוגוסט", "בספטמבר", "באוקטובר", "בנובמבר", "בדצמבר"
-          ];
-          const month = monthsHe[d.getUTCMonth()];
-          const year = d.getUTCFullYear();
           const istH = String((d.getUTCHours() + 2) % 24).padStart(2, "0");
           const istM = String(d.getUTCMinutes()).padStart(2, "0");
-          const timeStr = `${istH}:${istM}`;
-          const edTag = slot ? `עדכון ${slot.slice(0,2)}:${slot.slice(2)}` : (isEvening ? "ערב" : "ראשי");
-          return `${day} ${month} ${year} · ${timeStr} (${edTag})`;
-        } catch (e) {
-          return isoStr;
-        }
-      }
-
-      function formatEnglishDateTime(isoStr, isEvening, slot) {
-        if (!isoStr) return "";
-        try {
-          const d = new Date(isoStr);
-          const monthsEn = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
           const day = d.getUTCDate();
-          const month = monthsEn[d.getUTCMonth()];
-          const year = d.getUTCFullYear();
-          const utcH = String(d.getUTCHours()).padStart(2, "0");
-          const utcM = String(d.getUTCMinutes()).padStart(2, "0");
-          const timeStr = `${utcH}:${utcM} UTC`;
-          const edTag = slot ? `${slot.slice(0,2)}:${slot.slice(2)} IST` : (isEvening ? "Evening" : "Main");
-          return `${month} ${day}, ${year} · ${timeStr} (${edTag})`;
-        } catch (e) {
-          return isoStr;
-        }
+          const monthsHe = ["בינו׳","בפבר׳","במרץ","באפר׳","במאי","ביוני","ביולי","באוג׳","בספט׳","באוק׳","בנוב׳","בדצמ׳"];
+          const monthsEn = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+          return he ? `${day} ${monthsHe[d.getUTCMonth()]} · ${istH}:${istM}` : `${monthsEn[d.getUTCMonth()]} ${day} · ${istH}:${istM}`;
+        } catch (e) { return ""; }
       }
-
-      function formatEditionTitle(dateKey, he) {
-        const meta = editionsMeta[dateKey];
-        if (!meta) return dateKey;
-        const base = meta.baseDate;
-        const isEv = meta.isEvening;
-        const slot = meta.slot;
-        const parts = base.split("-");
-        if (parts.length < 3) return dateKey;
-        const day = parseInt(parts[2], 10);
-        const slotFormatted = slot ? `${slot.slice(0,2)}:${slot.slice(2)}` : "";
-        if (he) {
-          const monthsHe = {
-            "01": "בינואר", "02": "בפברואר", "03": "במרץ", "04": "באפריל",
-            "05": "במאי", "06": "ביוני", "07": "ביולי", "08": "באוגוסט",
-            "09": "בספטמבר", "10": "באוקטובר", "11": "בנובמבר", "12": "בדצמבר"
-          };
-          const edLabel = slotFormatted ? `עדכון שעתי ${slotFormatted}` : (isEv ? "מהדורת ערב" : "מהדורה ראשית");
-          return `${day} ${monthsHe[parts[1]] || parts[1]} ${parts[0]} · ${edLabel}`;
-        } else {
-          const monthsEn = {
-            "01": "Jan", "02": "Feb", "03": "Mar", "04": "Apr",
-            "05": "May", "06": "Jun", "07": "Jul", "08": "Aug",
-            "09": "Sep", "10": "Oct", "11": "Nov", "12": "Dec"
-          };
-          const edLabel = slotFormatted ? `${slotFormatted} Hourly Update` : (isEv ? "Evening Edition" : "Main Edition");
-          return `${monthsEn[parts[1]] || parts[1]} ${day}, ${parts[0]} · ${edLabel}`;
-        }
-      }
-
-      function hid(id, he) {
-        if (!he || !id) return id || "";
-        const map = { A: "א", B: "ב", C: "ג", D: "ד" };
-        return (map[id[0]] || id[0]) + id.slice(1);
-      }
-
-      function esc(str) {
-        const div = document.createElement("div");
-        div.textContent = str || "";
-        return div.innerHTML;
-      }
-
-      function showToast(msg) {
-        const t = document.getElementById("capsule-toast");
-        if (!t) return;
-        t.textContent = msg;
-        t.classList.add("show");
-        setTimeout(() => t.classList.remove("show"), 2400);
-      }
-
-      function itemMatchesCountry(it, targetCountry) {
-        if (!targetCountry) return true;
-        const target = targetCountry.trim().toLowerCase();
-        const cen = (it.country || "").toLowerCase();
-        const che = (it.countryHe || "").toLowerCase();
-        return cen.includes(target) || che.includes(target);
-      }
-
-      function itemMatchesUserProfile(it) {
-        if (!userProfile.filterByProfile) return true;
-        const domMatch = userProfile.domains.includes(it.domain);
-        if (!domMatch) return false;
-        if (userProfile.countries && userProfile.countries.length > 0) {
-          const cMatch = userProfile.countries.some(c => itemMatchesCountry(it, c));
-          if (cMatch || it.priority === "high") return true;
-          return false;
-        }
-        return true;
-      }
-
-      let filteredItemsCache = [];
-      let scrollObserver = null;
 
       function getFilteredItems() {
-        let items = globalTimeline;
-        if (state.dateFilter) {
-          items = items.filter(i => i._editionKey === state.dateFilter);
+        let list = globalTimeline;
+        if (state.editionFilter) {
+          list = list.filter(i => i._editionKey === state.editionFilter);
         }
-        if (state.domain !== "all" && state.domain !== "map") {
-          items = items.filter(i => i.domain === state.domain);
+        if (state.domain === "personal") {
+          list = list.filter(i => {
+            if (!userProfile.domains.includes(i.domain)) return false;
+            if (i.priority === "high") return true;
+            return userProfile.countries.some(c =>
+              (i.country || "").toLowerCase().includes(c.toLowerCase()) ||
+              (i.countryHe || "").toLowerCase().includes(c.toLowerCase())
+            );
+          });
+        } else if (state.domain !== "all") {
+          list = list.filter(i => i.domain === state.domain);
         }
         if (state.country) {
-          items = items.filter(i => itemMatchesCountry(i, state.country));
+          const t = state.country.toLowerCase();
+          list = list.filter(i => (i.country || "").toLowerCase().includes(t) || (i.countryHe || "").toLowerCase().includes(t));
         }
-        if (userProfile.filterByProfile) {
-          items = items.filter(itemMatchesUserProfile);
-        }
-        return items;
-      }
-
-      // ========================================================================
-      // 1. PERSONALIZED ONBOARDING & PROFILE SHEET
-      // ========================================================================
-      window.openProfileSheet = function() {
-        renderProfileSheet();
-        document.getElementById("profile-sheet").classList.add("open");
-      };
-
-      window.toggleProfileFilterMode = function() {
-        if (!userProfile.onboarded) {
-          openProfileSheet();
-          return;
-        }
-        userProfile.filterByProfile = !userProfile.filterByProfile;
-        saveUserProfile(userProfile);
-        state.renderedCount = BATCH_SIZE;
-        render();
-        showToast(
-          state.lang === "he"
-            ? (userProfile.filterByProfile ? "🎯 הפיד האישי שלך הופעל" : "🌐 מציג את כל הפיד העולמי")
-            : (userProfile.filterByProfile ? "🎯 Personalized Stream Active" : "🌐 Showing Full Global Stream")
-        );
-      };
-
-      window.dismissOnboardingBanner = function() {
-        userProfile.bannerDismissed = true;
-        saveUserProfile(userProfile);
-        render();
-      };
-
-      window.toggleProfileArrayItem = function(field, val) {
-        const arr = userProfile[field] || [];
-        const idx = arr.indexOf(val);
-        if (idx >= 0) {
-          if (arr.length > 1) arr.splice(idx, 1);
-        } else {
-          arr.push(val);
-        }
-        userProfile[field] = arr;
-        userProfile.onboarded = true;
-        saveUserProfile(userProfile);
-        renderProfileSheet();
-      };
-
-      function renderProfileSheet() {
-        const he = state.lang === "he";
-        document.getElementById("sheet-profile-title").textContent = he
-          ? "🎯 התאמה אישית — Defense Tech Pulse"
-          : "🎯 Personalize Your Defense Tech Pulse";
-        document.getElementById("close-profile-sheet").textContent = he ? "שמור והחל" : "Save & Apply";
-        document.getElementById("sheet-profile-desc").textContent = he
-          ? "בחר את הזירות, המדינות והטכנולוגיות שמעניינות אותך. הפיד החי, התדרוך הקולי והתראות ה-Push יתאימו את עצמם לפרופיל שלך."
-          : "Select your priority domains, focus countries, and technologies. Your live stream, AI audio briefing, and alerts adapt automatically.";
-
-        const domainOpts = [
-          { id: "air", label: he ? "🛡️ הגנה אווירית ויירוט (C-UAS)" : "🛡️ Air & Missile Defense (C-UAS)" },
-          { id: "aerial", label: he ? "✈️ פלטפורמות אוויריות ו-CCA" : "✈️ Aerial Platforms & CCAs" },
-          { id: "strike", label: he ? "🚀 תקיפה, טילים והיפר-קולי" : "🚀 Strike, Missiles & Hypersonics" },
-          { id: "naval", label: he ? "⚓ לוחמה ימית וכלי שיט אוטונומיים" : "⚓ Naval & Autonomous Maritime" }
-        ];
-
-        const countryOpts = [
-          { id: "Israel", label: he ? "🇮🇱 ישראל" : "🇮🇱 Israel" },
-          { id: "United States", label: he ? "🇺🇸 ארה״ב" : "🇺🇸 United States" },
-          { id: "Germany", label: he ? "🇩🇪 גרמניה" : "🇩🇪 Germany" },
-          { id: "India", label: he ? "🇮🇳 הודו" : "🇮🇳 India" },
-          { id: "UAE", label: he ? "🇦🇪 איחוד האמירויות" : "🇦🇪 UAE" },
-          { id: "Ukraine", label: he ? "🇺🇦 אוקראינה" : "🇺🇦 Ukraine" },
-          { id: "South Korea", label: he ? "🇰🇷 דרום קוריאה" : "🇰🇷 South Korea" },
-          { id: "Azerbaijan", label: he ? "🇦🇿 אזרבייג'ן" : "🇦🇿 Azerbaijan" },
-          { id: "Singapore", label: he ? "🇸🇬 סינגפור" : "🇸🇬 Singapore" },
-          { id: "Morocco", label: he ? "🇲🇦 מרוקו" : "🇲🇦 Morocco" },
-          { id: "Iran", label: he ? "🇮🇷 איראן" : "🇮🇷 Iran" },
-          { id: "China", label: he ? "🇨🇳 סין" : "🇨🇳 China" },
-          { id: "Russia", label: he ? "🇷🇺 רוסיה" : "🇷🇺 Russia" },
-          { id: "Turkey", label: he ? "🇹🇷 טורקיה" : "🇹🇷 Turkey" }
-        ];
-
-        const techOpts = [
-          { id: "cuas", label: he ? "⚡ לייזר ויירוט רחפנים (Directed Energy)" : "⚡ Directed Energy & C-UAS" },
-          { id: "hypersonic", label: he ? "☄️ טילים בליסטיים והיפר-קוליים" : "☄️ Ballistic & Hypersonic Missiles" },
-          { id: "cca", label: he ? "🤖 כטב״מי קרב שיתופיים וחימוש משוטט" : "🤖 CCAs & Loitering Munitions" },
-          { id: "naval_usv", label: he ? "🌊 צוללות וכלי שיט בלתי-מאוישים (USV/UUV)" : "🌊 Armed USVs & XLUUVs" },
-          { id: "radar_ew", label: he ? "📡 מכ״מי AESA ולוחמה אלקטרונית" : "📡 AESA Radars & Electronic Warfare" }
-        ];
-
-        const body = document.getElementById("profile-sheet-body");
-        body.innerHTML = `
-          <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--card-sec);border-radius:12px;margin-bottom:0.8rem;">
-            <div>
-              <strong style="font-size:0.9rem;">${he ? "הפעל סינון פיד לפי הפרופיל האישי שלי" : "Filter Live Stream by My Personal Profile"}</strong>
-              <div style="font-size:0.78rem;color:var(--text-sec);">${he ? "ידיעות עדיפות עליונה (HIGH PRIORITY) יוצגו תמיד" : "HIGH PRIORITY breaking items are always included"}</div>
-            </div>
-            <input type="checkbox" ${userProfile.filterByProfile ? "checked" : ""} onchange="userProfile.filterByProfile=this.checked;userProfile.onboarded=true;saveUserProfile(userProfile);render();" style="width:20px;height:20px;accent-color:var(--accent);cursor:pointer;" />
-          </div>
-
-          <div class="onboard-section-title">${he ? "1. זירות ותחומי עניין" : "1. Defense Domains"}</div>
-          <div class="onboard-chips-grid">
-            ${domainOpts.map(d => `
-              <button type="button" class="onboard-chip ${userProfile.domains.includes(d.id) ? "selected" : ""}" onclick="toggleProfileArrayItem('domains', '${d.id}')">
-                <span>${userProfile.domains.includes(d.id) ? "✓" : "+"}</span>
-                <span>${d.label}</span>
-              </button>
-            `).join("")}
-          </div>
-
-          <div class="onboard-section-title">${he ? "2. מדינות מיקוד ומעקב" : "2. Focus Countries"}</div>
-          <div class="onboard-chips-grid">
-            ${countryOpts.map(c => `
-              <button type="button" class="onboard-chip ${userProfile.countries.includes(c.id) ? "selected" : ""}" onclick="toggleProfileArrayItem('countries', '${c.id}')">
-                <span>${userProfile.countries.includes(c.id) ? "✓" : "+"}</span>
-                <span>${c.label}</span>
-              </button>
-            `).join("")}
-          </div>
-
-          <div class="onboard-section-title">${he ? "3. טכנולוגיות מפתח והתראות Push" : "3. Priority Technologies"}</div>
-          <div class="onboard-chips-grid">
-            ${techOpts.map(t => `
-              <button type="button" class="onboard-chip ${userProfile.techTags.includes(t.id) ? "selected" : ""}" onclick="toggleProfileArrayItem('techTags', '${t.id}')">
-                <span>${userProfile.techTags.includes(t.id) ? "✓" : "+"}</span>
-                <span>${t.label}</span>
-              </button>
-            `).join("")}
-          </div>
-        `;
-      }
-
-      document.getElementById("close-profile-sheet").addEventListener("click", () => {
-        userProfile.onboarded = true;
-        userProfile.bannerDismissed = true;
-        saveUserProfile(userProfile);
-        document.getElementById("profile-sheet").classList.remove("open");
-        state.renderedCount = BATCH_SIZE;
-        render();
-        showToast(state.lang === "he" ? "הפרופיל האישי שלך נשמר!" : "Personal intelligence profile saved!");
-      });
-
-      // ========================================================================
-      // 2. GEMINI AUDIO BRIEFING / TTS PODCAST PLAYER
-      // ========================================================================
-      let activeUtterance = null;
-      let activeAudioElement = null;
-
-      function getAudioPlaylist() {
-        const list = filteredItemsCache.length > 0 ? filteredItemsCache.slice(0, 10) : globalTimeline.slice(0, 10);
         return list;
       }
 
-      window.toggleAudioBriefingBar = function() {
+      let filteredCache = [];
+      let scrollObserver = null;
+
+      window.toggleLang = function() {
+        state.lang = state.lang === "he" ? "en" : "he";
+        try { localStorage.setItem("defense_pulse_lang", state.lang); } catch (e) {}
+        if (state.audioPlaying) stopAudio();
+        render();
+      };
+
+      window.switchPrimaryTab = function(tabName) {
+        state.tab = tabName;
+        document.getElementById("nav-today").classList.toggle("active", tabName === "today");
+        document.getElementById("nav-map").classList.toggle("active", tabName === "map");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+
+      document.querySelectorAll("#domain-pills .topic-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const dom = btn.getAttribute("data-domain");
+          if (dom === "archive") {
+            openArchiveSheet();
+            return;
+          }
+          state.tab = "today";
+          state.domain = dom;
+          state.renderedCount = 25;
+          document.querySelectorAll("#domain-pills .topic-pill").forEach(b => b.classList.toggle("active", b === btn));
+          document.getElementById("nav-today").classList.add("active");
+          document.getElementById("nav-map").classList.remove("active");
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      // Share via Native iOS Share Sheet
+      window.shareCard = async function(uid) {
+        const it = globalTimeline.find(x => x._uid === uid);
+        if (!it) return;
+        const title = it.h[state.lang];
+        const previewUrl = `https://t4l-y3h0.github.io/defense-digest/s/${encodeURIComponent(it._editionKey)}/${encodeURIComponent(it.id)}-${state.lang}.html`;
+        if (navigator.share) {
+          try {
+            await navigator.share({ title, text: title, url: previewUrl });
+            return;
+          } catch (e) { if (e.name === "AbortError") return; }
+        }
+        try {
+          await navigator.clipboard.writeText(`${title}\n${previewUrl}`);
+          toast(state.lang === "he" ? "הקישור הועתק" : "Link copied");
+        } catch (e) {}
+      };
+
+      // Audio Briefing
+      window.toggleAudioBriefing = function() {
         state.audioOpen = !state.audioOpen;
-        if (state.audioOpen && !state.audioPlaying) {
-          playAudioTrack(0);
-        } else if (!state.audioOpen) {
-          stopAudioBriefing();
+        if (state.audioOpen) {
+          playTrack(0);
+        } else {
+          stopAudio();
         }
-        renderAudioBarUI();
+        renderMiniplayer();
       };
 
-      window.stopAudioBriefing = function() {
+      window.stopAudio = function() {
         state.audioPlaying = false;
-        if (window.speechSynthesis) {
-          window.speechSynthesis.cancel();
-        }
-        if (activeAudioElement) {
-          activeAudioElement.pause();
-          activeAudioElement = null;
-        }
-        document.querySelectorAll(".story-card.audio-active").forEach(el => el.classList.remove("audio-active"));
-        renderAudioBarUI();
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        renderMiniplayer();
       };
 
-      window.toggleAudioPlayPause = function() {
-        if (state.audioPlaying) {
-          stopAudioBriefing();
-        } else {
-          playAudioTrack(state.audioTrackIdx);
-        }
-      };
-
-      window.stepAudioTrack = function(delta) {
-        const playlist = getAudioPlaylist();
-        if (!playlist.length) return;
-        let nextIdx = (state.audioTrackIdx + delta + playlist.length) % playlist.length;
-        playAudioTrack(nextIdx);
-      };
-
-      window.cycleAudioSpeed = function() {
-        const rates = [1.0, 1.25, 1.5];
-        const next = rates[(rates.indexOf(state.audioRate) + 1) % rates.length];
-        state.audioRate = next;
-        if (state.audioPlaying) {
-          playAudioTrack(state.audioTrackIdx);
-        } else {
-          renderAudioBarUI();
-        }
-      };
-
-      function playAudioTrack(idx) {
-        const playlist = getAudioPlaylist();
-        if (!playlist.length) return;
-        stopAudioBriefing();
-
+      window.playTrack = function(idx) {
+        const list = (filteredCache.length ? filteredCache : globalTimeline).slice(0, 10);
+        if (!list.length) return;
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
         state.audioOpen = true;
-        state.audioTrackIdx = Math.max(0, Math.min(idx, playlist.length - 1));
         state.audioPlaying = true;
-        const item = playlist[state.audioTrackIdx];
+        state.audioIdx = (idx + list.length) % list.length;
+        const it = list[state.audioIdx];
         const he = state.lang === "he";
-
-        // Highlight active card in feed
-        const cardEl = document.getElementById("story-" + item._uid);
-        if (cardEl) {
-          cardEl.classList.add("audio-active");
-          cardEl.scrollIntoView({ behavior: "smooth", block: "center" });
-        }
-
-        renderAudioBarUI();
-
-        const scriptText = he
-          ? `דיווח ${state.audioTrackIdx + 1} מתוך ${playlist.length}. זירת ${item.countryHe || item.country}. ${item.h.he}. ${item.s?.he || item.what.he}`
-          : `Report ${state.audioTrackIdx + 1} of ${playlist.length}. ${item.country}. ${item.h.en}. ${item.s?.en || item.what.en}`;
+        renderMiniplayer();
 
         if ('speechSynthesis' in window) {
-          try {
-            window.speechSynthesis.cancel();
-            const u = new SpeechSynthesisUtterance(scriptText);
-            u.lang = he ? "he-IL" : "en-US";
-            u.rate = state.audioRate;
-            u.onend = () => {
-              if (state.audioPlaying && state.audioTrackIdx + 1 < playlist.length) {
-                playAudioTrack(state.audioTrackIdx + 1);
-              } else {
-                stopAudioBriefing();
-              }
-            };
-            u.onerror = () => {
-              state.audioPlaying = false;
-              renderAudioBarUI();
-            };
-            activeUtterance = u;
-            window.speechSynthesis.speak(u);
-          } catch (e) {
-            console.warn("Speech synthesis warning:", e);
-          }
-        } else {
-          showToast(he ? "מנוע הקראה קולית אינו נתמך בדפדפן זה" : "Speech synthesis not supported in this browser");
+          const u = new SpeechSynthesisUtterance(`${it.h[state.lang]}. ${(it.s && it.s[state.lang]) || it.what[state.lang]}`);
+          u.lang = he ? "he-IL" : "en-US";
+          u.rate = state.audioRate;
+          u.onend = () => {
+            if (state.audioPlaying && state.audioIdx + 1 < list.length) playTrack(state.audioIdx + 1);
+            else stopAudio();
+          };
+          window.speechSynthesis.speak(u);
         }
-      }
+      };
 
-      function renderAudioBarUI() {
-        const bar = document.getElementById("audio-briefing-bar");
-        if (!bar) return;
-        const he = state.lang === "he";
-        const playlist = getAudioPlaylist();
-        const current = playlist[state.audioTrackIdx] || playlist[0];
+      window.cycleSpeed = function() {
+        const rates = [1.0, 1.25, 1.5];
+        state.audioRate = rates[(rates.indexOf(state.audioRate) + 1) % rates.length];
+        if (state.audioPlaying) playTrack(state.audioIdx);
+        else renderMiniplayer();
+      };
 
-        bar.classList.toggle("open", state.audioOpen);
-        bar.classList.toggle("playing", state.audioPlaying);
-
-        if (!current) return;
-        bar.innerHTML = `
-          <div class="audio-info-col">
-            <div class="audio-wave-box">
-              <span class="wave-bar"></span>
-              <span class="wave-bar"></span>
-              <span class="wave-bar"></span>
-              <span class="wave-bar"></span>
-            </div>
-            <div class="audio-track-meta">
-              <div class="audio-eyebrow">
-                <span>🎧 ${he ? "תדרוך קולי AI · GEMINI TTS" : "GEMINI AI AUDIO BRIEFING"}</span>
-                <span>(${state.audioTrackIdx + 1}/${playlist.length})</span>
-              </div>
-              <div class="audio-track-title">${esc(current.h[state.lang])}</div>
-            </div>
-          </div>
-          <div class="audio-controls-group">
-            <button type="button" class="audio-ctrl-btn" onclick="stepAudioTrack(-1)" title="${he ? 'הקודם' : 'Previous'}">⏮</button>
-            <button type="button" class="audio-ctrl-btn play-main" onclick="toggleAudioPlayPause()">
-              ${state.audioPlaying ? (he ? "⏸ השהה" : "⏸ Pause") : (he ? "▶ נגן" : "▶ Play")}
-            </button>
-            <button type="button" class="audio-ctrl-btn" onclick="stepAudioTrack(1)" title="${he ? 'הבא' : 'Next'}">⏭</button>
-            <button type="button" class="audio-ctrl-btn" onclick="cycleAudioSpeed()">${state.audioRate}x</button>
-            <button type="button" class="audio-ctrl-btn" onclick="state.audioOpen=false;stopAudioBriefing();" title="${he ? 'סגור' : 'Close'}">✕</button>
+      function renderMiniplayer() {
+        const mp = document.getElementById("audio-miniplayer");
+        document.getElementById("nav-audio").classList.toggle("active", state.audioOpen);
+        mp.classList.toggle("open", state.audioOpen);
+        if (!state.audioOpen) return;
+        const list = (filteredCache.length ? filteredCache : globalTimeline).slice(0, 10);
+        const cur = list[state.audioIdx] || list[0];
+        if (!cur) return;
+        mp.innerHTML = `
+          <div class="miniplayer-title">${esc(cur.h[state.lang])}</div>
+          <div class="miniplayer-controls">
+            <button type="button" class="mp-btn" onclick="playTrack(${state.audioIdx - 1})">⏮</button>
+            <button type="button" class="mp-btn primary" onclick="${state.audioPlaying ? 'stopAudio()' : `playTrack(${state.audioIdx})`}">${state.audioPlaying ? "⏸" : "▶"}</button>
+            <button type="button" class="mp-btn" onclick="playTrack(${state.audioIdx + 1})">⏭</button>
+            <button type="button" class="mp-btn" onclick="cycleSpeed()">${state.audioRate}x</button>
+            <button type="button" class="mp-btn" onclick="state.audioOpen=false;stopAudio();">✕</button>
           </div>
         `;
       }
 
-      // ========================================================================
-      // 3. SMART WEAPON SYSTEM CARDS & ARCHIVE DOSSIER
-      // ========================================================================
-      window.openWeaponCard = function(systemJsonStr) {
-        try {
-          const sys = JSON.parse(decodeURIComponent(systemJsonStr));
-          const he = state.lang === "he";
-          document.getElementById("sheet-weapon-title").textContent = he
-            ? `🛡️ ${sys.name_he || sys.name_en}`
-            : `🛡️ ${sys.name_en}`;
-          document.getElementById("close-weapon-sheet").textContent = he ? "סגור" : "Close";
+      // Weapon Dossier Sheet
+      window.openWeaponSheet = function(encodedSys) {
+        const sys = JSON.parse(decodeURIComponent(encodedSys));
+        const he = state.lang === "he";
+        document.getElementById("weapon-sheet-title").textContent = he ? (sys.name_he || sys.name_en) : sys.name_en;
+        const kw = (sys.name_en || "").split("/")[0].split("(")[0].trim().toLowerCase();
+        const related = globalTimeline.filter(x =>
+          (x.systems || []).some(s => s.id === sys.id) ||
+          (kw.length > 3 && `${x.h.en} ${x.what.en}`.toLowerCase().includes(kw))
+        ).slice(0, 6);
 
-          // Find all related stories in globalTimeline mentioning this weapon system
-          const kw = (sys.name_en || "").split("/")[0].split("(")[0].trim().toLowerCase();
-          const kwHe = (sys.name_he || "").split("/")[0].split("(")[0].trim().toLowerCase();
-          const relatedStories = globalTimeline.filter(it => {
-            if ((it.systems || []).some(s => s.id === sys.id || s.name_en === sys.name_en)) return true;
-            const blob = `${it.h.en} ${it.h.he} ${it.what.en} ${it.what.he}`.toLowerCase();
-            return (kw.length > 3 && blob.includes(kw)) || (kwHe.length > 3 && blob.includes(kwHe));
-          }).slice(0, 8);
-
-          const body = document.getElementById("weapon-sheet-body");
-          body.innerHTML = `
-            <div style="margin-bottom:0.9rem;">
-              <span class="mini-badge domain" style="font-size:0.8rem;padding:4px 10px;">
-                ${esc(he ? (sys.category_he || sys.category_en) : sys.category_en)}
-              </span>
-            </div>
-
-            <div class="dossier-grid">
-              <div class="dossier-stat-box">
-                <span class="dossier-stat-lbl">${he ? "יצרן ראשי / קבלן" : "Prime Contractor"}</span>
-                <span class="dossier-stat-val">${esc(sys.manufacturer || "Classified / N/A")}</span>
-              </div>
-              <div class="dossier-stat-box">
-                <span class="dossier-stat-lbl">${he ? "מדינת מקור / מפעיל" : "Origin / Operator"}</span>
-                <span class="dossier-stat-val">${esc(sys.country || "Global")}</span>
-              </div>
-            </div>
-
-            <div style="background:var(--card-sec);border:1px solid var(--border);border-radius:14px;padding:1rem;margin-bottom:1.2rem;">
-              <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;color:var(--accent);margin-bottom:0.35rem;">
-                ${he ? "⚙️ מפרט טכני ויכולות מבצעיות" : "⚙️ Technical Specifications & Capabilities"}
-              </div>
-              <div style="font-size:0.92rem;line-height:1.6;">
-                ${esc(he ? (sys.specs_he || sys.specs_en) : sys.specs_en)}
-              </div>
-            </div>
-
-            <div style="font-size:0.85rem;font-weight:800;margin-bottom:0.6rem;color:var(--text-sec);">
-              ${he ? `📚 היסטוריית דיווחים בארכיון (${relatedStories.length})` : `📚 Related Intelligence Reports in Archive (${relatedStories.length})`}
-            </div>
-            <div style="display:flex;flex-direction:column;gap:8px;">
-              ${relatedStories.map(st => `
-                <button type="button" class="date-jump-btn" style="text-align:start;flex-direction:column;align-items:flex-start;gap:4px;" onclick="document.getElementById('weapon-sheet').classList.remove('open');jumpToStoryUid('${st._uid}');">
-                  <span style="font-size:0.74rem;color:var(--accent);">${esc(st._baseDate)} · ${esc(he ? st.countryHe : st.country)}</span>
-                  <span style="font-size:0.88rem;font-weight:800;">${esc(st.h[state.lang])}</span>
-                </button>
-              `).join("")}
-            </div>
-          `;
-          document.getElementById("weapon-sheet").classList.add("open");
-        } catch (e) {
-          console.error("Failed opening weapon card:", e);
-        }
+        document.getElementById("weapon-sheet-body").innerHTML = `
+          <div style="font-size:0.8rem;font-weight:800;color:var(--crimson);margin-bottom:10px;">
+            ${esc(he ? (sys.category_he || sys.category_en) : sys.category_en)} · ${esc(sys.manufacturer)} (${esc(sys.country)})
+          </div>
+          <div style="background:var(--surface-sec);padding:14px 16px;border-radius:16px;font-size:0.92rem;line-height:1.6;margin-bottom:16px;">
+            ${esc(he ? (sys.specs_he || sys.specs_en) : sys.specs_en)}
+          </div>
+          <div style="font-size:0.78rem;font-weight:800;color:var(--text-ter);text-transform:uppercase;margin-bottom:8px;">
+            ${he ? "דיווחים קשורים בארכיון" : "Related Reports in Archive"}
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            ${related.map(r => `
+              <button type="button" onclick="closeSheet('weapon-sheet');jumpToStory('${r._uid}');" style="text-align:start;background:var(--surface-sec);border:none;padding:11px 14px;border-radius:14px;color:var(--text);cursor:pointer;font-family:inherit;">
+                <div style="font-size:0.73rem;color:var(--crimson);font-weight:700;">${esc(r._baseDate)} · ${esc(he ? r.countryHe : r.country)}</div>
+                <div style="font-size:0.88rem;font-weight:700;margin-top:2px;">${esc(r.h[state.lang])}</div>
+              </button>
+            `).join("")}
+          </div>
+        `;
+        document.getElementById("weapon-sheet").classList.add("open");
       };
 
-      window.jumpToStoryUid = function(uid) {
-        if (state.domain === "map") {
-          state.domain = "all";
-          document.querySelectorAll(".editorial-tabs .tab-item").forEach(b => {
-            b.classList.toggle("active", b.getAttribute("data-domain") === "all");
-          });
-        }
-        const idx = filteredItemsCache.findIndex(x => x._uid === uid);
-        if (idx >= 0) {
-          state.renderedCount = Math.max(state.renderedCount, idx + 5);
-        } else {
-          state.country = null;
-          state.dateFilter = null;
-          state.domain = "all";
-          state.renderedCount = 120;
-        }
+      window.jumpToStory = function(uid) {
+        state.tab = "today";
+        state.domain = "all";
+        state.country = null;
+        state.editionFilter = null;
+        state.renderedCount = 120;
         render();
         setTimeout(() => {
           const el = document.getElementById("story-" + uid);
-          if (el) {
-            el.scrollIntoView({ behavior: "smooth", block: "center" });
-            el.classList.add("highlight-target");
-            setTimeout(() => el.classList.remove("highlight-target"), 2500);
-          }
-        }, 100);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 80);
       };
 
-      // ========================================================================
-      // 4. ASK GEMINI ANALYST (PER-STORY AI INTELLIGENCE ANALYST)
-      // ========================================================================
+      // Gemini Analyst Sheet
       window.configureGeminiKey = function() {
-        const he = state.lang === "he";
-        const current = localStorage.getItem("defense_pulse_gemini_key") || "";
-        const val = prompt(
-          he
-            ? "הזן מפתח Gemini API לחיבור ישיר למודל Gemini 4 Hydrogen (נשמר מקומית בדפדפן שלך בלבד, או השאר ריק לשימוש במנוע הסינתזה המובנה של האפליקציה):"
-            : "Enter your Gemini API Key for direct live Gemini 4 Hydrogen queries (stored locally on your device only, or leave blank for built-in archive intelligence synthesis):",
-          current
-        );
-        if (val !== null) {
-          localStorage.setItem("defense_pulse_gemini_key", val.trim());
-          showToast(he ? "הגדרות Gemini AI עודכנו" : "Gemini AI settings updated");
+        const cur = localStorage.getItem("defense_pulse_gemini_key") || "";
+        const v = prompt(state.lang === "he" ? "הזן מפתח Gemini API לחיבור חי למודל Gemini 4:" : "Enter Gemini API Key for live Gemini 4 queries:", cur);
+        if (v !== null) {
+          localStorage.setItem("defense_pulse_gemini_key", v.trim());
+          toast(state.lang === "he" ? "מפתח נשמר" : "API Key saved");
         }
       };
 
-      window.openGeminiAnalyst = function(uid) {
+      window.openAnalyst = function(uid) {
         const it = globalTimeline.find(x => x._uid === uid);
         if (!it) return;
-        state.activeAnalystStory = it;
+        state.analystStory = it;
         const he = state.lang === "he";
-
-        document.getElementById("sheet-analyst-title").textContent = he
-          ? "🤖 אנליסט מודיעין AI (Gemini 4)"
-          : "🤖 Gemini 4 Defense Intelligence Analyst";
-        document.getElementById("close-analyst-sheet").textContent = he ? "סגור" : "Close";
-        document.getElementById("analyst-story-context").textContent = `${hid(it.id, he)}. ${it.h[state.lang]} (${he ? it.countryHe : it.country})`;
-        document.getElementById("analyst-input-field").placeholder = he
-          ? "שאל כל שאלה טכנית, מבצעית או היסטורית על הידיעה..."
-          : "Ask any technical, operational, or historical question about this story...";
-        document.getElementById("analyst-send-btn").textContent = he ? "נתח" : "Analyze";
-
+        document.getElementById("analyst-story-headline").textContent = it.h[state.lang];
         const prompts = he
-          ? [
-              "מה המשמעות האסטרטגית והמבצעית לישראל?",
-              "השווה את המערכת למקבילות בעולם",
-              "אילו דיווחים קודמים בארכיון קשורים לנושא?",
-              "סכם את המפרט הטכני ונתוני העסקה"
-            ]
-          : [
-              "What are the strategic & operational implications for Israel?",
-              "Compare this system to global equivalents",
-              "Show related historical reports in our archive",
-              "Summarize key technical specs & contract figures"
-            ];
-
-        document.getElementById("analyst-quick-prompts").innerHTML = prompts.map(p => `
-          <button type="button" class="quick-prompt-chip" onclick="askAnalystQuestion('${esc(p)}')">${esc(p)}</button>
-        `).join("");
-
-        // Initial automatic executive brief
-        const sysSummary = (it.systems || []).map(s => he ? `${s.name_he}: ${s.specs_he}` : `${s.name_en}: ${s.specs_en}`).join(" | ");
-        const initialHtml = `
-          <div class="chat-msg assistant">
-            <strong>${he ? "ניתוח ראשוני מוכן:" : "Initial Tactical Assessment Ready:"}</strong><br/>
-            ${esc(it.why ? it.why[state.lang] : it.what[state.lang])}
-            ${sysSummary ? `<br/><br/><strong>${he ? "נתוני מערכת מזוהים:" : "Identified System Specs:"}</strong> ${esc(sysSummary)}` : ""}
-          </div>
+          ? ["משמעויות לישראל", "השוואה למערכות מקבילות", "נתונים טכניים ועלות", "דיווחים קודמים בארכיון"]
+          : ["Israel implications", "Compare to global systems", "Specs & contract value", "Related archive reports"];
+        document.getElementById("analyst-prompts").innerHTML = prompts.map(p =>
+          `<button type="button" class="prompt-pill" onclick="sendAnalystPrompt('${esc(p)}')">${esc(p)}</button>`
+        ).join("");
+        document.getElementById("analyst-chat").innerHTML = `
+          <div class="bubble ai">${esc((it.why && it.why[state.lang]) || it.what[state.lang])}</div>
         `;
-        document.getElementById("analyst-chat-history").innerHTML = initialHtml;
         document.getElementById("analyst-sheet").classList.add("open");
       };
 
-      window.askAnalystQuestion = async function(qText) {
-        const it = state.activeAnalystStory;
-        if (!it || !qText.trim()) return;
+      window.sendAnalystPrompt = async function(q) {
+        const it = state.analystStory;
+        if (!it || !q.trim()) return;
         const he = state.lang === "he";
-        const chatBox = document.getElementById("analyst-chat-history");
+        const chat = document.getElementById("analyst-chat");
+        chat.innerHTML += `<div class="bubble user">${esc(q)}</div>`;
+        const ansEl = document.createElement("div");
+        ansEl.className = "bubble ai";
+        ansEl.textContent = he ? "מנתח..." : "Analyzing...";
+        chat.appendChild(ansEl);
+        chat.scrollTop = chat.scrollHeight;
 
-        const userDiv = document.createElement("div");
-        userDiv.className = "chat-msg user";
-        userDiv.textContent = qText;
-        chatBox.appendChild(userDiv);
-
-        const respDiv = document.createElement("div");
-        respDiv.className = "chat-msg assistant";
-        respDiv.textContent = he ? "מנתח נתונים ומצליב מול ארכיון המודיעין..." : "Analyzing & cross-referencing intelligence archive...";
-        chatBox.appendChild(respDiv);
-        chatBox.scrollTop = chatBox.scrollHeight;
-
-        // Gather related historical items from the archive
-        const related = globalTimeline.filter(x =>
-          x._uid !== it._uid && (x.country === it.country || x.domain === it.domain)
-        ).slice(0, 5);
-
-        const apiKey = localStorage.getItem("defense_pulse_gemini_key");
-        if (apiKey) {
+        const key = localStorage.getItem("defense_pulse_gemini_key");
+        if (key) {
           try {
-            const prompt = `You are the senior defense technology intelligence analyst for Defense Tech Pulse.
-Answer the user's question in ${he ? "Hebrew" : "English"} concisely, accurately, and technically based on this verified story and archive context:
-STORY HEADLINE: ${it.h[state.lang]}
-WHAT HAPPENED: ${it.what[state.lang]}
-KEY SPECS/FIGURES: ${JSON.stringify(it.figs || {})}
-STRATEGIC SIGNIFICANCE: ${(it.why || {})[state.lang] || ""}
-ISRAEL IMPLICATIONS: ${(it.israel || {})[state.lang] || ""}
-IDENTIFIED WEAPON SYSTEMS: ${JSON.stringify(it.systems || [])}
-RELATED ARCHIVE REPORTS: ${related.map(r => r._baseDate + ": " + r.h[state.lang]).join(" ; ")}
-
-USER QUESTION: ${qText}`;
-
-            const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key=${encodeURIComponent(apiKey)}`, {
+            const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key=${encodeURIComponent(key)}`, {
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({
-                contents: [{ parts: [{ text: prompt }] }],
-                generationConfig: { temperature: 0.2, maxOutputTokens: 900 }
+                contents: [{ parts: [{ text: `Answer concisely in ${he ? "Hebrew" : "English"} as a defense tech analyst.\nStory: ${it.h[state.lang]}\nDetails: ${it.what[state.lang]}\nSpecs: ${JSON.stringify(it.figs || {})}\nIsrael: ${(it.israel || {})[state.lang] || ""}\nQuestion: ${q}` }] }]
               })
             });
             if (res.ok) {
-              const data = await res.json();
-              const ans = data?.candidates?.[0]?.content?.parts?.map(p => p.text).join("\n");
-              if (ans) {
-                respDiv.innerHTML = esc(ans).replace(/\n/g, "<br/>");
-                chatBox.scrollTop = chatBox.scrollHeight;
+              const d = await res.json();
+              const txt = d?.candidates?.[0]?.content?.parts?.map(p => p.text).join("\n");
+              if (txt) {
+                ansEl.innerHTML = esc(txt).replace(/\n/g, "<br/>");
+                chat.scrollTop = chat.scrollHeight;
                 return;
               }
             }
-          } catch (e) {
-            console.warn("Direct Gemini API call fallback:", e);
-          }
+          } catch (e) {}
         }
 
-        // Built-in Grounded Archive Intelligence Synthesis (Zero-Latency Local Engine)
-        const qLower = qText.toLowerCase();
-        const sysList = it.systems || [];
-        const figsText = it.figs ? (it.figs[state.lang] || JSON.stringify(it.figs)) : "";
-        let replyParts = [];
-
-        if (qLower.includes("ישראל") || qLower.includes("israel") || qLower.includes("אסטרטג")) {
-          replyParts.push(`<strong>${he ? "משמעויות לישראל ולזירה:" : "Israel & Strategic Implications:"}</strong> ${esc((it.israel && it.israel[state.lang]) || (it.why && it.why[state.lang]) || "")}`);
-          if (it.why && it.why[state.lang]) {
-            replyParts.push(`<strong>${he ? "הערכה מערכתית:" : "Systemic Assessment:"}</strong> ${esc(it.why[state.lang])}`);
-          }
-        } else if (qLower.includes("השוו") || qLower.includes("compar") || qLower.includes("מפרט") || qLower.includes("spec")) {
-          if (sysList.length > 0) {
-            sysList.forEach(s => {
-              replyParts.push(`<strong>🛡️ ${esc(he ? s.name_he : s.name_en)} (${esc(s.manufacturer)}):</strong> ${esc(he ? s.specs_he : s.specs_en)}`);
-            });
-          }
-          if (figsText) {
-            replyParts.push(`<strong>${he ? "נתוני הדיווח והעסקה:" : "Reported Figures & Specs:"}</strong> ${esc(figsText)}`);
-          }
-        } else if (qLower.includes("ארכיון") || qLower.includes("קודמ") || qLower.includes("related") || qLower.includes("archive")) {
-          if (related.length > 0) {
-            replyParts.push(`<strong>${he ? `נמצאו ${related.length} דיווחים משיקים בארכיון בזירת ${it.countryHe || it.country}:` : `Found ${related.length} related archive reports in ${it.country}:`}</strong>`);
-            related.forEach(r => {
-              replyParts.push(`• <strong>${esc(r._baseDate)}:</strong> ${esc(r.h[state.lang])}`);
-            });
-          }
+        const ql = q.toLowerCase();
+        if (ql.includes("ישראל") || ql.includes("israel")) {
+          ansEl.textContent = (it.israel && it.israel[state.lang]) || (it.why && it.why[state.lang]) || it.what[state.lang];
+        } else if (ql.includes("ארכיון") || ql.includes("archive")) {
+          const rel = globalTimeline.filter(x => x._uid !== it._uid && (x.country === it.country || x.domain === it.domain)).slice(0, 4);
+          ansEl.innerHTML = rel.map(r => `• <strong>${esc(r._baseDate)}:</strong> ${esc(r.h[state.lang])}`).join("<br/>");
         } else {
-          replyParts.push(`<strong>${he ? "ניתוח טכני ומבצעי:" : "Technical & Operational Analysis:"}</strong> ${esc(it.what[state.lang])}`);
-          if (figsText) replyParts.push(`<strong>${he ? "נתונים מרכזיים:" : "Key Figures:"}</strong> ${esc(figsText)}`);
-          if (it.israel && it.israel[state.lang]) replyParts.push(`<strong>${he ? "הקשר לישראל:" : "Israel Connection:"}</strong> ${esc(it.israel[state.lang])}`);
+          const sysTxt = (it.systems || []).map(s => `${he ? s.name_he : s.name_en}: ${he ? s.specs_he : s.specs_en}`).join(" | ");
+          ansEl.textContent = sysTxt || (it.figs && it.figs[state.lang]) || it.what[state.lang];
         }
-
-        respDiv.innerHTML = replyParts.join("<br/><br/>");
-        chatBox.scrollTop = chatBox.scrollHeight;
+        chat.scrollTop = chat.scrollHeight;
       };
 
       document.getElementById("analyst-form").addEventListener("submit", (e) => {
         e.preventDefault();
-        const inp = document.getElementById("analyst-input-field");
-        const val = inp.value.trim();
-        if (!val) return;
+        const inp = document.getElementById("analyst-input");
+        if (!inp.value.trim()) return;
+        const q = inp.value.trim();
         inp.value = "";
-        askAnalystQuestion(val);
+        sendAnalystPrompt(q);
       });
 
-      // ========================================================================
-      // 5. INTERACTIVE GLOBAL DEFENSE INTELLIGENCE MAP
-      // ========================================================================
-      function latLngToSvg(lat, lng, region) {
-        // Regional viewport bounds: [minLng, maxLng, minLat, maxLat]
+      // Profile Sheet
+      window.openProfileSheet = function() {
+        const he = state.lang === "he";
+        document.getElementById("profile-sheet-title").textContent = he ? "התאמת הפיד שלי" : "Personalize My Feed";
+        document.getElementById("profile-done-btn").textContent = he ? "שמור" : "Done";
+        const doms = [
+          ["air", he ? "הגנה אווירית" : "Air Defense"],
+          ["aerial", he ? "אווירי ו-CCA" : "Aerial & CCA"],
+          ["strike", he ? "תקיפה וטילים" : "Strike & Missiles"],
+          ["naval", he ? "זירה ימית" : "Naval"]
+        ];
+        const countries = ["Israel", "United States", "Germany", "India", "UAE", "Ukraine", "South Korea", "Singapore", "Azerbaijan", "Morocco", "Iran", "China"];
+        document.getElementById("profile-sheet-body").innerHTML = `
+          <div style="font-size:0.78rem;font-weight:800;color:var(--text-ter);margin-bottom:8px;">${he ? "תחומי ליבה" : "DOMAINS"}</div>
+          <div class="chip-select-grid">
+            ${doms.map(([id, lbl]) => `<button type="button" class="select-pill ${userProfile.domains.includes(id) ? 'selected' : ''}" onclick="toggleProf('domains','${id}')">${lbl}</button>`).join("")}
+          </div>
+          <div style="font-size:0.78rem;font-weight:800;color:var(--text-ter);margin-bottom:8px;">${he ? "מדינות מיקוד" : "FOCUS COUNTRIES"}</div>
+          <div class="chip-select-grid">
+            ${countries.map(c => `<button type="button" class="select-pill ${userProfile.countries.includes(c) ? 'selected' : ''}" onclick="toggleProf('countries','${c}')">${c}</button>`).join("")}
+          </div>
+        `;
+        document.getElementById("profile-sheet").classList.add("open");
+      };
+
+      window.toggleProf = function(field, val) {
+        const arr = userProfile[field];
+        const i = arr.indexOf(val);
+        if (i >= 0) { if (arr.length > 1) arr.splice(i, 1); } else arr.push(val);
+        saveProfile(userProfile);
+        openProfileSheet();
+        render();
+      };
+
+      // Country, Archive & BLUF Sheets
+      window.openCountrySheet = function() {
+        const he = state.lang === "he";
+        const counts = {};
+        globalTimeline.forEach(it => {
+          const raw = he ? (it.countryHe || it.country) : it.country;
+          (raw || "").split("/").map(s => s.trim()).filter(Boolean).forEach(c => { counts[c] = (counts[c] || 0) + 1; });
+        });
+        const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+        document.getElementById("country-sheet-body").innerHTML = `
+          <div class="chip-select-grid">
+            <button type="button" class="select-pill ${!state.country ? 'selected' : ''}" onclick="state.country=null;closeSheet('country-sheet');render();">${he ? "כל המדינות" : "All Countries"}</button>
+            ${sorted.map(([c, n]) => `<button type="button" class="select-pill ${state.country === c ? 'selected' : ''}" onclick="state.country='${esc(c)}';closeSheet('country-sheet');render();">${esc(c)} · ${n}</button>`).join("")}
+          </div>
+        `;
+        document.getElementById("country-sheet").classList.add("open");
+      };
+
+      window.openArchiveSheet = function() {
+        const he = state.lang === "he";
+        document.getElementById("archive-sheet-body").innerHTML = `
+          <button type="button" class="select-pill ${!state.editionFilter ? 'selected' : ''}" style="text-align:start;" onclick="state.editionFilter=null;closeSheet('archive-sheet');render();">${he ? "כל ציר הזמן הרציף" : "Full Continuous Stream"}</button>
+          ${sortedDates.map(k => {
+            const m = editionsMeta[k];
+            return `<button type="button" class="select-pill ${state.editionFilter === k ? 'selected' : ''}" style="text-align:start;display:flex;justify-content:space-between;" onclick="state.editionFilter='${k}';closeSheet('archive-sheet');render();"><span>${esc(k)}</span><span>${m.itemCount}</span></button>`;
+          }).join("")}
+        `;
+        document.getElementById("archive-sheet").classList.add("open");
+      };
+
+      window.openBlufSheet = function() {
+        const latest = feed.digests[sortedDates[0]] || {};
+        const bluf = (latest.digest && latest.digest.bluf && latest.digest.bluf[state.lang]) || [];
+        document.getElementById("bluf-list").innerHTML = bluf.map(b => `<li style="margin-bottom:10px;">${esc(b)}</li>`).join("");
+        document.getElementById("bluf-sheet").classList.add("open");
+      };
+
+      // Map Rendering
+      function renderMapView(he) {
+        const items = globalTimeline.slice(0, 60);
+        if (!state.selectedMapUid && items.length) state.selectedMapUid = items[0]._uid;
         const bounds = {
           all: [-135, 155, -45, 70],
           mideast: [24, 62, 12, 43],
           europe: [-12, 45, 34, 68],
-          indopac: [65, 148, -10, 48],
-          americas: [-128, -32, -35, 60]
-        }[region] || [-135, 155, -45, 70];
+          indopac: [65, 148, -10, 48]
+        }[state.mapRegion] || [-135, 155, -45, 70];
 
-        const [minLng, maxLng, minLat, maxLat] = bounds;
-        const x = ((lng - minLng) / (maxLng - minLng)) * 1000;
-        const y = ((maxLat - lat) / (maxLat - minLat)) * 500;
-        return { x: Math.max(25, Math.min(975, x)), y: Math.max(25, Math.min(475, y)) };
-      }
-
-      window.setMapRegion = function(reg) {
-        state.mapRegion = reg;
-        render();
-      };
-
-      window.selectMapPin = function(uid) {
-        state.selectedMapUid = uid;
-        renderMapSelectedStoryDrawer();
-      };
-
-      window.viewStoryOnMap = function(uid) {
-        state.selectedMapUid = uid;
-        state.domain = "map";
-        state.mapRegion = "all";
-        document.querySelectorAll(".editorial-tabs .tab-item").forEach(b => {
-          b.classList.toggle("active", b.getAttribute("data-domain") === "map");
-        });
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
-
-      function renderMapSelectedStoryDrawer() {
-        const drawer = document.getElementById("map-selected-drawer");
-        if (!drawer) return;
-        const he = state.lang === "he";
-        const it = globalTimeline.find(x => x._uid === state.selectedMapUid) || filteredItemsCache[0] || globalTimeline[0];
-        if (!it) {
-          drawer.innerHTML = "";
-          return;
-        }
-        const geoLabel = it.geo ? (he ? it.geo.label_he : it.geo.label_en) : (he ? it.countryHe : it.country);
-        drawer.innerHTML = `
-          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:0.5rem;">
-            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <span class="mini-badge domain">📍 ${esc(geoLabel)}</span>
-              <span class="mini-badge">${esc(it._baseDate)}</span>
-              ${it.priority === "high" ? `<span class="mini-badge priority-high">${he ? "עדיפות עליונה" : "HIGH PRIORITY"}</span>` : ""}
-            </div>
-            <div style="display:flex;gap:6px;">
-              <button type="button" class="story-ai-btn" onclick="openGeminiAnalyst('${it._uid}')">🤖 ${he ? "אנליסט AI" : "AI Analyst"}</button>
-              <button type="button" class="clear-filter-btn" onclick="jumpToStoryUid('${it._uid}')">${he ? "פתח כתבה מלאה ←" : "Open Full Report →"}</button>
-            </div>
-          </div>
-          <h3 style="margin:0 0 0.4rem 0;font-size:1.1rem;font-weight:800;">${esc(it.h[state.lang])}</h3>
-          <p style="margin:0;font-size:0.9rem;color:var(--text-sec);">${esc(it.what[state.lang])}</p>
-        `;
-      }
-
-      function buildIntelMapSectionHtml(he) {
-        const mapItems = (state.country ? globalTimeline.filter(i => itemMatchesCountry(i, state.country)) : globalTimeline).slice(0, 65);
-        if (!state.selectedMapUid && mapItems.length > 0) {
-          state.selectedMapUid = mapItems[0]._uid;
-        }
-
-        const domColor = {
-          air: "#3b82f6",
-          aerial: "#10b981",
-          strike: "#ef4444",
-          naval: "#f59e0b"
-        };
-
-        const pinsSvg = mapItems.map((it) => {
-          const geo = it.geo || { lat: 31.89, lng: 34.81 };
-          const pt = latLngToSvg(geo.lat, geo.lng, state.mapRegion);
-          const color = it.priority === "high" ? "#ef4444" : (domColor[it.domain] || "#3b82f6");
-          const isSelected = state.selectedMapUid === it._uid;
-          const r = isSelected ? 7.5 : (it.priority === "high" ? 5.5 : 4.2);
-
-          return `
-            <g class="map-pin-group" onclick="selectMapPin('${it._uid}')">
-              ${(it.priority === "high" || isSelected) ? `<circle cx="${pt.x}" cy="${pt.y}" r="${r}" fill="${color}" class="map-pin-pulse" />` : ""}
-              <circle cx="${pt.x}" cy="${pt.y}" r="${r}" fill="${color}" stroke="#ffffff" stroke-width="${isSelected ? 2.2 : 1.1}" />
-              ${isSelected ? `<text x="${pt.x}" y="${pt.y - 11}" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">${esc(he ? it.countryHe : it.country)}</text>` : ""}
-            </g>
-          `;
+        const pins = items.map(it => {
+          const g = it.geo || { lat: 31.89, lng: 34.81 };
+          const x = Math.max(24, Math.min(976, ((g.lng - bounds[0]) / (bounds[1] - bounds[0])) * 1000));
+          const y = Math.max(24, Math.min(476, ((bounds[3] - g.lat) / (bounds[3] - bounds[2])) * 500));
+          const sel = state.selectedMapUid === it._uid;
+          const col = it.priority === "high" ? "#ff375f" : "#0a84ff";
+          return `<circle cx="${x}" cy="${y}" r="${sel ? 8 : 5}" fill="${col}" stroke="#fff" stroke-width="${sel ? 2.5 : 1.2}" style="cursor:pointer" onclick="window.pickMapPin('${it._uid}')" />`;
         }).join("");
 
-        const regions = [
-          { id: "all", label: he ? "🌐 תמונת מצב עולמית" : "🌐 Global Theater" },
-          { id: "mideast", label: he ? "🇮🇱 המזרח התיכון" : "🇮🇱 Middle East" },
-          { id: "europe", label: he ? "🇪🇺 אירופה ונאט״ו" : "🇪🇺 Europe & NATO" },
-          { id: "indopac", label: he ? "🌏 אינדו-פסיפיק ואסיה" : "🌏 Indo-Pacific" },
-          { id: "americas", label: he ? "🇺🇸 אמריקה" : "🇺🇸 Americas" }
-        ];
-
+        const cur = globalTimeline.find(x => x._uid === state.selectedMapUid) || items[0];
         return `
-          <section class="intel-map-wrapper" data-gmp-attribution="gmp_git_agentskills_v1">
-            <div class="intel-map-toolbar">
-              <div>
-                <strong style="font-size:0.95rem;">🗺️ ${he ? "מפת מודיעין טכנולוגי-ביטחוני חיה" : "Live Global Defense Tech Intelligence Map"}</strong>
-                <div style="font-size:0.78rem;color:var(--text-sec);">${he ? `מוצגים ${mapItems.length} אירועי אמל״ח, ניסויים ועסקאות מאומתים — לחץ על כל נעיצה לפרטים` : `Plotting ${mapItems.length} verified weapon tests, deployments & contracts — tap any pin`}</div>
-              </div>
-              <div class="map-region-pills">
-                ${regions.map(r => `
-                  <button type="button" class="map-region-btn ${state.mapRegion === r.id ? "active" : ""}" onclick="setMapRegion('${r.id}')">${r.label}</button>
-                `).join("")}
-              </div>
+          <div class="map-card-container">
+            <div class="map-regions-bar">
+              ${[["all", he ? "עולמי" : "Global"], ["mideast", he ? "המזרח התיכון" : "Middle East"], ["europe", he ? "אירופה" : "Europe"], ["indopac", he ? "אסיה" : "Indo-Pacific"]].map(([id, lbl]) =>
+                `<button type="button" class="topic-pill ${state.mapRegion === id ? 'active' : ''}" onclick="window.setMapReg('${id}')">${lbl}</button>`
+              ).join("")}
             </div>
-
-            <div class="tactical-map-stage">
-              <svg class="tactical-map-svg" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice">
-                <!-- Tactical Radar Grid Lines -->
-                <line x1="0" y1="100" x2="1000" y2="100" class="map-grid-line" />
-                <line x1="0" y1="200" x2="1000" y2="200" class="map-grid-line" />
-                <line x1="0" y1="300" x2="1000" y2="300" class="map-grid-line" />
-                <line x1="0" y1="400" x2="1000" y2="400" class="map-grid-line" />
-                <line x1="200" y1="0" x2="200" y2="500" class="map-grid-line" />
-                <line x1="400" y1="0" x2="400" y2="500" class="map-grid-line" />
-                <line x1="600" y1="0" x2="600" y2="500" class="map-grid-line" />
-                <line x1="800" y1="0" x2="800" y2="500" class="map-grid-line" />
-
-                <!-- Stylized Tactical World Continents Backdrop -->
-                <path class="map-continent" d="M70,90 L260,80 L290,190 L220,250 L140,230 Z" />
-                <path class="map-continent" d="M230,275 L315,305 L295,455 L235,435 Z" />
-                <path class="map-continent" d="M430,85 L575,75 L590,175 L445,185 Z" />
-                <path class="map-continent" d="M445,205 L585,205 L565,395 L465,375 Z" />
-                <path class="map-continent" d="M580,85 L885,90 L865,275 L605,260 Z" />
-                <path class="map-continent" d="M770,335 L895,335 L885,435 L765,425 Z" />
-
-                ${pinsSvg}
+            <div class="map-stage-box">
+              <svg viewBox="0 0 1000 500" style="width:100%;height:100%;display:block;" preserveAspectRatio="xMidYMid slice">
+                <path fill="#132036" stroke="rgba(255,255,255,0.12)" stroke-width="0.6" d="M70,90 L260,80 L290,190 L220,250 L140,230 Z M230,275 L315,305 L295,455 L235,435 Z M430,85 L575,75 L590,175 L445,185 Z M445,205 L585,205 L565,395 L465,375 Z M580,85 L885,90 L865,275 L605,260 Z M770,335 L895,335 L885,435 L765,425 Z" />
+                ${pins}
               </svg>
-
-              <div class="map-legend-overlay">
-                <div class="legend-items">
-                  <span><i class="legend-dot" style="background:#ef4444;"></i>${he ? "עדיפות עליונה / תקיפה" : "High Priority / Strike"}</span>
-                  <span><i class="legend-dot" style="background:#3b82f6;"></i>${he ? "הגנה אווירית" : "Air Defense"}</span>
-                  <span><i class="legend-dot" style="background:#10b981;"></i>${he ? "אווירי ו-CCA" : "Aerial & CCA"}</span>
-                  <span><i class="legend-dot" style="background:#f59e0b;"></i>${he ? "זירה ימית" : "Naval"}</span>
-                </div>
-                <span>Google Maps Platform Ready</span>
-              </div>
             </div>
-
-            <div class="map-selected-drawer" id="map-selected-drawer"></div>
-          </section>
+            ${cur ? `
+              <div class="map-drawer-box">
+                <div class="mag-eyebrow"><span>${esc(he ? cur.countryHe : cur.country)}</span><span class="mag-time">${formatShortTime(cur._wend, he)}</span></div>
+                <h3 class="mag-headline" style="font-size:1.08rem;">${esc(cur.h[state.lang])}</h3>
+                <p class="mag-summary" style="font-size:0.88rem;">${esc(cur.what[state.lang])}</p>
+                <div style="margin-top:10px;display:flex;gap:8px;">
+                  <button type="button" class="quiet-action-btn ai-accent" onclick="openAnalyst('${cur._uid}')">✦ Gemini Analyst</button>
+                  <button type="button" class="quiet-action-btn" onclick="jumpToStory('${cur._uid}')">${he ? "פתח כתבה ←" : "Read Story →"}</button>
+                </div>
+              </div>
+            ` : ""}
+          </div>
         `;
       }
 
-      // ========================================================================
-      // 6. COUNTRY, DATE & SHARE HANDLERS
-      // ========================================================================
-      function getTimelineCountries(items, isHe) {
-        const counts = {};
-        items.forEach(it => {
-          const raw = isHe ? (it.countryHe || it.country) : (it.country || it.countryHe);
-          if (!raw) return;
-          const parts = raw.split("/").map(s => s.trim()).filter(Boolean);
-          parts.forEach(c => { counts[c] = (counts[c] || 0) + 1; });
-        });
-        return Object.keys(counts).map(c => ({
-          name: c,
-          count: counts[c],
-          flag: FLAG_MAP[c.toLowerCase()] || "🌍"
-        })).sort((a, b) => b.count - a.count);
-      }
+      window.setMapReg = function(r) { state.mapRegion = r; render(); };
+      window.pickMapPin = function(u) { state.selectedMapUid = u; render(); };
 
-      window.selectCountry = function(c) {
-        state.country = c || null;
-        state.renderedCount = BATCH_SIZE;
-        document.getElementById("country-sheet").classList.remove("open");
-        render();
-      };
-
-      function populateCountrySheet(allItems, he) {
-        const container = document.getElementById("country-sheet-content");
-        const countries = getTimelineCountries(allItems, he);
-        const focusNamesHe = ["ישראל", "גרמניה", "הודו", "ארצות הברית", "ארה״ב", "איחוד האמירויות", "אזרבייג'ן", "סינגפור", "מרוקו"];
-        const focusNamesEn = ["Israel", "IL", "Germany", "India", "United States", "US", "UAE", "Azerbaijan", "Singapore", "Morocco"];
-        const focusNames = he ? focusNamesHe : focusNamesEn;
-
-        const focusList = countries.filter(c => focusNames.some(fn => fn.toLowerCase() === c.name.toLowerCase()));
-        const otherList = countries.filter(c => !focusNames.some(fn => fn.toLowerCase() === c.name.toLowerCase()));
-
-        let html = `
-          <button type="button" class="country-btn all-btn ${!state.country ? "active" : ""}" onclick="selectCountry('')">
-            <span>🌐 ${he ? "כל המדינות (הצג הכל ברצף)" : "All Countries (Full Stream)"}</span>
-            <span class="c-count">${allItems.length}</span>
-          </button>
-        `;
-
-        if (focusList.length > 0) {
-          html += `
-            <div class="country-group-label">${he ? "מדינות מיקוד" : "Focus Countries"}</div>
-            <div class="country-chips-row">
-              ${focusList.map(c => `
-                <button type="button" class="country-btn ${state.country === c.name ? "active" : ""}" onclick="selectCountry('${esc(c.name)}')">
-                  <span>${c.flag} ${esc(c.name)}</span>
-                  <span class="c-count">${c.count}</span>
-                </button>
-              `).join("")}
-            </div>
-          `;
-        }
-
-        if (otherList.length > 0) {
-          html += `
-            <div class="country-group-label">${he ? "מדינות נוספות" : "Other Nations"}</div>
-            <div class="country-chips-row">
-              ${otherList.map(c => `
-                <button type="button" class="country-btn ${state.country === c.name ? "active" : ""}" onclick="selectCountry('${esc(c.name)}')">
-                  <span>${c.flag} ${esc(c.name)}</span>
-                  <span class="c-count">${c.count}</span>
-                </button>
-              `).join("")}
-            </div>
-          `;
-        }
-        container.innerHTML = html;
-
-        const searchInput = document.getElementById("country-search-input");
-        searchInput.value = "";
-        searchInput.placeholder = he ? "חיפוש מדינה..." : "Search country...";
-        searchInput.oninput = function() {
-          const q = this.value.trim().toLowerCase();
-          container.querySelectorAll(".country-btn:not(.all-btn)").forEach(btn => {
-            const txt = btn.textContent.toLowerCase();
-            btn.style.display = (!q || txt.includes(q)) ? "flex" : "none";
-          });
-        };
-      }
-
-      function populateDateSheet(he) {
-        const container = document.getElementById("date-list-buttons");
-        let html = `
-          <button type="button" class="date-jump-btn all-dates-btn ${!state.dateFilter ? "active" : ""}" onclick="setDateFilter(null)">
-            <span>🌐 ${he ? "ציר זמן רציף מלא (כל המהדורות)" : "Full Continuous Timeline (All Editions)"}</span>
-            <span>${globalTimeline.length} ${he ? "דיווחים" : "reports"}</span>
-          </button>
-        `;
-        sortedDates.forEach((k) => {
-          const meta = editionsMeta[k];
-          if (!meta) return;
-          const isSelected = state.dateFilter === k;
-          const title = formatEditionTitle(k, he);
-          html += `
-            <button type="button" class="date-jump-btn ${isSelected ? "active" : ""}" onclick="jumpToOrFilterDate('${k}')">
-              <span>🗓️ ${title}</span>
-              <span style="font-size:0.78rem;opacity:0.8;">${meta.itemCount} ${he ? "פריטים" : "items"}</span>
-            </button>
-          `;
-        });
-        container.innerHTML = html;
-      }
-
-      window.setDateFilter = function(df) {
-        state.dateFilter = df;
-        state.renderedCount = BATCH_SIZE;
-        document.getElementById("date-sheet").classList.remove("open");
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
-
-      window.jumpToOrFilterDate = function(k) {
-        document.getElementById("date-sheet").classList.remove("open");
-        if (state.dateFilter) {
-          state.dateFilter = k;
-          state.renderedCount = BATCH_SIZE;
-          render();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-          return;
-        }
-        const targetEl = document.getElementById("edition-" + k);
-        if (targetEl) {
-          targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
-        } else {
-          let countNeeded = 0;
-          for (let i = 0; i < filteredItemsCache.length; i++) {
-            countNeeded++;
-            if (filteredItemsCache[i]._editionKey === k) {
-              countNeeded += 10;
-              break;
-            }
-          }
-          state.renderedCount = Math.max(state.renderedCount, countNeeded);
-          render();
-          setTimeout(() => {
-            const el = document.getElementById("edition-" + k);
-            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-          }, 60);
-        }
-      };
-
-      window.shareToWhatsApp = function(uid) {
-        const it = globalTimeline.find(x => x._uid === uid || x.id === uid);
+      function renderBatch() {
+        const stack = document.getElementById("cards-stack");
+        if (!stack) return;
         const he = state.lang === "he";
-        const title = it ? `${hid(it.id, he)}. ${it.h[state.lang]}` : "Defense Tech Pulse";
-        const editionKey = it ? it._editionKey : (state.dateFilter || (feed.dates && feed.dates[0]) || "");
-        const itemId = it ? it.id : uid;
-        const lang = state.lang || "he";
-        const previewUrl = `https://t4l-y3h0.github.io/defense-digest/s/${encodeURIComponent(editionKey)}/${encodeURIComponent(itemId)}-${lang}.html`;
-        const shareText = `*${title}*\n\n${previewUrl}`;
-        window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`, "_blank");
-      };
+        const domNames = he
+          ? { air: "הגנה אווירית", aerial: "אווירי ו-CCA", strike: "תקיפה וטילים", naval: "זירה ימית" }
+          : { air: "Air Defense", aerial: "Aerial & CCA", strike: "Strike", naval: "Naval" };
 
-      window.shareStory = async function(uid) {
-        const it = globalTimeline.find(x => x._uid === uid || x.id === uid);
-        const he = state.lang === "he";
-        const title = it ? `${hid(it.id, he)}. ${it.h[state.lang]}` : "Defense Tech Pulse";
-        const editionKey = it ? it._editionKey : (state.dateFilter || (feed.dates && feed.dates[0]) || "");
-        const itemId = it ? it.id : uid;
-        const lang = state.lang || "he";
-        const previewUrl = `https://t4l-y3h0.github.io/defense-digest/s/${encodeURIComponent(editionKey)}/${encodeURIComponent(itemId)}-${lang}.html`;
-        const shareMessage = `*${title}*\n\n${previewUrl}`;
+        const existing = stack.querySelectorAll("article.mag-card").length;
+        const slice = filteredCache.slice(existing, state.renderedCount);
+        const frag = document.createDocumentFragment();
 
-        if (navigator.share) {
-          try {
-            await navigator.share({ title, text: `*${title}*`, url: previewUrl });
-            return;
-          } catch (e) {}
-        }
-        try {
-          await navigator.clipboard.writeText(shareMessage);
-          showToast(he ? "הקישור הועתק ללוח!" : "Link copied to clipboard!");
-        } catch (e) {}
-      };
-
-      window.checkForNewNews = function() {
-        showToast(state.lang === "he" ? "מסנכרן פיד מודיעין חי..." : "Syncing live intelligence stream...");
-        setTimeout(() => location.reload(), 450);
-      };
-
-      const mainEl = document.getElementById("app-main");
-      const capLangText = document.getElementById("cap-lang-text");
-      const capDateText = document.getElementById("cap-date-text");
-      const capCountryBtn = document.getElementById("cap-country");
-      const capCountryText = document.getElementById("cap-country-text");
-      const btnScrollTop = document.getElementById("btn-scroll-top");
-
-      window.addEventListener("scroll", () => {
-        btnScrollTop.classList.toggle("visible", window.scrollY > 400);
-      }, { passive: true });
-
-      btnScrollTop.addEventListener("click", () => {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-
-      function setupInfiniteScrollSentinel() {
-        if (scrollObserver) {
-          scrollObserver.disconnect();
-          scrollObserver = null;
-        }
-        const sentinel = document.getElementById("feed-scroll-sentinel");
-        if (!sentinel) return;
-        scrollObserver = new IntersectionObserver((entries) => {
-          if (entries[0].isIntersecting && state.renderedCount < filteredItemsCache.length) {
-            state.renderedCount = Math.min(state.renderedCount + BATCH_SIZE, filteredItemsCache.length);
-            renderFeedBatch();
-          }
-        }, { rootMargin: "600px" });
-        scrollObserver.observe(sentinel);
-      }
-
-      function renderFeedBatch() {
-        const feedGrid = document.getElementById("feed-grid-container");
-        if (!feedGrid) return;
-
-        const he = state.lang === "he";
-        const domLabels = he
-          ? { air: "הגנה אווירית", aerial: "אווירי", strike: "תקיפה", naval: "ימי" }
-          : { air: "Air Defense", aerial: "Aerial", strike: "Strike", naval: "Naval" };
-
-        const currentRenderedNodes = feedGrid.querySelectorAll(".story-card").length;
-        const targetItems = filteredItemsCache.slice(0, state.renderedCount);
-        const newSlice = targetItems.slice(currentRenderedNodes);
-
-        if (newSlice.length === 0) {
-          updateSentinelUI();
-          return;
-        }
-
-        let lastEditionKey = currentRenderedNodes > 0
-          ? targetItems[currentRenderedNodes - 1]._editionKey
-          : null;
-
-        const fragment = document.createDocumentFragment();
-
-        newSlice.forEach((it) => {
-          if (!state.dateFilter && it._editionKey !== lastEditionKey) {
-            lastEditionKey = it._editionKey;
-            const edMeta = editionsMeta[it._editionKey] || {};
-            const dividerDiv = document.createElement("div");
-            dividerDiv.className = "timeline-edition-divider";
-            dividerDiv.id = `edition-${it._editionKey}`;
-            dividerDiv.innerHTML = `
-              <span class="timeline-divider-line"></span>
-              <div class="timeline-edition-badge">
-                <span class="timeline-edition-tag">🗓️ ${formatEditionTitle(it._editionKey, he)}</span>
-                <span class="timeline-edition-time">${he ? formatHebrewDateTime(edMeta.wend, edMeta.isEvening, edMeta.slot) : formatEnglishDateTime(edMeta.wend, edMeta.isEvening, edMeta.slot)}</span>
-                <span class="timeline-edition-count">${edMeta.itemCount || ""} ${he ? "דיווחים" : "reports"}</span>
-              </div>
-              <span class="timeline-divider-line"></span>
-            `;
-            fragment.appendChild(dividerDiv);
-          }
-
-          const photos = it._photos || {};
-          const pinfo = photos[it.id];
-          const hasPhoto = Boolean(pinfo && (pinfo.url || pinfo.local_src));
-          const isHigh = it.priority === "high";
-
-          let mediaHtml = "";
-          if (hasPhoto) {
-            const primarySrc = pinfo.local_src || pinfo.url;
-            const remoteUrl = pinfo.url || "";
-            const cred = he ? (pinfo.credit_he || pinfo.credit_en) : pinfo.credit_en;
-            const fallbackJs = (remoteUrl && primarySrc !== remoteUrl)
-              ? `if(!this.dataset.fallback){this.dataset.fallback='1';this.src='${esc(remoteUrl)}';}else{const mb=this.closest('.story-media-box');if(mb)mb.style.display='none';}`
-              : `const mb=this.closest('.story-media-box');if(mb)mb.style.display='none';`;
-
-            mediaHtml = `
-              <div class="story-media-box">
-                <img src="${esc(primarySrc)}" alt="${esc(it.h[state.lang])}" loading="lazy" referrerpolicy="no-referrer" onerror="${fallbackJs}" />
-                <div class="media-caption">
-                  <span>${esc(cred)}</span>
-                  <a href="${esc(remoteUrl || primarySrc)}" target="_blank" rel="noopener">${he ? "מקור תמונה" : "Photo Source"}</a>
-                </div>
-              </div>
-            `;
-          }
-
-          // Smart Weapon System Chips
-          const systemsList = it.systems || [];
-          let weaponChipsHtml = "";
-          if (systemsList.length > 0) {
-            weaponChipsHtml = `
-              <div class="weapon-chips-row">
-                ${systemsList.map(sys => {
-                  const encoded = encodeURIComponent(JSON.stringify(sys));
-                  return `
-                    <button type="button" class="weapon-chip" onclick="openWeaponCard('${encoded}')" title="${he ? 'לחץ למפרט מערכת והיסטוריית דיווחים' : 'Tap for weapon system specs & archive dossier'}">
-                      <span>🛡️</span>
-                      <span>${esc(he ? (sys.name_he || sys.name_en) : sys.name_en)}</span>
-                    </button>
-                  `;
-                }).join("")}
-              </div>
-            `;
-          }
-
-          const hasDeepSpecs = Boolean(it.figs || it.why || it.israel);
-          let specsHtml = "";
-          if (hasDeepSpecs) {
-            const figsStr = it.figs ? (it.figs[state.lang] || "") : "";
-            specsHtml = `
-              <details class="specs-disclosure">
-                <summary class="specs-summary">
-                  <span>${he ? "🔍 ניתוח מעמיק והשלכות אסטרטגיות" : "🔍 Deep Dive & Strategic Implications"}</span>
-                  <span class="specs-chevron">▼</span>
-                </summary>
-                <div class="specs-body">
-                  ${figsStr ? `
-                    <div class="spec-block">
-                      <span class="spec-label">${he ? "נתונים טכניים מרכזיים:" : "Key Specs & Figures:"}</span>
-                      <span>${esc(figsStr)}</span>
-                    </div>
-                  ` : ""}
-                  ${it.why ? `
-                    <div class="spec-block">
-                      <span class="spec-label">${he ? "למה זה משמעותי:" : "Why It Matters:"}</span>
-                      <span>${esc(it.why[state.lang])}</span>
-                    </div>
-                  ` : ""}
-                  ${it.israel ? `
-                    <div class="israel-box">
-                      <span class="spec-label" style="color:var(--accent);">${he ? "משמעויות לישראל ולמזה״ת:" : "Israel & Regional Implications:"}</span>
-                      <span>${esc(it.israel[state.lang])}</span>
-                    </div>
-                  ` : ""}
-                </div>
-              </details>
-            `;
-          }
-
-          const srcLinks = (it.src || [])
-            .map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`)
-            .join(" · ");
-
-          const itemFormattedTime = he
-            ? formatHebrewDateTime(it._wend, it._isEvening, it._slot)
-            : formatEnglishDateTime(it._wend, it._isEvening, it._slot);
+        slice.forEach((it) => {
+          const pinfo = (it._photos || {})[it.id];
+          const imgSrc = pinfo ? (pinfo.local_src || pinfo.url) : "";
+          const remoteUrl = pinfo ? (pinfo.url || "") : "";
+          const sys = (it.systems && it.systems[0]) || null;
+          const firstSrc = (it.src && it.src[0]) || null;
+          const allSrcLinks = (it.src || []).map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none;font-weight:600;">${esc(s.t)}</a>`).join(" · ");
 
           const card = document.createElement("article");
-          card.className = `story-card ${isHigh ? "high-priority" : ""}`;
-          card.id = `story-${it._uid}`;
-          card.setAttribute("data-uid", it._uid);
-          card.innerHTML = `
-            <div class="story-top-meta">
-              <div class="meta-pills">
-                <span class="mini-badge timestamp-badge">
-                  <span>🕒</span>
-                  <span>${itemFormattedTime}</span>
-                </span>
-                <span class="mini-badge" style="font-weight:800;">${esc(hid(it.id, he))}</span>
-                <span class="mini-badge domain">${esc(domLabels[it.domain] || it.domain)}</span>
-                <span class="mini-badge">${esc(he ? it.countryHe : it.country)}</span>
-                ${isHigh ? `<span class="mini-badge priority-high">${he ? "עדיפות עליונה" : "HIGH PRIORITY"}</span>` : ""}
-              </div>
-              <div class="share-btn-group">
-                <button type="button" class="story-ai-btn" onclick="openGeminiAnalyst('${it._uid}')" title="${he ? 'שאל את אנליסט ה-AI של Gemini' : 'Ask Gemini AI Analyst'}">
-                  <span>🤖</span> <span>${he ? "אנליסט AI" : "AI Analyst"}</span>
-                </button>
-                <button type="button" class="story-wa-btn" onclick="shareToWhatsApp('${it._uid}')">
-                  <span>💬</span> <span>${he ? "ווטסאפ" : "WhatsApp"}</span>
-                </button>
-                <button type="button" class="story-share-btn" onclick="shareStory('${it._uid}')">
-                  <span>↗</span> <span>${he ? "שתף" : "Share"}</span>
-                </button>
-              </div>
+          card.className = "mag-card";
+          card.id = "story-" + it._uid;
+
+          const fallbackJs = (remoteUrl && imgSrc !== remoteUrl)
+            ? `if(!this.dataset.fb){this.dataset.fb='1';this.src='${esc(remoteUrl)}';}else{this.parentElement.style.display='none';}`
+            : `this.parentElement.style.display='none';`;
+
+          const coverHtml = imgSrc ? `
+            <div class="mag-cover-wrap">
+              <img src="${esc(imgSrc)}" alt="${esc(it.h[state.lang])}" loading="lazy" referrerpolicy="no-referrer" onerror="${fallbackJs}" />
+              ${it.priority === "high" ? `<span class="mag-breaking-pill">${he ? "עדיפות עליונה" : "Breaking"}</span>` : ""}
             </div>
+          ` : "";
 
-            <h3 class="story-title">${esc(it.h[state.lang])}</h3>
+          const figsStr = it.figs ? (it.figs[state.lang] || "") : "";
+          const whyStr = it.why ? (it.why[state.lang] || "") : "";
+          const ilStr = it.israel ? (it.israel[state.lang] || "") : "";
 
-            ${weaponChipsHtml}
-            ${mediaHtml}
+          card.innerHTML = `
+            ${coverHtml}
+            <div class="mag-body">
+              <div class="mag-eyebrow">
+                <span>${esc(domNames[it.domain] || it.domain)} · ${esc(he ? it.countryHe : it.country)}</span>
+                <span class="mag-time">${formatShortTime(it._wend, he)}</span>
+              </div>
 
-            <p class="story-lead">${esc(it.what[state.lang])}</p>
+              <h2 class="mag-headline">${esc(it.h[state.lang])}</h2>
+              <p class="mag-summary">${esc(it.what[state.lang])}</p>
 
-            ${specsHtml}
+              ${(figsStr || whyStr || ilStr) ? `
+                <details class="mag-details">
+                  <summary>
+                    <span>${he ? "ניתוח מלא, מפרט ומקורות" : "Full Analysis, Specs & Sources"}</span>
+                    <span>▾</span>
+                  </summary>
+                  <div class="mag-details-content">
+                    ${figsStr ? `<div><strong>${he ? "נתונים:" : "Specs:"}</strong> ${esc(figsStr)}</div>` : ""}
+                    ${whyStr ? `<div><strong>${he ? "משמעות:" : "Significance:"}</strong> ${esc(whyStr)}</div>` : ""}
+                    ${ilStr ? `<div class="mag-israel-note"><strong>${he ? "זווית ישראלית:" : "Israel Angle:"}</strong> ${esc(ilStr)}</div>` : ""}
+                    ${allSrcLinks ? `<div style="font-size:0.8rem;padding-top:4px;">${he ? "מקורות:" : "Sources:"} ${allSrcLinks}</div>` : ""}
+                  </div>
+                </details>
+              ` : ""}
 
-            <div class="story-sources">
-              <div><strong>${he ? "מקורות: " : "Sources: "}</strong>${srcLinks}</div>
-              <button type="button" class="map-pin-jump" onclick="viewStoryOnMap('${it._uid}')">
-                📍 ${he ? "הצג במפת המודיעין" : "View on Intel Map"}
-              </button>
+              <div class="mag-footer">
+                <div class="mag-footer-meta">
+                  ${sys ? `<button type="button" class="sys-pill-btn" onclick="openWeaponSheet('${encodeURIComponent(JSON.stringify(sys))}')">${esc(he ? (sys.name_he || sys.name_en) : sys.name_en)}</button>` : ""}
+                  ${firstSrc ? `<a class="source-quiet-link" href="${esc(firstSrc.u)}" target="_blank" rel="noopener">${esc(firstSrc.t)}</a>` : ""}
+                </div>
+                <div class="mag-footer-actions">
+                  <button type="button" class="quiet-action-btn ai-accent" onclick="openAnalyst('${it._uid}')">✦ AI</button>
+                  <button type="button" class="quiet-action-btn" onclick="shareCard('${it._uid}')" aria-label="Share">↗</button>
+                </div>
+              </div>
             </div>
           `;
-          fragment.appendChild(card);
+          frag.appendChild(card);
         });
 
-        feedGrid.appendChild(fragment);
-        updateSentinelUI();
+        stack.appendChild(frag);
       }
 
-      function updateSentinelUI() {
-        const sentinelBox = document.getElementById("feed-sentinel-wrapper");
-        if (!sentinelBox) return;
-        const he = state.lang === "he";
-        if (state.renderedCount >= filteredItemsCache.length) {
-          sentinelBox.innerHTML = `
-            <div class="archive-end-banner">
-              <h4>${he ? "🏁 הגעת לתחילת ציר הזמן" : "🏁 Beginning of Archive Reached"}</h4>
-              <p>${he ? `כל ${filteredItemsCache.length} הדיווחים המאומתים נטענו ברצף.` : `All ${filteredItemsCache.length} verified reports loaded continuously.`}</p>
-              <button type="button" class="cmd-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-                ↑ ${he ? "חזרה לראש הפיד" : "Back to Top"}
-              </button>
-            </div>
-          `;
-          if (scrollObserver) scrollObserver.disconnect();
-        } else {
-          sentinelBox.innerHTML = `
-            <div class="feed-loader-box">
-              <div class="feed-spinner"></div>
-              <span>${he ? `טוען דיווחים נוספים מתוך ${filteredItemsCache.length}...` : `Loading more reports (${state.renderedCount}/${filteredItemsCache.length})...`}</span>
-            </div>
-            <div id="feed-scroll-sentinel"></div>
-          `;
-          setupInfiniteScrollSentinel();
-        }
+      function setupSentinel() {
+        if (scrollObserver) scrollObserver.disconnect();
+        const s = document.getElementById("scroll-sentinel");
+        if (!s) return;
+        scrollObserver = new IntersectionObserver((entries) => {
+          if (entries[0].isIntersecting && state.renderedCount < filteredCache.length) {
+            state.renderedCount += 20;
+            renderBatch();
+          }
+        }, { rootMargin: "600px" });
+        scrollObserver.observe(s);
       }
 
-      window.render = function() {
+      function render() {
         const he = state.lang === "he";
         document.documentElement.lang = he ? "he" : "en";
         document.documentElement.dir = he ? "rtl" : "ltr";
 
-        filteredItemsCache = getFilteredItems();
+        const latestMeta = editionsMeta[sortedDates[0]] || {};
+        document.getElementById("hdr-eyebrow").textContent =
+          `${formatShortTime(latestMeta.wend, he)} · ${he ? "מתעדכן כל שעה" : "Hourly Live"}`;
+        document.getElementById("btn-lang-pill").textContent = he ? "EN" : "עב";
+        document.getElementById("btn-country-pill").textContent = state.country || (he ? "מדינה" : "Country");
 
-        const latestEditionKey = sortedDates[0];
-        const latestMeta = editionsMeta[latestEditionKey] || {};
-        const latestTimeStr = he
-          ? formatHebrewDateTime(latestMeta.wend, latestMeta.isEvening, latestMeta.slot)
-          : formatEnglishDateTime(latestMeta.wend, latestMeta.isEvening, latestMeta.slot);
+        document.getElementById("pill-all").textContent = he ? "היום" : "Today";
+        document.getElementById("pill-personal").textContent = he ? "הפיד שלי" : "For You";
+        document.getElementById("pill-air").textContent = he ? "הגנה אווירית" : "Air Defense";
+        document.getElementById("pill-aerial").textContent = he ? "אווירי ו-CCA" : "Aerial & CCA";
+        document.getElementById("pill-strike").textContent = he ? "תקיפה וטילים" : "Strike";
+        document.getElementById("pill-naval").textContent = he ? "זירה ימית" : "Naval";
+        document.getElementById("pill-archive").textContent = he ? "מהדורות" : "Editions";
 
-        // Masthead Texts — Branded as Defense Tech Pulse (Zero personal attribution)
-        document.getElementById("ui-brand-title").textContent = "Defense Tech Pulse";
-        document.getElementById("ui-brand-sub").textContent = he
-          ? "דופק טכנולוגיה ביטחונית בזמן אמת · אמל״ח, מערכות יירוט, רכש ומודיעין גלוי"
-          : "Real-Time Defense Technology Intelligence · Weapons, C-UAS, Procurement & Strategy";
-        document.getElementById("ui-meta-live").textContent = he ? "פיד חי שעתי רציף" : "LIVE HOURLY STREAM";
-        document.getElementById("ui-meta-cadence").textContent = he ? "עדכון שעתי 24/7" : "HOURLY 24/7 PULSE";
-        document.getElementById("ui-meta-date").textContent = latestTimeStr.toUpperCase();
+        document.getElementById("nav-lbl-today").textContent = he ? "היום" : "Today";
+        document.getElementById("nav-lbl-audio").textContent = he ? "תדרוך AI" : "Audio";
+        document.getElementById("nav-lbl-map").textContent = he ? "מפה" : "Map";
+        document.getElementById("nav-lbl-profile").textContent = he ? "פרופיל" : "Following";
 
-        // Capsule Texts
-        capLangText.textContent = he ? "EN" : "עב";
-        document.getElementById("cap-profile-text").textContent = he
-          ? (userProfile.filterByProfile ? "פיד אישי ✓" : "פרופיל אישי")
-          : (userProfile.filterByProfile ? "My Feed ✓" : "Personalize");
-        document.getElementById("cap-profile").classList.toggle("active-filter", Boolean(userProfile.filterByProfile));
-
-        document.getElementById("cap-audio-text").textContent = he ? "תדרוך קולי" : "Audio Brief";
-        document.getElementById("cap-audio").classList.toggle("active-filter", Boolean(state.audioOpen));
-
-        if (state.dateFilter) {
-          capDateText.textContent = state.dateFilter.slice(5).replace("-", "/");
-          document.getElementById("cap-date").classList.add("active-filter");
-        } else {
-          capDateText.textContent = he ? "ציר זמן" : "Timeline";
-          document.getElementById("cap-date").classList.remove("active-filter");
-        }
-
-        if (state.country) {
-          capCountryBtn.classList.add("active-filter");
-          capCountryText.textContent = state.country;
-        } else {
-          capCountryBtn.classList.remove("active-filter");
-          capCountryText.textContent = he ? "מדינה" : "Country";
-        }
-
-        const countByDomain = {
-          all: globalTimeline.length,
-          air: globalTimeline.filter(i => i.domain === "air").length,
-          aerial: globalTimeline.filter(i => i.domain === "aerial").length,
-          strike: globalTimeline.filter(i => i.domain === "strike").length,
-          naval: globalTimeline.filter(i => i.domain === "naval").length
-        };
-
-        document.getElementById("tab-all-lbl").textContent = he ? `כל הדיווחים (${countByDomain.all})` : `All Reports (${countByDomain.all})`;
-        document.getElementById("tab-air-lbl").textContent = he ? `הגנה אווירית (${countByDomain.air})` : `Air Defense (${countByDomain.air})`;
-        document.getElementById("tab-aerial-lbl").textContent = he ? `אווירי (${countByDomain.aerial})` : `Aerial (${countByDomain.aerial})`;
-        document.getElementById("tab-strike-lbl").textContent = he ? `תקיפה (${countByDomain.strike})` : `Strike (${countByDomain.strike})`;
-        document.getElementById("tab-naval-lbl").textContent = he ? `ימי (${countByDomain.naval})` : `Naval (${countByDomain.naval})`;
-        document.getElementById("tab-map-lbl").textContent = he ? "מפת מודיעין" : "Intel Map";
-
-        populateCountrySheet(globalTimeline, he);
-        populateDateSheet(he);
-
-        const latestDig = feed.digests[latestEditionKey] || {};
-        const bluf = (latestDig.digest && latestDig.digest.bluf && latestDig.digest.bluf[state.lang]) || [];
-        document.getElementById("sheet-bluf-title").textContent = he ? "תקציר מנהלים (BLUF)" : "Executive Briefing (BLUF)";
-        document.getElementById("close-bluf-sheet").textContent = he ? "סגור" : "Done";
-        document.getElementById("bluf-edition-selector").textContent = he
-          ? `תקציר עבור מהדורה אחרונה: ${formatEditionTitle(latestEditionKey, he)}`
-          : `Executive summary for latest edition: ${formatEditionTitle(latestEditionKey, he)}`;
-        document.getElementById("bluf-sheet-content").innerHTML = bluf.map(b => `<li>${esc(b)}</li>`).join("");
-
-        let html = "";
-
-        // 1. Live Stream & AI Command Bar
-        html += `
-          <div class="pulse-command-bar">
-            <div class="live-badge-group">
-              <span class="live-dot-pulse"></span>
-              <span class="live-title-text">${he ? "LIVE · פיד מודיעין רציף" : "LIVE · CONTINUOUS INTEL STREAM"}</span>
-            </div>
-            <div class="live-meta-desc">
-              ${he ? "עדכון אחרון:" : "Latest:"} <strong>${latestTimeStr}</strong> · <span>${globalTimeline.length} ${he ? "דיווחים מאומתים" : "verified reports"}</span>
-            </div>
-            <div class="command-actions">
-              <button type="button" class="cmd-btn primary-ai" onclick="toggleAudioBriefingBar()">
-                <span>🎧</span> <span>${he ? "נגן תדרוך קולי AI" : "Play AI Audio Brief"}</span>
-              </button>
-              <button type="button" class="cmd-btn ${userProfile.filterByProfile ? "active-profile" : ""}" onclick="toggleProfileFilterMode()">
-                <span>🎯</span> <span>${he ? (userProfile.filterByProfile ? "הפיד האישי שלי פעיל" : "הפיד האישי שלי") : (userProfile.filterByProfile ? "My Feed Active" : "My Personal Feed")}</span>
-              </button>
-              <button type="button" class="cmd-btn" onclick="checkForNewNews()" title="${he ? 'רענן פיד' : 'Refresh Feed'}">
-                <span>🔄</span>
-              </button>
-            </div>
-          </div>
-        `;
-
-        // 2. Audio Briefing Player Container
-        html += `<div id="audio-briefing-bar" class="audio-briefing-bar"></div>`;
-
-        // 3. Non-Blocking Personalized Onboarding Banner (shown until user configures or dismisses)
-        if (!userProfile.onboarded && !userProfile.bannerDismissed) {
-          html += `
-            <div class="onboarding-inline-banner">
-              <div class="onboarding-banner-text">
-                <h3>🎯 ${he ? "התאם את Defense Tech Pulse לתחומי העניין שלך" : "Personalize Defense Tech Pulse to Your Mission"}</h3>
-                <p>${he ? "בחר זירות (הגנה אווירית, כטב״מים, טילים, ים), מדינות מיקוד וטכנולוגיות כדי לבנות פיד מודיעין ותדרוך קולי מותאמים אישית." : "Choose your defense domains, focus countries, and priority technologies to tailor your live feed, audio briefing, and alerts."}</p>
-              </div>
-              <div class="onboarding-banner-actions">
-                <button type="button" class="btn-setup-profile" onclick="openProfileSheet()">${he ? "הגדר פרופיל אישי" : "Customize My Feed"}</button>
-                <button type="button" class="btn-dismiss-banner" onclick="dismissOnboardingBanner()">${he ? "אחר כך" : "Later"}</button>
-              </div>
-            </div>
-          `;
-        }
-
-        // 4. If Intel Map Tab is active, render the Interactive Global Defense Intelligence Map
-        if (state.domain === "map") {
-          html += buildIntelMapSectionHtml(he);
-          mainEl.innerHTML = html;
-          renderAudioBarUI();
-          renderMapSelectedStoryDrawer();
+        const main = document.getElementById("app-main");
+        if (state.tab === "map") {
+          main.innerHTML = renderMapView(he);
+          renderMiniplayer();
           return;
         }
 
-        // 5. Active Filter Banner
-        if (state.country || state.dateFilter || userProfile.filterByProfile) {
-          html += `<div class="active-filter-banner"><span>`;
-          if (userProfile.filterByProfile) {
-            html += `🎯 ${he ? "פרופיל אישי פעיל" : "Personal Profile Active"} · `;
-          }
-          if (state.country) {
-            html += `🌍 ${he ? "מדינה:" : "Country:"} <strong>${esc(state.country)}</strong> · `;
-          }
-          if (state.dateFilter) {
-            html += `🗓️ ${he ? "מהדורה:" : "Edition:"} <strong>${esc(formatEditionTitle(state.dateFilter, he))}</strong> · `;
-          }
-          html += `(${filteredItemsCache.length} ${he ? "דיווחים" : "reports"})</span>`;
-          html += `<div style="display:flex;gap:6px;"><button type="button" class="cmd-btn" onclick="openProfileSheet()">⚙️ ${he ? "ערוך פרופיל" : "Edit Profile"}</button><button type="button" class="clear-filter-btn" onclick="clearAllFilters()">${he ? "✕ הצג הכל" : "✕ Show All"}</button></div></div>`;
-        }
-
-        // 6. Editor's Spotlight Carousel
-        const spotlightItems = filteredItemsCache.filter(i => i.priority === "high");
-        if (state.domain === "all" && !state.country && !state.dateFilter && spotlightItems.length > 0) {
-          const domLabels = he
-            ? { air: "הגנה אווירית", aerial: "אווירי", strike: "תקיפה", naval: "ימי" }
-            : { air: "Air Defense", aerial: "Aerial", strike: "Strike", naval: "Naval" };
-
-          const carouselSlides = spotlightItems.slice(0, 6).map((it) => {
-            const photos = it._photos || {};
-            const pinfo = photos[it.id];
-            const primarySrc = pinfo ? (pinfo.local_src || pinfo.url) : "";
-            const remoteUrl = pinfo ? (pinfo.url || "") : "";
-            const fallbackJs = (remoteUrl && primarySrc !== remoteUrl)
-              ? `if(!this.dataset.fallback){this.dataset.fallback='1';this.src='${esc(remoteUrl)}';}else{this.style.display='none';}`
-              : `this.style.display='none';`;
-
-            const itemTime = he
-              ? formatHebrewDateTime(it._wend, it._isEvening, it._slot)
-              : formatEnglishDateTime(it._wend, it._isEvening, it._slot);
-
-            return `
-              <article class="carousel-slide" onclick="jumpToStoryUid('${it._uid}')">
-                <div class="carousel-img-wrap">
-                  ${primarySrc ? `<img src="${esc(primarySrc)}" alt="${esc(it.h[state.lang])}" loading="lazy" referrerpolicy="no-referrer" onerror="${fallbackJs}" />` : ""}
-                  <span class="carousel-badge">${he ? "עדיפות עליונה" : "Breaking"}</span>
-                </div>
-                <div class="carousel-content">
-                  <div class="carousel-meta">
-                    <span>${esc(domLabels[it.domain])} · ${esc(he ? it.countryHe : it.country)}</span>
-                    <span style="opacity:0.85;">🕒 ${itemTime}</span>
-                  </div>
-                  <h3 class="carousel-title">${esc(it.h[state.lang])}</h3>
-                  <p class="carousel-desc">${esc(it.what[state.lang])}</p>
-                </div>
-              </article>
-            `;
-          }).join("");
-
+        filteredCache = getFilteredItems();
+        let html = "";
+        if (state.country || state.editionFilter) {
           html += `
-            <section class="carousel-section">
-              <div class="section-label">${he ? "דיווחים מתפרצים · עדיפות עליונה" : "Breaking Intelligence · High Priority"}</div>
-              <h2 class="section-heading">${he ? "התפתחויות מפתח באמל״ח עולמי" : "Key Strategic Milestones"}</h2>
-              <div class="carousel-track">${carouselSlides}</div>
-            </section>
-          `;
-        }
-
-        // 7. Feed Grid Container
-        if (filteredItemsCache.length === 0) {
-          html += `
-            <div class="archive-end-banner">
-              <h4>${he ? "לא נמצאו דיווחים התואמים לסינון" : "No Matching Reports Found"}</h4>
-              <p>${he ? "נסה להרחיב את הפרופיל האישי או לנקות את הסינון הפעיל." : "Try expanding your personal profile or clearing active filters."}</p>
-              <button type="button" class="clear-filter-btn" onclick="clearAllFilters()">${he ? "הצג את כל הפיד הרציף" : "Show Full Continuous Stream"}</button>
+            <div class="filter-active-row">
+              <span>${esc(state.country || state.editionFilter)} (${filteredCache.length})</span>
+              <button type="button" style="background:none;border:none;color:var(--crimson);font-weight:800;cursor:pointer;font-family:inherit;" onclick="state.country=null;state.editionFilter=null;render();">${he ? "נקה סינון" : "Clear"}</button>
             </div>
           `;
-        } else {
-          html += `
-            <section class="feed-section">
-              <div class="feed-grid" id="feed-grid-container"></div>
-              <div id="feed-sentinel-wrapper"></div>
-            </section>
-          `;
         }
+        html += `<div class="cards-stack" id="cards-stack"></div><div id="scroll-sentinel" style="height:24px;"></div>`;
+        main.innerHTML = html;
+        renderBatch();
+        setupSentinel();
+        renderMiniplayer();
+      }
 
-        mainEl.innerHTML = html;
-        renderAudioBarUI();
-
-        if (filteredItemsCache.length > 0) {
-          renderFeedBatch();
-        }
-      };
-
-      window.clearAllFilters = function() {
-        state.country = null;
-        state.dateFilter = null;
-        state.domain = "all";
-        userProfile.filterByProfile = false;
-        saveUserProfile(userProfile);
-        state.renderedCount = BATCH_SIZE;
-        document.querySelectorAll(".editorial-tabs .tab-item").forEach(b => {
-          b.classList.toggle("active", b.getAttribute("data-domain") === "all");
-        });
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
-
-      // Capsule Event Handlers
-      document.getElementById("cap-lang").addEventListener("click", () => {
-        state.lang = state.lang === "en" ? "he" : "en";
-        try { localStorage.setItem("defense_pulse_lang", state.lang); } catch (e) {}
-        if (state.audioPlaying) stopAudioBriefing();
-        render();
-      });
-
-      document.getElementById("cap-profile").addEventListener("click", openProfileSheet);
-      document.getElementById("cap-audio").addEventListener("click", toggleAudioBriefingBar);
-
-      document.getElementById("cap-date").addEventListener("click", () => {
-        document.getElementById("date-sheet").classList.add("open");
-      });
-      document.getElementById("close-date-sheet").addEventListener("click", () => {
-        document.getElementById("date-sheet").classList.remove("open");
-      });
-
-      document.getElementById("cap-country").addEventListener("click", () => {
-        document.getElementById("country-sheet").classList.add("open");
-      });
-      document.getElementById("close-country-sheet").addEventListener("click", () => {
-        document.getElementById("country-sheet").classList.remove("open");
-      });
-
-      document.getElementById("cap-bluf").addEventListener("click", () => {
-        document.getElementById("bluf-sheet").classList.add("open");
-      });
-      document.getElementById("close-bluf-sheet").addEventListener("click", () => {
-        document.getElementById("bluf-sheet").classList.remove("open");
-      });
-
-      document.getElementById("close-weapon-sheet").addEventListener("click", () => {
-        document.getElementById("weapon-sheet").classList.remove("open");
-      });
-      document.getElementById("close-analyst-sheet").addEventListener("click", () => {
-        document.getElementById("analyst-sheet").classList.remove("open");
-      });
-
-      document.querySelectorAll(".tab-item").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".editorial-tabs .tab-item").forEach(b => b.classList.remove("active"));
-          btn.classList.add("active");
-          state.domain = btn.getAttribute("data-domain");
-          state.renderedCount = BATCH_SIZE;
-          render();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-      });
-
-      document.querySelectorAll(".sheet-backdrop").forEach((sheet) => {
-        sheet.addEventListener("click", (e) => {
-          if (e.target === sheet) sheet.classList.remove("open");
-        });
-      });
-
+      rebuildTimelineFromFeed();
       render();
+      // Immediately check network for newer hourly editions beyond cached script bundle
+      liveFetchLatestFeed(false);
     })();
   </script>
 </body>

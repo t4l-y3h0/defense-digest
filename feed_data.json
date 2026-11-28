@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-28",
+ "updated_at": "2026-11-28-1900",
  "dates": [
+  "2026-11-28-1900",
   "2026-11-28",
   "2026-11-27-evening",
   "2026-11-27",
@@ -250,6 +251,664 @@
   }
  ],
  "digests": {
+  "2026-11-28-1900": {
+   "date": "2026-11-28",
+   "slot": "1900",
+   "wstart": "2026-11-28T17:07:00Z",
+   "wend": "2026-11-28T17:18:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force Awards SNC USD 124M Counter Air Missile Program Contract with Specter Aerospace",
+      "Country Focus (Germany): German-Made Lynx KF41 Vehicles Arrive in Ukraine for Counter-Drone Operations",
+      "Country Focus (Germany): Denmark Negotiates Purchase of Two Airbus Defence and Space SAMOC Systems",
+      "Kongsberg and Ukrainian Industry Jointly Develop Desna Air-Defense System"
+     ],
+     "he": [
+      "חיל האוויר האמריקאי העניק ל-SNC חוזה בסך 124 מיליון USD לפיתוח טיל יירוט קרקעי על-קולי",
+      "מיקוד גרמניה: נגמ״שי לינקס KF41 מתוצרת גרמניה הגיעו לאוקראינה למשימות יירוט כטב״מים",
+      "מיקוד גרמניה: דנמרק מנהלת מו״מ לרכישת שתי מערכות שו״ב SAMOC להגנה אווירית מ-Airbus Defence & Space",
+      "קונגסברג ותעשיית הביטחון האוקראינית פיתחו במשותף את מערכת ההגנה האווירית Desna"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. Air Force Awards SNC USD 124M Counter Air Missile Program Contract with Specter Aerospace",
+      "he": "חיל האוויר האמריקאי העניק ל-SNC חוזה בסך 124 מיליון USD לפיתוח טיל יירוט קרקעי על-קולי"
+     },
+     "s": {
+      "en": "The U.S. Air Force has awarded Sierra Nevada Corporation (SNC) a USD 124 million contract under the Counter Air Missile Program (CAMP) to build and test a ground-launched supersonic counter-air missile prototype. SNC is partnering with Specter Aerospace on the effort.",
+      "he": "חיל האוויר האמריקאי העניק לחברת Sierra Nevada Corporation (SNC) חוזה בהיקף של 124 מיליון USD במסגרת תוכנית CAMP לבנייה וניסוי של אב-טיפוס לטיל יירוט אווירי על-קולי המשוגר מהקרקע. SNC פועלת בפרויקט בשיתוף פעולה עם חברת Specter Aerospace."
+     },
+     "what": {
+      "en": "Under the USD 124 million award, SNC and propulsion/missile partner Specter Aerospace will develop, fabricate, and flight-test a ground-launched supersonic counter-air missile prototype for the U.S. Air Force. The program aims to provide rapid, cost-effective ground-based air-defense interceptors capable of countering high-speed aerial threats without relying exclusively on air-launched munitions or legacy high-cost surface-to-air interceptors.",
+      "he": "במסגרת החוזה בסך 124 מיליון USD, תפתח SNC יחד עם השותפה Specter Aerospace אב-טיפוס לטיל יירוט על-קולי המשוגר מהקרקע, תייצר אותו ותבצע בו ניסויי טיסה עבור חיל האוויר האמריקאי. התוכנית נועדה לספק יכולת יירוט קרקעית מהירה וחסכונית מול איומים אוויריים מהירים, מבלי להסתמך בלעדית על חימוש אוויר-אוויר או על טילי נ״מ מסורתיים יקרים."
+     },
+     "figs": {
+      "seller": "Sierra Nevada Corporation (SNC) / Specter Aerospace",
+      "buyer": "U.S. Air Force",
+      "item": "Counter Air Missile Program (CAMP) ground-launched supersonic prototype",
+      "val": "USD 124M",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Sierra Nevada Corporation (SNC) / Specter Aerospace · buyer: U.S. Air Force · item: Counter Air Missile Program (CAMP) ground-launched supersonic prototype · val: USD 124M · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Sierra Nevada Corporation (SNC) / Specter Aerospace · buyer: U.S. Air Force · item: Counter Air Missile Program (CAMP) ground-launched supersonic prototype · val: USD 124M · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "The contract underscores growing U.S. Air Force urgency to thicken base and theater air defenses with affordable, ground-launched supersonic interceptors tailored to high-volume aerial threats and cruise missiles.",
+      "he": "החוזה מדגיש את הדחיפות הגוברת בחיל האוויר האמריקאי לעבות את מערכי ההגנה האווירית על בסיסים וזירות לחימה באמצעות מיירטים על-קוליים קרקעיים ברי-השגה, המותאמים להתמודדות עם מטחי איומים אוויריים וטילי שיוט."
+     },
+     "israel": {
+      "en": "Relevant to Israeli air-defense architecture (Rafael SPYDER/Iron Dome and IAI Barak), as the U.S. explores lower-cost supersonic ground-launched interceptors to complement high-tier missile defense.",
+      "he": "רלוונטי לתפיסת ההגנה האווירית הישראלית (מערכות ספיידר וכיפת ברזל של רפאל וברק של תע״א), כאשר ארה״ב בוחנת מיירטים על-קוליים קרקעיים זולים יותר להשלמת שכבות ההגנה העליונות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-awards-snc-124-million-counter-air-missile-program-contract-with-specter-aerospace-as-partner/"
+      }
+     ],
+     "geo": {
+      "lat": 39.53,
+      "lng": -119.81,
+      "label_en": "Sparks, Nevada, United States",
+      "label_he": "ספארקס, נבאדה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Counter Air Missile Program (CAMP) Prototype",
+       "name_he": "אב-טיפוס טיל יירוט CAMP",
+       "manufacturer": "SNC / Specter Aerospace",
+       "country": "USA",
+       "category_en": "Ground-Launched Supersonic Counter-Air Interceptor",
+       "category_he": "מיירט על-קולי קרקעי נגד מטרות אוויריות",
+       "specs_en": "Ground-launched supersonic interceptor prototype developed under USD 124M USAF contract.",
+       "specs_he": "אב-טיפוס למיירט על-קולי המשוגר מהקרקע, בפיתוח תחת חוזה חיל האוויר האמריקאי בהיקף 124 מיליון USD."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/U.S.-Air-Force-awards-SNC-124-million-Counter-Air-Missile-Program-contract-with-Specter-Aerospace-as-partner.jpeg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Counter-UAS / Armored Air Defense",
+     "typeHe": "יירוט כטב״מים / הגנה אווירית משוריינת",
+     "h": {
+      "en": "Country Focus (Germany): German-Made Lynx KF41 Vehicles Arrive in Ukraine for Counter-Drone Operations",
+      "he": "מיקוד גרמניה: נגמ״שי לינקס KF41 מתוצרת גרמניה הגיעו לאוקראינה למשימות יירוט כטב״מים"
+     },
+     "s": {
+      "en": "Newly delivered German-made Rheinmetall Lynx KF41 infantry fighting vehicles have arrived in Ukraine and will take on a dedicated counter-drone mission. The deployment reflects how drone-saturated battlefields are reshaping heavy armor employment.",
+      "he": "נגמ״שי לחימה חדשים מדגם לינקס KF41 מתוצרת ריינמטאל הגרמנית הגיעו לאוקראינה ויופעלו במשימות יירוט כטב״מים. הפריסה משקפת כיצד שדה הקרב הרווי בכלי טיס בלתי מאוישים משנה את ייעודן של פלטפורמות השריון הכבדות."
+     },
+     "what": {
+      "en": "The War Zone reports that Rheinmetall Lynx KF41 fighting vehicles recently transferred to Ukraine are being tasked with countering unmanned aerial systems. While traditional mechanized armor operations have been constrained by pervasive FPV and loitering-munition threats, the Lynx KF41's modular sensor and autocannon architecture—capable of programmable airburst ammunition and electro-optical tracking—makes it well suited as a mobile short-range counter-UAS platform.",
+      "he": "על פי דיווח של The War Zone, נגמ״שי לחימה מדגם Lynx KF41 מתוצרת ריינמטאל שהגיעו לאוקראינה ייועדו למשימות התמודדות עם כטב״מים. בעוד שתמרון השריון הקונבנציונלי הצטמצם בשל איום רחפני הנפץ והחימוש המשוטט, הארכיטקטורה המודולרית של הלינקס הכוללת חיישנים מתקדמים ותותח אוטומטי התומך בתחמושת נפיצה מתוכנתת הופכת אותו לפלטפורמת הגנה ניידת קצרת טווח נגד כטב״מים."
+     },
+     "figs": {
+      "seller": "Rheinmetall (Germany)",
+      "buyer": "Ukraine",
+      "item": "Lynx KF41 Infantry Fighting Vehicles (C-UAS role)",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-11-24",
+      "en": "seller: Rheinmetall (Germany) · buyer: Ukraine · item: Lynx KF41 Infantry Fighting Vehicles (C-UAS role) · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24",
+      "he": "seller: Rheinmetall (Germany) · buyer: Ukraine · item: Lynx KF41 Infantry Fighting Vehicles (C-UAS role) · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Fielding the Lynx KF41 in a counter-UAS role in active high-intensity combat provides Rheinmetall and NATO armies real-world operational validation of mobile armored C-UAS concepts alongside dedicated systems like Skyranger.",
+      "he": "הפעלת הלינקס KF41 במשימת יירוט כטב״מים בזירת לחימה עצימה מספקת לריינמטאל ולצבאות נאט״ו תיקוף מבצעי בזמן אמת לתפיסת ההגנה המשוריינת הניידת נגד רחפנים, לצד מערכות ייעודיות כגון Skyranger."
+     },
+     "israel": {
+      "en": "Parallel to IDF armored platforms integrating active protection (Trophy/Iron Fist) and C-UAS sensors/RCWS to survive drone-saturated environments.",
+      "he": "מקביל למגמת צה״ל והתעשיות הביטחוניות בישראל לשלב מערכות הגנה אקטיבית (מעיל רוח/חץ דורבן) וחיישנים ועמדות נשק נגד כטב״מים על גבי רק״ם לשרידות בשדה קרב רווי רחפנים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/lynx-kf41-fighting-vehicles-newly-arrived-in-ukraine-will-take-on-counter-drone-mission"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Ukraine (Delivery from Germany)",
+      "label_he": "אוקראינה (אספקה מגרמניה)"
+     },
+     "systems": [
+      {
+       "name_en": "Lynx KF41",
+       "name_he": "לינקס KF41",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Tracked Infantry Fighting Vehicle / Mobile C-UAS",
+       "category_he": "נגמ״ש לחימה זחלי / פלטפורמת יירוט כטב״מים ניידת",
+       "specs_en": "Modular tracked armored vehicle (~44 t class), Lance 2.0 turret compatible with 30/35mm airburst autocannon and advanced EO/IR sensors.",
+       "specs_he": "רק״ם זחלי מודולרי במשקל כ-44 טון, צריח Lance 2.0 התומך בתותח 30/35 מ״מ עם תחמושת מתפוצצת באוויר וחיישנים אלקטרו-אופטיים מתקדמים."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Lynx-Arrives-In-Ukraine.jpg?w=1200",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "full",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense C2",
+     "typeHe": "שו״ב להגנה אווירית",
+     "h": {
+      "en": "Country Focus (Germany): Denmark Negotiates Purchase of Two Airbus Defence and Space SAMOC Systems",
+      "he": "מיקוד גרמניה: דנמרק מנהלת מו״מ לרכישת שתי מערכות שו״ב SAMOC להגנה אווירית מ-Airbus Defence & Space"
+     },
+     "s": {
+      "en": "Denmark's defense acquisition agency FMI is entering negotiations with Germany-based Airbus Defence and Space to procure two Surface-to-Air Missile Operations Center (SAMOC) battle management systems. The move supports Copenhagen's multi-billion-euro buildup of ground-based air defense.",
+      "he": "סוכנות הרכש הביטחוני הדנית (FMI) מקדמת מו״מ עם חטיבת הביטחון והחלל של איירבוס בגרמניה לרכישת שתי מערכות שליטה ובקרה מדגם SAMOC. המהלך תומך בתוכנית ההשקעה הרב-מיליארדית של דנמרק להקמת מערך הגנה אווירית קרקעי."
+     },
+     "what": {
+      "en": "According to Hartpunkt, as Denmark accelerates a multi-billion-euro investment in ground-based air and missile defense (GBAD), the Danish Defence Acquisition and Logistics Organisation (FMI) plans to negotiate directly with Airbus Defence and Space for two SAMOC (Surface-to-Air Missile Operations Center) systems. SAMOC serves as the upper-tier command, control, and coordination hub integrating heterogeneous sensors and SAM batteries into NATO's integrated air and missile defense network.",
+      "he": "על פי דיווח ב-Hartpunkt, כחלק מבניית מערך ההגנה האווירית הקרקעי של דנמרק בהשקעה של מיליארדי אירו, מתכננת רשות הרכש FMI לקיים מו״מ מול Airbus Defence and Space לרכישת שתי מערכות מרכז מבצעים לטילי קרקע-אוויר (SAMOC). המערכת משמשת כליבת הפיקוד, השליטה והתיאום המחברת חיישנים וסוללות יירוט מגוונות לרשת ההגנה האווירית המשולבת של נאט״ו."
+     },
+     "figs": {
+      "seller": "Airbus Defence and Space (Germany)",
+      "buyer": "Danish Defence Acquisition and Logistics Organisation (FMI)",
+      "item": "2x SAMOC (Surface-to-Air Missile Operations Center) C2 systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: Airbus Defence and Space (Germany) · buyer: Danish Defence Acquisition and Logistics Organisation (FMI) · item: 2x SAMOC (Surface-to-Air Missile Operations Center) C2 systems · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: Airbus Defence and Space (Germany) · buyer: Danish Defence Acquisition and Logistics Organisation (FMI) · item: 2x SAMOC (Surface-to-Air Missile Operations Center) C2 systems · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Airbus's SAMOC—originally developed in Germany—is emerging as a standard NATO European GBAD C2 backbone, enabling Denmark to seamlessly network mixed European and U.S. surface-to-air missile batteries.",
+      "he": "מערכת SAMOC שפותחה בגרמניה מבססת את עצמה כשדרת השו״ב האירופית של נאט״ו להגנה אווירית קרקעית, ומאפשרת לדנמרק לשלב ברשת אחודה סוללות יירוט מתוצרת אירופה וארה״ב."
+     },
+     "israel": {
+      "en": "Israeli industry competes directly in European GBAD tenders (e.g., IAI Barak MX and Rafael Spyder/David's Sling) where interoperability with NATO C2 architectures like Airbus SAMOC is an essential technical requirement.",
+      "he": "התעשייה הישראלית מתמודדת במכרזי הגנה אווירית באירופה (כגון ברק MX של תע״א וספיידר וקלע דוד של רפאל), שבהם תאימות מלאה למערכות שו״ב של נאט״ו דוגמת SAMOC מהווה דרישת סף טכנית."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/daenemark-will-zwei-samoc-systeme-fuer-die-bodengebundene-luftverteidigung-bei-airbus-defence-space-kaufen/"
+      }
+     ],
+     "geo": {
+      "lat": 55.68,
+      "lng": 12.57,
+      "label_en": "Copenhagen, Denmark",
+      "label_he": "קופנהגן, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "SAMOC (Surface-to-Air Missile Operations Center)",
+       "name_he": "SAMOC (מרכז מבצעים לטילי קרקע-אוויר)",
+       "manufacturer": "Airbus Defence and Space",
+       "country": "Germany",
+       "category_en": "Air Defense Command and Control (C2) System",
+       "category_he": "מערכת פיקוד ושליטה להגנה אווירית",
+       "specs_en": "NATO-interoperable battle management and engagement coordination center for medium- and long-range GBAD units.",
+       "specs_he": "מרכז ניהול קרב ותיאום יירוטים בתקן נאט״ו ליחידות הגנה אווירית קרקעיות לטווח בינוני וארוך."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/SAMOC_Bild_Airbus-Defence-Space.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "tier": "full",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NO",
+     "countryHe": "נורווגיה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Kongsberg and Ukrainian Industry Jointly Develop Desna Air-Defense System",
+      "he": "קונגסברג ותעשיית הביטחון האוקראינית פיתחו במשותף את מערכת ההגנה האווירית Desna"
+     },
+     "s": {
+      "en": "Norway's Kongsberg Gruppen has revealed the Desna air-defense system, co-developed with Norwegian and Ukrainian authorities and Ukrainian defense industry partners. The joint program blends Western air-defense architecture with Ukrainian wartime integration.",
+      "he": "חברת Kongsberg Gruppen הנורווגית חשפה את מערכת ההגנה האווירית Desna, שפותחה בשיתוף פעולה עם הרשויות בנורווגיה ובאוקראינה ועם התעשייה הביטחונית האוקראינית. הפרויקט משלב ארכיטקטורת הגנה אווירית מערבית עם התאמה מבצעית לתנאי המלחמה באוקראינה."
+     },
+     "what": {
+      "en": "Army Technology reports that Kongsberg Gruppen collaborated closely with Norwegian and Ukrainian defense authorities and local Ukrainian industrial partners to engineer the new Desna air-defense system. While detailed effector and radar specifications were not publicly itemized in the initial announcement, the initiative reflects Norway's move beyond donating legacy NASAMS hardware toward co-developing tailored, rapidly producible air-defense capabilities inside Ukraine's defense ecosystem.",
+      "he": "על פי דיווח של Army Technology, קונגסברג פיתחה את מערכת Desna בשיתוף פעולה הדוק עם משרדי ההגנה של נורווגיה ואוקראינה ועם חברות ביטחוניות אוקראיניות. אף שפרטי המיירטים והמכ״ם המדויקים טרם פורטו בהודעה הראשונית, היוזמה משקפת מעבר של נורווגיה מתרומות מערכות NASAMS קיימות לפיתוח משותף של יכולות הגנה אווירית מותאמות לייצור מהיר."
+     },
+     "figs": {
+      "seller": "Kongsberg Gruppen / Ukrainian Industry",
+      "buyer": "Ukraine / Norway",
+      "item": "Desna air defense system",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Kongsberg Gruppen / Ukrainian Industry · buyer: Ukraine / Norway · item: Desna air defense system · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Kongsberg Gruppen / Ukrainian Industry · buyer: Ukraine / Norway · item: Desna air defense system · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Co-development between major Western prime contractors like Kongsberg and Ukrainian engineers accelerates field-driven air-defense innovation and diversifies interceptor supply chains.",
+      "he": "פיתוח משותף בין יצרניות מערביות מובילות כמו קונגסברג לבין מהנדסים אוקראינים מאיץ חדשנות המוכוונת משדה הקרב ומגוון את שרשראות האספקה של המיירטים."
+     },
+     "israel": {
+      "en": "Highlights rapid Western-local co-production models in air defense, a key benchmark as Israeli firms expand licensed manufacturing and local partnerships in Europe.",
+      "he": "ממחיש את מודל הפיתוח והייצור המשותף המהיר בתחום ההגנה האווירית, המהווה מדד משמעותי בעת שהתעשיות הישראליות מרחיבות שיתופי פעולה וייצור מקומי באירופה."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/kongsberg-ukraine-desna-defence/"
+      }
+     ],
+     "geo": {
+      "lat": 59.67,
+      "lng": 9.65,
+      "label_en": "Kongsberg, Norway / Ukraine",
+      "label_he": "קונגסברג, נורווגיה / אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Desna Air Defense System",
+       "name_he": "מערכת ההגנה האווירית Desna",
+       "manufacturer": "Kongsberg Gruppen / Ukrainian Defense Industry",
+       "country": "Norway / Ukraine",
+       "category_en": "Surface-to-Air Defense System",
+       "category_he": "מערכת הגנה אווירית קרקעית",
+       "specs_en": "Jointly developed Norwegian-Ukrainian air-defense system tailored for operational deployment in Ukraine.",
+       "specs_he": "מערכת הגנה אווירית בפיתוח משותף נורווגי-אוקראיני המותאמת לפריסה מבצעית בזירה האוקראינית."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Kongsberg-17.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A5",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Counter-UAS / Force Protection",
+     "typeHe": "יירוט כטב״מים / מיגון בסיסים",
+     "h": {
+      "en": "Briefly noted: Drone Threats Prompt RAF to Install Protective Netting at Bases to Shield Parked Aircraft",
+      "he": "בקצרה: איומי רחפנים מניעים את חיל האוויר הבריטי להתקין רשתות מיגון מעל מטוסים חונים בבסיסים"
+     },
+     "s": {
+      "en": "Reports indicate the UK Royal Air Force is installing anti-drone netting at airbases to physically protect parked aircraft amid heightened U.S. and allied concern over small-UAS strikes.",
+      "he": "על פי דיווחים, חיל האוויר המלכותי הבריטי (RAF) מתקין רשתות מיגון בבסיסיו להגנה פיזית על כלי טיס חונים, על רקע חשש גובר בארה״ב ובקרב בעלות בריתה מתקיפות רחפנים."
+     },
+     "what": {
+      "en": "Following recent drone incursions and lessons from Ukraine and the Middle East regarding vulnerable flight lines, the RAF is reportedly deploying passive overhead anti-drone netting at operational bases to shield high-value aircraft parked in the open.",
+      "he": "בעקבות חדירות רחפנים לאחרונה והלקחים מאוקראינה ומהמזרח התיכון בנוגע לפגיעותם של כלי טיס על הקרקע, מדווח כי ה-RAF פורס רשתות ייעודיות להגנה על מטוסים החונים בשטחים פתוחים."
+     },
+     "figs": {
+      "seller": "Unspecified",
+      "buyer": "UK Royal Air Force",
+      "item": "Anti-drone protective base netting",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Unspecified · buyer: UK Royal Air Force · item: Anti-drone protective base netting · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Unspecified · buyer: UK Royal Air Force · item: Anti-drone protective base netting · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Demonstrates that Western air forces are pairing active electronic/kinetic C-UAS with low-cost physical barriers to protect flight lines.",
+      "he": "מדגים כיצד חילות אוויר מערביים משלבים מחסומים פיזיים זולים לצד מערכות יירוט אקטיביות להגנה על מערכי התעופה בבסיסים."
+     },
+     "israel": {
+      "en": "Israeli Air Force bases utilize hardened aircraft shelters (HAS) and layered C-UAS, reinforcing the global convergence toward physical and active flight-line protection.",
+      "he": "בסיסי חיל האוויר הישראלי נשענים על דירים ממוגנים והגנה אווירית רב-שכבתית, מגמה שהופכת כעת לסטנדרט עולמי מול איום הרחפנים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
+      }
+     ],
+     "geo": {
+      "lat": 51.51,
+      "lng": -0.13,
+      "label_en": "United Kingdom",
+      "label_he": "בריטניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-28-1900__a5",
+       "name_en": "Anti-drone protective base netting",
+       "name_he": "Anti-drone protective base netting (יירוט כטב״מים / מיגון בסיסים)",
+       "manufacturer": "Unspecified",
+       "country": "GB",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Unspecified · buyer: UK Royal Air Force · item: Anti-drone protective base netting · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+       "specs_he": "seller: Unspecified · buyer: UK Royal Air Force · item: Anti-drone protective base netting · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Netting-at-RAF-bases-spurred-by-drone-threats.jpg?w=1200",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Refueling",
+     "typeHe": "תדלוק אווירי",
+     "h": {
+      "en": "U.S. Air Force Orders Final 15 KC-46A Pegasus Tankers Under Original Boeing Deal for USD 2.82B",
+      "he": "חיל האוויר האמריקאי הזמין מבואינג 15 מטוסי תדלוק KC-46A אחרונים בחוזה המקורי תמורת 2.82 מיליארד USD"
+     },
+     "s": {
+      "en": "The Pentagon has awarded Boeing a USD 2.82 billion contract for 15 additional KC-46A Pegasus tankers, marking the final production lot under the program's original 2011 contract. The order extends KC-46A production to 2030 as the USAF plans 75 more tankers beyond the 188 ordered to date.",
+      "he": "הפנטגון העניק לבואינג חוזה בסך 2.82 מיליארד USD לייצור 15 מטוסי תדלוק נוספים מדגם KC-46A Pegasus, המהווים את סדרת הייצור האחרונה תחת החוזה המקורי משנת 2011. ההזמנה מאריכה את קו הייצור עד שנת 2030, בעוד חיל האוויר מתכנן לרכוש 75 מטוסים נוספים מעבר ל-188 שהוזמנו עד כה."
+     },
+     "what": {
+      "en": "The USD 2.82 billion contract modification covers Lot 13—15 KC-46A aerial refueling aircraft—completing the 179-aircraft baseline (bringing total USAF orders to 188 including prior adjustments) under Boeing's original 2011 fixed-price development and production framework. The USAF intends to procure up to 75 additional KC-46As under a follow-on bridge buy as uncertainty continues over the service's Next-Generation Air-Refueling System (NGAS) vision.",
+      "he": "תיקון החוזה בסך 2.82 מיליארד USD מתייחס לאצווה 13 הכוללת 15 מטוסי תדלוק אווירי KC-46A, ומשלים את מסגרת החוזה המקורי משנת 2011 (המעלה את סך ההזמנות ל-188 מטוסים). במקביל מתכנן חיל האוויר האמריקאי לרכוש עד 75 מטוסי KC-46 נוספים בעסקת גישור עתידית על רקע אי-ודאות בתוכנית מטוס התדלוק מהדור הבא (NGAS)."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "U.S. Air Force",
+      "item": "15x KC-46A Pegasus aerial refueling aircraft (final lot under 2011 deal)",
+      "val": "USD 2.82B",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Boeing · buyer: U.S. Air Force · item: 15x KC-46A Pegasus aerial refueling aircraft (final lot under 2011 deal) · val: USD 2.82B · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Boeing · buyer: U.S. Air Force · item: 15x KC-46A Pegasus aerial refueling aircraft (final lot under 2011 deal) · val: USD 2.82B · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Locks in Boeing's KC-46A production line through 2030 and signals that legacy-derivative tankers will remain the backbone of U.S. global power projection while stealthy NGAS concepts remain unsettled.",
+      "he": "מבטיח את המשכיות קו הייצור של ה-KC-46A בבואינג עד שנת 2030 ומאותת כי מטוסי תדלוק קונבנציונליים ימשיכו להוות את עמוד השדרה של הקרנת הכוח האמריקאית בזמן שתוכנית ה-NGAS טרם הוכרעה."
+     },
+     "israel": {
+      "en": "Directly relevant to the Israeli Air Force, which operates the Boeing KC-46A program (Israeli configuration with Elbit/IAI subsystems) to replace its aging Boeing 707 Re'em tanker fleet.",
+      "he": "רלוונטי ישירות לחיל האוויר הישראלי המצטייד במטוסי ה-KC-46A של בואינג (בגרסה הישראלית המשולבת מערכות אלביט ותע״א) להחלפת מערך מטוסי התדלוק מדגם בואינג 707 (ראם)."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
+      },
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/boeing-us-kc-461/"
+      }
+     ],
+     "geo": {
+      "lat": 47.92,
+      "lng": -122.28,
+      "label_en": "Everett, Washington, United States",
+      "label_he": "אוורט, וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "KC-46A Pegasus",
+       "name_he": "KC-46A פגסוס",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Aerial Refueling & Strategic Transport Aircraft",
+       "category_he": "מטוס תדלוק אווירי ותובלה אסטרטגית",
+       "specs_en": "Based on Boeing 767 airframe; 96,297 kg fuel capacity; boom and wing aerial refueling pods; max range ~11,830 km.",
+       "specs_he": "מבוסס שלדת בואינג 767; קיבולת דלק כ-96 טון; מערכת תדלוק מרכזית (בום) ופודים בכנפיים; טווח מרבי כ-11,830 ק״מ."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/210712-F-ZZ000-0009.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Combat Aircraft Propulsion",
+     "typeHe": "הנעת מטוסי קרב",
+     "h": {
+      "en": "Pratt & Whitney Receives USD 2.53B U.S. Navy Contract for F-35 F135 Engine Sustainment",
+      "he": "פרט אנד וויטני זכתה בחוזה של הצי האמריקאי בסך 2.53 מיליארד USD לתחזוקת מנועי F135 של מטוסי F-35"
+     },
+     "s": {
+      "en": "RTX's Pratt & Whitney and Pratt & Whitney Military Engines divisions have received a USD 2.53 billion U.S. Navy contract action to sustain F135 propulsion systems powering the global F-35 Lightning II fleet. The award supports readiness across U.S. and partner operators.",
+      "he": "חטיבות פרט אנד וויטני של תאגיד RTX קיבלו מה צי האמריקאי חוזה בהיקף של 2.53 מיליארד USD לתחזוקת מערכות ההנעה F135 המניעות את צי מטוסי ה-F-35 לייטנינג 2 העולמי. החוזה תומך בכשירות הטייסות של ארה״ב ובעלות בריתה."
+     },
+     "what": {
+      "en": "Naval Technology reports that the U.S. Navy—acting on behalf of the F-35 Joint Program Office—issued a USD 2.53 billion contract action to Pratt & Whitney for sustaining F135 engines across the F-35A, F-35B, and F-35C variants. The sustainment package covers depot-level maintenance, spare parts, engineering support, and propulsion readiness management.",
+      "he": "על פי Naval Technology, הצי האמריקאי העניק לפרט אנד וויטני חוזה בסך 2.53 מיליארד USD לתחזוקה ותמיכה לוגיסטית במנועי F135 עבור דגמי F-35A, F-35B ו-F-35C. החבילה כוללת תחזוקת דרג ד׳, חלקי חילוף, תמיכה הנדסית וניהול כשירות המנועים."
+     },
+     "figs": {
+      "seller": "Pratt & Whitney (RTX)",
+      "buyer": "U.S. Navy / F-35 Joint Program Office",
+      "item": "F135 propulsion system sustainment",
+      "val": "USD 2.53B",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-26",
+      "en": "seller: Pratt & Whitney (RTX) · buyer: U.S. Navy / F-35 Joint Program Office · item: F135 propulsion system sustainment · val: USD 2.53B · deal_date: 2026-11-26 · rep_date: 2026-11-26",
+      "he": "seller: Pratt & Whitney (RTX) · buyer: U.S. Navy / F-35 Joint Program Office · item: F135 propulsion system sustainment · val: USD 2.53B · deal_date: 2026-11-26 · rep_date: 2026-11-26"
+     },
+     "why": {
+      "en": "F135 engine availability and thermal-management headroom have been top readiness bottlenecks across the expanding global F-35 fleet, making multi-billion-dollar sustainment actions critical to sortie generation.",
+      "he": "זמינות מנועי ה-F135 וניהול העומס התרמי שלהם מהווים צוואר בקבוק מרכזי בכשירות צי ה-F-35 הגדל, ולכן חוזי תחזוקה בהיקפים אלה חיוניים לשמירה על קצב הגיחות."
+     },
+     "israel": {
+      "en": "Directly impacts the Israeli Air Force's F-35I Adir fleet, which relies on the F135 propulsion sustainment chain and Pratt & Whitney depot engineering support.",
+      "he": "משפיע ישירות על מערך מטוסי ה-F-35I אדיר של חיל האוויר הישראלי, הנשען על שרשרת התחזוקה של מנועי F135 והתמיכה ההנדסית של פרט אנד וויטני."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/pratt-whitney-f135-engines-2/"
+      }
+     ],
+     "geo": {
+      "lat": 41.76,
+      "lng": -72.62,
+      "label_en": "East Hartford, Connecticut, United States",
+      "label_he": "איסט הרטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Pratt & Whitney F135 Engine",
+       "name_he": "מנוע F135 של פרט אנד וויטני",
+       "manufacturer": "Pratt & Whitney (RTX)",
+       "country": "USA",
+       "category_en": "Afterburning Turbofan Fighter Engine",
+       "category_he": "מנוע טורבו-מניפה למטוסי קרב דור 5",
+       "specs_en": "40,000+ lbf (191 kN) class thrust with afterburner; powers F-35A/B/C and F-35I.",
+       "specs_he": "דחף של מעל 40,000 ליברות עם מבער אחורי; מניע את כל דגמי ה-F-35 כולל ה-F-35I אדיר."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/F135.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 items recovered via JSON self-healer."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים שוחזרו בהצלחה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-11-28-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/U.S.-Air-Force-awards-SNC-124-million-Counter-Air-Missile-Program-contract-with-Specter-Aerospace-as-partner.jpeg",
+     "outlet": "defence-industry.eu",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Lynx-Arrives-In-Ukraine.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/A2.jpg"
+    },
+    "A3": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/SAMOC_Bild_Airbus-Defence-Space.jpg",
+     "outlet": "hartpunkt.de",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/A3.jpg"
+    },
+    "A4": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Kongsberg-17.jpg",
+     "outlet": "army-technology.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/A4.jpg"
+    },
+    "A5": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Netting-at-RAF-bases-spurred-by-drone-threats.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/A5.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/210712-F-ZZ000-0009.jpg",
+     "outlet": "one.sightlinemg.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/F135.jpg",
+     "outlet": "naval-technology.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-28-1900/B2.jpg"
+    }
+   }
+  },
   "2026-11-28": {
    "date": "2026-11-28",
    "doc_id": "2026-11-28",
