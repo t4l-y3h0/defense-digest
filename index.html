@@ -763,8 +763,16 @@
   <script src="./feed_bundle.js"></script>
   <script>
     (function () {
+      // Purge any legacy v2 Service Worker caches on iPhone Safari immediately
+      if ('caches' in window) {
+        caches.keys().then((keys) => {
+          keys.forEach((k) => {
+            if (k !== 'defense-pulse-editorial-v4') caches.delete(k);
+          });
+        }).catch(() => {});
+      }
       if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
+        navigator.serviceWorker.register('./sw.js?v=4').then((reg) => reg.update()).catch(() => {});
       }
 
       let feed = window.DEFENSE_BRIEF_FEED || { dates: [], digests: {}, updated_at: "" };
