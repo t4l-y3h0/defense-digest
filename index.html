@@ -818,16 +818,24 @@
   <script src="./feed_bundle.js"></script>
   <script>
     (function () {
-      // Purge any legacy Service Worker caches on iPhone Safari immediately
+      // Canonicalize URL bar & purge any legacy Service Worker caches immediately
+      try {
+        if (window.location.search && window.location.search.indexOf('v=') !== -1) {
+          window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+        }
+      } catch (e) {}
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-editorial-v6') caches.delete(k);
+            if (k !== 'defense-pulse-canonical-v7') caches.delete(k);
           });
         }).catch(() => {});
       }
       if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-        navigator.serviceWorker.register('./sw.js?v=6').then((reg) => reg.update()).catch(() => {});
+        navigator.serviceWorker.getRegistrations().then((regs) => {
+          regs.forEach((r) => r.update().catch(() => {}));
+        }).catch(() => {});
+        navigator.serviceWorker.register('./sw.js').then((reg) => reg.update()).catch(() => {});
       }
 
       let feed = window.DEFENSE_BRIEF_FEED || { dates: [], digests: {}, updated_at: "" };
