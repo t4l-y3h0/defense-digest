@@ -1,9 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-29-1800",
+ "updated_at": "2026-11-29-evening",
  "dates": [
-  "2026-11-29-1800",
-  "2026-11-29-1700",
+  "2026-11-29-evening",
   "2026-11-29",
   "2026-11-29-1130",
   "2026-11-29-1000",
@@ -274,1255 +273,629 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
-  "2026-11-29-1800": {
-   "date": "2026-11-29",
-   "slot": "1800",
-   "wstart": "2026-11-29T03:47:00Z",
-   "wend": "2026-11-29T17:47:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "Ukraine reports overnight drone strikes targeting industrial and transport infrastructure across the Volyn, Kharkiv, and Kyiv regions, alongside potential hits on chemical assets in Russia.",
-      "Lockheed Martin invests USD 2 million to establish Extensible Launching System (ExLS) production in Ottawa to support future international exports, notably to Poland.",
-      "Belgium Chief of Defence designates Russia as the primary state threat, aligning with ongoing European force readiness enhancements."
-     ],
-     "he": [
-      "אוקראינה מדווחת על מתקפות כטב״ם לילה המכוונות לתשתיות תעשייה ותחבורה במחוזות ווהלין, חרקוב וקייב, לצד פגיעות אפשריות במתקנים כימיים ברוסיה.",
-      "לוקהיד מרטין משקיעה 2 מיליון USD בהקמת קו ייצור למערכת השיגור ExLS באוטווה כדי לתמוך ביצוא בינלאומי עתידי, בפרט לפולין.",
-      "ראש ההגנה של בלגיה מגדיר את רוסיה כאיום הממלכתי הראשי, בהתאם לחיזוק מוכנות הכוחות באירופה."
-     ]
-    }
-   },
+  "2026-11-29-evening": {
+   "date": "2026-11-29_evening",
+   "doc_id": "2026-11-29-evening",
+   "title_suffix": "evening",
+   "wstart": "2026-11-29T15:19:00Z",
+   "wend": "2026-11-29T18:50:00Z",
    "items": [
     {
      "id": "A1",
      "domain": "air",
-     "priority": "high",
+     "priority": "std",
+     "tier": "brief",
      "statuses": [
-      "CONFIRMED"
+      "UNCONFIRMED"
      ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "Air Defense & Interception",
-     "typeHe": "הגנה אווירית ויירוט",
+     "country": "United Kingdom",
+     "countryHe": "בריטניה",
+     "type": "Space Domain Awareness",
+     "typeHe": "מודעות מצב בחלל",
+     "date": "2026-11-29",
      "h": {
-      "en": "Zelensky Expects Briefing on Interceptor Missile Supplies as Overnight Drone Waves Hit Multiple Ukrainian Regions",
-      "he": "זלנסקי מצפה לתדרוך על אספקת טילי יירוט בעוד גלי כטב״ם פוגעים במספר מחוזות באוקראינה"
-     },
-     "s": {
-      "en": "Ukrainian President Volodymyr Zelensky prepares for a high-level briefing regarding air defense interceptor deliveries from international partners. Meanwhile, overnight Russian drone attacks spark fires at industrial enterprises in the Volyn region and impact transport hubs in Kharkiv and Fastiv.",
-      "he": "נשיא אוקראינה ולדימיר זלנסקי נערך לתדרוך בכיר בנוגע למשלוחי מיירטי הגנה אווירית שותפים בינלאומיים. במקביל, מתקפות כטב״ם רוסיות ליליות מציתות שריפות במפעלים תעשייתיים במחוז ווהלין ופוגעות במוקדי תחבורה בחרקוב ובפასטיב."
+      "en": "Briefly noted: UK Space Command tests three Project INAROS neuromorphic space domain awareness sensors through April 2027",
+      "he": "בקצרה: פיקוד החלל הבריטי בוחן שלושה חיישני מודעות חלל נוירומורפיים בפרויקט INAROS עד אפריל 2027"
      },
      "what": {
-      "en": "Ukrainian leadership is scheduled to review critical air defense replenishment inventories amid continuous aerial bombardment. Overnight raids by Russian loitering munitions resulted in infrastructure damage across Volyn, Kharkiv, and Kyiv regions, prompting emergency response efforts.",
-      "he": "הנהגת אוקראינה צפויה לבחון את מלאי החידוש הקריטי של מערכות ההגנה האווירית על רקע הפגזות אוויריות רצופות. פשיטות לילה של חימושים משוטטים רוסיים הביאו לנזקי תשתיות במחוזות ווהלין, חרקוב וקייב, והפעילו מאמצי תגובה חירום."
+      "en": "UK Defence Journal reported on November 29 (16:00Z), citing Armed Forces Minister Louise Sandher-Jones's parliamentary written answer (UIN 45009), that UK Space Command is actively trialing three ground-based neuromorphic Space Domain Awareness (SDA) sensors procured under Project INAROS in the UK, Australia, and the Sovereign Base Areas in Cyprus. The trial is scheduled to conclude in April 2027, after which the MoD will assess compliance with UK SDA requirements before deciding on operationalization.",
+      "he": "אתר UK Defence Journal דיווח ב-29 בנובמבר (16:00Z), על בסיס תשובה פרלמנטרית של שרת הכוחות המזוינים לואיז סנדהר-ג'ונס (שאילתה 45009), כי פיקוד החלל הבריטי בוחן שלושה חיישני מודעות מצב בחלל (SDA) נוירומורפיים קרקעיים שנרכשו במסגרת פרויקט INAROS בבריטניה, באוסטרליה ובבסיסים הבריטיים בקפריסין. הניסוי צפוי להסתיים באפריל 2027, ולאחריו יוחלט על הפיכתם למבצעיים."
      },
      "figs": {
-      "seller": "International Partners",
-      "buyer": "Ukraine",
-      "item": "Air Defense Interceptors",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: International Partners · buyer: Ukraine · item: Air Defense Interceptors · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: International Partners · buyer: Ukraine · item: Air Defense Interceptors · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "Program: Project INAROS (UK Space Command). Sensors: 3 ground-based neuromorphic SDA sensors. Locations: UK, Australia, Cyprus SBAs. Trial end: April 2027. Report date: Nov 29, 2026 (16:00Z).",
+      "he": "תוכנית: פרויקט INAROS (פיקוד החלל הבריטי). מערך: ‏3 חיישני SDA נוירומורפיים קרקעיים בבריטניה, אוסטרליה וקפריסין. סיום ניסוי מתוכנן: אפריל ‏2027. תאריך דיווח: ‪2026-11-29 16:00Z‬."
      },
      "why": {
-      "en": "The continuous expenditure of high-end interceptor missiles requires constant international resupply to sustain Ukraine's multi-layered air defense grid against saturation tactics.",
-      "he": "ההוצאה השוטפת של טילי יירוט מתקדמים מחייבת אספקה בינלאומית מתמדת כדי לקיים את מערך ההגנה האווירית הרב-שכבתי של אוקראינה מול טקטיקות רוויה."
+      "en": "Briefly noted in the digest as a UK parliamentary trial-timeline disclosure on event-based optical space surveillance sensors.",
+      "he": "מוזכר בקצרה כעדכון פרלמנטרי בריטי על לוח הזמנים של ניסויי חיישני מעקב חלל נוירומורפיים."
      },
      "israel": {
-      "en": "Highlights the ongoing global challenge of sustaining dense air defense interceptor inventories against mixed drone and missile salvos, a core operational focus for Israeli defense planners.",
-      "he": "ממחיש את האתגר הגלובלי המתמשך בשימור מלאי מיירטי הגנה אווירית צפופים נגד מטחי כטב״ם וטילים משולבים, מוקד תפעולי מרכזי למתכנני ההגנה בישראל."
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
      },
      "src": [
       {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189818-zelensky-expects-briefing-on-air-defence-missiles-this-evening.html"
-      },
-      {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html"
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/britain-tests-neuromorphic-space-sensors-in-three-countries/"
       }
      ],
+     "note": {
+      "en": "UNCONFIRMED — single verified HTTP 200 source (UK Defence Journal citing UK Parliament UIN 45009; direct Parliament daily report PDF returned HTTP 404 to automated GET; rendered without image as source uses a 2023 file photo).",
+      "he": "לא מאומת — מקור HTTP 200 יחיד (UK Defence Journal המצטט את תשובת הפרלמנט הבריטי UIN 45009; קובץ הדוח הפרלמנטרי החזיר 404 לבדיקה אוטומטית; ללא תמונה עקב שימוש בתמונת ארכיון משנת 2023)."
+     },
+     "s": {
+      "en": "UK Space Command is testing three ground-based Project INAROS neuromorphic space domain awareness sensors in the UK, Australia, and Cyprus through April 2027.",
+      "he": "פיקוד החלל הבריטי בוחן שלושה חיישני מודעות חלל נוירומורפיים בפרויקט INAROS בבריטניה, אוסטרליה וקפריסין עד אפריל 2027."
+     },
      "geo": {
-      "lat": 50.45,
-      "lng": 30.52,
-      "label_en": "Kyiv, Ukraine",
-      "label_he": "קייב, אוקראינה"
+      "lat": 51.3355,
+      "lng": -0.3423,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
      },
      "systems": [
       {
-       "name_en": "Multi-Layered Air Defense Network",
-       "name_he": "רשת הגנה אווירית רב-שכבתית",
-       "manufacturer": "Various Western / Ukrainian",
-       "country": "Ukraine / International",
-       "category_en": "Integrated Air and Missile Defense",
-       "category_he": "הגנה אווירית וטילים משולבת",
-       "specs_en": "Combined surface-to-air missile systems and electronic counter-drone assets.",
-       "specs_he": "שילוב מערכות טילי קרקע-אוויר ואמצעי לוחמה אלקטרונית נגד כטב״מים."
+       "id": "sys-2026-11-29-evening__a1",
+       "name_en": "Space Domain Awareness",
+       "name_he": "מודעות מצב בחלל",
+       "manufacturer": "United Kingdom",
+       "country": "United Kingdom",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Program: Project INAROS (UK Space Command). Sensors: 3 ground-based neuromorphic SDA sensors. Locations: UK, Australia, Cyprus SBAs. Trial end: April 2027. Report date: Nov 29, 2026 (16:00Z).",
+       "specs_he": "תוכנית: פרויקט INAROS (פיקוד החלל הבריטי). מערך: ‏3 חיישני SDA נוירומורפיים קרקעיים בבריטניה, אוסטרליה וקפריסין. סיום ניסוי מתוכנן: אפריל ‏2027. תאריך דיווח: ‪2026-11-29 16:00Z‬."
       }
-     ],
-     "photo_url": "https://www.ukrinform.net/block-pictures/3d/4189818_0.jpg",
-     "photo_outlet": "Ukrinform",
-     "photo_credit_en": "Photo: Ukrinform",
-     "photo_credit_he": "תמונה: אוקרינפורם",
-     "photo_caption_en": "Ukrainian air defense operations remain under intense pressure.",
-     "photo_caption_he": "פעילות ההגנה האווירית האוקראינית נותרת תחת לחץ כבד.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     ]
     },
     {
      "id": "A2",
      "domain": "air",
-     "priority": "standard",
+     "priority": "std",
+     "tier": "brief",
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "C-UAS & Strategic Strike",
-     "typeHe": "הגנה אווירית ותקיפה אסטרטגית",
+     "country": "Pakistan / Saudi Arabia",
+     "countryHe": "פקיסטן / ערב הסעודית",
+     "type": "Regional Air Defense Posture",
+     "typeHe": "פריסת הגנה אזורית",
+     "date": "2026-11-29",
      "h": {
-      "en": "Reported Drone Strikes Target Tolyattikauchuk Chemical Plant Supplying Rocket Fuel Precursors",
-      "he": "דיווחים על פגיעות כטב״ם במפעל הכימי טוליאטיקאוטשוק המספק חומרי גלם לדלק רקטי"
-     },
-     "s": {
-      "en": "Overnight drone strikes reportedly hit the Tolyattikauchuk facility in Tolyatti, Samara region, Russia. The plant produces chemical precursors utilized in rocket propellant manufacturing.",
-      "he": "פגיעות כטב״ם ליליות דווחו במתקן טוליאטיקאוטשוק בטוליאטי שבמחוז סמרה ברוסיה. המפעל מייצר חומרי גלם כימיים המשמשים לייצור הנעה רקטית."
+      "en": "Briefly noted: Pakistan deploys military contingent to Saudi Arabia under Makkah Joint Defence Agreement amid Houthi missile and drone attacks",
+      "he": "בקצרה: פקיסטן פורסת כוח צבאי בערב הסעודית במסגרת הסכם ההגנה המשותף בצל מתקפות הטילים והכטב\"מים החות'יות"
      },
      "what": {
-      "en": "Local media and intelligence reports indicate explosions and potential damage at the Russian chemical enterprise, which plays a critical supply chain role for military propulsion systems.",
-      "he": "דיווחים מקומיים ומודיעיניים מצביעים על פיצוצים ונזק אפשרי במפעל הכימי הרוסי, המשמש כחוליה קריטית בשרשרת האספקה של מערכות הנעה צבאיות."
+      "en": "Pakistan's military deployed a defensive contingent to Saudi Arabia following a November 28 send-off ceremony in Rawalpindi attended by Pakistani Defence Minister Khawaja Muhammad Asif and Saudi Ambassador Rajeh Tami Albugami, Middle East Eye and Militarnyi (16:07Z) reported on November 29 citing ISPR and Radio Pakistan. Officials said the deployment—following the second meeting of the Strategic Political and Defense Committee of the August 7, 2026 Pakistan–Saudi Arabia–Türkiye Makkah Joint Defence Agreement—is strictly defensive to help protect Saudi territory amid escalating Houthi missile and drone strikes, without disclosing troop numbers or specific equipment.",
+      "he": "צבא פקיסטן פרס כוח צבאי בערב הסעודית לאחר טקס שיגור ברוואלפינדי ב-28 בנובמבר בהשתתפות שר ההגנה הפקיסטני ח'וואג'ה אסיף והשגריר הסעודי, כך דיווחו Middle East Eye ו-Militarnyi (16:07Z) ב-29 בנובמבר בהסתמך על דובר צבא פקיסטן (ISPR) ורדיו פקיסטן. הפריסה באה בעקבות כינוס הסכם ההגנה המשולש של מכה (פקיסטן–סעודיה–טורקיה מאוגוסט 2026) ומוגדרת הגנתית בלבד להגנת הממלכה מפני מתקפות טילים וכטב\"מים חות'יות, ללא חשיפת סד\"כ או מערכות נשק."
      },
      "figs": {
-      "seller": "N/A",
-      "buyer": "Russian Defense Sector",
-      "item": "Rocket Fuel Feedstock Production",
-      "val": "N/A",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "buyer: Russian Defense Sector · item: Rocket Fuel Feedstock Production · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "buyer: Russian Defense Sector · item: Rocket Fuel Feedstock Production · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "Deploying state: Pakistan. Host: Saudi Arabia. Framework: Makkah Joint Defence Agreement (Pakistan–Saudi Arabia–Türkiye, signed Aug 7, 2026). Send-off: Nov 28, 2026 (Rawalpindi). Size/hardware: Not disclosed. Report date: Nov 29, 2026.",
+      "he": "מדינה שולחת: פקיסטן. מארחת: ערב הסעודית. מסגרת: הסכם ההגנה המשותף של מכה (‪7.8.2026‬). טקס יציאה: ‪28.11.2026‬. היקף ואמצעים: לא פורסמו. תאריך דיווח: ‪29.11.2026‬."
      },
      "why": {
-      "en": "Targeting deep-interior Russian chemical and industrial facilities disrupts the logistical pipeline supporting long-range missile production.",
-      "he": "פגיעה במתקנים כימיים ותעשייתיים בתוך העומק הרוסי משבשת את צינור האספקה הלוגיסטי התומך בייצור טילים לטווח ארוך."
+      "en": "Briefly noted in the digest as a regional defensive force-posture move linked to Gulf missile/drone defense without disclosed weapon hardware.",
+      "he": "מוזכר בקצרה כצעד פריסה הגנתית אזורית על רקע איומי הטילים והכטב\"מים על סעודיה, ללא פירוט מערכות חימוש."
      },
      "israel": {
-      "en": "Demonstrates the strategic vulnerability of industrial chemical precursors essential for defense manufacturing against asymmetric aerial penetration.",
-      "he": "ממחיש את הפגיעות האסטרטגית של חומרי גלם כימיים תעשייתיים החיוניים לייצור ביטחוני מפני חדירות אוויריות אסימטריות."
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
      },
      "src": [
       {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189731-tolyattikauchuk-plant-in-russia-may-have-been-hit-in-drone-attack-media.html"
+       "t": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/pakistan-sends-troops-to-saudi-arabia-to-strengthen-kingdom-s-defense/"
       }
      ],
+     "note": {
+      "en": "CONFIRMED — two independent HTTP 200 sources (Middle East Eye and Militarnyi citing ISPR / Radio Pakistan).",
+      "he": "מאומת — שני מקורות HTTP 200 עצמאיים (Middle East Eye ו-Militarnyi המצטטים את ISPR ורדיו פקיסטן)."
+     },
+     "s": {
+      "en": "Pakistan deployed a defensive military contingent to Saudi Arabia under the Makkah Joint Defence Agreement amid escalating Houthi missile and drone attacks.",
+      "he": "פקיסטן פרסה כוח צבאי בערב הסעודית במסגרת הסכם ההגנה המשותף בצל התגברות מתקפות הטילים והכטב\"מים החות'יות."
+     },
+     "photo": "img/j/A2.jpg",
      "geo": {
-      "lat": 53.51,
-      "lng": 49.31,
-      "label_en": "Tolyatti, Russia",
-      "label_he": "טוליאטי, רוסיה"
+      "lat": 24.7209,
+      "lng": 46.8309,
+      "label_en": "Saudi Arabia (Riyadh / GAMI)",
+      "label_he": "ערב הסעודית (ריאד)"
      },
      "systems": [
       {
-       "name_en": "Long-Range Strike UAV",
-       "name_he": "כטב״ם תקיפה לטווח ארוך",
-       "manufacturer": "Ukrainian Defense Industry",
-       "country": "Ukraine",
-       "category_en": "One-Way Attack Drone",
-       "category_he": "כטב״ם התאבדות חד-כיווני",
-       "specs_en": "Extended range autonomous navigation, high explosive payload.",
-       "specs_en_he": "ניווט אוטונומי לטווח מורחב, מטען נפץ גבוה."
+       "id": "sys-2026-11-29-evening__a2",
+       "name_en": "Regional Air Defense Posture",
+       "name_he": "פריסת הגנה אזורית",
+       "manufacturer": "Pakistan / Saudi Arabia",
+       "country": "Pakistan / Saudi Arabia",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Deploying state: Pakistan. Host: Saudi Arabia. Framework: Makkah Joint Defence Agreement (Pakistan–Saudi Arabia–Türkiye, signed Aug 7, 2026). Send-off: Nov 28, 2026 (Rawalpindi). Size/hardware: Not disclosed. Report date: Nov 29, 2026.",
+       "specs_he": "מדינה שולחת: פקיסטן. מארחת: ערב הסעודית. מסגרת: הסכם ההגנה המשותף של מכה (‪7.8.2026‬). טקס יציאה: ‪28.11.2026‬. היקף ואמצעים: לא פורסמו. תאריך דיווח: ‪29.11.2026‬."
       }
-     ],
-     "photo_url": "https://www.ukrinform.net/block-pictures/3d/4189731_0.jpg",
-     "photo_outlet": "Ukrinform",
-     "photo_credit_en": "Photo: Ukrinform",
-     "photo_credit_he": "תמונה: אוקרינפורם",
-     "photo_caption_en": "Industrial facilities in Russia face escalating deep-strike drone threats.",
-     "photo_caption_he": "מתקנים תעשייתיים ברוסיה מתמודדים עם איומי כטב״ם מתעצמים לעומק השטח.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     ]
     },
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "high",
+     "priority": "std",
+     "tier": "full",
      "statuses": [
+      "UPDATE",
       "CONFIRMED"
      ],
-     "country": "CA",
-     "countryHe": "קנדה",
-     "type": "Unmanned Aerial Systems",
-     "typeHe": "מערכות טיס בלתי מאוישות",
+     "country": "Turkey",
+     "countryHe": "טורקיה",
+     "type": "Loitering Munition Production",
+     "typeHe": "ייצור חימוש משוטט",
+     "date": "2026-11-29",
      "h": {
-      "en": "Royal Canadian Navy CU179 Peregrine Rotary Drone Spotted Testing off Nanoose Bay",
-      "he": "כטב״ם המסוקים CU179 Peregrine של הצי המלכותי הקנדי נצפה בניסויים מול מפרץ ננוס"
-     },
-     "s": {
-      "en": "Flight-tracking data reveals the Royal Canadian Navy's CU179 Peregrine rotary-wing uncrewed aerial vehicle conducting telemetry and manoeuvring tests over British Columbia waters. The platform is designed to boost naval over-the-horizon reconnaissance.",
-      "he": "נתוני מעקב טיסה חושפים את כלי הטיס הבלתי מאויש רב-להבי CU179 Peregrine של הצי המלכותי הקנדי מבצע ניסויי טלמטריה ותמרון מעל מי קולומביה הבריטית. הפלטפורמה נועדה להגביר את סיור מעבר לאופק הימי."
+      "en": "UPDATE: Turkey's Skydagger launches serial production of TOYCA-05 kamikaze UAV at 500 units/month and reveals 250 km TOYCA-10",
+      "he": "עדכון: Skydagger הטורקית פתחה בייצור סדרתי של הכטב\"ם המתאבד TOYCA-05 בקצב של 500 יחידות בחודש וחושפת את TOYCA-10 לטווח 250 ק\"מ"
      },
      "what": {
-      "en": "A helicopter drone broadcasting callsign NOMAD01 was tracked executing low-speed loops off Nanoose Bay, Vancouver Island. Identified as the CU179 Peregrine, the system represents a vital upgrade for Canadian naval organic air support.",
-      "he": "כטב״ם מסוק המשדר את קריאת הקול NOMAD01 אותר מבצע מעيים במהירות נמוכה מול מפרץ ננוס, באי ונקובר. המערכת, שזוהתה כ-CU179 Peregrine, מהווה שדרוג חיוני לתמיכה האווירית האורגנית של הצי הקנדי."
+      "en": "Following its November 20 SKY SHOW 2026 live target demonstration (covered in 2026-11-20-evening A2), Turkish drone manufacturer Skydagger announced on November 29 (reported by Clash Report at 14:42Z and TurDef at 17:10Z) that the catapult-launched, fixed-wing TOYCA-05 kamikaze UAV has entered serial production at an initial capacity of 500 units per month. Company footage showed airframe assembly lines and live-fire tests citing a 70 km range, GNSS plus IR/TV optical guidance, and a 5 kg warhead releasing 4,500 steel-ball fragments across a 50 m effective diameter. Skydagger claimed cumulative deliveries of 75,000 kamikaze drones across 30+ countries, while TurDef added that Skydagger is developing a scaled-up TOYCA-10 variant with a 250 km range and 10 kg warhead.",
+      "he": "בהמשך להדגמת הירי החי בתערוכת SKY SHOW 2026 ב-20 בנובמבר (שדווחה במהדורת 2026-11-20-evening א2), הודיעה יצרנית הכטב\"מים הטורקית Skydagger ב-29 בנובמבר (Clash Report ב-14:42Z; TurDef ב-17:10Z) כי הכטב\"ם המתאבד בעל הכנף הקבועה TOYCA-05 נכנס לייצור סדרתי בקצב של 500 יחידות בחודש. בסרטון שפרסמה החברה נראים קווי ההרכבה וניסוי ירי חי של הדגם המשוגר ממעוט, בעל טווח של 70 ק\"מ, הנחיית GNSS ומצלמת IR+TV ורש\"ק של 5 ק\"ג עם 4,500 רסיסי פלדה וקוטר השפעה של 50 מטרים. בנוסף דיווח TurDef כי החברה מפתחת את דגם TOYCA-10 המוגדל לטווח 250 ק\"מ עם רש\"ק של 10 ק\"ג."
      },
      "figs": {
-      "seller": "Skydio / Industrial Partners",
-      "buyer": "Royal Canadian Navy",
-      "item": "CU179 Peregrine Rotary Uav",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-28",
-      "rep_date": "2026-11-28",
-      "en": "seller: Skydio / Industrial Partners · buyer: Royal Canadian Navy · item: CU179 Peregrine Rotary Uav · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
-      "he": "seller: Skydio / Industrial Partners · buyer: Royal Canadian Navy · item: CU179 Peregrine Rotary Uav · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+      "en": "Manufacturer: Skydagger (Turkey). System: TOYCA-05 fixed-wing catapult-launched OWA UAV. Serial output: 500 units/month (company claim: 75,000 total kamikaze drones delivered to 30+ countries). TOYCA-05 specs: 70 km range, 5 kg warhead (4,500 steel balls, 50 m effective diameter), GNSS + IR/TV seeker. Follow-on: TOYCA-10 (250 km range, 10 kg warhead). Report date: Nov 29, 2026 (14:42Z / 17:10Z).",
+      "he": "יצרנית: Skydagger (טורקיה). מערכת: כטב\"ם מתאבד TOYCA-05 משוגר ממעוט. קצב ייצור סדרתי: ‏500 יחידות בחודש (טענת החברה: ‏75,000 כטב\"מים מתאבדים סופקו למעל ‏30 מדינות). מפרט TOYCA-05: טווח ‏70 ק\"מ, רש\"ק ‏5 ק\"ג (‏4,500 כדוריות פלדה, קוטר השפעה ‏50 מ'), הנחיית GNSS + IR/TV. דגם המשך: TOYCA-10 (טווח ‏250 ק\"מ, רש\"ק ‏10 ק\"ג). תאריך דיווח: ‪2026-11-29 14:42Z / 17:10Z‬."
      },
      "why": {
-      "en": "Enhancing surface combatants with organic rotary uncrewed systems provides persistent intelligence, surveillance, and reconnaissance (ISR) without relying on deck-heavy manned helicopters.",
-      "he": "השבחת נושאי פני הים بمערכות רב-להביות בלתי מאוישות אורגניות מספקת מודיעין, סיור ואיסוף (ISR) מתמשכים מבלי להסתמך על מסוקים מאוישים עתירי סיפון."
+      "en": "Transitioning a low-cost, 70 km fixed-wing loitering munition into 500-unit/month serial production alongside a 250 km heavy derivative expands Turkey's exportable mass-strike drone capacity.",
+      "he": "מעבר לייצור סדרתי בקצב של 500 יחידות בחודש לצד פיתוח גרסת 250 ק\"מ מרחיב משמעותית את כושר האספקה הטורקי של חימוש משוטט זול והמוני."
      },
      "israel": {
-      "en": "Reflects the global naval trend toward integrating compact rotary unmanned platforms for enhanced littoral and open-water maritime domain awareness.",
-      "he": "משקף את המגמה הימית הגלובלית לקראת שילוב פלטפורמות בלתי מאוישות רוטציוניות קומפקטיות לשיפור מודעות מרחבית ימית באזורים חופיים ופתוחים."
+      "en": "Increases proliferation of mass-produced Turkish fixed-wing loitering munitions in Middle Eastern and African theaters and benchmarks low-cost OWA production competition for IAI Harop/Mini-Harpy and UVision Hero systems.",
+      "he": "מגביר את תפוצת החימוש המשוטט הטורקי בזירות המזרח התיכון ואפריקה ומהווה תחרות ישירה מול פתרונות התקיפה המשוטטים של התעשייה האווירית ו-UVision."
      },
      "src": [
       {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/canadas-cu179-peregrine-drone-spotted-testing-off-nanaimo/"
+       "t": "TurDef",
+       "u": "https://turdef.com/article/skydagger-s-toyca-05-kamikaze-uav-enters-serial-production"
+      },
+      {
+       "t": "Clash Report",
+       "u": "https://clashreport.com/defense/articles/skydagger-toyca-05-serial-production-8qy5fu5avt"
       }
      ],
+     "note": {
+      "en": "UPDATE / CONFIRMED — two independent HTTP 200 sources (Clash Report and TurDef). What is new since Nov 20 demo: formal serial-production entry at 500 units/month, warhead fragmentation metrics (4,500 steel balls / 50 m diameter), and disclosure of the 250 km TOYCA-10.",
+      "he": "עדכון / מאומת — שני מקורות HTTP 200 עצמאיים (Clash Report ו-TurDef). החידוש מול הדגמת 20 בנובמבר: כניסה רשמית לייצור סדרתי בקצב 500 יחידות בחודש, נתוני הרש\"ק וחשיפת דגם TOYCA-10 לטווח 250 ק\"מ."
+     },
+     "s": {
+      "en": "UPDATE: Turkey's Skydagger entered serial production of the 70 km TOYCA-05 kamikaze UAV at 500 units/month and revealed development of a 250 km, 10 kg-warhead TOYCA-10 variant.",
+      "he": "עדכון: Skydagger הטורקית החלה בייצור סדרתי של כטב\"ם התקיפה TOYCA-05 בקצב 500 יחידות בחודש וחשפה את דגם TOYCA-10 לטווח 250 ק\"מ."
+     },
+     "photo": "img/j/B1.jpg",
      "geo": {
-      "lat": 49.28,
-      "lng": -124.13,
-      "label_en": "Nanoose Bay, Canada",
-      "label_he": "מפרץ ננוס, קנדה"
+      "lat": 39.9968,
+      "lng": 33.029,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
      },
      "systems": [
       {
-       "name_en": "CU179 Peregrine",
-       "name_en_he": "CU179 Peregrine",
-       "manufacturer": "Skydio / Canadian Procurement",
-       "country": "Canada / USA",
-       "category_en": "Rotary-Wing Unmanned Aerial Vehicle",
-       "category_he": "כלי טיס בלתי מאויש רב-להבי",
-       "specs_en": "Tactical maritime ISR, automated obstacle avoidance, shipboard launch and recovery.",
-       "specs_he": "איסוף מודיעין ימי טקטי, הימנעות אוטומטית ממכשולים, שיגור ונחיתה מספינות."
+       "id": "sys-2026-11-29-evening__b1",
+       "name_en": "Loitering Munition Production",
+       "name_he": "ייצור חימוש משוטט",
+       "manufacturer": "Turkey",
+       "country": "Turkey",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Manufacturer: Skydagger (Turkey). System: TOYCA-05 fixed-wing catapult-launched OWA UAV. Serial output: 500 units/month (company claim: 75,000 total kamikaze drones delivered to 30+ countries). TOYCA-05 specs: 70 km range, 5 kg warhead (4,500 steel balls, 50 m effective diameter), GNSS + IR/TV seeker. Follow-on: TOYCA-10 (250 km range, 10 kg warhead). Report date: Nov 29, 2026 (14:42Z / 17:10Z).",
+       "specs_he": "יצרנית: Skydagger (טורקיה). מערכת: כטב\"ם מתאבד TOYCA-05 משוגר ממעוט. קצב ייצור סדרתי: ‏500 יחידות בחודש (טענת החברה: ‏75,000 כטב\"מים מתאבדים סופקו למעל ‏30 מדינות). מפרט TOYCA-05: טווח ‏70 ק\"מ, רש\"ק ‏5 ק\"ג (‏4,500 כדוריות פלדה, קוטר השפעה ‏50 מ'), הנחיית GNSS + IR/TV. דגם המשך: TOYCA-10 (טווח ‏250 ק\"מ, רש\"ק ‏10 ק\"ג). תאריך דיווח: ‪2026-11-29 14:42Z / 17:10Z‬."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "std",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "Turkey",
+     "countryHe": "טורקיה",
+     "type": "UAV Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית לכטב\"מים",
+     "date": "2026-11-29",
+     "h": {
+      "en": "ASELSAN's ANTIDOT 2ES UAV electronic support pod surpasses 10,000 flight hours across five countries",
+      "he": "פוד התמיכה האלקטרונית ANTIDOT 2ES של ASELSAN לכטב\"מים חצה 10,000 שעות טיסה מבצעיות בחמש מדינות"
+     },
+     "what": {
+      "en": "Turkish defense prime ASELSAN announced that its ANTIDOT 2ES (100) electronic support measure (ESM) pod for MALE/HALE unmanned aircraft has accumulated more than 10,000 operational flight hours within one year of introduction and is now deployed by five countries, TurDef detailed on November 29 (16:35Z) following November 28 Turkish trade disclosures (Defensecho, Defence Agenda). Weighing 30 kg and drawing 450 W, the wideband pod detects, characterizes, and geolocates adversary air-defense radars in real time and is integrated on the Bayraktar TB2, TB3, AKINCI, ANKA, and AKSUNGUR UAVs. TurDef noted ASELSAN has also introduced the higher-output ANTIDOT 2EA 200 electronic attack pod alongside the 2EA 1X0 series.",
+      "he": "חברת ASELSAN הטורקית הודיעה כי פוד התמיכה האלקטרונית (ESM) מדגם ANTIDOT 2ES (100) לכטב\"מים מסוג MALE/HALE צבר יותר מ-10,000 שעות טיסה מבצעיות בתוך שנה מכניסתו לשירות ופועל כיום בחמש מדינות, כך פירט אתר TurDef ב-29 בנובמבר (16:35Z) בהמשך לפרסומים מ-28 בנובמבר (Defensecho ו-Defence Agenda). הפוד, במשקל 30 ק\"ג וצריכת הספק של 450 ואט, מאתר וממפה מכ\"מי הגנה אווירית בזמן אמת ושולב בכטב\"מי Bayraktar TB2, TB3, AKINCI, ANKA ו-AKSUNGUR, לצד הצגת פוד התקיפה האלקטרונית המוגדל ANTIDOT 2EA 200."
+     },
+     "figs": {
+      "en": "Manufacturer: ASELSAN (Turkey). System: ANTIDOT 2ES (100) UAV ESM pod (plus ANTIDOT 2EA 200 EA pod). Weight/power: 30 kg, 450 W. Milestone: >10,000 operational flight hours in 1 year; active in 5 countries. Integrated platforms: Bayraktar TB2, TB3, AKINCI, ANKA, AKSUNGUR. Report dates: Nov 28–29, 2026 (TurDef Nov 29, 16:35Z).",
+      "he": "יצרנית: ASELSAN (טורקיה). מערכת: פוד ESM מדגם ANTIDOT 2ES (100) ופוד ל\"א ANTIDOT 2EA 200. משקל והספק: ‏30 ק\"ג, ‏450 ואט. אבן דרך: מעל ‏10,000 שעות טיסה בשנה אחת; פעיל ב-‏5 מדינות. פלטפורמות משולבות: Bayraktar TB2, TB3, AKINCI, ANKA, AKSUNGUR. תאריכי דיווח: ‪28–29.11.2026‬."
+     },
+     "why": {
+      "en": "Rapid five-country adoption and 10,000 flight hours demonstrate mature SEAD/ELINT payload proliferation on exported Turkish combat UAVs, elevating survivability and radar-hunting reach for mid-tier air forces.",
+      "he": "אימוץ מהיר בחמש מדינות וצבירת 10,000 שעות טיסה מעידים על הבשלה מבצעית של מטע\"די מודיעין אלקטרוני ואיתור מכ\"מים על גבי כטב\"מים טורקיים מיוצאים."
+     },
+     "israel": {
+      "en": "Relevant benchmark for Israeli UAV EW/ELINT payload competition (Elbit Systems, IAI/ELTA) and regional threat tracking where exported Turkish UAVs operate with wideband radar-geolocation pods.",
+      "he": "נתון רלוונטי לתחרות מול מערכות ה-ELINT והל\"א המוטסות של אלביט מערכות ואלתא, ולמעקב אחר יכולות איסוף ודיכוי מכ\"מים בזירה האזורית."
+     },
+     "src": [
+      {
+       "t": "TurDef",
+       "u": "https://turdef.com/article/antidot-2es-esm-pod-is-operational-in-five-countries"
+      },
+      {
+       "t": "Defensecho",
+       "u": "https://defensecho.com/antidot-2es-surpasses-10000-flight-hours/"
+      },
+      {
+       "t": "Defence Agenda",
+       "u": "https://defenceagenda.com/aselsan-antidot-2es-10000-flight-hours"
       }
      ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/peregrine-drone.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: דיפנס בלוג",
-     "photo_caption_en": "CU179 Peregrine undergoing telemetry flight tests.",
-     "photo_caption_en_he": "CU179 Peregrine עובר ניסויי טיסה טלמטריים.",
      "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+      "en": "CONFIRMED — three independent HTTP 200 sources (TurDef Nov 29 16:35Z following Nov 28 Defensecho and Defence Agenda releases; missed in prior main run).",
+      "he": "מאומת — שלושה מקורות HTTP 200 עצמאיים (TurDef ב-29 בנובמבר 16:35Z בהמשך לפרסומי Defensecho ו-Defence Agenda מ-28 בנובמבר; לא כוסה במהדורה הראשית)."
+     },
+     "s": {
+      "en": "ASELSAN's 30 kg ANTIDOT 2ES UAV electronic support pod has surpassed 10,000 operational flight hours within a year across five countries on TB2, TB3, AKINCI, ANKA, and AKSUNGUR drones.",
+      "he": "פוד התמיכה האלקטרונית ANTIDOT 2ES של ASELSAN חצה 10,000 שעות טיסה בתוך שנה ונמצא בשימוש מבצעי של חמש מדינות על כטב\"מי TB2, TB3, AKINCI, ANKA ו-AKSUNGUR."
+     },
+     "photo": "img/j/B2.jpg",
+     "geo": {
+      "lat": 39.7956,
+      "lng": 32.6508,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "bayraktar-kizilelma",
+       "name_en": "Bayraktar Kizilelma / TB3 Carrier-Capable UCAV",
+       "name_he": "כטב״ם הקרב הסילוני Kizilelma / Bayraktar TB3",
+       "manufacturer": "Baykar Technologies / TAI",
+       "country": "Turkey",
+       "category_en": "Unmanned Fighter & Short-Deck Carrier UAV",
+       "category_he": "כטב״ם קרב סילוני וכטב״ם ימי לנושאות כלי טיס",
+       "specs_en": "Low-RCS turbofan unmanned fighter (Kizilelma) with Murad AESA radar and air-to-air missiles; TB3 features folding wings for TCG Anadolu deck operations.",
+       "specs_he": "כטב״ם קרב סילוני בעל חתימת מכ״ם נמוכה ומכ״ם AESA (Kizilelma), וכטב״ם ימי מתקפל-כנף להמראה מסיפון אוניות סער (TB3)."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "std",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "Taiwan / Paraguay",
+     "countryHe": "טייוואן / פרגוואי",
+     "type": "Combat Aircraft Transfer",
+     "typeHe": "העברת מטוסי קרב קלים",
+     "date": "2026-11-29",
+     "h": {
+      "en": "Briefly noted: Taiwan to transfer 15 retired AIDC AT-3 jet trainers free of charge to Paraguay for light-attack use",
+      "he": "בקצרה: טייוואן תעביר 15 מטוסי אימון ותקיפה קלה מדגם AIDC AT-3 שיצאו משירות לפרגוואי ללא עלות"
+     },
+     "what": {
+      "en": "Taipei Times (Nov 28) and Militarnyi (Nov 29, 17:44Z), citing Pucará Defensa, reported that Taiwan will transfer 15 retired AIDC AT-3 twin-engine jet trainers to Paraguay free of charge for light-attack and anti-trafficking interception duties, restoring Paraguayan jet combat aviation after more than 20 years. Disassembled deliveries will start with 2–4 jets in 2027 and conclude by end-2028, supported by AIDC spare parts and Honeywell TFE731 engine logistics.",
+      "he": "העיתון Taipei Times (28 בנובמבר) ו-Militarnyi (29 בנובמבר, 17:44Z), בהסתמך על Pucará Defensa, דיווחו כי טייוואן תעביר לפרגוואי ללא עלות 15 מטוסי סילון מדגם AIDC AT-3 שיצאו משירות לצורך משימות תקיפה קלה ויירוט מטוסי הברחה, ובכך תחזיר לפרגוואי יכולת סילון קרבית לראשונה זה יותר מ-20 שנה. מסירת המטוסים המפורקים תחל ב-2–4 מטוסים ב-2027 ותושלם עד סוף 2028."
+     },
+     "figs": {
+      "en": "Donor: Taiwan. Recipient: Paraguay. Platform: 15 retired AIDC AT-3 jets (2x Honeywell TFE731 turbofans, 2.7 t max payload, AIM-9 wingtip rails). Value: Free transfer. Timeline: 2–4 jets in 2027, completion end-2028. Report dates: Nov 28–29, 2026.",
+      "he": "מוסרת: טייוואן. מקבלת: פרגוואי. פלטפורמה: ‏15 מטוסי AIDC AT-3 (צמד מנועי Honeywell TFE731, מטען מרבי ‏2.7 טון). עלות: העברה ללא תמורה. לוחות זמנים: ‏2–4 מטוסים ב-‏2027, השלמה עד סוף ‏2028. תאריך דיווח: ‪28–29.11.2026‬."
+     },
+     "why": {
+      "en": "Briefly noted in the digest as a retired trainer-to-light-attack transfer restoring Paraguay's jet capability.",
+      "he": "מוזכר בקצרה כהעברת עודפי מטוסי אימון ותקיפה קלה המחזירה לפרגוואי יכולת סילון קרבית."
+     },
+     "israel": {
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
+     },
+     "src": [
+      {
+       "t": "Taipei Times",
+       "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868538"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/paraguay-to-revive-its-jet-combat-aviation-after-more-than-20-years-through-at-3-aircraft-transfer-from-taiwan/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — two independent HTTP 200 sources (Taipei Times Nov 28 and Militarnyi Nov 29 17:44Z citing Pucará Defensa; missed in prior main run; rendered without photo as sources use generic Wikimedia archive images).",
+      "he": "מאומת — שני מקורות HTTP 200 עצמאיים (Taipei Times מ-28 בנובמבר ו-Militarnyi מ-29 בנובמבר 17:44Z; ללא תמונה עקב שימוש בתצלומי ארכיון מוויקימדיה)."
+     },
+     "s": {
+      "en": "Taiwan will transfer 15 retired AIDC AT-3 jet trainers free of charge to Paraguay between 2027 and end-2028 for light-attack duties.",
+      "he": "טייוואן תעביר לפרגוואי ללא עלות 15 מטוסי אימון AIDC AT-3 שיצאו משירות בשנים 2027–2028 למשימות תקיפה קלה."
+     },
+     "geo": {
+      "lat": 24.9875,
+      "lng": 121.6514,
+      "label_en": "Taiwan (NCSIST / Taipei)",
+      "label_he": "טייוואן (NCSIST / טאיפיי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-evening__b3",
+       "name_en": "Combat Aircraft Transfer",
+       "name_he": "העברת מטוסי קרב קלים",
+       "manufacturer": "Taiwan / Paraguay",
+       "country": "Taiwan / Paraguay",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Donor: Taiwan. Recipient: Paraguay. Platform: 15 retired AIDC AT-3 jets (2x Honeywell TFE731 turbofans, 2.7 t max payload, AIM-9 wingtip rails). Value: Free transfer. Timeline: 2–4 jets in 2027, completion end-2028. Report dates: Nov 28–29, 2026.",
+       "specs_he": "מוסרת: טייוואן. מקבלת: פרגוואי. פלטפורמה: ‏15 מטוסי AIDC AT-3 (צמד מנועי Honeywell TFE731, מטען מרבי ‏2.7 טון). עלות: העברה ללא תמורה. לוחות זמנים: ‏2–4 מטוסים ב-‏2027, השלמה עד סוף ‏2028. תאריך דיווח: ‪28–29.11.2026‬."
+      }
+     ]
     },
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "high",
+     "priority": "std",
+     "tier": "full",
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "CA",
-     "countryHe": "קנדה",
-     "type": "Missile Launch Systems",
-     "typeHe": "מערכות שיגור טילים",
+     "country": "Ukraine / Turkey",
+     "countryHe": "אוקראינה / טורקיה",
+     "type": "Long-Range Strike Drone Incident",
+     "typeHe": "תקלת כטב\"ם תקיפה ארוך-טווח",
+     "date": "2026-11-29",
      "h": {
-      "en": "Lockheed Martin Expands ExLS Launcher Production in Ottawa with CAD 2 Million Investment for Polish Exports",
-      "he": "לוקהיד מרטין מרחיבה את ייצור משגרי ExLS באוטווה בהשקעה של 2 מיליון CAD עבור יצוא לפולין"
-     },
-     "s": {
-      "en": "Lockheed Martin Canada is committing a USD 2 million investment to establish production lines for its Extensible Launching System (ExLS) at its Kanata facility in Ottawa, directly supporting air defense export programs to Poland.",
-      "he": "לוקהיד מרטין קנדה מתחייבת להשקעה של 2 מיליון USD להקמת קווי ייצור עבור מערכת השיגור הניתנת להרחבה (ExLS) במתקן שלה בקאנאטה שבאוטווה, שתומך ישירות בתוכניות יצוא הגנה אווירית לפולין."
+      "en": "Ukrainian Fire Point FP-1 long-range kamikaze drone crashes and explodes in Rize Province, Türkiye",
+      "he": "כטב\"ם תקיפה ארוך-טווח אוקראיני מדגם Fire Point FP-1 התרסק והתפוצץ במחוז ריזה בטורקיה"
      },
      "what": {
-      "en": "The facility expansion will manufacture ExLS components, allowing integration of diverse missile types into flexible vertical launch configurations tailored for allies such as Poland acquiring advanced air defense capabilities.",
-      "he": "הרחבת המתקן תייצר רכיבי ExLS, ותאפשר שילוב של סוגי טילים מגוונים בתצורות שיגור אנכי גמישות המותאמות לבני ברית כמו פולין הרוכשות יכולות הגנה אווירית מתקדמות."
+      "en": "An armed long-range kamikaze drone crashed and detonated around 01:30 local time on November 29 in a tea plantation in Sırt/Köprübaşı village (Çayeli district, Rize Province) on Türkiye's Black Sea coast, blasting a roughly 70-square-meter crater and shattering windows in four nearby houses without injuries, Hürriyet Daily News and Türkiye Today reported. On November 29 afternoon, the Rize Governor's Office confirmed after technical inspection by Trabzon EOD specialists that the wreckage was a Ukrainian Fire Point FP-1 long-range attack drone (spelled 'Fair Point' in the governorate statement), Clash Report (16:22Z) and Ukrainska Pravda (16:37Z) reported, with imagery showing Ukrainian stencils on the debris. Neither Ukrainian nor Turkish officials disclosed the intended target or why the drone diverted across the Black Sea.",
+      "he": "כטב\"ם תקיפה ארוך-טווח התרסק והתפוצץ סמוך לשעה 01:30 בליל 29 בנובמבר במטע תה בכפר סירט/קופרובאשי שבמחוז ריזה לחופי הים השחור בטורקיה, יצר מכתש בשטח של כ-70 מ\"ר וניפץ שמשות בארבעה בתים סמוכים ללא נפגעים, כך דיווחו Hürriyet Daily News ו-Türkiye Today. בשעות אחר הצהריים ב-29 בנובמבר אישרה לשכת מושל ריזה, בתום בדיקה טכנית של חבלנים מטרבזון, כי השברים שייכים לכטב\"ם תקיפה אוקראיני מדגם FP-1 מתוצרת חברת Fire Point (לצד תמונות שברים ועליהן כיתוב טכני באוקראינית), כפי שדיווחו Clash Report (16:22Z) ו-Ukrainska Pravda (16:37Z)."
      },
      "figs": {
-      "seller": "Lockheed Martin Canada",
-      "buyer": "Polish Armed Forces / International",
-      "item": "ExLS Launcher Production Line",
-      "val": "USD 2M",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Lockheed Martin Canada · buyer: Polish Armed Forces / International · item: ExLS Launcher Production Line · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Lockheed Martin Canada · buyer: Polish Armed Forces / International · item: ExLS Launcher Production Line · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "System: Fire Point FP-1 long-range OWA kamikaze drone (Ukraine). Crash site: Çayeli district, Rize Province, Türkiye (~01:30 local, Nov 29, 2026). Impact: ~70 sq m crater, windows shattered in 4 houses, 0 casualties. Attribution: Rize Governor's Office technical inspection. Report date: Nov 29, 2026 (16:22Z / 16:37Z).",
+      "he": "מערכת: כטב\"ם תקיפה ארוך-טווח Fire Point FP-1 (אוקראינה). זירת ההתרסקות: נפת צ'איילי, מחוז ריזה, טורקיה (‪29.11.2026, ~01:30‬ מקומי). נזק: מכתש של כ-‏70 מ\"ר, ניפוץ שמשות ב-‏4 בתים, ‏0 נפגעים. זיהוי רשמי: לשכת מושל ריזה. תאריך דיווח: ‪2026-11-29 16:22Z / 16:37Z‬."
      },
      "why": {
-      "en": "Expanding launcher manufacturing capacity in North America helps circumvent supply bottlenecks for allied air defense integration, particularly for European customers upgrading short- and medium-range systems.",
-      "he": "הרחבת כושר ייצור המשגרים בצפון אמריקה מסייעת לעקוף צווארי בקבוק אספקה לשילוב הגנה אווירית בעלת ברית, במיוחד עבור לקוחות אירופיים המעדכנים מערכות לטווח קצר ובינוני."
+      "en": "Marks a rare confirmed spillover of a Ukrainian long-range Black Sea OWA strike drone onto NATO territory in northeastern Türkiye, raising air-defense deconfliction and electronic-warfare navigation-drift questions.",
+      "he": "ממחיש חריגה נדירה ומאומתת של כטב\"ם תקיפה אוקראיני ארוך-טווח בים השחור לשטח מדינה חברת נאט\"ו בצפון-מזרח טורקיה, ומעלה שאלות של בטיחות מרחב אווירי והשפעת שיבושי ל\"א."
      },
      "israel": {
-      "en": "Highlights the growing industrial interdependence across Western defense supply chains for modular vertical launching architecture.",
-      "he": "ממחיש את התלות ההדדית התעשייתית הגוברת בשרשרת האספקה הביטחונית המערבית עבור ארכיטקטורת שיגור אנכי מודולרית."
+      "en": "Illustrates the airspace-deconfliction and off-course failure risks of long-range OWA strike drones in contested EW environments—relevant to regional air-defense posture around maritime corridors.",
+      "he": "ממחיש את סיכוני הסטייה ממסלול וזליגת חימוש ארוך-טווח בסביבת לוחמה אלקטרונית צפופה, סוגיה רלוונטית לניהול הגנה אווירית בזירה הימית."
      },
      "src": [
       {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
+       "t": "Clash Report",
+       "u": "https://clashreport.com/defense/articles/rize-ukrainian-fp1-kamikaze-drone-werzt76o8g"
+      },
+      {
+       "t": "Ukrainska Pravda",
+       "u": "https://www.pravda.com.ua/eng/news/2026/11/29/8065241/"
+      },
+      {
+       "t": "Hürriyet Daily News",
+       "u": "https://www.hurriyetdailynews.com/foreign-made-kamikaze-drone-crashes-in-rize-229976"
+      },
+      {
+       "t": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/nation/suspected-kamikaze-drone-crashes-in-turkiyes-rize-triggers-explosion-3233468"
       }
      ],
+     "note": {
+      "en": "CONFIRMED — four independent HTTP 200 sources (Clash Report, Ukrainska Pravda, Hürriyet Daily News, and Türkiye Today citing the Rize Governor's Office technical identification).",
+      "he": "מאומת — ארבעה מקורות HTTP 200 עצמאיים (Clash Report, Ukrainska Pravda, Hürriyet Daily News ו-Türkiye Today המצטטים את הזיהוי הטכני של לשכת מושל ריזה)."
+     },
+     "s": {
+      "en": "Rize's governor's office confirmed that an armed drone that crashed overnight in northeastern Türkiye without casualties was a Ukrainian Fire Point FP-1 long-range kamikaze UAV.",
+      "he": "לשכת מושל ריזה אישרה כי הכטב\"ם החמוש שהתרסק והתפוצץ בלילה בצפון-מזרח טורקיה ללא נפגעים הוא מדגם Fire Point FP-1 האוקראיני."
+     },
+     "photo": "img/j/C1.jpg",
      "geo": {
-      "lat": 45.34,
-      "lng": -75.89,
-      "label_en": "Kanata, Ottawa, Canada",
-      "label_he": "קאנאטה, אוטווה, קנדה"
+      "lat": 50.575,
+      "lng": 30.5264,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
      },
      "systems": [
       {
-       "name_en": "Extensible Launching System (ExLS)",
-       "name_he": "מערכת שיגור מתרחבת (ExLS)",
-       "manufacturer": "Lockheed Martin",
-       "country": "USA / Canada",
-       "category_en": "Modular Missile Vertical Launch System",
-       "category_he": "מערכת שיגור אנכי מודולרית לטילים",
-       "specs_en": "Flexible VLS canister cells compatible with CAMM, ESSM, and tactical interceptors.",
-       "specs_he": "תאי מיכל VLS גמישים התואמים לטילים מסוג CAMM, ESSM ומיירטים טקטיים."
+       "id": "sys-2026-11-29-evening__c1",
+       "name_en": "Long-Range Strike Drone Incident",
+       "name_he": "תקלת כטב\"ם תקיפה ארוך-טווח",
+       "manufacturer": "Ukraine / Turkey",
+       "country": "Ukraine / Turkey",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "System: Fire Point FP-1 long-range OWA kamikaze drone (Ukraine). Crash site: Çayeli district, Rize Province, Türkiye (~01:30 local, Nov 29, 2026). Impact: ~70 sq m crater, windows shattered in 4 houses, 0 casualties. Attribution: Rize Governor's Office technical inspection. Report date: Nov 29, 2026 (16:22Z / 16:37Z).",
+       "specs_he": "מערכת: כטב\"ם תקיפה ארוך-טווח Fire Point FP-1 (אוקראינה). זירת ההתרסקות: נפת צ'איילי, מחוז ריזה, טורקיה (‪29.11.2026, ~01:30‬ מקומי). נזק: מכתש של כ-‏70 מ\"ר, ניפוץ שמשות ב-‏4 בתים, ‏0 נפגעים. זיהוי רשמי: לשכת מושל ריזה. תאריך דיווח: ‪2026-11-29 16:22Z / 16:37Z‬."
       }
-     ],
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/lockheed-martin-exls.jpg",
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Lockheed Martin",
-     "photo_credit_he": "תמונה: לוקהיד מרטין",
-     "photo_caption_en": "ExLS launcher architecture enhances allied air defense commonality.",
-     "photo_caption_he": "ארכיטקטורת המשגר ExLS משפרת את האחידות בהגנה האווירית של בעלות הברית.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     ]
     },
     {
      "id": "C2",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "std",
+     "tier": "brief",
      "statuses": [
-      "CONFIRMED"
+      "UNCONFIRMED"
      ],
-     "country": "YE",
-     "countryHe": "תימן",
-     "type": "Ballistic Missile Wreckage Analysis",
-     "typeHe": "ניתוח שרידי טילים בליסטיים",
+     "country": "Russia / Myanmar",
+     "countryHe": "רוסיה / מיאנמר",
+     "type": "Armored Vehicle Export",
+     "typeHe": "ייצוא רק\"ם",
+     "date": "2026-11-29",
      "h": {
-      "en": "Weapons Analysts Identify Missile Wreckage in Northern Yemen as Saudi DF-15A Ballistic Missile",
-      "he": "אנליסטים של נשק מזהים שרידי טילים בצפון תימן כטיל בליסטי מסוג DF-15A סעודי"
-     },
-     "s": {
-      "en": "Burned-out remains of a large ballistic missile discovered in the Barat al-Anan district of Al-Jawf Governorate have been analyzed by weapons experts, who suggest the hardware matches a Saudi DF-15A variant rather than Houthi ordnance.",
-      "he": "שרידים שרופים של טיל בליסטי גדול שהתגלו במחוז ברט אל-ענאן במחוז אל-ג'וף נותחו על ידי מומחי נשק, המציעים כי החומרה תואמת לגרסת DF-15A סעודית ולא לתחמושת חות'ית."
+      "en": "Briefly noted: Russia delivers export T-90S main battle tanks incorporating Ukraine-war lessons to Myanmar",
+      "he": "בקצרה: רוסיה סיפקה למיאנמר טנקי מערכה T-90S בגרסת ייצוא שהותאמו ללקחי המלחמה באוקראינה"
      },
      "what": {
-      "en": "Initial local reports claimed the wreckage belonged to a malfunctioned Houthi projectile. However, subsequent defense analyst evaluations of the debris structure point toward regional state ballistic assets.",
-      "he": "דיווחים מקומיים ראשוניים טענו כי השרידים שייכים לקלע חות'י שכשל. עם זאת, הערכות עוקבות של אנליסטים ביטחוניים על מבנה ההריסות מצביעות לעבר נכסים בליסטיים ממלכתיים אזוריים."
+      "en": "Militarnyi reported on November 29 (15:36Z), citing a Russian Defense Ministry Zvezda broadcast and Uralvagonzavod CEO Alexander Potapov, that Russia has delivered an undisclosed quantity of export T-90S main battle tanks equipped with thermal sights, updated fire-control systems, and Kontakt-5 ERA to Myanmar, incorporating design lessons from the war in Ukraine.",
+      "he": "אתר Militarnyi דיווח ב-29 בנובמבר (15:36Z), בהסתמך על שידור ערוץ הצבא הרוסי Zvezda ודברי מנכ\"ל Uralvagonzavod אלכסנדר פוטאפוב, כי רוסיה סיפקה למיאנמר כמות לא מפורסמת של טנקי מערכה T-90S בגרסת ייצוא הכוללת כוונות תרמיות, בקרת אש ומיגון ריאקטיבי Kontakt-5, בהתבסס על לקחי הלחימה באוקראינה."
      },
      "figs": {
-      "seller": "External Supplier",
-      "buyer": "Regional State Operator",
-      "item": "DF-15A Ballistic Missile Debris",
-      "val": "N/A",
-      "deal_date": "2026-11-28",
-      "rep_date": "2026-11-28",
-      "en": "seller: External Supplier · buyer: Regional State Operator · item: DF-15A Ballistic Missile Debris · deal_date: 2026-11-28 · rep_date: 2026-11-28",
-      "he": "seller: External Supplier · buyer: Regional State Operator · item: DF-15A Ballistic Missile Debris · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+      "en": "Seller: Russia (Uralvagonzavod). Buyer: Myanmar. System: T-90S export MBT (Kontakt-5 ERA, thermal sights, FCS). Quantity/value: Not disclosed. Report date: Nov 29, 2026 (15:36Z).",
+      "he": "מוכרת: רוסיה (Uralvagonzavod). קונה: מיאנמר. מערכת: טנק מערכה T-90S בגרסת ייצוא (מיגון Kontakt-5, כוונות תרמיות). כמות ושווי: לא פורסמו. תאריך דיווח: ‪2026-11-29 15:36Z‬."
      },
      "why": {
-      "en": "Accurate forensic tracking of ballistic missile debris in the Arabian Peninsula is critical for assessing cross-border missile activity and regional threat proliferation.",
-      "he": "מעקב פלילי מדויק אחר שרידי טילים בליסטיים בחצי האי האריבי הוא קריטי להערכת פעילות טילים חוצת גבולות והתפשטות איומים אזוריים."
+      "en": "Briefly noted in the digest as an armored-vehicle export delivery outside core Domains A–D.",
+      "he": "מוזכר בקצרה כאספקת רק\"ם ייצואית מחוץ לתחומי הליבה א'–ד'."
      },
      "israel": {
-      "en": "Provides vital intelligence on ballistic missile movements and inventory distributions across the southern Arabian theater facing Israel's strategic perimeter.",
-      "he": "מספק מודיעין חיוני על תנועות טילים בליסטיים והפצות מלאי בזירה הערבית הדרומית העומדת מול המעטפת האסטרטגטית של ישראל."
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
      },
      "src": [
       {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/missile-wreck-in-yemen-looks-like-saudi-df-15a-analyst-says/"
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russia-delivers-export-t-90s-tanks-to-myanmar/"
       }
      ],
-     "geo": {
-      "lat": 16.85,
-      "lng": 44.75,
-      "label_en": "Al-Jawf Governorate, Yemen",
-      "label_he": "מחוז אל-ג'וף, תימן"
-     },
-     "systems": [
-      {
-       "name_en": "DF-15A Ballistic Missile",
-       "name_he": "טיל בליסטי DF-15A",
-       "manufacturer": "CASIC",
-       "country": "China / Regional Operator",
-       "category_en": "Short-Range Ballistic Missile",
-       "category_he": "טיל בליסטי לטווח קצר",
-       "specs_en": "Solid-propellant, mobile-launched ballistic missile with high explosive warhead options.",
-       "specs_he": "טיל בליסטי מונע בדלק מוצק המשוגר מפלטפורמה ניידת עם אפשרויות ראש קרב נפץ גבוה."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/missile-wreck-yemen.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog / Local Sources",
-     "photo_credit_he": "תמונה: דיפנס בלוג / מקורות מקומיים",
-     "photo_caption_en": "Wreckage analyzed in northern Yemen.",
-     "photo_caption_he": "שרידים שנותחו בצפון תימן.",
      "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "GB",
-     "countryHe": "בריטניה",
-     "type": "Unmanned Underwater Vehicles",
-     "typeHe": "כלי שיט בלתי מאוישים תת-מימיים",
-     "h": {
-      "en": "HII Secures USD 186 Million Royal Navy Contract for REMUS 620 Mine-Hunting Fleet",
-      "s": {
-       "en": "Huntington Ingalls Industries (HII) has been awarded a USD 186 million contract by the UK's Defence Equipment and Support (DESG) group to deliver REMUS 620 autonomous underwater vehicles for the Royal Navy's Mine-Hunting Capability program.",
-       "he": "האנטינגטון אינגולס אינדוסטריז (HII) זכתה בחוזה בשווי 186 מיליון USD מטעם קבוצת הציוד והתמיכה הביטחונית של בריטניה (DESG) לספק כלי שיט תת-מימיים אוטונומיים מסוג REMUS 620 עבור תוכנית יכולת ציד המוקשים של הצי המלכותי."
-      },
-      "he": "HII זוכה בחוזה בשווי 186 מיליון USD מטעם הצי המלכותי עבור צי כלי שיט תת-מימיים REMUS 620 לציד מוקשים"
-     },
-     "what": {
-      "en": "The contract equips the Royal Navy with advanced medium-class REMUS 620 UUVs, enhancing remote mine countermeasures (MCM) and critical underwater infrastructure protection capabilities across European waters.",
-      "he": "החוזה מצייד את הצי המלכותי בכלי שיט תת-מימיים מתקדמים מסוג REMUS 620 ממחלקה בינונית, ומשפר את אמצעי נגד המוקשים מרחוק (MCM) ואת יכולות ההגנה על תשתיות תת-ימיות קריטיות במימי אירופה."
-     },
-     "figs": {
-      "seller": "HII (Huntington Ingalls Industries)",
-      "buyer": "UK Royal Navy",
-      "item": "REMUS 620 UUV Fleet",
-      "val": "USD 186M",
-      "deal_date": "2026-11-25",
-      "rep_date": "2026-11-25",
-      "en": "seller: HII (Huntington Ingalls Industries) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-11-25",
-      "he": "seller: HII (Huntington Ingalls Industries) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-11-25"
-     },
-     "why": {
-      "en": "Securing robust autonomous mine-hunting assets is a top priority for NATO navies to protect seabed cables and maintain open sea lanes against subsurface threats.",
-      "he": "הבטחת נכסי ציד מוקשים אוטונומיים חסונים היא עדיפות עליונה עבור ציי נאט״ו כדי להגן על כבלי קרקעית הים ולשמור על נתיבי ים פתוחים מפני איומים תת-קרקעיים."
-     },
-     "israel": {
-      "en": "Aligns with advanced naval underwater security requirements, emphasizing autonomous mine countermeasures relevant for protecting critical maritime infrastructure in the Eastern Mediterranean.",
-      "he": "מתיישב עם דרישות האבטחה התת-ימיות הימיות המתקדמות, תוך הדגשת אמצעי נגד מוקשים אוטונומיים הרלוונטיים להגנה על תשתיות ימיות קריטיות במזרח הים התיכון."
-     },
-     "src": [
-      {
-       "t": "Naval Technology",
-       "u": "https://www.naval-technology.com/news/hii-royal-navy-remus-620/"
-      }
-     ],
-     "geo": {
-      "lat": 50.8,
-      "lng": -1.1,
-      "label_en": "Portsmouth, United Kingdom",
-      "label_he": "פורטסמות', בריטניה"
-     },
-     "systems": [
-      {
-       "name_en": "REMUS 620 UUV",
-       "name_en_he": "REMUS 620 UUV",
-       "manufacturer": "HII Unmanned Systems",
-       "country": "USA",
-       "category_en": "Medium-Class Autonomous Underwater Vehicle",
-       "category_he": "כלי שיט תת-מימי אוטונומי מקטגוריה בינונית",
-       "specs_en": "Modular payload bay, 27-hour endurance, advanced synthetic aperture sonar for mine hunting.",
-       "specs_he": "תא מטען מודולרי, שהות של 27 שעות, סונאר מפתח סינתטי מתקדמים לציד מוקשים."
-      }
-     ],
-     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/20/2026/11/REMUS-620-UUV.jpg",
-     "photo_outlet": "Naval Technology",
-     "photo_credit_en": "Photo: HII",
-     "photo_credit_he": "תמונה: HII",
-     "photo_caption_en": "REMUS 620 UUV selected for Royal Navy mine-hunting modernization.",
-     "photo_caption_en_he": "REMUS 620 UUV נבחר למודרניזציית ציד המוקשים של הצי המלכותי.",
-     "s": {
-      "en": "No details reported.",
-      "he": "No details reported."
-     },
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "TH",
-     "countryHe": "תאילנד",
-     "type": "Naval Procurement & Frigates",
-     "typeHe": "רכש ימי ופְריגטות",
-     "h": {
-      "en": "Royal Thai Navy to Restart Frigate Tender Following Procurement Procedural Review",
-      "he": "הצי המלכותי של תאילנד יתחיל מחדש את מכרז הפריגטות בעקבות בדיקת נוהל רכש"
+      "en": "UNCONFIRMED — single verified HTTP 200 source (Militarnyi citing Russian MoD Zvezda TV broadcast and Uralvagonzavod).",
+      "he": "לא מאומת — מקור HTTP 200 מאומת יחיד (Militarnyi המצטט את שידור Zvezda ואת יצרנית הטנקים Uralvagonzavod)."
      },
      "s": {
-      "en": "The Royal Thai Navy will relaunch its frigate tender after the government Appeals and Complaints Committee identified procedural shortcomings. South Korea's Hanwha Ocean was previously the preferred bidder for the Ocean-40F vessel.",
-      "he": "הצי המלכותי של תאילנד ישיק מחדש את מכרז הפריגטות לאחר שוועדת הערעורים והתלונות הממשלתית זיהתה ליקויים פרוצדורליים. חברת Hanwha Ocean מדרום קוריאה הייתה בעבר המציעה המועדפת עבור ספינת Ocean-40F."
+      "en": "Russia delivered Ukraine-adapted export T-90S main battle tanks with thermal sights and Kontakt-5 ERA to Myanmar, according to Uralvagonzavod and Zvezda.",
+      "he": "רוסיה סיפקה למיאנמר טנקי T-90S בגרסת ייצוא שהותאמו ללקחי אוקראינה, לפי הודעת Uralvagonzavod ושידור Zvezda."
      },
-     "what": {
-      "en": "The procurement process for the THB 16.73 billion (USD 508 million) single 4,000-tonne frigate program is being reset to ensure full transparency and regulatory compliance before final contract award.",
-      "he": "תהליך הרכש עבור תוכנית הפריגטות היחידה במשקל 4,000 טון בשווי 16.73 מיליארד THB (508 מיליון USD) מתאפס כדי להבטיח שקיפות מלאה ועמידה ברגולציה לפני מתן החוזה הסופי."
-     },
-     "figs": {
-      "seller": "Hanwha Ocean / International Shipyards",
-      "buyer": "Royal Thai Navy",
-      "item": "Ocean-40F Frigate Tender",
-      "val": "USD 508M",
-      "deal_date": "2026-11-25",
-      "rep_date": "2026-11-25",
-      "en": "seller: Hanwha Ocean / International Shipyards · buyer: Royal Thai Navy · item: Ocean-40F Frigate Tender · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-11-25",
-      "he": "seller: Hanwha Ocean / International Shipyards · buyer: Royal Thai Navy · item: Ocean-40F Frigate Tender · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-11-25"
-     },
-     "why": {
-      "en": "Naval modernization programs in Southeast Asia face rigorous administrative scrutiny, impacting timelines for major surface combatant acquisitions.",
-      "he": "תוכניות מודרניזציה ימיות בדרום-מזרח אסיה מתמודדות עם פיקוח מנהלי קפדני, המשפיע על לוחות הזמנים לרכישות מרכזיות של לוחמי פני השטח."
-     },
-     "israel": {
-      "en": "Highlights the complex regulatory hurdles often encountered in international naval defense tenders where Asian shipyards compete for major surface combatant orders.",
-      "he": "מדגיש את משוכות הרגולציה המורכבות הנפגשות לעיתים קרובות במכרזי הגנה ימיים בינלאומיים שבהם מספנות אסייתיות מתחרות על הזמנות מרכזיות של לוחמי פני השטח."
-     },
-     "src": [
-      {
-       "t": "Asian Military Review",
-       "u": "https://www.asianmilitaryreview.com/2026/11/thai-navy-to-restart-frigate-tender-after-procurement-shortcomings-foc/"
-      }
-     ],
+     "photo": "img/j/C2.jpg",
      "geo": {
-      "lat": 13.75,
-      "lng": 100.5,
-      "label_en": "Bangkok, Thailand",
-      "label_he": "בנגקוק, תאילנד"
+      "lat": 55.5869,
+      "lng": 37.4404,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
      },
      "systems": [
       {
-       "name_en": "Ocean-40F Frigate",
-       "name_en_he": "פריגטה Ocean-40F",
-       "manufacturer": "Hanwha Ocean",
-       "country": "South Korea",
-       "category_en": "4,000-Tonne Surface Combatant",
-       "category_he": "לוחם פני שטח במשקל 4,000 טון",
-       "specs_en": "Advanced combat management system, anti-air missile cells, multi-role radar suite.",
-       "specs_he": "מערכת ניהול קרב מתקדמת, תאי טילי נגד מטוסים, חבילת מכ״ם רב-משימתית."
+       "id": "sys-2026-11-29-evening__c2",
+       "name_en": "Armored Vehicle Export",
+       "name_he": "ייצוא רק\"ם",
+       "manufacturer": "Russia / Myanmar",
+       "country": "Russia / Myanmar",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Seller: Russia (Uralvagonzavod). Buyer: Myanmar. System: T-90S export MBT (Kontakt-5 ERA, thermal sights, FCS). Quantity/value: Not disclosed. Report date: Nov 29, 2026 (15:36Z).",
+       "specs_he": "מוכרת: רוסיה (Uralvagonzavod). קונה: מיאנמר. מערכת: טנק מערכה T-90S בגרסת ייצוא (מיגון Kontakt-5, כוונות תרמיות). כמות ושווי: לא פורסמו. תאריך דיווח: ‪2026-11-29 15:36Z‬."
       }
-     ],
-     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/thai-navy-frigate.jpg",
-     "photo_outlet": "Asian Military Review",
-     "photo_credit_en": "Photo: Hanwha Ocean",
-     "photo_credit_he": "תמונה: Hanwha Ocean",
-     "photo_caption_en": "Royal Thai Navy frigate tender reset follows procedural review.",
-     "photo_caption_en_he": "איפוס מכרז הפריגטות של הצי המלכותי של תאילנד מגיע בעקבות סקירה פרוצדורלית.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     ]
     }
    ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full verified items across Air, Aerial, Strike, and Naval domains.",
-     "Strict zero-hallucination and verification rules enforced against live feed URLs."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים מאומתים בתחומי האוויר, אווירי, תקיפה וימי.",
-     "כללי אי-הזיות ואימות קפדניים נאכפו מול כתובות ה-URL של העדכונים החיים."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Monitor incoming reports on Ukrainian air defense interceptor deliveries following President Zelensky's evening briefing.",
-     "Track further developments in the Polish-Canadian defense industrial partnership regarding ExLS launcher production.",
-     "Observe NATO southern flank intelligence updates following strikes near Libya and Russian naval posture shifts.",
-     "Evaluate potential follow-up announcements regarding Royal Canadian Navy CU179 Peregrine test milestones."
-    ],
-    "he": [
-     "עקוב אחר דיווחים מתפרסמים על משלוחי מיירטי הגנה אווירית באוקראינה בעקבות תדרוך הערב של הנשיא זלנסקי.",
-     "עקוב אחר התפתחויות נוספות בשותפות התעשייתית הביטחונית הפולנית-קנדית בנוגע לייצור משגרי ExLS.",
-     "בצע מעקב אחר עדכוני מודיעין של האגף הדרומי של נאט״ו בעקבות התקיפות ליד לוב ושינויי הפוסטורה הימית הרוסית.",
-     "הערך הודעות המשך פוטנציאליות בנוגע לאבני הדרך בניסויי ה-CU179 Peregrine של הצי המלכותי הקנדי."
-    ]
-   },
-   "edition_key": "2026-11-29-1800",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {}
-  },
-  "2026-11-29-1700": {
-   "date": "2026-11-29",
-   "slot": "1700",
-   "wstart": "2026-11-29T08:48:00Z",
-   "wend": "2026-11-29T15:44:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "Sweden's Saab secures a major EUR 450 million contract to supply Giraffe 1X radars to Ukraine for enhanced low-altitude air defense.",
-      "The Russian Navy commissions its first Tsirkon-capable Yasen-M nuclear attack submarine, the Perm, built at Sevmash.",
-      "Palantir announces that Poland will adopt the Maven Smart System under the local designation Saturn to support advanced military command decisions."
+      "Turkey's Skydagger Starts TOYCA-05 Serial Production & Details TOYCA-10 (UPDATE / CONFIRMED): Skydagger disclosed on November 29 (Clash Report 14:42Z; TurDef 17:10Z) that its catapult-launched TOYCA-05 fixed-wing kamikaze UAV (70 km range, 5 kg warhead) has entered serial production at 500 units/month, while TurDef reports work on a scaled-up 250 km, 10 kg-warhead TOYCA-10 variant (B1).",
+      "ASELSAN ANTIDOT 2ES UAV Electronic Support Pod Tops 10,000 Flight Hours Across Five Countries (CONFIRMED): Detailed by TurDef (16:35Z) following November 28 Turkish trade disclosures, ASELSAN's 30 kg, 450 W ANTIDOT 2ES pod has accumulated 10,000 operational hours in a year across Bayraktar TB2, TB3, AKINCI, ANKA, and AKSUNGUR UAVs (B2).",
+      "Ukrainian Fire Point FP-1 Kamikaze Drone Crashes and Explodes in Rize, Türkiye (CONFIRMED): Technical inspection by the Rize Governor's Office confirmed on November 29 (Clash Report 16:22Z; Ukrainska Pravda 16:37Z) that an unmanned aircraft that exploded overnight in Çayeli district—shattering nearby house windows without casualties—was a Ukrainian Fire Point FP-1 long-range OWA drone (C1).",
+      "Briefly noted across Air, Aerial, and Strike: UK Space Command Project INAROS neuromorphic SDA sensor trials through April 2027 (A1); Pakistan troop deployment to Saudi Arabia under the Makkah Joint Defence Agreement amid Houthi attacks (A2); Taiwan's planned free transfer of 15 retired AT-3 jets to Paraguay (B3); and Russia's export delivery of Ukraine-adapted T-90S tanks to Myanmar (C2)."
      ],
      "he": [
-      "חברת סאאב השוודית זכתה בחוזה בהיקף 450 מיליון אירו לספק אוקראינה מכ״מי Giraffe 1X לשיפור ההגנה האווירית בגובה נמוך.",
-      "הצי הרוסי מפעיל לראשונה את צוללת התקיפה הגרעינית מדגם Yasen-M הראשונה הנושאת טילי צירקון, ה-Perm, שנבנתה במספנות סבמאש.",
-      "פלנטיר מדווחת כי פולין תאמץ את מערכת הבינה המלאכותית Maven Smart System תחת השם סאטורן לתמיכה בהחלטות פיקוד צבאי מתקדמות."
+      "חברת Skydagger הטורקית החלה בייצור סדרתי של כטב\"ם התקיפה TOYCA-05 וחשפה את TOYCA-10 (עדכון / מאומת): החברה הודיעה ב-29 בנובמבר (Clash Report 14:42Z; TurDef 17:10Z) כי הכטב\"ם המתאבד המשוגר ממעוט נכנס לייצור סדרתי בקצב של 500 יחידות בחודש, במקביל לפיתוח דגם TOYCA-10 לטווח 250 ק\"מ עם רש\"ק של 10 ק\"ג (ב1).",
+      "פוד התמיכה האלקטרונית ANTIDOT 2ES של ASELSAN חצה 10,000 שעות טיסה בחמש מדינות (מאומת): לפי דיווח TurDef (16:35Z) בהמשך לפרסומים טורקיים מ-28 בנובמבר, הפוד במשקל 30 ק\"ג והספק 450 ואט צבר 10,000 שעות מבצעיות בתוך שנה על גבי כטב\"מי TB2, TB3, AKINCI, ANKA ו-AKSUNGUR (ב2).",
+      "כטב\"ם תקיפה אוקראיני Fire Point FP-1 התרסק והתפוצץ במחוז ריזה בטורקיה (מאומת): בדיקה טכנית של לשכת מושל ריזה אישרה ב-29 בנובמבר (Clash Report 16:22Z; Ukrainska Pravda 16:37Z) כי הכטב\"ם שהתפוצץ בלילה במחוז צ'איילי וגרם לניפוץ שמשות ללא נפגעים הוא מדגם FP-1 של Fire Point האוקראינית (ג1).",
+      "בקצרה בתחומי האוויר, ההגנה האווירית והתקיפה: ניסויי חיישני חלל נוירומורפיים בפרויקט INAROS הבריטי עד אפריל 2027 (א1); פריסת כוח פקיסטני בסעודיה תחת הסכם ההגנה המשותף בצל מתקפות החות'ים (א2); העברת 15 מטוסי AT-3 שיצאו משירות מטייוואן לפרגוואי (ב3); ומסירת טנקי T-90S רוסיים מותאמי לקחי אוקראינה למיאנמר (ג2)."
      ]
     }
    },
-   "items": [
-    {
-     "id": "A1",
-     "domain": "air",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
-     "h": {
-      "en": "Saab to Supply Ukraine with Giraffe 1X Radars in EUR 450 Million Deal",
-      "he": "סאאב תספק לאוקראינה מכ״מי Giraffe 1X בעסקת ענק בשווי 450 מיליון אירו"
-     },
-     "s": {
-      "en": "Ukraine has signed a EUR 450 million contract with Sweden's Saab for Giraffe 1X radars to detect drones, missiles, and artillery. The system updates tracking data every second to give air defense crews critical early warning time.",
-      "he": "אוקראינה חתמה על חוזה בשווי 450 מיליון אירו עם חברת סאאב השוודית לרכישת מכ״מי Giraffe 1X לאיתור כטב״מים, טילים ופגזי ארטילריה. המערכת מעדכנת את נתוני המעקב מדי שנייה כדי לספק לצוותי ההגנה האווירית התראה מוקדמת קריטית."
-     },
-     "what": {
-      "en": "The agreement covers the delivery of advanced Saab Giraffe 1X lightweight 3D radars to bolster Ukraine's low-altitude air defense grid against incoming cruise missiles, loitering munitions, and artillery fire. According to Ukraine's Ministry of Defense, the second-by-second updates significantly expand reaction windows for interceptor units.",
-      "he": "ההסכם כולל אספקת מכ״מי תלת-ממד קלי משקל מתקדמים מסוג Saab Giraffe 1X לחיזוק רשת ההגנה האווירית בגובה נמוך של אוקראינה נגד טילי שיוט, חימוש משוטט ואש ארטילרית. על פי משרד ההגנה האוקראיני, העדכונים בשניות מרחיבים משמעותית את חלונות התגובה ליחידות היירוט."
-     },
-     "figs": {
-      "seller": "Saab",
-      "buyer": "Ukraine",
-      "item": "Giraffe 1X Radars",
-      "val": "EUR 450M",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Saab · buyer: Ukraine · item: Giraffe 1X Radars · val: EUR 450M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Saab · buyer: Ukraine · item: Giraffe 1X Radars · val: EUR 450M · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Enhances front-line counter-UAS and missile early warning capabilities using high-update-rate tactical radar architecture.",
-      "he": "משפר את יכולות ההתראה המוקדמת נגד כטב״מים וטילים בחזית באמצעות ארכיטקטורת מכ״ם טקטי בעלת קצב עדכון גבוה."
-     },
-     "israel": {
-      "en": "Demonstrates the global proliferation and urgent operational demand for advanced mobile air surveillance radars capable of countering swarming threats.",
-      "he": "ממחיש את התפוצה העולמית והביקוש המבצעי הדחוף למכ״מי ניטור אווירי ניידים מתקדמים המסוגלים להתמודד עם איומי נחיל."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/"
-      }
-     ],
-     "geo": {
-      "lat": 50.45,
-      "lng": 30.52,
-      "label_en": "Kyiv, Ukraine",
-      "label_he": "קייב, אוקראינה"
-     },
-     "systems": [
-      {
-       "name_en": "Giraffe 1X",
-       "name_he": "ג'ירף 1X",
-       "manufacturer": "Saab",
-       "country": "Sweden",
-       "category_en": "3D Air Surveillance and C-UAS Radar",
-       "category_he": "מכ״ם תלת-ממד לניטור אווירי וגילוי כטב״מים",
-       "specs_en": "X-band 3D radar; detection range up to 75 km; high update rate for tracking micro-drones and incoming projectiles.",
-       "specs_he": "מכ״ם תלת-ממד בתחום X; טווח גילוי עד 75 ק״מ; קצב עדכון גבוה למעקב אחר מיקרו-כטב״מים וקליעים הנעים לעבר המטרה."
-      }
-     ],
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Saab",
-     "photo_credit_he": "תמונה: סאאב",
-     "photo_caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
-     "photo_caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A2",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "SK",
-     "countryHe": "סלובקיה",
-     "type": "Artillery / Mortar",
-     "typeHe": "ארטילריה / מרגמה",
-     "h": {
-      "en": "Slovakia Shows Next-Generation Truck-Mounted 120mm Mortar SAM120",
-      "he": "סלובקיה מציגה את מרגמת ה-120 מ״מ האוטומטית המותקנת על גבי משאית מדגם SAM120"
-     },
-     "s": {
-      "en": "Slovakia's ZŤS Špeciál has showcased the SAM120 automated truck-mounted mortar, capable of firing 20 rounds per minute and striking targets at ranges up to 8.2 km. The armored crew cabin allows operators to execute 'strike, move, and survive' tactics.",
-      "he": "חברת ZŤS Špeciál הסלובקית הציגה את מרגמת ה-120 מ״מ האוטומטית SAM120, המסוגלת לירות 20 פגזים בדקה ולפגוע במטרות בטווחים של עד 8.2 ק״מ. תא הצוות הממוגן מאפשר למפעילים לבצע טקטיקות של תקיפה, תנועה והישרדות."
-     },
-     "what": {
-      "en": "Project manager Lukáš Chovanec detailed specifications for the SAM120 system, emphasizing its high rate of fire and rapid displacement capabilities. The automated system is operated entirely from within an armored cab to ensure crew survivability against counter-battery fire.",
-      "he": "מנהל הפרויקט לוקאש חובאנק פירט את מפרטי מערכת SAM120, והדגיש את קצב האש הגבוה ויכולות הפינוי המהירות שלה. המערכת האוטומטית מופעלת כולה מתוך תא ממוגן כדי להבטיח את הישרדות הצוות נגד אש נגד-סוללות."
-     },
-     "figs": {
-      "seller": "ZŤS Špeciál",
-      "buyer": "Export Markets",
-      "item": "SAM120 Automated Mortar",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: ZŤS Špeciál · buyer: Export Markets · item: SAM120 Automated Mortar · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: ZŤS Špeciál · buyer: Export Markets · item: SAM120 Automated Mortar · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Provides highly mobile indirect fire support with rapid in-and-out times essential for modern mechanized warfare.",
-      "he": "מספק תמיכת אש עקיפה ניידת במיוחד עם זמני כניסה ויציאה מהירים החיוניים ללוחמה ממוכנת מודרנית."
-     },
-     "israel": {
-      "en": "Reflects global trends in wheeled, highly automated indirect fire systems designed for survivability.",
-      "he": "משקף מגמות עולמיות במערכות אש עקיפה על גלגלים ואוטומטיות לחלוטין המיועדות לשרידות."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/slovakia-shows-next-generation-truck-mounted-120mm-mortar/"
-      }
-     ],
-     "geo": {
-      "lat": 48.14,
-      "lng": 17.1,
-      "label_en": "Bratislava, Slovakia",
-      "label_he": "ברטיסלבה, סלובקיה"
-     },
-     "systems": [
-      {
-       "name_en": "SAM120",
-       "name_he": "SAM120",
-       "manufacturer": "ZŤS Špeciál",
-       "country": "Slovakia",
-       "category_en": "Automated Truck-Mounted 120mm Mortar",
-       "category_he": "מרגמת 120 מ״מ אוטומטית מותקנת על משאית",
-       "specs_en": "Rate of fire: 20 rounds per minute; maximum range: 8.2 km; armored cabin operation.",
-       "specs_he": "קצב אש: 20 פגזים בדקה; טווח מקסימלי: 8.2 ק״מ; הפעלה מתא ממוגן."
-      }
-     ],
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: ZŤS Špeciál",
-     "photo_credit_he": "תמונה: ZŤS Špeciál",
-     "photo_caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
-     "photo_caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "CN",
-     "countryHe": "סין",
-     "type": "Aerial Platforms",
-     "typeHe": "פלטפורמות אוויריות",
-     "h": {
-      "en": "New Sighting of High-Speed Armed Unmanned Helicopter Prototype in China",
-      "he": "תצפית חדשה על אב-טיפוס של מסוק קרב בלתי מאויש מהיר בסין"
-     },
-     "s": {
-      "en": "Images have emerged showing a novel high-speed armed unmanned helicopter prototype undergoing road transit in China, featuring advanced compound aerodynamic configurations.",
-      "he": "תמונות חדשות חושפות אב-טיפוס של מסוק קרב בלתי מאויש מהיר וחדש הנצפה בשינוע יבשתי בסין, המאופיין בתצורות אווירודינמיות מורכבות ומתקדמות."
-     },
-     "what": {
-      "en": "Defense observers spotted the unidentified compound helicopter UAV, noting significant design updates compared to previous iterations—including a modified pusher-propeller arrangement designed to achieve higher dash speeds and enhanced stability in contested airspace.",
-      "he": "חובבי הגנה זיהו את כטב״ם המסוק המורכב הבלתי מזוהה, והבחינו בשינויי עיצוב משמעותיים בהשוואה לגרסאות קודמות — כולל מערך מדחף דחיפה שנועד לאפשר מהירויות גבוהות ויציבות משופרת במרחב אווירי עוין."
-     },
-     "figs": {
-      "seller": "AVIC / Chinese Industry",
-      "buyer": "PLA",
-      "item": "High-Speed Armed UAV Helicopter",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: AVIC / Chinese Industry · buyer: PLA · item: High-Speed Armed UAV Helicopter · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: AVIC / Chinese Industry · buyer: PLA · item: High-Speed Armed UAV Helicopter · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Demonstrates rapid iteration of unmanned rotorcraft capable of high-speed reconnaissance and precision strike missions.",
-      "he": "מציג פיתוח מואץ של כלי טיס רוטוריים בלתי מאוישים המסוגלים למשימות סיור ותקיפה מדויקת במהירות גבוהה."
-     },
-     "israel": {
-      "en": "Highlights the proliferation of high-speed armed rotorcraft concepts posing asymmetric challenges to traditional air defense architectures.",
-      "he": "מדגיש את התפוצה של קונספטים של כלי טיס רוטוריים חמושים מהירים המציבים אתגרים אסימטריים בפני ארכיטקטורות הגנה אווירית מסורתיות."
-     },
-     "src": [
-      {
-       "t": "RupprechtDeino / X",
-       "u": "https://x.com/RupprechtDeino/status/2127011207743967406"
-      },
-      {
-       "t": "AlexLuck9 / X",
-       "u": "https://x.com/AlexLuck9/status/2126968089288044648"
-      }
-     ],
-     "geo": {
-      "lat": 39.9,
-      "lng": 116.4,
-      "label_en": "Beijing, China",
-      "label_he": "בייג'ינג, סין"
-     },
-     "systems": [
-      {
-       "name_en": "High-Speed Compound UAV Helicopter",
-       "name_he": "מסוק כטב״ם מורכב מהיר",
-       "manufacturer": "AVIC",
-       "country": "China",
-       "category_en": "Armed Unmanned Compound Helicopter",
-       "category_he": "מסוק קרב מורכב בלתי מאויש",
-       "specs_en": "Compound rotor configuration with pusher propeller; high-speed dash capability and integrated weapon stations.",
-       "specs_he": "תצורת רוטור מורכבת עם מדחף דחיפה; יכולת טיסה במהירות גבוהה ותחנות חימוש משולבות."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
-     "photo_outlet": "X / RupprechtDeino",
-     "photo_credit_en": "Photo: via X / RupprechtDeino",
-     "photo_credit_he": "תמונה: דרך X / RupprechtDeino",
-     "photo_caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
-     "photo_caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "Strategic Strike / Submarine",
-     "typeHe": "תקיפה אסטרטגית / צוללת",
-     "h": {
-      "en": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
-      "he": "הצי הרוסי מפעיל את צוללת ה-Yasen-M הראשונה המותאמת לטילי צירקון, ה-Perm"
-     },
-     "s": {
-      "en": "The Russian Navy has officially commissioned the Yasen-M nuclear-powered attack submarine Perm at Sevmash. It is the first Project 885M boat specifically built to deploy 3M22 Tsirkon hypersonic missiles.",
-      "he": "הצי הרוסי הפעיל רשמית במספנות סבמאש את צוללת התקיפה הגרעינית מדגם Yasen-M בשם Perm. זו הצוללת הראשונה מסדרת פרויקט 885M שנבנתה במיוחד לשגר טילי היפר-סוניים מסוג 3M22 צירקון."
-     },
-     "what": {
-      "en": "Built at the Sevmash enterprise, the Perm represents a major leap in Russian undersea strike capabilities by integrating vertical launch systems tailored for 3M22 Tsirkon hypersonic cruise missiles. The induction expands long-range strategic targeting options for Russia's submarine fleet.",
-      "he": "הצוללת Perm, שנבנתה במפעל סבמאש, מייצגת קפיצת מדרגה משמעותית ביכולות התקיפה התת-ימיות של רוסיה על ידי שילוב מערכות שיגור אנכיות המותאמות לטילי שיוט היפר-סוניים מסוג 3M22 צירקון. הכניסה לשירות מרחיבה את אפשרויות התקיפה האסטרטגיות לטווח רחוק של צוללות הצי הרוסי."
-     },
-     "figs": {
-      "seller": "Sevmash",
-      "buyer": "Russian Navy",
-      "item": "Yasen-M Submarine Perm",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Sevmash · buyer: Russian Navy · item: Yasen-M Submarine Perm · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Sevmash · buyer: Russian Navy · item: Yasen-M Submarine Perm · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Introduces hypersonic cruise missile strike capability to nuclear-powered attack submarines, challenging allied naval defense postures.",
-      "he": "מכניס יכולת תקיפה בטילי שיוט היפר-סוניים לצוללות תקיפה גרעיניות, המאגרת את עמדות ההגנה הימית של בעלות הברית."
-     },
-     "israel": {
-      "en": "Emphasizes the proliferation of maritime hypersonic strike vectors in regional maritime corridors.",
-      "he": "מבליט את התפוצה של וקטורי תקיפה ימיים היפר-סוניים במסדרונות ימיים אזוריים."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
-      }
-     ],
-     "geo": {
-      "lat": 64.54,
-      "lng": 39.81,
-      "label_en": "Sevmash Shipyard, Severodvinsk, Russia",
-      "label_he": "מספנות סבמאש, סברודווינסק, רוסיה"
-     },
-     "systems": [
-      {
-       "name_en": "Yasen-M (Project 885M) / Perm",
-       "name_en_he": "Yasen-M (פרויקט 885M) / Perm",
-       "manufacturer": "Sevmash",
-       "country": "Russia",
-       "category_en": "Nuclear-Powered Cruise Missile Submarine",
-       "category_he": "צוללת טילים מונעת גרעין",
-       "specs_en": "Displacement ~13,800 tons submerged; armed with 3M22 Tsirkon hypersonic missiles and Kalibr cruise missiles.",
-       "specs_en_he": "הדחק כ-13,800 טن בצלילה; חמושה בטילי 3M22 צירקון היפר-סוניים וטילי קליבר."
-      }
-     ],
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: Sevmash",
-     "photo_credit_he": "תמונה: סבמאש",
-     "photo_caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
-     "photo_caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
-     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "PL",
-     "countryHe": "פולין",
-     "type": "C4ISR / AI Command",
-     "typeHe": "פיקוד ושליטה / בינה מלאכותית",
-     "h": {
-      "en": "Poland to Implement Palantir Maven Smart System as Saturn",
-      "he": "פולין תטמיע את מערכת ה-Maven Smart System של פלנטיר תחת השם סאטורן"
-     },
-     "s": {
-      "en": "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
-      "he": "פולין חתמה על הסכם לרכישת מערכת ה-Maven Smart System של חברת פלנטיר טכנולוגיות, פלטפורמת בינה מלאכותית שתפעל תחת הכינוי סאטורן כדי להאיץ את תהליכי קבלת ההחלטות הצבאיות."
-     },
-     "what": {
-      "en": "Under the newly finalized agreement, the Polish military will integrate Palantir's AI-driven Maven Smart System—locally named Saturn—to process multi-domain sensor data, optimize operational workflows, and support rapid command decisions across armed forces units.",
-      "he": "במסגרת ההסכם שנחתם לאחרונה, צבא פולין ישלב את מערכת ה-Maven Smart System מבוססות ה-AI של פלנטיר — המכונה מקומית סאטורן — כדי לעבד נתוני חיישנים רב-ממדיים, לייעל תהליכי עבודה מבצעיים ולתמוך בהחלטות פיקוד מהירות בכל יחידות הכוחות המזוינים."
-     },
-     "figs": {
-      "seller": "Palantir Technologies",
-      "buyer": "Poland",
-      "item": "Maven Smart System (Saturn)",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Palantir Technologies · buyer: Poland · item: Maven Smart System (Saturn) · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Palantir Technologies · buyer: Poland · item: Maven Smart System (Saturn) · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Expands NATO eastern flank defense capabilities with advanced AI data fusion and automated battlefield picture compilation.",
-      "he": "מרחיב את יכולות ההגנה של האגף המזרחי של נאט״ו בעזרת איחוד נתוני AI מתקדם והרכבת תמונת שְׂדֵה קרב אוטומטית."
-     },
-     "israel": {
-      "en": "Reflects the accelerating adoption of defense AI software platforms for command and intelligence fusion in allied military structures.",
-      "he": "משקף את האימוץ המואץ של פלטפורמות תוכנת בינה מלאכותית ביטחונית לפיקוד ומיזוג מודיעין במבנים צבאיים של בעלות ברית."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/palantir-says-poland-will-use-maven-smart-system-to-support-military-decisions/"
-      }
-     ],
-     "geo": {
-      "lat": 52.23,
-      "lng": 21.01,
-      "label_en": "Warsaw, Poland",
-      "label_he": "וורשה, פולין"
-     },
-     "systems": [
-      {
-       "name_en": "Maven Smart System (Saturn)",
-       "name_en_he": "Maven Smart System (סאטורן)",
-       "manufacturer": "Palantir Technologies",
-       "country": "USA",
-       "category_en": "AI-Powered Military Decision Support Software",
-       "category_he": "תוכנת תמיכה בהחלטות צבאיות מבוססת בינה מלאכותית",
-       "specs_en": "AI data fusion, sensor integration, automated target recognition, and operational decision support.",
-       "specs_en_he": "מיזוג נתוני AI, אינטגרציית חיישנים, זיהוי מטרות אוטומטי ותמיכה בהחלטות מבצעיות."
-      }
-     ],
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Palantir Technologies",
-     "photo_credit_he": "תמונה: פלנטיר טכנולוגיות",
-     "photo_caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
-     "photo_caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A3",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "FR",
-     "countryHe": "צרפת",
-     "type": "C-UAS",
-     "typeHe": "הגנה נגד כטב״ם",
-     "h": {
-      "en": "Harmattan AI Delivers Gobi Counter-Drone System to French Armed Forces",
-      "he": "הארמאטן AI מספקת את מערכת נגד-הכטב״ם גובי לכוחות המזוינים של צרפת"
-     },
-     "s": {
-      "en": "Harmattan AI has delivered its Gobi counter-drone system to the French armed forces for rapid operational deployment, less than two months after receiving the initial procurement order.",
-      "he": "חברת הארמאטן AI סיפקה את מערכת נגד-הכטב״ם גובי לכוחות המזוינים של צרפת לפריסה מבצעית מהירה, פחות מחודשיים לאחר קבלת הזמנת הרכש הראשונית."
-     },
-     "what": {
-      "en": "The swift delivery highlights industrial scaling for immediate front-line C-UAS needs. The Gobi system utilizes AI-driven threat detection to neutralize small uncrewed aerial vehicles in active environments.",
-      "he": "האספקה המהירה מדגישה את ההתאמה התעשייתית לצרכי C-UAS דחופים בחזית. מערכת גובי משתמשת בזיהוי איומים מבוסס AI לניטרול כלי טיס בלתי מאוישים קטנים בסביבות פעילות."
-     },
-     "figs": {
-      "seller": "Harmattan AI",
-      "buyer": "French Armed Forces",
-      "item": "Gobi C-UAS System",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Harmattan AI · buyer: French Armed Forces · item: Gobi C-UAS System · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Harmattan AI · buyer: French Armed Forces · item: Gobi C-UAS System · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Addresses urgent European requirements for rapid-deployment counter-drone solutions.",
-      "he": "נותן מענה לדרישות אירופאיות דחופות לפתרונות נגד-כטב״ם בעלי פריסה מהירה."
-     },
-     "israel": {
-      "en": "Demonstrates the critical need for short-cycle procurement of anti-drone technologies.",
-      "he": "ממחיש את הצורך הקריטי ברכש במחזור קצר של טכנולוגיות נגד כטב״מים."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/"
-      }
-     ],
-     "geo": {
-      "lat": 48.85,
-      "lng": 2.35,
-      "label_en": "Paris, France",
-      "label_he": "פריז, צרפת"
-     },
-     "systems": [
-      {
-       "name_en": "Gobi C-UAS",
-       "name_he": "גובי C-UAS",
-       "manufacturer": "Harmattan AI",
-       "country": "France",
-       "category_en": "AI-Powered Counter-Drone System",
-       "category_he": "מערכת נגד-כטב״ם מבוססת בינה מלאכותית",
-       "specs_en": "AI threat detection, rapid deployment configuration, electronic jamming/neutralization.",
-       "specs_en_he": "זיהוי איומים ב-AI, תצורת פריסה מהירה, שיבוש/ניטרול אלקטרוני."
-      }
-     ],
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Harmattan AI",
-     "photo_credit_he": "תמונה: הארמאטן AI",
-     "photo_caption_en": "Gobi counter-drone system deployed for French forces.",
-     "photo_caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "Naval Convoy / Cryptographic Security",
-     "typeHe": "שיירה ימית / אבטחה קריפטוגרפית",
-     "h": {
-      "en": "Russian Mediterranean Convoy Turns Back After Strike, Abandoning Crypto Gear",
-      "he": "השיירה הרוסית בים התיכון חוזרת על עקבותיה לאחר תקיפה, ומשאירה מאחור ציוד קריפטוגרפי"
-     },
-     "s": {
-      "en": "A Russian naval convoy escorted by the frigate Admiral Golovko turned back following recent strikes near Benghazi, leaving sensitive cryptographic equipment unrecovered.",
-      "he": "שיירה ימית רוסית המלווה על ידי הפריגטה Admiral Golovko חזרה על עקבותיה בעקבות תקיפות אחרונות בסמוך לבנגאזי, והשאירה מאחור ציוד קריפטוגרפי רגיש שלא חולץ."
-     },
-     "what": {
-      "en": "Naval analysts confirmed that the Russian Mediterranean detachment aborted its transit following the Benghazi strike. Sensitive cryptographic gear was reportedly left behind during the hurried withdrawal, sparking security concerns for Moscow's naval communications.",
-      "he": "אנליסטים ימיים אישרו כי הניתוק הימית הרוסי בים התיכון ביטל את מעברו בעקבות תקיפת בנגאזי. ציוד קריפטוגרפי רגיש הושאר לכאורה מאחור במהלך הנסיגה החפוזה, מה שעורר חששות אבטחה לגבי תקשורת הצי של מוסקבה."
-     },
-     "figs": {
-      "seller": "Russian Navy",
-      "buyer": "Russian Navy",
-      "item": "Admiral Golovko Escort Convoy",
-      "val": "N/A",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Russian Navy · buyer: Russian Navy · item: Admiral Golovko Escort Convoy · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Russian Navy · buyer: Russian Navy · item: Admiral Golovko Escort Convoy · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Highlights operational vulnerabilities and security risks for Russian naval deployments outside Black Sea waters.",
-      "he": "מדגיש פגיעות מבצעיות וסיכוני אבטחה עבור פריסות ימיות רוסיות מחוץ למימי הים השחור."
-     },
-     "israel": {
-      "en": "Demonstrates shifting naval dynamics and security vulnerabilities in the Eastern Mediterranean basin.",
-      "he": "ממחיש את הדינמיקה הימית המשתנה ופגיעות האבטחה באגן מזרח הים התיכון."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
-      }
-     ],
-     "geo": {
-      "lat": 32.11,
-      "lng": 20.06,
-      "label_en": "Off Benghazi, Libya",
-      "label_he": "מול בנגאזי, לוב"
-     },
-     "systems": [
-      {
-       "name_en": "Admiral Golovko (Project 22350)",
-       "name_en_he": "Admiral Golovko (פרויקט 22350)",
-       "manufacturer": "Severnaya Verf",
-       "country": "Russia",
-       "category_en": "Guided-Missile Frigate",
-       "category_he": "פריגטת טילים מונחים",
-       "specs_en": "Pantsir-M CIWS, Kalibr/Oniks VLS, advanced communications and cryptographic suites.",
-       "specs_en_he": "מערכת הגנה אווירית פנציר-M, תאי שיגור קליבר/אוניקס, חבילות תקשורת וקריפטוגרפיה מתקדמות."
-      }
-     ],
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: H.I. Sutton / Naval News",
-     "photo_credit_he": "תמונה: H.I. Sutton / Naval News",
-     "photo_caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
-     "photo_caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
-     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    }
-   ],
-   "runnotes": {
+   "notes": {
     "en": [
-     "Reader profile applied: 4 full items, 2 briefly noted items.",
-     "Country focus observed across Poland, Ukraine, France, Slovakia, Russia, China."
+     "This evening digest covers open-source defense disclosures between 2026-11-29T15:19:00Z and 2026-11-29T18:50:00Z on 29 November 2026. All cited URLs passed live HTTP 200 verification via verify_digest_integrity.py --strict. Gmail MCP lacked an OAuth token in this session (matching the main run). Items B1 (Skydagger TOYCA-05 serial production), B2 (ASELSAN ANTIDOT 2ES), B3 (Taiwan AT-3 transfer to Paraguay), C1 (Rize FP-1 crash), and A2 (Pakistan deployment to Saudi Arabia) are CONFIRMED across two or more independent HTTP 200 sources. Items A1 (UK Project INAROS neuromorphic SDA sensors, where the UK Parliament PDF returned HTTP 404 to automated GET) and C2 (Russian T-90S delivery to Myanmar via Militarnyi citing Zvezda/Uralvagonzavod) rest on a single verified HTTP 200 source and are flagged UNCONFIRMED — single source. Five authentic source photos are embedded (A2, B1, B2, C1, C2); A1 and B3 are rendered cleanly without images because cited sources carried only archive/file photos. Currency values use ISO notation (no dollar-sign character)."
     ],
     "he": [
-     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
-     "מיקוד מדינות יושם לגבי פולין, אוקראינה, צרפת, סלובקיה, רוסיה וסין."
+     "מהדורת ערב זו מכסה פרסומי ביטחון וטכנולוגיה ממקורות גלויים בין השעות ‪2026-11-29T15:19:00Z‬ ל-‪2026-11-29T18:50:00Z‬ ב-29 בנובמבר 2026. כל הקישורים המצוטטים עברו אימות HTTP 200 חי באמצעות verify_digest_integrity.py --strict. חיבור Gmail MCP לא היה מאומת בסשן זה (בדומה למהדורה הראשית). פריטים ב1 (ייצור סדרתי של Skydagger TOYCA-05), ב2 (פוד ASELSAN ANTIDOT 2ES), ב3 (העברת מטוסי AT-3 לפרגוואי), ג1 (התרסקות כטב\"ם FP-1 בריזה) ו-א2 (פריסת כוח פקיסטני בסעודיה) מאומתים מול שני מקורות HTTP 200 עצמאיים או יותר. פריטים א1 (ניסויי חיישני INAROS הבריטיים — קישור ה-PDF של הפרלמנט הבריטי החזיר 404 לבדיקה אוטומטית) ו-ג2 (אספקת טנקי T-90S למיאנמר לפי Militarnyi המצטט את Zvezda ואורלווגונזבוד) נשענים על מקור HTTP 200 מאומת יחיד ומסומנים כלא מאומתים. חמישה תצלומי מקור אותנטיים הוטמעו (א2, ב1, ב2, ג1, ג2); פריטים א1 ו-ב3 מוצגים ללא תמונה מאחר שהמקורות הציגו תצלומי ארכיון בלבד. כל הסכומים מוצגים בסימון מטבע תקני (ללא סימן דולר)."
+    ]
+   },
+   "runnotes": {
+    "en": [
+     "Defense Digest [AGY] Evening Run. Window covered: 2026-11-29T15:19:00Z – 2026-11-29T18:50:00Z. Reader profile applied: 3 full items, 4 briefly noted.",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0.",
+     "Watchdog check: Today's main [AGY] log verified in Drive (1HGoup-utkstVdWBryaYRnlpBVezb59fr — Defense Digest Log [AGY] run 2026-11-29T15:19Z) and main Telegram delivery confirmed complete in scripts/out/telegram_sent_2026-11-29.json & digest/2026-11-29/run.json (2026-11-29T15:22Z via send_telegram.py). Minimum search gate satisfied: 29 targeted web queries, 20 RSS feeds and 26 portal/official listing sweeps, 46-account X harvest (15 tweets in initial sweep; @wwwmodgovaz failed ID resolution and mod.gov.az was checked directly), and Gmail lead check attempted (unauthenticated OAuth). All URLs verified HTTP 200; 5 authentic source photos embedded (A2, B1, B2, C1, C2)."
+    ],
+    "he": [
+     "מהדורת ערב [AGY]. חלון זמן מכוסה: ‪2026-11-29T15:19:00Z – 2026-11-29T18:50:00Z‬. פרופיל קורא יושם: 3 פריטים מלאים, 4 בקצרה.",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0.",
+     "בדיקת Watchdog: יומן [AGY] הראשי להיום אומת בדרייב (1HGoup-utkstVdWBryaYRnlpBVezb59fr) ומסירת הטלגרם הראשית אומתה כהושלמה (15:22Z). שער החיפוש המינימלי הושלם: 29 שאילתות חיפוש, סריקת 20 הזנות RSS ו-26 דפי שער רשמיים ומסחריים, סריקת 46 חשבונות X (15 ציוצים בגל הראשון) וניסיון בדיקת Gmail. כל הקישורים אומתו HTTP 200; חמישה תצלומי מקור אותנטיים הוטמעו (א2, ב1, ב2, ג1, ג2)."
     ]
    },
    "watch": {
     "en": [
-     "Follow-up on Saab Giraffe 1X radar integration timelines for Ukrainian air defense brigades.",
-     "Monitoring Russian naval movements and intelligence recovery operations in the Mediterranean following the Benghazi incident.",
-     "Developments regarding Poland's operational rollout of the Palantir Maven Smart System (Saturn).",
-     "Further imagery analysis of China's high-speed armed compound helicopter UAV prototype."
+     "Monitor Turkish and Ukrainian official follow-ups on the Fire Point FP-1 crash in Rize Province (flight path, EW interference vs. navigation failure, and Black Sea maritime/energy strike tempo).",
+     "Track Skydagger TOYCA-05 launch-customer disclosures and TOYCA-10 (250 km, 10 kg warhead) flight-test milestones following serial-production entry at 500 units/month.",
+     "Track SpaceX USSF-380 backup launch window opening Nov 29 at 18:26 PST (Nov 30 02:26Z) from Vandenberg SFB for the U.S. Space Force Space Data Network (SDN) backbone."
     ],
     "he": [
-     "מעקב אחר לוחות הזמנים לאינטגרציית מכ״מי Saab Giraffe 1X בחטיבות ההגנה האווירית באוקראינה.",
-     "מעקב אחר תנועות הצי הרוסי ומבצעי חילוץ מודיעיני בים התיכון בעקבות תקרית בנגאזי.",
-     "התפתחויות בנוגע לפריסה המבצעית של פולין למערכת המידע Maven Smart System (סאטורן) של פלנטיר.",
-     "ניתוח תמונות נוסף של אב-טיפוס כטב״ם המסוק המורכב המהיר של סין."
+     "מעקב אחר תגובות רשמיות של טורקיה ואוקראינה להתרסקות הכטב\"ם FP-1 במחוז ריזה (נתיב הטיסה, שיבושי ל\"א או כשל ניווט, וקצב התקיפות בים השחור).",
+     "מעקב אחר חשיפת לקוחות ההשקה של כטב\"ם TOYCA-05 וניסויי הדגם המוגדל TOYCA-10 (טווח 250 ק\"מ, רש\"ק 10 ק\"ג) לאחר המעבר לייצור סדרתי בקצב 500 יחידות בחודש.",
+     "מעקב אחר חלון השיגור החלופי של משימת USSF-380 של SpaceX וחיל החלל האמריקאי מבסיס ונדנברג (נפתח ב-30 בנובמבר 02:26Z) לרשת הנתונים החללית SDN."
     ]
    },
-   "edition_key": "2026-11-29-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
+   "docs": {
+    "en": "https://docs.google.com/document/d/1DtP1Xszr-2Hem-j4ss7Jwp3Ff9szmGawbDAQ9-jcQF4/edit",
+    "he": "https://docs.google.com/document/d/1EGjPOYIsZ0JjjRy1BsXX_dlsRWJ4ecIrf6-fclvu4N8/edit"
+   },
+   "pdf_ids": {
+    "Defense_Tech_Digest_2026-11-29_evening_AGY_EN.pdf": "1tV7B1RNCBvszD4mm6pBo2LaFqnIVhDQX",
+    "Defense_Tech_Digest_2026-11-29_evening_AGY_HE.pdf": "1kQJAWSn9Szaz2Mjf9XO2-5hN4_9Wl1he",
+    "Defense_Team_Brief_2026-11-29_evening_AGY_EN.pdf": "1WEjVBqn9ZKTQGxH4MSSgkomjlsUBW-ty",
+    "Defense_Team_Brief_2026-11-29_evening_AGY_HE.pdf": "1IYEdpQeLwFFcfu-bxcwC8ves26Lj-JWQ"
    },
    "photos": {
-    "A1": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
-     "caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
-     "credit_en": "Photo: Saab",
-     "credit_he": "תמונה: סאאב",
-     "local_src": "img/2026-11-29-1700/A1.jpg"
-    },
     "A2": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
-     "caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
-     "credit_en": "Photo: ZŤS Špeciál",
-     "credit_he": "תמונה: ZŤS Špeciál",
-     "local_src": "img/2026-11-29-1700/A2.jpg"
+     "file": "A2.jpg",
+     "url": "https://militarnyi.com/en/news/pakistan-sends-troops-to-saudi-arabia-to-strengthen-kingdom-s-defense/",
+     "outlet": "Militarnyi",
+     "caption_en": "Pakistani military contingent at a send-off ceremony in Rawalpindi on November 28, 2026 prior to deployment to Saudi Arabia.",
+     "caption_he": "חיילי הכוח הפקיסטני בטקס השיגור ברוואלפינדי ב-28 בנובמבר 2026 לקראת פריסתם בערב הסעודית.",
+     "credit_en": "Photo: Pakistan ISPR, via Militarnyi",
+     "credit_he": "צילום: דובר צבא פקיסטן (ISPR), דרך Militarnyi",
+     "local_src": "img/2026-11-29-evening/A2.jpg"
     },
     "B1": {
-     "url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
-     "outlet": "X / RupprechtDeino",
-     "caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
-     "caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
-     "credit_en": "Photo: via X / RupprechtDeino",
-     "credit_he": "תמונה: דרך X / RupprechtDeino",
-     "local_src": "img/2026-11-29-1700/B1.jpg"
+     "file": "B1.jpg",
+     "url": "https://clashreport.com/defense/articles/skydagger-toyca-05-serial-production-8qy5fu5avt",
+     "outlet": "Clash Report",
+     "caption_en": "Technicians assemble TOYCA-05 fixed-wing kamikaze drone airframes on Skydagger's serial-production floor in Türkiye.",
+     "caption_he": "טכנאים מרכיבים שלדות כטב\"ם מתאבד TOYCA-05 בקו הייצור הסדרתי של Skydagger בטורקיה.",
+     "credit_en": "Photo: Skydagger video frame, via Clash Report",
+     "credit_he": "צילום: פריים מסרטון Skydagger, דרך Clash Report",
+     "local_src": "img/2026-11-29-evening/B1.jpg"
+    },
+    "B2": {
+     "file": "B2.jpg",
+     "url": "https://turdef.com/article/antidot-2es-esm-pod-is-operational-in-five-countries",
+     "outlet": "TurDef",
+     "caption_en": "ASELSAN ANTIDOT 2ES wideband electronic support measure pod mounted beneath a UAV wing pylon.",
+     "caption_he": "פוד התמיכה האלקטרונית ANTIDOT 2ES של ASELSAN מותקן על מתלה כנף של כטב\"ם.",
+     "credit_en": "Photo: ASELSAN, via TurDef",
+     "credit_he": "צילום: ASELSAN, דרך TurDef",
+     "local_src": "img/2026-11-29-evening/B2.jpg"
     },
     "C1": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
-     "caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
-     "credit_en": "Photo: Sevmash",
-     "credit_he": "תמונה: סבמאש",
-     "local_src": "img/2026-11-29-1700/C1.jpg"
+     "file": "C1.jpg",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065241/",
+     "outlet": "Ukrainska Pravda",
+     "caption_en": "Wreckage of the crashed Fire Point FP-1 long-range drone recovered in Rize Province, Türkiye, showing Ukrainian technical stencil markings.",
+     "caption_he": "שברי הכטב\"ם האוקראיני Fire Point FP-1 שאותרו במחוז ריזה בטורקיה, ובהם כיתוב טכני באוקראינית.",
+     "credit_en": "Photo: Hürriyet, via Ukrainska Pravda",
+     "credit_he": "צילום: Hürriyet, דרך Ukrainska Pravda",
+     "local_src": "img/2026-11-29-evening/C1.jpg"
     },
-    "D1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
-     "caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
-     "credit_en": "Photo: Palantir Technologies",
-     "credit_he": "תמונה: פלנטיר טכנולוגיות",
-     "local_src": "img/2026-11-29-1700/D1.jpg"
-    },
-    "A3": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Gobi counter-drone system deployed for French forces.",
-     "caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
-     "credit_en": "Photo: Harmattan AI",
-     "credit_he": "תמונה: הארמאטן AI",
-     "local_src": "img/2026-11-29-1700/A3.jpg"
-    },
-    "D2": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
-     "caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
-     "credit_en": "Photo: H.I. Sutton / Naval News",
-     "credit_he": "תמונה: H.I. Sutton / Naval News",
-     "local_src": "img/2026-11-29-1700/D2.jpg"
+    "C2": {
+     "file": "C2.jpg",
+     "url": "https://militarnyi.com/en/news/russia-delivers-export-t-90s-tanks-to-myanmar/",
+     "outlet": "Militarnyi",
+     "caption_en": "Export T-90S main battle tanks lined up with Myanmar Army crews in a November 2026 Zvezda broadcast.",
+     "caption_he": "טנקי מערכה T-90S בגרסת ייצוא וצוותי שריון של צבא מיאנמר בשידור Zvezda מנובמבר 2026.",
+     "credit_en": "Photo: Zvezda TV, via Militarnyi",
+     "credit_he": "צילום: ערוץ Zvezda, דרך Militarnyi",
+     "local_src": "img/2026-11-29-evening/C2.jpg"
     }
    }
   },
