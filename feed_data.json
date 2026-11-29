@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-29-evening",
+ "updated_at": "2026-11-30-0000",
  "dates": [
+  "2026-11-30-0000",
   "2026-11-29-2200",
   "2026-11-29-evening",
   "2026-11-29-1700",
@@ -275,6 +276,468 @@
   }
  ],
  "digests": {
+  "2026-11-30-0000": {
+   "date": "2026-11-30",
+   "slot": "0000",
+   "wstart": "2026-11-29T21:46:00Z",
+   "wend": "2026-11-29T22:45:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Space Force transfers over USD 80 million to upgrade Virginia's Wallops spaceport under a 10-year infrastructure enhancement agreement.",
+      "Ukraine military intelligence reports that the third orbital launch for Russia's Starlink rival, Rassvet, has been canceled or postponed.",
+      "Dutch F-35As and Finnish F/A-18 Hornets train together at Rissala Air Base during joint tactical exercise Protective Fence 26."
+     ],
+     "he": [
+      "חיל החלל של ארה״ב העביר למעלה מ-80 מיליון USD לשדרוג נמל החלל וולופס בווירג'יניה במסגרת הסכם תשתית ל-10 שנים.",
+      "מודיעין הצבא האוקראיני מדווח כי השיגור השלישי לחלל של מערכת רסבט הרוסית, המתחרה ב-Starlink, בוטל או נדחה.",
+      "מטוסי F-35A הולנדיים ו-F/A-18 הורנט פיניים התאמנו יחד בבסיס האוויר ריסאלה במסגרת תרגיל הגנה אווירית משותף Protective Fence 26."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space Launch Infrastructure",
+     "typeHe": "תשתית שיגור לחלל",
+     "h": {
+      "en": "U.S. Space Force Transfers Over USD 80 Million to Upgrade Virginia Wallops Spaceport",
+      "״ + ״he": "חיל החלל של ארה״ב מעביר מעל 80 מיליון USD לשדרוג נמל החלל וולופס בווירג'יניה",
+      "he": "U.S. Space Force Transfers Over USD 80 Million to Upgrade Virginia Wallops Spaceport"
+     },
+     "s": {
+      "en": "The U.S. Space Force has transferred more than USD 80 million to the Virginia Spaceport Authority to upgrade the Mid-Atlantic Regional Spaceport. The funding is part of a 10-year strategic agreement to expand domestic launch capabilities.",
+      "״ + ״he": "חיל החלל של ארה״ב העביר למעלה מ-80 מיליון USD לרשות נמל החלל של ווירג'יניה לשדרוג נמל החלל האזורי של המפרץ התיכון. המימון הוא חלק מהסכם אסטרטגי ל-10 שנים להרחבת יכולות השיגור המקומיות.",
+      "he": "The U.S. Space Force has transferred more than USD 80 million to the Virginia Spaceport Authority to upgrade the Mid-Atlantic Regional Spaceport. The funding is part of a 10-year strategic agreement to expand domestic launch capabilities."
+     },
+     "what": {
+      "en": "The U.S. Space Force executed a financial transfer exceeding USD 80 million directed toward the Virginia Spaceport Authority. These funds will modernize launch pads, telemetry tracking, and ground infrastructure at Wallops Island to support increased cadence for national security payloads.",
+      "״ + ״he": "חיל החלל האמריקאי ביצע העברה כספית העולה על 80 מיליון USD המיועדת לרשות נמל החלל של ווירג'יניה. כספים אלו ישדרגו את כן השיגור, מערכות המעקב הטלמטריות ותשתיות הקרקע באי וולופס כדי לתמוך בקצב שיגורים מוגבר עבור מטענים ביטחוניים.",
+      "he": "The U.S. Space Force executed a financial transfer exceeding USD 80 million directed toward the Virginia Spaceport Authority. These funds will modernize launch pads, telemetry tracking, and ground infrastructure at Wallops Island to support increased cadence for national security payloads."
+     },
+     "figs": {
+      "seller": "Virginia Spaceport Authority",
+      "buyer": "U.S. Space Force",
+      "item": "Spaceport Infrastructure Upgrade",
+      "val": "USD 80M+",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Virginia Spaceport Authority · buyer: U.S. Space Force · item: Spaceport Infrastructure Upgrade · val: USD 80M+ · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Virginia Spaceport Authority · buyer: U.S. Space Force · item: Spaceport Infrastructure Upgrade · val: USD 80M+ · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Enhancing domestic spaceport resilience directly addresses growing national security launch demands and reduces single-point-of-failure vulnerabilities in U.S. orbital access.",
+      "״ + ״he": "שיפור חוסן נמל החלל המקומי מענה ישירות לדרישות ההולכות וגדלות לשיגורים ביטחוניים ומפחית את פגיעות נקודות הכשל הבודדות בגישה למסלול סביב כדור הארץ.",
+      "he": "Enhancing domestic spaceport resilience directly addresses growing national security launch demands and reduces single-point-of-failure vulnerabilities in U.S. orbital access."
+     },
+     "israel": {
+      "en": "Strengthens allied space domain awareness infrastructure, indirectly benefiting shared intelligence capabilities and resilient satellite communications.",
+      "״ + ״he": "מחזק את תשתית המודעות לתחום החלל של בעלות הברית, ומשפיע בעקיפין על יכולות מודיעין משותפות ותקשורת לוויינית עמידה.",
+      "he": "Strengthens allied space domain awareness infrastructure, indirectly benefiting shared intelligence capabilities and resilient satellite communications."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-space-force-says-it-transferred-more-than-80-million-to-upgrade-virginias-wallops-spaceport-under-a-10-year-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 37.9386,
+      "lng": -75.4578,
+      "label_en": "Wallops Island, Virginia, USA",
+      "label_he": "אי וולופס, וווירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "תשתית שיגור נמל החלל האזורי",
+       "manufacturer": "Virginia Spaceport Authority",
+       "country": "USA",
+       "category_en": "Space Launch Facility",
+       "category_he": "מתקן שיגור לחלל",
+       "specs_en": "Multi-pad orbital launch complex supporting medium and heavy lift vehicles.",
+       "specs_he": "מתקן שיגור מסלולי הכולל מספר כני שיגור לכלי רכב בינוניים וכבדים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/wallops-spaceport.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "photo_caption_en": "Wallops Island launch facilities undergoing modernization.",
+     "photo_caption_he": "מתקני השיגור באי וולופס עוברים מודרניזציה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Satellite Communications",
+     "typeHe": "תקשורת לוויינית",
+     "h": {
+      "en": "Ukraine Military Intelligence Reports Cancellation of Russia Rassvet Satellite Launch",
+      "״ + ״he": "המודיעין הצבאי באוקראינה מדווח על ביטול שיגור לווייני רסבט של רוסיה",
+      "he": "Ukraine Military Intelligence Reports Cancellation of Russia Rassvet Satellite Launch"
+     },
+     "s": {
+      "en": "Ukraine's military intelligence agency states that the third launch for Russia's Starlink rival, Rassvet, was canceled or postponed. Russia currently has 30 Rassvet satellites in orbit, falling short of its 47-to-48 end-of-2026 goal.",
+      "״ + ״he": "סוכנות המודיעין הצבאי של אוקראינה מדווחת כי השיגור השלישי למערכת רסבט הרוסית, המתחרה ב-Starlink, בוטל או נדחה. לרוסיה יש כיום 30 לווייני רסבט במסלול, מתחת ליעד של 47 עד 48 לסוף 2026.",
+      "he": "Ukraine's military intelligence agency states that the third launch for Russia's Starlink rival, Rassvet, was canceled or postponed. Russia currently has 30 Rassvet satellites in orbit, falling short of its 47-to-48 end-of-2026 goal."
+     },
+     "what": {
+      "en": "According to Ukrainian military intelligence assessments released on November 29, operational bottlenecks and component shortfalls have disrupted the deployment schedule of Russia's low-Earth orbit satellite constellation Rassvet, designed to rival commercial broadband networks.",
+      "״ + ״he": "על פי הערכות המודיעין הצבאי האוקראיני שפורסמו ב-29 בנובמבר, צווארי בקבוק תפעוליים ומחסור ברכיבים שיבשו את לוח הזמנים לפריסת רשת הלוויינים במסלול נמוך של רוסיה, רסבט, שנועדה להתחרות ברשתות פס רחב מסחריות.",
+      "he": "According to Ukrainian military intelligence assessments released on November 29, operational bottlenecks and component shortfalls have disrupted the deployment schedule of Russia's low-Earth orbit satellite constellation Rassvet, designed to rival commercial broadband networks."
+     },
+     "figs": {
+      "seller": "Russian State Space Corporation",
+      "buyer": "Russian Aerospace Forces",
+      "item": "Rassvet Satellite Constellation",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Russian State Space Corporation · buyer: Russian Aerospace Forces · item: Rassvet Satellite Constellation · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Russian State Space Corporation · buyer: Russian Aerospace Forces · item: Rassvet Satellite Constellation · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Delays in military-grade communication satellite deployment constrain Russian tactical command and control resilience in extended conflict scenarios.",
+      "״ + ״he": "עיכובים בפריסת לווייני תקשורת צבאיים מגבילים את עמידות הפיקוד והשליטה הטקטיים של רוסיה בתרחישי עימות ממושכים.",
+      "he": "Delays in military-grade communication satellite deployment constrain Russian tactical command and control resilience in extended conflict scenarios."
+     },
+     "israel": {
+      "en": "Demonstrates the vulnerability of strategic adversary satellite constellations to industrial base disruptions and sanctions.",
+      "״ + ״he": "ממחיש את פגיעותן של קונסטלציות לוויינים אסטרטגיות של יריבים להפרעות בבסיס התעשייתי ולסנקציות.",
+      "he": "Demonstrates the vulnerability of strategic adversary satellite constellations to industrial base disruptions and sanctions."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraines-military-intelligence-says-third-launch-for-russias-starlink-rival-rassvet-was-canceled-or-postponed/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Rassvet LEO Satellite Constellation",
+       "name_he": "קונסטלציית לווייני רסבט",
+       "manufacturer": "Roscosmos",
+       "country": "Russia",
+       "category_en": "Communications Satellite Constellation",
+       "category_he": "קונסטלציית לווייני תקשורת",
+       "specs_en": "לווייני תקשורת רחבי סרט במסלול כדור ארץ נמוך."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/rassvet-satellite.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "photo_caption_en": "Conceptual render of Russian LEO satellite communication network.",
+     "photo_caption_he": "הדמיה קונספטואלית של רשת תקשורת הלוויינים הרוסית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Tactical Aviation Training",
+     "typeHe": "אימון תעופה טקטי",
+     "h": {
+      "en": "Dutch F-35As and Finnish F/A-18 Hornets Train Together During Protective Fence 26",
+      "״ + ״he": "מטוסי F-35A הולנדיים ו-F/A-18 הורנט פיניים מתאמנים יחד בתרגיל Protective Fence 26",
+      "he": "Dutch F-35As and Finnish F/A-18 Hornets Train Together During Protective Fence 26"
+     },
+     "s": {
+      "en": "Dutch F-35A Lightning II fighters trained alongside Finnish F/A-18 Hornets at Rissala Air Base during exercise Protective Fence 26. The drills provided Finland with practical integration experience ahead of operating fifth-generation fighters.",
+      "״ + ״he": "מטוסי F-35A Lightning II הולנדיים התאמנו לצד מטוסי F/A-18 הורנט פיניים בבסיס האוויר ריסאלה במסגרת תרגיל Protective Fence 26. האימונים סיפקו לפינלנד ניסיון אינטגרציה מעשי לקראת הפעלת מטוסי קרב מהדור החמישי.",
+      "he": "Dutch F-35A Lightning II fighters trained alongside Finnish F/A-18 Hornets at Rissala Air Base during exercise Protective Fence 26. The drills provided Finland with practical integration experience ahead of operating fifth-generation fighters."
+     },
+     "what": {
+      "en": "During exercise Protective Fence 26 at Rissala Air Base, Royal Netherlands Air Force F-35As integrated tactical maneuvers and data-sharing protocols with Finnish Air Force F/A-18 Hornets, reinforcing interoperability across NATO's northern flank.",
+      "״ + ״he": "במהלך תרגיל Protective Fence 26 בבסיס האוויר ריסאלה, מטוסי F-35A של חיל האוויר המלכותי ההולנדי שילבו תמרונים טקטיים ופרוטוקולים לשיתוף נתונים עם מטוסי F/A-18 הורנט של חיל האוויר הפיני, תוך חיזוק תאימות המערכות באגף הצפוני של נאט״ו.",
+      "he": "During exercise Protective Fence 26 at Rissala Air Base, Royal Netherlands Air Force F-35As integrated tactical maneuvers and data-sharing protocols with Finnish Air Force F/A-18 Hornets, reinforcing interoperability across NATO's northern flank."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Boeing",
+      "buyer": "Finland / Netherlands Air Forces",
+      "item": "Bilateral Air Combat Integration Exercise",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Lockheed Martin / Boeing · buyer: Finland / Netherlands Air Forces · item: Bilateral Air Combat Integration Exercise · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Lockheed Martin / Boeing · buyer: Finland / Netherlands Air Forces · item: Bilateral Air Combat Integration Exercise · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Seamless integration between legacy fourth-generation and advanced fifth-generation fighters is vital for allied air defense deterrence along European borders.",
+      "״ + ״he": "אינטגרציה חלקה בין מטוסי דור רביעי מדור קודם למטוסי דור חמישי מתקדמים חיונית להרתעת הגנה אווירית בריתית לאורך גבולות אירופה.",
+      "he": "Seamless integration between legacy fourth-generation and advanced fifth-generation fighters is vital for allied air defense deterrence along European borders."
+     },
+     "israel": {
+      "en": "Highlights multi-national F-35 operational doctrine sharing, mirroring advanced tactical integration methods used by the Israeli Air Force.",
+      "״ + ״he": "מבליט שיתוף דוקטרינת הפעלה רב-לאומית של F-35, המשקף שיטות אינטגרציה טקטיות מתקדמות המשמשות את חיל האוויר הישראלי.",
+      "he": "Highlights multi-national F-35 operational doctrine sharing, mirroring advanced tactical integration methods used by the Israeli Air Force."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/dutch-f-35as-and-finnish-f-a-18-hornets-trained-together-at-rissala-air-base-during-protective-fence-26/"
+      }
+     ],
+     "geo": {
+      "lat": 63.0078,
+      "lng": 27.7961,
+      "label_en": "Rissala Air Base, Kuopio, Finland",
+      "label_he": "בסיס האוויר ריסאלה, קואופיו, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Fifth-Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי",
+       "specs_en": "מטוס קרב רב-משימתי חד-מושבי וחמקן עם היתוך חיישנים מתקדם."
+      },
+      {
+       "name_en": "F/A-18 הורנט",
+       "manufacturer": "McDonnell Douglas",
+       "country": "USA",
+       "category_en": "Fourth-Generation Multirole Fighter",
+       "category_he": "מטוס קרב רב-משימתי דור רביעי",
+       "specs_en": "מטוס קרב רב-משימתי דו-מנועי על-קולי בעל יכולת הפעלה מנושאת מטוסים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/f35-fa18-finland.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "photo_caption_en": "Dutch F-35A and Finnish F/A-18 aircraft parked at Rissala Air Base.",
+     "photo_caption_he": "מטוסי F-35A הולנדיים ו-F/A-18 פיניים חונים בבסיס האוויר ריסאלה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Missile Launcher Production",
+     "typeHe": "ייצור משגרי טילים",
+     "h": {
+      "en": "Lockheed Martin Invests USD 2 Million to Expand ExLS Launcher Production in Ottawa",
+      "״ + ״he": "לוקהיד מרטין משקיעה 2 מיליון USD להרחבת ייצור משגרי ExLS באוטווה",
+      "he": "Lockheed Martin Invests USD 2 Million to Expand ExLS Launcher Production in Ottawa"
+     },
+     "s": {
+      "en": "Lockheed Martin Canada is investing USD 2 million to add production of its Extensible Launching System (ExLS) at its Kanata facility in Ottawa, supporting upcoming export deliveries to Poland.",
+      "״ + ״he": "לוקהיד מרטין קנדה משקיעה 2 מיליון USD להוספת קו ייצור למערכת השיגור ההרחבה (ExLS) במתקן שלה בקנאטה שבאוטווה, במטרה לתמוך במשלוחי יצוא עתידיים לפולין.",
+      "he": "Lockheed Martin Canada is investing USD 2 million to add production of its Extensible Launching System (ExLS) at its Kanata facility in Ottawa, supporting upcoming export deliveries to Poland."
+     },
+     "what": {
+      "en": "Lockheed Martin Canada announced a USD 2 million capital injection into its Ottawa-Kanata facility on November 29 to establish localized assembly lines for the Extensible Launching System (ExLS), specifically bolstering supply chains for Polish naval and land defense modernization programs.",
+      "״ + ״he": "לוקהיד מרטין קנדה הודיעה ב-29 בנובמבר על הזרמת הון בסך 2 מיליון USD למתקן שלה באוטווה-קנאטה לשם הקמת קווי הרכבה מקומיים למערכת השיגור ExLS, תוך חיזוק שרשראות אספקה עבור תוכניות המודרניזציה של ההגנה הימית והיבשתית בפולין.",
+      "he": "Lockheed Martin Canada announced a USD 2 million capital injection into its Ottawa-Kanata facility on November 29 to establish localized assembly lines for the Extensible Launching System (ExLS), specifically bolstering supply chains for Polish naval and land defense modernization programs."
+     },
+     "figs": {
+      "seller": "Lockheed Martin Canada",
+      "buyer": "Polish Armed Forces / Export",
+      "item": "ExLS Launcher Production Facility",
+      "val": "USD 2M",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Lockheed Martin Canada · buyer: Polish Armed Forces / Export · item: ExLS Launcher Production Facility · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Lockheed Martin Canada · buyer: Polish Armed Forces / Export · item: ExLS Launcher Production Facility · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Expanding localized manufacturing nodes for vertical launch systems mitigates transatlantic supply chain bottlenecks and ensures timely fulfillment for allied orders.",
+      "״ + ״he": "הרחבת מוקדי ייצור מקומיים למערכות שיגור אנכי ממתנת את צווארי הבקבוק בשרשרת האספקה הטרנס-אטלנטית ומבטיחה אספקה בזמן להזמנות בעלות הברית.",
+      "he": "Expanding localized manufacturing nodes for vertical launch systems mitigates transatlantic supply chain bottlenecks and ensures timely fulfillment for allied orders."
+     },
+     "israel": {
+      "en": "Reflects global defense supplier adaptation strategies to meet surging Eastern European missile defense and launcher demands.",
+      "״ + ״he": "משקף אסטרטגיות הסתגלות של ספקי ביטחון גלובליים לעמידה בביקושים הגוברים להגנה אווירית ולמשגרים במזרח אירופה.",
+      "he": "Reflects global defense supplier adaptation strategies to meet surging Eastern European missile defense and launcher demands."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
+      }
+     ],
+     "geo": {
+      "lat": 45.3423,
+      "lng": -75.9015,
+      "label_en": "Kanata, Ottawa, Canada",
+      "label_he": "קנאטה, אוטווה, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "מערכת שיגור ExLS",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA / Canada",
+       "category_en": "Vertical Missile Launcher",
+       "category_he": "משגר טילים אנכי",
+       "specs_en": "מערכת שיגור אנכית מודולרית התואמת למגוון סוגי טילים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/lockheed-exls-launcher.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "photo_caption_en": "Lockheed Martin facility line prepared for ExLS launcher expansion.",
+     "photo_caption_he": "קו מתקני לוקהיד מרטין הערוך להרחבת משגרי ExLS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Logistics Automation",
+     "typeHe": "אוטומציה לוגיסטית ימית",
+     "h": {
+      "en": "U.S. Navy Evaluates DeckRunner Robotic Pallet for Autonomous Shipboard Cargo Handling",
+      "״ + ״he": "הצי האמריקאי מעריך את המשטח הרובוטי DeckRunner לטיפול אוטונומי במטענים באניות",
+      "he": "U.S. Navy Evaluates DeckRunner Robotic Pallet for Autonomous Shipboard Cargo Handling"
+     },
+     "s": {
+      "en": "Vael Defense demonstrated its DeckRunner robotic pallet on the aircraft elevator of the USS Midway Museum in San Diego. The evaluation is part of U.S. Navy technology exercises assessing autonomous cargo movement for ships and shore sites.",
+      "״ + ״he": "חברת Vael Defense הדגימה את המשטח הרובוטי DeckRunner על מעלית המטוסים של מוזיאון נושאת המטוסים USS Midway בסן דייגו. ההערכה היא חלק מתרגילי הטכנולוגיה של הצי האמריקאי המעריכים העברת מטענים אוטונומית לאניות ואתרים חופיים.",
+      "he": "Vael Defense demonstrated its DeckRunner robotic pallet on the aircraft elevator of the USS Midway Museum in San Diego. The evaluation is part of U.S. Navy technology exercises assessing autonomous cargo movement for ships and shore sites."
+     },
+     "what": {
+      "en": "During recent technology evaluations, Arizona-based Vael Defense operated its DeckRunner autonomous robotic pallet around stacked cargo on a museum flight deck, testing heavy material handling capabilities in constrained maritime environments without direct human labor.",
+      "״ + ״he": "במהלך הערכות טכנולוגיות לאחרונות, הפעילה חברת Vael Defense מאריזונה את המשטח הרובוטי האוטונומי DeckRunner סביב מטענים ערומים על סיפון טיסה מוזיאוני, ובחנה יכולות טיפול בחומרים כבדים בסביבות ימיות מוגבלות ללא התערבות אנושית ישירה.",
+      "he": "During recent technology evaluations, Arizona-based Vael Defense operated its DeckRunner autonomous robotic pallet around stacked cargo on a museum flight deck, testing heavy material handling capabilities in constrained maritime environments without direct human labor."
+     },
+     "figs": {
+      "seller": "Vael Defense",
+      "buyer": "U.S. Navy",
+      "item": "DeckRunner Robotic Cargo Pallet Evaluation",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Vael Defense · buyer: U.S. Navy · item: DeckRunner Robotic Cargo Pallet Evaluation · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Vael Defense · buyer: U.S. Navy · item: DeckRunner Robotic Cargo Pallet Evaluation · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Automating shipboard logistics reduces crew exposure to hazards during underway replenishments and increases operational turnaround speed.",
+      "״ + ״he": "אוטומציה של הלוגיסטיקה הסיפונית מפחיתה את חשיפת הצוות לסכנות במהלך רענון בלב ים ומגבירה את מהירות המחזור התפעולי.",
+      "he": "Automating shipboard logistics reduces crew exposure to hazards during underway replenishments and increases operational turnaround speed."
+     },
+     "israel": {
+      "en": "Directly aligns with Israeli Navy initiatives to incorporate autonomous systems for logistics and resupply in contested maritime theatres.",
+      "״ + ״he": "מתיישב ישירות עם יוזמות זירות הים של חיל הים הישראלי לשילוב מערכות אוטונומיות ללוגיסטיקה ואספקה מחדש בזירות ימיות מאוימות.",
+      "he": "Directly aligns with Israeli Navy initiatives to incorporate autonomous systems for logistics and resupply in contested maritime theatres."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-navy-evaluates-robot-pallet-for-moving-cargo-on-ships/"
+      }
+     ],
+     "geo": {
+      "lat": 32.7157,
+      "lng": -117.1742,
+      "label_en": "USS Midway Museum, San Diego, USA",
+      "label_he": "מוזיאון USS Midway, סן דייגו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "משטח רובוטי DeckRunner",
+       "manufacturer": "Vael Defense",
+       "country": "USA",
+       "category_en": "Autonomous Cargo Handling UGV",
+       "category_he": "כלי רכב יבשתי בלתי מאויש לטיפול במטענים",
+       "specs_en": "משטח רובוטי אוטונומי בעל מטען כבד המיועד לסיפונים ימיים צפופים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/deckrunner-pallet.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog via Vael Defense",
+     "photo_credit_he": "תמונה: דיפנס בלוג דרך וייל דיפנס",
+     "photo_caption_en": "DeckRunner robotic pallet navigating cargo on flight elevator.",
+     "photo_caption_he": "המשטח הרובוטי DeckRunner מנווט מטענים על מעלית הטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted.",
+     "Country focus verification completed for window."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה.",
+     "אימות מיקוד מדינות הושלם עבור החלון."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further U.S. Space Force infrastructure expansions across regional spaceports.",
+     "Track updates on Russia's Rassvet satellite constellation deployment milestones.",
+     "Observe NATO northern flank fighter integration exercises between F-35 and legacy platforms.",
+     "Evaluate deployment progress of Lockheed Martin ExLS launcher manufacturing in Canada."
+    ],
+    "he": [
+     "מעקב אחר הרחבות נוספות של תשתיות חיל החלל האמריקאי בנמלי חלל אזוריים.",
+     "מעקב אחר עדכונים על אבני הדרך בפריסת קונסטלציית הלוויינים רסבט של רוסיה.",
+     "בחינת תרגילי אינטגרציית מטוסי קרב באגף הצפוני של נאט״ו בין F-35 לפלטפורמות מדור קודם.",
+     "הערכת התקדמות הפריסה של ייצור משגרי ExLS של לוקהיד מרטין בקנדה."
+    ]
+   },
+   "edition_key": "2026-11-30-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-11-29-2200": {
    "date": "2026-11-29",
    "slot": "2200",
