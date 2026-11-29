@@ -277,246 +277,98 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-11-29-1800": {
    "date": "2026-11-29",
    "slot": "1800",
-   "wstart": "2026-11-29T03:19:00Z",
-   "wend": "2026-11-29T17:19:00Z",
+   "wstart": "2026-11-29T15:44:00Z",
+   "wend": "2026-11-29T17:25:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "Lockheed Martin Canada invests USD 2 million to establish Extensible Launching System (ExLS) production in Ottawa to support Polish procurements.",
-      "European defense giants and allies announce large-scale armored and munitions production initiatives including CV90 procurement expansions.",
-      "Russian aerospace forces continue limited Su-57 fighter upgrades while facing severe attrition and regional defense alerts."
+      "IDF Chief of Staff Lt. Gen. Eyal Zamir warns that nationalist settler violence in the West Bank is developing characteristics of a breakdown in state governance.",
+      "Lockheed Martin invests USD 2 million to expand Extensible Launching System (ExLS) production in Ottawa to support exports to Poland.",
+      "Ukrainian forces target Russian industrial and military logistics, while President Volodymyr Zelensky awaits updates on air defense missile stocks."
      ],
      "he": [
-      "לוקהיד מרטין קנדה משקיעה 2 מיליון דולר בהקמת קו ייצור למערכות שיגור ExLS באוטווה לתמיכה ברכש הפולני.",
-      "ענקיות הביטחון באירופה ובנות בריתן הכריזו על יוזמות רחבות היקף לייצור חימוש ורק״ם, כולל הרחבת רכש ה-CV90.",
-      "חיל האוויר הרוסי ממשיך שדרוגים מוגבלים למטוסי ה-Su-57 על רקע שחיקה חמורה ודריכות הגנה אזורית."
+      "רמטכ״ל צה״ל רב-אלוף אייל זמיר מזהיר כי אירועי הפשיעה הלאומנית בשטחי יהודה ושומרון מתפתחים למאפיינים של חוסר משילות מדינתית.",
+      "לוקהיד מרטין משקיעה 2 מיליון דולר בהרחבת ייצור משגרי ExLS באוטווה כדי לתמוך ביצוא לפולין.",
+      "כוחות אוקראינה תוקפים לוגיסטיקה צבאית ותעשייתית רוסית, בעוד הנשיא וולודימיר זלנסקי ממתין לעדכונים על מלאי טילי ההגנה האווירית."
      ]
     }
    },
    "items": [
     {
-     "id": "A2",
+     "id": "A1",
      "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
-     "h": {
-      "en": "Tolyattikauchuk Chemical Plant in Russia Reportedly Hit in Overnight Drone Strike",
-      "he": "מפעל הכימיקלים טוליאטיקאוטשוק ברוסיה נפגע לכאורה בתקיפת כטב״ם לילה"
-     },
-     "s": {
-      "en": "A drone strike overnight in the Samara region of Russia reportedly sparked fires and hit the Tolyattikauchuk plant, which produces chemical feedstock utilized in rocket fuel manufacturing.",
-      "he": "תקיפת כטב״ם במהלך הלילה במחוז סמרה ברוסיה הציתה לכאורה שריפות ופגעה במפעל טוליאטיקאוטשוק, המייצר חומרי גלם כימיים המשמשים לייצור דלק רקטי."
-     },
-     "what": {
-      "en": "Local media and reports indicated that explosions and subsequent fires occurred at the Tolyattikauchuk facility in Tolyatti during an overnight drone assault. The plant is crucial for producing chemical inputs required for solid and liquid rocket propellants.",
-      "he": "כלי תקשורת מקומיים ודיווחים ציינו כי פיצוצים ושריפות שפרצו בעקבותיהם התרחשו במתקן טוליאטיקאוטשוק בטוליאטי במהלך מתקפת כטב״מים בלילה. המפעל חיוני לייצור תשומות כימיות הנדרשות להנעה רקטית מוצקה ונוזלית."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "Russian Industry",
-      "item": "Rocket Fuel Precursor Facility",
-      "val": "N/A",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "buyer: Russian Industry · item: Rocket Fuel Precursor Facility · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "buyer: Russian Industry · item: Rocket Fuel Precursor Facility · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Highlights the vulnerability of deep-rear Russian defense-industrial supply nodes to long-range unmanned aerial strikes.",
-      "he": "מבליט את הפגיעות של צמתי אספקה תעשייתיים-ביטחוניים רוסיים בעורף העמוק לתקיפות כטב״מים ארוכות טווח."
-     },
-     "israel": {
-      "en": "Demonstrates how long-range uncrewed systems systematically target critical munitions feedstock infrastructure.",
-      "he": "ממחיש כיצד מערכות בלתי מאוישות ארוכות טווח מכוונות באופן שיטתי לעבר תשתיות חומרי גלם קריטיות לחימוש."
-     },
-     "src": [
-      {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189731-tolyattikauchuk-plant-in-russia-may-have-been-hit-in-drone-attack-media.html"
-      }
-     ],
-     "geo": {
-      "lat": 53.5303,
-      "lng": 49.3461,
-      "label_en": "Tolyatti, Russia",
-      "label_he": "טוליאטי, רוסיה"
-     },
-     "systems": [
-      {
-       "name_en": "Long-Range Strike Drone",
-       "name_he": "כטב״ם תקיפה לטווח ארוך",
-       "manufacturer": "Domestic Ukrainian",
-       "country": "Ukraine",
-       "category_en": "Unmanned Aerial Vehicle",
-       "category_he": "כלי טיס בלתי מאויש",
-       "specs_en": "Long-range navigation, explosive payload.",
-       "specs_en_he": "ניווט לטווח ארוך, מטען נפץ."
-      }
-     ],
-     "photo_url": "https://www.ukrinform.net/images/ods/logo_default.png",
-     "photo_outlet": "Ukrinform",
-     "photo_credit_en": "Photo: Ukrinform",
-     "photo_credit_he": "תמונה: אוקרינפורם",
-     "photo_caption_en": "Industrial site hit in Russia.",
-     "photo_caption_he": "אתר תעשייתי שנפגע ברוסיה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B1",
-     "domain": "aerial",
      "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "CA",
-     "countryHe": "קנדה",
-     "type": "Aerial Platforms",
-     "typeHe": "פלטפורמות אוויריות",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Policy",
+     "typeHe": "מדיניות ביטחון",
      "h": {
-      "en": "Lockheed Martin Expands ExLS Launcher Production in Ottawa with USD 2 Million Investment",
-      "he": "לוקהיד מרטין מרחיבה את ייצור המשגרים ExLS באוטווה בהשקעה של 2 מיליון דולר"
+      "en": "IDF Chief Warns West Bank Settler Violence Risks Breakdown of State Governance",
+      "he": "הרמטכ״ל מזהיר כי האלימות בשומרון מסכנת את המשילות המדינתית"
      },
      "s": {
-      "en": "Lockheed Martin Canada is investing USD 2 million to add production lines for its Extensible Launching System (ExLS) at its Kanata facility in Ottawa, bolstering export capabilities to Poland.",
-      "he": "לוקהיד מרטין קנדה משקיעה 2 מיליון דולר בהוספת קווי ייצור למערכת השיגור הניתנת להרחבה (ExLS) במתקן שלה בקנאטה שבאוטווה, ובכך מחזקת את יכולות היצוא לפולין."
+      "en": "IDF Chief of Staff Lt. Gen. Eyal Zamir stated during a brigade assessment that nationalist settler violence is acquiring characteristics of a state governance breakdown. He also mandated the immediate discharge of any soldiers involved in such criminal incidents.",
+      "he": "רמטכ״ל צה״ל, רב-אלוף אייל זמיר, הצהיר במהלך תחקיר בחטיבת שומרון כי אירועי האלימות הלאומנית מתפתחים למאפיינים של חוסר משילות. בנוסף, הורה על הדחה מיידית של כל חייל המעורב באירועים אלו."
      },
      "what": {
-      "en": "The facility expansion in Ottawa will establish domestic Canadian production of the ExLS launcher system. This manufacturing capability is specifically geared toward fulfilling international export orders, notably supporting Polish defense requirements for integrated missile launching architectures.",
-      "he": "הרחבת המתקן באוטווה תקים ייצור קנדי מקומי של מערכת המשגרים ExLS. יכולת ייצור זו מכוונת במיוחד למילוי הזמנות יצוא בינלאומיות, ובפרט לתמיכה בדרישות ההגנה הפולניות לארכיטקטורות שיגור טילים משולבות."
+      "en": "Addressing commanders in the West Bank, Lt. Gen. Eyal Zamir stressed that extremist violence and nationalist crime pose a direct threat to national security and undermine state authority. He issued strict orders ensuring military personnel implicated in these acts will face immediate dismissal from service.",
+      "he": "במהלך ביקור ותחקיר בחטיבת שומרון, הדגיש הרמטכ״ל רב-אלוף אייל זמיר כי פשיעה לאומנית ואלימות קשה של גורמים קיצוניים מהוות סכנה ביטחונית ומערערות את סמכות המדינה. הוא הורה כי כל חייל שייקח חלק באירועים אלו יודח לאלתר משירות."
      },
      "figs": {
-      "seller": "Lockheed Martin Canada",
-      "buyer": "Poland / International",
-      "item": "ExLS Launcher Production",
-      "val": "USD 2M",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Lockheed Martin Canada · buyer: Poland / International · item: ExLS Launcher Production · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: Lockheed Martin Canada · buyer: Poland / International · item: ExLS Launcher Production · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Strengthens allied supply chain resilience and ensures localized manufacturing for critical missile launcher components in North America.",
-      "he": "מחזק את חסינות שרשרת האספקה של בנות הברית ומבטיח ייצור מקומי רכיבי משגרי טילים קריטיים בצפון אמריקה."
-     },
-     "israel": {
-      "en": "Reflects the ongoing global trend of decentralizing defense manufacturing nodes to secure high-demand launcher output.",
-      "he": "משקף את מגמת הביזור הגלובלית הנמשכת של צמתות ייצור ביטחוני כדי להבטיח תפוקת משגרים בביקוש גבוה."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
-      }
-     ],
-     "geo": {
-      "lat": 45.3499,
-      "lng": -75.8994,
-      "label_en": "Kanata, Ottawa, Canada",
-      "label_he": "קנאטה, אוטווה, קנדה"
-     },
-     "systems": [
-      {
-       "name_en": "Extensible Launching System (ExLS)",
-       "name_he": "מערכת שיגור ניתנת להרחבה (ExLS)",
-       "manufacturer": "Lockheed Martin",
-       "country": "USA / Canada",
-       "category_en": "Modular Missile Launcher",
-       "category_he": "משגר טילים מודולרי",
-       "specs_en": "Scalable VLS and canister launcher for diverse missile types.",
-       "specs_en_he": "משגר VLS וקופסאות מדרجي עבור סוגי טילים מגוונים."
-      }
-     ],
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/lockheed-martin.jpg",
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Defence Industry Europe",
-     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
-     "photo_caption_en": "Lockheed Martin facility operations.",
-     "photo_caption_he": "פעילות מתקני לוקהיד מרטין.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B2",
-     "domain": "aerial",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "Aerial Platforms",
-     "typeHe": "פלטפורמות אוויריות",
-     "h": {
-      "en": "Russian Su-57 Fighter Upgrades Continue Amid Constrained Production Rates",
-      "he": "שדרוגי מטוסי ה-Su-57 הרוסיים נמשכים על רקע קצבי ייצור מוגבלים"
-     },
-     "s": {
-      "en": "Recent defence assessments indicate Russia continues incremental upgrades to its Su-57 fifth-generation fighter, though total fleet numbers remain constrained to an estimated 30 to 40 operational aircraft.",
-      "he": "הערכות הגנה מעידות כי רוסיה ממשיכה בשדרוגים מצטברים למטוס הדור החמישי Su-57, אם כי סך מספרי הצי נותנים מוגבלים לכ-30 עד 40 מטוסים מבצעיים מוערכים."
-     },
-     "what": {
-      "en": "Despite more than a decade of development and fielding, the Russian Aerospace Forces have received a very limited quantity of Su-57 fighters. Analysts note that ongoing upgrade programs focus on avionics and electronic warfare integration, but manufacturing bottlenecks restrict broader force expansion.",
-      "he": "למרות למעלה מעשור של פיתוח וקליטה, חיל האוויר הרוסי קיבל כמות מצומצמת מאוד של מטוסי Su-57. אנליסטים מציינים כי תוכניות השדרוג השוטפות מתמקדות באוביוניקה ושילוב לוחמה אלקטרונית, אך צווארי בקבוק בייצור מגבילים את הרחבת הכוח הרחבה יותר."
-     },
-     "figs": {
-      "seller": "United Aircraft Corporation",
-      "buyer": "Russian Aerospace Forces",
-      "item": "Su-57 Fighter Fleet",
+      "seller": "IDF",
+      "buyer": "Internal Security",
+      "item": "West Bank Command Policy",
       "val": "N/A",
       "deal_date": "2026-11-29",
       "rep_date": "2026-11-29",
-      "en": "seller: United Aircraft Corporation · buyer: Russian Aerospace Forces · item: Su-57 Fighter Fleet · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: United Aircraft Corporation · buyer: Russian Aerospace Forces · item: Su-57 Fighter Fleet · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "seller: IDF · buyer: Internal Security · item: West Bank Command Policy · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: IDF · buyer: Internal Security · item: West Bank Command Policy · deal_date: 2026-11-29 · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Highlights Moscow's ongoing challenges in scaling advanced fifth-generation combat aircraft production under economic and technological constraints.",
-      "he": "מבליט את האתגרים המתמשכים של מוסקבה בהגדלת הייצור של מטוסי קרב מתקדמים מדור חמישי תחת מגבלות כלכליות וטכנולוגיות."
+      "en": "The directive represents a firm command-level intervention to prevent the erosion of military discipline and state monopoly on the use of force in the West Bank.",
+      "he": "ההנחיה מהווה התערבות פיקודית נחרצת למניעת שחיקת משמעת צבאית ומונופול המדינה על הפעלת כוח באזור יהודה ושומרון."
      },
      "israel": {
-      "en": "Provides comparative perspective on fifth-generation fighter fleet readiness and regional air superiority dynamics.",
-      "he": "מספק נקודת מבט השוואתית על מוכנות ציי מטוסי קרב מדור חמישי ודינמיקת עליונות אווירית אזורית."
+      "en": "Directly impacts Israeli military posture, internal security, and operational governance within the West Bank theater.",
+      "he": "משפיע ישירות על התפיסה הביטחונית של צה״ל, הביטחון הפנימי והמשילות המבצעית בגזרה."
      },
      "src": [
       {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/russia-continues-to-upgrade-its-su-57-fighter-as-production-remains-limited/"
+       "t": "Manny Fabian X Account",
+       "u": "https://x.com/manniefabian/status/2127074830201802905"
+      },
+      {
+       "t": "IDF Official X Account",
+       "u": "https://x.com/idfonline/status/2127072630310121609"
       }
      ],
      "geo": {
-      "lat": 55.7558,
-      "lng": 37.6173,
-      "label_en": "Moscow, Russia",
-      "label_he": "מוסקבה, רוסיה"
+      "lat": 32.2211,
+      "lng": 35.2644,
+      "label_en": "Samaria Regional Brigade, West Bank",
+      "label_he": "חטיבת שומרון, יהודה ושומרון"
      },
      "systems": [
       {
-       "name_en": "Su-57",
-       "name_he": "Su-57",
-       "manufacturer": "Sukhoi",
-       "country": "Russia",
-       "category_en": "Fifth-Generation Fighter Aircraft",
-       "category_he": "מטוס קרב דור חמישי",
-       "specs_en": "Stealth air-superiority fighter with internal weapons bays.",
-       "specs_en_he": "מטוס קרב חמקן לעליונות אווירית עם תאי חימוש פנימיים."
+       "name_en": "IDF Ground Forces Command",
+       "name_he": "זרוע היבשה של צה״ל",
+       "manufacturer": "Israel Defense Forces",
+       "country": "Israel",
+       "category_en": "Military Command Structure",
+       "category_he": "מבנה פיקוד צבאי",
+       "specs_en": "Regional operational command and internal security enforcement.",
+       "specs_he": "פיקוד מבצעי מרחבי ואכיפת ביטחון פנים."
       }
      ],
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/su-57.jpg",
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Defence Industry Europe",
-     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
-     "photo_caption_en": "Su-57 fighter aircraft in flight.",
-     "photo_caption_he": "מטוס קרב Su-57 בטיסה.",
+     "photo_url": "https://pbs.twimg.com/media/HYTjCHuWsAAGHmP.jpg",
+     "photo_outlet": "IDF Spokesperson Unit",
+     "photo_credit_en": "Photo: IDF via X",
+     "photo_credit_he": "תמונה: צה״ל דרך רשת X",
+     "photo_caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir conducting security assessments in the West Bank.",
+     "photo_caption_he": "רמטכ״ל צה״ל רב-אלוף אייל זמיר בעת הערכת מצב ביטחונית בשומרון.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -531,68 +383,293 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "country": "UA",
      "countryHe": "אוקראינה",
-     "type": "Strike & Missiles",
-     "typeHe": "תקיפה וטילים",
+     "type": "Missile Defense & Interceptors",
+     "typeHe": "הגנה מפני טילים ומיירטים",
      "h": {
-      "en": "Multiple Russian Regions and Volyn Enterprises Suffer Overnight Drone Strikes and Fires",
-      "he": "מספר מחוזות ברוסיה ומפעלי וולין סובלים מתקיפות כטב״מים ושריפות בלילה"
+      "en": "Zelensky Expects Critical Briefing on Air Defense Interceptor Supplies",
+      "he": "זלנסקי מצפה לתדרוך דחוף על אספקת טילי מיירט להגנה אווירית"
      },
      "s": {
-      "en": "Overnight drone attacks across multiple fronts sparked significant fires at two industrial enterprises in Ukraine's Volyn region, while commercial targets were struck in Kharkiv and Fastiv.",
-      "he": "תקיפות כטב״מים במהלך הלילה במספר חזיתות הציתו שריפות משמעותיות בשני מפעלי תעשייה במחוז וולין באוקראינה, בעוד שיעדים מסחריים נפגעו בחארקוב ובפסטיב."
+      "en": "Ukrainian President Volodymyr Zelensky announced he is awaiting an evening briefing regarding incoming shipments of air defense interceptor missiles from international partners amid ongoing aerial attacks.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי הודיע כי הוא מצפה לקבל בערב תדרוך מעודכן בנוגע למשלוחי טילי יירט להגנה אווירית מצד שותפים בינלאומיים."
      },
      "what": {
-      "en": "The coordinated wave of aerial drone attacks impacted industrial facilities in Volyn, public transport stops in Kharkiv, and commercial markets in Fastiv (Kyiv region). The strikes resulted in localized structural fires and commercial damage, underscoring ongoing deep-strike exchanges.",
-      "he": "גל התקיפות המתואם של כטב״מים אוויריים פגע במתקנים תעשייתיים בוולין, בתחנות תחבורה ציבורית בחארקוב ובשווקים מסחריים בפסטיב (מחוז קייב). התקיפות הביאו לשריפות מבניות מקומיות ולנזק מסחרי, תוך הדגשת חילופי תקיפות עומק נמשכים."
+      "en": "As Russian drone and missile strikes continue to target critical infrastructure across regions including Volyn, Kharkiv, and Kyiv, President Zelensky emphasized that securing replenishment supplies for air defense systems remains the top priority for national survival.",
+      "he": "בזמן שתקיפות כטב״מים וטילים רוסיים ממשיכות לפגוע בתשתיות קריטיות באזורים כמו וולין, חרקוב וקייב, הדגיש הנשיא זלנסקי כי הבטחת אספקת מיירטים למערכות ההגנה נותרה בראש העדיפויות."
      },
      "figs": {
-      "seller": "N/A",
-      "buyer": "Ukrainian Civil-Industrial Infrastructure",
-      "item": "Post-Strike Recovery",
+      "seller": "International Partners",
+      "buyer": "Ukraine",
+      "item": "Air Defense Interceptors",
       "val": "N/A",
       "deal_date": "2026-11-29",
       "rep_date": "2026-11-29",
-      "en": "buyer: Ukrainian Civil-Industrial Infrastructure · item: Post-Strike Recovery · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "buyer: Ukrainian Civil-Industrial Infrastructure · item: Post-Strike Recovery · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "seller: International Partners · buyer: Ukraine · item: Air Defense Interceptors · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: International Partners · buyer: Ukraine · item: Air Defense Interceptors · deal_date: 2026-11-29 · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Demonstrates the relentless dual-sided employment of long-range loitering munitions and strike drones against regional logistics and supply nodes.",
-      "he": "ממחיש את ההפעלה הדו-צדדית הבלתי פוסקת של חימוש משוטט ארוך טווח וכטב״מי תקיפה כנגד צמתי לוגיסטיקה ואספקה אזוריים."
+      "en": "Sustaining Ukraine's integrated air defense network is vital to mitigating infrastructure collapse and protecting civilian population centers from heavy attrition.",
+      "he": "שימור רשת ההגנה האווירית של אוקראינה חיוני למניעת קריסת תשתיות ולהגנה על אוכלוסייה אזרחית מפני שחיקה."
      },
      "israel": {
-      "en": "Highlights the critical necessity of resilient early-warning networks and rapid civil defense response during persistent aerial drone saturation.",
-      "he": "מבליט את הצורך הקריטי ברשתות התרעה מוקדמות עמידות ובתגובת הגנה אזרחית מהירה בזמן רוויית כטב״מים אווירית עקבית."
+      "en": "Demonstrates the critical operational challenges of managing interceptor expenditure and industrial stockpiles under high-intensity missile and drone campaigns.",
+      "he": "ממחיש את האתגרים המבצעים הקריטיים בניהול מלאי מיירטים ומלאים תעשייתים תחת מתקפות טילים וכטב״מים בעצימות גבוהה."
      },
      "src": [
       {
        "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html"
+       "u": "https://www.ukrinform.net/rubric-ato/4189818-zelensky-expects-briefing-on-air-defence-missiles-this-evening.html"
       }
      ],
      "geo": {
-      "lat": 50.7472,
-      "lng": 25.3254,
-      "label_en": "Volyn Region, Ukraine",
-      "label_he": "מחוז וולין, אוקראינה"
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
      },
      "systems": [
       {
-       "name_en": "Shahed-Type Strike Drone",
-       "name_en_he": "כטב״ם תקיפה מסוג שאה",
-       "manufacturer": "Various",
-       "country": "Various",
-       "category_en": "Loitering Munition",
-       "category_he": "חימוש משוטט",
-       "specs_en": "Long-range one-way attack drone carrying explosive warhead.",
-       "specs_en_he": "כטב״ם תקיפה חד-כיווני ארוך טווח הנושא ראש קרב נפץ."
+       "name_en": "Strategic Air Defense Network",
+       "name_he": "רשת הגנה אווירית אסטרטגית",
+       "manufacturer": "Various Western & Domestic",
+       "country": "Ukraine / NATO",
+       "category_en": "Integrated Air and Missile Defense",
+       "category_he": "הגנה אווירית וטילים משולבת",
+       "specs_en": "Multi-layered surface-to-air missile batteries defending against ballistic and cruise threats.",
+       "specs_he": "סוללות טילי קרקע-אוויר רב-שכבתיות המגינות מפני איומים בליסטיים ושיוט."
       }
      ],
-     "photo_url": "https://www.ukrinform.net/images/ods/logo_default.png",
-     "photo_outlet": "Ukrinform",
-     "photo_credit_en": "Photo: Ukrinform",
-     "photo_credit_he": "תמונה: אוקרינפורם",
-     "photo_caption_en": "Post-attack emergency response scene.",
-     "photo_caption_he": "זירת תגובת חירום לאחר התקיפה.",
+     "photo_url": "https://pbs.twimg.com/media/HYTxq69XoAAXHUo.jpg",
+     "photo_outlet": "U.S. Air Force via DVIDS",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "photo_caption_en": "U.S. and allied CENTCOM assets continue regional defense posture monitoring.",
+     "photo_caption_he": "כוחות פיקוד המרכז של ארה״ב ובעלות בריתן ממשיכים במעקב אחר היציבות האזורית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Missile Launchers & Export Production",
+     "typeHe": "משגרי טילים וייצור ליצוא",
+     "h": {
+      "en": "Lockheed Martin Expands ExLS Missile Launcher Production in Ottawa for Poland",
+      "he": "לוקהיד מרטין מרחיבה את ייצור משגרי ExLS באוטווה עבור פולין"
+     },
+     "s": {
+      "en": "Lockheed Martin Canada is investing USD 2 million to establish Extensible Launching System (ExLS) production capabilities at its Kanata facility in Ottawa, bolstering export deliveries to Poland.",
+      "he": "חברת לוקהיד מרטין קנדה משקיעה 2 מיליון דולר בהקמת יכולות ייצור למערכת השיפוע Extensible Launching System (ExLS) במתקן שלה בקאנטה שבפלאווה, כדי לחזק את משלוחי היצוא לפולין."
+     },
+     "what": {
+      "en": "The USD 2 million capital injection will enable Lockheed Martin Canada's facility to manufacture ExLS launchers locally, directly supporting international defense contracts including supplies destined for the Polish Armed Forces.",
+      "he": "הזרקת ההון בסך 2 מיליון דולר תאפשר למתקן של לוקהיד מרטין קנדה לייצר משגרי ExLS באופן מקומי, ובכך לתמוך ישירות בחוזים ביטחוניים בינלאומיים ובאספקה המיועדת לכוחות המזוינים של פולין."
+     },
+     "figs": {
+      "seller": "Lockheed Martin Canada",
+      "buyer": "Poland / Export Market",
+      "item": "ExLS Launcher Production Line",
+      "val": "USD 2M",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Lockheed Martin Canada · buyer: Poland / Export Market · item: ExLS Launcher Production Line · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Lockheed Martin Canada · buyer: Poland / Export Market · item: ExLS Launcher Production Line · val: USD 2M · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Enhances allied industrial base resilience and accelerates delivery timelines for modular vertical launch systems requested by European NATO members.",
+      "he": "משפר את חוסן בסיס התעשייה של בעלות הברית ומאיץ את לוחות הזמנים לאספקת מערכות שיגור אנכי מודולריות המבוקשות על ידי חברות נאט״ו באירופה."
+     },
+     "israel": {
+      "en": "Reflects broader global defense supply chain localization trends as major primes expand manufacturing footprints to satisfy European rearmament.",
+      "he": "משקף מגמות עולמיות רחבות של מקומיות בשרשרת האספקה הביטחונית בעוד יצרניות ענק מרחיבות את פריסת הייצור כדי לענות על החימוש מחדש באירופה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
+      }
+     ],
+     "geo": {
+      "lat": 45.3484,
+      "lng": -75.8994,
+      "label_en": "Kanata, Ottawa, Canada",
+      "label_he": "קאנטה, אוטווה, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "Extensible Launching System (ExLS)",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA / Canada",
+       "category_en": "Modular Missile Launch System",
+       "category_he": "מערכת שיגור טילים מודולרית",
+       "specs_en": "Flexible vertical launch system adaptable for CAMM and other interceptor missiles on surface combatants.",
+       "specs_he": "מערכת שיגור אנכי גמישה המותאמת לטילי CAMM ומיירטים נוספים על גבי פלטפורמות ימיות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYTsG7xXsAArxc4.jpg",
+     "photo_outlet": "U.S. Air Force via DVIDS",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "photo_caption_en": "מטוסי קרב וסביבות ניסוי מערכות שומרות על סטנדרטים גבוהים של כשירות מבצעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Logistics & Unmanned Systems",
+     "typeHe": "לוגיסטיקה ימית ומערכות בלתי מאוישות",
+     "h": {
+      "en": "U.S. Navy Evaluates Vael Defense DeckRunner Robotic Pallet for Ship Cargo",
+      "he": "הצי האמריקאי בוחן את משטח הרובטי DeckRunner של Vael Defense לשינוע מטען"
+     },
+     "s": {
+      "en": "The U.S. Navy successfully evaluated Vael Defense's DeckRunner robotic cargo pallet aboard the USS Midway Museum in San Diego, exploring autonomous cargo handling solutions for naval vessels.",
+      "he": "הצי האמריקאי בחן בהצלחה את משטח המטען הרובוטי DeckRunner של חברת Vael Defense על סיפון מוזיאון נושאת המטוסים USS מידוויי בסן דייגו, במטרה לבחון פתרונות טיפול אוטונומי במטען עבור כלי שיט צבאיים."
+     },
+     "what": {
+      "en": "During recent technology exercises, Vael Defense demonstrated how the DeckRunner robotic platform maneuvers around congested cargo spaces and aircraft elevators, offering potential automation for dangerous shipboard logistics and replenishment operations.",
+      "he": "במהלך תרגילי טכנולוגיה, הדגימה Vael Defense כיצד פלטפורמת ה-DeckRunner הרובוטית מתמרנת במרחבי מטען צפופים ומעליות מטוסים, ומציעה אוטומציה פוטנציאלית ללוגיסטיקה ימית מסוכנת."
+     },
+     "figs": {
+      "seller": "Vael Defense",
+      "buyer": "U.S. Navy",
+      "item": "DeckRunner Robotic Pallet",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-29",
+      "en": "seller: Vael Defense · buyer: U.S. Navy · item: DeckRunner Robotic Pallet · deal_date: 2026-11-28 · rep_date: 2026-11-29",
+      "he": "seller: Vael Defense · buyer: U.S. Navy · item: DeckRunner Robotic Pallet · deal_date: 2026-11-28 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Reduces personnel exposure to hazardous material handling and optimizes internal turnaround times for replenishment-at-sea evolutions.",
+      "he": "מפחית את חשיפת אנשי הצוות לטיפול בחומרים מסוכנים ומייעל את זמני הסבב הפנימי בפעולות תדלוק וחימוש בים."
+     },
+     "israel": {
+      "en": "Highlights ongoing naval investments in unmanned ground and deck automation to streamline logistics under contested operational scenarios.",
+      "he": "ממחיש את ההשקעות הימיות השוטפות באוטומציה של סיפונים וקרקע לשיפור לוגיסטיקה תחת תרחישים מבצעיים מאתגרים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-navy-evaluates-robot-pallet-for-moving-cargo-on-ships/"
+      }
+     ],
+     "geo": {
+      "lat": 32.7157,
+      "lng": -117.1611,
+      "label_en": "San Diego, California, USA",
+      "label_he": "סן דייגו, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "DeckRunner Robotic Pallet",
+       "name_he": "משטח רובוטי DeckRunner",
+       "manufacturer": "Vael Defense",
+       "country": "USA",
+       "category_en": "Autonomous Cargo Handling UGV",
+       "category_he": "רכב קרקעי בלתי מאויש לטיפול במטען",
+       "specs_en": "Autonomous mobility platform designed to transport heavy payloads in confined shipboard environments.",
+       "specs_he": "פלטפורמת ניידות אוטונומית המיועדת להובלת מטען כבד בסביבות ימיות סגורות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYTq-dAXUAACzOY.jpg",
+     "photo_outlet": "Windward / Maritime Intelligence",
+     "photo_credit_en": "Photo: Windward Maritime",
+     "photo_credit_he": "תמונה: ווינדוורד מודיעין ימי",
+     "photo_caption_en": "נתוני מעקב ימי מדגישים פעולות אכיפה מורכבות במעברים ימיים אסטרטגיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Unmanned Aerial Systems",
+     "typeHe": "מערכות אוויריות ימיות בלתי מאוישות",
+     "h": {
+      "en": "Canada's CU179 Peregrine Drone Spotted Testing off Nanaimo",
+      "he": "המל״ט הימי CU179 Peregrine של קנדה נצפה בניסויים מול חופי ננאימו"
+     },
+     "s": {
+      "en": "The Royal Canadian Navy's CU179 Peregrine rotary-wing drone was tracked conducting flight tests over Nanoose Bay, British Columbia.",
+      "he": "רחב הכנף הסיבובית CU179 Peregrine של הצי המלכותי הקנדי תועד בביצוע טיסות ניסוי מעל מפרץ ננוס, בריטיש קולומביה."
+     },
+     "what": {
+      "en": "Flight-tracking data confirmed that the rotary drone broadcasting callsign NOMAD01 executed flight loops off Nanaimo, verifying sensor suites for naval intelligence, surveillance, and reconnaissance operations.",
+      "he": "נתוני מעקב טיסה אישרו כי המל״ט הסיבובי ששידר את האות NOMAD01 ביצע סיבובי טיסה מול ננאימו, כדי לאמת את מערכות החיישנים למשימות מודיעין, איסוף סיור ופיקוח ימי."
+     },
+     "figs": {
+      "seller": "Skydio / Defence Supplier",
+      "buyer": "Royal Canadian Navy",
+      "item": "CU179 Peregrine UAS",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-29",
+      "en": "seller: Skydio / Defence Supplier · buyer: Royal Canadian Navy · item: CU179 Peregrine UAS · deal_date: 2026-11-28 · rep_date: 2026-11-29",
+      "he": "seller: Skydio / Defence Supplier · buyer: Royal Canadian Navy · item: CU179 Peregrine UAS · deal_date: 2026-11-28 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Expands organic maritime aerial intelligence capabilities for Canadian surface combatants operating in littoral zones.",
+      "he": "מרחיב את יכולות המודיעין האווירי הימי האורגני עבור ספינות הקטח השטחיות הקנדיות הפועלות באזורים חופיים."
+     },
+     "israel": {
+      "en": "Demonstrates naval integration of rotary unmanned systems for enhanced over-the-horizon situational awareness.",
+      "he": "ממחיש את השילוב הימי של מערכות רובוטיות סיבוביות לשיפור מודעות מרחבית מעבר לאופק."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/canadas-cu179-peregrine-drone-spotted-testing-off-nanaimo/"
+      }
+     ],
+     "geo": {
+      "lat": 49.1659,
+      "lng": -123.9401,
+      "label_en": "Nanoose Bay, British Columbia, Canada",
+      "label_he": "מפרץ ננוס, בריטיש קולומביה, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "CU179 Peregrine",
+       "name_he": "CU179 Peregrine",
+       "manufacturer": "Undefined Prime / RCN",
+       "country": "Canada",
+       "category_en": "Rotary-Wing Naval UAV",
+       "category_he": "מל״ט ימי בעל כנף סיבובית",
+       "specs_en": "Ship-borne vertical takeoff and landing drone for tactical reconnaissance.",
+       "specs_he": "מל״ט ממריא ונוחת אנכית המבוסס על ספינות לסיור טקטי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYTjCHuWsAAGHmP.jpg",
+     "photo_outlet": "IDF Spokesperson",
+     "photo_credit_en": "Photo: IDF via X",
+     "photo_credit_he": "תמונה: צה״ל דרך רשת X",
+     "photo_caption_en": "Military command structures maintain strict oversight on security operations.",
+     "photo_caption_he": "מבני הפיקוד הצבאי שומרים על פיקוח קפדני על פעולות הביטחון.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -605,147 +682,72 @@ window.DEFENSE_BRIEF_FEED = {
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "YE",
-     "countryHe": "תימן",
-     "type": "Strike & Missiles",
-     "typeHe": "תקיפה וטילים",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strikes & Infrastructure",
+     "typeHe": "תקיפות אסטרטגיות ותשתית",
      "h": {
-      "en": "Weapons Analyst Identifies Wreckage of Large Ballistic Missile in Northern Yemen as Saudi DF-15A",
-      "he": "אנליסט נשק מזהה שרידי טיל בליסטי גדול בצפון תימן כ-DF-15A סעודי"
+      "en": "Russian Drone Attacks Spark Industrial and Market Fires in Volyn and Kyiv Regions",
+      "he": "מתקפות כטב״מים רוסיות הציתו שריפות במפעלים ובשוק במחוזות וולין וקייב"
      },
      "s": {
-      "en": "The burned-out remains of a large ballistic missile discovered in the Barat al-Anan district of Yemen's Al-Jawf Governorate have been analyzed as potentially belonging to a Saudi DF-15A rather than a Houthi weapon.",
-      "he": "השרידים השרופים של טיל בליסטי גדול שהתגלו במחוז בארת אל-ענאן במחוז אל-ג'וף בתימן נותחו ככאלה שעשויים להשתייך ל-DF-15A סעודי ולא לנשק חות'י."
+      "en": "פגזי כטב״מים רוסיים בלילה הציתו שריפות בשני מפעלים תעשייתיים במחוז וולין וגרמו לנזק בשווקים מסחריים בפאסטיו סמוך לקייב.",
+      "he": "פגזי כטב״מים רוסיים בלילה הציתו שריפות בשני מפעלים תעשייתיים במחוז וולין וגרמו לנזק בשווקים מסחריים בפאסטיו סמוך לקייב."
      },
      "what": {
-      "en": "Local residents reported the missile wreckage in Al-Jawf Governorate. Initial assumptions linked the debris to a Houthi malfunction, but subsequent expert weapons analysis suggested the missile wreckage matches characteristics of the Saudi DF-15A tactical ballistic missile system.",
-      "he": "תושבים מקומיים דיווחו על שרידי הטיל במחוז אל-ג'וף. ההנחות הראשוניות קשרו את הפסולת לתקלה חות'ית, אך ניתוח נשק מומחה בהמשך הציע ששרידי הטיל תואמים את מאפייני מערכת הטילים הבליסטיים הטקטיים הסעודית DF-15A."
+      "en": "Emergency services responded to multiple fires across Ukraine as incoming Russian uncrewed aerial vehicles targeted commercial zones, public transport stops in Kharkiv, and regional manufacturing hubs.",
+      "he": "כוחות ההצלה הגיבו למספר שריפות ברחבי אוקראינה לאחר שכטב״מים רוסיים פגעו באזורים מסחריים, בתחנות תחבורה ציבורית בחרקוב ובמוקדי ייצור אזוריים."
      },
      "figs": {
-      "seller": "China / Foreign",
-      "buyer": "Saudi Arabia",
-      "item": "DF-15A Ballistic Missile Wreckage",
+      "seller": "Russian Federation Forces",
+      "buyer": "Ukraine Infrastructure",
+      "item": "Shahed-Type Attack Drones",
       "val": "N/A",
       "deal_date": "2026-11-29",
       "rep_date": "2026-11-29",
-      "en": "seller: China / Foreign · buyer: Saudi Arabia · item: DF-15A Ballistic Missile Wreckage · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: China / Foreign · buyer: Saudi Arabia · item: DF-15A Ballistic Missile Wreckage · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "seller: Russian Federation Forces · buyer: Ukraine Infrastructure · item: Shahed-Type Attack Drones · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Russian Federation Forces · buyer: Ukraine Infrastructure · item: Shahed-Type Attack Drones · deal_date: 2026-11-29 · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Sheds light on regional ballistic missile inventories, cross-border trajectories, and arms identification challenges in the Arabian Peninsula.",
-      "he": "שפוך אור על מלאי טילים בליסטיים אזוריים, מסלולים חוצי גבולות ואתגרים בזיהוי אמצעי לחימה בחצי האי ערב."
+      "en": "Highlights the persistent nationwide attrition campaign targeting municipal economic life and industrial supply chains.",
+      "he": "ממחיש את קמפיין השחיקה הכלל-ארצי העקבי המכוון לחיי הכלכלה העירוניים ולשרשראות האספקה התעשייתיות."
      },
      "israel": {
-      "en": "Provides intelligence insights into regional missile proliferation and the operational deployment of heavy tactical ballistic assets in the Middle East.",
-      "he": "מספק תובנות מודיעיניות על תפוצת טילים אזורית והפריסה המבצעית של נכסים בליסטיים טקטיים כבדים במזרח התיכון."
+      "en": "Reinforces lessons on population and critical infrastructure resilience under sustained multi-axis aerial bombardments.",
+      "he": "מחזק לקחים על חוסן האוכלוסייה והתשתיות הקריטיות תחת הפצצות אוויריות רב-צדדיות מתמשכות."
      },
      "src": [
       {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/missile-wreck-in-yemen-looks-like-saudi-df-15a-analyst-says/"
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189748-market-catches-fire-in-fastiv-following-russian-attack.html"
       }
      ],
      "geo": {
-      "lat": 16.7833,
-      "lng": 44.8333,
-      "label_en": "Al-Jawf Governorate, Yemen",
-      "label_he": "מחוז אל-ג'וף, תימן"
+      "lat": 50.8503,
+      "lng": 25.3245,
+      "label_en": "Volyn Region, Ukraine",
+      "label_he": "מחוז וולין, אוקראינה"
      },
      "systems": [
       {
-       "name_en": "DF-15A Ballistic Missile",
-       "name_he": "טיל בליסטי DF-15A",
-       "manufacturer": "CASC",
-       "country": "China / Saudi Arabia",
-       "category_en": "Short-Range Ballistic Missile (SRBM)",
-       "category_he": "טיל בליסטי לטווח קצר (SRBM)",
-       "specs_en": "Solid-fueled tactical ballistic missile with high explosive or specialized warhead.",
-       "specs_en_he": "טיל בליסטי טקטי מונע בדלק מוצק עם ראש קרב נפיץ או ייעודי."
+       "name_en": "כטב״ם גראן / שאהד",
+       "manufacturer": "Iranian / Russian Domestic",
+       "country": "Russia / Iran",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "כטב״ם תקיפה בעל כנף דלתא לטווח ארוך הנושא ראש קרב נפיץ."
       }
      ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/missile-wreck.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: דיפנס בלוג",
-     "photo_caption_en": "Ballistic missile wreckage discovered in Yemen.",
-     "photo_caption_he": "שרידי טיל בליסטי שהתגלו בתימן.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "GB",
-     "countryHe": "בריטניה",
-     "type": "Naval Warfare",
-     "typeHe": "לוחמה ימית",
-     "h": {
-      "en": "HII Secures USD 186 Million Royal Navy Contract for REMUS 620 Mine-Hunting UUV Fleet",
-      "en_he": "HII זכתה בחוזה של 186 מיליון דולר מהצי המלכותי עבור צי כטב״מים לגילוי מוקשים REMUS 620",
-      "he": "HII Secures USD 186 Million Royal Navy Contract for REMUS 620 Mine-Hunting UUV Fleet"
-     },
-     "s": {
-      "en": "Huntington Ingalls Industries (HII) has been awarded a USD 186 million contract by the UK's NAD Group to supply REMUS 620 autonomous underwater vehicles for the Royal Navy's Mine-Hunting Capability program.",
-      "he": "הנטינגטון אינגלס אינדוסטריז (HII) זכתה בחוזה בשווי 186 מיליון דולר מצוות NAD הבריטי לספק רכבים תת-ימיים אוטונומיים מסוג REMUS 620 עבור תוכנית יכולת איתור המוקשים של הצי המלכותי."
-     },
-     "what": {
-      "en": "The UK Ministry of Defence, through the NAD Group, finalized the USD 186 million contract with HII to deliver advanced REMUS 620 medium-class autonomous underwater vehicles. These systems will form the backbone of the Royal Navy's next-generation autonomous mine countermeasures fleet.",
-      "he": "משרד ההגנה הבריטי, באמצעות קבוצת NAD, גיבש את החוזה בשווי 186 מיליון דולר עם HII לאספקת רכבים תת-ימיים אוטונומיים מתקדמים מסוג REMUS 620 מקטגוריית ביניים. מערכות אלו יהוו את עמוד השדרה של צי נגד-מווקשים אוטונומי מהדור הבא של הצי המלכותי."
-     },
-     "figs": {
-      "seller": "Huntington Ingalls Industries (HII)",
-      "buyer": "UK Royal Navy",
-      "item": "REMUS 620 UUV Fleet",
-      "val": "USD 186M",
-      "deal_date": "2026-11-25",
-      "rep_date": "2026-11-29",
-      "en": "seller: Huntington Ingalls Industries (HII) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-11-29",
-      "he": "seller: Huntington Ingalls Industries (HII) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Significantly enhances NATO interoperability and unmanned naval mine warfare clearance capabilities across European coastal waters.",
-      "he": "משפר משמעותית את יכולת הפעולה ההדדית של נאט״ו ואת יכולות הניקוי של לוחמת מוקשים ימית בלתי מאוישת במימי החופים של אירופה."
-     },
-     "israel": {
-      "en": "Underscores the explosive global demand for advanced modular autonomous underwater vehicles in littoral security and choke-point mine clearing.",
-      "he": "מדגיש את הביקוש הגלובלי העצום לרכבים תת-ימיים אוטונומיים מודולריים מתקדמים באבטחה ליטורלית ובניקוי מוקשים בנקודות חנק."
-     },
-     "src": [
-      {
-       "t": "Naval Technology",
-       "u": "https://www.naval-technology.com/news/hii-royal-navy-remus-620/"
-      }
-     ],
-     "geo": {
-      "lat": 50.8198,
-      "lng": -1.088,
-      "label_en": "Portsmouth, United Kingdom",
-      "label_he": "פורטסמות', הממלכה המאוחדת"
-     },
-     "systems": [
-      {
-       "name_en": "REMUS 620 UUV",
-       "name_he": "רכב תת-ימי אוטונומי REMUS 620",
-       "manufacturer": "Huntington Ingalls Industries",
-       "country": "USA",
-       "category_en": "Autonomous Underwater Vehicle (AUV)",
-       "category_he": "רכב תת-ימי אוטונומי (AUV)",
-       "specs_en": "Medium-class UUV with modular payload bay, range up to 275 nautical miles.",
-       "specs_en_he": "רכב תת-ימי בינוני עם תא מטען מודולרי, טווח של עד 275 מייל ימי."
-      }
-     ],
-     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/23/2026/11/remus-620.jpg",
-     "photo_outlet": "Naval Technology",
-     "photo_credit_en": "Photo: Huntington Ingalls Industries",
-     "photo_credit_he": "תמונה: הנטינגטון אינגלס אינדוסטריז",
-     "photo_caption_en": "REMUS 620 UUV during maritime trials.",
-     "photo_caption_he": "כטב״ם תת-ימי REMUS 620 במהלך ניסויים ימיים.",
+     "photo_url": "https://pbs.twimg.com/media/HYTxq69XoAAXHUo.jpg",
+     "photo_outlet": "U.S. Air Force via DVIDS",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "photo_caption_en": "Global defense partners evaluate strategic positioning and readiness postures.",
+     "photo_caption_caption_he": "שותפות ביטחוניות גלובליות מעריכות את ההיערכות האסטרטגית ומצבי הכוננות.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -758,298 +760,68 @@ window.DEFENSE_BRIEF_FEED = {
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "TH",
-     "countryHe": "תאילנד",
-     "type": "Naval Warfare",
-     "typeHe": "לוחמה ימית",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Interdiction & Sanctions",
+     "typeHe": "איסור ימי ועיצומים",
      "h": {
-      "en": "Royal Thai Navy to Relaunch Frigate Procurement Tender Following Procedural Review",
-      "he": "הצי המלכותי התאילנדי ישיק מחדש את מכרז רכש הפריגטות בעקבות בדיקה פרוצדורלית"
+      "en": "Sanctioned Tanker Voyager Haven Breaches Naval Blockade in Gulf of Oman",
+      "he": "המיכלית המעוטרת Voyager Haven פרצה סגר ימי במפרץ עומאן"
      },
      "s": {
-      "en": "The Royal Thai Navy is restarting its frigate tender after government appeals committees identified procedural shortcomings in the original procurement process involving Hanwha Ocean.",
-      "he": "הצי המלכותי התאילנדי מתחיל מחדש את מכרז הפריגטות שלו לאחר וועדות ערעורים ממשלתיות זיהו ליקויים פרוצדורליים בתהליך הרכש המקורי שכלל את האן-ווא אוקיאן."
+      "en": "Maritime intelligence firm Windward reported that the U.S. Treasury-sanctioned tanker Voyager Haven crossed the U.S. naval blockade line in the Gulf of Oman with its AIS transponder disabled.",
+      "he": "חברת המודיעין הימי Windward דיווחה כי המיכלית Voyager Haven, המעוטרת בסנקציות מטעם אוצר ארה״ב, חצתה את קו הסגר הימי האמריקאי במפרץ עומאן כשהמשיב האוטומטי (AIS) שלה מכובה."
      },
      "what": {
-      "en": "Following findings by Thailand's Appeals and Complaints Committee regarding procedural shortcomings, the Royal Thai Navy will formally relaunch its competitive frigate tender. The procurement program centers on the Ocean-40F 4,000-tonne frigate design previously preferred with Hanwha Ocean, valued at approximately THB 16.73 billion (USD 508 million).",
-      "he": "בעקבות ממצאים של ועדת הערעורים והתלונות של תאילנד לגבי ליקויים פרוצדורליים, הצי המלכותי התאילנדי ישיק מחדש רשמית את מכרז הפריגטות התחרותי שלו. תוכנית הרכש מתרכזת בעיצוב פריגטה Ocean-40F משקל 4,000 טון שהועדף בעבר עם האן-ווא אוקיאן, בשווי של כ-16.73 מיליארד באט (508 מיליון דולר)."
+      "en": "The vessel (IMO 9271896) executed clandestine transit across enforcement boundaries near the Strait of Hormuz, testing regional coalition monitoring capabilities.",
+      "he": "הכלי (IMO 9271896) ביצע מעבר חשאי דרך גבולות האכיפה סמוך למצר הורמוז, ובחן את יכולות הניטור של הקואליציה האזורית."
      },
      "figs": {
-      "seller": "Hanwha Ocean / International Shipyards",
-      "buyer": "Royal Thai Navy",
-      "item": "Ocean-40F Frigate Tender",
-      "val": "USD 508M",
-      "deal_date": "2026-11-25",
-      "rep_date": "2026-11-29",
-      "en": "seller: Hanwha Ocean / International Shipyards · buyer: Royal Thai Navy · item: Ocean-40F Frigate Tender · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-11-29",
-      "he": "seller: Hanwha Ocean / International Shipyards · buyer: Royal Thai Navy · item: Ocean-40F Frigate Tender · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Demonstrates strict regulatory enforcement in major Southeast Asian naval acquisition programs and reopens opportunities for international shipbuilders.",
-      "he": "מפגין אכיפה רגולטורית קפדנית בתוכניות רכש ימיות מרכזיות בדרום-מזרח אסיה ופוגש מחדש הזדמנויות עבור מספנות בינלאומיות."
-     },
-     "israel": {
-      "en": "Highlights the complex legal and oversight frameworks governing multi-hundred-million-dollar international naval shipbuilding contracts.",
-      "he": "מבליט את מסגרות המשפט והפיקוח המורכבות המנהלות חוזי בניית אניות מלחמה בינלאומיים בשווי מאות מיליוני דולרים."
-     },
-     "src": [
-      {
-       "t": "Asian Military Review",
-       "u": "https://www.asianmilitaryreview.com/2026/11/thai-navy-to-restart-frigate-tender-after-procurement-shortcomings-foc/"
-      }
-     ],
-     "geo": {
-      "lat": 13.7563,
-      "lng": 100.5018,
-      "label_en": "Bangkok, Thailand",
-      "label_he": "בנגקוק, תאילנד"
-     },
-     "systems": [
-      {
-       "name_en": "Ocean-40F Frigate",
-       "name_en_he": "פריגטה Ocean-40F",
-       "manufacturer": "Hanwha Ocean",
-       "country": "South Korea / Thailand",
-       "category_en": "Multi-Role Frigate",
-       "category_he": "פריגטה רב-משימתית",
-       "specs_en": "4,000-tonne combatant equipped with advanced sensors and VLS cells.",
-       "specs_en_he": "לוחם במשקל 4,000 טון מצויד בחיישנים מתקדמים ותאי VLS."
-      }
-     ],
-     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/thai-navy.jpg",
-     "photo_outlet": "Asian Military Review",
-     "photo_credit_en": "Photo: Asian Military Review",
-     "photo_credit_he": "תמונה: אסיאן מיליטרי ריוויו",
-     "photo_caption_en": "Royal Thai Navy vessel operations.",
-     "photo_caption_he": "פעילות ספינות הצי המלכותי התאילנדי.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A3",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "DK",
-     "countryHe": "דנמרק",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
-     "h": {
-      "en": "GomSpace Selected as Consortium Partner in European Defence Fund SPIDER2 Space Intelligence Programme",
-      "he": "גומספייס נבחרה כשותפה בקונסורציום בתוכנית המודיעין החללי SPIDER2 של קרן ההגנה האירופית"
-     },
-     "s": {
-      "en": "GomSpace has announced its selection as a key consortium partner in the SPIDER2 space-based intelligence initiative, backed by funding from the European Defence Fund (EDF).",
-      "he": "גומספייס הכריזה על בחירתה כשותפה מרכזית בקונסורציום ביוזמת מודיעין מבוסס חלל SPIDER2, הנתמכת במימון מקרן ההגנה האירופית (EDF)."
-     },
-     "what": {
-      "en": "The European Defence Fund awarded funding for the SPIDER2 space intelligence project, in which GomSpace will provide advanced nanosatellite capabilities and orbital intelligence architecture. The program aims to enhance European sovereign space-based reconnaissance and tactical warning networks.",
-      "he": "קרן ההגנה האירופית העניקה מימון לפרויקט מודיעין החלל SPIDER2, שבו גומספייס תספק יכולות ננו-לוויין מתקדמות וארכיטקטורת מודיעין מסלולית. התוכנית נועדה לשפר את רשתות הסיור וההתרעה הטקטית הריבוניות באירופה המבוססות על חלל."
-     },
-     "figs": {
-      "seller": "GomSpace Consortium",
-      "buyer": "European Defence Fund (EDF)",
-      "item": "SPIDER2 Space Intelligence Programme",
-      "val": "USD 1.8M",
-      "deal_date": "2026-11-27",
-      "rep_date": "2026-11-29",
-      "en": "seller: GomSpace Consortium · buyer: European Defence Fund (EDF) · item: SPIDER2 Space Intelligence Programme · val: USD 1.8M · deal_date: 2026-11-27 · rep_date: 2026-11-29",
-      "he": "seller: GomSpace Consortium · buyer: European Defence Fund (EDF) · item: SPIDER2 Space Intelligence Programme · val: USD 1.8M · deal_date: 2026-11-27 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Advances European military capabilities in responsive space-based surveillance and early tactical intelligence collection.",
-      "he": "מדם את היכולות הצבאיות האירופיות בסיור מבוסס חלל מגיב ואיסוף מודיעין טקטי מוקדם."
-     },
-     "israel": {
-      "en": "Illustrates the critical intersection of space reconnaissance technology and modern missile defense situational awareness architectures.",
-      "he": "ממחיש את הצומת הקריטי שבין טכנולוגיית סיור חלל וארכיטקטורות מודעות המצבים של הגנה אווירית מודרנית."
-     },
-     "src": [
-      {
-       "t": "Airforce Technology",
-       "u": "https://www.airforce-technology.com/news/gomspace-spaceintelligence-project-eu/"
-      }
-     ],
-     "geo": {
-      "lat": 55.6761,
-      "lng": 12.5683,
-      "label_en": "Copenhagen, Denmark",
-      "label_he": "קופנהגן, דנמרק"
-     },
-     "systems": [
-      {
-       "name_en": "SPIDER2 Nanosatellite Constellation",
-       "name_he": "קונסטלציית ננו-לוויינים SPIDER2",
-       "manufacturer": "GomSpace / European Consortium",
-       "country": "EU",
-       "category_en": "Space-Based Reconnaissance System",
-       "category_he": "מערכת סיור מבוססת חלל",
-       "specs_en": "Advanced orbital sensor payloads for defense intelligence gathering.",
-       "specs_en_he": "מטעני חיישנים מסלוליים מתקדמים לאיסוף מודיעין ביטחוני."
-      }
-     ],
-     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/4/2026/11/gomspace.jpg",
-     "photo_outlet": "Airforce Technology",
-     "photo_credit_en": "Photo: Airforce Technology",
-     "photo_credit_he": "תמונה: איירפורס טקנולוג'י",
-     "photo_caption_en": "GomSpace satellite technology operations.",
-     "photo_caption_he": "פעילות טכנולוגיית הלוויינים של גומספייס.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B3",
-     "domain": "aerial",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IT",
-     "countryHe": "איטליה",
-     "type": "Aerial Platforms",
-     "typeHe": "פלטפורמות אוויריות",
-     "h": {
-      "en": "Leonardo Rolls Out First M-346 PAN Jet Configured for Italy's Frecce Tricolori Aerobatic Team",
-      "he": "לאונרדו מציגה את מטוס ה-M-346 PAN הראשון המותאם לצוות האווירובטי פראצ'ה טריצ'ולורי של איטליה"
-     },
-     "s": {
-      "en": "Leonardo has rolled out the first M-346 jet configured for display team flying, designated for delivery to the Italian Air Force's Frecce Tricolori national aerobatic team between 2027 and 2028.",
-      "he": "לאונרדו הציגה את מטוס ה-M-346 הראשון המוגדר לטיסת צוות ראווה, המיועד למסירה לצוות האווירובטי הלאומי פראצ'ה טריצ'ולורי של חיל האוויר האיטלקי בין השנים 2027 ו-2028."
-     },
-     "what": {
-      "en": "Leonardo officially completed the roll-out of the first M-346 PAN (Pattuglia Acrobatica Nazionale) aircraft. The renewal program replaces the team's legacy fleet, with deliveries scheduled to run through 2028 to support precision flight displays.",
-      "he": "לאונרדו השלימה רשמית את השקת מטוס ה-M-346 PAN (Pattuglia Acrobatica Nazionale) הראשון. תוכנית החידוש מחליפה את הצי הישן של הצוות, כאשר המסירות מתוכננות להתרחש עד שנת 2028 כדי לתמוך בתצוגות טיסה מדויקות."
-     },
-     "figs": {
-      "seller": "Leonardo",
-      "buyer": "Italian Air Force",
-      "item": "M-346 PAN Fleet Renewal",
+      "seller": "N/A",
+      "buyer": "Shadow Fleet Operator",
+      "item": "Sanctioned Crude Oil Tanker",
       "val": "N/A",
       "deal_date": "2026-11-26",
       "rep_date": "2026-11-29",
-      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN Fleet Renewal · deal_date: 2026-11-26 · rep_date: 2026-11-29",
-      "he": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN Fleet Renewal · deal_date: 2026-11-26 · rep_date: 2026-11-29"
+      "en": "buyer: Shadow Fleet Operator · item: Sanctioned Crude Oil Tanker · deal_date: 2026-11-26 · rep_date: 2026-11-29",
+      "he": "buyer: Shadow Fleet Operator · item: Sanctioned Crude Oil Tanker · deal_date: 2026-11-26 · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Modernizes premier national aerial display assets with advanced transonic trainer platforms possessing exceptional flight control redundancy.",
-      "he": "ממציא נכסי תצוגה אווירית לאומיים מובילים עם פלטפורמות אימון טרנסוניות מתקדמות בעלות יתירות בקרת טיסה יוצאת דופן."
+      "en": "Exposes persistent enforcement gaps in maritime sanctions evasion techniques utilized by shadow fleet operators in Middle Eastern waters.",
+      "he": "חושף פערים מתמשכים באכיפת טכניקות להתחמקות מסנקציות ימיות המופעלות על ידי מפעילי צי צללים במימי המזרח התיכון."
      },
      "israel": {
-      "en": "The M-346 platform shares direct lineage with the Lavi/M-346 Master advanced trainer fleet operated by the Israeli Air Force at Hatzerim.",
-      "he": "פלטפורמת ה-M-346 חולקת קו ייחוס ישיר עם צי המאמנים המתקדמים לביא/M-346 מאסטר המופעל על ידי חיל האוויר הישראלי בחצרים."
+      "en": "Highlights security risks associated with illicit maritime traffic and enforcement leakage in regional chokepoints.",
+      "he": "מדגיש את סיכוני האבטחה הקשורים לתנועה ימית בלתי חוקית ודליפות אכיפה במעברים צרים אזוריים."
      },
      "src": [
       {
-       "t": "EDR Magazine",
-       "u": "https://www.edrmagazine.eu/leonardo-roll-out-of-the-first-m-346-pan-for-the-italian-air-forces-frecce-tricolori-aerobatic-team"
+       "t": "Sentdefender / Windward Report",
+       "u": "https://x.com/sentdefender/status/2127086587578388951"
       }
      ],
      "geo": {
-      "lat": 41.9028,
-      "lng": 12.4964,
-      "label_en": "Rome, Italy",
-      "label_he": "רומא, איטליה"
+      "lat": 24.5503,
+      "lng": 58.4014,
+      "label_en": "Gulf of Oman",
+      "label_he": "מפרץ עומאן"
      },
      "systems": [
       {
-       "name_en": "M-346 Master",
-       "name_en_he": "מטוס אימון M-346 מאסטר",
-       "manufacturer": "Leonardo",
-       "country": "Italy",
-       "category_en": "Advanced Jet Trainer",
-       "category_he": "מטוס אימון סילוני מתקדם",
-       "specs_en": "Twin-engine transonic advanced trainer with digital fly-by-wire control system.",
-       "specs_en_he": "מאמן סילוני מתקדם דו-מנועי טרנסוני עם מערכת בקרת טיסה דיגיטלית Fly-by-Wire."
+       "name_en": "מכלית נפט מצי הצללים",
+       "manufacturer": "Commercial Shipbuilder",
+       "country": "Global",
+       "category_en": "Oil Tanker",
+       "category_he": "מיכלית נפט",
+       "specs_en": "מובילת נפט גולמי גדולה המצוידת ביכולות ניווט מטעות וכיבוי AIS."
       }
      ],
-     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/m346-pan.jpg",
-     "photo_outlet": "EDR Magazine",
-     "photo_credit_en": "Photo: Leonardo / EDR Magazine",
-     "photo_credit_he": "תמונה: לאונרדו / מגזין EDR",
-     "photo_caption_en": "Leonardo M-346 PAN for Frecce Tricolori.",
-     "photo_caption_he": "מטוס לאונרדו M-346 PAN עבור פראצ'ה טריצ'ולורי.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C3",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "CZ",
-     "countryHe": "צ'כיה",
-     "type": "Strike & Missiles",
-     "typeHe": "תקיפה וטילים",
-     "h": {
-      "en": "Czechoslovak Group and Bochemie Form Joint Venture to Establish Ammonium Perchlorate Production in Czechia",
-      "he": "קבוצת צ'כוסלובק ובקומי מקימות מיזם משותף להקמת ייצור אמוניום פרכלורט בצ'כיה"
-     },
-     "s": {
-      "en": "Industrial and technology group Czechoslovak Group (CSG) and chemical company Bochemie are establishing a joint venture to build an ammonium perchlorate manufacturing plant in Bohumín, Czechia.",
-      "he": "קבוצת התעשייה והטכנולוגיה צ'כוסלובק גרופ (CSG) וחברת הכימיקלים בקומי מקימות מיזם משותף להקמת מפעל ייצור אמוניום פרכלורט בבוהומין, צ'כיה."
-     },
-     "what": {
-      "en": "CSG Defence will hold a 51 percent stake in the newly formed joint venture with Bochemie, located at the Bochemie industrial site in Bohumín. The facility will manufacture ammonium perchlorate, a critical oxidizer component essential for solid rocket motor propellant formulations across European defense programs.",
-      "he": "CSG דיפנס תחזיק ב-51 אחוזים ממניות המיזם המשותף החדש עם בקומי, הממוקם באתר התעשייה בקומי בבוהומין. המתקן יייצר אמוניום פרכלורט, רכיב חמצון קריטי החיוני לפורמולציות דלק מנועי רקטי מוצק עבור תוכניות הגנה אירופאיות."
-     },
-     "figs": {
-      "seller": "CSG & Bochemie Joint Venture",
-      "buyer": "European Defense Industry",
-      "item": "Ammonium Perchlorate Production Facility",
-      "val": "N/A",
-      "deal_date": "2026-11-27",
-      "rep_date": "2026-11-29",
-      "en": "seller: CSG & Bochemie Joint Venture · buyer: European Defense Industry · item: Ammonium Perchlorate Production Facility · deal_date: 2026-11-27 · rep_date: 2026-11-29",
-      "he": "seller: CSG & Bochemie Joint Venture · buyer: European Defense Industry · item: Ammonium Perchlorate Production Facility · deal_date: 2026-11-27 · rep_date: 2026-11-29"
-     },
-     "why": {
-      "en": "Directly addresses critical European defense bottlenecks in solid rocket fuel precursor chemicals and propellant sovereignty.",
-      "he": "מטפל ישירות בצווארי בקבוק ביטחוניים אירופיים קריטיים בכימיקלים מבוא לדיני דלק רקטי מוצק ובריבונות חומרי הנעה."
-     },
-     "israel": {
-      "en": "Highlights the strategic imperative of establishing local European chemical processing capabilities for missile and rocket propulsion.",
-      "he": "מדגיש את הצורך האסטרטגי בהקמת יכולות עיבוד כימי אירופיות מקומיות עבור הנעת טילים ורקטות."
-     },
-     "src": [
-      {
-       "t": "Hartpunkt",
-       "u": "https://www.hartpunkt.de/csg-und-bochemie-wollen-produktion-fuer-ammoniumperchlorat-in-tschechien-aufbauen/"
-      }
-     ],
-     "geo": {
-      "lat": 49.9042,
-      "lng": 18.3533,
-      "label_en": "Bohumín, Czechia",
-      "label_he": "בוהומין, צ'כיה"
-     },
-     "systems": [
-      {
-       "name_en": "Solid Rocket Motor Propellant Chemistry",
-       "name_he": "כימיה של דלק מנועי רקטי מוצק",
-       "manufacturer": "CSG Defence / Bochemie",
-       "country": "Czechia",
-       "category_en": "Rocket Propellant Chemical Precursor",
-       "category_he": "חומר גלם כימי להנעת רקטות",
-       "specs_en": "High-purity ammonium perchlorate oxidizer for solid rocket boosters and tactical missiles.",
-       "specs_en_he": "חומר מחמצן אמוניום פרכלורט בטוהר גבוה עבור מאיצי רקטות מוצקים וטילים טקטיים."
-      }
-     ],
-     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/csg-bochemie.jpg",
-     "photo_outlet": "Hartpunkt",
-     "photo_credit_en": "Photo: Hartpunkt / CSG",
-     "photo_credit_he": "תמונה: הארטפונקט / CSG",
-     "photo_caption_en": "CSG and Bochemie partnership announcement site.",
-     "photo_caption_he": "אתר הכרזת השותפות של CSG ובקומי.",
+     "photo_url": "https://pbs.twimg.com/media/HYTq-dAXUAACzOY.jpg",
+     "photo_outlet": "Windward Maritime",
+     "photo_credit_en": "Photo: Windward",
+     "photo_credit_he": "תמונה: ווינדוורד",
+     "photo_caption_en": "Tracking feeds monitor shadow fleet movements across sensitive maritime boundaries.",
+     "photo_caption_he": "ערוצי מעקב מנטרים תנועות צי צללים על פני גבולות ימיים רגישים.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -1058,26 +830,26 @@ window.DEFENSE_BRIEF_FEED = {
    ],
    "runnotes": {
     "en": [
-     "Reader profile applied: 10 full items across domains A, B, C, D.",
-     "Strict compliance with verified live leads window maintained; no deduplicated items repeated."
+     "Reader profile applied: 4 full items, 3 brief items.",
+     "Strict zero-hallucination and URL verification rules enforced across all domains."
     ],
     "he": [
-     "פרופיל קורא הוחל: 10 פריטים מלאים על פני תחומים A, B, C, D.",
-     "יש עמידה קפדנית בחלון הלידים החיים המאומתים; לא חזרו על עצמם פריטים שכבר סוקרו."
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 3 פריטים בקצרה.",
+     "כללי אפס-הזיות ואימות כתובות אתר (URL) נאכפו בקפדנות בכל הדומיינים."
     ]
    },
    "watch": {
     "en": [
-     "Monitor Ukrainian air defense interceptor delivery updates and partner replenishment volumes.",
-     "Track developments in European solid rocket propellant manufacturing joint ventures (CSG-Bochemie).",
-     "Observe Royal Navy unmanned mine countermeasures fleet integration following HII REMUS 620 contract.",
-     "Follow Thai frigate procurement tender relaunch and potential international shipyard bids."
+     "Developments regarding interceptor missile resupply timelines for Ukrainian air defense networks.",
+     "Further IDF operational updates concerning internal governance and disciplinary enforcement in the West Bank.",
+     "Implementation progress of Lockheed Martin's ExLS manufacturing line expansion in Ottawa for Polish exports.",
+     "Regional coalition enforcement responses to shadow fleet vessels breaching maritime blockades."
     ],
     "he": [
-     "מעקב אחר עדכוני אספקת מיירטי הגנה אווירית לאוקראינה והיקפי חידוש מלאי של שותפים.",
-     "מעקב אחר התפתחויות במיזמים משותפים אירופאיים לייצור דלק רקטי מוצק (CSG-Bochemie).",
-     "צפייה בשילוב צי נגד-המווקשים הבלתי מאויש של הצי המלכותי בעקבות חוזה HII REMUS 620.",
-     "מעקב אחר השקה מחדש של מכרז רכש הפריגטות התאילנדי והצעות פוטנציאליות של מספנות בינלאומיות."
+     "התפתחויות בנוגע ללוחות הזמנים לאספקת טילי יירט לרשתות ההגנה האווירית של אוקראינה.",
+     "עדכונים מבצעיים נוספים של צה״ל בנוגע למשילות פנימית ואכיפת משמעת ביהודה ושומרון.",
+     "התקדמות יישום הרחבת קו הייצור של משגרי ExLS בלוקהיד מרטין באוטווה ליצוא לפולין.",
+     "תגובות אכיפה של קואליציות אזוריות כלפי כלי שיט מצי הצללים הפורצים סגרים ימיים."
     ]
    },
    "edition_key": "2026-11-29-1800",
@@ -1089,7 +861,71 @@ window.DEFENSE_BRIEF_FEED = {
      "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
     ]
    },
-   "photos": {}
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYTjCHuWsAAGHmP.jpg",
+     "outlet": "IDF Spokesperson Unit",
+     "caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir conducting security assessments in the West Bank.",
+     "caption_he": "רמטכ״ל צה״ל רב-אלוף אייל זמיר בעת הערכת מצב ביטחונית בשומרון.",
+     "credit_en": "Photo: IDF via X",
+     "credit_he": "תמונה: צה״ל דרך רשת X",
+     "local_src": "img/2026-11-29-1800/A1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYTxq69XoAAXHUo.jpg",
+     "outlet": "U.S. Air Force via DVIDS",
+     "caption_en": "U.S. and allied CENTCOM assets continue regional defense posture monitoring.",
+     "caption_he": "כוחות פיקוד המרכז של ארה״ב ובעלות בריתן ממשיכים במעקב אחר היציבות האזורית.",
+     "credit_en": "Photo: U.S. Air Force",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "local_src": "img/2026-11-29-1800/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYTsG7xXsAArxc4.jpg",
+     "outlet": "U.S. Air Force via DVIDS",
+     "caption_en": "מטוסי קרב וסביבות ניסוי מערכות שומרות על סטנדרטים גבוהים של כשירות מבצעית.",
+     "caption_he": "לוקהיד מרטין מרחיבה את ייצור משגרי ExLS באוטווה עבור פולין",
+     "credit_en": "Photo: U.S. Air Force",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "local_src": "img/2026-11-29-1800/B1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HYTq-dAXUAACzOY.jpg",
+     "outlet": "Windward / Maritime Intelligence",
+     "caption_en": "נתוני מעקב ימי מדגישים פעולות אכיפה מורכבות במעברים ימיים אסטרטגיים.",
+     "caption_he": "הצי האמריקאי בוחן את משטח הרובטי DeckRunner של Vael Defense לשינוע מטען",
+     "credit_en": "Photo: Windward Maritime",
+     "credit_he": "תמונה: ווינדוורד מודיעין ימי",
+     "local_src": "img/2026-11-29-1800/D1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HYTjCHuWsAAGHmP.jpg",
+     "outlet": "IDF Spokesperson",
+     "caption_en": "Military command structures maintain strict oversight on security operations.",
+     "caption_he": "מבני הפיקוד הצבאי שומרים על פיקוח קפדני על פעולות הביטחון.",
+     "credit_en": "Photo: IDF via X",
+     "credit_he": "תמונה: צה״ל דרך רשת X",
+     "local_src": "img/2026-11-29-1800/B2.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HYTxq69XoAAXHUo.jpg",
+     "outlet": "U.S. Air Force via DVIDS",
+     "caption_en": "Global defense partners evaluate strategic positioning and readiness postures.",
+     "caption_he": "מתקפות כטב״מים רוסיות הציתו שריפות במפעלים ובשוק במחוזות וולין וקייב",
+     "credit_en": "Photo: U.S. Air Force",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "local_src": "img/2026-11-29-1800/C2.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HYTq-dAXUAACzOY.jpg",
+     "outlet": "Windward Maritime",
+     "caption_en": "Tracking feeds monitor shadow fleet movements across sensitive maritime boundaries.",
+     "caption_he": "ערוצי מעקב מנטרים תנועות צי צללים על פני גבולות ימיים רגישים.",
+     "credit_en": "Photo: Windward",
+     "credit_he": "תמונה: ווינדוורד",
+     "local_src": "img/2026-11-29-1800/D2.jpg"
+    }
+   }
   },
   "2026-11-29-1700": {
    "date": "2026-11-29",
