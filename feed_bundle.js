@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-29-0000",
+ "updated_at": "2026-11-29-0500",
  "dates": [
+  "2026-11-29-0500",
   "2026-11-29-0000",
   "2026-11-28-2235",
   "2026-11-28-2200",
@@ -266,6 +267,678 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-29-0500": {
+   "date": "2026-11-29",
+   "slot": "0500",
+   "wstart": "2026-11-28T22:18:00Z",
+   "wend": "2026-11-29T00:32:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. forces successfully repelled six drones at Britain's RAF Lakenheath amid potential links to regional threat actors.",
+      "Fincantieri secures a major Italian Navy contract for its third Logistics Support Ship to be delivered by 2030 under a EUR 500 million deal.",
+      "L3Harris and Palantir move the U.S. Army's TITAN intelligence ground stations into full production, pairing advanced AI with field communications."
+     ],
+     "he": [
+      "כוחות ארה״ב הדפו בהצלחה שישה כטב״מים בבסיס חיל האוויר הבריטי RAF Lakenheath על רקע חשש לקשר לגורמי איום אזוריים.",
+      "חברת Fincantieri זכתה בחוזה מרכזי עבור אוניית התמיכה הלוגיסטית השלישית של הצי האיטלקי שתסופק עד שנת 2030 בהיקף של 500 מיליון אירו.",
+      "חברות L3Harris ו-Palantir מעבירות את תחנות המודיעין הקרקעיות TITAN של צבא ארה״ב לייצור סדרתי, תוך שילוב בינה מלאכותית מתקדמת עם תקשורת בשטח."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "U.S. Forces Repel Six Drones at Britain's RAF Lakenheath Amid Potential Iran Link",
+      "heading_he": "כוחות ארה״ב הודפו שישה כטב״מים בבסיס RAF Lakenheath בבריטניה על רקע קשר אפשרי לאיראן",
+      "he": "U.S. Forces Repel Six Drones at Britain's RAF Lakenheath Amid Potential Iran Link"
+     },
+     "s": {
+      "en": "U.S. personnel deployed counter-drone technology to neutralize six unidentified drones near RAF Lakenheath. Investigators are examining potential operational links to Iranian proxies.",
+      "he": "אנשי ארה״ב הפעילו טכנולוגיית הגנה נגד כטב״מים כדי לנטרל שישה כלים בלתי מאוישים בסמוך לבסיס RAF Lakenheath. החוקרים בוחנים קשרים מבצעיים אפשריים לשלוחים איראניים."
+     },
+     "what": {
+      "en": "According to reports citing knowledgeable sources, U.S. military forces utilized advanced counter-unmanned aerial systems to successfully intercept and repel six drones operating near Britain's RAF Lakenheath airbase. Intelligence analysts are reviewing telemetry and flight profiles to assess whether the operation originated from hostile regional actors, specifically noting potential Iranian involvement.",
+      "he": "על פי דיווחים המסתמכים על מקורות יודעי דבר, כוחות צבא ארה״ב השתמשו במערכות מתקדמות נגד כטב״מים כדי ליירט ולהדוף בהצלחה שישה כלים בלתי מאוישים שפעלו בסמוך לבסיס חיל האוויר הבריטי RAF Lakenheath. אנליסטים מודיעיניים בוחנים טלמטריה ומאפייני טיסה כדי להעריך האם המבצע מקורו בגורמים עוינים אזוריים, תוך ציון אפשרות למעורבות איראנית."
+     },
+     "figs": {
+      "seller": "Various",
+      "buyer": "U.S. Air Force",
+      "item": "C-UAS Interception at RAF Lakenheath",
+      "val": "N/A",
+      "deal_date": "2026-11-13",
+      "rep_date": "2026-11-28",
+      "en": "seller: Various · buyer: U.S. Air Force · item: C-UAS Interception at RAF Lakenheath · deal_date: 2026-11-13 · rep_date: 2026-11-28",
+      "he": "seller: Various · buyer: U.S. Air Force · item: C-UAS Interception at RAF Lakenheath · deal_date: 2026-11-13 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Highlights the growing vulnerability of allied European airbases to persistent drone reconnaissance and asymmetric harassment campaigns by hostile state actors.",
+      "he": "ממחיש את הפגיעות הגוברת של בסיסי חיל אוויר בעלי ברית באירופה מפני סיורי כטב״מים עיקשים ומסעות הטרדה אסימטריים מצד גורמי מדינה עוינים."
+     },
+     "israel": {
+      "en": "Reflects the global proliferation of multi-domain drone threats and the urgent operational requirement for layered counter-UAS architectures currently pioneered by Israeli defense tech.",
+      "he": "משקף את התפשטותם הגלובלית של איומי כטב״מים רב-ממדיים ואת הצורך המבצעי הדחוף בארכיטקטורות הגנה רב-שכבתיות שחלוצות בהן חברות הביטחון הישראליות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-forces-reportedly-repelled-six-drones-at-britains-raf-lakenheath-with-a-possible-link-to-iran/"
+      }
+     ],
+     "geo": {
+      "lat": 52.409,
+      "lng": 0.561,
+      "label_en": "RAF Lakenheath, United Kingdom",
+      "label_he": "בסיס RAF Lakenheath, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Counter-UAS Electronic Warfare Suite",
+       "name_he": "מערכת לוחמה אלקטרונית נגד כטב״מים",
+       "manufacturer": "U.S. Defense Contractors",
+       "country": "USA",
+       "category_en": "Counter-Drone Defense",
+       "category_he": "הגנה נגד כטב״מים",
+       "specs_en": "Multi-spectral detection, RF jamming, and kinetic soft-kill capabilities.",
+       "specs_he": "גילוי רב-ספקטרלי, שיבוש תדרים ויכולות ניטרול רכות."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/lakenheath.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "RAF Lakenheath facility where U.S. forces repelled incoming drone threats.",
+     "photo_caption_he": "מתקן RAF Lakenheath שבו כוחות ארה״ב הדפו איומי כטב״מים מתקרבים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. State Department Clears USD 621.9M F-16 Sustainment Package for Ukraine",
+      "heading_he": "מחלקת המדינה של ארה״ב אישרה חבילת תחזוקה למטוסי F-16 לאוקראינה בהיקף של 621.9 מיליון דולר",
+      "he": "U.S. State Department Clears USD 621.9M F-16 Sustainment Package for Ukraine"
+     },
+     "s": {
+      "en": "The foreign military sale covers comprehensive logistics, engine maintenance, and spare parts to keep Ukraine's operational F-16 fleet mission-capable.",
+      "he": "עסקת המכירה הצבאית לחו״ל כוללת לוגיסטיקה מקיפה, תחזוקת מנועים וחלקי חילוף לשמירת כשירות מבצעית של צי מטוסי ה-F-16 באוקראינה."
+     },
+     "what": {
+      "en": "The U.S. Department of State approved a Foreign Military Sale (FMS) package valued at USD 621.9 million to support Ukraine's F-16 fighter fleet. The package encompasses contractor logistics support, technical documentation, engine repair parts, and avionics sustainment.",
+      "he": "מחלקת המדינה של ארה״ב אישרה עסקת מכירה צבאית לחו״ל (FMS) בשווי 621.9 מיליון דולר לתמיכה בצי מטוסי הקרב F-16 של אוקראינה. החבילה כוללת תמיכה לוגיסטית של קבלנים, תיעוד טכני, חלקי חילוף למנועים ותחזוקת אוויוניקה."
+     },
+     "figs": {
+      "seller": "United States",
+      "buyer": "Ukraine",
+      "item": "F-16 Sustainment and Support Package",
+      "val": "USD 621.9M",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-26",
+      "en": "seller: United States · buyer: Ukraine · item: F-16 Sustainment and Support Package · val: USD 621.9M · deal_date: 2026-11-26 · rep_date: 2026-11-26",
+      "he": "seller: United States · buyer: Ukraine · item: F-16 Sustainment and Support Package · val: USD 621.9M · deal_date: 2026-11-26 · rep_date: 2026-11-26"
+     },
+     "why": {
+      "en": "Essential for maintaining the operational tempo and survivability of western-supplied fighter jets against ongoing Russian air campaigns.",
+      "he": "חיוני לשמירת הקצב המבצעי והשרידות של מטוסי הקרב שסופקו מהמערב מול מערכות האוויר הרוסיות הנמשכות."
+     },
+     "israel": {
+      "en": "Demonstrates the scale of long-term logistical sustainment required to keep advanced multi-role fighter aircraft operational in high-intensity combat zones.",
+      "he": "ממחיש את היקף התחזוקה הלוגיסטית לטווח ארוך הנדרש לשמירת כשירותם של מטוסי קרב רב-משימתיים מתקדמים באזורי לחימה בעצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/us-ukraine-f-16/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-Role Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Max speed Mach 2; operational range >3,200 km; armed with AMRAAM and precision munitions.",
+       "specs_he": "מהירות מרבית מאך 2; טווח מבצעי מעל 3,200 ק״מ; חמוש בטילי AMRAAM וחימוש מדויק."
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/2/2026/11/F-16-Ukraine.jpg",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: Airforce Technology / US Air Force",
+     "photo_credit_he": "תמונה: Airforce Technology / חיל האוויר של ארה״ב",
+     "photo_caption_en": "An F-16 fighter aircraft undergoing tactical preparation.",
+     "photo_caption_he": "מטוס קרב מסוג F-16 עובר הכנה טקטית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C4ISR / AI",
+     "typeHe": "מודיעין ובינה מלאכותית",
+     "h": {
+      "en": "L3Harris and Palantir Move U.S. Army TITAN Ground Stations into Production",
+      "heading_he": "L3Harris ו-Palantir מעבירות את תחנות הקרקע TITAN של צבא ארה״ב לייצור סדרתי",
+      "he": "L3Harris and Palantir Move U.S. Army TITAN Ground Stations into Production"
+     },
+     "s": {
+      "en": "The next-generation intelligence ground station pairs advanced artificial intelligence with tactical field communications, with first deliveries expected in early 2027.",
+      "he": "תחנת המודיעין הקרקעית מהדור החדש משלבת בינה מלאכותית מתקדמת עם תקשורת בשטח, כאשר המסירות הראשונות צפויות בתחילת 2027."
+     },
+     "what": {
+      "en": "L3Harris Technologies and Palantir have officially transitioned the U.S. Army's Tactical Intelligence Targeting Access Node (TITAN) program from development into series production. The ground stations leverage state-of-the-art AI algorithms to process multi-source sensor data and accelerate target acquisition for field commanders.",
+      "he": "חברות L3Harris Technologies ו-Palantir העבירו רשמית את תוכנית תחנת המודיעין הטקטית TITAN של צבא ארה״ב משלב הפיתוח לייצור סדרתי. תחנות הקרקע מנצלות אלגוריתמים מתקדמים של בינה מלאכותית לעיבוד נתוני חיישנים ממקורות מרובים והאצת סגירת מעגל אש למפקדי שטח."
+     },
+     "figs": {
+      "seller": "L3Harris / Palantir",
+      "buyer": "U.S. Army",
+      "item": "TITAN Intelligence Ground Stations",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: L3Harris / Palantir · buyer: U.S. Army · item: TITAN Intelligence Ground Stations · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: L3Harris / Palantir · buyer: U.S. Army · item: TITAN Intelligence Ground Stations · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Solves critical latency bottlenecks in modern multi-domain operations by automating intelligence fusion from space, air, and ground sensors.",
+      "he": "פתרון צווארי בקבוק קריטיים של השהיה בפעולות רב-ממדיות מודרניות על ידי אוטומציה של מיזוג מודיעין מחיישני חלל, אוויר וקרקע."
+     },
+     "israel": {
+      "en": "Aligns with advanced IDF digital transformation initiatives leveraging AI for rapid battlefield target generation and sensor-to-shooter integration.",
+      "he": "מתיישר עם יוזמות הטרנספורמציה הדיגיטלית המתקדמות של צה״ל המנצלות בינה מלאכותית ליצירת מטרות מהירה ושילוב חיישן-ליורה בשדה הקטרוני."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/l3harris-and-palantir-put-u-s-armys-titan-ground-stations-into-production-pairing-ai-with-field-communications/"
+      }
+     ],
+     "geo": {
+      "lat": 38.895,
+      "lng": -77.036,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "TITAN Ground Station",
+       "name_he": "תחנת קרקע TITAN",
+       "manufacturer": "L3Harris / Palantir",
+       "country": "USA",
+       "category_en": "AI-Powered Intelligence Ground Station",
+       "category_he": "תחנת מודיעין קרקעית מבוססת בינה מלאכותית",
+       "specs_en": "Multi-source sensor fusion, tactical edge processing, AI target nomination.",
+       "specs_he": "מיזוג חיישנים רב-מקורות, עיבוד קצה טקטי, מועמדות מטרות מבוססת בינה מלאכותית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/titan.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: L3Harris / Palantir",
+     "photo_credit_he": "תמונה: L3Harris / Palantir",
+     "photo_caption_en": "TITAN ground station vehicle configuration for tactical army units.",
+     "photo_caption_he": "תצורת רכב תחנת הקרקע TITAN עבור יחידות צבא טקטיות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BR",
+     "countryHe": "ברזיל",
+     "type": "Transport Aircraft",
+     "typeHe": "מטוס תובלת מטען",
+     "h": {
+      "en": "Embraer and ALADA Sign Government-to-Government Agreement for KC-390 and A-29 Sales",
+      "heading_he": "אמבראר ו-ALADA חתמו על הסכם ממשלתי למכירת מטוסי KC-390 ו-A-29",
+      "he": "Embraer and ALADA Sign Government-to-Government Agreement for KC-390 and A-29 Sales"
+     },
+     "s": {
+      "en": "The framework agreement establishes a streamlined mechanism for government-to-government export sales of Embraer's KC-390 Millennium and A-29 Super Tucano aircraft.",
+      "he": "הסכם המסגרת קובע מנגנון יעיל למכירות ייצוא ממשלתיות של מטוסי ה-KC-390 Millennium ו-A-29 Super Tucano מתוצרת אמבראר."
+     },
+     "what": {
+      "en": "Embraer and Brazil's governmental agency ALADA have signed a formal framework agreement designed to facilitate government-to-government sales of defense aircraft. The pact targets expanding markets across Latin America and Africa for the KC-390 Millennium transport jet and A-29 Super Tucano turboprop.",
+      "he": "חברת אמבראר והסוכנות הממשלתית הברזילאית ALADA חתמו על הסכם מסגרת רשמי שנועד להקל על עסקאות ממשלה-לממשלה למכירת מטוסי הגנה. ההסכם מכוון להרחבת שווקים באמריקה הלטינית ובאפריקה עבור מטוס התובלה KC-390 Millennium ומטוס התקיפה הקל A-29 Super Tucano."
+     },
+     "figs": {
+      "seller": "Embraer / ALADA",
+      "buyer": "Export Clients",
+      "item": "KC-390 Millennium & A-29 Super Tucano",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Embraer / ALADA · buyer: Export Clients · item: KC-390 Millennium & A-29 Super Tucano · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Embraer / ALADA · buyer: Export Clients · item: KC-390 Millennium & A-29 Super Tucano · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Bolsters Brazil's defense manufacturing footprint by providing standardized G2G procurement channels for emerging international customers.",
+      "he": "מחזק את נוכחות הייצור הביטחוני של ברזיל על ידי אספקת ערוצי רכש ממשלתיים תקניים ללקוחות בינלאומיים מתפתחים."
+     },
+     "israel": {
+      "en": "Embraer aircraft frequently incorporate advanced Israeli avionics, EW systems, and communications payloads, strengthening indirect defense industrial ties.",
+      "he": "מטוסי אמבראר משלבים לעיתים קרובות אוויוניקה ישראלית מתקדמת, מערכות לוחמה אלקטרונית ומטעני ייעוד תקשורתיים, המחזקים קשרים תעשייתיים ביטחוניים עקיפים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-embraer-and-alada-sign-agreement-for-government-to-government-sales-of-the-kc-390-millennium-and-a-29-super-tucano"
+      }
+     ],
+     "geo": {
+      "lat": -15.793,
+      "lng": -47.882,
+      "label_en": "Brasilia, Brazil",
+      "label_he": "ברזיליה, ברזיל"
+     },
+     "systems": [
+      {
+       "name_en": "KC-390 Millennium",
+       "name_he": "KC-390 מילניום",
+       "manufacturer": "Embraer",
+       "country": "Brazil",
+       "category_en": "Military Transport Aircraft",
+       "category_he": "מטוס תובלה צבאי",
+       "specs_en": "Payload capacity 26 tons; speed Mach 0.8; tactical airlift and aerial refueling.",
+       "specs_he": "כושר מטען 26 טון; מהירות מאך 0.8; תובלה טקטית ותדלוק אווירי."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/kc390.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Embraer",
+     "photo_credit_he": "תמונה: אמבראר",
+     "photo_caption_en": "An Embraer KC-390 Millennium transport aircraft in flight.",
+     "photo_caption_he": "מטוס תובלה מסוג Embraer KC-390 Millennium בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Armored Vehicles",
+     "typeHe": "רكבי קרב משוריינים",
+     "h": {
+      "en": "Romania Cancels Order for 66 Additional Rheinmetall Lynx KF41 Combat Vehicles",
+      "heading_he": "רומניה ביטלה את ההזמנה ל-66 רכבי קרב נוספים מסוג Rheinmetall Lynx KF41",
+      "he": "Romania Cancels Order for 66 Additional Rheinmetall Lynx KF41 Combat Vehicles"
+     },
+     "s": {
+      "en": "The Romanian Ministry of Defence has called off the EUR 738 million procurement option for an additional batch of Lynx infantry fighting vehicles.",
+      "he": "משרד ההגנה של רומניה ביטל את אופציית הרכש בשווי 738 מיליון אירו עבור סדרה נוספת של רכבי חיра משוריינים מסוג Lynx."
+     },
+     "what": {
+      "en": "In a major budgetary adjustment, the Romanian Ministry of Defence has cancelled a framework option to acquire 66 additional Lynx KF41 combat vehicles from German defense contractor Rheinmetall. The cancelled procurement order was valued at EUR 738 million, reflecting shifting defense priorities and fiscal allocations within Bucharest.",
+      "he": "במסגרת התאמה תקציבית משמעותית, משרד ההגנה של רומניה ביטל אופציית מסגרת לרכישת 66 רכבי קרב נוספים מסוג Lynx KF41 מהקבלן הביטחוני הגרמני Rheinmetall. הזמנת הרכש שבוטלה הוערכה ב-738 מיליון אירו, דבר המשקף סדרי עדיפויות משתנים בהגנה והקצאות פיסקאליות בוקרשט."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Romania",
+      "item": "Lynx KF41 Combat Vehicles",
+      "val": "EUR 738M",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: Rheinmetall · buyer: Romania · item: Lynx KF41 Combat Vehicles · val: EUR 738M · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: Rheinmetall · buyer: Romania · item: Lynx KF41 Combat Vehicles · val: EUR 738M · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Represents a notable setback for European heavy armored vehicle procurement programs amid competing modernization demands across NATO's eastern flank.",
+      "he": "מהווה עיכוב בולט בתוכניות הרכש של רכבי קרב כבדים באירופה על רקע דרישות מודרניזציה מתחרות לאורך האגף המזרחי של נאט״ו."
+     },
+     "israel": {
+      "en": "The Lynx turret architecture incorporates combat-proven subsystem technologies developed by Israeli defense firms, making European platform adjustments relevant to local systems integration.",
+      "he": "ארכיטקטורת הצריח של ה-Lynx משלבת טכנולוגיות תת-מערכת מוכחות בקרב שפותחו על ידי חברות ביטחון ישראליות, מה שהופך התאמות פלטפורמה אירופיות לרלוונטיות עבור אינטגרציית מערכות מקומיות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/major-order-for-combat-vehicles-romania-calls-off-further-lynx-combat-vehicles-from-rheinmetall-order-value-738-million-eur"
+      }
+     ],
+     "geo": {
+      "lat": 44.426,
+      "lng": 26.102,
+      "label_en": "Bucharest, Romania",
+      "label_he": "בוקרשט, רומניה"
+     },
+     "systems": [
+      {
+       "name_en": "Lynx KF41",
+       "name_en_he": "לינקס KF41",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Infantry Fighting Vehicle",
+       "category_he": "רכב לחימה חיرا",
+       "specs_en": "Modular combat vehicle, 30mm autocannon, active protection systems integration.",
+       "specs_he": "רכב קרב מודולרי, תותח אוטומטי 30 מ״מ, שילוב מערכות הגנה אקטיבית."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/lynx.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: Rheinmetall",
+     "photo_caption_en": "A Rheinmetall Lynx KF41 infantry fighting vehicle.",
+     "photo_caption_he": "רכב לחימה חיرا מסוג Rheinmetall Lynx KF41.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "Armored Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "Lithuania Signs EUR 1.3 Billion Contract for 100 CV90 Infantry Fighting Vehicles",
+      "heading_he": "ליטא חתמה על חוזה בשווי 1.3 מיליארד אירו עבור 100 רכבי חיرا מסוג CV90",
+      "he": "Lithuania Signs EUR 1.3 Billion Contract for 100 CV90 Infantry Fighting Vehicles"
+     },
+     "s": {
+      "en": "Vilnius formalizes a major procurement for 100 CV90 MkIV Nordic Edition IFVs, becoming the lead nation to execute the multi-country joint order.",
+      "he": "וילנה ממסדת רכש מרכזי של 100 רכבי חיرا מסוג CV90 MkIV Nordic Edition, והופכת למדינה המובילה המוציאה לפועל את ההזמנה המשותפת רב-לאומית."
+     },
+     "what": {
+      "en": "Lithuania has officially signed a EUR 1.3 billion (USD 1.42 billion) contract to acquire 100 CV90 MkIV infantry fighting vehicles. Procured as part of a joint multi-national European framework, Lithuania is the first of participating nations to advance the contract to series production.",
+      "he": "ליטא חתמה רשמית על חוזה בשווי 1.3 מיליארד אירו (1.42 מיליארד דולר) לרכישת 100 רכבי לחימה חיرا מסוג CV90 MkIV. הרכש בוצע במסגרת מסגרת אירופית רב-לאומית משותפת, וליטא היא הראשונה מבין המדינות המשתתפות שמקדמת את החוזה לייצור סדרתי."
+     },
+     "figs": {
+      "seller": "BAE Systems Hägglunds",
+      "buyer": "Lithuania",
+      "item": "CV90 MkIV IFVs",
+      "val": "EUR 1.3B",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: BAE Systems Hägglunds · buyer: Lithuania · item: CV90 MkIV IFVs · val: EUR 1.3B · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: BAE Systems Hägglunds · buyer: Lithuania · item: CV90 MkIV IFVs · val: EUR 1.3B · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Substantially upgrades the mechanized firepower and anti-drone survivability of Baltic ground forces amid heightened regional deterrence.",
+      "he": "משדרג משמעותית את כוח האש הממוכן ואת שרידות הכוחות הקרקעיים הבלטיים נגד כטב״מים על רקע הרתעה אזורית מוגברת."
+     },
+     "israel": {
+      "en": "Modern IFV upgrades frequently integrate advanced active protection systems and electro-optical sights analogous to Israeli defense technology standards.",
+      "he": "שדרוגי רכבי חיرا מודרניים משלבים לעיתים קרובות מערכות הגנה אקטיבית מתקדמות וכוונות אלקטרו-אופטיות המקבילות לתקני הטכנולוגיה הביטחונית בישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/lithuania-signs-1-4-billion-deal-for-100-cv90-fighting-vehicles/"
+      }
+     ],
+     "geo": {
+      "lat": 54.687,
+      "lng": 25.279,
+      "label_en": "Vilnius, Lithuania",
+      "label_he": "וילנה, ליטא"
+     },
+     "systems": [
+      {
+       "name_en": "CV90 MkIV Nordic Edition",
+       "name_he": "CV90 MkIV נורדיק אדישן",
+       "manufacturer": "BAE Systems Hägglunds",
+       "country": "Sweden",
+       "category_en": "Infantry Fighting Vehicle",
+       "category_he": "רכב לחימה חיرا",
+       "specs_en": "Digital turret, 35mm cannon, anti-drone sensor integration, rubber tracks.",
+       "specs_he": "צריח דיגיטלי, תותח 35 מ״מ, אינטגרציית חיישני נגד כטב״מים, זחלי גומי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/cv90.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: BAE Systems",
+     "photo_credit_he": "תמונה: BAE Systems",
+     "photo_caption_en": "A CV90 MkIV infantry fighting vehicle during trials.",
+     "photo_caption_he": "רכב לחימה חיرا מסוג CV90 MkIV במהלך ניסויים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "Fincantieri Awarded EUR 500 Million Contract for Italian Navy's Third LSS Logistic Support Ship",
+      "heading_he": "Fincantieri זכתה בחוזה בשווי 500 מיליון אירו לאוניית התמיכה הלוגיסטית השלישית של הצי האיטלקי",
+      "he": "Fincantieri Awarded EUR 500 Million Contract for Italian Navy's Third LSS Logistic Support Ship"
+     },
+     "s": {
+      "en": "Fincantieri will construct the third Logistic Support Ship entirely at its Castellammare di Stabia yard, with scheduled delivery to the Italian Navy by 2030.",
+      "he": "Fincantieri תבנה את אוניית התמיכה הלוגיסטית השלישית במלואה במספנת קסטלמארה די סטאביה, עם מסירה מתוכננת לצי האיטלקי עד שנת 2030."
+     },
+     "what": {
+      "en": "Italian shipbuilder Fincantieri has signed a formal contract valued at approximately EUR 500 million to build the Italian Navy's third Logistic Support Ship (LSS). Construction will take place at the Castellammare di Stabia shipyard near Naples, with final fleet delivery slated for 2030.",
+      "he": "בנאיות הספינות האיטלקית Fincantieri חתמה על חוזה רשמי בשווי של כ-500 מיליון אירו לבניית אוניית התמיכה הלוגיסטית השלישית (LSS) עבור הצי האיטלקי. הבנייה תתבצע במספנת קסטלמארה די סטאביה שליד נאפולי, כאשר המסירה הסופית לצי מתוכננת לשנת 2030."
+     },
+     "figs": {
+      "seller": "Fincantieri",
+      "buyer": "Italian Navy",
+      "item": "Logistic Support Ship (LSS)",
+      "val": "EUR 500M",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Fincantieri · buyer: Italian Navy · item: Logistic Support Ship (LSS) · val: EUR 500M · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Fincantieri · buyer: Italian Navy · item: Logistic Support Ship (LSS) · val: EUR 500M · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Enhances blue-water operational endurance, fleet replenishment capabilities, and humanitarian support reach across the Mediterranean and international waters.",
+      "he": "משפר את סיבולת הפעילות במים עמוקים, יכולות אספקה מחדש לצי והיקף הסיוע ההומניטרי בים התיכון ובמים הבינלאומיים."
+     },
+     "israel": {
+      "en": "Demonstrates European naval fleet modernization trends focusing on extended logistical self-sufficiency, paralleling regional blue-water requirements.",
+      "he": "ממחיש את מגמות מודרניזציית הצי היימי באירופה המתמקדות בעצמאות לוגistית מורחבת, המקבילה לדרישות מים עמוקים אזוריות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/fincantieri-to-deliver-italian-navys-third-logistics-support-ship-by-2030-under-e500-million-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 40.697,
+      "lng": 14.483,
+      "label_en": "Castellammare di Stabia, Italy",
+      "label_he": "קסטלמארה די סטאביה, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "Vulcano-Class LSS",
+       "name_he": "אוניית תמיכה לוגיסטית מסדרת וולקנו",
+       "manufacturer": "Fincantieri",
+       "country": "Italy",
+       "category_en": "Logistic Support Ship",
+       "category_he": "אוניית תמיכה לוגיסטית",
+       "specs_en": "Length 193 meters; displacement ~27,200 tons; dual replenishment at sea (RAS) capabilities.",
+       "specs_he": "אורך 193 מטר; הדחק כ-27,200 טון; יכולות תדלוק והעברת אספקה כפולות בים (RAS)."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/lss.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Fincantieri",
+     "photo_credit_he": "תמונה: Fincantieri",
+     "photo_caption_en": "Rendering of the Italian Navy Logistic Support Ship.",
+     "photo_caption_he": "הדמיה של אוניית התמיכה הלוגיסטית של הצי האיטלקי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Vessels",
+     "typeHe": "כלי שיט ימיים",
+     "h": {
+      "en": "Canadian Coast Guard Takes Delivery of First Arctic and Offshore Patrol Ship Donjek",
+      "heading_he": "משמר החופים הקנדי קיבל לידיו את אוניית הסיור הארקטית והחופית הראשונה Donjek",
+      "he": "Canadian Coast Guard Takes Delivery of First Arctic and Offshore Patrol Ship Donjek"
+     },
+     "s": {
+      "en": "Irving Shipbuilding delivered the new patrol vessel Donjek at Halifax Shipyard to bolster Canada's northern maritime sovereignty and rescue operations.",
+      "he": "חברת Irving Shipbuilding מסרה את אוניית הסיור החדשה Donjek במספנת הליפקס כדי לחזק את הריבונות הימית הצפונית של קנדה ומבצעי החילוץ."
+     },
+     "what": {
+      "en": "Irving Shipbuilding formally handed over the Arctic and Offshore Patrol Ship (AOPS) Donjek to the Canadian Coast Guard during a ceremony at Halifax Shipyard. Donjek is the first of two specialized vessels transferred to replace aging offshore patrol craft and expand high-latitude operational capabilities.",
+      "he": "חברת Irving Shipbuilding מסרה רשמית את אוניית הסיור הארקטית והחופית (AOPS) Donjek למשמר החופים הקנדי במהלך טקס במספנת הליפקס. Donjek היא הראשונה מבין שתי ספינות ייעודיות המועברות כדי להחליף כלי שיט מיושנים ולהרחיב יכולות מבצעיות בקווי רוחב גבוהים."
+     },
+     "figs": {
+      "seller": "Irving Shipbuilding",
+      "buyer": "Canadian Coast Guard",
+      "item": "Donjek AOPS Patrol Vessel",
+      "val": "N/A",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: Irving Shipbuilding · buyer: Canadian Coast Guard · item: Donjek AOPS Patrol Vessel · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: Irving Shipbuilding · buyer: Canadian Coast Guard · item: Donjek AOPS Patrol Vessel · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Crucial for asserting territorial sovereignty, ice navigation, and environmental monitoring across Canada's vulnerable northern Arctic passages.",
+      "he": "חיוני להבטחת ריבונות טריטוריאלית, ניווט בקרח ופיקוח סביבתי ברחבי המעברים הארקטיים הצפוניים והפגיעים של קנדה."
+     },
+     "israel": {
+      "en": "Highlights specialized polar and rough-water shipbuilding methodologies relevant to maritime security forces operating in challenging littoral environments.",
+      "he": "ממחיש מתודולוגיות בניית ספינות מיוחדות לקטבים ולמים סוערים הרלוונטיות לכוחות ביטחון ימיים הפועלים בסביבות חופיות מאתגרות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/canadian-coast-guard-receives-first-arctic-and-offshore-patrol-ship-from-irving-with-second-due-in-2027/"
+      }
+     ],
+     "geo": {
+      "lat": 44.648,
+      "lng": -63.575,
+      "label_en": "Halifax, Canada",
+      "label_he": "הליפקס, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "AOPS Donjek",
+       "name_en_he": "AOPS Donjek",
+       "manufacturer": "Irving Shipbuilding",
+       "country": "Canada",
+       "category_en": "Arctic Offshore Patrol Vessel",
+       "category_he": "אוניית סיור ארקטית וחופית",
+       "specs_en": "Ice-strengthened hull, length 103 meters, helicopter flight deck, multi-role crane.",
+       "specs_en_he": "גוף מחוזק בקרח, אורך 103 מטר, סיפון טיסה למסוקים, מנוף רב-משימתי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/donjek.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Irving Shipbuilding",
+     "photo_credit_he": "תמונה: Irving Shipbuilding",
+     "photo_caption_en": "The AOPS Donjek during delivery proceedings at Halifax Shipyard.",
+     "photo_caption_he": "אוניית הסיור Donjek במהלך הליך המסירה במספנת הליפקס.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus coverage: Germany (Lynx KF41 cancellation), UK (RAF Lakenheath C-UAS), Ukraine (F-16 sustainment), Lithuania (CV90 contract), Canada (AOPS Donjek delivery), Italy (LSS naval contract)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "סיקור מיקוד מדינות: גרמניה (ביטול Lynx KF41), בריטניה (C-UAS ב-RAF Lakenheath), אוקראינה (תחזוקת F-16), ליטא (חוזה CV90), קנדה (מסירת AOPS Donjek), איטליה (חוזה ימי LSS)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor implementation timelines for Lithuania's newly contracted CV90 MkIV fleet across Baltic defense exercises.",
+     "Track follow-up security findings regarding the origin and payload capabilities of drones intercepted at RAF Lakenheath.",
+     "Observe potential secondary market impacts following Romania's cancellation of additional Rheinmetall Lynx vehicle options.",
+     "Evaluate progress on Fincantieri's Castellammare di Stabia shipyard preparations for the Italian Navy's third LSS vessel."
+    ],
+    "he": [
+     "מעקב אחר לוחות זמנים ליישום צי ה-CV90 MkIV החדש של ליטא במסגרת תרגילים ביטחוניים בלטיים.",
+     "מעקב אחר ממצאי אבטחה נוספים בנוגע למקור וליכולות המטען של הכטב״מים שיורטו בבסיס RAF Lakenheath.",
+     "בחינת השפעות שток משניות בעקבות ביטול אופציות רכבי ה-Lynx של Rheinmetall מצד רומניה.",
+     "הערכת ההתקדמות בהכנות מספנת קסטלמארה די סטאביה של Fincantieri לקראת בניית אוניית ה-LSS השלישית של הצי האיטלקי."
+    ]
+   },
+   "edition_key": "2026-11-29-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-11-29-0000": {
    "date": "2026-11-29",
    "slot": "0000",
