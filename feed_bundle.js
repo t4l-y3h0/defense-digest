@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-29-1000",
+ "updated_at": "2026-11-29-1130",
  "dates": [
+  "2026-11-29-1130",
   "2026-11-29-1000",
   "2026-11-29-0800",
   "2026-11-29-0500",
@@ -270,6 +271,633 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-29-1130": {
+   "date": "2026-11-29",
+   "slot": "1130",
+   "wstart": "2026-11-29T07:48:00Z",
+   "wend": "2026-11-29T08:48:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Army Details Plans to Deploy 20 Air Defense Sites Across Guam",
+      "White House Seeks Stopgap Budget Exemptions to Protect Golden Dome Missile Defense",
+      "Briefly noted: Finnish Army Highlights Counter-Drone Role of New CV9035 Mk IV IFVs",
+      "New Imagery Surfaces of China's Z-21 Heavy Attack Helicopter Prototype"
+     ],
+     "he": [
+      "צבא ארה״ב מפרט תוכנית לפריסת 20 אתרי הגנה אווירית ברחבי גואם",
+      "הבית הלבן מבקש חריגות תקציב בהחלטת ההמשך כדי להגן על תוכנית Golden Dome",
+      "בקצרה: צבא פינלנד מדגיש את יכולת ההגנה מכטב״מים של נגמ״שי CV9035 Mk IV החדשים",
+      "תיעוד חדש חושף פרטים נוספים של מסוק התקיפה הכבד הסיני Z-21"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד טילים",
+     "h": {
+      "en": "U.S. Army Details Plans to Deploy 20 Air Defense Sites Across Guam",
+      "he": "צבא ארה״ב מפרט תוכנית לפריסת 20 אתרי הגנה אווירית ברחבי גואם"
+     },
+     "s": {
+      "en": "A Congressional Research Service (CRS) report published on November 18, 2026 reveals U.S. Army plans to establish 20 Indirect Fire Protection Capability (IFPC) and air defense sites on Guam. The architecture aims to harden critical Indo-Pacific military installations against cruise, ballistic, and drone threats.",
+      "he": "דוח של שירות המחקר של הקונגרס האמריקאי (CRS) שפורסם ב-18 בנובמבר 2026 חושף את תוכנית צבא ארה״ב להקמת 20 אתרי הגנה אווירית ומערכי IFPC להגנת האי גואם. המערך נועד למגן מתקנים צבאיים קריטיים בזירה ההודו-פסיפית מפני איומי טילי שיוט, טילים בליסטיים וכטב״מים."
+     },
+     "what": {
+      "en": "According to the nonpartisan Congressional Research Service report, the U.S. Army intends to emplace 20 air defense sites across the U.S. territory of Guam as part of an integrated, layered defense architecture for key bases and logistics hubs in the Western Pacific.",
+      "he": "על פי דוח ה-CRS, צבא ארה״ב מתכנן לפרוס 20 אתרי הגנה אווירית ברחבי הטריטוריה האמריקאית גואם, כחלק ממאמץ רב-שכבתי להגנת בסיסים אסטרטגיים ומרכזי לוגיסטיקה במערב האוקיינוס השקט."
+     },
+     "figs": {
+      "seller": "U.S. Defense Industry",
+      "buyer": "U.S. Army",
+      "item": "20 Guam air defense / IFPC sites",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-11-26",
+      "en": "seller: U.S. Defense Industry · buyer: U.S. Army · item: 20 Guam air defense / IFPC sites · val: Not disclosed · deal_date: 2026-11-18 · rep_date: 2026-11-26",
+      "he": "seller: U.S. Defense Industry · buyer: U.S. Army · item: 20 Guam air defense / IFPC sites · val: Not disclosed · deal_date: 2026-11-18 · rep_date: 2026-11-26"
+     },
+     "why": {
+      "en": "Guam serves as the primary U.S. power-projection hub in the Western Pacific; establishing 20 dispersed defense sites reflects growing concern over saturation strikes from Chinese long-range precision munitions.",
+      "he": "גואם מהווה מוקד מרכזי להקרנת כוח אמריקאית במערב האוקיינוס השקט; פריסת 20 אתרים מבוזרים משקפת היערכות לאיומי רוויה מצד חימוש מדויק ארוך טווח של סין."
+     },
+     "israel": {
+      "en": "Israel's Rafael and Elbit have partnered on U.S. air defense components (including Iron Dome / SkyHunter variants for IFPC evaluation), making Guam's distributed architecture a relevant benchmark for multi-layered base defense.",
+      "he": "לתעשיות הביטחוניות בישראל (רפאל ואלביט) מעורבות בפרויקטים של הגנה אווירית בארה״ב ובתפיסת ההגנה הרב-שכבתית, והמודל המבוזר בגואם רלוונטי ללקחי הגנה על בסיסים אסטרטגיים."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/us-army-details-its-plans-for-guam-air-defences-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 13.44,
+      "lng": 144.79,
+      "label_en": "Guam, Western Pacific",
+      "label_he": "גואם, מערב האוקיינוס השקט"
+     },
+     "systems": [
+      {
+       "name_en": "Indirect Fire Protection Capability (IFPC)",
+       "name_he": "מערך הגנה מירי עקיף (IFPC)",
+       "manufacturer": "Dynetics / U.S. Army",
+       "country": "USA",
+       "category_en": "Mobile Ground-Based Air Defense System",
+       "category_he": "מערכת הגנה אווירית קרקעית ניידת",
+       "specs_en": "Designed to counter unmanned aerial systems, cruise missiles, rockets, artillery, and mortars in fixed and semi-fixed site defense.",
+       "specs_he": "מיועדת ליירוט כטב״מים, טילי שיוט, רקטות, ארטילריה ופצצות מרגמה בהגנה על אתרים קבועים וניידים למחצה."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-scaled.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED",
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Defense Funding",
+     "typeHe": "תקצוב הגנה מטילים",
+     "h": {
+      "en": "White House Seeks Stopgap Budget Exemptions to Protect Golden Dome Missile Defense",
+      "he": "הבית הלבן מבקש חריגות תקציב בהחלטת ההמשך כדי להגן על תוכנית Golden Dome"
+     },
+     "s": {
+      "en": "The White House and Pentagon are requesting legislative funding 'anomalies' in the upcoming continuing resolution (CR) to shield the Golden Dome missile defense architecture, munitions ramp-up, and naval modernization from spending freezes. Officials warn that without exemptions, priority defense programs face severe schedule disruption.",
+      "he": "הבית הלבן והפנטגון מבקשים להכניס חריגות תקציביות (Anomalies) בהחלטת ההמשך הבאה כדי להגן על מערך ההגנה מטילים Golden Dome, הרחבת ייצור החימוש ותוכניות צי חדשות מהקפאת תקציבים. גורמים רשמיים מזהירים כי ללא חריגות אלו, תוכניות הליבה צפויות לשיבושים חמורים."
+     },
+     "what": {
+      "en": "As Congress prepares for another potential long-term continuing resolution, the administration has submitted formal anomaly requests to allow new-start funding and production increases for Golden Dome, the proposed Trump battleship, and critical munitions stockpiles.",
+      "he": "לקראת אפשרות של החלטת המשך ארוכת טווח בקונגרס, הממשל הגיש בקשות רשמיות לחריגות תקציביות שיאפשרו התנעת תוכניות חדשות והאצת ייצור עבור Golden Dome, אוניית המערכה המתוכננת ומלאי החימושים."
+     },
+     "figs": {
+      "seller": "U.S. Defense Prime Contractors",
+      "buyer": "U.S. Department of Defense",
+      "item": "Golden Dome & Munitions Ramp-Up CR Anomalies",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-11-25",
+      "en": "seller: U.S. Defense Prime Contractors · buyer: U.S. Department of Defense · item: Golden Dome & Munitions Ramp-Up CR Anomalies · val: Not disclosed · deal_date: 2026-11-24 · rep_date: 2026-11-25",
+      "he": "seller: U.S. Defense Prime Contractors · buyer: U.S. Department of Defense · item: Golden Dome & Munitions Ramp-Up CR Anomalies · val: Not disclosed · deal_date: 2026-11-24 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Under standard CR rules, the Pentagon cannot initiate new programs or scale production rates above prior-year levels, making anomaly clauses decisive for keeping Golden Dome on schedule.",
+      "he": "תחת כללי תקציב המשך רגילים, הפנטגון אינו רשאי לפתוח תוכניות חדשות או להגדיל קצבי ייצור מעבר לשנה הקודמת, ולכן סעיפי החריגה קריטיים לשמירת לוחות הזמנים של Golden Dome."
+     },
+     "israel": {
+      "en": "Golden Dome's multi-layered homeland missile defense concept draws heavily on operational lessons from Israel's Iron Dome, David's Sling, and Arrow architectures, with potential industrial cooperation opportunities for Israeli defense firms.",
+      "he": "תפיסת ההגנה הרב-שכבתית של Golden Dome נשענת במידה רבה על הניסיון המבצעי של מערכות כיפת ברזל, קלע דוד וחץ, ועשויה לייצר הזדמנויות לשיתופי פעולה טכנולוגיים עם תעשיות ישראליות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/why-the-pentagon-is-asking-for-anomalies-as-it-plans-for-a-long-term-cr/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "Pentagon, Arlington, Virginia",
+      "label_he": "הפנטגון, ארלינגטון, וירג׳יניה"
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/12/251222_trump_battleship_announcement_GettyImages-2253189162-e1776806446429.jpg",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-1130__a2",
+       "name_en": "Golden Dome & Munitions Ramp-Up CR Anomalies",
+       "name_he": "Golden Dome & Munitions Ramp-Up CR Anomalies (תקצוב הגנה מטילים)",
+       "manufacturer": "U.S. Defense Prime Contractors",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: U.S. Defense Prime Contractors · buyer: U.S. Department of Defense · item: Golden Dome & Munitions Ramp-Up CR Anomalies · val: Not disclosed · deal_date: 2026-11-24 · rep_date: 2026-11-25",
+       "specs_he": "seller: U.S. Defense Prime Contractors · buyer: U.S. Department of Defense · item: Golden Dome & Munitions Ramp-Up CR Anomalies · val: Not disclosed · deal_date: 2026-11-24 · rep_date: 2026-11-25"
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Counter-UAS / Armor",
+     "typeHe": "הגנה מכטב״מים / רק״ם",
+     "h": {
+      "en": "Briefly noted: Finnish Army Highlights Counter-Drone Role of New CV9035 Mk IV IFVs",
+      "he": "בקצרה: צבא פינלנד מדגיש את יכולת ההגנה מכטב״מים של נגמ״שי CV9035 Mk IV החדשים"
+     },
+     "s": {
+      "en": "The Finnish Army stated on November 28, 2026 that its incoming CV9035 Mk IV Nordic Edition infantry fighting vehicles will boost mechanized firepower while helping protect nearby troops from aerial drone threats.",
+      "he": "צבא פינלנד הודיע ב-28 בנובמבר 2026 כי נגמ״שי הלחימה החדשים מדגם CV9035 Mk IV Nordic Edition יגבירו את כוח האש של החי״ר הממוכן ויסייעו בהגנה על כוחות סמוכים מפני איומי כטב״מים."
+     },
+     "what": {
+      "en": "The Finnish Army highlighted the integrated air-defense and counter-UAS utility of the CV9035 Mk IV Nordic Edition alongside enhanced mobility and lethality for mechanized units.",
+      "he": "צבא פינלנד הדגיש את יכולות היירוט וההגנה מפני כטב״מים של דגם ה-CV9035 Mk IV Nordic Edition לצד שיפור הניידות וכוח האש של היחידות הממוכנות."
+     },
+     "figs": {
+      "seller": "BAE Systems Hagglunds",
+      "buyer": "Finnish Army",
+      "item": "CV9035 Mk IV Nordic Edition IFV",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-28",
+      "en": "seller: BAE Systems Hagglunds · buyer: Finnish Army · item: CV9035 Mk IV Nordic Edition IFV · val: Not disclosed · rep_date: 2026-11-28",
+      "he": "seller: BAE Systems Hagglunds · buyer: Finnish Army · item: CV9035 Mk IV Nordic Edition IFV · val: Not disclosed · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Integrating counter-drone protection directly onto frontline IFVs reflects NATO's urgent adaptation to ubiquitous tactical UAVs in high-intensity land warfare.",
+      "he": "שילוב יכולות הגנה מכטב״מים ישירות על נגמ״שי לחימה קדמיים משקף את ההתאמה הדחופה של נאט״ו לאיום הרחפנים הטקטיים בשדה הקרב היבשתי."
+     },
+     "israel": {
+      "en": "Demonstrates growing European demand for vehicle-mounted C-UAS sensors and airburst effectors—a market where Rafael, Elbit, and Smart Shooter actively compete.",
+      "he": "מדגיש את הביקוש האירופי הגובר לחיישני C-UAS ואמצעי יירוט רכובים על רק״ם, תחום שבו פועלות רפאל, אלביט וסמארט שוטר."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/finnish-army-says-new-cv9035-vehicles-will-give-infantry-more-firepower-and-help-protect-nearby-troops-from-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 60.17,
+      "lng": 24.94,
+      "label_en": "Helsinki, Finland",
+      "label_he": "הלסינקי, פינלנד"
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Finnish-Army-says-new-CV9035-vehicles-will-give-infantry-more-firepower-and-help-protect-nearby-troops-from-drones.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-1130__a3",
+       "name_en": "CV9035 Mk IV Nordic Edition IFV",
+       "name_he": "CV9035 Mk IV Nordic Edition IFV (הגנה מכטב״מים / רק״ם)",
+       "manufacturer": "BAE Systems Hagglunds",
+       "country": "FI",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: BAE Systems Hagglunds · buyer: Finnish Army · item: CV9035 Mk IV Nordic Edition IFV · val: Not disclosed · rep_date: 2026-11-28",
+       "specs_he": "seller: BAE Systems Hagglunds · buyer: Finnish Army · item: CV9035 Mk IV Nordic Edition IFV · val: Not disclosed · rep_date: 2026-11-28"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Attack Helicopter",
+     "typeHe": "מסוק תקיפה",
+     "h": {
+      "en": "New Imagery Surfaces of China's Z-21 Heavy Attack Helicopter Prototype",
+      "he": "תיעוד חדש חושף פרטים נוספים של מסוק התקיפה הכבד הסיני Z-21"
+     },
+     "s": {
+      "en": "A newly surfaced photograph shared by Chinese military aviation analyst Andreas Rupprecht provides a clear side view of China's Z-21 heavy attack helicopter. Based on the Z-20 utility airframe, the Z-21 gives the PLA a heavier, longer-range gunship counterpart to the U.S. AH-64 Apache.",
+      "he": "תמונה חדשה שפורסמה על ידי חוקר התעופה הצבאית הסינית אנדריאס רופרכט מספקת מבט צד ברור על מסוק התקיפה הכבד הסיני Z-21. המסוק, המבוסס על שלדת מסוק הסער Z-20, מעניק לצבא סין פלטפורמת תקיפה כבדה וארוכת טווח המקבילה ל-AH-64 אפאצ׳י."
+     },
+     "what": {
+      "en": "The image, circulating via Chinese defense watchers, reveals the Z-21's tandem stepped cockpit, stub wings, under-nose sensor turret, and chin-mounted cannon, underscoring steady flight-test progress on the PLA's next-generation heavy attack rotorcraft.",
+      "he": "התמונה מציגה את תא הטייס המדורג בתצורת טנדם, כנפוני החימוש, צריח החיישנים בחרטום והתותח התחתון של ה-Z-21, ומצביעה על התקדמות ניסויי הטיסה של מסוק התקיפה הכבד החדש של צבא סין."
+     },
+     "figs": {
+      "seller": "AVIC / Harbin Aircraft Industry Group",
+      "buyer": "People's Liberation Army (PLA)",
+      "item": "Z-21 Heavy Attack Helicopter",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-29",
+      "en": "seller: AVIC / Harbin Aircraft Industry Group · buyer: People's Liberation Army (PLA) · item: Z-21 Heavy Attack Helicopter · val: Not disclosed · rep_date: 2026-11-29",
+      "he": "seller: AVIC / Harbin Aircraft Industry Group · buyer: People's Liberation Army (PLA) · item: Z-21 Heavy Attack Helicopter · val: Not disclosed · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Unlike the lighter Z-10, the Z-21 leverages proven Z-20 propulsion and dynamic components to carry heavier armor, fuel, and anti-armor/standoff payloads for high-altitude and maritime-littoral operations.",
+      "he": "בניגוד ל-Z-10 הקל יותר, ה-Z-21 ממנף את מערכת ההנעה והרוטור המוכחת של ה-Z-20 כדי לשאת שריון כבד יותר, דלק נוסף וחימוש נ״ט וארוך טווח לפעולה בגובה רב ובזירות ימיות."
+     },
+     "israel": {
+      "en": "Highlights rapid Chinese rotorcraft maturation and the proliferation of heavy gunships equipped with modern electro-optical targeting and standoff missiles, informing IDF air-defense and Apache modernization considerations.",
+      "he": "ממחיש את ההתקדמות המהירה של תעשיית המסוקים הסינית ואת הצטיידות הכוחות במסוקי תקיפה כבדים עם מערכות אלקטרו-אופטיות וטילים מנגד, נתון רלוונטי לתכנון ההגנה האווירית בצה״ל."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino (X)",
+       "u": "https://x.com/RupprechtDeino/status/2126952595566502279"
+      }
+     ],
+     "geo": {
+      "lat": 45.75,
+      "lng": 126.65,
+      "label_en": "Harbin, China (Developmental Area)",
+      "label_he": "חרבין, סין (אזור הפיתוח)"
+     },
+     "systems": [
+      {
+       "name_en": "Z-21 Heavy Attack Helicopter",
+       "name_he": "מסוק תקיפה כבד Z-21",
+       "manufacturer": "AVIC / Harbin Aircraft Industry Group",
+       "country": "China",
+       "category_en": "Heavy Attack Helicopter",
+       "category_he": "מסוק תקיפה כבד",
+       "specs_en": "Derived from Z-20 dynamic system; tandem cockpit, chin-mounted autocannon, stub wings for anti-tank guided missiles and rocket pods.",
+       "specs_he": "מבוסס על מערכות ההנעה של ה-Z-20; תא טייס טנדם, תותח גחון וכנפונים לנשיאת טילי נ״ט וכוורות רקטות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYRzwr1WwAAKeCr.jpg",
+     "photo_outlet": "X (@RupprechtDeino)",
+     "photo_credit_en": "Photo: @欧阳振我86468 via @RupprechtDeino",
+     "photo_credit_he": "תמונה: @欧阳振我86468 דרך @RupprechtDeino",
+     "photo_caption_en": "Newly surfaced side-profile photograph of China's Z-21 heavy attack helicopter prototype.",
+     "photo_caption_he": "תמונה חדשה מהפרופיל של אב-הטיפוס של מסוק התקיפה הכבד הסיני Z-21.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Space ISR / SAR",
+     "typeHe": "מודיעין חלל / מכ״ם SAR",
+     "h": {
+      "en": "Country Focus (UAE): EDGE Advances Sovereign SAR Satellite Payload Past Critical Design Review",
+      "he": "מיקוד מדינה (איחוד האמירויות): קבוצת EDGE משלימה סקירת תכנון קריטית למטען מכ״ם SAR לווייני ריבוני"
+     },
+     "s": {
+      "en": "UAE defense conglomerate EDGE has passed the Critical Design Review (CDR) for its first indigenous synthetic aperture radar (SAR) satellite payload in late October 2026. The milestone clears the way for flight hardware manufacturing as Abu Dhabi builds sovereign space-based ISR capabilities.",
+      "he": "תאגיד הביטחון האמירתי EDGE השלים בסוף אוקטובר 2026 את סקירת התכנון הקריטית (CDR) למטען המכ״ם הסינתטי (SAR) הלווייני הראשון מתוצרת מקומית. אבן דרך זו סוללת את הדרך לייצור חומרת הטיסה במסגרת בניית יכולת איסוף מודיעין חלל ריבונית של אבו דאבי."
+     },
+     "what": {
+      "en": "Passing the CDR marks the transition from engineering design to physical flight-hardware fabrication for the UAE's domestic SAR radar payload, enabling all-weather, day-and-night Earth observation independent of foreign satellite providers.",
+      "he": "מעבר שלב ה-CDR מסמן את המעבר מתכנון הנדסי לייצור חומרת הטיסה של מטען ה-SAR המקומי, שיאפשר לאיחוד האמירויות תצפית ומעקב בכל תנאי מזג אוויר ובשעות היום והלילה ללא תלות בספקים זרים."
+     },
+     "figs": {
+      "seller": "EDGE Group",
+      "buyer": "UAE Armed Forces / Government",
+      "item": "Indigenous Synthetic Aperture Radar (SAR) Satellite Payload",
+      "val": "Not disclosed",
+      "deal_date": "2026-10-31",
+      "rep_date": "2026-11-19",
+      "en": "seller: EDGE Group · buyer: UAE Armed Forces / Government · item: Indigenous Synthetic Aperture Radar (SAR) Satellite Payload · val: Not disclosed · deal_date: 2026-10-31 · rep_date: 2026-11-19",
+      "he": "seller: EDGE Group · buyer: UAE Armed Forces / Government · item: Indigenous Synthetic Aperture Radar (SAR) Satellite Payload · val: Not disclosed · deal_date: 2026-10-31 · rep_date: 2026-11-19"
+     },
+     "why": {
+      "en": "Sovereign SAR imagery strengthens the UAE's persistent maritime and regional surveillance across the Persian Gulf and Red Sea without external export or tasking restrictions.",
+      "he": "בעלות ריבונית על לווייני SAR מחזקת את יכולות הניטור הימי והאזורי הרציף של האמירויות במפרץ הפרסי ובים האדום ללא מגבלות תפעול חיצוניות."
+     },
+     "israel": {
+      "en": "As Abraham Accords partners, Israel (with IAI's TecSAR/Ofek heritage) and the UAE share strong strategic interest in space-based persistent ISR across shared Middle Eastern maritime and missile threat theaters.",
+      "he": "במסגרת שיתופי הפעולה באזור, התפתחות יכולות חלל ו-SAR באמירויות משתלבת במאמץ האזורי להגברת השקיפות המודיעינית בזירות הימיות והאוויריות במזרח התיכון, תחום שבו לתע״א ניסיון מוביל."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/edge-leads-uae-efforts-to-establish-a-sovereign-satellite-capability-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 24.45,
+      "lng": 54.37,
+      "label_en": "Abu Dhabi, United Arab Emirates",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "EDGE Sovereign SAR Satellite Payload",
+       "name_he": "מטען ייעודי SAR לווייני של EDGE",
+       "manufacturer": "EDGE Group",
+       "country": "UAE",
+       "category_en": "Space-Based Synthetic Aperture Radar (SAR) Payload",
+       "category_he": "מטען מכ״ם מפתח סינתטי (SAR) לווייני",
+       "specs_en": "All-weather, day/night radar imaging payload; completed Critical Design Review (CDR) in late October 2026 ahead of flight hardware build.",
+       "specs_he": "מטען הדמיית מכ״ם הפועל ביום ובלילה ובכל מזג אוויר; עבר סקירת תכנון קריטית (CDR) בסוף אוקטובר 2026 לקראת ייצור חומרת טיסה."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Sirb-1.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PH",
+     "countryHe": "הפיליפינים",
+     "type": "Heavy-Lift Rotorcraft",
+     "typeHe": "מסוקי תובלה כבדה",
+     "h": {
+      "en": "Briefly noted: Philippines Requests Six Boeing CH-47F Chinook Helicopters",
+      "he": "בקצרה: הפיליפינים מבקשים לרכוש שישה מסוקי תובלה כבדה מדגם CH-47F צ׳ינוק"
+     },
+     "s": {
+      "en": "Philippine Defense Secretary Gilberto Teodoro Jr. confirmed on November 26, 2026 that Manila has requested six new Boeing CH-47F Chinook helicopters to equip the Philippine Air Force for combat transport and disaster relief.",
+      "he": "שר ההגנה של הפיליפינים, ג׳ילברטו תיאודורו הבן, אישר ב-26 בנובמבר 2026 כי מנילה ביקשה לרכוש שישה מסוקי בואינג CH-47F צ׳ינוק חדשים עבור חיל האוויר הפיליפיני למשימות תובלה קרבית וסיוע באסונות."
+     },
+     "what": {
+      "en": "The Philippine Air Force is seeking six new CH-47F Chinooks to fill a longstanding heavy-lift rotary-wing capability gap.",
+      "he": "חיל האוויר הפיליפיני פועל לרכישת שישה מסוקי צ׳ינוק חדשים לצורך גישור על פער ממושך ביכולת התובלה המסוקית הכבדה."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Philippine Air Force",
+      "item": "6 x CH-47F Chinook helicopters",
+      "val": "Not disclosed",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-27",
+      "en": "seller: Boeing · buyer: Philippine Air Force · item: 6 x CH-47F Chinook helicopters · val: Not disclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27",
+      "he": "seller: Boeing · buyer: Philippine Air Force · item: 6 x CH-47F Chinook helicopters · val: Not disclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Heavy-lift helicopters significantly enhance Manila's ability to rapidly resupply remote island garrisons and conduct archipelagic defense logistics.",
+      "he": "מסוקי תובלה כבדה משפרים מהותית את יכולת הפיליפינים לתספק מוצבים מרוחקים באיים ולתמוך בהגנת הארכיפלג."
+     },
+     "israel": {
+      "en": "Israeli aerospace firms, particularly Elbit Systems, actively supply avionics, EW, and self-protection suites across Southeast Asian rotary-wing modernization programs.",
+      "he": "תעשיות ישראליות, ובפרט אלביט מערכות, מספקות מערכות אוויוניקה, לוחמה אלקטרונית והגנה עצמית לתוכניות השבחת מסוקים בדרום-מזרח אסיה."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/philippines-lines-up-for-chinook-helicopters-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 14.59,
+      "lng": 120.98,
+      "label_en": "Manila, Philippines",
+      "label_he": "מנילה, הפיליפינים"
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Chinook-2-scaled.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-1130__b3",
+       "name_en": "6 x CH-47F Chinook helicopters",
+       "name_he": "6 x CH-47F Chinook helicopters (מסוקי תובלה כבדה)",
+       "manufacturer": "Boeing",
+       "country": "PH",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Boeing · buyer: Philippine Air Force · item: 6 x CH-47F Chinook helicopters · val: Not disclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27",
+       "specs_he": "seller: Boeing · buyer: Philippine Air Force · item: 6 x CH-47F Chinook helicopters · val: Not disclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "tier": "full",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Anti-Ship / Land-Attack Cruise Missile",
+     "typeHe": "טיל שיוט נגד ספינות ותקיפה",
+     "h": {
+      "en": "U.S. Marine Corps Pursues Naval Strike Missile Variant With Double the Range",
+      "he": "חיל הנחתים האמריקאי מקדם גרסת טיל NSM בעלת טווח כפול"
+     },
+     "s": {
+      "en": "The U.S. Marine Corps is seeking an extended-range version of the Naval Strike Missile (NSM) capable of doubling the current engagement reach. Doubling missile range would allow Marine littoral units to hold hostile warships and land targets at risk across more than four times the geographic area.",
+      "he": "חיל הנחתים האמריקאי שואף להצטייד בגרסה ארוכת-טווח של טיל השיוט Naval Strike Missile (NSM) שתכפיל את טווח הפעולה הנוכחי. הכפלת הטווח תאפשר ליחידות חופים של המארינס לאיים על ספינות מלחמה ומטרות קרקע בשטח הגדול פי ארבעה."
+     },
+     "what": {
+      "en": "Marine Corps modernization planners want an upgraded, extended-range NSM for ground-launched Navy/Marine Expeditionary Ship Interdiction System (NMESIS) batteries to expand sea-denial coverage across contested island chains.",
+      "he": "מתכנני ההתעצמות של המארינס מבקשים גרסת NSM משודרגת וארוכת טווח עבור סוללות השיגור הקרקעיות NMESIS, במטרה להרחיב את מעטפת מניעת הגישה הימית באזורי איים מאוימים."
+     },
+     "figs": {
+      "seller": "Kongsberg / Raytheon",
+      "buyer": "U.S. Marine Corps",
+      "item": "Extended-Range Naval Strike Missile (NSM)",
+      "val": "Not disclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-23",
+      "en": "seller: Kongsberg / Raytheon · buyer: U.S. Marine Corps · item: Extended-Range Naval Strike Missile (NSM) · val: Not disclosed · rep_date: 2026-11-23",
+      "he": "seller: Kongsberg / Raytheon · buyer: U.S. Marine Corps · item: Extended-Range Naval Strike Missile (NSM) · val: Not disclosed · rep_date: 2026-11-23"
+     },
+     "why": {
+      "en": "Longer-range mobile coastal missiles let small Marine detachments operate further inside or outside enemy weapon engagement zones while covering vast maritime chokepoints.",
+      "he": "טילים חופיים ניידים ארוכי טווח מאפשרים לצוותי מארינס קטנים לפעול ממרחק בטוח יותר מחוץ למעטפת האש של האויב, תוך כיסוי נתיבי שיט אסטרטגיים נרחבים."
+     },
+     "israel": {
+      "en": "Mirrors Israel's own emphasis on long-range, sea-skimming precision standoff munitions (such as Gabriel 5 and Sea Breaker) for distributed littoral sea-denial and rapid land-to-sea targeting.",
+      "he": "משקף תפיסה דומה לזו הישראלית של שימוש בחימוש מדויק מנגד ולוכד גלים (דוגמת גבריאל 5 ו-Sea Breaker) לצורך מניעת גישה ימית מבוזרת ותקיפה מהחוף לים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/marines-want-naval-strike-missiles-with-double-the-range"
+      }
+     ],
+     "geo": {
+      "lat": 38.52,
+      "lng": -77.32,
+      "label_en": "Marine Corps Base Quantico, Virginia",
+      "label_he": "בסיס חיל הנחתים קוונטיקו, וירג׳יניה"
+     },
+     "systems": [
+      {
+       "name_en": "Naval Strike Missile (NSM)",
+       "name_he": "טיל שיוט ימי (NSM)",
+       "manufacturer": "Kongsberg Defence & Aerospace / Raytheon",
+       "country": "Norway / USA",
+       "category_en": "Sea-Skimming Anti-Ship & Land-Attack Cruise Missile",
+       "category_he": "טיל שיוט חמקני נגד ספינות ותקיפת מטרות חוף",
+       "specs_en": "Current baseline range >185 km (100+ nmi); imaging infrared seeker, stealth airframe, deployed on ships and ground-based NMESIS launchers.",
+       "specs_he": "טווח בסיסי נוכחי מעל 185 ק״מ; ראש ביות אינפרא-אדום הדמייתי, מבנה חמקני, מותקן על ספינות ועל משגרים קרקעיים מדגם NMESIS."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/nsm-double-range.jpg?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-11-29-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-scaled.jpg",
+     "outlet": "asianmilitaryreview.com",
+     "caption_en": "U.S. Army Details Plans to Deploy 20 Air Defense Sites Across Guam",
+     "caption_he": "צבא ארה״ב מפרט תוכנית לפריסת 20 אתרי הגנה אווירית ברחבי גואם",
+     "credit_en": "Photo via asianmilitaryreview.com",
+     "credit_he": "תמונה דרך asianmilitaryreview.com",
+     "local_src": "img/2026-11-29-1130/A1.jpg"
+    },
+    "A2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/12/251222_trump_battleship_announcement_GettyImages-2253189162-e1776806446429.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "White House Seeks Stopgap Budget Exemptions to Protect Golden Dome Missile Defense",
+     "caption_he": "הבית הלבן מבקש חריגות תקציב בהחלטת ההמשך כדי להגן על תוכנית Golden Dome",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-29-1130/A2.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Finnish-Army-says-new-CV9035-vehicles-will-give-infantry-more-firepower-and-help-protect-nearby-troops-from-drones.jpeg",
+     "outlet": "defence-industry.eu",
+     "caption_en": "Briefly noted: Finnish Army Highlights Counter-Drone Role of New CV9035 Mk IV IFVs",
+     "caption_he": "בקצרה: צבא פינלנד מדגיש את יכולת ההגנה מכטב״מים של נגמ״שי CV9035 Mk IV החדשים",
+     "credit_en": "Photo via defence-industry.eu",
+     "credit_he": "תמונה דרך defence-industry.eu",
+     "local_src": "img/2026-11-29-1130/A3.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYRzwr1WwAAKeCr.jpg",
+     "outlet": "X (@RupprechtDeino)",
+     "caption_en": "Newly surfaced side-profile photograph of China's Z-21 heavy attack helicopter prototype.",
+     "caption_he": "תמונה חדשה מהפרופיל של אב-הטיפוס של מסוק התקיפה הכבד הסיני Z-21.",
+     "credit_en": "Photo: @欧阳振我86468 via @RupprechtDeino",
+     "credit_he": "תמונה: @欧阳振我86468 דרך @RupprechtDeino",
+     "local_src": "img/2026-11-29-1130/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Sirb-1.jpeg",
+     "outlet": "asianmilitaryreview.com",
+     "caption_en": "Country Focus (UAE): EDGE Advances Sovereign SAR Satellite Payload Past Critical Design Review",
+     "caption_he": "מיקוד מדינה (איחוד האמירויות): קבוצת EDGE משלימה סקירת תכנון קריטית למטען מכ״ם SAR לווייני ריבוני",
+     "credit_en": "Photo via asianmilitaryreview.com",
+     "credit_he": "תמונה דרך asianmilitaryreview.com",
+     "local_src": "img/2026-11-29-1130/B2.jpg"
+    },
+    "B3": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Chinook-2-scaled.jpg",
+     "outlet": "asianmilitaryreview.com",
+     "caption_en": "Briefly noted: Philippines Requests Six Boeing CH-47F Chinook Helicopters",
+     "caption_he": "בקצרה: הפיליפינים מבקשים לרכוש שישה מסוקי תובלה כבדה מדגם CH-47F צ׳ינוק",
+     "credit_en": "Photo via asianmilitaryreview.com",
+     "credit_he": "תמונה דרך asianmilitaryreview.com",
+     "local_src": "img/2026-11-29-1130/B3.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/nsm-double-range.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "U.S. Marine Corps Pursues Naval Strike Missile Variant With Double the Range",
+     "caption_he": "חיל הנחתים האמריקאי מקדם גרסת טיל NSM בעלת טווח כפול",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-29-1130/C1.jpg"
+    }
+   }
+  },
   "2026-11-29-1000": {
    "date": "2026-11-29",
    "slot": "1000",
