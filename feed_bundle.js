@@ -277,21 +277,21 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-11-29-1800": {
    "date": "2026-11-29",
    "slot": "1800",
-   "wstart": "2026-11-29T15:12:00Z",
-   "wend": "2026-11-29T16:12:00Z",
+   "wstart": "2026-11-29T06:15:00Z",
+   "wend": "2026-11-29T16:15:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "Zelensky Awaits Evening Briefing on Partner Interceptor Missile Deliveries",
-      "U.S. Races to Overcome Missile and Air Defense Production Bottlenecks",
-      "NATO Vows Full Territorial Defense After Reports of Russian Nuclear-Armed Satellite",
-      "Briefly noted: Overnight Russian Drone Strikes Damage Enterprises and Civilian Sites Across Ukraine"
+      "Zelensky Demands Evening Briefing on Allied Air Defense Interceptor Deliveries",
+      "U.S. Defense Roundtable Examines Missile Production Bottlenecks and Allied Co-Production",
+      "Briefly noted: Overnight Russian Drone Strikes Spark Fires in Volyn, Kharkiv, and Fastiv",
+      "Leonardo Rolls Out First M-346 PAN Jet for Italian Air Force Frecce Tricolori Team"
      ],
      "he": [
-      "זלנסקי ממתין לתדרוך ערב על אספקת טילי יירוט להגנה אווירית מהשותפות",
-      "ארה״ב מנסה לפתור צווארי בקבוק בייצור טילים ומיירטי הגנה אווירית",
-      "נאט״ו מתחייבת להגן על כל שטחה בעקבות דיווחים על לוויין גרעיני רוסי",
-      "בקצרה: מתקפות כטב״מים רוסיות גרמו נזק למפעלים ולאתרים אזרחיים ברחבי אוקראינה"
+      "זלנסקי דורש תדרוך דחוף על אספקת מיירטי הגנה אווירית מהשותפות המערביות",
+      "פאנל מומחים בארה״ב בוחן את צווארי הבקבוק בייצור טילים ואת שילוב בעלות הברית",
+      "בקצרה: מתקפות כטב״מים רוסיות הלילה גרמו לשריפות ונזקים בוולין, חרקוב ופאסטיב",
+      "לאונרדו חשפה את מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה של חיל האוויר האיטלקי"
      ]
     }
    },
@@ -308,34 +308,34 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "Air Defense",
      "typeHe": "הגנה אווירית",
      "h": {
-      "en": "Zelensky Awaits Evening Briefing on Partner Interceptor Missile Deliveries",
-      "he": "זלנסקי ממתין לתדרוך ערב על אספקת טילי יירוט להגנה אווירית מהשותפות"
+      "en": "Zelensky Demands Evening Briefing on Allied Air Defense Interceptor Deliveries",
+      "he": "זלנסקי דורש תדרוך דחוף על אספקת מיירטי הגנה אווירית מהשותפות המערביות"
      },
      "s": {
-      "en": "Ukrainian President Volodymyr Zelensky announced on November 29 that he expects an official update by evening regarding partner supplies of air defense interceptor missiles. The directive underscores Kyiv's urgent need to sustain magazine depth amid ongoing Russian drone and missile barrages.",
-      "he": "נשיא אוקראינה ולודימיר זלנסקי הודיע ב-29 בנובמבר כי הוא מצפה לקבל עד הערב עדכון רשמי בנוגע לאספקת טילי יירוט למערכות ההגנה האווירית מהשותפות המערביות. הדרישה משקפת את המאמץ הדחוף של קייב לשמור על מלאי המיירטים מול תקיפות הכטב״מים והטילים הרוסיות."
+      "en": "Ukrainian President Volodymyr Zelensky announced he expects officials to deliver a status briefing by this evening on partner supplies of air defense interceptor missiles. The urgent review follows continued Russian overnight drone strikes targeting infrastructure and commercial sites across Ukraine.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי הודיע כי הוא מצפה לקבל הערב מגורמי הביטחון תדרוך מלא על קצב אספקת מיירטי ההגנה האווירית מהשותפות. הדרישה הדחופה מגיעה על רקע המשך מתקפות הכטב״מים הליליות של רוסיה ברחבי אוקראינה."
      },
      "what": {
-      "en": "In a statement reported on November 29, President Volodymyr Zelensky instructed defense and government officials to deliver an updated assessment by evening detailing incoming shipments of interceptor missiles from international partners for Ukraine's layered air defense network.",
-      "he": "בהודעה שפורסמה ב-29 בנובמבר הנחה הנשיא ולודימיר זלנסקי את גורמי הביטחון והממשל להציג לו עד שעות הערב תמונת מצב מעודכנת על משלוחי טילי היירוט הצפויים להגיע מבעלות הברית עבור מערך ההגנה האווירית האוקראיני."
+      "en": "On November 29, 2026, Ukrainian President Volodymyr Zelensky stated he tasked defense and government officials with providing an updated inventory and delivery timeline for surface-to-air interceptor missiles committed by international partners as winter air defense demand intensifies.",
+      "he": "ב-29 בנובמבר 2026 הורה נשיא אוקראינה וולודימיר זלנסקי לבכירי מערכת הביטחון והממשל להציג בפניו עד שעות הערב תמונת מצב עדכנית לגבי מלאי הטילים המיירטים ולוחות הזמנים לאספקתם ממדינות המערב, בצל שחיקה מתמשכת במערכי ההגנה האווירית."
      },
      "figs": {
       "seller": "International Partners",
       "buyer": "Ukraine",
       "item": "Air defense interceptor missiles",
       "val": "Undisclosed",
-      "deal_date": "2026-11-29",
+      "deal_date": "N/A",
       "rep_date": "2026-11-29",
-      "en": "seller: International Partners · buyer: Ukraine · item: Air defense interceptor missiles · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "seller: International Partners · buyer: Ukraine · item: Air defense interceptor missiles · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "seller: International Partners · buyer: Ukraine · item: Air defense interceptor missiles · val: Undisclosed · rep_date: 2026-11-29",
+      "he": "seller: International Partners · buyer: Ukraine · item: Air defense interceptor missiles · val: Undisclosed · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Interceptor availability remains the decisive constraint on Ukraine's ability to defend energy infrastructure, cities, and defense-industrial sites through winter attrition campaigns.",
-      "he": "זמינות טילי היירוט היא המגבלה המרכזית על יכולתה של אוקראינה להגן על תשתיות אנרגיה, ערים ואתרי תעשייה ביטחונית במהלך מערכות ההתשה של החורף."
+      "en": "Sustained Russian long-range drone and missile salvos continue to test Ukrainian interceptor stockpiles, making partner replenishment cadence the decisive constraint in protecting energy and industrial assets.",
+      "he": "מטח הכטב״מים והטילים המתמשך של רוסיה שוחק את מלאי המיירטים של אוקראינה, והופך את קצב החידוש מהמערב לצוואר הבקבוק המרכזי בהגנה על תשתיות אנרגיה ותעשייה."
      },
      "israel": {
-      "en": "Sustained attrition against high-tempo drone and missile salvos parallels Israeli multi-layered air defense magazine management and reinforces global demand for cost-effective interceptors.",
-      "he": "השחיקה המתמשכת מול מטחי כטב״מים וטילים מקבילה לאתגרי ניהול המלאי במערך ההגנה הרב-שכבתי של ישראל ומחדדת את הביקוש העולמי למיירטים חסכוניים."
+      "en": "High interceptor burn rates in prolonged multi-wave drone attrition reinforce Israeli air defense priorities on layered interception economics and high-volume missile replenishment.",
+      "he": "קצב השחיקה הגבוה של מיירטים במערכות התשה אוויריות מדגיש עבור מערכת הביטחון הישראלית את חשיבות כלכלת היירוט הרב-שכבתית והרחבת קווי הייצור למיירטים."
      },
      "src": [
       {
@@ -351,17 +351,23 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "systems": [
       {
-       "name_en": "Ukrainian Layered Air Defense Interceptor Network",
-       "name_he": "מערך מיירטי ההגנה האווירית של אוקראינה",
-       "manufacturer": "Multiple Western & Domestic Suppliers",
-       "country": "Ukraine / NATO Partners",
-       "category_en": "Surface-to-Air Missile Interceptors",
-       "category_he": "טילי יירוט קרקע-אוויר",
-       "specs_en": "Multi-tier point and area defense interceptors countering cruise missiles, ballistic threats, and one-way attack drones.",
-       "specs_he": "מערך רב-שכבתי להגנת נקודה ומרחב מפני טילי שיוט, איומים בליסטיים וכטב״מים תוקפים."
+       "id": "sys-2026-11-29-1800__a1",
+       "name_en": "Air defense interceptor missiles",
+       "name_he": "Air defense interceptor missiles (הגנה אווירית)",
+       "manufacturer": "International Partners",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: International Partners · buyer: Ukraine · item: Air defense interceptor missiles · val: Undisclosed · rep_date: 2026-11-29",
+       "specs_he": "seller: International Partners · buyer: Ukraine · item: Air defense interceptor missiles · val: Undisclosed · rep_date: 2026-11-29"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1790880305-676.jpeg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -376,37 +382,37 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "country": "US",
      "countryHe": "ארה״ב",
-     "type": "Missile Defense Industrial Base",
-     "typeHe": "תעשיית הגנה אווירית",
+     "type": "Missile Production / Defense Industrial Base",
+     "typeHe": "ייצור טילים ובסיס תעשייתי",
      "h": {
-      "en": "U.S. Races to Overcome Missile and Air Defense Production Bottlenecks",
-      "he": "ארה״ב מנסה לפתור צווארי בקבוק בייצור טילים ומיירטי הגנה אווירית"
+      "en": "U.S. Defense Roundtable Examines Missile Production Bottlenecks and Allied Co-Production",
+      "he": "פאנל מומחים בארה״ב בוחן את צווארי הבקבוק בייצור טילים ואת שילוב בעלות הברית"
      },
      "s": {
-      "en": "Global demand for offensive missiles and air defense interceptors has outpaced U.S. industrial output, prompting urgent scrutiny of whether domestic expansion and allied co-production can close the gap. Industry experts warn that multi-year supply chain constraints continue to limit surge capacity.",
-      "he": "הביקוש העולמי לטילי תקיפה ולמיירטי הגנה אווירית עולה על קצב הייצור האמריקאי, ומעורר דיון דחוף בשאלה אם הרחבת התשתיות וייצור משותף עם בעלות ברית יוכלו לסגור את הפער. מומחים מתריעים כי מגבלות בשרשרת האספקה ממשיכות לבלום הגדלת תפוקה מהירה."
+      "en": "A Breaking Defense industry roundtable examined how surging global demand for strike missiles and air defense interceptors has outpaced U.S. manufacturing capacity. Panelists debated whether allied co-production and supply chain diversification can close the gap.",
+      "he": "שולחן עגול של Breaking Defense בחן כיצד הביקוש העולמי הגואה לטילי תקיפה ומיירטי הגנה אווירית עקף את כושר הייצור של התעשייה האמריקאית. המשתתפים דנו בשאלה האם ייצור משותף עם בעלות ברית וגיוון שרשראות האספקה יוכלו לסגור את הפער."
      },
      "what": {
-      "en": "A Breaking Defense roundtable examined ongoing U.S. efforts to accelerate missile and air defense production lines amid simultaneous high-tempo consumption across multiple theaters and explored the degree to which international defense partners can absorb overflow manufacturing.",
-      "he": "שולחן עגול מקצועי של Breaking Defense בחן את מאמצי ארה״ב להאיץ קווי ייצור של טילים ומיירטי הגנה אווירית על רקע צריכה מואצת בזירות שונות, ואת יכולתן של בעלות הברית להשתלב בייצור משותף להפחתת העומס."
+      "en": "Defense policy and industrial experts convened by Breaking Defense assessed structural constraints in solid rocket motors, energetics, and seeker production across the U.S. missile enterprise, weighing international partner integration to accelerate interceptor and munition output.",
+      "he": "מומחי מדיניות ביטחון ותעשייה שהשתתפו בדיון של Breaking Defense ניתחו את המגבלות המבניות בייצור מנועים רקטיים, חומרים אנרגטיים וראשי ביות בארה״ב, תוך בחינת שילובן של מדינות שותפות להאצת תפוקת המיירטים והחימושים."
      },
      "figs": {
-      "seller": "U.S. Defense Industrial Base",
-      "buyer": "U.S. DoD / Allies",
-      "item": "Missiles and air defense interceptors",
+      "seller": "U.S. & Allied Defense Industry",
+      "buyer": "U.S. & Allied Armed Forces",
+      "item": "Air defense interceptors and strike missiles",
       "val": "Undisclosed",
-      "deal_date": "2026-11-25",
+      "deal_date": "N/A",
       "rep_date": "2026-11-25",
-      "en": "seller: U.S. Defense Industrial Base · buyer: U.S. DoD / Allies · item: Missiles and air defense interceptors · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25",
-      "he": "seller: U.S. Defense Industrial Base · buyer: U.S. DoD / Allies · item: Missiles and air defense interceptors · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+      "en": "seller: U.S. & Allied Defense Industry · buyer: U.S. & Allied Armed Forces · item: Air defense interceptors and strike missiles · val: Undisclosed · rep_date: 2026-11-25",
+      "he": "seller: U.S. & Allied Defense Industry · buyer: U.S. & Allied Armed Forces · item: Air defense interceptors and strike missiles · val: Undisclosed · rep_date: 2026-11-25"
      },
      "why": {
-      "en": "Missile industrial capacity has emerged as a primary strategic determinant of deterrence in Europe, the Middle East, and the Indo-Pacific.",
-      "he": "כושר הייצור התעשייתי של טילים ומיירטים הפך לגורם אסטרטגי מכריע בשימור ההרתעה באירופה, במזרח התיכון ובמרחב ההינדו-פסיפי."
+      "en": "Simultaneous high-intensity conflicts in Europe and the Middle East alongside Indo-Pacific deterrence demands are forcing Washington to treat allied co-production as an operational necessity rather than purely an export mechanism.",
+      "he": "העימותים העצימים במקביל באירופה ובמזרח התיכון, לצד ההרתעה בזירת הודו-פסיפיק, מאלצים את וושינגטון לראות בייצור משותף עם בעלות ברית צורך מבצעי חיוני ולא רק אפיק יצוא."
      },
      "israel": {
-      "en": "Israeli primes such as Rafael and IAI maintain deep U.S. co-production partnerships (including Tamir and Arrow components) that directly intersect with American munitions supply chain bottlenecks.",
-      "he": "לחברות ישראליות כגון רפאל ותע״א שיתופי ייצור הדוקים בארה״ב (בין היתר ברכיבי טמי״ר וחץ), המושפעים ישירות מצווארי הבקבוק בשרשרת האספקה האמריקאית."
+      "en": "Tightness in U.S. missile and energetic supply chains directly affects Israel's co-production agreements and emergency resupply timelines, creating opportunities for Israeli firms to expand domestic energetic independence.",
+      "he": "צווארי הבקבוק בשרשרת האספקה האמריקאית משפיעים ישירות על הסכמי הייצור המשותף וזמני האספקה לישראל, ומדגישים את יתרון הרחבת העצמאות התעשייתית של התעשיות הביטחוניות בישראל."
      },
      "src": [
       {
@@ -415,24 +421,30 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "geo": {
-      "lat": 38.89,
-      "lng": -77.03,
-      "label_en": "Washington, D.C., United States",
-      "label_he": "וושינגטון הבירה, ארה״ב"
+      "lat": 38.9,
+      "lng": -77.04,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
      },
      "systems": [
       {
-       "name_en": "U.S. & Allied Missile Production Architecture",
-       "name_he": "מערך ייצור הטילים והמיירטים של ארה״ב ובעלות הברית",
-       "manufacturer": "Multiple U.S. & Allied Primes",
-       "country": "USA",
-       "category_en": "Precision Munitions & Interceptor Manufacturing",
-       "category_he": "ייצור חימוש מדויק ומיירטים",
-       "specs_en": "Solid rocket motors, seekers, and airframes across tactical and strategic air defense and strike systems.",
-       "specs_he": "מנועים רקטיים מוצקים, ראשי ביות וגופי טיל למערכות הגנה אווירית ותקיפה טקטיות ואסטרטגיות."
+       "id": "sys-2026-11-29-1800__a2",
+       "name_en": "Air defense interceptors and strike missiles",
+       "name_he": "Air defense interceptors and strike missiles (ייצור טילים ובסיס תעשייתי)",
+       "manufacturer": "U.S. & Allied Defense Industry",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: U.S. & Allied Defense Industry · buyer: U.S. & Allied Armed Forces · item: Air defense interceptors and strike missiles · val: Undisclosed · rep_date: 2026-11-25",
+       "specs_he": "seller: U.S. & Allied Defense Industry · buyer: U.S. & Allied Armed Forces · item: Air defense interceptors and strike missiles · val: Undisclosed · rep_date: 2026-11-25"
       }
      ],
      "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/SM3-play-button.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -441,77 +453,6 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A3",
      "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "UNCONFIRMED"
-     ],
-     "country": "EU",
-     "countryHe": "נאט״ו / אירופה",
-     "type": "Space & Missile Defense",
-     "typeHe": "הגנת חלל וטילים",
-     "h": {
-      "en": "NATO Vows Full Territorial Defense After Reports of Russian Nuclear-Armed Satellite",
-      "he": "נאט״ו מתחייבת להגן על כל שטחה בעקבות דיווחים על לוויין גרעיני רוסי"
-     },
-     "s": {
-      "en": "NATO pledged to defend every inch of allied territory after German media reported that Russia could be preparing to launch a nuclear-armed satellite. The alliance emphasized deterrence and space-domain vigilance while official confirmation of the Russian deployment remains unverified.",
-      "he": "ברית נאט״ו התחייבה להגן על כל סנטימטר משטח בעלות הברית בעקבות דיווחים בתקשורת הגרמנית כי רוסיה עשויה להיערך לשיגור לוויין חמוש בנשק גרעיני. הברית הדגישה את מוכנות ההרתעה והניטור בחלל, אף שהדיווח טרם אומת רשמית."
-     },
-     "what": {
-      "en": "Following German media reporting alleging Russian preparations to orbit a nuclear-armed anti-satellite weapon, NATO officials reiterated the alliance's commitment to collective defense and continuous monitoring of orbital threats.",
-      "he": "לאחר פרסומים בתקשורת הגרמנית שלפיהם רוסיה נערכת לכאורה להצבת נשק גרעיני במסלול בחלל, הדגישו בכירי נאט״ו את מחויבות הברית להגנה קולקטיבית ולמעקב רציף אחר איומים במסלול."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "N/A",
-      "item": "Reported Russian nuclear-armed satellite",
-      "val": "N/A",
-      "deal_date": "2026-11-24",
-      "rep_date": "2026-11-24",
-      "en": "item: Reported Russian nuclear-armed satellite · deal_date: 2026-11-24 · rep_date: 2026-11-24",
-      "he": "item: Reported Russian nuclear-armed satellite · deal_date: 2026-11-24 · rep_date: 2026-11-24"
-     },
-     "why": {
-      "en": "Deployment of nuclear anti-satellite capabilities would threaten commercial and military space architectures vital to missile warning, C4ISR, and precision navigation.",
-      "he": "הצבת יכולת גרעינית נגד לוויינים עלולה לסכן תשתיות חלל צבאיות ואזרחיות החיוניות להתרעה מפני טילים, שליטה ובקרה וניווט מדויק."
-     },
-     "israel": {
-      "en": "Orbital resilience and space-domain awareness are critical to Israel's early-warning and intelligence satellite constellations across the Middle East.",
-      "he": "חוסן במסלול ומודעות מצבית בחלל חיוניים לשמירה על רציפות לווייני ההתרעה והמודיעין של ישראל במזרח התיכון."
-     },
-     "src": [
-      {
-       "t": "Airforce Technology",
-       "u": "https://www.airforce-technology.com/news/nato-russia-nuclear-satellite/"
-      }
-     ],
-     "geo": {
-      "lat": 50.87,
-      "lng": 4.42,
-      "label_en": "NATO Headquarters, Brussels, Belgium",
-      "label_he": "מטה נאט״ו, בריסל, בלגיה"
-     },
-     "systems": [
-      {
-       "name_en": "Reported Russian Orbital Nuclear ASAT Concept",
-       "name_he": "תפיסת לוויין גרעיני נגד-לוויינים רוסי (מדווח)",
-       "manufacturer": "Russian Space-Defense Complex (Reported)",
-       "country": "Russia",
-       "category_en": "Anti-Satellite Orbital Weapon",
-       "category_he": "נשק מסלולי נגד לוויינים",
-       "specs_en": "Unverified report of space-based nuclear payload capable of disrupting orbital constellations.",
-       "specs_he": "דיווח לא מאומת על מטען גרעיני בחלל העלול לשבש מערכי לוויינים במסלול."
-      }
-     ],
-     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/nato-7.jpg",
-     "note": {
-      "en": "UNCONFIRMED — Verified via cited open source(s).",
-      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A4",
-     "domain": "air",
      "tier": "brief",
      "priority": "standard",
      "statuses": [
@@ -519,71 +460,77 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "country": "UA",
      "countryHe": "אוקראינה",
-     "type": "C-UAS / Drone Attrition",
-     "typeHe": "תקיפות כטב״מים",
+     "type": "One-Way Attack Drones",
+     "typeHe": "כטב״מים תוקפים",
      "h": {
-      "en": "Briefly noted: Overnight Russian Drone Strikes Damage Enterprises and Civilian Sites Across Ukraine",
-      "he": "בקצרה: מתקפות כטב״מים רוסיות גרמו נזק למפעלים ולאתרים אזרחיים ברחבי אוקראינה"
+      "en": "Briefly noted: Overnight Russian Drone Strikes Spark Fires in Volyn, Kharkiv, and Fastiv",
+      "he": "בקצרה: מתקפות כטב״מים רוסיות הלילה גרמו לשריפות ונזקים בוולין, חרקוב ופאסטיב"
      },
      "s": {
-      "en": "Overnight and morning Russian one-way attack drone strikes on November 29 sparked fires at two enterprises in the Volyn region, damaged commercial premises at a market in Fastiv near Kyiv, and struck a public transport stop in Kharkiv.",
-      "he": "תקיפות כטב״מים רוסיות בלילה ובבוקר של 29 בנובמבר הציתו שריפות בשני מפעלים במחוז ווהלין, פגעו במתחם מסחרי בפאסטיב שבמחוז קייב והסבו נזק לתחנת תחבורה ציבורית בחרקוב."
+      "en": "Russian overnight and morning drone attacks on November 29 sparked fires at two enterprises in the Volyn region, damaged commercial premises at a market in Fastiv in the Kyiv region, and struck a public transport stop in Kharkiv.",
+      "he": "מתקפות כטב״מים רוסיות במהלך הלילה והבוקר ב-29 בנובמבר הציתו שריפות בשני מפעלים במחוז וולין, גרמו נזק לחנויות בשוק בעיר פאסטיב שבמחוז קייב ופגעו בתחנת תחבורה ציבורית בחרקוב."
      },
      "what": {
-      "en": "Russian unmanned aerial strikes hit commercial and industrial facilities across Volyn, Fastiv, and Kharkiv on November 29, illustrating continued pressure on Ukraine's rear-area air defense coverage.",
-      "he": "תקיפות כטב״מים רוסיות פגעו ב-29 בנובמבר במתקנים תעשייתיים ואזרחיים בווהלין, בפאסטיב ובחרקוב, והמחישו את הלחץ המתמשך על מערך ההגנה האווירית בעורף האוקראיני."
+      "en": "Local authorities across Ukraine reported multiple Russian drone impacts on November 29, including industrial enterprises in Volyn, a commercial market in Fastiv, and civilian transit infrastructure in Kharkiv.",
+      "he": "הרשויות המקומיות באוקראינה דיווחו ב-29 בנובמבר על מספר פגיעות של כטב״מים רוסיים, בהן במפעלים במחוז וולין, בשוק מסחרי בפאסטיב ובתחנת תחבורה בחרקוב."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "Russia",
       "buyer": "N/A",
       "item": "One-way attack drones",
       "val": "N/A",
-      "deal_date": "2026-11-29",
+      "deal_date": "N/A",
       "rep_date": "2026-11-29",
-      "en": "item: One-way attack drones · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "item: One-way attack drones · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      "en": "seller: Russia · item: One-way attack drones · rep_date: 2026-11-29",
+      "he": "seller: Russia · item: One-way attack drones · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Routine deep-rear drone harassment forces continuous expenditure of air defense interceptors and mobile fire-team resources.",
-      "he": "תקיפות כטב״מים שוטפות בעורף מאלצות את ההגנה האווירית להשקיע משאבי יירוט וכוחות תגובה ניידים באופן מתמיד."
+      "en": "Continued strikes across western and central Ukraine underscore Russia's persistent use of low-cost drones to stretch Ukrainian air defenses nationwide.",
+      "he": "המשך התקיפות ממערב למרכז אוקראינה ממחיש את השימוש הרוסי העקבי בכטב״מים זולים למתיחת מערכי ההגנה האווירית בכל רחבי המדינה."
      },
      "israel": {
-      "en": "Demonstrates ongoing operational tactics of dispersed one-way drone salvos against urban and industrial targets.",
-      "he": "מדגים שיטות הפעלה מתמשכות של שיגורי כטב״מי תקיפה מבוזרים לעבר יעדים עירוניים ותעשייתיים."
+      "en": "Demonstrates ongoing attrition tactics using dispersed drone salvos against rear-area commercial and industrial sites.",
+      "he": "ממחיש את טקטיקת ההתשה הנמשכת באמצעות נחילי כטב״מים נגד יעדים אזרחיים ותעשייתיים בעורף."
      },
      "src": [
       {
-       "t": "Ukrinform",
+       "t": "Ukrinform (Volyn)",
        "u": "https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html"
       },
       {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189748-market-catches-fire-in-fastiv-following-russian-attack.html"
+       "t": "Ukrinform (Kharkiv)",
+       "u": "https://www.ukrinform.net/rubric-ato/4189749-russian-drone-hits-public-transport-stop-in-kharkiv.html"
       },
       {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4189749-russian-drone-hits-public-transport-stop-in-kharkiv.html"
+       "t": "Ukrinform (Fastiv)",
+       "u": "https://www.ukrinform.net/rubric-ato/4189748-market-catches-fire-in-fastiv-following-russian-attack.html"
       }
      ],
      "geo": {
-      "lat": 50.07,
-      "lng": 29.91,
-      "label_en": "Fastiv, Kyiv Region, Ukraine",
-      "label_he": "פאסטיב, מחוז קייב, אוקראינה"
+      "lat": 50.08,
+      "lng": 29.92,
+      "label_en": "Fastiv / Volyn / Kharkiv, Ukraine",
+      "label_he": "פאסטיב / וולין / חרקוב, אוקראינה"
      },
      "systems": [
       {
-       "name_en": "Russian One-Way Attack UAVs",
-       "name_he": "כטב״מי תקיפה חד-כיווניים רוסיים",
-       "manufacturer": "Russian Defense Industry",
-       "country": "Russia",
-       "category_en": "Long-Range One-Way Attack Drone",
-       "category_he": "כטב״ם תקיפה ארוך טווח",
-       "specs_en": "Low-altitude autonomous strike drones targeting rear-area commercial, industrial, and urban infrastructure.",
-       "specs_he": "כטב״מי תקיפה הטסים בגובה נמוך נגד תשתיות תעשייה, מסחר וערים בעורף."
+       "id": "sys-2026-11-29-1800__a3",
+       "name_en": "One-way attack drones",
+       "name_he": "One-way attack drones (כטב״מים תוקפים)",
+       "manufacturer": "Russia",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Russia · item: One-way attack drones · rep_date: 2026-11-29",
+       "specs_he": "seller: Russia · item: One-way attack drones · rep_date: 2026-11-29"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790421491-627.png",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -598,37 +545,37 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "country": "IT",
      "countryHe": "איטליה",
-     "type": "Jet Trainer",
-     "typeHe": "מטוס אימון",
+     "type": "Training & Display Jet",
+     "typeHe": "מטוס אימון ואירובטיקה",
      "h": {
       "en": "Leonardo Rolls Out First M-346 PAN Jet for Italian Air Force Frecce Tricolori Team",
-      "he": "לאונרדו חשפה את מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה האיטלקי"
+      "he": "לאונרדו חשפה את מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה של חיל האוויר האיטלקי"
      },
      "s": {
-      "en": "Leonardo rolled out the first M-346 jet configured for the Italian Air Force's Frecce Tricolori aerobatic team on November 26. Deliveries of the M-346 PAN fleet are scheduled to run between 2027 and 2028.",
-      "he": "חברת לאונרדו הציגה ב-26 בנובמבר את מטוס ה-M-346 הראשון בתצורת צוות האווירובטיקה הלאומי של חיל האוויר האיטלקי (Frecce Tricolori). מסירות מטוסי ה-M-346 PAN צפויות להתבצע בין השנים 2027 ו-2028."
+      "en": "Leonardo rolled out the first M-346 jet configured for the Italian Air Force's Frecce Tricolori national aerobatic team, designated M-346 PAN. Deliveries of the new display-configured aircraft are scheduled to run between 2027 and 2028.",
+      "he": "חברת לאונרדו גלגלה החוצה את מטוס ה-M-346 הראשון בתצורת M-346 PAN עבור צוות האווירובטיקה הלאומי של חיל האוויר האיטלקי (Frecce Tricolori). אספקת המטוסים החדשים מתוכננת להתבצע בין השנים 2027 ל-2028."
      },
      "what": {
-      "en": "Leonardo unveiled the initial M-346 PAN aircraft tailored for Italy's Pattuglia Acrobatica Nazionale (Frecce Tricolori) display unit, marking a key milestone in modernizing the team's fleet ahead of 2027–2028 operational deliveries.",
-      "he": "חברת לאונרדו חשפה ברומא את המטוס הראשון מדגם M-346 PAN המותאם ליחידת האווירובטיקה האיטלקית, כחלק מתוכנית חידוש הצי של הטייסת לקראת מסירות בשנים 2027–2028."
+      "en": "At a rollout ceremony in late November 2026, Leonardo unveiled the first M-346 PAN aircraft adapted for Italy's Pattuglia Acrobatica Nazionale (Frecce Tricolori) to replace its aging MB-339PAN fleet, with deliveries slated for 2027-2028.",
+      "he": "בטקס שנערך בסוף נובמבר 2026 חשפה לאונרדו את מטוס ה-M-346 PAN הראשון שהותאם עבור הטייסת האווירובטית הלאומית של איטליה, כחלק מתוכנית חידוש הצי להחלפת מטוסי ה-MB-339PAN הוותיקים, עם מסירות צפויות ב-2027-2028."
      },
      "figs": {
       "seller": "Leonardo",
       "buyer": "Italian Air Force",
-      "item": "M-346 PAN jets for Frecce Tricolori",
+      "item": "M-346 PAN aerobatic team jets",
       "val": "Undisclosed",
-      "deal_date": "2026-11-26",
+      "deal_date": "N/A",
       "rep_date": "2026-11-27",
-      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN jets for Frecce Tricolori · val: Undisclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27",
-      "he": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN jets for Frecce Tricolori · val: Undisclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27"
+      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN aerobatic team jets · val: Undisclosed · rep_date: 2026-11-27",
+      "he": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN aerobatic team jets · val: Undisclosed · rep_date: 2026-11-27"
      },
      "why": {
-      "en": "Extending the M-346 platform into the high-visibility Frecce Tricolori role sustains production momentum and supports Leonardo's global advanced jet trainer export profile.",
-      "he": "שילוב ה-M-346 בצוות האווירובטי הלאומי משמר את רצף הייצור של הפלטפורמה ומחזק את מיצובה הבינלאומי של לאונרדו בשוק מטוסי האימון המתקדמים."
+      "en": "Standardizing Italy's aerobatic unit on the M-346 extends the platform's domestic industrial run and consolidates logistics alongside the Italian Air Force's existing T-346A advanced jet trainer fleet.",
+      "he": "האחדת צי האווירובטיקה האיטלקי סביב ה-M-346 מאריכה את חיי קו הייצור של הפלטפורמה ומייעלת את הלוגיסטיקה לצד צי מטוסי האימון המתקדם T-346A שכבר בשירות."
      },
      "israel": {
-      "en": "The Israeli Air Force operates the M-346 Lavi as its primary advanced jet trainer with Elbit Systems avionics and embedded training integration, making platform fleet longevity directly relevant to IAF sustainment.",
-      "he": "חיל האוויר הישראלי מפעיל את ה-M-346 (לביא) כמטוס האימון המתקדם המרכזי שלו עם מערכות אוויוניקה ואימון מבית אלביט מערכות, ולכן המשך הייצור והשדרוגים רלוונטיים ישירות לתחזוקת המערך."
+      "en": "The Israeli Air Force operates the M-346 Lavi as its primary advanced jet trainer with avionics integrated by Elbit Systems, making ongoing M-346 production and upgrades relevant to long-term fleet sustainment.",
+      "he": "חיל האוויר הישראלי מפעיל את מטוסי ה-M-346 ״לביא״ כמטוסי האימון המתקדמים שלו עם מערכות אוויוניקה של אלביט מערכות, ולכן המשך הייצור והשדרוגים בפלטפורמה רלוונטיים לתחזוקת הצי לטווח ארוך."
      },
      "src": [
       {
@@ -641,24 +588,29 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "geo": {
-      "lat": 41.9,
-      "lng": 12.49,
-      "label_en": "Rome, Italy",
-      "label_he": "רומא, איטליה"
+      "lat": 45.75,
+      "lng": 8.6,
+      "label_en": "Venegono Superiore, Italy",
+      "label_he": "ונגונו סופריורה, איטליה"
      },
      "systems": [
       {
-       "name_en": "Leonardo M-346 PAN",
-       "name_he": "לאונרדו M-346 PAN",
+       "name_en": "M-346 PAN",
+       "name_he": "M-346 PAN",
        "manufacturer": "Leonardo",
        "country": "Italy",
-       "category_en": "Twin-Engine Advanced Trainer / Aerobatic Display Jet",
-       "category_he": "מטוס אימון מתקדם דו-מנועי / תצוגה אווירובטית",
-       "specs_en": "Twin-turbofan transonic platform configured with smoke-generation and display modifications for Frecce Tricolori.",
-       "specs_he": "פלטפורמה על-ספית דו-מנועית המותאמת במערכות עשן ואווירובטיקה עבור צוות Frecce Tricolori."
+       "category_en": "Twin-Engine Advanced Jet Trainer / Aerobatic Variant",
+       "category_he": "מטוס אימון סילוני מתקדם דו-מנועי / תצורת אווירובטיקה",
+       "specs_en": "Twin Honeywell F124 turbofans; digital fly-by-wire flight controls; aerobatic smoke-generation adaptation.",
+       "specs_he": "צמד מנועי טורבו-מניפה Honeywell F124; בקרת טיסה דיגיטלית Fly-by-Wire; התאמה למערכת עשן אווירובטית."
       }
      ],
      "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Foto_M346PAN_03.jpeg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -667,69 +619,226 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B2",
      "domain": "aerial",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
      "country": "US",
      "countryHe": "ארה״ב",
-     "type": "Autonomous Aircraft / M&A",
-     "typeHe": "כטב״מים / מיזוגים ורכישות",
+     "type": "Combat Aircraft",
+     "typeHe": "מטוס קרב",
      "h": {
-      "en": "Cerberus to Acquire U.S. Airbus Space Business as Airbus Doubles Down on Autonomous Aircraft",
-      "he": "סרברוס תרכוש את חטיבת החלל של איירבוס בארה״ב לטובת התמקדות בכטב״מים אוטונומיים"
+      "en": "U.S. Air Force Permanently Stations First Combat-Coded F-15EX Eagle II Fighters in Okinawa",
+      "he": "חיל האוויר האמריקאי הציב לראשונה מטוסי קרב מבצעיים מדגם F-15EX Eagle II באוקינאווה"
      },
      "s": {
-      "en": "Investment firm Cerberus has agreed to acquire the space business of Airbus's U.S. subsidiary. Airbus stated the divestiture will enable its U.S. arm to concentrate resources on expanding production of autonomous aircraft amid surging drone demand.",
-      "he": "קרן ההשקעות סרברוס (Cerberus) הסכימה לרכוש את פעילות החלל של חברת הבת האמריקאית של איירבוס. באיירבוס מסרו כי המהלך יאפשר לזרוע האמריקאית להכפיל את המיקוד בייצור כלי טיס אוטונומיים לנוכח הביקוש הגובר."
+      "en": "The first two U.S. Air Force Boeing F-15EX Eagle II fighters to be permanently stationed in Japan arrived at Kadena Air Base in Okinawa. The deployment marks a key milestone in modernizing USAF forward combat aviation in the Indo-Pacific.",
+      "he": "שני מטוסי ה-Boeing F-15EX Eagle II המבצעיים הראשונים של חיל האוויר האמריקאי המוצבים דרך קבע ביפן נחתו בבסיס קאדנה שבאוקינאווה. הפריסה מהווה אבן דרך מרכזית במודרניזציה של כוח הקרב הקדמי של ארה״ב בזירת הודו-פסיפיק."
      },
      "what": {
-      "en": "Airbus announced on November 24 that private equity firm Cerberus will buy the space division of Airbus U.S. Space & Defense, freeing the subsidiary to scale autonomous aircraft manufacturing for defense customers.",
-      "he": "איירבוס הודיעה ב-24 בנובמבר כי קרן סרברוס תרכוש את זרוע החלל של חברת הבת האמריקאית שלה, כדי שהחברה תוכל להפנות הון וכושר ייצור להרחבת פעילות כלי הטיס האוטונומיים."
+      "en": "Two combat-coded Boeing F-15EX Eagle II aircraft touched down at Kadena Air Base on November 15, 2026, initiating permanent stationing of the heavy multirole fighter in Okinawa to replace retiring F-15C/D Eagles.",
+      "he": "ב-15 בנובמבר 2026 נחתו שני מטוסי קרב מבצעיים מדגם F-15EX Eagle II בבסיס חיל האוויר קאדנה באוקינאווה, צעד הפותח את הצבת הקבע של הפלטפורמה ביפן להחלפת מטוסי ה-F-15C/D הוותיקים."
      },
      "figs": {
-      "seller": "Airbus U.S.",
-      "buyer": "Cerberus",
-      "item": "U.S. space business (enabling autonomous aircraft expansion)",
+      "seller": "Boeing",
+      "buyer": "U.S. Air Force",
+      "item": "F-15EX Eagle II combat-coded fighters (initial pair)",
       "val": "Undisclosed",
-      "deal_date": "2026-11-24",
-      "rep_date": "2026-11-24",
-      "en": "seller: Airbus U.S. · buyer: Cerberus · item: U.S. space business (enabling autonomous aircraft expansion) · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24",
-      "he": "seller: Airbus U.S. · buyer: Cerberus · item: U.S. space business (enabling autonomous aircraft expansion) · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24"
+      "deal_date": "N/A",
+      "rep_date": "2026-11-20",
+      "en": "seller: Boeing · buyer: U.S. Air Force · item: F-15EX Eagle II combat-coded fighters (initial pair) · val: Undisclosed · rep_date: 2026-11-20",
+      "he": "seller: Boeing · buyer: U.S. Air Force · item: F-15EX Eagle II combat-coded fighters (initial pair) · val: Undisclosed · rep_date: 2026-11-20"
      },
      "why": {
-      "en": "Reshaping defense primes' U.S. portfolios toward scalable uncrewed and autonomous aviation reflects rapid Pentagon demand shifts toward attritable platforms.",
-      "he": "מיקוד מחדש של תיקי הפעילות הביטחוניים בארה״ב לכיוון תעופה אוטונומית ובלתי מאוישת משקף את הביקוש המואץ של הפנטגון לפלטפורמות זמינות בקנה מידה רחב."
+      "en": "Stationing combat-coded F-15EX fighters at Kadena restores permanent heavy air-superiority and standoff-missile carriage capacity within rapid reach of the Taiwan Strait and East China Sea.",
+      "he": "הצבת מטוסי F-15EX מבצעיים בקאדנה משיבה לבסיס הקדמי יכולת עליונות אווירית כבדה ונשיאת חימוש ארוך-טווח בקרבה מיידית למצר טאיוואן ולים סין המזרחי."
      },
      "israel": {
-      "en": "Increased U.S. domestic investment in autonomous unmanned aircraft intensifies competition in tactical and Group 3–5 UAS segments served by Elbit Systems and IAI.",
-      "he": "הגברת ההשקעות האמריקאיות בייצור כלי טיס אוטונומיים מחריפה את התחרות בפלחי הכטב״מים הטקטיים והבינוניים-כבדים שבהם פועלות אלביט ותע״א."
+      "en": "The Israeli Air Force is procuring the F-15IA variant based directly on the F-15EX architecture; Kadena operational maturation provides valuable sustainment and avionics readiness insights.",
+      "he": "חיל האוויר הישראלי מצטייד בדגם ה-F-15IA המבוסס ישירות על ארכיטקטורת ה-F-15EX, ולכן המעבר לשלב המבצעי באוקינאווה מספק תובנות רלוונטיות על בשלות המערכות והתחזוקה."
      },
      "src": [
       {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/11/investment-firm-cerberus-to-buy-space-business-of-us-airbus-arm/"
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/usaf-f-15exs-arrive-at-new-home-in-okinawa-japan-foc/"
       }
      ],
      "geo": {
-      "lat": 38.89,
-      "lng": -77.11,
-      "label_en": "Arlington, Virginia, United States",
-      "label_he": "ארלינגטון, וירג׳יניה, ארה״ב"
+      "lat": 26.35,
+      "lng": 127.77,
+      "label_en": "Kadena Air Base, Okinawa, Japan",
+      "label_he": "בסיס חיל האוויר קאדנה, אוקינאווה, יפן"
      },
      "systems": [
       {
-       "name_en": "Airbus U.S. Autonomous Aircraft Portfolio",
-       "name_he": "מערך כלי הטיס האוטונומיים של איירבוס ארה״ב",
-       "manufacturer": "Airbus U.S.",
+       "name_en": "F-15EX Eagle II",
+       "name_he": "F-15EX Eagle II",
+       "manufacturer": "Boeing",
        "country": "USA",
-       "category_en": "Autonomous Unmanned Aerial Systems",
-       "category_he": "מערכות אוויריות בלתי מאוישות אוטונומיות",
-       "specs_en": "Autonomous defense UAS production lines prioritized following space division divestiture.",
-       "specs_he": "קווי ייצור לכלי טיס אוטונומיים צבאיים הזוכים לעדיפות אסטרטגית לאחר מכירת פעילות החלל."
+       "category_en": "4.5-Generation Heavy Multirole Fighter",
+       "category_he": "מטוס קרב רב-משימתי כבד מדור 4.5",
+       "specs_en": "AN/APG-82(V)1 AESA radar; EPAWSS electronic warfare suite; fly-by-wire; up to 13,380 kg payload.",
+       "specs_he": "מכ״ם AESA מדגם AN/APG-82(V)1; מערכת ל״א EPAWSS; בקרת טיסה Fly-by-Wire; כושר נשיאת חימוש עד 13,380 ק״ג."
       }
      ],
-     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2020/07/202002_Airbus_EO_Portfolio-2.jpg",
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/F15EX1.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Shipborne Uncrewed Helicopter",
+     "typeHe": "מסוק ימי בלתי מאויש",
+     "h": {
+      "en": "Royal Canadian Navy CU179 Peregrine Drone Spotted Conducting Overwater Tests Off Nanaimo",
+      "he": "המסוק הבלתי מאויש CU179 Peregrine של הצי הקנדי נצפה בניסויי טיסה ימיים מול ננאימו"
+     },
+     "s": {
+      "en": "Flight-tracking data showed the Royal Canadian Navy's CU179 Peregrine rotary-wing uncrewed aircraft looping over water off Nanoose Bay, British Columbia. Broadcasting the callsign NOMAD01, the platform conducted low-speed maritime flight testing.",
+      "he": "נתוני מעקב טיסה תיעדו את המסוק הבלתי מאויש CU179 Peregrine של הצי המלכותי הקנדי מבצע יעפי ניסוי מעל הים מול ננוס ביי בקולומביה הבריטית. הכלי שידר תחת אות הקריאה NOMAD01 וביצע טיסות מבחן במהירות נמוכה."
+     },
+     "what": {
+      "en": "On November 27, 2026, ADS-B tracking under callsign NOMAD01 captured a Royal Canadian Navy CU179 Peregrine helicopter drone operating in sustained maritime patterns off Nanoose Bay near Nanaimo at roughly 11 knots ground speed.",
+      "he": "ב-27 בנובמבר 2026 תועד באותות ADS-B תחת אות הקריאה NOMAD01 כלי טיס בלתי מאויש מסוג CU179 Peregrine של הצי הקנדי כשהוא מבצע דפוסי טיסה ימיים ממושכים מול ננוס ביי שליד ננאימו במהירות קרקעית של כ-11 קשר."
+     },
+     "figs": {
+      "seller": "Undisclosed",
+      "buyer": "Royal Canadian Navy",
+      "item": "CU179 Peregrine uncrewed helicopter testing",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-28",
+      "en": "seller: Undisclosed · buyer: Royal Canadian Navy · item: CU179 Peregrine uncrewed helicopter testing · rep_date: 2026-11-28",
+      "he": "seller: Undisclosed · buyer: Royal Canadian Navy · item: CU179 Peregrine uncrewed helicopter testing · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Shipborne VTOL uncrewed systems extend frigate ISR and over-the-horizon targeting envelopes without consuming manned helicopter flight hours.",
+      "he": "כטב״מי המראה ונחיתה אנכית (VTOL) מפריגטות מרחיבים את טווחי המודיעין והאיתור מעבר לאופק מבלי לשחוק שעות טיסה של מסוקים מאוישים."
+     },
+     "israel": {
+      "en": "Naval VTOL UAS integration parallels Israeli naval efforts pairing shipborne unmanned aerial systems with Sa'ar 6 corvettes for maritime domain awareness.",
+      "he": "שילוב כטב״מי VTOL על גבי ספינות שטח מקביל לתפיסת ההפעלה הישראלית המשלבת מערכות אוויריות בלתי מאוישות על ספינות סער 6 להגנת המים הכלכליים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/canadas-cu179-peregrine-drone-spotted-testing-off-nanaimo/"
+      }
+     ],
+     "geo": {
+      "lat": 49.26,
+      "lng": -124.16,
+      "label_en": "Nanoose Bay, British Columbia, Canada",
+      "label_he": "ננוס ביי, קולומביה הבריטית, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "CU179 Peregrine",
+       "name_he": "CU179 Peregrine",
+       "manufacturer": "QinetiQ / Schiebel (RCN Designation)",
+       "country": "Canada / Austria",
+       "category_en": "Shipborne Rotary-Wing Unmanned Aircraft System",
+       "category_he": "מערכת כטב״ם סובב-כנף לספינות מלחמה",
+       "specs_en": "Vertical takeoff and landing (VTOL) maritime ISR platform operated by Royal Canadian Navy.",
+       "specs_he": "פלטפורמת המראה ונחיתה אנכית (VTOL) למשימות מודיעין וסיור ימי בשירות הצי הקנדי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3798.jpg",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Dispersed Fighter Operations",
+     "typeHe": "פריסת מטוסי קרב מבוזרת",
+     "h": {
+      "en": "Sweden Demonstrates Dispersed Gripen Fighter Operations in Poland with Minimal Support Footprint",
+      "he": "שוודיה מדגימה הפעלה מבוזרת של מטוסי גריפן בפולין עם חתימת תמיכה קרקעית מזערית"
+     },
+     "s": {
+      "en": "Sweden is extending its Cold War-honed dispersed fighter operations across NATO via a compact forward support element deployed in Poland. The small detachment sustains JAS 39 Gripen sorties without heavy permanent airbase infrastructure.",
+      "he": "שוודיה מיישמת את דוקטרינת הפעלת מטוסי הקרב המבוזרת שלה בתוך נאט״ו באמצעות צוות תמיכה קדמי מצומצם הפועל בפולין. היחידה הקטנה מאפשרת להפעיל מטוסי JAS 39 גריפן ללא תלות בתשתית בסיסי קבע כבדה."
+     },
+     "what": {
+      "en": "As reported by The War Zone on November 24, 2026, a small Swedish Air Force forward logistics and maintenance detachment operating in Poland is validating agile combat employment concepts for Gripen fighters across NATO's eastern flank.",
+      "he": "על פי דיווח של The War Zone מ-24 בנובמבר 2026, צוות תחזוקה ולוגיסטיקה קדמי קטן של חיל האוויר השוודי הפועל בפולין מתרגל ומאמת תפיסות הפעלה מבוזרות וגמישות (Agile Combat Employment) למטוסי גריפן באגף המזרחי של נאט״ו."
+     },
+     "figs": {
+      "seller": "Saab (Operator: Swedish Air Force)",
+      "buyer": "NATO Forward Air Policing",
+      "item": "JAS 39 Gripen dispersed deployment",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-24",
+      "en": "seller: Saab (Operator: Swedish Air Force) · buyer: NATO Forward Air Policing · item: JAS 39 Gripen dispersed deployment · rep_date: 2026-11-24",
+      "he": "seller: Saab (Operator: Swedish Air Force) · buyer: NATO Forward Air Policing · item: JAS 39 Gripen dispersed deployment · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Surviving long-range missile strikes against fixed main operating bases requires air forces to turn around combat jets from austere strips using minimal ground crews and mobile equipment.",
+      "he": "הישרדות מול מטחי טילים ארוכי-טווח נגד בסיסי אם קבועים מחייבת חילות אוויר לתפעל מטוסי קרב ממנחתים ארעיים עם צוותי קרקע מצומצמים וציוד נייד."
+     },
+     "israel": {
+      "en": "Relevant to Israeli Air Force survivability doctrine regarding rapid turnaround, dispersed basing, and operations from damaged runways under ballistic missile threat.",
+      "he": "רלוונטי מאוד לדוקטרינת השרידות של חיל האוויר הישראלי בכל הנוגע לסבבי חימוש ותדלוק מהירים, פריסה מבוזרת והפעלה תחת איום טילים בליסטיים על מסלולים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/swedens-tiny-gripen-fighter-detachment-takes-on-a-big-nato-role"
+      }
+     ],
+     "geo": {
+      "lat": 54.04,
+      "lng": 19.13,
+      "label_en": "Northern Poland",
+      "label_he": "צפון פולין"
+     },
+     "systems": [
+      {
+       "name_en": "JAS 39 Gripen",
+       "name_he": "JAS 39 גריפן",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Light Single-Engine Multirole Fighter",
+       "category_he": "מטוס קרב רב-משימתי קל חד-מנועי",
+       "specs_en": "Designed for short austere/roadway strips; rapid 10-minute air-to-air combat turnaround by conscript ground crews.",
+       "specs_he": "מתוכנן להמראה ונחיתה ממסלולים קצרים וכבישים; סבב חימוש ותדלוק מהיר בתוך כ-10 דקות על ידי צוות מצומצם."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Gripen-Poland-QRA.jpg?w=1200",
+     "photo_outlet": null,
+     "photo_credit_en": null,
+     "photo_credit_he": null,
+     "photo_caption_en": null,
+     "photo_caption_he": null,
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -738,10 +847,10 @@ window.DEFENSE_BRIEF_FEED = {
    ],
    "runnotes": {
     "en": [
-     "Reader profile applied: 6 full items, 0 briefly noted."
+     "Reader profile applied: 7 full items, 0 briefly noted."
     ],
     "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
     ]
    },
    "watch": {
@@ -761,56 +870,65 @@ window.DEFENSE_BRIEF_FEED = {
     "A1": {
      "url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1790880305-676.jpeg",
      "outlet": "static.ukrinform.com",
-     "caption_en": "Zelensky Awaits Evening Briefing on Partner Interceptor Missile Deliveries",
-     "caption_he": "זלנסקי ממתין לתדרוך ערב על אספקת טילי יירוט להגנה אווירית מהשותפות",
-     "credit_en": "Photo via static.ukrinform.com",
-     "credit_he": "תמונה דרך static.ukrinform.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
      "local_src": "img/2026-11-29-1800/A1.jpg"
     },
     "A2": {
      "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/SM3-play-button.jpg",
      "outlet": "breakingdefense.com",
-     "caption_en": "U.S. Races to Overcome Missile and Air Defense Production Bottlenecks",
-     "caption_he": "ארה״ב מנסה לפתור צווארי בקבוק בייצור טילים ומיירטי הגנה אווירית",
-     "credit_en": "Photo via breakingdefense.com",
-     "credit_he": "תמונה דרך breakingdefense.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
      "local_src": "img/2026-11-29-1800/A2.jpg"
     },
     "A3": {
-     "url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/nato-7.jpg",
-     "outlet": "airforce-technology.com",
-     "caption_en": "NATO Vows Full Territorial Defense After Reports of Russian Nuclear-Armed Satellite",
-     "caption_he": "נאט״ו מתחייבת להגן על כל שטחה בעקבות דיווחים על לוויין גרעיני רוסי",
-     "credit_en": "Photo via airforce-technology.com",
-     "credit_he": "תמונה דרך airforce-technology.com",
-     "local_src": "img/2026-11-29-1800/A3.jpg"
-    },
-    "A4": {
      "url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790421491-627.png",
      "outlet": "static.ukrinform.com",
-     "caption_en": "Briefly noted: Overnight Russian Drone Strikes Damage Enterprises and Civilian Sites Across Ukraine",
-     "caption_he": "בקצרה: מתקפות כטב״מים רוסיות גרמו נזק למפעלים ולאתרים אזרחיים ברחבי אוקראינה",
-     "credit_en": "Photo via static.ukrinform.com",
-     "credit_he": "תמונה דרך static.ukrinform.com",
-     "local_src": "img/2026-11-29-1800/A4.jpg"
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-29-1800/A3.jpg"
     },
     "B1": {
      "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Foto_M346PAN_03.jpeg",
      "outlet": "one.sightlinemg.com",
-     "caption_en": "Leonardo Rolls Out First M-346 PAN Jet for Italian Air Force Frecce Tricolori Team",
-     "caption_he": "לאונרדו חשפה את מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה האיטלקי",
-     "credit_en": "Photo via one.sightlinemg.com",
-     "credit_he": "תמונה דרך one.sightlinemg.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
      "local_src": "img/2026-11-29-1800/B1.jpg"
     },
     "B2": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2020/07/202002_Airbus_EO_Portfolio-2.jpg",
-     "outlet": "breakingdefense.com",
-     "caption_en": "Cerberus to Acquire U.S. Airbus Space Business as Airbus Doubles Down on Autonomous Aircraft",
-     "caption_he": "סרברוס תרכוש את חטיבת החלל של איירבוס בארה״ב לטובת התמקדות בכטב״מים אוטונומיים",
-     "credit_en": "Photo via breakingdefense.com",
-     "credit_he": "תמונה דרך breakingdefense.com",
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/F15EX1.jpg",
+     "outlet": "asianmilitaryreview.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
      "local_src": "img/2026-11-29-1800/B2.jpg"
+    },
+    "B3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3798.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-29-1800/B3.jpg"
+    },
+    "B4": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Gripen-Poland-QRA.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": null,
+     "caption_he": null,
+     "credit_en": null,
+     "credit_he": null,
+     "local_src": "img/2026-11-29-1800/B4.jpg"
     }
    }
   },
