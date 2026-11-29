@@ -139,6 +139,67 @@
       font-family: inherit;
     }
     .ios-circle-btn:active { opacity: 0.7; transform: scale(0.96); }
+    .ios-circle-btn.active-filter {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #ffffff;
+    }
+
+    /* Quick Country Filter Scroller */
+    .country-pills-scroller {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding-top: 2px;
+      padding-bottom: 8px;
+      margin-inline: -20px;
+      padding-inline: 20px;
+    }
+    .country-pills-scroller::-webkit-scrollbar { display: none; }
+    .country-quick-pill {
+      background: var(--surface-sec);
+      border: 0.5px solid var(--hairline);
+      color: var(--text-sec);
+      padding: 5px 12px;
+      border-radius: 16px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .country-quick-pill.active {
+      background: var(--crimson-soft);
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    .eyebrow-country-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      margin: 0;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-color: rgba(250, 45, 72, 0.35);
+      text-underline-offset: 3px;
+    }
+    .country-search-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: 0.5px solid var(--hairline);
+      background: var(--surface-sec);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-family: inherit;
+      margin-bottom: 12px;
+      outline: none;
+    }
 
     .header-title-row {
       display: flex;
@@ -645,10 +706,59 @@
     }
 
     /* Analyst Chat */
-    .chat-list { display: flex; flex-direction: column; gap: 10px; max-height: 44vh; overflow-y: auto; margin-bottom: 12px; }
-    .bubble { padding: 12px 14px; border-radius: 16px; font-size: 0.9rem; line-height: 1.55; }
-    .bubble.user { background: var(--blue); color: #fff; align-self: flex-start; max-width: 86%; }
+    .chat-list { display: flex; flex-direction: column; gap: 10px; max-height: 46vh; overflow-y: auto; margin-bottom: 12px; }
+    .bubble { padding: 12px 14px; border-radius: 16px; font-size: 0.9rem; line-height: 1.6; }
+    .bubble.user { background: var(--blue); color: #fff; align-self: flex-start; max-width: 86%; font-weight: 600; }
     .bubble.ai { background: var(--surface-sec); color: var(--text); }
+    .bubble.ai h4 { margin: 8px 0 4px 0; font-size: 0.92rem; font-weight: 800; color: var(--text); }
+    .bubble.ai ul { margin: 6px 0; padding-inline-start: 18px; }
+    .bubble.ai li { margin-bottom: 4px; }
+    .ai-grounding-box {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 0.5px solid var(--hairline);
+      font-size: 0.75rem;
+      color: var(--text-sec);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .ai-cite-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .ai-cite-chip {
+      background: var(--surface);
+      border: 0.5px solid var(--hairline);
+      color: var(--blue);
+      text-decoration: none;
+      padding: 3px 9px;
+      border-radius: 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      max-width: 220px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .ai-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--surface-sec);
+      border: 0.5px solid var(--hairline);
+      border-radius: 14px;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .ai-key-setup-panel {
+      background: var(--surface-sec);
+      border: 1px solid var(--blue);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 0.8rem;
+    }
     .prompt-scroller { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 8px; scrollbar-width: none; }
     .prompt-pill { background: var(--blue-soft); border: none; color: var(--blue); padding: 6px 12px; border-radius: 16px; font-size: 0.78rem; font-weight: 700; white-space: nowrap; cursor: pointer; font-family: inherit; }
 
@@ -703,6 +813,8 @@
       <button type="button" class="topic-pill" data-domain="naval" id="pill-naval">זירה ימית</button>
       <button type="button" class="topic-pill" data-domain="archive" id="pill-archive">מהדורות</button>
     </div>
+
+    <div class="country-pills-scroller" id="country-pills" aria-label="Country Filter"></div>
   </header>
 
   <main class="editorial-stream" id="app-main"></main>
@@ -761,19 +873,17 @@
     <div class="ios-sheet">
       <div class="sheet-handle"></div>
       <div class="sheet-top">
-        <h2 id="analyst-sheet-title">✦ Gemini Analyst</h2>
+        <h2 id="analyst-sheet-title">✦ Gemini Analyst · חיפוש AI חי</h2>
         <button type="button" class="sheet-done-btn" onclick="closeSheet('analyst-sheet')">סגור</button>
       </div>
+      <div id="analyst-status-container"></div>
       <div id="analyst-story-headline" style="font-size:0.84rem;font-weight:700;color:var(--text-sec);margin-bottom:10px;"></div>
       <div class="prompt-scroller" id="analyst-prompts"></div>
       <div class="chat-list" id="analyst-chat"></div>
       <form id="analyst-form" style="display:flex;gap:8px;">
-        <input type="text" id="analyst-input" style="flex:1;padding:11px 14px;border-radius:16px;border:0.5px solid var(--hairline);background:var(--surface-sec);color:var(--text);font-size:0.9rem;font-family:inherit;outline:none;" placeholder="שאל שאלה טכנית או אסטרטגית..." />
-        <button type="submit" style="background:var(--blue);color:#fff;border:none;padding:0 18px;border-radius:16px;font-weight:800;cursor:pointer;font-family:inherit;" id="analyst-submit">שאל</button>
+        <input type="text" id="analyst-input" style="flex:1;padding:11px 14px;border-radius:16px;border:0.5px solid var(--hairline);background:var(--surface-sec);color:var(--text);font-size:0.9rem;font-family:inherit;outline:none;" placeholder="שאל כל שאלה — יבוצע חיפוש AI חי ברשת ובארכיון..." />
+        <button type="submit" style="background:var(--blue);color:#fff;border:none;padding:0 18px;border-radius:16px;font-weight:800;cursor:pointer;font-family:inherit;" id="analyst-submit">חפש</button>
       </form>
-      <div style="margin-top:10px;text-align:end;">
-        <button type="button" onclick="configureGeminiKey()" style="background:none;border:none;color:var(--text-ter);font-size:0.74rem;cursor:pointer;font-family:inherit;">הגדרת מפתח Gemini API חי</button>
-      </div>
     </div>
   </div>
 
@@ -818,16 +928,23 @@
   <script src="./feed_bundle.js"></script>
   <script>
     (function () {
-      // Canonicalize URL bar & purge any legacy Service Worker caches immediately
+      // Canonicalize URL bar, support one-tap #gemini_key hash import, & purge legacy SW caches
       try {
-        if (window.location.search && window.location.search.indexOf('v=') !== -1) {
+        if (window.location.hash && window.location.hash.indexOf('gemini_key=') !== -1) {
+          const hp = new URLSearchParams(window.location.hash.slice(1));
+          const hk = (hp.get('gemini_key') || '').trim();
+          if (hk) localStorage.setItem('defense_pulse_gemini_key', hk);
+          const hpProxy = (hp.get('ai_proxy') || '').trim();
+          if (hpProxy) localStorage.setItem('defense_pulse_ai_proxy', hpProxy);
+          window.history.replaceState(null, '', window.location.pathname);
+        } else if (window.location.search && window.location.search.indexOf('v=') !== -1) {
           window.history.replaceState(null, '', window.location.pathname + window.location.hash);
         }
       } catch (e) {}
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-canonical-v7') caches.delete(k);
+            if (k !== 'defense-pulse-canonical-v8') caches.delete(k);
           });
         }).catch(() => {});
       }
@@ -843,17 +960,124 @@
       let editionsMeta = {};
       let sortedDates = [];
 
+      // ========================================================================
+      // CANONICAL COUNTRY TAXONOMY & NORMALIZATION ENGINE
+      // ========================================================================
+      const COUNTRY_CATALOG = {
+        IL: { code: "IL", flag: "🇮🇱", he: "ישראל", en: "Israel", center: [31.85, 34.92], zoom: 7, aliases: ["il", "israel", "ישראל"] },
+        US: { code: "US", flag: "🇺🇸", he: "ארה״ב", en: "United States", center: [38.89, -77.04], zoom: 4, aliases: ["us", "usa", "u.s.", "u.s.a.", "united states", "america", "ארה״ב", "ארה\"ב", "ארצות הברית"] },
+        DE: { code: "DE", flag: "🇩🇪", he: "גרמניה", en: "Germany", center: [51.16, 10.45], zoom: 5, aliases: ["de", "germany", "גרמניה"] },
+        IN: { code: "IN", flag: "🇮🇳", he: "הודו", en: "India", center: [22.59, 78.96], zoom: 4, aliases: ["in", "india", "הודו"] },
+        AE: { code: "AE", flag: "🇦🇪", he: "איחוד האמירויות", en: "UAE", center: [24.45, 54.38], zoom: 6, aliases: ["ae", "uae", "united arab emirates", "איחוד האמירויות", "האמירויות", "אמירויות"] },
+        UA: { code: "UA", flag: "🇺🇦", he: "אוקראינה", en: "Ukraine", center: [49.0, 31.4], zoom: 5, aliases: ["ua", "ukraine", "אוקראינה"] },
+        GB: { code: "GB", flag: "🇬🇧", he: "בריטניה", en: "United Kingdom", center: [52.35, -1.17], zoom: 5, aliases: ["gb", "uk", "u.k.", "united kingdom", "britain", "great britain", "בריטניה", "הממלכה המאוחדת"] },
+        FR: { code: "FR", flag: "🇫🇷", he: "צרפת", en: "France", center: [46.6, 2.2], zoom: 5, aliases: ["fr", "france", "צרפת"] },
+        KR: { code: "KR", flag: "🇰🇷", he: "דרום קוריאה", en: "South Korea", center: [36.5, 127.8], zoom: 6, aliases: ["kr", "rok", "south korea", "republic of korea", "korea", "דרום קוריאה", "קוריאה הדרומית"] },
+        TR: { code: "TR", flag: "🇹🇷", he: "טורקיה", en: "Turkey", center: [39.0, 35.2], zoom: 5, aliases: ["tr", "turkey", "türkiye", "turkiye", "טורקיה", "תורכיה"] },
+        SG: { code: "SG", flag: "🇸🇬", he: "סינגפור", en: "Singapore", center: [1.35, 103.82], zoom: 9, aliases: ["sg", "singapore", "סינגפור"] },
+        AZ: { code: "AZ", flag: "🇦🇿", he: "אזרבייג׳ן", en: "Azerbaijan", center: [40.41, 49.87], zoom: 6, aliases: ["az", "azerbaijan", "אזרבייג׳ן", "אזרבייג'ן"] },
+        MA: { code: "MA", flag: "🇲🇦", he: "מרוקו", en: "Morocco", center: [32.0, -6.5], zoom: 5, aliases: ["ma", "morocco", "מרוקו"] },
+        IR: { code: "IR", flag: "🇮🇷", he: "איראן", en: "Iran", center: [32.4, 53.7], zoom: 5, aliases: ["ir", "iran", "איראן"] },
+        CN: { code: "CN", flag: "🇨🇳", he: "סין", en: "China", center: [35.8, 104.2], zoom: 4, aliases: ["cn", "china", "prc", "סין"] },
+        RU: { code: "RU", flag: "🇷🇺", he: "רוסיה", en: "Russia", center: [55.75, 37.62], zoom: 4, aliases: ["ru", "russia", "רוסיה"] },
+        JP: { code: "JP", flag: "🇯🇵", he: "יפן", en: "Japan", center: [36.2, 138.2], zoom: 5, aliases: ["jp", "japan", "יפן"] },
+        AU: { code: "AU", flag: "🇦🇺", he: "אוסטרליה", en: "Australia", center: [-25.3, 133.8], zoom: 4, aliases: ["au", "australia", "אוסטרליה"] },
+        SE: { code: "SE", flag: "🇸🇪", he: "שוודיה", en: "Sweden", center: [60.1, 18.6], zoom: 5, aliases: ["se", "sweden", "שוודיה", "שבדיה"] },
+        IT: { code: "IT", flag: "🇮🇹", he: "איטליה", en: "Italy", center: [41.9, 12.5], zoom: 5, aliases: ["it", "italy", "איטליה"] },
+        PL: { code: "PL", flag: "🇵🇱", he: "פולין", en: "Poland", center: [52.0, 19.1], zoom: 5, aliases: ["pl", "poland", "פולין"] },
+        TW: { code: "TW", flag: "🇹🇼", he: "טייוואן", en: "Taiwan", center: [23.7, 121.0], zoom: 6, aliases: ["tw", "taiwan", "טייוואן", "טאיוואן"] },
+        KP: { code: "KP", flag: "🇰🇵", he: "צפון קוריאה", en: "North Korea", center: [39.04, 125.76], zoom: 6, aliases: ["kp", "dprk", "north korea", "צפון קוריאה", "קוריאה הצפונית"] },
+        SA: { code: "SA", flag: "🇸🇦", he: "ערב הסעודית", en: "Saudi Arabia", center: [24.7, 46.7], zoom: 5, aliases: ["sa", "saudi arabia", "saudi", "ערב הסעודית", "סעודיה"] },
+        LB: { code: "LB", flag: "🇱🇧", he: "לבנון", en: "Lebanon", center: [33.89, 35.5], zoom: 7, aliases: ["lb", "lebanon", "לבנון"] },
+        YE: { code: "YE", flag: "🇾🇪", he: "תימן", en: "Yemen", center: [15.55, 44.2], zoom: 6, aliases: ["ye", "yemen", "red sea", "תימן", "הים האדום"] },
+        GR: { code: "GR", flag: "🇬🇷", he: "יוון", en: "Greece", center: [38.0, 23.7], zoom: 6, aliases: ["gr", "greece", "יוון"] },
+        NO: { code: "NO", flag: "🇳🇴", he: "נורווגיה", en: "Norway", center: [60.5, 8.5], zoom: 5, aliases: ["no", "norway", "נורווגיה"] },
+        NL: { code: "NL", flag: "🇳🇱", he: "הולנד", en: "Netherlands", center: [52.1, 5.3], zoom: 6, aliases: ["nl", "netherlands", "הולנד"] },
+        FI: { code: "FI", flag: "🇫🇮", he: "פינלנד", en: "Finland", center: [61.9, 25.7], zoom: 5, aliases: ["fi", "finland", "פינלנד"] },
+        ES: { code: "ES", flag: "🇪🇸", he: "ספרד", en: "Spain", center: [40.4, -3.7], zoom: 5, aliases: ["es", "spain", "ספרד"] },
+        CA: { code: "CA", flag: "🇨🇦", he: "קנדה", en: "Canada", center: [56.1, -106.3], zoom: 3, aliases: ["ca", "canada", "קנדה"] },
+        BR: { code: "BR", flag: "🇧🇷", he: "ברזיל", en: "Brazil", center: [-14.2, -51.9], zoom: 4, aliases: ["br", "brazil", "ברזיל"] },
+        EG: { code: "EG", flag: "🇪🇬", he: "מצרים", en: "Egypt", center: [26.8, 30.8], zoom: 5, aliases: ["eg", "egypt", "מצרים"] },
+        QA: { code: "QA", flag: "🇶🇦", he: "קטאר", en: "Qatar", center: [25.3, 51.2], zoom: 7, aliases: ["qa", "qatar", "קטאר"] },
+        PH: { code: "PH", flag: "🇵🇭", he: "הפיליפינים", en: "Philippines", center: [12.9, 121.8], zoom: 5, aliases: ["ph", "philippines", "הפיליפינים", "פיליפינים"] },
+        EU: { code: "EU", flag: "🇪🇺", he: "אירופה / נאט״ו", en: "Europe / NATO", center: [50.8, 10.0], zoom: 4, aliases: ["eu", "europe", "nato", "אירופה", "נאט״ו", "נאט\"ו", "האיחוד האירופי"] }
+      };
+
+      const ALIAS_TO_COUNTRY_CODE = {};
+      const DYNAMIC_COUNTRIES = {};
+      Object.values(COUNTRY_CATALOG).forEach((entry) => {
+        entry.aliases.forEach((al) => {
+          const cleanAl = al.toLowerCase().replace(/"/g, "״").replace(/'/g, "׳").trim();
+          ALIAS_TO_COUNTRY_CODE[cleanAl] = entry.code;
+        });
+      });
+
+      function normalizeSingleCountryToken(tok, fallbackHe) {
+        if (!tok) return null;
+        const cleaned = String(tok).replace(/\([^)]*\)/g, "").replace(/"/g, "״").replace(/'/g, "׳").trim();
+        if (!cleaned || cleaned.toLowerCase() === "global" || cleaned === "גלובלי") return null;
+        const key = cleaned.toLowerCase();
+        if (ALIAS_TO_COUNTRY_CODE[key]) return ALIAS_TO_COUNTRY_CODE[key];
+        for (const [al, code] of Object.entries(ALIAS_TO_COUNTRY_CODE)) {
+          if (al.length >= 4 && key.includes(al)) return code;
+        }
+        const dynCode = "DYN_" + key.replace(/[^a-z0-9\u0590-\u05ff]+/gi, "_");
+        if (!DYNAMIC_COUNTRIES[dynCode]) {
+          DYNAMIC_COUNTRIES[dynCode] = {
+            code: dynCode,
+            flag: "🌐",
+            he: (fallbackHe || cleaned).replace(/"/g, "״"),
+            en: cleaned,
+            center: [31.5, 34.9],
+            zoom: 4
+          };
+        }
+        return dynCode;
+      }
+
+      function getCountryMeta(code) {
+        return COUNTRY_CATALOG[code] || DYNAMIC_COUNTRIES[code] || { code, flag: "🌐", he: code, en: code, center: [31.5, 34.9], zoom: 4 };
+      }
+
+      function getCountryDisplay(code, he, withFlag = true) {
+        if (!code) return he ? "מדינה" : "Country";
+        const m = getCountryMeta(code);
+        const name = he ? m.he : m.en;
+        return withFlag ? `${m.flag} ${name}` : name;
+      }
+
+      function getItemCountryCodes(it) {
+        if (it._countryCodes) return it._countryCodes;
+        const codes = new Set();
+        const splitRx = /[\/,&·+]|\band\b|\bו-/i;
+        const enParts = String(it.country || "").split(splitRx).map(s => s.trim()).filter(Boolean);
+        const heParts = String(it.countryHe || "").split(splitRx).map(s => s.trim()).filter(Boolean);
+        const maxLen = Math.max(enParts.length, heParts.length);
+        for (let idx = 0; idx < maxLen; idx++) {
+          const c1 = normalizeSingleCountryToken(enParts[idx], heParts[idx]);
+          const c2 = normalizeSingleCountryToken(heParts[idx], heParts[idx]);
+          if (c1) codes.add(c1);
+          else if (c2) codes.add(c2);
+        }
+        it._countryCodes = Array.from(codes);
+        return it._countryCodes;
+      }
+
       const DEFAULT_PROFILE = {
         domains: ["air", "aerial", "strike", "naval"],
-        countries: ["Israel", "United States", "Germany", "India", "UAE", "Ukraine"]
+        countries: ["IL", "US", "DE", "IN", "AE", "UA"]
       };
 
       function loadProfile() {
         try {
           const r = localStorage.getItem("defense_pulse_profile_v2");
-          if (r) return { ...DEFAULT_PROFILE, ...JSON.parse(r) };
+          if (r) {
+            const parsed = { ...DEFAULT_PROFILE, ...JSON.parse(r) };
+            parsed.countries = (parsed.countries || []).map(c => normalizeSingleCountryToken(c, c) || c);
+            return parsed;
+          }
         } catch (e) {}
-        return { ...DEFAULT_PROFILE };
+        return { ...DEFAULT_PROFILE, countries: [...DEFAULT_PROFILE.countries] };
       }
       function saveProfile(p) {
         try { localStorage.setItem("defense_pulse_profile_v2", JSON.stringify(p)); } catch (e) {}
@@ -864,7 +1088,8 @@
         lang: localStorage.getItem("defense_pulse_lang") || "he",
         tab: "today", // 'today' | 'map'
         domain: "all", // 'all' | 'personal' | 'air' | 'aerial' | 'strike' | 'naval'
-        country: null,
+        country: null, // canonical country code, e.g. 'IL', 'US', 'DE', or null
+        countrySearchQuery: "",
         editionFilter: null,
         renderedCount: 25,
         mapRegion: "all",
@@ -873,7 +1098,9 @@
         audioPlaying: false,
         audioIdx: 0,
         audioRate: 1.0,
-        analystStory: null
+        analystStory: null,
+        analystHistory: [],
+        showKeySetup: false
       };
 
       function esc(s) {
@@ -1012,20 +1239,34 @@
           list = list.filter(i => {
             if (!userProfile.domains.includes(i.domain)) return false;
             if (i.priority === "high") return true;
-            return userProfile.countries.some(c =>
-              (i.country || "").toLowerCase().includes(c.toLowerCase()) ||
-              (i.countryHe || "").toLowerCase().includes(c.toLowerCase())
-            );
+            const codes = getItemCountryCodes(i);
+            return codes.some(c => userProfile.countries.includes(c));
           });
         } else if (state.domain !== "all") {
           list = list.filter(i => i.domain === state.domain);
         }
         if (state.country) {
-          const t = state.country.toLowerCase();
-          list = list.filter(i => (i.country || "").toLowerCase().includes(t) || (i.countryHe || "").toLowerCase().includes(t));
+          list = list.filter(i => getItemCountryCodes(i).includes(state.country));
         }
         return list;
       }
+
+      window.selectCountryFilter = function(code, closeModal = true) {
+        state.country = code || null;
+        state.renderedCount = 30;
+        if (closeModal) closeSheet("country-sheet");
+        render();
+        if (state.tab === "map" && leafletMap) {
+          if (state.country) {
+            const cm = getCountryMeta(state.country);
+            leafletMap.flyTo(cm.center, cm.zoom, { duration: 0.7 });
+          } else {
+            leafletMap.flyTo(MAP_VIEWPORTS.mideast.center, MAP_VIEWPORTS.mideast.zoom, { duration: 0.7 });
+          }
+        } else {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      };
 
       let filteredCache = [];
       let scrollObserver = null;
@@ -1194,30 +1435,405 @@
         }, 80);
       };
 
-      // Gemini Analyst Sheet
-      window.configureGeminiKey = function() {
-        const cur = localStorage.getItem("defense_pulse_gemini_key") || "";
-        const v = prompt(state.lang === "he" ? "הזן מפתח Gemini API לחיבור חי למודל Gemini 4:" : "Enter Gemini API Key for live Gemini 4 queries:", cur);
-        if (v !== null) {
-          localStorage.setItem("defense_pulse_gemini_key", v.trim());
-          toast(state.lang === "he" ? "מפתח נשמר" : "API Key saved");
+      // ========================================================================
+      // ✦ GEMINI AI ANALYST — REAL GOOGLE SEARCH GROUNDING + OPEN-WEB RESEARCH
+      // ========================================================================
+      let cachedDiscoveredModels = null;
+
+      function formatAiMarkdown(rawText) {
+        let html = esc(rawText || "");
+        html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+        const lines = html.split("\n");
+        const out = [];
+        let inList = false;
+        for (let rawLine of lines) {
+          const line = rawLine.trim();
+          if (!line) {
+            if (inList) { out.push("</ul>"); inList = false; }
+            continue;
+          }
+          if (/^#{1,4}\s+/.test(line)) {
+            if (inList) { out.push("</ul>"); inList = false; }
+            out.push(`<h4>${line.replace(/^#{1,4}\s+/, "")}</h4>`);
+          } else if (/^[-•*]\s+/.test(line) || /^\d+\.\s+/.test(line)) {
+            if (!inList) { out.push("<ul>"); inList = true; }
+            out.push(`<li>${line.replace(/^([-•*]|\d+\.)\s+/, "")}</li>`);
+          } else {
+            if (inList) { out.push("</ul>"); inList = false; }
+            out.push(`<p style="margin:5px 0;">${line}</p>`);
+          }
         }
-      };
+        if (inList) out.push("</ul>");
+        return out.join("");
+      }
+
+      async function discoverBrowserGeminiModels(apiKey) {
+        if (cachedDiscoveredModels) return cachedDiscoveredModels;
+        try {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`);
+          if (res.ok) {
+            const d = await res.json();
+            const found = [];
+            (d.models || []).forEach(m => {
+              const name = String(m.name || "").replace("models/", "");
+              const methods = m.supportedGenerationMethods || [];
+              if (methods.includes("generateContent") && name.includes("gemini") &&
+                  !/(vision|embedding|tts|image|audio|1\.5|2\.0|2\.5)/i.test(name)) {
+                found.push(name);
+              }
+            });
+            cachedDiscoveredModels = found;
+            return found;
+          }
+        } catch (e) {}
+        return [];
+      }
+
+      function renderAnalystStatusBar() {
+        const container = document.getElementById("analyst-status-container");
+        if (!container) return;
+        const he = state.lang === "he";
+        const key = (localStorage.getItem("defense_pulse_gemini_key") || "").trim();
+        const proxy = (localStorage.getItem("defense_pulse_ai_proxy") || "").trim();
+        const isLive = Boolean(key || proxy);
+
+        let html = `
+          <div class="ai-status-bar">
+            <span style="display:inline-flex;align-items:center;gap:6px;color:${isLive ? 'var(--green)' : 'var(--blue)'};">
+              <span>${isLive ? "🟢" : "🔑"}</span>
+              <span>${isLive
+                ? (he ? "מחובר חי ל-Gemini AI + חיפוש Google בזמן אמת" : "Connected: Live Gemini AI + Google Search")
+                : (he ? "מצב מחקר מקורות פתוחים · חבר מפתח לחיפוש Google AI מלא" : "Open-Source Search Mode · Connect Gemini Key for Google AI")}</span>
+            </span>
+            <button type="button" id="btn-toggle-key-setup" style="background:var(--surface);border:0.5px solid var(--hairline);color:var(--text);padding:4px 10px;border-radius:10px;font-size:0.74rem;font-weight:700;cursor:pointer;font-family:inherit;">
+              ${isLive ? (he ? "הגדרות מפתח" : "Settings") : (he ? "חבר מפתח חי" : "Connect Key")}
+            </button>
+          </div>
+        `;
+
+        if (state.showKeySetup || !isLive) {
+          html += `
+            <div class="ai-key-setup-panel" id="ai-key-panel" style="display:${state.showKeySetup ? 'block' : (isLive ? 'none' : 'block')};">
+              <div style="font-weight:700;margin-bottom:6px;color:var(--text);">
+                ${he ? "חיבור חד-פעמי למנוע Gemini + Google Search חי (נשמר מקומית במכשיר בלבד):" : "One-time Gemini API Key setup (stored privately on this device only):"}
+              </div>
+              <div style="display:flex;gap:6px;margin-bottom:6px;">
+                <input type="password" id="gemini-key-input" value="${esc(key)}" placeholder="${he ? 'הדבק מפתח AIza... מ-Google AI Studio' : 'Paste AIza... key from Google AI Studio'}" style="flex:1;padding:8px 12px;border-radius:12px;border:0.5px solid var(--hairline);background:var(--surface);color:var(--text);font-size:0.82rem;font-family:inherit;outline:none;" />
+                <button type="button" id="btn-save-gemini-key" style="background:var(--blue);color:#fff;border:none;padding:0 14px;border-radius:12px;font-weight:800;font-size:0.8rem;cursor:pointer;font-family:inherit;">
+                  ${he ? "בדוק ושמור" : "Verify & Save"}
+                </button>
+              </div>
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.73rem;color:var(--text-sec);">
+                <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none;font-weight:700;">
+                  ${he ? "קבל מפתח חינם ב-Google AI Studio ↗" : "Get free key at Google AI Studio ↗"}
+                </a>
+                ${key ? `<button type="button" id="btn-clear-gemini-key" style="background:none;border:none;color:var(--crimson);font-weight:700;cursor:pointer;font-family:inherit;font-size:0.73rem;">${he ? "נקה מפתח" : "Remove"}</button>` : ""}
+              </div>
+            </div>
+          `;
+        }
+        container.innerHTML = html;
+
+        const toggleBtn = document.getElementById("btn-toggle-key-setup");
+        if (toggleBtn) {
+          toggleBtn.addEventListener("click", () => {
+            state.showKeySetup = !state.showKeySetup;
+            renderAnalystStatusBar();
+          });
+        }
+        const saveBtn = document.getElementById("btn-save-gemini-key");
+        if (saveBtn) {
+          saveBtn.addEventListener("click", async () => {
+            const val = (document.getElementById("gemini-key-input")?.value || "").trim();
+            if (!val) return;
+            saveBtn.textContent = he ? "בודק..." : "Testing...";
+            try {
+              const testRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(val)}`);
+              if (!testRes.ok) {
+                toast(he ? "המפתח לא אומת מול שרת Gemini" : "Invalid Gemini API key");
+                saveBtn.textContent = he ? "בדוק ושמור" : "Verify & Save";
+                return;
+              }
+              localStorage.setItem("defense_pulse_gemini_key", val);
+              cachedDiscoveredModels = null;
+              state.showKeySetup = false;
+              toast(he ? "✅ מחובר חי ל-Gemini + Google Search!" : "✅ Live Gemini + Google Search connected!");
+              renderAnalystStatusBar();
+            } catch (err) {
+              localStorage.setItem("defense_pulse_gemini_key", val);
+              state.showKeySetup = false;
+              renderAnalystStatusBar();
+            }
+          });
+        }
+        const clearBtn = document.getElementById("btn-clear-gemini-key");
+        if (clearBtn) {
+          clearBtn.addEventListener("click", () => {
+            localStorage.removeItem("defense_pulse_gemini_key");
+            cachedDiscoveredModels = null;
+            renderAnalystStatusBar();
+          });
+        }
+      }
+
+      function findArchiveRelatedStories(it, q, maxItems = 6) {
+        const rawWords = `${q} ${(it.h && it.h.en) || ""} ${(it.h && it.h.he) || ""} ${(it.systems || []).map(s => `${s.name_en} ${s.name_he}`).join(" ")}`
+          .toLowerCase()
+          .split(/[^a-z0-9\u0590-\u05ff-]+/)
+          .filter(w => w.length >= 3 && !["האם","מהו","מהי","איך","למה","כמה","זאת","אלה","with","from","that","this","what","when","where","which"].includes(w));
+        const uniqWords = Array.from(new Set(rawWords));
+        const itCodes = getItemCountryCodes(it);
+
+        const scored = [];
+        for (const cand of globalTimeline) {
+          if (cand._uid === it._uid) continue;
+          let score = 0;
+          const blob = `${cand.h?.en || ""} ${cand.h?.he || ""} ${cand.what?.en || ""} ${cand.what?.he || ""} ${cand.figs?.en || ""} ${cand.figs?.he || ""}`.toLowerCase();
+          for (const w of uniqWords) {
+            if (blob.includes(w)) score += 3;
+          }
+          if (cand.domain === it.domain) score += 1;
+          if (getItemCountryCodes(cand).some(c => itCodes.includes(c))) score += 2;
+          if (score >= 4) scored.push({ cand, score });
+        }
+        scored.sort((a, b) => b.score - a.score || b.cand._ts - a.cand._ts);
+        return scored.slice(0, maxItems).map(x => x.cand);
+      }
+
+      async function fetchWikipediaLiveSnippets(searchQuery, langCode) {
+        try {
+          const apiUrl = `https://${langCode}.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(searchQuery)}&utf8=1&format=json&srlimit=2&origin=*`;
+          const res = await fetch(apiUrl);
+          if (!res.ok) return [];
+          const d = await res.json();
+          const hits = (d?.query?.search || []).slice(0, 2);
+          const results = [];
+          for (const h of hits) {
+            const sumUrl = `https://${langCode}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(h.title)}`;
+            const sRes = await fetch(sumUrl);
+            if (sRes.ok) {
+              const sJson = await sRes.json();
+              if (sJson.extract) {
+                results.push({
+                  title: sJson.title || h.title,
+                  extract: sJson.extract,
+                  url: sJson?.content_urls?.desktop?.page || `https://${langCode}.wikipedia.org/wiki/${encodeURIComponent(h.title)}`
+                });
+              }
+            }
+          }
+          return results;
+        } catch (e) {
+          return [];
+        }
+      }
+
+      async function callLiveGeminiWithSearch(q, it, he) {
+        const key = (localStorage.getItem("defense_pulse_gemini_key") || "").trim();
+        const proxy = (localStorage.getItem("defense_pulse_ai_proxy") || "").trim();
+        if (!key && !proxy) return null;
+
+        const related = findArchiveRelatedStories(it, q, 5);
+        const relatedContext = related.map(r =>
+          `- [${r._baseDate}] ${r.h.en} / ${r.h.he} — ${r.figs?.en || r.s?.en || ""}`
+        ).join("\n");
+        const sysContext = (it.systems || []).map(s =>
+          `${s.name_en} (${s.name_he}) by ${s.manufacturer}: ${s.specs_en}`
+        ).join("\n");
+
+        const sysInstruction = he
+          ? "אתה אנליסט מודיעין טכנולוגיות הגנה בכיר ב-Defense Pulse. עליך לבצע חיפוש Google חי ומעמיק כדי לענות על שאלת המשתמש בצורה מקצועית, עשירה, מדויקת ומבוססת-נתונים (מספרים, טווחים, עלויות, יצרניות, תאריכי חוזים/ניסויים, השוואה למערכות מקבילות בעולם ובישראל). אל תחזיר לעולם תשובה לקונית של משפט אחד — חלק את התשובה לסעיפים ברורים עם תבליטים ונתונים מאומתים בעברית רהוטה."
+          : "You are a Senior Defense Technology Intelligence Analyst at Defense Pulse. Actively use Google Search to research and verify exact technical specs, contract figures, manufacturers, operational history, and peer comparisons. Never return a laconic one-liner; provide a thorough, structured, data-rich intelligence response with bullet points.";
+
+        const storyContextBlock = `CURRENT REPORT CONTEXT:
+Headline (HE): ${it.h.he}
+Headline (EN): ${it.h.en}
+Date: ${it._baseDate} | Country: ${it.country} (${it.countryHe})
+Report Details: ${it.what[state.lang]}
+Reported Figures: ${JSON.stringify(it.figs || {})}
+Strategic Significance: ${(it.why || {})[state.lang] || ""}
+Israel Angle: ${(it.israel || {})[state.lang] || ""}
+Known Weapon Systems: ${sysContext || "N/A"}
+Cited Report Sources: ${(it.src || []).map(s => `${s.t} (${s.u})`).join(", ")}
+
+RELATED ARCHIVE REPORTS IN DEFENSE PULSE:
+${relatedContext || "None"}`;
+
+        if (proxy) {
+          const pRes = await fetch(proxy, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ question: q, lang: state.lang, storyContext: storyContextBlock, history: state.analystHistory.slice(-6) })
+          });
+          if (pRes.ok) return await pRes.json();
+        }
+
+        if (!key) return null;
+
+        const baseModels = [
+          "gemini-4-argon",
+          "gemini-4-hydrogen",
+          "gemini-3.5-flash-lite",
+          "gemini-3.1-flash-lite"
+        ];
+        const discovered = await discoverBrowserGeminiModels(key);
+        const models = [...baseModels];
+        discovered.forEach(m => { if (!models.includes(m)) models.push(m); });
+
+        const contents = [];
+        contents.push({ role: "user", parts: [{ text: storyContextBlock }] });
+        contents.push({ role: "model", parts: [{ text: he ? "קיבלתי את הקשר הדיווח והארכיון. מוכן לביצוע חיפוש וניתוח." : "Context loaded. Ready for search and analysis." }] });
+        for (const turn of state.analystHistory.slice(-6)) {
+          contents.push({ role: turn.role, parts: [{ text: turn.text }] });
+        }
+        contents.push({ role: "user", parts: [{ text: q }] });
+
+        let lastErrorMsg = "";
+        for (const model of models.slice(0, 6)) {
+          for (const useSearch of [true, false]) {
+            try {
+              const payload = {
+                systemInstruction: { parts: [{ text: sysInstruction }] },
+                contents,
+                generationConfig: { temperature: 0.2, maxOutputTokens: 2048 }
+              };
+              if (useSearch) payload.tools = [{ google_search: {} }];
+
+              const res = await fetch(
+                `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`,
+                {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify(payload)
+                }
+              );
+              if (!res.ok) {
+                const errJson = await res.json().catch(() => ({}));
+                lastErrorMsg = `${model} (${res.status}): ${errJson?.error?.message || ""}`;
+                if (res.status === 400 && useSearch) continue;
+                if (res.status === 429 && useSearch) continue;
+                break;
+              }
+              const d = await res.json();
+              const cand = d?.candidates?.[0];
+              const txt = (cand?.content?.parts || []).map(p => p.text || "").join("\n").trim();
+              if (!txt) continue;
+
+              const gm = cand?.groundingMetadata || {};
+              const queries = gm.webSearchQueries || [];
+              const citations = [];
+              const seenUris = new Set();
+              (gm.groundingChunks || []).forEach(ch => {
+                const uri = ch?.web?.uri;
+                const title = ch?.web?.title || uri;
+                if (uri && !seenUris.has(uri)) {
+                  seenUris.add(uri);
+                  citations.push({ title, uri });
+                }
+              });
+
+              return {
+                text: txt,
+                model,
+                usedSearch: useSearch,
+                queries,
+                citations
+              };
+            } catch (e) {
+              lastErrorMsg = e.message || String(e);
+            }
+          }
+        }
+        throw new Error(lastErrorMsg || "All Gemini models failed");
+      }
+
+      async function runLiveOpenWebAndArchiveSearch(q, it, he) {
+        const sysNames = (it.systems || []).map(s => he ? (s.name_he || s.name_en) : s.name_en).join(" ");
+        const wikiQueryHe = `${q} ${sysNames || it.h.he.split(" ").slice(0, 4).join(" ")}`.trim();
+        const wikiQueryEn = `${q} ${(it.systems || []).map(s => s.name_en).join(" ") || it.h.en.split(" ").slice(0, 5).join(" ")}`.trim();
+
+        const [wikiHe, wikiEn] = await Promise.all([
+          fetchWikipediaLiveSnippets(wikiQueryHe, "he"),
+          fetchWikipediaLiveSnippets(wikiQueryEn, "en")
+        ]);
+        const related = findArchiveRelatedStories(it, q, 5);
+
+        const sections = [];
+        const citations = [];
+
+        // 1. Direct Synthesis from Story + Weapon Encyclopedia
+        sections.push(he ? `### תמונת מצב ונתוני הדיווח` : `### Report & Technical Synthesis`);
+        sections.push(`- **${he ? "מה קרה" : "Summary"}:** ${it.what[state.lang]}`);
+        if (it.figs && it.figs[state.lang]) {
+          sections.push(`- **${he ? "נתונים כמותיים ומפרט" : "Key Figures & Specs"}:** ${it.figs[state.lang]}`);
+        }
+        if (it.why && it.why[state.lang]) {
+          sections.push(`- **${he ? "משמעות אסטרטגית" : "Strategic Assessment"}:** ${it.why[state.lang]}`);
+        }
+        if (it.israel && it.israel[state.lang]) {
+          sections.push(`- **${he ? "הקשר ומשמעות לישראל" : "Israel Defense Angle"}:** ${it.israel[state.lang]}`);
+        }
+        (it.systems || []).forEach(s => {
+          sections.push(`- **${he ? "תיק מערכת" : "System Dossier"} (${he ? (s.name_he || s.name_en) : s.name_en} — ${s.manufacturer}):** ${he ? (s.specs_he || s.specs_en) : s.specs_en}`);
+        });
+
+        // 2. Live Wikipedia Technical Background
+        const combinedWiki = [...wikiHe, ...wikiEn].slice(0, 3);
+        if (combinedWiki.length > 0) {
+          sections.push(he ? `### ממצאי חיפוש חי במקורות אנציקלופדיים פתוחים` : `### Live Open-Encyclopedia Findings`);
+          combinedWiki.forEach(w => {
+            const shortExt = w.extract.length > 360 ? w.extract.slice(0, 360) + "..." : w.extract;
+            sections.push(`- **${w.title}:** ${shortExt}`);
+            citations.push({ title: `Wikipedia: ${w.title}`, uri: w.url });
+          });
+        }
+
+        // 3. Cross-Archive Defense Pulse Intelligence
+        if (related.length > 0) {
+          sections.push(he ? `### דיווחים משיקים מארכיון Defense Pulse (${related.length} התאמות)` : `### Related Defense Pulse Archive Intelligence`);
+          related.forEach(r => {
+            sections.push(`- **[${r._baseDate}] ${r.h[state.lang]}:** ${(r.s && r.s[state.lang]) || r.what[state.lang].slice(0, 180)}`);
+            if (r.src && r.src[0]) citations.push({ title: r.src[0].t, uri: r.src[0].u });
+          });
+        }
+
+        (it.src || []).forEach(s => citations.push({ title: s.t, uri: s.u }));
+
+        return {
+          text: sections.join("\n"),
+          model: he ? "חיפוש חי (ויקיפדיה + ארכיון 600 ידיעות)" : "Live Wiki + 600-Report Archive Search",
+          usedSearch: true,
+          queries: [wikiQueryHe],
+          citations: citations.slice(0, 6),
+          isOpenFallback: true
+        };
+      }
 
       window.openAnalyst = function(uid) {
         const it = globalTimeline.find(x => x._uid === uid);
         if (!it) return;
         state.analystStory = it;
+        state.analystHistory = [];
         const he = state.lang === "he";
+        document.getElementById("analyst-sheet-title").textContent = he ? "✦ Gemini Analyst · חיפוש AI חי" : "✦ Gemini Analyst · Live AI Search";
         document.getElementById("analyst-story-headline").textContent = it.h[state.lang];
+        renderAnalystStatusBar();
+
         const prompts = he
-          ? ["משמעויות לישראל", "השוואה למערכות מקבילות", "נתונים טכניים ועלות", "דיווחים קודמים בארכיון"]
-          : ["Israel implications", "Compare to global systems", "Specs & contract value", "Related archive reports"];
-        document.getElementById("analyst-prompts").innerHTML = prompts.map(p =>
-          `<button type="button" class="prompt-pill" onclick="sendAnalystPrompt('${esc(p)}')">${esc(p)}</button>`
+          ? ["בצע חיפוש רשת: מפרט טכני מלא ועלות ליחידה", "השווה למערכות מקבילות בישראל ובעולם", "אילו עסקאות וניסויים קודמים פורסמו בנושא?", "ניתוח השלכות אסטרטגיות ומבצעיות לישראל"]
+          : ["Web search: Full technical specs & unit cost", "Compare against Israeli & global peer systems", "Prior contracts, tests & timeline", "Strategic & operational implications for Israel"];
+        const promptsEl = document.getElementById("analyst-prompts");
+        promptsEl.innerHTML = prompts.map((p, idx) =>
+          `<button type="button" class="prompt-pill" data-prompt-idx="${idx}">${esc(p)}</button>`
         ).join("");
+        promptsEl.querySelectorAll(".prompt-pill").forEach((btn, idx) => {
+          btn.addEventListener("click", () => sendAnalystPrompt(prompts[idx]));
+        });
+
         document.getElementById("analyst-chat").innerHTML = `
-          <div class="bubble ai">${esc((it.why && it.why[state.lang]) || it.what[state.lang])}</div>
+          <div class="bubble ai">
+            ${formatAiMarkdown((it.why && it.why[state.lang]) || it.what[state.lang])}
+          </div>
         `;
         document.getElementById("analyst-sheet").classList.add("open");
       };
@@ -1227,45 +1843,49 @@
         if (!it || !q.trim()) return;
         const he = state.lang === "he";
         const chat = document.getElementById("analyst-chat");
-        chat.innerHTML += `<div class="bubble user">${esc(q)}</div>`;
+
+        const userDiv = document.createElement("div");
+        userDiv.className = "bubble user";
+        userDiv.textContent = q;
+        chat.appendChild(userDiv);
+
         const ansEl = document.createElement("div");
         ansEl.className = "bubble ai";
-        ansEl.textContent = he ? "מנתח..." : "Analyzing...";
+        ansEl.innerHTML = `<span style="color:var(--blue);font-weight:700;">🔎 ${he ? "מבצע חיפוש רשת וארכיון חי ומנתח נתונים..." : "Searching live web & intelligence archive..."}</span>`;
         chat.appendChild(ansEl);
         chat.scrollTop = chat.scrollHeight;
 
-        const key = localStorage.getItem("defense_pulse_gemini_key");
-        if (key) {
-          try {
-            const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key=${encodeURIComponent(key)}`, {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({
-                contents: [{ parts: [{ text: `Answer concisely in ${he ? "Hebrew" : "English"} as a defense tech analyst.\nStory: ${it.h[state.lang]}\nDetails: ${it.what[state.lang]}\nSpecs: ${JSON.stringify(it.figs || {})}\nIsrael: ${(it.israel || {})[state.lang] || ""}\nQuestion: ${q}` }] }]
-              })
-            });
-            if (res.ok) {
-              const d = await res.json();
-              const txt = d?.candidates?.[0]?.content?.parts?.map(p => p.text).join("\n");
-              if (txt) {
-                ansEl.innerHTML = esc(txt).replace(/\n/g, "<br/>");
-                chat.scrollTop = chat.scrollHeight;
-                return;
-              }
-            }
-          } catch (e) {}
+        let result = null;
+        let apiErrNote = "";
+        try {
+          result = await callLiveGeminiWithSearch(q, it, he);
+        } catch (err) {
+          apiErrNote = err.message || "";
         }
 
-        const ql = q.toLowerCase();
-        if (ql.includes("ישראל") || ql.includes("israel")) {
-          ansEl.textContent = (it.israel && it.israel[state.lang]) || (it.why && it.why[state.lang]) || it.what[state.lang];
-        } else if (ql.includes("ארכיון") || ql.includes("archive")) {
-          const rel = globalTimeline.filter(x => x._uid !== it._uid && (x.country === it.country || x.domain === it.domain)).slice(0, 4);
-          ansEl.innerHTML = rel.map(r => `• <strong>${esc(r._baseDate)}:</strong> ${esc(r.h[state.lang])}`).join("<br/>");
-        } else {
-          const sysTxt = (it.systems || []).map(s => `${he ? s.name_he : s.name_en}: ${he ? s.specs_he : s.specs_en}`).join(" | ");
-          ansEl.textContent = sysTxt || (it.figs && it.figs[state.lang]) || it.what[state.lang];
+        if (!result) {
+          result = await runLiveOpenWebAndArchiveSearch(q, it, he);
         }
+
+        state.analystHistory.push({ role: "user", text: q });
+        state.analystHistory.push({ role: "model", text: result.text });
+
+        let groundingHtml = `<div class="ai-grounding-box">`;
+        groundingHtml += `<div><strong>✦ ${he ? "מנוע" : "Engine"}:</strong> ${esc(result.model)}${result.usedSearch ? (he ? " · כולל חיפוש רשת חי" : " · Live Search Grounded") : ""}</div>`;
+        if (result.queries && result.queries.length > 0) {
+          groundingHtml += `<div><strong>🔍 ${he ? "שאילתות חיפוש" : "Search Queries"}:</strong> ${result.queries.slice(0, 3).map(x => `<code>${esc(x)}</code>`).join(" · ")}</div>`;
+        }
+        if (result.citations && result.citations.length > 0) {
+          groundingHtml += `<div class="ai-cite-chips">${result.citations.slice(0, 6).map(c =>
+            `<a class="ai-cite-chip" href="${esc(c.uri)}" target="_blank" rel="noopener">🌐 ${esc(c.title)}</a>`
+          ).join("")}</div>`;
+        }
+        if (apiErrNote) {
+          groundingHtml += `<div style="color:var(--crimson);font-size:0.72rem;">⚠️ ${he ? "שגיאת מפתח/מכסה ב-Gemini API (הוצג מחקר פתוח חלופי)" : "Gemini API error (showing live open-source fallback)"}: ${esc(apiErrNote.slice(0, 110))}</div>`;
+        }
+        groundingHtml += `</div>`;
+
+        ansEl.innerHTML = formatAiMarkdown(result.text) + groundingHtml;
         chat.scrollTop = chat.scrollHeight;
       };
 
@@ -1278,7 +1898,7 @@
         sendAnalystPrompt(q);
       });
 
-      // Profile Sheet
+      // Profile Sheet (Using Canonical Country Codes)
       window.openProfileSheet = function() {
         const he = state.lang === "he";
         document.getElementById("profile-sheet-title").textContent = he ? "התאמת הפיד שלי" : "Personalize My Feed";
@@ -1289,17 +1909,24 @@
           ["strike", he ? "תקיפה וטילים" : "Strike & Missiles"],
           ["naval", he ? "זירה ימית" : "Naval"]
         ];
-        const countries = ["Israel", "United States", "Germany", "India", "UAE", "Ukraine", "South Korea", "Singapore", "Azerbaijan", "Morocco", "Iran", "China"];
-        document.getElementById("profile-sheet-body").innerHTML = `
+        const focusCodes = ["IL", "US", "DE", "IN", "AE", "UA", "KR", "SG", "AZ", "MA", "GB", "FR", "TR", "IR", "CN"];
+        const body = document.getElementById("profile-sheet-body");
+        body.innerHTML = `
           <div style="font-size:0.78rem;font-weight:800;color:var(--text-ter);margin-bottom:8px;">${he ? "תחומי ליבה" : "DOMAINS"}</div>
-          <div class="chip-select-grid">
-            ${doms.map(([id, lbl]) => `<button type="button" class="select-pill ${userProfile.domains.includes(id) ? 'selected' : ''}" onclick="toggleProf('domains','${id}')">${lbl}</button>`).join("")}
+          <div class="chip-select-grid" id="prof-dom-grid">
+            ${doms.map(([id, lbl]) => `<button type="button" class="select-pill ${userProfile.domains.includes(id) ? 'selected' : ''}" data-prof-dom="${id}">${esc(lbl)}</button>`).join("")}
           </div>
           <div style="font-size:0.78rem;font-weight:800;color:var(--text-ter);margin-bottom:8px;">${he ? "מדינות מיקוד" : "FOCUS COUNTRIES"}</div>
-          <div class="chip-select-grid">
-            ${countries.map(c => `<button type="button" class="select-pill ${userProfile.countries.includes(c) ? 'selected' : ''}" onclick="toggleProf('countries','${c}')">${c}</button>`).join("")}
+          <div class="chip-select-grid" id="prof-country-grid">
+            ${focusCodes.map(code => `<button type="button" class="select-pill ${userProfile.countries.includes(code) ? 'selected' : ''}" data-prof-country="${code}">${esc(getCountryDisplay(code, he, true))}</button>`).join("")}
           </div>
         `;
+        body.querySelectorAll("[data-prof-dom]").forEach(btn => {
+          btn.addEventListener("click", () => toggleProf("domains", btn.getAttribute("data-prof-dom")));
+        });
+        body.querySelectorAll("[data-prof-country]").forEach(btn => {
+          btn.addEventListener("click", () => toggleProf("countries", btn.getAttribute("data-prof-country")));
+        });
         document.getElementById("profile-sheet").classList.add("open");
       };
 
@@ -1312,21 +1939,62 @@
         render();
       };
 
-      // Country, Archive & BLUF Sheets
-      window.openCountrySheet = function() {
-        const he = state.lang === "he";
+      // Country, Archive & BLUF Sheets (Zero Inline Quote Interpolation + Live Search!)
+      function getSortedCountryCounts() {
         const counts = {};
         globalTimeline.forEach(it => {
-          const raw = he ? (it.countryHe || it.country) : it.country;
-          (raw || "").split("/").map(s => s.trim()).filter(Boolean).forEach(c => { counts[c] = (counts[c] || 0) + 1; });
+          getItemCountryCodes(it).forEach(code => {
+            counts[code] = (counts[code] || 0) + 1;
+          });
         });
-        const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
-        document.getElementById("country-sheet-body").innerHTML = `
-          <div class="chip-select-grid">
-            <button type="button" class="select-pill ${!state.country ? 'selected' : ''}" onclick="state.country=null;closeSheet('country-sheet');render();">${he ? "כל המדינות" : "All Countries"}</button>
-            ${sorted.map(([c, n]) => `<button type="button" class="select-pill ${state.country === c ? 'selected' : ''}" onclick="state.country='${esc(c)}';closeSheet('country-sheet');render();">${esc(c)} · ${n}</button>`).join("")}
-          </div>
+        return Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      }
+
+      function renderCountrySheetList() {
+        const he = state.lang === "he";
+        const q = (state.countrySearchQuery || "").trim().toLowerCase();
+        const sorted = getSortedCountryCounts().filter(([code]) => {
+          if (!q) return true;
+          const m = getCountryMeta(code);
+          return m.he.toLowerCase().includes(q) || m.en.toLowerCase().includes(q) || code.toLowerCase().includes(q);
+        });
+        const listContainer = document.getElementById("country-pills-grid");
+        if (!listContainer) return;
+
+        listContainer.innerHTML = `
+          <button type="button" class="select-pill ${!state.country ? 'selected' : ''}" data-select-country="">
+            ${he ? "🌍 כל המדינות" : "🌍 All Countries"} · ${globalTimeline.length}
+          </button>
+          ${sorted.map(([code, n]) => `
+            <button type="button" class="select-pill ${state.country === code ? 'selected' : ''}" data-select-country="${esc(code)}">
+              ${esc(getCountryDisplay(code, he, true))} · ${n}
+            </button>
+          `).join("")}
         `;
+
+        listContainer.querySelectorAll("[data-select-country]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const chosen = btn.getAttribute("data-select-country") || null;
+            selectCountryFilter(chosen, true);
+          });
+        });
+      }
+
+      window.openCountrySheet = function() {
+        const he = state.lang === "he";
+        state.countrySearchQuery = "";
+        document.getElementById("country-sheet-title").textContent = he ? "סינון לפי מדינה" : "Filter by Country";
+        const body = document.getElementById("country-sheet-body");
+        body.innerHTML = `
+          <input type="search" class="country-search-input" id="country-search-box" placeholder="${he ? '🔍 חפש מדינה (ישראל, ארה״ב, גרמניה, הודו...)' : '🔍 Search country (Israel, US, Germany, India...)'}" />
+          <div class="chip-select-grid" id="country-pills-grid"></div>
+        `;
+        const searchBox = document.getElementById("country-search-box");
+        searchBox.addEventListener("input", () => {
+          state.countrySearchQuery = searchBox.value;
+          renderCountrySheetList();
+        });
+        renderCountrySheetList();
         document.getElementById("country-sheet").classList.add("open");
       };
 
@@ -1454,22 +2122,31 @@
         });
       }
 
+      function getMapItems() {
+        const base = state.country
+          ? globalTimeline.filter(i => getItemCountryCodes(i).includes(state.country))
+          : globalTimeline;
+        return base.slice(0, 75);
+      }
+
       function renderMapDrawerOnly() {
         const drawer = document.getElementById("map-drawer-box");
         if (!drawer) return;
         const he = state.lang === "he";
-        const items = globalTimeline.slice(0, 75);
+        const items = getMapItems();
         const cur = items.find(x => x._uid === state.selectedMapUid) || items[0];
         if (!cur) {
-          drawer.innerHTML = "";
+          drawer.innerHTML = `<div style="font-size:0.88rem;color:var(--text-sec);">${he ? "אין דיווחים תואמים לסינון המדינה הנוכחי." : "No reports match the active country filter."}</div>`;
           return;
         }
         const domNames = he
           ? { air: "הגנה אווירית", aerial: "אווירי ו-CCA", strike: "תקיפה וטילים", naval: "זירה ימית" }
           : { air: "Air Defense", aerial: "Aerial & CCA", strike: "Strike", naval: "Naval" };
+        const cCodes = getItemCountryCodes(cur);
+        const cLabel = cCodes.length ? cCodes.map(c => getCountryDisplay(c, he, true)).join(" / ") : (he ? cur.countryHe : cur.country);
         drawer.innerHTML = `
           <div class="mag-eyebrow">
-            <span>${esc(domNames[cur.domain] || cur.domain)} · ${esc(he ? cur.countryHe : cur.country)}</span>
+            <span>${esc(domNames[cur.domain] || cur.domain)} · ${esc(cLabel)}</span>
             <span class="mag-time">${formatShortTime(cur._wend, he)}</span>
           </div>
           <h3 class="mag-headline" style="font-size:1.08rem;">${esc(cur.h[state.lang])}</h3>
@@ -1487,8 +2164,10 @@
       function refreshLeafletMarkers() {
         if (!leafletMap || !leafletMarkersLayer) return;
         leafletMarkersLayer.clearLayers();
-        const items = globalTimeline.slice(0, 75);
-        if (!state.selectedMapUid && items.length) state.selectedMapUid = items[0]._uid;
+        const items = getMapItems();
+        if (items.length && (!state.selectedMapUid || !items.some(x => x._uid === state.selectedMapUid))) {
+          state.selectedMapUid = items[0]._uid;
+        }
 
         const domainColors = {
           air: "#0a84ff",
@@ -1642,12 +2321,16 @@
           const figsStr = it.figs ? (it.figs[state.lang] || "") : "";
           const whyStr = it.why ? (it.why[state.lang] || "") : "";
           const ilStr = it.israel ? (it.israel[state.lang] || "") : "";
+          const itemCountryCodes = getItemCountryCodes(it);
+          const countryEyebrowHtml = itemCountryCodes.length > 0
+            ? itemCountryCodes.map(code => `<button type="button" class="eyebrow-country-btn" data-card-country="${esc(code)}">${esc(getCountryDisplay(code, he, true))}</button>`).join(" / ")
+            : esc(he ? it.countryHe : it.country);
 
           card.innerHTML = `
             ${coverHtml}
             <div class="mag-body">
               <div class="mag-eyebrow">
-                <span>${esc(domNames[it.domain] || it.domain)} · ${esc(he ? it.countryHe : it.country)}</span>
+                <span>${esc(domNames[it.domain] || it.domain)} · ${countryEyebrowHtml}</span>
                 <span class="mag-time">${formatShortTime(it._wend, he)}</span>
               </div>
 
@@ -1681,10 +2364,52 @@
               </div>
             </div>
           `;
+          card.querySelectorAll("[data-card-country]").forEach(cBtn => {
+            cBtn.addEventListener("click", (ev) => {
+              ev.stopPropagation();
+              selectCountryFilter(cBtn.getAttribute("data-card-country"), false);
+            });
+          });
           frag.appendChild(card);
         });
 
         stack.appendChild(frag);
+      }
+
+      function renderQuickCountryBar(he) {
+        const bar = document.getElementById("country-pills");
+        if (!bar) return;
+        const countsMap = {};
+        globalTimeline.forEach(it => {
+          getItemCountryCodes(it).forEach(c => { countsMap[c] = (countsMap[c] || 0) + 1; });
+        });
+        const priorityOrder = ["IL", "US", "DE", "IN", "AE", "UA", "SG", "AZ", "MA", "GB", "FR", "KR", "TR", "IR", "CN"];
+        const shown = priorityOrder.filter(c => countsMap[c] > 0);
+        if (state.country && !shown.includes(state.country)) {
+          shown.unshift(state.country);
+        }
+
+        bar.innerHTML = `
+          <button type="button" class="country-quick-pill ${!state.country ? 'active' : ''}" data-quick-country="">
+            ${he ? "🌍 כל המדינות" : "🌍 All"}
+          </button>
+          ${shown.slice(0, 10).map(code => `
+            <button type="button" class="country-quick-pill ${state.country === code ? 'active' : ''}" data-quick-country="${esc(code)}">
+              ${esc(getCountryDisplay(code, he, true))} (${countsMap[code] || 0})
+            </button>
+          `).join("")}
+          <button type="button" class="country-quick-pill" id="btn-more-countries">
+            ${he ? "+ כל המדינות ▾" : "+ More ▾"}
+          </button>
+        `;
+        bar.querySelectorAll("[data-quick-country]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const c = btn.getAttribute("data-quick-country") || null;
+            selectCountryFilter(c, false);
+          });
+        });
+        const moreBtn = document.getElementById("btn-more-countries");
+        if (moreBtn) moreBtn.addEventListener("click", openCountrySheet);
       }
 
       function setupSentinel() {
@@ -1709,7 +2434,12 @@
         document.getElementById("hdr-eyebrow").textContent =
           `${formatShortTime(latestMeta.wend, he)} · ${he ? "מתעדכן כל שעה" : "Hourly Live"}`;
         document.getElementById("btn-lang-pill").textContent = he ? "EN" : "עב";
-        document.getElementById("btn-country-pill").textContent = state.country || (he ? "מדינה" : "Country");
+
+        const countryBtn = document.getElementById("btn-country-pill");
+        countryBtn.textContent = state.country ? `${getCountryDisplay(state.country, he, true)} ▾` : (he ? "🌍 מדינה ▾" : "🌍 Country ▾");
+        countryBtn.classList.toggle("active-filter", Boolean(state.country));
+
+        renderQuickCountryBar(he);
 
         document.getElementById("pill-all").textContent = he ? "היום" : "Today";
         document.getElementById("pill-personal").textContent = he ? "הפיד שלי" : "For You";
@@ -1731,6 +2461,10 @@
         if (state.tab === "map") {
           main.innerHTML = renderMapView(he);
           mountInteractiveMap();
+          if (state.country && leafletMap) {
+            const cm = getCountryMeta(state.country);
+            leafletMap.setView(cm.center, cm.zoom);
+          }
           renderMiniplayer();
           return;
         }
@@ -1742,15 +2476,30 @@
         filteredCache = getFilteredItems();
         let html = "";
         if (state.country || state.editionFilter) {
+          const activeLabel = [
+            state.country ? getCountryDisplay(state.country, he, true) : null,
+            state.editionFilter || null
+          ].filter(Boolean).join(" · ");
           html += `
             <div class="filter-active-row">
-              <span>${esc(state.country || state.editionFilter)} (${filteredCache.length})</span>
-              <button type="button" style="background:none;border:none;color:var(--crimson);font-weight:800;cursor:pointer;font-family:inherit;" onclick="state.country=null;state.editionFilter=null;render();">${he ? "נקה סינון" : "Clear"}</button>
+              <span>${esc(activeLabel)} (${filteredCache.length} ${he ? "דיווחים" : "reports"})</span>
+              <button type="button" id="btn-clear-active-filters" style="background:none;border:none;color:var(--crimson);font-weight:800;cursor:pointer;font-family:inherit;">${he ? "נקה סינון ✕" : "Clear ✕"}</button>
             </div>
           `;
         }
+        if (filteredCache.length === 0) {
+          html += `<div style="text-align:center;padding:36px 16px;color:var(--text-sec);font-size:0.95rem;">${he ? "לא נמצאו דיווחים התואמים לסינון שנבחר." : "No reports match the selected filter."}</div>`;
+        }
         html += `<div class="cards-stack" id="cards-stack"></div><div id="scroll-sentinel" style="height:24px;"></div>`;
         main.innerHTML = html;
+        const clearBtn = document.getElementById("btn-clear-active-filters");
+        if (clearBtn) {
+          clearBtn.addEventListener("click", () => {
+            state.country = null;
+            state.editionFilter = null;
+            render();
+          });
+        }
         renderBatch();
         setupSentinel();
         renderMiniplayer();
