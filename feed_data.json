@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-29-0800",
+ "updated_at": "2026-11-29-1000",
  "dates": [
+  "2026-11-29-1000",
   "2026-11-29-0800",
   "2026-11-29-0500",
   "2026-11-29-0300",
@@ -269,6 +270,736 @@
   }
  ],
  "digests": {
+  "2026-11-29-1000": {
+   "date": "2026-11-29",
+   "slot": "1000",
+   "wstart": "2026-11-29T06:19:00Z",
+   "wend": "2026-11-29T08:29:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Suspected drug smuggling balloons originating from Egypt cross the border and land inside Ramon Airbase in southern Israel.",
+      "Hartpunkt publishes a preliminary operational assessment of the recent multi-day Ukrainian strikes destroying the Kerch Strait Bridge.",
+      "German outlet Hartpunkt reports Lithuania intends to procure 100 CV90 Nordic Edition infantry fighting vehicles in a EUR 1.3 billion agreement."
+     ],
+     "he": [
+      "בלוני הברחת סמים חשודים שמקורם במצרים חצו את הגבול ונחתו בתוך בסיס רמון בדרום הארץ.",
+      "הפלטפורמה Hartpunkt מפרסמת הערכה מבצעית ראשונית על תקיפות האמפר הנגדיות של פרויקט גשר קרץ.",
+      "אתר Hartpunkt מדווח כי ליטא מתכוונת לרכוש 100 נגמ״ש לחימה מסוג CV90 Nordic Edition בעסקת ענק בשווי 1.3 מיליארד אירו."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense & Security",
+     "typeHe": "הגנה אווירית ואבטחה",
+     "h": {
+      "en": "Smuggling Balloons Carrying Narcotics Cross Egyptian Border and Land Inside Ramon Airbase",
+      "he": "בלוני הברחת סמים חצו את הגבול המצרי ונחתו בתוך בסיס רמון"
+     },
+     "s": {
+      "en": "A cluster of balloons carrying suspected narcotics floated across the Egyptian border and was recovered inside Ramon Airbase in southern Israel. The incident highlights ongoing security and air monitoring challenges along the southern perimeter.",
+      "he": "אשכול בלונים הנושא חבילת סמים חשודה צף מעל הגבול המצרי ואותר בתוך בסיס רמון בדרום הארץ. האירוע מדגיש אתגרי אבטחה וניטור אווירי לאורך הגבול הדרומי."
+     },
+     "what": {
+      "en": "According to military reports, a package of suspected drugs attached to balloons drifted over the international border from Egypt and landed within the perimeter of Ramon Airbase in southern Israel. Ramon Airbase, which hosts active F-16 fighter jet squadrons, is situated roughly 20 kilometers from the border, raising urgent concerns regarding low-altitude airspace surveillance and uncrewed aerial intrusions.",
+      "he": "על פי דיווחים צבאיים, חבילת סמים חשודה שהוצמדה לבלונים נסחפה מעבר לגבול הבינלאומי ממצרים ונחתה במתחם בסיס רמון בדרום הארץ. בסיס רמון, המאכלס טייסות מטוסי קרב מסוג F-16, ממוקם כ-20 קילומטרים מהגבול, ומעלה חששות דחופים בנוגע לפיקוח על המרחב האווירי בגובה הנמוך וחדירות בלתי מזוהות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Border Security Air Intrusion",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-29",
+      "en": "item: Border Security Air Intrusion · deal_date: 2026-11-28 · rep_date: 2026-11-29",
+      "he": "item: Border Security Air Intrusion · deal_date: 2026-11-28 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Airbases are high-security strategic installations; the ability of low-tech aerial objects to breach perimeter airspace undetected exposes vulnerabilities in counter-drone and low-altitude radar filtering frameworks.",
+      "he": "בסיסי חיל האוויר הם מתקנים אסטרטגיים רגישים; יכולתם של עצמים אוויריים בטכנולוגיה נמוכה לחדור את המרחב האווירי ההיקפי ללא גילוי מוקדם חושפת נקודות תורפה במערכות הסינון של מכ״ם גובה נמוך."
+     },
+     "israel": {
+      "en": "Directly impacts the operational security of the Israeli Air Force's strategic Ramon Airbase, prompting security reviews along the southern frontier.",
+      "he": "משפיע ישירות על הביטחון המבצעי של בסיס רמון האסטרטגי של חיל האוויר הישראלי, ומעורר בדיקות אבטחה מחודשות לאורך הגבול הדרומי."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian X Post",
+       "u": "https://x.com/manniefabian/status/2126926054916845896"
+      }
+     ],
+     "geo": {
+      "lat": 30.774,
+      "lng": 34.665,
+      "label_en": "Ramon Airbase, Israel",
+      "label_he": "בסיס רמון, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "F-16I Sufa",
+       "name_he": "סופה F-16I",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA / Israel",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Advanced tactical fighter operating from Ramon Airbase.",
+       "specs_he": "מטוס קרב טקטי מתקדם המופעל מבסיס רמון."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/profile_images/1859914259670487040/JjVQhVcy_400x400.jpg",
+     "photo_outlet": "X / Mannie Fabian",
+     "photo_credit_en": "Photo: X",
+     "photo_credit_he": "תמונה: רשת חברתית X",
+     "photo_caption_en": "Map context near Ramon Airbase.",
+     "photo_caption_he": "הקשר גיאוגרפי בסביבת בסיס רמון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Helicopter Platforms",
+     "typeHe": "פלטפורמות מסוקים",
+     "h": {
+      "en": "New Sighting of Unidentified High-Speed Armed Unmanned Helicopter Prototype in China",
+      "he": "תצפית חדשה על אב-טיפוס של מסוק קרב בלתי מאויש מהיר בסין"
+     },
+     "s": {
+      "en": "Observers spot a new high-speed coaxial rotorcraft test-bed featuring a pusher propeller configuration on Chinese roads. The unique uncrewed platform points to advancing rotary-wing UAV capabilities.",
+      "he": "צופים זיהו על כבישים בסיס אב-טיפוס חדש של מסוק תצורת רוטור קואקסיאלי מהיר הכולל מדחף דחיפה אחורי. הפלטפורמה הבלתי מאוישת מעידה על התקדמות ביכולות כטב\"ם רוטוריות."
+     },
+     "what": {
+      "en": "Images circulating from aviation analysts show a road-transported prototype of what appears to be a high-speed unmanned armed helicopter. The test-bed layout resembles a coaxial rotor configuration with the front propulsion replaced by a rear pusher propeller, expanding the envelope for high-speed rotary flight.",
+      "he": "תמונות שהופצו על ידי אנליסטים תעופתיים מראות אב-טיפוס המובל על גבי משאית של מה שנראה כמסוק קרב בלתי מאויש מהיר. מבנה האב-טיפוס דומה לתצורת רוטור קואקסיאלי שבה ההנעה הקדמית הוחלפה במדחף דחיפה אחורי, ומאפשר הרחבת מעטפת הטיסה המהירה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "PLA",
+      "item": "High-Speed Unmanned Helicopter Prototype",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "buyer: PLA · item: High-Speed Unmanned Helicopter Prototype · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "buyer: PLA · item: High-Speed Unmanned Helicopter Prototype · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "High-speed uncrewed helicopters bypass traditional speed limits of conventional rotary aircraft, offering enhanced responsiveness for scout and strike missions.",
+      "he": "מסוקים בלתי מאוישים מהירים עוקפים את מגבלות המהירות המסורתיות של כלי טיס סיבוביים קונבנציונליים, ומציעים היענות מוגברת למשימות סיור ותקיפה."
+     },
+     "israel": {
+      "en": "Demonstrates rapid global proliferation of advanced high-speed vertical takeoff and landing (VTOL) drone architectures relevant to regional multi-domain defense.",
+      "he": "מדגים התפשטות גלובלית מהירה של ארכיטקטורות כטב\"ם המראה ונחיתה אנכית (VTOL) מתקדמות ומהירות הרלוונטיות להגנה רב-ממדית."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino X Post",
+       "u": "https://x.com/RupprechtDeino/status/2126949218786906290"
+      }
+     ],
+     "geo": {
+      "lat": 39.904,
+      "lng": 116.407,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "High-Speed Coaxial UAV Testbed",
+       "name_he": "אב-טיפוס כטב\"ם קואקסיאלי מהיר",
+       "manufacturer": "Undclosed Chinese State Institute",
+       "country": "China",
+       "category_en": "Armed Unmanned Helicopter",
+       "category_he": "מסוק קרב בלתי מאויש",
+       "specs_en": "רוטור קואקסיאלי עם תצורת מדחף דחיפה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYRwONEWYAApao6.jpg",
+     "photo_outlet": "X / RupprechtDeino",
+     "photo_credit_en": "Photo: Via @欧阳振我86468 / RupprechtDeino",
+     "photo_credit_he": "תמונה: דרך רשת חברתית X",
+     "photo_caption_en": "Spotted high-speed coaxial armed drone configuration.",
+     "photo_caption_en_he": "תצורת כטב\"ם חימוש קואקסיאלי מהיר שנצפתה.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strikes & Infrastructure",
+     "typeHe": "תקיפות אסטרטגיות ותשתית",
+     "h": {
+      "en": "Hartpunkt Releases Preliminary Assessment of Ukrainian Attacks on Kerch Strait Bridge",
+      "he": "Hartpunkt מפרסמת הערכה ראשונית על התקיפות האוקראיניות בגשר קרץ"
+     },
+     "s": {
+      "en": "German defense publication Hartpunkt analyzes the mid-November Ukrainian drone strikes that successfully targeted and inflicted severe structural damage on the Kerch Strait Bridge connecting Russia and Crimea.",
+      "he": "הפרסום הביטחוני הגרמני Hartpunkt מנתח את מתקפות הרחפנים האוקראיניות באמצע נובמבר שפגעו בהצלחה וגרמו לנזק מבני קשה בגשר מיצר קרץ המחבר בין רוסיה לחצי האי קרים."
+     },
+     "what": {
+      "en": "Between November 16 and 19, 2026, Ukrainian forces conducted a coordinated wave of strikes against the Kerch Strait Bridge. Utilizing one-way attack drones, the initial night strike hit the arch of the road bridge, while subsequent follow-up actions caused heavy disruptions to the vital Russian logistics and rail artery linking the Russian mainland to occupied Crimea.",
+      "he": "בין ה-16 ל-19 בנובמבר 2026, כוחות אוקראיניים ביצעו גל תקיפות מתואם נגד גשר מיצר קרץ. באמצעות מל\"טים מתאבדים, תקיפת הלילה הראשונה פגעה בקשת גשר הכביש, בעוד שפעולות ההמשך גרמו לשיבושים כבדים בעורק הלוגיסטי והרכבתי החיוני של רוסיה המקשר את היבשת הרוסית לחצי האי קרים הכבוש."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Ukraine",
+      "item": "Strategic Bridge Strike Campaign",
+      "val": "N/A",
+      "deal_date": "2026-11-19",
+      "rep_date": "2026-11-29",
+      "en": "buyer: Ukraine · item: Strategic Bridge Strike Campaign · deal_date: 2026-11-19 · rep_date: 2026-11-29",
+      "he": "buyer: Ukraine · item: Strategic Bridge Strike Campaign · deal_date: 2026-11-19 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Targeting choke-point strategic infrastructure with uncrewed systems demonstrates how asymmetric long-range strikes can paralyze continental logistics networks.",
+      "he": "תקיפת תשתיות אסטרטגיות של צוואר בקבוק באמצעות מערכות בלתי מאוישות מדגימה כיצד תקיפות אסימטריות לטווח ארוך יכולות לשתק רשתות לוגיסטיקה יבשתיות."
+     },
+     "israel": {
+      "en": "Highlights the growing vulnerability of fixed strategic engineering assets to swarm and precision uncrewed aerial vehicle attack vectors.",
+      "he": "מדגיש את הפגיעות הגוברת של נכסי הנדסה אסטרטגיים קבועים לווקטורי תקיפה של נחילי כטב\"מים וכלים מדויקים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/der-angriff-auf-die-kertsch-bruecke-eine-vorlaeufige-bewertung/"
+      }
+     ],
+     "geo": {
+      "lat": 45.251,
+      "lng": 36.558,
+      "label_en": "Kerch Strait Bridge, Ukraine/Russia",
+      "label_he": "גשר מיצר קרץ, אוקראינה/רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "One-Way Attack Drone",
+       "name_he": "כטב\"ם התאבדות חד-כיווני",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Loitering Munition / One-Way Attack UAV",
+       "category_he": "חימוש משוטט / מל\"ט תקיפה חד-כיווני",
+       "specs_en": "הכוונה אוטונומית לטווח ארוך, מטען נפץ רב עוצמה."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Der-Angriff-auf-die-Kertsch-Bruecke-Eine-vorlaeufige-Bewertung_Bilder_Natural-Earth-und-MoD-Ukraine.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt Archive",
+     "photo_credit_he": "תמונה: ארכיון Hartpunkt",
+     "photo_caption_en": "Assessment of bridge damage.",
+     "photo_caption_he": "הערכת נזקים בגשר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "Armored Ground & Mechanized Support",
+     "typeHe": "רק\"ם ותמיכה מכוונת",
+     "h": {
+      "en": "Lithuania Announces Intention to Procure 100 CV90 Infantry Fighting Vehicles for EUR 1.3 Billion",
+      "he": "ליטא מודיעה על כוונתה לרכוש 100 נגמ\"שי CV90 בשווי 1.3 מיליארד אירו"
+     },
+     "s": {
+      "en": "Following Finland's multi-national procurement announcement, Lithuania has officially announced its intent to acquire 100 CV90 Nordic Edition infantry fighting vehicles in a EUR 1.3 billion deal.",
+      "he": "בעקבות הודעת הרכש הרב-לאומית של פינלנד, ליטא הודיעה רשמית על כוונתה לרכוש 100 רכבי לחימה חי״ר מסוג CV90 Nordic Edition בעסקת ענק בשווי 1.3 מיליארד אירו."
+     },
+     "what": {
+      "en": "The Lithuanian Ministry of Defence announced its formal intent to acquire 100 CV90 Infantry Fighting Vehicles in the advanced Nordic Edition configuration. Valued at EUR 1.3 billion, the acquisition bolsters mechanized firepower and enhances integrated troop protection against modern drone and anti-armor threats across the Baltic flank.",
+      "he": "משרד ההגנה הליטאי הודיע על כוונה רשמית לרכוש 100 נגמ\"שי לחימה מסוג CV90 בתצורת Nordic Edition המתקדמת. העסקה, בשווי 1.3 מיליארד אירו, מחזקת את כוח האש הממוכן ומשפרת את הגנת החיילים המשולבת מפני איומי רחפנים ונ״ט מודרניים לאורך האגף הבאלטי."
+     },
+     "figs": {
+      "seller": "BAE Systems Hägglunds",
+      "buyer": "Lithuania",
+      "item": "CV90 Nordic Edition IFV",
+      "val": "EUR 1.3B",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-29",
+      "en": "seller: BAE Systems Hägglunds · buyer: Lithuania · item: CV90 Nordic Edition IFV · val: EUR 1.3B · deal_date: 2026-11-27 · rep_date: 2026-11-29",
+      "he": "seller: BAE Systems Hägglunds · buyer: Lithuania · item: CV90 Nordic Edition IFV · val: EUR 1.3B · deal_date: 2026-11-27 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Massive European armor reinvestment reflects the urgent need for heavy mechanized platforms optimized for active battlefield survivability and anti-drone integration.",
+      "he": "השקעה מחדש בשריון אירופי אדיר משקפת את הצורך הדחוף בפלטפורמות ממוכנות כבדות המותאמות לשרידות בשדה הקבלה הפעיל ולשילוב מערכות נגד רחפנים."
+     },
+     "israel": {
+      "en": "Reflects large-scale European defense acquisitions that frequently incorporate advanced Israeli active protection and fire-control sub-systems.",
+      "he": "משקף רכש ביטחוני אירופי בהיקף נרחב שלעיתים קרובות שוזר תת-מערכות הגנה אקטיבית ובקרת אש מתקדמות מתוצרת ישראל."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/litauen-soll-100-schuetzenpanzer-des-typs-cv90-nordic-edition-erhalten/"
+      }
+     ],
+     "geo": {
+      "lat": 54.687,
+      "lng": 25.279,
+      "label_en": "Vilnius, Lithuania",
+      "label_he": "וילנה, ליטא"
+     },
+     "systems": [
+      {
+       "name_en": "CV9035 Nordic Edition",
+       "name_en_he": "CV9035 נורדיק אדישן",
+       "manufacturer": "BAE Systems Hägglunds",
+       "country": "Sweden / Multinational",
+       "category_en": "Infantry Fighting Vehicle",
+       "category_he": "רכב לחימה חי\"ר",
+       "specs_en": "שריון מתקדם, תותח אוטומטי 35 מ\"מ, יכולות הגנה משולבות נגד כטב\"מים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Schuetzenpanzer-CV90-MkIV-Arctic-Edition_Bild_BAE-Systems.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt / BAE Systems",
+     "photo_credit_he": "תמונה: Hartpunkt / BAE Systems",
+     "photo_caption_en": "CV90 Nordic Edition vehicle representation.",
+     "photo_caption_he": "הדגמת רכב CV90 Nordic Edition.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C-UAS & Base Defense",
+     "typeHe": "הגנה אווירית והגנת בסיסים",
+     "h": {
+      "en": "US Army Seeks Contractors to Harden Middle East Bunkers Against Indirect Fire",
+      "he": "צבא ארה\"ב מחפש קבלנים למיגון בבונקרים במזרח התיכון נגד אש עקיפה"
+     },
+     "s": {
+      "en": "The US Army has initiated a contracting push to harden its military infrastructure and storage bunkers across the Middle East to protect personnel from recurring indirect fire threats.",
+      "he": "צבא ארה\"ב פתח במאמץ התקשרויות למיגון התשתיות הצבאיות ובונקרי האחסון שלו ברחבי המזרח התיכון כדי להגן על כוח האדם מפני איומי אש עקיפה חוזרים ונשנים."
+     },
+     "what": {
+      "en": "Amid heightened regional tensions and persistent uncrewed aerial and rocket threats, the US Army is actively seeking specialized contractors to construct hardened fortifications and bunkers at regional installations. The initiative aims to upgrade structural blast resistance and protect deployed forces.",
+      "he": "על רקע המתיחות האזורית המוגברת ואיומי הרקטות והרחפנים המתמשכים, צבא ארה\"ב מחפש באופן פעיל קבלנים מתמחים לבניית ביצורים ממוגנים ובונקרים במתקנים אזוריים. היוזמה נועדה לשדרג את עמידות הפיצוץ המבנית ולהגן על הכוחות הפרוסים."
+     },
+     "figs": {
+      "seller": "Private Contractors",
+      "buyer": "US Army",
+      "item": "Middle East Base Hardening & Bunkers",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-29",
+      "en": "seller: Private Contractors · buyer: US Army · item: Middle East Base Hardening & Bunkers · deal_date: 2026-11-25 · rep_date: 2026-11-29",
+      "he": "seller: Private Contractors · buyer: US Army · item: Middle East Base Hardening & Bunkers · deal_date: 2026-11-25 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Reflects the shifting tactical necessity of fortifying expeditionary hubs against low-cost rocket, artillery, and mortar (RAM) as well as drone saturation strikes.",
+      "he": "משקף את הצורך הטקטי המשתנה של ביצורים מרכזים אקספדיציונריים מפני רקטות, ארטילריה ופצמ\"רים (RAM) בעלות נמוכה וכן מתקפות רוויה של כטב\"מים."
+     },
+     "israel": {
+      "en": "Mirrors Israel's continuous civil and military engineering efforts to reinforce critical bunkers and shelters against intense regional projectile barrages.",
+      "he": "משקף את מאמצי ההנדסה האזרחית והצבאית המתמשכים של ישראל לחיזוק בונקרים ומקלטים קריטיים מפני מטחי קליעים אזוריים עזים."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/us-army-seeks-contractors-for-middle-east-bunkers/"
+      }
+     ],
+     "geo": {
+      "lat": 25.276,
+      "lng": 55.296,
+      "label_en": "US Central Command Region, Middle East",
+      "label_he": "אזור פיקוד המרכז של ארה\"ב, המזרח התיכון"
+     },
+     "systems": [
+      {
+       "name_en": "Expeditionary Hardened Shelter System",
+       "name_en_he": "מערכת מחסה אקספדיציונרית ממוגנת",
+       "manufacturer": "Various Defense Contractors",
+       "country": "USA",
+       "category_en": "Structural Blast Protection",
+       "category_he": "הגנה מבנית מפני פיצוץ",
+       "specs_en": "בטון מזוין מודולרי וארכיטקטורת דלתות הדף."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Bunker.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: US Army Archive",
+     "photo_credit_he": "תמונה: ארכיון צבא ארה\"ב",
+     "photo_caption_en": "Representative hardened base bunker infrastructure.",
+     "photo_caption_he": "תשתית בונקר בסיס ממוגנת מייצגת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PE",
+     "countryHe": "פרו",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "מערכות טיס בלתי מאוישות",
+     "h": {
+      "en": "Lockheed Martin to Supply Indago 4 Drones to Peru for El Nino Flood Surveys",
+      "he": "לוקהיד מרטין תספק רחפני Indago 4 לפרו לצורך סקרי שיטפונות אל-ניניו"
+     },
+     "s": {
+      "en": "Lockheed Martin announces an agreement to supply Indago 4 reconnaissance drones to Peru to survey flood damage and restore emergency communications during the 2026-2027 El Nino season.",
+      "he": "לוקהיד מרטין מודיעה על הסכם לספק רחפני סיור מסוג Indago 4 לפרו כדי לסקור נזקי שיטפונות ולשחזר תקשורת חירום במהלך עונת אל-ניניו 2026-2027."
+     },
+     "what": {
+      "en": "Lockheed Martin confirmed on November 20 that it will deliver advanced Indago 4 small uncrewed aerial systems to Peruvian authorities. The drones will be deployed to assess severe El Nino flood impacts, map damaged terrain, and support emergency communication relays in isolated communities.",
+      "he": "לוקהיד מרטין אישרה ב-20 בנובמבר כי תספק רחפנים קטנים בלתי מאוישים מסוג Indago 4 לרשויות פרו. הרחפנים יופעלו כדי להעריך את השפעות שיטפונות אל-ניניו הקשים, למפות שטח פגוע ולתמוך בממסרי תקשורת חירום בקהילות מבודדות."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "Peru Government",
+      "item": "Indago 4 UAS",
+      "val": "N/A",
+      "deal_date": "2026-11-20",
+      "rep_date": "2026-11-29",
+      "en": "seller: Lockheed Martin · buyer: Peru Government · item: Indago 4 UAS · deal_date: 2026-11-20 · rep_date: 2026-11-29",
+      "he": "seller: Lockheed Martin · buyer: Peru Government · item: Indago 4 UAS · deal_date: 2026-11-20 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Demonstrates the cross-over utility of military-grade tactical small UAS for civilian disaster relief and humanitarian reconnaissance missions.",
+      "he": "מדגים את תועלת הצולבת של מל\"טים טקטיים קטנים ברמה צבאית עבור סיוע אזרחי באסונות ומשימות סיור הומניטריות."
+     },
+     "israel": {
+      "en": "Similar dual-use mini-drone capabilities are heavily leveraged by Israeli emergency services and Home Front Command for disaster response.",
+      "he": "יכולות מיני-רחפני שימוש כפול דומות מנוצלות רבות על ידי שירותי החירום בישראל ופיקוד העורף למענה באסונות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-it-will-supply-peru-with-an-indago-4-drone-for-el-nino-flood-surveys-and-emergency-communications/"
+      }
+     ],
+     "geo": {
+      "lat": -12.046,
+      "lng": -77.042,
+      "label_en": "Lima, Peru",
+      "label_he": "לימה, פרו"
+     },
+     "systems": [
+      {
+       "name_en": "Indago 4",
+       "name_en_he": "אינדאגו 4",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Small Reconnaissance UAS",
+       "category_he": "מל\"ט סיור קטן",
+       "specs_en": "גוף מטען מתקפל, מטען ייעודי EO/IR ברזולוציה גבוהה, עמיד בפני מזג אוויר."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Lockheed-Martin-says-it-will-supply-Peru-with-an-Indago-4-drone-for-El-Nino-flood-surveys-and-emergency-communications.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "Indago 4 tactical drone in operation.",
+     "photo_caption_he": "רחפן טקטי Indago 4 בפעולה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Missile Testing & Training",
+     "typeHe": "ניסויי טילים ואימונים",
+     "h": {
+      "en": "Lockheed Martin Completes Third Flight Test of Joint Reduced Range Rocket at Yuma",
+      "he": "לוקהיד מרטין משלימה ניסוי טיסה שלישי של רקטת JR3 ביומה"
+     },
+     "s": {
+      "en": "Lockheed Martin successfully completed the third flight test of its Joint Reduced Range Rocket (JR3) at Yuma Proving Ground, discharging a full salvo of 24 training rounds.",
+      "he": "לוקהיד מרטין השלימה בהצלחה את ניסוי הטיסה השלישי של רקטת הטווח המופחת המשותפת (JR3) במטווח יומה, תוך ירי מטווח שלם של 24 תחמושת אימון."
+     },
+     "what": {
+      "en": "During tests at Yuma Proving Ground in Arizona, Lockheed Martin executed a full salvo firing of 24 Joint Reduced Range Rocket (JR3) training rounds. The milestone validates the rocket's safety and precision for range-constrained artillery and multiple launch rocket system training.",
+      "he": "במהלך ניסויים במטווח יומה באריזונה, לוקהיד מרטין ביצעה מטוח שלם של 24 פגזי אימון מסוג Joint Reduced Range Rocket (JR3). אבן הדרך מאמתת את בטיחות הרקטות ודיוקן עבור אימוני ארטילריה ומערכות רקטות רב-קני המוגבלות בטווח."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "US Army",
+      "item": "JR3 Training Rocket Salvo",
+      "val": "N/A",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-11-29",
+      "en": "seller: Lockheed Martin · buyer: US Army · item: JR3 Training Rocket Salvo · deal_date: 2026-11-24 · rep_date: 2026-11-29",
+      "he": "seller: Lockheed Martin · buyer: US Army · item: JR3 Training Rocket Salvo · deal_date: 2026-11-24 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Reduced-range training rockets allow military forces to practice high-volume precision artillery strikes on compact ranges without exceeding safety boundaries.",
+      "he": "רקטות אימון מופחתות טווח מאפשרות לכוחות צבאיים לתרגל תקיפות ארטילריות מדויקות בנפח גבוה במטווחים קומפקטיים מבלי לחרוג מגבולות הבטיחות."
+     },
+     "israel": {
+      "en": "Relevant to Israel's artillery corps and training simulators requiring high-density live-fire training solutions within limited geographic firing zones.",
+      "he": "רלוונטי לחיל הארטילריה ולסימולטורי האימון של ישראל הדורשים פתרונות אימון באש חי בצפיפות גבוהה בתוך אזורי ירי גיאוגרפיים מוגבלים."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/lockheed-martin-jr3-training-rockets/"
+      }
+     ],
+     "geo": {
+      "lat": 32.691,
+      "lng": -114.283,
+      "label_en": "Yuma Proving Ground, Arizona, USA",
+      "label_he": "מטווח יומה, אריזונה, ארה\"ב"
+     },
+     "systems": [
+      {
+       "name_en": "Joint Reduced Range Rocket (JR3)",
+       "name_en_he": "רקטת טווח מופחת משותפת (JR3)",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Precision Training Artillery Rocket",
+       "category_he": "רקטת ארטילריה מדויקת לאימונים",
+       "specs_en": "מעטפת טיסה מופחתת, בעלת יכולת מטוח רב-קני."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Lockheed-Martin-36.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "JR3 rocket test launch.",
+     "photo_caption_he": "שיגור ניסוי של רקטת JR3.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval Logistics & Submarines",
+     "typeHe": "לוגיסטיקה ימית וצוללות",
+     "h": {
+      "en": "UK Government Confirms New Babcock Submarine Deal Expected to Boost Fleet Availability",
+      "he": "ממשלת בריטניה מאשרת שעסקת הצוללות החדשה עם באב콕 צפויה לשפר את זמינות הצי"
+     },
+     "s": {
+      "en": "The UK Government asserts that its newly awarded multi-billion submarine support contract with Babcock will effectively address chronic fleet availability challenges.",
+      "he": "ממשלת בריטניה טוענת כי חוזה התמיכה החדש לצוללות בהיקף מיליארדי ליש\"ט שהוענק לבאב콕 יטפל ביעילות באתגרי זמינות הצי הכרוניים."
+     },
+     "what": {
+      "en": "Following the award of a record GBP 8.7 billion gateway submarine support deal to Babcock, UK government officials have emphasized that the comprehensive maintenance overhaul framework is specifically structured to resolve long-standing operational availability and readiness bottlenecks plaguing the Royal Navy's nuclear submarine arm.",
+      "he": "בעקבות מתן עסקת תמיכת הצוללות השערתית בשווי 8.7 מיליארד ליש\"ט לחברת באב콕, בכירי ממשלת בריטניה הדגישו כי במסגרת הסדרת תחזוקה מקיפה זו הושם דגש על פתרון צווארי בקבוק של זמינות מבצעית וכוננות ארוכות שנים הפוקדות את זרוע הצוללות הגרעיניות של הצי המלכותי."
+     },
+     "figs": {
+      "seller": "Babcock",
+      "buyer": "UK Ministry of Defence",
+      "item": "Submarine Gateway Support & Maintenance",
+      "val": "GBP 8.7B",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-29",
+      "en": "seller: Babcock · buyer: UK Ministry of Defence · item: Submarine Gateway Support & Maintenance · val: GBP 8.7B · deal_date: 2026-11-26 · rep_date: 2026-11-29",
+      "he": "seller: Babcock · buyer: UK Ministry of Defence · item: Submarine Gateway Support & Maintenance · val: GBP 8.7B · deal_date: 2026-11-26 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Submarine fleet sustainment is critical for strategic deterrence; long-term industrial partnerships are increasingly vital to maintain continuous undersea patrols.",
+      "he": "אחזקת צי צוללות חיונית להרתעה אסטרטגית; שותפויות תעשייתיות ארוכות טווח חיוניות יותר ויותר לשמירה על סיורים תת-ימיים רציפים."
+     },
+     "israel": {
+      "en": "Parallels Israel's ongoing reliance on synchronized maintenance agreements with international and domestic shipyards to maintain Dolphin-class submarine operational tempo.",
+      "he": "מקביל להסתמכותה המתמשכת של ישראל על הסכמי תחזוקה מתואמים עם מספנות בינלאומיות ומקומיות לשמירה על קצב מבצעי של צוללות סדרת דולפין."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/uk-government-new-submarine-deal-should-improve-availability/"
+      }
+     ],
+     "geo": {
+      "lat": 50.404,
+      "lng": -4.142,
+      "label_en": "Devonport Dockyard, Plymouth, UK",
+      "label_he": "מספנת דבונפורט, פלימות', בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Vanguard / Astute Class Submarine",
+       "name_en_he": "צוללת סדרת ונגארד / אסטיוט",
+       "manufacturer": "BAE Systems",
+       "country": "UK",
+       "category_en": "Nuclear-Powered Submarine",
+       "category_he": "צוללת מונעת גרעינית",
+       "specs_en": "צוללות הרתעה אסטרטגיות ותקיפה גרעינית הדורשות תחזוקה מורכבת ברמת מספנה."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2025/01/Astute-class-SSN.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Babcock Archive",
+     "photo_credit_he": "תמונה: ארכיון באב콕",
+     "photo_caption_en": "Royal Navy submarine at dockyard.",
+     "photo_caption_he": "צוללת הצי המלכותי במספנה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 4 briefly noted items.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 4 פריטים בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Egyptian-Israeli border security measures following the narcotics balloon intrusion at Ramon Airbase.",
+     "Track developments regarding Lithuania's CV90 infantry fighting vehicle contracting milestones with BAE Systems.",
+     "Follow assessment reports on Ukraine's long-range uncrewed strike effectiveness against the Kerch Strait Bridge.",
+     "Observe US Army middle east bunker reinforcement tender awards and regional infrastructure upgrades."
+    ],
+    "he": [
+     "מעקב אחר אמצעי אבטחת הגבול המצרי-ישראלי בעקבות אירוע חדירת בלוני הסמים בבסיס רמון.",
+     "מעקב אחר התפתחויות בחוזי התקשרות נגמ\"שי הלחימה CV90 של ליטא עם BAE Systems.",
+     "מעקב אחר דוחות הערכה על יעילות התקיפות הבלתי מאוישות ארוכות הטווח של אוקראינה נגד גשר מיצר קרץ.",
+     "בחינת זכיות במכרזי מיגון הבונקרים של צבא ארה\"ב במזרח התיכון ושדרוגי תשתיות אזוריים."
+    ]
+   },
+   "edition_key": "2026-11-29-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/profile_images/1859914259670487040/JjVQhVcy_400x400.jpg",
+     "outlet": "X / Mannie Fabian",
+     "caption_en": "Map context near Ramon Airbase.",
+     "caption_he": "הקשר גיאוגרפי בסביבת בסיס רמון.",
+     "credit_en": "Photo: X",
+     "credit_he": "תמונה: רשת חברתית X",
+     "local_src": "img/2026-11-29-1000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYRwONEWYAApao6.jpg",
+     "outlet": "X / RupprechtDeino",
+     "caption_en": "Spotted high-speed coaxial armed drone configuration.",
+     "caption_he": "תצפית חדשה על אב-טיפוס של מסוק קרב בלתי מאויש מהיר בסין",
+     "credit_en": "Photo: Via @欧阳振我86468 / RupprechtDeino",
+     "credit_he": "תמונה: דרך רשת חברתית X",
+     "local_src": "img/2026-11-29-1000/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Der-Angriff-auf-die-Kertsch-Bruecke-Eine-vorlaeufige-Bewertung_Bilder_Natural-Earth-und-MoD-Ukraine.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Assessment of bridge damage.",
+     "caption_he": "הערכת נזקים בגשר.",
+     "credit_en": "Photo: Hartpunkt Archive",
+     "credit_he": "תמונה: ארכיון Hartpunkt",
+     "local_src": "img/2026-11-29-1000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Schuetzenpanzer-CV90-MkIV-Arctic-Edition_Bild_BAE-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "CV90 Nordic Edition vehicle representation.",
+     "caption_he": "הדגמת רכב CV90 Nordic Edition.",
+     "credit_en": "Photo: Hartpunkt / BAE Systems",
+     "credit_he": "תמונה: Hartpunkt / BAE Systems",
+     "local_src": "img/2026-11-29-1000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Bunker.jpg",
+     "outlet": "Army Technology",
+     "caption_en": "Representative hardened base bunker infrastructure.",
+     "caption_he": "תשתית בונקר בסיס ממוגנת מייצגת.",
+     "credit_en": "Photo: US Army Archive",
+     "credit_he": "תמונה: ארכיון צבא ארה\"ב",
+     "local_src": "img/2026-11-29-1000/A2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Lockheed-Martin-says-it-will-supply-Peru-with-an-Indago-4-drone-for-El-Nino-flood-surveys-and-emergency-communications.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Indago 4 tactical drone in operation.",
+     "caption_he": "רחפן טקטי Indago 4 בפעולה.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "local_src": "img/2026-11-29-1000/B2.jpg"
+    },
+    "C2": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Lockheed-Martin-36.jpg",
+     "outlet": "Army Technology",
+     "caption_en": "JR3 rocket test launch.",
+     "caption_he": "שיגור ניסוי של רקטת JR3.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "local_src": "img/2026-11-29-1000/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2025/01/Astute-class-SSN.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "Royal Navy submarine at dockyard.",
+     "caption_he": "צוללת הצי המלכותי במספנה.",
+     "credit_en": "Photo: Babcock Archive",
+     "credit_he": "תמונה: ארכיון באב콕",
+     "local_src": "img/2026-11-29-1000/D2.jpg"
+    }
+   }
+  },
   "2026-11-29-0800": {
    "date": "2026-11-29",
    "slot": "0800",
