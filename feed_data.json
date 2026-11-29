@@ -3,6 +3,7 @@
  "updated_at": "2026-11-29-0500",
  "dates": [
   "2026-11-29-0500",
+  "2026-11-29-0300",
   "2026-11-29-0000",
   "2026-11-28-2235",
   "2026-11-28-2200",
@@ -938,6 +939,704 @@
     ]
    },
    "photos": {}
+  },
+  "2026-11-29-0300": {
+   "date": "2026-11-29",
+   "slot": "0300",
+   "wstart": "2026-11-29T00:32:00Z",
+   "wend": "2026-11-29T01:54:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Country Focus (India): India's Bhargavastra Counter-Swarm Drone System Clears Key Pokhran Trials",
+      "France Launches Defense-Industry Pact to Accelerate Counter-Drone Capabilities",
+      "Thales Secures Radar Upgrade Contract for Royal Netherlands Air Force",
+      "Report: Iran Used SpaceX Starlink to Support Military C2 and Attack Drone Operations"
+     ],
+     "he": [
+      "מיקוד מדינה (הודו): מערכת ההגנה נגד נחילי כטב״מים Bhargavastra השלימה ניסויים בפוקהרן",
+      "צרפת השיקה ברית תעשייתית להאצת פיתוח וייצור מערכות נגד כטב״מים",
+      "Thales זכתה בחוזה לשדרוג מערך המכ״מים של חיל האוויר ההולנדי",
+      "דיווח: איראן השתמשה ב-Starlink לפיקוד ושליטה והכוונת כטב״מים תוקפים נגד כוחות ארה״ב"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה מפני כטב״מים",
+     "h": {
+      "en": "Country Focus (India): India's Bhargavastra Counter-Swarm Drone System Clears Key Pokhran Trials",
+      "he": "מיקוד מדינה (הודו): מערכת ההגנה נגד נחילי כטב״מים Bhargavastra השלימה ניסויים בפוקהרן"
+     },
+     "s": {
+      "en": "India's Solar Defence and Aerospace Limited (SDAL) has completed in-house trials of its vehicle-mounted Bhargavastra counter-swarm drone system at the Pokhran field firing ranges. The indigenous hard-kill system is designed to counter coordinated unmanned aerial swarms at tactical ranges.",
+      "he": "חברת Solar Defence and Aerospace Limited (SDAL) ההודית השלימה ניסויי ירי פנימיים במערכת Bhargavastra המותקנת על גבי רכב ונועדה ליירוט נחילי כטב״מים, במטווחי פוקהרן. המערכת מתוצרת מקומית מיועדת לספק מענה קינטי מתואם נגד נחילי רחפנים בטווחים טקטיים."
+     },
+     "what": {
+      "en": "Solar Defence and Aerospace Limited conducted live-fire and system-level evaluation trials of the Bhargavastra counter-swarm drone platform at Pokhran in Rajasthan. Mounted on a tactical vehicle chassis, Bhargavastra provides mobile air defense tailored to defeat massed drone attacks.",
+      "he": "חברת SDAL ביצעה סדרת ניסויים במערכת Bhargavastra בשטחי הניסוי של פוקהרן בראג'סטאן. המערכת, המותקנת על פלטפורמת רכב ניידת, פותחה כדי להגן על כוחות מתמרנים ותשתיות מפני מתקפות רוויה של כלי טיס בלתי מאוישים זולים."
+     },
+     "figs": {
+      "seller": "Solar Defence and Aerospace Limited (SDAL)",
+      "buyer": "Indian Armed Forces (Evaluation)",
+      "item": "Bhargavastra vehicle-mounted counter-swarm drone system",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: Solar Defence and Aerospace Limited (SDAL) · buyer: Indian Armed Forces (Evaluation) · item: Bhargavastra vehicle-mounted counter-swarm drone system · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: Solar Defence and Aerospace Limited (SDAL) · buyer: Indian Armed Forces (Evaluation) · item: Bhargavastra vehicle-mounted counter-swarm drone system · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Demonstrates India's push toward indigenous, cost-effective hard-kill C-UAS layers capable of countering drone swarm saturation tactics along contested borders.",
+      "he": "הניסוי ממחיש את המאמץ ההודי לפתח שכבת הגנה מקומית וחסכונית ליירוט קינטי של נחילים, כהיערכות לתרחישי רוויה לאורך גבולותיה המתוחים של הודו."
+     },
+     "israel": {
+      "en": "India remains a major market for Israeli air-defense and C-UAS vendors such as IAI, Rafael, and Elbit Systems; indigenous systems like Bhargavastra reflect both local competition and opportunities for sensor and fire-control integration.",
+      "he": "הודו היא שוק יעד מרכזי לתעשיות ההגנה האווירית והכטב״מים מישראל (תע״א, רפא״ל, אלביט); הבשלת מערכות מקומיות כגון Bhargavastra משקפת תחרות גוברת לצד פוטנציאל לשילוב מכ״מים ומערכות שו״ב ישראליות."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/india-bhagavastra-counter-dronetrial/"
+      }
+     ],
+     "geo": {
+      "lat": 26.92,
+      "lng": 71.92,
+      "label_en": "Pokhran Field Firing Range, India",
+      "label_he": "מטווח פוקהרן, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Bhargavastra",
+       "name_he": "Bhargavastra",
+       "manufacturer": "Solar Defence and Aerospace Limited (SDAL)",
+       "country": "India",
+       "category_en": "Vehicle-Mounted Counter-Swarm Drone System",
+       "category_he": "מערכת רכובה ליירוט נחילי כטב״מים",
+       "specs_en": "Mobile vehicle-mounted hard-kill C-UAS effector system tested against swarm threats at Pokhran.",
+       "specs_he": "מערכת יירוט ניידת על גבי רכב שנוסתה נגד מתאר נחילי כטב״מים במטווחי פוקהרן."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/India-Bhargavastra.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה מפני כטב״מים",
+     "h": {
+      "en": "France Launches Defense-Industry Pact to Accelerate Counter-Drone Capabilities",
+      "he": "צרפת השיקה ברית תעשייתית להאצת פיתוח וייצור מערכות נגד כטב״מים"
+     },
+     "s": {
+      "en": "France has initiated a new defense-industry pact aimed at rapidly expanding counter-drone capabilities for its armed forces. Junior Armed Forces Minister Alice Rufo cited the wars in Ukraine and the Middle East as a brutal reality check driving urgent procurement.",
+      "he": "משרד ההגנה הצרפתי השיק יוזמה משותפת עם התעשייה הביטחונית להאצת ההצטיידות ביכולות הגנה מפני כטב״מים. השרה הזוטרה לכוחות המזוינים, אליס רופו, ציינה כי המלחמות באוקראינה ובמזרח התיכון שימשו קריאת השכמה חדה המחייבת מענה דחוף."
+     },
+     "what": {
+      "en": "Paris launched an industrial cooperation pact bringing together French defense primes and agile drone-defense startups to compress development and acquisition timelines for C-UAS sensors, electronic warfare systems, and kinetic interceptors.",
+      "he": "ממשלת צרפת גיבשה מסגרת שיתוף פעולה תעשייתית בין חברות הענק הביטחוניות לחברות הזנק מקומיות, במטרה לקצר לוחות זמנים בפיתוח והצטיידות של חיישני גילוי, מערכות לוחמה אלקטרונית ומיירטים קינטיים נגד כטב״מים."
+     },
+     "figs": {
+      "seller": "French Defense Industry Consortium",
+      "buyer": "French Ministry of the Armed Forces",
+      "item": "National Counter-Drone Industrial Pact",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: French Defense Industry Consortium · buyer: French Ministry of the Armed Forces · item: National Counter-Drone Industrial Pact · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: French Defense Industry Consortium · buyer: French Ministry of the Armed Forces · item: National Counter-Drone Industrial Pact · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Highlights how European militaries are institutionalizing rapid, spiral C-UAS acquisition models after observing high-tempo drone attrition in the Middle East and Ukraine.",
+      "he": "המהלך מדגיש את המעבר של צבאות אירופה למודלי רכש מהירים וגמישים בתחום ה-C-UAS, נוכח קצב השחיקה והיקף איומי הכטב״מים בזירות אוקראינה והמזרח התיכון."
+     },
+     "israel": {
+      "en": "Explicitly references operational lessons from Middle East drone warfare, reinforcing global demand for combat-proven layered C-UAS architectures where Israeli systems set benchmarks.",
+      "he": "ההתייחסות הישירה של פריז ללקחי הלחימה במזרח התיכון ממחישה את הביקוש העולמי לארכיטקטורות הגנה רב-שכבתיות נגד כטב״מים, תחום שבו מערכות ישראליות מהוות אמת מידה מבצעית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/"
+      }
+     ],
+     "geo": {
+      "lat": 48.86,
+      "lng": 2.35,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-0300__a2",
+       "name_en": "National Counter-Drone Industrial Pact",
+       "name_he": "National Counter-Drone Industrial Pact (הגנה מפני כטב״מים)",
+       "manufacturer": "French Defense Industry Consortium",
+       "country": "FR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: French Defense Industry Consortium · buyer: French Ministry of the Armed Forces · item: National Counter-Drone Industrial Pact · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+       "specs_he": "seller: French Defense Industry Consortium · buyer: French Ministry of the Armed Forces · item: National Counter-Drone Industrial Pact · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2281120838.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "Air Defense Radar",
+     "typeHe": "מכ״ם הגנה אווירית",
+     "h": {
+      "en": "Thales Secures Radar Upgrade Contract for Royal Netherlands Air Force",
+      "he": "Thales זכתה בחוזה לשדרוג מערך המכ״מים של חיל האוויר ההולנדי"
+     },
+     "s": {
+      "en": "Thales has won a contract from the Netherlands' Materiel and IT Command (COMMIT) to install upgraded radar systems for the Royal Netherlands Air Force (RNLAF). The award modernizes Dutch airspace surveillance and integrated air defense reporting.",
+      "he": "חברת Thales זכתה בחוזה מטעם מנהל הרכש ההולנדי (COMMIT) לאספקה והתקנה של מערכות מכ״ם חדשות עבור חיל האוויר המלכותי ההולנדי (RNLAF). העסקה נועדה לשדרג את יכולות הגילוי, ההתרעה והבקרה האווירית של הולנד."
+     },
+     "what": {
+      "en": "Working alongside the Royal Netherlands Air Force, COMMIT contracted Thales to deliver and integrate new radar systems replacing aging airspace monitoring infrastructure to support NATO integrated air and missile defense.",
+      "he": "מנהל הרכש ההולנדי COMMIT התקשר עם Thales להצבת מערכות מכ״ם מתקדמות עבור חיל האוויר ההולנדי, כחלק ממאמץ חידוש התמונה האווירית והשתלבות במערך ההגנה האווירית המשולב של נאט״ו."
+     },
+     "figs": {
+      "seller": "Thales",
+      "buyer": "Netherlands COMMIT / RNLAF",
+      "item": "Air defense radar systems installation and upgrade",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-23",
+      "rep_date": "2026-11-23",
+      "en": "seller: Thales · buyer: Netherlands COMMIT / RNLAF · item: Air defense radar systems installation and upgrade · val: Undisclosed · deal_date: 2026-11-23 · rep_date: 2026-11-23",
+      "he": "seller: Thales · buyer: Netherlands COMMIT / RNLAF · item: Air defense radar systems installation and upgrade · val: Undisclosed · deal_date: 2026-11-23 · rep_date: 2026-11-23"
+     },
+     "why": {
+      "en": "Strengthens NATO's northern European air-picture resilience against low-observable aerial threats, cruise missiles, and long-range drones.",
+      "he": "השדרוג מחזק את חוסן התמונה האווירית של נאט״ו בצפון אירופה מול איומי טילי שיוט, כטב״מים ארוכי-טווח וכלי טיס בעלי חתימה נמוכה."
+     },
+     "israel": {
+      "en": "Complements broader Dutch air-defense modernization efforts, alongside Netherlands' established procurement of Israeli defense electronics such as Elbit Systems artillery and EW suites.",
+      "he": "המהלך משלים את תכנית המודרניזציה הרחבה של צבא הולנד, הפועל גם בתחום שיתופי הפעולה עם התעשיות הביטחוניות מישראל בתחומי האש והל״א."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/thales-netherlands-radars-military/"
+      }
+     ],
+     "geo": {
+      "lat": 52.08,
+      "lng": 4.31,
+      "label_en": "The Hague, Netherlands",
+      "label_he": "האג, הולנד"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-0300__a3",
+       "name_en": "Air defense radar systems installation and upgrade",
+       "name_he": "Air defense radar systems installation and upgrade (מכ״ם הגנה אווירית)",
+       "manufacturer": "Thales",
+       "country": "NL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Thales · buyer: Netherlands COMMIT / RNLAF · item: Air defense radar systems installation and upgrade · val: Undisclosed · deal_date: 2026-11-23 · rep_date: 2026-11-23",
+       "specs_he": "seller: Thales · buyer: Netherlands COMMIT / RNLAF · item: Air defense radar systems installation and upgrade · val: Undisclosed · deal_date: 2026-11-23 · rep_date: 2026-11-23"
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/Thales-radars.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "SATCOM / Drone C2",
+     "typeHe": "תקשורת לוויינית ושו״ב כטב״מים",
+     "h": {
+      "en": "Report: Iran Used SpaceX Starlink to Support Military C2 and Attack Drone Operations",
+      "he": "דיווח: איראן השתמשה ב-Starlink לפיקוד ושליטה והכוונת כטב״מים תוקפים נגד כוחות ארה״ב"
+     },
+     "s": {
+      "en": "According to a Washington Post report cited in regional coverage, Iran utilized SpaceX's Starlink satellite internet service to maintain command and control and oversee attack drone operations against U.S. forces. The workaround reportedly emerged after U.S. strikes degraded Iran's conventional military communications.",
+      "he": "על פי דיווח בוושינגטון פוסט שצוטט ברשת, איראן הסתייעה בשירות האינטרנט הלווייני Starlink של SpaceX לצורכי פיקוד ושליטה והשגחה על פעילות כטב״מים תוקפים נגד כוחות ארה״ב. השימוש דווח על רקע פגיעה אמריקאית בתשתיות הקשר המסורתיות של איראן."
+     },
+     "what": {
+      "en": "The Washington Post reported that Iranian military operators turned to commercial Starlink terminals to sustain resilient C2 links and monitor one-way attack drone sorties during engagements with U.S. forces when traditional communications networks were degraded.",
+      "he": "לפי הדיווח, גורמים צבאיים באיראן עשו שימוש במסופי Starlink אזרחיים כדי לשמר רציפות פיקוד ושליטה (פו״ש) ולפקח על מבצעי כטב״מים תוקפים בעת שכוחות ארה״ב שיבשו והשמידו את מערכי התקשורת הסטנדרטיים שלה."
+     },
+     "figs": {
+      "seller": "SpaceX (Commercial SATCOM)",
+      "buyer": "Iranian Armed Forces (Reported unauthorized/illicit use)",
+      "item": "Starlink satellite internet terminals for drone C2",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-29",
+      "en": "seller: SpaceX (Commercial SATCOM) · buyer: Iranian Armed Forces (Reported unauthorized/illicit use) · item: Starlink satellite internet terminals for drone C2 · rep_date: 2026-11-29",
+      "he": "seller: SpaceX (Commercial SATCOM) · buyer: Iranian Armed Forces (Reported unauthorized/illicit use) · item: Starlink satellite internet terminals for drone C2 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Underscores the proliferation risk of commercial low-Earth orbit (LEO) SATCOM constellations being exploited by state adversaries to achieve jam-resistant BVLOS drone control.",
+      "he": "האירוע ממחיש את אתגר הסבילות של תקשורת לוויינית מסחרית במסלול נמוך (LEO), המאפשרת ליריבים להשיג קישוריות שרידה להפעלת כטב״מים מעבר לקו הראייה גם תחת עליונות לוחמה אלקטרונית מערבית."
+     },
+     "israel": {
+      "en": "Directly relevant to IDF C4I, electronic warfare, and counter-drone planning against Iran and its regional proxies, highlighting the need for LEO SATCOM denial and spoofing countermeasures.",
+      "he": "סוגיה בעלת השלכה ישירה על היערכות צה״ל ואמ״ן בזירת איראן והציר השיעי, המחדדת את הצורך ביכולות שיבוש, גילוי ויירוט של קישורי תקשורת לוויינית מסחרית המשמשים כטב״מים."
+     },
+     "src": [
+      {
+       "t": "X (@presamiga citing Washington Post)",
+       "u": "https://x.com/presamiga/status/2126842034032161063"
+      }
+     ],
+     "geo": {
+      "lat": 35.69,
+      "lng": 51.39,
+      "label_en": "Tehran, Iran",
+      "label_he": "טהרן, איראן"
+     },
+     "systems": [
+      {
+       "name_en": "Starlink LEO Constellation",
+       "name_he": "מערך הלוויינים Starlink",
+       "manufacturer": "SpaceX",
+       "country": "USA",
+       "category_en": "Commercial Low-Earth Orbit Satellite Communications",
+       "category_he": "תקשורת לוויינית מסחרית במסלול נמוך (LEO)",
+       "specs_en": "High-bandwidth, low-latency Ku/Ka-band satellite terminals capable of supporting resilient BVLOS UAV telemetry.",
+       "specs_he": "מסופי תקשורת רחבי-סרט בעלי השהיה נמוכה בתדרי Ku/Ka, המאפשרים העברת טלמטריה ופיקוד לכטב״מים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYQPjfgWIAA2m3s.jpg",
+     "photo_outlet": "X / presamiga",
+     "photo_credit_en": "Photo: via X (@presamiga)",
+     "photo_credit_he": "תמונה: מתוך X (@presamiga)",
+     "photo_caption_en": "Screenshot citing Washington Post report on Iranian Starlink usage for military operations.",
+     "photo_caption_he": "צילום מסך מתוך הדיווח על השימוש האיראני ברשת Starlink.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Military Cloud / Cyber",
+     "typeHe": "ענן מבצעי וסייבר",
+     "h": {
+      "en": "Hackers Reportedly Breach U.S. Air Force Flagship Cloud One Computing Platform",
+      "he": "דיווח: האקרים פרצו לפלטפורמת הענן המרכזית Cloud One של חיל האוויר האמריקאי"
+     },
+     "s": {
+      "en": "Hackers have reportedly breached the U.S. Air Force's flagship Cloud One computing platform. The intrusion raises concerns over potential exposure of tactical, personnel, and logistics data across the service.",
+      "he": "על פי דיווח של Defense News, האקרים פרצו לפלטפורמת הענן המרכזית Cloud One של חיל האוויר האמריקאי. החדירה מעוררת חשש כבד מפני חשיפת מידע טקטי, לוגיסטי ונתוני כוח אדם רגישים של הזרוע."
+     },
+     "what": {
+      "en": "Defense News reported that threat actors gained unauthorized access to the U.S. Air Force's enterprise Cloud One environment, which hosts mission applications, logistics workflows, and operational support systems.",
+      "he": "לפי הדיווח, גורמים עוינים חדרו לסביבת הענן הארגונית Cloud One, המשמשת את חיל האוויר האמריקאי לאירוח יישומים מבצעיים, מערכות לוגיסטיקה וניהול מידע ארגוני."
+     },
+     "figs": {
+      "seller": "U.S. Air Force (Platform Operator)",
+      "buyer": "N/A",
+      "item": "Cloud One enterprise cloud computing platform",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-27",
+      "en": "seller: U.S. Air Force (Platform Operator) · item: Cloud One enterprise cloud computing platform · rep_date: 2026-11-27",
+      "he": "seller: U.S. Air Force (Platform Operator) · item: Cloud One enterprise cloud computing platform · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Exposes critical cyber vulnerabilities in centralized military cloud architectures that underpin modern air tasking, logistics, and multi-domain operations.",
+      "he": "האירוע חושף פגיעויות אבטחת מידע בתשתיות ענן צבאיות מרכזיות, המהוות עמוד שדרה לתכנון משימות אוויריות, לוגיסטיקה ושליטה רב-זרועית."
+     },
+     "israel": {
+      "en": "Relevant to Israeli Air Force and IDF digital-cloud modernization and cybersecurity postures, given close interoperability and shared cloud-first defense architectures with the USAF.",
+      "he": "רלוונטי להפקת לקחים במערכי ההגנה בסייבר של חיל האוויר וצה״ל, נוכח אימוץ תשתיות ענן דומות והקישוריות המבצעית ההדוקה עם ארה״ב."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.06,
+      "label_en": "Pentagon, Arlington, Virginia, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-0300__b2",
+       "name_en": "Cloud One enterprise cloud computing platform",
+       "name_he": "Cloud One enterprise cloud computing platform (ענן מבצעי וסייבר)",
+       "manufacturer": "U.S. Air Force (Platform Operator)",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: U.S. Air Force (Platform Operator) · item: Cloud One enterprise cloud computing platform · rep_date: 2026-11-27",
+       "specs_he": "seller: U.S. Air Force (Platform Operator) · item: Cloud One enterprise cloud computing platform · rep_date: 2026-11-27"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/US_Iran_26034637113421.jpg.jpg",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Future Vertical Lift",
+     "typeHe": "תעופה טקטית וכטב״מים",
+     "h": {
+      "en": "U.S. Army Officially Delays Delivery of First Bell MV-75 for Testing Amid Funding Setbacks",
+      "he": "צבא ארה״ב דוחה רשמית את מסירת מטוס ה-MV-75 הראשון לניסויים עקב קיצוצי תקציב"
+     },
+     "s": {
+      "en": "The U.S. Army has officially delayed delivery of its first Bell MV-75 aircraft for developmental testing following funding shortfalls. Budget disruptions impaired program communications between the Army and Bell as officials work to establish a revised schedule.",
+      "he": "צבא היבשה האמריקאי הודיע רשמית על דחיית מסירת מטוס ה-MV-75 הראשון של חברת Bell לצורכי ניסויים, בשל מחסור תקציבי. הפער המימוני שיבש את התיאום בין הצבא ליצרנית, והצדדים מגבשים לוח זמנים מעודכן."
+     },
+     "what": {
+      "en": "U.S. Army officials confirmed that a funding shortfall pushed the MV-75 program past its original test-delivery target, halting normal coordination cadence with Bell while a new baseline schedule is negotiated.",
+      "he": "בכירי צבא ארה״ב אישרו כי פערים תקציביים גרמו לחריגה מיעד המסירה המקורי של פלטפורמת ה-MV-75 לניסוי, ושיבשו את התקשורת השוטפת מול Bell עד לגיבוש מתווה לוחות זמנים חדש."
+     },
+     "figs": {
+      "seller": "Bell",
+      "buyer": "U.S. Army",
+      "item": "First MV-75 test aircraft delivery",
+      "val": "Undisclosed",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-25",
+      "en": "seller: Bell · buyer: U.S. Army · item: First MV-75 test aircraft delivery · val: Undisclosed · rep_date: 2026-11-25",
+      "he": "seller: Bell · buyer: U.S. Army · item: First MV-75 test aircraft delivery · val: Undisclosed · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Schedule slips in flagship U.S. Army aviation modernization programs carry downstream impacts on long-range assault readiness and allied vertical-lift procurement timelines.",
+      "he": "עיכוב בתכנית מרכזית של התעופה הצבאית האמריקאית משפיע על מוכנות הכוחות לתמרון ארוך-טווח ועל לוחות זמנים של בעלות ברית הבוחנות פלטפורמות המראה אנכית מתקדמות."
+     },
+     "israel": {
+      "en": "Bell tiltrotor and vertical-lift developments are monitored by the IAF and Israeli defense aerospace firms exploring long-range special-operations and logistics rotorcraft concepts.",
+      "he": "התפתחויות בתחום מטוסי ההטיה של Bell נעקבות מקרוב על ידי חיל האוויר והתעשיות האוויריות בישראל כבסיס לתפיסות תובלה ופעילות מיוחדת ארוכת-טווח."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army/"
+      }
+     ],
+     "geo": {
+      "lat": 32.81,
+      "lng": -97.18,
+      "label_en": "Fort Worth, Texas, USA",
+      "label_he": "פורט וורת', טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Bell MV-75",
+       "name_he": "Bell MV-75",
+       "manufacturer": "Bell",
+       "country": "USA",
+       "category_en": "Next-Generation Vertical Lift Aircraft",
+       "category_he": "כלי טיס טקטי להמראה אנכית ומהירות גבוהה",
+       "specs_en": "U.S. Army developmental test airframe delayed due to funding shortfall.",
+       "specs_he": "פלטפורמת ניסוי של צבא ארה״ב שמועד מסירתה נדחה עקב אילוצי תקציב."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/04/MV-75-photo-B-e1795550259743.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Jet-Powered UAV",
+     "typeHe": "כטב״ם סילוני",
+     "h": {
+      "en": "Ukraine Reports Sighting of New Jet-Powered Russian Drone on Front Lines",
+      "he": "אוקראינה מדווחת על זיהוי כטב״ם סילוני רוסי חדש בחזית"
+     },
+     "s": {
+      "en": "A new jet-powered Russian unmanned aerial vehicle has been spotted along the front lines in Ukraine, according to Ukrainian radio-technology specialist Serhii Beskrestnov. The platform signals continued Russian diversification toward higher-speed strike or reconnaissance drones.",
+      "he": "כטב״ם סילוני רוסי חדש זוהה בחזית הלחימה באוקראינה, כך מסר מומחה לוחמת הרדיו האוקראיני סרהיי בסקרסטנוב. הופעת הכלי מעידה על המשך המגמה הרוסית לשלב כטב״מים מהירים יותר לצורכי תקיפה או איסוף."
+     },
+     "what": {
+      "en": "Serhii 'Flash' Beskrestnov, an advisor on defense technology to Ukrainian President Volodymyr Zelenskyy, reported front-line detection of a previously unseen jet-propelled Russian UAV currently undergoing preliminary identification.",
+      "he": "בסקרסטנוב, המשמש כיועץ טכנולוגי לנשיא זלנסקי, דיווח על איתור כלי טיס בלתי מאויש רוסי חדש המונע במנוע סילון, אשר עובר כעת תהליך זיהוי וניתוח ראשוני על ידי מומחי אוקראינה."
+     },
+     "figs": {
+      "seller": "Russian Defense Industry",
+      "buyer": "Russian Armed Forces",
+      "item": "New jet-powered UAV",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-27",
+      "en": "seller: Russian Defense Industry · buyer: Russian Armed Forces · item: New jet-powered UAV · rep_date: 2026-11-27",
+      "he": "seller: Russian Defense Industry · buyer: Russian Armed Forces · item: New jet-powered UAV · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Jet-powered UAVs compress air-defense reaction timelines and complicate interception by propeller-driven interceptor drones and light anti-aircraft guns.",
+      "he": "כטב״מים מונעי סילון מקצרים משמעותית את זמן התגובה של מערכי ההגנה האווירית ומקשים על יירוטם באמצעות רחפני יירוט איטיים או תותחי נ״מ קלים."
+     },
+     "israel": {
+      "en": "Directly mirrors Iran's development of jet-powered Shahed variants (such as Shahed-238), presenting parallel high-speed low-RCS threats for Israeli air defense.",
+      "he": "מגמה זו מקבילה לפיתוחים האיראניים של כטב ״מים סילוניים (כדוגמת שאהד-238), המציבים אתגר דומה של חתימה נמוכה ומהירות גבוהה בפני מערך ההגנה האווירית של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-spots-new-russian-jet-drone/"
+      }
+     ],
+     "geo": {
+      "lat": 48.46,
+      "lng": 35.05,
+      "label_en": "Eastern Front, Ukraine",
+      "label_he": "החזית המזרחית, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-0300__b4",
+       "name_en": "New jet-powered UAV",
+       "name_he": "New jet-powered UAV (כטב״ם סילוני)",
+       "manufacturer": "Russian Defense Industry",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Russian Defense Industry · buyer: Russian Armed Forces · item: New jet-powered UAV · rep_date: 2026-11-27",
+       "specs_he": "seller: Russian Defense Industry · buyer: Russian Armed Forces · item: New jet-powered UAV · rep_date: 2026-11-27"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_collage_164.jpg",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Air Intercept",
+     "typeHe": "יירוט אווירי",
+     "h": {
+      "en": "Briefly noted: Seoul Scrambles F-15Ks as Russian Tu-160 Bombers Approach South Korean Airspace",
+      "he": "בקצרה: סיאול הזניקה מטוסי F-15K בעקבות התקרבות מפציצי Tu-160 רוסיים למרחב האווירי"
+     },
+     "s": {
+      "en": "Briefly noted: South Korea scrambled F-15K fighters and issued a civilian shelter order after Russian Tu-160 bombers and fighter escorts came within seconds of entering South Korean airspace.",
+      "he": "בקצרה: דרום קוריאה הזניקה מטוסי קרב מסוג F-15K ופרסמה התרעת מיגון לאזרחים לאחר שמפציצי Tu-160 רוסיים וליווי קרב התקרבו עד כדי שניות מחדירה למרחב האווירי הדרום-קוריאני."
+     },
+     "what": {
+      "en": "South Korean air defenses scrambled F-15K Slam Eagle interceptors after a Russian strategic aviation formation featuring Tu-160 bombers and fighter escorts approached sovereign airspace, prompting precautionary shelter warnings.",
+      "he": "מערך ההגנה האווירית של דרום קוריאה הזניק מטוסי F-15K בתגובה להתקרבות מבנה מפציצים אסטרטגיים מסוג Tu-160 בליווי מטוסי קרב רוסיים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "F-15K scramble vs. Russian Tu-160 formation",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-11-24",
+      "en": "item: F-15K scramble vs. Russian Tu-160 formation · rep_date: 2026-11-24",
+      "he": "item: F-15K scramble vs. Russian Tu-160 formation · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Demonstrates heightened Russian long-range strategic aviation signaling in the Indo-Pacific theater.",
+      "he": "ממחיש את הגברת פעילות התעופה האסטרטגית הרוסית והאיתות המבצעי בזירת הודו-פסיפיק."
+     },
+     "israel": {
+      "en": "No direct Israeli connection; routine air-policing readiness indicator.",
+      "he": "אין זיקה ישירה לישראל; אירוע שגרתי של כוננות יירוט."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/seoul-scrambles-f-15ks-as-russian-warplanes-come-within-seconds-of-crossing-into-south-korean-airspace"
+      }
+     ],
+     "geo": {
+      "lat": 37.56,
+      "lng": 126.97,
+      "label_en": "Seoul / Korean Airspace, South Korea",
+      "label_he": "סיאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-29-0300__b5",
+       "name_en": "F-15K scramble vs. Russian Tu-160 formation",
+       "name_he": "F-15K scramble vs. Russian Tu-160 formation (יירוט אווירי)",
+       "manufacturer": "KR",
+       "country": "KR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: F-15K scramble vs. Russian Tu-160 formation · rep_date: 2026-11-24",
+       "specs_he": "item: F-15K scramble vs. Russian Tu-160 formation · rep_date: 2026-11-24"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/BLACKJACK-PATROL.png?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 items recovered via JSON self-healer."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים שוחזרו בהצלחה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-11-29-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/India-Bhargavastra.jpg",
+     "outlet": "army-technology.com",
+     "caption_en": "Country Focus (India): India's Bhargavastra Counter-Swarm Drone System Clears Key Pokhran Trials",
+     "caption_he": "מיקוד מדינה (הודו): מערכת ההגנה נגד נחילי כטב״מים Bhargavastra השלימה ניסויים בפוקהרן",
+     "credit_en": "Photo via army-technology.com",
+     "credit_he": "תמונה דרך army-technology.com",
+     "local_src": "img/2026-11-29-0300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2281120838.jpg",
+     "outlet": "one.sightlinemg.com",
+     "caption_en": "France Launches Defense-Industry Pact to Accelerate Counter-Drone Capabilities",
+     "caption_he": "צרפת השיקה ברית תעשייתית להאצת פיתוח וייצור מערכות נגד כטב״מים",
+     "credit_en": "Photo via one.sightlinemg.com",
+     "credit_he": "תמונה דרך one.sightlinemg.com",
+     "local_src": "img/2026-11-29-0300/A2.jpg"
+    },
+    "A3": {
+     "url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/Thales-radars.jpg",
+     "outlet": "airforce-technology.com",
+     "caption_en": "Thales Secures Radar Upgrade Contract for Royal Netherlands Air Force",
+     "caption_he": "Thales זכתה בחוזה לשדרוג מערך המכ״מים של חיל האוויר ההולנדי",
+     "credit_en": "Photo via airforce-technology.com",
+     "credit_he": "תמונה דרך airforce-technology.com",
+     "local_src": "img/2026-11-29-0300/A3.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYQPjfgWIAA2m3s.jpg",
+     "outlet": "X / presamiga",
+     "caption_en": "Screenshot citing Washington Post report on Iranian Starlink usage for military operations.",
+     "caption_he": "צילום מסך מתוך הדיווח על השימוש האיראני ברשת Starlink.",
+     "credit_en": "Photo: via X (@presamiga)",
+     "credit_he": "תמונה: מתוך X (@presamiga)",
+     "local_src": "img/2026-11-29-0300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/US_Iran_26034637113421.jpg.jpg",
+     "outlet": "one.sightlinemg.com",
+     "caption_en": "Hackers Reportedly Breach U.S. Air Force Flagship Cloud One Computing Platform",
+     "caption_he": "דיווח: האקרים פרצו לפלטפורמת הענן המרכזית Cloud One של חיל האוויר האמריקאי",
+     "credit_en": "Photo via one.sightlinemg.com",
+     "credit_he": "תמונה דרך one.sightlinemg.com",
+     "local_src": "img/2026-11-29-0300/B2.jpg"
+    },
+    "B3": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/04/MV-75-photo-B-e1795550259743.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "U.S. Army Officially Delays Delivery of First Bell MV-75 for Testing Amid Funding Setbacks",
+     "caption_he": "צבא ארה״ב דוחה רשמית את מסירת מטוס ה-MV-75 הראשון לניסויים עקב קיצוצי תקציב",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-29-0300/B3.jpg"
+    },
+    "B4": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_collage_164.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": "Ukraine Reports Sighting of New Jet-Powered Russian Drone on Front Lines",
+     "caption_he": "אוקראינה מדווחת על זיהוי כטב״ם סילוני רוסי חדש בחזית",
+     "credit_en": "Photo via defence-blog.com",
+     "credit_he": "תמונה דרך defence-blog.com",
+     "local_src": "img/2026-11-29-0300/B4.jpg"
+    },
+    "B5": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/BLACKJACK-PATROL.png?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "Briefly noted: Seoul Scrambles F-15Ks as Russian Tu-160 Bombers Approach South Korean Airspace",
+     "caption_he": "בקצרה: סיאול הזניקה מטוסי F-15K בעקבות התקרבות מפציצי Tu-160 רוסיים למרחב האווירי",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-29-0300/B5.jpg"
+    }
+   }
   },
   "2026-11-29-0000": {
    "date": "2026-11-29",
