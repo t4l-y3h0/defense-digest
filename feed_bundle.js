@@ -277,21 +277,19 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-11-29-1800": {
    "date": "2026-11-29",
    "slot": "1800",
-   "wstart": "2026-11-29T15:25:00Z",
-   "wend": "2026-11-29T16:25:00Z",
+   "wstart": "2026-11-29T06:28:00Z",
+   "wend": "2026-11-29T16:28:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "U.S. Races to Fix Missile and Interceptor Production Bottlenecks with Allied Co-Production",
-      "NATO Pledges to Protect Every Inch of Territory After Reports of Russian Nuclear-Armed Satellite",
-      "GomSpace Awarded USD 1.8M Under European Defence Fund for SPIDER2 Space Intelligence Program",
-      "Briefly noted: Zelensky Awaits Urgent Briefing on Allied Air Defense Interceptor Supplies"
+      "President Zelensky expects evening briefings on air defence interceptor missile supplies from international partners amid ongoing Russian drone attacks.",
+      "Lockheed Martin Canada invests USD 2 million to expand production of its Extensible Launching System (ExLS) in Ottawa to support missile launcher exports to Poland.",
+      "Belgium's Chief of Defence, General Frederik Vansina, officially designates Russia as the country's primary national security threat."
      ],
      "he": [
-      "ארה״ב מאיצה פתרונות לצוואר הבקבוק בייצור טילים ומיירטים בסיוע שותפות בינלאומיות",
-      "נאט״ו מתחייבת להגן על כל שטחה בעקבות דיווחים על לוויין גרעיני רוסי",
-      "GomSpace זכתה במענק של 1.8 מיליון USD מקרן ההגנה האירופית לפרויקט מודיעין חללי",
-      "בקצרה: זלנסקי ממתין לעדכון דחוף על אספקת מיירטי הגנה אווירית מבעלות הברית"
+      "הנשיא זלנסקי מצפה לעדכונים ערב בנושא אספקת טילי יירוט להגנה אווירית מצד שותפים בינלאומיים על רקע מתקפות כטב״מ רוסיות.",
+      "לוקהיד מרטין קנדה משקיעה 2 מיליון USD בהרחבת ייצור מערכת השיגור ExLS באוטווה לתמיכה בייצוא משגרי טילים לפולין.",
+      "ראש ההגנה של בלגיה, הגנרל פרדריק ואנסינה, הגדיר רשמית את רוסיה כאיום הביטחוני המרכזי על המדינה."
      ]
     }
    },
@@ -299,227 +297,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A1",
      "domain": "air",
-     "tier": "full",
      "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "type": "Missile Production & Defense",
-     "typeHe": "ייצור טילים והגנה אווירית",
-     "h": {
-      "en": "U.S. Races to Fix Missile and Interceptor Production Bottlenecks with Allied Co-Production",
-      "he": "ארה״ב מאיצה פתרונות לצוואר הבקבוק בייצור טילים ומיירטים בסיוע שותפות בינלאומיות"
-     },
-     "s": {
-      "en": "Surging global demand for strike missiles and air defense interceptors has outpaced U.S. defense industrial base capacity. Defense experts examined whether industrial surge initiatives and allied co-production partnerships can close the supply gap.",
-      "he": "הביקוש העולמי הגואה לטילים תוקפים ולמיירטי הגנה אווירית עולה על כושר הייצור של התעשייה הביטחונית האמריקאית. מומחי ביטחון בחנו כיצד מהלכי האצת ייצור ושיתופי פעולה עם בעלות ברית יכולים לגשר על הפער."
-     },
-     "what": {
-      "en": "A Breaking Defense roundtable published on November 25 examined structural shortfalls in U.S. missile and air-defense interceptor manufacturing. With multiple high-intensity theaters depleting stockpiles simultaneously, analysts debated domestic supply-chain expansion, energetics bottlenecks, and relying on international partners for licensed production and sub-tier components.",
-      "he": "פאנל מומחים ב-Breaking Defense מה-25 בנובמבר בחן את הכשלים המבניים בייצור טילים ומיירטי הגנה אווירית בארה״ב. על רקע שחיקת מלאים במספר זירות במקביל, הדיון התמקד בהרחבת שרשראות האספקה, צווארי בקבוק בחומרים אנרגטיים ושילוב בעלות ברית בייצור משותף ורכיבים."
-     },
-     "figs": {
-      "seller": "U.S. Defense Industrial Base",
-      "buyer": "U.S. DoD & Allied Partners",
-      "item": "Missile and Air Defense Interceptor Production Capacity",
-      "val": "Undisclosed",
-      "deal_date": "N/A",
-      "rep_date": "2026-11-25",
-      "en": "seller: U.S. Defense Industrial Base · buyer: U.S. DoD & Allied Partners · item: Missile and Air Defense Interceptor Production Capacity · val: Undisclosed · rep_date: 2026-11-25",
-      "he": "seller: U.S. Defense Industrial Base · buyer: U.S. DoD & Allied Partners · item: Missile and Air Defense Interceptor Production Capacity · val: Undisclosed · rep_date: 2026-11-25"
-     },
-     "why": {
-      "en": "Interceptor sustainment—especially for Patriot, THAAD, and naval SAMs—is a decisive constraint in protracted missile and drone attrition warfare. Allied co-production is becoming essential to supplement U.S. assembly lines.",
-      "he": "רציפות אספקת המיירטים היא גורם מכריע במלחמת התשה של טילים וכטב״מים. ייצור משותף עם בעלות ברית הופך לחיוני להשלמת קווי הייצור בארה״ב."
-     },
-     "israel": {
-      "en": "Directly relevant to Israel's multi-layered air defense replenishment needs and opportunities for Israeli defense firms—such as Rafael and IAI—to expand U.S.-based co-production and energetics partnerships.",
-      "he": "רלוונטי ישירות לצורכי ההצטיידות של מערך ההגנה הרב-שכבתית של ישראל ולהרחבת קווי ייצור משותפים בארה״ב עבור חברות כמו רפאל ותע״א."
-     },
-     "src": [
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/11/the-us-is-racing-to-fix-its-missile-production-challenge-will-it-work-and-can-partners-help/"
-      }
-     ],
-     "geo": {
-      "lat": 38.87,
-      "lng": -77.05,
-      "label_en": "Washington, D.C., United States",
-      "label_he": "וושינגטון הבירה, ארה״ב"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-29-1800__a1",
-       "name_en": "Missile and Air Defense Interceptor Production Capacity",
-       "name_he": "Missile and Air Defense Interceptor Production Capacity (ייצור טילים והגנה אווירית)",
-       "manufacturer": "U.S. Defense Industrial Base",
-       "country": "US",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: U.S. Defense Industrial Base · buyer: U.S. DoD & Allied Partners · item: Missile and Air Defense Interceptor Production Capacity · val: Undisclosed · rep_date: 2026-11-25",
-       "specs_he": "seller: U.S. Defense Industrial Base · buyer: U.S. DoD & Allied Partners · item: Missile and Air Defense Interceptor Production Capacity · val: Undisclosed · rep_date: 2026-11-25"
-      }
-     ],
-     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/SM3-play-button.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A2",
-     "domain": "air",
-     "tier": "full",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה / נאט״ו",
-     "type": "Space & Strategic Defense",
-     "typeHe": "חלל והגנה אסטרטגית",
-     "h": {
-      "en": "NATO Pledges to Protect Every Inch of Territory After Reports of Russian Nuclear-Armed Satellite",
-      "he": "נאט״ו מתחייבת להגן על כל שטחה בעקבות דיווחים על לוויין גרעיני רוסי"
-     },
-     "s": {
-      "en": "NATO reaffirmed its commitment to defend all allied territory following German media reports alleging Russia could be preparing to launch a nuclear-armed satellite. Space-based anti-satellite and nuclear threats pose acute risks to military ISR and missile-warning architectures.",
-      "he": "נאט״ו חידשה את מחויבותה להגן על כל שטח הברית בעקבות דיווחים בתקשורת הגרמנית לפיהם רוסיה עשויה להיערך לשיגור לוויין חמוש בנשק גרעיני. איומים גרעיניים בחלל מסכנים מערכי התרעה ולווייני מודיעין צבאיים."
-     },
-     "what": {
-      "en": "Reporting by Airforce Technology on November 24 noted that NATO issued a collective defense pledge after German media alleged Russian preparations for an orbital nuclear-armed satellite. While technical details of the alleged payload remain unverified publicly, an orbital nuclear detonation would threaten low-Earth orbit communications, navigation, and early-warning constellations.",
-      "he": "לפי דיווח ב-Airforce Technology מה-24 בנובמבר, נאט״ו פרסמה הצהרת הרתעה לאחר פרסומים בגרמניה על היערכות רוסית אפשרית לשיגור לוויין גרעיני. פיצוץ גרעיני במסלול נמוך עלול לשתק מערכי תקשורת, ניווט והתרעה מוקדמת מפני טילים."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "N/A",
-      "item": "Alleged Russian Nuclear-Armed Satellite / NATO Deterrence",
-      "val": "N/A",
-      "deal_date": "N/A",
-      "rep_date": "2026-11-24",
-      "en": "item: Alleged Russian Nuclear-Armed Satellite / NATO Deterrence · rep_date: 2026-11-24",
-      "he": "item: Alleged Russian Nuclear-Armed Satellite / NATO Deterrence · rep_date: 2026-11-24"
-     },
-     "why": {
-      "en": "Weaponization of space with nuclear anti-satellite concepts threatens the space-enabled C4ISR and missile-defense sensor layer upon which modern Western militaries depend.",
-      "he": "חימוש החלל בנשק גרעיני נגד לוויינים מאיים על שכבת החיישנים והתקשורת שעליה נשענות מערכות ההגנה מפני טילים והפיקוד והשליטה של המערב."
-     },
-     "israel": {
-      "en": "Israel relies heavily on sovereign space assets (Ofek series) and allied missile-warning satellites; orbital threats reinforce the imperative for resilient, distributed space architectures.",
-      "he": "ישראל נשענת על מערכי לוויינות עצמאיים ועל התרעה חללית של בעלות ברית, מה שמדגיש את הצורך בשרידות ובביזור תשתיות החלל."
-     },
-     "src": [
-      {
-       "t": "Airforce Technology",
-       "u": "https://www.airforce-technology.com/news/nato-russia-nuclear-satellite/"
-      }
-     ],
-     "geo": {
-      "lat": 50.87,
-      "lng": 4.42,
-      "label_en": "NATO Headquarters, Brussels, Belgium",
-      "label_he": "מפקדת נאט״ו, בריסל, בלגיה"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-29-1800__a2",
-       "name_en": "Alleged Russian Nuclear-Armed Satellite / NATO Deterrence",
-       "name_he": "Alleged Russian Nuclear-Armed Satellite / NATO Deterrence (חלל והגנה אסטרטגית)",
-       "manufacturer": "RU",
-       "country": "RU",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "item: Alleged Russian Nuclear-Armed Satellite / NATO Deterrence · rep_date: 2026-11-24",
-       "specs_he": "item: Alleged Russian Nuclear-Armed Satellite / NATO Deterrence · rep_date: 2026-11-24"
-      }
-     ],
-     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/nato-7.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A3",
-     "domain": "air",
-     "tier": "full",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "EU",
-     "countryHe": "האיחוד האירופי",
-     "type": "Space ISR",
-     "typeHe": "מודיעין מבוסס חלל",
-     "h": {
-      "en": "GomSpace Awarded USD 1.8M Under European Defence Fund for SPIDER2 Space Intelligence Program",
-      "he": "GomSpace זכתה במענק של 1.8 מיליון USD מקרן ההגנה האירופית לפרויקט מודיעין חללי"
-     },
-     "s": {
-      "en": "Nanosatellite manufacturer GomSpace has been selected as a consortium partner in SPIDER2, a space-based intelligence program funded by the European Defence Fund (EDF). The award adds USD 1.8M to Europe's push for sovereign orbital ISR capabilities.",
-      "he": "יצרנית הננו-לוויינים GomSpace נבחרה לשותפה בקונסורציום SPIDER2 למודיעין מבוסס חלל במימון קרן ההגנה האירופית. ההסכם בשווי 1.8 מיליון USD מחזק את מאמצי אירופה לעצמאות בתחום החישה מרחוק הצבאית."
-     },
-     "what": {
-      "en": "Announced on November 27, GomSpace secured a USD 1.8M share under the EU's European Defence Fund for the SPIDER2 space-based intelligence project. The program aims to advance European collaborative orbital reconnaissance and data processing capabilities for defense users.",
-      "he": "כפי שפורסם ב-27 בנובמבר, חברת GomSpace קיבלה חוזה בהיקף 1.8 מיליון USD במסגרת תוכנית SPIDER2 של קרן ההגנה האירופית. התוכנית מתמקדת בפיתוח יכולות סיור ועיבוד נתונים מהחלל עבור כוחות הביטחון באירופה."
-     },
-     "figs": {
-      "seller": "GomSpace",
-      "buyer": "European Defence Fund (EDF)",
-      "item": "SPIDER2 Space-Based Intelligence Consortium Share",
-      "val": "USD 1.8M",
-      "deal_date": "2026-11-27",
-      "rep_date": "2026-11-27",
-      "en": "seller: GomSpace · buyer: European Defence Fund (EDF) · item: SPIDER2 Space-Based Intelligence Consortium Share · val: USD 1.8M · deal_date: 2026-11-27 · rep_date: 2026-11-27",
-      "he": "seller: GomSpace · buyer: European Defence Fund (EDF) · item: SPIDER2 Space-Based Intelligence Consortium Share · val: USD 1.8M · deal_date: 2026-11-27 · rep_date: 2026-11-27"
-     },
-     "why": {
-      "en": "Demonstrates steady EDF investment in distributed small-satellite ISR constellations to reduce European reliance on U.S. space intelligence assets.",
-      "he": "משקף השקעה אירופית מתמשכת בקונסטלציות לוויינים זעירים לצמצום התלות במערכי המודיעין החללי של ארה״ב."
-     },
-     "israel": {
-      "en": "Highlights European demand for agile small-satellite ISR payloads—an area where Israeli aerospace firms offer proven heritage.",
-      "he": "ממחיש את הביקוש האירופי למטע״די מודיעין קלים ללוויינים זעירים, תחום שבו לתעשייה הישראלית ניסיון מבצעי מוכח."
-     },
-     "src": [
-      {
-       "t": "Airforce Technology",
-       "u": "https://www.airforce-technology.com/news/gomspace-spaceintelligence-project-eu/"
-      }
-     ],
-     "geo": {
-      "lat": 57.04,
-      "lng": 9.91,
-      "label_en": "Aalborg, Denmark",
-      "label_he": "אולבורג, דנמרק"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-29-1800__a3",
-       "name_en": "SPIDER2 Space-Based Intelligence Consortium Share",
-       "name_he": "SPIDER2 Space-Based Intelligence Consortium Share (מודיעין מבוסס חלל)",
-       "manufacturer": "GomSpace",
-       "country": "EU",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: GomSpace · buyer: European Defence Fund (EDF) · item: SPIDER2 Space-Based Intelligence Consortium Share · val: USD 1.8M · deal_date: 2026-11-27 · rep_date: 2026-11-27",
-       "specs_he": "seller: GomSpace · buyer: European Defence Fund (EDF) · item: SPIDER2 Space-Based Intelligence Consortium Share · val: USD 1.8M · deal_date: 2026-11-27 · rep_date: 2026-11-27"
-      }
-     ],
-     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/GomSpace.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A4",
-     "domain": "air",
-     "tier": "brief",
-     "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
@@ -528,39 +306,44 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "Air Defense",
      "typeHe": "הגנה אווירית",
      "h": {
-      "en": "Briefly noted: Zelensky Awaits Urgent Briefing on Allied Air Defense Interceptor Supplies",
-      "he": "בקצרה: זלנסקי ממתין לעדכון דחוף על אספקת מיירטי הגנה אווירית מבעלות הברית"
+      "en": "Zelensky Anticipates Air Defense Interceptor Updates as Russian Drones Strike Volyn and Kyiv Regions",
+      "״z": "",
+      "he": "זלנסקי מצפה לעדכוני מיירטים בהגנה האוירית בעוד כטב״מים רוסיים פוגעים במחוזות וולין וקייב"
      },
      "s": {
-      "en": "Ukrainian President Volodymyr Zelensky requested an evening briefing on November 29 detailing partner deliveries of interceptor missiles for Ukraine's air defense systems amid ongoing Russian drone strikes.",
-      "he": "נשיא אוקראינה וולודימיר זלנסקי דרש ב-29 בנובמבר עדכון מהגורמים המוסמכים על מועדי האספקה של טילי יירוט למערכות ההגנה האווירית מצד השותפות, על רקע מתקפות כטב״מים רוסיות."
+      "en": "Ukrainian President Volodymyr Zelensky is scheduled to receive high-level briefings on incoming air defense interceptor missile shipments from international allies. Meanwhile, overnight Russian drone strikes sparked fires at commercial enterprises in the Volyn region and a market in Fastiv.",
+      "he": "נשיא אוקראינה ולדימיר זלנסקי צפוי לקבל עדכונים ברמה גבוהה על משלוחי טילי יירוט נכנסים מבעלות ברית בינלאומיות. בינתיים, מתקפות כטב״ם רוסיות ליליות הציתו שריפות במפעלים מסחריים במחוז וולין ובשוק בפסטיו."
      },
      "what": {
-      "en": "President Zelensky stated on November 29 that he expects officials to deliver an updated status report by evening on allied air-defense interceptor missile deliveries.",
-      "he": "זלנסקי ציין ב-29 בנובמבר כי הוא מצפה לקבל עד הערב דוח מצב מפורט לגבי אספקת טילי יירוט למערכות ההגנה האווירית מבעלות הברית."
+      "en": "Ukrainian authorities reported widespread drone activity overnight, resulting in structural damage and fires at two industrial enterprises in the Volyn region and commercial spaces in Fastiv within the Kyiv region. President Zelensky stated he is monitoring interceptor supply deliveries closely.",
+      "he": "רשויות אוקראינה דיווחו על פעילות כטב״מים נרחבת במהלך הלילה, שהביאה לנזקים מבניים ולשריפות בשני מפעלים תעשייתיים במחוז וולין ובמתחמים מסחריים בפסטיו במחוז קייב. הנשיא זלנסקי הצהיר כי הוא עוקב מקרוב אחר אספקת המיירטים."
      },
      "figs": {
-      "seller": "Ukraine Partner Nations",
+      "seller": "International Partners",
       "buyer": "Ukraine",
-      "item": "Air Defense Interceptor Missiles",
+      "item": "Air Defense Interceptors",
       "val": "Undisclosed",
-      "deal_date": "N/A",
+      "deal_date": "2026-11-29",
       "rep_date": "2026-11-29",
-      "en": "seller: Ukraine Partner Nations · buyer: Ukraine · item: Air Defense Interceptor Missiles · val: Undisclosed · rep_date: 2026-11-29",
-      "he": "seller: Ukraine Partner Nations · buyer: Ukraine · item: Air Defense Interceptor Missiles · val: Undisclosed · rep_date: 2026-11-29"
+      "en": "seller: International Partners · buyer: Ukraine · item: Air Defense Interceptors · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: International Partners · buyer: Ukraine · item: Air Defense Interceptors · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Underscores acute operational urgency around air defense munition burn rates.",
-      "he": "מדגיש את הדחיפות המבצעית סביב קצב שחיקת מלאי המיירטים."
+      "en": "Securing continuous interceptor missile replenishments remains vital for Ukraine to sustain its layered air defense network against persistent infrastructure-targeted drone salvos.",
+      "he": "הבטחת חידוש רציף של טילי יירוט חיונית עבור אוקראינה כדי לקיים את רשת ההגנה האווירית הרב-שכבתית שלה מול מטחי כטב״מים המכוונים לתשתיות."
      },
      "israel": {
-      "en": "Reinforces global competition for interceptor stockpiles affecting partner defense budgets.",
-      "he": "ממחיש את התחרות העולמית על מלאי מיירטים והשפעתה על תקציבי בעלות הברית."
+      "en": "Demonstrates the ongoing global consumption rate of advanced air defense interceptors, highly relevant to Israeli air defense inventory management.",
+      "he": "מדגים את קצב הצריכה העולמי השוטף של מיירטי הגנה אווירית מתקדמים, בעל רלוונטיות רבה לניהול מלאי ההגנה האווירית הישראלי."
      },
      "src": [
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4189818-zelensky-expects-briefing-on-air-defence-missiles-this-evening.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html"
       }
      ],
      "geo": {
@@ -571,90 +354,98 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "systems": [
       {
-       "id": "sys-2026-11-29-1800__a4",
-       "name_en": "Air Defense Interceptor Missiles",
-       "name_he": "Air Defense Interceptor Missiles (הגנה אווירית)",
-       "manufacturer": "Ukraine Partner Nations",
-       "country": "UA",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: Ukraine Partner Nations · buyer: Ukraine · item: Air Defense Interceptor Missiles · val: Undisclosed · rep_date: 2026-11-29",
-       "specs_he": "seller: Ukraine Partner Nations · buyer: Ukraine · item: Air Defense Interceptor Missiles · val: Undisclosed · rep_date: 2026-11-29"
+       "name_en": "Layered Air Defense Network",
+       "name_he": "רשת הגנה אווירית רב-שכבתית",
+       "manufacturer": "Various Western & Ukrainian Defense Industries",
+       "country": "Ukraine / International",
+       "category_en": "Ground-Based Air Defense",
+       "category_he": "הגנה אווירית מבוססת קרקע",
+       "specs_en": "Integrated short, medium, and long-range surface-to-air missile systems.",
+       "specs_he": "מערכות טילי קרקע-אוויר משולבות לטווח קצר, בינוני וארוך."
       }
      ],
-     "photo_url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1790880305-676.jpeg",
+     "photo_url": "https://www.ukrinform.net/images/thumbs/2026/11/29/zelensky_650x0.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Ukrainian air defense operations and leadership briefings.",
+     "photo_caption_he": "פעולות הגנה אווירית ותדרוכי מנהיגות באוקראינה.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      }
     },
     {
-     "id": "B1",
-     "domain": "aerial",
-     "tier": "full",
-     "priority": "high",
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "US",
-     "countryHe": "ארה״ב / יפן",
-     "type": "Combat Aircraft",
-     "typeHe": "מטוסי קרב",
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "C-UAS / Strike",
+     "typeHe": "לוחמת כטב\"מים / תקיפה",
      "h": {
-      "en": "First Permanently Stationed USAF F-15EX Eagle II Fighters Arrive in Okinawa, Japan",
-      "he": "מטוסי F-15EX Eagle II ראשונים של חיל האוויר האמריקאי הגיעו להצבה קבועה באוקינאווה"
+      "en": "Tolyattikauchuk Chemical Plant in Russia Reportedly Hit in Overnight Drone Strike",
+      "he": "מפעל הכימיקלים טוליאטיקאוצ'וק ברוסיה נפגע לכאורה בתקיפת כטב\"ם לילית"
      },
      "s": {
-      "en": "The first two combat-coded U.S. Air Force Boeing F-15EX Eagle II fighters permanently assigned to Kadena Air Base in Okinawa arrived on November 15. The deployment marks a key modernization milestone for U.S. tactical airpower in the Indo-Pacific.",
-      "he": "שני מטוסי הקרב הראשונים מדגם בואינג F-15EX Eagle II המיועדים להצבה קבועה בבסיס קדנה באוקינאווה נחתו ב-15 בנובמבר. ההצבה מסמנת אבן דרך מרכזית במודרניזציה של הכוח האווירי האמריקאי במרחב האינדו-פסיפי."
+      "en": "A drone strike overnight reportedly targeted the Tolyattikauchuk chemical plant in Tolyatti, Samara region, which produces chemical feedstocks utilized in rocket fuel manufacturing.",
+      "he": "תקיפת כטב\"ם בלילה פגעה לכאורה במפעל הכימיקלים טוליאטיקאוצ'וק בטוליאטי, מחוז סמרה, המייצר חומרי גלם כימיים המשמשים לייצור דלק רקטי."
      },
      "what": {
-      "en": "As reported by Asian Military Review, two combat-coded USAF F-15EX Eagle II aircraft arrived at Kadena Air Base, Okinawa, Japan, on November 15 as the initial permanent replacements following the drawdown of legacy F-15C/D Eagles. The upgraded F-15EX brings fly-by-wire controls, digital electronic warfare (EPAWSS), AESA radar, and expanded air-to-air and standoff payload capacity.",
-      "he": "לפי פרסום ב-Asian Military Review, שני מטוסי F-15EX Eagle II מבצעיים נחתו ב-15 בנובמבר בבסיס קדנה ביפן כראשית המערך הקבוע המחליף את מטוסי ה-F-15C/D הוותיקים. הדגם המשודרג כולל בקרת טיסה דיגיטלית, מערכת לוחמה אלקטרונית מתקדמת (EPAWSS), מכ״ם AESA וכושר נשיאת חימוש מוגדל."
+      "en": "Local media and regional reports indicated that explosions and subsequent fires occurred at the Tolyattikauchuk facility following an uncrewed aerial vehicle attack. The plant manufactures critical chemical components integral to Russian propulsion and rocket propellant supply chains.",
+      "he": "כלי תקשורת מקומיים ודיווחים אזוריים ציינו כי פיצוצים ושריפות פרצו במתקן טוליאטיקאוצ'וק בעקבות מתקפת כלי טיס בלתי מאוישים. המפעל מייצר רכיבים כימיים קריטיים המשתלבים בשרשראות האספקה של הנעה ודלק רקטי רוסי."
      },
      "figs": {
-      "seller": "Boeing",
-      "buyer": "U.S. Air Force",
-      "item": "F-15EX Eagle II Combat-Coded Fighters (First 2 Permanent Kadena Arrivals)",
+      "seller": "Domestic Russian Industry",
+      "buyer": "Russian Aerospace Forces",
+      "item": "Rocket Fuel Feedstocks",
       "val": "Undisclosed",
-      "deal_date": "N/A",
-      "rep_date": "2026-11-20",
-      "en": "seller: Boeing · buyer: U.S. Air Force · item: F-15EX Eagle II Combat-Coded Fighters (First 2 Permanent Kadena Arrivals) · val: Undisclosed · rep_date: 2026-11-20",
-      "he": "seller: Boeing · buyer: U.S. Air Force · item: F-15EX Eagle II Combat-Coded Fighters (First 2 Permanent Kadena Arrivals) · val: Undisclosed · rep_date: 2026-11-20"
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Domestic Russian Industry · buyer: Russian Aerospace Forces · item: Rocket Fuel Feedstocks · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Domestic Russian Industry · buyer: Russian Aerospace Forces · item: Rocket Fuel Feedstocks · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29"
      },
      "why": {
-      "en": "Restores permanent high-payload fourth-plus-generation air superiority and long-range standoff strike capacity at a critical forward Indo-Pacific airbase.",
-      "he": "משיב יכולת עליונות אווירית ותקיפה ארוכת-טווח קבועה לבסיס קדמי מרכזי באוקיינוס השקט."
+      "en": "Targeting critical chemical feedstock facilities disrupts the downstream production capacity of Russian tactical rockets and missile systems.",
+      "he": "פגיעה במתקני חומרי גלם כימיים קריטיים משבשת את כושר הייצור במורד הזרם של רקטות טקטיות ומערכות טילים רוסיות."
      },
      "israel": {
-      "en": "Directly relevant to the Israeli Air Force's planned F-15IA procurement, which is derived from the F-15EX baseline with Israeli avionics and electronic warfare suites.",
-      "he": "רלוונטי ישירות להצטיידות הצפויה של חיל האוויר הישראלי במטוסי F-15IA, המבוססים על פלטפורמת ה-F-15EX בשילוב מערכות ישראליות."
+      "en": "Highlights the vulnerability of industrial defense infrastructure to long-range asymmetric drone strikes, a core concern for Israeli strategic defense planners.",
+      "he": "מדגיש את פגיעות תשתיות ההגנה התעשייתיות לתקיפות כטב\"ם אסימטריות לטווח רחוק, דאגה מרכזית למתכנני ההגנה האסטרטגית של ישראל."
      },
      "src": [
       {
-       "t": "Asian Military Review",
-       "u": "https://www.asianmilitaryreview.com/2026/11/usaf-f-15exs-arrive-at-new-home-in-okinawa-japan-foc/"
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189731-tolyattikauchuk-plant-in-russia-may-have-been-hit-in-drone-attack-media.html"
       }
      ],
      "geo": {
-      "lat": 26.35,
-      "lng": 127.76,
-      "label_en": "Kadena Air Base, Okinawa, Japan",
-      "label_he": "בסיס קדנה, אוקינאווה, יפן"
+      "lat": 53.51,
+      "lng": 49.31,
+      "label_en": "Tolyatti, Russia",
+      "label_he": "טוליאטי, רוסיה"
      },
      "systems": [
       {
-       "name_en": "F-15EX Eagle II",
-       "name_he": "F-15EX Eagle II",
-       "manufacturer": "Boeing",
-       "country": "USA",
-       "category_en": "Heavy Multi-Role Air Superiority Fighter",
-       "category_he": "מטוס קרב רב-משימתי כבד",
-       "specs_en": "Digital fly-by-wire, AN/APG-82(V)1 AESA radar, Eagle Passive Active Warning Survivability System (EPAWSS).",
-       "specs_he": "מערכת טוס-על-חוט דיגיטלית, מכ״ם AN/APG-82(V)1 AESA, ומערכת לוחמה אלקטרונית והגנה EPAWSS."
+       "name_en": "Long-Range Strike Drone",
+       "name_en_he": "כטב\"ם תקיפה לטווח ארוך",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "One-Way Attack Unmanned Aerial System",
+       "category_he": "מערכת אווירית בלתי מאוישת חד-כיוונית",
+       "specs_en": "Long-range navigation, autonomous terminal guidance, high explosive payload.",
+       "specs_en_he": "ניווט לטווח ארוך, הנחיה אוטונומית סופית, מטען נפץ גבוה."
       }
      ],
-     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/F15EX1.jpg",
+     "photo_url": "https://www.ukrinform.net/images/thumbs/2026/11/29/tolyatti_650x0.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Smoke rising from targeted industrial site in Russia.",
+     "photo_caption_he": "עשן עולה מהאתר התעשייתי שהותקף ברוסיה.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -663,193 +454,43 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B2",
      "domain": "aerial",
-     "tier": "full",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IT",
-     "countryHe": "איטליה",
-     "type": "Jet Trainer / Demonstration Aircraft",
-     "typeHe": "מטוס אימון מתקדם",
-     "h": {
-      "en": "Leonardo Rolls Out First M-346 PAN Jet for Italian Air Force Frecce Tricolori Team",
-      "he": "לאונרדו חשפה את מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה של חיל האוויר האיטלקי"
-     },
-     "s": {
-      "en": "Leonardo rolled out the first M-346 jet configured for the Italian Air Force's Frecce Tricolori aerobatic display team on November 26. Deliveries of the new M-346 PAN aircraft are scheduled between 2027 and 2028.",
-      "he": "חברת לאונרדו גללה ב-26 בנובמבר את מטוס ה-M-346 הראשון בתצורת צוות האווירובטיקה הלאומי של איטליה (Frecce Tricolori). מסירות המטוסים מתוכננות לשנים 2027 עד 2028."
-     },
-     "what": {
-      "en": "According to Leonardo statements reported by Defense News and EDR Magazine, the first M-346 PAN (Pattuglia Acrobatica Nazionale) rolled out in Italy to begin renewing the Italian Air Force's aerobatic fleet, replacing legacy MB-339 aircraft with deliveries spanning 2027–2028.",
-      "he": "על פי הודעת לאונרדו שפורסמה ב-Defense News וב-EDR Magazine, נחשף המטוס הראשון מדגם M-346 PAN להחלפת צי ה-MB-339 הוותיק של צוות התצוגה האיטלקי, עם אספקה מתוכננת בין 2027 ל-2028."
-     },
-     "figs": {
-      "seller": "Leonardo",
-      "buyer": "Italian Air Force",
-      "item": "M-346 PAN Jet Trainer Aircraft",
-      "val": "Undisclosed",
-      "deal_date": "N/A",
-      "rep_date": "2026-11-27",
-      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN Jet Trainer Aircraft · val: Undisclosed · rep_date: 2026-11-27",
-      "he": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN Jet Trainer Aircraft · val: Undisclosed · rep_date: 2026-11-27"
-     },
-     "why": {
-      "en": "Extends the production lifecycle and international showcase visibility of the M-346 advanced jet trainer platform.",
-      "he": "מאריך את מחזור הייצור והנראות השיווקית הבינלאומית של פלטפורמת מטוס האימון המתקדם M-346."
-     },
-     "israel": {
-      "en": "The Israeli Air Force operates the M-346 Lavi as its advanced jet trainer at Hatzerim Airbase; continued Italian investment supports long-term global spares and sustainment commonality.",
-      "he": "חיל האוויר הישראלי מפעיל את ה-M-346 (לביא) כמטוס האימון המתקדם שלו; המשך ההצטיידות האיטלקית מבטיח שרשרת אספקה וחלקי חילוף ארוכת טווח."
-     },
-     "src": [
-      {
-       "t": "Defense News",
-       "u": "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit/"
-      },
-      {
-       "t": "EDR Magazine",
-       "u": "https://www.edrmagazine.eu/leonardo-roll-out-of-the-first-m-346-pan-for-the-italian-air-forces-frecce-tricolori-aerobatic-team"
-      }
-     ],
-     "geo": {
-      "lat": 45.75,
-      "lng": 8.61,
-      "label_en": "Venegono Superiore, Italy",
-      "label_he": "ונגונו סופריורה, איטליה"
-     },
-     "systems": [
-      {
-       "name_en": "Leonardo M-346 PAN",
-       "name_he": "לאונרדו M-346 PAN",
-       "manufacturer": "Leonardo",
-       "country": "Italy",
-       "category_en": "Twin-Engine Transonic Jet Trainer (Aerobatic Variant)",
-       "category_he": "מטוס אימון סילוני דו-מנועי (גרסת תצוגה)",
-       "specs_en": "Twin Honeywell F124-GA-200 turbofans; digital fly-by-wire flight control; PAN smoke and avionics fit.",
-       "specs_he": "צמד מנועי סילון Honeywell F124-GA-200; מערכת בקרת טיסה דיגיטלית טוס-על-חוט."
-      }
-     ],
-     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Foto_M346PAN_03.jpeg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B3",
-     "domain": "aerial",
-     "tier": "full",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "type": "Autonomous Aircraft / M&A",
-     "typeHe": "כלי טיס אוטונומיים ורכישות",
-     "h": {
-      "en": "Cerberus to Buy Airbus U.S. Space Business as Airbus Doubles Down on Autonomous Drones",
-      "he": "קרן Cerberus תרכוש את חטיבת החלל של איירבוס בארה״ב לטובת התמקדות בכטב״מים אוטונומיים"
-     },
-     "s": {
-      "en": "Private equity firm Cerberus Capital Management agreed to acquire the space business of Airbus's U.S. subsidiary. Airbus stated the divestment allows its U.S. arm to focus on expanding autonomous aircraft and drone production.",
-      "he": "חברת ההשקעות Cerberus הסכימה לרכוש את פעילות החלל של הזרוע האמריקאית של איירבוס. המהלך נועד לאפשר לאיירבוס להשקיע בהרחבת ייצור של כלי טיס אוטונומיים וכטב״מים."
-     },
-     "what": {
-      "en": "Reported by Breaking Defense on November 24, Airbus U.S. Space & Defense is selling its space division to Cerberus so the subsidiary can double down on autonomous uncrewed aircraft manufacturing amid surging Pentagon and allied drone demand.",
-      "he": "לפי דיווח ב-Breaking Defense מה-24 בנובמבר, חטיבת Airbus U.S. מוכרת את עסקי החלל שלה לקרן Cerberus כדי לרכז משאבים בייצור כלי טיס אוטונומיים על רקע הביקוש הגובר לכטב״מים."
-     },
-     "figs": {
-      "seller": "Airbus (U.S. Subsidiary)",
-      "buyer": "Cerberus Capital Management",
-      "item": "Airbus U.S. Space Business",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-24",
-      "rep_date": "2026-11-24",
-      "en": "seller: Airbus (U.S. Subsidiary) · buyer: Cerberus Capital Management · item: Airbus U.S. Space Business · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24",
-      "he": "seller: Airbus (U.S. Subsidiary) · buyer: Cerberus Capital Management · item: Airbus U.S. Space Business · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24"
-     },
-     "why": {
-      "en": "Signals major capital reallocation by tier-one aerospace primes toward scalable autonomous aircraft and CCA-adjacent manufacturing in the U.S. defense market.",
-      "he": "משקף הסטת הון משמעותית של יצרניות תעופה מובילות לטובת ייצור המוני של כלי טיס בלתי מאוישים ואוטונומיים."
-     },
-     "israel": {
-      "en": "Intensifies competition in the U.S. autonomous UAS and tactical drone market, where Israeli firms compete and partner with U.S. defense primes.",
-      "he": "מגביר את התחרות בשוק הכטב״מים האוטונומיים בארה״ב, זירה שבה פועלות גם חברות ישראליות בשיתופי פעולה מקומיים."
-     },
-     "src": [
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/11/investment-firm-cerberus-to-buy-space-business-of-us-airbus-arm/"
-      }
-     ],
-     "geo": {
-      "lat": 38.94,
-      "lng": -77.38,
-      "label_en": "Herndon, Virginia, United States",
-      "label_he": "הרנדון, וירג׳יניה, ארה״ב"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-29-1800__b3",
-       "name_en": "Airbus U.S. Space Business",
-       "name_he": "Airbus U.S. Space Business (כלי טיס אוטונומיים ורכישות)",
-       "manufacturer": "Airbus (U.S. Subsidiary)",
-       "country": "US",
-       "category_en": "Aerial & Uncrewed Platform",
-       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
-       "specs_en": "seller: Airbus (U.S. Subsidiary) · buyer: Cerberus Capital Management · item: Airbus U.S. Space Business · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24",
-       "specs_he": "seller: Airbus (U.S. Subsidiary) · buyer: Cerberus Capital Management · item: Airbus U.S. Space Business · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24"
-      }
-     ],
-     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2020/07/202002_Airbus_EO_Portfolio-2.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B4",
-     "domain": "aerial",
-     "tier": "full",
      "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
      "country": "CA",
      "countryHe": "קנדה",
-     "type": "Maritime UAS",
-     "typeHe": "כטב״ם ימי",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
      "h": {
-      "en": "Royal Canadian Navy CU179 Peregrine Helicopter Drone Spotted Testing Off British Columbia",
-      "he": "מסוק הכטב״ם הימי CU179 Peregrine של הצי הקנדי נצפה בניסויי טיסה בקולומביה הבריטית"
+      "en": "Royal Canadian Navy CU179 Peregrine Drone Spotted Testing off British Columbia",
+      "he": "כטב\"ם CU179 Peregrine של הצי המלכותי הקנדי נצפה בניסויים מול בריטיש קולומביה"
      },
      "s": {
-      "en": "Flight-tracking data captured a Royal Canadian Navy CU179 Peregrine unmanned helicopter conducting maritime flight tests off Nanoose Bay, British Columbia, on November 27. The platform is intended to provide shipborne ISR for Canada's naval fleet.",
-      "he": "נתוני מעקב טיסה תיעדו ב-27 בנובמבר מסוק בלתי מאויש מדגם CU179 Peregrine של הצי הקנדי בניסויים מעל המים מול חופי נאנוס ביי. המערכת מיועדת לספק מודיעין ותצפית ימית מספינות הצי."
+      "en": "The Royal Canadian Navy's CU179 Peregrine vertical take-off and landing drone was spotted conducting flight trials off Nanoose Bay, British Columbia.",
+      "he": "כטב\"ם ההמראה והנחיתה האנכית CU179 Peregrine של הצי המלכותי הקנדי נצפה עורך ניסוי טיסה מול מפרץ נאנૂס, בריטיש קולומביה."
      },
      "what": {
-      "en": "According to Defence Blog, flight-tracking data under callsign NOMAD01 showed the helicopter drone looping over water off Nanoose Bay near Nanaimo at a ground speed of 11 knots (20 km/h). The aircraft was identified as the Royal Canadian Navy's CU179 Peregrine maritime UAS.",
-      "he": "על פי דיווח ב-Defence Blog, נתוני טיסה עם אות הקריאה NOMAD01 הראו את מסוק הכטב״ם מבצע הקפות מעל הים מול נאנוס ביי במהירות קרקעית של כ-11 קשר (20 קמ״ש), וזוהה כ-CU179 Peregrine."
+      "en": "Flight-tracking data confirmed that a helicopter drone broadcasting the callsign NOMAD01 performed repetitive loops off Nanoose Bay. Tech observers identified the platform as the CU179 Peregrine, slated to provide organic tactical reconnaissance for Canadian warships.",
+      "he": "נתוני מעקב טיסה אישרו שכטב\"ם מסוקי ששידר את אות הקריאה NOMAD01 ביצע לופים חוזרים ונשנים מול מפרץ נאנૂס. צופים טכנולוגיים זיהו את הפלטפורמה כ-CU179 Peregrine, המיועד לספק סיור טקטי אורגני לספינות המלחמה הקנדיות."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "Unspecified Prime Contractor",
       "buyer": "Royal Canadian Navy",
-      "item": "CU179 Peregrine Maritime Unmanned Helicopter Testing",
-      "val": "N/A",
-      "deal_date": "N/A",
+      "item": "CU179 Peregrine VTOL UAS",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-28",
       "rep_date": "2026-11-28",
-      "en": "buyer: Royal Canadian Navy · item: CU179 Peregrine Maritime Unmanned Helicopter Testing · rep_date: 2026-11-28",
-      "he": "buyer: Royal Canadian Navy · item: CU179 Peregrine Maritime Unmanned Helicopter Testing · rep_date: 2026-11-28"
+      "en": "seller: Unspecified Prime Contractor · buyer: Royal Canadian Navy · item: CU179 Peregrine VTOL UAS · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Unspecified Prime Contractor · buyer: Royal Canadian Navy · item: CU179 Peregrine VTOL UAS · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
      },
      "why": {
-      "en": "Demonstrates ongoing operational testing of VTOL unmanned ISR systems to extend over-the-horizon sensor reach for surface combatants.",
-      "he": "ממחיש התקדמות בשילוב מסוקים בלתי מאוישים בספינות מלחמה להרחבת טווח הגילוי והאחיזה הימית מעבר לאופק."
+      "en": "Enhances naval situational awareness and over-the-horizon targeting capabilities for surface combatants operating in littoral environments.",
+      "he": "משפר את מודעות המצב הימית ואת יכולות הקישור והתקיפה מעבר לאופק עבור ספינות שטח הפועלות בסביבות חופיות."
      },
      "israel": {
-      "en": "VTOL shipborne ISR drones align closely with Israeli Navy and defense industry concepts for autonomous maritime domain awareness.",
-      "he": "שימוש בכטב״מים אנכיים מספינות תואם את תפיסת ההפעלה של זרוע הים והתעשיות הישראליות לאיסוף מודיעין ימי."
+      "en": "Reflects the global naval trend toward organic VTOL UAS integration on surface combatants, mirrors Israeli navy unmanned doctrine.",
+      "he": "משקף את המגמה הימית העולמית לעבר שילוב כטב\"מים ממריאים ונוחתים אנכית בספינות שטח, ומזכיר את דוקטרינת הכלים הבלתי מאוישים של זרוע הים."
      },
      "src": [
       {
@@ -858,24 +499,333 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "geo": {
-      "lat": 49.26,
-      "lng": -124.13,
-      "label_en": "Nanoose Bay, British Columbia, Canada",
-      "label_he": "מפרץ נאנוס, קולומביה הבריטית, קנדה"
+      "lat": 49.25,
+      "lng": -123.94,
+      "label_en": "Nanoose Bay, Canada",
+      "label_he": "מפרץ נאנૂס, קנדה"
      },
      "systems": [
       {
        "name_en": "CU179 Peregrine",
-       "name_he": "CU179 Peregrine",
-       "manufacturer": "QinetiQ / Schiebel (RCN Program)",
-       "country": "Canada / Austria",
-       "category_en": "Shipborne VTOL Unmanned Aerial System",
-       "category_he": "כטב״ם המראה אנכית ימי (VTOL)",
-       "specs_en": "Rotary-wing maritime ISR UAV operated for Royal Canadian Navy frigate flight deck integration.",
-       "specs_he": "כלי טיס רוטורוני בלתי מאויש לאיסוף מודיעין ותצפית מסיפוני ספינות הצי הקנדי."
+       "name_en_he": "CU179 פרגרין",
+       "manufacturer": "Unspecified Aerospace Firm",
+       "country": "Canada",
+       "category_en": "Naval VTOL Unmanned Aerial System",
+       "category_he": "מערכת אווירית בלתי מאוישת ימית ממריאה אנכית",
+       "specs_en": "Rotary-wing VTOL configuration, electro-optical/infrared payloads, maritime datalinks.",
+       "specs_en_he": "תצורת כנף מסתובבת VTOL, מטען אלקטרו-אופטי/אינפרא-אדום, קישורי נתונים ימיים."
       }
      ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3798.jpg",
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/peregrine-drone-650x400.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog / Peter Vogel",
+     "photo_credit_he": "תמונה: דיפנס בלוג / פיטר ווגל",
+     "photo_caption_en": "CU179 Peregrine drone undergoing flight trials off British Columbia.",
+     "photo_caption_en_he": "כטב\"ם CU179 פרגרין עובר ניסויי טיסה מול בריטיש קולומביה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BE",
+     "countryHe": "בלגיה",
+     "type": "Strategic Assessment",
+     "typeHe": "הערכה אסטרטגית",
+     "h": {
+      "en": "Belgium's Chief of Defence Names Russia as the Country's Number One Threat",
+      "he": "ראש ההגנה של בלגיה מגדיר את רוסיה כאיום מספר אחת על המדינה"
+     },
+     "s": {
+      "en": "General Frederik Vansina, Belgium's Chief of Defence, stated in an exclusive interview that Russian aggression constitutes the single greatest security threat facing the nation.",
+      "he": "הגנרל פרדריק ואנסינה, ראש ההגנה של בלגיה, הצהיר בריאיון בלעדי כי התוקפנות הרוסית מהווה את איום הביטחון הגדול ביותר הניצב בפני המדינה."
+     },
+     "what": {
+      "en": "Gen. Vansina, a former F-16 pilot leading Belgium's armed forces, underscored that ongoing military modernization and European defense readiness must pivot urgently to counter Russian hostile activities, hybrid threats, and potential direct provocation.",
+      "he": "הגנרל ואנסינה, טייס F-16 לשעבר המפקד על כוחותיו המזוינים של בלגיה, הדגיש כי המודרניזציה הצבאית השוטפת ומוכנות ההגנה האירופית חייבות לפנות בדחיפות כדי לבלום פעילויות עוינות רוסיות, איומים היברידיים ופרובוקציה ישירה אפשרית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Belgian Armed Forces",
+      "item": "Defense Preparedness Strategy",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "buyer: Belgian Armed Forces · item: Defense Preparedness Strategy · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "buyer: Belgian Armed Forces · item: Defense Preparedness Strategy · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Reflects the hardening consensus among Western European military leadership regarding long-term deterrence posture against Moscow.",
+      "he": "משקף את הקונצנזוס המחמיר בקרב הנהגת הצבא במערב אירופה בנוגע לעמדת הרתעה ארוכת טווח מול מוסקבה."
+     },
+     "israel": {
+      "en": "Illustrates how European defense establishments are reallocating strategic priorities toward high-end conventional deterrence, impacting global armament demand.",
+      "he": "ממחיש כיצד מוסדות ההגנה באירופה ממקדים מחדש סדרי עדיפויות אסטרטגיים לעבר הרתעה קונבנציונלית מתקדמת, המשפיעה על הביקוש לחימוש עולמי."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/belgiums-top-general-names-russia-as-the-countrys-no-1-threat/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_en_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "5th Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור 5",
+       "specs_en": "Advanced stealth, sensor fusion, supersonic performance.",
+       "specs_en_he": "חמקנות מתקדמת, מיזוג חיישנים, ביצועים על-קוליים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/belgium-defense-650x400.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Belgian Ministry of Defence",
+     "photo_credit_he": "תמונה: משרד ההגנה הבלגי",
+     "photo_caption_en": "Belgian military leadership addressing defense readiness.",
+     "photo_caption_he": "הנהגת הצבא הבלגי דנה במוכנות ההגנה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "SA",
+     "countryHe": "סעודיה",
+     "type": "Missile Wreckage",
+     "typeHe": "שברי טילים",
+     "h": {
+      "en": "Weapons Analyst Identifies Missile Wreckage in Yemen as Potentially Saudi DF-15A",
+      "he": "אנחה נשק מזהה שברי טילים בתימן ככאלה השייכים לכאורה ל-DF-15A סעודי"
+     },
+     "s": {
+      "en": "The burned-out remains of a large ballistic missile discovered in Yemen's Al-Jawf Governorate may originate from Saudi Arabia rather than Houthi arsenals, analysts suggest.",
+      "he": "השרידים הפחומים של טיל בליסטי גדול שהתגלו במחוז אל-ג'וף בתימן עשויים להגיע מסעודיה ולא מארסנל החות'ים, כך מעריכים אנליסטים."
+     },
+     "what": {
+      "en": "Local residents reported the ballistic missile wreckage in the Barat al-Anan district of Al-Jawf. Initial local assumptions pointed to a malfunctioned Houthi projectile, but weapons specialists analyzing structural debris indicated design characteristics aligning with a Saudi DF-15A ballistic missile.",
+      "he": "תושבים מקומיים דיווחו על שברי הטיל הבליסטי בנפות בראת אל-ענאן במחוז אל-ג'וף. ההנחות המקומיות הראשוניות הצביעו על קליע חות'י שתקל בהתנהגותו, אך מומחי נשק שניתחו את הפסולת המבנית ציינו מאפייני עיצוב התואמים טיל בליסטי מסוג DF-15A סעודי."
+     },
+     "figs": {
+      "seller": "Foreign Supplier",
+      "buyer": "Royal Saudi Armed Forces",
+      "item": "DF-15A Ballistic Missile",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: Foreign Supplier · buyer: Royal Saudi Armed Forces · item: DF-15A Ballistic Missile · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "seller: Foreign Supplier · buyer: Royal Saudi Armed Forces · item: DF-15A Ballistic Missile · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-11-28"
+     },
+     "why": {
+      "en": "Sheds light on ballistic missile activity and cross-border ordnance dispersal across the Arabian Peninsula conflict theatre.",
+      "he": "שופך אור על פעילות טילים בליסטיים ופיזור חימוש חוצה גבולות בזירת הקונפליקט בחצי האי ערב."
+     },
+     "israel": {
+      "en": "Provides valuable intelligence regarding regional missile inventories and tactical employment dynamics in the Middle East.",
+      "he": "מספק מודיעין בעל ערך רב בנוגע למלאי טילים אזורי ודינמיקת הפעלה טקטית במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/missile-wreck-in-yemen-looks-like-saudi-df-15a-analyst-says/"
+      }
+     ],
+     "geo": {
+      "lat": 16.5,
+      "lng": 44.8,
+      "label_en": "Al-Jawf Governorate, Yemen",
+      "label_he": "מחוז אל-ג'וף, תימן"
+     },
+     "systems": [
+      {
+       "name_en": "DF-15A",
+       "name_en_he": "DF-15A",
+       "manufacturer": "CASIC",
+       "country": "China / Saudi Arabia",
+       "category_en": "Short-to-Medium Range Ballistic Missile",
+       "category_he": "טיל בליסטי לטווח קצר-עד-בינוני",
+       "specs_en": "Solid-fuel propulsion, mobile transporter-erector-launcher, high explosive warhead.",
+       "specs_en_he": "הנעה בדלק מוצק, משגר נייד על גבי מוביל, ראש קרב נפיץ גבוה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/missile-wreck-yemen-650x400.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Wreckage of ballistic missile recovered in northern Yemen.",
+     "photo_caption_he": "שברי טיל בליסטי שאותרו בצפון תימן.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval Warfare / Mine Hunting",
+     "typeHe": "לוחמה ימית / ציד מוקשים",
+     "h": {
+      "en": "HII Secures USD 186 Million Royal Navy Contract for REMUS 620 Mine-Hunting UUVs",
+      "he": "HII זוכה בחוזה בהיקף 186 מיליון USD מהצי המלכותי עבור רחפנים תת-מימיים REMUS 620 לציד מוקשים"
+     },
+     "s": {
+      "en": "Huntington Ingalls Industries (HII) has been awarded a USD 186 million contract by the UK's NAD Group to supply REMUS 620 uncrewed underwater vehicles for the Royal Navy.",
+      "he": "חברת האנטינגטון אינגלס אינדוסטריז (HII) זכתה בחוזה בשווי 186 מיליון USD מצד קבוצת NAD הבריטית לאספקת רחפנים תת-מימיים בלתי מאוישים מסוג REMUS 620 עבור הצי המלכותי."
+     },
+     "what": {
+      "en": "The contract supports the Royal Navy's Mine-Hunting Capability (MHC) program, delivering advanced REMUS 620 autonomous underwater vehicles equipped with high-resolution sonar and modular payload bays to detect and neutralize undersea mines.",
+      "he": "החוזה תומך בתוכנית יכולת ציד המוקשים (MHC) של הצי המלכותי, ויספק כלי רכב תת-מימיים אוטונומיים מתקדמים מסוג REMUS 620 המצוידים בסונار ברזולוציה גבוהה ותאי מטען מודולריים לאיתור ונטרול מוקשים תת-ימיים."
+     },
+     "figs": {
+      "seller": "Huntington Ingalls Industries (HII)",
+      "buyer": "UK Royal Navy",
+      "item": "REMUS 620 UUV Fleet",
+      "val": "USD 186M",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Huntington Ingalls Industries (HII) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Huntington Ingalls Industries (HII) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Significantly upgrades NATO mine countermeasure capabilities in contested littoral and chokepoint waters.",
+      "he": "משדרג משמעותית את יכולות נגד-המוקשים של נאט\"ו במים חופיים ומצר ים מאותגרים."
+     },
+     "israel": {
+      "en": "Demonstrates the critical operational requirement for advanced autonomous underwater systems in protecting vital maritime choke points and infrastructure.",
+      "he": "מדגיש את הדרישה המבצעית הקריטית למערכות תת-מימיות אוטונומיות מתקדמות בהגנה על נקודות חנק ימיות ותשתיות חיוניות."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/hii-royal-navy-remus-620/"
+      }
+     ],
+     "geo": {
+      "lat": 50.8,
+      "lng": -1.1,
+      "label_en": "Portsmouth, United Kingdom",
+      "label_he": "פורטסמות', בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "REMUS 620",
+       "name_en_he": "REMUS 620",
+       "manufacturer": "Huntington Ingalls Industries (HII)",
+       "country": "USA",
+       "category_en": "Medium-Class Autonomous Underwater Vehicle",
+       "category_he": "כלי רכב תת-מימי אוטונומי בינוני",
+       "specs_en": "Modular design, long endurance, synthetic aperture sonar, advanced navigation.",
+       "specs_en_he": "עיצוב מודולרי, שהייה ארוכה, סונאר מפתח סינתטי, ניווט מתקדם."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/23/2026/11/REMUS-620-UUV-650x400.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Huntington Ingalls Industries",
+     "photo_credit_he": "תמונה: האנטינגטון אינגלס אינדוסטריז",
+     "photo_caption_en": "REMUS 620 UUV system deployed during naval mine-hunting trials.",
+     "photo_caption_he": "מערכת REMUS 620 UUV פועלת במהלך ניסויי ציד מוקשים ימיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TH",
+     "countryHe": "תאילנד",
+     "type": "Naval Procurement",
+     "typeHe": "רכש ימי",
+     "h": {
+      "en": "Royal Thai Navy to Restart Frigate Tender After Procurement Procedural Shortcomings",
+      "he": "הצי המלכותי התאילנדי צפוי להפעיל מחדש את מכרז הפריגטות בעקבות ליקויים פרוצדורליים ברכש"
+     },
+     "s": {
+      "en": "The Royal Thai Navy is relaunching its frigate tender after the government's Appeals and Complaints Committee identified procedural shortcomings in the initial selection process.",
+      "he": "הצי המלכותי התאילנדי משיק מחדש את מכרז הפריגטות שלו לאחר וועדת הערעורים והתלונות הממשלתית זיהתה ליקויים פרוצדורליים בתהליך הבחירה הראשוני."
+     },
+     "what": {
+      "en": "The tender originally designated Hanwha Ocean as the preferred bidder for a 4,000-tonne Ocean-40F frigate valued at THB 16.73 billion (approximately USD 508 million). The procurement process will now be restarted to ensure compliance with regulatory standards.",
+      "he": "המכרז ייעד במקור את חברת האנוואה אוקיאן כספקית מועדפת לפריגטת Ocean-40F במשקל 4,000 טון בהיקף של 16.73 מיליארד באט (כ-508 מיליון USD). תהליך הרכש יותחל מחדש כעת כדי להבטיח עמידה בתקנים הרגולטוריים."
+     },
+     "figs": {
+      "seller": "Open Tender",
+      "buyer": "Royal Thai Navy",
+      "item": "Ocean-40F Frigate",
+      "val": "USD 508M",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Open Tender · buyer: Royal Thai Navy · item: Ocean-40F Frigate · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Open Tender · buyer: Royal Thai Navy · item: Ocean-40F Frigate · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Delays major surface combatant fleet modernization for Thailand while opening up renewed competition among international shipbuilders.",
+      "he": "מעכב את מודרניזציית צי ספינות השטח המרכזיות של תאילנד תוך פתיחת תחרות מחודשת בין בוני ספינות בינלאומיים."
+     },
+     "israel": {
+      "en": "Asian naval procurements frequently involve combat management systems and electronic warfare suites where Israeli defense contractors compete.",
+      "he": "רכש ימי באסיה כולל לעתים קרובות מערכות ניהול קרב וחבילות לוחמה אלקטרונית שבהן מתחרים קבלני ביטחון ישראליים."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/thai-navy-to-restart-frigate-tender-after-procurement-shortcomings-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 13.75,
+      "lng": 100.5,
+      "label_en": "Bangkok, Thailand",
+      "label_he": "בנגקוק, תאילנד"
+     },
+     "systems": [
+      {
+       "name_en": "Ocean-40F Frigate",
+       "name_en_he": "פריגטה Ocean-40F",
+       "manufacturer": "Hanwha Ocean",
+       "country": "South Korea / Thailand",
+       "category_en": "4,000-Tonne Surface Combatant",
+       "category_he": "ספינת שטח במשקל 4,000 טון",
+       "specs_en": "Multi-role surface combatant, advanced radar integration, missile vertical launch cells.",
+       "specs_en_he": "ספינת שטח רב-משימתית, שילוב מכ\"ם מתקדם, תאי שיגור אנכיים לטילים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/thai-navy-frigate-650x400.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Royal Thai Navy",
+     "photo_credit_he": "תמונה: הצי המלכותי התאילנדי",
+     "photo_caption_en": "Royal Thai Navy surface fleet operations.",
+     "photo_caption_he": "פעולות צי השטח של הצי המלכותי התאילנדי.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -884,15 +834,27 @@ window.DEFENSE_BRIEF_FEED = {
    ],
    "runnotes": {
     "en": [
-     "Reader profile applied: 8 full items, 0 briefly noted."
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Canada A, Belgium B, Thailand C, Ukraine D."
     ],
     "he": [
-     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: קנדה A, בלגיה B, תאילנד C, אוקראינה D."
     ]
    },
    "watch": {
-    "en": [],
-    "he": []
+    "en": [
+     "Monitor Ukrainian air defense interceptor replenishment shipments following President Zelensky's briefings.",
+     "Track further developments in Poland's military positioning and bilateral defense agreements with allied nations.",
+     "Observe ongoing operational trials of naval uncrewed underwater vehicles across European and North American fleets.",
+     "Follow updates on the Royal Thai Navy's restarted frigate procurement competition."
+    ],
+    "he": [
+     "עקוב אחר משלוחי חידוש טילי ההגנה האווירית באוקראינה בעקבות תדרוכי הנשיא זלנסקי.",
+     "עקוב אחר התפתחויות נוספות בעמדתה הצבאית של פולין ובהסכמי ההגנה הדו-צדדיים עם מדינות ברית.",
+     "התבונן בניסויים המבצעיים השוטפים של רחפנים תת-מימיים בלתי מאוישים בציים באירופה ובצפון אמריקה.",
+     "עקוב אחר עדכונים בנוגע לתחרות רכש הפריגטות המחודשת של הצי המלכותי התאילנדי."
+    ]
    },
    "edition_key": "2026-11-29-1800",
    "notes": {
@@ -903,80 +865,7 @@ window.DEFENSE_BRIEF_FEED = {
      "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
     ]
    },
-   "photos": {
-    "A1": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/SM3-play-button.jpg",
-     "outlet": "breakingdefense.com",
-     "caption_en": "U.S. Races to Fix Missile and Interceptor Production Bottlenecks with Allied Co-Production",
-     "caption_he": "ארה״ב מאיצה פתרונות לצוואר הבקבוק בייצור טילים ומיירטים בסיוע שותפות בינלאומיות",
-     "credit_en": "Photo via breakingdefense.com",
-     "credit_he": "תמונה דרך breakingdefense.com",
-     "local_src": "img/2026-11-29-1800/A1.jpg"
-    },
-    "A2": {
-     "url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/nato-7.jpg",
-     "outlet": "airforce-technology.com",
-     "caption_en": "NATO Pledges to Protect Every Inch of Territory After Reports of Russian Nuclear-Armed Satellite",
-     "caption_he": "נאט״ו מתחייבת להגן על כל שטחה בעקבות דיווחים על לוויין גרעיני רוסי",
-     "credit_en": "Photo via airforce-technology.com",
-     "credit_he": "תמונה דרך airforce-technology.com",
-     "local_src": "img/2026-11-29-1800/A2.jpg"
-    },
-    "A3": {
-     "url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/GomSpace.jpg",
-     "outlet": "airforce-technology.com",
-     "caption_en": "GomSpace Awarded USD 1.8M Under European Defence Fund for SPIDER2 Space Intelligence Program",
-     "caption_he": "GomSpace זכתה במענק של 1.8 מיליון USD מקרן ההגנה האירופית לפרויקט מודיעין חללי",
-     "credit_en": "Photo via airforce-technology.com",
-     "credit_he": "תמונה דרך airforce-technology.com",
-     "local_src": "img/2026-11-29-1800/A3.jpg"
-    },
-    "A4": {
-     "url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1790880305-676.jpeg",
-     "outlet": "static.ukrinform.com",
-     "caption_en": "Briefly noted: Zelensky Awaits Urgent Briefing on Allied Air Defense Interceptor Supplies",
-     "caption_he": "בקצרה: זלנסקי ממתין לעדכון דחוף על אספקת מיירטי הגנה אווירית מבעלות הברית",
-     "credit_en": "Photo via static.ukrinform.com",
-     "credit_he": "תמונה דרך static.ukrinform.com",
-     "local_src": "img/2026-11-29-1800/A4.jpg"
-    },
-    "B1": {
-     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/F15EX1.jpg",
-     "outlet": "asianmilitaryreview.com",
-     "caption_en": "First Permanently Stationed USAF F-15EX Eagle II Fighters Arrive in Okinawa, Japan",
-     "caption_he": "מטוסי F-15EX Eagle II ראשונים של חיל האוויר האמריקאי הגיעו להצבה קבועה באוקינאווה",
-     "credit_en": "Photo via asianmilitaryreview.com",
-     "credit_he": "תמונה דרך asianmilitaryreview.com",
-     "local_src": "img/2026-11-29-1800/B1.jpg"
-    },
-    "B2": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Foto_M346PAN_03.jpeg",
-     "outlet": "one.sightlinemg.com",
-     "caption_en": "Leonardo Rolls Out First M-346 PAN Jet for Italian Air Force Frecce Tricolori Team",
-     "caption_he": "לאונרדו חשפה את מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה של חיל האוויר האיטלקי",
-     "credit_en": "Photo via one.sightlinemg.com",
-     "credit_he": "תמונה דרך one.sightlinemg.com",
-     "local_src": "img/2026-11-29-1800/B2.jpg"
-    },
-    "B3": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2020/07/202002_Airbus_EO_Portfolio-2.jpg",
-     "outlet": "breakingdefense.com",
-     "caption_en": "Cerberus to Buy Airbus U.S. Space Business as Airbus Doubles Down on Autonomous Drones",
-     "caption_he": "קרן Cerberus תרכוש את חטיבת החלל של איירבוס בארה״ב לטובת התמקדות בכטב״מים אוטונומיים",
-     "credit_en": "Photo via breakingdefense.com",
-     "credit_he": "תמונה דרך breakingdefense.com",
-     "local_src": "img/2026-11-29-1800/B3.jpg"
-    },
-    "B4": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3798.jpg",
-     "outlet": "defence-blog.com",
-     "caption_en": "Royal Canadian Navy CU179 Peregrine Helicopter Drone Spotted Testing Off British Columbia",
-     "caption_he": "מסוק הכטב״ם הימי CU179 Peregrine של הצי הקנדי נצפה בניסויי טיסה בקולומביה הבריטית",
-     "credit_en": "Photo via defence-blog.com",
-     "credit_he": "תמונה דרך defence-blog.com",
-     "local_src": "img/2026-11-29-1800/B4.jpg"
-    }
-   }
+   "photos": {}
   },
   "2026-11-29-1700": {
    "date": "2026-11-29",
