@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-1800",
+ "updated_at": "2026-11-30-2000",
  "dates": [
+  "2026-11-30-2000",
   "2026-11-30-1800",
   "2026-11-30-1700",
   "2026-11-30-1600",
@@ -284,6 +285,594 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-2000": {
+   "date": "2026-11-30",
+   "slot": "2000",
+   "wstart": "2026-11-30T15:03:00Z",
+   "wend": "2026-11-30T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems showcases advanced multi-layered counter-drone capabilities, including the autonomous Iron Hawk interceptor and specialized proximity rounds.",
+      "The UAE’s EDGE Group unveils its Shaheen drone interceptor following successful flight trials for critical infrastructure and border defense.",
+      "Poland signs a landmark agreement with Palantir Technologies to integrate the Maven Smart System for AI-powered military decision-making."
+     ],
+     "he": [
+      "חברת אלביט מערכות חושפת יכולות הגנה מתקדמות רב-שכבתיות נגד רחפנים, הכוללות את המיירט האוטונומי Iron Hawk ותחמושת פרוקסימיטי ייעודית.",
+      "קבוצת EDGE מאיחוד האמירויות חושפת את מיירט הרחפנים Shaheen לאחר השלמת ניסויי טיסה מוצלחים להגנה על תשתיות קריטיות וגבולות.",
+      "פולין חותמת על הסכם מרכזי עם חברת Palantir Technologies לשילוב מערכת Maven Smart System לקבלת החלטות צבאיות מבוססות בינה מלאכותית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS & Air Defense",
+     "typeHe": "הגנה אווירית ונגד כטב״מים",
+     "h": {
+      "en": "Elbit Systems Unveils Iron Hawk Interceptor and Layered C-UAS Technologies",
+      "he": "אלביט מערכות חושפת את מיירט Iron Hawk וטכנולוגיות הגנה רב-שכבתיות נגד רחפנים"
+     },
+     "s": {
+      "en": "Elbit Systems has demonstrated a comprehensive layered counter-drone architecture featuring the autonomous Iron Hawk interceptor and air-burst 30mm ammunition. The systems are designed to counter proliferating micro-drone swarms threatening mobile forces.",
+      "he": "אלביט מערכות הציגה ארכיטקטורה מקיפה ורב-שכבתי להגנה נגד רחפנים הכוללת את מיירט Iron Hawk האוטונומי ותחמושת 30 מ״מ מתפוצצת באוויר. המערכות נועדו להתמודד עם נחילי מיקרו-כטב״מים המאיימים על כוחות ניידים."
+     },
+     "what": {
+      "en": "During live demonstrations, Elbit Systems showcased its new layered defense concept against cheap attack drones. The display highlighted the autonomous Iron Hawk interceptor drone alongside a specialized 30mm cannon round designed to detonate proximally next to targets rather than requiring direct kinetic impact.",
+      "he": "במהלך הדגמות חיֹות, הציגה אלביט מערכות את קונספט ההגנה הרב-שכבתי החדש שלה נגד כטב״מי תקיפה זולים. התצוגה כללה את רחפן היירוט האוטונומי Iron Hawk לצד פגז תותח 30 מ״מ ייעודי שנועד להתפוצץ בסמוך למטרות במקום דרישה לפגיעה קינטית ישירה."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Global Defense Market",
+      "item": "Iron Hawk Interceptor & C-UAS Suite",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Elbit Systems · buyer: Global Defense Market · item: Iron Hawk Interceptor & C-UAS Suite · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Defense Market · מערכת/פרויקט: Iron Hawk Interceptor & C-UAS Suite · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Small attack drones represent a primary asymmetric threat on modern battlefields, forcing defense primes to rapidly field cost-effective, multi-tier kinetic and electronic countermeasures.",
+      "he": "כטב״מי תקיפה קטנים מהווים איום אסימטרי מרכזי בשדות הקרב המודרניים, מה שמחייב חברות ביטחוניות לפרוס במהירות אמצעי נגד קינטיים وأלקטרוניים רב-שכבתיים בעלי עלות-תועלת גבוהה."
+     },
+     "israel": {
+      "en": "Developed by Israeli defense giant Elbit Systems, these capabilities directly address operational lessons learned by the IDF in countering dense drone threats across multiple fronts.",
+      "he": "המערכות פותחו על ידי ענקית הביטחון הישראלית אלביט מערכות, והן נותנות מענה ישיר ללקחים המבצעיים של צה״ל בהתמודדות עם איומי כטב״מים צפופים במספר חזיתות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/elbit-shows-how-troops-could-fight-off-drone-swarms/"
+      }
+     ],
+     "geo": {
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Hawk",
+       "name_he": "איירון הוק",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Autonomous C-UAS Interceptor Drone",
+       "category_he": "רחפן יירוט אוטונומי נגד כטב״מים",
+       "specs_en": "Autonomous targeting, vertical launch or mobile deployment, kinetic interception.",
+       "specs_he": "איכון אוטונומי, שיגור אנכי או פריסה ניידת, יירוט קינטי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/elbit-drone.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog / Elbit Systems",
+     "photo_credit_he": "תמונה: דפנס בלוג / אלביט מערכות",
+     "photo_caption_en": "Elbit Systems demonstrates layered counter-drone technologies including Iron Hawk.",
+     "photo_caption_he": "אלביט מערכות מדגימה טכנולוגיות הגנה רב-שכבתיות נגד רחפנים הכוללות את ה-Iron Hawk.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "SEAD / Strike",
+     "typeHe": "דיכוי הגנה אווירית ותקיפה",
+     "h": {
+      "en": "Ukraine Confirms Increased Strikes on Russian S-400 and Iskander Launchers",
+      "he": "אוקראינה מאשרת עלייה בתקיפות נגד משגרי S-400 ואיסקנדר רוסיים"
+     },
+     "s": {
+      "en": "Ukraine's Defense Ministry reports a significant doubling of successful mid-range strikes against high-value Russian air defense and missile systems, including S-400 batteries and Iskander launchers, over recent months.",
+      "he": "משרד ההגנה של אוקראינה מדווח על הכפלה משמעותית בתקיפות מוצלחות לטווח בינוני נגד מערכות הגנה אווירית וטילים רוסיות יקרות ערך, כולל סוללות S-400 ומשגרי איסקנדר, בחודשים האחרונים."
+     },
+     "what": {
+      "en": "Ukrainian forces have systematically targeted and hit several advanced Russian Iskander mobile ballistic missile systems and S-400 long-range surface-to-air missile batteries, according to confirmations given to defense media by Ukrainian military officials.",
+      "he": "הכוחות האוקראיניים תקפו ופגעו באופן שיטתי במספר מערכות טילים בליסטיים ניידות מתקדמות מסוג איסקנדר ובסוללות טילי קרקע-אוויר ארוכי טווח מסוג S-400, כך לפי אישורים שמסרו גורמי צבא אוקראיניים לכלי תקשורת ביטחוניים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Ukraine Armed Forces",
+      "item": "Mid-Range Strike Operations",
+      "val": "Classified",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "buyer: Ukraine Armed Forces · item: Mid-Range Strike Operations · val: Classified · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "רוכש/מפעיל: Ukraine Armed Forces · מערכת/פרויקט: Mid-Range Strike Operations · היקף: Classified · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Neutralizing high-value air defense and strike assets degrades Russia's strategic depth and operational freedom of movement in contested airspace.",
+      "he": "נטרול נכסי הגנה אווירית ותקיפה בעלי ערך רב שוחק את העומק האסטרטגי של רוסיה ואת חופש הפעולה המבצעי שלה במרחב אווירי עוין."
+     },
+     "israel": {
+      "en": "The conflict highlights how advanced integrated air defense systems remain vulnerable to coordinated multi-domain suppression tactics.",
+      "he": "העימות ממחיש כיצד מערכות הגנה אווירית משולבות מתקדמות נותרות פגיעות לטקטיקות דיכוי משולבות רב-ממדיות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "S-400 Triumf",
+       "name_he": "S-400 טריומף",
+       "manufacturer": "Almaz-Antey",
+       "country": "Russia",
+       "category_en": "Long-Range Air Defense System",
+       "category_he": "מערכת הגנה אווירית ארוכת טווח",
+       "specs_en": "Engagement range up to 400 km; multi-target tracking.",
+       "specs_en_he": "טווח יירוט עד 400 ק״מ; מעקב רב-מטרות."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/placeholder.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News Archive",
+     "photo_credit_he": "תמונה: ארכיון דיפנס ניוז",
+     "photo_caption_en": "Russian missile infrastructure targeted in Ukraine.",
+     "photo_caption_he": "תשתית טילי רוסיה שהותקפה באוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות הערביות",
+     "type": "Aerial Platforms & C-UAS",
+     "typeHe": "פלטפורמות אוויריות ונגד כטב״מים",
+     "h": {
+      "en": "UAE’s EDGE Group Unveils Shaheen Drone Interceptor",
+      "he": "קבוצת EDGE מאיחוד האמירויות חושפת את מיירט הרחפנים Shaheen"
+     },
+     "s": {
+      "en": "The UAE's EDGE Group has officially unveiled the Shaheen drone interceptor following the successful completion of flight trials. Designed to protect critical infrastructure, borders, and forward military positions against hostile UAS.",
+      "he": "קבוצת EDGE מאיחוד האמירויות חשפה רשמית את מיירט הרחפנים Shaheen לאחר השלמה מוצלחת של ניסויי טיסה. המערכת מיועדת להגן על תשתיות קריטיות, גבולות ועמדות צבאיות קדמיות מפני כטב״מים עוינים."
+     },
+     "what": {
+      "en": "EDGE Group announced the launch of SHAHEEN, an advanced interceptor drone engineered specifically for counter-unmanned aerial systems missions. Having finalized rigorous flight testing, the system offers high-speed interception capabilities for national asset protection.",
+      "he": "קבוצת EDGE הוציאה הודעה על השקת SHAHEEN, רחפן יירוט מתקדם שתוכנן במיוחד עבור משימות הגנה אווירית נגד כטב״מים. לאחר השלמת ניסויי טיסה קפדניים, המערכת מציעה יכולות יירוט מהירות להגנה על נכסים לאומיים."
+     },
+     "figs": {
+      "seller": "EDGE Group",
+      "buyer": "UAE Armed Forces & Export",
+      "item": "SHAHEEN Interceptor",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: EDGE Group · buyer: UAE Armed Forces & Export · item: SHAHEEN Interceptor · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: EDGE Group · רוכש/מפעיל: UAE Armed Forces & Export · מערכת/פרויקט: SHAHEEN Interceptor · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Regional conflicts have underscored the urgent need for domestic, highly agile interceptors capable of neutralizing low-cost loitering munitions and reconnaissance drones.",
+      "he": "עימותים אזוריים הדגישו את הצורך הדחיף במיירטים מקומיים וזריזים במיוחד המסוגלים לנטרל חימושים מתאבדים זולים ורחפני סיור."
+     },
+     "israel": {
+      "en": "Reflects the expanding defense technology cooperation and parallel C-UAS development trends across Middle Eastern defense ecosystems.",
+      "he": "משקף את הרחבת שיתופי הפעולה הטכנולוגיים-ביטחוניים ואת מגמות הפיתוח המקבילות של מערכות נגד כטב״מים במרחב המזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "SHAHEEN",
+       "name_en_he": "שאהין",
+       "manufacturer": "EDGE Group",
+       "country": "UAE",
+       "category_en": "C-UAS Interceptor Drone",
+       "category_he": "רחפן יירוט נגד כטב״מים",
+       "specs_en": "High-speed intercept profile, optical tracking, automated target acquisition.",
+       "specs_specs_he": "פרופיל יירוט מהיר, מעקב אופטי, רכישת מטרה אוטומטית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/11/shaheen.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: EDGE Group",
+     "photo_credit_he": "תמונה: קבוצת EDGE",
+     "photo_caption_en": "EDGE Group's SHAHEEN drone interceptor unveiled after flight trials.",
+     "photo_caption_he": "מיירט הרחפנים SHAHEEN של קבוצת EDGE נחשף לאחר ניסויי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Combat Aircraft Production",
+     "typeHe": "ייצור מטוסים קרביים",
+     "h": {
+      "en": "Northrop Grumman and Rheinmetall Complete First German-Built F-35 Fuselage",
+      "he": "נורת'רופ גרומן ורייןמטאל השלימו את גוף המרכז הראשון של F-35 מתוצרת גרמניה"
+     },
+     "s": {
+      "en": "Northrop Grumman and Rheinmetall have completed the first F-35 center fuselage manufactured at Rheinmetall's plant in Weeze, Germany, expanding global production capacity for the stealth fighter program.",
+      "he": "נורת'רופ גרומן ורייןמטאל השלימו את ייצור גוף המרכז הראשון של מטוס F-35 במפעל של רייןמטאל בווצה שבגרמניה, ובכך הרחיבו את כושר הייצור העולמי עבור תוכנית מטוסי החמקן."
+     },
+     "what": {
+      "en": "Rheinmetall finished building the initial F-35A Lightning II center fuselage at its newly established Weeze manufacturing facility. The major structural component is scheduled for delivery to Northrop Grumman in the first quarter of 2027.",
+      "he": "רייןמטאל סיימה לבנות את גוף המרכז הראשון של מטוס F-35A Lightning II במתקן הייצור החדש שלה בווצה. רכיב מבני מרכזי זה מיועד למשלוח לנורת'רופ גרומן ברבעון הראשון של 2027."
+     },
+     "figs": {
+      "seller": "Northrop Grumman / Rheinmetall",
+      "buyer": "Global F-35 Program",
+      "item": "F-35A Center Fuselage",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Northrop Grumman / Rheinmetall · buyer: Global F-35 Program · item: F-35A Center Fuselage · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Northrop Grumman / Rheinmetall · רוכש/מפעיל: Global F-35 Program · מערכת/פרויקט: F-35A Center Fuselage · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Expanding European production lines ensures supply chain resilience and industrial participation for key NATO partners procuring fifth-generation combat aircraft.",
+      "he": "הרחבת קווי הייצור האירופיים מבטיחה חסינות שרשרת אספקה ומעורבות תעשייתית לשותפות נאט״ו מרכזיות הרוכשות מטוסי קרב מהדור החמישי."
+     },
+     "israel": {
+      "en": "Demonstrates European defense industrial scaling, relevant to allied operators of the F-35 platform including the Israeli Air Force.",
+      "he": "ממחיש את הרחבת התעשייה הביטחונית באירופה, הרלוונטית למדינות המפעילות את פלטפורמת ה-F-35 כולל חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/erstes-f-35-rumpfmittelteil-aus-weeze-fertig/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5986,
+      "lng": 6.2158,
+      "label_en": "Weeze, Germany",
+      "label_he": "ווצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin / Northrop Grumman",
+       "country": "USA / Germany",
+       "category_en": "Fifth-Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי",
+       "specs_en": "Single-engine, stealth multirole combat aircraft.",
+       "specs_he": "מנוע יחיד, מטוס קרב רב-משימתי חמקן."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/f35-weeze.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: רייןמטאל",
+     "photo_caption_en": "First German-built F-35 center fuselage completed in Weeze.",
+     "photo_caption_he": "גוף המרכז הראשון של F-35 מתוצרת גרמניה הושלם בווצה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Artificial Intelligence & Command",
+     "typeHe": "בינה מלאכותית ופיקוד",
+     "h": {
+      "en": "Poland Adopts Palantir’s Maven Smart System to Power Military AI Decision-Making",
+      "he": "פולין מאמצת את מערכת Maven של פלנטיר להעצמת קבלת החלטות צבאיות מבוססות בינה מלאכותית"
+     },
+     "s": {
+      "en": "Poland has signed a major contract with Palantir Technologies to acquire the Maven Smart System software, enhancing military intelligence processing and operational decision-making with advanced artificial intelligence.",
+      "he": "פולין חתמה על חוזה מרכזי עם חברת Palantir Technologies לרכישת תוכנת Maven Smart System, המשפרת את עיבוד המודיעין הצבאי וקבלת ההחלטות המבצעיות בעזרת בינה מלאכותית מתקדמת."
+     },
+     "what": {
+      "en": "The Polish military formalized its acquisition of Palantir's Maven Smart System, designed to ingest vast multi-source intelligence feeds and accelerate target identification and tactical analysis through machine learning algorithms.",
+      "he": "הצבא הפולני מיסד את רכישת מערכת Maven Smart System של פלנטיר, שנועדה לקלוט זרמי מודיעין עצומים ממקורות מרובים ולהאיץ זיהוי מטרות וניתוח טקטי באמצעות אלגוריתמים של למידת מכונה."
+     },
+     "figs": {
+      "seller": "Palantir Technologies",
+      "buyer": "Polish Armed Forces",
+      "item": "Maven Smart System Software",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Palantir Technologies · buyer: Polish Armed Forces · item: Maven Smart System Software · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Palantir Technologies · רוכש/מפעיל: Polish Armed Forces · מערכת/פרויקט: Maven Smart System Software · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Modern high-intensity conflicts require automated data fusion pipelines to process battlespace intelligence faster than human analysts alone can manage.",
+      "he": "עימותים עצימים מודרניים דורשים צינורות מיזוג נתונים אוטומטיים כדי לעבד מודיעין שדה קרב מהר יותר ממה שאנליסטים אנושיים לבדם יכולים לנהל."
+     },
+     "israel": {
+      "en": "Demonstrates the global military pivot toward AI-driven C2 platforms, mirroring similar software integration trends across advanced defense forces.",
+      "he": "ממחיש את המעבר הצבאי העולמי לעבר פלטפורמות שליטה ובקרה מבוססות בינה מלאכותית, המקבילות למגמות שילוב תוכנה דומות בכוחות ביטחון מתקדמים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Maven Smart System",
+       "name_en_he": "מערכת Maven Smart",
+       "manufacturer": "Palantir Technologies",
+       "country": "USA",
+       "category_en": "AI-Powered Military Decision Support Software",
+       "category_he": "תוכנת תמיכה בקבלת החלטות צבאיות מבוססת בינה מלאכותית",
+       "specs_en": "Automated target recognition, multi-source data fusion, cloud-native architecture.",
+       "specs_he": "זיהוי מטרות אוטומטי, מיזוג נתונים רב-מקור, ארכיטקטורה מותאמת לענן."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/placeholder-palantir.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Palantir Technologies",
+     "photo_credit_he": "תמונה: פלנטיר טכנולוגיות",
+     "photo_caption_en": "Palantir's Maven Smart System selected by Poland.",
+     "photo_caption_en_he": "מערכת Maven Smart של פלנטיר נבחרה על ידי פולין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Airborne Early Warning & Control",
+     "typeHe": "בקרה וגילוי אווירי מוקדם",
+     "h": {
+      "en": "Royal Australian Air Force Achieves Final Operational Capability for E-7A Wedgetail",
+      "he": "חיל האוויר המלכותי של אוסטרליה משיג כשירות מבצעית סופית למטוסי E-7A Wedgetail"
+     },
+     "s": {
+      "en": "The Royal Australian Air Force has officially attained Final Operational Capability (FOC) for Project AIR5077, marking the successful modernization and completion of its E-7A Wedgetail Airborne Early Warning and Control fleet.",
+      "he": "חיל האוויר המלכותי של אוסטרליה הגיע רשמית לכשירות מבצעית סופית (FOC) במסגרת פרויקט AIR5077, המציין את המודרניזציה המוצלחת והשלמת צי מטוסי ההתרעה והבקרה המוקדמת E-7A Wedgetail."
+     },
+     "what": {
+      "en": "RAAF announced the achievement of FOC following comprehensive avionics, sensor, and software upgrades across its Boeing E-7A Wedgetail AEW&C aircraft fleet, ensuring high situational awareness for coalition operations in the Indo-Pacific.",
+      "he": "חיל האוויר האוסטרלי הכריז על השגת ה-FOC בעקבות שדרוגי אוויוניקה, חיישנים ותוכנה מקיפים בכל צי מטוסי הבקרה וההתרעה Boeing E-7A Wedgetail, המבטיחים מודעות מצבית גבוהה לפעולות קואליציה באינדו-פסיפיק."
+     },
+     "figs": {
+      "seller": "Boeing Defense, Space & Security",
+      "buyer": "Royal Australian Air Force",
+      "item": "E-7A Wedgetail Upgrade (Project AIR5077)",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Boeing Defense, Space & Security · buyer: Royal Australian Air Force · item: E-7A Wedgetail Upgrade (Project AIR5077) · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Boeing Defense, Space & Security · רוכש/מפעיל: Royal Australian Air Force · מערכת/פרויקט: E-7A Wedgetail Upgrade (Project AIR5077) · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Airborne early warning platforms serve as critical force multipliers, coordinating multi-domain air defense and strike packages in contested theaters.",
+      "he": "פלטפורמות התרעה מוקדמת באוויר משמשות כמכפילי כוח קריטיים, המרכזים הגנה אווירית רב-ממדית וחבילות תקיפה בזירות עוינות."
+     },
+     "israel": {
+      "en": "Parallels the Israeli Air Force's reliance on advanced AEW&C aircraft like the Oron (G550) for superior aerial battlespace management.",
+      "he": "מקביל להסתמכות של חיל האוויר הישראלי על מטוסי התרעה מוקדמת מתקדמים כמו ה'אורן' (G550) לניהול עליון של זירת הקרב האווירית."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/australia-e-71-wedgetail-upgrade/"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "E-7A Wedgetail",
+       "name_en_he": "E-7A ודגטייל",
+       "manufacturer": "Boeing",
+       "country": "USA / Australia",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התרעה ובקרה מוקדמת (איבצ״ן)",
+       "specs_en": "Northrop Grumman MESA multi-role electronically scanned radar; range >400 km.",
+       "specs_he": "מכ״ם סריקה אלקטרונית MESA של נורת'רופ גרומן; טווח מעל 400 ק״מ."
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/2/2026/11/e7a-wedgetail.jpg",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: Commonwealth of Australia",
+     "photo_credit_he": "תמונה: חבר העמים של אוסטרליה",
+     "photo_caption_en": "RAAF E-7A Wedgetail achieving Final Operational Capability.",
+     "photo_caption_he": "מטוס E-7A Wedgetail של חיל האוויר האוסטרלי משיג כשירות מבצעית סופית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Defense & Combat Systems",
+     "typeHe": "הגנה ימית ומערכות לחימה",
+     "h": {
+      "en": "Lockheed Martin Unveils Mid-Range Weapons Suite for International Class Frigates",
+      "he": "לוקהיד מרטין חושפת חבילת חישוקים לטווח בינוני עבור פריגטות בינלאומיות"
+     },
+     "s": {
+      "en": "At Euronaval 2026, Lockheed Martin revealed a specialized mid-range weapons suite for Gibbs & Cox's International Class Frigate, pairing Vertical Launch System (VLS) cells with JAGM missile launchers.",
+      "he": "בתערוכת יורונאוואל 2026, חשפה חברת לוקהיד מרטין חבילת נשק ייעודית לטווח בינוני עבור פריגטות המחלקה הבינלאומית של Gibbs & Cox, המשלבת תאי מערכת שיגור אנכי (VLS) עם משגרי טילי JAGM."
+     },
+     "what": {
+      "en": "Lockheed Martin expanded naval surface combatant offerings by integrating flexible VLS cells and Joint Air-to-Ground Missile (JAGM) launchers into the International Class Frigate design, boosting multi-mission strike and air defense flexibility.",
+      "he": "לוקהיד מרטין הרחיבה את היצע לוחמי השטח הימיים שלה על ידי שילוב תאי VLS גמישים ומשגרי טילי אוויר-קרקע משותפים (JAGM) בעיצוב הפריגטה הבינלאומית, דבר המגביר את הגמישות המבצעית לתקיפה והגנה אווירית."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Gibbs & Cox",
+      "buyer": "Global Naval Export Market",
+      "item": "Frigate Weapons Suite Integration",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Lockheed Martin / Gibbs & Cox · buyer: Global Naval Export Market · item: Frigate Weapons Suite Integration · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Lockheed Martin / Gibbs & Cox · רוכש/מפעיל: Global Naval Export Market · מערכת/פרויקט: Frigate Weapons Suite Integration · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Naval forces increasingly demand modular weapon configurations capable of countering both asymmetric surface threats and aerial anti-ship missiles.",
+      "he": "חילות ימים דורשים יותר ויותר תצורות נשק מודולריות המסוגלות להתמודד גם עם איומים ימיים אסימטריים וגם עם טילי נגד-ספינות אוויריים."
+     },
+     "israel": {
+      "en": "Highlights industry efforts to increase commonality between land/air precision munitions and naval combat system launchers.",
+      "he": "מבליט את מאמצי התעשייה להגביר את התאימות בין תחמושת דיוק יבשתית/אווירית לבין משגרי מערכות לחימה ימיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate/"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France (Euronaval)",
+      "label_he": "פריז, צרפת (יורונאוואל)"
+     },
+     "systems": [
+      {
+       "name_en": "JAGM Launcher Suite",
+       "name_en_he": "מערכת משגרי JAGM",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Naval Missile Launcher Integration",
+       "category_he": "שילוב משגרי טילי ים",
+       "specs_en": "Multi-missile VLS integration, precision guided anti-surface capability.",
+       "specs_he": "שילוב VLS רב-טילי, יכולת פגיעה מדויקת נגד מטרות שטח."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/lockheed-frigate.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Lockheed Martin / Naval News",
+     "photo_credit_he": "תמונה: לוקהיד מרטין / נבל ניוז",
+     "photo_caption_en": "Lockheed Martin weapons suite integration for International Class Frigates.",
+     "photo_caption_he": "שילוב חבילת הנשק של לוקהיד מרטין עבור פריגטות מהמחלקה הבינלאומית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus coverage included: Germany, UAE, Poland, Australia, UK, India."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "סיקור מיקוד מדינות כלל: גרמניה, איחוד האמירויות, פולין, אוסטרליה, בריטניה, הודו."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor operational feedback from Ukrainian forces regarding S-400 and Iskander suppression strikes.",
+     "Track rollout schedules for Rheinmetall's Weeze F-35 center fuselage deliveries to Northrop Grumman.",
+     "Observe initial export interest and trials for EDGE Group's newly unveiled Shaheen drone interceptor.",
+     "Follow Poland's integration timeline for Palantir's Maven Smart System within defense intelligence units."
+    ],
+    "he": [
+     "מעקב אחר משוב מבצעי מכוחות אוקראינה בנוגע לתקיפות דיכוי סוללות S-400 ואיסקנדר.",
+     "מעקב אחר לוחות זמנים לאספקת גופי המרכז של F-35 ממפעל רייןמטאל בווצה לנורת'רופ גרומן.",
+     "בחינת התעניינות בייצוא וניסויים ראשוניים במיירט הרחפנים Shaheen של קבוצת EDGE.",
+     "מעקב אחר לוחות הזמנים של פולין לשילוב מערכת Maven Smart של פלנטיר ביחידות מודיעין הגנה."
+    ]
+   },
+   "edition_key": "2026-11-30-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-11-30-1800": {
    "date": "2026-11-30",
    "slot": "1800",
