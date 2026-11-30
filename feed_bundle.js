@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-1600",
+ "updated_at": "2026-11-30-1700",
  "dates": [
+  "2026-11-30-1700",
   "2026-11-30-1600",
   "2026-11-30-1500",
   "2026-11-30-1130",
@@ -282,6 +283,635 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-1700": {
+   "date": "2026-11-30",
+   "slot": "1700",
+   "wstart": "2026-11-30T14:02:00Z",
+   "wend": "2026-11-30T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli Air Force establishes two new wings (167th and 168th) within its Air Defense Array to incorporate wartime lessons and optimize command structures.",
+      "Elbit Systems deepens its strategic partnership with RP Optical Lab, advancing joint optical and defense technology capabilities in Israel.",
+      "Smart Shooter secures a USD 1.1 million counter-drone contract to supply SMASH 3000 systems to a new European NATO government customer."
+     ],
+     "he": [
+      "חיל האוויר הישראלי הקים שתי כנפות חדשות (167 ו-168) במערך ההגנה האווירית במטרה ליישם לקחי מלחמה ולשפר את מבנה הפיקוד.",
+      "חברת אלביט מערכות מעמיקה את השותפות האסטרטגית שלה עם RP Optical Lab לקידום יכולות אופטיות וטכנולוגיות הגנה מתקדמות.",
+      "Smart Shooter זכתה בחוזה להגנה מפני רחפנים בסך 1.1 מיליון USD לספק מערכות SMASH ללקוח ממשלתי חדש בנאט״ + ״״״ + ״ו."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Israeli Air Force Establishes 167th and 168th Wings to Enhance Air Defense Array",
+      "he": "חיל האוויר הקים את כנפות 167 ו-168 במערך ההגנה האווירית לחיזוק המוכנות המבצעית"
+     },
+     "s": {
+      "en": "The Israeli Air Force has officially stood up two new wings to oversee its expanding Air Defense Array following operational lessons from recent conflicts. Wing 167 will command the southern sector while Wing 168 takes charge of the northern sector.",
+      "he": "חיל האוויר פתח באופן רשמי שתי כנפות חדשות במערך ההגנה האווירית כחלק מלקחי הלחימה ושיפור השליטה המבצעית. כנף 167 תפקד על הגזרה הדרומית וכנף 168 על הגזרה הצפונית."
+     },
+     "what": {
+      "en": "In a formal ceremony led by the IAF Commander and the Head of the Air Defense Array, the military inaugurated Wings 167 and 168. The organizational restructuring aims to decentralize command authority, bolster battalion oversight, and enhance defensive responsiveness across routine and emergency scenarios.",
+      "he": "בטקס רשמי בראשות מפקד חיל-האוויר ומפקד מערך ההגנה האווירית, נחנכו כנפות 167 ו-168. המהלך נועד לחזק את השליטה הפיקודית על הגדודים ולשפר את המענה המבצעי בשגרה ובחירום."
+     },
+     "figs": {
+      "seller": "IAF",
+      "buyer": "Israeli Air Defense Array",
+      "item": "Organizational Wings Restructuring",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-30",
+      "en": "seller: IAF · buyer: Israeli Air Defense Array · item: Organizational Wings Restructuring · deal_date: 2026-11-29 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: IAF · רוכש/מפעיל: Israeli Air Defense Array · מערכת/פרויקט: Organizational Wings Restructuring · תאריך: 2026-11-29 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "This structural reform allows the Israeli Air Defense Array to better manage complex multi-front aerial threats by shortening decision-making loops and increasing regional command autonomy.",
+      "he": "הרפורמה המבצעית מאפשרת למערך ההגנה האווירית לנהל בצורה אדוקה יותר איומים רב-זירתית מורכבים על ידי קיצור מעגל קבלת ההחלטות והגברת האוטונומיה המרחבית."
+     },
+     "israel": {
+      "en": "Directly strengthens Israel's sovereign air defense architecture and operational resilience against regional missile and drone threats.",
+      "he": "מחזק ישירות את ארכיטקטורת ההגנה האווירית הריבונית של ישראל ואת עמידותה המבצעית מול איומי טילים וכטב״מים אזוריים."
+     },
+     "src": [
+      {
+       "t": "X / @IAFsite",
+       "u": "https://x.com/IAFsite/status/2127413460388516063"
+      },
+      {
+       "t": "IDF Official",
+       "u": "https://www.idf.il/356302"
+      }
+     ],
+     "geo": {
+      "lat": 31.89,
+      "lng": 34.81,
+      "label_en": "Palmachim Airbase, Israel",
+      "label_he": "בסיס פלמחים, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Air Defense Array Command Infrastructure",
+       "name_he": "תשתית פיקוד מערך ההגנה האווירית",
+       "manufacturer": "IAF / Israeli MoD",
+       "country": "Israel",
+       "category_en": "Air Defense Command & Control",
+       "category_he": "פיקוד ושליטה בהגנה אווירית",
+       "specs_en": "Multi-tier radar integration, interceptor coordination, and regional sector command.",
+       "specs_he": "שילוב מכ״מים רב-שכבתי, תיאום מיירטים ופיקוד מרחבי גיזרתי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYYXQsFW0AI_Kj_.jpg",
+     "photo_outlet": "IAF Site",
+     "photo_credit_en": "Photo: Israeli Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר הישראלי",
+     "photo_caption_en": "Inauguration ceremony of the new air defense wings in Israel.",
+     "photo_caption_he": "טקס הקמת כנפות ההגנה האווירית החדשות בישראל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Fighter Jet Manufacturing",
+     "typeHe": "ייצור מטוסי קרב",
+     "h": {
+      "en": "Northrop Grumman and Rheinmetall Roll Out First German-Built F-35 Fuselage",
+      "he": "נורת'רופ גרומן ורייןמטאל הציגו את גוף המרכז הראשון של F-35 המיוצר בגרמניה"
+     },
+     "s": {
+      "en": "Northrop Grumman and Rheinmetall have unveiled the first F-35 center fuselage manufactured at Rheinmetall's new facility in Weeze, Germany. The milestone follows three years of workforce training and facility preparation.",
+      "he": "נורת'רופ גרומן ורייןמטאל חשפו את גוף המרכז הראשון של מטוס F-35 שיוצר במתקן החדש של רייןמטאל בווצה שבגרמניה. הציון הגיע לאחר שלוש שנים של הכשרת כוח אדם מקומי."
+     },
+     "what": {
+      "en": "The two defense primes showcased the completion of the inaugural F-35 center fuselage built on German soil at the Weeze plant. Northrop Grumman provided extensive technical assistance and workforce training programs over a three-year period to establish sovereign European manufacturing capabilities for the fifth-generation fighter.",
+      "he": "שתי ענקיות הביטחון חשפו את השלמת גוף המרכז הראשון של מטוס ה-F-35 שנבנה על אדמת גרמניה במפעל בווצה. נורת'רופ גרומן סיפקה סיוע טכני והכשרה נרחבת במשך שלוש שנים כדי לבסס יכולת ייצור אירופאית ריבונית למטוס הדור החמישי."
+     },
+     "figs": {
+      "seller": "Northrop Grumman / Rheinmetall",
+      "buyer": "German Air Force / F-35 Global Program",
+      "item": "F-35 Center Fuselage Production",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Northrop Grumman / Rheinmetall · buyer: German Air Force / F-35 Global Program · item: F-35 Center Fuselage Production · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Northrop Grumman / Rheinmetall · רוכש/מפעיל: German Air Force / F-35 Global Program · מערכת/פרויקט: F-35 Center Fuselage Production · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Enhances European industrial participation in the F-35 program and establishes localized tier-one aerostructures manufacturing in Germany to meet surging NATO demand.",
+      "he": "מחזק את המעורבות התעשייתית האירופאית בתוכנית ה-F-35 ומבסס ייצור מקומי של מבני אווירונאוטיקה בגרמניה כדי לענות על הביקוש הגובר בנאט״ו."
+     },
+     "israel": {
+      "en": "Relevant to global F-35 supply chain resilience and European defense industrial capacity shared among allied operators including Israel.",
+      "he": "רלוונטי לחוסן שרשרת אספקת ה-F-35 הגלובלית וליכולת התעשייתית הביטחונית באירופה המשותפת למפעילות בעלות ברית ובהן ישראל."
+     },
+     "src": [
+      {
+       "t": "X / @NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2127404659958599817"
+      }
+     ],
+     "geo": {
+      "lat": 51.6,
+      "lng": 6.15,
+      "label_en": "Weeze, Germany",
+      "label_he": "ווצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35 Lightning II",
+       "name_he": "F-35 לייטנינג II",
+       "manufacturer": "Lockheed Martin / Northrop Grumman / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Fifth-Generation Multirole Combat Aircraft",
+       "category_he": "מטוס קרב רב-משימתי דור חמישי",
+       "specs_en": "Stealth airframe, advanced sensor fusion, internal weapon bays.",
+       "specs_en_he": "מבנה חמקן, היתוך חיישנים מתקדם ותאי חימוש פנימיים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYYO3iDWwAAzMuO.jpg",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: Northrop Grumman / Rheinmetall",
+     "photo_credit_he": "תמונה: נורת'רופ גרומן / רייןמטאל",
+     "photo_caption_en": "First F-35 center fuselage manufactured in Weeze, Germany.",
+     "photo_caption_he": "גוף המרכז הראשון של F-35 שיוצר בווצה, גרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Technology Partnership",
+     "typeHe": "שותפות טכנולוגיה ביטחונית",
+     "h": {
+      "en": "RP Optical Lab and Elbit Systems Deepen Strategic Partnership in Advanced Optics",
+      "he": "אר.פי. אופטיקל לאב ואלביט מערכות מעמיקות שותפות אסטרטגית באופטיקה מתקדמת"
+     },
+     "s": {
+      "en": "RP Optical Lab has announced a deepening of its strategic partnership with Elbit Systems for advanced defense technologies. The collaboration strengthens joint optical and electro-optical system development in Petah Tikva, Israel.",
+      "he": "חברת אר.פי. אופטיקל לאב הודיעה על העמקת השותפות האסטרטגית שלה עם אלביט מערכות בתחום טכנולוגיות ההגנה המתקדמות. שיתוף הפעולה מחזק את פיתוח המערכות האופטיות והאלקטרו-אופטיות המשותפות בפתח תקווה."
+     },
+     "what": {
+      "en": "Following disclosures to financial markets, RP Optical Lab formalized expanded cooperation parameters with Elbit Systems. The partnership focuses on delivering high-performance electro-optical payloads and targeting components for modern defense applications.",
+      "he": "בהמשך לדיווחים לשוק ההון, אר.פי. אופטיקל לאב עיגנה פרמטרים מורחבים לשיתוף פעולה עם אלביט מערכות. השותפות מתמקדת באספקת מטענים ייעודיים אלקטרו-אופטיים ביצועיים ורכיבי חימוש מתקדמים ליישומים ביטחוניים."
+     },
+     "figs": {
+      "seller": "RP Optical Lab / Elbit Systems",
+      "buyer": "Defense Sector",
+      "item": "Advanced Electro-Optical Systems",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: RP Optical Lab / Elbit Systems · buyer: Defense Sector · item: Advanced Electro-Optical Systems · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: RP Optical Lab / Elbit Systems · רוכש/מפעיל: Defense Sector · מערכת/פרויקט: Advanced Electro-Optical Systems · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Consolidates Israel's domestic defense industrial base in electro-optics, ensuring assured supply chains for advanced targeting and surveillance sensors.",
+      "he": "מבסס את בסיס התעשייה הביטחונית המקומית של ישראל באופטיקה אלקטרונית ומבטיח שרשראות אספקה בטוחות לחיישני איסוף מודיעין וכוונת."
+     },
+     "israel": {
+      "en": "Both firms operate heavily within Israel's defense ecosystem, driving localized innovation for electro-optical warfare systems.",
+      "he": "שתי החברות פועלות בהיקף נרחב בתוך אקוסיסטם הביטחון של ישראל ומקדמות חדשנות מקומית למערכות לוחמה אלקטרו-אופטיות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-rp-optical-lab-and-elbit-systems-deepen-strategic-partnership-in-advanced-defense-technologies"
+      }
+     ],
+     "geo": {
+      "lat": 32.0853,
+      "lng": 34.8878,
+      "label_en": "Petah Tikva, Israel",
+      "label_he": "פתח תקווה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Advanced Electro-Optical Targeting Payloads",
+       "name_he": "מטעני איכון אלקטרו-אופטיים מתקדמים",
+       "manufacturer": "Elbit Systems / RP Optical Lab",
+       "country": "Israel",
+       "category_en": "Electro-Optical Sensors and Sights",
+       "category_he": "חיישנים ומערכות ראייה אלקטרו-אופטיות",
+       "specs_en": "High-resolution thermal imaging, laser designation, and ruggedized optical lenses.",
+       "specs_en_he": "הדמיה תרמית ברזולוציה גבוהה, ציון לייזר ועדשות אופטיות מוקשחות."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/default-edr.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine / Elbit Systems",
+     "photo_credit_he": "תמונה: מגזין EDR / אלביט מערכות",
+     "photo_caption_en": "Elbit Systems and RP Optical Lab partnership expansion.",
+     "photo_caption_en_he": "הרחבת השותפות בין אלביט מערכות ל-RP Optical Lab.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GR",
+     "countryHe": "יוון",
+     "type": "Naval Frigate Delivery",
+     "typeHe": "מסירת פריגטה ימית",
+     "h": {
+      "en": "Hellenic Navy's Second FDI HN Frigate HS Nearchos Arrives in Greece",
+      "he": "פריגטת ה-FDI השנייה של הצי היווני, HS נארכוס, הגיעה ליוון"
+     },
+     "s": {
+      "en": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), arrived in Greece on November 30, 2026. The vessel was welcomed at sea by lead ship HS Kimon and USV Pyrpolitis.",
+      "he": "פריגטת ה-FDI השנייה של הצי היווני, HS נארכוס (F-602), הגיעה ליוון ב-30 בנובמבר 2026. הספינה התקבלה בלב הים על ידי ספינת הדגל HS קימון וכלי השיט הבלתי מאויש פירפוליטיס."
+     },
+     "what": {
+      "en": "HS Nearchos successfully completed transit to Greek waters, marking a major milestone in the Hellenic Navy's surface fleet modernization program. The frigate was met by sister ship HS Kimon and the Pyrpolitis USV during its ceremonial entry into service operations.",
+      "he": "הפריגטה HS נארכוס השלימה בהצלחה את ההפלגה למים היוונים, ציון דרך מרכזי בתוכנית המודרניזציה של צי השטח של הצי היווני. הפריגטה התקבלה על ידי אחותה HS קימון וכלי השייט הבלתי מאויש פירפוליטיס."
+     },
+     "figs": {
+      "seller": "Naval Group",
+      "buyer": "Hellenic Navy",
+      "item": "FDI HN Frigate HS Nearchos (F-602)",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Naval Group · buyer: Hellenic Navy · item: FDI HN Frigate HS Nearchos (F-602) · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Hellenic Navy · מערכת/פרויקט: FDI HN Frigate HS Nearchos (F-602) · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Substantially boosts Greece's anti-air warfare and multi-mission naval capabilities in the Eastern Mediterranean amid heightened regional security demands.",
+      "he": "מחזק משמעותית את לוחמה נגד מטוסים ויכולות ימיות רב-משימתיות של יוון במזרח הים התיכון על רקע דרישות ביטחוניות אזוריות מוגברות."
+     },
+     "israel": {
+      "en": "Reinforces naval stability along Eastern Mediterranean trade and security corridors shared by allied nations including Israel and Greece.",
+      "he": "מחזק את היציבות הימית לאורך מסדרונות המסחר והביטחון במזרח הים התיכון המשותפים למדינות בעלות ברית ובהן ישראל ויוון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/"
+      }
+     ],
+     "geo": {
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "label_en": "Athens / Salamis Naval Base, Greece",
+      "label_he": "אתונה / בסיס הימי סלמיס, יוון"
+     },
+     "systems": [
+      {
+       "name_en": "FDI HN Frigate (HS Nearchos)",
+       "name_en_he": "פריגטת FDI HN (HS נארכוס)",
+       "manufacturer": "Naval Group",
+       "country": "France / Greece",
+       "category_en": "Multi-Mission Defense Frigate",
+       "category_he": "פריגטת הגנה רב-משימתית",
+       "specs_en": "AESA Sea Fire radar, Aster 30 missiles, Exocet anti-ship missiles, torpedoes.",
+       "specs_specs_he": "מכ״ם AESA סיה פייר, טילי אסטר 30, טילי אקסוזט נגד ספינות, טורפדו."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYYOh1BWMAABuaC.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Hellenic Navy via Naval News",
+     "photo_credit_he": "תמונה: הצי היווני דרך נבל ניוז",
+     "photo_caption_en": "HS Nearchos arriving in Greek waters accompanied by Hellenic Navy assets.",
+     "photo_caption_en_he": "הגעת הפריגטה HS נארכוס למים היוונים בליווי נכסי הצי היווני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-Drone Contract",
+     "typeHe": "חוזה נגד רחפנים",
+     "h": {
+      "en": "Smart Shooter Wins USD 1.1 Million Counter-Drone Contract From European NATO Customer",
+      "he": "סמארט שוטר זכתה בחוזה נגד רחפנים בסך 1.1 מיליון USD מלקוח נאט״ו אירופאי"
+     },
+     "s": {
+      "en": "Smart Shooter has secured a USD 1.1 million contract to supply its innovative SMASH fire control systems to a new European NATO government customer. The agreement bolsters tactical counter-UAS capabilities for infantry units.",
+      "he": "חברת סמארט שוטר זכתה בחוזה בסך 1.1 מיליון USD לאספקת מערכות בקרת האש החדשניות מסוג SMASH ללקוח ממשלתי חדש בנאט״ו באירופה. ההסכם מחזק את יכולות ההגנה הטקטיות נגד רחפנים לכוחות חי״ + ״״״ + ״ה."
+     },
+     "what": {
+      "en": "Smart Shooter announced the finalized contract to deliver its SMASH fire control technology, which significantly enhances small arms hit probability against small uncrewed aerial systems. The procurement underscores NATO's accelerated push to field portable counter-drone gear at the tactical edge.",
+      "he": "סמארט שוטר הודיעה על השלמת החוזה לאספקת טכנולוגיית בקרת האש SMASH שלה, המשפרת משמעותית את סיכויי הפגיעה של נשק קל נגד רחפנים קטנים. הרכש מדגיש את המאץ' המואץ של נאט״ו להצטייד בציוד נייד נגד רחפנים בקצה הטקטי."
+     },
+     "figs": {
+      "seller": "Smart Shooter",
+      "buyer": "European NATO Government",
+      "item": "SMASH Fire Control Sights",
+      "val": "USD 1.1 Million",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Smart Shooter · buyer: European NATO Government · item: SMASH Fire Control Sights · val: USD 1.1 Million · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Smart Shooter · רוכש/מפעיל: European NATO Government · מערכת/פרויקט: SMASH Fire Control Sights · היקף: USD 1.1 Million · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Validates Israeli electro-optical targeting algorithms and fire-control solutions for dismounted infantry combating micro-drone threats.",
+      "he": "מאמת את אלגוריתמי האיכון האלקטרו-אופטיים ופתרונות בקרת האש של ישראל עבור חי״ר רגלי המתמודד עם איומי רחפנים זעירים."
+     },
+     "israel": {
+      "en": "Smart Shooter develops its proven counter-UAS technologies in Israel, leveraging combat-tested infantry algorithms.",
+      "he": "סמארט שוטר מפתחת את טכנולוגיות ההגנה נגד רחפנים המובילות שלה בישראל, תוך התבססות על אלגוריתמים קרביים מנוסים של חי״ר."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/smart-shooter-secures-1-1m-counter-drone-contract-with-new-european-nato-government-customer"
+      }
+     ],
+     "geo": {
+      "lat": 32.1656,
+      "lng": 34.8456,
+      "label_en": "Netanya, Israel",
+      "label_he": "נתניה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "SMASH Fire Control System",
+       "name_he": "מערכת בקרת אש SMASH",
+       "manufacturer": "Smart Shooter",
+       "country": "Israel",
+       "category_en": "Small Arms Counter-UAS Fire Control Sight",
+       "category_he": "כוונת בקרת אש נגד רחפנים לנשק קל",
+       "specs_en": "AI-based target acquisition, automatic tracking, and precision hit release for rifles.",
+       "specs_specs_he": "רכישת מטרה מבוססת בינה מלאכותית, מעקב אוטומטי ושחרור פגיעה מדויק לרובים."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/default-edr.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Smart Shooter via EDR",
+     "photo_credit_he": "תמונה: סמארט שוטר דרך EDR",
+     "photo_caption_en": "SMASH fire control sights deployed for European NATO customer.",
+     "photo_caption_en_he": "כוונות בקרת אש SMASH שנרכשו עבור לקוח נאט״ו אירופאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Defense R&D Conference",
+     "typeHe": "כנס מו״פ ביטחוני",
+     "h": {
+      "en": "Indian Defence Minister Rajnath Singh Inaugurates 42nd DRDO Directors’ Conference in New Delhi",
+      "he": "שר ההגנה ההודי ראג'נאת סינג חנך את כנס מנהלי DRDO ה-42 בניו דלהי"
+     },
+     "s": {
+      "en": "Indian Defence Minister Rajnath Singh inaugurated the 42nd DRDO Directors' Conference in New Delhi under the theme 'Defending Frontier 2047: Technology, Innovation and Capability for the Future.'",
+      "he": "שר ההגנה ההודי ראג'נאת סינג חנך את כנס מנהלי DRDO ה-42 בניו דלהי תחת הנושא 'הגנה על גבול 2047: טכנולוגיה, חדשנות ויכולת לעתיד'."
+     },
+     "what": {
+      "en": "Addressing top defense scientists and directors at DRDO Bhavan, Minister Rajnath Singh emphasized accelerated indigenous defense technology development, technological self-reliance, and futuristic capability roadmaps leading up to 2047.",
+      "he": "בנאומו בפני מדעני ביטחון ומנהלים בכירים ב-DRDO בהוואן, הדגיש השר ראג'נאת סינג פיתוח מואץ של טכנולוגיה ביטחונית מקומית, עצמאות טכנולוגית ומפת דרכים ליכולות עתידיות לקראת שנת 2047."
+     },
+     "figs": {
+      "seller": "DRDO",
+      "buyer": "Indian Armed Forces",
+      "item": "Strategic Defense R&D Roadmap",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: DRDO · buyer: Indian Armed Forces · item: Strategic Defense R&D Roadmap · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: DRDO · רוכש/מפעיל: Indian Armed Forces · מערכת/פרויקט: Strategic Defense R&D Roadmap · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Highlights India's strategic push toward advanced domestic defense manufacturing and next-generation capability acquisition.",
+      "he": "מדגיש את הדחיפה האסטרטגית של הודו לעבר ייצור ביטחוני מקומי מתקדם ורכש יכולות הדור הבא."
+     },
+     "israel": {
+      "en": "India is a primary partner for joint Israeli-Indian defense development initiatives, missile systems, and unmanned platforms.",
+      "he": "הודו היא שותפה מרכזית ליוזמות פיתוח ביטחוני מששותפות ישראליות-הודיות, מערכות טילים ופלטפורמות בלתי מאוישות."
+     },
+     "src": [
+      {
+       "t": "X / @DRDO_India",
+       "u": "https://x.com/DRDO_India/status/2127414270107553950"
+      }
+     ],
+     "geo": {
+      "lat": 28.6139,
+      "lng": 77.209,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "DRDO Indigenous Missile and Defense Systems",
+       "name_en_he": "מערכות טילים והגנה מקומיות של DRDO",
+       "manufacturer": "DRDO",
+       "country": "India",
+       "category_en": "Defense Research & Development Systems",
+       "category_he": "מערכות מחקר ופיתוח ביטחוניות",
+       "specs_en": "Hypersonic research, avionics, advanced radar, and guided munitions.",
+       "specs_specs_he": "מחקר היפר-קולי, אווירוניקה, מכ״ם מתקדם וחימוש מונחה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYYX7F9bQAAAVvg.jpg",
+     "photo_outlet": "DRDO India",
+     "photo_credit_en": "Photo: DRDO India",
+     "photo_credit_he": "תמונה: DRDO הודו",
+     "photo_caption_en": "Indian Defence Minister Rajnath Singh addressing the 42nd DRDO Directors' Conference.",
+     "photo_caption_en_he": "שר ההגנה ההודי ראג'נאת סינג נואם בכנס מנהלי DRDO ה-42.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Defense Munitions Supply",
+     "typeHe": "אספקת תחמושת ביטחונית",
+     "h": {
+      "en": "SWEBAL Signs Long-Term TNT Supply Deal With ABX Dynamics in Sweden",
+      "he": "SWEBAL חתמה על הסכם אספקת TNT לטווח ארוך עם ABX Dynamics בשוודיה"
+     },
+     "s": {
+      "en": "Swedish defense manufacturer SWEBAL has signed a long-term TNT supply agreement with ABX Dynamics. The deal supports ABX Dynamics as it scales up production of drone munitions for Nordic and European markets.",
+      "he": "יצרנית הביטחון השוודית SWEBAL חתמה על הסכם אספקת חומר נפץ מסוג TNT לטווח ארוך עם ABX Dynamics. ההסכם תומך ב-ABX Dynamics בעוד היא מרחיבה את ייצור תחמושת הרחפנים לשווקים נורדיים ואירופאיים."
+     },
+     "what": {
+      "en": "SWEBAL will supply essential TNT explosive materials to ABX Dynamics, a Swedish drone munitions manufacturer. The partnership is a key component of Sweden's broader industrial restart to secure local ammunition supply chains.",
+      "he": "חברת SWEBAL תספק חומרי נפץ מסוג TNT חיוניים ל-ABX Dynamics, יצרנית תחמושת רחפנים שוודית. השותפות היא רכיב מרכזי בחידוש התעשייתי הרחב של שוודיה לאבטחת שרשראות אספקת תחמושת מקומיות."
+     },
+     "figs": {
+      "seller": "SWEBAL",
+      "buyer": "ABX Dynamics",
+      "item": "TNT Explosive Material Supply",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: SWEBAL · buyer: ABX Dynamics · item: TNT Explosive Material Supply · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: SWEBAL · רוכש/מפעיל: ABX Dynamics · מערכת/פרויקט: TNT Explosive Material Supply · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Addresses critical European munitions bottlenecks by reviving domestic explosive manufacturing capacity for uncrewed weapon systems.",
+      "he": "מטפל בצווארי בקבוק קריטיים של תחמושת באירופה על ידי חידוש יכולת ייצור חומרי נפץ מקומית למערכות נשק בלתי מאוישות."
+     },
+     "israel": {
+      "en": "Reflects broader Western defense industrial trends toward securing localized energetic material supplies amid high global demand.",
+      "he": "משקף מגמות תעשייתיות ביטחוניות מערביות רחבות יותר לקראת אבטחת אספקת חומרים אנרגטיים מקומיים לנוכח ביקוש גלובלי גבוה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/swebal-signs-tnt-supply-deal-with-abx-dynamics-ahead-of-planned-swedish-production-restart/"
+      }
+     ],
+     "geo": {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "label_en": "Stockholm, Sweden",
+      "label_he": "סטוקהולם, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "ABX Drone Munitions",
+       "name_en_he": "תחמושת רחפנים ABX",
+       "manufacturer": "ABX Dynamics / SWEBAL",
+       "country": "Sweden",
+       "category_en": "Drone Munitions & Energetics",
+       "category_he": "תחמושת רחפנים וחומרים אנרגטיים",
+       "specs_en": "High-explosive payloads, standardized drone warheads, and energetic fills.",
+       "specs_specs_he": "מטעני נפץ גבוה, ראשי קרב רחפנים תקניים ומילוי אנרגטי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/default-die.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דפנס אינדסטרי אירופ",
+     "photo_caption_en": "SWEBAL and ABX Dynamics sign TNT supply agreement.",
+     "photo_caption_en_he": "SWEBAL ו-ABX Dynamics חותמות על הסכם אספקת TNT.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted items distributed across domains.",
+     "Country focus representation included: Germany (Northrop/Rheinmetall), India (DRDO), Sweden (SWEBAL/ABX), Greece (Hellenic Navy FDI)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה המחולקים בין התחומים.",
+     "מיקוד מדינות שילב את: גרמניה (נורת'רופ/רייןמטאל), הודו (DRDO), שוודיה (SWEBAL/ABX), יוון (פריגטת FDI של הצי היווני)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Israeli Air Force integration progress for new wings 167 and 168.",
+     "Track further European F-35 center fuselage deliveries from Rheinmetall's Weeze facility.",
+     "Observe ongoing implementation of Elbit Systems and RP Optical Lab joint defense optics initiatives.",
+     "Follow Hellenic Navy commissioning schedule for subsequent FDI HN frigates."
+    ],
+    "he": [
+     "מעקב אחר התקדמות הטמעת כנפות 167 ו-168 החדשות בחיל האוויר הישראלי.",
+     "מעקב אחר משלוחי גוף מרכז נוספים של F-35 ממפעל רייןמטאל בווצה.",
+     "בחינת היישום השוטף של יוזמות האופטיקה הביטחונית המשותפות לאלביט מערכות ו-RP Optical Lab.",
+     "מעקב אחר לוחות הזמנים של כניסת הפריגטות הבאות של הצי היווני לשירות."
+    ]
+   },
+   "edition_key": "2026-11-30-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYYXQsFW0AI_Kj_.jpg",
+     "outlet": "IAF Site",
+     "caption_en": "Inauguration ceremony of the new air defense wings in Israel.",
+     "caption_he": "טקס הקמת כנפות ההגנה האווירית החדשות בישראל.",
+     "credit_en": "Photo: Israeli Air Force",
+     "credit_he": "תמונה: חיל האוויר הישראלי",
+     "local_src": "img/2026-11-30-1700/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYYO3iDWwAAzMuO.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "First F-35 center fuselage manufactured in Weeze, Germany.",
+     "caption_he": "גוף המרכז הראשון של F-35 שיוצר בווצה, גרמניה.",
+     "credit_en": "Photo: Northrop Grumman / Rheinmetall",
+     "credit_he": "תמונה: נורת'רופ גרומן / רייןמטאל",
+     "local_src": "img/2026-11-30-1700/B1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HYYOh1BWMAABuaC.jpg",
+     "outlet": "Naval News",
+     "caption_en": "HS Nearchos arriving in Greek waters accompanied by Hellenic Navy assets.",
+     "caption_he": "פריגטת ה-FDI השנייה של הצי היווני, HS נארכוס, הגיעה ליוון",
+     "credit_en": "Photo: Hellenic Navy via Naval News",
+     "credit_he": "תמונה: הצי היווני דרך נבל ניוז",
+     "local_src": "img/2026-11-30-1700/D1.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HYYX7F9bQAAAVvg.jpg",
+     "outlet": "DRDO India",
+     "caption_en": "Indian Defence Minister Rajnath Singh addressing the 42nd DRDO Directors' Conference.",
+     "caption_he": "שר ההגנה ההודי ראג'נאת סינג חנך את כנס מנהלי DRDO ה-42 בניו דלהי",
+     "credit_en": "Photo: DRDO India",
+     "credit_he": "תמונה: DRDO הודו",
+     "local_src": "img/2026-11-30-1700/A3.jpg"
+    }
+   }
+  },
   "2026-11-30-1600": {
    "date": "2026-11-30",
    "slot": "1600",
