@@ -201,6 +201,104 @@
       outline: none;
     }
 
+    /* Apple iOS Spotlight Feed Search Bar */
+    .feed-search-wrap {
+      position: relative;
+      margin-bottom: 12px;
+    }
+    .feed-search-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 0.5px solid var(--hairline);
+      border-radius: 14px;
+      padding: 8px 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .feed-search-box:focus-within {
+      border-color: var(--crimson);
+      box-shadow: 0 0 0 3px var(--crimson-soft);
+    }
+    .feed-search-icon {
+      width: 16px;
+      height: 16px;
+      stroke: var(--text-ter);
+      fill: none;
+      stroke-width: 2.2;
+      flex-shrink: 0;
+    }
+    .feed-search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+      min-width: 0;
+    }
+    .feed-search-input::placeholder { color: var(--text-ter); }
+    .feed-search-clear {
+      background: var(--surface-sec);
+      border: none;
+      color: var(--text-sec);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      flex-shrink: 0;
+    }
+    .feed-search-clear.visible { display: inline-flex; }
+    .search-suggest-scroller {
+      display: none;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-top: 8px;
+      padding-bottom: 2px;
+    }
+    .search-suggest-scroller::-webkit-scrollbar { display: none; }
+    .search-suggest-scroller.open { display: flex; }
+    .search-suggest-chip {
+      background: var(--surface);
+      border: 0.5px solid var(--hairline);
+      color: var(--text-sec);
+      padding: 4px 11px;
+      border-radius: 14px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .search-suggest-chip:active { transform: scale(0.96); }
+    mark.search-hl {
+      background: rgba(250, 45, 72, 0.22);
+      color: inherit;
+      padding: 0 2px;
+      border-radius: 4px;
+    }
+    .matched-dossier-banner {
+      background: var(--surface);
+      border: 1px solid var(--crimson);
+      border-radius: 18px;
+      padding: 12px 15px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--card-shadow);
+    }
+
     .header-title-row {
       display: flex;
       align-items: baseline;
@@ -804,6 +902,15 @@
       <h1 class="apple-large-title">Defense Pulse</h1>
     </div>
 
+    <div class="feed-search-wrap" id="feed-search-wrap">
+      <div class="feed-search-box">
+        <svg class="feed-search-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+        <input type="search" class="feed-search-input" id="feed-search-input" autocomplete="off" placeholder="חפש מערכת, חברה, מדינה או נושא (למשל: אלביט, חץ 3, לייזר, F-35)..." />
+        <button type="button" class="feed-search-clear" id="feed-search-clear" aria-label="Clear search">✕</button>
+      </div>
+      <div class="search-suggest-scroller" id="search-suggest-row"></div>
+    </div>
+
     <div class="topic-pills-scroller" id="domain-pills">
       <button type="button" class="topic-pill active" data-domain="all" id="pill-all">היום</button>
       <button type="button" class="topic-pill" data-domain="personal" id="pill-personal">הפיד שלי</button>
@@ -944,7 +1051,7 @@
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-canonical-v9') caches.delete(k);
+            if (k !== 'defense-pulse-canonical-v10') caches.delete(k);
           });
         }).catch(() => {});
       }
@@ -1089,6 +1196,8 @@
         tab: "today", // 'today' | 'map'
         domain: "all", // 'all' | 'personal' | 'air' | 'aerial' | 'strike' | 'naval'
         country: null, // canonical country code, e.g. 'IL', 'US', 'DE', or null
+        searchQuery: "",
+        searchFocused: false,
         countrySearchQuery: "",
         editionFilter: null,
         renderedCount: 25,
@@ -1101,6 +1210,179 @@
         analystStory: null,
         analystHistory: [],
         showKeySetup: false
+      };
+
+      // ========================================================================
+      // BILINGUAL DEFENSE SPOTLIGHT SEARCH ENGINE (Synonyms + Highlighting)
+      // ========================================================================
+      const SEARCH_SYNONYMS = [
+        ["אלביט", "elbit"],
+        ["רפאל", "rafael"],
+        ["תעשייה אווירית", "תעא", "תע״א", "iai", "israel aerospace"],
+        ["סמארט שוטר", "smart shooter", "smash"],
+        ["כיפת ברזל", "iron dome", "tamir"],
+        ["מגן אור", "iron beam", "לייזר", "laser"],
+        ["חץ", "arrow"],
+        ["קלע דוד", "david׳s sling", "davids sling"],
+        ["ברק", "barak"],
+        ["כטב״ם", "כטבמ", "רחפן", "רחפנים", "uav", "uas", "drone", "loitering"],
+        ["כשב״ם", "כשבמ", "כלי שיט בלתי מאויש", "usv", "uuv"],
+        ["צוללת", "צוללות", "submarine"],
+        ["פריגטה", "קורבטה", "frigate", "corvette"],
+        ["היפר-קולי", "היפרסוני", "היפר קולי", "hypersonic"],
+        ["מכ״ם", "מכם", "radar"],
+        ["לוויין", "לווין", "חלל", "satellite", "space"],
+        ["אדיר", "f-35", "f35"],
+        ["פטריוט", "patriot", "pac-3"],
+        ["ריינמטאל", "rheinmetall"],
+        ["לוקהיד", "lockheed"],
+        ["ריית׳און", "רייתאון", "raytheon", "rtx"],
+        ["אנדוריל", "anduril"],
+        ["בייקר", "baykar"],
+        ["צה״ל", "צהל", "idf"]
+      ];
+
+      function normSearchStr(s) {
+        return String(s || "")
+          .toLowerCase()
+          .replace(/["״]/g, "״")
+          .replace(/['׳]/g, "׳")
+          .trim();
+      }
+
+      function getSearchTermGroups(rawQ) {
+        const q = normSearchStr(rawQ);
+        if (!q) return [];
+        const groups = [];
+        // Check multi-word phrase synonyms first
+        let remaining = q;
+        for (const synGroup of SEARCH_SYNONYMS) {
+          const normSyns = synGroup.map(normSearchStr);
+          for (const phrase of normSyns) {
+            if (phrase.includes(" ") && remaining.includes(phrase)) {
+              groups.push(normSyns);
+              remaining = remaining.replace(phrase, " ").trim();
+              break;
+            }
+          }
+        }
+        const tokens = remaining.split(/\s+/).filter(Boolean);
+        for (const tok of tokens) {
+          let matchedGroup = null;
+          for (const synGroup of SEARCH_SYNONYMS) {
+            const normSyns = synGroup.map(normSearchStr);
+            if (normSyns.some(s => s === tok || (tok.length >= 3 && s.includes(tok)))) {
+              matchedGroup = Array.from(new Set([tok, ...normSyns]));
+              break;
+            }
+          }
+          groups.push(matchedGroup || [tok]);
+        }
+        return groups;
+      }
+
+      function getItemSearchBlob(it) {
+        if (it._searchBlob) return it._searchBlob;
+        const sysTxt = (it.systems || []).map(s => `${s.name_en || ""} ${s.name_he || ""} ${s.manufacturer || ""} ${s.category_en || ""} ${s.category_he || ""}`).join(" ");
+        const srcTxt = (it.src || []).map(s => s.t || "").join(" ");
+        const cCodes = getItemCountryCodes(it).map(c => {
+          const m = getCountryMeta(c);
+          return `${m.he} ${m.en} ${c}`;
+        }).join(" ");
+        it._searchBlob = normSearchStr([
+          tText(it.h, "he"), tText(it.h, "en"),
+          tText(it.s, "he"), tText(it.s, "en"),
+          tText(it.what, "he"), tText(it.what, "en"),
+          tText(it.why, "he"), tText(it.why, "en"),
+          tText(it.israel, "he"), tText(it.israel, "en"),
+          tText(it.figs, "he"), tText(it.figs, "en"),
+          it.country || "", it.countryHe || "",
+          it.type || "", it.typeHe || "",
+          sysTxt, srcTxt, cCodes
+        ].join(" "));
+        return it._searchBlob;
+      }
+
+      function itemMatchesSearch(it, groups) {
+        if (!groups || !groups.length) return true;
+        const blob = getItemSearchBlob(it);
+        return groups.every(alts => alts.some(term => blob.includes(term)));
+      }
+
+      function escAndHighlight(text, rawQuery) {
+        const safe = esc(text || "");
+        const q = (rawQuery || "").trim();
+        if (!q || q.length < 2) return safe;
+        const groups = getSearchTermGroups(q);
+        const flatTerms = Array.from(new Set(groups.flat())).filter(t => t.length >= 2);
+        if (!flatTerms.length) return safe;
+        // Escape regex special chars and allow flexible quote matching
+        const escapedPatterns = flatTerms
+          .sort((a, b) => b.length - a.length)
+          .map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/״/g, '["״]').replace(/׳/g, "['׳]"));
+        try {
+          const rx = new RegExp(`(${escapedPatterns.join("|")})`, "gi");
+          return safe.replace(rx, '<mark class="search-hl">$1</mark>');
+        } catch (e) {
+          return safe;
+        }
+      }
+
+      function findMatchedCatalogSystem(rawQuery) {
+        const q = normSearchStr(rawQuery);
+        if (!q || q.length < 2) return null;
+        const groups = getSearchTermGroups(q);
+        const catalog = feed.weapon_catalog || [];
+        for (const w of catalog) {
+          const wBlob = normSearchStr(`${w.name_en || ""} ${w.name_he || ""} ${w.manufacturer || ""}`);
+          if (groups.every(alts => alts.some(t => wBlob.includes(t)))) {
+            return w;
+          }
+        }
+        return null;
+      }
+
+      function saveRecentSearch(q) {
+        const clean = (q || "").trim();
+        if (clean.length < 2) return;
+        try {
+          let arr = JSON.parse(localStorage.getItem("defense_pulse_recent_searches") || "[]");
+          arr = [clean, ...arr.filter(x => x.toLowerCase() !== clean.toLowerCase())].slice(0, 4);
+          localStorage.setItem("defense_pulse_recent_searches", JSON.stringify(arr));
+        } catch (e) {}
+      }
+
+      function renderSearchSuggestions(he) {
+        const row = document.getElementById("search-suggest-row");
+        if (!row) return;
+        let recents = [];
+        try { recents = JSON.parse(localStorage.getItem("defense_pulse_recent_searches") || "[]"); } catch (e) {}
+        const defaults = he
+          ? ["אלביט", "רפאל", "תעשייה אווירית", "מגן אור", "חץ 3", "כטב״ם מיירט", "היפר-קולי", "צוללות", "F-35"]
+          : ["Elbit", "Rafael", "IAI", "Iron Beam", "Arrow 3", "Interceptor Drone", "Hypersonic", "Submarine", "F-35"];
+        const merged = Array.from(new Set([...recents, ...defaults])).slice(0, 10);
+        row.innerHTML = merged.map(term =>
+          `<button type="button" class="search-suggest-chip" data-suggest-term="${esc(term)}">🔍 ${esc(term)}</button>`
+        ).join("");
+        row.classList.toggle("open", Boolean(state.searchFocused || state.searchQuery));
+        row.querySelectorAll("[data-suggest-term]").forEach(btn => {
+          btn.addEventListener("mousedown", (e) => e.preventDefault());
+          btn.addEventListener("click", () => {
+            const val = btn.getAttribute("data-suggest-term") || "";
+            setFeedSearchQuery(val, true);
+          });
+        });
+      }
+
+      window.setFeedSearchQuery = function(val, recordRecent = false) {
+        state.searchQuery = val || "";
+        state.renderedCount = 30;
+        const inp = document.getElementById("feed-search-input");
+        const clr = document.getElementById("feed-search-clear");
+        if (inp && inp.value !== state.searchQuery) inp.value = state.searchQuery;
+        if (clr) clr.classList.toggle("visible", Boolean(state.searchQuery.trim()));
+        if (recordRecent && state.searchQuery.trim()) saveRecentSearch(state.searchQuery);
+        render();
       };
 
       function esc(s) {
@@ -1260,6 +1542,10 @@
         }
         if (state.country) {
           list = list.filter(i => getItemCountryCodes(i).includes(state.country));
+        }
+        if (state.searchQuery && state.searchQuery.trim()) {
+          const groups = getSearchTermGroups(state.searchQuery);
+          list = list.filter(i => itemMatchesSearch(i, groups));
         }
         return list;
       }
@@ -2136,9 +2422,13 @@ ${relatedContext || "None"}`;
       }
 
       function getMapItems() {
-        const base = state.country
+        let base = state.country
           ? globalTimeline.filter(i => getItemCountryCodes(i).includes(state.country))
           : globalTimeline;
+        if (state.searchQuery && state.searchQuery.trim()) {
+          const groups = getSearchTermGroups(state.searchQuery);
+          base = base.filter(i => itemMatchesSearch(i, groups));
+        }
         return base.slice(0, 75);
       }
 
@@ -2347,8 +2637,8 @@ ${relatedContext || "None"}`;
                 <span class="mag-time">${formatShortTime(it._wend, he)}</span>
               </div>
 
-              <h2 class="mag-headline">${esc(tText(it.h, state.lang))}</h2>
-              <p class="mag-summary">${esc(tText(it.what, state.lang))}</p>
+              <h2 class="mag-headline">${escAndHighlight(tText(it.h, state.lang), state.searchQuery)}</h2>
+              <p class="mag-summary">${escAndHighlight(tText(it.what, state.lang), state.searchQuery)}</p>
 
               ${(figsStr || whyStr || ilStr) ? `
                 <details class="mag-details">
@@ -2452,6 +2742,13 @@ ${relatedContext || "None"}`;
         countryBtn.textContent = state.country ? `${getCountryDisplay(state.country, he, true)} ▾` : (he ? "🌍 מדינה ▾" : "🌍 Country ▾");
         countryBtn.classList.toggle("active-filter", Boolean(state.country));
 
+        const searchInp = document.getElementById("feed-search-input");
+        if (searchInp) {
+          searchInp.placeholder = he
+            ? "חפש מערכת, חברה, מדינה או נושא (למשל: אלביט, חץ 3, לייזר, F-35)..."
+            : "Search system, company, country, or topic (e.g., Elbit, Arrow 3, Laser, F-35)...";
+        }
+        renderSearchSuggestions(he);
         renderQuickCountryBar(he);
 
         document.getElementById("pill-all").textContent = he ? "היום" : "Today";
@@ -2488,20 +2785,36 @@ ${relatedContext || "None"}`;
 
         filteredCache = getFilteredItems();
         let html = "";
-        if (state.country || state.editionFilter) {
+        const activeQ = (state.searchQuery || "").trim();
+        if (activeQ || state.country || state.editionFilter) {
           const activeLabel = [
+            activeQ ? `"${activeQ}"` : null,
             state.country ? getCountryDisplay(state.country, he, true) : null,
             state.editionFilter || null
           ].filter(Boolean).join(" · ");
           html += `
             <div class="filter-active-row">
               <span>${esc(activeLabel)} (${filteredCache.length} ${he ? "דיווחים" : "reports"})</span>
-              <button type="button" id="btn-clear-active-filters" style="background:none;border:none;color:var(--crimson);font-weight:800;cursor:pointer;font-family:inherit;">${he ? "נקה סינון ✕" : "Clear ✕"}</button>
+              <button type="button" id="btn-clear-active-filters" style="background:none;border:none;color:var(--crimson);font-weight:800;cursor:pointer;font-family:inherit;">${he ? "נקה הכל ✕" : "Clear All ✕"}</button>
             </div>
           `;
         }
+        if (activeQ) {
+          const matchedSys = findMatchedCatalogSystem(activeQ);
+          if (matchedSys) {
+            html += `
+              <div class="matched-dossier-banner">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:800;color:var(--crimson);text-transform:uppercase;">${he ? "תיק אמל״ח תואם במאגר" : "Matched Weapon System Dossier"}</div>
+                  <div style="font-size:0.96rem;font-weight:800;margin-top:2px;">${esc(he ? (matchedSys.name_he || matchedSys.name_en) : matchedSys.name_en)} · <span style="color:var(--text-sec);font-weight:600;">${esc(matchedSys.manufacturer)}</span></div>
+                </div>
+                <button type="button" class="sys-pill-btn" style="background:var(--crimson);color:#fff;padding:7px 14px;" onclick="openWeaponSheet('${encodeURIComponent(JSON.stringify(matchedSys))}')">${he ? "פתח מפרט ←" : "Specs →"}</button>
+              </div>
+            `;
+          }
+        }
         if (filteredCache.length === 0) {
-          html += `<div style="text-align:center;padding:36px 16px;color:var(--text-sec);font-size:0.95rem;">${he ? "לא נמצאו דיווחים התואמים לסינון שנבחר." : "No reports match the selected filter."}</div>`;
+          html += `<div style="text-align:center;padding:36px 16px;color:var(--text-sec);font-size:0.95rem;">${he ? "לא נמצאו דיווחים התואמים לחיפוש או לסינון שנבחר." : "No reports match your search or selected filters."}</div>`;
         }
         html += `<div class="cards-stack" id="cards-stack"></div><div id="scroll-sentinel" style="height:24px;"></div>`;
         main.innerHTML = html;
@@ -2510,13 +2823,53 @@ ${relatedContext || "None"}`;
           clearBtn.addEventListener("click", () => {
             state.country = null;
             state.editionFilter = null;
-            render();
+            setFeedSearchQuery("", false);
           });
         }
         renderBatch();
         setupSentinel();
         renderMiniplayer();
       }
+
+      const feedSearchInp = document.getElementById("feed-search-input");
+      const feedSearchClr = document.getElementById("feed-search-clear");
+      if (feedSearchInp) {
+        feedSearchInp.addEventListener("focus", () => {
+          state.searchFocused = true;
+          renderSearchSuggestions(state.lang === "he");
+        });
+        feedSearchInp.addEventListener("blur", () => {
+          setTimeout(() => {
+            state.searchFocused = false;
+            if (state.searchQuery.trim()) saveRecentSearch(state.searchQuery);
+            renderSearchSuggestions(state.lang === "he");
+          }, 160);
+        });
+        feedSearchInp.addEventListener("input", () => {
+          setFeedSearchQuery(feedSearchInp.value, false);
+        });
+        feedSearchInp.addEventListener("keydown", (ev) => {
+          if (ev.key === "Escape") {
+            setFeedSearchQuery("", false);
+            feedSearchInp.blur();
+          } else if (ev.key === "Enter") {
+            saveRecentSearch(feedSearchInp.value);
+            feedSearchInp.blur();
+          }
+        });
+      }
+      if (feedSearchClr) {
+        feedSearchClr.addEventListener("click", () => {
+          setFeedSearchQuery("", false);
+          if (feedSearchInp) feedSearchInp.focus();
+        });
+      }
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "/" && document.activeElement && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
+          ev.preventDefault();
+          if (feedSearchInp) feedSearchInp.focus();
+        }
+      });
 
       rebuildTimelineFromFeed();
       render();
