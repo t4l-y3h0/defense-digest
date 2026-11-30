@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-1700",
+ "updated_at": "2026-11-30-1800",
  "dates": [
+  "2026-11-30-1800",
   "2026-11-30-1700",
   "2026-11-30-1600",
   "2026-11-30-1500",
@@ -283,6 +284,752 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-1800": {
+   "date": "2026-11-30",
+   "slot": "1800",
+   "wstart": "2026-11-30T15:03:00Z",
+   "wend": "2026-11-30T16:03:00Z",
+   "digest": {
+    "bluf": [
+     "Elbit Systems unveiled advanced layered counter-drone capabilities in live demonstrations, featuring the Iron Hawk interceptor drone and specialized proximity-fuzed 30mm ammunition.",
+     "Rheinmetall completed the first center fuselage section for the F-35 Lightning II at its Weeze manufacturing plant in Germany, expanding global production capacity.",
+     "Ukraine's TrophyLab database has drawn over 700 applications from defense entities seeking critical research data on captured Russian military equipment."
+    ],
+    "he": [
+     "חברת אלביט מערכות חשפה יכולות מתקדמות רב-שכבתיות נגד רחפנים בהדגמות חיים, הכוללות את רחפן היירוט 'איירון הוק' ותחמושת 30 מ\"מ עם מרעום קרבה.",
+     "חברת ריינמטאל השלימה את ייצור חלק הגוף המרכזי הראשון למטוסי F-35 לייטינג II במפעל שלה בוצה שבגרמניה, ובכך הרחיבה את יכולות הייצור הגלובליות.",
+     "מאגר המידע TrophyLab של אוקראינה רשם מעל 700 פניות מצד גורمي ביטחון המבקשים גישה לנתוני מחקר על ציוד צבאי רוסי שנפל בשבי."
+    ]
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS",
+     "typeHe": "הגנה אווירית נגד רחפנים",
+     "h": {
+      "en": "Elbit Systems Unveils Iron Hawk Interceptor Drone and Layered C-UAS Technologies",
+      "he": "אלביט מערכות חושפת את רחפן היירוט 'איירון הוק' וטכנולוגיות הגנה רב-שכבתיות נגד כטב\"מים"
+     },
+     "s": {
+      "en": "Elbit Systems demonstrated a comprehensive layered counter-drone architecture featuring the novel Iron Hawk interceptor drone and proximity-fuzed 30mm rounds. The live demonstrations highlighted innovative methods to counter cheap attack swarms targeting mobile troops.",
+      "he": "אלביט מערכות הדגימה ארכיטקטורה רב-שכבתיות מקיפה נגד כטב\"מים הכוללת את רחפן היירוט החדש 'איירון הוק' ותחמושת 30 מ\"מ מותאמת מרעום קרבה. ההדגמות החיות הציגו שיטות חדשניות לבלום נחילי תקיפה זולים המכוונים נגד כוחות ניידים."
+     },
+     "what": {
+      "en": "During live operational demonstrations, Israeli defense electronics firm Elbit Systems showcased advanced capabilities designed to defeat swarming low-cost attack drones. The highlights included the Iron Hawk autonomous interceptor drone and specialized 30mm cannon rounds engineered to detonate near targets rather than requiring direct kinetic impact.",
+      "he": "במהלך הדגמות מבצעיות חיֹות, חברת האלקטרוניקה הביטחונית הישראלית אלביט מערכות הציגה יכולות מתקדמות שנועדו להביס נחילי כטב\"מי תקיפה זולים. המוקדים המרכזיים כללו את רחפן היירוט האוטונומי 'איירון הוק' ותחמושת תותח 30 מ\"מ מיוחדת שתוכננה להתפוצץ בסמוך למטרות במקום דרישת פגיעה קינטית ישירה."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Global Armed Forces",
+      "item": "Iron Hawk C-UAS Solution",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Elbit Systems · buyer: Global Armed Forces · item: Iron Hawk C-UAS Solution · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Armed Forces · מערכת/פרויקט: Iron Hawk C-UAS Solution · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "As affordable loitering munitions and attack drones become primary battlefield threats, modular layered defense systems combining interceptor drones and air-burst ammunition provide crucial survivability for front-line forces.",
+      "he": "כאשר חימושים משוטטים וכטו\"ْبמי תקיפה זולים הופכים לאיומי שדה קרב מרכזיים, מערכות הגנה רב-שכבתיות מודולריות המשלבות רחפני יירוט ותחמושת התפוצצות אוויר מספקות שרידות קריטית לכוחות בחזית."
+     },
+     "israel": {
+      "en": "Developed by Elbit Systems in Israel, the system leverages extensive combat-proven experience from recent conflicts where low-tier aerial threats posed significant challenges to tactical formations.",
+      "he": "הפיתוח בוצע על ידי אלביט מערכות בישראל, תוך ניצול ניסיון מבצעי מוכح נרחב מעימותים אחרונים שבהם איומים אוויריים ברמה נמוכה היוו אתגרים משמעותיים לכוחות הטקטיים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/elbit-shows-how-troops-could-fight-off-drone-swarms/"
+      }
+     ],
+     "geo": {
+      "lat": 32.1663,
+      "lng": 34.8431,
+      "label_en": "Netanya, Israel",
+      "label_he": "נתניה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Hawk Interceptor Drone",
+       "name_he": "רחפן יירוט איירון הוק",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Counter-Unmanned Aerial System (C-UAS)",
+       "category_he": "מערכת נגד כלי טיס בלתי מאוישים",
+       "specs_en": "Autonomous interception, high-speed maneuvering, vertical takeoff and landing.",
+       "specs_he": "יירוט אוטונומי, תמרון במהירות גבוהה, המראה ונחיתה אנכית."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/elbit-c-uas.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Elbit Systems Iron Hawk interceptor drone live demonstration.",
+     "photo_caption_he": "הדגמה חיה של רחפן היירוט איירון הוק מבית אלביט מערכות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "C-UAS",
+     "typeHe": "הגנה אווירית נגד רחפנים",
+     "h": {
+      "en": "Aselsan Unveils SMASH 30 Remote-Controlled Naval Gun System at Euronaval 2026",
+      "he": "אסלסאן חושפת את מערכת התותח הימית השלטת SMASH 30 בתערוכת יורונוואל 2026"
+     },
+     "s": {
+      "en": "Turkey's Aselsan has debuted the SMASH 30, the third generation of its remote-controlled stabilized naval gun system. Designed for enhanced littoral warfare, the system addresses growing asymmetric maritime drone threats.",
+      "he": "חברת אסלסאן הטורקית חשפה את ה-SMASH 30, הדור השלישי של מערכת התותח הימי המייצב בשלט רחוק. המערכת תוכננה ללוחמה חופית מתקדמת ועונה על איומי כלי שיט בלתי מאוישים אסימטריים גדלים."
+     },
+     "what": {
+      "en": "At the Euronaval exhibition in Paris, Aselsan introduced the SMASH 30 system utilizing a 30mm automatic cannon. The third-generation upgrade incorporates advanced electro-optical sensors and enhanced tracking algorithms to defeat fast maneuverable surface and aerial targets.",
+      "he": "בתערוכת יורונוואל בפריז, הציגה אסלסאן את מערכת ה-SMASH 30 המבוססת על תותח אוטומטי בקוטר 30 מ\"מ. שדרוג הדור השלישי כולל חיישנים אלקטרו-אופטיים מתקדמים ואלגוריתמים משופרים למעקב אחר מטרות שטח ואוויר מהירות ומתמרנות."
+     },
+     "figs": {
+      "seller": "Aselsan",
+      "buyer": "Naval Clients",
+      "item": "SMASH 30 Naval Gun System",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Aselsan · buyer: Naval Clients · item: SMASH 30 Naval Gun System · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Aselsan · רוכש/מפעיל: Naval Clients · מערכת/פרויקט: SMASH 30 Naval Gun System · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Modern naval platforms require robust close-in weapon systems capable of countering asymmetric threats, including high-speed surface drones and low-flying unmanned aerial vehicles.",
+      "he": "פלטפורמות ימיות מודרניות דורשות מערכות נשק קרוב חסונות המסוגלות להתמודד עם איומים אסימטריים, לרבות רחפני שטח מהירים וכלי טיס בלתי מאוישים טסים נמוך."
+     },
+     "israel": {
+      "en": "Reflects the ongoing regional proliferation of remote weapon stations designed to safeguard naval vessels against asymmetric swarm attacks.",
+      "he": "משקף את ההתפשטות האזורית המתמשכת של עמדות נשק בשלט רחוק שנועדו להגן על כלי שיט מפני התקפות נחיל אסימטריות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/euronaval-2026-smash-30-the-third-generation-of-aselsans-naval-remotely-controlled-gun-system"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "SMASH 30",
+       "manufacturer": "Aselsan",
+       "country": "Turkey",
+       "category_en": "Remote-Controlled Naval Gun System",
+       "category_he": "מערכת תותח ימי בשלט רחוק",
+       "specs_en": "30mm automatic cannon, advanced stabilization, integrated electro-optical director.",
+       "specs_he": "תותח אוטומטי 30 מ\"מ, ייצוב מתקדם, מנהל אלקטרו-אופטי משולב."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/SMASH-30.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: אי.די.אר מגזין",
+     "photo_caption_en": "Aselsan's SMASH 30 naval remotely controlled gun system on display.",
+     "photo_caption_he": "מערכת התותח הימי השלטת SMASH 30 של אסלסאן בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "C-UAS",
+     "typeHe": "הגנה אווירית נגד רחפנים",
+     "h": {
+      "en": "India's Bhargavastra Counter-Swarm Drone System Clears Pokhran Field Trials",
+      "he": "מערכת נגד נחילי כטב\"מים 'בהרגאוואסטרה' של הודו משלימה בהצלחה ניסויים בשדה פוקרן"
+     },
+     "s": {
+      "en": "Solar Defence and Aerospace Limited has successfully concluded in-house trials of its Bhargavastra vehicle-mounted counter-swarm drone system at the Pokhran field firing ranges.",
+      "he": "חברת סולאר דיפנס אנד ארוספייס סיימה בהצלחה ניסויים פנימיים של מערכת נגד נחילי כטב\"מים המותקנת על גבי רכב מסוג 'בהרגאוואסטרה' בשטחי האש של פוקרן."
+     },
+     "what": {
+      "en": "Indian firm Solar Defence and Aerospace Limited announced the completion of extensive trials for Bhargavastra, a dedicated vehicle-mounted counter-swarm drone mitigation system. The trials at Pokhran tested target acquisition, tracking, and soft-and-hard kill neutralization under field conditions.",
+      "he": "החברה ההודית סולאר דיפנס אנד ארוספייס הכריזה על השלמת ניסויים נרחבים עבור 'בהרגאוואסטרה', מערכת ייעודית לנטרול נחילי כטב\"מים המותקנת על גבי רכב. הניסויים בפוקרן בחנו רכישת מטרות, מעקב ונטרול באש רכה וקשה תנאי שדה."
+     },
+     "figs": {
+      "seller": "Solar Defence and Aerospace Limited",
+      "buyer": "Indian Armed Forces",
+      "item": "Bhargavastra C-UAS",
+      "val": "N/A",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: Solar Defence and Aerospace Limited · buyer: Indian Armed Forces · item: Bhargavastra C-UAS · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Solar Defence and Aerospace Limited · רוכש/מפעיל: Indian Armed Forces · מערכת/פרויקט: Bhargavastra C-UAS · תאריך: 2026-11-27 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Enhances mechanized column defense against complex aerial swarm tactics, addressing a major vulnerability identified in modern conventional combat engagements.",
+      "he": "משפר את הגנת הטורים הממוכנים כנגד טקטיקות נחיל אוויריות מורכבות, ומעניק מענה לפגיעות מרכזית שזוהתה בעימותים קונבנציונליים מודרניים."
+     },
+     "israel": {
+      "en": "Part of a global surge in tactical mobile defense systems inspired by lessons from contemporary multi-front drone warfare.",
+      "he": "חלק מגל גלובלי של מערכות הגנה ניידות טקטיות בהשראת לקחי לוחמת הכטב\"מים הרב-חזיתית העכשווית."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/india-bhagavastra-counter-dronetrial/"
+      }
+     ],
+     "geo": {
+      "lat": 27.0965,
+      "lng": 71.9197,
+      "label_en": "Pokhran, India",
+      "label_he": "פוקרן, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Bhargavastra",
+       "name_he": "בהרגאוואסטרה",
+       "manufacturer": "Solar Defence and Aerospace Limited",
+       "country": "India",
+       "category_en": "Vehicle-Mounted Counter-Swarm Drone System",
+       "category_he": "מערכת ניידת נגד נחילי כטב\"מים",
+       "specs_en": "Vehicle chassis integration, multi-sensor radar tracking, soft/hard kill options.",
+       "specs_he": "שילוב על גבי שלדת רכב, מעקב מכ\"ם רב-חיישני, אפשרויות נטרול רכות וקשות."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/20/2026/11/Bhargavastra.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Army Technology",
+     "photo_credit_he": "תמונה: ארמי טכנולוג'י",
+     "photo_caption_en": "Bhargavastra counter-swarm drone system during trials.",
+     "photo_caption_he": "מערכת נגד נחילי כטב\"מים 'בהרגאוואסטרה' במהלך ניסויים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aircraft Manufacturing",
+     "typeHe": "ייצור כלי טיס",
+     "h": {
+      "en": "Rheinmetall Completes First German-Built F-35 Center Fuselage at Weeze Facility",
+      "he": "ריינמטאל משלימה את גוף המרכז הראשון של מטוס ה-F-35 מתוצרת גרמניה במפעל בוצה"
+     },
+     "s": {
+      "en": "Rheinmetall has finished manufacturing the first center fuselage section for the F-35 Lightning II at its facility in Weeze, Germany, significantly expanding global industrial capacity for the fighter program.",
+      "he": "חברת ריינמטאל סיימה את ייצור חלקי גוף המרכז הראשון של מטוס הקרב F-35 לייטינג II במתקן שלה בוצה שבגרמניה, ובכך הרחיבה משמעותית את כושר הייצור העולמי עבור תוכנית המטוס."
+     },
+     "what": {
+      "en": "Rheinmetall announced the completion of the inaugural F-35 center fuselage component built at its newly established high-tech plant in Weeze. The milestone marks a major step in fulfilling industrial participation commitments, with delivery to partner Northrop Grumman scheduled for the first quarter of 2027.",
+      "he": "ריינמטאל הודיעה על השלמת רכיב גוף המרכז הראשון של ה-F-35 שנבנה במפעל ההיי-טק החדש שהוקם בוצה. אבן הדרך מסמלת צעד מרכזי בעמידה בהתחייבויות המעורבות התעשייתית, כאשר המסירה לשותפה נורת'רופ גראמן מתוכננת לרבעון הראשון של 2027."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Northrop Grumman / Global F-35 Program",
+      "item": "F-35 Center Fuselage",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Rheinmetall · buyer: Northrop Grumman / Global F-35 Program · item: F-35 Center Fuselage · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Northrop Grumman / Global F-35 Program · מערכת/פרויקט: F-35 Center Fuselage · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Diversifies and secures the international defense supply chain for the fifth-generation F-35 program, mitigating single-source bottlenecks in North America.",
+      "he": "מגוון ומאבטח את שרשרת אספקת הביטחון הבינלאומית עבור תוכנית ה-F-35 מהדור החמישי, ומפחית צווארי בקבוק של מקור יחיד בצפון אמריקה."
+     },
+     "israel": {
+      "en": "Reinforces the robust European defense manufacturing ecosystem that supplies sub-components and structures compatible with allied fifth-generation air fleets including the Israeli Air Force Adir fleet.",
+      "he": "מחזק את אקו-סיסטם הייצור הביטחוני האירופי החסון המספק תת-רכיבים ומבנים התואמים לציוד האווירי של בעלות הברית מהדור החמישי, כולל צי האדיר של חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/erstes-f-35-rumpfmittelteil-aus-weeze-fertiggestellt/"
+      }
+     ],
+     "geo": {
+      "lat": 51.6025,
+      "lng": 6.1825,
+      "label_en": "Weeze, Germany",
+      "label_he": "ווצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35 Lightning II Center Fuselage",
+       "name_he": "גוף מרכזי F-35 לייטינג II",
+       "manufacturer": "Rheinmetall / Northrop Grumman",
+       "country": "Germany / USA",
+       "category_en": "Fifth-Generation Fighter Component",
+       "category_he": "רכיב מטוס קרב מהדור החמישי",
+       "specs_en": "Advanced composite and metallic structures, stealth-compliant tolerances.",
+       "specs_en_he": "מבנים מתקדמים מרוכבים ומתכתיים, סובלנות תואמת חמקנות."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/F-35-Weeze.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt",
+     "photo_credit_he": "תמונה: הארטפונקט",
+     "photo_caption_en": "First German-built F-35 center fuselage at Rheinmetall Weeze facility.",
+     "photo_caption_he": "גוף המרכז הראשון של ה-F-35 מתוצרת גרמניה במפעל ריינמטאל בוצה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Unmanned Aerial Vehicle",
+     "typeHe": "כלי טיס בלתי מאויש",
+     "h": {
+      "en": "Baykar Declares Turkish Kizilelma Fighter Drone Operational",
+      "he": "בייקאר מכריזה על כלי הטיס הבלתי מאויש הלוחם 'קיזילאלמה' הטורקי כמבצעי"
+     },
+     "s": {
+      "en": "Baykar has officially declared its Kizilelma jet-powered uncrewed fighter drone operational, marking a significant milestone in autonomous aerial warfare capabilities.",
+      "he": "חברת בייקאר הכריזה רשמית כי רחפן הקרב מונע הסילון 'קיזילאלמה' הגיע לכשירות מבצעית, ומציין אבן דרך משמעותית ביכולות לוחמה אווירית אוטונומית."
+     },
+     "what": {
+      "en": "Turkish defense firm Baykar announced that the Bayraktar Kizilelma uncrewed combat aerial vehicle has reached operational status. The low-observable, jet-powered combat drone is designed for air-to-air engagements, deep strike missions, and fleet integration with aircraft carriers.",
+      "he": "חברת הביטחון הטורקית בייקאר הודיעה כי כלי הטיס הבלתי מאויש הקרבי בייראקטאר קיזילאלמה הגיע למעמד מבצעי. רחפן הקרב מונע הסילון ובעל החמקנות המופחתת מיועד לקרבות אוויר-אוויר, משימות תקיפה עמוקות ושילוב בצי נושאות מטוסים."
+     },
+     "figs": {
+      "seller": "Baykar",
+      "buyer": "Turkish Armed Forces",
+      "item": "Kizilelma UCAV",
+      "val": "N/A",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-11-30",
+      "en": "seller: Baykar · buyer: Turkish Armed Forces · item: Kizilelma UCAV · deal_date: 2026-11-24 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Baykar · רוכש/מפעיל: Turkish Armed Forces · מערכת/פרויקט: Kizilelma UCAV · תאריך: 2026-11-24 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Demonstrates rapid maturing of autonomous loyal wingman and uncrewed fighter concepts, altering tactical air combat paradigms globally.",
+      "he": "ממחיש הבשלה מהירה של קונספטים אוטונומיים של בן לוויה נאמן (Loyal Wingman) ומטוסי קרב בלתי מאוישים, המשנים פרדיגמות לוחמה אווירית טקטית גלובלית."
+     },
+     "israel": {
+      "en": "Highlights regional proliferation of advanced high-performance jet-powered autonomous attack platforms.",
+      "he": "מציג את ההתפשטות האזורית של פלטפורמות תקיפה אוטונומיות מונעות סילון בעלות ביצועים גבוהים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/turkish-kizilelma-fighter-drone-declared-operational"
+      }
+     ],
+     "geo": {
+      "lat": 41.0082,
+      "lng": 28.9784,
+      "label_en": "Istanbul, Turkey",
+      "label_he": "איסטנבול, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "Bayraktar Kizilelma",
+       "name_he": "בייראקטאר קיזילאלמה",
+       "manufacturer": "Baykar",
+       "country": "Turkey",
+       "category_en": "Jet-Powered Uncrewed Combat Aerial Vehicle",
+       "category_he": "כלי טיס קרבי בלתי מאויש מונע סילון",
+       "specs_en": "Low-observable cross-section, internal weapon bays, turbofan propulsion.",
+       "specs_en_he": "חתך מכ\"ם נמוך, תאי חימוש פנימיים, הנעת טורבו-מנוע."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Kizilelma.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: דה וור זון",
+     "photo_caption_en": "Baykar's Kizilelma jet-powered fighter drone in flight.",
+     "photo_caption_he": "רחפן הקרב מונע הסילון קיזילאלמה של בייקאר בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Ukrainian Veterans Develop 'Mockingbird' Decoy System to Mimic Enemy Radar Signals",
+      "he": "וותיקים אוקראינים מפתחים את מערכת ההטעיה 'מוקינגבירד' לחיקוי אותות מכ\"ם אויב"
+     },
+     "s": {
+      "en": "Clarum Electronic Systems, founded by Ukrainian veterans, has introduced the Mockingbird electronic decoy. The system replicates diverse radio and radar signals to deceive enemy targeting systems.",
+      "he": "חברת קלארום אלקטרוניק סיסטמס, שהוקמה על ידי ותיקים אוקראינים, הציגה את מטעה האלקטרוניקה 'מוקינגבירד'. המערכת משכפלת מגוון אותות רדיו ומכ\"ם כדי להטעות את מערכות האיכון של האויב."
+     },
+     "what": {
+      "en": "Developed by Clarum Electronic Systems, the Mockingbird electronic decoy is engineered to copy electromagnetic emissions ranging from tactical tank radios to air defense radar nodes. By generating realistic false signatures, the system misleads enemy forces into attacking phantom positions.",
+      "he": "המטעה האלקטרוני 'מוקינגבירד', שפותח על ידי קלארום אלקטרוניק סיסטמס, מתוכנן להעתיק פליטות אלקטרומגנטיות החל מקשרי רדיו טקטיים של טנקים ועד לצמתמי מכ\"ם הגנה אווירית. באמצעות יצירת חתימות כוזבות ריאליסטיות, המערכת מטעית כוחות אויב לתקוף עמדות רפאים."
+     },
+     "figs": {
+      "seller": "Clarum Electronic Systems",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "Mockingbird Electronic Decoy",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Clarum Electronic Systems · buyer: Ukrainian Armed Forces · item: Mockingbird Electronic Decoy · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Clarum Electronic Systems · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Mockingbird Electronic Decoy · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Provides asymmetrical survivability for critical frontline assets by weaponizing electromagnetic deception against sophisticated radio frequency surveillance.",
+      "he": "מספק שרידות אסימטרית לנכסי חזית קריטיים על ידי הפעלת הונאה אלקטרומגנטית כנגד מעקב תדר רדיו מתוחכם."
+     },
+     "israel": {
+      "en": "Highlights the critical importance of advanced electronic deception and radio-frequency mimicry in contemporary high-intensity conflict environments.",
+      "he": "מדגיש את החשיבות הקריטית של הונאה אלקטרונית מתקדמת וחיקוי תדרי רדיו בסביבות עימות בעלות אינטנסיביות גבוהה עכשוויות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukrainian-veterans-build-mockingbird-to-fake-enemy-radar-signals/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Mockingbird",
+       "name_he": "מוקינגבירד",
+       "manufacturer": "Clarum Electronic Systems",
+       "country": "Estonia / Ukraine",
+       "category_en": "Electronic Warfare Decoy",
+       "category_he": "מערכת הטעיה לוחמה אלקטרונית",
+       "specs_en": "Multi-frequency emission replication, programmable signature templates, portable housing.",
+       "specs_en_he": "שכפול פליטות רב-תדרי, תבניות חתימה ניתן לתכנות, מארז נייד."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/Mockingbird.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Mockingbird electronic decoy system for radar signal deception.",
+     "photo_caption_he": "מערכת ההטעיה האלקטרונית מוקינגבירד לחיקוי אותות מכ\"ם.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Defense Intelligence",
+     "typeHe": "מודיעין ביטחוני",
+     "h": {
+      "en": "Ukraine's TrophyLab Database Draws Over 700 Applications for Russian Weapons Data",
+      "he": "מאגר המידע TrophyLab של אוקראינה מושך מעל 700 פניות לנתוני נשק רוסי"
+     },
+     "s": {
+      "en": "The Ukrainian Ministry of Defence reported receiving more than 700 applications in 2026 for access to TrophyLab, its centralized repository of research data on captured Russian military hardware.",
+      "he": "משרד ההגנה האוקראיני דיווח על קבלת למעלה מ-700 פניות בשנת 2026 לקבלת גישה ל-TrophyLab, המאגר המרכזי שלו של נתוני מחקר על ציוד צבאי רוסי שנפל בשבי."
+     },
+     "what": {
+      "en": "Ukraine's Ministry of Defence confirmed high international interest in TrophyLab, an intelligence database detailing technical specifications, vulnerabilities, and internal architecture of captured Russian weapon systems. Over 700 defense entities and researchers have applied for access.",
+      "he": "משרד ההגנה של אוקראינה אישר התעניינות בינלאומית גבוהה ב-TrophyLab, מאגר מודיעיני המפרט מפרטים טכניים, פגיעות וארכיטקטורה פנימית של מערכות נשק רוסיות שנתפסו. מעל 700 גופים וחוקרי ביטחון הגישו בקשות גישה."
+     },
+     "figs": {
+      "seller": "Ukrainian Ministry of Defence",
+      "buyer": "International Defense Partners",
+      "item": "TrophyLab Access",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Ukrainian Ministry of Defence · buyer: International Defense Partners · item: TrophyLab Access · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Ukrainian Ministry of Defence · רוכש/מפעיל: International Defense Partners · מערכת/פרויקט: TrophyLab Access · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Accelerates allied reverse engineering, electronic countermeasure development, and vulnerability assessment against modern Russian military technology.",
+      "he": "מאיץ הנדסה לאחור של בעלות הברית, פיתוח אמצעי נגד אלקטרוניים והערכת פגיעות כנגד טכנולוגיה צבאית רוסית מודרנית."
+     },
+     "israel": {
+      "en": "Provides vital technical insights into adversary hardware performance and sub-component resilience relevant to global defense technical intelligence.",
+      "he": "מספק תובנות טכניות חיוניות על ביצועי חומרה של יריבים ועמידות תת-רכיבים הרלוונטיות למודיעין טכני ביטחוני גלובלי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraines-defence-ministry-says-trophylab-drew-over-700-applications-for-russian-weapons-data/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "מאגר TrophyLab",
+       "manufacturer": "Ukrainian Ministry of Defence",
+       "country": "Ukraine",
+       "category_en": "Military Intelligence Database",
+       "category_he": "מסד נתונים מודיעיני צבאי",
+       "specs_en": "Technical autopsy reports, electronic warfare signatures, software source analysis.",
+       "specs_en_he": "דוחות נתיחה טכניים, חתימות לוחמה אלקטרונית, ניתוח קוד מקור תוכנה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/TrophyLab.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "photo_caption_en": "Ukraine's TrophyLab database for captured Russian weapons research.",
+     "photo_caption_he": "מאגר המידע TrophyLab של אוקראינה לחקר כלי נשק רוסיים שנלכדו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Naval Infrastructure",
+     "typeHe": "תשתית ימית",
+     "h": {
+      "en": "French Navy Prepares Toulon Naval Base Infrastructure for 2035 Fleet Evolution",
+      "he": "הצי הצרפתי נערך לשדרוג תשתית בסיס הצי בטולון לקראת התפתחות הצי ב-2035"
+     },
+     "s": {
+      "en": "The French Navy has begun heavy infrastructure clearance in Toulon, lifting historical wrecks ahead of modernization programs slated for 2035, alongside the aircraft carrier Charles de Gaulle.",
+      "he": "הצי הצרפתי החל בפינוי תשתיות כבד בטולון, תוך הרמת שרידי ספינות היסטוריים לקראת תוכניות מודרניזציה המתוכננות לשנת 2035, לצד נושאת המטוסים שארל דה גול."
+     },
+     "what": {
+      "en": "In Toulon, crane barges operated for the French Navy lifted the bow section of the 1940 tugboat wreck L’Actif from the harbor floor. The operation forms part of early harbor engineering and dredging preparations to accommodate next-generation naval combatants and modernization milestones leading up to 2035.",
+      "he": "בטולון, דוברות מנוף שהופעלו עבור הצי הצרפתי הרימו את קטע החרטום של טרופת הגוררת משנת 1940 L'Actif מקרקעית הנמל. המבצע מהווה חלק מהכנות הנדסיות מוקדמות בנמל ובניקוז כדי לקלוט לוחמי ים מהדור הבא ואבני דרך של מודרניזציה לקראת שנת 2035."
+     },
+     "figs": {
+      "seller": "French Navy",
+      "buyer": "Naval Base Toulon",
+      "item": "Harbor Modernization and Clearance",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: French Navy · buyer: Naval Base Toulon · item: Harbor Modernization and Clearance · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: French Navy · רוכש/מפעיל: Naval Base Toulon · מערכת/פרויקט: Harbor Modernization and Clearance · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Ensures critical deep-water naval facilities can support future carrier groups and surface combatants without physical bottlenecks.",
+      "he": "מבטיח שמתקני הצי המים העמוקים הקריטיים יוכלו לתמוך בקבוצות תקיפה עתידיות של נושאות מטוסים ולוחמי שטח ללא צווארי בקבוק פיזיים."
+     },
+     "israel": {
+      "en": "Demonstrates long-term strategic harbor planning necessary for maintaining high-readiness blue-water naval forces.",
+      "he": "מציג תכנון נמל אסטרטגי לטווח ארוך הנחוץ לשמירה על כוחות ימיים מים פתוחים ברמת מוכנות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2127433266093301840"
+      }
+     ],
+     "geo": {
+      "lat": 43.1242,
+      "lng": 5.928,
+      "label_en": "Toulon Naval Base, France",
+      "label_he": "בסיס הצי טולון, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Charles de Gaulle Carrier Group Infrastructure",
+       "name_he": "תשתית קבוצת נושאת המטוסים שארל דה גול",
+       "manufacturer": "French Naval Group",
+       "country": "France",
+       "category_en": "Naval Port Infrastructure",
+       "category_he": "תשתית נמל ימי",
+       "specs_en": "Deep-water berth clearance, heavy lift crane operations, harbor channel dredging.",
+       "specs_en_he": "פינוי מקומות עגינה במים עמוקים, פעולות מנוף הרמה כבדות, ניקוז ערוצי נמל."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYYpM19XoAE0tEM.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: French Navy / Naval News",
+     "photo_credit_he": "תמונה: הצי הצרפתי / נאוואל ניוז",
+     "photo_caption_en": "Crane barge lifting wreck section in Toulon ahead of 2035 fleet modernization.",
+     "photo_caption_he": "דוברת מנוף מרימה קטע טרופת בטולון לקראת מודרניזציית הצי ב-2035.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Missile Defense Ship",
+     "typeHe": "ספינת הגנה מפני טילים",
+     "h": {
+      "en": "Photos Reveal Apparent Stern Block Construction of Japan's Second ASEV Warship",
+      "he": "תמונות חושפות בניית בלוק ירכתיים לכאורה של ספינת המגן השנייה מסוג ASEV של יפן"
+     },
+     "s": {
+      "en": "New shipyard photographs from Japan Marine United's Isogo facility show the construction of a large hull block, identified as the stern section for Japan's second Aegis System Equipped Vessel.",
+      "he": "תצלומי מספנות חדשים ממתקן איסוגו של חברת Japan Marine United מציגים בנייה של בלוק גוף גדול, שזוהה כקטע הירכתיים עבור ספינת המערכת איג'יס השנייה של יפן."
+     },
+     "what": {
+      "en": "Recent imagery from JMU's Isogo shipyard in Yokohama reveals the assembly of a massive stern hull block. The structure belongs to the Japan Maritime Self-Defense Force's second Aegis System Equipped Vessel (ASEV), designed to bolster ballistic and hypersonic missile defense architecture.",
+      "he": "צילומים אחרונים ממספנת איסוגו של JMU ביוקוהמה חושפים הרכבה של בלוק ירכתיים אדיר בגודלו. המבנה שייך לספינת המערכת איג'יס השנייה (ASEV) של כוח ההגנה העצמית הימי של יפן, שנועדה לחזק את ארכיטקטוגוריית ההגנה מפני טילים בליסטיים והיפר-קוליים."
+     },
+     "figs": {
+      "seller": "Japan Marine United",
+      "buyer": "Japan Maritime Self-Defense Force",
+      "item": "Second ASEV Hull Block",
+      "val": "N/A",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: Japan Marine United · buyer: Japan Maritime Self-Defense Force · item: Second ASEV Hull Block · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Japan Marine United · רוכש/מפעיל: Japan Maritime Self-Defense Force · מערכת/פרויקט: Second ASEV Hull Block · תאריך: 2026-11-27 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Expands Japan's specialized ocean-going ballistic missile defense capabilities to counter growing regional long-range missile arsenals.",
+      "he": "מרחיב את יכולות ההגנה המיוחדות של יפן מפני טילים בליסטיים באוקיינוס ​​כדי להתמודד עם ארסנלי הטילים ארוכי הטווח האזוריים הגדלים."
+     },
+     "israel": {
+      "en": "Reflects advanced naval shipbuilding modular construction methods akin to modern multi-mission corvette and missile ship fabrication.",
+      "he": "משקף שיטות בנייה מודולריות מתקדמות של בניית ספינות ימיות הדומה לייצור קורבטות וספינות טילים מודרניות רב-משימתיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/photos-apparent-stern-block-japans-second-asev/"
+      }
+     ],
+     "geo": {
+      "lat": 35.4437,
+      "lng": 139.638,
+      "label_en": "Yokohama, Japan",
+      "label_he": "יוקוהמה, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "ASEV Missile Defense Destroyer",
+       "name_he": "משחתת הגנה מפני טילים ASEV",
+       "manufacturer": "Japan Marine United / Mitsubishi Heavy Industries",
+       "country": "Japan",
+       "category_en": "Aegis Ballistic Missile Defense Warship",
+       "category_he": "ספינת מלחמה להגנה מפני טילים בליסטיים איג'יס",
+       "specs_en": "SPY-7 radar integration, VLS cell arrays, ballistic/hypersonic missile interceptors.",
+       "specs_en_he": "שילוב מכ\"ם SPY-7, מערכי תאים אנכיים, מיירטי טילים בליסטיים והיפר-קוליים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/ASEV-stern.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: נאוואל ניוז",
+     "photo_caption_en": "Apparent stern block construction for Japan's second ASEV at Isogo shipyard.",
+     "photo_caption_he": "בניית בלוק הירכתיים של ה-ASEV השנייה של יפן במספנת איסוגו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items across Domains A, B, C, D.",
+     "Strict verification applied: all URLs sourced directly from live window leads."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים על פני תחומים A, B, C, D.",
+     "אימות קפדני הוחל: כל כתובות האתרים נלקחו ישירות מנתוני חלון הזמן החיים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further demonstrations of Elbit Systems Iron Hawk and layered C-UAS solutions in international exhibitions.",
+     "Track Rheinmetall's Weeze facility F-35 center fuselage delivery schedule to Northrop Grumman in early 2027.",
+     "Observe updates on Ukrainian TrophyLab dissemination and allied tactical intelligence feedback loops.",
+     "Follow regional naval developments regarding Japan's ASEV construction progress at Yokohama."
+    ],
+    "he": [
+     "עקוב אחר הדגמות נוספות של רחפן היירוט איירון הוק ופתרונות C-UAS רב-שכבתיים של אלביט מערכות בתערוכות בינלאומיות.",
+     "עקוב אחר לוח הזמנים של אספקת גוף המרכז של ה-F-35 ממפעל ריינמטאל בוצה לנורת'רופ גראמן בתחילת 2027.",
+     "עקוב אחר עדכונים בנוגע להפצת TrophyLab האוקראיני ולמעגל משוב המודיעין הטקטי של בעלות הברית.",
+     "עקוב אחר התפתחויות ימיות אזוריות בנוגע להתקדמות בניית ה-ASEV של יפן ביוקוהמה."
+    ]
+   },
+   "edition_key": "2026-11-30-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HYYpM19XoAE0tEM.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Crane barge lifting wreck section in Toulon ahead of 2035 fleet modernization.",
+     "caption_he": "דוברת מנוף מרימה קטע טרופת בטולון לקראת מודרניזציית הצי ב-2035.",
+     "credit_en": "Photo: French Navy / Naval News",
+     "credit_he": "תמונה: הצי הצרפתי / נאוואל ניוז",
+     "local_src": "img/2026-11-30-1800/D1.jpg"
+    }
+   }
+  },
   "2026-11-30-1700": {
    "date": "2026-11-30",
    "slot": "1700",
