@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-2200",
+ "updated_at": "2026-11-30-2300",
  "dates": [
+  "2026-11-30-2300",
   "2026-11-30-2200",
   "2026-11-30-2100",
   "2026-11-30-2000",
@@ -287,6 +288,225 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-2300": {
+   "date": "2026-11-30",
+   "slot": "2300",
+   "wstart": "2026-11-30T20:02:00Z",
+   "wend": "2026-11-30T21:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Central Command confirms destruction of an Iranian mine-laying drone in the Strait of Hormuz.",
+      "Ukraine denies involvement in the drone attack on a Rheinmetall facility in Kuwait.",
+      "Russian drone strikes continue to target civilian infrastructure in Kharkiv and Kramatorsk."
+     ],
+     "he": [
+      "פיקוד המרכז של ארה״ב מאשר השמדת כטב״ם איראני להנחת מוקשים במצר הורמוז.",
+      "אוקראינה מכחישה מעורבות בתקיפת הכטב״ם על מתקן ריינמטאל בכווית.",
+      "תקיפות כטב״מים רוסיות ממשיכות לפגוע בתשתיות אזרחיות בחרקוב ובקרמטורסק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "U.S. Central Command Destroys Iranian Mine-Laying Drone in Strait of Hormuz",
+      "he": "פיקוד המרכז של ארה״ב השמיד כטב״ם איראני להנחת מוקשים במצר הורמוז"
+     },
+     "s": {
+      "en": "U.S. military aircraft intercepted and destroyed an Iranian sea drone before it could deploy mines. The incident highlights ongoing maritime security tensions in the region.",
+      "he": "כלי טיס צבאי אמריקאי יירט והשמיד כטב״ם ימי איראני לפני שהספיק להניח מוקשים. התקרית מדגישה את המתיחות הביטחונית הימית באזור."
+     },
+     "what": {
+      "en": "U.S. Central Command reported that an American military aircraft successfully neutralized an Iranian drone designed for mine-laying operations in the Strait of Hormuz, preventing a potential maritime disruption.",
+      "he": "פיקוד המרכז של ארה״ב דיווח כי כלי טיס צבאי אמריקאי ניטרל בהצלחה כטב״ם איראני שתוכנן למשימות הנחת מוקשים במצר הורמוז, ובכך מנע שיבוש ימי פוטנציאלי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Iranian Sea Drone",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "item: Iranian Sea Drone · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "מערכת/פרויקט: Iranian Sea Drone · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "The interception prevents a direct threat to international shipping lanes and demonstrates U.S. commitment to regional maritime security.",
+      "he": "היירוט מונע איום ישיר על נתיבי שיט בינלאומיים ומפגין את מחויבות ארה״ב לביטחון הימי באזור."
+     },
+     "israel": {
+      "en": "Reflects the broader regional challenge of Iranian-backed drone proliferation affecting maritime security.",
+      "he": "משקף את האתגר האזורי הרחב של תפוצת כטב״מים בחסות איראן המשפיעים על הביטחון הימי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-central-command-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz/"
+      }
+     ],
+     "geo": {
+      "lat": 26.56,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/U.S.-Central-Command-says-it-destroyed-Iranian-mine-laying-drone-in-Strait-of-Hormuz.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-2300__a1",
+       "name_en": "Iranian Sea Drone",
+       "name_he": "Iranian Sea Drone (הגנה נגד כטב״מים)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Iranian Sea Drone · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+       "specs_he": "מערכת/פרויקט: Iranian Sea Drone · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "Ukraine Denies Involvement in Attack on Rheinmetall Facility in Kuwait",
+      "he": "אוקראינה מכחישה מעורבות בתקיפת מתקן ריינמטאל בכווית"
+     },
+     "s": {
+      "en": "The Ukrainian Ministry of Foreign Affairs has categorically rejected claims of involvement in a drone strike on a German defense contractor's facility in Kuwait.",
+      "he": "משרד החוץ האוקראיני דחה באופן קטגורי טענות למעורבות בתקיפת כטב״ם על מתקן של קבלן ביטחוני גרמני בכווית."
+     },
+     "what": {
+      "en": "Following reports of a drone attack on a Rheinmetall site in Kuwait, Ukrainian officials issued a formal statement denying any connection to the incident and dismissing accusations as baseless.",
+      "he": "בעקבות דיווחים על תקיפת כטב״ם באתר של ריינמטאל בכווית, פרסמו גורמים אוקראינים הצהרה רשמית המכחישה כל קשר לאירוע ודוחה את ההאשמות כחסרות בסיס."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Rheinmetall Facility",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "item: Rheinmetall Facility · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "מערכת/פרויקט: Rheinmetall Facility · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "The denial aims to prevent diplomatic fallout and maintain international support for Ukraine's defense efforts.",
+      "he": "ההכחשה נועדה למנוע השלכות דיפלומטיות ולשמר תמיכה בינלאומית במאמצי ההגנה של אוקראינה."
+     },
+     "israel": {
+      "en": "Highlights the global sensitivity regarding drone attacks on defense industrial infrastructure.",
+      "he": "מדגיש את הרגישות העולמית בנוגע לתקיפות כטב״מים על תשתיות תעשייה ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4190148-ukraine-not-involved-in-attack-on-rheinmetall-facility-in-kuwait-mfa.html"
+      }
+     ],
+     "geo": {
+      "lat": 29.31,
+      "lng": 47.48,
+      "label_en": "Kuwait",
+      "label_he": "כווית"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1791380840-400.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-2300__a2",
+       "name_en": "Rheinmetall Facility",
+       "name_he": "Rheinmetall Facility (הגנה נגד כטב״מים)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Rheinmetall Facility · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+       "specs_he": "מערכת/פרויקט: Rheinmetall Facility · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor regional maritime security in the Strait of Hormuz.",
+     "Track developments in the Rheinmetall Kuwait incident investigation.",
+     "Observe ongoing drone warfare trends in the Ukraine-Russia conflict.",
+     "Watch for further updates on global defense industry security."
+    ],
+    "he": [
+     "מעקב אחר הביטחון הימי האזורי במצר הורמוז.",
+     "מעקב אחר התפתחויות בחקירת תקרית ריינמטאל בכווית.",
+     "צפייה במגמות לוחמת כטב״מים בסכסוך אוקראינה-רוסיה.",
+     "מעקב אחר עדכונים נוספים בנושא אבטחת התעשייה הביטחונית העולמית."
+    ]
+   },
+   "edition_key": "2026-11-30-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/U.S.-Central-Command-says-it-destroyed-Iranian-mine-laying-drone-in-Strait-of-Hormuz.jpg",
+     "outlet": "defence-industry.eu",
+     "caption_en": "U.S. Central Command Destroys Iranian Mine-Laying Drone in Strait of Hormuz",
+     "caption_he": "פיקוד המרכז של ארה״ב השמיד כטב״ם איראני להנחת מוקשים במצר הורמוז",
+     "credit_en": "Photo via defence-industry.eu",
+     "credit_he": "תמונה דרך defence-industry.eu",
+     "local_src": "img/2026-11-30-2300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1791380840-400.jpg",
+     "outlet": "static.ukrinform.com",
+     "caption_en": "Ukraine Denies Involvement in Attack on Rheinmetall Facility in Kuwait",
+     "caption_he": "אוקראינה מכחישה מעורבות בתקיפת מתקן ריינמטאל בכווית",
+     "credit_en": "Photo via static.ukrinform.com",
+     "credit_he": "תמונה דרך static.ukrinform.com",
+     "local_src": "img/2026-11-30-2300/A2.jpg"
+    }
+   }
+  },
   "2026-11-30-2200": {
    "date": "2026-11-30",
    "slot": "2200",
