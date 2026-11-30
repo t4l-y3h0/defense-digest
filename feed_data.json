@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-1130",
+ "updated_at": "2026-11-30-1500",
  "dates": [
+  "2026-11-30-1500",
   "2026-11-30-1130",
   "2026-11-30-0600",
   "2026-11-30-0500",
@@ -9,8 +10,8 @@
   "2026-11-30-0000",
   "2026-11-29-2200",
   "2026-11-29-evening",
-  "2026-11-29",
   "2026-11-29-1700",
+  "2026-11-29",
   "2026-11-29-1130",
   "2026-11-29-1000",
   "2026-11-29-0800",
@@ -280,6 +281,851 @@
   }
  ],
  "digests": {
+  "2026-11-30-1500": {
+   "date": "2026-11-30",
+   "slot": "1500",
+   "wstart": "2026-11-30T09:53:00Z",
+   "wend": "2026-11-30T13:49:00Z",
+   "digest": {
+    "bluf": [
+     "Smart Shooter has secured a USD 1.1 million contract to supply SMASH 3000 SA smart rifle sights to a European NATO member.",
+     "Isar Aerospace announced the development of its Spectrum Super Heavy reusable launch vehicle designed for 50-ton payloads to low Earth orbit.",
+     "Rheinmetall unveiled the MEC 80 semi-automatic magazine ship concept equipped with 32 vertical launch system cells during its capital markets day."
+    ],
+    "he": [
+     "חברת Smart Shooter זכתה בחוזה בסך 1.1 מיליון USD לאספקת כוונות רובה חכמות מסוג SMASH 3000 SA למדינת נאט״ו אירופית.",
+     "חברת Isar Aerospace הכריזה על פיתוח משגר כבד לשימוש חוזר מסוג Spectrum Super Heavy המיועד לנשיאת מטען של 50 טון למסלול נמוך סביב כדור הארץ.",
+     "ריינמטאל חשפה את קונספט אוניית המחסנים החצי-אוטונומית MEC 80 המצוידת ב-32 תאי מערכת שיגור אנכי (VLS) במסגרת כנס שוק ההון שלה."
+    ]
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS & Weapon Sights",
+     "typeHe": "מערכות נגד רחפנים וכוונות נשק",
+     "h": {
+      "en": "Smart Shooter Wins USD 1.1 Million Contract to Supply SMASH 3000 SA Sights to European NATO Ally",
+      "he": "סמארט שוטר זוכה בחוזה בסך 1.1 מיליון USD לאספקת כוונות SMASH 3000 SA למדינת נאט״ו אירופית"
+     },
+     "s": {
+      "en": "Israeli defense firm Smart Shooter has been awarded an approximately USD 1.1 million contract to provide its advanced SMASH 3000 SA smart rifle sights to a European NATO member. Deliveries for the counter-drone fire control systems are scheduled to begin in spring 2027.",
+      "he": "חברת הביטחון הישראלית סמארט שוטר זכתה בחוזה בשווי של כ-1.1 מיליון USD לאספקת כוונות רובה חכמות מסוג SMASH 3000 SA למדינה חברת נאט״ו באירופה. המשלוחים של מערכות בקרת האש נגד רחפנים צפויים להחל באביב 2027."
+     },
+     "what": {
+      "en": "Smart Shooter announced a new export contract to equip infantry forces with its SMASH 3000 SA smart sight technology, enabling soldiers to accurately engage and destroy small unmanned aerial systems using standard service rifles. The contract, valued at approximately USD 1.1 million, involves undisclosed quantities with fulfillment expected by spring 2027.",
+      "he": "סמארט שוטר הודיעה על חוזה ייצוא חדש לחימוש כוחות חי״ר בטכנולוגיית הכוונות החכמות SMASH 3000 SA, המאפשרת לחיילים לפגוע במדויק ולהשמיד מערכות אוויריות בלתי מאוישות קטנות באמצעות רובי שירות סטנדרטיים. החוזה, בשווי של כ-1.1 מיליון USD, כולל כמויות שלא פורסמו כאשר האספקה צפויה להסתיים עד אביב 2027."
+     },
+     "figs": {
+      "seller": "Smart Shooter",
+      "buyer": "European NATO Member",
+      "item": "SMASH 3000 SA Smart Rifle Sights",
+      "val": "USD 1.1M",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Smart Shooter · buyer: European NATO Member · item: SMASH 3000 SA Smart Rifle Sights · val: USD 1.1M · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Smart Shooter · רוכש/מפעיל: European NATO Member · מערכת/פרויקט: SMASH 3000 SA Smart Rifle Sights · היקף: USD 1.1M · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "The procurement highlights the growing integration of Israeli C-UAS fire control solutions across European NATO militaries to counter proliferating tactical drone threats at the squad level.",
+      "he": "הרכש מדגיש את השילוב הגובר של פתרונות בקרת אש ישראליים נגד כטב״מים בצבאות נאט״ו באירופה במטרה להתמודד עם איומי רחפנים טקטיים ברמת המחלקה."
+     },
+     "israel": {
+      "en": "Reflects Israel's leading defense technology position in providing combat-proven counter-drone electro-optic solutions to Western military allies.",
+      "he": "משקף את מעמדה המוביל של הטכנולוגיה הביטחונית הישראלית באספקת פתרונות אלקטרו-אופטיים מוכחי קרב נגד רחפנים לבעלות ברית מערביות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/israeli-made-smart-sight-heads-to-a-new-nato-country/"
+      }
+     ],
+     "geo": {
+      "lat": 31.7683,
+      "lng": 35.2137,
+      "label_en": "Yavne, Israel",
+      "label_he": "יבנה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "SMASH 3000 SA",
+       "name_he": "SMASH 3000 SA",
+       "manufacturer": "Smart Shooter",
+       "country": "Israel",
+       "category_en": "Handheld Fire Control System / Smart Weapon Sight",
+       "category_he": "מערכת בקרת אש ידנית / כוונת נשק חכמה",
+       "specs_en": "AI-based image processing target acquisition and tracking for small arms against drones and moving targets.",
+       "specs_he": "זיהוי ומעקב מטרות מבוססי בינה מלאכותית לנשק קל נגד רחפנים ומטרות נעות."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3807.jpg"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה מוקדמת מוטסת",
+     "h": {
+      "en": "Ukrainian Air Force First Publicly Shows Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
+      "he": "חיל האוויר האוקראיני חושף לראשונה פומבית את מטוס האזהרה המוקדמת Saab 340 ASC 890 בפעילות מבצעית"
+     },
+     "s": {
+      "en": "The Ukrainian Air Force released official footage showcasing its Swedish-supplied Saab 340 ASC 890 airborne early warning and control aircraft. The platform has been actively conducting combat missions since March to detect incoming Russian missiles and aircraft.",
+      "he": "חיל האוויר האוקראיני פרסם תיעוד רשמי המציג את מטוס האזהרה המוקדמת והשליטה מסוג Saab 340 ASC 890 שסופק על ידי שוודיה. הפלטפורמה מנהלת משימות קרב באופן פעיל מאז חודש מרץ לאיתור טילי ויעדי אויב רוסיים."
+     },
+     "what": {
+      "en": "In a video published on its official channels, the Ukrainian Air Force demonstrated the operational deployment of the twin-engine Saab 340 aircraft equipped with an advanced long-range dorsal radar antenna. Operating since March 2026, the airborne radar significantly enhances Ukraine's capability to track low-flying threats across hundreds of kilometers.",
+      "he": "בסרטון שפורסם בערוציו הרשמיים, חיל האוויר האוקראיני הדגים את הפריסה המבצעית של מטוס ה-Saab 340 הדו-מנועי המצויד באנטנת מכ״ם עורפית ארוכת טווח מתקדמת. המכ״ם המוטס, הפועל מאז מרץ 2026, משפר משמעותית את יכולת אוקראינה לאתר איומים בגובה נמוך למרחקים של מאות קילומטרים."
+     },
+     "figs": {
+      "seller": "Sweden",
+      "buyer": "Ukraine",
+      "item": "Saab 340 ASC 890 AEW&C Aircraft",
+      "val": "Undisclosed",
+      "deal_date": "2026-03-01",
+      "rep_date": "2026-11-30",
+      "en": "seller: Sweden · buyer: Ukraine · item: Saab 340 ASC 890 AEW&C Aircraft · val: Undisclosed · deal_date: 2026-03-01 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Sweden · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Saab 340 ASC 890 AEW&C Aircraft · היקף: Undisclosed · תאריך: 2026-03-01 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Provides critical extended radar horizon and air picture situational awareness for Ukrainian air defenses against saturation missile and drone strikes.",
+      "he": "מספק אופק מכ״ם מורחב וקריטי ותמונת מצב אווירית להגנה האווירית האוקראינית נגד מתקפות טילים וכטב״מים רוויות."
+     },
+     "israel": {
+      "en": "Demonstrates modern airborne early warning integration challenges relevant to regional multi-tier air defense networks.",
+      "he": "ממחיש את אתגרי השילוב של מערכות אזהרה מוקדמת מוטסות מתקדמות הרלוונטיות לרשתות הגנה אווירית רב-שכבתיות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Saab 340 ASC 890",
+       "name_he": "Saab 340 ASC 890",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התראה מוקדמת ושליטה מוטס",
+       "specs_en": "Erieye PS-890 AESA radar; operational range exceeding 300-400 km; turboprop propulsion.",
+       "specs_he": "מכ״ם AESA מסוג Erieye PS-890; טווח מבצעי העולה על 300-400 ק״מ; הנעת טורבו-פרופ."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3809.jpg"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Heavy Launch Vehicle",
+     "typeHe": "משגר כבד לשימוש חוזר",
+     "h": {
+      "en": "Isar Aerospace Announces Development of Spectrum Super Heavy Reusable Launcher for 50-Ton Payloads",
+      "he": "איזאר ארוספייס מכריזה על פיתוח המשגר הכבד לשימוש חוזר Spectrum Super Heavy למטענים של 50 טון"
+     },
+     "s": {
+      "en": "German space startup Isar Aerospace has unveiled plans for the Spectrum Super Heavy, a reusable heavy-lift launch vehicle designed to place 50 tons into low Earth orbit. The company targets its first test flight within the next five years.",
+      "he": "חברת החלל הגרמנית Isar Aerospace חשפה תוכניות לפיתוח משגר כבד לשימוש חוזר בשם Spectrum Super Heavy, המיועד לשאת 50 טון למסלול נמוך סביב כדור הארץ. החברה מכוונת לטיסת ניסוי ראשונה בתוך חמש השנים הקרובות."
+     },
+     "what": {
+      "en": "Isar Aerospace officially announced the development program for its new heavy-lift rocket architecture, aimed at meeting soaring commercial and sovereign European launch demands. The reusable system will be engineered to lift up to 50 metric tons into low Earth orbit (LEO), with initial flight testing scheduled before the end of the decade.",
+      "he": "חברת Isar Aerospace הכריזה רשמית על תוכנית הפיתוח של ארכיטקטורת הטילים הכבדים החדשה שלה, שנועדה לענות על הביקושים המסחריים והריבוניים הגוברים באירופה לשיגורים לחלל. המערכת הניתנת לשימוש חוזר תוכנן לשאת עד 50 טון מטד למסלול LEO, כאשר ניסוי טיסה ראשוני מתוכנן עוד לפני סוף העשור."
+     },
+     "figs": {
+      "seller": "Isar Aerospace",
+      "buyer": "Commercial & European Institutional Clients",
+      "item": "Spectrum Super Heavy Launch Vehicle",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Isar Aerospace · buyer: Commercial & European Institutional Clients · item: Spectrum Super Heavy Launch Vehicle · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Isar Aerospace · רוכש/מפעיל: Commercial & European Institutional Clients · מערכת/פרויקט: Spectrum Super Heavy Launch Vehicle · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Significantly bolsters European sovereign heavy space access capabilities and commercial launcher industrial base autonomy.",
+      "he": "מחזק משמעותית את יכולות הגישה הריבונית של אירופה לחלל הכבד ואת עצמאות הבסיס התעשייתי של משגרים מסחריים."
+     },
+     "israel": {
+      "en": "European commercial space initiatives intersect with secure satellite communications and orbital reconnaissance architectures relevant to global defense.",
+      "he": "יוזמות חלל מסחריות באירופה משיקות לתקשורת לוויינית מאובטחת וארכיטקטורות סיור במסלול הרלוונטיות להגנה גלובלית."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/isar-aerospace-entwickelt-wiederverwendbare-schwerlastrakete/"
+      }
+     ],
+     "geo": {
+      "lat": 48.1351,
+      "lng": 11.582,
+      "label_en": "Munich, Germany",
+      "label_he": "מינכן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Spectrum Super Heavy",
+       "name_en_he": "Spectrum Super Heavy",
+       "manufacturer": "Isar Aerospace",
+       "country": "Germany",
+       "category_en": "Reusable Heavy-Lift Launch Vehicle",
+       "category_he": "משגר כבד לשימוש חוזר",
+       "specs_en": "Payload capacity: 50 metric tons to low Earth orbit (LEO); multi-engine reusable stage architecture.",
+       "specs_he": "כושר נשיאת מטען: 50 טון מטרי למסלול LEO; ארכיטקטורת שלב ראשון רב-מנועי לשימוש חוזר."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Spectrum-Super-Heavy-2-C-Isar-Aerospace.png"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Procurement Audit",
+     "typeHe": "ביקורת רכש חירום",
+     "h": {
+      "en": "Pentagon Inspector General Finds U.S. Army Misused Emergency Contracting Authorities for Billions",
+      "he": "מבקר הפנטגון מוצא כי צבא ארה״ב השתמש לרעה בסמכויות חוזי חירום בהיקף של מיליארדי דולרים"
+     },
+     "s": {
+      "en": "A federal government audit revealed that the U.S. Army improperly utilized special emergency contracting provisions for billions of dollars worth of routine purchases over a two-year period, circumventing standard competitive acquisition oversight.",
+      "he": "ביקורת של ממשלת ארה״ב חשפה כי צבא ארה״ב עשה שימוש שלא כדין בסמכויות חוזי חירום מיוחדות עבור רכש שגרתי בהיקף של מיליארדי דולרים לאורך תקופה של שנתיים, תוך עקיפת פיקוח הרכש התחרותי הסטנדרטי."
+     },
+     "what": {
+      "en": "The Department of Defense Inspector General released findings showing that the U.S. Army leaned heavily on emergency contracting authorities meant for urgent wartime crises to fast-track billions of dollars in routine acquisitions over the past two years. Auditors concluded that the practice bypassed rigorous competitive bidding procedures and violated federal regulatory controls.",
+      "he": "מבקר משרד ההגנה האמריקאי פרסם ממצאים המעידים כי צבא ארה״ב נשען בכבדות על סמכויות התקשרות חירום המיועדות למשקיעי מלחמה דחופים כדי להאיץ רכש שגרתי בהיקף של מיליארדי דולרים בשנתיים האחרונות. המבקרים קבעו כי הפרקטיקה עקפה נהלי מכרזים תחרותיים מחמירים והפרה בקרות רגולטוריות פדרליות."
+     },
+     "figs": {
+      "seller": "Various Contractors",
+      "buyer": "U.S. Army",
+      "item": "Emergency Contracting Authorities Portfolio",
+      "val": "Billions USD",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Various Contractors · buyer: U.S. Army · item: Emergency Contracting Authorities Portfolio · val: Billions USD · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Various Contractors · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: Emergency Contracting Authorities Portfolio · היקף: Billions USD · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Underscores systemic strains within U.S. military acquisition pipelines and highlights heightened congressional scrutiny over defense spending compliance.",
+      "he": "מבליטי מתחים מערכתיים בצינורות הרכש של צבא ארה״ב ומדגיש את הפיקוח הקונגרסיאלי המוגבר על עמידה בכללי ההוצאות הביטחוניות."
+     },
+     "israel": {
+      "en": "Relevant to bilateral U.S. Foreign Military Financing (FMF) and Foreign Military Sales (FMS) procurement timelines and transparency.",
+      "he": "רלוונטי ללוחות הזמנים ולשקיפות של רכש הסיוע החוץ-צבאי (FMF) ומכירות צבאיות זרות (FMS) מול ארה״ב."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8719,
+      "lng": -77.0563,
+      "label_en": "Pentagon, Arlington, USA",
+      "label_he": "הפנטגון, ארלינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "U.S. Army Acquisition Framework",
+       "name_he": "מסגרת הרכש של צבא ארה״ב",
+       "manufacturer": "U.S. Department of Defense",
+       "country": "USA",
+       "category_en": "Defense Procurement and Contracting System",
+       "category_he": "מערכת רכש והתקשרויות ביטחוניות",
+       "specs_en": "Emergency special contracting authorities and streamlined acquisition protocols.",
+       "specs_en_he": "סמכויות התקשרות מיוחדות לשעת חירום ופרוטוקולי רכש מזורזים."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/8967903.jpg"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Naval Architecture & Firepower",
+     "typeHe": "ארכיטקטורה ימית ועוצמת אש",
+     "h": {
+      "en": "Rheinmetall Unveils MEC 80 Semi-Autonomous Magazine Ship Concept Featuring 32 VLS Cells",
+      "he": "ריינמטאל חושפת את קונספט אוניית המחסנים החצי-אוטונומית MEC 80 הכוללת 32 תאי VLS"
+     },
+     "s": {
+      "en": "German industrial group Rheinmetall has introduced the Modular Effector Carrier 80 (MEC 80), an 80-meter semi-autonomous magazine ship designed to dramatically augment the missile firepower of manned surface combatants.",
+      "he": "קבוצת התעשייה הגרמנית ריינמטאל הציגה את ה-Modular Effector Carrier 80 (MEC 80), אוניית מחסנים חצי-אוטונומית באורך 80 מטר שנועדה להגדיל דרמטית את כוח האש של ספינות קרב מאוישות."
+     },
+     "what": {
+      "en": "During its Capital Markets Day, Rheinmetall detailed the design of the MEC 80, an 80-meter semi-autonomous vessel serving as a floating missile arsenal. Equipped with 32 vertical launch system (VLS) cells, the platform is intended to sail alongside naval task groups, providing remote-controlled or semi-autonomous deep magazine depth to counter saturation attacks.",
+      "he": "במהלך כנס שוק ההון שלה, ריינמטאל פרטה את עיצוב ה-MEC 80, כלי שיט חצי-אוטונומי באורך 80 מטר המשמש כארסנל טילים צף. הפלטפורמה, המצוידת ב-32 תאי מערכת שיגור אנכי (VLS), נועדה להפליג לצד קבוצות משימה ימיות ולספק עומק חימוש נשלט מרחוק או חצי-אוטונומי להתמודדות עם מתקפות רוויות."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Naval Clients",
+      "item": "MEC 80 Semi-Autonomous Magazine Ship",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Rheinmetall · buyer: Naval Clients · item: MEC 80 Semi-Autonomous Magazine Ship · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Naval Clients · מערכת/פרויקט: MEC 80 Semi-Autonomous Magazine Ship · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Addresses the critical naval warfare bottleneck of finite missile magazine capacity on modern surface warships facing missile saturation.",
+      "he": "מעניק מענה לצוואר הבקצר הקריטי בלוחמה הימית הנוגע לקיבולת חימוש מוגבלת על גבי ספינות שטח מודרניות מול רוויית טילים."
+     },
+     "israel": {
+      "en": "Aligns with advanced naval survivability and distributed lethality concepts relevant to Red Sea and Eastern Mediterranean maritime security.",
+      "he": "מתיישר עם תפיסות שרידות ימית מתקדמות וקטלניות מבוזרת הרלוונטיות לאבטחת מרחבים ימיים בים האדום ובמזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/rheinmetall-designt-magazinschiff-mec-80-mit-32-vls-zellen/"
+      }
+     ],
+     "geo": {
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "label_en": "Düsseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "MEC 80",
+       "name_he": "MEC 80",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Semi-Autonomous Magazine Ship / VLS Vessel",
+       "category_he": "אוניית מחסנים חצי-אוטונומית / ספינת VLS",
+       "specs_en": "Length: 80 meters; 32 vertical launch system (VLS) cells; semi-autonomous operation and remote command architecture.",
+       "specs_en_he": "אורך: 80 מטר; 32 תאי מערכת שיגור אנכי (VLS); הפעלה חצי-אוטונומית וארכיטקטורת פיקוד מרחוק."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Bridge Systems",
+     "typeHe": "מערכות גשר ימיות",
+     "h": {
+      "en": "OSI Maritime Systems to Supply Integrated Bridge Systems for German Navy F128 Frigates",
+      "he": "OSI Maritime Systems תספק מערכות גשר משולבות עבור פריגטות F128 של הצי הגרמני"
+     },
+     "s": {
+      "en": "Canadian firm OSI Maritime Systems has secured a contract with shipbuilder TKMS to supply integrated bridge systems for the German Navy's first four upcoming F128 frigates.",
+      "he": "החברה הקנדית OSI Maritime Systems זכתה בחוזה מול המספנה TKMS לאספקת מערכות גשר משולבות עבור ארבע פריגטות ה-F128 הראשונות של הצי הגרמני."
+     },
+     "what": {
+      "en": "OSI Maritime Systems announced it will provide its advanced Integrated Bridge Systems (IBS) for the German Navy's F128 frigate program under a primary subcontract with ThyssenKrupp Marine Systems (TKMS). The agreement covers navigation and bridge infrastructure for the first four vessels of the class.",
+      "he": "חברת OSI Maritime Systems הודיעה כי תספק את מערכות הגשר המשולבות המתקדמות (IBS) שלה עבור תוכנית פריגטות ה-F128 של הצי הגרמני במסגרת חוזה משנה מרכזי מול ThyssenKrupp Marine Systems (TKMS). ההסכם כולל תשתיות ניווט וגשר עבור ארבע האוניות הראשונות בסדרה."
+     },
+     "figs": {
+      "seller": "OSI Maritime Systems",
+      "buyer": "German Navy / TKMS",
+      "item": "Integrated Bridge Systems for F128 Frigates",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: OSI Maritime Systems · buyer: German Navy / TKMS · item: Integrated Bridge Systems for F128 Frigates · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: OSI Maritime Systems · רוכש/מפעיל: German Navy / TKMS · מערכת/פרויקט: Integrated Bridge Systems for F128 Frigates · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Enhances navigation safety, tactical integration, and human-machine interface standardization across next-generation German surface combatants.",
+      "he": "משפר את בטיחות הניווט, השילוב הטקטי ואחידות ממשק אדם-מכונה על גבי לוחמי השטח מהדור החדש של הצי הגרמני."
+     },
+     "israel": {
+      "en": "Illustrates European naval platform modernization trends involving specialized sub-system suppliers.",
+      "he": "ממחיש מגמות מודרניזציה של פלטפורמות ימיות באירופה הכוללות ספקי תת-מערכות מתמחות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/canadas-osi-maritime-systems-says-it-will-supply-bridge-systems-for-the-german-navys-first-four-f128-frigates/"
+      }
+     ],
+     "geo": {
+      "lat": 54.3233,
+      "lng": 10.1228,
+      "label_en": "Kiel, Germany",
+      "label_he": "קיל, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Integrated Bridge System (IBS)",
+       "name_en_he": "מערכת גשר משולבת (IBS)",
+       "manufacturer": "OSI Maritime Systems",
+       "country": "Canada",
+       "category_en": "Naval Navigation and Bridge Management Suite",
+       "category_he": "חבילת ניווט וניהול גשר ימי",
+       "specs_en": "ECDIS, tactical radar integration, and warship navigation automation suites.",
+       "specs_en_he": "מערכת ECDIS, שילוב מכ״ם טקטי וחבילות אוטומציה לניווט ספינות קרב."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Canadas-OSI-Maritime-Systems-says-it-will-supply-bridge-systems-for-the-German-Navys-first-four-F128-frigates.jpeg"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "C-UAS Infrastructure",
+     "typeHe": "תשתית הגנה נגד רחפנים",
+     "h": {
+      "en": "Royal Air Force Installs Protective Netting at Bases to Defend Against Suicidal Drone Threats",
+      "he": "חיל האוויר המלכותי הבריטי מתקין רשתות מיגון בבסיסים להגנה מפני איומי רחפנים מתאבדים"
+     },
+     "s": {
+      "en": "The UK Royal Air Force is reportedly installing physical protective netting across air bases to safeguard parked aircraft from proliferating loitering munitions and small drone attacks.",
+      "he": "חיל האוויר המלכותי של בריטניה מתקין על פי דיווחים רשתות מיגון פיזיות ברחבי בסיסים אוויריים כדי להגן על מטוסים חונים מפני מתקפות כטב״מים מתאבדים מתפשטות."
+     },
+     "what": {
+      "en": "Prompted by rising international concerns over the vulnerability of parked military aircraft to asymmetric drone strikes, the UK Royal Air Force has initiated the installation of specialized protective netting systems at key air installations. The defensive measure aims to detonate or intercept incoming suicide drones before striking valuable airframes.",
+      "he": "בעקבות דאגות בינלאומיות גוברות מפני פגיעות מטוסים צבאיים חונים למתקפות רחפנים אסימטריות, חיל האוויר המלכותי הבריטי החל בהתקנת מערכות רשתות הגנה ייעודיות במתקנים אוויריים מרכזיים. האמצעי ההגנתי נועד לגרום לפיצוץ או ליירוט כטב״מים מתאבדים מתקרבים בטרם פגיעה בגופי מטוסים יקרים."
+     },
+     "figs": {
+      "seller": "Various Industrial Contractors",
+      "buyer": "UK Royal Air Force",
+      "item": "Airbase Protective Netting Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-30",
+      "en": "seller: Various Industrial Contractors · buyer: UK Royal Air Force · item: Airbase Protective Netting Systems · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Various Industrial Contractors · רוכש/מפעיל: UK Royal Air Force · מערכת/פרויקט: Airbase Protective Netting Systems · היקף: Undisclosed · תאריך: 2026-11-25 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Highlights how modern air forces are adopting low-tech physical hardening alongside advanced C-UAS to protect high-value assets on the ground.",
+      "he": "ממחיש כיצד חילות אוויר מודרניים מאמצים מיגון פיזי טכנולוגי נמוך לצד מערכות C-UAS מתקדמות כדי להגן על נכסים בעלי ערך גבוה על הקרקע."
+     },
+     "israel": {
+      "en": "Reflects parallel hard-shelled asset protection doctrines developed across Middle Eastern and European defense establishments against UAV swarms.",
+      "he": "משקף דוקטרינות מקבילות להגנת נכסים מוקשחים שפותחו בממסדים הביטחוניים במזרח התיכון ובאירופה נגד נחילי כטב״מים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Airbase Anti-Drone Netting",
+       "name_en_he": "רשתות נגד רחפנים לבסיסים אוויריים",
+       "manufacturer": "Various",
+       "country": "United Kingdom",
+       "category_en": "Physical Hardening & Drone Defense Structure",
+       "category_he": "מיגון פיזי ומבנה הגנה מפני רחפנים",
+       "specs_en": "High-tensile steel mesh barriers designed for aircraft revetments and hangars.",
+       "specs_en_he": "מחסומי רשת פלדה בעלי מתיחה גבוהה המיועדים לדירים והאנגרים של מטוסים."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Netting-at-RAF-bases-spurred-by-drone-threats.jpg?w=1200"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Space-Based ISR",
+     "typeHe": "מודיעין חלל בחיישני מכ״ם",
+     "h": {
+      "en": "Finnish Air Force Uses ICEYE SAR Satellites to Assess Dispersed Operations During Exercise Protective Fence 26",
+      "he": "הפעלת לווייני מכ״ם ICEYE של פינלנד להערכת פעילויות מבוזרות בתרגיל Protective Fence 26"
+     },
+     "s": {
+      "en": "The Finnish Air Force utilized synthetic aperture radar satellite imagery from ICEYE during Exercise Protective Fence 26 to evaluate the visual signature and survivability of its dispersed aircraft operations from orbit.",
+      "he": "חיל האוויר הפיני השתמש בתמונות לוויין מכ״ם מפתח סינתטי (SAR) של חברת ICEYE במהלך תרגיל Protective Fence 26 כדי להעריך את החתימה החזותית והשרידות של פעילות מטוסיו המבוזרת מהמסלול."
+     },
+     "what": {
+      "en": "During the Protective Fence 26 military exercise, the Finnish Air Force integrated high-resolution radar satellite data provided by Finnish-founded ICEYE. The deployment allowed commanders to monitor and assess how dispersed fighter detachments and support infrastructure appeared from space under simulated wartime concealment conditions.",
+      "he": "במהלך תרגיל הצבאי Protective Fence 26, חיל האוויר הפיני שילב נתוני לוויין מכ״ם ברזולוציה גבוהה שסופקו על ידי חברת ICEYE הפינית. הפריסה אפשרה למפקדים לעקוב ולהעריך כיצד יחידות קרב מבוזרות ותשתיות תומכות נראות מהחלל תחת תנאי הסוואה מדומים של מלחמה."
+     },
+     "figs": {
+      "seller": "ICEYE",
+      "buyer": "Finnish Air Force",
+      "item": "SAR Satellite Intelligence & Assessment",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: ICEYE · buyer: Finnish Air Force · item: SAR Satellite Intelligence & Assessment · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: ICEYE · רוכש/מפעיל: Finnish Air Force · מערכת/פרויקט: SAR Satellite Intelligence & Assessment · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Demonstrates the vital utility of commercial small-sat SAR constellations in auditing tactical camouflage, concealment, and deception (CCD) during dispersed air operations.",
+      "he": "ממחיש את התועלת הקריטית של קבוצות לווייני SAR קטנים מסחריים בביקורת הסוואה, הסתרת והטעיית כוחות (CCD) במהלך פעילויות אוויריות מבוזרות."
+     },
+     "israel": {
+      "en": "Leverages advanced radar imaging capabilities synergistic with modern space-based reconnaissance and maritime/land surveillance frameworks.",
+      "he": "מנצל יכולות הדמיית מכ״ם מתקדמות הסינרגטיות למסגרות סיור מודרניות מבוססות חלל ומעקב ימי/יבשתי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/finnish-air-force-used-iceye-satellites-to-assess-dispersed-operations-at-protective-fence-26/"
+      }
+     ],
+     "geo": {
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "label_en": "Helsinki, Finland",
+      "label_he": "הלסינקי, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "ICEYE SAR Constellation",
+       "name_en_he": "קבוצת לווייני SAR מסוג ICEYE",
+       "manufacturer": "ICEYE",
+       "country": "Finland / Global",
+       "category_en": "Synthetic Aperture Radar (SAR) Microsatellites",
+       "category_he": "מיקרו-לווייני מכ״ם מפתח סינתטי (SAR)",
+       "specs_en": "X-band radar imaging; high-resolution spot mode down to sub-meter metrics; persistent orbital monitoring.",
+       "specs_en_he": "הדמיית מכ״ם בתדר X-band; מצב נקודתי ברזולוציה גבוהה עד לרמת מתחת למטר; ניטור מסלולי מתמיד."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/Rheinmetall-and-ICEYE-expand-cooperation-in-European-markets.jpg"
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Defense Photonics & Acquisitions",
+     "typeHe": "פוטוניקה ביטחונית ורכש",
+     "h": {
+      "en": "Thales Enters Exclusive Negotiations to Acquire Controlling Stake in Lumibird to Form European Photonics Platform",
+      "he": "تالס נכנסת למשא ומתן בלעדי לרכישת שליטה בחברת Lumibird להקמת פלטפורמת פוטוניקה אירופית"
+     },
+     "s": {
+      "en": "French defense electronics giant Thales has entered exclusive negotiations to acquire a controlling stake in laser and photonics specialist Lumibird, aiming to establish an industrial European photonics platform.",
+      "he": "ענקית האלקטרוניקה הביטחונית הצרפתית Thales נכנסה למשא وמתן בלעדי לרכישת גרעין שליטה בחברת הפוטוניקה והלייזר Lumibird, במטרה ליצור פלטפורמת פוטוניקה תעשייתית אירופית."
+     },
+     "what": {
+      "en": "Thales announced an exclusive acquisition agreement initiative targeting Lumibird to consolidate capabilities in advanced laser technologies. The proposed integration is designed to build a recognized European photonics platform capable of supporting growing sovereign defense demands for directed energy, rangefinders, and guidance systems.",
+      "he": "תאלס הכריזה על יוזמת הסכם רכישה בלעדי המכוונת ל-Lumibird במטרה לגבש יכולות בטכנולוגיות לייזר מתקדמות. האינטגרציה המוצעת נועדה לבנות פלטפורמת פוטוניקה אירופית מוכרת המסוגלת לתמוך בדרישות ההגנה הריבוניות הגוברות לאנרגיה ממוקדת, מד טווח ומערכות הנחיה."
+     },
+     "figs": {
+      "seller": "Lumibird Shareholders",
+      "buyer": "Thales",
+      "item": "Controlling Stake in Lumibird",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: Lumibird Shareholders · buyer: Thales · item: Controlling Stake in Lumibird · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Lumibird Shareholders · רוכש/מפעיל: Thales · מערכת/פרויקט: Controlling Stake in Lumibird · היקף: Undisclosed · תאריך: 2026-11-27 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Consolidates critical European supply chain capabilities for military-grade lasers, fiber optics, and directed-energy weapons components.",
+      "he": "ממזג יכולות שרשרת אספקה אירופיות קריטיות עבור לייזרים ברמה צבאית, סיבים אופטיים ורכיבי נשק אנרגיה ממוקדת."
+     },
+     "israel": {
+      "en": "Relevant to the global electro-optic and laser guidance industrial sector supplying advanced missile seeker and targeting pods.",
+      "he": "רלוונטי למגזר התעשייתי האלקטרו-אופטי והנחיית הלייזר הגלובלי המספק ביות טילים מתקדם ותרמיות סימון מטרות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-thales-enters-into-exclusive-negotiations-to-acquire-a-controlling-stake-in-lumibird-and-lay-the-foundations-of-a-european-photonics-platform"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "European Photonics Platform (Lumibird/Thales)",
+       "name_en_he": "פלטפורמת פוטוניקה אירופית (Lumibird/Thales)",
+       "manufacturer": "Thales / Lumibird",
+       "country": "France",
+       "category_en": "Military Laser and Photonics Systems",
+       "category_he": "מערכות לייזר ופוטוניקה צבאיות",
+       "specs_en": "High-power fiber lasers, military rangefinders, and directed-energy optical sub-systems.",
+       "specs_en_he": "לייזרי סיבים בהספק גבוה, מדדי טווח צבאיים ותת-מערכות אופטיות לאנרגיה ממוקדת."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "Fincantieri and Leonardo Finalize Contract Amendment with OCCAR for Third Italian Navy LSS Vessel",
+      "he": "פינקנטיירי ולאונרדו חותמות על תיקון חוזה מול OCCAR לבניית אוניית LSS שלישית עבור הצי האיטלקי"
+     },
+     "s": {
+      "en": "A temporary grouping of companies led by Fincantieri, with participation from Leonardo, has signed a contract amendment with OCCAR to construct the third Logistic Support Ship (LSS) for the Italian Navy.",
+      "he": "קבוצת חברות זמנית בהובלת פינקנטיירי, בהשתתפות לאונרדו, חתמה על תיקון חוזה מול ארגון OCCAR לבניית אוניית התמיכה הלוגיסטית (LSS) השלישית עבור הצי האיטלקי."
+     },
+     "what": {
+      "en": "Fincantieri and Leonardo formalized an agreement with OCCAR (Organisation Conjointe de Coopération en matière d’Armement) for the construction and delivery of a third Logistic Support Ship (LSS) unit for the Italian Navy. The LSS vessels provide vital underway replenishment, fleet logistics, and hospital support functions.",
+      "he": "פינקנטיירי ולאונרדו מיסדו הסכם מול ארגון החימוש האירופי OCCAR לבניית ואספקת יחידת אוניית תמיכה לוגיסטית (LSS) שלישית עבור הצי האיטלקי. אוניות ה-LSS מספקות תפקידי תדלוק תוך כדי תנועה, לוגיסטיקה צידית ותמיכה רפואית קריטיים."
+     },
+     "figs": {
+      "seller": "Fincantieri / Leonardo RTI",
+      "buyer": "OCCAR / Italian Navy",
+      "item": "Third LSS Logistic Support Ship",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: Fincantieri / Leonardo RTI · buyer: OCCAR / Italian Navy · item: Third LSS Logistic Support Ship · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Fincantieri / Leonardo RTI · רוכש/מפעיל: OCCAR / Italian Navy · מערכת/פרויקט: Third LSS Logistic Support Ship · היקף: Undisclosed · תאריך: 2026-11-27 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Expands the Italian Navy's blue-water expeditionary endurance, logistical sustainment, and global naval task force deployment range.",
+      "he": "מרחיב את יכולת ההתמדה האקספדיציונרית בים פתוח, הקיום הלוגיסטי וטווח הפריסה העולמי של קבוצת המשימה הימית של הצי האיטלקי."
+     },
+     "israel": {
+      "en": "Highlights European naval industrial capacity expansion and integrated multi-system combat support shipbuilding.",
+      "he": "מצביע על התרחבות יכולת הבנייה התעשייתית הימית באירופה ובניית אוניות תמיכה לוחמת משולבות מרובות מערכות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/"
+      }
+     ],
+     "geo": {
+      "lat": 45.4384,
+      "lng": 12.3271,
+      "label_en": "Venice, Italy",
+      "label_he": "ונציה, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "Vulcano-class LSS",
+       "name_en_he": "סדרת LSS מסוג וולקנו",
+       "manufacturer": "Fincantieri / Leonardo",
+       "country": "Italy",
+       "category_en": "Logistic Support Ship / Replenishment Oiler",
+       "category_he": "אוניית תמיכה לוגיסטית / מכלית תדלוק",
+       "specs_en": "Displacement ~27,200 tons; advanced underway replenishment rigs; integrated hospital and repair facilities.",
+       "specs_en_he": "תפוסה של כ-27,200 טון; מתקני תדלוק מתקדמים בים; מתקני רפואה ותיקון משולבים."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/LSS_1176x650.jpg"
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 2 briefly noted items across domains.",
+     "Country focus integration verified: Germany, UAE, Azerbaijan, Singapore, India, Morocco checked."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 פריטים בקצרה בכלל התחומים.",
+     "שילוב מיקוד מדינות אומת: גרמניה, איחוד האמירויות, אזרבייג'ן, סינגפור, הודו ומרוקו נבדקו."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor incoming reports from Zhuhai airshow concerning Chinese uncrewed naval systems and heavy carrier aviation developments.",
+     "Track follow-up diplomatic developments regarding Armenia's stance on Russian military presence in Gyumri.",
+     "Observe ongoing European naval deployments and Red Sea shipping security alerts issued by UKMTO.",
+     "Follow updates on European joint defense manufacturing consortia regarding CV90 and advanced missile production scales."
+    ],
+    "he": [
+     "מעקב אחר דיווחים עתידיים מסלון התעופה בצוהאי הנוגעים למערכות ימיות בלתי מאוישות ולפיתוחי תעופה נושאת מטוסים סינית.",
+     "מעקב אחר התפתחויות דיפלומטיות נוספות בנוגע לעמדת ארמניה לגבי הנוכחות הצבאית הרוסית בגיאומרי.",
+     "בחינת פריסות ימיות אירופיות מתמשכות והתראות אבטחת ספנות בים האדום המפורסמות על ידי UKMTO.",
+     "מעקב אחר עדכונים בנוגע לקונסורציומי ייצור ביטחוני משותפים באירופה בנושאי CV90 והיקפי ייצור טילים מתקדמים."
+    ]
+   },
+   "edition_key": "2026-11-30-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3807.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": "Smart Shooter Wins USD 1.1 Million Contract to Supply SMASH 3000 SA Sights to European NATO Ally",
+     "caption_he": "סמארט שוטר זוכה בחוזה בסך 1.1 מיליון USD לאספקת כוונות SMASH 3000 SA למדינת נאט״ו אירופית",
+     "credit_en": "Photo via defence-blog.com",
+     "credit_he": "תמונה דרך defence-blog.com",
+     "local_src": "img/2026-11-30-1500/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3809.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": "Ukrainian Air Force First Publicly Shows Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
+     "caption_he": "חיל האוויר האוקראיני חושף לראשונה פומבית את מטוס האזהרה המוקדמת Saab 340 ASC 890 בפעילות מבצעית",
+     "credit_en": "Photo via defence-blog.com",
+     "credit_he": "תמונה דרך defence-blog.com",
+     "local_src": "img/2026-11-30-1500/A2.jpg"
+    },
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Spectrum-Super-Heavy-2-C-Isar-Aerospace.png",
+     "outlet": "hartpunkt.de",
+     "caption_en": "Isar Aerospace Announces Development of Spectrum Super Heavy Reusable Launcher for 50-Ton Payloads",
+     "caption_he": "איזאר ארוספייס מכריזה על פיתוח המשגר הכבד לשימוש חוזר Spectrum Super Heavy למטענים של 50 טון",
+     "credit_en": "Photo via hartpunkt.de",
+     "credit_he": "תמונה דרך hartpunkt.de",
+     "local_src": "img/2026-11-30-1500/B1.jpg"
+    },
+    "C1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/8967903.jpg",
+     "outlet": "one.sightlinemg.com",
+     "caption_en": "Pentagon Inspector General Finds U.S. Army Misused Emergency Contracting Authorities for Billions",
+     "caption_he": "מבקר הפנטגון מוצא כי צבא ארה״ב השתמש לרעה בסמכויות חוזי חירום בהיקף של מיליארדי דולרים",
+     "credit_en": "Photo via one.sightlinemg.com",
+     "credit_he": "תמונה דרך one.sightlinemg.com",
+     "local_src": "img/2026-11-30-1500/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg",
+     "outlet": "hartpunkt.de",
+     "caption_en": "Rheinmetall Unveils MEC 80 Semi-Autonomous Magazine Ship Concept Featuring 32 VLS Cells",
+     "caption_he": "ריינמטאל חושפת את קונספט אוניית המחסנים החצי-אוטונומית MEC 80 הכוללת 32 תאי VLS",
+     "credit_en": "Photo via hartpunkt.de",
+     "credit_he": "תמונה דרך hartpunkt.de",
+     "local_src": "img/2026-11-30-1500/D1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Canadas-OSI-Maritime-Systems-says-it-will-supply-bridge-systems-for-the-German-Navys-first-four-F128-frigates.jpeg",
+     "outlet": "defence-industry.eu",
+     "caption_en": "OSI Maritime Systems to Supply Integrated Bridge Systems for German Navy F128 Frigates",
+     "caption_he": "OSI Maritime Systems תספק מערכות גשר משולבות עבור פריגטות F128 של הצי הגרמני",
+     "credit_en": "Photo via defence-industry.eu",
+     "credit_he": "תמונה דרך defence-industry.eu",
+     "local_src": "img/2026-11-30-1500/D2.jpg"
+    },
+    "A3": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Netting-at-RAF-bases-spurred-by-drone-threats.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "Royal Air Force Installs Protective Netting at Bases to Defend Against Suicidal Drone Threats",
+     "caption_he": "חיל האוויר המלכותי הבריטי מתקין רשתות מיגון בבסיסים להגנה מפני איומי רחפנים מתאבדים",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-30-1500/A3.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/Rheinmetall-and-ICEYE-expand-cooperation-in-European-markets.jpg",
+     "outlet": "defence-industry.eu",
+     "caption_en": "Finnish Air Force Uses ICEYE SAR Satellites to Assess Dispersed Operations During Exercise Protective Fence 26",
+     "caption_he": "הפעלת לווייני מכ״ם ICEYE של פינלנד להערכת פעילויות מבוזרות בתרגיל Protective Fence 26",
+     "credit_en": "Photo via defence-industry.eu",
+     "credit_he": "תמונה דרך defence-industry.eu",
+     "local_src": "img/2026-11-30-1500/B2.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/LSS_1176x650.jpg",
+     "outlet": "navalnews.com",
+     "caption_en": "Fincantieri and Leonardo Finalize Contract Amendment with OCCAR for Third Italian Navy LSS Vessel",
+     "caption_he": "פינקנטיירי ולאונרדו חותמות על תיקון חוזה מול OCCAR לבניית אוניית LSS שלישית עבור הצי האיטלקי",
+     "credit_en": "Photo via navalnews.com",
+     "credit_he": "תמונה דרך navalnews.com",
+     "local_src": "img/2026-11-30-1500/D3.jpg"
+    }
+   }
+  },
   "2026-11-30-1130": {
    "date": "2026-11-30",
    "slot": "1130",
@@ -5114,6 +5960,662 @@
     }
    }
   },
+  "2026-11-29-1700": {
+   "date": "2026-11-29",
+   "slot": "1700",
+   "wstart": "2026-11-29T08:48:00Z",
+   "wend": "2026-11-29T15:44:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Sweden's Saab secures a major EUR 450 million contract to supply Giraffe 1X radars to Ukraine for enhanced low-altitude air defense.",
+      "The Russian Navy commissions its first Tsirkon-capable Yasen-M nuclear attack submarine, the Perm, built at Sevmash.",
+      "Palantir announces that Poland will adopt the Maven Smart System under the local designation Saturn to support advanced military command decisions."
+     ],
+     "he": [
+      "חברת סאאב השוודית זכתה בחוזה בהיקף 450 מיליון אירו לספק אוקראינה מכ״מי Giraffe 1X לשיפור ההגנה האווירית בגובה נמוך.",
+      "הצי הרוסי מפעיל לראשונה את צוללת התקיפה הגרעינית מדגם Yasen-M הראשונה הנושאת טילי צירקון, ה-Perm, שנבנתה במספנות סבמאש.",
+      "פלנטיר מדווחת כי פולין תאמץ את מערכת הבינה המלאכותית Maven Smart System תחת השם סאטורן לתמיכה בהחלטות פיקוד צבאי מתקדמות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Saab to Supply Ukraine with Giraffe 1X Radars in EUR 450 Million Deal",
+      "he": "סאאב תספק לאוקראינה מכ״מי Giraffe 1X בעסקת ענק בשווי 450 מיליון אירו"
+     },
+     "s": {
+      "en": "Ukraine has signed a EUR 450 million contract with Sweden's Saab for Giraffe 1X radars to detect drones, missiles, and artillery. The system updates tracking data every second to give air defense crews critical early warning time.",
+      "he": "אוקראינה חתמה על חוזה בשווי 450 מיליון אירו עם חברת סאאב השוודית לרכישת מכ״מי Giraffe 1X לאיתור כטב״מים, טילים ופגזי ארטילריה. המערכת מעדכנת את נתוני המעקב מדי שנייה כדי לספק לצוותי ההגנה האווירית התראה מוקדמת קריטית."
+     },
+     "what": {
+      "en": "The agreement covers the delivery of advanced Saab Giraffe 1X lightweight 3D radars to bolster Ukraine's low-altitude air defense grid against incoming cruise missiles, loitering munitions, and artillery fire. According to Ukraine's Ministry of Defense, the second-by-second updates significantly expand reaction windows for interceptor units.",
+      "he": "ההסכם כולל אספקת מכ״מי תלת-ממד קלי משקל מתקדמים מסוג Saab Giraffe 1X לחיזוק רשת ההגנה האווירית בגובה נמוך של אוקראינה נגד טילי שיוט, חימוש משוטט ואש ארטילרית. על פי משרד ההגנה האוקראיני, העדכונים בשניות מרחיבים משמעותית את חלונות התגובה ליחידות היירוט."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine",
+      "item": "Giraffe 1X Radars",
+      "val": "EUR 450M",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Saab · buyer: Ukraine · item: Giraffe 1X Radars · val: EUR 450M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Giraffe 1X Radars · היקף: EUR 450M · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Enhances front-line counter-UAS and missile early warning capabilities using high-update-rate tactical radar architecture.",
+      "he": "משפר את יכולות ההתראה המוקדמת נגד כטב״מים וטילים בחזית באמצעות ארכיטקטורת מכ״ם טקטי בעלת קצב עדכון גבוה."
+     },
+     "israel": {
+      "en": "Demonstrates the global proliferation and urgent operational demand for advanced mobile air surveillance radars capable of countering swarming threats.",
+      "he": "ממחיש את התפוצה העולמית והביקוש המבצעי הדחוף למכ״מי ניטור אווירי ניידים מתקדמים המסוגלים להתמודד עם איומי נחיל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Giraffe 1X",
+       "name_he": "ג'ירף 1X",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "3D Air Surveillance and C-UAS Radar",
+       "category_he": "מכ״ם תלת-ממד לניטור אווירי וגילוי כטב״מים",
+       "specs_en": "X-band 3D radar; detection range up to 75 km; high update rate for tracking micro-drones and incoming projectiles.",
+       "specs_he": "מכ״ם תלת-ממד בתחום X; טווח גילוי עד 75 ק״מ; קצב עדכון גבוה למעקב אחר מיקרו-כטב״מים וקליעים הנעים לעבר המטרה."
+      }
+     ],
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Saab",
+     "photo_credit_he": "תמונה: סאאב",
+     "photo_caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
+     "photo_caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SK",
+     "countryHe": "סלובקיה",
+     "type": "Artillery / Mortar",
+     "typeHe": "ארטילריה / מרגמה",
+     "h": {
+      "en": "Slovakia Shows Next-Generation Truck-Mounted 120mm Mortar SAM120",
+      "he": "סלובקיה מציגה את מרגמת ה-120 מ״מ האוטומטית המותקנת על גבי משאית מדגם SAM120"
+     },
+     "s": {
+      "en": "Slovakia's ZŤS Špeciál has showcased the SAM120 automated truck-mounted mortar, capable of firing 20 rounds per minute and striking targets at ranges up to 8.2 km. The armored crew cabin allows operators to execute 'strike, move, and survive' tactics.",
+      "he": "חברת ZŤS Špeciál הסלובקית הציגה את מרגמת ה-120 מ״מ האוטומטית SAM120, המסוגלת לירות 20 פגזים בדקה ולפגוע במטרות בטווחים של עד 8.2 ק״מ. תא הצוות הממוגן מאפשר למפעילים לבצע טקטיקות של תקיפה, תנועה והישרדות."
+     },
+     "what": {
+      "en": "Project manager Lukáš Chovanec detailed specifications for the SAM120 system, emphasizing its high rate of fire and rapid displacement capabilities. The automated system is operated entirely from within an armored cab to ensure crew survivability against counter-battery fire.",
+      "he": "מנהל הפרויקט לוקאש חובאנק פירט את מפרטי מערכת SAM120, והדגיש את קצב האש הגבוה ויכולות הפינוי המהירות שלה. המערכת האוטומטית מופעלת כולה מתוך תא ממוגן כדי להבטיח את הישרדות הצוות נגד אש נגד-סוללות."
+     },
+     "figs": {
+      "seller": "ZŤS Špeciál",
+      "buyer": "Export Markets",
+      "item": "SAM120 Automated Mortar",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: ZŤS Špeciál · buyer: Export Markets · item: SAM120 Automated Mortar · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: ZŤS Špeciál · רוכש/מפעיל: Export Markets · מערכת/פרויקט: SAM120 Automated Mortar · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Provides highly mobile indirect fire support with rapid in-and-out times essential for modern mechanized warfare.",
+      "he": "מספק תמיכת אש עקיפה ניידת במיוחד עם זמני כניסה ויציאה מהירים החיוניים ללוחמה ממוכנת מודרנית."
+     },
+     "israel": {
+      "en": "Reflects global trends in wheeled, highly automated indirect fire systems designed for survivability.",
+      "he": "משקף מגמות עולמיות במערכות אש עקיפה על גלגלים ואוטומטיות לחלוטין המיועדות לשרידות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/slovakia-shows-next-generation-truck-mounted-120mm-mortar/"
+      }
+     ],
+     "geo": {
+      "lat": 48.14,
+      "lng": 17.1,
+      "label_en": "Bratislava, Slovakia",
+      "label_he": "ברטיסלבה, סלובקיה"
+     },
+     "systems": [
+      {
+       "name_en": "SAM120",
+       "name_he": "SAM120",
+       "manufacturer": "ZŤS Špeciál",
+       "country": "Slovakia",
+       "category_en": "Automated Truck-Mounted 120mm Mortar",
+       "category_he": "מרגמת 120 מ״מ אוטומטית מותקנת על משאית",
+       "specs_en": "Rate of fire: 20 rounds per minute; maximum range: 8.2 km; armored cabin operation.",
+       "specs_he": "קצב אש: 20 פגזים בדקה; טווח מקסימלי: 8.2 ק״מ; הפעלה מתא ממוגן."
+      }
+     ],
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: ZŤS Špeciál",
+     "photo_credit_he": "תמונה: ZŤS Špeciál",
+     "photo_caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
+     "photo_caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "New Sighting of High-Speed Armed Unmanned Helicopter Prototype in China",
+      "he": "תצפית חדשה על אב-טיפוס של מסוק קרב בלתי מאויש מהיר בסין"
+     },
+     "s": {
+      "en": "Images have emerged showing a novel high-speed armed unmanned helicopter prototype undergoing road transit in China, featuring advanced compound aerodynamic configurations.",
+      "he": "תמונות חדשות חושפות אב-טיפוס של מסוק קרב בלתי מאויש מהיר וחדש הנצפה בשינוע יבשתי בסין, המאופיין בתצורות אווירודינמיות מורכבות ומתקדמות."
+     },
+     "what": {
+      "en": "Defense observers spotted the unidentified compound helicopter UAV, noting significant design updates compared to previous iterations—including a modified pusher-propeller arrangement designed to achieve higher dash speeds and enhanced stability in contested airspace.",
+      "he": "חובבי הגנה זיהו את כטב״ם המסוק המורכב הבלתי מזוהה, והבחינו בשינויי עיצוב משמעותיים בהשוואה לגרסאות קודמות — כולל מערך מדחף דחיפה שנועד לאפשר מהירויות גבוהות ויציבות משופרת במרחב אווירי עוין."
+     },
+     "figs": {
+      "seller": "AVIC / Chinese Industry",
+      "buyer": "PLA",
+      "item": "High-Speed Armed UAV Helicopter",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: AVIC / Chinese Industry · buyer: PLA · item: High-Speed Armed UAV Helicopter · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: AVIC / Chinese Industry · רוכש/מפעיל: PLA · מערכת/פרויקט: High-Speed Armed UAV Helicopter · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Demonstrates rapid iteration of unmanned rotorcraft capable of high-speed reconnaissance and precision strike missions.",
+      "he": "מציג פיתוח מואץ של כלי טיס רוטוריים בלתי מאוישים המסוגלים למשימות סיור ותקיפה מדויקת במהירות גבוהה."
+     },
+     "israel": {
+      "en": "Highlights the proliferation of high-speed armed rotorcraft concepts posing asymmetric challenges to traditional air defense architectures.",
+      "he": "מדגיש את התפוצה של קונספטים של כלי טיס רוטוריים חמושים מהירים המציבים אתגרים אסימטריים בפני ארכיטקטורות הגנה אווירית מסורתיות."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino / X",
+       "u": "https://x.com/RupprechtDeino/status/2127011207743967406"
+      },
+      {
+       "t": "AlexLuck9 / X",
+       "u": "https://x.com/AlexLuck9/status/2126968089288044648"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "High-Speed Compound UAV Helicopter",
+       "name_he": "מסוק כטב״ם מורכב מהיר",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Armed Unmanned Compound Helicopter",
+       "category_he": "מסוק קרב מורכב בלתי מאויש",
+       "specs_en": "Compound rotor configuration with pusher propeller; high-speed dash capability and integrated weapon stations.",
+       "specs_he": "תצורת רוטור מורכבת עם מדחף דחיפה; יכולת טיסה במהירות גבוהה ותחנות חימוש משולבות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
+     "photo_outlet": "X / RupprechtDeino",
+     "photo_credit_en": "Photo: via X / RupprechtDeino",
+     "photo_credit_he": "תמונה: דרך X / RupprechtDeino",
+     "photo_caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
+     "photo_caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strategic Strike / Submarine",
+     "typeHe": "תקיפה אסטרטגית / צוללת",
+     "h": {
+      "en": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+      "he": "הצי הרוסי מפעיל את צוללת ה-Yasen-M הראשונה המותאמת לטילי צירקון, ה-Perm"
+     },
+     "s": {
+      "en": "The Russian Navy has officially commissioned the Yasen-M nuclear-powered attack submarine Perm at Sevmash. It is the first Project 885M boat specifically built to deploy 3M22 Tsirkon hypersonic missiles.",
+      "he": "הצי הרוסי הפעיל רשמית במספנות סבמאש את צוללת התקיפה הגרעינית מדגם Yasen-M בשם Perm. זו הצוללת הראשונה מסדרת פרויקט 885M שנבנתה במיוחד לשגר טילי היפר-סוניים מסוג 3M22 צירקון."
+     },
+     "what": {
+      "en": "Built at the Sevmash enterprise, the Perm represents a major leap in Russian undersea strike capabilities by integrating vertical launch systems tailored for 3M22 Tsirkon hypersonic cruise missiles. The induction expands long-range strategic targeting options for Russia's submarine fleet.",
+      "he": "הצוללת Perm, שנבנתה במפעל סבמאש, מייצגת קפיצת מדרגה משמעותית ביכולות התקיפה התת-ימיות של רוסיה על ידי שילוב מערכות שיגור אנכיות המותאמות לטילי שיוט היפר-סוניים מסוג 3M22 צירקון. הכניסה לשירות מרחיבה את אפשרויות התקיפה האסטרטגיות לטווח רחוק של צוללות הצי הרוסי."
+     },
+     "figs": {
+      "seller": "Sevmash",
+      "buyer": "Russian Navy",
+      "item": "Yasen-M Submarine Perm",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Sevmash · buyer: Russian Navy · item: Yasen-M Submarine Perm · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: Sevmash · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Yasen-M Submarine Perm · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Introduces hypersonic cruise missile strike capability to nuclear-powered attack submarines, challenging allied naval defense postures.",
+      "he": "מכניס יכולת תקיפה בטילי שיוט היפר-סוניים לצוללות תקיפה גרעיניות, המאגרת את עמדות ההגנה הימית של בעלות הברית."
+     },
+     "israel": {
+      "en": "Emphasizes the proliferation of maritime hypersonic strike vectors in regional maritime corridors.",
+      "he": "מבליט את התפוצה של וקטורי תקיפה ימיים היפר-סוניים במסדרונות ימיים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
+      }
+     ],
+     "geo": {
+      "lat": 64.54,
+      "lng": 39.81,
+      "label_en": "Sevmash Shipyard, Severodvinsk, Russia",
+      "label_he": "מספנות סבמאש, סברודווינסק, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Yasen-M (Project 885M) / Perm",
+       "name_en_he": "Yasen-M (פרויקט 885M) / Perm",
+       "manufacturer": "Sevmash",
+       "country": "Russia",
+       "category_en": "Nuclear-Powered Cruise Missile Submarine",
+       "category_he": "צוללת טילים מונעת גרעין",
+       "specs_en": "Displacement ~13,800 tons submerged; armed with 3M22 Tsirkon hypersonic missiles and Kalibr cruise missiles.",
+       "specs_en_he": "הדחק כ-13,800 טن בצלילה; חמושה בטילי 3M22 צירקון היפר-סוניים וטילי קליבר."
+      }
+     ],
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Sevmash",
+     "photo_credit_he": "תמונה: סבמאש",
+     "photo_caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
+     "photo_caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "C4ISR / AI Command",
+     "typeHe": "פיקוד ושליטה / בינה מלאכותית",
+     "h": {
+      "en": "Poland to Implement Palantir Maven Smart System as Saturn",
+      "he": "פולין תטמיע את מערכת ה-Maven Smart System של פלנטיר תחת השם סאטורן"
+     },
+     "s": {
+      "en": "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
+      "he": "פולין חתמה על הסכם לרכישת מערכת ה-Maven Smart System של חברת פלנטיר טכנולוגיות, פלטפורמת בינה מלאכותית שתפעל תחת הכינוי סאטורן כדי להאיץ את תהליכי קבלת ההחלטות הצבאיות."
+     },
+     "what": {
+      "en": "Under the newly finalized agreement, the Polish military will integrate Palantir's AI-driven Maven Smart System—locally named Saturn—to process multi-domain sensor data, optimize operational workflows, and support rapid command decisions across armed forces units.",
+      "he": "במסגרת ההסכם שנחתם לאחרונה, צבא פולין ישלב את מערכת ה-Maven Smart System מבוססות ה-AI של פלנטיר — המכונה מקומית סאטורן — כדי לעבד נתוני חיישנים רב-ממדיים, לייעל תהליכי עבודה מבצעיים ולתמוך בהחלטות פיקוד מהירות בכל יחידות הכוחות המזוינים."
+     },
+     "figs": {
+      "seller": "Palantir Technologies",
+      "buyer": "Poland",
+      "item": "Maven Smart System (Saturn)",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Palantir Technologies · buyer: Poland · item: Maven Smart System (Saturn) · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: Palantir Technologies · רוכש/מפעיל: Poland · מערכת/פרויקט: Maven Smart System (Saturn) · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Expands NATO eastern flank defense capabilities with advanced AI data fusion and automated battlefield picture compilation.",
+      "he": "מרחיב את יכולות ההגנה של האגף המזרחי של נאט״ו בעזרת איחוד נתוני AI מתקדם והרכבת תמונת שְׂדֵה קרב אוטומטית."
+     },
+     "israel": {
+      "en": "Reflects the accelerating adoption of defense AI software platforms for command and intelligence fusion in allied military structures.",
+      "he": "משקף את האימוץ המואץ של פלטפורמות תוכנת בינה מלאכותית ביטחונית לפיקוד ומיזוג מודיעין במבנים צבאיים של בעלות ברית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/palantir-says-poland-will-use-maven-smart-system-to-support-military-decisions/"
+      }
+     ],
+     "geo": {
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Warsaw, Poland",
+      "label_he": "וורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Maven Smart System (Saturn)",
+       "name_en_he": "Maven Smart System (סאטורן)",
+       "manufacturer": "Palantir Technologies",
+       "country": "USA",
+       "category_en": "AI-Powered Military Decision Support Software",
+       "category_he": "תוכנת תמיכה בהחלטות צבאיות מבוססת בינה מלאכותית",
+       "specs_en": "AI data fusion, sensor integration, automated target recognition, and operational decision support.",
+       "specs_en_he": "מיזוג נתוני AI, אינטגרציית חיישנים, זיהוי מטרות אוטומטי ותמיכה בהחלטות מבצעיות."
+      }
+     ],
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Palantir Technologies",
+     "photo_credit_he": "תמונה: פלנטיר טכנולוגיות",
+     "photo_caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
+     "photo_caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״ם",
+     "h": {
+      "en": "Harmattan AI Delivers Gobi Counter-Drone System to French Armed Forces",
+      "he": "הארמאטן AI מספקת את מערכת נגד-הכטב״ם גובי לכוחות המזוינים של צרפת"
+     },
+     "s": {
+      "en": "Harmattan AI has delivered its Gobi counter-drone system to the French armed forces for rapid operational deployment, less than two months after receiving the initial procurement order.",
+      "he": "חברת הארמאטן AI סיפקה את מערכת נגד-הכטב״ם גובי לכוחות המזוינים של צרפת לפריסה מבצעית מהירה, פחות מחודשיים לאחר קבלת הזמנת הרכש הראשונית."
+     },
+     "what": {
+      "en": "The swift delivery highlights industrial scaling for immediate front-line C-UAS needs. The Gobi system utilizes AI-driven threat detection to neutralize small uncrewed aerial vehicles in active environments.",
+      "he": "האספקה המהירה מדגישה את ההתאמה התעשייתית לצרכי C-UAS דחופים בחזית. מערכת גובי משתמשת בזיהוי איומים מבוסס AI לניטרול כלי טיס בלתי מאוישים קטנים בסביבות פעילות."
+     },
+     "figs": {
+      "seller": "Harmattan AI",
+      "buyer": "French Armed Forces",
+      "item": "Gobi C-UAS System",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Harmattan AI · buyer: French Armed Forces · item: Gobi C-UAS System · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: Harmattan AI · רוכש/מפעיל: French Armed Forces · מערכת/פרויקט: Gobi C-UAS System · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Addresses urgent European requirements for rapid-deployment counter-drone solutions.",
+      "he": "נותן מענה לדרישות אירופאיות דחופות לפתרונות נגד-כטב״ם בעלי פריסה מהירה."
+     },
+     "israel": {
+      "en": "Demonstrates the critical need for short-cycle procurement of anti-drone technologies.",
+      "he": "ממחיש את הצורך הקריטי ברכש במחזור קצר של טכנולוגיות נגד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/"
+      }
+     ],
+     "geo": {
+      "lat": 48.85,
+      "lng": 2.35,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Gobi C-UAS",
+       "name_he": "גובי C-UAS",
+       "manufacturer": "Harmattan AI",
+       "country": "France",
+       "category_en": "AI-Powered Counter-Drone System",
+       "category_he": "מערכת נגד-כטב״ם מבוססת בינה מלאכותית",
+       "specs_en": "AI threat detection, rapid deployment configuration, electronic jamming/neutralization.",
+       "specs_en_he": "זיהוי איומים ב-AI, תצורת פריסה מהירה, שיבוש/ניטרול אלקטרוני."
+      }
+     ],
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Harmattan AI",
+     "photo_credit_he": "תמונה: הארמאטן AI",
+     "photo_caption_en": "Gobi counter-drone system deployed for French forces.",
+     "photo_caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Naval Convoy / Cryptographic Security",
+     "typeHe": "שיירה ימית / אבטחה קריפטוגרפית",
+     "h": {
+      "en": "Russian Mediterranean Convoy Turns Back After Strike, Abandoning Crypto Gear",
+      "he": "השיירה הרוסית בים התיכון חוזרת על עקבותיה לאחר תקיפה, ומשאירה מאחור ציוד קריפטוגרפי"
+     },
+     "s": {
+      "en": "A Russian naval convoy escorted by the frigate Admiral Golovko turned back following recent strikes near Benghazi, leaving sensitive cryptographic equipment unrecovered.",
+      "he": "שיירה ימית רוסית המלווה על ידי הפריגטה Admiral Golovko חזרה על עקבותיה בעקבות תקיפות אחרונות בסמוך לבנגאזי, והשאירה מאחור ציוד קריפטוגרפי רגיש שלא חולץ."
+     },
+     "what": {
+      "en": "Naval analysts confirmed that the Russian Mediterranean detachment aborted its transit following the Benghazi strike. Sensitive cryptographic gear was reportedly left behind during the hurried withdrawal, sparking security concerns for Moscow's naval communications.",
+      "he": "אנליסטים ימיים אישרו כי הניתוק הימית הרוסי בים התיכון ביטל את מעברו בעקבות תקיפת בנגאזי. ציוד קריפטוגרפי רגיש הושאר לכאורה מאחור במהלך הנסיגה החפוזה, מה שעורר חששות אבטחה לגבי תקשורת הצי של מוסקבה."
+     },
+     "figs": {
+      "seller": "Russian Navy",
+      "buyer": "Russian Navy",
+      "item": "Admiral Golovko Escort Convoy",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Russian Navy · buyer: Russian Navy · item: Admiral Golovko Escort Convoy · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: Russian Navy · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Admiral Golovko Escort Convoy · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Highlights operational vulnerabilities and security risks for Russian naval deployments outside Black Sea waters.",
+      "he": "מדגיש פגיעות מבצעיות וסיכוני אבטחה עבור פריסות ימיות רוסיות מחוץ למימי הים השחור."
+     },
+     "israel": {
+      "en": "Demonstrates shifting naval dynamics and security vulnerabilities in the Eastern Mediterranean basin.",
+      "he": "ממחיש את הדינמיקה הימית המשתנה ופגיעות האבטחה באגן מזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
+      }
+     ],
+     "geo": {
+      "lat": 32.11,
+      "lng": 20.06,
+      "label_en": "Off Benghazi, Libya",
+      "label_he": "מול בנגאזי, לוב"
+     },
+     "systems": [
+      {
+       "name_en": "Admiral Golovko (Project 22350)",
+       "name_en_he": "Admiral Golovko (פרויקט 22350)",
+       "manufacturer": "Severnaya Verf",
+       "country": "Russia",
+       "category_en": "Guided-Missile Frigate",
+       "category_he": "פריגטת טילים מונחים",
+       "specs_en": "Pantsir-M CIWS, Kalibr/Oniks VLS, advanced communications and cryptographic suites.",
+       "specs_en_he": "מערכת הגנה אווירית פנציר-M, תאי שיגור קליבר/אוניקס, חבילות תקשורת וקריפטוגרפיה מתקדמות."
+      }
+     ],
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: H.I. Sutton / Naval News",
+     "photo_credit_he": "תמונה: H.I. Sutton / Naval News",
+     "photo_caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
+     "photo_caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted items.",
+     "Country focus observed across Poland, Ukraine, France, Slovakia, Russia, China."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
+     "מיקוד מדינות יושם לגבי פולין, אוקראינה, צרפת, סלובקיה, רוסיה וסין."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Follow-up on Saab Giraffe 1X radar integration timelines for Ukrainian air defense brigades.",
+     "Monitoring Russian naval movements and intelligence recovery operations in the Mediterranean following the Benghazi incident.",
+     "Developments regarding Poland's operational rollout of the Palantir Maven Smart System (Saturn).",
+     "Further imagery analysis of China's high-speed armed compound helicopter UAV prototype."
+    ],
+    "he": [
+     "מעקב אחר לוחות הזמנים לאינטגרציית מכ״מי Saab Giraffe 1X בחטיבות ההגנה האווירית באוקראינה.",
+     "מעקב אחר תנועות הצי הרוסי ומבצעי חילוץ מודיעיני בים התיכון בעקבות תקרית בנגאזי.",
+     "התפתחויות בנוגע לפריסה המבצעית של פולין למערכת המידע Maven Smart System (סאטורן) של פלנטיר.",
+     "ניתוח תמונות נוסף של אב-טיפוס כטב״ם המסוק המורכב המהיר של סין."
+    ]
+   },
+   "edition_key": "2026-11-29-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
+     "caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
+     "credit_en": "Photo: Saab",
+     "credit_he": "תמונה: סאאב",
+     "local_src": "img/2026-11-29-1700/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
+     "caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
+     "credit_en": "Photo: ZŤS Špeciál",
+     "credit_he": "תמונה: ZŤS Špeciál",
+     "local_src": "img/2026-11-29-1700/A2.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
+     "outlet": "X / RupprechtDeino",
+     "caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
+     "caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
+     "credit_en": "Photo: via X / RupprechtDeino",
+     "credit_he": "תמונה: דרך X / RupprechtDeino",
+     "local_src": "img/2026-11-29-1700/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
+     "caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
+     "credit_en": "Photo: Sevmash",
+     "credit_he": "תמונה: סבמאש",
+     "local_src": "img/2026-11-29-1700/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
+     "caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
+     "credit_en": "Photo: Palantir Technologies",
+     "credit_he": "תמונה: פלנטיר טכנולוגיות",
+     "local_src": "img/2026-11-29-1700/D1.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Gobi counter-drone system deployed for French forces.",
+     "caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
+     "credit_en": "Photo: Harmattan AI",
+     "credit_he": "תמונה: הארמאטן AI",
+     "local_src": "img/2026-11-29-1700/A3.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
+     "caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
+     "credit_en": "Photo: H.I. Sutton / Naval News",
+     "credit_he": "תמונה: H.I. Sutton / Naval News",
+     "local_src": "img/2026-11-29-1700/D2.jpg"
+    }
+   }
+  },
   "2026-11-29": {
    "date": "2026-11-29",
    "doc_id": "2026-11-29",
@@ -7522,662 +9024,6 @@
      "credit_en": "Photo via The Sofia Globe",
      "credit_he": "צילום דרך The Sofia Globe",
      "local_src": "img/2026-11-29/D7.jpg"
-    }
-   }
-  },
-  "2026-11-29-1700": {
-   "date": "2026-11-29",
-   "slot": "1700",
-   "wstart": "2026-11-29T08:48:00Z",
-   "wend": "2026-11-29T15:44:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "Sweden's Saab secures a major EUR 450 million contract to supply Giraffe 1X radars to Ukraine for enhanced low-altitude air defense.",
-      "The Russian Navy commissions its first Tsirkon-capable Yasen-M nuclear attack submarine, the Perm, built at Sevmash.",
-      "Palantir announces that Poland will adopt the Maven Smart System under the local designation Saturn to support advanced military command decisions."
-     ],
-     "he": [
-      "חברת סאאב השוודית זכתה בחוזה בהיקף 450 מיליון אירו לספק אוקראינה מכ״מי Giraffe 1X לשיפור ההגנה האווירית בגובה נמוך.",
-      "הצי הרוסי מפעיל לראשונה את צוללת התקיפה הגרעינית מדגם Yasen-M הראשונה הנושאת טילי צירקון, ה-Perm, שנבנתה במספנות סבמאש.",
-      "פלנטיר מדווחת כי פולין תאמץ את מערכת הבינה המלאכותית Maven Smart System תחת השם סאטורן לתמיכה בהחלטות פיקוד צבאי מתקדמות."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "A1",
-     "domain": "air",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
-     "h": {
-      "en": "Saab to Supply Ukraine with Giraffe 1X Radars in EUR 450 Million Deal",
-      "he": "סאאב תספק לאוקראינה מכ״מי Giraffe 1X בעסקת ענק בשווי 450 מיליון אירו"
-     },
-     "s": {
-      "en": "Ukraine has signed a EUR 450 million contract with Sweden's Saab for Giraffe 1X radars to detect drones, missiles, and artillery. The system updates tracking data every second to give air defense crews critical early warning time.",
-      "he": "אוקראינה חתמה על חוזה בשווי 450 מיליון אירו עם חברת סאאב השוודית לרכישת מכ״מי Giraffe 1X לאיתור כטב״מים, טילים ופגזי ארטילריה. המערכת מעדכנת את נתוני המעקב מדי שנייה כדי לספק לצוותי ההגנה האווירית התראה מוקדמת קריטית."
-     },
-     "what": {
-      "en": "The agreement covers the delivery of advanced Saab Giraffe 1X lightweight 3D radars to bolster Ukraine's low-altitude air defense grid against incoming cruise missiles, loitering munitions, and artillery fire. According to Ukraine's Ministry of Defense, the second-by-second updates significantly expand reaction windows for interceptor units.",
-      "he": "ההסכם כולל אספקת מכ״מי תלת-ממד קלי משקל מתקדמים מסוג Saab Giraffe 1X לחיזוק רשת ההגנה האווירית בגובה נמוך של אוקראינה נגד טילי שיוט, חימוש משוטט ואש ארטילרית. על פי משרד ההגנה האוקראיני, העדכונים בשניות מרחיבים משמעותית את חלונות התגובה ליחידות היירוט."
-     },
-     "figs": {
-      "seller": "Saab",
-      "buyer": "Ukraine",
-      "item": "Giraffe 1X Radars",
-      "val": "EUR 450M",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Saab · buyer: Ukraine · item: Giraffe 1X Radars · val: EUR 450M · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Giraffe 1X Radars · היקף: EUR 450M · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Enhances front-line counter-UAS and missile early warning capabilities using high-update-rate tactical radar architecture.",
-      "he": "משפר את יכולות ההתראה המוקדמת נגד כטב״מים וטילים בחזית באמצעות ארכיטקטורת מכ״ם טקטי בעלת קצב עדכון גבוה."
-     },
-     "israel": {
-      "en": "Demonstrates the global proliferation and urgent operational demand for advanced mobile air surveillance radars capable of countering swarming threats.",
-      "he": "ממחיש את התפוצה העולמית והביקוש המבצעי הדחוף למכ״מי ניטור אווירי ניידים מתקדמים המסוגלים להתמודד עם איומי נחיל."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/"
-      }
-     ],
-     "geo": {
-      "lat": 50.45,
-      "lng": 30.52,
-      "label_en": "Kyiv, Ukraine",
-      "label_he": "קייב, אוקראינה"
-     },
-     "systems": [
-      {
-       "name_en": "Giraffe 1X",
-       "name_he": "ג'ירף 1X",
-       "manufacturer": "Saab",
-       "country": "Sweden",
-       "category_en": "3D Air Surveillance and C-UAS Radar",
-       "category_he": "מכ״ם תלת-ממד לניטור אווירי וגילוי כטב״מים",
-       "specs_en": "X-band 3D radar; detection range up to 75 km; high update rate for tracking micro-drones and incoming projectiles.",
-       "specs_he": "מכ״ם תלת-ממד בתחום X; טווח גילוי עד 75 ק״מ; קצב עדכון גבוה למעקב אחר מיקרו-כטב״מים וקליעים הנעים לעבר המטרה."
-      }
-     ],
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Saab",
-     "photo_credit_he": "תמונה: סאאב",
-     "photo_caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
-     "photo_caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A2",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "SK",
-     "countryHe": "סלובקיה",
-     "type": "Artillery / Mortar",
-     "typeHe": "ארטילריה / מרגמה",
-     "h": {
-      "en": "Slovakia Shows Next-Generation Truck-Mounted 120mm Mortar SAM120",
-      "he": "סלובקיה מציגה את מרגמת ה-120 מ״מ האוטומטית המותקנת על גבי משאית מדגם SAM120"
-     },
-     "s": {
-      "en": "Slovakia's ZŤS Špeciál has showcased the SAM120 automated truck-mounted mortar, capable of firing 20 rounds per minute and striking targets at ranges up to 8.2 km. The armored crew cabin allows operators to execute 'strike, move, and survive' tactics.",
-      "he": "חברת ZŤS Špeciál הסלובקית הציגה את מרגמת ה-120 מ״מ האוטומטית SAM120, המסוגלת לירות 20 פגזים בדקה ולפגוע במטרות בטווחים של עד 8.2 ק״מ. תא הצוות הממוגן מאפשר למפעילים לבצע טקטיקות של תקיפה, תנועה והישרדות."
-     },
-     "what": {
-      "en": "Project manager Lukáš Chovanec detailed specifications for the SAM120 system, emphasizing its high rate of fire and rapid displacement capabilities. The automated system is operated entirely from within an armored cab to ensure crew survivability against counter-battery fire.",
-      "he": "מנהל הפרויקט לוקאש חובאנק פירט את מפרטי מערכת SAM120, והדגיש את קצב האש הגבוה ויכולות הפינוי המהירות שלה. המערכת האוטומטית מופעלת כולה מתוך תא ממוגן כדי להבטיח את הישרדות הצוות נגד אש נגד-סוללות."
-     },
-     "figs": {
-      "seller": "ZŤS Špeciál",
-      "buyer": "Export Markets",
-      "item": "SAM120 Automated Mortar",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: ZŤS Špeciál · buyer: Export Markets · item: SAM120 Automated Mortar · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: ZŤS Špeciál · רוכש/מפעיל: Export Markets · מערכת/פרויקט: SAM120 Automated Mortar · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Provides highly mobile indirect fire support with rapid in-and-out times essential for modern mechanized warfare.",
-      "he": "מספק תמיכת אש עקיפה ניידת במיוחד עם זמני כניסה ויציאה מהירים החיוניים ללוחמה ממוכנת מודרנית."
-     },
-     "israel": {
-      "en": "Reflects global trends in wheeled, highly automated indirect fire systems designed for survivability.",
-      "he": "משקף מגמות עולמיות במערכות אש עקיפה על גלגלים ואוטומטיות לחלוטין המיועדות לשרידות."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/slovakia-shows-next-generation-truck-mounted-120mm-mortar/"
-      }
-     ],
-     "geo": {
-      "lat": 48.14,
-      "lng": 17.1,
-      "label_en": "Bratislava, Slovakia",
-      "label_he": "ברטיסלבה, סלובקיה"
-     },
-     "systems": [
-      {
-       "name_en": "SAM120",
-       "name_he": "SAM120",
-       "manufacturer": "ZŤS Špeciál",
-       "country": "Slovakia",
-       "category_en": "Automated Truck-Mounted 120mm Mortar",
-       "category_he": "מרגמת 120 מ״מ אוטומטית מותקנת על משאית",
-       "specs_en": "Rate of fire: 20 rounds per minute; maximum range: 8.2 km; armored cabin operation.",
-       "specs_he": "קצב אש: 20 פגזים בדקה; טווח מקסימלי: 8.2 ק״מ; הפעלה מתא ממוגן."
-      }
-     ],
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: ZŤS Špeciál",
-     "photo_credit_he": "תמונה: ZŤS Špeciál",
-     "photo_caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
-     "photo_caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "CN",
-     "countryHe": "סין",
-     "type": "Aerial Platforms",
-     "typeHe": "פלטפורמות אוויריות",
-     "h": {
-      "en": "New Sighting of High-Speed Armed Unmanned Helicopter Prototype in China",
-      "he": "תצפית חדשה על אב-טיפוס של מסוק קרב בלתי מאויש מהיר בסין"
-     },
-     "s": {
-      "en": "Images have emerged showing a novel high-speed armed unmanned helicopter prototype undergoing road transit in China, featuring advanced compound aerodynamic configurations.",
-      "he": "תמונות חדשות חושפות אב-טיפוס של מסוק קרב בלתי מאויש מהיר וחדש הנצפה בשינוע יבשתי בסין, המאופיין בתצורות אווירודינמיות מורכבות ומתקדמות."
-     },
-     "what": {
-      "en": "Defense observers spotted the unidentified compound helicopter UAV, noting significant design updates compared to previous iterations—including a modified pusher-propeller arrangement designed to achieve higher dash speeds and enhanced stability in contested airspace.",
-      "he": "חובבי הגנה זיהו את כטב״ם המסוק המורכב הבלתי מזוהה, והבחינו בשינויי עיצוב משמעותיים בהשוואה לגרסאות קודמות — כולל מערך מדחף דחיפה שנועד לאפשר מהירויות גבוהות ויציבות משופרת במרחב אווירי עוין."
-     },
-     "figs": {
-      "seller": "AVIC / Chinese Industry",
-      "buyer": "PLA",
-      "item": "High-Speed Armed UAV Helicopter",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: AVIC / Chinese Industry · buyer: PLA · item: High-Speed Armed UAV Helicopter · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: AVIC / Chinese Industry · רוכש/מפעיל: PLA · מערכת/פרויקט: High-Speed Armed UAV Helicopter · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Demonstrates rapid iteration of unmanned rotorcraft capable of high-speed reconnaissance and precision strike missions.",
-      "he": "מציג פיתוח מואץ של כלי טיס רוטוריים בלתי מאוישים המסוגלים למשימות סיור ותקיפה מדויקת במהירות גבוהה."
-     },
-     "israel": {
-      "en": "Highlights the proliferation of high-speed armed rotorcraft concepts posing asymmetric challenges to traditional air defense architectures.",
-      "he": "מדגיש את התפוצה של קונספטים של כלי טיס רוטוריים חמושים מהירים המציבים אתגרים אסימטריים בפני ארכיטקטורות הגנה אווירית מסורתיות."
-     },
-     "src": [
-      {
-       "t": "RupprechtDeino / X",
-       "u": "https://x.com/RupprechtDeino/status/2127011207743967406"
-      },
-      {
-       "t": "AlexLuck9 / X",
-       "u": "https://x.com/AlexLuck9/status/2126968089288044648"
-      }
-     ],
-     "geo": {
-      "lat": 39.9,
-      "lng": 116.4,
-      "label_en": "Beijing, China",
-      "label_he": "בייג'ינג, סין"
-     },
-     "systems": [
-      {
-       "name_en": "High-Speed Compound UAV Helicopter",
-       "name_he": "מסוק כטב״ם מורכב מהיר",
-       "manufacturer": "AVIC",
-       "country": "China",
-       "category_en": "Armed Unmanned Compound Helicopter",
-       "category_he": "מסוק קרב מורכב בלתי מאויש",
-       "specs_en": "Compound rotor configuration with pusher propeller; high-speed dash capability and integrated weapon stations.",
-       "specs_he": "תצורת רוטור מורכבת עם מדחף דחיפה; יכולת טיסה במהירות גבוהה ותחנות חימוש משולבות."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
-     "photo_outlet": "X / RupprechtDeino",
-     "photo_credit_en": "Photo: via X / RupprechtDeino",
-     "photo_credit_he": "תמונה: דרך X / RupprechtDeino",
-     "photo_caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
-     "photo_caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "Strategic Strike / Submarine",
-     "typeHe": "תקיפה אסטרטגית / צוללת",
-     "h": {
-      "en": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
-      "he": "הצי הרוסי מפעיל את צוללת ה-Yasen-M הראשונה המותאמת לטילי צירקון, ה-Perm"
-     },
-     "s": {
-      "en": "The Russian Navy has officially commissioned the Yasen-M nuclear-powered attack submarine Perm at Sevmash. It is the first Project 885M boat specifically built to deploy 3M22 Tsirkon hypersonic missiles.",
-      "he": "הצי הרוסי הפעיל רשמית במספנות סבמאש את צוללת התקיפה הגרעינית מדגם Yasen-M בשם Perm. זו הצוללת הראשונה מסדרת פרויקט 885M שנבנתה במיוחד לשגר טילי היפר-סוניים מסוג 3M22 צירקון."
-     },
-     "what": {
-      "en": "Built at the Sevmash enterprise, the Perm represents a major leap in Russian undersea strike capabilities by integrating vertical launch systems tailored for 3M22 Tsirkon hypersonic cruise missiles. The induction expands long-range strategic targeting options for Russia's submarine fleet.",
-      "he": "הצוללת Perm, שנבנתה במפעל סבמאש, מייצגת קפיצת מדרגה משמעותית ביכולות התקיפה התת-ימיות של רוסיה על ידי שילוב מערכות שיגור אנכיות המותאמות לטילי שיוט היפר-סוניים מסוג 3M22 צירקון. הכניסה לשירות מרחיבה את אפשרויות התקיפה האסטרטגיות לטווח רחוק של צוללות הצי הרוסי."
-     },
-     "figs": {
-      "seller": "Sevmash",
-      "buyer": "Russian Navy",
-      "item": "Yasen-M Submarine Perm",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Sevmash · buyer: Russian Navy · item: Yasen-M Submarine Perm · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: Sevmash · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Yasen-M Submarine Perm · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Introduces hypersonic cruise missile strike capability to nuclear-powered attack submarines, challenging allied naval defense postures.",
-      "he": "מכניס יכולת תקיפה בטילי שיוט היפר-סוניים לצוללות תקיפה גרעיניות, המאגרת את עמדות ההגנה הימית של בעלות הברית."
-     },
-     "israel": {
-      "en": "Emphasizes the proliferation of maritime hypersonic strike vectors in regional maritime corridors.",
-      "he": "מבליט את התפוצה של וקטורי תקיפה ימיים היפר-סוניים במסדרונות ימיים אזוריים."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
-      }
-     ],
-     "geo": {
-      "lat": 64.54,
-      "lng": 39.81,
-      "label_en": "Sevmash Shipyard, Severodvinsk, Russia",
-      "label_he": "מספנות סבמאש, סברודווינסק, רוסיה"
-     },
-     "systems": [
-      {
-       "name_en": "Yasen-M (Project 885M) / Perm",
-       "name_en_he": "Yasen-M (פרויקט 885M) / Perm",
-       "manufacturer": "Sevmash",
-       "country": "Russia",
-       "category_en": "Nuclear-Powered Cruise Missile Submarine",
-       "category_he": "צוללת טילים מונעת גרעין",
-       "specs_en": "Displacement ~13,800 tons submerged; armed with 3M22 Tsirkon hypersonic missiles and Kalibr cruise missiles.",
-       "specs_en_he": "הדחק כ-13,800 טن בצלילה; חמושה בטילי 3M22 צירקון היפר-סוניים וטילי קליבר."
-      }
-     ],
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: Sevmash",
-     "photo_credit_he": "תמונה: סבמאש",
-     "photo_caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
-     "photo_caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
-     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "PL",
-     "countryHe": "פולין",
-     "type": "C4ISR / AI Command",
-     "typeHe": "פיקוד ושליטה / בינה מלאכותית",
-     "h": {
-      "en": "Poland to Implement Palantir Maven Smart System as Saturn",
-      "he": "פולין תטמיע את מערכת ה-Maven Smart System של פלנטיר תחת השם סאטורן"
-     },
-     "s": {
-      "en": "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
-      "he": "פולין חתמה על הסכם לרכישת מערכת ה-Maven Smart System של חברת פלנטיר טכנולוגיות, פלטפורמת בינה מלאכותית שתפעל תחת הכינוי סאטורן כדי להאיץ את תהליכי קבלת ההחלטות הצבאיות."
-     },
-     "what": {
-      "en": "Under the newly finalized agreement, the Polish military will integrate Palantir's AI-driven Maven Smart System—locally named Saturn—to process multi-domain sensor data, optimize operational workflows, and support rapid command decisions across armed forces units.",
-      "he": "במסגרת ההסכם שנחתם לאחרונה, צבא פולין ישלב את מערכת ה-Maven Smart System מבוססות ה-AI של פלנטיר — המכונה מקומית סאטורן — כדי לעבד נתוני חיישנים רב-ממדיים, לייעל תהליכי עבודה מבצעיים ולתמוך בהחלטות פיקוד מהירות בכל יחידות הכוחות המזוינים."
-     },
-     "figs": {
-      "seller": "Palantir Technologies",
-      "buyer": "Poland",
-      "item": "Maven Smart System (Saturn)",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Palantir Technologies · buyer: Poland · item: Maven Smart System (Saturn) · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: Palantir Technologies · רוכש/מפעיל: Poland · מערכת/פרויקט: Maven Smart System (Saturn) · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Expands NATO eastern flank defense capabilities with advanced AI data fusion and automated battlefield picture compilation.",
-      "he": "מרחיב את יכולות ההגנה של האגף המזרחי של נאט״ו בעזרת איחוד נתוני AI מתקדם והרכבת תמונת שְׂדֵה קרב אוטומטית."
-     },
-     "israel": {
-      "en": "Reflects the accelerating adoption of defense AI software platforms for command and intelligence fusion in allied military structures.",
-      "he": "משקף את האימוץ המואץ של פלטפורמות תוכנת בינה מלאכותית ביטחונית לפיקוד ומיזוג מודיעין במבנים צבאיים של בעלות ברית."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/palantir-says-poland-will-use-maven-smart-system-to-support-military-decisions/"
-      }
-     ],
-     "geo": {
-      "lat": 52.23,
-      "lng": 21.01,
-      "label_en": "Warsaw, Poland",
-      "label_he": "וורשה, פולין"
-     },
-     "systems": [
-      {
-       "name_en": "Maven Smart System (Saturn)",
-       "name_en_he": "Maven Smart System (סאטורן)",
-       "manufacturer": "Palantir Technologies",
-       "country": "USA",
-       "category_en": "AI-Powered Military Decision Support Software",
-       "category_he": "תוכנת תמיכה בהחלטות צבאיות מבוססת בינה מלאכותית",
-       "specs_en": "AI data fusion, sensor integration, automated target recognition, and operational decision support.",
-       "specs_en_he": "מיזוג נתוני AI, אינטגרציית חיישנים, זיהוי מטרות אוטומטי ותמיכה בהחלטות מבצעיות."
-      }
-     ],
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Palantir Technologies",
-     "photo_credit_he": "תמונה: פלנטיר טכנולוגיות",
-     "photo_caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
-     "photo_caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A3",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "FR",
-     "countryHe": "צרפת",
-     "type": "C-UAS",
-     "typeHe": "הגנה נגד כטב״ם",
-     "h": {
-      "en": "Harmattan AI Delivers Gobi Counter-Drone System to French Armed Forces",
-      "he": "הארמאטן AI מספקת את מערכת נגד-הכטב״ם גובי לכוחות המזוינים של צרפת"
-     },
-     "s": {
-      "en": "Harmattan AI has delivered its Gobi counter-drone system to the French armed forces for rapid operational deployment, less than two months after receiving the initial procurement order.",
-      "he": "חברת הארמאטן AI סיפקה את מערכת נגד-הכטב״ם גובי לכוחות המזוינים של צרפת לפריסה מבצעית מהירה, פחות מחודשיים לאחר קבלת הזמנת הרכש הראשונית."
-     },
-     "what": {
-      "en": "The swift delivery highlights industrial scaling for immediate front-line C-UAS needs. The Gobi system utilizes AI-driven threat detection to neutralize small uncrewed aerial vehicles in active environments.",
-      "he": "האספקה המהירה מדגישה את ההתאמה התעשייתית לצרכי C-UAS דחופים בחזית. מערכת גובי משתמשת בזיהוי איומים מבוסס AI לניטרול כלי טיס בלתי מאוישים קטנים בסביבות פעילות."
-     },
-     "figs": {
-      "seller": "Harmattan AI",
-      "buyer": "French Armed Forces",
-      "item": "Gobi C-UAS System",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Harmattan AI · buyer: French Armed Forces · item: Gobi C-UAS System · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: Harmattan AI · רוכש/מפעיל: French Armed Forces · מערכת/פרויקט: Gobi C-UAS System · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Addresses urgent European requirements for rapid-deployment counter-drone solutions.",
-      "he": "נותן מענה לדרישות אירופאיות דחופות לפתרונות נגד-כטב״ם בעלי פריסה מהירה."
-     },
-     "israel": {
-      "en": "Demonstrates the critical need for short-cycle procurement of anti-drone technologies.",
-      "he": "ממחיש את הצורך הקריטי ברכש במחזור קצר של טכנולוגיות נגד כטב״מים."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/"
-      }
-     ],
-     "geo": {
-      "lat": 48.85,
-      "lng": 2.35,
-      "label_en": "Paris, France",
-      "label_he": "פריז, צרפת"
-     },
-     "systems": [
-      {
-       "name_en": "Gobi C-UAS",
-       "name_he": "גובי C-UAS",
-       "manufacturer": "Harmattan AI",
-       "country": "France",
-       "category_en": "AI-Powered Counter-Drone System",
-       "category_he": "מערכת נגד-כטב״ם מבוססת בינה מלאכותית",
-       "specs_en": "AI threat detection, rapid deployment configuration, electronic jamming/neutralization.",
-       "specs_en_he": "זיהוי איומים ב-AI, תצורת פריסה מהירה, שיבוש/ניטרול אלקטרוני."
-      }
-     ],
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Harmattan AI",
-     "photo_credit_he": "תמונה: הארמאטן AI",
-     "photo_caption_en": "Gobi counter-drone system deployed for French forces.",
-     "photo_caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "type": "Naval Convoy / Cryptographic Security",
-     "typeHe": "שיירה ימית / אבטחה קריפטוגרפית",
-     "h": {
-      "en": "Russian Mediterranean Convoy Turns Back After Strike, Abandoning Crypto Gear",
-      "he": "השיירה הרוסית בים התיכון חוזרת על עקבותיה לאחר תקיפה, ומשאירה מאחור ציוד קריפטוגרפי"
-     },
-     "s": {
-      "en": "A Russian naval convoy escorted by the frigate Admiral Golovko turned back following recent strikes near Benghazi, leaving sensitive cryptographic equipment unrecovered.",
-      "he": "שיירה ימית רוסית המלווה על ידי הפריגטה Admiral Golovko חזרה על עקבותיה בעקבות תקיפות אחרונות בסמוך לבנגאזי, והשאירה מאחור ציוד קריפטוגרפי רגיש שלא חולץ."
-     },
-     "what": {
-      "en": "Naval analysts confirmed that the Russian Mediterranean detachment aborted its transit following the Benghazi strike. Sensitive cryptographic gear was reportedly left behind during the hurried withdrawal, sparking security concerns for Moscow's naval communications.",
-      "he": "אנליסטים ימיים אישרו כי הניתוק הימית הרוסי בים התיכון ביטל את מעברו בעקבות תקיפת בנגאזי. ציוד קריפטוגרפי רגיש הושאר לכאורה מאחור במהלך הנסיגה החפוזה, מה שעורר חששות אבטחה לגבי תקשורת הצי של מוסקבה."
-     },
-     "figs": {
-      "seller": "Russian Navy",
-      "buyer": "Russian Navy",
-      "item": "Admiral Golovko Escort Convoy",
-      "val": "N/A",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Russian Navy · buyer: Russian Navy · item: Admiral Golovko Escort Convoy · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: Russian Navy · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Admiral Golovko Escort Convoy · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Highlights operational vulnerabilities and security risks for Russian naval deployments outside Black Sea waters.",
-      "he": "מדגיש פגיעות מבצעיות וסיכוני אבטחה עבור פריסות ימיות רוסיות מחוץ למימי הים השחור."
-     },
-     "israel": {
-      "en": "Demonstrates shifting naval dynamics and security vulnerabilities in the Eastern Mediterranean basin.",
-      "he": "ממחיש את הדינמיקה הימית המשתנה ופגיעות האבטחה באגן מזרח הים התיכון."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
-      }
-     ],
-     "geo": {
-      "lat": 32.11,
-      "lng": 20.06,
-      "label_en": "Off Benghazi, Libya",
-      "label_he": "מול בנגאזי, לוב"
-     },
-     "systems": [
-      {
-       "name_en": "Admiral Golovko (Project 22350)",
-       "name_en_he": "Admiral Golovko (פרויקט 22350)",
-       "manufacturer": "Severnaya Verf",
-       "country": "Russia",
-       "category_en": "Guided-Missile Frigate",
-       "category_he": "פריגטת טילים מונחים",
-       "specs_en": "Pantsir-M CIWS, Kalibr/Oniks VLS, advanced communications and cryptographic suites.",
-       "specs_en_he": "מערכת הגנה אווירית פנציר-M, תאי שיגור קליבר/אוניקס, חבילות תקשורת וקריפטוגרפיה מתקדמות."
-      }
-     ],
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: H.I. Sutton / Naval News",
-     "photo_credit_he": "תמונה: H.I. Sutton / Naval News",
-     "photo_caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
-     "photo_caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
-     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 4 full items, 2 briefly noted items.",
-     "Country focus observed across Poland, Ukraine, France, Slovakia, Russia, China."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
-     "מיקוד מדינות יושם לגבי פולין, אוקראינה, צרפת, סלובקיה, רוסיה וסין."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Follow-up on Saab Giraffe 1X radar integration timelines for Ukrainian air defense brigades.",
-     "Monitoring Russian naval movements and intelligence recovery operations in the Mediterranean following the Benghazi incident.",
-     "Developments regarding Poland's operational rollout of the Palantir Maven Smart System (Saturn).",
-     "Further imagery analysis of China's high-speed armed compound helicopter UAV prototype."
-    ],
-    "he": [
-     "מעקב אחר לוחות הזמנים לאינטגרציית מכ״מי Saab Giraffe 1X בחטיבות ההגנה האווירית באוקראינה.",
-     "מעקב אחר תנועות הצי הרוסי ומבצעי חילוץ מודיעיני בים התיכון בעקבות תקרית בנגאזי.",
-     "התפתחויות בנוגע לפריסה המבצעית של פולין למערכת המידע Maven Smart System (סאטורן) של פלנטיר.",
-     "ניתוח תמונות נוסף של אב-טיפוס כטב״ם המסוק המורכב המהיר של סין."
-    ]
-   },
-   "edition_key": "2026-11-29-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "A1": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
-     "caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
-     "credit_en": "Photo: Saab",
-     "credit_he": "תמונה: סאאב",
-     "local_src": "img/2026-11-29-1700/A1.jpg"
-    },
-    "A2": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
-     "caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
-     "credit_en": "Photo: ZŤS Špeciál",
-     "credit_he": "תמונה: ZŤS Špeciál",
-     "local_src": "img/2026-11-29-1700/A2.jpg"
-    },
-    "B1": {
-     "url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
-     "outlet": "X / RupprechtDeino",
-     "caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
-     "caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
-     "credit_en": "Photo: via X / RupprechtDeino",
-     "credit_he": "תמונה: דרך X / RupprechtDeino",
-     "local_src": "img/2026-11-29-1700/B1.jpg"
-    },
-    "C1": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
-     "caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
-     "credit_en": "Photo: Sevmash",
-     "credit_he": "תמונה: סבמאש",
-     "local_src": "img/2026-11-29-1700/C1.jpg"
-    },
-    "D1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
-     "caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
-     "credit_en": "Photo: Palantir Technologies",
-     "credit_he": "תמונה: פלנטיר טכנולוגיות",
-     "local_src": "img/2026-11-29-1700/D1.jpg"
-    },
-    "A3": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Gobi counter-drone system deployed for French forces.",
-     "caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
-     "credit_en": "Photo: Harmattan AI",
-     "credit_he": "תמונה: הארמאטן AI",
-     "local_src": "img/2026-11-29-1700/A3.jpg"
-    },
-    "D2": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
-     "caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
-     "credit_en": "Photo: H.I. Sutton / Naval News",
-     "credit_he": "תמונה: H.I. Sutton / Naval News",
-     "local_src": "img/2026-11-29-1700/D2.jpg"
     }
    }
   },
