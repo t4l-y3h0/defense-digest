@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-0100",
+ "updated_at": "2026-11-30-0500",
  "dates": [
+  "2026-11-30-0500",
   "2026-11-30-0100",
   "2026-11-30-0000",
   "2026-11-29-2200",
@@ -277,6 +278,624 @@
   }
  ],
  "digests": {
+  "2026-11-30-0500": {
+   "date": "2026-11-30",
+   "slot": "0500",
+   "wstart": "2026-11-29T23:06:00Z",
+   "wend": "2026-11-30T00:26:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Increases Defense Budget by USD 5 Billion Amid Future Funding Concerns",
+      "Country Focus (Germany): Denmark Negotiates With Airbus Defence & Space for Two SAMOC Air Defense Command Systems",
+      "Kongsberg and Ukraine Jointly Develop Desna Air Defense System",
+      "German-Made Lynx KF41 Fighting Vehicles Arrive in Ukraine for Counter-Drone Missions"
+     ],
+     "he": [
+      "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד USD על רקע חששות למימון עתידי",
+      "מיקוד גרמניה: דנמרק במו״מ עם איירבאס הגנה וחלל לרכש שתי מערכות שו״ב להגנה אווירית SAMOC",
+      "קונגסברג ואוקראינה מפתחות במשותף את מערכת ההגנה האווירית Desna",
+      "נגמ״שי לחימה מדגם Lynx KF41 מתוצרת גרמניה הגיעו לאוקראינה למשימות יירוט כטב״מים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Budget / Force Readiness",
+     "typeHe": "תקציב ביטחון / מוכנות כוח",
+     "h": {
+      "en": "Israel Increases Defense Budget by USD 5 Billion Amid Future Funding Concerns",
+      "he": "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד USD על רקע חששות למימון עתידי"
+     },
+     "s": {
+      "en": "Israel has approved an additional USD 5 billion increase to its defense budget, marking another emergency adjustment this year. The move underscores growing fiscal strain as sustained operational requirements compete with civilian priorities.",
+      "he": "ישראל אישרה תוספת תקציבית של 5 מיליארד USD לתקציב הביטחון, במהלך המהווה עדכון חירום נוסף השנה. הצעד מדגיש את העומס התקציבי הגובר בעוד דרישות מבצעיות מתמשכות מתחרות בסדרי עדיפויות אזרחיים."
+     },
+     "what": {
+      "en": "According to Breaking Defense, Israel has scrambled multiple times in 2026 to expand defense allocations, adding another USD 5 billion to cover ongoing military expenditures. Defense planners and economic officials face mounting debate over long-term funding sustainability and trade-offs across other government ministries.",
+      "he": "על פי דיווח של Breaking Defense, ישראל נדרשה מספר פעמים במהלך שנת 2026 להרחיב את הקצאות הביטחון, וכעת הוסיפה 5 מיליארד USD נוספים לכיסוי הוצאות צבאיות שוטפות. בקרב מתכנני הביטחון והכלכלנים גובר הדיון באשר לקיימות המימון ארוך הטווח ולוויתורים הנדרשים במשרדי ממשלה אחרים."
+     },
+     "figs": {
+      "seller": "Israeli Defense Establishment",
+      "buyer": "Government of Israel",
+      "item": "Supplemental defense budget allocation",
+      "val": "USD 5 billion",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Israeli Defense Establishment · buyer: Government of Israel · item: Supplemental defense budget allocation · val: USD 5 billion · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Israeli Defense Establishment · buyer: Government of Israel · item: Supplemental defense budget allocation · val: USD 5 billion · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Repeated supplemental defense appropriations highlight the high burn rate of air-defense interceptors, precision munitions, and sustained troop deployments, directly shaping multi-year procurement stability for Israeli defense primes.",
+      "he": "תוספות התקציב החוזרות משקפות את קצב השחיקה הגבוה של מיירטי הגנה אווירית, חימושים מדויקים ופריסות כוחות ממושכות, ומשפיעות ישירות על יציבות הרכש הרב-שנתי מהתעשיות הביטחוניות."
+     },
+     "israel": {
+      "en": "Directly governs Ministry of Defense, MAFAT, IAI, Rafael, and Elbit Systems domestic R&D, interceptor replenishment, and force-modernization cashflow.",
+      "he": "משפיע ישירות על תזרים התקציבים של משרד הביטחון, מפא״ת, התעשייה האווירית, רפאל ואלביט מערכות בתחומי המו״פ, חידוש מלאי המיירטים והתעצמות הכוח."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/"
+      }
+     ],
+     "geo": {
+      "lat": 32.07,
+      "lng": 34.79,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-30-0500__a1",
+       "name_en": "Supplemental defense budget allocation",
+       "name_he": "Supplemental defense budget allocation (תקציב ביטחון / מוכנות כוח)",
+       "manufacturer": "Israeli Defense Establishment",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Israeli Defense Establishment · buyer: Government of Israel · item: Supplemental defense budget allocation · val: USD 5 billion · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+       "specs_he": "seller: Israeli Defense Establishment · buyer: Government of Israel · item: Supplemental defense budget allocation · val: USD 5 billion · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/10/israel-tank-scaled-e1696872367451.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Air Defense C2",
+     "typeHe": "שו״ב הגנה אווירית",
+     "h": {
+      "en": "Country Focus (Germany): Denmark Negotiates With Airbus Defence & Space for Two SAMOC Air Defense Command Systems",
+      "he": "מיקוד גרמניה: דנמרק במו״מ עם איירבאס הגנה וחלל לרכש שתי מערכות שו״ב להגנה אווירית SAMOC"
+     },
+     "s": {
+      "en": "Denmark's defense acquisition agency FMI is in negotiations with Germany-based Airbus Defence & Space to procure two Surface-to-Air Missile Operations Centre (SAMOC) systems. The acquisition forms part of Copenhagen's multi-billion-euro buildup of ground-based air defense.",
+      "he": "סוכנות הרכש הביטחוני של דנמרק (FMI) מנהלת משא ומתן עם חברת איירבאס הגנה וחלל הפועלת מגרמניה לרכישת שתי מערכות שליטה ובקרה מסוג SAMOC. העסקה מהווה חלק מתוכנית רב-מיליארד אירו של קופנהגן להקמת מערך הגנה אווירית קרקעי."
+     },
+     "what": {
+      "en": "Hartpunkt reports that FMI plans to acquire two SAMOC command-and-coordination centers from Airbus Defence & Space to anchor Denmark's emerging ground-based air defense (GBAD) architecture. SAMOC provides battle management, sensor fusion, and fire-control coordination across heterogeneous surface-to-air missile batteries.",
+      "he": "על פי דיווח של Hartpunkt, סוכנות הרכש הדנית FMI מתכוונת לרכוש שני מרכזי שליטה ותיאום מסוג SAMOC מאיירבאס הגנה וחלל כנדבך מרכזי בארכיטקטורת ההגנה האווירית הקרקעית החדשה של דנמרק. מערכת SAMOC מספקת ניהול קרב, היתוך חיישנים ותיאום אש בין סוללות טילי קרקע-אוויר מגוונות."
+     },
+     "figs": {
+      "seller": "Airbus Defence & Space (Germany)",
+      "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation (FMI)",
+      "item": "2x SAMOC ground-based air defense C2 systems",
+      "val": "Undisclosed (part of multi-billion EUR GBAD program)",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: Airbus Defence & Space (Germany) · buyer: Danish Ministry of Defence Acquisition and Logistics Organisation (FMI) · item: 2x SAMOC ground-based air defense C2 systems · val: Undisclosed (part of multi-billion EUR GBAD program) · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: Airbus Defence & Space (Germany) · buyer: Danish Ministry of Defence Acquisition and Logistics Organisation (FMI) · item: 2x SAMOC ground-based air defense C2 systems · val: Undisclosed (part of multi-billion EUR GBAD program) · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "Selecting Germany's SAMOC platform standardizes Nordic and European NATO air-defense battle management, easing integration with German-led European Sky Shield Initiative (ESSI) architectures.",
+      "he": "בחירת מערכת SAMOC הגרמנית מקדמת תקינה בניהול הקרב האווירי בצפון אירופה ובנאט״ו, ומקלה על השילוב ביוזמת מגן השמיים האירופי (ESSI) בהובלת גרמניה."
+     },
+     "israel": {
+      "en": "Relevant to Israeli air-defense primes (IAI, Rafael, Elbit) competing in European GBAD tenders that require open-architecture interoperability with NATO C2 nodes such as SAMOC.",
+      "he": "רלוונטי לתעשיות הישראליות (תע״א, רפאל ואלביט) המתמודדות במכרזי הגנה אווירית באירופה הדורשים תאימות בארכיטקטורה פתוחה מול מוקדי שו״ב של נאט״ו דוגמת SAMOC."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/daenemark-will-zwei-samoc-systeme-fuer-die-bodengebundene-luftverteidigung-bei-airbus-defence-space-kaufen/"
+      }
+     ],
+     "geo": {
+      "lat": 55.68,
+      "lng": 12.57,
+      "label_en": "Copenhagen, Denmark",
+      "label_he": "קופנהגן, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "SAMOC (Surface-to-Air Missile Operations Centre)",
+       "name_he": "SAMOC (מרכז תפעול טילי קרקע-אוויר)",
+       "manufacturer": "Airbus Defence & Space",
+       "country": "Germany",
+       "category_en": "Air Defense Command & Control System",
+       "category_he": "מערכת שליטה ובקרה להגנה אווירית",
+       "specs_en": "Multi-layer GBAD battle management, sensor integration, and NATO Link 16 interoperability.",
+       "specs_he": "ניהול קרב רב-שכבתי להגנה אווירית קרקעית, שילוב חיישנים וקישוריות Link 16 של נאט״ו."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/SAMOC_Bild_Airbus-Defence-Space.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NO",
+     "countryHe": "נורווגיה",
+     "type": "Air Defense System",
+     "typeHe": "מערכת הגנה אווירית",
+     "h": {
+      "en": "Kongsberg and Ukraine Jointly Develop Desna Air Defense System",
+      "he": "קונגסברג ואוקראינה מפתחות במשותף את מערכת ההגנה האווירית Desna"
+     },
+     "s": {
+      "en": "Norway's Kongsberg Gruppen has developed a new air defense system designated Desna in partnership with Norwegian and Ukrainian authorities and Ukrainian defense industry. The collaborative program tailors air-defense capabilities directly to frontline operational needs.",
+      "he": "חברת קונגסברג גרופן הנורווגית פיתחה מערכת הגנה אווירית חדשה בשם Desna בשיתוף פעולה עם רשויות בנורווגיה ובאוקראינה ועם התעשייה הביטחונית האוקראינית. התוכנית המשותפת מתאימה יכולות יירוט ישירות לצרכים המבצעיים בחזית."
+     },
+     "what": {
+      "en": "Army Technology reports that Kongsberg Gruppen worked alongside Norwegian officials, Ukrainian government authorities, and local Ukrainian manufacturers to develop the Desna air defense system. The co-development model leverages Norway's missile and fire-control expertise alongside Ukrainian combat feedback.",
+      "he": "על פי Army Technology, קונגסברג פעלה לצד גורמי ממשל בנורווגיה ובאוקראינה ויצרנים אוקראינים מקומיים לפיתוח מערכת ההגנה האווירית Desna. מודל הפיתוח המשותף משלב את הידע הנורווגי בבקרת אש וטילים עם הניסיון המבצעי של אוקראינה."
+     },
+     "figs": {
+      "seller": "Kongsberg Gruppen / Ukrainian Defense Industry",
+      "buyer": "Ukraine",
+      "item": "Desna air defense system",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Kongsberg Gruppen / Ukrainian Defense Industry · buyer: Ukraine · item: Desna air defense system · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Kongsberg Gruppen / Ukrainian Defense Industry · buyer: Ukraine · item: Desna air defense system · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Desna exemplifies Western defense primes shifting from pure equipment donations to rapid co-development and  localized manufacturing inside Ukraine to sustain air-defense interceptor capacity.",
+      "he": "מערכת Desna ממחישה מעבר של חברות ביטחוניות מערביות מתרומות ציוד בלבד לפיתוח משותף מואץ וייצור מקומי באוקראינה לשמירת כשירות ההגנה האווירית."
+     },
+     "israel": {
+      "en": "Highlights accelerating European competition in rapid, cost-effective SHORAD and MRAD architectures built around lessons from high-intensity drone and cruise-missile warfare.",
+      "he": "מדגיש את התחרות האירופית הגוברת בארכיטקטורות הגנה אווירית קצרות ובינוניות-טווח הנבנות סביב לקחי לחימה עצימה מול כטב״מים וטילי שיוט."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/kongsberg-ukraine-desna-defence/"
+      }
+     ],
+     "geo": {
+      "lat": 59.67,
+      "lng": 9.65,
+      "label_en": "Kongsberg, Norway",
+      "label_he": "קונגסברג, נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "Desna Air Defense System",
+       "name_he": "מערכת הגנה אווירית Desna",
+       "manufacturer": "Kongsberg Gruppen / Ukrainian Industry",
+       "country": "Norway / Ukraine",
+       "category_en": "Ground-Based Air Defense System",
+       "category_he": "מערכת הגנה אווירית קרקעית",
+       "specs_en": "Co-developed Norwegian-Ukrainian air defense platform tailored to frontline threats.",
+       "specs_he": "מערכת הגנה אווירית בפיתוח נורווגי-אוקראיני משותף המותאמת לאיומי החזית."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Kongsberg-17.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Counter-UAS / Armored IFV",
+     "typeHe": "יירוט כטב״מים / נגמ״ש לחימה",
+     "h": {
+      "en": "German-Made Lynx KF41 Fighting Vehicles Arrive in Ukraine for Counter-Drone Missions",
+      "he": "נגמ״שי לחימה מדגם Lynx KF41 מתוצרת גרמניה הגיעו לאוקראינה למשימות יירוט כטב״מים"
+     },
+     "s": {
+      "en": "Newly delivered German-built Lynx KF41 infantry fighting vehicles have arrived in Ukraine, where they are slated to take on counter-drone roles. The deployment reflects battlefield adaptation as heavy armor shifts toward mobile air-defense protection.",
+      "he": "נגמ״שי לחימה חדשים מדגם Lynx KF41 מתוצרת גרמניה הגיעו לאוקראינה וייעודו לביצוע משימות הגנה מפני כטב״מים. הפריסה משקפת הסתגלות מבצעית שבה כלים משוריינים עוברים לשמש כפלטפורמות ניידות להגנה אווירית קרובה."
+     },
+     "what": {
+      "en": "The War Zone reports that German-made Rheinmetall Lynx KF41 fighting vehicles newly delivered to Ukraine will be tasked with counter-UAS duties. As pervasive loitering munitions and FPV drones constrain traditional armored maneuvers, tracked platforms with stabilized autocannons and modern sensors are increasingly leveraged for mobile C-UAS.",
+      "he": "באתר The War Zone דווח כי נגמ״שי לחימה Lynx KF41 מתוצרת ריינמטאל הגרמנית שהגיעו לאוקראינה יופעלו במשימות יירוט כטב״מים. נוכח התפוצה הרחבה של חימושים משוטטים ורחפני תקיפה המגבילים תמרון שריון מסורתי, כלים זחליים בעלי תותחים אוטומטיים מיוצבים וחיישנים מתקדמים מגויסים להגנה אווירית ניידת."
+     },
+     "figs": {
+      "seller": "Rheinmetall (Germany)",
+      "buyer": "Ukraine",
+      "item": "Lynx KF41 fighting vehicles (C-UAS role)",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-11-24",
+      "en": "seller: Rheinmetall (Germany) · buyer: Ukraine · item: Lynx KF41 fighting vehicles (C-UAS role) · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24",
+      "he": "seller: Rheinmetall (Germany) · buyer: Ukraine · item: Lynx KF41 fighting vehicles (C-UAS role) · val: Undisclosed · deal_date: 2026-11-24 · rep_date: 2026-11-24"
+     },
+     "why": {
+      "en": "Tasking next-generation IFVs primarily with counter-drone defense underscores how C-UAS firepower has become a baseline survivability requirement for mechanized formations.",
+      "he": "ייעוד נגמ״שי לחימה מהדור החדש למשימות נגד כטב״מים מדגיש כי כוח אש ליירוט רחפנים הפך לתנאי סף להישרדות כוחות ממוכנים."
+     },
+     "israel": {
+      "en": "Parallels IDF and Israeli industry efforts (Rafael, Elbit) to integrate automated C-UAS remote weapon stations and radar/EO sensors onto armored platforms like Namer and Eitan.",
+      "he": "מקביל למאמצי צה״ל והתעשיות הישראליות (רפאל ואלביט) לשלב עמדות נשק נשלטות מרחוק וחיישני גילוי כטב״מים על גבי נגמ״שי נמר ואיתן."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/lynx-kf41-fighting-vehicles-newly-arrived-in-ukraine-will-take-on-counter-drone-mission"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Lynx KF41",
+       "name_he": "Lynx KF41",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Infantry Fighting Vehicle / Mobile C-UAS",
+       "category_he": "נגמ״ש לחימה / פלטפורמת יירוט כטב״מים ניידת",
+       "specs_en": "Modular tracked armored vehicle; compatible with stabilized autocannon turrets and airburst munitions.",
+       "specs_he": "רק״ם זחלי מודולרי התומך בצריחי תותח אוטומטי מיוצב ותחמושת מתפוצצת באוויר."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Lynx-Arrives-In-Ukraine.jpg?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A5",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Drone Strike",
+     "typeHe": "תקיפת כטב״ם",
+     "h": {
+      "en": "Briefly noted: Russian Drone Attack Sparks Fire at Commercial Market in Fastiv, Kyiv Region",
+      "he": "בקצרה: תקיפת כטב״ם רוסית הציתה שריפה בשוק מסחרי בפאסטיב שבמחוז קייב"
+     },
+     "s": {
+      "en": "A Russian drone strike on the morning of November 29 sparked a fire at a market in Fastiv, Kyiv region, damaging a shop, a food service facility, and several commercial premises.",
+      "he": "תקיפת כטב״ם רוסית בבוקר 29 בנובמבר הציתה שריפה בשוק בעיר פאסטיב שבמחוז קייב וגרמה נזק לחנות, למתחם מזון ולמספר בתי עסק."
+     },
+     "what": {
+      "en": "Ukrinform reported that a Russian attack drone struck Fastiv in the Kyiv region on November 29, igniting a fire across commercial stalls and shops.",
+      "he": "סוכנות Ukrinform דיווחה כי כטב״ם תקיפה רוסי פגע ב-29 בנובמבר בפאסטיב שבמחוז קייב והצית שריפה בחנויות ובדוכנים מסחריים."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "N/A",
+      "item": "One-way attack drone strike",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Russia · item: One-way attack drone strike · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "seller: Russia · item: One-way attack drone strike · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+     },
+     "why": {
+      "en": "Demonstrates ongoing Russian use of attrition drones against Ukrainian rear-area infrastructure and civilian hubs around Kyiv.",
+      "he": "מדגים את המשך הפעלת כטב״מי השחיקה הרוסיים נגד תשתיות עורף ומרכזים אזרחיים באזור קייב."
+     },
+     "israel": {
+      "en": "Reinforces ongoing demand for layered, low-cost point-defense interceptors against persistent one-way attack drones.",
+      "he": "מחדד את הצורך המתמשך במיירטים זולים ושכבתיים להגנה נקודתית מפני כטב״מי נפץ."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189748-market-catches-fire-in-fastiv-following-russian-attack.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.08,
+      "lng": 29.92,
+      "label_en": "Fastiv, Kyiv Region, Ukraine",
+      "label_he": "פאסטיב, מחוז קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-30-0500__a5",
+       "name_en": "One-way attack drone strike",
+       "name_he": "One-way attack drone strike (תקיפת כטב״ם)",
+       "manufacturer": "Russia",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Russia · item: One-way attack drone strike · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+       "specs_he": "seller: Russia · item: One-way attack drone strike · deal_date: 2026-11-29 · rep_date: 2026-11-29"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795944899-413.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Refueling Tanker",
+     "typeHe": "מטוס תדלוק אווירי",
+     "h": {
+      "en": "U.S. Air Force Orders Final 15 KC-46A Pegasus Tankers From Boeing for USD 2.82 Billion",
+      "he": "חיל האוויר האמריקאי מזמין מבואינג 15 מטוסי תדלוק KC-46A אחרונים בהיקף 2.82 מיליארד USD"
+     },
+     "s": {
+      "en": "The Pentagon has awarded Boeing a USD 2.82 billion contract for 15 additional KC-46A Pegasus aerial refueling tankers, marking the final production lot under the original 2011 agreement. The order extends Boeing's tanker production pipeline through 2030 as the USAF weighs future refueling plans.",
+      "he": "הפנטגון העניק לבואינג חוזה בסך 2.82 מיליארד USD לרכישת 15 מטוסי תדלוק נוספים מדגם KC-46A Pegasus, המהווים את סדרת הייצור האחרונה במסגרת ההסכם המקורי משנת 2011. ההזמנה מאריכה את קו הייצור של בואינג עד 2030 בזמן שחיל האוויר בוחן את דור התדלוק העתידי."
+     },
+     "what": {
+      "en": "Across announcements reported by Defense News, The War Zone, and Airforce Technology, the U.S. Air Force finalized an order for 15 KC-46A tankers valued at USD 2.82 billion, completing the 188-aircraft baseline under the 2011 contract. Service planners also intend to procure up to 75 additional KC-46As via follow-on contracting while next-generation tanker concepts remain uncertain.",
+      "he": "על פי דיווחים ב-Defense News, The War Zone ו-Airforce Technology, חיל האוויר האמריקאי השלים הזמנה ל-15 מטוסי KC-46A בשווי 2.82 מיליארד USD, המסיימת את מכסת 188 המטוסים בהסכם 2011. בחיל האוויר מתכננים לרכוש בהמשך עוד 75 מטוסי KC-46A בעוד עתיד מטוס התדלוק מהדור הבא נותר לא ברור."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "U.S. Air Force",
+      "item": "15x KC-46A Pegasus aerial refueling tankers (final original lot)",
+      "val": "USD 2.82 billion",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-25",
+      "en": "seller: Boeing · buyer: U.S. Air Force · item: 15x KC-46A Pegasus aerial refueling tankers (final original lot) · val: USD 2.82 billion · deal_date: 2026-11-25 · rep_date: 2026-11-25",
+      "he": "seller: Boeing · buyer: U.S. Air Force · item: 15x KC-46A Pegasus aerial refueling tankers (final original lot) · val: USD 2.82 billion · deal_date: 2026-11-25 · rep_date: 2026-11-25"
+     },
+     "why": {
+      "en": "Securing KC-46A line continuity to 2030 avoids an industrial gap in strategic aerial refueling capacity while the U.S. military balances high-demand Pacific and Middle East force projection.",
+      "he": "הבטחת רציפות קו הייצור של KC-46A עד 2030 מונעת פער תעשייתי ביכולת התדלוק האסטרטגית בעוד צבא ארה״ב מאזן דרישות הפעלת כוח בזירות הפסיפיק והמזרח התיכון."
+     },
+     "israel": {
+      "en": "Directly relevant to the Israeli Air Force, which operates on the KC-46A Pegasus acquisition pipeline to replace its aging Boeing 707 Reem tanker fleet; line extension preserves global spares and upgrade support.",
+      "he": "רלוונטי ישירות לחיל האוויר הישראלי המצטייד במטוסי KC-46A להחלפת מערך מטוסי הראם (בואינג 707) הוותיקים; הארכת קו הייצור מבטיחה זמינות חלפים ושדרוגים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
+      },
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/boeing-us-kc-461/"
+      }
+     ],
+     "geo": {
+      "lat": 47.92,
+      "lng": -122.27,
+      "label_en": "Everett, Washington, USA",
+      "label_he": "אוורט, וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "KC-46A Pegasus",
+       "name_he": "KC-46A Pegasus",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Strategic Aerial Refueling Tanker",
+       "category_he": "מטוס תדלוק אווירי אסטרטגי",
+       "specs_en": "Based on Boeing 767 airframe; boom and drogue refueling systems; maximum fuel capacity ~96,000 kg.",
+       "specs_he": "מבוסס שלדת בואינג 767; מערכת תדלוק בום וצינור; קיבולת דלק מרבית של כ-96 טון."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/210712-F-ZZ000-0009.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Stealth Fighter / Air-to-Air Munition",
+     "typeHe": "מטוס חמקן / חימוש אוויר-אוויר",
+     "h": {
+      "en": "Reduced-Reflectivity AIM-9X Sidewinders Spotted on USAF F-35As in the Middle East",
+      "he": "טילי AIM-9X Sidewinder בעלי חתימת מכ״ם מופחתת תועדו על מטוסי F-35A אמריקאיים במזרח התיכון"
+     },
+     "s": {
+      "en": "Unique AIM-9X Sidewinder air-to-air missiles featuring low-observable modifications have been observed on U.S. Air Force F-35A fighters deployed in the Middle East. The sighting points to operational deployment of specialized F-35 variants designed to reduce external carriage radar reflectivity.",
+      "he": "טילי אוויר-אוויר ייחודיים מדגם AIM-9X Sidewinder עם התאמות להפחתת חתימת מכ״ם נצפו על מטוסי F-35A של חיל האוויר האמריקאי הפרוסים במזרח התיכון. התיעוד מצביע על פריסה מבצעית של גרסה ייעודית המצמצמת את ההחזר המכ״מי בנשיאה חיצונית."
+     },
+     "what": {
+      "en": "The War Zone reported that USAF F-35As operating in the Middle East were photographed carrying distinctive AIM-9X Sidewinders exhibiting reduced-reflectivity external coatings or treatments. Because F-35As carry short-range AIM-9Xs on external wingtip pylons, minimizing missile radar cross-section helps preserve stealth performance during regional air-defense and counter-drone patrols.",
+      "he": "אתר The War Zone דיווח כי מטוסי F-35A של חיל האוויר האמריקאי במזרח התיכון צולמו נושאים טילי AIM-9X ייחודיים עם ציפוי או מבנה להפחתת חתימת מכ״ם. מאחר שמטוסי F-35A נושאים את טילי ה-AIM-9X על מנשאים חיצוניים בקצות הכנפיים, הקטנת שטח חתך המכ״ם של הטיל מסייעת לשמור על חמקנות המטוס במשימות יירוט וסיור אזוריות."
+     },
+     "figs": {
+      "seller": "RTX (Raytheon)",
+      "buyer": "U.S. Air Force",
+      "item": "Low-reflectivity AIM-9X Sidewinder variant",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-27",
+      "en": "seller: RTX (Raytheon) · buyer: U.S. Air Force · item: Low-reflectivity AIM-9X Sidewinder variant · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27",
+      "he": "seller: RTX (Raytheon) · buyer: U.S. Air Force · item: Low-reflectivity AIM-9X Sidewinder variant · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-11-27"
+     },
+     "why": {
+      "en": "External low-observable weapon treatments enable fifth-generation fighters to carry additional air-to-air missiles against drones and cruise missiles without severely degrading survivability in contested airspace.",
+      "he": "טיפולי חמקנות חיצוניים לחימושים מאפשרים למטוסי דור חמישי לשאת חימושי אוויר-אוויר נוספים ליירוט כטב״מים וטילי שיוט תוך צמצום הפגיעה בשרידות המטוס במרחב אווירי מאוים."
+     },
+     "israel": {
+      "en": "Directly relevant to the IAF F-35I Adir fleet, which similarly balances external weapon carriage against low-observable requirements in Middle Eastern regional theaters.",
+      "he": "רלוונטי ישירות למערך מטוסי האדיר (F-35I) של חיל האוויר הישראלי, המתמודד בזירה האזורית עם איזון דומה בין נשיאה חיצונית לשימור תכונות החמקנות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east"
+      }
+     ],
+     "geo": {
+      "lat": 25.12,
+      "lng": 51.31,
+      "label_en": "Middle East Theater (CENTCOM)",
+      "label_he": "זירת המזרח התיכון (CENTCOM)"
+     },
+     "systems": [
+      {
+       "name_en": "AIM-9X Sidewinder (Reduced-Reflectivity Variant)",
+       "name_he": "AIM-9X Sidewinder (גרסה מופחתת חתימה)",
+       "manufacturer": "RTX (Raytheon)",
+       "country": "USA",
+       "category_en": "Short-Range Imaging Infrared Air-to-Air Missile",
+       "category_he": "טיל אוויר-אוויר קצר-טווח מונחה הדמאה תרמית",
+       "specs_en": "High off-boresight IIR seeker with thrust vectoring; adapted with reduced radar-reflectivity signature.",
+       "specs_he": "ראש ביות הדמאה תרמית בזוויות רחבות והנחיית דחף וקטורית; מותאם להפחתת החזרי מכ״ם."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?w=1200",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-11-30-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/10/israel-tank-scaled-e1696872367451.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "Israel Increases Defense Budget by USD 5 Billion Amid Future Funding Concerns",
+     "caption_he": "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד USD על רקע חששות למימון עתידי",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-30-0500/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/SAMOC_Bild_Airbus-Defence-Space.jpg",
+     "outlet": "hartpunkt.de",
+     "caption_en": "Country Focus (Germany): Denmark Negotiates With Airbus Defence & Space for Two SAMOC Air Defense Command Systems",
+     "caption_he": "מיקוד גרמניה: דנמרק במו״מ עם איירבאס הגנה וחלל לרכש שתי מערכות שו״ב להגנה אווירית SAMOC",
+     "credit_en": "Photo via hartpunkt.de",
+     "credit_he": "תמונה דרך hartpunkt.de",
+     "local_src": "img/2026-11-30-0500/A2.jpg"
+    },
+    "A3": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Kongsberg-17.jpg",
+     "outlet": "army-technology.com",
+     "caption_en": "Kongsberg and Ukraine Jointly Develop Desna Air Defense System",
+     "caption_he": "קונגסברג ואוקראינה מפתחות במשותף את מערכת ההגנה האווירית Desna",
+     "credit_en": "Photo via army-technology.com",
+     "credit_he": "תמונה דרך army-technology.com",
+     "local_src": "img/2026-11-30-0500/A3.jpg"
+    },
+    "A4": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Lynx-Arrives-In-Ukraine.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "German-Made Lynx KF41 Fighting Vehicles Arrive in Ukraine for Counter-Drone Missions",
+     "caption_he": "נגמ״שי לחימה מדגם Lynx KF41 מתוצרת גרמניה הגיעו לאוקראינה למשימות יירוט כטב״מים",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-30-0500/A4.jpg"
+    },
+    "A5": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795944899-413.jpg",
+     "outlet": "static.ukrinform.com",
+     "caption_en": "Briefly noted: Russian Drone Attack Sparks Fire at Commercial Market in Fastiv, Kyiv Region",
+     "caption_he": "בקצרה: תקיפת כטב״ם רוסית הציתה שריפה בשוק מסחרי בפאסטיב שבמחוז קייב",
+     "credit_en": "Photo via static.ukrinform.com",
+     "credit_he": "תמונה דרך static.ukrinform.com",
+     "local_src": "img/2026-11-30-0500/A5.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/210712-F-ZZ000-0009.jpg",
+     "outlet": "one.sightlinemg.com",
+     "caption_en": "U.S. Air Force Orders Final 15 KC-46A Pegasus Tankers From Boeing for USD 2.82 Billion",
+     "caption_he": "חיל האוויר האמריקאי מזמין מבואינג 15 מטוסי תדלוק KC-46A אחרונים בהיקף 2.82 מיליארד USD",
+     "credit_en": "Photo via one.sightlinemg.com",
+     "credit_he": "תמונה דרך one.sightlinemg.com",
+     "local_src": "img/2026-11-30-0500/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "Reduced-Reflectivity AIM-9X Sidewinders Spotted on USAF F-35As in the Middle East",
+     "caption_he": "טילי AIM-9X Sidewinder בעלי חתימת מכ״ם מופחתת תועדו על מטוסי F-35A אמריקאיים במזרח התיכון",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-30-0500/B2.jpg"
+    }
+   }
+  },
   "2026-11-30-0100": {
    "date": "2026-11-30",
    "slot": "0100",
