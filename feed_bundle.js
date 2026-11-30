@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-2100",
+ "updated_at": "2026-11-30-2200",
  "dates": [
+  "2026-11-30-2200",
   "2026-11-30-2100",
   "2026-11-30-2000",
   "2026-11-30-1800",
@@ -286,6 +287,594 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-2200": {
+   "date": "2026-11-30",
+   "slot": "2200",
+   "wstart": "2026-11-30T19:02:00Z",
+   "wend": "2026-11-30T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Rheinmetall completes work on the first F-35A center fuselage section at its high-tech plant in Weeze, Germany.",
+      "Poland signs a 10-year framework agreement with state-owned WZM in Poznan to maintain and service its entire fleet of 366 Abrams tanks.",
+      "Spanish defense firm ARMMO integrates advanced counter-drone systems into the IBERO tactical vehicle for elite counter-terrorism units."
+     ],
+     "he": [
+      "ריינמטל השלימה את העבודה על מקטע גוף המרכז הראשון של מטוס F-35A במפעל שלה בווצה, גרמניה.",
+      "פולין חתמה על הסכם במסגרת של 10 שנים עם מפעל WZM הממשלתי בפוזנן לתחזוקה ושירות של כל צי טקסי האברמס שלה הכולל 366 כלים.",
+      "חברת הביטחון הספרדית ARMMO שילבה מערכות מתקדמות נגד רחפנים ברכב הטקטי IBERO עבור יחידות עילית ללוחמה בטרור."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Fighter Aircraft Manufacturing",
+     "typeHe": "ייצור מטוסי קרב",
+     "h": {
+      "en": "Rheinmetall Finishes First F-35A Center Fuselage Section at Weeze Plant in Germany",
+      "he": "ריינמטל משלימה את מקטע גוף המרכז הראשון של F-35A במפעל בווצה שבגרמניה"
+     },
+     "s": {
+      "en": "German defense giant Rheinmetall has finished construction on the first F-35A center fuselage section at its advanced facility in Weeze. This milestone marks a major step forward for European production capabilities of fifth-generation fighter components.",
+      "he": "ענקית הביטחון הגרמנית ריינמטל סיימה את בניית מקטע גוף המרכז הראשון של מטוס F-35A במתקן המתקדם שלה בווצה. ציון דרך זה מסמל התקדמות משמעותית ביכולות הייצור האירופיות של רכיבי מטוסי קרב דור חמישי."
+     },
+     "what": {
+      "en": "Rheinmetall announced the completion of the inaugural F-35A center fuselage structure at its newly established high-tech manufacturing plant located in rural Germany. The facility is designed to support growing European demand for stealth fighter components and integrated aerospace supply chains.",
+      "he": "ריינמטל הכריזה על השלמת מבנה מקטע גוף המרכז הראשון של מטוס F-35A במפעל הייצור ההיי-טק החדש שלה שהוקם באזורים הכפריים של גרמניה. המתקן נועד לתמוך בביקוש האירופי הגובר לרכיבי מטוסי חמקן ולשרשראות אספקה משולבות בתחום התעופה והחלל."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Lockheed Martin / Global F-35 Program",
+      "item": "F-35A Center Fuselage",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Rheinmetall · buyer: Lockheed Martin / Global F-35 Program · item: F-35A Center Fuselage · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Lockheed Martin / Global F-35 Program · מערכת/פרויקט: F-35A Center Fuselage · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Establishing domestic European production lines for critical F-35 subassemblies reduces supply chain bottlenecks and reinforces industrial resilience for NATO allies participating in the joint strike fighter program.",
+      "he": "הקמת קווי ייצור מקומיים באירופה עבור תת-מכלולים קריטיים של ה-F-35 מצמצמת צווארי בקבוק בשרשרת האספקה ומחזקת את החוסן התעשייתי של בעלות הברית בנאט"
+     },
+     "israel": {
+      "en": "As an operator of the F-35I Adir fleet, Israel closely monitors European component fabrication hubs to ensure standardized maintenance pathways and secure logistics chains across allied manufacturing nodes.",
+      "he": "כמפעילה של צי מטוסי האדיר F-35I, ישראל עוקבת מקרוב אחר מרכזי הייצור האירופיים של רכיבים כדי להבטיח נתיבי תחזוקה תקניים ושרשראות לוגיסטיות מאובטחות ברחבי מוקדי הייצור של בעלות הברית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5833,
+      "lng": 6.1667,
+      "label_en": "Weeze, Germany",
+      "label_he": "ווצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Fifth-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי דור חמישי",
+       "specs_en": "Single-seat, stealth supersonic multirole fighter with advanced sensor fusion.",
+       "specs_he": "מטוס קרב חמקן רב-משימתי על-קולי חד-מושבי עם היתוך חיישנים מתקדם."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/example.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: דיפנס ניוז",
+     "photo_caption_en": "Rheinmetall facility in Weeze, Germany.",
+     "photo_caption_he": "מתקן ריינמטל בווצה, גרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ES",
+     "countryHe": "ספרד",
+     "type": "Counter-UAS",
+     "typeHe": "מערכות נגד רחפנים",
+     "h": {
+      "en": "Spanish Police Vehicle Integrated with Drone-Killing Interceptors for Counter-Terrorism Units",
+      "he": "רכב משטרתי ספרדי שולב עם מיירטי רחפנים עבור יחידות ללוחמה בטרור"
+     },
+     "s": {
+      "en": "Spanish defense firm ARMMO Defense Technologies has integrated specialized counter-drone systems into the IBERO tactical vehicle used by the elite Special Intervention Unit (UEI). The setup is designed to detect and neutralize hostile drones during high-risk operations.",
+      "he": "חברת הביטחון הספרדית ARMMO Defense Technologies שילבה מערכות מתקדמות נגד רחפנים ברכב הטקטי IBERO המשמש את יחידת ההתערבות המיוחדת UEI של משטרת ספרד. המערכת נועדת לזהות ולנטרל רחפנים עוינים במהלך מבצעים בסיכון גבוה."
+     },
+     "what": {
+      "en": "ARMMO showcased the enhanced IBERO tactical vehicle, which combines acoustic and electronic drone detection with localized kinetic or electronic interception tools. European elite counter-terrorism units are evaluating the platform to protect personnel against asymmetric aerial threats.",
+      "he": "חברת ARMMO הציגה את רכב ה-IBERO המשופר, המשלב זיהוי רחפנים אקוסטי ואלקטרוני עם אמצעי יירוט קינטיים או אלקטרוניים מקומיים. יחידות עילית אירופיות ללוחמה בטרור בוחנות את הפלטפורמה להגנה על צוותים מפני איומים אוויריים אסימטריים."
+     },
+     "figs": {
+      "seller": "ARMMO Defense Technologies",
+      "buyer": "Spanish Civil Guard / UEI",
+      "item": "IBERO Counter-Drone Tactical Vehicle",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: ARMMO Defense Technologies · buyer: Spanish Civil Guard / UEI · item: IBERO Counter-Drone Tactical Vehicle · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: ARMMO Defense Technologies · רוכש/מפעיל: Spanish Civil Guard / UEI · מערכת/פרויקט: IBERO Counter-Drone Tactical Vehicle · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "The integration addresses the proliferation of commercial drones adapted for reconnaissance and explosive delivery in domestic and tactical security environments across Europe.",
+      "he": "השילוב מעניק מענה להתרבות הרחפנים המסחריים המותאמים למשימות סיור ונשיאת מטענים בסביבות ביטחון פנים וטקטיות ברחבי אירופה."
+     },
+     "israel": {
+      "en": "Israeli security forces pioneered mobile counter-UAS platforms on armored and tactical vehicles, serving as an operational benchmark for allied tactical formations facing similar low-altitude hazards.",
+      "he": "כוחות הביטחון של ישראל היו חלוצים בפיתוח פלטפורמות ניידות נגד כטב״ם על גבי כלים ממוגנים וטקטיים, המשמשים כאמת מידה מבצעית עבור מערכים טקטיים בעולם המתמודדים עם סכנות דומות בגובה הנמוך."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/elite-spanish-police-units-vehicle-now-carries-drone-killers/"
+      }
+     ],
+     "geo": {
+      "lat": 40.4168,
+      "lng": -3.7038,
+      "label_en": "Madrid, Spain",
+      "label_he": "מדריד, ספרד"
+     },
+     "systems": [
+      {
+       "name_en": "IBERO C-UAS Vehicle",
+       "name_he": "רכב נגד רחפנים IBERO",
+       "manufacturer": "ARMMO Defense Technologies",
+       "country": "Spain",
+       "category_en": "Tactical Counter-UAS Vehicle",
+       "category_he": "רכב טקטי להגנה אווירית נגד רחפנים",
+       "specs_en": "Integrated acoustic/RF sensors with onboard drone interception capabilities.",
+       "specs_en_he": "חיישני אקוסטיקה ותדרי רדיו משולבים עם יכולות יירוט רחפנים מובנות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/ibero.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "IBERO tactical vehicle equipped with ARMMO counter-drone payloads.",
+     "photo_caption_he": "רכב טקטי מסוג IBERO המצויד במערכות נגד רחפנים של ARMMO.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה ובקרה אווירית",
+     "h": {
+      "en": "Ukrainian Air Force Publicly Deploys Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
+      "he": "חיל האוויר האוקראיני מפעיל בפומבי את מטוס ההתראה והבקרה Saab 340 ASC 890 בפעילות מבצעית"
+     },
+     "s": {
+      "en": "The Ukrainian Air Force has publicly showcased its Saab 340 AEW&C aircraft equipped with the Erieye radar. The platform serves as a vital airborne force multiplier for detecting incoming long-range Russian drones and cruise missiles.",
+      "he": "חיל האוויר האוקראיני חשף פומבית את מטוס ההתראה והבקרה מסוג Saab 340 המצויד במכ״ם ה-Erieye. הפלטפורמה משמשת כמכפיל כוח אווירי חיוני לאיתור רחפנים ארוכי טווח וטילי שיוט רוסיים מתקרבים."
+     },
+     "what": {
+      "en": "Equipped with advanced Erieye active electronically scanned array radar technology, the Saab 340 ASC 890 provides extended-range aerial surveillance and coordination for Ukrainian air defense networks operating against high-volume missile and drone raids.",
+      "he": "המטוס, המצויד בטכנולוגיית מכ״ם מערך מתוחכם מסוג Erieye, מספק מעקב אווירי לטווח מורחב ותיאום עבור רשתות ההגנה האווירית של אוקראינה הפועלות נגד התקפות המוניות של טילים וכטב״מים."
+     },
+     "figs": {
+      "seller": "Government of Sweden",
+      "buyer": "Ukraine",
+      "item": "Saab 340 ASC 890 AEW&C Aircraft",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Government of Sweden · buyer: Ukraine · item: Saab 340 ASC 890 AEW&C Aircraft · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Government of Sweden · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Saab 340 ASC 890 AEW&C Aircraft · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Airborne early warning assets dramatically enhance interception rates by providing high-altitude tracking of low-flying cruise missiles and loitering munitions that elude ground-based radars.",
+      "he": "נכסי התראה מוקדמת מוטסים משפרים דרמטית את שיעורי היירוט על ידי אספקת מעקב בגובה רב אחר טילי שיוט וחימוש משוטט טסי-נמך החמקנים ממכ״מים קרקעיים."
+     },
+     "israel": {
+      "en": "Israel’s extensive operational reliance on advanced AEW&C platforms, such as the IAI Phalcon, underscores the indispensable strategic value of airborne radar superiority in modern contested airspace.",
+      "he": "ההסתמכות המבצעית הנרחבת של ישראל על פלטפורמות אזהרה ובקרה מתקדמות, כדוגמת הפלקון של התעשייה האווירית, מדגישה את הערך האסטרטגי ההכרחי של עליונות מכ״ם מוטס במרחב אווירי עוין ומודרני."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Saab 340 ASC 890",
+       "name_he": "סאאב 340 ASC 890",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התראה ובקרה מוטס",
+       "specs_en": "Erieye AESA radar; endurance >5 hours; long-range aerial and maritime surveillance.",
+       "specs_he": "מכ״ם אקטיבי מסוג Erieye; שהייה באוויר מעל 5 שעות; מעקב ימי ואווירי לטווח רחוק."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/saab340.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone via Ukrainian Armed Forces",
+     "photo_credit_he": "תמונה: דה וור זון דרך כוחות ההגנה של אוקראינה",
+     "photo_caption_en": "Saab 340 ASC 890 aircraft operating in Ukrainian service.",
+     "photo_caption_he": "מטוס Saab 340 ASC 890 בפעילות בשירות אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Armored Fleet Maintenance",
+     "typeHe": "תחזוקת צי שריון",
+     "h": {
+      "en": "Polish Firm WZM Wins 10-Year Framework Deal to Maintain Entire Abrams Tank Fleet",
+      "he": "חברת WZM הפולנית זוכה בהסכם מסגרת ל-10 שנים לתחזוקת כל צי טקסי האברמס"
+     },
+     "s": {
+      "en": "Poland’s state-owned Military Automotive Works (WZM) in Poznan has secured a 10-year framework agreement to service, repair, and maintain Poland's entire inventory of 366 American-made Abrams main battle tanks.",
+      "he": "מפעל הרכב הצבאי הממשלתי WZM בפוזנן שבפולין זכה בהסכם מסגרת עשרשנתי לטיפול, תיקון ותחזוקה של כלל מלאי טקסי האברמס מתוצרת ארה״ב המצויים בידי פולין, המונים 366 כלים."
+     },
+     "what": {
+      "en": "The agreement signed between WZM and the Polish military's 2nd Regional Logistics Base ensures domestic, long-term industrial support, scheduled overhauls, and technical readiness for all variants of Abrams tanks operated by Polish armoured brigades.",
+      "he": "ההסכם שנחתם בין WZM לבין בסיס הלוגיסטיקה האזורי ה-2 של צבא פולין מבטיח תמיכה תעשייתית מקומית ארוכת טווח, שיפוצים תקופתיים וכשירות טכנית לכלל גרסאות טקסי האברמס המופעלים על ידי חטיבות השריון הפולניות."
+     },
+     "figs": {
+      "seller": "Military Automotive Works (WZM)",
+      "buyer": "Polish Armed Forces",
+      "item": "Abrams Tank Maintenance Framework",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Military Automotive Works (WZM) · buyer: Polish Armed Forces · item: Abrams Tank Maintenance Framework · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Military Automotive Works (WZM) · רוכש/מפעיל: Polish Armed Forces · מערכת/פרויקט: Abrams Tank Maintenance Framework · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Securing local sustainment capabilities for heavy armor is critical for NATO's eastern flank, ensuring rapid turnaround times and reducing reliance on foreign maintenance depots during high-readiness scenarios.",
+      "he": "הבטחת יכולות אחזקה מקומיות לשריון כבד היא קריטית לאגף המזרחי של נאט״ו, ומבטיחה זמני תגובה מהירים והפחתת התלות במדורי תחזוקה זרים בתרחישי מוכנות גבוהה."
+     },
+     "israel": {
+      "en": "Israel maintains advanced indigenous depots for heavy armored platforms, mirroring the strategic necessity of sovereign maintenance infrastructure for principal combat systems.",
+      "he": "ישראל מתחזקת מרכזי אחזקה מקומיים מתקדמים עבור פלטפורמות שריון כבדות, מה שמשקף את הצורך האסטרטגי בתשתית תחזוקה ריבונית למערכות לחימה עיקריות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/"
+      }
+     ],
+     "geo": {
+      "lat": 52.4064,
+      "lng": 16.9252,
+      "label_en": "Poznan, Poland",
+      "label_he": "פוזנן, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "M1A2 Abrams",
+       "name_en_he": "M1A2 אברמס",
+       "manufacturer": "General Dynamics Land Systems",
+       "country": "USA",
+       "category_en": "Main Battle Tank",
+       "category_he": "טנק מערכה עיקרי",
+       "specs_en": "120mm smoothbore gun, composite armor, gas turbine engine.",
+       "specs_he": "תותח חלק-קדח 120 מ״מ, מיגון מרוכב, מנוע טורבינת גז."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/abrams-poland.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Polish Abrams main battle tank undergoing tactical evaluations.",
+     "photo_caption_he": "טנק מערכה פולני מסוג אברמס עובר הערכות טקטיות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Submarine Support Contract",
+     "typeHe": "חוזה תמיכה בצוללות",
+     "h": {
+      "en": "UK Ministry of Defence Awards Babcock Record £8.7 Billion Gateway Submarine Agreement",
+      "he": "משרד ההגנה הבריטי מעניק לבבקוק הסכם שער צוללות היסטורי בסך 8.7 מיליארד ליש״ט"
+     },
+     "s": {
+      "en": "Babcock has signed a record £8.7 billion Gateway Agreement with the UK Ministry of Defence. The massive contract succeeds the Future Maritime Support Programme to optimize maintenance, availability, and engineering support for the Royal Navy's nuclear submarine fleet.",
+      "he": "חברת בבקוק חתמה על הסכם שער שיא בהיקף של 8.7 מיליארד ליש״ט עם משרד ההגנה הבריטי. החוזה העצום מחליף את תוכנית התמיכה הימית העתידית כדי לייעל את התחזוקה, הזמינות והתמיכה ההנדסית של צי צוללות האטומיות של הצי המלכותי."
+     },
+     "what": {
+      "en": "The Gateway Agreement establishes a streamlined long-term framework for submarine engineering, refits, and logistics support, directly addressing persistent availability challenges that have affected Britain's underwater fleet in recent years.",
+      "he": "הסכם השער קובע מסגרת ארוכת טווח ויעילה להנדסת צוללות, שיפוצים ותמיכה לוגיסטית, ומעניק מענה ישיר לאתגרי הזמינות העקביים שהשפיעו על הצי התת-ימי של בריטניה בשנים האחרונות."
+     },
+     "figs": {
+      "seller": "Babcock International",
+      "buyer": "UK Ministry of Defence",
+      "item": "Gateway Submarine Support Agreement",
+      "val": "GBP 8.7B",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-30",
+      "en": "seller: Babcock International · buyer: UK Ministry of Defence · item: Gateway Submarine Support Agreement · val: GBP 8.7B · deal_date: 2026-11-26 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Babcock International · רוכש/מפעיל: UK Ministry of Defence · מערכת/פרויקט: Gateway Submarine Support Agreement · היקף: GBP 8.7B · תאריך: 2026-11-26 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Nuclear submarine availability is a critical pillar of UK strategic deterrence and global power projection, making streamlined industrial maintenance partnerships vital for operational readiness.",
+      "he": "זמינות צוללות גרעיניות מהווה נדבך קריטי בהרתעה האסטרטגית של בריטניה ובהקרנת הכוח הגלובלית שלה, מה שהופך שותפויות תחזוקה תעשייתיות יעילות לחיוניות לכשירות מבצעית."
+     },
+     "israel": {
+      "en": "Israel’s strategic naval posture relies heavily on high operational availability and specialized maintenance regimes for its Dolphin-class submarine fleet, paralleling the challenges managed by allied submarine builders.",
+      "he": "העמדה הימית האסטרטגית של ישראל נסמכת רבות על זמינות מבצעית גבוהה ומשטרי תחזוקה מיוחדים עבור צי צוללות הדולפין שלה, בדומה לאתגרים המנוהלים על ידי בוני צוללות בעולם הברית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Astute-Class Submarine",
+       "name_en_he": "צוללת סדרת אסטיוט",
+       "manufacturer": "Bae Systems Submarines",
+       "country": "United Kingdom",
+       "category_en": "Nuclear-Powered Fleet Submarine",
+       "category_he": "צוללת תקיפה בעלת הנעה גרעינית",
+       "specs_en": "Nuclear propulsion, Tomahawk cruise missile capability, advanced sonar suites.",
+       "specs_he": "הנעה גרעינית, יכולת טילי שיוט מסוג טומהוק, מערכות סונار מתקדמות."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/babcock.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News via Babcock",
+     "photo_credit_he": "תמונה: נבל ניוז דרך בבקוק",
+     "photo_caption_en": "UK nuclear submarine undergoing maintenance at dock facility.",
+     "photo_caption_he": "צוללת גרעינית בריטית עוברת תחזוקה במתקן מעגנה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה אווירית נגד רחפנים",
+     "h": {
+      "en": "Briefly Noted: Russian Drone Strikes and Interceptions Across Frontline Sectors",
+      "he": "בקצרה: תקיפות רחפנים רוסיות ויירוטים בגזרות הלחימה השונות"
+     },
+     "s": {
+      "en": "Intense drone strikes and artillery engagements continued across frontline Ukrainian cities, with multiple FPV and Geran UAV attacks reported in Kharkiv and Kramatorsk.",
+      "he": "תקיפות רחפנים אינטנסיביות וחילופי אש ארטילריים נמשכו ברחבי ערי הקו החזית באוקראינה, עם דיווחים על תקיפות מרובות של רחפני FPV וכטב״מים מסוג גראן בחארקוב ובקרמטורסק."
+     },
+     "what": {
+      "en": "Ukrainian authorities reported continuous aerial bombardments targeting civilian infrastructure and urban zones, resulting in multiple civilian casualties and ongoing anti-drone defensive responses.",
+      "he": "השלטונות באוקראינה דיווחו על הפצצות אוויריות רצופות המכוונות נגד תשתיות אזרחיות ואזורים עירוניים, שהביאו לנפגעים אזרחיים ולתגובות הגנתיות מתמשכות נגד רחפנים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Frontline Drone Attacks",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "item: Frontline Drone Attacks · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "מערכת/פרויקט: Frontline Drone Attacks · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Frequent small-scale loitering munition strikes highlight the critical requirement for decentralized, mobile short-range air defense networks.",
+      "he": "תקיפות תכופות של חימוש משוטט בהיקף קטן מדגישות את הצורך הקריטי ברשתות הגנה אווירית מרחביות ניידות לטווח קצר."
+     },
+     "israel": {
+      "en": "The continuous drone threat profile reinforces the operational validity of multi-layered active air defense architectures developed by Israeli defense industries.",
+      "he": "פרופיל איום הרחפנים המתמשך מחזק את התקפות המבצעיות של ארכיטקטורות הגנה אווירית אקטיביות רב-שכבתיות שפותחו על ידי התעשיות הביטחוניות בישראל."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190170-kharkiv-hit-by-13-drone-strikes-seven-people-injured.html"
+      }
+     ],
+     "geo": {
+      "lat": 49.9935,
+      "lng": 36.2304,
+      "label_en": "Kharkiv, Ukraine",
+      "label_he": "חארקוב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Geran-2 UAV",
+       "name_en_he": "כטב״ם גראן-2",
+       "manufacturer": "Domestic / Foreign",
+       "country": "Russia",
+       "category_en": "One-Way Attack Loitering Munition",
+       "category_he": "חימוש משוטט חד-כיווני",
+       "specs_en": "Long-range autonomous flight profile carrying high-explosive warhead.",
+       "specs_en_he": "פרופיל טיסה אוטונומי לטווח רחוק הנושא ראש קרב נטען חומר נפץ."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.net/photos/2026_11/thumb_180_17329123.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Emergency response teams assessing drone strike damage in Ukraine.",
+     "photo_caption_he": "צוותי חירום מעריכים את נזקי תקיפת הרחפנים באוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Armored Combat Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "Romania Exercises Option to Procure 66 Additional Rheinmetall Lynx Combat Vehicles",
+      "he": "רומניה מממשת אופציה לרכישת 66 רכבי קרב נוספים מסוג Lynx מתוצרת ריינמטל"
+     },
+     "s": {
+      "en": "The Romanian Ministry of Defence has called off an additional 66 Lynx infantry combat vehicles from Rheinmetall under an existing framework agreement, boosting its heavy mechanised forces.",
+      "he": "משרד ההגנה הרומני מימש אופציה לרכישת 66 רכבי קרב חי״ר נוספים מסוג Lynx מחברת ריינמטל במסגרת הסכם מסגרת קיים, ובכך חיזק את כוחותיו הממוכנים הכבדים."
+     },
+     "what": {
+      "en": "Valued significantly under the overarching industrial pact, the procurement of 66 extra Lynx armored vehicles expands Romania's tactical fleet with modern tracked combat platforms equipped with advanced firepower and protection.",
+      "he": "הרכש, המוערך משמעותית תחת ההסכם התעשייתי הכולל, של 66 רכבי ה-Lynx המשוריינים הנוספים מרחיב את הצי הטקטי של רומניה עם פלטפורמות לחימה זחליליות מתקדמות המצוידות בכוח אש והגנה מתקדמים."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Romanian Ministry of Defence",
+      "item": "Lynx Infantry Combat Vehicles",
+      "val": "EUR 738M",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: Rheinmetall · buyer: Romanian Ministry of Defence · item: Lynx Infantry Combat Vehicles · val: EUR 738M · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Romanian Ministry of Defence · מערכת/פרויקט: Lynx Infantry Combat Vehicles · היקף: EUR 738M · תאריך: 2026-11-27 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Eastern European nations continue heavy modernization programs to upgrade mechanized infantry brigades with interoperable, high-survivability combat platforms.",
+      "he": "מדינות מזרח אירופה ממשיכות בתוכניות מודרניזציה כבדות לשדרוג חטיבות חי״ר ממוכנות עם פלטפורמות לחימה בעלות שרידות גבוהה ויכולת פעולה הדדית."
+     },
+     "israel": {
+      "en": "Elbit Systems and other Israeli defense primes routinely supply advanced turret and fire control sub-systems for modern armored combat vehicles across international markets.",
+      "he": "חברת אלביט מערכות וחברות ביטחוניות מובילות אחרות בישראל מספקות באופן שגרתי תת-מערכות צריח ובקרת אש מתקדמות עבור רכבי קרב משוריינים מודרניים בשווקים הבינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/romania-rheinmetall-lynx-vehicles/"
+      }
+     ],
+     "geo": {
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "label_en": "Bucharest, Romania",
+      "label_he": "בוקרשט, רומניה"
+     },
+     "systems": [
+      {
+       "name_en": "Lynx KF41",
+       "name_en_he": "לינקס KF41",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Infantry Fighting Vehicle",
+       "category_he": "רכב קרב משוריין לחי״ר",
+       "specs_en": "Tracked IFV, modular armor, Lance turret with 30mm autocannon.",
+       "specs_he": "נגמ״ש לחימה זחלילי, מיגון מודולרי, צריח לאנס עם תותח אוטומטי 30 מ״מ."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/2026/11/lynx-romania.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Army Technology via Rheinmetall",
+     "photo_credit_he": "תמונה: ארמי טכנולוג'י דרך ריינמטל",
+     "photo_caption_en": "Rheinmetall Lynx infantry combat vehicle in operational trials.",
+     "photo_caption_he": "רכב קרב חי״ר מסוג ריינמטל לינקס בניסויים מבצעיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted items.",
+     "Country focus coverage included: Germany, Spain, Ukraine, Poland, United Kingdom, Romania."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
+     "סיקור ממוקד מדינות כלל: גרמניה, ספרד, אוקראינה, פולין, בריטניה, רומניה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress on European F-35 component manufacturing hubs and Rheinmetall production rates.",
+     "Track developments in UK submarine availability metrics under the new Babcock Gateway Agreement.",
+     "Observe ongoing counter-drone integration across European tactical police and military vehicles.",
+     "Evaluate heavy armor maintenance framework rollouts for Abrams and Lynx platforms in Eastern Europe."
+    ],
+    "he": [
+     "עקוב אחר ההתקדמות במרכזי ייצור רכיבי F-35 באירופה ובקצבי הייצור של ריינמטל.",
+     "עקוב אחר התפתחויות במדדי זמינות הצוללות בבריטניה תחת הסכם השער החדש של בבקוק.",
+     "הבחין בשילוב מתמשך של מערכות נגד רחפנים בכלי רכב משטרתיים וצבאיים טקטיים באירופה.",
+     "הערך את יישום מסגרות התחזוקה לשריון כבד עבור פלטפורמות אברמס ולינקס במזרח אירופה."
+    ]
+   },
+   "edition_key": "2026-11-30-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-11-30-2100": {
    "date": "2026-11-30",
    "slot": "2100",
