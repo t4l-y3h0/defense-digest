@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-2000",
+ "updated_at": "2026-11-30-2100",
  "dates": [
+  "2026-11-30-2100",
   "2026-11-30-2000",
   "2026-11-30-1800",
   "2026-11-30-1700",
@@ -285,6 +286,680 @@
   }
  ],
  "digests": {
+  "2026-11-30-2100": {
+   "date": "2026-11-30",
+   "slot": "2100",
+   "wstart": "2026-11-30T18:03:00Z",
+   "wend": "2026-11-30T19:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli startup Esh-Tech successfully completes a two-field-week testing campaign of its DroneLight laser system designed to neutralize drones in 1-2 seconds.",
+      "Saab secures a EUR 450 million (USD 491 million) order from Ukraine for Giraffe 1X radar systems with 2027 deliveries.",
+      "U.S. Army awards Canadensys Aerospace a contract for its RAPTOR unmanned ground vehicle based on Canadian lunar rover technology."
+     ],
+     "he": [
+      "הסטארט-אפ הישראלי Esh-Tech השלים בהצלחה סדרת ניסויים בת שבועיים בשטח של מערכת הלייזר DroneLight המיועדת לנטרל רחפנים תוך 1 עד 2 שניות.",
+      "חברת סאב (Saab) זכתה בהזמנה בסך 450 מיליון אירו (491 מיליון דולר) מאוקראינה עבור מערכות מכ״ם מסוג Giraffe 1X עם אספקה מתוכננת ל-2027.",
+      "צבא ארה״ב העניק לחברת Canadensys Aerospace חוזה עבור רכב קרקעי בלתי מאויש מסוג RAPTOR המבוסס על טכנולוגיית רכב חלל קנדי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-UAS Laser",
+     "typeHe": "לייזר נגד רחפנים",
+     "h": {
+      "en": "Israeli Startup Esh-Tech Completes Field Tests for 2-Second Drone-Destroying Laser",
+      "he": "הסטארט-אפ הישראלי Esh-Tech השלים ניסוי שדה למערכת לייזר המשמידה רחפנים בשתי שניות"
+     },
+     "s": {
+      "en": "Israeli startup Esh-Tech has concluded two weeks of field testing for its DroneLight laser weapon. The system uses short pulses to burn holes in aerial drone targets within one to two seconds.",
+      "he": "הסטארט-אפ הישראלי Esh-Tech סיים שבועיים של ניסוי שדה עבור נשק הלייזר DroneLight שלו. המערכת משתמשת בפולסים קצרים כדי לחורר מטרות רחפנים אוויריות תוך שנייה עד שתיים."
+     },
+     "what": {
+      "en": "Esh-Tech spent two intense weeks firing its DroneLight laser at various targets in the field alongside defense partners. Unlike traditional high-energy lasers that require maintaining a continuous beam on a target for several seconds, DroneLight employs rapid short pulses to punch catastrophic holes in hostile drones nearly instantaneously.",
+      "he": "חברת Esh-Tech בילתה שבועיים אינטנסיבי בניסוי לייזר ה-DroneLight שלה מול מטרות שונות בשטח לצד שותפי ביטחון. בניגוד ללייzers אנרגיה גבוהה מסורתיים הדורשים שמירה על קרן רציפה למשך מספר שניות, DroneLight מפעילה פולסים קצרים ומהירים ליצירת חורים קריטיים ברחפנים עוינים כמעט באופן מיידי."
+     },
+     "figs": {
+      "seller": "Esh-Tech",
+      "buyer": "Defense Partners",
+      "item": "DroneLight Laser System",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Esh-Tech · buyer: Defense Partners · item: DroneLight Laser System · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Esh-Tech · רוכש/מפעיל: Defense Partners · מערכת/פרויקט: DroneLight Laser System · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Provides a high-speed, low-cost-per-engagement kinetic mitigation layer against surging drone threats, bypassing thermal blooming and dwell-time limitations.",
+      "he": "מעניק שכבת הגנה קינטית מהירה ובעלת עלות-ליירוט נמוכה מול איומי רחפנים גוברים, תוך עקיפת מגבלות השהייה והחימום האופטי."
+     },
+     "israel": {
+      "en": "Developed entirely by Israeli startup Esh-Tech, showcasing Israel's private defense innovation agility in directed energy solutions.",
+      "he": "פותח במלואו על ידי הסטארט-אפ הישראלי Esh-Tech, ומציג את הזריזות החדשנית של התעשייה הביטחונית הפרטית בישראל בפתרונות אנרגיה מכוונת."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/israeli-startup-tests-laser-that-can-down-a-drone-in-2-seconds/"
+      }
+     ],
+     "geo": {
+      "lat": 31.7683,
+      "lng": 35.2137,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "DroneLight",
+       "name_he": "דרון-לייט",
+       "manufacturer": "Esh-Tech",
+       "country": "Israel",
+       "category_en": "Directed Energy Counter-UAS System",
+       "category_he": "מערכת אנרגיה מכוונת נגד כטב״מים",
+       "specs_en": "Short-pulse laser emitter; target neutralization time 1-2 seconds.",
+       "specs_he": "משדר לייזר בפולסים קצרים; זמן ניטרול מטרה 1-2 שניות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/drone-laser.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Esh-Tech DroneLight testing in the field.",
+     "photo_caption_he": "ניסוי בשטח של מערכת DroneLight מבית Esh-Tech.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense Radar",
+     "typeHe": "מכ״ם הגנה אווירית",
+     "h": {
+      "en": "Saab Secures EUR 450 Million Order from Ukraine for Giraffe 1X Radars",
+      "he": "סאב זוכה בהזמנה בסך 450 מיליון אירו מאוקראינה עבור מכ״מי Giraffe 1X"
+     },
+     "s": {
+      "en": "Swedish defense giant Saab has received a EUR 450 million (USD 491 million) contract from Ukraine's Ministry of Defense for Giraffe 1X radar systems. Deliveries are scheduled throughout 2027.",
+      "he": "ענקית הביטחון השוודית Saab קיבלה חוזה בסך 450 מיליון אירו (491 מיליון דולר) ממשרד ההגנה של אוקראינה עבור מערכות מכ״ם מסוג Giraffe 1X. האספקה מתוכננת לאורך שנת 2027."
+     },
+     "what": {
+      "en": "The substantial order encompasses multiple Giraffe 1X high-mobility 3D air surveillance and air defense radar systems designed to detect small drones, missiles, and aircraft in heavily contested electromagnetic environments. Saab will begin fulfilling production and deliveries across 2027 to reinforce Ukrainian air defense networks.",
+      "he": "ההזמנה המשמעותית כוללת מספר מערכות מכ״ם תלת-מימדיות ניידות לגילוי אווירי והגנה אווירית מסוג Giraffe 1X, שנועדו לאתר רחפנים קטנים, טילים וכלי טיס בסביבות אלקטרומגנטיות עוינות במיוחד. סאב תחל בייצור ובאספקה במהלך 2027 כדי לחזק את רשתות ההגנה האווירית של אוקראינה."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine MoD",
+      "item": "Giraffe 1X Radars",
+      "val": "USD 491M",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Saab · buyer: Ukraine MoD · item: Giraffe 1X Radars · val: USD 491M · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukraine MoD · מערכת/פרויקט: Giraffe 1X Radars · היקף: USD 491M · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Significantly augments low-altitude detection capabilities against cruise missiles and loitering munitions across frontline sectors.",
+      "he": "מחזק משמעותית את יכולות הגילוי בגובה נמוך מול טילי שיוט חימוش ואמצעי שיטוט בקווי החזית."
+     },
+     "israel": {
+      "en": "Enhances Eastern European air defense architectures that often benchmark advanced Israeli multi-mission radar concepts.",
+      "he": "מחזק את ארכיטקטורות ההגנה האווירית במזרח אירופה המושוות לעיתים קרובות לקונספטים מתקדמים של מכ״מים רב-משימתיים בישראל."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/saab-ukraine-giraffe-1x/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Giraffe 1X",
+       "name_he": "ג'ירף 1X",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "3D Air Surveillance Radar",
+       "category_he": "מכ״ם סיור אווירי תלת-מימדי",
+       "specs_en": "Compact X-band 3D radar; range up to 75 km; detects drones, rockets, and mortars.",
+       "specs_he": "מכ״ם תלת-מימדי קומפקטי בתדר X; טווח עד 75 ק״מ; מזהה רחפנים, רקטות ופצמ״רים."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Giraffe-1X.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Saab",
+     "photo_credit_he": "תמונה: סאב",
+     "photo_caption_en": "Saab Giraffe 1X radar system deployed.",
+     "photo_caption_he": "מערכת המכ״ם Giraffe 1X של סאב בפעילות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Light Fighter & Drone Warfare",
+     "typeHe": "מטוס קרב קל ולחימת רחפנים",
+     "h": {
+      "en": "Italy Assessing Leonardo M-346F Light Fighter for Counter-Drone Operations",
+      "he": "איטליה בוחנת את מטוס הקרב הקל Leonardo M-346F למשימות נגד רחפנים"
+     },
+     "s": {
+      "en": "Defense manufacturers are positioning lighter fighters and turboprops as cost-effective counter-drone platforms. Italy is actively assessing the Leonardo M-346F light fighter for this expanding role.",
+      "he": "יצרניות ביטחוניות ממצבות מטוסי קרב קלים ומטוסי טורבו-פרופ כפלטפורמות משתלמות נגד רחפנים. איטליה בוחנת באופן פעיל את מטוס הקרב הקל Leonardo M-346F לתפקיד מתרحب זה."
+     },
+     "what": {
+      "en": "Faced with expensive missile expenditures against low-cost aerial threats, several European militaries are exploring gun- and rocket-armed light aircraft. Italy's evaluation of the M-346F variant highlights a growing shift toward utilizing agile lead-in fighter trainers for interception missions against slower-moving aerial targets and loitering munitions.",
+      "he": "מול הוצאות טילים יקרות נגד איומים אוויריים זולים, מספר צבאות באירופה בוחנים מטוסים קלים חמושים בתותחים ורקטות. הערכתה של איטליה את גרסת M-346F מצביעה על מגמה גוברת לשימוש במטוסי אימון וקרב זריזים למשימות יירוט נגד מטרות אוויריות איטיות וחימוש משוטט."
+     },
+     "figs": {
+      "seller": "Leonardo",
+      "buyer": "Italian Air Force",
+      "item": "M-346F Light Fighter",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346F Light Fighter · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Leonardo · רוכש/מפעיל: Italian Air Force · מערכת/פרויקט: M-346F Light Fighter · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Offers a sustainable economic model for airspace policing and counter-drone missions without expending high-tier air defense interceptors.",
+      "he": "מציע מודל כלכלי בר-קיימא לשיטור מרחב אווירי ומשימות נגד רחפנים מבלי להשתמש במיירטי הגנה אווירית יקרים."
+     },
+     "israel": {
+      "en": "Reflects parallel global interest in cost-per-shot optimization, mirroring Israeli Air Force utilization of diverse intercept assets.",
+      "he": "משקף עניין עולמי מקביל באופטימיזציית עלות לפגיעה, המקביל לשימוש של חיל האוויר היראלי בנכסי יירוט מגוונים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/"
+      }
+     ],
+     "geo": {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "label_en": "Rome, Italy",
+      "label_he": "רומא, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "M-346F",
+       "name_he": "M-346F",
+       "manufacturer": "Leonardo",
+       "country": "Italy",
+       "category_en": "Light Fighter / Attack Aircraft",
+       "category_he": "מטוס קרב קל / תקיפה",
+       "specs_en": "Twin-turbofan advanced trainer and fighter; multi-role hardpoints for precision weapons and gun pods.",
+       "specs_he": "מאמן מתקדם וקרבי דו-מנועי; נקודות נשיאה רב-משימתיות לחימוש מדויק ותרמילי תותח."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/11/m346f.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Leonardo",
+     "photo_credit_he": "תמונה: לאונרדו",
+     "photo_caption_en": "Leonardo M-346F in flight configuration.",
+     "photo_caption_he": "מטוס Leonardo M-346F בתצורת טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Shipbuilding",
+     "typeHe": "בניית ספינות חיל הים",
+     "h": {
+      "en": "Indian Navy Takes Delivery of Final Project 17A Frigate Vindhyagiri",
+      "he": "הצי ההודי מקבל לידיו את פריגטת פרויקט 17A השביעית והאחרונה Vindhyagiri"
+     },
+     "s": {
+      "en": "The Indian Navy has received Vindhyagiri (Yard 3024), the seventh and final Nilgiri-class Project 17A stealth frigate, constructed by Garden Reach Shipbuilders and Engineers in Kolkata.",
+      "he": "הצי ההודי קיבל את 'וינדהיאגيري' (Yard 3024), פריגטת החמקנות השביעית והאחרונה מסדרת Nilgiri פרויקט 17A, שנבנתה על ידי חברת Garden Reach Shipbuilders and Engineers בכלקוטה."
+     },
+     "what": {
+      "en": "Garden Reach Shipbuilders and Engineers (GRSE) formally handed over the final Project 17A stealth frigate Vindhyagiri to the Indian Navy. This milestone concludes the construction series of advanced multi-role warships equipped with state-of-the-art indigenous sensors and weaponry.",
+      "he": "חברת המספנות GRSE מסרה באופן רשמי את פריגטת החמקנות האחרונה במסגרת פרויקט 17A, וינדהיאגيري, לצי ההודי. אבן דרך זו מסיימת את סדרת בנייתן של ספינות מלחמה רב-משימתיות מתקדמות המצוידות בחיישנים ובאמצעי לחימה מקומיים מתקדמים."
+     },
+     "figs": {
+      "seller": "GRSE Kolkata",
+      "buyer": "Indian Navy",
+      "item": "Project 17A Frigate Vindhyagiri",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: GRSE Kolkata · buyer: Indian Navy · item: Project 17A Frigate Vindhyagiri · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: GRSE Kolkata · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Project 17A Frigate Vindhyagiri · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Substantially upgrades India's blue-water naval combat capability and surface fleet modernization schedule.",
+      "he": "משדרג משמעותית את יכולת הלחימה הימית בים הפתוח של הודו ואת לו״ז מודרניזציית צי השטח."
+     },
+     "israel": {
+      "en": "Indian Navy surface combatants frequently integrate advanced Israeli air defense radar and missile systems, sustaining close defense tech cooperation.",
+      "he": "לוחמי השטח של הצי ההודי משלבים לעיתים קרובות מכ״מים ומערכות הגנה אווירית מתקדמות מתוצרת ישראל, תוך שמירה על שיתוף פעולה טכנולוגי-ביטחוני הדוק."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/indian-navy-project-17a-frigate/"
+      }
+     ],
+     "geo": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "label_en": "Kolkata, India",
+      "label_he": "כלקוטה, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Project 17A Frigate",
+       "name_en_he": "פריגטת פרויקט 17A",
+       "manufacturer": "GRSE / Mazon Dock",
+       "country": "India",
+       "category_en": "Guided-Missile Stealth Frigate",
+       "category_he": "פריגטת חמקנות נושאת טילי שיוט",
+       "specs_en": "Advanced stealth hull design; integrated sensors; vertical launch missile cells.",
+       "specs_en_he": "עיצוב גוף חמקני מתקדם; חיישנים משולבים; תאי שיגור אנכיים לטילים."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/16/2026/11/Vindhyagiri.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: GRSE",
+     "photo_credit_he": "תמונה: GRSE",
+     "photo_caption_en": "INS Vindhyagiri during sea trials.",
+     "photo_caption_he": "המשחתת Vindhyagiri במהלך ניסויים בים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Counter-Swarm Defense",
+     "typeHe": "הגנה נגד נחילי כטב״מים",
+     "h": {
+      "en": "India’s Bhargavastra Counter-Swarm Drone System Clears Pokhran Trials",
+      "he": "מערכת נגד נחילי כטב״מים Bhargavastra של הודו צלחה ניסויים בפוקראן"
+     },
+     "s": {
+      "en": "Solar Defence and Aerospace Limited has successfully completed in-house trials of its Bhargavastra vehicle-mounted counter-swarm drone system at the Pokhran field firing ranges.",
+      "he": "חברת Solar Defence and Aerospace Limited השלימה בהצלחה ניסויים פנימיים של מערכת נגד נחילי כטב״מים הנישאת על גבי רכב מסוג Bhargavastra בטווח ירי השדה בפוקראן."
+     },
+     "what": {
+      "en": "Solar Defence and Aerospace Limited (SDAL) conducted rigorous live evaluations of the Bhargavastra counter-swarm system at Pokhran. The vehicle-mounted platform is engineered to detect, track, and neutralize hostile drone swarms using a combination of electronic countermeasures and kinetic effectors.",
+      "he": "חברת SDAL ביצעה הערכות חיים קפדניות של מערכת נגד הנחילי Bhargavastra בפוקראן. הפלטפורמה הנישאת על רכב מתוכננת לאתר, לעקוב ולנטרל נחילי רחפנים עוינים תוך שילוב של אמצעי לחימה אלקטרוניים ואפקטורים קינטיים."
+     },
+     "figs": {
+      "seller": "Solar Defence and Aerospace",
+      "buyer": "Indian Armed Forces",
+      "item": "Bhargavastra Counter-Swarm System",
+      "val": "N/A",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: Solar Defence and Aerospace · buyer: Indian Armed Forces · item: Bhargavastra Counter-Swarm System · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Solar Defence and Aerospace · רוכש/מפעיל: Indian Armed Forces · מערכת/פרויקט: Bhargavastra Counter-Swarm System · תאריך: 2026-11-27 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Addresses the fast-evolving tactical threat of massed unmanned swarm attacks on mobile armored formations.",
+      "he": "מעניק מענה לאיום הטקטי המתפתח במהירות של מתקפות נחילי כלים בלתי מאוישים המוניים על כוחות משוריינים ניידים."
+     },
+     "israel": {
+      "en": "Complements India's growing layered air defense ecosystem, closely aligned with joint counter-UAS doctrines developed with Israeli defense partners.",
+      "he": "משלים את אקו-סיסטם ההגנה האווירית הרב-שכבתי של הודו, המתואם מקרוב עם דוקטרינות משתלבות נגד כטב״מים שפותחו עם שותפים ביטחוניים מישראל."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/india-bhagavastra-counter-dronetrial/"
+      }
+     ],
+     "geo": {
+      "lat": 27.0967,
+      "lng": 71.9197,
+      "label_en": "Pokhran, India",
+      "label_he": "פוקראן, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Bhargavastra",
+       "name_en_he": "בארגאבסטרה",
+       "manufacturer": "Solar Defence and Aerospace",
+       "country": "India",
+       "category_en": "Vehicle-Mounted Counter-Swarm System",
+       "category_he": "מערכת נגד נחילי כטב״מים על גבי רכב",
+       "specs_en": "Vehicle chassis; multi-sensor tracker; electronic jammer and kinetic kill effectors.",
+       "specs_en_he": "שלדת רכב; עוקב רב-חיישנים; משבש אלקטרוני ואפקטורים להשמדה קינטית."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Bhargavastra.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: SDAL",
+     "photo_credit_he": "תמונה: SDAL",
+     "photo_caption_en": "Bhargavastra counter-swarm system during firing trials.",
+     "photo_caption_he": "מערכת Bhargavastra נגד נחילי כטב״מים במהלך ניסויי ירי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Unmanned Ground Vehicles",
+     "typeHe": "רכבים קרקעיים בלתי מאוישים",
+     "h": {
+      "en": "U.S. Army Orders Canadensys RAPTOR UGV Based on Canadian Lunar Rover Tech",
+      "he": "צבא ארה״ב מזמין את רכב ה-RAPTOR מבית Canadensys המבוסס על טכנולוגיית רכב חלל קנדי"
+     },
+     "s": {
+      "en": "Canadensys Aerospace has secured an order from the U.S. Army Combat Capabilities Development Command for its RAPTOR unmanned ground vehicle, engineered using lunar rover technology.",
+      "he": "חברת Canadensys Aerospace זכתה בהזמנה מפיקוד פיתוח יכולות הלחימה של צבא ארה״ב עבור הרכב הקרקעי הבלתי מאויש RAPTOR, המהונדס באמצעות טכנולוגיית רכב ירח."
+     },
+     "what": {
+      "en": "The U.S. Army has contracted Canadian space robotics firm Canadensys Aerospace to supply the RAPTOR six-wheeled electric unmanned ground vehicle. Built using technology originally developed for Canada's national lunar rover program, the UGV offers extreme mobility and autonomy for rugged forward reconnaissance.",
+      "he": "צבא ארה״ב התקשר עם חברת הרובוטיקה החללית הקנדית Canadensys Aerospace לאספקת הרכב הקרקעי הבלתי מאויש החשמלי בן ששת הגלגלים RAPTOR. הרכב נבנה תוך שימוש בטכנולוגיה שפותחה במקור עבור תוכנית רכב החלל הלאומית של קנדה, ומציע ניידות ואוטונומיה קיצוניות לסיור קדמי קשוח."
+     },
+     "figs": {
+      "seller": "Canadensys Aerospace",
+      "buyer": "U.S. Army Combat Capabilities Development Command",
+      "item": "RAPTOR UGV",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Canadensys Aerospace · buyer: U.S. Army Combat Capabilities Development Command · item: RAPTOR UGV · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Canadensys Aerospace · רוכש/מפעיל: U.S. Army Combat Capabilities Development Command · מערכת/פרויקט: RAPTOR UGV · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Transfers highly reliable space-grade mobility systems into terrestrial military reconnaissance applications.",
+      "he": "ממעביר מערכות ניידות אמינות ברמת חלל ליישומים צבאיים קרקעיים."
+     },
+     "israel": {
+      "en": "Reflects cross-domain technology adaptation from space exploration to tactical unmanned robotics.",
+      "he": "משקף התאמת טכנולוגיה בין-תחומית מחקר חלל לרובוטיקה צבאית בלתי מאוישת טקטית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-army-orders-moon-rover-based-robot-from-canada/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "RAPTOR UGV",
+       "name_en_he": "רפטור UGV",
+       "manufacturer": "Canadensys Aerospace",
+       "country": "Canada",
+       "category_en": "Electric Unmanned Ground Vehicle",
+       "category_he": "רכב קרקעי בלתי מאויש חשמלי",
+       "specs_en": "Six-wheeled electric drive; lunar-derived autonomous navigation; high terrain adaptability.",
+       "specs_en_he": "הנעה חשמלית בת שישה גלגלים; ניווט אוטונומי נגזר-חלל; התאמה גבוהה לתנאי שטח קשים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/raptor-ugv.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Canadensys Aerospace",
+     "photo_credit_he": "תמונה: Canadensys Aerospace",
+     "photo_caption_en": "Canadensys RAPTOR UGV during testing.",
+     "photo_caption_en_he": "רכב ה-RAPTOR מבית Canadensys במהלך ניסויים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Armored Combat Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "UK Pumping Extra USD 2.9 Billion Into Troubled Ajax Program, Clears Leaders",
+      "he": "בריטניה מזריקה 2.9 מיליארד דולר נוספים לתכנית האג'קס הבעייתית ומנקה את הבכירים מאשמה"
+     },
+     "s": {
+      "en": "The UK Ministry of Defense is injecting an additional USD 2.9 billion into the troubled Ajax armored vehicle program, while an independent review cleared leaders of intentionally hiding safety issues.",
+      "he": "משרד ההגנה הבריטי מזריק 2.9 מיליארד דולר נוספים לתכנית רכבי האג'קס הבעייתית, בעוד סקירה עצמאית ניקתה את הבכירים מהסתרת בעיות בטיחות במודע."
+     },
+     "what": {
+      "en": "Facing severe cost overruns and delays, the UK government has committed an additional USD 2.9 billion to the Ajax fighting vehicle program, bringing per-vehicle costs past USD 14 million. Concurrently, the Simcock Review cleared senior defense leaders and ministers of knowingly concealing safety hazards from government oversight.",
+      "he": "מול חריגות עלויות חמורות ועיכובים, ממשלת בריטניה התחייבה להשקיע 2.9 מיליארד דולר נוספים בתוכנית רכבי הקרב אג'קס, מה שמעלה את עלות כל רכב למעל 14 מיליון דולר. במקביל, סקירת סימקוק ניקתה את ראשי ההגנה הבכירים והשרים מהסתרת סכנות בטיחות מעיני הפיקוח הממשלתי במודע."
+     },
+     "figs": {
+      "seller": "General Dynamics UK",
+      "buyer": "British Army",
+      "item": "Ajax Armored Vehicles",
+      "val": "USD 2.9B",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: General Dynamics UK · buyer: British Army · item: Ajax Armored Vehicles · val: USD 2.9B · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: General Dynamics UK · רוכש/מפעיל: British Army · מערכת/פרויקט: Ajax Armored Vehicles · היקף: USD 2.9B · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Highlights the massive financial burdens and technical complexities associated with modern tracked armored vehicle recapitalization programs.",
+      "he": "מבליט את הנטל הפיננסי העצום והמורכבויות הטכנולוגיות הנלוות לתוכניות חידוש צי רכבי שקרב משוריינים זחליים מודרניים."
+     },
+     "israel": {
+      "en": "Contrasts with Israel's rapid, combat-driven procurement cycles for indigenous armored platforms like Eitan and Namer.",
+      "he": "עומד בניגוד למחזורי הרכש המהירים המונעים-קרב של ישראל עבור פלטפורמות משוריינות מקומיות כמו איתן ונמ״ר."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Ajax AFV",
+       "name_en_he": "רכב קרב אג'קס",
+       "manufacturer": "General Dynamics Land Systems UK",
+       "country": "United Kingdom",
+       "category_en": "Tracked Armored Fighting Vehicle",
+       "category_he": "רכב קרב משוריין זחלי",
+       "specs_en": "Advanced digital architecture; 40mm CTA cannon; heavy modular armor suite.",
+       "specs_en_he": "ארכיטקטורה דיגיטלית מתקדמת; תותח 40 מ״מ CTA; חבילת מיגון מודולרי כבדה."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/11/ajax-uk.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: British Army",
+     "photo_credit_he": "תמונה: צבא בריטניה",
+     "photo_caption_en": "British Army Ajax vehicle on exercise.",
+     "photo_caption_he": "רכב האג'קס של צבא בריטניה בתרגיל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Nuclear Submarine",
+     "typeHe": "צוללת גרעינית",
+     "h": {
+      "en": "Russia Commissions Zircon Missile-Fitted Perm Nuclear Submarine",
+      "he": "רוסיה מכניסה לשירות את הצוללת הגרעינית Perm החמושה בטילי זירקון"
+     },
+     "s": {
+      "en": "The Russian Navy has formally commissioned the Perm, marking the fifth Yasen-M class nuclear-powered cruise missile submarine delivered to the fleet over the past six years.",
+      "he": "הצי הרוסי הכניס רשמית לשירות את הצוללת Perm, המציינת את צוללת טילי השיוט הגרעינית החמישית מסדרת Yasen-M שנמסרה לצי במהלך ששת השנים האחרונות."
+     },
+     "what": {
+      "en": "Shipbuilders delivered the Perm nuclear submarine to the Russian Navy, enhancing the fleet's strategic underwater strike capability. The Yasen-M class vessel is equipped with vertical launch systems tailored for Zircon hypersonic cruise missiles and Kalibr weapons.",
+      "he": "המספנות מסרו את הצוללת הגרעינית Perm לצי הרוסי, מה שמשפר את יכולת התקיפה התת-ימית האסטרטגית של הצי. הצוללת מסדרת Yasen-M מצוידת במערכות שיגור אנכי היעודיות לטילי שיוט היפר-קוליים מסוג Zircon ונשק מסוג Kalibr."
+     },
+     "figs": {
+      "seller": "Sevmash Shipyard",
+      "buyer": "Russian Navy",
+      "item": "Yasen-M Class Submarine Perm",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Sevmash Shipyard · buyer: Russian Navy · item: Yasen-M Class Submarine Perm · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Sevmash Shipyard · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Yasen-M Class Submarine Perm · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Expands Russia's silent underwater nuclear deterrent and long-range hypersonic strike projection in northern and Atlantic waters.",
+      "he": "מרחיב את הרתעתה הגרעינית התת-ימית השקטה של רוסיה ואת הקרנת התקיפה ההיפר-קולית לטווח רחוק במים הצפוניים ובאוקיינוס האטלנטי."
+     },
+     "israel": {
+      "en": "Monitored closely by regional naval intelligence regarding proliferation of advanced submarine-launched hypersonic systems.",
+      "he": "מפוקחת מקרוב על ידי מודיעין יימי אזורי בהקשר של תפוצת מערכות היפר-קוליות מתקדמות המשוגרות מצוללות."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/russia-perm-submarine-commission/"
+      }
+     ],
+     "geo": {
+      "lat": 64.5401,
+      "lng": 39.8295,
+      "label_en": "Severodvinsk, Russia",
+      "label_he": "סברודווינסק, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Yasen-M Class (Project 885M)",
+       "name_en_he": "מחלקת Yasen-M (פרויקט 885M)",
+       "manufacturer": "Sevmash",
+       "country": "Russia",
+       "category_en": "Nuclear-Powered Cruise Missile Submarine",
+       "category_he": "צוללת טילי שיוט בעלת הנעה גרעינית",
+       "specs_en": "Nuclear propulsion; low acoustic signature; Zircon and Kalibr missile launch tubes.",
+       "specs_en_he": "הנעה גרעינית; חתימה אקוסטית נמוכה; צינורות שיגור לטילי Zircon ו-Kalibr."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/16/2026/11/Perm-Submarine.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Russian MoD",
+     "photo_credit_he": "תמונה: משרד ההגנה הרוסי",
+     "photo_caption_en": "Yasen-M class submarine during commissioning.",
+     "photo_caption_he": "צוללת מסדרת Yasen-M במהלך טקס הכניסה לשירות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 4 standard items.",
+     "Country focus: Israel A, Ukraine A, India C, Romania C, UK C, Russia D, Italy B, US B."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 4 פריטים סטנדרטיים.",
+     "מיקוד מדינות: ישראל A, אוקראינה A, הודו C, רומניה C, בריטניה C, רוסיה D, איטליה B, ארה״ב B."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor follow-on field trials of Esh-Tech DroneLight laser systems in operational environments.",
+     "Track Saab radar deliveries to Ukraine under the newly signed EUR 450 million contract.",
+     "Observe Indian naval integration of the newly delivered Project 17A stealth frigate Vindhyagiri.",
+     "Evaluate further European armored vehicle framework orders following Romania's Lynx expansion."
+    ],
+    "he": [
+     "עקוב אחר ניסויי שדה עוקבים של מערכות הלייזר DroneLight מבית Esh-Tech בסביבות מבצעיות.",
+     "עקוב אחר אספקות המכ״ם של סאב לאוקראינה במסגרת החוזה החדש בסך 450 מיליון אירו.",
+     "בון את שילוב פריגטת החמקנות Vindhyagiri מפרויקט 17A שנמסרה לאחרונה בצי ההודי.",
+     "הערך הזמנות מסגרת נוספות לרכבי שריון אירופיים בעקבות הרחבת צי ה-Lynx הרומני."
+    ]
+   },
+   "edition_key": "2026-11-30-2100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Giraffe-1X.jpg",
+     "outlet": "Army Technology",
+     "caption_en": "Saab Giraffe 1X radar system deployed.",
+     "caption_he": "מערכת המכ״ם Giraffe 1X של סאב בפעילות.",
+     "credit_en": "Photo: Saab",
+     "credit_he": "תמונה: סאב",
+     "local_src": "img/2026-11-30-2100/A2.jpg"
+    }
+   }
+  },
   "2026-11-30-2000": {
    "date": "2026-11-30",
    "slot": "2000",
