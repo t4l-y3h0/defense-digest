@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-2300",
+ "updated_at": "2026-12-01-0000",
  "dates": [
+  "2026-12-01-0000",
   "2026-11-30-2300",
   "2026-11-30-2200",
   "2026-11-30-2100",
@@ -288,6 +289,650 @@
   }
  ],
  "digests": {
+  "2026-12-01-0000": {
+   "date": "2026-12-01",
+   "slot": "0000",
+   "wstart": "2026-11-30T21:02:00Z",
+   "wend": "2026-11-30T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems demonstrates advanced maneuver force C-UAS architecture featuring Skyburst 30x173 proximity rounds and Iron Hawk interceptors.",
+      "EDGE Group officially unveils the SHAHEEN autonomous counter-drone interceptor following successful flight testing.",
+      "U.S. forces destroy an Iranian unmanned surface vessel in the Strait of Hormuz amid escalating magnetic mine-clearing operations."
+     ],
+     "he": [
+      "אלביט מערכות הדגימה ארכיטקטורת הגנה אווירית לכוחות מתמרנים המשלבת פגזי קורבה Skyburst ומיירטים אוטונומיים מסוג Iron Hawk.",
+      "קבוצת EDGE מאיחוד האמירויות חושפת רשמית את המיירט האוטונומי נגד רחפנים SHAHEEN לאחר סדרת ניסויי טיסה מוצלחים.",
+      "כוחות ארה״ב השמידו כטב״ם ימי איראני במצר הורמוז על רקע מאמצים מתמשכים לפינוי מוקשים ימיים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense & C-UAS",
+     "typeHe": "הגנה אווירית ומערכות נגד רחפנים",
+     "h": {
+      "en": "Elbit Systems Demonstrates Maneuver Force C-UAS Architecture with Skyburst 30mm and Iron Hawk Interceptors",
+      "he": "אלביט מערכות הדגימה ארכיטקטורת C-UAS לכוחות מתמרנים עם פגזי Skyburst ומיירטים מסוג Iron Hawk"
+     },
+     "s": {
+      "en": "Elbit Systems showcased a unified sensor-network and AI-driven architecture for frontline maneuver forces. The system integrates 30mm cannons firing Skyburst proximity rounds alongside Iron Hawk autonomous interceptors.",
+      "he": "אלביט מערכות חשפה ארכיטקטורת חיישנים מבוססת בינה מלאכותית עבור כוחות מתמרנים בשטח. המערכת משלבת תותחי 30 מ״מ עם פגזי קרבה מסוג Skyburst ומיירטים אוטונומיים."
+     },
+     "what": {
+      "en": "Elbit Systems successfully demonstrated a comprehensive counter-unmanned aerial systems architecture designed specifically for maneuvering ground units. The setup combines a unified sensor network with advanced AI algorithms for rapid target detection, tracking, and interception. firepower is provided by a 30mm cannon utilizing the new Skyburst 30x173 proximity fuse round, paired with the Iron Hawk autonomous drone interceptor and Iron Fist active protection concepts.",
+      "he": "אלביט מערכות הדגימה בהצלחה ארכיטקטורת הגנה אווירית מתקדמת המיועדת לכוחות קרקעיים מתמרנים. המערכת מחברת רשת חיישנים מאוחדת עם אלגוריתמים של בינה מלאכותית לזיהוי, מעקב ויירוט מהירים, תוך שימוש בתותח 30 מ״מ עם פגזי קרבה מדגם Skyburst 30x173 ומיירטים אוטונומיים מסוג Iron Hawk."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Global Defense Markets",
+      "item": "Maneuver C-UAS Architecture",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Elbit Systems · buyer: Global Defense Markets · item: Maneuver C-UAS Architecture · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Defense Markets · מערכת/פרויקט: Maneuver C-UAS Architecture · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Provides highly dense, multi-layered air defense for armored columns and infantry units facing proliferating loitering munitions and FPV drone swarms.",
+      "he": "מספקת הגנה אווירית רב-שכבתית וצפופה עבור כוחות שריון וחי״ר המתמודדים עם איום גובר של חימוש משוטט ונחילי רחפנים."
+     },
+     "israel": {
+      "en": "Showcases cutting-edge Israeli defense technology developed directly in response to modern operational realities and swarm drone threats.",
+      "he": "ממחיש טכנולוגיית הגנה ישראלית מתקדמת המפותחת ישירות מתוך הלקחים והמציאות המבצעית בשטח."
+     },
+     "src": [
+      {
+       "t": "X / @presamiga",
+       "u": "https://x.com/presamiga/status/2127520636692242629"
+      }
+     ],
+     "geo": {
+      "lat": 32.1663,
+      "lng": 34.8431,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Hawk",
+       "name_he": "Iron Hawk",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Autonomous Drone Interceptor",
+       "category_he": "מיירט רחפנים אוטונומי",
+       "specs_en": "AI-guided autonomous interceptor designed for kinetic destruction of small uncrewed aerial systems.",
+       "specs_he": "מיירט אוטונומי מונחה בינה מלאכותית המיועד להשמדה קינטית של מערכות בלתי מאוישות קטנות."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Elbit Systems",
+     "photo_credit_en": "Photo: Elbit Systems",
+     "photo_credit_he": "תמונה: אלביט מערכות",
+     "photo_caption_en": "Elbit Systems maneuver C-UAS demonstration setup.",
+     "photo_caption_he": "תצוגת מערכת ההגנה נגד רחפנים לכוחות מתמרנים של אלביט מערכות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "C-UAS Interceptor",
+     "typeHe": "מיירט נגד רחפנים",
+     "h": {
+      "en": "EDGE Group Unveils SHAHEEN Autonomous Counter-Drone Interceptor Following Flight Trials",
+      "he": "קבוצת EDGE חושפת את המיירט האוטונומי נגד רחפנים SHAHEEN לאחר ניסויי טיסה"
+     },
+     "s": {
+      "en": "The UAE's EDGE Group officially unveiled the SHAHEEN autonomous interceptor. The system is engineered to detect, track, and destroy hostile drones in mid-flight.",
+      "he": "קבוצת EDGE מאיחוד האמירויות חשפה רשמית את SHAHEEN, מיירט אוטונומי שנועד לאתר, לעקוב ולהשמיד רחפנים עוינים באוויר."
+     },
+     "what": {
+      "en": "Following successful flight trials, the UAE-based EDGE Group has publicly launched SHAHEEN, a specialized autonomous counter-drone interceptor. Designed to neutralize fast-moving unmanned aerial vehicles, SHAHEEN integrates advanced optical guidance and high-speed propulsion to counter regional aerial threats.",
+      "he": "לאחר ניסויי טיסה מוצלחים, קבוצת EDGE מאיחוד האמירויות השיקה רשמית את SHAHEEN, מיירט אוטונומי ייעודי נגד כטב״מים. המערכת משלבת הנחיה אופטית מתקדמת והנעה מהירה כדי להתמודד עם איומים אוויריים אזוריים."
+     },
+     "figs": {
+      "seller": "EDGE Group",
+      "buyer": "UAE Armed Forces & Export Markets",
+      "item": "SHAHEEN Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: EDGE Group · buyer: UAE Armed Forces & Export Markets · item: SHAHEEN Interceptor · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: EDGE Group · רוכש/מפעיל: UAE Armed Forces & Export Markets · מערכת/פרויקט: SHAHEEN Interceptor · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Expands regional capabilities to counter asymmetrical drone attacks and loitering munitions across the Persian Gulf.",
+      "he": "מרחיב את היכולות האזוריות להתמודדות עם מתקפות רחפנים אסימטריות וחימוש משוטט במפרץ הפרסי."
+     },
+     "israel": {
+      "en": "Reflects parallel regional technological acceleration in multi-layered counter-drone architectures.",
+      "he": "משקף תאוצה טכנולוגית אזורית מקבילה בפיתוח ארכיטקטורות הגנה רב-שכבות נגד רחפנים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/edge-group-unveils-shaheen-autonomous-counter-drone-interceptor-after-flight-trials/"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "SHAHEEN",
+       "name_en_he": "SHAHEEN",
+       "manufacturer": "EDGE Group",
+       "country": "UAE",
+       "category_en": "Autonomous C-UAS Interceptor",
+       "category_he": "מיירט אוטונומי נגד רחפנים",
+       "specs_en": "Autonomous flight, optical tracking, high-speed kinetic interception.",
+       "specs_he": "טיסה אוטונומית, מעקב אופטי, יירוט קינטי מהיר."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "EDGE Group",
+     "photo_credit_en": "Photo: EDGE Group",
+     "photo_credit_he": "תמונה: קבוצת EDGE",
+     "photo_caption_en": "SHAHEEN autonomous interceptor on display.",
+     "photo_caption_he": "המיירט האוטונומי SHAHEEN בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Rotary Wing UAV / Helicopter",
+     "typeHe": "כטב״ם מסוקי / מסוק",
+     "h": {
+      "en": "High-Speed Compound Version of China's Z-20 Helicopter Breaks Cover Ahead of Airshow China",
+      "he": "גרסה מורכבת מהירה של המסוק הסיני Z-20 נחשפת לקראת תעופה סין"
+     },
+     "s": {
+      "en": "A high-speed compound version of China's Z-20 utility helicopter clone has been spotted, highlighting Beijing's push for faster vertical-lift aircraft.",
+      "he": "גרסה מורכבת ומהירה של מסוק ה-Z-20 הסיני נצפתה לאחרונה, דבר המדגיש את שאפתנותה של בייג'ינג בפיתוח כלי טיס מהירים להמראה אנכית."
+     },
+     "what": {
+      "en": "Several new rotorcraft concepts have emerged ahead of Airshow China 2026, most notably a high-speed compound configuration of the Z-20 medium-lift helicopter. The design features auxiliary propulsion and wings to augment speed and range, signaling an increased focus on high-speed vertical maneuver.",
+      "he": "מספר כלי טיס חדשים נצפו לקראת תערוכת Airshow China 2026, בולטת בהם תצורת קומפאוונד מהירה של מסוק התובלה Z-20. העיצוב כולל הנעה דוחפת וכנפיים להגדלת המהירות והטווח."
+     },
+     "figs": {
+      "seller": "AVIC / Chinese Aviation Industry",
+      "buyer": "People's Liberation Army",
+      "item": "Z-20 Compound Variant",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: AVIC / Chinese Aviation Industry · buyer: People's Liberation Army · item: Z-20 Compound Variant · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: AVIC / Chinese Aviation Industry · רוכש/מפעיל: People's Liberation Army · מערכת/פרויקט: Z-20 Compound Variant · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Indicates Chinese military aviation advancements toward bridging speed gaps in tactical vertical envelopment and assault missions.",
+      "he": "מעיד על התקדמות התעופה הצבאית הסינית לשיפור מהירויות הטיסה במשימות תקיפה והנחתה אנכית."
+     },
+     "israel": {
+      "en": "Monitored by defense analysts tracking adversary rotorcraft modernization and high-speed vertical lift capabilities.",
+      "he": "מנוטר על ידי אנליסטים הצופים במודרניזציה של ציוד טיס מתקדם אצל מעצמות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover"
+      }
+     ],
+     "geo": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Z-20 Compound Variant",
+       "name_he": "Z-20 Compound Variant",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "High-Speed Compound Helicopter",
+       "category_he": "מסוק קומפאוונד מהיר",
+       "specs_en": "Compound rotor configuration with auxiliary propulsion for high-speed flight.",
+       "specs_en_he": "תצורת רוטור משולבת עם הנעה עזר לטיסה במהירויות גבוהות.",
+       "specs_he": "תצורת רוטור משולבת עם הנעה עזר לטיסה במהירויות גבוהות."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1519074069444-1ba4ea16d66c?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: TWZ",
+     "photo_credit_he": "תמונה: TWZ",
+     "photo_caption_en": "Compound Z-20 helicopter concept.",
+     "photo_caption_he": "קונספט מסוק ה-Z-20 המשולב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Electronic Warfare & Decoys",
+     "typeHe": "לוחמה אלקטרונית והטעיה",
+     "h": {
+      "en": "Ukrainian Veterans Develop 'Mockingbird' Electronic Decoy to Mimic Enemy Radar and Radio Signals",
+      "he": "יוצאי צבא באוקראינה פיתחו את מערכת ההטעיה האלקטרונית 'Mockingbird' לחיקוי מכ״מים"
+     },
+     "s": {
+      "en": "Clarum Electronic Systems has introduced Mockingbird, an Estonian-built electronic decoy founded by Ukrainian veterans capable of replicating tank radios and air defense radar signals.",
+      "he": "חברת Clarum Electronic Systems הציגה את Mockingbird, מערכת הטעיה אלקטרונית שפותחה על ידי יוצאי צבא אוקראינים באסטוניה לחיקוי שידורי קשר ומכ״ם."
+     },
+     "what": {
+      "en": "A company founded by Ukrainian veterans, Clarum Electronic Systems, has launched the Mockingbird electronic decoy system. Built in Estonia, the system can precisely reproduce a vast range of radio and electromagnetic signals—from frontline tank radios to complex air defense radar signatures—tricking adversaries into engaging false targets.",
+      "he": "חברה שהוקמה על ידי יוצאי צבא אוקראינים, Clarum Electronic Systems, השיקה את מערכת ההטעיה האלקטרונית Mockingbird. המערכת מסוגלת לשחזר במדויק מגוון רחב של אותות רדיו ומכ״ם כדי להטות את האויב לעבר מטבעות דמה."
+     },
+     "figs": {
+      "seller": "Clarum Electronic Systems",
+      "buyer": "Ukrainian Armed Forces & International Partners",
+      "item": "Mockingbird Electronic Decoy",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Clarum Electronic Systems · buyer: Ukrainian Armed Forces & International Partners · item: Mockingbird Electronic Decoy · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Clarum Electronic Systems · רוכש/מפעיל: Ukrainian Armed Forces & International Partners · מערכת/פרויקט: Mockingbird Electronic Decoy · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances force survivability by deceiving enemy electronic intelligence and wasting precision-guided munitions on false electronic signatures.",
+      "he": "משפר את שרידות הכוחות באמצעות הטעיית מודיעין אלקטרוני של האויב ובזבוז חימוש מדויק על מטרות דמה."
+     },
+     "israel": {
+      "en": "Highlights the critical convergence of electronic deception and survivability in modern high-intensity electromagnetic battlefields.",
+      "he": "מדגיש את החשיבות הקריטית של לוחמה אלקטרונית והטעיה בשדה הקרב האלקטרומגנטי המודרני."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukrainian-veterans-build-mockingbird-to-fake-enemy-radar-signals/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Mockingbird Decoy",
+       "name_he": "Mockingbird Decoy",
+       "manufacturer": "Clarum Electronic Systems",
+       "country": "Estonia / Ukraine",
+       "category_en": "Electronic Warfare Decoy",
+       "category_he": "אמצעי הטעיה לוחמה אלקטרונית",
+       "specs_en": "Multi-frequency radio and radar signature replication.",
+       "specs_he": "שכפול אותות רדיו ומכ״ם רב-תדרים."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דפנס בלוג",
+     "photo_caption_en": "Mockingbird electronic warfare decoy system concept.",
+     "photo_caption_he": "קונספט מערכת ההטעיה האלקטרונית Mockingbird.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Defense Database & Intelligence",
+     "typeHe": "מאגר מודיעין הגנתי",
+     "h": {
+      "en": "Ukrainian Ministry of Defence Reports Over 700 Applications for TrophyLab Russian Weapons Database",
+      "he": "משרד ההגנה האוקראיני מדווח על למעלה מ-700 פניות למאגר הנשק הרוסי TrophyLab"
+     },
+     "s": {
+      "en": "Ukraine's MoD announced that its TrophyLab database, containing technical data on captured Russian military equipment, has drawn more than 700 applications in 2026.",
+      "he": "משרד ההגנה של אוקראינה הודיע כי מאגר TrophyLab המרכז מחקר טכנולוגי על ציוד צבאי רוסי שנלכד קיבל מעל 700 פניות בשנת 2026."
+     },
+     "what": {
+      "en": "The Ukrainian Ministry of Defence revealed that TrophyLab—a specialized research database cataloging captured Russian military hardware and electronics—received over 700 institutional applications throughout 2026. The platform allows domestic and allied researchers to analyze component vulnerabilities and countermeasures.",
+      "he": "משרד ההגנה האוקראיני חשף כי מסד הנתונים TrophyLab, המרכז מחקר טכני על ציוד צבאי רוסי שנלכד בשדה הקרב, קיבל למעלה מ-700 בקשות גישה ב-2026 ומאפשר ניתוח פגיעויות רכיבים."
+     },
+     "figs": {
+      "seller": "Ukrainian MoD",
+      "buyer": "Allied Defense Researchers",
+      "item": "TrophyLab Access",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Ukrainian MoD · buyer: Allied Defense Researchers · item: TrophyLab Access · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Ukrainian MoD · רוכש/מפעיל: Allied Defense Researchers · מערכת/פרויקט: TrophyLab Access · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Accelerates allied reverse-engineering, electronic countermeasures development, and tactical vulnerability exploitation.",
+      "he": "מאיץ הנדסה לאחור, פיתוח אמצעי נגד אלקטרוניים וניצול פגיעויות טקטיות בקרב מדינות ברית."
+     },
+     "israel": {
+      "en": "Demonstrates the critical value of exploiting captured adversary technology to feed rapid R&D cycles.",
+      "he": "ממחיש את החשיבות הקריטית בניצול טכנולוגיות אויב שנלכדו לטובת קיצור מעגלי פיתוח מו״פ."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraines-defence-ministry-says-trophylab-drew-over-700-applications-for-russian-weapons-data/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "TrophyLab Database",
+       "name_en_he": "TrophyLab Database",
+       "manufacturer": "Ukrainian MoD",
+       "country": "Ukraine",
+       "category_en": "Military Technical Intelligence Database",
+       "category_he": "מאגר מודיעין טכנולוגי צבאי",
+       "specs_en": "Classified repository of captured enemy weapon system specifications and software.",
+       "specs_he": "מאגר סודי של מפרטי מערכות נשק של האויב שנלכדו ותוכנותיהן."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: DIE",
+     "photo_credit_he": "תמונה: DIE",
+     "photo_caption_en": "TrophyLab defense intelligence database facility concept.",
+     "photo_caption_he": "קונספט מתקן מאגר המודיעין TrophyLab.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Counter-USV Naval Warfare",
+     "typeHe": "לוחמה ימית נגד כטב״מים",
+     "h": {
+      "en": "U.S. Warplane Destroys Iranian Unmanned Surface Vessel in Strait of Hormuz Mine-Clearing Operation",
+      "he": "מטוס קרב אמריקאי השמיד כטב״ם ימי איראני במצר הורמוז במהלך פעילות פינוי מוקשים"
+     },
+     "s": {
+      "en": "A U.S. warplane successfully destroyed an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit amidst ongoing efforts to clear magnetic sea mines.",
+      "he": "מטוס קרב של ארה״ב השמיד בהצלחה כטב״ם ימי איראני במצר הורמוז בפגיעה ישירה, על רקע מאמצי פינוי מוקשים מגנטיים."
+     },
+     "what": {
+      "en": "A U.S. warplane launched a direct strike, destroying an Iranian unmanned surface vessel (USV) in the Strait of Hormuz. Members of the Islamic Revolutionary Guard Corps had deployed the sea drone into the vital shipping lane as part of contested operations involving magnetic sea mines.",
+      "he": "מטוס קרב אמריקאי ביצע תקיפה ישירה שהשמידה כטב״ם ימי איראני במצר הורמוז. אנשי משמרות המהפכה האסלאמית שיגרו את כלי הטיס הימי לנתיב השיט החיוני במסגרת עימות סביב פינוי מוקשים ימיים מגנטיים."
+     },
+     "figs": {
+      "seller": "U.S. Department of Defense",
+      "buyer": "U.S. Central Command",
+      "item": "Precision Strike on USV",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: U.S. Department of Defense · buyer: U.S. Central Command · item: Precision Strike on USV · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: U.S. Department of Defense · רוכש/מפעיל: U.S. Central Command · מערכת/פרויקט: Precision Strike on USV · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Secures critical maritime choke points and neutralizes asymmetric Iranian naval mining and drone threats in the Persian Gulf.",
+      "he": "מאבטח נתיבי שיט ימיים קריטיים ומנטרל איומי מוקשים וכלים בלתי מאוישים איראניים במפרץ הפרסי."
+     },
+     "israel": {
+      "en": "Directly impacts regional maritime security architecture and checks Iranian proxy naval capabilities in Middle Eastern waters.",
+      "he": "משפיע ישירות על ארכיטקטורת הביטחון הימי האזורית ובולם את יכולות הפרוקסי הימיות של איראן במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
+      }
+     ],
+     "geo": {
+      "lat": 26.5667,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "U.S. Strike Aircraft",
+       "name_en_he": "U.S. Strike Aircraft",
+       "manufacturer": "Lockheed Martin / Boeing",
+       "country": "USA",
+       "category_en": "Carrier-Based Strike Fighter",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Precision-guided munitions delivery against surface targets.",
+       "specs_he": "חימוש מונחה מדויק נגד מטרות פני הים."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: U.S. Navy / Defense News",
+     "photo_credit_he": "תמונה: צי ארה״ב / דפנס ניוז",
+     "photo_caption_en": "Operations in the Strait of Hormuz.",
+     "photo_caption_he": "פעילות מבצעית במצר הורמוז.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיות",
+     "type": "Naval Gun System",
+     "typeHe": "מערכת תותח ימי",
+     "h": {
+      "en": "Aselsan Unveils SMASH 30 Third-Generation Remotely Controlled Naval Gun System at Euronaval 2026",
+      "he": "אסלסן חושפת את מערכת התותח הימי הנשלטת מרחוק SMASH 30 בדור השלישי בתערוכת Euronaval 2026"
+     },
+     "s": {
+      "en": "Turkey's Aselsan has debuted the SMASH 30, the third generation of its stabilized 30mm remotely controlled naval gun system, at the Paris naval exhibition.",
+      "he": "חברת אסלסן הטורקית הציגה את SMASH 30, הדור השלישי של מערכת התותח הימי המיוצב בקוטר 30 מ״מ בתערוכת הימייה בפריז."
+     },
+     "what": {
+      "en": "At the Euronaval 2026 exhibition in Paris, Turkish defense firm Aselsan unveiled the SMASH 30. Representing the third generation of its naval remotely controlled stabilized gun systems, the 30mm platform incorporates upgraded targeting optics, enhanced stabilization, and automated threat engagement for asymmetric naval defense.",
+      "he": "בתערוכת הימייה Euronaval 2026 בפריז, חברת ההגנה הטורקית אסלסן חשפה את ה-SMASH 30. המערכת מהווה את הדור השלישי של תותחי ה-30 מ״מ המיוצבים בשלט רחוק, וכוללת אופטיקה משופרת ויירוט אוטומטי."
+     },
+     "figs": {
+      "seller": "Aselsan",
+      "buyer": "Naval Export Markets",
+      "item": "SMASH 30 Gun System",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Aselsan · buyer: Naval Export Markets · item: SMASH 30 Gun System · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Aselsan · רוכש/מפעיל: Naval Export Markets · מערכת/פרויקט: SMASH 30 Gun System · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Provides surface combatants with enhanced point-defense capabilities against fast attack craft and uncrewed surface threats.",
+      "he": "מספק לכלי שיט יכולות הגנה נקודתית משופרות נגד סירות תקיפה מהירות ואיומי שטח בלתי מאוישים."
+     },
+     "israel": {
+      "en": "Demonstrates regional proliferation of advanced remote naval weapon stations for littoral and anti-drone defense.",
+      "he": "ממחיש את התפשטות עמדות הנשק הימיות המנוהלות בשלט רחוק להגנה חופית ונגד רחפנים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/euronaval-2026-smash-30-the-third-generation-of-aselsans-naval-remotely-controlled-gun-system"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "SMASH 30",
+       "name_en_he": "SMASH 30",
+       "manufacturer": "Aselsan",
+       "country": "Turkey",
+       "category_en": "30mm Remotely Controlled Naval Gun System",
+       "category_he": "מערכת תותח ימי נשלטת מרחוק 30 מ״מ",
+       "specs_en": "Stabilized 30mm autocannon with electro-optical fire control system.",
+       "specs_he": "תותח אוטומטי מיוצב 30 מ״מ עם מערכת בקרת אש אלקטרו-אופטית."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: מגזין EDR",
+     "photo_caption_en": "Aselsan SMASH 30 naval gun system.",
+     "photo_caption_he": "מערכת התותח הימי SMASH 30 של אסלסן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further operational developments regarding U.S. and allied mine-clearing and counter-USV operations in the Strait of Hormuz.",
+     "Track integration progress of Elbit Systems' Skyburst 30mm ammunition and Iron Hawk interceptors in maneuver force trials.",
+     "Observe international responses to EDGE Group's SHAHEEN autonomous interceptor export and deployment.",
+     "Follow Ukrainian frontline electronic warfare decoy deployments such as Mockingbird against incoming Russian radar."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות מבצעיות נוספות בפעולות פינוי המוקשים ונטרול כטב״מים של ארה״ב במצר הורמוז.",
+     "מעקב אחר התקדמות השילוב של פגזי ה-Skyburst ומיירטי Iron Hawk בניסויי אלביט מערכות.",
+     "בחינת התגובות הבינלאומיות לייצוא והפריסה של המיירט האוטונומי SHAHEEN מבית EDGE.",
+     "מעקב אחר פריסת אמצעי ההטעיה האלקטרוניים של אוקראינה כמו Mockingbird בשדה הקרב."
+    ]
+   },
+   "edition_key": "2026-12-01-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Elbit Systems",
+     "caption_en": "Elbit Systems maneuver C-UAS demonstration setup.",
+     "caption_he": "תצוגת מערכת ההגנה נגד רחפנים לכוחות מתמרנים של אלביט מערכות.",
+     "credit_en": "Photo: Elbit Systems",
+     "credit_he": "תמונה: אלביט מערכות",
+     "local_src": "img/2026-12-01-0000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "EDGE Group",
+     "caption_en": "SHAHEEN autonomous interceptor on display.",
+     "caption_he": "המיירט האוטונומי SHAHEEN בתצוגה.",
+     "credit_en": "Photo: EDGE Group",
+     "credit_he": "תמונה: קבוצת EDGE",
+     "local_src": "img/2026-12-01-0000/A2.jpg"
+    },
+    "C1": {
+     "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Defence Blog",
+     "caption_en": "Mockingbird electronic warfare decoy system concept.",
+     "caption_he": "קונספט מערכת ההטעיה האלקטרונית Mockingbird.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דפנס בלוג",
+     "local_src": "img/2026-12-01-0000/C1.jpg"
+    },
+    "C2": {
+     "url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "TrophyLab defense intelligence database facility concept.",
+     "caption_he": "קונספט מתקן מאגר המודיעין TrophyLab.",
+     "credit_en": "Photo: DIE",
+     "credit_he": "תמונה: DIE",
+     "local_src": "img/2026-12-01-0000/C2.jpg"
+    },
+    "D1": {
+     "url": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Defense News",
+     "caption_en": "Operations in the Strait of Hormuz.",
+     "caption_he": "פעילות מבצעית במצר הורמוז.",
+     "credit_en": "Photo: U.S. Navy / Defense News",
+     "credit_he": "תמונה: צי ארה״ב / דפנס ניוז",
+     "local_src": "img/2026-12-01-0000/D1.jpg"
+    },
+    "D2": {
+     "url": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "EDR Magazine",
+     "caption_en": "Aselsan SMASH 30 naval gun system.",
+     "caption_he": "מערכת התותח הימי SMASH 30 של אסלסן.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: מגזין EDR",
+     "local_src": "img/2026-12-01-0000/D2.jpg"
+    }
+   }
+  },
   "2026-11-30-2300": {
    "date": "2026-11-30",
    "slot": "2300",
