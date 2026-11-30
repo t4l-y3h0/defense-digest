@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-0600",
+ "updated_at": "2026-11-30-1130",
  "dates": [
+  "2026-11-30-1130",
   "2026-11-30-0600",
   "2026-11-30-0500",
   "2026-11-30-0100",
@@ -279,6 +280,639 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-1130": {
+   "date": "2026-11-30",
+   "slot": "1130",
+   "wstart": "2026-11-30T04:10:00Z",
+   "wend": "2026-11-30T09:53:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF forces successfully intercept and foil an advanced aerial weapons smuggling attempt utilizing a balloon launched across the border from Egypt near the Dead Sea.",
+      "Quantum WIY Industries sets a new interceptor drone speed record in Ukraine at 527.5 km/h, successfully downing jet-powered Russian attack drones.",
+      "Satellite imagery reveals an unusual low-profile trimaran warship featuring midships VLS cells at Shanghai's Jiangnan Shipyard, pointing to a new Chinese arsenal ship design."
+     ],
+     "he": [
+      "כוחות צה״ל סיכלו בהצלחה ניסיון הברחת נשק מתקדם באמצעות בלון שהופעל ממרחב הגבול המערבי ממצריים לעבר אזור ים המלח.",
+      "חברת Quantum WIY Industries קבעה שיא מהירות חדש באוקראינה לכטב״ם מיירט העומד על 527.5 קמ״ש, והפילה בהצלחה כטב״מי תקיפה רוסיים מונעי סילון.",
+      "צילומי לווין חושפים ספינת מלחמה תלת-גוף (טרימרן) חשאית ונמוכת פרופיל המצוידת בתאי שיגור אנכיים במספנת ג'יאנגנאן בשאנגחאי, המצביעה על קונספט ספינת ארסנל סיני חדש."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense & Border Security",
+     "typeHe": "הגנה אווירית ואבטחת גבולות",
+     "h": {
+      "en": "IDF Troops Intercept Weapon-Laden Balloon Smuggling Operation Across the Dead Sea from Egypt",
+      "He": "כוחות צה״ל סיכלו הברחת אמצעי לחימה באמצעות בלון בגבול מערב-ים המלח",
+      "he": "IDF Troops Intercept Weapon-Laden Balloon Smuggling Operation Across the Dead Sea from Egypt"
+     },
+     "s": {
+      "en": "Security forces intercepted a large payload of smuggled weapons transported via a balloon that drifted over 100 kilometers across the Israeli border from Egypt. The seized cache included a MAG machine gun, six handguns, two Kalashnikovs, five M-16 rifles, magazines, and various weapon parts.",
+      "He": "כוחות הביטחון איתרו וסיכלו הברחת נשק נרחבת באמצעות בלון שחצה מעבר הגבול המערבי ממצריים למרחב ים המלח. בין כלי הנשק שנתפסו היו מקלע מאג, אקדחים, רובי סער מסוג קלשניקוב ו-M-16 ומחסניות.",
+      "he": "Security forces intercepted a large payload of smuggled weapons transported via a balloon that drifted over 100 kilometers across the Israeli border from Egypt. The seized cache included a MAG machine gun, six handguns, two Kalashnikovs, five M-16 rifles, magazines, and various weapon parts."
+     },
+     "what": {
+      "en": "Israeli military forces operating near the Dead Sea tracked and recovered a significant shipment of smuggled weaponry flown across the border suspended from a balloon originating from Egypt. The payload, which traveled over 100 kilometers into Israeli airspace, included a military-grade MAG machine gun, multiple assault rifles including M-16s and Kalashnikovs, handguns, and ammunition components. Troops from the Dead Sea Regional Command quickly secured the site following radar and visual tracking.",
+      "He": "כוחות צה״ל במרחב ים המלח איתרו משלוח נשק גדול שהוברח לשטח מדינת ישראל באמצעות בלון שעשה את דרכו מהגבול המערבי וריחף מעל 100 קילומטרים. הפריטים שנתפסו בשטח כללו מקלע מסוג מאג, שישה אקדחים, שני רובי קלשניקוב, חמישה רובי M-16 ומחסניות רבות.",
+      "he": "Israeli military forces operating near the Dead Sea tracked and recovered a significant shipment of smuggled weaponry flown across the border suspended from a balloon originating from Egypt. The payload, which traveled over 100 kilometers into Israeli airspace, included a military-grade MAG machine gun, multiple assault rifles including M-16s and Kalashnikovs, handguns, and ammunition components. Troops from the Dead Sea Regional Command quickly secured the site following radar and visual tracking."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "IDF",
+      "item": "Border Smuggling Interception",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "buyer: IDF · item: Border Smuggling Interception · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "buyer: IDF · item: Border Smuggling Interception · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Highlights emerging asymmetric aerial smuggling threats along Israel's western border, demonstrating the critical need for comprehensive low-altitude detection sensors against unconventional airborne payloads.",
+      "He": "מדגיש את איומי ההברחה האוויריים האסימטריים המתפתחים לאורך גבולה המערבי של ישראל, ומדגים את הצורך הקריטי במערכי גילוי בגובה נמוך נגד מטענים מוטסים לא שגרתיים.",
+      "he": "Highlights emerging asymmetric aerial smuggling threats along Israel's western border, demonstrating the critical need for comprehensive low-altitude detection sensors against unconventional airborne payloads."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli border defense protocols, forcing security planners to adapt air surveillance networks to detect slow-moving airborne smuggling platforms such as balloons.",
+      "He": "משפיע ישירות על פרוטוקול ההגנה הגבולית של צה״ל, ומחייב את מתכנני הביטחון להתאים את רשתות הפיקוח והגילוי האווירי למטרות איטיות כגון בלונים.",
+      "he": "Directly impacts Israeli border defense protocols, forcing security planners to adapt air surveillance networks to detect slow-moving airborne smuggling platforms such as balloons."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian via X",
+       "u": "https://x.com/manniefabian/status/2127296289897390105"
+      },
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2127290167497019467"
+      }
+     ],
+     "geo": {
+      "lat": 31.5,
+      "lng": 35.4,
+      "label_en": "Dead Sea Region, Israel",
+      "label_he": "מרחב ים המלח, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Low-Altitude Aerial Surveillance Sensors",
+       "name_he": "חיישני מעקב אווירי בגובה נמוך",
+       "manufacturer": "IDF / Israeli Defense Industry",
+       "country": "Israel",
+       "category_en": "Border Air Surveillance",
+       "category_he": "פיקוח אווירי גבולי",
+       "specs_en": "Integrated optical and radar tracking for low-RCS airborne objects.",
+       "specs_he": "מעקב אופטי ומכ״ם משולב לאיתור עצמים מוטסים בעלי חתימת מכ״ם נמוכה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYWq76dWQAAsCLw.jpg",
+     "photo_outlet": "IDF / Mannie Fabian",
+     "photo_credit_en": "Photo: IDF Spokesperson Unit",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "Smuggled weapons recovered by IDF troops after floating across the border from Egypt.",
+     "photo_caption_he": "אמצעי הלחימה המוברחים שאותרו על ידי כוחות צה״ל לאחר שחצו בבלון מגבול מצריים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS Interceptor",
+     "typeHe": "מיירט הגנה אווירית",
+     "h": {
+      "en": "SPYS Interception Drone Sets Speed Record at 527.5 km/h in Ukraine Combat Trials",
+      "He": "הכטב״ם המיירט SPYS קבע שיא מהירות של 527.5 קמ״ש בניסויים מבצעיים באוקראינה",
+      "he": "SPYS Interception Drone Sets Speed Record at 527.5 km/h in Ukraine Combat Trials"
+     },
+     "s": {
+      "en": "Developed by Quantum WIY Industries, the SPYS interceptor drone achieved a top speed of 527.5 km/h during combat trials in Ukraine, successfully engaging and neutralizing multiple Russian jet-powered attack drones.",
+      "He": "הכטב״ם המיירט SPYS שפותח על ידי Quantum WIY Industries הגיע למהירות של 527.5 קמ״ש בניסויים מבצעיים באוקראינה, והשמיד בהצלחה מספר כטב״מי תקיפה רוסיים מונעי סילון.",
+      "he": "Developed by Quantum WIY Industries, the SPYS interceptor drone achieved a top speed of 527.5 km/h during combat trials in Ukraine, successfully engaging and neutralizing multiple Russian jet-powered attack drones."
+     },
+     "what": {
+      "en": "Quantum WIY Industries—a joint venture between Quantum Systems and Ukrainian drone manufacturer WIY Drones—announced that its high-speed SPYS interceptor drone has shattered performance benchmarks in Ukraine. Operating under active combat conditions, the platform reached 527.5 km/h, proving capable of intercepting fast-moving jet-propelled enemy munitions.",
+      "He": "חברת Quantum WIY Industries — מיזם משותף בין Quantum Systems לבין יצרנית המל״טים האוקראינית WIY Drones — דיווחה כי הכטב״ם המיירט SPYS הגיע למהירות מרשימה של 527.5 קמ״ש במהלך ניסויים תחת אש באוקראינה, ויירט בהצלחה כטב״מים רוסיים מתקדמים.",
+      "he": "Quantum WIY Industries—a joint venture between Quantum Systems and Ukrainian drone manufacturer WIY Drones—announced that its high-speed SPYS interceptor drone has shattered performance benchmarks in Ukraine. Operating under active combat conditions, the platform reached 527.5 km/h, proving capable of intercepting fast-moving jet-propelled enemy munitions."
+     },
+     "figs": {
+      "seller": "Quantum WIY Industries",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "SPYS Interceptor Drone",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Quantum WIY Industries · buyer: Ukrainian Armed Forces · item: SPYS Interceptor Drone · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "seller: Quantum WIY Industries · buyer: Ukrainian Armed Forces · item: SPYS Interceptor Drone · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Establishes a new benchmark for low-cost kinetic interception of high-speed jet-powered loitering munitions, shifting the economics of air defense.",
+      "He": "קובע אמת מידה חדשה ליירוט קינטי בעלות נמוכה של חימושים שוטטים מונעי סילון מהירים, ומשנה את הכלכלה של הגנה אווירית.",
+      "he": "Establishes a new benchmark for low-cost kinetic interception of high-speed jet-powered loitering munitions, shifting the economics of air defense."
+     },
+     "israel": {
+      "en": "Offers valuable C-UAS insights for Israeli defense firms developing high-speed interceptors against fast aerial threats.",
+      "He": "מעניק תובנות חשובות בתחום ההגנה מפני כטב״מים עבור חברות ביטחוניות בישראליות המפתחות מיירטים מהירים נגד איומים אוויריים מהירים.",
+      "he": "Offers valuable C-UAS insights for Israeli defense firms developing high-speed interceptors against fast aerial threats."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/5275-km-h-spys-abfangdrohne-stellt-geschwindigkeitsrekord-in-der-ukraine-auf/"
+      }
+     ],
+     "geo": {
+      "lat": 48.3794,
+      "lng": 31.1656,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "SPYS Interceptor",
+       "name_he": "מיירט SPYS",
+       "manufacturer": "Quantum WIY Industries",
+       "country": "Germany / Ukraine",
+       "category_en": "High-Speed C-UAS Interceptor",
+       "category_he": "מיירט הגנה אווירית מהיר",
+       "specs_en": "Max speed: 527.5 km/h; optimized for jet-powered drone defeat.",
+       "specs_he": "מהירות מרבית: 527.5 קמ״ש; מותאם ליירוט כטב״מים מונעי סילון."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/SPYS-Interception-Drone.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Quantum WIY Industries",
+     "photo_credit_he": "תמונה: Quantum WIY Industries",
+     "photo_caption_en": "SPYS high-speed interceptor drone tested in Ukraine.",
+     "photo_caption_he": "הכטב״ם המיירט המהיר SPYS בניסויים באוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Tactical Transport Aircraft",
+     "typeHe": "מטוס תובלה טקטי",
+     "h": {
+      "en": "South Korea Receives First Embraer C-390 Millennium Tactical Transport Aircraft",
+      "He": "דרום קוריאה מקבלת את מטוס התובלה הטקטי הראשון מסוג Embraer C-390 Millennium",
+      "he": "South Korea Receives First Embraer C-390 Millennium Tactical Transport Aircraft"
+     },
+     "s": {
+      "en": "South Korea has taken delivery of its first Embraer C-390 Millennium tactical transport aircraft following a ferry flight from Portugal. The aircraft will bolster the nation's strategic airlift and humanitarian mission capabilities.",
+      "He": "דרום קוריאה קיבלה את מטוס התובלה הטקטי הראשון מסוג Embraer C-390 Millennium לאחר טיסת העברה מפורטוגל. המטוס יחזק את יכולות התובלה האסטרטגית ומשימות החירום של המדינה.",
+      "he": "South Korea has taken delivery of its first Embraer C-390 Millennium tactical transport aircraft following a ferry flight from Portugal. The aircraft will bolster the nation's strategic airlift and humanitarian mission capabilities."
+     },
+     "what": {
+      "en": "The first of three Embraer C-390 Millennium tactical transport aircraft ordered by South Korea has arrived at Seoul Air Base. The aircraft completed a multi-week ferry journey from Alverca, Portugal, featuring stopovers in Oman, India, and the Philippines, marking a major enhancement for Republic of Korea Air Force mobility.",
+      "He": "הראשון מתוך שלושה מטוסי תובלה טקטיים מסוג Embraer C-390 Millennium שהוזמנו על ידי דרום קוריאה הגיע לבסיס האוויר סאול. המטוס השים מסע תובלה מאלברקה שבפורטוגל, עם עצירות ביניים בעומאן, בהודו ובפיליפינים.",
+      "he": "The first of three Embraer C-390 Millennium tactical transport aircraft ordered by South Korea has arrived at Seoul Air Base. The aircraft completed a multi-week ferry journey from Alverca, Portugal, featuring stopovers in Oman, India, and the Philippines, marking a major enhancement for Republic of Korea Air Force mobility."
+     },
+     "figs": {
+      "seller": "Embraer",
+      "buyer": "South Korea",
+      "item": "C-390 Millennium Transport Aircraft",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Embraer · buyer: South Korea · item: C-390 Millennium Transport Aircraft · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "seller: Embraer · buyer: South Korea · item: C-390 Millennium Transport Aircraft · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Expands the global footprint of the C-390 platform in the Asia-Pacific region, competing directly with legacy transport aircraft.",
+      "He": "מרחיב את הנוכחות הגלובלית של פלטפורמת C-390 באזור אסיה-הפסיפיק, ומתחרה ישירות במטוסי תובלה ותיקים.",
+      "he": "Expands the global footprint of the C-390 platform in the Asia-Pacific region, competing directly with legacy transport aircraft."
+     },
+     "israel": {
+      "en": "Relevant for military logistics comparisons and multi-role tactical air transport evaluations conducted by defense planners.",
+      "He": "רלוונטי להשוואות לוגיסטיקה צבאית ולהערכות תובלה אווירית טקטיקה המבוצעות על ידי מתכננים ביטחוניים.",
+      "he": "Relevant for military logistics comparisons and multi-role tactical air transport evaluations conducted by defense planners."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/south-korea-receives-its-first-c-390-millennium-aircraft-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 37.4449,
+      "lng": 127.1139,
+      "label_en": "Seoul Air Base, South Korea",
+      "label_he": "בסיס האוויר סאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Embraer C-390 Millennium",
+       "manufacturer": "Embraer",
+       "country": "Brazil",
+       "category_en": "Tactical Transport Aircraft",
+       "category_he": "מטוס תובלה טקטי",
+       "specs_en": "Max payload: 26 tonnes; cruise speed: Mach 0.8; turbofan propulsion.",
+       "specs_he": "מטען מרבי: 26 טון; מהירות שיוט: מאך 0.8; הנעת מנועי טורבו-מניפה."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/C-390-South-Korea.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Embraer",
+     "photo_credit_he": "תמונה: Embraer",
+     "photo_caption_en": "Embraer C-390 Millennium arriving at Seoul Air Base.",
+     "photo_caption_he": "מטוס Embraer C-390 Millennium מגיע לבסיס האוויר סאול.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Hypersonic Missile",
+     "typeHe": "טיל היפר-קולי",
+     "h": {
+      "en": "Ship-Killing ARRW Hypersonic Missile Variant Faces Legislative Scrutiny and Funding Pressure",
+      "He": "גרסת טיל ההיפר-קולי השייטת ARRW נתקלת בביקורת מחוקקים ובלחצי תקציב",
+      "he": "Ship-Killing ARRW Hypersonic Missile Variant Faces Legislative Scrutiny and Funding Pressure"
+     },
+     "s": {
+      "en": "U.S. lawmakers are moving to scale back financial backing for the ship-killing variant of the Air-Launched Rapid Response Weapon (ARRW), raising questions over the future procurement timeline of the hypersonic missile program.",
+      "He": "מחוקקים בארצות הברית מקדמים צעדים לצמצום התמיכה הפיננסית בגרסת נשקי החוף והספינות של טיל ה-ARRW ההיפר-קולי, דבר שמעלה סימני שאלה סביב לוח הזמנים של התוכנית.",
+      "he": "U.S. lawmakers are moving to scale back financial backing for the ship-killing variant of the Air-Launched Rapid Response Weapon (ARRW), raising questions over the future procurement timeline of the hypersonic missile program."
+     },
+     "what": {
+      "en": "Congressional committees are expressing reservations regarding full operational support and continued funding allocations for the anti-ship variant of Lockheed Martin's AGM-183A ARRW hypersonic missile. Lawmakers are concurrently scaling back funding for emerging air-launched ballistic missile concepts as priorities shift toward scalable production.",
+      "He": "ועדות הקונגרס מביעות ספקות לגבי התמיכה התפעולית המלאה והמשך הקצאות התקציב עבור גרסת ההשמדה הימית של טיל ה-ARRW מסוג AGM-183A מבית לוקהיד מרטין, על רקע דיונים על קצב הייצור.",
+      "he": "Congressional committees are expressing reservations regarding full operational support and continued funding allocations for the anti-ship variant of Lockheed Martin's AGM-183A ARRW hypersonic missile. Lawmakers are concurrently scaling back funding for emerging air-launched ballistic missile concepts as priorities shift toward scalable production."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Air Force",
+      "item": "AGM-183A ARRW Variant",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Lockheed Martin · buyer: U.S. Air Force · item: AGM-183A ARRW Variant · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "seller: Lockheed Martin · buyer: U.S. Air Force · item: AGM-183A ARRW Variant · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Reflects broader U.S. defense budget debates over balancing advanced hypersonic developmental programs with immediate mass munitions production.",
+      "He": "משקף את הדיונים הרחבים בתקציב הביטחון האמריקאי סביב איזון בין פיתוח מערכות היפר-קוליות מתקדמות לבין ייצור המוני של חימושים קיימים.",
+      "he": "Reflects broader U.S. defense budget debates over balancing advanced hypersonic developmental programs with immediate mass munitions production."
+     },
+     "israel": {
+      "en": "Provides strategic insights into U.S. hypersonic strike procurement trends relevant to regional deterrence planning.",
+      "He": "מספק תובנות אסטרטגיות על מגמות הרכש של חימוש היפר-קולי אמריקאי הרלוונטי לתכנון הרתעה אזורית.",
+      "he": "Provides strategic insights into U.S. hypersonic strike procurement trends relevant to regional deterrence planning."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "AGM-183A ARRW",
+       "name_he": "AGM-183A ARRW",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Air-Launched Hypersonic Missile",
+       "category_he": "טיל היפר-קולי משוגר אוויר",
+       "specs_en": "Boost-glide hypersonic weapon; speed > Mach 5.",
+       "specs_en_he": "נשק היפר-קולי בדחיפה-גלישה; מהירות מעל מאך 5."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/ARRW-Hypersonic-Missile.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי",
+     "photo_caption_en": "AGM-183A ARRW test launch configuration.",
+     "photo_caption_he": "תצורת ניסוי שיגור של טיל ה-ARRW מסוג AGM-183A.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Arsenal Ship / Trimaran Warship",
+     "typeHe": "ספינת ארסנל / ספינת מלחמה תלת-גוף",
+     "h": {
+      "en": "Satellite Imagery Reveals Novel Low-Profile Trimaran Warship with VLS Cells at Shanghai Shipyard",
+      "He": "צילומי לווין חושפים ספינת מלחמה תלת-גוף חשאית המצוידת בתאי שיגור אנכיים במספנה בשאנגחאי",
+      "he": "Satellite Imagery Reveals Novel Low-Profile Trimaran Warship with VLS Cells at Shanghai Shipyard"
+     },
+     "s": {
+      "en": "Recent commercial satellite imagery has exposed an unusual low-profile trimaran warship under construction at Shanghai's Jiangnan Shipyard. The vessel features midships vertical launch system (VLS) cells and minimal superstructure, indicating a new Chinese arsenal ship concept.",
+      "He": "צילומי לווין מסחריים חשפו ספינת מלחמה תלת-גוף (טרימרן) חשאית ונמוכת פרופיל הנבנית במספנת ג'יאנגנאן בשאנגחאי. הספינה כוללת תאי שיגור אנכיים (VLS) במרכזה ומבנה עילי מינימלי, ומעידה על קונספט ספינת ארסנל סיני חדש.",
+      "he": "Recent commercial satellite imagery has exposed an unusual low-profile trimaran warship under construction at Shanghai's Jiangnan Shipyard. The vessel features midships vertical launch system (VLS) cells and minimal superstructure, indicating a new Chinese arsenal ship concept."
+     },
+     "what": {
+      "en": "Naval analysts have identified a radical new warship design emerging from Jiangnan Shipyard in Shanghai. Captured via satellite, the vessel exhibits a trimaran hull form optimized for low radar cross-section, complemented by integrated midships vertical launch cells and an exceptionally sparse superstructure. Experts assess the vessel as an experimental arsenal ship tailored for heavy missile strike capacity in littoral or open-ocean engagements.",
+      "He": "מומחי ימיות זיהו עיצוב מהפכני של ספינת מלחמה המופיע במספנת ג'יאנגנאן בשאנגחאי. הצילומים מראים תצורת גוף טרימרן המותאמת להקטנת חתימת מכ״ם, בשילוב תאי שיגור אנכיים מרכזיים ומבנה עילי מינימליסטי במיוחד, המרמז על פלטפורמת תקיפת טילים כבדה.",
+      "he": "Naval analysts have identified a radical new warship design emerging from Jiangnan Shipyard in Shanghai. Captured via satellite, the vessel exhibits a trimaran hull form optimized for low radar cross-section, complemented by integrated midships vertical launch cells and an exceptionally sparse superstructure. Experts assess the vessel as an experimental arsenal ship tailored for heavy missile strike capacity in littoral or open-ocean engagements."
+     },
+     "figs": {
+      "seller": "Jiangnan Shipyard",
+      "buyer": "People's Liberation Army Navy",
+      "item": "Trimaran Arsenal Ship Prototype",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Jiangnan Shipyard · buyer: People's Liberation Army Navy · item: Trimaran Arsenal Ship Prototype · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "seller: Jiangnan Shipyard · buyer: People's Liberation Army Navy · item: Trimaran Arsenal Ship Prototype · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Demonstrates rapid Chinese naval innovation in non-traditional hull forms and heavy distributed lethality concepts.",
+      "He": "מציג חדשנות ימית סינית מהירה בצורות גוף בלתי מסורתיות וקונספטים של קטלניות מבוזרת כבדה.",
+      "he": "Demonstrates rapid Chinese naval innovation in non-traditional hull forms and heavy distributed lethality concepts."
+     },
+     "israel": {
+      "en": "Provides global naval intelligence regarding stealthy multi-hull missile platforms operating in denied maritime environments.",
+      "He": "מספק מודיעין ימי גלובלי בנוגע לפלטפורמות טילים רב-גופי חשאיות הפועלות בסביבות ימיות מאותגרות.",
+      "he": "Provides global naval intelligence regarding stealthy multi-hull missile platforms operating in denied maritime environments."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/"
+      }
+     ],
+     "geo": {
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "label_en": "Jiangnan Shipyard, Shanghai, China",
+      "label_he": "מספנת ג'יאנגנאן, שאנגחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "קונספט ספינת ארסנל תלת-גוף",
+       "manufacturer": "Jiangnan Shipyard",
+       "country": "China",
+       "category_en": "Stealth Trimaran Missile Warship",
+       "category_he": "ספינת טילים תלת-גוף חשאית",
+       "specs_en": "Low-profile trimaran hull; integrated midships VLS cells.",
+       "specs_he": "גוף טרימרן נמוך פרופיל; תאי שיגור אנכיים מרכזיים משולבים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Unusual-Warship-Jiangnan-Shipyard.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News / H I Sutton",
+     "photo_credit_he": "תמונה: Naval News / ה. א. סאטון",
+     "photo_caption_en": "Satellite imagery illustration of the new trimaran warship at Shanghai.",
+     "photo_caption_he": "הדמיית צילומי לווין של ספינת המלחמה התלת-גוף החדשה בשאנגחאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Night Vision Production",
+     "typeHe": "ייצור אמצעי ראיית לילה",
+     "h": {
+      "en": "Hensoldt and Theon Open Wetzlar Factory for Europe's Largest Night Vision Programme",
+      "He": "הנסולט ותאון פותחו מפעל בווצלר עבור תוכנית ראיית הילה הגדולה באירופה",
+      "he": "Hensoldt and Theon Open Wetzlar Factory for Europe's Largest Night Vision Programme"
+     },
+     "s": {
+      "en": "Hensoldt Optronics and Theon have inaugurated a joint venture production facility in Wetzlar, Germany, to manufacture MIKRON night vision goggles for German and Belgian armed forces.",
+      "He": "חברות Hensoldt Optronics ו-Theon חנכו מפעל ייצור במסגרת מיזם משותף בווצלר שבאשכנז, במטרה לייצר משקפות ראיית לילה מסוג MIKRON לכוחות הבטחון של גרמניה ובלגיה.",
+      "he": "Hensoldt Optronics and Theon have inaugurated a joint venture production facility in Wetzlar, Germany, to manufacture MIKRON night vision goggles for German and Belgian armed forces."
+     },
+     "what": {
+      "en": "The newly opened manufacturing plant in Wetzlar will serve as the operational core for fulfilling Europe's largest ongoing night vision procurement contract. The joint venture between Hensoldt and Theon will scale production of MIKRON monocular night vision systems to equip infantry units across the German Bundeswehr and Belgian military.",
+      "He": "מפעל הייצור החדש שנפתח בווצלר ישמש כלב התפעולי לביצוע חוזה הרכש הגדול ביותר באירופה לראיית לילה. המיזם המשותף ירחיב את ייצור משקפות ה-MIKRON עבור חיילי הבונדסוור וצבא בלגיה.",
+      "he": "The newly opened manufacturing plant in Wetzlar will serve as the operational core for fulfilling Europe's largest ongoing night vision procurement contract. The joint venture between Hensoldt and Theon will scale production of MIKRON monocular night vision systems to equip infantry units across the German Bundeswehr and Belgian military."
+     },
+     "figs": {
+      "seller": "Hensoldt / Theon JV",
+      "buyer": "Germany and Belgium MoDs",
+      "item": "MIKRON Night Vision Goggles",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Hensoldt / Theon JV · buyer: Germany and Belgium MoDs · item: MIKRON Night Vision Goggles · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "seller: Hensoldt / Theon JV · buyer: Germany and Belgium MoDs · item: MIKRON Night Vision Goggles · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Enhances European defense industrial base capacity for individual soldier electro-optical equipment under NATO standardization.",
+      "He": "מחזק את כושר הבסיס התעשייתי הביטחוני האירופי עבור ציוד אלקטרו-אופטי לחייל הבודד תחת תקנות נאט״ו.",
+      "he": "Enhances European defense industrial base capacity for individual soldier electro-optical equipment under NATO standardization."
+     },
+     "israel": {
+      "en": "Country Focus (Germany): Highlights the strengthening of European electro-optical supply chains through joint industrial investments.",
+      "He": "מיקוד מדינה (גרמניה): מדגיש את חיזוק שרשרת האספקה האלקטרו-אופטית באירופה באמצעות השקעות תעשייתיות משותפות.",
+      "he": "Country Focus (Germany): Highlights the strengthening of European electro-optical supply chains through joint industrial investments."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hensoldt-and-theon-open-wetzlar-factory-for-europes-largest-ongoing-night-vision-programme/"
+      }
+     ],
+     "geo": {
+      "lat": 50.5558,
+      "lng": 8.5036,
+      "label_en": "Wetzlar, Germany",
+      "label_he": "ווצלר, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "משקפת ראיית לילה MIKRON",
+       "manufacturer": "Hensoldt / Theon JV",
+       "country": "Germany / Greece",
+       "category_en": "Electro-Optical Night Vision",
+       "category_he": "ראיית לילה אלקטרו-אופטית",
+       "specs_en": "Lightweight monocular night vision system with advanced image intensification.",
+       "specs_he": "מערכת ראיית לילה חד-עינית קלת משקל עם הגברת אור מתקדמת."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Wetzlar-Factory-Hensoldt-Theon.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Hensoldt / Theon",
+     "photo_credit_he": "תמונה: Hensoldt / Theon",
+     "photo_caption_en": "Opening ceremony of the Wetzlar night vision production plant.",
+     "photo_caption_he": "טקס פתיחת מפעל הייצור לראיית לילה בווצלר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות הערביות",
+     "type": "Uncrewed Surface Vessel",
+     "typeHe": "כלי שיט בלתי מאויש",
+     "h": {
+      "en": "Novamarine and EDGE Group Sign MoU to Showcase RHIB-Based USVs at Euronaval",
+      "He": "חברת Novamarine וקבוצת EDGE חותמות על מזכר הבנות להצגת כלי שיט בלתי מאוישים מבוססי סירות קשיחות",
+      "he": "Novamarine and EDGE Group Sign MoU to Showcase RHIB-Based USVs at Euronaval"
+     },
+     "s": {
+      "en": "Italian rigid hull inflatable boat specialist Novamarine and EDGE Europe, the European arm of UAE's EDGE Group, have signed an MoU to collaborate on advanced RHIB-based uncrewed surface vessels.",
+      "He": "יצרנית סירות ההתקפה הקשיחות האיטלקית Novamarine ו-EDGE Europe, הזרוע האירופית של קבוצת EDGE מאיחוד האמירויות, חתמו על מזכר הבנות לשיתוף פעולה בפיתוח כלי שיט בלתי מאוישים מבוססי סירות קשיחות.",
+      "he": "Italian rigid hull inflatable boat specialist Novamarine and EDGE Europe, the European arm of UAE's EDGE Group, have signed an MoU to collaborate on advanced RHIB-based uncrewed surface vessels."
+     },
+     "what": {
+      "en": "At Euronaval, Novamarine and EDGE Europe announced a strategic partnership formalized through a Memorandum of Understanding. The collaboration pairs Italian maritime hull design expertise with EDGE's advanced autonomous systems integration to produce high-speed uncrewed surface vessels (USVs) for naval patrol and interdiction missions.",
+      "He": "במסגרת תערוכת יורונאבאל, Novamarine ו-EDGE Europe הכריזו על שיתוף פעולה אסטרטגי המשלב בין מומחיות עיצוב הגפים הימיים של החברה האיטלקית לבין יכולות האינטגרציה האוטונומיות של קבוצת EDGE לבניית כלי שיט בלתי מאוישים מהירים.",
+      "he": "At Euronaval, Novamarine and EDGE Europe announced a strategic partnership formalized through a Memorandum of Understanding. The collaboration pairs Italian maritime hull design expertise with EDGE's advanced autonomous systems integration to produce high-speed uncrewed surface vessels (USVs) for naval patrol and interdiction missions."
+     },
+     "figs": {
+      "seller": "Novamarine / EDGE Europe",
+      "buyer": "International Naval Clients",
+      "item": "RHIB-Based USV Systems",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Novamarine / EDGE Europe · buyer: International Naval Clients · item: RHIB-Based USV Systems · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "seller: Novamarine / EDGE Europe · buyer: International Naval Clients · item: RHIB-Based USV Systems · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Expands UAE defense technology reach into European maritime security markets through joint industrial partnerships.",
+      "He": "מרחיב את טכנולוגיית הביטחון של איחוד האמירויות לתוך שווקי הביטחון הימי באירופה באמצעות שותפויות תעשייתיות משותפות.",
+      "he": "Expands UAE defense technology reach into European maritime security markets through joint industrial partnerships."
+     },
+     "israel": {
+      "en": "Country Focus (UAE): Illustrates ongoing Gulf-European defense technology industrial collaborations in uncrewed surface warfare.",
+      "He": "מיקוד מדינה (איחוד האמירויות): מדגים שיתופי פעולה תעשייתיים טכנולוגיים ביטחוניים בין המפרץ לאירופה בתחום הכלים הימיים הבלתי מאוישים.",
+      "he": "Country Focus (UAE): Illustrates ongoing Gulf-European defense technology industrial collaborations in uncrewed surface warfare."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/euronaval-2026-novamarine-and-edge-sign-an-mou-and-showcase-rhib-based-usvs"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "כלי שיט בלתי מאויש מבוסס RHIB",
+       "manufacturer": "Novamarine / EDGE Europe",
+       "country": "Italy / UAE",
+       "category_en": "Uncrewed Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "High-speed inflatable hull integrated with autonomous navigation suites.",
+       "specs_he": "גוף מתנפח מהיר המשולב במערכות ניווט אוטונומיות."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Novamarine-EDGE-USV.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine / Novamarine",
+     "photo_credit_he": "תמונה: EDR Magazine / Novamarine",
+     "photo_caption_en": "Novamarine and EDGE representatives showcasing USV concepts.",
+     "photo_caption_he": "נציגי Novamarine ו-EDGE מציגים קונספטים של כלי שיט בלתי מאוישים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments in low-altitude balloon smuggling operations across Israel's borders and counter-measures.",
+     "Track operational deployment results of the SPYS high-speed interceptor drone in Ukrainian air defense sectors.",
+     "Analyze structural details of China's newly unveiled trimaran arsenal ship at Jiangnan Shipyard.",
+     "Evaluate progress on European multinational procurement and manufacturing initiatives for tactical vehicles and night vision."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בהברחות בבלונים בגבולות ישראל ואמצעי הנגד הנדרשים.",
+     "מעקב אחר תוצאות הפריסה המבצעית של הכטב״ם המיירט SPYS בגזרות ההגנה האווירית באוקראינה.",
+     "ניתוח פרטים מבניים של ספינת הארסנל התלת-גוף החדשה שנחשפה במספנת ג'יאנגנאן בסין.",
+     "הערכת ההתקדמות ביוזמות הרכש והייצור המולטי-נציונאליות באירופה לרכבים טקטיים ואמצעי ראיית לילה."
+    ]
+   },
+   "edition_key": "2026-11-30-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYWq76dWQAAsCLw.jpg",
+     "outlet": "IDF / Mannie Fabian",
+     "caption_en": "Smuggled weapons recovered by IDF troops after floating across the border from Egypt.",
+     "caption_he": "אמצעי הלחימה המוברחים שאותרו על ידי כוחות צה״ל לאחר שחצו בבלון מגבול מצריים.",
+     "credit_en": "Photo: IDF Spokesperson Unit",
+     "credit_he": "תמונה: דובר צה״ל",
+     "local_src": "img/2026-11-30-1130/A1.jpg"
+    }
+   }
+  },
   "2026-11-30-0600": {
    "date": "2026-11-30",
    "slot": "0600",
