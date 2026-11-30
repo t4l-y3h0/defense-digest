@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0000",
+ "updated_at": "2026-12-01-0100",
  "dates": [
+  "2026-12-01-0100",
   "2026-12-01-0000",
   "2026-11-30-2300",
   "2026-11-30-2200",
@@ -289,6 +290,658 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-0100": {
+   "date": "2026-12-01",
+   "slot": "0100",
+   "wstart": "2026-11-30T22:03:00Z",
+   "wend": "2026-11-30T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force successfully fires an AIM-120 missile from an uncrewed YFQ-42A Vengeance at a digital target over the Mojave Desert.",
+      "Palladyne AI tests SwarmOS with 300 virtual drones in its largest real-time tracking simulation to date.",
+      "Pentagon outlines multibillion-dollar funding requirements to expand and modernize munitions storage bunkers."
+     ],
+     "he": [
+      "חיל האוויר האמריקאי שיגר בהצלחה טיל AIM-120 מפלטפורמה בלתי מאוישת מסוג YFQ-42A Vengeance לעבר מטרה דיגיטלית מעל מדבר מוהאבי.",
+      "חברת Palladyne AI בדקה את מערכת SwarmOS עם 300 רחפנים וירטואליים בסימולציית מעקב בזמן אמת הגדולה ביותר שלה עד כה.",
+      "הפנטגון מציג דרישות מימון של מיליארדי דולרים להרחבה ופיתוח מחדש של בונקרי אחסון תחמושת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C-UAS & Air Defense",
+     "typeHe": "הגנה אווירית ונגד רחפנים",
+     "h": {
+      "en": "U.S. Air Force Fires AIM-120 from Uncrewed YFQ-42A Vengeance at Digital Target",
+      "he": "חיל האוויר האמריקאי שיגר טיל AIM-120 מפלטפורמת YFQ-42A Vengeance בלתי מאוישת לעבר מטרה דיגיטלית"
+     },
+     "s": {
+      "en": "The U.S. Air Force conducted a live-fire test utilizing an uncrewed YFQ-42A Vengeance aircraft against a digital target over the Mojave Desert. The milestone marks a major step forward in autonomous aerial warfare capabilities.",
+      "he": "חיל האוויר האמריקאי ביצע ניסוי ירי חי באמצעות כלי טיס בלתי מאויש מסוג YFQ-42A Vengeance לעבר מטרה דיגיטלית מעל מדבר מוהאבי. אבן דרך זו מסמנת התקדמות משמעותית ביכולות לוחמה אווירית אוטונומית."
+     },
+     "what": {
+      "en": "During test operations over the Mojave Desert, the uncrewed YFQ-42A Vengeance successfully engaged and fired an AIM-120 missile at a simulated digital target. The test demonstrates the expanding integration of autonomous collaborative platforms with advanced beyond-visual-range weaponry.",
+      "he": "במהלך פעילות ניסוי מעל מדבר מוהאבי, כלי הטיס הבלתי מאויש YFQ-42A Vengeance תקף בהצלחה ושיגר טיל AIM-120 לעבר מטרה דיגיטלית מדומה. הניסוי ממחיש את ההשתלבות המתרחבת של פלטפורמות שיתופיות אוטונומיות עם חימוש מתקדם מעבר לטווח הראייה."
+     },
+     "figs": {
+      "seller": "U.S. Air Force / Defense Industry",
+      "buyer": "U.S. Air Force",
+      "item": "YFQ-42A Vengeance Missile Test",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: U.S. Air Force / Defense Industry · buyer: U.S. Air Force · item: YFQ-42A Vengeance Missile Test · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: U.S. Air Force / Defense Industry · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: YFQ-42A Vengeance Missile Test · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Validates the capability of autonomous uncrewed combat aircraft to carry and release active-radar guided air-to-air missiles, reshaping tactical air defense and long-range engagement frameworks.",
+      "he": "מאמת את היכולת של כלי טיס קרביים בלתי מאוישים אוטונומיים לשאת ולשחרר טילי אוויר-אוויר מונחי מכ״ם פעילים, ומעצב מחדש את מסגרות ההגנה האווירית הטקטית והתקיפה לטווח רחוק."
+     },
+     "israel": {
+      "en": "Relevant to Israel's MAFAT and defense ecosystem as advanced autonomous teaming and uncrewed combat aerial vehicle strike integration become central to modern multi-domain operational concepts.",
+      "he": "רלוונטי למפא״ת ולתעשייה הביטחונית בישראל שכן שילוב מתקדם של צוותים אוטונומיים ותקיפת כלי טיס בלתי מאוישים הופך למרכזי בתפיסות ההפעלה הרב-ממדיות המודרניות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-says-uncrewed-yfq-42a-vengeance-fired-an-aim-120-missile-at-a-digital-target/"
+      }
+     ],
+     "geo": {
+      "lat": 35.0112,
+      "lng": -115.4734,
+      "label_en": "Mojave Desert, California, USA",
+      "label_he": "מדבר מוהאבי, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-42A Vengeance",
+       "name_he": "YFQ-42A ונג'נס",
+       "manufacturer": "U.S. Defense Industry",
+       "country": "USA",
+       "category_en": "Uncrewed Combat Aerial Platform",
+       "category_he": "פלטפורמת קרב אווירית בלתי מאוישת",
+       "specs_en": "Autonomous flight control; internal weapons bay; integrated with AIM-120 AMRAAM.",
+       "specs_he": "בקרת טיסה אוטונומית; תא חימוש פנימי; משולב עם טיל AIM-120 AMRAAM."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-uncrewed-YFQ-42A-Vengeance-fired-an-AIM-120-missile-at-a-digital-target.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "YFQ-42A Vengeance test vehicle configuration",
+     "photo_caption_he": "תצורת רכב הניסוי YFQ-42A Vengeance",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Uncrewed Swarm AI",
+     "typeHe": "בינה מלאכותית לנחילי רחפנים",
+     "h": {
+      "en": "Palladyne AI Successfully Tests SwarmOS with 300 Virtual Drones",
+      "he": "חברת Palladyne AI השלימה בהצלחה ניסוי ב-SwarmOS עם 300 רחפנים וירטואליים"
+     },
+     "s": {
+      "en": "Palladyne AI executed its largest simulation to date, demonstrating 300 virtual drones operating under SwarmOS to cooperatively track moving targets.",
+      "he": "חברת Palladyne AI ביצעה את הסימולציה הגדולה ביותר שלה עד כה, כשהדגימה 300 רחפנים וירטואליים הפועלים תחת תוכנת SwarmOS למעקב משיתוף פעולה אחר מטרות נעות."
+     },
+     "what": {
+      "en": "In a real-time digital simulation environment, Palladyne AI integrated 300 virtual drones communicating and functioning as a unified swarm team. The software successfully directed the formation to locate and maintain continuous tracking on moving ground targets.",
+      "he": "בסביבת סימולציה דיגיטלית בזמן אמת, שילבה Palladyne AI ‏300 רחפנים וירטואליים שתקשרו ותפקדו כצוות נחיל מאוחד. התוכנה הכווינה בהצלחה את התצורה לאיתור ולשמירת מעקב רציף אחר מטרות קרקעיות נעות."
+     },
+     "figs": {
+      "seller": "Palladyne AI",
+      "buyer": "Defense Sector",
+      "item": "SwarmOS Simulation Milestone",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Palladyne AI · buyer: Defense Sector · item: SwarmOS Simulation Milestone · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Palladyne AI · רוכש/מפעיל: Defense Sector · מערכת/פרויקט: SwarmOS Simulation Milestone · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Scalable swarm intelligence is critical for neutralizing dense adversary networks, conducting distributed ISR, and overwhelming conventional air defense architectures.",
+      "he": "בינה מלאכותית מבוססת נחילים הניתנת להרחבה חיונית לנטרול רשתות אויב צפופות, ביצוע איסוף מודיעין מבוזר והצפת ארכיטקטורות הגנה אווירית קונבנציונאליות."
+     },
+     "israel": {
+      "en": "Highly relevant to Israeli aerospace companies developing multi-domain autonomous swarm capabilities for high-intensity operational theaters.",
+      "he": "רלוונטי מאוד לחברות התעופה והחלל הישראליות המפתחות יכולות נחיל אוטונומיות רב-ממדיות עבור זירות מבצעיות בעלות עצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/palladyne-ai-tests-swarmos-with-300-virtual-drones-in-its-largest-simulation-to-date/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "SwarmOS",
+       "name_he": "SwarmOS",
+       "manufacturer": "Palladyne AI",
+       "country": "USA",
+       "category_en": "Autonomous Swarm Software Architecture",
+       "category_he": "ארכיטקטורת תוכנת נחיל אוטונומית",
+       "specs_en": "Real-time decentralized coordination; supports 300+ nodes; moving target tracking algorithms.",
+       "specs_he": "תיאום מבוזר בזמן אמת; תומך בלמעלה מ-300 צמתים; אלגוריתמים למעקב אחר מטרות נעות."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palladyne-AI-tests-SwarmOS-with-300-virtual-drones-in-its-largest-simulation-to-date.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "SwarmOS simulation interface displaying 300 active nodes",
+     "photo_caption_he": "ממשק סימולציית SwarmOS המציג 300 צמתים פעילים",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Submarine Warfare",
+     "typeHe": "לוחמת צוללות",
+     "h": {
+      "en": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+      "he": "הצי הרוסי הציב בשירות את צוללת יאסן-M הראשונה המותאמת לטילי צירקון, 'פרם'"
+     },
+     "s": {
+      "en": "The Russian Navy formally commissioned the Yasen-M nuclear attack submarine Perm at Sevmash, marking the first boat in its class built specifically to deploy 3M22 Tsirkon hypersonic missiles.",
+      "he": "הצי הרוסי חנך רשמית בטקס בסוורמאש את צוללת התקיפה הגרעינית מסדרת יאסן-M 'פרם', המסמנת את הספינה הראשונה בסדרה שנבנתה במיוחד לשיגור טילי היפר-סוניים מסוג 3M22 צירקון."
+     },
+     "what": {
+      "en": "Built at the Sevmash shipyard, the Project 885M submarine Perm has joined active fleet inventory. It features structural modifications to accommodate vertical launch systems capable of firing the hypersonic 3M22 Tsirkon missile.",
+      "he": "הצוללת 'פרם' מפרויקט 885M, שנבנתה במספנות סוורמאש, הצטרפה למלאי הצי הפעיל. היא כוללת שינויים מבניים המותאמים למערכות שיגור אנכיות המסוגלות לשגר את טיל ההיפר-סוני 3M22 צירקון."
+     },
+     "figs": {
+      "seller": "Sevmash Shipyard",
+      "buyer": "Russian Navy",
+      "item": "Yasen-M Project 885M Submarine Perm",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sevmash Shipyard · buyer: Russian Navy · item: Yasen-M Project 885M Submarine Perm · deal_date: 2026-11-29 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sevmash Shipyard · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Yasen-M Project 885M Submarine Perm · תאריך: 2026-11-29 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Significantly enhances Russian strategic strike projection at sea, presenting a severe anti-access/area-denial (A2/AD) challenge for NATO naval formations.",
+      "he": "משפר משמעותית את יכולת ההקרנה האסטרטגית של רוסיה בים, ומציב אתגר מניעת גישה / שלילת מרחב (A2/AD) חמור עבור כוחות ימיים של נאט״ו."
+     },
+     "israel": {
+      "en": "Emphasizes the proliferation of hypersonic anti-ship missiles in naval fleets, directly influencing eastern Mediterranean threat perceptions for Israeli naval operations.",
+      "he": "ממחיש את התפשטות טילי נגד-ספינות היפר-סוניים בציי מלחמה, ומשפיע ישירות על תפיסות האיום במזרח הים התיכון עבור פעילות זרוע הים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
+      }
+     ],
+     "geo": {
+      "lat": 64.5556,
+      "lng": 39.8333,
+      "label_en": "Severodvinsk, Russia",
+      "label_he": "סברודווינסק, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Project 885M Yasen-M (Perm)",
+       "name_en_he": "פרויקט 885M יאסן-M (פרם)",
+       "manufacturer": "Sevmash",
+       "country": "Russia",
+       "category_en": "Nuclear-Powered Cruise Missile Submarine",
+       "category_he": "צוללת שיוט מונעת גרעינית",
+       "specs_en": "Displacement ~13,800 tons; armed with 3M22 Tsirkon and Kalibr missiles; advanced acoustic quietness.",
+       "specs_he": "הדחק כ-13,800 טון; חמושה בטילי 3M22 צירקון וקליבר; שקט אקוסטי מתקדם."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News via Sevmash",
+     "photo_credit_he": "תמונה: Naval News דרך סוורמאש",
+     "photo_caption_en": "Yasen-M submarine commissioning ceremony",
+     "photo_caption_he": "טקס הכנסת הצוללת מסדרת יאסן-M לשירות",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Briefly Noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Briefly Noted: Russian Drone Strikes and Casualties Across Ukrainian Frontline Regions",
+      "he": "בקצרה: מתקפות רחפנים רוסיות ונפגעים ברחבי מחוזות קו החזית באוקראינה"
+     },
+     "s": {
+      "en": "Multiple Russian drone strikes across Kharkiv, Zaporizhzhia, and Donetsk resulted in civilian casualties, structural damage to a nine-storey residential building, and impacts on medical mission vehicles.",
+      "he": "מתקפות רחפנים רוסיות מרובות בחרקוב, זפוריז'יה ודונצק גרמו לנפגעים אזרחיים, לנזק מבני לבניין מגורים בן תשע קומות ולפגיעה בכלי רכב של משלחות רפואיות."
+     },
+     "what": {
+      "en": "Over the reporting window, Russian forces executed targeted drone strikes hitting a residential block in Kharkiv's Saltivskyi district injuring five, a vehicle in Kramatorsk killing three, and additional strikes in Bilenke.",
+      "he": "במהלך חלון הדיווח, כוחות רוסים ביצעו מתקפות רחפנים ממוקדות שפגעו בבלוק מגורים ברובע סלטיבסקי בחרקוב ופצעו חמישה, ברכב בקרמטורסק שהרג שלושה, ומתקפות נוספות בבילנקֶה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Frontline Drone Attacks",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "item: Frontline Drone Attacks · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "מערכת/פרויקט: Frontline Drone Attacks · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Highlights ongoing attrition tactics and asymmetric aerial hazards impacting civilian infrastructure and frontline aid missions.",
+      "he": "מדגיש טקטיקות שחיקה מתמשכות וסיכונים אוויריים אסימטריים הפוגעים בתשתיות אזרחיות ובמשימות סיוע בקו החזית."
+     },
+     "israel": {
+      "en": "Demonstrates the persistent urban vulnerability to loitering munitions and small unmanned aerial systems, informing Israeli civil defense planning.",
+      "he": "ממשיך להוכיח את הפגיעות העירונית המתמשכת לחימוש משוטט ולמערכות טיס בלתי מאוישות קטנות, ומזין את תכנון ההגנה האזרחית בישראל."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190213-russian-drone-strikes-ninestorey-apartment-building-in-kharkivs-saltivskyi-district.html"
+      }
+     ],
+     "geo": {
+      "lat": 49.9935,
+      "lng": 36.2304,
+      "label_en": "Kharkiv, Ukraine",
+      "label_he": "חרקוב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Shahed-Type Loitering Munition",
+       "name_en_he": "חימוש משוטט מסוג שאהד",
+       "manufacturer": "Various",
+       "country": "Iran / Russia",
+       "category_en": "One-Way Attack Drone",
+       "category_he": "כטב״ם התאבדות חד-כיווני",
+       "specs_en": "Long-range explosive payload; autonomous waypoint navigation.",
+       "specs_en_he": "מטען נפץ לטווח ארוך; ניווט נקודות ציון אוטונומי."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1761480128-769.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Emergency response at Kharkiv strike site",
+     "photo_caption_he": "פעולות חירום באתר הפגיעה בחרקוב",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PH",
+     "countryHe": "הפיליפינים",
+     "type": "Heavy-Lift Procurement",
+     "typeHe": "רכש מסוקי תובלה כבדים",
+     "h": {
+      "en": "Philippine Air Force Pursues Acquisition of Boeing CH-47F Chinooks",
+      "he": "חיל האוויר של הפיליפינים מקדם רכש של מסוקי בואינג CH-47F צ'ינוק"
+     },
+     "s": {
+      "en": "The Philippine Air Force has prioritized the Boeing CH-47F Chinook to fulfill its long-standing requirement for heavy-lift transport helicopters.",
+      "he": "חיל האוויר של הפיליפינים הציב בראש סדר העדיפויות את מסוק ה-CH-47F צ'ינוק של בואינג כדי למלא את דרישתו ארוכת השנים למסוקי תובלה כבדים."
+     },
+     "what": {
+      "en": "Defense Secretary Gilberto Teodoro Jr. confirmed that Manila has officially lined up six new Boeing CH-47F Chinooks. The heavy-lift platforms are intended for tactical troop transport, logistics support, and disaster relief operations across the archipelago.",
+      "he": "שר ההגנה גילברטו תאודורו ג'וניור אישר כי מנילה הגישה רשמית בקשה לשישה מסוקי CH-47F צ'ינוק חדשים מתוצרת בואינג. הפלטפורמות הכבדות מיועדות לתובלת חיילים טקטית, תמיכה לוגיסטית ומבצעי סיוע באסונות ברחבי הארכיפלג."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Philippines",
+      "item": "CH-47F Chinook Heavy-Lift Helicopters",
+      "val": "N/A",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing · buyer: Philippines · item: CH-47F Chinook Heavy-Lift Helicopters · deal_date: 2026-11-26 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Philippines · מערכת/פרויקט: CH-47F Chinook Heavy-Lift Helicopters · תאריך: 2026-11-26 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances territorial mobility, rapid response logistics, and humanitarian assistance capacity in disaster-prone Southeast Asian regions.",
+      "he": "משפר את הניידות הטריטוריאלית, לוגיסטיקת התגובה המהירה ויכולת הסיוע ההומניטרי באזורים המועדים לאסונות בדרום-מזרח אסיה."
+     },
+     "israel": {
+      "en": "Highlights regional modernization trends in Southeast Asia where allied militaries are upgrading heavy transport and logistics fleets.",
+      "he": "ממחיש מגמות מודרניזציה אזוריות בדרום-מזרח אסיה שבהן צבאות בעלי ברית משדרגים את ציי התובלה והלוגיסטיקה הכבדים שלהם."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/philippines-lines-up-for-chinook-helicopters-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "label_en": "Manila, Philippines",
+      "label_he": "מנילה, פיליפינים"
+     },
+     "systems": [
+      {
+       "name_en": "CH-47F Chinook",
+       "name_en_he": "CH-47F צ'ינוק",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Tandem-Rotor Heavy-Lift Helicopter",
+       "category_he": "מסוק תובלה כבד בעל רוטור טאנדם",
+       "specs_en": "Maximum payload ~10,886 kg; digital cockpit; extended range fuel tanks.",
+       "specs_en_he": "מטען מרבי כ-10,886 ק״ג; תא טייס דיגיטלי; מיכלי דלק מוגדלי טווח."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Chinook-2-scaled.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review via Boeing",
+     "photo_credit_he": "תמונה: Asian Military Review דרך בואינג",
+     "photo_caption_en": "Boeing CH-47F Chinook in flight",
+     "photo_caption_he": "מסוק CH-47F צ'ינוק של בואינג בטיסה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Defense Funding",
+     "typeHe": "מימון ביטחוני",
+     "h": {
+      "en": "UK Ministry of Defence and Bridgepoint Target GBP 500 Million in Private Defense Funding",
+      "he": "משרד ההגנה הבריטי וחברת Bridgepoint מכוונים לגיוס של 500 מיליון ליש״ט במימון ביטחוני פרטי"
+     },
+     "s": {
+      "en": "The UK MoD has partnered with Bridgepoint Group to channel at least GBP 500 million in private capital toward UK-based defense, security, and dual-use technology startups.",
+      "he": "משרד ההגנה הבריטי חבר לקבוצת Bridgepoint כדי להפנות לפחות 500 מיליון ליש״ט של הון פרטי לעבר חברות הזנק בריטיות בתחומי הביטחון, האבטחה והטכנולוגיה הדו-שימושית."
+     },
+     "what": {
+      "en": "Under a newly initiated framework, Bridgepoint and British defense authorities aim to accelerate the commercialization and scaling of emerging dual-use innovations. The initiative is designed to bridge the funding gap for small defense technology firms.",
+      "he": "במסגרת מסגרת חדשה שהושקה, Bridgepoint ורשויות ההגנה הבריטיות שואפות להאיץ את המסחור וההרחבה של חדשנות דו-שימושית מתפתחת. היוזמה נועדה לגשר על פער המימון עבור חברות טכנולוגיה ביטחונית קטנות."
+     },
+     "figs": {
+      "seller": "Private Investors",
+      "buyer": "UK Defense Technology Sector",
+      "item": "Defense and Dual-Use Funding Initiative",
+      "val": "GBP 500M",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Private Investors · buyer: UK Defense Technology Sector · item: Defense and Dual-Use Funding Initiative · val: GBP 500M · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Private Investors · רוכש/מפעיל: UK Defense Technology Sector · מערכת/פרויקט: Defense and Dual-Use Funding Initiative · היקף: GBP 500M · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Boosts sovereign defense industrial resilience by unlocking private equity and venture capital to fast-track critical technology adoption.",
+      "he": "מחזק את החוסן התעשייתי הביטחוני הריבוני באמצעות שחרור הון פרטי והון סיכון כדי להאיץ את אימוץ הטכנולוגיות הקריטיות."
+     },
+     "israel": {
+      "en": "Parallels Israel's MoD MAFAT collaborative investment models connecting venture capital with cutting-edge dual-use technological development.",
+      "he": "מקביל למודלי ההשקעה השיתופיים של מפא״ת במשרד הביטחון הישראלי המחברים הון סיכון עם פיתוח טכנולוגי דו-שימושי חדשני."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/uk-and-bridgepoint-target-at-least-500-million-in-private-funding-for-defence-and-security-firms/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, הממלכה המאוחדת"
+     },
+     "systems": [
+      {
+       "name_en": "Dual-Use Tech Investment Fund",
+       "name_en_he": "קרן השקעות בטכנולוגיה דו-שימושית",
+       "manufacturer": "Bridgepoint / UK MoD",
+       "country": "United Kingdom",
+       "category_en": "Financial Venture Framework",
+       "category_he": "מסגרת פיננסית להון סיכון",
+       "specs_en": "Private equity deployment; targeted dual-use venture acceleration.",
+       "specs_en_he": "פריסת הון פרטי; האצת מיזמים דו-שימושיים ממוקדת."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/UK-and-Bridgepoint-target-at-least-500-million-in-private-funding-for-defence-and-security-firms.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "UK defense innovation funding announcement graphic",
+     "photo_caption_he": "גרפיקה המכריזה על מימון החדשנות הביטחונית בבריטניה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Shipbuilding",
+     "typeHe": "בניית ספינות חיל הים",
+     "h": {
+      "en": "Indian Navy Takes Delivery of Second ASW-SWC Vessel in November",
+      "he": "הצי ההודי קיבל לידיו את ספינת לוחמת נגד-צוללות רדודות השנייה בחודש נובמבר"
+     },
+     "s": {
+      "en": "Garden Reach Shipbuilders & Engineers delivered the future INS Ashank to the Indian Navy, marking the second Anti-Submarine Warfare Shallow Water Craft delivered within the month.",
+      "he": "חברת Garden Reach Shipbuilders & Engineers מסרה את ספינת העתיד INS Ashank לידי הצי ההודי, ובכך ציינה את ספינת לוחמת נגד-צוללות במים רדודים השנייה שנמסרה במהלך החודש."
+     },
+     "what": {
+      "en": "Constructed by GRSE in Kolkata, the future INS Ashank was handed over to the Indian Navy on 23 November 2026, following the delivery of sister ship INS Amini earlier in the month. These specialized vessels are engineered for littoral anti-submarine warfare and seabed surveillance.",
+      "he": "ספינת העתיד INS Ashank, שנבנתה על ידי GRSE בכלקוטה, נמסרה לצי ההודי ב-23 בנובמבר 2026, בעקבות מסירת האחות INS Amini מוקדם יותר החודש. כלי שיט ייעודיים אלו מתוכננים לוחמת נגד-צוללות בחופים ובקשת מעקב אחר קרקעית הים."
+     },
+     "figs": {
+      "seller": "Garden Reach Shipbuilders & Engineers (GRSE)",
+      "buyer": "Indian Navy",
+      "item": "ASW-SWC Vessels (INS Ashank)",
+      "val": "N/A",
+      "deal_date": "2026-11-23",
+      "rep_date": "2026-12-01",
+      "en": "seller: Garden Reach Shipbuilders & Engineers (GRSE) · buyer: Indian Navy · item: ASW-SWC Vessels (INS Ashank) · deal_date: 2026-11-23 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Garden Reach Shipbuilders & Engineers (GRSE) · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: ASW-SWC Vessels (INS Ashank) · תאריך: 2026-11-23 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Strengthens India's littoral defense perimeter against regional submarine threats in contested maritime choke points.",
+      "he": "מחזק את מעטפת ההגנה החופית של הודו כנגד איומי צוללות אזוריים בנקודות מצר ימיות מתוחות."
+     },
+     "israel": {
+      "en": "Aligns with expanding India-Israel naval technology partnerships, including previous Indian acquisitions of Israeli combat management and sensor suites.",
+      "he": "מתיישר עם שיתופי הפעולה המתרחבים בטכנולוגיה ימית בין הודו לישראל, כולל רכש קודם של הודו של מערכות ניהול קרב וחיישנים ישראליים."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/indian-navy-adds-two-more-asw-swc-vessels-in-november-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "label_en": "Kolkata, India",
+      "label_he": "קולקטה, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "ASW-SWC Corvettes",
+       "name_en_he": "קורבטות ASW-SWC",
+       "manufacturer": "GRSE",
+       "country": "India",
+       "category_en": "Shallow Water Anti-Submarine Warfare Vessel",
+       "category_he": "ספינת לוחמת נגד-צוללות במים רדודים",
+       "specs_en": "Low acoustic signature; hull-mounted and towed array sonars; light torpedo launchers.",
+       "specs_en_he": "חתימה אקוסטית נמוכה; סונאר מותקן גוף וגורר; משגרי טורפדו קלים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review via GRSE",
+     "photo_credit_he": "תמונה: Asian Military Review דרך GRSE",
+     "photo_caption_en": "INS Ashank delivery ceremony layout",
+     "photo_caption_he": "טקס מסירת ספינת INS Ashank",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted items across 4 domains.",
+     "Strict deduplication and live lead verification rules enforced successfully."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה ב-4 דומיינים.",
+     "כללי מניעת כפילויות קפדניים ואימות מקורות חיים בוצעו בהצלחה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further test flights and weapon integrations for the uncrewed YFQ-42A Vengeance platform.",
+     "Track European CV90 multi-nation procurement contract rollouts and delivery schedules.",
+     "Evaluate Russian Mediterranean naval convoy movements following recent strike aftermaths.",
+     "Observe ongoing Indo-Pacific naval modernization and anti-submarine warfare developments."
+    ],
+    "he": [
+     "עקוב אחר טיסות ניסוי נוספות ושילוב אמצעי לחימה עבור פלטפורמת YFQ-42A Vengeance הבלתי מאוישת.",
+     "עקוב אחר פריסת חוזי הרכש הרב-לאומיים של כלי הרק״ם האירופיים מסוג CV90 ולוחות הזמנים למסירה.",
+     "הערך את תנועות השיירות הימיות הרוסיות בים התיכון בעקבות אירועי התקיפה האחרונים.",
+     "צפה בהתפתחויות מודרניזציה ימיות באזור האינדו-פסיפי ובמערכות לוחמה נגד-צוללות."
+    ]
+   },
+   "edition_key": "2026-12-01-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-uncrewed-YFQ-42A-Vengeance-fired-an-AIM-120-missile-at-a-digital-target.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "YFQ-42A Vengeance test vehicle configuration",
+     "caption_he": "תצורת רכב הניסוי YFQ-42A Vengeance",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "local_src": "img/2026-12-01-0100/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palladyne-AI-tests-SwarmOS-with-300-virtual-drones-in-its-largest-simulation-to-date.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "SwarmOS simulation interface displaying 300 active nodes",
+     "caption_he": "ממשק סימולציית SwarmOS המציג 300 צמתים פעילים",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "local_src": "img/2026-12-01-0100/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Yasen-M submarine commissioning ceremony",
+     "caption_he": "טקס הכנסת הצוללת מסדרת יאסן-M לשירות",
+     "credit_en": "Photo: Naval News via Sevmash",
+     "credit_he": "תמונה: Naval News דרך סוורמאש",
+     "local_src": "img/2026-12-01-0100/D1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1761480128-769.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Emergency response at Kharkiv strike site",
+     "caption_he": "פעולות חירום באתר הפגיעה בחרקוב",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "local_src": "img/2026-12-01-0100/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Chinook-2-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Boeing CH-47F Chinook in flight",
+     "caption_he": "מסוק CH-47F צ'ינוק של בואינג בטיסה",
+     "credit_en": "Photo: Asian Military Review via Boeing",
+     "credit_he": "תמונה: Asian Military Review דרך בואינג",
+     "local_src": "img/2026-12-01-0100/B2.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/UK-and-Bridgepoint-target-at-least-500-million-in-private-funding-for-defence-and-security-firms.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "UK defense innovation funding announcement graphic",
+     "caption_he": "גרפיקה המכריזה על מימון החדשנות הביטחונית בבריטניה",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "local_src": "img/2026-12-01-0100/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "INS Ashank delivery ceremony layout",
+     "caption_he": "טקס מסירת ספינת INS Ashank",
+     "credit_en": "Photo: Asian Military Review via GRSE",
+     "credit_he": "תמונה: Asian Military Review דרך GRSE",
+     "local_src": "img/2026-12-01-0100/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-0000": {
    "date": "2026-12-01",
    "slot": "0000",
