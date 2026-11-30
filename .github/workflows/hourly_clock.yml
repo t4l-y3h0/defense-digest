@@ -1,0 +1,105 @@
+name: Defense Pulse — 24/7 Cloud Precision Hourly Clock
+
+on:
+  schedule:
+    # Self-healing public-repo cron safety net (restarts the precision baton relay if ever interrupted)
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  precision-hourly-clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Run 4.5-Hour Precision Hourly Trigger Relay
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+          SELF_TOKEN: ${{ secrets.DISPATCH_TOKEN || github.token }}
+          CUR_RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "Notice: DISPATCH_TOKEN not yet provisioned; exiting cleanly."
+            exit 0
+          fi
+
+          # Singleton Guard: exit immediately if another active clock (< 255 min old) is already ticking
+          NOW_EPOCH=$(date -u +%s)
+          ACTIVE_COUNT=$(GH_TOKEN="$SELF_TOKEN" gh api "repos/${{ github.repository }}/actions/workflows/hourly_clock.yml/runs?status=in_progress&per_page=10" \
+            --jq "[.workflow_runs[] | select((.id | tostring) != \"$CUR_RUN_ID\") | select(($NOW_EPOCH - (.run_started_at | fromdateiso8601)) < 15300)] | length" 2>/dev/null || echo "0")
+
+          if [ "${ACTIVE_COUNT:-0}" -gt 0 ]; then
+            echo "✅ Another active Precision Hourly Clock is already running (<255m old). Exiting in 2s."
+            exit 0
+          fi
+
+          START_EPOCH=$(date -u +%s)
+          MAX_SHIFT_SEC=15600 # 260 minutes (~4h 20m)
+
+          trigger_current_slot_if_needed() {
+            IST_DATE=$(TZ="Asia/Jerusalem" date +'%Y-%m-%d')
+            IST_H=$(TZ="Asia/Jerusalem" date +'%H')
+            IST_H_NUM=$((10#$IST_H))
+            IST_H_PAD=$(printf "%02d00" "$IST_H_NUM")
+
+            if [ "$IST_H_NUM" -eq 5 ]; then
+              SLOT="0500"
+            elif [ "$IST_H_NUM" -eq 11 ]; then
+              SLOT="1130"
+            elif [ "$IST_H_NUM" -eq 18 ]; then
+              SLOT="1800"
+            elif [ "$IST_H_NUM" -eq 22 ]; then
+              SLOT="2200"
+            else
+              SLOT="$IST_H_PAD"
+            fi
+
+            EDITION_KEY="${IST_DATE}-${SLOT}"
+            echo "[$(date -u +'%H:%M:%SZ')] Checking hourly slot ${EDITION_KEY}..."
+
+            # 1. Skip if already delivered in defense-digest-runner
+            if gh api "repos/t4l-y3h0/defense-digest-runner/contents/digest/${EDITION_KEY}/sent_summary.json" --silent >/dev/null 2>&1; then
+              echo "  ✓ Slot ${EDITION_KEY} already delivered."
+              return 0
+            fi
+
+            # 2. Skip if daily_digest.yml is currently running or queued
+            RUNNING=$(gh run list -R t4l-y3h0/defense-digest-runner -w daily_digest.yml -s in_progress --json databaseId --jq 'length' 2>/dev/null || echo "0")
+            QUEUED=$(gh run list -R t4l-y3h0/defense-digest-runner -w daily_digest.yml -s queued --json databaseId --jq 'length' 2>/dev/null || echo "0")
+            if [ "${RUNNING:-0}" -gt 0 ] || [ "${QUEUED:-0}" -gt 0 ]; then
+              echo "  ⏳ daily_digest.yml is already active/queued."
+              return 0
+            fi
+
+            echo "  🚀 Dispatching daily_digest.yml for ${EDITION_KEY} (mode=${SLOT})!"
+            gh workflow run daily_digest.yml -R t4l-y3h0/defense-digest-runner -f mode="$SLOT" -f force="false" || true
+          }
+
+          while true; do
+            trigger_current_slot_if_needed
+
+            ELAPSED=$(( $(date -u +%s) - START_EPOCH ))
+            if [ "$ELAPSED" -ge "$MAX_SHIFT_SEC" ]; then
+              echo "🔄 Shift complete (${ELAPSED}s). Handing off baton to next Precision Hourly Clock..."
+              GH_TOKEN="$SELF_TOKEN" gh workflow run hourly_clock.yml -R "${{ github.repository }}" || true
+              exit 0
+            fi
+
+            # Sleep until exact minute :02:15 of the next hour (or wake in 20m if slot wasn't delivered yet to double-check!)
+            CUR_MIN=$((10#$(date -u +%M)))
+            CUR_SEC=$((10#$(date -u +%S)))
+            SEC_TO_NEXT_H02=$(( 3600 - (CUR_MIN * 60 + CUR_SEC) + 135 ))
+            if [ "$SEC_TO_NEXT_H02" -gt 3735 ]; then
+              SEC_TO_NEXT_H02=$(( SEC_TO_NEXT_H02 - 3600 ))
+            fi
+            # Wake at most every 1800s (30m) so even if a run failed mid-hour, we verify & retry within the same hour!
+            SLEEP_SEC="$SEC_TO_NEXT_H02"
+            if [ "$SLEEP_SEC" -gt 1800 ]; then
+              SLEEP_SEC=1800
+            fi
+            echo "  Sleeping ${SLEEP_SEC}s until next precision check..."
+            sleep "$SLEEP_SEC"
+          done

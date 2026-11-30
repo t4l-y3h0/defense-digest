@@ -944,7 +944,7 @@
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-canonical-v8') caches.delete(k);
+            if (k !== 'defense-pulse-canonical-v9') caches.delete(k);
           });
         }).catch(() => {});
       }
@@ -1107,6 +1107,19 @@
         const d = document.createElement("div");
         d.textContent = s || "";
         return d.innerHTML;
+      }
+
+      function tText(obj, lang) {
+        if (!obj) return "";
+        if (typeof obj === "string") return obj;
+        if (lang === "he") {
+          if (obj.he && /[\u0590-\u05FF]/.test(obj.he)) return obj.he;
+          for (const [k, v] of Object.entries(obj)) {
+            if (k.toLowerCase() !== "en" && typeof v === "string" && /[\u0590-\u05FF]/.test(v)) return v;
+          }
+          return obj.he || obj.He || obj.HE || obj.en || "";
+        }
+        return obj.en || obj.En || obj.EN || obj.he || "";
       }
 
       function toast(msg) {
@@ -2313,14 +2326,14 @@ ${relatedContext || "None"}`;
 
           const coverHtml = imgSrc ? `
             <div class="mag-cover-wrap">
-              <img src="${esc(imgSrc)}" alt="${esc(it.h[state.lang])}" loading="lazy" referrerpolicy="no-referrer" onerror="${fallbackJs}" />
+              <img src="${esc(imgSrc)}" alt="${esc(tText(it.h, state.lang))}" loading="lazy" referrerpolicy="no-referrer" onerror="${fallbackJs}" />
               ${it.priority === "high" ? `<span class="mag-breaking-pill">${he ? "עדיפות עליונה" : "Breaking"}</span>` : ""}
             </div>
           ` : "";
 
-          const figsStr = it.figs ? (it.figs[state.lang] || "") : "";
-          const whyStr = it.why ? (it.why[state.lang] || "") : "";
-          const ilStr = it.israel ? (it.israel[state.lang] || "") : "";
+          const figsStr = tText(it.figs, state.lang);
+          const whyStr = tText(it.why, state.lang);
+          const ilStr = tText(it.israel, state.lang);
           const itemCountryCodes = getItemCountryCodes(it);
           const countryEyebrowHtml = itemCountryCodes.length > 0
             ? itemCountryCodes.map(code => `<button type="button" class="eyebrow-country-btn" data-card-country="${esc(code)}">${esc(getCountryDisplay(code, he, true))}</button>`).join(" / ")
@@ -2334,8 +2347,8 @@ ${relatedContext || "None"}`;
                 <span class="mag-time">${formatShortTime(it._wend, he)}</span>
               </div>
 
-              <h2 class="mag-headline">${esc(it.h[state.lang])}</h2>
-              <p class="mag-summary">${esc(it.what[state.lang])}</p>
+              <h2 class="mag-headline">${esc(tText(it.h, state.lang))}</h2>
+              <p class="mag-summary">${esc(tText(it.what, state.lang))}</p>
 
               ${(figsStr || whyStr || ilStr) ? `
                 <details class="mag-details">
