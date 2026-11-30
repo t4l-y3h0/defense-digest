@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-1500",
+ "updated_at": "2026-11-30-1600",
  "dates": [
+  "2026-11-30-1600",
   "2026-11-30-1500",
   "2026-11-30-1130",
   "2026-11-30-0600",
@@ -281,6 +282,763 @@
   }
  ],
  "digests": {
+  "2026-11-30-1600": {
+   "date": "2026-11-30",
+   "slot": "1600",
+   "wstart": "2026-11-30T13:02:00Z",
+   "wend": "2026-11-30T14:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "New regional alliances in the GCC are shifting from procurement to local industrial expansion, heavily influenced by integrated air defense needs.",
+      "The Hellenic Navy's second FDI HN frigate, HS Nearchos, has arrived in Greece, marking a major milestone in Mediterranean naval modernization.",
+      "Japan is accelerating research into railguns and electromagnetic pulse (EMP) technologies to counter hypersonic and electronic threats."
+     ],
+     "he": [
+      "בריתות אזוריות חדשות במפרץ (GCC) עוברות מרכש להרחבת התעשייה המקומית, בהשפעה חזקה של צרכי הגנה אווירית משולבת.",
+      "הפריגטה השנייה מדגם FDI HN של הצי היווני, HS Nearchos, הגיעה ליוון, מה שמהווה אבן דרך משמעותית במודרניזציה הימית בים התיכון.",
+      "יפן מאיצה את המחקר בתחומי תותחי מסילה (Railguns) ופולס אלקטרומגנטי (EMP) כדי להתמודד עם איומים היפר-קוליים ואלקטרוניים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UAE",
+     "countryHe": "איחוד האמירויות הערביות",
+     "type": "Strategic Alliance",
+     "typeHe": "ברית אסטרטגית",
+     "h": {
+      "en": "GCC Shifts Toward Local Defense Industry Expansion Amid New Regional Alliances",
+      "he": "מדינות המפרץ עוברות להרחבת תעשיית הביטחון המקומית בצל בריתות אזוריות חדשות"
+     },
+     "s": {
+      "en": "The Gulf Cooperation Council (GCC) is moving beyond traditional 'off-the-shelf' buying toward building a localized defense industrial base. This shift is driven by the need for integrated regional air and missile defense architectures.",
+      "he": "מועצת שיתוף הפעולה של המפרץ (GCC) עוברת מרכש מסורתי של מוצרי מדף לבניית בסיס תעשייתי ביטחוני מקומי. המהלך מונע מהצורך בארכיטקטורות אזוריות משולבות להגנה אווירית וטילים."
+     },
+     "what": {
+      "en": "Middle East Bureau Chief Agnes Helou reports that GCC nations are increasingly prioritizing technology transfer and local production. This evolution is creating new regional alliances focused on shared security challenges, particularly in the air defense domain, where interoperability is critical for countering drone and missile threats.",
+      "he": "ראש דסק המזרח התיכון, אגנס חלו, מדווחת כי מדינות המפרץ מתעדפות יותר ויותר העברת טכנולוגיה וייצור מקומי. התפתחות זו יוצרת בריתות אזוריות חדשות המתמקדות באתגרי אבטחה משותפים, במיוחד בתחום ההגנה האווירית, שבו יכולת פעולה הדדית היא קריטית לסיכול איומי כטב״ם וטילים."
+     },
+     "figs": {
+      "seller": "Global Defense Firms",
+      "buyer": "GCC Nations",
+      "item": "Local Production & Tech Transfer",
+      "val": "Multiple Billions USD",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Global Defense Firms · buyer: GCC Nations · item: Local Production & Tech Transfer · val: Multiple Billions USD · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Global Defense Firms · רוכש/מפעיל: GCC Nations · מערכת/פרויקט: Local Production & Tech Transfer · היקף: Multiple Billions USD · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "This industrial shift reduces reliance on foreign suppliers and strengthens the collective defense posture of the Gulf states against regional adversaries.",
+      "he": "שינוי תעשייתי זה מפחית את ההסתמכות על ספקים זרים ומחזק את עמדת ההגנה הקולקטיבית של מדינות המפרץ מול יריבים אזוריים."
+     },
+     "israel": {
+      "en": "Israel is a key partner in the emerging 'Middle East Air Defense' (MEAD) framework, with Israeli firms like IAI and Rafael providing critical sensor and interceptor technologies that are increasingly integrated into GCC defense plans.",
+      "he": "ישראל היא שותפה מרכזית במסגרת 'הגנה אווירית למזרח התיכון' (MEAD) המתגבשת, כאשר חברות ישראליות כמו תע״א ורפאל מספקות טכנולוגיות חיישנים ומיירטים קריטיות המשולבות יותר ויותר בתוכניות ההגנה של המפרץ."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/MEDD-118-PB.00_05_30_02.Still006.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__a1",
+       "name_en": "Local Production & Tech Transfer",
+       "name_he": "Local Production & Tech Transfer (ברית אסטרטגית)",
+       "manufacturer": "Global Defense Firms",
+       "country": "UAE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Global Defense Firms · buyer: GCC Nations · item: Local Production & Tech Transfer · val: Multiple Billions USD · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+       "specs_he": "יצרן/ספק: Global Defense Firms · רוכש/מפעיל: GCC Nations · מערכת/פרויקט: Local Production & Tech Transfer · היקף: Multiple Billions USD · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GR",
+     "countryHe": "יוון",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "Hellenic Navy's Second FDI HN Frigate HS Nearchos Arrives in Greece",
+      "he": "הפריגטה השנייה של הצי היווני מדגם FDI HN, ה-HS Nearchos, הגיעה ליוון"
+     },
+     "s": {
+      "en": "The second FDI HN frigate, HS Nearchos (F-602), reached Greek waters on November 30, 2026. It was welcomed by the first-in-class HS Kimon and the USV Pyrpolitis.",
+      "he": "הפריגטה השנייה מדגם FDI HN, ה-HS Nearchos (F-602), הגיעה למים הטריטוריאליים של יוון ב-30 בנובמבר 2026. היא התקבלה על ידי ה-HS Kimon והכשב״ם Pyrpolitis."
+     },
+     "what": {
+      "en": "The arrival of HS Nearchos marks a critical step in the Hellenic Navy's fleet renewal program. Built by Naval Group, these frigates feature advanced digital capabilities and the SeaFire radar, designed for high-intensity multi-domain warfare.",
+      "he": "הגעתה של HS Nearchos מסמנת צעד קריטי בתוכנית חידוש הצי של הצי היווני. הפריגטות, שנבנו על ידי Naval Group, כוללות יכולות דיגיטליות מתקדמות ומכ״ם SeaFire, המיועדים ללוחמה רב-זירתית בעצימות גבוהה."
+     },
+     "figs": {
+      "seller": "Naval Group",
+      "buyer": "Hellenic Navy",
+      "item": "FDI HN Frigate",
+      "val": "EUR 3B (Total Program)",
+      "deal_date": "2022-03-24",
+      "rep_date": "2026-11-30",
+      "en": "seller: Naval Group · buyer: Hellenic Navy · item: FDI HN Frigate · val: EUR 3B (Total Program) · deal_date: 2022-03-24 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Hellenic Navy · מערכת/פרויקט: FDI HN Frigate · היקף: EUR 3B (Total Program) · תאריך: 2022-03-24 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "The FDI frigates provide Greece with superior anti-air and anti-submarine capabilities, essential for maintaining naval balance in the Eastern Mediterranean.",
+      "he": "פריגטות ה-FDI מספקות ליוון יכולות נגד מטוסים ונגד צוללות מעולות, החיוניות לשמירה על המאזן הימי במזרח הים התיכון."
+     },
+     "israel": {
+      "en": "The FDI HN frigates are expected to integrate advanced electronic warfare suites, a field where Israeli companies like Elbit Systems frequently collaborate with European shipbuilders.",
+      "he": "פריגטות ה-FDI HN צפויות לשלב חליפות לוחמה אלקטרונית מתקדמות, תחום שבו חברות ישראליות כמו אלביט מערכות משתפות פעולה לעיתים קרובות עם בוני ספינות אירופיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/"
+      }
+     ],
+     "geo": {
+      "lat": 37.94,
+      "lng": 23.63,
+      "label_en": "Salamis Naval Base, Greece",
+      "label_he": "בסיס הצי בסלמיס, יוון"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/FDI-HN-Frigate-HS-Nearchos-1.jpeg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__d1",
+       "name_en": "FDI HN Frigate",
+       "name_he": "FDI HN Frigate (פלטפורמה ימית)",
+       "manufacturer": "Naval Group",
+       "country": "GR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Naval Group · buyer: Hellenic Navy · item: FDI HN Frigate · val: EUR 3B (Total Program) · deal_date: 2022-03-24 · rep_date: 2026-11-30",
+       "specs_he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Hellenic Navy · מערכת/פרויקט: FDI HN Frigate · היקף: EUR 3B (Total Program) · תאריך: 2022-03-24 · דיווח: 2026-11-30"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Advanced Weaponry",
+     "typeHe": "נשק מתקדם",
+     "h": {
+      "en": "Japan Accelerates Railgun and EMP Research to Counter Hypersonic Threats",
+      "he": "יפן מאיצה את המחקר בתותחי מסילה ו-EMP להתמודדות עם איומים היפר-קוליים"
+     },
+     "s": {
+      "en": "The head of Japan's Acquisition, Technology and Logistics Agency (ATLA) visited research labs to review progress on railguns and electromagnetic pulse (EMP) technology. These systems are intended to bolster Japan's multi-layered air defense.",
+      "he": "ראש הסוכנות לרכש, טכנולוגיה ולוגיסטיקה של יפן (ATLA) ביקר במעבדות מחקר כדי לבחון את ההתקדמות בתותחי מסילה וטכנולוגיית פולס אלקטרומגנטי (EMP). מערכות אלו נועדו לחזק את ההגנה האווירית הרב-שכבתית של יפן."
+     },
+     "what": {
+      "en": "Commissioner Manabu Imakyurei toured the Ground Systems Research Center, receiving briefings on railgun trials, unmanned amphibious technology, and EMP research. Japan is prioritizing these 'game-changing' technologies to intercept hypersonic glide vehicles and disrupt enemy electronics.",
+      "he": "הנציב מנאבו אימקיוריי סייר במרכז לחקר מערכות קרקע וקיבל תדרוכים על ניסויי תותחי מסילה, טכנולוגיה אמפיבית בלתי מאוישת ומחקר EMP. יפן מתעדפת טכנולוגיות אלו כדי ליירט כלי רכב גלישה היפר-קוליים ולשבש מערכות אלקטרוניקה של האויב."
+     },
+     "why": {
+      "en": "Railguns offer high-velocity interception at a lower cost per shot compared to traditional missiles, while EMP provides a non-kinetic solution to swarm threats.",
+      "he": "תותחי מסילה מציעים יירוט במהירות גבוהה בעלות נמוכה לכל ירייה בהשוואה לטילים מסורתיים, בעוד ש-EMP מספק פתרון לא-קינטי לאיומי נחיל."
+     },
+     "israel": {
+      "en": "Israeli defense firms are global leaders in EMP protection and directed energy weapons, areas of potential future cooperation as Japan expands its advanced technology portfolio.",
+      "he": "חברות ביטחוניות ישראליות הן מובילות עולמיות במיגון EMP ונשק אנרגיה מכוונת, תחומים של שיתוף פעולה פוטנציאלי בעתיד ככל שיפן מרחיבה את פורטפוליו הטכנולוגיה המתקדמת שלה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/japans-acquisition-chief-checks-on-railgun-and-emp-research/"
+      }
+     ],
+     "geo": {
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "label_en": "Tokyo, Japan",
+      "label_he": "טוקיו, יפן"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3804.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__a2",
+       "name_en": "Advanced Weaponry",
+       "name_he": "נשק מתקדם",
+       "manufacturer": "JP",
+       "country": "JP",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Uncrewed Naval Warfare",
+     "typeHe": "לוחמה ימית בלתי מאוישת",
+     "h": {
+      "en": "Russia Hunts Ukrainian 'Mothership' Linked to Benghazi Sea Drone Attacks",
+      "he": "רוסיה צדה 'ספינת אם' אוקראינית הקשורה לתקיפות כשב״מים בבנגאזי"
+     },
+     "s": {
+      "en": "Russian maritime patrol aircraft are searching for a clandestine Ukrainian mothership believed to have launched sea drone attacks on Russian shipping near Benghazi, Libya. This indicates a significant expansion of Ukraine's naval reach.",
+      "he": "מטוסי סיור ימי רוסיים מחפשים ספינת אם אוקראינית חשאית שעל פי החשד שיגרה תקיפות כשב״מים נגד ספינות רוסיות ליד בנגאזי, לוב. הדבר מעיד על התרחבות משמעותית של הטווח הימי של אוקראינה."
+     },
+     "what": {
+      "en": "Reports suggest Ukraine utilized a merchant vessel as a 'mothership' to deploy Magura V5 or similar USVs far from the Black Sea. Russia has deployed IL-38 patrol aircraft to the region to locate the vessel and protect its interests in Libya.",
+      "he": "דיווחים מצביעים על כך שאוקראינה השתמשה בספינת סוחר כ'ספינת אם' לפריסת כשב״מי Magura V5 או דומים להם הרחק מהים השחור. רוסיה פרסה מטוסי סיור מסוג IL-38 לאזור כדי לאתר את הספינה ולהגן על האינטרסים שלה בלוב."
+     },
+     "why": {
+      "en": "The use of motherships allows Ukraine to strike Russian logistics and naval assets globally, bypassing the geographical constraints of the Black Sea.",
+      "he": "השימוש בספינות אם מאפשר לאוקראינה לתקוף לוגיסטיקה ונכסים ימיים רוסיים ברחבי העולם, תוך עקיפת המגבלות הגיאוגרפיות של הים השחור."
+     },
+     "israel": {
+      "en": "The tactic of using civilian-looking vessels for military drone launches is a known asymmetric warfare strategy that Israel monitors closely in the Red Sea and Mediterranean contexts.",
+      "he": "הטקטיקה של שימוש בכלי שיט בעלי מראה אזרחי לשיגור כטב״מים צבאיים היא אסטרטגיית לוחמה א-סימטרית מוכרת שישראל עוקבת אחריה מקרוב בהקשרי הים האדום והים התיכון."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
+      }
+     ],
+     "geo": {
+      "lat": 32.1167,
+      "lng": 20.0667,
+      "label_en": "Benghazi, Libya",
+      "label_he": "בנגאזי, לוב"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/IL38RussiaMothershipHunt-copy.jpg?w=1200",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__d2",
+       "name_en": "Uncrewed Naval Warfare",
+       "name_he": "לוחמה ימית בלתי מאוישת",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Industry Acquisition",
+     "typeHe": "רכישה בתעשייה",
+     "h": {
+      "en": "Cerberus to Acquire Airbus U.S. Space Business as Firm Pivots to Autonomous Aircraft",
+      "he": "סרברוס תרכוש את חטיבת החלל של איירבוס בארה״ב בעוד החברה עוברת להתמקד בכטב״מים"
+     },
+     "s": {
+      "en": "Investment firm Cerberus is set to buy the space business of Airbus's U.S. subsidiary. Airbus intends to refocus its American operations on the rapidly expanding autonomous aircraft and drone market.",
+      "he": "חברת ההשקעות סרברוס צפויה לרכוש את עסקי החלל של חברת הבת האמריקאית של איירבוס. איירבוס מתכוונת למקד מחדש את פעילותה בארה״ב בשוק המל״טים והמטוסים האוטונומיים המתרחב במהירות."
+     },
+     "what": {
+      "en": "The divestiture allows Airbus U.S. Space & Defense to 'double down' on uncrewed aerial systems (UAS). Cerberus will take over satellite and space-related contracts, while Airbus retains its focus on platforms like the Zephyr high-altitude platform station (HAPS).",
+      "he": "המכירה מאפשרת ל-Airbus U.S. Space & Defense להכפיל את מאמציה במערכות אוויריות בלתי מאוישות (UAS). סרברוס תשתלט על חוזי לוויינים וחלל, בעוד איירבוס תשמור על התמקדותה בפלטפורמות כמו ה-Zephyr (תחנת פלטפורמה בגובה רב - HAPS)."
+     },
+     "why": {
+      "en": "This move reflects a strategic prioritization of autonomous combat and surveillance platforms over traditional space hardware in the U.S. market.",
+      "he": "מהלך זה משקף תעדוף אסטרטגי של פלטפורמות לחימה ומעקב אוטונומיות על פני חומרת חלל מסורתית בשוק האמריקאי."
+     },
+     "israel": {
+      "en": "Airbus and Israeli defense firms (like IAI) have a history of cooperation in the UAS domain; a more focused Airbus UAS division could lead to new competitive or collaborative dynamics.",
+      "he": "לאיירבוס ולחברות ביטחוניות ישראליות (כמו תע״א) יש היסטוריה של שיתוף פעולה בתחום המל״טים; חטיבת מל״טים ממוקדת יותר של איירבוס עשויה להוביל לדינמיקה חדשה של תחרות או שיתוף פעולה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/investment-firm-cerberus-to-buy-space-business-of-us-airbus-arm/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2020/07/202002_Airbus_EO_Portfolio-2.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__b1",
+       "name_en": "Industry Acquisition",
+       "name_he": "רכישה בתעשייה",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CZ",
+     "countryHe": "צ׳כיה",
+     "type": "Supply Chain",
+     "typeHe": "שרשרת אספקה",
+     "h": {
+      "en": "CSG and Bochemie to Establish Ammonium Perchlorate Production in Czech Republic",
+      "he": "CSG ו-Bochemie יקימו ייצור של אמוניום פרכלורט בצ׳כיה"
+     },
+     "s": {
+      "en": "Czechoslovak Group (CSG) and Bochemie are forming a joint venture to produce ammonium perchlorate, a critical component for solid rocket motors. This aims to secure the European supply chain for missile and space propulsion.",
+      "he": "קבוצת צ׳כוסלובק (CSG) ו-Bochemie מקימות מיזם משותף לייצור אמוניום פרכלורט, מרכיב קריטי למנועי רקטות מוצקים. המטרה היא לאבטח את שרשרת האספקה האירופית להנעת טילים וחלל."
+     },
+     "what": {
+      "en": "CSG Defence will hold a 51% stake in the venture, located at Bochemie's site in Bohumín. Ammonium perchlorate is the primary oxidizer in solid propellants used by most modern tactical and strategic missiles.",
+      "he": "CSG Defence תחזיק ב-51% מהמיזם, שימוקם באתר של Bochemie בבוהומין. אמוניום פרכלורט הוא המחמצן העיקרי בהודפים מוצקים המשמשים את רוב הטילים הטקטיים והאסטרטגיים המודרניים."
+     },
+     "why": {
+      "en": "Europe currently faces a shortage of domestic solid fuel components; this facility enhances strategic autonomy for missile production programs like the Mistral or Enforcer.",
+      "he": "אירופה מתמודדת כיום עם מחסור ברכיבי דלק מוצק מקומיים; מתקן זה מגביר את האוטונומיה האסטרטגית עבור תוכניות ייצור טילים כמו ה-Mistral או ה-Enforcer."
+     },
+     "israel": {
+      "en": "Israel's Tomer (state-owned rocket motor manufacturer) maintains deep expertise in solid propellants; European industrial expansion in this sector offers opportunities for technical exchange.",
+      "he": "חברת 'תומר' הישראלית (יצרנית מנועי הרקטות הממשלתית) מחזיקה במומחיות עמוקה בהודפים מוצקים; התרחבות תעשייתית אירופית במגזר זה מציעה הזדמנויות לחילופין טכניים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/csg-und-bochemie-wollen-produktion-fuer-ammoniumperchlorat-in-tschechien-aufbauen/"
+      }
+     ],
+     "geo": {
+      "lat": 49.9047,
+      "lng": 18.3575,
+      "label_en": "Bohumín, Czech Republic",
+      "label_he": "בוהומין, צ׳כיה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2024/01/Raketanartillerie-Bundeswehr_Bild_Bundeswehr_Mario-Baehr.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__c1",
+       "name_en": "Supply Chain",
+       "name_he": "שרשרת אספקה",
+       "manufacturer": "CZ",
+       "country": "CZ",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Industry Consolidation",
+     "typeHe": "איחוד תעשיות",
+     "h": {
+      "en": "Private Equity Firms Carlyle and Piedrafita Acquire Key German Defense Suppliers",
+      "he": "קרנות ההשקעה Carlyle ו-Piedrafita רוכשות ספקי ביטחון גרמניים מרכזיים"
+     },
+     "s": {
+      "en": "Carlyle has agreed to acquire Stahlkontor, a Tier-1 supplier for aerospace and defense, while Spain's Piedrafita Systems acquired PMG Precision Mechanics. Both moves signal increased investment in the German defense supply chain.",
+      "he": "Carlyle הסכימה לרכוש את Stahlkontor, ספקית Tier-1 לתעופה וביטחון, בעוד Piedrafita Systems הספרדית רכשה את PMG Precision Mechanics. שני המהלכים מסמנים השקעה גוברת בשרשרת האספקה הביטחונית הגרמנית."
+     },
+     "what": {
+      "en": "Stahlkontor specializes in high-strength steel components for armored vehicles and naval vessels. PMG focuses on precision machining for defense and space. These acquisitions aim to scale production capacity to meet rising European defense demand.",
+      "he": "Stahlkontor מתמחה ברכיבי פלדה בעלי חוזק גבוה לרכבים משוריינים וכלי שיט. PMG מתמקדת בעיבוד שבבי מדויק לביטחון וחלל. רכישות אלו נועדו להגדיל את כושר הייצור כדי לעמוד בביקוש הביטחוני האירופי הגובר."
+     },
+     "figs": {
+      "seller": "Stahlkontor / PMG",
+      "buyer": "Carlyle / Piedrafita",
+      "item": "Company Acquisitions",
+      "val": "EUR 20M (Piedrafita investment)",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Stahlkontor / PMG · buyer: Carlyle / Piedrafita · item: Company Acquisitions · val: EUR 20M (Piedrafita investment) · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Stahlkontor / PMG · רוכש/מפעיל: Carlyle / Piedrafita · מערכת/פרויקט: Company Acquisitions · היקף: EUR 20M (Piedrafita investment) · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Consolidation of Tier-1 and Tier-2 suppliers is necessary to stabilize the production of complex platforms like the Leopard 2 tank and F126 frigates.",
+      "he": "איחוד של ספקי Tier-1 ו-Tier-2 נחוץ כדי לייצב את הייצור של פלטפורמות מורכבות כמו טנק הלאופרד 2 ופריגטות ה-F126."
+     },
+     "israel": {
+      "en": "Israeli firms supplying components for German platforms (e.g., Trophy APS for Leopard 2) rely on the stability of these Tier-1 German suppliers.",
+      "he": "חברות ישראליות המספקות רכיבים לפלטפורמות גרמניות (למשל, מערכת 'מעיל רוח' ללאופרד 2) מסתמכות על היציבות של ספקי Tier-1 גרמניים אלו."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/us-finanzinvestor-carlyle-uebernimmt-stahlkontor/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/piedrafita-systems-acquires-germanys-pmg-and-plans-to-invest-about-e20-million-in-production/"
+      }
+     ],
+     "geo": {
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "label_en": "Düsseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Sk-carlyle.png",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__d3",
+       "name_en": "Company Acquisitions",
+       "name_he": "Company Acquisitions (איחוד תעשיות)",
+       "manufacturer": "Stahlkontor / PMG",
+       "country": "DE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Stahlkontor / PMG · buyer: Carlyle / Piedrafita · item: Company Acquisitions · val: EUR 20M (Piedrafita investment) · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+       "specs_he": "יצרן/ספק: Stahlkontor / PMG · רוכש/מפעיל: Carlyle / Piedrafita · מערכת/פרויקט: Company Acquisitions · היקף: EUR 20M (Piedrafita investment) · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Russian Forces Prioritize Destruction of Ukrainian Radar Systems",
+      "he": "כוחות רוסיים מתעדפים השמדת מערכות מכ״ם אוקראיניות"
+     },
+     "s": {
+      "en": "Ukrainian Air Force spokesperson Yuriy Ihnat stated that Russian forces are increasingly targeting radar systems to blind Ukraine's air defense network.",
+      "he": "דובר חיל האוויר האוקראיני, יורי איגנאט, הצהיר כי כוחות רוסיים מתמקדים יותר ויותר במערכות מכ״ם כדי לעוור את רשת ההגנה האווירית של אוקראינה."
+     },
+     "what": {
+      "en": "The Russian military is using specialized anti-radiation missiles and loitering munitions to hunt Ukrainian mobile radar units. These radars are essential for detecting incoming cruise missiles and Shahed-type drones.",
+      "he": "הצבא הרוסי משתמש בטילים מיוחדים נגד קרינה ובחימוש משוטט כדי לצוד יחידות מכ״ם ניידות אוקראיניות. מכ״מים אלו חיוניים לזיהוי טילי שיוט נכנסים וכטב״מים מסוג שאהד."
+     },
+     "why": {
+      "en": "Neutralizing radar coverage is a prerequisite for large-scale Russian aerial strikes, as it prevents effective interception by SAM batteries.",
+      "he": "נטרול כיסוי המכ״ם הוא תנאי מוקדם לתקיפות אוויריות רוסיות בקנה מידה גדול, שכן הוא מונע יירוט יעיל על ידי סוללות טילים נגד מטוסים."
+     },
+     "israel": {
+      "en": "Ukraine has expressed interest in Israeli-made multi-mission radars (like ELTA's ELM-2084) due to their high survivability and advanced electronic counter-countermeasures (ECCM).",
+      "he": "אוקראינה הביעה עניין במכ״מים רב-משימתיים מתוצרת ישראל (כמו ה-ELM-2084 של אלתא) בשל שרידותם הגבוהה ויכולות הנגד-נגד לוחמה אלקטרונית (ECCM) המתקדמות שלהם."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189947-russian-forces-consider-ukrainian-radar-systems-priority-targets-ihnat.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2024_02/thumb_files/630_360_1708511547-184.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__a3",
+       "name_en": "Electronic Warfare",
+       "name_he": "לוחמה אלקטרונית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Ukraine Neutralizes 104 of 139 Russian Drones in Overnight Attacks",
+      "he": "בקצרה: אוקראינה נטרלה 104 מתוך 139 כטב״מים רוסיים בתקיפות לילה"
+     },
+     "s": {
+      "en": "Ukrainian air defense forces intercepted 104 drones launched by Russia overnight, while 20 additional attacks targeted the Dnipropetrovsk region, damaging civilian infrastructure.",
+      "he": "כוחות ההגנה האווירית של אוקראינה יירטו 104 כטב״מים ששיגרה רוסיה במהלך הלילה, בעוד 20 תקיפות נוספות כוונו לאזור דניפרופטרובסק וגרמו נזק לתשתיות אזרחיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4189909-air-defense-forces-down-104-drones-launched-by-russia-agaist-ukraine-overnight.html"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיית הגנה",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1796018537-369.jpeg",
+     "geo": {
+      "lat": 50.6082,
+      "lng": 30.4368,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-30-1600__a4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיית הגנה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 1 briefly noted.",
+     "Country focus: Germany (D3), UAE/GCC (A1), Japan (A2), Greece (D1), Ukraine (D2, A3, A4).",
+     "Deduplication: CV90 and M-346 stories excluded as they were recently covered."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (D3), איחוד האמירויות/מפרץ (A1), יפן (A2), יוון (D1), אוקראינה (D2, A3, A4).",
+     "מניעת כפילויות: סיפורי ה-CV90 וה-M-346 הוצאו מכיוון שסוקרו לאחרונה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of Israeli sensors into the new GCC regional air defense architecture.",
+     "Operational deployment of HS Nearchos and its impact on Aegean naval dynamics.",
+     "Russian countermeasures against Ukrainian 'mothership' tactics in the Mediterranean.",
+     "Progress of Japan's railgun trials toward a ship-mounted prototype."
+    ],
+    "he": [
+     "שילוב חיישנים ישראליים בארכיטקטורת ההגנה האווירית האזורית החדשה של המפרץ.",
+     "פריסה מבצעית של HS Nearchos והשפעתה על הדינמיקה הימית בים האגאי.",
+     "צעדי נגד רוסיים נגד טקטיקת 'ספינת האם' האוקראינית בים התיכון.",
+     "התקדמות ניסויי תותח המסילה של יפן לקראת אב-טיפוס המותקן על ספינה."
+    ]
+   },
+   "edition_key": "2026-11-30-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/MEDD-118-PB.00_05_30_02.Still006.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "GCC Shifts Toward Local Defense Industry Expansion Amid New Regional Alliances",
+     "caption_he": "מדינות המפרץ עוברות להרחבת תעשיית הביטחון המקומית בצל בריתות אזוריות חדשות",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-30-1600/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/FDI-HN-Frigate-HS-Nearchos-1.jpeg",
+     "outlet": "navalnews.com",
+     "caption_en": "Hellenic Navy's Second FDI HN Frigate HS Nearchos Arrives in Greece",
+     "caption_he": "הפריגטה השנייה של הצי היווני מדגם FDI HN, ה-HS Nearchos, הגיעה ליוון",
+     "credit_en": "Photo via navalnews.com",
+     "credit_he": "תמונה דרך navalnews.com",
+     "local_src": "img/2026-11-30-1600/D1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3804.jpg",
+     "outlet": "defence-blog.com",
+     "caption_en": "Japan Accelerates Railgun and EMP Research to Counter Hypersonic Threats",
+     "caption_he": "יפן מאיצה את המחקר בתותחי מסילה ו-EMP להתמודדות עם איומים היפר-קוליים",
+     "credit_en": "Photo via defence-blog.com",
+     "credit_he": "תמונה דרך defence-blog.com",
+     "local_src": "img/2026-11-30-1600/A2.jpg"
+    },
+    "D2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/IL38RussiaMothershipHunt-copy.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "Russia Hunts Ukrainian 'Mothership' Linked to Benghazi Sea Drone Attacks",
+     "caption_he": "רוסיה צדה 'ספינת אם' אוקראינית הקשורה לתקיפות כשב״מים בבנגאזי",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-11-30-1600/D2.jpg"
+    },
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2020/07/202002_Airbus_EO_Portfolio-2.jpg",
+     "outlet": "breakingdefense.com",
+     "caption_en": "Cerberus to Acquire Airbus U.S. Space Business as Firm Pivots to Autonomous Aircraft",
+     "caption_he": "סרברוס תרכוש את חטיבת החלל של איירבוס בארה״ב בעוד החברה עוברת להתמקד בכטב״מים",
+     "credit_en": "Photo via breakingdefense.com",
+     "credit_he": "תמונה דרך breakingdefense.com",
+     "local_src": "img/2026-11-30-1600/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2024/01/Raketanartillerie-Bundeswehr_Bild_Bundeswehr_Mario-Baehr.jpg",
+     "outlet": "hartpunkt.de",
+     "caption_en": "CSG and Bochemie to Establish Ammonium Perchlorate Production in Czech Republic",
+     "caption_he": "CSG ו-Bochemie יקימו ייצור של אמוניום פרכלורט בצ׳כיה",
+     "credit_en": "Photo via hartpunkt.de",
+     "credit_he": "תמונה דרך hartpunkt.de",
+     "local_src": "img/2026-11-30-1600/C1.jpg"
+    },
+    "D3": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Sk-carlyle.png",
+     "outlet": "hartpunkt.de",
+     "caption_en": "Private Equity Firms Carlyle and Piedrafita Acquire Key German Defense Suppliers",
+     "caption_he": "קרנות ההשקעה Carlyle ו-Piedrafita רוכשות ספקי ביטחון גרמניים מרכזיים",
+     "credit_en": "Photo via hartpunkt.de",
+     "credit_he": "תמונה דרך hartpunkt.de",
+     "local_src": "img/2026-11-30-1600/D3.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2024_02/thumb_files/630_360_1708511547-184.jpg",
+     "outlet": "static.ukrinform.com",
+     "caption_en": "Russian Forces Prioritize Destruction of Ukrainian Radar Systems",
+     "caption_he": "כוחות רוסיים מתעדפים השמדת מערכות מכ״ם אוקראיניות",
+     "credit_en": "Photo via static.ukrinform.com",
+     "credit_he": "תמונה דרך static.ukrinform.com",
+     "local_src": "img/2026-11-30-1600/A3.jpg"
+    },
+    "A4": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1796018537-369.jpeg",
+     "outlet": "static.ukrinform.com",
+     "caption_en": "Briefly noted: Ukraine Neutralizes 104 of 139 Russian Drones in Overnight Attacks",
+     "caption_he": "בקצרה: אוקראינה נטרלה 104 מתוך 139 כטב״מים רוסיים בתקיפות לילה",
+     "credit_en": "Photo via static.ukrinform.com",
+     "credit_he": "תמונה דרך static.ukrinform.com",
+     "local_src": "img/2026-11-30-1600/A4.jpg"
+    }
+   }
+  },
   "2026-11-30-1500": {
    "date": "2026-11-30",
    "slot": "1500",
