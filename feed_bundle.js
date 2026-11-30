@@ -287,19 +287,17 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-11-30-1800": {
    "date": "2026-11-30",
    "slot": "1800",
-   "wstart": "2026-11-30T06:18:00Z",
-   "wend": "2026-11-30T16:18:00Z",
+   "wstart": "2026-11-30T02:20:00Z",
+   "wend": "2026-11-30T16:20:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "Israeli Air Force establishes the 167th and 168th Wings to optimize air defense command and integrate wartime lessons.",
-      "Elbit Systems showcases multi-layered counter-drone solutions including the Iron Hawk interceptor at Defense Blog.",
-      "Hellenic Navy's second FDI HN frigate HS Nearchos arrives in Greece, welcomed by national naval assets."
+      "Elbit Systems Unveils Iron Hawk Interceptor Drone and Proximity-Fuzed 30mm Round for Layered C-UAS",
+      "India’s Bhargavastra Counter-Swarm Drone System Clears Key Pokhran Field Trials"
      ],
      "he": [
-      "חיל האוויר הישראלי מקים את כנפות 167 ו-168 לייעול פיקוד ההגנה האווירית ושילוב לקחי המלחמה.",
-      "אלביט מערכות מציגה פתרונות הגנה רב-שכבתיים נגד רחפנים הכוללים את המיירט Iron Hawk.",
-      "הפְּריגָטה השנייה מסדרת FDI HN של הצי היווני, HS Nearchos, מגיעה ליוון ומתקבלת על ידי כוחות הצי."
+      "אלביט מערכות חושפת את רחפן היירוט Iron Hawk ותחמושת 30 מ״מ עם מרעום קרבה להגנה שכבתית נגד כטב״מים",
+      "מערכת נגד נחילי כטב״מים Bhargavastra של הודו עוברת בהצלחה ניסויי שדה מרכזיים בפוקהרן"
      ]
     }
    },
@@ -313,117 +311,37 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "country": "IL",
      "countryHe": "ישראל",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
+     "type": "C-UAS & Air Defense",
+     "typeHe": "הגנה אווירית ונגד כטב״מים",
      "h": {
-      "en": "Israeli Air Force Establishes 167th and 168th Wings to Expand Air Defense Array",
-      "he": "חיל האוויר מקים את כנפות 167 ו-168 להרחבת מערך ההגנה האווירית"
+      "en": "Elbit Systems Unveils Iron Hawk Interceptor Drone and Proximity-Fuzed 30mm Round for Layered C-UAS",
+      "he": "אלביט מערכות חושפת את רחפן היירוט Iron Hawk ותחמושת 30 מ״מ עם מרעום קרבה להגנה שכבתית נגד כטב״מים"
      },
      "s": {
-      "en": "The Israeli Air Force officially established two new wings, the 167th and 168th, to oversee expanding regional air defense arrays. This structural reform integrates critical wartime lessons to enhance operational effectiveness across northern and southern sectors.",
-      "he": "חיל האוויר חנך רשמית שתי כנפות חדשות, 167 ו-168, במטרה לפקד על מערך ההגנה האווירית המתרחב. הרפורמה המבנית משלבת לקחי מלחמה קריטיים לשיפור האפקטיביות המבצעית בגזרות הצפון והדרום."
+      "en": "Elbit Systems demonstrated a comprehensive layered counter-drone architecture featuring the Iron Hawk autonomous interceptor and proximity-fuzed 30mm rounds. The live demonstrations highlight innovative, cost-effective solutions against evolving drone swarm tactics.",
+      "he": "אלביט מערכות הדגימה ארכיטקטורת הגנה שכבתית מתקדמת נגד רחפנים הכוללת את רחפן היירוט האוטונומי Iron Hawk ותחמושת 30 מ״מ מתפוצצת קרבה. הדธמונציות החיות מדגישות פתרונות חדשניים וחסכוניים מול טקטיקות מתפתחות של נחילי כטב״מים."
      },
      "what": {
-      "en": "In a ceremony headed by the IAF Commander, the military inaugurated the 167th Wing to oversee the southern sector and the 168th Wing for the northern sector. The reorganization aims to strengthen battalion command structures, optimize routine defense readiness, and improve emergency responsiveness against diverse aerial threats.",
-      "he": "בטקס בראשות מפקד חיל האוויר, חנך הצבא את כנף 167 כאחראית על הגזרה הדרומית ואת כנף 168 על הגזרה הצפונית. ארגון מחדש זה נועד לחזק את פיקוד הגדודים, לייעל את הכוננות השוטפת ולשפר את המענה בחירום מול מגוון איומים אוויריים."
-     },
-     "figs": {
-      "seller": "IAF / MAFAT",
-      "buyer": "Israel Air Defense Array",
-      "item": "Air Defense Command Wings",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: IAF / MAFAT · buyer: Israel Air Defense Array · item: Air Defense Command Wings · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: IAF / MAFAT · רוכש/מפעיל: Israel Air Defense Array · מערכת/פרויקט: Air Defense Command Wings · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Enhances command-and-control granularity for complex multi-threat aerial environments, ensuring scalable responses to UAV and missile salvos.",
-      "he": "משפר את רמת הפיקוד והשליטה בסביבות רב-מיוט מורכבות, ומבטיח מענה מדורג למטחי כטב״מים וטילים."
-     },
-     "israel": {
-      "en": "Directly transforms Israel's aerial defense architecture by decentralizing command responsibilities under newly formed operational wings.",
-      "he": "משנה באופן ישיר את ארכיטקטורת ההגנה האווירית של ישראל באמצעות αποκένדרוס סמכויות הפיקוד תחת כנפות מבצעיות חדשות."
-     },
-     "src": [
-      {
-       "t": "manniefabian X",
-       "u": "https://x.com/manniefabian/status/2127417502179172451"
-      },
-      {
-       "t": "IAF Site",
-       "u": "https://x.com/IAFsite/status/2127413460388516063"
-      }
-     ],
-     "geo": {
-      "lat": 31.89,
-      "lng": 34.81,
-      "label_en": "Palmachim Airbase, Israel",
-      "label_he": "בסיס פלמחים, ישראל"
-     },
-     "systems": [
-      {
-       "name_en": "Air Defense Array Command Network",
-       "name_en_he": "רשת פיקוד מערך ההגנה האווירית",
-       "manufacturer": "IAF / Rafael",
-       "country": "Israel",
-       "category_en": "C2 Air Defense Network",
-       "category_he": "רשת פיקוד ושליטה להגנה אווירית",
-       "specs_en": "Integrated multi-tier radar and interceptor command structure.",
-       "specs_he": "מבנה פיקוד משולב רב-שכבתי למכ״מים ומיירטים."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYYWldIXkAEaq5w.jpg",
-     "photo_outlet": "Mannie Fabian / X",
-     "photo_credit_en": "Photo: Mannie Fabian via X",
-     "photo_credit_he": "תמונה: מאני פביאן דרך X",
-     "photo_caption_en": "IAF air defense leadership at the new wing activation ceremony.",
-     "photo_caption_he": "פיקוד ההגנה האווירית של חיל האוויר בטקס חנוכת הכנפות החדשות.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IL",
-     "countryHe": "ישראל",
-     "type": "C-UAS / Interceptor Drone",
-     "typeHe": "הגנה אווירית / כטב״ם מיירט",
-     "h": {
-      "en": "Elbit Systems Unveils Iron Hawk Interceptor and Multi-Layered Counter-Drone Architecture",
-      "he": "אלביט מערכות חושפת את המיירט Iron Hawk וארכיטקטורת הגנה רב-שכבתית נגד רחפנים"
-     },
-     "s": {
-      "en": "Elbit Systems has showcased advanced multi-layered tactical defense mechanisms designed to neutralize cheap attack drones and swarms. The portfolio highlights the newly detailed Iron Hawk interceptor drone tailored for mobile frontline troops.",
-      "he": "אלביט מערכות הציגה מנגנוני הגנה טקטיים רב-שכבתיים מתקדמים שנועדו לנטרל מל״טי תקיפה זולים ונחילי רחפנים. הפורטפוליו מדגיש את כטב״ם היירוט Iron Hawk החדש המותאם לכוחות קרקע ניידים."
-     },
-     "what": {
-      "en": "With low-cost attack drones emerging as a primary frontline hazard, Elbit demonstrated layered interception options, putting a spotlight on the Iron Hawk system. The interceptor integrates optical guidance and high-speed maneuvering capabilities to defeat hostile loitering munitions directly over maneuvering units.",
-      "he": "על רקע הפיכתם של מל״טי תקיפה זולים לאיום מרכזי בשדה הקורב, אלביט הדגימה אפשרויות יירוט רב-שכבתיות תוך שימת דגש על מערכת Iron Hawk. המיירט משלב הנחיה אופטית ויכולות תמרון מהירות לנטרול חימוש משוטט עוין ישירות מעל כוחות מתמרנים."
+      "en": "During live demonstrations held on Monday, Elbit Systems showcased its new layered counter-unmanned aerial systems (C-UAS) portfolio. The presentation centered on the Iron Hawk autonomous interceptor drone designed specifically for intercepting small hostile drones, alongside a novel 30mm cannon round engineered to detonate in proximity to target swarms rather than requiring direct physical impacts.",
+      "he": "במהלך הדגמות חי שנערכו ביום שני, הציגה אלביט מערכות את תיק המוצרים החדש שלה להגנה מרחבית שכבתית נגד כטב״מים. המצגת התמקדה ברחפן היירוט האוטונומי Iron Hawk המיועד במיוחד ליירוט כטב״מים עוינים קטנים, לצד פגז תותח 30 מ״מ חדש שתוכנן להתפוצץ בקרבת נחיל המטרה ללא צורך בפגיעה פיזית ישירה."
      },
      "figs": {
       "seller": "Elbit Systems",
-      "buyer": "Global Defense Forces",
-      "item": "Iron Hawk C-UAS Interceptor",
+      "buyer": "Global Markets",
+      "item": "Iron Hawk C-UAS and 30mm Proximity Munition",
       "val": "N/A",
       "deal_date": "2026-11-30",
       "rep_date": "2026-11-30",
-      "en": "seller: Elbit Systems · buyer: Global Defense Forces · item: Iron Hawk C-UAS Interceptor · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Defense Forces · מערכת/פרויקט: Iron Hawk C-UAS Interceptor · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      "en": "seller: Elbit Systems · buyer: Global Markets · item: Iron Hawk C-UAS and 30mm Proximity Munition · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Markets · מערכת/פרויקט: Iron Hawk C-UAS and 30mm Proximity Munition · תאריך: 2026-11-30 · דיווח: 2026-11-30"
      },
      "why": {
-      "en": "Provides kinetic frontline solutions against saturated low-cost drone threats that conventional missile batteries cannot economically engage.",
-      "he": "מספק פתרונות קינטיים קדמיים נגד איומי רחפנים זולים ורוויים שסוללות טילים קונבנציונליות אינן יכולות ליירט באופן כלכלי."
+      "en": "As low-cost drone swarms proliferate across modern battlefields, traditional missile interception becomes economically unsustainable. Elbit's dual approach offers high-volume, cost-effective mitigation for ground forces.",
+      "he": "ככל שנחילי כטב״מים זולים מתרבים בשדות הקור המסורתיים, יירוט טילים מסורתי הופך לבלתי בר-קיימא מבחינה כלכלית. הגישה הכפולה של אלביט מציעה פתרון בעל נפח גבוה וחסכוני עבור כוחות יבשתיים."
      },
      "israel": {
-      "en": "Showcases Israeli defense industrial adaptability in rapidly fielding cost-effective kinetic countermeasures against asymmetrical drone warfare.",
-      "he": "מציג את כושר ההסתגלות של התעשייה הביטחונית הישראלית בפיתוח אמצעי נגד קינטיים משתלמים ללוחמת כטב״מים אסימטרית."
+      "en": "Developed entirely by Israeli defense titan Elbit Systems, these technologies directly address the operational lessons learned by צה״ל (IDF) across multiple recent operational theatres.",
+      "he": "פותח במלואו על ידי ענקית הביטחון הישראלית אלביט מערכות, טכנולוגיות אלו נותנות מענה ישיר ללקחים המבצעיים של צה״ל במגוון זירות פעילות לאחרונה."
      },
      "src": [
       {
@@ -432,28 +350,29 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "geo": {
-      "lat": 32.08,
-      "lng": 34.85,
-      "label_en": "Elbit Systems, Haifa, Israel",
-      "label_he": "אלביט מערכות, חיפה, ישראל"
+      "lat": 32.1093,
+      "lng": 34.8555,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
      },
      "systems": [
       {
-       "name_en": "Iron Hawk",
-       "name_en_he": "איירון הוק",
+       "name_en": "Iron Hawk C-UAS",
+       "name_he": "Iron Hawk C-UAS",
        "manufacturer": "Elbit Systems",
        "country": "Israel",
-       "category_en": "Counter-UAS Interceptor Drone",
-       "category_he": "כטב״ם מיירט נגד רחפנים",
-       "specs_en": "Optical tracking, kinetic impact, autonomous swarm engagement.",
-       "specs_he": "מעקב אופטי, פגיעה קינטית, מעורבות אוטונומית בנחילים."
+       "category_en": "Autonomous Interceptor Drone",
+       "category_he": "רחפן יירוט אוטונומי",
+       "specs_en": "Autonomous targeting, kinetic defeat of small drones, swarming defense capability.",
+       "specs_he": "איכון אוטונומי, השמדה קינטית של כטב״מים קטנים, יכולת הגנה נגד נחילים."
       }
      ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/iron-hawk.jpg",
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/elbit-drone-defense.jpg",
      "photo_outlet": "Defence Blog",
      "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: בלוג ההגנה",
-     "photo_caption_en": "תצורת כטב״ם היירוט Iron Hawk מבית אלביט.",
+     "photo_credit_he": "תמונה: בלוג הביטחון",
+     "photo_caption_en": "Elbit Systems live demonstration of counter-swarm technologies.",
+     "photo_caption_he": "הדגמה חי של אלביט מערכות לטכנולוגיות נגד נחילי כטב״מים.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -466,820 +385,64 @@ window.DEFENSE_BRIEF_FEED = {
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "DE",
-     "countryHe": "גרמניה",
-     "type": "Combat Aircraft",
-     "typeHe": "מטוס קרב",
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "C-UAS Trials",
+     "typeHe": "ניסויי הגנה אווירית",
      "h": {
-      "en": "Northrop Grumman and Rheinmetall Roll Out First German-Built F-35 Center Fuselage",
-      "he": "נורת'רופ גרומן וריינמטאל משיקות את גוף המרכז הראשון של F-35 בייצור גרמני"
+      "en": "India’s Bhargavastra Counter-Swarm Drone System Clears Key Pokhran Field Trials",
+      "he": "מערכת נגד נחילי כטב״מים Bhargavastra של הודו עוברת בהצלחה ניסויי שדה מרכזיים בפוקהרן"
      },
      "s": {
-      "en": "Rheinmetall and Northrop Grumman have successfully rolled out the first F-35 center fuselage manufactured at Rheinmetall's new facility in Weeze, Germany. The milestone follows three years of intensive workforce training and industrial technology transfer.",
-      "he": "ריינמטאל ונורת'רופ גרומן השלימו בהצלחה את השקת גוף המרכז הראשון של מטוס F-35 שיוצר במתקן החדש של ריינמטאל בווצה, גרמניה. ציון הדרך מגיע לאחר שלוש שנים של הכשרת עובדים אינטנסיבית והעברת טכנולוגיה תעשייתית."
+      "en": "Solar Defence and Aerospace Limited has successfully completed in-house trials of its vehicle-mounted Bhargavastra counter-swarm drone system at Pokhran. The milestone paves the way for enhanced domestic air defense integration.",
+      "he": "חברת סולאר דיפנס אנד ארוספייס השלימה בהצלחה ניסויים פנימיים למערכת הרכב לנטרול נחילי כטב״מים Bhargavastra בפוקהרן. אבן הדרך סוללת את הדרך לשילוב מוגבר בהגנה האווירית המקומית."
      },
      "what": {
-      "en": "The Weeze facility completed its inaugural F-35 center fuselage after Northrop Grumman provided extensive technical assistance and training to German personnel. The site is designed to anchor European production and maintenance participation in the global F-35 industrial ecosystem.",
-      "he": "מתקן ווצה השלים את גוף המרכז הראשון של F-35 לאחר שנורת'רופ גרומן סיפקה סיוע טכני והכשרה מקיפה לצוותים הגרמניים. האתר מיועד לשמש עוגן לייצור אירופאי ולתחזוקה במסגרת האקולוגית התעשייתית הגלובלית של ה-F-35."
-     },
-     "figs": {
-      "seller": "Northrop Grumman / Rheinmetall",
-      "buyer": "Global F-35 Program",
-      "item": "F-35 Center Fuselage",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Northrop Grumman / Rheinmetall · buyer: Global F-35 Program · item: F-35 Center Fuselage · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Northrop Grumman / Rheinmetall · רוכש/מפעיל: Global F-35 Program · מערכת/פרויקט: F-35 Center Fuselage · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      "en": "Solar Defence and Aerospace Limited (SDAL) completed comprehensive field firing and performance trials for the Bhargavastra system at the Pokhran field firing ranges. The vehicle-mounted platform is specifically engineered to detect, track, and neutralize hostile drone swarms threatening armored columns and static military infrastructure.",
+      "he": "חברת סולאר דיפנס אנד ארוספייס (SDAL) השלימה ניסויי שדה וירי מקיפים עבור מערכת Bhargavastra בטווח הניסויים בפוקהרן. הפלטפורמה המותקנת על גבי רכב מתוכננת במיוחד לגלות, לעקוב ולנטרול נחילי כטב״מים עוינים המאיימים על טורים משוריינים ותשתיות צבאיות נייחות."
      },
      "why": {
-      "en": "Expands European sovereign manufacturing capacity for fifth-generation combat aircraft components amidst rising continental defense demand.",
-      "he": "מרחיב את כושר הייצור הריבוני באירופה עבור רכיבי מטוסי קרב מהדור החמישי על רקע הביטחון הביטחוני היבשתי העולה."
+      "en": "Surge in drone warfare demands mobile, highly responsive counter-swarm mechanisms capable of protecting mobile formations on modern contested borders.",
+      "he": "הזינוק בלוחמת הכטב״מים דורש מנגנוני הגנה ניידים ורספונסיביים ביותר נגד נחילים המסוגלים להגן על תצורות ניידות בגבולות עוינים מודרניים."
      },
      "israel": {
-      "en": "Relevant to global F-35 supply chains and interoperability standards shared by allied operators including Israel.",
-      "he": "רלוונטי לשרשראות אספקה גלובליות של F-35 ולתקני תאימות משותפים למפעילות בעלות ברית ובהן ישראל."
+      "en": "India continues to benchmark its domestic C-UAS innovations against lessons shared through defense industrial cooperation with Israeli partners.",
+      "he": "הודו ממשיכה לבחון את חידושי ה-C-UAS המקומיים שלה אל מול לקחים המשותפים במסגרת שיתוף הפעולה התעשייתי-ביטחוני עם שותפים ישראליים."
      },
      "src": [
       {
-       "t": "NatSecLedger X",
-       "u": "https://x.com/NatSecLedger/status/2127404659958599817"
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/india-bhagavastra-counter-dronetrial/"
       }
      ],
      "geo": {
-      "lat": 51.59,
-      "lng": 6.15,
-      "label_en": "Weeze, Germany",
-      "label_he": "ווצה, גרמניה"
+      "lat": 27.0934,
+      "lng": 71.9184,
+      "label_en": "Pokhran, India",
+      "label_he": "פוקהרן, הודו"
      },
      "systems": [
       {
-       "name_en": "F-35 Lightning II",
-       "name_en_he": "F-35 לייטנינג II",
-       "manufacturer": "Lockheed Martin / Northrop Grumman",
-       "country": "USA / Germany",
-       "category_en": "Fifth-Generation Stealth Fighter",
-       "category_he": "מטוס קרב חמקן מהדור החמישי",
-       "specs_en": "Single-seat stealth multirole combat aircraft.",
-       "specs_he": "מטוס קרב רב-משימתי חמקן חד-מושבי."
+       "name_en": "Bhargavastra",
+       "name_he": "Bhargavastra",
+       "manufacturer": "Solar Defence and Aerospace Limited",
+       "country": "India",
+       "category_en": "Vehicle-Mounted Counter-Swarm System",
+       "category_he": "מערכת ניידת נגד נחילי כטב״מים",
+       "specs_en": "Vehicle chassis, radar tracking, soft and hard kill counter-swarm mechanisms.",
+       "specs_he": "שלדת רכב, מעקב מכ״ם, מנגנוני נטרול רכים וקשים נגד נחילים."
       }
      ],
-     "photo_url": "https://pbs.twimg.com/media/HYYO3iDWwAAzMuO.jpg",
-     "photo_outlet": "NatSecLedger / X",
-     "photo_credit_en": "Photo: Northrop Grumman / Rheinmetall",
-     "photo_credit_he": "תמונה: נורת'רופ גרומן / ריינמטאל",
-     "photo_caption_en": "גוף המרכז הראשון של F-35 תוצרת גרמניה שהושק בווצה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A3",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "Airborne Early Warning",
-     "typeHe": "אזהרה ובקרה מוקדמת מוטסת",
-     "h": {
-      "en": "Ukrainian Air Force First Publicly Shows Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
-      "he": "חיל האוויר האוקראיני חושף לראשונה פומבית את מטוס האזהרה והבקרה Saab 340 ASC 890"
-     },
-     "s": {
-      "en": "The Ukrainian Air Force has officially acknowledged the combat deployment of the Saab 340 ASC 890 Airborne Early Warning and Control aircraft supplied by Sweden. Operating since March, the radar aircraft significantly enhances long-range missile and aerial threat detection.",
-      "he": "חיל האוויר האוקראיני אישר רשמית את הפעלתם המבצעית של מטוסי התרעה ובקרה מסוג Saab 340 ASC 890 שסופקו על ידי שוודיה. המטוס, הפעיל מאז מרץ, משפר משמעותית את גילוי הטילים ואיומי האוויר לטווח רחוק."
-     },
-     "what": {
-      "en": "Defense reports confirmed that Ukraine is actively utilizing the Swedish-supplied Saab 340 AEW&C platform equipped with advanced dorsal radar antennas. The aircraft provides critical air picture data, tracking incoming cruise and ballistic threats far beyond ground radar horizons.",
-      "he": "דשנויי הגנה אישרו כי אוקראינה עושה שימוש פעיל בפלטפורמת ההתרעה Saab 340 שסופקה משוודיה ומצוידת באנטנות מכ״ם גב מתקדמות. המטוס מספק נתוני תמונת אוויר קריטיים, ועוקב אחר איומי שייט ובליסטיים הרבה מעבר לאופק המכ״מים הקרקיעיים."
-     },
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/4/2026/11/bhargavastra-trial.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Army Technology",
+     "photo_credit_he": "תמונה: ארמי טכנולוג'י",
+     "photo_caption_en": "Bhargavastra system undergoing trials at Pokhran.",
+     "photo_caption_he": "מערכת Bhargavastra עוברת ניסויים בפוקהרן.",
      "figs": {
-      "seller": "Sweden",
-      "buyer": "Ukraine Air Force",
-      "item": "Saab 340 ASC 890 AEW&C",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Sweden · buyer: Ukraine Air Force · item: Saab 340 ASC 890 AEW&C · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Sweden · רוכש/מפעיל: Ukraine Air Force · מערכת/פרויקט: Saab 340 ASC 890 AEW&C · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
      },
-     "why": {
-      "en": "Bridges critical radar coverage gaps for contested airspace, enabling proactive interception of deep-strike vectors.",
-      "he": "מגשר על פערי כיסוי מכ״ם קריטיים במרחב אווירי עוין ומאפשר יירוט יזום של וקטורי תקיפה עמוקים."
-     },
-     "israel": {
-      "en": "Demonstrates the vital operational value of airborne early warning platforms in modern high-intensity air defense campaigns.",
-      "he": "ממחיש את הערך המבצעי הקריטי של פלטפורמות התרעה מוטסות במערכות הגנה אווירית מודרניות בעצימות גבוהה."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
-      }
-     ],
-     "geo": {
-      "lat": 50.45,
-      "lng": 30.52,
-      "label_en": "Kyiv, Ukraine",
-      "label_he": "קייב, אוקראינה"
-     },
-     "systems": [
-      {
-       "name_en": "Saab 340 ASC 890",
-       "name_en_he": "סאב 340 ASC 890",
-       "manufacturer": "Saab",
-       "country": "Sweden",
-       "category_en": "Airborne Early Warning and Control (AEW&C)",
-       "category_he": "מטוס התרעה ובקרה מוטס (אዋ״ק)",
-       "specs_en": "Erieye AESA radar system; long-range air and maritime surveillance.",
-       "specs_en_he": "מערכת מכ״ם אקטיבית Erieye; פיקוח אווירי וימי לטווח ארוך."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/saab-340.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: בלוג ההגנה",
-     "photo_caption_en": "Saab 340 ASC 890 AEW&C aircraft in Ukrainian service.",
-     "photo_caption_he": "מטוס התרעה ובקרה Saab 340 ASC 890 בשירות אוקראיני.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A4",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "NATO",
-     "countryHe": "נאט״ו",
-     "type": "C-UAS / Rifle Sights",
-     "typeHe": "כוונות נשק / נגד רחפנים",
-     "h": {
-      "en": "Smart Shooter Wins USD 1.1 Million Contract to Supply SMASH Sights to European NATO Ally",
-      "he": "סמארט שוטר זוכה בחוזה בסך 1.1 מיליון USD לספק כוונות SMASH לבעלת ברית בנאט״ו"
-     },
-     "s": {
-      "en": "Israeli firm Smart Shooter has secured a USD 1.1 million contract from a European NATO customer to supply its advanced rifle sights. The technology enables regular infantry rifles to accurately target and destroy small drones.",
-      "he": "חברת סמארט שוטר הישראלית זכתה בחוזה בשווי 1.1 מיליון USD מלקוח נאט״ו אירופאי לספק את כוונות הרובה המתקדמות שלה. הטכנולוגיה מאפשרת לרובי חירית רגילים לפגוע בדיוק ולהשמיד רחפנים קטנים."
-     },
-     "what": {
-      "en": "The contract involves the procurement of SMASH fire control systems that utilize AI-based optical tracking to lock onto micro-UAVs. Deliveries to the undisclosed European NATO ally are scheduled to commence in spring 2027.",
-      "he": "החוזה כולל רכש של מערכות בקרת אש מסוג SMASH המשתמשות במעקב אופטי מבוסס בינה מלאכותית לנעילה על מיקרו-כטב״מים. משלוחים לבעלת הברית הבלתי-מוצהרת בנאט״ו צפויים להתחיל באביב 2027."
-     },
-     "figs": {
-      "seller": "Smart Shooter",
-      "buyer": "European NATO Member",
-      "item": "SMASH Fire Control Sights",
-      "val": "USD 1.1M",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Smart Shooter · buyer: European NATO Member · item: SMASH Fire Control Sights · val: USD 1.1M · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Smart Shooter · רוכש/מפעיל: European NATO Member · מערכת/פרויקט: SMASH Fire Control Sights · היקף: USD 1.1M · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Provides cost-effective, dismounted counter-UAS capabilities directly to frontline infantry units.",
-      "he": "מספק יכולות נגד רחפנים ניידות וחסכוניות ישירות ליחידות חי״ר קדמיות."
-     },
-     "israel": {
-      "en": "Highlights the global export success of Israeli tactical electro-optical innovations for anti-drone warfare.",
-      "he": "ממחיש את הצלחת הייצוא הגלובלית של חדשנות אלקטרו-אופטית טקטית ישראלית ללוחמת נגד רחפנים."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/israeli-made-smart-sight-heads-to-a-new-nato-country/"
-      }
-     ],
-     "geo": {
-      "lat": 32.55,
-      "lng": 34.93,
-      "label_en": "Yagur, Israel",
-      "label_he": "יגור, ישראל"
-     },
-     "systems": [
-      {
-       "name_en": "SMASH Fire Control System",
-       "name_en_he": "מערכת בקרת אש SMASH",
-       "manufacturer": "Smart Shooter",
-       "country": "Israel",
-       "category_en": "Electro-Optical Weapon Sight",
-       "category_he": "כוונת נשק אלקטרו-אופטית",
-       "specs_en": "AI-powered target acquisition and lock for small arms against UAVs.",
-       "specs_en_he": "רכישת מטרה מבוססת בינה מלאכותית ונעילה לנשק קל נגד כטב״מים."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/smart-shooter.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: בלוג ההגנה",
-     "photo_caption_en": "כוונת בקרת האש SMASH מותקנת על רובה סער.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B2",
-     "domain": "aerial",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IL",
-     "countryHe": "ישראל",
-     "type": "Tactical UAV",
-     "typeHe": "כטב״ם טקטי",
-     "h": {
-      "en": "IDF Introduces 'Dror HaShamayim' VTOL Tactical UAV to Succeed 'Rkhev HaShamayim'",
-      "he": "צה״ל מציג את כטב״ם ההמראה האנכי 'דורס שמיים' כיורש ל'רוכב שמיים'"
-     },
-     "s": {
-      "en": "The IDF is transitioning from its veteran 'Rkhev HaShamayim' tactical drone to the advanced 'Dror HaShamayim' VTOL platform. The new system delivers significantly enhanced range, service ceiling, endurance, and high-resolution optical payloads.",
-      "he": "צה״ל עובר מרחפן הריגול הוותיק 'רוכב שמיים' לפלטפורמת ההמראה האנכית המתקדמת 'דורס שמיים'. המערכת החדשה מספקת שיפור משמעותי בטווח, תקרת השרות, זמן השהייה ומטע״דים אופטיים ברזולוציה גבוהה."
-     },
-     "what": {
-      "en": "The 'Dror HaShamayim' tactical VTOL unmanned aerial system provides ground forces with encrypted real-time video and data transmission directly to tactical commanders and strike elements. Its aerodynamic redesign overcomes operational limits of previous generation mini-UAVs.",
-      "he": "מערכת הכטב״ם הטקטית VTOL מסוג 'דורס שמיים' מעניקה לכוחות הקרקע שידור וידאו ונתונים מוצפן בזמן אמת ישירות למפקדים ולגורמי התקיפה. העיצוב האווירודינמי החדש מתגבר על המגבלות המבצעיות של מיני-מל״טים מהדור הקודם."
-     },
-     "figs": {
-      "seller": "Israeli Defense Ministry / Elbit Systems",
-      "buyer": "IDF Ground Forces",
-      "item": "Dror HaShamayim VTOL UAV",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Israeli Defense Ministry / Elbit Systems · buyer: IDF Ground Forces · item: Dror HaShamayim VTOL UAV · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Israeli Defense Ministry / Elbit Systems · רוכש/מפעיל: IDF Ground Forces · מערכת/פרויקט: Dror HaShamayim VTOL UAV · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Improves battalion-level intelligence, surveillance, and reconnaissance (ISR) autonomy during complex maneuver operations.",
-      "he": "משפר את האוטונומיה המודיעינית, האיסוף והסיور (ISR) ברמת הגדוד במהלך פעולות תמרון מורכבות."
-     },
-     "israel": {
-      "en": "An indigenous Israeli military modernization milestone directly upgrading frontline brigade and battalion reconnaissance capabilities.",
-      "he": "אבן דרך מודרניזציית צבאית מקומית המשדרגת ישירות את יכולות הסיור של חטיבות וגדודים בחזית."
-     },
-     "src": [
-      {
-       "t": "presamiga X",
-       "u": "https://x.com/presamiga/status/2127374906241495411"
-      }
-     ],
-     "geo": {
-      "lat": 31.76,
-      "lng": 35.21,
-      "label_en": "IDF Ground Forces HQ, Israel",
-      "label_he": "מפקדת זרוע היבשה, ישראל"
-     },
-     "systems": [
-      {
-       "name_en": "Dror HaShamayim",
-       "name_en_he": "דורס שמיים",
-       "manufacturer": "Elbit Systems / MAFAT",
-       "country": "Israel",
-       "category_en": "VTOL Tactical Reconnaissance UAV",
-       "category_he": "כטב״ם סיור טקטי בהמראה אנכית",
-       "specs_en": "VTOL capability, encrypted real-time data link, high-res day/night payload.",
-       "specs_en_he": "יכולת VTOL, ערוץ נתונים מוצפן בזמן אמת, מטע״ד יום/לילה ברזולוציה גבוהה."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYX0MsiXUAA-tKH.jpg",
-     "photo_outlet": "presamiga / X",
-     "photo_credit_en": "Photo: IDF / Defense Ministry",
-     "photo_credit_he": "תמונה: צה״ל / משרד הביטחון",
-     "photo_caption_en": "כטב״ם הסיור הטקטי VTOL מסוג דורס שמיים.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "Electronic Warfare / Decoys",
-     "typeHe": "לוחמה אלקטרונית / מטות הסוואה",
-     "h": {
-      "en": "Ukrainian Veterans Develop 'Mockingbird' Decoys to Fake Enemy Radar and Radio Signatures",
-      "he": "יוצאי צבא אוקראינים מפתחים מטות הסוואה מסוג 'Mockingbird' לחיקוי חתימות מכ״ם וקשר"
-     },
-     "s": {
-      "en": "A defense startup founded by a Ukrainian veteran has introduced the 'Mockingbird' decoy system. The device replicates radio frequency and radar signatures of tanks and command posts to trick adversary targeting sensors.",
-      "he": "סטארט-אפ ביטחוני שהוקם על ידי ותיק צבא אוקראיני הציג את מערכת ההטעיה 'Mockingbird'. המכשיר משכפל את תדרי הרדיו וחתימות המכ״ם של טנקים ועמדות פיקוד כדי להטעות את חיישני התקיפה של האויב."
-     },
-     "what": {
-      "en": "The 'Mockingbird' system emits precise electromagnetic signals matching specific military hardware, compelling opposing forces to expend precision munitions on false signatures. It addresses the critical battlefield challenge of electronic visibility and signature management.",
-      "he": "מערכת 'Mockingbird' משדרת אותות אלקטרומגנטיים מדויקים התואמים חומרה צבאית ספציפית, ומאלצת כוחות יריבים לבזבז חימוש מדויק על חתימות שווא. המערכת מטפלת באתגר שדה הקורב הקריטי של נראות אלקטרונית וניהול חתימות."
-     },
-     "figs": {
-      "seller": "Ukrainian Veteran Startup",
-      "buyer": "Ukrainian Armed Forces",
-      "item": "Mockingbird RF Decoy System",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Ukrainian Veteran Startup · buyer: Ukrainian Armed Forces · item: Mockingbird RF Decoy System · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Ukrainian Veteran Startup · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Mockingbird RF Decoy System · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Denies enemy intelligence sensors accurate targeting data by flooding the electromagnetic spectrum with convincing decoys.",
-      "he": "מונע מחיישני מודיעין של האויב נתוני תקיפה מדויקים על ידי הצפת הספקטרום האלקטרומגנטי במטות משכנעים."
-     },
-     "israel": {
-      "en": "Reflects the tactical imperative of electromagnetic deception in modern high-tech attritional warfare.",
-      "he": "משקף את הצורך הטקטי בהטעיה אלקטרומגנטית בלוחמת התשה מודרנית עתירת טכנולוגיה."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/ukrainian-veterans-build-mockingbird-to-fake-enemy-radar-signals/"
-      }
-     ],
-     "geo": {
-      "lat": 50.45,
-      "lng": 30.52,
-      "label_en": "Kyiv, Ukraine",
-      "label_he": "קייב, אוקראינה"
-     },
-     "systems": [
-      {
-       "name_en": "Mockingbird RF Decoy",
-       "name_en_he": "מט״ה אלקטרומגנטי Mockingbird",
-       "manufacturer": "Ukrainian Veteran Tech",
-       "country": "Ukraine",
-       "category_en": "Electronic Warfare Decoy",
-       "category_he": "מט״ה לוחמה אלקטרונית",
-       "specs_en": "Replicates tank radio and radar frequencies to generate false targets.",
-       "specs_en_he": "משכפל תדרי קשר ומכ״ם של טנקים ליצירת מטרות שווא."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/mockingbird.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: בלוג ההגנה",
-     "photo_caption_en": "חומרת ההטעיה האלקטרונית Mockingbird.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "JP",
-     "countryHe": "יפן",
-     "type": "Directed Energy / Railgun",
-     "typeHe": "אנרגיה מכוונת / תותח אלקטרומגנטי",
-     "h": {
-      "en": "Japan Accelerates Railgun and EMP Research to Counter Hypersonic Missile Threats",
-      "he": "יפן מאיצה מחקר בתותחי ריינגאן ופעימות אלקטרומגנטיות נגד איומי טילים היפר-קוליים"
-     },
-     "s": {
-      "en": "Japan's top defense acquisition official has inspected specialized research laboratories testing advanced electromagnetic railguns and EMP generators. The R&D push aims to counter emerging hypersonic and saturated missile threats.",
-      "he": "בכיר רכש הביטחון של יפן ערך סיור במעבדות מחקר מתמחות הבודקות תותחי ריינגאן אלקטרומגנטיים ומחוללי פעימות אלקטרומגנטיות (EMP). דחיפת המו״פ נועד להתמודד עם איומי טילים היפר-קוליים ורוויים מתפתחים."
-     },
-     "what": {
-      "en": "The acquisition chief visited national testing sites evaluating battery-powered railgun configurations capable of high-velocity projectile launches. Japanese defense planners view electromagnetic acceleration and directed energy as crucial future layers against maneuvering hypersonic glide vehicles.",
-      "he": "ראש הרכש ביקר באתרי ניסוי לאומיים המעריכים תצורות ריינגאן מבוססות סוללות המסוגלות לשגר קליעים במהירות גבוהה. מתכנני הביטחון היפניים רואים בהאצה אלקטרומגנטית ובאנרגיה מכוונת שכבות עתידיות קריטיות נגד כלי רחיפה היפר-קוליים מתמרנים."
-     },
-     "figs": {
-      "seller": "ATLAS / Japanese MoD",
-      "buyer": "Japan Self-Defense Forces",
-      "item": "Electromagnetic Railgun & EMP Research",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: ATLAS / Japanese MoD · buyer: Japan Self-Defense Forces · item: Electromagnetic Railgun & EMP Research · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: ATLAS / Japanese MoD · רוכש/מפעיל: Japan Self-Defense Forces · מערכת/פרויקט: Electromagnetic Railgun & EMP Research · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Offers hyper-velocity kinetic intercepts and non-kinetic disruption against advanced high-speed aerial threats.",
-      "he": "מציע יירוטים קינטיים במהירות על ושיבוש לא-קינטי נגד איומים אוויריים מתקדמים מהירי-תנועה."
-     },
-     "israel": {
-      "en": "Aligns with global defense interest in directed energy and electromagnetic systems for future missile defense.",
-      "he": "מתיישר עם עניין הביטחון העולמי באנרגיה מכוונת ומערכות אלקטרומגנטיות להגנה מפני טילים עתידיים."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/japans-acquisition-chief-checks-on-railgun-and-emp-research/"
-      }
-     ],
-     "geo": {
-      "lat": 35.67,
-      "lng": 139.65,
-      "label_en": "Tokyo, Japan",
-      "label_he": "טוקיו, יפן"
-     },
-     "systems": [
-      {
-       "name_en": "Japanese Maritime Railgun",
-       "name_en_he": "תותח ריינגאן ימי יפני",
-       "manufacturer": "ATLA / Japanese MoD",
-       "country": "Japan",
-       "category_en": "Electromagnetic Railgun",
-       "category_he": "תותח אלקטרומגנטי ריינגאן",
-       "specs_en": "Battery-powered power supply, high-velocity tungsten projectile launch.",
-       "specs_en_he": "אספקת חשמל מבוססת סוללות, שיגור קליעי טונגסטן במהירות גבוהה."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/railgun.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: בלוג ההגנה",
-     "photo_caption_en": "מתקן מחקר וניסויים לתותח אלקטרומגנטי ביפן.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "GR",
-     "countryHe": "יוון",
-     "type": "Frigate",
-     "typeHe": "פְּריגָטה",
-     "h": {
-      "en": "Hellenic Navy's Second FDI HN Frigate HS Nearchos Arrives in Greece",
-      "he": "הפְּריגָטה השנייה מסדרת FDI HN של הצי היווני, HS Nearchos, מגיעה ליוון"
-     },
-     "s": {
-      "en": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), arrived in Greece on November 30, 2026. The advanced warship was ceremoniously welcomed at sea by sister ship HS Kimon and the uncrewed surface vessel Pyrpolitis.",
-      "he": "הפְּריגָטה השנייה מסדרת FDI HN של הצי היווני, HS Nearchos (F-602), הגיעה ליוון ב-30 בנובמבר 2026. ספינת המלחמה המתקדמת התקבלה בטקס בים על ידי אחותה HS Kimon וכלי השיט הבלתי מאויש Pyrpolitis."
-     },
-     "what": {
-      "en": "HS Nearchos completed transit to Greek waters, marking a major milestone in the Hellenic Navy's surface fleet modernization program. Built with advanced digital architecture, Sea Fire AESA radar, and heavy missile suites, the frigate significantly expands regional sea denial capabilities.",
-      "he": "הספינה HS Nearchos השלימה את מעברה למים היוונים, מה שמציין אבן דרך מרכזית בתוכנית המודרניזציה של צי השטח היווני. הפריגטה, בנויה בארכיטקטורה דיגיטלית מתקדמת, מכ״ם Sea Fire AESA ומערכות טילים כבדות, מרחיבה משמעותית את יכולות מניעת הפעילות הימית האזורית."
-     },
-     "figs": {
-      "seller": "Naval Group",
-      "buyer": "Hellenic Navy",
-      "item": "FDI HN Frigate HS Nearchos",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Naval Group · buyer: Hellenic Navy · item: FDI HN Frigate HS Nearchos · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Hellenic Navy · מערכת/פרויקט: FDI HN Frigate HS Nearchos · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Bolsters NATO's eastern Mediterranean naval deterrence with multi-mission air defense and anti-submarine capabilities.",
-      "he": "מחזק את ההרתעה הימית של נאט״ו במזרח הים התיכון עם יכולות הגנה אווירית ולחימה נגד צוללות רב-משימתיות."
-     },
-     "israel": {
-      "en": "Reinforces allied naval stability in the eastern Mediterranean basin where shared maritime security interests converge.",
-      "he": "ממריץ את היציבות הימית של בעלות הברית באגן מזרח הים התיכון שבו מתכנסים אינטרסים ביטחוניים ימיים משותפים."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/"
-      }
-     ],
-     "geo": {
-      "lat": 37.98,
-      "lng": 23.72,
-      "label_en": "Salamis Naval Base, Greece",
-      "label_he": "בסיס הצי סלמיס, יוון"
-     },
-     "systems": [
-      {
-       "name_en": "HS Nearchos (F-602)",
-       "name_en_he": "HS נארכוס (F-602)",
-       "manufacturer": "Naval Group",
-       "country": "France / Greece",
-       "category_en": "FDI HN Air Defense Frigate",
-       "category_he": "פריגטת הגנה אווירית FDI HN",
-       "specs_en": "Sea Fire AESA radar, Aster 30 missiles, Exocet MM40 Block 3c, 76mm gun.",
-       "specs_en_he": "מכ״ם Sea Fire AESA, טילי אסטרטגיה Aster 30, אקסוסט MM40 בלוק 3c, תותח 76 מ״מ."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYYOh1BWMAABuaC.jpg",
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: Hellenic Navy via Naval News",
-     "photo_credit_he": "תמונה: הצי היווני דרך נובל ניוז",
-     "photo_caption_en": "הפְּריגָטה HS Nearchos מתקבלת במים היוונים עם הגעתה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "CN",
-     "countryHe": "סין",
-     "type": "Arsenal Ship",
-     "typeHe": "ספינת ארסנל",
-     "h": {
-      "en": "Satellite Imagery Reveals Novel Low-Profile Trimaran Arsenal Ship at Shanghai Shipyard",
-      "he": "צילומי לווין חושפים ספינת ארסנל טרימרן חדשנית בעלת פרופיל נמוך במספנת שנגهاي"
-     },
-     "s": {
-      "en": "Commercial satellite imagery has uncovered an unusual low-profile trimaran warship under construction at Shanghai's Jiangnan Shipyard. Featuring midships VLS cells and minimal superstructure, the vessel points to a new Chinese arsenal ship concept.",
-      "he": "צילומי לווין מסחריים חשפו ספינת מלחמה טרימרן חריגה בעלת פרופיל נמוך הנבנית במספנת ג'יאנגנן בשנגחאי. הספינה, המצוידת בתאי VLS במרכז הגוף ועל-מבנה מינימלי, מצביעה על קונספט חדש של ספינת ארסנל סינית."
-     },
-     "what": {
-      "en": "Open-source intelligence analysts highlighted the Jiangnan Shipyard trimaran hull design, noting its unique layout optimized for stealth and heavy missile capacity. The presence of midships Vertical Launch System (VLS) cells suggests a specialized strike or missile-heavy auxiliary platform.",
-      "he": "אנשי מודיעין מקור פתוח הדגישו את עיצוב גוף הטרימרן במספנת ג'יאנגנן, תוך ציון המבנה הייחודי שלו המותאם לחמקנות ולקיבולת טילי כבדה. נוכחות תאי מערכת שיגור אנכית (VLS) במרכז הספינה מרמזת על פלטפורמת תקיפה או עזר עתירת טילים ייעודית."
-     },
-     "figs": {
-      "seller": "Jiangnan Shipyard",
-      "buyer": "PLA Navy",
-      "item": "Low-Profile Trimaran Arsenal Ship",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Jiangnan Shipyard · buyer: PLA Navy · item: Low-Profile Trimaran Arsenal Ship · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Jiangnan Shipyard · רוכש/מפעיל: PLA Navy · מערכת/פרויקט: Low-Profile Trimaran Arsenal Ship · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Indicates expanding Chinese naval experimentation with high-firepower, low-RCS distributed missile platforms.",
-      "he": "מעיד על התרחבות הניסויים הימיים הסיניים בפלטפורמות טילי אש גבוהות ומבוזרות בעלות חתימת רادار נמוכה (RCS)."
-     },
-     "israel": {
-      "en": "Demonstrates rapid global evolution in naval strike vessel architectures and distributed modular VLS deployment.",
-      "he": "ממחיש את האבולוציה הגלובלית המהירה בארכיטקטורות ספינות תקיפה ימיות ופריסת VLS מודולרית מבוזרת."
-     },
-     "src": [
-      {
-       "t": "Naval News X",
-       "u": "https://x.com/navalnewscom/status/2127334677853639002"
-      }
-     ],
-     "geo": {
-      "lat": 31.35,
-      "lng": 121.48,
-      "label_en": "Jiangnan Shipyard, Shanghai, China",
-      "label_he": "מספנת ג'יאנגנן, שנגחאי, סין"
-     },
-     "systems": [
-      {
-       "name_en": "Chinese Trimaran Arsenal Ship",
-       "name_en_he": "ספינת ארסנל טרימרן סינית",
-       "manufacturer": "Jiangnan Shipyard",
-       "country": "China",
-       "category_en": "Trimaran Missile Warship Concept",
-       "category_he": "קונספט ספינת מלחמה טרימרן לטילי",
-       "specs_en": "Trimaran hull, midships VLS cells, low radar cross-section silhouette.",
-       "specs_en_he": "גוף טרימרן, תאי VLS מרכזיים, צללית בעלת חתך רادار נמוך."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYXkTp_XwAAnUYx.jpg",
-     "photo_outlet": "Naval News / H I Sutton",
-     "photo_credit_en": "Photo: H I Sutton / Naval News",
-     "photo_credit_he": "תמונה: ה׳ איי סאטון / נובל ניוז",
-     "photo_caption_en": "צילומי לווין של ספינת המלחמה טרימרן בעלת הפרופיל הנמוך בשנגחאי.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D3",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "EU",
-     "countryHe": "איחוד אירופי",
-     "type": "Uncrewed Surface Vessel",
-     "typeHe": "כלי שיט בלתי מאויש",
-     "h": {
-      "en": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security and Anti-Shadow Fleet Operations",
-      "he": "סטארק חושפת את כלי השיט הבלתי מאויש Vanta 24 לחיזוק ביטחון תת-ימי בים הבלטי"
-     },
-     "s": {
-      "en": "European defense technology firm Stark has officially unveiled its Vanta 24 uncrewed surface vessel (USV). The platform is engineered to support Baltic undersea security, maritime infrastructure protection, and anti-shadow fleet tracking operations.",
-      "he": "חברת טכנולוגיית ההגנה האירופית Stark חשפה רשמית את כלי השיט הבלתי מאויש (USV) מסוג Vanta 24. הפלטפורמה מתוכננת לתמוך באבטחה תת-ימית בים הבלטי, הגנה על תשתיות ימיות ופעילות מעקב נגד צי הצללים."
-     },
-     "what": {
-      "en": "The Vanta 24 USV integrates modular autonomous navigation and acoustic monitoring payloads designed for persistent patrol in high-traffic, restricted European waterways. Stark designed the vessel to counter hybrid threats targeting undersea cables and critical energy pipelines.",
-      "he": "ה-Vanta 24 USV משלב ניווט אוטונומי מודולרי ומטע״די ניטור אקוסטי שנועדו לסיור מתמשך בנתיבי מים אירופאיים צפופים ומוגבלים. חברת Stark עיצבה את הספינה כדי להתמודד עם איומים היברידיים המכוונים לכבלי תקשורת תת-ימיים וצינורות אנרגיה קריטיים."
-     },
-     "figs": {
-      "seller": "Stark Defense",
-      "buyer": "European Maritime Agencies",
-      "item": "Vanta 24 USV",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Stark Defense · buyer: European Maritime Agencies · item: Vanta 24 USV · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Stark Defense · רוכש/מפעיל: European Maritime Agencies · מערכת/פרויקט: Vanta 24 USV · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Enhances autonomous surveillance and patrol capacity for vital European maritime chokepoints and infrastructure.",
-      "he": "משפר את יכולות הסיור והפיקוח האוטונומיות בנקודות אסטרטגיות ותשתיות ימיות חיוניות באירופה."
-     },
-     "israel": {
-      "en": "Reflects the global proliferation of specialized USVs for critical infrastructure defense and littoral security.",
-      "he": "משקף את התפשטותם הגלובלית של כלי שיט בלתי מאוישים ייעודיים להגנת תשתיות קריטיות ואבטחת חופים."
-     },
-     "src": [
-      {
-       "t": "Naval News X",
-       "u": "https://x.com/navalnewscom/status/2127314278159995064"
-      }
-     ],
-     "geo": {
-      "lat": 59.32,
-      "lng": 18.06,
-      "label_en": "Stockholm, Sweden",
-      "label_he": "סטוקהולם, שוודיה"
-     },
-     "systems": [
-      {
-       "name_en": "Vanta 24 USV",
-       "name_en_he": "Vanta 24 USV",
-       "manufacturer": "Stark Defense",
-       "country": "Europe",
-       "category_en": "Uncrewed Surface Vessel (USV)",
-       "category_he": "כלי שיט בלתי מאויש (USV)",
-       "specs_en": "Autonomous navigation, acoustic sensors, infrastructure protection suite.",
-       "specs_en_he": "ניווט אוטונומי, חיישנים אקוסטיים, חבילת הגנה על תשתיות."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYX9023WQAAEPh1.jpg",
-     "photo_outlet": "Naval News / Stark",
-     "photo_credit_en": "Photo: Stark Defense via Naval News",
-     "photo_credit_he": "תמונה: סטארק דיפנס דרך נובל ניוז",
-     "photo_caption_en": "עיצוב כלי השיט הבלתי מאויש Stark Vanta 24.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "A5",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "US",
-     "countryHe": "ארצות הברית",
-     "type": "C-UAS",
-     "typeHe": "הגנה אווירית נגד רחפנים",
-     "h": {
-      "en": "CENTCOM Destroys Iranian USV Attempting Maritime Mine Laying in Strait of Hormuz",
-      "he": "סנטקום משמיד כלי שיט בלתי מאויש איראני שניסה להניח מוקשים ימיים במצר הורמוז"
-     },
-     "s": {
-      "en": "U.S. Central Command (CENTCOM) forces intercepted and destroyed an Iranian uncrewed surface vessel in the Strait of Hormuz on November 29, 2026. The USV was actively attempting to lay maritime mines prior to weapon deployment.",
-      "he": "כוחות פיקוד המרכז של ארה״ב (CENTCOM) יורטו והשמידו כלי שיט בלתי מאויש איראני במצר הורמוז ב-29 בנובמבר 2026. הכשב״ם ניסה באופן פעיל להניח מוקשים ימיים טרם פריסת החימוש."
-     },
-     "what": {
-      "en": "A U.S. combat aircraft struck and destroyed the Iranian USV in the Strait of Hormuz before any mines could be placed into shipping lanes. The operation prevented potential disruptions to commercial navigation and regional energy transit.",
-      "he": "מטוס קרב אמריקאי תקף והשמיד את הכשב״ם האיראני במצר הורמוז טרם הנחת מוקשים ימיים כלשהם בנתיבי השיט. הפעילות מנעה שיבושים אפשריים לנווט המסחרי ולתעבורת האנרגיה האזורית."
-     },
-     "figs": {
-      "seller": "U.S. Armed Forces",
-      "buyer": "CENTCOM",
-      "item": "Anti-USV Strike Operation",
-      "val": "N/A",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-30",
-      "en": "seller: U.S. Armed Forces · buyer: CENTCOM · item: Anti-USV Strike Operation · deal_date: 2026-11-29 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: U.S. Armed Forces · רוכש/מפעיל: CENTCOM · מערכת/פרויקט: Anti-USV Strike Operation · תאריך: 2026-11-29 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Secures vital international shipping lanes against asymmetric Iranian maritime mining provocations.",
-      "he": "מאבטח נתיבי שיט בינלאומיים חיוניים מפני פרובוקציות מיקוש ימי אסימטריות מצד איראן."
-     },
-     "israel": {
-      "en": "Directly counters Iranian regional destabilization tactics affecting maritime choke points across the Middle East.",
-      "he": "בולט ישירות מול טקטיקות ערעור היציבות האזוריות של איראן המשפיעות על מוקדי חנק ימיים ברחבי המזרח התיכון."
-     },
-     "src": [
-      {
-       "t": "presamiga X",
-       "u": "https://x.com/presamiga/status/2127401230020260098"
-      }
-     ],
-     "geo": {
-      "lat": 26.56,
-      "lng": 56.25,
-      "label_en": "Strait of Hormuz",
-      "label_he": "מצר הורמוז"
-     },
-     "systems": [
-      {
-       "name_en": "U.S. Strike Aircraft & USV",
-       "name_en_he": "מטוס תקיפה אמריקאי וכשב״ם",
-       "manufacturer": "Lockheed Martin / U.S. Navy",
-       "country": "USA",
-       "category_en": "Strike Aircraft / C-USV Interception",
-       "category_he": "מטוס תקיפה / יירוט כשב״ם",
-       "specs_en": "Precision air-to-surface strike against uncrewed surface platforms.",
-       "specs_en_he": "תקיפה מדויקת מהאוויר לקרקע נגד פלטפורמות שטח בלתי מאוישות."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYX0MsiXUAA-tKH.jpg",
-     "photo_outlet": "presamiga / CENTCOM",
-     "photo_credit_en": "Photo: CENTCOM via OSINT",
-     "photo_credit_he": "תמונה: סנטקום דרך אוסינט",
-     "photo_caption_en": "אזור פעילות מצר הורמוז.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D4",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "SA",
-     "countryHe": "סעודיה",
-     "type": "Military Deployment",
-     "typeHe": "פריסה צבאית",
-     "h": {
-      "en": "Pakistan to Deploy Troops to Saudi Arabia Amid Regional Houthi Threats",
-      "he": "פקיסטן תשלח חיילים לסעודיה על רקע איומי החות'ים האזוריים"
-     },
-     "s": {
-      "en": "Islamabad has announced plans to deploy military personnel to Saudi Arabia to assist in territorial defense as Riyadh contends with persistent Houthi aerial and maritime threats. The move reinforces bilateral security cooperation.",
-      "he": "איסלאמאבאד הודיעה על תוכניות לפרוס אנשי צבא בסעודיה כדי לסייע בהגנה הטריטוריאלית בעוד ריאד מתמודדת עם איומים אוויריים וימיים מתמשכים מצד החות'ים. הצעד מחזק את שיתוף הפעולה הביטחוני הדו-צדדי."
-     },
-     "what": {
-      "en": "While specific troop numbers and tasks were not detailed, Pakistani officials stated the deployment reflects an unwavering commitment to the sovereignty, security, and territorial integrity of the Kingdom of Saudi Arabia against regional militant factions.",
-      "he": "אף על פי שמספר החיילים והמשימות המדויקים לא פורטו, גורמים פקיסטניים ציינו כי הפריסה משקפת מחויבות בלתי מעורערת לריבונות, לביטחון ולשלמות הטריטוריאלית של ממלכת סעודיה מול פלגים חמושים אזוריים."
-     },
-     "figs": {
-      "seller": "Pakistan Armed Forces",
-      "buyer": "Saudi Arabia",
-      "item": "Military Personnel Deployment",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: Pakistan Armed Forces · buyer: Saudi Arabia · item: Military Personnel Deployment · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Pakistan Armed Forces · רוכש/מפעיל: Saudi Arabia · מערכת/פרויקט: Military Personnel Deployment · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Strengthens Gulf security architectures and coalition defense coordination against cross-border missile and drone strikes.",
-      "he": "מחזק את ארכיטקטורות הביטחון במפרץ ואת תיאום הגנת הקואליציה מפני מתקפות טילים וכטב״מים חוצות גבולות."
-     },
-     "israel": {
-      "en": "Highlights shifting regional alliances and security pacts across the Middle East and South Asia.",
-      "he": "ממחיש את השינויים בבריתות אזוריות ובאמנות ביטחוניות ברחבי המזרח התיכון ודרום אסיה."
-     },
-     "src": [
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
-      }
-     ],
-     "geo": {
-      "lat": 24.71,
-      "lng": 46.67,
-      "label_en": "Riyadh, Saudi Arabia",
-      "label_he": "ריאד, סעודיה"
-     },
-     "systems": [
-      {
-       "name_en": "Coalition Defense Security Forces",
-       "name_en_he": "כוחות אבטחת הגנת קואליציה",
-       "manufacturer": "Pakistan / Saudi Arabia",
-       "country": "Pakistan",
-       "category_en": "Bilateral Military Assistance",
-       "category_he": "סיוע צבאי דו-צדדי",
-       "specs_en": "Troop deployment for territorial defense and security reinforcement.",
-       "specs_en_he": "פריסת חיילים להגנה טריטוריאלית ותגבור אבטחה."
-      }
-     ],
-     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/11/saudi-pakistan.jpg",
-     "photo_outlet": "Breaking Defense",
-     "photo_credit_en": "Photo: Breaking Defense",
-     "photo_credit_he": "תמונה: ברייקינג דיפנס",
-     "photo_caption_en": "שיתוף פעולה צבאי פקיסטני עם סעודיה.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -1288,27 +451,15 @@ window.DEFENSE_BRIEF_FEED = {
    ],
    "runnotes": {
     "en": [
-     "Reader profile applied: 10 full items, 0 briefly noted.",
-     "Country focus: Germany A2, UAE A5 (CENTCOM), Singapore (none), Azerbaijan (none), India (DRDO conference covered), Morocco (none)."
+     "Reader profile applied: 2 full items, 0 briefly noted."
     ],
     "he": [
-     "פרופיל קורא הוחל: 10 פריטים מלאים, 0 בקצרה.",
-     "מיקוד מדינות: גרמניה A2, איחוד האמירויות A5 (סנטקום), סינגפור (אין), אזרבייג'ן (אין), הודו (ועידת DRDO סוקרה), מרוקו (אין)."
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה."
     ]
    },
    "watch": {
-    "en": [
-     "Monitor operational integration of IAF 167th and 168th Wings in northern and southern air defense sectors.",
-     "Track Hellenic Navy integration of FDI HN frigate HS Nearchos alongside uncrewed surface vessels.",
-     "Evaluate implementation timeline of Smart Shooter counter-drone sight deliveries to European NATO allies.",
-     "Observe ongoing Red Sea and Strait of Hormuz naval security operations against maritime mine and USV threats."
-    ],
-    "he": [
-     "מעקב אחר השילוב המבצעי של כנפות 167 ו-168 של חיל האוויר בגזרות ההגנה האווירית בצפון ובדרום.",
-     "מעקב אחר שילוב פריגטת FDI HN מסוג HS Nearchos בצי היווני לצד כלי שיט בלתי מאוישים.",
-     "בחינת לוח הזמנים ליישום משלוחי כוונות נגד רחפנים של סמארט שוטר לבעלות ברית בנאט״ו.",
-     "מעקב אחר פעילויות האבטחה הימית השוטפות בים ה红 ובמצר הורמוז נגד איומי מוקשים ימיים וכשב״מים."
-    ]
+    "en": [],
+    "he": []
    },
    "edition_key": "2026-11-30-1800",
    "notes": {
@@ -1319,71 +470,7 @@ window.DEFENSE_BRIEF_FEED = {
      "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
     ]
    },
-   "photos": {
-    "A1": {
-     "url": "https://pbs.twimg.com/media/HYYWldIXkAEaq5w.jpg",
-     "outlet": "Mannie Fabian / X",
-     "caption_en": "IAF air defense leadership at the new wing activation ceremony.",
-     "caption_he": "פיקוד ההגנה האווירית של חיל האוויר בטקס חנוכת הכנפות החדשות.",
-     "credit_en": "Photo: Mannie Fabian via X",
-     "credit_he": "תמונה: מאני פביאן דרך X",
-     "local_src": "img/2026-11-30-1800/A1.jpg"
-    },
-    "A2": {
-     "url": "https://pbs.twimg.com/media/HYYO3iDWwAAzMuO.jpg",
-     "outlet": "NatSecLedger / X",
-     "caption_en": "גוף המרכז הראשון של F-35 תוצרת גרמניה שהושק בווצה.",
-     "caption_he": "נורת'רופ גרומן וריינמטאל משיקות את גוף המרכז הראשון של F-35 בייצור גרמני",
-     "credit_en": "Photo: Northrop Grumman / Rheinmetall",
-     "credit_he": "תמונה: נורת'רופ גרומן / ריינמטאל",
-     "local_src": "img/2026-11-30-1800/A2.jpg"
-    },
-    "B2": {
-     "url": "https://pbs.twimg.com/media/HYX0MsiXUAA-tKH.jpg",
-     "outlet": "presamiga / X",
-     "caption_en": "כטב״ם הסיור הטקטי VTOL מסוג דורס שמיים.",
-     "caption_he": "צה״ל מציג את כטב״ם ההמראה האנכי 'דורס שמיים' כיורש ל'רוכב שמיים'",
-     "credit_en": "Photo: IDF / Defense Ministry",
-     "credit_he": "תמונה: צה״ל / משרד הביטחון",
-     "local_src": "img/2026-11-30-1800/B2.jpg"
-    },
-    "D1": {
-     "url": "https://pbs.twimg.com/media/HYYOh1BWMAABuaC.jpg",
-     "outlet": "Naval News",
-     "caption_en": "הפְּריגָטה HS Nearchos מתקבלת במים היוונים עם הגעתה.",
-     "caption_he": "הפְּריגָטה השנייה מסדרת FDI HN של הצי היווני, HS Nearchos, מגיעה ליוון",
-     "credit_en": "Photo: Hellenic Navy via Naval News",
-     "credit_he": "תמונה: הצי היווני דרך נובל ניוז",
-     "local_src": "img/2026-11-30-1800/D1.jpg"
-    },
-    "D2": {
-     "url": "https://pbs.twimg.com/media/HYXkTp_XwAAnUYx.jpg",
-     "outlet": "Naval News / H I Sutton",
-     "caption_en": "צילומי לווין של ספינת המלחמה טרימרן בעלת הפרופיל הנמוך בשנגחאי.",
-     "caption_he": "צילומי לווין חושפים ספינת ארסנל טרימרן חדשנית בעלת פרופיל נמוך במספנת שנגهاي",
-     "credit_en": "Photo: H I Sutton / Naval News",
-     "credit_he": "תמונה: ה׳ איי סאטון / נובל ניוז",
-     "local_src": "img/2026-11-30-1800/D2.jpg"
-    },
-    "D3": {
-     "url": "https://pbs.twimg.com/media/HYX9023WQAAEPh1.jpg",
-     "outlet": "Naval News / Stark",
-     "caption_en": "עיצוב כלי השיט הבלתי מאויש Stark Vanta 24.",
-     "caption_he": "סטארק חושפת את כלי השיט הבלתי מאויש Vanta 24 לחיזוק ביטחון תת-ימי בים הבלטי",
-     "credit_en": "Photo: Stark Defense via Naval News",
-     "credit_he": "תמונה: סטארק דיפנס דרך נובל ניוז",
-     "local_src": "img/2026-11-30-1800/D3.jpg"
-    },
-    "A5": {
-     "url": "https://pbs.twimg.com/media/HYX0MsiXUAA-tKH.jpg",
-     "outlet": "presamiga / CENTCOM",
-     "caption_en": "אזור פעילות מצר הורמוז.",
-     "caption_he": "סנטקום משמיד כלי שיט בלתי מאויש איראני שניסה להניח מוקשים ימיים במצר הורמוז",
-     "credit_en": "Photo: CENTCOM via OSINT",
-     "credit_he": "תמונה: סנטקום דרך אוסינט",
-     "local_src": "img/2026-11-30-1800/A5.jpg"
-    }
-   }
+   "photos": {}
   },
   "2026-11-30-1700": {
    "date": "2026-11-30",
