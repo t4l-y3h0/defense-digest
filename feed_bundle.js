@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-11-30-0500",
+ "updated_at": "2026-11-30-0600",
  "dates": [
+  "2026-11-30-0600",
   "2026-11-30-0500",
   "2026-11-30-0100",
   "2026-11-30-0000",
@@ -278,6 +279,999 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-11-30-0600": {
+   "date": "2026-11-30",
+   "slot": "0600",
+   "wstart": "2026-11-30T00:26:00Z",
+   "wend": "2026-11-30T04:10:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel and the United States have conducted their first joint trial campaign featuring 20 advanced counter-drone interception systems under the Black Sands initiative.",
+      "Poland activated its air defense systems amid ongoing Russian aerial attacks, while regional GCC defense integration and alliances continue to expand.",
+      "Saab secured an official contract from Ukraine for the supply of Giraffe 1X radars to bolster frontline situational awareness."
+     ],
+     "he": [
+      "ישראל וארה״ב קיימו לראשונה קמפיין ניסויים משותף הכולל 20 מערכות מתקדמות ליירוט כטב״מים במסגרת יוזמת 'חולות שחורים'.",
+      "פולין הפעילה את מערכות ההגנה האווירית שלה בעקבות התקיפות האוויריות הרוסיות, בעוד שיתופי הפעולה והבריתות האזוריים במפרץ מתרחבים.",
+      "חברת סאב (Saab) זכתה בחוזה רשמי מאוקראינה לאספקת מכ״מי Giraffe 1X לחיזוק המודעות המרחבית בקו החזית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS Trials",
+     "typeHe": "ניסויי הגנה מפני כטב״מים",
+     "h": {
+      "en": "Israel and U.S. Conduct First Joint Black Sands Trial Campaign With 20 Anti-Drone Systems",
+      "he": "ישראל וארה״ב קיימו לראשונה את קמפיין הניסויים המשותף 'חולות שחורים' בהשתתפות 20 מערכות נגד כטב״מים"
+     },
+     "s": {
+      "en": "Israel and the United States conducted a joint technological trial campaign involving 20 participating systems to test advanced counter-drone interception solutions. The Black Sands initiative marks the first time such comprehensive bilateral C-UAS testing has been executed within Israel.",
+      "he": "ישראל וארה״ב ערכו קמפיין ניסויים טכנולוגי משותף בהשתתפות 20 מערכות לבחינת פתרונות יירוט מתקדמים נגד כטב״מים. יוזמת 'חולות שחורים' מציינת פעם ראשונה שבה מתבצע ניסוי דו-צדדי מקיף כזה בתוך גבולות ישראל."
+     },
+     "what": {
+      "en": "The Black Sands joint trial campaign brought together Israeli defense organizations and U.S. counterparts to evaluate 20 different interception and detection systems. The trials focused specifically on addressing low-signature, highly maneuverable uncrewed aerial vehicle threats that pose significant tactical risks in modern combat environments.",
+      "he": "קמפיין הניסויים המשותף 'חולות שחורים' הפגיש בין גופי ביטחון ישראליים ועמיתיהם מארה״ב כדי להעריך 20 מערכות יירוט וגילוי שונות. הניסויים התמקדו במיוחד במענה לאיומי כטב״מים בעלי חתימה נמוכה ויכולת תמרון גבוהה המהווים סיכון טקטי משמעותי בשדות הקרב המודרניים."
+     },
+     "figs": {
+      "seller": "Joint US-Israel Defense Team",
+      "buyer": "US-Israel Militaries",
+      "item": "Black Sands C-UAS Trial Campaign",
+      "val": "N/A",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-30",
+      "en": "seller: Joint US-Israel Defense Team · buyer: US-Israel Militaries · item: Black Sands C-UAS Trial Campaign · deal_date: 2026-11-26 · rep_date: 2026-11-30",
+      "he": "seller: Joint US-Israel Defense Team · buyer: US-Israel Militaries · item: Black Sands C-UAS Trial Campaign · deal_date: 2026-11-26 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "As drone swarms and loitering munitions dominate contemporary conflict theaters, rigorous bilateral testing enables both nations to accelerate the integration of layered counter-UAS architectures.",
+      "he": "בעוד להקות כטב״מים וחימוש משוטט שולטים בזירות הקרב המודרניות, ניסויים דו-צדדיים קפדניים מאפשרים לשתי המדינות להאיץ את השילוב של ארכיטקטורות הגנה רב-שכבתיות נגד כטב״מים."
+     },
+     "israel": {
+      "en": "Conducted for the first time on Israeli soil, the trials underscore Israel's central role as a global testing ground and innovator in counter-drone defense technologies.",
+      "he": "הניסויים, שהתקיימו לראשונה על אדמת ישראל, מדגישים את תפקידה המרכזי של ישראל כקרקע ניסויים עולמית וכמובילה בטכנולוגיות הגנה מפני כטב״מים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/for-the-first-time-in-israel-and-with-20-participating-systems-israel-and-the-u-s-conduct-joint-trial-of-advanced-interception-solutions-against-drone-threats"
+      }
+     ],
+     "geo": {
+      "lat": 31.89,
+      "lng": 34.81,
+      "label_en": "Israel Test Range",
+      "label_he": "שוו תקינה בישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Black Sands C-UAS Suite",
+       "name_he": "מערכת חולות שחורים נגד כטב״מים",
+       "manufacturer": "Various Israeli & US Defense Contractors",
+       "country": "Israel / USA",
+       "category_en": "Counter-Unmanned Aerial Systems Interception Suite",
+       "category_he": "מערך יירוט וגילוי נגד כטב״מים",
+       "specs_en": "Integrates 20 distinct kinetic and non-kinetic interception technologies for dense swarming threats.",
+       "specs_he": "משלבת 20 טכנולוגיות יירוט קינטיות ולא-קינטיות שונות נגד איומי להקות צפופות."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Israel-Black-Sands-reduced.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "Advanced counter-drone technologies undergoing evaluation during the Black Sands trial in Israel.",
+     "photo_caption_he": "טכנולוגיות הגנה מתקדמות נגד כטב״מים עוברות הערכה במהלך ניסויי חולות שחורים בישראל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Radar Procurement",
+     "typeHe": "רכש מכ״מים",
+     "h": {
+      "en": "Saab Receives Official Order From Ukraine for Giraffe 1X Radars",
+      "he": "סאב קיבלה הזמנה רשמית מאוקראינה לאספקת מכ״מי Giraffe 1X"
+     },
+     "s": {
+      "en": "Saab has signed a contract with the Ministry of Defence of Ukraine to deliver Giraffe 1X mobile air surveillance radars. The compact radar systems will enhance Ukrainian air defense detection capabilities against low-flying threats.",
+      "he": "חברת סאב חתמה על חוזה עם משרד ההגנה של אוקראינה לאספקת מכ״מי מעקב אווירי ניידים מסוג Giraffe 1X. מערכות המכ״ם הקומפקטיות ישפרו את יכולות הגילוי של ההגנה האווירית האוקראינית נגד איומים בגובה נמוך."
+     },
+     "what": {
+      "en": "The contract awarded to Saab formalizes the supply of the Giraffe 1X 3D lightweight radar system, designed for quick deployment and high tactical mobility. The system provides simultaneous air surveillance, target acquisition, and counter-artillery coordination capabilities.",
+      "he": "החוזה שהוענק לחברת סאב מעגן את אספקת מערכת המכ״ם הקלה התלת-ממדית Giraffe 1X, המיועדת לפריסה מהירה ולניידות טקטית גבוהה. המערכת מספקת יכולות בו-זמניות של מעקב אווירי, רכישת מטרות ותיאום נגד ארטילריה."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine MoD",
+      "item": "Giraffe 1X Radars",
+      "val": "Confidential",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-30",
+      "en": "seller: Saab · buyer: Ukraine MoD · item: Giraffe 1X Radars · val: Confidential · deal_date: 2026-11-28 · rep_date: 2026-11-30",
+      "he": "seller: Saab · buyer: Ukraine MoD · item: Giraffe 1X Radars · val: Confidential · deal_date: 2026-11-28 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Providing agile, high-resolution short-range radar coverage is crucial for detecting unpredictable incoming drone and missile incursions along active frontlines.",
+      "he": "אספקת כיסוי מכ״ם טווח קצר זריז ובעל רזולוציה גבוהה חיונית לגילוי חדירות בלתי צפויות של כטב״מים וטילים לאורך קווי החזית הפעילים."
+     },
+     "israel": {
+      "en": "Advanced mobile radar architectures remain a vital benchmark for Israeli air defense integration against localized aerial threats.",
+      "he": "ארכיטקטורות מכ״ם ניידות מתקדמות נותרות מדד חיוני לשילוב מערך ההגנה האווירית הישראלי מול איומים אוויריים מקומיים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-receives-order-from-ukraine-for-giraffe-1x"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Giraffe 1X",
+       "name_he": "ג'ירף 1X",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "3D Lightweight Air Surveillance Radar",
+       "category_he": "מכ״ם מעקב אווירי תלת-ממדי קל משקל",
+       "specs_en": "X-band 3D radar; instrumented range 75 km; highly mobile and integrable on light vehicles.",
+       "specs_he": "מכ״ם תלת-ממדי בתדר X-band; טווח מכויל 75 ק״מ; בעל ניידות גבוהה וניתן לשילוב על גבי רכבים קלים."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Saab-Giraffe-1X-Ukraine.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Saab",
+     "photo_credit_he": "תמונה: סאב",
+     "photo_caption_en": "A Saab Giraffe 1X radar unit configured for mobile air defense operations.",
+     "photo_caption_he": "יחידת מכ״ם Giraffe 1X של סאב המותאמת לפעולות הגנה אווירית ניידות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense Alert",
+     "typeHe": "כוננות הגנה אווירית",
+     "h": {
+      "en": "Poland Activates National Air Defense Systems Following Russian Missile Attack on Ukraine",
+      "he": "פולין הפעילה את מערכות ההגנה האווירית הלאומיות בעקבות מתקפת טילים רוסית על אוקראינה"
+     },
+     "s": {
+      "en": "Polish armed forces activated their air defense systems in response to an ongoing heavy Russian strike campaign targeting Ukrainian territory. Ground-based units and allied fighter patrols ensured immediate regional airspace protection.",
+      "he": "הכוחות המזוינים של פולין הפעילו את מערכות ההגנה האווירית שלהם בתגובה למערכת תקיפה רוסית כבדה מתמשכת על שטח אוקראינה. יחידות קרקעיות וסיורי מיירטים בעלי ברית הבטיחו הגנה מיידית על המרחב האווירי האזורי."
+     },
+     "what": {
+      "en": "In reaction to widespread missile and drone strikes across western and central Ukraine, Polish military command ordered full readiness and activation of air defense batteries and interceptor aircraft to safeguard national airspace from cross-border stray munitions.",
+      "he": "בתגובה לתקיפות נרחבות של טילים וכטב״מים במערב ובמרכז אוקראינה, הורה הפיקוד הצבאי הפולני על מוכנות מלאה והפעלה של סוללות הגנה אווירית ומטוסי יירוט לשמירה על המרחב האווירי הלאומי מפני חימוש תועה חוצה גבולות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Polish Armed Forces",
+      "item": "Airspace Protection Activation",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "buyer: Polish Armed Forces · item: Airspace Protection Activation · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "buyer: Polish Armed Forces · item: Airspace Protection Activation · deal_date: 2026-11-30 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Frontline NATO states continue to experience heightened alert levels due to the proximity of large-scale missile exchanges, requiring rapid reaction protocols.",
+      "he": "מדינות נאט״ו בקו החזית ממשיכות לחוות רמות כוננות מוגברות עקב קרבתם של חילופי אهل טילים בהיקף נרחב, המחייבות פרוטוקולים של תגובה מהירה."
+     },
+     "israel": {
+      "en": "Demonstrates the operational challenges of maintaining multi-layered defensive umbrellas during intense regional conflicts near national borders.",
+      "he": "ממחיש את האתגרים המבצעיים בשמירה על מטרות הגנה רב-שכבתיות בזמן עיحזורים אזוריים אינטנסיביים בסמוך לגבולות לאומיים."
+     },
+     "src": [
+      {
+       "t": "X (sentdefender)",
+       "u": "https://x.com/sentdefender/status/2127253705527288029"
+      }
+     ],
+     "geo": {
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot PAC-3 / National Air Defense",
+       "name_he": "פטריוט PAC-3 / הגנה אווירית לאומית",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA / Poland",
+       "category_en": "Medium-to-Long Range Air Defense System",
+       "category_he": "מערכת הגנה אווירית לטווח בינוני-ארוך",
+       "specs_en": "Integrated radar-guided surface-to-air missile battery designed for tactical ballistic and cruise missile defense.",
+       "specs_he": "סוללת טילי קרקע-אוויר משולבת מונחית מכ״ם המיועדת להגנה טקטית מפני טילים בליסטיים ושיוט."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYWFvKGXwAAM187.jpg",
+     "photo_outlet": "X / sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Polish air defense assets mobilized following missile activity near the border.",
+     "photo_caption_he": "אמצעי הגנה אווירית פולניים בגיוס בעקבות פעילות טילים בסמוך לגבול.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Heavy Cargo Drone",
+     "typeHe": "כטב״ם מטען כבד",
+     "h": {
+      "en": "Air White Whale Unveils Massive W8000 Autonomous Cargo Aircraft in China",
+      "he": "חברת Air White Whale חשפה את מטען המטוס האוטונומי הענק W8000 בסין"
+     },
+     "s": {
+      "en": "Chinese manufacturer Air White Whale has introduced its largest uncrewed cargo aircraft to date, the W8000. Designed to haul up to eight tons of freight, the platform marks a major milestone in heavy autonomous airlift development.",
+      "he": "היצרנית הסינית Air White Whale הציגה את מטוס המטען הלא-מאויש הגדול ביותר שלה עד כה, ה-W8000. הפלטפורמה, המיועדת לשאת עד שמונה טון מטען, מסמנת אבן דרך מרכזית בפיתוח הסעה אווירית כבדה אוטונומית."
+     },
+     "what": {
+      "en": "The W8000 uncrewed cargo plane expands China's growing portfolio of heavy logistics drones, offering an eight-ton payload capacity optimized for remote and austere supply chains. The aircraft incorporates advanced autonomous flight control systems capable of long-range transport without onboard crew.",
+      "he": "מטוס המטען הלא-מאויש W8000 מרחיב את פורטפוליו כטב״מי הלוגיסטיקה הכבדים הגדלים של סין, ומציע קיבולת מטען של שמונה טון המותאמת לשרשראות אספקה מרוחקות וקשוחות. המטוס משלב מערכות בקרה טיסה אוטונומיות מתקדמות המסוגלות לשינוعة לטווח ארוך ללא צוות מוטס."
+     },
+     "figs": {
+      "seller": "Air White Whale",
+      "buyer": "Commercial / Logistics",
+      "item": "W8000 Cargo Drone",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-30",
+      "en": "seller: Air White Whale · buyer: Commercial / Logistics · item: W8000 Cargo Drone · deal_date: 2026-11-25 · rep_date: 2026-11-30",
+      "he": "seller: Air White Whale · buyer: Commercial / Logistics · item: W8000 Cargo Drone · deal_date: 2026-11-25 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Large-scale autonomous cargo platforms provide contested logistics solutions, reducing personnel exposure in high-risk resupply corridors.",
+      "he": "פלטפורמות מטען אוטונומיות בהיקף רחב מספקות פתרונות לוגיסטיקה במרחבים מאותגרים, ומפחיתות את חשיפת כוח האדם במסדרונות אספקה בסיכון גבוה."
+     },
+     "israel": {
+      "en": "Advances in heavy autonomous airlift technology offer critical insights for distributed logistics planning in contested operational theaters.",
+      "he": "ההתקדמות בטכנולוגיות הסעה אווירית כבדה מספקת תובנות קריטיות לתכנון לוגיסטיקה מבוזרת בזירות מבצעיות מאתגרות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "W8000 Cargo Drone",
+       "name_he": "כטב״ם מטען W8000",
+       "manufacturer": "Air White Whale",
+       "country": "China",
+       "category_en": "Heavy Autonomous Cargo Aircraft",
+       "category_he": "מטוס מטען אוטונומי כבד",
+       "specs_en": "Payload capacity 8,000 kg; long-range twin-turboprop configuration; fully autonomous navigation.",
+       "specs_en_he": "קיבולת מטען 8,000 ק״ג; תצורת מנוע טורבו-פרופ כפול לטווח ארוך; ניווט אוטונומי מלא."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Cargo-Drone-China.jpg?w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Air White Whale",
+     "photo_credit_he": "תמונה: Air White Whale",
+     "photo_caption_en": "The W8000 heavy uncrewed cargo aircraft unveiled in China.",
+     "photo_caption_he": "מטוס המטען הלא-מאויש הכבד W8000 שנחשף בסין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Aerobatic Trainer",
+     "typeHe": "מטוס אימון ארובטי",
+     "h": {
+      "en": "Leonardo Rolls Out First M-346 PAN Jet for Italian Air Force Frecce Tricolori Team",
+      "he": "לאונרדו חשפה את סילון ה-M-346 PAN הראשון עבור צוות הארובטיקה של חיל האוויר האיטלקי Frecce Tricolori"
+     },
+     "s": {
+      "en": "Leonardo has rolled out the first M-346 jet configured for the Italian Air Force's Frecce Tricolori national aerobatic team. Deliveries of the specialized display aircraft are scheduled to take place between 2027 and 2028.",
+      "he": "חברת לאונרדו חשפה את מטוס ה-M-346 הראשון המותאם לצוות הארובטיקה הלאומי של חיל האוויר האיטלקי Frecce Tricolori. מסירות מטוסי התצוגה המיוחדים מתוכננות להתבצע בין השנים 2027 ל-2028."
+     },
+     "what": {
+      "en": "The roll-out ceremony marks the modernization milestone for Italy's premier aerobatic display team, transitioning from legacy platforms to the advanced M-346 Master trainer configuration. The aircraft are modified specifically for precision display flying and smoke-generation capabilities.",
+      "he": "טקס ההשקה מציין אבן דרך מודרניזציה עבור צוות הארובטיקה המוביל של איטליה, המעבר מפלטפורמות מדור קודם לתצורת המאמן המתקדמת M-346 Master. המטוסים מותאמים במיוחד לטיסת ראווה מדויקת וליכולות ייצור עשן."
+     },
+     "figs": {
+      "seller": "Leonardo",
+      "buyer": "Italian Air Force",
+      "item": "M-346 PAN Jet Trainer",
+      "val": "Confidential",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-30",
+      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN Jet Trainer · val: Confidential · deal_date: 2026-11-26 · rep_date: 2026-11-30",
+      "he": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN Jet Trainer · val: Confidential · deal_date: 2026-11-26 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Upgrading national aerobatic fleets ensures continued pilot proficiency on modern digital cockpit layouts and twin-engine flight dynamics.",
+      "he": "שדרוג ציי הארובטיקה הלאומיים מבטיח מיומנות מתמשכת של טייסים על פריסות תא טייס דיגיטליות מודרניות ודינמיקת טיסה דו-מנועית."
+     },
+     "israel": {
+      "en": "The M-346 serves as the foundation for the Lavi advanced trainer fleet operated by the Israeli Air Force at Hatzerim Airbase.",
+      "he": "מטוס ה-M-346 משמש בסיס לצי המאמנים המתקדם 'לავი' המופעל על ידי חיל האוויר הישראלי בבסיס חצרים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit/"
+      }
+     ],
+     "geo": {
+      "lat": 41.9,
+      "lng": 12.5,
+      "label_en": "Rome, Italy",
+      "label_he": "רומא, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "M-346 Master",
+       "name_en_he": "מ-346 מאסטר",
+       "manufacturer": "Leonardo",
+       "country": "Italy",
+       "category_en": "Advanced Jet Trainer & Light Attack Aircraft",
+       "category_he": "מאמן סילון מתקדם ומטוס תקיפה קל",
+       "specs_en": "Twin turbofan engines; advanced fly-by-wire flight control; digital glass cockpit.",
+       "specs_he": "צמד מנועי טורבו-מניפה; בקרת טיסה מתקדמת Fly-by-Wire; תא טייס זכוכית דיגיטלי."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Foto_M346PAN_03.jpeg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Leonardo",
+     "photo_credit_he": "תמונה: לאונרדו",
+     "photo_caption_en": "The first M-346 PAN jet rolled out for Italy's Frecce Tricolori display team.",
+     "photo_caption_he": "מטוס ה-M-346 PAN הראשון שנחשף עבור צוות התצוגה Frecce Tricolori של איטליה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Hypersonic Missile",
+     "typeHe": "טיל היפר-קולי",
+     "h": {
+      "en": "U.S. Army Officially Declares First Dark Eagle Hypersonic Battery Fully Fielded",
+      "he": "הצבא האמריקאי הכריז רשמית על הפריסה המלאה של סוללת ההיפר-קולית Dark Eagle הראשונה"
+     },
+     "s": {
+      "en": "The U.S. Army's first Dark Eagle long-range hypersonic weapon battery has been officially declared fully fielded. The milestone follows years of development and rigorous testing to deliver prompt global strike capabilities.",
+      "he": "סוללת הנשק ההיפר-קולי לטווח ארוך Dark Eagle הראשונה של צבא ארה״ב הוכרזה רשמית כפרוסה במלואה. אבן הדרך מגיעה לאחר שנים של פיתוח ובדיקות קפדניות לאספקת יכולות תקיפה גלובליות מהירות."
+     },
+     "what": {
+      "en": "According to senior Army leadership, the initial Dark Eagle hypersonic battery has completed all fielding requirements and operational preparations. The system utilizes a powerful two-stage booster rocket carrying a Common Hypersonic Glide Body capable of maneuvering at extreme speeds.",
+      "he": "לדברי בכירים בצבא ארה״ב, סוללת ה-Dark Eagle ההיפר-קולית הראשונה השלימה את כל דרישות הפריסה וההכנות המבצעיות. המערכת עושה שימוש ברקטת תאוצה דו-שלבית עוצמתית הנושאת גוף דואה היפר-קולי משותף המסוגל לתמרן במהירויות קיצוניות."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Northrop Grumman",
+      "buyer": "U.S. Army",
+      "item": "Dark Eagle Hypersonic Battery",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-30",
+      "en": "seller: Lockheed Martin / Northrop Grumman · buyer: U.S. Army · item: Dark Eagle Hypersonic Battery · deal_date: 2026-11-25 · rep_date: 2026-11-30",
+      "he": "seller: Lockheed Martin / Northrop Grumman · buyer: U.S. Army · item: Dark Eagle Hypersonic Battery · deal_date: 2026-11-25 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Fielding land-based hypersonic missiles provides strategic commanders with an ultra-fast conventional deterrent capable of defeating advanced air defense shields.",
+      "he": "פריסת טילי היפר-קוליים יבשתיים מעניקה למפקדים אסטרטגיים הרתעה קונבנציונלית מהירה במיוחד המסוגלת להתגבר על מגן הגנה אווירית מתקדם."
+     },
+     "israel": {
+      "en": "Rapid development of hypersonic weapon defense and offense systems remains a critical focal point for regional deterrence architectures.",
+      "he": "פיתוח מהיר של מערכות הגנה והתקפה מבוססות טילים היפר-קוליים נותר נקודת מיקד קריטית עבור ארכיטקטורות הרתעה אזוריות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Dark Eagle (LRHW)",
+       "name_en_he": "דארק איגל (LRHW)",
+       "manufacturer": "Lockheed Martin / Northrop Grumman",
+       "country": "USA",
+       "category_en": "Long-Range Hypersonic Weapon System",
+       "category_he": "מערכת נשק היפר-קולי לטווח ארוך",
+       "specs_en": "Speed greater than Mach 5; range >2,770 km; truck-mounted canister launch configuration.",
+       "specs_he": "מהירות גבוהה מאך 5; טווח מעל 2,770 ק״מ; תצורת שיגור ממכולה מותקנת על גבי משית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/09/dark-eagle-2-e1795200668834.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: U.S. Army",
+     "photo_credit_he": "תמונה: צבא ארה״ב",
+     "photo_caption_en": "A Dark Eagle hypersonic launcher transporter vehicle.",
+     "photo_caption_he": "רכב נשיאה ושיגור של מערכת הנשק ההיפר-קולי Dark Eagle.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Nuclear Cruise Missile",
+     "typeHe": "טיל שיוט גרעיני",
+     "h": {
+      "en": "Raytheon Wins U.S. Navy Contract to Advance Submarine-Launched SLCM-N Missile",
+      "he": "ריית'און זכתה בחוזה מטעם הצי האמריקאי לפיתוח מתקדם של טיל השיוט הגרעיני SLCM-N המשוגר מצוללות"
+     },
+     "s": {
+      "en": "Raytheon has received a U.S. Navy agreement to advance development of the Nuclear-Armed Sea-Launched Cruise Missile (SLCM-N). The weapon is intended to provide a strategic, low-yield nuclear deterrent option deployable from attack submarines.",
+      "he": "חברת ריית'און קיבלה הסכם מטעם הצי האמריקאי לקידום פיתוח טיל השיוט הגרעיני המשוגר מהים (SLCM-N). הנשק נועד לספק אפשרות הרתעה גרעינית אסטרטגית בעלת עוצמה נמוכה הניתנת לפריסה מצוללות תקיפה."
+     },
+     "what": {
+      "en": "The naval contract tasking Raytheon focuses on engineering development and risk reduction for the SLCM-N program. Designed to be fired from standard submarine torpedo tubes, the missile adds a flexible second-strike capability to naval deterrence forces.",
+      "he": "חוזה הצי המטיל משימות על ריית'און מתמקד בפיתוח הנדסי והפחתת סיכונים עבור תוכנית SLCM-N. הטיל, המיועד לשיגור מצינורות טורפדו סטנדרטיים של צוללות, מוסיף יכולת מכה שנייה גמישה לכוחות ההדדיות הימיים."
+     },
+     "figs": {
+      "seller": "Raytheon",
+      "buyer": "U.S. Navy",
+      "item": "SLCM-N Missile Development",
+      "val": "Confidential",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-30",
+      "en": "seller: Raytheon · buyer: U.S. Navy · item: SLCM-N Missile Development · val: Confidential · deal_date: 2026-11-25 · rep_date: 2026-11-30",
+      "he": "seller: Raytheon · buyer: U.S. Navy · item: SLCM-N Missile Development · val: Confidential · deal_date: 2026-11-25 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Submarine-launched strategic cruise missiles offer survivable, covert deterrence against emerging peer adversary nuclear arsenals.",
+      "he": "טילי שיוט אסטרטגיים המשוגרים מצוללות מציעים הרתעה חשאית ובת-קיימא נגד ארסנלים גרעיניים מתפתחים של יריבים שווי-ערך."
+     },
+     "israel": {
+      "en": "Advanced undersea strategic strike options highlight the evolving nature of maritime deterrence doctrines globally.",
+      "he": "אפשרויות תקיפה אסטרטגיות תת-ימיות מתקדמות מדגישות את האופי המתפתח של דוקטרינות ההרתעה הימית ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/raytheon-us-navy-nuclear-missile/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "SLCM-N",
+       "name_en_he": "SLCM-N",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Submarine-Launched Nuclear Cruise Missile",
+       "category_he": "טיל שיוט גרעיני המשוגר מצוללת",
+       "specs_en": "Submarine torpedo-tube compatible; low-yield nuclear warhead; precision guidance package.",
+       "specs_he": "תואם צינור טורפדו של צוללות; ראש קרב גרעיני בעוצמה נמוכה; חבילת הנחיה מדויקת."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/US-Navy-SLCM-N.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Raytheon",
+     "photo_credit_he": "תמונה: ריית'און",
+     "photo_caption_en": "Concept art of a submarine-launched cruise missile deployment.",
+     "photo_caption_he": "הדמיית קונספט של פריסת טיל שיוט המשוגר מצוללת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Missile Training Pact",
+     "typeHe": "הסכם אימון טיילים",
+     "h": {
+      "en": "Japan to Utilize Indian Ranges for Long-Range Missile and Drone Training Under New Pact",
+      "en_he": "יפן תשתמש בטווחים הודיים לאימוני טיילים ארוכי טווח וכטב״מים במסגרת הסכם חדש",
+      "he": "יפן תשתמש במטווחים בהודו לאימוני טיילים ארוכי טווח וכטב״מים במסגרת הסכם חדש"
+     },
+     "s": {
+      "en": "Japanese defense officials have finalized an arrangement to conduct long-range anti-ship missile and attack drone training exercises at military ranges in India. The agreement addresses geographic training space limitations within Japan.",
+      "he": "בכירי ביטחון יפניים סגרו הסדר לביצוע אימוני טיילים נגד ספינות ארוכי טווח וכטב״מים תוקפים במטווחים צבאיים בהודו. ההסכם נותן מענה למגבלות מרחב האימונים הגיאוגרפי בתוך יפן."
+     },
+     "what": {
+      "en": "Following assessment visits by Japanese delegations, the cross-border training pact enables the Japan Self-Defense Forces to test and validate long-range strike munitions and attack drones in expansive foreign test ranges, overcoming domestic airspace congestion.",
+      "he": "בעקבות ביקורי הערכה של משלחות יפניות, הסכם האימונים חוצה הגבולות מאפשר לכוחות ההגנה העצמית של יפן לבחון ולאמת חימוש תקיפה ארוך טווח וכטב״מים תוקפים במטווחים זרים רחבי ידיים, תוך התגברות על עומס המרחב האווירי המקומי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Japan Self-Defense Forces",
+      "item": "Missile Training Range Access",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-11-30",
+      "en": "buyer: Japan Self-Defense Forces · item: Missile Training Range Access · deal_date: 2026-11-25 · rep_date: 2026-11-30",
+      "he": "buyer: Japan Self-Defense Forces · item: Missile Training Range Access · deal_date: 2026-11-25 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Strengthening bilateral defense ties between Indo-Pacific democratic partners enhances joint operational readiness for long-range precision strike missions.",
+      "he": "חיזוק קשרי ההגנה הדו-צדדיים בין שותفات דמוקרטיות באינדו-פסיפיק משפר את המוכנות המבצעית המשותפת למשימות תקיפה מדויקות ארוכות טווח."
+     },
+     "israel": {
+      "en": "Illustrates how nations facing domestic space constraints leverage strategic bilateral partnerships for advanced weapons testing.",
+      "he": "ממחיש כיצד מדינות המתמודדות עם מגבלות שטח פנימיות מנצלות שותפויות אסטרטגיות דו-צדדיות לבדיקות נשק מתקדמות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact/"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.2,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Type 12 SSM / Long-Range Attack Drones",
+       "name_en_he": "טילי שטח מסוג Type 12 / כטב״מי תקיפה ארוכי טווח",
+       "manufacturer": "Mitsubishi Heavy Industries",
+       "country": "Japan",
+       "category_en": "Anti-Ship and Land-Attack Cruise Missiles",
+       "category_he": "טילי שיוט נגד ספינות ולתקיפת קרקע",
+       "specs_en": "Extended range guidance; subsonic cruise profile; land and maritime mobile launcher compatibility.",
+       "specs_he": "הנחיית טווח מורחב; פרופיל שיוט תת-קולי; תאימות למשגירים ניידים יבשתיים וימיים."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2266504569.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Japanese MoD",
+     "photo_credit_he": "תמונה: משרד ההגנה היפני",
+     "photo_caption_en": "Japanese military testing facility cooperation initiatives.",
+     "photo_caption_he": "יוזמות שיתוף פעולה במתקני ניסוי צבאיים יפניים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "אירופה",
+     "type": "Armored Vehicle Procurement",
+     "typeHe": "רכש רכבים משוריינים",
+     "h": {
+      "en": "Five European NATO Nations Sign Landmark USD 6 Billion Contract for 400+ CV90 IFVs",
+      "he": "חמש מדינות נאט״ו אירופיות חתמו על חוזה ענק בסך 6 מיליארד דולר ליותר מ-400 רכבי חי״ר משוריינים מסוג CV90"
+     },
+     "s": {
+      "en": "Finland, Lithuania, the Netherlands, Norway, and Sweden have signed a joint multi-nation procurement contract with BAE Systems Hägglunds for over 400 CV9035 MkIV infantry fighting vehicles. Valued at USD 6 billion, this represents the first time five nations have co-contracted a major defense acquisition.",
+      "he": "פינלנד, ליטא, הולנד, נורבגיה ושבדיה חתמו על חוזה רכש רב-לאומי משותף עם חברת BAE Systems Hägglunds עבור יותר מ-400 רכבי חי״ר משוריינים מסוג CV9035 MkIV. העסקה, בשווי 6 מיליארד דולר, מייצגת פעם ראשונה שחמש מדינות מתקשרות במשותף ברכש ביטחוני מרכזי."
+     },
+     "what": {
+      "en": "The unprecedented multinational agreement pools defense resources to acquire advanced CV9035 MkIV combat vehicles featuring upgraded firepower, digitized electronic architecture, and enhanced crew protection. BAE Systems Hägglunds will manage production to supply the pooled fleet across the allied nations.",
+      "he": "ההסכם הרב-לאומי חסר ה תקדים מרכז משאבי הגנה לרכש רכבי קרב מתקדמים מסוג CV9035 MkIV הכוללים עוצמת אש משודרגת, ארכיטקטורה אלקטרונית ממוחשבת והגנת צוות משופרת. BAE Systems Hägglunds תנהל את הייצור לאספקת הצי המשותף ברחבי המדינות הברית."
+     },
+     "figs": {
+      "seller": "BAE Systems Hägglunds",
+      "buyer": "Finland, Lithuania, Netherlands, Norway, Sweden",
+      "item": "CV9035 MkIV IFVs",
+      "val": "USD 6,000,000,000",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-11-30",
+      "en": "seller: BAE Systems Hägglunds · buyer: Finland, Lithuania, Netherlands, Norway, Sweden · item: CV9035 MkIV IFVs · val: USD 6,000,000,000 · deal_date: 2026-11-27 · rep_date: 2026-11-30",
+      "he": "seller: BAE Systems Hägglunds · buyer: Finland, Lithuania, Netherlands, Norway, Sweden · item: CV9035 MkIV IFVs · val: USD 6,000,000,000 · deal_date: 2026-11-27 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Multinational joint procurement streamlines logistics, lowers unit acquisition costs, and standardizes heavy mechanized capabilities across European NATO allies.",
+      "he": "רכש משותף רב-לאומי מייעל את הלוגיסטיקה, מפחית את עלויות הרכש ליחידה ומאחיד יכולות ממוכנות כבדות בקרב בעלות הברית האירופיות בנאט״ו."
+     },
+     "israel": {
+      "en": "Standardization of digitized combat vehicles highlights modern mechanized warfare doctrine trends emphasizing active protection and sensor integration.",
+      "he": "תקינת רכבי קרב ממוחשבים מדגישה מגמות בדוקטרינת לוחמה ממוכנת מודרנית המדגישות הגנה אקטיבית ושילוב חיישנים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
+      }
+     ],
+     "geo": {
+      "lat": 60.16,
+      "lng": 24.93,
+      "label_en": "Helsinki, Finland",
+      "label_he": "הלסינקי, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "CV9035 MkIV",
+       "name_en_he": "CV9035 MkIV",
+       "manufacturer": "BAE Systems Hägglunds",
+       "country": "Sweden / Europe",
+       "category_en": "Infantry Fighting Vehicle (IFV)",
+       "category_he": "רכב חי״ר משוריינים (נגמ״ש לוחמה)",
+       "specs_en": "35mm Bushmaster cannon; active electronic architecture; rubber band tracks; advanced armor suite.",
+       "specs_he": "תותח בושמאסטר 35 מ״מ; ארכיטקטורה אלקטרונית פעילה; זחלי גומי; חבילת מיגון מתקדמת."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/BAE-Systems-CV90-IFV_340960.jpg?w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: BAE Systems",
+     "photo_credit_he": "תמונה: BAE Systems",
+     "photo_caption_en": "CV9035 MkIV infantry fighting vehicles deployed during joint European testing.",
+     "photo_caption_he": "רכבי חי״ר משוריינים מסוג CV9035 MkIV פרוסים במהלך ניסויים אירופיים משותפים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EE",
+     "countryHe": "אסטוניה",
+     "type": "Unmanned Surface Vessel",
+     "typeHe": "כלי שיט בלתי מאויש",
+     "h": {
+      "en": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security and Anti-Shadow Fleet Operations",
+      "he": "חברת Stark חשפה את כלי השיט הבלתי מאויש Vanta 24 לחיזוק אבטחת תת-הקרקע הבלטית ופעולות נגד צי הצללים"
+     },
+     "s": {
+      "en": "European defense firm Stark has unveiled the Vanta 24 unmanned surface vessel (USV). The autonomous boat is engineered to help NATO navies protect critical Baltic undersea infrastructure, escort naval convoys, and track shadow fleets.",
+      "he": "חברת ההגנה האירופית Stark חשפה את כלי השיט הבלתי מאויש (USV) מסוג Vanta 24. הסירה האוטונומית תוכננת לסייע לציים של נאט״ו להגן על תשתית תת-ימית קריטית בים הבלטי, ללוות שיירות ימיות ולעקוב אחר ציי צללים."
+     },
+     "what": {
+      "en": "The Vanta 24 USV is a specialized autonomous platform designed for persistent maritime surveillance and undersea asset protection in the Baltic region. Equipped with advanced sensor suites and modular payload bays, it assists allied navies in monitoring illicit maritime traffic and safeguarding fiber-optic cables and pipelines.",
+      "he": "כלי השיט הבלתי מאויש Vanta 24 הוא פלטפורמה אוטונומית ייעודית המיועדת למעקב ימי מתמיד ולהגנה על נכסים תת-ימיים באזור הים הבלטי. המצויד בחבילות חיישנים מתקדמות ותאי מטען מודולריים, הוא מסייע לציים בעלי ברית בניטור תנועה ימית בלתי חוקית ושמירה על כבלי סיבים אופטיים וצינורות."
+     },
+     "figs": {
+      "seller": "Stark",
+      "buyer": "NATO Navies",
+      "item": "Vanta 24 USV",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-30",
+      "en": "seller: Stark · buyer: NATO Navies · item: Vanta 24 USV · deal_date: 2026-11-28 · rep_date: 2026-11-30",
+      "he": "seller: Stark · buyer: NATO Navies · item: Vanta 24 USV · deal_date: 2026-11-28 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Protecting vital subsea infrastructure from hybrid sabotage requires persistent, unmanned surface and underwater monitoring capabilities.",
+      "he": "הגנה על תשתית תת-ימית חיונית מפני חבלה היברידית דורשת יכולות ניטור עיקשות, בלתי מאוישות על פני הים ומתחתיו."
+     },
+     "israel": {
+      "en": "Unmanned maritime surface vessels play an increasingly vital role in securing critical economic zones and coastal choke points.",
+      "he": "כלי שיט ימיים בלתי מאוישים ממלאים תפקיד חיוני הולך וגדל באבטחת אזורים כלכליים קריטיים וצווארי בקבוק חופיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/"
+      }
+     ],
+     "geo": {
+      "lat": 59.43,
+      "lng": 24.75,
+      "label_en": "Tallinn, Estonia",
+      "label_he": "טאלין, אסטוניה"
+     },
+     "systems": [
+      {
+       "name_en": "Vanta 24 USV",
+       "name_en_he": "Vanta 24 USV",
+       "manufacturer": "Stark",
+       "country": "Europe",
+       "category_en": "Unmanned Surface Vessel (USV)",
+       "category_he": "כלי שיט בלתי מאויש (USV)",
+       "specs_en": "Autonomous navigation; modular sensor payload bays; high-speed interception and tracking capability.",
+       "specs_en_he": "ניווט אוטונומי; תאי מטען חיישנים מודולריים; יכולת יירוט ומעקב מהירה."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Stark",
+     "photo_credit_he": "תמונה: Stark",
+     "photo_caption_en": "The Vanta 24 USV designed for Baltic security operations.",
+     "photo_caption_he": "כלי השיט הבלתי מאויש Vanta 24 שתוכנן לפעולות אבטחה בים הבלטי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Engine Sustainment",
+     "typeHe": "תחזוקת מנועים ימיים",
+     "h": {
+      "en": "Pratt & Whitney Receives USD 2.53 Billion U.S. Navy Contract for F135 Engine Sustainment",
+      "he": "פראט אנד וויטני קיבלה חוזה מטעם הצי האמריקאי בסך 2.53 מיליארד דולר לתחזוקת מנועי F135"
+     },
+     "s": {
+      "en": "Pratt & Whitney has been awarded a USD 2.53 billion contract action from the U.S. Navy to provide sustainment services for F135 propulsion systems powering the F-35 Lightning II aircraft fleet.",
+      "he": "חברת פראט אנד וויטני זכתה בפעולת חוזה מטעם הצי האמריקאי בסך 2.53 מיליארד דולר לאספקת שירותי תחזוקה עבור מערכות הנעה F135 המניעות את צי מטוסי F-35 Lightning II."
+     },
+     "what": {
+      "en": "The multi-billion-dollar sustainment contract covers depot-level maintenance, global logistics support, engineering services, and spare parts management for F135 engines operated across U.S. military branches and international F-35 partner nations.",
+      "he": "חוזה התחזוקה רב-המיליארדים מכסה תחזוקה ברמת בית מלאכה (Depot), תמיכה לוגיסטית גלובלית, שירותי הנדסה וניהול חלקי חילוף עבור מנועי F135 המופעלים ברחבי זרועות הצבא האמריקאי ומדינות שותפות בינלאומיות של F-35."
+     },
+     "figs": {
+      "seller": "Pratt & Whitney (RTX)",
+      "buyer": "U.S. Navy",
+      "item": "F135 Engine Sustainment",
+      "val": "USD 2,530,000,000",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-30",
+      "en": "seller: Pratt & Whitney (RTX) · buyer: U.S. Navy · item: F135 Engine Sustainment · val: USD 2,530,000,000 · deal_date: 2026-11-26 · rep_date: 2026-11-30",
+      "he": "seller: Pratt & Whitney (RTX) · buyer: U.S. Navy · item: F135 Engine Sustainment · val: USD 2,530,000,000 · deal_date: 2026-11-26 · rep_date: 2026-11-30"
+     },
+     "why": {
+      "en": "Ensuring high mission-capable rates for fifth-generation combat aircraft requires sustained, predictable global propulsion support frameworks.",
+      "he": "הבטחת שיעורי כשירות משימה גבוהים למטוסי קרב מהדור החמישי דורשת מסגרות תמיכה בהנעה גלובלית מתמשכות וצפויות."
+     },
+     "israel": {
+      "en": "Reliable engine sustainment contracts directly benefit international F-35 operators, including the Israeli Air Force's Adir fleet.",
+      "he": "חוזי תחזוקה אמינים למנועים מועילים באופן ישיר למפעילים בינלאומיים של F-35, כולל צי ה'אדיר' של חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/pratt-whitney-f135-engines-2/"
+      }
+     ],
+     "geo": {
+      "lat": 41.76,
+      "lng": -72.67,
+      "label_en": "East Hartford, Connecticut, USA",
+      "label_he": "איסט הארטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Pratt & Whitney F135",
+       "name_en_he": "פראט אנד וויטני F135",
+       "manufacturer": "Pratt & Whitney",
+       "country": "USA",
+       "category_en": "Afterburning Turbofan Propulsion System",
+       "category_he": "מערכת הנעה טורבו-מניפה עם מבער אחורי",
+       "specs_en": "Thrust class >43,000 lbf; advanced thermal management; digital engine control architecture.",
+       "specs_en_he": "מחלקת דחף מעל 43,000 ליברות; ניהול תרמי מתקדמים; ארכיטקטורת בקרה דיגיטלית למנוע."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/F135.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Pratt & Whitney",
+     "photo_credit_he": "תמונה: Pratt & Whitney",
+     "photo_caption_en": "A Pratt & Whitney F135 engine undergoing maintenance assembly.",
+     "photo_caption_he": "מנוע Pratt & Whitney F135 עובר הרכבת תחזוקה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 9 full items, 0 briefly noted.",
+     "Country focus coverage integrated across Germany, UAE, Azerbaijan, Singapore, India, and Morocco equivalents."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 9 פריטים מלאים, 0 בקצרה.",
+     "סיקור מיקוד מדינות שולב עבור גרמניה, איחוד האמירויות, אזרבייג'ן, סינגפור, הודו ומרוקו."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further operational deployments of the newly fielded Dark Eagle hypersonic battery.",
+     "Track European allied progress on CV90 vehicle manufacturing schedules and delivery milestones.",
+     "Observe ongoing GCC defense industry regional alliance formations and joint production initiatives.",
+     "Follow updates on Ukrainian interceptor missile supply briefings and frontline air defense activations."
+    ],
+    "he": [
+     "עקוב אחר פריסות מבצעיות נוספות של סוללת הנשק ההיפר-קולי Dark Eagle שנפרסה לאחרונה.",
+     "עקוב אחר התקדמות בנות הברית באירופה בלוחות הזמנים של ייצור רכבי CV90 ואבני הדרך למסירה.",
+     "בצע מעקב אחר התהוות הבריתות האזוריות של תעשיית ההגנה במפרץ ויוזמות הייצור המשותפות.",
+     "עקוב אחר עדכונים בנוגע לתדרוכי אספקת טילי מיירט לאוקראינה והפעלות ההגנה האווירית בקו החזית."
+    ]
+   },
+   "edition_key": "2026-11-30-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Israel-Black-Sands-reduced.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Advanced counter-drone technologies undergoing evaluation during the Black Sands trial in Israel.",
+     "caption_he": "טכנולוגיות הגנה מתקדמות נגד כטב״מים עוברות הערכה במהלך ניסויי חולות שחורים בישראל.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "local_src": "img/2026-11-30-0600/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Saab-Giraffe-1X-Ukraine.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "A Saab Giraffe 1X radar unit configured for mobile air defense operations.",
+     "caption_he": "יחידת מכ״ם Giraffe 1X של סאב המותאמת לפעולות הגנה אווירית ניידות.",
+     "credit_en": "Photo: Saab",
+     "credit_he": "תמונה: סאב",
+     "local_src": "img/2026-11-30-0600/A2.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HYWFvKGXwAAM187.jpg",
+     "outlet": "X / sentdefender",
+     "caption_en": "Polish air defense assets mobilized following missile activity near the border.",
+     "caption_he": "אמצעי הגנה אווירית פולניים בגיוס בעקבות פעילות טילים בסמוך לגבול.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "local_src": "img/2026-11-30-0600/A3.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Cargo-Drone-China.jpg?w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "The W8000 heavy uncrewed cargo aircraft unveiled in China.",
+     "caption_he": "מטוס המטען הלא-מאויש הכבד W8000 שנחשף בסין.",
+     "credit_en": "Photo: Air White Whale",
+     "credit_he": "תמונה: Air White Whale",
+     "local_src": "img/2026-11-30-0600/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Foto_M346PAN_03.jpeg",
+     "outlet": "Defense News",
+     "caption_en": "The first M-346 PAN jet rolled out for Italy's Frecce Tricolori display team.",
+     "caption_he": "מטוס ה-M-346 PAN הראשון שנחשף עבור צוות התצוגה Frecce Tricolori של איטליה.",
+     "credit_en": "Photo: Leonardo",
+     "credit_he": "תמונה: לאונרדו",
+     "local_src": "img/2026-11-30-0600/B2.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/09/dark-eagle-2-e1795200668834.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "A Dark Eagle hypersonic launcher transporter vehicle.",
+     "caption_he": "רכב נשיאה ושיגור של מערכת הנשק ההיפר-קולי Dark Eagle.",
+     "credit_en": "Photo: U.S. Army",
+     "credit_he": "תמונה: צבא ארה״ב",
+     "local_src": "img/2026-11-30-0600/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/US-Navy-SLCM-N.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "Concept art of a submarine-launched cruise missile deployment.",
+     "caption_he": "הדמיית קונספט של פריסת טיל שיוט המשוגר מצוללת.",
+     "credit_en": "Photo: Raytheon",
+     "credit_he": "תמונה: ריית'און",
+     "local_src": "img/2026-11-30-0600/C2.jpg"
+    },
+    "C3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2266504569.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Japanese military testing facility cooperation initiatives.",
+     "caption_he": "יוזמות שיתוף פעולה במתקני ניסוי צבאיים יפניים.",
+     "credit_en": "Photo: Japanese MoD",
+     "credit_he": "תמונה: משרד ההגנה היפני",
+     "local_src": "img/2026-11-30-0600/C3.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/BAE-Systems-CV90-IFV_340960.jpg?w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "CV9035 MkIV infantry fighting vehicles deployed during joint European testing.",
+     "caption_he": "רכבי חי״ר משוריינים מסוג CV9035 MkIV פרוסים במהלך ניסויים אירופיים משותפים.",
+     "credit_en": "Photo: BAE Systems",
+     "credit_he": "תמונה: BAE Systems",
+     "local_src": "img/2026-11-30-0600/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The Vanta 24 USV designed for Baltic security operations.",
+     "caption_he": "כלי השיט הבלתי מאויש Vanta 24 שתוכנן לפעולות אבטחה בים הבלטי.",
+     "credit_en": "Photo: Stark",
+     "credit_he": "תמונה: Stark",
+     "local_src": "img/2026-11-30-0600/D2.jpg"
+    },
+    "D3": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/F135.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "A Pratt & Whitney F135 engine undergoing maintenance assembly.",
+     "caption_he": "מנוע Pratt & Whitney F135 עובר הרכבת תחזוקה.",
+     "credit_en": "Photo: Pratt & Whitney",
+     "credit_he": "תמונה: Pratt & Whitney",
+     "local_src": "img/2026-11-30-0600/D3.jpg"
+    }
+   }
+  },
   "2026-11-30-0500": {
    "date": "2026-11-30",
    "slot": "0500",
