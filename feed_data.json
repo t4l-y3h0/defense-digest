@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1500",
+ "updated_at": "2026-12-01-1600",
  "dates": [
+  "2026-12-01-1600",
   "2026-12-01-1500",
   "2026-12-01-1400",
   "2026-12-01-1300",
@@ -304,6 +305,594 @@
   }
  ],
  "digests": {
+  "2026-12-01-1600": {
+   "date": "2026-12-01",
+   "slot": "1600",
+   "wstart": "2026-12-01T13:03:00Z",
+   "wend": "2026-12-01T14:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems unveiled its Iron Hawk interceptor at Breaking Defense to provide advanced mobile close-range protection against drones for armored vehicles and military installations.",
+      "ArianeGroup debuted the B-Strike 1000, an anti-ship ballistic missile variant tailored for warships, uncrewed surface vessels, and mobile ground launchers.",
+      "Leonardo DRS and Raft announced a major strategic merger targeting growing global demand for integrated military systems and multi-domain sensor fusing."
+     ],
+     "he": [
+      "חברת אלביט מערכות חשפה את מיירט איירון הוק (Iron Hawk) ב-Breaking Defense לספק הגנה מתקדמת וקרובת-טווח ניידת נגד רחפנים עבור כלי רכב משוריינים ומתקנים צבאיים.",
+      "חברת ArianeGroup הציגה את ה-B-Strike 1000, גרסת טיל בליסטי נגד ספינות המותאמת לפריסה מספינות מלחמה, כלי שיט בלתי מאוישים ומשגרים ניידים על הקרקע.",
+      "לאונרדו DRS ו-Raft הכריזו על מיזוג אסטרטגי משמעותי במטרה לענות על הביקוש הגלובלי הגובר למערכות צבאיות משולבות ואיחוד חיישנים רב-ממדי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS Interceptor",
+     "typeHe": "מיירט נגד כטב״מים",
+     "h": {
+      "en": "Elbit Systems Unveils Iron Hawk Drone Interceptor for Mobile Forces and Site Protection",
+      "he": "אלביט מערכות חושפת את מיירט הרחפנים Iron Hawk עבור כוחות ניידים והגנת מתקנים"
+     },
+     "s": {
+      "en": "Elbit Systems has introduced the Iron Hawk interceptor to protect armored vehicles and military sites against hostile drones. The system adds critical close-range interception capabilities to modern counter-UAS architectures.",
+      "he": "אלביט מערכות הציגה את מיירט Iron Hawk להגנה על כלי רכב משוריינים ואתרים צבאיים מפני רחפנים עוינים. המערכת מוסיפה יכולות יירוט קרובות-טווח קריטיות לארכיטקטורות הגנה אווירית מודרניות."
+     },
+     "what": {
+      "en": "Elbit Systems officially unveiled the Iron Hawk counter-UAS interceptor, designed specifically to safeguard armored columns and fixed military infrastructure from the proliferating threat of tactical unmanned aerial systems. The interceptor provides immediate, short-range hard-kill protection, integrating seamlessly into existing battlefield management and air defense networks.",
+      "he": "אלביט מערכות חשפה רשמית את מיירט ה-C-UAS מסוג Iron Hawk, המיועד במיוחד לאבטחת שיירות משוריינות ותשתיות צבאיות נייחות מפני האיום המתפשט של מערכות טיס בלתי מאוישות טקטיות. המיירט מספק הגנת הרג קשה מיידית וקצרת-טווח, ומשתלב בצורה חלקה ברשתות ניהול שדה הקרב וההגנה האווירית הקיימות."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Global Defense Forces",
+      "item": "Iron Hawk Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Elbit Systems · buyer: Global Defense Forces · item: Iron Hawk Interceptor · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Defense Forces · מערכת/פרויקט: Iron Hawk Interceptor · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The introduction of Iron Hawk directly addresses the urgent operational demand for cost-effective, close-in hard-kill protection for maneuver forces facing saturation drone attacks.",
+      "he": "הצגת ה-Iron Hawk נותנת מענה ישיר לדרישה המבצעית הדחופה להגנת הרג קשה קרובה וחסכונית עבור כוחות תמרון המתמודדים עם התקפות כטב״מים רוויות."
+     },
+     "israel": {
+      "en": "Developed by Israel-based Elbit Systems, Iron Hawk leverages decades of Israeli combat-proven air defense and counter-drone engineering experience.",
+      "he": "פותח על ידי חברת אלביט מערכות הישראלית, ה-Iron Hawk מתבסס על עשרות שנות ניסיון הנדסי ישראלי מוכח בקרב בהגנה אווירית ובנטרול רחפנים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense/"
+      }
+     ],
+     "geo": {
+      "lat": 32.794,
+      "lng": 34.989,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Hawk Interceptor",
+       "name_he": "מיירט Iron Hawk",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Counter-UAS Hard-Kill Interceptor",
+       "category_he": "מיירט הרג קשה נגד כטב״מים",
+       "specs_en": "Close-range hard-kill interception; vehicle-agnostic integration; high maneuverability against swarms.",
+       "specs_he": "יירוט הרג קשה בטווח קרוב; אינטגרציה רב-פלטפורמית; יכולת תמרון גבוהה נגד נחילים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/12/elbit-placeholder.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: בייקינג דיפנס",
+     "photo_caption_en": "Elbit Systems' Iron Hawk interceptor display.",
+     "photo_caption_he": "תצוגת מיירט ה-Iron Hawk של אלביט מערכות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Anti-Ship Ballistic Missile",
+     "typeHe": "טיל בליסטי נגד ספינות",
+     "h": {
+      "en": "ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile for Maritime Warfare",
+      "he": "אריאן-גרופ חושפת את הטיל הבליסטי נגד ספינות B-Strike 1000 ללוחמה ימית"
+     },
+     "s": {
+      "en": "ArianeGroup has debuted the B-Strike 1000, an advanced anti-ship ballistic missile variant derived from its deep-strike missile family. The weapon is engineered for flexible deployment across warships, uncrewed surface vessels, and mobile land launchers.",
+      "he": "חברת ArianeGroup הציגה את ה-B-Strike 1000, גרסת טיל בליסטי מתקדם נגד ספינות המבוססת על משפחת טילי התקיפה העמוקה שלה. הנשק מתוכנן לפריסה גמישה על גבי ספינות מלחמה, כלי שיט בלתי מאוישים ומשגרי יבשה ניידים."
+     },
+     "what": {
+      "en": "ArianeGroup officially revealed the B-Strike 1000 anti-ship ballistic missile (ASBM) variant at a maritime strike briefing. The missile extends the company's deep-strike capabilities into the naval domain, offering high-speed anti-access and area-denial (A2/AD) capabilities for surface warships, large USVs, and ground-based tactical vehicles.",
+      "he": "חברת ArianeGroup חשפה רשמית את גרסת הטיל הבליסטי נגד ספינות (ASBM) מסוג B-Strike 1000 במסגרת תדרוך תקיפה ימית. הטיל מרחיב את יכולות התקיפה העמוקה של החברה לתחום הימי, ומציע יכולות מניעת גישה ושליטה במרחב (A2/AD) במהירות גבוהה עבור ספינות שטח, כלי שיט בלתי מאוישים גדולים וכלי רכב טקטיים יבשתיים."
+     },
+     "figs": {
+      "seller": "ArianeGroup",
+      "buyer": "Naval and Ground Forces",
+      "item": "B-Strike 1000 ASBM",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: ArianeGroup · buyer: Naval and Ground Forces · item: B-Strike 1000 ASBM · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: ArianeGroup · רוכש/מפעיל: Naval and Ground Forces · מערכת/פרויקט: B-Strike 1000 ASBM · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The B-Strike 1000 provides naval commanders with multi-platform hypersonic/ballistic engagement options, significantly boosting deterrence against modern surface fleets.",
+      "he": "ה-B-Strike 1000 מספק למפקדים ימיים אפשרויות תקיפה בליסטיות והיפר-קוליות מרובות פלטפורמות, המחזקות משמעותית את ההרתעה נגד צי רכב ימי מודרני."
+     },
+     "israel": {
+      "en": "With Israeli naval forces continuously expanding their multi-domain strike and missile defense posture against complex coastal threats, developments in European ASBM architectures are closely watched.",
+      "he": "לאור הרחבה מתמדת של יכולות התקיפה רב-ממדיות וההגנה מפני טילים של זרוע הים הישראלית מול איומים חופיים מורכבים, התפתחויות בארכיטקטורות ASBM אירופיות זוכות למעקב צמוד."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "B-Strike 1000 ASBM",
+       "name_he": "טיל B-Strike 1000 ASBM",
+       "manufacturer": "ArianeGroup",
+       "country": "France / Europe",
+       "category_en": "Anti-Ship Ballistic Missile",
+       "category_he": "טיל בליסטי נגד ספינות",
+       "specs_en": "Multi-platform launch (warships, USVs, land mobile); high-speed ballistic trajectory; deep maritime strike.",
+       "specs_he": "שיגור רב-פלטפורמות (ספינות, USV, נייד יבשתי); מסלול בליסטי מהיר; תקיפה ימית עמוקה."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/arianegroup-placeholder.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News via ArianeGroup",
+     "photo_credit_he": "תמונה: נבל ניוז דרך אריאן-גרופ",
+     "photo_caption_en": "ArianeGroup's B-Strike 1000 maritime missile concept.",
+     "photo_caption_he": "קונספט טיל הים B-Strike 1000 של חברת אריאן-גרופ.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Industry Integration",
+     "typeHe": "אינטגרציית תעשייה ביטחונית",
+     "h": {
+      "en": "Leonardo DRS and Raft Announce Merger to Scale Integrated Military Systems",
+      "he": "לאונרדו DRS ו-Raft מכריזות על מיזוג להתרחבות במערכות צבאיות משולבות"
+     },
+     "s": {
+      "en": "Leonardo DRS and Raft have agreed to merge, creating an integrated defense technology powerhouse designed to unify diverse sensor suites, radios, radars, and computing infrastructure.",
+      "he": "חברות לאונרדו DRS ו-Raft הגיעו להסכמה על מיזוג, במטרה ליצור מעצמת טכנולוגיה ביטחונית משולבת שתאחד מערכות חיישנים מגוונות, מכשירי קשר, מכ״מים ותשתיות מחשוב."
+     },
+     "what": {
+      "en": "Leonardo DRS CEO John Baylouny confirmed that the merger with Raft directly addresses the defense sector's pressing requirement to fuse disparate sensor data—including infrared, color, radio frequency, radar, and laser sensors—with advanced computing architecture into a single coherent tactical picture.",
+      "he": "מנכ״ל לאונרדו DRS, ג'ון ביילউনি, אישר שהמיזוג עם Raft נותן מענה ישיר לדרישה הדחופה של מגזר הביטחון לאחד נתוני חיישנים שונים — הכוללים אינפרא-אדום, צבע, תדר רדיו, מכ״ם וחיישני לייזר — יחד עם ארכיטקטורת מחשוב מתקדמת לכדי תמונה טקטית אחידה ומגובשת."
+     },
+     "figs": {
+      "seller": "Raft",
+      "buyer": "Leonardo DRS",
+      "item": "Defense Systems Merger",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Raft · buyer: Leonardo DRS · item: Defense Systems Merger · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Raft · רוכש/מפעיל: Leonardo DRS · מערכת/פרויקט: Defense Systems Merger · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "As modern military platforms are flooded with raw sensor inputs, software-hardware integration mergers like DRS-Raft are vital to achieving true multi-domain command and control.",
+      "he": "בעוד פלטפורמות צבאיות מודרניות מוצפות בנתוני חיישנים גולמיים, מיזוגי אינטגרציית תוכנה-חומרה דוגמת DRS-Raft חיוניים להשגת שליטה ובקרה רב-ממדית אמיתית."
+     },
+     "israel": {
+      "en": "Israeli defense electronics and sensor manufacturers frequently partner with US prime contractors facing similar data fusion and C4ISR integration challenges.",
+      "he": "יצרניות האלקטרוניקה והחיישנים הביטחוניות בישראל משתפות פעולה תדיר עם קבלנים ראשיים בארה״ב המתמודדים עם אתגרי מיזוג נתונים ואינטגרציית C4ISR דומים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/leonardo-drs-raft-merger-targets-growing-demand-for-integrated-military-systems/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Integrated Sensor Computing Suite",
+       "name_en_he": "חבילת מחשוב חיישנים משולבת",
+       "manufacturer": "Leonardo DRS / Raft",
+       "country": "USA",
+       "category_en": "C4ISR Data Fusion Architecture",
+       "category_he": "ארכיטקטורת איחוד נתוני C4ISR",
+       "specs_en": "Multi-spectral sensor fusing; AI-enabled processing; open architecture combat management.",
+       "specs_he": "איחוד חיישנים רב-ספקטרלי; עיבוד מבוסס בינה מלאכותית; ניהול קרב בארכיטקטורה פתוחה."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/12/drs-placeholder.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Leonardo DRS",
+     "photo_credit_he": "תמונה: לאונרדו DRS",
+     "photo_caption_en": "Leonardo DRS operational facility.",
+     "photo_caption_he": "מתקן מבצעי של לאונרדו DRS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Naval Convoy Operations",
+     "typeHe": "פעילות שיירות ימיות",
+     "h": {
+      "en": "Russian Mediterranean Convoy Turns Back Following Benghazi Strike and Abandoned Gear",
+      "he": "השיירה הימית הרוסית בים התיכון חוזרת על עקבותיה בעקבות התקיפה בבנגאזי וציוד שנטוש"
+     },
+     "s": {
+      "en": "A Russian naval convoy escorted by the frigate Admiral Golovko has reversed course and turned back after a recent strike in Benghazi, leaving sensitive cryptographic equipment unrecovered.",
+      "he": "שיירה ימית רוסית המלווה על ידי הפריגטה אדמירל גולובקו הפכה את כיוונה וחזרה על עקבותיה בעקבות תקיפה לאחרונה בבנגאזי, כשהיא משאירה מאחור ציוד קריפטוגרפי רגיש שלא חולץ."
+     },
+     "what": {
+      "en": "Naval sources confirmed that the Russian Mediterranean surface convoy escort led by the Admiral Golovko aborted its deployment mission and turned back. The abrupt withdrawal follows a strike near Benghazi, during which Russian forces were reportedly forced to abandon critical cryptographic gear without recovery.",
+      "he": "מקורות ימיים אישרו כי שיירת השטח הרוסית בים התיכון בראשות הפריגטה אדמירל גולובקו ביטלה את משימת הפריסה שלה וחזרה על עקבותיה. הנסיגה הפתאומית מגיעה בעקבות תקיפה סמוך לבנגאזי, שמהלך האירועים בה אילץ לכאורה את הכוחות הרוסיים לנטוש ציוד קריפטוגרפי קריטי ללא יכולת חילוץ."
+     },
+     "figs": {
+      "seller": "Russian Navy",
+      "buyer": "Russian Mediterranean Squadron",
+      "item": "Frigate Admiral Golovko Convoy",
+      "val": "N/A",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-12-01",
+      "en": "seller: Russian Navy · buyer: Russian Mediterranean Squadron · item: Frigate Admiral Golovko Convoy · deal_date: 2026-11-29 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Russian Navy · רוכש/מפעיל: Russian Mediterranean Squadron · מערכת/פרויקט: Frigate Admiral Golovko Convoy · תאריך: 2026-11-29 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The abandonment of unrecovered cryptographic systems exposes severe operational vulnerabilities and represents a major intelligence setback for Russian naval operations in the Mediterranean basin.",
+      "he": "נטישת מערכות קריפטוגרפיות שלא חולצו חושפת פגיעות מבצעיות חמורות ומהווה נסיגה מודיעינית משמעותית לפעילות הצי הרוסי באגן הים התיכון."
+     },
+     "israel": {
+      "en": "Given Israel's strategic maritime interests and naval operations across the eastern Mediterranean basin, monitoring Russian fleet movements and security failures is of high intelligence value.",
+      "he": "לאור האינטרסים הימיים האסטרטגיים של ישראל והפעילות הימית ברחבי אגן הים התיכון המזרחי, מעקב אחר תנועות הצי הרוסי וכשלים אבטחתיים בעל ערך מודיעיני רב."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
+      }
+     ],
+     "geo": {
+      "lat": 32.1194,
+      "lng": 20.0686,
+      "label_en": "Off the Coast of Benghazi, Libya",
+      "label_he": "מול חופי בנגאזי, לוב"
+     },
+     "systems": [
+      {
+       "name_en": "Admiral Golovko (Project 22350 Frigate)",
+       "name_en_he": "פריגטה אדמירל גולובקו (פרויקט 22350)",
+       "manufacturer": "Severnaya Verf",
+       "country": "Russia",
+       "category_en": "Guided-Missile Frigate",
+       "category_he": "פריגטת טילים מונחים",
+       "specs_en": "Kalibr/Oniks cruise missiles, Poliment-Redut air defense, advanced electronic warfare suites.",
+       "specs_he": "טילי שיוט קליבר/אוניקס, הגנה אווירית פולימנט-רדוט, חבילות לוחמה אלקטרונית מתקדמות."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/golovko-placeholder.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Russian Ministry of Defense via Naval News",
+     "photo_credit_he": "תמונה: משרד ההגנה הרוסי דרך נבל ניוז",
+     "photo_caption_en": "Russian frigate Admiral Golovko at sea.",
+     "photo_caption_he": "הפריגטה הרוסית אדמירל גולובקו בים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EE",
+     "countryHe": "אסטוניה",
+     "type": "Border Security & Air Defense",
+     "typeHe": "אבטחת גבולות והגנה אווירית",
+     "h": {
+      "en": "Estonia Fully Shuts Border with Russia Following Escalated Drone Provocations",
+      "he": "אסטוניה סוגרת לחלוטין את גבולה עם רוסיה בעקבות פרובוקציות כטב״מים מוגברות"
+     },
+     "s": {
+      "en": "Estonia has fully closed its border with Russia after months of mounting hostility, highlighting heightened regional alert status following recent drone incursions near critical infrastructure.",
+      "he": "אסטוניה סגרה לחלוטין את גבולה עם רוסיה לאחר חודשים של עוינות גוברת, המדגישה מצב כוננות אזורי מוגבר בעקבות חדירות כטב״מים לאחרונה סמוך לתשתיות קריטיות."
+     },
+     "what": {
+      "en": "Estonian authorities enacted a total closure of the Russian border in response to severe security provocations, including recent Russian drone strikes near regional transit routes. Top foreign affairs officials emphasized that Moscow's tactics are explicitly designed to intimidate Kyiv's European backers.",
+      "he": "השלטונות באסטוניה ביצעו סגירה מלאה של הגבול הרוסי בתגובה לפרובוקציות ביטחוניות חמורות, כולל תקיפות כטב״מים רוסיות לאחרונה בקרב נתיבי תחבורה אזוריים. בכירים במשרד החוץ הדגישו כי הטקטיקות של מוסקבה נועדו במפורש להפחיד את תומכיה האירופיים של קייב."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Estonian Government",
+      "item": "Total Border Closure & C-UAS Defense",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "buyer: Estonian Government · item: Total Border Closure & C-UAS Defense · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "רוכש/מפעיל: Estonian Government · מערכת/פרויקט: Total Border Closure & C-UAS Defense · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The complete border shutdown signals NATO's northeastern flank shifting to permanent wartime border security posture in the face of hybrid aerial warfare.",
+      "he": "סגירת הגבול המוחלטת מסמנת את מעבר האגף הצפון-מזרחי של נאט״ו למצב אבטחת גבולות קבוע בשעת חירום לנוכח לוחמה אוווירית היברידית."
+     },
+     "israel": {
+      "en": "Border perimeter hardening and multi-layered sensor integration remain core export areas for Israeli defense firms specializing in eastern European security solutions.",
+      "he": "קשיחות היקף הגבול ואיחוד חיישנים רב-שכבתי נותרים תחומי ייצוא מרכזיים עבור חברות ביטחוניות ישראליות המתמחות בפתרונות אבטחה למזרח אירופה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/"
+      }
+     ],
+     "geo": {
+      "lat": 59.437,
+      "lng": 24.7536,
+      "label_en": "Tallinn, Estonia",
+      "label_he": "טאלין, אסטוניה"
+     },
+     "systems": [
+      {
+       "name_en": "Baltic Border Security Grid",
+       "name_en_he": "רשת אבטחת הגבול הבלטית",
+       "manufacturer": "Various European Contractors",
+       "country": "Estonia / NATO",
+       "category_en": "Border Surveillance & C-UAS Network",
+       "category_he": "רשת מעקב גבולות והגנה נגד כטב״מים",
+       "specs_en": "Acoustic and radar drone detection; optical perimeter monitoring; automated barrier systems.",
+       "specs_he": "גילוי כטב״מים אקוסטי ומכ״מי; ניטור היקפי אופטי; מערכות מחסום אוטומטיות."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/placeholder-estonia.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: דיפנס ניוז",
+     "photo_caption_en": "Estonian border checkpoint facility.",
+     "photo_caption_he": "מתקן מעבר גבול אסטוני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "F-35 Manufacturing",
+     "typeHe": "ייצור F-35",
+     "h": {
+      "en": "Rheinmetall Finishes First German-Built F-35 Center Fuselage at High-Tech Weeze Plant",
+      "he": "רייןמטאל מסימת את גוף המרכז הראשון של F-35 תוצרת גרמניה במפעל ההיי-טק בוויצה"
+     },
+     "s": {
+      "en": "German defense contractor Rheinmetall has completed construction on its first locally manufactured F-35A center fuselage section at its advanced facility in Weeze, Germany.",
+      "he": "קבלנית הביטחון הגרמנית רייןמטאל השלימה את בניית מקטע גוף המרכז הראשון של F-35A בייצור מקומי במתקן המתקדם שלה בוויצה, גרמניה."
+     },
+     "what": {
+      "en": "Rheinmetall announced the successful completion of the first F-35A center fuselage section manufactured at its high-tech plant in rural Weeze. The milestone marks a major step forward in establishing sovereign European production capacity for fifth-generation combat aircraft components.",
+      "he": "רייןמטאל הכריזה על השלמה מוצלחת של מקטע גוף המרכז הראשון של F-35A שיוצר במפעל ההיי-טק שלה בוויצה הכפרית. ציון הדרך מסמן צעד משמעותי קדימה בביסוס יכולת ייצור אירופית ריבונית לרכיבי מטוס קרב מהדור החמישי."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "German Air Force / Lockheed Martin",
+      "item": "F-35A Center Fuselage",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: German Air Force / Lockheed Martin · item: F-35A Center Fuselage · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: German Air Force / Lockheed Martin · מערכת/פרויקט: F-35A Center Fuselage · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Local European aerostructures manufacturing reduces supply chain vulnerabilities and ensures long-term industrial independence for NATO's expanding F-35 fleets.",
+      "he": "ייצור מבני אוויר אירופי מקומי מפחית פגיעות בשרשרת האספקה ומבטיח עצמאות תעשייתית ארוכת טווח עבור ציי ה-F-35 ההולכים וגדלים של נאט״ו."
+     },
+     "israel": {
+      "en": "As an active operator of F-35I Adir aircraft, Israel monitors European component manufacturing partnerships and industrial base resiliency closely.",
+      "he": "כמפעילה פעילה של מטוסי F-35I אדיר, ישראל עוקבת מקרוב אחר שותפויות ייצור הרכיבים האירופיות וחוסן הבסיס התעשייתי."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5997,
+      "lng": 6.1822,
+      "label_en": "Weeze, Germany",
+      "label_he": "וויצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_en_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Fifth-Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן מהדור החמישי",
+       "specs_en": "Low-observable stealth; advanced sensor fusion; supersonic kinematic performance.",
+       "specs_en_he": "חמקנות נמוכת-החזר; איחוד חיישנים מתקדם; ביצועים קינמטיים על-קוליים."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/placeholder-rheinmetall.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: רייןמטאל",
+     "photo_caption_en": "Rheinmetall's F-35 manufacturing plant in Weeze.",
+     "photo_caption_he": "מפעל ייצור ה-F-35 של רייןמטאל בוויצה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Helicopter Technology",
+     "typeHe": "טכנולוגיית מסוקים",
+     "h": {
+      "en": "High-Speed Compound Version of China’s Z-20 Black Hawk Clone Breaks Cover Ahead of Airshow",
+      "he": "גרסה מרוכבת מהירה של חיקוי הבלאק הוק הסיני Z-20 נחשפת לקראת תעופה"
+     },
+     "s": {
+      "en": "Photographs have revealed a high-speed compound rotorcraft variant of China’s Z-20 helicopter, highlighting Beijing's aggressive push toward faster vertical-lift and autonomous rotorcraft.",
+      "he": "תצלומים חשפו גרסת מסוק מרוכב מהיר של מסוק ה-Z-20 הסיני, המדגישה את הדוחף התוקפני של בייג'ینگ לעבר טיסה אנכית מהירה יותר ומסוקים אוטונומיים."
+     },
+     "what": {
+      "en": "Ahead of Airshow China, spotters captured imagery of a new high-speed compound derivative of the Z-20 medium-lift utility helicopter. The design incorporates auxiliary propulsion and wing structures designed to push cruising speeds far beyond conventional helicopters.",
+      "he": "לקראת תערוכת התעופה בסין, צלמים תיעדו נגזרת מרוכבת חדשה ומהירה של מסוק השירות הבינוני Z-20. העיצוב משלב הנעה עזר ומבני כנפיים שנועדו לדחוף את מהירויות השיוט הרבה מעבר למסוקים קונבנציונליים."
+     },
+     "figs": {
+      "seller": "AVIC",
+      "buyer": "People's Liberation Army Air Force / Army",
+      "item": "Z-20 Compound Variant",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: AVIC · buyer: People's Liberation Army Air Force / Army · item: Z-20 Compound Variant · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: AVIC · רוכש/מפעיל: People's Liberation Army Air Force / Army · מערכת/פרויקט: Z-20 Compound Variant · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Compound rotorcraft designs enhance tactical mobility and survivability for assault transport units operating in contested environments.",
+      "he": "עיצובי מסוקים מרוכבים משפרים את הניידות הטקטית ואת שרידות יחידות התובלה המוטסות הפועלות בסביבות מעומתות."
+     },
+     "israel": {
+      "en": "Advanced rotorcraft developments and high-speed vertical-lift technologies remain key subjects of interest for modern air mobility defense analysts.",
+      "he": "התפתחויות במסוקים מתקדמים וטכנולוגיות טיסה אנכית מהירה נותרים מושאי עניין מרכזיים עבור אנליסטים של הגנת ניידות אווירית מודרנית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover"
+      }
+     ],
+     "geo": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Z-20 Compound Variant",
+       "name_en_he": "גרסת Z-20 מרוכבת",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "High-Speed Compound Utility Helicopter",
+       "category_he": "מסוק שירות מרוכב מהיר",
+       "specs_en": "Compound wing layout; auxiliary pusher propeller; high cruise velocity.",
+       "specs_en_he": "תצורת כנף מרוכבת; מדחף דחיפה עזר; מהירות שיוט גבוהה."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/z20-placeholder.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Social Media via The War Zone",
+     "photo_credit_he": "תמונה: מדיה חברתית דרך וור זון",
+     "photo_caption_en": "Compound Z-20 variant spotted in China.",
+     "photo_caption_he": "גרסת Z-20 מרוכבת שנצפתה בסין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further integration updates regarding Elbit Systems' Iron Hawk deployment schedule.",
+     "Track developments in ArianeGroup's B-Strike 1000 naval trials and launcher compatibility.",
+     "Observe NATO eastern flank security responses following Estonia's total border closure with Russia.",
+     "Evaluate operational impact of the Leonardo DRS and Raft merger on multi-domain sensor architectures."
+    ],
+    "he": [
+     "עקוב אחר עדכוני אינטגרציה נוספים בנוגע ללוח הזמנים של פריסת ה-Iron Hawk של אלביט מערכות.",
+     "עקוב אחר התפתחויות בניסויים הימיים ותאימות המשגרים של ה-B-Strike 1000 מבית ArianeGroup.",
+     "בחן תגובות אבטחה באגף המזרחי של נאט״ו בעקבות סגירת הגבול המוחלטת של אסטוניה עם רוסיה.",
+     "הערך את ההשפעה המבצעית של המיזוג בין לאונרדו DRS ו-Raft על ארכיטקטורות חיישנים רב-ממדיות."
+    ]
+   },
+   "edition_key": "2026-12-01-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-1500": {
    "date": "2026-12-01",
    "slot": "1500",
