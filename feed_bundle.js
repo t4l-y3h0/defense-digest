@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0800",
+ "updated_at": "2026-12-01-0900",
  "dates": [
+  "2026-12-01-0900",
   "2026-12-01-0800",
   "2026-12-01-0700",
   "2026-12-01-0600",
@@ -297,6 +298,819 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-0900": {
+   "date": "2026-12-01",
+   "slot": "0900",
+   "wstart": "2026-12-01T06:02:00Z",
+   "wend": "2026-12-01T07:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF Gaza Division engineers complete construction of the Yellow Line barrier in the southern Gaza Strip, incorporating an earth embankment and ditch.",
+      "Elbit Systems and RP Optical Lab deepen their strategic technological partnership in advanced defense electro-optics and defense systems.",
+      "Smart Shooter secures a USD 1.1 million counter-drone fire control system contract with a new European NATO government customer."
+     ],
+     "he": [
+      "מהנדسي אוגדת עזה בצה״ל השלימו את הקמת מכשול הקו הצהוב בדרום רצועת עזה, הכולל תלולית עפר ותעלה.",
+      "חברת אלביט מערכות ו-RP Optical Lab מעמיקות את השותפות האסטרטגית הטכנולוגית שלהן באלקטרו-אופטיקה צבאית מתקדמת.",
+      "חברת Smart Shooter זכתה בחוזה למערכות בקרת אש נגד רחפנים בסך 1.1 מיליון אירו/דולר מלקוח ממשלתי אירופי חדש בנאט״״ל."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS & Fire Control",
+     "typeHe": "מערכות נגד רחפנים ובקרת אש",
+     "h": {
+      "en": "Smart Shooter Secures USD 1.1M Counter-Drone Contract with European NATO Customer",
+      "he": "סמארט שוטר זכתה בחוזה נגד רחפנים בשווי 1.1 מיליון דולר מלקוח נאט״ל אירופי"
+     },
+     "s": {
+      "en": "Smart Shooter has been awarded a USD 1.1 million contract to supply its advanced fire control systems to a new European NATO government customer. The technology enhances small arms precision against micro and mini-drones.",
+      "he": "חברת Smart Shooter זכתה בחוזה בשווי 1.1 מיליון דולר לספק מערכות בקרת אש מתקדמות ללקוח ממשלתי אירופי חדש בנאט״ל. הטכנולוגיה משפרת את דיוק הנשק הקל נגד רחפנים מיקרו ומיני."
+     },
+     "what": {
+      "en": "The contract underscores the expanding adoption of Smart Shooter's SMASH fire control technology among European defense forces seeking reliable, cost-effective kinetic counter-unmanned aerial systems (C-UAS) for frontline infantry units.",
+      "he": "החוזה מדגיש את האימוץ המתרחב של טכנולוגיית בקרת האש SMASH מבית Smart Shooter בקרב כוחות ההגנה באירופה, המחפשים פתרונות קינטיים אמינים וחסכוניים נגד כטב״מים עבור יחידות חי״ר קדמיות."
+     },
+     "figs": {
+      "seller": "Smart Shooter",
+      "buyer": "European NATO Government",
+      "item": "SMASH Fire Control Systems",
+      "val": "USD 1.1M",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Smart Shooter · buyer: European NATO Government · item: SMASH Fire Control Systems · val: USD 1.1M · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Smart Shooter · רוכש/מפעיל: European NATO Government · מערכת/פרויקט: SMASH Fire Control Systems · היקף: USD 1.1M · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Provides immediate tactical edge to frontline infantry facing ubiquitous drone threats on modern battlefields.",
+      "he": "מספק יתרון טקטי מיידי לחי״ר קדמי המתמודד עם איומי כטב״מים נפוצים בשדות הקרב המודרניים."
+     },
+     "israel": {
+      "en": "Smart Shooter is an Israeli defense technology firm leveraging Israeli combat-proven fire control algorithms.",
+      "he": "Smart Shooter היא חברת טכנולוגיה ביטחונית ישראלית המבוססת על אלגוריתמי בקרת אש שהוכחו בקרב בצה״ל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/smart-shooter-secures-1-1m-counter-drone-contract-with-new-european-nato-government-customer"
+      }
+     ],
+     "geo": {
+      "lat": 31.7683,
+      "lng": 35.2137,
+      "label_en": "Israel",
+      "label_he": "ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "SMASH Fire Control System",
+       "name_he": "מערכת בקרת אש סמאש",
+       "manufacturer": "Smart Shooter",
+       "country": "Israel",
+       "category_en": "Small Arms C-UAS Fire Control",
+       "category_he": "בקרת אש לנשק קל נגד רחפנים",
+       "specs_en": "Electro-optical targeting system ensuring hit probability against moving aerial targets.",
+       "specs_he": "מערכת איתור אלקטרו-אופטית המבטיחה הסתברות פגיעה גבוהה במטרות אוויריות נעות."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/SMASH-3000-SA.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "Smart Shooter fire control system",
+     "photo_caption_he": "מערכת בקרת אש של סמארט שוטר",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Stealth CCA Drone",
+     "typeHe": "כטב״ם חמקן משלים",
+     "h": {
+      "en": "PLAAF FH-97A Stealth Collaborative Combat Aircraft Breaks Cover in Zhuhai",
+      "he": "כטב״ם הקרב החמקן FH-97A של חיל האוויר הסיני נחשף בזוהאי"
+     },
+     "s": {
+      "en": "The People's Liberation Army Air Force (PLAAF) FH-97A stealth collaborative combat aircraft (CCA) has officially broken cover in Zhuhai, revealing formal military insignia.",
+      "he": "כטב״ם הקרב המשולב החמקן FH-97A של חיל האוויר הסיני נחשף רשמית בזוהאי, כשהוא נושא סימני זיהוי צבאיים רשמיים."
+     },
+     "what": {
+      "en": "Photographs and reports confirm the public exhibition of the FH-97A stealth CCA, highlighting rapid advancements in China's uncrewed loyal wingman programs designed to operate alongside crewed fighter aircraft.",
+      "he": "תצלומים ודיווחים מאשרים את הצגתו הפומבית של כטב״ם ה-FH-97A, המדגיש התקדמות מהירה בתוכניות הרחפנים המשלימים של סין שנועדו לפעול לצד מטוסי קרב מאוישים."
+     },
+     "figs": {
+      "seller": "AVIC / PLA",
+      "buyer": "PLAAF",
+      "item": "FH-97A Stealth CCA",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: AVIC / PLA · buyer: PLAAF · item: FH-97A Stealth CCA · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: AVIC / PLA · רוכש/מפעיל: PLAAF · מערכת/פרויקט: FH-97A Stealth CCA · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrates Beijing's expanding capabilities in loyal wingman technology and attritable autonomous combat assets.",
+      "he": "ממחיש את היכולות המתרחבות של בייג׳ינג בטכנולוגיית כטב״מי קרב נלווים ונכסים אוטונומיים מתכלים."
+     },
+     "israel": {
+      "en": "Provides comparative strategic intelligence regarding global proliferation of stealth uncrewed systems.",
+      "he": "מספק מודיעין אסטרטגי השוואתי בנוגע לתפוצה הגלובלית של מערכות לא-מאוישות חמקניות."
+     },
+     "src": [
+      {
+       "t": "AmiRojkes via X",
+       "u": "https://x.com/AmiRojkes/status/2127646678488388050"
+      }
+     ],
+     "geo": {
+      "lat": 22.2769,
+      "lng": 113.5678,
+      "label_en": "Zhuhai, China",
+      "label_he": "זוהאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "FH-97A Stealth CCA",
+       "name_he": "FH-97A כטב״ם קרב משולב",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כטב״ם קרב משולב",
+       "specs_en": "Stealth airframe, internal weapon bays, advanced autonomous swarm and wingman networking.",
+       "specs_he": "גוף חמקן, תאי חיصון פנימיים, רשת תקשורת נחילית ואוטונומית מתקדמת."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/profile_images/3007182131/b5cdf50cd9b78a6f0c4630aa2522d007_400x400.jpeg",
+     "photo_outlet": "AmiRojkes",
+     "photo_credit_en": "Photo: X / PLA_MilitaryUpd",
+     "photo_credit_he": "תמונה: X / PLA_MilitaryUpd",
+     "photo_caption_en": "FH-97A Stealth CCA at Zhuhai",
+     "photo_caption_he": "כטב״ם החמקן FH-97A בזוהאי",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Border Defense & Engineering",
+     "typeHe": "הגנת גבולות והנדסה",
+     "h": {
+      "en": "IDF Gaza Division Completes Yellow Line Barrier Construction in Southern Gaza",
+      "he": "אוגדת עזה בצה״ל השלימה את הקמת מכשול הקו הצהוב בדרום רצועת עזה"
+     },
+     "s": {
+      "en": "The Israel Defense Forces announced the completion of the Yellow Line barrier in the southern Gaza Strip, constructed by the Gaza Division's engineering unit featuring a ditch and earth embankment.",
+      "he": "צה״ל הוציא הודעה רשמית על השלמת מכשול הקו הצהוב בדרום רצועת עזה, אשר נבנה על ידי יחידת ההנדסה של אוגדת עזה וכולל תלולית עפר ותעלה."
+     },
+     "what": {
+      "en": "Engineering units carried out extensive drilling and earthwork operations to solidify the defensive barrier along the Yellow Line, establishing improved tactical demarcation and force protection in the southern enclave sector.",
+      "he": "יחידות הנדסה ביצעו פעולות קיקידה ועבודות עפר נרחבות לביסוס מכשול ההגנה לאורך הקו הצהוב, תוך קביעת תחימה טקטית משופרת והגנה על הכוחות בגזרה הדרומית."
+     },
+     "figs": {
+      "seller": "IDF Gaza Division Engineering",
+      "buyer": "IDF Southern Command",
+      "item": "Yellow Line Barrier System",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: IDF Gaza Division Engineering · buyer: IDF Southern Command · item: Yellow Line Barrier System · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: IDF Gaza Division Engineering · רוכש/מפעיל: IDF Southern Command · מערכת/פרויקט: Yellow Line Barrier System · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Reinforces operational control, defensive positioning, and threat mitigation along sensitive sector boundaries.",
+      "he": "מחזק את השליטה המבצעית, ההיערכות ההגנתית ומיתון האיומים לאורך גבולות הגזרה הרגישים."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli military posture and operational security architecture inside the Gaza Strip.",
+      "he": "משפיע ישירות על תפיסת הביטחון המבצעית וארכיטקטורת אבטחת הכוחות של צה״ל בתוך רצועת עזה."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://www.idf.il/356353"
+      }
+     ],
+     "geo": {
+      "lat": 31.3547,
+      "lng": 34.3088,
+      "label_en": "Southern Gaza Strip",
+      "label_he": "דרום רצועת עזה"
+     },
+     "systems": [
+      {
+       "name_en": "Yellow Line Engineering Barrier",
+       "name_he": "מכשול הנדסי קו צהוב",
+       "manufacturer": "IDF Engineering Corps",
+       "country": "Israel",
+       "category_en": "Tactical Border Barrier & Ditch",
+       "category_he": "מכשול גבול טקטי ותעלה",
+       "specs_en": "Reinforced earth embankment, anti-vehicle ditch, and integrated sensor integration.",
+       "specs_he": "סוללת עפר מחוזקת, תעלת נגד רכב ושילוב חיישנים מתקדמים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYb2p24WUAEZeci.jpg",
+     "photo_outlet": "IDF Spokesperson",
+     "photo_credit_en": "Photo: IDF Spokesperson",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "Yellow Line barrier construction in southern Gaza",
+     "photo_caption_he": "בניית מכשול הקו הצהוב בדרום עזה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Industry Partnership",
+     "typeHe": "שותפות תעשייה ביטחונית",
+     "h": {
+      "en": "RP Optical Lab and Elbit Systems Deepen Strategic Partnership in Advanced Defense Optics",
+      "he": "-RP Optical Lab ואלביט מערכות מעמיקות שותפות אסטרטגית באופטיקה צבאית מתקדמת"
+     },
+     "s": {
+      "en": "RP Optical Lab Ltd. has announced a deepened strategic partnership with Elbit Systems focused on advanced defense technologies, building upon recent disclosures.",
+      "he": "חברת RP Optical Lab הודיעה על העמקת השותפות האסטרטגית עם אלביט מערכות בתחום טכנולוגיות ההגנה המתקדמות, בהמשך לדיווחים קודמים."
+     },
+     "what": {
+      "en": "The collaboration unites specialized optical engineering expertise with Elbit Systems' broad defense integration capabilities, targeting next-generation electro-optical payloads and targeting systems.",
+      "he": "השת״פ מחבר בין מומחיות הנדסאית אופטית מתמחה לבין יכולות האינטגרציה הרחבות של אלביט מערכות, במטרה לפתח מטע״דים אלקטרו-אופטיים ומערכות חימוש מתקדמות."
+     },
+     "figs": {
+      "seller": "RP Optical Lab",
+      "buyer": "Elbit Systems",
+      "item": "Advanced Defense Optics Partnership",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: RP Optical Lab · buyer: Elbit Systems · item: Advanced Defense Optics Partnership · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: RP Optical Lab · רוכש/מפעיל: Elbit Systems · מערכת/פרויקט: Advanced Defense Optics Partnership · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Expands domestic defense supply chain resilience and accelerates electro-optical sensor delivery for precision strike and surveillance systems.",
+      "he": "מרחיב את חוסן ששרשרת האספקה הביטחונית המקומית ומאיץ את אספקת חיישני האופטיקה למערכות תקיפה מדויקת ואיסוף מודיעין."
+     },
+     "israel": {
+      "en": "Strengthens Israel's domestic defense manufacturing base through close tier-1 collaboration between Israeli firms.",
+      "he": "ממריץ ומחזק את בסיס הייצור הביטחוני המקומי בישראל באמצעות שיתוף פעולה הדוק בין חברות ישראליות מובילות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-rp-optical-lab-and-elbit-systems-deepen-strategic-partnership-in-advanced-defense-technologies"
+      }
+     ],
+     "geo": {
+      "lat": 32.0853,
+      "lng": 34.8878,
+      "label_en": "Petah Tikva, Israel",
+      "label_he": "פתח תקווה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Advanced Electro-Optical Payloads",
+       "name_he": "מטע״דים אלקטרו-אופטיים מתקדמים",
+       "manufacturer": "Elbit Systems / RP Optical Lab",
+       "country": "Israel",
+       "category_en": "Electro-Optical Defense Optics",
+       "category_he": "אופטיקה צבאית אלקטרו-אופטית",
+       "specs_en": "High-precision thermal imaging lenses, laser rangefinder optics, and targeting suites.",
+       "specs_he": "עדשות הדמיה תרמית בдиוק גבוה, אופטיקה למדדי טווח לייזר ומערכות כוונת."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "RP Optical Lab and Elbit Systems cooperation",
+     "photo_caption_he": "שיתוף הפעולה בין RP Optical Lab לאלביט מערכות",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TH",
+     "countryHe": "תאילנד",
+     "type": "Naval Frigate Tender",
+     "typeHe": "מכרז פריגטות ימיות",
+     "h": {
+      "en": "Royal Thai Navy to Relaunch Frigate Tender Following Procedural Shortcomings",
+      "he": "הצי המלכותי של תאילנד צפוי לחדש את מככר הפריגטות לאחר ליקויים פרוצדורליים"
+     },
+     "s": {
+      "en": "The Royal Thai Navy (RTN) will relaunch its frigate tender after the government’s Appeals and Complaints Committee identified procedural shortcomings in the initial USD 508 million procurement process.",
+      "he": "הצי המלכותי של תאילנד ישיק מחדש את מכרז הפריגטות שלו לאחר וועדת העררים הממשלתית זיהתה ליקויים פרוצדורליים בתהליך הרכש המקורי בשווי 508 מיליון דולר."
+     },
+     "what": {
+      "en": "The original contract, where Hanwha Ocean was the preferred bidder for a 4,000-tonne Ocean-40F frigate valued at THB 16.73 billion (USD 508 million), has been reset to ensure complete transparency and compliance with public procurement regulations.",
+      "he": "החוזה המקורי, שבו האנאווה אושן היתה המציעה המועדפת לפריגטה מסוג Ocean-40F במשקל 4,000 טن בשווי 16.73 מיליארד באט (508 מיליון דולר), הוחזר להתחלה כדי להבטיח שקיפות מלאה ועמידה בתקנות הרכש הציבורי."
+     },
+     "figs": {
+      "seller": "Hanwha Ocean (Prospective)",
+      "buyer": "Royal Thai Navy",
+      "item": "Ocean-40F Frigate Tender",
+      "val": "USD 508M",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Hanwha Ocean (Prospective) · buyer: Royal Thai Navy · item: Ocean-40F Frigate Tender · val: USD 508M · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Hanwha Ocean (Prospective) · רוכש/מפעיל: Royal Thai Navy · מערכת/פרויקט: Ocean-40F Frigate Tender · היקף: USD 508M · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Delays regional naval modernization while opening a renewed bidding window for global shipbuilders.",
+      "he": "מעכב את תוכנית המודרניזציה הימית האזורית ופותח חלון הזדמנויות מחודש למספנות גלובליות."
+     },
+     "israel": {
+      "en": "Highlights procurement governance challenges relevant to international naval export competitions.",
+      "he": "מדגיש אתגרי מינהל רכש הרלוונטיים לתחרויות יצוא ימיות בינלאומיות."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/thai-navy-to-restart-frigate-tender-after-procurement-shortcomings-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "label_en": "Bangkok, Thailand",
+      "label_he": "בנגקוק, תאילנד"
+     },
+     "systems": [
+      {
+       "name_en": "Ocean-40F Frigate",
+       "name_he": "פריגטה מסוג Ocean-40F",
+       "manufacturer": "Hanwha Ocean",
+       "country": "South Korea",
+       "category_en": "4,000-tonne Ocean Frigate",
+       "category_he": "פריגטה ימית 4,000 טון",
+       "specs_en": "4,000-tonne displacement, advanced multi-role combat suites and VLS cells.",
+       "specs_he": "הדחק של 4,000 טון, מערכות לוחמה רב-תכליתיות מתקדמות ותאי VLS."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Ocean-40F.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: Asian Military Review",
+     "photo_caption_en": "Royal Thai Navy frigate tender",
+     "photo_caption_he": "מכרז הפריגטות של הצי המלכותי התאילנדי",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה מוקדמת אווירית",
+     "h": {
+      "en": "Royal Australian Air Force E-7A Wedgetail Fleet Reaches Final Operational Capability",
+      "he": "צי מטוסי ה-E-7A ודגטייל של חיל האוויר האוסטרלי הגיע לכשירות מבצעית מלאה"
+     },
+     "s": {
+      "en": "The Australian Department of Defence announced that Project Air 5077, upgrading the RAAF Boeing E-7A Wedgetail AEW&C fleet, has successfully reached final operational capability.",
+      "he": "משרד ההגנה האוסטרלי הודיע כי פרויקט Air 5077 לשדרוג צי מטוסי ה-AEW&C מסוג Boeing E-7A Wedgetail הגיע בהצלחה לכשירות מבצעית מלאה."
+     },
+     "what": {
+      "en": "Conducted during scheduled sustainment periods, the upgrades enhance the survivability, communications security, and target detection lethality of the E-7A Wedgetail aircraft.",
+      "he": "השדרוגים, שבוצעו במהלך תקופות תחזוקה מתוכננות, משפרים את שרידות המטוס, אבטחת התקשורת ויכולת גילוי המטרות של צי ה-E-7A ודגטייל."
+     },
+     "figs": {
+      "seller": "Boeing Defence Australia",
+      "buyer": "Royal Australian Air Force",
+      "item": "E-7A Wedgetail FOC Upgrade",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing Defence Australia · buyer: Royal Australian Air Force · item: E-7A Wedgetail FOC Upgrade · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing Defence Australia · רוכש/מפעיל: Royal Australian Air Force · מערכת/פרויקט: E-7A Wedgetail FOC Upgrade · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Solidifies allied airborne early warning network superiority in the Indo-Pacific theater.",
+      "he": "מבסס את העליונות ברשת האזהרה המוקדמת האווירית של בעלות הברית בזירת האדו-פסיפיק."
+     },
+     "israel": {
+      "en": "Aligns with advanced radar and command-and-control concepts similar to Israel's Oron and EL/W-2085 AEW systems.",
+      "he": "מתיישב עם קונספטים מתקדמים של מכ״ם ושליטה ובקרה הדומים למערכות 'אורן' ו-EL/W-2085 של ישראל."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "E-7A Wedgetail",
+       "name_he": "E-7A ודגטייל",
+       "manufacturer": "Boeing",
+       "country": "USA / Australia",
+       "category_en": "Airborne Early Warning and Control",
+       "category_he": "אזהרה מוקדמת ובקרה אווירית",
+       "specs_en": "Northrop Grumman MESA active electronically scanned array radar, 360-degree coverage.",
+       "specs_he": "מכ״ם מערך סרוק אלקטרונית אקטיבי MESA מבית נורת'רופ גרומן, כיסוי 360 מעלות."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/E-7A-1-2.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: Asian Military Review",
+     "photo_caption_en": "RAAF E-7A Wedgetail",
+     "photo_caption_he": "מטוס E-7A ודגטייל של חיל האוויר האוסטרלי",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Armored Fighting Vehicle Cost",
+     "typeHe": "עלות רכבי קרב משוריינים",
+     "h": {
+      "en": "British Army Ajax AFV Unit Cost Exceeds 14 Million Pounds Following Budget Inflation",
+      "he": "עלות היחידה של רכב הקרב המשוריינת Ajax בבריטניה עולה על 14 מיליון ליש״ט"
+     },
+     "s": {
+      "en": "A 2.2 billion pound budget increase has pushed the unit cost of the British Army's Ajax armored fighting vehicle past 14 million pounds, making it one of the most expensive platforms of its type in Europe.",
+      "he": "גידול תקציבי של 2.2 מיליארד ליש״ט דחף את עלות היחידה של רכב הקרב המשוריין Ajax של צבא בריטניה מעבר ל-14 מיליון ליש״ט, והפך אותו לאחד הפלטפורמות היקרות מסוגו באירופה."
+     },
+     "what": {
+      "en": "Persistent program delays and technical overhauls have severely inflated expenditures for the troubled Ajax reconnaissance vehicle programme, drawing intense scrutiny from defense auditors and parliamentarians.",
+      "he": "עיכובים מתמשכים בתוכנית ושיפוצים טכניים ניפחו משמעותית את ההוצאות עבור תוכנית רכב הסיור Ajax, מה שעורר ביקורת קשה מצד מבקרי הגנה וחברי פרלמנט."
+     },
+     "figs": {
+      "seller": "General Dynamics Land Systems UK",
+      "buyer": "British Army",
+      "item": "Ajax AFV Programme",
+      "val": "GBP 2.2B (Budget Increase)",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Dynamics Land Systems UK · buyer: British Army · item: Ajax AFV Programme · val: GBP 2.2B (Budget Increase) · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Dynamics Land Systems UK · רוכש/מפעיל: British Army · מערכת/פרויקט: Ajax AFV Programme · היקף: GBP 2.2B (Budget Increase) · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Exposes systemic defense acquisition flaws in major European heavy armor procurement programs.",
+      "he": "חושף כשלים מערכתיים ברכש ביטחוני בתוכניות רכש שריון כבד אירופיות מרכזיות."
+     },
+     "israel": {
+      "en": "Highlights the critical importance of rigorous domestic test-and-evaluation cycles used by Israeli defense programs like Namer and Eitan.",
+      "he": "ממחיש את החשיבות הקריטית של מחזורי ניסוי והערכה מקומיים קפדניים המשמשים בתוכניות ההגנה של ישראל כמו נממר ואיתן."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/british-armys-ajax-cost-now-exceeds-14m-per-vehicle/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Ajax AFV",
+       "name_en_he": "רכב קרב משוריין Ajax",
+       "manufacturer": "General Dynamics Land Systems",
+       "country": "UK / USA",
+       "category_en": "Tracked Armored Reconnaissance Vehicle",
+       "category_he": "רכב סיור משוריין זחלי",
+       "specs_en": "40mm CTA cannon, advanced digital electronic architecture, robust mine protection.",
+       "specs_en_he": "תותח 40 מ״מ CTA, ארכיטקטורה אלקטרונית דיגיטלית מתקדמת, הגנת מיקוש חזקה."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/02/Ajax-main-image.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Army Technology",
+     "photo_credit_he": "תמונה: Army Technology",
+     "photo_caption_en": "British Army Ajax AFV",
+     "photo_caption_he": "רכב קרב משוריין Ajax של צבא בריטניה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Infrastructure Security",
+     "typeHe": "אבטחת תשתיות",
+     "h": {
+      "en": "Russian Drone Attack Sparks Warehouse Fire in Kyiv Sviatoshynskyi District",
+      "he": "מתקפת כטב״מים רוסית מציתה שריפה במחסן במחוז סוויאטוש'ינסקי בקייב"
+     },
+     "s": {
+      "en": "A Russian drone strike triggered a fire at a warehouse facility in Kyiv's Sviatoshynskyi district, with falling drone debris reported across multiple districts.",
+      "he": "מתקפת כטב״מים רוסית הציתה שריפה במתקן מחסנים במחוז סוויאטוש'ינסקי בקייב, עם דיווחים על נפילת שברי כטב״מים במספר מחוזות."
+     },
+     "what": {
+      "en": "Emergency services deployed to the scene in Kyiv as air defense units engaged inbound kamikaze drones, resulting in scattered wreckage and infrastructure damage.",
+      "he": "כוחות חירום הוזנקו לזירה בקייב בזמן שיחידות ההגנה האווירית התמודדו עם כטב״מים מתאבדים מתקרבים, מה שהביא לשברים מפוזרים ולנזק לתשתיות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Shahed-type Drone Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "item: Shahed-type Drone Strike · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "מערכת/פרויקט: Shahed-type Drone Strike · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Highlights ongoing urban air defense attrition and relentless aerial bombardment campaigns targeting Ukrainian logistics.",
+      "he": "מדגיש את השחיקה המתמשכת בהגנה האווירית העירונית ואת מסעות ההפצצה האוויריות הבלתי פוסקות המכוונות ללוגיסטיקה האוקראינית."
+     },
+     "israel": {
+      "en": "Reinforces lessons on multi-layered civil defense and urban interception architectures.",
+      "he": "מחדד לקחים על הגנה אזרחית רב-שכבתית וארכיטקטורות יירוט עירוניות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190261-drone-attack-sparks-fire-at-warehouse-in-kyiv.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Geran / Shahed One-Way Attack Drone",
+       "name_he": "כטב״ם תקיפה חד-כיווני שאהד / גראן",
+       "manufacturer": "Various",
+       "country": "Iran / Russia",
+       "category_en": "Loitering Munition / One-Way Attack Drone",
+       "category_he": "חימוש משוטט / כטב״ם תקיפה חד-כיווני",
+       "specs_en": "Long-range explosive payload, delta-wing airframe, piston engine propulsion.",
+       "specs_en_he": "מטען נפץ לטווח ארוך, גוף כנף-דלתא, הנעת מנוע בוכנה."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769766508-8340.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Kyiv drone attack aftermath",
+     "photo_caption_he": "תוצאות מתקפת הכטב״מים בקייב",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Maritime Interdiction",
+     "typeHe": "השתלטות ימית",
+     "h": {
+      "en": "U.S. Special Operations Forces Practice Vessel Seizure in the Mediterranean Sea",
+      "he": "כוחות המבצעים המיוחדים של ארה״ב תרגלו הששתלת אוניות בים התיכון"
+     },
+     "s": {
+      "en": "U.S. special operations forces conducted fast-rope insertions from U.S. Navy helicopters onto the cargo ship USNS Medgar Evers in the Mediterranean Sea to practice maritime interdiction.",
+      "he": "כוחות המבצעים המיוחדים של ארה״ב ביצעו גלישת חבל מסוקי הצי על גבי אוניית המטען USNS Medgar Evers בים התיכון כדי לתרגל מלט״ח ימי."
+     },
+     "what": {
+      "en": "The maritime interdiction drill, executed on November 20 and reported by U.S. Naval Forces Europe-Africa, tested high-risk boarding, search, and seizure (VBSS) competencies in contested maritime environments.",
+      "he": "תרגיל המלט״ח הימי, שבוצע ב-20 בנובמבר ודווח על ידי הצי האמריקאי באירופה-אפריקה, בחן יכולות השתלטות, חיפוש ותפיסה (VBSS) בסיכון גבוה בסביבות ימיות מעורערות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Naval Forces Europe-Africa",
+      "item": "VBSS Maritime Interdiction Drill",
+      "val": "N/A",
+      "deal_date": "2026-11-20",
+      "rep_date": "2026-11-30",
+      "en": "buyer: U.S. Naval Forces Europe-Africa · item: VBSS Maritime Interdiction Drill · deal_date: 2026-11-20 · rep_date: 2026-11-30",
+      "he": "רוכש/מפעיל: U.S. Naval Forces Europe-Africa · מערכת/פרויקט: VBSS Maritime Interdiction Drill · תאריך: 2026-11-20 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Enhances tactical readiness for maritime security operations, counter-proliferation, and sea-lane protection.",
+      "he": "משפר את המוכנות הטקטית לפעולות אבטחה ימית, מניעת תפוצה והגנה על נתיבי שיט."
+     },
+     "israel": {
+      "en": "Relevant to security operations in the Eastern Mediterranean basin and freedom of navigation enforcement.",
+      "he": "רלוונטי לפעולות אבטחה באגן הים התיכון המזרחי ואכיפת חופש השיט."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-commandos-practice-ship-seizure-in-mediterranean/"
+      }
+     ],
+     "geo": {
+      "lat": 35.0,
+      "lng": 18.0,
+      "label_en": "Mediterranean Sea",
+      "label_he": "הים התיכון"
+     },
+     "systems": [
+      {
+       "name_en": "USNS Medgar Evers (T-AKE 13)",
+       "name_en_he": "אוניית עזר USNS Medgar Evers",
+       "manufacturer": "General Dynamics NASSCO",
+       "country": "USA",
+       "category_en": "Lewis and Clark-class Dry Cargo Ship",
+       "category_he": "אוניית מטען יבש מסדרת לואיס וקלארק",
+       "specs_en": "Auxiliary dry cargo carrier used for underway replenishment and training platforms.",
+       "specs_en_he": "מוביל מטען יבש עזר המשמש לחימוש תוך כדי תנועה ופלטפורמות אימון."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3810.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "U.S. commandos vessel seizure drill",
+     "photo_caption_he": "תרגיל השתלטות על אוניות של קומנדו ארה״ב",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items (4 Israeli-related, 3 international focus).",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים (4 קשורים לישראל, 3 במיקוד בינלאומי).",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments regarding the implementation of the Yellow Line barrier in southern Gaza.",
+     "Track further international orders and deployments of Smart Shooter counter-drone systems.",
+     "Observe PLAAF stealth CCA integration milestones and Zhuhai airshow disclosures.",
+     "Follow updates on the Royal Thai Navy's relaunched frigate tender proceedings."
+    ],
+    "he": [
+     "עקוב אחר התפתחויות ביישום מכשול הקו הצהוב בדרום רצועת עזה.",
+     "עקוב אחר הזמנות בינלאומיות נוספות ופריסות של מערכות נגד רחפנים של Smart Shooter.",
+     "בדיקת ציוני דרך בשילוב כטב״מי קרב חמקניים של חיל האוויר הסיני ופרסומי תערוכת זוהאי.",
+     "המשך מעקב אחר הליך מככר הפריגטות המחודש של הצי המלכותי של תאילנד."
+    ]
+   },
+   "edition_key": "2026-12-01-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/SMASH-3000-SA.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Smart Shooter fire control system",
+     "caption_he": "מערכת בקרת אש של סמארט שוטר",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "local_src": "img/2026-12-01-0900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/profile_images/3007182131/b5cdf50cd9b78a6f0c4630aa2522d007_400x400.jpeg",
+     "outlet": "AmiRojkes",
+     "caption_en": "FH-97A Stealth CCA at Zhuhai",
+     "caption_he": "כטב״ם החמקן FH-97A בזוהאי",
+     "credit_en": "Photo: X / PLA_MilitaryUpd",
+     "credit_he": "תמונה: X / PLA_MilitaryUpd",
+     "local_src": "img/2026-12-01-0900/B1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYb2p24WUAEZeci.jpg",
+     "outlet": "IDF Spokesperson",
+     "caption_en": "Yellow Line barrier construction in southern Gaza",
+     "caption_he": "בניית מכשול הקו הצהוב בדרום עזה",
+     "credit_en": "Photo: IDF Spokesperson",
+     "credit_he": "תמונה: דובר צה״ל",
+     "local_src": "img/2026-12-01-0900/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Ocean-40F.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Royal Thai Navy frigate tender",
+     "caption_he": "מכרז הפריגטות של הצי המלכותי התאילנדי",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "local_src": "img/2026-12-01-0900/D1.jpg"
+    },
+    "A2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/E-7A-1-2.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "RAAF E-7A Wedgetail",
+     "caption_he": "מטוס E-7A ודגטייל של חיל האוויר האוסטרלי",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "local_src": "img/2026-12-01-0900/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/02/Ajax-main-image.jpg",
+     "outlet": "Army Technology",
+     "caption_en": "British Army Ajax AFV",
+     "caption_he": "רכב קרב משוריין Ajax של צבא בריטניה",
+     "credit_en": "Photo: Army Technology",
+     "credit_he": "תמונה: Army Technology",
+     "local_src": "img/2026-12-01-0900/B2.jpg"
+    },
+    "C3": {
+     "url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769766508-8340.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Kyiv drone attack aftermath",
+     "caption_he": "תוצאות מתקפת הכטב״מים בקייב",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "local_src": "img/2026-12-01-0900/C3.jpg"
+    },
+    "D2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3810.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. commandos vessel seizure drill",
+     "caption_he": "תרגיל השתלטות על אוניות של קומנדו ארה״ב",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "local_src": "img/2026-12-01-0900/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-0800": {
    "date": "2026-12-01",
    "slot": "0800",
