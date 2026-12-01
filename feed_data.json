@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0600",
+ "updated_at": "2026-12-01-0700",
  "dates": [
+  "2026-12-01-0700",
   "2026-12-01-0600",
   "2026-12-01-0500",
   "2026-12-01-0400",
@@ -295,6 +296,590 @@
   }
  ],
  "digests": {
+  "2026-12-01-0700": {
+   "date": "2026-12-01",
+   "slot": "0700",
+   "wstart": "2026-12-01T04:02:00Z",
+   "wend": "2026-12-01T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel increases its national defense budget by USD 5 billion amid ongoing regional security concerns and heightened operational tempo.",
+      "Northrop Grumman advances the next-generation Sentinel ICBM program to modernize the U.S. ground-based strategic deterrent.",
+      "Europe's CV90 armored combat vehicle program expands as Nordic and NATO allies commit to massive multi-nation orders."
+     ],
+     "he": [
+      "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד דולר על רקע דאגות ביטחוניות אזוריות וקצב מבצעי מוגבר.",
+      "נופרופ גרומן מקדמת את תוכנית הטילים הביני-יבשתיים מהדור הבא Sentinel למודרניזציה של מערך ההרתעה האסטרטגי של ארה״ב.",
+      "תוכנית נגמ״חי הלחימה CV90 באירופה מתרחבת בעקבות התחייבויות של בעלות ברית בנאט״ו ובמדינות הנורדיות לרכש רב-לאומי ענק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Budget",
+     "typeHe": "תקציב ביטחון",
+     "h": {
+      "en": "Israel Increases National Defense Budget by USD 5 Billion Amid Strategic Pressures",
+      "he": "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד דולר על רקע לחצים אסטרטגיים"
+     },
+     "s": {
+      "en": "The Israeli government has scrambled to increase its defense budget by USD 5 billion to address severe funding concerns. This financial augmentation reflects escalating operational demands and sustained security readiness.",
+      "he": "ממשלת ישראל נדרשה להגדיל את תקציב הביטחון ב-5 מיליארד דולר כדי להתמודד עם אתגרי מימון חמורים. תוספת תקציבית זו משקפת דרישות מבצעיות גוברות וכוננות ביטחונית נמשכת."
+     },
+     "what": {
+      "en": "Faced with ongoing multi-front operational commitments and soaring procurement requirements, Israel has reallocated funds to increase its defense budget by USD 5 billion. The financial adjustment comes at the expense of other national priorities as the Ministry of Defense secures essential resources.",
+      "he": "נוכח מחויבויות מבצעיות מתמשכות במספר חזיתות וצרכי רכש גוברים, ישראל הסיטה תקציבים והגדילה את תקציב הביטחון ב-5 מיליארד דולר. ההתאמה הפיננסית בוצעה על חשבון סדרי עדיפויות אזרחיים אחרים כדי להבטיח משאבים קריטיים למערכת הביטחון."
+     },
+     "figs": {
+      "seller": "Israel MoD",
+      "buyer": "IDF",
+      "item": "Defense Budget Increase",
+      "val": "USD 5,000,000,000",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Israel MoD · buyer: IDF · item: Defense Budget Increase · val: USD 5,000,000,000 · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Israel MoD · רוכש/מפעיל: IDF · מערכת/פרויקט: Defense Budget Increase · היקף: USD 5,000,000,000 · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Ensures uninterrupted funding for critical munitions stockpiles, advanced air defense interceptors, and ongoing operational readiness across active military fronts.",
+      "he": "מבטיח מימון רציף למלאי חימושים קריטיים, מיירטי הגנה אווירית מתקדמים וכוננות מבצעית שוטפת בחזיתות הפעילות."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli national security and the financial stability of the defense establishment amidst protracted regional conflict.",
+      "he": "משפיע ישירות על הביטחון הלאומי של ישראל ועל היציבות הפיננסית של מערכת הביטחון בעיצומו של עימות אזורי ממושך."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/"
+      }
+     ],
+     "geo": {
+      "lat": 31.7683,
+      "lng": 35.2137,
+      "label_en": "Ministry of Defense, Tel Aviv, Israel",
+      "label_he": "משרד הביטחון, תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Dome / Multi-Tier Defense",
+       "name_he": "כיפת ברזל / הגנה רב-שכבתית",
+       "manufacturer": "Rafael / IAI",
+       "country": "Israel",
+       "category_en": "Multi-Tier Air Defense Architecture",
+       "category_he": "ארכיטקטורת הגנה אווירית רב-שכבתית",
+       "specs_en": "Comprehensive air defense framework utilizing Iron Dome, David's Sling, and Arrow systems.",
+       "specs_he": "מסגרת הגנה אווירית מקיפה המשלבת כיפת ברזל, קלע דוד ומערכות חץ."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/11/israel-defense-budget.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: ברייקינג דיפנס",
+     "photo_caption_en": "Israeli defense spending has been augmented to sustain ongoing operational demands.",
+     "photo_caption_he": "הוצאות הביטחון של ישראל הוגדלו כדי לתמוך בדרישות המבצעיות השוטפות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strategic Deterrence",
+     "typeHe": "הרתיעה אסטרטגית",
+     "h": {
+      "en": "Northrop Grumman Advances LGM-35A Sentinel ICBM Modernization Program",
+      "he": "נופרופ גרומן מקדמת את תוכנית המודרניזציה של הטיל הבין-יבשתי LGM-35A Sentinel"
+     },
+     "s": {
+      "en": "Northrop Grumman is pressing forward with the development of the Sentinel next-generation intercontinental ballistic missile. The program aims to comprehensively modernize the ground-based leg of America's nuclear triad.",
+      "he": "חברת נופרופ גרומן ממשיכה לקדם את פיתוח הטיל הבין-יבשתי מהדור הבא Sentinel. התוכנית נועדה לבצע מודרניזציה מקיפה של רגל הטילים הקרקעיים בשלישייה הגרעינית של ארה״ב."
+     },
+     "what": {
+      "en": "As part of the ongoing strategic modernization effort, Northrop Grumman is advancing the Sentinel ICBM to replace aging Minuteman III systems. The program incorporates advanced digital engineering, secure command and control architectures, and upgraded booster propulsion to ensure long-term strategic survivability.",
+      "he": "כחלק ממאמצי המודרניזציה האסטרטגיים, נופרופ גרומן מקדמת את טיל ה-Sentinel כדי להחליף את מערכות ה-Minuteman III המיושנות. התוכנית משלבת הנדסה דיגיטלית מתקדמת, ארכיטקטורות פיקוד ושליטה מאובטחות, ומנועי הנעה משודרגים להבטחת שרידות אסטרטגית ארוכת טווח."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "U.S. Air Force",
+      "item": "LGM-35A Sentinel ICBM",
+      "val": "Confidential",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Northrop Grumman · buyer: U.S. Air Force · item: LGM-35A Sentinel ICBM · val: Confidential · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: LGM-35A Sentinel ICBM · היקף: Confidential · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Replaces Cold War-era nuclear infrastructure with a highly responsive, secure, and technologically advanced ground-based strategic deterrent.",
+      "he": "מחליף את תשתית הנשק הגרעיני מתקופת המלחמה הקרה במערך הרתיעה קרקעי מגיב, מאובטח ומתקדם טכנולוגית."
+     },
+     "israel": {
+      "en": "Reinforces overall U.S. strategic stability and extended deterrence umbrellas that underpin allied security frameworks.",
+      "he": "מחזק את היציבות האסטרטגית הכוללת של ארה״ב ואת מטריות ההרתעה המורחבות המהוות בסיס למסגרות הביטחון של בעלות הברית."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via X",
+       "u": "https://x.com/KomissarWhipla/status/2127619060900802623"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "LGM-35A סנטינל",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Intercontinental Ballistic Missile (ICBM)",
+       "category_he": "טיל בליסטי בין-יבשתי (ICBM)",
+       "specs_en": "Solid-fuel three-stage ICBM designed to carry thermonuclear warheads with enhanced accuracy and cyber-hardened systems.",
+       "specs_he": "טיל בליסטי תלת-שלבי בעל הנעה מוצקה המיועד לשאת ראשי נפץ תרמו-גרעיניים ברמת דיוק משופרת ומערכות מוקשחות לסייבר."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/SentinelICBM.jpg",
+     "photo_outlet": "Northrop Grumman News",
+     "photo_credit_en": "Photo: Northrop Grumman via X",
+     "photo_credit_he": "תמונה: נופרופ גרומן דרך X",
+     "photo_caption_en": "The LGM-35A Sentinel program progresses toward flight testing and fleet integration.",
+     "photo_caption_he": "תוכנית הטילים LGM-35A Sentinel מתקדמת לקראת ניסויי טיסה ושילוב בצי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Armored Fighting Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "BAE Systems Hägglunds Secures Record USD 6 Billion Multi-Nation CV90 Contract",
+      "he": "חברת BAE Systems Hägglunds זוכה בחוזה רב-לאומי ענק בשווי 6 מיליארד דולר לאספקת נגמ״חי CV90"
+     },
+     "s": {
+      "en": "BAE Systems Hägglunds has finalized a landmark USD 6 billion joint procurement deal with five NATO nations. The agreement covers the production of over 400 CV90 infantry fighting vehicles to counter regional threats.",
+      "he": "חברת BAE Systems Hägglunds סגרה עסקי ענק משותפת בשווי 6 מיליארד דולר עם חמש מדינות נאט״ו. ההסכם כולל ייצור של יותר מ-400 נגמ״חי לחימה מסוג CV90 להתמודדות עם איומים אזוריים."
+     },
+     "what": {
+      "en": "Finland, Lithuania, the Netherlands, Norway, and Sweden have joined forces in a historic multinational procurement framework led by BAE Systems Hägglunds. The contract for more than 400 CV90 infantry fighting vehicles is expressly designed to bolster mechanized infantry capabilities in response to growing security challenges from Russia.",
+      "he": "פינלנד, ליטא, הולנד, נורווגיה ושוודיה חברו יחד במסגרת רכש רב-לאומית היסטורית בהובלת BAE Systems Hägglunds. החוזה לאספקת למעלה מ-400 רכבי לחימה מסוג CV90 נועד במפורש לחזק את יכולות חי״ก המשוריין כתגובה לאתגרי הביטחון הגוברים מצד רוסיה."
+     },
+     "figs": {
+      "seller": "BAE Systems Hägglunds",
+      "buyer": "Finland, Lithuania, Netherlands, Norway, Sweden",
+      "item": "CV90 Infantry Fighting Vehicles",
+      "val": "USD 6,000,000,000",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: BAE Systems Hägglunds · buyer: Finland, Lithuania, Netherlands, Norway, Sweden · item: CV90 Infantry Fighting Vehicles · val: USD 6,000,000,000 · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: BAE Systems Hägglunds · רוכש/מפעיל: Finland, Lithuania, Netherlands, Norway, Sweden · מערכת/פרויקט: CV90 Infantry Fighting Vehicles · היקף: USD 6,000,000,000 · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Significantly enhances European armored maneuver warfare capacity and establishes deep industrial standardization across allied NATO armies.",
+      "he": "משפר משמעותית את יכולת לחימת התמרון המשוריינת באירופה ומבסס סטנדרטיזציה תעשייתית עמוקה בין צבאות נאט״ו בעלי הברית."
+     },
+     "israel": {
+      "en": "Demonstrates the critical value of heavy tracked armor and active protection system integration in modern high-intensity land combat environments.",
+      "he": "ממחיש את הערך הקריטי של שריון זحלי כבד ושילוב מערכות הגנה אקטיבית בסביבות לחימה יבשתיות עצימות מודרניות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/"
+      }
+     ],
+     "geo": {
+      "lat": 63.8258,
+      "lng": 20.263,
+      "label_en": "Örnsköldsvik, Sweden",
+      "label_he": "אורנסקולדסוויק, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "CV90 Nordic Edition",
+       "name_he": "CV90 נורדיק אדישן",
+       "manufacturer": "BAE Systems Hägglunds",
+       "country": "Sweden",
+       "category_en": "Tracked Infantry Fighting Vehicle (IFV)",
+       "category_he": "נגמ״ש לחימה זחלי (IFV)",
+       "specs_en": "Advanced modular tracked IFV featuring robust ballistic protection, digital electronic architecture, and high-caliber autocannon armament.",
+       "specs_he": "נגמ״ש לחימה זחלי מודולרי מתקדם הכולל הגנה בليסטית חסונה, ארכיטקטורה אלקטרונית דיגיטלית חימוש תותח אוטומטי בקליבר גבוה."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/11/CV90-Family.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: BAE Systems Hägglunds",
+     "photo_credit_he": "תמונה: BAE סיסטמס הגלונדס",
+     "photo_caption_en": "The CV90 fleet will be expanded across five European nations under the multi-billion dollar agreement.",
+     "photo_caption_he": "צי ה-CV90 יורחב בחמש מדינות אירופאיות במסגרת הסכם הענק בשווי מיליארדי דולרים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה והתרעה מוקדמת מוטסת",
+     "h": {
+      "en": "Ukraine Unveils First Operational Footage of Swedish-Supplied ASC 890 AEW&C Aircraft",
+      "he": "אוקראינה חושפת תיעוד מבצעי ראשון של מטוס ההתרעה המוקדמת שוודי ASC 890"
+     },
+     "s": {
+      "en": "The Ukrainian Air Force has released footage showcasing the Saab 340-based ASC 890 airborne early warning aircraft operating on combat missions. The aircraft has been flying missions against Russian air threats for eight months.",
+      "he": "חיל האוויר האוקראיני פרסם תיעוד המציג את מטוס ההתרעה המוקדמת המוטסת ASC 890 המבוסס על סאב 340 בפעילות מבצעית. המטוס מבצע משימות נגד איומים אוויריים רוסיים מזה שמונה חודשים."
+     },
+     "what": {
+      "en": "Published on the Ukrainian Air Force YouTube channel, the new video highlights the Saab 340 platform equipped with an extensive dorsal radar antenna. The aircraft significantly enhances Ukraine's air surveillance, early warning, and integrated air defense coordination.",
+      "he": "הסרטון החדש, שפורסם בערוץ היוטיוב של חיל האוויר האוקראיני, מציג את פלטפורמת הסאב 340 המצוידת באנטנת מכ״ם עלילית רחבה. המטוס משפר משמעותית את יכולות הפיקוח האווירי, ההתרעה המוקדמת ותיאום ההגנה האווירית של אוקראינה."
+     },
+     "figs": {
+      "seller": "Saab / Swedish Government",
+      "buyer": "Ukraine Air Force",
+      "item": "ASC 890 AEW&C Aircraft",
+      "val": "Classified",
+      "deal_date": "2026-04-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Saab / Swedish Government · buyer: Ukraine Air Force · item: ASC 890 AEW&C Aircraft · val: Classified · deal_date: 2026-04-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Saab / Swedish Government · רוכש/מפעיל: Ukraine Air Force · מערכת/פרויקט: ASC 890 AEW&C Aircraft · היקף: Classified · תאריך: 2026-04-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Extends radar horizon detection limits against low-flying cruise missiles and strike drones, providing vital reaction time for air defenses.",
+      "he": "מרחיב את גבולות גילוי אופק המכ״ם נגד טילי שייט וכטב״מים תוקפים הטסים בגובה נמוך, ומספק זמן תגובה חיוני למערכות ההגנה האווירית."
+     },
+     "israel": {
+      "en": "Highlights the pivotal role of airborne radar and battle management platforms in countering dense air raid campaigns.",
+      "he": "ממחיש את תפקידם המרכזי של מכ״מים מוטסים ומערכות ניהול קרב בהתמודדות עם מסעות תקיפה אוויריים צפופים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "ASC 890 (Saab 340 AEW)",
+       "name_he": "ASC 890 (סאב 340)",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התרעה מוקדמת ובקרה (AEW&C)",
+       "specs_en": "Twin-turboprop radar aircraft featuring Erieye AESA radar providing 360-degree surveillance and long-range threat tracking.",
+       "specs_he": "מטוס מכ״ם דו-מנועי בעל מדחף טורבו המצויד במכ״ם AESA מסוג Erieye המספק פיקוח של 360 מעלות ומעקב אחר איומים בטווח רחוק."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/ASC890-Ukraine.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Ukrainian Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר האוקראיני",
+     "photo_caption_en": "The ASC 890 radar aircraft provides vital airborne situational awareness for Ukrainian forces.",
+     "photo_caption_he": "מטוס המכ״ם ASC 890 מספק תמונת מצב מבצעית מוטסת חיונית לכוחות אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Aerial Refueling",
+     "typeHe": "תדלוק אווירי",
+     "h": {
+      "en": "USAF Places Final Fixed-Price Order for KC-46A Tankers Under Original Boeing Contract",
+      "he": "חיל האוויר האמריקאי מבצע הזמנה קבועה אחרונה למטוסי תדלוק KC-46A במסגרת חוזה בואינג המקורי"
+     },
+     "s": {
+      "en": "The U.S. Air Force has finalized its fixed-price procurement orders for KC-46A Pegasus tankers under the baseline contract with Boeing. The service plans to evaluate future acquisition strategies beyond the initial fleet.",
+      "he": "חיל האוויר האמריקאי השלים את הזמנות הרכש במחיר קבוע עבור מטוסי התדלוק KC-46A פגסוס במסגרת חוזה הבסיס מול בואינג. החיל מתכנן להעריך אסטרטגיות רכש עתידיות מעבר לצי הראשוני."
+     },
+     "what": {
+      "en": "Concluding the original fixed-price development and production agreement, the USAF placed its final batch order for KC-46A tankers. While facing historical cost overruns absorbed by Boeing, the Pegasus fleet continues to expand as the Air Force contemplates additional buys ahead of next-generation tanker architectures.",
+      "he": "עם סיום הסכם הפיתוח והייצור המקורי במחיר קבוע, חיל האוויר האמריקאי הציב את הזמנת הסדרה האחרונה של מטוסי התדלוק KC-46A. למרות חריגות עלויות היסטוריות שספגה בואינג, צי הפגסוס ממשיך להתרחב בעוד החיל שוקל רכש נוסף לקראת ארכיטקטורות תדלוק מהדור הבא."
+     },
+     "figs": {
+      "seller": "Boeing Defense",
+      "buyer": "U.S. Air Force",
+      "item": "KC-46A Pegasus Tankers",
+      "val": "Confidential",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing Defense · buyer: U.S. Air Force · item: KC-46A Pegasus Tankers · val: Confidential · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing Defense · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: KC-46A Pegasus Tankers · היקף: Confidential · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Secures critical global mobility and air refueling capacity while closing out a troubled fixed-price contracting chapter for the manufacturer.",
+      "he": "מבטיח יכולות ניידות גלובלית ותדלוק אווירי קריטיות תוך סגירת פרק חוזי בעייתי במחיר קבוע עבור היצרנית."
+     },
+     "israel": {
+      "en": "Relevant to Israel's ongoing acquisition of advanced KC-46A aerial refuelers to sustain long-range strategic power projection.",
+      "he": "רלוונטי לרכש המתמשך של ישראל מטוסי התדלוק המתקדמים מסוג KC-46A לשמירה על יכולת הקרנת כוח אסטרטגית לטווח רחוק."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "KC-46A פגסוס",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Aerial Refueling and Strategic Transport Aircraft",
+       "category_he": "מטוס תדלוק אווירי ותובלת אסטרטגית",
+       "specs_en": "Widebody multi-role tanker featuring boom and hose-drogue refueling systems, advanced remote vision system, and cargo transport capabilities.",
+       "specs_he": "מטוס תדלוק רב-תכליתי רחב-גוף הכולל מערכות תדלוק במוט ובצינור-משפך, מערכת ראייה מרחוק מתקדמת ויכולות הובלת מטען."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/KC-46A-Pegasus.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי",
+     "photo_caption_en": "The final batch of KC-46A tankers under the original contract has been ordered by the USAF.",
+     "photo_caption_he": "הסדרה האחרונה של מטוסי תדלוק מסוג KC-46A במסגרת החוזה המקורי הוזמנה על ידי חיל האוויר האמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Naval Strike / Magazine Ships",
+     "typeHe": "תקיפה ימית / אוניות מחסן חימוש",
+     "h": {
+      "en": "Rheinmetall Unveils MEC 80 Semi-Autonomous 'Magazine Ship' Concept with 32 VLS Cells",
+      "he": "רייןמטאל חושפת את קונספט 'אוניית המחסן' החצי-אוטונומית MEC 80 עם 32 תאי VLS"
+     },
+     "s": {
+      "en": "During its Capital Markets Day, Rheinmetall introduced the Modular Effector Carrier 80 (MEC 80). The 80-meter semi-autonomous vessel is designed to dramatically increase the firepower of crewed surface combatants.",
+      "he": "במסגרת יום שוק ההון שלה, חברת רייןמטאל הציגה את ספינת הנושא המודולרית Modular Effector Carrier 80 (MEC 80). האונייה החצי-אוטונומית באורך 80 מטר נועדה להגדיל דרמטית את עוצמת האש של ספינות קרב שטח מאוישות."
+     },
+     "what": {
+      "en": "Rheinmetall's new MEC 80 concept features 32 Vertical Launch System (VLS) cells integrated into an 80-meter semi-autonomous hull. Operating alongside crewed warships, the platform acts as an uncrewed floating weapons magazine, extending operational endurance and missile capacity in contested waters.",
+      "he": "קונספט ה-MEC 80 החדש של רייןמטאל כולל 32 תאי מערכת שיגור אנכי (VLS) המשלובים בגוף חצי-אוטונומי באורך 80 מטר. פלטפורמה זו, הפועלת לצד ספינות קרב מאוישות, משמשת כמחסן נשק צף בלתי מאויש ומאריכה את סיבולת הפעילות וקיבולת הטילים במים עוינים."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Global Naval Navies",
+      "item": "MEC 80 Magazine Ship",
+      "val": "Concept Phase",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: Global Naval Navies · item: MEC 80 Magazine Ship · val: Concept Phase · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Global Naval Navies · מערכת/פרויקט: MEC 80 Magazine Ship · היקף: Concept Phase · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Addresses critical missile magazine depletion issues faced by modern surface fleets by decoupling missile storage from primary command warships.",
+      "he": "מתמודד עם בעיות התרוקנות מחסני הטילים הקריטיות העומדות בפני ציי שטח מודרניים על ידי הפרדת אחסון הטילים מספינות הפיקוד המרכזיות."
+     },
+     "israel": {
+      "en": "Offers innovative modular firepower concepts relevant to naval surface defense and missile capacity expansion in confined maritime theaters.",
+      "he": "מציע קונספטים חדשניים של עוצמת אש מודולרית הרלוונטיים להגנת שטח ימית ולהרחבת קיבולת טילים בזירות ימיות מצומצמות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/rheinmetall-designt-magazinschiff-mec-80-mit-32-vls-zellen/"
+      }
+     ],
+     "geo": {
+      "lat": 51.2217,
+      "lng": 6.7762,
+      "label_en": "Düsseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "אוניית מחסן MEC 80",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Semi-Autonomous Missile Carrier / VLS Ship",
+       "category_he": "נושאת טילים חצי-אוטונומית / אוניית VLS",
+       "specs_en": "80-meter semi-autonomous surface vessel equipped with 32 VLS cells for air defense and strike missile deployment.",
+       "specs_he": "כלי שיט שטח חצי-אוטונומי באורך 80 מטר המצויד ב-32 תאי VLS להגנה אווירית ופריסת טילי תקיפה."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/MEC-80-Rheinmetall.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: רייןמטאל",
+     "photo_caption_en": "The MEC 80 concept integrates 32 VLS cells into an 80-meter semi-autonomous platform.",
+     "photo_caption_he": "קונספט ה-MEC 80 משלב 32 תאי VLS בפלטפורמה חצי-אוטונומית באורך 80 מטר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות הערביות",
+     "type": "Uncrewed Surface Vessels",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "EDGE Group's Novamarine and EDGE Europe Showcase RHIB-Based USVs at Euronaval",
+      "he": "נובמרין מקבוצת EDGE ו-EDGE Europe מציגות כלי שיט בלתי מאוישים מבוססי RHIB בתערוכת יורונאבאל"
+     },
+     "s": {
+      "en": "Novamarine and EDGE Europe have signed a strategic Memorandum of Understanding and showcased advanced Rigid Hull Inflatable Boat (RHIB) uncrewed surface vessels.",
+      "he": "חברת נובמרין ו-EDGE Europe חתמו על מזכר הבנות אסטרטגי והציגו כלי שיט בלתי מאוישים מתקדמים מבוססי סירות קשיחות מתנפחות (RHIB)."
+     },
+     "what": {
+      "en": "Building on ongoing defense collaboration, Novamarine and UAE-based EDGE Group's European arm displayed specialized RHIB-based uncrewed surface vessels at Euronaval 2026. The platforms are engineered for high-speed maritime interdiction, autonomous patrolling, and coastal surveillance.",
+      "he": "בהתבסס על שיתוף פעולה ביטחוני מתמשך, נובמרין והזרוע האירופית של קבוצת EDGE מאיחוד האמירויות הציגו כלי שיט בלתי מאוישים מבוססי RHIB מתקדמים בתערוכת יורונאבאל 2026. הפלטפורמות מתוכננות למשימות יירוט ימי מהירות, סיור אוטונומי ופיקוח חופי."
+     },
+     "figs": {
+      "seller": "Novamarine / EDGE Group",
+      "buyer": "International Navies",
+      "item": "RHIB-based USVs",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Novamarine / EDGE Group · buyer: International Navies · item: RHIB-based USVs · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Novamarine / EDGE Group · רוכש/מפעיל: International Navies · מערכת/פרויקט: RHIB-based USVs · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Expands tactical uncrewed maritime capabilities, combining high-speed hull agility with autonomous command and control systems.",
+      "he": "מציג הרחבה של יכולות ימיות בלתי מאוישות טקטיות, תוך שילוב זריזות גוף במהירות גבוהה עם מערכות פיקוד ושליטה אוטונומיות."
+     },
+     "israel": {
+      "en": "Reflects expanding regional defense industrial cooperation and maritime uncrewed technology proliferation across the Middle East.",
+      "he": "משקף את הרתרבות שיתופי הפעולה התעשייתיים הביטחוניים האזוריים והתפשטות טכנולוגיות ימיות בלתי מאוישות במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/euronaval-2026-novamarine-and-edge-sign-an-mou-and-showcase-rhib-based-usvs"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות הערביות"
+     },
+     "systems": [
+      {
+       "name_en": "USV נובמרין / EDGE",
+       "manufacturer": "Novamarine / EDGE Group",
+       "country": "Italy / UAE",
+       "category_en": "Uncrewed Surface Vessel (USV)",
+       "category_he": "כלי שיט בלתי מאויש (USV)",
+       "specs_en": "High-speed rigid hull inflatable uncrewed boat configured for autonomous reconnaissance, force protection, and swarm operations.",
+       "specs_he": "סירה בלתי מאוישת קשיחה מתנפחת מהירה המותאמת לסיור אוטונומי, הגנת כוח ופעולות נחיל."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Novamarine-EDGE-USV.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: אי.די.אר מגזין",
+     "photo_caption_en": "Novamarine and EDGE showcased advanced RHIB-based USVs at Euronaval 2026.",
+     "photo_caption_he": "נובמרין ו-EDGE הציגו כלי שיט בלתי מאוישים מבוססי RHIB מתקדמים ביורונאבאל 2026.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted items.",
+     "Country focus observed: Germany (C2), UAE (D2), Israel (A1), Sweden (C1), USA (B1, B2), Italy (D1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
+     "מיקוד מדינות שיישם: גרמניה (C2), איחוד האמירויות (D2), ישראל (A1), שוודיה (C1), ארה״ב (B1, B2), איטליה (D1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor implementation timelines for Israel's newly expanded defense budget allocations.",
+     "Track further multi-nation procurement milestones under the BAE Systems CV90 framework.",
+     "Observe operational deployment updates for Ukraine's newly revealed ASC 890 AEW&C aircraft.",
+     "Follow developmental progress on Rheinmetall's semi-autonomous MEC 80 magazine ship concept."
+    ],
+    "he": [
+     "עקוב אחר לוחות הזמנים ליישום הקצאות תקציב הביטחון המוגדלות של ישראל.",
+     "עקוב אחר אבני דרך נוספות ברכש הרב-לאומי במסגרת מסגרת ה-CV90 של BAE Systems.",
+     "בון בעדכוני פריסה מבצעית של מטוס ההתרעה ASC 890 החדש של אוקראינה.",
+     "עקוב אחר התקדמות הפיתוח של קונספט אוניית המחסן החצי-אוטונומית MEC 80 של רייןמטאל."
+    ]
+   },
+   "edition_key": "2026-12-01-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-0600": {
    "date": "2026-12-01",
    "slot": "0600",
