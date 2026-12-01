@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1130",
+ "updated_at": "2026-12-01-1200",
  "dates": [
+  "2026-12-01-1200",
   "2026-12-01-1130",
   "2026-12-01-1000",
   "2026-12-01-0900",
@@ -300,6 +301,660 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-1200": {
+   "date": "2026-12-01",
+   "slot": "1200",
+   "wstart": "2026-12-01T08:36:00Z",
+   "wend": "2026-12-01T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems unveiled a multi-layered counter-UAS and swarm defense concept in Haifa featuring the Skyburst ammunition and Iron Hawk interceptor.",
+      "General Atomics' YFQ-42A Vengeance became the second Collaborative Combat Aircraft to successfully fire an AIM-120 missile in desert testing.",
+      "Sikorsky secured a USD 1.8 billion contract from the U.S. Navy to build and deliver 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard."
+     ],
+     "he": [
+      "תעשיות אלביט חשפו בחיפה קונספט הגנה רב-שכיבי נגד כטב״מים ונחילים הכולל תחמושת Skyburst ומיירט Iron Hawk.",
+      "כטב״ם הקרב השיתופי YFQ-42A Vengeance של ג'נרל אטומיקס הפך לשני מסוגו ששיגר בהצלחה טיל AIM-120 בניסויים במדבר.",
+      "סיקורסקי זכתה בחוזה של 1.8 מיליארד USD מטעם הצי האמריקאי לבניית ואספקת 25 מסוקי משימה מסוג MH-60R/CG עבור משמר החופים של ארה״ב."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה אווירית נגד כטב״מים",
+     "h": {
+      "en": "Elbit Systems Unveils Multi-Layered Counter-UAS Concept with Skyburst and Iron Hawk in Haifa",
+      "he": "אלביט מערכות חושפת קונספט הגנה רב-שכבתי נגד כטב״מים עם Skyburst ו-Iron Hawk בחיפה"
+     },
+     "s": {
+      "en": "Elbit Systems demonstrated a comprehensive multi-layered counter-UAS portfolio in Haifa on November 30, 2026. The solutions include the novel Skyburst ammunition and the Iron Hawk interceptor drone.",
+      "he": "אלביט מערכות הדגימה בחיפה ב-30 בנובמבר 2026 פורטפוליו מקיף ורב-שכבתי להגנה נגד כטב״מים. הפתרונות כוללים את תחמושת ה-Skyburst החדשה ואת מיירט הכטב״ם Iron Hawk."
+     },
+     "what": {
+      "en": "Israeli defense contractor Elbit Systems unveiled an advanced, multi-layered counter-unmanned aerial systems concept designed to neutralize diverse aerial threats. Demonstrated in Haifa, the portfolio integrates proximity-fused 30mm rounds, specialized Skyburst munitions, and the Iron Hawk interception drone to provide layered kinetic protection against drone swarms.",
+      "he": "חברת הביטחון הישראלית אלביט מערכות חשפה קונספט מתקדם ורב-שכבתי להגנה אווירית נגד כטב״מים שנועד לנטרל מגוון איומים אוויריים. הפורטפוליו, שהוצג בחיפה, משלב פגזי 30 מ״מ עם מרעומי קרבה, תחמושת Skyburst ייעודית ומיירט ה-Iron Hawk כדי לספק הגנה קינטית רב-שכבתית מול נחילי כטב״מים."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Global Defense / IDF",
+      "item": "Skyburst & Iron Hawk Counter-UAS Portfolio",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Elbit Systems · buyer: Global Defense / IDF · item: Skyburst & Iron Hawk Counter-UAS Portfolio · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Defense / IDF · מערכת/פרויקט: Skyburst & Iron Hawk Counter-UAS Portfolio · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "As modern battlefields face unprecedented saturation from low-cost loitering munitions and drone swarms, layered kinetic point-defense solutions are critical for safeguarding tactical maneuvering forces and critical infrastructure.",
+      "he": "נוכח רוויית שדות הקרב המודרניים בחימוש שוטטות זול ובנחילי כטב״מים, פתרונות הגנה נקודתיים קינטיים רב-שכבתיים חיוניים להגנה על כוחות תמרון טקטיים ותשתיות קריטיות."
+     },
+     "israel": {
+      "en": "Developed entirely by Israeli defense titan Elbit Systems, the system reinforces Israel's global leadership in C-UAS architecture and multi-layered air defense integration.",
+      "he": "המערכת פותחה במלואה על ידי ענקית הביטחון הישראלית אלביט מערכות, ומחזקת את מובילותה העולמית של ישראל בארכיטקטורת C-UAS ושילוב הגנה אווירית רב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/elbit-systems-zeigt-mehrschichtige-drohnenabwehr-mit-neuer-skyburst-munition-und-iron-hawk-abfangdrohne/"
+      }
+     ],
+     "geo": {
+      "lat": 32.794,
+      "lng": 34.989,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Hawk & Skyburst C-UAS",
+       "name_he": "Iron Hawk ו-Skyburst להגנה נגד כטב״מים",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Counter-UAS Interceptor & Ammunition System",
+       "category_he": "מיירט ומערכת תחמושת נגד כטב״מים",
+       "specs_en": "Multi-layered kinetic interceptor drone and precision proximity ammunition tailored for anti-swarm defense.",
+       "specs_he": "מל״ט מיירט קינטי רב-שכבתי ותחמושת קרבה מדויקת המותאמת להגנה נגד נחילים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Elbit-Systems-Counter-UAS.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt via Elbit Systems",
+     "photo_credit_he": "תמונה: הארטפונקט באמצעות אלביט מערכות",
+     "photo_caption_en": "Elbit Systems demonstrates its advanced C-UAS capabilities in Haifa.",
+     "photo_caption_he": "אלביט מערכות מדגימה את יכולות ה-C-UAS המתקדמות שלה בחיפה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Collaborative Combat Aircraft",
+     "typeHe": "כטב״ם קרב שיתופי",
+     "h": {
+      "en": "General Atomics YFQ-42A Becomes Second Fighter Drone to Fire AIM-120 Missile",
+      "he": "ה-YFQ-42A Vengeance של ג'נרל אטומיקס הופך לכטב״ם הקרב השני שמשגר טיל AIM-120"
+     },
+     "s": {
+      "en": "General Atomics' YFQ-42A Vengeance launched an AIM-120 air-to-air missile from an internal weapons bay over the Mojave Desert, marking a major milestone for U.S. Collaborative Combat Aircraft programs.",
+      "he": "כטב״ם ה-YFQ-42A Vengeance של ג'נרל אטומיקס שיגר טיל אוויר-אוויר מסוג AIM-120 מתא חימוש פנימי מעל מדבר מוהבי, ובכך רשם ציון דרך מרכזי בתוכניות כטב״מי הקרב השיתופיים של ארה״ב."
+     },
+     "what": {
+      "en": "The U.S. Air Force announced on November 30, 2026, that the General Atomics YFQ-42A Vengeance successfully fired an AIM-120 Advanced Medium-Range Air-to-Air Missile at a digital target over secluded airspace in the Mojave Desert. This test makes the Vengeance the second Collaborative Combat Aircraft (CCA) type to complete a live-fire engagement from an internal bay.",
+      "he": "חיל האוויר האמריקאי הודיע ב-30 בנובמבר 2026 כי ה-YFQ-42A Vengeance של ג'נרל אטומיקס שיגר בהצלחה טיל אוויר-אוויר בינוני מסוג AIM-120 לעבר מטרה דיגיטלית במרחב אווירי מבודד במדבר מוהבי. ניסוי זה הופך את ה-Vengeance לסוג כטב״ם הקרב השיתופי (CCA) השני שמשלים ירי חי מתא חימוש פנימי."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "U.S. Air Force",
+      "item": "YFQ-42A Vengeance CCA Live-Fire",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics · buyer: U.S. Air Force · item: YFQ-42A Vengeance CCA Live-Fire · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: YFQ-42A Vengeance CCA Live-Fire · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrating autonomous uncrewed combat aircraft capability to launch beyond-visual-range missiles from internal bays validates the core operational concept of teaming crewed fighters with affordable mass wingmen.",
+      "he": "הדגמת יכולת של כטב״מי קרב בלתי מאוישים אוטונומיים לשגר טילי מעבר לטווח ראייה מתאים תאים פנימיים מאמתת את הקונספט המבצעי המרכזי של שילוב מטוסי קרב מאוישים עם כנפיים המוניות במחיר סביר."
+     },
+     "israel": {
+      "en": "As the Israeli Air Force evaluates advanced uncrewed combat aerial vehicle integration and autonomous teaming with F-35I fleets, U.S. CCA milestones provide key operational benchmarks.",
+      "he": "בעוד חיל האוויר הישראלי מעריך שילוב מתקדם של כטב״מי קרב בלתי מאוישים ושיתוף פעולה אוטונומי עם ציי ה-F-35I, ציוני הדרך של ה-CCA בארה״ב מספקים אמות מידה מבצעיות מרכזיות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-air-forces-yfq-42a-becomes-second-fighter-drone-to-fire-aim-120/"
+      }
+     ],
+     "geo": {
+      "lat": 35.0,
+      "lng": -115.0,
+      "label_en": "Mojave Desert, California, USA",
+      "label_he": "מדבר מוהבי, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-42A Vengeance",
+       "name_he": "YFQ-42A Vengeance",
+       "manufacturer": "General Atomics Aeronautical Systems (GA-ASI)",
+       "country": "USA",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כטב״ם קרב שיתופי (CCA)",
+       "specs_en": "Internal weapons bay, stealthy airframe, supersonic/subsonic performance, AIM-120 AMRAAM integration.",
+       "specs_he": "תא חימוש פנימי, גוף חמקני, ביצועי על-קולי/תת-קולי, שילוב טיל AIM-120 AMRAAM."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/YFQ-42A-Vengeance.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: General Atomics via Defence Blog",
+     "photo_credit_he": "תמונה: ג'נרל אטומיקס באמצעות דיפנס בלוג",
+     "photo_caption_en": "General Atomics YFQ-42A Vengeance during flight testing.",
+     "photo_caption_he": "YFQ-42A Vengeance של ג'נרל אטומיקס במהלך ניסויי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Collaborative Combat Aircraft",
+     "typeHe": "כטב״ם קרב שיתופי",
+     "h": {
+      "en": "Boeing MQ-28 Ghost Bat Completes Autonomous Ground-Attack Weapon Engagement",
+      "he": "ה-MQ-28 Ghost Bat של בואינג משלים תקיפת קרקע אוטונומית באמצעות חישוק נשק מדויק"
+     },
+     "s": {
+      "en": "Boeing's MQ-28 Ghost Bat collaborative combat drone successfully carried out an autonomous air-to-ground strike using a GBU-39/B Small Diameter Bomb, less than a year after scoring an air-to-air kill.",
+      "he": "כטב״ם הקרב השיתופי MQ-28 Ghost Bat של בואינג ביצע בהצלחה תקיפת אוויר-קרקע אוטונומית באמצעות פצצת קוטר קטן מסוג GBU-39/B, פחות משנה לאחר שהשמיד מטרה אווירית."
+     },
+     "what": {
+      "en": "Boeing announced that its Australian-developed MQ-28 Ghost Bat Collaborative Combat Aircraft has successfully executed an autonomous air-to-ground weapon engagement. The drone delivered a precision GBU-39/B Small Diameter Bomb against a ground target, demonstrating expanding multi-role capabilities following its previous air-to-air missile intercept milestone.",
+      "he": "חברת בואינג הודיעה כי כטב״ם הקרב השיתופי MQ-28 Ghost Bat שפותח באוסטרליה ביצע בהצלחה תקיפת אוויר-קרקע אוטונומית באמצעות נשק. המל״ט המטיר פצצת קוטר קטן מדויקת מסוג GBU-39/B לעבר מטרה קרקעית, ובכך הדגים יכולות רב-משימתיות מתרחבות לאחר ציון הדרך הקודם של יירוט אוויר-אוויר."
+     },
+     "figs": {
+      "seller": "Boeing Defence Australia",
+      "buyer": "Royal Australian Air Force",
+      "item": "MQ-28 Ghost Bat Ground-Attack Integration",
+      "val": "Confidential",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing Defence Australia · buyer: Royal Australian Air Force · item: MQ-28 Ghost Bat Ground-Attack Integration · val: Confidential · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing Defence Australia · רוכש/מפעיל: Royal Australian Air Force · מערכת/פרויקט: MQ-28 Ghost Bat Ground-Attack Integration · היקף: Confidential · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The successful transition from air-to-air intercept to autonomous ground strikes highlights the operational flexibility required for modern uncrewed wingmen operating in contested environments.",
+      "he": "המעבר המוצלח מיירוט אוויר-אוויר לתקיפות קרקע אוטונומיות מדגיש את הגמישות המבצעית הנדרשת מכנפיים בלתי מאוישים המופעלים בסביבות רוויות איומים."
+     },
+     "israel": {
+      "en": "As advanced air forces increasingly incorporate autonomous loyal wingmen platforms, Boeing's rapid test cadence offers crucial data points for future standoff precision strike paradigms.",
+      "he": "ככל שחילות אוויר מתקדמים משלבים יותר ויותר פלטפורמות כנף אוטונומיות נאמנות, קצב הניסויים המהיר של בואינג מציע נתוני מפתח לעתיד פרדיגמות התקיפה המדויקת מרחוק."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/mq-28-ghost-bat-setzt-erstmals-erfolgreich-luft-boden-waffe-ein/"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-28 Ghost Bat",
+       "manufacturer": "Boeing Defence Australia",
+       "country": "Australia",
+       "category_en": "Collaborative Combat Aircraft (CCA) / Loyal Wingman",
+       "category_he": "כטב״ם קרב שיתופי / כנף נאמנת",
+       "specs_en": "Modular payload nose, stealthy jet design, advanced AI autonomy, GBU-39 SDB integration.",
+       "specs_he": "חרטום מטען מודולרי, עיצוב סילוני חמקני, אוטונומיה מבוססת בינה מלאכותית מתקדמת, שילוב חימוש GBU-39 SDB."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/MQ-28-Ghost-Bat.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Boeing via Hartpunkt",
+     "photo_credit_he": "תמונה: בואינג דרך הארטפונקט",
+     "photo_caption_en": "MQ-28 Ghost Bat during autonomous weapon release trials.",
+     "photo_caption_he": "MQ-28 Ghost Bat במהלך ניסויי שחרור חימוש אוטונומיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense Radar",
+     "typeHe": "מכ״ם הגנה אווירית",
+     "h": {
+      "en": "Saab Secures EUR 450 Million Ukrainian Order for Giraffe 1X Radar Systems",
+      "he": "סאאב זוכה בהזמנה אוקראינית בסך 450 מיליון אירו למערכות מכ״ם Giraffe 1X"
+     },
+     "s": {
+      "en": "Ukraine's Ministry of Defense has placed a direct 450 million Euro (approx. 491 million USD) contract with Saab for Giraffe 1X surface radar systems, with deliveries scheduled throughout 2027.",
+      "he": "משרד ההגנה של אוקראינה העניק חוזה ישיר בסך 450 מיליון אירו (כ-491 מיליון USD) לחברת סאאב השוודית עבור מערכות מכ״ם קרקעיות מסוג Giraffe 1X, כאשר האספקות מתוכננות לאורך שנת 2027."
+     },
+     "what": {
+      "en": "Swedish defense company Saab announced a major EUR 450 million order from the Ukrainian Ministry of Defence for its Giraffe 1X 3D tactical radar systems. Designed for short-range air defense and counter-drone missions, the systems will be delivered through 2027 to reinforce Ukraine's dispersed air surveillance network against low-flying cruise missiles and loitering munitions.",
+      "he": "חברת הביטחון השוודית סאאב הכריזה על הזמנה בהיקף עצום של 450 מיליון אירו ממשרד ההגנה האוקראיני עבור מערכות המכ״ם הטקטיות התלת-ממדיות Giraffe 1X. המערכות, המיועדות להגנה אווירית לטווח קצר ולמשימות נגד כטב״מים, יסופקו במהלך שנת 2027 כדי לחזק את רשת הפיקוח האווירית המבוזרת של אוקראינה נגד טילי שייט מנמיכי טุס וחימוש שוטטות."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine Ministry of Defence",
+      "item": "Giraffe 1X Radar Systems",
+      "val": "USD 491M",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Saab · buyer: Ukraine Ministry of Defence · item: Giraffe 1X Radar Systems · val: USD 491M · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukraine Ministry of Defence · מערכת/פרויקט: Giraffe 1X Radar Systems · היקף: USD 491M · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "With relentless drone and missile barrages testing Ukrainian air defense capacities, highly mobile X-band 3D radars like Giraffe 1X are vital for early warning and cueing effectors against low-signature threats.",
+      "he": "נוכח מתקפות הכטב״מים והטילים הבלתי פוסקות המאתגרות את יכולות ההגנה האווירית של אוקראינה, מכ״מי 3D ניידים ביותר בתדר X כמו Giraffe 1X חיוניים להתראה מוקדמת והכוונת אמצעי יירוט נגד איומים בעלי חתימה נמוכה."
+     },
+     "israel": {
+      "en": "Advanced western radar technologies deployed in Ukraine complement electronic warfare and sensor networks, paralleling Israeli operational requirements for mobile multi-threat air defense detection.",
+      "he": "טכנולוגיות מכ״ם מערביות מתקדמות הפרוסות באוקראינה משלימות את רשתות לוחמה אלקטרונית וחיישנים, ומקבילות לדרישות המבצעיות של ישראל לגילוי הגנה אווירית נייד מרובה איומים."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/saab-ukraine-giraffe-1x/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Giraffe 1X",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "3D Tactical Air Defense Radar",
+       "category_he": "מכ״ם הגנה אווירית טקטי תלת-ממדי",
+       "specs_en": "X-band 3D radar, detection range up to 75 km, high elevation coverage for C-UAS and rocket tracking.",
+       "specs_he": "מכ״ם 3D בתדר X, טווח גילוי עד 75 ק״מ, כיסוי הגבהה גבוה ל-C-UAS ומעקב רקטות."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Giraffe-1X-Radar.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Saab via Army Technology",
+     "photo_credit_he": "תמונה: סאאב דרך ארמי טכנולוג'י",
+     "photo_caption_en": "Saab Giraffe 1X radar system deployed for air surveillance.",
+     "photo_caption_he": "מערכת מכ״ם סאאב Giraffe 1X הפרוסה לצורכי פיקוח אווירי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Helicopters",
+     "typeHe": "מסוקי ימיים",
+     "h": {
+      "en": "Sikorsky Wins USD 1.8 Billion Contract for 25 US Coast Guard MH-60R/CG Helicopters",
+      "he": "סיקורסקי זוכה בחוזה בסך 1.8 מיליארד USD לייצור 25 מסוקי MH-60R/CG למשמר החופים של ארה״ב"
+     },
+     "s": {
+      "en": "The U.S. Navy awarded Sikorsky a USD 1.8 billion firm-fixed-price contract to build and deliver 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032.",
+      "he": "הצי האמריקאי העניק לסיקורסקי חוזה במחיר קבוע בסך 1.8 מיליארד USD לבניית ואספקת 25 מסוקי משימה מסוג MH-60R/CG עבור משמר החופים של ארה״ב עד שנת 2032."
+     },
+     "what": {
+      "en": "Lockheed Martin subsidiary Sikorsky has been awarded a USD 1.8 billion contract from Naval Air Systems Command to design, manufacture, and deliver 25 MH-60R/CG multi-mission helicopters to the U.S. Coast Guard. Derived from the U.S. Navy's MH-60R Seahawk, the new helicopters will replace aging Coast Guard airframes, with the first test flight planned for 2028 and deliveries extending through 2032.",
+      "he": "חברת סאבסידארית של לוקהיד מרטין, סיקורסקי, זכתה בחוזה בשווי 1.8 מיליארד USD מטעם פיקוד המערכות האוויריות של הצי לתכנן, לייצר ולספק 25 מסוקי משימה מסוג MH-60R/CG למשמר החופים של ארה״ב. המסוקים החדשים, המבוססים על ה-MH-60R Seahawk של הצי, יחליפו את מטוסי משמר החופים המתיישנים, כאשר טיסת הניסוי הראשונה מתוכננת לשנת 2028 והאספקות נמשכות עד 2032."
+     },
+     "figs": {
+      "seller": "Sikorsky (Lockheed Martin)",
+      "buyer": "U.S. Coast Guard",
+      "item": "MH-60R/CG Multi-Mission Helicopters",
+      "val": "USD 1.8B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sikorsky (Lockheed Martin) · buyer: U.S. Coast Guard · item: MH-60R/CG Multi-Mission Helicopters · val: USD 1.8B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sikorsky (Lockheed Martin) · רוכש/מפעיל: U.S. Coast Guard · מערכת/פרויקט: MH-60R/CG Multi-Mission Helicopters · היקף: USD 1.8B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Replacing legacy maritime patrol helicopters with advanced multi-mission platforms equipped with state-of-the-art radar and acoustic sensors bolsters coastal security, search and rescue, and interdiction operations.",
+      "he": "החלפת מסוקי סיור ימי ותיקים בפלטפורמות רב-משימתיות מתקדמות המצוידות במכ״ם מתקדם וחיישנים אקουσטיים מחזקת את ביטחון החופים, פעולות חיפוש והצלה ומשימות אכיפה."
+     },
+     "israel": {
+      "en": "As the Israeli Navy expands its maritime air-support integration with naval combatants, rugged multi-role helicopter procurement underscores the critical role of rotary-wing assets in offshore surveillance.",
+      "he": "ככל שזירת הים של חיל הים הישראלי מרחיבה את שילוב התמיכה האווירית הימית עם כלי שיט לוחמים, רכש מסוקים רב-משימתיים קשוחים מדגיש את התפקיד הקריטי של נכסי כנף סובבת בפיקוח ימי."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R/CG Seahawk",
+       "manufacturer": "Sikorsky / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Maritime Multi-Mission Helicopter",
+       "category_he": "מסוק ימי רב-משימתי",
+       "specs_en": "Advanced digital cockpit, multi-mode radar, FLIR, dipping sonar, Hellfire missile and torpedo compatibility.",
+       "specs_he": "תא טייס דיגיטלי מתקדם, מכ״ם רב-מצבי, מערכת FLIR, סונار טבול, תאימות טילי הלפייר וטורפדו."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/MH-60R-USCG.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Sikorsky via Naval News",
+     "photo_credit_he": "תמונה: סיקורסקי דרך נאוואל ניוז",
+     "photo_caption_en": "Sikorsky MH-60R/CG helicopter for the U.S. Coast Guard.",
+     "photo_caption_he": "מסוק סאקובסקי MH-60R/CG עבור משמר החופים של ארה״ב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Naval Combat Ship",
+     "typeHe": "כלי שיט קרבי",
+     "h": {
+      "en": "Rheinmetall Unveils Semi-Autonomous MEC 80 Arsenal Ship Concept with 32 VLS Cells",
+      "he": "רייןמטאל חושפת את קונספט אוניית הארסנל החצי-אוטונומית MEC 80 עם 32 תאי VLS"
+     },
+     "s": {
+      "en": "Rheinmetall has introduced the Modular Effector Carrier 80 (MEC 80), an 80-meter semi-autonomous arsenal ship concept outfitted with 32 Vertical Launch System cells designed to augment frigate firepower.",
+      "he": "חברת רייןמטאל הציגה את ה-Modular Effector Carrier 80 (MEC 80), קונספט אוניית ארסנל חצי-אוטונומית באורך 80 מטר המצוידת ב-32 תאי מערכת שיגור אנכי (VLS) שנועדו להעצים את כוח האש של פריגטות."
+     },
+     "what": {
+      "en": "German defense giant Rheinmetall unveiled the MEC 80 concept, an 80-meter semi-autonomous uncrewed arsenal ship tailored to operate alongside crewed surface combatants such as the GMF 140 frigate. Featuring 32 Vertical Launch System (VLS) cells, the vessel is designed to dramatically expand missile capacity in contested naval deployments without increasing the crew exposure risks of primary warships.",
+      "he": "ענקית הביטחון הגרמנית רייןמטאל חשפה את קונספט ה-MEC 80, אוניית ארסנל בלתי מאוישת חצי-אוטונומית באורך 80 מטר המותאמת לפעול לצד כלי שיט קרביים מאוישים כמו פריגטת GMF 140. האוניה, הכוללת 32 תאי מערכת שיגור אנכי (VLS), מתוכננת להרחיב דרמטית את קיבולת הטילים בפריסות ימיות רוויות איומים מבלי להגדיל את סיכוני חשיפת הצוות של ספינות הקרב הראשיות."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "German Navy / Export",
+      "item": "MEC 80 Semi-Autonomous Arsenal Ship",
+      "val": "Confidential",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: German Navy / Export · item: MEC 80 Semi-Autonomous Arsenal Ship · val: Confidential · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: German Navy / Export · מערכת/פרויקט: MEC 80 Semi-Autonomous Arsenal Ship · היקף: Confidential · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Arsenal ships address the missile exhaustion problem faced by modern surface fleets by acting as floating magazines controlled via secure data-links by primary command warships.",
+      "he": "אוניות ארסנל מטפלות בבעיית התדלדלות הטילים שעמה מתמודדים ציי שטח מודרניים על ידי פעולה כמחסנים צפים המנוהלים באמצעות קישורי נתונים מאובטחים על ידי ספינות הפיקוד הראשיות."
+     },
+     "israel": {
+      "en": "As the Israeli Navy fields advanced Sa'ar 6 corvettes with dense VLS arrays, modular uncrewed magazine ship concepts offer valuable technological insights for future distributed lethality architectures.",
+      "he": "ככל שחיל הים הישראלי מפעיל קורבטות סער 6 מתקדמות עם מערכי VLS צפופים, קונספטים מודולריים של אוניות מחסן בלתי מאוישות מציעים תובנות טכנולוגיות בעלות ערך לארכיטקטוטרות קטלניות מבוזרות עתידיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/rheinmetall-unveils-mec-80-arsenal-ship/"
+      }
+     ],
+     "geo": {
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "label_en": "Düsseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "MEC 80",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Semi-Autonomous Arsenal Ship / VLS Carrier",
+       "category_he": "אוניית ארסנל חצי-אוטונומית / נושאת VLS",
+       "specs_en": "אורך 80 מטר, גוף חצי-אוטונומי, 32 תאי VLS, שילוב קישור נתונים עם פריגטת GMF 140."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/MEC-80-Rheinmetall.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Rheinmetall via Naval News",
+     "photo_credit_he": "תמונה: רייןמטאל דרך נאוואל ניוז",
+     "photo_caption_en": "מודל קונספט אוניית הארסנל החצי-אוטונומית MEC 80 של רייןמטאל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MD",
+     "countryHe": "מולדובה",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה אווירית נגד כטב״מים",
+     "h": {
+      "en": "Germany Funds Quantum Systems Counter-Drone Interceptors for Moldova",
+      "he": "גרמניה מממנת אספקת מיירטי כטב״מים של קוונטום סיסטמס עבור מולדובה"
+     },
+     "s": {
+      "en": "The German government is fully funding an acquisition of integrated counter-UAS systems from German manufacturer Quantum Systems to bolster Moldova's air surveillance and border security network.",
+      "he": "ממשלת גרמניה מממנת במלואה רכש של מערכות C-UAS משולבות מתוצרת היצרנית הגרמנית קוונטום סיסטמס כדי לחזק את רשת הפיקוח האווירי ואבטחת הגבולות של מולדובה."
+     },
+     "what": {
+      "en": "German drone maker Quantum Systems announced that the German government has financed the supply of integrated counter-drone systems to the Republic of Moldova. The initiative aims to plug critical gaps in Moldova's air surveillance network following repeated airspace incursions by uncrewed aerial vehicles, enhancing regional security along NATO's eastern frontier.",
+      "he": "יצרנית המל״טים הגרמנית קוונטום סיסטמס הודיעה כי ממשלת גרמניה מימנה את אספקת מערכות הגנה משולבות נגד כטב״מים לרפובליקת מולדובה. היוזמה נועדה לסתום פערים קריטיים ברשת הפיקוח האווירי של מולדובה בעקבות חדירות חוזרות ונשנות של כלי טיס בלתי מאוישים למרחב האווירי שלה, ובכך לחזק את הביטחון האזורי לאורך גבולה המזרחי של נאט״ו."
+     },
+     "figs": {
+      "seller": "Quantum Systems",
+      "buyer": "Moldova (Funded by Germany)",
+      "item": "Integrated C-UAS Solutions",
+      "val": "Confidential",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Quantum Systems · buyer: Moldova (Funded by Germany) · item: Integrated C-UAS Solutions · val: Confidential · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Quantum Systems · רוכש/מפעיל: Moldova (Funded by Germany) · מערכת/פרויקט: Integrated C-UAS Solutions · היקף: Confidential · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Small European front-line nations require external sponsorship and rapid-integration C-UAS kits to counter stray loitering munitions and reconnaissance drones drifting across borders during regional conflicts.",
+      "he": "מדינות קו קדמי אירופיות קטנות דורשות מימון חיצוני וערכות C-UAS בעלות אינטגרציה מהירה כדי להתמודד עם חימוש שוטטות תועה ומל״טי סיור החוצים גבולות במהלך סכסוכים אזוריים."
+     },
+     "israel": {
+      "en": "The deployment of modular European C-UAS architectures underscores the global demand for multilayered drone detection and interception technologies in border defense.",
+      "he": "פריסת ארכיטקטורות C-UAS אירופיות מודולריות מדגישה את הביקוש העולמי לטכנולוגיות גילוי ויירוט כטב״מים רב-שכבתיות בהגנת גבולות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/germany-pays-for-quantum-systems-drone-interceptors-for-moldova/"
+      }
+     ],
+     "geo": {
+      "lat": 47.0105,
+      "lng": 28.8638,
+      "label_en": "Chișinău, Moldova",
+      "label_he": "קישינב, מולדובה"
+     },
+     "systems": [
+      {
+       "name_en": "Quantum Systems C-UAS",
+       "manufacturer": "Quantum Systems",
+       "country": "Germany",
+       "category_en": "Counter-UAS Detection and Interception Kit",
+       "category_he": "ערכת גילוי ויירוט נגד כטב״מים",
+       "specs_en": "חיישני גילוי אקוסטי ומכ״ם, מעקב אופטי, העברת נתונים משולבת לאמצעי יירוט לאבטחת גבולות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/Quantum-Systems-Drone.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Quantum Systems via Defence Blog",
+     "photo_credit_he": "תמונה: קוונטום סיסטמס דרך דיפנס בלוג",
+     "photo_caption_en": "Quantum Systems counter-drone equipment funded by Germany.",
+     "photo_caption_he": "ציוד הגנה נגד כטב״מים של קוונטום סיסטמס במימון גרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Frigate",
+     "typeHe": "פריגטה ימית",
+     "h": {
+      "en": "Indian Navy Takes Delivery of Final Project 17A Nilgiri-Class Frigate Vindhyagiri",
+      "he": "הצי המדעי מקבל לידיו את פריגטת Vindhyagiri האחרונה מסדרת Project 17A Nilgiri"
+     },
+     "s": {
+      "en": "Garden Reach Shipbuilders and Engineers delivered Vindhyagiri (Yard 3024), the seventh and final Nilgiri-class Project 17A stealth frigate, to the Indian Navy in Kolkata.",
+      "he": "חברת Garden Reach Shipbuilders and Engineers מסרה את Vindhyagiri (רציף 3024), הפריגטה החמקנית השביעית והאחרונה מסדרת Project 17A Nilgiri, לצי המדעי בכלכותה."
+     },
+     "what": {
+      "en": "The Indian Navy officially accepted delivery of Vindhyagiri (Yard 3024), marking the completion of the seven-ship Nilgiri-class (Project 17A) stealth frigate construction program by Garden Reach Shipbuilders and Engineers (GRSE) in Kolkata. The advanced warships incorporate sophisticated stealth features, indigenous weapon suites, and state-of-the-art combat management systems.",
+      "he": "הצי ההודי קיבל רשמית את מסירת הפריגטה Vindhyagiri (רציף 3024), המסמנת את השלמת תוכנית בניית שבע הפריגטות החמקניות מסדרת Nilgiri (Project 17A) על ידי חברת Garden Reach Shipbuilders and Engineers (GRSE) בכלכותה. ספינות הקרב המתקדמות משלבות מאפייני חמקנות מתוחכמים, מערכות נשק מקומיות ומערכות ניהול קרב מהשורה הראשונה."
+     },
+     "figs": {
+      "seller": "Garden Reach Shipbuilders and Engineers (GRSE)",
+      "buyer": "Indian Navy",
+      "item": "Vindhyagiri Project 17A Frigate",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Garden Reach Shipbuilders and Engineers (GRSE) · buyer: Indian Navy · item: Vindhyagiri Project 17A Frigate · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Garden Reach Shipbuilders and Engineers (GRSE) · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Vindhyagiri Project 17A Frigate · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Concluding the Project 17A program significantly enhances India's blue-water naval combat capability and indigenization goals in the Indo-Pacific theater.",
+      "he": "סיום פרויקט 17A משפר משמעותית את יכולת הלחימה הימית במים עמוקים של הודו ואת יעדי ההתעצמות המקומית בזירת האזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Indian naval modernization programs frequently incorporate advanced Israeli combat systems, radar suites, and point-defense missiles, sustaining robust bilateral defense technology ties.",
+      "he": "תוכניות המודרניזציה של הצי ההודי משלבות לעתים קרובות מערכות לחימה מתקדמות מתוצרת ישראל, מערכי מכ״ם וטילי הגנה נקודתיים, ומקיימות קשרי טכנולוגיה ביטחונית דו-צדדיים איתנים."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/indian-navy-project-17a-frigate/"
+      }
+     ],
+     "geo": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "label_en": "Kolkata, India",
+      "label_he": "כלכותה, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Project 17A Nilgiri-Class Frigate",
+       "manufacturer": "GRSE / Mazagon Dock Shipbuilders",
+       "country": "India",
+       "category_en": "Guided-Missile Stealth Frigate",
+       "category_he": "פריגטת חמקנות נושאת טילי שיוט",
+       "specs_en": "מבנה-על חמקני, תאימות טילי Barak-8 / BrahMos, מערכת ניהול קרב מקומית, מערכות סונר."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/16/2026/11/Vindhyagiri-Project-17A.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: GRSE via Naval Technology",
+     "photo_credit_he": "תמונה: GRSE דרך נאוואל טכנולוג'י",
+     "photo_caption_en": "INS Vindhyagiri during delivery to the Indian Navy.",
+     "photo_caption_he": "המשחתת INS Vindhyagiri במהלך מסירתה לצי ההודי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further live-fire testing of YFQ-42A Vengeance and MQ-28 Ghost Bat CCAs.",
+     "Track rollout and operational evaluation schedules for Rheinmetall's MEC 80 arsenal ship concept.",
+     "Follow implementation timelines for Saab's EUR 450M Giraffe 1X radar deliveries to Ukraine.",
+     "Observe ongoing Indo-Israeli naval technology cooperation and point-defense upgrades."
+    ],
+    "he": [
+     "מעקב אחר ניסויי ירי נוספים של כטב״מי הקרב השיתופי YFQ-42A Vengeance ו-MQ-28 Ghost Bat.",
+     "מעקב אחר לוחות הזמנים לפריסה והערכה מבצעית של קונספט אוניית הארסנל MEC 80 של רייןמטאל.",
+     "מעקב אחר לוחות הזמנים ליישום אספקות מכ״מי ה-Giraffe 1X בשווי 450 מיליון אירו של סאאב לאוקראינה.",
+     "בחינת שיתופי הפעולה הטכנולוגיים הימיים המתמשכים בין ישראל להודו ושדרוגי ההגנה הנקודתית."
+    ]
+   },
+   "edition_key": "2026-12-01-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-1130": {
    "date": "2026-12-01",
    "slot": "1130",
