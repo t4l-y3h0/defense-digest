@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0500",
+ "updated_at": "2026-12-01-0600",
  "dates": [
+  "2026-12-01-0600",
   "2026-12-01-0500",
   "2026-12-01-0400",
   "2026-12-01-0300",
@@ -294,6 +295,454 @@
   }
  ],
  "digests": {
+  "2026-12-01-0600": {
+   "date": "2026-12-01",
+   "slot": "0600",
+   "wstart": "2026-12-01T03:03:00Z",
+   "wend": "2026-12-01T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Quantum WIY Industries sets a new speed record of 527.5 km/h in Ukraine with its SPYS interception drone, successfully countering jet-powered Russian attack drones.",
+      "Embraer delivers South Korea's first C-390 Millennium tactical transport aircraft following a ferry flight spanning under two weeks from Portugal.",
+      "A mysterious new low-profile Chinese trimaran warship equipped with vertical launch cells has been spotted via satellite imagery at Shanghai's Jiangnan Shipyard."
+     ],
+     "he": [
+      "חברת Quantum WIY Industries קבעה שיא מהירות חדש של 527.5 קמ״ש באוקראינה עם רחפן היירוט SPYS, אשר בלם בהצלחה כטב״מים מתאבדים מונעי סילון של רוסיה.",
+      "חברת אמבראר מסרה לדרום קוריאה את מטוס התובלה הטקטי הראשון מסוג C-390 Millennium לאחר טיסת העברה שנמשכה פחות משבועיים מפורטוגל.",
+      "ספינת תלת-גוף (טרימרן) סיبریת מסתורית ובעלת חתימה נמוכה, המצוידת בתאי שיגור אנכיים, תועדה בתצלומי לווין במספנת ג'יאנגנאן בשאנגחai."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS Interception",
+     "typeHe": "יירוט כטב״מים",
+     "h": {
+      "en": "SPYS Interception Drone Sets 527.5 km/h Speed Record in Ukraine Counter-Drone Operations",
+      "he": "רחפן היירוט SPYS קובע שיא מהירות של 527.5 קמ״ש במבצעי נגד-כטב״ם באוקראינה"
+     },
+     "s": {
+      "en": "The SPYS interceptor drone, developed by Quantum WIY Industries, achieved a record speed of 527.5 km/h during combat trials in Ukraine. It successfully engaged and neutralized multiple Russian jet-powered attack drones.",
+      "he": "רחפן היירוט SPYS, שפותח על ידי קוונטום WIY אינדסטריז, הגיע למהירות שיא של 527.5 קמ״ש במהלך ניסויים מבצעיים באוקראינה. הוא יירט בהצלחה מספר כטב״מי תקיפה רוסיים מונעי סילון."
+     },
+     "what": {
+      "en": "Quantum WIY Industries, a joint venture between Quantum Systems and Ukrainian drone manufacturer WIY Drones, announced that its SPYS interception drone set a new speed milestone of 527.5 km/h under combat conditions in Ukraine. The high-speed interceptor was deployed to counter fast-moving, jet-propelled enemy munitions, demonstrating advanced capabilities against evolving aerial threats.",
+      "he": "חברת קוונטום WIY אינדסטריז, מיזם משותף של קוונטום סיסטמס ויצרנית הרחפנים האוקראינית WIY Drones, הודיעה כי רחפן היירוט SPYS קבע אבן דרך חדשה במהירות של 527.5 קמ״ש בתנאי קרב באוקראינה. המיירט המהיר הופעל נגד חימוש אויב מונע סילון ומהיר במיוחד, והציג יכולות מתקדמות מול איומים אוויריים מתפתחים."
+     },
+     "figs": {
+      "seller": "Quantum WIY Industries",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "SPYS Interception Drone",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Quantum WIY Industries · buyer: Ukrainian Armed Forces · item: SPYS Interception Drone · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Quantum WIY Industries · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: SPYS Interception Drone · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The successful deployment of a high-speed interceptor drone exceeding 500 km/h offers a cost-effective kinetic solution against expensive jet-powered loitering munitions, reshaping low-tier air defense economics.",
+      "he": "ההפעלה המוצלחת של רחפן יירוט מהיר החורג מ-500 קמ״ש מציעה פתרון קינטי חסכוני כנגד תחמושת שיטוט מונעת סילון יקרה, ומשנה את כלכלת ההגנה האווירית בדרג הנמוך."
+     },
+     "israel": {
+      "en": "The operational lessons derived from intercepting high-speed asymmetric threats in Ukraine provide valuable data for Israeli multilayered air defense architectures facing similar loitering munitions.",
+      "he": "הלקחים המבצעיים המופקים מיירוט איומים אסימטריים מהירים באוקראינה מספקים נתונים בעלי ערך רב למערכי ההגנה האווירית הרב-שכבתיים של ישראל המתמודדים עם חימוש שיטוט דומה."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/5275-km-h-spys-abfangdrohne-stellt-geschwindigkeitsrekord-in-der-ukraine-auf/"
+      }
+     ],
+     "geo": {
+      "lat": 48.3794,
+      "lng": 31.1656,
+      "label_en": "Ukraine Frontline",
+      "label_he": "החזית באוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "SPYS Interceptor Drone",
+       "name_he": "רחפן יירוט SPYS",
+       "manufacturer": "Quantum WIY Industries",
+       "country": "Germany / Ukraine",
+       "category_en": "High-Speed Counter-Drone Interceptor",
+       "category_he": "מיירט מהיר נגד כטב״מים",
+       "specs_en": "Top speed: 527.5 km/h; propulsion: high-speed variant optimized for jet drone interception.",
+       "specs_he": "מהירות מרבית: 527.5 קמ״ש; הנעה: גרסה מהירה המותאמת ליירוט כטב״מי סילון."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/spys-drone.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt / Quantum WIY",
+     "photo_credit_he": "תמונה: הארטפונקט / קוונטום WIY",
+     "photo_caption_en": "SPYS high-speed interception drone tested in Ukraine.",
+     "photo_caption_he": "רחפן היירוט המהיר SPYSנוסה באוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Tactical Transport",
+     "typeHe": "תובלה טקטית",
+     "h": {
+      "en": "South Korea Receives First Embraer C-390 Millennium Tactical Transport Aircraft",
+      "he": "דרום קוריאה מקבלת את מטוס התובלה הטקטי הראשון מסוג Embraer C-390 Millennium"
+     },
+     "s": {
+      "en": "The first of three Embraer C-390 Millennium tactical transport aircraft ordered by South Korea has arrived at Seoul Air Base following a two-week ferry flight from Portugal.",
+      "he": "הראשון מבין שלושה מטוסי תובלה טקטיים מסוג Embraer C-390 Millennium שהוזמנו על ידי דרום קוריאה הגיע לבסיס האוויר סיאול לאחר טיסת העברה של שבועיים מפורטוגל."
+     },
+     "what": {
+      "en": "South Korea's first C-390 Millennium tactical transport aircraft completed its delivery journey, departing from Alverca, Portugal, where it underwent fit-out. The ferry flight lasted under two weeks with stopovers in Oman, India, and the Philippines, before landing at Seoul Air Base. This marks a major modernization step for the Republic of Korea Air Force's airlift capabilities.",
+      "he": "מטוס התובלה הטקטי הראשון מסוג C-390 Millennium של דרום קוריאה השלים את מסע המסירה שלו, לאחר שיצא מאלבסרקה שבפורטוגל, שם עבר התאמות. טיסת ההברה נמשכה פחות שבועיים עם עצירות ביניים בעומאן, בהודו ובפיליפינים, בטרם נחת בבסיס האוויר סיאול. מהלך זה מהווה צעד מודרניזציה מרכזי ליכולות התובלה של חיל האוויר של רפובליקת קוריאה."
+     },
+     "figs": {
+      "seller": "Embraer",
+      "buyer": "South Korea",
+      "item": "C-390 Millennium Aircraft",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Embraer · buyer: South Korea · item: C-390 Millennium Aircraft · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Embraer · רוכש/מפעיל: South Korea · מערכת/פרויקט: C-390 Millennium Aircraft · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The introduction of the C-390 enhances Seoul's strategic transport flexibility, interoperability with Western systems, and rapid deployment capacity across the Asia-Pacific region.",
+      "he": "הכנסת ה-C-390 משפרת את גמישות התובלה האסטרטגית של סיאול, את היכולת לפעול הדדית עם מערכות מערביות ואת יכולת הפריסה המהירה באזור אסיה-פסיפיק."
+     },
+     "israel": {
+      "en": "Israeli defense electronics and communications suppliers frequently collaborate on advanced avionics integration for modern military transport fleet upgrades.",
+      "he": "ספקי אלקטרוניקה ביטחונית ותקשורת בישראל משתפים פעולה לעיתים קרובות בשילוב אוויוניקה מתקדמת לשדרוגי ציי תובלה צבאיים מודרניים."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/south-korea-receives-its-first-c-390-millennium-aircraft-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 37.4442,
+      "lng": 127.1157,
+      "label_en": "Seoul Air Base, South Korea",
+      "label_he": "בסיס האוויר סיאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Embraer C-390 Millennium",
+       "name_he": "אמבראר C-390 מילניום",
+       "manufacturer": "Embraer",
+       "country": "Brazil",
+       "category_en": "Tactical Military Transport Aircraft",
+       "category_he": "מטוס תובלה צבאי טקטי",
+       "specs_en": "Payload: 26 tonnes; cruise speed: Mach 0.80; range: 2,000 nm with max payload.",
+       "specs_he": "מטען ייעודי: 26 טון; מהירות שיוט: מאך 0.80; טווח: 2,000 מייל ימי עם מטען מרבי."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/c390-south-korea.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review / Embraer",
+     "photo_credit_he": "תמונה: אסיאן מיליטרי ריויו / אמבראר",
+     "photo_caption_en": "First Embraer C-390 Millennium delivered to South Korea.",
+     "photo_caption_he": "מטוס ה-C-390 מילניום הראשון נמסר לדרום קוריאה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Hypersonic Missile",
+     "typeHe": "טיל היפר-קולי",
+     "h": {
+      "en": "Ship-Killing ARRW Hypersonic Missile Variant Faces Skepticism from U.S. Lawmakers",
+      "he": "גרסת טיל השיוט ההיפר-קולי נוגד-האניות ARRW מתמודדת עם ספקנות מצד מחוקקים בארה״ב"
+     },
+     "s": {
+      "en": "U.S. senators are moving to scale back funding for the ship-killing variant of the Air-Launched Rapid Response Weapon (ARRW) and a new air-launched ballistic missile program.",
+      "he": "סנאטורים בארה״ב מקדמים צעדים לצמצום תקציב גרסת נגד-האניות של טיל התגובה המהיר המשוחרר מהאוויר (ARRW) ולתוכנית חדשה של טיל בליסטי משוגר אוויר."
+     },
+     "what": {
+      "en": "As congressional committees review defense appropriations, the ship-killing variant of Lockheed Martin's ARRW hypersonic missile is encountering headwinds. Lawmakers are expressing hesitation regarding full-scale production commitments and are simultaneously working to scale back funding for a parallel air-launched ballistic missile program, citing budgetary priorities and technological maturity concerns.",
+      "he": "בעוד ועדות הקונגרס בוחנות את תקציבי ההגנה, גרסת נגד-האניות של טיל ההיפר-קולי ARRW מבית לוקהיד מרטין נתקלת בקשיים. המחוקקים מביעים היסוס לגבי התחייבויות לייצור רחב היקף ופועלים בו-זמנית לצמצם את המימון לתוכנית מקבילה של טילים בליסטיים המשוגרים מהאוויר, תוך ציון עדיפויות תקציביות וחששות לגבי בשלות טכנולוגית."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Air Force",
+      "item": "ARRW Hypersonic Missile",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Lockheed Martin · buyer: U.S. Air Force · item: ARRW Hypersonic Missile · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: ARRW Hypersonic Missile · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Congressional resistance threatens to slow the Pentagon's fielding of high-speed anti-ship strike assets, impacting maritime deterrence postures in the Indo-Pacific.",
+      "he": "ההתנגדות בקונגרס מאיימת להאט את פריסת אמצעי התקיפה ההיפר-קولיי-ים נגדניות של הפנטגון, ובכך משפיעה על עמדות ההרתעה הימית באזור אינדו-פסיפיק."
+     },
+     "israel": {
+      "en": "Advanced hypersonic strike developments and congressional funding shifts directly influence the global availability and export approval timelines for high-end U.S. precision strike technologies.",
+      "he": "פיתוחי תקיפה היפר-קוליים מתקדמים ותזוזות תקציביות בקונגרס משפיעים ישירות על זמינות גלובלית ולוחות זמנים לאישור ייצוא של טכנולוגיות תקיפה מדויקת מתקדמות מארה״ב."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "AGM-183A ARRW",
+       "name_he": "AGM-183A ARRW",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Air-Launched Hypersonic Weapon",
+       "category_he": "נשק היפר-קולי משוגר אוויר",
+       "specs_en": "Boost-glide hypersonic system; speed exceeding Mach 5.",
+       "specs_en_he": "מערכת היפר-קולית מסוג Boost-glide; מהירות העולה על מאך 5."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/arrw-missile.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone / USAF",
+     "photo_credit_he": "תמונה: זוז / חיל האוויר של ארה״ב",
+     "photo_caption_en": "AGM-183A ARRW hypersonic missile test article.",
+     "photo_caption_he": "פריט ניסוי של טיל היפר-קולי AGM-183A ARRW.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Unusual Low-Profile Trimaran Warship with VLS Cells Spotted at Chinese Shipyard",
+      "he": "ספינת תלת-גוף צבאית מסתורית ובעלת חתימה נמוכה עם תאי VLS נצפתה במספנה סינית"
+     },
+     "s": {
+      "en": "Satellite imagery has revealed a novel low-profile trimaran warship equipped with vertical launch system cells at Shanghai's Jiangnan Shipyard.",
+      "he": "תצלומי לווין חשפו ספינת מלחמה מסוג תלת-גוף (טרימרן) בעלת חתימה נמוכה ותאי שיגור אנכיים (VLS) במספנת ג'יאנגנאן בשאנגחai."
+     },
+     "what": {
+      "en": "Open-source analysts and satellite imagery have uncovered an unusual warship under construction at Shanghai's Jiangnan Shipyard. The vessel features a low-profile trimaran (three-hulled) hull form integrated with vertical launch system (VLS) cells, signaling an advanced developmental naval platform focused on stealth, high-speed stability, and heavy firepower.",
+      "he": "אנליסטים של קוד פתוח ותצלומי לווין חשפו ספינת מלחמה יוצאת דופן הנבנית במספנת ג'יאנגנאן בשאנגחai. הספינה כוללת מבנה תלת-גוף (שלוש קורות) בעל חתימה נמוכה המשלב תאי שיגור אנכיים (VLS), המעיד על פלטפורמה ימית מתקדמת הממוקדת בחמקנות, יציבות במהירות גבוהה ועוצמת אש כבדה."
+     },
+     "figs": {
+      "seller": "Jiangnan Shipyard",
+      "buyer": "People's Liberation Army Navy",
+      "item": "Experimental Trimaran Warship",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Jiangnan Shipyard · buyer: People's Liberation Army Navy · item: Experimental Trimaran Warship · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Jiangnan Shipyard · רוכש/מפעיל: People's Liberation Army Navy · מערכת/פרויקט: Experimental Trimaran Warship · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The emergence of a VLS-equipped trimaran highlights China's aggressive experimentation with novel hull architectures to enhance littoral and blue-water combat survivability.",
+      "he": "הופעתה של ספינת תלת-גוף המצוידת בתאי VLS מדגישה את הניסויים האגרסיביים של סין בארכיטקטורות גוף חדשניות כדי לשפר את שרידות הלחימה החופית והאוקיאנית."
+     },
+     "israel": {
+      "en": "Regional naval planners monitor unconventional hull designs and integrated VLS capabilities to assess future asymmetric surface combat threats in contested maritime choke points.",
+      "he": "מתכננים ימיים אזוריים עוקבים אחר עיצובי גוף בלתי קונבנציונליים ויכולות VLS משולבות כדי להעריך איומי לחימה ימית אסימטרית עתידיים במצרי ים מתחרים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery"
+      }
+     ],
+     "geo": {
+      "lat": 31.3414,
+      "lng": 121.4851,
+      "label_en": "Jiangnan Shipyard, Shanghai, China",
+      "label_he": "מספנת ג'יאנגנאן, שאנגחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Experimental Trimaran VLS Corvette",
+       "name_he": "קורבטת טרימרן ניסיונית עם VLS",
+       "manufacturer": "Jiangnan Shipyard",
+       "country": "China",
+       "category_en": "Low-Observable Trimaran Surface Combatant",
+       "category_he": "לוחם שטח תלת-גוף חמקן",
+       "specs_en": "Trimaran hull configuration; modular vertical launch system (VLS) cells; low radar cross-section profile.",
+       "specs_en_he": "תצורת גוף תלת-גוף; תאי מערכת שיגור אנכי (VLS) מודולריים; פרופיל חתך מכ״ם נמוך."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/chinese-trimaran.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News / Satellite Imagery",
+     "photo_credit_he": "תמונה: נבל ניוז / צילומי לווין",
+     "photo_caption_en": "Satellite view of the novel trimaran warship at Jiangnan Shipyard.",
+     "photo_caption_he": "מבט לוויני על ספינת הטרימרן החדשה במספנת ג'יאנגנאן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS Strikes",
+     "typeHe": "תקיפות כטב״ם",
+     "h": {
+      "en": "Briefly Noted: Russian Drone Strikes Cause Casualties and Infrastructure Damage Across Ukraine",
+      "he": "בקצרה: מתקפות כטב״מים רוסיות גובות נפגעים ונזקי תשתית ברחבי אוקראינה"
+     },
+     "s": {
+      "en": "A series of Russian drone strikes in Zaporizhzhia, Kharkiv, and Donetsk regions left multiple civilians dead and injured, and impacted medical mission vehicles.",
+      "he": "סדרת מתקפות כטב״מים רוסיות במחוזות זפוריז'יה, חרקוב ודונייצק הותירה מספר אזרחים הרוגים ופצועים, ופגעה ברכבים של משלחות רפואיות."
+     },
+     "what": {
+      "en": "Russian drone attacks continued across multiple Ukrainian regions. In Bilenke (Zaporizhzhia region), a drone strike killed a civilian. In Kharkiv, a drone attack injured five people and struck a vehicle belonging to a Polish medical mission assisting frontline settlements. Separately, a strike on a car in Kramatorsk (Donetsk region) resulted in three civilian fatalities.",
+      "he": "מתקפות כטב״מים רוסיות נמשכו במספר מחוזות באוקראינה. בבילנקה (מחוז זפוריז'יה), פגיעת כטב״ם הרגה אזרח. בחרקוב, מתקפת כטב״מים פצעה חמישה בני אדם ופגעה ברכב של משלחת רפואית פולנית שסייעה ליישובי קו החזית. בנפרד, פגיעה ברכב בכראמטורסק (מחוז דונייצק) הביאה למותם של שלושה אזרחים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Shahed-Type Attack Drones",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "item: Shahed-Type Attack Drones · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "מערכת/פרויקט: Shahed-Type Attack Drones · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Persistent loitering munition strikes underscore the ongoing attrition along urban frontlines and highlight the critical demand for short-range air defense asset proliferation.",
+      "he": "מתקפות כטב״מי שיטוט עיקשות מדגישות את שחיקת המתמשכת לאורך קווי החזית האורבניים וממחישות את הביקוש הקריטי לפריסת אמצעי הגנה אווירית טווח קצר."
+     },
+     "israel": {
+      "en": "The continuous saturation of urban areas with loitering munitions provides tactical insights relevant to civil defense preparedness against asymmetric aerial attacks.",
+      "he": "רוויית האזורים העירוניים בחימוש שיטוט מעניקה תובנות טקטיות הרלוונטיות להיערכות ההגנה האזרחית כנגד מתקפות אוויריות אסימטריות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190222-russian-drone-strike-kills-man-in-bilenke-zaporizhzhia-region.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190138-russian-drone-attack-on-kharkiv-leaves-five-civilians-injured.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190113-russian-drone-strikes-car-in-kramatorsk-killing-three-civilians.html"
+      }
+     ],
+     "geo": {
+      "lat": 49.9935,
+      "lng": 36.2304,
+      "label_en": "Kharkiv, Ukraine",
+      "label_he": "חרקוב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Geran / Shahed Loitering Munitions",
+       "name_he": "חימוש שיטוט גראן / שאהד",
+       "manufacturer": "Various",
+       "country": "Russia / Iran",
+       "category_en": "One-Way Attack Loitering Munition",
+       "category_he": "חימוש שיטוט מתאבד חד-כיווני",
+       "specs_en": "Long-range autonomous flight; explosive warhead payload.",
+       "specs_en_he": "טיסה אוטונומית לטווח ארוך; מטען ראש קרב נפץ."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.net/photos/2026_11/thumb_q/1732900000-650.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform / Archive",
+     "photo_credit_he": "תמונה: אוקרינפורם / ארכיון",
+     "photo_caption_en": "Emergency response following drone strike in Ukraine.",
+     "photo_caption_he": "פעולות חירום בעקבות פגיעת כטב״ם באוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 1 briefly noted item.",
+     "Country focus included: Ukraine, South Korea, China, USA."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, פריט 1 בקצרה.",
+     "מיקוד מדינות נכלל: אוקראינה, דרום קוריאה, סין, ארה״ב."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments regarding Ukrainian interceptor drone deployments and speed records against jet propulsion targets.",
+     "Track further satellite analysis of China's Jiangnan Shipyard trimaran warship and integrated VLS payload configurations.",
+     "Observe congressional debates and final authorization outcomes for U.S. hypersonic missile programs including ARRW.",
+     "Review South Korean integration milestones following the initial C-390 Millennium transport aircraft delivery."
+    ],
+    "he": [
+     "עקוב אחר התפתחויות בנוגע לפריסת רחפני יירוט אוקראיניים ושיאי מהירות מול מטרות הנעה סילוניות.",
+     "עקוב אחר ניתוחי לווין נוספים של ספינת הטרימרן במספנת ג'יאנגנאן בסין ותצורות מטען ה-VLS המשולבות.",
+     "הששקף בדיוני הקונגרס ותוצאות האישור הסופי עבור תוכניות טילים היפר-קוליים בארה״ב כולל ARRW.",
+     "בחן את אבני הדרך בשילוב הדרום-קוריאני בעקבות מסירת מטוס התובלה הראשון מסוג C-390 Millennium."
+    ]
+   },
+   "edition_key": "2026-12-01-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-0500": {
    "date": "2026-12-01",
    "slot": "0500",
