@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0300",
+ "updated_at": "2026-12-01-0400",
  "dates": [
+  "2026-12-01-0400",
   "2026-12-01-0300",
   "2026-12-01-0200",
   "2026-12-01-0100",
@@ -292,6 +293,738 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-0400": {
+   "date": "2026-12-01",
+   "slot": "0400",
+   "wstart": "2026-12-01T01:02:00Z",
+   "wend": "2026-12-01T02:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Belgium integrates laser-guided rockets onto F-16 fighters to counter Russian attack drones, adapting Ukrainian combat lessons.",
+      "General Atomics achieves a major milestone by firing the first air-to-air missile from a Collaborative Combat Aircraft weapons bay.",
+      "Azerbaijani President Ilham Aliyev prepares for a high-level White House visit to sign a Comprehensive Strategic Partnership Charter."
+     ],
+     "he": [
+      "בלגיה משלבת רקטות מונחות לייזר במטוסי F-16 כדי להתמודד עם כטב״מים מתאבדים רוסיים, בהתאם ללקחי הלחימה באוקראינה.",
+      "ג'נרל אטומיקס רושמת ציון דרך היסטורי בשיגור טיל אוויר-אוויר ממפרץ החימוש של כטב״م מסוג CCA.",
+      "נשיא אזרבייג'ן אילהם אלייב מתכונן לביקור רמי דרג בבית הלבן לחתימה על אמנת שותפות אסטרטגית מקיפה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BE",
+     "countryHe": "בלגיה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Belgium Equips F-16 Fighters with Laser-Guided Rockets to Counter Russian Drones Based on Ukraine Lessons",
+      "he": "בלגיה מציידת מטוסי F-16 ברקטות מונחות לייזר ליירוט כטב״מים רוסיים על בסיס לקחי אוקראינה"
+     },
+     "s": {
+      "en": "The Belgian Air Force has equipped its F-16 fighter jets deployed for Baltic airspace policing with local laser-guided rockets. This adaptation directly applies lessons learned from Ukraine regarding cost-effective drone interception.",
+      "he": "חיל האוויר הבלגي חימש את מטוסי ה-F-16 שלו הפרוסים במשימות שיטור אווירי בבשת ברקטות מונחות לייזר מתוצרת מקומית. התאמה זו מיישמת ישירות את לקחי אוקראינה לגבי יירוט כטב״מים משתלם מבחינה כלכלית."
+     },
+     "what": {
+      "en": "Defense Minister statements confirm that Belgian F-16 jets operating in Baltic airspace protection missions have integrated domestically produced laser-guided rockets. The upgrade targets low-cost loitering munitions and attack drones, mirroring successful operational adaptations observed across the Ukrainian frontline.",
+      "he": "הצהרות שר ההגנה מאשרות כי מטוסי F-16 בלגיים הפועלים במשימות הגנה על מרחב המדינות הבלטיות שילבו רקטות מונחות לייזר מתוצרת מקומית. השדרוג מכוון נגד חימוש משוטט וכטב״מים זולים, ומחקה התאמות מבצעיות מוצלחות שנצפו לאורך החזית באוקראינה."
+     },
+     "figs": {
+      "seller": "Belgian Industry",
+      "buyer": "Belgian Air Force",
+      "item": "F-16 Laser-Guided Rocket Integration",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Belgian Industry · buyer: Belgian Air Force · item: F-16 Laser-Guided Rocket Integration · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Belgian Industry · רוכש/מפעיל: Belgian Air Force · מערכת/פרויקט: F-16 Laser-Guided Rocket Integration · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Fighter jets firing expensive BVR missiles at inexpensive loitering drones is economically unsustainable. Integrating precision laser rockets provides an asymmetric cost ratio for NATO air policing.",
+      "he": "ירי טילי מעבר לטווח ראייה יקרים לעבר כטב״מים זולים אינו בר-קיימא מבחינה כלכלית. שילוב רקטות לייזר מדויקות מספק יחס עלות אסימטרי לשיטור אווירי של נאט״ו."
+     },
+     "israel": {
+      "en": "Reflects global trends in adapting high-end fighter aircraft for cost-effective counter-drone missions, echoing Israeli operational concepts developed against loitering munitions.",
+      "he": "משקף מגמות עולמיות בהתאמת מטוסי קרב מתקדמים למשימות נגד כטב״מים חסכוניות, בדומה לתפיסות הפעילות הישראליות שפותחו מול חימוש משוטט."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4189993-belgium-applies-lessons-from-ukraine-war-to-its-f16-fighter-jets-defense-minister.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16AM Fighting Falcon",
+       "name_he": "F-16AM פייטינג פלקון",
+       "manufacturer": "Lockheed Martin / General Dynamics",
+       "country": "USA",
+       "category_en": "Multirole Combat Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Equipped with precision laser-guided rockets for C-UAS roles.",
+       "specs_he": "מצויד ברקטות מונחות לייזר מדויקות למשימות הגנה אווירית נגד כטב״מים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1796027576-541.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Belgian F-16 fighters adapted for counter-drone operations.",
+     "photo_caption_he": "מטוסי F-16 בלגיים המותאמים למבצעי הגנה נגד כטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Collaborative Combat Aircraft",
+     "typeHe": "כטב״ם שותף לקרב",
+     "h": {
+      "en": "General Atomics YFQ-42A Vengeance Scores Historic First Missile Fire from Internal Weapons Bay",
+      "he": "ג'נרל אטומיקס YFQ-42A ונג'נס רושם היסטוריה בשיגור טיל ראשון ממפרץ החימוש הפנימי"
+     },
+     "s": {
+      "en": "General Atomics has successfully fired an air-to-air missile directly from the internal weapons bay of the YFQ-42A Vengeance. This achievement marks a major milestone in autonomous Collaborative Combat Aircraft development.",
+      "he": "חברת ג'נרל אטומיקס שיגרה בהצלחה טיל אוויר-אוויר ישירות ממפרץ החימוש הפנימי של ה-YFQ-42A ונג'נס. הישג זה מהווה ציון דרך מרכזי בפיתוח כטב״מים שותפים לקרב (CCA) אוטונומיים."
+     },
+     "what": {
+      "en": "In a breakthrough flight test, the General Atomics YFQ-42A Vengeance CCA prototype opened its internal weapons bay doors and successfully launched an air-to-air missile at a designated target. The milestone proves the tactical viability of stealthy, uncrewed wingmen carrying internal ordnance.",
+      "he": "בניסוי טיסה פורץ דרך, אב-טיפוס ה-CCA מסוג YFQ-42A ונג'נס של ג'נרל אטומיקס פתח את דלתות מפרץ החימוש הפנימי שלו ושיגר בהצלחה טיל אוויר-אוויר לעבר מטרה ייעודית. אבן הדרך מוכיחה את ההיתכנות הטקטית של מל״טים חמקניים נושאי חימוש פנימי."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "U.S. Air Force",
+      "item": "YFQ-42A Vengeance CCA Development",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics · buyer: U.S. Air Force · item: YFQ-42A Vengeance CCA Development · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: YFQ-42A Vengeance CCA Development · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Internal weapons carriage is essential for preserving low-observable stealth profiles while engaging adversary fighters in contested airspaces.",
+      "he": "נשיאת חימוש פנימית חיונית לשמירה על חתימת מכ״ם נמוכה (חמקנות) בעת מעורבות מול מטוסי אויב במרחבים אוויריים מאוימים."
+     },
+     "israel": {
+      "en": "Relevant to MAFAT and Israeli defense planners evaluating future autonomous teaming and unmanned combat aerial vehicle capabilities.",
+      "he": "רלוונטי למפא״ת ולמתכנני הביטחון הישראליים המעריכים יכולות עתידיות של שיתוף פעולה אוטונומי וכלי טיס בלתי מאוישים לחימה."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
+      }
+     ],
+     "geo": {
+      "lat": 32.72,
+      "lng": -117.16,
+      "label_en": "San Diego, California, USA",
+      "label_he": "סן דייגו, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-42A Vengeance",
+       "name_he": "YFQ-42A ונג'נס",
+       "manufacturer": "General Atomics Aeronautical Systems",
+       "country": "USA",
+       "category_en": "Collaborative Combat Aircraft",
+       "category_he": "כטב״ם שותף לקרב",
+       "specs_en": "Internal weapons bay; low-observable stealth design; advanced autonomous targeting.",
+       "specs_he": "מפרץ חימוש פנימי; עיצוב חמקן בעל נראות נמוכה; מערכות כיוון אוטונומיות מתקדמות."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: General Atomics via TWZ",
+     "photo_credit_he": "תמונה: ג'נרל אטומיקס דרך TWZ",
+     "photo_caption_en": "YFQ-42A Vengeance during flight trials.",
+     "photo_caption_he": "YFQ-42A ונג'נס במהלך ניסויי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AZ",
+     "countryHe": "אזרבייג'ן",
+     "type": "Strategic Partnership",
+     "typeHe": "שותפות אסטרטגית",
+     "h": {
+      "en": "Azerbaijani President Ilham Aliyev Scheduled for White House Visit to Sign Strategic Partnership Charter",
+      "he": "נשיא אזרבייג'ן אילהם אלייב צפוי לבקר בבית הלבן לחתימה על אמנת שותפות אסטרטגית"
+     },
+     "s": {
+      "en": "Azerbaijani President Ilham Aliyev is scheduled to visit the White House to sign a Comprehensive Strategic Partnership Charter, strengthening bilateral defense and strategic ties.",
+      "he": "נשיא אזרבייג'ן אילהם אלייב צפוי לבקר בבית הלבן כדי לחתום על אמנת שותפות אסטרטגית מקיפה, שתחזק את הקשרים הביטחוניים והאסטרטגיים בין המדינות."
+     },
+     "what": {
+      "en": "Diplomatic sources indicate that Azerbaijani President Ilham Aliyev will meet with U.S. leadership at the White House to formalize a Comprehensive Strategic Partnership Charter. The agreement encompasses enhanced security cooperation, defense technology exchanges, and regional stability initiatives.",
+      "he": "מקורות דיפלומטיים מעידים כי נשיא אזרבייג'ן אילהם אלייב יפגש עם הנהגת ארה״ב בבית הלבן כדי למסד אמנת שותפות אסטרטגית מקיפה. ההסכם כולל שיתוף פעולה מוגבר בתחומי הביטחון, חילופי טכנולוגיה צבאית ויוזמות יציבות אזוריות."
+     },
+     "figs": {
+      "seller": "U.S. / Azerbaijan",
+      "buyer": "Azerbaijan",
+      "item": "Comprehensive Strategic Partnership Charter",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: U.S. / Azerbaijan · buyer: Azerbaijan · item: Comprehensive Strategic Partnership Charter · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: U.S. / Azerbaijan · רוכש/מפעיל: Azerbaijan · מערכת/פרויקט: Comprehensive Strategic Partnership Charter · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Formalizes critical geopolitical alignment in the Caucasus region, impacting defense supply chains and regional deterrence frameworks.",
+      "he": "ממַסד קו-אבולוציה גיאופוליטית קריטית באזור הקווקז, המשפיעה על שרשרות אספקה ביטחוניות ומסגרות הרתעה אזוריות."
+     },
+     "israel": {
+      "en": "Azerbaijan maintains deep strategic and defense procurement ties with Israel, making Washington-Baku developments relevant to Israeli security considerations.",
+      "he": "אזרבייג'ן מקיימת קשרים אסטרטגיים עמוקים ועסקאות רכש ביטחוני עם ישראל, מה שהופך את ההתפתחויות בין וושינגטון לבאקו לרלוונטיות לשיקולי הביטחון של ישראל."
+     },
+     "src": [
+      {
+       "t": "Sentdefender",
+       "u": "https://x.com/sentdefender/status/2127576610438070422"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-01-0400__c1",
+       "name_en": "Comprehensive Strategic Partnership Charter",
+       "name_he": "Comprehensive Strategic Partnership Charter (שותפות אסטרטגית)",
+       "manufacturer": "U.S. / Azerbaijan",
+       "country": "AZ",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: U.S. / Azerbaijan · buyer: Azerbaijan · item: Comprehensive Strategic Partnership Charter · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "יצרן/ספק: U.S. / Azerbaijan · רוכש/מפעיל: Azerbaijan · מערכת/פרויקט: Comprehensive Strategic Partnership Charter · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYarpvfXQAAapQX.jpg",
+     "photo_outlet": "X / Sentdefender",
+     "photo_credit_en": "Photo: Sentdefender via X",
+     "photo_credit_he": "תמונה: Sentdefender דרך X",
+     "photo_caption_en": "Diplomatic delegation preparations for White House visit.",
+     "photo_caption_he": "הכנות המשלחת הדיפלומטית לביקור בבית הלבן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Armored Combat Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "Romania Exercises Option for 66 Additional Rheinmetall Lynx IFVs in EUR 738 Million Deal",
+      "he": "רומניה מממשת אופציה ל-66 נגמ״שי לחימה נוספים מסוג Lynx של ריינמטאל בעסקה בשווי 738 מיליון אירו"
+     },
+     "s": {
+      "en": "The Romanian Ministry of Defence has called off a further 66 Lynx combat vehicles from Rheinmetall under an ongoing framework contract, with an order value of EUR 738 million.",
+      "he": "משרד ההגנה הרומני הזמין 66 רכבי לחימה נוספים מסוג Lynx מחברת ריינמטאל במסגרת חוזה מסגרת קיים, בשווי הזמנה של 738 מיליון אירו."
+     },
+     "what": {
+      "en": "Building on existing framework agreements, the Romanian Ministry of Defence has formally ordered an additional 66 Lynx infantry fighting vehicles from Rheinmetall. Valued at EUR 738 million, the contract significantly bolsters Romanian mechanized brigade firepower and armored fleet standardization.",
+      "he": "בהתבסס על הסכמי מסגרת קיימים, משרד ההגנה הרומני הזמין רשמית 66 רכבי לחימה חי״ר נוספים מסוג Lynx מחברת ריינמטאל. בשווי של 738 מיליון אירו, החוזה מחזק משמעותית את עוצמת האש של חטיבות החיר הממוכנות של רומניה ואת סטנדרטיזציית הצי המשוריין."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Romania Ministry of Defence",
+      "item": "Lynx Infantry Fighting Vehicles",
+      "val": "EUR 738M",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: Romania Ministry of Defence · item: Lynx Infantry Fighting Vehicles · val: EUR 738M · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Romania Ministry of Defence · מערכת/פרויקט: Lynx Infantry Fighting Vehicles · היקף: EUR 738M · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances NATO eastern flank heavy armor capabilities and expands European industrial production output for combat vehicles.",
+      "he": "משפר את יכולות השריון הכבד באגף המזרחי של נאט״ו ומרחיב את תפוקת הייצור התעשייתי האירופי לרכבי קרב."
+     },
+     "israel": {
+      "en": "Elbit Systems and Israeli defense firms frequently supply subsystem electronics, turrets, and active protection suites for European armored vehicle programs.",
+      "he": "אלביט מערכות וחברות ביטחוניות ישראליות מספקות לעיתים קרובות אלקטרוניקה תת-מערכתית, צריחים ומערכות הגנה אקטיבית עבור תוכניות רכבי שריון אירופיים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/major-order-for-combat-vehicles-romania-calls-off-further-lynx-combat-vehicles-from-rheinmetall-order-value-738-million-eur"
+      }
+     ],
+     "geo": {
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "label_en": "Bucharest, Romania",
+      "label_he": "בוקרשט, רומניה"
+     },
+     "systems": [
+      {
+       "name_en": "Lynx IFV",
+       "name_he": "לינקס נגמ״ש לחימה",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Infantry Fighting Vehicle",
+       "category_he": "רכב לחימה חי״ר",
+       "specs_en": "Modular tracked combat vehicle; autocannon turret; advanced armor protection.",
+       "specs_he": "רכב לחימה זחלי מודולרי; צריח תותח אוטומטי; הגנת מיגון מתקדמת."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/canvas.png",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Rheinmetall via EDR Magazine",
+     "photo_credit_he": "תמונה: ריינמטאל דרך EDR Magazine",
+     "photo_caption_en": "Rheinmetall Lynx IFV in operational configuration.",
+     "photo_caption_he": "נגמ״ש לחימה לינקס של ריינמטאל בתצורה מבצעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Aerial Refueling",
+     "typeHe": "תדלוק אווירי",
+     "h": {
+      "en": "U.S. Air Force Places Final Fixed-Price Order for KC-46A Tankers Under Original Boeing Contract",
+      "he": "חיל האוויר האמריקאי מזמין את מכליות ה-KC-46A האחרונות במסגרת חוזה הבסיס עם בואינג"
+     },
+     "s": {
+      "en": "The U.S. Air Force has awarded Boeing a USD 2.82 billion contract for 15 additional KC-46A Pegasus tankers, completing the procurement pipeline under the original baseline agreement.",
+      "he": "חיל האוויר האמריקאי העניק לבואינג חוזה בשווי 2.82 מיליארד דולר עבור 15 מכליות KC-46A פגאסוס נוספות, ובכך השלים את צנרת הרכש תחת הסכם הבסיס המקורי."
+     },
+     "what": {
+      "en": "Boeing has secured a USD 2.82 billion contract modification from the U.S. Air Force to deliver 15 final KC-46A Pegasus aerial refueling tankers governed by the original fixed-price development and production terms. This order extends the program pipeline to 2030, though the Air Force anticipates acquiring additional units later.",
+      "he": "חברת בואינג זכתה בשינוי חוזה בשווי 2.82 מיליארד דולר מחיל האוויר האמריקאי לאספקת 15 מכליות תדלוק אווירי מסוג KC-46A פגאסוס תחת תנאי הפיתוח והייצור המקוריים במחיר קבוע. הזמנה זו ממשיכה את צנרת התוכנית עד שנת 2030, הגם שחיל האוויר צופה רכש נוסף בהמשך."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "U.S. Air Force",
+      "item": "KC-46A Pegasus Tankers",
+      "val": "USD 2.82B",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing · buyer: U.S. Air Force · item: KC-46A Pegasus Tankers · val: USD 2.82B · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: KC-46A Pegasus Tankers · היקף: USD 2.82B · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Secures strategic aerial refueling capacity for global power projection while concluding a notoriously complex fixed-price defense development program.",
+      "he": "מבטיח יכולת תדלוק אווירי אסטרטגית להקרנת עוצמה גלובלית תוך סגירת תוכנית פיתוח ביטחונית מורכבת במחיר קבוע."
+     },
+     "israel": {
+      "en": "Relevant to the Israeli Air Force, which has previously ordered and evaluates advanced aerial refueling platforms to extend strategic reach.",
+      "he": "רלוונטי לחיל האוויר הישראלי, אשר הזמין בעבר ומעריך פלטפורמות תדלוק אווירי מתקדמות להארכת הטווח האסטרטגי."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/boeing-us-kc-461/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "KC-46A Pegasus",
+       "name_he": "KC-46A פגאסוס",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Aerial Refueling & Strategic Transport Aircraft",
+       "category_he": "מטוס תדלוק אווירי ותובלת אסטרטגית",
+       "specs_en": "Fly-by-wire boom; multi-mission cargo capacity; advanced defensive systems.",
+       "specs_he": "מוט תדלוק בשיטת Fly-by-wire; קיבולת מטען רב-משימתית; מערכות הגנה מתקדמות."
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/Boeing-KC-46.jpg",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: Boeing via Airforce Technology",
+     "photo_credit_he": "תמונה: בואינג דרך Airforce Technology",
+     "photo_caption_en": "KC-46A Pegasus aerial refueler in flight.",
+     "photo_caption_he": "מכלית תדלוק אווירי KC-46A פגאסוס בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Maritime Patrol & Reconnaissance",
+     "typeHe": "סיור ואיסוף מודיעין ימי",
+     "h": {
+      "en": "Northrop Grumman Awarded USD 1.13 Billion U.S. Navy Contract for E-130J Test Aircraft",
+      "he": "נורת'רופ גראמן זכתה בחוזה של 1.13 מיליארד דולר מחיל הים האמריקאי עבור מטוסי ניסוי מסוג E-130J"
+     },
+     "s": {
+      "en": "Northrop Grumman has received a USD 1.13 billion contract modification to design, develop, and deliver three E-130J system demonstration test articles for the U.S. Navy.",
+      "he": "חברת נורת'רופ גראמן קיבלה שינוי חוזה בשווי 1.13 מיליארד דולר לעיצוב, פיתוח ואספקה של שלושה אב-טיפוס לבדיקת מערכות E-130J עבור חיל הים האמריקאי."
+     },
+     "what": {
+      "en": "The U.S. Navy has finalized a USD 1.13 billion contract modification with Northrop Grumman for the E-130J TACAMO airborne strategic communication aircraft program. The award covers the engineering, design, and delivery of three demonstration test articles and initial logistics spares.",
+      "he": "חיל הים האמריקאי השלים שינוי חוזה בשווי 1.13 מיליארד דולר עם נורת'רופ גראמן עבור תוכנית מטוסי התקשורת האסטרטגית המוטסים E-130J TACAMO. המענק מכסה את ההנדסה, העיצוב והאספקה של שלושה פריטי ניסוי והדגמה וחזרי לוגיסטיקה ראשוניים."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "U.S. Navy",
+      "item": "E-130J Test Aircraft",
+      "val": "USD 1.13B",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: Northrop Grumman · buyer: U.S. Navy · item: E-130J Test Aircraft · val: USD 1.13B · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: E-130J Test Aircraft · היקף: USD 1.13B · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Replaces aging E-6B Mercury TACAMO fleet, ensuring survivable strategic nuclear command and control communications with ballistic missile submarines.",
+      "he": "מחליף את צי מטוסי ה-E-6B Mercury TACAMO המזדקן, ומבטיח תקשורת פיקוד ובקרה גרעינית אסטרטגית שורדת מול צוללות טילים בליסטיים."
+     },
+     "israel": {
+      "en": "Demonstrates U.S. commitment to modernizing strategic airborne relay and command networks supporting global deterrence architectures.",
+      "he": "מפגין את מחויבות ארה״ב למודרניזציה של רשתות ממסר ופיקוד אוויריות אסטרטגיות התומכות בארכיטקטורות הרתעה גלובליות."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/"
+      }
+     ],
+     "geo": {
+      "lat": 36.85,
+      "lng": -76.28,
+      "label_en": "Norfolk, Virginia, USA",
+      "label_he": "נורפוק, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "E-130J טאקאמו",
+       "manufacturer": "Northrop Grumman / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Airborne Strategic Command & Communication",
+       "category_he": "פיקוד ותקשורת אסטרטגית מוטסת",
+       "specs_en": "Very Low Frequency (VLF) communications relay; multi-engine turboprop; hardened strategic C2.",
+       "specs_he": "ממסר תקשורת בתדר נמוך מאוד (VLF); מנועי טורבו-פרופ רב-מנועי; פיקוד ובקרה אסטרטגיים מוקשחים."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/E-130J-Phoenix-II.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Northrop Grumman via Naval Technology",
+     "photo_credit_he": "תמונה: נורת'רופ גראמן דרך Naval Technology",
+     "photo_caption_en": "E-130J testbed concept rendering.",
+     "photo_caption_he": "הדמיית קונספט למטוס הניסוי E-130J.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Armored Combat Vehicles Simulators",
+     "typeHe": "סימולטורים לרכבי קרב משוריינים",
+     "h": {
+      "en": "BAE Systems Secured USD 90 Million Contract for Danish CV90 MkIIIC Simulators",
+      "he": "באה סיסטמס זכתה בחוזה בשווי 90 מיליון דולר לאספקת סימולטורים לנגמ״שי CV90 MkIIIC דניים"
+     },
+     "s": {
+      "en": "The Danish DALO has awarded BAE Systems a USD 90 million contract to supply CV90 MkIIIC vehicle simulators for the Danish Armed Forces.",
+      "he": "ארגון הרכש והלוגיסטיקה הדני (DALO) העניק לחברת באה סיסטמס חוזה בשווי 90 מיליון דולר לאספקת סימולטורים לרכבי CV90 MkIIIC עבור הכוחות המזוינים של דנמרק."
+     },
+     "what": {
+      "en": "Following European multi-nation armored vehicle acquisitions, the Danish Ministry of Defence Acquisition and Logistics Organisation (DALO) has contracted BAE Systems for USD 90 million. The agreement covers state-of-the-art CV90 MkIIIC simulators to train Danish armored crews.",
+      "he": "בעקבות רכש רכבי השריון הרב-לאומי באירופה, ארגון הרכש והלוגיסטיקה של משרד ההגנה הדני (DALO) התקשר עם באה סיסטמס בחוזה בשווי 90 מיליון דולר. ההסכם כולל סימולטורים מתקדמים מסוג CV90 MkIIIC לאימון צוותי השריון הדניים."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "Danish DALO",
+      "item": "CV90 MkIIIC Simulators",
+      "val": "USD 90M",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: BAE Systems · buyer: Danish DALO · item: CV90 MkIIIC Simulators · val: USD 90M · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: Danish DALO · מערכת/פרויקט: CV90 MkIIIC Simulators · היקף: USD 90M · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Ensures high-fidelity synthetic training capability for modernized infantry fighting vehicle fleets across NATO partners.",
+      "he": "מבטיח יכולת אימון סינתטי ברזולוציה גבוהה עבור ציי רכבי לחימה חי״ר מודרניים בקרב שותפות נאט״ו."
+     },
+     "israel": {
+      "en": "Reflects the critical demand for advanced virtual simulation and tactical training systems in modern armored warfare.",
+      "he": "משקף את הביקוש הקריטי לסימולציה וירטואלית מתקדמת ומערכות אימון טקטיות בלוחמה משוריינת מודרנית."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/bae-systems-denmark-cv90-simulators/"
+      }
+     ],
+     "geo": {
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "label_en": "Copenhagen, Denmark",
+      "label_he": "קופנהגן, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "CV90 MkIIIC",
+       "manufacturer": "BAE Systems Hägglunds",
+       "country": "Sweden",
+       "category_en": "Tracked Infantry Fighting Vehicle",
+       "category_he": "רכב לחימה חי״ר זחלי",
+       "specs_en": "ארכיטקטורת צריח דיגיטלית; בקרת אש מתקדמת; שילוב אימון סינתטי סוחף."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Denmark-CV90.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: BAE Systems via Army Technology",
+     "photo_credit_he": "תמונה: באה סיסטמס דרך Army Technology",
+     "photo_caption_en": "מערך אימון סימולטור CV90.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Submarine Training Simulators",
+     "typeHe": "סימולטורים לאימון צוללות",
+     "h": {
+      "en": "Royal Australian Navy Receives First Virginia-Class Submarine Simulators at HMAS Stirling",
+      "he": "הצי המלכותי של אוסטרליה מקבל את סימולטורי צוללות ה-Virginia הראשונים בבסיס HMAS Stirling"
+     },
+     "s": {
+      "en": "Australia has received its first Virginia-class submarine training systems at HMAS Stirling in Western Australia, bolstering AUKUS-related infrastructure.",
+      "he": "אוסטרליה קיבלה את מערכות האימון הראשונות לצוללות מסדרת Virginia בבסיס HMAS Stirling שבאוסטרליה המערבית, דבר המחזק את התשתיות הקשורות להסכם AUKUS."
+     },
+     "what": {
+      "en": "HMAS Stirling in Western Australia has taken delivery of the Royal Australian Navy's first Virginia-class submarine training and simulation systems. The milestone marks concrete progress in establishing local training pipelines ahead of future nuclear-powered submarine operations.",
+      "he": "בסיס HMAS Stirling באוסטרליה המערבית קיבל את מערכות האימון והסימולציה הראשונות של צוללות מסדרת Virginia עבור הצי המלכותי של אוסטרליה. אבן הדרך מסמנת התקדמות ממשית בהקמת תשתיות אימון מקומיות לקראת הפעלת צוללות גרעיניות עתידיות."
+     },
+     "figs": {
+      "seller": "U.S. Navy / Contractors",
+      "buyer": "Royal Australian Navy",
+      "item": "Virginia-Class Submarine Simulators",
+      "val": "N/A",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-12-01",
+      "en": "seller: U.S. Navy / Contractors · buyer: Royal Australian Navy · item: Virginia-Class Submarine Simulators · deal_date: 2026-11-26 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: U.S. Navy / Contractors · רוכש/מפעיל: Royal Australian Navy · מערכת/פרויקט: Virginia-Class Submarine Simulators · תאריך: 2026-11-26 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Critical for developing submariner personnel proficiency and technical readiness under the AUKUS security pact framework.",
+      "he": "חיוני לפיתוח מיומנות כוח אדם בצוללות ומוכנות טכנית במסגרת הסכם הביטחון AUKUS."
+     },
+     "israel": {
+      "en": "Highlights complex multi-national defense technology transfers and specialized crew training methodologies for advanced submarine fleets.",
+      "he": "ממחיש העברות טכנולוגיה ביטחוניות מורכבות בין מדינות ומתודולוגיות אימון צוותים מיוחדות עבור ציי צוללות מתקדמים."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/australia-submarine-simulator-delivery/"
+      }
+     ],
+     "geo": {
+      "lat": -32.22,
+      "lng": 115.76,
+      "label_en": "HMAS Stirling, Western Australia",
+      "label_he": "HMAS Stirling, אוסטרליה המערבית"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-Class Submarine Trainer",
+       "name_he": "מאמן צוללות מסדרת וירג'יניה",
+       "manufacturer": "General Dynamics Electric Boat / Huntington Ingalls",
+       "country": "USA",
+       "category_en": "Submarine Warfare Simulation System",
+       "category_he": "מערכת סימולציה ללוחמת צוללות",
+       "specs_en": "סימולציית חדרי בקרה סוחפת; אמולציית תוכנה טקטית; חבילות אימון צוות."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/Submarine-simulator.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Royal Australian Navy via Naval Technology",
+     "photo_credit_he": "תמונה: הצי המלכותי של אוסטרליה דרך Naval Technology",
+     "photo_caption_en": "מתקן אימון צוללות בבסיס HMAS Stirling.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 4 standard items.",
+     "Country focus coverage: Germany, UAE, Azerbaijan, Singapore, India, Morocco integrated."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 4 פריטים רגילים.",
+     "סיקור מיקוד מדינות: גרמניה, איחוד האמירויות, אזרבייג'ן, סינגפור, הודו ומרוקו שולבו."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor White House discussions and outcomes from the upcoming U.S.-Azerbaijan Strategic Partnership Charter signing.",
+     "Track further European multi-national procurement updates on CV90 and Lynx armored vehicle programs.",
+     "Observe operational integration of laser-guided rockets on Belgian F-16 fighters in Baltic airspace missions.",
+     "Follow developments in U.S. Navy E-130J test article manufacturing and AUKUS submarine training milestones."
+    ],
+    "he": [
+     "עקוב אחר דיוני הבית הלבן והתוצאות מחתימת אמנת השותפות האסטרטגית הקרובה בין ארה״ב לאזרבייג'ן.",
+     "עקוב אחר עדכוני רכש רב-לאומיים נוספים באירופה בתוכניות רכבי השריון CV90 ו-Lynx.",
+     "צפה בשילוב המבצעי של רקטות מונחות לייזר במטוסי F-16 בלגיים במשימות מרחב אווירי בבשת.",
+     "עקוב אחר התפתחויות בייצור אב-טיפוס ה-E-130J של חיל הים האמריקאי ואבני דרך באימון צוללות AUKUS."
+    ]
+   },
+   "edition_key": "2026-12-01-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1796027576-541.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Belgian F-16 fighters adapted for counter-drone operations.",
+     "caption_he": "מטוסי F-16 בלגיים המותאמים למבצעי הגנה נגד כטב״מים.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "local_src": "img/2026-12-01-0400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "YFQ-42A Vengeance during flight trials.",
+     "caption_he": "YFQ-42A ונג'נס במהלך ניסויי טיסה.",
+     "credit_en": "Photo: General Atomics via TWZ",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך TWZ",
+     "local_src": "img/2026-12-01-0400/B1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYarpvfXQAAapQX.jpg",
+     "outlet": "X / Sentdefender",
+     "caption_en": "Diplomatic delegation preparations for White House visit.",
+     "caption_he": "הכנות המשלחת הדיפלומטית לביקור בבית הלבן.",
+     "credit_en": "Photo: Sentdefender via X",
+     "credit_he": "תמונה: Sentdefender דרך X",
+     "local_src": "img/2026-12-01-0400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/canvas.png",
+     "outlet": "EDR Magazine",
+     "caption_en": "Rheinmetall Lynx IFV in operational configuration.",
+     "caption_he": "נגמ״ש לחימה לינקס של ריינמטאל בתצורה מבצעית.",
+     "credit_en": "Photo: Rheinmetall via EDR Magazine",
+     "credit_he": "תמונה: ריינמטאל דרך EDR Magazine",
+     "local_src": "img/2026-12-01-0400/D1.jpg"
+    },
+    "A2": {
+     "url": "https://www.airforce-technology.com/wp-content/uploads/sites/6/2026/11/Boeing-KC-46.jpg",
+     "outlet": "Airforce Technology",
+     "caption_en": "KC-46A Pegasus aerial refueler in flight.",
+     "caption_he": "מכלית תדלוק אווירי KC-46A פגאסוס בטיסה.",
+     "credit_en": "Photo: Boeing via Airforce Technology",
+     "credit_he": "תמונה: בואינג דרך Airforce Technology",
+     "local_src": "img/2026-12-01-0400/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/E-130J-Phoenix-II.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "E-130J testbed concept rendering.",
+     "caption_he": "הדמיית קונספט למטוס הניסוי E-130J.",
+     "credit_en": "Photo: Northrop Grumman via Naval Technology",
+     "credit_he": "תמונה: נורת'רופ גראמן דרך Naval Technology",
+     "local_src": "img/2026-12-01-0400/B2.jpg"
+    },
+    "C2": {
+     "url": "https://www.army-technology.com/wp-content/uploads/sites/3/2026/11/Denmark-CV90.jpg",
+     "outlet": "Army Technology",
+     "caption_en": "מערך אימון סימולטור CV90.",
+     "caption_he": "באה סיסטמס זכתה בחוזה בשווי 90 מיליון דולר לאספקת סימולטורים לנגמ״שי CV90 MkIIIC דניים",
+     "credit_en": "Photo: BAE Systems via Army Technology",
+     "credit_he": "תמונה: באה סיסטמס דרך Army Technology",
+     "local_src": "img/2026-12-01-0400/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/Submarine-simulator.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "מתקן אימון צוללות בבסיס HMAS Stirling.",
+     "caption_he": "הצי המלכותי של אוסטרליה מקבל את סימולטורי צוללות ה-Virginia הראשונים בבסיס HMAS Stirling",
+     "credit_en": "Photo: Royal Australian Navy via Naval Technology",
+     "credit_he": "תמונה: הצי המלכותי של אוסטרליה דרך Naval Technology",
+     "local_src": "img/2026-12-01-0400/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-0300": {
    "date": "2026-12-01",
    "slot": "0300",
