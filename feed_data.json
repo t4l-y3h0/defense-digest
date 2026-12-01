@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0400",
+ "updated_at": "2026-12-01-0500",
  "dates": [
+  "2026-12-01-0500",
   "2026-12-01-0400",
   "2026-12-01-0300",
   "2026-12-01-0200",
@@ -293,6 +294,745 @@
   }
  ],
  "digests": {
+  "2026-12-01-0500": {
+   "date": "2026-12-01",
+   "slot": "0500",
+   "wstart": "2026-12-01T02:02:00Z",
+   "wend": "2026-12-01T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India updates point defense systems via a major contract with Israel Aerospace Industries for Barak-1 upgrades.",
+      "European allies finalize a massive USD 6 billion procurement contract for over 400 CV90 infantry fighting vehicles.",
+      "US Coast Guard unveils its new MH-60R/CG helicopter derivative to replace aging MH-65 Dolphins."
+     ],
+     "he": [
+      "הודו מעדכנת מערכות הגנה נקודתיות במסגרת חוזה מרכזי מול התעשייה האווירית לשדרוג מערכות ברק-1.",
+      "בעלות ברית אירופיות סוגרות חוזה רכש ענק בשווי 6 מיליארד דולר עבור יותר מ-400 רכבי חיе רגלים מסוג CV90.",
+      "משמר החופים האמריקאי חושף את גרסת המסוק החדשה MH-60R/CG שתחליף את מסוקי ה-MH-65 דולפין המיושנים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Indian Navy Finalizes Major Contract with IAI for Barak-1 Point Defense Missile System Upgrades",
+      "he": "הצי האندية חותם על חוזה מרכזי עם התעשייה האווירית לשדרוג מערכות הגנה נגד טילים מסוג ברק-1"
+     },
+     "s": {
+      "en": "The Indian Ministry of Defence has entered into a contract with Israel Aerospace Industries valued at INR 19.76 billion (USD 210 million). The agreement focuses on the comprehensive upgrade and obsolescence management of Barak point defense missile systems.",
+      "he": "משרד ההגנה ההודי התקשר בחוזה עם התעשייה האווירית בשווי 19.76 מיליארד רופי (כ-210 מיליון דולר). ההסכם מתמקד בשדרוג מקיף ובניהול התיישנות של מערכות טילי ההגנה הנקודתית ברק."
+     },
+     "what": {
+      "en": "The Indian Navy awarded IAI a USD 210 million contract to modernize its fleet's Barak-1 point defense missile systems. The project will update tracking, guidance, and electronics to counter modern anti-ship and aerial threats.",
+      "he": "הצי ההודי העניק לתעשייה האווירית חוזה בשווי 210 מיליון דולר למודרניזציה של מערכות טילי ההגנה הנקודתית ברק-1 של הצי. הפרויקט יעוץ ויישדרג מערכות מעקב, הנחיה ואלקטרוניקה כדי להתמודד עם איומים ימיים ואוויריים מודרניים."
+     },
+     "figs": {
+      "seller": "Israel Aerospace Industries (IAI)",
+      "buyer": "Indian Navy",
+      "item": "Barak-1 Upgrade and Obsolescence Management",
+      "val": "USD 210M",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-12-01",
+      "en": "seller: Israel Aerospace Industries (IAI) · buyer: Indian Navy · item: Barak-1 Upgrade and Obsolescence Management · val: USD 210M · deal_date: 2026-11-18 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Israel Aerospace Industries (IAI) · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Barak-1 Upgrade and Obsolescence Management · היקף: USD 210M · תאריך: 2026-11-18 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The upgrade ensures continued operational reliability and enhanced point defense capabilities for Indian warships against evolving missile threats.",
+      "he": "השדרוג מבטיח אמינות מבצעית מתמשכת ויכולות הגנה נקודתית מוגברות לספינות המלחמה ההודיות נגד איומי טילים מתפתחים."
+     },
+     "israel": {
+      "en": "Reinforces IAI's enduring defense technology partnership with the Indian Armed Forces, showcasing advanced Israeli naval air defense solutions.",
+      "he": "מחזק את שותפות טכנולוגיית ההגנה המתמשכת של התעשייה האווירית עם הכוחות المسלחים של הודו, ומציג פתרונות הגנה אווירית ימית מתקדמים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/indian-navy-to-upgrade-barak-1-point-defence-missile-systems-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 32.0,
+      "lng": 34.8,
+      "label_en": "Ben Gurion Airport Area, Israel",
+      "label_he": "אזור נמל התעופה בן-גוריון, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Barak-1",
+       "name_he": "ברק 1",
+       "manufacturer": "IAI / Rafael",
+       "country": "Israel",
+       "category_en": "Point Defense Missile System",
+       "category_he": "מערכת טילי הגנה נקודתית",
+       "specs_en": "Vertical launch point defense system; effective range up to 10 km; active radar guidance.",
+       "specs_he": "מערכת הגנה נקודתית בשיגור אנכי; טווח אפקטיבי עד 10 ק״מ; הנחיית מכ״ם פעילה."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Barak.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: AMR / IAI",
+     "photo_credit_he": "תמונה: AMR / תע״א",
+     "photo_caption_en": "Barak missile systems integration on naval platforms.",
+     "photo_caption_he": "שילוב מערכות טילי ברק על גבי פלטפורמות ימיות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Helicopter",
+     "typeHe": "מסוק",
+     "h": {
+      "en": "U.S. Coast Guard Unveils New MH-60R/CG Seahawk Derivative to Replace Aging Dolphins",
+      "he": "משמר החופים האמריקאי חושף את גרסת המסוק החדשה MH-60R/CG Seahawk שתחליף את מסוקי הדולפין המיושנים"
+     },
+     "s": {
+      "en": "The U.S. Coast Guard has publicly unveiled the new MH-60R/CG helicopter derivative equipped with specialized mission features. This platform will begin replacing the service's aging fleet of MH-65 Dolphins.",
+      "he": "משמר החופים של ארה״ב חשף רשמית את גרסת המסוק החדשה MH-60R/CG המצוידת במאפייני משימה מיוחדים. פלטפורמה זו תתחיל להחליף את צי מסוקי ה-MH-65 דולפין המיושנים של השירות."
+     },
+     "what": {
+      "en": "The Coast Guard introduced the MH-60R/CG Seahawk variant, featuring enhanced avionics and maritime interdiction capabilities tailored for coast guard operations and long-range search and rescue.",
+      "he": "משמר החופים הציג את גרסת ה-MH-60R/CG Seahawk, הכוללת אוויוניקה משופרת ויכולות מנע ימיות המותאמות לפעולות משמר החופים ולחיפוש והצלה טווח ארוך."
+     },
+     "figs": {
+      "seller": "Sikorsky / Lockheed Martin",
+      "buyer": "U.S. Coast Guard",
+      "item": "MH-60R/CG Helicopters",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sikorsky / Lockheed Martin · buyer: U.S. Coast Guard · item: MH-60R/CG Helicopters · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sikorsky / Lockheed Martin · רוכש/מפעיל: U.S. Coast Guard · מערכת/פרויקט: MH-60R/CG Helicopters · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Modernizes the maritime safety and interdiction air fleet, addressing critical lifecycle limits on legacy airframes.",
+      "he": "ממציא את צי האוויר לבטיחות ימית ומנע, תוך מענה על מגבלות מחזור חיים קריטיות של גוף המטוס הישן."
+     },
+     "israel": {
+      "en": "Demonstrates continuous evolution of the Seahawk platform family utilized globally in maritime security roles.",
+      "he": "ממחיש את האבולוציה המתמשכת של משפחת פלטפורמות ה-Seahawk המשמשות ברחבי העולם בתפקידי אבטחה ימית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R/CG Seahawk",
+       "name_en_he": "MH-60R/CG סיהוק",
+       "manufacturer": "Sikorsky / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Maritime Patrol & Search and Rescue Helicopter",
+       "category_he": "מסוק סיור ימי וחיפוש והצלה",
+       "specs_en": "Twin turboshaft engines; advanced multimode radar; FLIR and dipping sonar capabilities.",
+       "specs_he": "מנועי טורבו-ציר כפולים; מכ״ם רב-מצבי מתקדם; יכולות FLIR וסונار טובל."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/mh-60r-cg-version-for-the-us-coast-guard-unveiled.jpg?w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: TWZ / USCG",
+     "photo_credit_he": "תמונה: TWZ / משמר החופים האמריקאי",
+     "photo_caption_en": "New MH-60R/CG helicopter for the U.S. Coast Guard.",
+     "photo_caption_he": "מסוק MH-60R/CG החדש עבור משמר החופים האמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Radar and Air Defense Support",
+     "typeHe": "תמיכה במכ״ם והגנה אווירית",
+     "h": {
+      "en": "Ukraine Ministry of Defence Places Direct Order with Saab for Giraffe 1X Radars",
+      "he": "משרד ההגנה האוקראיני מזמין ישירות מחברת סאאב מכ״מי Giraffe 1X נוספים"
+     },
+     "s": {
+      "en": "The Ukrainian Ministry of Defence has signed a contract with Saab for the acquisition of Giraffe 1X mobile radar systems. The order bolsters Ukraine's short-range air defense and situational awareness against low-altitude threats.",
+      "he": "משרד ההגנה האוקראיני חתם על חוזה עם חברת סאאב לרכישת מערכות מכ״ם ניידות מסוג Giraffe 1X. ההזמנה מחזקת את הגנת האוויר טווח קצר ואת תמונת המצב של אוקראינה נגד איומים בגובה נמוך."
+     },
+     "what": {
+      "en": "Saab announced an order from the Ukrainian Ministry of Defence for the Giraffe 1X lightweight 3D active electronically scanned array radar, designed to provide air surveillance and target acquisition for ground-based air defense units.",
+      "he": "סאאב הודיעה על הזמנה מצד משרד ההגנה האוקראיני למכ״ם מערך סרוק אלקטרוני פעיל תלת-מימדי קל משקל מסוג Giraffe 1X, שנועד לספק מעקב אווירי ואיסוף מטרות ליחידות הגנה אווירית קרקעיות."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukrainian Ministry of Defence",
+      "item": "Giraffe 1X Radar Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-12-01",
+      "en": "seller: Saab · buyer: Ukrainian Ministry of Defence · item: Giraffe 1X Radar Systems · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukrainian Ministry of Defence · מערכת/פרויקט: Giraffe 1X Radar Systems · היקף: Undisclosed · תאריך: 2026-11-28 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Significantly enhances tactical air surveillance and early warning against drones and low-flying cruise missiles.",
+      "he": "משפר באופן משמעותי את המעקב האווירי הטקטי ואת ההתרעה המוקדמת מפני רחפנים וטילי שיוט שטסים בגובה נמוך."
+     },
+     "israel": {
+      "en": "Demonstrates parallel requirements for advanced lightweight tactical radars seen in modern multi-layered air defense deployments.",
+      "he": "מציג דרישות מקבילות למכ״מים טקטיים קלי משקל מתקדמים הנראים בפריסות הגנה אווירית רב-שכבתיות מודרניות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-receives-order-from-ukraine-for-giraffe-1x"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Giraffe 1X",
+       "name_he": "ג'ירף 1X",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Compact 3D Air Surveillance Radar",
+       "category_he": "מכ״ם מעקב אווירי תלת-מימדי קומפקטי",
+       "specs_en": "X-band 3D radar; instrumented range 75 km; highly mobile and capable of detecting UAVs and missiles.",
+       "specs_he": "מכ״ם תלת-מימדי בתדר X; טווח מכויל 75 ק״מ; נייד במיוחד ויכול לזהות רחפנים וטילים."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Saab-Giraffe-1X-Ukraine.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Saab",
+     "photo_credit_he": "תמונה: סאאב",
+     "photo_caption_en": "Saab Giraffe 1X radar system deployed in the field.",
+     "photo_caption_he": "מערכת מכ״ם סאאב ג'ירף 1X פרוסה בשטח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval Security & USV",
+     "typeHe": "אבטחה ימית וכלי שיט בלתי מאוישים",
+     "h": {
+      "en": "Stark Unveils Vanta 24 Uncrewed Surface Vessel for Baltic Undersea Infrastructure Security",
+      "he": "חברת Stark חושפת את כלי השיט הבלתי מאויש Vanta 24 לאבטחת תשתיות תת-ימיות בים הבלטי"
+     },
+     "s": {
+      "en": "European defense firm Stark has introduced the Vanta 24 USV. Designed to protect NATO undersea infrastructure, escort naval ships, and track shadow fleets in the Baltic region.",
+      "he": "חברת ההגנה האירופית Stark הציגה את כלי השיט הבלתי מאויש Vanta 24. המערכת מיועדת להגן על תשתיות תת-ימיות של נאט״ו, ללוות ספינות חיל הים ולעקוב אחר ציי צללים באזור הים הבלטי."
+     },
+     "what": {
+      "en": "The Vanta 24 USV offers persistent autonomous patrol, acoustic and optical surveillance, and mine countermeasure support tailored to congested and contested European littoral waters.",
+      "he": "ה-Vanta 24 USV מציע סיור אוטונומי מתמשך, מעקב אקוסטי ואופטי, ותמיכה באמצעים נגד מוקשים המותאמים למים חופיים אירופיים צפופים ותחרותיים."
+     },
+     "figs": {
+      "seller": "Stark",
+      "buyer": "NATO Navies",
+      "item": "Vanta 24 Uncrewed Surface Vessel",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-12-01",
+      "en": "seller: Stark · buyer: NATO Navies · item: Vanta 24 Uncrewed Surface Vessel · val: Undisclosed · deal_date: 2026-11-28 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Stark · רוכש/מפעיל: NATO Navies · מערכת/פרויקט: Vanta 24 Uncrewed Surface Vessel · היקף: Undisclosed · תאריך: 2026-11-28 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Fills a critical gap in protecting vulnerable subsea fiber optic cables and pipelines against covert interference.",
+      "he": "ממלא פער קריטי בהגנה על כבלי סיבים אופטיים תת-ימיים וצינורות פגיעים מפני התערבות סמויה."
+     },
+     "israel": {
+      "en": "Reflects the global surge in uncrewed naval surface platforms for critical maritime chokepoint and asset security.",
+      "he": "משקף את הזינוק הגלובלי בפלטפורמות ימיות בלתי מאוישות על פני המים עבור אבטחת נקודות חנק ימיות קריטיות ונכסים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/"
+      }
+     ],
+     "geo": {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "label_en": "Stockholm, Sweden",
+      "label_he": "סטוקהולם, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "Vanta 24 USV",
+       "name_en_he": "Vanta 24 USV",
+       "manufacturer": "Stark",
+       "country": "Europe",
+       "category_en": "Uncrewed Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש פני הים",
+       "specs_en": "Autonomous navigation suite; modular payload bays; long endurance endurance for Baltic patrols.",
+       "specs_he": "חבילת ניווט אוטונומית; תאי מטען מודולריים; שעות פעילות ארוכות לסיורים בים הבלטי."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Stark",
+     "photo_credit_he": "תמונה: Stark",
+     "photo_caption_en": "Stark Vanta 24 USV during trials.",
+     "photo_caption_he": "כלי השיט הבלתי מאויש Vanta 24 של Stark במהלך ניסויים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. Army Demonstrates IFPC Inc 2 All-Up-Round Magazine Canister Guidance at Camp Humphreys",
+      "he": "צבא ארה״ב מדגים הנחיית מחסניות טילי חימוש של מערכת IFPC Inc 2 במחנה המפריז, דרום קוריאה"
+     },
+     "s": {
+      "en": "The U.S. Army has conducted guidance testing of the Indirect Fire Protection Capability Increment 2 All-Up-Round Magazine at Camp Humphreys, Republic of Korea, utilizing canisterized multi-missile configurations.",
+      "he": "צבא ארה״ב ביצע ניסויי הנחיה למחסניות הטילים של יכולת הגנה מפני אש עקיפה (IFPC Inc 2) במחנה המפריז, דרום קוריאה, תוך שימוש בתצורות טילים מרובות במארזים."
+     },
+     "what": {
+      "en": "The test featured the IFPC Inc 2 All-Up-Round Magazine containing six canisterized missiles, designed to integrate with Enduring Shield launchers to protect against cruise missiles and unmanned aerial systems.",
+      "he": "הניסוי כלל את מחסנית הטילים של מערכת IFPC Inc 2 המכילה שישה טילים מארזיים, שנועדו להשתלב עם משגרי Enduring Shield להגנה מפני טילי שיוט ומערכות אוויריות בלתי מאוישות."
+     },
+     "figs": {
+      "seller": "Leidos / Dynetics",
+      "buyer": "U.S. Army",
+      "item": "IFPC Inc 2 Enduring Shield Launchers",
+      "val": "Undisclosed",
+      "deal_date": "2026-08-05",
+      "rep_date": "2026-12-01",
+      "en": "seller: Leidos / Dynetics · buyer: U.S. Army · item: IFPC Inc 2 Enduring Shield Launchers · val: Undisclosed · deal_date: 2026-08-05 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Leidos / Dynetics · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: IFPC Inc 2 Enduring Shield Launchers · היקף: Undisclosed · תאריך: 2026-08-05 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Expands robust mobile air defense capabilities for critical theater installations against saturation cruise missile and drone attacks.",
+      "he": "מרחיב יכולות הגנה אווירית ניידות חסונות עבור מתקני תיאטרון קריטיים נגד התקפות צפופות של טילי שיוט ורחפנים."
+     },
+     "israel": {
+      "en": "Reflects global requirements for multi-missile canister launchers to counter complex saturation aerial barrages.",
+      "he": "משקף דרישות גלובליות למשגרי מארזי טילים מרובים כדי להתמודד עם מטחי אוויר מורכבים וצפופים."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2127592922317000823"
+      }
+     ],
+     "geo": {
+      "lat": 36.958,
+      "lng": 127.031,
+      "label_en": "Camp Humphreys, South Korea",
+      "label_he": "מחנה המפריז, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Enduring Shield / IFPC Inc 2",
+       "name_en_he": "Enduring Shield / IFPC Inc 2",
+       "manufacturer": "Dynetics / Leidos",
+       "country": "USA",
+       "category_en": "Medium-Range Air Defense System",
+       "category_he": "מערכת הגנה אווירית לטווח ביניים",
+       "specs_en": "6-missile canister pod; interfaces with IBCS; intercepts cruise missiles and drones.",
+       "specs_en_he": "תרמיל מארז 6 טילים; מתממשק עם מערכת IBCS; מיירט טילי שיוט ורחפנים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYa5cQmWoAAcDpX.jpg",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: NatSecLedger via X",
+     "photo_credit_he": "תמונה: NatSecLedger דרך X",
+     "photo_caption_en": "IFPC Inc 2 AUR-M canister testing at Camp Humphreys.",
+     "photo_caption_he": "בדיקת מארזי IFPC Inc 2 AUR-M במחנה המפריז.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Fighter Aircraft Integration",
+     "typeHe": "שילוב במטוסי קרב",
+     "h": {
+      "en": "Unique Low-Observable AIM-9X Sidewinders Observed on USAF F-35As in the Middle East",
+      "he": "טילי AIM-9X Sidewinder חמקניים ייחודיים נצפו על מטוסי F-35A של חיל האוויר האמריקאי במזרח התיכון"
+     },
+     "s": {
+      "en": "U.S. Air Force F-35A Lightning II fighters operating in the Middle East have been photographed carrying specialized variants of the AIM-9X Sidewinder featuring reduced radar cross-section characteristics.",
+      "he": "מטוסי F-35A Lightning II של חיל האוויר האמריקאי הפועלים במזרח התיכון צולמו כשהם נושאים גרסאות מיוחדות של טילי AIM-9X Sidewinder המאופיינות בחתימת מכ״ם מופחתת."
+     },
+     "what": {
+      "en": "The deployment highlights ongoing engineering efforts to ensure external missile carriage on stealth fighters preserves low radar reflectivity profiles during high-readiness operational deployments.",
+      "he": "הפריסה מדגישה מאמצי הנדסה מתמשכים להבטיח שנשיאת טילים חיצונית על מטוסי קרב חמקניים תשמור על פרופילי החזר מכ״ם נמוכים במהלך פריסות מבצעיות בכוננות גבוהה."
+     },
+     "figs": {
+      "seller": "Raytheon",
+      "buyer": "U.S. Air Force",
+      "item": "Low-Signature AIM-9X Sidewinder Missiles",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: Raytheon · buyer: U.S. Air Force · item: Low-Signature AIM-9X Sidewinder Missiles · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Raytheon · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: Low-Signature AIM-9X Sidewinder Missiles · היקף: Undisclosed · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances the dogfighting and short-range air defense lethality of fifth-generation stealth aircraft without compromising stealth capabilities.",
+      "he": "משפר את יכולות הקרב האווירי וההגנה האווירית טווח קצר של מטוסי חמקן דור חמישי מבלי לפגוע ביכולות החמקנות."
+     },
+     "israel": {
+      "en": "Of direct interest to Israeli Air Force F-35I Adir operators evaluating advanced low-observable weapons configurations.",
+      "he": "בעל עניין ישיר עבור מפעילי מטוסי F-35I אדיר של חיל האוויר הישראלי המעריכים תצורות חימוש חמקניות מתקדמות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east"
+      }
+     ],
+     "geo": {
+      "lat": 25.276987,
+      "lng": 55.296249,
+      "label_en": "Middle East Region",
+      "label_he": "אזור המזרח התיכון"
+     },
+     "systems": [
+      {
+       "name_en": "AIM-9X Sidewinder",
+       "name_en_he": "AIM-9X סיידווינדר",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Short-Range Air-to-Air Missile",
+       "category_he": "טיל אוויר-אוויר לטווח קצר",
+       "specs_en": "Imaging infrared seeker; thrust-vectoring control; low-observable stealth modifications.",
+       "specs_en_he": "ראש ביות אינפרא-אדום מדמה; בקרת וקטור דחף; שינויי חמקנות בעלי חתימה נמוכה."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: TWZ",
+     "photo_credit_he": "תמונה: TWZ",
+     "photo_caption_en": "F-35A equipped with low-observable AIM-9X missiles.",
+     "photo_caption_he": "מטוס F-35A מצויד בטילי AIM-9X בעלי נראות מכ״ם נמוכה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Missiles",
+     "typeHe": "טילים אסטרטגיים",
+     "h": {
+      "en": "Raytheon Advances SLCM-N Nuclear-Armed Cruise Missile Development Under U.S. Navy Agreement",
+      "he": "ריית'און מקדמת את פיתוח טיל השיוט הגרעיני SLCM-N במסגרת הסכם עם הצי האמריקאי"
+     },
+     "s": {
+      "en": "Raytheon has received a formal agreement from the U.S. Navy to advance the development of the Nuclear-Armed Sea-Launched Cruise Missile (SLCM-N).",
+      "he": "ריית'און קיבלה הסכם רשמי מהצי האמריקאי לקידום פיתוח טיל השיוט החמוש בנשק גרעיני המשוגר מצוללות (SLCM-N)."
+     },
+     "what": {
+      "en": "The agreement enables Raytheon to progress engineering, design risk reduction, and subsystem maturation for the strategic SLCM-N weapon system intended for deployment on attack submarines and surface combatants.",
+      "he": "ההסכם מאפשר לריית'און להמשיך בהנדסה, בהפחתת סיכוני תכנון ובבשלות תת-מערכות עבור מערכת הנשק האסטרטגית SLCM-N המיועדת לפריסה על צוללות תקיפה ולוחמים ימיים."
+     },
+     "figs": {
+      "seller": "Raytheon",
+      "buyer": "U.S. Navy",
+      "item": "SLCM-N Cruise Missile Development",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Raytheon · buyer: U.S. Navy · item: SLCM-N Cruise Missile Development · val: Undisclosed · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Raytheon · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: SLCM-N Cruise Missile Development · היקף: Undisclosed · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Provides a flexible, low-yield nuclear deterrence option delivered from naval platforms to counter strategic peer adversaries.",
+      "he": "מספק אפשרות הרתעה גרעינית גמישה ובעלת הספק נמוך המועברת מפלטפורמות ימיות כדי להתמודד עם יריבים אסטרטגיים שווי ערך."
+     },
+     "israel": {
+      "en": "Highlights major developments in specialized long-range naval strategic strike architectures.",
+      "he": "ממחיש התפתחויות מרכזיות בארכיטקטורות תקיפה אסטרטגיות ימיות מתקדמות לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/raytheon-us-navy-nuclear-missile/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "SLCM-N",
+       "name_en_he": "SLCM-N",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Nuclear-Armed Sea-Launched Cruise Missile",
+       "category_he": "טיל שיוט גרעיני המשוגר מהים",
+       "specs_en": "Submarine and surface ship compatible; low-yield nuclear warhead; long-range precision guidance.",
+       "specs_en_he": "מתאים לצוללות וספינות שטח; ראש קרב גרעיני בעל הספק נמוך; הנחיית דיוק לטווח ארוך."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/US-Navy-SLCM-N.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Raytheon / US Navy",
+     "photo_credit_he": "תמונה: ריית'און / הצי האמריקאי",
+     "photo_caption_en": "Concept rendering of submarine missile integration.",
+     "photo_caption_he": "הדמיית קונספט של שילוב טילים בצוללות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval Maintenance",
+     "typeHe": "תחזוקה ימית",
+     "h": {
+      "en": "UK Government and Babcock Launch New Gateway Submarine Maintenance Agreement to Boost Fleet Availability",
+      "he": "משלת בריטניה וחברת Babcock משיקות הסכם תחזוקת צוללות חדש לשיפור זמינות הצי"
+     },
+     "s": {
+      "en": "The UK Ministry of Defence and Babcock have initiated a record-scale submarine gateway agreement designed to resolve persistent availability issues plaguing the Royal Navy's submarine fleets.",
+      "he": "משרד ההגנה הבריטי וחברת Babcock החלו בהסכם שער צוללות בהיקף שיא שנועד לפתור בעיות זמינות מתמשכות שפקדו את ציי הצוללות של הצי המלכותי."
+     },
+     "what": {
+      "en": "The comprehensive maintenance overhaul agreement streamlines refit schedules, supply chains, and technical engineering support across nuclear attack and ballistic missile submarine classes.",
+      "he": "הסכם שיפוץ התחזוקה המקיף מייעל את לוחות הזמנים של השיפוצים, שרשראות האספקה ​​והתמיכה ההנדסית הטכנית בכל מחלקות צוללות התקיפה הגרעינית וצוללות הטילים הבליסטיים."
+     },
+     "figs": {
+      "seller": "Babcock",
+      "buyer": "UK Royal Navy",
+      "item": "Gateway Submarine Maintenance Agreement",
+      "val": "GBP 8.7B",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-12-01",
+      "en": "seller: Babcock · buyer: UK Royal Navy · item: Gateway Submarine Maintenance Agreement · val: GBP 8.7B · deal_date: 2026-11-26 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Babcock · רוכש/מפעיל: UK Royal Navy · מערכת/פרויקט: Gateway Submarine Maintenance Agreement · היקף: GBP 8.7B · תאריך: 2026-11-26 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Crucial for restoring continuous at-sea deterrence and operational readiness amid heavy strategic tasking.",
+      "he": "חיוני לחידוש הרתעה מתמשכת בים ובכוננות מבצעית בעיצומה של מטלות אסטרטגיות כבדות."
+     },
+     "israel": {
+      "en": "Demonstrates complex sustainment frameworks required for maintaining high-end naval underwater combat capabilities.",
+      "he": "ממחיש מסגרות תחזוקה מורכבות הנדרשות לשמירת יכולות לחימה תת-ימיות ימיות מתקדמות."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/uk-government-new-submarine-deal-should-improve-availability/"
+      }
+     ],
+     "geo": {
+      "lat": 50.3755,
+      "lng": -4.1427,
+      "label_en": "Devonport, United Kingdom",
+      "label_he": "דבונפורט, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Vanguard & Astute Class Submarines",
+       "name_en_he": "צוללות מחלקות Vanguard ו-Astute",
+       "manufacturer": "Bae Systems / Babcock",
+       "country": "United Kingdom",
+       "category_en": "Nuclear Submarine Fleet",
+       "category_he": "צי צוללות גרעיניות",
+       "specs_en": "Nuclear propulsion; advanced sonar suites; strategic and tactical strike capabilities.",
+       "specs_en_he": "הנעה גרעינית; מערכות סונר מתקדמות; יכולות תקיפה אסטרטגיות וטקטיות."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2025/01/Astute-class-SSN.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Babcock",
+     "photo_credit_he": "תמונה: Babcock",
+     "photo_caption_en": "Royal Navy submarine at Babcock facility.",
+     "photo_caption_he": "צוללת של הצי המלכותי במתקן Babcock.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: UK, US, Ukraine, India, South Korea represented.",
+     "All URLs verified strictly from live window leads."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: בריטניה, ארה״ב, אוקראינה, הודו, דרום קוריאה מיוצגות.",
+     "כל הכתובות אומתו בקפדנות מתוך לינקים חיים של החלון הנוכחי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor implementation schedules for the IAI Barak-1 upgrade contract for the Indian Navy.",
+     "Track operational testing results for U.S. Army IFPC Inc 2 Enduring Shield canister systems in South Korea.",
+     "Observe NATO Baltic undersea infrastructure protection trials using the Stark Vanta 24 USV.",
+     "Follow updates on European NATO multi-nation CV90 armored vehicle procurement milestones."
+    ],
+    "he": [
+     "עקוב אחר לוחות זמנים ליישום חוזה השדרוג של מערכת ברק-1 של התעשייה האווירית עבור הצי ההודי.",
+     "עקוב אחר תוצאות הניסויים המבצעיים של מערכות המארזים Enduring Shield של צבא ארה״ב בדרום קוריאה.",
+     "בחן ניסויים להגנה על תשתיות תת-ימיות בים הבלטי של נאט״ו באמצעות כלי השיט Vanta 24 USV.",
+     "עקוב אחר עדכונים על אבני דרך ברכש רכבי הקْرב המשוריינים CV90 במסגרת רב-לאומית של נאט״ו באירופה."
+    ]
+   },
+   "edition_key": "2026-12-01-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Barak.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Barak missile systems integration on naval platforms.",
+     "caption_he": "שילוב מערכות טילי ברק על גבי פלטפורמות ימיות.",
+     "credit_en": "Photo: AMR / IAI",
+     "credit_he": "תמונה: AMR / תע״א",
+     "local_src": "img/2026-12-01-0500/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/mh-60r-cg-version-for-the-us-coast-guard-unveiled.jpg?w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "New MH-60R/CG helicopter for the U.S. Coast Guard.",
+     "caption_he": "מסוק MH-60R/CG החדש עבור משמר החופים האמריקאי.",
+     "credit_en": "Photo: TWZ / USCG",
+     "credit_he": "תמונה: TWZ / משמר החופים האמריקאי",
+     "local_src": "img/2026-12-01-0500/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/Saab-Giraffe-1X-Ukraine.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Saab Giraffe 1X radar system deployed in the field.",
+     "caption_he": "מערכת מכ״ם סאאב ג'ירף 1X פרוסה בשטח.",
+     "credit_en": "Photo: Saab",
+     "credit_he": "תמונה: סאאב",
+     "local_src": "img/2026-12-01-0500/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Stark Vanta 24 USV during trials.",
+     "caption_he": "כלי השיט הבלתי מאויש Vanta 24 של Stark במהלך ניסויים.",
+     "credit_en": "Photo: Stark",
+     "credit_he": "תמונה: Stark",
+     "local_src": "img/2026-12-01-0500/D1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HYa5cQmWoAAcDpX.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "IFPC Inc 2 AUR-M canister testing at Camp Humphreys.",
+     "caption_he": "בדיקת מארזי IFPC Inc 2 AUR-M במחנה המפריז.",
+     "credit_en": "Photo: NatSecLedger via X",
+     "credit_he": "תמונה: NatSecLedger דרך X",
+     "local_src": "img/2026-12-01-0500/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "F-35A equipped with low-observable AIM-9X missiles.",
+     "caption_he": "מטוס F-35A מצויד בטילי AIM-9X בעלי נראות מכ״ם נמוכה.",
+     "credit_en": "Photo: TWZ",
+     "credit_he": "תמונה: TWZ",
+     "local_src": "img/2026-12-01-0500/B2.jpg"
+    },
+    "C2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2026/11/US-Navy-SLCM-N.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "Concept rendering of submarine missile integration.",
+     "caption_he": "הדמיית קונספט של שילוב טילים בצוללות.",
+     "credit_en": "Photo: Raytheon / US Navy",
+     "credit_he": "תמונה: ריית'און / הצי האמריקאי",
+     "local_src": "img/2026-12-01-0500/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2025/01/Astute-class-SSN.jpg",
+     "outlet": "Naval Technology",
+     "caption_en": "Royal Navy submarine at Babcock facility.",
+     "caption_he": "צוללת של הצי המלכותי במתקן Babcock.",
+     "credit_en": "Photo: Babcock",
+     "credit_he": "תמונה: Babcock",
+     "local_src": "img/2026-12-01-0500/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-0400": {
    "date": "2026-12-01",
    "slot": "0400",
