@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1800",
+ "updated_at": "2026-12-01-1900",
  "dates": [
+  "2026-12-01-1900",
   "2026-12-01-1800",
   "2026-12-01-1700",
   "2026-12-01",
@@ -308,6 +309,306 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-1900": {
+   "date": "2026-12-01",
+   "slot": "1900",
+   "wstart": "2026-12-01T16:03:00Z",
+   "wend": "2026-12-01T17:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IAI unveils 'Radar Guard' to protect air defense assets from precision strikes.",
+      "General Atomics YFQ-42A Vengeance conducts first internal weapons bay missile launch.",
+      "Aselsan and Chile's ASMAR partner on new KAUX unmanned surface vehicle."
+     ],
+     "he": [
+      "התעשייה האווירית חשפה את מערכת 'Radar Guard' להגנה על מכ״מים מפני תקיפות מדויקות.",
+      "כטב״ם ה-YFQ-42A Vengeance של ג'נרל אטומיקס ביצע שיגור טיל ראשון מתא חימוש פנימי.",
+      "אסלסאן הטורקית ומספנת ASMAR הצ'יליאנית משתפות פעולה בפיתוח כלי שיט בלתי מאויש חדש מסוג KAUX."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "IAI Unveils Radar Guard System to Protect Air Defense Radars",
+      "he": "התעשייה האווירית חשפה את מערכת Radar Guard להגנה על מכ״מי הגנה אווירית"
+     },
+     "s": {
+      "en": "Israel Aerospace Industries (IAI) has introduced a new system designed to maintain radar operational capability during precision-guided attacks. The system is specifically engineered to mitigate the vulnerability of static air defense sensors.",
+      "he": "התעשייה האווירית (תע״א) הציגה מערכת חדשה שנועדה לשמור על כשירות מבצעית של מכ״מים במהלך תקיפות מדויקות. המערכת תוכננה במיוחד כדי לצמצם את הפגיעות של חיישני הגנה אווירית נייחים."
+     },
+     "what": {
+      "en": "The Radar Guard system, unveiled on December 1, provides enhanced survivability for air defense radars by utilizing advanced countermeasures and rapid response protocols to protect against incoming precision-guided munitions.",
+      "he": "מערכת ה-Radar Guard, שנחשפה ב-1 בדצמבר, מספקת שרידות משופרת למכ״מי הגנה אווירית באמצעות שימוש באמצעי נגד מתקדמים ופרוטוקולי תגובה מהירים להגנה מפני חימושים מונחים מדויקים."
+     },
+     "figs": {
+      "seller": "IAI",
+      "buyer": "N/A",
+      "item": "Radar Guard",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: IAI · item: Radar Guard · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "As precision-guided munitions become more accessible, protecting high-value radar assets is critical for maintaining integrated air defense networks.",
+      "he": "ככל שחימושים מונחים מדויקים הופכים לנגישים יותר, הגנה על נכסי מכ״ם בעלי ערך גבוה היא קריטית לשמירה על רשתות הגנה אווירית משולבות."
+     },
+     "israel": {
+      "en": "Developed by IAI, this system leverages Israel's extensive experience in countering sophisticated aerial threats.",
+      "he": "המערכת פותחה על ידי התעשייה האווירית וממנפת את הניסיון הישראלי הנרחב בהתמודדות עם איומים אוויריים מתוחכמים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/iai-says-its-new-radar-guard-system-is-designed-to-keep-air-defence-radars-operational-during-precision-guided-attacks/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/IAI-says-its-new-Radar-Guard-system-is-designed-to-keep-air-defence-radars-operational-during-precision-guided-attacks.jpeg",
+     "geo": {
+      "lat": 32.0967,
+      "lng": 34.9995,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-01-1900__a1",
+       "name_en": "Radar Guard",
+       "name_he": "Radar Guard (הגנה אווירית)",
+       "manufacturer": "IAI",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: IAI · item: Radar Guard · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "General Atomics YFQ-42A Vengeance Fires First Missile from Internal Bay",
+      "he": "כטב״ם ה-YFQ-42A Vengeance של ג׳נרל אטומיקס שיגר טיל ראשון מתא חימוש פנימי"
+     },
+     "s": {
+      "en": "General Atomics has successfully conducted the first air-to-air missile launch from the internal weapons bay of its YFQ-42A Vengeance drone. This milestone marks a significant advancement for the Collaborative Combat Aircraft (CCA) program.",
+      "he": "ג׳נרל אטומיקס ביצעה בהצלחה שיגור טיל אוויר-אוויר ראשון מתא החימוש הפנימי של כטב״ם ה-YFQ-42A Vengeance. אבן דרך זו מסמנת התקדמות משמעותית עבור תוכנית ה-CCA."
+     },
+     "what": {
+      "en": "The live-fire test demonstrated the drone's ability to deploy weaponry while maintaining stealth characteristics, a key requirement for future autonomous wingman platforms.",
+      "he": "ניסוי האש החיה הדגים את יכולת הכטב״ם לשגר חימוש תוך שמירה על מאפייני חמקנות, דרישה מרכזית עבור פלטפורמות 'בן לוויה' אוטונומיות עתידיות."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "US Air Force",
+      "item": "YFQ-42A Vengeance",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics · buyer: US Air Force · item: YFQ-42A Vengeance · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: US Air Force · מערכת/פרויקט: YFQ-42A Vengeance · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Internal carriage of weapons is essential for the survivability of CCAs in contested airspace.",
+      "he": "נשיאת חימוש פנימית היא חיונית לשרידות של כטב״מים מסוג CCA במרחב אווירי מאוים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?w=1200",
+     "geo": {
+      "lat": 38.9875,
+      "lng": -77.1229,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-01-1900__b1",
+       "name_en": "YFQ-42A Vengeance",
+       "name_he": "YFQ-42A Vengeance (פלטפורמות אוויריות)",
+       "manufacturer": "General Atomics",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: General Atomics · buyer: US Air Force · item: YFQ-42A Vengeance · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "יצרן/ספק: General Atomics · רוכש/מפעיל: US Air Force · מערכת/פרויקט: YFQ-42A Vengeance · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Aselsan and Chile's ASMAR Unveil KAUX Unmanned Surface Vehicle",
+      "he": "אסלסאן ו-ASMAR הצ'יליאנית חשפו את כלי השיט הבלתי מאויש KAUX"
+     },
+     "s": {
+      "en": "Turkish defense firm Aselsan and Chilean state shipbuilder ASMAR have unveiled the KAUX, their first jointly developed unmanned surface vehicle (USV). The reveal took place at the EXPONAVAL 2026 exhibition.",
+      "he": "חברת הביטחון הטורקית אסלסאן ומספנת המדינה הצ'יליאנית ASMAR חשפו את ה-KAUX, כלי השיט הבלתי מאויש הראשון שפיתחו במשותף. החשיפה התקיימה בתערוכת EXPONAVAL 2026."
+     },
+     "what": {
+      "en": "The KAUX USV is designed for maritime security and surveillance, marking a strategic expansion of Aselsan's industrial footprint in Latin America.",
+      "he": "כלי השיט הבלתי מאויש KAUX מיועד לביטחון ימי וסיור, ומסמן הרחבה אסטרטגית של טביעת הרגל התעשייתית של אסלסאן באמריקה הלטינית."
+     },
+     "figs": {
+      "seller": "Aselsan / ASMAR",
+      "buyer": "N/A",
+      "item": "KAUX USV",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Aselsan / ASMAR · item: KAUX USV · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Aselsan / ASMAR · מערכת/פרויקט: KAUX USV · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The partnership highlights the growing global demand for modular, cost-effective unmanned naval platforms.",
+      "he": "השותפות מדגישה את הביקוש העולמי הגובר לפלטפורמות ימיות בלתי מאוישות מודולריות וחסכוניות."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/aselsan-and-chilean-shipbuilder-asmar-venture-into-unmanned-systems/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
+     "geo": {
+      "lat": 39.769,
+      "lng": 32.9189,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-01-1900__d1",
+       "name_en": "KAUX USV",
+       "name_he": "KAUX USV (לוחמה ימית)",
+       "manufacturer": "Aselsan / ASMAR",
+       "country": "TR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Aselsan / ASMAR · item: KAUX USV · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "יצרן/ספק: Aselsan / ASMAR · מערכת/פרויקט: KAUX USV · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments in the Collaborative Combat Aircraft (CCA) program.",
+     "Track further international partnerships involving Turkish defense firms.",
+     "Observe the integration of Radar Guard into existing air defense networks.",
+     "Follow updates on the U.S. Navy's shipbuilding budget debates."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בתוכנית ה-CCA (Collaborative Combat Aircraft).",
+     "מעקב אחר שותפויות בינלאומיות נוספות של חברות ביטחוניות טורקיות.",
+     "מעקב אחר שילוב מערכת Radar Guard ברשתות הגנה אווירית קיימות.",
+     "מעקב אחר עדכונים בנושאי תקציב בניית האוניות של הצי האמריקאי."
+    ]
+   },
+   "edition_key": "2026-12-01-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/IAI-says-its-new-Radar-Guard-system-is-designed-to-keep-air-defence-radars-operational-during-precision-guided-attacks.jpeg",
+     "outlet": "defence-industry.eu",
+     "caption_en": "IAI Unveils Radar Guard System to Protect Air Defense Radars",
+     "caption_he": "התעשייה האווירית חשפה את מערכת Radar Guard להגנה על מכ״מי הגנה אווירית",
+     "credit_en": "Photo via defence-industry.eu",
+     "credit_he": "תמונה דרך defence-industry.eu",
+     "local_src": "img/2026-12-01-1900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?w=1200",
+     "outlet": "twz.com",
+     "caption_en": "General Atomics YFQ-42A Vengeance Fires First Missile from Internal Bay",
+     "caption_he": "כטב״ם ה-YFQ-42A Vengeance של ג׳נרל אטומיקס שיגר טיל ראשון מתא חימוש פנימי",
+     "credit_en": "Photo via twz.com",
+     "credit_he": "תמונה דרך twz.com",
+     "local_src": "img/2026-12-01-1900/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
+     "outlet": "navalnews.com",
+     "caption_en": "Aselsan and Chile's ASMAR Unveil KAUX Unmanned Surface Vehicle",
+     "caption_he": "אסלסאן ו-ASMAR הצ'יליאנית חשפו את כלי השיט הבלתי מאויש KAUX",
+     "credit_en": "Photo via navalnews.com",
+     "credit_he": "תמונה דרך navalnews.com",
+     "local_src": "img/2026-12-01-1900/D1.jpg"
+    }
+   }
+  },
   "2026-12-01-1800": {
    "date": "2026-12-01",
    "slot": "1800",
