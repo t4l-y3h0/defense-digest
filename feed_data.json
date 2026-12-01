@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0700",
+ "updated_at": "2026-12-01-0800",
  "dates": [
+  "2026-12-01-0800",
   "2026-12-01-0700",
   "2026-12-01-0600",
   "2026-12-01-0500",
@@ -296,6 +297,450 @@
   }
  ],
  "digests": {
+  "2026-12-01-0800": {
+   "date": "2026-12-01",
+   "slot": "0800",
+   "wstart": "2026-12-01T05:03:00Z",
+   "wend": "2026-12-01T06:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF Responds to Ceasefire Violation Near Gaza Yellow Line with Khan Yunis Strikes",
+      "Ukrainian Refinery Strike Campaign Triggers Severe Fuel Shortages Across Western and Central Russia",
+      "Fincantieri and Leonardo Sign Contract Amendment for Third Italian Navy LSS Vessel",
+      "Royal Air Force Installs Protective Netting at Bases to Counter Drone Threats"
+     ],
+     "he": [
+      "צה״ל מגיב להפרת הפסקת האש בסמוך לקו הצהוב בעזה בתקיפות בחאן יונס",
+      "קמפיין תקיפת בתי הזיקוק של אוקראינה מעורר מחסור חמור בדלק במערב ובמרכז רוסיה",
+      "פינקנטרי וליאונרדו חותמות על תיקון חוזה לבניית אניית תמיכה לוגיסטית שלישית לצי האיטלקי",
+      "חיל האוויר המלכותי הבריטי מתקין רשתות הגנה בבסיסים כדי להתמודד עם איומי רחפנים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense & Ground Operations",
+     "typeHe": "הגנה אווירית ופעילות קרקעית",
+     "h": {
+      "en": "IDF Responds to Ceasefire Violation Near Gaza Yellow Line with Khan Yunis Strikes",
+      "he": "צה״ל מגיב להפרת הפסקת האש בסמוך לקו הצהוב בעזה בתקיפות בחאן יונס"
+     },
+     "s": {
+      "en": "IDF forces came under hostile fire near the Gaza Yellow Line, prompting immediate retaliatory strikes in the Khan Yunis area. No injuries were reported among Israeli personnel.",
+      "he": "כוחות צה״ל הותקפו בירי לעברם בסמוך לקו הצהוב ברצועת עזה, מה שהוביל לתקיפות תגובה מיידיות במרחב חאן יונס. לא דווח על נפגעים לכוחותינו."
+     },
+     "what": {
+      "en": "During operational activity by IDF troops in the Yellow Line sector, hostile shooting posed a direct and real threat to forces. In response to this ceasefire violation, the IDF executed precise strikes to eliminate the immediate threat in the Khan Yunis region.",
+      "he": "במהלך פעילות מבצעית של כוחות צה״ל במרחב הקו הצהוב, בוצע ירי לעבר הכוחות אשר היווה סיכון ממשי. בתגובה להפרת הסכם הפסקת האש, ביצע צה״ל תקיפות ממוקדות להסרת האיום המיידי במרחב חאן יונס."
+     },
+     "figs": {
+      "seller": "IDF",
+      "buyer": "Southern Command",
+      "item": "Counter-Fire Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: IDF · buyer: Southern Command · item: Counter-Fire Strike · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: IDF · רוכש/מפעיל: Southern Command · מערכת/פרויקט: Counter-Fire Strike · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Highlights ongoing friction along the Yellow Line and the Israeli military's strict posture to enforce ceasefires and protect deployed personnel.",
+      "he": "ממחיש את החיכוך המתמשך לאורך הקו הצהוב ואת עמדתו הנוקשה של הצבא לאכיפת הסכמי הפסקת האש והגנה על הכוחות בשטח."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli military operations and Southern Command readiness in enforcing border security arrangements.",
+      "he": "משפיע ישירות על פעילות צה״ל ומוכנות פיקוד הדרום באכיפת הסדרי האבטחה בגבול."
+     },
+     "src": [
+      {
+       "t": "IDF Spokesperson",
+       "u": "https://x.com/idfonline/status/2127636801988813040"
+      }
+     ],
+     "geo": {
+      "lat": 31.3468,
+      "lng": 34.305,
+      "label_en": "Khan Yunis, Gaza Strip",
+      "label_he": "חאן יונס, רצועת עזה"
+     },
+     "systems": [
+      {
+       "name_en": "IDF Ground Forces C4I",
+       "name_he": "מערכות שליטה ובקרה של זרוע היבשה",
+       "manufacturer": "Elbit Systems / IDF",
+       "country": "Israel",
+       "category_en": "Battle Management System",
+       "category_he": "מערכת ניהול קרב",
+       "specs_en": "Real-time sensor-to-shooter integration and fire control.",
+       "specs_he": "אינטגרציה בזמן אמת בין חיישנים למשגרים ובקרת אש."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYbmw-fXMAAN-hZ.jpg",
+     "photo_outlet": "X / IDF",
+     "photo_credit_en": "Photo: IDF Spokesperson",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "IDF operations near the Gaza Strip.",
+     "photo_caption_he": "פעילות צה״ל בסמוך לרצועת עזה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strategic Infrastructure Strikes",
+     "typeHe": "תקיפות תשתיות אסטרטגיות",
+     "h": {
+      "en": "Ukrainian Refinery Strike Campaign Triggers Severe Fuel Shortages Across Western and Central Russia",
+      "he": "קמפיין תקיפת בתי הזיקוק של אוקראינה מעורר מחסור חמור בדלק במערב ובמרכז רוסיה"
+     },
+     "s": {
+      "en": "Sustained Ukrainian long-range strike campaigns against Russian energy infrastructure have caused widespread fuel shortages, leading to freezing vehicle queues in cities like Yekaterinburg.",
+      "he": "קמפיינים מתמשכים של תקיפות ארוכות טווח של אוקראינה נגד תשתיות האנרגיה ברוסיה גרמו למחסור נרחב בדלק, והובילו לתורי כלי רכב קפואים בערים כמו יקטרינבורג."
+     },
+     "what": {
+      "en": "Open-source reports and local complaints highlight that refining capacity reductions are taking a severe toll on municipal fuel distribution. Drivers in central and western Russian population centers face long, sub-zero queues as supply bottlenecks compound.",
+      "he": "דוחות מקורות פתוחים ותלונות מקומיות מדגישים כי הפחתות כושר הזיקוק גובות מחיר כבד מתושבי הערים באספקת הדלק. נהגים במרכזי האוכלוסייה במערב ובמרכז רוסיה מתמודדים עם תורים ארוכים מתחת לאפס עקב צווארי בקבוק באספקה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Ukraine Forces",
+      "item": "Long-Range Strike Campaign",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "buyer: Ukraine Forces · item: Long-Range Strike Campaign · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "רוכש/מפעיל: Ukraine Forces · מערכת/פרויקט: Long-Range Strike Campaign · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrates the strategic efficacy of asymmetrical deep strikes against national energy distribution networks.",
+      "he": "ממחיש את היעילות האסטרטגית של תקיפות עומק אסימטריות נגד רשתות הפצת האנרגיה הלאומיות."
+     },
+     "israel": {
+      "en": "Offers operational lessons on the vulnerability of critical energy infrastructure to sustained precision campaigns.",
+      "he": "מציע לקחים מבצעיים על פגיעות תשתיות אנרגיה קריטיות למערכות דיוק מתמשכות."
+     },
+     "src": [
+      {
+       "t": "Osinttechnical",
+       "u": "https://x.com/Osinttechnical/status/2127639625384485297"
+      }
+     ],
+     "geo": {
+      "lat": 56.8389,
+      "lng": 60.6057,
+      "label_en": "Yekaterinburg, Russia",
+      "label_he": "יקטרינבורג, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-Range Attack UAV",
+       "name_he": "כטב״מ תקיפה ארוך טווח",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "One-Way Attack Drone",
+       "category_he": "כטב״ם תקיפה חד-כיווני",
+       "specs_en": "Long-range navigation; precision payload guidance against industrial targets.",
+       "specs_he": "ניווט לטווח רחוק; הנחיית מטען דיוק לעבר יעדים תעשייתיים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYbks9lXwAA-GCp.jpg",
+     "photo_outlet": "X / Osinttechnical",
+     "photo_credit_en": "Photo: Local Media via X",
+     "photo_credit_he": "תמונה: תקשורת מקומית דרך X",
+     "photo_caption_en": "Fuel queues in Russian cities following refinery strikes.",
+     "photo_caption_he": "תורי דלק בערים ברוסיה בעקבות פגיעה בבתי זיקוק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Logistics & Support",
+     "typeHe": "לוגיסטיקה ותמיכה ימית",
+     "h": {
+      "en": "Fincantieri and Leonardo Sign Contract Amendment for Third Italian Navy LSS Vessel",
+      "he": "פינקנטרי וליאונרדו חותמות על תיקון חוזה לבניית אניית תמיכה לוגיסטית שלישית לצי האיטלקי"
+     },
+     "s": {
+      "en": "Fincantieri, leading a temporary grouping with Leonardo, has signed a contract amendment with OCCAR for the construction of a third Logistic Support Ship (LSS) for the Italian Navy.",
+      "he": "חברת פינקנטרי, המובילה קבוצת חברות זמנית בשיתוף ליאונרדו, חתמה על תיקון חוזה מול ארגון OCCAR לבניית אניית תמיכה לוגיסטית (LSS) שלישית עבור הצי האיטלקי."
+     },
+     "what": {
+      "en": "The agreement formalizes the order for the third logistic support unit under the joint OCCAR program, reinforcing the Italian Navy's blue-water operational endurance and fleet replenishment capabilities.",
+      "he": "ההסכם מעגן את הזמנת יחידת התמיכה הלוגיסטית השלישית במסגרת תוכנית OCCAR המשותפת, ומחזק את יכולת הפעילות בים פתוח ויכולות האספקה של הצי האיטלקי."
+     },
+     "figs": {
+      "seller": "Fincantieri / Leonardo",
+      "buyer": "Italian Navy",
+      "item": "Logistic Support Ship (LSS)",
+      "val": "USD 549M",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: Fincantieri / Leonardo · buyer: Italian Navy · item: Logistic Support Ship (LSS) · val: USD 549M · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Fincantieri / Leonardo · רוכש/מפעיל: Italian Navy · מערכת/פרויקט: Logistic Support Ship (LSS) · היקף: USD 549M · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances long-range naval deployment capacity and sustained multi-role task force support across the Mediterranean.",
+      "he": "משפר את יכולת הפריסה הימית לטווח רחוק ותמיכת כוח משימה רב-משימתי מתמשכת ברחבי הים התיכון."
+     },
+     "israel": {
+      "en": "Highlights European naval modernization trends relevant to Eastern Mediterranean security architectures.",
+      "he": "מדגיש מגמות מודרניזציה ימית אירופיות הרלוונטיות לארכיטקטורת הביטחון במזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/"
+      }
+     ],
+     "geo": {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "label_en": "Rome, Italy",
+      "label_he": "רומא, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "Vulcano-Class LSS",
+       "name_he": "אניית אספקה מסדרת וולקנו",
+       "manufacturer": "Fincantieri",
+       "country": "Italy",
+       "category_en": "Logistic Support Ship",
+       "category_he": "אניית תמיכה לוגיסטית",
+       "specs_en": "Displacement ~27,200 tons; integrated replenishment-at-sea and hospital facilities.",
+       "specs_he": "הדחק ~27,200 טון; מתקני אספקה תוך כדי הפלגה ומתקני רפואה משולבים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Fincantieri-LSS.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Fincantieri",
+     "photo_credit_he": "תמונה: פינקנטרי",
+     "photo_caption_en": "Rendering of the LSS vessel for the Italian Navy.",
+     "photo_caption_he": "הדמיה של אניית ה-LSS עבור הצי האיטלקי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Base Air Defense Protection",
+     "typeHe": "הגנה אווירית על בסיסים",
+     "h": {
+      "en": "Royal Air Force Installs Protective Netting at Bases to Counter Drone Threats",
+      "he": "חיל האוויר המלכותי הבריטי מתקין רשתות הגנה בבסיסים כדי להתמודד עם איומי רחפנים"
+     },
+     "s": {
+      "en": "In response to escalating global uncrewed aerial vehicle risks, the UK RAF has begun installing physical protective netting systems over parked aircraft at key facilities.",
+      "he": "בתגובה לסיכוני כטב״מים גוברים ברחבי העולם, החל חיל האוויר המלכותי הבריטי בהתקנת מערכות רשתות הגנה פיזיות מעל מטוסי חונים במתקני מפתח."
+     },
+     "what": {
+      "en": "Reports confirm that defensive overhead netting is being deployed across RAF installations to safeguard parked combat and support aircraft against low-cost loitering munitions and kamikaze drone attacks.",
+      "he": "דוחות מאשרים כי רשתות הגנה עליונות נפרסות ברחבי בסיסי חיל האוויר כדי להגן על מטוסי קרב ותמיכה חונים מפני חימוש מתאבד ומתקפות רחפנים מתאבדים בעלות נמוכה."
+     },
+     "figs": {
+      "seller": "Defense Contractors",
+      "buyer": "Royal Air Force",
+      "item": "Base Protection Netting",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Defense Contractors · buyer: Royal Air Force · item: Base Protection Netting · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Defense Contractors · רוכש/מפעיל: Royal Air Force · מערכת/פרויקט: Base Protection Netting · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Reflects the urgent necessity for passive hardening measures against pervasive C-UAS threats to parked air assets.",
+      "he": "משקף את הצורך הדחוף באמצעי מיגון פסיביים נגד איומי C-UAS נפוצים על נכסים אוויריים חונים."
+     },
+     "israel": {
+      "en": "Aligns with baseline passive defense evolution seen across modern airbases facing asymmetric drone warfare.",
+      "he": "מתיישר עם התפתחות ההגנה הפסיבית הבסיסית שנצפית בבסיסי אוויר מודרניים המתמודדים עם לוחמת כטב״מים אסימטרית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Anti-Drone Hardening Net",
+       "name_he": "רשת מיגון נגד רחפנים",
+       "manufacturer": "Various",
+       "country": "United Kingdom",
+       "category_en": "Passive Base Defense",
+       "category_he": "הגנת בסיס פסיבית",
+       "specs_en": "High-tensile overhead steel mesh designed to detonate incoming FPV drones prematurely.",
+       "specs_he": "רשת פלדה עילית בעלת מתיחה גבוהה המיועדת להפעיל פיצוץ מוקדם של רחפני FPV מתקרבים."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/raf-netting.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: UK MoD / Archives",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי / ארכיון",
+     "photo_caption_en": "Protective installations at military facilities.",
+     "photo_caption_he": "התקנות הגנה במתקנים צבאיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Heavy Cargo Autonomous Aircraft",
+     "typeHe": "מטוס מטען כבד אוטונומי",
+     "h": {
+      "en": "Air White Whale Unveils Massive W8000 Autonomous Cargo Drone",
+      "he": "אייר ווייט ווייל חושפת את כטב״ם המטען האוטונומי הענק W8000"
+     },
+     "s": {
+      "en": "Chinese manufacturer Air White Whale has revealed its largest uncrewed cargo transport aircraft to date, the W8000, designed to haul an impressive eight-ton payload.",
+      "he": "היצרנית הסינית אייר ווייט ווייל חשפה את מטוס הובלת המטען הלא מאויש הגדול ביותר שלה עד כה, ה-W8000, המיועד להוביל מטען מרשים של שמונה טון."
+     },
+     "what": {
+      "en": "The W8000 represents a major escalation in China's development of heavy autonomous airlift platforms, pushing unmanned logistics capabilities into commercial and military heavy cargo transport sectors.",
+      "he": "ה-W8000 מהווה הסלמה משמעותית בפיתוח פלטפורמות הובלה אווירית אוטונומיות כבדות של סין, ודוחף את יכולות הלוגיסטיקה הבלתי מאוישות למגזרי הובלת מטען כבד מסחריים וצבאיים."
+     },
+     "figs": {
+      "seller": "Air White Whale",
+      "buyer": "Commercial / Logistics",
+      "item": "W8000 Cargo Drone",
+      "val": "N/A",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Air White Whale · buyer: Commercial / Logistics · item: W8000 Cargo Drone · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Air White Whale · רוכש/מפעיל: Commercial / Logistics · מערכת/פרויקט: W8000 Cargo Drone · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Showcases rapid scaling in autonomous heavy-lift aviation technology for contested or remote logistical supply lines.",
+      "he": "מציג הרחבה מהירה בטכנולוגיית תעופה להרמת מטען כבד אוטונומי עבור קווי אספקה לוגיסטיים מרוחקים או מעורערים."
+     },
+     "israel": {
+      "en": "Demonstrates global progress in autonomous heavy logistics relevant to future contested supply chain concepts.",
+      "he": "מפגין התקדמות עולמית בלוגיסטיקה כבדה אוטונומית הרלוונטית לתפיסות שרשרת אספקה עתידיות במחלוקת."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000"
+      }
+     ],
+     "geo": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "W8000 Cargo Drone",
+       "name_he": "כטב״מ מטען W8000",
+       "manufacturer": "Air White Whale",
+       "country": "China",
+       "category_en": "Heavy Cargo Uncrewed Aircraft",
+       "category_he": "כלי טיס בלתי מאויש למטען כבד",
+       "specs_en": "קיבולת מטען: 8,000 ק״ג; מערכות בקרת טיסה אוטונומיות לחלוטין."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/w8000-cargo.jpg",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Air White Whale",
+     "photo_credit_he": "תמונה: אייר ווייט ווייל",
+     "photo_caption_en": "W8000 heavy uncrewed transport aircraft.",
+     "photo_caption_he": "מטוס התובלה הבלתי מאויש הכבד W8000.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-01-0800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYbmw-fXMAAN-hZ.jpg",
+     "outlet": "X / IDF",
+     "caption_en": "IDF operations near the Gaza Strip.",
+     "caption_he": "פעילות צה״ל בסמוך לרצועת עזה.",
+     "credit_en": "Photo: IDF Spokesperson",
+     "credit_he": "תמונה: דובר צה״ל",
+     "local_src": "img/2026-12-01-0800/A1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYbks9lXwAA-GCp.jpg",
+     "outlet": "X / Osinttechnical",
+     "caption_en": "Fuel queues in Russian cities following refinery strikes.",
+     "caption_he": "תורי דלק בערים ברוסיה בעקבות פגיעה בבתי זיקוק.",
+     "credit_en": "Photo: Local Media via X",
+     "credit_he": "תמונה: תקשורת מקומית דרך X",
+     "local_src": "img/2026-12-01-0800/C1.jpg"
+    }
+   }
+  },
   "2026-12-01-0700": {
    "date": "2026-12-01",
    "slot": "0700",
