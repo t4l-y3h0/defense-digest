@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1300",
+ "updated_at": "2026-12-01-1400",
  "dates": [
+  "2026-12-01-1400",
   "2026-12-01-1300",
   "2026-12-01-1200",
   "2026-12-01-1130",
@@ -302,6 +303,311 @@
   }
  ],
  "digests": {
+  "2026-12-01-1400": {
+   "date": "2026-12-01",
+   "slot": "1400",
+   "wstart": "2026-12-01T11:03:00Z",
+   "wend": "2026-12-01T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukrainian forces strike Russian Iskander production facility and destroy MiG-31 fighter.",
+      "Leonardo unveils first M-346 jet trainer for Italy's Frecce Tricolori aerobatic team.",
+      "Spanish Army evaluates new wheeled bridge-laying prototype from Indra."
+     ],
+     "he": [
+      "כוחות אוקראינה תקפו מתקן ייצור רוסי לטילי איסכנדר והשמידו מטוס קרב מסוג מיג-31.",
+      "לאונרדו חשפה את מטוס האימון M-346 הראשון עבור צוות האווירובטיקה האיטלקי 'פרצ'ה טריקולורי'.",
+      "צבא ספרד בוחן אב-טיפוס חדש של גשר נייד מתוצרת חברת אינדרה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "Ukrainian Forces Strike Russian Iskander Missile Plant and Airfield",
+      "he": "כוחות אוקראינה תקפו מפעל טילים רוסי ושדה תעופה"
+     },
+     "s": {
+      "en": "Ukrainian defense forces conducted a long-range strike on the Morozov Plant and Khotilovo airfield. The operation resulted in the destruction of a MiG-31 fighter jet.",
+      "he": "כוחות ההגנה של אוקראינה ביצעו תקיפה ארוכת טווח על מפעל מורוזוב ושדה התעופה חוטיליובו. המבצע הוביל להשמדת מטוס קרב מסוג מיג-31."
+     },
+     "what": {
+      "en": "On the night of December 1, 2026, Ukrainian forces targeted the Morozov Plant in Leningrad Oblast, which produces components for Iskander-M missiles. Simultaneously, a strike on the Khotilovo airfield in Tver Oblast destroyed a Russian MiG-31 fighter jet.",
+      "he": "בליל ה-1 בדצמבר 2026, כוחות אוקראינה תקפו את מפעל מורוזוב במחוז לנינגרד, המייצר רכיבים לטילי איסכנדר-M. במקביל, תקיפה על שדה התעופה חוטיליובו במחוז טבר הובילה להשמדת מטוס קרב רוסי מסוג מיג-31."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Strategic Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "item: Strategic Strike · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "מערכת/פרויקט: Strategic Strike · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The strike degrades Russia's ability to manufacture precision-guided ballistic missiles and reduces its regional air superiority capabilities.",
+      "he": "התקיפה פוגעת ביכולת הייצור של רוסיה לטילים בליסטיים מונחים ומפחיתה את יכולות העליונות האווירית האזורית שלה."
+     },
+     "israel": {
+      "en": "Highlights the ongoing global reliance on long-range precision strike capabilities in modern high-intensity conflicts.",
+      "he": "מדגיש את ההסתמכות העולמית המתמשכת על יכולות תקיפה מדויקות לטווח רחוק בעימותים מודרניים בעצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190432-ukrainian-forces-strike-russian-factory-producing-iskander-warheads-and-mig31-fighter-jet.html"
+      }
+     ],
+     "geo": {
+      "lat": 59.93,
+      "lng": 30.33,
+      "label_en": "Leningrad Oblast, Russia",
+      "label_he": "מחוז לנינגרד, רוסיה"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796125566-633.jpg",
+     "systems": [
+      {
+       "id": "sys-2026-12-01-1400__c1",
+       "name_en": "Strategic Strike",
+       "name_he": "Strategic Strike (תקיפה אסטרטגית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Strategic Strike · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "מערכת/פרויקט: Strategic Strike · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Trainer Aircraft",
+     "typeHe": "מטוס אימון",
+     "h": {
+      "en": "Leonardo Rolls Out First M-346 for Frecce Tricolori",
+      "he": "לאונרדו חשפה את ה-M-346 הראשון עבור צוות ה'פרצ'ה טריקולורי'"
+     },
+     "s": {
+      "en": "Leonardo has unveiled the first M-346 jet trainer configured for the Italian Air Force's aerobatic display team. This marks a significant milestone in the fleet renewal program.",
+      "he": "חברת לאונרדו חשפה את מטוס האימון M-346 הראשון בתצורה המותאמת לצוות האווירובטי של חיל האוויר האיטלקי. זהו ציון דרך משמעותי בתוכנית חידוש הצי."
+     },
+     "what": {
+      "en": "The aircraft, designated M-346 PAN, is the first of 15 units destined to replace the aging fleet of the Frecce Tricolori. The conversion involves specific avionics and performance configurations for aerobatic maneuvers.",
+      "he": "המטוס, המכונה M-346 PAN, הוא הראשון מתוך 15 יחידות המיועדות להחליף את הצי המיושן של ה'פרצ'ה טריקולורי'. ההסבה כוללת תצורות אוויוניקה וביצועים ספציפיות עבור תמרונים אווירובטיים."
+     },
+     "figs": {
+      "seller": "Leonardo",
+      "buyer": "Italian Air Force",
+      "item": "M-346 PAN",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Leonardo · רוכש/מפעיל: Italian Air Force · מערכת/פרויקט: M-346 PAN · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Modernizing the aerobatic fleet ensures the continued operational training and public representation capabilities of the Italian Air Force.",
+      "he": "מודרניזציה של צי האווירובטיקה מבטיחה את המשך יכולות האימון המבצעי והייצוג הציבורי של חיל האוויר האיטלקי."
+     },
+     "israel": {
+      "en": "The M-346 platform is based on the Alenia Aermacchi M-346 Master, which shares significant design heritage with the Lavi trainer used by the Israeli Air Force.",
+      "he": "פלטפורמת ה-M-346 מבוססת על ה-M-346 Master של אלניה אארמאקי, החולק מורשת תכנונית משמעותית עם מטוס ה'לביא' המשמש את חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "AviationWeek",
+       "u": "https://aviationweek.com/defense/light-attack-advanced-training/leonardo-unveils-first-m-346-italys-aerobatic-team"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYcz5HrXkAAbhPb.jpg",
+     "photo_outlet": "AviationWeek",
+     "photo_credit_en": "Photo: Leonardo via AviationWeek",
+     "photo_credit_he": "תמונה: לאונרדו דרך AviationWeek",
+     "photo_caption_en": "First M-346 PAN for the Italian Air Force aerobatic team.",
+     "photo_caption_he": "מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה של חיל האוויר האיטלקי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 42.0251,
+      "lng": 12.4743,
+      "label_en": "Italy (Rome / Leonardo)",
+      "label_he": "איטליה (רומא / לאונרדו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-01-1400__b1",
+       "name_en": "M-346 PAN",
+       "name_he": "M-346 PAN (מטוס אימון)",
+       "manufacturer": "Leonardo",
+       "country": "IT",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Leonardo · buyer: Italian Air Force · item: M-346 PAN · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "יצרן/ספק: Leonardo · רוכש/מפעיל: Italian Air Force · מערכת/פרויקט: M-346 PAN · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "ES",
+     "countryHe": "ספרד",
+     "type": "Engineering Vehicle",
+     "typeHe": "רכב הנדסי",
+     "h": {
+      "en": "Indra Demonstrates Wheeled Bridge-Laying Prototype to Spanish Army",
+      "he": "אינדרה הציגה אב-טיפוס של גשר נייד לצבא ספרד"
+     },
+     "s": {
+      "en": "Spanish defense firm Indra has demonstrated a new wheeled bridge-laying vehicle prototype. The company is contracted to deliver 32 such systems between 2027 and 2030.",
+      "he": "חברת הביטחון הספרדית אינדרה הציגה אב-טיפוס חדש של רכב גשר נייד. החברה חתומה על חוזה לאספקת 32 מערכות כאלו בין השנים 2027 ל-2030."
+     },
+     "what": {
+      "en": "The demonstration showcased the mobility and deployment speed of the new wheeled platform. The contract includes 32 bridge-laying vehicles, 32 support vehicles, and 64 bridges.",
+      "he": "ההדגמה הציגה את הניידות ומהירות הפריסה של הפלטפורמה הגלגלית החדשה. החוזה כולל 32 רכבי הנחת גשרים, 32 רכבי תמיכה ו-64 גשרים."
+     },
+     "figs": {
+      "seller": "Indra",
+      "buyer": "Spanish Army",
+      "item": "Wheeled Bridge-Laying System",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Indra · buyer: Spanish Army · item: Wheeled Bridge-Laying System · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Indra · רוכש/מפעיל: Spanish Army · מערכת/פרויקט: Wheeled Bridge-Laying System · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances the Spanish Army's rapid maneuverability and logistical support capabilities in diverse terrain.",
+      "he": "משפר את יכולות התמרון המהיר והתמיכה הלוגיסטית של צבא ספרד בשטחים מגוונים."
+     },
+     "israel": {
+      "en": "Reflects the global trend of upgrading heavy engineering support vehicles for modern mechanized infantry units.",
+      "he": "משקף את המגמה העולמית של שדרוג רכבי תמיכה הנדסיים כבדים עבור יחידות חי״ר ממוכנות מודרניות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/indra-demonstrates-wheeled-bridge-laying-prototype-to-spanish-army-officials/"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Indras-bridge-laying-prototype-deploys-26-metre-span-in-test-for-Spanish-Army.jpeg",
+     "geo": {
+      "lat": 32.0043,
+      "lng": 34.9855,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-01-1400__d1",
+       "name_en": "Wheeled Bridge-Laying System",
+       "name_he": "Wheeled Bridge-Laying System (רכב הנדסי)",
+       "manufacturer": "Indra",
+       "country": "ES",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Indra · buyer: Spanish Army · item: Wheeled Bridge-Laying System · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+       "specs_he": "יצרן/ספק: Indra · רוכש/מפעיל: Spanish Army · מערכת/פרויקט: Wheeled Bridge-Laying System · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Russian response to the Morozov Plant strike.",
+     "Track progress of the M-346 PAN fleet integration in Italy.",
+     "Follow Spanish Army procurement of bridge-laying systems.",
+     "Observe potential regional tensions following the Libya-related naval developments."
+    ],
+    "he": [
+     "מעקב אחר התגובה הרוסית לתקיפת מפעל מורוזוב.",
+     "מעקב אחר התקדמות שילוב צי ה-M-346 PAN באיטליה.",
+     "מעקב אחר רכש מערכות הנחת הגשרים של צבא ספרד.",
+     "מעקב אחר מתיחות אזורית פוטנציאלית בעקבות ההתפתחויות הימיות הקשורות ללוב."
+    ]
+   },
+   "edition_key": "2026-12-01-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796125566-633.jpg",
+     "outlet": "static.ukrinform.com",
+     "caption_en": "Ukrainian Forces Strike Russian Iskander Missile Plant and Airfield",
+     "caption_he": "כוחות אוקראינה תקפו מפעל טילים רוסי ושדה תעופה",
+     "credit_en": "Photo via static.ukrinform.com",
+     "credit_he": "תמונה דרך static.ukrinform.com",
+     "local_src": "img/2026-12-01-1400/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYcz5HrXkAAbhPb.jpg",
+     "outlet": "AviationWeek",
+     "caption_en": "First M-346 PAN for the Italian Air Force aerobatic team.",
+     "caption_he": "מטוס ה-M-346 PAN הראשון עבור צוות האווירובטיקה של חיל האוויר האיטלקי.",
+     "credit_en": "Photo: Leonardo via AviationWeek",
+     "credit_he": "תמונה: לאונרדו דרך AviationWeek",
+     "local_src": "img/2026-12-01-1400/B1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Indras-bridge-laying-prototype-deploys-26-metre-span-in-test-for-Spanish-Army.jpeg",
+     "outlet": "defence-industry.eu",
+     "caption_en": "Indra Demonstrates Wheeled Bridge-Laying Prototype to Spanish Army",
+     "caption_he": "אינדרה הציגה אב-טיפוס של גשר נייד לצבא ספרד",
+     "credit_en": "Photo via defence-industry.eu",
+     "credit_he": "תמונה דרך defence-industry.eu",
+     "local_src": "img/2026-12-01-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-01-1300": {
    "date": "2026-12-01",
    "slot": "1300",
