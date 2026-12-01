@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1900",
+ "updated_at": "2026-12-01-2200",
  "dates": [
+  "2026-12-01-2200",
   "2026-12-01-1900",
   "2026-12-01-1800",
   "2026-12-01-1700",
@@ -309,6 +310,594 @@
   }
  ],
  "digests": {
+  "2026-12-01-2200": {
+   "date": "2026-12-01",
+   "slot": "2200",
+   "wstart": "2026-12-01T16:26:00Z",
+   "wend": "2026-12-01T17:26:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "General Atomics executes second Collaborative Combat Aircraft live-fire test, marking another milestone for autonomous drone wingmen.",
+      "Sikorsky lands a USD 1.8 billion contract to build 25 specialized MH-60R/CG helicopters for the U.S. Coast Guard.",
+      "Czech Republic submits a non-binding application for over USD 2.5 billion in EU SAFE loans to fund major defense modernization projects."
+     ],
+     "he": [
+      "ג'נרל אטומיקס מבצעת ניסוי ירי חי שני לכטב״ם הלוויין (CCA), המהווה אבן דרך נוספת עבור פלטפורמות תקיפה אוטונומיות.",
+      "סיקורסקי זוכה בחוזה בהיקף של 1.8 מיליארד דולר לייצור 25 מסוקי MH-60R/CG ייעודיים עבור משמר החופים של ארה״ב.",
+      "הרפובליקה הצ'כית הגישה בקשה לא מחייבת להלוואות בגובה למעלה מ-2.5 מיליארד דולר במסגרת תוכנית האיחוד האירופי למימון פרויקטים ביטחוניים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "General Atomics Drone Wingman Conducts First Live-Fire Shot",
+      "he": "כטב״ם הלוויין של ג'נרל אטומיקס מבצע ניסוי ירי חי ראשון"
+     },
+     "s": {
+      "en": "General Atomics has successfully completed a live-fire weapons test with its Collaborative Combat Aircraft drone wingman. This marks the second successful missile firing for the U.S. Air Force CCA program.",
+      "he": "חברת ג'נרל אטומיקס השלימה בהצלחה ניסוי ירי חי באמצעות כטב״ם הלוויין שלה מסוג Collaborative Combat Aircraft. זהו ניסוי השיגור המוצלח השני במסגרת תוכנית כטב״מי הלוויין של חיל האוויר האמריקאי."
+     },
+     "what": {
+      "en": "General Atomics' entry in the Collaborative Combat Aircraft (CCA) program has successfully conducted its first live-fire test, following Anduril's YFQ-44A Fury which achieved the same milestone in July. The test demonstrates the rapid maturation of autonomous drone wingmen capabilities designed to operate alongside crewed fighter aircraft in contested airspace.",
+      "he": "הכטב״ם של ג'נרל אטומיקס במסגרת תוכנית כטב״מי הלוויין (CCA) ביצע בהצלחה ניסוי ירי חי, בעקבות הישג דומה של ה-YFQ-44A Fury מבית אנדוריל ביולי. הניסוי מדגים את ההבשלה המהירה של יכולות כטב״מי תמיכה אוטונומיים שנועדו לפעול לצד מטוסי קרב מאוישים במרחב אווירי עוין."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "U.S. Air Force",
+      "item": "CCA Live-Fire Test",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics · buyer: U.S. Air Force · item: CCA Live-Fire Test · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: CCA Live-Fire Test · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "This successful live-fire test validates the operational viability of autonomous wingmen, providing the U.S. military with scalable air combat mass and offensive firepower.",
+      "he": "ניסוי הירי החي המוצלח מאמת את ההיתכנות המבצעית של כטב״מי לוויין אוטונומיים, ומעניק לצבא ארה״ב יכולת תקיפה ועוצמהוירית בהיקפים נרחבים."
+     },
+     "israel": {
+      "en": "As the Israel Air Force evaluates advanced autonomous teaming concepts and collaborative combat aircraft for future multi-domain operations, U.S. CCA milestones provide crucial operational reference data.",
+      "he": "בעוד חיל האוויר הישראלי מעריך קונספטים מתקדמים של שיתוף פעולה בין כלים מאוישים ולא-מאוישים לפעולות רב-ממדיות עתידיות, אבני הדרך של ה-CCA האמריקאי מספקות נתוני ייחוס מבצעיים קריטיים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/"
+      }
+     ],
+     "geo": {
+      "lat": 32.79,
+      "lng": -117.15,
+      "label_en": "San Diego, California, USA",
+      "label_he": "סן דייגו, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Collaborative Combat Aircraft",
+       "name_he": "כטב״ם לוויין קרבי (CCA)",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "Uncrewed Combat Aerial Vehicle",
+       "category_he": "כלי טיס בלתי מאויש קרבי",
+       "specs_en": "Autonomous wingman platform equipped with internal weapons bay and advanced sensor integration.",
+       "specs_he": "פלטפורמת כטב״ם לוויין אוטונומית המצוידת בתא חימוש פנימי ובשילוב חיישנים מתקדמים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/12/placeholder.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: General Atomics",
+     "photo_credit_he": "תמונה: ג'נרל אטומיקס",
+     "photo_caption_en": "General Atomics CCA drone prototype during flight testing.",
+     "photo_caption_he": "אבטיפוס כטב״ם ה-CCA של ג'נרל אטומיקס במהלך טיסת ניסוי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Helicopter Procurement",
+     "typeHe": "רכש מסוקים",
+     "h": {
+      "en": "Lockheed Martin Sikorsky Lands USD 1.8 Billion Contract for U.S. Coast Guard Helicopters",
+      "he": "לוקהיד מרטין סיקורסקי זוכה בחוזה בסך 1.8 מיליארד דולר למסוקי משמר החופים של ארה״ב"
+     },
+     "s": {
+      "en": "The U.S. Navy has awarded Sikorsky a USD 1.8 billion contract to develop and build 25 MH-60R/CG helicopters for the Coast Guard. Deliveries are scheduled through September 2032.",
+      "he": "הצי האמריקאי העניק לסיקורסקי חוזה בסך 1.8 מיליארד דולר לפיתוח ובנייה של 25 מסוקי MH-60R/CG עבור משמר החופים. האספקה מתוכננת עד ספטמבר 2032."
+     },
+     "what": {
+      "en": "Lockheed Martin's Sikorsky division has secured a USD 1.8 billion contract from the U.S. Navy to produce 25 specialized MH-60R/CG Seahawk derivative helicopters for the U.S. Coast Guard. The new fleet will feature dual hoists, extreme-weather hover capabilities, and extended range to replace aging MH-65 Dolphins.",
+      "he": "חטיבת סיקורסקי של לוקהיד מרטין זכתה בחוזה בשווי 1.8 מיליארד דולר מהצי האמריקאי לייצור 25 מסוקי סיהוק נגזרים מסוג MH-60R/CG עבור משמר החופים האמריקאי. הצי החדש יכלול מנופים כפולים, יכולת ריחוף בתנאי מזג אוויר קיצוניים וטווח מוגדל כדי להחליף את מסוקי ה-MH-65 דולפין המיושנים."
+     },
+     "figs": {
+      "seller": "Sikorsky / Lockheed Martin",
+      "buyer": "U.S. Coast Guard",
+      "item": "MH-60R/CG Helicopters",
+      "val": "USD 1.8B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sikorsky / Lockheed Martin · buyer: U.S. Coast Guard · item: MH-60R/CG Helicopters · val: USD 1.8B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sikorsky / Lockheed Martin · רוכש/מפעיל: U.S. Coast Guard · מערכת/פרויקט: MH-60R/CG Helicopters · היקף: USD 1.8B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "This major acquisition modernizes the Coast Guard's rotary-wing fleet, enhancing maritime interdiction, search and rescue, and homeland security operations.",
+      "he": "רכש מרכזי זה מודרניזציה של צי המסוקים של משמר החופים, ומשפר את יכולות האכיפה הימית, החיפוש וההצלה ומבצעי ביטחון המולדת."
+     },
+     "israel": {
+      "en": "Israel operates advanced naval and utility helicopter variants, maintaining deep technical commonality with U.S. maritime rotary-wing developments.",
+      "he": "ישראל מפעילה גרסאות מתקדמות של מסוקי סיוע וימיים, תוך שמירה על זיקה טכנולוגית עמוקה לפיתוחים ימיים ורוטוריים של ארה״ב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martins-sikorsky-lands-1-8-billion-contract-for-25-u-s-coast-guard-helicopters"
+      }
+     ],
+     "geo": {
+      "lat": 41.18,
+      "lng": -73.13,
+      "label_en": "Stratford, Connecticut, USA",
+      "label_he": "סטרטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R/CG Seahawk",
+       "name_he": "MH-60R/CG סיהוק",
+       "manufacturer": "Sikorsky / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Maritime Multi-Mission Helicopter",
+       "category_he": "מסוק ימי רב-משימתי",
+       "specs_en": "Dual hoists, advanced avionics, extreme-weather hover, anti-surface and search-and-rescue configuration.",
+       "specs_he": "מנופים כפולים, אוויוניקה מתקדמת, ריחוף במזג אוויר קיצוני ותצורת חיפוש, הצלה ולחמה ימית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/placeholder.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Sikorsky",
+     "photo_credit_he": "תמונה: סיקורסקי",
+     "photo_caption_en": "MH-60R/CG helicopter illustration for the U.S. Coast Guard.",
+     "photo_caption_he": "איור של מסוק MH-60R/CG עבור משמר החופים האמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Maritime Autonomy",
+     "typeHe": "אוטונומיה ימית",
+     "h": {
+      "en": "Saab Bolsters Maritime Autonomy with Mythos AI Acquisition",
+      "he": "סאב מחזקת את האוטונומיה הימית באמצעות רכישת חברת Mythos AI"
+     },
+     "s": {
+      "en": "Swedish defense prime Saab has completed its acquisition of U.S. maritime autonomy specialist Mythos AI to expand its uncrewed surface capabilities.",
+      "he": "ענקית הביטחון השוודית סאב השלימה את רכישת חברת האוטונומיה הימית האמריקאית Mythos AI במטרה להרחיב את יכולות הכלים הימיים הבלתי מאוישים שלה."
+     },
+     "what": {
+      "en": "Swedish defense and security company Saab has completed the acquisition of U.S.-based maritime autonomy specialist Mythos AI for an undisclosed sum. The purchase integrates advanced software and AI algorithms for uncrewed surface vessels (USVs), enhancing Saab's global portfolio in autonomous navigation and mine countermeasures.",
+      "he": "חברת הביטחון והביטחון השוודית סאב השלימה את רכישת חברת האוטונומיה הימית האמריקאית Mythos AI תמורת סכום שלא פורסם. הרכישה משלבת תוכנה מתקדמת ואלגוריתמים של בינה מלאכותית לכלי שיט בלתי מאוישים (USVs), ובכך משפרת את פורטפוליו המוצרים הגלובלי של סאב בניווט אוטונומי ואמצעים נגד מוקשים ימיים."
+     },
+     "figs": {
+      "seller": "Mythos AI Owners",
+      "buyer": "Saab",
+      "item": "Mythos AI Acquisition",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Mythos AI Owners · buyer: Saab · item: Mythos AI Acquisition · val: Undisclosed · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Mythos AI Owners · רוכש/מפעיל: Saab · מערכת/פרויקט: Mythos AI Acquisition · היקף: Undisclosed · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Integrating autonomous navigation software strengthens Saab's competitiveness in unmanned naval systems, addressing growing global demand for robotic maritime operations.",
+      "he": "שילוב תוכנת ניווט אוטונומית מחזק את כוח התחרותיות של סאב במערכות ימיות בלתי מאוישות, ומענה לדרישה העולמית הגוברת למבצעים ימיים רובוטיים."
+     },
+     "israel": {
+      "en": "As the Israeli Navy expands its autonomous fleet and USV deployment for regional security, international advances in marine autonomy software remain of high strategic interest.",
+      "he": "בעוד הצי הישראלי מרחיב את הצי האוטונומי ופריסת כלי השיט הבלתי מאוישים לביטחון אזורי, ההתקדמות הבינלאומית בתוכנות אוטונומיה ימית נותרת בעלת עניין אסטרטגי רב."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/saab-mythos-ai-acquisition/"
+      }
+     ],
+     "geo": {
+      "lat": 58.41,
+      "lng": 15.62,
+      "label_en": "Linkoping, Sweden",
+      "label_he": "לינשופינג, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "Mythos AI USV Autonomy Suite",
+       "name_en_he": "חבילת אוטונומיה לכלים בלתי מאוישים של Mythos AI",
+       "manufacturer": "Mythos AI / Saab",
+       "country": "USA / Sweden",
+       "category_en": "Maritime Autonomous Navigation Software",
+       "category_he": "תוכנת ניווט ימי אוטונומי",
+       "specs_en": "AI-driven obstacle avoidance, autonomous piloting software, and hydrographic survey integration.",
+       "specs_he": "מערכת מבוססת בינה מלאכותית למניעת מכשולים, תוכנת ניווט אוטונומית ושילוב סקר הידרוגרפי."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/2026/12/placeholder.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Saab",
+     "photo_credit_he": "תמונה: סאב",
+     "photo_caption_en": "Saab and autonomous maritime technology operations.",
+     "photo_caption_he": "פעילות טכנולוגיה ימית אוטונומית של סאב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NO",
+     "countryHe": "נורווגיה",
+     "type": "C-UAS",
+     "typeHe": "הגנה רחפנים",
+     "h": {
+      "en": "Nordic Air Defence Unveils K200 Autonomous Drone Interceptor",
+      "he": "נורדיק אייר דיפנס חושפת את המיירט האוטונומי לכטב״מים K200"
+     },
+     "s": {
+      "en": "Nordic Air Defence has introduced the K200 autonomous drone interceptor, engineered to counter high-speed turbojet-powered one-way attack drones.",
+      "he": "חברת נורדיק אייר דיפנס הציגה את מיירט הרחפנים האוטונומי K200, המתוכנן להתמודד עם כטב״מי תקיפה חד-כיווניים מונעי מנוע טורבו-סילון מהירים."
+     },
+     "what": {
+      "en": "Responding to the proliferation of high-speed jet-powered loitering munitions in modern conflicts, Nordic Air Defence has unveiled the K200 autonomous drone interceptor. Featuring higher speed and extended range compared to propeller-driven interceptors, the K200 targets fast one-way attack drones.",
+      "he": "בתגובה לתפוצת החימוש המשוטט המונע במנועי סילון מהירים בסכסוכים מודרניים, חברת נורדיק אייר דיפנס חשפה את מיירט הכטב״מים האוטונומי K200. ה-K200, הכולל מהירות גבוהה וטווח מוגדל בהשוואה למיירטים מונעי מדחף, מיועד ליירוט כטב״מי תקיפה מהירים."
+     },
+     "figs": {
+      "seller": "Nordic Air Defence",
+      "buyer": "European Militaries",
+      "item": "K200 Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Nordic Air Defence · buyer: European Militaries · item: K200 Interceptor · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Nordic Air Defence · רוכש/מפעיל: European Militaries · מערכת/פרויקט: K200 Interceptor · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Turbojet one-way attack drones present a severe challenge to slow air defenses, making high-speed autonomous interceptors like the K200 critical for point defense.",
+      "he": "כטב״מי תקיפה חד-כיווניים מונעי סילון מציבים אתגר קשה בפני מערכות הגנה איטיות, מה שהופך מיירטים אוטונומיים מהירים כמו ה-K200 לחיוניים להגנה נקודתית."
+     },
+     "israel": {
+      "en": "Israel's multi-layered air defense architecture continuously integrates advanced high-speed interceptor concepts to defeat evolving jet-powered UAV threats.",
+      "he": "ארכיטקטורת ההגנה האווירית רב-שכבתית של ישראל משלבת ללא הרף קונספטים מתקדמים של מיירטים מהירים כדי להתגבר על איומי כטב״מי סילון מתפתחים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/higher-speed-greater-range-nordic-air-defence-unveils-its-k200-autonomous-drone-interceptor"
+      }
+     ],
+     "geo": {
+      "lat": 59.91,
+      "lng": 10.75,
+      "label_en": "Oslo, Norway",
+      "label_he": "אוסלו, נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "K200 Interceptor",
+       "name_he": "מיירט K200",
+       "manufacturer": "Nordic Air Defence",
+       "country": "Norway",
+       "category_en": "Turbojet Autonomous C-UAS Interceptor",
+       "category_he": "מיירט C-UAS אוטונומי מונע טורבו-סילון",
+       "specs_en": "Turbojet propulsion, high-speed interception profile, autonomous terminal guidance.",
+       "specs_en_he": "הנעת טורבו-סילון, פרופיל יירוט במהירות גבוהה, הנחיה סופית אוטונומית."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/placeholder.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Nordic Air Defence",
+     "photo_credit_he": "תמונה: נורדיק אייר דיפנס",
+     "photo_caption_en": "K200 interceptor model on display.",
+     "photo_caption_he": "דגם מיירט ה-K200 בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "F-35 Production",
+     "typeHe": "ייצור F-35",
+     "h": {
+      "en": "Rheinmetall Completes First German-Built F-35A Center Fuselage at Weeze Plant",
+      "he": "רייןמטאל משלימה את גוף המרכז הראשון של מטוס F-35A תוצרת גרמניה במפעל בוזה"
+     },
+     "s": {
+      "en": "Rheinmetall has finished manufacturing its very first F-35A center fuselage section at its high-tech facility in Weeze, Germany.",
+      "he": "רייןמטאל סיימה לייצר את חטיבת מרכז הגוף הראשונה אי פעם למטוס F-35A במתקן הטכנולוגי המתקדם שלה בוזה, גרמניה."
+     },
+     "what": {
+      "en": "Rheinmetall has achieved a major milestone by completing the assembly of the first F-35A Lightning II center fuselage at its newly established production plant in Weeze, Germany. The facility is part of a broader industrial initiative to localize critical aerospace manufacturing for European F-35 operators.",
+      "he": "רייןמטאל השיגה אבן דרך משמעותית עם השלמת הרכבת מרכז הגוף הראשון של מטוס F-35A Lightning II במפעל הייצור החדש שהוקם בוזה, גרמניה. המתקן הוא חלק מיוזמה תעשייתית רחבה יותר ל本地זציה של ייצור תעופה קריטי עבור מפעילות F-35 באירופה."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Lockheed Martin / Global F-35 Program",
+      "item": "F-35A Center Fuselage",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: Lockheed Martin / Global F-35 Program · item: F-35A Center Fuselage · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Lockheed Martin / Global F-35 Program · מערכת/פרויקט: F-35A Center Fuselage · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Establishing domestic German production lines for F-35 structural components enhances supply chain resilience and fulfills offset and industrial participation requirements.",
+      "he": "הקמת קווי ייצור מקומיים בגרמניה לרכיבים מבניים של F-35 מחזקת את חוסן ששרשרת האספקה וממלאת דרישות השתתפות תעשייתית וקיזוז."
+     },
+     "israel": {
+      "en": "Israel's Adir (F-35I) fleet relies on global component manufacturing networks coordinated through prime contractors and international industrial partners.",
+      "he": "צי האדיר (F-35I) של ישראל נסמך על רשתות ייצור רכיבים גלובליות המתואמות באמצעות קבלנים ראשיים ושותפים תעשייתיים בינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/rheinmetall-germany-f35-fuselage/"
+      }
+     ],
+     "geo": {
+      "lat": 51.58,
+      "lng": 6.21,
+      "label_en": "Weeze, Germany",
+      "label_he": "ווזה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_en_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Stealth Multi-Role Combat Aircraft",
+       "category_he": "מטוס קרב רב-משימתי חמקן",
+       "specs_en": "Low-observable stealth airframe, advanced sensor fusion, supersonic performance.",
+       "specs_en_he": "שלדת חמקן בעלת חתימה נמוכה, היתוך חיישנים מתקדם, ביצועים על-קוליים."
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/2026/12/placeholder.jpg",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: רייןמטאל",
+     "photo_caption_en": "Rheinmetall F-35A center fuselage assembly line in Weeze.",
+     "photo_caption_he": "קו הרכבת מרכז הגוף של F-35A במפעל רייןמטאל בוזה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה מוקדמת מוטסת",
+     "h": {
+      "en": "Australia Completes E-7A Wedgetail Upgrades Under Project AIR5077",
+      "he": "אוסטרליה משלימה את שדרוגי מטוס ה-E-7A ודגטייל במסגרת פרויקט AIR5077"
+     },
+     "s": {
+      "en": "The Royal Australian Air Force has achieved Final Operational Capability for Project AIR5077, modernizing its entire E-7A Wedgetail AEW&C fleet.",
+      "he": "חיל האוויר המלכותי של אוסטרליה השיג כשירות מבצעית סופית עבור פרויקט AIR5077, המעודכן את כל צי מטוסי ההתרעה והבקרה המוטסים מסוג E-7A ודגטייל."
+     },
+     "what": {
+      "en": "The Royal Australian Air Force (RAAF) has announced Final Operational Capability (FOC) for Project AIR5077. The milestone marks the successful completion of a comprehensive modernization program for the E-7A Wedgetail Airborne Early Warning and Control (AEW&C) fleet, upgrading mission systems, radar processing, and defensive suites.",
+      "he": "חיל האוויר המלכותי האוסטרלי (RAAF) הכריז על השגת כשירות מבצעית סופית (FOC) במסגרת פרויקט AIR5077. אבן הדרך מציינת את השלמתה המוצלחת של תוכנית מודרניזציה מקיפה לצי מטוסי ההתרעה והשליטה המוטסים (AEW&C) מסוג E-7A ודגטייל, הכוללת שדרוג מערכות משימה, עיבוד מכ״ם וחבילות הגנה."
+     },
+     "figs": {
+      "seller": "Boeing / RAAF",
+      "buyer": "Australia MoD",
+      "item": "E-7A Wedgetail Upgrade",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing / RAAF · buyer: Australia MoD · item: E-7A Wedgetail Upgrade · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing / RAAF · רוכש/מפעיל: Australia MoD · מערכת/פרויקט: E-7A Wedgetail Upgrade · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "E-7A upgrades ensure superior battle management and air situational awareness, reinforcing interoperability with U.S. and allied air forces in the Indo-Pacific.",
+      "he": "שדרוגי ה-E-7A מבטיחים ניהול קרב עליון ומודעות מרחבית אווירית, תוך חיזוק תאימות הדדית עם חילות האוויר של ארה״ב ובעלות בריתה באינדו-פסיפיק."
+     },
+     "israel": {
+      "en": "Israel's air defense and C4ISR architecture relies heavily on advanced airborne early warning platforms for real-time situational awareness.",
+      "he": "ארכיטקטורת ההגנה האווירית ומערכות ה-C4ISR של ישראל נסמכות במידה רבה על פלטפורמות התרעה מוקדמת מוטסות מתקדמות למודעות מצבית בזמן אמת."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/australia-e-71-wedgetail-upgrade/"
+      }
+     ],
+     "geo": {
+      "lat": -35.28,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "E-7A Wedgetail",
+       "name_en_he": "E-7A ודגטייל",
+       "manufacturer": "Boeing",
+       "country": "USA / Australia",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התרעה ובקרה מוטס (AEW&C)",
+       "specs_en": "MESA multi-role electronically scanned array radar, advanced C2 workstations, tactical data links.",
+       "specs_en_he": "מכ״ם מערך סריקה אלקטרוני רב-משימתי מסוג MESA, עמדות פיקוד ושליטה מתקדמות, קשרי נתונים טקטיים."
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/2026/12/placeholder.jpg",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: RAAF",
+     "photo_credit_he": "תמונה: חיל האוויר האוסטרלי",
+     "photo_caption_en": "RAAF E-7A Wedgetail in flight.",
+     "photo_caption_he": "מטוס E-7A ודגטייל של חיל האוויר האוסטרלי בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CZ",
+     "countryHe": "צ'כיה",
+     "type": "Defense Financing",
+     "typeHe": "מימון ביטחוני",
+     "h": {
+      "en": "Czech Republic Seeks USD 2.53 Billion in EU SAFE Loans for Defense Projects",
+      "he": "הרפובליקה הצ'כית מבקשת 2.53 מיליארד דולר בהלוואות אירופאיות לפרויקטים ביטחוניים"
+     },
+     "s": {
+      "en": "The Czech Ministry of Defence has submitted a non-binding application for over EUR 2.32 billion in financing under the EU SAFE loan program.",
+      "he": "משרד ההגנה הצ'כי הגיש בקשה לא מחייבת למימון בסך למעלה מ-2.32 מיליארד אירו במסגרת תוכנית הלוואות ה-SAFE של האיחוד האירופאי."
+     },
+     "what": {
+      "en": "The Czech Ministry of Defence has applied for more than EUR 2.32 billion (USD 2.53 billion) in financing under the second round of the European Union's Security Action for Europe (SAFE) loan initiative. The funds will be allocated to accelerate national military modernization, procurement, and defense infrastructure projects.",
+      "he": "משרד ההגנה הצ'כי הגיש בקשה ליותר מ-2.32 מיליארד אירו (2.53 מיליארד דולר) במימון במסגרת הסיבוב השני של יוזמת ההלוואות Security Action for Europe (SAFE) של האיחוד האירופאי. הכספים יוקצו להאצת מודרניזציה צבאית לאומית, רכש ופרויקטים של תשתית ביטחונית."
+     },
+     "figs": {
+      "seller": "European Union",
+      "buyer": "Czech Ministry of Defence",
+      "item": "SAFE Defense Loan",
+      "val": "USD 2.53B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: European Union · buyer: Czech Ministry of Defence · item: SAFE Defense Loan · val: USD 2.53B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: European Union · רוכש/מפעיל: Czech Ministry of Defence · מערכת/פרויקט: SAFE Defense Loan · היקף: USD 2.53B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "EU financial instruments such as SAFE enable Central European states to rapidly expand defense budgets and modernize legacy inventories without straining national fiscal caps.",
+      "he": "מכשירים פיננסיים של האיחוד האירופאי כגון SAFE מאפשרים למדינות מרכז אירופה להרחיב במהירות תקציבי ביטחון ולרענן מלאים ישנים מבלי להכביד על תקרות פיסקאליות לאומיות."
+     },
+     "israel": {
+      "en": "European nations upgrading their militaries through centralized financing frequently procure advanced defense electronics, radar, and weapon systems from international partners.",
+      "he": "מדינות אירופאיות המדיינות את צבאותיהן באמצעות מימון מרוכז רוכשות לעיתים קרובות אלקטרוניקה ביטחונית מתקדמת, מכ״מים ומערכות נשק משותפים בינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/czech-republic-eu-safe-loan/"
+      }
+     ],
+     "geo": {
+      "lat": 50.07,
+      "lng": 14.43,
+      "label_en": "Prague, Czech Republic",
+      "label_he": "פראג, צ'כיה"
+     },
+     "systems": [
+      {
+       "name_en": "National Defense Modernization Framework",
+       "name_en_he": "מסגרת מודרניזציה להגנה לאומית",
+       "manufacturer": "Various European & Allied Primes",
+       "country": "Czech Republic / EU",
+       "category_en": "Military Acquisition Financing",
+       "category_he": "מימון רכש צבאי",
+       "specs_en": "Comprehensive credit facility for heavy armor, artillery, and air defense procurement.",
+       "specs_en_he": "מסגרת אשראי מקיפה לרכש שריון כבד, ארטילריה והגנה אווירית."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/2026/12/placeholder.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Czech MoD",
+     "photo_credit_he": "תמונה: משרד ההגנה הצ'כי",
+     "photo_caption_en": "Czech military forces participating in modernization exercises.",
+     "photo_caption_he": "כוחות צבא צ'כיה משתתפים בתרגילי מודרניזציה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany C1, A3; Norway A2; Australia B2; Turkey D2; Czech Republic C2."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה C1, A3; נורווגיה A2; אוסטרליה B2; טורקיה D2; צ'כיה C2."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further Collaborative Combat Aircraft live-fire test results across competing industry contractors.",
+     "Track implementation milestones and delivery schedules for the newly contracted U.S. Coast Guard MH-60R/CG helicopters.",
+     "Observe European defense supply chain consolidation and private equity acquisitions of tier-1 manufacturers.",
+     "Follow developments in EU SAFE loan approvals and defense funding disbursements across Central and Eastern Europe."
+    ],
+    "he": [
+     "מעקב אחר תוצאות ניסוי ירי חי נוספות של כטב״מי לוויין קרביים (CCA) בקרב קבלנים מתחרים.",
+     "מעקב אחר אבני דרך ביישום ולוחות זמנים לאספקת מסוקי ה-MH-60R/CG החדשים של משמר החופים האמריקאי.",
+     "בחינת מיזוגים בשרשרת האספקה הביטחונית באירופה ורכישות פרייבט אקוויטי של יצרני דרג ראשון (Tier-1).",
+     "מעקב אחר התפתחויות באישור הלוואות ה-SAFE של האיחוד האירופאי והעברת תקציבי ביטחון במרכז ומזרח אירופה."
+    ]
+   },
+   "edition_key": "2026-12-01-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-1900": {
    "date": "2026-12-01",
    "slot": "1900",
