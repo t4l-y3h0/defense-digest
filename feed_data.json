@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-evening",
+ "updated_at": "2026-12-02-0000",
  "dates": [
+  "2026-12-02-0000",
   "2026-12-01-2300",
   "2026-12-01-2200",
   "2026-12-01-2100",
@@ -311,6 +312,231 @@
   }
  ],
  "digests": {
+  "2026-12-02-0000": {
+   "date": "2026-12-02",
+   "slot": "0000",
+   "wstart": "2026-12-01T21:03:00Z",
+   "wend": "2026-12-01T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukrainian President Orders Escalation of Long-Range Strikes Against Russian Targets",
+      "U.S. Forces Respond to Unauthorized Drone Activity at RAF Lakenheath"
+     ],
+     "he": [
+      "נשיא אוקראינה מורה על הסלמה בתקיפות לטווח רחוק נגד יעדים רוסים",
+      "כוחות ארה״ב מגיבים לפעילות כטב״מים לא מורשית ב-RAF Lakenheath"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukrainian President Orders Escalation of Long-Range Strikes Against Russian Targets",
+      "he": "נשיא אוקראינה מורה על הסלמה בתקיפות לטווח רחוק נגד יעדים רוסים"
+     },
+     "s": {
+      "en": "Ukrainian leadership has formally commanded intensified retaliatory long-range strikes following severe missile attacks. The directive leverages domestic strike capabilities and recent tactical adjustments.",
+      "he": "הנהגת אוקראינה הורה רשמית על הגברת תקיפות התגובה לטווח רחוק בעקבות מתקפות טילים קשות. ההנחיה מתבססת על יכולות תקיפה מקומיות והתאמות טקטיות אחרונות."
+     },
+     "what": {
+      "en": "President Volodymyr Zelensky issued a direct order to escalate military strikes against strategic Russian targets. The command comes amid ongoing air battles and strategic pressures on energy and logistics nodes.",
+      "he": "הנשיא וולודימיר זלנסקי פרסם פקודה ישירה להסלים את התקיפות הצבאיות נגד יעדים רוסיים אסטרטגיים. הפקודה ניתנת על רקע קרבות אוויר מתמשכים ולחצים אסטרטגיים על מוקדי אנרגיה ולוגיסטיקה."
+     },
+     "figs": {
+      "seller": "Ukraine",
+      "buyer": "Russia",
+      "item": "Retaliatory Deep Strikes",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: Ukraine · buyer: Russia · item: Retaliatory Deep Strikes · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Ukraine · רוכש/מפעיל: Russia · מערכת/פרויקט: Retaliatory Deep Strikes · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Reflects a shift in Ukraine's operational tempo aimed at imposing economic and infrastructural costs on Russian forces.",
+      "he": "משקף שינוי בקצב המבצעי של אוקראינה שמטרתו להטיל עלויות כלכליות ותשתיתיות על הכוחות הרוסיים."
+     },
+     "israel": {
+      "en": "Demonstrates modern large-scale drone and missile exchange dynamics relevant to multi-tiered air defense architectures.",
+      "he": "ממחיש דינמיקה מודרנית של חילופי כטב״מים וטילים בהיקף רחב, הרלוונטית לארכיטectורות הגנה אווירית רב-שכבתיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190647-zelensky-orders-escalation-of-strikes-against-russia.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-Range Strike Drones",
+       "name_he": "כטב״מים לתקיפה ארוכת טווח",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Loitering Munition / UAV",
+       "category_he": "חימוש משוטט / כטב״ם",
+       "specs_en": "Extended range, autonomous navigation payload.",
+       "specs_he": "טווח מורחב, מטען ייעודי לניווט אוטונומי."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_02/thumb_files/630_360_1770979718-570.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Ukrainian President Volodymyr Zelensky.",
+     "photo_caption_he": "נשיא אוקראינה וולודימיר זלנסקי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד רחפנים",
+     "h": {
+      "en": "U.S. Forces Respond to Unauthorized Drone Activity at RAF Lakenheath",
+      "he": "כוחות ארה״ב מגיבים לפעילות כטב״מים לא מורשית ב-RAF Lakenheath"
+     },
+     "s": {
+      "en": "Security personnel at RAF Lakenheath countered unauthorized drone incursions. The incident underscores growing security challenges at critical allied airbases.",
+      "he": "אנשי אבטחה ב-RAF Lakenheath התמודדו עם חדירות כטב״מים לא מורשית. האירוע מדגיש את אתגרי האבטחה הגוברים בבסיסי אוויר בעלי חשיבות בעלת ברית."
+     },
+     "what": {
+      "en": "U.S. Air Force Security Forces active at RAF Lakenheath responded to multiple unauthorized drone sightings over the installation, prompting heightened perimeter security protocols.",
+      "he": "כוחות אבטחה של חיל האוויר האמריקאי הפעילים ב-RAF Lakenheath הגיבו למספר תצפיות כטב״מים לא מורשות מעל המתקן, מה שהוביל להחמרת פרוטוקולים באבטחת ההיקף."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "USAF",
+      "item": "Base Security Response",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "buyer: USAF · item: Base Security Response · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "רוכש/מפעיל: USAF · מערכת/פרויקט: Base Security Response · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Highlights the persistent vulnerability of military installations to low-cost commercial drone intrusion.",
+      "he": "מדגיש את הפגיעות המתמשכת של מתקנים צבאיים לחדירת כטב״מים מסחריים זולים."
+     },
+     "israel": {
+      "en": "Reinforces the critical requirement for persistent short-range C-UAS layers around high-value military assets.",
+      "he": "מחזק את הדרישה הקריטית لشכבות הגנה עקביות נגד כטב״מים בטווח קצר סביב נכסים צבאיים בעלי ערך רב."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/"
+      }
+     ],
+     "geo": {
+      "lat": 52.4,
+      "lng": 0.56,
+      "label_en": "RAF Lakenheath, UK",
+      "label_he": "בסיס RAF Lakenheath, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "C-UAS Base Defense Suite",
+       "name_he": "מערכת הגנה בסיסית נגד כטב״מים",
+       "manufacturer": "Various",
+       "country": "USA",
+       "category_en": "Counter-Unmanned Aerial System",
+       "category_he": "מערכת לחימה נגד כטב״מים",
+       "specs_en": "Electro-optical tracking and electronic countermeasures.",
+       "specs_en_he": "מעקב אלקטרו-אופטי ואמצעי לוחמה אלקטרונית."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg?w=999",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: דיפנס ניוז",
+     "photo_caption_en": "Representative image of base security operations.",
+     "photo_caption_he": "תצוגה מייצגת של פעולות אבטחת בסיסים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-02-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_02/thumb_files/630_360_1770979718-570.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian President Volodymyr Zelensky.",
+     "caption_he": "נשיא אוקראינה וולודימיר זלנסקי.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian President Volodymyr Zelensky",
+     "context_reason": "The image features the Ukrainian President, who is the central figure issuing the directive described in the story headline and summary.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-02-0000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg?w=999",
+     "outlet": "Defense News",
+     "caption_en": "Representative image of base security operations.",
+     "caption_he": "תצוגה מייצגת של פעולות אבטחת בסיסים.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "u.s. airmen assigned to the 48th aircraft maintenance squadron conduct hot-pit refueling operations on f-35a lightning ii aircraft at raf lakenheath, england, sept. 16, 2026. (senior airman sierra casteel/u.s. air force)",
+     "context_reason": "Article photo matched keywords: the, lakenheath, raf",
+     "dimensions": "999x640",
+     "local_src": "img/2026-12-02-0000/A2.jpg"
+    }
+   }
+  },
   "2026-12-01-2300": {
    "date": "2026-12-01",
    "slot": "2300",
