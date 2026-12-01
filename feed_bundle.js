@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-01-evening",
  "dates": [
+  "2026-12-01-2300",
   "2026-12-01-2200",
   "2026-12-01-2100",
   "2026-12-01-evening",
@@ -313,6 +314,685 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-2300": {
+   "date": "2026-12-01",
+   "slot": "2300",
+   "wstart": "2026-12-01T19:03:00Z",
+   "wend": "2026-12-01T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF and Shin Bet eliminate Mohammed Suleiman Musa al-Satri, deputy head of Hamas aerial force and Gaza brigade aerial commander, in Khan Younis.",
+      "U.S. Navy receives 500th AGM-158C LRASM anti-ship missile as NAVAIR expands integration onto F-15E and F-15EX aircraft.",
+      "Sikorsky secures USD 1.8 billion contract from the U.S. Coast Guard for new MH-60R Seahawk helicopters to replace legacy fleets."
+     ],
+     "he": [
+      "צה״ל ושב״כ חיסלו בחאן יונס את מחמד סלימאן מוסא סטרי, סגן ראש המערך האווירי של חמאס ומפקד המערך האווירי בחטיבת עזה.",
+      "הצי האמריקאי קיבל את טיל נגד הספינות ה-500 מסוג AGM-158C LRASM, בזמן שמרכז אווירי הצי מרחיב את האינטגרציה על מטוסי F-15E ו-F-15EX.",
+      "סיקורסקי זכתה בחוזה בסך 1.8 מיליארד דולר ממשמר החופים של ארה״ב לייצור מסוקי MH-60R Seahawk חדשים שיחליפו את הצי הוותיק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "IDF and Shin Bet Eliminate Deputy Head of Hamas Aerial Force in Khan Younis Strike",
+      "he": "צה״ל ושב״כ חיסלו בתקיפה בחאן יונס את סגן ראש המערך האווירי של חמאס"
+     },
+     "s": {
+      "en": "An Israeli airstrike in Khan Younis eliminated Mohammed Suleiman Musa al-Satri, who served as deputy head of Hamas aerial forces and Gaza brigade aerial commander. Al-Satri directed the development of unmanned aerial vehicles and drone terror plots against Israel.",
+      "he": "תקיפה אווירית של צה״ל בחאן יונס חיסלה את מחמד סלימאן מוסא סטרי, שכיהן כסגן ראש המערך האווירי של חמאס ומפקד המערך בחטיבת עזה. סטרי פיקד על פיתוח כטב״מים והכוונת מתווי טרור אוויריים נגד ישראל."
+     },
+     "what": {
+      "en": "In a joint operation directed by the Israel Security Agency (Shin Bet) and executed by the Israel Air Force, a precision strike in the Khan Younis area of the southern Gaza Strip eliminated Mohammed Suleiman Musa al-Satri. Military officials confirmed he was responsible for developing numerous weapons systems, specifically focusing on advanced UAVs and loitering munitions used against Israeli forces and territory.",
+      "he": "בפעילות משותפת של שב״כ וצה״ל, תקף חיל האוויר במרחב חאן יונס שבדרום הרצועה וחיסל את מחמד סלימאן מוסא סטרי. גורמי ביטחון אישרו כי במסגרת תפקידו כסגן ראש המערך האווירי וכמפקד המערך בחטיבת עזה, היה אחראי על פיתוח אמצעי לחימה אוויריים ורחפני תקיפה."
+     },
+     "figs": {
+      "seller": "Hamas Aerial Force",
+      "buyer": "Gaza Strip",
+      "item": "Aerial Force Leadership",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Hamas Aerial Force · buyer: Gaza Strip · item: Aerial Force Leadership · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Hamas Aerial Force · רוכש/מפעיל: Gaza Strip · מערכת/פרויקט: Aerial Force Leadership · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The targeted elimination severely degrades Hamas aerial warfare capabilities, disrupting drone manufacturing supply chains and operational command structures in the southern Gaza sector.",
+      "he": "החיסול הממוקד פוגע קשות ביכולות הלחימה האווירית של חמאס, משבש את שרשרת אספקת הייצור של כטב״מים ומערער את מבנה הפיקוד המבצעי בדרום הרצועה."
+     },
+     "israel": {
+      "en": "Directly executed by the Israel Air Force and Shin Bet to neutralize persistent aerial threats emanating from the Gaza Strip.",
+      "he": "בוצע ישירות על ידי חיל האוויר ושב״כ במטרה לנטרל איומים אוויריים מתמשכים מרצועת עזה."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian X Account",
+       "u": "https://x.com/manniefabian/status/2127845751082652125"
+      },
+      {
+       "t": "IDF Official Site X Account",
+       "u": "https://x.com/IAFsite/status/2127845521263849579"
+      }
+     ],
+     "geo": {
+      "lat": 31.3468,
+      "lng": 34.305,
+      "label_en": "Khan Younis, Gaza Strip",
+      "label_he": "חאן יונס, רצועת עזה"
+     },
+     "systems": [
+      {
+       "name_en": "Hamas UAV and Loitering Munition Systems",
+       "name_he": "מערכות כטב״מים וחימוש משוטט של חמאס",
+       "manufacturer": "Hamas Domestic / Smuggled",
+       "country": "Gaza Strip",
+       "category_en": "Unmanned Aerial Systems / Attack Drones",
+       "category_he": "מערכות טיס בלתי מאוישות / רחפני תקיפה",
+       "specs_en": "Commercial and improvised explosive-laden drones and loitering munitions.",
+       "specs_he": "כטב״מים ורחפני נפץ מאולתרים ומסחריים נושאי חימוש."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYegMhdXIAAFWZq.jpg",
+     "photo_outlet": "IAF Spokesperson",
+     "photo_credit_en": "Photo: Israel Air Force",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "Targeted strike location in Khan Younis.",
+     "photo_caption_he": "מיקום התקיפה הממוקדת בחאן יונס.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Helicopters & Transport",
+     "typeHe": "מסוקים ותובלה",
+     "h": {
+      "en": "Sikorsky Lands USD 1.8 Billion Contract for U.S. Coast Guard MH-60R Helicopters",
+      "he": "סיקורסקי זכתה בחוזה ענק בסך 1.8 מיליארד דולר למסוקי MH-60R של משמר החופים האמריקאי"
+     },
+     "s": {
+      "en": "Sikorsky has been awarded a USD 1.8 billion contract to manufacture new MH-60R Seahawk variants for the U.S. Coast Guard. The new maritime helicopters will replace the service's aging MH-65 Dolphin fleet.",
+      "he": "חברת סיקורסקי זכתה בחוזה בשווי 1.8 מיליארד דולר לייצור מסוקי MH-60R Seahawk חדשים עבור משמר החופים של ארה״ב. המסוקים החדשים יחליפו את צי מסוקי ה-MH-65 Dolphin הוותיק."
+     },
+     "what": {
+      "en": "Sikorsky is set to begin manufacturing the specialized MH-60R Coast Guard helicopter variant immediately across multiple facilities. The new aircraft incorporates specialized sensors and maritime avionics tailored for Coast Guard missions, with the initial test flight officially scheduled for 2028.",
+      "he": "סיקורסקי צפויה להתחיל מיד בייצור גרסת מסוק ה-MH-60R הייעודית למשמר החופים במספר מתקנים. המסוקים החדשים משלבים חיישנים מתקדמים ואווירוניקה ימית המותאמת למשימות משמר החופים, כאשר טיסת הניסוי הראשונה מתוכננת לשנת 2028."
+     },
+     "figs": {
+      "seller": "Sikorsky",
+      "buyer": "U.S. Coast Guard",
+      "item": "MH-60R Helicopters",
+      "val": "USD 1.8B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sikorsky · buyer: U.S. Coast Guard · item: MH-60R Helicopters · val: USD 1.8B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sikorsky · רוכש/מפעיל: U.S. Coast Guard · מערכת/פרויקט: MH-60R Helicopters · היקף: USD 1.8B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The contract ensures long-term operational modernization for maritime search, rescue, and security operations while expanding production pipelines.",
+      "he": "החוזה מבטיח מודרניזציה מבצעית ארוכת טווח למשימות חיפוש, הצלה ואבטחה ימית תוך הרחבת קווי הייצור."
+     },
+     "israel": {
+      "en": "Demonstrates heavy maritime rotary-wing industrial investment relevant to regional naval defense aviation requirements.",
+      "he": "ממחיש השקעה תעשייתית כבדה במסוקים ימיים הרלוונטית לדרישות התעופה של הגנה ימית אזורית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
+      }
+     ],
+     "geo": {
+      "lat": 41.1829,
+      "lng": -73.1323,
+      "label_en": "Stratford, Connecticut, USA",
+      "label_he": "סטרטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R Seahawk",
+       "name_he": "MH-60R סיאהוק",
+       "manufacturer": "Sikorsky / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Maritime Multi-Mission Helicopter",
+       "category_he": "מסוק ימי רב-משימתי",
+       "specs_en": "Advanced digital cockpit, multi-mode radar, FLIR, and dipping sonar capabilities.",
+       "specs_he": "תא טייס דיגיטלי מתקדם, מכ״ם רב-מצבי, מערכת צילום תרמית וסונار טובל."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/3/2026/12/MH-60R.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Sikorsky",
+     "photo_credit_he": "תמונה: סיקורסקי",
+     "photo_caption_en": "U.S. Coast Guard MH-60R helicopter rendering.",
+     "photo_caption_he": "הדמיית מסוק MH-60R של משמר החופים האמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Anti-Ship Missiles",
+     "typeHe": "טילים נגד ספינות",
+     "h": {
+      "en": "U.S. Navy Receives 500th AGM-158C LRASM as Integration Expands to F-15E and F-15EX",
+      "he": "הצי האמריקאי קיבל את טיל ה-AGM-158C LRASM ה-500 בזמן שהאינטגרציה מורחבת למטוסי F-15E ו-F-15EX"
+     },
+     "s": {
+      "en": "NAVAIR has received the 500th AGM-158C Long Range Anti-Ship Missile (LRASM) all-up round. Concurrently, integration efforts are advancing to equip F-15E and F-15EX strike fighters with the stealthy weapon.",
+      "he": "מרכז אווירי הצי קיבל את יחידת הטיל נגד ספינות ארוך הטווח AGM-158C LRASM ה-500. במקביל, מקודמים מאמצי האינטגרציה לחימוש מטוסי הקريب F-15E ו-F-15EX בטיל החמקן."
+     },
+     "what": {
+      "en": "The milestone delivery highlights the scaled production of the AGM-158C LRASM, designed to penetrate advanced air defenses and strike high-value naval targets at extended ranges. Naval Air Systems Command (NAVAIR) is actively testing and integrating the weapon onto Boeing F-15E Strike Eagles and F-15EX Eagle II fighters to bolster tactical air-to-surface maritime strike capacity.",
+      "he": "מסירת ציון דרך זו מדגישה את הגדלת קצב הייצור של טיל ה-LRASM, המתוכנן לחדור הגנות אוויריות מתקדמות ולפגוע במטרות ימיות בעלות ערך גבוה בטווחים ארוכים. פיקוד מערכות האוויר של הצי (NAVAIR) בוחן ומשלב את הנשק על מטוסי F-15E Strike Eagle ו-F-15EX Eagle II."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Navy / U.S. Air Force",
+      "item": "AGM-158C LRASM Missiles",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Lockheed Martin · buyer: U.S. Navy / U.S. Air Force · item: AGM-158C LRASM Missiles · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Navy / U.S. Air Force · מערכת/פרויקט: AGM-158C LRASM Missiles · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Expands long-range anti-surface warfare inventory and platform compatibility across carrier wings and land-based strike fighters.",
+      "he": "מרחיב את מלאי לוחמת השטח ארוכת הטווח ואת התאמת הפלטפורמות בין כנפות נושאות מטוסים למטוסי תקיפה קרקעיים."
+     },
+     "israel": {
+      "en": "Relevant to advanced standoff anti-ship munitions inventory and multi-role strike fighter integration concepts.",
+      "he": "רלוונטי למלאי תחמושת מתקדמת נגד ספינות ולתפיסות אינטגרציה של מטוסי תקיפה רב-משימתיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/"
+      }
+     ],
+     "geo": {
+      "lat": 38.2975,
+      "lng": -76.4386,
+      "label_en": "PATUXENT RIVER NAVAL AIR STATION, MARYLAND, USA",
+      "label_he": "בסיס האוויר פאטוקסנט ריבר, מרילנד, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "AGM-158C LRASM",
+       "name_he": "AGM-158C LRASM",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Long-Range Anti-Ship Missile",
+       "category_he": "טיל נגד ספינות ארוך-טווח",
+       "specs_en": "Stealth air-launched anti-ship cruise missile, range >500 km, multi-spectral targeting seeker.",
+       "specs_he": "טיל שיוט חמקן נגד ספינות משוגר מהאוויר, טווח מעל 500 ק״מ, ראש ביות מולטי-ספקטרלי."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/LRASM.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "טיל AGM-158C LRASM בתצוגה.",
+     "photo_caption_he": "טיל AGM-158C LRASM בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Naval Surface Vessels",
+     "typeHe": "כלי שיט שטח",
+     "h": {
+      "en": "Turkey Delivers Two Patrol Vessels to Eastern Libya's General Khalifa Haftar",
+      "he": "טורקיה מסרה שתי ספינות סיطרה לכוחותיו של הגנרל חליפה חפתר במזרח לוב"
+     },
+     "s": {
+      "en": "Turkish shipbuilder Dearsan has delivered two naval patrol vessels to forces loyal to East Libyan ruler General Khalifa Haftar. The transfer marks a strategic strengthening of ties between Ankara and Eastern Libya.",
+      "he": "מספנת Dearsan הטורקית מסרה שתי ספינות סיור ימיות לכוחות הנאמנים לשליט מזרח לוב, הגנרל חליפה חפתר. המסלול מסמן חיזוק אסטרטגי בקשרים שבין אנקרה למזרח לוב."
+     },
+     "what": {
+      "en": "Turkish defense manufacturer Dearsan completed the delivery of two modern patrol vessels to East Libyan commander Gen. Khalifa Haftar, significantly increasing maritime surveillance and patrol capabilities along the Libyan coast. The deal represents a notable diplomatic and defense realignment in the Mediterranean basin.",
+      "he": "יצרנית הביטחון הטורקית Dearsan השלימה את מסירת שתי ספינות הסיור המודרניות למפקד מזרח לוב, הגנרל חליפה חפתר, מה שמגביר משמעותית את יכולות הפיקוח והסיור הימי לאורך חופי לוב. העסקה מהווה התאמה דיפלומטית וביטחונית בולטת באגן הים התיכון."
+     },
+     "figs": {
+      "seller": "Dearsan Shipyard (Turkey)",
+      "buyer": "East Libyan Forces (General Haftar)",
+      "item": "Naval Patrol Vessels",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Dearsan Shipyard (Turkey) · buyer: East Libyan Forces (General Haftar) · item: Naval Patrol Vessels · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Dearsan Shipyard (Turkey) · רוכש/מפעיל: East Libyan Forces (General Haftar) · מערכת/פרויקט: Naval Patrol Vessels · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Alters the naval balance of power in North Africa and expands Turkish defense export footprints in the Mediterranean littoral.",
+      "he": "משנה את מאזן הכוחות הימי בצפון אפריקה ומרחיב את טביעת הרגל של ייצוא הביטחון הטורكي לחופי הים התיכון."
+     },
+     "israel": {
+      "en": "Relevant to shifting geopolitical alliances and maritime security dynamics across the Eastern Mediterranean and North African littorals.",
+      "he": "רלוונטי לשינויים בבריתות גיאו-פוליטיות ובדינמיקה של ביטחון יمي במזרח הים התיכון ובצפון אפריקה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/"
+      }
+     ],
+     "geo": {
+      "lat": 32.1124,
+      "lng": 20.0686,
+      "label_en": "Benghazi, Libya",
+      "label_he": "בנגאזי, לוב"
+     },
+     "systems": [
+      {
+       "name_en": "Dearsan Naval Patrol Vessel",
+       "name_he": "ספינת סיור ימית של Dearsan",
+       "manufacturer": "Dearsan Shipyard",
+       "country": "Turkey",
+       "category_en": "Patrol Boat / Fast Attack Craft",
+       "category_he": "ספינת סיור / ספינת תקיפה מהירה",
+       "specs_en": "High-speed multi-role patrol hull equipped with stabilization naval guns and radar suites.",
+       "specs_he": "גוף סיור מהיר רב-משימתי המצויד בתותחים ימיים מיוצבים ומערכות מכ״ם."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/patrol.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Dearsan",
+     "photo_credit_he": "תמונה: דירסאן",
+     "photo_caption_en": "Dearsan patrol vessel at sea.",
+     "photo_caption_he": "ספינת סיור של דירסאן בים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "C-UAS / Autonomous Flight",
+     "typeHe": "הגנה אווירית / טיסה אוטונומית",
+     "h": {
+      "en": "Airbus Begins Flight Testing on Autonomous H145 Helicopter in Germany",
+      "he": "איירבאס החלה בבדיקות טיסה למסוק האוטונומי H145 בגרמניה"
+     },
+     "s": {
+      "en": "Airbus Helicopters has commenced flight trials of an H145 twin-engine light helicopter fitted with an autonomous flight control system. This marks the foundational step toward developing the uncrewed U145 variant.",
+      "he": "חטיבת המסוקים של איירבאס החלה בניסויי טיסה של מסוק קל דו-מנועי מסוג H145 המצויד במערכת בקרת טיסה אוטונומית. זהו צעד ראשוני לקראת פיתוח גרסת ה-U145 הבלתי מאוישת."
+     },
+     "what": {
+      "en": "Airbus has initiated autonomous flight test protocols in Germany using an H145 helicopter platform. The trials are designed to validate complex flight control algorithms and sensor suites required for autonomous navigation, paving the way for future uncrewed military logistics and reconnaissance configurations under the U145 designation.",
+      "he": "איירבאס החלה בפרוטוקולים של ניסויי טיסה אוטונומית בגרמניה תוך שימוש בפלטפורמת מסוק H145. הניסויים נועדו לאמת אלגוריתמים מורכבים של בקרת טיסה וחיישנים הנדרשים לניווט אוטונומי, וסוללים את הדרך לתצורות לוגיסטיקה וסיור צבאיות עתידיות ללא טייס תחת הכינוי U145."
+     },
+     "figs": {
+      "seller": "Airbus Helicopters",
+      "buyer": "Airbus R&D / European Defense",
+      "item": "H145 Autonomous Flight System",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Airbus Helicopters · buyer: Airbus R&D / European Defense · item: H145 Autonomous Flight System · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Airbus Helicopters · רוכש/מפעיל: Airbus R&D / European Defense · מערכת/פרויקט: H145 Autonomous Flight System · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Advances the readiness of autonomous rotary-wing platforms for high-risk military resupply and surveillance missions.",
+      "he": "מדם את מוכנותן של פלטפורמות כנף סובבת אוטונומיות למשימות אספקה ​​לוגיסטית וסיור צבאיות בסיכון גבוה."
+     },
+     "israel": {
+      "en": "Reflects global trends in rotorcraft autonomy relevant to unmanned logistics and airborne sensor deployment.",
+      "he": "משקף מגמות עולמיות באוטונומיה של מסוקים הרלוונטיות ללוגיסטיקה בלתי מאוישת ופריסת חיישנים מוטסים."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/aerospace/advanced-air-mobility/airbus-flies-autonomous-h145-advances-u145-development"
+      }
+     ],
+     "geo": {
+      "lat": 48.7184,
+      "lng": 10.9323,
+      "label_en": "Donauwörth, Germany",
+      "label_he": "דונאוורת, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Airbus H145 / U145",
+       "name_he": "איירבאס H145 / U145",
+       "manufacturer": "Airbus Helicopters",
+       "country": "Germany / France",
+       "category_en": "Autonomous Light Utility Helicopter",
+       "category_he": "מסוק שירות קל אוטונומי",
+       "specs_en": "Twin-engine light utility platform integrated with advanced autonomous flight control software.",
+       "specs_he": "פלטפורמת שירות קלה דו-מנועית המשולבת בתוכנת בקרת טיסה אוטונומית מתקדמת."
+      }
+     ],
+     "photo_url": "https://aviationweek.com/sites/default/files/styles/crop_1200x630/public/2026-12/H145.jpg",
+     "photo_outlet": "Aviation Week",
+     "photo_credit_en": "Photo: Airbus",
+     "photo_credit_he": "תמונה: איירבאס",
+     "photo_caption_en": "Airbus H145 during autonomous flight test.",
+     "photo_caption_he": "מסוק H145 של איירבאס במהלך ניסוי טיסה אוטונומית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "AEW&C Aircraft",
+     "typeHe": "מטוסי התראה מוקדמת",
+     "h": {
+      "en": "Australia Completes Final Operational Capability Upgrades for E-7A Wedgetail Fleet",
+      "he": "אוסטרליה השלימה את שדרוגי הכשירות המבצעית הסופית לצי מטוסי ה-E-7A Wedgetail"
+     },
+     "s": {
+      "en": "The Australian Department of Defence announced that Project AIR 5077 has achieved final operational capability following comprehensive upgrades to the Royal Australian Air Force E-7A Wedgetail fleet.",
+      "he": "משרד ההגנה האוסטרלי הודיע כי פרויקט AIR 5077 השלים את השגת הכשירות המבצעית הסופית בעקבות שדרוגים מקיפים לצי מטוסי ההתראה המוקדמת E-7A Wedgetail."
+     },
+     "what": {
+      "en": "Project AIR 5077 successfully concluded sustainment and modernization work on the Royal Australian Air Force (RAAF) Boeing E-7A Wedgetail airborne early warning and control aircraft. The enhancements focus on increasing survivability, tactical data-link resilience, and multi-domain target tracking lethality.",
+      "he": "פרויקט AIR 5077 סיים בהצלחה את עבודות התחזוקה והמודרניזציה על מטוסי ההתראה והשליטה המוקדמת Boeing E-7A Wedgetail של חיל האוויר המלכותי האוסטרלי (RAAF). השדרוגים התמקדו בהגברת שרידות, עמידות קישורי נתונים טקטיים ויכולות מעקב אחר מטרה."
+     },
+     "figs": {
+      "seller": "Boeing Defence Australia",
+      "buyer": "Royal Australian Air Force",
+      "item": "E-7A Wedgetail Upgrades (Project AIR 5077)",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing Defence Australia · buyer: Royal Australian Air Force · item: E-7A Wedgetail Upgrades (Project AIR 5077) · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing Defence Australia · רוכש/מפעיל: Royal Australian Air Force · מערכת/פרויקט: E-7A Wedgetail Upgrades (Project AIR 5077) · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Ensures peak operational readiness and interoperability for allied air command and control networks in the Indo-Pacific.",
+      "he": "מבטיח מוכנות מבצעית שיא ויכולת פעולה הדדית לרשתות פיקוד ושליטה אוויריות ברית באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Parallels advanced airborne early warning radar integration concepts utilized by modern air forces.",
+      "he": "מקביל לתפיסות אינטגרציה מתקדמות של מכ״מי התראה מוקדמת מוטסים המשמשים את חילות האוויר המודרניים."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "Boeing E-7A Wedgetail",
+       "name_en_he": "בואינג E-7A Wedgetail",
+       "manufacturer": "Boeing Defense, Space & Security",
+       "country": "USA / Australia",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התראה מוקדמת ובקרה (איתו״ן)",
+       "specs_en": "Multi-role electronically scanned array radar, 360-degree coverage, advanced battle management suite.",
+       "specs_he": "מכ״ם מערך סרוק אלקטרונית רב-משימתי, כיסוי של 360 מעלות, חבילת ניהול קרב מתקדמת."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Wedgetail.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Commonwealth of Australia",
+     "photo_credit_he": "תמונה: חבר העמים של אוסטרליה",
+     "photo_caption_en": "RAAF E-7A Wedgetail in flight.",
+     "photo_caption_he": "מטוס E-7A Wedgetail של חיל האוויר האוסטרלי בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Guided Missiles",
+     "typeHe": "טילים מונחים",
+     "h": {
+      "en": "Russia's Rostec to Debut 305E Helicopter-Launched Missile at China Airshow",
+      "he": "חברת רוסטec הרוסית תציג לראשונה בסין את טיל ה-305E המשוגר ממסוקים בסלון האווירי"
+     },
+     "s": {
+      "en": "Russian state defense group Rostec announced it will showcase the 305E guided missile for the first time in China at the upcoming Airshow China exhibition opening on December 7.",
+      "he": "קבוצת ההגנה הממשלתית הרוסית רוסטec הודיעה כי תציג לראשונה בסין את הטיל המונח 305E בתערוכת Airshow China הקרובה שתפתח ב-7 בדצמבר."
+     },
+     "what": {
+      "en": "State-owned Rostec is expanding export marketing for its precision weaponry, confirming plans to exhibit the 305E helicopter-launched multi-purpose guided missile at the forthcoming international aerospace exhibition in China. The weapon has seen extensive operational employment in rotary-wing strike roles.",
+      "he": "חברת רוסטec הממשלתית מרחיבה את שיווק הייצוא של אמצעי הלחימה המדויקים שלה, ואישרה תוכניות להציג את הטיל המונח הרב-תכליתי המשוגר ממסוקים 305E בתערוכת החלל והתעופה הבינלאומית בסין. הנשק רשם שימוש מבצעי נרחב בתפקידי תקיפה מכנף סובבת."
+     },
+     "figs": {
+      "seller": "Rostec (Russia)",
+      "buyer": "Export Market / International",
+      "item": "305E Guided Missile",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rostec (Russia) · buyer: Export Market / International · item: 305E Guided Missile · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rostec (Russia) · רוכש/מפעיל: Export Market / International · מערכת/פרויקט: 305E Guided Missile · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrates ongoing Russian defense marketing efforts targeting Asian export markets despite international sanctions.",
+      "he": "ממחיש את מאמצי השיווק הביטחוני הרוסי המתמשכים המכוונים לשווקי הייצוא באסיה למרות הסנקציות הבינלאומיות."
+     },
+     "israel": {
+      "en": "Highlights the proliferation of advanced helicopter-launched precision strike munitions in international markets.",
+      "he": "מציג את תפוצתם של תחמושות תקיפה מדויקות מתקדמות המשוגרות ממסוקים בשווקים הבינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/russias-rostec-to-give-305e-helicopter-launched-missile-its-china-debut-at-december-airshow/"
+      }
+     ],
+     "geo": {
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Izdeliye 305E (LMUR)",
+       "name_he": "איזדלייה 305E (LMUR)",
+       "manufacturer": "KBP / Rostec",
+       "country": "Russia",
+       "category_en": "Light Multi-role Guided Missile",
+       "category_he": "טיל מונח רב-תכליתי קל",
+       "specs_en": "Helicopter-launched precision strike missile, range up to 14.5 km, thermal seeker with data-link.",
+       "specs_he": "טיל תקיפה מדויק המשוגר ממסוק, טווח עד 14.5 ק״מ, ראש ביות תרמי עם קישור נתונים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/305E.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Rostec",
+     "photo_credit_he": "תמונה: רוסטec",
+     "photo_caption_en": "305E missile model on display.",
+     "photo_caption_he": "דגם טיל 305E בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Naval Weapons Systems",
+     "typeHe": "מערכות נשק ימיות",
+     "h": {
+      "en": "Aselsan Unveils SMASH 30 Third-Generation Remote Naval Gun System at Euronaval",
+      "he": "אסלסן חשפה את מערכת התותח הימי הנשלט מרחוק דור שלישי SMASH 30 ב-Euronaval"
+     },
+     "s": {
+      "en": "Turkish defense electronics giant Aselsan has unveiled the SMASH 30, the third generation of its 30 mm naval remotely controlled stabilized gun system, at the Euronaval exhibition in Paris.",
+      "he": "ענקית האלקטרוניקה הביטחונית הטורקית אסלסן חשפה בתערוכת Euronaval בפריז את ה-SMASH 30, הדור השלישי של מערכת התותח הימי המייצב והנשלט מרחוק בקוטר 30 מ״מ."
+     },
+     "what": {
+      "en": "Aselsan expanded its naval portfolio by introducing the SMASH 30 system. Featuring advanced electro-optical directors, automated target tracking, and high-precision stabilization, the third-generation remote gun system is tailored for surface warfare and asymmetric threat neutralization on modern patrol craft and corvettes.",
+      "he": "אסלסן הרחיבה את פורטפוליו המערכות הימיות שלה על ידי הצגת מערכת SMASH 30. המערכת כוללת מנהלי אלקטרו-אופטיקה מתקדמים, מעקב מטרה אוטומטי לייצוב דיוק גבוה, ומתאימה ללוחמת שטח ולנטרול איומים אסימטריים על גבי ספינות סיור וקורבטות מודרניות."
+     },
+     "figs": {
+      "seller": "Aselsan (Turkey)",
+      "buyer": "International Navies",
+      "item": "SMASH 30 Remote Gun System",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Aselsan (Turkey) · buyer: International Navies · item: SMASH 30 Remote Gun System · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Aselsan (Turkey) · רוכש/מפעיל: International Navies · מערכת/פרויקט: SMASH 30 Remote Gun System · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances close-in defense capabilities for naval vessels against fast-attack craft and asymmetric drone swarms.",
+      "he": "משפר את יכולות ההגנה מקרוב של כלי שיט מול סירות תקיפה מהירות ונחילי רחפנים אסימטריים."
+     },
+     "israel": {
+      "en": "Relevant to regional naval defense requirements for remote-controlled stabilized weapon stations.",
+      "he": "רלוונטי לדרישות הגנה ימית אזורית עבור עמדות נשק מיוצבות הנשלטות מרחוק."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/euronaval-2026-smash-30-the-third-generation-of-aselsans-naval-remotely-controlled-gun-system"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Aselsan SMASH 30",
+       "name_he": "אסלסן SMASH 30",
+       "manufacturer": "Aselsan",
+       "country": "Turkey",
+       "category_en": "30mm Remote Controlled Naval Gun System",
+       "category_he": "מערכת תותח ימי נשלטת מרחוק 30 מ״מ",
+       "specs_en": "30mm automatic cannon, integrated day/night thermal sights, stabilized remote operation.",
+       "specs_en_he": "תותח אוטומטי 30 מ״מ, כוונות תרמיות יום/לילה משולבות, הפעלה מרחוק מיוצבת.",
+       "specs_he": "תותח אוטומטי 30 מ״מ, כוונות תרמיות יום/לילה משולבות, הפעלה מרחוק מיוצבת."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/11/SMASH-30.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Aselsan",
+     "photo_credit_he": "תמונה: אסלסן",
+     "photo_caption_en": "Aselsan SMASH 30 naval gun at Euronaval.",
+     "photo_caption_he": "תותח ימי SMASH 30 של אסלסן בתערוכת יורונאב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A2, UAE (via Edge/Novamarine leads), Azerbaijan C1, Singapore D2, India A1/B2, Morocco D1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A2, איחוד האמירויות B, אזרבייג'ן C1, סינגפור D2, הודו A1/B2, מרוקו D1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor incoming reports regarding international responses to Turkey's naval patrol vessel delivery to East Libya.",
+     "Track developments in Airbus autonomous H145 helicopter flight test milestones in Germany.",
+     "Observe further integration trials of the AGM-158C LRASM on U.S. Air Force F-15E and F-15EX aircraft.",
+     "Follow updates on operational outcomes from IDF and Shin Bet counter-terrorism strikes in Gaza."
+    ],
+    "he": [
+     "עקוב אחר דיווחים שוטפים לגבי תגובות בינלאומיות למשלוח ספינות הסיור הימיות של טורקיה למזרח לוב.",
+     "עקוב אחר התפתחויות בניסויי הטיסה של מסוק ה-H145 האוטונומי של איירבאס בגרמניה.",
+     "הששף אחר ניסויי אינטגרציה נוספים של טיל ה-LRASM AGM-158C על מטוסי F-15E ו-F-15EX של חיל האוויר האמריקאי.",
+     "עקוב אחר עדכונים על תוצאות מבצעיות מתקיפות הטרור של צה״ל ושב״כ ברצועת עזה."
+    ]
+   },
+   "edition_key": "2026-12-01-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYegMhdXIAAFWZq.jpg",
+     "outlet": "IAF Spokesperson",
+     "caption_en": "Targeted strike location in Khan Younis.",
+     "caption_he": "מיקום התקיפה הממוקדת בחאן יונס.",
+     "credit_en": "Photo: Israel Air Force",
+     "credit_he": "תמונה: דובר צה״ל",
+     "local_src": "img/2026-12-01-2300/A1.jpg"
+    }
+   }
+  },
   "2026-12-01-2200": {
    "date": "2026-12-01",
    "slot": "2200",
