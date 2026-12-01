@@ -280,6 +280,23 @@
       font-family: inherit;
     }
     .search-suggest-chip:active { transform: scale(0.96); }
+    .src-count-badge {
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+    .also-reported {
+      font-size: 0.82rem;
+      color: var(--text-sec);
+      background: var(--surface-sec);
+      border-radius: 12px;
+      padding: 9px 12px;
+    }
+    .also-reported div { margin-top: 3px; }
     mark.search-hl {
       background: rgba(250, 45, 72, 0.22);
       color: inherit;
@@ -1051,7 +1068,7 @@
       if ('caches' in window) {
         caches.keys().then((keys) => {
           keys.forEach((k) => {
-            if (k !== 'defense-pulse-canonical-v10') caches.delete(k);
+            if (k !== 'defense-pulse-canonical-v11') caches.delete(k);
           });
         }).catch(() => {});
       }
@@ -2624,6 +2641,13 @@ ${relatedContext || "None"}`;
           const figsStr = tText(it.figs, state.lang);
           const whyStr = tText(it.why, state.lang);
           const ilStr = tText(it.israel, state.lang);
+          const alsoList = Array.isArray(it.also) ? it.also : [];
+          const alsoHtml = alsoList.length ? `
+            <div class="also-reported"><strong>${he ? "דווח גם (ניסוחים ומקורות נוספים):" : "Also reported:"}</strong>
+              ${alsoList.map(a => `<div>• ${esc(tText(a.h, state.lang))}${a.t ? ` — <span style="color:var(--text-ter);">${esc(a.t)}</span>` : ""}</div>`).join("")}
+            </div>` : "";
+          const nSrc = (it.src || []).length;
+          const srcBadge = nSrc > 1 ? `<span class="src-count-badge">🔗 ${nSrc} ${he ? "מקורות" : "sources"}</span>` : "";
           const itemCountryCodes = getItemCountryCodes(it);
           const countryEyebrowHtml = itemCountryCodes.length > 0
             ? itemCountryCodes.map(code => `<button type="button" class="eyebrow-country-btn" data-card-country="${esc(code)}">${esc(getCountryDisplay(code, he, true))}</button>`).join(" / ")
@@ -2640,7 +2664,7 @@ ${relatedContext || "None"}`;
               <h2 class="mag-headline">${escAndHighlight(tText(it.h, state.lang), state.searchQuery)}</h2>
               <p class="mag-summary">${escAndHighlight(tText(it.what, state.lang), state.searchQuery)}</p>
 
-              ${(figsStr || whyStr || ilStr) ? `
+              ${(figsStr || whyStr || ilStr || alsoHtml) ? `
                 <details class="mag-details">
                   <summary>
                     <span>${he ? "ניתוח מלא, מפרט ומקורות" : "Full Analysis, Specs & Sources"}</span>
@@ -2650,6 +2674,7 @@ ${relatedContext || "None"}`;
                     ${figsStr ? `<div><strong>${he ? "נתונים:" : "Specs:"}</strong> ${esc(figsStr)}</div>` : ""}
                     ${whyStr ? `<div><strong>${he ? "משמעות:" : "Significance:"}</strong> ${esc(whyStr)}</div>` : ""}
                     ${ilStr ? `<div class="mag-israel-note"><strong>${he ? "זווית ישראלית:" : "Israel Angle:"}</strong> ${esc(ilStr)}</div>` : ""}
+                    ${alsoHtml}
                     ${allSrcLinks ? `<div style="font-size:0.8rem;padding-top:4px;">${he ? "מקורות:" : "Sources:"} ${allSrcLinks}</div>` : ""}
                   </div>
                 </details>
@@ -2658,6 +2683,7 @@ ${relatedContext || "None"}`;
               <div class="mag-footer">
                 <div class="mag-footer-meta">
                   ${sys ? `<button type="button" class="sys-pill-btn" onclick="openWeaponSheet('${encodeURIComponent(JSON.stringify(sys))}')">${esc(he ? (sys.name_he || sys.name_en) : sys.name_en)}</button>` : ""}
+                  ${srcBadge}
                   ${firstSrc ? `<a class="source-quiet-link" href="${esc(firstSrc.u)}" target="_blank" rel="noopener">${esc(firstSrc.t)}</a>` : ""}
                 </div>
                 <div class="mag-footer-actions">
