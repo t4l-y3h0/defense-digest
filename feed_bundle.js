@@ -3,6 +3,7 @@ window.DEFENSE_BRIEF_FEED = {
  "updated_at": "2026-12-01-2200",
  "dates": [
   "2026-12-01-2200",
+  "2026-12-01-2000",
   "2026-12-01-1900",
   "2026-12-01-1800",
   "2026-12-01-1700",
@@ -897,6 +898,658 @@ window.DEFENSE_BRIEF_FEED = {
     ]
    },
    "photos": {}
+  },
+  "2026-12-01-2000": {
+   "date": "2026-12-01",
+   "slot": "2000",
+   "wstart": "2026-12-01T17:03:00Z",
+   "wend": "2026-12-01T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "General Atomics YFQ-42A Vengeance achieves a milestone by firing an AIM-120 missile from its internal weapons bay over the Mojave Desert.",
+      "Boeing MQ-28 Ghost Bat successfully executes its first bomb drop using a GBU-39/B Small Diameter Bomb following prior air-to-air missile tests.",
+      "Rheinmetall completes the first German-built F-35 center fuselage section at its high-tech Weeze plant to bolster European manufacturing."
+     ],
+     "he": [
+      "כטב״ם השותף הקרבי YFQ-42A Vengeance של ג'נרל אטומיקס השגים היסטורי שיגור טיל AIM-120 מתוך תא החימושים הפנימי מעל מדבר מוהאבי.",
+      "מל״ט ה-MQ-28 Ghost Bat של בוואינג ביצע בהצלחה את הטלת הפצצה הראשונה שלו באמצעות פצצת קוטר קטן GBU-39/B לאחר ניסויי טילי אוויר-אוויר קודמים.",
+      "ריינמטאל משלימה את מקטע גוף המרכז הראשון של מטוס ה-F-35 מתוצרת גרמניה במפעל המתקדם ב-Weeze כדי לחזק את הייצור האירופי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. President Discusses S-400 and Regional Air Defense with Azerbaijani Counterpart",
+      "he": "נשיא ארה״ב דן במערכות S-400 ובהגנה אווירית אזורית עם מקבילו האזרי"
+     },
+     "s": {
+      "en": "U.S. President Donald Trump stated during a press briefing with Azerbaijani President Ilham Aliyev that Turkey agreed to eliminate its Russian-built S-400 systems. The move underscores continuing pressure on nations maintaining Russian-supplied air defense platforms.",
+      "he": "נשיא ארה״ב דונלד טראמפ הצהיר במהלך מסיבת עיתונאים עם נשיא אזרבייג'ן אילהם אלייב כי טורקיה הסכימה להיפטר ממערכות ה-S-400 מתוצרת רוסיה. מהלך זה מדגיש את הלחץ המתמשך על מדינות המחזיקות במערכות הגנה אווירית רוסיות."
+     },
+     "what": {
+      "en": "During a high-level bilateral meeting involving Azerbaijani President Ilham Aliyev, U.S. President Donald Trump addressed regional security dynamics and mentioned Turkish commitments regarding legacy Russian S-400 air defense systems. The dialogue highlights ongoing strategic alignments in the Caucasus and broader defense posture shifts.",
+      "he": "במהלך פגישה דו-צדדית רמת דרג בהשתתפות נשיא אזרבייג'ן אילהם אלייב, התייחס נשיא ארה״ב דונלד טראמפ לדינמיקת הביטחון האזורית והזכיר התחייבויות טורקיות בנוגע למערכות ההגנה האווירית מדגם S-400 מתוצרת רוסיה. הדיאלוג מדגיש את ההתאמות האסטרטגיות הנמשכות בקווקז ובמרחב הביטחוני הרחב."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "Turkey",
+      "item": "S-400 Air Defense System Elimination",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Russia · buyer: Turkey · item: S-400 Air Defense System Elimination · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Russia · רוכש/מפעיל: Turkey · מערכת/פרויקט: S-400 Air Defense System Elimination · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Eliminating Russian-supplied S-400 systems from NATO territory removes significant interoperability barriers and bolsters allied air defense integration.",
+      "he": "הוצאת מערכות S-400 מתוצרת רוסיה משטח נאט״ו מסירה מחסומי תפעול הדדי משמעותיים ומחזקת את האינטגרציה של ההגנה האווירית הבריתית."
+     },
+     "israel": {
+      "en": "Closer alignment between the U.S., Turkey, and Azerbaijan directly impacts regional defense architecture and intelligence cooperation in the Middle East and Caucasus.",
+      "he": "התאמה הדוקה יותר בין ארה״ב, טורקיה ואזרבייג'ן משפיעה ישירות על ארכיטקטורת ההגנה האזורית ושיתוף הפעולה המודיעיני במזרח התיכון ובקווקז."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2127825042767519865"
+      }
+     ],
+     "geo": {
+      "lat": 40.4093,
+      "lng": 49.8671,
+      "label_en": "Baku, Azerbaijan",
+      "label_he": "באקו, אזרבייג'ן"
+     },
+     "systems": [
+      {
+       "name_en": "S-400 Triumf",
+       "name_he": "S-400 טריומף",
+       "manufacturer": "Almaz-Antey",
+       "country": "Russia",
+       "category_en": "Long-Range Air Defense Missile System",
+       "category_he": "מערכת טילים להגנה אווירית ארוכת טווח",
+       "specs_en": "Engagement range up to 400 km; multi-target tracking capabilities.",
+       "specs_he": "טווח פגיעה עד 400 ק״מ; יכולות מעקב אחר מספר מטטרות בו-זמנית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2127817955169775616/img/k2oFiBRw9lWPKHJk?format=webp&amp;name=large",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: X / sentdefender",
+     "photo_credit_he": "תמונה: X / sentdefender",
+     "photo_caption_en": "Bilateral talks involving regional security and air defense architectures.",
+     "photo_caption_he": "שיחות דו-צדדיות העוסקות בארכיטקטורת הביטחון וההגנה האווירית האזורית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Aerial Platforms & CCAs",
+     "typeHe": "פלטפורמות אוויריות וכטב״מים שותפים",
+     "h": {
+      "en": "General Atomics YFQ-42A Vengeance Fires First Missile From Internal Bay",
+      "he": "הכטב״ם YFQ-42A Vengeance של ג'נרל אטומיקס משגר טיל ראשון מתא פנימי"
+     },
+     "s": {
+      "en": "General Atomics achieved a major aviation milestone by firing an AIM-120 missile from the internal weapons bay of the YFQ-42A Vengeance Collaborative Combat Aircraft. The live-fire test took place over secluded airspace in the Mojave Desert.",
+      "he": "ג'נרל אטומיקס השיגה אבן דרך תעופתית מרכזית על ידי שיגור טיל AIM-120 מתא החימושים הפנימי של כטב״ם השותף הקרבי YFQ-42A Vengeance. ניסוי האש החיה התקיים במרחב אווירי מבודד מעל מדבר מוהאבי."
+     },
+     "what": {
+      "en": "During a test flight over the Mojave Desert, the YFQ-42A Vengeance collaborative combat aircraft successfully engaged a digital target by launching an AIM-120 advanced medium-range air-to-air missile directly from its internal weapons bay. This capability validates stealthy strike and intercept configurations for uncrewed wingmen.",
+      "he": "במהלך טיסת ניסוי מעל מדבר מוהאבי, כטב״ם השותף הקרבי YFQ-42A Vengeance תקף בהצלחה מטרה דיגיטלית באמצעות שיגור טיל אוויר-אוויר מתקדם טווח ביניים AIM-120 ישירות מתא החימושים הפנימי שלו. יכולות אלו מאמתות תצורות תקיפה חמקניות ויירוט עבור כטב״מים מלווים."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "U.S. Air Force",
+      "item": "YFQ-42A Vengeance CCA Test",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics · buyer: U.S. Air Force · item: YFQ-42A Vengeance CCA Test · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: YFQ-42A Vengeance CCA Test · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Internal weapons bay integration enables uncrewed combat aircraft to maintain low radar cross-sections while delivering heavy firepower alongside crewed fighters.",
+      "he": "שילוב תא חימושים פנימי מאפשר למטוסים ללא טייס לשמור על חתימת מכ״ם נמוכה תוך אספקת כוח אש כבד לצד מטוסי קרב מאוישים."
+     },
+     "israel": {
+      "en": "Advanced uncrewed wingman concepts heavily influence Israeli Air Force future modernization and autonomous combat integration planning.",
+      "he": "קונספטים מתקדמים של מלווים אוויריים ללא טייס משפיעים באופן משמעותי על תכנון המודרניזציה העתידי ושילוב הלחימה האוטונומית של חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/"
+      }
+     ],
+     "geo": {
+      "lat": 35.0,
+      "lng": -115.0,
+      "label_en": "Mojave Desert, California, USA",
+      "label_he": "מדבר מוהאבי, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-42A Vengeance",
+       "name_he": "YFQ-42A Vengeance",
+       "manufacturer": "General Atomics Aeronautical Systems",
+       "country": "USA",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כטב״ם שותף לקרב (CCA)",
+       "specs_en": "Internal weapons bay; low radar cross-section; integrated AIM-120 carriage.",
+       "specs_he": "תא חימושים פנימי; חתימת מכ״ם נמוכה; נשיאת טילי AIM-120 משולבת."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: General Atomics via Defense News",
+     "photo_credit_he": "תמונה: ג'נרל אטומיקס דרך דיפנס ניוז",
+     "photo_caption_en": "YFQ-42A Vengeance during live missile integration testing over the Mojave Desert.",
+     "photo_caption_he": "כטב״ם YFQ-42A Vengeance במהלך ניסויי שילוב טילים חיים מעל מדבר מוהאבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Aerial Platforms & CCAs",
+     "typeHe": "פלטפורמות אוויריות וכטב״מים שותפים",
+     "h": {
+      "en": "Boeing MQ-28 Ghost Bat Drops First GBU-39/B Small Diameter Bomb in Strike Test",
+      "he": "מל״ט ה-MQ-28 Ghost Bat של בוואינג מטיל לראשונה פצצת קוטר קטן GBU-39/B בניסוי תקיפה"
+     },
+     "s": {
+      "en": "Boeing's MQ-28 Ghost Bat autonomous drone successfully dropped a GBU-39/B Small Diameter Bomb at a ground target for the first time. The milestone occurs less than a year after the aircraft conducted its initial air-to-air missile engagement.",
+      "he": "מל״ט ה-MQ-28 Ghost Bat האוטונומי של בוואינג הטיל בהצלחה פצצת קוטר קטן GBU-39/B לעבר מטרה קרקעית בפעם הראשונה. ציון דרך זה מתרחש פחות משנה לאחר שהכטב״ם ביצע את מכת אש האוויר-אוויר הראשונה שלו."
+     },
+     "what": {
+      "en": "Boeing announced that the MQ-28 Ghost Bat released a GBU-39/B Small Diameter Bomb at a designated ground target after taking off from Point Mugu. This air-to-ground strike test expands the loyal wingman platform's operational repertoire from air defense to precision ground attack.",
+      "he": "בוואינג הודיעו כי מל״ט ה-MQ-28 Ghost Bat שחרר פצצת קוטר קטן GBU-39/B לעבר מטרה קרקעית ייעודית לאחר המראה מ-Point Mugu. ניסוי תקיפה אוויר-קרקע זה מרחיב את הרפרטואר המבצעי של פלטפורמת המלווה הנאמן מהגנה אווירית לתקיפה קרקעית מדויקת."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Royal Australian Air Force / Export",
+      "item": "MQ-28 Ghost Bat Strike Integration",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing · buyer: Royal Australian Air Force / Export · item: MQ-28 Ghost Bat Strike Integration · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Royal Australian Air Force / Export · מערכת/פרויקט: MQ-28 Ghost Bat Strike Integration · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Proving air-to-ground strike capabilities transforms the Ghost Bat from an air-to-air escort into a multi-role tactical strike asset.",
+      "he": "הוכחת יכולות תקיפה אוויר-קרקע הופכת את ה-Ghost Bat ממלווה אוויר-אוויר לנכס תקיפה טקטי רב-משימתי."
+     },
+     "israel": {
+      "en": "Demonstrates the rapid evolution of autonomous combat drones capable of executing precision strike missions in contested airspace.",
+      "he": "ממחיש את ההתפתחות המהירה של כטב״מים קרביים אווטונומיים המסוגלים לבצע משימות תקיפה מדויקות במרחב אווירי עוין."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/"
+      }
+     ],
+     "geo": {
+      "lat": 34.1256,
+      "lng": -119.2742,
+      "label_en": "Point Mugu, California, USA",
+      "label_he": "פוינט מוגו, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-28 Ghost Bat",
+       "name_he": "MQ-28 Ghost Bat",
+       "manufacturer": "Boeing Defense, Space & Security",
+       "country": "Australia / USA",
+       "category_en": "Autonomous Loyal Wingman Drone",
+       "category_he": "מל״ט מלווה נאמן אוטונומי",
+       "specs_en": "Modular nose bay; internal weapons deployment; GBU-39/B SDB compatibility.",
+       "specs_he": "אף מודולרי; פריסת חימושים פנימית; תאימות לפצצות GBU-39/B SDB."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Boeing via Defense News",
+     "photo_credit_he": "תמונה: בוואינג דרך דיפנס ניוז",
+     "photo_caption_en": "MQ-28 Ghost Bat executing precision ground attack weapon release.",
+     "photo_caption_he": "מל״ט MQ-28 Ghost Bat מבצע שחרור חימוש תקיפה קרקעית מדויק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Strike & Missiles",
+     "typeHe": "תקיפה וטילים",
+     "h": {
+      "en": "Rheinmetall Completes First German-Built F-35A Center Fuselage at Weeze Plant",
+      "he": "ריינמטאל משלימה את מקטע גוף המרכז הראשון ל-F-35A מתוצרת גרמניה במפעל ב-Weeze"
+     },
+     "s": {
+      "en": "Rheinmetall reached a key manufacturing milestone by completing the first German-built F-35A center fuselage section at its high-tech Weeze plant. The achievement marks a major step forward for European defense industrial participation in the global F-35 program.",
+      "he": "ריינמטאל הגיעה לאבן דרך ייצור מרכזית על ידי השלמת מקטע גוף המרכז הראשון של מטוס F-35A מתוצרת גרמניה במפעל ההיי-טק שלה ב-Weeze. ההישג מסמן צעד משמעותי קדימה עבור מעורבות התעשייה הביטחונית האירופית בתוכנית ה-F-35 הגלובלית."
+     },
+     "what": {
+      "en": "German defense industrial giant Rheinmetall announced the successful completion of the first F-35A center fuselage section manufactured at its newly established facility in Weeze. This production line supports European air forces acquiring fifth-generation stealth fighters by localizing critical aerostructure manufacturing.",
+      "he": "ענקית הביטחון הגרמנית ריינמטאל הודיעה על השלמה מוצלחת של מקטע גוף המרכז הראשון של מטוס F-35A המיוצר במתקן החדש שהוקם ב-Weeze. קו ייצור זה תומך בחילות אוויר אירופיים הרוכשים מטוסי קרב חמקניים מדור חמישי על ידי מקומיות ייצור מבני אוויר קריטיים."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "German Air Force / Lockheed Martin",
+      "item": "F-35A Center Fuselage Weeze Production",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: German Air Force / Lockheed Martin · item: F-35A Center Fuselage Weeze Production · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: German Air Force / Lockheed Martin · מערכת/פרויקט: F-35A Center Fuselage Weeze Production · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Localizing complex aerostructure assembly in Germany reduces supply chain vulnerabilities and strengthens European aerospace industrial autonomy.",
+      "he": "מיקומיות הרכבת מבני אוויר מורכבים בגרמניה מצמצמת פגיעות בשרשרת האספקה ומחזקת את האוטונומיה התעשייתית התעופתית באירופה."
+     },
+     "israel": {
+      "en": "Highlights the intricate global supply networks underlying fifth-generation fighter production and industrial offset commitments.",
+      "he": "ממחיש את רשתות האספקה הגלובליות המורכבות העומדות בבסיס ייצור מטוסי קרב מדור חמישי והתחייבויות לשיתוף פעולה תעשייתי."
+     },
+     "src": [
+      {
+       "t": "RheinmetallAG",
+       "u": "https://x.com/RheinmetallAG/status/2127822657655562564"
+      }
+     ],
+     "geo": {
+      "lat": 51.6033,
+      "lng": 6.1833,
+      "label_en": "Weeze, Germany",
+      "label_he": "וויצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_en_he": "F-35A לייטנינג 2",
+       "manufacturer": "Lockheed Martin / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Fifth-Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקני מדור חמישי",
+       "specs_en": "Center fuselage aerostructure; stealth composite materials; advanced sensor integration.",
+       "specs_he": "מבנה אוויר גוף מרכז; חומרים מרוכבים חמקניים; שילוב חיישנים מתקדם."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYeLbG_W0AEO2-V.jpg",
+     "photo_outlet": "RheinmetallAG",
+     "photo_credit_en": "Photo: Rheinmetall AG",
+     "photo_credit_he": "תמונה: ריינמטאל AG",
+     "photo_caption_en": "First German-built F-35 center fuselage section at the Rheinmetall Weeze plant.",
+     "photo_caption_he": "מקטע גוף המרכז הראשון ל-F-35 תוצרת גרמניה במפעל ריינמטאל ב-Weeze.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strike & Missiles",
+     "typeHe": "תקיפה וטילים",
+     "h": {
+      "en": "Production Delays Snag U.S. Army's New 120mm Tank Shell Procurement",
+      "he": "עיכובי ייצור פוגעים ברכש פגזי הטנק החדשים בקוטר 120 מ״מ של צבא ארה״ב"
+     },
+     "s": {
+      "en": "A federal watchdog report revealed that a contractor delivered only 1.5% of scheduled 120mm tank ammunition rounds to the U.S. Army between 2021 and 2026. The severe shortfall highlights ongoing industrial base bottlenecks for critical munitions.",
+      "he": "דו״ח של גורם פיקוח פדרלי חשף כי קבלן סיפק רק 1.5% מפגזי תחמושת הטנקים בקוטר 120 מ״מ המתוכננים לצבא ארה״ב בין השנים 2021 ל-2026. המחסור החמור מדגיש את צווארי הבקבוק התעשייתיים הנמשכים בייצור חימושים קריטיים."
+     },
+     "what": {
+      "en": "Federal oversight auditors found severe production delays plaguing the U.S. Army's acquisition of next-generation 120mm tank ammunition. With only a fraction of contracted rounds delivered over a five-year window, military planners face acute readiness challenges for armored formations.",
+      "he": "מבקרים פדרליים מצאו עיכובי ייצור חמורים הפוגעים ברכש תחמושת הטנקים החדשה בקוטר 120 מ״מ של צבא ארה״ב. עם אספקה של חלק קטן בלבד מהפגזים החוזיים במשך חמש שנים, מתכננים צבאיים מתמודדים עם אתגרי מוכנות חריפים עבור כוחות משוריינים."
+     },
+     "figs": {
+      "seller": "Defense Contractor",
+      "buyer": "U.S. Army",
+      "item": "120mm Tank Ammunition",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Defense Contractor · buyer: U.S. Army · item: 120mm Tank Ammunition · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Defense Contractor · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: 120mm Tank Ammunition · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Persistent industrial capacity shortfalls undermine armored combat readiness and ammunition stockpiling goals.",
+      "he": "המחסור המתמשך בקיבולת תעשייתית מערער את מוכנות הקחי המשוריין ואת יעדי צבירת מאגרי התחמושת."
+     },
+     "israel": {
+      "en": "Reinforces the critical importance of domestic munitions manufacturing and robust stockpile buffers for high-intensity armored warfare.",
+      "he": "ממחיש את החשיבות הקריטית של ייצור תחמושת מקומי ומאגרי חירום חסונים ללוחמה משוריינת בעצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "120mm Tank Ammunition",
+       "name_en_he": "תחמושת טנקים 120 מ״מ",
+       "manufacturer": "Defense Industrial Base",
+       "country": "USA",
+       "category_en": "Armored Warfare Munitions",
+       "category_he": "חימושים ללוחמה משוריינת",
+       "specs_en": "Advanced kinetic energy penetrators; high-explosive multi-purpose rounds.",
+       "specs_he": "חודרני אנרגיה קינטית מתקדמים; פגזים רב-תכליתיים רסס-נפיץ."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: U.S. Army via Defense News",
+     "photo_credit_he": "תמונה: צבא ארה״ב דרך דיפנס ניוז",
+     "photo_caption_en": "U.S. Army armored vehicle testing rounds facing supply chain delivery delays.",
+     "photo_caption_he": "ניסויי תחמושת לכלים משוריינים של צבא ארה״ב המתמודדים עם עיכובי אספקה בשרשרת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Aselsan and Chile's ASMAR Unveil KAUX Unmanned Surface Vehicle",
+      "he": "אסלסאן ומספנת ASMAR הצ'יליאנית חושפות את כלי השיט הבלתי מאויש KAUX"
+     },
+     "s": {
+      "en": "Turkish defense group Aselsan and Chile's state-owned naval shipbuilder ASMAR unveiled the KAUX, their first jointly developed unmanned surface vehicle (USV). The platform expands Aselsan's naval autonomous portfolio into Latin American markets.",
+      "he": "קבוצת הביטחון הטורקית אסלסאן ומספנת הצי הממשלתית של צ'ילה ASMAR חשפו את ה-KAUX, כלי השיט הבלתי מאויש הראשון שפיתחו השתיים במשותף. הפלטפורמה מרחיבה את תיק האוטונומיה הימית של אסלסאן לשווקים באמריקה הלטינית."
+     },
+     "what": {
+      "en": "During international maritime presentations, Aselsan and ASMAR showcased the KAUX unmanned surface vehicle, engineered for littoral surveillance, patrol, and force protection missions. The joint venture combines Turkish electronics integration with South American shipbuilding expertise.",
+      "he": "במהלך מצגות ימיות בינלאומיות, אסלסאן ו-ASMAR הציגו את כלי השיט הבלתי מאויש KAUX, המתוכנן למשימות סיור חופי, סיור והגנה על כוחות. המיזם המשותף משלב אינטגרציית אלקטרוניקה טורקית עם מומחיות בניית ספינות דרום-אמריקאית."
+     },
+     "figs": {
+      "seller": "Aselsan / ASMAR",
+      "buyer": "International Navies",
+      "item": "KAUX Unmanned Surface Vehicle",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Aselsan / ASMAR · buyer: International Navies · item: KAUX Unmanned Surface Vehicle · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Aselsan / ASMAR · רוכש/מפעיל: International Navies · מערכת/פרויקט: KAUX Unmanned Surface Vehicle · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Bilateral naval collaborations in USVs provide scalable and cost-effective surface surveillance solutions for littoral nations.",
+      "he": "שיתופי פעולה ימיים דו-צדדיים בכלי שיט בלתי מאוישים מספקים פתרונות סיור ימי הניתנים להרחבה ובעלי עלות-תועלת למדינות חופיות."
+     },
+     "israel": {
+      "en": "Reflects the global proliferation of advanced unmanned surface vessels equipped with remote weapon stations and persistent sensors.",
+      "he": "משקף את התפוצה הגלובלית של כלי שיט בלתי מאוישים מתקדמים המצוידים בעמדות נשק נשלטות מרחוק וחיישנים מתמשכים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/aselsan-and-chiles-state-naval-shipbuilder-asmar-unveil-kaux-their-first-jointly-developed-unmanned-surface-vehicle/"
+      }
+     ],
+     "geo": {
+      "lat": -33.0472,
+      "lng": -71.6127,
+      "label_en": "Valparaíso, Chile",
+      "label_he": "ולפראיסו, צ'ילה"
+     },
+     "systems": [
+      {
+       "name_en": "KAUX USV",
+       "name_en_he": "KAUX USV",
+       "manufacturer": "Aselsan / ASMAR",
+       "country": "Turkey / Chile",
+       "category_en": "Unmanned Surface Vehicle (USV)",
+       "category_he": "כלי שיט בלתי מאויש (USV)",
+       "specs_en": "Autonomous navigation; remote weapon station integration; littoral surveillance payload.",
+       "specs_he": "ניווט אוטונומי; שילוב עמדת נשק נשלטת מרחוק; מטען ייעודי לסיור חופי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Aselsan-and-Chiles-state-naval-shipbuilder-ASMAR-unveil-KAUX-their-first-jointly-developed-unmanned-surface-vehicle.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Aselsan / ASMAR via Defence Industry Europe",
+     "photo_credit_he": "תמונה: אסלסאן / ASMAR דרך דיפנס אינדסטרי אירופ",
+     "photo_caption_en": "KAUX unmanned surface vehicle jointly developed by Aselsan and ASMAR.",
+     "photo_caption_he": "כלי השיט הבלתי מאויש KAUX שפותח במשותף על ידי אסלסאן ו-ASMAR.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Unusual Trimaran Warship Fitted With Vertical Launch Cells Spotted in Chinese Shipyard",
+      "he": "ספינת מלחמה טרימרן חריגה המצוידת בתאי שיגור אנכיים אותרה במספנה סינית"
+     },
+     "s": {
+      "en": "Satellite imagery revealed an unusual low-profile trimaran warship outfitted with vertical launch system (VLS) cells at Shanghai's Jiangnan Shipyard. The exotic hull design highlights continued experimentation in advanced naval architectures by China.",
+      "he": "תצלומי לווין חשפו ספינת מלחמה טרימרן נמוכת פרופיל חריגה המצוידת בתאי מערכת שיגור אנכי (VLS) במספנת ג'יאנגנאן בשאנגחאי. עיצוב הגוף האקזוטי מדגיש ניסויים מתמשכים בארכיטקטורות ימיות מתקדמות על ידי סין."
+     },
+     "what": {
+      "en": "Recent high-resolution satellite photos of Shanghai's Jiangnan Shipyard exposed a novel trimaran warship configuration. The vessel features a stealthy, low-profile hull integrated with vertical launch cells, pointing toward specialized missile-firing surface combatant concepts.",
+      "he": "תצלומי לווין ברזולוציה גבוהה של מספנת ג'יאנגנאן בשאנגחאי חשפו תצורת ספינת מלחמה טרימרן חדשנית. לכלי השיט יש גוף חמקני נמוך פרופיל המשולב עם תאי שיגור אנכיים, המצביעים לעבר קונספטים של לוחמי שטח נושאי טילים מתמחים."
+     },
+     "figs": {
+      "seller": "Jiangnan Shipyard",
+      "buyer": "PLA Navy",
+      "item": "Trimaran VLS Warship Prototype",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Jiangnan Shipyard · buyer: PLA Navy · item: Trimaran VLS Warship Prototype · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Jiangnan Shipyard · רוכש/מפעיל: PLA Navy · מערכת/פרויקט: Trimaran VLS Warship Prototype · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Exotic hull forms like trimarans equipped with VLS offer enhanced stability and increased missile capacity for littoral and blue-water operations.",
+      "he": "צורות גוף אקזוטיות כמו טרימרנים המצוידים ב-VLS מציעות יציבות משופרת ויכולת נשיאת טילים מוגברת לפעולות חופיות ואוקיינוסיות."
+     },
+     "israel": {
+      "en": "Demonstrates rapid naval innovation in multi-hull architectures and distributed lethality concepts globally.",
+      "he": "ממחיש חדשנות ימית מהירה בארכיטקטורות רב-גופי וקונספטים של קטלניות מבוזרת ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/"
+      }
+     ],
+     "geo": {
+      "lat": 31.3414,
+      "lng": 121.4891,
+      "label_en": "Shanghai, China",
+      "label_he": "שאנגחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Trimaran VLS Warship Prototype",
+       "name_en_he": "אב-טיפוס ספינת טרימרן VLS",
+       "manufacturer": "Jiangnan Shipyard",
+       "country": "China",
+       "category_en": "Experimental Trimaran Surface Combatant",
+       "category_he": "לוחם שטח טרימרן ניסיוני",
+       "specs_en": "Multi-hull trimaran design; low radar cross-section; integrated VLS cells.",
+       "specs_he": "עיצוב טרימרן רב-גופי; חתימת מכ״ם נמוכה; תאי VLS משולבים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Satellite Imagery via Naval News",
+     "photo_credit_he": "תמונה: צילומי לווין דרך נייבל ניוז",
+     "photo_caption_en": "Unusual trimaran warship with VLS cells spotted at Shanghai's Jiangnan Shipyard.",
+     "photo_caption_he": "ספינת מלחמה טרימרן חריגה עם תאי VLS שאותרה במספנת ג'יאנגנאן בשאנגחאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full verified items across air, aerial, strike, and naval domains.",
+     "Country focus: Germany (C1), UAE/Turkey (D1), Azerbaijan (A1), Singapore (None), India (None), Morocco (None)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים ומאומתים בתחומי האוויר, הפלטפורמות האוויריות, התקיפה והצי.",
+     "מיקוד מדינות: גרמניה (C1), איחוד האמירויות/טורקיה (D1), אזרבייג'ן (A1), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor follow-up developments regarding General Atomics YFQ-42A Vengeance internal weapons bay firings.",
+     "Track Boeing MQ-28 Ghost Bat operational trials and integration milestones for international customers.",
+     "Observe Rheinmetall's F-35 center fuselage production ramp-up at the Weeze manufacturing facility.",
+     "Evaluate regional security impacts of U.S.-Turkey-Azerbaijan defense posture alignments."
+    ],
+    "he": [
+     "עקוב אחר התפתחויות נוספות בנוגע לשיגורים מתאי החימושים הפנימיים של הכטב״ם YFQ-42A Vengeance.",
+     "מעקב אחר ניסויי ההפעלה המבצעיים ואבני הדרך של מל״ט ה-MQ-28 Ghost Bat עבור לקוחות בינלאומיים.",
+     "בחינת קצב הגברת הייצור של מקטעי גוף המרכז למטוסי F-35 במפעל ריינמטאל ב-Weeze.",
+     "הערכת ההשפעות הביטחוניות האזוריות של התאמות עמדות ההגנה בין ארה״ב, טורקיה ואזרבייג'ן."
+    ]
+   },
+   "edition_key": "2026-12-01-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127817955169775616/img/k2oFiBRw9lWPKHJk?format=webp&amp;name=large",
+     "outlet": "sentdefender",
+     "caption_en": "Bilateral talks involving regional security and air defense architectures.",
+     "caption_he": "שיחות דו-צדדיות העוסקות בארכיטקטורת הביטחון וההגנה האווירית האזורית.",
+     "credit_en": "Photo: X / sentdefender",
+     "credit_he": "תמונה: X / sentdefender",
+     "local_src": "img/2026-12-01-2000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514.jpg",
+     "outlet": "Defense News",
+     "caption_en": "YFQ-42A Vengeance during live missile integration testing over the Mojave Desert.",
+     "caption_he": "כטב״ם YFQ-42A Vengeance במהלך ניסויי שילוב טילים חיים מעל מדבר מוהאבי.",
+     "credit_en": "Photo: General Atomics via Defense News",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך דיפנס ניוז",
+     "local_src": "img/2026-12-01-2000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "outlet": "Defense News",
+     "caption_en": "MQ-28 Ghost Bat executing precision ground attack weapon release.",
+     "caption_he": "מל״ט MQ-28 Ghost Bat מבצע שחרור חימוש תקיפה קרקעית מדויק.",
+     "credit_en": "Photo: Boeing via Defense News",
+     "credit_he": "תמונה: בוואינג דרך דיפנס ניוז",
+     "local_src": "img/2026-12-01-2000/B2.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYeLbG_W0AEO2-V.jpg",
+     "outlet": "RheinmetallAG",
+     "caption_en": "First German-built F-35 center fuselage section at the Rheinmetall Weeze plant.",
+     "caption_he": "מקטע גוף המרכז הראשון ל-F-35 תוצרת גרמניה במפעל ריינמטאל ב-Weeze.",
+     "credit_en": "Photo: Rheinmetall AG",
+     "credit_he": "תמונה: ריינמטאל AG",
+     "local_src": "img/2026-12-01-2000/C1.jpg"
+    },
+    "C2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
+     "outlet": "Defense News",
+     "caption_en": "U.S. Army armored vehicle testing rounds facing supply chain delivery delays.",
+     "caption_he": "ניסויי תחמושת לכלים משוריינים של צבא ארה״ב המתמודדים עם עיכובי אספקה בשרשרת.",
+     "credit_en": "Photo: U.S. Army via Defense News",
+     "credit_he": "תמונה: צבא ארה״ב דרך דיפנס ניוז",
+     "local_src": "img/2026-12-01-2000/C2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Aselsan-and-Chiles-state-naval-shipbuilder-ASMAR-unveil-KAUX-their-first-jointly-developed-unmanned-surface-vehicle.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "KAUX unmanned surface vehicle jointly developed by Aselsan and ASMAR.",
+     "caption_he": "כלי השיט הבלתי מאויש KAUX שפותח במשותף על ידי אסלסאן ו-ASMAR.",
+     "credit_en": "Photo: Aselsan / ASMAR via Defence Industry Europe",
+     "credit_he": "תמונה: אסלסאן / ASMAR דרך דיפנס אינדסטרי אירופ",
+     "local_src": "img/2026-12-01-2000/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Unusual trimaran warship with VLS cells spotted at Shanghai's Jiangnan Shipyard.",
+     "caption_he": "ספינת מלחמה טרימרן חריגה עם תאי VLS שאותרה במספנת ג'יאנגנאן בשאנגחאי.",
+     "credit_en": "Photo: Satellite Imagery via Naval News",
+     "credit_he": "תמונה: צילומי לווין דרך נייבל ניוז",
+     "local_src": "img/2026-12-01-2000/D2.jpg"
+    }
+   }
   },
   "2026-12-01-1900": {
    "date": "2026-12-01",
