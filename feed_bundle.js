@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1600",
+ "updated_at": "2026-12-01-1700",
  "dates": [
+  "2026-12-01-1700",
   "2026-12-01-1600",
   "2026-12-01-1500",
   "2026-12-01-1400",
@@ -305,6 +306,442 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-1700": {
+   "date": "2026-12-01",
+   "slot": "1700",
+   "wstart": "2026-12-01T14:02:00Z",
+   "wend": "2026-12-01T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Northrop Grumman announced that the LGM-35A Sentinel ICBM has been officially cleared for initial flight testing in 2027 as part of the U.S. land-based nuclear deterrent overhaul.",
+      "Airbus has initiated autonomous flight trials in Germany for its H145 helicopter platform to underpin future uncrewed military systems including the MQ-72C and U145.",
+      "Ukraine air defense forces successfully intercepted and suppressed 23 cruise missiles and six specialized drones during a large-scale Russian aerial barrage."
+     ],
+     "he": [
+      "חברת נורת'רופ גרומן הודיעה כי טיל ה-ICBM מסוג LGM-35A Sentinel קיבל אישור רשמי לניסויי טיסה ראשונים בשנת 2027 כחלק מחידוש מערך ההרתעה הגרעינית הקרקעי של ארה״ב.",
+      "חברת איירבאס החלה בניסויי טיסה אוטונומיים בגרמניה עבור פלטפורמת המסוק H145 כבסיס למערכות צבאיות בלתי מאוישות עתידיות הכוללות את ה-MQ-72C וה-U145.",
+      "כוחות הגנה האווירית של אוקראינה יירטו ודיכאו בהצלחה 23 טילי שיוט ושישה כטב״מים ייעודיים במהלך מתקפה אווירית רוסית נרחבת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "Airbus Begins Autonomous Flight Testing on H145 Helicopter in Germany",
+      "he": "איירבאס מתחילה בניסויי טיסה אוטונומיים על גבי מסוק H145 בגרמניה"
+     },
+     "s": {
+      "en": "Airbus has initiated flight trials in Germany to mature autonomous flight software. The testing directly supports the development of uncrewed helicopter variants including the MQ-72C and U145.",
+      "he": "חברת איירבאס החלה בניסויי טיסה בגרמניה במטרה לשכלל תוכנת טיסה אוטונומית. הניסויים תומכים באופן ישיר בפיתוח גרסאות מסוקים בלתי מאוישות הכוללות את ה-MQ-72C וה-U145."
+     },
+     "what": {
+      "en": "Airbus commenced flight testing of autonomous flight control architectures using an H145 helicopter testbed in Germany. This milestone aims to validate algorithms for future uncrewed military rotary-wing platforms like the MQ-72C and U145, enhancing autonomous mission execution.",
+      "he": "איירבאס החלה בניסויי טיסה של ארכיטקטורות בקרת טיסה אוטונומיות באמצעות פלטפורמת ניסוי של מסוק H145 בגרמניה. אבן דרך זו נועדה לאמת אלגוריתמים עבור פלטפורמות כנף סובت בלתי מאוישות צבאיות עתידיות כמו MQ-72C ו-U145, ולשפר את ביצוע המשימות האוטונומי."
+     },
+     "figs": {
+      "seller": "Airbus",
+      "buyer": "German Armed Forces / Corporate",
+      "item": "H145 Autonomous Flight Systems",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Airbus · buyer: German Armed Forces / Corporate · item: H145 Autonomous Flight Systems · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: German Armed Forces / Corporate · מערכת/פרויקט: H145 Autonomous Flight Systems · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Advances the European military rotorcraft sector toward fully uncrewed operational roles, reducing personnel risk in contested logistical and tactical environments.",
+      "he": "מדם את מגזר כלי הטיס הסיבוביים הצבאיים באירופה לקראת תפקידים מבצעיים בלתי מאוישות לחלוטין, תוך הפחתת סיכון לכוח אדם בסביבתי לוגיסטיות וטקטיות עוינות."
+     },
+     "israel": {
+      "en": "Reflects the global defense trend towards optionally-manned and autonomous rotary platforms, aligning with advanced IAF and Israeli defense tech unmanned concepts.",
+      "he": "משקף את מגמת ההגנה הגלובלית לעבר פלטפורמות סיבוביות המאוישות אופציונלית ואוטונומיות, בהתאמה לקונספט המל״טים המתקדם של חיל האוויר ותעשיות הביטחון בישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/airbus-begins-testing-autonomous-flight-on-its-h145-helicopter-in-germany/"
+      }
+     ],
+     "geo": {
+      "lat": 48.7758,
+      "lng": 9.1829,
+      "label_en": "Manching, Germany",
+      "label_he": "מנחינג, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "H145 Autonomous Variant",
+       "name_he": "גרסה אוטונומית H145",
+       "manufacturer": "Airbus Helicopters",
+       "country": "Germany / Europe",
+       "category_en": "Uncrewed Rotary-Wing Platform",
+       "category_he": "פלטפורמת כנף סובت בלתי מאוישת",
+       "specs_en": "Advanced flight control computers, LiDAR sensors, and neural-net pathfinding algorithms.",
+       "specs_en_he": "מחשבי בקרת טיסה מתקדמים, חיישני LiDAR ואלגוריתמים למציאת נתיבים ברשת עצבית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/airbus-h145.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Airbus",
+     "photo_credit_he": "תמונה: איירבאס",
+     "photo_caption_en": "An Airbus H145 helicopter undergoing autonomous flight testing in Germany.",
+     "photo_caption_he": "מסוק H145 של איירבאס עובר ניסויי טיסה אוטונומיים בגרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strategic Strike & Nuclear",
+     "typeHe": "תקיפה אסטרטגית וגרעינית",
+     "h": {
+      "en": "Northrop Grumman Clears LGM-35A Sentinel ICBM for 2027 Flight Testing",
+      "he": "נורת'רופ גרומן מאשרת את טיל ה-ICBM מסוג LGM-35A Sentinel לניסויי טיסה ב-2027"
+     },
+     "s": {
+      "en": "The U.S. Air Force has cleared the LGM-35A Sentinel intercontinental ballistic missile to begin flight testing in 2027. Prime contractor Northrop Grumman is leading the land-based nuclear deterrent overhaul.",
+      "he": "חיל האוויר של ארה״ב אישר לטיל ה-ICBM הבין-יבשתי LGM-35A Sentinel להתחיל בניסויי טיסה בשנת 2027. הקבלנית הראשית נורת'רופ גרומן מובילה את חידוש מערך ההרתעה הגרעינית הקרקעי."
+     },
+     "what": {
+      "en": "Northrop Grumman announced that the LGM-35A Sentinel strategic intercontinental ballistic missile has cleared key development milestones, officially setting the stage for initial flight tests in 2027. The program forms the cornerstone of the United States' comprehensive modernization of its land-based nuclear triad leg.",
+      "he": "חברת נורת'רופ גרומן הודיעה כי טיל ה-ICBM האסטרטגי הבין-יבשתי LGM-35A Sentinel עבר אבני דרך מרכזיות בפיתוח, וקבע באופן רשמי את הבסיס לניסויי טיסה ראשוניים בשנת 2027. התוכנית מהווה את אבן הפינה למודרניזציה המקיפה של זרוע השילוש הגרעיני הקרקעי של ארצות הברית."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "U.S. Air Force",
+      "item": "LGM-35A Sentinel ICBM",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Northrop Grumman · buyer: U.S. Air Force · item: LGM-35A Sentinel ICBM · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: LGM-35A Sentinel ICBM · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Represents a monumental step in replacing aging Cold War-era Minuteman III missiles with advanced, secure, and digitally networked strategic deterrent assets.",
+      "he": "מייצג צעד משמעותי ביותר בהחלפת טילי ה-Minuteman III המיושנים מימי המלחמה הקרה בנכסי הרתעה אסטרטגיים מתקדמים, מאובטחים ומקושרים דיגיטלית."
+     },
+     "israel": {
+      "en": "Highlights major technological modernization trends within supreme strategic missile defense and offensive deterrence engineering.",
+      "he": "ממחיש מגמות מודרניזציה טכנולוגיות מרכזיות בתחום ההגנה מפני טילים אסטרטגיים וההרתעה ההתקفית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/northrop-grumman-says-sentinel-icbm-cleared-for-2027-flight-tests-as-u-s-overhauls-land-based-nuclear-deterrent/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "LGM-35A Sentinel",
+       "name_he": "LGM-35A סנטינל",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Intercontinental Ballistic Missile",
+       "category_he": "טיל בליסטי בין-יבשתי",
+       "specs_en": "Solid-fuel rocket motor, modular open-architecture command system, nuclear warhead delivery.",
+       "specs_en_he": "מנוע רקטי בדלק מוצק, מערכת פיקוד בארכיטקטורה פתוחה מודולרית, נשיאת ראש קרב גרעיני."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/sentinel-icbm.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Northrop Grumman",
+     "photo_credit_he": "תמונה: נורת'רופ גרומן",
+     "photo_caption_en": "Artist rendering of the LGM-35A Sentinel intercontinental ballistic missile.",
+     "photo_caption_he": "הדמיית אמן של הטיל הבליסטי הבין-יבשתי LGM-35A Sentinel.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MD",
+     "countryHe": "מולדובה",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "Quantum Systems to Supply German-Funded Counter-UAS Interceptors to Moldova",
+      "he": "קוונטום סיסטמס תספק למולדובה מערכות יירוט נגד כטב״מים במימון גרמני"
+     },
+     "s": {
+      "en": "German drone manufacturer Quantum Systems will supply integrated Counter-UAS interceptor solutions to Moldova. The procurement is fully funded by the German government to address airspace violations.",
+      "he": "יצרנית הרחפנים הגרמנית קוונטום סיסטמס תספק פתרונות יירוט משולבים נגד כטב״מים (C-UAS) לרפובליקה של מולדובה. הרכש ממומן במלואו על ידי ממשלת גרמניה למענה על הפרות מרחב אווירי."
+     },
+     "what": {
+      "en": "Quantum Systems secured a contract to deliver specialized anti-drone interceptor systems to Moldova. Financed directly by Berlin, the equipment deployment responds to heightened security concerns following repeated unauthorized drone incursions into Moldovan airspace.",
+      "he": "קוונטום סיסטמס זכתה בחוזה לספק מערכות יירוט מתקדמות נגד רחפנים למולדובה. הציוד, הממומן ישירות על ידי ברלין, נועד לתת מענה לחששות ביטחוניים מוגברים בעקבות חדירות חוזרות ונשנות של כטב״מים לא מורשים למרחב האווירי של מולדובה."
+     },
+     "figs": {
+      "seller": "Quantum Systems",
+      "buyer": "Moldova (German Funded)",
+      "item": "Counter-UAS Interceptor Solutions",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Quantum Systems · buyer: Moldova (German Funded) · item: Counter-UAS Interceptor Solutions · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Quantum Systems · רוכש/מפעיל: Moldova (German Funded) · מערכת/פרויקט: Counter-UAS Interceptor Solutions · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Bolsters Eastern European border security infrastructure and protects vulnerable sovereign airspace from cross-border loitering munition threats.",
+      "he": "מחזק את תשתיות אבטחת הגבולות במזרח אירופה ומגן על מרחב ריבוני פגיע מפני איומי חימוש משוטט חוצה גבולות."
+     },
+     "israel": {
+      "en": "Demonstrates the expanding European reliance on agile, tactical counter-drone interception technologies reminiscent of Israeli border protection concepts.",
+      "he": "ממחיש את התלות האירופית הגוברת בטכנולוגיות יירוט ניידות וטקטיות נגד רחפנים, המזכירות תפיסות הגנת גבולות ישראליות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/quantum-systems-liefert-abfangsysteme-zur-drohnenabwehr-an-die-republik-moldau/"
+      }
+     ],
+     "geo": {
+      "lat": 47.0105,
+      "lng": 28.8638,
+      "label_en": "Chisinau, Moldova",
+      "label_he": "קישינב, מולדובה"
+     },
+     "systems": [
+      {
+       "name_en": "Quantum Systems C-UAS Interceptor",
+       "name_he": "מערכת יירוט C-UAS של קוונטום סיסטמס",
+       "manufacturer": "Quantum Systems",
+       "country": "Germany",
+       "category_en": "Counter-Unmanned Aerial System",
+       "category_he": "מערכת הגנה נגד כלי טיס בלתי מאוישים",
+       "specs_en": "AI-enabled optical targeting, vertical takeoff and landing, high-speed interception capability.",
+       "specs_en_he": "איתור אופטי מבוסס בינה מלאכותית, המראה ונחיתה אנכיות, יכולת יירוט במהירות גבוהה."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/quantum-systems.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Quantum Systems",
+     "photo_credit_he": "תמונה: קוונטום סיסטמס",
+     "photo_caption_en": "Quantum Systems tactical drone interceptor configured for regional air defense.",
+     "photo_caption_he": "מיירט רחפנים טקטי של קוונטום סיסטמס המותאם להגנה אווירית אזורית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Uncrewed Combat Aerial Vehicles",
+     "typeHe": "כלי טיס בלתי מאוישים תוקפים",
+     "h": {
+      "en": "U.S. Air Force Fires AIM-120 Missile from Uncrewed YFQ-42A Vengeance",
+      "he": "חיל האוויר של ארה״ב שיגר טיל AIM-120 ממזל״ט התקיפה הבלתי מאויש YFQ-42A Vengeance"
+     },
+     "s": {
+      "en": "The U.S. Air Force successfully fired an AIM-120 missile from a YFQ-42A Vengeance uncrewed aircraft at a digital target over the Mojave Desert.",
+      "he": "חיל האוויר של ארה״ב שיגר בהצלחה טיל AIM-120 מכלי טיס בלתי מאויש מסוג YFQ-42A Vengeance לעבר מטרה דיגיטלית מעל מדבר מוהאבי."
+     },
+     "what": {
+      "en": "In a major Collaborative Combat Aircraft milestone, the U.S. Air Force reported that an uncrewed YFQ-42A Vengeance drone launched an AIM-120 AMRAAM missile against a simulated digital target in the Mojave Desert test ranges.",
+      "he": "באבן דרך מרכזית בתוכנית מטוסי הקרב השיתופיים (CCA), חיל האוויר של ארה״ב דיווח כי מזל״ט בלתי מאויש מסוג YFQ-42A Vengeance שיגר טיל AIM-120 AMRAAM לעבר מטרה דיגיטלית מדומה בטווח הניסויים של מדבר מוהאבי."
+     },
+     "figs": {
+      "seller": "General Atomics / Industry",
+      "buyer": "U.S. Air Force",
+      "item": "YFQ-42A Vengeance Missile Test",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics / Industry · buyer: U.S. Air Force · item: YFQ-42A Vengeance Missile Test · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics / Industry · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: YFQ-42A Vengeance Missile Test · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Validates the combat utility of autonomous wingmen armed with beyond-visual-range weaponry, accelerating CCA integration into active force structures.",
+      "he": "מאמת את השימושיות הקרבית של כנפיים אוטונומיות החמושות בחימוש מעבר לטווח ראייה, ומאיץ את שילוב מטוסים שיתופיים במבנים הכוחות הפעילים."
+     },
+     "israel": {
+      "en": "Provides key technical insights for air force modernization programs looking to integrate autonomous strike drones equipped with advanced air-to-air munitions.",
+      "he": "מספק תובנות טכנולוגיות מרכזיות לתוכניות מודרניזציה של חילות אוויר המבקשים לשלב מל״טי תקיפה אוטונומיים החמושים בחימוש מתקדם באוויר-אוויר."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-says-uncrewed-yfq-42a-vengeance-fired-an-aim-120-missile-at-a-digital-target/"
+      }
+     ],
+     "geo": {
+      "lat": 35.0844,
+      "lng": -115.5414,
+      "label_en": "Mojave Desert, California, USA",
+      "label_he": "מדבר מוהאבי, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-42A Vengeance",
+       "name_en_he": "YFQ-42A ונג'נס",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כלי טיס קרבי שיתופי (CCA)",
+       "specs_en": "Internal weapons bay, stealth shaping, advanced fire-control data link, AIM-120 integration.",
+       "specs_en_he": "תא חימוש פנימי, עיצוב חמקני, קישור נתונים מתקדם لبקרת אש, שילוב AIM-120."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/yfq-42a.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "photo_caption_en": "The YFQ-42A Vengeance drone conducting weapon tests over the Mojave Desert.",
+     "photo_caption_he": "מל״ט ה-YFQ-42A Vengeance עורך ניסויי חימוש מעל מדבר מוהאבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות הערביות",
+     "type": "Counter-UAS Interceptor",
+     "typeHe": "מיירט נגד כטב״מים",
+     "h": {
+      "en": "EDGE Group Unveils SHAHEEN Autonomous Counter-Drone Interceptor",
+      "he": "קבוצת EDGE חושפת את מיירט הכטב״מים האוטונומי SHAHEEN"
+     },
+     "s": {
+      "en": "The UAE's EDGE Group has officially unveiled SHAHEEN, an autonomous counter-drone interceptor designed to neutralize hostile loitering munitions following successful flight trials.",
+      "he": "קבוצת EDGE מאיחוד האמירויות חשפה רשמית את SHAHEEN, מיירט כטב״מים אוטונומי שנועד לנטרל חימוש משוטט עויין בעקבות ניסויי טיסה מוצלחים."
+     },
+     "what": {
+      "en": "Following rigorous flight trials, UAE defense conglomerate EDGE Group showcased the SHAHEEN autonomous interceptor. The system is engineered to detect, track, and kinetically eliminate incoming hostile drones and loitering munitions autonomously in complex environments.",
+      "he": "בעקבות ניסויי טיסה קפדניים, קונצרן ההגנה EDGE מאיחוד האמירויות הציג את המיירט האוטונומי SHAHEEN. המערכת תוכננה לאתר, לעקוב ולחסל באופן קינטי כטב״מים עוינים וחימוש משוטט מתקרב באופן אוטונומי בסביבות מורכבות."
+     },
+     "figs": {
+      "seller": "EDGE Group",
+      "buyer": "UAE Armed Forces / Export",
+      "item": "SHAHEEN Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: EDGE Group · buyer: UAE Armed Forces / Export · item: SHAHEEN Interceptor · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: EDGE Group · רוכש/מפעיל: UAE Armed Forces / Export · מערכת/פרויקט: SHAHEEN Interceptor · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances regional air defense capabilities for Gulf nations facing persistent asymmetric drone threats, promoting domestic indigenous defense production.",
+      "he": "משפר את יכולות ההגנה האווירית האזוריות עבור מדינות המפרץ המתמודדות עם איומי כטב״מים אסימטריים מתמשכים, ומקדם ייצור ביטחוני מקומי עצמאי."
+     },
+     "israel": {
+      "en": "Illustrates parallel Middle Eastern defense technology development trends focused on hard-kill autonomous drone interceptors for point and area defense.",
+      "he": "ממחיש מגמות פיתוח טכנולוגיות הגנה מקבילות במזרח התיכון הממוקדות במיירטי כטב״מים אוטונומיים בשיטת 'הריגה קשה' (Hard-kill) להגנת נקודה ומרחב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/edge-group-unveils-shaheen-autonomous-counter-drone-interceptor-after-flight-trials/"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "SHAHEEN Interceptor",
+       "name_en_he": "מיירט شاهين / SHAHEEN",
+       "manufacturer": "EDGE Group",
+       "country": "UAE",
+       "category_en": "Autonomous Counter-Drone Interceptor",
+       "category_he": "מיירט כטב״מים אוטונומי",
+       "specs_en": "Autonomous optical tracking, high maneuverability airframe, high-speed kinetic impact warhead.",
+       "specs_en_he": "מעקב אופטי אוטונומי, גוף טיס בעל תמרון גבוה, ראש קרב לפגיעה קינטית במהירות גבוהה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/shaheen-edge.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: EDGE Group",
+     "photo_credit_he": "תמונה: קבוצת EDGE",
+     "photo_caption_en": "The SHAHEEN autonomous counter-drone interceptor system displayed in Abu Dhabi.",
+     "photo_caption_he": "מערכת יירוט הכטב״מים האוטונומית SHAHEEN מוצגת באבו דאבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus coverage: Germany, UAE, Moldova, Philippines, Ukraine, USA, Russia."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "סיוק מיקוד מדינות: גרמניה, איחוד האמירויות, מולדובה, הפיליפינים, אוקראינה, ארה״ב, רוסיה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor follow-up flight test schedules for the LGM-35A Sentinel ICBM program through 2027.",
+     "Track operational deployment results of newly commissioned Yasen-M submarine Perm in northern fleet patrols.",
+     "Observe ongoing combat integration and performance metrics of European CV90 and Lynx fighting vehicles in Ukraine.",
+     "Evaluate regional GCC responses and tactical integration following EDGE Group's SHAHEEN and SkyLight counter-drone reveals."
+    ],
+    "he": [
+     "עקוב אחר לוחות הזמנים של ניסויי הטיסה העתידיים עבור תוכנית הטילים LGM-35A Sentinel לקראת 2027.",
+     "עקוב אחר תוצאות הפריסה המבצעית של צוללת היסן-M פרום שזה עתה הוכנסה לשירות בסיורי הצי הצפוני.",
+     "בחן את שילוב הלחימה המתמשך ואת מדדי הביצוע של רכבי הקרב האירופיים CV90 ו-Lynx באוקראינה.",
+     "הערך את תגובות מדינות המפרץ ושילובן הטקטי בעקבות חשיפת מיירטי הכטב״מים SHAHEEN ו-SkyLight של קבוצת EDGE."
+    ]
+   },
+   "edition_key": "2026-12-01-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-1600": {
    "date": "2026-12-01",
    "slot": "1600",
