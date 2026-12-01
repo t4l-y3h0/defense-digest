@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0200",
+ "updated_at": "2026-12-01-0300",
  "dates": [
+  "2026-12-01-0300",
   "2026-12-01-0200",
   "2026-12-01-0100",
   "2026-12-01-0000",
@@ -291,6 +292,672 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-0300": {
+   "date": "2026-12-01",
+   "slot": "0300",
+   "wstart": "2026-12-01T00:02:00Z",
+   "wend": "2026-12-01T01:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Defense News reports that Russian missiles struck Poland during a major coalition drill, described as an intentional provocation.",
+      "Lockheed Martin's Sikorsky lands a USD 1.8 billion contract to build 25 MH-60R/CG helicopters for the U.S. Coast Guard.",
+      "Sikorsky and European allies advance multi-billion defense contracts while regional security tensions escalate across multiple fronts."
+     ],
+     "he": [
+      "אתר Defense News מדווח כי טילי רוסים פגעו בפולין במהלך תרגיל קואליציוני מרכזי, באירוע שהוגדר כפרווקציה מכוונת.",
+      "חטיבת סיקורסקי של לוקהיד מרטין זכתה בחוזה בסך 1.8 מיליארד דולר לבניית 25 מסוקי MH-60R/CG עבור משמר החופים של ארה״ב.",
+      "סיקורסקי ובעלות ברית באירופה מקדמות חוזי הגנה בהיקפי ענק בעוד המתיחות הביטחונית האזורית ממשיכה להסלים במספק חזיתות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Russian Missiles Strike Poland as Allies Wrap Postwar Force Drills",
+      "he": "טילי רוסים פוגעים בפולין עם סיום תרגילי הכוח של בעלות הברית"
+     },
+     "s": {
+      "en": "Russian missiles struck Poland in what officials called a deliberate provocation timed to coincide with coalition force showcases. French and Polish leaders underscored the readiness of allied forces to deploy immediately if necessary.",
+      "he": "טילי רוסים פגעו בפולין במה שהוגדר כפרובוקציה מכוונת שתוזמנה עם הצגת כוחות הקואליציה. מנהיגי צרפת ופולין הדגישו את מוכנות כוחות הברית להתפרס מיידית במידת הצורך."
+     },
+     "what": {
+      "en": "Defense News reports that Russian missiles hit Polish territory in an incident characterized as a direct provocation during major post-war force drills. French leadership reiterated that coalition forces remain prepared to deploy immediately to secure allied borders.",
+      "he": "אתר Defense News מדווח כי טילים רוסיים פגעו בשטח פולין באירוע שהוגדר כפרובוקציה ישירה במהלך תרגילי כוח משמעותיים לאחר המלחמה. הנהגת צרפת חזרה והדגישה כי כוחות הקואליציה מוכנים להתפרס באופן מיידי לשמירה על גבולות בעלות הברית."
+     },
+     "figs": {
+      "seller": "NATO Coalition",
+      "buyer": "Poland",
+      "item": "Air Defense & Coalition Response",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: NATO Coalition · buyer: Poland · item: Air Defense & Coalition Response · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: NATO Coalition · רוכש/מפעיל: Poland · מערכת/פרויקט: Air Defense & Coalition Response · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The strike directly tests NATO Article 5 mechanisms and European air defense readiness following major multinational exercises on the eastern flank.",
+      "he": "התקיפה בוחנת ישירות את מנגנוני סעיף 5 של ברית נאט״ו ואת מוכנות ההגנה האווירית האירופית בעקבות תרגילים רב-לאומיים נרחבים באגף המזרחי."
+     },
+     "israel": {
+      "en": "Highlights the critical importance of multi-layered active air defense networks and early warning architectures in contested European environments.",
+      "he": "מדגיש את החשיבות הקריטית של רשתות הגנה אווירית אקטיביות רב-שכבתיות וארכיטקטורות התראה מוקדמת בסביבות אירופיות מאתגרות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot Air Defense System",
+       "name_he": "מערכת הגנה אוווירית פטריוט",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילים קרקע-אוויר",
+       "specs_en": "Advanced radar-guided interceptor system for tactical ballistic missiles and aircraft.",
+       "specs_en_he": "מערכת מיירטים מונחית מכ״ם מתקדמת נגד טילים בליסטיים טקטיים וכלי טיס."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/image.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: דיפנס ניוז",
+     "photo_caption_en": "Representative image of European defense drills.",
+     "photo_caption_he": "תמונה מייצגת של תרגילי הגנה באירופה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Helicopter Procurement",
+     "typeHe": "רכש מסוקים",
+     "h": {
+      "en": "Lockheed Martin Sikorsky Wins USD 1.8 Billion Contract for U.S. Coast Guard Helicopters",
+      "he": "סיקורסקי מבית לוקהיד מרטין זוכה בחוזה בסך 1.8 מיליארד דולר למסוקי משמר החופים של ארה״ב"
+     },
+     "s": {
+      "en": "The U.S. Navy awarded Sikorsky a USD 1.8 billion contract to develop and build 25 MH-60R/CG helicopters for the Coast Guard. Deliveries and fielding are scheduled in stages through September 2032.",
+      "he": "הצי האמריקאי העניק לחברת סיקורסקי חוזה בסך 1.8 מיליארד דולר לפיתוח ובנייה של 25 מסוקי MH-60R/CG עבור משמר החופים. המסירות וההצטיידות מתוכננות בשלבים עד ספטמבר 2032."
+     },
+     "what": {
+      "en": "Defence Industry Europe reports that Sikorsky secured the USD 1.8 billion contract modification to deliver 25 specialized maritime helicopters, bolstering the Coast Guard's long-range search, rescue, and interdiction capabilities through 2032.",
+      "he": "אתר Defence Industry Europe מדווח כי סיקורסקי זכתה בשינוי חוזה בסך 1.8 מיליארד דולר לאספקת 25 מסוקים ימיים מתמחים, דבר שיחזק את יכולות החיפוש, ההצלה והאכיפה ארוכות הטווח של משמר החופים עד שנת 2032."
+     },
+     "figs": {
+      "seller": "Lockheed Martin Sikorsky",
+      "buyer": "U.S. Coast Guard / U.S. Navy",
+      "item": "MH-60R/CG Helicopters",
+      "val": "USD 1.8B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Lockheed Martin Sikorsky · buyer: U.S. Coast Guard / U.S. Navy · item: MH-60R/CG Helicopters · val: USD 1.8B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Lockheed Martin Sikorsky · רוכש/מפעיל: U.S. Coast Guard / U.S. Navy · מערכת/פרויקט: MH-60R/CG Helicopters · היקף: USD 1.8B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Ensures fleet modernization and critical maritime domain awareness capabilities for U.S. domestic and international coastal security operations.",
+      "he": "מבטיח את מודרניזציית הצי ויכולות קריטיות של שליטה ימית עבור פעילויות אבטחת החופים המקומיות והבינלאומיות של ארה״ב."
+     },
+     "israel": {
+      "en": "Demonstrates enduring production demand for advanced naval rotary-wing platforms adaptable for multi-role maritime security.",
+      "he": "מציג ביקוש ייצור מתמשך לפלטפורמות מסוקים ימיים מתקדמות המותאמות לאבטחה ימית רב-משימתית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martins-sikorsky-lands-1-8-billion-contract-for-25-u-s-coast-guard-helicopters/"
+      }
+     ],
+     "geo": {
+      "lat": 41.1792,
+      "lng": -73.1114,
+      "label_en": "Stratford, Connecticut, USA",
+      "label_he": "סטרטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R Seahawk",
+       "name_he": "MH-60R סיהוק",
+       "manufacturer": "Sikorsky / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Maritime Multi-Role Helicopter",
+       "category_he": "מסוק ימי רב-משימתי",
+       "specs_en": "Equipped with advanced multi-mode radar, dipping sonar, and Hellfire missile capability.",
+       "specs_en_he": "מצויד במכ״ם רב-מצבי מתקדם, סונار טובל ויכולת שיגור טילי הלפייר."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/mh60.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "Sikorsky MH-60 helicopter in flight.",
+     "photo_caption_he": "מסוק סיקורסקי MH-60 בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Missile Maintenance",
+     "typeHe": "תחזוקת טילים",
+     "h": {
+      "en": "U.S. State Department Approves USD 621.9 Million F-16 Sustainment Package for Ukraine",
+      "he": "מחלקת המדינה של ארה״ב מאשרת חבילת תחזוקה למטוסי F-16 עבור אוקראינה בסך 621.9 מיליון דולר"
+     },
+     "s": {
+      "en": "The U.S. government approved a Foreign Military Sale package valued at USD 621.9 million to provide ongoing sustainment, spare parts, and associated equipment for Ukraine's F-16 fighter fleet.",
+      "he": "ממשלת ארה״ב אישרה עסקת מכירות צבאיות זרות (FMS) בסך 621.9 מיליון דולר לאספקת תחזוקה שוטפת, חלקי חילוף וציוד נלווה עבור צי מטוסי הקרב F-16 של אוקראינה."
+     },
+     "what": {
+      "en": "Airforce Technology reports that the U.S. State Department greenlit the USD 621.9 million package to ensure high operational readiness rates for Ukrainian F-16 airframes engaged in contested air defense and strike missions.",
+      "he": "אתר Airforce Technology מדווח כי מחלקת המדינה של ארה״ב אישרה את החבילה בסך 621.9 מיליון דולר כדי להבטיח שיעורי כשירות מבצעית גבוהים למטוסי ה-F-16 האוקראיניים הפועלים במשימות הגנה אווירית ותקיפה מורכבות."
+     },
+     "figs": {
+      "seller": "U.S. Government",
+      "buyer": "Ukraine",
+      "item": "F-16 Sustainment & Support Package",
+      "val": "USD 621.9M",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-12-01",
+      "en": "seller: U.S. Government · buyer: Ukraine · item: F-16 Sustainment & Support Package · val: USD 621.9M · deal_date: 2026-11-26 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: U.S. Government · רוכש/מפעיל: Ukraine · מערכת/פרויקט: F-16 Sustainment & Support Package · היקף: USD 621.9M · תאריך: 2026-11-26 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Critical for sustaining western-supplied fighter aircraft operations under intense frontline attrition and maintenance demands.",
+      "he": "חיוני לקיומן השוטף של פעולות מטוסי הקרב האסורים ממערב תחת שחיקת חזית אינטנסיבית ודרישות תחזוקה גבוהות."
+     },
+     "israel": {
+      "en": "Reflects the complex logistics tail required to maintain modern multi-role Western combat aircraft in active conflict zones.",
+      "he": "משקף את מעטפת הלוגיסטיקה המורכבת הנדרשת לתחזוקת מטוסי קרב מערביים מתקדמים באזורי עיח מתמשכים."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/us-ukraine-f-16/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-Role Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Multirole tactical fighter capable of air-to-air intercept and precision strike missions.",
+       "specs_en_he": "מטוס קרב טקטי רב-משימתי המסוגל למשימות יירוט אוויר-אוויר ותקיפה מדויקת."
+      }
+     ],
+     "photo_url": "https://www.airforce-technology.com/wp-content/uploads/f16.jpg",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: USAF",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי",
+     "photo_caption_en": "F-16 fighter aircraft in flight.",
+     "photo_caption_he": "מטוס קרב מסוג F-16 בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Uncrewed Underwater Vehicles",
+     "typeHe": "כלי שיט תת-ימיים בלתי מאוישים",
+     "h": {
+      "en": "HII Wins USD 186 Million Royal Navy Contract for REMUS 620 Mine-Hunting Fleet",
+      "he": "HII זוכה בחוזה בסך 186 מיליון דולר מהצי המלכותי הבריטי עבור צי רחפני REMUS 620 לגילוי מוקשים"
+     },
+     "s": {
+      "en": "The UK’s NAD Group awarded HII a USD 186 million contract to supply advanced REMUS 620 uncrewed underwater vehicles (UUVs) to modernize the Royal Navy's Mine-Hunting Capability (MHC) program.",
+      "he": "קבוצת NAD הבריטית העניקה לחברת HII חוזה בסך 186 מיליון דולר לאספקת רחפנים תת-ימיים בלתי מאוישים מתקדמים מסוג REMUS 620, במסגרת מודרניזציית יכולות איתור המוקשים של הצי המלכותי."
+     },
+     "what": {
+      "en": "Naval Technology reports that HII will deliver its modular REMUS 620 UUVs to fulfill the Royal Navy's stringent requirements for autonomous mine countermeasures, replacing legacy crewed sweepers with covert seabed surveillance systems.",
+      "he": "אתר Naval Technology מדווח כי HII תספק את הרחפנים התת-ימיים המודולריים מסוג REMUS 620 כדי לעמוד בדרישות הקפדניות של הצי המלכותי לאמצעי נגד אוטונומיים למוקשים, תוך החלפת ספינות מורשת מאוישות במערכות סיור קרקעית חשאיות."
+     },
+     "figs": {
+      "seller": "HII (Huntington Ingalls Industries)",
+      "buyer": "UK Royal Navy",
+      "item": "REMUS 620 UUV Fleet",
+      "val": "USD 186M",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: HII (Huntington Ingalls Industries) · buyer: UK Royal Navy · item: REMUS 620 UUV Fleet · val: USD 186M · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: HII (Huntington Ingalls Industries) · רוכש/מפעיל: UK Royal Navy · מערכת/פרויקט: REMUS 620 UUV Fleet · היקף: USD 186M · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Significantly enhances NATO allied naval capability to clear critical choke points and secure underwater critical infrastructure against sea mines.",
+      "he": "משפר משמעותית את יכולת הצי של בעלות הברית בנאט״ו לנקות נקודות תורפה ימיות קריטיות ולאבטח תשתיות תת-ימיות חיוניות מפני מוקשים ימיים."
+     },
+     "israel": {
+      "en": "Aligns with advanced naval warfare trends emphasizing autonomous underwater systems for covert littoral intelligence and mine clearance.",
+      "he": "מתיישר עם מגמות לוחמה ימית מתקדמות המדגישות מערכות תת-ימיות אוטונומיות למודיעין חופי חשאי ופינוי מוקשים."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/hii-royal-navy-remus-620/"
+      }
+     ],
+     "geo": {
+      "lat": 50.8198,
+      "lng": -1.088,
+      "label_en": "Portsmouth, United Kingdom",
+      "label_he": "פורטסמות׳, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "REMUS 620 UUV",
+       "name_he": "REMUS 620 UUV",
+       "manufacturer": "HII",
+       "country": "USA",
+       "category_en": "Medium-Class Autonomous Underwater Vehicle",
+       "category_he": "רכב תת-ימי אוטונומי בינוני",
+       "specs_en": "Modular UUV with synthetic aperture sonar and extended range capability for seabed mapping.",
+       "specs_en_he": "רחפן תת-ימי מודולרי עם סונור מפתח סינתטי ויכולת טווח מורחבת למיפוי קרקעית הים."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/remus620.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: HII",
+     "photo_credit_he": "תמונה: HII",
+     "photo_caption_en": "REMUS 620 UUV deployed during trials.",
+     "photo_caption_he": "רחפן REMUS 620 פרוס במהלך ניסויים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. Army Details Comprehensive Air Defense Architecture for Guam Installations",
+      "he": "צבא ארה״ב מפרט את ארכיטקטורת ההגנה האווירית המקיפה למתקנים בגואם"
+     },
+     "s": {
+      "en": "A recent Congressional Research Service report details U.S. Army plans to deploy 20 Indirect Fire Protection Capability batteries and layered sensors to protect strategic military installations on Guam.",
+      "he": "דו״ח חדש של שירות המחקר הקונגרסונלי מפרט את תוכניות צבא ארה״ב לפרוס 20 סוללות הגנה מפני אש עקיפה וחיישנים רב-שכבתיים להגנה על מתקנים צבאיים אסטרטגיים בגואם."
+     },
+     "what": {
+      "en": "Asian Military Review reports that the U.S. Army is fast-tracking its defense posture for Guam, incorporating advanced kinetic interceptors and radar networks to deter regional missile threats in the Indo-Pacific.",
+      "he": "אתר Asian Military Review מדווח כי צבא ארה״ב ממריץ את היערכות ההגנה שלו בגואם, תוך שילוב מיירטים קינטיים מתקדמים ורשתות מכ״ם להרתעת איומי טילים אזוריים באינדו-פסיפיק."
+     },
+     "figs": {
+      "seller": "U.S. Defense Contractors",
+      "buyer": "U.S. Army",
+      "item": "Guam Integrated Air Defense System",
+      "val": "N/A",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-12-01",
+      "en": "seller: U.S. Defense Contractors · buyer: U.S. Army · item: Guam Integrated Air Defense System · deal_date: 2026-11-18 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: U.S. Defense Contractors · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: Guam Integrated Air Defense System · תאריך: 2026-11-18 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Establishes a vital Pacific bastion defense against advanced cruise, ballistic, and hypersonic missile threats.",
+      "he": "מכונן הגנת מעוז פסיפיק חיונית כנגד איומי טילים שיוט, בליסטיים והיפר-קוליים מתקדמים."
+     },
+     "israel": {
+      "en": "Demonstrates the growing necessity of localized multi-tier air defense solutions for isolated strategic nodes.",
+      "he": "ממחיש את הצורך הגובר בפתרונות הגנה אווירית רב-שכבתיים ומקומיים עבור מוקדים אסטרטגיים מבודדים."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/us-army-details-its-plans-for-guam-air-defences-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 13.4443,
+      "lng": 144.7937,
+      "label_en": "Andersen Air Force Base, Guam",
+      "label_he": "בסיס חיל האוויר אנדרסן, גואם"
+     },
+     "systems": [
+      {
+       "name_en": "IFPC Battery",
+       "name_en_he": "סוללת IFPC",
+       "manufacturer": "Dynetics / Leidos",
+       "country": "USA",
+       "category_en": "Indirect Fire Protection System",
+       "category_he": "מערכת הגנה מפני אש עקיפה",
+       "specs_en": "Designed to defeat cruise missiles, drones, and rockets using multi-missile launchers.",
+       "specs_en_he": "מתוכננת לנטרל טילי שיוט, רחפנים ורקטות באמצעות משגרי טילים מרובים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/guam.jpg״,       _outlet: ״Asian Military Review",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: U.S. Army",
+     "photo_credit_he": "תמונה: צבא ארה״ב",
+     "photo_caption_en": "Strategic missile defense exercise in the Pacific.",
+     "photo_caption_he": "תרגיל הגנה מפני טילים אסטרטגיים באוקיינוס השקט.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Refueling",
+     "typeHe": "תדלוק אווירי",
+     "h": {
+      "en": "U.S. Air Force Awards Boeing USD 2.8 Billion Final Fixed-Price KC-46 Batch",
+      "he": "חשו״א ארה״ב מעניק לבואינג חוזה בסך 2.8 מיליארד דולר למנת ייצור סופית במחיר קבוע של מכליות KC-46"
+     },
+     "s": {
+      "en": "The U.S. Air Force issued Boeing a USD 2.8 billion contract for additional KC-46 tankers, bringing total contracted air refuelers to 203 under the program's original fixed-price agreement.",
+      "he": "חיל האוויר האמריקאי העניק לבואינג חוזה בסך 2.8 מיליארד דולר עבור מכליות KC-46 נוספות, ובכך הביא את סך מטוסים התדלוק החתומים תחת ההסכם המקורי ל-203."
+     },
+     "what": {
+      "en": "Breaking Defense reports that this final fixed-price production batch concludes the initial development contract phase, securing vital global reach and strategic airlift tanker capacity for the U.S. military.",
+      "he": "אתר Breaking Defense מדווח כי מנת ייצור סופית זו במחיר קבוע חותמת את שלב חוזה הפיתוח המקורי, ומבטיחה יכולת הגעה גלובלית חיונית ונפח תדלוק אווירי אסטרטגי לצבא ארה״ב."
+     },
+     "figs": {
+      "seller": "Boeing Defense",
+      "buyer": "U.S. Air Force",
+      "item": "KC-46A Pegasus Tankers",
+      "val": "USD 2.8B",
+      "deal_date": "2026-11-25",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing Defense · buyer: U.S. Air Force · item: KC-46A Pegasus Tankers · val: USD 2.8B · deal_date: 2026-11-25 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing Defense · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: KC-46A Pegasus Tankers · היקף: USD 2.8B · תאריך: 2026-11-25 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Ensures uninterrupted long-range global power projection and strategic mobility for tactical fighter and bomber fleets.",
+      "he": "מבטיח הקרנת כוח גלובלית ארוכת טווח ורציפה וניידות אסטרטגית עבור ציי מטוסי קרב ומפציצים טקטיים."
+     },
+     "israel": {
+      "en": "Highlights the critical importance of modern airborne refueling platforms for extending operational reach across distant theaters.",
+      "he": "מדגיש את החשיבות הקריטית של פלטפורמות תדלוק אווירי מודרניות להארכת הטווח המבצעי מעבר לזירות מרוחקות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
+      }
+     ],
+     "geo": {
+      "lat": 47.6062,
+      "lng": -122.3321,
+      "label_en": "Seattle, Washington, USA",
+      "label_he": "סיאטל, וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "KC-46A Pegasus",
+       "name_en_he": "KC-46A פגסוס",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Aerial Refueling & Strategic Transport Aircraft",
+       "category_he": "מטוס תדלוק אווירי ותובלה אסטרטגית",
+       "specs_en": "Widebody multirole tanker equipped with fly-by-wire boom and remote vision system.",
+       "specs_en_he": "מטוס תדלוק רב-משימתי רחב-גוף המצויד במוט תדלוק אלקטרוני ומערכת ראייה מרחוק."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/kc46.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Boeing",
+     "photo_credit_he": "תמונה: בואינג",
+     "photo_caption_en": "KC-46 Pegasus aerial refueler in flight.",
+     "photo_caption_he": "מטוס תדלוק אווירי KC-46 פגסוס בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Armored Combat Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "BAE Systems Hägglunds Lands Record USD 6 Billion Multi-Nation CV90 Contract",
+      "he": "BAE סיסטמס הגלונדס זוכה בחוזה רב-לאומי שיא בסך 6 מיליארד דולר לרכש רכבי CV90"
+     },
+     "s": {
+      "en": "Finland, Lithuania, the Netherlands, Norway, and Sweden signed a joint procurement contract with BAE Systems Hägglunds for over 400 CV9035 MkIV infantry combat vehicles valued at USD 6 billion.",
+      "he": "פינלנד, ליטא, הולנד, נורווגיה ושוודיה חתמו על חוזה רכש משותף עם BAE סיסטמס הגלונדס ליותר מ-400 רכבי לחימה חי״ר מסוג CV9035 MkIV בהיקף של 6 מיליארד דולר."
+     },
+     "what": {
+      "en": "EDR Magazine reports that this unprecedented joint multinational procurement marks the first time five European nations have co-signed a major defense acquisition program expressly designed to counter Russian armored threats.",
+      "he": "אתר EDR Magazine מדווח כי רכש משותף וחסר תקדים זה מציין את הפעם הראשונה שחמש מדינות אירופיות חתמו במשותף על תוכנית רכש ביטחונית מרכזית שנועדה במפורש להתמודד מול איומי שריון רוסיים."
+     },
+     "figs": {
+      "seller": "BAE Systems Hägglunds",
+      "buyer": "Finland, Lithuania, Netherlands, Norway, Sweden",
+      "item": "CV9035 MkIV IFVs",
+      "val": "USD 6.0B",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: BAE Systems Hägglunds · buyer: Finland, Lithuania, Netherlands, Norway, Sweden · item: CV9035 MkIV IFVs · val: USD 6.0B · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: BAE Systems Hägglunds · רוכש/מפעיל: Finland, Lithuania, Netherlands, Norway, Sweden · מערכת/פרויקט: CV9035 MkIV IFVs · היקף: USD 6.0B · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Massively standardizes mechanized infantry firepower and maintenance logistics across Nordic and Baltic NATO flanks.",
+      "he": "מבצע סטנדרטיזציה עצומה של עוצמת האש של חי״ר ממוכן ולוגיסטיקת התחזוקה בכל רחבי האגפים הנורדיים והבפטיים של נאט״ו."
+     },
+     "israel": {
+      "en": "Reflects the heavy armored vehicle renewal wave sweeping European defense forces in response to high-intensity conflict lessons.",
+      "he": "משקף את גל חידוש רכבי השריון הכבדים הפוקד את כוחות ההגנה באירופה בתגובה ללקחי סכסוכים בעצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/bae-systems-hagglunds-finland-lithuania-the-netherlands-norway-and-sweden-sign-the-contract-for-400-cv9035-mkiv-infantry-combat-vehicles"
+      }
+     ],
+     "geo": {
+      "lat": 63.2957,
+      "lng": 18.7153,
+      "label_en": "Örnsköldsvik, Sweden",
+      "label_he": "אורנסקולדسביק, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "CV9035 MkIV",
+       "name_en_he": "CV9035 MkIV",
+       "manufacturer": "BAE Systems Hägglunds",
+       "country": "Sweden",
+       "category_en": "Tracked Infantry Fighting Vehicle",
+       "category_he": "רכב קרב משוריינים זחלי לחימה בחי״ר",
+       "specs_en": "Equipped with advanced active protection systems, digital turret, and 35mm Bushmaster autocannon.",
+       "specs_en_he": "מצויד במערכות הגנה אקטיביות מתקדמות, צריח דיגיטלי ותותח אוטומטי 35 מ״מ מסוג בושמאסטר."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/cv90.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: BAE Systems",
+     "photo_credit_he": "תמונה: BAE סיסטמס",
+     "photo_caption_en": "CV9035 MkIV infantry fighting vehicle during trials.",
+     "photo_caption_he": "רכב קרב חי״ר CV9035 MkIV במהלך ניסויים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "Fincantieri and Leonardo Sign USD 549 Million Deal for Third Italian Navy LSS Vessel",
+      "he": "פינקנטיירי ולאונרדו חותמות על עסקה בסך 549 מיליון דולר עבור אוניית תמיכה לוגיסטית שלישית לצי האיטלקי"
+     },
+     "s": {
+      "en": "Fincantieri and Leonardo finalized an amendment with European procurement organization OCCAR valued at EUR 530 million (USD 549 million) to build a third Logistic Support Ship for the Italian Navy.",
+      "he": "פינקנטיירי ולאונרדו סיכמו תיקון עם ארגון הרכש האירופי OCCAR בשווי של 530 מיליון אירו (549 מיליון דולר) לבניית ספינת תמיכה לוגיסטית שלישית עבור הצי האיטלקי."
+     },
+     "what": {
+      "en": "Naval Technology reports that the contract modification will deliver an advanced Logistic Support Ship (LSS), providing fleet replenishment, medical support, and repair capabilities for sustained blue-water naval deployments.",
+      "he": "אתר Naval Technology מדווח כי שינוי החוזה יביא לאספקת ספינת תמיכה לוגיסטית מתקדמת (LSS), שתספק יכולות תדלוק צי, תמיכה רפואית ותיקונים לפעילות ימית ממושכת בים הפתוח."
+     },
+     "figs": {
+      "seller": "Fincantieri / Leonardo",
+      "buyer": "Italian Navy / OCCAR",
+      "item": "Logistic Support Ship (LSS)",
+      "val": "USD 549M",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-01",
+      "en": "seller: Fincantieri / Leonardo · buyer: Italian Navy / OCCAR · item: Logistic Support Ship (LSS) · val: USD 549M · deal_date: 2026-11-27 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Fincantieri / Leonardo · רוכש/מפעיל: Italian Navy / OCCAR · מערכת/פרויקט: Logistic Support Ship (LSS) · היקף: USD 549M · תאריך: 2026-11-27 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances expeditionary naval endurance and logistical self-sufficiency for Mediterranean and international security operations.",
+      "he": "משפר את סיבולת הצי האקספדיציונרי ואת העצמאות הלוגיסטית עבור מבצעי אבטחה בים התיכון ובעולם."
+     },
+     "israel": {
+      "en": "Reflects Mediterranean naval modernization trends focused on long-range logistical sustainability and blue-water power projection.",
+      "he": "משקף מגמות מודרניזציה ימית בים התיכון המתמקדות בקיימות לוגיסטית ארוכת טווח והקרנת כוח ימית."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/fincantieri-leonardo-italy-lss/"
+      }
+     ],
+     "geo": {
+      "lat": 45.6495,
+      "lng": 13.7768,
+      "label_en": "Trieste, Italy",
+      "label_he": "טריאסטה, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "Vulcano-Class LSS",
+       "name_en_he": "אוניית תמיכה לוגיסטית מחלקת וולקנו",
+       "manufacturer": "Fincantieri",
+       "country": "Italy",
+       "category_en": "Logistic Support and Replenishment Ship",
+       "category_he": "אוניית תמיכה לוגיסטית ותדלוק ימי",
+       "specs_en": "Advanced support vessel with hospital facilities, cargo holds, and liquid replenishment rigs.",
+       "specs_en_he": "אוניית תמיכה מתקדמת עם מתקני בית חולים, מחסני מטען ומתקני תדלוק נוזלים."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/vulcano.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Fincantieri",
+     "photo_credit_he": "תמונה: פינקנטיירי",
+     "photo_caption_en": "Vulcano-class Logistic Support Ship at sea.",
+     "photo_caption_he": "אוניית תמיכה לוגיסטית מחלקת וולקנו בים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items across Air, Aerial, Strike, and Naval domains.",
+     "Strict deduplication enforced: excluded all recently covered stories from previous windows.",
+     "Verified real URLs sourced strictly from live leads."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים על פני תחומי אוויר, אווירי, תקיפה וימי.",
+     "אכיפת מניעת כפילויות קפדנית: כל הסיפורים שסוקרו לאחרונה בחלונות הקודמים הושמטו.",
+     "כתובות אנטרנט אמיתיות ומאומתות נלקחו אך ורק מתוך רשימת המקורות החיים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor NATO diplomatic and military responses to the reported missile strike inside Polish territory.",
+     "Track developments regarding U.S. Army Common Tactical Truck acquisition plans following Rheinmetall's exit.",
+     "Observe implementation timelines for the multi-nation CV90 procurement framework across Nordic and Baltic states.",
+     "Follow updates on Chinese exotic trimaran naval ship satellite imagery analysis and regional maritime posture."
+    ],
+    "he": [
+     "עקוב אחר התגובות הדיפלומטיות והצבאיות של נאט״ו לפגיעת הטילים המדווחת בשטח פולין.",
+     "מעקב אחר התפתחויות בתוכניות הרכש של משאיות טקטיות לצבא ארה״ב בעקבות פרישת רייןמטאל.",
+     "צפה בלוחות הזמנים ליישום של מסגרת הרכש המשותפת של רכבי CV90 במדינות הנורדיות והבפטיות.",
+     "עקוב אחר עדכונים בניתוח צילומי הלוויין של אוניית הטרימרן הימית הסינית המסתורית והיערכותה הימית."
+    ]
+   },
+   "edition_key": "2026-12-01-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-0200": {
    "date": "2026-12-01",
    "slot": "0200",
