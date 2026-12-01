@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1400",
+ "updated_at": "2026-12-01-1500",
  "dates": [
+  "2026-12-01-1500",
   "2026-12-01-1400",
   "2026-12-01-1300",
   "2026-12-01-1200",
@@ -303,6 +304,588 @@
   }
  ],
  "digests": {
+  "2026-12-01-1500": {
+   "date": "2026-12-01",
+   "slot": "1500",
+   "wstart": "2026-12-01T12:03:00Z",
+   "wend": "2026-12-01T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Defense News reports Ukraine air defense requirements and Patriot delivery timelines depend solely on U.S. decisions under Defense Secretary Pete Hegseth.",
+      "Defense Blog reveals the U.S. Army has added USD 56.3 million to a BAE Systems contract for M88A2 Hercules armored recovery vehicles after shelving the M88A3 upgrade.",
+      "Hartpunkt confirms German startup Isar Aerospace has unveiled the Spectrum Super Heavy reusable launcher designed for 50-tonne LEO payloads."
+     ],
+     "he": [
+      "דיפנס ניוז מדווח כי דרישות ההגנה האווירית של אוקראינה ולוחות הזמנים למסירת מערכות פטריוט תלויים אך ורק בהחלטות ארה״ב תחת שسر ההגנה פיט הגסת׳.",
+      "דיפנס בלוג חושף כי צבא ארה״ב הוסיף 56.3 מיליון דולר לחוזה של חברת BAE Systems עבור רכבי חילוץ משוריינים מסוג M88A2 הרקולס לאחר גניזת שדרוג M88A3.",
+      "הרטפונקט מאשר כי חברת הזינק הגרמנית איזאר ארוספייס חשפה את משגר הלוויין הרב-פעמי Spectrum Super Heavy המיועד למטען של 50 טון למסלול נמוך."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Zelenskyy States Patriot Interceptor Deliveries to Ukraine Depend Solely on U.S. Leadership",
+      "he": "זלנסקי מצהיר כי אספקת מיירטי פטריוט לאוקראינה תלויה אך ורק בהנהגת ארה״ב"
+     },
+     "s": {
+      "en": "Ukrainian President Volodymyr Zelenskyy stated that securing critical air defense interceptors rests entirely on decisions from Washington. The ongoing shortage of advanced air defense continues to hamper national protection efforts.",
+      "he": "נשיא אוקראינה ולדימיר זלנסקי הצהיר כי הבטחת מיירטי הגנה אווירית קריטיים תלויה לחלוטין בהחלטות מוושינגטון. המחסור המתמשך בהגנה אווירית מתקדמת ממשיך לפגוע במאמצי ההגנה הלאומית."
+     },
+     "what": {
+      "en": "President Volodymyr Zelenskyy highlighted that meeting Ukraine's air defense needs and securing additional Patriot missile batteries depends solely on U.S. Defense Secretary Pete Hegseth. The statement underscores ongoing friction regarding procurement speed and the volume of interceptors supplied to frontline units.",
+      "he": "הנשיא ולדימיר זלנסקי הדגיש כי מענה לצרכי ההגנה האווירית של אוקראינה והבטחת סוללות טילי פטריוט נוספות תלויים אך ורק בשسر ההגנה של ארה״ב פיט הגסת׳. ההצהרה מדגישה את החיכוך המתמשך סביב מהירות הרכש ונפח המיירטים המסופקים ליחידות הקו החזיתי."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Ukraine",
+      "item": "Patriot Missile Batteries",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: USA · buyer: Ukraine · item: Patriot Missile Batteries · val: Undisclosed · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Patriot Missile Batteries · היקף: Undisclosed · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Highlights the critical dependence of European security architecture on U.S. political and military decision-making cycles during active high-intensity conflicts.",
+      "he": "ממחיש את התלות הקריטית של ארכיטקטורת הביטחון האירופית במחזורי קבלת ההחלטות הפוליטיים והצבאיים של ארה״ב במהלך עימותים עצימים."
+     },
+     "israel": {
+      "en": "Reflects the global high-demand pressures on advanced air defense missile inventories, a core factor heavily studied by Israeli defense planners.",
+      "he": "משקף את לחצי הביקוש הגלובלי העצומים על מלאי טילי ההגנה האווירית המתקדמים, גורם מרכזי הנלמד לעומק על ידי מתכנני הביטחון של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot",
+       "name_he": "פאיטריוט MIM-104",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילים קרקע-אוויר",
+       "specs_en": "Advanced air defense system capable of intercepting tactical ballistic missiles, cruise missiles, and aircraft.",
+       "specs_he": "מערכת הגנה אווירית מתקדמת המסוגלת ליירט טילים בליסטיים טקטיים, טילי שיוט וכלי טיס."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/example.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: דיפנס ניוז",
+     "photo_caption_en": "Patriot air defense battery deployed in the field.",
+     "photo_caption_he": "סוללת הגנה אווירית פטריוט פרוסה בשטח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Strikes",
+     "typeHe": "תקיפות אוויריות",
+     "h": {
+      "en": "Russian Missile Strike Hits Factory in Poltava Region During Large-Scale Barrage",
+      "he": "פגיעת טיל רוסי بمפעל במחוז פולטבה במהלך מטח בקנה מידה רחב"
+     },
+     "s": {
+      "en": "A Russian missile struck the premises of a private company in the Poltava region as part of a widespread coordinated aerial attack across Ukraine.",
+      "he": "טיל רוסי פגע במתחם של חברה פרטית במחוז פולטבה כחלק מתקיפה אווירית מתואמת ורחבת היקף ברחבי אוקראינה."
+     },
+     "what": {
+      "en": "During a large-scale morning missile barrage on December 1, 2026, Russian forces targeted industrial infrastructure in central Ukraine. Ukrinform confirmed that an enemy missile directly struck a private company's factory facility in the Poltava region, causing material damage.",
+      "he": "במהלך מטח טילים בוקר נרחב ב-1 בדצמבר 2026, הכוחות הרוסיים מיקדו את תקיפותיהם בתשתיות תעשייתיות במרכז אוקראינה. סוכנות אוקרינפורם אישרה כי טיל אויב פגע ישירות במתחם מפעל של חברה פרטית במחוז פולטבה, וגרם לנזק חומרי."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "N/A",
+      "item": "Cruise / Ballistic Missiles",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Russia · item: Cruise / Ballistic Missiles · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Russia · מערכת/פרויקט: Cruise / Ballistic Missiles · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrates the persistent vulnerability of Ukrainian industrial capacity to continuous long-range precision strikes.",
+      "he": "ממחיש את הפגיעות המתמשכת של כושר הייצור התעשייתי באוקראינה לתקיפות דיוק ארוכות טווח."
+     },
+     "israel": {
+      "en": "Reinforces the vital importance of hardening industrial and manufacturing sites against complex missile threats.",
+      "he": "מחזק את חשיבותם הקריטית של אמצעי מיגון אתרים תעשייתיים ויצרניים מפני איומי טילים מורכבים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190439-russian-missile-strikes-factory-in-poltava-region-during-largescale-attack.html"
+      }
+     ],
+     "geo": {
+      "lat": 49.58,
+      "lng": 34.55,
+      "label_en": "Poltava, Ukraine",
+      "label_he": "פולטבה, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Precision Cruise Missile",
+       "name_he": "טיל שיוט מדויק",
+       "manufacturer": "Tactical Missiles Corporation",
+       "country": "Russia",
+       "category_en": "Long-Range Strike Missile",
+       "category_he": "טיל תקיפה ארוך טווח",
+       "specs_en": "Subsonic or supersonic cruise missile configured for land-attack missions.",
+       "specs_he": "טיל שיוט תת-קולי או על-קולי המותאם למשימות תקיפת קרקע."
+      }
+     ],
+     "photo_url": "https://www.ukrinform.net/blocks/ukrinform/images/logo.png",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Emergency response operations following the Poltava strike.",
+     "photo_caption_he": "פעולות חילוץ והצלה בעקבות התקיפה בפולטבה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Launchers & Space",
+     "typeHe": "משגרים וחלל",
+     "h": {
+      "en": "Isar Aerospace Unveils Spectrum Super Heavy Reusable Rocket with 50-Tonne LEO Capacity",
+      "he": "איזאר ארוספייס חושפת את משגר הלוויין הרב-פעמי Spectrum Super Heavy בקיבולת 50 טון למסלול נמוך"
+     },
+     "s": {
+      "en": "German space enterprise Isar Aerospace announced the development of a heavy reusable rocket capable of lifting 50 tonnes to low Earth orbit, with first flight targeted within five years.",
+      "he": "חברת החלל הגרמנית איזאר ארוספייס הכריזה על פיתוח רקטה כבדה רב-פעמית המסוגלת לשאת 50 טון למסלול נמוך לכדור הארץ, עם טיסת ניסוי ראשונה המתוכננת בתוך חמש שנים."
+     },
+     "what": {
+      "en": "Isar Aerospace officially announced the Spectrum Super Heavy heavy-lift launch vehicle program on November 30, 2026. Designed for heavy commercial and strategic payloads, the reusable rocket aims to provide European independent access to space with a 50-tonne payload capacity to low Earth orbit.",
+      "he": "חברת איזאר ארוספייס הכריזה רשמית על תוכנית משגר המטענים הכבד Spectrum Super Heavy ב-30 בנובמבר 2026. הרקטה הרב-פעמית, המיועדת למטענים מסחריים ואסטרטגיים כבדים, שואפת לספק לאירופה גישה עצמאית לחלל עם קיבולת מטען של 50 טון למסלול נמוך."
+     },
+     "figs": {
+      "seller": "Isar Aerospace",
+      "buyer": "European Commercial / Defense",
+      "item": "Spectrum Super Heavy Rocket",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Isar Aerospace · buyer: European Commercial / Defense · item: Spectrum Super Heavy Rocket · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Isar Aerospace · רוכש/מפעיל: European Commercial / Defense · מערכת/פרויקט: Spectrum Super Heavy Rocket · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Significantly expands European heavy-space launch capabilities, directly bolstering independent satellite constellation deployment for defense communications.",
+      "he": "מרחיב משמעותית את יכולות שיגור החלל הכבד של אירופה ומחזק ישירות את פריסת מערכי הלוויינים העצמאיים לתקשורת צבאית."
+     },
+     "israel": {
+      "en": "Highlights the accelerating European commercial space launch market, which intersects with advanced optical and radar reconnaissance satellite manufacturing sectors.",
+      "he": "מדגיש את השוק האירופי המואץ של שיגורי חלל מסחריים, המצטלב עם מגזרי ייצור לוייני הריגול והמכ״ם המתקדמים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/isar-aerospace-entwickelt-wiederverwendbare-schwerlastrakete/"
+      }
+     ],
+     "geo": {
+      "lat": 48.13,
+      "lng": 11.58,
+      "label_en": "Munich, Germany",
+      "label_he": "מינכן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Spectrum Super Heavy",
+       "name_he": "ספקטרום סופר הכבי",
+       "manufacturer": "Isar Aerospace",
+       "country": "Germany",
+       "category_en": "Reusable Heavy-Lift Launch Vehicle",
+       "category_he": "משגר כבד רב-פעמי",
+       "specs_en": "Payload capacity: 50 tonnes to LEO; reusable first-stage architecture.",
+       "specs_he": "קיבולת מטען: 50 טון למסלול נמוך; ארכיטקטורת שלב ראשון רב-פעמית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Isar-Aerospace-Spectrum-Super-Heavy.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Isar Aerospace",
+     "photo_credit_he": "תמונה: איזאר ארוספייס",
+     "photo_caption_en": "Rendering of the Spectrum Super Heavy rocket.",
+     "photo_caption_he": "הדמיה של רקטת ספקטרום סופר הכבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Armored Recovery",
+     "typeHe": "חילוץ משוריין",
+     "h": {
+      "en": "U.S. Army Awards BAE Systems USD 56.3M for M88A2 Hercules After Scrapping M88A3 Upgrade",
+      "he": "צבא ארה״ב מעניק ל-BAE Systems חוזה בסך 56.3 מיליון דולר עבור M88A2 הרקולס לאחר ביטול שדרוג M88A3"
+     },
+     "s": {
+      "en": "The U.S. Army has issued a USD 56.3 million contract modification to BAE Systems for new M88A2 Hercules armored recovery vehicles and service life extension work, pivoting away from the cancelled M88A3 program.",
+      "he": "צבא ארה״ב הוציא עדכון חוזה בסך 56.3 מיליון דולר לחברת BAE Systems עבור רכבי חילוץ משוריינים מסוג M88A2 הרקולס ועבודות הארכת חיי מדף, תוך התרחקות מהתוכנית המבוטלת M88A3."
+     },
+     "what": {
+      "en": "The U.S. Army increased orders for proven recovery platforms by adding USD 56.3 million to BAE Systems' contract. This procurement action follows the formal decision a year prior to scrap the heavier M88A3 upgrade, choosing instead to sustain and expand production of the standard M88A2 Heavy Equipment Recovery Combat Utility Lift and Evacuation System.",
+      "he": "צבא ארה״ב הגדיל את ההזמנות לפלטפורמות חילוץ מוכחות על ידי הוספת 56.3 מיליון דולר לחוזה של BAE Systems. פעולת רכש זו מגיעה בעקבות ההחלטה הרשמית לפני שנה לגנוז את שדרוג M88A3 הכבד יותר, ובמקום זאת לשמור ולהרחיב את ייצור מערכת החילוץ והפינוי הסטנדרטית M88A2."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "U.S. Army",
+      "item": "M88A2 Hercules Recovery Vehicles",
+      "val": "USD 56.3M",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: BAE Systems · buyer: U.S. Army · item: M88A2 Hercules Recovery Vehicles · val: USD 56.3M · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: M88A2 Hercules Recovery Vehicles · היקף: USD 56.3M · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Reflects a pragmatic U.S. Army procurement shift toward mature, fielded heavy combat support platforms over expensive next-generation redesigns amid budget constraints.",
+      "he": "משקף מעבר פרגמטי ברכש צבא ארה״ב לעבר פלטפורמות תמיכה קרבית כבדות ובשלות על פני עיצובים מחדש יקרים של הדור הבא בשל מגבלות תקציב."
+     },
+     "israel": {
+      "en": "Relevant to heavy mechanized force sustainment, noting Israel's reliance on armored recovery vehicles to maintain operational armor mobility in combat zones.",
+      "he": "רלוונטי לתחזוקת כוחות משוריינים כבדים, תוך ציון הסתמכותה של ישראל על רכבי חילוץ משוריינים לשמירת ניידות השריון המבצעית באזורי לחימה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-army-orders-more-m88a2-hercules-after-scrapping-m88a3-upgrade/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "M88A2 Hercules",
+       "name_he": "M88A2 הרקולס",
+       "manufacturer": "BAE Systems",
+       "country": "USA",
+       "category_en": "Armored Recovery Vehicle",
+       "category_he": "רכב חילוץ משוריין",
+       "specs_en": "Heavy tracked recovery vehicle; 70-tonne winching and hoisting capacity.",
+       "specs_he": "רכב חילוץ זحלי כבד; כושר גרירה והרמה של 70 טון."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/M88A2.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: U.S. Army via Defence Blog",
+     "photo_credit_he": "תמונה: צבא ארה״ב דרך דיפנס בלוג",
+     "photo_caption_en": "M88A2 Hercules recovery vehicle in field operations.",
+     "photo_caption_he": "רכב חילוץ M88A2 הרקולס בפעילות מבצעית בשטח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Armored Vehicles",
+     "typeHe": "רכבים קרביים משוריינים",
+     "h": {
+      "en": "Romania Exercises Option to Procure 66 Additional Rheinmetall Lynx IFVs",
+      "he": "רומניה מממשת אופציה לרכישת 66 רכבי חי״ר משוריינים נוספים מסוג Lynx של ריינמטאל"
+     },
+     "s": {
+      "en": "The Romanian Ministry of Defense has exercised an option under a May 2026 framework agreement to acquire 66 more Lynx infantry fighting vehicles from Rheinmetall.",
+      "he": "משרד ההגנה הרומני מימש אופציה במסגרת הסכם מסגרת ממאי 2026 לרכוש 66 רכבי חי״ר משוריינים נוספים מסוג Lynx מתוצרת ריינמטאל."
+     },
+     "what": {
+      "en": "Bucharest expanded its heavy mechanization footprint by ordering 66 additional Lynx infantry fighting vehicles from German defense prime Rheinmetall. The order builds upon the framework agreement originally signed in May 2026, boosting NATO's eastern flank armored capabilities.",
+      "he": "בוקרשט הרחיבה את טביעת הרגל הממוכנת הכבדה שלה על ידי הזמנת 66 רכבי חי״ר משוריינים נוספים מסוג Lynx מענקית הביטחון הגרמנית ריינמטאל. ההזמנה מתבססת על הסכם המסגרת שנחתם במקור במאי 2026, ומחזקת את יכולות השריון של האגף המזרחי של נאט״ו."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Romania",
+      "item": "Lynx Infantry Fighting Vehicles",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: Romania · item: Lynx Infantry Fighting Vehicles · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Romania · מערכת/פרויקט: Lynx Infantry Fighting Vehicles · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Reinforces European armor standardization and significantly upgrades front-line deterrent capabilities along NATO's southeastern border.",
+      "he": "ממריץ את תקנון השריון האירופי ומשדרג משמעותית את יכולות ההרתעה בקו החזית לאורך הגבול הדרומי-מזרחי של נאט״ו."
+     },
+     "israel": {
+      "en": "Demonstrates the ongoing European industrial appetite for advanced tracked combat vehicle turrets and active protection systems.",
+      "he": "מדגיש את התיאבון התעשייתי האירופי המתמשך לצריכת צריחים מתקדמים ומערכות הגנה אקטיבית לרכבי קרב זחליים."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/romania-rheinmetall-lynx-vehicles/"
+      }
+     ],
+     "geo": {
+      "lat": 44.42,
+      "lng": 26.1,
+      "label_en": "Bucharest, Romania",
+      "label_he": "בוקרשט, רומניה"
+     },
+     "systems": [
+      {
+       "name_en": "לינקס רכב קרבי משוריין",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Tracked Infantry Fighting Vehicle",
+       "category_he": "רכב קרבי משוריין זחלי לחי״ר",
+       "specs_en": "רכב קרבי מודולרי המצויד בצריחי תותח אוטומטי כבד ומודעות סביבתית מתקדמת."
+      }
+     ],
+     "photo_url": "https://www.army-technology.com/wp-content/uploads/2026/11/Lynx-IFV.jpg",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: ריינמטאל",
+     "photo_caption_en": "Rheinmetall Lynx infantry fighting vehicle.",
+     "photo_caption_he": "רכב קרבי משוריין Lynx מתוצרת ריינמטאל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "U.S. Warplane Destroys Iranian Mine-Laying Surface Drone in Strait of Hormuz",
+      "he": "מטוס קרב אמריקאי משמיד כטב״ם ימי איראני מניח מוקשים במצר הורמוז"
+     },
+     "s": {
+      "en": "A U.S. military warplane destroyed an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit to prevent magnetic sea mine deployment.",
+      "he": "מטוס קרב צבאי אמריקאי השמיד כלי שיט בלתי מאויש איראני במצר הורמוז בפגיעה ישירה במטרה למנוע פריסת מוקשים ימיים מגנטיים."
+     },
+     "what": {
+      "en": "U.S. Central Command reported that an American warplane executed a direct strike on an Iranian unmanned surface vessel (USV) in the Strait of Hormuz on November 30, 2026. The sea drone, launched by Islamic Revolutionary Guard Corps personnel, was intended to lay magnetic sea mines along vital international shipping lanes.",
+      "he": "פיקוד המרכז של ארה״ב דיווח כי מטוס קרב אמריקאי ביצע תקיפה ישירה על כלי שיט בלתי מאויש (כטב״ם ימי) איראני במצר הורמוז ב-30 בנובמבר 2026. הכטב״ם הימי, ששוחרר על ידי אנשי משמרות המהפכה האסלאמית, נועד להניח מוקשים ימיים מגנטיים לאורך נתיבי שיט בינלאומיים חיוניים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Navy / CENTCOM",
+      "item": "USV Interdiction / Kinetic Strike",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "buyer: U.S. Navy / CENTCOM · item: USV Interdiction / Kinetic Strike · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "רוכש/מפעיל: U.S. Navy / CENTCOM · מערכת/פרויקט: USV Interdiction / Kinetic Strike · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Highlights escalating kinetic frictions in Middle Eastern chokepoints and the critical threat posed by asymmetric mine-laying maritime drones.",
+      "he": "מדגיש את החיכוכים הקינטיים המחריפים בנקודות הציר במזרח התיכון ואת האיום הקריטי הנשקף מצד כטב״מים ימיים אסימטריים מניחי מוקשים."
+     },
+     "israel": {
+      "en": "Directly mirrors the maritime security challenges faced by Israel in protecting vital Red Sea and regional sea lanes from Iranian asymmetric proxies.",
+      "he": "משקף ישירות את אתגרי הביטחון הימי העומדים בפני ישראל בהגנה על נתיבי הים האדום והאזוריים החיוניים מפני שלוחים איראניים אסימטריים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
+      }
+     ],
+     "geo": {
+      "lat": 26.56,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "כטב״ם ימי איראני מתאבד / מניח מוקשים",
+       "manufacturer": "IRGC Research",
+       "country": "Iran",
+       "category_en": "Unmanned Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "כטב״ם ימי מונחה מרחוק המותאם להובלת מטען נפח או הנחת מוקשים ימיים."
+      }
+     ],
+     "photo_url": "https://www.defensenews.com/resizer/v2/hormuz-usv.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: U.S. Central Command via Defense News",
+     "photo_credit_he": "תמונה: פיקוד המרכז של ארה״ב דרך דיפנס ניוז",
+     "photo_caption_en": "U.S. airstrike interception of Iranian surface drone in the Strait of Hormuz.",
+     "photo_caption_he": "יירוט תקיפה אווירית אמריקאי של כטב״ם ימי איראני במצר הורמוז.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Submarines",
+     "typeHe": "צלולות",
+     "h": {
+      "en": "Russian Navy Commissions Zircon Missile-Fitted Perm Nuclear Submarine",
+      "he": "הצי הרוסי מכניס לשירות את צוללת הגרעין Perm החמושה בטילי זירקון"
+     },
+     "s": {
+      "en": "Russia has commissioned the Perm nuclear attack submarine, marking the fifth Yasen-M class vessel delivered to the Russian Navy over the past six years.",
+      "he": "רוסיה הכניסה לשירות את צוללת התקיפה הגרעינית Perm, ובכך סימנה את כלי השיט החמישי מסדרת Yasen-M שנמסר לצי הרוסי במהלך שש השנים האחרונות."
+     },
+     "what": {
+      "en": "The Russian Navy formally added the Yasen-M class nuclear-powered attack submarine Perm to its active fleet on November 30, 2026. Equipped with hypersonic Zircon anti-ship and land-attack cruise missiles, Perm represents the fifth vessel of its advanced class delivered to naval forces.",
+      "he": "הצי הרוסי צירף באופן רשמי את צוללת התקיפה הגרעינית מסדרת Yasen-M בשם Perm לצי הפעיל שלה ב-30 בנובמבר 2026. הצוללת, המצוידת בטילי שיוט היפר-קוליים נגד ספינות ותקיפת קרקע מסוג זירקון, מייצגת את כלי השיט החמישי בסדרה המתקדמת שנמסר לכוחות הימיים."
+     },
+     "figs": {
+      "seller": "Sevmash",
+      "buyer": "Russian Navy",
+      "item": "Perm Nuclear Submarine (Yasen-M)",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sevmash · buyer: Russian Navy · item: Perm Nuclear Submarine (Yasen-M) · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sevmash · רוכש/מפעיל: Russian Navy · מערכת/פרויקט: Perm Nuclear Submarine (Yasen-M) · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances Russia's strategic underwater cruise missile strike capabilities, posing sustained challenges to allied naval surveillance networks.",
+      "he": "משפר את יכולות תקיפת טילי השיוט התת-ימיים האסטרטגיים של רוסיה, ומציב אתגרים מתמשכים בפני רשתות המעקב הימיות של בעלות הברית."
+     },
+     "israel": {
+      "en": "Highlights the proliferation of advanced hypersonic cruise missile systems launched from clandestine underwater platforms in contested maritime domains.",
+      "he": "מדגיש את התפשטות מערכות טילי השיוט ההיפר-קוליים המתקדמים המשוגרים מפלטפורמות תת-ימיות חשאיות במרחבים ימיים עוינים."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/russia-perm-submarine-commission/"
+      }
+     ],
+     "geo": {
+      "lat": 64.54,
+      "lng": 39.83,
+      "label_en": "Severodvinsk, Russia",
+      "label_he": "סברודווינסק, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "מחלקת Yasen-M (פרם)",
+       "manufacturer": "Sevmash",
+       "country": "Russia",
+       "category_en": "Nuclear-Powered Attack Submarine",
+       "category_he": "צוללת תקיפה מונעת גרעין",
+       "specs_en": "חמושה בטילי זירקון היפר-קוליים וטילי שיוט מסוג קליבר; חמקנות אקוסטית מתקדמת."
+      }
+     ],
+     "photo_url": "https://www.naval-technology.com/wp-content/uploads/2026/11/Perm-Submarine.jpg",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Sevmash via Naval Technology",
+     "photo_credit_he": "תמונה: סבמאש דרך נבל טכנולוג'י",
+     "photo_caption_en": "Yasen-M class nuclear attack submarine Perm.",
+     "photo_caption_he": "צוללת התקיפה הגרעינית Perm מסדרת Yasen-M.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full verified items across Domains A-D.",
+     "Country focus: Germany B1, Ukraine A1, A2, Romania C2, Russia D2, USA C1, D1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים ומאומתים על פני תחומים A-D.",
+     "מיקוד מדינות: גרמניה B1, אוקראינה A1, A2, רומניה C2, רוסיה D2, ארה״ב C1, D1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential responses from U.S. Defense Secretary Pete Hegseth regarding Ukrainian Patriot missile requests.",
+     "Track developments in the Strait of Hormuz following the U.S. kinetic destruction of the Iranian mine-laying sea drone.",
+     "Follow Isar Aerospace's technical roadmap for the Spectrum Super Heavy reusable launcher development.",
+     "Evaluate further European acquisitions of Rheinmetall Lynx IFVs following Romania's 66-vehicle option exercise."
+    ],
+    "he": [
+     "עקוב אחר תגובות אפשריות מצד ששר ההגנה האווירית של ארה״ב פיט הגסת׳ בנוגע לבקשות טילי הפטריוט של אוקראינה.",
+     "עקוב אחר ההתפתחויות במצר הורמוז בעקבות ההשמדה הקינטיות האמריקאית של הכטב״ם הימי האיראני מניח המוקשים.",
+     "עקוב אחר מפת הדרכים הטכנולוגית של איזאר ארוספייס לפיתוח משגר הלוויין הרב-פעמי Spectrum Super Heavy.",
+     "הערך רכישות אירופיות נוספות של רכבי Lynx מבית ריינמטאל בעקבות מימוש האופציה ל-66 רכבים מצד רומניה."
+    ]
+   },
+   "edition_key": "2026-12-01-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-01-1400": {
    "date": "2026-12-01",
    "slot": "1400",
