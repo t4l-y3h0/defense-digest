@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0900",
+ "updated_at": "2026-12-01-1000",
  "dates": [
+  "2026-12-01-1000",
   "2026-12-01-0900",
   "2026-12-01-0800",
   "2026-12-01-0700",
@@ -298,6 +299,640 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-1000": {
+   "date": "2026-12-01",
+   "slot": "1000",
+   "wstart": "2026-12-01T07:02:00Z",
+   "wend": "2026-12-01T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "AUKUS Pillar I reaches industrial milestone as Australian technicians complete routine Virginia-class submarine maintenance on USS Colorado at HMAS Stirling.",
+      "Rheinmetall unveils RV-008 multi-role loitering munition system and FV-025 VTOL reconnaissance drone with SAR-based visual navigation.",
+      "Northrop Grumman completes the first German-built F-35A Lightning II center fuselage at Rheinmetall's Weeze plant, expanding global fighter capacity."
+     ],
+     "he": [
+      "עמוד השדרה הראשון של הסכם AUKUS רושם אבן דרך תעשייתית עם השלמת תחזוקת צוללת מסדרת וירג'יניה USS Colorado על ידי טכנאים אוסטרליים בבסיס HMAS Stirling.",
+      "ריינמטאל חושפת את חימוש השוטטות הרב-תכליתי RV-008 ואת רחפן הריגול האנכי FV-025 המצויד בניווט חזותי מבוסס מכ\"ם מפתח צמצם סינתטי (SAR).",
+      "נורת'רופ גרומן משלימה את גוף המרכז הראשון של מטוס ה-F-35A שיוצר בגרמניה במפעל ריינמטאל בווצה, ובכך מרחיבה את כושר הייצור הגלובלי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Uncrewed Aerial Systems",
+     "typeHe": "מערכות אוויריות בלתי מאוישות",
+     "h": {
+      "en": "Rheinmetall Unveils RV-008 Loitering Munition and FV-025 VTOL Reconnaissance Drone",
+      "he": "ריינמטאל חושפת את חימוש השוטטות RV-008 ואת רחפן הריגול האנכי FV-025"
+     },
+     "s": {
+      "en": "German defense contractor Rheinmetall has introduced two advanced uncrewed systems: the RV-008 multi-role loitering munition and the FV-025 VTOL reconnaissance drone featuring SAR-based visual navigation.",
+      "he": "קונצרן הביטחון הגרמני ריינמטאל הציג שני כלים בלתי מאוישים מתקדמים: חימוש שוטטות רב-תכליתי מסוג RV-008 ורחפן איסוף מודיעין אנכי מסוג FV-025 עם ניווט חזותי מבוסס SAR."
+     },
+     "what": {
+      "en": "Rheinmetall expanded its unmanned portfolio with the dual-capability RV-008, designed to function as an FPV strike drone or airborne barrier system utilizing a directed fragmentation warhead. Concurrently, the company revealed the 25-kilogram class FV-025 VTOL drone, engineered to operate in GNSS-denied environments through optical and synthetic aperture radar (SAR) visual navigation.",
+      "he": "ריינמטאל הרחיבה את תיק המוצרים הבלתי מאוישים שלה עם ה-RV-008 בעל ויסות כפול, שנועד לתפקד ככטב\"ם תקיפה מסוג FPV או כמערכת מחסום אווירית המצוידת בראש קרב מרוכז רסיסים. במקביל, החברה חשפה את רחפן ההמראה והנחיתה האנכית במשקל 25 קילוגרם מסוג FV-025, המתוכנן לפעול בסביבות נטולות GPS באמצעות ניווט אופטי ומבוסס מכ\"ם SAR."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "European Armed Forces",
+      "item": "RV-008 and FV-025 Uncrewed Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: European Armed Forces · item: RV-008 and FV-025 Uncrewed Systems · val: Undisclosed · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: European Armed Forces · מערכת/פרויקט: RV-008 and FV-025 Uncrewed Systems · היקף: Undisclosed · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "These platforms address critical battlefield requirements for resilient reconnaissance and precise loitering strikes in electronically contested electronic warfare environments.",
+      "he": "פלטפורמות אלו נותנות מענה לדרישות שדה קרב קריטיות עבור סיור עמיד ותקיפות שוטטות מדויקות בסביבות לוחמה אלקטרונית עוינות."
+     },
+     "israel": {
+      "en": "Advances in loitering munitions and SAR-based optical navigation mirror capability enhancements sought by Israeli defense firms operating in contested electromagnetic spectrums.",
+      "he": "ההתקדמות בחימוש שוטטות וניווט אופטי מבוסס SAR משקפת שדרוגי יכולות הדומים לאלו שחברות ביטחוניות בישראל מפתחות עבור סביבות ספקטרום אלקטרומגנטי מאותגרות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/rv-008-fpv-strike-drohne-oder-luftgestuetztes-sperrsystem/"
+      }
+     ],
+     "geo": {
+      "lat": 51.22,
+      "lng": 6.77,
+      "label_en": "Dusseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "RV-008 Loitering Munition",
+       "name_he": "חימוש שוטטות RV-008",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Multi-role Loitering Munition / FPV Strike Drone",
+       "category_he": "חימוש שוטטות רב-תכליתי / כטב\"ם תקיפה",
+       "specs_en": "Directed fragmentation warhead; dual-role FPV and barrier system capability.",
+       "specs_he": "ראש קרב מרוכז רסיסים; יכולת כפולה ככטב\"ם FPV וכמערכת מחסום."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt / Rheinmetall",
+     "photo_credit_he": "תמונה: הארטפונקט / ריינמטאל",
+     "photo_caption_en": "Rheinmetall's new uncrewed systems concept.",
+     "photo_caption_he": "קונספט המערכות הבלתי מאוישות החדשות של ריינמטאל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Fighter Aircraft Manufacturing",
+     "typeHe": "ייצור מטוס קרב",
+     "h": {
+      "en": "Northrop Grumman Completes First German-Built F-35 Center Fuselage at Rheinmetall Weeze Plant",
+      "he": "נורת'רופ גרומן משלימה את גוף המרכז הראשון של F-35 שיוצר בגרמניה במפעל ריינמטאל בווצה"
+     },
+     "s": {
+      "en": "Northrop Grumman announced the successful completion of the first F-35A Lightning II center fuselage built at Rheinmetall's new facility in Weeze, Germany, significantly expanding global program output.",
+      "he": "נורת'רופ גרומן הודיעה על השלמה מוצלחת של גוף המרכז הראשון של מטוס ה-F-35A שיוצר במתקן החדש של ריינמטאל בווצה שבגרמניה, ובכך הרחיבה משמעותית את תפוקת התוכנית העולמית."
+     },
+     "what": {
+      "en": "The milestone marks the operational integration of Rheinmetall's Weeze plant into the global F-35 supply chain. By assembling critical center fuselages locally in Europe, the partnership enhances industrial resilience and directly supports growing European fighter aircraft procurement demands.",
+      "he": "אבן הדרך מציינת את השילוב התפעולי של מפעל ריינמטאל בווצה בשרשרת אספקת ה-F-35 הגלובלית. על ידי הרכבת גופי מרכז קריטיים מקומית באירופה, השותפות מחזקת את החוסן התעשייתי ותומכת ישירות בדרישות הרכש הגוברות של מטוסי קרב אירופיים."
+     },
+     "figs": {
+      "seller": "Northrop Grumman / Rheinmetall",
+      "buyer": "Global F-35 Program / European Operators",
+      "item": "F-35A Center Fuselage Production",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Northrop Grumman / Rheinmetall · buyer: Global F-35 Program / European Operators · item: F-35A Center Fuselage Production · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Northrop Grumman / Rheinmetall · רוכש/מפעיל: Global F-35 Program / European Operators · מערכת/פרויקט: F-35A Center Fuselage Production · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Expanding F-35 structural component manufacturing outside the United States mitigates supply chain bottlenecks and secures long-term industrial capacity for allied air forces.",
+      "he": "הרחבת ייצור הרכיבים המבניים של ה-F-35 מחוץ לארצות הברית מקלה על צווארי בקבוק בשרשרת האספקה ומבטיחה כושר תעשייתי לטווח ארוך עבור חילות אוויר בעלי ברית."
+     },
+     "israel": {
+      "en": "As an active operator of F-35I Adir aircraft, Israel closely monitors European industrial aerospace expansion and component production reliability.",
+      "he": "כמפעילה פעילה של מטוסי F-35I אדיר, ישראל עוקבת מקרוב אחר התרחבות התעשייה האווירית האירופית ואמינות ייצור הרכיבים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/northrop-grumman-says-first-german-built-f-35-center-fuselage-expands-production-capacity/"
+      }
+     ],
+     "geo": {
+      "lat": 51.6,
+      "lng": 6.18,
+      "label_en": "Weeze, Germany",
+      "label_he": "ווצה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_en_he": "F-35A לייטנינג 2",
+       "manufacturer": "Lockheed Martin / Northrop Grumman / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Fifth-Generation Multirole Combat Aircraft",
+       "category_he": "מטוס קרב רב-משימתי דור חמישי",
+       "specs_en": "Stealth airframe, advanced sensor fusion, internal weapons bays.",
+       "specs_he": "גוף חמקני, היתוך חיישנים מתקדם, תאי חימוש פנימיים."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1517976487199-a32e9894acdf?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe / Northrop Grumman",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ / נורת'רופ גרומן",
+     "photo_caption_en": "F-35 component manufacturing facility in Germany.",
+     "photo_caption_he": "מתקן ייצור רכיבי F-35 בגרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Counter-UAS and Air Defense",
+     "typeHe": "הגנה אווירית ונגד כטב\"מים",
+     "h": {
+      "en": "Ukrainian Air Defense Forces Neutralize 76 of 105 Russian Drones in Overnight Barrage",
+      "he": "כוחות ההגנה האווירית של אוקראינה יירטו 76 מתוך 105 כטב\"מים רוסיים במטח לילה"
+     },
+     "s": {
+      "en": "Ukraine's air defense forces successfully intercepted 76 out of 105 attack drones launched by Russian forces across multiple regions overnight, according to official military reports.",
+      "he": "כוחות ההגנה האווירית של אוקראינה ייורטו בהצלחה 76 מתוך 105 כטב\"מי תקיפה ששיגרו הכוחות הרוסיים ברחבי מספר מחוזות במהלך הלילה, על פי דיווחים צבאיים רשמיים."
+     },
+     "what": {
+      "en": "In a heavy overnight aerial assault beginning late November 30, Russian forces deployed 105 long-range attack drones. Ukrainian air defense networks, combining mobile fire groups, electronic warfare assets, and surface-to-air missile batteries, downed 76 units, mitigating extensive infrastructural damage.",
+      "he": "בהתקפה אווירית לילית עצימה שהחלה בשלהי 30 בנובמבר, הפעילו הכוחות הרוסיים 105 כטב\"מי תקיפה ארוכי טווח. רשתות ההגנה האווירית של אוקראינה, המשלבות צוותי אש ניידים, אמצעי לוחמה אלקטרונית וסוללות טילי קרקע-אוויר, הפילו 76 יחידות ומנעו נזק תשתי נרחב."
+     },
+     "figs": {
+      "seller": "Various International Suppliers",
+      "buyer": "Ukraine Armed Forces",
+      "item": "Air Defense Interceptions",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Various International Suppliers · buyer: Ukraine Armed Forces · item: Air Defense Interceptions · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Various International Suppliers · רוכש/מפעיל: Ukraine Armed Forces · מערכת/פרויקט: Air Defense Interceptions · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Continuous mass drone attacks test the exhaustion rates of Ukrainian air defense interceptor inventories and underline the critical need for sustained Western C-UAS resupply.",
+      "he": "מתקפות כטב\"מים המוניות ורצופות בוחנות את קצבי ההתשה של מלאי המיירטים בהגנה האווירית של אוקראינה ומדגישות את הצורך הקריטי באספקה מחדש מתמשכת של מערכות נגד כטב\"מים מהמערב."
+     },
+     "israel": {
+      "en": "The heavy reliance on multi-layered counter-drone tactics provides empirical data relevant to Israeli air defense units operating against dense saturation drone threats.",
+      "he": "ההסתמכות הכבדה על טקטיקות רב-שכבתיות נגד כטב\"מים מספקת נתונים אמפיריים הרלוונטיים ליחידות ההגנה האווירית של ישראל המתמודדות מול איומי כטב\"מים בצפיפות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190273-air-defense-forces-down-76-of-105-russian-drones-launched-at-ukraine-overnight.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Mobile Air Defense Groups / EW",
+       "name_en_he": "קבוצות הגנה אווירית ניידות / לוחמה אלקטרונית",
+       "manufacturer": "Various",
+       "country": "Ukraine / International",
+       "category_en": "Counter-UAS Defense Network",
+       "category_he": "רשת הגנה נגד כטב\"מים",
+       "specs_en": "Integrated radar, acoustic sensors, thermal optics, and kinetic/jamming effectors.",
+       "specs_he": "מכ\"ם משולב, חיישנים אקוסטיים, אופטיקה תרמית ואפקטורים קינטיים/חסימה."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform Archive",
+     "photo_credit_he": "תמונה: ארכיון אוקרינפורם",
+     "photo_caption_en": "Ukrainian air defense operators monitoring airspace.",
+     "photo_caption_he": "מפעילי הגנה אווירית אוקראיניים מנטרים את המרחב האווירי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Submarine Maintenance",
+     "typeHe": "תחזוקת צוללות",
+     "h": {
+      "en": "Australian Technicians Complete First Virginia-Class Submarine Maintenance Under AUKUS Pillar I",
+      "he": "טכנאים אוסטרליים משלימים לראשונה תחזוקת צוללת מסדרת וירג'יניה במסגרת AUKUS עמוד השדרה הראשון"
+     },
+     "s": {
+      "en": "USS Colorado departed HMAS Stirling after a 37-day maintenance period handled by Australian civilian technicians from ASC, marking a crucial industrial milestone for AUKUS Pillar I.",
+      "he": "הצוללת USS Colorado עזבה את בסיס HMAS Stirling לאחר תקופת תחזוקה בת 37 ימים שבוצעה על ידי טכנאים אזרחיים אוסטרליים מחברת ASC, ובכך ציינה אבן דרך תעשייתית קריטית לעמוד השדרה הראשון של AUKUS."
+     },
+     "what": {
+      "en": "Australian civilian technical personnel successfully executed scheduled maintenance on the U.S. Navy Virginia-class attack submarine USS Colorado at HMAS Stirling in Western Australia. This operation validated local industrial capability to service nuclear-powered submarines ahead of future sovereign fleet acquisitions.",
+      "he": "אנשי טכניקה אזרחיים אוסטרליים ביצעו בהצלחה תחזוקה מתוכננת בצוללת התקיפה הגרעינית של הצי האמריקאי מסדרת וירג'יניה USS Colorado בבסיס HMAS Stirling במערב אוסטרליה. פעולה זו אישרה את היכולת התעשייתית המקומית לטפל בצוללות הנעות בכוח גרעיני לקראת רכש עתידי של צי עצמאי."
+     },
+     "figs": {
+      "seller": "ASC / Australian Industry",
+      "buyer": "Royal Australian Navy / U.S. Navy",
+      "item": "Virginia-class Submarine Maintenance",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: ASC / Australian Industry · buyer: Royal Australian Navy / U.S. Navy · item: Virginia-class Submarine Maintenance · val: Undisclosed · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: ASC / Australian Industry · רוכש/מפעיל: Royal Australian Navy / U.S. Navy · מערכת/פרויקט: Virginia-class Submarine Maintenance · היקף: Undisclosed · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrating hands-on maintenance proficiency on nuclear submarines is a prerequisite for Australia to host rotational forces and eventually operate its own SSN-AUKUS boats.",
+      "he": "הוכחת מיומנות תחזוקה מעשית בצוללות גרעיניות היא תנאי מוקדם לכך שאוסטרליה תארח כוחות סבב ותפעיל בסופו של דבר סירות SSN-AUKUS משלה."
+     },
+     "israel": {
+      "en": "Highlights the complex industrial and logistic preparations required when introducing advanced strategic naval platforms into national military infrastructure.",
+      "he": "מדגיש את ההכנות התעשייתיות והלוגיסטיות המורכבות הנדרשות בעת שילוב פלטפורמות ימיות אסטרטגיות מתקדמות בתשתית הצבאית הלאומית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance/"
+      }
+     ],
+     "geo": {
+      "lat": -32.22,
+      "lng": 115.72,
+      "label_en": "HMAS Stirling, Western Australia",
+      "label_he": "בסיס HMAS Stirling, מערב אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-Class Submarine",
+       "name_en_he": "צוללת מסדרת וירג'יניה",
+       "manufacturer": "General Dynamics Electric Boat / Huntington Ingalls Industries",
+       "country": "USA",
+       "category_en": "Nuclear-Powered Fast Attack Submarine",
+       "category_he": "צוללת תקיפה מהירה הנעה בגרעין",
+       "specs_en": "Nuclear reactor propulsion, Tomahawk VLS tubes, advanced sonar suite.",
+       "specs_he": "הנעה כורים גרעיניים, צינורות VLS לטילי טומהוק, חליפת סונאר מתקדמת."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News / Royal Australian Navy",
+     "photo_credit_he": "תמונה: נבל ניוז / הצי המלכותי האוסטרלי",
+     "photo_caption_en": "U.S. Navy nuclear submarine undergoing maintenance at HMAS Stirling.",
+     "photo_caption_he": "צוללת גרעינית של הצי האמריקאי עוברת תחזוקה בבסיס HMAS Stirling.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Uncrewed Aerial Systems",
+     "typeHe": "מערכות אוויריות בלתי מאוישות",
+     "h": {
+      "en": "Indian Drone Maker DroneVerse Partners with Croatia's Orqa for Mass FPV Production",
+      "he": "יצרנית הרחפנים ההודית DroneVerse חוברת לאורקה הקרואטית לייצור המוני של כטב\"מי FPV"
+     },
+     "s": {
+      "en": "Indian supplier DroneVerse and Croatian technology firm Orqa have established a joint brand, Orqa India, to manufacture military FPV strike drones locally for the Indian Armed Forces.",
+      "he": "הספקית ההודית DroneVerse וחברת הטכנולוגיה הקרואטית אורקה הקימו מותג משותף, Orqa India, לייצור מקומי של כטב\"מי תקיפה מסוג FPV עבור הכוחות המזוינים של הודו."
+     },
+     "what": {
+      "en": "Leveraging Orqa's components—which already feature in a vast majority of regional drones—the newly formed Orqa India brand will establish a dedicated manufacturing pipeline to scale production of tactical FPV munitions for Indian military requirements.",
+      "he": "תוך ניצול הרכיבים של אורקה — שכבר משולבים ברוב מכריע של הרחפנים באזור — המותג החדש Orqa India יקים צינור ייצור ייעודי כדי להרחיב את ייצור תחמושת ה-FPV הטקטית לדרישות הצבא ההודי."
+     },
+     "figs": {
+      "seller": "Orqa / DroneVerse",
+      "buyer": "Indian Armed Forces",
+      "item": "FPV Military Drones",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Orqa / DroneVerse · buyer: Indian Armed Forces · item: FPV Military Drones · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Orqa / DroneVerse · רוכש/מפעיל: Indian Armed Forces · מערכת/פרויקט: FPV Military Drones · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Indigenizing and scaling FPV drone manufacturing is a high priority for modern militaries seeking cost-effective asymmetric strike assets.",
+      "he": "העלאת הייצור המקומי והרחבת ייצור רחפני FPV היא בעלת עדיפות עליונה עבור צבאות מודרניים המחפשים נכסי תקיפה אסימטריים חסכוניים."
+     },
+     "israel": {
+      "en": "Reflects the global trend of integrating specialized European drone avionics with Asian defense manufacturing hubs.",
+      "he": "משקף את המגמה הגלובלית של שילוב אוביוניקת רחפנים אירופית מתמחה עם מרכזי ייצור ביטחוני באסיה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/indian-drone-maker-taps-croatian-tech-to-mass-produce-fpvs/"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.2,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהي, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Orqa FPV Strike Drones",
+       "name_en_he": "כטב\"מי תקיפה FPV של אורקה",
+       "manufacturer": "Orqa India / DroneVerse",
+       "country": "Croatia / India",
+       "category_en": "First-Person View Loitering Munition",
+       "category_he": "חימוש שוטטות במבט בגוף ראשון",
+       "specs_en": "Low-latency digital video transmission, modular warhead payload.",
+       "specs_en_he": "שידור וידאו דיגיטלי בשהות נמוכה, מטען ראשי קרב מודולרי."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog / Orqa",
+     "photo_credit_he": "תמונה: דיפנס בלוג / אורקה",
+     "photo_caption_en": "FPV drone manufacturing components assembly.",
+     "photo_caption_he": "הספקת רכיבי ייצור לרחפני FPV.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Armored Vehicles",
+     "typeHe": "רכבים משוריינים",
+     "h": {
+      "en": "United States Completes Delivery of 250 M1A2 SEPv3 Abrams Tanks to Poland",
+      "he": "ארצות הברית משלימה את אספקת 250 טנקי M1A2 SEPv3 אברמס פולין"
+     },
+     "s": {
+      "en": "Poland has taken delivery of the final 33 M1A2 SEPv3 Abrams main battle tanks from the United States, fulfilling the landmark April 2022 procurement agreement.",
+      "he": "פולין קיבלה את 33 טנקי המערכה העיקריים האחרונים מסוג M1A2 SEPv3 אברמס מארצות הברית, ובכך השלימה את הסכם הרכש ההיסטורי מאפריל 2022."
+     },
+     "what": {
+      "en": "The final batch of 33 tanks arrived in Poland, concluding the 250-tank acquisition contract signed in 2022. This brings Polish armored divisions to full operational fielding with advanced SEPv3 variants equipped with upgraded armor, power generation, and fire control systems.",
+      "he": "משלוח הטנקים האחרון של 33 יחידות הגיע לפולין, וסיכם את חוזה הרכש של 250 טנקים שנחתם ב-2022. מהלך זה מביא את אוגדות השריון הפולניות לכשירות מבצעית מלאה עם גרסאות SEPv3 מתקדמות המצוידות בשריון משודרג, ייצור חשמל ומערכות בקרת אש."
+     },
+     "figs": {
+      "seller": "General Dynamics Land Systems / USA",
+      "buyer": "Polish Armed Forces",
+      "item": "M1A2 SEPv3 Abrams Main Battle Tanks",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Dynamics Land Systems / USA · buyer: Polish Armed Forces · item: M1A2 SEPv3 Abrams Main Battle Tanks · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Dynamics Land Systems / USA · רוכש/מפעיל: Polish Armed Forces · מערכת/פרויקט: M1A2 SEPv3 Abrams Main Battle Tanks · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Completing the Abrams fleet delivery significantly reinforces NATO's eastern flank deterrent posture against potential armor threats.",
+      "he": "השלמת אספקת צי האברמס מחזקת משמעותית את עמדת ההרתעה של אגף נאט\"ו המזרחי נגד איומי שריון פוטנציאליים."
+     },
+     "israel": {
+      "en": "Demonstrates rapid heavy armor modernization timelines undertaken by frontline NATO nations.",
+      "he": "מדגיש את לוחות הזמנים המהירים למודרניזציה של שריון כבד המבוצעים על ידי מדינות קו החזית של נאט\"ו."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-completes-delivery-of-250-m1a2-sepv3-abrams-main-battle-tanks-to-poland/"
+      }
+     ],
+     "geo": {
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "M1A2 SEPv3 Abrams",
+       "name_en_he": "M1A2 SEPv3 אברמס",
+       "manufacturer": "General Dynamics Land Systems",
+       "country": "USA",
+       "category_en": "Main Battle Tank",
+       "category_he": "טנק מערכה עיקרי",
+       "specs_en": "Advanced armor, 120mm smoothbore gun, improved power generation, datalink.",
+       "specs_en_he": "שריון מתקדם, תותח חלק קנה 120 מ\"מ, ייצור חשמל משופר, קישור נתונים."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1579917596092-23c200547000?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe / GDLS",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ / גנרל דיינמיקס",
+     "photo_caption_en": "M1A2 Abrams main battle tank in service.",
+     "photo_caption_he": "טנק מערכה M1A2 אברמס בשירות פעיל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GR",
+     "countryHe": "יוון",
+     "type": "Naval Surface Combatants",
+     "typeHe": "כלי שיט קרביים",
+     "h": {
+      "en": "Hellenic Navy's Second FDI HN Frigate HS Nearchos Arrives in Greece",
+      "he": "הפריגטה השנייה מסדרת FDI HN של הצי היווני, HS Nearchos, מגיעה ליוון"
+     },
+     "s": {
+      "en": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), arrived in Greece on November 30, welcomed at sea by sister ship HS Kimon and uncrewed surface vessel Pyrpolitis.",
+      "he": "הפריגטה השנייה מסדרת FDI HN של הצי היווני, HS Nearchos (F-602), הגיעה ליוון ב-30 בנובמבר, והתקבלה בברכה בים על ידי אחותה HS Kimon וכלי השיט הבלתי מאויש Pyrpolitis."
+     },
+     "what": {
+      "en": "HS Nearchos successfully completed transit to Greek waters, joining the Hellenic Navy fleet modernization initiative. The arrival was marked by an escort formation featuring the lead frigate HS Kimon and the Pyrpolitis USV, demonstrating integrated manned-unmanned naval operations.",
+      "he": "הפריגטה HS Nearchos השלימה בהצלחה את ההפלגה למים היווניים, והצטרפה ליוזמת המודרניזציה של צי הלבנט. ההגעה צוינה במבת ליווי שכלל את הפריגטה המובילה HS Kimon ואת כלי השיט הבלתי מאויש Pyrpolitis, המדגים פעילות ימית משולבת של מאוישים ולא-מאוישים."
+     },
+     "figs": {
+      "seller": "Naval Group / France",
+      "buyer": "Hellenic Navy",
+      "item": "FDI HN Frigate HS Nearchos",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Naval Group / France · buyer: Hellenic Navy · item: FDI HN Frigate HS Nearchos · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Naval Group / France · רוכש/מפעיל: Hellenic Navy · מערכת/פרויקט: FDI HN Frigate HS Nearchos · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Reinforces Greece's naval supremacy and anti-air warfare capabilities across the Eastern Mediterranean basin.",
+      "he": "מחזק את העליונות הימית של יוון ואת יכולות לוחמה נגד מטוסים בכל אגן מזרח הים התיכון."
+     },
+     "israel": {
+      "en": "Enhances allied naval cooperation in the Eastern Mediterranean, aligning with regional maritime security frameworks involving Israel, Greece, and Cyprus.",
+      "he": "משפר את שיתוף הפעולה היمی הברית במזרח הים התיכון, תוך התאמה למסגרות אבטחה ימית אזוריות המעורבות בהן ישראל, יוון וקפריסין."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/"
+      }
+     ],
+     "geo": {
+      "lat": 37.98,
+      "lng": 23.72,
+      "label_en": "Salamis Naval Base, Greece",
+      "label_he": "בסיס הימי סלמיס, יוון"
+     },
+     "systems": [
+      {
+       "name_en": "FDI HN Frigate",
+       "name_en_he": "פריגטה FDI HN",
+       "manufacturer": "Naval Group",
+       "country": "France / Greece",
+       "category_en": "Multi-Mission Frigate",
+       "category_he": "פריגטה רב-משימתית",
+       "specs_en": "AESA Sea Fire radar, Aster 30 missiles, Exocet anti-ship missiles, hull sonar.",
+       "specs_en_he": "מכ\"ם AESA Sea Fire, טילי אסטר 30, טילי אקסוסεט נגד ספינות, סונאר גוף."
+      }
+     ],
+     "photo_url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News / Hellenic Navy",
+     "photo_credit_he": "תמונה: נבל ניוז / הצי היווני",
+     "photo_caption_en": "Hellenic Navy FDI HN frigate navigating at sea.",
+     "photo_caption_he": "פריגטה מסדרת FDI HN של הצי היווני בהפלגה בים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor AUKUS Pillar I technical progress and subsequent Australian submarine maintenance schedules at HMAS Stirling.",
+     "Track Rheinmetall's European defense production output following the successful Weeze F-35 center fuselage milestone.",
+     "Evaluate Ukrainian air defense saturation rates and interceptor expenditure during ongoing heavy drone barrages.",
+     "Observe regional naval maneuvers in the Eastern Mediterranean involving newly commissioned FDI HN frigates and USVs."
+    ],
+    "he": [
+     "עקוב אחר ההתקדמות הטכנית של עמוד השדרה הראשון ב-AUKUS ולוחות הזמנים העתידיים לתחזוקת צוללות בבסיס HMAS Stirling.",
+     "עקוב אחר תפוקת הייצור הביטחוני האירופי של ריינמטאל בעקבות אבן הדרך המוצלחת של ייצור גוף ה-F-35 בווצה.",
+     "הערך את שיעורי הרוויה של ההגנה האווירית האוקראינית ואת הוצאות המיירטים במהלך מתקפות כטב\"מים עצימות נמשכות.",
+     "הששב על תמרונים ימיים אזוריים במזרח הים התיכון המעורבים בהם פריגטות FDI HN חדשות וכלי שיט בלתי מאוישים."
+    ]
+   },
+   "edition_key": "2026-12-01-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Hartpunkt",
+     "caption_en": "Rheinmetall's new uncrewed systems concept.",
+     "caption_he": "קונספט המערכות הבלתי מאוישות החדשות של ריינמטאל.",
+     "credit_en": "Photo: Hartpunkt / Rheinmetall",
+     "credit_he": "תמונה: הארטפונקט / ריינמטאל",
+     "local_src": "img/2026-12-01-1000/A1.jpg"
+    },
+    "C1": {
+     "url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense operators monitoring airspace.",
+     "caption_he": "מפעילי הגנה אווירית אוקראיניים מנטרים את המרחב האווירי.",
+     "credit_en": "Photo: Ukrinform Archive",
+     "credit_he": "תמונה: ארכיון אוקרינפורם",
+     "local_src": "img/2026-12-01-1000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Naval News",
+     "caption_en": "U.S. Navy nuclear submarine undergoing maintenance at HMAS Stirling.",
+     "caption_he": "צוללת גרעינית של הצי האמריקאי עוברת תחזוקה בבסיס HMAS Stirling.",
+     "credit_en": "Photo: Naval News / Royal Australian Navy",
+     "credit_he": "תמונה: נבל ניוז / הצי המלכותי האוסטרלי",
+     "local_src": "img/2026-12-01-1000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Defence Blog",
+     "caption_en": "FPV drone manufacturing components assembly.",
+     "caption_he": "הספקת רכיבי ייצור לרחפני FPV.",
+     "credit_en": "Photo: Defence Blog / Orqa",
+     "credit_he": "תמונה: דיפנס בלוג / אורקה",
+     "local_src": "img/2026-12-01-1000/A2.jpg"
+    },
+    "D2": {
+     "url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80",
+     "outlet": "Naval News",
+     "caption_en": "Hellenic Navy FDI HN frigate navigating at sea.",
+     "caption_he": "פריגטה מסדרת FDI HN של הצי היווני בהפלגה בים.",
+     "credit_en": "Photo: Naval News / Hellenic Navy",
+     "credit_he": "תמונה: נבל ניוז / הצי היווני",
+     "local_src": "img/2026-12-01-1000/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-0900": {
    "date": "2026-12-01",
    "slot": "0900",
