@@ -369,7 +369,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "israel": {
       "en": "Demonstrates modern large-scale drone and missile exchange dynamics relevant to multi-tiered air defense architectures.",
-      "he": "ממחיש דינמיקה מודרנית של חילופי כטב״מים וטילים בהיקף רחב, הרלוונטית לארכיטectורות הגנה אווירית רב-שכבתיות."
+      "he": "ממחיש דינמיקה מודרנית של חילופי כטב״מים וטילים בהיקף רחב, הרלוונטית לארכיטקטורות הגנה אווירית רב-שכבתיות."
      },
      "src": [
       {
@@ -445,7 +445,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "israel": {
       "en": "Reinforces the critical requirement for persistent short-range C-UAS layers around high-value military assets.",
-      "he": "מחזק את הדרישה הקריטית لشכבות הגנה עקביות נגד כטב״מים בטווח קצר סביב נכסים צבאיים בעלי ערך רב."
+      "he": "מחזק את הדרישה הקריטית לשכבות הגנה עקביות נגד כטב״מים בטווח קצר סביב נכסים צבאיים בעלי ערך רב."
      },
      "src": [
       {
@@ -574,7 +574,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "s": {
       "en": "NAVAIR has received the 500th AGM-158C Long Range Anti-Ship Missile (LRASM) all-up round. Concurrently, integration efforts are advancing to equip F-15E and F-15EX strike fighters with the stealthy weapon.",
-      "he": "מרכז אווירי הצי קיבל את יחידת הטיל נגד ספינות ארוך הטווח AGM-158C LRASM ה-500. במקביל, מקודמים מאמצי האינטגרציה לחימוש מטוסי הקريب F-15E ו-F-15EX בטיל החמקן."
+      "he": "מרכז אווירי הצי קיבל את יחידת הטיל נגד ספינות ארוך הטווח AGM-158C LRASM ה-500. במקביל, מקודמים מאמצי האינטגרציה לחימוש מטוסי ה-F-15E ו-F-15EX בטיל החמקן."
      },
      "what": {
       "en": "The milestone delivery highlights the scaled production of the AGM-158C LRASM, designed to penetrate advanced air defenses and strike high-value naval targets at extended ranges. Naval Air Systems Command (NAVAIR) is actively testing and integrating the weapon onto Boeing F-15E Strike Eagles and F-15EX Eagle II fighters to bolster tactical air-to-surface maritime strike capacity.",
@@ -646,7 +646,7 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "כלי שיט שטח",
      "h": {
       "en": "Turkey Delivers Two Patrol Vessels to Eastern Libya's General Khalifa Haftar",
-      "he": "טורקיה מסרה שתי ספינות סיطרה לכוחותיו של הגנרל חליפה חפתר במזרח לוב"
+      "he": "טורקיה מסרה שתי ספינות סיור לכוחותיו של הגנרל חליפה חפתר במזרח לוב"
      },
      "s": {
       "en": "Turkish shipbuilder Dearsan has delivered two naval patrol vessels to forces loyal to East Libyan ruler General Khalifa Haftar. The transfer marks a strategic strengthening of ties between Ankara and Eastern Libya.",
@@ -668,11 +668,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "why": {
       "en": "Alters the naval balance of power in North Africa and expands Turkish defense export footprints in the Mediterranean littoral.",
-      "he": "משנה את מאזן הכוחות הימי בצפון אפריקה ומרחיב את טביעת הרגל של ייצוא הביטחון הטורكي לחופי הים התיכון."
+      "he": "משנה את מאזן הכוחות הימי בצפון אפריקה ומרחיב את טביעת הרגל של ייצוא הביטחון הטורקי לחופי הים התיכון."
      },
      "israel": {
       "en": "Relevant to shifting geopolitical alliances and maritime security dynamics across the Eastern Mediterranean and North African littorals.",
-      "he": "רלוונטי לשינויים בבריתות גיאו-פוליטיות ובדינמיקה של ביטחון יمي במזרח הים התיכון ובצפון אפריקה."
+      "he": "רלוונטי לשינויים בבריתות גיאו-פוליטיות ובדינמיקה של ביטחון ימי במזרח הים התיכון ובצפון אפריקה."
      },
      "src": [
       {
@@ -722,15 +722,15 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "טילים מונחים",
      "h": {
       "en": "Russia's Rostec to Debut 305E Helicopter-Launched Missile at China Airshow",
-      "he": "חברת רוסטec הרוסית תציג לראשונה בסין את טיל ה-305E המשוגר ממסוקים בסלון האווירי"
+      "he": "חברת Rostec הרוסית תציג לראשונה בסין את טיל ה-305E המשוגר ממסוקים בסלון האווירי"
      },
      "s": {
       "en": "Russian state defense group Rostec announced it will showcase the 305E guided missile for the first time in China at the upcoming Airshow China exhibition opening on December 7.",
-      "he": "קבוצת ההגנה הממשלתית הרוסית רוסטec הודיעה כי תציג לראשונה בסין את הטיל המונח 305E בתערוכת Airshow China הקרובה שתפתח ב-7 בדצמבר."
+      "he": "קבוצת ההגנה הממשלתית הרוסית Rostec הודיעה כי תציג לראשונה בסין את הטיל המונח 305E בתערוכת Airshow China הקרובה שתפתח ב-7 בדצמבר."
      },
      "what": {
       "en": "State-owned Rostec is expanding export marketing for its precision weaponry, confirming plans to exhibit the 305E helicopter-launched multi-purpose guided missile at the forthcoming international aerospace exhibition in China. The weapon has seen extensive operational employment in rotary-wing strike roles.",
-      "he": "חברת רוסטec הממשלתית מרחיבה את שיווק הייצוא של אמצעי הלחימה המדויקים שלה, ואישרה תוכניות להציג את הטיל המונח הרב-תכליתי המשוגר ממסוקים 305E בתערוכת החלל והתעופה הבינלאומית בסין. הנשק רשם שימוש מבצעי נרחב בתפקידי תקיפה מכנף סובבת."
+      "he": "חברת Rostec הממשלתית מרחיבה את שיווק הייצוא של אמצעי הלחימה המדויקים שלה, ואישרה תוכניות להציג את הטיל המונח הרב-תכליתי המשוגר ממסוקים 305E בתערוכת החלל והתעופה הבינלאומית בסין. הנשק רשם שימוש מבצעי נרחב בתפקידי תקיפה מכנף סובבת."
      },
      "figs": {
       "seller": "Rostec (Russia)",
@@ -777,7 +777,7 @@ window.DEFENSE_BRIEF_FEED = {
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Russias-Rostec-to-give-305E-helicopter-launched-missile-its-China-debut-at-December-airshow.jpeg",
      "photo_outlet": "Defence Industry Europe",
      "photo_credit_en": "Photo: Rostec",
-     "photo_credit_he": "תמונה: רוסטec",
+     "photo_credit_he": "תמונה: Rostec",
      "photo_caption_en": "305E missile model on display.",
      "photo_caption_he": "דגם טיל 305E בתצוגה.",
      "note": {
@@ -3139,7 +3139,7 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "משפר משמעותית את יכולות התקיפה האסטרטגיות מתחת למים באמצעות אספקת נשק היפר-קולי מבוסס ים."
      },
      "israel": {
-      "en": "Pزsents heightened underwater security challenges in maritime domains where advanced submarine and hypersonic threats converge.",
+      "en": "Presents heightened underwater security challenges in maritime domains where advanced submarine and hypersonic threats converge.",
       "he": "מציב אתגרי אבטחה תת-מימיים מוגברים במרחבים ימיים שבהם מתמזגים איומי צוללות מתקדמות וטילים היפר-קוליים."
      },
      "src": [
@@ -5773,7 +5773,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "Airbus commenced flight testing of autonomous flight control architectures using an H145 helicopter testbed in Germany. This milestone aims to validate algorithms for future uncrewed military rotary-wing platforms like the MQ-72C and U145, enhancing autonomous mission execution.",
-      "he": "איירבאס החלה בניסויי טיסה של ארכיטקטורות בקרת טיסה אוטונומיות באמצעות פלטפורמת ניסוי של מסוק H145 בגרמניה. אבן דרך זו נועדה לאמת אלגוריתמים עבור פלטפורמות כנף סובت בלתי מאוישות צבאיות עתידיות כמו MQ-72C ו-U145, ולשפר את ביצוע המשימות האוטונומי."
+      "he": "איירבאס החלה בניסויי טיסה של ארכיטקטורות בקרת טיסה אוטונומיות באמצעות פלטפורמת ניסוי של מסוק H145 בגרמניה. אבן דרך זו נועדה לאמת אלגוריתמים עבור פלטפורמות כנף סובב בלתי מאוישות צבאיות עתידיות כמו MQ-72C ו-U145, ולשפר את ביצוע המשימות האוטונומי."
      },
      "figs": {
       "seller": "Airbus",
@@ -5816,7 +5816,7 @@ window.DEFENSE_BRIEF_FEED = {
        "manufacturer": "Airbus Helicopters",
        "country": "Germany / Europe",
        "category_en": "Uncrewed Rotary-Wing Platform",
-       "category_he": "פלטפורמת כנף סובت בלתי מאוישת",
+       "category_he": "פלטפורמת כנף סובב בלתי מאוישת",
        "specs_en": "Advanced flight control computers, LiDAR sensors, and neural-net pathfinding algorithms.",
        "specs_en_he": "מחשבי בקרת טיסה מתקדמים, חיישני LiDAR ואלגוריתמים למציאת נתיבים ברשת עצבית."
       }
@@ -6084,7 +6084,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "Leonardo DRS CEO John Baylouny confirmed that the merger with Raft directly addresses the defense sector's pressing requirement to fuse disparate sensor data—including infrared, color, radio frequency, radar, and laser sensors—with advanced computing architecture into a single coherent tactical picture.",
-      "he": "מנכ״ל לאונרדו DRS, ג'ון ביילউনি, אישר שהמיזוג עם Raft נותן מענה ישיר לדרישה הדחופה של מגזר הביטחון לאחד נתוני חיישנים שונים — הכוללים אינפרא-אדום, צבע, תדר רדיו, מכ״ם וחיישני לייזר — יחד עם ארכיטקטורת מחשוב מתקדמת לכדי תמונה טקטית אחידה ומגובשת."
+      "he": "מנכ״ל לאונרדו DRS, ג'ון ביילון, אישר שהמיזוג עם Raft נותן מענה ישיר לדרישה הדחופה של מגזר הביטחון לאחד נתוני חיישנים שונים — הכוללים אינפרא-אדום, צבע, תדר רדיו, מכ״ם וחיישני לייזר — יחד עם ארכיטקטורת מחשוב מתקדמת לכדי תמונה טקטית אחידה ומגובשת."
      },
      "figs": {
       "seller": "Raft",
@@ -6370,7 +6370,7 @@ window.DEFENSE_BRIEF_FEED = {
       "Hartpunkt confirms German startup Isar Aerospace has unveiled the Spectrum Super Heavy reusable launcher designed for 50-tonne LEO payloads."
      ],
      "he": [
-      "דיפנס ניוז מדווח כי דרישות ההגנה האווירית של אוקראינה ולוחות הזמנים למסירת מערכות פטריוט תלויים אך ורק בהחלטות ארה״ב תחת שسر ההגנה פיט הגסת׳.",
+      "דיפנס ניוז מדווח כי דרישות ההגנה האווירית של אוקראינה ולוחות הזמנים למסירת מערכות פטריוט תלויים אך ורק בהחלטות ארה״ב תחת שר ההגנה פיט הגסת׳.",
       "דיפנס בלוג חושף כי צבא ארה״ב הוסיף 56.3 מיליון דולר לחוזה של חברת BAE Systems עבור רכבי חילוץ משוריינים מסוג M88A2 הרקולס לאחר גניזת שדרוג M88A3.",
       "הרטפונקט מאשר כי חברת הזינק הגרמנית איזאר ארוספייס חשפה את משגר הלוויין הרב-פעמי Spectrum Super Heavy המיועד למטען של 50 טון למסלול נמוך."
      ]
@@ -6398,7 +6398,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "President Volodymyr Zelenskyy highlighted that meeting Ukraine's air defense needs and securing additional Patriot missile batteries depends solely on U.S. Defense Secretary Pete Hegseth. The statement underscores ongoing friction regarding procurement speed and the volume of interceptors supplied to frontline units.",
-      "he": "הנשיא ולדימיר זלנסקי הדגיש כי מענה לצרכי ההגנה האווירית של אוקראינה והבטחת סוללות טילי פטריוט נוספות תלויים אך ורק בשسر ההגנה של ארה״ב פיט הגסת׳. ההצהרה מדגישה את החיכוך המתמשך סביב מהירות הרכש ונפח המיירטים המסופקים ליחידות הקו החזיתי."
+      "he": "הנשיא ולדימיר זלנסקי הדגיש כי מענה לצרכי ההגנה האווירית של אוקראינה והבטחת סוללות טילי פטריוט נוספות תלויים אך ורק בשר ההגנה של ארה״ב פיט הגסת׳. ההצהרה מדגישה את החיכוך המתמשך סביב מהירות הרכש ונפח המיירטים המסופקים ליחידות הקו החזיתי."
      },
      "figs": {
       "seller": "USA",
@@ -6466,7 +6466,7 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "תקיפות אוויריות",
      "h": {
       "en": "Russian Missile Strike Hits Factory in Poltava Region During Large-Scale Barrage",
-      "he": "פגיעת טיל רוסי بمפעל במחוז פולטבה במהלך מטח בקנה מידה רחב"
+      "he": "פגיעת טיל רוסי במפעל במחוז פולטבה במהלך מטח בקנה מידה רחב"
      },
      "s": {
       "en": "A Russian missile struck the premises of a private company in the Poltava region as part of a widespread coordinated aerial attack across Ukraine.",
@@ -6591,7 +6591,7 @@ window.DEFENSE_BRIEF_FEED = {
        "category_en": "Armored Recovery Vehicle",
        "category_he": "רכב חילוץ משוריין",
        "specs_en": "Heavy tracked recovery vehicle; 70-tonne winching and hoisting capacity.",
-       "specs_he": "רכב חילוץ זحלי כבד; כושר גרירה והרמה של 70 טון."
+       "specs_he": "רכב חילוץ זחלי כבד; כושר גרירה והרמה של 70 טון."
       }
      ],
      "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3822.jpg",
@@ -7073,7 +7073,7 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "he": [
       "קוונטום סיסטמס זוכה בחוזים למימון גרמני לאספקת מיירטים נגד כטב״מים לחיזוק הגנת המרחב האווירי של מולדובה.",
-      "כטב״ם הקרב השיתופי YFQ-42A מבית ג'נרל אטומיקס שיגר בהצלחה טיל אוויר-אוויר מסוג AIM-120 מתוך תא חיصון פנימי מעל מדבר קליפורניה.",
+      "כטב״ם הקרב השיתופי YFQ-42A מבית ג'נרל אטומיקס שיגר בהצלחה טיל אוויר-אוויר מסוג AIM-120 מתוך תא חימוש פנימי מעל מדבר קליפורניה.",
       "בואינג השלימה את תקיפת הקרקע האוטונומית הראשונה של כטב״ם ה-MQ-28 Ghost Bat באמצעות פצצת GBU-39/B נגד מטרה מסומנת."
      ]
     }
@@ -7096,7 +7096,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "s": {
       "en": "The U.S. Air Force has awarded Amentum a cost-plus-fixed-fee task order worth up to USD 5.24 billion for ICBM engineering support. The contract covers both the legacy Minuteman III and the developing LGM-35A Sentinel missile system through mid-2035.",
-      "he": "חיל האוויר האמריקאי העניק לאמנטום הזמנת עבודה בעלות-פלוס-עמولة קבועה בשווי של עד 5.24 מיליארד דולר לתמיכה הנדסית בטילים בליסטיים בין-יבשתיים. החוזה מכסה הן את המינוטמן 3 הוותיק והן את מערכת טילי הסנטינל LGM-35A המתפתחת עד אמצע שנת 2035."
+      "he": "חיל האוויר האמריקאי העניק לאמנטום הזמנת עבודה בעלות-פלוס-עמלה קבועה בשווי של עד 5.24 מיליארד דולר לתמיכה הנדסית בטילים בליסטיים בין-יבשתיים. החוזה מכסה הן את המינוטמן 3 הוותיק והן את מערכת טילי הסנטינל LGM-35A המתפתחת עד אמצע שנת 2035."
      },
      "what": {
       "en": "Amentum will provide technical, engineering, and integration services for the U.S. strategic deterrent triad's land-based leg, ensuring continuous operational readiness of aging and upcoming nuclear assets.",
@@ -7915,11 +7915,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "s": {
       "en": "Israeli forces eliminated Nafed Nagi Ghazi Masran, a Hamas naval cell commander who participated in the October 7 onslaught against Nir Yitzhak and Mivtachim, during a precise strike in Rafah.",
-      "he": "כוחות צה״ל ושב״כ חיסלו את נאפד נאגי גאזי מצראן, ראש חולייה במערך הימי של חמאס אשר השתתף בטבח 7 באוקטובר بنيר יצחק ומבטחים, בתקיפה מדויקת ברפיח."
+      "he": "כוחות צה״ל ושב״כ חיסלו את נאפד נאגי גאזי מצראן, ראש חולייה במערך הימי של חמאס אשר השתתף בטבח 7 באוקטובר בניר יצחק ומבטחים, בתקיפה מדויקת ברפיח."
      },
      "what": {
       "en": "In a joint operation conducted by the IDF and Shin Bet in the Rafah area, strike assets eliminated Nafed Nagi Ghazi Masran. Masran was identified as a cell commander within Hamas's naval military wing who directly took part in the amphibious and land infiltration into Israeli communities during the October 7, 2023, massacre.",
-      "he": "בפעילות משותפת של צה״ל ושב״כ במרחב רפיח, חוסל המחבל נאפד נאגי גאזי מצראן. מצראן זוהى כראש חולייה בזרוע הצבאית של חמאס אשר השתתף באופן פעיל בפשיטה על יישובי העוטף ניר יצחק ומבטחים בטבח 7 באוקטובר 2023."
+      "he": "בפעילות משותפת של צה״ל ושב״כ במרחב רפיח, חוסל המחבל נאפד נאגי גאזי מצראן. מצראן זוהה כראש חולייה בזרוע הצבאית של חמאס אשר השתתף באופן פעיל בפשיטה על יישובי העוטף ניר יצחק ומבטחים בטבח 7 באוקטובר 2023."
      },
      "figs": {
       "seller": "IDF / IAF",
@@ -8674,7 +8674,7 @@ window.DEFENSE_BRIEF_FEED = {
       "Smart Shooter secures a USD 1.1 million counter-drone fire control system contract with a new European NATO government customer."
      ],
      "he": [
-      "מהנדسي אוגדת עזה בצה״ל השלימו את הקמת מכשול הקו הצהוב בדרום רצועת עזה, הכולל תלולית עפר ותעלה.",
+      "מהנדסי אוגדת עזה בצה״ל השלימו את הקמת מכשול הקו הצהוב בדרום רצועת עזה, הכולל תלולית עפר ותעלה.",
       "חברת אלביט מערכות ו-RP Optical Lab מעמיקות את השותפות האסטרטגית הטכנולוגית שלהן באלקטרו-אופטיקה צבאית מתקדמת.",
       "חברת Smart Shooter זכתה בחוזה למערכות בקרת אש נגד רחפנים בסך 1.1 מיליון אירו/דולר מלקוח ממשלתי אירופי חדש בנאט״״ל."
      ]
@@ -8743,7 +8743,7 @@ window.DEFENSE_BRIEF_FEED = {
        "category_en": "Collaborative Combat Aircraft (CCA)",
        "category_he": "כטב״ם קרב משולב",
        "specs_en": "Stealth airframe, internal weapon bays, advanced autonomous swarm and wingman networking.",
-       "specs_he": "גוף חמקן, תאי חיصון פנימיים, רשת תקשורת נחילית ואוטונומית מתקדמת."
+       "specs_he": "גוף חמקן, תאי חימוש פנימיים, רשת תקשורת נחילית ואוטונומית מתקדמת."
       }
      ],
      "photo_url": "https://pbs.twimg.com/media/HYa8OrEbwAA-aN4.jpg?name=orig",
@@ -9662,7 +9662,7 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "he": [
       "הודו מעדכנת מערכות הגנה נקודתיות במסגרת חוזה מרכזי מול התעשייה האווירית לשדרוג מערכות ברק-1.",
-      "בעלות ברית אירופיות סוגרות חוזה רכש ענק בשווי 6 מיליארד דולר עבור יותר מ-400 רכבי חיе רגלים מסוג CV90.",
+      "בעלות ברית אירופיות סוגרות חוזה רכש ענק בשווי 6 מיליארד דולר עבור יותר מ-400 רכבי חיל רגלים מסוג CV90.",
       "משמר החופים האמריקאי חושף את גרסת המסוק החדשה MH-60R/CG שתחליף את מסוקי ה-MH-65 דולפין המיושנים."
      ]
     }
@@ -9734,7 +9734,7 @@ window.DEFENSE_BRIEF_FEED = {
        "category_en": "Maritime Patrol & Search and Rescue Helicopter",
        "category_he": "מסוק סיור ימי וחיפוש והצלה",
        "specs_en": "Twin turboshaft engines; advanced multimode radar; FLIR and dipping sonar capabilities.",
-       "specs_he": "מנועי טורבו-ציר כפולים; מכ״ם רב-מצבי מתקדם; יכולות FLIR וסונار טובל."
+       "specs_he": "מנועי טורבו-ציר כפולים; מכ״ם רב-מצבי מתקדם; יכולות FLIR וסונאר טובל."
       }
      ],
      "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/mh-60r-cg-version-for-the-us-coast-guard-unveiled.jpg?w=1200",
@@ -9956,7 +9956,7 @@ window.DEFENSE_BRIEF_FEED = {
      "עקוב אחר לוחות זמנים ליישום חוזה השדרוג של מערכת ברק-1 של התעשייה האווירית עבור הצי ההודי.",
      "עקוב אחר תוצאות הניסויים המבצעיים של מערכות המארזים Enduring Shield של צבא ארה״ב בדרום קוריאה.",
      "בחן ניסויים להגנה על תשתיות תת-ימיות בים הבלטי של נאט״ו באמצעות כלי השיט Vanta 24 USV.",
-     "עקוב אחר עדכונים על אבני דרך ברכש רכבי הקْرב המשוריינים CV90 במסגרת רב-לאומית של נאט״ו באירופה."
+     "עקוב אחר עדכונים על אבני דרך ברכש רכבי הקרב המשוריינים CV90 במסגרת רב-לאומית של נאט״ו באירופה."
     ]
    },
    "edition_key": "2026-12-01-0500",
@@ -10097,7 +10097,7 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "he": [
       "בלגיה משלבת רקטות מונחות לייזר במטוסי F-16 כדי להתמודד עם כטב״מים מתאבדים רוסיים, בהתאם ללקחי הלחימה באוקראינה.",
-      "ג'נרל אטומיקס רושמת ציון דרך היסטורי בשיגור טיל אוויר-אוויר ממפרץ החימוש של כטב״م מסוג CCA.",
+      "ג'נרל אטומיקס רושמת ציון דרך היסטורי בשיגור טיל אוויר-אוויר ממפרץ החימוש של כטב״מ מסוג CCA.",
       "נשיא אזרבייג'ן אילהם אלייב מתכונן לביקור רמי דרג בבית הלבן לחתימה על אמנת שותפות אסטרטגית מקיפה."
      ]
     }
@@ -10120,7 +10120,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "s": {
       "en": "The Belgian Air Force has equipped its F-16 fighter jets deployed for Baltic airspace policing with local laser-guided rockets. This adaptation directly applies lessons learned from Ukraine regarding cost-effective drone interception.",
-      "he": "חיל האוויר הבלגي חימש את מטוסי ה-F-16 שלו הפרוסים במשימות שיטור אווירי בבשת ברקטות מונחות לייזר מתוצרת מקומית. התאמה זו מיישמת ישירות את לקחי אוקראינה לגבי יירוט כטב״מים משתלם מבחינה כלכלית."
+      "he": "חיל האוויר הבלגי חימש את מטוסי ה-F-16 שלו הפרוסים במשימות שיטור אווירי בבלטיה ברקטות מונחות לייזר מתוצרת מקומית. התאמה זו מיישמת ישירות את לקחי אוקראינה לגבי יירוט כטב״מים משתלם מבחינה כלכלית."
      },
      "what": {
       "en": "Defense Minister statements confirm that Belgian F-16 jets operating in Baltic airspace protection missions have integrated domestically produced laser-guided rockets. The upgrade targets low-cost loitering munitions and attack drones, mirroring successful operational adaptations observed across the Ukrainian frontline.",
@@ -10869,7 +10869,7 @@ window.DEFENSE_BRIEF_FEED = {
        "category_en": "Maritime Multi-Role Helicopter",
        "category_he": "מסוק ימי רב-משימתי",
        "specs_en": "Equipped with advanced multi-mode radar, dipping sonar, and Hellfire missile capability.",
-       "specs_en_he": "מצויד במכ״ם רב-מצבי מתקדם, סונار טובל ויכולת שיגור טילי הלפייר."
+       "specs_en_he": "מצויד במכ״ם רב-מצבי מתקדם, סונאר טובל ויכולת שיגור טילי הלפייר."
       }
      ],
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martins-Sikorsky-lands-1.8-billion-contract-for-25-U.S.-Coast-Guard-helicopters.jpg",
@@ -13186,7 +13186,7 @@ window.DEFENSE_BRIEF_FEED = {
        "category_en": "Nuclear-Powered Fleet Submarine",
        "category_he": "צוללת תקיפה בעלת הנעה גרעינית",
        "specs_en": "Nuclear propulsion, Tomahawk cruise missile capability, advanced sonar suites.",
-       "specs_he": "הנעה גרעינית, יכולת טילי שיוט מסוג טומהוק, מערכות סונار מתקדמות."
+       "specs_he": "הנעה גרעינית, יכולת טילי שיוט מסוג טומהוק, מערכות סונאר מתקדמות."
       }
      ],
      "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/230025_05-1920x1040-1.jpg",
@@ -13614,7 +13614,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "Esh-Tech spent two intense weeks firing its DroneLight laser at various targets in the field alongside defense partners. Unlike traditional high-energy lasers that require maintaining a continuous beam on a target for several seconds, DroneLight employs rapid short pulses to punch catastrophic holes in hostile drones nearly instantaneously.",
-      "he": "חברת Esh-Tech בילתה שבועיים אינטנסיבי בניסוי לייזר ה-DroneLight שלה מול מטרות שונות בשטח לצד שותפי ביטחון. בניגוד ללייzers אנרגיה גבוהה מסורתיים הדורשים שמירה על קרן רציפה למשך מספר שניות, DroneLight מפעילה פולסים קצרים ומהירים ליצירת חורים קריטיים ברחפנים עוינים כמעט באופן מיידי."
+      "he": "חברת Esh-Tech בילתה שבועיים אינטנסיביים בניסוי לייזר ה-DroneLight שלה מול מטרות שונות בשטח לצד שותפי ביטחון. בניגוד ללייזרים בעלי אנרגיה גבוהה מסורתיים הדורשים שמירה על קרן רציפה למשך מספר שניות, DroneLight מפעילה פולסים קצרים ומהירים ליצירת חורים קריטיים ברחפנים עוינים כמעט באופן מיידי."
      },
      "figs": {
       "seller": "Esh-Tech",
@@ -14565,7 +14565,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "According to Ukrainian defense officials, targeted mid-range strike operations have systematically dismantled several Russian high-end air defense and ballistic missile systems. The tactical shift reflects improved intelligence-gathering and the expanded use of specialized precision munitions.",
-      "he": "על פי גורמי הגנה אוקראינים, פעולות תקיפה ממוקדות לטווח בינוני פירקו שיטתית מספר מערכות הגנה אווירית וטילים בליסטיים מתקדמות של רוסיה. השינוי הטקטי משקף איסוף מודיעין משופר ושימוש מורחב בתחמושת מדויקת מתخصצת."
+      "he": "על פי גורמי הגנה אוקראינים, פעולות תקיפה ממוקדות לטווח בינוני פירקו שיטתית מספר מערכות הגנה אווירית וטילים בליסטיים מתקדמות של רוסיה. השינוי הטקטי משקף איסוף מודיעין משופר ושימוש מורחב בתחמושת מדויקת מתמחה."
      },
      "figs": {
       "seller": "N/A",
@@ -15136,7 +15136,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "The construction imagery from the Isogo shipyard confirms steady progress on Japan's second ASEV hull. These massive surface combatants are designed to carry Aegis baseline systems and advanced interceptor missiles to provide comprehensive ballistic missile defense for the Japanese archipelago.",
-      "he": "צילומי הבנייה ממספנת איזוגו מאשרים התקדמות יציבה בגוף ה-ASEV השני של יפן. לוחמי שטח עצומים אלו מתוכננים לשאת מערכות בסיס איגيس ומיירטי טילים מתקדמים כדי לספק הגנה מקיפה מפני טילים בליסטיים לארכיפלג היפני."
+      "he": "צילומי הבנייה ממספנת איזוגו מאשרים התקדמות יציבה בגוף ה-ASEV השני של יפן. לוחמי שטח עצומים אלו מתוכננים לשאת מערכות בסיס איג'יס ומיירטי טילים מתקדמים כדי לספק הגנה מקיפה מפני טילים בליסטיים לארכיפלג היפני."
      },
      "figs": {
       "seller": "Japan Marine United",
@@ -15150,7 +15150,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "why": {
       "en": "Dedicated maritime ballistic missile defense ships are vital for countering growing regional hypersonic and ballistic missile proliferation.",
-      "he": "ספינות הגנה ימיות ייעודיות מפני טילים בליסטיים חיוניות להתמודדות עם התפשטות גוברת של טילים היפר-קוליים وبליסטיים אזוריים."
+      "he": "ספינות הגנה ימיות ייעודיות מפני טילים בליסטיים חיוניות להתמודדות עם התפשטות גוברת של טילים היפר-קוליים ובליסטיים אזוריים."
      },
      "israel": {
       "en": "Japan's advanced naval air defense architecture shares operational concepts with Israeli maritime missile defense integration on Sa'ar 6 corvettes.",
@@ -15227,7 +15227,7 @@ window.DEFENSE_BRIEF_FEED = {
      "עקוב אחר משוב מבצעי מניסויי מיירט ה-Iron Hawk החדש שהודגם על ידי אלביט מערכות.",
      "עקוב אחר התקדמות שילוב הפריגטה FDI HN HS Nearchos בצי היווני לאחר הגעתה.",
      "שמור על מעקב אחר יישום המיזם המשותף Orqa-DroneVerse לייצור המוני של רחפני FPV בהודו.",
-     "עקוב אחר עדכונים בנוגע לספינת המלחמה טרימרן פרופיל נמוך המסתורית שנצפתה במספנת ג'יאנגנאן בשנגهاي."
+     "עקוב אחר עדכונים בנוגע לספינת המלחמה טרימרן בעלת פרופיל נמוך המסתורית שנצפתה במספנת ג'יאנגנאן בשנגחאי."
     ]
    },
    "edition_key": "2026-11-30-1800",
@@ -17620,7 +17620,7 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "h": {
         "en": "Satellite Imagery Reveals Novel Low-Profile Trimaran Arsenal Ship at Shanghai Shipyard",
-        "he": "צילומי לווין חושפים ספינת ארסנל טרימרן פרופיל נמוך חדשנית במספנת שנגهاي"
+        "he": "צילומי לווין חושפים ספינת ארסנל טרימרן בעלת פרופיל נמוך חדשנית במספנת שנגחאי."
        },
        "t": "Naval News",
        "edition": "2026-11-30-1800"
@@ -18087,11 +18087,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "why": {
       "en": "Frontline NATO states continue to experience heightened alert levels due to the proximity of large-scale missile exchanges, requiring rapid reaction protocols.",
-      "he": "מדינות נאט״ו בקו החזית ממשיכות לחוות רמות כוננות מוגברות עקב קרבתם של חילופי אهل טילים בהיקף נרחב, המחייבות פרוטוקולים של תגובה מהירה."
+      "he": "מדינות נאט״ו בקו החזית ממשיכות לחוות רמות כוננות מוגברות עקב קרבתם של חילופי טילים בהיקף נרחב, המחייבות פרוטוקולים של תגובה מהירה."
      },
      "israel": {
       "en": "Demonstrates the operational challenges of maintaining multi-layered defensive umbrellas during intense regional conflicts near national borders.",
-      "he": "ממחיש את האתגרים המבצעיים בשמירה על מטרות הגנה רב-שכבתיות בזמן עיحזורים אזוריים אינטנסיביים בסמוך לגבולות לאומיים."
+      "he": "ממחיש את האתגרים המבצעיים בשמירה על מטרות הגנה רב-שכבתיות בזמן עימותים אזוריים אינטנסיביים בסמוך לגבולות לאומיים."
      },
      "src": [
       {
@@ -18149,7 +18149,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "The W8000 uncrewed cargo plane expands China's growing portfolio of heavy logistics drones, offering an eight-ton payload capacity optimized for remote and austere supply chains. The aircraft incorporates advanced autonomous flight control systems capable of long-range transport without onboard crew.",
-      "he": "מטוס המטען הלא-מאויש W8000 מרחיב את פורטפוליו כטב״מי הלוגיסטיקה הכבדים הגדלים של סין, ומציע קיבולת מטען של שמונה טון המותאמת לשרשראות אספקה מרוחקות וקשוחות. המטוס משלב מערכות בקרה טיסה אוטונומיות מתקדמות המסוגלות לשינוعة לטווח ארוך ללא צוות מוטס."
+      "he": "מטוס המטען הלא-מאויש W8000 מרחיב את פורטפוליו כטב״מי הלוגיסטיקה הכבדים הגדלים של סין, ומציע קיבולת מטען של שמונה טון המותאמת לשרשראות אספקה מרוחקות וקשוחות. המטוס משלב מערכות בקרת טיסה אוטונומיות מתקדמות המסוגלות לשינוע לטווח ארוך ללא צוות מוטס."
      },
      "figs": {
       "seller": "Air White Whale",
@@ -18253,7 +18253,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "why": {
       "en": "Strengthening bilateral defense ties between Indo-Pacific democratic partners enhances joint operational readiness for long-range precision strike missions.",
-      "he": "חיזוק קשרי ההגנה הדו-צדדיים בין שותفات דמוקרטיות באינדו-פסיפיק משפר את המוכנות המבצעית המשותפת למשימות תקיפה מדויקות ארוכות טווח."
+      "he": "חיזוק קשרי ההגנה הדו-צדדיים בין שותפות דמוקרטיות באינדו-פסיפיק משפר את המוכנות המבצעית המשותפת למשימות תקיפה מדויקות ארוכות טווח."
      },
      "israel": {
       "en": "Illustrates how nations facing domestic space constraints leverage strategic bilateral partnerships for advanced weapons testing.",
@@ -20341,7 +20341,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "what": {
       "en": "Following administrative review, the Thai government's complaints committee nullified aspects of the original frigate tender process, which previously favored Hanwha Ocean for a 4,000-tonne Ocean-40F frigate valued at THB 16.73 billion (USD 508 million).",
-      "he": "בעקבות ביקורת מנהלית, ועדת התלונות של ממשלת תאילנד ביטלה היבטים של תהליך מכרז הפריגות המקורי, אשר העדיף בעבר את Hanwha Ocean עבור פריג מסוג Ocean-40F במשקל 4,000 טن בשווי 16.73 מיליארד באט (508 מיליון USD)."
+      "he": "בעקבות ביקורת מנהלית, ועדת התלונות של ממשלת תאילנד ביטלה היבטים של תהליך מכרז הפריגטות המקורי, אשר העדיף בעבר את Hanwha Ocean עבור פריגטה מסוג Ocean-40F במשקל 4,000 טון בשווי 16.73 מיליארד באט (508 מיליון USD)."
      },
      "figs": {
       "seller": "Shipyard Tender",
@@ -24722,15 +24722,15 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "לוגיסטיקה ימית וצוללות",
      "h": {
       "en": "UK Government Confirms New Babcock Submarine Deal Expected to Boost Fleet Availability",
-      "he": "ממשלת בריטניה מאשרת שעסקת הצוללות החדשה עם באב콕 צפויה לשפר את זמינות הצי"
+      "he": "ממשלת בריטניה מאשרת שעסקת הצוללות החדשה עם Babcock צפויה לשפר את זמינות הצי"
      },
      "s": {
       "en": "The UK Government asserts that its newly awarded multi-billion submarine support contract with Babcock will effectively address chronic fleet availability challenges.",
-      "he": "ממשלת בריטניה טוענת כי חוזה התמיכה החדש לצוללות בהיקף מיליארדי ליש\"ט שהוענק לבאב콕 יטפל ביעילות באתגרי זמינות הצי הכרוניים."
+      "he": "ממשלת בריטניה טוענת כי חוזה התמיכה החדש לצוללות בהיקף מיליארדי ליש״ט שהוענק ל-Babcock יטפל ביעילות באתגרי זמינות הצי הכרוניים."
      },
      "what": {
       "en": "Following the award of a record GBP 8.7 billion gateway submarine support deal to Babcock, UK government officials have emphasized that the comprehensive maintenance overhaul framework is specifically structured to resolve long-standing operational availability and readiness bottlenecks plaguing the Royal Navy's nuclear submarine arm.",
-      "he": "בעקבות מתן עסקת תמיכת הצוללות השערתית בשווי 8.7 מיליארד ליש\"ט לחברת באב콕, בכירי ממשלת בריטניה הדגישו כי במסגרת הסדרת תחזוקה מקיפה זו הושם דגש על פתרון צווארי בקבוק של זמינות מבצעית וכוננות ארוכות שנים הפוקדות את זרוע הצוללות הגרעיניות של הצי המלכותי."
+      "he": "בעקבות מתן עסקת תמיכת הצוללות השערתית בשווי 8.7 מיליארד ליש״ט לחברת Babcock, בכירי ממשלת בריטניה הדגישו כי במסגרת הסדרת תחזוקה מקיפה זו הושם דגש על פתרון צווארי בקבוק של זמינות מבצעית וכוננות ארוכות שנים הפוקדות את זרוע הצוללות הגרעיניות של הצי המלכותי."
      },
      "figs": {
       "seller": "Babcock",
@@ -24776,7 +24776,7 @@ window.DEFENSE_BRIEF_FEED = {
      "photo_url": "https://www.naval-technology.com/wp-content/uploads/sites/15/2025/01/Astute-class-SSN.jpg",
      "photo_outlet": "Naval Technology",
      "photo_credit_en": "Photo: Babcock Archive",
-     "photo_credit_he": "תמונה: ארכיון באב콕",
+     "photo_credit_he": "תמונה: ארכיון Babcock",
      "photo_caption_en": "Royal Navy submarine at dockyard.",
      "photo_caption_he": "צוללת הצי המלכותי במספנה.",
      "note": {
@@ -24996,7 +24996,7 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "h": {
         "en": "Indian Navy Finalizes Major Contract with IAI for Barak-1 Point Defense Missile System Upgrades",
-        "he": "הצי האندية חותם על חוזה מרכזי עם התעשייה האווירית לשדרוג מערכות הגנה נגד טילים מסוג ברק-1"
+        "he": "הצי ההודי חותם על חוזה מרכזי עם התעשייה האווירית לשדרוג מערכות הגנה נגד טילים מסוג ברק-1"
        },
        "t": "Asian Military Review",
        "edition": "2026-12-01-0500"
@@ -25555,7 +25555,7 @@ window.DEFENSE_BRIEF_FEED = {
     "he": [
      "מעקב אחר לוחות זמנים ליישום צי ה-CV90 MkIV החדש של ליטא במסגרת תרגילים ביטחוניים בלטיים.",
      "מעקב אחר ממצאי אבטחה נוספים בנוגע למקור וליכולות המטען של הכטב״מים שיורטו בבסיס RAF Lakenheath.",
-     "בחינת השפעות שток משניות בעקבות ביטול אופציות רכבי ה-Lynx של Rheinmetall מצד רומניה.",
+     "בחינת השפעות שוק משניות בעקבות ביטול אופציות רכבי ה-Lynx של Rheinmetall מצד רומניה.",
      "הערכת ההתקדמות בהכנות מספנת קסטלמארה די סטאביה של Fincantieri לקראת בניית אוניית ה-LSS השלישית של הצי האיטלקי."
     ]
    },
@@ -26443,7 +26443,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "israel": {
       "en": "Relevance to advanced active radar architectures operating in contested high-threat electromagnetic spectrums.",
-      "he": "רלוונטיות לארכיטקטורות מכ״м מתקדמות הפועלות בסביבות לוחמה אלקטרומגנטית עוינות."
+      "he": "רלוונטיות לארכיטקטורות מכ״ם מתקדמות הפועלות בסביבות לוחמה אלקטרומגנטית עוינות."
      },
      "src": [
       {
@@ -26599,7 +26599,7 @@ window.DEFENSE_BRIEF_FEED = {
        "category_en": "Virtual Reality Flight Simulator",
        "category_he": "סימולטור טיסה במציאות מדומה",
        "specs_en": "High-fidelity immersive visual simulation for air refueling boom operators and receiver pilots.",
-       "specs_he": "סימולציית ראייה תלת-ממדית ברف רזולוציה גבוהה עבור מפעילי מוט תדלוק וטייסים מקבלים."
+       "specs_he": "סימולציית ראייה תלת-ממדית ברזולוציה גבוהה עבור מפעילי מוט תדלוק וטייסים מקבלים."
       }
      ],
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/U.S.-Air-Force-expands-virtual-reality-refueling-training-to-eight-bases-as-B-52-trainees-need-fewer-flights.jpg",
@@ -34099,7 +34099,7 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "h": {
         "en": "Lithuania Signs EUR 1.3 Billion Contract for 100 CV90 Infantry Fighting Vehicles",
-        "he": "ליטא חתמה על חוזה בשווי 1.3 מיליארד אירו עבור 100 רכבי חיرا מסוג CV90"
+        "he": "ליטא חתמה על חוזה בשווי 1.3 מיליארד אירו עבור 100 רכבי חי״ר מסוג CV90"
        },
        "t": "Defence Blog",
        "edition": "2026-11-29-0500"
@@ -34634,7 +34634,7 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "h": {
         "en": "Thales Enters Exclusive Negotiations to Acquire Controlling Stake in Lumibird to Form European Photonics Platform",
-        "he": "تالס נכנסת למשא ומתן בלעדי לרכישת שליטה בחברת Lumibird להקמת פלטפורמת פוטוניקה אירופית"
+        "he": "תאלס נכנסת למשא ומתן בלעדי לרכישת שליטה בחברת Lumibird להקמת פלטפורמת פוטוניקה אירופית"
        },
        "t": "EDR Magazine",
        "edition": "2026-11-30-1500"
@@ -95639,7 +95639,7 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "משרד ההגנה של איחוד האמירויות הודיע על השלמת ההיערכות למפגן המוכנות הצבאי 'מבצר האיחוד 11' (Union Fortress 11) שיתקיים בעיר ליווה במחוז אל-דהפרה בחודש דצמבר, תחת הכותרת 'מבצר בלתי חדיר, אומה איתנה'. המפגן המשולב ידגים שת\"פ ימי, אווירי ויבשתי והפעלת אמל\"ח מתוצרת התעשייה המקומית, במקביל למעקב של סוכנויות הביטחון הימי (UKMTO) אחר נתיבי השיט במפרץ הפרסי."
      },
      "figs": {
-      "en": "Organizer: UAE Ministry of Defence • Demonstration: Union Fortress 11 (حصن الاتحاد 11) • Venue: Liwa City, Al Dhafra Region, Abu Dhabi • Participating elements: Joint armed forces (Naval, Air Force, Presidential Guard, Ground Forces) • Theme: Resilience, deterrence, sovereign technology integration • Report date: 2026-11-12.",
+      "en": "Organizer: UAE Ministry of Defence • Demonstration: Union Fortress 11 ( 11) • Venue: Liwa City, Al Dhafra Region, Abu Dhabi • Participating elements: Joint armed forces (Naval, Air Force, Presidential Guard, Ground Forces) • Theme: Resilience, deterrence, sovereign technology integration • Report date: 2026-11-12.",
       "he": "מארגן: משרד ההגנה של איחוד האמירויות • מפגן: מבצר האיחוד 11 • מיקום: העיר ליווה, מחוז אל-דהפרה, אבו דאבי • כוחות משתתפים: זרועות האוויר, הים, היבשה ומשמר הנשיאות • דגש: הפגנת כושר הרתעה ושילוב אמל\"ח מקומי • תאריך דיווח: 2026-11-12."
      },
      "why": {
@@ -95679,7 +95679,7 @@ window.DEFENSE_BRIEF_FEED = {
        "country": "United Arab Emirates",
        "category_en": "Naval Combat System",
        "category_he": "מערכת לוחמה ימית",
-       "specs_en": "Organizer: UAE Ministry of Defence • Demonstration: Union Fortress 11 (حصن الاتحاد 11) • Venue: Liwa City, Al Dhafra Region, Abu Dhabi • Participating elements: Joint armed forces (Naval, Air Force, Presidential Guard, Ground Forces) • Theme: Resilience, deterrence, sovereign technology integration • Report date: 2026-11-12.",
+       "specs_en": "Organizer: UAE Ministry of Defence • Demonstration: Union Fortress 11 ( 11) • Venue: Liwa City, Al Dhafra Region, Abu Dhabi • Participating elements: Joint armed forces (Naval, Air Force, Presidential Guard, Ground Forces) • Theme: Resilience, deterrence, sovereign technology integration • Report date: 2026-11-12.",
        "specs_he": "מארגן: משרד ההגנה של איחוד האמירויות • מפגן: מבצר האיחוד 11 • מיקום: העיר ליווה, מחוז אל-דהפרה, אבו דאבי • כוחות משתתפים: זרועות האוויר, הים, היבשה ומשמר הנשיאות • דגש: הפגנת כושר הרתעה ושילוב אמל\"ח מקומי • תאריך דיווח: 2026-11-12."
       }
      ]
@@ -124613,7 +124613,7 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "הצי הרוסי נטש באופן סופי את התוכניות לבצע מודרניזציה עמוקה ושיפוץ מקיף בספינת הדגל של הצי הצפוני, סיירת הקרב הגרעינית 'פיוטר הגדול' מדגם 1144 'אורלן' (סדרת קירוב). ולדימיר מלצב, ראש התנועה הכלל-רוסית לתמיכה בצי, אישר כי ועדה צבאית-טכנית מיוחדת הגיעה למסקנה שהספינה 'אינה ניתנת לשיקום' בעקבות שחיקה קיצונית של גוף הספינה, הכור והמערכות המכניות, מה שמסמן את הוצאתה הסופית משירות של ספינת השטח הגרעינית הכבדה האחרונה של רוסיה."
      },
      "figs": {
-      "en": "Platform: Project 1144 Orlan / Kirov-class nuclear-powered heavy guided missile battlecruiser (displacement approx. 28,000 tons full load) • Commission finding: Officially deemed 'not subject to restoration' (не подлежит восстановлению) due to irreversible material fatigue and budget redirection • Canceled refit scope: Replacement of obsolete Granit anti-ship missiles with universal 3S14 vertical launch systems (UKSK) for up to 80 Tsirkon hypersonic, Oniks, and Kalibr cruise missiles, plus upgraded Poliment-Redut air defenses • Cost/Time catalyst: Lessons from sister ship Admiral Nakhimov, whose refit consumed over 20 years (since 1999) and billions of dollars, exceeding the cost of constructing multiple modern frigates",
+      "en": "Platform: Project 1144 Orlan / Kirov-class nuclear-powered heavy guided missile battlecruiser (displacement approx. 28,000 tons full load) • Commission finding: Officially deemed 'not subject to restoration' due to irreversible material fatigue and budget redirection • Canceled refit scope: Replacement of obsolete Granit anti-ship missiles with universal 3S14 vertical launch systems (UKSK) for up to 80 Tsirkon hypersonic, Oniks, and Kalibr cruise missiles, plus upgraded Poliment-Redut air defenses • Cost/Time catalyst: Lessons from sister ship Admiral Nakhimov, whose refit consumed over 20 years (since 1999) and billions of dollars, exceeding the cost of constructing multiple modern frigates",
       "he": "פלטפורמה: סיירת קרב גרעינית כבדה פרויקט 1144 'אורלן' / סדרת קירוב (הדחק מלא כ-28,000 טון) • מסקנת הוועדה: הוגדרה רשמית כ'אינה ניתנת לשיקום' בעקבות עייפות חומרים בלתי הפיכה והסטת תקציבים • היקף השדרוג שבוטל: החלפת טילי ה'גרניט' הישנים ב-80 תאי שיגור אנכיים מדגם 3S14 עבור טילי צירקון היפר-קוליים, אוניקס וקליבר, לצד מערכת הגנה אווירית 'פולימנט-רדוד' • הגורם המכריע: לקחי פרויקט האחות 'אדמירל נחימוב', ששיפוצו נמשך מעל 20 שנה (מאז 1999) ושאב מיליארדי דולרים – עלות שעלתה על בניית מספר פריגטות חדשות"
      },
      "why": {
@@ -124657,7 +124657,7 @@ window.DEFENSE_BRIEF_FEED = {
        "country": "Russia",
        "category_en": "Naval Combat System",
        "category_he": "מערכת לוחמה ימית",
-       "specs_en": "Platform: Project 1144 Orlan / Kirov-class nuclear-powered heavy guided missile battlecruiser (displacement approx. 28,000 tons full load) • Commission finding: Officially deemed 'not subject to restoration' (не подлежит восстановлению) due to irreversible material fatigue and budget redirection • Canceled refit scope: Replacement of obsolete Granit anti-ship missiles with universal 3S14 vertical launch systems (UKSK) for up to 80 Tsirkon hypersonic, Oniks, and Kalibr cruise missiles, plus upgraded Poliment-Redut air defenses • Cost/Time catalyst: Lessons from sister ship Admiral Nakhimov, whose refit consumed over 20 years (since 1999) and billions of dollars, exceeding the cost of constructing multiple modern frigates",
+       "specs_en": "Platform: Project 1144 Orlan / Kirov-class nuclear-powered heavy guided missile battlecruiser (displacement approx. 28,000 tons full load) • Commission finding: Officially deemed 'not subject to restoration' due to irreversible material fatigue and budget redirection • Canceled refit scope: Replacement of obsolete Granit anti-ship missiles with universal 3S14 vertical launch systems (UKSK) for up to 80 Tsirkon hypersonic, Oniks, and Kalibr cruise missiles, plus upgraded Poliment-Redut air defenses • Cost/Time catalyst: Lessons from sister ship Admiral Nakhimov, whose refit consumed over 20 years (since 1999) and billions of dollars, exceeding the cost of constructing multiple modern frigates",
        "specs_he": "פלטפורמה: סיירת קרב גרעינית כבדה פרויקט 1144 'אורלן' / סדרת קירוב (הדחק מלא כ-28,000 טון) • מסקנת הוועדה: הוגדרה רשמית כ'אינה ניתנת לשיקום' בעקבות עייפות חומרים בלתי הפיכה והסטת תקציבים • היקף השדרוג שבוטל: החלפת טילי ה'גרניט' הישנים ב-80 תאי שיגור אנכיים מדגם 3S14 עבור טילי צירקון היפר-קוליים, אוניקס וקליבר, לצד מערכת הגנה אווירית 'פולימנט-רדוד' • הגורם המכריע: לקחי פרויקט האחות 'אדמירל נחימוב', ששיפוצו נמשך מעל 20 שנה (מאז 1999) ושאב מיליארדי דולרים – עלות שעלתה על בניית מספר פריגטות חדשות"
       }
      ]
