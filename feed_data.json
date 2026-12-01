@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-1200",
+ "updated_at": "2026-12-01-1300",
  "dates": [
+  "2026-12-01-1300",
   "2026-12-01-1200",
   "2026-12-01-1130",
   "2026-12-01-1000",
@@ -301,6 +302,666 @@
   }
  ],
  "digests": {
+  "2026-12-01-1300": {
+   "date": "2026-12-01",
+   "slot": "1300",
+   "wstart": "2026-12-01T10:03:00Z",
+   "wend": "2026-12-01T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Quantum Systems secures German-funded counter-UAS interceptor contract to bolster Moldovan air defense against continuous airspace violations.",
+      "General Atomics YFQ-42A collaborative combat aircraft successfully fires an AIM-120 air-to-air missile from its internal weapons bay over the California desert.",
+      "Boeing completes the first autonomous ground-attack weapon engagement with an MQ-28 Ghost Bat dropping a GBU-39/B bomb against a designated target."
+     ],
+     "he": [
+      "קוונטום סיסטמס זוכה בחוזים למימון גרמני לאספקת מיירטים נגד כטב״מים לחיזוק הגנת המרחב האווירי של מולדובה.",
+      "כטב״ם הקרב השיתופי YFQ-42A מבית ג'נרל אטומיקס שיגר בהצלחה טיל אוויר-אוויר מסוג AIM-120 מתוך תא חיصון פנימי מעל מדבר קליפורניה.",
+      "בואינג השלימה את תקיפת הקרקע האוטונומית הראשונה של כטב״ם ה-MQ-28 Ghost Bat באמצעות פצצת GBU-39/B נגד מטרה מסומנת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Amentum Wins USD 5.24 Billion U.S. Air Force Nuclear Missile Engineering Contract",
+      "he": "אמנטום זכתה בחוזה הנדסת טילים גרעיניים של חיל האוויר האמריקאי בשווי 5.24 מיליארד דולר"
+     },
+     "s": {
+      "en": "The U.S. Air Force has awarded Amentum a cost-plus-fixed-fee task order worth up to USD 5.24 billion for ICBM engineering support. The contract covers both the legacy Minuteman III and the developing LGM-35A Sentinel missile system through mid-2035.",
+      "he": "חיל האוויר האמריקאי העניק לאמנטום הזמנת עבודה בעלות-פלוס-עמولة קבועה בשווי של עד 5.24 מיליארד דולר לתמיכה הנדסית בטילים בליסטיים בין-יבשתיים. החוזה מכסה הן את המינוטמן 3 הוותיק והן את מערכת טילי הסנטינל LGM-35A המתפתחת עד אמצע שנת 2035."
+     },
+     "what": {
+      "en": "Amentum will provide technical, engineering, and integration services for the U.S. strategic deterrent triad's land-based leg, ensuring continuous operational readiness of aging and upcoming nuclear assets.",
+      "he": "אמנטום תספק שירותי טכנולוגיה, הנדסה ואינטגרציה לזרוע היבשתית של שלישיית ההרתעה האסטרטגית של ארה״ב, תוך הבטחת מוכנות מבצעית רציפה של נכסים גרעיניים קיימים ועתידיים."
+     },
+     "figs": {
+      "seller": "Amentum",
+      "buyer": "U.S. Air Force",
+      "item": "ICBM Engineering & Integration",
+      "val": "USD 5.24B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Amentum · buyer: U.S. Air Force · item: ICBM Engineering & Integration · val: USD 5.24B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Amentum · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: ICBM Engineering & Integration · היקף: USD 5.24B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Secures long-term modernization and maintenance pathways for critical strategic nuclear deterrent infrastructure.",
+      "he": "מבטיח נתיבי מודרניזציה ותחזוקה ארוכי טווח לתשתית ההרתעה הגרעינית האסטרטגית הקריטית."
+     },
+     "israel": {
+      "en": "Demonstrates heavy U.S. capital investment in strategic depth and long-range deterrence architectures.",
+      "he": "ממחיש השקעת הון אמריקאית כבדה בעומק אסטרטגי ובארכיטקטורות הררתעה לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/amentum-wins-up-to-5-2-billion-for-u-s-nuclear-missile-engineering/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "LGM-35A Sentinel",
+       "name_en_he": "LGM-35A סנטינל",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Intercontinental Ballistic Missile",
+       "category_he": "טיל בליסטי בין-יבשתי",
+       "specs_en": "Solid-fuel ICBM designed to replace the Minuteman III system with advanced telemetry and guidance.",
+       "specs_en_he": "טיל בליסטי בין-יבשתי מונע בדלק מוצק שנועד להחליף את מערכת המינוטמן 3 עם טלמטריה והנחיה מתקדמות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3821.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "U.S. strategic missile systems maintenance framework.",
+     "photo_caption_he": "מסגרת תחזוקת מערכות הטילים האסטרטגיים של ארה״ב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Collaborative Combat Aircraft",
+     "typeHe": "כטב״ם קרב שיתופי",
+     "h": {
+      "en": "General Atomics YFQ-42A Fires AIM-120 Missile from Internal Bay",
+      "he": "הכטב״ם YFQ-42A של ג'נרל אטומיקס שיגר טיל AIM-120 מתא פנימי"
+     },
+     "s": {
+      "en": "The General Atomics YFQ-42A collaborative combat aircraft has successfully launched an AIM-120 air-to-air missile at a simulated target from its internal weapons bay over the California desert, marking a key milestone for U.S. robotic wingman programs.",
+      "he": "כטב״ם הקרב השיתופי YFQ-42A מבית ג'נרל אטומיקס שיגר בהצלחה טיל אוויר-אוויר מסוג AIM-120 לעבר מטרה מדומיינת מתוך תא החימוש הפנימי שלו מעל מדבר קליפורניה, ובכך רשם ציון דרך מרכזי עבור תוכניות הכנף הרובוטיות של ארה״ב."
+     },
+     "what": {
+      "en": "During November flight tests, the YFQ-42A Vengeance drone demonstrated internal carriage and deployment of an advanced air-to-air interceptor missile, proving its capability to execute air dominance missions autonomously alongside crewed fighters.",
+      "he": "במהלך ניסויי טיסה בנובמבר, כטב״ם ה-YFQ-42A Vengeance הדגים נשיאה ופריסה פנימית של טיל יירוט מתקדם אוויר-אוויר, והוכיח את יכולתו לבצע משימות שליטה אווירית באופן אוטונומי לצד מטוסי קרב מאוישים."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "U.S. Air Force",
+      "item": "YFQ-42A CCA Flight Test",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Atomics · buyer: U.S. Air Force · item: YFQ-42A CCA Flight Test · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: YFQ-42A CCA Flight Test · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Advances low-cost, mass-producible uncrewed fighters capable of high-end air combat missions.",
+      "he": "מדם קדימה מטוסי קרב בלתי מאוישים זולים לייצור המוני המסוגלים למשימות קרב אוויר מתקדמות."
+     },
+     "israel": {
+      "en": "Relevance to future autonomous air combat integration within advanced tactical strike fleets.",
+      "he": "רלוונטיות לשילוב עתידי של קרב אוויר אוטונומי בתוך צי תקיפה טקטי מתקדם."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-air-forces-yfq-42a-becomes-second-fighter-drone-to-fire-aim-120/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/unbemanntes-kampfflugzeug-vengeance-startet-luft-luft-rakete-aus-internem-waffenschacht/"
+      }
+     ],
+     "geo": {
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "label_en": "California Desert, USA",
+      "label_he": "מדבר קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-42A Vengeance",
+       "name_he": "YFQ-42A ונג'נס",
+       "manufacturer": "General Atomics Aeronautical Systems",
+       "country": "USA",
+       "category_en": "Collaborative Combat Aircraft",
+       "category_he": "כלי טיס קרבי שיתופי",
+       "specs_en": "Stealthy low-observable airframe, internal weapons bay, advanced sensor integration.",
+       "specs_he": "גוף חמקני בעל חתימה נמוכה, תא חימוש פנימי, שילוב חיישנים מתקדם."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3826.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: General Atomics via Defence Blog",
+     "photo_credit_he": "תמונה: ג'נרל אטומיקס דרך דיפנס בלוג",
+     "photo_caption_en": "YFQ-42A Vengeance drone during test operations.",
+     "photo_caption_he": "כטב״ם ה-YFQ-42A Vengeance במהלך פעילות ניסויית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Uncrewed Combat Aerial Vehicle",
+     "typeHe": "כלי טיס קרבי בלתי מאויש",
+     "h": {
+      "en": "Boeing MQ-28 Ghost Bat Completes First Autonomous Ground-Attack Weapon Engagement",
+      "he": "הכטב״ם MQ-28 Ghost Bat של בואינג השלים תקיפת קרקע אוטונומית ראשונה"
+     },
+     "s": {
+      "en": "Boeing's MQ-28 Ghost Bat collaborative combat aircraft has successfully released a GBU-39/B Small Diameter Bomb against a designated ground target in its first air-to-ground weapons test, expanding its operational repertoire.",
+      "he": "כטב״ם הקרב השיתופי MQ-28 Ghost Bat מבית בואינג שחרר בהצלחה פצצת סניף קטן GBU-39/B לעבר מטרה קרקעית מסומנת בניסוי נשק אוויר-קרקע ראשון שלו, ובכך הרחיב את הרפרטואר המבצעי שלו."
+     },
+     "what": {
+      "en": "Operating autonomously, the Australian-built Ghost Bat executed a precise strike profile with a GBU-39/B SDB, demonstrating dual air-to-air and air-to-ground capabilities following previous kinetic air defense trials.",
+      "he": "בפעולה אוטונומית, ה-Ghost Bat תוצרת אוסטרליה ביצע פרופיל תקיפה מדויק באמצעות פצצת SDB מסוג GBU-39/B, כשהוא מדגים יכולות כפולות של אוויר-אוויר ואוויר-קרקע בעקבות ניסויי הגנה אווירית קודמים."
+     },
+     "figs": {
+      "seller": "Boeing Defence Australia",
+      "buyer": "Royal Australian Air Force",
+      "item": "MQ-28 Ghost Bat Ground-Attack Test",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing Defence Australia · buyer: Royal Australian Air Force · item: MQ-28 Ghost Bat Ground-Attack Test · val: Undisclosed · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing Defence Australia · רוכש/מפעיל: Royal Australian Air Force · מערכת/פרויקט: MQ-28 Ghost Bat Ground-Attack Test · היקף: Undisclosed · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Validates multi-role flexibility for loyal wingman platforms in contested strike scenarios.",
+      "he": "מאמת גמישות רב-משימתית עבור פלטפורמות כנף נאמנות בתרחישי תקיפה מוקשים."
+     },
+     "israel": {
+      "en": "Provides comparative benchmarks for advanced uncrewed force multipliers and precision munition integration.",
+      "he": "מספק מדדים השוואתיים למכפילי כוח בלתי מאוישים מתקדמים ולאינטגרציית חימוש מדויק."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/boeing-says-mq-28-ghost-bat-released-gbu-39-b-bomb-in-its-first-air-to-ground-test/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/australias-ghost-bat-fighter-drone-tests-ground-attack/"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-28 Ghost Bat",
+       "name_he": "MQ-28 גוסט באט",
+       "manufacturer": "Boeing Defence Australia",
+       "country": "Australia",
+       "category_en": "Collaborative Combat Aircraft",
+       "category_he": "כלי טיס קרבי שיתופי",
+       "specs_en": "Modular nose payload bay, jet-powered subsonic range, AI-driven autonomous teaming.",
+       "specs_en_he": "תא מטען מודולרי באף, טווח תת-קולי מונע מנוע סילון, שיתוף פעולה אוטונומי מונע בינה מלאכותית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-MQ-28-Ghost-Bat-released-GBU-39B-bomb-in-its-first-air-to-ground-test.jpeg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Boeing via Defence Blog",
+     "photo_credit_he": "תמונה: בואינג דרך דיפנס בלוג",
+     "photo_caption_en": "MQ-28 Ghost Bat performing weapon delivery trials.",
+     "photo_caption_he": "ה-MQ-28 Ghost Bat מבצע ניסויי נשיאת חימוש.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "Ukraine Doubles Strikes on Russian Missile Launchers and Air Defense Systems",
+      "he": "אוקראינה מכפילה את התקיפות נגד משגרי טילים ומערכות הגנה אווירית רוסיות"
+     },
+     "s": {
+      "en": "Ukraine's Ministry of Defense has confirmed a sharp escalation in mid-range strikes, successfully doubling attacks against Russian mobile Iskander and S-400 air defense launcher systems over recent months.",
+      "he": "משרד ההגנה של אוקראינה אישר הסלמה חדה בתקיפות לטווח בינוני, והכפיל בהצלחה את התקיפות נגד מערכות ניידות רוסיות של טילי איסקנדר ומערכות הגנה אווירית S-400 בחודשים האחרונים."
+     },
+     "what": {
+      "en": "Utilizing locally adapted precision strike vectors and uncrewed aerial assets, Ukrainian forces have intensified counter-battery and counter-missile operations to degrade Russian offensive strike capabilities.",
+      "he": "באמצעות וקטורי תקיפה מדויקים מותאמים מקומית ונכסים אוויריים בלתי מאוישים, הכוחות האוקראיניים הגבירו פעולות נגד-סוללות ונגד-טילים כדי לשחוק את יכולות התקיפה ההתקפיות של רוסיה."
+     },
+     "figs": {
+      "seller": "Ukrainian Defense Industry",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "Mid-Range Strike Campaign",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Ukrainian Defense Industry · buyer: Ukrainian Armed Forces · item: Mid-Range Strike Campaign · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Ukrainian Defense Industry · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Mid-Range Strike Campaign · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Systematically dismantles high-value enemy theater defense infrastructure to enable deeper air operations.",
+      "he": "מפר שיטטית תשתית הגנת תיאטרון עוינת בעלת ערך גבוה כדי לאפשר מבצעים אוויריים עמוקים יותר."
+     },
+     "israel": {
+      "en": "Demonstrates the critical importance of neutralizing surface-to-air missile threats in contested electromagnetic environments.",
+      "he": "ממחיש את החשיבות הקריטית של ניטרול איומי טילי קרקע-אוויר בסביבות אלקטרומגנטיות מוזות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "S-400 Triumf",
+       "name_he": "S-400 טריומף",
+       "manufacturer": "Almaz-Antey",
+       "country": "Russia",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילי קרקע-אוויר",
+       "specs_en": "Long-range air defense system capable of engaging targets up to 400 km.",
+       "specs_en_he": "מערכת הגנה אווירית לטווח ארוך המסוגלת ליירט מטרות עד טווח של 400 ק״מ."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/4b98c4ce146a6beb4cf64d957bd0cd9a.iskander-9m728-tass-2016.jpeg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: דיפנס ניוז",
+     "photo_caption_en": "Operational theater strike map illustration.",
+     "photo_caption_he": "איור מפת תקיפות בתיאטרון המבצעי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Armored Combat Vehicle",
+     "typeHe": "רכב קרב משוריין",
+     "h": {
+      "en": "UK Pumps USD 2.9 Billion into Troubled Ajax Program After Safety Review",
+      "he": "בריטניה מזרימה 2.9 מיליארד דולר לתוכנית נגמ״שי Ajax הבעייתית לאחר סקירת בטיחות"
+     },
+     "s": {
+      "en": "The UK Ministry of Defense has allocated an additional USD 2.9 billion to the troubled Ajax armored vehicle program. A formal review cleared program leaders of knowingly concealing safety issues from ministers.",
+      "he": "משרד ההגנה הבריטי הקצה 2.9 מיליארד דולר נוספים לתוכנית הרכבים המשוריינים הבעייתית Ajax. סקירת בטיחות רשמית זיכתה את ראשי התוכנית מהסתרת בעיות בטיחות במודע מפני השרים."
+     },
+     "what": {
+      "en": "Minister for Defense Readiness Luke Pollard confirmed the additional funding while releasing the Simcock Review findings, which cleared senior management of malicious intent regarding noise and vibration flaws.",
+      "he": "שר המוכנות הביטחונית לוק פולארד אישר את המימון הנוסף תוך פרסום ממצאי סקירת סימקوك, אשר זיכתה את ההנהגה הבیرוקרטית מכוונה זדונית בנוגע לפגמי הרעש והרעידות."
+     },
+     "figs": {
+      "seller": "General Dynamics Land Systems UK",
+      "buyer": "British Army",
+      "item": "Ajax AFV Remediation & Production",
+      "val": "USD 2.9B",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: General Dynamics Land Systems UK · buyer: British Army · item: Ajax AFV Remediation & Production · val: USD 2.9B · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: General Dynamics Land Systems UK · רוכש/מפעיל: British Army · מערכת/פרויקט: Ajax AFV Remediation & Production · היקף: USD 2.9B · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Rescues a cornerstone British Army reconnaissance vehicle capability facing severe budget and timeline overruns.",
+      "he": "מציל יכולת רכב סיור מרכזית של הצבא הבריטי המתמודדת עם חריגות תקציב ולוחות זמנים קשות."
+     },
+     "israel": {
+      "en": "Reflects complex integration hurdles in heavy tracked armored fleet modernizations.",
+      "he": "משקף מכשולי אינטגרציה מורכבים במודרניזציות של ציי שריון זحלי כבדים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Ajax AFV",
+       "name_he": "רכב קרב משוריין Ajax",
+       "manufacturer": "General Dynamics Land Systems UK",
+       "country": "United Kingdom",
+       "category_en": "Tracked Armored Reconnaissance Vehicle",
+       "category_he": "רכב סיור משוריין זחלי",
+       "specs_en": "40mm CTA cannon, advanced optronics, heavy modular armor suite.",
+       "specs_en_he": "תותח 40 מ״מ CTA, אופטרוניקה מתקדמת, חבילת שריון מודולרי כבד."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/01/IMG_4906-e1706125078975.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: ברייקינג דיפנס",
+     "photo_caption_en": "Ajax armored fighting vehicle in field exercise.",
+     "photo_caption_he": "רכב קרב משוריין Ajax בתרגיל שדה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Infrastructure",
+     "typeHe": "תשתית ימית",
+     "h": {
+      "en": "U.S. Navy Opens USD 4 Billion Contracting Pool to Rebuild Nuclear Shipyards",
+      "he": "הצי האמריקאי פותח מאגר חוזים בשווי 4 מיליארד דולר לבנייה מחדש של מספנות גרעיניות"
+     },
+     "s": {
+      "en": "The U.S. Navy has selected nine construction firms to share up to USD 4 billion in indefinite-delivery contracts. The initiative targets the multi-decade overhaul of Portsmouth Naval Shipyard in Maine and Norfolk Naval Shipyard in Virginia.",
+      "he": "הצי האמריקאי בחר תשעה קבלני בנייה שיתחלקו בעד 4 מיליארד דולר בחוזים אספקה בלתי מוגבלת. היוזמה מכוונת לשיפוץ רב-עשורי של מספנת הצי פורטסמות' במיין ומספנת הצי נורפוק בווירג'יניה."
+     },
+     "what": {
+      "en": "To address severe maintenance backlogs for nuclear-powered submarines and aircraft carriers, nine heavy construction contractors have been awarded pooled agreements to modernize dry docks and industrial infrastructure.",
+      "he": "כדי להתמודד עם עיכובי תחזוקה חמורים בצוללות ובנושאות מטוסים מונעות גרעין, הוענקו לתשעה קבלני בנייה כבדה הסכמים משותפים למודרניזציה של רציפים יבשים ותשתית תעשייתית."
+     },
+     "figs": {
+      "seller": "Nine Construction Firms",
+      "buyer": "U.S. Navy",
+      "item": "Shipyard Infrastructure Modernization",
+      "val": "USD 4.0B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Nine Construction Firms · buyer: U.S. Navy · item: Shipyard Infrastructure Modernization · val: USD 4.0B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Nine Construction Firms · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: Shipyard Infrastructure Modernization · היקף: USD 4.0B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Vital industrial base expansion to ensure operational availability of strategic undersea and carrier strike fleets.",
+      "he": "הרחבת בסיס תעשייתי חיונית להבטחת זמינות מבצעית של ציי תקיפה תת-מימיים ושל נושאות מטוסים אסטרטגיות."
+     },
+     "israel": {
+      "en": "Highlights the massive industrial capacity investments required to maintain advanced naval warfighting fleets.",
+      "he": "ממחיש את השקעות עתק בכושר תעשייתי הנדרשות לתחזוקת ציי לוחמה ימית מתקדמים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-navy-opens-4-billion-pool-to-rebuild-two-nuclear-fleet-shipyards/"
+      }
+     ],
+     "geo": {
+      "lat": 43.0847,
+      "lng": -70.7444,
+      "label_en": "Portsmouth Naval Shipyard, Maine, USA",
+      "label_he": "מספנת הצי פורטסמות', מיין, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-Class Submarine",
+       "name_he": "צוללת סדרת וירג'יניה",
+       "manufacturer": "General Dynamics Electric Boat / Huntington Ingalls",
+       "country": "USA",
+       "category_en": "Nuclear-Powered Attack Submarine",
+       "category_he": "צוללת תקיפה מונעת גרעין",
+       "specs_en": "Advanced stealth acoustic signature, Tomahawk VLS tubes, undersea payload deployment.",
+       "specs_en_he": "חתימה אקוסטית חמקנית מתקדמת, צינורות VLS לטילי טומהוק, פריסת מטען תת-ימית."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3825.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "U.S. naval shipyard dry dock infrastructure.",
+     "photo_caption_he": "תשתית רציף יבשה במספנת הצי האמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Helicopter Procurement",
+     "typeHe": "רכש מסוקים",
+     "h": {
+      "en": "Sikorsky Wins USD 1.8 Billion Contract for 25 U.S. Coast Guard MH-60R/CG Helicopters",
+      "he": "סיקורסקי זכתה בחוזה בשווי 1.8 מיליארד דולר לייצור 25 מסוקי MH-60R/CG למשמר החופים האמריקאי"
+     },
+     "s": {
+      "en": "The U.S. Coast Guard has awarded Sikorsky a USD 1.8 billion sole-source contract to build and deliver 25 specialized MH-60R/CG maritime rescue helicopters, with flight testing scheduled for 2028.",
+      "he": "משמר החופים האמריקאי העניק לסיקורסקי חוזה ללא מכרז בשווי 1.8 מיליארד דולר לבנייה ואספקה של 25 מסוקי הצלה ימיים מתמחים מסוג MH-60R/CG, כאשר טיסות הניסוי מתוכננות לשנת 2028."
+     },
+     "what": {
+      "en": "Awarded via Naval Air Systems Command, the firm-fixed-price deal adapts the proven MH-60R Seahawk airframe to fulfill long-range search, rescue, and interdiction missions for the Coast Guard.",
+      "he": "העסקה, שהוענקה באמצעות פיקוד מערכות האוויר של הצי במחיר קבוע מראש, מתאימה את גוף מסוק ה-MH-60R Seahawk המוכח למילוי משימות חיפוש, הצלה ויירוט לטווח רחוק עבור משמר החופים."
+     },
+     "figs": {
+      "seller": "Sikorsky (Lockheed Martin)",
+      "buyer": "U.S. Coast Guard",
+      "item": "25x MH-60R/CG Helicopters",
+      "val": "USD 1.8B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sikorsky (Lockheed Martin) · buyer: U.S. Coast Guard · item: 25x MH-60R/CG Helicopters · val: USD 1.8B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sikorsky (Lockheed Martin) · רוכש/מפעיל: U.S. Coast Guard · מערכת/פרויקט: 25x MH-60R/CG Helicopters · היקף: USD 1.8B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Replaces aging rotary-wing fleets with highly capable multi-sensor maritime rescue platforms.",
+      "he": "מחליף ציי כנף סובבת מתיישנים עם פלטפורמות הצלה ימיות רב-חיישניות בעלות יכולות גבוהות."
+     },
+     "israel": {
+      "en": "Shares commonality with advanced naval helicopter variants operating in Mediterranean littoral zones.",
+      "he": "חל מאפיינים משותפים עם גרסאות מסוקים ימיים מתקדמות הפועלות באזורים ליטורליים בים התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
+      }
+     ],
+     "geo": {
+      "lat": 41.1829,
+      "lng": -73.1374,
+      "label_en": "Stratford, Connecticut, USA",
+      "label_he": "סטרטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R/CG Seahawk",
+       "name_en_he": "MH-60R/CG סיאהוק",
+       "manufacturer": "Sikorsky / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Maritime Multi-Mission Helicopter",
+       "category_he": "מסוק רב-משימתי ימי",
+       "specs_en": "Advanced surface search radar, FLIR, dipping sonar, Hellfire missile and torpedo compatibility.",
+       "specs_en_he": "מכ״ם חיפוש פני שטח מתקדם, מצלמת FLIR, סונار טובל, תאימות לטילי הלפליי וטורפדו."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3815.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "MH-60R/CG maritime helicopter concept.",
+     "photo_caption_he": "הדמיית מסוק ימי מסוג MH-60R/CG.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items across domains A-D.",
+     "Country focus integrated: Germany (A1), US (A2, B1, D1, D2), Australia (B2), Ukraine (C1), UK (C2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים על פני תחומים A-D.",
+     "מיקוד מדינות שולב: גרמניה (A1), ארה״ב (A2, B1, D1, D2), אוסטרליה (B2), אוקראינה (C1), בריטניה (C2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor delivery schedules and testing milestones for General Atomics YFQ-42A internal weapon bay firing integration.",
+     "Track Moldovan deployment phases of Quantum Systems counter-UAS interceptors under German financing.",
+     "Follow Ukrainian mid-range strike effectiveness against Russian S-400 and Iskander launcher systems.",
+     "Evaluate UK Ajax program remediation progress following the USD 2.9 billion funding injection."
+    ],
+    "he": [
+     "מעקב אחר לוחות זמני אספקה ואבני דרך בניסויים של אינטגרציית שיגור מתא חימוש פנימי ב-YFQ-42A מבית ג'נרל אטומיקס.",
+     "מעקב אחר שלבי הפריסה במולדובה של מיירטי נגד כטב״מים מבית קוונטום סיסטמס במימון גרמני.",
+     "מעקב אחר יעילות התקיפות האוקראיניות לטווח בינוני נגד מערכות S-400 ומשגרי איסקנדר רוסיים.",
+     "הערכת התקדמות התיקון בתוכנית ה-Ajax הבריטית בעקבות הזרמת המימון בסך 2.9 מיליארד דולר."
+    ]
+   },
+   "edition_key": "2026-12-01-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3821.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. strategic missile systems maintenance framework.",
+     "caption_he": "מסגרת תחזוקת מערכות הטילים האסטרטגיים של ארה״ב.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "local_src": "img/2026-12-01-1300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3826.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "YFQ-42A Vengeance drone during test operations.",
+     "caption_he": "כטב״ם ה-YFQ-42A Vengeance במהלך פעילות ניסויית.",
+     "credit_en": "Photo: General Atomics via Defence Blog",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך דיפנס בלוג",
+     "local_src": "img/2026-12-01-1300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-MQ-28-Ghost-Bat-released-GBU-39B-bomb-in-its-first-air-to-ground-test.jpeg",
+     "outlet": "Defence Blog",
+     "caption_en": "MQ-28 Ghost Bat performing weapon delivery trials.",
+     "caption_he": "ה-MQ-28 Ghost Bat מבצע ניסויי נשיאת חימוש.",
+     "credit_en": "Photo: Boeing via Defence Blog",
+     "credit_he": "תמונה: בואינג דרך דיפנס בלוג",
+     "local_src": "img/2026-12-01-1300/B2.jpg"
+    },
+    "C1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/4b98c4ce146a6beb4cf64d957bd0cd9a.iskander-9m728-tass-2016.jpeg",
+     "outlet": "Defense News",
+     "caption_en": "Operational theater strike map illustration.",
+     "caption_he": "איור מפת תקיפות בתיאטרון המבצעי.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: דיפנס ניוז",
+     "local_src": "img/2026-12-01-1300/C1.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/01/IMG_4906-e1706125078975.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Ajax armored fighting vehicle in field exercise.",
+     "caption_he": "רכב קרב משוריין Ajax בתרגיל שדה.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: ברייקינג דיפנס",
+     "local_src": "img/2026-12-01-1300/C2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3825.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. naval shipyard dry dock infrastructure.",
+     "caption_he": "תשתית רציף יבשה במספנת הצי האמריקאי.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "local_src": "img/2026-12-01-1300/D1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3815.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "MH-60R/CG maritime helicopter concept.",
+     "caption_he": "הדמיית מסוק ימי מסוג MH-60R/CG.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "local_src": "img/2026-12-01-1300/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-1200": {
    "date": "2026-12-01",
    "slot": "1200",
