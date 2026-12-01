@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-01-0100",
+ "updated_at": "2026-12-01-0200",
  "dates": [
+  "2026-12-01-0200",
   "2026-12-01-0100",
   "2026-12-01-0000",
   "2026-11-30-2300",
@@ -290,6 +291,644 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-01-0200": {
+   "date": "2026-12-01",
+   "slot": "0200",
+   "wstart": "2026-11-30T23:03:00Z",
+   "wend": "2026-12-01T00:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems Unveils Iron Hawk Interceptor and Skyburst Round in Live Counter-Drone Demonstration",
+      "Ukrainian Forces Launch Massive Long-Range Drone Raids Deep Into Russian Territory",
+      "Rheinmetall Unveils Semi-Autonomous MEC 80 'Magazine Ship' Concept with 32 VLS Cells",
+      "EDGE Group Develops SkyLight Missile System to Counter Iranian Drones"
+     ],
+     "he": [
+      "אלביט מערכות חושפת את מיירט ה-Iron Hawk ותחמושת ה-Skyburst בהדגמת יירוט כטב״מים חיה",
+      "כוחות אוקראיניים פוצחים במתקפת כטב״מים רחבת היקף לעומק שטח רוסיה",
+      "רייןמטאל חושפת את קונספט 'ספינת המחסנית' החצי-אוטונומית MEC 80 עם 32 תאי VLS",
+      "קבוצת EDGE מפתחת את מערכת טילי SkyLight לנטרול כטב״מים איראניים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "C-UAS Systems",
+     "typeHe": "מערכות נגד כטב״מים",
+     "h": {
+      "en": "Elbit Systems Unveils Iron Hawk Interceptor and Skyburst Round in Live Counter-Drone Demonstration",
+      "he": "אלביט מערכות חושפת את מיירט ה-Iron Hawk ותחמושת ה-Skyburst בהדגמת יירוט כטב״מים חיה"
+     },
+     "s": {
+      "en": "Elbit Systems has publicly showcased its new Iron Hawk autonomous drone interceptor alongside Skyburst 30mm proximity ammunition. The live counter-drone demonstration highlighted advanced layered capabilities for tactical maneuver forces.",
+      "he": "חברת אלביט מערכות חשפה בפומבי את מיירט הרחפנים האוטונומי החדש Iron Hawk לצד תחמושת קרבה 30 מ״מ מסוג Skyburst. הדגמת היירוט החיה הדגישה יכולות שכבה מתקדמות עבור כוחות תמרון טקטיים."
+     },
+     "what": {
+      "en": "During a live-fire counter-drone demonstration, Elbit Systems introduced the Iron Hawk autonomous drone interceptor designed to neutralize loitering munitions and small unmanned aerial systems. The demonstration also featured the novel Skyburst 30mm round optimized for airburst swarm defense.",
+      "he": "במהלך הדגמת אש חיה נגד רחפנים, הציגה אלביט מערכות את מיירט הרחפנים האוטונומי Iron Hawk שנועד לנטרל חימוש משוטט ומערכות טיס בלתי מאוישות קטנות. ההדגמה כללה גם את תחמושת ה-30 מ״מ החדשה Skyburst המותאמת להגנה מפני נחילי רחפנים בפיצוץ אוויר."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Global Defense Market",
+      "item": "Iron Hawk Interceptor & Skyburst",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Elbit Systems · buyer: Global Defense Market · item: Iron Hawk Interceptor & Skyburst · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Global Defense Market · מערכת/פרויקט: Iron Hawk Interceptor & Skyburst · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The introduction of autonomous interceptors and specialized airburst rounds addresses the escalating threat of low-cost drone swarms on modern battlefield deployments.",
+      "he": "הצגת מיירטים אוטונומיים ותחמושת פיצוץ אוויר ייעודית מעניקה מענה לאיום הגובר של נחילי כטב״מים זולים בשדות הקרב המודרניים."
+     },
+     "israel": {
+      "en": "Developed by Israeli defense electronics giant Elbit Systems, showcasing local leadership in multi-layered air defense and counter-UAS technology.",
+      "he": "פושח ועוצב על ידי ענקית האלקטרוניקה הביטחונית הישראלית אלביט מערכות, המציגה מנהיגות מקומית בהגנה אווירית רב-שכבתית ובטכנולוגיות נגד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/elbit-systems-unveils-iron-hawk-and-shows-skyburst-round-in-live-counter-drone-demonstration/"
+      }
+     ],
+     "geo": {
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Hawk Interceptor",
+       "name_he": "מיירט איירון הוק",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Autonomous Drone Interceptor",
+       "category_he": "מיירט כטב״מים אוטונומי",
+       "specs_en": "Autonomous targeting, precision intercept capability against loitering munitions.",
+       "specs_he": "התבייתות אוטונומית, יכולת יירוט מדויקת כנגד חימוש משוטט."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Elbit-Systems-unveils-Iron-Hawk-and-shows-Skyburst-round-in-live-counter-drone-demonstration.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דפנס אינדסטרי אירופ",
+     "photo_caption_en": "Elbit Systems Iron Hawk counter-drone system demonstration.",
+     "photo_caption_he": "הדגמת מערכת נגד כטב״מים Iron Hawk של אלביט מערכות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Long-Range Strike",
+     "typeHe": "תקיפה לטווח רחוק",
+     "h": {
+      "en": "Ukrainian Forces Launch Massive Long-Range Drone Raids Deep Into Russian Territory",
+      "he": "כוחות אוקראיניים פוצחים במתקפת כטב״מים רחבת היקף לעומק שטח רוסיה"
+     },
+     "s": {
+      "en": "Local channels and open-source monitors report that Ukrainian forces launched a major strike drone raid overnight, sending hundreds of unmanned systems bypassing Moscow toward deep strategic targets.",
+      "he": "ערוצים מקומיים וגורמי מעקב בקוד פתוח מדווחים כי כוחות אוקראיניים שיגרו בלילה מתקפת כטב״מי תקיפה רחבת היקף, ששלחה מאות כלים בלתי מאוישים שעקפו את מוסקבה לעבר יעדים אסטרטגיים עמוקים."
+     },
+     "what": {
+      "en": "A substantial swarm of Ukrainian attack drones penetrated western Russian airspace, bypassing air defense rings around Moscow to strike targets further inland. The raid highlights the continuing scaling of asymmetric long-range strike capabilities.",
+      "he": "נחיל משמעותי של כטב״מי תקיפה אוקראיניים חדר למרחב האווירי של מערב רוסיה, תוך עקיפת מעגלי ההגנה האווירית סביב מוסקבה לפגיעה ביעדים עמוקים בפנים הארץ. הפעילות מדגישה את ההתרחבות המתמשכת של יכולות התקיפה האסימטריות לטווח רחוק."
+     },
+     "figs": {
+      "seller": "Ukraine Domestic Industry",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "Long-Range Attack Drones",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Ukraine Domestic Industry · buyer: Ukrainian Armed Forces · item: Long-Range Attack Drones · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Ukraine Domestic Industry · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Long-Range Attack Drones · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Deep-strike drone campaigns exert continuous pressure on Russian logistical hubs and industrial infrastructure supporting the ongoing conflict.",
+      "he": "קמפייני התקיפה העמוקה בכטב״מים מפעילים לחץ רצוף על מוקדים לוגיסטיים ותשתיות תעשייתיות רוסיות התומכות בלחימה."
+     },
+     "israel": {
+      "en": "Demonstrates the modern battlefield reality where low-cost asymmetric drone swarms challenge advanced air defense architectures.",
+      "he": "ממחיש את מציאות שדה הקרב המודרני שבו נחילי כטב״מים אסימולטריים זולים מאתגרים ארכיטקטורות הגנה אווירית מתקדמות."
+     },
+     "src": [
+      {
+       "t": "Osinttechnical",
+       "u": "https://x.com/Osinttechnical/status/2127545354069381521"
+      }
+     ],
+     "geo": {
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "label_en": "Moscow Region, Russia",
+      "label_he": "אזור מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-Range Attack UAV",
+       "name_he": "כטב״ם תקיפה לטווח רחוק",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "One-Way Attack Drone",
+       "category_he": "כטב״ם תקיפה חד-כיווני",
+       "specs_en": "שהייה ארוכה, ניווט אינרציאלי/לווייני אוטונומי, מטען ייעודי לטווח מורחב."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYaO8LjWwAAa6r3.png",
+     "photo_outlet": "Osinttechnical",
+     "photo_credit_en": "Photo: Osinttechnical via X",
+     "photo_credit_he": "תמונה: אוסינט טכניקל דרך X",
+     "photo_caption_en": "Tracking data of Ukrainian drone raid bypassing Moscow.",
+     "photo_caption_he": "נתוני מעקב של מתקפת הכטב״מים האוקראינית שעוקפת את מוסקבה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Naval Surface Systems",
+     "typeHe": "מערכות ימיות שטחיות",
+     "h": {
+      "en": "Rheinmetall Unveils Semi-Autonomous MEC 80 'Magazine Ship' Concept with 32 VLS Cells",
+      "he": "רייןמטאל חושפת את קונספט 'ספינת המחסנית' החצי-אוטונומית MEC 80 עם 32 תאי VLS"
+     },
+     "s": {
+      "en": "Rheinmetall has introduced the MEC 80, an 80-meter semi-autonomous 'magazine ship' featuring 32 vertical launch system cells designed to operate alongside the GMF 140 frigate.",
+      "he": "חברת רייןמטאל הציגה את ה-MEC 80, 'ספינת מחסנית' חצי-אוטונומית באורך 80 מטר המצוידת ב-32 תאי שיגור אנכי שנועדה לפעול לצד הפריגטה GMF 140."
+     },
+     "what": {
+      "en": "Rheinmetall showcased the MEC 80 semi-autonomous magazine vessel carrying 32 VLS cells. Operating in tandem with the GMF 140 frigate carrying 64 VLS cells, the combined surface task group provides a formidable 128 total vertical launch cells for enhanced naval firepower.",
+      "he": "רייןמטאל חשפה את ספינת המחסנית החצי-אוטונומית MEC 80 הנושאת 32 תאי VLS. בפעולה משולבת עם הפריגטה GMF 140 הנושאת 64 תאי VLS, קבוצת הקרב הימית המשותפת מעניקה כוח אש אדיר של 128 תאי שיגור אנכיים כוללים."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "International Navies",
+      "item": "MEC 80 Magazine Ship & GMF 140",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Rheinmetall · buyer: International Navies · item: MEC 80 Magazine Ship & GMF 140 · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: International Navies · מערכת/פרויקט: MEC 80 Magazine Ship & GMF 140 · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Magazine ships address critical munition depletion concerns in high-intensity naval conflicts by dispersing missile inventory across uncrewed or lightly crewed auxiliary vessels.",
+      "he": "ספינות מחסנית נותנות מענה לדאגות מפני התדלדלות תחמושת בעימותים ימיים עצימים על ידי פיזור מלאי הטילים על גבי כלי שיט עזר לא מאוישים או בעלי צוות מצומצם."
+     },
+     "israel": {
+      "en": "German defense innovation highlighting modular naval surface combat enablers, relevant to advanced maritime missile defense architectures.",
+      "he": "חדשנות ביטחונית גרמנית המדגישה אמצעי לחימה ימיים מודולריים, הרלוונטיים לארכיטקטורות הגנה מתקדמות מפני טילי ים."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2127541113246662899"
+      }
+     ],
+     "geo": {
+      "lat": 51.2277,
+      "lng": 6.7734,
+      "label_en": "Dusseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "ספינת מחסנית MEC 80",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Semi-Autonomous Naval Auxiliary / VLS Carrier",
+       "category_he": "כלי שיט עזר ימי חצי-אוטונומי / נושא VLS",
+       "specs_en": "80-meter length, 32 VLS cells, semi-autonomous operations.",
+       "specs_he": "אורך 80 מטר, 32 תאי VLS, פעילות חצי-אוטונומית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYaLXQuXkAAuiN0.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: presamiga via X",
+     "photo_credit_he": "תמונה: פריזמיגה דרך X",
+     "photo_caption_en": "Rheinmetall MEC 80 magazine ship concept.",
+     "photo_caption_he": "קונספט ספינת המחסנית MEC 80 של רייןמטאל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Air Defense Missiles",
+     "typeHe": "טילי הגנה אווירית",
+     "h": {
+      "en": "EDGE Group Develops SkyLight Missile System to Counter Iranian Drones",
+      "he": "קבוצת EDGE מפתחת את מערכת טילי SkyLight לנטרול כטב״מים איראניים"
+     },
+     "s": {
+      "en": "Following real-world threats, UAE state-owned EDGE Group has developed SkyLight, a lower-cost missile system designed specifically to counter drones and loitering munitions crossing the Persian Gulf.",
+      "he": "בעקבות איומים בעולם האמיתי, קבוצת EDGE הממשלתית באיחוד האמירויות פיתחה את SkyLight, מערכת טילי עלות-תועלת שנועדה במיוחד ליירוט כטב״מים וחימוש משוטט החוצים את המפרץ הפרסי."
+     },
+     "what": {
+      "en": "EDGE expanded its air defense portfolio beyond the SkyKnight system by engineering SkyLight, an urgent low-cost missile interceptor tailored to defeat massed Iranian drone and loitering munitions threats across regional waterways.",
+      "he": "קבוצת EDGE הרחיבה את תיק ההגנה האווירית שלה מעבר למערכת SkyKnight באמצעות פיתוח SkyLight, מיירט טילי חיסכון דחוף המותאם להתמודדות עם איומי כטב״מים וחימוש משוטט איראניים המוניים מעל נתיבי מים אזוריים."
+     },
+     "figs": {
+      "seller": "EDGE Group",
+      "buyer": "UAE Armed Forces",
+      "item": "SkyLight Missile System",
+      "val": "N/A",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-12-01",
+      "en": "seller: EDGE Group · buyer: UAE Armed Forces · item: SkyLight Missile System · deal_date: 2026-11-24 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: EDGE Group · רוכש/מפעיל: UAE Armed Forces · מערכת/פרויקט: SkyLight Missile System · תאריך: 2026-11-24 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Affordable interceptor missiles are critical for preserving expensive high-end air defense inventories when confronting asymmetric drone saturations.",
+      "he": "טילי יירוט זולים חיוניים לשמירה על מלאי הגנה אווירית יוקרתי ויקר בעת התמודדות עם רוויית כטב״מים אסימטרית."
+     },
+     "israel": {
+      "en": "Reflects regional Middle Eastern defense cooperation and indigenous counter-UAS innovations matching Israeli layered defense doctrines.",
+      "he": "משקף שיתוף פעולה ביטחוני אזורי במזרח התיכון וחדשנות מקומית נגד כטב״מים התואמת תורות הגנה רב-שכבתיות ישראליות."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/edge-develops-skylight-missile-to-counter-iranian-drones-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "SkyLight Missile",
+       "name_he": "טיל סקיילייט",
+       "manufacturer": "EDGE Group",
+       "country": "UAE",
+       "category_en": "Cost-Effective C-UAS Missile",
+       "category_he": "טיל נגד כטב״מים משתלם",
+       "specs_en": "Low unit cost, rapid engagement profile against low-flying drones.",
+       "specs_he": "עלות יחידה נמוכה, פרופיל מענה מהיר נגד כטב״מים טסים נמוך."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/SkyKnight-1.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: אסיאן מיליטרי ריו",
+     "photo_caption_en": "EDGE SkyLight missile counter-drone system concept.",
+     "photo_caption_he": "קונספט מערכת טילי SkyLight נגד כטב״מים של EDGE.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "VE",
+     "countryHe": "ונצואלה",
+     "type": "Unmanned Systems Command",
+     "typeHe": "פיקוד מערכות בלתי מאוישות",
+     "h": {
+      "en": "Venezuela Ministry of Defense Establishes New Unmanned Systems Command",
+      "he": "משרד ההגנה של ונצואלה מקים פיקוד מערכות בלתי מאוישות חדש"
+     },
+     "s": {
+      "en": "Venezuela’s Ministry of Defense and Strategic Operational Command have officially unveiled a new Unmanned Systems Command to institutionalize and expand military drone capabilities.",
+      "he": "משרד ההגנה והפיקוד המבצעי האסטרטגי של ונצואלה חשפו רשמית פיקוד מערכות בלתי מאוישות חדש במטרה למסד ולהרחיב את יכולות הרחפנים והכטב״מים הצבאיים."
+     },
+     "what": {
+      "en": "The Strategic Operational Command of Venezuela announced the creation of the specialized arm tasked with structuring, procuring, and integrating unmanned aerial and ground systems across all branches of the national armed forces.",
+      "he": "הפיקוד המבצעי האסטרטגי של ונצואלה הודיע על הקמת הזרוע הייעודית המופקדת על מבנה, רכש ואינטגרציה של מערכות בלתי מאוישות אוויריות וקרקעיות בכלל זרועות הכוחות המזוינים הלאומיים."
+     },
+     "figs": {
+      "seller": "Domestic Defense Infrastructure",
+      "buyer": "Venezuelan Armed Forces",
+      "item": "Unmanned Systems Command",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Domestic Defense Infrastructure · buyer: Venezuelan Armed Forces · item: Unmanned Systems Command · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Domestic Defense Infrastructure · רוכש/מפעיל: Venezuelan Armed Forces · מערכת/פרויקט: Unmanned Systems Command · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Institutionalizing uncrewed branches reflects global military adaptation toward drone-centric warfare structures.",
+      "he": "מיסוד זרועות בלתי מאוישות משקף התאמה צבאית עולמית לעבר מבני לוחמה מבוססי כטב״מים."
+     },
+     "israel": {
+      "en": "Demonstrates the global proliferation of specialized organizational units dedicated to unmanned technologies.",
+      "he": "ממחיש את התפשטותן הגלובלית של יחידות ארגוניות ייעודיות המוקדשות לטכנולוגיות בלתי מאוישות."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2127541596610777296"
+      }
+     ],
+     "geo": {
+      "lat": 10.4806,
+      "lng": -66.9036,
+      "label_en": "Caracas, Venezuela",
+      "label_he": "קראקס, ונצואלה"
+     },
+     "systems": [
+      {
+       "name_en": "Unmanned Systems Command Fleet",
+       "name_he": "צי פיקוד מערכות בלתי מאוישות",
+       "manufacturer": "Venezuelan Military",
+       "country": "Venezuela",
+       "category_en": "Unmanned Aerial and Ground Platforms",
+       "category_he": "פלטפורמות אוויריות וקרקעיות בלתי מאוישות",
+       "specs_en": "Centralized command structure for tactical UAVs and UGVs.",
+       "specs_he": "מבנה פיקוד מרכזי לכטב״מים טקטיים ולרכב קרקעי בלתי מאויש."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2127541542403411968/img/7JuPxTDA-kAXpOl7?format=webp&amp;name=large",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: סנטדיפנדר דרך X",
+     "photo_caption_en": "Announcement graphic for Venezuelan Unmanned Systems Command.",
+     "photo_caption_he": "גרפיקת הכרזה עבור פיקוד המערכות הבלתי מאוישות של ונצואלה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strategic Bombers",
+     "typeHe": "מפציצים אסטרטגיים",
+     "h": {
+      "en": "Open-Source Analysis Indicates Russian Active Tu-95 Bomber Fleet Reduced to 24 Airframes",
+      "he": "ניתוח בקוד פתוח מעיד כי צי המפציצים הפעילים מסוג Tu-95 ברוסיה צומצם ל-24 שלד מטוסים"
+     },
+     "s": {
+      "en": "Open-source monitoring group AviVector reports that only 24 of Russia's pre-war 55 Tu-95MS strategic bombers remain active, with 22 parked at a single Far Eastern base.",
+      "he": "קבוצת המעקב בקוד פתוח AviVector מדווחת כי רק 24 מתוך 55 המפציצים האסטרטגיים מסוג Tu-95MS שהיו לרוסיה טרם המלחמה נותרו פעילים, כאשר 22 מהם חונים בבסיס יחיד במזרח הרחוק."
+     },
+     "what": {
+      "en": "Satellite counts and open-source airframe checks indicate severe attrition and concentration of Russia's legacy turboprop strategic bomber fleet, with the vast majority now consolidated at a single remote facility in the Far East.",
+      "he": "ספירות לוויין ובדיקות שלד מטוסים בקוד פתוח מעידות על שחיקה חמורה וריכוז של צי המפציצים האסטרטגיים מונעי הטורבו-פרופ הוותיקים של רוסיה, כאשר הרוב המוחלט מרוכז כעת במתקן מרוחק אחד במזרח הרחוק."
+     },
+     "figs": {
+      "seller": "Tupolev",
+      "buyer": "Russian Aerospace Forces",
+      "item": "Tu-95MS Strategic Bomber Fleet",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Tupolev · buyer: Russian Aerospace Forces · item: Tu-95MS Strategic Bomber Fleet · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Tupolev · רוכש/מפעיל: Russian Aerospace Forces · מערכת/פרויקט: Tu-95MS Strategic Bomber Fleet · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Diminishing active heavy bomber frames limits long-range cruise missile launch capacity and strategic air patrol endurance.",
+      "he": "צמצום שלדי המפציצים הכבדים הפעילים מגביל את קיבולת שיגור טילי השיוט לטווח רחוק ואת סיבולת הסיורים האוויריים האסטרטגיים."
+     },
+     "israel": {
+      "en": "Highlights the degradation of strategic delivery systems under prolonged wartime attrition and maintenance strain.",
+      "he": "מדגיש את התדרדרות מערכות המסירה האסטרטגיות תחת שחיקה ממושכת במלחמה ועומסי תחזוקה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russias-tu-95-fleet-down-to-24-active-bombers-analysts-say/"
+      }
+     ],
+     "geo": {
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Tu-95MS Bear",
+       "name_he": "טופולב Tu-95MS",
+       "manufacturer": "Tupolev",
+       "country": "Russia",
+       "category_en": "Strategic Turboprop Bomber",
+       "category_he": "מפציץ טורבו-פרופ אסטרטגי",
+       "specs_en": "ארבעה מנועי טורבו-פרופ, נושא טילי שיוט לטווח רחוק."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3812.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Russian Tu-95MS strategic bomber parked at airbase.",
+     "photo_caption_he": "מפציץ אסטרטגי רוסי מסוג Tu-95MS חונה בבסיס טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PH",
+     "countryHe": "הפיליפינים",
+     "type": "Patrol Vessels",
+     "typeHe": "כלי שיט סיור",
+     "h": {
+      "en": "Philippine Coast Guard Commissions Two Ex-US Patrol Boats and Research Vessel",
+      "he": "משמר החופים של הפיליפינים מכניס לשירות שתי סירות סיור לשעבר של ארה״ב ואוניית מחקר"
+     },
+     "s": {
+      "en": "The Philippine Coast Guard has commissioned two ex-US Coast Guard Marine Protector-class patrol boats, BRP Pag-asa and BRP Patag, alongside survey vessel BRP Kalikasan.",
+      "he": "משמר החופים הפיליפיני הכניס לשירות שתי סירות סיור לשעבר של משמר החופים האמריקאי מסדרת Marine Protector, בשם BRP Pag-asa ו-BRP Patag, לצד אוניית הסקר BRP Kalikasan."
+     },
+     "what": {
+      "en": "In a formal commissioning ceremony, the Philippine Coast Guard integrated the former USCG patrol vessels BRP Pag-asa and BRP Patag to bolster maritime law enforcement and territorial patrol, accompanied by the environmental research vessel BRP Kalikasan.",
+      "he": "בטקס הכנסה לשירות רשמי, שילב משמר החופים הפיליפיני את סירות הסיור לשעבר של משמר החופים האמריקאי BRP Pag-asa ו-BRP Patag כדי לחזק את אכיפת החוק הימית ואת סיורי הטריטוריה, יחד עם אוניית המחקר הסביבתי BRP Kalikasan."
+     },
+     "figs": {
+      "seller": "United States (Excess Defense Articles)",
+      "buyer": "Philippines Coast Guard",
+      "item": "Marine Protector-Class Patrol Boats",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: United States (Excess Defense Articles) · buyer: Philippines Coast Guard · item: Marine Protector-Class Patrol Boats · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: United States (Excess Defense Articles) · רוכש/מפעיל: Philippines Coast Guard · מערכת/פרויקט: Marine Protector-Class Patrol Boats · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Enhances coastal surveillance and maritime domain awareness in contested South China Sea security corridors.",
+      "he": "משפר את הפיקוח החופי ואת תמונת המודעות המרחבית הימית במסדרונות האבטחה המותשים בים סוף-סין הדרומי."
+     },
+     "israel": {
+      "en": "Demonstrates allied transfer of surplus maritime assets to bolster partner nations' littoral defense postures.",
+      "he": "מדגיש העברת נכסים ימיים עודפים בין בעלות ברית לחיזוק עמדות ההגנה החופית של מדינות שותפות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/philippine-coast-guard-commissions-two-ex-us-patrol-boats-and-research-vessel/"
+      }
+     ],
+     "geo": {
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "label_en": "Manila, Philippines",
+      "label_he": "מנילה, הפיליפינים"
+     },
+     "systems": [
+      {
+       "name_en": "Marine Protector-Class",
+       "name_he": "סדרת מארין פרוטקטור",
+       "manufacturer": "Bollinger Shipyards",
+       "country": "USA / Philippines",
+       "category_en": "Coastal Patrol Boat",
+       "category_he": "סירת סיור חופית",
+       "specs_en": "סירת סיור באורך 87 רגל, כושר תמרון גבוה, יכולת יירוט חופית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/BRP-Pag-asa-PATS-2701-and-BRP-Patag-PATS-2702.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: נבל ניוז",
+     "photo_caption_en": "Philippine Coast Guard patrol vessel commissioning.",
+     "photo_caption_he": "טקס הכנסה לשירות של כלי שיט סיור של משמר החופים הפיליפיני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-01-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Elbit-Systems-unveils-Iron-Hawk-and-shows-Skyburst-round-in-live-counter-drone-demonstration.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Elbit Systems Iron Hawk counter-drone system demonstration.",
+     "caption_he": "הדגמת מערכת נגד כטב״מים Iron Hawk של אלביט מערכות.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: דפנס אינדסטרי אירופ",
+     "local_src": "img/2026-12-01-0200/A1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYaO8LjWwAAa6r3.png",
+     "outlet": "Osinttechnical",
+     "caption_en": "Tracking data of Ukrainian drone raid bypassing Moscow.",
+     "caption_he": "נתוני מעקב של מתקפת הכטב״מים האוקראינית שעוקפת את מוסקבה.",
+     "credit_en": "Photo: Osinttechnical via X",
+     "credit_he": "תמונה: אוסינט טכניקל דרך X",
+     "local_src": "img/2026-12-01-0200/C1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HYaLXQuXkAAuiN0.jpg",
+     "outlet": "presamiga",
+     "caption_en": "Rheinmetall MEC 80 magazine ship concept.",
+     "caption_he": "קונספט ספינת המחסנית MEC 80 של רייןמטאל.",
+     "credit_en": "Photo: presamiga via X",
+     "credit_he": "תמונה: פריזמיגה דרך X",
+     "local_src": "img/2026-12-01-0200/D1.jpg"
+    },
+    "A2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/SkyKnight-1.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "EDGE SkyLight missile counter-drone system concept.",
+     "caption_he": "קונספט מערכת טילי SkyLight נגד כטב״מים של EDGE.",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: אסיאן מיליטרי ריו",
+     "local_src": "img/2026-12-01-0200/A2.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127541542403411968/img/7JuPxTDA-kAXpOl7?format=webp&amp;name=large",
+     "outlet": "sentdefender",
+     "caption_en": "Announcement graphic for Venezuelan Unmanned Systems Command.",
+     "caption_he": "גרפיקת הכרזה עבור פיקוד המערכות הבלתי מאוישות של ונצואלה.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: סנטדיפנדר דרך X",
+     "local_src": "img/2026-12-01-0200/B2.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3812.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Russian Tu-95MS strategic bomber parked at airbase.",
+     "caption_he": "מפציץ אסטרטגי רוסי מסוג Tu-95MS חונה בבסיס טיסה.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "local_src": "img/2026-12-01-0200/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/BRP-Pag-asa-PATS-2701-and-BRP-Patag-PATS-2702.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Philippine Coast Guard patrol vessel commissioning.",
+     "caption_he": "טקס הכנסה לשירות של כלי שיט סיור של משמר החופים הפיליפיני.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: נבל ניוז",
+     "local_src": "img/2026-12-01-0200/D2.jpg"
+    }
+   }
+  },
   "2026-12-01-0100": {
    "date": "2026-12-01",
    "slot": "0100",
