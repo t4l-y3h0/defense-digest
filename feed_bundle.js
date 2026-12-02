@@ -9545,6 +9545,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-tests-submarine-maintenance-in-australia-ahead-of-uss-colorados-2027-aukus-rotation/"
       }
      ],
      "geo": {
@@ -9575,9 +9579,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-0600"
+      "2026-12-02-0600",
+      "2026-12-02-0700"
      ],
      "also": [
       {
@@ -9587,6 +9592,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-02-0600"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Completes Virginia-class Submarine Maintenance in Australia",
+        "he": "הצי האמריקאי השלים תחזוקה לצוללת מסדרת Virginia באוסטרליה"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-02-0700"
       }
      ]
     }
@@ -16805,9 +16818,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01-0900"
+      "2026-12-01-0900",
+      "2026-12-02-0700"
      ],
      "also": [
       {
@@ -16817,6 +16831,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-01-0900"
+      },
+      {
+       "h": {
+        "en": "RP Optical Lab and Elbit Systems Deepen Strategic Partnership",
+        "he": "RP Optical Lab ואלביט מערכות מעמיקות את השותפות האסטרטגית"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-02-0700"
       }
      ]
     },
