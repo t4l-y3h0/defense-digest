@@ -2,20 +2,12 @@ name: Defense Digest Public Cloud Watchdog Dispatcher
 
 on:
   schedule:
-    # Public-repository watchdog triggers workflow_dispatch on t4l-y3h0/defense-digest-runner
-    # (workflow_dispatch starts in <5 seconds, bypassing private-repo cron queue delays).
-    # --- Slot 1: 05:00 AM Israel Time (0500) -> 03:20 & 04:15 IST ---
-    - cron: '20 1 * * *'
-    - cron: '15 2 * * *'
-    # --- Slot 2: 11:30 AM Israel Time (1130) -> 09:50 & 10:45 IST ---
-    - cron: '50 7 * * *'
-    - cron: '45 8 * * *'
-    # --- Slot 3: 18:00 PM Israel Time (1800) -> 16:20 & 17:10 IST ---
-    - cron: '20 14 * * *'
-    - cron: '10 15 * * *'
-    # --- Slot 4: 22:00 PM Israel Time (2200) -> 20:20 & 21:10 IST ---
-    - cron: '20 18 * * *'
-    - cron: '10 19 * * *'
+    # Backup watchdog check in Israel local windows (05:35, 11:35, 18:35, 22:35 IST in UTC+2)
+    # Never triggers 1800 outside the actual 18:xx IST window!
+    - cron: '35 3 * * *'
+    - cron: '35 9 * * *'
+    - cron: '35 16 * * *'
+    - cron: '35 20 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -36,26 +28,24 @@ jobs:
         env:
           RUNNER_DISPATCH_TOKEN: ${{ secrets.RUNNER_DISPATCH_TOKEN }}
           INPUT_MODE: ${{ inputs.mode }}
-          CRON_SCHEDULE: ${{ github.event.schedule }}
         run: |
-          UTC_H=$(date -u +'%H')
-          UTC_H_NUM=$((10#$UTC_H))
-          if [ "$UTC_H_NUM" -ge 22 ]; then
-            IST_DATE=$(date -u +'%Y-%m-%d')
-          else
-            IST_DATE=$(TZ="UTC-2" date +'%Y-%m-%d')
-          fi
+          IST_DATE=$(TZ="Asia/Jerusalem" date +'%Y-%m-%d')
+          IST_H=$(TZ="Asia/Jerusalem" date +'%H')
+          IST_H_NUM=$((10#$IST_H))
+          IST_H_PAD=$(printf "%02d00" "$IST_H_NUM")
 
           SLOT="$INPUT_MODE"
           if [ -z "$SLOT" ] || [ "$SLOT" = "auto" ] || [ "$SLOT" = "null" ]; then
-            if [ "$UTC_H_NUM" -lt 6 ]; then
+            if [ "$IST_H_NUM" -eq 5 ]; then
               SLOT="0500"
-            elif [ "$UTC_H_NUM" -lt 12 ]; then
+            elif [ "$IST_H_NUM" -eq 11 ]; then
               SLOT="1130"
-            elif [ "$UTC_H_NUM" -lt 17 ]; then
+            elif [ "$IST_H_NUM" -eq 18 ]; then
               SLOT="1800"
-            else
+            elif [ "$IST_H_NUM" -eq 22 ]; then
               SLOT="2200"
+            else
+              SLOT="$IST_H_PAD"
             fi
           fi
 
@@ -66,8 +56,18 @@ jobs:
             -H "X-GitHub-Api-Version: 2022-11-28" \
             "https://api.github.com/repos/t4l-y3h0/defense-digest-runner/contents/digest/${EDITION_KEY}/sent_summary.json")
 
-          if [ "$CHECK_CODE" = "200" ] && [ -z "$INPUT_MODE" ]; then
+          if [ "$CHECK_CODE" = "200" ] && { [ -z "$INPUT_MODE" ] || [ "$INPUT_MODE" = "auto" ] || [ "$INPUT_MODE" = "null" ]; }; then
             echo "✅ [WATCHDOG] Slot ${EDITION_KEY} already has sent_summary.json (HTTP 200). No dispatch needed."
+            exit 0
+          fi
+
+          ACTIVE_N=$(curl -s \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${RUNNER_DISPATCH_TOKEN}" \
+            "https://api.github.com/repos/t4l-y3h0/defense-digest-runner/actions/workflows/daily_digest.yml/runs?per_page=5" \
+            | python3 -c 'import sys,json; d=json.load(sys.stdin); print(sum(1 for r in d.get("workflow_runs",[]) if r.get("status") in ("in_progress","queued")))' 2>/dev/null || echo "0")
+          if [ "${ACTIVE_N:-0}" -gt 0 ]; then
+            echo "⏳ [WATCHDOG] daily_digest.yml is already active/queued; skipping duplicate dispatch."
             exit 0
           fi
 
