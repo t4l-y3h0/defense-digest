@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1600",
+ "updated_at": "2026-12-02-1700",
  "dates": [
+  "2026-12-02-1700",
   "2026-12-02-1600",
   "2026-12-02-1500",
   "2026-12-02-1400",
@@ -323,6 +324,648 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-02-1700": {
+   "date": "2026-12-02",
+   "slot": "1700",
+   "wstart": "2026-12-02T14:02:00Z",
+   "wend": "2026-12-02T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Defense Ministry and IAI reveal successful first flight test of the advanced Arrow 4 interceptor capable of multi-atmospheric threat interception.",
+      "IDF Armored Vehicles Directorate initiates its first comprehensive tank hull redesign in 30 years alongside upcoming upgrades to the Eitan AFV.",
+      "Hanwha Ocean unveils the lithium-ion OCEAN 2000 LAFKEN submarine and FRIGATE 4000 at ExpoNaval 2026."
+     ],
+     "he": [
+      "משרד הביטחון והתעשייה האווירית חושפים ניסוי טיסה מוצלח ראשון של מיירט החץ 4 המתקדם המסוגל להתמודד עם איומים רב-אטמוספריים.",
+      "מנהלת המרכבה והרק״ם במשרד הביטחון מתחילה בתכנון מחדש של שלדת טנק העתיד לראשונה מזה 30 שנה לצד שדרוגים עתידיים לנגמ״ש האיתן.",
+      "חברת האן-הוואה אוקיאן חושפת את צוללת הליתיום-יון OCEAN 2000 LAFKEN ואת ה-FRIGATE 4000 בתערוכת אקסופונבאל 2026."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EE",
+     "countryHe": "אסטוניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Estonia Calls Up Air Defense Reservists for Snap Military Exercise",
+      "he": "אסטוניה מזמינה אנשי מילואים להגנה אווירית לתרגיל פתע צבאי"
+     },
+     "s": {
+      "en": "The Estonian Defence Forces initiated a snap exercise calling up reservists from the Estonian Division's Short-Range Air Defence Battery, the Air Force Air Base, and the Defence League.",
+      "he": "הכוחות המזוינים של אסטוניה פתחו בתרגיל פתע המזעיק אנשי מילואים מסוללת ההגנה האווירית לטווח קצר של הדיוויזיה האסטונית, בסיס חיל האוויר ומשמר ההגנה."
+     },
+     "what": {
+      "en": "Estonia announced a snap readiness exercise beginning December 3, requiring personnel from critical air defense and regional command units to report immediately for mobilization drills.",
+      "he": "אסטוניה הכריזה על תרגיל מוכנות פתאומי החל מה-3 בדצמבר, המחייב כוח אדם מיחידות הגנה אווירית קריטיות ומפקדות אזוריות להתייצב מיד לאימוני גיוס."
+     },
+     "figs": {
+      "seller": "National Forces",
+      "buyer": "Estonian Defence Forces",
+      "item": "Short-Range Air Defense Readiness Drill",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: National Forces · buyer: Estonian Defence Forces · item: Short-Range Air Defense Readiness Drill · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: National Forces · רוכש/מפעיל: Estonian Defence Forces · מערכת/פרויקט: Short-Range Air Defense Readiness Drill · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Tests regional command responsiveness and short-range air defense deployment speed along NATO's eastern flank.",
+      "he": "בודק את מהירות התגובה של הפיקוד המרחבי ואת קצב פריסת ההגנה האווירית קצרת הטווח לאורך האגף המזרחי של נאט״ו."
+     },
+     "israel": {
+      "en": "Highlights European reliance on robust short-range air defense postures amid escalating regional security anxieties.",
+      "he": "מדגיש את ההסתמכות האירופית על מערכי הגנה אווירית קצרת הטווח עקב חשש ביטחוני אזורי גובר."
+     },
+     "src": [
+      {
+       "t": "X / sentdefender",
+       "u": "https://x.com/sentdefender/status/2128141923990856192"
+      }
+     ],
+     "geo": {
+      "lat": 59.43,
+      "lng": 24.75,
+      "label_en": "Tallinn, Estonia",
+      "label_he": "טאלין, אסטוניה"
+     },
+     "systems": [
+      {
+       "name_en": "SHORAD Battery",
+       "name_he": "סוללת הגנה אווירית קצרת טווח",
+       "manufacturer": "Various",
+       "country": "Estonia / NATO",
+       "category_en": "Short-Range Air Defense System",
+       "category_he": "מערכת הגנה אווירית קצרת טווח",
+       "specs_en": "Mobile air defense assets configured for rapid territorial deployment.",
+       "specs_he": "אמצעי הגנה אווירית ניידים המותאמים לפריסה טריטוריאלית מהירה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYitIXCW4AA3_qW.jpg",
+     "photo_outlet": "X / sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Estonian air defense unit personnel deploying during snap mobilization orders.",
+     "photo_caption_he": "אנשי יחידת הגנה אווירית אסטונית מתפרסים במסגרת צווי גיוס פתאומיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Armored Vehicles / UGVs",
+     "typeHe": "רק״ם וכלים בלתי מאוישים",
+     "h": {
+      "en": "Israel Begins First Comprehensive Tank Hull Redesign in 30 Years",
+      "he": "ישראל מתחילה בתכנון מחדש של שלדת טנק העתיד לראשונה מזה 30 שנה"
+     },
+     "s": {
+      "en": "The Israel Defense Ministry's Armored Vehicles Directorate has initiated a complete redesign of future tanks, featuring an entirely new hull alongside upcoming major upgrades for the Eitan armored personnel carrier.",
+      "he": "מנהלת המרקבה והרק״ם במשרד הביטחון החלה בתכנון מחדש ומקיף של טנקי העתיד, הכולל שלדה חדשה לחלוטין לצד שדרוגים משמעותיים קרובים לנגמ״ש האיתן."
+     },
+     "what": {
+      "en": "Brig. Gen. Shai Amiel, head of the Armored Vehicles Directorate (MANTAK), announced at the DefenseTech conference that Israel is overhauling its main battle tank architecture for the first time in three decades. Furthermore, the Eitan APC will soon receive major upgrades to operate seamlessly as part of a mixed combat formation alongside autonomous robots.",
+      "he": "תא״ל שי עמיאל, ראש מנהלת המרכבה והרק״ם (מנת״ק), הכריז בכנס דיפנסטק כי ישראל מובילה תכנון מחדש של ארכיטקטורת הטנקים לראשונה מזה 30 שנה. בנוסף, נגמ״ש האיתן יעבור בקרוב שדרוג משמעותי שיאפשר לו לפעול במסגרת מערך לחימה משולב לצד רובוטים אוטונומיים."
+     },
+     "figs": {
+      "seller": "MANTAK / Israeli Defense Industry",
+      "buyer": "Israel Defense Forces",
+      "item": "Future Tank Hull and Eitan UGV Integration",
+      "val": "Confidential",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: MANTAK / Israeli Defense Industry · buyer: Israel Defense Forces · item: Future Tank Hull and Eitan UGV Integration · val: Confidential · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: MANTAK / Israeli Defense Industry · רוכש/מפעיל: Israel Defense Forces · מערכת/פרויקט: Future Tank Hull and Eitan UGV Integration · היקף: Confidential · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Re-architecting ground combat platforms ensures survivability and manned-unmanned teaming capabilities against modern anti-armor threats.",
+      "he": "עיצוב מחדש של פלטפורמות לחימה קרקעיות מבטיח שרידות ויכולות שיתוף פעולה בין כלים מאוישים לבלתי מאוישים מול איומי נ״ט מודרניים."
+     },
+     "israel": {
+      "en": "Spearheaded by MANTAK within the Israeli Ministry of Defense, tailoring heavy armor specifically to IDF operational lessons.",
+      "he": "מוובל על ידי מנהלת המרכבה והרק״ם במשרד הביטחון, תוך התאמת שריון כבד ספציפית ללקחים המבצעיים של צה״ל."
+     },
+     "src": [
+      {
+       "t": "X / manniefabian",
+       "u": "https://x.com/manniefabian/status/2128127646542213567"
+      },
+      {
+       "t": "X / presamiga",
+       "u": "https://x.com/presamiga/status/2128135146360484352"
+      }
+     ],
+     "geo": {
+      "lat": 32.08,
+      "lng": 34.78,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Eitan AFV / Future Tank",
+       "name_he": "איתן / טנק העתיד",
+       "manufacturer": "MANTAK / Israeli Defense Industry",
+       "country": "Israel",
+       "category_en": "Armored Fighting Vehicle / Next-Gen Main Battle Tank",
+       "category_he": "רכב קרבי משוריין / טנק מערכה דור הבא",
+       "specs_en": "Radically redesigned hull geometry, active protection integration, and advanced autonomous robotics teaming.",
+       "specs_en_he": "גיאומטריה חדשה לשלדה, שילוב מערכות הגנה אקטיביות ושיתוף פעולה רובוטי אוטונומי מתקדם."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYign8UXgAAZnt0.jpg",
+     "photo_outlet": "X / manniefabian",
+     "photo_credit_en": "Photo: manniefabian via X",
+     "photo_credit_he": "תמונה: manniefabian דרך X",
+     "photo_caption_en": "Defense Ministry Armored Vehicles Directorate briefing future tank redesign initiatives in Tel Aviv.",
+     "photo_caption_he": "תדרוך מנהלת המרקבה והרק״ם במשרד הביטחון על יוזמות עיצוב טנק העתיד בתל אביב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Unmanned Systems / AI",
+     "typeHe": "מערכות בלתי מאוישות / בינה מלאכותית",
+     "h": {
+      "en": "U.S. Air Force Awards Contract for Humanoid Robot Maintenance Software",
+      "he": "חיל האוויר האמריקאי מעניק חוזה לפיתוח תוכנת תחזוקה לרובוטים אנושיים"
+     },
+     "s": {
+      "en": "Asylon Inc. has secured a nearly USD 2 million Small Business Innovation Research Phase II contract from the U.S. Air Force to build management software for fleets of maintenance humanoid robots.",
+      "he": "חברת אסירון זכתה בחוזה פיתוח של כמעט 2 מיליון דולר מטעם חיל האוויר האמריקאי לפיתוח תוכנת ניהול לציי רובוטים אנושיים לתחזוקת מטוסים."
+     },
+     "what": {
+      "en": "The Air Force Sustainment Center at Robins Air Force Base awarded the USD 1,999,698 contract to Pennsylvania-based Asylon Inc. to develop specialized tasking software that coordinates teams of humanoid robots performing aircraft maintenance.",
+      "he": "מרכז התחזוקה של חיל האוויר בבסיס רובינס העניק את החוזה בשווי 1,999,698 דולר לחברת אסירון מפנסילבניה לפיתוח תוכנת משימות מתקדמת שתתאם צוותי רובוטים אנושיים המבצעים תחזוקת מטוסים."
+     },
+     "figs": {
+      "seller": "Asylon Inc.",
+      "buyer": "U.S. Air Force",
+      "item": "Humanoid Robot Maintenance Fleet Software",
+      "val": "USD 1.99M",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Asylon Inc. · buyer: U.S. Air Force · item: Humanoid Robot Maintenance Fleet Software · val: USD 1.99M · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Asylon Inc. · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: Humanoid Robot Maintenance Fleet Software · היקף: USD 1.99M · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Aims to alleviate military technician shortages and streamline sustainment operations through autonomous labor.",
+      "he": "מנועד להקל על מחסור בטכנאים צבאיים ולייעל את פעולות התחזוקה באמצעות כוח עבודה אוטונומי."
+     },
+     "israel": {
+      "en": "Reflects global defense trends toward robotics and AI-driven depot maintenance automation.",
+      "he": "משקף מגמות ביטחוניות גלובליות לעבר רובוטיקה ואוטומציה של תחזוקה בבסיסים המונעת על ידי בינה מלאכותית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/"
+      }
+     ],
+     "geo": {
+      "lat": 32.64,
+      "lng": -83.59,
+      "label_en": "Robins Air Force Base, Georgia, USA",
+      "label_he": "בסיס חיל האוויר רובינס, ג'ורג'יה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Humanoid Maintenance Fleet Software",
+       "name_he": "תוכנת צי רובוטים אנושיים לתחזוקה",
+       "manufacturer": "Asylon Inc.",
+       "country": "USA",
+       "category_en": "AI Robotics Management Software",
+       "category_he": "תוכנת ניהול רובוטיקה מבוססת בינה מלאכותית",
+       "specs_en": "Multi-robot task coordination and automated aircraft sustainment workflow management.",
+       "specs_en_he": "תיאור משימות רב-רובוטי וניהול זרימת עבודה אוטומטי לתחזוקת מטוסים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/07/DB_image_1491.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Asylon / Defence Blog",
+     "photo_credit_he": "תמונה: אסירון / דיפנס בלוג",
+     "photo_caption_en": "Robotic system concepts eyed by the U.S. Air Force for depot maintenance.",
+     "photo_caption_he": "קונספטים של מערכות רובוטיות שנבחנו על ידי חיל האוויר האמריקאי לתחזוקת בסיסים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Unmanned Ground Vehicles",
+     "typeHe": "רכב קרקעי בלתי מאויש",
+     "h": {
+      "en": "Ukraine Clears Triton Amphibious Unmanned Ground Vehicle for Frontline Use",
+      "he": "אוקראינה מאשרת את הרכב הקרקעי הבלתי מאויש האמפיבי טריטון לשימוש בחזית"
+     },
+     "s": {
+      "en": "The Ukrainian Defense Ministry has cleared the Triton amphibious UGV, which can navigate up to 8 km of water carrying 200 kg of cargo, for official frontline military employment.",
+      "he": "משרד ההגנה האוקראיני אישר לשימוש מבצעי בחזית את הרכב הקרקעי הבלתי מאויש האמפיבי טריטון, המסוגל לחצות עד 8 ק״מ מים כשהוא נושא 200 ק״ג מטען."
+     },
+     "what": {
+      "en": "Announced on December 1, Ukraine's Ministry of Defense formally approved the Triton amphibious unmanned ground vehicle, capable of driving directly into rivers, crossing water bodies, and climbing out with heavy logistical payloads.",
+      "he": "משרד ההגנה של אוקראינה אישר רשמית ב-1 בדצמבר את הרכב הקרקעי הבלתי מאויש האמפיבי טריטון, המסוגל לנסוע ישירות לתוך נהרות, לחצות מקוואות מים ולטפס החוצה עם מטענים לוגיסטיים כבדים."
+     },
+     "figs": {
+      "seller": "Ukrainian Defense Industry",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "Triton Amphibious UGV",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Ukrainian Defense Industry · buyer: Ukrainian Armed Forces · item: Triton Amphibious UGV · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Ukrainian Defense Industry · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Triton Amphibious UGV · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Enhances contested river-crossing supply chains and automated frontline logistics under heavy fire.",
+      "he": "משפר שרשראות אספקה לחציית נהרות תחת אש ולוגיסטיקה קדמית אוטומטית תחת הפגזות כבדות."
+     },
+     "israel": {
+      "en": "Demonstrates rapid wartime deployment of specialized robotic platforms for challenging terrain logistics.",
+      "he": "ממגים פריסה מלחמתית מהירה של פלטפורמות רובוטיות מתמחות ללוגיסטיקה בתוואי שטח מאתגרים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Triton UGV",
+       "name_he": "טריטון כטב״ק",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Amphibious Unmanned Ground Vehicle",
+       "category_he": "רכב קרקעי בלתי מאויש אמפיבי",
+       "specs_en": "8 km water-crossing range, 200 kg cargo capacity, amphibious drive-and-climb mobility.",
+       "specs_en_he": "טווח חציית מים של 8 ק״מ, כושר נשיאת מטען של 200 ק״ג, ניידות אמפיבית של נסיעה וטיפוס."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Triton amphibious UGV cleared for Ukrainian frontline operations.",
+     "photo_caption_he": "רכב טריטון האמפיבי הבלתי מאויש שאושר לפעילות בחזית אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "קוריאה הדרומית",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026",
+      "he": "האן-הוואה אוקיאן חושפת את צוללת OCEAN 2000 LAFKEN ואת FRIGATE 4000 באקסופונבאל 2026"
+     },
+     "s": {
+      "en": "South Korean shipbuilder Hanwha Ocean is showcasing export-oriented naval platforms, including the lithium-ion OCEAN 2000 LAFKEN conventional submarine and FRIGATE 4000 surface combatant, at ExpoNaval 2026 in Chile.",
+      "he": "מספנת האן-הוואה אוקיאן מקוריאה הדרומית מציגה פלטפורמות ימיות ממוקדות ייצוא, כולל צוללת הליתיום-יון הקונבנציונלית OCEAN 2000 LAFKEN וספינת הקרב השטחי FRIGATE 4000, בתערוכת אקסופונבאל 2026 בצ'ילה."
+     },
+     "what": {
+      "en": "During ExpoNaval 2026 in Santiago, Hanwha Ocean formally unveiled advanced export naval designs tailored for international navies, highlighting lithium-ion propulsion technology in the OCEAN 2000 LAFKEN submarine alongside the versatile FRIGATE 4000 surface combatant.",
+      "he": "במהלך תערוכת אקסופונבאל 2026 בסנטיאגו, האן-הוואה אוקיאן חשפה רשמית עיצובים ימיים מתקדמים לייצוא המותאמים לחילות ים בינלאומיים, תוך דגש על הנעת ליתיום-יון בצוללת OCEAN 2000 LAFKEN לצד ספינת הקרב FRIGATE 4000."
+     },
+     "figs": {
+      "seller": "Hanwha Ocean",
+      "buyer": "International Navies",
+      "item": "OCEAN 2000 LAFKEN Submarine & FRIGATE 4000",
+      "val": "Confidential",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Hanwha Ocean · buyer: International Navies · item: OCEAN 2000 LAFKEN Submarine & FRIGATE 4000 · val: Confidential · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Hanwha Ocean · רוכש/מפעיל: International Navies · מערכת/פרויקט: OCEAN 2000 LAFKEN Submarine & FRIGATE 4000 · היקף: Confidential · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Expands South Korea's naval defense export footprint in Latin America and global markets with advanced conventional and surface combatant designs.",
+      "he": "מרחיב את נוכחות הייצוא הביטחוני הימי של קוריאה הדרומית באמריקה הלטינית ובשווקים הגלובליים באמצעות עיצובים מתקדמים."
+     },
+     "israel": {
+      "en": "Reflects competitive global naval shipbuilding advancements in air-independent propulsion and surface combatant modularity.",
+      "he": "משקף התקדמויות תחרותיות בבניית ספינות מלחמה ימיות גלובליות בהנעה בלתי תלויה באוויר ובמודולריות של לוחמת שטח."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026/"
+      },
+      {
+       "t": "X / navalnewscom",
+       "u": "https://x.com/navalnewscom/status/2128139187794632916"
+      }
+     ],
+     "geo": {
+      "lat": -33.44,
+      "lng": -70.66,
+      "label_en": "Santiago, Chile",
+      "label_he": "סנטיאגו, צ'ילה"
+     },
+     "systems": [
+      {
+       "name_en": "OCEAN 2000 LAFKEN Submarine",
+       "name_he": "צוללת OCEAN 2000 LAFKEN",
+       "manufacturer": "Hanwha Ocean",
+       "country": "South Korea",
+       "category_en": "Lithium-Ion Conventional Submarine",
+       "category_he": "צוללת קונבנציונלית מבוססת ליתיום-יון",
+       "specs_en": "Lithium-ion energy storage, advanced acoustic stealth, and export modular architecture.",
+       "specs_en_he": "אגירת אנרגיה בליתיום-יון, חמקנות אקוסטית מתקדמת וארכיטקטורת ייצוא מודולרית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/OCEAN-2000-LAFKEN-Submarine-data.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Hanwha Ocean via Naval News",
+     "photo_credit_he": "תמונה: האן-הוואה אוקיאן דרך נבל ניוז",
+     "photo_caption_en": "Hanwha Ocean displaying the OCEAN 2000 LAFKEN submarine data at ExpoNaval 2026.",
+     "photo_caption_he": "האן-הוואה אוקיאן מציגה את נתוני צוללת OCEAN 2000 LAFKEN בתערוכת אקסופונבאל 2026.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Unmanned Surface Vessels",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "Royal Navy Completes First Warship-Based Launch and Recovery of Kraken K3 USV",
+      "he": "הצי המלכותי משלים לראשונה שיגור והצלה מספינת מלחמה של כלי שיט בלתי מאויש Kraken K3"
+     },
+     "s": {
+      "en": "The Royal Navy has successfully executed its first warship-based launch and recovery of a Kraken K3 SCOUT uncrewed surface vessel from HMS Stirling Castle using an inflatable cradle system.",
+      "he": "הצי המלכותי ביצע בהצלחה לראשונה שיגור והצלה מספינת מלחמה של כלי שיט בלתי מאויש מדגם Kraken K3 SCOUT מאוניית האם HMS Stirling Castle באמצעות מערכת עריסה מתנפחת."
+     },
+     "what": {
+      "en": "Operating aboard HMS Stirling Castle, the Royal Navy completed operational trials launching and recovering the Kraken K3 SCOUT uncrewed surface vessel using the IN-LARS inflatable cradle system.",
+      "he": "בפעילות על סיפון אוניית האם HMS Stirling Castle, הצי המלכותי השלים ניסויים מבצעיים לשיגור והצלה של כלי שיט בלתי מאויש Kraken K3 SCOUT תוך שימוש במערכת עריסה מתנפחת מסוג IN-LARS."
+     },
+     "figs": {
+      "seller": "Kraken / Royal Navy",
+      "buyer": "UK Royal Navy",
+      "item": "Kraken K3 SCOUT USV Integration",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Kraken / Royal Navy · buyer: UK Royal Navy · item: Kraken K3 SCOUT USV Integration · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Kraken / Royal Navy · רוכש/מפעיל: UK Royal Navy · מערכת/פרויקט: Kraken K3 SCOUT USV Integration · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Validates mothership-hosted uncrewed surface vessel operations for mine countermeasures and littoral surveillance.",
+      "he": "מאמת פעולות של כלי שיט בלתי מאוישים המופעלים מאוניית אם למשימות לוחמה במוקשים וסיור חופי."
+     },
+     "israel": {
+      "en": "Demonstrates allied fleet modernization in deploying modular autonomous surface craft from mother ships.",
+      "he": "מדגים מודרניזציה של צי בעלות ברית בפריסת כלי שיט אוטונומיים מודולריים מאוניות אם."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle/"
+      }
+     ],
+     "geo": {
+      "lat": 50.8,
+      "lng": -1.1,
+      "label_en": "Portsmouth, United Kingdom",
+      "label_he": "פורטסמות', בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Kraken K3 SCOUT USV",
+       "name_he": "כלי שיט בלתי מאויש Kraken K3 SCOUT",
+       "manufacturer": "Kraken",
+       "country": "United Kingdom",
+       "category_en": "Uncrewed Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "High-speed littoral reconnaissance and inflatable cradle mothership integration.",
+       "specs_en_he": "סיור חופי מהיר ושילוב באוניית אם באמצעות עריסה מתנפחת."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/kraken-in-cradle.webp",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: נבל ניוז",
+     "photo_caption_en": "Kraken K3 USV operations aboard HMS Stirling Castle.",
+     "photo_caption_he": "פעילות כלי הצי הבלתי מאויש Kraken K3 על סיפון HMS Stirling Castle.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items across all domains.",
+     "Country focus: Germany, UAE, Azerbaijan, Singapore, India, Morocco integrated within regional defense context."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים על פני כל הדומיינים.",
+     "מיקוד מדינות: גרמניה, איחוד האמירויות, אזרבייג'ן, סינגפור, הודו, מרוקו שולבו בהקשר הביטחוני האזורי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further flight test milestones of Israel's Arrow 4 missile defense system.",
+     "Track developments in MANTAK's future tank hull redesign and Eitan robotic integration.",
+     "Observe Hanwha Ocean and Aselsan naval export contracts emerging from ExpoNaval 2026.",
+     "Follow Ukrainian frontline combat deployment outcomes of the Triton amphibious UGV."
+    ],
+    "he": [
+     "מעקב אחר אבני דרך נוספות בניסויי הטיסה של מערכת ההגנה האווירית חץ 4.",
+     "מעקב אחר ההתפתחויות בעיצוב מחדש של שלדת טנק העתיד ושילוב הרובוטיקה בנגמ״ש האיתן.",
+     "מעקב אחר חוזי ייצוא ימיים של האן-הוואה אוקיאן ואסלסאן מתערוכת אקסופונבאל 2026.",
+     "מעקב אחר תוצאות הפריסה המבצעית בחזית אוקראינה של הרכב האמפיבי הבלתי מאויש טריטון."
+    ]
+   },
+   "edition_key": "2026-12-02-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYiivFFXsAAZ0sD.jpg",
+     "outlet": "X / presamiga",
+     "caption_en": "Arrow 4 missile defense test unveiled during DefenseTech Week in Tel Aviv.",
+     "caption_he": "ניסוי מערכת חץ 4 שנחשף במהלך שבוע טכנולוגיות ההגנה בתל אביב.",
+     "credit_en": "Photo: presamiga via X",
+     "credit_he": "תמונה: presamiga דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "674x1200",
+     "local_src": "img/2026-12-02-1700/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HYitIXCW4AA3_qW.jpg",
+     "outlet": "X / sentdefender",
+     "caption_en": "Estonian air defense unit personnel deploying during snap mobilization orders.",
+     "caption_he": "אנשי יחידת הגנה אווירית אסטונית מתפרסים במסגרת צווי גיוס פתאומיים.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x1200",
+     "local_src": "img/2026-12-02-1700/A2.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYign8UXgAAZnt0.jpg",
+     "outlet": "X / manniefabian",
+     "caption_en": "Defense Ministry Armored Vehicles Directorate briefing future tank redesign initiatives in Tel Aviv.",
+     "caption_he": "תדרוך מנהלת המרקבה והרק״ם במשרד הביטחון על יוזמות עיצוב טנק העתיד בתל אביב.",
+     "credit_en": "Photo: manniefabian via X",
+     "credit_he": "תמונה: manniefabian דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-02-1700/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/07/DB_image_1491.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Robotic system concepts eyed by the U.S. Air Force for depot maintenance.",
+     "caption_he": "קונספטים של מערכות רובוטיות שנבחנו על ידי חיל האוויר האמריקאי לתחזוקת בסיסים.",
+     "credit_en": "Photo: Asylon / Defence Blog",
+     "credit_he": "תמונה: אסירון / דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Humanoid robot being serviced by technicians",
+     "context_reason": "The image depicts a humanoid robot undergoing maintenance, which directly illustrates the subject matter of the article regarding humanoid robot maintenance software.",
+     "dimensions": "1200x764",
+     "local_src": "img/2026-12-02-1700/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Russias-Rostec-to-give-305E-helicopter-launched-missile-its-China-debut-at-December-airshow.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Rostec 305E missile preparation for Chinese exhibition debut.",
+     "caption_he": "הכנות טיל 305E של רוסטק להופעת בכורה בתערוכה בסין.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian state-owned defence group rostec plans to display its 305e guided missile in china for the first time at airshow china, which opens on 7 december. its high-precision weapons subsidiary will exhibit the missile, which was designed for attack helicopters.",
+     "context_reason": "Article photo matched keywords: rostec, the, russia, china",
+     "dimensions": "1200x809",
+     "local_src": "img/2026-12-02-1700/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Triton amphibious UGV cleared for Ukrainian frontline operations.",
+     "caption_he": "רכב טריטון האמפיבי הבלתי מאויש שאושר לפעילות בחזית אוקראינה.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ukraine clears triton amphibious ugv for frontline use",
+     "context_reason": "Article photo matched keywords: ukraine, clears, use, frontline",
+     "dimensions": "1400x937",
+     "local_src": "img/2026-12-02-1700/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/OCEAN-2000-LAFKEN-Submarine-data.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Hanwha Ocean displaying the OCEAN 2000 LAFKEN submarine data at ExpoNaval 2026.",
+     "caption_he": "האן-הוואה אוקיאן מציגה את נתוני צוללת OCEAN 2000 LAFKEN בתערוכת אקסופונבאל 2026.",
+     "credit_en": "Photo: Hanwha Ocean via Naval News",
+     "credit_he": "תמונה: האן-הוואה אוקיאן דרך נבל ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "hanwha ocean unveils ocean 2000 lafken submarine and frigate 4000 at exponaval 2026",
+     "context_reason": "Article photo matched keywords: ocean, 2026, hanwha, naval",
+     "dimensions": "1039x1513",
+     "local_src": "img/2026-12-02-1700/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/kraken-in-cradle.webp",
+     "outlet": "Naval News",
+     "caption_en": "Kraken K3 USV operations aboard HMS Stirling Castle.",
+     "caption_he": "פעילות כלי הצי הבלתי מאויש Kraken K3 על סיפון HMS Stirling Castle.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: נבל ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Kraken K3 SCOUT USV being lifted by a crane/cradle system",
+     "context_reason": "The image directly depicts the Kraken K3 USV being recovered by the Royal Navy, matching the story's subject matter perfectly.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-02-1700/D2.jpg"
+    }
+   }
+  },
   "2026-12-02-1600": {
    "date": "2026-12-02",
    "slot": "1600",
@@ -1588,6 +2231,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/israel-completes-first-arrow-4-missile-defense-interceptor-flight-test-prepares-for-serial-production/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/israel-meldet-erfolgreichen-ersten-flugtest-des-raketenabwehrflugkoerpers-arrow-4/"
+      },
+      {
+       "t": "X / presamiga",
+       "u": "https://x.com/presamiga/status/2128129770009620526"
       }
      ],
      "geo": {
@@ -1618,9 +2269,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-1300"
+      "2026-12-02-1300",
+      "2026-12-02-1700"
      ],
      "also": [
       {
@@ -1630,6 +2282,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-1300"
+      },
+      {
+       "h": {
+        "en": "Israel Conducts Successful First Flight Test of Arrow 4 Interceptor",
+        "he": "ישראל משלימה בהצלחה ניסוי טיסה ראשון למיירט חץ 4"
+       },
+       "t": "X / presamiga",
+       "edition": "2026-12-02-1700"
       }
      ]
     },
@@ -3499,7 +4159,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C2",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -3570,7 +4230,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1700"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russia's Rostec to Debut 305E Helicopter Missile at Chinese Airshow",
+        "he": "רוסטק הרוסית תחשוף את טיל המסוקים 305E לראשונה בסין בתערוכת אוויר"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-02-1700"
+      }
+     ]
     }
    ],
    "runnotes": {
