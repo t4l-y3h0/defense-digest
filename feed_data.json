@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1800",
+ "updated_at": "2026-12-02-1900",
  "dates": [
+  "2026-12-02-1900",
   "2026-12-02-1800",
   "2026-12-02-1700",
   "2026-12-02-1600",
@@ -325,6 +326,560 @@
   }
  ],
  "digests": {
+  "2026-12-02-1900": {
+   "date": "2026-12-02",
+   "slot": "1900",
+   "wstart": "2026-12-02T16:03:00Z",
+   "wend": "2026-12-02T17:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Leidos secured a USD 395 million USAF contract extension to support weapons testing and range operations at the Eglin Gulf Test Range.",
+      "Northrop Grumman completed a USD 70 million expansion of its Florida semiconductor packaging facility to secure defense supply chains for advanced avionics.",
+      "The Italian Navy, Leonardo, and Ericsson completed operational testing of a 5G Standalone network connecting multi-domain naval assets."
+     ],
+     "he": [
+      "חברת Leidos זכתה בהארכת חוזה בשווי 395 מיליון דולר מול חיל האוויר של ארה״ב לתמיכה בניסויי מטווח המפרץ בבסיס אגלין.",
+      "נורת׳רופ גראמן השלימה הרחבה בהיקף 70 מיליון דולר של מפעל האריזה המתקדמת לשבבים בפלורידה להבטחת שרשרת האספקה הביטחונית.",
+      "הצי האיטלקי, לאונרדו ואריקסון השלימו ניסוי מבצעי ברשת 5G Standalone לקישוריות רב-זרועית בין כלי שייט ומערכות פיקוד."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Interception",
+     "typeHe": "יירוט אווירי",
+     "h": {
+      "en": "Polish Air Force Intercepts Russian Reconnaissance Aircraft Over Baltic Sea",
+      "he": "חיל האוויר הפולני יישט מטוס סיור רוסי מעל הים הבלטי"
+     },
+     "s": {
+      "en": "Polish fighter jets were scrambled to intercept a Russian reconnaissance aircraft flying approximately 40 kilometers north of Łeba in international airspace.",
+      "he": "מטוסי קרב פולניים הוזנקו ליירט מטוס מודיעין וסיור רוסישטס כ-40 קילומטרים מצפון לעיירה לבא במרחב האווירי הבינלאומי."
+     },
+     "what": {
+      "en": "Polish Ministry of National Defence confirmed that Quick Reaction Alert (QRA) aircraft executed a intercept mission against a Russian military reconnaissance platform operating near Polish maritime borders over the Baltic Sea on December 2, 2026.",
+      "he": "משרד הביטחון הפולני אישר כי מטוסי כוננות הוזנקו לבצע משימת יירוט וזיהוי מול פלטפורמת סיור צבאית רוסית שפעלה בסמוך לגבול הימי של פולין בים הבלטי ב-2 בדצמבר 2026."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Polish Air Force",
+      "item": "QRA Air Defense Interception",
+      "val": "UNDISCLOSED",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "buyer: Polish Air Force · item: QRA Air Defense Interception · val: UNDISCLOSED · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "רוכש/מפעיל: Polish Air Force · מערכת/פרויקט: QRA Air Defense Interception · היקף: UNDISCLOSED · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Highlights sustained high-tempo NATO Baltic air policing responses to Russian military aviation activity near alliance borders.",
+      "he": "משקף את העצמת פעילות השיטור האווירי של נאט״ו בים הבלטי בתגובה לטיסות סיור ואיסוף מודיעין רוסיות בסמוך לגבולות האגף המזרחי."
+     },
+     "israel": {
+      "en": "Relevant to monitoring global air defense deployment postures and coalition radar integration.",
+      "he": "רלוונטי למעקב אחר דפוסי הזנקת מערכי הגנה אווירית ושיטור אווירי במרחבים במחלוקת."
+     },
+     "src": [
+      {
+       "t": "X - Rotorfocus / Polish MoD",
+       "u": "https://x.com/Rotorfocus/status/2128168787270672615"
+      }
+     ],
+     "geo": {
+      "lat": 54.76,
+      "lng": 17.55,
+      "label_en": "Łeba Coast, Baltic Sea",
+      "label_he": "חוף לבא, הים הבלטי"
+     },
+     "systems": [
+      {
+       "name_en": "NATO Air Policing QRA",
+       "name_he": "מערך השיטור האווירי של נאט״ו",
+       "manufacturer": "NATO Allies",
+       "country": "Poland / NATO",
+       "category_en": "Quick Reaction Alert Air Defense Integration",
+       "category_he": "מערך הזנקה מהירה והגנה אווירית",
+       "specs_en": "24/7 radar tracking and armed fighter intercept readiness.",
+       "specs_he": "מעקב מכ״ם 24/7 ונכונות להזנקת מטוסי קרב חמושים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Electronics",
+     "typeHe": "אלקטרוניקה ביטחונית",
+     "h": {
+      "en": "Northrop Grumman Expands Florida Facility to Boost Onshore Defense Semiconductor Packaging",
+      "he": "נורת׳רופ גראמן מרחיבה את המפעל בפלורידה לחיזוק אריזת שבבים ביטחוניים בארה״ב"
+     },
+     "s": {
+      "en": "Northrop Grumman expanded its advanced microelectronics facility in Apopka, Florida, with a USD 70 million investment to secure domestic chip packaging capacity.",
+      "he": "חברת נורת׳רופ גראמן הרחיבה את מתקן המיקרו-אלקטרוניקה המתקדם שלה באפופקה, פלורידה, בהשקעה של 70 מיליון דולר להבטחת ייצור ואריזת שבבים מקומית."
+     },
+     "what": {
+      "en": "Northrop Grumman completed a USD 70 million infrastructure expansion at its Apopka, Florida site. The upgrade significantly increases U.S. domestic capacity for advanced semiconductor packaging—a critical manufacturing process historically reliant on overseas supply chains—supporting airborne radars, electronic warfare suites, and missile guidance processors.",
+      "he": "חברת נורת׳רופ גראמן השלימה הרחבת תשתית בהיקף 70 מיליון דולר במתקן שלה באפופקה, פלורידה. השדרוג מגדיל משמעותית את הקיבולת האמריקנית לאריזה מתקדמת של רכיבי מיקרו-אלקטרוניקה ושבבים ביטחוניים, המשמשים במערכות מכ״ם מוטסות, לחימה אלקטרונית ומכלולי הנחיית טילים."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "US Department of Defense",
+      "item": "Advanced Microelectronics Packaging Facility Expansion",
+      "val": "USD 70M",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Northrop Grumman · buyer: US Department of Defense · item: Advanced Microelectronics Packaging Facility Expansion · val: USD 70M · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: US Department of Defense · מערכת/פרויקט: Advanced Microelectronics Packaging Facility Expansion · היקף: USD 70M · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Mitigates critical foreign supply chain vulnerabilities in defense microelectronics, ensuring continuous access to high-performance semiconductors required for next-gen combat aircraft and radars.",
+      "he": "מפחית את התלות הקריטית בשרשראות אספקה זרות בתחום המיקרו-אלקטרוניקה הביטחונית ומבטיח אספקה רציפה של רכיבים מתקדמים למטוסי קרב ומכ״מים."
+     },
+     "israel": {
+      "en": "Directly impacts joint U.S.-Israeli radar and electronics programs relying on secure high-density military-grade microchip architectures.",
+      "he": "בעל השפעה ישירה על תוכניות פיתוח משותפות למערכות מכ״ם ואלקטרוניקה העושות שימוש ברכיבי סיליקון ביטחוניים מתקדמים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/northrop-grumman-says-expanded-florida-plant-adds-u-s-capacity-for-chip-packaging-often-done-overseas/"
+      },
+      {
+       "t": "X - NatSecLedger / Northrop Grumman",
+       "u": "https://x.com/NatSecLedger/status/2128160299425607750"
+      }
+     ],
+     "geo": {
+      "lat": 28.67,
+      "lng": -81.51,
+      "label_en": "Apopka, Florida, USA",
+      "label_he": "אפופקה, פלורידה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Advanced Defense Microelectronics Packaging",
+       "name_he": "מערך אריזת מיקרו-אלקטרוניקה ביטחונית",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Semiconductor Packaging & Heterogeneous Integration",
+       "category_he": "אריזת שבבים ושילוב המגנטים לרכיבים ביטחוניים",
+       "specs_en": "High-density 2.5D/3D chiplet integration for secure EW and radar processing.",
+       "specs_he": "שילוב שבבים בצפיפות גבוהה (2.5D/3D) לעיבוד אותות במערכות ל״א ומכ״ם."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/Northrop-Grumman-says-its-PGK-E5-adds-anti-jam-precision-guidance-to-existing-155-mm-artillery-ammunition-for-GPS-contested-operations.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Stealth Aviation",
+     "typeHe": "תעופה חמקנית",
+     "h": {
+      "en": "Chinese J-35A Stealth Fighter and J-20 Variants Spotted During Operational Flights Near Foshan",
+      "he": "מטוסי קרב חמקנים סיניים מסוג J-35A ו-J-20 נצפו במהלך טיסות מבצעיות באזור פושאן"
+     },
+     "s": {
+      "en": "New imagery confirms operational flights of China’s PLAAF J-35A carrier/land stealth fighter alongside 4th Air Brigade J-20s over Foshan Air Base.",
+      "he": "תצלומים חדשים מאשרים טיסות מבצעיות של מטוס החמקן הסיני J-35A לצד מטוסי J-20 של חטיבת האוויר הרביעית מעל בסיס פושאן."
+     },
+     "what": {
+      "en": "Recent high-resolution imagery captured People's Liberation Army Air Force (PLAAF) land-based J-35A stealth fighters and J-20 stealth aircraft from the 4th Air Brigade conducting low-altitude flight ops over Foshan, Guangdong province, highlighting ongoing conversion and flight readiness of China's newest dual-stealth fighter force.",
+      "he": "תיעוד חזותי חדש חשף מטוסי קרב חמקנים מסוג J-35A ו-J-20 של חטיבת האוויר הרביעית של חיל האוויר הסיני המבצעים טיסות בגובה נמוך באזור פושאן, מה שמעיד על התקדמות קליטת מטוסי הדור החמישי החדשים."
+     },
+     "figs": {
+      "seller": "AVIC / Shenyang Aircraft Corporation",
+      "buyer": "People's Liberation Army Air Force (PLAAF)",
+      "item": "J-35A and J-20 Stealth Fighter Platforms",
+      "val": "UNDISCLOSED",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: AVIC / Shenyang Aircraft Corporation · buyer: People's Liberation Army Air Force (PLAAF) · item: J-35A and J-20 Stealth Fighter Platforms · val: UNDISCLOSED · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: AVIC / Shenyang Aircraft Corporation · רוכש/מפעיל: People's Liberation Army Air Force (PLAAF) · מערכת/פרויקט: J-35A and J-20 Stealth Fighter Platforms · היקף: UNDISCLOSED · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Demonstrates rapid operational deployment of China's second stealth fighter type, expanding multi-role air superiority capabilities across the Indo-Pacific region.",
+      "he": "משקף את פריסתו המבצעית המהירה של דגם החמקן השני של סיניה-J-35A, המרחיב את עליונותה האווירית של בייג׳ינג במרחב האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Monitored by defense analysts studying non-Western stealth airframe production rates and sensor fusion advancements.",
+      "he": "נבחן על ידי אנליסטים ביטחוניים העוקבים אחר קצבי ייצור מטוסי דור חמישי מחוץ למערב ושילוב חיישנים מתקדם."
+     },
+     "src": [
+      {
+       "t": "X - RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2128165970417983556"
+      },
+      {
+       "t": "X - RupprechtDeino (J-20)",
+       "u": "https://x.com/RupprechtDeino/status/2128166951315030258"
+      }
+     ],
+     "geo": {
+      "lat": 23.08,
+      "lng": 113.07,
+      "label_en": "Foshan Air Base, Guangdong, China",
+      "label_he": "בסיס חיל האוויר פושאן, גואנגדונג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "J-35A Stealth Fighter",
+       "name_he": "מטוס קרב חמקן J-35A",
+       "manufacturer": "Shenyang Aircraft Corporation (SAC) / AVIC",
+       "country": "China",
+       "category_en": "5th Generation Multi-Role Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי בדור החמישי",
+       "specs_en": "Twin-engine stealth fighter with AESA radar and internal weapons bay capability.",
+       "specs_he": "מטוס חמקן דו-מנועי מצויד במכ״ם AESA ותא חימוש פנימי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYjDBLUWAAAMbsc.jpg",
+     "photo_outlet": "X - RupprechtDeino",
+     "photo_credit_en": "Photo: @恒苏Actline via @RupprechtDeino",
+     "photo_credit_he": "תמונה: @恒苏Actline דרך @RupprechtDeino",
+     "photo_caption_en": "PLAAF J-35A stealth fighter jet observed flying near Foshan, China.",
+     "photo_caption_he": "מטוס קרב חמקן J-35A של חיל האוויר הסיני שנצפה בטיסה באזור פושאן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Test & Range Support",
+     "typeHe": "תמיכה במטווחים וניסויים",
+     "h": {
+      "en": "Leidos Awarded USD 395 Million USAF Contract Extension for Eglin Gulf Test Range Operations",
+      "he": "חברת Leidos זכתה בהארכת חוזה בשווי 395 מיליון דולר לתמיכה בטווח הניסויים במפרץ אגלין"
+     },
+     "s": {
+      "en": "The US Air Force awarded Leidos a contract extension worth up to USD 395 million for munition testing services across the Eglin Gulf Test Range.",
+      "he": "חיל האוויר האמריקני העניק לחברת Leidos הארכת חוזה בשווי של עד 395 מיליון דולר לניהול ניסויי חימוש במטווח המפרץ בבסיס אגלין."
+     },
+     "what": {
+      "en": "Leidos received a contract modification valued up to USD 395 million to extend support services for weapons test campaigns conducted by the 96th Test Wing off Florida's coast at the Eglin Gulf Test Range. Work covers radar tracking, telemetry instrumentation, and data collection for air-to-air and air-to-surface strike weapon trials.",
+      "he": "חברת Leidos קיבלה יל לחוזה בשווי של עד 395 מיליון דולר להמשך מתן שירותי תמיכה לניסויי חימוש עבור כנף הניסויים 96 של חיל האוויר האמריקני במטווח המפרץ של אגלין. העבודה כוללת מעקב מכ״ם, מכשור טלמטריה ואיסוף נתונים עבור ניסויי טילים מונחים."
+     },
+     "figs": {
+      "seller": "Leidos",
+      "buyer": "US Air Force (96th Test Wing)",
+      "item": "Eglin Gulf Test Range Support Services",
+      "val": "USD 395M",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Leidos · buyer: US Air Force (96th Test Wing) · item: Eglin Gulf Test Range Support Services · val: USD 395M · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Leidos · רוכש/מפעיל: US Air Force (96th Test Wing) · מערכת/פרויקט: Eglin Gulf Test Range Support Services · היקף: USD 395M · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Ensures continuous operation of the Pentagon’s premier maritime weapon testing complex as rapid fielding of hypersonic, air-launched cruise, and precision standoff munitions accelerates.",
+      "he": "מבטיח את רציפות הפעילות של מתחם ניסויי החימוש הימי המרכזי של הפנטגון, על רקע האצת הניסויים בטילים היפר-קוליים ונשק מדויק."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense firms utilizing U.S. test range facilities for joint missile safety and flight validation campaigns.",
+      "he": "רלוונטי לחברות ביטחוניות ישראליות המבצעות ניסויי טיסה והרצת מערכות חימוש במטווחים בארה״ב."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/leidos-us-airforce-contract/"
+      }
+     ],
+     "geo": {
+      "lat": 30.48,
+      "lng": -86.52,
+      "label_en": "Eglin Air Force Base, Florida, USA",
+      "label_he": "בסיס חיל האוויר אגלין, פלורידה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Eglin Gulf Test Range Instrumentation",
+       "name_he": "מערך המכשור של מטווח מפרץ אגלין",
+       "manufacturer": "Leidos / USAF",
+       "country": "USA",
+       "category_en": "Range Operations & Weapon Test Telemetry",
+       "category_he": "תשתית תפעול מטווחים וטלמטריה לניסויי נשק",
+       "specs_en": "High-speed optical tracking, radar target scoring, and telemetry range architecture.",
+       "specs_he": "מערכות עקוב אופטיות במהירות גבוהה, ניתוח מכ״ם וטלמטריה מתקדמת."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval C4ISR",
+     "typeHe": "שליטה ובקרה ימית",
+     "h": {
+      "en": "Italian Navy, Leonardo, and Ericsson Successfully Test 5G Standalone Multi-Domain Network",
+      "he": "הצי האיטלקי, לאונרדו ואריקסון השלימו בהצלחה ניסוי ברשת 5G Standalone ימית"
+     },
+     "s": {
+      "en": "The Italian Navy collaborated with Leonardo and Ericsson to test a 5G Standalone private network connecting ships, air assets, and command units.",
+      "he": "הצי האיטלקי פעל בשיתוף לאונרדו ואריקסון לניסוי רשת 5G Standalone פרטית המקשרת בין ספינות, כלי טיס ויחידות פיקוד."
+     },
+     "what": {
+      "en": "The Italian Navy, alongside defense prime Leonardo and telecommunications company Ericsson, executed trials of a dedicated 5G Standalone (SA) mobile network. The test validated high-throughput, low-latency secure data exchange connecting tactical command systems, unmanned sensors, and combat platforms across sea, land, and air operational environments.",
+      "he": "הצי האיטלקי, יחד עם חברת לאונרדו וחברת אריקסון, ביצעו סדרת ניסויים ברשת סלולרית 5G Standalone פרטית. הניסוי הוכיח מעבר נתונים מאובטח ברוחב פס גבוה ושהוי נמוך לקישור מערכות שליטה ובקרה, חיישנים וכלים בלתי מאויישים בזירה הימית והאווירית."
+     },
+     "figs": {
+      "seller": "Leonardo / Ericsson",
+      "buyer": "Italian Navy",
+      "item": "5G Standalone Tactical Network Architecture",
+      "val": "UNDISCLOSED",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Leonardo / Ericsson · buyer: Italian Navy · item: 5G Standalone Tactical Network Architecture · val: UNDISCLOSED · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Leonardo / Ericsson · רוכש/מפעיל: Italian Navy · מערכת/פרויקט: 5G Standalone Tactical Network Architecture · היקף: UNDISCLOSED · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Marks a key advance in integrating commercial 5G cellular technologies into military maritime communication frameworks to support cloud-enabled Multi-Domain Operations (MDO).",
+      "he": "מהווה אבן דרך בשילוב טכנולוגיית 5G אזרחית בתקשורת טקטית ימית לתמיכה בלחימה רב-זרועית מבוססת ענן."
+     },
+     "israel": {
+      "en": "Parallels Israeli IDF C4I efforts to deploy secure high-bandwidth tactical networks across naval and ground maneuvers.",
+      "he": "משיק למאמצי אגף התקשוב וזרוע הים בצה״ל לפריסת רשתות תקשורת טקטיות עתירות רוחב פס."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/italian-navy-5g-network-test/"
+      }
+     ],
+     "geo": {
+      "lat": 44.1,
+      "lng": 9.82,
+      "label_en": "La Spezia Naval Base, Italy",
+      "label_he": "בסיס הצי לה ספציה, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "Military 5G Standalone Network",
+       "name_he": "רשת 5G Standalone צבאית",
+       "manufacturer": "Leonardo / Ericsson",
+       "country": "Italy / Sweden",
+       "category_en": "Tactical Multi-Domain Communications",
+       "category_he": "תקשורת טקטית רב-זרועית",
+       "specs_en": "Low-latency private 5G network core with encryption for maritime C2 integration.",
+       "specs_he": "ליבת רשת 5G פרטית בשהוי נמוך ומוצפנת לשילוב מערכות שליטה ובקרה ימיות."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GLOBAL",
+     "countryHe": "גלובלי",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "Navies Increase Investment in Electronic Warfare Resilience for Uncrewed Maritime Vehicles",
+      "he": "ציים בעולם מגבירים השקעות בהגנת לחימה אלקטרונית לכלי שייט בלתי מאוישים"
+     },
+     "s": {
+      "en": "Defense industry analysis highlights rising focus on hardening uncrewed surface and underwater vehicles against complex GPS jamming and EW threats.",
+      "he": "ניתוח תעשייתי מצביע על מיקוד גובר בחסינות חסימות GPS ולחימה אלקטרונית עבור כלי שייט בלתי מאוישים מעל ומתחת למים."
+     },
+     "what": {
+      "en": "Naval Technology analysis published December 2, 2026, emphasizes that Western navies are accelerating integration of anti-jamming antennas, autonomous optical fallback navigation, and hardened satellite communications into USVs and UUVs to maintain operational capability in contested EW environments.",
+      "he": "ניתוח מקצועי שפורסם ב-2 בדצמבר 2026 מצביע על כך שציים מודרניים מאיצים שילוב אנטנות חסינות לוחמה אלקטרונית, ניווט אופטי אוטונומי ותקשורת לוויינית מוגנת בכלי שייט בלתי מאוישים מעל ומתחת למים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Global Navies",
+      "item": "EW Resilience Hardening for Maritime Drones",
+      "val": "UNDISCLOSED",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "buyer: Global Navies · item: EW Resilience Hardening for Maritime Drones · val: UNDISCLOSED · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "רוכש/מפעיל: Global Navies · מערכת/פרויקט: EW Resilience Hardening for Maritime Drones · היקף: UNDISCLOSED · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Crucial for ensuring hybrid fleet survivability as adversaries expand electronic warfare and GPS spoofing operations across key maritime chokepoints.",
+      "he": "קריטי להבטחת שרידות צי מעורב (מאויש ובלתי מאויש) נוכח התרחבות איומי לוחמה אלקטרונית ושיבושי לוויין במצרים ימיים."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli naval autonomy platforms (such as Elbit's Seagull and IAI's Katana) which utilize resilient EW-hardened communications.",
+      "he": "רלוונטי ישירות לפלטפורמות ימיות בלתי מאוישות תוצרת ישראל המצוידות במערכות תקשורת עמידות לשיבושי ל״א."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/analyst-comment/electronic-warfare-uncrewed-maritime-vehicles/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5,
+      "lng": -0.12,
+      "label_en": "London, UK (Analysis Hub)",
+      "label_he": "לונדון, בריטניה (מרכז ניתוח)"
+     },
+     "systems": [
+      {
+       "name_en": "EW-Resilient Maritime Autonomous Control",
+       "name_he": "מערך שליטה אוטונומי ימי חסין ל״א",
+       "manufacturer": "Various Maritime Defense Contractors",
+       "country": "Global",
+       "category_en": "Maritime Autonomy & EW Hardening",
+       "category_he": "אוטונומיה ימית והגנת לוחמה אלקטרונית",
+       "specs_en": "Anti-jam GPS receivers, inertial/optical navigation, protected datalinks.",
+       "specs_he": "מקלטי GPS חסיני חסימה, ניווט אינרציאלי/אופטי וערוצי נתונים מוגנים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full treatment items, 2 briefly noted items.",
+     "Country focus check: Germany (Mehler acquisition covered in overall industrial leads), China (J-35A/J-20 operations), Poland/Baltic, US, Italy."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
+     "בדיקת מיקוד מדינות: סין (מבצעיות J-35A/J-20), פולין/הים הבלטי, ארה״ב, איטליה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "PLAAF deployment schedule and carrier testing updates for the J-35A fighter jet.",
+     "US Department of Defense microelectronics packaging contract awards following Northrop Grumman's facility expansion.",
+     "Follow-up flight trial results from the Eglin Gulf Test Range Leidos support contract.",
+     "Italian Navy operational trials for 5G Standalone command-and-control integration on front-line surface combatants."
+    ],
+    "he": [
+     "לוחות זמנים לפריסה מבצעית וניסויים על נושאות מטוסים של מטוס הקרב J-35A בסין.",
+     "חוזי מיקרו-אלקטרוניקה נוספים של משרד ההגנה האמריקני בעקבות הרחבת מפעל נורת׳רופ גראמן.",
+     "תוצאות סדרות ניסויי טיסה עתידיות במטווח המפרץ של אגלין במסגרת החוזה עם Leidos.",
+     "ניסויים מבצעיים המשכיים של הצי האיטלקי לשילוב רשת 5G Standalone בספינות קרב מתוצרת לאונרדו."
+    ]
+   },
+   "edition_key": "2026-12-02-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/Northrop-Grumman-says-its-PGK-E5-adds-anti-jam-precision-guidance-to-existing-155-mm-artillery-ammunition-for-GPS-contested-operations.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Northrop Grumman said in a social media post that it has introduced PGK E5, a precision-guidance kit designed to upgrade existing 155 mm artillery ammunition. The system adds anti-jam technology intended to maintain GPS-guided accuracy when satellite-navigation signals are disrupted.",
+     "caption_he": "נורת׳רופ גראמן מרחיבה את המפעל בפלורידה לחיזוק אריזת שבבים ביטחוניים בארה״ב",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "northrop grumman said in a social media post that it has introduced pgk e5, a precision-guidance kit designed to upgrade existing 155 mm artillery ammunition. the system adds anti-jam technology intended to maintain gps-guided accuracy when satellite-navigation signals are disrupted.",
+     "context_reason": "Article photo matched keywords: its, northrop, grumman",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-02-1900/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HYjDBLUWAAAMbsc.jpg",
+     "outlet": "X - RupprechtDeino",
+     "caption_en": "PLAAF J-35A stealth fighter jet observed flying near Foshan, China.",
+     "caption_he": "מטוס קרב חמקן J-35A של חיל האוויר הסיני שנצפה בטיסה באזור פושאן.",
+     "credit_en": "Photo: @恒苏Actline via @RupprechtDeino",
+     "credit_he": "תמונה: @恒苏Actline דרך @RupprechtDeino",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-02-1900/B2.jpg"
+    }
+   }
+  },
   "2026-12-02-1800": {
    "date": "2026-12-02",
    "slot": "1800",
