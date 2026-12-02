@@ -5570,6 +5570,20 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_en": "Developer: Rheinmetall (Germany) • System: FV-025 • Class: 25-kg VTOL reconnaissance UAS • Navigation: Visual terrain matching (optical + future SAR geodata) • Maturity: TRL 4–5; Ukraine joint trials H1 2027 • Report Date: 2026-12-01.",
        "specs_he": "מפתח: ריינמטאל (גרמניה) • דגם: ‏FV-025 • משקל: מחלקת ‏25 ק\"ג VTOL • ניווט: חזותי ללא GPS + התאמת נתוני SAR • לוח זמנים: ניסויים באוקראינה H1 2027 • תאריך דיווח: ‪01.12.2026‬."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1000"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Rheinmetall Develops FV-025 VTOL Reconnaissance Drone",
+        "he": "ריינמטאל מפתחת כטב״ם סיור אנכי FV-025"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-02-1000"
+      }
      ]
     },
     {
@@ -6129,6 +6143,20 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Developer: Rheinmetall (Germany) • System: RV-008 • Roles: FPV strike drone & airborne directional barrier munition • Warhead: Directional blast-fragmentation • Report Date: 2026-12-01.",
        "specs_he": "מפתח: ריינמטאל (גרמניה) • מערכת: ‏RV-008 • ייעוד: רחפן FPV תוקף + מוקש חסימה אווירי • ראש קרב: רסיסים והדף כיווני • תאריך דיווח: ‪01.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1000"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Rheinmetall Unveils RV-008 Multi-Purpose Loitering Munition",
+        "he": "ריינמטאל חושפת את החימוש המשוטט הרב-תכליתי RV-008"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-02-1000"
       }
      ]
     },
