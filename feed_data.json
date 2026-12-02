@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0000",
+ "updated_at": "2026-12-03-0100",
  "dates": [
+  "2026-12-03-0100",
   "2026-12-03-0000",
   "2026-12-02-2300",
   "2026-12-02-2200",
@@ -331,6 +332,365 @@
   }
  ],
  "digests": {
+  "2026-12-03-0100": {
+   "date": "2026-12-03",
+   "slot": "0100",
+   "wstart": "2026-12-02T22:03:00Z",
+   "wend": "2026-12-02T23:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukrainian Forces Strike Russian S-400 Launchers and Command Post",
+      "MQ-28 Ghost Bat Successfully Tests First Air-to-Ground Weapon Release",
+      "China Unveils YJ-21E/S Air-Launched Ballistic Missile for Fighter Jets",
+      "Russia Commissions Zircon-Equipped 'Perm' Nuclear Submarine"
+     ],
+     "he": [
+      "כוחות אוקראינה תקפו משגרי ס-400 ומוצב פיקוד רוסי",
+      "ה-MQ-28 Ghost Bat ביצע בהצלחה ניסוי ראשון של הטלת חימוש אוויר-קרקע",
+      "סין חשפה את ה-YJ-21E/S: טיל בליסטי לשיגור ממטוסי קרב",
+      "רוסיה חנכה את הצוללת הגרעינית 'Perm' המצוידת בטילי זירקון"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Counter-UAS",
+     "typeHe": "נגד כטב״ם",
+     "h": {
+      "en": "Germany's Quantum Systems Delivers C-UAS Interceptors to Moldova",
+      "he": "קוונטום סיסטמס הגרמנית מספקת מערכות יירוט כטב״מים למולדובה."
+     },
+     "s": {
+      "en": "German drone manufacturer Quantum Systems is delivering integrated Counter-UAS solutions to Moldova to counter repeated airspace violations.",
+      "he": "יצרנית הכטב״מים הגרמנית קוונטום סיסטמס מספקת פתרונות הגנה נגד כטב״מים למולדובה כדי להתמודד עם הפרות חוזרות ונשנות של המרחב האווירי."
+     },
+     "what": {
+      "en": "Quantum Systems has been contracted to provide integrated drone defense solutions to the Republic of Moldova. The procurement, funded by the German government, includes interceptor systems designed to detect and neutralize unauthorized UAVs. This move follows multiple incidents where Russian drones used in the Ukraine conflict violated Moldovan airspace.",
+      "he": "חברת קוונטום סיסטמס (Quantum Systems) זכתה בחוזה לאספקת פתרונות משולבים להגנה מפני כטב״מים לרפובליקת מולדובה. הרכש, במימון ממשלת גרמניה, כולל מערכות יירוט שנועדו לגלות ולנטרל כטב״מים בלתי מורשים. המהלך מגיע בעקבות שורת תקריות שבהן כטב״מים רוסיים שפעלו במלחמה באוקראינה חדרו למרחב האווירי של מולדובה."
+     },
+     "figs": {
+      "seller": "Quantum Systems",
+      "buyer": "Moldova",
+      "funder": "Germany",
+      "rep_date": "2026-12-01",
+      "en": "seller: Quantum Systems · buyer: Moldova · funder: Germany · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Quantum Systems · רוכש/מפעיל: Moldova · funder: Germany · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Strengthening Moldova's air defense is a strategic priority for the EU and Germany to prevent the spillover of the Ukraine conflict and protect non-NATO border states.",
+      "he": "חיזוק ההגנה האווירית של מולדובה מהווה יעד בעדיפות אסטרטגית עבור האיחוד האירופי וגרמניה, במטרה לבלום את זליגת העימות באוקראינה ולהגן על מדינות גבול שאינן חברות בנאט״ו."
+     },
+     "israel": {
+      "en": "Quantum Systems maintains technological partnerships and competitive overlaps with Israeli C-UAS firms like Smart Shooter and Elbit in the European market.",
+      "he": "קוונטום סיסטמס מקיימת שותפויות טכנולוגיות לצד חפיפה תחרותית עם חברות ישראליות בתחום ההגנה מפני כטב״מים (C-UAS), דוגמת סמארט שוטר ואלביט מערכות, בשוק האירופי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/quantum-systems-liefert-abfangsysteme-zur-drohnenabwehr-an-die-republik-moldau/"
+      }
+     ],
+     "geo": {
+      "lat": 47.01,
+      "lng": 28.86,
+      "label_en": "Chisinau, Moldova",
+      "label_he": "קישינב, מולדובה"
+     },
+     "systems": [
+      {
+       "name_en": "Quantum Systems C-UAS",
+       "name_he": "מערכת נגד כטב״ם של קוונטום סיסטמס",
+       "manufacturer": "Quantum Systems",
+       "country": "Germany",
+       "category_en": "Counter-Unmanned Aerial System",
+       "category_he": "מערכת נגד כלי טיס בלתי מאוישים",
+       "specs_en": "Integrated detection and kinetic/electronic interception capabilities.",
+       "specs_he": "יכולות גילוי ויירוט קינטי/אלקטרוני משולבות."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/07/Abfangdrohne-Skyron-400_Bilder_Quantum-Systems.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Quantum Systems",
+     "photo_credit_he": "תמונה: קוונטום סיסטמס",
+     "photo_caption_en": "Quantum Systems drone technology.",
+     "photo_caption_he": "טכנולוגיית כטב״מים מבית קוונטום סיסטמס.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Strategic Cooperation",
+     "typeHe": "שיתוף פעולה אסטרטגי",
+     "h": {
+      "en": "EDGE Group and Tokai Tokyo Financial Holdings Partner for Advanced Tech",
+      "he": "קבוצת EDGE ו-Tokai Tokyo Financial Holdings משתפות פעולה בפיתוח טכנולוגיות מתקדמות"
+     },
+     "s": {
+      "en": "UAE's EDGE Group signed an MoU with Japan's Tokai Tokyo to explore cooperation in advanced defense and aerospace technologies.",
+      "he": "קבוצת EDGE מאיחוד האמירויות חתמה על מזכר הבנות (MoU) עם חברת Tokai Tokyo היפנית לבחינת שיתוף פעולה בטכנולוגיות ביטחוניות, תעופתיות וחלל מתקדמות."
+     },
+     "what": {
+      "en": "EDGE Group, the UAE's leading defense conglomerate, has entered into a Memorandum of Understanding (MoU) with Tokai Tokyo Financial Holdings. The agreement aims to identify and explore investment and development opportunities in advanced technologies, including autonomous systems, smart weapons, and electronic warfare, bridging UAE industrial goals with Japanese financial and tech expertise.",
+      "he": "קבוצת EDGE, תאגיד התעשיות הביטחוניות המוביל של איחוד האמירויות, חתמה על מזכר הבנות (MoU) עם Tokai Tokyo Financial Holdings. ההסכם נועד לאתר ולבחון הזדמנויות השקעה ופיתוח בטכנולוגיות מתקדמות, לרבות מערכות אוטונומיות, חימוש חכם ולוחמה אלקטרונית (ל״א), במטרה לחבר בין היעדים התעשייתיים של האמירויות לבין המומחיות הפיננסית והטכנולוגית של יפן."
+     },
+     "figs": {
+      "item": "Strategic MoU",
+      "parties": "EDGE Group / Tokai Tokyo",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "item: Strategic MoU · parties: EDGE Group / Tokai Tokyo · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "מערכת/פרויקט: Strategic MoU · parties: EDGE Group / Tokai Tokyo · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This partnership reflects the UAE's strategy to diversify its defense industrial base and leverage global financial networks to accelerate the development of sovereign high-tech capabilities.",
+      "he": "שותפות זו משקפת את האסטרטגיה של איחוד האמירויות לגיוון הבסיס התעשייתי-ביטחוני שלה ולמינוף רשתות פיננסיות בינלאומיות כדי להאיץ את פיתוחן של יכולות הייטק ריבוניות ועצמאיות."
+     },
+     "israel": {
+      "en": "EDGE Group has multiple joint ventures with Israeli firms (e.g., IAI, Elbit); Japanese involvement in the UAE defense sector adds a new layer to the regional industrial ecosystem.",
+      "he": "לקבוצת EDGE מספר מיזמים משותפים עם חברות ישראליות (דוגמת תע״א ואלביט מערכות); המעורבות היפנית במגזר הביטחוני של איחוד האמירויות מוסיפה נדבך חדש לאקו-סיסטם התעשייתי באזור."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-edge-group-and-tokai-tokyo-financial-holdings-agree-to-explore-advanced-technology-cooperation"
+      }
+     ],
+     "geo": {
+      "lat": 24.45,
+      "lng": 54.37,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "Advanced Defense Technologies",
+       "name_he": "טכנולוגיות הגנה מתקדמות",
+       "manufacturer": "EDGE Group",
+       "country": "UAE",
+       "category_en": "Multi-domain Defense Systems",
+       "category_he": "מערכות הגנה רב-זירתיות",
+       "specs_en": "Focus on AI, autonomous systems, and precision munitions.",
+       "specs_he": "התמקדות בבינה מלאכותית, מערכות אוטונומיות וחימוש מדויק."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "EDGE Group",
+     "photo_credit_en": "Photo: EDGE Group",
+     "photo_credit_he": "תמונה: קבוצת EDGE",
+     "photo_caption_en": "EDGE Group headquarters in Abu Dhabi.",
+     "photo_caption_he": "מטה קבוצת EDGE באבו דאבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "ASW Vessel",
+     "typeHe": "כלי שיט נגד צוללות",
+     "h": {
+      "en": "Indian Navy Receives Two New ASW Shallow Water Craft",
+      "he": "הצי ההודי קלט שני כלי שיט חדשים ללוחמה נגד צוללות במים רדודים (ASW)"
+     },
+     "s": {
+      "en": "The Indian Navy took delivery of the future INS Ashank and INS Amini, specialized anti-submarine warfare vessels for coastal operations.",
+      "he": "הצי ההודי קלט את ספינות המלחמה העתידיות INS Ashank ו-INS Amini, כלי שיט ייעודיים ללוחמה נגד צוללות (נצ״ל) המיועדים לפעילות במים חופיים."
+     },
+     "what": {
+      "en": "The Indian Navy has expanded its coastal defense capabilities with the delivery of two Anti-Submarine Warfare Shallow Water Craft (ASW-SWC) built by Garden Reach Shipbuilders & Engineers (GRSE). The future INS Ashank and INS Amini are designed to detect and neutralize enemy submarines in shallow waters, replacing the aging Abhay-class corvettes. They feature advanced sonar suites and indigenous torpedo launchers.",
+      "he": "הצי ההודי הרחיב את יכולות הגנת החופים שלו עם קליטתם של שני כלי שיט ללוחמה נגד צוללות במים רדודים (ASW-SWC), שנבנו במספנות Garden Reach Shipbuilders & Engineers (GRSE). הספינות העתידיות INS Ashank ו-INS Amini מיועדות לגלות ולנטרל צוללות אויב במימי חופים רדודים, ויחליפו את קורבטות ה-Abhay המתיישנות. הן מצוידות במערכות סונאר מתקדמות ובמשגרי טורפדו מפיתוח וייצור מקומי."
+     },
+     "figs": {
+      "item": "ASW-SWC Vessels",
+      "quantity": "2",
+      "builder": "GRSE",
+      "rep_date": "2026-11-25",
+      "en": "item: ASW-SWC Vessels · quantity: 2 · builder: GRSE · rep_date: 2026-11-25",
+      "he": "מערכת/פרויקט: ASW-SWC Vessels · quantity: 2 · builder: GRSE · דיווח: 2026-11-25"
+     },
+     "why": {
+      "en": "These vessels are critical for India's 'Make in India' initiative and for securing its vast coastline against increasing underwater threats in the Indian Ocean Region.",
+      "he": "כלי שיט אלה חיוניים ליוזמת 'Make in India' ולהגנה על קו החוף הנרחב של הודו מפני איומים תת-ימיים גוברים במרחב האוקיינוס ההודי."
+     },
+     "israel": {
+      "en": "Israeli naval technology, including electronic warfare and communication suites, is frequently integrated into Indian Navy surface combatants.",
+      "he": "טכנולוגיות ימיות ישראליות, ובהן מערכות לוחמה אלקטרונית (ל״א) וחליפות קשר, מוטמעות לעיתים קרובות בספינות הקרב של הצי ההודי."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/indian-navy-adds-two-more-asw-swc-vessels-in-november-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 22.54,
+      "lng": 88.31,
+      "label_en": "Kolkata, India",
+      "label_he": "כלכותה, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "ASW Shallow Water Craft",
+       "name_he": "כלי שיט נגד צוללות במים רדודים",
+       "manufacturer": "GRSE",
+       "country": "India",
+       "category_en": "Anti-Submarine Warfare Vessel",
+       "category_he": "כלי שיט ללוחמה נגד צוללות",
+       "specs_en": "Displacement: 750 tons; Speed: 25 knots; Armament: RBU-6000 rockets, torpedoes, and mines.",
+       "specs_he": "הדחק: 750 טון; מהירות: 25 קשר; חימוש: רקטות RBU-6000, טורפדו ומוקשים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Indian Navy",
+     "photo_credit_he": "תמונה: הצי ההודי",
+     "photo_caption_en": "An Indian Navy ASW-SWC vessel during launch.",
+     "photo_caption_he": "כלי שיט מדגם ASW-SWC של הצי ההודי בעת השקתו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-03-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2015_11/thumb_files/630_360_1448550248-6229.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian S-400 air defense system launchers.",
+     "caption_he": "משגרי מערכת ההגנה האווירית הרוסית ס-400.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian S-400 Triumf missile system launchers",
+     "context_reason": "The image depicts the exact military hardware (S-400 Triumf) mentioned in the headline and summary, serving as a relevant file photo for the story.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-0100/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/MQ-28-Ghost-Bat-mit-GBU-93B-Abwurf_bild_Boeing.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The MQ-28 Ghost Bat during flight testing.",
+     "caption_he": "ה-MQ-28 Ghost Bat במהלך טיסת ניסוי.",
+     "credit_en": "Photo: Boeing",
+     "credit_he": "תמונה: בואינג",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MQ-28 Ghost Bat releasing a GBU-39/B Small Diameter Bomb",
+     "context_reason": "The image directly depicts the specific test event described in the article, showing the weapon release from the aircraft.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-0100/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The YJ-21E/S missile displayed alongside a Chinese fighter jet.",
+     "caption_he": "טיל ה-YJ-21E/S מוצג לצד מטוס קרב סיני.",
+     "credit_en": "Photo: via The War Zone",
+     "credit_he": "תמונה: דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YJ-21E/S missile mounted on a Chinese fighter jet",
+     "context_reason": "The image clearly shows the YJ-21E/S missile mounted on the wing of a fighter aircraft, directly supporting the story about the new air-launched ballistic missile.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-0100/C1.jpg"
+    },
+    "B2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/C-390-696x392.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The C-390 Millennium tactical transport aircraft.",
+     "caption_he": "מטוס התובלה הטקטי C-390 Millennium.",
+     "credit_en": "Photo: Embraer",
+     "credit_he": "תמונה: אמבראר",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Embraer C-390 Millennium transport aircraft with ROKAF markings",
+     "context_reason": "The image clearly depicts the specific military aircraft mentioned in the headline and summary, including the Republic of Korea Air Force (ROKAF) markings.",
+     "dimensions": "696x392",
+     "local_src": "img/2026-12-03-0100/B2.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/07/Abfangdrohne-Skyron-400_Bilder_Quantum-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Quantum Systems drone technology.",
+     "caption_he": "טכנולוגיית כטב״מים מבית קוונטום סיסטמס.",
+     "credit_en": "Photo: Quantum Systems",
+     "credit_he": "תמונה: קוונטום סיסטמס",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "der deutsche drohnenhersteller quantum systems hat nach eigenen angaben einen ersten auftragserfolg für die raketenmotorgestützte abfangdrohne „skyron-400“ erzielen können.",
+     "context_reason": "Article photo matched keywords: quantum",
+     "dimensions": "1400x864",
+     "local_src": "img/2026-12-03-0100/A2.jpg"
+    },
+    "D2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "An Indian Navy ASW-SWC vessel during launch.",
+     "caption_he": "כלי שיט מדגם ASW-SWC של הצי ההודי בעת השקתו.",
+     "credit_en": "Photo: Indian Navy",
+     "credit_he": "תמונה: הצי ההודי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Navy officers and officials at a vessel delivery ceremony",
+     "context_reason": "The image shows Indian Navy personnel and officials at a shipyard ceremony for a new vessel, which directly corresponds to the story about the delivery of new ASW Shallow Water Craft.",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-03-0100/D2.jpg"
+    }
+   }
+  },
   "2026-12-03-0000": {
    "date": "2026-12-03",
    "slot": "0000",
@@ -5275,7 +5635,7 @@
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -5346,7 +5706,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0100"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China Unveils YJ-21E/S Air-Launched Ballistic Missile for Fighter Jets",
+        "he": "סין חשפה את ה-YJ-21E/S: טיל בליסטי לשיגור ממטוסי קרב"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-03-0100"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -9380,7 +9754,7 @@
     {
      "id": "C2",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -9422,6 +9796,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4190533-ukraine-strikes-three-russian-drone-command-posts-drone-depot-in-occupied-donetsk-region.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190961-ukrainian-forces-strike-two-s400-launchers-in-russia-command-post-and-depots-in-luhansk-region.html"
       }
      ],
      "geo": {
@@ -9452,9 +9830,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-1130"
+      "2026-12-02-1130",
+      "2026-12-03-0100"
      ],
      "also": [
       {
@@ -9464,6 +9843,14 @@
        },
        "t": "Ukrinform",
        "edition": "2026-12-02-1130"
+      },
+      {
+       "h": {
+        "en": "Ukrainian Forces Strike Russian S-400 Launchers and Command Post",
+        "he": "כוחות אוקראינה תקפו משגרי ס-400 ומוצב פיקוד רוסי"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-03-0100"
       }
      ]
     },
@@ -9512,6 +9899,10 @@
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/russia-perm-submarine-commission/"
       }
      ],
      "geo": {
@@ -9541,7 +9932,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0100"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russia Commissions Zircon-Equipped 'Perm' Nuclear Submarine",
+        "he": "רוסיה חנכה את הצוללת הגרעינית 'Perm' המצוידת בטילי זירקון."
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-03-0100"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -14067,14 +14472,15 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-01-1300",
       "2026-12-01",
       "2026-12-01-1800",
       "2026-12-01-2000",
       "2026-12-02-0400",
-      "2026-12-02-0800"
+      "2026-12-02-0800",
+      "2026-12-03-0100"
      ],
      "also": [
       {
@@ -24087,10 +24493,21 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-0600",
-      "2026-12-01-2100"
+      "2026-12-01-2100",
+      "2026-12-03-0100"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "South Korea Receives First Embraer C-390 Millennium Transport Aircraft",
+        "he": "דרום קוריאה קיבלה את מטוס התובלה הראשון מסוג Embraer C-390 Millennium."
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-03-0100"
+      }
      ]
     },
     {
