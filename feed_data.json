@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1500",
+ "updated_at": "2026-12-02-1600",
  "dates": [
+  "2026-12-02-1600",
   "2026-12-02-1500",
   "2026-12-02-1400",
   "2026-12-02-1300",
@@ -322,6 +323,186 @@
   }
  ],
  "digests": {
+  "2026-12-02-1600": {
+   "date": "2026-12-02",
+   "slot": "1600",
+   "wstart": "2026-12-02T13:02:00Z",
+   "wend": "2026-12-02T14:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Aerospace Industries unveils Radar Guard for air defense protection.",
+      "UK consolidates homeland defense under new Joint Command center.",
+      "Boeing MQ-28 Ghost Bat completes first autonomous air-to-ground strike."
+     ],
+     "he": [
+      "התעשייה האווירית חושפת את Radar Guard להגנה על מערכות מכ״ם.",
+      "בריטניה מאחדת את הגנת המולדת תחת פיקוד משותף חדש.",
+      "הכטב״ם MQ-28 Ghost Bat של בואינג השלים תקיפה אוויר-קרקע אוטונומית ראשונה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "UK Opens Homeland Joint Command Center",
+      "he": "בריטניה פותחת מרכז פיקוד משותף להגנת המולדת"
+     },
+     "s": {
+      "en": "The UK Ministry of Defence has opened a new military operations center in Aldershot to consolidate homeland defense capabilities. The center will lead the response to hybrid threats.",
+      "he": "משרד ההגנה הבריטי פתח מרכז מבצעים צבאי חדש באלדרשוט כדי לאחד את יכולות הגנת המולדת. המרכז יוביל את המענה לאיומים היברידיים."
+     },
+     "what": {
+      "en": "The facility brings together various defense capabilities under a single command structure for the first time, focusing on hybrid threats that target national infrastructure.",
+      "he": "המתקן מאחד יכולות הגנה שונות תחת מבנה פיקודי אחד בפעם הראשונה, תוך התמקדות באיומים היברידיים המכוונים לתשתיות לאומיות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "UK MoD",
+      "item": "Homeland Joint Command",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "buyer: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "רוכש/מפעיל: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Centralizing command improves response times to non-traditional threats in the maritime and cyber domains.",
+      "he": "ריכוז הפיקוד משפר את זמני התגובה לאיומים לא מסורתיים בתחומים הימיים והסייבר."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/"
+      }
+     ],
+     "geo": {
+      "lat": 51.248,
+      "lng": -0.76,
+      "label_en": "Aldershot, UK",
+      "label_he": "אלדרשוט, בריטניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1600__d1",
+       "name_en": "Homeland Joint Command",
+       "name_he": "Homeland Joint Command (לוחמה ימית)",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "רוכש/מפעיל: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "New UK command center facility.",
+     "photo_caption_he": "מתקן מרכז הפיקוד החדש של בריטניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (A), UAE (B), Azerbaijan (C), Singapore (D), India (E), Morocco (F)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (A), איחוד האמירויות (B), אזרבייג'ן (C), סינגפור (D), הודו (E), מרוקו (F)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments in Arrow 4 testing following the initial flight.",
+     "Track Russian satellite reporting changes at the UN.",
+     "Observe impact of new UK Homeland Joint Command on maritime security.",
+     "Follow K-DEX 2026 exhibition outcomes in South Korea."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בניסויי חץ 4 לאחר טיסת הניסוי הראשונה.",
+     "מעקב אחר שינויי הדיווח של רוסיה על לוויינים באו״ם.",
+     "בחינת השפעת מרכז הפיקוד המשותף הבריטי על הביטחון הימי.",
+     "מעקב אחר תוצאות תערוכת K-DEX 2026 בדרום קוריאה."
+    ]
+   },
+   "edition_key": "2026-12-02-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Radar Guard system unveiling.",
+     "caption_he": "חשיפת מערכת Radar Guard.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: radar, guard",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-02-1600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "MQ-28 Ghost Bat during flight test.",
+     "caption_he": "MQ-28 Ghost Bat במהלך ניסוי טיסה.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: mugu",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-02-1600/B1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "New UK command center facility.",
+     "caption_he": "מתקן מרכז הפיקוד החדש של בריטניה.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "UK Royal Marines Commando personnel in tactical gear",
+     "context_reason": "The image depicts UK military personnel, which is directly relevant to a story about the UK Ministry of Defence establishing a new command center to coordinate military responses to threats.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-02-1600/D1.jpg"
+    }
+   }
+  },
   "2026-12-02-1500": {
    "date": "2026-12-02",
    "slot": "1500",
@@ -3960,6 +4141,10 @@
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/boeing-mq-28-ghost-bat-successfully-executes-first-air-to-ground-strike"
       }
      ],
      "geo": {
@@ -3987,9 +4172,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-1200"
+      "2026-12-02-1200",
+      "2026-12-02-1600"
      ],
      "also": [
       {
@@ -5386,6 +5572,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/iai-says-its-new-radar-guard-system-is-designed-to-keep-air-defence-radars-operational-during-precision-guided-attacks/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/iai-unveils-radar-guard-new-protection-solution-for-radars"
       }
      ],
      "note": {
@@ -5412,9 +5602,10 @@
        "specs_he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-1130"
+      "2026-12-02-1130",
+      "2026-12-02-1600"
      ],
      "also": [
       {
@@ -5424,6 +5615,14 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-1130"
+      },
+      {
+       "h": {
+        "en": "IAI Unveils Radar Guard for Air Defense Protection",
+        "he": "התעשייה האווירית חושפת את Radar Guard להגנה על מערכות מכ״ם"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-02-1600"
       }
      ]
     },
