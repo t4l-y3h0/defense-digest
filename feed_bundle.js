@@ -7075,7 +7075,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-0600"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile",
+        "he": "קבוצת אריאן חושפת את טיל ה-B-Strike 1000 נגד ספינות"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-02-0600"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -8513,10 +8527,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01",
-      "2026-12-02-0200"
+      "2026-12-02-0200",
+      "2026-12-02-0600"
      ],
      "also": [
       {
@@ -8534,6 +8549,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Hartpunkt",
        "edition": "2026-12-02-0200"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems Unveils Iron Hawk Drone Interceptor",
+        "he": "אלביט מערכות חושפת את מיירט הכטב״ם Iron Hawk"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-02-0600"
       }
      ]
     },
@@ -9551,7 +9574,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-0600"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Australian Maintainers Complete First Virginia-class Submarine Maintenance",
+        "he": "טכנאים אוסטרלים השלימו תחזוקה ראשונה לצוללת מסדרת וירג'יניה"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-02-0600"
+      }
+     ]
     }
    ],
    "runnotes": {
