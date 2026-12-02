@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1400",
+ "updated_at": "2026-12-02-1800",
  "dates": [
+  "2026-12-02-1800",
   "2026-12-02-1400",
   "2026-12-02-1300",
   "2026-12-02-1200",
@@ -321,6 +322,589 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-02-1800": {
+   "date": "2026-12-02",
+   "slot": "1800",
+   "wstart": "2026-12-02T11:29:00Z",
+   "wend": "2026-12-02T12:29:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Indian Navy expands its littoral and blue-water capabilities with the delivery of two ASW-SWC vessels and the final Project 17A frigate, featuring Israeli-integrated systems.",
+      "The U.S. Army details a massive 20-site air defense architecture for Guam to counter Chinese hypersonic and cruise missile threats.",
+      "Amentum secures a major USD 5.24 billion contract for U.S. Air Force ICBM systems engineering, while Russia ceases reporting military satellite launches to the UN.",
+      "European defense industrial growth continues with Safran breaking ground on a new German facility and Romania exercising options for 66 additional Rheinmetall Lynx vehicles."
+     ],
+     "he": [
+      "הצי ההודי מרחיב את יכולותיו במים רדודים ובמים עמוקים עם מסירת שתי ספינות ללוחמה נגד צוללות ופריגטת ה-Project 17A האחרונה, הכוללות מערכות משולבות מתוצרת ישראל.",
+      "צבא ארה״ב מפרט ארכיטקטורת הגנה אווירית מאסיבית בת 20 אתרים בגואם למענה נגד איומי טילים היפר-קוליים וטילי שיוט סיניים.",
+      "חברת Amentum זכתה בחוזה ענק של 5.24 מיליארד דולר לתמיכה הנדסית במערך ה-ICBM של חיל האוויר האמריקאי, בעוד רוסיה מפסיקה לדווח לאו״ם על שיגורי לוויינים צבאיים.",
+      "הצמיחה התעשייתית הביטחונית באירופה נמשכת עם הנחת אבן הפינה למפעל חדש של Safran בגרמניה ומימוש אופציה של רומניה לרכישת 66 נגמ״שי Lynx נוספים מתוצרת Rheinmetall."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Indian Navy Receives Final Project 17A Frigate and New ASW Vessels",
+      "he": "הצי ההודי קיבל את הפריגטה האחרונה מפרויקט 17A וספינות חדשות ללוחמה נגד צוללות"
+     },
+     "s": {
+      "en": "The Indian Navy took delivery of the seventh Nilgiri-class frigate, Vindhyagiri, and two Anti-Submarine Warfare Shallow Water Craft (ASW-SWC) from GRSE.",
+      "he": "הצי ההודי קיבל את הפריגטה השביעית מסדרת Nilgiri, ה-Vindhyagiri, ושתי ספינות ללוחמה נגד צוללות במים רדודים (ASW-SWC) ממספנות GRSE."
+     },
+     "what": {
+      "en": "The delivery of Vindhyagiri (Yard 3024) completes the Project 17A series. Simultaneously, the future INS Ashank and INS Amini were delivered to bolster littoral anti-submarine capabilities. These platforms integrate advanced sensors and weapon suites, including significant Israeli-origin air defense components.",
+      "he": "מסירת ה-Vindhyagiri משלימה את סדרת פרויקט 17A. במקביל, נמסרו הספינות INS Ashank ו-INS Amini לחיזוק יכולות לוחמה נגד צוללות בקרבת החוף. פלטפורמות אלו משלבות חיישנים מתקדמים ומערכות נשק, כולל רכיבי הגנה אווירית משמעותיים ממקור ישראלי."
+     },
+     "figs": {
+      "seller": "GRSE",
+      "buyer": "Indian Navy",
+      "item": "Project 17A Frigate & ASW-SWC",
+      "val": "Varies",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-02",
+      "en": "seller: GRSE · buyer: Indian Navy · item: Project 17A Frigate & ASW-SWC · val: Varies · deal_date: 2026-11-30 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: GRSE · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Project 17A Frigate & ASW-SWC · היקף: Varies · תאריך: 2026-11-30 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Completing Project 17A is a milestone for India's 'Atmanirbhar Bharat' initiative, providing a stealthy, high-tech backbone for the fleet in the Indian Ocean Region.",
+      "he": "השלמת פרויקט 17A מהווה אבן דרך ביוזמת 'הודו העצמאית', ומספקת עמוד שדרה טכנולוגי וחמקן לצי באזור האוקיינוס ההודי."
+     },
+     "israel": {
+      "en": "Project 17A frigates are equipped with the IAI-developed Barak-8 (LR-SAM) missile system and ELM-2248 MF-STAR radar, representing a core pillar of Israeli-Indian defense cooperation.",
+      "he": "פריגטות פרויקט 17A מצוידות במערכת טילי ה-Barak-8 (LR-SAM) ומכ״ם ה-ELM-2248 MF-STAR שפותחו על ידי התעשייה האווירית, המהווים נדבך מרכזי בשיתוף הפעולה הביטחוני בין ישראל להודו."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/indian-navy-project-17a-frigate/"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/indian-navy-adds-two-more-asw-swc-vessels-in-november-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 22.54,
+      "lng": 88.31,
+      "label_en": "Kolkata, India",
+      "label_he": "כלכותה, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Barak-8 / MF-STAR",
+       "name_he": "ברק 8 / MF-STAR",
+       "manufacturer": "IAI",
+       "country": "Israel",
+       "category_en": "Naval Air Defense",
+       "category_he": "הגנה אווירית ימית",
+       "specs_en": "Active Electronically Scanned Array (AESA) radar; intercept range up to 70 km.",
+       "specs_he": "מכ״ם סריקה אלקטרונית פעילה (AESA); טווח יירוט של עד 70 ק״מ."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. Army Details 20-Site Integrated Air Defense Plan for Guam",
+      "he": "צבא ארה״ב מפרט תוכנית להגנה אווירית משולבת ב-20 אתרים בגואם"
+     },
+     "s": {
+      "en": "A new Congressional Research Service report outlines the U.S. Army's plan to deploy 20 Indirect Fire Protection Capability (IFPC) sites to defend Guam.",
+      "he": "דו״ח חדש של שירות המחקר של הקונגרס מפרט את תוכנית צבא ארה״ב לפריסת 20 אתרי יכולת הגנה מאש עקיפה (IFPC) להגנת גואם."
+     },
+     "what": {
+      "en": "The plan involves a multi-layered architecture including Patriot, THAAD, and the IFPC Increment 2 systems. The goal is to provide 360-degree protection against ballistic, cruise, and hypersonic missiles, as well as drone swarms, creating a 'persistent' defense shield for the strategic Pacific hub.",
+      "he": "התוכנית כוללת ארכיטקטורה רב-שכבתית הכוללת מערכות פטריוט, THAAD ו-IFPC Increment 2. המטרה היא לספק הגנה של 360 מעלות מפני טילים בליסטיים, טילי שיוט, טילים היפר-קוליים ונחילי כטב״מים, תוך יצירת מגן הגנה 'מתמיד' עבור המרכז האסטרטגי באוקיינוס השקט."
+     },
+     "figs": {
+      "seller": "U.S. Army",
+      "buyer": "Guam Defense",
+      "item": "IFPC Sites",
+      "val": "20 Sites",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-12-02",
+      "en": "seller: U.S. Army · buyer: Guam Defense · item: IFPC Sites · val: 20 Sites · deal_date: 2026-11-18 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: U.S. Army · רוכש/מפעיל: Guam Defense · מערכת/פרויקט: IFPC Sites · היקף: 20 Sites · תאריך: 2026-11-18 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Guam is a critical forward operating base; its defense is paramount to countering Chinese A2/AD (Anti-Access/Area Denial) capabilities in the Indo-Pacific.",
+      "he": "גואם היא בסיס קדמי קריטי; הגנתה חיונית למענה ליכולות ה-A2/AD (מניעת גישה/שטח) של סין באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "The IFPC architecture shares conceptual similarities with Israel's multi-tier defense (Iron Dome/David's Sling), and the U.S. has previously tested Iron Dome components for Guam's interim defense.",
+      "he": "ארכיטקטורת ה-IFPC חולקת דמיון קונספטואלי להגנה הרב-שכבתית של ישראל (כיפת ברזל/קלע דוד), וארה״ב בחנה בעבר רכיבי כיפת ברזל עבור הגנת הביניים של גואם."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/us-army-details-its-plans-for-guam-air-defences-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 13.44,
+      "lng": 144.79,
+      "label_en": "Guam, USA",
+      "label_he": "גואם, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "IFPC Increment 2",
+       "name_he": "IFPC Increment 2",
+       "manufacturer": "Dynetics / Raytheon",
+       "country": "USA",
+       "category_en": "C-RAM / C-UAS / Cruise Missile Defense",
+       "category_he": "הגנה מפני רקטות, כטב״מים וטילי שיוט",
+       "specs_en": "Multi-mission launcher capable of firing AIM-9X Sidewinder missiles.",
+       "specs_he": "משגר רב-משימתי המסוגל לשגר טילי AIM-9X סיידוויינדר."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-696x464.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Industrial",
+     "typeHe": "תעשייה",
+     "h": {
+      "en": "Safran Breaks Ground on New USD 54M Facility in Germany",
+      "he": "חברת Safran הניחה אבן פינה למפעל חדש בגרמניה בהשקעה של 54 מיליון דולר"
+     },
+     "s": {
+      "en": "Safran Electronics & Defense has begun construction of a new site in Ludwigsburg, scheduled to be operational by early 2028.",
+      "he": "חברת Safran Electronics & Defense החלה בבניית אתר חדש בלודוויגסבורג, שצפוי להיות מבצעי בתחילת 2028."
+     },
+     "what": {
+      "en": "The EUR 50 million (USD 54M) investment will focus on high-tech defense electronics and sensors. This expansion follows Safran's strategic commitment to the German market announced during ILA Berlin.",
+      "he": "ההשקעה בסך 50 מיליון אירו (54 מיליון דולר) תתמקד באלקטרוניקה ביטחונית וחיישנים מתקדמים. התרחבות זו מגיעה בעקבות המחויבות האסטרטגית של Safran לשוק הגרמני עליה הוכרז בתערוכת ILA בברלין."
+     },
+     "figs": {
+      "seller": "Safran",
+      "buyer": "Germany (Industrial)",
+      "item": "New Production Facility",
+      "val": "USD 54M",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: Safran · buyer: Germany (Industrial) · item: New Production Facility · val: USD 54M · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Safran · רוכש/מפעיל: Germany (Industrial) · מערכת/פרויקט: New Production Facility · היקף: USD 54M · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Strengthens the European defense industrial base and localizes production for key NATO programs.",
+      "he": "מחזק את הבסיס התעשייתי הביטחוני האירופי ומבצע לוקליזציה של הייצור עבור תוכניות מפתח של נאט״ו."
+     },
+     "israel": {
+      "en": "Safran competes and collaborates with Israeli firms like Elbit and IAI in the global optronics and navigation markets.",
+      "he": "חברת Safran מתחרה ומשתפת פעולה עם חברות ישראליות כמו אלביט והתעשייה האווירית בשווקי האופטרוניקה והניווט העולמיים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/erster-spatenstich-fuer-safrans-neuen-standort-in-ludwigsburg/"
+      }
+     ],
+     "geo": {
+      "lat": 48.89,
+      "lng": 9.19,
+      "label_en": "Ludwigsburg, Germany",
+      "label_he": "לודוויגסבורג, גרמניה"
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Erster-Spatenstich-fuer-Safrans-neuen-Standort-in-Ludwigsburg_Bild_Safran.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt",
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__b1",
+       "name_en": "New Production Facility",
+       "name_he": "New Production Facility (תעשייה)",
+       "manufacturer": "Safran",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Safran · buyer: Germany (Industrial) · item: New Production Facility · val: USD 54M · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: Safran · רוכש/מפעיל: Germany (Industrial) · מערכת/פרויקט: New Production Facility · היקף: USD 54M · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Space Warfare",
+     "typeHe": "לוחמת חלל",
+     "h": {
+      "en": "Russia Ceases Reporting Military Satellite Launches to United Nations",
+      "he": "רוסיה מפסיקה לדווח לאו״ם על שיגורי לוויינים צבאיים"
+     },
+     "s": {
+      "en": "Russia has reportedly stopped its long-standing practice of notifying the UN about military satellite deployments, breaking a post-Soviet era norm.",
+      "he": "דווח כי רוסיה הפסיקה את הנוהג ארוך השנים של עדכון האו״ם על פריסת לוויינים צבאיים, ובכך שברה נורמה שהייתה נהוגה מאז התפרקות ברית המועצות."
+     },
+     "what": {
+      "en": "Satellite trackers noted that recent Russian filings with the UN (ST/SG/SER.E/...) omit details on military payloads. This move increases opacity in Low Earth Orbit (LEO) and complicates space situational awareness for other nations.",
+      "he": "עוקבי לוויינים ציינו כי מסמכים רוסיים אחרונים שהוגשו לאו״ם משמיטים פרטים על מטענים צבאיים. צעד זה מגביר את העמימות במסלול לווייני נמוך (LEO) ומקשה על המודעות למצב בחלל עבור מדינות אחרות."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "UN (Reporting)",
+      "item": "Satellite Data",
+      "val": null,
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: Russia · buyer: UN (Reporting) · item: Satellite Data · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Russia · רוכש/מפעיל: UN (Reporting) · מערכת/פרויקט: Satellite Data · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The cessation of reporting signals a shift toward more aggressive and secretive space operations, potentially masking the deployment of counter-space weapons.",
+      "he": "הפסקת הדיווח מאותתת על מעבר למבצעי חלל אגרסיביים וסודיים יותר, מה שעלול להסוות פריסת נשק נגד לוויינים."
+     },
+     "israel": {
+      "en": "Israel, as a space-faring nation with its own military satellites (Ofek series), monitors these developments closely to ensure the safety of its orbital assets.",
+      "he": "ישראל, כמדינה בעלת יכולות חלל ולוויינים צבאיים משלה (סדרת אופק), עוקבת מקרוב אחר התפתחויות אלו כדי להבטיח את בטיחות נכסיה במסלול."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russia-stops-reporting-military-satellites-to-un/"
+      }
+     ],
+     "geo": {
+      "lat": 55.75,
+      "lng": 37.61,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3829.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Blog",
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__a2",
+       "name_en": "Satellite Data",
+       "name_he": "Satellite Data (לוחמת חלל)",
+       "manufacturer": "Russia",
+       "country": "RU",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Russia · buyer: UN (Reporting) · item: Satellite Data · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: Russia · רוכש/מפעיל: UN (Reporting) · מערכת/פרויקט: Satellite Data · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Technology Cooperation",
+     "typeHe": "שיתוף פעולה טכנולוגי",
+     "h": {
+      "en": "EDGE Group and Tokai Tokyo Sign MoU for Advanced Tech Cooperation",
+      "he": "קבוצת EDGE ו-Tokai Tokyo חתמו על מזכר הבנות לשיתוף פעולה טכנולוגי"
+     },
+     "s": {
+      "en": "The UAE's EDGE Group and Japan's Tokai Tokyo Financial Holdings will explore cooperation in advanced defense and aerospace technologies.",
+      "he": "קבוצת EDGE מאיחוד האמירויות ו-Tokai Tokyo Financial Holdings מיפן יבחנו שיתוף פעולה בטכנולוגיות הגנה וחלל מתקדמות."
+     },
+     "what": {
+      "en": "The Memorandum of Understanding (MoU) aims to identify investment opportunities and joint ventures in sectors like autonomous systems, smart weapons, and electronic warfare, bridging Middle Eastern and Japanese industrial capabilities.",
+      "he": "מזכר ההבנות נועד לזהות הזדמנויות השקעה ומיזמים משותפים במגזרים כמו מערכות אוטונומיות, נשק חכם ולוחמה אלקטרונית, תוך גישור על היכולות התעשייתיות של המזרח התיכון ויפן."
+     },
+     "figs": {
+      "seller": "EDGE Group",
+      "buyer": "Tokai Tokyo",
+      "item": "Strategic Partnership",
+      "val": null,
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: EDGE Group · buyer: Tokai Tokyo · item: Strategic Partnership · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: EDGE Group · רוכש/מפעיל: Tokai Tokyo · מערכת/פרויקט: Strategic Partnership · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This partnership reflects the UAE's strategy to diversify its technology partners and Japan's increasing openness to defense industrial cooperation.",
+      "he": "שותפות זו משקפת את האסטרטגיה של איחוד האמירויות לגוון את שותפיה הטכנולוגיים ואת הפתיחות הגוברת של יפן לשיתוף פעולה תעשייתי ביטחוני."
+     },
+     "israel": {
+      "en": "EDGE Group has multiple joint ventures with Israeli companies (e.g., IAI, Rafael); this new link to Japan could create indirect opportunities for trilateral tech integration.",
+      "he": "לקבוצת EDGE יש מספר מיזמים משותפים עם חברות ישראליות (כמו תע״א ורפאל); קשר חדש זה ליפן עשוי ליצור הזדמנויות עקיפות לאינטגרציה טכנולוגית משולשת."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-edge-group-and-tokai-tokyo-financial-holdings-agree-to-explore-advanced-technology-cooperation"
+      }
+     ],
+     "geo": {
+      "lat": 24.45,
+      "lng": 54.37,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__b2",
+       "name_en": "Strategic Partnership",
+       "name_he": "Strategic Partnership (שיתוף פעולה טכנולוגי)",
+       "manufacturer": "EDGE Group",
+       "country": "AE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: EDGE Group · buyer: Tokai Tokyo · item: Strategic Partnership · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: EDGE Group · רוכש/מפעיל: Tokai Tokyo · מערכת/פרויקט: Strategic Partnership · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "UGV",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "Ukraine Clears Triton Amphibious UGV for Frontline Use",
+      "he": "אוקראינה אישרה את הכשב״ם האמפיבי Triton לשימוש בחזית"
+     },
+     "s": {
+      "en": "The Ukrainian Ministry of Defense has authorized the Triton amphibious ground vehicle, capable of carrying 200 kg across water, for military operations.",
+      "he": "משרד ההגנה האוקראיני אישר את הרכב הקרקעי האמפיבי Triton, המסוגל לשאת 200 ק״ג במים, לשימוש במבצעים צבאיים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 50.5062,
+      "lng": 30.3762,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__d3",
+       "name_en": "UGV",
+       "name_he": "כשב״ם",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 9 full items, 1 briefly noted.",
+     "Country focus: Germany (B1), UAE (B2), India (D1), Romania (C2), South Korea (B3)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 9 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (B1), איחוד האמירויות (B2), הודו (D1), רומניה (C2), דרום קוריאה (B3)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "U.S. Congressional funding for the 20-site Guam air defense architecture.",
+     "Russian military satellite launch patterns following the cessation of UN reporting.",
+     "Integration of Israeli Barak-8 systems on the newly delivered Indian Navy vessels.",
+     "Operational testing of the Triton UGV in Ukrainian river-crossing missions."
+    ],
+    "he": [
+     "מימון הקונגרס האמריקאי לארכיטקטורת ההגנה האווירית בת 20 האתרים בגואם.",
+     "דפוסי שיגור הלוויינים הצבאיים של רוסיה בעקבות הפסקת הדיווח לאו״ם.",
+     "שילוב מערכות ברק 8 הישראליות בכלי השיט החדשים שנמסרו לצי ההודי.",
+     "בחינה מבצעית של הכשב״ם Triton במשימות צליחת נהרות באוקראינה."
+    ]
+   },
+   "edition_key": "2026-12-02-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The Indian Navy has 16 Anti-Submarine Warfare Shallow Water Craft on order, and it took delivery of two vessels built by GRSE in November 2026. (Indian MoD)",
+     "caption_he": "הצי ההודי קיבל את הפריגטה האחרונה מפרויקט 17A וספינות חדשות ללוחמה נגד צוללות",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the indian navy has 16 anti-submarine warfare shallow water craft on order, and it took delivery of two vessels built by grse in november 2026. (indian mod)",
+     "context_reason": "Article photo matched keywords: asw-swc, warfare, craft, shallow",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-02-1800/D1.jpg"
+    },
+    "A1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The IPFC is a pallet-mounted air defence missile launcher that will accept different interceptors. This one was photographed in South Korea, but they will soon be fielded on Guam. (US Army)",
+     "caption_he": "צבא ארה״ב מפרט תוכנית להגנה אווירית משולבת ב-20 אתרים בגואם",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the ipfc is a pallet-mounted air defence missile launcher that will accept different interceptors. this one was photographed in south korea, but they will soon be fielded on guam. (us army)",
+     "context_reason": "Article photo matched keywords: ifpc, army, guam, the",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-02-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Erster-Spatenstich-fuer-Safrans-neuen-Standort-in-Ludwigsburg_Bild_Safran.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Erster Spatenstich für Safrans neuen Standort in Ludwigsburg",
+     "caption_he": "חברת Safran הניחה אבן פינה למפעל חדש בגרמניה בהשקעה של 54 מיליון דולר",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "erster spatenstich für safrans neuen standort in ludwigsburg",
+     "context_reason": "Article photo matched keywords: safran, ludwigsburg",
+     "dimensions": "1600x1036",
+     "local_src": "img/2026-12-02-1800/B1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3829.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Russia stops reporting military satellites to UN",
+     "caption_he": "רוסיה מפסיקה לדווח לאו״ם על שיגורי לוויינים צבאיים",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "russia stops reporting military satellites to un",
+     "context_reason": "Article photo matched keywords: russia, reporting, satellite",
+     "dimensions": "1400x868",
+     "local_src": "img/2026-12-02-1800/A2.jpg"
+    },
+    "B3": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/C-390-696x392.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The ROKAF has received the first of its three ordered Embraer C-390 Millennium transport aircraft. (Embraer)",
+     "caption_he": "דרום קוריאה קיבלה את מטוס התובלה הראשון מסוג Embraer C-390 Millennium",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the rokaf has received the first of its three ordered embraer c-390 millennium transport aircraft. (embraer)",
+     "context_reason": "Article photo matched keywords: c-390, ordered, millennium, three",
+     "dimensions": "696x392",
+     "local_src": "img/2026-12-02-1800/B3.jpg"
+    },
+    "D3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Ukraine clears Triton amphibious UGV for frontline use",
+     "caption_he": "אוקראינה אישרה את הכשב״ם האמפיבי Triton לשימוש בחזית",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ukraine clears triton amphibious ugv for frontline use",
+     "context_reason": "Article photo matched keywords: amphibious, for, frontline, clears",
+     "dimensions": "1400x937",
+     "local_src": "img/2026-12-02-1800/D3.jpg"
+    }
+   }
+  },
   "2026-12-02-1400": {
    "date": "2026-12-02",
    "slot": "1400",
@@ -5510,6 +6094,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/russia-perm-submarine-commission/"
       }
      ],
      "geo": {
@@ -5539,7 +6127,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1800"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russia Commissions Zircon-Fitted Perm Nuclear Submarine",
+        "he": "רוסיה הכניסה לשירות את הצוללת הגרעינית Perm המצוידת בטילי צירקון"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-02-1800"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -9538,6 +10140,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/northrop-grumman-says-sentinel-icbm-cleared-for-2027-flight-tests-as-u-s-overhauls-land-based-nuclear-deterrent/"
+      },
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/amentum-us-airforce-icbm/"
       }
      ],
      "geo": {
@@ -9568,9 +10174,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -9580,6 +10187,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "U.S. Dept. of War",
        "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "Amentum Awarded USD 5.24 Billion for U.S. Air Force ICBM Support",
+        "he": "חברת Amentum זכתה בחוזה של 5.24 מיליארד דולר לתמיכה ב-ICBM של חיל האוויר האמריקאי"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -15924,10 +16539,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-0400",
-      "2026-12-01-1500"
+      "2026-12-01-1500",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -15945,6 +16561,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Army Technology",
        "edition": "2026-12-01-1500"
+      },
+      {
+       "h": {
+        "en": "Romania Orders 66 Additional Rheinmetall Lynx Combat Vehicles",
+        "he": "רומניה הזמינה 66 נגמ״שי Lynx נוספים מתוצרת Rheinmetall"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-02-1800"
       }
      ]
     }
@@ -20045,10 +20669,21 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-0600",
-      "2026-12-01-2100"
+      "2026-12-01-2100",
+      "2026-12-02-1800"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "South Korea Receives First Embraer C-390 Millennium Transport",
+        "he": "דרום קוריאה קיבלה את מטוס התובלה הראשון מסוג Embraer C-390 Millennium"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-02-1800"
+      }
      ]
     },
     {
