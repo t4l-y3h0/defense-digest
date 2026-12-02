@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-0900",
+ "updated_at": "2026-12-02-1200",
  "dates": [
+  "2026-12-02-1200",
   "2026-12-02-0900",
   "2026-12-02-0500",
   "2026-12-02-0400",
@@ -318,6 +319,357 @@
   }
  ],
  "digests": {
+  "2026-12-02-1200": {
+   "date": "2026-12-02",
+   "slot": "1200",
+   "wstart": "2026-12-02T08:03:00Z",
+   "wend": "2026-12-02T10:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel successfully conducts first flight test of the Arrow 4 long-range interceptor.",
+      "Elbit Systems establishes a joint holding company in Morocco to expand regional defense activities.",
+      "Boeing's MQ-28 Ghost Bat and General Atomics' YFQ-42A Vengeance achieve major live-fire milestones."
+     ],
+     "he": [
+      "ישראל ביצעה בהצלחה ניסוי טיסה ראשון במיירט ארוך הטווח חץ 4.",
+      "אלביט מערכות מקימה חברת אחזקות משותפת במרוקו להרחבת הפעילות הביטחונית האזורית.",
+      "הכטב״מים MQ-28 Ghost Bat של בואינג ו-YFQ-42A Vengeance של ג'נרל אטומיקס רשמו אבני דרך משמעותיות בניסויי אש חיה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Israel Conducts First Flight Test of Arrow 4 Interceptor",
+      "he": "ישראל ביצעה ניסוי טיסה ראשון במיירט חץ 4"
+     },
+     "s": {
+      "en": "The Israel Ministry of Defense and IAI have successfully completed the first flight test of the next-generation Arrow 4 system. This test marks a significant technological leap for Israel's multi-layered missile defense architecture.",
+      "he": "משרד הביטחון והתעשייה האווירית השלימו בהצלחה את ניסוי הטיסה הראשון במערכת חץ 4 מהדור הבא. הניסוי מהווה קפיצת מדרגה טכנולוגית משמעותית עבור מערך ההגנה הרב-שכבתית של ישראל."
+     },
+     "what": {
+      "en": "The Israel Ministry of Defense (MoD) and Israel Aerospace Industries (IAI) announced the successful execution of the first flight test for the Arrow 4 interceptor. The system is designed to intercept ballistic missiles at very high altitudes, providing an advanced layer to the existing Arrow 2 and Arrow 3 capabilities.",
+      "he": "משרד הביטחון והתעשייה האווירית (תע״א) הודיעו על ביצוע מוצלח של ניסוי טיסה ראשון במיירט חץ 4. המערכת מתוכננת ליירט טילים בליסטיים בגובה רב מאוד, ובכך להוסיף שכבה מתקדמת ליכולות הקיימות של חץ 2 וחץ 3."
+     },
+     "figs": {
+      "seller": "IAI",
+      "buyer": "Israel MoD",
+      "item": "Arrow 4 Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: IAI · buyer: Israel MoD · item: Arrow 4 Interceptor · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: IAI · רוכש/מפעיל: Israel MoD · מערכת/פרויקט: Arrow 4 Interceptor · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Arrow 4 is critical for maintaining Israel's qualitative military edge against evolving long-range ballistic threats in the region.",
+      "he": "חץ 4 חיוני לשמירה על היתרון האיכותי של ישראל מול איומים בליסטיים ארוכי טווח מתפתחים באזור."
+     },
+     "israel": {
+      "en": "Developed by IAI in cooperation with the Israel MoD and U.S. Missile Defense Agency.",
+      "he": "פותח על ידי התעשייה האווירית בשיתוף משרד הביטחון והסוכנות האמריקאית להגנה מפני טילים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/israel-flies-new-arrow-4-missile-interceptor-for-first-time/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/israel-mod-and-iai-reveal-at-defensetech-week-we-recently-conducted-the-first-flight-test-of-the-arrow-4-missile-defense-system"
+      }
+     ],
+     "geo": {
+      "lat": 31.89,
+      "lng": 34.81,
+      "label_en": "Palmachim Airbase, Israel",
+      "label_he": "בסיס פלמחים, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Arrow 4",
+       "name_he": "חץ 4",
+       "manufacturer": "IAI",
+       "country": "Israel",
+       "category_en": "Long-Range Ballistic Missile Interceptor",
+       "category_he": "מיירט טילים בליסטיים ארוך טווח",
+       "specs_en": "Next-generation interceptor for high-altitude ballistic threat neutralization.",
+       "specs_he": "מיירט מהדור הבא לנטרול איומים בליסטיים בגובה רב."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3832.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "Arrow 4 flight test launch.",
+     "photo_caption_he": "שיגור ניסוי הטיסה של חץ 4.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MA",
+     "countryHe": "מרוקו",
+     "type": "Joint Venture",
+     "typeHe": "מיזם משותף",
+     "h": {
+      "en": "Elbit Systems and AL NASR Industries Establish Joint Holding Company in Morocco",
+      "he": "אלביט מערכות ו-AL NASR Industries מקימות חברת אחזקות משותפת במרוקו"
+     },
+     "s": {
+      "en": "Elbit Systems has partnered with AL NASR Industries & Systems to form a joint holding company in Morocco. This move aims to expand defense and technology manufacturing activities within the North African market.",
+      "he": "אלביט מערכות חברה ל-AL NASR Industries & Systems להקמת חברת אחזקות משותפת במרוקו. מהלך זה נועד להרחיב את פעילות הייצור הביטחוני והטכנולוגי בשוק צפון אפריקה."
+     },
+     "what": {
+      "en": "The joint venture, announced on December 2, 2026, in Marrakech, focuses on deepening industrial cooperation between the Israeli defense giant and the Moroccan industrial sector. The partnership will facilitate local production and technology transfer.",
+      "he": "המיזם המשותף, שהוכרז ב-2 בדצמבר 2026 במרקש, מתמקד בהעמקת שיתוף הפעולה התעשייתי בין ענקית הביטחון הישראלית לבין המגזר התעשייתי המרוקאי. השותפות תאפשר ייצור מקומי והעברת טכנולוגיה."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "AL NASR Industries",
+      "item": "Joint Holding Company",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Elbit Systems · buyer: AL NASR Industries · item: Joint Holding Company · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: AL NASR Industries · מערכת/פרויקט: Joint Holding Company · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Strengthens defense ties and industrial capacity in Morocco, aligning with regional security cooperation goals.",
+      "he": "מחזק את הקשרים הביטחוניים והיכולת התעשייתית במרוקו, בהתאם ליעדי שיתוף הפעולה הביטחוני האזורי."
+     },
+     "israel": {
+      "en": "Elbit Systems is a leading Israeli defense electronics and systems manufacturer.",
+      "he": "אלביט מערכות היא יצרנית מובילה של אלקטרוניקה ומערכות ביטחוניות ישראליות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-elbit-systems-and-al-nasr-industries-systems-establish-a-joint-holding-company-in-morocco-to-expand-defense-and-technology-activities"
+      }
+     ],
+     "geo": {
+      "lat": 31.63,
+      "lng": -8.01,
+      "label_en": "Marrakech, Morocco",
+      "label_he": "מרקש, מרוקו"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1200__b1",
+       "name_en": "Joint Holding Company",
+       "name_he": "Joint Holding Company (מיזם משותף)",
+       "manufacturer": "Elbit Systems",
+       "country": "MA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Elbit Systems · buyer: AL NASR Industries · item: Joint Holding Company · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: AL NASR Industries · מערכת/פרויקט: Joint Holding Company · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "Elbit Systems and AL NASR partnership announcement.",
+     "photo_caption_he": "הכרזה על השותפות בין אלביט ל-AL NASR.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LY",
+     "countryHe": "לוב",
+     "type": "Naval Vessel",
+     "typeHe": "כלי שיט",
+     "h": {
+      "en": "Libyan National Army Commissions Turkish-Built Patrol Vessels",
+      "he": "הצבא הלאומי הלובי משיק ספינות סיור מתוצרת טורקיה"
+     },
+     "s": {
+      "en": "The Libyan National Army (LNA) has commissioned two Dearsan OPV 76 patrol vessels and a Tuzla-class boat in Benghazi. These vessels were built by Turkish shipbuilder Dearsan.",
+      "he": "הצבא הלאומי הלובי (LNA) השיק שתי ספינות סיור מדגם OPV 76 וספינה מדגם Tuzla בבנגאזי. הספינות נבנו על ידי המספנה הטורקית Dearsan."
+     },
+     "what": {
+      "en": "The commissioning ceremony took place on November 30, 2026, in Benghazi. The acquisition of these Turkish-built vessels reflects shifting regional security dynamics and the LNA's efforts to modernize its naval capabilities.",
+      "he": "טקס ההשקה נערך ב-30 בנובמבר 2026 בבנגאזי. רכישת הספינות מתוצרת טורקיה משקפת את הדינמיקה הביטחונית האזורית המשתנה ואת מאמצי ה-LNA למודרניזציה של יכולותיו הימיות."
+     },
+     "figs": {
+      "seller": "Dearsan (Turkey)",
+      "buyer": "Libyan National Army",
+      "item": "OPV 76 and Tuzla-class vessels",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-02",
+      "en": "seller: Dearsan (Turkey) · buyer: Libyan National Army · item: OPV 76 and Tuzla-class vessels · deal_date: 2026-11-30 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Dearsan (Turkey) · רוכש/מפעיל: Libyan National Army · מערכת/פרויקט: OPV 76 and Tuzla-class vessels · תאריך: 2026-11-30 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Enhances LNA maritime patrol and surveillance capabilities in the Mediterranean.",
+      "he": "משפר את יכולות הסיור והמעקב הימי של ה-LNA בים התיכון."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/libyan-national-army-commissions-turkish-built-patrol-vessels/"
+      }
+     ],
+     "geo": {
+      "lat": 32.11,
+      "lng": 20.06,
+      "label_en": "Benghazi, Libya",
+      "label_he": "בנגאזי, לוב"
+     },
+     "systems": [
+      {
+       "name_en": "OPV 76",
+       "name_he": "OPV 76",
+       "manufacturer": "Dearsan",
+       "country": "Turkey",
+       "category_en": "Offshore Patrol Vessel",
+       "category_he": "ספינת סיור מים עמוקים",
+       "specs_en": "76-meter length, multi-mission capability.",
+       "specs_he": "אורך 76 מטרים, יכולת רב-משימתית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/HYdNzT2XwAEFjK6.jpeg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "Commissioning of Turkish-built vessels in Benghazi.",
+     "photo_caption_he": "השקת הספינות מתוצרת טורקיה בבנגאזי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (B1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (B1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further flight test data for Arrow 4.",
+     "Track industrial output from the new Elbit-AL NASR joint venture.",
+     "Observe operational deployment of MQ-28 and YFQ-42A in upcoming exercises.",
+     "Watch for regional reactions to LNA naval expansion."
+    ],
+    "he": [
+     "מעקב אחר נתוני ניסויי טיסה נוספים של חץ 4.",
+     "מעקב אחר התפוקה התעשייתית מהמיזם המשותף של אלביט ו-AL NASR.",
+     "מעקב אחר פריסה מבצעית של MQ-28 ו-YFQ-42A בתרגילים קרובים.",
+     "מעקב אחר תגובות אזוריות להתרחבות הימית של ה-LNA."
+    ]
+   },
+   "edition_key": "2026-12-02-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3832.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Arrow 4 flight test launch.",
+     "caption_he": "שיגור ניסוי הטיסה של חץ 4.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Missile interceptor launch",
+     "context_reason": "The image depicts a missile interceptor launch, which is directly relevant to the story about the Arrow 4 flight test.",
+     "dimensions": "1400x938",
+     "local_src": "img/2026-12-02-1200/A1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "outlet": "Defense News",
+     "caption_en": "MQ-28 Ghost Bat releasing a Small Diameter Bomb.",
+     "caption_he": "ה-MQ-28 Ghost Bat משחרר פצצת Small Diameter Bomb.",
+     "credit_en": "Photo: Boeing via The War Zone",
+     "credit_he": "תמונה: בואינג דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "boeing’s mq-28 ghost bat drops its first bomb in strike test",
+     "context_reason": "Article photo matched keywords: boeing, mq-28, bomb, strike",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-02-1200/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?quality=85&w=2048",
+     "outlet": "The War Zone",
+     "caption_en": "YFQ-42A Vengeance during flight test.",
+     "caption_he": "ה-YFQ-42A Vengeance במהלך ניסוי טיסה.",
+     "credit_en": "Photo: General Atomics via The War Zone",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "General Atomics YFQ-42A Vengeance drone firing a missile",
+     "context_reason": "The image directly depicts the specific aircraft mentioned in the headline performing the exact action described in the story summary.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-02-1200/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/HYdNzT2XwAEFjK6.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "Commissioning of Turkish-built vessels in Benghazi.",
+     "caption_he": "השקת הספינות מתוצרת טורקיה בבנגאזי.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Dearsan OPV 76 patrol vessel docked in port",
+     "context_reason": "The image shows a Dearsan OPV 76 patrol vessel, which is the specific military hardware mentioned in the story headline and summary.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-02-1200/D1.jpg"
+    }
+   }
+  },
   "2026-12-02-0900": {
    "date": "2026-12-02",
    "slot": "0900",
@@ -2555,6 +2907,10 @@
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/"
       }
      ],
      "geo": {
@@ -2581,7 +2937,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1200"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Boeing MQ-28 Ghost Bat Executes First Air-to-Ground Strike",
+        "he": "הכטב״ם MQ-28 Ghost Bat של בואינג ביצע תקיפה אוויר-קרקע ראשונה"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-02-1200"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -11688,7 +12058,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 12,
+     "merged_count": 13,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
@@ -11700,7 +12070,8 @@
       "2026-12-01-2000",
       "2026-12-02-0400",
       "2026-12-02-0800",
-      "2026-12-02-0900"
+      "2026-12-02-0900",
+      "2026-12-02-1200"
      ],
      "also": [
       {
