@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-2300",
+ "updated_at": "2026-12-03-0000",
  "dates": [
+  "2026-12-03-0000",
   "2026-12-02-2300",
   "2026-12-02-2200",
   "2026-12-02-2100",
@@ -330,6 +331,644 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-0000": {
+   "date": "2026-12-03",
+   "slot": "0000",
+   "wstart": "2026-12-02T21:03:00Z",
+   "wend": "2026-12-02T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Ministry of Defense projects USD 100 billion in defense exports over the next five years driven by demand for combat-proven systems.",
+      "Ukraine confirms its indigenous Sapsan ballistic missile is undergoing final trials with successful strikes against targets inside Russia.",
+      "Sikorsky secures a USD 1.8 billion contract to produce 25 MH-60R/CG Seahawk helicopters for the U.S. Coast Guard.",
+      "Australia and Canada finalize a record USD 2.5 billion deal for Arctic over-the-horizon radar capabilities."
+     ],
+     "he": [
+      "משרד הביטחון צופה ייצוא ביטחוני בהיקף של 100 מיליארד דולר בחמש השנים הקרובות, על רקע הביקוש הגובר למערכות מוכחות קרב.",
+      "אוקראינה מאשרת כי הטיל הבליסטי מתוצרת עצמית, ה-Sapsan, נמצא בשלבי ניסויים סופיים וכי בוצעו תקיפות מוצלחות באמצעותו נגד מטרות בתוך רוסיה.",
+      "חברת סיקורסקי (Sikorsky) זכתה בחוזה בשווי 1.8 מיליארד דולר לייצור 25 מסוקי MH-60R/CG Seahawk עבור משמר החופים האמריקאי.",
+      "אוסטרליה וקנדה חתמו על עסקת ענק בשווי 2.5 מיליארד דולר לאספקת יכולות מכ״ם מעבר לאופק עבור האזור הארקטי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Industry",
+     "typeHe": "תעשייה ביטחונית",
+     "h": {
+      "en": "Israel Projects USD 100 Billion in Defense Exports Over Five Years",
+      "he": "ישראל צופה ייצוא ביטחוני בהיקף של 100 מיליארד דולר בחמש השנים הקרובות"
+     },
+     "s": {
+      "en": "The Israel Ministry of Defense expects a massive surge in global demand for combat-proven technologies, targeting USD 100 billion in exports by 2031.",
+      "he": "משרד הביטחון צופה זינוק משמעותי בביקוש העולמי לטכנולוגיות מוכחות קרב, עם יעד ייצוא של 100 מיליארד דולר עד שנת 2031."
+     },
+     "what": {
+      "en": "The head of the Defense Ministry's budget department announced that Israel's defense exports are projected to reach USD 100 billion over the next five-year cycle. This growth is attributed to the high performance of Israeli systems during recent conflicts, particularly in air defense, uncrewed systems, and precision munitions. Major contractors like IAI, Rafael, and Elbit Systems are expected to lead this expansion into new markets in Europe and Asia.",
+      "he": "ראש אגף התקציבים במשרד הביטחון הודיע כי הייצוא הביטחוני של ישראל צפוי להגיע ל-100 מיליארד דולר במחזור חמש השנים הקרוב. הצמיחה מיוחסת לביצועים המרשימים של המערכות הישראליות במהלך העימותים האחרונים, בדגש על הגנה אווירית, מערכות בלתי מאוישות וחימוש מדויק. חברות ביטחוניות מובילות כמו התעשייה האווירית, רפאל ואלביט מערכות צפויות להוביל את ההתרחבות לשווקים חדשים באירופה ובאסיה."
+     },
+     "figs": {
+      "seller": "Israeli Defense Industry",
+      "buyer": "Global Markets",
+      "item": "Defense Exports Projection",
+      "val": "USD 100B",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Israeli Defense Industry · buyer: Global Markets · item: Defense Exports Projection · val: USD 100B · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Israeli Defense Industry · רוכש/מפעיל: Global Markets · מערכת/פרויקט: Defense Exports Projection · היקף: USD 100B · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This projection underscores the global shift toward prioritizing 'combat-proven' solutions, solidifying Israel's position as a top-tier global defense supplier despite geopolitical pressures.",
+      "he": "תחזית זו מדגישה את המגמה העולמית של מתן עדיפות לפתרונות 'מוכחי קרב', ומבצרת את מעמדה של ישראל כספקית ביטחונית עולמית מובילה, חרף לחצים גיאופוליטיים."
+     },
+     "israel": {
+      "en": "Directly involves the strategic economic and industrial planning of the Israeli Ministry of Defense and its primary contractors.",
+      "he": "הדבר נוגע ישירות לתכנון האסטרטגי, הכלכלי והתעשייתי של משרד הביטחון והקבלנים הראשיים שלו."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/israel-sees-100-billion-in-defense-exports-over-five-years-expecting-wars-to-fuel-demand-for-combat-proven-solutions/"
+      }
+     ],
+     "geo": {
+      "lat": 32.05,
+      "lng": 34.76,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0000__a1",
+       "name_en": "Defense Exports Projection",
+       "name_he": "Defense Exports Projection (תעשייה ביטחונית)",
+       "manufacturer": "Israeli Defense Industry",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Israeli Defense Industry · buyer: Global Markets · item: Defense Exports Projection · val: USD 100B · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: Israeli Defense Industry · רוכש/מפעיל: Global Markets · מערכת/פרויקט: Defense Exports Projection · היקף: USD 100B · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-sees-100-billion-in-defense-exports-over-five-years-expecting-wars-to-fuel-demand-for-combat-proven-solutions.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "Australia and Canada Sign USD 2.5 Billion Arctic Radar Deal",
+      "he": "אוסטרליה וקנדה חתמו על עסקת מכ״ם ארקטי בשווי 2.5 מיליארד דולר"
+     },
+     "s": {
+      "en": "Australia will provide Canada with over-the-horizon radar technology for Arctic defense in a record-breaking USD 2.5 billion export agreement.",
+      "he": "אוסטרליה תספק לקנדה טכנולוגיית מכ״ם מעבר לאופק (OTHR) להגנה על האזור הארקטי, במסגרת עסקת ייצוא ביטחוני שוברת שיאים בשווי 2.5 מיליארד דולר."
+     },
+     "what": {
+      "en": "The agreement involves the transfer of Australian-developed Over-the-Horizon Radar (OTHR) technology to Canada. This capability is designed to provide long-range early warning of aircraft and cruise missiles approaching the Arctic. It marks the largest defense export deal in Australia's history and strengthens the defense ties between the two Commonwealth nations.",
+      "he": "ההסכם כולל העברת טכנולוגיית מכ״ם מעבר לאופק (OTHR) שפותחה באוסטרליה לקנדה. יכולת זו נועדה לספק התרעה מוקדמת לטווחים רחוקים מפני כלי טיס וטילי שיוט המתקרבים לאזור הארקטי. זוהי עסקת הייצוא הביטחוני הגדולה ביותר בתולדות אוסטרליה, והיא מהדקת את הקשרים הביטחוניים בין שתי מדינות חבר העמים."
+     },
+     "figs": {
+      "seller": "Australia",
+      "buyer": "Canada",
+      "item": "Over-the-Horizon Radar (OTHR)",
+      "val": "USD 2.5B",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Australia · buyer: Canada · item: Over-the-Horizon Radar (OTHR) · val: USD 2.5B · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Australia · רוכש/מפעיל: Canada · מערכת/פרויקט: Over-the-Horizon Radar (OTHR) · היקף: USD 2.5B · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The deal highlights the growing strategic importance of the Arctic and the demand for specialized long-range surveillance systems to counter hypersonic and cruise missile threats.",
+      "he": "העסקה מדגישה את החשיבות האסטרטגית הגוברת של האזור הארקטי ואת הביקוש למערכות מעקב ייעודיות לטווח ארוך, כמענה לאיומי טילים היפר-קוליים וטילי שיוט."
+     },
+     "israel": {
+      "en": "Israel's ELTA (IAI) is a global leader in OTHR and long-range radar; this deal represents significant competition in the high-end strategic sensor market.",
+      "he": "אלתא (תע״א) הישראלית היא מובילה עולמית בתחום מכ״מי ה-OTHR ומכ״מים לטווח ארוך; עסקה זו מהווה תחרות משמעותית בשוק החיישנים האסטרטגיים היוקרתי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/australias-record-2-5-billion-defence-export-deal-to-give-canada-arctic-radar-capability/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Over-the-Horizon Radar (OTHR)",
+       "name_he": "מכ״ם מעבר לאופק",
+       "manufacturer": "Australian Defense Industry",
+       "country": "Australia",
+       "category_en": "Strategic Surveillance Radar",
+       "category_he": "מכ״ם מעקב אסטרטגי",
+       "specs_en": "Uses ionospheric reflection to detect targets beyond the curvature of the Earth.",
+       "specs_he": "משתמש בהחזר יונוספרי לזיהוי מטרות מעבר לקימור כדור הארץ."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australias-record-2.5-billion-defence-export-deal-to-give-Canada-Arctic-radar-capability.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": -35.1849,
+      "lng": 149.1062,
+      "label_en": "Australia (Canberra / ADF)",
+      "label_he": "אוסטרליה (קנברה / צבא אוסטרליה)"
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "CCA",
+     "typeHe": "כטב״ם ליווי קרבי",
+     "h": {
+      "en": "China's FH-97A Loyal Wingman Reappears as Operational Aircraft",
+      "he": "ה-FH-97A, כטב״ם ליווי קרבי סיני, מופיע מחדש ככלי טיס מבצעי"
+     },
+     "s": {
+      "en": "The FH-97A Collaborative Combat Aircraft (CCA) has transitioned from a concept to a flying prototype, signaling progress in China's crewed-uncrewed teaming programs.",
+      "he": "כלי הטיס הקרבי השיתופי (CCA) מדגם FH-97A עבר משלב הקונספט לאב-טיפוס טס, עובדה המעידה על התקדמות בתוכניות הציוות המאויש-בלתי מאויש של סין."
+     },
+     "what": {
+      "en": "New imagery confirms that the FH-97A, a high-speed loyal wingman drone designed to support J-20 stealth fighters, is now actively flying. The aircraft features a stealthy design with an internal weapons bay and is intended for air superiority missions, providing sensor fusion and additional missile capacity for crewed aircraft.",
+      "he": "תמונות חדשות מאשרות כי ה-FH-97A, כטב״ם ליווי קרבי מהיר שנועד לתמוך במטוסי החמקן J-20, נמצא כעת בשלבי טיסה פעילים. כלי הטיס מתאפיין בעיצוב חמקני עם תא חימוש פנימי ומיועד למשימות עליונות אווירית, תוך מתן יכולות היתוך חיישנים ותוספת חימוש למטוסים מאוישים."
+     },
+     "figs": {
+      "seller": "CASC",
+      "buyer": "PLA Air Force",
+      "item": "FH-97A CCA",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: CASC · buyer: PLA Air Force · item: FH-97A CCA · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: CASC · רוכש/מפעיל: PLA Air Force · מערכת/פרויקט: FH-97A CCA · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The FH-97A's emergence as a real aircraft demonstrates China's rapid closing of the gap with the U.S. Air Force's CCA program, potentially altering the balance of power in the Pacific.",
+      "he": "הופעתו של ה-FH-97A ככלי טיס מוחשי מדגימה את צמצום הפער המהיר של סין מול תוכנית ה-CCA של חיל האוויר האמריקאי, מה שעשוי לשנות את מאזן הכוחות באוקיינוס השקט."
+     },
+     "israel": {
+      "en": "Israel is developing its own uncrewed wingman concepts; Chinese progress in this field is a key intelligence priority for MAFAT.",
+      "he": "ישראל מפתחת קונספטים משלה לכטב״מי ליווי קרבי; ההתקדמות הסינית בתחום זה מהווה עדיפות מודיעינית מרכזית עבור מפא״ת."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "FH-97A",
+       "name_he": "FH-97A",
+       "manufacturer": "CASC",
+       "country": "China",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כלי טיס קרבי שיתופי",
+       "specs_en": "Stealth airframe; internal weapons bay; optimized for air-to-air combat.",
+       "specs_he": "גוף חמקני; תא חימוש פנימי; מיועד לקרבות אוויר-אוויר."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/FH-97A.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: via TWZ",
+     "photo_credit_he": "תמונה: דרך TWZ",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 40.0643,
+      "lng": 116.3337,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Bomber",
+     "typeHe": "מפציץ אסטרטגי",
+     "h": {
+      "en": "Northrop Grumman Appoints New Leader for B-21 Raider Program",
+      "he": "נורת'רופ גרומן מינתה מנהל חדש לתוכנית ה-B-21 Raider"
+     },
+     "s": {
+      "en": "Northrop Grumman has placed a veteran bomber expert in charge of the B-21 Raider program as production accelerates.",
+      "he": "נורת'רופ גרומן הציבה מומחה מפציצים ותיק בראש תוכנית ה-B-21 Raider, על רקע האצת קצב הייצור."
+     },
+     "what": {
+      "en": "The company announced a leadership change for its flagship stealth bomber program, appointing a veteran with deep experience in bomber platforms to oversee the transition from low-rate initial production to full-scale manufacturing. The move comes as the first operational base for the B-21 is being prepared.",
+      "he": "החברה הודיעה על שינוי בהנהגת תוכנית מפציץ החמקן המובילה שלה, ומינתה בכיר בעל ניסיון עמוק בפלטפורמות מפציצים לפקח על המעבר מייצור ראשוני בקצב נמוך לייצור סדרתי מלא. המהלך מגיע בעת שהבסיס המבצעי הראשון עבור ה-B-21 נמצא בהכנות."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "US Air Force",
+      "item": "B-21 Raider Program Management",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Northrop Grumman · buyer: US Air Force · item: B-21 Raider Program Management · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: US Air Force · מערכת/פרויקט: B-21 Raider Program Management · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Leadership stability is critical as the B-21 program enters its most complex phase of scaling production while maintaining strict stealth requirements.",
+      "he": "יציבות ניהולית היא קריטית בשעה שתוכנית ה-B-21 נכנסת לשלב המורכב ביותר של הגדלת הייצור, תוך שמירה על דרישות חמקנות מחמירות."
+     },
+     "israel": {
+      "en": "The B-21 represents the pinnacle of stealth technology; its production milestones are relevant to Israel's long-term strategic planning for deep-strike capabilities.",
+      "he": "ה-B-21 מייצג את פסגת טכנולוגיית החמקנות; אבני הדרך בייצורו רלוונטיות לתכנון האסטרטגי ארוך הטווח של ישראל ליכולות תקיפה בעומק."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/b-21-raider-program-gets-new-leader-as-northrop-grumman-speeds-up-production-and-readies-first-base/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "B-21 Raider",
+       "name_he": "B-21 ריידר",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Stealth Strategic Bomber",
+       "category_he": "מפציץ אסטרטגי חמקן",
+       "specs_en": "Next-generation stealth; open architecture; dual-capable (nuclear/conventional).",
+       "specs_he": "חמקנות מהדור הבא; ארכיטקטורה פתוחה; יכולת כפולה (גרעיני/קונבנציונלי)."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/U.S.-Air-Force-says-it-plans-2-billion-in-infrastructure-investment-for-B-21-Raider-stealth-bombers-at-Dyess.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.6555,
+      "lng": -77.1731,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "ES",
+     "countryHe": "ספרד",
+     "h": {
+      "en": "Spanish Special Forces Board Flagless Tanker Linked to Russian Shadow Fleet",
+      "he": "כוחות מיוחדים ספרדיים השתלטו על מכלית ללא דגל הקשורה ל״צי הצללים״ הרוסי"
+     },
+     "s": {
+      "en": "Spanish special forces, operating under EU's Operation ATALANTA, boarded a sanctioned tanker found to be sailing without a flag in the Mediterranean.",
+      "he": "כוחות מיוחדים ספרדיים, הפועלים במסגרת מבצע ATALANTA של האיחוד האירופי, השתלטו על מכלית הנתונה לסנקציות, לאחר שנצפתה מפליגה ללא דגל בים התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/spanish-special-forces-board-sanctioned-tanker-for-eu-find-suspected-russian-shadow-fleet-ship-has-no-flag/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טק הגנה",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Spanish-special-forces-board-sanctioned-tanker-for-EU-find-suspected-Russian-shadow-fleet-ship-has-no-flag.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 55.758,
+      "lng": 37.5666,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0000__d2",
+       "name_en": "Defense Tech",
+       "name_he": "טק הגנה",
+       "manufacturer": "ES",
+       "country": "ES",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "h": {
+      "en": "Russian Drone Attack Damages German Embassy in Kyiv",
+      "he": "מתקפת כטב״מים רוסית גרמה נזק לשגרירות גרמניה בקייב"
+     },
+     "s": {
+      "en": "A Russian drone strike on Kyiv damaged the German diplomatic mission, prompting a vow from Berlin that it will not be intimidated.",
+      "he": "תקיפת כטב״ם רוסי על קייב גרמה נזק לנציגות הדיפלומטית הגרמנית, מה שהוביל להצהרה מברלין כי היא לא תירתע."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191012-german-embassy-damaged-in-russian-attack-on-kyiv.html"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796229891-687.jpeg",
+     "type": "Defense Tech",
+     "typeHe": "טק הגנה",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.4576,
+      "lng": 30.5765,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0000__a4",
+       "name_en": "Defense Tech",
+       "name_he": "טק הגנה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 3 briefly noted.",
+     "Israeli Industry prioritized with MoD export projections.",
+     "Country focus: Germany (Embassy strike), Australia/Canada (Radar deal), China (FH-97A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
+     "תעשייה ישראלית תועדפה עם תחזיות הייצוא של משרד הביטחון.",
+     "מיקוד מדינות: גרמניה (פגיעה בשגרירות), אוסטרליה/קנדה (עסקת מכ״ם), סין (FH-97A)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational deployment of Ukraine's Sapsan missile against Russian logistics hubs.",
+     "U.S. Air Force response to persistent drone incursions at UK bases.",
+     "Finalization of the Australia-Canada OTHR technical specifications.",
+     "Israeli defense export contracts following the MoD's USD 100B projection."
+    ],
+    "he": [
+     "פריסה מבצעית של טיל ה-Sapsan האוקראיני נגד מרכזי לוגיסטיקה רוסיים.",
+     "תגובת חיל האוויר האמריקאי לחדירות כטב״מים מתמשכות בבסיסים בבריטניה.",
+     "גיבוש המפרט הטכני הסופי של מכ״ם ה-OTHR בעסקת אוסטרליה-קנדה.",
+     "חוזי ייצוא ביטחוני ישראליים בעקבות תחזית 100 מיליארד הדולר של משרד הביטחון."
+    ]
+   },
+   "edition_key": "2026-12-03-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-sees-100-billion-in-defense-exports-over-five-years-expecting-wars-to-fuel-demand-for-combat-proven-solutions.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Israel's defense exports could hit $100 billion over the next five years, according to the official who runs the Defense Ministry's budget. Brig. Gen. Nir Weingold, who also serves as financial advisor to the military's top commander, said years of war and threats on several fronts will push up global demand for weapons that have already been tested in combat.",
+     "caption_he": "ישראל צופה ייצוא ביטחוני בהיקף של 100 מיליארד דולר בחמש השנים הקרובות",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Brig. Gen. Nir Weingold speaking at a defense technology conference",
+     "context_reason": "The image shows the specific official mentioned in the article speaking at a relevant defense industry event, which directly supports the context of the story.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-03-0000/A1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_205.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Ukraine confirms Sapsan ballistic missile tested on Russia",
+     "caption_he": "אוקראינה מאשרת: טיל ה-Sapsan הבליסטי נוסה נגד מטרות ברוסיה",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דפנס בלוג",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Hrim-2/Sapsan mobile ballistic missile launcher",
+     "context_reason": "The image depicts the Hrim-2 (Sapsan) mobile missile system, which is the exact subject of the news story.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-03-0000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MH-60R-CG_Cvr_FINAL3-scaled-e1796147755798-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
+     "caption_he": "סיקורסקי זכתה בחוזה של 1.8 מיליארד דולר עבור 25 מסוקי MH-60R למשמר החופים",
+     "credit_en": "Photo: Lockheed Martin via Breaking Defense",
+     "credit_he": "תמונה: לוקהיד מרטין דרך ברייקינג דפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Coast Guard MH-60R Seahawk helicopter in flight",
+     "context_reason": "The image depicts the exact military aircraft system described in the headline and summary.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-0000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australias-record-2.5-billion-defence-export-deal-to-give-Canada-Arctic-radar-capability.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Canada is developing an over-the-horizon radar capability for the Arctic under a $2.5 billion agreement with Australia, the largest defence export deal in Australia’s history. The two governments signed the agreement in June 2026, drawing on radar technology and expertise Australia has developed over decades of operating its Jindalee Operational Radar Network.",
+     "caption_he": "אוסטרליה וקנדה חתמו על עסקת מכ״ם ארקטי בשווי 2.5 מיליארד דולר",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Military personnel monitoring radar data at workstations with Australian and Canadian flags in the background",
+     "context_reason": "The image depicts military personnel in a command-and-control environment monitoring radar displays, which directly illustrates the context of the Australia-Canada radar technology agreement.",
+     "dimensions": "1200x802",
+     "local_src": "img/2026-12-03-0000/A2.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/FH-97A.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
+     "caption_he": "ה-FH-97A, כטב״ם ליווי קרבי סיני, מופיע מחדש ככלי טיס מבצעי",
+     "credit_en": "Photo: via TWZ",
+     "credit_he": "תמונה: דרך TWZ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "FH-97A Loyal Wingman drone prototype",
+     "context_reason": "The image clearly shows the FH-97A drone, which is the specific subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-0000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/U.S.-Air-Force-says-it-plans-2-billion-in-infrastructure-investment-for-B-21-Raider-stealth-bombers-at-Dyess.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Dyess Air Force Base in Texas is preparing for approximately $2 billion in infrastructure investments to support the arrival of the B-21 Raider stealth bomber, the U.S. Air Force said. Officials outlined the plans at an October 8 summit in Abilene, where construction capacity, workforce availability and the need to maintain current combat readiness shaped discussions.",
+     "caption_he": "נורת'רופ גרומן מינתה מנהל חדש לתוכנית ה-B-21 Raider",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "B-21 Raider stealth bomber at its unveiling ceremony",
+     "context_reason": "The image depicts the B-21 Raider, which is the primary subject of the article, providing high visual relevance despite the caption focusing on infrastructure.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-03-0000/B2.jpg"
+    },
+    "C2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Production delays snag the US Army’s new 120mm tank shell",
+     "caption_he": "עיכובי ייצור בפגז הטנק החדש 120 מ״מ של צבא ארה״ב",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "M1 Abrams main battle tank firing its main gun",
+     "context_reason": "The image shows a U.S. main battle tank firing, which is highly relevant to a story about 120mm tank shell production.",
+     "dimensions": "800x435",
+     "local_src": "img/2026-12-03-0000/C2.jpg"
+    },
+    "A3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+     "caption_he": "כוחות ארה״ב הגיבו לפעילות כטב״מים בלתי מורשית בבסיס חיל האוויר המלכותי לאקנהית׳",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "F-35 Lightning II aircraft on the flight line at RAF Lakenheath",
+     "context_reason": "The image shows F-35 aircraft at RAF Lakenheath, which is the specific location mentioned in the story regarding the drone incursions.",
+     "dimensions": "999x640",
+     "local_src": "img/2026-12-03-0000/A3.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Spanish-special-forces-board-sanctioned-tanker-for-EU-find-suspected-Russian-shadow-fleet-ship-has-no-flag.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "A tanker on the EU's sanctions list and suspected of links to Russia's shadow fleet has been found to be sailing without a flag after Spanish special forces boarded it on behalf of the EU's Operation ATALANTA. The boarding of the Soufia 1 on the morning of 1 December was the first Flag Verification Boarding the operation has carried out.",
+     "caption_he": "כוחות מיוחדים ספרדיים השתלטו על מכלית ללא דגל הקשורה ל״צי הצללים״ הרוסי",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Spanish special forces boarding a tanker at sea with helicopter support",
+     "context_reason": "The image directly depicts the maritime boarding operation described in the story, showing military personnel in small boats approaching a tanker with a helicopter overhead.",
+     "dimensions": "1200x801",
+     "local_src": "img/2026-12-03-0000/D2.jpg"
+    },
+    "A4": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796229891-687.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "German Embassy damaged in Russian attack on Kyiv",
+     "caption_he": "מתקפת כטב״מים רוסית גרמה נזק לשגרירות גרמניה בקייב",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aftermath of a missile or drone strike in Kyiv with burning vehicles and emergency responders",
+     "context_reason": "The image depicts the direct aftermath of a kinetic attack in Kyiv, which is consistent with the story regarding a Russian drone strike on the city.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-0000/A4.jpg"
+    }
+   }
+  },
   "2026-12-02-2300": {
    "date": "2026-12-02",
    "slot": "2300",
@@ -695,7 +1334,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "UPDATE"
      ],
@@ -735,6 +1374,14 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-confirms-sapsan-ballistic-missile-tested-on-russia/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraine-is-already-testing-its-sapsan-ballistic-missile-against-targets-in-russia-top-commander-says/"
+      },
+      {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191081-sapsan-ballistic-missile-nears-end-of-trials-could-reach-480-km-ukrainian-military-says.html"
       }
@@ -766,7 +1413,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "UPDATE — Verified via cited open source(s).",
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0000"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukraine Confirms Sapsan Ballistic Missile Tested Against Targets in Russia",
+        "he": "אוקראינה מאשרת: טיל ה-Sapsan הבליסטי נוסה נגד מטרות ברוסיה"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-03-0000"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -5956,7 +6617,11 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0000"
+     ]
     }
    ],
    "runnotes": {
@@ -8150,7 +8815,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0000"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Production Delays Hit U.S. Army's New 120mm Tank Shell",
+        "he": "עיכובי ייצור בפגז הטנק החדש 120 מ״מ של צבא ארה״ב"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-03-0000"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -16710,6 +17389,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
       }
      ],
      "geo": {
@@ -16740,12 +17423,13 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
       "2026-12-01",
-      "2026-12-01-2200"
+      "2026-12-01-2200",
+      "2026-12-03-0000"
      ],
      "also": [
       {
