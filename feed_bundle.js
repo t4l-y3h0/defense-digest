@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-0500",
+ "updated_at": "2026-12-02-0900",
  "dates": [
+  "2026-12-02-0900",
   "2026-12-02-0500",
   "2026-12-02-0400",
   "2026-12-02-0300",
@@ -317,6 +318,230 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-02-0900": {
+   "date": "2026-12-02",
+   "slot": "0900",
+   "wstart": "2026-12-02T06:08:00Z",
+   "wend": "2026-12-02T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Rheinmetall expands German production with new F-35 fuselage facility and advanced VTOL drone development.",
+      "General Atomics YFQ-42A Vengeance achieves historic internal weapons bay missile launch.",
+      "New Chinese trimaran warship and high-speed Z-20 variant emerge in satellite imagery."
+     ],
+     "he": [
+      "ריינמטאל מרחיבה את הייצור בגרמניה עם מתקן חדש לגוף מטוס ה-F-35 ופיתוח כטב\"ם המראה ונחיתה אנכית.",
+      "הכטב\"ם YFQ-42A Vengeance של ג'נרל אטומיקס ביצע שיגור היסטורי של טיל מתא חימוש פנימי.",
+      "ספינת מלחמה סינית מסוג טרימרן וגרסה מהירה של מסוק ה-Z-20 זוהו בצילומי לוויין."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Missile",
+     "typeHe": "טיל",
+     "h": {
+      "en": "Chinese YJ-21E/S Air-Launched Ballistic Missile Emerges",
+      "he": "טיל בליסטי משוגר אוויר סיני מדגם YJ-21E/S נחשף"
+     },
+     "s": {
+      "en": "The YJ-21E/S air-launched ballistic missile (ALBM) has been unveiled, designed for carriage by fighter aircraft. It is optimized for striking hardened and time-sensitive targets.",
+      "he": "הטיל הבליסטי המשוגר מהאוויר (ALBM) מדגם YJ-21E/S נחשף, והוא מיועד לנשיאה על ידי מטוסי קרב. הטיל מותאם לתקיפת מטרות מבוצרות ורגישות לזמן."
+     },
+     "what": {
+      "en": "The YJ-21E/S reflects China's focus on ALBM technology, providing high-speed, long-range strike capabilities that are difficult to intercept.",
+      "he": "ה-YJ-21E/S משקף את המיקוד של סין בטכנולוגיית ALBM, ומספק יכולות תקיפה מהירות וארוכות טווח שקשה ליירט."
+     },
+     "figs": {
+      "seller": "China Aerospace Science and Industry Corporation",
+      "buyer": "PLA Air Force",
+      "item": "YJ-21E/S ALBM",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: China Aerospace Science and Industry Corporation · buyer: PLA Air Force · item: YJ-21E/S ALBM · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: China Aerospace Science and Industry Corporation · רוכש/מפעיל: PLA Air Force · מערכת/פרויקט: YJ-21E/S ALBM · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Significantly increases the threat profile of Chinese fighter aircraft against high-value assets.",
+      "he": "מגדיל משמעותית את פרופיל האיום של מטוסי קרב סיניים נגד נכסים בעלי ערך גבוה."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "YJ-21E/S",
+       "name_he": "YJ-21E/S",
+       "manufacturer": "CASIC",
+       "country": "China",
+       "category_en": "Air-Launched Ballistic Missile",
+       "category_he": "טיל בליסטי משוגר אוויר",
+       "specs_en": "High-speed, long-range, fighter-carried.",
+       "specs_he": "מהירות גבוהה, טווח ארוך, נישא על מטוס קרב."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "YJ-21E/S missile on display.",
+     "photo_caption_he": "טיל YJ-21E/S בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Chinese naval shipyard activity for further trimaran developments.",
+     "Track progress of German F-35 fuselage production in Weeze.",
+     "Observe U.S. CCA integration tests following the YFQ-42A missile launch.",
+     "Watch for further international interest in Quantum Systems C-UAS."
+    ],
+    "he": [
+     "מעקב אחר פעילות מספנות סיניות לזיהוי פיתוחים נוספים בטרימרן.",
+     "מעקב אחר התקדמות ייצור גוף ה-F-35 בווזה, גרמניה.",
+     "מעקב אחר ניסויי שילוב כטב\"מים שיתופיים (CCA) בארה\"ב בעקבות שיגור הטיל מה-YFQ-42A.",
+     "מעקב אחר עניין בינלאומי נוסף במערכות ה-C-UAS של קוונטום סיסטמס."
+    ]
+   },
+   "edition_key": "2026-12-02-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/260219pmar115210_1350x1080.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "F-35 center fuselage production in Weeze.",
+     "caption_he": "ייצור גוף מרכז של F-35 בווזה.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35 center fuselage section under automated assembly",
+     "context_reason": "The image shows the specific F-35 center fuselage section being manufactured in an industrial setting, which directly corresponds to the article's subject matter.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-02-0900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514.jpg",
+     "outlet": "Defense News",
+     "caption_en": "YFQ-42A Vengeance during flight test.",
+     "caption_he": "ה-YFQ-42A Vengeance במהלך ניסוי טיסה.",
+     "credit_en": "Photo: U.S. Air Force via Defense News",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "yfq-42a vengeance becomes first cca to fire air-to-air munition from internal weapons bay",
+     "context_reason": "Article photo matched keywords: yfq-42a, vengeance, cca, weapons",
+     "dimensions": "1200x732",
+     "local_src": "img/2026-12-02-0900/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Satellite view of the trimaran vessel.",
+     "caption_he": "מבט לוויין על כלי השיט מסוג טרימרן.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Artist's rendering of a trimaran warship launching a missile",
+     "context_reason": "The image is a professional illustration depicting the specific type of vessel (trimaran warship) and capability (vertical launch cells) described in the story.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-02-0900/D1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/07/Abfangdrohne-Skyron-400_Bilder_Quantum-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Quantum Systems C-UAS deployment.",
+     "caption_he": "פריסת מערכות C-UAS של קוונטום סיסטמס.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "der deutsche drohnenhersteller quantum systems hat nach eigenen angaben einen ersten auftragserfolg für die raketenmotorgestützte abfangdrohne „skyron-400“ erzielen können.",
+     "context_reason": "Article photo matched keywords: quantum",
+     "dimensions": "1400x864",
+     "local_src": "img/2026-12-02-0900/A2.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "YJ-21E/S missile on display.",
+     "caption_he": "טיל YJ-21E/S בתצוגה.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YJ-21E/S missile mounted on a fighter aircraft",
+     "context_reason": "The image clearly shows the YJ-21E/S missile mounted on the wing pylon of a fighter aircraft, directly supporting the story about the missile's emergence and carriage capability.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-02-0900/C1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3815.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "MH-60R/CG concept art.",
+     "caption_he": "אמנות קונספט של ה-MH-60R/CG.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Sikorsky MH-60R/CG helicopter in U.S. Coast Guard livery",
+     "context_reason": "The image depicts the specific aircraft model mentioned in the headline and summary, featuring U.S. Coast Guard markings.",
+     "dimensions": "1400x1006",
+     "local_src": "img/2026-12-02-0900/B2.jpg"
+    }
+   }
+  },
   "2026-12-02-0500": {
    "date": "2026-12-02",
    "slot": "0500",
@@ -8817,11 +9042,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01-1700",
       "2026-12-01",
-      "2026-12-02-0500"
+      "2026-12-02-0500",
+      "2026-12-02-0900"
      ],
      "also": [
       {
@@ -10847,6 +11073,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
       }
      ],
      "geo": {
@@ -10877,10 +11107,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-2300",
-      "2026-12-02-0500"
+      "2026-12-02-0500",
+      "2026-12-02-0900"
      ],
      "also": [
       {
@@ -10898,6 +11129,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-02-0500"
+      },
+      {
+       "h": {
+        "en": "Sikorsky Wins USD 1.8 Billion Contract for U.S. Coast Guard MH-60R/CG",
+        "he": "סיקורסקי זכתה בחוזה של 1.8 מיליארד USD עבור מסוקי MH-60R/CG של משמר החופים האמריקאי"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-02-0900"
       }
      ]
     },
@@ -11421,7 +11660,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 11,
+     "merged_count": 12,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
@@ -11432,7 +11671,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-01-2200",
       "2026-12-01-2000",
       "2026-12-02-0400",
-      "2026-12-02-0800"
+      "2026-12-02-0800",
+      "2026-12-02-0900"
      ],
      "also": [
       {
@@ -16741,7 +16981,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 10,
+     "merged_count": 11,
      "merged_from": [
       "2026-11-30-1800",
       "2026-11-30-2000",
@@ -16751,7 +16991,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-01-1600",
       "2026-12-01-2200",
       "2026-12-01-2000",
-      "2026-12-02-0800"
+      "2026-12-02-0800",
+      "2026-12-02-0900"
      ],
      "also": [
       {
@@ -18761,12 +19002,13 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-11-30-1800",
       "2026-12-01-0600",
       "2026-12-01",
-      "2026-12-01-2000"
+      "2026-12-01-2000",
+      "2026-12-02-0900"
      ],
      "also": [
       {
