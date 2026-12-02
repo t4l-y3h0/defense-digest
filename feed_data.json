@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1300",
+ "updated_at": "2026-12-02-1400",
  "dates": [
+  "2026-12-02-1400",
   "2026-12-02-1300",
   "2026-12-02-1200",
   "2026-12-02-0900",
@@ -320,6 +321,442 @@
   }
  ],
  "digests": {
+  "2026-12-02-1400": {
+   "date": "2026-12-02",
+   "slot": "1400",
+   "wstart": "2026-12-02T11:03:00Z",
+   "wend": "2026-12-02T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Nordic Air Defence Unveils K200 Turbojet Drone Interceptor",
+      "China Reveals High-Speed Compound Variant of Z-20 Helicopter",
+      "USAF and Navy Execute Minuteman III Launch via E-6B Mercury",
+      "Naval Radar Design Shifts to Counter Hypersonic and Drone Threats"
+     ],
+     "he": [
+      "חשיפת ה-K200: מיירט כטב״ם סילוני אוטונומי מבית Nordic Air Defence",
+      "סין חושפת גרסה משולבת מהירה של המסוק Z-20",
+      "חיל האוויר והצי של ארה״ב ביצעו שיגור Minuteman III באמצעות מטוס E-6B Mercury",
+      "שינוי בתכנון מכ״ם ימי למענה לאיומים היפר-קוליים וכטב״מים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Missiles",
+     "typeHe": "טילים אסטרטגיים",
+     "h": {
+      "en": "USAF and Navy Execute Minuteman III Launch via E-6B Mercury",
+      "he": "חיל האוויר והצי של ארה״ב ביצעו שיגור Minuteman III באמצעות מטוס E-6B Mercury"
+     },
+     "s": {
+      "en": "A joint crew directed an unarmed ICBM launch from a California silo using an airborne command post.",
+      "he": "צוות משותף הנחה שיגור של טיל בליסטי בין-יבשתי לא חמוש מסילו בקליפורניה באמצעות עמדת פיקוד אווירית."
+     },
+     "what": {
+      "en": "During the 'Glory Trip 257' test, a joint U.S. Air Force and Navy crew aboard an E-6B Mercury aircraft successfully directed the launch of an unarmed Minuteman III intercontinental ballistic missile (ICBM). The missile was launched from a silo at Vandenberg Space Force Base, California, demonstrating the reliability of the Airborne Launch Control System (ALCS).",
+      "he": "במהלך ניסוי 'Glory Trip 257', צוות משותף של חיל האוויר והצי האמריקאי על סיפון מטוס E-6B Mercury הנחה בהצלחה שיגור של טיל בליסטי בין-יבשתי (ICBM) מסוג Minuteman III. הטיל שוגר מסילו בבסיס ונדנברג בקליפורניה, תוך הצגת אמינות מערכת הבקרה לשיגור אווירי (ALCS)."
+     },
+     "figs": {
+      "seller": "Boeing (Missile) / Northrop Grumman (Sustainment)",
+      "buyer": "USAF",
+      "item": "Minuteman III ICBM Test",
+      "val": "N/A",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing (Missile) / Northrop Grumman (Sustainment) · buyer: USAF · item: Minuteman III ICBM Test · deal_date: 2026-11-18 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing (Missile) / Northrop Grumman (Sustainment) · רוכש/מפעיל: USAF · מערכת/פרויקט: Minuteman III ICBM Test · תאריך: 2026-11-18 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Validates the U.S. nuclear triad's redundant command and control capabilities, ensuring launch authority even if ground centers are compromised.",
+      "he": "מתקף את יכולות הפיקוד והבקרה היתירות של השילוש הגרעיני האמריקאי, ומבטיח יכולת שיגור גם אם מרכזי הפיקוד הקרקעיים נפגעים."
+     },
+     "israel": {
+      "en": "Israel monitors U.S. strategic readiness and airborne command technologies as benchmarks for its own long-range communication and control systems.",
+      "he": "ישראל עוקבת אחר המוכנות האסטרטגית של ארה״ב וטכנולוגיות פיקוד אוויריות כמודל למערכות התקשורת והשליטה ארוכות הטווח שלה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-and-navy-crew-aboard-e-6b-mercury-directs-unarmed-minuteman-iii-silo-launch-in-glory-trip-257/"
+      }
+     ],
+     "geo": {
+      "lat": 34.74,
+      "lng": -120.57,
+      "label_en": "Vandenberg Space Force Base, USA",
+      "label_he": "בסיס חלל ונדנברג, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Minuteman III",
+       "name_he": "Minuteman III",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Intercontinental Ballistic Missile",
+       "category_he": "טיל בליסטי בין-יבשתי",
+       "specs_en": "Range >13,000 km; speed Mach 23; silo-launched.",
+       "specs_he": "טווח מעל 13,000 ק״מ; מהירות מאך 23; שיגור מסילו."
+      },
+      {
+       "name_en": "E-6B Mercury",
+       "name_he": "E-6B Mercury",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Airborne Command Post",
+       "category_he": "עמדת פיקוד אווירית",
+       "specs_en": "TACAMO mission; airborne launch control system (ALCS).",
+       "specs_he": "משימת TACAMO; מערכת בקרת שיגור אווירית (ALCS)."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-and-Navy-crew-aboard-E-6B-Mercury-directs-unarmed-Minuteman-III-silo-launch-in-Glory-Trip-257.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: U.S. Air Force",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי",
+     "photo_caption_en": "An unarmed Minuteman III ICBM launches from Vandenberg Space Force Base.",
+     "photo_caption_he": "שיגור טיל Minuteman III לא חמוש מבסיס ונדנברג.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Naval Systems",
+     "typeHe": "מערכות ימיות",
+     "h": {
+      "en": "Naval Radar Design Shifts to Counter Hypersonic and Drone Threats",
+      "he": "שינוי בתכנון מכ״ם ימי למענה לאיומים היפר-קוליים וכטב״מים"
+     },
+     "s": {
+      "en": "Industry experts emphasize the need for continuous tracking, as losing a target for even one second can be fatal against modern threats.",
+      "he": "מומחי תעשייה מדגישים את הצורך במעקב רציף, שכן אובדן מטרה אפילו לשנייה אחת עלול להיות קטלני מול איומים מודרניים."
+     },
+     "what": {
+      "en": "Defense officials and industry leaders, including Thales' Marceau, are highlighting a paradigm shift in naval radar design. The emergence of hypersonic missiles and massed drone swarms requires radars that can maintain a 'track-while-scan' capability without any gaps. Marceau noted that losing track of a target for more than five seconds makes it nearly impossible to re-acquire in time for a successful interception.",
+      "he": "בכירי הגנה ומובילי תעשייה, בהם מרסו מחברת Thales, מדגישים שינוי תפיסתי בתכנון מכ״ם ימי. הופעת טילים היפר-קוליים ונחילי כטב״מים מחייבת מכ״מים המסוגלים לשמור על רציפות מעקב ללא פערים. מרסו ציין כי אובדן מעקב אחר מטרה ליותר מחמש שניות הופך את רכישתה מחדש לכמעט בלתי אפשרית בזמן הנדרש ליירוט מוצלח."
+     },
+     "figs": {
+      "seller": "Thales",
+      "buyer": "Global Naval Markets",
+      "item": "Next-Gen Naval Radar",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Thales · buyer: Global Naval Markets · item: Next-Gen Naval Radar · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Thales · רוכש/מפעיל: Global Naval Markets · מערכת/פרויקט: Next-Gen Naval Radar · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The speed of hypersonic threats reduces the decision-making window to seconds, making radar refresh rates and AI-driven tracking critical.",
+      "he": "מהירות האיומים ההיפר-קוליים מצמצמת את חלון קבלת ההחלטות לשניות, מה שהופך את קצבי רענון המכ״ם ומעקב מבוסס בינה מלאכותית לקריטיים."
+     },
+     "israel": {
+      "en": "IAI/ELTA's MF-STAR radars, used on Israeli Sa'ar 6 corvettes, are designed with similar high-refresh-rate requirements to handle saturation attacks.",
+      "he": "מכ״מי ה-MF-STAR של תע״א/אלתא, המשמשים את ספינות הסער 6 של חיל הים, תוכננו עם דרישות דומות לקצבי רענון גבוהים להתמודדות עם התקפות רוויה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/"
+      }
+     ],
+     "geo": {
+      "lat": 48.85,
+      "lng": 2.35,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Sea Fire Radar",
+       "name_he": "מכ״ם Sea Fire",
+       "manufacturer": "Thales",
+       "country": "France",
+       "category_en": "Digital Active Fixed Panel Radar",
+       "category_he": "מכ״ם פאנלים קבועים דיגיטלי",
+       "specs_en": "Four fixed panels; 360-degree coverage; optimized for hypersonic tracking.",
+       "specs_he": "ארבעה פאנלים קבועים; כיסוי של 360 מעלות; מותאם למעקב היפר-קולי."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2238613846.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Getty Images via Defense News",
+     "photo_credit_he": "תמונה: Getty Images דרך Defense News",
+     "photo_caption_en": "Modern naval vessels require advanced radar arrays to track multiple high-speed threats simultaneously.",
+     "photo_caption_he": "כלי שיט מודרניים דורשים מערכי מכ״ם מתקדמים למעקב אחר מספר איומים מהירים בו-זמנית.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "LY",
+     "countryHe": "לוב",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Russia Hunts Ukrainian 'Mothership' Linked to Sea Drone Attacks in Libya",
+      "he": "רוסיה צדה 'ספינת אם' אוקראינית הקשורה לתקיפות כטב״מים ימיים בלוב"
+     },
+     "s": {
+      "en": "Russian IL-38 aircraft are searching for a vessel suspected of launching sea drone strikes against interests in Benghazi.",
+      "he": "מטוסי IL-38 רוסיים מחפשים כלי שיט החשוד בשיגור כטב״מים ימיים נגד אינטרסים בבנגאזי."
+     },
+     "what": {
+      "en": "Reports indicate that Russia has deployed IL-38 maritime patrol aircraft to locate a Ukrainian 'mothership' operating off the coast of Libya. This vessel is allegedly responsible for launching sea drone attacks in the Benghazi region. The hunt is part of a broader Russian effort to secure its logistics and military presence in Eastern Libya.",
+      "he": "דיווחים מצביעים על כך שרוסיה פרסה מטוסי סיור ימי מסוג IL-38 כדי לאתר 'ספינת אם' אוקראינית הפועלת מול חופי לוב. כלי שיט זה אחראי לכאורה לשיגור תקיפות כטב״מים ימיים באזור בנגאזי. המצוד הוא חלק ממאמץ רוסי רחב יותר לאבטח את הלוגיסטיקה והנוכחות הצבאית שלה במזרח לוב."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "IL-38 Deployment",
+      "val": "N/A",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-12-01",
+      "en": "item: IL-38 Deployment · deal_date: 2026-11-28 · rep_date: 2026-12-01",
+      "he": "מערכת/פרויקט: IL-38 Deployment · תאריך: 2026-11-28 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Demonstrates the globalization of the Ukraine conflict and the use of asymmetric naval tactics in secondary theaters.",
+      "he": "מדגים את הגלובליזציה של הסכסוך באוקראינה ואת השימוש בטקטיקות ימיות אסימטריות בזירות משניות."
+     },
+     "israel": {
+      "en": "The use of commercial-style 'motherships' to launch long-range naval drones is a tactic Israel monitors closely for potential use by regional proxies.",
+      "he": "השימוש ב'ספינות אם' בעלות חזות אזרחית לשיגור כטב״מים ימיים לטווח רחוק הוא טקטיקה שישראל בוחנת מקרוב בשל פוטנציאל שימוש על ידי שלוחים אזוריים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
+      }
+     ],
+     "geo": {
+      "lat": 32.11,
+      "lng": 20.06,
+      "label_en": "Benghazi, Libya",
+      "label_he": "בנגאזי, לוב"
+     },
+     "systems": [
+      {
+       "name_en": "IL-38",
+       "name_he": "IL-38",
+       "manufacturer": "Ilyushin",
+       "country": "Russia",
+       "category_en": "Maritime Patrol Aircraft",
+       "category_he": "מטוס סיור ימי",
+       "specs_en": "Anti-submarine and maritime surveillance; Novella sensor suite.",
+       "specs_he": "לוחמה נגד צוללות וסיור ימי; חליפת חיישני Novella."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/IL38RussiaMothershipHunt-copy.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo via The War Zone",
+     "photo_credit_he": "תמונה דרך The War Zone",
+     "photo_caption_en": "A Russian IL-38 maritime patrol aircraft similar to those used in the search.",
+     "photo_caption_he": "מטוס סיור ימי רוסי מסוג IL-38 הדומה לאלו המשמשים בחיפושים.",
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukraine Orders Saab Giraffe 1X Radar Systems in USD 491M Deal",
+      "he": "אוקראינה מזמינה מערכות מכ״ם Saab Giraffe 1X בעסקה בשווי 491 מיליון דולר"
+     },
+     "s": {
+      "en": "Saab will deliver the lightweight 3D radars starting in 2027 to bolster Ukraine's air defense network.",
+      "he": "חברת Saab תספק את מכ״מי ה-3D הקלים החל משנת 2027 כדי לחזק את רשת ההגנה האווירית של אוקראינה."
+     },
+     "what": {
+      "en": "The Ukrainian Ministry of Defence has placed a EUR 450 million (USD 491 million) order with Saab for Giraffe 1X radar systems. These compact, high-performance radars are designed for short-range air defense and C-UAS missions, providing early warning against drones, missiles, and aircraft.",
+      "he": "משרד ההגנה האוקראיני ביצע הזמנה בשווי 450 מיליון אירו (491 מיליון דולר) מחברת Saab עבור מערכות מכ״ם Giraffe 1X. מכ״מים קומפקטיים אלו בעלי ביצועים גבוהים מיועדים להגנה אווירית לטווח קצר ומשימות C-UAS, ומספקים התרעה מוקדמת נגד כטב״מים, טילים וכלי טיס."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine",
+      "item": "Giraffe 1X Radar Systems",
+      "val": "USD 491M",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Saab · buyer: Ukraine · item: Giraffe 1X Radar Systems · val: USD 491M · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Giraffe 1X Radar Systems · היקף: USD 491M · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "The Giraffe 1X's mobility and ability to detect small, low-flying targets make it ideal for Ukraine's distributed air defense strategy.",
+      "he": "הניידות של ה-Giraffe 1X ויכולתו לזהות מטרות קטנות וטסות נמוך הופכות אותו לאידיאלי עבור אסטרטגיית ההגנה האווירית המבוזרת של אוקראינה."
+     },
+     "israel": {
+      "en": "Similar in role to ELTA's ELM-2106 tactical radars, which are also optimized for low-altitude threat detection.",
+      "he": "דומה בתפקידו למכ״מים הטקטיים ELM-2106 של אלתא, המותאמים גם הם לגילוי איומים בגובה נמוך."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/saab-ukraine-giraffe-1x/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Giraffe 1X",
+       "name_he": "Giraffe 1X",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "3D Search Radar",
+       "category_he": "מכ״ם חיפוש תלת-ממדי",
+       "specs_en": "X-band; range 75 km; weight <150 kg; C-UAS optimized.",
+       "specs_he": "פס X; טווח 75 ק״מ; משקל פחות מ-150 ק״ג; מותאם ל-C-UAS."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Saab",
+     "photo_credit_en": "Photo: Saab",
+     "photo_credit_he": "תמונה: Saab",
+     "photo_caption_en": "The Saab Giraffe 1X is a highly mobile radar system for short-range air defense.",
+     "photo_caption_he": "ה-Saab Giraffe 1X היא מערכת מכ״ם ניידת מאוד להגנה אווירית לטווח קצר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-02-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Nordic-Air-Defence-K200_02-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "The K200 autonomous drone interceptor features a sleek, high-speed aerodynamic design.",
+     "caption_he": "מיירט הכטב״ם האוטונומי K200 בעיצוב אווירודינמי המותאם למהירות גבוהה.",
+     "credit_en": "Photo: Nordic Air Defence via EDR Magazine",
+     "credit_he": "תמונה: Nordic Air Defence דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "higher speed, greater range, nordic air defence unveils its k200 autonomous drone interceptor",
+     "context_reason": "Article photo matched keywords: range, speed, unveils, interceptor",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-02-1400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Z-20-HIGH-SPEED-COMPOUND.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The new Z-20 variant features prominent wings for high-speed aerodynamic efficiency.",
+     "caption_he": "הגרסה החדשה של ה-Z-20 כוללת כנפיים בולטות ליעילות אווירודינמית במהירות גבוהה.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "high-speed compound version of china’s z-20 black hawk clone breaks cover",
+     "context_reason": "Article photo matched keywords: hawk, black, z-20, compound",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-02-1400/B1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-and-Navy-crew-aboard-E-6B-Mercury-directs-unarmed-Minuteman-III-silo-launch-in-Glory-Trip-257.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "An unarmed Minuteman III ICBM launches from Vandenberg Space Force Base.",
+     "caption_he": "שיגור טיל Minuteman III לא חמוש מבסיס ונדנברג.",
+     "credit_en": "Photo: U.S. Air Force",
+     "credit_he": "תמונה: חיל האוויר האמריקאי",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "a joint u.s. air force and navy crew aboard an e-6b mercury aircraft directed the launch of an unarmed minuteman iii intercontinental ballistic missile from a california silo on nov. 18, the air force said. the missile flew across the western test range in a test of the backup system for the land-based leg of the u.s. nuclear triad.",
+     "context_reason": "Article photo matched keywords: iii, unarmed, mercury, joint",
+     "dimensions": "1200x799",
+     "local_src": "img/2026-12-02-1400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2238613846.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Modern naval vessels require advanced radar arrays to track multiple high-speed threats simultaneously.",
+     "caption_he": "כלי שיט מודרניים דורשים מערכי מכ״ם מתקדמים למעקב אחר מספר איומים מהירים בו-זמנית.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "תמונה: Getty Images דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "how drones and hypersonic missiles are shaping naval radar design",
+     "context_reason": "Article photo matched keywords: naval, hypersonic, radar, one",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-02-1400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/IL38RussiaMothershipHunt-copy.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "A Russian IL-38 maritime patrol aircraft similar to those used in the search.",
+     "caption_he": "מטוס סיור ימי רוסי מסוג IL-38 הדומה לאלו המשמשים בחיפושים.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ukrainian mothership that launched benghazi sea drone attacks hunted by russia: report",
+     "context_reason": "Article photo matched keywords: mothership, sea, russia, ukrainian",
+     "dimensions": "1440x809",
+     "local_src": "img/2026-12-02-1400/D2.jpg"
+    }
+   }
+  },
   "2026-12-02-1300": {
    "date": "2026-12-02",
    "slot": "1300",
@@ -2889,7 +3326,7 @@
     {
      "id": "A2",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -2960,7 +3397,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1400"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Nordic Air Defence Unveils K200 Turbojet Drone Interceptor",
+        "he": "חשיפת ה-K200: מיירט כטב״ם סילוני אוטונומי מבית Nordic Air Defence"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-02-1400"
+      }
+     ]
     },
     {
      "id": "C2",
@@ -14252,7 +14703,7 @@
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -14325,9 +14776,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01-1600"
+      "2026-12-01-1600",
+      "2026-12-02-1400"
      ],
      "also": [
       {
@@ -14337,6 +14789,14 @@
        },
        "t": "The War Zone",
        "edition": "2026-12-01-1600"
+      },
+      {
+       "h": {
+        "en": "China Reveals High-Speed Compound Variant of Z-20 Helicopter",
+        "he": "סין חושפת גרסה משולבת מהירה של המסוק Z-20"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-1400"
       }
      ]
     },
