@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-2100",
+ "updated_at": "2026-12-02-2200",
  "dates": [
+  "2026-12-02-2200",
   "2026-12-02-2100",
   "2026-12-02-2000",
   "2026-12-02-1900",
@@ -328,6 +329,261 @@
   }
  ],
  "digests": {
+  "2026-12-02-2200": {
+   "date": "2026-12-02",
+   "slot": "2200",
+   "wstart": "2026-12-02T19:03:00Z",
+   "wend": "2026-12-02T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems demonstrates advanced counter-UAS and active protection capabilities in southern Israel.",
+      "Israel's MANTAK directorate announces a comprehensive redesign of future tank hulls and core technologies.",
+      "Ukraine reports the Sapsan ballistic missile is nearing the end of state trials."
+     ],
+     "he": [
+      "אלביט מערכות מדגימה יכולות מתקדמות להגנה מפני כטב״ם והגנה אקטיבית בדרום ישראל.",
+      "מנהלת המרכבה והרק״ם (מנת״ק) במשרד הביטחון מכריזה על תכנון מחדש של תצורת הטנק העתידי וטכנולוגיות הליבה.",
+      "אוקראינה מדווחת כי הטיל הבליסטי 'ספסאן' מתקרב לסיום ניסויי המדינה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה נגד כטב״ם",
+     "h": {
+      "en": "Elbit Systems Demonstrates New Counter-UAS Effectors and Ammunition",
+      "he": "אלביט מערכות מדגימה אפקטורים ותחמושת חדשים להגנה נגד כטב״ם"
+     },
+     "s": {
+      "en": "Elbit Systems conducted a live-fire demonstration of its latest counter-UAS and active protection systems in southern Israel. The event showcased new effectors designed to neutralize aerial threats.",
+      "he": "אלביט מערכות קיימה הדגמת אש חיה של מערכות ההגנה נגד כטב״ם והגנה אקטיבית החדישות ביותר שלה בדרום ישראל. האירוע הציג אפקטורים חדשים שנועדו לנטרל איומים אוויריים."
+     },
+     "what": {
+      "en": "In late November 2026, Elbit Systems demonstrated its counter-UAS and active protection systems (APS) capabilities at a range in southern Israel, with results reported on December 2. The demonstration focused on new ammunition and effector technologies designed to enhance the survivability of platforms against drone swarms and precision threats.",
+      "he": "בסוף נובמבר 2026, הדגימה אלביט מערכות את יכולות ההגנה נגד כטב״ם ומערכות הגנה אקטיבית (APS) בטווח בדרום ישראל, כאשר התוצאות דווחו ב-2 בדצמבר. ההדגמה התמקדה בטכנולוגיות תחמושת ואפקטורים חדשות שנועדו לשפר את שרידות הפלטפורמות מול נחילי כטב״ם ואיומים מדויקים."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "N/A",
+      "item": "Counter-UAS Effectors",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Elbit Systems · item: Counter-UAS Effectors · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Elbit Systems · מערכת/פרויקט: Counter-UAS Effectors · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The demonstration highlights Israel's continued focus on multi-layered defense against the growing proliferation of low-cost, high-impact drone threats.",
+      "he": "ההדגמה מדגישה את המיקוד המתמשך של ישראל בהגנה רב-שכבתית מפני התפוצה הגוברת של איומי כטב״ם בעלות נמוכה והשפעה גבוהה."
+     },
+     "israel": {
+      "en": "Developed and tested by Israeli defense giant Elbit Systems within Israel.",
+      "he": "פותח ונוסה על ידי ענקית הביטחון הישראלית אלביט מערכות בתוך ישראל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/elbit-systems-unveils-and-demonstrates-new-counter-uas-effectors-and-ammunition"
+      }
+     ],
+     "geo": {
+      "lat": 31.25,
+      "lng": 34.79,
+      "label_en": "Negev Desert, Israel",
+      "label_he": "נגב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "SkyBurst",
+       "name_he": "SkyBurst",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Counter-UAS Effector",
+       "category_he": "אפקטור הגנה נגד כטב״ם",
+       "specs_en": "Advanced kinetic/electronic effector for drone neutralization.",
+       "specs_he": "אפקטור קינטי/אלקטרוני מתקדם לנטרול כטב״מים."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/SkyBurst_02-300x161.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "SkyBurst system during demonstration.",
+     "photo_caption_he": "מערכת SkyBurst במהלך ההדגמה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Ballistic Missile",
+     "typeHe": "טיל בליסטי",
+     "h": {
+      "en": "Ukraine's Sapsan Ballistic Missile Nears Completion of State Trials",
+      "he": "הטיל הבליסטי 'ספסאן' של אוקראינה מתקרב לסיום ניסויי המדינה"
+     },
+     "s": {
+      "en": "Ukrainian military officials confirmed that the Sapsan ballistic missile is nearing the end of its testing phase. The system is expected to reach serial production by early 2027.",
+      "he": "גורמים צבאיים אוקראינים אישרו כי הטיל הבליסטי 'ספסאן' מתקרב לסיום שלב הניסויים שלו. המערכת צפויה להגיע לייצור סדרתי בתחילת 2027."
+     },
+     "what": {
+      "en": "On December 2, 2026, Ukrainian military sources reported that the Sapsan ballistic missile project is in its final stages of state trials. The missile is capable of reaching ranges up to 480 km, providing a significant long-range strike capability for the Ukrainian Armed Forces.",
+      "he": "ב-2 בדצמבר 2026, דיווחו מקורות צבאיים אוקראינים כי פרויקט הטיל הבליסטי 'ספסאן' נמצא בשלביו האחרונים של ניסויי המדינה. הטיל מסוגל להגיע לטווחים של עד 480 ק״מ, מה שמספק יכולת תקיפה ארוכת טווח משמעותית לכוחות המזוינים של אוקראינה."
+     },
+     "figs": {
+      "seller": "Ukraine",
+      "buyer": "N/A",
+      "item": "Sapsan Missile",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Ukraine · item: Sapsan Missile · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Ukraine · מערכת/פרויקט: Sapsan Missile · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The Sapsan provides Ukraine with a sovereign long-range strike capability, reducing reliance on foreign-supplied long-range munitions.",
+      "he": "ה'ספסאן' מספק לאוקראינה יכולת תקיפה ארוכת טווח ריבונית, ומפחית את התלות בתחמושת ארוכת טווח המסופקת על ידי מדינות זרות."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191081-sapsan-ballistic-missile-nears-end-of-trials-could-reach-480-km-ukrainian-military-says.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Sapsan",
+       "name_he": "ספסאן",
+       "manufacturer": "Ukrainian Industry",
+       "country": "Ukraine",
+       "category_en": "Ballistic Missile",
+       "category_he": "טיל בליסטי",
+       "specs_en": "Range up to 480 km.",
+       "specs_he": "טווח של עד 480 ק״מ."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796237004-762.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Sapsan missile system testing.",
+     "photo_caption_he": "ניסוי מערכת הטילים ספסאן.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of Sapsan serial production in 2027.",
+     "Track further developments in Israeli tank hull redesign.",
+     "Observe impact of drone strikes on diplomatic facilities in Kyiv.",
+     "Monitor Aselsan-ASMAR joint USV development progress."
+    ],
+    "he": [
+     "מעקב אחר התקדמות הייצור הסדרתי של ה'ספסאן' ב-2027.",
+     "מעקב אחר התפתחויות נוספות בתכנון מחדש של גוף הטנק הישראלי.",
+     "מעקב אחר השפעת תקיפות הכטב״ם על מתקנים דיפלומטיים בקייב.",
+     "מעקב אחר התקדמות הפיתוח של כלי שיט בלתי מאויש משותף של אסלסאן ו-ASMAR."
+    ]
+   },
+   "edition_key": "2026-12-02-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/SkyBurst_02-300x161.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "SkyBurst system during demonstration.",
+     "caption_he": "מערכת SkyBurst במהלך ההדגמה.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Cross-section diagram of the SkyBurst ammunition",
+     "context_reason": "The image provides a technical breakdown of the SkyBurst ammunition, which is the specific system mentioned in the article headline and summary.",
+     "dimensions": "300x161",
+     "local_src": "img/2026-12-02-2200/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Israel-Eithan-plus-unmanned_001.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Future armored vehicle concepts discussed at DefenseTech Week.",
+     "caption_he": "קונספטים של רק״ם עתידי שנדונו ב-DefenseTech Week.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "head of the israel mod’s merkava and armored vehicles directorate (mantak), brig. gen. shai amiel, at defensetech week: \"we have begun redesigning the tank of the future, from a hull that has not changed in 30 years to its core technologies\"",
+     "context_reason": "Article photo matched keywords: change, gen, merkava, shai",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-02-2200/D1.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796237004-762.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Sapsan missile system testing.",
+     "caption_he": "ניסוי מערכת הטילים ספסאן.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Ukrainian military official at a press briefing",
+     "context_reason": "The image shows a Ukrainian military official at a press conference, which is a standard and relevant way to illustrate news regarding official military announcements and defense program updates.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-02-2200/C1.jpg"
+    }
+   }
+  },
   "2026-12-02-2100": {
    "date": "2026-12-02",
    "slot": "2100",
@@ -1956,6 +2212,10 @@
      },
      "src": [
       {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/head-of-the-israel-mods-merkava-and-armored-vehicles-directorate-mantak-brig-gen-shai-amiel-at-defensetech-week-we-have-begun-redesigning-the-tank-of-the-future-from-a-hull-that-has"
+      },
+      {
        "t": "X / manniefabian",
        "u": "https://x.com/manniefabian/status/2128127646542213567"
       },
@@ -1991,7 +2251,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-2200"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Israel MOD's MANTAK Begins Comprehensive Tank Hull Redesign",
+        "he": "מנת״ק במשרד הביטחון מתחיל בתכנון מחדש של תצורת גוף הטנק"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-02-2200"
+      }
+     ]
     },
     {
      "id": "B2",
