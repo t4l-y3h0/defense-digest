@@ -3767,6 +3767,20 @@
        "specs_en": "seller: IAI · item: Radar Guard · deal_date: 2026-12-01 · rep_date: 2026-12-01",
        "specs_he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1130"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IAI Unveils Radar Guard to Protect Air Defense Radars",
+        "he": "התעשייה האווירית חשפה את מערכת Radar Guard להגנה על מכ״מי הגנה אווירית"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-02-1130"
+      }
      ]
     },
     {
@@ -4113,7 +4127,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1130"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukraine Strikes Russian Drone Command Posts and Depot",
+        "he": "אוקראינה תקפה עמדות פיקוד ומחסן כטב״מים רוסיים"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-02-1130"
+      }
+     ]
     },
     {
      "id": "D1",
@@ -8279,7 +8307,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1130"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "U.S. Navy Allocates USD 4 Billion for Nuclear Shipyard Rebuild",
+        "he": "הצי האמריקאי הקצה 4 מיליארד USD לבנייה מחדש של מספנות גרעיניות"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-02-1130"
+      }
+     ]
     }
    ],
    "runnotes": {
