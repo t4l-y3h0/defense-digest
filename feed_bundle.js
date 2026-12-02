@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1700",
+ "updated_at": "2026-12-02-1800",
  "dates": [
+  "2026-12-02-1800",
   "2026-12-02-1700",
   "2026-12-02-1600",
   "2026-12-02-1500",
@@ -324,6 +325,442 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-02-1800": {
+   "date": "2026-12-02",
+   "slot": "1800",
+   "wstart": "2026-12-02T15:03:00Z",
+   "wend": "2026-12-02T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems showcases multi-layered counter-UAS capabilities in Haifa, featuring Skyburst ammunition and Iron-Hawk interceptor drone technology.",
+      "Diehl Defence successfully tests key technologies for the upcoming FEANIX cruise missile during its inaugural flight campaign.",
+      "Germany's Mehler Systems moves to acquire U.S. body armor manufacturer Armor Express in a strategic transatlantic consolidation deal."
+     ],
+     "he": [
+      "אלביט מערכות מציגה יכולות הגנה רב-שבתיות נגד כטב״מים בחיפה, הכוללות תחמושת Skyburst ומיירט Iron-Hawk.",
+      "דיל דפנס (Diehl Defence) השלימה בהצלחה ניסויי טיסה של טכנולוגיות מרכזיות עבור טיל השיוט העתידי FEANIX.",
+      "חברת מֵהלר סיסטמס (Mehler Systems) הגרמנית פועלת לרכישת יצרנית מיגון הגוף האמריקאית Armor Express במסגרת עסקת מיזוג טราנס-אטלנטית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Cruise Missile",
+     "typeHe": "טיל שיוט",
+     "h": {
+      "en": "Diehl Defence Successfully Tests Key Technologies for FEANIX Cruise Missile",
+      "he": "דיל דפנס השלימה בהצלחה ניסויי טכנולוגיות מפתח עבור טיל השיוט FEANIX"
+     },
+     "s": {
+      "en": "German missile specialist Diehl Defence has successfully concluded its first flight test campaign for the future FEANIX cruise missile. The milestone validates all core technologies required for the next-generation weapon system.",
+      "he": "מומחית הטילים הגרמנית דיל דפנס (Diehl Defence) השלימה בהצלחה את קמפיין ניסויי הטיסה הראשון עבור טיל השיוט העתידי FEANIX. אבן הדרך מאמתת את כל טכנולוגיות הליבה הנדרשות למערכת הנשק מהדור הבא."
+     },
+     "what": {
+      "en": "Diehl Defence completed a series of flight tests in June 2026 using a technology testbed for the developing FEANIX cruise missile, officially announcing the milestone completion. The campaign successfully verified navigation, propulsion, and guidance technologies planned for the operational platform.",
+      "he": "דיל דפנס השלימה בספטמבר/יוני 2026 סדרת ניסיי טיסה באמצעות פלטפורמת ניסוי (Testbed) של טיל השיוט FEANIX בבדיקה שהוכרזה כהצלחה. הקמפיין אימת בהצלחה טכנולוגיות ניווט, הנעה והנחיה המתוכננות לפלטפורמה המבצעית."
+     },
+     "figs": {
+      "seller": "Diehl Defence",
+      "buyer": "Bundeswehr",
+      "item": "FEANIX Cruise Missile",
+      "val": "N/A",
+      "deal_date": "2026-06-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: Diehl Defence · buyer: Bundeswehr · item: FEANIX Cruise Missile · deal_date: 2026-06-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Diehl Defence · רוכש/מפעיל: Bundeswehr · מערכת/פרויקט: FEANIX Cruise Missile · תאריך: 2026-06-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The FEANIX program is critical to Germany's long-range precision strike capabilities, ensuring sovereign deep-strike options independent of non-European suppliers.",
+      "he": "תוכנית FEANIX קריטית ליכולות התקיפה המדויקת לטווח ארוך של גרמניה, ומבטיחה אפשרויות תקיפה עומק ריבוניות ללא תלות בספקים חוץ-אירופיים."
+     },
+     "israel": {
+      "en": "European defense programs like FEANIX increasingly look toward advanced sub-system architectures analogous to technologies proven in Israeli missile defense and precision guidance programs.",
+      "he": "תוכניות הגנה אירופיות דוגמת FEANIX בוחנות יותר ויותר ארכיטקטורות תת-מערכת מתקדמות הדומה לטכנולוגיות שהוכחו בתוכניות ההגנה וההנחיה המדויקת של ישראל."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/diehl-defence-hat-schluesseltechnologien-fuer-den-kuenftigen-marschflugkoerper-feanix-im-flug-getestet/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "FEANIX",
+       "name_he": "פיאניקס (FEANIX)",
+       "manufacturer": "Diehl Defence",
+       "country": "Germany",
+       "category_en": "Long-Range Cruise Missile",
+       "category_he": "טיל שיוט לטווח ארוך",
+       "specs_en": "Advanced precision strike guidance, low-observable airframe features.",
+       "specs_he": "הנחיית תקיפה מדויקת מתקדמת, מאפייני גוף חמקניים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Diehl_Defence_FEANIX_II.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt",
+     "photo_credit_he": "תמונה: הארטפונקט",
+     "photo_caption_en": "Diehl Defence FEANIX cruise missile testbed.",
+     "photo_caption_he": "פלטפורמת הניסוי של טיל השיוט FEANIX מבית דיל דפנס.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C-UAS",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Amentum Wins USD 84.5 Million Task Order for NORAD Attack Warning Computers",
+      "he": "אמנטום זוכה בחוזים בסך 84.5 מיליון דולר לתחזוקת מחשבי התרעת התקיפה של NORAD"
+     },
+     "s": {
+      "en": "Amentum has secured an 84.5 million USD sole-source task order to sustain and maintain the tactical warning and attack assessment computer systems at Cheyenne Mountain for NORAD.",
+      "he": "חברת אמנטום (Amentum) זכתה בחוזה יחיד בסך 84.5 מיליון דולר לתחזוקה והפעלה של מערכות המחשוב להתרעה טקטית והערכת התקפה בהר צ'יין עבור פיקוד ההגנה האווירית של צפון אמריקה (NORAD)."
+     },
+     "what": {
+      "en": "Under the sole-source task order announced on December 2, 2026, Amentum will continue supporting the NORAD Cheyenne Mountain Complex Integrated Tactical Warning/Attack Assessment and Space Support Contract through December 20, 2027.",
+      "he": "במסגרת חוזה ספק יחיד שהוכרז ב-2 בדצמבר 2026, אמנטום תמשיך לתמוך בחוזה ההתרעה המשלבת, הערכת התקפה ותמיכת חלל של קומפלקס הר צ'יין עבור NORAD עד ל-20 בדצמבר 2027."
+     },
+     "figs": {
+      "seller": "Amentum",
+      "buyer": "U.S. Air Force / NORAD",
+      "item": "ITW/AA Computer Maintenance",
+      "val": "USD 84.5M",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Amentum · buyer: U.S. Air Force / NORAD · item: ITW/AA Computer Maintenance · val: USD 84.5M · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Amentum · רוכש/מפעיל: U.S. Air Force / NORAD · מערכת/פרויקט: ITW/AA Computer Maintenance · היקף: USD 84.5M · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Ensuring continuous, hardened computational integrity for North American aerospace and missile defense warning infrastructure is critical amid escalating global strategic threats.",
+      "he": "הבטחת שלמות חישובית רציפה וממוגנת עבור תשתית ההתרעה להגנה אווירית וטילים של צפון אמריקה חיונית לנוכח איומים אסטרטגיים גלובליים מתגברים."
+     },
+     "israel": {
+      "en": "Advanced ballistic missile early warning architectures share similar high-availability computing challenges faced by Israeli air defense command and control systems.",
+      "he": "ארכיטקטורות התרעה מוקדמת מפני טילים בליסטיים חולקות אתגרי מחשוב בעלי זמינות גבוהה הדומים לאלו הניצבים בפני מערכות השליטה והבקרה של ההגנה האווירית בישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/company-behind-norads-attack-warning-computers-gets-84-5-million/"
+      }
+     ],
+     "geo": {
+      "lat": 38.744,
+      "lng": -104.846,
+      "label_en": "Cheyenne Mountain, Colorado, USA",
+      "label_he": "הר צ'יין, קולורדו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "ITW/AA System",
+       "name_en_he": "מערכת ITW/AA",
+       "manufacturer": "Amentum",
+       "country": "USA",
+       "category_en": "Missile Attack Warning Command System",
+       "category_he": "מערכת פיקוד להתרעת מתקפת טילים",
+       "specs_en": "Real-time threat assessment, NORAD Cheyenne Mountain underground processing nodes.",
+       "specs_he": "הערכת איומים בזמן אמת, מוקדי עיבוד תת-קרקעיים בהר צ'יין."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3838.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "NORAD Cheyenne Mountain facility infrastructure.",
+     "photo_caption_en_he": "תשתית מתקן הר צ'יין של NORAD.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strategic Space",
+     "typeHe": "חלל אסטרטגי",
+     "h": {
+      "en": "Pentagon Plans Secure Space Campus at Al Udeid Air Base in Qatar",
+      "he": "הפנטגון מתכנן קמפוס חלל מאובטח בבסיס האווירי אל-אודีย์ בקטר"
+     },
+     "s": {
+      "en": "The U.S. Army Corps of Engineers has solicited design firms for a secure Space Campus at Al Udeid Air Base under a contract worth up to 150 million USD.",
+      "he": "חיל הנדסה של צבא ארה״ב פרסם מכרז לתכנון קמפוס חלל מאובטח בבסיס האווירי אל-אודีย์ בקטר בהיקף של עד 150 מיליון דולר."
+     },
+     "what": {
+      "en": "The Middle East District of the U.S. Army Corps of Engineers issued a solicitation on December 1, 2026, for a secure space operations facility to expand American military space command infrastructure in the region.",
+      "he": "המחוז המזרח-תיכוני של חיל ההנדסה של צבא ארה״ב פרסם ב-1 בדצמבר 2026 פנייה להצעות להקמת מתקן מבצעי חלל מאובטח במטרה להרחיב את תשתית פיקוד החלל הצבאי האמריקאי באזור."
+     },
+     "figs": {
+      "seller": "Various Contractors",
+      "buyer": "U.S. CENTCOM / Air Force",
+      "item": "Al Udeid Space Campus",
+      "val": "USD 150M",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: Various Contractors · buyer: U.S. CENTCOM / Air Force · item: Al Udeid Space Campus · val: USD 150M · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Various Contractors · רוכש/מפעיל: U.S. CENTCOM / Air Force · מערכת/פרויקט: Al Udeid Space Campus · היקף: USD 150M · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Enhancing theater-level space resilience and satellite communications integration is vital for distributed U.S. operations across the Middle East.",
+      "he": "שיפור חוסן החלל ברמת הזירה והאינטגרציה של תקשורת הלוויינים חיוני עבור פעילות ארה״ב המבוזרת ברחבי המזרח התיכון."
+     },
+     "israel": {
+      "en": "Regional space domain awareness architectures and communication relays are increasingly coordinated among U.S. and Middle Eastern allies.",
+      "he": "ארכיטקטורות מודעות לחלל האזורי וממסרי תקשורת מתואמים יותר ויותר בין ארה״ב ובעלות בריתה במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/pentagon-plans-secure-space-campus-at-al-udeid-air-base-in-qatar/"
+      }
+     ],
+     "geo": {
+      "lat": 25.118,
+      "lng": 51.315,
+      "label_en": "Al Udeid Air Base, Qatar",
+      "label_he": "בסיס האווירי אל-אודีย์, קטר"
+     },
+     "systems": [
+      {
+       "name_en": "U.S. Space Domain Awareness Network",
+       "name_he": "רשת מודעות החלל האמריקאית",
+       "manufacturer": "U.S. Department of Defense",
+       "country": "USA",
+       "category_en": "Military Space Infrastructure",
+       "category_he": "תשתית חלל צבאית",
+       "specs_en": "Secure satellite telemetry, command and control nodes.",
+       "specs_en_he": "טלמטריה מאובטחת של לוויינים, צמתים פיקוד ושליטה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_204.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Al Udeid Air Base conceptual infrastructure expansion.",
+     "photo_caption_he": "הרחבת התשתית המושגית בבסיס האווירי אל-אודีย์.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 9 full items, 3 briefly noted.",
+     "Country focus: Germany (A2, B2, B3, D2), USA (A3, A4, C1, C2, C3), Turkey (D1), Australia (B1), Sweden (D3), Israel (A1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 9 פריטים מלאים, 3 בקצרה.",
+     "מיקוד מדינות: גרמניה (A2, B2, B3, D2), ארה״ב (A3, A4, C1, C2, C3), טורקיה (D1), אוסטרליה (B1), שוודיה (D3), ישראל (A1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor European SAFEnancing round approvals for Romania and Lithuania defense procurements.",
+     "Track developments in Aselsan and ASMAR's joint USV program deployment in Latin American trials.",
+     "Observe Elbit Systems' continued international demonstrations of Skyburst and Iron-Hawk counter-UAS suites.",
+     "Follow U.S. Navy integration of the 500th AGM-158C LRASM onto Strike Eagle platforms."
+    ],
+    "he": [
+     "עקוב אחר אישורי מסלולי המימון האירופיים SAFE עבור רכש הביטחון של רומניה וליטא.",
+     "עקוב אחר התפתחויות בפריסת כלי השיט הבלתי מאויש המשותף של אסלסאן ו-ASMAR בניסויים באמריקה הלטינית.",
+     "הששקיף על המשך ההדגמות הבינלאומיות של אלביט מערכות למערכות ההגנה נגד כטב״מים Skyburst ו-Iron-Hawk.",
+     "עקוב אחר אינטגרציית טיל ה-LRASM ה-500 של הצי האמריקאי על פלטפורמות סטרייק איגל."
+    ]
+   },
+   "edition_key": "2026-12-02-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Elbit-Systems-zeigt-mehrschichtige-Drohnenabwehr-mit-neuer-Skyburst-Munition-und-Iron-Hawk-Abfangdrohne_Bilder_Elbit-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Elbit Systems counter-UAS demonstration in Haifa.",
+     "caption_he": "הדגמת מערכות הגנה נגד כטב״מים של אלביט מערכות בחיפה.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: הארטפונקט",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "der israelische rüstungskonzern elbit systems hat ein mehrschichtiges systemkonzept zur abwehr unbemannter luftfahrzeuge entwickelt. am 30. november 2026 demonstrierte das unternehmen in haifa verschiedene lösungen zur drohnenabwehr (counter-uas).",
+     "context_reason": "Article photo matched keywords: haifa, elbit, iron-hawk, counter-uas",
+     "dimensions": "1600x1033",
+     "local_src": "img/2026-12-02-1800/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Diehl_Defence_FEANIX_II.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Diehl Defence FEANIX cruise missile testbed.",
+     "caption_he": "פלטפורמת הניסוי של טיל השיוט FEANIX מבית דיל דפנס.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: הארטפונקט",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "der deutsche lenkwaffenspezialist diehl defence hat im juni die erste flugtestkampagne mit einem sogenannten testbed seines in entwicklung befindlichen marschflugkörpers feanix erfolgreich abgeschlossen und damit einen wichtigen projektmeilenstein erreicht.",
+     "context_reason": "Article photo matched keywords: test, diehl, feanix",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-02-1800/A2.jpg"
+    },
+    "A3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3838.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "NORAD Cheyenne Mountain facility infrastructure.",
+     "caption_he": "אמנטום זוכה בחוזים בסך 84.5 מיליון דולר לתחזוקת מחשבי התרעת התקיפה של NORAD",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "company behind norad's attack warning computers gets $84.5 million",
+     "context_reason": "Article photo matched keywords: warning, million, computers, attack",
+     "dimensions": "1400x932",
+     "local_src": "img/2026-12-02-1800/A3.jpg"
+    },
+    "A4": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_204.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Al Udeid Air Base conceptual infrastructure expansion.",
+     "caption_he": "הרחבת התשתית המושגית בבסיס האווירי אל-אודีย์.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "pentagon plans secure space campus at al udeid air base in qatar",
+     "context_reason": "Article photo matched keywords: campus, plans, udeid, air",
+     "dimensions": "1400x890",
+     "local_src": "img/2026-12-02-1800/A4.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-one-of-Australias-most-complex-upgrade-programs-is-complete-as-Wedgetail-fleet-reaches-FOC.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "RAAF E-7A Wedgetail aircraft.",
+     "caption_he": "מטוס E-7A Wedgetail של חיל האוויר האוסטרלי.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: דיפנס אינדסטרי אירופ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "australia has finished upgrading all six of its e-7a wedgetail surveillance aircraft, a job that took more than 11 years and had to be done while the planes kept flying operational missions. the project air5077 phase 5a upgrades have now reached final operating capability (foc), the royal australian air force (raaf) and boeing said.",
+     "context_reason": "Article photo matched keywords: capability, e-7a, the, raaf",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-02-1800/B1.jpg"
+    },
+    "B3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3827.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "POLARIS VESTA spaceplane concept.",
+     "caption_he": "קונספט מטוס החלל VESTA מבית POLARIS.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "german spaceplane startup readies vesta for first flight",
+     "context_reason": "Article photo matched keywords: vesta, startup, for, german",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-02-1800/B3.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/93852291-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "AGM-158C LRASM missile integration.",
+     "caption_he": "אינטגרציית טיל ה-AGM-158C LRASM.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: נאוול ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. stealthy anti-ship missile program delivers 500th lrasm",
+     "context_reason": "Article photo matched keywords: missile, anti-ship, deliver, lrasm",
+     "dimensions": "1600x948",
+     "local_src": "img/2026-12-02-1800/C1.jpg"
+    },
+    "C3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3830.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Low Earth orbit satellite and weapons tracking concept.",
+     "caption_he": "קונספט מעקב אחר לוויינים ונשק במסלול כדור הארץ נמוך.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. official confirms china tested a weapon in orbit",
+     "context_reason": "Article photo matched keywords: china, test, tested, weapon",
+     "dimensions": "1400x918",
+     "local_src": "img/2026-12-02-1800/C3.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Aselsan and ASMAR signing ceremony at EXPONAVAL 2026.",
+     "caption_he": "טקס החתימה של אסלסאן ו-ASMAR בתערוכת EXPONAVAL 2026.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: נאוול ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "aselsan and chilean shipbuilder asmar venture into unmanned systems",
+     "context_reason": "Article photo matched keywords: chilean, exponaval, shipbuilder, aselsan",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-02-1800/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg.webp",
+     "outlet": "Naval News",
+     "caption_en": "Rheinmetall MEC 80 uncrewed arsenal ship concept.",
+     "caption_he": "קונספט אוניית הארסנל הבלתי מאוישת MEC 80 של רייןמטאל.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: נאוול ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "rheinmetall unveils semi-autonomous ‘mec 80’ arsenal ship with 32 vls cells",
+     "context_reason": "Article photo matched keywords: gmf, launch, ship, unveils",
+     "dimensions": "1498x820",
+     "local_src": "img/2026-12-02-1800/D2.jpg"
+    }
+   }
+  },
   "2026-12-02-1700": {
    "date": "2026-12-02",
    "slot": "1700",
@@ -4065,9 +4502,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-0300"
+      "2026-12-02-0300",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -4077,6 +4515,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-0300"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy and Lockheed Martin Deliver 500th AGM-158C LRASM Anti-Ship Missile",
+        "he": "הצי האמריקאי ולוקהיד מרטין מוסרים את טיל השיוט 500 מסוג AGM-158C LRASM נגד ספינות"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -4496,7 +4942,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1800"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Saab Completes Acquisition of U.S. Maritime Autonomy Specialist Mythos AI",
+        "he": "סאב השלימה את רכישת מומחית האוטונומיה הימית האמריקאית Mythos AI"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-02-1800"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -5273,6 +5733,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
       },
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-official-confirms-china-tested-a-weapon-in-orbit/"
+      },
+      {
        "t": "Clash Report (Reuters summary)",
        "u": "https://clashreport.com/defense/articles/china-space-weapon-test-orbit-g5ceicfb9y"
       },
@@ -5313,9 +5777,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "גוף מבצע: סין (PLA) / תגובת הפנטגון והבית הלבן. מערכת: נשק חלל קינטי מסלולי נגד לוויינים שהוצב ב-LEO חודשים מראש. גובה: מאות ק״מ. מועד ניסוי: סוף אוקטובר ‏2026 (ללא שדה פסולת מסוכן). תאריך חשיפה: ‪2026-12-01‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-0500"
+      "2026-12-02-0500",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -5325,6 +5790,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-02-0500"
+      },
+      {
+       "h": {
+        "en": "U.S. Officials Confirm China Conducted Orbit Weapon Test in Late October",
+        "he": "בכירים אמריקאים מאשרים כי סין ערכה ניסוי בנשק במסלול כדור הארץ בסוף אוקטובר"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -5545,9 +6018,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "מכ״ם Hensoldt TRML-4D AESA ומיירט מונחה הדמאה תרמית (IIR) בעל ניהוג וקטורי; טווח SLM עד 40 ק״מ וגובה 20 ק״מ (SLX עד 80 ק״מ)."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01-2100"
+      "2026-12-01-2100",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -5557,6 +6031,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-01-2100"
+      },
+      {
+       "h": {
+        "en": "German Startup POLARIS Spaceplanes Prepares VESTA Prototype for First Flight",
+        "he": "הסטארט-אפ הגרמני POLARIS Spaceplanes נערך לטיסת בכורה של אבות-טיפוס VESTA"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -6379,10 +6861,11 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "יצרן/ספק: Aselsan / ASMAR · מערכת/פרויקט: KAUX USV · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-2000",
-      "2026-12-01-evening"
+      "2026-12-01-evening",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -6392,6 +6875,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-01-evening"
+      },
+      {
+       "h": {
+        "en": "Turkey's Aselsan and Chilean Shipbuilder ASMAR Unveil Joint Unmanned Surface Vessel",
+        "he": "אסלסאן הטורקית ומספנת ASMAR הצ'יליאנית חושפות כלי שיט בלתי מאויש שפותח במשותף"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-02-1800"
       }
      ]
     }
@@ -10733,6 +11224,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/northrop-grumman-says-sentinel-icbm-cleared-for-2027-flight-tests-as-u-s-overhauls-land-based-nuclear-deterrent/"
+      },
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/amentum-us-airforce-icbm/"
       }
      ],
      "geo": {
@@ -10763,9 +11258,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -10775,6 +11271,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "U.S. Dept. of War",
        "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "U.S. Air Force Awards Amentum USD 5.24 Billion ICBM Systems Engineering Contract",
+        "he": "חיל האוויר האמריקאי מעניק לאמנטום חוזה מערכות הנדסה לטילים בין-יבשתיים בהיקף של 5.24 מיליארד דולר"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -11114,11 +11618,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01",
       "2026-12-02-0200",
-      "2026-12-02-0600"
+      "2026-12-02-0600",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -11144,6 +11649,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Breaking Defense",
        "edition": "2026-12-02-0600"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems Demonstrates Multi-Layered Counter-UAS Architecture with Skyburst and Iron-Hawk",
+        "he": "אלביט מערכות מציגה ארכיטקטורת הגנה רב-שבתית נגד כטב״מים עם Skyburst ו-Iron-Hawk"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -17814,6 +18327,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.airforce-technology.com/news/australia-e-71-wedgetail-upgrade/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/boeing-says-one-of-australias-most-complex-upgrade-programs-is-complete-as-wedgetail-fleet-reaches-foc/"
+      },
+      {
        "t": "Asian Military Review",
        "u": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/"
       }
@@ -17846,12 +18363,13 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-01-0900",
       "2026-12-01",
       "2026-12-01-2200",
-      "2026-12-01-2300"
+      "2026-12-01-2300",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -19311,7 +19829,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 11,
+     "merged_count": 12,
      "merged_from": [
       "2026-11-30-1800",
       "2026-11-30-2000",
@@ -19322,7 +19840,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-01-2200",
       "2026-12-01-2000",
       "2026-12-02-0800",
-      "2026-12-02-0900"
+      "2026-12-02-0900",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -20707,13 +21226,14 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg",
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-01-0200",
       "2026-12-01-0700",
       "2026-12-01-1200",
       "2026-12-01",
-      "2026-12-02-0200"
+      "2026-12-02-0200",
+      "2026-12-02-1800"
      ],
      "also": [
       {
