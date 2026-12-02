@@ -325,23 +325,100 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-02-1800": {
    "date": "2026-12-02",
    "slot": "1800",
-   "wstart": "2026-12-01T23:05:00Z",
-   "wend": "2026-12-02T13:05:00Z",
+   "wstart": "2026-12-02T12:02:00Z",
+   "wend": "2026-12-02T13:11:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "IAI unveils Radar Guard to protect critical air defense assets.",
-      "US Army tests Project FlyTrap for mobile counter-drone operations.",
-      "Sikorsky secures USD 1.8 billion contract for US Coast Guard MH-60R/CG helicopters."
+      "IDF Chief of Staff announces expansion of Space Division and new AI/Unmanned systems branch.",
+      "IAI unveils Radar Guard system for multi-layered protection of air defense radars.",
+      "US Army tests Project FlyTrap for mobile counter-drone operations on NATO's eastern flank."
      ],
      "he": [
-      "התעשייה האווירית חושפת את Radar Guard להגנה על נכסי הגנה אווירית קריטיים.",
-      "צבא ארה״ב בוחן את פרויקט FlyTrap לפעולות נגד כטב״ם ניידות.",
-      "סיקורסקי זוכה בחוזה של 1.8 מיליארד דולר עבור מסוקי MH-60R/CG של משמר החופים האמריקני."
+      "הרמטכ״ל הודיע על הרחבת מערך החלל והקמת זרוע חדשה למערכות בלתי מאוישות ובינה מלאכותית.",
+      "התעשייה האווירית חשפה את מערכת Radar Guard להגנה רב-שכבתית על מכ״מי הגנה אווירית.",
+      "צבא ארה״ב בוחן את פרויקט FlyTrap להפעלת מערכות נגד כטב״ם ניידות באגף המזרחי של נאט״ו."
      ]
     }
    },
    "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Military Organization",
+     "typeHe": "ארגון צבאי",
+     "h": {
+      "en": "IDF Chief of Staff Announces New Space Division and AI/Unmanned Branch",
+      "he": "הרמטכ״ל הודיע על הקמת מערך חלל וזרוע חדשה לבינה מלאכותית וכטב״מים"
+     },
+     "s": {
+      "en": "IDF Chief of Staff Lt. Gen. Eyal Zamir announced plans to expand the military's Space Division and establish a dedicated branch for unmanned systems and AI. These moves aim to modernize the IDF's operational capabilities.",
+      "he": "הרמטכ״ל רב-אלוף אייל זמיר הודיע על תוכניות להרחיב את מערך החלל של צה״ל ולהקים זרוע ייעודית למערכות בלתי מאוישות ובינה מלאכותית. מהלכים אלו נועדו למודרניזציה של היכולות המבצעיות של צה״ל."
+     },
+     "what": {
+      "en": "Speaking at DefenseTech Week, Zamir emphasized the need for a top-level unit to manage space operations and a separate branch to integrate AI and autonomous systems into the military's core structure.",
+      "he": "בנאומו בשבוע ה-DefenseTech, הדגיש זמיר את הצורך ביחידה ברמה גבוהה לניהול פעולות בחלל ובזרוע נפרדת לשילוב בינה מלאכותית ומערכות אוטונומיות במבנה הליבה של הצבא."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "IDF Restructuring",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "item: IDF Restructuring · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "מערכת/פרויקט: IDF Restructuring · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This restructuring reflects the global shift toward space-based intelligence and the increasing reliance on autonomous systems in modern warfare.",
+      "he": "ארגון מחדש זה משקף את המעבר העולמי לעבר מודיעין מבוסס חלל וההסתמכות הגוברת על מערכות אוטונומיות בלוחמה מודרנית."
+     },
+     "israel": {
+      "en": "The announcement marks a significant shift in IDF organizational doctrine to address future multi-domain threats.",
+      "he": "ההודעה מסמנת שינוי משמעותי בדוקטרינה הארגונית של צה״ל כדי להתמודד עם איומים רב-זירתיים עתידיים."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian (X)",
+       "u": "https://x.com/manniefabian/status/2128114130263367787"
+      }
+     ],
+     "geo": {
+      "lat": 32.08,
+      "lng": 34.78,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__b1",
+       "name_en": "IDF Restructuring",
+       "name_he": "IDF Restructuring (ארגון צבאי)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: IDF Restructuring · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "מערכת/פרויקט: IDF Restructuring · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYiUdShWQAEkHAD.jpg",
+     "photo_outlet": "Mannie Fabian (X)",
+     "photo_credit_en": "Photo: Mannie Fabian via X",
+     "photo_credit_he": "תמונה: מני פביאן דרך X",
+     "photo_caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir at DefenseTech Week.",
+     "photo_caption_he": "הרמטכ״ל רב-אלוף אייל זמיר בשבוע ה-DefenseTech.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
     {
      "id": "A2",
      "domain": "air",
@@ -351,19 +428,19 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "country": "US",
      "countryHe": "ארה״ב",
-     "type": "C-UAS",
-     "typeHe": "הגנה נגד כטב״ם",
+     "type": "Counter-Drone",
+     "typeHe": "נגד כטב״ם",
      "h": {
-      "en": "US Army Tests Project FlyTrap for Mobile C-UAS",
-      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב״מים"
+      "en": "US Army Tests Project FlyTrap for Mobile Counter-Drone Operations",
+      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap להפעלת מערכות נגד כטב״ם ניידות"
      },
      "s": {
-      "en": "The US Army is testing Project FlyTrap to transition counter-drone capabilities from fixed sites to mobile combat units. This initiative aims to provide frontline protection against drone threats in Europe.",
-      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap כדי להעביר יכולות נגד כטב״מים מאתרים נייחים ליחידות קרביות ניידות. יוזמה זו נועדה לספק הגנה בקו החזית מפני איומי כטב״מים באירופה."
+      "en": "The US Army is testing Project FlyTrap on NATO's eastern flank to move counter-drone systems from fixed sites to mobile combat units. This initiative aims to provide better protection for troops on the move.",
+      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap באגף המזרחי של נאט״ו כדי להעביר מערכות נגד כטב״ם מאתרים קבועים ליחידות קרביות ניידות. יוזמה זו נועדה לספק הגנה טובה יותר לכוחות בתנועה."
      },
      "what": {
-      "en": "Project FlyTrap integrates sensors and effectors onto mobile platforms, allowing them to move alongside maneuver forces.",
-      "he": "פרויקט FlyTrap משלב חיישנים ואמצעי השמדה על פלטפורמות ניידות, המאפשרים להם לנוע לצד כוחות תמרון."
+      "en": "Project FlyTrap integrates sensors and effectors onto mobile platforms, allowing combat units to detect and neutralize drone threats in real-time during maneuvers.",
+      "he": "פרויקט FlyTrap משלב חיישנים ואמצעי השפעה על פלטפורמות ניידות, מה שמאפשר ליחידות קרביות לזהות ולנטרל איומי כטב״ם בזמן אמת במהלך תמרונים."
      },
      "figs": {
       "seller": "N/A",
@@ -376,8 +453,8 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "רוכש/מפעיל: US Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Mobile C-UAS is critical for modern maneuver warfare where drone threats are ubiquitous.",
-      "he": "הגנה ניידת נגד כטב״מים היא קריטית ללוחמת תמרון מודרנית שבה איומי כטב״מים נמצאים בכל מקום."
+      "en": "The proliferation of low-cost drones in modern conflicts necessitates mobile, responsive air defense capabilities for ground forces.",
+      "he": "התפוצה של כטב״מים זולים בסכסוכים מודרניים מחייבת יכולות הגנה אווירית ניידות ומגיבות עבור כוחות קרקעיים."
      },
      "israel": {
       "en": "N/A",
@@ -390,16 +467,16 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "geo": {
-      "lat": 52.35,
-      "lng": 13.38,
-      "label_en": "Eastern Europe",
-      "label_he": "מזרח אירופה"
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Poland (NATO Eastern Flank)",
+      "label_he": "פולין (האגף המזרחי של נאט״ו)"
      },
      "systems": [
       {
        "id": "sys-2026-12-02-1800__a2",
        "name_en": "Project FlyTrap",
-       "name_he": "Project FlyTrap (הגנה נגד כטב״ם)",
+       "name_he": "Project FlyTrap (נגד כטב״ם)",
        "manufacturer": "US",
        "country": "US",
        "category_en": "Air & Missile Defense System",
@@ -412,114 +489,35 @@ window.DEFENSE_BRIEF_FEED = {
      "photo_outlet": "Defence Industry Europe",
      "photo_credit_en": "Photo: Defence Industry Europe",
      "photo_credit_he": "תמונה: Defence Industry Europe",
-     "photo_caption_en": "Project FlyTrap testing.",
-     "photo_caption_he": "ניסויי פרויקט FlyTrap.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D3",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "UGV",
-     "typeHe": "רכב קרקעי בלתי מאויש",
-     "h": {
-      "en": "Ukraine Clears Triton Amphibious UGV for Frontline Use",
-      "he": "אוקראינה מאשרת את ה-Triton UGV האמפיבי לשימוש בחזית"
-     },
-     "s": {
-      "en": "Ukraine has cleared the Triton amphibious unmanned ground vehicle for frontline use, capable of crossing water and carrying 200kg of cargo.",
-      "he": "אוקראינה אישרה את הרכב הקרקעי הבלתי מאויש האמפיבי Triton לשימוש בחזית, המסוגל לחצות מים ולשאת 200 ק״ג מטען."
-     },
-     "what": {
-      "en": "The UGV can drive into rivers and climb out, providing logistical support in difficult terrain.",
-      "he": "ה-UGV יכול להיכנס לנהרות ולצאת מהם, ובכך לספק תמיכה לוגיסטית בשטח קשה."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "Ukraine",
-      "item": "Triton UGV",
-      "val": "N/A",
-      "deal_date": "2026-12-01",
-      "rep_date": "2026-12-02",
-      "en": "buyer: Ukraine · item: Triton UGV · deal_date: 2026-12-01 · rep_date: 2026-12-02",
-      "he": "רוכש/מפעיל: Ukraine · מערכת/פרויקט: Triton UGV · תאריך: 2026-12-01 · דיווח: 2026-12-02"
-     },
-     "why": {
-      "en": "Amphibious logistics are critical for operations in Ukraine's river-heavy terrain.",
-      "he": "לוגיסטיקה אמפיבית היא קריטית לפעולות בשטח רווי הנהרות של אוקראינה."
-     },
-     "israel": {
-      "en": "N/A",
-      "he": "לא רלוונטי"
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/"
-      }
-     ],
-     "geo": {
-      "lat": 50.45,
-      "lng": 30.52,
-      "label_en": "Kyiv, Ukraine",
-      "label_he": "קייב, אוקראינה"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-02-1800__d3",
-       "name_en": "Triton UGV",
-       "name_he": "Triton UGV (רכב קרקעי בלתי מאויש)",
-       "manufacturer": "UA",
-       "country": "UA",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "buyer: Ukraine · item: Triton UGV · deal_date: 2026-12-01 · rep_date: 2026-12-02",
-       "specs_he": "רוכש/מפעיל: Ukraine · מערכת/פרויקט: Triton UGV · תאריך: 2026-12-01 · דיווח: 2026-12-02"
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Defence Blog",
-     "photo_credit_he": "תמונה: Defence Blog",
-     "photo_caption_en": "Triton UGV.",
-     "photo_caption_he": "Triton UGV.",
+     "photo_caption_en": "US Army counter-drone testing.",
+     "photo_caption_he": "ניסויי צבא ארה״ב נגד כטב״מים.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      }
     }
    ],
-   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string ״״ and our verified photo extractor will fetch the exact real image from `src`.",
    "runnotes": {
     "en": [
-     "Reader profile applied: 7 full items, 3 briefly noted.",
-     "Country focus: Germany B3, UAE (EDGE Group mentioned in source list), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
     ],
     "he": [
-     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
-     "מיקוד מדינות: גרמניה B3, איחוד האמירויות (EDGE Group מוזכר ברשימת המקורות), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
     ]
    },
    "watch": {
     "en": [
-     "Monitor developments in the Red Sea island airfield destruction.",
-     "Track the progress of the US Army's NGC simulation environment.",
-     "Observe the impact of the UK's new Homeland Joint Command.",
-     "Watch for further Russian military satellite reporting changes."
+     "Monitor progress of IDF Space Division expansion.",
+     "Track deployment of Project FlyTrap in Europe.",
+     "Follow developments in Radar Guard export potential."
     ],
     "he": [
-     "עקוב אחר התפתחויות בהשמדת שדה התעופה באי בים האדום.",
-     "עקוב אחר התקדמות סביבת הסימולציה NGC של צבא ארה״ב.",
-     "עקוב אחר ההשפעה של פיקוד המולדת המשותף החדש של בריטניה.",
-     "עקוב אחר שינויים נוספים בדיווחי לוויינים צבאיים רוסיים."
+     "מעקב אחר התקדמות הרחבת מערך החלל של צה״ל.",
+     "מעקב אחר פריסת פרויקט FlyTrap באירופה.",
+     "מעקב אחר התפתחויות בפוטנציאל הייצוא של Radar Guard."
     ]
    },
    "edition_key": "2026-12-02-1800",
@@ -541,146 +539,41 @@ window.DEFENSE_BRIEF_FEED = {
      "credit_he": "תמונה: EDR Magazine",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "Conceptual illustration of an air defense radar system protected by a multi-layered sensor network",
-     "context_reason": "The image directly illustrates the concept of the Radar Guard system described in the article, showing a radar unit protected by a networked sensor array and neutralizing incoming threats.",
+     "context_confidence": 100,
+     "context_visual": "Conceptual illustration of an air defense radar protection system",
+     "context_reason": "The image depicts a radar system protected by a multi-layered defense network, which directly illustrates the Radar Guard system described in the article.",
      "dimensions": "1024x683",
      "local_src": "img/2026-12-02-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYiUdShWQAEkHAD.jpg",
+     "outlet": "Mannie Fabian (X)",
+     "caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir at DefenseTech Week.",
+     "caption_he": "הרמטכ״ל רב-אלוף אייל זמיר בשבוע ה-DefenseTech.",
+     "credit_en": "Photo: Mannie Fabian via X",
+     "credit_he": "תמונה: מני פביאן דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IDF Chief of Staff Eyal Zamir speaking at a defense technology conference",
+     "context_reason": "The image shows the official mentioned in the headline speaking at a relevant defense technology event, which directly supports the context of the announcement.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-02-1800/B1.jpg"
     },
     "A2": {
      "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
      "outlet": "Defence Industry Europe",
-     "caption_en": "Project FlyTrap testing.",
-     "caption_he": "ניסויי פרויקט FlyTrap.",
+     "caption_en": "US Army counter-drone testing.",
+     "caption_he": "ניסויי צבא ארה״ב נגד כטב״מים.",
      "credit_en": "Photo: Defence Industry Europe",
      "credit_he": "תמונה: Defence Industry Europe",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
      "context_confidence": 95,
-     "context_visual": "US Army Stryker vehicle firing during a field exercise",
-     "context_reason": "The image depicts a US Army combat vehicle in a field environment, which directly illustrates the context of mobile counter-drone testing and frontline operations mentioned in the article.",
+     "context_visual": "US Army Stryker vehicle conducting a live-fire exercise",
+     "context_reason": "The image depicts a US Army Stryker vehicle, which is consistent with the equipment used by the 2nd Cavalry Regiment mentioned in the article, illustrating the mobile nature of the counter-drone testi",
      "dimensions": "1200x800",
      "local_src": "img/2026-12-02-1800/A2.jpg"
-    },
-    "B1": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MH-60R-CG_Cvr_FINAL3-scaled-e1796147755798-1024x577.jpg",
-     "outlet": "Breaking Defense",
-     "caption_en": "MH-60R/CG helicopter.",
-     "caption_he": "מסוק MH-60R/CG.",
-     "credit_en": "Photo: Breaking Defense",
-     "credit_he": "תמונה: Breaking Defense",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Sikorsky MH-60R helicopter in US Coast Guard livery",
-     "context_reason": "The image depicts the exact aircraft model mentioned in the headline and summary, featuring the US Coast Guard color scheme.",
-     "dimensions": "1024x577",
-     "local_src": "img/2026-12-02-1800/B1.jpg"
-    },
-    "B2": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-one-of-Australias-most-complex-upgrade-programs-is-complete-as-Wedgetail-fleet-reaches-FOC.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "E-7A Wedgetail aircraft.",
-     "caption_he": "מטוס E-7A Wedgetail.",
-     "credit_en": "Photo: Defence Industry Europe",
-     "credit_he": "תמונה: Defence Industry Europe",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "australia has finished upgrading all six of its e-7a wedgetail surveillance aircraft, a job that took more than 11 years and had to be done while the planes kept flying operational missions. the project air5077 phase 5a upgrades have now reached final operating capability (foc), the royal australian air force (raaf) and boeing said.",
-     "context_reason": "Article photo matched keywords: e-7a, australian, capability, has",
-     "dimensions": "1200x800",
-     "local_src": "img/2026-12-02-1800/B2.jpg"
-    },
-    "C1": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/93852291-scaled.jpg",
-     "outlet": "Naval News",
-     "caption_en": "LRASM missile.",
-     "caption_he": "טיל LRASM.",
-     "credit_en": "Photo: Naval News",
-     "credit_he": "תמונה: Naval News",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "US Navy personnel loading an AGM-158C LRASM onto an aircraft",
-     "context_reason": "The image clearly depicts US Navy personnel handling an AGM-158C LRASM, which is the exact subject of the article.",
-     "dimensions": "1600x948",
-     "local_src": "img/2026-12-02-1800/C1.jpg"
-    },
-    "D1": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2306266402.jpg",
-     "outlet": "Defense News",
-     "caption_en": "Turkish-built patrol vessel.",
-     "caption_he": "ספינת סיור מתוצרת טורקיה.",
-     "credit_en": "Photo: Defense News",
-     "credit_he": "תמונה: Defense News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "turkey sells east libya patrol vessels, raising ruler haftar’s profile",
-     "context_reason": "Article photo matched keywords: haftar, patrol, vessels, east",
-     "dimensions": "1600x1168",
-     "local_src": "img/2026-12-02-1800/D1.jpg"
-    },
-    "D2": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
-     "outlet": "Naval News",
-     "caption_en": "EXPONAVAL 2026 exhibition.",
-     "caption_he": "תערוכת EXPONAVAL 2026.",
-     "credit_en": "Photo: Naval News",
-     "credit_he": "תמונה: Naval News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "aselsan and chilean shipbuilder asmar venture into unmanned systems",
-     "context_reason": "Article photo matched keywords: 2026, chilean, unmanned, aselsan",
-     "dimensions": "1600x1200",
-     "local_src": "img/2026-12-02-1800/D2.jpg"
-    },
-    "A3": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg",
-     "outlet": "Defense News",
-     "caption_en": "RAF Lakenheath.",
-     "caption_he": "בסיס RAF Lakenheath.",
-     "credit_en": "Photo: Defense News",
-     "credit_he": "תמונה: Defense News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "us forces respond to unauthorized drone activity at raf lakenheath",
-     "context_reason": "Article photo matched keywords: activity, drone, raf, force",
-     "dimensions": "999x640",
-     "local_src": "img/2026-12-02-1800/A3.jpg"
-    },
-    "B3": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3827.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "VESTA aircraft.",
-     "caption_he": "מטוס VESTA.",
-     "credit_en": "Photo: Defence Blog",
-     "credit_he": "תמונה: Defence Blog",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "POLARIS Spaceplanes prototype aircraft on a runway",
-     "context_reason": "The image depicts a prototype spaceplane consistent with the design language of POLARIS Spaceplanes, directly illustrating the subject of the article.",
-     "dimensions": "1400x933",
-     "local_src": "img/2026-12-02-1800/B3.jpg"
-    },
-    "D3": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Triton UGV.",
-     "caption_he": "Triton UGV.",
-     "credit_en": "Photo: Defence Blog",
-     "credit_he": "תמונה: Defence Blog",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Triton amphibious unmanned ground vehicle",
-     "context_reason": "The image clearly depicts the Triton UGV described in the article, showing it in a field environment carrying cargo.",
-     "dimensions": "1400x937",
-     "local_src": "img/2026-12-02-1800/D3.jpg"
     }
    }
   },
@@ -3111,21 +3004,7 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-02-1800"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "US Forces Respond to Drone Activity at RAF Lakenheath",
-        "he": "כוחות ארה״ב הגיבו לפעילות כטב״מים בבסיס RAF Lakenheath"
-       },
-       "t": "Defense News",
-       "edition": "2026-12-02-1800"
-      }
-     ]
+     }
     }
    ],
    "runnotes": {
@@ -3281,10 +3160,9 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-02-0300",
-      "2026-12-02-1800"
+      "2026-12-02-0300"
      ],
      "also": [
       {
@@ -3294,14 +3172,6 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-0300"
-      },
-      {
-       "h": {
-        "en": "US Navy Receives 500th LRASM Anti-Ship Missile",
-        "he": "צי ארה״ב מקבל את טיל ה-LRASM ה-500 במספר"
-       },
-       "t": "Naval News",
-       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -3379,21 +3249,7 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-02-1800"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Turkey Delivers Patrol Vessels to East Libya",
-        "he": "טורקיה מספקת ספינות סיור למזרח לוב"
-       },
-       "t": "Defense News",
-       "edition": "2026-12-02-1800"
-      }
-     ]
+     }
     },
     {
      "id": "C2",
@@ -4763,10 +4619,9 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "מכ״ם Hensoldt TRML-4D AESA ומיירט מונחה הדמאה תרמית (IIR) בעל ניהוג וקטורי; טווח SLM עד 40 ק״מ וגובה 20 ק״מ (SLX עד 80 ק״מ)."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-01-2100",
-      "2026-12-02-1800"
+      "2026-12-01-2100"
      ],
      "also": [
       {
@@ -4776,14 +4631,6 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-01-2100"
-      },
-      {
-       "h": {
-        "en": "POLARIS Spaceplanes Readies VESTA for First Flight",
-        "he": "חברת POLARIS Spaceplanes מכינה את VESTA לטיסת בכורה"
-       },
-       "t": "Defence Blog",
-       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -5519,8 +5366,8 @@ window.DEFENSE_BRIEF_FEED = {
       },
       {
        "h": {
-        "en": "IAI Unveils Radar Guard for Air Defense Protection",
-        "he": "התעשייה האווירית חושפת את Radar Guard להגנה על מערכות מכ״ם"
+        "en": "IAI Unveils Radar Guard for Air Defense Radar Protection",
+        "he": "התעשייה האווירית חשפה את Radar Guard להגנה על מכ״מי הגנה אווירית"
        },
        "t": "EDR Magazine",
        "edition": "2026-12-02-1800"
@@ -5606,11 +5453,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "יצרן/ספק: Aselsan / ASMAR · מערכת/פרויקט: KAUX USV · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 4,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-01-2000",
-      "2026-12-01-evening",
-      "2026-12-02-1800"
+      "2026-12-01-evening"
      ],
      "also": [
       {
@@ -5620,14 +5466,6 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-01-evening"
-      },
-      {
-       "h": {
-        "en": "ASELSAN and ASMAR Partner on Unmanned Naval Systems",
-        "he": "אסלסאן ו-ASMAR משתפות פעולה במערכות ימיות בלתי מאוישות"
-       },
-       "t": "Naval News",
-       "edition": "2026-12-02-1800"
       }
      ]
     }
@@ -13790,10 +13628,6 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
-      },
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
       }
      ],
      "geo": {
@@ -13824,13 +13658,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
       "2026-12-01",
-      "2026-12-01-2200",
-      "2026-12-02-1800"
+      "2026-12-01-2200"
      ],
      "also": [
       {
@@ -17055,10 +16888,6 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.airforce-technology.com/news/australia-e-71-wedgetail-upgrade/"
       },
       {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/boeing-says-one-of-australias-most-complex-upgrade-programs-is-complete-as-wedgetail-fleet-reaches-foc/"
-      },
-      {
        "t": "Asian Military Review",
        "u": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/"
       }
@@ -17091,13 +16920,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01-0900",
       "2026-12-01",
       "2026-12-01-2200",
-      "2026-12-01-2300",
-      "2026-12-02-1800"
+      "2026-12-01-2300"
      ],
      "also": [
       {
