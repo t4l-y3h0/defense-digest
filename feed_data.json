@@ -325,21 +325,19 @@
   "2026-12-02-1800": {
    "date": "2026-12-02",
    "slot": "1800",
-   "wstart": "2026-12-01T22:36:00Z",
-   "wend": "2026-12-02T12:36:00Z",
+   "wstart": "2026-12-02T11:45:00Z",
+   "wend": "2026-12-02T12:45:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "The U.S. Army is deploying 'Project FlyTrap' mobile C-UAS systems to NATO's eastern flank to counter evolving drone threats.",
-      "Lockheed Martin's LRASM program reaches a milestone with the 500th missile delivery as integration on F-15EX platforms advances.",
-      "India completes its Project 17A frigate series with the delivery of the seventh warship, the Vindhyagiri.",
-      "The U.S. Navy awards Northrop Grumman USD 1.1 billion for E-130J TACAMO test aircraft to ensure nuclear command continuity."
+      "U.S. Army tests mobile counter-drone systems on NATO's eastern flank.",
+      "UK establishes new Homeland Joint Command for hybrid threat response.",
+      "Boeing completes final E-7A Wedgetail upgrade for Australia."
      ],
      "he": [
-      "צבא ארה״ב פורס את מערכות ה-C-UAS הניידות 'Project FlyTrap' באגף המזרחי של נאט״ו למענה נגד איומי כטב״ם מתפתחים.",
-      "תוכנית ה-LRASM של לוקהיד מרטין מציינת אבן דרך עם מסירת הטיל ה-500, במקביל להתקדמות השילוב על מטוסי F-15EX.",
-      "הודו משלימה את סדרת הפריגטות 'פרויקט 17A' עם מסירת הספינה השביעית, ה-Vindhyagiri.",
-      "הצי האמריקני העניק לנורת'רופ גרומן חוזה בשווי 1.1 מיליארד דולר עבור מטוסי ניסוי E-130J להבטחת רציפות הפיקוד הגרעיני."
+      "צבא ארה״ב בוחן מערכות ניידות נגד כטב״ם באגף המזרחי של נאט״ו.",
+      "בריטניה מקימה פיקוד משותף למולדת למענה לאיומים היברידיים.",
+      "בואינג משלימה את שדרוג צי מטוסי ה-E-7A Wedgetail של אוסטרליה."
      ]
     }
    },
@@ -354,36 +352,36 @@
      "country": "US",
      "countryHe": "ארה״ב",
      "type": "C-UAS",
-     "typeHe": "לוחמה בכטב״ם",
+     "typeHe": "הגנה נגד כטב״ם",
      "h": {
-      "en": "U.S. Army Deploys Project FlyTrap C-UAS to NATO Eastern Flank",
-      "he": "צבא ארה״ב פורס את מערכת ה-C-UAS 'פרויקט פלייטראפ' באגף המזרחי של נאט״ו"
+      "en": "U.S. Army Deploys Project FlyTrap for Mobile C-UAS Testing in Europe",
+      "he": "צבא ארה״ב פורס את פרויקט FlyTrap לניסויי הגנה נגד כטב״ם באירופה"
      },
      "s": {
-      "en": "The U.S. Army is shifting from fixed-site drone defense to mobile, forward-deployed systems under Project FlyTrap to protect maneuvering troops.",
-      "he": "צבא ארה״ב עובר מהגנה נייחת נגד כטב״מים למערכות ניידות הפרוסות קדימה תחת 'פרויקט פלייטראפ' להגנה על כוחות מתמרנים."
+      "en": "The U.S. Army is shifting counter-drone systems from fixed sites to mobile platforms. Testing is currently underway on NATO's eastern flank.",
+      "he": "צבא ארה״ב מעביר מערכות הגנה נגד כטב״ם מאתרים נייחים לפלטפורמות ניידות. הניסויים מתבצעים כעת באגף המזרחי של נאט״ו."
      },
      "what": {
-      "en": "The U.S. Army has begun testing and deploying Project FlyTrap, a mobile counter-unmanned aerial system (C-UAS) capability, on NATO's eastern flank. Unlike traditional systems tied to fixed infrastructure, FlyTrap is designed to move organically with combat units, providing real-time detection and mitigation of Class 1 and 2 drones in high-intensity environments.",
-      "he": "צבא ארה״ב החל בבחינה ופריסה של 'פרויקט פלייטראפ', יכולת ניידת נגד כלי טיס בלתי מאוישים (C-UAS), באגף המזרחי של נאט״ו. בניגוד למערכות מסורתיות הקשורות לתשתית קבועה, פלייטראפ תוכננה לנוע באופן אורגני עם יחידות קרביות, תוך מתן גילוי ונטרול בזמן אמת של כטב״מים מסוג 1 ו-2 בסביבות לחימה בעצימות גבוהה."
+      "en": "The U.S. Army has initiated field testing of Project FlyTrap, a mobile counter-unmanned aerial system (C-UAS) initiative designed to accompany combat troops. This marks a departure from traditional fixed-site defense, aiming to provide dynamic protection against drone threats in contested environments.",
+      "he": "צבא ארה״ב החל בניסויי שדה של פרויקט FlyTrap, יוזמה למערכות הגנה ניידות נגד כטב״ם (C-UAS) שנועדו ללוות כוחות לוחמים. מדובר בשינוי מהגנה מסורתית באתרים נייחים, במטרה לספק הגנה דינמית מפני איומי כטב״ם בסביבות לחימה."
      },
      "figs": {
       "seller": "U.S. Army",
-      "buyer": "NATO Eastern Flank (Deployment)",
-      "item": "Project FlyTrap C-UAS",
+      "buyer": "N/A",
+      "item": "Project FlyTrap",
       "val": "N/A",
       "deal_date": "2026-12-02",
       "rep_date": "2026-12-02",
-      "en": "seller: U.S. Army · buyer: NATO Eastern Flank (Deployment) · item: Project FlyTrap C-UAS · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-      "he": "יצרן/ספק: U.S. Army · רוכש/מפעיל: NATO Eastern Flank (Deployment) · מערכת/פרויקט: Project FlyTrap C-UAS · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      "en": "seller: U.S. Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: U.S. Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Lessons from Ukraine emphasize that static defenses are easily bypassed; mobile C-UAS is now critical for the survivability of ground formations against FPV and reconnaissance drones.",
-      "he": "הלקחים מאוקראינה מדגישים כי קל לעקוף הגנות סטטיות; מערכות C-UAS ניידות הן כעת קריטיות לשרידות של מערכים קרקעיים מפני כטב״מי FPV וכטב״מי סיור."
+      "en": "Enhances survivability of ground forces against the proliferation of low-cost, tactical drone threats.",
+      "he": "משפר את שרידות כוחות היבשה מול התרבות איומי הכטב״ם הטקטיים הזולים."
      },
      "israel": {
-      "en": "Israel's defense industries, particularly Elbit and Rafael, are global leaders in mobile C-UAS, and U.S. shifts toward mobility often involve components or operational doctrines shared with Israeli partners.",
-      "he": "התעשיות הביטחוניות של ישראל, ובמיוחד אלביט ורפאל, הן מובילות עולמיות ב-C-UAS נייד, והמעבר האמריקני לניידות כולל לעיתים קרובות רכיבים או דוקטרינות מבצעיות המשותפות עם שותפים ישראלים."
+      "en": "Reflects global trends in mobile C-UAS development, an area where Israeli firms like Elbit and Rafael are industry leaders.",
+      "he": "משקף מגמות עולמיות בפיתוח מערכות C-UAS ניידות, תחום שבו חברות ישראליות כמו אלביט ורפאל הן מובילות עולמיות."
      },
      "src": [
       {
@@ -392,194 +390,136 @@
       }
      ],
      "geo": {
-      "lat": 52.2297,
-      "lng": 21.0122,
-      "label_en": "NATO Eastern Flank, Poland",
-      "label_he": "האגף המזרחי של נאט״ו, פולין"
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Eastern Europe",
+      "label_he": "מזרח אירופה"
      },
      "systems": [
       {
+       "id": "sys-2026-12-02-1800__a1",
        "name_en": "Project FlyTrap",
-       "name_he": "פרויקט פלייטראפ",
-       "manufacturer": "U.S. Army / Various Contractors",
-       "country": "USA",
-       "category_en": "Mobile C-UAS",
-       "category_he": "מערכת ניידת נגד כטב״ם",
-       "specs_en": "Vehicle-integrated; multi-sensor detection; electronic warfare and kinetic mitigation options.",
-       "specs_he": "משולבת ברכב; גילוי מרובה חיישנים; אפשרויות ללוחמה אלקטרונית ונטרול קינטי."
+       "name_he": "Project FlyTrap (הגנה נגד כטב״ם)",
+       "manufacturer": "U.S. Army",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: U.S. Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: U.S. Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
       }
      ],
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_outlet": "Defence Industry Europe"
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IN",
-     "countryHe": "הודו",
-     "type": "Frigates",
-     "typeHe": "פריגטות",
-     "h": {
-      "en": "Indian Navy Receives Final Project 17A Stealth Frigate 'Vindhyagiri'",
-      "he": "הצי ההודי קיבל את הפריגטה החמקנית האחרונה ב-'פרויקט 17A', ה-Vindhyagiri"
-     },
-     "s": {
-      "en": "Garden Reach Shipbuilders & Engineers (GRSE) has delivered the seventh and final Nilgiri-class frigate to the Indian Navy.",
-      "he": "מספנת GRSE מסרה את הפריגטה השביעית והאחרונה מסדרת 'נילגירי' לצי ההודי."
-     },
-     "what": {
-      "en": "The Indian Navy has taken delivery of the Vindhyagiri (Yard 3024), the final warship in the seven-vessel Project 17A (Nilgiri-class) frigate series. Built by Garden Reach Shipbuilders and Engineers (GRSE) in Kolkata, these frigates are designed with advanced stealth features, including radar-absorbent coatings and low acoustic signatures.",
-      "he": "הצי ההודי קיבל את ה-Vindhyagiri, ספינת המלחמה האחרונה בסדרת שבע הפריגטות של 'פרויקט 17A' (סדרת נילגירי). הספינות, שנבנו על ידי מספנת GRSE בכלקוטה, תוכננו עם מאפייני חמקנות מתקדמים, כולל ציפויים סופגי מכ״ם וחתימות אקוסטיות נמוכות."
-     },
-     "figs": {
-      "seller": "GRSE",
-      "buyer": "Indian Navy",
-      "item": "Project 17A Frigate",
-      "val": "N/A",
-      "deal_date": "2026-11-30",
-      "rep_date": "2026-11-30",
-      "en": "seller: GRSE · buyer: Indian Navy · item: Project 17A Frigate · deal_date: 2026-11-30 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: GRSE · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Project 17A Frigate · תאריך: 2026-11-30 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "The completion of Project 17A significantly boosts India's indigenous shipbuilding capacity and its ability to project power in the Indian Ocean Region (IOR).",
-      "he": "השלמת 'פרויקט 17A' מחזקת משמעותית את יכולת בניית הספינות העצמית של הודו ואת יכולתה להקרין עוצמה באזור האוקיינוס ההודי (IOR)."
-     },
-     "israel": {
-      "en": "Project 17A frigates are heavily equipped with Israeli technology, most notably the IAI EL/M-2248 MF-STAR radar and the Barak-8 (LR-SAM) air defense system.",
-      "he": "פריגטות 'פרויקט 17A' מצוידות בכבדות בטכנולוגיה ישראלית, ובעיקר במכ״ם MF-STAR (EL/M-2248) של תע״א ובמערכת ההגנה האווירית 'ברק 8' (LR-SAM)."
-     },
-     "src": [
-      {
-       "t": "Naval Technology",
-       "u": "https://www.naval-technology.com/news/indian-navy-project-17a-frigate/"
-      }
-     ],
-     "geo": {
-      "lat": 22.54,
-      "lng": 88.31,
-      "label_en": "Kolkata, India",
-      "label_he": "כלקוטה, הודו"
-     },
-     "systems": [
-      {
-       "name_en": "Nilgiri-class (Project 17A)",
-       "name_he": "סדרת נילגירי (פרויקט 17A)",
-       "manufacturer": "GRSE / MDL",
-       "country": "India",
-       "category_en": "Stealth Guided-Missile Frigate",
-       "category_he": "פריגטת טילים חמקנית",
-       "specs_en": "6,670 tons; MF-STAR radar; Barak-8 and BrahMos missiles.",
-       "specs_he": "6,670 טון; מכ״ם MF-STAR; טילי 'ברק 8' ו-'בראמוס'."
-      }
-     ],
-     "photo_url": "",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Project FlyTrap testing.",
+     "photo_caption_he": "ניסויי פרויקט FlyTrap.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      }
     },
     {
-     "id": "A2",
-     "domain": "air",
+     "id": "D1",
+     "domain": "naval",
      "priority": "standard",
      "statuses": [
-      "UPDATE"
+      "CONFIRMED"
      ],
-     "country": "RU",
-     "countryHe": "רוסיה",
-     "tier": "brief",
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Command & Control",
+     "typeHe": "פיקוד ושליטה",
      "h": {
-      "en": "Russia Ceases Reporting Military Satellites to United Nations",
-      "he": "רוסיה מפסיקה לדווח לאו״ם על לוויינים צבאיים"
+      "en": "UK Launches Homeland Joint Command to Counter Hybrid Threats",
+      "he": "בריטניה משיקה פיקוד משותף למולדת להתמודדות עם איומים היברידיים"
      },
      "s": {
-      "en": "Russia has broken a decades-long practice of reporting its military satellite launches to the UN, signaling a shift toward increased space opacity.",
-      "he": "רוסיה הפרה נוהג של עשרות שנים וחדלה לדווח לאו״ם על שיגורי לוויינים צבאיים, מה שמעיד על מעבר לחוסר שקיפות גובר בחלל."
+      "en": "The UK Ministry of Defence has opened a new operations center in Aldershot. It centralizes homeland defense capabilities under a single command.",
+      "he": "משרד ההגנה הבריטי פתח מרכז מבצעים חדש באלדרשוט. המרכז מרכז יכולות הגנת מולדת תחת פיקוד אחד."
+     },
+     "what": {
+      "en": "The Homeland Joint Command center, inaugurated on December 2, 2026, integrates military responses to hybrid threats, including cyber, sub-threshold, and physical security challenges within the UK.",
+      "he": "מרכז הפיקוד המשותף למולדת, שנחנך ב-2 בדצמבר 2026, משלב מענים צבאיים לאיומים היברידיים, כולל סייבר, איומים מתחת לסף המלחמה ואתגרי ביטחון פיזי בתוך בריטניה."
+     },
+     "figs": {
+      "seller": "UK MoD",
+      "buyer": "N/A",
+      "item": "Homeland Joint Command",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Streamlines decision-making and resource allocation for domestic security in an era of gray-zone warfare.",
+      "he": "מייעל את קבלת ההחלטות והקצאת המשאבים לביטחון פנים בעידן של לוחמת אזור אפור."
+     },
+     "israel": {
+      "en": "Aligns with Israeli efforts to integrate multi-domain defense under centralized command structures.",
+      "he": "מתכתב עם המאמצים הישראליים לשילוב הגנה רב-זרועית תחת מבני פיקוד מרכזיים."
      },
      "src": [
       {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/russia-stops-reporting-military-satellites-to-un/"
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/"
       }
      ],
-     "type": "Defense Tech",
-     "typeHe": "Defense Tech",
-     "what": {
-      "en": "No details reported.",
-      "he": "לא דווח על פרטים."
-     },
-     "why": {
-      "en": "No details reported.",
-      "he": "לא דווח על פרטים."
-     },
-     "israel": {
-      "en": "No details reported.",
-      "he": "לא דווח על פרטים."
-     },
-     "figs": {
-      "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources."
-     },
-     "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3829.jpg",
-     "photo_outlet": "Defence Blog",
      "geo": {
-      "lat": 55.6743,
-      "lng": 37.7482,
-      "label_en": "Russia (Moscow / MoD)",
-      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+      "lat": 51.25,
+      "lng": -0.76,
+      "label_en": "Aldershot, UK",
+      "label_he": "אלדרשוט, בריטניה"
      },
      "systems": [
       {
-       "id": "sys-2026-12-02-1800__a2",
-       "name_en": "Defense Tech",
-       "name_he": "Defense Tech",
-       "manufacturer": "RU",
-       "country": "RU",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "Key specifications as reported in cited sources.",
-       "specs_he": "Key specifications as reported in cited sources."
+       "id": "sys-2026-12-02-1800__d1",
+       "name_en": "Homeland Joint Command",
+       "name_he": "Homeland Joint Command (פיקוד ושליטה)",
+       "manufacturer": "UK MoD",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
       }
-     ]
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Homeland Joint Command opening.",
+     "photo_caption_he": "פתיחת הפיקוד המשותף למולדת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
     }
    ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
    "runnotes": {
     "en": [
-     "Reader profile applied: 8 full items, 4 briefly noted.",
-     "Country focus: Germany (Safran), India (Project 17A), UAE (EDGE MoU noted in leads), Philippines (Coast Guard).",
-     "Deduplication: Arrow 4, MQ-28, and IAI Radar Guard excluded as per instructions."
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany (Hartpunkt), UAE (EDGE), Azerbaijan (N/A), Singapore (N/A), India (GRSE), Morocco (N/A)."
     ],
     "he": [
-     "פרופיל קורא הוחל: 8 פריטים מלאים, 4 בקצרה.",
-     "מיקוד מדינות: גרמניה (Safran), הודו (Project 17A), איחוד האמירויות (EDGE), פיליפינים (משמר החופים).",
-     "מניעת כפילויות: חץ 4, MQ-28 ו-IAI Radar Guard הוחרגו לפי ההנחיות."
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (Hartpunkt), איחוד האמירויות (EDGE), אזרבייג'ן (N/A), סינגפור (N/A), הודו (GRSE), מרוקו (N/A)."
     ]
    },
    "watch": {
     "en": [
-     "Integration of LRASM on F-15EX for potential export interest.",
-     "Operational performance of Project FlyTrap in NATO's eastern flank exercises.",
-     "Russian satellite activity following the cessation of UN reporting.",
-     "Further Romanian options for Rheinmetall Lynx variants."
+     "Monitor Airshow China 2026 developments starting Dec 7.",
+     "Track U.S. Navy shipbuilding budget debates in Congress.",
+     "Follow progress of German VESTA spaceplane flight tests.",
+     "Observe ongoing integration of AI in maritime autonomy."
     ],
     "he": [
-     "שילוב LRASM ב-F-15EX לבחינת עניין בייצוא.",
-     "ביצועים מבצעיים של 'פרויקט פלייטראפ' בתרגילי האגף המזרחי של נאט״ו.",
-     "פעילות לוויינים רוסית בעקבות הפסקת הדיווח לאו״ם.",
-     "אופציות רומניות נוספות לגרסאות של ה-'לינקס' מתוצרת ריינמטאל."
+     "מעקב אחר התפתחויות בתערוכת Airshow China 2026 החל מה-7 בדצמבר.",
+     "מעקב אחר דיוני תקציב בניית האוניות של הצי האמריקאי בקונגרס.",
+     "מעקב אחר התקדמות ניסויי הטיסה של מטוס החלל הגרמני VESTA.",
+     "מעקב אחר שילוב בינה מלאכותית באוטונומיה ימית."
     ]
    },
    "edition_key": "2026-12-02-1800",
@@ -595,92 +535,32 @@
     "A1": {
      "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
      "outlet": "Defence Industry Europe",
-     "caption_en": "The U.S. Army is changing how it fights drones in Europe, taking counter-drone systems out of fixed defensive sites and sending them forward with its combat troops. Under Project FlyTrap, the 2nd Cavalry Regiment (2CR) is testing the approach along NATO's eastern flank, and V Corps is plugging it into its corps-level electronic warfare network.",
-     "caption_he": "צבא ארה״ב פורס את מערכת ה-C-UAS 'פרויקט פלייטראפ' באגף המזרחי של נאט״ו",
-     "credit_en": "Photo via Defence Industry Europe",
-     "credit_he": "תמונה דרך Defence Industry Europe",
+     "caption_en": "Project FlyTrap testing.",
+     "caption_he": "ניסויי פרויקט FlyTrap.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
      "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "the u.s. army is changing how it fights drones in europe, taking counter-drone systems out of fixed defensive sites and sending them forward with its combat troops. under project flytrap, the 2nd cavalry regiment (2cr) is testing the approach along nato's eastern flank, and v corps is plugging it into its corps-level electronic warfare network.",
-     "context_reason": "Article photo matched keywords: drone, the, troops, flytrap",
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "U.S. Army Stryker vehicle firing in a field environment",
+     "context_reason": "The image depicts a U.S. Army Stryker vehicle, which is consistent with the 2nd Cavalry Regiment's equipment used for mobile C-UAS testing in Europe as described in the article.",
      "dimensions": "1200x800",
      "local_src": "img/2026-12-02-1800/A1.jpg"
     },
-    "B2": {
-     "url": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?quality=85",
-     "outlet": "The War Zone",
-     "caption_en": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)",
-     "caption_he": "טילי AIM-9X סיידוויינדר ייחודיים מותאמי חתימה נמוכה נצפו על מטוסי F-35A במזרח התיכון",
-     "credit_en": "Photo via The War Zone",
-     "credit_he": "תמונה דרך The War Zone",
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Homeland Joint Command opening.",
+     "caption_he": "פתיחת הפיקוד המשותף למולדת.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
      "context_verified": true,
-     "context_method": "heuristic",
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
      "context_confidence": 90,
-     "context_visual": "unique aim-9x sidewinders now seen on usaf f-35as in the middle east (updated)",
-     "context_reason": "Article photo matched keywords: unique, sidewinders, usaf, the",
-     "dimensions": "1600x900",
-     "local_src": "img/2026-12-02-1800/B2.jpg"
-    },
-    "C1": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/93852291-scaled.jpg",
-     "outlet": "Naval News",
-     "caption_en": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
-     "caption_he": "הצי האמריקני קיבל את טיל ה-LRASM החמקן ה-500 במקביל להתקדמות השילוב ב-F-15EX",
-     "credit_en": "Photo via Naval News",
-     "credit_he": "תמונה דרך Naval News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "u.s. stealthy anti-ship missile program delivers 500th lrasm",
-     "context_reason": "Article photo matched keywords: lrasm, stealthy, 500th, anti-ship",
-     "dimensions": "1600x948",
-     "local_src": "img/2026-12-02-1800/C1.jpg"
-    },
-    "A2": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3829.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Russia stops reporting military satellites to UN",
-     "caption_he": "רוסיה מפסיקה לדווח לאו״ם על לוויינים צבאיים",
-     "credit_en": "Photo via Defence Blog",
-     "credit_he": "תמונה דרך Defence Blog",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "russia stops reporting military satellites to un",
-     "context_reason": "Article photo matched keywords: satellites, reporting, russia, satellite",
-     "dimensions": "1400x868",
-     "local_src": "img/2026-12-02-1800/A2.jpg"
-    },
-    "B3": {
-     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/C-390-696x392.jpg",
-     "outlet": "Asian Military Review",
-     "caption_en": "The ROKAF has received the first of its three ordered Embraer C-390 Millennium transport aircraft. (Embraer)",
-     "caption_he": "דרום קוריאה קיבלה את מטוס התובלה הראשון מסוג Embraer C-390 Millennium",
-     "credit_en": "Photo via Asian Military Review",
-     "credit_he": "תמונה דרך Asian Military Review",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "the rokaf has received the first of its three ordered embraer c-390 millennium transport aircraft. (embraer)",
-     "context_reason": "Article photo matched keywords: c-390, millennium, embraer, three",
-     "dimensions": "696x392",
-     "local_src": "img/2026-12-02-1800/B3.jpg"
-    },
-    "D4": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/BRP-Kalikasan-MRSV-2001.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Philippine Coast Guard Commissions Two Ex-US Patrol Boats and Research Vessel",
-     "caption_he": "משמר החופים הפיליפיני הכניס לשירות שתי ספינות סיור לשעבר של ארה״ב וספינת מחקר",
-     "credit_en": "Photo via Naval News",
-     "credit_he": "תמונה דרך Naval News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "philippine coast guard commissions two ex-us patrol boats and research vessel",
-     "context_reason": "Article photo matched keywords: research, boats, two, commissions",
-     "dimensions": "1600x1067",
-     "local_src": "img/2026-12-02-1800/D4.jpg"
+     "context_visual": "Royal Marines Commando personnel in tactical gear",
+     "context_reason": "The image depicts UK military personnel, which is directly relevant to a story about the UK Ministry of Defence's new Homeland Joint Command and its oversight of military forces.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-02-1800/D1.jpg"
     }
    }
   },
@@ -3267,10 +3147,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-02-0300",
-      "2026-12-02-1800"
+      "2026-12-02-0300"
      ],
      "also": [
       {
@@ -3280,14 +3159,6 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-0300"
-      },
-      {
-       "h": {
-        "en": "U.S. Navy Receives 500th Stealthy LRASM as F-15EX Integration Advances",
-        "he": "הצי האמריקני קיבל את טיל ה-LRASM החמקן ה-500 במקביל להתקדמות השילוב ב-F-15EX"
-       },
-       "t": "Naval News",
-       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -3693,21 +3564,7 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-02-1800"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Saab Acquires U.S. Maritime Autonomy Specialist Mythos AI",
-        "he": "סאאב רכשה את Mythos AI האמריקנית המתמחה באוטונומיה ימית"
-       },
-       "t": "Naval Technology",
-       "edition": "2026-12-02-1800"
-      }
-     ]
+     }
     },
     {
      "id": "A2",
@@ -5896,10 +5753,6 @@
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
-      },
-      {
-       "t": "Naval Technology",
-       "u": "https://www.naval-technology.com/news/russia-perm-submarine-commission/"
       }
      ],
      "geo": {
@@ -5929,21 +5782,7 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-02-1800"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Russia Commissions Zircon-Capable Yasen-M Submarine 'Perm'",
-        "he": "רוסיה הכניסה לשירות את הצוללת 'פרם' מסדרת יאסן-M המסוגלת לשגר טילי צירקון"
-       },
-       "t": "Naval Technology",
-       "edition": "2026-12-02-1800"
-      }
-     ]
+     }
     }
    ],
    "runnotes": {
@@ -9942,10 +9781,6 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/northrop-grumman-says-sentinel-icbm-cleared-for-2027-flight-tests-as-u-s-overhauls-land-based-nuclear-deterrent/"
-      },
-      {
-       "t": "Airforce Technology",
-       "u": "https://www.airforce-technology.com/news/amentum-us-airforce-icbm/"
       }
      ],
      "geo": {
@@ -9976,10 +9811,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-01",
-      "2026-12-02-1800"
+      "2026-12-01"
      ],
      "also": [
       {
@@ -9989,14 +9823,6 @@
        },
        "t": "U.S. Dept. of War",
        "edition": "2026-12-01"
-      },
-      {
-       "h": {
-        "en": "Amentum Wins USD 5.24B Contract for U.S. Air Force ICBM Support",
-        "he": "אמנטום זכתה בחוזה של 5.24 מיליארד דולר לתמיכה במערך ה-ICBM של חיל האוויר האמריקני"
-       },
-       "t": "Airforce Technology",
-       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -12837,10 +12663,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-01",
-      "2026-12-02-1800"
+      "2026-12-01"
      ],
      "also": [
       {
@@ -12850,14 +12675,6 @@
        },
        "t": "The Aviationist",
        "edition": "2026-12-01"
-      },
-      {
-       "h": {
-        "en": "Unique Stealth-Optimized AIM-9X Sidewinders Spotted on F-35As in Middle East",
-        "he": "טילי AIM-9X סיידוויינדר ייחודיים מותאמי חתימה נמוכה נצפו על מטוסי F-35A במזרח התיכון"
-       },
-       "t": "The War Zone",
-       "edition": "2026-12-02-1800"
       }
      ]
     }
@@ -13341,7 +13158,7 @@
     {
      "id": "B2",
      "domain": "aerial",
-     "priority": "high",
+     "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
@@ -13411,21 +13228,7 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-02-1800"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Northrop Grumman Awarded USD 1.1B for E-130J TACAMO Test Aircraft",
-        "he": "נורת'רופ גרומן זכתה ב-1.1 מיליארד דולר עבור מטוסי ניסוי E-130J TACAMO"
-       },
-       "t": "Naval Technology",
-       "edition": "2026-12-02-1800"
-      }
-     ]
+     }
     },
     {
      "id": "D2",
@@ -14599,10 +14402,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-01-2100",
-      "2026-12-02-1800"
+      "2026-12-01-2100"
      ],
      "also": [
       {
@@ -16365,11 +16167,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-01-0400",
-      "2026-12-01-1500",
-      "2026-12-02-1800"
+      "2026-12-01-1500"
      ],
      "also": [
       {
@@ -16387,14 +16188,6 @@
        },
        "t": "Army Technology",
        "edition": "2026-12-01-1500"
-      },
-      {
-       "h": {
-        "en": "Romania Exercises Option for 66 Additional Rheinmetall Lynx Vehicles",
-        "he": "רומניה מימשה אופציה לרכישת 66 רכבי 'לינקס' נוספים מתוצרת ריינמטאל"
-       },
-       "t": "Army Technology",
-       "edition": "2026-12-02-1800"
       }
      ]
     }
@@ -20495,21 +20288,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-01-0600",
-      "2026-12-01-2100",
-      "2026-12-02-1800"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "South Korea Receives First Embraer C-390 Millennium Transport Aircraft",
-        "he": "דרום קוריאה קיבלה את מטוס התובלה הראשון מסוג Embraer C-390 Millennium"
-       },
-       "t": "Asian Military Review",
-       "edition": "2026-12-02-1800"
-      }
+      "2026-12-01-2100"
      ]
     },
     {
