@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-0400",
+ "updated_at": "2026-12-02-0500",
  "dates": [
+  "2026-12-02-0500",
   "2026-12-02-0400",
   "2026-12-02-0300",
   "2026-12-02-0200",
@@ -316,6 +317,230 @@
   }
  ],
  "digests": {
+  "2026-12-02-0500": {
+   "date": "2026-12-02",
+   "slot": "0500",
+   "wstart": "2026-12-02T02:02:00Z",
+   "wend": "2026-12-02T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IAI secures major contract to upgrade Indian Navy Barak-1 missile systems.",
+      "U.S. Coast Guard awards Sikorsky USD 1.8 billion for new MH-60R/CG helicopters.",
+      "China tests kinetic orbital space weapon as Pentagon monitors activity."
+     ],
+     "he": [
+      "התעשייה האווירית זכתה בחוזה לשדרוג מערכות הטילים Barak-1 של חיל הים ההודי.",
+      "משמר החופים האמריקאי העניק ל-Sikorsky חוזה בשווי 1.8 מיליארד USD עבור מסוקי MH-60R/CG חדשים.",
+      "סין ביצעה ניסוי בנשק קינטי בחלל, הפנטגון עוקב אחר הפעילות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GR",
+     "countryHe": "יוון",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "Hellenic Navy Receives Second FDI HN Frigate HS Nearchos",
+      "he": "חיל הים היווני קיבל את הפריגטה השנייה מסדרת FDI HN, ה-HS Nearchos"
+     },
+     "s": {
+      "en": "The Hellenic Navy's second FDI HN frigate, HS Nearchos, arrived in Greece on November 30, 2026. The vessel was welcomed by the fleet at sea.",
+      "he": "הפריגטה השנייה של חיל הים היווני מסדרת FDI HN, ה-HS Nearchos, הגיעה ליוון ב-30 בנובמבר 2026. כלי השיט התקבל על ידי הצי בים."
+     },
+     "what": {
+      "en": "The HS Nearchos (F-602) is part of Greece's naval modernization program, designed to enhance maritime defense capabilities in the Mediterranean.",
+      "he": "ה-HS Nearchos (F-602) היא חלק מתוכנית המודרניזציה הימית של יוון, שנועדה לשפר את יכולות ההגנה הימית בים התיכון."
+     },
+     "figs": {
+      "seller": "Naval Group",
+      "buyer": "Greece",
+      "item": "FDI HN Frigate",
+      "val": "N/A",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-02",
+      "en": "seller: Naval Group · buyer: Greece · item: FDI HN Frigate · deal_date: 2026-11-30 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Greece · מערכת/פרויקט: FDI HN Frigate · תאריך: 2026-11-30 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The addition of advanced frigates significantly boosts Greek naval power in contested waters.",
+      "he": "הוספת פריגטות מתקדמות מחזקת משמעותית את הכוח הימי היווני במים שנויים במחלוקת."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/"
+      }
+     ],
+     "geo": {
+      "lat": 37.98,
+      "lng": 23.72,
+      "label_en": "Athens, Greece",
+      "label_he": "אתונה, יוון"
+     },
+     "systems": [
+      {
+       "name_en": "FDI HN Frigate",
+       "name_he": "פריגטת FDI HN",
+       "manufacturer": "Naval Group",
+       "country": "France",
+       "category_en": "Frigate",
+       "category_he": "פריגטה",
+       "specs_en": "Advanced radar, anti-air and anti-surface warfare capabilities.",
+       "specs_he": "מכ\"ם מתקדם, יכולות לוחמה נגד מטוסים ונגד מטרות שטח."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/FDI-HN-Frigate-HS-Nearchos-1.jpeg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "HS Nearchos arrival in Greece.",
+     "photo_caption_he": "הגעת ה-HS Nearchos ליוון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor AUKUS Pillar I maintenance progress in Australia.",
+     "Track Russian response to Ukrainian refinery strikes.",
+     "Observe K-DEX 2026 developments in South Korea.",
+     "Watch for further developments in Chinese space-based weapon testing."
+    ],
+    "he": [
+     "מעקב אחר התקדמות התחזוקה של AUKUS Pillar I באוסטרליה.",
+     "מעקב אחר התגובה הרוסית לתקיפות אוקראיניות על בתי זיקוק.",
+     "מעקב אחר התפתחויות בתערוכת K-DEX 2026 בדרום קוריאה.",
+     "מעקב אחר התפתחויות נוספות בניסויי נשק סיני מבוסס חלל."
+    ]
+   },
+   "edition_key": "2026-12-02-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Barak-696x425.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Barak-1 missile system integration.",
+     "caption_he": "שילוב מערכת הטילים Barak-1.",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "the indian navy is upgrading its barak 1 missile systems. many of its newer warships are fitted with the more advanced lr-sam, an indo-israeli version of the barak 8. (in)",
+     "context_reason": "Article photo matched keywords: indian, the, navy",
+     "dimensions": "696x425",
+     "local_src": "img/2026-12-02-0500/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/mh-60r-cg-version-for-the-us-coast-guard-unveiled.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "MH-60R/CG Seahawk derivative.",
+     "caption_he": "נגזרת ה-Seahawk מדגם MH-60R/CG.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MH-60R/CG helicopter in U.S. Coast Guard livery",
+     "context_reason": "The image depicts the specific MH-60R/CG helicopter model mentioned in the headline and summary, featuring the U.S. Coast Guard paint scheme.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-02-0500/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-space-based-weapons-test.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Conceptual representation of space-based weapon test.",
+     "caption_he": "ייצוג קונספטואלי של ניסוי בנשק מבוסס חלל.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Artistic rendering of a kinetic anti-satellite engagement in orbit",
+     "context_reason": "The image depicts a satellite-on-satellite kinetic event, which directly illustrates the subject matter of a kinetic space weapon test.",
+     "dimensions": "1536x863",
+     "local_src": "img/2026-12-02-0500/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/FDI-HN-Frigate-HS-Nearchos-1.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "HS Nearchos arrival in Greece.",
+     "caption_he": "הגעת ה-HS Nearchos ליוון.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "FDI HN class frigate at sea",
+     "context_reason": "The image depicts an FDI HN class frigate, which is the exact naval system described in the article headline and summary.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-02-0500/D1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3823.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Quantum Systems drone interceptor technology.",
+     "caption_he": "טכנולוגיית יירוט כטב\"מים של Quantum Systems.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A soldier observing a Quantum Systems drone in flight",
+     "context_reason": "The image depicts a Quantum Systems drone, which is the specific technology mentioned in the article regarding the German-funded C-UAS supply to Moldova.",
+     "dimensions": "1400x875",
+     "local_src": "img/2026-12-02-0500/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/UKRAINE-ERIEYE.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Saab 340 with Erieye radar.",
+     "caption_he": "מטוס Saab 340 עם מכ\"ם Erieye.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Saab 340 AEW&C aircraft with Erieye radar",
+     "context_reason": "The image clearly depicts the Saab 340 AEW&C aircraft equipped with the Erieye radar system, which is the exact subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-02-0500/B2.jpg"
+    }
+   }
+  },
   "2026-12-02-0400": {
    "date": "2026-12-02",
    "slot": "0400",
@@ -2540,6 +2765,10 @@
      },
      "src": [
       {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
+      },
+      {
        "t": "Clash Report (Reuters summary)",
        "u": "https://clashreport.com/defense/articles/china-space-weapon-test-orbit-g5ceicfb9y"
       },
@@ -2578,6 +2807,20 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Actor: China (PLA) / U.S. DoD & White House. System: Orbital kinetic anti-satellite (ASAT) weapon (pre-positioned in LEO months prior). Altitude: Few hundred km (LEO). Test date: Late October 2026. Debris: No hazardous debris field reported. Disclosure date: Dec 1, 2026 (16:12Z–17:44Z).",
        "specs_he": "גוף מבצע: סין (PLA) / תגובת הפנטגון והבית הלבן. מערכת: נשק חלל קינטי מסלולי נגד לוויינים שהוצב ב-LEO חודשים מראש. גובה: מאות ק״מ. מועד ניסוי: סוף אוקטובר ‏2026 (ללא שדה פסולת מסוכן). תאריך חשיפה: ‪2026-12-01‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-0500"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Pentagon Confirms Awareness of Chinese Kinetic Space Weapon Test",
+        "he": "הפנטגון מאשר מודעות לניסוי סיני בנשק קינטי בחלל"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-0500"
       }
      ]
     },
@@ -8508,10 +8751,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-1700",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02-0500"
      ],
      "also": [
       {
@@ -8529,6 +8773,14 @@
        },
        "t": "Hartpunkt",
        "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "Germany Funds Quantum Systems C-UAS for Moldova",
+        "he": "גרמניה מממנת מערכות הגנה נגד כטב\"ם של Quantum Systems עבור מולדובה"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-02-0500"
       }
      ]
     }
@@ -10498,6 +10750,10 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/"
       }
      ],
      "geo": {
@@ -10528,9 +10784,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01-2300"
+      "2026-12-01-2300",
+      "2026-12-02-0500"
      ],
      "also": [
       {
@@ -10540,6 +10797,14 @@
        },
        "t": "Breaking Defense",
        "edition": "2026-12-01-2300"
+      },
+      {
+       "h": {
+        "en": "Sikorsky Wins USD 1.8 Billion Contract for U.S. Coast Guard MH-60R/CG Helicopters",
+        "he": "Sikorsky זכתה בחוזה בשווי 1.8 מיליארד USD עבור מסוקי MH-60R/CG של משמר החופים האמריקאי"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-02-0500"
       }
      ]
     },
@@ -19769,10 +20034,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-11-30-1500",
-      "2026-11-30-2200"
+      "2026-11-30-2200",
+      "2026-12-02-0500"
      ],
      "also": [
       {
@@ -19790,6 +20056,14 @@
        },
        "t": "The War Zone",
        "edition": "2026-11-30-2200"
+      },
+      {
+       "h": {
+        "en": "Ukraine Showcases Saab 340 AEW&C Aircraft",
+        "he": "אוקראינה מציגה את מטוס ההתרעה המוקדמת Saab 340"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-0500"
       }
      ]
     },
@@ -25771,9 +26045,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01-0500"
+      "2026-12-01-0500",
+      "2026-12-02-0500"
      ],
      "also": [
       {
@@ -25783,6 +26058,14 @@
        },
        "t": "Asian Military Review",
        "edition": "2026-12-01-0500"
+      },
+      {
+       "h": {
+        "en": "IAI to Upgrade Indian Navy Barak-1 Point Defense Systems",
+        "he": "התעשייה האווירית תשדרג את מערכות ההגנה הנקודתית Barak-1 של חיל הים ההודי"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-02-0500"
       }
      ]
     },
