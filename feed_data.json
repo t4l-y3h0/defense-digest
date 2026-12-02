@@ -325,63 +325,63 @@
   "2026-12-02-1800": {
    "date": "2026-12-02",
    "slot": "1800",
-   "wstart": "2026-12-01T22:51:00Z",
-   "wend": "2026-12-02T12:51:00Z",
+   "wstart": "2026-12-02T12:02:00Z",
+   "wend": "2026-12-02T12:59:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "IAI unveils Radar Guard system for enhanced air defense protection.",
-      "Boeing MQ-28 Ghost Bat completes first autonomous air-to-ground strike.",
-      "US Army tests Project FlyTrap for mobile counter-drone operations in Europe."
+      "U.S. Army tests mobile counter-drone systems on NATO's eastern flank.",
+      "UK establishes new Homeland Joint Command for hybrid threat response.",
+      "Boeing completes E-7A Wedgetail fleet upgrades for Australia."
      ],
      "he": [
-      "התעשייה האווירית חושפת את מערכת Radar Guard להגנה משופרת על מכ״מים.",
-      "הכטב״ם MQ-28 Ghost Bat של בואינג השלים תקיפה אוטונומית ראשונה מהאוויר לקרקע.",
-      "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב״מים באירופה."
+      "צבא ארה״ב בוחן מערכות הגנה ניידות נגד כטב״ם באגף המזרחי של נאט״ו.",
+      "בריטניה מקימה פיקוד משותף חדש להגנת המולדת מפני איומים היברידיים.",
+      "בואינג השלימה את שדרוג צי מטוסי ה-E-7A Wedgetail של אוסטרליה."
      ]
     }
    },
    "items": [
     {
-     "id": "A2",
+     "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
-      "UPDATE"
+      "CONFIRMED"
      ],
      "country": "US",
-     "countryHe": "ארה\"ב",
+     "countryHe": "ארה״ב",
      "type": "Counter-Drone",
-     "typeHe": "הגנה נגד כטב\"מים",
+     "typeHe": "הגנה נגד כטב״ם",
      "h": {
-      "en": "US Army Tests Project FlyTrap for Mobile Counter-Drone Operations",
-      "he": "צבא ארה\"ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב\"מים"
+      "en": "U.S. Army Deploys Project FlyTrap for Mobile C-UAS on NATO Eastern Flank",
+      "he": "צבא ארה״ב פורס את פרויקט FlyTrap להגנה ניידת נגד כטב״ם באגף המזרחי של נאט״ו"
      },
      "s": {
-      "en": "The US Army is testing Project FlyTrap on NATO's eastern flank to shift counter-drone systems from fixed sites to mobile, forward-deployed units. This initiative aims to protect combat troops from drone threats in real-time.",
-      "he": "צבא ארה\"ב בוחן את פרויקט FlyTrap באגף המזרחי של נאט\"ו כדי להעביר מערכות הגנה נגד כטב\"מים מאתרים קבועים ליחידות ניידות וקדמיות. יוזמה זו נועדה להגן על כוחות לוחמים מפני איומי כטב\"מים בזמן אמת."
+      "en": "The U.S. Army is shifting counter-drone operations from fixed sites to mobile platforms. Project FlyTrap is currently being tested with combat troops in Europe.",
+      "he": "צבא ארה״ב מעביר את פעילות ההגנה נגד כטב״ם מאתרים נייחים לפלטפורמות ניידות. פרויקט FlyTrap נבחן כעת עם כוחות לוחמים באירופה."
      },
      "what": {
-      "en": "Project FlyTrap integrates sensors and effectors onto mobile platforms, allowing them to move with combat formations. This addresses the vulnerability of static defense sites to evolving drone tactics.",
-      "he": "פרויקט FlyTrap משלב חיישנים ואמצעי נטרול על פלטפורמות ניידות, המאפשרים להם לנוע עם כוחות לוחמים. הדבר נותן מענה לפגיעות של אתרי הגנה סטטיים לטקטיקות כטב\"מים מתפתחות."
+      "en": "The U.S. Army has initiated testing of Project FlyTrap, a mobile counter-unmanned aerial system (C-UAS) capability, on NATO's eastern flank. This shift aims to provide frontline units with organic protection against drone threats, moving away from traditional static defensive infrastructure.",
+      "he": "צבא ארה״ב החל בבחינת פרויקט FlyTrap, יכולת ניידת להגנה נגד כטב״ם (C-UAS), באגף המזרחי של נאט״ו. המעבר נועד לספק ליחידות קדמיות הגנה אורגנית מפני איומי כטב״ם, תוך התרחקות מתשתית הגנה סטטית מסורתית."
      },
      "figs": {
-      "seller": "US Army",
+      "seller": "U.S. Army",
       "buyer": "N/A",
       "item": "Project FlyTrap",
       "val": "N/A",
       "deal_date": "2026-12-02",
       "rep_date": "2026-12-02",
-      "en": "seller: US Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-      "he": "יצרן/ספק: US Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      "en": "seller: U.S. Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: U.S. Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Mobile C-UAS capabilities are essential for modern maneuver warfare where drone threats are ubiquitous.",
-      "he": "יכולות C-UAS ניידות הן חיוניות ללוחמת תמרון מודרנית שבה איומי כטב\"מים נמצאים בכל מקום."
+      "en": "Enhances survivability of maneuver forces against the proliferation of low-cost drone threats in modern conflict zones.",
+      "he": "משפר את שרידות כוחות התמרון מול התרבות איומי הכטב״ם הזולים באזורי לחימה מודרניים."
      },
      "israel": {
-      "en": "N/A",
-      "he": "לא רלוונטי"
+      "en": "Israel remains a global leader in mobile C-UAS technology, often consulted by U.S. forces for lessons learned in urban and border defense.",
+      "he": "ישראל נותרה מובילה עולמית בטכנולוגיית C-UAS ניידת, ולעיתים קרובות מייעצת לכוחות ארה״ב בנוגע ללקחים מהגנה עירונית וגבולית."
      },
      "src": [
       {
@@ -397,26 +397,180 @@
      },
      "systems": [
       {
-       "id": "sys-2026-12-02-1800__a2",
+       "id": "sys-2026-12-02-1800__a1",
        "name_en": "Project FlyTrap",
-       "name_he": "Project FlyTrap (הגנה נגד כטב\"מים)",
-       "manufacturer": "US Army",
+       "name_he": "Project FlyTrap (הגנה נגד כטב״ם)",
+       "manufacturer": "U.S. Army",
        "country": "US",
        "category_en": "Air & Missile Defense System",
        "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: US Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-       "specs_he": "יצרן/ספק: US Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+       "specs_en": "seller: U.S. Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: U.S. Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
       }
      ],
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
      "photo_outlet": "Defence Industry Europe",
      "photo_credit_en": "Photo: Defence Industry Europe",
      "photo_credit_he": "תמונה: Defence Industry Europe",
-     "photo_caption_en": "Mobile C-UAS testing.",
-     "photo_caption_he": "ניסוי מערכות C-UAS ניידות.",
+     "photo_caption_en": "Project FlyTrap testing in Europe.",
+     "photo_caption_he": "בחינת פרויקט FlyTrap באירופה.",
      "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Command & Control",
+     "typeHe": "פיקוד ושליטה",
+     "h": {
+      "en": "UK Launches Homeland Joint Command to Counter Hybrid Threats",
+      "he": "בריטניה משיקה פיקוד משותף להגנת המולדת להתמודדות עם איומים היברידיים"
+     },
+     "s": {
+      "en": "The UK Ministry of Defence has centralized its homeland defense capabilities under a new command center in Aldershot. This move aims to streamline the military response to hybrid threats.",
+      "he": "משרד ההגנה הבריטי ריכז את יכולות הגנת המולדת שלו תחת מרכז פיקוד חדש באלדרשוט. המהלך נועד לייעל את התגובה הצבאית לאיומים היברידיים."
+     },
+     "what": {
+      "en": "On December 2, 2026, the UK opened the Homeland Joint Command center in Aldershot. This facility integrates various military response capabilities into a single command structure for the first time, specifically tasked with addressing hybrid threats to the UK mainland.",
+      "he": "ב-2 בדצמבר 2026, פתחה בריטניה את מרכז הפיקוד המשותף להגנת המולדת באלדרשוט. המתקן מאחד יכולות תגובה צבאיות שונות תחת מבנה פיקודי אחד לראשונה, ומשימתו הממוקדת היא התמודדות עם איומים היברידיים על אדמת בריטניה."
+     },
+     "figs": {
+      "seller": "UK MoD",
+      "buyer": "N/A",
+      "item": "Homeland Joint Command",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Centralization of command improves reaction times and coordination against non-kinetic and hybrid warfare tactics.",
+      "he": "ריכוז הפיקוד משפר את זמני התגובה והתיאום נגד טקטיקות לוחמה לא-קינטית והיברידית."
+     },
+     "israel": {
+      "en": "Israel's Home Front Command serves as a global benchmark for integrated civil-military defense, often studied by UK defense planners.",
+      "he": "פיקוד העורף הישראלי משמש אמת מידה עולמית להגנה אזרחית-צבאית משולבת, הנלמדת לעיתים קרובות על ידי מתכנני הגנה בריטים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/"
+      }
+     ],
+     "geo": {
+      "lat": 51.24,
+      "lng": -0.76,
+      "label_en": "Aldershot, UK",
+      "label_he": "אלדרשוט, בריטניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__d1",
+       "name_en": "Homeland Joint Command",
+       "name_he": "Homeland Joint Command (פיקוד ושליטה)",
+       "manufacturer": "UK MoD",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "New UK command center.",
+     "photo_caption_he": "מרכז הפיקוד הבריטי החדש.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "AEW&C",
+     "typeHe": "מטוס התראה מוקדמת",
+     "h": {
+      "en": "Australia Completes E-7A Wedgetail Fleet Upgrades",
+      "he": "אוסטרליה השלימה את שדרוג צי מטוסי ה-E-7A Wedgetail"
+     },
+     "s": {
+      "en": "Boeing has finalized the 11-year upgrade program for Australia's six E-7A Wedgetail aircraft. The fleet has now reached Final Operational Capability (FOC).",
+      "he": "בואינג סיימה את תוכנית השדרוג בת 11 השנים לשישה מטוסי E-7A Wedgetail של אוסטרליה. הצי הגיע כעת ליכולת מבצעית סופית (FOC)."
+     },
+     "what": {
+      "en": "The Royal Australian Air Force (RAAF) has achieved Final Operational Capability (FOC) for its E-7A Wedgetail fleet following a comprehensive 11-year modernization program led by Boeing. The upgrades were performed while maintaining the fleet's operational availability.",
+      "he": "חיל האוויר המלכותי האוסטרלי (RAAF) הגיע ליכולת מבצעית סופית (FOC) עבור צי מטוסי ה-E-7A Wedgetail שלו, בעקבות תוכנית מודרניזציה מקיפה בת 11 שנים בהובלת בואינג. השדרוגים בוצעו תוך שמירה על הזמינות המבצעית של הצי."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Australia",
+      "item": "E-7A Wedgetail Upgrades",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Boeing · buyer: Australia · item: E-7A Wedgetail Upgrades · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Australia · מערכת/פרויקט: E-7A Wedgetail Upgrades · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Ensures the E-7A remains a premier airborne early warning platform in the Indo-Pacific region.",
+      "he": "מבטיח שה-E-7A יישאר פלטפורמת התראה מוקדמת מובילה באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "IAI's ELTA Systems is a major competitor and partner in the global AEW&C market, providing similar radar technologies for various platforms.",
+      "he": "חברת אלתא מערכות של תע״א היא מתחרה ושותפה מרכזית בשוק ה-AEW&C העולמי, ומספקת טכנולוגיות מכ״ם דומות עבור פלטפורמות שונות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/boeing-says-one-of-australias-most-complex-upgrade-programs-is-complete-as-wedgetail-fleet-reaches-foc/"
+      }
+     ],
+     "geo": {
+      "lat": -35.28,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1800__b1",
+       "name_en": "E-7A Wedgetail Upgrades",
+       "name_he": "E-7A Wedgetail Upgrades (מטוס התראה מוקדמת)",
+       "manufacturer": "Boeing",
+       "country": "AU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Boeing · buyer: Australia · item: E-7A Wedgetail Upgrades · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: Boeing · רוכש/מפעיל: Australia · מערכת/פרויקט: E-7A Wedgetail Upgrades · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-one-of-Australias-most-complex-upgrade-programs-is-complete-as-Wedgetail-fleet-reaches-FOC.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "E-7A Wedgetail aircraft.",
+     "photo_caption_he": "מטוס E-7A Wedgetail.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      }
     }
    ],
@@ -433,16 +587,16 @@
    },
    "watch": {
     "en": [
-     "Monitor developments in the US Coast Guard MH-60R/CG helicopter program.",
-     "Track Russian military satellite reporting changes at the UN.",
-     "Observe the impact of the UK's new Homeland Joint Command.",
-     "Follow the progress of the Indian Navy's ASW-SWC vessel deliveries."
+     "Monitor Airshow China 2026 developments starting Dec 7.",
+     "Track U.S. Navy pilot retention crisis updates.",
+     "Follow developments in the Russian military satellite reporting shift.",
+     "Observe ongoing NATO Arctic force training in Finland."
     ],
     "he": [
-     "מעקב אחר התפתחויות בתוכנית מסוקי ה-MH-60R/CG של משמר החופים האמריקאי.",
-     "מעקב אחר שינויים בדיווחי לוויינים צבאיים רוסיים באו\"ם.",
-     "בחינת ההשפעה של פיקוד המולדת המשותף החדש של בריטניה.",
-     "מעקב אחר התקדמות מסירות כלי השיט ASW-SWC של הצי ההודי."
+     "מעקב אחר התפתחויות בתערוכת Airshow China 2026 החל מה-7 בדצמבר.",
+     "מעקב אחר עדכונים בנושא משבר שימור הטייסים בצי ארה״ב.",
+     "מעקב אחר ההתפתחויות בשינוי הדיווח של רוסיה על לוויינים צבאיים.",
+     "מעקב אחר אימוני כוח הארקטי של נאט״ו בפינלנד."
     ]
    },
    "edition_key": "2026-12-02-1800",
@@ -456,49 +610,49 @@
    },
    "photos": {
     "A1": {
-     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
-     "outlet": "EDR Magazine",
-     "caption_en": "Radar Guard system unveiling.",
-     "caption_he": "חשיפת מערכת Radar Guard.",
-     "credit_en": "Photo: EDR Magazine",
-     "credit_he": "תמונה: EDR Magazine",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "Conceptual illustration of an air defense radar protection system",
-     "context_reason": "The image depicts a conceptual visualization of a radar system being protected by a network, which directly aligns with the IAI Radar Guard system described in the article.",
-     "dimensions": "1024x683",
-     "local_src": "img/2026-12-02-1800/A1.jpg"
-    },
-    "B1": {
-     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
-     "outlet": "EDR Magazine",
-     "caption_en": "MQ-28 Ghost Bat during testing.",
-     "caption_he": "ה-MQ-28 Ghost Bat במהלך ניסוי.",
-     "credit_en": "Photo: EDR Magazine",
-     "credit_he": "תמונה: EDR Magazine",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Small Diameter Bomb (SDB) being released from an aircraft",
-     "context_reason": "The image shows a weapon release test, which directly corresponds to the story about the MQ-28 Ghost Bat's first air-to-ground weapon engagement.",
-     "dimensions": "1024x684",
-     "local_src": "img/2026-12-02-1800/B1.jpg"
-    },
-    "A2": {
      "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
      "outlet": "Defence Industry Europe",
-     "caption_en": "Mobile C-UAS testing.",
-     "caption_he": "ניסוי מערכות C-UAS ניידות.",
+     "caption_en": "Project FlyTrap testing in Europe.",
+     "caption_he": "בחינת פרויקט FlyTrap באירופה.",
      "credit_en": "Photo: Defence Industry Europe",
      "credit_he": "תמונה: Defence Industry Europe",
      "context_verified": true,
      "context_method": "heuristic",
      "context_confidence": 90,
      "context_visual": "the u.s. army is changing how it fights drones in europe, taking counter-drone systems out of fixed defensive sites and sending them forward with its combat troops. under project flytrap, the 2nd cavalry regiment (2cr) is testing the approach along nato's eastern flank, and v corps is plugging it into its corps-level electronic warfare network.",
-     "context_reason": "Article photo matched keywords: eastern, troops, the, fixed",
+     "context_reason": "Article photo matched keywords: sites, combat, europe, counter-drone",
      "dimensions": "1200x800",
-     "local_src": "img/2026-12-02-1800/A2.jpg"
+     "local_src": "img/2026-12-02-1800/A1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "New UK command center.",
+     "caption_he": "מרכז הפיקוד הבריטי החדש.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the uk opened a military operations centre in aldershot on 2 december, bringing the ministry of defence’s homeland defence capabilities under a single command for the first time. homeland joint command will oversee more than 19,000 military and civilian personnel and coordinate the armed forces’ response to threats ranging from cyber-attacks to sabotage.",
+     "context_reason": "Article photo matched keywords: homeland, response, capabilities, the",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-02-1800/D1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-one-of-Australias-most-complex-upgrade-programs-is-complete-as-Wedgetail-fleet-reaches-FOC.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "E-7A Wedgetail aircraft.",
+     "caption_he": "מטוס E-7A Wedgetail.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "australia has finished upgrading all six of its e-7a wedgetail surveillance aircraft, a job that took more than 11 years and had to be done while the planes kept flying operational missions. the project air5077 phase 5a upgrades have now reached final operating capability (foc), the royal australian air force (raaf) and boeing said.",
+     "context_reason": "Article photo matched keywords: final, foc, operational, aircraft",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-02-1800/B1.jpg"
     }
    }
   },
@@ -3819,10 +3973,6 @@
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/"
-      },
-      {
-       "t": "EDR Magazine",
-       "u": "https://www.edrmagazine.eu/boeing-mq-28-ghost-bat-successfully-executes-first-air-to-ground-strike"
       }
      ],
      "geo": {
@@ -3850,10 +4000,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-02-1200",
-      "2026-12-02-1800"
+      "2026-12-02-1200"
      ],
      "also": [
       {
@@ -5250,10 +5399,6 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/iai-says-its-new-radar-guard-system-is-designed-to-keep-air-defence-radars-operational-during-precision-guided-attacks/"
-      },
-      {
-       "t": "EDR Magazine",
-       "u": "https://www.edrmagazine.eu/iai-unveils-radar-guard-new-protection-solution-for-radars"
       }
      ],
      "note": {
@@ -5280,10 +5425,9 @@
        "specs_he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-02-1130",
-      "2026-12-02-1800"
+      "2026-12-02-1130"
      ],
      "also": [
       {
