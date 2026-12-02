@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-0100",
+ "updated_at": "2026-12-02-0200",
  "dates": [
+  "2026-12-02-0200",
   "2026-12-02-0100",
   "2026-12-02-0000",
   "2026-12-01-2300",
@@ -313,6 +314,170 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-02-0200": {
+   "date": "2026-12-02",
+   "slot": "0200",
+   "wstart": "2026-12-01T23:03:00Z",
+   "wend": "2026-12-02T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems demonstrates multi-layered C-UAS capabilities in Haifa.",
+      "Rheinmetall unveils MEC 80 semi-autonomous arsenal ship at Euronaval.",
+      "U.S. Army confirms successful LTAMDS cross-face missile flight test."
+     ],
+     "he": [
+      "אלביט מערכות מדגימה יכולות הגנה רב-שכבתית נגד כטב״מים בחיפה.",
+      "ריינמטאל חושפת את ספינת הארסנל החצי-אוטונומית MEC 80 בתערוכת Euronaval.",
+      "צבא ארה״ב מאשר ניסוי מוצלח של מערכת LTAMDS ביירוט טילים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. Army LTAMDS Radar Completes Cross-Face Missile Flight Test",
+      "he": "מכ״ם ה-LTAMDS של צבא ארה״ב השלים ניסוי יירוט טילים מוצלח"
+     },
+     "s": {
+      "en": "The U.S. Army's Lower Tier Air and Missile Defense Sensor (LTAMDS) successfully engaged an air-breathing target during a system-of-systems flight test in April 2026, with assets #7 and #8 now accepted.",
+      "he": "מכ״ם ה-LTAMDS של צבא ארה״ב יירט בהצלחה מטרה אווירית במהלך ניסוי טיסה משולב באפריל 2026, כאשר נכסים מס׳ 7 ו-8 התקבלו רשמית."
+     },
+     "what": {
+      "en": "The LTAMDS program has reached a significant milestone with the acceptance of radar assets #7 and #8. On April 28, 2026, the system successfully detected, tracked, and engaged an air-breathing target in a cross-face missile flight test, confirming its operational readiness.",
+      "he": "תוכנית ה-LTAMDS הגיעה לאבן דרך משמעותית עם קבלת נכסי המכ״ם מס׳ 7 ו-8. ב-28 באפריל 2026, המערכת זיהתה, עקבה ויירטה בהצלחה מטרה אווירית בניסוי טיסה, מה שמאשר את מוכנותה המבצעית."
+     },
+     "figs": {
+      "seller": "Raytheon",
+      "buyer": "U.S. Army",
+      "item": "LTAMDS Radar",
+      "val": "N/A",
+      "deal_date": "2026-04-28",
+      "rep_date": "2026-12-02",
+      "en": "seller: Raytheon · buyer: U.S. Army · item: LTAMDS Radar · deal_date: 2026-04-28 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Raytheon · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: LTAMDS Radar · תאריך: 2026-04-28 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "LTAMDS is the cornerstone of the U.S. Army's future air defense architecture, providing 360-degree coverage against advanced threats.",
+      "he": "ה-LTAMDS הוא אבן הפינה של ארכיטקטורת ההגנה האווירית העתידית של צבא ארה״ב, ומספק כיסוי של 360 מעלות נגד איומים מתקדמים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2127914584543477877"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "LTAMDS",
+       "name_he": "LTAMDS",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Air Defense Radar",
+       "category_he": "מכ״ם הגנה אווירית",
+       "specs_en": "360-degree AESA radar.",
+       "specs_he": "מכ״ם AESA בעל כיסוי 360 מעלות."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: NatSecLedger",
+     "photo_credit_he": "תמונה: NatSecLedger",
+     "photo_caption_en": "LTAMDS radar system.",
+     "photo_caption_he": "מערכת המכ״ם LTAMDS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany D1, UAE N/A, Azerbaijan N/A, Singapore N/A, India N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה D1, איחוד האמירויות לא רלוונטי, אזרבייג'ן לא רלוונטי, סינגפור לא רלוונטי, הודו לא רלוונטי, מרוקו לא רלוונטי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of Rheinmetall's MEC 80 integration with GMF 140.",
+     "Track further Elbit Systems C-UAS export contracts following Haifa demo.",
+     "Watch for U.S. Army LTAMDS deployment timelines.",
+     "Observe developments in Bab al-Mandeb Strait security."
+    ],
+    "he": [
+     "מעקב אחר התקדמות השילוב של ה-MEC 80 של ריינמטאל עם הפריגטה GMF 140.",
+     "מעקב אחר חוזי ייצוא נוספים למערכות הגנה נגד כטב״מים של אלביט מערכות לאחר ההדגמה בחיפה.",
+     "מעקב אחר לוחות זמנים לפריסת מערכת ה-LTAMDS של צבא ארה״ב.",
+     "מעקב אחר התפתחויות באבטחת מצר באב אל-מנדב."
+    ]
+   },
+   "edition_key": "2026-12-02-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Elbit-Systems-zeigt-mehrschichtige-Drohnenabwehr-mit-neuer-Skyburst-Munition-und-Iron-Hawk-Abfangdrohne_Bilder_Elbit-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Elbit Systems C-UAS demonstration.",
+     "caption_he": "הדגמת מערכות הגנה נגד כטב״מים של אלביט.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Elbit Systems C-UAS vehicle with weapon station and Skyburst ammunition",
+     "context_reason": "The image directly depicts the military hardware (C-UAS vehicle and ammunition) described in the article, confirming its relevance to the story.",
+     "dimensions": "1600x1033",
+     "local_src": "img/2026-12-02-0200/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg.webp",
+     "outlet": "Naval News",
+     "caption_en": "Rheinmetall MEC 80 concept.",
+     "caption_he": "קונספט ה-MEC 80 של ריינמטאל.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Artist impression of Rheinmetall MEC 80 arsenal ships and GMF 140 frigate",
+     "context_reason": "The image directly depicts the naval systems described in the article headline and summary, showing the MEC 80 and GMF 140 in a tactical formation.",
+     "dimensions": "1498x820",
+     "local_src": "img/2026-12-02-0200/D1.jpg"
+    }
+   }
+  },
   "2026-12-02-0100": {
    "date": "2026-12-02",
    "slot": "0100",
@@ -7742,9 +7907,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02-0200"
      ],
      "also": [
       {
@@ -7754,6 +7920,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Elbit Systems",
        "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems Demonstrates Multi-Layered C-UAS with Skyburst and Iron Hawk",
+        "he": "אלביט מערכות מדגימה הגנה רב-שכבתית נגד כטב״מים עם תחמושת Skyburst ומיירט Iron Hawk"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-02-0200"
       }
      ]
     },
@@ -17228,12 +17402,13 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg",
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-01-0200",
       "2026-12-01-0700",
       "2026-12-01-1200",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02-0200"
      ],
      "also": [
       {
