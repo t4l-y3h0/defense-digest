@@ -326,18 +326,18 @@
    "date": "2026-12-02",
    "slot": "1500",
    "wstart": "2026-12-02T12:02:00Z",
-   "wend": "2026-12-02T13:33:00Z",
+   "wend": "2026-12-02T13:41:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "Patria and NestAI launch SWARMR, an AI-driven drone swarm capable of post-deployment learning.",
-      "U.S. Army initiates Project FlyTrap to integrate mobile C-UAS capabilities directly with frontline combat units.",
-      "UK Ministry of Defence establishes the Homeland Joint Command to centralize national hybrid threat responses."
+      "IDF Chief of Staff announces expansion of Space Division and new AI-focused branch.",
+      "Patria and NestAI debut SWARMR, an AI-driven drone swarm system.",
+      "U.S. Army tests Project FlyTrap for mobile counter-drone operations in Europe."
      ],
      "he": [
-      "חברות Patria ו-NestAI משיקות את SWARMR, נחיל רחפנים מבוסס בינה מלאכותית המסוגל ללמידה לאחר פריסה.",
-      "צבא ארה״ב משיק את פרויקט FlyTrap לשילוב יכולות הגנה אווירית נגד כטב״ם ישירות עם יחידות לחימה בחזית.",
-      "משרד ההגנה הבריטי מקים את הפיקוד המשותף למולדת לריכוז המענה הלאומי לאיומים היברידיים."
+      "הרמטכ״ל מכריז על הרחבת מערך החלל והקמת זרוע חדשה ממוקדת בינה מלאכותית.",
+      "חברות Patria ו-NestAI משיקות את SWARMR, מערכת נחיל רחפנים מבוססת בינה מלאכותית.",
+      "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב״מים באירופה."
      ]
     }
    },
@@ -349,39 +349,116 @@
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "FI",
-     "countryHe": "פינלנד",
-     "type": "C-UAS / AI",
-     "typeHe": "הגנה נגד כטב״ם / בינה מלאכותית",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Strategy",
+     "typeHe": "אסטרטגיית הגנה",
      "h": {
-      "en": "Patria and NestAI Debut SWARMR AI Drone Swarm",
-      "he": "Patria ו-NestAI משיקות את נחיל הרחפנים מבוסס הבינה המלאכותית SWARMR"
+      "en": "IDF Chief of Staff Outlines Expansion of Space and AI Capabilities",
+      "he": "הרמטכ״ל מתווה את הרחבת יכולות החלל והבינה המלאכותית של צה״ל"
      },
      "s": {
-      "en": "Patria has unveiled SWARMR, an AI-driven drone swarm designed to evolve and reconfigure missions after deployment. The system represents a significant leap in autonomous swarm intelligence for European defense.",
-      "he": "חברת Patria חשפה את SWARMR, נחיל רחפנים מבוסס בינה מלאכותית שנועד להתפתח ולהגדיר מחדש משימות לאחר הפריסה. המערכת מהווה קפיצת מדרגה בבינה מלאכותית לנחילים עבור ההגנה האירופית."
+      "en": "IDF Chief of Staff Lt. Gen. Eyal Zamir announced plans to elevate the Space Division to a top-level unit. The military is also establishing a dedicated branch for unmanned systems and artificial intelligence.",
+      "he": "הרמטכ״ל רב-אלוף אייל זמיר הודיע על תוכניות להפוך את מערך החלל ליחידה ברמה עליונה. הצבא מקים גם זרוע ייעודית למערכות בלתי מאוישות ובינה מלאכותית."
      },
      "what": {
-      "en": "The SWARMR system, developed in partnership with NestAI, allows for mission-specific reconfiguration and continuous learning post-deployment. This capability enables the swarm to adapt to changing battlefield conditions without requiring manual intervention.",
-      "he": "מערכת SWARMR, שפותחה בשיתוף עם NestAI, מאפשרת הגדרה מחדש של משימות ולמידה רציפה לאחר הפריסה. יכולת זו מאפשרת לנחיל להסתגל לתנאי שדה משתנים ללא צורך בהתערבות ידנית."
+      "en": "Speaking at the DefenseTech Week conference, Lt. Gen. Zamir detailed the structural evolution of the IDF to meet modern technological threats, emphasizing the integration of space-based assets and AI-driven autonomous systems into the core military command structure.",
+      "he": "בנאומו בכנס DefenseTech Week, פירט הרמטכ״ל זמיר את האבולוציה המבנית של צה״ל כדי לעמוד באיומים טכנולוגיים מודרניים, תוך דגש על שילוב נכסי חלל ומערכות אוטונומיות מבוססות בינה מלאכותית במבנה הפיקוד הצבאי המרכזי."
+     },
+     "figs": {
+      "seller": "IDF",
+      "buyer": "N/A",
+      "item": "Space Division and AI Branch",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: IDF · item: Space Division and AI Branch · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: IDF · מערכת/פרויקט: Space Division and AI Branch · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This shift reflects the increasing importance of space dominance and autonomous warfare in the regional security landscape.",
+      "he": "שינוי זה משקף את החשיבות הגוברת של עליונות בחלל ולוחמה אוטונומית בנוף הביטחוני האזורי."
+     },
+     "israel": {
+      "en": "Direct IDF organizational restructuring led by the Chief of Staff.",
+      "he": "ארגון מחדש של צה״ל בהובלת הרמטכ״ל."
+     },
+     "src": [
+      {
+       "t": "manniefabian",
+       "u": "https://x.com/manniefabian/status/2128114130263367787"
+      }
+     ],
+     "geo": {
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1500__a1",
+       "name_en": "Space Division and AI Branch",
+       "name_he": "Space Division and AI Branch (אסטרטגיית הגנה)",
+       "manufacturer": "IDF",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: IDF · item: Space Division and AI Branch · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: IDF · מערכת/פרויקט: Space Division and AI Branch · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYiUdShWQAEkHAD.jpg",
+     "photo_outlet": "manniefabian",
+     "photo_credit_en": "Photo: manniefabian via Twitter",
+     "photo_credit_he": "תמונה: manniefabian דרך טוויטר",
+     "photo_caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir at DefenseTech Week.",
+     "photo_caption_he": "הרמטכ״ל רב-אלוף אייל זמיר בכנס DefenseTech Week.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Drone Swarm",
+     "typeHe": "נחיל רחפנים",
+     "h": {
+      "en": "Patria and NestAI Debut SWARMR AI Drone Swarm",
+      "he": "חברות Patria ו-NestAI משיקות את נחיל הרחפנים SWARMR"
+     },
+     "s": {
+      "en": "Finnish defense group Patria has unveiled SWARMR, an AI-driven drone swarm designed to evolve and learn after deployment. The system is highly reconfigurable for diverse mission profiles.",
+      "he": "קבוצת הביטחון הפינית Patria חשפה את SWARMR, נחיל רחפנים מבוסס בינה מלאכותית שנועד להתפתח וללמוד לאחר הפריסה. המערכת ניתנת להגדרה מחדש עבור מגוון פרופילי משימה."
+     },
+     "what": {
+      "en": "The SWARMR system utilizes advanced machine learning to adapt to battlefield conditions in real-time, allowing the swarm to maintain operational effectiveness even as mission parameters change.",
+      "he": "מערכת SWARMR משתמשת בלמידת מכונה מתקדמת כדי להסתגל לתנאי שדה הקרב בזמן אמת, מה שמאפשר לנחיל לשמור על יעילות מבצעית גם כאשר פרמטרי המשימה משתנים."
      },
      "figs": {
       "seller": "Patria",
       "buyer": "N/A",
-      "item": "SWARMR AI Swarm",
+      "item": "SWARMR Drone Swarm",
       "val": "N/A",
       "deal_date": "2026-12-02",
       "rep_date": "2026-12-02",
-      "en": "seller: Patria · item: SWARMR AI Swarm · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-      "he": "יצרן/ספק: Patria · מערכת/פרויקט: SWARMR AI Swarm · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      "en": "seller: Patria · item: SWARMR Drone Swarm · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Patria · מערכת/פרויקט: SWARMR Drone Swarm · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Autonomous, learning swarms are critical for overcoming modern air defense systems and saturating enemy sensors.",
-      "he": "נחילים אוטונומיים בעלי יכולת למידה הם קריטיים להתגברות על מערכות הגנה אווירית מודרניות ורוויית חיישני אויב."
+      "en": "Represents a significant leap in European autonomous swarm technology for tactical reconnaissance and strike.",
+      "he": "מהווה קפיצת מדרגה משמעותית בטכנולוגיית נחילים אוטונומיים אירופית לסיור ותקיפה טקטיים."
      },
      "israel": {
-      "en": "Israeli defense firms are global leaders in swarm technology; this development highlights the competitive landscape in European R&D.",
-      "he": "חברות ביטחוניות ישראליות הן מובילות עולמיות בטכנולוגיית נחילים; פיתוח זה מדגיש את התחרותיות במחקר ופיתוח אירופי."
+      "en": "N/A",
+      "he": "לא רלוונטי"
      },
      "src": [
       {
@@ -390,30 +467,30 @@
       }
      ],
      "geo": {
-      "lat": 60.16,
-      "lng": 24.93,
+      "lat": 60.1699,
+      "lng": 24.9384,
       "label_en": "Helsinki, Finland",
       "label_he": "הלסינקי, פינלנד"
      },
      "systems": [
       {
-       "id": "sys-2026-12-02-1500__a1",
-       "name_en": "SWARMR AI Swarm",
-       "name_he": "SWARMR AI Swarm (הגנה נגד כטב״ם / בינה מלאכותית)",
+       "id": "sys-2026-12-02-1500__b1",
+       "name_en": "SWARMR Drone Swarm",
+       "name_he": "SWARMR Drone Swarm (נחיל רחפנים)",
        "manufacturer": "Patria",
        "country": "FI",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: Patria · item: SWARMR AI Swarm · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-       "specs_he": "יצרן/ספק: Patria · מערכת/פרויקט: SWARMR AI Swarm · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Patria · item: SWARMR Drone Swarm · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "יצרן/ספק: Patria · מערכת/פרויקט: SWARMR Drone Swarm · תאריך: 2026-12-02 · דיווח: 2026-12-02"
       }
      ],
      "photo_url": "",
      "photo_outlet": "Defence Industry Europe",
      "photo_credit_en": "Photo: Defence Industry Europe",
      "photo_credit_he": "תמונה: Defence Industry Europe",
-     "photo_caption_en": "SWARMR AI drone swarm concept.",
-     "photo_caption_he": "קונספט נחיל הרחפנים SWARMR.",
+     "photo_caption_en": "Patria SWARMR concept.",
+     "photo_caption_he": "קונספט SWARMR של Patria.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -422,25 +499,25 @@
     {
      "id": "A2",
      "domain": "air",
-     "priority": "high",
+     "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
      "country": "US",
      "countryHe": "ארה״ב",
      "type": "C-UAS",
-     "typeHe": "הגנה נגד כטב״ם",
+     "typeHe": "הגנה נגד כטב״מים",
      "h": {
-      "en": "U.S. Army Tests Project FlyTrap for Mobile C-UAS",
-      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב״ם"
+      "en": "U.S. Army Tests Project FlyTrap for Mobile Counter-Drone Operations",
+      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב״מים"
      },
      "s": {
-      "en": "The U.S. Army is shifting counter-drone systems from fixed sites to mobile platforms integrated with frontline combat units. Project FlyTrap is currently undergoing testing on NATO's eastern flank.",
-      "he": "צבא ארה״ב מעביר מערכות הגנה נגד כטב״ם מאתרים נייחים לפלטפורמות ניידות המשולבות ביחידות לחימה בחזית. פרויקט FlyTrap נמצא כעת בשלבי ניסוי באגף המזרחי של נאט״ו."
+      "en": "The U.S. Army is shifting counter-drone systems from fixed sites to mobile platforms under Project FlyTrap. The system is currently being tested on NATO's eastern flank.",
+      "he": "צבא ארה״ב מעביר מערכות הגנה נגד כטב״מים מאתרים נייחים לפלטפורמות ניידות במסגרת פרויקט FlyTrap. המערכת נבחנת כעת באגף המזרחי של נאט״ו."
      },
      "what": {
-      "en": "Project FlyTrap focuses on moving C-UAS capabilities forward with maneuver forces, ensuring protection against drone threats in high-intensity conflict zones. This marks a departure from static air defense models.",
-      "he": "פרויקט FlyTrap מתמקד בהעברת יכולות הגנה נגד כטב״ם קדימה עם כוחות תמרון, כדי להבטיח הגנה מפני איומי כטב״ם באזורי לחימה בעצימות גבוהה. מדובר בשינוי ממודלים של הגנה אווירית סטטית."
+      "en": "Project FlyTrap integrates sensors and effectors onto combat vehicles, allowing units to maintain air defense coverage while on the move, addressing the threat of small, tactical drones.",
+      "he": "פרויקט FlyTrap משלב חיישנים ואמצעי יירוט על גבי רכבים קרביים, מה שמאפשר ליחידות לשמור על כיסוי הגנה אווירית תוך כדי תנועה, ובכך להתמודד עם איום הכטב״מים הטקטיים הקטנים."
      },
      "figs": {
       "seller": "U.S. Army",
@@ -453,12 +530,12 @@
       "he": "יצרן/ספק: U.S. Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Mobile C-UAS is essential for protecting ground forces against the proliferation of low-cost, lethal drones.",
-      "he": "הגנה ניידת נגד כטב״ם חיונית להגנה על כוחות קרקעיים מפני התפשטות כטב״מים קטלניים וזולים."
+      "en": "Crucial for modern maneuver warfare where drone threats are ubiquitous.",
+      "he": "קריטי ללוחמת תמרון מודרנית שבה איומי כטב״מים נמצאים בכל מקום."
      },
      "israel": {
-      "en": "Israel's experience with mobile C-UAS, such as those integrated into armored vehicles, remains a benchmark for this U.S. initiative.",
-      "he": "הניסיון הישראלי בהגנה ניידת נגד כטב״ם, כגון אלו המשולבים ברק״ם, נותר אמת מידה ליוזמה אמריקאית זו."
+      "en": "N/A",
+      "he": "לא רלוונטי"
      },
      "src": [
       {
@@ -467,16 +544,16 @@
       }
      ],
      "geo": {
-      "lat": 38.89,
-      "lng": -77.03,
-      "label_en": "Washington D.C., USA",
-      "label_he": "וושינגטון די.סי., ארה״ב"
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
      },
      "systems": [
       {
        "id": "sys-2026-12-02-1500__a2",
        "name_en": "Project FlyTrap",
-       "name_he": "Project FlyTrap (הגנה נגד כטב״ם)",
+       "name_he": "Project FlyTrap (הגנה נגד כטב״מים)",
        "manufacturer": "U.S. Army",
        "country": "US",
        "category_en": "Air & Missile Defense System",
@@ -489,8 +566,8 @@
      "photo_outlet": "Defence Industry Europe",
      "photo_credit_en": "Photo: Defence Industry Europe",
      "photo_credit_he": "תמונה: Defence Industry Europe",
-     "photo_caption_en": "Project FlyTrap testing.",
-     "photo_caption_he": "ניסויי פרויקט FlyTrap.",
+     "photo_caption_en": "Project FlyTrap mobile C-UAS testing.",
+     "photo_caption_he": "ניסויי מערכת C-UAS ניידת במסגרת פרויקט FlyTrap.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
@@ -500,26 +577,26 @@
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
    "runnotes": {
     "en": [
-     "Reader profile applied: 2 full items, 0 briefly noted.",
-     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
     ],
     "he": [
-     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
-     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
     ]
    },
    "watch": {
     "en": [
-     "Monitor K-DEX 2026 developments in Seoul.",
-     "Track Russian 305E missile debut at Airshow China.",
-     "Follow UK Homeland Joint Command operational status.",
-     "Observe U.S. Navy pilot retention crisis updates."
+     "Monitor developments in the IDF Space Division expansion.",
+     "Track the deployment of Project FlyTrap in Eastern Europe.",
+     "Follow the progress of the SWARMR drone swarm testing.",
+     "Watch for further updates on the Strait of Hormuz tanker incident."
     ],
     "he": [
-     "מעקב אחר התפתחויות בתערוכת K-DEX 2026 בסיאול.",
-     "מעקב אחר הופעת הבכורה של טיל ה-305E הרוסי בתערוכת האוויר בסין.",
-     "מעקב אחר הסטטוס המבצעי של הפיקוד המשותף למולדת בבריטניה.",
-     "מעקב אחר עדכונים בנושא משבר שימור הטייסים בצי ארה״ב."
+     "מעקב אחר התפתחויות בהרחבת מערך החלל של צה״ל.",
+     "מעקב אחר פריסת פרויקט FlyTrap במזרח אירופה.",
+     "מעקב אחר התקדמות ניסויי נחיל הרחפנים SWARMR.",
+     "מעקב אחר עדכונים נוספים בנוגע לתקרית המכלית במצר הורמוז."
     ]
    },
    "edition_key": "2026-12-02-1500",
@@ -532,18 +609,33 @@
     ]
    },
    "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYiUdShWQAEkHAD.jpg",
+     "outlet": "manniefabian",
+     "caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir at DefenseTech Week.",
+     "caption_he": "הרמטכ״ל רב-אלוף אייל זמיר בכנס DefenseTech Week.",
+     "credit_en": "Photo: manniefabian via Twitter",
+     "credit_he": "תמונה: manniefabian דרך טוויטר",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IDF Chief of Staff Lt. Gen. Eyal Zamir speaking at a defense technology conference",
+     "context_reason": "The image shows the official mentioned in the story speaking at a relevant defense technology event, which directly supports the context of the article.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-02-1500/A1.jpg"
+    },
     "A2": {
      "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
      "outlet": "Defence Industry Europe",
-     "caption_en": "Project FlyTrap testing.",
-     "caption_he": "ניסויי פרויקט FlyTrap.",
+     "caption_en": "Project FlyTrap mobile C-UAS testing.",
+     "caption_he": "ניסויי מערכת C-UAS ניידת במסגרת פרויקט FlyTrap.",
      "credit_en": "Photo: Defence Industry Europe",
      "credit_he": "תמונה: Defence Industry Europe",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
      "context_confidence": 95,
-     "context_visual": "U.S. Army Stryker vehicle firing in a field training exercise",
-     "context_reason": "The image depicts a U.S. Army Stryker vehicle, which is consistent with the 2nd Cavalry Regiment's equipment and the context of mobile combat testing described in the article.",
+     "context_visual": "U.S. Army Stryker vehicle firing during a field exercise",
+     "context_reason": "The image depicts a U.S. Army Stryker vehicle, which is consistent with the mobile platforms used by the 2nd Cavalry Regiment for counter-drone testing in Europe.",
      "dimensions": "1200x800",
      "local_src": "img/2026-12-02-1500/A2.jpg"
     }
@@ -3805,16 +3897,18 @@
    "wstart": "2026-12-01T18:03:00Z",
    "wend": "2026-12-01T19:03:00Z",
    "digest": {
-    "bluf": [
-     "German aerospace startup POLARIS Spaceplanes advances flight preparations for its 1-ton VESTA missile-carrier prototype.",
-     "U.S. Navy leadership reports severe retention crises among pilots and flight officers, impacting force readiness.",
-     "British MoD secures substantial private-sector financing commitments, including multi-billion institutional pledges to scale domestic defense output."
-    ],
-    "he": [
-     "חברת הזינוק הגרמנית POLARIS Spaceplanes מקדמת את הכנות הטיסה עבור אב-טיפוס נושא הטילים VESTA במשקל טון אחד.",
-     "הנהגת הצי של ארה״ב מדווחת על משבר שימור חמור בקרב טייסים וקציני טיסה, המשפיע על מוכנות הכוחות.",
-     "משרד ההבטחגה הבריטי מבטיח התחייבויות מימון מהמגזר הפרטי, כולל התחייבויות מוסדיות של מיליארדי דולרים להרחבת הייצור הביטחוני."
-    ]
+    "bluf": {
+     "en": [
+      "German aerospace startup POLARIS Spaceplanes advances flight preparations for its 1-ton VESTA missile-carrier prototype.",
+      "U.S. Navy leadership reports severe retention crises among pilots and flight officers, impacting force readiness.",
+      "British MoD secures substantial private-sector financing commitments, including multi-billion institutional pledges to scale domestic defense output."
+     ],
+     "he": [
+      "חברת הזינוק הגרמנית POLARIS Spaceplanes מקדמת את הכנות הטיסה עבור אב-טיפוס נושא הטילים VESTA במשקל טון אחד.",
+      "הנהגת הצי של ארה״ב מדווחת על משבר שימור חמור בקרב טייסים וקציני טיסה, המשפיע על מוכנות הכוחות.",
+      "משרד ההבטחגה הבריטי מבטיח התחייבויות מימון מהמגזר הפרטי, כולל התחייבויות מוסדיות של מיליארדי דולרים להרחבת הייצור הביטחוני."
+     ]
+    }
    },
    "items": [
     {
