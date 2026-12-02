@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-02-1200",
+ "updated_at": "2026-12-02-1300",
  "dates": [
+  "2026-12-02-1300",
   "2026-12-02-1200",
   "2026-12-02-0900",
   "2026-12-02-0500",
@@ -319,6 +320,263 @@
   }
  ],
  "digests": {
+  "2026-12-02-1300": {
+   "date": "2026-12-02",
+   "slot": "1300",
+   "wstart": "2026-12-02T10:02:00Z",
+   "wend": "2026-12-02T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel successfully completes the first flight test of the Arrow 4 interceptor.",
+      "EUNAVFOR Operation ATALANTA conducts its first-ever flag verification boarding of a Russian shadow fleet tanker.",
+      "China unveils a new drone capable of being launched from a standard 125mm tank gun."
+     ],
+     "he": [
+      "ישראל השלימה בהצלחה את ניסוי הטיסה הראשון של מיירט ה-Arrow 4.",
+      "כוח המשימה הימי של האיחוד האירופי ביצע לראשונה בדיקת דגל למכלית של צי הצללים הרוסי.",
+      "סין חשפה כטב״ם חדש המסוגל להיורה מתוך קנה טנק סטנדרטי בקוטר 125 מ״מ."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "EUNAVFOR Operation ATALANTA Boards Russian Shadow Fleet Tanker",
+      "he": "כוח המשימה הימי של האיחוד האירופי עלה על מכלית של צי הצללים הרוסי"
+     },
+     "s": {
+      "en": "Operation ATALANTA conducted its first-ever flag verification boarding of the EU-sanctioned tanker Soufia 1 in the Arabian Sea. The vessel was found to be sailing without a flag.",
+      "he": "מבצע אטאלנטה ביצע לראשונה בדיקת דגל למכלית Soufia 1, הנתונה לסנקציות של האיחוד האירופי, בים הערבי. הספינה נמצאה מפליגה ללא דגל."
+     },
+     "what": {
+      "en": "The boarding occurred on December 1, 2026, as part of efforts to monitor and enforce sanctions against the Russian shadow fleet. The tanker was intercepted in the Arabian Sea.",
+      "he": "העלייה לסיפון התרחשה ב-1 בדצמבר 2026, כחלק מהמאמצים לנטר ולאכוף סנקציות נגד צי הצללים הרוסי. המכלית יורטה בים הערבי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Soufia 1 Tanker",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "item: Soufia 1 Tanker · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "מערכת/פרויקט: Soufia 1 Tanker · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This action highlights the EU's increasing assertiveness in policing maritime sanctions and countering illicit Russian shipping activities.",
+      "he": "פעולה זו מדגישה את הנחישות הגוברת של האיחוד האירופי באכיפת סנקציות ימיות ובסיכול פעילות ספנות רוסית בלתי חוקית."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/"
+      }
+     ],
+     "geo": {
+      "lat": 15.0,
+      "lng": 60.0,
+      "label_en": "Arabian Sea",
+      "label_he": "הים הערבי"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1300__d1",
+       "name_en": "Soufia 1 Tanker",
+       "name_he": "Soufia 1 Tanker (ביטחון ימי)",
+       "manufacturer": "EU",
+       "country": "EU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Soufia 1 Tanker · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+       "specs_he": "מערכת/פרויקט: Soufia 1 Tanker · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/EUNAVFOR-Operation-ATALANTA-Conducts-First-Shadow-Fleet-Boarding-in-Arabian-Sea-2-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: EUNAVFOR",
+     "photo_credit_he": "תמונה: EUNAVFOR",
+     "photo_caption_en": "EUNAVFOR boarding team on the Soufia 1.",
+     "photo_caption_he": "צוות השתלטות של EUNAVFOR על ה-Soufia 1.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "China Develops Drone Launchable from Tank Gun",
+      "he": "סין פיתחה כטב״ם שניתן לשיגור מקנה טנק"
+     },
+     "s": {
+      "en": "China has developed a small drone capable of being fired from a 125mm tank gun. The drone remains folded inside the shell until it exits the barrel.",
+      "he": "סין פיתחה כטב״ם קטן המסוגל להיורה מתוך קנה טנק בקוטר 125 מ״מ. הכטב״ם נשאר מקופל בתוך הפגז עד ליציאתו מהקנה."
+     },
+     "what": {
+      "en": "The system features wings and propellers that deploy after the round leaves the barrel. It is scheduled to be displayed at Airshow China.",
+      "he": "המערכת כוללת כנפיים ומדחפים שנפרסים לאחר שהפגז עוזב את הקנה. המערכת צפויה להיות מוצגת בתערוכת Airshow China."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Tank-launched drone",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "item: Tank-launched drone · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "מערכת/פרויקט: Tank-launched drone · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "This technology provides tanks with organic, long-range reconnaissance and strike capabilities without needing external support.",
+      "he": "טכנולוגיה זו מעניקה לטנקים יכולות סיור ותקיפה אורגניות לטווח ארוך ללא צורך בסיוע חיצוני."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/china-develops-drone-that-launches-from-a-tank-gun/"
+      }
+     ],
+     "geo": {
+      "lat": 22.27,
+      "lng": 113.56,
+      "label_en": "Zhuhai, China",
+      "label_he": "ג'והאי, סין"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-02-1300__b1",
+       "name_en": "Tank-launched drone",
+       "name_he": "Tank-launched drone (מערכות בלתי מאוישות)",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: Tank-launched drone · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+       "specs_he": "מערכת/פרויקט: Tank-launched drone · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_203.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "Tank-launched drone concept.",
+     "photo_caption_he": "קונספט של כטב״ם משוגר טנק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (none), UAE (none), Azerbaijan (none), Singapore (none), India (none), Morocco (none)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (ללא), איחוד האמירויות (ללא), אזרבייג'ן (ללא), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Airshow China 2026 for further drone developments.",
+     "Track EUNAVFOR operations against Russian shadow fleet vessels.",
+     "Follow up on Arrow 4 serial production timelines.",
+     "Observe potential integration of tank-launched drones in other militaries."
+    ],
+    "he": [
+     "מעקב אחר תערוכת Airshow China 2026 להתפתחויות נוספות בתחום הכטב״מים.",
+     "מעקב אחר פעילות EUNAVFOR נגד ספינות צי הצללים הרוסי.",
+     "מעקב אחר לוחות זמנים לייצור סדרתי של ה-Arrow 4.",
+     "מעקב אחר שילוב פוטנציאלי של כטב״מים משוגרי טנק בצבאות אחרים."
+    ]
+   },
+   "edition_key": "2026-12-02-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-completes-first-Arrow-4-missile-defense-interceptor-flight-test-prepares-for-serial-production.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Arrow 4 interceptor during flight test.",
+     "caption_he": "מיירט ה-Arrow 4 במהלך ניסוי טיסה.",
+     "credit_en": "Photo: @inbarspace via X",
+     "credit_he": "תמונה: @inbarspace דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Missile interceptor during flight test",
+     "context_reason": "The image depicts a missile interceptor launch, which directly corresponds to the story about the Arrow 4 flight test.",
+     "dimensions": "1114x832",
+     "local_src": "img/2026-12-02-1300/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/EUNAVFOR-Operation-ATALANTA-Conducts-First-Shadow-Fleet-Boarding-in-Arabian-Sea-2-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "EUNAVFOR boarding team on the Soufia 1.",
+     "caption_he": "צוות השתלטות של EUNAVFOR על ה-Soufia 1.",
+     "credit_en": "Photo: EUNAVFOR",
+     "credit_he": "תמונה: EUNAVFOR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "EUNAVFOR naval vessel conducting a boarding operation on a large tanker",
+     "context_reason": "The image directly depicts a naval vessel alongside a tanker, which is the exact subject matter of the Operation ATALANTA boarding story.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-02-1300/D1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_203.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Tank-launched drone concept.",
+     "caption_he": "קונספט של כטב״ם משוגר טנק.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A small, unfolded drone displayed next to a tank-launched projectile casing.",
+     "context_reason": "The image directly depicts the drone technology described in the article, showing the drone in its deployed state alongside the projectile housing.",
+     "dimensions": "1400x887",
+     "local_src": "img/2026-12-02-1300/B1.jpg"
+    }
+   }
+  },
   "2026-12-02-1200": {
    "date": "2026-12-02",
    "slot": "1200",
@@ -388,6 +646,10 @@
       {
        "t": "EDR Magazine",
        "u": "https://www.edrmagazine.eu/israel-mod-and-iai-reveal-at-defensetech-week-we-recently-conducted-the-first-flight-test-of-the-arrow-4-missile-defense-system"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/israel-completes-first-arrow-4-missile-defense-interceptor-flight-test-prepares-for-serial-production/"
       }
      ],
      "geo": {
@@ -417,7 +679,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-02-1300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Israel Completes First Flight Test of Arrow 4 Interceptor",
+        "he": "ישראל השלימה את ניסוי הטיסה הראשון של מיירט ה-Arrow 4"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-02-1300"
+      }
+     ]
     },
     {
      "id": "B1",
