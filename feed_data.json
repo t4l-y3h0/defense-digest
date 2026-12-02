@@ -325,100 +325,25 @@
   "2026-12-02-1800": {
    "date": "2026-12-02",
    "slot": "1800",
-   "wstart": "2026-12-02T12:02:00Z",
-   "wend": "2026-12-02T13:23:00Z",
+   "wstart": "2026-12-02T03:25:00Z",
+   "wend": "2026-12-02T13:25:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "IDF Chief of Staff announces expansion of Space Division and new AI/Unmanned branch.",
-      "UK launches Homeland Joint Command to centralize defense against hybrid threats.",
-      "US Army tests mobile counter-drone systems under Project FlyTrap on NATO's eastern flank."
+      "Israel successfully conducts first flight test of Arrow 4 interceptor.",
+      "Boeing MQ-28 Ghost Bat executes first autonomous air-to-ground strike.",
+      "US Army tests Project FlyTrap for mobile C-UAS on NATO's eastern flank.",
+      "UK establishes new Homeland Joint Command for hybrid threat response."
      ],
      "he": [
-      "הרמטכ״ל מכריז על הרחבת מערך החלל והקמת זרוע חדשה לבינה מלאכותית וכטב״מים.",
-      "בריטניה משיקה פיקוד משותף למולדת לריכוז ההגנה מפני איומים היברידיים.",
-      "צבא ארה״ב בוחן מערכות הגנה ניידות נגד כטב״מים במסגרת פרויקט FlyTrap באגף המזרחי של נאט״ו."
+      "ישראל השלימה בהצלחה ניסוי טיסה ראשון במיירט חץ 4.",
+      "כטב״ם MQ-28 Ghost Bat של בואינג ביצע תקיפה אוויר-קרקע אוטונומית ראשונה.",
+      "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה אווירית ניידת באגף המזרחי של נאט״ו.",
+      "בריטניה הקימה פיקוד משותף חדש להגנת המולדת מפני איומים היברידיים."
      ]
     }
    },
    "items": [
-    {
-     "id": "A1",
-     "domain": "air",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IL",
-     "countryHe": "ישראל",
-     "type": "Defense Organization",
-     "typeHe": "ארגון ביטחוני",
-     "h": {
-      "en": "IDF Chief of Staff Outlines Future Force Structure with New Space and AI Branches",
-      "he": "הרמטכ״ל מתווה את מבנה הכוח העתידי עם זרועות חלל ובינה מלאכותית חדשות"
-     },
-     "s": {
-      "en": "Lt. Gen. Eyal Zamir announced plans to elevate the IDF Space Division and establish a dedicated branch for unmanned systems and AI. The move aims to modernize the military's response to emerging technological threats.",
-      "he": "רב-אלוף אייל זמיר הודיע על תוכניות לשדרוג מערך החלל של צה״ל והקמת זרוע ייעודית לכטב״מים ובינה מלאכותית. המהלך נועד למודרניזציה של תגובת הצבא לאיומים טכנולוגיים מתהווים."
-     },
-     "what": {
-      "en": "Speaking at DefenseTech Week, IDF Chief of Staff Lt. Gen. Eyal Zamir confirmed that the military is restructuring to integrate space, AI, and unmanned systems into top-level command branches. This transition reflects the growing importance of non-kinetic and autonomous warfare in Israel's defense doctrine.",
-      "he": "בנאום בכנס DefenseTech Week, אישר הרמטכ״ל רב-אלוף אייל זמיר כי הצבא עובר ארגון מחדש כדי לשלב את מערכי החלל, הבינה המלאכותית והמערכות הבלתי מאוישות לדרגי פיקוד עליונים. המעבר משקף את החשיבות הגוברת של לוחמה לא-קינטית ואוטונומית בדוקטרינת ההגנה של ישראל."
-     },
-     "figs": {
-      "seller": "IDF",
-      "buyer": "N/A",
-      "item": "Force Restructuring",
-      "val": "N/A",
-      "deal_date": "2026-12-02",
-      "rep_date": "2026-12-02",
-      "en": "seller: IDF · item: Force Restructuring · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-      "he": "יצרן/ספק: IDF · מערכת/פרויקט: Force Restructuring · תאריך: 2026-12-02 · דיווח: 2026-12-02"
-     },
-     "why": {
-      "en": "Centralizing AI and space capabilities allows for faster decision-making and better integration of advanced sensors in multi-domain operations.",
-      "he": "ריכוז יכולות בינה מלאכותית וחלל מאפשר קבלת החלטות מהירה יותר ושילוב טוב יותר של חיישנים מתקדמים בפעולות רב-זירתיות."
-     },
-     "israel": {
-      "en": "This is a direct strategic shift by the IDF to maintain technological superiority in the Middle East.",
-      "he": "זהו שינוי אסטרטגי ישיר של צה״ל לשמירה על עליונות טכנולוגית במזרח התיכון."
-     },
-     "src": [
-      {
-       "t": "manniefabian",
-       "u": "https://x.com/manniefabian/status/2128114130263367787"
-      }
-     ],
-     "geo": {
-      "lat": 32.08,
-      "lng": 34.78,
-      "label_en": "Tel Aviv, Israel",
-      "label_he": "תל אביב, ישראל"
-     },
-     "photo_url": "https://pbs.twimg.com/media/HYiUdShWQAEkHAD.jpg",
-     "photo_outlet": "manniefabian",
-     "photo_credit_en": "Photo: Mannie Fabian via X",
-     "photo_credit_he": "תמונה: מני פביאן דרך X",
-     "photo_caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir at DefenseTech Week.",
-     "photo_caption_he": "הרמטכ״ל רב-אלוף אייל זמיר בכנס DefenseTech Week.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-02-1800__a1",
-       "name_en": "Force Restructuring",
-       "name_he": "Force Restructuring (ארגון ביטחוני)",
-       "manufacturer": "IDF",
-       "country": "IL",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: IDF · item: Force Restructuring · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-       "specs_he": "יצרן/ספק: IDF · מערכת/פרויקט: Force Restructuring · תאריך: 2026-12-02 · דיווח: 2026-12-02"
-      }
-     ]
-    },
     {
      "id": "A2",
      "domain": "air",
@@ -429,18 +354,18 @@
      "country": "US",
      "countryHe": "ארה״ב",
      "type": "C-UAS",
-     "typeHe": "הגנה נגד כטב״מים",
+     "typeHe": "הגנה נגד כטב״ם",
      "h": {
-      "en": "US Army Tests Mobile Counter-Drone Systems on NATO's Eastern Flank",
-      "he": "צבא ארה״ב בוחן מערכות הגנה ניידות נגד כטב״מים באגף המזרחי של נאט״ו"
+      "en": "US Army Tests Project FlyTrap for Mobile C-UAS",
+      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap להגנה ניידת נגד כטב״מים"
      },
      "s": {
-      "en": "The US Army is testing Project FlyTrap, moving counter-drone systems from fixed sites to mobile combat units. This shift addresses the evolving drone threat environment in Europe.",
-      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap, המעביר מערכות הגנה נגד כטב״מים מאתרים קבועים ליחידות קרביות ניידות. המהלך מתמודד עם סביבת איומי הכטב״מים המשתנה באירופה."
+      "en": "The US Army is testing Project FlyTrap on NATO's eastern flank to provide mobile counter-drone capabilities. The system is designed to move with combat troops rather than remaining in fixed defensive sites.",
+      "he": "צבא ארה״ב בוחן את פרויקט FlyTrap באגף המזרחי של נאט״ו כדי לספק יכולות הגנה ניידות נגד כטב״מים. המערכת מתוכננת לנוע עם כוחות הלוחמים במקום להישאר באתרים הגנתיים קבועים."
      },
      "what": {
-      "en": "Project FlyTrap focuses on integrating C-UAS capabilities directly with maneuver forces. By moving these systems forward, the Army aims to provide immediate protection against tactical drones during combat operations.",
-      "he": "פרויקט FlyTrap מתמקד בשילוב יכולות הגנה נגד כטב״מים ישירות עם כוחות תמרון. על ידי העברת מערכות אלו קדימה, הצבא שואף לספק הגנה מיידית מפני כטב״מים טקטיים במהלך פעולות קרביות."
+      "en": "Project FlyTrap integrates various sensors and effectors into a mobile platform, allowing units to maintain air superiority in contested environments. This shift reflects the Army's adaptation to the proliferation of small, tactical drones in modern warfare.",
+      "he": "פרויקט FlyTrap משלב חיישנים ואמצעי השפעה שונים בפלטפורמה ניידת, המאפשרת ליחידות לשמור על עליונות אווירית בסביבות מאוימות. שינוי זה משקף את התאמת הצבא לתפוצה של כטב״מים טקטיים קטנים בלוחמה המודרנית."
      },
      "figs": {
       "seller": "US Army",
@@ -453,12 +378,12 @@
       "he": "יצרן/ספק: US Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Mobile C-UAS is critical for protecting ground forces from the proliferation of low-cost, lethal drones in modern conflict.",
-      "he": "הגנה ניידת נגד כטב״מים היא קריטית להגנה על כוחות קרקעיים מפני התפשטות כטב״מים קטלניים וזולים בסכסוך מודרני."
+      "en": "Mobile C-UAS is critical for protecting maneuver forces against the increasing threat of loitering munitions and reconnaissance drones.",
+      "he": "הגנה ניידת נגד כטב״מים היא קריטית להגנה על כוחות תמרון מפני האיום הגובר של חימושים משוטטים וכטב״מי סיור."
      },
      "israel": {
-      "en": "Israel's experience with C-UAS is often a benchmark for these US Army initiatives.",
-      "he": "הניסיון של ישראל בהגנה נגד כטב״מים מהווה לעיתים קרובות אמת מידה ליוזמות אלו של צבא ארה״ב."
+      "en": "N/A",
+      "he": "לא רלוונטי"
      },
      "src": [
       {
@@ -467,30 +392,109 @@
       }
      ],
      "geo": {
-      "lat": 52.0,
-      "lng": 20.0,
-      "label_en": "Eastern Europe",
-      "label_he": "מזרח אירופה"
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Poland",
+      "label_he": "פולין"
      },
+     "systems": [
+      {
+       "name_en": "Project FlyTrap",
+       "name_he": "פרויקט FlyTrap",
+       "manufacturer": "US Army",
+       "country": "USA",
+       "category_en": "Mobile C-UAS",
+       "category_he": "מערכת הגנה ניידת נגד כטב״מים",
+       "specs_en": "Integrated mobile sensor and effector suite.",
+       "specs_he": "חבילת חיישנים ואמצעי השפעה ניידים משולבים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Project FlyTrap testing.",
+     "photo_caption_he": "ניסויי פרויקט FlyTrap.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Radar Protection",
+     "typeHe": "הגנה למכ״ם",
+     "h": {
+      "en": "IAI Unveils Radar Guard for Radar Protection",
+      "he": "התעשייה האווירית חשפה את Radar Guard להגנה על מכ״מים"
      },
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
-     "photo_outlet": "Defence Industry Europe",
+     "s": {
+      "en": "IAI has unveiled Radar Guard, a new multilayered protection system designed to safeguard air defense radars. The system is intended to counter threats targeting critical radar infrastructure.",
+      "he": "התעשייה האווירית חשפה את Radar Guard, מערכת הגנה רב-שכבתית חדשה שנועדה להגן על מכ״מי הגנה אווירית. המערכת נועדה להתמודד עם איומים המכוונים לתשתיות מכ״ם קריטיות."
+     },
+     "what": {
+      "en": "Radar Guard provides a defensive layer for radar sites, utilizing advanced detection and neutralization technologies to prevent damage from loitering munitions or other precision-guided threats.",
+      "he": "Radar Guard מספק שכבת הגנה לאתרי מכ״ם, תוך שימוש בטכנולוגיות גילוי ונטרול מתקדמות כדי למנוע נזק מחימושים משוטטים או איומים מונחים מדויקים אחרים."
+     },
+     "figs": {
+      "seller": "IAI",
+      "buyer": "N/A",
+      "item": "Radar Guard",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-02",
+      "en": "seller: IAI · item: Radar Guard · deal_date: 2026-12-01 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Protecting radar assets is vital for maintaining the integrity of air defense networks in modern conflict.",
+      "he": "הגנה על נכסי מכ״ם חיונית לשמירה על שלמות רשתות ההגנה האווירית בלוחמה מודרנית."
+     },
+     "israel": {
+      "en": "Developed by IAI, this system enhances Israel's defensive posture.",
+      "he": "המערכת, שפותחה על ידי התעשייה האווירית, משפרת את עמדת ההגנה של ישראל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/iai-unveils-radar-guard-new-protection-solution-for-radars"
+      }
+     ],
+     "geo": {
+      "lat": 32.0,
+      "lng": 34.87,
+      "label_en": "Lod, Israel",
+      "label_he": "לוד, ישראל"
+     },
      "systems": [
       {
-       "id": "sys-2026-12-02-1800__a2",
-       "name_en": "Project FlyTrap",
-       "name_he": "Project FlyTrap (הגנה נגד כטב״מים)",
-       "manufacturer": "US Army",
-       "country": "US",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "seller: US Army · item: Project FlyTrap · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-       "specs_he": "יצרן/ספק: US Army · מערכת/פרויקט: Project FlyTrap · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+       "name_en": "Radar Guard",
+       "name_he": "Radar Guard",
+       "manufacturer": "IAI",
+       "country": "Israel",
+       "category_en": "Radar Protection",
+       "category_he": "הגנה למכ״ם",
+       "specs_en": "Multilayered protection for radar sites.",
+       "specs_he": "הגנה רב-שכבתית לאתרי מכ״ם."
       }
-     ]
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "Radar Guard system.",
+     "photo_caption_he": "מערכת Radar Guard.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
     },
     {
      "id": "A4",
@@ -499,169 +503,99 @@
      "statuses": [
       "CONFIRMED"
      ],
-     "country": "IN",
-     "countryHe": "הודו",
-     "type": "Defense Leadership",
-     "typeHe": "הנהגה ביטחונית",
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Command & Control",
+     "typeHe": "פיקוד ושליטה",
      "h": {
-      "en": "Dr. Jagannath Nayak Appointed Chairman of DRDO",
-      "he": "ד״ר ג'גנאת' נאייאק מונה ליו״ר DRDO"
+      "en": "UK Opens Homeland Joint Command Centre",
+      "he": "בריטניה פתחה מרכז פיקוד משותף להגנת המולדת"
      },
      "s": {
-      "en": "Dr. Jagannath Nayak has officially taken over as Chairman of India's Defence Research and Development Organisation (DRDO) as of December 2, 2026.",
-      "he": "ד״ר ג'גנאת' נאייאק נכנס רשמית לתפקידו כיו״ר ארגון המחקר והפיתוח הביטחוני (DRDO) של הודו החל מה-2 בדצמבר 2026."
+      "en": "The UK has opened a new military operations centre in Aldershot to lead the response to hybrid threats. This brings homeland defense capabilities under a single command.",
+      "he": "בריטניה פתחה מרכז מבצעים צבאי חדש באלדרשוט כדי להוביל את התגובה לאיומים היברידיים. המהלך מאחד את יכולות הגנת המולדת תחת פיקוד יחיד."
      },
      "what": {
-      "en": "With over 35 years of experience, Dr. Nayak will lead India's primary defense R&D agency, overseeing critical missile and technology programs.",
-      "he": "עם מעל 35 שנות ניסיון, ד״ר נאייאק יוביל את סוכנות המו״פ הביטחונית העיקרית של הודו, ויפקח על תוכניות טילים וטכנולוגיה קריטיות."
+      "en": "The Homeland Joint Command will coordinate military responses to domestic threats, including cyberattacks, infrastructure sabotage, and other hybrid warfare tactics.",
+      "he": "פיקוד המולדת המשותף יתאם תגובות צבאיות לאיומים פנימיים, כולל מתקפות סייבר, חבלה בתשתיות וטקטיקות לוחמה היברידית אחרות."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "UK MoD",
       "buyer": "N/A",
-      "item": "Leadership Change",
+      "item": "Homeland Joint Command",
       "val": "N/A",
       "deal_date": "2026-12-02",
       "rep_date": "2026-12-02",
-      "en": "item: Leadership Change · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-      "he": "מערכת/פרויקט: Leadership Change · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+      "en": "seller: UK MoD · item: Homeland Joint Command · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: UK MoD · מערכת/פרויקט: Homeland Joint Command · תאריך: 2026-12-02 · דיווח: 2026-12-02"
      },
      "why": {
-      "en": "Leadership at DRDO is vital for India's defense modernization and strategic partnerships.",
-      "he": "הנהגה ב-DRDO היא חיונית למודרניזציה הביטחונית של הודו ולשותפויות אסטרטגיות."
+      "en": "Centralizing command is essential for effective response to the increasingly complex landscape of hybrid threats.",
+      "he": "ריכוז הפיקוד חיוני לתגובה אפקטיבית לנוף המורכב יותר ויותר של איומים היברידיים."
      },
      "israel": {
-      "en": "Israel maintains strong defense R&D ties with India, often collaborating through DRDO.",
-      "he": "ישראל מקיימת קשרי מו״פ ביטחוניים חזקים עם הודו, ולעיתים קרובות משתפת פעולה דרך ה-DRDO."
+      "en": "N/A",
+      "he": "לא רלוונטי"
      },
      "src": [
       {
-       "t": "DRDO_India",
-       "u": "https://x.com/DRDO_India/status/2128114792087052292"
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/"
       }
      ],
      "geo": {
-      "lat": 28.61,
-      "lng": 77.21,
-      "label_en": "New Delhi, India",
-      "label_he": "ניו דלהי, הודו"
+      "lat": 51.24,
+      "lng": -0.76,
+      "label_en": "Aldershot, UK",
+      "label_he": "אלדרשוט, בריטניה"
      },
+     "systems": [
+      {
+       "name_en": "Homeland Joint Command",
+       "name_he": "פיקוד המולדת המשותף",
+       "manufacturer": "UK MoD",
+       "country": "UK",
+       "category_en": "Command & Control",
+       "category_he": "פיקוד ושליטה",
+       "specs_en": "Centralized hybrid threat response.",
+       "specs_he": "תגובה מרכזית לאיומים היברידיים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Homeland Joint Command opening.",
+     "photo_caption_he": "פתיחת פיקוד המולדת המשותף.",
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://pbs.twimg.com/media/HYiU0X_bQAA_xfQ.jpg?name=orig",
-     "photo_outlet": "DRDO_India",
-     "systems": [
-      {
-       "id": "sys-2026-12-02-1800__a4",
-       "name_en": "Leadership Change",
-       "name_he": "Leadership Change (הנהגה ביטחונית)",
-       "manufacturer": "IN",
-       "country": "IN",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "item: Leadership Change · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-       "specs_he": "מערכת/פרויקט: Leadership Change · תאריך: 2026-12-02 · דיווח: 2026-12-02"
-      }
-     ]
-    },
-    {
-     "id": "D4",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "LT",
-     "countryHe": "ליטא",
-     "type": "Infrastructure",
-     "typeHe": "תשתית",
-     "h": {
-      "en": "Lithuania Signs USD 42.7M Deal for Tank Range Near Belarus",
-      "he": "ליטא חותמת על עסקה בשווי 42.7 מיליון USD לטווח ירי טנקים ליד בלארוס"
-     },
-     "s": {
-      "en": "Lithuania has signed a USD 42.7 million contract to build a tank firing range at the Rūdninkai training area, supporting the new German armored brigade stationed in the country.",
-      "he": "ליטא חתמה על חוזה בשווי 42.7 מיליון USD לבניית טווח ירי טנקים באזור האימונים Rūdninkai, התומך בחטיבה המשוריינת הגרמנית החדשה המוצבת במדינה."
-     },
-     "what": {
-      "en": "The range is scheduled for completion in spring 2028 and will enhance the interoperability and readiness of NATO forces in the Baltic region.",
-      "he": "טווח הירי מתוכנן להסתיים באביב 2028 וישפר את יכולת הפעולה ההדדית והמוכנות של כוחות נאט״ו באזור הבלטי."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "Lithuania",
-      "item": "Tank Firing Range",
-      "val": "USD 42.7M",
-      "deal_date": "2026-12-02",
-      "rep_date": "2026-12-02",
-      "en": "buyer: Lithuania · item: Tank Firing Range · val: USD 42.7M · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-      "he": "רוכש/מפעיל: Lithuania · מערכת/פרויקט: Tank Firing Range · היקף: USD 42.7M · תאריך: 2026-12-02 · דיווח: 2026-12-02"
-     },
-     "why": {
-      "en": "Strengthening defense infrastructure in the Baltics is a priority for NATO's eastern flank security.",
-      "he": "חיזוק התשתית הביטחונית במדינות הבלטיות הוא בראש סדר העדיפויות לביטחון האגף המזרחי של נאט״ו."
-     },
-     "israel": {
-      "en": "Israel maintains defense cooperation with Lithuania, including training and technology exchanges.",
-      "he": "ישראל מקיימת שיתוף פעולה ביטחוני עם ליטא, כולל חילופי אימונים וטכנולוגיה."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/lithuania-signs-42-7m-deal-for-new-tank-range-near-belarus/"
-      }
-     ],
-     "geo": {
-      "lat": 54.4,
-      "lng": 25.1,
-      "label_en": "Rūdninkai, Lithuania",
-      "label_he": "רודנינקאי, ליטא"
-     },
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3833.jpg",
-     "photo_outlet": "Defence Blog",
-     "systems": [
-      {
-       "id": "sys-2026-12-02-1800__d4",
-       "name_en": "Tank Firing Range",
-       "name_he": "Tank Firing Range (תשתית)",
-       "manufacturer": "LT",
-       "country": "LT",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "buyer: Lithuania · item: Tank Firing Range · val: USD 42.7M · deal_date: 2026-12-02 · rep_date: 2026-12-02",
-       "specs_he": "רוכש/מפעיל: Lithuania · מערכת/פרויקט: Tank Firing Range · היקף: USD 42.7M · תאריך: 2026-12-02 · דיווח: 2026-12-02"
-      }
-     ]
+     }
     }
    ],
-   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string ״״ and our verified photo extractor will fetch the exact real image from `src`.",
    "runnotes": {
     "en": [
      "Reader profile applied: 10 full items, 0 briefly noted.",
-     "Country focus: Germany A3, UAE (EDGE Group mentioned in leads), Azerbaijan (N/A), Singapore (N/A), India A4, Morocco (N/A)."
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
     ],
     "he": [
      "פרופיל קורא הוחל: 10 פריטים מלאים, 0 בקצרה.",
-     "מיקוד מדינות: גרמניה A3, איחוד האמירויות (EDGE Group מוזכר במקורות), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו A4, מרוקו (לא רלוונטי)."
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
     ]
    },
    "watch": {
     "en": [
-     "Monitor progress of the IDF's new Space and AI branches.",
-     "Track the deployment of mobile C-UAS systems in Eastern Europe.",
-     "Observe the impact of the new German armored brigade in Lithuania.",
-     "Follow the integration of MQ-28 Ghost Bat into USAF operations."
+     "Monitor progress of Arrow 4 flight test program.",
+     "Track integration of MQ-28 Ghost Bat into USAF units.",
+     "Observe development of Project FlyTrap in Eastern Europe.",
+     "Follow Turkish naval export activities in North Africa."
     ],
     "he": [
-     "מעקב אחר התקדמות זרועות החלל והבינה המלאכותית החדשות של צה״ל.",
-     "מעקב אחר פריסת מערכות הגנה ניידות נגד כטב״מים במזרח אירופה.",
-     "מעקב אחר השפעת החטיבה המשוריינת הגרמנית החדשה בליטא.",
-     "מעקב אחר שילוב ה-MQ-28 Ghost Bat בפעילות חיל האוויר האמריקני."
+     "מעקב אחר התקדמות תוכנית ניסויי הטיסה של חץ 4.",
+     "מעקב אחר שילוב ה-MQ-28 Ghost Bat ביחידות חיל האוויר האמריקאי.",
+     "צפייה בפיתוח פרויקט FlyTrap במזרח אירופה.",
+     "מעקב אחר פעילויות הייצוא הימי של טורקיה בצפון אפריקה."
     ]
    },
    "edition_key": "2026-12-02-1800",
@@ -675,139 +609,139 @@
    },
    "photos": {
     "A1": {
-     "url": "https://pbs.twimg.com/media/HYiUdShWQAEkHAD.jpg",
-     "outlet": "manniefabian",
-     "caption_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir at DefenseTech Week.",
-     "caption_he": "הרמטכ״ל רב-אלוף אייל זמיר בכנס DefenseTech Week.",
-     "credit_en": "Photo: Mannie Fabian via X",
-     "credit_he": "תמונה: מני פביאן דרך X",
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Schussversuch-Flugkoerper-Arrow-4_Bilder_MoD-Israel.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Arrow 4 flight test announcement.",
+     "caption_he": "הודעה על ניסוי הטיסה של חץ 4.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
      "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "IDF official speaking at a defense technology conference podium",
-     "context_reason": "The image shows an IDF official in uniform speaking at a defense-related event, which directly aligns with the story about the IDF Chief of Staff outlining future force structures.",
-     "dimensions": "1200x800",
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "israel meldet erfolgreichen ersten flugtest des raketenabwehrflugkörpers arrow 4",
+     "context_reason": "Article photo matched keywords: israel, test, arrow",
+     "dimensions": "1441x799",
      "local_src": "img/2026-12-02-1800/A1.jpg"
     },
     "A2": {
      "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-says-counter-drone-systems-must-move-with-troops-as-it-tests-Project-FlyTrap-on-NATOs-eastern-flank.jpeg",
      "outlet": "Defence Industry Europe",
-     "caption_en": "The U.S. Army is changing how it fights drones in Europe, taking counter-drone systems out of fixed defensive sites and sending them forward with its combat troops. Under Project FlyTrap, the 2nd Cavalry Regiment (2CR) is testing the approach along NATO's eastern flank, and V Corps is plugging it into its corps-level electronic warfare network.",
-     "caption_he": "צבא ארה״ב בוחן מערכות הגנה ניידות נגד כטב״מים באגף המזרחי של נאט״ו",
-     "credit_en": "Photo via Defence Industry Europe",
-     "credit_he": "תמונה דרך Defence Industry Europe",
+     "caption_en": "Project FlyTrap testing.",
+     "caption_he": "ניסויי פרויקט FlyTrap.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
      "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "US Army Stryker vehicle firing in a field environment",
-     "context_reason": "The image depicts a US Army Stryker vehicle, which is consistent with the 2nd Cavalry Regiment's equipment used for mobile counter-drone testing as described in the article.",
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the u.s. army is changing how it fights drones in europe, taking counter-drone systems out of fixed defensive sites and sending them forward with its combat troops. under project flytrap, the 2nd cavalry regiment (2cr) is testing the approach along nato's eastern flank, and v corps is plugging it into its corps-level electronic warfare network.",
+     "context_reason": "Article photo matched keywords: sites, combat, defensive, troops",
      "dimensions": "1200x800",
      "local_src": "img/2026-12-02-1800/A2.jpg"
     },
     "B1": {
      "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
      "outlet": "EDR Magazine",
-     "caption_en": "Boeing MQ-28 Ghost Bat Executes First Air-to-Ground Strike",
-     "caption_he": "ה-MQ-28 Ghost Bat של בואינג מבצע תקיפה אוויר-קרקע ראשונה",
-     "credit_en": "Photo via EDR Magazine",
-     "credit_he": "תמונה דרך EDR Magazine",
+     "caption_en": "MQ-28 Ghost Bat during testing.",
+     "caption_he": "MQ-28 Ghost Bat במהלך ניסויים.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
      "context_verified": true,
      "context_method": "heuristic",
-     "context_confidence": 62,
+     "context_confidence": 71,
      "context_visual": "Editorial source photo",
-     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "context_reason": "Article photo matched keywords: mugu",
      "dimensions": "1024x684",
      "local_src": "img/2026-12-02-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3827.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "VESTA spaceplane prototype.",
+     "caption_he": "אב-טיפוס של מטוס החלל VESTA.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "POLARIS Spaceplanes VESTA demonstrator aircraft",
+     "context_reason": "The image depicts the VESTA spaceplane prototype, which is the specific subject of the news article.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-02-1800/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/93852291-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "LRASM missile delivery.",
+     "caption_he": "אספקת טילי LRASM.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. stealthy anti-ship missile program delivers 500th lrasm",
+     "context_reason": "Article photo matched keywords: missile, 500th, anti-ship, lrasm",
+     "dimensions": "1600x948",
+     "local_src": "img/2026-12-02-1800/C1.jpg"
     },
     "D1": {
      "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2306266402.jpg",
      "outlet": "Defense News",
-     "caption_en": "Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile",
-     "caption_he": "טורקיה מספקת ספינות סיור למזרח לוב, ומחזקת את הפרופיל הימי של חפתר",
-     "credit_en": "Photo via Defense News",
-     "credit_he": "תמונה דרך Defense News",
+     "caption_en": "Turkish-built patrol vessel.",
+     "caption_he": "ספינת סיור מתוצרת טורקיה.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
      "context_verified": true,
      "context_method": "heuristic",
      "context_confidence": 90,
      "context_visual": "turkey sells east libya patrol vessels, raising ruler haftar’s profile",
-     "context_reason": "Article photo matched keywords: vessels, haftar, east, libya",
+     "context_reason": "Article photo matched keywords: east, patrol, vessels, haftar",
      "dimensions": "1600x1168",
      "local_src": "img/2026-12-02-1800/D1.jpg"
     },
-    "D2": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
-     "outlet": "Naval News",
-     "caption_en": "KAUX USV at EXPONAVAL 2026 exhibition (Credit:ASELSAN)",
-     "caption_he": "אסלסאן ומספנת ASMAR הצ'יליאנית משתפות פעולה במערכות בלתי מאוישות",
-     "credit_en": "Photo via Naval News",
-     "credit_he": "תמונה דרך Naval News",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "ASELSAN KAUX unmanned surface vessel (USV) on display at an exhibition",
-     "context_reason": "The image shows the specific unmanned naval system mentioned in the article being showcased at the EXPONAVAL exhibition, directly supporting the story context.",
-     "dimensions": "1600x1200",
-     "local_src": "img/2026-12-02-1800/D2.jpg"
-    },
-    "A4": {
-     "url": "https://pbs.twimg.com/media/HYiU0X_bQAA_xfQ.jpg?name=orig",
-     "outlet": "DRDO_India",
-     "caption_en": "Dr Jagannath Nayak has taken over as Chairman, DRDO on December 02, 2026.\n\nWith over 35 years of experience in Defence R&D and significant contributions to indigenous missile systems, avionics and Directed Energy Weapons, he will further st",
-     "caption_he": "ד״ר ג'גנאת' נאייאק מונה ליו״ר DRDO",
-     "credit_en": "Photo via DRDO_India",
-     "credit_he": "תמונה דרך DRDO_India",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Dr. Jagannath Nayak receiving a bouquet",
-     "context_reason": "The image shows the subject of the article, Dr. Jagannath Nayak, in a formal setting consistent with a leadership appointment announcement.",
-     "dimensions": "365x347",
-     "local_src": "img/2026-12-02-1800/A4.jpg"
-    },
-    "D3": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MH-60R-CG_Cvr_FINAL3-scaled-e1796147755798-1024x577.jpg",
-     "outlet": "Breaking Defense",
-     "caption_en": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
-     "caption_he": "סיקורסקי זוכה בחוזה של 1.8 מיליארד USD עבור מסוקי MH-60R/CG",
-     "credit_en": "Photo via Breaking Defense",
-     "credit_he": "תמונה דרך Breaking Defense",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "US Coast Guard MH-60R helicopter in flight",
-     "context_reason": "The image depicts the specific military aircraft system mentioned in the headline and summary.",
-     "dimensions": "1024x577",
-     "local_src": "img/2026-12-02-1800/D3.jpg"
-    },
-    "A5": {
+    "A3": {
      "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
      "outlet": "EDR Magazine",
-     "caption_en": "IAI Unveils Radar Guard for Air Defense Protection",
-     "caption_he": "התעשייה האווירית חושפת את Radar Guard להגנה על מערכות הגנה אווירית",
-     "credit_en": "Photo via EDR Magazine",
-     "credit_he": "תמונה דרך EDR Magazine",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 80,
-     "context_visual": "Editorial source photo",
-     "context_reason": "Article photo matched keywords: guard, radar",
-     "dimensions": "1024x683",
-     "local_src": "img/2026-12-02-1800/A5.jpg"
-    },
-    "D4": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3833.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Lithuania signs $42.7M deal for new tank range near Belarus",
-     "caption_he": "ליטא חותמת על עסקה בשווי 42.7 מיליון USD לטווח ירי טנקים ליד בלארוס",
-     "credit_en": "Photo via Defence Blog",
-     "credit_he": "תמונה דרך Defence Blog",
+     "caption_en": "Radar Guard system.",
+     "caption_he": "מערכת Radar Guard.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "M1 Abrams tank at a military training range",
-     "context_reason": "The image depicts a main battle tank at a training range, which directly illustrates the context of building a new tank firing range for armored units in Lithuania.",
-     "dimensions": "1400x933",
-     "local_src": "img/2026-12-02-1800/D4.jpg"
+     "context_confidence": 100,
+     "context_visual": "Conceptual illustration of a radar protection system",
+     "context_reason": "The image depicts a conceptual visualization of a radar system being protected by a network, which directly aligns with the IAI Radar Guard system described in the article.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-02-1800/A3.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "ASELSAN at EXPONAVAL 2026.",
+     "caption_he": "ASELSAN בתערוכת EXPONAVAL 2026.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "aselsan and chilean shipbuilder asmar venture into unmanned systems",
+     "context_reason": "Article photo matched keywords: aselsan, unmanned, shipbuilder, and",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-02-1800/D3.jpg"
+    },
+    "A4": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/UK-opens-Homeland-Joint-Command-centre-to-lead-military-response-to-hybrid-threats-at-home.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Homeland Joint Command opening.",
+     "caption_he": "פתיחת פיקוד המולדת המשותף.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the uk opened a military operations centre in aldershot on 2 december, bringing the ministry of defence’s homeland defence capabilities under a single command for the first time. homeland joint command will oversee more than 19,000 military and civilian personnel and coordinate the armed forces’ response to threats ranging from cyber-attacks to sabotage.",
+     "context_reason": "Article photo matched keywords: centre, capabilities, command, threats",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-02-1800/A4.jpg"
     }
    }
   },
@@ -1577,6 +1511,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/israel-completes-first-arrow-4-missile-defense-interceptor-flight-test-prepares-for-serial-production/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/israel-meldet-erfolgreichen-ersten-flugtest-des-raketenabwehrflugkoerpers-arrow-4/"
       }
      ],
      "geo": {
@@ -1607,9 +1545,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-1300"
+      "2026-12-02-1300",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -3394,9 +3333,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-0300"
+      "2026-12-02-0300",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -3406,6 +3346,14 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-0300"
+      },
+      {
+       "h": {
+        "en": "US Navy Receives 500th LRASM Anti-Ship Missile",
+        "he": "צי ארה״ב קיבל את טיל ה-LRASM ה-500 במספר"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -3491,8 +3439,8 @@
      "also": [
       {
        "h": {
-        "en": "Turkey Delivers Patrol Vessels to East Libya, Strengthening Haftar's Naval Profile",
-        "he": "טורקיה מספקת ספינות סיור למזרח לוב, ומחזקת את הפרופיל הימי של חפתר"
+        "en": "Turkey Delivers Patrol Vessels to East Libya",
+        "he": "טורקיה סיפקה ספינות סיור למזרח לוב"
        },
        "t": "Defense News",
        "edition": "2026-12-02-1800"
@@ -4872,9 +4820,10 @@
        "specs_he": "מכ״ם Hensoldt TRML-4D AESA ומיירט מונחה הדמאה תרמית (IIR) בעל ניהוג וקטורי; טווח SLM עד 40 ק״מ וגובה 20 ק״מ (SLX עד 80 ק״מ)."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-01-2100"
+      "2026-12-01-2100",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -4884,6 +4833,14 @@
        },
        "t": "Defence Blog",
        "edition": "2026-12-01-2100"
+      },
+      {
+       "h": {
+        "en": "German Startup POLARIS Spaceplanes Readies VESTA for First Flight",
+        "he": "סטארט-אפ החלל הגרמני POLARIS מכין את VESTA לטיסת בכורה"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -5573,10 +5530,6 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/iai-says-its-new-radar-guard-system-is-designed-to-keep-air-defence-radars-operational-during-precision-guided-attacks/"
-      },
-      {
-       "t": "EDR Magazine",
-       "u": "https://www.edrmagazine.eu/iai-unveils-radar-guard-new-protection-solution-for-radars"
       }
      ],
      "note": {
@@ -5603,10 +5556,9 @@
        "specs_he": "יצרן/ספק: IAI · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 3,
+     "merged_count": 2,
      "merged_from": [
-      "2026-12-02-1130",
-      "2026-12-02-1800"
+      "2026-12-02-1130"
      ],
      "also": [
       {
@@ -5616,14 +5568,6 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-02-1130"
-      },
-      {
-       "h": {
-        "en": "IAI Unveils Radar Guard for Air Defense Protection",
-        "he": "התעשייה האווירית חושפת את Radar Guard להגנה על מערכות הגנה אווירית"
-       },
-       "t": "EDR Magazine",
-       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -5724,7 +5668,7 @@
       {
        "h": {
         "en": "ASELSAN and Chilean Shipbuilder ASMAR Partner on Unmanned Systems",
-        "he": "אסלסאן ומספנת ASMAR הצ'יליאנית משתפות פעולה במערכות בלתי מאוישות"
+        "he": "ASELSAN ובונה הספינות הצ'יליאני ASMAR משתפים פעולה במערכות בלתי מאוישות"
        },
        "t": "Naval News",
        "edition": "2026-12-02-1800"
@@ -12733,6 +12677,10 @@
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/"
       }
      ],
      "geo": {
@@ -12763,11 +12711,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01-2300",
       "2026-12-02-0500",
-      "2026-12-02-0900"
+      "2026-12-02-0900",
+      "2026-12-02-1800"
      ],
      "also": [
       {
@@ -12793,6 +12742,14 @@
        },
        "t": "Defence Blog",
        "edition": "2026-12-02-0900"
+      },
+      {
+       "h": {
+        "en": "Sikorsky Wins USD 1.8 Billion Contract for Coast Guard MH-60R/CG",
+        "he": "סיקורסקי זכתה בחוזה של 1.8 מיליארד USD למסוקי MH-60R/CG של משמר החופים"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-02-1800"
       }
      ]
     },
@@ -13890,10 +13847,6 @@
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
-      },
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
       }
      ],
      "geo": {
@@ -13924,13 +13877,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
       "2026-12-01",
-      "2026-12-01-2200",
-      "2026-12-02-1800"
+      "2026-12-01-2200"
      ],
      "also": [
       {
@@ -18652,7 +18604,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 12,
+     "merged_count": 11,
      "merged_from": [
       "2026-11-30-1800",
       "2026-11-30-2000",
@@ -18663,8 +18615,7 @@
       "2026-12-01-2200",
       "2026-12-01-2000",
       "2026-12-02-0800",
-      "2026-12-02-0900",
-      "2026-12-02-1800"
+      "2026-12-02-0900"
      ],
      "also": [
       {
