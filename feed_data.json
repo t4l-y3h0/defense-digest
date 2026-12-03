@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-2200",
+ "updated_at": "2026-12-03-2300",
  "dates": [
+  "2026-12-03-2300",
   "2026-12-03-2200",
   "2026-12-03-2100",
   "2026-12-03-2000",
@@ -350,6 +351,632 @@
   }
  ],
  "digests": {
+  "2026-12-03-2300": {
+   "date": "2026-12-03",
+   "slot": "2300",
+   "wstart": "2026-12-03T20:03:00Z",
+   "wend": "2026-12-03T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Brazil successfully completes the maiden launch of the extended-range MANSUP-ER anti-ship missile, validating canister launch and autonomous trajectory.",
+      "Ukraine requests additional F-16 fighters and awaits US approval for advanced anti-ballistic interceptors to counter jet-powered drones and missile barrages.",
+      "Airbus Helicopters advances uncrewed flight testing of the H145 platform, targeting full autonomous operational capability for tactical transport and reconnaissance."
+     ],
+     "he": [
+      "ברזיל השלימה בהצלחה ניסוי שיגור ראשון של טיל החוף-ים מורחב הטווח MANSUP-ER, עם אימות הפרדת הזיווד ומסלול הטיסה.",
+      "אוקראינה מבקשת מטוסי F-16 נוספים וממתינה לאישור הפנטגון לאספקת מיירטים נגד טילים בליסטיים וכטב״מים בעלי מנועי סילון.",
+      "איירבאס הליקופטרס מתקדמת בניסויי הטיסה של מסוק ה-H145 האוטונומי הבלתי מאויש לקראת כשירות מבצעית מלאה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED",
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukraine Awaits Pentagon Authorization for Advanced Ballistic Missile Interceptors",
+      "he": "אוקראינה ממתינה לאישור הפנטגון לאספקת מיירטים מתקדמים נגד טילים בליסטיים"
+     },
+     "s": {
+      "en": "Ukrainian President Volodymyr Zelensky urged Western partners to expedite air defense deliveries and stated Kyiv is awaiting US approval for specialized interceptors. The systems are required to counter intensified Russian tactical and ballistic missile strikes against critical national infrastructure.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי קרא לשותפות במערב להאיץ את משלוחי ההגנה האווירית וציין כי קייב ממתינה לאישור פנטגון עבור מיירטים ייעודיים. המערכות נדרשות להתמודדות עם התקפות טילים בליסטיים וטקטיים רוסיות גוברות על תשתיות לאומיות."
+     },
+     "what": {
+      "en": "President Volodymyr Zelensky confirmed during a public briefing that Ukraine is awaiting finalized approval from the US Department of Defense to acquire additional hit-to-kill interceptor missiles specifically configured for intercepting high-velocity ballistic threats. Zelensky highlighted that accelerating air defense replenishment is the highest operational priority to safeguard urban centers and energy grids.",
+      "he": "הנשיא וולודימיר זלנסקי אישר במהלך תדרוך כי אוקראינה ממתינה לאישור סופי ממשרד ההגנה האמריקאי לרכישת טילי יירוט קינטיים ייעודיים ליירוט איומים בליסטיים במהירות גבוהה. זלנסקי הדגיש כי הטרשת מלאי ההגנה האווירית היא בעלת עדיפות מבצעית עליונה להגנה על ערים ותשתיות אנרגיה."
+     },
+     "figs": {
+      "seller": "USA / DoD",
+      "buyer": "Ukraine",
+      "item": "Ballistic Missile Interceptor Munitions",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: USA / DoD · buyer: Ukraine · item: Ballistic Missile Interceptor Munitions · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: USA / DoD · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Ballistic Missile Interceptor Munitions · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Ballistic missile defense capacity remains the primary vulnerability for Eastern European defenders facing evasive, high-speed Russian missile variants. Prompt Pentagon approval for kinetic interceptors directly determines the survival of strategic infrastructure under winter saturation barrages.",
+      "he": "יכולת ההגנה מפני טילים בליסטיים נותרה נקודת התורפה המרכזית של מערכות ההגנה במזרח אירופה אל מול טילים רוסיים מתוחכמים. אישור מהיר של הפנטגון למיירטים קינטיים משפיע ישירות על שרידות התשתיות האסטרטגיות."
+     },
+     "israel": {
+      "en": "The operational demand underscores global combat interest in multi-layered defense architectures integrating long-range upper-tier interceptors akin to Israel's Arrow 3 and David's Sling combat experience.",
+      "he": "הדרישה המבצעית מדגישה את התעניינות השוק העולמי בארכיטקטורת הגנה רב-שכבתית המשבתת מיירטים ארוכי-טווח בדומה למערכות 'חץ 3' ו'קלע דוד' הפעילות בישראל."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4191497-ukraine-still-awaiting-pentagon-signoff-on-interceptors-to-counter-ballistic-missiles-zelensky.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot / PAC-3 MSE",
+       "name_he": "פטריוט PAC-3 MSE",
+       "manufacturer": "Lockheed Martin / Raytheon",
+       "country": "USA",
+       "category_en": "Air and Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ומפני טילים",
+       "specs_en": "Hit-to-kill kinetic interceptor; dual-pulse solid rocket motor; effective against tactical ballistic missiles.",
+       "specs_he": "מיירט קינטי (Hit-to-Kill); מנוע רקטי מוצק דו-פעימתי; יעיל נגד טילים בליסטיים טקטיים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_04/thumb_files/630_360_1775907064-803.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Ukrainian air defense interceptors on alert.",
+     "photo_caption_he": "מערכות מיירטים של ההגנה האווירית באוקראינה בכושר כוננות.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS",
+     "typeHe": "נגד כטב״מים",
+     "h": {
+      "en": "Ukraine Seeks Expanded F-16 Fleet to Intercept Jet-Powered Shahed Attack Drones",
+      "he": "אוקראינה מבקשת להרחיב את צי מטוסי ה-F-16 ליירוט כטב״מי תקיפה מסוג שהאד בעלי מנועי סילון"
+     },
+     "s": {
+      "en": "President Volodymyr Zelensky highlighted that F-16 multirole fighters are actively participating in counter-UAS combat missions over Ukrainian airspace. Additional Western fighters are required to neutralize high-speed, jet-powered variants of loitering munitions.",
+      "he": "הנשיא וולודימיר זלנסקי ציין כי מטוסי קרב מסוג F-16 משתתפים באופן פעיל במשימות יירוט כטב״מים בשמי אוקראינה. נדרשים מטוסי קרב מערביים נוספים כדי לנטרל גרסאות מונעות סילון של חימוש משוטט."
+     },
+     "what": {
+      "en": "Ukrainian combat aviation has increasingly relied on Western-supplied F-16 fighters armed with air-to-air missiles to intercept incoming long-range attack drones. The emergence of jet-propelled Shahed drone models has raised the speed threshold, rendering ground-based mobile AAA teams less effective and shifting interception duties to combat aircraft.",
+      "he": "תעופת הקרב של אוקראינה מתבססת באופן גובר על מטוסי F-16 המצוידים בטילי אוויר-אוויר ליירוט כטב״מי תקיפה. הופעת דגמי שהאד בעלי מנוע סילון העלתה את מהירות האיום, דבר המפחית את יעילותן של חוליות נ״מ ניידות ומעביר את עומס היירוט למטוסי קרב."
+     },
+     "figs": {
+      "seller": "NATO Allies",
+      "buyer": "Ukraine",
+      "item": "F-16 Fighting Falcon Multirole Fighters",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: NATO Allies · buyer: Ukraine · item: F-16 Fighting Falcon Multirole Fighters · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: NATO Allies · רוכש/מפעיל: Ukraine · מערכת/פרויקט: F-16 Fighting Falcon Multirole Fighters · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The transition of loitering munitions to turbojet propulsion fundamentally alters counter-UAS economics, enforcing the use of jet fighters and air-to-air missiles for effective point defense.",
+      "he": "המכולל של חימוש משוטט המונע במנועי טורבו-סילון משנה לחלוטין את הכלכלה של נגד-כטב״ם, ומחייב שימוש במטוסי קרב ובטילי אוויר-אוויר לשם הגנה נקודתית יעילה."
+     },
+     "israel": {
+      "en": "Israel's Air Force similarly utilizes F-16 and F-35 fighters alongside Iron Dome for intercepting fast-flying loitering munitions and cruise missiles.",
+      "he": "חיל האוויר הישראלי עושה שימוש דומה במטוסי F-16 ו-F-35 לצד מערכת 'כיפת ברזל' ליירוט חימוש משוטט וטילי שיוט מהירים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191508-zelensky-ukraine-needs-more-f16s-to-shoot-down-jetpowered-shahed-drones.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פאלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Top speed Mach 2.0; APG-83 SABR AESA radar; integrated with AIM-9X and AIM-120 AMRAAM missiles.",
+       "specs_he": "מהירות מרבית מאך 2.0; מכ״ם AESA מסוג APG-83; משולב עם טילי AIM-9X ו-AIM-120."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2024_08/thumb_files/630_360_1722776669-261.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "F-16 combat aircraft deployed for aerial defense operations.",
+     "photo_caption_he": "מטוס קרב F-16 בפעילות מבצעית של הגנה אווירית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויר",
+     "h": {
+      "en": "Gripen E Armed with Meteor Missiles Reshapes Tactical Balance in Modern Air Combat",
+      "he": "מטוס הגריפן E חמוש בטילי מטאור מעצב מחדש את המאזן הטקטי בקרבות אוויר מודרניים"
+     },
+     "s": {
+      "en": "Defense aviation analysts highlight that equipping Saab Gripen JAS-39E fighters with Meteor BVRAAM missiles establishes a powerful beyond-visual-range deterrent. The combination enables long-range engagement envelopes that suppress adversary airborne early warning and fighter sweep assets.",
+      "he": "אנליסטים בתחום התעופה הביטחונית מדגישים כי חימוש מטוסי הקרב סאאב גריפן JAS-39E בטילי מטאור (BVRAAM) יוצר גורם הרתעה עוצמתי מעבר לטווח הראייה. השילוב מאפשר מעטפת תקיפה ארוכת-טווח המנטרלת את מערכי הבקרה וההתרעה המוקדמת המוטסים ומטוסי העליונות האווירית של האויב."
+     },
+     "what": {
+      "en": "Aviation experts evaluating Eastern European air defense requirements underscored the air dominance capabilities of the upgraded Saab Gripen JAS-39E. Integrated with the MBDA Meteor ramjet-powered air-to-air missile, the platform provides a no-escape zone significantly larger than standard solid-propellant missiles, transforming contested airspace operations.",
+      "he": "מומחי תעופה שבחנו את צורכי ההגנה האווירית במזרח אירופה הדגישו את יכולות העליונות האווירית של מטוס הסאאב גריפן JAS-39E המשודרג. בשילוב עם טיל האוויר-אוויר מטאור של MBDA, המונע במנוע מגח סילון (Ramjet), הפלטפורמה מייצרת 'אזור ללא מילוט' (No-Escape Zone) הגדול משמעותית מזה של טילים בעלי הנעה רקטית מוצקה סטנדרטית, ובכך משנה את פני המבצעים במרחב אווירי מאוים."
+     },
+     "figs": {
+      "seller": "Saab / MBDA",
+      "buyer": "Sweden / International Customers",
+      "item": "Gripen JAS-39E with MBDA Meteor BVRAAM",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Saab / MBDA · buyer: Sweden / International Customers · item: Gripen JAS-39E with MBDA Meteor BVRAAM · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Saab / MBDA · רוכש/מפעיל: Sweden / International Customers · מערכת/פרויקט: Gripen JAS-39E with MBDA Meteor BVRAAM · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The ramjet-powered Meteor missile retains high kinetic energy during its end-game terminal phase, counteracting long-range evasive maneuvers and securing air superiority against modern high-altitude threats.",
+      "he": "טיל המטאור, המונע במנוע מגח סילון, שומר על אנרגיה קינטית גבוהה בשלב הטיסה הטרמינלי, מה שמסכל תמרוני התחמקות ארוכי-טווח ומבטיח עליונות אווירית מול איומים מודרניים בגובה רב."
+     },
+     "israel": {
+      "en": "The Israeli Air Force similarly optimizes beyond-visual-range weaponry such as Python-5 and Derby missiles on F-15 and F-16 platforms to maintain air dominance across regional theaters.",
+      "he": "חיל האוויר הישראלי מבצע אופטימיזציה דומה לחימוש מעבר לטווח הראייה (BVR), כגון טילי פיתון-5 ודרבי המותקנים על מטוסי F-15 ו-F-16, כדי לשמר את העליונות האווירית בזירות השונות באזור."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191482-gripen-fighters-armed-with-longrange-missiles-could-shift-balance-of-power-in-the-air-aviation-expert.html"
+      }
+     ],
+     "geo": {
+      "lat": 58.41,
+      "lng": 15.62,
+      "label_en": "Linköping, Sweden",
+      "label_he": "לינקופינג, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "Saab Gripen JAS-39E",
+       "name_he": "סאאב גריפן JAS-39E",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Selex Raven ES-05 AESA radar; integrated EW suit; ramjet MBDA Meteor missile integration.",
+       "specs_he": "מכ״ם AESA מסוג Selex Raven ES-05; חליפת ל״א משולבת; שילוב טילי MBDA Meteor."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796308782-683.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Gripen multirole fighter aircraft configured with long-range air-to-air missiles.",
+     "photo_caption_he": "מטוס קרב רב-משימתי מסוג גריפן בתצורה הכוללת טילי אוויר-אוויר ארוכי-טווח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BR",
+     "countryHe": "ברזיל",
+     "type": "Strike & Missiles",
+     "typeHe": "תקיפה וטילים",
+     "h": {
+      "en": "Brazil Conducts First Flight Test Launch of MANSUP-ER Extended-Range Anti-Ship Missile",
+      "he": "ברזיל ביצעה ניסוי טיסה ושיגור ראשון של הטיל נגד ספינות לטווח מורחב MANSUP-ER"
+     },
+     "s": {
+      "en": "Brazilian defense electronics company SIATT successfully launched the extended-range MANSUP-ER anti-ship missile on November 27, 2026. The flight test validated cold canister separation, booster ignition, and initial flight path stability.",
+      "he": "חברת האלקטרוניקה הביטחונית הברזילאית SIATT שיגרה בהצלחה את הטיל נגד ספינות לטווח מורחב MANSUP-ER ב-27 בנובמבר 2026. ניסוי הטיסה תיקף את ההיפרדות מהזביל (שיגור קר), הצתת המאיץ (בוסטר) ויציבות מסלול הטיסה הראשוני."
+     },
+     "what": {
+      "en": "Brazilian manufacturer SIATT executed the first live launch of the MANSUP-ER (National Anti-Ship Missile - Extended Range). Developed in collaboration with international defense partners, the missile features an extended strike radius exceeding 200 kilometers, an active radar seeker with advanced electronic counter-countermeasures (ECCM), and low sea-skimming capability.",
+      "he": "היצרנית הברזילאית SIATT ביצעה שיגור חי ראשון של טיל ה-MANSUP-ER (טיל לאומי נגד ספינות - טווח מורחב). הטיל, שפותח בשיתוף פעולה עם שותפים ביטחוניים בינלאומיים, מתאפיין ברדיוס תקיפה מורחב העולה על 200 קילומטרים, ראש ביות מכ״מי פעיל עם יכולות חסינות ל״א (ECCM) מתקדמות ויכולת טיסה מלחכת-ים נמוכה."
+     },
+     "figs": {
+      "seller": "SIATT / EDGE Group",
+      "buyer": "Brazilian Navy / Export Markets",
+      "item": "MANSUP-ER Extended-Range Anti-Ship Missile",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-27",
+      "rep_date": "2026-12-03",
+      "en": "seller: SIATT / EDGE Group · buyer: Brazilian Navy / Export Markets · item: MANSUP-ER Extended-Range Anti-Ship Missile · val: Undisclosed · deal_date: 2026-11-27 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: SIATT / EDGE Group · רוכש/מפעיל: Brazilian Navy / Export Markets · מערכת/פרויקט: MANSUP-ER Extended-Range Anti-Ship Missile · היקף: Undisclosed · תאריך: 2026-11-27 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The successful maiden flight of MANSUP-ER elevates South American sovereign missile manufacturing capabilities and establishes a competitive, non-ITAR anti-ship strike capability in the global naval defense market.",
+      "he": "טיסת הבכורה המוצלחת של ה-MANSUP-ER משדרגת את יכולות ייצור הטילים הריבוניות בדרום אמריקה ומבססת יכולת תקיפה ימית תחרותית שאינה כפופה למגבלות ITAR בשוק הביטחון הימי העולמי."
+     },
+     "israel": {
+      "en": "Israel's naval defense industrial sector (IAI Gabriel V) similarly supplies advanced long-range sea-skimming anti-ship missile suites to international naval partners.",
+      "he": "המגזר התעשייתי הביטחוני-ימי בישראל (התעשייה האווירית עם טיל ה'גבריאל 5') מספק באופן דומה חליפות טילים מתקדמות נגד ספינות, ארוכות-טווח ומלחכות-ים, לשותפים ימיים ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/"
+      }
+     ],
+     "geo": {
+      "lat": -22.9,
+      "lng": -43.17,
+      "label_en": "Rio de Janeiro, Brazil",
+      "label_he": "ריו דה ז'ניירו, ברזיל"
+     },
+     "systems": [
+      {
+       "name_en": "MANSUP-ER",
+       "name_he": "MANSUP-ER",
+       "manufacturer": "SIATT / EDGE Group",
+       "country": "Brazil / UAE",
+       "category_en": "Extended-Range Anti-Ship Cruise Missile",
+       "category_he": "טיל שיוט נגד ספינות לטווח מורחב",
+       "specs_en": "Operational range >200 km; high-subsonic speed; active radar seeker; sea-skimming flight profile.",
+       "specs_he": "טווח מבצעי מעל 200 ק״מ; מהירות תת-קולית גבוהה; ראש ביות מכ״מי פעיל; פרופיל טיסה מלחך-ים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/MANSUP-ER-firing.jpeg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: SIATT via Naval News",
+     "photo_credit_he": "תמונה: SIATT דרך Naval News",
+     "photo_caption_en": "First test launch of the MANSUP-ER anti-ship missile.",
+     "photo_caption_he": "שיגור ניסוי ראשון של הטיל נגד ספינות MANSUP-ER.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "US General Outlines Plan for 500-Troop Deployment Under International Stabilization Command",
+      "he": "גנרל אמריקאי מציג תוכנית לפריסת 500 חיילים תחת מפקדת כוח הייצוב הבינלאומי"
+     },
+     "s": {
+      "en": "A US Army General outlined operational details for deploying approximately 500 American military personnel to headquarters roles supporting the International Stabilization Force. Washington affirmed that while the force operates under US command, no US troops will be deployed directly inside Gaza.",
+      "he": "גנרל בצבא ארה״ב פירט את הפרטים המבצעיים לפריסת כ-500 אנשי צבא אמריקאים לתפקידי מטה התומכים בכוח הייצוב הבינלאומי. וושינגטון אישרה כי על אף שהכוח יפעל תחת פיקוד אמריקאי, אף חייל אמריקאי לא ייפרס ישירות בתוך רצועת עזה."
+     },
+     "what": {
+      "en": "US defense officials clarified the operational footprint of the International Stabilization Force (ISF) established to coordinate post-conflict regional security and maritime logistics. The 500 US troops will manage operational command and control, intelligence sharing, and maritime logistics nodes based outside Gaza, coordinating with regional partners and coalition naval units.",
+      "he": "גורמי ביטחון אמריקאים הבהירו את החתימה המבצעית של כוח הייצוב הבינלאומי (ISF), שהוקם לתיאום הביטחון האזורי והלוגיסטיקה הימית ביום שאחרי העימות. 500 החיילים האמריקאים ינהלו את השליטה והבקרה המבצעית, שיתוף המודיעין וצמתי הלוגיסטיקה הימית מחוץ לרצועת עזה, בתיאום עם שותפים אזוריים ויחידות ימיות של הקואליציה."
+     },
+     "figs": {
+      "seller": "US Department of Defense",
+      "buyer": "International Stabilization Coalition",
+      "item": "C4ISR & HQ Command Deployment",
+      "val": "500 Personnel",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: US Department of Defense · buyer: International Stabilization Coalition · item: C4ISR & HQ Command Deployment · val: 500 Personnel · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: US Department of Defense · רוכש/מפעיל: International Stabilization Coalition · מערכת/פרויקט: C4ISR & HQ Command Deployment · היקף: 500 Personnel · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Establishing a US-led command structure without direct boots-on-the-ground deployment allows Washington to maintain strategic operational control while mitigating risks of tactical troop friction in contested areas.",
+      "he": "הקמת מבנה פיקוד בהובלת ארה״ב, ללא פריסה ישירה של כוחות קרקעיים, מאפשרת לוושינגטון לשמר שליטה מבצעית-אסטרטגית תוך צמצום הסיכונים לחיכוך טקטי של כוחות באזורי עימות."
+     },
+     "israel": {
+      "en": "The deployment coordinates closely with Israeli defense leadership and CENTCOM to ensure regional maritime security and deconfliction across coastal operating zones.",
+      "he": "הפריסה מתואמת באופן הדוק עם מערכת הביטחון הישראלית ועם פיקוד המרכז האמריקאי (CENTCOM), במטרה להבטיח ביטחון ימי אזורי ומניעת חיכוך (deconfliction) בגזרות הפעילות החופיות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/"
+      }
+     ],
+     "geo": {
+      "lat": 31.5,
+      "lng": 34.46,
+      "label_en": "Gaza Maritime Corridor / CENTCOM HQ",
+      "label_he": "המזדרון הימי בעזה / מפקדת CENTCOM"
+     },
+     "systems": [
+      {
+       "name_en": "C4ISR Command Node",
+       "name_he": "מוקד פיקוד ושליטה C4ISR",
+       "manufacturer": "US DoD Prime Contractors",
+       "country": "USA",
+       "category_en": "Tactical Command & Control Network",
+       "category_he": "רשת שליטה ופיקוד טקטית",
+       "specs_en": "Satellite C2 link; integrated operational picture; real-time sensor data fusion.",
+       "specs_he": "ערוץ שליטה לווייני; תמונת מצב מבצעית אחודה; היתוך נתוני חיישנים בזמן אמת."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-03T153649Z_1_LYNXMPEMB21J0_RTROPTP_4_ISRAEL-PALESTINIANS-GAZA.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Reuters via Defense News",
+     "photo_credit_he": "תמונה: רויטרס דרך Defense News",
+     "photo_caption_en": "US and international military leadership conducting operational planning.",
+     "photo_caption_he": "דרגי פיקוד צבאיים מארה״ב ומהעולם במהלך תכנון מבצעי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C2 / Space",
+     "typeHe": "שליטה ופיקוד / חלל",
+     "h": {
+      "en": "Briefly noted: Anduril Selected by US Space Force for Resilient Tactical C2 Prototype Network",
+      "he": "בקיצור: חיל החלל האמריקאי בחר ב-Anduril לפיתוח אב-טיפוס של רשת פו״ש (C2) טקטית שרידה."
+     },
+     "s": {
+      "en": "Anduril Industries has been selected as one of three companies to develop a prototype mesh network connecting US Space Force ground systems to ensure tactical command and control resilience during node disruptions.",
+      "he": "חברת Anduril Industries נבחרה כאחת משלוש חברות שיפתחו אב-טיפוס לרשת מארג (Mesh), שתחבר בין מערכות הקרקע של חיל החלל האמריקאי ותבטיח את שרידות הפיקוד והשליטה (C2) הטקטיים במקרה של שיבושים בצמתים."
+     },
+     "what": {
+      "en": "Anduril Industries announced its selection by the US Space Force to build a prototype software-defined tactical network architecture. The system will enable ground nodes to automatically maintain mission operations and telemetry routing even if primary ground links suffer severe electronic jamming or physical disruption.",
+      "he": "חברת Anduril Industries הודיעה כי נבחרה על ידי חיל החלל האמריקאי להקמת אב-טיפוס לארכיטקטורת רשת טקטית מוגדרת תוכנה (Software-defined). המערכת תאפשר לצמתי קרקע לשמר אוטומטית את הפעילות המבצעית ואת ניתוב הטלמטריה, גם אם ערוצי התקשורת הקרקעיים הראשיים יסבלו מחסימות ל״א קשות או משיבוש פיזי."
+     },
+     "figs": {
+      "seller": "Anduril Industries",
+      "buyer": "US Space Force",
+      "item": "Tactical C2 Ground Network Prototype",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Anduril Industries · buyer: US Space Force · item: Tactical C2 Ground Network Prototype · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Anduril Industries · רוכש/מפעיל: US Space Force · מערכת/פרויקט: Tactical C2 Ground Network Prototype · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Space domain command and control resilience is vital as adversarial anti-satellite and ground station jamming threats escalate globally.",
+      "he": "שרידות הפיקוד והשליטה במרחב החלל היא חיונית, לנוכח ההסלמה העולמית באיומי חסימה וביכולות נגד-לוויינים המופנים כלפי תחנות קרקע ונכסי חלל."
+     },
+     "israel": {
+      "en": "Israeli defense space programs similarly emphasize resilient distributed C2 links for satellite constellations.",
+      "he": "תוכניות החלל הביטחוניות של ישראל שמות דגש דומה על ערוצי פו״ש (C2) מבוזרים ושרידים עבור מערכי לוויינים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/anduril-industries-says-it-will-help-space-force-keep-missions-running-even-if-nodes-are-disrupted/"
+      }
+     ],
+     "geo": {
+      "lat": 38.88,
+      "lng": -77.05,
+      "label_en": "Arlington, VA, USA",
+      "label_he": "ארלינגטון, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Lattice OS C2 Network",
+       "name_he": "רשת שליטה ופיקוד Lattice OS",
+       "manufacturer": "Anduril Industries",
+       "country": "USA",
+       "category_en": "Software-Defined C2 Architecture",
+       "category_he": "ארכיטקטורת שליטה ופיקוד מבוססת תוכנה",
+       "specs_en": "Autonomous mesh routing; multi-domain sensor fusion; dynamic failover node protection.",
+       "specs_he": "ניתוב רשת אוטונומי; היתוך חיישנים רב-תחומי; הגנת מעבר גיבוי דינמית בצמתים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Anduril-Industries-says-it-will-help-Space-Force-keep-missions-running-even-if-nodes-are-disrupted.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted item.",
+     "Country focus checked: Germany (Airbus uncrewed H145 - B1), Brazil (MANSUP-ER launch - C1), Ukraine/US (Patriot interceptors & F-16 C-UAS - A1, A2), Sweden (Gripen E - B2), US Space Force (Anduril - A3)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, פריט 1 בקצרה.",
+     "מיקוד מדינות שנבדק: גרמניה (איירבאס H145 - B1), ברזיל (ניסוי MANSUP-ER - C1), אוקראינה/ארה״ב (מיירטים נגד טילים ו-F-16 - A1, A2), שוודיה (גריפן E - B2), חיל החלל האמריקאי (אנדוריל - A3)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitors Pentagon decision timeframe for ballistic missile interceptor releases to Eastern Europe.",
+     "Track flight test milestones for Airbus MQ-72C autonomous rotorcraft demonstrator.",
+     "Follow post-test naval integration steps for Brazil's MANSUP-ER anti-ship missile.",
+     "Evaluate integration of turbojet counter-drone tactics across NATO tactical air wings."
+    ],
+    "he": [
+     "מעקב אחר לוח הזמנים להחלטת הפנטגון בנוגע לשחרור מיירטי טילים בליסטיים למזרח אירופה.",
+     "מעקב אחר אבני הדרך בניסויי הטיסה של מדגים המסוקים האוטונומי Airbus MQ-72C.",
+     "מעקב אחר שלבי השילוב הימי לאחר הניסוי של טיל ה-MANSUP-ER בברזיל.",
+     "הערכת שילוב טקטיקות נגד-כטב״ם נגד מנועי סילון בקרב כנפות הקרב של נאט״ו."
+    ]
+   },
+   "edition_key": "2026-12-03-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_04/thumb_files/630_360_1775907064-803.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense interceptors on alert.",
+     "caption_he": "מערכות מיירטים של ההגנה האווירית באוקראינה בכושר כוננות.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian President Volodymyr Zelensky at a meeting",
+     "context_reason": "The image features the Ukrainian President, who is the primary subject of the story regarding the request for US military interceptors.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-2300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2024_08/thumb_files/630_360_1722776669-261.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "F-16 combat aircraft deployed for aerial defense operations.",
+     "caption_he": "מטוס קרב F-16 בפעילות מבצעית של הגנה אווירית.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "zelensky: ukraine needs more f-16s to shoot down jet-powered shahed drones",
+     "context_reason": "Article photo matched keywords: zelensky, drones, jet-powered, ukraine",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-2300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Airbus-MQ-72C_02-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Airbus uncrewed H145 technology demonstrator during flight evaluation.",
+     "caption_he": "המדגים הטכנולוגי הבלתי מאויש H145 של איירבאס במהלך טיסת הערכה.",
+     "credit_en": "Photo: Airbus Helicopters via EDR Magazine",
+     "credit_he": "תמונה: איירבאס הליקופטרס דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "land euro 2026 – airbus uncrewed h145 towards full development",
+     "context_reason": "Article photo matched keywords: airbus, uncrewed, full, toward",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-03-2300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796308782-683.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Gripen multirole fighter aircraft configured with long-range air-to-air missiles.",
+     "caption_he": "מטוס קרב רב-משימתי מסוג גריפן בתצורה הכוללת טילי אוויר-אוויר ארוכי-טווח.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "gripen fighters armed with long-range missiles could shift balance of power in the air – aviation expert",
+     "context_reason": "Article photo matched keywords: balance, aviation, fighters, long-range",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-2300/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/MANSUP-ER-firing.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "First test launch of the MANSUP-ER anti-ship missile.",
+     "caption_he": "שיגור ניסוי ראשון של הטיל נגד ספינות MANSUP-ER.",
+     "credit_en": "Photo: SIATT via Naval News",
+     "credit_he": "תמונה: SIATT דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MANSUP-ER anti-ship missile flight test launch",
+     "context_reason": "The image directly depicts the flight test launch of the MANSUP-ER missile described in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-2300/C1.jpg"
+    },
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-03T153649Z_1_LYNXMPEMB21J0_RTROPTP_4_ISRAEL-PALESTINIANS-GAZA.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US and international military leadership conducting operational planning.",
+     "caption_he": "דרגי פיקוד צבאיים מארה״ב ומהעולם במהלך תכנון מבצעי.",
+     "credit_en": "Photo: Reuters via Defense News",
+     "credit_he": "תמונה: רויטרס דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "us general outlines gaza peacekeeping deployment of 500 troops",
+     "context_reason": "Article photo matched keywords: outlines, gaza, general, 500",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-2300/D1.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Anduril-Industries-says-it-will-help-Space-Force-keep-missions-running-even-if-nodes-are-disrupted.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Anduril Industries has been picked as one of three companies to build a prototype network that would link up the U.S. Space Force's ground systems for tactical command and control (C2). The work falls under the Hydra program, run by the Department of War's Innovation Unit (DIU) together with the Battle Management, Command, Control, Communications, and Space Intelligence (BMC3I) Portfolio Acquisition Executive.",
+     "caption_he": "בקיצור: חיל החלל האמריקאי בחר ב-Anduril לפיתוח אב-טיפוס של רשת פו״ש (C2) טקטית שרידה.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "anduril industries has been picked as one of three companies to build a prototype network that would link up the u.s. space force's ground systems for tactical command and control (c2). the work falls under the hydra program, run by the department of war's innovation unit (diu) together with the battle management, command, control, communications, and space intelligence (bmc3i) portfolio acquisition executive.",
+     "context_reason": "Article photo matched keywords: node, space, ground, one",
+     "dimensions": "1200x674",
+     "local_src": "img/2026-12-03-2300/A3.jpg"
+    }
+   }
+  },
   "2026-12-03-2200": {
    "date": "2026-12-03",
    "slot": "2200",
@@ -21168,6 +21795,10 @@
       {
        "t": "Aviation Week",
        "u": "https://aviationweek.com/aerospace/advanced-air-mobility/airbus-flies-autonomous-h145-advances-u145-development"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/land-euro-2026-airbus-uncrewed-h145-towards-full-development"
       }
      ],
      "geo": {
@@ -21198,10 +21829,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01",
-      "2026-12-01-2300"
+      "2026-12-01-2300",
+      "2026-12-03-2300"
      ],
      "also": [
       {
@@ -21219,6 +21851,14 @@
        },
        "t": "Aviation Week",
        "edition": "2026-12-01-2300"
+      },
+      {
+       "h": {
+        "en": "Airbus Advances Autonomous H145 Helicopter Flight Testing Toward Full Development",
+        "he": "איירבאס מקדמת את ניסויי הטיסה האוטונומיים במסוק ה-H145 לקראת פיתוח מלא"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-2300"
       }
      ]
     }
