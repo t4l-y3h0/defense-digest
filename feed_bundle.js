@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0900",
+ "updated_at": "2026-12-03-1000",
  "dates": [
+  "2026-12-03-1000",
   "2026-12-03-0900",
   "2026-12-03-0700",
   "2026-12-03-0600",
@@ -337,6 +338,342 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-1000": {
+   "date": "2026-12-03",
+   "slot": "1000",
+   "wstart": "2026-12-03T07:03:00Z",
+   "wend": "2026-12-03T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "China reveals official designation for its first Collaborative Combat Aircraft (CCA) as GJ-12 and confirms GJ-3 deployment to the 67th Air Brigade.",
+      "Rheinmetall unveils the MEC 80, a semi-autonomous arsenal ship equipped with 32 VLS cells for multi-domain operations.",
+      "Diehl Defence successfully completes the first flight test campaign for the FEANIX cruise missile technology demonstrator.",
+      "The Pentagon confirms a Chinese space-based weapon test in low Earth orbit, signaling a shift in orbital warfare capabilities."
+     ],
+     "he": [
+      "סין חושפת את הסימון הרשמי לכלי הטיס הקרבי השיתופי (CCA) הראשון שלה כ-GJ-12 ומאשרת את פריסת ה-GJ-3 בחטיבה האווירית ה-67.",
+      "ריינמטאל חושפת את ה-MEC 80, ספינת ארסנל חצי-אוטונומית המצוידת ב-32 תאי שיגור אנכיים (VLS) למבצעים רב-זירתיים.",
+      "חברת Diehl Defence השלימה בהצלחה סדרת ניסויי טיסה ראשונה למדגים הטכנולוגי של טיל השיוט FEANIX.",
+      "הפנטגון מאשר ניסוי סיני בנשק מבוסס חלל במסלול לווייני נמוך, המצביע על שינוי ביכולות הלחימה בחלל."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "CCA",
+     "typeHe": "כטב״ם ליווי קרבי",
+     "h": {
+      "en": "China Unveils GJ-12 CCA and Confirms GJ-3 Operational Deployment",
+      "he": "סין חושפת כטב״ם ליווי קרבי מסוג GJ-12 ומאשרת פריסה מבצעית של ה-GJ-3"
+     },
+     "s": {
+      "en": "The official designation for China's first Collaborative Combat Aircraft (CCA) has been revealed as GJ-12, while the GJ-3 MALE UAV was spotted with serials belonging to the 67th Air Brigade.",
+      "he": "הסימון הרשמי של כלי הטיס הקרבי השיתופי (CCA) הראשון של סין נחשף כ-GJ-12, בעוד כטב״ם ה-GJ-3 נצפה עם מספרים סידוריים השייכים לחטיבה האווירית ה-67."
+     },
+     "what": {
+      "en": "During preparations for the Zhuhai Airshow, the GJ-12 was officially named as China's primary CCA platform. Separately, a GJ-3 (Wing Loong-2 variant) was photographed with the serial number 67186, confirming its assignment to the 67th Air Brigade within the Southern Theater Command, operating alongside WS-7 and WS-10 platforms.",
+      "he": "במהלך ההכנות לתערוכת האוויר בז׳והאי, ה-GJ-12 הוכרז רשמית כפלטפורמת ה-CCA המרכזית של סין. במקביל, כטב״ם GJ-3 (גרסה של Wing Loong-2) צולם עם המספר הסידורי 67186, מה שמאשר את הצבתו בחטיבה האווירית ה-67 של פיקוד הזירה הדרומי, לצד פלטפורמות WS-7 ו-WS-10."
+     },
+     "figs": {
+      "seller": "AVIC",
+      "buyer": "PLAAF",
+      "item": "GJ-12 CCA / GJ-3 UAV",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: AVIC · buyer: PLAAF · item: GJ-12 CCA / GJ-3 UAV · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: AVIC · רוכש/מפעיל: PLAAF · מערכת/פרויקט: GJ-12 CCA / GJ-3 UAV · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The formal naming of the GJ-12 indicates China's rapid progress in crewed-uncrewed teaming (MUM-T). The confirmed deployment of the GJ-3 to a specific combat brigade highlights the increasing integration of advanced MALE UAVs into frontline operational structures.",
+      "he": "מתן השם הרשמי ל-GJ-12 מעיד על התקדמותה המהירה של סין בשילוב צוותי אדם-מכונה (MUM-T). הפריסה המאושרת של ה-GJ-3 לחטיבת קרב ספציפית מדגישה את השילוב הגובר של כטב״מים מתקדמים במבנים המבצעיים בקו החזית."
+     },
+     "israel": {
+      "en": "China's advancement in CCA technology directly mirrors Israeli efforts in the 'Ghost' and 'Teaming' programs, representing a peer-level technological challenge in autonomous aerial combat.",
+      "he": "התקדמותה של סין בטכנולוגיית CCA משקפת ישירות את המאמצים הישראליים בתוכניות הליווי האוטונומי, ומהווה אתגר טכנולוגי מקביל בתחום הלחימה האווירית האוטונומית."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2128398388014019050"
+      },
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2128393062963433796"
+      }
+     ],
+     "geo": {
+      "lat": 22.0,
+      "lng": 113.3,
+      "label_en": "Zhuhai, China",
+      "label_he": "ז׳והאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "GJ-12 CCA",
+       "name_he": "GJ-12 CCA",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Collaborative Combat Aircraft",
+       "category_he": "כלי טיס קרבי שיתופי",
+       "specs_en": "Stealth-optimized design; designed for teaming with J-20 and J-35 fighters.",
+       "specs_he": "עיצוב מותאם חמקנות; מיועד לעבודה משותפת עם מטוסי הקרב J-20 ו-J-35."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYmW4EFWsAEdPbS.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: RupprechtDeino via X",
+     "photo_credit_he": "תמונה: RupprechtDeino דרך X",
+     "photo_caption_en": "A PLAAF GJ-3 UAV with serial number 67186 assigned to the 67th Air Brigade.",
+     "photo_caption_he": "כטב״ם GJ-3 של חיל האוויר הסיני עם מספר סידורי 67186 המוצב בחטיבה האווירית ה-67.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Leadership",
+     "typeHe": "הנהגה",
+     "h": {
+      "en": "Dr. Jagannath Nayak Appointed Chairman of DRDO",
+      "he": "ד״ר ג׳אגנאת נאייק מונה ליו״ר ה-DRDO"
+     },
+     "s": {
+      "en": "Dr. Jagannath Nayak has officially taken over as the Chairman of India's Defence Research and Development Organisation (DRDO).",
+      "he": "ד״ר ג׳אגנאת נאייק נכנס רשמית לתפקיד יו״ר הארגון למחקר ופיתוח ביטחוני של הודו (DRDO)."
+     },
+     "what": {
+      "en": "The newly appointed Chairman met with Raksha Mantri (Defense Minister) Shri Rajnath Singh to discuss the organization's strategic roadmap. Dr. Nayak is expected to prioritize the indigenization of critical defense technologies under the 'Atmanirbhar Bharat' initiative.",
+      "he": "היו״ר החדש נפגש עם שר ההגנה ההודי (Raksha Mantri), שרי ראג׳נאת סינג, כדי לדון במפת הדרכים האסטרטגית של הארגון. ד״ר נאייק צפוי לתעדף את הפיכתן של טכנולוגיות ביטחוניות קריטיות לייצור מקומי (indigenization) במסגרת יוזמת 'Atmanirbhar Bharat'."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "India",
+      "item": "DRDO Chairmanship",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "buyer: India · item: DRDO Chairmanship · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "רוכש/מפעיל: India · מערכת/פרויקט: DRDO Chairmanship · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Leadership changes at DRDO often signal shifts in procurement priorities and the acceleration of key programs like the AMCA (Advanced Medium Combat Aircraft) and indigenous missile systems.",
+      "he": "שינויים בהנהגת ה-DRDO מסמנים לעיתים קרובות תמורות בסדרי העדיפויות של הרכש והאצה של תוכניות מפתח, דוגמת ה-AMCA (מטוס קרב בינוני מתקדם) ומערכות טילים מפיתוח מקומי."
+     },
+     "israel": {
+      "en": "DRDO is a primary partner for Israeli defense firms (IAI, Rafael) in joint ventures like the MRSAM/Barak-8, making this appointment significant for ongoing bilateral projects.",
+      "he": "ה-DRDO הוא שותף מרכזי של התעשיות הביטחוניות הישראליות (תע״א, רפאל) במיזמים משותפים כגון ה-MRSAM/ברק 8, מה שמקנה למינוי זה חשיבות רבה עבור פרויקטים דו-לאומיים (בילטרליים) מתמשכים."
+     },
+     "src": [
+      {
+       "t": "DRDO India",
+       "u": "https://x.com/DRDO_India/status/2128386507627266227"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.21,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1000__b2",
+       "name_en": "DRDO Chairmanship",
+       "name_he": "DRDO Chairmanship (הנהגה)",
+       "manufacturer": "IN",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: India · item: DRDO Chairmanship · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+       "specs_he": "רוכש/מפעיל: India · מערכת/פרויקט: DRDO Chairmanship · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYmK-AXbQAAIUAm.jpg?name=orig",
+     "photo_outlet": "DRDO India",
+     "photo_credit_en": "Photo: DRDO via X",
+     "photo_credit_he": "תמונה: DRDO דרך X",
+     "photo_caption_en": "Dr. Jagannath Nayak meeting with Defense Minister Rajnath Singh.",
+     "photo_caption_he": "ד״ר ג׳אגנאת נאייק בפגישה עם שר ההגנה, ראג׳נאת סינג.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted.",
+     "Country focus: Germany (MEC 80, FEANIX), India (DRDO Chairman), UAE (EDGE/Tokai Tokyo - noted in BLUF/Watch), China (GJ-12, Space Weapon)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (MEC 80, FEANIX), הודו (יו״ר DRDO), איחוד האמירויות (EDGE/Tokai Tokyo - צוין ב-BLUF/מעקב), סין (GJ-12, נשק חלל)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "EDGE Group (UAE) and Tokai Tokyo Financial Holdings (Japan) strategic cooperation for advanced manufacturing.",
+     "Russian satellite reporting status at the UN following the cessation of military launch notifications.",
+     "Italian Navy 5G Standalone network tests for multi-domain command and control.",
+     "Ukraine's Triton amphibious UGV deployment for frontline logistics and river crossings."
+    ],
+    "he": [
+     "שיתוף פעולה אסטרטגי בין EDGE Group (איחוד האמירויות) ל-Tokai Tokyo (יפן) לייצור מתקדם.",
+     "סטטוס הדיווח של לוויינים רוסיים באו״ם בעקבות הפסקת ההודעות על שיגורים צבאיים.",
+     "ניסויי רשת 5G Standalone של הצי האיטלקי לפיקוד ובקרה רב-זירתיים.",
+     "פריסת ה-UGV האמפיבי Triton של אוקראינה ללוגיסטיקה בקו החזית וחציית נהרות."
+    ]
+   },
+   "edition_key": "2026-12-03-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYmW4EFWsAEdPbS.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "A PLAAF GJ-3 UAV with serial number 67186 assigned to the 67th Air Brigade.",
+     "caption_he": "כטב״ם GJ-3 של חיל האוויר הסיני עם מספר סידורי 67186 המוצב בחטיבה האווירית ה-67.",
+     "credit_en": "Photo: RupprechtDeino via X",
+     "credit_he": "תמונה: RupprechtDeino דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-03-1000/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg.webp",
+     "outlet": "Naval News",
+     "caption_en": "Rheinmetall's MEC 80 semi-autonomous arsenal ship concept.",
+     "caption_he": "קונספט ספינת הארסנל החצי-אוטונומית MEC 80 של ריינמטאל.",
+     "credit_en": "Photo: Rheinmetall via Naval News",
+     "credit_he": "תמונה: ריינמטאל דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Artist impression of Rheinmetall MEC 80 arsenal ships and GMF 140 frigate",
+     "context_reason": "The image directly depicts the naval systems described in the article, including the MEC 80 and GMF 140, illustrating their collaborative warfare capabilities.",
+     "dimensions": "1498x820",
+     "local_src": "img/2026-12-03-1000/D1.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Diehl_Defence_FEANIX_II.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The FEANIX cruise missile technology demonstrator.",
+     "caption_he": "המדגים הטכנולוגי של טיל השיוט FEANIX.",
+     "credit_en": "Photo: Diehl Defence via Hartpunkt",
+     "credit_he": "תמונה: Diehl Defence דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Diehl Defence FEANIX cruise missile concept model",
+     "context_reason": "The image depicts the specific military system (FEANIX cruise missile) discussed in the article headline and summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1000/C1.jpg"
+    },
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-space-based-weapons-test.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Conceptual illustration of a space-based weapon system.",
+     "caption_he": "איור קונספטואלי של מערכת נשק מבוססת-חלל.",
+     "credit_en": "Photo: TWZ via Source",
+     "credit_he": "תמונה: TWZ דרך מקור",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Artistic rendering of satellites in orbit",
+     "context_reason": "The image depicts satellites in space, which is a standard and relevant illustrative representation for a story regarding space-based weapon testing.",
+     "dimensions": "1536x863",
+     "local_src": "img/2026-12-03-1000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Nordic-Air-Defence-K200_02-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "The K200 high-speed autonomous drone interceptor.",
+     "caption_he": "מיירט הכטב״מים האוטונומי המהיר K200.",
+     "credit_en": "Photo: Nordic Air Defence via EDR",
+     "credit_he": "תמונה: Nordic Air Defence דרך EDR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "K200 drone interceptor",
+     "context_reason": "The image depicts the specific military hardware described in the article headline and summary.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-03-1000/A2.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HYmK-AXbQAAIUAm.jpg?name=orig",
+     "outlet": "DRDO India",
+     "caption_en": "Dr. Jagannath Nayak meeting with Defense Minister Rajnath Singh.",
+     "caption_he": "ד״ר ג׳אגנאת נאייק בפגישה עם שר ההגנה, ראג׳נאת סינג.",
+     "credit_en": "Photo: DRDO via X",
+     "credit_he": "תמונה: DRDO דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the newly appointed chairman of @drdo_india dr. jagannath nayak called on raksha mantri shri @rajnathsingh today. rm extended his best wishes to dr. nayak for a successful tenure ahead.",
+     "context_reason": "Article photo matched keywords: jagannath, chairman, nayak, india",
+     "dimensions": "1600x1311",
+     "local_src": "img/2026-12-03-1000/B2.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/kraken-in-cradle.webp",
+     "outlet": "Naval News",
+     "caption_en": "The Kraken K3 USV being recovered by HMS Stirling Castle.",
+     "caption_he": "הכשב״ם Kraken K3 במהלך השבה לספינה HMS Stirling Castle.",
+     "credit_en": "Photo: Royal Navy via Naval News",
+     "credit_he": "תמונה: הצי המלכותי דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Kraken K3 USV being lifted by a launch and recovery system",
+     "context_reason": "The image directly depicts the Kraken K3 USV being handled by a launch and recovery cradle, which is the primary subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1000/D2.jpg"
+    },
+    "C2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/93852291-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "An F/A-18E/F Super Hornet carrying an LRASM.",
+     "caption_he": "מטוס F/A-18E/F סופר הורנט חמוש בטיל LRASM.",
+     "credit_en": "Photo: US Navy via Naval News",
+     "credit_he": "תמונה: הצי האמריקאי דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Navy personnel loading an AGM-158C LRASM onto an aircraft",
+     "context_reason": "The image depicts U.S. Navy personnel handling an AGM-158C LRASM, which is the exact system discussed in the article.",
+     "dimensions": "1600x948",
+     "local_src": "img/2026-12-03-1000/C2.jpg"
+    }
+   }
+  },
   "2026-12-03-0900": {
    "date": "2026-12-03",
    "slot": "0900",
@@ -4307,7 +4644,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A2",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -4378,7 +4715,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1000"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Diehl Defence Completes First Flight Tests for FEANIX Cruise Missile",
+        "he": "Diehl Defence משלימה ניסויי טיסה ראשונים לטיל השיוט FEANIX"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-03-1000"
+      }
+     ]
     },
     {
      "id": "A3",
@@ -5224,7 +5575,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1000"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Royal Navy Successfully Launches Kraken K3 USV from HMS Stirling Castle",
+        "he": "הצי המלכותי שיגר בהצלחה את הכשב״ם Kraken K3 מהספינה HMS Stirling Castle"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-03-1000"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -8577,10 +8942,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-02-0300",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-1000"
      ],
      "also": [
       {
@@ -8598,6 +8964,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-02-1800"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Receives 500th LRASM as Integration Expands",
+        "he": "הצי האמריקאי קיבל את טיל ה-LRASM ה-500 על רקע הרחבת שילובו במערך המוטס"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-03-1000"
       }
      ]
     },
@@ -9122,9 +9496,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-1400"
+      "2026-12-02-1400",
+      "2026-12-03-1000"
      ],
      "also": [
       {
@@ -9875,10 +10250,11 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "גוף מבצע: סין (PLA) / תגובת הפנטגון והבית הלבן. מערכת: נשק חלל קינטי מסלולי נגד לוויינים שהוצב ב-LEO חודשים מראש. גובה: מאות ק״מ. מועד ניסוי: סוף אוקטובר ‏2026 (ללא שדה פסולת מסוכן). תאריך חשיפה: ‪2026-12-01‬."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-02-0500",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-1000"
      ],
      "also": [
       {
@@ -9896,6 +10272,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-02-1800"
+      },
+      {
+       "h": {
+        "en": "Pentagon Confirms Chinese Space-Based Weapon Test in Orbit",
+        "he": "הפנטגון מאשר: סין ביצעה ניסוי בנשק מבוסס-חלל במסלול סביב כדור הארץ"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-03-1000"
       }
      ]
     },
@@ -25424,14 +25808,15 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/11/Guided-Missile-Frigatte-140-und-Modular-Effector-Carrier-80_Bild_Rheinmetall.jpg",
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-01-0200",
       "2026-12-01-0700",
       "2026-12-01-1200",
       "2026-12-01",
       "2026-12-02-0200",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-1000"
      ],
      "also": [
       {
