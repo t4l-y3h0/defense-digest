@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0100",
+ "updated_at": "2026-12-03-0400",
  "dates": [
+  "2026-12-03-0400",
   "2026-12-03-0100",
   "2026-12-03-0000",
   "2026-12-02-2300",
@@ -332,6 +333,528 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-0400": {
+   "date": "2026-12-03",
+   "slot": "0400",
+   "wstart": "2026-12-03T01:03:00Z",
+   "wend": "2026-12-03T02:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Aerospace Industries (IAI) secures a USD 210 million contract to upgrade Barak 1 point defense systems for the Indian Navy.",
+      "U.S. President Trump signals a potential lift of the F-35 sale ban to Turkey, contingent on the removal of Russian S-400 systems.",
+      "The first B-52 bomber arrives at Boeing for the B-52J engine replacement program, aiming to extend the fleet's life through 2050.",
+      "The UAE's Edge Group unveils the SkyLight missile, a low-cost solution specifically designed to intercept Iranian-origin loitering munitions."
+     ],
+     "he": [
+      "התעשייה האווירית (תע״א) חתמה על חוזה בשווי 210 מיליון דולר לשדרוג מערכות ההגנה הנקודתית ״ברק 1״ עבור הצי ההודי.",
+      "נשיא ארה״ב טראמפ מאותת על אפשרות לביטול האיסור על מכירת מטוסי F-35 לטורקיה, בתנאי שזו תוותר על מערכות ה-S-400 הרוסיות.",
+      "מפציץ B-52 ראשון הגיע למתקני בואינג לצורך תוכנית החלפת המנועים לדגם B-52J, שנועדה להאריך את חיי הצי עד שנת 2050.",
+      "קבוצת Edge מאיחוד האמירויות חשפה את טיל ה-SkyLight, פתרון בעלות נמוכה שתוכנן במיוחד ליירוט חימושים משוטטים מתוצרת איראן."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "IAI Awarded USD 210 Million Contract for Indian Navy Barak 1 Upgrades",
+      "he": "התעשייה האווירית זכתה בחוזה בשווי 210 מיליון דולר לשדרוג מערכות ״ברק 1״ של הצי ההודי."
+     },
+     "s": {
+      "en": "The Indian Ministry of Defence has contracted IAI for a comprehensive upgrade and obsolescence management of the Barak point defense missile systems. The deal ensures the continued operational viability of the systems across the Indian naval fleet.",
+      "he": "משרד ההגנה ההודי חתם על חוזה עם התעשייה האווירית לשדרוג מקיף וניהול התיישנות של מערכות הטילים להגנה נקודתית ״ברק״. העסקה מבטיחה את המשך הכשירות המבצעית של המערכות בצי ההודי."
+     },
+     "what": {
+      "en": "The contract, valued at approximately INR 19.76 billion (USD 210 million), involves upgrading the existing Barak 1 systems to address hardware and software obsolescence. This includes modernizing the fire control systems and interceptor components to maintain effectiveness against modern anti-ship threats.",
+      "he": "החוזה, שערכו כ-19.76 מיליארד רופי (כ-210 מיליון דולר), כולל שדרוג של מערכות ה-״ברק 1״ הקיימות כדי לטפל בהתיישנות חומרה ותוכנה. השדרוג כולל מודרניזציה של מערכות בקרת האש ורכיבי המיירטים כדי לשמור על יעילות מול איומים ימיים מודרניים."
+     },
+     "figs": {
+      "seller": "IAI",
+      "buyer": "Indian Navy",
+      "item": "Barak 1 Upgrade & Obsolescence Management",
+      "val": "USD 210M",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-11-23",
+      "en": "seller: IAI · buyer: Indian Navy · item: Barak 1 Upgrade & Obsolescence Management · val: USD 210M · deal_date: 2026-11-18 · rep_date: 2026-11-23",
+      "he": "יצרן/ספק: IAI · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Barak 1 Upgrade & Obsolescence Management · היקף: USD 210M · תאריך: 2026-11-18 · דיווח: 2026-11-23"
+     },
+     "why": {
+      "en": "This contract reinforces the long-standing strategic defense partnership between Israel and India, specifically in the naval domain where IAI's Barak family of missiles serves as a primary defense layer.",
+      "he": "חוזה זה מחזק את השותפות האסטרטגית ארוכת השנים בין ישראל להודו, במיוחד בתחום הימי שבו משפחת טילי ה-״ברק״ של התעשייה האווירית משמשת כשכבת הגנה מרכזית."
+     },
+     "israel": {
+      "en": "Direct export success for IAI, highlighting Israel's role as a key technology provider for the Indian Armed Forces.",
+      "he": "הצלחת ייצוא ישירה עבור התעשייה האווירית, המדגישה את תפקידה של ישראל כספקית טכנולוגיה מרכזית עבור הכוחות המזוינים של הודו."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/indian-navy-to-upgrade-barak-1-point-defence-missile-systems-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.23,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Barak 1",
+       "name_he": "ברק 1",
+       "manufacturer": "IAI / Rafael",
+       "country": "Israel",
+       "category_en": "Point Defense Missile System",
+       "category_he": "מערכת טילים להגנה נקודתית",
+       "specs_en": "Range: 10-12 km; Command-to-Line-of-Sight (CLOS) guidance; designed to intercept sea-skimming missiles.",
+       "specs_he": "טווח: 10-12 ק״מ; הנחיית קו ראייה (CLOS); מיועד ליירוט טילים מנמיכי טוס מעל פני הים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Barak-696x425.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Trump Offers to Lift F-35 Ban on Turkey if S-400 Systems are Abandoned",
+      "he": "טראמפ מציע לבטל את האיסור על מכירת F-35 לטורקיה אם תוותר על מערכות ה-S-400."
+     },
+     "s": {
+      "en": "President Donald Trump stated that the U.S. would allow Turkey to rejoin the F-35 program and purchase the stealth jets if Ankara completely relinquishes its Russian-made S-400 air defense systems.",
+      "he": "הנשיא דונלד טראמפ הצהיר כי ארה״ב תאפשר לטורקיה להצטרף מחדש לתוכנית ה-F-35 ולרכוש את מטוסי החמקן אם אנקרה תוותר לחלוטין על מערכות ההגנה האווירית הרוסיות מסוג S-400."
+     },
+     "what": {
+      "en": "During a statement on December 1, Trump indicated that an agreement had been reached in principle where Turkey would give up the S-400s. This move would reverse the 2019 expulsion of Turkey from the F-35 Lightning II program, which was triggered by the security risks posed by the Russian radar systems operating alongside NATO stealth technology.",
+      "he": "במהלך הצהרה ב-1 בדצמבר, טראמפ ציין כי הושגה הסכמה עקרונית לפיה טורקיה תוותר על ה-S-400. מהלך זה עשוי לבטל את גירושה של טורקיה מתוכנית ה-F-35 Lightning II בשנת 2019, שנבע מהסיכונים הביטחוניים שהציבו המכ״מים הרוסיים הפועלים לצד טכנולוגיית החמקן של נאט״ו."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "Turkey",
+      "item": "F-35 Lightning II",
+      "val": "TBD",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-03",
+      "en": "seller: Lockheed Martin · buyer: Turkey · item: F-35 Lightning II · val: TBD · deal_date: 2026-12-01 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: Turkey · מערכת/פרויקט: F-35 Lightning II · היקף: TBD · תאריך: 2026-12-01 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Reintegrating Turkey into the F-35 program would significantly alter the regional balance of power and strengthen NATO's southern flank, while removing a major point of friction between Washington and Ankara.",
+      "he": "שילוב מחדש של טורקיה בתוכנית ה-F-35 ישנה משמעותית את מאזן הכוחות האזורי ויחזק את האגף הדרומי של נאט״ו, תוך הסרת נקודת חיכוך מרכזית בין וושינגטון לאנקרה."
+     },
+     "israel": {
+      "en": "Israel, as a primary operator of the F-35 (Adir) in the Middle East, closely monitors Turkey's potential acquisition of the platform due to its impact on regional air superiority.",
+      "he": "ישראל, כמפעילה מרכזית של ה-F-35 (״אדיר״) במזרח התיכון, עוקבת מקרוב אחר האפשרות שטורקיה תרכוש את הפלטפורמה בשל השפעתה על העליונות האווירית האזורית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/trump-says-u-s-will-lift-ban-on-f-35-sales-to-turkey-once-ankara-gives-up-russian-s-400-air-defense-systems/"
+      }
+     ],
+     "geo": {
+      "lat": 39.93,
+      "lng": 32.85,
+      "label_en": "Ankara, Turkey",
+      "label_he": "אנקרה, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35 Lightning II",
+       "name_he": "F-35 לייטנינג 2",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "5th Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי",
+       "specs_en": "Advanced sensor fusion; internal weapons bays; supersonic stealth capability.",
+       "specs_he": "היתוך חיישנים מתקדם; תאי חימוש פנימיים; יכולת חמקנות על-קולית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Trump-says-U.S.-will-lift-ban-on-F-35-sales-to-Turkey-once-Ankara-gives-up-Russian-S-400-air-defense-systems.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "Edge Group Unveils SkyLight Missile to Counter Iranian Loitering Munitions",
+      "he": "קבוצת Edge חשפה את טיל ה-SkyLight ליירוט חימושים משוטטים איראניים."
+     },
+     "s": {
+      "en": "The UAE's state-owned Edge Group has developed the SkyLight air defense missile as a cost-effective countermeasure against drones and loitering munitions crossing the Persian Gulf.",
+      "he": "קבוצת Edge הממשלתית מאיחוד האמירויות פיתחה את טיל ההגנה האווירית SkyLight כמענה חסכוני נגד כטב״מים וחימושים משוטטים החוצים את המפרץ הפרסי."
+     },
+     "what": {
+      "en": "The SkyLight system was developed urgently to address the threat of low-cost Iranian drones. It is designed to be significantly cheaper than traditional interceptors, allowing for the mass engagement of drone swarms that have become a prevalent threat in regional conflicts.",
+      "he": "מערכת ה-SkyLight פותחה בדחיפות כדי לתת מענה לאיום הכטב״מים האיראניים הזולים. היא תוכננה להיות זולה משמעותית ממיירטים מסורתיים, מה שמאפשר התמודדות המונית עם נחילי כטב״מים שהפכו לאיום נפוץ בעימותים אזוריים."
+     },
+     "figs": {
+      "seller": "Edge Group",
+      "buyer": "UAE Armed Forces",
+      "item": "SkyLight C-UAS Missile",
+      "val": "TBD",
+      "deal_date": "2026-11-24",
+      "rep_date": "2026-11-24",
+      "en": "seller: Edge Group · buyer: UAE Armed Forces · item: SkyLight C-UAS Missile · val: TBD · deal_date: 2026-11-24 · rep_date: 2026-11-24",
+      "he": "יצרן/ספק: Edge Group · רוכש/מפעיל: UAE Armed Forces · מערכת/פרויקט: SkyLight C-UAS Missile · היקף: TBD · תאריך: 2026-11-24 · דיווח: 2026-11-24"
+     },
+     "why": {
+      "en": "The development of SkyLight reflects a shift toward asymmetric defense solutions, where the cost-per-kill is minimized to counter the proliferation of cheap, long-range strike drones.",
+      "he": "פיתוח ה-SkyLight משקף מעבר לפתרונות הגנה אסימטריים, שבהם עלות היירוט ממוזערת כדי להתמודד עם התפוצה של כטב״מי תקיפה זולים לטווח רחוק."
+     },
+     "israel": {
+      "en": "The UAE's focus on countering Iranian drone threats aligns with Israel's own defense priorities, potentially opening avenues for regional cooperation in C-UAS technology.",
+      "he": "התמקדות איחוד האמירויות במענה לאיומי הכטב״מים האיראניים עולה בקנה אחד עם סדרי העדיפויות הביטחוניים של ישראל, ועשויה לסלול את הדרך לשיתוף פעולה אזורי בטכנולוגיות הגנה נגד כטב״מים (C-UAS)."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/edge-develops-skylight-missile-to-counter-iranian-drones-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 24.45,
+      "lng": 54.37,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "SkyLight",
+       "name_he": "סקיילייט",
+       "manufacturer": "Edge Group",
+       "country": "UAE",
+       "category_en": "Low-cost C-UAS Interceptor",
+       "category_he": "מיירט כטב״מים בעלות נמוכה",
+       "specs_en": "Optimized for loitering munition interception; low cost-per-engagement.",
+       "specs_he": "מותאם ליירוט חימושים משוטטים; עלות יירוט נמוכה."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/SkyKnight-2-scaled.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Bomber",
+     "typeHe": "מפציץ אסטרטגי",
+     "h": {
+      "en": "First B-52 Arrives at Boeing for B-52J Engine Replacement Program",
+      "he": "מטוס B-52 ראשון נחת במתקני בואינג לטובת תוכנית החלפת המנועים לדגם B-52J"
+     },
+     "s": {
+      "en": "The first B-52 Stratofortress has arrived at Boeing's San Antonio facility to begin the Commercial Engine Replacement Program (CERP), which will transform the aircraft into the B-52J variant.",
+      "he": "מטוס ה-B-52 Stratofortress הראשון הגיע למתקן בואינג בסן אנטוניו לתחילת תוכנית החלפת המנועים המסחרית (CERP), שבסיומה יוסב המטוס לתצורת B-52J."
+     },
+     "what": {
+      "en": "The upgrade involves replacing the aging Pratt & Whitney TF33 engines with Rolls-Royce F130 engines. In addition to new engines, the B-52J will receive a new radar, modernized avionics, and structural enhancements to keep the 70-year-old platform operational through the 2050s.",
+      "he": "השדרוג כולל את החלפת מנועי ה-TF33 המתיישנים מתוצרת פראט אנד וויטני במנועי F130 של רולס-רויס. לצד המנועים החדשים, ה-B-52J יצויד במכ״ם חדש, מערכות אוויוניקה מודרניות וחיזוקים מבניים שנועדו להשאיר את הפלטפורמה בת ה-70 בשירות מבצעי עד שנות ה-50 של המאה ה-21."
+     },
+     "figs": {
+      "seller": "Boeing / Rolls-Royce",
+      "buyer": "US Air Force",
+      "item": "B-52J Upgrade (CERP)",
+      "val": "TBD",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Boeing / Rolls-Royce · buyer: US Air Force · item: B-52J Upgrade (CERP) · val: TBD · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Boeing / Rolls-Royce · רוכש/מפעיל: US Air Force · מערכת/פרויקט: B-52J Upgrade (CERP) · היקף: TBD · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "The B-52J program is critical for maintaining the U.S. nuclear triad and long-range conventional strike capabilities as the B-21 Raider enters service.",
+      "he": "תוכנית ה-B-52J חיונית לשימור השילוש הגרעיני של ארה״ב ויכולות התקיפה הקונבנציונליות ארוכות הטווח, במקביל לכניסתו לשירות של ה-B-21 Raider."
+     },
+     "israel": {
+      "en": "The B-52 is a frequent participant in joint U.S.-Israel exercises (such as Juniper Oak), serving as a key element of regional deterrence against Iran.",
+      "he": "מטוס ה-B-52 משתתף לעיתים קרובות בתרגילים משותפים של ארה״ב וישראל (כדוגמת Juniper Oak), ומהווה מרכיב מפתח בהרתעה האזורית מול איראן."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/"
+      }
+     ],
+     "geo": {
+      "lat": 29.38,
+      "lng": -98.58,
+      "label_en": "San Antonio, Texas, USA",
+      "label_he": "סן אנטוניו, טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "B-52J Stratofortress",
+       "name_he": "B-52J סטרטופורטרס",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Strategic Bomber",
+       "category_he": "מפציץ אסטרטגי",
+       "specs_en": "Engines: 8x Rolls-Royce F130; New AESA radar; extended service life to 2050+.",
+       "specs_he": "מנועים: 8 מנועי F130 של רולס-רויס; מכ״ם AESA חדש; הארכת חיי שירות מעבר ל-2050."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-first-B-52-has-arrived-at-Boeing-for-engine-swap-to-keep-bomber-flying-through-2050s.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "UAV Strike",
+     "typeHe": "תקיפת כטב״ם",
+     "h": {
+      "en": "Russian Drone Strike on Kharkiv Injures Four, Sets House Ablaze",
+      "he": "תקיפת כטב״ם רוסי בחארקוב: ארבעה פצועים ובית שעלה באש"
+     },
+     "s": {
+      "en": "A Russian UAV strike targeted a residential area in Kharkiv's Osnovianskyi district on December 2, causing civilian casualties and property damage.",
+      "he": "תקיפת כטב״ם רוסי פגעה באזור מגורים ברובע אוסנוביאנסקי שבחארקוב ב-2 בדצמבר, והובילה לנפגעים בקרב אזרחים ולנזק כבד לרכוש."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191122-russian-drone-strike-on-kharkiv-injures-four-sets-house-ablaze.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_08/thumb_files/630_360_1786205585-323.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.3474,
+      "lng": 30.7156,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0400__a3",
+       "name_en": "UAV Strike",
+       "name_he": "תקיפת כטב״ם",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 1 briefly noted.",
+     "Israeli Industry (IAI) listed first in Domain A.",
+     "Country focus: UAE (A2), India (A1), Australia (B4), China (B3)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 1 בקצרה.",
+     "התעשייה הישראלית (תע״א) מופיעה ראשונה בדומיין A.",
+     "מיקוד מדינות: איחוד האמירויות (A2), הודו (A1), אוסטרליה (B4), סין (B3)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Turkish S-400 disposal timeline and F-35 reintegration steps.",
+     "Indian Navy's future procurement of Barak 8 (LRSAM) following Barak 1 upgrades.",
+     "Operational deployment of Edge SkyLight in the Persian Gulf.",
+     "B-52J flight testing schedule following engine integration."
+    ],
+    "he": [
+     "לוח הזמנים לפינוי ה-S-400 הטורקי ושלבי השילוב מחדש בתוכנית ה-F-35.",
+     "רכש עתידי של הצי ההודי למערכות ״ברק 8״ (LRSAM) בהמשך לשדרוגי ״ברק 1״.",
+     "פריסה מבצעית של מערכת ה-SkyLight במפרץ הפרסי.",
+     "לוח זמנים לניסויי טיסה של ה-B-52J לאחר שילוב המנועים."
+    ]
+   },
+   "edition_key": "2026-12-03-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Barak-696x425.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The Indian Navy is upgrading its Barak 1 missile systems. Many of its newer warships are fitted with the more advanced LR-SAM, an Indo-Israeli version of the Barak 8. (IN)",
+     "caption_he": "התעשייה האווירית זכתה בחוזה בשווי 210 מיליון דולר לשדרוג מערכות ״ברק 1״ של הצי ההודי.",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Indian Navy warship launching a Barak missile",
+     "context_reason": "The image depicts a vertical launch of a Barak-family missile from an Indian Navy vessel, which is directly relevant to the subject of IAI's Barak missile systems used by the Indian Navy.",
+     "dimensions": "696x425",
+     "local_src": "img/2026-12-03-0400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Trump-says-U.S.-will-lift-ban-on-F-35-sales-to-Turkey-once-Ankara-gives-up-Russian-S-400-air-defense-systems.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "President Donald Trump said Dec. 1 that Turkey had agreed to give up its Russian-made S-400 air defense systems and that the United States would let it buy F-35 fighter jets once it did so. The announcement came more than seven years after Trump removed Turkey from the F-35 program over its purchase of the Russian system.",
+     "caption_he": "טראמפ מציע לבטל את האיסור על מכירת F-35 לטורקיה אם תוותר על מערכות ה-S-400.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35 Lightning II fighter jet in flight",
+     "context_reason": "The image depicts an F-35 Lightning II, which is the primary military system discussed in the article regarding Turkey's potential re-entry into the program.",
+     "dimensions": "1200x755",
+     "local_src": "img/2026-12-03-0400/B1.jpg"
+    },
+    "A2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/SkyKnight-2-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "This is a containerised launcher filled with 64 SkyKnight missiles. Edge has not released any images of SkyLight yet. (Gordon Arthur)",
+     "caption_he": "קבוצת Edge חשפה את טיל ה-SkyLight ליירוט חימושים משוטטים איראניים.",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Edge Group SkyKnight missile containerised launcher",
+     "context_reason": "The image shows a related Edge Group air defense system. While the caption explicitly states it is the SkyKnight and not the SkyLight, it is highly relevant as a contextual file photo of the manufactu",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-0400/A2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-first-B-52-has-arrived-at-Boeing-for-engine-swap-to-keep-bomber-flying-through-2050s.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The first B-52 slated to become a B-52J has arrived at Boeing's plant in San Antonio, where it will get new engines and a range of other upgrades. The Air Force says the work, known as the Commercial Engine Replacement Program (CERP), is key to keeping the bomber in service through the 2050s.",
+     "caption_he": "מטוס B-52 ראשון נחת במתקני בואינג לטובת תוכנית החלפת המנועים לדגם B-52J",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "B-52 Stratofortress bomber on a runway",
+     "context_reason": "The image depicts a B-52 Stratofortress, which is the exact military aircraft system discussed in the article regarding its engine replacement program.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-03-0400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_203.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "China develops drone that launches from a tank gun",
+     "caption_he": "סין פיתחה כטב״ם המשוגר מתותח טנק בקוטר 125 מ״מ",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Gun-launched loitering munition drone with folding wings",
+     "context_reason": "The image clearly depicts the specific gun-launched drone system described in the article, including its folding wing configuration and canister-compatible design.",
+     "dimensions": "1400x887",
+     "local_src": "img/2026-12-03-0400/B3.jpg"
+    },
+    "B4": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/E-7A-1-2-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Australia announced on 30 November 2026 that a Project Air 5077 phase had concluded on the RAAF’s E-7A Wedgetail fleet. (Gordon Arthur)",
+     "caption_he": "אוסטרליה הכריזה על כשירות מבצעית מלאה (FOC) לשדרוג מטוסי ה-Wedgetail",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "RAAF E-7A Wedgetail aircraft",
+     "context_reason": "The image clearly depicts the E-7A Wedgetail aircraft, which is the specific subject of the article.",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-03-0400/B4.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_08/thumb_files/630_360_1786205585-323.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone strike on Kharkiv injures four, sets house ablaze",
+     "caption_he": "תקיפת כטב״ם רוסי בחארקוב: ארבעה פצועים ובית שעלה באש",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Plume of smoke rising from a fire",
+     "context_reason": "The image depicts a smoke plume consistent with the aftermath of a drone strike or explosion, directly illustrating the impact described in the story.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-0400/A3.jpg"
+    }
+   }
+  },
   "2026-12-03-0100": {
    "date": "2026-12-03",
    "slot": "0100",
@@ -5146,7 +5669,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0400"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China Develops Drone Launched from 125mm Tank Gun",
+        "he": "סין פיתחה כטב״ם המשוגר מתותח טנק בקוטר 125 מ״מ"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-03-0400"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -21161,13 +21698,14 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-01-0900",
       "2026-12-01",
       "2026-12-01-2200",
       "2026-12-01-2300",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-0400"
      ],
      "also": [
       {
