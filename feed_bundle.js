@@ -5350,12 +5350,13 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
       "2026-12-02-2000",
-      "2026-12-03-0200"
+      "2026-12-03-0200",
+      "2026-12-03-0300"
      ],
      "also": [
       {
@@ -5459,7 +5460,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Elbit Systems and Al Nasr Industries Establish Joint Venture in Morocco",
+        "he": "אלביט מערכות ותעשיות ״אל נאסר״ מקימות מיזם משותף במרוקו"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-0300"
+      }
+     ]
     },
     {
      "id": "D1",
