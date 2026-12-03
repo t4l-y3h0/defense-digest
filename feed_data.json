@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1900",
+ "updated_at": "2026-12-03-2000",
  "dates": [
+  "2026-12-03-2000",
   "2026-12-03-1900",
   "2026-12-03-1800",
   "2026-12-03-1700",
@@ -347,6 +348,547 @@
   }
  ],
  "digests": {
+  "2026-12-03-2000": {
+   "date": "2026-12-03",
+   "slot": "2000",
+   "wstart": "2026-12-03T17:03:00Z",
+   "wend": "2026-12-03T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Royal Navy successfully integrated the Kraken K3 SCOUT USV with a warship, marking a milestone in autonomous maritime operations.",
+      "Canada's Air Force completed its first specialist training on Australia's Jindalee Operational Radar Network (JORN), enhancing over-the-horizon surveillance capabilities.",
+      "The US Army is re-emphasizing manual navigation skills (maps and compasses) to counter increasing electronic warfare and GPS-denial threats."
+     ],
+     "he": [
+      "הצי המלכותי הבריטי השלים בהצלחה את שילובו של הכשב״ם Kraken K3 SCOUT בספינת מלחמה, המהווה אבן דרך בפעילות ימית אוטונומית.",
+      "חיל האוויר הקנדי השלים הכשרה מקצועית ראשונה על רשת המכ״ם האוסטרלית Jindalee (JORN), המיועדת לחיזוק יכולות הניטור מעבר לאופק.",
+      "צבא ארה״ב שב ומדגיש את חשיבותן של מיומנויות ניווט ידניות (מפה ומצפן) כמענה לאיומי לוחמה אלקטרונית ומניעת גישה ל-GPS (GPS-denial) הגוברים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Radar Systems",
+     "typeHe": "מערכות מכ״ם",
+     "h": {
+      "en": "Canadian Air Force Completes First Specialist JORN Radar Training in Australia",
+      "he": "חיל האוויר הקנדי השלים הכשרה מקצועית ראשונה על מערכת המכ״ם האוסטרלית JORN"
+     },
+     "s": {
+      "en": "The first cohort of Royal Canadian Air Force personnel has finished training on Australia's Jindalee Operational Radar Network. This collaboration enhances Canada's expertise in over-the-horizon radar (OTHR) technology for long-range surveillance.",
+      "he": "המחזור הראשון של אנשי חיל האוויר המלכותי הקנדי סיים את הכשרתו על רשת המכ״ם Jindalee באוסטרליה. שיתוף פעולה זה מחזק את המומחיות הקנדית בטכנולוגיית מכ״ם מעבר לאופק (OTHR) לניטור ארוך טווח."
+     },
+     "what": {
+      "en": "The training program focused on the Jindalee Operational Radar Network (JORN), a sophisticated OTHR system that provides wide-area surveillance of air and sea movements. Canadian personnel integrated with Australian units to learn operational management and signal analysis of the high-frequency radar system.",
+      "he": "תוכנית ההכשרה התמקדה ברשת המכ״ם המבצעית Jindalee (JORN), מערכת OTHR מתקדמת המספקת ניטור מרחבי רחב של תנועה באוויר ובים. הצוותים הקנדיים השתלבו ביחידות אוסטרליות כדי ללמוד ניהול מבצעי וניתוח אותות של מערכת המכ״ם בתדר גבוה (HF)."
+     },
+     "figs": {
+      "seller": "Australia",
+      "buyer": "Canada",
+      "item": "JORN Specialist Training",
+      "rep_date": "2026-12-03",
+      "en": "seller: Australia · buyer: Canada · item: JORN Specialist Training · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Australia · רוכש/מפעיל: Canada · מערכת/פרויקט: JORN Specialist Training · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "OTHR is critical for monitoring vast Arctic and coastal regions where traditional line-of-sight radars are insufficient. This training signals deeper Five Eyes cooperation in continental defense.",
+      "he": "מכ״ם מעבר לאופק (OTHR) חיוני לניטור אזורים ארקטיים וחופיים נרחבים שבהם מכ״מי קו-ראייה (Line-of-sight) מסורתיים אינם מספקים מענה. הכשרה זו מסמלת את העמקת שיתוף הפעולה של ברית ״חמש העיניים״ (Five Eyes) בהגנה יבשתית."
+     },
+     "israel": {
+      "en": "Israel's IAI/ELTA is a global leader in OTHR technology (e.g., ELM-2090 Terra). Canadian-Australian cooperation in this field mirrors the strategic importance Israel places on long-range early warning systems.",
+      "he": "חטיבת אלתא של התעשייה האווירית היא מובילה עולמית בטכנולוגיית OTHR (למשל מערכת ה-ELM-2090 Terra). שיתוף הפעולה הקנדי-אוסטרלי בתחום זה משקף את החשיבות האסטרטגית שישראל מייחסת למערכות התרעה מוקדמת לטווחים ארוכים."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/canada-australia-jorn-radar/"
+      }
+     ],
+     "geo": {
+      "lat": -23.52,
+      "lng": 133.74,
+      "label_en": "Alice Springs, Australia",
+      "label_he": "אליס ספרינגס, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "Jindalee Operational Radar Network (JORN)",
+       "name_he": "רשת המכ״ם המבצעית Jindalee",
+       "manufacturer": "BAE Systems Australia / Lockheed Martin",
+       "country": "Australia",
+       "category_en": "Over-the-Horizon Radar",
+       "category_he": "מכ״ם מעבר לאופק",
+       "specs_en": "High-frequency (HF) skywave radar; range 1,000 km to 3,000 km; monitors air and sea targets.",
+       "specs_he": "מכ״ם גלי רקיע בתדר גבוה (HF); טווח של 1,000 עד 3,000 ק״מ; מנטר מטרות אוויריות וימיות."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": ""
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Technology",
+     "typeHe": "טכנולוגיה ימית",
+     "h": {
+      "en": "US Congress Pushes Back on Plans to Revert to Steam-Powered Aircraft Catapults",
+      "he": "הקונגרס האמריקאי מתנגד לתוכניות לחזור לשימוש במעוטי מטוסים המונעים בקיטור"
+     },
+     "s": {
+      "en": "Key US senators are challenging proposals to abandon the Electromagnetic Aircraft Launch System (EMALS) in favor of older steam-powered catapults. The debate centers on the reliability and future-proofing of Ford-class aircraft carriers.",
+      "he": "סנאטורים בכירים בארה״ב יוצאים נגד הצעות לנטוש את מערכת שיגור המטוסים האלקטרומגנטית (EMALS) לטובת מעוטי קיטור מיושנים. הוויכוח מתמקד באמינותן של נושאות המטוסים מסדרת פורד (Ford-class) ובשימור הרלוונטיות המבצעית שלהן בעתיד."
+     },
+     "what": {
+      "en": "The pushback follows statements suggesting a return to steam technology due to early technical hurdles with EMALS. Senators argue that reverting would be a multi-billion dollar setback and would limit the ability to launch future lightweight uncrewed aircraft.",
+      "he": "ההתנגדות התעוררה בעקבות הצהרות המציעות חזרה לטכנולוגיית קיטור עקב קשיים טכניים ראשוניים במערכת ה-EMALS. הסנאטורים טוענים כי נסיגה כזו תהווה צעד לאחור שעלותו מיליארדי דולרים, ותגביל את היכולת לשגר כטב״מים קלים בעתיד."
+     },
+     "figs": {
+      "item": "EMALS vs Steam Catapult Program",
+      "rep_date": "2026-12-03",
+      "en": "item: EMALS vs Steam Catapult Program · rep_date: 2026-12-03",
+      "he": "מערכת/פרויקט: EMALS vs Steam Catapult Program · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "EMALS is essential for the high sortie rates and diverse aircraft mix (including CCAs) required for high-end conflict. A reversal would impact US naval power projection for decades.",
+      "he": "מערכת ה-EMALS חיונית להשגת קצב גיחות גבוה ולתמיכה בתמהיל מטוסים מגוון (כולל כלי טיס קרביים שיתופיים - CCA) הנדרש בעימותים בעצימות גבוהה. חזרה לטכנולוגיית קיטור תפגע ביכולת הקרנת הכוח הימית של ארה״ב למשך עשורים."
+     },
+     "israel": {
+      "en": "The efficiency of US carrier strike groups is a cornerstone of regional stability in the Middle East. Any delay in carrier modernization affects the US Navy's ability to support allies in the Eastern Mediterranean.",
+      "he": "היעילות המבצעית של צוותי הקרב של נושאות המטוסים האמריקאיות היא אבן יסוד ביציבות האזורית במזרח התיכון. כל עיכוב במודרניזציה של נושאות המטוסים פוגע ביכולת הצי האמריקאי לתמוך בבעלות בריתו באגן המזרחי של הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU44-pb-1-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "systems": [
+      {
+       "name_en": "Electromagnetic Aircraft Launch System (EMALS)",
+       "name_he": "מערכת שיגור מטוסים אלקטרומגנטית (EMALS)",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "Aircraft Launch System",
+       "category_he": "מערכת שיגור מטוסים",
+       "specs_en": "Uses electromagnetic rail to accelerate aircraft; smoother acceleration than steam; capable of launching heavy fighters and light drones.",
+       "specs_he": "משתמשת במסילה אלקטרומגנטית להאצת מטוסים; האצה חלקה יותר מקיטור; מסוגלת לשגר מטוסי קרב כבדים וכטב״מים קלים."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.9743,
+      "lng": -77.1098,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Land Warfare / EW",
+     "typeHe": "לוחמת יבשה / ל״א",
+     "h": {
+      "en": "US Army Re-emphasizes Map and Compass Skills Amid Electronic Warfare Threats",
+      "he": "צבא ארה״ב שב להדגיש מיומנויות ניווט במפה ומצפן בצל איומי לוחמה אלקטרונית"
+     },
+     "s": {
+      "en": "The US Army is renewing focus on rudimentary soldiering skills like land navigation without GPS. This shift addresses the reality of future battlefields where radio and satellite signals will be heavily jammed.",
+      "he": "צבא ארה״ב מחדש את המיקוד במיומנויות חייל בסיסיות, דוגמת ניווט שטח ללא GPS. תפנית זו מעניקה מענה למציאות בשדות הקרב העתידיים, שבהם אותות רדיו ולוויין יהיו נתונים לשיבושים כבדים."
+     },
+     "what": {
+      "en": "Commanders of the 2nd Cavalry Regiment (2CR) stated that access to GPS and radio communications can no longer be guaranteed. Training now includes 'analog' operations to ensure units can function effectively during total electronic silence or signal denial.",
+      "he": "מפקדים ברגימנט הפרשים ה-2 (2CR) הבהירו כי לא ניתן עוד להבטיח זמינות של תקשורת רדיו ו-GPS. כחלק מכך, האימונים כוללים כעת מתווים 'אנלוגיים', כדי להבטיח שהיחידות יוכלו לתפקד באפקטיביות גם בתנאי דממה אלקטרונית מוחלטת או מניעת אותות."
+     },
+     "why": {
+      "en": "The proliferation of cheap, effective EW systems in Ukraine and elsewhere has proven that over-reliance on high-tech sensors is a vulnerability. 'Back to basics' is now a strategic necessity.",
+      "he": "תפוצתן של מערכות ל״א זולות ויעילות באוקראינה ובזירות נוספות הוכיחה כי הסתמכות יתר על חיישנים מתקדמים מהווה נקודת תורפה. 'חזרה ליסודות' הפכה כעת לצורך אסטרטגי."
+     },
+     "israel": {
+      "en": "The IDF faces similar challenges with GPS spoofing and jamming in the northern arena. The US Army's shift mirrors the IDF's ongoing efforts to maintain traditional navigation proficiency alongside digital systems.",
+      "he": "צה״ל מתמודד עם אתגרים דומים של חסימות ושיבושי GPS (Spoofing) בזירה הצפונית. השינוי בצבא ארה״ב משקף את המאמצים המתמשכים בצה״ל לשמר כשירויות ניווט מסורתיות לצד המערכות הדיגיטליות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9662964.jpg",
+     "photo_outlet": "Defense News",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.8052,
+      "lng": -76.9183,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2000__a2",
+       "name_en": "Land Warfare / EW",
+       "name_he": "לוחמת יבשה / ל״א",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Submarine Warfare",
+     "typeHe": "לוחמת צוללות",
+     "h": {
+      "en": "Deepening Russia-China Submarine Ties Impact US Pacific Strategy",
+      "he": "העמקת הקשרים בין ציי הצוללות של רוסיה וסין משפיעה על האסטרטגיה האמריקנית באוקיינוס השקט"
+     },
+     "s": {
+      "en": "Recent joint exercises suggest that Russian and Chinese submarine forces are increasing interoperability. This cooperation could allow the two nations to coordinate undersea operations during a Pacific crisis.",
+      "he": "תרגילים משותפים שנערכו לאחרונה מצביעים על כך שכוחות הצוללות של רוסיה וסין מגבירים את התאימות המבצעית (Interoperability) ביניהם. שיתוף פעולה זה עשוי לאפשר לשתי המדינות לתאם מבצעים תת-ימיים בעת משבר באוקיינוס השקט."
+     },
+     "what": {
+      "en": "Analysis of recent naval drills shows shared tactics and communication protocols between Russian nuclear-powered attack submarines and Chinese conventional and nuclear fleets. This integrated approach complicates US anti-submarine warfare (ASW) efforts in the region.",
+      "he": "ניתוח של תרגילים ימיים אחרונים מצביע על טקטיקות ופרוטוקולי תקשורת משותפים בין צוללות תקיפה מונעות-גרעין רוסיות לבין ציי הצוללות הקונבנציונליים והגרעיניים של סין. תפיסה משולבת זו מסבכת את מאמצי הלוחמה נגד צוללות (ASW) של ארה״ב באזור."
+     },
+     "why": {
+      "en": "A combined Sino-Russian undersea front forces the US and its allies to divide their ASW resources, potentially creating gaps in maritime surveillance and deterrence.",
+      "he": "חזית תת-ימית משולבת של סין ורוסיה מאלצת את ארה״ב ובעלות בריתה לפצל את משאבי ה-ASW שלהן, דבר שעלול ליצור פערים בכיסוי המודיעיני הימי ובהרתעה."
+     },
+     "israel": {
+      "en": "Russian submarine activity in the Mediterranean is a constant concern for Israel's offshore gas infrastructure. Increased Russian undersea expertise through Chinese cooperation could indirectly affect the naval balance in the Levant.",
+      "he": "פעילות הצוללות הרוסיות בים התיכון מהווה גורם דאגה מתמיד עבור תשתיות הגז הימיות של ישראל. שדרוג המיומנות התת-ימית של רוסיה הודות לשיתוף הפעולה הסיני עלול להשפיע בעקיפין על המאזן הימי בלבנט."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Russias-Kazan-nuclear-powered-attack-submarine-holds-torpedo-live-firing-in-White-Sea.jpg",
+     "photo_outlet": "Defense News",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 55.6257,
+      "lng": 37.8105,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2000__d3",
+       "name_en": "Submarine Warfare",
+       "name_he": "לוחמת צוללות",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Conflict Update",
+     "typeHe": "עדכון לחימה",
+     "tier": "brief",
+     "h": {
+      "en": "Russian Drone Attack on Kyiv Casualties Rise to 36 Injured, 5 Dead",
+      "he": "מתקפת הכטב״מים הרוסית על קייב: מניין הנפגעים עלה ל-36 פצועים ו-5 הרוגים"
+     },
+     "s": {
+      "en": "The casualty count from the December 3 Russian drone strikes on Kyiv has increased, with 36 injured and five fatalities confirmed. Debris from intercepted drones caused damage in the Obolon district.",
+      "he": "מניין הנפגעים ממתקפת הכטב״מים הרוסית על קייב מ-3 בדצמבר עלה, וכעת אושרו 36 פצועים וחמישה הרוגים. שברי כטב״מים שיורטו גרמו לנזק ברובע אובולון."
+     },
+     "what": {
+      "en": "Ukrainian authorities reported that two of the injured are in critical condition. Police bomb disposal experts recovered debris from a shopping center parking lot following the strikes.",
+      "he": "רשויות אוקראינה דיווחו כי שניים מהפצועים מאושפזים במצב אנוש. חבלני משטרה חילצו נפל ושרידי כטב״ם מחניון של מרכז קניות בעקבות התקיפות."
+     },
+     "why": {
+      "en": "Ongoing mass drone attacks continue to strain Ukrainian air defense resources and impact civilian infrastructure.",
+      "he": "מתקפות מתמשכות של נחילי כטב״מים ממשיכות לשחוק את משאבי ההגנה האווירית של אוקראינה ולפגוע בתשתיות אזרחיות."
+     },
+     "israel": {
+      "en": "The use of mass drone swarms against urban centers provides critical data for Israel's multi-layered defense strategy against similar threats from regional proxies.",
+      "he": "השימוש הנרחב בנחילי כטב״מים נגד מרכזים עירוניים מספק נתונים קריטיים לאסטרטגיית ההגנה האווירית הרב-שכבתית של ישראל מול איומים דומים מצד פרוקסיס (שלוחים) אזוריים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191455-injury-toll-from-russian-drone-attack-on-kyiv-rises-to-36-five-dead.html"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796316923-795.jpg",
+     "photo_outlet": "Ukrinform",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 50.2264,
+      "lng": 30.4764,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2000__a3",
+       "name_en": "Conflict Update",
+       "name_he": "עדכון לחימה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Cybersecurity",
+     "typeHe": "אבטחת סייבר",
+     "h": {
+      "en": "Pentagon Shifts Cybersecurity Focus to Weapons Systems and Operational Technology",
+      "he": "הפנטגון מסיט את מוקד אבטחת הסייבר לעבר מערכות נשק וטכנולוגיה מבצעית (OT)"
+     },
+     "s": {
+      "en": "Defense leaders are prioritizing the security of legacy hardware and operational technology (OT) to ensure weapons systems can withstand sophisticated cyber threats.",
+      "he": "בכירי מערכת הביטחון בארה״ב מעמידים בראש סדר העדיפויות את אבטחת החומרה הוותיקה (Legacy) והטכנולוגיה המבצעית (OT), במטרה להבטיח שמערכות נשק יוכלו לעמוד בפני איומי סייבר מתוחכמים."
+     },
+     "what": {
+      "en": "The agency-wide push aims to secure systems that were designed before modern cyber threats emerged. This includes hardening the digital interfaces of missiles, aircraft, and ground vehicles against unauthorized access and disruption.",
+      "he": "המהלך הכלל-ארגוני נועד לאבטח מערכות שתוכננו עוד טרם עידן איומי הסייבר המודרניים. הדבר כולל הקשחה של הממשקים הדיגיטליים בטילים, כלי טיס ורכב קרבי משוריין (רק״ם) מפני גישה בלתי מורשית ושיבוש מבצעי."
+     },
+     "why": {
+      "en": "As weapons systems become more networked, the 'attack surface' for adversaries grows. Protecting the underlying operational technology is now as vital as physical armor.",
+      "he": "ככל שמערכות הנשק הופכות מרושתות יותר, 'משטח התקיפה' העומד בפני יריבים גדל. הגנה על הטכנולוגיה המבצעית (OT) שבבסיסן חיונית כיום לא פחות ממיגון פיזי."
+     },
+     "israel": {
+      "en": "Israel's National Cyber Directorate and the IDF's Cyber Defense Division are global leaders in OT security. US-Israel cooperation in securing critical defense infrastructure is a key pillar of the bilateral relationship.",
+      "he": "מערך הסייבר הלאומי של ישראל וחטיבת ההגנה בסייבר של צה״ל הם מובילים עולמיים באבטחת טכנולוגיה מבצעית (OT). שיתוף הפעולה בין ארה״ב לישראל באבטחת תשתיות ביטחוניות קריטיות מהווה נדבך מרכזי ביחסים הדו-צדדיים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/6860758.jpg",
+     "photo_outlet": "Defense News",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.8992,
+      "lng": -76.9536,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2000__a4",
+       "name_en": "Cybersecurity",
+       "name_he": "אבטחת סייבר",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 1 briefly noted.",
+     "Country focus: Canada (A1), Australia (A1), UK (D1), USA (D2, A2, A4), Russia/China (D3), Ukraine (A3).",
+     "No new Israeli industry stories appeared in this specific 1-hour window; recently covered items (Arrow 4, Elbit/Morocco) were excluded per deduplication rules."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: קנדה (A1), אוסטרליה (A1), בריטניה (D1), ארה״ב (D2, A2, A4), רוסיה/סין (D3), אוקראינה (A3).",
+     "לא הופיעו ידיעות חדשות על התעשיות הביטחוניות הישראליות בחלון זמן זה; פריטים שפורסמו לאחרונה (חץ 4, אלביט/מרוקו) הוצאו בהתאם לכללי מניעת הכפילויות."
+    ]
+   },
+   "watch": {
+    "en": [
+     "US Congressional debate on Ford-class carrier catapult technology.",
+     "Integration of Kraken K3 SCOUT into wider Royal Navy fleet operations.",
+     "Russian-Chinese undersea interoperability in the Pacific theater.",
+     "Implementation of 'analog' navigation training across NATO ground forces."
+    ],
+    "he": [
+     "הוויכוח בקונגרס האמריקאי על טכנולוגיית הקטפולטות בנושאות המטוסים מסדרת פורד.",
+     "שילוב ה-Kraken K3 SCOUT בפעילות המבצעית הרחבה של הצי המלכותי.",
+     "התאימות המבצעית התת-ימית בין רוסיה לסין בזירה הפסיפית.",
+     "יישום אימוני ניווט 'אנלוגיים' בכוחות היבשה של נאט״ו."
+    ]
+   },
+   "edition_key": "2026-12-03-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU44-pb-1-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "Could Congress derail Trump's plans for steam-powered catapults?",
+     "caption_he": "הקונגרס האמריקאי מתנגד לתוכניות לחזור לשימוש במעוטי מטוסים המונעים בקיטור",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "could congress derail trump's plans for steam-powered catapults?",
+     "context_reason": "Article photo matched keywords: plans, congress, steam-powered, catapults",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-03-2000/D2.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9662964.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+     "caption_he": "צבא ארה״ב שב להדגיש מיומנויות ניווט במפה ומצפן בצל איומי לוחמה אלקטרונית",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "us army must hone basics of maps, compasses amid tech frenzy, 2cr top says",
+     "context_reason": "Article photo matched keywords: army, map, compass",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-2000/A2.jpg"
+    },
+    "D3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Russias-Kazan-nuclear-powered-attack-submarine-holds-torpedo-live-firing-in-White-Sea.jpg",
+     "outlet": "Defense News",
+     "caption_en": "How deepening ties between Russian-Chinese submarines could impact the US military",
+     "caption_he": "העמקת הקשרים בין ציי הצוללות של רוסיה וסין משפיעה על האסטרטגיה האמריקנית באוקיינוס השקט",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "how deepening ties between russian-chinese submarines could impact the us military",
+     "context_reason": "Article photo matched keywords: deepening, submarine, the, russian",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-03-2000/D3.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796316923-795.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Injury toll from Russian drone attack on Kyiv rises to 36, five dead",
+     "caption_he": "מתקפת הכטב״מים הרוסית על קייב: מניין הנפגעים עלה ל-36 פצועים ו-5 הרוגים",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "injury toll from russian drone attack on kyiv rises to 36, five dead",
+     "context_reason": "Article photo matched keywords: dead, kyiv, russian, drone",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-2000/A3.jpg"
+    },
+    "A4": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/6860758.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+     "caption_he": "הפנטגון מסיט את מוקד אבטחת הסייבר לעבר מערכות נשק וטכנולוגיה מבצעית (OT)",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "pentagon turns cybersecurity focus to weapons systems, operational technology",
+     "context_reason": "Article photo matched keywords: technology, focus, cyber, security",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-03-2000/A4.jpg"
+    }
+   }
+  },
   "2026-12-03-1900": {
    "date": "2026-12-03",
    "slot": "1900",
@@ -12567,7 +13109,7 @@
     {
      "id": "D2",
      "domain": "naval",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -12611,6 +13153,10 @@
        "u": "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle/"
       },
       {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/royal-navy-k3-vessel/"
+      },
+      {
        "t": "Navy Lookout",
        "u": "https://www.navylookout.com/royal-navy-launches-and-recovers-k3-scout-usv-from-hms-stirling-castle/"
       },
@@ -12647,10 +13193,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-1000",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-03-2000"
      ],
      "also": [
       {
@@ -12668,6 +13215,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Royal Navy Completes First Shipboard Launch and Recovery of Kraken K3 SCOUT USV",
+        "he": "הצי המלכותי השלים לראשונה שיגור והחזרה של הכשב״ם Kraken K3 SCOUT מספינת מלחמה"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-03-2000"
       }
      ]
     }
