@@ -1094,6 +1094,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191012-german-embassy-damaged-in-russian-attack-on-kyiv.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191006-death-toll-in-kyiv-rises-to-eight-as-russian-strikes-hit-city-center-residential-buildings-energy-infrastructure.html"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796229891-687.jpeg",
@@ -1137,6 +1141,20 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0200"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russian Drone Strikes Cause Casualties and Damage in Kyiv",
+        "he": "תקיפות כטב״מים רוסיות גבו נפגעים והסבו נזק בקייב"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-03-0200"
       }
      ]
     }
@@ -5298,6 +5316,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "X / presamiga",
        "u": "https://x.com/presamiga/status/2128129770009620526"
+      },
+      {
+       "t": "Aviation Intel",
+       "u": "https://x.com/Aviation_Intel/status/2128268717247344871"
       }
      ],
      "geo": {
@@ -5328,11 +5350,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
-      "2026-12-02-2000"
+      "2026-12-02-2000",
+      "2026-12-03-0200"
      ],
      "also": [
       {
@@ -9514,6 +9537,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.naval-technology.com/news/aselsan-asmar-kaux-usv/"
       },
       {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/"
+      },
+      {
        "t": "Daily Sabah (Anadolu Agency)",
        "u": "https://www.dailysabah.com/business/defense/turkiyes-aselsan-chiles-asmar-team-up-on-unmanned-vessels"
       }
@@ -9542,12 +9569,13 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "יצרן/ספק: Aselsan / ASMAR · מערכת/פרויקט: KAUX USV · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-01-2000",
       "2026-12-01-evening",
       "2026-12-02-1800",
-      "2026-12-02-2000"
+      "2026-12-02-2000",
+      "2026-12-03-0200"
      ],
      "also": [
       {
@@ -9573,6 +9601,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval Technology",
        "edition": "2026-12-02-2000"
+      },
+      {
+       "h": {
+        "en": "Aselsan and Chilean Shipbuilder ASMAR Unveil Joint Unmanned Surface Vessel",
+        "he": "אסלסן ומספנת ASMAR הצ'יליאנית חשפו כלי שיט בלתי מאויש (USV) בפיתוח משותף."
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-03-0200"
       }
      ]
     }
@@ -16633,6 +16669,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/sikorsky-wins-1-8-billion-to-build-new-rescue-helicopters-for-u-s-coast-guard/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/"
       }
      ],
      "geo": {
@@ -16663,11 +16703,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-01-2300",
       "2026-12-02-0500",
-      "2026-12-02-0900"
+      "2026-12-02-0900",
+      "2026-12-03-0200"
      ],
      "also": [
       {
@@ -16693,6 +16734,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-02-0900"
+      },
+      {
+       "h": {
+        "en": "Sikorsky Awarded USD 1.8 Billion for 25 Coast Guard MH-60R/CG Helicopters",
+        "he": "סיקורסקי זכתה בחוזה בשווי 1.8 מיליארד דולר לייצור 25 מסוקי MH-60R/CG עבור משמר החופים"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-03-0200"
       }
      ]
     },
@@ -17220,7 +17269,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 14,
+     "merged_count": 15,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
@@ -17234,7 +17283,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-02-0800",
       "2026-12-02-0900",
       "2026-12-02-1200",
-      "2026-12-02-2300"
+      "2026-12-02-2300",
+      "2026-12-03-0200"
      ],
      "also": [
       {
