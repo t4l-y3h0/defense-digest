@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-2100",
+ "updated_at": "2026-12-03-2200",
  "dates": [
+  "2026-12-03-2200",
   "2026-12-03-2100",
   "2026-12-03-2000",
   "2026-12-03-1900",
@@ -349,6 +350,723 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-2200": {
+   "date": "2026-12-03",
+   "slot": "2200",
+   "wstart": "2026-12-03T19:03:00Z",
+   "wend": "2026-12-03T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems and AL NASR establish a joint venture in Morocco to expand regional defense production.",
+      "IAI unveils 'Radar Guard,' a multi-layered protection system for critical radar infrastructure.",
+      "Verified reports confirm an Iranian drone strike destroyed a Patriot air defense radar in Bahrain on November 21.",
+      "China reveals the LDMF, a new lightweight stealth fighter concept targeting the global export market."
+     ],
+     "he": [
+      "אלביט מערכות וחברת AL NASR מקימות חברה משותפת במרוקו להרחבת הייצור הביטחוני האזורי.",
+      "התעשייה האווירית חושפת את Radar Guard, מערכת הגנה רב-שכבתית לתשתיות מכ״ם קריטיות.",
+      "דיווחים מאומתים מאשרים כי תקיפת כטב״ם איראנית השמידה מכ״ם של מערכת פטריוט בבחריין ב-21 בנובמבר.",
+      "סין חושפת את ה-LDMF, קונספט חדש למטוס קרב חמקן קל המיועד לשוק הייצוא העולמי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "BH",
+     "countryHe": "בחריין",
+     "type": "Conflict Update",
+     "typeHe": "עדכון לחימה",
+     "h": {
+      "en": "Iranian Drone Strike Destroyed Patriot Radar in Bahrain",
+      "he": "תקיפת כטב״ם איראנית השמידה מכ״ם פטריוט בבחריין"
+     },
+     "s": {
+      "en": "Reports confirm that on November 21, an Iranian one-way attack drone successfully struck and destroyed a Patriot air defense radar in Bahrain.",
+      "he": "דיווחים מאשרים כי ב-21 בנובמבר, כטב״ם תקיפה איראני חד-כיווני פגע בהצלחה והשמיד מכ״ם הגנה אווירית מסוג פטריוט בבחריין."
+     },
+     "what": {
+      "en": "The strike targeted an AN/MPQ-65/65A radar unit. This confirms rumors of a successful penetration of the regional air defense network by Iranian-aligned forces using low-profile loitering munitions.",
+      "he": "התקיפה כוונה ליחידת מכ״ם AN/MPQ-65/65A. הדבר מאשר שמועות על חדירה מוצלחת של רשת ההגנה האווירית האזורית על ידי כוחות המזוהים עם איראן באמצעות חימושים משוטטים בעלי חתימה נמוכה."
+     },
+     "figs": {
+      "seller": "USA (Manufacturer)",
+      "buyer": "Bahrain",
+      "item": "AN/MPQ-65 Radar (Destroyed)",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-21",
+      "rep_date": "2026-12-03",
+      "en": "seller: USA (Manufacturer) · buyer: Bahrain · item: AN/MPQ-65 Radar (Destroyed) · val: Undisclosed · deal_date: 2026-11-21 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: USA (Manufacturer) · רוכש/מפעיל: Bahrain · מערכת/פרויקט: AN/MPQ-65 Radar (Destroyed) · היקף: Undisclosed · תאריך: 2026-11-21 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The loss of a Patriot radar significantly degrades local air defense capabilities and highlights the persistent threat posed by Iranian drone technology to US-made systems.",
+      "he": "אובדן מכ״ם פטריוט פוגע משמעותית ביכולות ההגנה האווירית המקומיות ומדגיש את האיום המתמשך הנשקף מטכנולוגיית הכטב״ם האיראנית למערכות מתוצרת ארה״ב."
+     },
+     "israel": {
+      "en": "Critical intelligence for Israel's multi-layered defense strategy, as similar drones are used by Iranian proxies against Israeli territory.",
+      "he": "מידע מודיעיני קריטי לאסטרטגיית ההגנה הרב-שכבתית של ישראל, שכן כטב״מים דומים משמשים את שלוחיה של איראן נגד שטח ישראל."
+     },
+     "src": [
+      {
+       "t": "sentdefender (via NYT)",
+       "u": "https://x.com/sentdefender/status/2128579818014806225"
+      }
+     ],
+     "geo": {
+      "lat": 26.2285,
+      "lng": 50.586,
+      "label_en": "Bahrain",
+      "label_he": "בחריין"
+     },
+     "systems": [
+      {
+       "name_en": "AN/MPQ-65/65A Radar",
+       "name_he": "מכ״ם AN/MPQ-65/65A",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Air Defense Radar",
+       "category_he": "מכ״ם הגנה אווירית",
+       "specs_en": "Phased array radar for Patriot PAC-3 systems; multi-target tracking and engagement.",
+       "specs_he": "מכ״ם מערך מופע עבור מערכות פטריוט PAC-3; מעקב ותקיפה של מטרות מרובות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYo8EEFX0AEq4cJ.jpg",
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "sentdefender (via NYT)"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Stealth Fighter",
+     "typeHe": "מטוס קרב חמקן",
+     "h": {
+      "en": "China Reveals New LDMF Lightweight Stealth Fighter for Export",
+      "he": "סין חושפת מטוס קרב חמקן קל חדש (LDMF) לייצוא"
+     },
+     "s": {
+      "en": "China has unveiled the LDMF concept, a lightweight stealth fighter designed for both crewed and uncrewed operations, aimed at the international market.",
+      "he": "סין חשפה את קונספט ה-LDMF, מטוס קרב חמקן קל המיועד להפעלה מאוישת ובלתי מאוישת, המכוון לשוק הבינלאומי."
+     },
+     "what": {
+      "en": "The LDMF (Lightweight Dual-Mode Fighter) features a low-observable design and is intended to provide a lower-cost alternative to heavy stealth fighters like the J-20. It is specifically marketed to nations seeking advanced aerial capabilities without the high price tag of Western platforms.",
+      "he": "ה-LDMF (מטוס קרב קל דו-מצבי) כולל עיצוב בעל חתימה נמוכה ונועד לספק חלופה זולה יותר למטוסי חמקן כבדים כמו ה-J-20. הוא משווק ספציפית למדינות המחפשות יכולות אוויריות מתקדמות ללא תג המחיר הגבוה של פלטפורמות מערביות."
+     },
+     "figs": {
+      "seller": "China (AVIC)",
+      "buyer": "Export Market",
+      "item": "LDMF Stealth Fighter",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: China (AVIC) · buyer: Export Market · item: LDMF Stealth Fighter · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: China (AVIC) · רוכש/מפעיל: Export Market · מערכת/פרויקט: LDMF Stealth Fighter · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This development challenges the dominance of the F-35 in the global stealth market and offers a modular platform for crewed-uncrewed teaming (MUM-T).",
+      "he": "פיתוח זה קורא תיגר על הדומיננטיות של ה-F-35 בשוק החמקנים העולמי ומציע פלטפורמה מודולרית לשיתוף פעולה מאויש-בלתי מאויש (MUM-T)."
+     },
+     "israel": {
+      "en": "Increased proliferation of stealth technology to regional adversaries or their suppliers is a major concern for Israeli air superiority.",
+      "he": "התפוצה הגוברת של טכנולוגיית חמקנות ליריבים אזוריים או לספקיהם מהווה דאגה מרכזית לעליונות האווירית של ישראל."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market"
+      }
+     ],
+     "geo": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "LDMF",
+       "name_he": "LDMF",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Lightweight Stealth Fighter",
+       "category_he": "מטוס קרב חמקן קל",
+       "specs_en": "Dual-mode (crewed/uncrewed); internal weapons bay; low-RCS airframe.",
+       "specs_he": "מצב כפול (מאויש/בלתי מאויש); תא חימוש פנימי; גוף מטוס בעל שטח חתך מכ״ם נמוך."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/LDMF-MODELS.jpg?quality=85",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The War Zone"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "New Chinese Trimaran Naval Ship Spotted on Satellite Imagery",
+      "he": "ספינת טרימרן סינית חדשה נצפתה בצילומי לוויין"
+     },
+     "s": {
+      "en": "Satellite imagery has captured a mysterious new trimaran-hull naval vessel at a major Chinese shipyard in Shanghai.",
+      "he": "צילומי לוויין קלטו כלי שיט צבאי חדש ומסתורי בעל גוף טרימרן (תלת-גופי) במספנה סינית מרכזית בשנחאי."
+     },
+     "what": {
+      "en": "The vessel features a distinctive three-hull design, which typically offers high stability and speed. Its purpose remains unconfirmed, but it could serve as a platform for unmanned surface vehicles (USVs) or advanced electronic warfare.",
+      "he": "כלי השיט כולל עיצוב ייחודי של שלושה גופים, המציע בדרך כלל יציבות ומהירות גבוהות. ייעודו טרם אושר, אך הוא עשוי לשמש כפלטפורמה לכלי שיט בלתי מאוישים (כשב״ם) או ללוחמה אלקטרונית מתקדמת."
+     },
+     "figs": {
+      "seller": "China (Shipyard)",
+      "buyer": "PLAN",
+      "item": "Trimaran Naval Vessel",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-03",
+      "en": "seller: China (Shipyard) · buyer: PLAN · item: Trimaran Naval Vessel · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: China (Shipyard) · רוכש/מפעיל: PLAN · מערכת/פרויקט: Trimaran Naval Vessel · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "China's experimentation with exotic hull forms indicates a push for specialized naval capabilities, potentially for littoral combat or drone mothership roles.",
+      "he": "הניסויים של סין במבני גוף אקזוטיים מעידים על דחיפה ליכולות ימיות ייעודיות, פוטנציאלית ללחימה בחופים או כספינת אם לכטב״מים."
+     },
+     "israel": {
+      "en": "Monitoring Chinese naval innovation is vital as these technologies often influence global naval design trends and regional maritime security.",
+      "he": "מעקב אחר חדשנות ימית סינית חיוני שכן טכנולוגיות אלו משפיעות לעיתים קרובות על מגמות עיצוב ימי עולמיות ועל הביטחון הימי האזורי."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery"
+      }
+     ],
+     "geo": {
+      "lat": 31.345,
+      "lng": 121.575,
+      "label_en": "Shanghai Shipyard, China",
+      "label_he": "מספנת שנחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Trimaran Hull Vessel",
+       "name_he": "כלי שיט טרימרן",
+       "manufacturer": "Undisclosed Chinese Shipyard",
+       "country": "China",
+       "category_en": "Experimental Naval Vessel",
+       "category_he": "כלי שיט צבאי ניסיוני",
+       "specs_en": "High-stability trimaran hull; large deck area; potential for modular mission bays.",
+       "specs_he": "גוף טרימרן בעל יציבות גבוהה; שטח סיפון גדול; פוטנציאל למפרצי משימה מודולריים."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/bizarre-chinese-trimaran-shanghai-satellite-imagery-copy.jpg?quality=85",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The War Zone"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "AEW&C",
+     "typeHe": "בקרה אווירית",
+     "h": {
+      "en": "Australia's Wedgetail AEW&C Fleet Reaches Final Operational Capability",
+      "he": "צי מטוסי ה-Wedgetail של אוסטרליה הגיע לכשירות מבצעית מלאה"
+     },
+     "s": {
+      "en": "The Royal Australian Air Force (RAAF) has announced that its upgraded Boeing E-7A Wedgetail fleet has reached Final Operational Capability (FOC).",
+      "he": "חיל האוויר המלכותי האוסטרלי (RAAF) הודיע כי צי מטוסי ה-Boeing E-7A Wedgetail המשודרג שלו הגיע לכשירות מבצעית מלאה (FOC)."
+     },
+     "what": {
+      "en": "Project Air 5077 included significant upgrades to the aircraft's sensors, communication suites, and survivability systems, ensuring the fleet remains at the cutting edge of airborne early warning and control.",
+      "he": "פרויקט Air 5077 כלל שדרוגים משמעותיים לחיישני המטוס, מערכות התקשורת ומערכות השרידות, מה שמבטיח שהצי יישאר בחזית הבקרה וההתרעה המוקדמת המוטסת."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Australia",
+      "item": "E-7A Wedgetail Upgrades",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing · buyer: Australia · item: E-7A Wedgetail Upgrades · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Australia · מערכת/פרויקט: E-7A Wedgetail Upgrades · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The E-7A is becoming the global standard for AEW&C, with the US and UK also adopting the platform. FOC in Australia validates the system's maturity.",
+      "he": "ה-E-7A הופך לתקן העולמי עבור AEW&C, כאשר גם ארה״ב ובריטניה מאמצות את הפלטפורמה. הגעה ל-FOC באוסטרליה מאששת את בשלות המערכת."
+     },
+     "israel": {
+      "en": "The E-7A competes with IAI's CAEW (Conformal Airborne Early Warning) systems in the global market.",
+      "he": "ה-E-7A מתחרה במערכות ה-CAEW (התרעה מוקדמת מוטסת קונפורמית) של התעשייה האווירית בשוק העולמי."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/"
+      }
+     ],
+     "geo": {
+      "lat": -32.7939,
+      "lng": 151.8411,
+      "label_en": "RAAF Base Williamtown, Australia",
+      "label_he": "בסיס חיל האוויר וויליאמטאון, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "E-7A Wedgetail",
+       "name_he": "E-7A וודג'טייל",
+       "manufacturer": "Boeing / Northrop Grumman",
+       "country": "USA",
+       "category_en": "AEW&C Aircraft",
+       "category_he": "מטוס בקרה והתרעה מוקדמת",
+       "specs_en": "MESA (Multi-role Electronically Scanned Array) radar; 360-degree coverage; integrated battle management.",
+       "specs_he": "מכ״ם MESA (מערך סריקה אלקטרונית רב-משימתי); כיסוי של 360 מעלות; ניהול קרב משולב."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/E-7A-1-2-696x464.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "A5",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GU",
+     "countryHe": "גואם",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "US Army Details 20-Launcher Air Defense Plan for Guam",
+      "he": "צבא ארה״ב מפרט תוכנית הגנה אווירית של 20 משגרים לגואם"
+     },
+     "s": {
+      "en": "A new Congressional Research Service report details the US Army's plan to deploy 20 Indirect Fire Protection Capability (IFPC) launchers to defend Guam.",
+      "he": "דו״ח חדש של שירות המחקר של הקונגרס מפרט את תוכנית צבא ארה״ב לפרוס 20 משגרי IFPC להגנה על גואם."
+     },
+     "what": {
+      "en": "The plan includes a multi-layered architecture to counter cruise missiles, drones, and ballistic threats. The 20 IFPC launchers will be integrated with Patriot and THAAD systems to create a comprehensive defense umbrella for the strategic Pacific territory.",
+      "he": "התוכנית כוללת ארכיטקטורה רב-שכבתית להתמודדות עם טילי שיוט, כטב״מים ואיומים בליסטיים. 20 משגרי ה-IFPC ישולבו עם מערכות פטריוט ו-THAAD ליצירת מטריה הגנתית מקיפה לטריטוריה האסטרטגית באוקיינוס השקט."
+     },
+     "figs": {
+      "seller": "Dynetics (Leidos)",
+      "buyer": "US Army",
+      "item": "IFPC Launchers",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-11-26",
+      "en": "seller: Dynetics (Leidos) · buyer: US Army · item: IFPC Launchers · val: Undisclosed · deal_date: 2026-11-18 · rep_date: 2026-11-26",
+      "he": "יצרן/ספק: Dynetics (Leidos) · רוכש/מפעיל: US Army · מערכת/פרויקט: IFPC Launchers · היקף: Undisclosed · תאריך: 2026-11-18 · דיווח: 2026-11-26"
+     },
+     "why": {
+      "en": "Guam is a critical hub for US operations in the Indo-Pacific; its defense is a top priority amid rising tensions with China.",
+      "he": "גואם היא מוקד קריטי לפעילות ארה״ב באזור האינדו-פסיפי; הגנתה היא בעדיפות עליונה על רקע המתיחות הגוברת עם סין."
+     },
+     "israel": {
+      "en": "The IFPC program originally evaluated Iron Dome components; the final architecture reflects lessons learned from Israeli multi-layered defense.",
+      "he": "תוכנית ה-IFPC בחנה במקור רכיבים של כיפת ברזל; הארכיטקטורה הסופית משקפת לקחים שנלמדו מההגנה הרב-שכבתית הישראלית."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/us-army-details-its-plans-for-guam-air-defences-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 13.4443,
+      "lng": 144.7937,
+      "label_en": "Guam",
+      "label_he": "גואם"
+     },
+     "systems": [
+      {
+       "name_en": "IFPC Increment 2",
+       "name_he": "IFPC Increment 2",
+       "manufacturer": "Dynetics",
+       "country": "USA",
+       "category_en": "Short-Range Air Defense",
+       "category_he": "הגנה אווירית לטווח קצר",
+       "specs_en": "Fires AIM-9X Sidewinder missiles; 360-degree engagement; mobile platform.",
+       "specs_he": "יורה טילי AIM-9X סיידוויינדר; תקיפה ב-360 מעלות; פלטפורמה ניידת."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-696x464.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Transport Aircraft",
+     "typeHe": "מטוס תובלה",
+     "tier": "brief",
+     "h": {
+      "en": "South Korea Receives First C-390 Millennium Transport Aircraft",
+      "he": "דרום קוריאה קיבלה את מטוס התובלה C-390 Millennium הראשון"
+     },
+     "s": {
+      "en": "The first of three Embraer C-390 Millennium tactical transport aircraft ordered by South Korea has arrived at Seoul Air Base.",
+      "he": "הראשון מבין שלושה מטוסי תובלה טקטיים מסוג Embraer C-390 Millennium שהוזמנו על ידי דרום קוריאה הגיע לבסיס חיל האוויר בסיאול."
+     },
+     "figs": {
+      "seller": "Embraer",
+      "buyer": "South Korea",
+      "item": "C-390 Millennium",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Embraer · buyer: South Korea · item: C-390 Millennium · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Embraer · רוכש/מפעיל: South Korea · מערכת/פרויקט: C-390 Millennium · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/south-korea-receives-its-first-c-390-millennium-aircraft-foc/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/C-390-696x392.jpg",
+     "photo_outlet": "Asian Military Review",
+     "geo": {
+      "lat": 37.4598,
+      "lng": 126.87,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2200__b3",
+       "name_en": "C-390 Millennium",
+       "name_he": "C-390 Millennium (מטוס תובלה)",
+       "manufacturer": "Embraer",
+       "country": "KR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Embraer · buyer: South Korea · item: C-390 Millennium · val: Undisclosed · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+       "specs_he": "יצרן/ספק: Embraer · רוכש/מפעיל: South Korea · מערכת/פרויקט: C-390 Millennium · היקף: Undisclosed · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PH",
+     "countryHe": "פיליפינים",
+     "type": "Helicopter",
+     "typeHe": "מסוק",
+     "tier": "brief",
+     "h": {
+      "en": "Philippines Requests Six CH-47F Chinook Heavy-Lift Helicopters",
+      "he": "הפיליפינים מבקשים שישה מסוקי תובלה כבדים מסוג CH-47F Chinook"
+     },
+     "s": {
+      "en": "Philippine Defense Secretary Gilberto Teodoro Jr. confirmed the request for six new Chinooks for troop and cargo transport.",
+      "he": "שר ההגנה הפיליפיני גילברטו תאודורו ג'וניור אישר את הבקשה לשישה מסוקי צ'ינוק חדשים להובלת כוחות ומטען."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Philippines",
+      "item": "CH-47F Chinook",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-26",
+      "rep_date": "2026-11-27",
+      "en": "seller: Boeing · buyer: Philippines · item: CH-47F Chinook · val: Undisclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Philippines · מערכת/פרויקט: CH-47F Chinook · היקף: Undisclosed · תאריך: 2026-11-26 · דיווח: 2026-11-27"
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/11/philippines-lines-up-for-chinook-helicopters-foc/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Chinook-2-696x464.jpg",
+     "photo_outlet": "Asian Military Review",
+     "geo": {
+      "lat": 31.8981,
+      "lng": 34.941,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2200__b4",
+       "name_en": "CH-47F Chinook",
+       "name_he": "CH-47F Chinook (מסוק)",
+       "manufacturer": "Boeing",
+       "country": "PH",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Boeing · buyer: Philippines · item: CH-47F Chinook · val: Undisclosed · deal_date: 2026-11-26 · rep_date: 2026-11-27",
+       "specs_he": "יצרן/ספק: Boeing · רוכש/מפעיל: Philippines · מערכת/פרויקט: CH-47F Chinook · היקף: Undisclosed · תאריך: 2026-11-26 · דיווח: 2026-11-27"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 4 briefly noted.",
+     "Country focus: Israel (A1, A2), Morocco (A1), UAE (A3), China (B1, D1), Australia (B2), India (D2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 4 בקצרה.",
+     "מיקוד מדינות: ישראל (A1, A2), מרוקו (A1), איחוד האמירויות (A3), סין (B1, D1), אוסטרליה (B2), הודו (D2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of CCAs and pilot data workload management in future cockpits.",
+     "US Army's 20-launcher air defense architecture implementation in Guam.",
+     "Turkey's potential return to the F-35 program pending S-400 resolution.",
+     "EU's Thales-led project for linking multi-national battlefield sensors."
+    ],
+    "he": [
+     "שילוב כטב״ם ליווי קרבי (CCA) וניהול עומס נתוני הטייס בתאי טייס עתידיים.",
+     "יישום ארכיטקטורת ההגנה האווירית של 20 משגרים של צבא ארה״ב בגואם.",
+     "חזרתה הפוטנציאלית של טורקיה לתוכנית ה-F-35 בכפוף לפתרון סוגיית ה-S-400.",
+     "פרויקט האיחוד האירופי בהובלת Thales לקישור חיישני שדה קרב רב-לאומיים."
+    ]
+   },
+   "edition_key": "2026-12-03-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "IAI Unveils 'Radar Guard' for Multi-Layered Radar Protection",
+     "caption_he": "התעשייה האווירית חושפת את Radar Guard להגנה רב-שכבתית על מכ״מים",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: guard, radar",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-03-2200/A2.jpg"
+    },
+    "A4": {
+     "url": "https://pbs.twimg.com/media/HYo8EEFX0AEq4cJ.jpg",
+     "outlet": "sentdefender (via NYT)",
+     "caption_en": "Iranian Drone Strike Destroyed Patriot Radar in Bahrain",
+     "caption_he": "תקיפת כטב״ם איראנית השמידה מכ״ם פטריוט בבחריין",
+     "credit_en": "Photo via sentdefender (via NYT)",
+     "credit_he": "תמונה דרך sentdefender (via NYT)",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1199x677",
+     "local_src": "img/2026-12-03-2200/A4.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/LDMF-MODELS.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "China’s New Lightweight Stealth Fighter Aimed At The Export Market",
+     "caption_he": "סין חושפת מטוס קרב חמקן קל חדש (LDMF) לייצוא",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "china’s new lightweight stealth fighter aimed at the export market",
+     "context_reason": "Article photo matched keywords: lightweight, market, aimed, china",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-03-2200/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/bizarre-chinese-trimaran-shanghai-satellite-imagery-copy.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery",
+     "caption_he": "ספינת טרימרן סינית חדשה נצפתה בצילומי לוויין",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "new exotic chinese trimaran naval ship caught on satellite imagery",
+     "context_reason": "Article photo matched keywords: satellite, trimaran, chinese, naval",
+     "dimensions": "1536x864",
+     "local_src": "img/2026-12-03-2200/D1.jpg"
+    },
+    "B2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/E-7A-1-2-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Australia announced on 30 November 2026 that a Project Air 5077 phase had concluded on the RAAF’s E-7A Wedgetail fleet. (Gordon Arthur)",
+     "caption_he": "צי מטוסי ה-Wedgetail של אוסטרליה הגיע לכשירות מבצעית מלאה",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "e-7a",
+     "context_reason": "Article photo matched keywords: e-7a, has, raaf, fleet",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-03-2200/B2.jpg"
+    },
+    "A5": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The IPFC is a pallet-mounted air defence missile launcher that will accept different interceptors. This one was photographed in South Korea, but they will soon be fielded on Guam. (US Army)",
+     "caption_he": "צבא ארה״ב מפרט תוכנית הגנה אווירית של 20 משגרים לגואם",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the ipfc is a pallet-mounted air defence missile launcher that will accept different interceptors. this one was photographed in south korea, but they will soon be fielded on guam. (us army)",
+     "context_reason": "Article photo matched keywords: ifpc, guam, army, air",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-03-2200/A5.jpg"
+    },
+    "D2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The Indian Navy has 16 Anti-Submarine Warfare Shallow Water Craft on order, and it took delivery of two vessels built by GRSE in November 2026. (Indian MoD)",
+     "caption_he": "הצי ההודי קיבל שתי ספינות ללוחמה נגד צוללות (ASW-SWC)",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the indian navy has 16 anti-submarine warfare shallow water craft on order, and it took delivery of two vessels built by grse in november 2026. (indian mod)",
+     "context_reason": "Article photo matched keywords: vessels, indian, delivery, navy",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-03-2200/D2.jpg"
+    },
+    "B3": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/C-390-696x392.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The ROKAF has received the first of its three ordered Embraer C-390 Millennium transport aircraft. (Embraer)",
+     "caption_he": "דרום קוריאה קיבלה את מטוס התובלה C-390 Millennium הראשון",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the rokaf has received the first of its three ordered embraer c-390 millennium transport aircraft. (embraer)",
+     "context_reason": "Article photo matched keywords: has, air, the, millennium",
+     "dimensions": "696x392",
+     "local_src": "img/2026-12-03-2200/B3.jpg"
+    },
+    "B4": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/Chinook-2-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The Philippines is buying six Boeing CH-47 Chinook helicopters like this US Army one at Fort Magsaysay in the Philippines. (US Army)",
+     "caption_he": "הפיליפינים מבקשים שישה מסוקי תובלה כבדים מסוג CH-47F Chinook",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the philippines is buying six boeing ch-47 chinook helicopters like this us army one at fort magsaysay in the philippines. (us army)",
+     "context_reason": "Article photo matched keywords: philippine, six, philippines, helicopters",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-03-2200/B4.jpg"
+    },
+    "A6": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1793716651-595.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Merz reacts to Russian drone strike near German Embassy in Kyiv",
+     "caption_he": "תקיפת כטב״ם רוסית גרמה נזק למבנה שגרירות גרמניה בקייב",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "merz reacts to russian drone strike near german embassy in kyiv",
+     "context_reason": "Article photo matched keywords: german, embassy, russian, kyiv",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-2200/A6.jpg"
+    }
+   }
+  },
   "2026-12-03-2100": {
    "date": "2026-12-03",
    "slot": "2100",
@@ -8900,7 +9618,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-2200"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IAI Unveils 'Radar Guard' for Multi-Layered Radar Protection",
+        "he": "התעשייה האווירית חושפת את Radar Guard להגנה רב-שכבתית על מכ״מים"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-2200"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -10060,9 +10792,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-1400"
+      "2026-12-03-1400",
+      "2026-12-03-2200"
      ],
      "also": [
       {
@@ -10072,6 +10805,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Asian Military Review",
        "edition": "2026-12-03-1400"
+      },
+      {
+       "h": {
+        "en": "EDGE Group and Tokai Tokyo Sign MoU for Advanced Tech Cooperation",
+        "he": "קבוצת EDGE ו-Tokai Tokyo חתמו על מזכר הבנות לשיתוף פעולה טכנולוגי מתקדם"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-2200"
       }
      ]
     },
@@ -10147,7 +10888,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-2200"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Indian Navy Takes Delivery of Two ASW-SWC Vessels",
+        "he": "הצי ההודי קיבל שתי ספינות ללוחמה נגד צוללות (ASW-SWC)"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-03-2200"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -10751,6 +11506,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191006-death-toll-in-kyiv-rises-to-eight-as-russian-strikes-hit-city-center-residential-buildings-energy-infrastructure.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4191255-merz-reacts-to-russian-drone-strike-near-german-embassy-in-kyiv.html"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796229891-687.jpeg",
@@ -10796,9 +11555,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-0200"
+      "2026-12-03-0200",
+      "2026-12-03-2200"
      ],
      "also": [
       {
@@ -10808,6 +11568,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Ukrinform",
        "edition": "2026-12-03-0200"
+      },
+      {
+       "h": {
+        "en": "Russian Drone Strike Damages German Embassy Building in Kyiv",
+        "he": "תקיפת כטב״ם רוסית גרמה נזק למבנה שגרירות גרמניה בקייב"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-03-2200"
       }
      ]
     }
@@ -15506,10 +16274,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-0300",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-03-2200"
      ],
      "also": [
       {
@@ -15527,6 +16296,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Elbit Systems",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems and AL NASR Establish Joint Defense Venture in Morocco",
+        "he": "אלביט מערכות ו-AL NASR מקימות מיזם ביטחוני משותף במרוקו"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-2200"
       }
      ]
     },
@@ -24198,10 +24975,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-2200"
      ],
      "also": [
       {
@@ -24219,6 +24997,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Airforce Technology",
        "edition": "2026-12-02-1800"
+      },
+      {
+       "h": {
+        "en": "Amentum Wins USD 5.24 Billion US Air Force ICBM Support Contract",
+        "he": "Amentum זכתה בחוזה תמיכה בטילי ICBM של חיל האוויר האמריקאי בשווי 5.24 מיליארד דולר"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-03-2200"
       }
      ]
     },
