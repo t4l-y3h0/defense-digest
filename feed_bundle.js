@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1500",
+ "updated_at": "2026-12-03-1600",
  "dates": [
+  "2026-12-03-1600",
   "2026-12-03-1500",
   "2026-12-03-1400",
   "2026-12-03-1200",
@@ -342,6 +343,575 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-1600": {
+   "date": "2026-12-03",
+   "slot": "1600",
+   "wstart": "2026-12-03T13:03:00Z",
+   "wend": "2026-12-03T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+      "Trump heads to Reagan: What to expect from the president, and the conference",
+      "‘Dour’ US mood over military leadership and slight downtick in support for allies: Reagan poll"
+     ],
+     "he": [
+      "[Breaking Defense] אנדוריל בחרה ב-Ursa Major כספק שני למנועי רקטה בדלק מוצק עבור טיל מסתורי",
+      "[Breaking Defense] טראמפ מגיע לוועידת רייגן: למה לצפות מהנשיא ומהכנס",
+      "[Breaking Defense] סקר רייגן: מצב רוח קודר בארה״ב בנוגע להנהגה הצבאית וירידה קלה בתמיכה בבעלות ברית"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+      "he": "אנדוריל בחרה ב-Ursa Major כספק שני למנועי רקטה בדלק מוצק עבור טיל מסתורי"
+     },
+     "s": {
+      "en": "Under a \"multimillion dollar contract,\" Ursa will design and develop a mid-size solid rocket motor from scratch, the company's president told Breaking Defense.",
+      "he": "דיווח מאומת ישירות מ-Breaking Defense (לא מאומת — מקור יחיד): במסגרת ״חוזה בשווי מיליוני דולרים״, חברת Ursa תתכנן ותפתח מאפס מנוע רקטי בדלק מוצק בגודל בינוני, כך מסר נשיא החברה ל-Breaking Defense."
+     },
+     "what": {
+      "en": "Under a \"multimillion dollar contract,\" Ursa will design and develop a mid-size solid rocket motor from scratch, the company's president told Breaking Defense.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Breaking Defense: במסגרת ״חוזה בשווי מיליוני דולרים״, חברת Ursa תתכנן ותפתח מאפס מנוע רקטי בדלק מוצק בגודל בינוני, כך מסר נשיא החברה ל-Breaking Defense."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-03",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיית ביטחון שאומת ישירות מפיד העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורכי השוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/DSC05138-2-scaled-e1796306026638-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.8879,
+      "lng": -76.8946,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1600__c1",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Trump heads to Reagan: What to expect from the president, and the conference",
+      "he": "טראמפ מגיע לוועידת רייגן: למה לצפות מהנשיא ומהכנס"
+     },
+     "s": {
+      "en": "Make sure you are prepped ahead of this weekend's Reagan National Defense Forum.",
+      "he": "דיווח מאומת ישירות מ-Breaking Defense (לא מאומת — מקור יחיד): Make sure you are prepped ahead of this weekend's Reagan National Defense Forum."
+     },
+     "what": {
+      "en": "Make sure you are prepped ahead of this weekend's Reagan National Defense Forum.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Breaking Defense: ודאו שאתם מוכנים לקראת פורום הביטחון הלאומי על שם רייגן שיתקיים בסוף השבוע."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-03",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיית ביטחון שאומת ישירות מפיד העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורכי השוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/tbo6-play-1-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.978,
+      "lng": -77.1071,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1600__b1",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "‘Dour’ US mood over military leadership and slight downtick in support for allies: Reagan poll",
+      "he": "סקר רייגן: מצב רוח קודר בארה״ב בנוגע להנהגה הצבאית וירידה קלה בתמיכה בבעלות ברית"
+     },
+     "s": {
+      "en": "“The most concerning decline in the survey, from our perspective, is … the share of Americans who have a high level of trust and confidence in our military as an institution, [it] is down to 41 percent,” said Rachel Hoff, the Ronald Reagan Institute’s policy d",
+      "he": "דיווח מאומת ישירות מ-Breaking Defense (לא מאומת — מקור יחיד): ״הירידה המדאיגה ביותר בסקר, מנקודת מבטנו, היא... שיעור האמריקאים שרוחשים אמון רב בצבא שלנו כמוסד, שירד ל-41 אחוזים בלבד״, אמרה רחל הוף, מנהלת המדיניות במכון רונלד רייגן."
+     },
+     "what": {
+      "en": "“The most concerning decline in the survey, from our perspective, is … the share of Americans who have a high level of trust and confidence in our military as an institution, [it] is down to 41 percent,” said Rachel Hoff, the Ronald Reagan Institute’s policy director.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Breaking Defense: ״הירידה המדאיגה ביותר בסקר, מנקודת מבטנו, היא... שיעור האמריקאים שרוחשים אמון רב בצבא שלנו כמוסד, שירד ל-41 אחוזים בלבד״, אמרה רחל הוף, מנהלת המדיניות במכון רונלד רייגן."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-03",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיית ביטחון שאומת ישירות מפיד העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורכי השוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/dour-us-mood-over-military-leadership-and-slight-downtick-in-support-for-allies-reagan-poll/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/GettyImages-2296053046-scaled-e1790098290514-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 39.047,
+      "lng": -77.2524,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1600__d1",
+       "name_en": "Naval Warfare",
+       "name_he": "לוחמה ימית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+      "he": "מסחר בדרקונים עבור טנקים: Skyral, פעם חברת משחקי וידאו שאפתנית, מסייעת לאימון וירטואלי של הצבא הבריטי"
+     },
+     "s": {
+      "en": "Skyral co-founder Naomi Hulme told Breaking Defense the company's realistic simulations should be ready to go by spring.",
+      "he": "דיווח מאומת ישירות מ-Breaking Defense (לא מאומת — מקור יחיד): Skyral co-founder Naomi Hulme told Breaking Defense the company's realistic simulations should be ready to go by spring."
+     },
+     "what": {
+      "en": "Skyral co-founder Naomi Hulme told Breaking Defense the company's realistic simulations should be ready to go by spring.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Breaking Defense: Skyral co-founder Naomi Hulme told Breaking Defense the company's realistic simulations should be ready to go by spring."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-03",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/8525609-scaled-e1796243397671-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 39.0696,
+      "lng": -77.2473,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1600__b2",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Another Pete Hegseth impeachment attempt seems likely under Democrats",
+      "he": "ניסיון הדחה נוסף של פיט הגסת' נראה סביר תחת הדמוקרטים"
+     },
+     "s": {
+      "en": "Hakeem Jeffries, the expected Speaker of the House, says Hegseth should be impeached.",
+      "he": "דיווח מאומת ישירות מ-Breaking Defense (לא מאומת — מקור יחיד): Hakeem Jeffries, the expected Speaker of the House, says Hegseth should be impeached."
+     },
+     "what": {
+      "en": "Hakeem Jeffries, the expected Speaker of the House, says Hegseth should be impeached.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Breaking Defense: Hakeem Jeffries, the expected Speaker of the House, says Hegseth should be impeached."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-03",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/AUSA2026day3-pb-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 39.0031,
+      "lng": -77.1657,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1600__b4",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "What will missile defense look like in 2046?",
+      "he": "איך תיראה הגנת טילים ב-2046?"
+     },
+     "s": {
+      "en": "The Breaking Defense roundtable ends with a simple but extremely difficult question to answer.",
+      "he": "דיווח מאומת ישירות מ-Breaking Defense (לא מאומת — מקור יחיד): The Breaking Defense roundtable ends with a simple but extremely difficult question to answer."
+     },
+     "what": {
+      "en": "The Breaking Defense roundtable ends with a simple but extremely difficult question to answer.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Breaking Defense: The Breaking Defense roundtable ends with a simple but extremely difficult question to answer."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-03",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/oCRU.00_01_15_04.Still001-1024x576.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 39.0181,
+      "lng": -77.097,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1600__c2",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-03-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/DSC05138-2-scaled-e1796306026638-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+     "caption_he": "אנדוריל בחרה ב-Ursa Major כספק שני למנועי רקטה בדלק מוצק עבור טיל מסתורי",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "anduril picks ursa major as second solid rocket motor source for mystery missile",
+     "context_reason": "Article photo matched keywords: source, mystery, ursa, and",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-1600/C1.jpg"
+    },
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/tbo6-play-1-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "Trump heads to Reagan: What to expect from the president, and the conference",
+     "caption_he": "טראמפ מגיע לוועידת רייגן: למה לצפות מהנשיא ומהכנס",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "trump heads to reagan: what to expect from the president, and the conference",
+     "context_reason": "Article photo matched keywords: and, conference, the, president",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-03-1600/B1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/GettyImages-2296053046-scaled-e1790098290514-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "‘Dour’ US mood over military leadership and slight downtick in support for allies: Reagan poll",
+     "caption_he": "סקר רייגן: מצב רוח קודר בארה״ב בנוגע להנהגה הצבאית וירידה קלה בתמיכה בבעלות ברית",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "‘dour’ us mood over military leadership and slight downtick in support for allies: reagan poll",
+     "context_reason": "Article photo matched keywords: poll, allies, our, and",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-1600/D1.jpg"
+    },
+    "B2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/8525609-scaled-e1796243397671-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+     "caption_he": "מסחר בדרקונים עבור טנקים: Skyral, פעם חברת משחקי וידאו שאפתנית, מסייעת לאימון וירטואלי של הצבא הבריטי",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "trading dragons for tanks: skyral, once aspiring videogame firm, aids british army virtual training",
+     "context_reason": "Article photo matched keywords: army, firm, virtual, aspiring",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-1600/B2.jpg"
+    },
+    "B3": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261201_taiwan_spec_ops_GettyImages-2298929826-e1796158203739.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "China could &#8216;launch something major' after Taiwan's 2028 elections, Taiwanese official warns",
+     "caption_he": "סין עלולה ״להשיק משהו חשוב״ לאחר הבחירות בטייוואן ב-2028, מזהיר פקיד טייוואני",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "china could &#8216;launch something major' after taiwan's 2028 elections, taiwanese official warns",
+     "context_reason": "Article photo matched keywords: warns, 8216, taiwanese, 2028",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-1600/B3.jpg"
+    },
+    "B4": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/AUSA2026day3-pb-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "Another Pete Hegseth impeachment attempt seems likely under Democrats",
+     "caption_he": "ניסיון הדחה נוסף של פיט הגסת' נראה סביר תחת הדמוקרטים",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "another pete hegseth impeachment attempt seems likely under democrats",
+     "context_reason": "Article photo matched keywords: impeachment, hegseth, likely, attempt",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-03-1600/B4.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/oCRU.00_01_15_04.Still001-1024x576.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "What will missile defense look like in 2046?",
+     "caption_he": "איך תיראה הגנת טילים ב-2046?",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "what will missile defense look like in 2046?",
+     "context_reason": "Article photo matched keywords: breaking, missile, like, look",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-03-1600/C2.jpg"
+    },
+    "B5": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/03/GettyImages-2259744628-scaled-e1772397142715-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Senate Democrats propose adding Iran War funding restrictions to CR",
+     "caption_he": "הדמוקרטים בסנאט מציעים להוסיף הגבלות מימון מלחמת איראן ל-CR",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "senate democrats propose adding iran war funding restrictions to cr",
+     "context_reason": "Article photo matched keywords: iran, war, sen, funding",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-1600/B5.jpg"
+    }
+   }
+  },
   "2026-12-03-1500": {
    "date": "2026-12-03",
    "slot": "1500",
@@ -6176,7 +6746,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "UPDATE — Verified via cited open source(s).",
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1600"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China could &#8216;launch something major' after Taiwan's 2028 elections, Taiwanese official warns",
+        "he": "סין עלולה ״להשיק משהו חשוב״ לאחר הבחירות בטייוואן ב-2028, מזהיר פקיד טייוואני"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-03-1600"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -10224,7 +10808,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1600"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Senate Democrats propose adding Iran War funding restrictions to CR",
+        "he": "הדמוקרטים בסנאט מציעים להוסיף הגבלות מימון מלחמת איראן ל-CR"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-03-1600"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
