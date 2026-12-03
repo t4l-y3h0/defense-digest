@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1000",
+ "updated_at": "2026-12-03-1130",
  "dates": [
+  "2026-12-03-1130",
   "2026-12-03-1000",
   "2026-12-03-0900",
   "2026-12-03-0700",
@@ -338,6 +339,337 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-1130": {
+   "date": "2026-12-03",
+   "slot": "1130",
+   "wstart": "2026-12-03T08:02:00Z",
+   "wend": "2026-12-03T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel's Arrow 4 interceptor successfully completes initial flight testing.",
+      "Italian Navy selects ELT Group's ADRIAN system for FREMM EVO frigates.",
+      "Poland signs deal with Anduril for domestic assembly of Barracuda-500 cruise missiles."
+     ],
+     "he": [
+      "מיירט ה״חץ 4״ הישראלי השלים בהצלחה ניסויי טיסה ראשוניים.",
+      "הצי האיטלקי בחר במערכת ADRIAN מבית ELT Group עבור פריגטות ה-FREMM EVO.",
+      "פולין חתמה על עסקה עם חברת Anduril להרכבה מקומית של טילי שיוט מדגם Barracuda-500."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Israel's Arrow 4 Next-Generation Missile Defense Interceptor Tested",
+      "he": "בוצע ניסוי במיירט ה״חץ 4״, הדור הבא של מערכת ההגנה מפני טילים של ישראל"
+     },
+     "s": {
+      "en": "Israel has successfully conducted the first flight test of the Arrow 4 interceptor. This system is designed to replace the aging Arrow 2 interceptors.",
+      "he": "ישראל ביצעה בהצלחה ניסוי טיסה ראשון במיירט ה״חץ 4״. המערכת נועדה להחליף את מיירטי ה״חץ 2״ המתיישנים."
+     },
+     "what": {
+      "en": "The Arrow 4 interceptor, a critical component of Israel's multi-layered defense architecture, has completed its first flight test. The system provides advanced terminal intercept capabilities against ballistic threats.",
+      "he": "מיירט ה״חץ 4״, מרכיב קריטי במערך ההגנה האווירית הרב-שכבתית של ישראל, השלים ניסוי טיסה ראשון. המערכת מספקת יכולות יירוט מתקדמות בשלב הסופי (Terminal) נגד איומים בליסטיים."
+     },
+     "figs": {
+      "seller": "IAI",
+      "buyer": "Israel MOD",
+      "item": "Arrow 4 Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: IAI · buyer: Israel MOD · item: Arrow 4 Interceptor · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: IAI · רוכש/מפעיל: Israel MOD · מערכת/פרויקט: Arrow 4 Interceptor · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Arrow 4 represents a significant leap in terminal defense, ensuring Israel maintains superiority against evolving ballistic missile threats.",
+      "he": "ה״חץ 4״ מהווה קפיצת מדרגה משמעותית ביכולות ההגנה בשלב הסופי, ומבטיח את שימור העליונות הישראלית מול איומי טילים בליסטיים מתפתחים."
+     },
+     "israel": {
+      "en": "Developed by IAI and the Israel Ministry of Defense, Arrow 4 is a cornerstone of Israeli national security.",
+      "he": "ה״חץ 4״, שפותח על ידי התעשייה האווירית (תע״א) ומשרד הביטחון, מהווה אבן יסוד בביטחון הלאומי של ישראל."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+      }
+     ],
+     "geo": {
+      "lat": 31.89,
+      "lng": 34.81,
+      "label_en": "Palmachim Airbase, Israel",
+      "label_he": "בסיס פלמחים, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Arrow 4",
+       "name_he": "חץ 4",
+       "manufacturer": "IAI",
+       "country": "Israel",
+       "category_en": "Ballistic Missile Interceptor",
+       "category_he": "מיירט טילים בליסטיים",
+       "specs_en": "Advanced terminal intercept capability.",
+       "specs_he": "יכולת יירוט סופנית מתקדמת."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/ARROW-4-MISSILE-LAUNCH.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "Arrow 4 launch test.",
+     "photo_caption_he": "ניסוי שיגור של מיירט ה״חץ 4״.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "C-UAS",
+     "typeHe": "מערכות נגד כטב״ם",
+     "h": {
+      "en": "ELT Group’s ADRIAN C-UAS Selected for Italian Navy FREMM EVO",
+      "he": "מערכת ההגנה נגד כטב״מים ADRIAN של ELT Group נבחרה עבור פריגטות ה-FREMM EVO של הצי האיטלקי"
+     },
+     "s": {
+      "en": "The Italian Navy has selected the ADRIAN C-UAS system for its new FREMM EVO frigates. This marks the first time a European warship will feature a fully integrated anti-drone suite.",
+      "he": "הצי האיטלקי בחר במערכת היירוט נגד כטב״מים ADRIAN עבור פריגטות ה-FREMM EVO החדשות שלו. זוהי הפעם הראשונה שספינת מלחמה אירופית תצויד בחליפת הגנה אינטגרלית מלאה נגד כטב״מים."
+     },
+     "what": {
+      "en": "ADRIAN is designed to detect, identify, track, and neutralize UAVs. The integration into the FREMM EVO platform enhances the vessel's survivability against modern drone threats.",
+      "he": "מערכת ה-ADRIAN נועדה לגלות, לזהות, לעקוב ולנטרל כטב״מים. שילובה בפלטפורמת ה-FREMM EVO משפר את שרידות כלי השיט מול איומי כטב״ם מודרניים."
+     },
+     "figs": {
+      "seller": "ELT Group",
+      "buyer": "Italian Navy",
+      "item": "ADRIAN C-UAS",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: ELT Group · buyer: Italian Navy · item: ADRIAN C-UAS · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: ELT Group · רוכש/מפעיל: Italian Navy · מערכת/פרויקט: ADRIAN C-UAS · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "As drone warfare becomes prevalent in naval engagements, integrated C-UAS solutions are becoming essential for fleet protection.",
+      "he": "עם הפיכתה של לוחמת הכטב״מים לנפוצה בזירה הימית, פתרונות הגנה נגד כטב״מים (C-UAS) משולבים הופכים לחיוניים להגנה על ציים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/elt-group-adrian-c-uas-italian-navy-fremm-evo/"
+      }
+     ],
+     "geo": {
+      "lat": 41.9,
+      "lng": 12.49,
+      "label_en": "Rome, Italy",
+      "label_he": "רומא, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "ADRIAN",
+       "name_he": "ADRIAN",
+       "manufacturer": "ELT Group",
+       "country": "Italy",
+       "category_en": "C-UAS",
+       "category_he": "מערכת נגד כטב״ם",
+       "specs_en": "Integrated detection and neutralization.",
+       "specs_he": "זיהוי ונטרול משולבים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-02-15h10m52s744.png",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "ADRIAN system integration.",
+     "photo_caption_he": "שילוב מערכת ה-ADRIAN.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Cruise Missiles",
+     "typeHe": "טילי שיוט",
+     "h": {
+      "en": "Poland to Assemble U.S. Cruise Missiles After Anduril Deal",
+      "he": "פולין תרכיב טילי שיוט אמריקאיים בעקבות עסקה עם חברת Anduril"
+     },
+     "s": {
+      "en": "Poland's PGZ has signed a deal with Anduril Industries to acquire and domestically assemble Barracuda-500 cruise missiles. This agreement marks a major milestone for Polish defense capabilities.",
+      "he": "קבוצת PGZ הפולנית חתמה על עסקה עם Anduril Industries לרכישה והרכבה מקומית של טילי שיוט מדגם Barracuda-500. הסכם זה מהווה אבן דרך משמעותית בבניין הכוח והיכולות הביטחוניות של פולין."
+     },
+     "what": {
+      "en": "The deal includes technology transfer, allowing Poland to build the Barracuda-500 missiles locally. Defense Minister Władysław Kosiniak-Kamysz confirmed the agreement as a key step in modernizing the nation's strike arsenal.",
+      "he": "העסקה כוללת העברת טכנולוגיה, שתאפשר לפולין לייצר את טילי ה-Barracuda-500 בשטחה. שר ההגנה, ולדיסלב קוסיניאק-קמיש, אישר כי ההסכם מהווה צעד מרכזי במודרניזציה של מערך התקיפה של המדינה."
+     },
+     "figs": {
+      "seller": "Anduril Industries",
+      "buyer": "Poland (PGZ)",
+      "item": "Barracuda-500",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Anduril Industries · buyer: Poland (PGZ) · item: Barracuda-500 · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Anduril Industries · רוכש/מפעיל: Poland (PGZ) · מערכת/פרויקט: Barracuda-500 · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Domestic production of advanced cruise missiles significantly enhances Poland's strategic deterrence and operational independence.",
+      "he": "ייצור מקומי של טילי שיוט מתקדמים מחזק משמעותית את ההרתעה האסטרטגית ואת העצמאות המבצעית של פולין."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/poland-to-assemble-u-s-cruise-missiles-after-anduril-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Barracuda-500",
+       "name_he": "Barracuda-500",
+       "manufacturer": "Anduril Industries",
+       "country": "USA",
+       "category_en": "Cruise Missile",
+       "category_he": "טיל שיוט",
+       "specs_en": "Advanced strike capabilities.",
+       "specs_he": "יכולות תקיפה מתקדמות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3842.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "Barracuda-500 missile system.",
+     "photo_caption_he": "מערכת טילי ה-Barracuda-500",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of Arrow 4 integration into IDF operational units.",
+     "Track further international interest in ADRIAN C-UAS.",
+     "Observe Poland's progress in establishing Barracuda-500 production lines.",
+     "Watch for additional developments at the Zhuhai Airshow."
+    ],
+    "he": [
+     "מעקב אחר התקדמות שילוב ה-חץ 4 ביחידות המבצעיות של צה״ל.",
+     "מעקב אחר עניין בינלאומי נוסף במערכת ה-ADRIAN C-UAS.",
+     "מעקב אחר התקדמות פולין בהקמת קווי הייצור של ה-Barracuda-500.",
+     "מעקב אחר התפתחויות נוספות בתערוכת Zhuhai."
+    ]
+   },
+   "edition_key": "2026-12-03-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/ARROW-4-MISSILE-LAUNCH.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Arrow 4 launch test.",
+     "caption_he": "ניסוי שיגור של מיירט ה״חץ 4״.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Arrow missile interceptor launch",
+     "context_reason": "The image depicts a missile launch consistent with the Arrow interceptor system described in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1130/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-02-15h10m52s744.png",
+     "outlet": "Naval News",
+     "caption_en": "ADRIAN system integration.",
+     "caption_he": "שילוב מערכת ה-ADRIAN.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Digital rendering of a FREMM EVO frigate",
+     "context_reason": "The image displays a rendering of the FREMM EVO frigate, which is the specific naval platform mentioned in the story as the recipient of the ADRIAN C-UAS system.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1130/D1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3842.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Barracuda-500 missile system.",
+     "caption_he": "מערכת טילי ה-Barracuda-500",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "poland to assemble u.s. cruise missiles after anduril deal",
+     "context_reason": "Article photo matched keywords: deal, poland, cruise, assemble",
+     "dimensions": "1400x896",
+     "local_src": "img/2026-12-03-1130/C1.jpg"
+    }
+   }
+  },
   "2026-12-03-1000": {
    "date": "2026-12-03",
    "slot": "1000",
