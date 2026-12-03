@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1130",
+ "updated_at": "2026-12-03-1200",
  "dates": [
+  "2026-12-03-1200",
   "2026-12-03-1130",
   "2026-12-03-1000",
   "2026-12-03-0900",
@@ -339,6 +340,612 @@
   }
  ],
  "digests": {
+  "2026-12-03-1200": {
+   "date": "2026-12-03",
+   "slot": "1200",
+   "wstart": "2026-12-03T09:03:00Z",
+   "wend": "2026-12-03T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Indian Navy has selected Japanese UNICORN integrated masts for its future warships, marking a significant shift in naval procurement and deepening Indo-Japanese defense ties.",
+      "Lockheed Martin unveiled a ground-launched version of the JASSM cruise missile (JASSM ACE GL) for the European market, offering long-range strike capabilities from HIMARS launchers.",
+      "Russia successfully launched its third batch of Rassvet broadband satellites, expanding its domestic alternative to the Starlink network with operational coverage over Ukraine.",
+      "China's AVIC revealed the LDMF (Light Dual Mode Fighter), a new low-cost aircraft designed for both crewed and uncrewed operations, ahead of the Zhuhai Airshow."
+     ],
+     "he": [
+      "הצי ההודי בחר בתרני UNICORN משולבים מתוצרת יפן עבור ספינות המלחמה העתידיות שלו, בצעד המסמן שינוי משמעותי ברכש הימי והידוק הקשרים הביטחוניים בין הודו ליפן.",
+      "לוקהיד מרטין חשפה גרסה לשיגור קרקעי של טיל השיוט JASSM (הקרויה JASSM ACE GL) עבור השוק האירופי, המאפשרת יכולות תקיפה לטווח ארוך ממשגרי HIMARS.",
+      "רוסיה שיגרה בהצלחה מקבץ שלישי של לווייני הפס הרחב Rassvet, המרחיבים את החלופה המקומית לרשת Starlink עם כיסוי מבצעי מעל אוקראינה.",
+      "חברת AVIC הסינית חשפה את ה-LDMF, מטוס קרב קל דו-מצבי המיועד להפעלה מאוישת או בלתי מאוישת בעלות נמוכה, לקראת המפגן האווירי ב-Zhuhai."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Systems",
+     "typeHe": "מערכות ימיות",
+     "h": {
+      "en": "Indian Navy Selects Japanese UNICORN Integrated Masts for Future Warships",
+      "he": "הצי ההודי בחר בתרני UNICORN משולבים מיפן עבור ספינותיו העתידיות"
+     },
+     "s": {
+      "en": "India will purchase an initial batch of eight UNICORN integrated masts from Japan. While India ruled out acquiring Mogami-class frigates, the two nations are exploring joint warship design.",
+      "he": "הודו תרכוש מקבץ ראשוני של שמונה תרני UNICORN משולבים מיפן. בעוד שהודו שללה רכישת פריגטות מסדרת Mogami, שתי המדינות בוחנות תכנון משותף של ספינות מלחמה."
+     },
+     "what": {
+      "en": "The Indian Navy's Chief of Naval Staff, Admiral Krishna Swaminathan, confirmed the plan to integrate Japanese UNICORN (Unified Complex Radio Antenna) masts onto future Indian surface combatants. This integrated mast system reduces the radar cross-section by housing multiple sensors and antennas within a single, streamlined structure. Although the direct purchase of Japanese Mogami-class frigates is not moving forward, the mast deal represents the first major transfer of sophisticated defense technology from Japan to India.",
+      "he": "מפקד הצי ההודי, אדמירל קרישנה סוואמינתן, אישר את התוכנית לשילוב תרני UNICORN (Unified Complex Radio Antenna) יפניים בספינות השטח העתידיות של הודו. מערכת התורן המשולבת מפחיתה את חתימת המכ״ם על ידי ריכוז חיישנים ואנטנות מרובים בתוך מבנה אחוד ואווירודינמי. למרות שרכישה ישירה של פריגטות Mogami יפניות אינה עומדת על הפרק, עסקת התרנים מייצגת את העברת הטכנולוגיה הביטחונית המתוחכמת הראשונה מיפן להודו."
+     },
+     "figs": {
+      "seller": "NEC / Mitsubishi Electric",
+      "buyer": "Indian Navy",
+      "item": "UNICORN Integrated Masts",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: NEC / Mitsubishi Electric · buyer: Indian Navy · item: UNICORN Integrated Masts · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: NEC / Mitsubishi Electric · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: UNICORN Integrated Masts · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This deal signifies a strategic pivot for India, diversifying its naval technology sources beyond traditional partners like Russia and Israel. For Japan, it marks a milestone in its defense export policy.",
+      "he": "עסקה זו מסמלת תפנית אסטרטגית עבור הודו, המגוונת את מקורות הטכנולוגיה הימית שלה מעבר לשותפות מסורתיות כמו רוסיה וישראל. עבור יפן, מדובר באבן דרך במדיניות הייצוא הביטחוני שלה."
+     },
+     "israel": {
+      "en": "India is a primary market for Israeli naval sensors and missiles (e.g., Barak 8). The integration of Japanese masts may require future interoperability testing with Israeli-supplied electronic warfare and communication suites already in service with the Indian Navy.",
+      "he": "הודו היא שוק מרכזי עבור חיישנים וטילים ימיים ישראליים (כגון ברק 8). שילוב התרנים היפניים עשוי לדרוש בדיקות תאימות עתידיות עם מערכות לוחמה אלקטרונית ותקשורת מתוצרת ישראל שכבר נמצאות בשירות הצי ההודי."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/news-naval/2026/12/indian-navy-unicorn-masts-rules-out-mogami-frigates/"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.23,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "UNICORN Integrated Mast",
+       "name_he": "תורן משולב UNICORN",
+       "manufacturer": "NEC / Mitsubishi Electric",
+       "country": "Japan",
+       "category_en": "Integrated Sensor Mast",
+       "category_he": "תורן חיישנים משולב",
+       "specs_en": "Unified Complex Radio Antenna; reduces RCS; integrates ESM, COMINT, and radar antennas.",
+       "specs_he": "אנטנת רדיו מורכבת ומאוחדת; מפחיתה חתימת מכ״ם; משלבת אנטנות ESM, COMINT ומכ״ם."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Mogami-JS-Natori.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "A Japanese Mogami-class frigate featuring the UNICORN integrated mast system.",
+     "photo_caption_he": "פריגטה יפנית מסדרת Mogami הכוללת את מערכת התורן המשולבת UNICORN.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Systems",
+     "typeHe": "מערכות טילים",
+     "h": {
+      "en": "Lockheed Martin Unveils Ground-Launched JASSM for European Market",
+      "he": "לוקהיד מרטין חשפה גרסה לשיגור קרקעי של טיל ה-JASSM עבור השוק האירופי"
+     },
+     "s": {
+      "en": "The new JASSM ACE GL can be fired from truck-mounted HIMARS launchers and offers a range exceeding 900 km at a reduced cost compared to the air-launched version.",
+      "he": "טיל ה-JASSM ACE GL החדש ניתן לשיגור ממשגרי HIMARS המותקנים על משאיות ומציע טווח של מעל 900 ק״מ בעלות מופחתת בהשוואה לגרסה המוטסת."
+     },
+     "what": {
+      "en": "Lockheed Martin has introduced the JASSM ACE Ground Launched (GL), a containerized version of the Joint Air-to-Surface Standoff Missile. Designed specifically for European allies, the system allows for long-range precision strikes from mobile ground platforms like HIMARS. The company claims the JASSM ACE GL will cost up to half as much as the JASSM-ER (Extended Range) while maintaining a range of over 900 km (500+ nautical miles). This development follows the trend of adapting air-launched munitions for ground-based 'island hopping' or 'distributed lethality' strategies.",
+      "he": "לוקהיד מרטין הציגה את ה-JASSM ACE GL, גרסה במכולה של טיל השיוט המשותף אוויר-שטח. המערכת, שתוכננה במיוחד עבור בעלות ברית באירופה, מאפשרת תקיפות דיוק לטווח ארוך מפלטפורמות קרקעיות ניידות כמו HIMARS. החברה טוענת כי ה-JASSM ACE GL יעלה עד מחצית ממחיר ה-JASSM-ER תוך שמירה על טווח של מעל 900 ק״מ. פיתוח זה עוקב אחר המגמה של התאמת חימושים מוטסים לשיגור קרקעי כחלק מאסטרטגיות של קטלניות מבוזרת."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "European Allies (Target)",
+      "item": "JASSM ACE GL",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Lockheed Martin · buyer: European Allies (Target) · item: JASSM ACE GL · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: European Allies (Target) · מערכת/פרויקט: JASSM ACE GL · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The introduction of a ground-launched JASSM provides NATO forces with a deep-strike capability that does not rely on air superiority, complicating adversary defensive planning.",
+      "he": "הצגת ה-JASSM בשיגור קרקעי מספקת לכוחות נאט״ו יכולת תקיפה עמוקה שאינה תלויה בעליונות אווירית, מה שמסבך את תכנון ההגנה של היריב."
+     },
+     "israel": {
+      "en": "Israel has long prioritized long-range precision strike capabilities. The availability of ground-launched cruise missiles with 900 km range is of high interest to the IDF as it looks to expand its 'third circle' strike options beyond the Air Force.",
+      "he": "ישראל מתעדפת מזה זמן רב יכולות תקיפה מדויקות לטווח ארוך. הזמינות של טילי שיוט בשיגור קרקעי עם טווח של 900 ק״מ מעוררת עניין רב בצה״ל, השואף להרחיב את אפשרויות התקיפה ב״מעגל השלישי״ מעבר לחיל האוויר."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/lockheed-unveils-ground-launched-jassm-for-europe/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "JASSM ACE GL",
+       "name_he": "JASSM ACE GL",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Ground-Launched Cruise Missile",
+       "category_he": "טיל שיוט בשיגור קרקעי",
+       "specs_en": "Range >900 km; HIMARS compatible; containerized launch system.",
+       "specs_he": "טווח מעל 900 ק״מ; תואם HIMARS; מערכת שיגור במכולה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3846.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "Artist's impression of the JASSM ACE GL being launched from a ground platform.",
+     "photo_caption_he": "הדמיית אמן של ה-JASSM ACE GL משוגר מפלטפורמה קרקעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "China Develops Low-Cost LDMF Fighter in Crewed and Drone Versions",
+      "he": "סין מפתחת את מטוס הקרב LDMF בעלות נמוכה בגרסאות מאוישות וכטב״ם"
+     },
+     "s": {
+      "en": "AVIC unveiled models of the Light Dual Mode Fighter (LDMF), designed to operate either with a pilot or as an autonomous drone to support high-end fighters.",
+      "he": "חברת AVIC חשפה דגמים של מטוס הקרב הקל דו-מצבי (LDMF), שנועד לפעול עם טייס או ככטב״ם אוטונומי לתמיכה במטוסי קרב מתקדמים."
+     },
+     "what": {
+      "en": "Ahead of the Zhuhai Airshow, China's state-owned AVIC displayed models of the LDMF (Light Dual Mode Fighter). The aircraft features two distinct configurations: one with a traditional cockpit for a pilot and another with a sleek, sensor-integrated nose for uncrewed operations. This 'dual-mode' approach aims to provide a low-cost, mass-producible platform that can serve as a Collaborative Combat Aircraft (CCA) or a light trainer/attacker, reflecting China's focus on 'attritable' mass in future conflicts.",
+      "he": "לקראת הסלון האווירי בז'והאי (Zhuhai), חברת AVIC הממשלתית הסינית הציגה דגמים של ה-LDMF (מטוס קרב קל דו-מצבי). המטוס כולל שתי תצורות נפרדות: אחת בעלת תא טייס סטנדרטי, והשנייה בעלת חרטום אווירודינמי משולב חיישנים להפעלה בלתי מאוישת. גישת ה'דו-מצב' נועדה לספק פלטפורמה זולה לייצור המוני שיכולה לשמש ככלי טיס קרבי שיתופי (CCA) או כמטוס אימון ותקיפה קל, מה שמשקף את המיקוד הסיני בבניית מסה של אמצעים 'מתכלים' (attritable) בעימותים עתידיים."
+     },
+     "figs": {
+      "seller": "AVIC",
+      "buyer": "PLA / Export",
+      "item": "LDMF Fighter",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: AVIC · buyer: PLA / Export · item: LDMF Fighter · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: AVIC · רוכש/מפעיל: PLA / Export · מערכת/פרויקט: LDMF Fighter · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The LDMF represents China's strategy to counter high-cost Western stealth fighters with a mix of crewed platforms and large numbers of autonomous, low-cost drones.",
+      "he": "ה-LDMF מייצג את האסטרטגיה הסינית להתמודדות עם מטוסי קרב חמקנים מערביים יקרים, באמצעות שילוב בין פלטפורמות מאוישות למספר רב של כטב״מים אוטונומיים זולים."
+     },
+     "israel": {
+      "en": "Israel is a pioneer in MUM-T (Manned-Unmanned Teaming). The development of a dedicated dual-mode fighter by China highlights the global shift toward the CCA concepts that Israeli industries like IAI and Elbit are also pursuing.",
+      "he": "ישראל היא חלוצה בתחום ה-MUM-T (שיתוף פעולה מאויש-בלתי מאויש). פיתוח מטוס קרב ייעודי דו-מצבי על ידי סין מדגיש את המגמה העולמית של מעבר לתפיסות CCA, אותן מקדמות גם התעשיות הביטחוניות הישראליות, דוגמת תע״א ואלביט מערכות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/china-develops-low-cost-ldmf-fighter-in-crewed-and-drone-versions/"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.42,
+      "label_en": "Zhuhai, China",
+      "label_he": "ג'והאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "LDMF (Light Dual Mode Fighter)",
+       "name_he": "LDMF (מטוס קרב קל בדו-מצב)",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Light Fighter / CCA",
+       "category_he": "מטוס קרב קל / כטב״ם ליווי קרבי",
+       "specs_en": "Dual-mode (crewed/uncrewed); low-cost design; optimized for mass deployment.",
+       "specs_he": "דו-מצב (מאויש/בלתי מאויש); תכנון בעלות נמוכה; מותאם לפריסה המונית."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3845.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: AVIC via Defence Blog",
+     "photo_credit_he": "תמונה: AVIC דרך Defence Blog",
+     "photo_caption_en": "Models of the LDMF fighter in crewed and uncrewed configurations at the Zhuhai Airshow.",
+     "photo_caption_he": "דגמים של מטוס הקרב LDMF בתצורות מאוישת ובלתי מאוישת בסלון האווירי בז'והאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Space Systems",
+     "typeHe": "מערכות חלל",
+     "h": {
+      "en": "Russia Launches Third Batch of Rassvet 'Starlink' Satellites",
+      "he": "רוסיה שיגרה מקבץ שלישי של לווייני Rassvet – המענה הרוסי ל-Starlink"
+     },
+     "s": {
+      "en": "A Soyuz-2.1b rocket launched from Plesetsk Cosmodrome carried new broadband satellites for the Rassvet constellation, which already provides coverage over Ukraine.",
+      "he": "משגר סויוז-2.1ב ששוגר מקוסמודרום פלסצק נשא לווייני פס רחב חדשים עבור מערך Rassvet, שכבר מספק כיסוי מעל אוקראינה."
+     },
+     "what": {
+      "en": "Russia's Bureau 1440 confirmed the successful orbital placement of the third batch of Rassvet broadband satellites. Launched on a Soyuz-2.1b rocket, these satellites are part of Moscow's effort to build a low-earth orbit (LEO) constellation similar to SpaceX's Starlink. The network is reportedly already operational for at least two windows a day over Ukraine, each lasting over an hour, providing Russian forces with high-speed, secure communications that are harder to jam than traditional satellite links.",
+      "he": "חברת Bureau 1440 הרוסית אישרה את הצבת המקבץ השלישי של לווייני הפס הרחב Rassvet במסלול. הלוויינים, ששוגרו באמצעות משגר סויוז-2.1ב, הם חלק מהמאמץ של מוסקבה להקים מערך לוויינים במסלול לווייני נמוך (LEO), בדומה ל-Starlink של SpaceX. על פי הדיווחים, הרשת כבר מבצעית לפחות בשני חלונות זמן ביום מעל אוקראינה, למשך למעלה משעה בכל פעם, ומספקת לכוחות הרוסיים תקשורת מהירה ומאובטחת העמידה יותר בפני שיבושים בהשוואה לערוצי תקשורת לוויינית מסורתיים."
+     },
+     "figs": {
+      "seller": "Bureau 1440",
+      "buyer": "Russian Ministry of Defence",
+      "item": "Rassvet Satellites",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Bureau 1440 · buyer: Russian Ministry of Defence · item: Rassvet Satellites · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Bureau 1440 · רוכש/מפעיל: Russian Ministry of Defence · מערכת/פרויקט: Rassvet Satellites · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The expansion of the Rassvet constellation reduces Russia's reliance on vulnerable ground-based communications and provides a strategic counter to Western satellite dominance in the conflict zone.",
+      "he": "הרחבת מערך Rassvet מפחיתה את התלות הרוסית בתקשורת קרקעית פגיעה, ומספקת מענה אסטרטגי לדומיננטיות הלוויינית המערבית באזור הלחימה."
+     },
+     "israel": {
+      "en": "Russian advancements in LEO satellite constellations are closely monitored by Israel, as these capabilities could be shared with regional adversaries or used to enhance Russian intelligence gathering in the Middle East.",
+      "he": "ההתקדמות הרוסית במערכי לווייני LEO מנוטרת מקרוב בישראל, שכן יכולות אלו עלולות לעבור לידי יריבים אזוריים או לשמש לשיפור איסוף המודיעין הרוסי במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russia-launches-third-batch-of-rassvet-starlink-satellites/"
+      }
+     ],
+     "geo": {
+      "lat": 62.92,
+      "lng": 40.57,
+      "label_en": "Plesetsk Cosmodrome, Russia",
+      "label_he": "קוסמודרום פלסצק, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Rassvet Broadband Satellite",
+       "name_he": "לוויין פס רחב Rassvet",
+       "manufacturer": "Bureau 1440",
+       "country": "Russia",
+       "category_en": "LEO Communication Satellite",
+       "category_he": "לוויין תקשורת במסלול נמוך",
+       "specs_en": "High-speed broadband; LEO orbit; designed for secure military/civilian use.",
+       "specs_he": "פס רחב במהירות גבוהה; מסלול LEO; מיועד לשימוש צבאי ואזרחי מאובטח."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3850.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Bureau 1440",
+     "photo_credit_he": "תמונה: לשכת 1440",
+     "photo_caption_en": "A Soyuz rocket carrying Rassvet satellites lifts off from Plesetsk.",
+     "photo_caption_he": "משגר סויוז הנושא לווייני Rassvet ממריא מפלסצק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NO",
+     "countryHe": "נורווגיה",
+     "type": "Artillery Systems",
+     "typeHe": "מערכות ארטילריה",
+     "h": {
+      "en": "Hanwha Aerospace and Nammo to Upgrade Artillery Test Centre in Norway",
+      "he": "Hanwha Aerospace ו-Nammo ישדרגו מרכז ניסויים ארטילרי בנורווגיה"
+     },
+     "s": {
+      "en": "The South Korean and Norwegian firms signed a deal to modernize the Raufoss test facility, with completion expected by 2028.",
+      "he": "החברות מדרום קוריאה ומנורווגיה חתמו על הסכם למודרניזציה של מתקן הניסויים בראופוס (Raufoss), שבנייתו צפויה להסתיים עד 2028."
+     },
+     "what": {
+      "en": "Hanwha Aerospace and Nammo Raufoss AS have entered into a strategic agreement to upgrade Nammo’s artillery test center in Raufoss, Norway. The project aims to enhance the facility's capacity for testing advanced long-range artillery munitions and propulsion systems. This collaboration follows Hanwha's success in supplying K9 Thunder self-propelled howitzers to Norway and other European nations, creating a localized hub for testing and certifying South Korean-designed artillery systems for NATO standards.",
+      "he": "חברת Hanwha Aerospace ו-Nammo Raufoss AS חתמו על הסכם אסטרטגי לשדרוג מרכז ניסויי הארטילריה של Nammo בראופוס, נורווגיה. הפרויקט נועד להרחיב את יכולות המתקן לבחינת חימושים ארטילריים מתקדמים לטווח ארוך ומערכות הנעה. שיתוף פעולה זה מגיע בהמשך להצלחת Hanwha באספקת תותחים מתנייעים (תומ״תים) מדגם K9 Thunder לנורווגיה ולמדינות אירופיות נוספות, ויוצר מוקד אזורי לבחינה והסמכה של מערכות ארטילריה בתכנון דרום קוריאני לפי תקני נאט״ו."
+     },
+     "figs": {
+      "seller": "Hanwha Aerospace / Nammo",
+      "buyer": "Norway (Infrastructure)",
+      "item": "Artillery Test Centre Upgrade",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Hanwha Aerospace / Nammo · buyer: Norway (Infrastructure) · item: Artillery Test Centre Upgrade · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Hanwha Aerospace / Nammo · רוכש/מפעיל: Norway (Infrastructure) · מערכת/פרויקט: Artillery Test Centre Upgrade · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Modernizing testing infrastructure in Europe is critical for the rapid development and deployment of next-generation artillery, which has become a focal point of land warfare in Ukraine.",
+      "he": "מודרניזציה של תשתיות ניסוי באירופה היא קריטית לפיתוח ופריסה מהירים של מערכות ארטילריה מהדור הבא, שהפכו למוקד המרכזי של לוחמת היבשה באוקראינה."
+     },
+     "israel": {
+      "en": "Israeli companies like Elbit Systems (Sigma/Roem) are major competitors in the European artillery market. The strengthening of the Hanwha-Nammo partnership in Norway increases competition for Israeli long-range fire solutions in the Nordic region.",
+      "he": "חברות ישראליות דוגמת אלביט מערכות (עם ה'סיגמא'/'רועם') הן מתחרות מרכזיות בשוק הארטילריה האירופי. הידוק השותפות בין Hanwha ל-Nammo בנורווגיה מגביר את התחרות על פתרונות אש לטווח ארוך מתוצרת ישראל באזור המדינות הנורדיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-aerospace-and-nammo-sign-deal-to-upgrade-artillery-test-centre-in-raufoss-norway/"
+      }
+     ],
+     "geo": {
+      "lat": 60.71,
+      "lng": 10.62,
+      "label_en": "Raufoss, Norway",
+      "label_he": "ראופוס, נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "K9 Thunder",
+       "name_he": "K9 Thunder",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "South Korea",
+       "category_en": "Self-Propelled Howitzer",
+       "category_he": "תותח מתנייע",
+       "specs_en": "155mm/52-caliber; range >40 km; high rate of fire.",
+       "specs_he": "155 מ״מ/52 קליבר; טווח מעל 40 ק״מ; קצב אש גבוה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/Norway-signs-third-contract-with-Hanwha-Aerospace-for-24-additional-K9-artillery-systems.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Air Intercept",
+     "typeHe": "יירוט אווירי",
+     "tier": "brief",
+     "h": {
+      "en": "Japan Scrambles Fighter Jets as Chinese H-6 Bomber Nears Okinawa",
+      "he": "יפן הזניקה מטוסי קרב בעקבות התקרבות מפציץ H-6 סיני לאוקינאווה"
+     },
+     "s": {
+      "en": "Japan's Air Self-Defense Force intercepted a Chinese H-6 bomber and two Y-9 intelligence aircraft flying over the East China Sea toward Okinawa on Wednesday.",
+      "he": "חיל ההגנה העצמית האווירי של יפן יירט מפציץ H-6 ושני מטוסי ביון Y-9 סיניים שטסו מעל ים סין המזרחי לכיוון אוקינאווה ביום רביעי."
+     },
+     "what": {
+      "en": "Japan's Joint Staff reported that fighter jets were scrambled after a Chinese H-6 bomber and two Y-9 intelligence-gathering aircraft flew from the Danjo Islands toward Okinawa. The Chinese aircraft did not violate Japanese airspace but prompted a standard defensive response amid heightened regional tensions.",
+      "he": "המטה המשותף של יפן דיווח כי מטוסי קרב הוזנקו לאחר שמפציץ H-6 ושני מטוסי איסוף מודיעין Y-9 סיניים טסו מאיי דנג'ו (Danjo) לכיוון אוקינאווה. המטוסים הסיניים לא הפרו את המרחב האווירי של יפן, אך הטיסה גררה תגובה הגנתית סטנדרטית על רקע המתיחות האזורית הגוברת."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Air Intercept",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-03",
+      "en": "item: Air Intercept · deal_date: 2026-12-02 · rep_date: 2026-12-03",
+      "he": "מערכת/פרויקט: Air Intercept · תאריך: 2026-12-02 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Routine but significant power projection by China in the First Island Chain.",
+      "he": "הקרנת כוח שגרתית אך משמעותית של סין בשרשרת האיים הראשונה."
+     },
+     "israel": {
+      "en": "Monitoring Chinese aerial tactics and long-range bomber operations provides insights into global peer-adversary capabilities.",
+      "he": "ניטור טקטיקות אוויריות סיניות ופעילות מפציצים לטווח ארוך מספק תובנות לגבי יכולותיהם של יריבים שקולים בזירה העולמית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/japan-scrambles-jets-after-chinese-h-6-bomber-nears-okinawa/"
+      }
+     ],
+     "geo": {
+      "lat": 26.21,
+      "lng": 127.68,
+      "label_en": "Okinawa, Japan",
+      "label_he": "אוקינאווה, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "H-6 Bomber",
+       "name_he": "מפציץ H-6",
+       "manufacturer": "Xian Aircraft Industrial Corporation",
+       "country": "China",
+       "category_en": "Strategic Bomber",
+       "category_he": "מפציץ אסטרטגי",
+       "specs_en": "Long-range; cruise missile carrier; derivative of Tu-16.",
+       "specs_he": "טווח ארוך; נושא טילי שיוט; נגזרת של Tu-16."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3847.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Japan Joint Staff",
+     "photo_credit_he": "תמונה: המטה המשותף של יפן",
+     "photo_caption_en": "A Chinese H-6 bomber photographed by Japanese interceptors.",
+     "photo_caption_he": "מפציץ H-6 סיני כפי שצולם על ידי מטוסי יירוט יפניים.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 1 briefly noted.",
+     "Country focus: India (D1), Germany (C3), China (B1, B2), Russia (A1), Norway (C2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: הודו (D1), גרמניה (C3), סין (B1, B2), רוסיה (A1), נורווגיה (C2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Final selection of the Japanese UNICORN mast manufacturer for the Indian Navy.",
+     "European response to Lockheed Martin's ground-launched JASSM offer.",
+     "Operational integration of Rassvet satellites into Russian tactical networks in Ukraine.",
+     "First flight test of the uncrewed version of China's LDMF fighter."
+    ],
+    "he": [
+     "בחירה סופית של יצרן תרני ה-UNICORN היפניים עבור הצי ההודי.",
+     "תגובת מדינות אירופה להצעת ה-JASSM בשיגור קרקעי של לוקהיד מרטין.",
+     "שילוב מבצעי של לווייני Rassvet ברשתות הטקטיות הרוסיות באוקראינה.",
+     "טיסת ניסוי ראשונה של הגרסה הבלתי מאוישת של מטוס ה-LDMF הסיני."
+    ]
+   },
+   "edition_key": "2026-12-03-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Mogami-JS-Natori.jpg",
+     "outlet": "Naval News",
+     "caption_en": "A Japanese Mogami-class frigate featuring the UNICORN integrated mast system.",
+     "caption_he": "פריגטה יפנית מסדרת Mogami הכוללת את מערכת התורן המשולבת UNICORN.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Indian and Japanese officials posing in front of a Mogami-class frigate featuring the UNICORN mast",
+     "context_reason": "The image shows the specific naval hardware (UNICORN mast on a Mogami-class frigate) discussed in the article, along with relevant defense officials, making it highly appropriate for the story context",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-1200/D1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3846.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Artist's impression of the JASSM ACE GL being launched from a ground platform.",
+     "caption_he": "הדמיית אמן של ה-JASSM ACE GL משוגר מפלטפורמה קרקעית.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ground-launched missile system firing",
+     "context_reason": "The image depicts a missile being launched from a ground-based vehicle, which directly illustrates the JASSM ACE GL system described in the article.",
+     "dimensions": "1400x969",
+     "local_src": "img/2026-12-03-1200/C1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3845.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Models of the LDMF fighter in crewed and uncrewed configurations at the Zhuhai Airshow.",
+     "caption_he": "דגמים של מטוס הקרב LDMF בתצורות מאוישת ובלתי מאוישת בסלון האווירי בז'והאי.",
+     "credit_en": "Photo: AVIC via Defence Blog",
+     "credit_he": "תמונה: AVIC דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of a stealth fighter aircraft on display at an exhibition",
+     "context_reason": "The image shows a scale model of a modern stealth fighter aircraft, which directly corresponds to the AVIC LDMF fighter mentioned in the story.",
+     "dimensions": "1400x914",
+     "local_src": "img/2026-12-03-1200/B1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3850.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A Soyuz rocket carrying Rassvet satellites lifts off from Plesetsk.",
+     "caption_he": "משגר סויוז הנושא לווייני Rassvet ממריא מפלסצק.",
+     "credit_en": "Photo: Bureau 1440",
+     "credit_he": "תמונה: לשכת 1440",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Technicians working on a Rassvet broadband satellite",
+     "context_reason": "The image shows technicians in a cleanroom environment preparing a satellite, which is directly relevant to the story about the launch of Rassvet broadband satellites.",
+     "dimensions": "1400x980",
+     "local_src": "img/2026-12-03-1200/A1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/Norway-signs-third-contract-with-Hanwha-Aerospace-for-24-additional-K9-artillery-systems.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Hanwha Aerospace has signed a third contract with the Norwegian Defence Materiel Agency (NDMA) for the supply of 24 additional K9 VIDAR self-propelled howitzers. The agreement",
+     "caption_he": "Hanwha Aerospace ו-Nammo ישדרגו מרכז ניסויים ארטילרי בנורווגיה",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "K9 Thunder self-propelled howitzer firing",
+     "context_reason": "The image depicts a K9 Thunder self-propelled howitzer, which is the specific system mentioned in the story context and relevant to the partnership between Hanwha Aerospace and Norway.",
+     "dimensions": "900x535",
+     "local_src": "img/2026-12-03-1200/C2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3847.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A Chinese H-6 bomber photographed by Japanese interceptors.",
+     "caption_he": "מפציץ H-6 סיני כפי שצולם על ידי מטוסי יירוט יפניים.",
+     "credit_en": "Photo: Japan Joint Staff",
+     "credit_he": "תמונה: המטה המשותף של יפן",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese H-6 strategic bomber in flight",
+     "context_reason": "The image clearly depicts a Chinese H-6 bomber, which is the primary subject of the news story.",
+     "dimensions": "1400x968",
+     "local_src": "img/2026-12-03-1200/B2.jpg"
+    }
+   }
+  },
   "2026-12-03-1130": {
    "date": "2026-12-03",
    "slot": "1130",
