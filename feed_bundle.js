@@ -4886,7 +4886,11 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0800"
+     ]
     },
     {
      "id": "D2",
@@ -6465,7 +6469,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 8,
+     "merged_count": 9,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
@@ -6473,7 +6477,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-03-0200",
       "2026-12-03-0300",
       "2026-12-03-0500",
-      "2026-12-03-0700"
+      "2026-12-03-0700",
+      "2026-12-03-0800"
      ],
      "also": [
       {
@@ -15657,7 +15662,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 8,
+     "merged_count": 9,
      "merged_from": [
       "2026-12-01-1300",
       "2026-12-01",
@@ -15665,7 +15670,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-01-2000",
       "2026-12-02-0400",
       "2026-12-02-0800",
-      "2026-12-03-0100"
+      "2026-12-03-0100",
+      "2026-12-03-0800"
      ],
      "also": [
       {
