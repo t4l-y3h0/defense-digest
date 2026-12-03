@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0600",
+ "updated_at": "2026-12-03-0700",
  "dates": [
+  "2026-12-03-0700",
   "2026-12-03-0600",
   "2026-12-03-0500",
   "2026-12-03-0400",
@@ -335,6 +336,170 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-0700": {
+   "date": "2026-12-03",
+   "slot": "0700",
+   "wstart": "2026-12-03T04:03:00Z",
+   "wend": "2026-12-03T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IAI unveils Radar Guard, a new multi-layered protection system for radar assets.",
+      "Arrow 4 flight test geolocated to Palmachim Airbase, Israel.",
+      "Germany plans a USD 7 billion space defense package."
+     ],
+     "he": [
+      "התעשייה האווירית (תע״א) חושפת את Radar Guard, מערכת הגנה רב-שכבתית חדשה להגנה על נכסי מכ״ם.",
+      "ניסוי טיסה של חץ 4 מוקם גיאוגרפית בבסיס פלמחים.",
+      "גרמניה מתכננת חבילת הגנת חלל בהיקף של 7 מיליארד דולר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "IAI Unveils Radar Guard for Advanced Radar Protection",
+      "he": "תע״א חושפת את Radar Guard להגנה מתקדמת על מערכי מכ״ם."
+     },
+     "s": {
+      "en": "Israel Aerospace Industries has introduced Radar Guard, a new multi-layered protection system designed to shield critical radar infrastructure. The system is engineered to counter modern threats targeting sensor arrays.",
+      "he": "התעשייה האווירית הציגה את Radar Guard, מערכת הגנה רב-שכבתית חדשה שנועדה להגן על תשתיות מכ״ם קריטיות. המערכת תוכננה להתמודד עם איומים מודרניים המכוונים לעבר מערכי חיישנים."
+     },
+     "what": {
+      "en": "IAI officially unveiled the Radar Guard system on December 1, 2026, in Tel Aviv. It provides a comprehensive defensive layer for radar installations against various kinetic and electronic threats.",
+      "he": "תע״א חשפה רשמית את מערכת Radar Guard ב-1 בדצמבר 2026 בתל אביב. המערכת מספקת שכבת הגנה מקיפה למתקני מכ״ם מפני מגוון איומים קינטיים ואלקטרוניים."
+     },
+     "figs": {
+      "seller": "IAI",
+      "buyer": "Global",
+      "item": "Radar Guard",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-03",
+      "en": "seller: IAI · buyer: Global · item: Radar Guard · deal_date: 2026-12-01 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: IAI · רוכש/מפעיל: Global · מערכת/פרויקט: Radar Guard · תאריך: 2026-12-01 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "As radar systems become primary targets in modern warfare, protecting these high-value assets is essential for maintaining situational awareness.",
+      "he": "ככל שמערכות מכ״ם הופכות למטרות מרכזיות בלוחמה מודרנית, הגנה על נכסים אסטרטגיים אלו חיונית לשמירה על תמונת מצב מבצעית."
+     },
+     "israel": {
+      "en": "Developed by IAI, this system leverages Israel's extensive experience in multi-layered air defense.",
+      "he": "המערכת פותחה על ידי תע״א וממנפת את הניסיון הישראלי העשיר בהגנה אווירית רב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/iai-unveils-radar-guard-new-protection-solution-for-radars"
+      }
+     ],
+     "geo": {
+      "lat": 32.08,
+      "lng": 34.78,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Radar Guard",
+       "name_he": "Radar Guard",
+       "manufacturer": "IAI",
+       "country": "Israel",
+       "category_en": "Radar Protection System",
+       "category_he": "מערכת הגנה למכ״ם",
+       "specs_en": "Multi-layered defense, sensor protection, electronic warfare mitigation.",
+       "specs_he": "הגנה רב-שכבתית, הגנה על חיישנים, מיתון לוחמה אלקטרונית."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "IAI Radar Guard unveiling.",
+     "photo_caption_he": "חשיפת מערכת Radar Guard של תע״א.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor German space defense budget approval.",
+     "Track further Arrow 4 test results.",
+     "Observe IAI Radar Guard international market adoption.",
+     "Watch for developments in space-based weapon testing."
+    ],
+    "he": [
+     "מעקב אחר אישור תקציב הגנת החלל הגרמני.",
+     "מעקב אחר תוצאות נוספות של ניסויי חץ 4.",
+     "מעקב אחר אימוץ מערכת Radar Guard של תע״א בשוק הבינלאומי.",
+     "מעקב אחר התפתחויות בניסויי נשק מבוסס חלל."
+    ]
+   },
+   "edition_key": "2026-12-03-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "IAI Radar Guard unveiling.",
+     "caption_he": "חשיפת מערכת Radar Guard של תע״א.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Conceptual illustration of a radar protection system",
+     "context_reason": "The image depicts a radar system protected by a multi-layered network, which directly illustrates the Radar Guard system described in the article.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-03-0700/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HYjw4QCasAAXbcp.jpg?name=orig",
+     "outlet": "KomissarWhipla",
+     "caption_en": "Geolocated test site at Palmachim.",
+     "caption_he": "אתר הניסוי שמוקם גיאוגרפית בפלמחים.",
+     "credit_en": "Photo: KomissarWhipla via X",
+     "credit_he": "תמונה: KomissarWhipla דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery and ground-level inset of the Arrow-4 test site at Palmachim Airbase",
+     "context_reason": "The image provides direct OSINT evidence supporting the article's claim by geolocating the test site using satellite imagery and matching it with ground-level footage.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-03-0700/A2.jpg"
+    }
+   }
+  },
   "2026-12-03-0600": {
    "date": "2026-12-03",
    "slot": "0600",
@@ -6266,6 +6431,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Aviation Intel",
        "u": "https://x.com/Aviation_Intel/status/2128268717247344871"
+      },
+      {
+       "t": "KomissarWhipla",
+       "u": "https://x.com/KomissarWhipla/status/2128344550703759683"
       }
      ],
      "geo": {
@@ -6296,14 +6465,15 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
       "2026-12-02-2000",
       "2026-12-03-0200",
       "2026-12-03-0300",
-      "2026-12-03-0500"
+      "2026-12-03-0500",
+      "2026-12-03-0700"
      ],
      "also": [
       {
