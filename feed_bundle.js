@@ -483,6 +483,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/lockheed-unveils-ground-launched-jassm-for-europe/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/jassm-ace-gl-lockheed-martin-stellt-kostenguenstige-und-vom-boden-aus-verschiessbare-variante-des-marschflugkoerpers-vor/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-takes-jassm-to-the-ground-offering-europe-a-himars-launched-cruise-missile-at-up-to-half-the-cost/"
       }
      ],
      "geo": {
@@ -512,7 +520,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Lockheed Martin Unveils Ground-Launched JASSM ACE for European Markets",
+        "he": "לוקהיד מרטין חושפת את טיל השיוט JASSM ACE בשיגור קרקעי עבור השוק האירופי"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-03-1300"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -1121,7 +1143,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -1163,6 +1185,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/poland-to-assemble-u-s-cruise-missiles-after-anduril-deal/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/polands-pgz-group-says-it-will-gain-long-range-missile-technology-under-barracuda-500-deal-with-anduril/"
       }
      ],
      "geo": {
@@ -1192,7 +1218,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Poland's PGZ Secures Long-Range Missile Technology via Anduril Barracuda-500 Deal",
+        "he": "קבוצת PGZ הפולנית מבטיחה את רכישתה של טכנולוגיית טילי שיוט ארוכי טווח באמצעות עסקת Barracuda-500 עם אנדוריל"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-03-1300"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -4262,6 +4302,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "EDR Magazine",
        "u": "https://www.edrmagazine.eu/elbit-systems-unveils-and-demonstrates-new-counter-uas-effectors-and-ammunition"
+      },
+      {
+       "t": "Elbit Systems Official",
+       "u": "https://x.com/ElbitSystemsLtd/status/2128431973601284343"
       }
      ],
      "geo": {
@@ -4291,7 +4335,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Elbit Systems Demonstrates Multi-Layered Counter-UAS Effectors in Southern Israel",
+        "he": "אלביט מערכות מדגימה אמצעי תקיפה (effectors) להגנה נגד כטב״מים בשכבות מרובות בדרום הארץ"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-1300"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -7521,7 +7579,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Saab Receives USD 491 Million Ukrainian Order for Giraffe 1X Radars",
+        "he": "סאב קיבלה הזמנה מאוקראינה למערכות מכ״ם Giraffe 1X בשווי 491 מיליון דולר"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-03-1300"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -8242,7 +8314,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1300"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Libya National Army Commissions Turkish-Built Patrol Vessels in Benghazi",
+        "he": "הצבא הלאומי של לוב (LNA) מכניס לשירות ספינות סיור מתוצרת טורקיה בבנגאזי"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-03-1300"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -23883,14 +23969,15 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-01-0900",
       "2026-12-01",
       "2026-12-01-2200",
       "2026-12-01-2300",
       "2026-12-02-1800",
-      "2026-12-03-0400"
+      "2026-12-03-0400",
+      "2026-12-03-1300"
      ],
      "also": [
       {
