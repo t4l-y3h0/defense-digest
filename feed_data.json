@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-0000",
+ "updated_at": "2026-12-04-0100",
  "dates": [
+  "2026-12-04-0100",
   "2026-12-04-0000",
   "2026-12-03-2300",
   "2026-12-03-2200",
@@ -352,6 +353,200 @@
   }
  ],
  "digests": {
+  "2026-12-04-0100": {
+   "date": "2026-12-04",
+   "slot": "0100",
+   "wstart": "2026-12-03T22:03:00Z",
+   "wend": "2026-12-03T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel confirms successful maiden flight test of the Arrow 4 interceptor.",
+      "US Air Force releases imagery of B-2 Spirit and F-35A joint operations.",
+      "NATO commanders emphasize multi-domain operations as a counter to Russian attrition tactics."
+     ],
+     "he": [
+      "ישראל מאשרת ניסוי טיסה מוצלח ראשון במיירט ה״חץ 4״.",
+      "חיל האוויר האמריקאי מפרסם תיעוד של פעילות משותפת למפציצי B-2 Spirit ומטוסי F-35A.",
+      "מפקדי נאט״ו מדגישים את חשיבות הפעילות הרב-זרועית כמענה לטקטיקות השחיקה הרוסיות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Aviation",
+     "typeHe": "תעופה אסטרטגית",
+     "h": {
+      "en": "B-2 Spirit and F-35A Conduct Joint Operations Over Gulf of America",
+      "he": "מפציצי B-2 Spirit ומטוסי F-35A בביצוע פעילות משותפת מעל מפרץ מקסיקו"
+     },
+     "s": {
+      "en": "The US Air Force has released imagery showing a B-2 Spirit stealth bomber flying in formation with F-35A Lightning II fighters. The exercise highlights the integration of strategic and tactical stealth assets.",
+      "he": "חיל האוויר האמריקאי פרסם תיעוד של מפציץ חמקן B-2 Spirit טס במבנה עם מטוסי קרב F-35A Lightning II. התרגיל מדגיש את השילוב בין נכסי חמקנות אסטרטגיים וטקטיים."
+     },
+     "what": {
+      "en": "The joint flight over the Gulf of America demonstrates the interoperability between the Air Force's premier long-range strike platform and its primary multi-role stealth fighter.",
+      "he": "הטיסה המשותפת מעל מפרץ מקסיקו מדגימה את יכולת הפעולה ההדדית בין פלטפורמת התקיפה ארוכת הטווח המובילה של חיל האוויר לבין מטוס הקרב החמקן הרב-משימתי העיקרי שלו."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "USAF",
+      "item": "Joint Training",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "buyer: USAF · item: Joint Training · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "רוכש/מפעיל: USAF · מערכת/פרויקט: Joint Training · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Integrating B-2s with F-35s allows for complex mission sets where the B-2 provides deep strike capability supported by the F-35's sensor fusion and air dominance.",
+      "he": "שילוב ה-B-2 עם ה-F-35 מאפשר ביצוע משימות מורכבות שבהן ה-B-2 מספק יכולת תקיפה לעומק בתמיכת היתוך החיישנים ועליונות האוויר של ה-F-35."
+     },
+     "israel": {
+      "en": "Israel operates the F-35I Adir, making the integration of stealth platforms a key focus for the IAF.",
+      "he": "ישראל מפעילה את ה-F-35I ״אדיר״, מה שהופך את שילוב פלטפורמות החמקנות למוקד מרכזי עבור חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/b-2-spirit-stealth-bomber-f-35a-fighters-fly-together-over-gulf-of-america/"
+      }
+     ],
+     "geo": {
+      "lat": 27.0,
+      "lng": -90.0,
+      "label_en": "Gulf of Mexico",
+      "label_he": "מפרץ מקסיקו"
+     },
+     "systems": [
+      {
+       "name_en": "B-2 Spirit",
+       "name_he": "B-2 Spirit",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Strategic Stealth Bomber",
+       "category_he": "מפציץ חמקן אסטרטגי",
+       "specs_en": "Long-range, heavy payload stealth bomber.",
+       "specs_he": "מפציץ חמקן לטווח ארוך בעל מטען ייעודי כבד."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/B-2-Spirit-stealth-bomber-F-35A-fighters-fly-together-over-Gulf-of-America-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: US Air Force via Defence Industry Europe",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך Defence Industry Europe",
+     "photo_caption_en": "B-2 Spirit and F-35A in formation.",
+     "photo_caption_he": "מבנה משותף של B-2 Spirit ו-F-35A.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany (none), UAE (none), Azerbaijan (none), Singapore (none), India (none), Morocco (none)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (ללא), איחוד האמירויות (ללא), אזרבייג'ן (ללא), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further flight test data for Arrow 4.",
+     "Track Russian drone strike patterns in Kyiv.",
+     "Observe integration of MH-60R/CG into US Coast Guard operations.",
+     "Watch for updates on NATO's multi-domain operational doctrine."
+    ],
+    "he": [
+     "מעקב אחר נתוני ניסויי טיסה נוספים של חץ 4.",
+     "מעקב אחר דפוסי תקיפות הכטב״מים הרוסיות בקייב.",
+     "מעקב אחר שילוב ה-MH-60R/CG בפעילות משמר החופים האמריקאי.",
+     "מעקב אחר עדכונים בדוקטרינה המבצעית הרב-זרועית של נאט״ו."
+    ]
+   },
+   "edition_key": "2026-12-04-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-03.34.00.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Arrow 4 development testing.",
+     "caption_he": "ניסויי פיתוח של מערכת ה״חץ 4״.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Arrow interceptor missile launch",
+     "context_reason": "The image depicts a missile launch consistent with the Arrow interceptor system described in the article.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-04-0100/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/B-2-Spirit-stealth-bomber-F-35A-fighters-fly-together-over-Gulf-of-America-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "B-2 Spirit and F-35A in formation.",
+     "caption_he": "מבנה משותף של B-2 Spirit ו-F-35A.",
+     "credit_en": "Photo: US Air Force via Defence Industry Europe",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "B-2 Spirit stealth bomber during aerial refueling",
+     "context_reason": "The image shows a B-2 Spirit bomber, which is the primary subject of the article, during a flight operation.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-04-0100/B1.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796325496-680.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Aftermath of drone strike in Kyiv.",
+     "caption_he": "זירת תקיפת כטב״ם בקייב.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aftermath of a missile or drone strike in Kyiv with burning vehicles",
+     "context_reason": "The image depicts the direct aftermath of an aerial attack in Kyiv, which is highly relevant to the story about intense drone strikes on the city.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-0100/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/mh-60r-cg-version-for-the-us-coast-guard-unveiled.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "MH-60R/CG Coast Guard variant.",
+     "caption_he": "גרסת משמר החופים של ה-MH-60R/CG.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Sikorsky MH-60R/CG helicopter in US Coast Guard livery",
+     "context_reason": "The image depicts the specific helicopter model mentioned in the headline and summary, featuring the US Coast Guard markings.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0100/D1.jpg"
+    }
+   }
+  },
   "2026-12-04-0000": {
    "date": "2026-12-04",
    "slot": "0000",
@@ -2804,6 +2999,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191455-injury-toll-from-russian-drone-attack-on-kyiv-rises-to-36-five-dead.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191526-un-mission-describes-latest-russian-attacks-on-kyiv-as-among-most-intense-since-2022.html"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796316923-795.jpg",
@@ -2833,6 +3032,20 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "Key specifications as reported in cited sources."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-0100"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russian Drone Strikes on Kyiv Intensify",
+        "he": "התקפות כטב״מים רוסיות על קייב מתגברות"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-04-0100"
       }
      ]
     },
@@ -17004,7 +17217,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 10,
+     "merged_count": 11,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
@@ -17014,7 +17227,8 @@
       "2026-12-03-0500",
       "2026-12-03-0700",
       "2026-12-03-0800",
-      "2026-12-03-1900"
+      "2026-12-03-1900",
+      "2026-12-04-0100"
      ],
      "also": [
       {
@@ -29702,6 +29916,10 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/"
       }
      ],
      "geo": {
@@ -29732,14 +29950,15 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
       "2026-12-01",
       "2026-12-01-2200",
       "2026-12-03-0000",
-      "2026-12-03-1800"
+      "2026-12-03-1800",
+      "2026-12-04-0100"
      ],
      "also": [
       {
