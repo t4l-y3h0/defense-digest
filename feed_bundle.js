@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1200",
+ "updated_at": "2026-12-03-1400",
  "dates": [
+  "2026-12-03-1400",
   "2026-12-03-1200",
   "2026-12-03-1130",
   "2026-12-03-1000",
@@ -340,6 +341,702 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-1400": {
+   "date": "2026-12-03",
+   "slot": "1400",
+   "wstart": "2026-12-03T11:03:00Z",
+   "wend": "2026-12-03T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli defense giants IAI and Rafael sign strategic industrial partnerships with Morocco's Al Nasr Industries.",
+      "Israel MoD's MANTAK directorate initiates a clean-sheet redesign of the 'Tank of the Future' core technologies.",
+      "China reveals a new heavy laser weapon system and a third operational KJ-600 AEW&C aircraft ahead of Zhuhai Airshow.",
+      "KNDS Germany announces a EUR 300 million expansion of its Munich production hub to meet rising land system demand."
+     ],
+     "he": [
+      "ענקיות הביטחון הישראליות, התעשייה האווירית (תע״א) ורפאל, חתמו על הסכמי שותפות תעשייתית-אסטרטגית עם חברת Al Nasr Industries ממרוקו.",
+      "מנהלת המרכבה והרק״ם (מנת״ק) במשרד הביטחון החלה בתכנון מן היסוד (Clean-sheet) של טכנולוגיות הליבה עבור ״טנק העתיד״.",
+      "סין חשפה מערכת נשק לייזר כבדה חדשה ומטוס בקרה והתרעה (AEW&C) מבצעי שלישי מדגם KJ-600 לקראת הסלון האווירי בג׳והאי.",
+      "חברת KNDS גרמניה הכריזה על הרחבת מרכז הייצור שלה במינכן בהשקעה של 300 מיליון אירו, במטרה לענות על הביקוש הגובר למערכות יבשתיות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Directed Energy Weapon",
+     "typeHe": "נשק אנרגיה מכוונת",
+     "h": {
+      "en": "New Chinese Heavy Laser Weapon Spotted Ahead of Zhuhai Airshow",
+      "he": "מערכת נשק לייזר כבדה חדשה נחשפה לקראת הסלון האווירי בג׳והאי"
+     },
+     "s": {
+      "en": "A previously unseen Chinese laser weapon system mounted on an 8x8 military truck has arrived at the Zhuhai Airshow grounds. The system's size suggests a high-power output designed for counter-UAS or missile defense.",
+      "he": "מערכת נשק לייזר סינית שטרם נחשפה, המותקנת על גבי משאית צבאית 8x8, הגיעה למתחם הסלון האווירי בג׳והאי. גודלה של המערכת מעיד על הספק גבוה המיועד להגנה נגד כטב״מים או ליירוט טילים."
+     },
+     "what": {
+      "en": "Satellite and ground imagery confirmed the arrival of a heavy 8-wheeled military vehicle covered by a dark tarp, revealing the distinct turret shape of a directed energy weapon. The system is expected to be officially unveiled during Airshow China, which opens on December 7.",
+      "he": "צילומי לוויין וקרקע אישרו את הגעתו של רכב צבאי כבד בתצורת 8x8 המכוסה בברזנט כהה, שדרכו ניכרת צורת הצריח המובהקת של מערכת נשק באנרגיה מכוונת. המערכת צפויה להיחשף רשמית במהלך תערוכת Airshow China, שתיפתח ב-7 בדצמבר."
+     },
+     "figs": {
+      "seller": "Chinese State Industry",
+      "buyer": "PLA",
+      "item": "Heavy Laser Weapon System",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Chinese State Industry · buyer: PLA · item: Heavy Laser Weapon System · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Chinese State Industry · רוכש/מפעיל: PLA · מערכת/פרויקט: Heavy Laser Weapon System · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The deployment of mobile, high-power laser systems highlights China's focus on cost-effective solutions to counter drone swarms and precision-guided munitions.",
+      "he": "פריסתן של מערכות לייזר ניידות בהספק גבוה מדגישה את המיקוד הסיני בפתרונות בעלות נמוכה (cost-effective) להתמודדות עם נחילי כטב״מים וחימוש מונחה מדויק."
+     },
+     "israel": {
+      "en": "Direct technological parallel to Israel's Iron Beam (Magen Or) system, indicating a global race for operational directed energy weapons.",
+      "he": "מקבילה טכנולוגית ישירה למערכת ״מגן אור״ הישראלית, המעידה על המרוץ העולמי להשגת נשק באנרגיה מכוונת בעל כשירות מבצעית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/possible-new-chinese-laser-weapon-arrives-at-zhuhai-airshow/"
+      }
+     ],
+     "geo": {
+      "lat": 22.006,
+      "lng": 113.484,
+      "label_en": "Zhuhai Airshow Center, China",
+      "label_he": "מרכז תערוכת ג׳והאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Mobile Laser Weapon System",
+       "name_he": "מערכת נשק לייזר ניידת",
+       "manufacturer": "Unknown (Chinese State)",
+       "country": "China",
+       "category_en": "Directed Energy Weapon",
+       "category_he": "נשק אנרגיה מכוונת",
+       "specs_en": "8x8 truck-mounted; high-power laser turret; optimized for C-UAS.",
+       "specs_he": "מותקנת על משאית 8x8; צריח לייזר בהספק גבוה; מותאמת להגנה מפני כטב״מים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3840.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: via Defence Blog",
+     "photo_credit_he": "תמונה: דרך Defence Blog",
+     "photo_caption_en": "The tarp-covered laser weapon system arriving at Zhuhai.",
+     "photo_caption_he": "מערכת נשק הלייזר המכוסה בברזנט עם הגעתה לתערוכת ג׳והאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "AEW&C",
+     "typeHe": "בקרה והתרעה",
+     "h": {
+      "en": "Third Operational KJ-600 AEW&C Aircraft Spotted in China",
+      "he": "מטוס בקרה והתרעה מוקדמת (AEW&C) שלישי מדגם KJ-600 נצפה בסין"
+     },
+     "s": {
+      "en": "A third operational KJ-600 Airborne Early Warning and Control (AEW&C) aircraft has been identified, joining the previously spotted units numbered 10 and 11. The KJ-600 is designed for carrier-based operations on China's newest aircraft carriers.",
+      "he": "מטוס בקרה והתרעה מוקדמת (AEW&C) שלישי מדגם KJ-600 זוהה בסין, והוא מצטרף לשני המטוסים הקודמים (מספרי זנב 10 ו-11) שנצפו בעבר. ה-KJ-600 תוכנן לפעול מסיפון נושאות המטוסים החדשות של סין."
+     },
+     "what": {
+      "en": "New imagery surfaced showing a KJ-600 aircraft with distinct markings, confirming at least three airframes are now in active testing or initial operational service. The aircraft features a large dorsal radar rotodome and is intended to provide long-range situational awareness for the PLA Navy's carrier strike groups.",
+      "he": "צילומים חדשים חשפו מטוס KJ-600 בעל סימונים מובחנים, המאשרים כי לפחות שלושה גופי מטוס נמצאים כעת בשלבי ניסוי פעילים או בכשירות מבצעית ראשונית (IOC). המטוס מצויד בראדום (Rotodome) גבי גדול ומיועד לספק תמונת מצב ארוכת טווח עבור קבוצות הקרב של נושאות המטוסים של הצי הסיני."
+     },
+     "figs": {
+      "seller": "Xian Aircraft Industrial Corporation",
+      "buyer": "PLA Navy",
+      "item": "KJ-600 AEW&C",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Xian Aircraft Industrial Corporation · buyer: PLA Navy · item: KJ-600 AEW&C · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Xian Aircraft Industrial Corporation · רוכש/מפעיל: PLA Navy · מערכת/פרויקט: KJ-600 AEW&C · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The KJ-600 is a critical enabler for China's blue-water navy ambitions, providing the carrier fleet with an organic AEW&C capability similar to the U.S. Navy's E-2D Hawkeye.",
+      "he": "ה-KJ-600 מהווה מכפיל כוח קריטי לשאיפות ה״צי במים כחולים״ של סין, כשהוא מעניק לצי נושאות המטוסים יכולת בקרה והתרעה (AEW&C) אורגנית הדומה לזו של ה-E-2D Hawkeye בשירות הצי האמריקאי."
+     },
+     "israel": {
+      "en": "Israel is a global leader in AEW&C technology (e.g., IAI's CAEW); the proliferation of such platforms in the Pacific shifts the regional balance of power.",
+      "he": "ישראל נחשבת למובילה עולמית בטכנולוגיית AEW&C (דוגמת מטוס ה-CAEW של התעשייה האווירית); תפוצתן של פלטפורמות כאלו במרחב האוקיינוס השקט משנה את מאזן הכוחות האזורי."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino (X)",
+       "u": "https://x.com/RupprechtDeino/status/2128450642326835670"
+      }
+     ],
+     "geo": {
+      "lat": 34.37,
+      "lng": 108.92,
+      "label_en": "Xian, China",
+      "label_he": "שיאן, סין"
+     },
+     "systems": [
+      {
+       "name_en": "KJ-600",
+       "name_he": "KJ-600",
+       "manufacturer": "Xian Aircraft",
+       "country": "China",
+       "category_en": "Carrier-based AEW&C",
+       "category_he": "מטוס בקרה והתרעה מנושא מטוסים",
+       "specs_en": "Twin-turboprop; dorsal AESA radar; carrier-capable (CATOBAR).",
+       "specs_he": "דו-מנועי טורבו-פרופ; מכ״ם AESA גבי; מותאם לנושאות מטוסים (CATOBAR)."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYnGjMVW4AAVbV4.jpg",
+     "photo_outlet": "RupprechtDeino (X)",
+     "photo_credit_en": "Photo: via RupprechtDeino",
+     "photo_credit_he": "תמונה: דרך RupprechtDeino",
+     "photo_caption_en": "The third identified KJ-600 airframe in China.",
+     "photo_caption_he": "גוף המטוס השלישי של ה-KJ-600 שזוהה בסין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Industrial Base",
+     "typeHe": "בסיס תעשייתי",
+     "h": {
+      "en": "KNDS Germany Invests EUR 300 Million in Munich Production Hub",
+      "he": "KNDS גרמניה תשקיע 300 מיליון אירו במרכז הייצור במינכן"
+     },
+     "s": {
+      "en": "KNDS Germany has announced a major EUR 300 million expansion and modernization of its Munich-Allach site. The investment will create state-of-the-art production and testing facilities for land systems by 2029.",
+      "he": "חברת KNDS גרמניה הכריזה על פרויקט הרחבה ומודרניזציה נרחב באתר החברה במינכן-אלאך, בהשקעה של 300 מיליון אירו. ההשקעה תשמש להקמת מתקני ייצור ובדיקה מתקדמים למערכות יבשה שיושלמו עד שנת 2029."
+     },
+     "what": {
+      "en": "The 165,000-square-meter site will be upgraded with modern assembly halls, testing facilities, and a new paint shop meeting the latest environmental standards. This expansion is driven by the high demand for Leopard 2 tanks and Boxer armored vehicles following the shift in European security policy.",
+      "he": "האתר, המשתרע על פני 165,000 מ״ר, ישודרג באמצעות אולמות הרכבה מודרניים, מתקני בדיקה ומצבעה חדשה העומדת בתקנים הסביבתיים המחמירים ביותר. ההרחבה נובעת מהביקוש הגבוה לטנקי לאופרד 2 ונגמ״שי בוקסר (Boxer), בעקבות השינויים במדיניות הביטחון האירופית."
+     },
+     "figs": {
+      "seller": "KNDS Germany",
+      "buyer": "Global Markets / Bundeswehr",
+      "item": "Facility Expansion",
+      "val": "EUR 300M",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: KNDS Germany · buyer: Global Markets / Bundeswehr · item: Facility Expansion · val: EUR 300M · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: KNDS Germany · רוכש/מפעיל: Global Markets / Bundeswehr · מערכת/פרויקט: Facility Expansion · היקף: EUR 300M · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The investment secures KNDS's position as a leading European land systems manufacturer and ensures the capacity to meet long-term procurement needs for NATO allies.",
+      "he": "ההשקעה מבצרת את מעמדה של KNDS כיצרנית מערכות יבשה אירופית מובילה, ומבטיחה את היכולת לעמוד בצרכי הרכש ארוכי הטווח של בעלות הברית בנאט״ו."
+     },
+     "israel": {
+      "en": "KNDS is a key partner in European defense; Israeli firms often provide subsystems (e.g., Rafael's Trophy) for KNDS platforms like the Leopard 2.",
+      "he": "KNDS היא שותפה מרכזית במערך הביטחון האירופי; חברות ישראליות מספקות לעיתים קרובות תתי-מערכות (כגון מערכת ״מעיל רוח״ של רפאל) עבור פלטפורמות של KNDS, דוגמת טנק הלאופרד 2."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/knds-deutschland-baut-seinen-muenchener-standort-fuer-300-millionen-euro-aus/"
+      }
+     ],
+     "geo": {
+      "lat": 48.19,
+      "lng": 11.47,
+      "label_en": "Munich-Allach, Germany",
+      "label_he": "מינכן-אלאך, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Leopard 2 / Boxer Production Lines",
+       "name_he": "קווי ייצור לאופרד 2 / בוקסר",
+       "manufacturer": "KNDS Germany",
+       "country": "Germany",
+       "category_en": "Land Systems Production",
+       "category_he": "ייצור מערכות יבשה",
+       "specs_en": "Modernized assembly and testing for heavy armored vehicles.",
+       "specs_he": "הרכבה ובדיקה מודרנית לרק״ם כבד."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/KNDS-Deutschland-baut-seinen-Muenchener-Standort-fuer-300-Millionen-Euro-aus.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: KNDS via Hartpunkt",
+     "photo_credit_he": "תמונה: KNDS דרך Hartpunkt",
+     "photo_caption_en": "KNDS production facility in Munich.",
+     "photo_caption_he": "מתקן הייצור של KNDS במינכן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "AI Infrastructure",
+     "typeHe": "תשתיות בינה מלאכותית",
+     "tier": "brief",
+     "h": {
+      "en": "Elbit Systems Implements Company-Wide AI Infrastructure Transformation",
+      "he": "אלביט מערכות מטמיעה מהפכת תשתיות בינה מלאכותית (AI) כלל-ארגונית"
+     },
+     "s": {
+      "en": "Elbit Systems EVP Haim Delmar detailed the company's two-year investment in AI infrastructure to integrate advanced algorithms across all defense playbooks.",
+      "he": "סמנכ״ל בכיר באלביט מערכות, חיים דלמר, פירט את השקעת החברה בשנתיים האחרונות בתשתיות בינה מלאכותית, במטרה להטמיע אלגוריתמים מתקדמים בכלל המערכים הביטחוניים."
+     },
+     "src": [
+      {
+       "t": "ElbitSystemsLtd (X)",
+       "u": "https://x.com/ElbitSystemsLtd/status/2128451696284062020"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 31.9187,
+      "lng": 35.0087,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1400__c4",
+       "name_en": "AI Infrastructure",
+       "name_he": "תשתיות בינה מלאכותית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "C6",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MM",
+     "countryHe": "מיאנמר",
+     "type": "Land Systems",
+     "typeHe": "מערכות יבשה",
+     "tier": "brief",
+     "h": {
+      "en": "Myanmar Receives First Batch of Russian T-90S Main Battle Tanks",
+      "he": "מיאנמר קיבלה משלוח ראשון של טנקי מערכה רוסיים מדגם T-90S"
+     },
+     "s": {
+      "en": "Footage from Russian state TV confirmed the delivery of T-90S tanks to the Myanmar Army, with local crews already undergoing training.",
+      "he": "תיעוד מהטלוויזיה הממשלתית ברוסיה אישר את מסירת טנקי ה-T-90S לצבא מיאנמר; צוותים מקומיים כבר החלו בהכשרה."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/myanmar-receives-t-90s-tanks-from-russia-foc/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/T-90S-1-696x392.jpg",
+     "photo_outlet": "Asian Military Review",
+     "geo": {
+      "lat": 55.7039,
+      "lng": 37.7908,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1400__c6",
+       "name_en": "Land Systems",
+       "name_he": "מערכות יבשה",
+       "manufacturer": "MM",
+       "country": "MM",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "C7",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C2 / NATO",
+     "typeHe": "פיקוד ושליטה / נאט״ו",
+     "tier": "brief",
+     "h": {
+      "en": "US Army and NATO Allies Develop 'Nation-to-Nation Kill Web' on Eastern Flank",
+      "he": "צבא ארה״ב ובעלות בריתו בנאט״ו מפתחים 'רשת קטל רב-לאומית' באגף המזרחי"
+     },
+     "s": {
+      "en": "Major General Christopher Norrie confirmed efforts to weave a unified data-driven kill web across NATO's eastern flank to accelerate targeting.",
+      "he": "האלוף כריסטופר נורי אישר כי נעשים מאמצים ליצירת רשת קטל מאוחדת מבוססת נתונים לאורך האגף המזרחי של נאט״ו, במטרה להאיץ את תהליכי סגירת מעגלי אש."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2274808682.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 39.0379,
+      "lng": -77.0012,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1400__c7",
+       "name_en": "C2 / NATO",
+       "name_he": "פיקוד ושליטה / נאט״ו",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "C8",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Cyber / Encryption",
+     "typeHe": "סייבר / הצפנה",
+     "tier": "brief",
+     "h": {
+      "en": "NSA Urges Immediate Shift to Post-Quantum Encryption",
+      "he": "ה-NSA קוראת למעבר מיידי להצפנה פוסט-קוונטית"
+     },
+     "s": {
+      "en": "The NSA has issued an urgent directive for National Security Systems to transition to post-quantum cryptographic standards to counter future AI-driven threats.",
+      "he": "ה-NSA פרסמה הנחיה דחופה למערכות ביטחון לאומי (NSS) לעבור לתקני הצפנה פוסט-קוונטיים, במטרה להתמודד עם איומים עתידיים מבוססי בינה מלאכותית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/09/GettyImages-1335905020-e1726063101640-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.8721,
+      "lng": -77.0651,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1400__c8",
+       "name_en": "Cyber / Encryption",
+       "name_he": "סייבר / הצפנה",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 6 briefly noted.",
+     "Country focus: Germany (KNDS expansion, Exoskeletons), Morocco (IAI/Rafael partnership), UAE (EDGE/Japan MoU), China (Laser, KJ-600).",
+     "Israeli Industry prioritized: IAI, Rafael, Elbit, and MoD/MANTAK updates included first."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 6 בקצרה.",
+     "מיקוד מדינות: גרמניה (הרחבת KNDS, שלדים חיצוניים), מרוקו (שותפות תע״א/רפאל), איחוד האמירויות (מזכר הבנות EDGE/יפן), סין (לייזר, KJ-600).",
+     "תעשיות ישראליות בעדיפות: עדכוני תע״א, רפאל, אלביט ומנת״ק/משהב״ט מופיעים ראשונים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Official unveiling of the new Chinese laser weapon at Airshow China (Dec 7).",
+     "Implementation of the Morocco-Israel industrial MoUs and first local production milestones.",
+     "NATO data standardization for the 'Nation-to-Nation Kill Web' on the eastern flank.",
+     "U.S. Navy response to the pilot and flight officer retention crisis."
+    ],
+    "he": [
+     "חשיפה רשמית של נשק הלייזר הסיני החדש בתערוכת ג׳והאי (7 בדצמבר).",
+     "יישום מזכרי ההבנות התעשייתיים בין מרוקו לישראל ואבני דרך ראשונות לייצור מקומי.",
+     "סטנדרטיזציה של נתונים בנאט״ו עבור ״רשת הקטל הלאומית״ באגף המזרחי.",
+     "תגובת הצי האמריקאי למשבר שימור הטייסים וקציני הטיסה."
+    ]
+   },
+   "edition_key": "2026-12-03-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/IAI_Marrakech-e1796230673488-1024x565.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "IAI representatives at a defense exhibition in Morocco.",
+     "caption_he": "נציגי התעשייה האווירית (תע״א) בתערוכה ביטחונית במרוקו.",
+     "credit_en": "Photo: IAI via Breaking Defense",
+     "credit_he": "תמונה: תע״א דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "israeli defense giants announce partnerships with morocco’s al nasr industries",
+     "context_reason": "Article photo matched keywords: israel, nasr, iai, partnerships",
+     "dimensions": "1024x565",
+     "local_src": "img/2026-12-03-1400/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Israel-Eithan-plus-unmanned_001.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Israeli armored vehicle concepts discussed at DefenseTech Week.",
+     "caption_he": "תפיסות (Concepts) לרק״ם ישראלי שנדונו בשבוע DefenseTech.",
+     "credit_en": "Photo: Israel MoD via EDR Magazine",
+     "credit_he": "תמונה: משרד הביטחון דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Israeli armored vehicle with unmanned aerial systems",
+     "context_reason": "The image depicts an Israeli armored platform integrated with unmanned systems, which aligns with the context of MANTAK's development of future armored technologies.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-03-1400/C2.jpg"
+    },
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3840.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The tarp-covered laser weapon system arriving at Zhuhai.",
+     "caption_he": "מערכת נשק הלייזר המכוסה בברזנט עם הגעתה לתערוכת ג׳והאי.",
+     "credit_en": "Photo: via Defence Blog",
+     "credit_he": "תמונה: דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "possible new chinese laser weapon arrives at zhuhai airshow",
+     "context_reason": "Article photo matched keywords: laser, zhuhai, chinese, airshow",
+     "dimensions": "1400x889",
+     "local_src": "img/2026-12-03-1400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYnGjMVW4AAVbV4.jpg",
+     "outlet": "RupprechtDeino (X)",
+     "caption_en": "The third identified KJ-600 airframe in China.",
+     "caption_he": "גוף המטוס השלישי של ה-KJ-600 שזוהה בסין.",
+     "credit_en": "Photo: via RupprechtDeino",
+     "credit_he": "תמונה: דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Three KJ-600 AEW&C aircraft parked on an airfield",
+     "context_reason": "The image clearly shows three KJ-600 aircraft, which directly corresponds to the story about the identification of a third operational unit.",
+     "dimensions": "1200x617",
+     "local_src": "img/2026-12-03-1400/B1.jpg"
+    },
+    "C3": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/KNDS-Deutschland-baut-seinen-Muenchener-Standort-fuer-300-Millionen-Euro-aus.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "KNDS production facility in Munich.",
+     "caption_he": "מתקן הייצור של KNDS במינכן.",
+     "credit_en": "Photo: KNDS via Hartpunkt",
+     "credit_he": "תמונה: KNDS דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "knds deutschland baut seinen münchener standort für 300 millionen euro aus",
+     "context_reason": "Article photo matched keywords: knds, 300, and, land",
+     "dimensions": "990x591",
+     "local_src": "img/2026-12-03-1400/C3.jpg"
+    },
+    "C6": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/T-90S-1-696x392.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Newly delivered, green-painted T-90S tanks from Russia are seen in the hands of the Myanmar Army. (Zvezda screengrab)",
+     "caption_he": "מיאנמר קיבלה משלוח ראשון של טנקי מערכה רוסיים מדגם T-90S",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "t-90s",
+     "context_reason": "Article photo matched keywords: tanks, army, myanmar, t-90s",
+     "dimensions": "696x392",
+     "local_src": "img/2026-12-03-1400/C6.jpg"
+    },
+    "C7": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2274808682.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "Soldiers of the U.S. Army 2nd Cavalry Regiment Stryker Brigade prepare to head out with their vehicles as they participate in the Amber Shock 26 portion of the Saber Strike 26 NATO military exercises on May 6, 2026, near Bemowo Piskie, Pola",
+     "caption_he": "צבא ארה״ב ובעלות בריתו בנאט״ו מפתחים 'רשת קטל רב-לאומית' באגף המזרחי",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "soldiers of the u.s. army 2nd cavalry regiment stryker brigade prepare to head out with their vehicles as they participate in the amber shock 26 portion of the saber strike 26 nato military exercises on may 6, 2026, near bemowo piskie, pola",
+     "context_reason": "Article photo matched keywords: army, nato",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-03-1400/C7.jpg"
+    },
+    "B2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/EDGE-Group-and-Tokai-Tokyo-Financial-Holdings-Agree-to-Explore-Advanced-Technology-Cooperation-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "UAE's EDGE Group and Japan's Tokai Tokyo Sign Tech Cooperation MoU",
+     "caption_he": "קבוצת EDGE מאיחוד האמירויות ו-Tokai Tokyo היפנית חתמו על מזכר הבנות (MoU) לשיתוף פעולה טכנולוגי",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Representatives from EDGE Group and Tokai Tokyo Financial Holdings shaking hands at a signing ceremony",
+     "context_reason": "The image shows the official signing ceremony between the two parties mentioned in the headline, which is highly relevant to the story.",
+     "dimensions": "1600x1028",
+     "local_src": "img/2026-12-03-1400/B2.jpg"
+    },
+    "C8": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/09/GettyImages-1335905020-e1726063101640-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
+     "caption_he": "ה-NSA קוראת למעבר מיידי להצפנה פוסט-קוונטית",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Digital illustration of a quantum computing processor or data encryption concept",
+     "context_reason": "The image is a standard conceptual representation of quantum computing and advanced encryption technology, which directly aligns with the article's focus on post-quantum cryptographic standards.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-03-1400/C8.jpg"
+    }
+   }
+  },
   "2026-12-03-1200": {
    "date": "2026-12-03",
    "slot": "1200",
@@ -3095,6 +3792,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "EDR Magazine",
        "u": "https://www.edrmagazine.eu/%e2%96%ba-edge-group-and-tokai-tokyo-financial-holdings-agree-to-explore-advanced-technology-cooperation"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/edge-group-and-tokai-tokyo-financial-holdings-agree-to-explore-advanced-technology-cooperation/"
       }
      ],
      "geo": {
@@ -3124,7 +3825,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1400"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UAE's EDGE Group and Japan's Tokai Tokyo Sign Tech Cooperation MoU",
+        "he": "קבוצת EDGE מאיחוד האמירויות ו-Tokai Tokyo היפנית חתמו על מזכר הבנות (MoU) לשיתוף פעולה טכנולוגי"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-03-1400"
+      }
+     ]
     },
     {
      "id": "D2",
@@ -3312,6 +4027,21 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image shows Indian Navy personnel and officials at a shipyard ceremony for a new vessel, which directly corresponds to the story about the delivery of new ASW Shallow Water Craft.",
      "dimensions": "696x464",
      "local_src": "img/2026-12-03-0100/D2.jpg"
+    },
+    "B3": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/EDGE-Group-and-Tokai-Tokyo-Financial-Holdings-Agree-to-Explore-Advanced-Technology-Cooperation-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "UAE's EDGE Group and Japan's Tokai Tokyo Sign Tech Cooperation MoU",
+     "caption_he": "קבוצת EDGE מאיחוד האמירויות ו-Tokai Tokyo היפנית חתמו על מזכר הבנות (MoU) לשיתוף פעולה טכנולוגי",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Representatives from EDGE Group and Tokai Tokyo Financial Holdings shaking hands at a signing ceremony",
+     "context_reason": "The image shows the official signing ceremony between the two parties mentioned in the headline, which is highly relevant to the story.",
+     "dimensions": "1600x1028",
+     "local_src": "img/2026-12-03-1400/B2.jpg"
     }
    }
   },
@@ -4627,7 +5357,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1400"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Israeli Defense Giants Partner with Morocco's Al Nasr Industries",
+        "he": "ענקיות הביטחון הישראליות בשותפות אסטרטגית עם Al Nasr Industries המרוקאית"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-03-1400"
+      }
+     ]
     },
     {
      "id": "D2",
@@ -6247,9 +6991,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-02-2200"
+      "2026-12-02-2200",
+      "2026-12-03-1400"
      ],
      "also": [
       {
@@ -6259,6 +7004,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-02-2200"
+      },
+      {
+       "h": {
+        "en": "Israel MoD's MANTAK Begins Redesign of 'Tank of the Future'",
+        "he": "מנת״ק במשרד הביטחון החלה בתכנון מחדש של ״טנק העתיד״"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-1400"
       }
      ]
     },
@@ -12390,13 +13143,14 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "יצרן/ספק: Aselsan / ASMAR · מערכת/פרויקט: KAUX USV · תאריך: 2026-12-01 · דיווח: 2026-12-01"
       }
      ],
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-01-2000",
       "2026-12-01-evening",
       "2026-12-02-1800",
       "2026-12-02-2000",
-      "2026-12-03-0200"
+      "2026-12-03-0200",
+      "2026-12-03-1400"
      ],
      "also": [
       {
