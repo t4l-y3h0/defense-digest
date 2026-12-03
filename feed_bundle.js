@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-2300",
+ "updated_at": "2026-12-04-0000",
  "dates": [
+  "2026-12-04-0000",
   "2026-12-03-2300",
   "2026-12-03-2200",
   "2026-12-03-2100",
@@ -351,6 +352,247 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-0000": {
+   "date": "2026-12-04",
+   "slot": "0000",
+   "wstart": "2026-12-03T21:03:00Z",
+   "wend": "2026-12-03T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "US general confirms readiness to deploy 500-troop peacekeeping force to southern Gaza within 60 days.",
+      "PT PAL Indonesia successfully conducts first open-water torpedo test from KSOT autonomous submarine.",
+      "US Army CTO calls for urgent industry collaboration to enhance modeling and simulation interoperability."
+     ],
+     "he": [
+      "גנרל אמריקאי מאשר מוכנות לפריסת כוח שמירת שלום של 500 חיילים לדרום רצועת עזה בתוך 60 יום.",
+      "חברת PT PAL האינדונזית ביצעה בהצלחה ניסוי טורפדו ראשון במים פתוחים מצוללת אוטונומית מסוג KSOT.",
+      "הקצין הטכנולוגי הראשי (CTO) של צבא ארה״ב קורא לשיתוף פעולה תעשייתי דחוף לשיפור יכולות המידול והסימולציה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ID",
+     "countryHe": "אינדונזיה",
+     "type": "Autonomous Submarine",
+     "typeHe": "צוללת אוטונומית",
+     "h": {
+      "en": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Autonomous Submarine",
+      "he": "אינדונזיה ביצעה ניסוי טורפדו ראשון במים פתוחים מצוללת אוטונומית מסוג KSOT"
+     },
+     "s": {
+      "en": "PT PAL Indonesia successfully launched a torpedo from its KSOT autonomous submarine off the coast of East Java. The test was supported by the LPD KRI Makassar.",
+      "he": "חברת PT PAL האינדונזית שיגרה בהצלחה טורפדו מצוללת אוטונומית מסוג KSOT מול חופי מזרח ג'אווה. הניסוי נתמך על ידי ספינת הנחיתה KRI Makassar."
+     },
+     "what": {
+      "en": "The Indonesian state-owned shipbuilder PT PAL conducted the first open-water torpedo firing test from its KSOT (Kapal Selam Otonom) platform. The exercise, conducted near East Java, utilized the LPD KRI Makassar as a support and command vessel to validate the autonomous system's combat capabilities.",
+      "he": "יצרנית הספינות הממשלתית האינדונזית PT PAL ביצעה את ניסוי שיגור הטורפדו הראשון במים פתוחים מפלטפורמת ה-KSOT (צוללת אוטונומית). התרגיל, שנערך ליד מזרח ג'אווה, השתמש בספינת הנחיתה KRI Makassar ככלי תמיכה ופיקוד כדי לאמת את היכולות המבצעיות של המערכת האוטונומית."
+     },
+     "figs": {
+      "seller": "PT PAL",
+      "buyer": "Indonesian Navy",
+      "item": "KSOT Autonomous Submarine",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: PT PAL · buyer: Indonesian Navy · item: KSOT Autonomous Submarine · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: PT PAL · רוכש/מפעיל: Indonesian Navy · מערכת/פרויקט: KSOT Autonomous Submarine · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This milestone marks a significant advancement in Indonesia's indigenous naval autonomous capabilities, reducing risk to human crews in high-threat environments.",
+      "he": "אבן דרך זו מסמנת התקדמות משמעותית ביכולות הימיות האוטונומיות של אינדונזיה, ומפחיתה סיכונים לצוותים אנושיים בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "No direct Israeli connection reported in this specific test.",
+      "he": "לא דווח על קשר ישראלי ישיר לניסוי זה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/"
+      }
+     ],
+     "geo": {
+      "lat": -7.25,
+      "lng": 112.75,
+      "label_en": "East Java, Indonesia",
+      "label_he": "מזרח ג'אווה, אינדונזיה"
+     },
+     "systems": [
+      {
+       "name_en": "KSOT",
+       "name_he": "KSOT",
+       "manufacturer": "PT PAL",
+       "country": "Indonesia",
+       "category_en": "Autonomous Underwater Vehicle",
+       "category_he": "כלי שיט תת-ימי אוטונומי",
+       "specs_en": "Autonomous torpedo launch capability; modular design.",
+       "specs_he": "יכולת שיגור טורפדו אוטונומית; תכנון מודולרי."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/KSOT-in-KRI-Makassars-well-deck.-TNI-AL-picture.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "KSOT autonomous submarine during testing.",
+     "photo_caption_he": "צוללת אוטונומית מסוג KSOT במהלך הניסוי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Peacekeeping",
+     "typeHe": "שמירת שלום",
+     "h": {
+      "en": "US General Confirms Readiness for 500-Troop Peacekeeping Deployment to Southern Gaza",
+      "he": "גנרל אמריקאי מאשר מוכנות לפריסת כוח שמירת שלום של 500 חיילים לדרום רצועת עזה"
+     },
+     "s": {
+      "en": "A US general announced that a multinational peacekeeping force is prepared to deploy up to 500 troops to areas controlled by the Israeli military within 60 days.",
+      "he": "גנרל אמריקאי הודיע כי כוח שמירת שלום רב-לאומי ערוך לפריסת עד 500 חיילים לאזורים שבשליטת צה״ל בתוך 60 יום."
+     },
+     "what": {
+      "en": "During a recent briefing, a US military official confirmed that planning for a 500-person multinational peacekeeping force is nearing completion. The force is intended to operate in southern Gaza, with deployment timelines set for the next two months, pending final coordination with Israeli authorities.",
+      "he": "במהלך תדרוך שנערך לאחרונה, אישר גורם צבאי אמריקאי כי התכנון לכוח שמירת שלום רב-לאומי של 500 איש מתקרב לסיומו. הכוח מיועד לפעול בדרום רצועת עזה, כאשר לוחות הזמנים לפריסה נקבעו לחודשיים הקרובים, בכפוף לתיאום סופי עם הרשויות בישראל."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Multinational Peacekeeping Force",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "item: Multinational Peacekeeping Force · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "מערכת/פרויקט: Multinational Peacekeeping Force · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The deployment represents a critical shift in the stabilization strategy for post-conflict Gaza, involving direct coordination between US-led forces and the IDF.",
+      "he": "הפריסה מייצגת שינוי קריטי באסטרטגיית הייצוב של עזה ביום שאחרי המלחמה, הכוללת תיאום ישיר בין כוחות בהובלת ארה״ב לבין צה״ל."
+     },
+     "israel": {
+      "en": "The force will operate in areas currently under Israeli military control.",
+      "he": "הכוח יפעל באזורים הנמצאים כיום בשליטה צבאית ישראלית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/"
+      }
+     ],
+     "geo": {
+      "lat": 31.25,
+      "lng": 34.25,
+      "label_en": "Southern Gaza",
+      "label_he": "דרום רצועת עזה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-0000__a2",
+       "name_en": "Multinational Peacekeeping Force",
+       "name_he": "Multinational Peacekeeping Force (שמירת שלום)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Multinational Peacekeeping Force · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+       "specs_he": "מערכת/פרויקט: Multinational Peacekeeping Force · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/ISF-Thumb.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "US general discussing peacekeeping deployment.",
+     "photo_caption_he": "גנרל אמריקאי דן בפריסת כוח שמירת השלום.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring progress of the 500-troop peacekeeping deployment to Gaza.",
+     "Tracking further developments in Indonesian autonomous naval systems.",
+     "Observing US Army efforts to improve modeling and simulation interoperability.",
+     "Watching for updates on the Turkish F-35 comeback bid."
+    ],
+    "he": [
+     "מעקב אחר התקדמות פריסת כוח שמירת השלום של 500 החיילים לעזה.",
+     "מעקב אחר התפתחויות נוספות במערכות ימיות אוטונומיות אינדונזיות.",
+     "מעקב אחר מאמצי צבא ארה״ב לשיפור יכולות הדמיה וסימולציה.",
+     "מעקב אחר עדכונים בנוגע לניסיון של טורקיה לחזור לתוכנית ה-F-35."
+    ]
+   },
+   "edition_key": "2026-12-04-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/KSOT-in-KRI-Makassars-well-deck.-TNI-AL-picture.jpg",
+     "outlet": "Naval News",
+     "caption_en": "KSOT autonomous submarine during testing.",
+     "caption_he": "צוללת אוטונומית מסוג KSOT במהלך הניסוי.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "KSOT autonomous submarine alongside KRI Makassar",
+     "context_reason": "The image directly depicts the KSOT autonomous submarine mentioned in the headline, positioned alongside the KRI Makassar, which matches the story context perfectly.",
+     "dimensions": "1350x1080",
+     "local_src": "img/2026-12-04-0000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/ISF-Thumb.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US general discussing peacekeeping deployment.",
+     "caption_he": "גנרל אמריקאי דן בפריסת כוח שמירת השלום.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US military official speaking at a podium in front of multinational flags and an International Stabilization Force emblem",
+     "context_reason": "The image depicts a military official at a press event with relevant flags and an organizational emblem, directly illustrating the context of a multinational peacekeeping deployment.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0000/A2.jpg"
+    }
+   }
+  },
   "2026-12-03-2300": {
    "date": "2026-12-03",
    "slot": "2300",
