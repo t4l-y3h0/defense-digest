@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1800",
+ "updated_at": "2026-12-03-1900",
  "dates": [
+  "2026-12-03-1900",
   "2026-12-03-1800",
   "2026-12-03-1700",
   "2026-12-03",
@@ -346,6 +347,371 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-03-1900": {
+   "date": "2026-12-03",
+   "slot": "1900",
+   "wstart": "2026-12-03T16:03:00Z",
+   "wend": "2026-12-03T17:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Conducts Successful Maiden Flight Test of Arrow 4 Interceptor",
+      "Germany Plans EUR 6.7 Billion Military Space Package with Offensive Capabilities",
+      "US Air Force Cloud One Breach Underscores Zero Trust Implementation Risks",
+      "China Showcases CH-7 Stealth Flying Wing Drone at Zhuhai Airshow"
+     ],
+     "he": [
+      "ישראל ביצעה ניסוי טיסה ראשון ומוצלח במיירט ה״חץ 4״",
+      "גרמניה מתכננת חבילת חלל צבאית בשווי 6.7 מיליארד אירו הכוללת יכולות התקפיות",
+      "פריצה לענן Cloud One של חיל האוויר האמריקאי מדגישה סיכונים ביישומי Zero Trust",
+      "סין מציגה את כטב״ם החמקן CH-7 בתצורת כנף מעופפת בתערוכת ג׳וחאי"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Space Warfare",
+     "typeHe": "לוחמת חלל",
+     "h": {
+      "en": "Germany Plans EUR 6.7 Billion Military Space Package with Offensive Capabilities",
+      "he": "גרמניה מתכננת חבילת חלל צבאית בשווי 6.7 מיליארד אירו הכוללת יכולות התקפיות"
+     },
+     "s": {
+      "en": "The German government is set to launch a massive investment in military space projects before the end of 2026. The package includes defensive satellite protection and, for the first time, offensive space capabilities.",
+      "he": "ממשלת גרמניה צפויה להשיק השקעה מאסיבית בפרויקטים של חלל צבאי לפני סוף 2026. החבילה כוללת הגנה על לוויינים ולראשונה, יכולות חלל התקפיות."
+     },
+     "what": {
+      "en": "The funding will support the German Aerospace Center (DLR) and industry partners in developing technologies for satellite resilience and counter-space operations. This shift marks a significant departure from Germany's traditionally defensive-only space posture, responding to increased threats from Russia and China.",
+      "he": "המימון יתמוך במרכז הגרמני לחקר החלל (DLR) ובשותפים בתעשייה בפיתוח טכנולוגיות לעמידות לוויינים ומבצעי נגד בחלל. שינוי זה מסמן התרחקות משמעותית מהעמדה הגרמנית המסורתית של הגנה בלבד בחלל, בתגובה לאיומים גוברים מצד רוסיה וסין."
+     },
+     "figs": {
+      "seller": "German Industry / DLR",
+      "buyer": "Bundeswehr",
+      "item": "Military Space Package",
+      "val": "EUR 6.7B",
+      "deal_date": "2026-12-31",
+      "rep_date": "2026-12-03",
+      "en": "seller: German Industry / DLR · buyer: Bundeswehr · item: Military Space Package · val: EUR 6.7B · deal_date: 2026-12-31 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: German Industry / DLR · רוכש/מפעיל: Bundeswehr · מערכת/פרויקט: Military Space Package · היקף: EUR 6.7B · תאריך: 2026-12-31 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Germany is aligning with NATO's recognition of space as a dynamic operational domain, seeking to deter adversaries from targeting critical orbital infrastructure.",
+      "he": "גרמניה מתיישרת עם ההכרה של נאט״ו בחלל כזירת מבצעים דינמית, ושואפת להרתיע יריבים מפגיעה בתשתיות מסלוליות קריטיות."
+     },
+     "israel": {
+      "en": "Germany's increased space budget may open opportunities for Israeli space tech firms (IAI, Rafael) already partnered with German defense entities.",
+      "he": "תקציב החלל המוגדל של גרמניה עשוי לפתוח הזדמנויות לחברות טכנולוגיית חלל ישראליות (תע״א, רפאל) שכבר משתפות פעולה עם גופים ביטחוניים גרמניים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/verteidigungsministerium-plant-weltraumpaket-mit-offensivfaehigkeiten/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Offensive Space Capabilities",
+       "name_he": "יכולות חלל התקפיות",
+       "manufacturer": "Various German Defense Contractors",
+       "country": "Germany",
+       "category_en": "Counter-Space Systems",
+       "category_he": "מערכות נגד-חלל",
+       "specs_en": "Classified; likely includes electronic warfare and kinetic/non-kinetic satellite interference.",
+       "specs_he": "מסווג; ככל הנראה כולל לוחמה אלקטרונית והפרעה ללוויינים באמצעים קינטיים ולא-קינטיים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/Weltraumoperationen_Bild_KI-Generiert.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Bundeswehr via Hartpunkt",
+     "photo_credit_he": "תמונה: בונדסוור דרך Hartpunkt",
+     "photo_caption_en": "The German military is expanding its footprint in the space domain.",
+     "photo_caption_he": "הצבא הגרמני מרחיב את נוכחותו בתחום החלל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Cybersecurity",
+     "typeHe": "אבטחת סייבר",
+     "h": {
+      "en": "US Air Force Cloud One Breach Underscores Zero Trust Implementation Risks",
+      "he": "פריצה לענן Cloud One של חיל האוויר האמריקאי מדגישה סיכונים ביישומי Zero Trust"
+     },
+     "s": {
+      "en": "A reported data breach of the U.S. Air Force's enterprise cloud platform, Cloud One, has raised alarms about the effectiveness of current cybersecurity measures. Experts suggest that zero trust is a moving target rather than a final state.",
+      "he": "דיווח על פריצת נתונים בפלטפורמת הענן הארגונית של חיל האוויר האמריקאי, Cloud One, עורר דאגה לגבי יעילות אמצעי אבטחת הסייבר הנוכחיים. מומחים טוענים כי ״אפס אמון״ (Zero Trust) הוא יעד משתנה ולא מצב סופי."
+     },
+     "what": {
+      "en": "The breach targeted sensitive data hosted on the platform, which is used for mission-critical applications. The incident occurred as the Department of Defense pushes toward a 2027 deadline for full zero trust implementation across all services. The breach highlights that even advanced cloud environments remain vulnerable to sophisticated persistent threats.",
+      "he": "הפריצה כוונה לנתונים רגישים המאוחסנים בפלטפורמה, המשמשת ליישומים קריטיים למשימה. האירוע התרחש בזמן שמשרד ההגנה דוחף לעמידה ביעד של שנת 2027 ליישום מלא של ״אפס אמון״ בכל הזרועות. הפריצה מדגישה שגם סביבות ענן מתקדמות נותרות פגיעות לאיומים מתמידים ומתוחכמים."
+     },
+     "figs": {
+      "seller": "SAIC / Industry",
+      "buyer": "US Air Force",
+      "item": "Cloud One Platform Security",
+      "val": "USD 700M",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: SAIC / Industry · buyer: US Air Force · item: Cloud One Platform Security · val: USD 700M · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: SAIC / Industry · רוכש/מפעיל: US Air Force · מערכת/פרויקט: Cloud One Platform Security · היקף: USD 700M · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This breach may force a re-evaluation of cloud security architectures and accelerate the adoption of more rigorous identity and access management protocols.",
+      "he": "פריצה זו עשויה לאלץ הערכה מחדש של ארכיטקטורות אבטחת ענן ולהאיץ את האימוץ של פרוטוקולי ניהול זהויות וגישה מחמירים יותר."
+     },
+     "israel": {
+      "en": "Israeli cybersecurity firms specializing in cloud protection and zero trust (e.g., Check Point, Wiz) are likely to see increased demand from US defense agencies.",
+      "he": "חברות סייבר ישראליות המתמחות בהגנת ענן ו-Zero Trust (כגון Check Point או Wiz) צפויות לראות ביקוש גובר מצד סוכנויות ביטחון אמריקאיות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "The Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Cloud One",
+       "name_he": "קלאוד וואן",
+       "manufacturer": "SAIC / Various",
+       "country": "USA",
+       "category_en": "Enterprise Cloud Platform",
+       "category_he": "פלטפורמת ענן ארגונית",
+       "specs_en": "Multi-cloud environment (AWS/Azure); hosts over 100 mission applications; zero trust architecture.",
+       "specs_he": "סביבת ריבוי-עננים (AWS/Azure); מארחת מעל 100 יישומי משימה; ארכיטקטורת ״אפס אמון״."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9865559.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "The US Air Force is racing to secure its cloud infrastructure against persistent cyber threats.",
+     "photo_caption_he": "חיל האוויר האמריקאי במרוץ לאבטחת תשתית הענן שלו מפני איומי סייבר מתמידים.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Artillery",
+     "typeHe": "ארטילריה",
+     "h": {
+      "en": "Hanwha Aerospace Signs Artillery Test Cooperation Deal with Norway's Nammo",
+      "he": "הנווה אירוספייס חתמה על הסכם שיתוף פעולה לבחינת ארטילריה עם נאמו הנורווגית"
+     },
+     "s": {
+      "en": "South Korea's Hanwha Aerospace will assist in upgrading Nammo's artillery test center in Norway under a new industrial cooperation agreement. The project is scheduled for completion by 2028.",
+      "he": "חברת הנווה אירוספייס (Hanwha Aerospace) מדרום קוריאה תסייע בשדרוג מרכז ניסויי הארטילריה של נאמו (Nammo) בנורווגיה במסגרת הסכם שיתוף פעולה תעשייתי חדש. הפרויקט אמור להסתיים עד שנת 2028."
+     },
+     "what": {
+      "en": "The agreement focuses on enhancing testing capabilities for long-range artillery and advanced munitions. This partnership strengthens the ties between South Korean defense manufacturing and European ammunition specialists, facilitating the integration of Hanwha's K9 Thunder systems with European-standard munitions.",
+      "he": "ההסכם מתמקד בשיפור יכולות הניסוי עבור ארטילריה ארוכת טווח וחימוש מתקדם. שותפות זו מהדקת את הקשרים בין התעשייה הביטחונית הדרום-קוריאנית למומחי תחמושת אירופיים, ומקלה על שילוב מערכות ה-K9 Thunder של האנווה (Hanwha) עם תחמושת בתקן אירופי."
+     },
+     "figs": {
+      "seller": "Hanwha Aerospace",
+      "buyer": "Nammo",
+      "item": "Artillery Test Center Upgrade",
+      "val": "Unknown",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-03",
+      "en": "seller: Hanwha Aerospace · buyer: Nammo · item: Artillery Test Center Upgrade · val: Unknown · deal_date: 2026-12-01 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Hanwha Aerospace · רוכש/מפעיל: Nammo · מערכת/פרויקט: Artillery Test Center Upgrade · היקף: Unknown · תאריך: 2026-12-01 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This deal highlights South Korea's expanding footprint in the European defense market and the growing need for standardized, high-capacity artillery testing facilities in NATO countries.",
+      "he": "העסקה מדגישה את דריסת הרגל המתרחבת של דרום קוריאה בשוק הביטחון האירופי ואת הצורך הגובר במתקני ניסוי ארטילריים סטנדרטיים ובעלי קיבולת גבוהה במדינות נאט״ו."
+     },
+     "israel": {
+      "en": "Elbit Systems, a competitor in the global artillery market (ATMOS/SIGMA), monitors such partnerships as they influence procurement trends in Europe.",
+      "he": "אלביט מערכות, מתחרה בולטת בשוק הארטילריה העולמי (עם מערכות ה-ATMOS וה-SIGMA), עוקבת אחר שותפויות אלו בשל השפעתן על מגמות הרכש באירופה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/"
+      }
+     ],
+     "geo": {
+      "lat": 60.63,
+      "lng": 10.61,
+      "label_en": "Raufoss, Norway",
+      "label_he": "ראופוס, נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "K9 Thunder Support",
+       "name_he": "תמיכה ב-K9 Thunder",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "South Korea",
+       "category_en": "Artillery Systems",
+       "category_he": "מערכות ארטילריה",
+       "specs_en": "155mm/52-caliber; integration with Nammo long-range shells.",
+       "specs_he": "155 מ״מ/52 קליבר; שילוב עם פגזים ארוכי טווח של נאמו."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3856.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Hanwha Aerospace via Defence Blog",
+     "photo_credit_he": "תמונה: הנווה אירוספייס דרך Defence Blog",
+     "photo_caption_en": "Representatives from Hanwha and Nammo signing the cooperation agreement.",
+     "photo_caption_he": "נציגי האנווה (Hanwha) ונאמו (Nammo) במעמד החתימה על הסכם שיתוף הפעולה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-03-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/Weltraumoperationen_Bild_KI-Generiert.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The German military is expanding its footprint in the space domain.",
+     "caption_he": "הצבא הגרמני מרחיב את נוכחותו בתחום החלל.",
+     "credit_en": "Photo: Bundeswehr via Hartpunkt",
+     "credit_he": "תמונה: בונדסוור דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "luftwaffe baut offensive weltraumfähigkeiten sowie weltraumstreitkräfte auf",
+     "context_reason": "Article photo matched keywords: offensive, 2026",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-03-1900/A2.jpg"
+    },
+    "A3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9865559.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "The US Air Force is racing to secure its cloud infrastructure against persistent cyber threats.",
+     "caption_he": "חיל האוויר האמריקאי במרוץ לאבטחת תשתית הענן שלו מפני איומי סייבר מתמידים.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "members of the 179th cyberspace wing participate in an offensive cyber operation training in mansfield, ohio, july 17, 2026. (livi komine/u.s. air national guard )",
+     "context_reason": "Article photo matched keywords: the, one, air",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-03-1900/A3.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/ch-7-flying-wing-drone-zhuhai-airshow.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The CH-7 stealth drone on display at the Zhuhai Airshow 2026.",
+     "caption_he": "כטב״ם החמקן CH-7 בתצוגה בתערוכת ג׳וחאי 2026.",
+     "credit_en": "Photo: via TWZ",
+     "credit_he": "תמונה: דרך TWZ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "china’s largest publicly disclosed stealth flying wing showcased at zhuhai airshow",
+     "context_reason": "Article photo matched keywords: disclosed, stealth, wing, largest",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1900/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The YJ-21E/S missile displayed alongside a Chinese fighter jet.",
+     "caption_he": "טיל ה-YJ-21E/S מוצג לצד מטוס קרב סיני.",
+     "credit_en": "Photo: via TWZ",
+     "credit_he": "תמונה: דרך TWZ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "chinese yj-21e/s air-launched ballistic missile that can be carried by a fighter emerges",
+     "context_reason": "Article photo matched keywords: missile, carried, j-10, zhuhai",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1900/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3856.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Representatives from Hanwha and Nammo signing the cooperation agreement.",
+     "caption_he": "נציגי האנווה (Hanwha) ונאמו (Nammo) במעמד החתימה על הסכם שיתוף הפעולה.",
+     "credit_en": "Photo: Hanwha Aerospace via Defence Blog",
+     "credit_he": "תמונה: הנווה אירוספייס דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "south korea's hanwha signs artillery test deal with nammo",
+     "context_reason": "Article photo matched keywords: test, korea, nammo, south",
+     "dimensions": "1400x1050",
+     "local_src": "img/2026-12-03-1900/D1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-first-B-52-has-arrived-at-Boeing-for-engine-swap-to-keep-bomber-flying-through-2050s.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "A B-52 bomber arriving for its transformation into the J-model.",
+     "caption_he": "מפציץ B-52 מגיע למתקני השדרוג לקראת הסבתו לדגם J.",
+     "credit_en": "Photo: USAF via Defence Industry Europe",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the first b-52 slated to become a b-52j has arrived at boeing's plant in san antonio, where it will get new engines and a range of other upgrades. the air force says the work, known as the commercial engine replacement program (cerp), is key to keeping the bomber in service through the 2050s.",
+     "context_reason": "Article photo matched keywords: engine, the, upgrade, arrived",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-03-1900/B2.jpg"
+    }
+   }
+  },
   "2026-12-03-1800": {
    "date": "2026-12-03",
    "slot": "1800",
@@ -1786,7 +2152,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B5",
      "domain": "aerial",
-     "priority": "std",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -1851,6 +2217,20 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Platforms: CASC CH-7 stealth flying-wing HALE UAV; AVIC coaxial compound unmanned helicopter (>400 km/h design speed, rear pusher prop + stub wings) • Report Date: 2026-12-02 / 2026-12-03.",
        "specs_he": "‏פלטפורמות: כנף מעופפת חמקנית CASC CH-7, ומסוק קואקסיאלי בלתי מאויש של AVIC (מהירות יעד מעל 400 קמ\"ש) • תאריך דיווח: ‪02–03.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1900"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China Showcases CH-7 Stealth Flying Wing Drone at Zhuhai Airshow",
+        "he": "סין מציגה את כטב״ם החמקן CH-7 בתצורת כנף מעופפת בתערוכת ג׳וחאי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-03-1900"
       }
      ]
     },
@@ -8155,9 +8535,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Defence Industry Europe",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-03-1900"
      ],
      "also": [
       {
@@ -8167,6 +8548,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Air & Space Forces Magazine",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "First B-52 Arrives at Boeing for Engine Swap to B-52J Configuration",
+        "he": "מטוס B-52 ראשון הגיע למתקני בואינג לצורך החלפת מנועים ושדרוג לתצורת B-52J"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-03-1900"
       }
      ]
     },
@@ -13787,6 +14176,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
       },
       {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/israel-arrow-4-missile/"
+      },
+      {
        "t": "X / presamiga",
        "u": "https://x.com/presamiga/status/2128129770009620526"
       },
@@ -13827,7 +14220,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 9,
+     "merged_count": 10,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
@@ -13836,7 +14229,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-03-0300",
       "2026-12-03-0500",
       "2026-12-03-0700",
-      "2026-12-03-0800"
+      "2026-12-03-0800",
+      "2026-12-03-1900"
      ],
      "also": [
       {
@@ -14283,9 +14677,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-0100"
+      "2026-12-03-0100",
+      "2026-12-03-1900"
      ],
      "also": [
       {
