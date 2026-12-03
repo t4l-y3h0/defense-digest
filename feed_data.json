@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0500",
+ "updated_at": "2026-12-03-0600",
  "dates": [
+  "2026-12-03-0600",
   "2026-12-03-0500",
   "2026-12-03-0400",
   "2026-12-03-0100",
@@ -334,6 +335,186 @@
   }
  ],
  "digests": {
+  "2026-12-03-0600": {
+   "date": "2026-12-03",
+   "slot": "0600",
+   "wstart": "2026-12-03T03:03:00Z",
+   "wend": "2026-12-03T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Lithuania signs USD 42.7M contract for new tank range near Belarus border.",
+      "Russian shadow fleet tanker boarded by EUNAVFOR in Arabian Sea.",
+      "Boeing MQ-28 Ghost Bat achieves first air-to-ground strike test."
+     ],
+     "he": [
+      "ליטא חתמה על חוזה בשווי 42.7 מיליון דולר להקמת מטווח טנקים חדש סמוך לגבול בלארוס.",
+      "מכלית של 'צי הצללים' הרוסי נעצרה על ידי כוח EUNAVFOR בים הערבי.",
+      "כטב״ם הליווי הקרבי MQ-28 Ghost Bat השלים ניסוי תקיפה אוויר-קרקע ראשון."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "Infrastructure",
+     "typeHe": "תשתית צבאית",
+     "h": {
+      "en": "Lithuania Signs USD 42.7M Deal for New Tank Range Near Belarus",
+      "he": "ליטא חתמה על עסקה בשווי 42.7 מיליון דולר להקמת מטווח טנקים חדש סמוך לבלארוס."
+     },
+     "s": {
+      "en": "Lithuania has finalized a contract to construct a tank firing range at the Rūdninkai training area. The facility is intended to support the new German armored brigade stationed in the country.",
+      "he": "ליטא השלימה חוזה להקמת מטווח טנקים בשטח האימונים רודנינקאי (Rūdninkai). המתקן נועד לתמוך בחטיבה המשוריינת הגרמנית החדשה המוצבת במדינה."
+     },
+     "what": {
+      "en": "The Lithuanian Ministry of Defense announced a contract worth over USD 42.7 million to build a tank firing range at the Rūdninkai training area, with completion scheduled for spring 2028.",
+      "he": "משרד ההגנה הליטאי הודיע על חוזה בשווי של מעל 42.7 מיליון דולר להקמת מטווח טנקים בשטח האימונים רודנינקאי, כאשר סיום העבודות מתוכנן לאביב 2028."
+     },
+     "figs": {
+      "seller": "Undisclosed",
+      "buyer": "Lithuania",
+      "item": "Tank Firing Range",
+      "val": "USD 42.7M",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-03",
+      "en": "seller: Undisclosed · buyer: Lithuania · item: Tank Firing Range · val: USD 42.7M · deal_date: 2026-12-02 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Undisclosed · רוכש/מפעיל: Lithuania · מערכת/פרויקט: Tank Firing Range · היקף: USD 42.7M · תאריך: 2026-12-02 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This infrastructure project strengthens NATO's eastern flank and provides essential training capabilities for the German-led armored brigade.",
+      "he": "פרויקט תשתיתי זה מחזק את האגף המזרחי של נאט״ו ומספק יכולות אימון חיוניות עבור החטיבה המשוריינת בהובלת גרמניה."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/lithuania-signs-42-7m-deal-for-new-tank-range-near-belarus/"
+      }
+     ],
+     "geo": {
+      "lat": 54.38,
+      "lng": 24.86,
+      "label_en": "Rūdninkai, Lithuania",
+      "label_he": "רודנינקאי, ליטא"
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3833.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "Rūdninkai training area infrastructure development.",
+     "photo_caption_he": "פיתוח תשתיות בשטח האימונים רודנינקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0600__d1",
+       "name_en": "Tank Firing Range",
+       "name_he": "Tank Firing Range (תשתית צבאית)",
+       "manufacturer": "Undisclosed",
+       "country": "LT",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Undisclosed · buyer: Lithuania · item: Tank Firing Range · val: USD 42.7M · deal_date: 2026-12-02 · rep_date: 2026-12-03",
+       "specs_he": "יצרן/ספק: Undisclosed · רוכש/מפעיל: Lithuania · מערכת/פרויקט: Tank Firing Range · היקף: USD 42.7M · תאריך: 2026-12-02 · דיווח: 2026-12-03"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (via Lithuania range), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (דרך מטווח ליטא), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring Russian shadow fleet activity in the Arabian Sea.",
+     "Tracking German armored brigade deployment progress in Lithuania.",
+     "US Air Force CCA integration timelines following MQ-28 strike tests.",
+     "Developments in post-quantum encryption for national security systems."
+    ],
+    "he": [
+     "מעקב אחר פעילות צי הצללים הרוסי בים הערבי.",
+     "מעקב אחר התקדמות פריסת החטיבה המשוריינת הגרמנית בליטא.",
+     "לוחות זמנים לשילוב כלי טיס קרביים שיתופיים (CCA) בחיל האוויר האמריקאי בעקבות ניסויי ה-MQ-28.",
+     "התפתחויות בהצפנה פוסט-קוונטית עבור מערכות ביטחון לאומי."
+    ]
+   },
+   "edition_key": "2026-12-03-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3833.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Rūdninkai training area infrastructure development.",
+     "caption_he": "פיתוח תשתיות בשטח האימונים רודנינקאי.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Main battle tank at a military training range",
+     "context_reason": "The image depicts a main battle tank at a training facility, which is directly relevant to a story about the construction of a new tank firing range.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-03-0600/D1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/MQ28-ghost-bat-release.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "MQ-28 Ghost Bat releasing a Small Diameter Bomb.",
+     "caption_he": "ה-MQ-28 Ghost Bat מטיל פצצת GBU-39/B.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing MQ-28 Ghost Bat aircraft and GBU-39/B Small Diameter Bomb",
+     "context_reason": "The image directly depicts the MQ-28 Ghost Bat and the GBU-39/B weapon system mentioned in the headline, confirming the test event.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-03-0600/B1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/EUNAVFOR-Operation-ATALANTA-Conducts-First-Shadow-Fleet-Boarding-in-Arabian-Sea-2-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "EUNAVFOR boarding operation in the Arabian Sea.",
+     "caption_he": "מבצע השתלטות של כוח EUNAVFOR בים הערבי.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A naval frigate conducting a maritime boarding operation on a large oil tanker",
+     "context_reason": "The image directly depicts a naval vessel interacting with a tanker, which is the core subject of the Operation ATALANTA boarding story.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-0600/D2.jpg"
+    }
+   }
+  },
   "2026-12-03-0500": {
    "date": "2026-12-03",
    "slot": "0500",
@@ -5806,7 +5987,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0600"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+        "he": "מבצע ATALANTA השתלט על מכלית ראשונה של 'צי הצללים' הרוסי."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-03-0600"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -8767,10 +8962,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-02-1200",
-      "2026-12-02-1600"
+      "2026-12-02-1600",
+      "2026-12-03-0600"
      ],
      "also": [
       {
@@ -8780,6 +8976,14 @@
        },
        "t": "Defense News",
        "edition": "2026-12-02-1200"
+      },
+      {
+       "h": {
+        "en": "Boeing MQ-28 Ghost Bat Drops First Air-to-Ground Weapon",
+        "he": "כטב״ם הליווי הקרבי MQ-28 Ghost Bat הטיל חימוש אוויר-קרקע ראשון."
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-03-0600"
       }
      ]
     },
