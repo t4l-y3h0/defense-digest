@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0700",
+ "updated_at": "2026-12-03-0900",
  "dates": [
+  "2026-12-03-0900",
   "2026-12-03-0700",
   "2026-12-03-0600",
   "2026-12-03-0500",
@@ -336,6 +337,263 @@
   }
  ],
  "digests": {
+  "2026-12-03-0900": {
+   "date": "2026-12-03",
+   "slot": "0900",
+   "wstart": "2026-12-03T06:03:00Z",
+   "wend": "2026-12-03T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems demonstrates multi-layered C-UAS capabilities with new Skyburst ammunition and Iron-Hawk interceptor.",
+      "Ukrainian military confirms successful drone strike on Russian BM-27 Uragan MLRS in Donetsk region.",
+      "Sven Weiss appointed as new Managing Director for IDV Deutschland to lead strategic growth."
+     ],
+     "he": [
+      "אלביט מערכות מדגימה יכולות הגנה אווירית רב-שכבתית נגד כטב״מים באמצעות תחמושת ה-Skyburst החדשה ומיירט ה-Iron-Hawk.",
+      "צבא אוקראינה מאשר פגיעה מוצלחת של כטב״ם במערכת רקטית רוסית מסוג BM-27 Uragan במחוז דונייצק.",
+      "סוון וייס מונה למנכ״ל IDV Deutschland להובלת צמיחה אסטרטגית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Drone Strike",
+     "typeHe": "תקיפת כטב״ם",
+     "h": {
+      "en": "Ukrainian Forces Destroy Russian BM-27 Uragan MLRS",
+      "he": "כוחות אוקראינה השמידו מערכת רקטית רוסית מסוג BM-27 Uragan"
+     },
+     "s": {
+      "en": "Operators from the 413th Regiment of the Unmanned Systems Forces successfully destroyed a Russian BM-27 Uragan MLRS in the Donetsk region.",
+      "he": "מפעילים מהרגימנט ה-413 של כוחות המערכות הבלתי מאוישות השמידו בהצלחה מערכת רקטית רוסית מסוג BM-27 Uragan במחוז דונייצק."
+     },
+     "what": {
+      "en": "The Ukrainian military released footage showing a precision drone strike conducted by the 'Reid' unit, resulting in the destruction of a Russian BM-27 Uragan multiple launch rocket system.",
+      "he": "צבא אוקראינה פרסם תיעוד של תקיפת כטב״ם מדויקת שבוצעה על ידי יחידת 'Reid', שהובילה להשמדת מערכת רקטית רוסית מסוג BM-27 Uragan."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "BM-27 Uragan",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-12-03",
+      "en": "item: BM-27 Uragan · rep_date: 2026-12-03",
+      "he": "מערכת/פרויקט: BM-27 Uragan · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The destruction of high-value artillery assets like the Uragan system degrades Russian offensive capabilities in the Donetsk sector.",
+      "he": "השמדת נכסי ארטילריה בעלי ערך גבוה כמו מערכת ה-Uragan פוגעת ביכולות ההתקפיות של רוסיה בגזרת דונייצק."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191146-military-releases-footage-of-drone-strike-on-russian-uragan-in-donetsk-region.html"
+      }
+     ],
+     "geo": {
+      "lat": 48.0,
+      "lng": 37.8,
+      "label_en": "Donetsk Region, Ukraine",
+      "label_he": "מחוז דונייצק, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0900__c1",
+       "name_en": "BM-27 Uragan",
+       "name_he": "BM-27 Uragan (תקיפת כטב״ם)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: BM-27 Uragan · rep_date: 2026-12-03",
+       "specs_he": "מערכת/פרויקט: BM-27 Uragan · דיווח: 2026-12-03"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1793878316-821.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Drone strike on Russian Uragan MLRS.",
+     "photo_caption_he": "תקיפת כטב״ם על מערכת רקטית רוסית מסוג Uragan.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Personnel",
+     "typeHe": "מינויים",
+     "h": {
+      "en": "Sven Weiss Appointed Managing Director of IDV Deutschland",
+      "he": "סוון וייס מונה למנכ״ל IDV Deutschland"
+     },
+     "s": {
+      "en": "Sven Weiss has assumed the role of Managing Director (DACH) for IDV Deutschland as of November 1, 2026, focusing on strategic expansion in military trucks.",
+      "he": "סוון וייס נכנס לתפקיד מנכ״ל (DACH) של IDV Deutschland ב-1 בנובמבר 2026, תוך התמקדות בהתרחבות אסטרטגית בתחום המשאיות הצבאיות."
+     },
+     "what": {
+      "en": "IDV Deutschland confirmed that Sven Weiss will lead the company's long-term strategic development in the German market, specifically targeting military vehicle sectors.",
+      "he": "חברת IDV Deutschland אישרה כי סוון וייס יוביל את הפיתוח האסטרטגי ארוך הטווח של החברה בשוק הגרמני, תוך התמקדות במגזרי הרכב הצבאי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Management Appointment",
+      "val": "N/A",
+      "deal_date": "2026-11-01",
+      "rep_date": "2026-12-03",
+      "en": "item: Management Appointment · deal_date: 2026-11-01 · rep_date: 2026-12-03",
+      "he": "מערכת/פרויקט: Management Appointment · תאריך: 2026-11-01 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The appointment signals IDV's commitment to strengthening its footprint in the German defense industrial base.",
+      "he": "המינוי מאותת על מחויבותה של IDV להעמקת דריסת הרגל שלה בבסיס התעשייתי-ביטחוני הגרמני."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/sven-weiss-neuer-geschaeftsfuehrer-von-idv-deutschland/"
+      }
+     ],
+     "geo": {
+      "lat": 51.16,
+      "lng": 10.45,
+      "label_en": "Germany",
+      "label_he": "גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0900__d1",
+       "name_en": "Management Appointment",
+       "name_he": "Management Appointment (מינויים)",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Management Appointment · deal_date: 2026-11-01 · rep_date: 2026-12-03",
+       "specs_he": "מערכת/פרויקט: Management Appointment · תאריך: 2026-11-01 · דיווח: 2026-12-03"
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Sven-Weiss-IDV-Deutschland-GmbH.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt",
+     "photo_credit_he": "תמונה: Hartpunkt",
+     "photo_caption_en": "Sven Weiss, Managing Director IDV Deutschland.",
+     "photo_caption_he": "סוון וייס, מנכ״ל IDV Deutschland.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany D1, Ukraine C1, Israel A1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה D1, אוקראינה C1, ישראל A1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments in the German defense budget and procurement.",
+     "Track the integration of AI in future CCA drone operations.",
+     "Observe the impact of new C-UAS technologies on the battlefield.",
+     "Follow the status of the Libyan National Army's new naval assets."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בתקציב הביטחון וברכש בגרמניה.",
+     "מעקב אחר שילוב בינה מלאכותית בפעילות כטב״מי ליווי קרבי (CCA).",
+     "מעקב אחר השפעת טכנולוגיות הגנה נגד כטב״ם חדשות בשדה הקרב.",
+     "מעקב אחר הסטטוס של הנכסים הימיים החדשים של צבא לוב הלאומי."
+    ]
+   },
+   "edition_key": "2026-12-03-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Elbit-Systems-zeigt-mehrschichtige-Drohnenabwehr-mit-neuer-Skyburst-Munition-und-Iron-Hawk-Abfangdrohne_Bilder_Elbit-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Elbit Systems C-UAS demonstration.",
+     "caption_he": "הדגמת מערכת הגנה נגד כטב״מים של אלביט מערכות.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Elbit Systems C-UAS vehicle with remote weapon station and Skyburst ammunition",
+     "context_reason": "The image directly depicts the military hardware described in the article, including the vehicle-mounted weapon system and the specific Skyburst ammunition mentioned in the headline.",
+     "dimensions": "1600x1033",
+     "local_src": "img/2026-12-03-0900/A1.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1793878316-821.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Drone strike on Russian Uragan MLRS.",
+     "caption_he": "תקיפת כטב״ם על מערכת רקטית רוסית מסוג Uragan.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial view of a military vehicle explosion",
+     "context_reason": "The image shows a high-intensity explosion consistent with a drone strike on a military vehicle, directly supporting the story about the destruction of a Russian BM-27 Uragan.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-0900/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Sven-Weiss-IDV-Deutschland-GmbH.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Sven Weiss, Managing Director IDV Deutschland.",
+     "caption_he": "סוון וייס, מנכ״ל IDV Deutschland.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Portrait of Sven Weiss, Managing Director of IDV Deutschland",
+     "context_reason": "The image is a professional portrait of the individual named in the headline, which is standard and relevant for an appointment announcement.",
+     "dimensions": "1570x1024",
+     "local_src": "img/2026-12-03-0900/D1.jpg"
+    }
+   }
+  },
   "2026-12-03-0700": {
    "date": "2026-12-03",
    "slot": "0700",
@@ -15530,12 +15788,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-01",
       "2026-12-02-0200",
       "2026-12-02-0600",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-0900"
      ],
      "also": [
       {
