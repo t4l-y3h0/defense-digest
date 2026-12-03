@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-1400",
+ "updated_at": "2026-12-03-1500",
  "dates": [
+  "2026-12-03-1500",
   "2026-12-03-1400",
   "2026-12-03-1200",
   "2026-12-03-1130",
@@ -341,6 +342,450 @@
   }
  ],
  "digests": {
+  "2026-12-03-1500": {
+   "date": "2026-12-03",
+   "slot": "1500",
+   "wstart": "2026-12-03T12:03:00Z",
+   "wend": "2026-12-03T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Ministry of Defense projects USD 100 billion in defense exports over the next five years, driven by demand for combat-proven systems.",
+      "Ukraine enters operational testing phase for its domestic Sapsan ballistic missile, conducting strikes against targets inside Russian territory.",
+      "China's FH-97A 'Loyal Wingman' transitions from concept to functional aircraft, signaling rapid progress in its Collaborative Combat Aircraft (CCA) program.",
+      "Rheinmetall completes the first F-35A center fuselage at its new German facility, strengthening the European supply chain for the fifth-generation fighter."
+     ],
+     "he": [
+      "משרד הביטחון צופה ייצוא ביטחוני בהיקף של 100 מיליארד דולר בחמש השנים הקרובות, על רקע הביקוש הגובר למערכות מוכחות קרב.",
+      "אוקראינה נכנסת לשלב הניסויים המבצעיים בטיל הבליסטי מפיתוח עצמי ״סאפסאן״ (Sapsan), תוך ביצוע תקיפות נגד מטרות בשטח רוסיה.",
+      "כטב״ם הליווי הקרבי הסיני FH-97A עבר משלב הקונספט לכלי טיס מבצעי, מה שמעיד על התקדמות מהירה בתוכנית כלי הטיס הקרבי השיתופי (CCA) של בייג׳ינג.",
+      "חברת ריינמטל (Rheinmetall) השלימה את ייצור גוף המטוס המרכזי הראשון של ה-F-35A במפעלה החדש בגרמניה, צעד המחזק את שרשרת האספקה האירופית למטוס הקרב מהדור החמישי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "Kership Unveils SV70 DC Drone Mothership for Seabed Warfare",
+      "he": "קרשיפ חשפה את ה-SV70 DC: ספינת אם לכטב״מים ללוחמה בקרקעית הים"
+     },
+     "s": {
+      "en": "Kership has introduced the SV70 DC, a 70-meter vessel designed to act as a mothership for uncrewed systems in mine and seabed warfare.",
+      "he": "חברת קרשיפ (Kership) הציגה את ה-SV70 DC, כלי שיט באורך 70 מטרים שנועד לשמש כספינת אם למערכות בלתי מאוישות בלוחמת מוקשים וקרקעית הים."
+     },
+     "what": {
+      "en": "Derived from the French Navy's Loire-class (BSAM), the 3,000-ton SV70 DC is optimized for deploying and recovering autonomous underwater vehicles (AUVs) and remotely operated vehicles (ROVs). It features a large working deck and specialized handling systems for deep-sea operations.",
+      "he": "ה-SV70 DC, הנגזרת מסדרת הלואר (BSAM) של הצי הצרפתי, שוקלת 3,000 טון ועברה אופטימיזציה לפריסה והחזרה של כלי שיט תת-מימיים אוטונומיים (AUV) וכלי שיט המופעלים מרחוק (ROV). היא כוללת סיפון עבודה גדול ומערכות טיפול ייעודיות למבצעים במים עמוקים."
+     },
+     "figs": {
+      "seller": "Kership (Piriou / Naval Group)",
+      "buyer": "Global Naval Markets",
+      "item": "SV70 DC Drone Mothership",
+      "val": "Classified",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Kership (Piriou / Naval Group) · buyer: Global Naval Markets · item: SV70 DC Drone Mothership · val: Classified · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Kership (Piriou / Naval Group) · רוכש/מפעיל: Global Naval Markets · מערכת/פרויקט: SV70 DC Drone Mothership · היקף: Classified · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The shift toward dedicated drone motherships reflects the growing importance of protecting critical undersea infrastructure and neutralizing naval mines using uncrewed technology.",
+      "he": "המעבר לספינות אם ייעודיות לכטב״מים משקף את החשיבות הגוברת של הגנה על תשתיות תת-ימיות קריטיות ונטרול מוקשים ימיים באמצעות טכנולוגיה בלתי מאוישת."
+     },
+     "israel": {
+      "en": "The shift toward dedicated drone motherships reflects a naval doctrine also being explored by the Israeli Navy for multi-domain operations in the Mediterranean and Red Sea.",
+      "he": "המעבר לספינות אם ייעודיות לכטב״מים משקף דוקטרינה ימית שנבחנת גם בחיל הים הישראלי למבצעים רב-זירתיים בים התיכון ובים האדום."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2128471066158735401"
+      }
+     ],
+     "geo": {
+      "lat": 47.75,
+      "lng": -3.36,
+      "label_en": "Lorient, France",
+      "label_he": "לוריאן, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "SV70 DC",
+       "name_he": "SV70 DC",
+       "manufacturer": "Kership",
+       "country": "France",
+       "category_en": "Drone Mothership / Support Vessel",
+       "category_he": "ספינת אם לכטב״מים / כלי שיט תומך",
+       "specs_en": "Length: 70m; Displacement: 3,000 tons; optimized for AUV/ROV operations.",
+       "specs_he": "אורך: 70 מטר; הדחק: 3,000 טון; אופטימיזציה למבצעי AUV/ROV."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Kership via Naval News",
+     "photo_credit_he": "תמונה: קרשיפ דרך Naval News",
+     "photo_caption_en": "The SV70 DC drone mothership concept for seabed warfare.",
+     "photo_caption_he": "קונספט ספינת האם לכטב״מים SV70 DC ללוחמה בקרקעית הים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Russian Drone Attack on Kyiv Injures 26",
+      "he": "מתקפת כטב״מים רוסית על קייב פצעה 26 בני אדם."
+     },
+     "s": {
+      "en": "A massive Russian drone strike on Kyiv on December 3 injured 26 people and damaged multiple residential buildings and infrastructure.",
+      "he": "מתקפת כטב״מים רוסית נרחבת על קייב ב-3 בדצמבר פצעה 26 בני אדם וגרמה נזק למספר מבני מגורים ותשתיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191247-four-killed-26-injured-in-russian-strikes-on-kyiv.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796289792-118.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.3358,
+      "lng": 30.6063,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1500__a1",
+       "name_en": "Air Defense",
+       "name_he": "הגנה אווירית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Exercises",
+     "typeHe": "תרגילים ימיים",
+     "h": {
+      "en": "China Conducts Amphibious Drills with Type 071 and 075 Warships",
+      "he": "סין עורכת תרגילי נחיתה אמפיבית באמצעות ספינות מלחמה מדגם 071 ו-075."
+     },
+     "s": {
+      "en": "The PLA Navy conducted large-scale amphibious warfare drills featuring Type 071 and Type 075 landing ships, including air-cushion vehicle launches.",
+      "he": "הצי של צבא שחרור העם (PLA) ערך תרגילי לוחמה אמפיבית רחבי היקף בהשתתפות ספינות נחיתה מדגם 071 ו-075, כולל שיגור כלי שיט על כרית אוויר."
+     },
+     "src": [
+      {
+       "t": "tshugart3 via X",
+       "u": "https://x.com/tshugart3/status/2128467658979135785"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HYk7jQmXYAAFuGm.jpg?name=orig",
+     "photo_outlet": "tshugart3 via X",
+     "geo": {
+      "lat": 39.7559,
+      "lng": 116.2332,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1500__d3",
+       "name_en": "Naval Exercises",
+       "name_he": "תרגילים ימיים",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    },
+    {
+     "id": "D4",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "Assessment: U.S. Blockades Impacting Strait of Hormuz Dynamics",
+      "he": "הערכה: הסגר הימי והיבשתי שמקיימת ארה״ב משפיע על הדינמיקה במצר הורמוז."
+     },
+     "s": {
+      "en": "A new assessment highlights the impact of U.S. land and sea blockades on Iranian economic lines of communication through the Strait of Hormuz.",
+      "he": "הערכה חדשה מצביעה על השפעתם של הסגרים היבשתיים והימיים של ארה״ב על צירי התעבורה והכלכלה של איראן דרך מצר הורמוז."
+     },
+     "src": [
+      {
+       "t": "Sentdefender via X",
+       "u": "https://x.com/sentdefender/status/2128467469597618472"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HYnV4jAWAAAatDc.jpg",
+     "photo_outlet": "Sentdefender via X",
+     "geo": {
+      "lat": 35.7215,
+      "lng": 51.5241,
+      "label_en": "Iran (Tehran / Aerospace Force)",
+      "label_he": "איראן (טהרן / חיל האוויר והחלל)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1500__d4",
+       "name_en": "Maritime Security",
+       "name_he": "ביטחון ימי",
+       "manufacturer": "IR",
+       "country": "IR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 3 briefly noted.",
+     "Country focus: Germany (B1), India (D2), China (B2, D3), France (D1, C3)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
+     "מיקוד מדינות: גרמניה (B1), הודו (D2), סין (B2, D3), צרפת (D1, C3)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational results of Ukraine's Sapsan missile strikes inside Russia.",
+     "Further flight testing and sensor integration of China's FH-97A CCA.",
+     "Official breakdown of Israel's USD 100B defense export target by sector.",
+     "European naval interest in ArianeGroup's B-Strike 1000 ASBM."
+    ],
+    "he": [
+     "תוצאות מבצעיות של תקיפות טילי ה״סאפסאן״ האוקראיניים בתוך רוסיה.",
+     "ניסויי טיסה נוספים ושילוב חיישנים בכטב״ם ה-FH-97A הסיני.",
+     "פירוט רשמי של יעד הייצוא הביטחוני הישראלי (100 מיליארד דולר) לפי מגזרים.",
+     "התעניינות של ציים אירופיים בטיל ה-B-Strike 1000 של אריאן-גרופ."
+    ]
+   },
+   "edition_key": "2026-12-03-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-sees-100-billion-in-defense-exports-over-five-years-expecting-wars-to-fuel-demand-for-combat-proven-solutions.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Israeli defense systems on display at a recent international exhibition.",
+     "caption_he": "מערכות ביטחון ישראליות מוצגות בתערוכה בינלאומית שנערכה לאחרונה.",
+     "credit_en": "Photo: MoD via Defence Industry Europe",
+     "credit_he": "תמונה: משרד הביטחון דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "israel's defense exports could hit $100 billion over the next five years, according to the official who runs the defense ministry's budget. brig. gen. nir weingold, who also serves as financial advisor to the military's top commander, said years of war and threats on several fronts will push up global demand for weapons that have already been tested in combat.",
+     "context_reason": "Article photo matched keywords: demand, ministry, exports, the",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-03-1500/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_205.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A Sapsan ballistic missile launcher during field trials.",
+     "caption_he": "משגר טילים בליסטיים ״סאפסאן״ במהלך ניסויי שדה.",
+     "credit_en": "Photo: Ukrainian MoD via Defence Blog",
+     "credit_he": "תמונה: משרד ההגנה האוקראיני דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ukraine confirms sapsan ballistic missile tested on russia",
+     "context_reason": "Article photo matched keywords: russia, missile, ballistic, ukraine",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-03-1500/C2.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/FH-97A.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The FH-97A CCA seen in a functional, flight-ready configuration.",
+     "caption_he": "ה-FH-97A CCA נראה בתצורה פעילה ומוכנה לטיסה.",
+     "credit_en": "Photo: via TWZ",
+     "credit_he": "תמונה: דרך TWZ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "china’s fh-97a loyal wingman drone reappears as a real aircraft",
+     "context_reason": "Article photo matched keywords: reappears, loyal, wingman, fh-97a",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1500/B2.jpg"
+    },
+    "C3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ArianeGroup-Unveils-B-Strike-1000-Anti-Ship-Ballistic-Missile.jpg",
+     "outlet": "Naval News",
+     "caption_en": "A conceptual rendering of the B-Strike 1000 ASBM.",
+     "caption_he": "הדמיה קונספטואלית של הטיל הבליסטי נגד ספינות B-Strike 1000.",
+     "credit_en": "Photo: ArianeGroup via Naval News",
+     "credit_he": "תמונה: אריאן-גרופ דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: missile, 1000, b-strike, anti-ship",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-1500/C3.jpg"
+    },
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796289792-118.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Four killed, 26 injured in Russian strikes on Kyiv",
+     "caption_he": "מתקפת כטב״מים רוסית על קייב פצעה 26 בני אדם.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "four killed, 26 injured in russian strikes on kyiv",
+     "context_reason": "Article photo matched keywords: russian, injured, kyiv, strike",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-1500/A1.jpg"
+    },
+    "D3": {
+     "url": "https://pbs.twimg.com/media/HYk7jQmXYAAFuGm.jpg?name=orig",
+     "outlet": "tshugart3 via X",
+     "caption_en": "Chinese amphibious warfare drills, featuring both 071 and 075 warships. CCTV7, Junshi Baodao, 2 Dec. 071 launches air-cushioned craft -- vehicles visible in the overhead image. Helos on 075. First time I'm seeing Z-20F (ASW) aboard the 075.",
+     "caption_he": "סין עורכת תרגילי נחיתה אמפיבית באמצעות ספינות מלחמה מדגם 071 ו-075.",
+     "credit_en": "Photo via tshugart3 via X",
+     "credit_he": "תמונה דרך tshugart3 via X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "chinese amphibious warfare drills, featuring both 071 and 075 warships. cctv7, junshi baodao, 2 dec. 071 launches air-cushioned craft -- vehicles visible in the overhead image. helos on 075. first time i'm seeing z-20f (asw) aboard the 075.",
+     "context_reason": "Article photo matched keywords: vehicle, warfare, drills, the",
+     "dimensions": "1600x1041",
+     "local_src": "img/2026-12-03-1500/D3.jpg"
+    },
+    "D4": {
+     "url": "https://pbs.twimg.com/media/HYnV4jAWAAAatDc.jpg",
+     "outlet": "Sentdefender via X",
+     "caption_en": "Assessment: U.S. Blockades Impacting Strait of Hormuz Dynamics",
+     "caption_he": "הערכה: הסגר הימי והיבשתי שמקיימת ארה״ב משפיע על הדינמיקה במצר הורמוז.",
+     "credit_en": "Photo via Sentdefender via X",
+     "credit_he": "תמונה דרך Sentdefender via X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1116x817",
+     "local_src": "img/2026-12-03-1500/D4.jpg"
+    }
+   }
+  },
   "2026-12-03-1400": {
    "date": "2026-12-03",
    "slot": "1400",
@@ -4138,7 +4583,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "Defence Industry Europe"
+     "photo_outlet": "Defence Industry Europe",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1500"
+     ]
     },
     {
      "id": "A2",
@@ -4284,7 +4733,21 @@
       "lng": 116.3337,
       "label_en": "China (PLA / Beijing)",
       "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1500"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China's FH-97A Loyal Wingman Reappears as Functional Aircraft",
+        "he": "כטב״ם הליווי הסיני FH-97A נחשף ככלי טיס פעיל"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-03-1500"
+      }
+     ]
     },
     {
      "id": "B2",
@@ -4865,7 +5328,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-1500"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Indian Navy Receives Final Project 17A Frigate 'Vindhyagiri'",
+        "he": "הצי ההודי קיבל את הפריגטה האחרונה מפרויקט 17A, ה״וינדיאגירי״"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-03-1500"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -5164,9 +5641,10 @@
       "en": "UPDATE — Verified via cited open source(s).",
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-0000"
+      "2026-12-03-0000",
+      "2026-12-03-1500"
      ],
      "also": [
       {
@@ -5176,6 +5654,14 @@
        },
        "t": "Defence Blog",
        "edition": "2026-12-03-0000"
+      },
+      {
+       "h": {
+        "en": "Ukraine Tests Sapsan Ballistic Missile Against Targets in Russia",
+        "he": "אוקראינה בוחנת את הטיל הבליסטי ״סאפסאן״ בתקיפת מטרות ברוסיה"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-03-1500"
       }
      ]
     }
@@ -16472,10 +16958,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-02-0600",
-      "2026-12-02-2300"
+      "2026-12-02-2300",
+      "2026-12-03-1500"
      ],
      "also": [
       {
@@ -26191,7 +26678,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 12,
+     "merged_count": 13,
      "merged_from": [
       "2026-11-30-1800",
       "2026-11-30-2000",
@@ -26203,7 +26690,8 @@
       "2026-12-01-2000",
       "2026-12-02-0800",
       "2026-12-02-0900",
-      "2026-12-02-1800"
+      "2026-12-02-1800",
+      "2026-12-03-1500"
      ],
      "also": [
       {
