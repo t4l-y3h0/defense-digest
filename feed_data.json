@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-0400",
+ "updated_at": "2026-12-03-0500",
  "dates": [
+  "2026-12-03-0500",
   "2026-12-03-0400",
   "2026-12-03-0100",
   "2026-12-03-0000",
@@ -333,6 +334,186 @@
   }
  ],
  "digests": {
+  "2026-12-03-0500": {
+   "date": "2026-12-03",
+   "slot": "0500",
+   "wstart": "2026-12-03T02:03:00Z",
+   "wend": "2026-12-03T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel confirms first successful flight test of the Arrow 4 interceptor.",
+      "US Army initiates Arctic robotics testing for supply logistics.",
+      "Polish Air Force intercepts Russian Il-20 reconnaissance aircraft over the Baltic."
+     ],
+     "he": [
+      "ישראל מאשרת ניסוי טיסה מוצלח ראשון במיירט חץ 4.",
+      "צבא ארה״ב מתחיל בניסויי רובוטיקה ארקטיים לצרכים לוגיסטיים.",
+      "חיל האוויר הפולני יירט מטוס ביון רוסי מסוג Il-20 מעל הים הבלטי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Technology",
+     "typeHe": "טכנולוגיה ימית",
+     "h": {
+      "en": "US Army to Test Robots for Arctic Supply Hauling",
+      "he": "צבא ארה״ב יבחן רובוטים להובלת אספקה באזור הארקטי"
+     },
+     "s": {
+      "en": "The US Army is preparing to test autonomous robots for supply logistics in extreme cold-weather environments. The experiments will occur at Camp Ripley, Minnesota.",
+      "he": "צבא ארה״ב נערך לבחינת רובוטים אוטונומיים ללוגיסטיקה של אספקה בסביבות קור קיצוניות. הניסויים יתקיימו במחנה ריפלי, מינסוטה."
+     },
+     "what": {
+      "en": "The Northern Operational Resilience and Technology Hardening event will evaluate how robotic platforms perform in Arctic conditions to support troop sustainment.",
+      "he": "אירוע ה-Northern Operational Resilience and Technology Hardening יבחן את ביצועי הפלטפורמות הרובוטיות בתנאים ארקטיים לצורך תמיכה באספקת כוחות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "US Army",
+      "item": "Arctic Supply Robots",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "buyer: US Army · item: Arctic Supply Robots · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "רוכש/מפעיל: US Army · מערכת/פרויקט: Arctic Supply Robots · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Enhancing logistics in the Arctic is critical for US strategic interests as the region becomes more accessible and contested.",
+      "he": "שיפור הלוגיסטיקה באזור הארקטי הוא קריטי לאינטרסים האסטרטגיים של ארה״ב, ככל שהאזור הופך לנגיש ומתוח יותר."
+     },
+     "israel": {
+      "en": "Israel maintains interest in autonomous logistics for challenging terrain, often collaborating with US partners on similar robotics research.",
+      "he": "ישראל שומרת על עניין בלוגיסטיקה אוטונומית לשטחים מאתגרים, ולעיתים קרובות משתפת פעולה עם שותפים אמריקאים במחקר רובוטיקה דומה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/"
+      }
+     ],
+     "geo": {
+      "lat": 46.12,
+      "lng": -94.35,
+      "label_en": "Camp Ripley, USA",
+      "label_he": "מחנה ריפלי, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-0500__d1",
+       "name_en": "Arctic Supply Robots",
+       "name_he": "Arctic Supply Robots (טכנולוגיה ימית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: US Army · item: Arctic Supply Robots · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+       "specs_he": "רוכש/מפעיל: US Army · מערכת/פרויקט: Arctic Supply Robots · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/9677051.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "Robotic testing in cold weather.",
+     "photo_caption_he": "ניסוי רובוטי בתנאי קור.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (none), UAE (none), Azerbaijan (none), Singapore (none), India (none), Morocco (none)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (ללא), איחוד האמירויות (ללא), אזרבייג'ן (ללא), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further flight test data for Arrow 4.",
+     "Track US Army Arctic robotics performance results.",
+     "Observe Russian aerial activity near NATO borders.",
+     "Watch for updates on the Ukraine-Russia conflict drone strikes."
+    ],
+    "he": [
+     "מעקב אחר נתוני ניסויי טיסה נוספים של חץ 4.",
+     "מעקב אחר תוצאות ביצועי הרובוטיקה הארקטית של צבא ארה״ב.",
+     "מעקב אחר פעילות אווירית רוסית ליד גבולות נאט״ו.",
+     "מעקב אחר עדכונים על תקיפות כטב״ם בסכסוך אוקראינה-רוסיה."
+    ]
+   },
+   "edition_key": "2026-12-03-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-03.34.00.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Arrow 4 flight test announcement.",
+     "caption_he": "הודעה על ניסוי טיסה של חץ 4.",
+     "credit_en": "Photo: EDR Magazine",
+     "credit_he": "תמונה: EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Missile launch test",
+     "context_reason": "The image depicts a missile launch, which is directly relevant to the story about the flight test of the Arrow 4 missile defense system.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-03-0500/A1.jpg"
+    },
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/9677051.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Robotic testing in cold weather.",
+     "caption_he": "ניסוי רובוטי בתנאי קור.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US soldier operating a remote control device in a snowy environment",
+     "context_reason": "The image depicts a soldier in camouflage operating a remote control unit in a snowy, cold-weather environment, which directly aligns with the context of testing autonomous robots for Arctic logistics",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-0500/D1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796239725-501.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Polish fighter jet interception.",
+     "caption_he": "יירוט על ידי מטוס קרב פולני.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Russian Il-20 reconnaissance aircraft in flight",
+     "context_reason": "The image depicts a Russian Il-20 reconnaissance aircraft, which is the primary subject of the news story regarding its interception.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-0500/A2.jpg"
+    }
+   }
+  },
   "2026-12-03-0400": {
    "date": "2026-12-03",
    "slot": "0400",
@@ -2976,6 +3157,10 @@
      },
      "src": [
       {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190766-polish-fighter-jets-intercept-russian-il20-reconnaissance-aircraft-over-baltic-sea.html"
+      },
+      {
        "t": "X - Rotorfocus / Polish MoD",
        "u": "https://x.com/Rotorfocus/status/2128168787270672615"
       }
@@ -3007,7 +3192,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0500"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Polish Fighter Jets Intercept Russian Il-20 Over Baltic Sea",
+        "he": "מטוסי קרב פולניים יירטו מטוס ביון רוסי מסוג Il-20 מעל הים הבלטי"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-03-0500"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -3463,6 +3662,21 @@
      "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
      "dimensions": "1200x800",
      "local_src": "img/2026-12-02-1900/B2.jpg"
+    },
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796239725-501.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Polish fighter jet interception.",
+     "caption_he": "יירוט על ידי מטוס קרב פולני.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Russian Il-20 reconnaissance aircraft in flight",
+     "context_reason": "The image depicts a Russian Il-20 reconnaissance aircraft, which is the primary subject of the news story regarding its interception.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-0500/A2.jpg"
     }
    }
   },
@@ -5887,13 +6101,14 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
       "2026-12-02-2000",
       "2026-12-03-0200",
-      "2026-12-03-0300"
+      "2026-12-03-0300",
+      "2026-12-03-0500"
      ],
      "also": [
       {
@@ -5919,6 +6134,14 @@
        },
        "t": "The War Zone",
        "edition": "2026-12-02-2000"
+      },
+      {
+       "h": {
+        "en": "Israel MOD and IAI Confirm First Flight Test of Arrow 4",
+        "he": "משרד הביטחון והתעשייה האווירית מאשרים ניסוי טיסה ראשון למיירט חץ 4"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-0500"
       }
      ]
     },
