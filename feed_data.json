@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-03-2000",
+ "updated_at": "2026-12-03-2100",
  "dates": [
+  "2026-12-03-2100",
   "2026-12-03-2000",
   "2026-12-03-1900",
   "2026-12-03-1800",
@@ -348,6 +349,547 @@
   }
  ],
  "digests": {
+  "2026-12-03-2100": {
+   "date": "2026-12-03",
+   "slot": "2100",
+   "wstart": "2026-12-03T18:03:00Z",
+   "wend": "2026-12-03T19:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel initiates its first comprehensive tank redesign in 30 years to integrate robotic wingmen and AI-driven systems.",
+      "USAF Collaborative Combat Aircraft (CCA) execute their first cross-country deployment for the Emerald Flag exercise.",
+      "Germany accelerates IRIS-T SLM missile deliveries to Ukraine to counter intensified Russian drone and missile strikes.",
+      "The USS John F. Kennedy (CVN-79) successfully powers Naval Station Norfolk in a historic shore-power demonstration."
+     ],
+     "he": [
+      "ישראל מתחילה בתכנון מחדש מקיף של טנק המערכה לראשונה זה 30 שנה, במטרה לשלב כלי ליווי רובוטיים ומערכות מבוססות בינה מלאכותית.",
+      "כלי טיס קרביים שיתופיים (CCA) של חיל האוויר האמריקאי מבצעים פריסה ראשונה חוצת-יבשת לתרגיל 'Emerald Flag'.",
+      "גרמניה מאיצה את משלוחי טילי ה-IRIS-T SLM לאוקראינה כדי להתמודד עם התגברות תקיפות הכטב״מים והטילים של רוסיה.",
+      "נושאת המטוסים 'ג'ון פ. קנדי' (USS John F. Kennedy CVN-79) סיפקה בהצלחה חשמל לבסיס הצי נורפוק במסגרת מדגים היסטורי של אספקת כוח לחוף."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "USAF Collaborative Combat Aircraft Deploy Cross-Country for Emerald Flag Exercise",
+      "he": "כלי טיס קרביים שיתופיים (CCA) של חיל האוויר האמריקאי נפרסים בטיסה חוצת-יבשת לתרגיל 'Emerald Flag'"
+     },
+     "s": {
+      "en": "USAF 'fighter drones' have flown cross-country to participate in a large-scale operational exercise for the first time. Emerald Flag will test the integration of CCAs with crewed fighter jets.",
+      "he": "'כטב״מי קרב' של חיל האוויר האמריקאי ביצעו לראשונה טיסה חוצת-יבשת כדי להשתתף בתרגיל מבצעי רחב היקף. תרגיל 'Emerald Flag' יבחן את שילוב כלי ה-CCA עם מטוסי קרב מאוישים."
+     },
+     "what": {
+      "en": "The deployment involves CCAs flying from their home bases to Eglin AFB. The exercise focuses on pairing these autonomous platforms with crewed fighters in complex, multi-domain scenarios to refine tactics, techniques, and procedures (TTPs) for future air combat.",
+      "he": "הפריסה כוללת טיסה של כלי ה-CCA מבסיסי האם שלהם לבסיס חיל האוויר אגלין (Eglin AFB). התרגיל מתמקד בצוותיות של פלטפורמות אוטונומיות אלו עם מטוסי קרב מאוישים בתרחישים רב-ממדיים מורכבים, במטרה לשפר ולדייק טקטיקות, טכניקות ונהלים (TTPs) לקרבות אוויר עתידיים."
+     },
+     "figs": {
+      "seller": "General Atomics / Anduril",
+      "buyer": "US Air Force",
+      "item": "CCA Prototypes",
+      "val": "TBD",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: General Atomics / Anduril · buyer: US Air Force · item: CCA Prototypes · val: TBD · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: General Atomics / Anduril · רוכש/מפעיל: US Air Force · מערכת/פרויקט: CCA Prototypes · היקף: TBD · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This marks a critical transition from laboratory testing to large-scale operational integration, proving the long-range ferry capability of autonomous combat platforms.",
+      "he": "מהלך זה מסמן מעבר קריטי מניסויי מעבדה לשילוב מבצעי בהיקף נרחב, ומוכיח את יכולת הטיסה המנהלתית (ferry) ארוכת-הטווח של פלטפורמות קרב אוטונומיות."
+     },
+     "israel": {
+      "en": "The IDF is closely monitoring CCA developments as part of its own 'Storm Clouds' and future air superiority programs.",
+      "he": "צה״ל עוקב מקרוב אחר פיתוחי ה-CCA כחלק מתוכנית 'ענני סערה' ומתוכניות עתידיות להשגת עליונות אווירית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise"
+      }
+     ],
+     "geo": {
+      "lat": 30.4833,
+      "lng": -86.5167,
+      "label_en": "Eglin Air Force Base, Florida",
+      "label_he": "בסיס חיל האוויר אגלין, פלורידה"
+     },
+     "systems": [
+      {
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "כלי טיס קרבי שיתופי (CCA)",
+       "manufacturer": "General Atomics / Anduril",
+       "country": "USA",
+       "category_en": "Autonomous Combat Drone",
+       "category_he": "כטב״ם קרב אוטונומי",
+       "specs_en": "Designed for air-to-air and air-to-ground missions; high degree of autonomy; modular payload.",
+       "specs_he": "מיועד למשימות אוויר-אוויר ואוויר-קרקע; רמת אוטונומיה גבוהה; מטען ייעודי מודולרי."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/cca-drones-off-to-exercise-emerald-flag.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: USAF via The War Zone",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "photo_caption_en": "USAF CCA drones preparing for cross-country deployment to Exercise Emerald Flag.",
+     "photo_caption_he": "כטב״מי CCA של חיל האוויר האמריקאי נערכים לפריסה חוצת-יבשת לקראת תרגיל 'Emerald Flag'.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Autonomous Systems",
+     "typeHe": "מערכות אוטונומיות",
+     "h": {
+      "en": "Naval Group and Chile's ASMAR Sign MoU for Naval Autonomous Systems",
+      "he": "חברת Naval Group ופירמת ASMAR הצ׳יליאנית חתמו על מזכר הבנות לפיתוח מערכות ימיות אוטונומיות"
+     },
+     "s": {
+      "en": "The French shipbuilder and Chilean state-owned yard have agreed to collaborate on the development of autonomous naval platforms. This builds on a long-standing partnership targeting the South American market.",
+      "he": "מספנת Naval Group הצרפתית והמספנה הממשלתית של צ׳ילה הסכימו לשתף פעולה בפיתוח פלטפורמות ימיות אוטונומיות. המהלך מתבסס על שותפות ממושכת המכוונת לשוק הדרום-אמריקאי."
+     },
+     "what": {
+      "en": "The Memorandum of Understanding (MoU) signed on December 2nd covers the joint development and integration of autonomous surface and underwater systems. The collaboration aims to leverage Naval Group's high-tech expertise with ASMAR's regional industrial capacity.",
+      "he": "מזכר ההבנות (MoU) שנחתם ב-2 בדצמבר כולל פיתוח ושילוב משותף של מערכות אוטונומיות על-מימיות ותת-ימיות. שיתוף הפעולה נועד לשלב בין המומחיות הטכנולוגית של Naval Group לבין היכולת התעשייתית האזורית של ASMAR."
+     },
+     "figs": {
+      "seller": "Naval Group",
+      "buyer": "ASMAR / Chile",
+      "item": "Autonomous Systems Collaboration",
+      "val": "TBD",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-03",
+      "en": "seller: Naval Group · buyer: ASMAR / Chile · item: Autonomous Systems Collaboration · val: TBD · deal_date: 2026-12-02 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: ASMAR / Chile · מערכת/פרויקט: Autonomous Systems Collaboration · היקף: TBD · תאריך: 2026-12-02 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "This strategic move strengthens France's industrial footprint in Latin America and addresses the growing demand for uncrewed maritime security solutions.",
+      "he": "מהלך אסטרטגי זה מחזק את הנוכחות התעשייתית של צרפת באמריקה הלטינית ומספק מענה לביקוש הגובר לפתרונות ביטחון ימי בלתי מאוישים."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit and Rafael compete in the same global USV/UUV markets and often partner with regional shipyards.",
+      "he": "חברות ישראליות כמו אלביט ורפאל מתחרות באותם שווקים עולמיים של כלי שיט בלתי מאוישים (כשב״ם) וכלי שיט תת-ימיים בלתי מאוישים, ולעיתים קרובות משתפות פעולה עם מספנות אזוריות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/"
+      }
+     ],
+     "geo": {
+      "lat": -36.7167,
+      "lng": -73.1167,
+      "label_en": "Talcahuano, Chile",
+      "label_he": "טלקוואנו, צ׳ילה"
+     },
+     "systems": [
+      {
+       "name_en": "Naval Autonomous Systems",
+       "name_he": "מערכות ימיות אוטונומיות",
+       "manufacturer": "Naval Group / ASMAR",
+       "country": "France / Chile",
+       "category_en": "USV / UUV",
+       "category_he": "כשב״ם / כשב״ת",
+       "specs_en": "Focus on modular autonomous mission modules and uncrewed platform integration.",
+       "specs_he": "התמקדות במודולי משימה אוטונומיים מודולריים ושילוב פלטפורמות בלתי מאוישות."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/ima_8be6e99-scaled.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News"
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Germany to Deliver Additional IRIS-T SLM Missiles to Ukraine Amid Escalating Strikes",
+      "he": "גרמניה תספק לאוקראינה מיירטי IRIS-T SLM נוספים על רקע הסלמת התקיפות"
+     },
+     "s": {
+      "en": "Berlin has committed an unspecified number of IRIS-T SLM missiles to bolster Ukraine's air defense. The delivery will be drawn from Bundeswehr stocks to ensure rapid deployment.",
+      "he": "ברלין התחייבה לספק כמות בלתי מפורטת של טילי IRIS-T SLM כדי לחזק את מערך ההגנה האווירית של אוקראינה. המשלוח יסופק ממלאי הבונדסוור כדי להבטיח פריסה מהירה."
+     },
+     "what": {
+      "en": "Following a surge in Russian drone and missile attacks, Germany is accelerating the transfer of interceptors for the IRIS-T SLM system. This move aims to maintain Ukraine's high interception rates as its current stocks are depleted by near-daily barrages.",
+      "he": "בעקבות החרפה במתקפות הטילים והכטב״מים מצד רוסיה, גרמניה מאיצה את העברת המיירטים למערכת ה-IRIS-T SLM. המהלך נועד לשמור על אחוזי היירוט הגבוהים של אוקראינה, בשעה שמלאי המיירטים שברשותה אוזל בשל מטחים יומיומיים כמעט."
+     },
+     "figs": {
+      "seller": "Germany (Bundeswehr)",
+      "buyer": "Ukraine",
+      "item": "IRIS-T SLM Missiles",
+      "val": "TBD",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Germany (Bundeswehr) · buyer: Ukraine · item: IRIS-T SLM Missiles · val: TBD · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Germany (Bundeswehr) · רוכש/מפעיל: Ukraine · מערכת/פרויקט: IRIS-T SLM Missiles · היקף: TBD · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The IRIS-T SLM has proven highly effective in Ukraine; maintaining its operational readiness is critical for protecting civilian infrastructure during the winter months.",
+      "he": "מערכת ה-IRIS-T SLM הוכחה כיעילה ביותר באוקראינה, ושמירה על כשירותה המבצעית חיונית להגנה על תשתיות אזרחיות במהלך חודשי החורף."
+     },
+     "israel": {
+      "en": "Germany's focus on IRIS-T complements its procurement of the Israeli Arrow 3 system for long-range defense.",
+      "he": "התמקדותה של גרמניה במערכת ה-IRIS-T משלימה את הצטיידותה במערכת ״חץ 3״ הישראלית להגנה לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Rotorfocus",
+       "u": "https://x.com/Rotorfocus/status/2128559748287221997"
+      }
+     ],
+     "geo": {
+      "lat": 50.1109,
+      "lng": 8.6821,
+      "label_en": "Frankfurt, Germany",
+      "label_he": "פרנקפורט, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "IRIS-T SLM",
+       "name_he": "IRIS-T SLM",
+       "manufacturer": "Diehl Defence",
+       "country": "Germany",
+       "category_en": "Medium-Range Surface-to-Air Missile System",
+       "category_he": "מערכת טילים נגד מטוסים לטווח בינוני",
+       "specs_en": "Range: 40 km; Altitude: 20 km; 360-degree coverage; high-resolution radar integration.",
+       "specs_he": "טווח: 40 ק״מ; גובה: 20 ק״מ; כיסוי של 360 מעלות; שילוב מכ״ם ברזולוציה גבוהה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYoj_6KWIAA9X4x.jpg?name=orig",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Rotorfocus"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Space / Intelligence",
+     "typeHe": "חלל / מודיעין",
+     "h": {
+      "en": "Restricted Nvidia AI Chips Linked to Iranian Satellite Targeting US Bases",
+      "he": "שבבי בינה מלאכותית מוגבלים לייצוא של Nvidia קושרו ללוויין איראני המשמש לרכישת מטרות בבסיסי ארה״ב"
+     },
+     "s": {
+      "en": "Reports indicate that restricted Nvidia A800 chips were used to train the AI of a Chinese-built satellite utilized by Iran for high-precision targeting of US military installations.",
+      "he": "דיווחים מצביעים על כך ששבבי Nvidia A800 המוגבלים לייצוא שימשו לאימון אלגוריתמי הבינה המלאכותית של לוויין מתוצרת סין המופעל על ידי איראן, לצורך רכישת מטרות מדויקת של מתקנים צבאיים של ארה״ב."
+     },
+     "what": {
+      "en": "Documents reveal that Nvidia A800 chips, which Washington restricted for export to China, were instrumental in training the computer vision algorithms of an Iranian-operated satellite. This AI allows the satellite to better identify and track US military assets in the region.",
+      "he": "מסמכים חושפים כי שבבי Nvidia A800, שוושינגטון אסרה את ייצואם לסין, היו חיוניים לאימון אלגוריתמי הראייה הממוחשבת של לוויין המופעל על ידי איראן. יכולת בינה מלאכותית זו מאפשרת ללוויין לזהות ולעקוב בצורה טובה יותר אחר נכסים צבאיים של ארה״ב באזור."
+     },
+     "figs": {
+      "seller": "Nvidia (via intermediaries)",
+      "buyer": "Iran / China",
+      "item": "A800 AI Chips",
+      "val": "TBD",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Nvidia (via intermediaries) · buyer: Iran / China · item: A800 AI Chips · val: TBD · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Nvidia (via intermediaries) · רוכש/מפעיל: Iran / China · מערכת/פרויקט: A800 AI Chips · היקף: TBD · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The use of dual-use high-end AI hardware by adversaries underscores the difficulty of enforcing technology export controls and the direct impact on battlefield intelligence.",
+      "he": "שימושם של יריבים בחומרת בינה מלאכותית מתקדמת בעלת שימוש כפול (דו-שימושי) מדגיש את הקושי באכיפת הפיקוח על ייצוא טכנולוגי, ואת ההשפעה הישירה של כך על המודיעין בשדה הקרב."
+     },
+     "israel": {
+      "en": "Enhanced Iranian satellite intelligence directly threatens Israeli strategic depth and military facilities.",
+      "he": "יכולות מודיעין הלוויינים המשופרות של איראן מאיימות ישירות על העומק האסטרטגי ועל המתקנים הצבאיים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/report-nvidia-chips-helped-irans-satellite-spot-u-s-bases/"
+      }
+     ],
+     "geo": {
+      "lat": 35.6892,
+      "lng": 51.389,
+      "label_en": "Tehran, Iran",
+      "label_he": "טהראן, איראן"
+     },
+     "systems": [
+      {
+       "name_en": "Nvidia A800",
+       "name_he": "Nvidia A800",
+       "manufacturer": "Nvidia",
+       "country": "USA",
+       "category_en": "AI Accelerator Chip",
+       "category_he": "שבב האצת בינה מלאכותית",
+       "specs_en": "Optimized for large-scale AI training; restricted interconnect bandwidth to comply with US export rules.",
+       "specs_he": "מותאם לאימון בינה מלאכותית בקנה מידה רחב; רוחב פס קישוריות מוגבל לעמידה בכללי הייצוא של ארה״ב."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3851.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Blog"
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "YE",
+     "countryHe": "תימן",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "tier": "brief",
+     "h": {
+      "en": "Strategic Hangars on Red Sea Island Airfield Destroyed in Precision Strike",
+      "he": "האנגרים אסטרטגיים בשדה תעופה באי בים האדום הושמדו בתקיפה מדויקת"
+     },
+     "s": {
+      "en": "Satellite imagery confirms the destruction of hangars on a strategic island in the Bab al-Mandeb strait, a key chokepoint for global shipping.",
+      "he": "צילומי לוויין מאשרים את השמדתם של האנגרים באי אסטרטגי במצר באב אל-מנדב, נקודת חנק מרכזית לספנות העולמית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Strait-Mandeb-Island-hangars.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 15.4825,
+      "lng": 44.3755,
+      "label_en": "Yemen / Red Sea Theater",
+      "label_he": "תימן / זירת הים האדום"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-2100__c2",
+       "name_en": "Precision Strike",
+       "name_he": "תקיפה מדויקת",
+       "manufacturer": "YE",
+       "country": "YE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 2 briefly noted.",
+     "Israeli Industry (MoD tank redesign) prioritized first.",
+     "Country focus: Germany (IRIS-T), France (Reaper/Naval Group), US (CCA/USS JFK)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 2 בקצרה.",
+     "תעשייה ישראלית (תכנון מחדש של טנק המשרד) תועדפה ראשונה.",
+     "מיקוד מדינות: גרמניה (IRIS-T), צרפת (ריפר/Naval Group), ארה״ב (CCA/USS JFK)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of CCAs with crewed fighters in Emerald Flag exercise.",
+     "Development of the new Israeli tank hull and robotic interfaces.",
+     "Impact of Nvidia chip restrictions on Iranian/Chinese satellite programs.",
+     "Outcome of the restarted Thai frigate tender bidding process."
+    ],
+    "he": [
+     "שילוב ה-CCA עם מטוסי קרב מאוישים בתרגיל Emerald Flag.",
+     "פיתוח גוף הטנק הישראלי החדש וממשקי הרובוטיקה.",
+     "השפעת ההגבלות על שבבי Nvidia על תוכניות הלוויין האיראניות-סיניות.",
+     "תוצאות תהליך הגשת ההצעות במכרז הפריגטות התאילנדי המחודש."
+    ]
+   },
+   "edition_key": "2026-12-03-2100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-begins-first-tank-redesign-in-30-years-as-Eitan-APC-is-set-for-upgrade-to-fight-alongside-robots.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "For the first time in 30 years, Israel is going back to the drawing board on its tank, redesigning everything from the hull to the technology inside. The official in charge, Brig. Gen. Shai Amiel, also said the Eitan armored personnel carrier (APC) is about to get a major upgrade so it can fight alongside robots.",
+     "caption_he": "ישראל מתחילה בתכנון מחדש נרחב של טנק המערכה לראשונה זה 30 שנה לשילוב מערכות רובוטיות",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "for the first time in 30 years, israel is going back to the drawing board on its tank, redesigning everything from the hull to the technology inside. the official in charge, brig. gen. shai amiel, also said the eitan armored personnel carrier (apc) is about to get a major upgrade so it can fight alongside robots.",
+     "context_reason": "Article photo matched keywords: israel, begins, the, tank",
+     "dimensions": "1200x802",
+     "local_src": "img/2026-12-03-2100/C1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/cca-drones-off-to-exercise-emerald-flag.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "USAF CCA drones preparing for cross-country deployment to Exercise Emerald Flag.",
+     "caption_he": "כטב״מי CCA של חיל האוויר האמריקאי נערכים לפריסה חוצת-יבשת לקראת תרגיל 'Emerald Flag'.",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "usaf ‘fighter drones’ fly cross-country to their first large scale exercise",
+     "context_reason": "Article photo matched keywords: cross-country, exercise, fighter, the",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-2100/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ima_8be6e99-scaled.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems",
+     "caption_he": "חברת Naval Group ופירמת ASMAR הצ׳יליאנית חתמו על מזכר הבנות לפיתוח מערכות ימיות אוטונומיות",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "naval group and asmar sign mou to collaborate on naval autonomous systems",
+     "context_reason": "Article photo matched keywords: sign, asmar, naval, and",
+     "dimensions": "1600x1445",
+     "local_src": "img/2026-12-03-2100/D1.jpg"
+    },
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HYoj_6KWIAA9X4x.jpg?name=orig",
+     "outlet": "Rotorfocus",
+     "caption_en": "In light of the increasing number of Russian attacks, Germany will deliver an unspecified number of IRIS-T SLM missiles from Bundeswehr stocks to Ukraine at short notice. In return, Ukraine will forgo planned deliveries from the German indu",
+     "caption_he": "גרמניה תספק לאוקראינה מיירטי IRIS-T SLM נוספים על רקע הסלמת התקיפות",
+     "credit_en": "Photo via Rotorfocus",
+     "credit_he": "תמונה דרך Rotorfocus",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "in light of the increasing number of russian attacks, germany will deliver an unspecified number of iris-t slm missiles from bundeswehr stocks to ukraine at short notice. in return, ukraine will forgo planned deliveries from the german indu",
+     "context_reason": "Article photo matched keywords: missiles, stocks, the, iris-t",
+     "dimensions": "1290x847",
+     "local_src": "img/2026-12-03-2100/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3851.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Report: Nvidia chips helped Iran's satellite spot U.S. bases",
+     "caption_he": "שבבי בינה מלאכותית מוגבלים לייצוא של Nvidia קושרו ללוויין איראני המשמש לרכישת מטרות בבסיסי ארה״ב",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "report: nvidia chips helped iran's satellite spot u.s. bases",
+     "context_reason": "Article photo matched keywords: nvidia, bases, iran, satellite",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-03-2100/A2.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/EUNAVFOR-Operation-ATALANTA-Conducts-First-Shadow-Fleet-Boarding-in-Arabian-Sea-2-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+     "caption_he": "כוחות מבצע ATALANTA של האיחוד האירופי פשטו על מכלית ראשונה מ״צי הצללים״ הרוסי הכפופה לסנקציות",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "operation atalanta boards first russian shadow fleet tanker",
+     "context_reason": "Article photo matched keywords: shadow, atalanta, naval, fleet",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-03-2100/D3.jpg"
+    },
+    "C2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Strait-Mandeb-Island-hangars.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Hangars On Highly Strategic Red Sea Island Airfield Obliterated",
+     "caption_he": "האנגרים אסטרטגיים בשדה תעופה באי בים האדום הושמדו בתקיפה מדויקת",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "hangars on highly strategic red sea island airfield obliterated",
+     "context_reason": "Article photo matched keywords: island, strategic, red, airfield",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-03-2100/C2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3857.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "French Reaper drone starts patrolling the Red Sea from Djibouti",
+     "caption_he": "חיל האוויר הצרפתי פורס כטב״מי MQ-9 ריפר בג׳יבוטי למשימות מעקב בים האדום",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "french reaper drone starts patrolling the red sea from djibouti",
+     "context_reason": "Article photo matched keywords: red, french, the, djibouti",
+     "dimensions": "1400x967",
+     "local_src": "img/2026-12-03-2100/B2.jpg"
+    }
+   }
+  },
   "2026-12-03-2000": {
    "date": "2026-12-03",
    "slot": "2000",
@@ -3103,12 +3645,12 @@
      },
      "src": [
       {
-       "t": "French Air & Space Force (defense.gouv.fr)",
-       "u": "https://www.defense.gouv.fr/air/actualites/premier-vol-du-reaper-francais-ciel-djiboutien"
-      },
-      {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/french-reaper-drone-starts-patrolling-the-red-sea-from-djibouti/"
+      },
+      {
+       "t": "French Air & Space Force (defense.gouv.fr)",
+       "u": "https://www.defense.gouv.fr/air/actualites/premier-vol-du-reaper-francais-ciel-djiboutien"
       }
      ],
      "note": {
@@ -3132,6 +3674,20 @@
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Operator: French Air and Space Force • Base: BA 188, Djibouti • Platform: General Atomics MQ-9 Reaper (~32 hr endurance) • AOI: Horn of Africa, Bab al-Mandeb & Red Sea • Report Date: 2026-12-03.",
        "specs_he": "‏מפעיל: חיל האוויר והחלל הצרפתי • בסיס: BA 188 בג'יבוטי • פלטפורמה: MQ-9 Reaper (עד 32 שעות שהייה) • גזרה: קרן אפריקה והים האדום • תאריך דיווח: ‪03.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-2100"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "French Air Force Deploys MQ-9 Reaper Drones to Djibouti for Red Sea Surveillance",
+        "he": "חיל האוויר הצרפתי פורס כטב״מי MQ-9 ריפר בג׳יבוטי למשימות מעקב בים האדום"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-03-2100"
       }
      ]
     },
@@ -4059,6 +4615,10 @@
       {
        "t": "Marine Insight",
        "u": "https://www.marineinsight.com/uss-john-f-kennedy-nuclear-power-naval-station-norfolk/"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2128553841452838982"
       }
      ],
      "note": {
@@ -4082,6 +4642,20 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Ship: Future USS John F. Kennedy (CVN-79, twin A1B reactors) • Output to Shore: 34–36 MW • Project Cost: USD 7.76M • Report Date: 2026-12-01 / 2026-12-02.",
        "specs_he": "‏כלי: CVN-79 (שני כורי A1B) • הספק לחוף: 34–36 מגה-וואט • עלות הפרויקט: 7.76 מיליון דולר • תאריך: ‪01–02.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-2100"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "USS John F. Kennedy Successfully Powers Naval Station Norfolk in Historic Test",
+        "he": "נושאת המטוסים USS John F. Kennedy סיפקה בהצלחה חשמל לבסיס הצי נורפוק בניסוי היסטורי"
+       },
+       "t": "sentdefender",
+       "edition": "2026-12-03-2100"
       }
      ]
     },
@@ -12822,11 +13396,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-02-2200",
       "2026-12-03-1400",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-03-2100"
      ],
      "also": [
       {
@@ -12852,6 +13427,14 @@
        },
        "t": "EDR Magazine",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Israel Begins First Major Tank Redesign in 30 Years for Robotic Integration",
+        "he": "ישראל מתחילה בתכנון מחדש נרחב של טנק המערכה לראשונה זה 30 שנה לשילוב מערכות רובוטיות"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-03-2100"
       }
      ]
     },
@@ -14437,10 +15020,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-0600",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-03-2100"
      ],
      "also": [
       {
@@ -14458,6 +15042,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "EUNAVFOR Operation ATALANTA Boards First Sanctioned Russian Shadow Fleet Tanker",
+        "he": "כוחות מבצע ATALANTA של האיחוד האירופי פשטו על מכלית ראשונה מ״צי הצללים״ הרוסי הכפופה לסנקציות"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-03-2100"
       }
      ]
     },
