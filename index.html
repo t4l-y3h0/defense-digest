@@ -3109,9 +3109,9 @@ ${relatedContext || "None"}`;
             </tr>`;
         }).join("");
 
-        // 3. Israel & 6 Focus Countries Spotlight
+        // 3. Israel & 6 Focus Countries Spotlight (up to 5 Israel items & up to 4 per Focus Country)
         const isrSum = (syn.israel_summary && (he ? syn.israel_summary.he : syn.israel_summary.en)) || "";
-        const isrItems = ((data.israel_spotlight && data.israel_spotlight.items) || []).slice(0, 4).map(it => `
+        const isrItems = ((data.israel_spotlight && data.israel_spotlight.items) || []).slice(0, 5).map(it => `
           <div style="padding:9px 0;border-bottom:0.5px solid var(--hairline);">
             <div style="font-weight:800;font-size:0.88rem;">${esc(he ? it.headline_he : it.headline_en)}</div>
             <div style="font-size:0.8rem;color:var(--text-sec);margin:2px 0 4px;">${esc(he ? it.summary_he : it.summary_en)}</div>
@@ -3126,13 +3126,18 @@ ${relatedContext || "None"}`;
               <span style="font-size:0.74rem;font-weight:800;color:${fc.count > 0 ? "var(--crimson)" : "var(--text-ter)"};">${fc.count} ${he ? "דיווחים" : "reports"}</span>
             </div>
             ${fc.items && fc.items.length
-              ? `<div style="font-size:0.8rem;color:var(--text-sec);line-height:1.4;">• ${esc(he ? fc.items[0].headline_he : fc.items[0].headline_en)}</div>`
+              ? `<div style="display:flex;flex-direction:column;gap:5px;">${fc.items.slice(0, 4).map(it => `
+                  <div style="font-size:0.79rem;color:var(--text-sec);line-height:1.38;">
+                    • ${esc(he ? it.headline_he : it.headline_en)}
+                    <a class="wk-src-link" href="${esc(it.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="margin-inline-start:4px;">${esc(it.source_title || "↗")} ↗</a>
+                  </div>
+                `).join("")}</div>`
               : `<div style="font-size:0.78rem;color:var(--text-ter);font-style:italic;">${he ? "0 אירועי רכש/פיתוח מהותיים השבוע" : "0 major milestones this week"}</div>`
             }
           </div>
         `).join("");
 
-        // 4. Adversary Capability Tests & Next-Week Watch
+        // 4. Adversary Capability Tests & Next-Week Watch (up to 2 verified moves each)
         const advHtml = (data.adversary_radar || []).map(adv => `
           <div class="wk-fc-card ${state.weeklyCountry === adv.code ? "active" : ""}" onclick="setWeeklyCountryFilter('${esc(adv.code)}')">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
@@ -3140,7 +3145,12 @@ ${relatedContext || "None"}`;
               <span style="font-size:0.74rem;font-weight:800;color:var(--crimson);">${adv.count}</span>
             </div>
             ${adv.items && adv.items.length
-              ? `<div style="font-size:0.8rem;color:var(--text-sec);line-height:1.4;">${esc(he ? adv.items[0].headline_he : adv.items[0].headline_en)}</div>`
+              ? `<div style="display:flex;flex-direction:column;gap:5px;">${adv.items.slice(0, 2).map(it => `
+                  <div style="font-size:0.79rem;color:var(--text-sec);line-height:1.38;">
+                    • ${esc(he ? it.headline_he : it.headline_en)}
+                    <a class="wk-src-link" href="${esc(it.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="margin-inline-start:4px;">${esc(it.source_title || "↗")} ↗</a>
+                  </div>
+                `).join("")}</div>`
               : `<div style="font-size:0.78rem;color:var(--text-ter);">${he ? "ללא חשיפת אמל״ח חריגה השבוע" : "No major new test confirmed"}</div>`
             }
           </div>
@@ -3182,7 +3192,7 @@ ${relatedContext || "None"}`;
               <h2 class="wk-title">${he ? "סיכום מנהלים שבועי — Defense Pulse" : "Weekly Executive Intelligence Brief"}</h2>
               <p class="wk-thesis">${esc(thesis)}</p>
               <div class="wk-export-bar">
-                <a class="wk-export-btn primary" href="${esc(deckPdfUrl)}" target="_blank" download>📄 ${he ? "הורד מצגת 16:9 (PDF)" : "Download 16:9 Deck (PDF)"}</a>
+                <a class="wk-export-btn primary" href="${esc(deckPdfUrl)}" target="_blank" download>📄 ${he ? "הורד מצגת 16:9 בהירה להדפסה (PDF)" : "Download Light Print-Ready 16:9 Deck (PDF)"}</a>
                 <a class="wk-export-btn" href="${esc(deckHtmlUrl)}" target="_blank" rel="noopener">🖥️ ${he ? "פתח מצגת אינטראקטיבית (16:9)" : "Open Interactive 16:9 Deck"}</a>
                 <button type="button" class="wk-export-btn" onclick="exportWeeklyDealsCsv()">📥 ${he ? "יצוא עסקאות (CSV)" : "Export Deals (CSV)"}</button>
                 <button type="button" class="wk-export-btn" onclick="shareWeeklyBrief()">📤 ${he ? "שתף" : "Share"}</button>
