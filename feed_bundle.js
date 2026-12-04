@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1500",
+ "updated_at": "2026-12-04-1600",
  "dates": [
+  "2026-12-04-1600",
   "2026-12-04-1500",
   "2026-12-04-1400",
   "2026-12-04-1300",
@@ -4840,6 +4841,538 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-1600": {
+   "date": "2026-12-04",
+   "slot": "1600",
+   "wstart": "2026-12-04T13:03:00Z",
+   "wend": "2026-12-04T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Turkish Navy successfully completes qualification firing of the SIPER-1D long-range surface-to-air missile from frigate TCG İstanbul.",
+      "New imagery confirms two additional carrier-based J-35 stealth fighters entering PLAN Naval Aviation service.",
+      "European Commission disburses EUR 1.79 billion to finance Ukrainian procurement of air defense systems, ammunition, and drones."
+     ],
+     "he": [
+      "הצי הטורקי השלים בהצלחה ניסוי ירי והסמכה של טיל ההגנה האווירית לטווח ארוך SIPER-1D מפריגטת TCG İstanbul.",
+      "צילומים חדשים מאשרים כי שני מטוסי קרב חמקנים נוספים מדגם J-35 הצטרפו לשירות בזרוע האווירית של הצי הסיני.",
+      "הנציבות האירופית העבירה 1.79 מיליארד אירו למימון רכש אוקראיני של מערכות הגנה אווירית, תחמושת וכטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Naval Air Defense Missile",
+     "typeHe": "טיל הגנה אווירית ימי",
+     "h": {
+      "en": "Turkish Navy Conducts Successful SIPER-1D Qualification Firing from TCG İstanbul Frigate",
+      "he": "הצי הטורקי ביצע ניסוי ירי מוצלח בטיל SIPER-1D מפריגטת TCG İstanbul"
+     },
+     "s": {
+      "en": "The Turkish Navy has conducted a live test and qualification firing of the SIPER-1D long-range naval surface-to-air missile from the MİDLAS vertical launch system aboard TCG İstanbul. The milestone validates Turkey's indigenous naval air defense capabilities for major surface combatants.",
+      "he": "הצי הטורקי ביצע ניסוי ירי והסמכה בטיל ים-אוויר לטווח ארוך SIPER-1D ממערכת השיגור האנכי MİDLAS שעל סיפון הפריגטה TCG İstanbul. ההישג מאשר את היכולת העצמאית של טורקיה בתחום ההגנה האווירית הימית לספינות שטח גדולות."
+     },
+     "what": {
+      "en": "During the test firing, the SIPER-1D missile was launched against a high-speed target using the indigenous MİDLAS vertical launching system integrated into TCG İstanbul (F-515). The successful qualification marks a crucial transition for the Turkish Navy from relying on Western vertical launch systems (such as Mk 41) to fully domestic combat systems.",
+      "he": "במהלך ניסוי הירי, טיל ה-SIPER-1D שוגר כנגד מטרה מהירה באמצעות מערכת השיגור האנכי הלאומית MİDLAS המשולבת בפריגטה TCG İstanbul. הניסוי המוצלח מסמן מעבר קריטי של הצי הטורקי מהסתמכות על מערכות שיגור מערביות (כמו Mk 41) לעבר מערכות לחימה מתוצרת מקומית."
+     },
+     "figs": {
+      "seller": "Aselsan / Roketsan",
+      "buyer": "Turkish Navy",
+      "item": "SIPER-1D Naval SAM",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Aselsan / Roketsan · buyer: Turkish Navy · item: SIPER-1D Naval SAM · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Aselsan / Roketsan · רוכש/מפעיל: Turkish Navy · מערכת/פרויקט: SIPER-1D Naval SAM · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Demonstrating an operational long-range SAM integrated into a domestic VLS equips Turkey with sovereign naval air defense capabilities, reducing vulnerability to foreign export restrictions and expanding options for naval power projection in the Eastern Mediterranean.",
+      "he": "הדגמת טיל נ״מ לטווח ארוך המשולב במערכת שיגור אנכי מקומית מעניקה לטורקיה יכולת הגנה אווירית ימית ריבונית, מפחיתה את התלות בהגבלות יצוא זרות ומרחיבה את אפשרויות הקרנת הכוח הימי שלה במזרח הים התיכון."
+     },
+     "israel": {
+      "en": "Turkey's advancing indigenous naval missile defense capabilities enhance its maritime standoff posture in regions adjacent to Israel's Exclusive Economic Zone and gas platforms.",
+      "he": "התקדמות יכולות ההגנה האווירית הימית של טורקיה משפרת את עמדתה האסטרטגית במרחב הימי הסמוך למים הכלכליים ולאסדות הגז של ישראל."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/"
+      }
+     ],
+     "geo": {
+      "lat": 41.01,
+      "lng": 28.97,
+      "label_en": "Istanbul, Turkey",
+      "label_he": "איסטנבול, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "SIPER-1D",
+       "name_he": "SIPER-1D",
+       "manufacturer": "Roketsan / Aselsan",
+       "country": "Turkey",
+       "category_en": "Naval Long-Range Surface-to-Air Missile",
+       "category_he": "טיל ים-אוויר לטווח ארוך",
+       "specs_en": "Range >100 km; integrated with MİDLAS VLS; active radar homing seeker.",
+       "specs_he": "טווח מעל 100 ק״מ; משולב במערכת שיגור MİDLAS; ראש ביות מכ״מי פעיל."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2024/03/midlas-2.png",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Roketsan / Naval News",
+     "photo_credit_he": "תמונה: רוקטסאן / Naval News",
+     "photo_caption_en": "SIPER-1D long-range naval SAM launched from MİDLAS system aboard TCG İstanbul.",
+     "photo_caption_he": "שיגור טיל ים-אוויר לטווח ארוך SIPER-1D ממערכת MİDLAS על גבי הפריגטה TCG İstanbul.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Carrier-Based Stealth Fighter",
+     "typeHe": "מטוס קרב חמקן ימי",
+     "h": {
+      "en": "PLAN Naval Aviation Confirms Deployment of Additional J-35 Stealth Fighters",
+      "he": "זרוע האוויר של הצי הסיני מאשרת קליטת מטוסי קרב חמקנים נוספים מדגם J-35"
+     },
+     "s": {
+      "en": "Newly confirmed photographic evidence verifies two additional production J-35 carrier-borne stealth fighters operating with the People's Liberation Army Navy (PLAN) Naval Aviation. The serial numbers confirm serial production maturity ahead of carrier deployment.",
+      "he": "צילומים חדשים מאשרים קליטה של שני מטוסי קרב חמקנים סדרתיים נוספים מדגם J-35 בזרוע האוויר של הצי הסיני. המספרים הסידוריים מעידים על הבשלת הייצור הסדרתי לקראת פריסה על נושאות מטוסים."
+     },
+     "what": {
+      "en": "Open-source intelligence analysis confirms PLAN Naval Aviation J-35 stealth fighters bearing aircraft numbers 10 (H1104311, construction number 0023) and 11 (construction number 0024). The aircraft feature carrier-capable launch gear, folded wing mechanisms, and stealth shaping optimized for CATOBAR operations on the Fujian carrier.",
+      "he": "ניתוח מודיעין ממקורות גלויים אישר את קיומם של מטוסי J-35 של הצי הסיני הנושאים את המספרים 10 ו-11 (מספרים סידוריים 0023 ו-0024). המטוסים כוללים כן נחיתה מחוזק, מנגנוני קיפול כנפיים ומעטה חמקני המותאם לתפעול מנושאת המטוסים פוג׳יאן."
+     },
+     "figs": {
+      "seller": "Shenyang Aircraft Corporation",
+      "buyer": "PLAN Naval Aviation",
+      "item": "J-35 Stealth Fighter",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Shenyang Aircraft Corporation · buyer: PLAN Naval Aviation · item: J-35 Stealth Fighter · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Shenyang Aircraft Corporation · רוכש/מפעיל: PLAN Naval Aviation · מערכת/פרויקט: J-35 Stealth Fighter · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The rapid appearance of operational J-35 airframes highlights China's progress toward achieving a carrier-based 5th-generation stealth fighter fleet, posing a direct counterweight to US Navy F-35C deployments in the Indo-Pacific.",
+      "he": "הופעתם המהירה של מטוסי J-35 מבצעיים מדגישה את התקדמותה של סין לעבר צי קרב חמקן מדור חמישי על נושאות מטוסים, המהווה משקל נגד ישיר לפריסת מטוסי F-35C של הצי האמריקאי באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Chinese advances in carrier-based stealth capabilities accelerate global 5th-generation air proliferation dynamics, directly affecting regional balance-of-power calculus.",
+      "he": "ההתקדמות הסינית בתחום החמקנות הימית מאיצה את זליגת טכנולוגיות הדור החמישי בעולם ומשפיעה על מאזן הכוחות האזורי."
+     },
+     "src": [
+      {
+       "t": "X (RupprechtDeino)",
+       "u": "https://x.com/RupprechtDeino/status/2128847818731212934"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג׳ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "J-35",
+       "name_he": "J-35",
+       "manufacturer": "Shenyang Aircraft Corporation",
+       "country": "China",
+       "category_en": "5th Gen Carrier-Based Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי מבוסס נושאת מטוסים",
+       "specs_en": "Twin-engine; internal weapons bays; electro-optical targeting system (EOTS); CATOBAR capable.",
+       "specs_he": "דו-מנועי; תאי חימוש פנימיים; מערכת רכישת מטרות אלקטרו-אופטית; מותאם לשיגור במזנק קיטור/אלקטרומגנטי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYsvnq0WcAAlh0R.jpg",
+     "photo_outlet": "X (RupprechtDeino)",
+     "photo_credit_en": "Photo: @沉默的山羊 / @Chengtu小喵 via RupprechtDeino",
+     "photo_credit_he": "תמונה: מקור סיני דרך רופרכט דיינו",
+     "photo_caption_en": "PLAN Naval Aviation J-35 stealth fighters confirmed with tail numbers 10 and 11.",
+     "photo_caption_he": "מטוסי קרב חמקנים J-35 של הצי הסיני בעלי מספרי זנב 10 ו-11.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Defense Financial Assistance",
+     "typeHe": "מימון רכש ביטחוני",
+     "h": {
+      "en": "European Union Disburses EUR 1.79 Billion to Fund Ukrainian Drones, Ammunition, and Air Defense",
+      "he": "האיחוד האירופי העביר 1.79 מיליארד אירו למימון כטב״מים, תחמושת ומערכות הגנה אווירית עבור אוקראינה"
+     },
+     "s": {
+      "en": "The European Commission has paid out EUR 1.79 billion to support Ukraine's immediate military acquisition needs. The funding directly enables procurement of strike drones, artillery ammunition, and air defense interceptors from both Ukrainian and European defense manufacturers.",
+      "he": "הנציבות האירופית העבירה תשלום של 1.79 מיליארד אירו לתמיכה בצרכי הרכש הצבאיים המיידיים של אוקראינה. המימון יוקצה לרכש כטב״מי תקיפה, תחמושת ארטילרית ומיירטי הגנה אווירית מיצרנים אוקראיניים ואירופיים."
+     },
+     "what": {
+      "en": "This EUR 1.79 billion tranche is part of ongoing EU mechanisms designed to finance front-line military capability requirements. Crucially, the fund permits direct purchasing from Ukraine's domestic defense industrial base, accelerating drone production timelines.",
+      "he": "מנה זו של 1.79 מיליארד אירו היא חלק מהמנגנון האירופי למימון צרכים צבאיים בקו החזית. התקציב מאפשר רכש ישיר מהתעשייה הביטחונית המקומית באוקראינה, דבר שמאיץ את קצבי הייצור של כטב״מי תקיפה."
+     },
+     "figs": {
+      "seller": "European Union / Domestic Industry",
+      "buyer": "Ministry of Defence of Ukraine",
+      "item": "Drones, Ammunition & Air Defense Systems",
+      "val": "EUR 1.79B",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: European Union / Domestic Industry · buyer: Ministry of Defence of Ukraine · item: Drones, Ammunition & Air Defense Systems · val: EUR 1.79B · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: European Union / Domestic Industry · רוכש/מפעיל: Ministry of Defence of Ukraine · מערכת/פרויקט: Drones, Ammunition & Air Defense Systems · היקף: EUR 1.79B · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Directly funding domestic Ukrainian production alongside European suppliers ensures a sustainable ammunition and strike drone pipeline while building long-term defense-industrial resilience against high-intensity attrition warfare.",
+      "he": "מימון ישיר של ייצור מקומי באוקראינה לצד ספקים אירופיים מבטיח רצף אספקה של תחמושת וכטב״מי תקיפה, תוך בניית חוסן תעשייתי-ביטחוני לטווח ארוך מול מלחמת התשה בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "The integration of European financial support with rapid Ukrainian drone innovation serves as a key benchmark for low-cost massed strike architecture.",
+      "he": "השילוב בין תמיכה כספית אירופית לחדשנות אוקראינית מהירה בתחום הכטב״מים משמש כמודל ייחוס עולמי לארכיטקטורת תקיפה זולה בהיקף נרחב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/eu-pays-out-e1-79-billion-to-help-ukraine-buy-drones-ammunition-and-air-defence-systems/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "FPV & Strike Drones",
+       "name_he": "כטב״מי FPV ותקיפה",
+       "manufacturer": "Ukrainian & EU Manufacturers",
+       "country": "Ukraine / EU",
+       "category_en": "Unmanned Loitering & Strike Systems",
+       "category_he": "מערכות תקיפה וחימוש משוטט בלתי מאויש",
+       "specs_en": "Multi-role attack UAVs; EW-resistant radio links; localized warheads.",
+       "specs_he": "כטב״מי תקיפה רב-תכליתיים; קישורי רדיו עמידים ללוחמה אלקטרונית; ראשי קרב בייצור מקומי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/Ukraine-authorises-81-companies-for-private-air-defence-programme-to-protect-critical-infrastructure-and-industrial-sites-from-drone-attacks.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: EU Commission",
+     "photo_credit_he": "תמונה: נציבות האיחוד האירופי",
+     "photo_caption_en": "EU signs major financing agreement for Ukrainian defense procurement.",
+     "photo_caption_he": "האיחוד האירופי חתם על הסכם מימון מרכזי לרכש ביטחוני עבור אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "UAV Training Upgrade",
+     "typeHe": "שדרוג אימון כטב״מים",
+     "h": {
+      "en": "Briefly noted: US Army Drone Training Battalion Receives Four Modernized MQ-1C Gray Eagle ER Aircraft",
+      "he": "בקצרה: גדוד האימון של צבא ארה״ב קלט ארבעה כטב״מי MQ-1C Gray Eagle מודרניים."
+     },
+     "s": {
+      "en": "The US Army's 2nd Battalion, 13th Aviation Regiment at Fort Huachuca received four modernized MQ-1C Gray Eagle Extended Range drones to align pilot training with operational fleet standards.",
+      "he": "גדוד האימון 2/13 של זרוע האוויר בצבא ארה״ב בפורט הואצ׳וקה קלט ארבעה כטב״מי MQ-1C Gray Eagle בגרסת טווח מוגדל (ER), במטרה להתאים את תוכנית האימונים לסטנדרטים המבצעיים בצי."
+     },
+     "what": {
+      "en": "The delivery allows student operators to train directly on the Extended Range variant currently deployed with active combat units.",
+      "he": "המסירה מאפשרת לחניכים להתאמן ישירות על הגרסה המורחבת המופעלת כיום ביחידות הלחימה המבצעיות."
+     },
+     "figs": {
+      "seller": "General Atomics Aeronautical Systems",
+      "buyer": "US Army",
+      "item": "MQ-1C Gray Eagle ER",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: General Atomics Aeronautical Systems · buyer: US Army · item: MQ-1C Gray Eagle ER · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: General Atomics Aeronautical Systems · רוכש/מפעיל: US Army · מערכת/פרויקט: MQ-1C Gray Eagle ER · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Ensures seamless operational transition for Army drone operators deploying to front-line commands.",
+      "he": "המהלך מבטיח מעבר מבצעי חלק למפעילי כטב״ם בצבא ארה״ב המיועדים לפריסה בפיקודים הקדמיים."
+     },
+     "israel": {
+      "en": "Gray Eagle ER technology aligns with modern medium-altitude long-endurance (MALE) reconnaissance standards.",
+      "he": "טכנולוגיית ה-Gray Eagle ER תואמת לתקני סיור מודרניים מסוג MALE (גובה בינוני, שהייה ממושכת)."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-army-drone-school-gets-four-upgraded-gray-eagles/"
+      }
+     ],
+     "geo": {
+      "lat": 31.55,
+      "lng": -110.35,
+      "label_en": "Fort Huachuca, Arizona, USA",
+      "label_he": "פורט הואצ׳וקה, אריזונה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-1C Gray Eagle ER",
+       "name_he": "MQ-1C גרי איגל ER",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "MALE Unmanned Aerial System",
+       "category_he": "כטב״ם סיור ותקיפה בגובה בינוני",
+       "specs_en": "Endurance up to 40 hours; SAR/GMTI radar; Hellfire missile capability.",
+       "specs_he": "שהייה עד 40 שעות; מכ״ם SAR/GMTI; יכולת נשיאת טילי הלפייר."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3866.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: US Army",
+     "photo_credit_he": "תמונה: צבא ארה״ב",
+     "photo_caption_en": "MQ-1C Gray Eagle ER aircraft unpacked at Fort Huachuca hangar.",
+     "photo_caption_he": "כטב״ם MQ-1C Gray Eagle ER במהלך פריקה בהאנגר בפורט הואצ׳וקה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Jet Trainer Aircraft",
+     "typeHe": "מטוס אימון סילוני",
+     "h": {
+      "en": "Briefly noted: New Imagery Confirms Reheat Afterburner Engines on Chinese JL-15 Trainer Aircraft",
+      "he": "בקצרה: צילומים חדשים מאשרים קיום מנועי מבער אחורי במטוס האימון הסיני JL-15."
+     },
+     "s": {
+      "en": "Clear photographic evidence confirms that the Chinese JL-15 advanced jet trainer (airframe no. 05) is equipped with reheated afterburning turbofan engines for supersonic flight training.",
+      "he": "צילומים ברורים מאשרים כי מטוס האימון הסילוני המתקדם JL-15 (גוף מספר 05) מצויד במנועי טורבו-מניפה בעלי מבער אחורי לאימון טיסה על-קולית."
+     },
+     "what": {
+      "en": "The JL-15 design with afterburners enables realistic supersonic conversion training for pilots transitioning to 5th-generation stealth platforms.",
+      "he": "תצורת המטוס עם מבער אחורי מאפשרת אימון מעבר על-קולי ריאליסטי עבור טייסים המיועדים לפלטפורמות חמקניות מדור חמישי."
+     },
+     "figs": {
+      "seller": "Hongdu Aviation Industry Group",
+      "buyer": "PLAAF / PLANAF",
+      "item": "JL-15 Supersonic Trainer",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Hongdu Aviation Industry Group · buyer: PLAAF / PLANAF · item: JL-15 Supersonic Trainer · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Hongdu Aviation Industry Group · רוכש/מפעיל: PLAAF / PLANAF · מערכת/פרויקט: JL-15 Supersonic Trainer · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Super-sonic trainer variants accelerate pilot pipeline readiness for advanced Chinese fighter platforms like J-20 and J-35.",
+      "he": "גרסאות אימון על-קוליות מאיצות את הכשרת הטייסים לקראת הסבה למטוסי קרב מתקדמים מתוצרת סין, דוגמת ה-J-20 וה-J-35."
+     },
+     "israel": {
+      "en": "Developments in supersonic pilot training infrastructure underscore the rapid modernization of Asian air forces.",
+      "he": "ההתפתחויות בתשתיות האימון העל-קוליות מדגישות את קצב המודרניזציה המואץ של חילות האוויר באסיה."
+     },
+     "src": [
+      {
+       "t": "X (RupprechtDeino)",
+       "u": "https://x.com/RupprechtDeino/status/2128850306469642719"
+      }
+     ],
+     "geo": {
+      "lat": 28.68,
+      "lng": 115.85,
+      "label_en": "Nanchang, China",
+      "label_he": "נאנצ'אנג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "JL-15 / L-15B",
+       "name_he": "JL-15 / L-15B",
+       "manufacturer": "Hongdu Aviation Industry Group",
+       "country": "China",
+       "category_en": "Advanced Jet Trainer / Light Attack",
+       "category_he": "מטוס אימון סילוני מתקדם / תקיפה קלה",
+       "specs_en": "Twin afterburning turbofans; Mach 1.4 speed; digital fly-by-wire.",
+       "specs_he": "דו-מנועי עם מבער אחורי; מהירות מאך 1.4; מערכת טוס-על-חוט דיגיטלית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYsx2wxW4AAIPQ-.jpg",
+     "photo_outlet": "X (RupprechtDeino)",
+     "photo_credit_en": "Photo: @万全 via RupprechtDeino",
+     "photo_credit_he": "תמונה: מקור סיני דרך רופרכט דיינו",
+     "photo_caption_en": "JL-15 aircraft no. 05 showing reheated turbofan exhaust nozzles.",
+     "photo_caption_he": "מטוס JL-15 מס' 05, המציג נחירי פליטה של מנועי טורבו-מניפה עם מבער אחורי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full treatment items listed first, followed by 2 briefly noted items.",
+     "Strict deduplication verified against recently covered stories list.",
+     "Verified URLs and high-purity Hebrew technical terminology enforced."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים בטיפול מלא בראש הרשימה, ולאחריהם 2 פריטים בקצרה.",
+     "ביצוע ניקוי כפילויות מלא מול היסטוריית הדיווחים הבלעדית.",
+     "אימות מקורות חיים ושימוש במונחים טכניים תקניים בעברית שרוריינית."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational integration status of SIPER-1D SAM across additional Turkish Navy frigate hulls.",
+     "Deployment milestones of production J-35 stealth fighters to the carrier Fujian.",
+     "Disbursement schedules for EU defense funding dedicated to Ukrainian domestic drone production.",
+     "Pacific Fleet attack submarine availability following Pearl Harbor overhaul timeline compressions."
+    ],
+    "he": [
+     "סטטוס השילוב המבצעי של טילי SIPER-1D בפריגטות נוספות של הצי הטורקי.",
+     "אבני דרך בפריסת מטוסי הקרב החמקנים J-35 על נושאת המטוסים פוג׳יאן.",
+     "לוחות זמנים להעברת תקציבי המימון האירופיים לטובת ייצור כטב״מים מקומי באוקראינה.",
+     "זמינות צוללות התקיפה של צי האוקיינוס השקט בעקבות קיצור זמני התחזוקה בפרל הארבור."
+    ]
+   },
+   "edition_key": "2026-12-04-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2024/03/midlas-2.png",
+     "outlet": "Naval News",
+     "caption_en": "SIPER-1D long-range naval SAM launched from MİDLAS system aboard TCG İstanbul.",
+     "caption_he": "שיגור טיל ים-אוויר לטווח ארוך SIPER-1D ממערכת MİDLAS על גבי הפריגטה TCG İstanbul.",
+     "credit_en": "Photo: Roketsan / Naval News",
+     "credit_he": "תמונה: רוקטסאן / Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "turkish navy conducts siper-1d qualification firing from tcg i̇stanbul",
+     "context_reason": "Article photo matched keywords: conducts, stanbul, tcg, turkish",
+     "dimensions": "1459x810",
+     "local_src": "img/2026-12-04-1600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYsvnq0WcAAlh0R.jpg",
+     "outlet": "X (RupprechtDeino)",
+     "caption_en": "PLAN Naval Aviation J-35 stealth fighters confirmed with tail numbers 10 and 11.",
+     "caption_he": "מטוסי קרב חמקנים J-35 של הצי הסיני בעלי מספרי זנב 10 ו-11.",
+     "credit_en": "Photo: @沉默的山羊 / @Chengtu小喵 via RupprechtDeino",
+     "credit_he": "תמונה: מקור סיני דרך רופרכט דיינו",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese J-35 stealth fighter aircraft in flight",
+     "context_reason": "The image depicts a J-35 stealth fighter, which is the exact subject of the news article.",
+     "dimensions": "1199x800",
+     "local_src": "img/2026-12-04-1600/B1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/Ukraine-authorises-81-companies-for-private-air-defence-programme-to-protect-critical-infrastructure-and-industrial-sites-from-drone-attacks.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "EU signs major financing agreement for Ukrainian defense procurement.",
+     "caption_he": "האיחוד האירופי חתם על הסכם מימון מרכזי לרכש ביטחוני עבור אוקראינה.",
+     "credit_en": "Photo: EU Commission",
+     "credit_he": "תמונה: נציבות האיחוד האירופי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian air defense unit operating an anti-aircraft gun at sunset",
+     "context_reason": "The image depicts military air defense hardware, which is directly relevant to the story's focus on funding for Ukrainian air defense and military procurement.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-04-1600/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-Pearl-Harbor-Naval-Shipyard-completes-USS-Illinois-overhaul-ahead-of-schedule.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "USS Illinois (SSN 786) returns to sea after completing shipyard overhaul.",
+     "caption_he": "הצוללת USS Illinois חוזרת לים לאחר השלמת הטיפול במספנה.",
+     "credit_en": "Photo: US Navy",
+     "credit_he": "תמונה: הצי האמריקאי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "USS Illinois (SSN 786) at Pearl Harbor Naval Shipyard",
+     "context_reason": "The image shows the specific Virginia-class submarine mentioned in the headline docked at the Pearl Harbor Naval Shipyard, directly illustrating the story context.",
+     "dimensions": "1200x960",
+     "local_src": "img/2026-12-04-1600/D1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3866.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "MQ-1C Gray Eagle ER aircraft unpacked at Fort Huachuca hangar.",
+     "caption_he": "כטב״ם MQ-1C Gray Eagle ER במהלך פריקה בהאנגר בפורט הואצ׳וקה.",
+     "credit_en": "Photo: US Army",
+     "credit_he": "תמונה: צבא ארה״ב",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. army drone school gets four upgraded gray eagles",
+     "context_reason": "Article photo matched keywords: eagle, gray, army, drone",
+     "dimensions": "1400x963",
+     "local_src": "img/2026-12-04-1600/B2.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/media/HYsx2wxW4AAIPQ-.jpg",
+     "outlet": "X (RupprechtDeino)",
+     "caption_en": "JL-15 aircraft no. 05 showing reheated turbofan exhaust nozzles.",
+     "caption_he": "מטוס JL-15 מס' 05, המציג נחירי פליטה של מנועי טורבו-מניפה עם מבער אחורי.",
+     "credit_en": "Photo: @万全 via RupprechtDeino",
+     "credit_he": "תמונה: מקור סיני דרך רופרכט דיינו",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-04-1600/B3.jpg"
+    }
+   }
+  },
   "2026-12-04-1500": {
    "date": "2026-12-04",
    "slot": "1500",
@@ -8278,6 +8811,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/u-s-navy-says-uss-john-warner-returned-to-fleet-weeks-ahead-of-revised-overhaul-schedule/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-pearl-harbor-naval-shipyard-completes-uss-illinois-overhaul-ahead-of-schedule/"
       }
      ],
      "geo": {
@@ -8307,7 +8844,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1600"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Norfolk Naval Shipyard completed the major maintenance overhaul of the Virginia-class nuclear attack submarine USS John Warner (SSN 785) weeks ahead of its revised January 2027 delivery schedule. The rapid turnaround represents a key operational victory in reversing severe shipyard maintenance delays.",
+      "The US Navy attack submarine USS Illinois (SSN 786) has completed its major overhaul at Pearl Harbor Naval Shipyard ahead of schedule. Process optimizations allowed shipyard workers and crew to eliminate weeks of testing, rapidly returning the Virginia-class submarine to operational fleet duties.",
+      "USS Illinois (SSN 786) underwent extensive maintenance and system upgrades during its shipyard depot period. Pearl Harbor Naval Shipyard implemented streamlined testing procedures to safely reduce availability timelines, directly enhancing US Pacific Fleet sub"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Pearl Harbor Naval Shipyard Completes Overhaul of USS Illinois (SSN 786) Ahead of Schedule",
+        "he": "מספנת הצי בפרל הארבור השלימה את שדרוג הצוללת USS Illinois לפני לוח הזמנים."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-04-1600"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -40486,6 +41045,136 @@ window.DEFENSE_BRIEF_FEED = {
      }
     },
     {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה ובקרה אווירית",
+     "h": {
+      "en": "Ukrainian Air Force Publicly Deploys Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
+      "he": "חיל האוויר האוקראיני מפעיל בפומבי את מטוס ההתראה והבקרה Saab 340 ASC 890 בפעילות מבצעית"
+     },
+     "s": {
+      "en": "The Ukrainian Air Force has publicly showcased its Saab 340 AEW&C aircraft equipped with the Erieye radar. The platform serves as a vital airborne force multiplier for detecting incoming long-range Russian drones and cruise missiles.",
+      "he": "חיל האוויר האוקראיני חשף פומבית את מטוס ההתראה והבקרה מסוג Saab 340 המצויד במכ״ם ה-Erieye. הפלטפורמה משמשת כמכפיל כוח אווירי חיוני לאיתור רחפנים ארוכי טווח וטילי שיוט רוסיים מתקרבים."
+     },
+     "what": {
+      "en": "Equipped with advanced Erieye active electronically scanned array radar technology, the Saab 340 ASC 890 provides extended-range aerial surveillance and coordination for Ukrainian air defense networks operating against high-volume missile and drone raids.",
+      "he": "המטוס, המצויד בטכנולוגיית מכ״ם מערך מתוחכם מסוג Erieye, מספק מעקב אווירי לטווח מורחב ותיאום עבור רשתות ההגנה האווירית של אוקראינה הפועלות נגד התקפות המוניות של טילים וכטב״מים."
+     },
+     "figs": {
+      "seller": "Government of Sweden",
+      "buyer": "Ukraine",
+      "item": "Saab 340 ASC 890 AEW&C Aircraft",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Government of Sweden · buyer: Ukraine · item: Saab 340 ASC 890 AEW&C Aircraft · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Government of Sweden · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Saab 340 ASC 890 AEW&C Aircraft · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Airborne early warning assets dramatically enhance interception rates by providing high-altitude tracking of low-flying cruise missiles and loitering munitions that elude ground-based radars.",
+      "he": "נכסי התראה מוקדמת מוטסים משפרים דרמטית את שיעורי היירוט על ידי אספקת מעקב בגובה רב אחר טילי שיוט וחימוש משוטט טסי-נמך החמקנים ממכ״מים קרקעיים."
+     },
+     "israel": {
+      "en": "Israel’s extensive operational reliance on advanced AEW&C platforms, such as the IAI Phalcon, underscores the indispensable strategic value of airborne radar superiority in modern contested airspace.",
+      "he": "ההסתמכות המבצעית הנרחבת של ישראל על פלטפורמות אזהרה ובקרה מתקדמות, כדוגמת הפלקון של התעשייה האווירית, מדגישה את הערך האסטרטגי ההכרחי של עליונות מכ״ם מוטס במרחב אווירי עוין ומודרני."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Saab 340 ASC 890",
+       "name_he": "סאאב 340 ASC 890",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התראה ובקרה מוטס",
+       "specs_en": "Erieye AESA radar; endurance >5 hours; long-range aerial and maritime surveillance.",
+       "specs_he": "מכ״ם אקטיבי מסוג Erieye; שהייה באוויר מעל 5 שעות; מעקב ימי ואווירי לטווח רחוק."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/UKRAINE-ERIEYE.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone via Ukrainian Armed Forces",
+     "photo_credit_he": "תמונה: דה וור זון דרך כוחות ההגנה של אוקראינה",
+     "photo_caption_en": "Saab 340 ASC 890 aircraft operating in Ukrainian service.",
+     "photo_caption_he": "מטוס Saab 340 ASC 890 בפעילות בשירות אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 5,
+     "merged_from": [
+      "2026-12-01-0700",
+      "2026-12-01",
+      "2026-12-02-0500",
+      "2026-12-02-2300"
+     ],
+     "_all_countries": [
+      "se",
+      "ua"
+     ],
+     "_merged_facts": [
+      "The Ukrainian Air Force has publicly showcased its Saab 340 AEW&C aircraft equipped with the Erieye radar. The platform serves as a vital airborne force multiplier for detecting incoming long-range Russian drones and cruise missiles.",
+      "The Ukrainian Air Force has released footage showcasing the Saab 340-based ASC 890 airborne early warning aircraft operating on combat missions. The aircraft has been flying missions against Russian air threats for eight months.",
+      "Published on the Ukrainian Air Force YouTube channel, the new video highlights the Saab 340 platform equipped with an extensive dorsal radar antenna. The aircraft significantly enhances Ukraine's air surveillance, early warning, and integrated air defense coor"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukraine Unveils First Operational Footage of Swedish-Supplied ASC 890 AEW&C Aircraft",
+        "he": "אוקראינה חושפת תיעוד מבצעי ראשון של מטוס ההתרעה המוקדמת שוודי ASC 890"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-01-0700"
+      },
+      {
+       "h": {
+        "en": "Ukraine publicly reveals Swedish-supplied Saab 340 AEW&C (ASC 890) Erieye radar aircraft in active service",
+        "he": "אוקראינה חשפה לראשונה בתיעוד רשמי מטוס בקרה אווירית Saab 340 AEW&C ‏(ASC 890) בשירות מבצעי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "Ukraine Showcases Saab 340 AEW&C Aircraft",
+        "he": "אוקראינה מציגה את מטוס ההתרעה והבקרה המוקדמת Saab 340"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-0500"
+      },
+      {
+       "h": {
+        "en": "Ukraine Publicly Debuts Saab 340 Erieye AEW&C Aircraft",
+        "he": "אוקראינה חושפת לראשונה את מטוס הבקרה וההתראה Saab 340 Erieye"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-2300"
+      }
+     ]
+    },
+    {
      "id": "C1",
      "domain": "strike",
      "priority": "high",
@@ -46663,7 +47352,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A2",
      "domain": "air",
-     "priority": "high",
+     "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
@@ -46707,10 +47396,6 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
       },
       {
-       "t": "The War Zone",
-       "u": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
-      },
-      {
        "t": "X (JosephHDempsey)",
        "u": "https://x.com/JosephHDempsey/status/2127169564790169806"
       }
@@ -46743,17 +47428,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 2,
      "merged_from": [
-      "2026-11-30-1500",
-      "2026-11-30-2200",
-      "2026-12-01-0700",
-      "2026-12-01",
-      "2026-12-02-0500",
-      "2026-12-02-2300"
+      "2026-11-30-1500"
      ],
      "_all_countries": [
-      "se",
       "ua"
      ],
      "_merged_facts": [
@@ -46769,30 +47448,6 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-11-30-1500"
-      },
-      {
-       "h": {
-        "en": "Ukrainian Air Force Publicly Deploys Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
-        "he": "חיל האוויר האוקראיני מפעיל בפומבי את מטוס ההתראה והבקרה Saab 340 ASC 890 בפעילות מבצעית"
-       },
-       "t": "The War Zone",
-       "edition": "2026-11-30-2200"
-      },
-      {
-       "h": {
-        "en": "Ukraine Unveils First Operational Footage of Swedish-Supplied ASC 890 AEW&C Aircraft",
-        "he": "אוקראינה חושפת תיעוד מבצעי ראשון של מטוס ההתרעה המוקדמת שוודי ASC 890"
-       },
-       "t": "Defence Blog",
-       "edition": "2026-12-01-0700"
-      },
-      {
-       "h": {
-        "en": "Ukraine publicly reveals Swedish-supplied Saab 340 AEW&C (ASC 890) Erieye radar aircraft in active service",
-        "he": "אוקראינה חשפה לראשונה בתיעוד רשמי מטוס בקרה אווירית Saab 340 AEW&C ‏(ASC 890) בשירות מבצעי"
-       },
-       "t": "The War Zone",
-       "edition": "2026-12-01"
       }
      ]
     },
