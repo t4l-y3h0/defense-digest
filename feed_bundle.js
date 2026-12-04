@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1200",
+ "updated_at": "2026-12-04-1300",
  "dates": [
+  "2026-12-04-1300",
   "2026-12-04-1200",
   "2026-12-04-1130",
   "2026-12-04-1000",
@@ -4802,6 +4803,258 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-1300": {
+   "date": "2026-12-04",
+   "slot": "1300",
+   "wstart": "2026-12-04T10:02:00Z",
+   "wend": "2026-12-04T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Conducts Maiden Flight Test of Arrow 4 Missile Defense System",
+      "IAI Unveils Radar Guard: Multilayered Protection Solution for Radars",
+      "Elbit Systems and AL NASR Establish Joint Defense Holding Company in Morocco",
+      "Raytheon Delivers 10,000th Tomahawk Missile to U.S. Navy"
+     ],
+     "he": [
+      "ישראל ביצעה ניסוי טיסה ראשון במערכת ההגנה מפני טילים ״חץ 4״ (Arrow 4)",
+      "התעשייה האווירית חשפה את Radar Guard: פתרון הגנה רב-שכבתי למכ״מים",
+      "אלביט מערכות ו-AL NASR הקימו חברת אחזקות ביטחונית משותפת במרוקו",
+      "ריית'און מסרה את טיל הטומהוק ה-10,000 לצי האמריקאי"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Production",
+     "typeHe": "ייצור טילים",
+     "h": {
+      "en": "Raytheon Delivers 10,000th Tomahawk Missile to U.S. Navy",
+      "he": "ריית'און מסרה את טיל הטומהוק ה-10,000 לצי ארה״ב"
+     },
+     "s": {
+      "en": "Raytheon celebrated the delivery of its 10,000th Tomahawk cruise missile, a milestone reflecting four decades of production and combat use.",
+      "he": "חברת ריית'און ציינה את מסירת טיל השיוט טומהוק ה-10,000, אבן דרך המשקפת ארבעה עשורים של ייצור ושימוש מבצעי."
+     },
+     "what": {
+      "en": "The 10,000th Tomahawk was delivered to the U.S. Navy during a ceremony in Tucson, Arizona. The Navy is currently looking to accelerate production to a pace of over 1,000 missiles per year to replenish stocks and equip new platforms. The Tomahawk remains the primary long-range precision strike weapon for U.S. surface ships and submarines.",
+      "he": "טיל הטומהוק ה-10,000 נמסר לצי ארה״ב במהלך טקס בטוסון, אריזונה. הצי שואף כעת להאיץ את הייצור לקצב של יותר מ-1,000 טילים בשנה כדי לחדש מלאים ולצייד פלטפורמות חדשות. הטומהוק נותר חימוש התקיפה המדויק העיקרי לטווח ארוך עבור ספינות שטח וצוללות של ארה״ב."
+     },
+     "figs": {
+      "seller": "Raytheon",
+      "buyer": "U.S. Navy",
+      "item": "Tomahawk Cruise Missile",
+      "val": "10,000 units total",
+      "rep_date": "2026-12-04",
+      "en": "seller: Raytheon · buyer: U.S. Navy · item: Tomahawk Cruise Missile · val: 10,000 units total · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Raytheon · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: Tomahawk Cruise Missile · היקף: 10,000 units total · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The continued relevance of the Tomahawk, despite its age, highlights the ongoing demand for reliable, long-range standoff strike capabilities in modern peer-to-peer competition.",
+      "he": "הרלוונטיות המתמשכת של הטומהוק, למרות גילו, מדגישה את הביקוש המתמיד ליכולות תקיפה מנגד (standoff) אמינות לטווחים ארוכים בעימותים מודרניים בין מעצמות."
+     },
+     "israel": {
+      "en": "While Israel does not operate the Tomahawk, the missile's performance and production scale are closely watched by Israeli defense planners regarding regional standoff capabilities.",
+      "he": "אף שישראל אינה מפעילה את הטומהוק, ביצועי הטיל והיקף ייצורו נבחנים מקרוב על ידי גורמי התכנון הביטחוני בישראל, בהקשר ליכולות תקיפה מנגד אזוריות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Tomahawk Block V",
+       "name_he": "טומהוק בלוק 5",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Long-Range Cruise Missile",
+       "category_he": "טיל שיוט לטווח ארוך",
+       "specs_en": "Range >1,600 km; precision GPS/INS guidance; anti-ship and land-attack variants.",
+       "specs_he": "טווח מעל 1,600 ק״מ; הנחיית GPS/INS מדויקת; גרסאות נגד ספינות ותקיפת קרקע."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3864.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_caption_en": "Raytheon workers celebrate the 10,000th Tomahawk delivery in Tucson.",
+     "photo_caption_he": "עובדי ריית'און חוגגים את מסירת טיל הטומהוק ה-10,000 בטוסון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.7154,
+      "lng": -76.9541,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AL",
+     "countryHe": "אלבניה",
+     "type": "Naval Procurement",
+     "typeHe": "רכש ימי",
+     "h": {
+      "en": "Fincantieri Signs EUR 120M Contract for New Albanian Naval Vessel",
+      "he": "פינקנטיירי חתמה על חוזה בשווי 120 מיליון אירו לאספקת כלי שיט חדש לצי האלבני"
+     },
+     "s": {
+      "en": "Italian shipbuilder Fincantieri will design and build a new naval vessel for the Republic of Albania, with an option for a second ship.",
+      "he": "מספנת פינקנטיירי האיטלקית תתכנן ותבנה כלי שיט חדש עבור הרפובליקה של אלבניה, עם אופציה לספינה נוספת."
+     },
+     "what": {
+      "en": "The contract, valued at approximately EUR 120 million, covers the design and construction of a multi-purpose naval vessel. This acquisition is part of Albania's effort to modernize its coast guard and naval capabilities to meet NATO standards and enhance maritime security in the Adriatic Sea.",
+      "he": "החוזה, שערכו נאמד בכ-120 מיליון אירו, כולל תכנון ובנייה של כלי שיט רב-משימתי. רכש זה הוא חלק ממאמצי המודרניזציה של אלבניה עבור משמר החופים והצי שלה, במטרה לעמוד בתקני נאט״ו ולחזק את הביטחון הימי בים האדריאטי."
+     },
+     "figs": {
+      "seller": "Fincantieri",
+      "buyer": "Albania",
+      "item": "Naval Vessel",
+      "val": "EUR 120M",
+      "deal_date": "2026-12-04",
+      "en": "seller: Fincantieri · buyer: Albania · item: Naval Vessel · val: EUR 120M · deal_date: 2026-12-04",
+      "he": "יצרן/ספק: Fincantieri · רוכש/מפעיל: Albania · מערכת/פרויקט: Naval Vessel · היקף: EUR 120M · תאריך: 2026-12-04"
+     },
+     "why": {
+      "en": "This deal strengthens Italy's role as a key defense supplier to Balkan NATO members and marks a significant investment for the Albanian Navy.",
+      "he": "עסקה זו מחזקת את מעמדה של איטליה כספקית ביטחונית מרכזית למדינות נאט״ו בבלקן, ומהווה השקעה משמעותית עבור הצי האלבני."
+     },
+     "israel": {
+      "en": "Israeli naval technology firms often compete for sensor and EW subcontracts on European-built vessels of this class.",
+      "he": "חברות טכנולוגיה ימית ישראליות מתחרות לעיתים קרובות על חוזי משנה לאספקת חיישנים ומערכות ל״א (לוחמה אלקטרונית) עבור כלי שיט אירופיים מסוג זה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/fincantieri-albania-1024x527.png",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 32.0154,
+      "lng": 34.6374,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1300__d1",
+       "name_en": "Naval Vessel",
+       "name_he": "Naval Vessel (רכש ימי)",
+       "manufacturer": "Fincantieri",
+       "country": "AL",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Fincantieri · buyer: Albania · item: Naval Vessel · val: EUR 120M · deal_date: 2026-12-04",
+       "specs_he": "יצרן/ספק: Fincantieri · רוכש/מפעיל: Albania · מערכת/פרויקט: Naval Vessel · היקף: EUR 120M · תאריך: 2026-12-04"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-04-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/RadarGuard.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "IAI Unveils Radar Guard: Multilayered Protection Solution for Radars",
+     "caption_he": "התעשייה האווירית חשפה את Radar Guard: פתרון הגנה רב-שכבתי למכ״מים",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: radar, guard",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-04-1300/A2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3864.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Raytheon workers celebrate the 10,000th Tomahawk delivery in Tucson.",
+     "caption_he": "עובדי ריית'און חוגגים את מסירת טיל הטומהוק ה-10,000 בטוסון.",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Tomahawk cruise missile in a production or maintenance facility",
+     "context_reason": "The image clearly depicts a Tomahawk cruise missile, which is the exact subject of the news story.",
+     "dimensions": "1400x962",
+     "local_src": "img/2026-12-04-1300/C1.jpg"
+    },
+    "A4": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3863.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The L-CIWS 30mm Gatling gun system displayed at a defense exhibition.",
+     "caption_he": "מערכת תותח הגאטלינג L-CIWS בקוטר 30 מ״מ מוצגת בתערוכה ביטחונית.",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Land-based CIWS Gatling gun system mounted on a military truck",
+     "context_reason": "The image depicts a land-based air defense system consistent with the L-CIWS described in the article.",
+     "dimensions": "1400x871",
+     "local_src": "img/2026-12-04-1300/A4.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/fincantieri-albania-1024x527.png",
+     "outlet": "Naval News",
+     "caption_en": "Fincantieri Signs EUR 120M Contract for New Albanian Naval Vessel",
+     "caption_he": "פינקנטיירי חתמה על חוזה בשווי 120 מיליון אירו לאספקת כלי שיט חדש לצי האלבני",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Fincantieri naval vessel rendering",
+     "context_reason": "The image shows a naval vessel, which is the direct subject of the Fincantieri contract for the Albanian Navy.",
+     "dimensions": "1024x527",
+     "local_src": "img/2026-12-04-1300/D1.jpg"
+    }
+   }
+  },
   "2026-12-04-1200": {
    "date": "2026-12-04",
    "slot": "1200",
@@ -17707,9 +17960,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-2200"
+      "2026-12-03-2200",
+      "2026-12-04-1300"
      ],
      "_all_countries": [
       "il"
@@ -17727,6 +17981,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-03-2200"
+      },
+      {
+       "h": {
+        "en": "IAI Unveils Radar Guard: Multilayered Protection Solution for Radars",
+        "he": "התעשייה האווירית חשפה את Radar Guard: פתרון הגנה רב-שכבתי למכ״מים"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-04-1300"
       }
      ]
     }
@@ -23942,6 +24204,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-blog.com/china-develops-low-cost-ldmf-fighter-in-crewed-and-drone-versions/"
       },
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/south-korea-develops-gatling-gun-to-stop-drones-and-rockets/"
+      },
+      {
        "t": "Times of Defence",
        "u": "https://www.timesofdefence.com.tr/china-develops-125mm-tank-gun-launched-unmanned-aerial-vehicle-ahead-of-airshow-china-2026/"
       }
@@ -23975,14 +24241,16 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-0400",
       "2026-12-03-1200",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-1300"
      ],
      "_all_countries": [
-      "cn"
+      "cn",
+      "kr"
      ],
      "_merged_facts": [
       "China has developed a small drone capable of being fired from a 125mm tank gun. The drone remains folded inside the shell until it exits the barrel.",
@@ -24013,6 +24281,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "South Korea Develops Land-Based Gatling Gun for Drone and Rocket Defense",
+        "he": "דרום קוריאה פיתחה תותח גאטלינג קרקעי להגנה נגד כטב״מים ורקטות"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-04-1300"
       }
      ]
     }
@@ -24238,7 +24514,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 15,
+     "merged_count": 16,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
@@ -24253,7 +24529,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-03-1900",
       "2026-12-03-2300",
       "2026-12-04-0100",
-      "2026-12-04-0500"
+      "2026-12-04-0500",
+      "2026-12-04-1300"
      ],
      "_all_countries": [
       "br",
@@ -24391,14 +24668,15 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-02-2100",
       "2026-12-03-0300",
       "2026-12-03-1400",
       "2026-12-03",
       "2026-12-03-2200",
-      "2026-12-04-0500"
+      "2026-12-04-0500",
+      "2026-12-04-1300"
      ],
      "_all_countries": [
       "il",
