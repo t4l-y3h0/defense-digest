@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1400",
+ "updated_at": "2026-12-04-1500",
  "dates": [
+  "2026-12-04-1500",
   "2026-12-04-1400",
   "2026-12-04-1300",
   "2026-12-04-1200",
@@ -4839,6 +4840,704 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-1500": {
+   "date": "2026-12-04",
+   "slot": "1500",
+   "wstart": "2026-12-04T12:03:00Z",
+   "wend": "2026-12-04T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany receives its fifth Boeing P-8A Poseidon maritime patrol aircraft, completing its initial batch.",
+      "UK and Norway advance joint 13-ship Type 26 frigate force while Oslo selects Leonardo's AW101 for ASW missions.",
+      "Blighter unveils BlighterNexus Link to mesh over 100 ground and air surveillance radars for resilient air defense."
+     ],
+     "he": [
+      "גרמניה קיבלה את מטוס הסיור הימי החמישי מדגם P-8A פוסיידון מתוצרת בואינג, ובכך השלימה את מנת ההצטיידות הראשונה שלה.",
+      "בריטניה ונורווגיה מקדמות צי משותף בן 13 פריגטות מטיפוס 26 (Type 26), במקביל לבחירת אוסלו במסוקי AW101 מתוצרת ליאונרדו למשימות לוחמה נגד צוללות (ASW).",
+      "חברת Blighter חשפה את טכנולוגיית BlighterNexus Link לרישת יותר מ-100 מכ״מי גילוי אווירי וקרקעי ליצירת מערך הגנה אווירית עמיד."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Maritime Patrol Aircraft",
+     "typeHe": "מטוס סיור ימי ולוחמה נגד צוללות",
+     "h": {
+      "en": "Germany Receives Fifth P-8A Poseidon Aircraft, Completing First Tranche",
+      "he": "גרמניה מקבלת את מטוס ה-P-8A פוסיידון החמישי, ובכך משלימה את המנה הראשונה"
+     },
+     "s": {
+      "en": "Boeing has delivered the fifth P-8A Poseidon maritime patrol and anti-submarine warfare aircraft to Germany. This completes Berlin's initial order ahead of receiving three additional airframes under a secondary procurement.",
+      "he": "חברת בואינג מסרה לגרמניה את מטוס הסיור הימי והלוחמה נגד צוללות (ASW) החמישי מדגם P-8A פוסיידון. מסירה זו משלימה את ההזמנה הראשונית של ברלין, לקראת קליטת שלושה מטוסים נוספים במסגרת עסקת המשך."
+     },
+     "what": {
+      "en": "The fifth Boeing P-8A Poseidon landed in Germany, officially marking the completion of the Bundeswehr's first tranche of five aircraft. Germany ordered an initial batch of five aircraft to replace its legacy P-3C Orion fleet, followed by a second order for three additional Poseidons to bolster NATO maritime surveillance in the North Atlantic and Baltic Sea.",
+      "he": "מטוס ה-P-8A פוסיידון החמישי של בואינג נחת בגרמניה, ובכך סימן רשמית את השלמת המנה הראשונה בת חמישה מטוסים עבור הבונדסוור. גרמניה הזמינה מנה זו כדי להחליף את צי מטוסי ה-P-3C אוריון המיושן, ולאחר מכן חתמה על עסקה נוספת לרכישת שלושה מטוסים נוספים להרחבת הסיור הימי של נאט״ו באוקיינוס האטלנטי ובים הבלטי."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "German Air Force / Bundeswehr",
+      "item": "P-8A Poseidon Maritime Patrol Aircraft",
+      "val": "N/A",
+      "deal_date": "2021-06-30",
+      "rep_date": "2026-12-04",
+      "en": "seller: Boeing · buyer: German Air Force / Bundeswehr · item: P-8A Poseidon Maritime Patrol Aircraft · deal_date: 2021-06-30 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: German Air Force / Bundeswehr · מערכת/פרויקט: P-8A Poseidon Maritime Patrol Aircraft · תאריך: 2021-06-30 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The milestone solidifies Germany's ASW capabilities in the North Atlantic and Baltic Sea amidst heightened Russian naval submarine activities. The aircraft provides multi-sensor maritime surveillance, torpedo attack capabilities, and sonobuoy processing.",
+      "he": "אבן דרך זו מבצרת את יכולות הלוחמה נגד צוללות של גרמניה בצפון האטלנטי ובים הבלטי מול האיום הגובר מצד צוללות רוסיות. המטוס מספק מענה רב-סנסורי, יכולת תקיפה בטורפדו ועיבוד מפתח מקורות סונו-בויי."
+     },
+     "israel": {
+      "en": "Israeli defense electronics suppliers often interface with NATO airborne maritime platforms, providing self-protection suites, SIGINT systems, and specialized tactical datalinks.",
+      "he": "ספקיות אלקטרוניקה ביטחונית מישראל משלבות תכופות מערכות בפלטפורמות סיור ימי מוטסות של נאט״ו, ומספקות חליפות הגנה עצמית, מערכות מודיעין אותות (סיגינט) וערוצי נתונים טקטיים ייעודיים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/"
+      }
+     ],
+     "geo": {
+      "lat": 53.5511,
+      "lng": 9.9937,
+      "label_en": "Nordholz Air Base, Germany",
+      "label_he": "בסיס חיל האוויר נורדהולץ, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "P-8A Poseidon",
+       "name_he": "P-8A פוסיידון",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Maritime Patrol & ASW Aircraft",
+       "category_he": "מטוס סיור ימי ולוחמה נגד צוללות",
+       "specs_en": "Twin-engine jet based on 737-800; equipped with APY-10 radar, acoustic sensors, Mark 54 torpedoes.",
+       "specs_he": "מטוס סילון דו-מנועי המבוסס על בואינג 737-800; מצויד במכ״ם APY-10, חיישנים אקוסטיים וטורפדו סי-מרק 54."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280534990.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News / Getty Images",
+     "photo_credit_he": "תמונה: דיפנס ניוז / גטי אימג׳ס",
+     "photo_caption_en": "German P-8A Poseidon maritime patrol aircraft.",
+     "photo_caption_he": "מטוס סיור ימי P-8A פוסיידון של גרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval Cooperation & ASW",
+     "typeHe": "שיתוף פעולה ימי ולוחמה נגד צוללות",
+     "h": {
+      "en": "UK and Norway Advance Combined 13-Ship Type 26 Frigate Force & AW101 ASW Helicopters",
+      "he": "בריטניה ונורווגיה מקדמות כוח פריגטות משולב בן 13 ספינות מטיפוס 26 ומסוקי AW101 ללוחמה נגד צוללות"
+     },
+     "s": {
+      "en": "London and Oslo have expanded naval cooperation, committing to a combined fleet of 13 Type 26 anti-submarine warfare frigates while Norway selects Leonardo UK's AW101 helicopter for specialized ASW duties.",
+      "he": "לונדון ואוסלו הרחיבו את שיתוף הפעולה הימי ביניהן והתחייבו להקמת צי משולב של 13 פריגטות נגד צוללות מטיפוס 26 (Type 26), במקביל לבחירתה של נורווגיה במסוק ה-AW101 מתוצרת ליאונרדו בריטניה למשימות ASW ייעודיות."
+     },
+     "what": {
+      "en": "The United Kingdom and Norway announced an updated defense pact deepening maritime integration in the High North. Under the agreement, the Royal Navy (8 ships) and the Royal Norwegian Navy (5 ships) will operate interoperable Type 26 ASW frigates. Furthermore, Norway officially selected the Leonardo UK AW101 Merlin platform for its future shipborne anti-submarine operations.",
+      "he": "בריטניה ונורווגיה הכריזו על הסכם ביטחוני מעודכן להידוק השילוב הימי באזור הצפון הרחוק (High North). לפי ההסכם, הצי המלכותי הבריטי (8 ספינות) והצי המלכותי הנורווגי (5 ספינות) יפעילו פריגטות נגד צוללות מטיפוס 26 בעלות תאימות מבצעית מלאה. בנוסף, נורווגיה בחרה באופן רשמי בפלטפורמת ה-AW101 מרלין מתוצרת ליאונרדו בריטניה למשימות לוחמה נגד צוללות המוצבות על ספינותיה."
+     },
+     "figs": {
+      "seller": "BAE Systems / Leonardo UK",
+      "buyer": "Royal Norwegian Navy / Royal Navy",
+      "item": "Type 26 Frigates & AW101 ASW Helicopters",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: BAE Systems / Leonardo UK · buyer: Royal Norwegian Navy / Royal Navy · item: Type 26 Frigates & AW101 ASW Helicopters · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: BAE Systems / Leonardo UK · רוכש/מפעיל: Royal Norwegian Navy / Royal Navy · מערכת/פרויקט: Type 26 Frigates & AW101 ASW Helicopters · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The joint fleet creates seamless NATO ASW coverage across the North Atlantic and Arctic access corridors, countering Russian Northern Fleet submarine maneuvers with unified surface sonar networks and long-range rotorcraft.",
+      "he": "הצי המשותף מייצר כיסוי רציף של נאט״ו ללוחמה נגד צוללות (ASW) לאורך צפון האטלנטי ומעברי הגישה לארקטי, ומספק מענה לתמרוני הצוללות של הצי הצפוני הרוסי באמצעות רשתות סונאר צף אחודות ומסוקים ארוכי-טווח."
+     },
+     "israel": {
+      "en": "Israeli naval technologies, including Elbit Systems' towed array sonars and Rafael's naval C-DOM E/EW countermeasures, compete in the global ASW and warship protection market.",
+      "he": "טכנולוגיות ימיות ישראליות, ובהן מערכות סונאר נגרר (Towed Array) של אלביט מערכות ומערכות נגד-אמצעים ואמצעי לחימה אלקטרונית (ל״א) ימיים של רפאל, מתחרות בשוק העולמי של לוחמה נגד צוללות (ASW) והגנה על ספינות קרב."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/"
+      }
+     ],
+     "geo": {
+      "lat": 59.9139,
+      "lng": 10.7522,
+      "label_en": "Oslo, Norway",
+      "label_he": "אוסלו, נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "Type 26 Frigate",
+       "name_he": "פריגטה דגם 26",
+       "manufacturer": "BAE Systems",
+       "country": "UK",
+       "category_en": "Anti-Submarine Warfare Frigate",
+       "category_he": "פריגטת לוחמה נגד צוללות",
+       "specs_en": "Displacement 8,000 tonnes; Sonar 2087 towed array; Sea Ceptor SAM; Mk 41 VLS.",
+       "specs_he": "הדחק 8,000 טון; סונאר נגרר 2087; טיל הגנה אווירית Sea Ceptor; משגר אנכי Mk 41."
+      },
+      {
+       "name_en": "AW101 ASW Helicopter",
+       "name_he": "מסוק AW101 ללוחמה נגד צוללות",
+       "manufacturer": "Leonardo UK",
+       "country": "UK / Italy",
+       "category_en": "ASW Medium-Heavy Helicopter",
+       "category_he": "מסוק בינוני-כבד ללוחמה נגד צוללות",
+       "specs_en": "Three-engine naval helicopter; equipped with dipping sonar, active/passive sonobuoys, lightweight torpedoes.",
+       "specs_he": "מסוק ימי תלת-מנועי; מצויד בסונאר טבול, מצופים אקוסטיים (סונו-בוי) וטורפדו קל."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h51m44s776.png",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Royal Navy / Ministry of Defence",
+     "photo_credit_he": "תמונה: הצי המלכותי הבריטי / משרד הפיקוד",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Radar Networking & C-UAS",
+     "typeHe": "רשת מכ״מים והגנה נגד כטב״מים",
+     "h": {
+      "en": "Blighter Unveils BlighterNexus Link for Resilient Networking of 100+ Air & Ground Radars",
+      "he": "חברת Blighter חשפה את BlighterNexus Link לרישות עמיד של יותר מ-100 מכ״מי גילוי אווירי וקרקעי"
+     },
+     "s": {
+      "en": "Blighter Surveillance Systems released BlighterNexus Link, a software-defined architecture capable of linking over 100 electronically scanned array radars for integrated ground and low-altitude counter-drone sensing.",
+      "he": "חברת Blighter Surveillance Systems השיקה את BlighterNexus Link, ארכיטקטורה מבוססת תוכנה המאפשרת לקשר יותר מ-100 מכ״מי סריקה אלקטרונית (ESA) לגילוי משולב של איומים קרקעיים והגנה נגד כטב״מים בגובה נמוך."
+     },
+     "what": {
+      "en": "Blighter launched BlighterNexus Link, designed to solve signal degradation and data congestion across wide-area radar networks. The platform aggregates multi-node AESA/PESA ground-surveillance and C-UAS radar feeds into a unified target picture over bandwidth-constrained or jammed tactical communications networks.",
+      "he": "חברת Blighter השיקה את BlighterNexus Link, שנועדה לפתור בעיות של דאיכת אות (Signal Degradation) ועומס נתונים ברשתות מכ״ם רחבות היקף. הפלטפורמה מרכזת וממזגת נתונים מריבוי צומתי מכ״ם מסוג AESA/PESA לתצפית קרקעית והגנה נגד כטב״מים לכדי תמונת מטרה אחודה, גם על גבי רשתות תקשורת טקטיות מוגבלות רוחב-פס או מופרעות ל״א."
+     },
+     "figs": {
+      "seller": "Blighter Surveillance Systems",
+      "buyer": "Undisclosed Defence Clients",
+      "item": "BlighterNexus Link Software Network Solution",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: Blighter Surveillance Systems · buyer: Undisclosed Defence Clients · item: BlighterNexus Link Software Network Solution · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Blighter Surveillance Systems · רוכש/מפעיל: Undisclosed Defence Clients · מערכת/פרויקט: BlighterNexus Link Software Network Solution · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Distributed radar networks are vital for detecting low-RCS loitering munitions and small commercial drones operating under severe electronic warfare environments.",
+      "he": "רשתות מכ״ם מבוזרות חיוניות לגילוי חימושים משוטטים בעלי חתימת מכ״ם נמוכה (Low-RCS) וכטב״מים אזרחיים קטנים הפועלים בסביבת לוחמה אלקטרונית (ל״א) קשה."
+     },
+     "israel": {
+      "en": "Israel's MAFAT and defense firms like IAI ELTA (with Green Rock and Drone Guard) lead the world in multi-sensor radar fusion and software-defined network architectures for C-UAS.",
+      "he": "מפא״ת והתעשיות הביטחוניות בישראל, דוגמת אלתא של התעשייה האווירית (עם מערכות Green Rock ו-Drone Guard), מובילות את העולם בתחומי התכת חיישני מכ״ם וארכיטקטורות רשת מבוססות תוכנה להגנה נגד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/blighter-unveils-blighternexus-link-to-enable-secure-resilient-networking-of-100-radars"
+      }
+     ],
+     "geo": {
+      "lat": 52.2053,
+      "lng": 0.1218,
+      "label_en": "Cambridge, UK",
+      "label_he": "קמברידג׳, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "BlighterNexus Link",
+       "name_he": "BlighterNexus Link",
+       "manufacturer": "Blighter Surveillance Systems",
+       "country": "UK",
+       "category_en": "Radar C2 & Data Fusion Network Architecture",
+       "category_he": "ארכיטקטורת שליטה ובקרה והתכת נתוני מכ״ם",
+       "specs_en": "Supports 100+ networked ESA radars; optimized for low-bandwidth EW environments; micro-Doppler C-UAS tracking.",
+       "specs_he": "תמיכה ברישות מעל 100 מכ״מי ESA; אופטימיזציה לסביבות חסימה; מעקב מיקרו-דופלר אחר כטב״מים."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/BlighterNexus-Link-Diagram-scaled-1-300x200.png",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Blighter Surveillance Systems",
+     "photo_credit_he": "תמונה: Blighter Surveillance Systems",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "כלי טיס בלתי מאוישים",
+     "h": {
+      "en": "Polish Ministry of Defence Orders Polaris Reconnaissance Drones from FlyFocus",
+      "he": "משרד ההגנה הפולני הזמין כטב״מי סיור מדגם Polaris מחברת FlyFocus"
+     },
+     "s": {
+      "en": "Polish defense technology developer FlyFocus secured its initial contract with the Polish Ministry of Defence to deliver Polaris tactical reconnaissance UAVs following successful military trials.",
+      "he": "מפתחת הטכנולוגיה הביטחונית הפולנית FlyFocus הבטיחה חוזה ראשון עם משרד ההגנה הפולני לאספקת כטב״מי סיור טקטיים מדגם Polaris, בעקבות הצלחתם בניסויים צבאיים."
+     },
+     "what": {
+      "en": "The Polish Ministry of Defence awarded FlyFocus a procurement contract for the Polaris tactical reconnaissance unmanned aerial vehicle. The drone successfully completed state military qualification trials in mid-2026, demonstrating fully indigenous flight control software, secure datalinks, and day/night electro-optical payloads.",
+      "he": "משרד ההגנה הפולני העניק ל-FlyFocus חוזה רכש עבור כטב״ם הסיור הטקטי Polaris. הכטב״ם השלים בהצלחה ניסויי כשירות צבאיים באמצע שנת 2026, והציג תוכנת בקרת טיסה מפיתוח עצמי מלא, ערוצי נתונים מאובטחים ומטעדים אלקטרו-אופטיים ליום ולילה."
+     },
+     "figs": {
+      "seller": "FlyFocus",
+      "buyer": "Polish Armed Forces",
+      "item": "Polaris Reconnaissance UAVs",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: FlyFocus · buyer: Polish Armed Forces · item: Polaris Reconnaissance UAVs · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: FlyFocus · רוכש/מפעיל: Polish Armed Forces · מערכת/פרויקט: Polaris Reconnaissance UAVs · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Poland continues to rapidly build up domestic drone production capacities to arm frontline units along its eastern NATO border, replacing foreign reliance with locally produced ISR platforms.",
+      "he": "פולין ממשיכה לבנות במהירות יכולות ייצור כטב״מים מקומיות כדי לחמש את יחידות הקו הקדמי לאורך גבולה המזרחי של נאט״ו, תוך החלפת התלות ברכש זר בפלטפורמות איסוף וסיור (ISR) מייצור מקומי."
+     },
+     "israel": {
+      "en": "Polish defense firms frequently integrate Israeli electro-optical sensors (such as Elbit CoMPASS or CONTROP payloads) into locally manufactured UAV airframes.",
+      "he": "חברות ביטחוניות פולניות משלבות לעיתים קרובות חיישנים אלקטרו-אופטיים ישראליים (כגון מטעדי CoMPASS של אלביט או מטעדי CONTROP) בגופי כטב״ם המיוצרים מקומית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/polish-drone-maker-flyfocus-signs-first-deal-to-supply-polaris-drones-to-the-polish-armed-forces/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Polaris UAV",
+       "name_he": "כטב״ם פולאריס",
+       "manufacturer": "FlyFocus",
+       "country": "Poland",
+       "category_en": "Tactical Reconnaissance Unmanned Aerial System",
+       "category_he": "כטב״ם סיור טקטי",
+       "specs_en": "Short-range ISR platform; encrypted radio links; stabilized dual EO/IR turret.",
+       "specs_he": "פלטפורמת איסוף וסיור טקטית; מקשר רדיו מוצפן; צריח אלקטרו-אופטי מוצב מיוצב."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/KEF-Robotics-and-FlyFocus-partner-to-deliver-GPS-denied-navigation-for-UAS-operations-in-Europe.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: FlyFocus",
+     "photo_credit_he": "תמונה: FlyFocus",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED",
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS & Vehicle Armor",
+     "typeHe": "הגנה נגד כטב״מים ומיגון רק״ם",
+     "h": {
+      "en": "Ukraine Integrates Advanced Multi-Layer C-UAS Protection Suites onto RCH 155 Howitzers",
+      "he": "אוקראינה משלבת חליפות הגנה רב-שכבתיות מתקדמות נגד כטב״מים בתותחי הוביצר מדגם RCH 155"
+     },
+     "s": {
+      "en": "Official footage released by Ukraine's 27th Artillery Brigade revealed combat operations of the German-supplied RCH 155 wheeled self-propelled howitzer featuring bespoke anti-drone cages and EW jamming systems.",
+      "he": "תיעוד רשמי שפרסמה חטיבת הארטילריה ה-27 של אוקראינה חשף פעילות מבצעית של התותח המתנייע (תומ״ת) הגלגלי RCH 155 מתוצרת גרמניה, כשהוא מצויד בכלובי מיגון ייעודיים נגד כטב״מים ומערכות חסימת ל״א."
+     },
+     "what": {
+      "en": "Footage showed the 155mm RCH 155 wheeled automated howitzer operating on the frontlines in Ukraine equipped with localized survivability enhancements. These include overhead coping screens, rubberized slat armor against loitering munitions, and tactical multi-frequency RF jamming antennas to defeat incoming enemy strike drones.",
+      "he": "התיעוד הציג את התומ״ת האוטומטי הגלגלי RCH 155 בקוטר 155 מ״מ פועל בחזית אוקראינה כשהוא מצויד בשיפורי שרידות מקומיים. אלו כוללים רשתות הגנה עליונות, מיגון כלוב (Slat armor) מצופה גומי נגד חימוש משוטט, ואנטנות חסימת תדרי רדיו (RF) טקטיות רב-תדריות לסיכול כטב״מי תקיפה של האויב."
+     },
+     "figs": {
+      "seller": "KNDS / Ukrainian Military Workshops",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "RCH 155 Howitzer with Integrated C-UAS & EW",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: KNDS / Ukrainian Military Workshops · buyer: Ukrainian Armed Forces · item: RCH 155 Howitzer with Integrated C-UAS & EW · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: KNDS / Ukrainian Military Workshops · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: RCH 155 Howitzer with Integrated C-UAS & EW · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "High-value western artillery platforms like the automated RCH 155 require continuous physical and electronic combat adaptations to survive intense FPV drone hunting tactics along the frontline.",
+      "he": "פלטפורמות ארטילריה מערביות איכותיות, דוגמת ה-RCH 155 האוטומטי, דורשות התאמות לחימה פיזיות ואלקטרוניות מתמידות כדי לשרוד את טקטיקות הציד האינטנסיביות של רחפני FPV לאורך קו החזית."
+     },
+     "israel": {
+      "en": "Israeli defense manufacturers are globally recognized for active protection systems (like Trophy and Iron Fist) and compact EW jammers installed on armored vehicles to defeat loitering munitions.",
+      "he": "יצרניות ביטחוניות ישראליות מוכרות בעולם בזכות מערכות הגנה אקטיבית (כגון ״מעיל רוח״ ו-״חץ דורבן״) וחוסמי ל״א קומפקטיים המותקנים על רכב קרבי משוריין (רק״ם) לסיכול חימוש משוטט."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/ukraine-zeigt-erste-bilder-der-radhaubitze-rch-155-mit-zahlreichen-drohnenschutzsystemen/"
+      }
+     ],
+     "geo": {
+      "lat": 48.3794,
+      "lng": 31.1656,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "RCH 155 Self-Propelled Howitzer",
+       "name_he": "תותח מתנייע RCH 155",
+       "manufacturer": "KNDS Germany",
+       "country": "Germany",
+       "category_en": "155mm Wheeled Automated Artillery System",
+       "category_he": "תותח אוטומטי 155 מ״מ על גלגלים",
+       "specs_en": "8x8 Boxer chassis; remote AGM turret; fire-on-the-move capability; fitted with C-UAS EW & counter-FPV cages.",
+       "specs_he": "מרכב בוקסר 8x8; צריח תותח בשלט רחוק; ירי בתנועה; משולב חוסמי ל״א וכלובי הגנה נגד רחפנים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Radhaubitze-RCH-155-in-der-Ukraine_Bilder_Armed-Forces-of-Ukraine.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Ukrainian 27th Artillery Brigade via Hartpunkt",
+     "photo_credit_he": "תמונה: חטיבה 27 של צבא אוקראינה דרך הארטפונקט",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Maritime Incident",
+     "typeHe": "אירוע ימי / תקרית בכלי שיט",
+     "h": {
+      "en": "Briefly noted: UKMTO Issues Alert as Engine Room Fire Strikes Tanker Off Fujairah, UAE",
+      "he": "בקצרה: ארגון UKMTO פרסם התרעה בעקבות שריפה בחדר המנועים של מכלית מול חופי פוג׳יירה, איחוד האמירויות"
+     },
+     "s": {
+      "en": "UKMTO issued a security advisory after an oil tanker reported an engine room fire resulting in crew injuries approximately 9 nautical miles east of Fujairah, UAE.",
+      "he": "ארגון UKMTO פרסם הודעת אבטחה לאחר שמכלית נפט דיווחה על שריפה בחדר המנועים שהובילה לפציעת אנשי צוות, כ-9 מיילים ימיים מזרחית לפוג׳יירה שבאיחוד האמירויות."
+     },
+     "what": {
+      "en": "The United Kingdom Maritime Trade Operations center confirmed an emergency distress call from a commercial tanker off Fujairah. The vessel suffered a severe engine room fire that injured crew members and required emergency maritime assistance.",
+      "he": "מרכז המבצעים של הסחר הימי הבריטי (UKMTO) אישר קבלת קריאת מצוקה ממכלית מסחרית מול חופי פוג׳יירה. כלי השיט סבל משריפה קשה בחדר המנועים שפצעה אנשי צוות והצריכה סיוע ימי דחוף."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Commercial Oil Tanker Emergency",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "item: Commercial Oil Tanker Emergency · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "מערכת/פרויקט: Commercial Oil Tanker Emergency · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Fujairah is a key global bunkering and oil export hub right outside the Strait of Hormuz; maritime safety incidents there directly impact Persian Gulf security dynamics.",
+      "he": "פוג׳יירה היא מרכז עולמי מרכזי לתדלוק אוניות (Bunkering) וייצוא נפט הממוקם ממש מחוץ למצר הורמוז; תקריות בטיחות ימיות באזור זה משפיעים ישירות על דינמיקת הביטחון במפרץ הפרסי."
+     },
+     "israel": {
+      "en": "Israel monitors maritime security developments closely around Fujairah and the Gulf of Oman due to strategic shipping routes connecting Asia, Europe, and the Middle East.",
+      "he": "ישראל עוקבת מקרוב אחר התפתחויות בביטחון הימי סביב פוג׳יירה ומפרץ עומאן, בשל נתיבי השיט האסטרטגיים המחברים בין אסיה, אירופה והמזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Sentdefender / UKMTO",
+       "u": "https://x.com/sentdefender/status/2128837213320335868"
+      }
+     ],
+     "geo": {
+      "lat": 25.1288,
+      "lng": 56.3265,
+      "label_en": "Off Fujairah, UAE",
+      "label_he": "מול פוג׳יירה, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1500__d2",
+       "name_en": "Commercial Oil Tanker Emergency",
+       "name_he": "Commercial Oil Tanker Emergency (אירוע ימי / תקרית בכלי שיט)",
+       "manufacturer": "AE",
+       "country": "AE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Commercial Oil Tanker Emergency · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "מערכת/פרויקט: Commercial Oil Tanker Emergency · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYslYAOXUAA0FM8.jpg",
+     "photo_outlet": "Sentdefender / UKMTO",
+     "photo_credit_en": "Photo: UKMTO / Sentdefender",
+     "photo_credit_he": "תמונה: UKMTO / Sentdefender",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Drone Attack",
+     "typeHe": "תקיפת כטב״ם",
+     "h": {
+      "en": "Briefly noted: Russian Drone Strikes Hospital Grounds in Chernihiv Region, Injuring Civilian",
+      "he": "בקצרה: כטב״ם רוסי פגע בשטח בית חולים במחוז צ׳רניהיב; אזרח נפצע"
+     },
+     "s": {
+      "en": "A Russian unmanned aerial vehicle struck the grounds of Semenivka City Hospital in Ukraine's Chernihiv region, injuring a 60-year-old civilian.",
+      "he": "כטב״ם רוסי פגע בשטח בית החולים העירוני סמניבקה (Semenivka) שבמחוז צ׳רניהיב באוקראינה, ופצע אזרח בן 60."
+     },
+     "what": {
+      "en": "Russian forces conducted a targeted drone strike impacting the grounds of Semenivka City Hospital in Chernihiv region. Local Ukrainian administrative authorities confirmed damage to civil medical infrastructure and one civilian casualty.",
+      "he": "כוחות רוסיים ביצעו תקיפת כטב״ם ממוקדת שפגעה בשטח בית החולים העירוני סמניבקה שבמחוז צ׳רניהיב. הרשויות המקומיות באוקראינה אישרו כי נגרם נזק לתשתית רפואית אזרחית וכי אזרח אחד נפגע."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Russian Strike Drone Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "item: Russian Strike Drone Strike · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "מערכת/פרויקט: Russian Strike Drone Strike · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Illustrates ongoing precision drone strikes targeting border settlements in northern Ukraine, emphasizing Ukraine's requirement for point C-UAS defenses around civilian installations.",
+      "he": "אירוע זה ממחיש את המשך תקיפות הכטב״מים המדויקות נגד יישובי ספר בצפון אוקראינה, ומדגיש את צורכה של אוקראינה במערכות הגנה נקודתיות נגד כטב״מים סביב מתקנים אזרחיים."
+     },
+     "israel": {
+      "en": "Israel monitors counter-drone lessons learned from civilian infrastructure targeting in Ukraine to refine early-warning and localized intercept systems.",
+      "he": "ישראל עוקבת אחר הלקחים בתחום ההגנה נגד כטב״מים ממיקוד התקיפות בתשתיות אזרחיות באוקראינה, במטרה לשכלל את מערכות ההתרעה המוקדמת והיירוט הנקודתיות שלה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191714-drone-strikes-hospital-in-chernihiv-region-injuring-one-man.html"
+      }
+     ],
+     "geo": {
+      "lat": 52.1781,
+      "lng": 32.5833,
+      "label_en": "Semenivka, Chernihiv Region, Ukraine",
+      "label_he": "סמניבקה, מחוז צ׳רניהיב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1500__a3",
+       "name_en": "Russian Strike Drone Strike",
+       "name_he": "Russian Strike Drone Strike (תקיפת כטב״ם)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Russian Strike Drone Strike · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "מערכת/פרויקט: Russian Strike Drone Strike · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1752336669-683.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform / Emergency Services Ukraine",
+     "photo_credit_he": "תמונה: אוקראינפורם / שירותי החירום של אוקראינה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 2 briefly noted items.",
+     "Strict deduplication verified against recent updates; excluded repeated stories (IDF Syria zone engage, Rheinmetall 30mm deal, Fincantieri Albania, ASMAR MoU).",
+     "Country focus items included: Germany (P-8A delivery), UAE (Fujairah tanker incident)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 2 פריטים בקצרה.",
+     "בדיקת כפילויות חמורה בוצעה מול עדכונים קודמים; הושמטו ידיעות שסוקרו (תקרית צה״ל בסוריה, עסקת ריינמטאל 30 מ״מ, פינקנטיירי אלבניה, מזכר אסמאר).",
+     "מיקוד מדינות שולב: גרמניה (אספקת P-8A), איחוד האמירויות (אירוע מכלית בפוג׳יירה)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Delivery schedule for Germany's remaining 3 Boeing P-8A Poseidon MPA airframes.",
+     "Industrial distribution and build program details for Norway's 5 Type 26 ASW frigates.",
+     "Deployment of UK BlighterNexus Link software across NATO eastern flank C-UAS batteries.",
+     "Maritime security status around Fujairah and the Strait of Hormuz following tanker fire incident."
+    ],
+    "he": [
+     "לוח הזמנים לאספקת 3 מטוסי הסיור P-8A פוסיידון הנותרים עבור חיל האוויר הגרמני.",
+     "חלוקת העבודה התעשייתית בבניית 5 פריגטות דגם 26 עבור הצי המלכותי הנורווגי.",
+     "פריסת תוכנת BlighterNexus Link בסוללות הגנה נגד כטב״מים באגף המזרחי של נאט״ו.",
+     "מעקב אחר מבוטח השיט והבטיחות הימית באזור פוג׳יירה ומצר הורמוז בעקבות השריפה במכלית."
+    ]
+   },
+   "edition_key": "2026-12-04-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280534990.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "German P-8A Poseidon maritime patrol aircraft.",
+     "caption_he": "מטוס סיור ימי P-8A פוסיידון של גרמניה.",
+     "credit_en": "Photo: Defense News / Getty Images",
+     "credit_he": "תמונה: דיפנס ניוז / גטי אימג׳ס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "German Defense Minister Boris Pistorius in the cockpit of a P-8A Poseidon",
+     "context_reason": "The image features the German Defense Minister interacting with the specific military aircraft (P-8A Poseidon) discussed in the article.",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-04-1500/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h51m44s776.png",
+     "outlet": "Naval News",
+     "caption_en": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
+     "caption_he": "בריטניה ונורווגיה מקדמות כוח פריגטות משולב בן 13 ספינות מטיפוס 26 ומסוקי AW101 ללוחמה נגד צוללות",
+     "credit_en": "Photo: Royal Navy / Ministry of Defence",
+     "credit_he": "תמונה: הצי המלכותי הבריטי / משרד הפיקוד",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Scale model of a Type 26 frigate",
+     "context_reason": "The image displays a detailed scale model of the Type 26 frigate, which is the primary subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-1500/D1.jpg"
+    },
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/BlighterNexus-Link-Diagram-scaled-1-300x200.png",
+     "outlet": "EDR Magazine",
+     "caption_en": "Blighter unveils BlighterNexus Link to enable secure &#038; resilient networking of 100+ radars",
+     "caption_he": "חברת Blighter חשפה את BlighterNexus Link לרישות עמיד של יותר מ-100 מכ״מי גילוי אווירי וקרקעי",
+     "credit_en": "Photo: Blighter Surveillance Systems",
+     "credit_he": "תמונה: Blighter Surveillance Systems",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Technical architecture diagram of the BlighterNexus Link radar networking system",
+     "context_reason": "The image is a direct technical diagram illustrating the software-defined architecture of the BlighterNexus Link system described in the article.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-04-1500/A1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/KEF-Robotics-and-FlyFocus-partner-to-deliver-GPS-denied-navigation-for-UAS-operations-in-Europe.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "KEF Robotics",
+     "caption_he": "משרד ההגנה הפולני הזמין כטב״מי סיור מדגם Polaris מחברת FlyFocus",
+     "credit_en": "Photo: FlyFocus",
+     "credit_he": "תמונה: FlyFocus",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldier preparing to launch a tactical reconnaissance UAV",
+     "context_reason": "The image depicts a soldier handling a tactical reconnaissance drone, which directly illustrates the subject matter of the article regarding the Polaris UAV contract.",
+     "dimensions": "840x559",
+     "local_src": "img/2026-12-04-1500/B2.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Radhaubitze-RCH-155-in-der-Ukraine_Bilder_Armed-Forces-of-Ukraine.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "in veröffentlichtes Video der 27. Artilleriebrigade der ukrainischen Streitkräfte zeigt erstmals den Einsatz der Radhaubitze RCH 155 in der Ukraine und offenbart einige Details zu den Schutzsystemen und der Nutzung des Waffensystems.",
+     "caption_he": "אוקראינה משלבת חליפות הגנה רב-שכבתיות מתקדמות נגד כטב״מים בתותחי הוביצר מדגם RCH 155",
+     "credit_en": "Photo: Ukrainian 27th Artillery Brigade via Hartpunkt",
+     "credit_he": "תמונה: חטיבה 27 של צבא אוקראינה דרך הארטפונקט",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "RCH 155 howitzer with anti-drone cage",
+     "context_reason": "The image directly shows the RCH 155 howitzer in a field environment, including the specific anti-drone cage modifications mentioned in the story.",
+     "dimensions": "1600x872",
+     "local_src": "img/2026-12-04-1500/A2.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HYslYAOXUAA0FM8.jpg",
+     "outlet": "Sentdefender / UKMTO",
+     "caption_en": "Briefly noted: UKMTO Issues Alert as Engine Room Fire Strikes Tanker Off Fujairah, UAE",
+     "caption_he": "בקצרה: ארגון UKMTO פרסם התרעה בעקבות שריפה בחדר המנועים של מכלית מול חופי פוג׳יירה, איחוד האמירויות",
+     "credit_en": "Photo: UKMTO / Sentdefender",
+     "credit_he": "תמונה: UKMTO / Sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "UKMTO maritime security advisory notice with map",
+     "context_reason": "The image is the official UKMTO security advisory notice detailing the specific incident described in the story, including a map of the location.",
+     "dimensions": "793x1122",
+     "local_src": "img/2026-12-04-1500/D2.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2025_07/thumb_files/630_360_1752336669-683.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Drone strikes hospital in Chernihiv region, injuring one man",
+     "caption_he": "בקצרה: כטב״ם רוסי פגע בשטח בית חולים במחוז צ׳רניהיב; אזרח נפצע",
+     "credit_en": "Photo: Ukrinform / Emergency Services Ukraine",
+     "credit_he": "תמונה: אוקראינפורם / שירותי החירום של אוקראינה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Damaged building structure showing debris and exposed rebar",
+     "context_reason": "The image depicts structural damage consistent with a drone strike on a facility, directly illustrating the aftermath described in the story.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-1500/A3.jpg"
+    }
+   }
+  },
   "2026-12-04-1400": {
    "date": "2026-12-04",
    "slot": "1400",
