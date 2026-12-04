@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-0000",
+ "updated_at": "2026-12-05-0100",
  "dates": [
+  "2026-12-05-0100",
   "2026-12-05-0000",
   "2026-12-04-2300",
   "2026-12-04-2100",
@@ -4849,6 +4850,263 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-0100": {
+   "date": "2026-12-05",
+   "slot": "0100",
+   "wstart": "2026-12-04T22:03:00Z",
+   "wend": "2026-12-04T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "China tests satellite-launched anti-missile interceptor, signaling rapid space weaponization.",
+      "US Navy Vice Chief of Naval Operations Admiral James Kilby retires amid leadership transition.",
+      "Russian military expands infrastructure near Finnish border as regional tensions escalate."
+     ],
+     "he": [
+      "סין בוחנת מיירט טילים ששוגר מלוויין, צעד המעיד על האצת חימוש החלל.",
+      "סגן מפקד הצי האמריקני, אדמירל ג'יימס קילבי, פורש מתפקידו על רקע חילופי הנהגה.",
+      "צבא רוסיה מרחיב תשתיות צבאיות סמוך לגבול פינלנד על רקע הסלמת המתיחות האזורית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Leadership",
+     "typeHe": "פיקוד ימי",
+     "h": {
+      "en": "VCNO Admiral James Kilby Retires Amid Leadership Transition",
+      "he": "סגן מפקד הצי, אדמירל ג'יימס קילבי, פורש על רקע חילופי הנהגה"
+     },
+     "s": {
+      "en": "Admiral James Kilby, Vice Chief of Naval Operations, has announced his retirement. The move comes as the Senate reviews the nomination of his successor, Admiral Skillman.",
+      "he": "אדמירל ג'יימס קילבי, סגן מפקד הצי האמריקני, הודיע על פרישתו. המהלך מגיע בעוד הסנאט בוחן את מועמדותו של יורשו, אדמירל סקילמן."
+     },
+     "what": {
+      "en": "Kilby has served as the VCNO since January 2024. His departure marks a significant change in the US Navy's top leadership structure during a period of high operational tempo.",
+      "he": "קילבי כיהן כסגן מפקד הצי מאז ינואר 2024. עזיבתו מסמנת שינוי משמעותי במבנה הפיקוד הבכיר של הצי האמריקני בתקופה של קצב מבצעי גבוה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Leadership Change",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-05",
+      "en": "item: Leadership Change · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: Leadership Change · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Leadership stability is critical for the US Navy as it manages global deployments and modernization efforts.",
+      "he": "יציבות פיקודית היא קריטית עבור הצי האמריקני בעודו מנהל פריסות גלובליות ומאמצי מודרניזציה."
+     },
+     "israel": {
+      "en": "The US Navy remains a key strategic partner for the Israeli Navy in the Mediterranean and Red Sea theaters.",
+      "he": "הצי האמריקני נותר שותף אסטרטגי מרכזי עבור חיל הים הישראלי בזירות הים התיכון והים האדום."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8,
+      "lng": -77.0,
+      "label_en": "Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-0100__d1",
+       "name_en": "Leadership Change",
+       "name_he": "Leadership Change (פיקוד ימי)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Leadership Change · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+       "specs_he": "מערכת/פרויקט: Leadership Change · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/05/9019206-1024x683.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Admiral James Kilby.",
+     "photo_caption_he": "אדמירל ג'יימס קילבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Military Infrastructure",
+     "typeHe": "תשתית צבאית",
+     "h": {
+      "en": "Russia Expands Military Sites Near Finnish Border",
+      "he": "רוסיה מרחיבה אתרים צבאיים סמוך לגבול פינלנד"
+     },
+     "s": {
+      "en": "Satellite imagery confirms Russia is expanding five military sites from the Leningrad region to the Arctic. The expansion includes new troop housing and equipment storage facilities.",
+      "he": "צילומי לוויין מאשרים כי רוסיה מרחיבה חמישה אתרים צבאיים מאזור לנינגרד ועד לאזור הארקטי. ההרחבה כוללת מגורי חיילים חדשים ומתקני אחסון ציוד."
+     },
+     "what": {
+      "en": "The construction work is part of a broader effort to bolster Russian military presence along the border with NATO's newest member, Finland.",
+      "he": "עבודות הבנייה הן חלק ממאמץ רחב יותר לחזק את הנוכחות הצבאית הרוסית לאורך הגבול עם החברה החדשה ביותר בנאט״ו, פינלנד."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Military Infrastructure",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-05",
+      "en": "item: Military Infrastructure · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: Military Infrastructure · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "This expansion reflects the deteriorating security environment in Northern Europe and Russia's response to NATO enlargement.",
+      "he": "הרחבה זו משקפת את הידרדרות המצב הביטחוני בצפון אירופה ואת תגובתה של רוסיה להרחבת נאט״ו."
+     },
+     "israel": {
+      "en": "Increased Russian military activity in the Arctic and Baltic regions impacts global strategic balance, indirectly affecting Israeli security interests.",
+      "he": "הגברת הפעילות הצבאית הרוסית באזורי הארקטי והים הבלטי משפיעה על המאזן האסטרטגי העולמי, ומשליכה בעקיפין על האינטרסים הביטחוניים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/"
+      }
+     ],
+     "geo": {
+      "lat": 60.0,
+      "lng": 30.0,
+      "label_en": "Leningrad Region, Russia",
+      "label_he": "מחוז לנינגרד, רוסיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-0100__a2",
+       "name_en": "Military Infrastructure",
+       "name_he": "Military Infrastructure (תשתית צבאית)",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Military Infrastructure · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+       "specs_he": "מערכת/פרויקט: Military Infrastructure · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-04T080423Z_1_LYNXMPEMB30HM_RTROPTP_4_UKRAINE-CRISIS-RUSSIA-NATO.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "Russian military site expansion near the Finnish border.",
+     "photo_caption_he": "הרחבת אתרים צבאיים רוסיים בסמוך לגבול פינלנד.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further analysis of the Shiyan-33 satellite test.",
+     "Track the Senate confirmation process for Admiral Skillman.",
+     "Observe Russian military movements in the Arctic region.",
+     "Watch for potential NATO response to Russian border infrastructure expansion."
+    ],
+    "he": [
+     "מעקב אחר ניתוח נוסף של ניסוי הלוויין Shiyan-33.",
+     "מעקב אחר תהליך אישור הסנאט עבור אדמירל סקילמן.",
+     "מעקב אחר תנועות צבאיות רוסיות באזור הארקטי.",
+     "מעקב אחר תגובה אפשרית של נאט״ו להרחבת התשתית הצבאית הרוסית בגבול."
+    ]
+   },
+   "edition_key": "2026-12-05-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/china-Shiyan-33-space-launched-interceptor-test.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Conceptual rendering of the Shiyan-33 orbital test.",
+     "caption_he": "הדמיה קונספטואלית של הניסוי המסלולי של הלוויין Shiyan-33.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Annotated imagery of a satellite in orbit",
+     "context_reason": "The image provides a technical analysis of a satellite, which is directly relevant to the story regarding a Chinese space-based anti-missile interceptor test.",
+     "dimensions": "1256x818",
+     "local_src": "img/2026-12-05-0100/C1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/05/9019206-1024x683.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Admiral James Kilby.",
+     "caption_he": "אדמירל ג'יימס קילבי.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Admiral James Kilby testifying at a hearing",
+     "context_reason": "The image shows Admiral James Kilby in his official capacity at a hearing, which is directly relevant to the story about his retirement and the Senate confirmation process.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-05-0100/D1.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-04T080423Z_1_LYNXMPEMB30HM_RTROPTP_4_UKRAINE-CRISIS-RUSSIA-NATO.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Russian military site expansion near the Finnish border.",
+     "caption_he": "הרחבת אתרים צבאיים רוסיים בסמוך לגבול פינלנד.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery showing before-and-after comparison of a Russian military airfield expansion",
+     "context_reason": "The image directly illustrates the satellite evidence mentioned in the story regarding the expansion of Russian military sites.",
+     "dimensions": "1600x1287",
+     "local_src": "img/2026-12-05-0100/A2.jpg"
+    }
+   }
+  },
   "2026-12-05-0000": {
    "date": "2026-12-05",
    "slot": "0000",
@@ -5530,6 +5788,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/new-photos-show-chinese-satellite-linked-to-orbital-weapon-test/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
       }
      ],
      "geo": {
@@ -5559,7 +5821,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0100"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "High-resolution satellite imagery captured by commercial provider Vantor confirms China's Shiyan-33 satellite equipped with specialized attitude control thrusters and optical sensors used in a recent orbital projectile interception test.",
+      "Reports indicate a Chinese satellite successfully fired an interceptor during a recent orbital test. This development highlights Beijing's accelerating efforts to weaponize the space domain.",
+      "The test involved the Shiyan-33 satellite, which reportedly deployed an anti-missile interceptor. While the success of the interception remains under analysis, the capability represents a significant shift in orbital warfare potential."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China Conducts Satellite-Launched Anti-Missile Interceptor Test",
+        "he": "סין ביצעה ניסוי במיירט טילים ששוגר מלוויין"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-0100"
+      }
+     ]
     },
     {
      "id": "D2",
