@@ -19,8 +19,8 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-03-2000",
   "2026-12-03-1900",
   "2026-12-03-1800",
-  "2026-12-03",
   "2026-12-03-1700",
+  "2026-12-03",
   "2026-12-03-1600",
   "2026-12-03-1500",
   "2026-12-03-1400",
@@ -56,12 +56,12 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-01-2300",
   "2026-12-01-2200",
   "2026-12-01-2100",
-  "2026-12-01-2000",
   "2026-12-01-evening",
+  "2026-12-01-2000",
   "2026-12-01-1900",
   "2026-12-01-1800",
-  "2026-12-01",
   "2026-12-01-1700",
+  "2026-12-01",
   "2026-12-01-1600",
   "2026-12-01-1500",
   "2026-12-01-1400",
@@ -93,8 +93,8 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-11-30-0000",
   "2026-11-29-2200",
   "2026-11-29-evening",
-  "2026-11-29",
   "2026-11-29-1700",
+  "2026-11-29",
   "2026-11-29-1130",
   "2026-11-29-1000",
   "2026-11-29-0800",
@@ -180,29 +180,29 @@ window.DEFENSE_BRIEF_FEED = {
    "week_key": "2026-12-04-weekly",
    "start_date": "2026-11-28",
    "end_date": "2026-12-04",
-   "generated_utc": "2026-12-04T06:27:00Z",
+   "generated_utc": "2026-12-04T11:24:00Z",
    "kpis": {
-    "editions_scanned": 114,
-    "raw_reports": 853,
-    "distinct_stories": 422,
-    "merged_duplicates": 431,
-    "high_priority": 176,
-    "deals_tracked": 189,
-    "israel_stories": 39,
+    "editions_scanned": 119,
+    "raw_reports": 888,
+    "distinct_stories": 433,
+    "merged_duplicates": 455,
+    "high_priority": 184,
+    "deals_tracked": 57,
+    "israel_stories": 40,
     "domains": {
-     "air": 138,
-     "aerial": 113,
-     "strike": 90,
-     "naval": 81
+     "air": 142,
+     "aerial": 114,
+     "strike": 94,
+     "naval": 83
     }
    },
    "daily_timeline": [
     {
      "date": "2026-11-28",
-     "total": 79,
+     "total": 78,
      "high": 34,
      "air": 28,
-     "aerial": 21,
+     "aerial": 20,
      "strike": 18,
      "naval": 12
     },
@@ -226,10 +226,10 @@ window.DEFENSE_BRIEF_FEED = {
     },
     {
      "date": "2026-12-01",
-     "total": 83,
+     "total": 84,
      "high": 47,
      "air": 22,
-     "aerial": 19,
+     "aerial": 20,
      "strike": 24,
      "naval": 18
     },
@@ -245,7 +245,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "date": "2026-12-03",
      "total": 82,
-     "high": 20,
+     "high": 21,
      "air": 22,
      "aerial": 22,
      "strike": 19,
@@ -253,12 +253,12 @@ window.DEFENSE_BRIEF_FEED = {
     },
     {
      "date": "2026-12-04",
-     "total": 14,
-     "high": 2,
-     "air": 4,
-     "aerial": 5,
-     "strike": 2,
-     "naval": 3
+     "total": 25,
+     "high": 9,
+     "air": 8,
+     "aerial": 6,
+     "strike": 6,
+     "naval": 5
     }
    ],
    "deals": [
@@ -273,7 +273,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "Babcock",
      "seller_he": "בבקוק",
      "system_en": "Gateway Submarine Support",
-     "system_he": "תמיכה בצוללת Gateway",
+     "system_he": "משרד ההגנה הבריטי מעניק לבבקוק עסקת ענק בסך 8.7",
      "value_en": "£8.7B",
      "value_he": "8.7 מיליארד ליש״ט",
      "usd_est_m": 8700.0,
@@ -321,7 +321,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "German Industry / DLR",
      "seller_he": "התעשייה הגרמנית / DLR",
      "system_en": "Military Space Package",
-     "system_he": "חבילת חלל צבאי",
+     "system_he": "גרמניה מתכננת חבילת חלל צבאית בשווי 6.7 מיליארד אירו",
      "value_en": "€6.7B",
      "value_he": "6.7 מיליארד אירו",
      "usd_est_m": 6700.0,
@@ -345,7 +345,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "BAE Systems Hägglunds",
      "seller_he": "BAE סיסטמס",
      "system_en": "400+ CV90 MkIV Infantry Fighting Vehicles",
-     "system_he": "400+ רכבי קרב חי״ר CV90 MkIV",
+     "system_he": "עסקת ענק: BAE סיסטמס זכתה בחוזה משותף בשווי 6 מיליארד",
      "value_en": "$6.0B",
      "value_he": "6.0 מיליארד דולר",
      "usd_est_m": 6000.0,
@@ -369,7 +369,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "Amentum",
      "seller_he": "אמנטום",
      "system_en": "ICBM Engineering & Integration",
-     "system_he": "הנדסה ואינטגרציה של ICBM",
+     "system_he": "אמנטום זכתה בחוזה הנדסת טילים גרעיניים של חיל האוויר",
      "value_en": "$5.24B",
      "value_he": "5.24 מיליארד דולר",
      "usd_est_m": 5240.0,
@@ -415,9 +415,9 @@ window.DEFENSE_BRIEF_FEED = {
      "buyer_en": "U.S. Navy",
      "buyer_he": "הצי האמריקאי",
      "seller_en": "Nine Construction Firms",
-     "seller_he": "תשע חברות בנייה",
+     "seller_he": "Nine Construction Firms",
      "system_en": "Shipyard Infrastructure Modernization",
-     "system_he": "מודרניזציה של תשתיות מספנות",
+     "system_he": "הצי האמריקאי פותח מאגר חוזים בשווי 4 מיליארד דולר",
      "value_en": "$4.0B",
      "value_he": "4.0 מיליארד דולר",
      "usd_est_m": 4000.0,
@@ -441,7 +441,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "Naval Group",
      "seller_he": "נוואל גרופ",
      "system_en": "FDI HN Frigate",
-     "system_he": "FDI HN פריגטה",
+     "system_he": "הפריגטה השנייה של הצי היווני מדגם FDI HN, HS Nearchos",
      "value_en": "€3B",
      "value_he": "3 מיליארד אירו",
      "usd_est_m": 3000.0,
@@ -465,7 +465,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "General Dynamics UK",
      "seller_he": "ג׳נרל דיינמיקס",
      "system_en": "Ajax Armored Vehicles",
-     "system_he": "כלי רכב משוריינים של אייאקס",
+     "system_he": "בריטניה מזריקה 2.9 מיליארד דולר נוספים לתכנית האג'קס",
      "value_en": "$2.9B",
      "value_he": "2.9 מיליארד דולר",
      "usd_est_m": 2900.0,
@@ -489,7 +489,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "Boeing",
      "seller_he": "בואינג",
      "system_en": "15x KC-46A Pegasus aerial refueling aircraft (final lot under 2011 deal)",
-     "system_he": "15x מטוסי תדלוק אווירי KC-46A Pegasus (מגרש סופי במסגרת עסקת 2011)",
+     "system_he": "חיל האוויר האמריקאי הזמין מבואינג 15 מטוסי תדלוק",
      "value_en": "$2.82B",
      "value_he": "2.82 מיליארד דולר",
      "usd_est_m": 2820.0,
@@ -500,7 +500,31 @@ window.DEFENSE_BRIEF_FEED = {
      "source_title": "The War Zone",
      "source_url": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf",
      "sources_count": 4,
-     "score": 223.0
+     "score": 211.0
+    },
+    {
+     "story_id": "2026-12-01-0300:B2",
+     "date": "2026-12-01",
+     "domain": "aerial",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "buyer_en": "U.S. Air Force",
+     "buyer_he": "חיל האוויר האמריקאי",
+     "seller_en": "Boeing Defense",
+     "seller_he": "בואינג",
+     "system_en": "KC-46A Pegasus Tankers",
+     "system_he": "חשו״א ארה״ב מעניק לבואינג חוזה בסך 2.8 מיליארד דולר",
+     "value_en": "$2.8B",
+     "value_he": "2.8 מיליארד דולר",
+     "usd_est_m": 2800.0,
+     "headline_en": "U.S. Air Force Awards Boeing USD 2.8 Billion Final Fixed-Price KC-46 Batch",
+     "headline_he": "חשו״א ארה״ב מעניק לבואינג חוזה בסך 2.8 מיליארד דולר למנת ייצור סופית במחיר קבוע של מכליות KC-46",
+     "impact_en": "Ensures uninterrupted long-range global power projection and strategic mobility for tactical fighter and bomber fleets.",
+     "impact_he": "מבטיח הקרנת כוח גלובלית ארוכת טווח ורציפה וניידות אסטרטגית עבור ציי מטוסי קרב ומפציצים טקטיים.",
+     "source_title": "The War Zone",
+     "source_url": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf",
+     "sources_count": 3,
+     "score": 81.5
     },
     {
      "story_id": "2026-11-28-1900:B2",
@@ -513,7 +537,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "Pratt & Whitney (RTX)",
      "seller_he": "פראט אנד וויטני",
      "system_en": "F135 propulsion system sustainment",
-     "system_he": "שמירה על מערכת ההנעה F135",
+     "system_he": "פרט אנד וויטני זכתה בחוזה של הצי האמריקאי בסך 2.53",
      "value_en": "$2.53B",
      "value_he": "2.53 מיליארד דולר",
      "usd_est_m": 2530.0,
@@ -533,11 +557,11 @@ window.DEFENSE_BRIEF_FEED = {
      "country": "CZ",
      "countryHe": "צ'כיה",
      "buyer_en": "Czech Ministry of Defence",
-     "buyer_he": "משרד ההגנה הצ'כי",
+     "buyer_he": "Czech Ministry of Defence",
      "seller_en": "European Union",
-     "seller_he": "האיחוד האירופי",
+     "seller_he": "European Union",
      "system_en": "SAFE Defense Loan",
-     "system_he": "הלוואת הגנה בטוחה",
+     "system_he": "צ'כיה מבקשת הלוואות בסך 2.53 מיליארד דולר מתוכנית",
      "value_en": "$2.53B",
      "value_he": "2.53 מיליארד דולר",
      "usd_est_m": 2530.0,
@@ -545,10 +569,10 @@ window.DEFENSE_BRIEF_FEED = {
      "headline_he": "צ'כיה מבקשת הלוואות בסך 2.53 מיליארד דולר מתוכנית SAFE של האיחוד האירופי לפרויקטים ביטחוניים",
      "impact_en": "EU financial instruments such as SAFE enable Central European states to rapidly expand defense budgets and modernize legacy inventories without straining national fiscal caps.",
      "impact_he": "מכשירים פיננסיים של האיחוד האירופי כגון SAFE מאפשרים למדינות מרכז אירופה להגדיל במהירות את תקציבי הביטחון ולרענן מלאים מיושנים מבלי לחרוג ממסגרות פיסקאליות לאומיות.",
-     "source_title": "Army Technology",
-     "source_url": "https://www.army-technology.com/news/czech-republic-eu-safe-loan/",
-     "sources_count": 1,
-     "score": 46.5
+     "source_title": "Hartpunkt",
+     "source_url": "https://www.hartpunkt.de/safe-neun-laender-beantragen-weitere-eu-ruestungskredite-in-hoehe-von-121-milliarden-euro/",
+     "sources_count": 2,
+     "score": 62.0
     },
     {
      "story_id": "2026-12-03-0000:A2",
@@ -557,11 +581,11 @@ window.DEFENSE_BRIEF_FEED = {
      "country": "AU",
      "countryHe": "אוסטרליה",
      "buyer_en": "Canada",
-     "buyer_he": "קנדה",
+     "buyer_he": "Canada",
      "seller_en": "Australia",
-     "seller_he": "אוֹסטְרַלִיָה",
+     "seller_he": "Australia",
      "system_en": "Over-the-Horizon Radar (OTHR)",
-     "system_he": "מכ״ם מעל האופק (OTHR)",
+     "system_he": "אוסטרליה וקנדה חתמו על עסקת מכ״ם ארקטי בשווי 2.5",
      "value_en": "$2.5B",
      "value_he": "2.5 מיליארד דולר",
      "usd_est_m": 2500.0,
@@ -609,7 +633,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "General Dynamics UK / Elbit Systems UK",
      "seller_he": "ג׳נרל דיינמיקס",
      "system_en": "Ajax AFV Program Funding Increase",
-     "system_he": "הגדלת מימון תוכנית Ajax AFV",
+     "system_he": "תקציב תוכנית ה-Ajax הבריטית גדל ב-2.2 מיליארד ליש״ט",
      "value_en": "£2.2B",
      "value_he": "2.2 מיליארד ליש״ט",
      "usd_est_m": 2200.0,
@@ -633,7 +657,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "General Dynamics Land Systems UK",
      "seller_he": "ג׳נרל דיינמיקס",
      "system_en": "Ajax AFV Programme",
-     "system_he": "תוכנית Ajax AFV",
+     "system_he": "עלות היחידה של רכב הקרב המשוריינת Ajax בבריטניה עולה",
      "value_en": "£2.2B",
      "value_he": "2.2 מיליארד ליש״ט",
      "usd_est_m": 2200.0,
@@ -681,7 +705,7 @@ window.DEFENSE_BRIEF_FEED = {
      "seller_en": "Northrop Grumman",
      "seller_he": "נורת׳רופ גרומן",
      "system_en": "E-130J Test Aircraft",
-     "system_he": "מטוס ניסוי E-130J",
+     "system_he": "נורת'רופ גראמן זכתה בחוזה של 1.13 מיליארד דולר מחיל",
      "value_en": "$1.13B",
      "value_he": "1.13 מיליארד דולר",
      "usd_est_m": 1130.0,
@@ -717,34 +741,10 @@ window.DEFENSE_BRIEF_FEED = {
      "source_url": "https://militarnyi.com/en/news/uae-purchase-russian-indian-brahmos-missile/",
      "sources_count": 3,
      "score": 176.0
-    },
-    {
-     "story_id": "2026-11-28-2235:A3",
-     "date": "2026-11-28",
-     "domain": "air",
-     "country": "RO",
-     "countryHe": "רומניה",
-     "buyer_en": "Romania MoD",
-     "buyer_he": "משרד ההגנה הרומני",
-     "seller_en": "Rheinmetall",
-     "seller_he": "ריינמטאל",
-     "system_en": "Lynx KF41 IFVs",
-     "system_he": "רומניה מזמינה 66 רכבי לחימה נוספים מסוג Lynx KF41",
-     "value_en": "€738M",
-     "value_he": "738 מיליון אירו",
-     "usd_est_m": 738.0,
-     "headline_en": "Romania Calls Off Additional 66 Rheinmetall Lynx KF41 Vehicles for EUR 738 Million",
-     "headline_he": "רומניה מזמינה 66 רכבי לחימה נוספים מסוג Lynx KF41 מחברת רייןמטאל תמורת 738 מיליון אירו",
-     "impact_en": "Significantly reinforces NATO's eastern flank heavy armored maneuver capabilities.",
-     "impact_he": "מחזק משמעותית את יכולות התמרון המשורינות הכבדות באגף המזרחי של נאט״ו.",
-     "source_title": "Hartpunkt",
-     "source_url": "https://www.hartpunkt.de/lynx-kf41-rumaenien-bestellt-66-weitere-gefechtsfahrzeuge-von-rheinmetall/",
-     "sources_count": 3,
-     "score": 197.5
     }
    ],
    "israel_spotlight": {
-    "count": 39,
+    "count": 40,
     "items": [
      {
       "headline_en": "Elbit Systems Unveils Iron Hawk Interceptor and Proximity 30mm Round for Swarm Defense",
@@ -818,7 +818,7 @@ window.DEFENSE_BRIEF_FEED = {
      "code": "DE",
      "name_en": "Germany",
      "name_he": "גרמניה",
-     "count": 39,
+     "count": 41,
      "items": [
       {
        "headline_en": "Germany Plans EUR 6.7 Billion Military Space Package with Offensive Capabilities",
@@ -1065,7 +1065,7 @@ window.DEFENSE_BRIEF_FEED = {
      "code": "RU",
      "name_en": "Russia",
      "name_he": "רוסיה",
-     "count": 39,
+     "count": 40,
      "items": [
       {
        "headline_en": "Russia commissions nuclear submarine K-572 Perm for Pacific Fleet as first standard carrier of Zircon hypersonic missiles",
@@ -1093,7 +1093,7 @@ window.DEFENSE_BRIEF_FEED = {
      "code": "CN",
      "name_en": "China",
      "name_he": "סין",
-     "count": 27,
+     "count": 28,
      "items": [
       {
        "headline_en": "China Tests Kinetic Orbital Space Weapon in Low-Earth Orbit as Pentagon and Trump Confirm U.S. Space-Weapon Testing",
@@ -1532,56 +1532,6 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_src": "img/2026-11-28-1130/A2.jpg",
      "score": 229.0
-    },
-    {
-     "uid": "2026-11-28-1900:B1",
-     "edition": "2026-11-28-1900",
-     "id": "B1",
-     "date": "2026-11-28",
-     "domain": "aerial",
-     "priority": "high",
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "h": {
-      "en": "U.S. Air Force Orders Final 15 KC-46A Pegasus Tankers Under Original Boeing Deal for USD 2.82B",
-      "he": "חיל האוויר האמריקאי הזמין מבואינג 15 מטוסי תדלוק KC-46A אחרונים בחוזה המקורי תמורת 2.82 מיליארד דולר"
-     },
-     "s": {
-      "en": "The Pentagon has awarded Boeing a USD 2.82 billion contract for 15 additional KC-46A Pegasus tankers, marking the final production lot under the program's original 2011 contract. The order extends KC-46A production to 2030 as the USAF plans 75 more tankers beyond the 188 ordered to date.",
-      "he": "הפנטגון העניק לבואינג חוזה בסך 2.82 מיליארד USD לייצור 15 מטוסי תדלוק נוספים מדגם KC-46A Pegasus, המהווים את סדרת הייצור האחרונה תחת החוזה המקורי משנת 2011. ההזמנה מאריכה את קו הייצור עד שנת 2030, בעוד חיל האוויר מתכנן לרכוש 75 מטוסים נוספים מעבר ל-188 שהוזמנו עד כה."
-     },
-     "why": {
-      "en": "Locks in Boeing's KC-46A production line through 2030 and signals that legacy-derivative tankers will remain the backbone of U.S. global power projection while stealthy NGAS concepts remain unsettled.",
-      "he": "מבטיח את המשכיות קו הייצור של ה-KC-46A בבואינג עד שנת 2030 ומאותת כי מטוסי תדלוק קונבנציונליים ימשיכו להוות את עמוד השדרה של הקרנת הכוח האמריקאית בזמן שתוכנית ה-NGAS טרם הוכרעה."
-     },
-     "israel": {
-      "en": "Directly relevant to the Israeli Air Force, which operates the Boeing KC-46A program (Israeli configuration with Elbit/IAI subsystems) to replace its aging Boeing 707 Re'em tanker fleet.",
-      "he": "רלוונטי ישירות לחיל האוויר הישראלי המצטייד במטוסי ה-KC-46A של בואינג (בגרסה הישראלית המשולבת מערכות אלביט ותע״א) להחלפת מערך מטוסי התדלוק מדגם בואינג 707 (ראם)."
-     },
-     "src": [
-      {
-       "t": "Defense News",
-       "u": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/"
-      },
-      {
-       "t": "The War Zone",
-       "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
-      },
-      {
-       "t": "Airforce Technology",
-       "u": "https://www.airforce-technology.com/news/boeing-us-kc-461/"
-      },
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
-      }
-     ],
-     "best_src": {
-      "t": "The War Zone",
-      "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
-     },
-     "photo_src": "img/2026-11-28-1900/B1.jpg",
-     "score": 223.0
     },
     {
      "uid": "2026-11-28-1130:D2",
@@ -2298,6 +2248,56 @@ window.DEFENSE_BRIEF_FEED = {
      "score": 211.5
     },
     {
+     "uid": "2026-11-28-1900:B1",
+     "edition": "2026-11-28-1900",
+     "id": "B1",
+     "date": "2026-11-28",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "U.S. Air Force Orders Final 15 KC-46A Pegasus Tankers Under Original Boeing Deal for USD 2.82B",
+      "he": "חיל האוויר האמריקאי הזמין מבואינג 15 מטוסי תדלוק KC-46A אחרונים בחוזה המקורי תמורת 2.82 מיליארד דולר"
+     },
+     "s": {
+      "en": "The Pentagon has awarded Boeing a USD 2.82 billion contract for 15 additional KC-46A Pegasus tankers, marking the final production lot under the program's original 2011 contract. The order extends KC-46A production to 2030 as the USAF plans 75 more tankers beyond the 188 ordered to date.",
+      "he": "הפנטגון העניק לבואינג חוזה בסך 2.82 מיליארד USD לייצור 15 מטוסי תדלוק נוספים מדגם KC-46A Pegasus, המהווים את סדרת הייצור האחרונה תחת החוזה המקורי משנת 2011. ההזמנה מאריכה את קו הייצור עד שנת 2030, בעוד חיל האוויר מתכנן לרכוש 75 מטוסים נוספים מעבר ל-188 שהוזמנו עד כה."
+     },
+     "why": {
+      "en": "Locks in Boeing's KC-46A production line through 2030 and signals that legacy-derivative tankers will remain the backbone of U.S. global power projection while stealthy NGAS concepts remain unsettled.",
+      "he": "מבטיח את המשכיות קו הייצור של ה-KC-46A בבואינג עד שנת 2030 ומאותת כי מטוסי תדלוק קונבנציונליים ימשיכו להוות את עמוד השדרה של הקרנת הכוח האמריקאית בזמן שתוכנית ה-NGAS טרם הוכרעה."
+     },
+     "israel": {
+      "en": "Directly relevant to the Israeli Air Force, which operates the Boeing KC-46A program (Israeli configuration with Elbit/IAI subsystems) to replace its aging Boeing 707 Re'em tanker fleet.",
+      "he": "רלוונטי ישירות לחיל האוויר הישראלי המצטייד במטוסי ה-KC-46A של בואינג (בגרסה הישראלית המשולבת מערכות אלביט ותע״א) להחלפת מערך מטוסי התדלוק מדגם בואינג 707 (ראם)."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
+      },
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/boeing-us-kc-461/"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
+      }
+     ],
+     "best_src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
+     },
+     "photo_src": "img/2026-11-28-1900/B1.jpg",
+     "score": 211.0
+    },
+    {
      "uid": "2026-11-28-2235:A2",
      "edition": "2026-11-28-2235",
      "id": "A2",
@@ -2740,6 +2740,60 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_src": "img/2026-12-01-1200/B2.jpg",
      "score": 201.0
+    },
+    {
+     "uid": "2026-12-03-0400:B2",
+     "edition": "2026-12-03-0400",
+     "id": "B2",
+     "date": "2026-12-03",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "First B-52 Arrives at Boeing for B-52J Engine Replacement Program",
+      "he": "מטוס B-52 ראשון נחת במתקני בואינג לטובת תוכנית החלפת המנועים לדגם B-52J"
+     },
+     "s": {
+      "en": "The first B-52 Stratofortress has arrived at Boeing's San Antonio facility to begin the Commercial Engine Replacement Program (CERP), which will transform the aircraft into the B-52J variant.",
+      "he": "מטוס ה-B-52 Stratofortress הראשון הגיע למתקן בואינג בסן אנטוניו לתחילת תוכנית החלפת המנועים המסחרית (CERP), שבסיומה יוסב המטוס לתצורת B-52J."
+     },
+     "why": {
+      "en": "The B-52J program is critical for maintaining the U.S. nuclear triad and long-range conventional strike capabilities as the B-21 Raider enters service.",
+      "he": "תוכנית ה-B-52J חיונית לשימור השילוש הגרעיני של ארה״ב ויכולות התקיפה הקונבנציונליות ארוכות הטווח, במקביל לכניסתו לשירות של ה-B-21 Raider."
+     },
+     "israel": {
+      "en": "The B-52 is a frequent participant in joint U.S.-Israel exercises (such as Juniper Oak), serving as a key element of regional deterrence against Iran.",
+      "he": "מטוס ה-B-52 משתתף לעיתים קרובות בתרגילים משותפים של ארה״ב וישראל (כדוגמת Juniper Oak), ומהווה מרכיב מפתח בהרתעה האזורית מול איראן."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/"
+      },
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/defense/aircraft-propulsion/boeing-start-first-b-52-reengining-modification"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/first-b-52-bomber-lands-in-texas-to-get-new-engines/"
+      },
+      {
+       "t": "Air & Space Forces Magazine",
+       "u": "https://www.airandspaceforces.com/first-b-52-arrives-boeing-facility-new-engines/"
+      },
+      {
+       "t": "Aerospace Global News",
+       "u": "https://aerospaceglobalnews.com/news/first-b52-arrives-for-b52j-conversion/"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/"
+     },
+     "photo_src": "img/2026-12-03-0400/B2.jpg",
+     "score": 199.5
     },
     {
      "uid": "2026-12-01:A2",
@@ -4174,56 +4228,6 @@ window.DEFENSE_BRIEF_FEED = {
      "score": 184.0
     },
     {
-     "uid": "2026-12-03-0400:B2",
-     "edition": "2026-12-03-0400",
-     "id": "B2",
-     "date": "2026-12-03",
-     "domain": "aerial",
-     "priority": "high",
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "h": {
-      "en": "First B-52 Arrives at Boeing for B-52J Engine Replacement Program",
-      "he": "מטוס B-52 ראשון נחת במתקני בואינג לטובת תוכנית החלפת המנועים לדגם B-52J"
-     },
-     "s": {
-      "en": "The first B-52 Stratofortress has arrived at Boeing's San Antonio facility to begin the Commercial Engine Replacement Program (CERP), which will transform the aircraft into the B-52J variant.",
-      "he": "מטוס ה-B-52 Stratofortress הראשון הגיע למתקן בואינג בסן אנטוניו לתחילת תוכנית החלפת המנועים המסחרית (CERP), שבסיומה יוסב המטוס לתצורת B-52J."
-     },
-     "why": {
-      "en": "The B-52J program is critical for maintaining the U.S. nuclear triad and long-range conventional strike capabilities as the B-21 Raider enters service.",
-      "he": "תוכנית ה-B-52J חיונית לשימור השילוש הגרעיני של ארה״ב ויכולות התקיפה הקונבנציונליות ארוכות הטווח, במקביל לכניסתו לשירות של ה-B-21 Raider."
-     },
-     "israel": {
-      "en": "The B-52 is a frequent participant in joint U.S.-Israel exercises (such as Juniper Oak), serving as a key element of regional deterrence against Iran.",
-      "he": "מטוס ה-B-52 משתתף לעיתים קרובות בתרגילים משותפים של ארה״ב וישראל (כדוגמת Juniper Oak), ומהווה מרכיב מפתח בהרתעה האזורית מול איראן."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/"
-      },
-      {
-       "t": "Aviation Week",
-       "u": "https://aviationweek.com/defense/aircraft-propulsion/boeing-start-first-b-52-reengining-modification"
-      },
-      {
-       "t": "Air & Space Forces Magazine",
-       "u": "https://www.airandspaceforces.com/first-b-52-arrives-boeing-facility-new-engines/"
-      },
-      {
-       "t": "Aerospace Global News",
-       "u": "https://aerospaceglobalnews.com/news/first-b52-arrives-for-b52j-conversion/"
-      }
-     ],
-     "best_src": {
-      "t": "Defence Industry Europe",
-      "u": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/"
-     },
-     "photo_src": "img/2026-12-03-0400/B2.jpg",
-     "score": 184.0
-    },
-    {
      "uid": "2026-12-02-1700:D1",
      "edition": "2026-12-02-1700",
      "id": "D1",
@@ -4548,234 +4552,93 @@ window.DEFENSE_BRIEF_FEED = {
    ],
    "synthesis": {
     "executive_thesis": {
-     "en": "Global defense spending is pivoting toward orbital dominance and autonomous swarm warfare, with Germany and Israel leading the integration of offensive space and multi-layered air defense technologies.",
-     "he": "ההוצאה הביטחונית העולמית עוברת לדומיננטיות מסלולית ולוחמת נחילים אוטונומית, כאשר גרמניה וישראל מובילות שילוב טכנולוגיות חלל התקפיות והגנה אווירית רב-שכבתית."
+     "en": "Germany's offensive orbital pivot, live CCA weapons integration, multi-layered C-UAS fielding, and bilateral co-production redefined global defense investment this week.",
+     "he": "המעבר הגרמני ליכולות חלל התקפיות (6.7 מיליארד אירו), ניסויי חימוש חים ב-CCA, מערכי הגנה רב-שכבתיים נגד כטב״מים ומיזמי ייצור משותפים הובילו את סדר היום הביטחוני השבוע."
     },
     "bluf": [
      {
-      "title_en": "Germany pivots to offensive orbital capabilities",
-      "title_he": "גרמניה עוברת ליכולות חלל התקפיות מבצעיות",
-      "body_en": "The German BMVg is launching a EUR 6.7B space package to secure orbital dominance by 2029. This marks a historic shift from passive situational awareness to active counter-space directed-energy weapons.",
-      "body_he": "משרד ההגנה הגרמני משיק חבילת חלל בהיקף 6.7 מיליארד אירו להבטחת עליונות מסלולית עד 2029. מדובר בשינוי היסטורי ממודיעין פסיבי לנשק אנרגיה מכוונת התקפי בחלל.",
-      "implication_en": "Expect rapid growth in European directed-energy and space-based interceptor market segments.",
-      "implication_he": "צפו לצמיחה מהירה בשוק נשק האנרגיה המכוונת והמיירטים מבוססי החלל באירופה.",
+      "title_en": "Germany Plans EUR 6.7 Billion Military Space Package with Offensive Capabilities",
+      "title_he": "גרמניה מתכננת חבילת חלל צבאית בשווי 6.7 מיליארד אירו הכוללת יכולות התקפיות",
+      "body_en": "Confidential BMVg documents disclosed Dec 2–3 outline a EUR 6.7B package slated for Bundestag approval in Dec 2026 to give the Bundeswehr offensive and defensive orbital weapons by 2029, including the Ilum ground-based ASAT laser.",
+      "body_he": "מסמכים מסווגים של משרד ההגנה הגרמני שנחשפו ב-2–3 בדצמבר מפרטים חבילה בסך 6.7 מיליארד אירו לאישור הבונדסטאג החודש, הכוללת לראשונה יכולות תקיפה והגנה בחלל ובהן לייזר ה-Ilum הקרקעי ולווייני הפיקוח GISMO.",
+      "implication_en": "Marks a historic doctrinal shift as Europe's largest economy formally transitions from passive space situational awareness to active counter-space directed-energy and orbital inspection weapons.",
+      "implication_he": "מסמן תפנית דוקטרינרית היסטורית שבה הכלכלה הגדולה באירופה עוברת מניטור פסיבי בחלל לפיתוח ורכש של נשק לייזר ולוחמת נגד-לוויינים אקטיבית.",
       "source_title": "Hartpunkt",
       "source_url": "https://www.hartpunkt.de/verteidigungsministerium-plant-weltraumpaket-mit-offensivfaehigkeiten/"
      },
      {
-      "title_en": "Record-breaking European ground vehicle procurement",
-      "title_he": "שיא רכש אירופי של כלי רכב קרביים",
-      "body_en": "Five NATO nations finalized a USD 6B joint contract for 400+ CV90 IFVs. This unified procurement strategy drastically reduces unit costs and standardizes logistics across the Baltic and Nordic corridors.",
-      "body_he": "חמש מדינות נאט״ו חתמו על חוזה משותף בהיקף 6 מיליארד דולר לרכש מעל 400 נגמ״שי CV90. אסטרטגיית רכש מאוחדת זו מפחיתה דרמטית עלויות יחידה ומאחדת לוגיסטיקה במסדרונות הבלטיים והנורדיים.",
-      "implication_en": "Joint procurement models are becoming the standard for scaling European land-force modernization.",
-      "implication_he": "מודלי רכש משותפים הופכים לסטנדרט להאצת מודרניזציה של כוחות יבשה באירופה.",
-      "source_title": "Breaking Defense",
-      "source_url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/"
-     },
-     {
-      "title_en": "Autonomous wingman capabilities reach live-fire maturity",
-      "title_he": "כטב״מי ליווי קרבי מגיעים לבשלות מבצעית",
-      "body_en": "General Atomics successfully fired an AIM-120 missile from a CCA drone wingman, validating internal weapons bay integration. This milestone accelerates the transition of uncrewed platforms into primary kinetic strike assets.",
-      "body_he": "ג'נרל אטומיקס ביצעה בהצלחה ירי טיל AIM-120 מכטב״ם ליווי קרבי, מה שמאמת את שילוב תא החימוש הפנימי. אבן דרך זו מאיצה את הפיכת הפלטפורמות הבלתי מאוישות לנכסי תקיפה קינטיים מרכזיים.",
-      "implication_en": "The CCA program is now a viable force-multiplier for fifth-generation fighter fleets.",
-      "implication_he": "תוכנית ה-CCA הופכת למכפיל כוח בר-קיימא עבור ציי מטוסי קרב מהדור החמישי.",
+      "title_en": "General Atomics Drone Wingman Conducts First Live-Fire Shot",
+      "title_he": "כטב״ם ליווי קרבי של ג'נרל אטומיקס מבצע ניסוי ירי חי ראשון",
+      "body_en": "General Atomics has successfully completed a live-fire weapons test with its Collaborative Combat Aircraft drone wingman. This marks the second successful missile firing for the U.S. Air Force CCA program.",
+      "body_he": "חברת ג'נרל אטומיקס השלימה בהצלחה ניסוי ירי חי באמצעות כטב״ם הליווי הקרבי שלה מסוג Collaborative Combat Aircraft. זהו ניסוי השיגור המוצלח השני במסגרת תוכנית ה-CCA של חיל האוויר האמריקאי.",
+      "implication_en": "This successful live-fire test validates the operational viability of autonomous wingmen, providing the U.S. military with scalable air combat mass and offensive firepower.",
+      "implication_he": "ניסוי הירי החי המוצלח מאמת את ההיתכנות המבצעית של כטב״מי ליווי קרבי אוטונומיים, ומעניק לצבא ארה״ב יכולת תקיפה ועוצמה אווירית בהיקפים נרחבים.",
       "source_title": "Airforce Technology",
       "source_url": "https://www.airforce-technology.com/news/yfq-42-cca-usaf/"
      },
      {
-      "title_en": "Strategic shift in US-Azerbaijan defense ties",
-      "title_he": "שינוי אסטרטגי ביחסי הביטחון ארה״ב-אזרבייג׳ן",
-      "body_en": "The U.S. is moving to permanently lift Section 907 restrictions on defense aid to Azerbaijan. This policy reversal signals a deeper strategic alignment in the Caucasus region.",
-      "body_he": "ארה״ב פועלת להסרה קבועה של מגבלות סעיף 907 על סיוע ביטחוני לאזרבייג׳ן. היפוך מדיניות זה מאותת על התיישרות אסטרטגית עמוקה יותר באזור הקווקז.",
-      "implication_en": "Anticipate new direct U.S. defense technology transfers to Baku in the coming fiscal year.",
-      "implication_he": "צפו להעברות טכנולוגיה ביטחונית ישירות מארה״ב לבאקו בשנת הכספים הקרובה.",
-      "source_title": "Times of Central Asia",
-      "source_url": "https://timesca.com/washington-lift-restrictions-us-military-cooperation-with-azerbaijan/"
+      "title_en": "BAE Systems Bags Record USD 6B Multi-Nation Contract for 400+ CV90 IFVs",
+      "title_he": "עסקת ענק: BAE סיסטמס זכתה בחוזה משותף בשווי 6 מיליארד דולר לאספקת מעל 400 נגמ״שי CV90",
+      "body_en": "BAE Systems Hägglunds has finalized a landmark joint procurement contract valued at USD 6 billion with Finland, Lithuania, the Netherlands, Norway, and Sweden. The collective order covers more than 400 CV90 infantry fighting vehicles tailored with advanced active protection and sensor suites.",
+      "body_he": "חברת BAE סיסטמס האגלנדס חתמה על חוזה רכש רב-לאומי חסר תקדים בסך 6 מיליארד דולר עם פינלנד, ליטא, הולנד, נורווגיה ושוודיה. העסקה כוללת אספקת יותר מ-400 נגמ״שי לחימה מדגם CV90 המשולבים במערכות הגנה אקטיבית וחיישנים מתקדמים.",
+      "implication_en": "This deal marks the largest unified ground armored vehicle acquisition contract in contemporary European defense history. Joint contracting drastically lowers unit costs, pools spare parts logistics across five armies, and establishes a formidable armored combat vehicle baseline across northern and Baltic defense corridors facing Russian mechanized threats.",
+      "implication_he": "מדובר בעסקת הרכש המאוחדת הגדולה ביותר של רק״ם מתקדם באירופה בעשורים האחרונים. הרכש המשותף מוזיל דרמטית את עלויות הייצור לכל כלי, מאחד קווי אספקה ותחזוקה בין חמישה צבאות ומבסס כוח ממוכן אחיד ומתקדם מול האיום הרוסי באגף המזרחי של נאט״ו.",
+      "source_title": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/"
      },
      {
-      "title_en": "Russian naval modernization faces operational setbacks",
-      "title_he": "המודרניזציה הימית הרוסית נתקלת בקשיים מבצעיים",
-      "body_en": "While Russia commissioned the Zircon-capable Yasen-M submarine 'Perm', its Mediterranean operations are struggling following successful Ukrainian USV strikes. The loss of sensitive cryptographic gear highlights vulnerabilities in naval sustainment.",
-      "body_he": "בעוד רוסיה השיקה את הצוללת 'פרם' מסדרת יאסן-M החמושה בטילי זירקון, פעילותה בים התיכון נתקלת בקשיים לאחר תקיפות כשב״מים אוקראיניות. אובדן ציוד קריפטוגרפי רגיש מדגיש פגיעות בתחזוקה הימית.",
-      "implication_en": "Technological gains in platforms are being offset by failures in operational security and logistics.",
-      "implication_he": "הישגים טכנולוגיים בפלטפורמות מתקזזים מול כישלונות באבטחה מבצעית ולוגיסטיקה.",
-      "source_title": "Naval News",
-      "source_url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
-     }
-    ],
-    "curated_deals": [
-     {
-      "buyer_en": "Bundeswehr",
-      "buyer_he": "צבא גרמניה (בונדסוור)",
-      "seller_en": "German Industry / DLR",
-      "seller_he": "התעשייה הגרמנית / DLR",
-      "system_en": "Military Space Package",
-      "system_he": "חבילת חלל צבאית",
-      "value_en": "€6.7B",
-      "value_he": "6.7 מיליארד אירו",
-      "impact_en": "Transition to active counter-space and orbital weapons.",
-      "impact_he": "מעבר לנשק חלל התקפי וסיכול איומים מסלוליים.",
-      "source_title": "Hartpunkt",
-      "source_url": "https://www.hartpunkt.de/verteidigungsministerium-plant-weltraumpaket-mit-offensivfaehigkeiten/"
-     },
-     {
-      "buyer_en": "UK Ministry of Defence",
-      "buyer_he": "משרד ההגנה הבריטי",
-      "seller_en": "Babcock",
-      "seller_he": "בבקוק (Babcock)",
-      "system_en": "Gateway Submarine Support Agreement for nuclear fleet availability",
-      "system_he": "הסכם Gateway לתמיכה ותחזוקת צי הצוללות הגרעיניות",
-      "value_en": "£8.7B",
-      "value_he": "8.7 מיליארד ליש״ט",
-      "impact_en": "Addresses chronic submarine fleet availability challenges.",
-      "impact_he": "טיפול באתגרי זמינות צי הצוללות הכרוניים.",
-      "source_title": "Naval News",
-      "source_url": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/"
-     },
-     {
-      "buyer_en": "Indian Navy",
-      "buyer_he": "הצי ההודי",
-      "seller_en": "TKMS / German Industry",
-      "seller_he": "TKMS / התעשייה הגרמנית",
-      "system_en": "6 Submarines with Air-Independent Propulsion (AIP)",
-      "system_he": "6 צוללות בעלות מערכת הנעה עצמאית מאוויר (AIP)",
-      "value_en": "$8.0B",
-      "value_he": "8 מיליארד דולר",
-      "impact_en": "Finalizes commercial terms for one of the largest conventional submarine programs globally.",
-      "impact_he": "סיכום התנאים המסחריים לאחת מתוכניות הצוללות הקונבנציונליות הגדולות בעולם.",
-      "source_title": "The Tribune India",
-      "source_url": "https://www.tribuneindia.com/news/defence/india-germany-finalise-terms-for-usd-8-billion-project-to-build-six-submarines-for-navy/"
-     },
-     {
-      "buyer_en": "Bundeswehr",
-      "buyer_he": "בונדסוור (צבא גרמניה)",
-      "seller_en": "German Defense Industry / DLR",
-      "seller_he": "התעשייה הביטחונית הגרמנית / DLR",
-      "system_en": "Military Space Package (Offensive/Defensive orbital capabilities)",
-      "system_he": "חבילת יכולות חלל צבאיות (יכולות מסלוליות התקפיות והגנתיות)",
-      "value_en": "€6.7B",
-      "value_he": "6.7 מיליארד אירו",
-      "impact_en": "Establishes Germany as a proactive actor in orbital defense and counter-space operations.",
-      "impact_he": "ביסוס גרמניה כשחקנית אקטיבית בהגנה מסלולית ובמבצעים נגד נכסי חלל.",
-      "source_title": "Hartpunkt",
-      "source_url": "https://www.hartpunkt.de/verteidigungsministerium-plant-weltraumpaket-mit-offensivfaehigkeiten/"
-     },
-     {
-      "buyer_en": "U.S. Air Force",
-      "buyer_he": "חיל האוויר של ארה״ב",
-      "seller_en": "Amentum",
-      "seller_he": "Amentum",
-      "system_en": "ICBM Engineering & Integration",
-      "system_he": "הנדסה ואינטגרציה לטילים בליסטיים",
-      "value_en": "$5.24B",
-      "value_he": "5.24 מיליארד דולר",
-      "impact_en": "Secures long-term nuclear deterrent modernization.",
-      "impact_he": "אבטחת מודרניזציה ארוכת טווח של ההרתעה הגרעינית.",
-      "source_title": "Defence Industry Europe",
-      "source_url": "https://defence-industry.eu/northrop-grumman-says-sentinel-icbm-cleared-for-2027-flight-tests-as-u-s-overhauls-land-based-nuclear-deterrent/"
-     },
-     {
-      "buyer_en": "Indian Navy",
-      "buyer_he": "הצי ההודי",
-      "seller_en": "Israel Aerospace Industries",
-      "seller_he": "התעשייה האווירית לישראל",
-      "system_en": "Barak-1 Point Defence Upgrade",
-      "system_he": "שדרוג מערכת הגנה נקודתית ברק-1",
-      "value_en": "$210M",
-      "value_he": "210 מיליון דולר",
-      "impact_en": "Ensures operational reliability against modern anti-ship threats.",
-      "impact_he": "הבטחת אמינות מבצעית מול איומים מודרניים נגד ספינות.",
-      "source_title": "Asian Military Review",
-      "source_url": "https://www.asianmilitaryreview.com/2026/11/indian-navy-to-upgrade-barak-1-point-defence-missile-systems-foc/"
-     },
-     {
-      "buyer_en": "Indian Navy",
-      "buyer_he": "הצי ההודי",
-      "seller_en": "Larsen & Toubro",
-      "seller_he": "Larsen & Toubro",
-      "system_en": "Next-Generation Corvettes",
-      "system_he": "קורבטות מהדור הבא",
-      "value_en": "$1.18B",
-      "value_he": "1.18 מיליארד דולר",
-      "impact_en": "Expands stealth and heavy missile capabilities for Indian fleet.",
-      "impact_he": "הרחבת יכולות חמקנות וחימוש כבד לצי ההודי.",
-      "source_title": "Asian Military Review",
-      "source_url": "https://www.asianmilitaryreview.com/2026/12/larsen-toubro-to-build-two-corvettes-for-the-indian-navy-foc/"
-     },
-     {
-      "buyer_en": "Italian Navy",
-      "buyer_he": "הצי האיטלקי",
-      "seller_en": "Fincantieri and Leonardo",
-      "seller_he": "פינקנטיירי ולאונרדו",
-      "system_en": "Logistic Support Ship (LSS)",
-      "system_he": "אוניית תמיכה לוגיסטית",
-      "value_en": "$549M",
-      "value_he": "549 מיליון דולר",
-      "impact_en": "Enhances blue-water sustainment and multi-mission support.",
-      "impact_he": "שיפור יכולות תמיכה לוגיסטית במים עמוקים.",
+      "title_en": "Fincantieri and Leonardo Sign USD 549M Contract for Third Italian Navy Logistic Support Ship",
+      "title_he": "פינקנטיירי ולאונרדו חתמו על חוזה בסך 549 מיליון דולר לבניית ספינת אספקה שלישית עבור חיל הים האיטלקי",
+      "body_en": "Fincantieri and Leonardo, via the temporary consortium arrangement with OCCAR, secured a contract amendment worth USD 549 million to build a third Logistic Support Ship (LSS) for the Italian Navy. The vessel expands blue-water sustainment and multi-mission humanitarian support capabilities.",
+      "body_he": "החברות פינקנטיירי ולאונרדו, באמצעות ארגון הרכש האירופי OCCAR, חתמו על הרחבת חוזה בשווי 549 מיליון דולר לבניית ספינת תמיכה לוגיסטית (LSS) שלישית עבור הצי האיטלקי. הספינה תחזק את יכולות התספוק בלב ים ומשימות הומניטריות רב-ממדיות.",
+      "implication_en": "Fleet replenishment ships are the critical enabler of sustained expeditionary naval task groups. By securing a third LSS, Italy bolsters its naval projection across the wider Mediterranean and Indo-Pacific theaters, aligning its fleet logistics with NATO high-readiness carrier strike requirements.",
+      "implication_he": "ספינות תספוק הן מרכיב מכריע ביכולת הפעלת כוחות ימיים במרחקים גדולים. הזמנת הספינה השלישית מספקת לצי האיטלקי רציפות מבצעית במרחבי הים התיכון והאוקיינוס ההודי-השקט, ומאפשרת תמיכה ממושכת בכוחות משימה ונושאות מטוסים של נאט״ו.",
       "source_title": "Naval Technology",
       "source_url": "https://www.naval-technology.com/news/fincantieri-leonardo-italy-lss/"
      },
      {
-      "buyer_en": "U.S. Department of War / Armed Services",
-      "buyer_he": "U.S. Department of War / Armed Services",
-      "seller_en": "Lockheed Martin Aeronautics",
-      "seller_he": "Lockheed Martin Aeronautics",
-      "system_en": "F-35 Lightning II Fighters (Variants A/B/C)",
-      "system_he": "לוקהיד מרטין מציעה הסכם מסגרת ל-10 שנים לאספקת 850…",
-      "value_en": "$70B",
-      "value_he": "70 מיליארד דולר",
-      "impact_en": "Locking in an 850-aircraft pipeline cushions aerospace subcontractors against inflation, guarantees economies of scale amid surging European defense spending, and accelerates retrofitting of the TR-3 compute core enabling Block 4 capabilities.",
-      "impact_he": "הבטחת צבר הזמנות של 850 מטוסים מספקת ודאות לקבלני המשנה בתעופה, מייצרת יתרון לגודל בעידן של עלייה חדה בתקציבי הביטחון באירופה, ומאיצה את קליטת מחשבי ה-TR-3 המאפשרים את יכולות בלוק 4.",
-      "source_title": "Defence Industry Europe",
-      "source_url": "https://defence-industry.eu/lockheed-martin-says-u-s-could-commit-to-850-f-35-fighters-over-10-years-under-new-framework/"
-     },
-     {
-      "buyer_en": "UK Ministry of Defence / Private Investors",
-      "buyer_he": "UK Ministry of Defence / Private Investors",
-      "seller_en": "UK Defense Industrial Base",
-      "seller_he": "UK Defense Industrial Base",
-      "system_en": "Defense Manufacturing Financing Stream",
-      "system_he": "משרד ההגנה הבריטי מברך על גידול מתוכנן של 20…",
-      "value_en": "$20B",
-      "value_he": "20 מיליארד דולר",
-      "impact_en": "Directly addresses Western defense-industrial capacity bottlenecks by unlocking private capital markets to scale munitions and equipment production.",
-      "impact_he": "מטפל ישירות בצווארי הבקבוק של התעשייה הביטחונית המערבית על ידי פתיחת שוקי הון פרטיים להרחבת ייצור תחמושת וציוד.",
+      "title_en": "Lithuania Announces Intention to Procure 100 CV90 Infantry Fighting Vehicles for EUR 1.3 Billion",
+      "title_he": "ליטא מודיעה על כוונתה לרכוש 100 נגמ\"שי CV90 בשווי 1.3 מיליארד אירו",
+      "body_en": "Following Finland's multi-national procurement announcement, Lithuania has officially announced its intent to acquire 100 CV90 Nordic Edition infantry fighting vehicles in a EUR 1.3 billion deal.",
+      "body_he": "בעקבות הודעת הרכש הרב-לאומית של פינלנד, ליטא הודיעה רשמית על כוונתה לרכוש 100 רכבי לחימה חי״ר מסוג CV90 Nordic Edition בעסקת ענק בשווי 1.3 מיליארד אירו.",
+      "implication_en": "Massive European armor reinvestment reflects the urgent need for heavy mechanized platforms optimized for active battlefield survivability and anti-drone integration.",
+      "implication_he": "השקעה מחדש בשריון אירופי אדיר משקפת את הצורך הדחוף בפלטפורמות ממוכנות כבדות המותאמות לשרידות בשדה הקבלה הפעיל ולשילוב מערכות נגד רחפנים.",
       "source_title": "Breaking Defense",
       "source_url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/"
      }
     ],
     "israel_summary": {
-     "en": "The Israeli defense industry continues to dominate the export market with a record NIS 83.18B backlog, bolstered by major wins in Greece and India. Domestically, the IAF has restructured its Air Defense Array with two new wings, while IAI successfully conducted the maiden flight test of the Arrow 4 interceptor.",
-     "he": "התעשייה הביטחונית הישראלית ממשיכה להוביל בשוק הייצוא עם צבר הזמנות שיא של 83.18 מיליארד ש״ח, הנתמך בהצלחות משמעותיות ביוון ובהודו. ברמה המקומית, חיל האוויר ארגן מחדש את מערך ההגנה האווירית עם הקמת שתי כנפות חדשות, בעוד התע״א ביצעה בהצלחה את ניסוי הטיסה הראשון של מיירט החץ 4."
+     "en": "Israeli defense primes combined multi-layered C-UAS and Iron Hawk unveilings with deep strategic co-production and export agreements in Morocco and India.",
+     "he": "התעשיות הביטחוניות הישראליות הציגו השבוע חידושים בהגנה רב-שכבתית נגד כטב״מים (Iron Hawk) ובחץ 4, לצד עסקאות ייצוא וייצור משותף משמעותיות במרוקו ובהודו."
     },
     "adversary_summary": {
-     "en": "China has advanced its crewed-uncrewed teaming with the public reveal of the FH-97A stealth CCA, while Russia commissioned its first Zircon-armed Yasen-M submarine. Meanwhile, Iran faces scrutiny over alleged use of commercial satellite networks for drone operations, despite Pentagon denials.",
-     "he": "סין קידמה את יכולות שיתוף הפעולה בין מאויש לבלתי מאויש עם חשיפת כטב״ם ה-FH-97A החמקן, בעוד רוסיה השיקה את צוללת היאסן-M הראשונה החמושה בטילי זירקון. במקביל, איראן עומדת תחת בחינה בנוגע לשימוש לכאורה ברשתות לוויין מסחריות להפעלת כטב״מים, למרות הכחשות הפנטגון."
+     "en": "Iran accelerated underground defense construction and dual-use C2/satellite tech, Russia expanded low-Earth communications constellations, and DPRK unveiled sub-kiloton nuclear claims.",
+     "he": "איראן האיצה ביצור תת-קרקעי באיספהאן ושילוב טכנולוגיות חלל וקישוריות, רוסיה הרחיבה את מערך לווייני המסלול הנמוך וצפון קוריאה הציגה ראשי קרב גרעיניים טקטיים."
     },
     "next_week_watch": [
      {
-      "en": "Bundestag vote on the EUR 6.7B German military space package.",
-      "he": "הצבעת הבונדסטאג על חבילת החלל הצבאית הגרמנית בהיקף 6.7 מיליארד אירו.",
+      "en": "Marks a historic doctrinal shift as Europe's largest economy formally transitions from passive space situational awareness to active counter-space directed-energy and orbital inspection weapons.",
+      "he": "מסמן תפנית דוקטרינרית היסטורית שבה הכלכלה הגדולה באירופה עוברת מניטור פסיבי בחלל לפיתוח ורכש של נשק לייזר ולוחמת נגד-לוויינים אקטיבית.",
       "source_url": "https://www.hartpunkt.de/verteidigungsministerium-plant-weltraumpaket-mit-offensivfaehigkeiten/"
      },
      {
-      "en": "Formal signature of the UAE-India BrahMos missile procurement deal.",
-      "he": "חתימה רשמית על עסקת רכש טילי הבראהמוס בין איחוד האמירויות להודו.",
-      "source_url": "https://militarnyi.com/en/news/uae-purchase-russian-indian-brahmos-missile/"
+      "en": "This successful live-fire test validates the operational viability of autonomous wingmen, providing the U.S. military with scalable air combat mass and offensive firepower.",
+      "he": "ניסוי הירי החי המוצלח מאמת את ההיתכנות המבצעית של כטב״מי ליווי קרבי אוטונומיים, ומעניק לצבא ארה״ב יכולת תקיפה ועוצמה אווירית בהיקפים נרחבים.",
+      "source_url": "https://www.airforce-technology.com/news/yfq-42-cca-usaf/"
      },
      {
-      "en": "White House signing of the U.S.-Azerbaijan Strategic Partnership Charter.",
-      "he": "חתימה בבית הלבן על אמנת השותפות האסטרטגית בין ארה״ב לאזרבייג׳ן.",
-      "source_url": "https://x.com/sentdefender/status/2127576610438070422"
+      "en": "This deal marks the largest unified ground armored vehicle acquisition contract in contemporary European defense history. Joint contracting drastically lowers unit costs, pools spare parts logistics across five armies, and establishes a formidable armored combat vehicle baseline across northern and Baltic defense corridors facing Russian mechanized threats.",
+      "he": "מדובר בעסקת הרכש המאוחדת הגדולה ביותר של רק״ם מתקדם באירופה בעשורים האחרונים. הרכש המשותף מוזיל דרמטית את עלויות הייצור לכל כלי, מאחד קווי אספקה ותחזוקה בין חמישה צבאות ומבסס כוח ממוכן אחיד ומתקדם מול האיום הרוסי באגף המזרחי של נאט״ו.",
+      "source_url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/"
      },
      {
-      "en": "Follow-up on the U.S. Section 907 waiver implementation for Azerbaijan.",
-      "he": "מעקב אחר יישום ביטול מגבלות סעיף 907 האמריקאי עבור אזרבייג׳ן.",
-      "source_url": "https://timesca.com/washington-lift-restrictions-us-military-cooperation-with-azerbaijan/"
+      "en": "Fleet replenishment ships are the critical enabler of sustained expeditionary naval task groups. By securing a third LSS, Italy bolsters its naval projection across the wider Mediterranean and Indo-Pacific theaters, aligning its fleet logistics with NATO high-readiness carrier strike requirements.",
+      "he": "ספינות תספוק הן מרכיב מכריע ביכולת הפעלת כוחות ימיים במרחקים גדולים. הזמנת הספינה השלישית מספקת לצי האיטלקי רציפות מבצעית במרחבי הים התיכון והאוקיינוס ההודי-השקט, ומאפשרת תמיכה ממושכת בכוחות משימה ונושאות מטוסים של נאט״ו.",
+      "source_url": "https://www.naval-technology.com/news/fincantieri-leonardo-italy-lss/"
      }
     ],
-    "model_used": "gemini-3-flash-preview"
+    "curated_deals": [],
+    "model_used": "deterministic_fallback"
    },
    "deliverables": {
     "html_he": "weekly/Weekly_Executive_Brief_2026-12-04_HE.html",
@@ -11323,6 +11186,324 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
+  "2026-12-03-1700": {
+   "date": "2026-12-03",
+   "slot": "1700",
+   "wstart": "2026-12-03T14:03:00Z",
+   "wend": "2026-12-03T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The UK government injects an additional GBP 2.2 billion into the Ajax armored vehicle program, directly impacting Elbit Systems UK's ongoing turret and sensor integration work.",
+      "Boeing's MQ-28 Ghost Bat and General Atomics' YFQ-42A Vengeance achieve historic strike milestones, signaling a shift toward operationalizing Collaborative Combat Aircraft (CCA).",
+      "Australia secures its largest-ever defense export deal, a USD 2.5 billion agreement to provide Canada with advanced over-the-horizon radar (OTHR) capabilities for Arctic defense."
+     ],
+     "he": [
+      "ממשלת בריטניה מזרימה 2.2 מיליארד ליש״ט נוספים לתוכנית הרק״ם Ajax, צעד בעל השפעה ישירה על פעילות אלביט מערכות בריטניה בשילוב צריחים וחיישנים.",
+      "מטוסי הליווי הקרבי MQ-28 Ghost Bat ו-YFQ-42A Vengeance רשמו הישגי תקיפה היסטוריים, המבשרים על מעבר לשלב מבצעי בתוכניות כלי הטיס הקרביים השיתופיים (CCA).",
+      "אוסטרליה הבטיחה את עסקת הייצוא הביטחוני הגדולה בתולדותיה: הסכם בשווי 2.5 מיליארד דולר לאספקת מכ״ם מעבר לאופק (OTHR) לקנדה להגנת הקוטב הצפוני."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Armored Vehicles",
+     "typeHe": "רכב קרבי משוריין",
+     "h": {
+      "en": "UK Ajax Program Budget Surges by GBP 2.2 Billion Amid Elbit Systems Integration",
+      "he": "תקציב תוכנית ה-Ajax הבריטית גדל ב-2.2 מיליארד ליש״ט על רקע שילוב מערכות אלביט"
+     },
+     "s": {
+      "en": "The British Army's Ajax armored vehicle program has received a GBP 2.2 billion funding boost, raising the total cost to GBP 8.5 billion. Elbit Systems UK remains a critical partner, providing the vehicle's advanced turret systems and situational awareness suites.",
+      "he": "תוכנית הרק״ם Ajax של הצבא הבריטי זכתה לתוספת תקציבית של 2.2 מיליארד ליש״ט, שהעלתה את העלות הכוללת ל-8.5 מיליארד ליש״ט. אלביט מערכות בריטניה ממשיכה לשמש כשותפה קריטית באספקת מערכות צריח ומודעות מצבית."
+     },
+     "what": {
+      "en": "The UK Ministry of Defence confirmed an additional GBP 2.2 billion allocation to stabilize and complete the Ajax program, which has faced significant technical delays. The funding covers continued testing, production, and the integration of complex electronic architectures. Each vehicle is now estimated to cost over GBP 14 million, making it one of the most expensive platforms in its class globally.",
+      "he": "משרד ההגנה הבריטי אישר הקצאה נוספת של 2.2 מיליארד ליש״ט לייצוב והשלמת תוכנית ה-Ajax, שסבלה מעיכובים טכניים משמעותיים. המימון מכסה המשך ניסויים, ייצור ושילוב ארכיטקטורות אלקטרוניות מורכבות. עלות כל כלי רכב מוערכת כעת ביותר מ-14 מיליון ליש״ט, מה שהופך אותו לאחת הפלטפורמות היקרות מסוגה בעולם."
+     },
+     "figs": {
+      "seller": "General Dynamics UK / Elbit Systems UK",
+      "buyer": "UK Ministry of Defence",
+      "item": "Ajax AFV Program Funding Increase",
+      "val": "GBP 2.2B",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: General Dynamics UK / Elbit Systems UK · buyer: UK Ministry of Defence · item: Ajax AFV Program Funding Increase · val: GBP 2.2B · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: General Dynamics UK / Elbit Systems UK · רוכש/מפעיל: UK Ministry of Defence · מערכת/פרויקט: Ajax AFV Program Funding Increase · היקף: GBP 2.2B · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The budget increase ensures the survival of the British Army's primary digital armored capability, which is essential for NATO's heavy division requirements. For industry, it secures long-term sustainment and integration work for subcontractors.",
+      "he": "הגדלת התקציב מבטיחה את הישרדות היכולת המשוריינת הדיגיטלית העיקרית של הצבא הבריטי, החיונית לדרישות הדיוויזיה הכבדה של נאט״ו. עבור התעשייה, הדבר מבטיח עבודות תחזוקה ושילוב ארוכות טווח לקבלני המשנה."
+     },
+     "israel": {
+      "en": "Elbit Systems UK is a major subcontractor for the Ajax program, responsible for the digital turret systems and advanced optronics, making this budget stability vital for Elbit's UK operations.",
+      "he": "אלביט מערכות בריטניה היא קבלנית משנה מרכזית בתוכנית ה-Ajax, האחראית על מערכות הצריח הדיגיטליות והאופטרוניקה המתקדמת, מה שהופך את היציבות התקציבית הזו לחיונית עבור פעילות אלביט בבריטניה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/britain-to-spend-extra-2-2-billion-on-ajax-combat-vehicles-lifting-total-programme-cost-to-8-5-billion/"
+      },
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/british-armys-ajax-cost-now-exceeds-14m-per-vehicle/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Ajax AFV",
+       "name_he": "רק״ם Ajax",
+       "manufacturer": "General Dynamics Land Systems",
+       "country": "United Kingdom",
+       "category_en": "Armored Fighting Vehicle",
+       "category_he": "רכב קרבי משוריין",
+       "specs_en": "40mm cased telescoped cannon; digital electronic architecture; integrated sensor suite.",
+       "specs_he": "תותח 40 מ״מ; ארכיטקטורה אלקטרונית דיגיטלית; חליפת חיישנים משולבת."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: UK MoD via Defence Industry Europe",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
+     "photo_caption_en": "The Ajax armored vehicle during field trials in the UK.",
+     "photo_caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Infantry Equipment",
+     "typeHe": "ציוד חי״ר",
+     "h": {
+      "en": "Bundeswehr to Procure Thousands of Exoskeletons for Infantry Support",
+      "he": "הבונדסוור ירכוש אלפי מערכות שלד חיצוני לתמיכה בכוחות החי״ר"
+     },
+     "s": {
+      "en": "The German Bundeswehr has launched a major procurement program for up to 2,500 exoskeleton sets to reduce physical strain on soldiers. The initiative focuses on lower back and shoulder support for heavy-load tasks.",
+      "he": "הבונדסוור הגרמני השיק תוכנית רכש בהיקף נרחב של עד 2,500 מערכות שלד חיצוני להפחתת העומס הפיזי על חיילים. היוזמה מתמקדת במתן תמיכה לגב התחתון ולכתפיים במשימות הכוללות נשיאת משאות כבדים."
+     },
+     "what": {
+      "en": "The BAAINBw procurement office published a tender for 2,000 'lower back' exoskeleton sets and 500 'shoulder' sets. These passive and active systems are designed to assist infantry and logistics personnel in carrying heavy equipment and performing repetitive lifting, aiming to reduce long-term musculoskeletal injuries.",
+      "he": "משרד הרכש BAAINBw פרסם מכרז ל-2,000 מערכות שלד חיצוני המיועדות לגב התחתון ו-500 מערכות לכתפיים. מערכות פסיביות ואקטיביות אלו נועדו לסייע לאנשי חי״ר ולוגיסטיקה בנשיאת ציוד כבד ובביצוע פעולות הרמה חוזרות ונשנות, במטרה לצמצם פציעות שלד-שריר ארוכות טווח."
+     },
+     "figs": {
+      "seller": "TBD (Tender)",
+      "buyer": "Bundeswehr (Germany)",
+      "item": "Exoskeleton Sets",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: TBD (Tender) · buyer: Bundeswehr (Germany) · item: Exoskeleton Sets · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: TBD (Tender) · רוכש/מפעיל: Bundeswehr (Germany) · מערכת/פרויקט: Exoskeleton Sets · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "As infantry loads continue to increase due to advanced electronics and protection, exoskeletons are becoming a critical component of soldier modernization programs to maintain combat endurance.",
+      "he": "ככל שעומסי לוחמי החי״ר ממשיכים לגדול בשל אמצעים אלקטרוניים ומערכות מיגון מתקדמות, שלדים חיצוניים הופכים למרכיב קריטי בתוכניות המודרניזציה של החייל לשמירה על כשירות ועמידות מבצעית."
+     },
+     "israel": {
+      "en": "Israeli startups and defense firms like Elbit are also developing exoskeleton solutions for the IDF's 'Digital Soldier' programs, making the German tender a potential benchmark for the industry.",
+      "he": "חברות הזנק (סטארטאפ) ותעשיות ביטחוניות בישראל כמו אלביט מפתחות גם הן פתרונות שלד חיצוני עבור תוכניות 'החייל הדיגיטלי' של צה״ל, והמכרז הגרמני מהווה עבורן נקודת ייחוס פוטנציאלית לתעשייה."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/bundeswehr-will-mehrere-tausend-exoskelette-beschaffen/"
+      }
+     ],
+     "geo": {
+      "lat": 50.3567,
+      "lng": 7.5995,
+      "label_en": "Koblenz, Germany",
+      "label_he": "קובלנץ, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Infantry Exoskeleton",
+       "name_he": "שלד חיצוני לחי״ר",
+       "manufacturer": "TBD",
+       "country": "Germany",
+       "category_en": "Soldier Modernization",
+       "category_he": "מודרניזציה של החייל",
+       "specs_en": "Passive/Active support; weight reduction for spine/shoulders; modular fit.",
+       "specs_he": "תמיכה פסיבית/אקטיבית; הפחתת משקל לעמוד השדרה/כתפיים; התאמה מודולרית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Bundeswehr",
+     "photo_credit_he": "תמונה: בונדסוור",
+     "photo_caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
+     "photo_caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 2 briefly noted.",
+     "Country focus: Germany (C2), Australia (A1), UK (C1, A2), Russia (D1), USA (B1, B2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה (C2), אוסטרליה (A1), בריטניה (C1, A2), רוסיה (D1), ארה״ב (B1, B2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Final selection of the UK's LMV program winner following the exclusion of Ineos Grenadier.",
+     "Operational deployment of the first Canadian OTHR site in the Arctic.",
+     "US Air Force decision on the first production batch of CCA platforms (Increment 1).",
+     "Potential Russian Zircon missile tests from the newly commissioned Perm submarine."
+    ],
+    "he": [
+     "בחירה סופית של הזוכה בתוכנית ה-LMV הבריטית לאחר פסילת ה-Ineos Grenadier.",
+     "פריסה מבצעית של אתר ה-OTHR הקנדי הראשון בקוטב הצפוני.",
+     "החלטת חיל האוויר האמריקאי לגבי מנת הייצור הראשונה של פלטפורמות CCA (Increment 1).",
+     "ניסויי טילים פוטנציאליים של הצירקון מהצוללת 'פרם' החדשה."
+    ]
+   },
+   "edition_key": "2026-12-03-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The Ajax armored vehicle during field trials in the UK.",
+     "caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
+     "credit_en": "Photo: UK MoD via Defence Industry Europe",
+     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the uk government will put another £2.2 billioninto the british army's troubled ajax armoured vehicle programme, taking its total budget to £8.5 billion. the decision was set out on 30 november, the same day an independent review concluded that the vehicles \"simply\" were not ready to be deployed when the ministry of defence (mod) declared them operational in 2025.",
+     "context_reason": "Article photo matched keywords: program, ajax, billion, british",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-03-1700/C1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australias-record-2.5-billion-defence-export-deal-to-give-Canada-Arctic-radar-capability.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Australian OTHR installations provide the basis for the new Canadian Arctic capability.",
+     "caption_he": "מתקני OTHR אוסטרליים מהווים את הבסיס ליכולת הארקטית הקנדית החדשה.",
+     "credit_en": "Photo: Australian DoD",
+     "credit_he": "תמונה: משרד ההגנה האוסטרלי",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "canada is developing an over-the-horizon radar capability for the arctic under a $2.5 billion agreement with australia, the largest defence export deal in australia’s history. the two governments signed the agreement in june 2026, drawing on radar technology and expertise australia has developed over decades of operating its jindalee operational radar network.",
+     "context_reason": "Article photo matched keywords: has, arctic, agreement, canada",
+     "dimensions": "1200x802",
+     "local_src": "img/2026-12-03-1700/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "The MQ-28 Ghost Bat during its historic strike test.",
+     "caption_he": "ה-MQ-28 Ghost Bat במהלך ניסוי התקיפה ההיסטורי שלו.",
+     "credit_en": "Photo: Boeing",
+     "credit_he": "תמונה: בואינג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: mugu",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-03-1700/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?quality=85&w=2048",
+     "outlet": "The War Zone",
+     "caption_en": "The YFQ-42A Vengeance during its first internal bay missile launch.",
+     "caption_he": "ה-YFQ-42A Vengeance במהלך שיגור הטיל הראשון מתא החימוש הפנימי.",
+     "credit_en": "Photo: General Atomics via TWZ",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך TWZ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "yfq-42a vengeance fires its first missile and did it from its weapons bay",
+     "context_reason": "Article photo matched keywords: yfq-42a, its, vengeance, fires",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-03-1700/B2.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
+     "caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
+     "credit_en": "Photo: Bundeswehr",
+     "credit_he": "תמונה: בונדסוור",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "die bundeswehr will mehrere tausend exoskelette beschaffen, die die leistungsfähigkeit und ausdauer der soldaten bei körperlich anstrengenden tätigkeiten erhöhen sollen.",
+     "context_reason": "Article photo matched keywords: bundeswehr",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-03-1700/C2.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+     "caption_he": "חיל האוויר האמריקאי הגיב לפעילות כטב״מים בלתי מורשית בבסיס RAF לייקנהית׳",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "us forces respond to unauthorized drone activity at raf lakenheath",
+     "context_reason": "Article photo matched keywords: lakenheath, drone, activity, force",
+     "dimensions": "999x640",
+     "local_src": "img/2026-12-03-1700/A2.jpg"
+    },
+    "C3": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796291301-200.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone strikes apartment block in Chabany, two injured",
+     "caption_he": "תקיפות כטב״מים רוסיות פצעו אזרחים במחוזות קייב וסומי",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian drone strikes apartment block in chabany, two injured",
+     "context_reason": "Article photo matched keywords: drone, chabany, russian, injure",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-1700/C3.jpg"
+    }
+   }
+  },
   "2026-12-03": {
    "date": "2026-12-03",
    "doc_id": "2026-12-03",
@@ -14206,324 +14387,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "Article photo matched keywords: island, strategic, red, airfield",
      "dimensions": "1600x900",
      "local_src": "img/2026-12-03-2100/C2.jpg"
-    }
-   }
-  },
-  "2026-12-03-1700": {
-   "date": "2026-12-03",
-   "slot": "1700",
-   "wstart": "2026-12-03T14:03:00Z",
-   "wend": "2026-12-03T15:03:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "The UK government injects an additional GBP 2.2 billion into the Ajax armored vehicle program, directly impacting Elbit Systems UK's ongoing turret and sensor integration work.",
-      "Boeing's MQ-28 Ghost Bat and General Atomics' YFQ-42A Vengeance achieve historic strike milestones, signaling a shift toward operationalizing Collaborative Combat Aircraft (CCA).",
-      "Australia secures its largest-ever defense export deal, a USD 2.5 billion agreement to provide Canada with advanced over-the-horizon radar (OTHR) capabilities for Arctic defense."
-     ],
-     "he": [
-      "ממשלת בריטניה מזרימה 2.2 מיליארד ליש״ט נוספים לתוכנית הרק״ם Ajax, צעד בעל השפעה ישירה על פעילות אלביט מערכות בריטניה בשילוב צריחים וחיישנים.",
-      "מטוסי הליווי הקרבי MQ-28 Ghost Bat ו-YFQ-42A Vengeance רשמו הישגי תקיפה היסטוריים, המבשרים על מעבר לשלב מבצעי בתוכניות כלי הטיס הקרביים השיתופיים (CCA).",
-      "אוסטרליה הבטיחה את עסקת הייצוא הביטחוני הגדולה בתולדותיה: הסכם בשווי 2.5 מיליארד דולר לאספקת מכ״ם מעבר לאופק (OTHR) לקנדה להגנת הקוטב הצפוני."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "UPDATE"
-     ],
-     "country": "GB",
-     "countryHe": "בריטניה",
-     "type": "Armored Vehicles",
-     "typeHe": "רכב קרבי משוריין",
-     "h": {
-      "en": "UK Ajax Program Budget Surges by GBP 2.2 Billion Amid Elbit Systems Integration",
-      "he": "תקציב תוכנית ה-Ajax הבריטית גדל ב-2.2 מיליארד ליש״ט על רקע שילוב מערכות אלביט"
-     },
-     "s": {
-      "en": "The British Army's Ajax armored vehicle program has received a GBP 2.2 billion funding boost, raising the total cost to GBP 8.5 billion. Elbit Systems UK remains a critical partner, providing the vehicle's advanced turret systems and situational awareness suites.",
-      "he": "תוכנית הרק״ם Ajax של הצבא הבריטי זכתה לתוספת תקציבית של 2.2 מיליארד ליש״ט, שהעלתה את העלות הכוללת ל-8.5 מיליארד ליש״ט. אלביט מערכות בריטניה ממשיכה לשמש כשותפה קריטית באספקת מערכות צריח ומודעות מצבית."
-     },
-     "what": {
-      "en": "The UK Ministry of Defence confirmed an additional GBP 2.2 billion allocation to stabilize and complete the Ajax program, which has faced significant technical delays. The funding covers continued testing, production, and the integration of complex electronic architectures. Each vehicle is now estimated to cost over GBP 14 million, making it one of the most expensive platforms in its class globally.",
-      "he": "משרד ההגנה הבריטי אישר הקצאה נוספת של 2.2 מיליארד ליש״ט לייצוב והשלמת תוכנית ה-Ajax, שסבלה מעיכובים טכניים משמעותיים. המימון מכסה המשך ניסויים, ייצור ושילוב ארכיטקטורות אלקטרוניות מורכבות. עלות כל כלי רכב מוערכת כעת ביותר מ-14 מיליון ליש״ט, מה שהופך אותו לאחת הפלטפורמות היקרות מסוגה בעולם."
-     },
-     "figs": {
-      "seller": "General Dynamics UK / Elbit Systems UK",
-      "buyer": "UK Ministry of Defence",
-      "item": "Ajax AFV Program Funding Increase",
-      "val": "GBP 2.2B",
-      "deal_date": "2026-12-03",
-      "rep_date": "2026-12-03",
-      "en": "seller: General Dynamics UK / Elbit Systems UK · buyer: UK Ministry of Defence · item: Ajax AFV Program Funding Increase · val: GBP 2.2B · deal_date: 2026-12-03 · rep_date: 2026-12-03",
-      "he": "יצרן/ספק: General Dynamics UK / Elbit Systems UK · רוכש/מפעיל: UK Ministry of Defence · מערכת/פרויקט: Ajax AFV Program Funding Increase · היקף: GBP 2.2B · תאריך: 2026-12-03 · דיווח: 2026-12-03"
-     },
-     "why": {
-      "en": "The budget increase ensures the survival of the British Army's primary digital armored capability, which is essential for NATO's heavy division requirements. For industry, it secures long-term sustainment and integration work for subcontractors.",
-      "he": "הגדלת התקציב מבטיחה את הישרדות היכולת המשוריינת הדיגיטלית העיקרית של הצבא הבריטי, החיונית לדרישות הדיוויזיה הכבדה של נאט״ו. עבור התעשייה, הדבר מבטיח עבודות תחזוקה ושילוב ארוכות טווח לקבלני המשנה."
-     },
-     "israel": {
-      "en": "Elbit Systems UK is a major subcontractor for the Ajax program, responsible for the digital turret systems and advanced optronics, making this budget stability vital for Elbit's UK operations.",
-      "he": "אלביט מערכות בריטניה היא קבלנית משנה מרכזית בתוכנית ה-Ajax, האחראית על מערכות הצריח הדיגיטליות והאופטרוניקה המתקדמת, מה שהופך את היציבות התקציבית הזו לחיונית עבור פעילות אלביט בבריטניה."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/britain-to-spend-extra-2-2-billion-on-ajax-combat-vehicles-lifting-total-programme-cost-to-8-5-billion/"
-      },
-      {
-       "t": "Army Technology",
-       "u": "https://www.army-technology.com/news/british-armys-ajax-cost-now-exceeds-14m-per-vehicle/"
-      }
-     ],
-     "geo": {
-      "lat": 51.5074,
-      "lng": -0.1278,
-      "label_en": "London, United Kingdom",
-      "label_he": "לונדון, בריטניה"
-     },
-     "systems": [
-      {
-       "name_en": "Ajax AFV",
-       "name_he": "רק״ם Ajax",
-       "manufacturer": "General Dynamics Land Systems",
-       "country": "United Kingdom",
-       "category_en": "Armored Fighting Vehicle",
-       "category_he": "רכב קרבי משוריין",
-       "specs_en": "40mm cased telescoped cannon; digital electronic architecture; integrated sensor suite.",
-       "specs_he": "תותח 40 מ״מ; ארכיטקטורה אלקטרונית דיגיטלית; חליפת חיישנים משולבת."
-      }
-     ],
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: UK MoD via Defence Industry Europe",
-     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
-     "photo_caption_en": "The Ajax armored vehicle during field trials in the UK.",
-     "photo_caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
-     "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "DE",
-     "countryHe": "גרמניה",
-     "type": "Infantry Equipment",
-     "typeHe": "ציוד חי״ר",
-     "h": {
-      "en": "Bundeswehr to Procure Thousands of Exoskeletons for Infantry Support",
-      "he": "הבונדסוור ירכוש אלפי מערכות שלד חיצוני לתמיכה בכוחות החי״ר"
-     },
-     "s": {
-      "en": "The German Bundeswehr has launched a major procurement program for up to 2,500 exoskeleton sets to reduce physical strain on soldiers. The initiative focuses on lower back and shoulder support for heavy-load tasks.",
-      "he": "הבונדסוור הגרמני השיק תוכנית רכש בהיקף נרחב של עד 2,500 מערכות שלד חיצוני להפחתת העומס הפיזי על חיילים. היוזמה מתמקדת במתן תמיכה לגב התחתון ולכתפיים במשימות הכוללות נשיאת משאות כבדים."
-     },
-     "what": {
-      "en": "The BAAINBw procurement office published a tender for 2,000 'lower back' exoskeleton sets and 500 'shoulder' sets. These passive and active systems are designed to assist infantry and logistics personnel in carrying heavy equipment and performing repetitive lifting, aiming to reduce long-term musculoskeletal injuries.",
-      "he": "משרד הרכש BAAINBw פרסם מכרז ל-2,000 מערכות שלד חיצוני המיועדות לגב התחתון ו-500 מערכות לכתפיים. מערכות פסיביות ואקטיביות אלו נועדו לסייע לאנשי חי״ר ולוגיסטיקה בנשיאת ציוד כבד ובביצוע פעולות הרמה חוזרות ונשנות, במטרה לצמצם פציעות שלד-שריר ארוכות טווח."
-     },
-     "figs": {
-      "seller": "TBD (Tender)",
-      "buyer": "Bundeswehr (Germany)",
-      "item": "Exoskeleton Sets",
-      "val": "Undisclosed",
-      "deal_date": "2026-12-03",
-      "rep_date": "2026-12-03",
-      "en": "seller: TBD (Tender) · buyer: Bundeswehr (Germany) · item: Exoskeleton Sets · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
-      "he": "יצרן/ספק: TBD (Tender) · רוכש/מפעיל: Bundeswehr (Germany) · מערכת/פרויקט: Exoskeleton Sets · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
-     },
-     "why": {
-      "en": "As infantry loads continue to increase due to advanced electronics and protection, exoskeletons are becoming a critical component of soldier modernization programs to maintain combat endurance.",
-      "he": "ככל שעומסי לוחמי החי״ר ממשיכים לגדול בשל אמצעים אלקטרוניים ומערכות מיגון מתקדמות, שלדים חיצוניים הופכים למרכיב קריטי בתוכניות המודרניזציה של החייל לשמירה על כשירות ועמידות מבצעית."
-     },
-     "israel": {
-      "en": "Israeli startups and defense firms like Elbit are also developing exoskeleton solutions for the IDF's 'Digital Soldier' programs, making the German tender a potential benchmark for the industry.",
-      "he": "חברות הזנק (סטארטאפ) ותעשיות ביטחוניות בישראל כמו אלביט מפתחות גם הן פתרונות שלד חיצוני עבור תוכניות 'החייל הדיגיטלי' של צה״ל, והמכרז הגרמני מהווה עבורן נקודת ייחוס פוטנציאלית לתעשייה."
-     },
-     "src": [
-      {
-       "t": "Hartpunkt",
-       "u": "https://www.hartpunkt.de/bundeswehr-will-mehrere-tausend-exoskelette-beschaffen/"
-      }
-     ],
-     "geo": {
-      "lat": 50.3567,
-      "lng": 7.5995,
-      "label_en": "Koblenz, Germany",
-      "label_he": "קובלנץ, גרמניה"
-     },
-     "systems": [
-      {
-       "name_en": "Infantry Exoskeleton",
-       "name_he": "שלד חיצוני לחי״ר",
-       "manufacturer": "TBD",
-       "country": "Germany",
-       "category_en": "Soldier Modernization",
-       "category_he": "מודרניזציה של החייל",
-       "specs_en": "Passive/Active support; weight reduction for spine/shoulders; modular fit.",
-       "specs_he": "תמיכה פסיבית/אקטיבית; הפחתת משקל לעמוד השדרה/כתפיים; התאמה מודולרית."
-      }
-     ],
-     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
-     "photo_outlet": "Hartpunkt",
-     "photo_credit_en": "Photo: Bundeswehr",
-     "photo_credit_he": "תמונה: בונדסוור",
-     "photo_caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
-     "photo_caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full items, 2 briefly noted.",
-     "Country focus: Germany (C2), Australia (A1), UK (C1, A2), Russia (D1), USA (B1, B2)."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
-     "מיקוד מדינות: גרמניה (C2), אוסטרליה (A1), בריטניה (C1, A2), רוסיה (D1), ארה״ב (B1, B2)."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Final selection of the UK's LMV program winner following the exclusion of Ineos Grenadier.",
-     "Operational deployment of the first Canadian OTHR site in the Arctic.",
-     "US Air Force decision on the first production batch of CCA platforms (Increment 1).",
-     "Potential Russian Zircon missile tests from the newly commissioned Perm submarine."
-    ],
-    "he": [
-     "בחירה סופית של הזוכה בתוכנית ה-LMV הבריטית לאחר פסילת ה-Ineos Grenadier.",
-     "פריסה מבצעית של אתר ה-OTHR הקנדי הראשון בקוטב הצפוני.",
-     "החלטת חיל האוויר האמריקאי לגבי מנת הייצור הראשונה של פלטפורמות CCA (Increment 1).",
-     "ניסויי טילים פוטנציאליים של הצירקון מהצוללת 'פרם' החדשה."
-    ]
-   },
-   "edition_key": "2026-12-03-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "C1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "The Ajax armored vehicle during field trials in the UK.",
-     "caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
-     "credit_en": "Photo: UK MoD via Defence Industry Europe",
-     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "the uk government will put another £2.2 billioninto the british army's troubled ajax armoured vehicle programme, taking its total budget to £8.5 billion. the decision was set out on 30 november, the same day an independent review concluded that the vehicles \"simply\" were not ready to be deployed when the ministry of defence (mod) declared them operational in 2025.",
-     "context_reason": "Article photo matched keywords: program, ajax, billion, british",
-     "dimensions": "1200x800",
-     "local_src": "img/2026-12-03-1700/C1.jpg"
-    },
-    "A1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australias-record-2.5-billion-defence-export-deal-to-give-Canada-Arctic-radar-capability.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Australian OTHR installations provide the basis for the new Canadian Arctic capability.",
-     "caption_he": "מתקני OTHR אוסטרליים מהווים את הבסיס ליכולת הארקטית הקנדית החדשה.",
-     "credit_en": "Photo: Australian DoD",
-     "credit_he": "תמונה: משרד ההגנה האוסטרלי",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "canada is developing an over-the-horizon radar capability for the arctic under a $2.5 billion agreement with australia, the largest defence export deal in australia’s history. the two governments signed the agreement in june 2026, drawing on radar technology and expertise australia has developed over decades of operating its jindalee operational radar network.",
-     "context_reason": "Article photo matched keywords: has, arctic, agreement, canada",
-     "dimensions": "1200x802",
-     "local_src": "img/2026-12-03-1700/A1.jpg"
-    },
-    "B1": {
-     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
-     "outlet": "EDR Magazine",
-     "caption_en": "The MQ-28 Ghost Bat during its historic strike test.",
-     "caption_he": "ה-MQ-28 Ghost Bat במהלך ניסוי התקיפה ההיסטורי שלו.",
-     "credit_en": "Photo: Boeing",
-     "credit_he": "תמונה: בואינג",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 71,
-     "context_visual": "Editorial source photo",
-     "context_reason": "Article photo matched keywords: mugu",
-     "dimensions": "1024x684",
-     "local_src": "img/2026-12-03-1700/B1.jpg"
-    },
-    "B2": {
-     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?quality=85&w=2048",
-     "outlet": "The War Zone",
-     "caption_en": "The YFQ-42A Vengeance during its first internal bay missile launch.",
-     "caption_he": "ה-YFQ-42A Vengeance במהלך שיגור הטיל הראשון מתא החימוש הפנימי.",
-     "credit_en": "Photo: General Atomics via TWZ",
-     "credit_he": "תמונה: ג'נרל אטומיקס דרך TWZ",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "yfq-42a vengeance fires its first missile and did it from its weapons bay",
-     "context_reason": "Article photo matched keywords: yfq-42a, its, vengeance, fires",
-     "dimensions": "1600x899",
-     "local_src": "img/2026-12-03-1700/B2.jpg"
-    },
-    "C2": {
-     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
-     "outlet": "Hartpunkt",
-     "caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
-     "caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
-     "credit_en": "Photo: Bundeswehr",
-     "credit_he": "תמונה: בונדסוור",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 71,
-     "context_visual": "die bundeswehr will mehrere tausend exoskelette beschaffen, die die leistungsfähigkeit und ausdauer der soldaten bei körperlich anstrengenden tätigkeiten erhöhen sollen.",
-     "context_reason": "Article photo matched keywords: bundeswehr",
-     "dimensions": "1400x788",
-     "local_src": "img/2026-12-03-1700/C2.jpg"
-    },
-    "A2": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg",
-     "outlet": "Defense News",
-     "caption_en": "US forces respond to unauthorized drone activity at RAF Lakenheath",
-     "caption_he": "חיל האוויר האמריקאי הגיב לפעילות כטב״מים בלתי מורשית בבסיס RAF לייקנהית׳",
-     "credit_en": "Photo via Defense News",
-     "credit_he": "תמונה דרך Defense News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "us forces respond to unauthorized drone activity at raf lakenheath",
-     "context_reason": "Article photo matched keywords: lakenheath, drone, activity, force",
-     "dimensions": "999x640",
-     "local_src": "img/2026-12-03-1700/A2.jpg"
-    },
-    "C3": {
-     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796291301-200.jpeg",
-     "outlet": "Ukrinform",
-     "caption_en": "Russian drone strikes apartment block in Chabany, two injured",
-     "caption_he": "תקיפות כטב״מים רוסיות פצעו אזרחים במחוזות קייב וסומי",
-     "credit_en": "Photo via Ukrinform",
-     "credit_he": "תמונה דרך Ukrinform",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "russian drone strikes apartment block in chabany, two injured",
-     "context_reason": "Article photo matched keywords: drone, chabany, russian, injure",
-     "dimensions": "630x360",
-     "local_src": "img/2026-12-03-1700/C3.jpg"
     }
    }
   },
@@ -27987,335 +27850,6 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
-  "2026-12-01-2000": {
-   "date": "2026-12-01",
-   "slot": "2000",
-   "wstart": "2026-12-01T17:03:00Z",
-   "wend": "2026-12-01T18:03:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "General Atomics YFQ-42A Vengeance achieves a milestone by firing an AIM-120 missile from its internal weapons bay over the Mojave Desert.",
-      "Boeing MQ-28 Ghost Bat successfully executes its first bomb drop using a GBU-39/B Small Diameter Bomb following prior air-to-air missile tests.",
-      "Rheinmetall completes the first German-built F-35 center fuselage section at its high-tech Weeze plant to bolster European manufacturing."
-     ],
-     "he": [
-      "כטב״ם השותף הקרבי YFQ-42A Vengeance של ג'נרל אטומיקס השגים היסטורי שיגור טיל AIM-120 מתוך תא החימושים הפנימי מעל מדבר מוהאבי.",
-      "מל״ט ה-MQ-28 Ghost Bat של בוואינג ביצע בהצלחה את הטלת הפצצה הראשונה שלו באמצעות פצצת קוטר קטן GBU-39/B לאחר ניסויי טילי אוויר-אוויר קודמים.",
-      "ריינמטאל משלימה את מקטע גוף המרכז הראשון של מטוס ה-F-35 מתוצרת גרמניה במפעל המתקדם ב-Weeze כדי לחזק את הייצור האירופי."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "A1",
-     "domain": "air",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "US",
-     "countryHe": "ארצות הברית",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
-     "h": {
-      "en": "U.S. President Discusses S-400 and Regional Air Defense with Azerbaijani Counterpart",
-      "he": "נשיא ארה״ב דן במערכות S-400 ובהגנה אווירית אזורית עם מקבילו האזרי"
-     },
-     "s": {
-      "en": "U.S. President Donald Trump stated during a press briefing with Azerbaijani President Ilham Aliyev that Turkey agreed to eliminate its Russian-built S-400 systems. The move underscores continuing pressure on nations maintaining Russian-supplied air defense platforms.",
-      "he": "נשיא ארה״ב דונלד טראמפ הצהיר במהלך מסיבת עיתונאים עם נשיא אזרבייג'ן אילהם אלייב כי טורקיה הסכימה להיפטר ממערכות ה-S-400 מתוצרת רוסיה. מהלך זה מדגיש את הלחץ המתמשך על מדינות המחזיקות במערכות הגנה אווירית רוסיות."
-     },
-     "what": {
-      "en": "During a high-level bilateral meeting involving Azerbaijani President Ilham Aliyev, U.S. President Donald Trump addressed regional security dynamics and mentioned Turkish commitments regarding legacy Russian S-400 air defense systems. The dialogue highlights ongoing strategic alignments in the Caucasus and broader defense posture shifts.",
-      "he": "במהלך פגישה דו-צדדית רמת דרג בהשתתפות נשיא אזרבייג'ן אילהם אלייב, התייחס נשיא ארה״ב דונלד טראמפ לדינמיקת הביטחון האזורית והזכיר התחייבויות טורקיות בנוגע למערכות ההגנה האווירית מדגם S-400 מתוצרת רוסיה. הדיאלוג מדגיש את ההתאמות האסטרטגיות הנמשכות בקווקז ובמרחב הביטחוני הרחב."
-     },
-     "figs": {
-      "seller": "Russia",
-      "buyer": "Turkey",
-      "item": "S-400 Air Defense System Elimination",
-      "val": "N/A",
-      "deal_date": "2026-12-01",
-      "rep_date": "2026-12-01",
-      "en": "seller: Russia · buyer: Turkey · item: S-400 Air Defense System Elimination · deal_date: 2026-12-01 · rep_date: 2026-12-01",
-      "he": "יצרן/ספק: Russia · רוכש/מפעיל: Turkey · מערכת/פרויקט: S-400 Air Defense System Elimination · תאריך: 2026-12-01 · דיווח: 2026-12-01"
-     },
-     "why": {
-      "en": "Eliminating Russian-supplied S-400 systems from NATO territory removes significant interoperability barriers and bolsters allied air defense integration.",
-      "he": "הוצאת מערכות S-400 מתוצרת רוסיה משטח נאט״ו מסירה מחסומי תפעול הדדי משמעותיים ומחזקת את האינטגרציה של ההגנה האווירית הבריתית."
-     },
-     "israel": {
-      "en": "Closer alignment between the U.S., Turkey, and Azerbaijan directly impacts regional defense architecture and intelligence cooperation in the Middle East and Caucasus.",
-      "he": "התאמה הדוקה יותר בין ארה״ב, טורקיה ואזרבייג'ן משפיעה ישירות על ארכיטקטורת ההגנה האזורית ושיתוף הפעולה המודיעיני במזרח התיכון ובקווקז."
-     },
-     "src": [
-      {
-       "t": "sentdefender",
-       "u": "https://x.com/sentdefender/status/2127825042767519865"
-      }
-     ],
-     "geo": {
-      "lat": 40.4093,
-      "lng": 49.8671,
-      "label_en": "Baku, Azerbaijan",
-      "label_he": "באקו, אזרבייג'ן"
-     },
-     "systems": [
-      {
-       "name_en": "S-400 Triumf",
-       "name_he": "S-400 טריומף",
-       "manufacturer": "Almaz-Antey",
-       "country": "Russia",
-       "category_en": "Long-Range Air Defense Missile System",
-       "category_he": "מערכת טילים להגנה אווירית ארוכת טווח",
-       "specs_en": "Engagement range up to 400 km; multi-target tracking capabilities.",
-       "specs_he": "טווח פגיעה עד 400 ק״מ; יכולות מעקב אחר מספר מטטרות בו-זמנית."
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2127817955169775616/img/k2oFiBRw9lWPKHJk?format=webp&amp;name=large",
-     "photo_outlet": "sentdefender",
-     "photo_credit_en": "Photo: X / sentdefender",
-     "photo_credit_he": "תמונה: X / sentdefender",
-     "photo_caption_en": "Bilateral talks involving regional security and air defense architectures.",
-     "photo_caption_he": "שיחות דו-צדדיות העוסקות בארכיטקטורת הביטחון וההגנה האווירית האזורית.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "US",
-     "countryHe": "ארצות הברית",
-     "type": "Strike & Missiles",
-     "typeHe": "תקיפה וטילים",
-     "h": {
-      "en": "Production Delays Snag U.S. Army's New 120mm Tank Shell Procurement",
-      "he": "עיכובי ייצור פוגעים ברכש פגזי הטנק החדשים בקוטר 120 מ״מ של צבא ארה״ב"
-     },
-     "s": {
-      "en": "A federal watchdog report revealed that a contractor delivered only 1.5% of scheduled 120mm tank ammunition rounds to the U.S. Army between 2021 and 2026. The severe shortfall highlights ongoing industrial base bottlenecks for critical munitions.",
-      "he": "דו״ח של גורם פיקוח פדרלי חשף כי קבלן סיפק רק 1.5% מפגזי תחמושת הטנקים בקוטר 120 מ״מ המתוכננים לצבא ארה״ב בין השנים 2021 ל-2026. המחסור החמור מדגיש את צווארי הבקבוק התעשייתיים הנמשכים בייצור חימושים קריטיים."
-     },
-     "what": {
-      "en": "Federal oversight auditors found severe production delays plaguing the U.S. Army's acquisition of next-generation 120mm tank ammunition. With only a fraction of contracted rounds delivered over a five-year window, military planners face acute readiness challenges for armored formations.",
-      "he": "מבקרים פדרליים מצאו עיכובי ייצור חמורים הפוגעים ברכש תחמושת הטנקים החדשה בקוטר 120 מ״מ של צבא ארה״ב. עם אספקה של חלק קטן בלבד מהפגזים החוזיים במשך חמש שנים, מתכננים צבאיים מתמודדים עם אתגרי מוכנות חריפים עבור כוחות משוריינים."
-     },
-     "figs": {
-      "seller": "Defense Contractor",
-      "buyer": "U.S. Army",
-      "item": "120mm Tank Ammunition",
-      "val": "N/A",
-      "deal_date": "2026-12-01",
-      "rep_date": "2026-12-01",
-      "en": "seller: Defense Contractor · buyer: U.S. Army · item: 120mm Tank Ammunition · deal_date: 2026-12-01 · rep_date: 2026-12-01",
-      "he": "יצרן/ספק: Defense Contractor · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: 120mm Tank Ammunition · תאריך: 2026-12-01 · דיווח: 2026-12-01"
-     },
-     "why": {
-      "en": "Persistent industrial capacity shortfalls undermine armored combat readiness and ammunition stockpiling goals.",
-      "he": "המחסור המתמשך בקיבולת תעשייתית מערער את מוכנות הקחי המשוריין ואת יעדי צבירת מאגרי התחמושת."
-     },
-     "israel": {
-      "en": "Reinforces the critical importance of domestic munitions manufacturing and robust stockpile buffers for high-intensity armored warfare.",
-      "he": "ממחיש את החשיבות הקריטית של ייצור תחמושת מקומי ומאגרי חירום חסונים ללוחמה משוריינת בעצימות גבוהה."
-     },
-     "src": [
-      {
-       "t": "Defense News",
-       "u": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/"
-      }
-     ],
-     "geo": {
-      "lat": 38.8951,
-      "lng": -77.0364,
-      "label_en": "Washington, D.C., USA",
-      "label_he": "וושינגטון די.סי., ארה״ב"
-     },
-     "systems": [
-      {
-       "name_en": "120mm Tank Ammunition",
-       "name_en_he": "תחמושת טנקים 120 מ״מ",
-       "manufacturer": "Defense Industrial Base",
-       "country": "USA",
-       "category_en": "Armored Warfare Munitions",
-       "category_he": "חימושים ללוחמה משוריינת",
-       "specs_en": "Advanced kinetic energy penetrators; high-explosive multi-purpose rounds.",
-       "specs_he": "חודרני אנרגיה קינטית מתקדמים; פגזים רב-תכליתיים רסס-נפיץ."
-      }
-     ],
-     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
-     "photo_outlet": "Defense News",
-     "photo_credit_en": "Photo: U.S. Army via Defense News",
-     "photo_credit_he": "תמונה: צבא ארה״ב דרך דיפנס ניוז",
-     "photo_caption_en": "U.S. Army armored vehicle testing rounds facing supply chain delivery delays.",
-     "photo_caption_he": "ניסויי תחמושת לכלים משוריינים של צבא ארה״ב המתמודדים עם עיכובי אספקה בשרשרת.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-03-0000"
-     ],
-     "_all_countries": [
-      "us"
-     ],
-     "_merged_facts": [
-      "A federal watchdog report revealed that a contractor delivered only 1.5% of scheduled 120mm tank ammunition rounds to the U.S. Army between 2021 and 2026. The severe shortfall highlights ongoing industrial base bottlenecks for critical munitions.",
-      "A federal watchdog found that only 1.5% of the scheduled 120mm tank rounds have been delivered due to significant production snags.",
-      "The U.S. Army's new 120mm tank shell program is facing severe delays. A Government Accountability Office (GAO) report revealed that the contractor has delivered a tiny fraction of the rounds scheduled between 2021 and 2026. The delays are attributed to technic"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Production Delays Hit U.S. Army's New 120mm Tank Shell",
-        "he": "עיכובי ייצור בפגז הטנק החדש 120 מ״מ של צבא ארה״ב"
-       },
-       "t": "Defense News",
-       "edition": "2026-12-03-0000"
-      }
-     ]
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full verified items across air, aerial, strike, and naval domains.",
-     "Country focus: Germany (C1), UAE/Turkey (D1), Azerbaijan (A1), Singapore (None), India (None), Morocco (None)."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים ומאומתים בתחומי האוויר, הפלטפורמות האוויריות, התקיפה והצי.",
-     "מיקוד מדינות: גרמניה (C1), איחוד האמירויות/טורקיה (D1), אזרבייג'ן (A1), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Monitor follow-up developments regarding General Atomics YFQ-42A Vengeance internal weapons bay firings.",
-     "Track Boeing MQ-28 Ghost Bat operational trials and integration milestones for international customers.",
-     "Observe Rheinmetall's F-35 center fuselage production ramp-up at the Weeze manufacturing facility.",
-     "Evaluate regional security impacts of U.S.-Turkey-Azerbaijan defense posture alignments."
-    ],
-    "he": [
-     "עקוב אחר התפתחויות נוספות בנוגע לשיגורים מתאי החימושים הפנימיים של הכטב״ם YFQ-42A Vengeance.",
-     "מעקב אחר ניסויי ההפעלה המבצעיים ואבני הדרך של מל״ט ה-MQ-28 Ghost Bat עבור לקוחות בינלאומיים.",
-     "בחינת קצב הגברת הייצור של מקטעי גוף המרכז למטוסי F-35 במפעל ריינמטאל ב-Weeze.",
-     "הערכת ההשפעות הביטחוניות האזוריות של התאמות עמדות ההגנה בין ארה״ב, טורקיה ואזרבייג'ן."
-    ]
-   },
-   "edition_key": "2026-12-01-2000",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "A1": {
-     "url": "https://pbs.twimg.com/amplify_video_thumb/2127817955169775616/img/k2oFiBRw9lWPKHJk?format=webp&amp;name=large",
-     "outlet": "sentdefender",
-     "caption_en": "Bilateral talks involving regional security and air defense architectures.",
-     "caption_he": "שיחות דו-צדדיות העוסקות בארכיטקטורת הביטחון וההגנה האווירית האזורית.",
-     "credit_en": "Photo: X / sentdefender",
-     "credit_he": "תמונה: X / sentdefender",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "President Donald Trump and President Ilham Aliyev in a bilateral meeting at the White House",
-     "context_reason": "The image shows the two heads of state mentioned in the story during a formal meeting, which is highly relevant to the context of diplomatic discussions regarding defense policy.",
-     "local_src": "img/2026-12-01-2000/A1.jpg"
-    },
-    "B1": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514.jpg",
-     "outlet": "Defense News",
-     "caption_en": "YFQ-42A Vengeance during live missile integration testing over the Mojave Desert.",
-     "caption_he": "כטב״ם YFQ-42A Vengeance במהלך ניסויי שילוב טילים חיים מעל מדבר מוהאבי.",
-     "credit_en": "Photo: General Atomics via Defense News",
-     "credit_he": "תמונה: ג'נרל אטומיקס דרך דיפנס ניוז",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "YFQ-42A Vengeance drone firing a missile",
-     "context_reason": "The image directly depicts the YFQ-42A Vengeance performing the specific action described in the headline and summary.",
-     "local_src": "img/2026-12-01-2000/B1.jpg"
-    },
-    "B2": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
-     "outlet": "Defense News",
-     "caption_en": "MQ-28 Ghost Bat executing precision ground attack weapon release.",
-     "caption_he": "מל״ט MQ-28 Ghost Bat מבצע שחרור חימוש תקיפה קרקעית מדויק.",
-     "credit_en": "Photo: Boeing via Defense News",
-     "credit_he": "תמונה: בוואינג דרך דיפנס ניוז",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "GBU-39/B Small Diameter Bomb being released from an aircraft",
-     "context_reason": "The image shows a weapon release consistent with the test described in the article, captured from an onboard camera perspective.",
-     "local_src": "img/2026-12-01-2000/B2.jpg"
-    },
-    "C1": {
-     "url": "https://pbs.twimg.com/media/HYeLbG_W0AEO2-V.jpg",
-     "outlet": "RheinmetallAG",
-     "caption_en": "First German-built F-35 center fuselage section at the Rheinmetall Weeze plant.",
-     "caption_he": "מקטע גוף המרכז הראשון ל-F-35 תוצרת גרמניה במפעל ריינמטאל ב-Weeze.",
-     "credit_en": "Photo: Rheinmetall AG",
-     "credit_he": "תמונה: ריינמטאל AG",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "German Defense Minister Boris Pistorius at the Rheinmetall Weeze plant with the first F-35A center fuselage section",
-     "context_reason": "The image shows the official unveiling of the specific hardware mentioned in the headline at the correct facility, featuring a relevant government official.",
-     "local_src": "img/2026-12-01-2000/C1.jpg"
-    },
-    "C2": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
-     "outlet": "Defense News",
-     "caption_en": "U.S. Army armored vehicle testing rounds facing supply chain delivery delays.",
-     "caption_he": "ניסויי תחמושת לכלים משוריינים של צבא ארה״ב המתמודדים עם עיכובי אספקה בשרשרת.",
-     "credit_en": "Photo: U.S. Army via Defense News",
-     "credit_he": "תמונה: צבא ארה״ב דרך דיפנס ניוז",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "M1 Abrams main battle tank firing its 120mm main gun",
-     "context_reason": "The image depicts a U.S. Army M1 Abrams tank firing its 120mm main gun, which is directly relevant to the subject of 120mm tank ammunition procurement.",
-     "local_src": "img/2026-12-01-2000/C2.jpg"
-    },
-    "D1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Aselsan-and-Chiles-state-naval-shipbuilder-ASMAR-unveil-KAUX-their-first-jointly-developed-unmanned-surface-vehicle.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "KAUX unmanned surface vehicle jointly developed by Aselsan and ASMAR.",
-     "caption_he": "כלי השיט הבלתי מאויש KAUX שפותח במשותף על ידי אסלסאן ו-ASMAR.",
-     "credit_en": "Photo: Aselsan / ASMAR via Defence Industry Europe",
-     "credit_he": "תמונה: אסלסאן / ASMAR דרך דיפנס אינדסטרי אירופ",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "KAUX unmanned surface vehicle on display at a defense exhibition",
-     "context_reason": "The image shows the actual KAUX USV platform at an Aselsan exhibition booth, directly corresponding to the story about its unveiling.",
-     "local_src": "img/2026-12-01-2000/D1.jpg"
-    },
-    "D2": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Unusual trimaran warship with VLS cells spotted at Shanghai's Jiangnan Shipyard.",
-     "caption_he": "ספינת מלחמה טרימרן חריגה עם תאי VLS שאותרה במספנת ג'יאנגנאן בשאנגחאי.",
-     "credit_en": "Photo: Satellite Imagery via Naval News",
-     "credit_he": "תמונה: צילומי לווין דרך נייבל ניוז",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "Artist rendering of a trimaran warship launching a missile",
-     "context_reason": "The image is a technical illustration depicting the specific trimaran warship and VLS capability described in the article.",
-     "local_src": "img/2026-12-01-2000/D2.jpg"
-    }
-   }
-  },
   "2026-12-01-evening": {
    "date": "2026-12-01_evening",
    "doc_id": "2026-12-01-evening",
@@ -29064,6 +28598,335 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image depicts the exact aircraft model (Mirage 2000-5) mentioned in the headline as the subject of the potential procurement deal.",
      "dimensions": "1200x650",
      "local_src": "img/2026-12-01-evening/B3.jpg"
+    }
+   }
+  },
+  "2026-12-01-2000": {
+   "date": "2026-12-01",
+   "slot": "2000",
+   "wstart": "2026-12-01T17:03:00Z",
+   "wend": "2026-12-01T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "General Atomics YFQ-42A Vengeance achieves a milestone by firing an AIM-120 missile from its internal weapons bay over the Mojave Desert.",
+      "Boeing MQ-28 Ghost Bat successfully executes its first bomb drop using a GBU-39/B Small Diameter Bomb following prior air-to-air missile tests.",
+      "Rheinmetall completes the first German-built F-35 center fuselage section at its high-tech Weeze plant to bolster European manufacturing."
+     ],
+     "he": [
+      "כטב״ם השותף הקרבי YFQ-42A Vengeance של ג'נרל אטומיקס השגים היסטורי שיגור טיל AIM-120 מתוך תא החימושים הפנימי מעל מדבר מוהאבי.",
+      "מל״ט ה-MQ-28 Ghost Bat של בוואינג ביצע בהצלחה את הטלת הפצצה הראשונה שלו באמצעות פצצת קוטר קטן GBU-39/B לאחר ניסויי טילי אוויר-אוויר קודמים.",
+      "ריינמטאל משלימה את מקטע גוף המרכז הראשון של מטוס ה-F-35 מתוצרת גרמניה במפעל המתקדם ב-Weeze כדי לחזק את הייצור האירופי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. President Discusses S-400 and Regional Air Defense with Azerbaijani Counterpart",
+      "he": "נשיא ארה״ב דן במערכות S-400 ובהגנה אווירית אזורית עם מקבילו האזרי"
+     },
+     "s": {
+      "en": "U.S. President Donald Trump stated during a press briefing with Azerbaijani President Ilham Aliyev that Turkey agreed to eliminate its Russian-built S-400 systems. The move underscores continuing pressure on nations maintaining Russian-supplied air defense platforms.",
+      "he": "נשיא ארה״ב דונלד טראמפ הצהיר במהלך מסיבת עיתונאים עם נשיא אזרבייג'ן אילהם אלייב כי טורקיה הסכימה להיפטר ממערכות ה-S-400 מתוצרת רוסיה. מהלך זה מדגיש את הלחץ המתמשך על מדינות המחזיקות במערכות הגנה אווירית רוסיות."
+     },
+     "what": {
+      "en": "During a high-level bilateral meeting involving Azerbaijani President Ilham Aliyev, U.S. President Donald Trump addressed regional security dynamics and mentioned Turkish commitments regarding legacy Russian S-400 air defense systems. The dialogue highlights ongoing strategic alignments in the Caucasus and broader defense posture shifts.",
+      "he": "במהלך פגישה דו-צדדית רמת דרג בהשתתפות נשיא אזרבייג'ן אילהם אלייב, התייחס נשיא ארה״ב דונלד טראמפ לדינמיקת הביטחון האזורית והזכיר התחייבויות טורקיות בנוגע למערכות ההגנה האווירית מדגם S-400 מתוצרת רוסיה. הדיאלוג מדגיש את ההתאמות האסטרטגיות הנמשכות בקווקז ובמרחב הביטחוני הרחב."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "Turkey",
+      "item": "S-400 Air Defense System Elimination",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Russia · buyer: Turkey · item: S-400 Air Defense System Elimination · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Russia · רוכש/מפעיל: Turkey · מערכת/פרויקט: S-400 Air Defense System Elimination · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Eliminating Russian-supplied S-400 systems from NATO territory removes significant interoperability barriers and bolsters allied air defense integration.",
+      "he": "הוצאת מערכות S-400 מתוצרת רוסיה משטח נאט״ו מסירה מחסומי תפעול הדדי משמעותיים ומחזקת את האינטגרציה של ההגנה האווירית הבריתית."
+     },
+     "israel": {
+      "en": "Closer alignment between the U.S., Turkey, and Azerbaijan directly impacts regional defense architecture and intelligence cooperation in the Middle East and Caucasus.",
+      "he": "התאמה הדוקה יותר בין ארה״ב, טורקיה ואזרבייג'ן משפיעה ישירות על ארכיטקטורת ההגנה האזורית ושיתוף הפעולה המודיעיני במזרח התיכון ובקווקז."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2127825042767519865"
+      }
+     ],
+     "geo": {
+      "lat": 40.4093,
+      "lng": 49.8671,
+      "label_en": "Baku, Azerbaijan",
+      "label_he": "באקו, אזרבייג'ן"
+     },
+     "systems": [
+      {
+       "name_en": "S-400 Triumf",
+       "name_he": "S-400 טריומף",
+       "manufacturer": "Almaz-Antey",
+       "country": "Russia",
+       "category_en": "Long-Range Air Defense Missile System",
+       "category_he": "מערכת טילים להגנה אווירית ארוכת טווח",
+       "specs_en": "Engagement range up to 400 km; multi-target tracking capabilities.",
+       "specs_he": "טווח פגיעה עד 400 ק״מ; יכולות מעקב אחר מספר מטטרות בו-זמנית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2127817955169775616/img/k2oFiBRw9lWPKHJk?format=webp&amp;name=large",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: X / sentdefender",
+     "photo_credit_he": "תמונה: X / sentdefender",
+     "photo_caption_en": "Bilateral talks involving regional security and air defense architectures.",
+     "photo_caption_he": "שיחות דו-צדדיות העוסקות בארכיטקטורת הביטחון וההגנה האווירית האזורית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strike & Missiles",
+     "typeHe": "תקיפה וטילים",
+     "h": {
+      "en": "Production Delays Snag U.S. Army's New 120mm Tank Shell Procurement",
+      "he": "עיכובי ייצור פוגעים ברכש פגזי הטנק החדשים בקוטר 120 מ״מ של צבא ארה״ב"
+     },
+     "s": {
+      "en": "A federal watchdog report revealed that a contractor delivered only 1.5% of scheduled 120mm tank ammunition rounds to the U.S. Army between 2021 and 2026. The severe shortfall highlights ongoing industrial base bottlenecks for critical munitions.",
+      "he": "דו״ח של גורם פיקוח פדרלי חשף כי קבלן סיפק רק 1.5% מפגזי תחמושת הטנקים בקוטר 120 מ״מ המתוכננים לצבא ארה״ב בין השנים 2021 ל-2026. המחסור החמור מדגיש את צווארי הבקבוק התעשייתיים הנמשכים בייצור חימושים קריטיים."
+     },
+     "what": {
+      "en": "Federal oversight auditors found severe production delays plaguing the U.S. Army's acquisition of next-generation 120mm tank ammunition. With only a fraction of contracted rounds delivered over a five-year window, military planners face acute readiness challenges for armored formations.",
+      "he": "מבקרים פדרליים מצאו עיכובי ייצור חמורים הפוגעים ברכש תחמושת הטנקים החדשה בקוטר 120 מ״מ של צבא ארה״ב. עם אספקה של חלק קטן בלבד מהפגזים החוזיים במשך חמש שנים, מתכננים צבאיים מתמודדים עם אתגרי מוכנות חריפים עבור כוחות משוריינים."
+     },
+     "figs": {
+      "seller": "Defense Contractor",
+      "buyer": "U.S. Army",
+      "item": "120mm Tank Ammunition",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Defense Contractor · buyer: U.S. Army · item: 120mm Tank Ammunition · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Defense Contractor · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: 120mm Tank Ammunition · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Persistent industrial capacity shortfalls undermine armored combat readiness and ammunition stockpiling goals.",
+      "he": "המחסור המתמשך בקיבולת תעשייתית מערער את מוכנות הקחי המשוריין ואת יעדי צבירת מאגרי התחמושת."
+     },
+     "israel": {
+      "en": "Reinforces the critical importance of domestic munitions manufacturing and robust stockpile buffers for high-intensity armored warfare.",
+      "he": "ממחיש את החשיבות הקריטית של ייצור תחמושת מקומי ומאגרי חירום חסונים ללוחמה משוריינת בעצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "120mm Tank Ammunition",
+       "name_en_he": "תחמושת טנקים 120 מ״מ",
+       "manufacturer": "Defense Industrial Base",
+       "country": "USA",
+       "category_en": "Armored Warfare Munitions",
+       "category_he": "חימושים ללוחמה משוריינת",
+       "specs_en": "Advanced kinetic energy penetrators; high-explosive multi-purpose rounds.",
+       "specs_he": "חודרני אנרגיה קינטית מתקדמים; פגזים רב-תכליתיים רסס-נפיץ."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: U.S. Army via Defense News",
+     "photo_credit_he": "תמונה: צבא ארה״ב דרך דיפנס ניוז",
+     "photo_caption_en": "U.S. Army armored vehicle testing rounds facing supply chain delivery delays.",
+     "photo_caption_he": "ניסויי תחמושת לכלים משוריינים של צבא ארה״ב המתמודדים עם עיכובי אספקה בשרשרת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-03-0000"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "A federal watchdog report revealed that a contractor delivered only 1.5% of scheduled 120mm tank ammunition rounds to the U.S. Army between 2021 and 2026. The severe shortfall highlights ongoing industrial base bottlenecks for critical munitions.",
+      "A federal watchdog found that only 1.5% of the scheduled 120mm tank rounds have been delivered due to significant production snags.",
+      "The U.S. Army's new 120mm tank shell program is facing severe delays. A Government Accountability Office (GAO) report revealed that the contractor has delivered a tiny fraction of the rounds scheduled between 2021 and 2026. The delays are attributed to technic"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Production Delays Hit U.S. Army's New 120mm Tank Shell",
+        "he": "עיכובי ייצור בפגז הטנק החדש 120 מ״מ של צבא ארה״ב"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-03-0000"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full verified items across air, aerial, strike, and naval domains.",
+     "Country focus: Germany (C1), UAE/Turkey (D1), Azerbaijan (A1), Singapore (None), India (None), Morocco (None)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים ומאומתים בתחומי האוויר, הפלטפורמות האוויריות, התקיפה והצי.",
+     "מיקוד מדינות: גרמניה (C1), איחוד האמירויות/טורקיה (D1), אזרבייג'ן (A1), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor follow-up developments regarding General Atomics YFQ-42A Vengeance internal weapons bay firings.",
+     "Track Boeing MQ-28 Ghost Bat operational trials and integration milestones for international customers.",
+     "Observe Rheinmetall's F-35 center fuselage production ramp-up at the Weeze manufacturing facility.",
+     "Evaluate regional security impacts of U.S.-Turkey-Azerbaijan defense posture alignments."
+    ],
+    "he": [
+     "עקוב אחר התפתחויות נוספות בנוגע לשיגורים מתאי החימושים הפנימיים של הכטב״ם YFQ-42A Vengeance.",
+     "מעקב אחר ניסויי ההפעלה המבצעיים ואבני הדרך של מל״ט ה-MQ-28 Ghost Bat עבור לקוחות בינלאומיים.",
+     "בחינת קצב הגברת הייצור של מקטעי גוף המרכז למטוסי F-35 במפעל ריינמטאל ב-Weeze.",
+     "הערכת ההשפעות הביטחוניות האזוריות של התאמות עמדות ההגנה בין ארה״ב, טורקיה ואזרבייג'ן."
+    ]
+   },
+   "edition_key": "2026-12-01-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127817955169775616/img/k2oFiBRw9lWPKHJk?format=webp&amp;name=large",
+     "outlet": "sentdefender",
+     "caption_en": "Bilateral talks involving regional security and air defense architectures.",
+     "caption_he": "שיחות דו-צדדיות העוסקות בארכיטקטורת הביטחון וההגנה האווירית האזורית.",
+     "credit_en": "Photo: X / sentdefender",
+     "credit_he": "תמונה: X / sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "President Donald Trump and President Ilham Aliyev in a bilateral meeting at the White House",
+     "context_reason": "The image shows the two heads of state mentioned in the story during a formal meeting, which is highly relevant to the context of diplomatic discussions regarding defense policy.",
+     "local_src": "img/2026-12-01-2000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514.jpg",
+     "outlet": "Defense News",
+     "caption_en": "YFQ-42A Vengeance during live missile integration testing over the Mojave Desert.",
+     "caption_he": "כטב״ם YFQ-42A Vengeance במהלך ניסויי שילוב טילים חיים מעל מדבר מוהאבי.",
+     "credit_en": "Photo: General Atomics via Defense News",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YFQ-42A Vengeance drone firing a missile",
+     "context_reason": "The image directly depicts the YFQ-42A Vengeance performing the specific action described in the headline and summary.",
+     "local_src": "img/2026-12-01-2000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "outlet": "Defense News",
+     "caption_en": "MQ-28 Ghost Bat executing precision ground attack weapon release.",
+     "caption_he": "מל״ט MQ-28 Ghost Bat מבצע שחרור חימוש תקיפה קרקעית מדויק.",
+     "credit_en": "Photo: Boeing via Defense News",
+     "credit_he": "תמונה: בוואינג דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "GBU-39/B Small Diameter Bomb being released from an aircraft",
+     "context_reason": "The image shows a weapon release consistent with the test described in the article, captured from an onboard camera perspective.",
+     "local_src": "img/2026-12-01-2000/B2.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYeLbG_W0AEO2-V.jpg",
+     "outlet": "RheinmetallAG",
+     "caption_en": "First German-built F-35 center fuselage section at the Rheinmetall Weeze plant.",
+     "caption_he": "מקטע גוף המרכז הראשון ל-F-35 תוצרת גרמניה במפעל ריינמטאל ב-Weeze.",
+     "credit_en": "Photo: Rheinmetall AG",
+     "credit_he": "תמונה: ריינמטאל AG",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "German Defense Minister Boris Pistorius at the Rheinmetall Weeze plant with the first F-35A center fuselage section",
+     "context_reason": "The image shows the official unveiling of the specific hardware mentioned in the headline at the correct facility, featuring a relevant government official.",
+     "local_src": "img/2026-12-01-2000/C1.jpg"
+    },
+    "C2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
+     "outlet": "Defense News",
+     "caption_en": "U.S. Army armored vehicle testing rounds facing supply chain delivery delays.",
+     "caption_he": "ניסויי תחמושת לכלים משוריינים של צבא ארה״ב המתמודדים עם עיכובי אספקה בשרשרת.",
+     "credit_en": "Photo: U.S. Army via Defense News",
+     "credit_he": "תמונה: צבא ארה״ב דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "M1 Abrams main battle tank firing its 120mm main gun",
+     "context_reason": "The image depicts a U.S. Army M1 Abrams tank firing its 120mm main gun, which is directly relevant to the subject of 120mm tank ammunition procurement.",
+     "local_src": "img/2026-12-01-2000/C2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Aselsan-and-Chiles-state-naval-shipbuilder-ASMAR-unveil-KAUX-their-first-jointly-developed-unmanned-surface-vehicle.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "KAUX unmanned surface vehicle jointly developed by Aselsan and ASMAR.",
+     "caption_he": "כלי השיט הבלתי מאויש KAUX שפותח במשותף על ידי אסלסאן ו-ASMAR.",
+     "credit_en": "Photo: Aselsan / ASMAR via Defence Industry Europe",
+     "credit_he": "תמונה: אסלסאן / ASMAR דרך דיפנס אינדסטרי אירופ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "KAUX unmanned surface vehicle on display at a defense exhibition",
+     "context_reason": "The image shows the actual KAUX USV platform at an Aselsan exhibition booth, directly corresponding to the story about its unveiling.",
+     "local_src": "img/2026-12-01-2000/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Unusual trimaran warship with VLS cells spotted at Shanghai's Jiangnan Shipyard.",
+     "caption_he": "ספינת מלחמה טרימרן חריגה עם תאי VLS שאותרה במספנת ג'יאנגנאן בשאנגחאי.",
+     "credit_en": "Photo: Satellite Imagery via Naval News",
+     "credit_he": "תמונה: צילומי לווין דרך נייבל ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Artist rendering of a trimaran warship launching a missile",
+     "context_reason": "The image is a technical illustration depicting the specific trimaran warship and VLS capability described in the article.",
+     "local_src": "img/2026-12-01-2000/D2.jpg"
     }
    }
   },
@@ -29895,6 +29758,263 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image is an official US Central Command thermal sensor feed showing the target vessel described in the story.",
      "dimensions": "828x464",
      "local_src": "img/2026-12-01-1800/D2.jpg"
+    }
+   }
+  },
+  "2026-12-01-1700": {
+   "date": "2026-12-01",
+   "slot": "1700",
+   "wstart": "2026-12-01T14:02:00Z",
+   "wend": "2026-12-01T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Northrop Grumman announced that the LGM-35A Sentinel ICBM has been officially cleared for initial flight testing in 2027 as part of the U.S. land-based nuclear deterrent overhaul.",
+      "Airbus has initiated autonomous flight trials in Germany for its H145 helicopter platform to underpin future uncrewed military systems including the MQ-72C and U145.",
+      "Ukraine air defense forces successfully intercepted and suppressed 23 cruise missiles and six specialized drones during a large-scale Russian aerial barrage."
+     ],
+     "he": [
+      "חברת נורת'רופ גרומן הודיעה כי טיל ה-ICBM מסוג LGM-35A Sentinel קיבל אישור רשמי לניסויי טיסה ראשונים בשנת 2027 כחלק מחידוש מערך ההרתעה הגרעינית הקרקעי של ארה״ב.",
+      "חברת איירבאס החלה בניסויי טיסה אוטונומיים בגרמניה עבור פלטפורמת המסוק H145 כבסיס למערכות צבאיות בלתי מאוישות עתידיות הכוללות את ה-MQ-72C וה-U145.",
+      "כוחות הגנה האווירית של אוקראינה יירטו ודיכאו בהצלחה 23 טילי שיוט ושישה כטב״מים ייעודיים במהלך מתקפה אווירית רוסית נרחבת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "Airbus Begins Autonomous Flight Testing on H145 Helicopter in Germany",
+      "he": "איירבאס מתחילה בניסויי טיסה אוטונומיים על גבי מסוק H145 בגרמניה"
+     },
+     "s": {
+      "en": "Airbus has initiated flight trials in Germany to mature autonomous flight software. The testing directly supports the development of uncrewed helicopter variants including the MQ-72C and U145.",
+      "he": "חברת איירבאס החלה בניסויי טיסה בגרמניה במטרה לשכלל תוכנת טיסה אוטונומית. הניסויים תומכים באופן ישיר בפיתוח גרסאות מסוקים בלתי מאוישות הכוללות את ה-MQ-72C וה-U145."
+     },
+     "what": {
+      "en": "Airbus commenced flight testing of autonomous flight control architectures using an H145 helicopter testbed in Germany. This milestone aims to validate algorithms for future uncrewed military rotary-wing platforms like the MQ-72C and U145, enhancing autonomous mission execution.",
+      "he": "איירבאס החלה בניסויי טיסה של ארכיטקטורות בקרת טיסה אוטונומיות באמצעות פלטפורמת ניסוי של מסוק H145 בגרמניה. אבן דרך זו נועדה לאמת אלגוריתמים עבור פלטפורמות כנף סובב בלתי מאוישות צבאיות עתידיות כמו MQ-72C ו-U145, ולשפר את ביצוע המשימות האוטונומי."
+     },
+     "figs": {
+      "seller": "Airbus",
+      "buyer": "German Armed Forces / Corporate",
+      "item": "H145 Autonomous Flight Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Airbus · buyer: German Armed Forces / Corporate · item: H145 Autonomous Flight Systems · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: German Armed Forces / Corporate · מערכת/פרויקט: H145 Autonomous Flight Systems · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Advances the European military rotorcraft sector toward fully uncrewed operational roles, reducing personnel risk in contested logistical and tactical environments.",
+      "he": "מדם את מגזר כלי הטיס הסיבוביים הצבאיים באירופה לקראת תפקידים מבצעיים בלתי מאוישות לחלוטין, תוך הפחתת סיכון לכוח אדם בסביבתי לוגיסטיות וטקטיות עוינות."
+     },
+     "israel": {
+      "en": "Reflects the global defense trend towards optionally-manned and autonomous rotary platforms, aligning with advanced IAF and Israeli defense tech unmanned concepts.",
+      "he": "משקף את מגמת ההגנה הגלובלית לעבר פלטפורמות סיבוביות המאוישות אופציונלית ואוטונומיות, בהתאמה לקונספט המל״טים המתקדם של חיל האוויר ותעשיות הביטחון בישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/airbus-begins-testing-autonomous-flight-on-its-h145-helicopter-in-germany/"
+      },
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/aerospace/advanced-air-mobility/airbus-flies-autonomous-h145-advances-u145-development"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/land-euro-2026-airbus-uncrewed-h145-towards-full-development"
+      }
+     ],
+     "geo": {
+      "lat": 48.7758,
+      "lng": 9.1829,
+      "label_en": "Manching, Germany",
+      "label_he": "מנחינג, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "H145 Autonomous Variant",
+       "name_he": "גרסה אוטונומית H145",
+       "manufacturer": "Airbus Helicopters",
+       "country": "Germany / Europe",
+       "category_en": "Uncrewed Rotary-Wing Platform",
+       "category_he": "פלטפורמת כנף סובב בלתי מאוישת",
+       "specs_en": "Advanced flight control computers, LiDAR sensors, and neural-net pathfinding algorithms.",
+       "specs_en_he": "מחשבי בקרת טיסה מתקדמים, חיישני LiDAR ואלגוריתמים למציאת נתיבים ברשת עצבית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Airbus-begins-testing-autonomous-flight-on-its-H145-helicopter-in-Germany.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Airbus",
+     "photo_credit_he": "תמונה: איירבאס",
+     "photo_caption_en": "An Airbus H145 helicopter undergoing autonomous flight testing in Germany.",
+     "photo_caption_he": "מסוק H145 של איירבאס עובר ניסויי טיסה אוטונומיים בגרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 4,
+     "merged_from": [
+      "2026-12-01",
+      "2026-12-01-2300",
+      "2026-12-03-2300"
+     ],
+     "_all_countries": [
+      "de",
+      "us"
+     ],
+     "_merged_facts": [
+      "Airbus has initiated flight trials in Germany to mature autonomous flight software. The testing directly supports the development of uncrewed helicopter variants including the MQ-72C and U145.",
+      "Airbus initiated flight trials at Donauwörth, Germany, using an H145 testbed to validate automated obstacle avoidance and common autonomy software for its MQ-72C USMC and U145 uncrewed helicopters.",
+      "Defence Industry Europe reported on December 1, 2026, that Airbus Helicopters has begun flight trials at its Donauwörth facility in Germany using an H145 testbed to mature autonomous flight software for its uncrewed MQ-72C and U145 helicopter variants. During "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Country Focus (Germany): Airbus begins autonomous flight trials on H145 in Donauwörth for MQ-72C and U145",
+        "he": "מיקוד גרמניה: איירבוס החלה בניסויי טיסה אוטונומית במסוק H145 בגרמניה לפיתוח גרסאות MQ-72C ו-U145"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "Airbus Begins Flight Testing on Autonomous H145 Helicopter in Germany",
+        "he": "איירבאס החלה בבדיקות טיסה למסוק האוטונומי H145 בגרמניה"
+       },
+       "t": "Aviation Week",
+       "edition": "2026-12-01-2300"
+      },
+      {
+       "h": {
+        "en": "Airbus Advances Autonomous H145 Helicopter Flight Testing Toward Full Development",
+        "he": "איירבאס מקדמת את ניסויי הטיסה האוטונומיים במסוק ה-H145 לקראת פיתוח מלא"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-03-2300"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus coverage: Germany, UAE, Moldova, Philippines, Ukraine, USA, Russia."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "סיוק מיקוד מדינות: גרמניה, איחוד האמירויות, מולדובה, הפיליפינים, אוקראינה, ארה״ב, רוסיה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor follow-up flight test schedules for the LGM-35A Sentinel ICBM program through 2027.",
+     "Track operational deployment results of newly commissioned Yasen-M submarine Perm in northern fleet patrols.",
+     "Observe ongoing combat integration and performance metrics of European CV90 and Lynx fighting vehicles in Ukraine.",
+     "Evaluate regional GCC responses and tactical integration following EDGE Group's SHAHEEN and SkyLight counter-drone reveals."
+    ],
+    "he": [
+     "עקוב אחר לוחות הזמנים של ניסויי הטיסה העתידיים עבור תוכנית הטילים LGM-35A Sentinel לקראת 2027.",
+     "עקוב אחר תוצאות הפריסה המבצעית של צוללת היסן-M פרום שזה עתה הוכנסה לשירות בסיורי הצי הצפוני.",
+     "בחן את שילוב הלחימה המתמשך ואת מדדי הביצוע של רכבי הקרב האירופיים CV90 ו-Lynx באוקראינה.",
+     "הערך את תגובות מדינות המפרץ ושילובן הטקטי בעקבות חשיפת מיירטי הכטב״מים SHAHEEN ו-SkyLight של קבוצת EDGE."
+    ]
+   },
+   "edition_key": "2026-12-01-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Airbus-begins-testing-autonomous-flight-on-its-H145-helicopter-in-Germany.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "An Airbus H145 helicopter undergoing autonomous flight testing in Germany.",
+     "caption_he": "מסוק H145 של איירבאס עובר ניסויי טיסה אוטונומיים בגרמניה.",
+     "credit_en": "Photo: Airbus",
+     "credit_he": "תמונה: איירבאס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Airbus H145 helicopter in flight at an Airbus facility",
+     "context_reason": "The image shows the specific helicopter model (H145) mentioned in the article, operating at an Airbus facility, which directly illustrates the flight testing campaign described.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-01-1700/B1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Northrop-Grumman-says-Sentinel-ICBM-cleared-for-2027-flight-tests-as-U.S.-overhauls-land-based-nuclear-deterrent.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Artist rendering of the LGM-35A Sentinel intercontinental ballistic missile.",
+     "caption_he": "הדמיית אמן של הטיל הבליסטי הבין-יבשתי LGM-35A Sentinel.",
+     "credit_en": "Photo: Northrop Grumman",
+     "credit_he": "תמונה: נורת'רופ גרומן",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "LGM-35A Sentinel ICBM test article in a gantry at Vandenberg Space Force Base",
+     "context_reason": "The image depicts the specific missile system discussed in the article, showing it in a relevant test environment consistent with the story's context.",
+     "dimensions": "900x507",
+     "local_src": "img/2026-12-01-1700/C1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/07/Abfangdrohne-Skyron-400_Bilder_Quantum-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Quantum Systems tactical drone interceptor configured for regional air defense.",
+     "caption_he": "מיירט רחפנים טקטי של קוונטום סיסטמס המותאם להגנה אווירית אזורית.",
+     "credit_en": "Photo: Quantum Systems",
+     "credit_he": "תמונה: קוונטום סיסטמס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Quantum Systems Skyron-400 interceptor drone",
+     "context_reason": "The image depicts the specific military hardware (Skyron-400) mentioned in the article as the subject of the procurement.",
+     "dimensions": "1400x864",
+     "local_src": "img/2026-12-01-1700/A2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-uncrewed-YFQ-42A-Vengeance-fired-an-AIM-120-missile-at-a-digital-target.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The YFQ-42A Vengeance drone conducting weapon tests over the Mojave Desert.",
+     "caption_he": "מל״ט ה-YFQ-42A Vengeance עורך ניסויי חימוש מעל מדבר מוהאבי.",
+     "credit_en": "Photo: U.S. Air Force",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YFQ-42A Vengeance uncrewed aircraft firing an AIM-120 missile",
+     "context_reason": "The image directly depicts the specific uncrewed aircraft and the missile launch event described in the story headline and summary.",
+     "dimensions": "900x549",
+     "local_src": "img/2026-12-01-1700/B2.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/EDGE-Group-unveils-SHAHEEN-autonomous-counter-drone-interceptor-after-flight-trials.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The SHAHEEN autonomous counter-drone interceptor system displayed in Abu Dhabi.",
+     "caption_he": "מערכת יירוט הכטב״מים האוטונומית SHAHEEN מוצגת באבו דאבי.",
+     "credit_en": "Photo: EDGE Group",
+     "credit_he": "תמונה: קבוצת EDGE",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "SHAHEEN autonomous counter-drone interceptor",
+     "context_reason": "The image clearly displays the SHAHEEN interceptor system described in the article, including the branding on the unit.",
+     "dimensions": "900x580",
+     "local_src": "img/2026-12-01-1700/C2.jpg"
     }
    }
   },
@@ -32078,263 +32198,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image shows a Dearsan OPV 76 patrol vessel, which is the specific military hardware mentioned in the story headline and summary.",
      "dimensions": "1600x1066",
      "local_src": "img/2026-12-02-1200/D1.jpg"
-    }
-   }
-  },
-  "2026-12-01-1700": {
-   "date": "2026-12-01",
-   "slot": "1700",
-   "wstart": "2026-12-01T14:02:00Z",
-   "wend": "2026-12-01T15:03:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "Northrop Grumman announced that the LGM-35A Sentinel ICBM has been officially cleared for initial flight testing in 2027 as part of the U.S. land-based nuclear deterrent overhaul.",
-      "Airbus has initiated autonomous flight trials in Germany for its H145 helicopter platform to underpin future uncrewed military systems including the MQ-72C and U145.",
-      "Ukraine air defense forces successfully intercepted and suppressed 23 cruise missiles and six specialized drones during a large-scale Russian aerial barrage."
-     ],
-     "he": [
-      "חברת נורת'רופ גרומן הודיעה כי טיל ה-ICBM מסוג LGM-35A Sentinel קיבל אישור רשמי לניסויי טיסה ראשונים בשנת 2027 כחלק מחידוש מערך ההרתעה הגרעינית הקרקעי של ארה״ב.",
-      "חברת איירבאס החלה בניסויי טיסה אוטונומיים בגרמניה עבור פלטפורמת המסוק H145 כבסיס למערכות צבאיות בלתי מאוישות עתידיות הכוללות את ה-MQ-72C וה-U145.",
-      "כוחות הגנה האווירית של אוקראינה יירטו ודיכאו בהצלחה 23 טילי שיוט ושישה כטב״מים ייעודיים במהלך מתקפה אווירית רוסית נרחבת."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "DE",
-     "countryHe": "גרמניה",
-     "type": "Aerial Platforms",
-     "typeHe": "פלטפורמות אוויריות",
-     "h": {
-      "en": "Airbus Begins Autonomous Flight Testing on H145 Helicopter in Germany",
-      "he": "איירבאס מתחילה בניסויי טיסה אוטונומיים על גבי מסוק H145 בגרמניה"
-     },
-     "s": {
-      "en": "Airbus has initiated flight trials in Germany to mature autonomous flight software. The testing directly supports the development of uncrewed helicopter variants including the MQ-72C and U145.",
-      "he": "חברת איירבאס החלה בניסויי טיסה בגרמניה במטרה לשכלל תוכנת טיסה אוטונומית. הניסויים תומכים באופן ישיר בפיתוח גרסאות מסוקים בלתי מאוישות הכוללות את ה-MQ-72C וה-U145."
-     },
-     "what": {
-      "en": "Airbus commenced flight testing of autonomous flight control architectures using an H145 helicopter testbed in Germany. This milestone aims to validate algorithms for future uncrewed military rotary-wing platforms like the MQ-72C and U145, enhancing autonomous mission execution.",
-      "he": "איירבאס החלה בניסויי טיסה של ארכיטקטורות בקרת טיסה אוטונומיות באמצעות פלטפורמת ניסוי של מסוק H145 בגרמניה. אבן דרך זו נועדה לאמת אלגוריתמים עבור פלטפורמות כנף סובב בלתי מאוישות צבאיות עתידיות כמו MQ-72C ו-U145, ולשפר את ביצוע המשימות האוטונומי."
-     },
-     "figs": {
-      "seller": "Airbus",
-      "buyer": "German Armed Forces / Corporate",
-      "item": "H145 Autonomous Flight Systems",
-      "val": "Undisclosed",
-      "deal_date": "2026-12-01",
-      "rep_date": "2026-12-01",
-      "en": "seller: Airbus · buyer: German Armed Forces / Corporate · item: H145 Autonomous Flight Systems · deal_date: 2026-12-01 · rep_date: 2026-12-01",
-      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: German Armed Forces / Corporate · מערכת/פרויקט: H145 Autonomous Flight Systems · תאריך: 2026-12-01 · דיווח: 2026-12-01"
-     },
-     "why": {
-      "en": "Advances the European military rotorcraft sector toward fully uncrewed operational roles, reducing personnel risk in contested logistical and tactical environments.",
-      "he": "מדם את מגזר כלי הטיס הסיבוביים הצבאיים באירופה לקראת תפקידים מבצעיים בלתי מאוישות לחלוטין, תוך הפחתת סיכון לכוח אדם בסביבתי לוגיסטיות וטקטיות עוינות."
-     },
-     "israel": {
-      "en": "Reflects the global defense trend towards optionally-manned and autonomous rotary platforms, aligning with advanced IAF and Israeli defense tech unmanned concepts.",
-      "he": "משקף את מגמת ההגנה הגלובלית לעבר פלטפורמות סיבוביות המאוישות אופציונלית ואוטונומיות, בהתאמה לקונספט המל״טים המתקדם של חיל האוויר ותעשיות הביטחון בישראל."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/airbus-begins-testing-autonomous-flight-on-its-h145-helicopter-in-germany/"
-      },
-      {
-       "t": "Aviation Week",
-       "u": "https://aviationweek.com/aerospace/advanced-air-mobility/airbus-flies-autonomous-h145-advances-u145-development"
-      },
-      {
-       "t": "EDR Magazine",
-       "u": "https://www.edrmagazine.eu/land-euro-2026-airbus-uncrewed-h145-towards-full-development"
-      }
-     ],
-     "geo": {
-      "lat": 48.7758,
-      "lng": 9.1829,
-      "label_en": "Manching, Germany",
-      "label_he": "מנחינג, גרמניה"
-     },
-     "systems": [
-      {
-       "name_en": "H145 Autonomous Variant",
-       "name_he": "גרסה אוטונומית H145",
-       "manufacturer": "Airbus Helicopters",
-       "country": "Germany / Europe",
-       "category_en": "Uncrewed Rotary-Wing Platform",
-       "category_he": "פלטפורמת כנף סובב בלתי מאוישת",
-       "specs_en": "Advanced flight control computers, LiDAR sensors, and neural-net pathfinding algorithms.",
-       "specs_en_he": "מחשבי בקרת טיסה מתקדמים, חיישני LiDAR ואלגוריתמים למציאת נתיבים ברשת עצבית."
-      }
-     ],
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Airbus-begins-testing-autonomous-flight-on-its-H145-helicopter-in-Germany.jpeg",
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Airbus",
-     "photo_credit_he": "תמונה: איירבאס",
-     "photo_caption_en": "An Airbus H145 helicopter undergoing autonomous flight testing in Germany.",
-     "photo_caption_he": "מסוק H145 של איירבאס עובר ניסויי טיסה אוטונומיים בגרמניה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 4,
-     "merged_from": [
-      "2026-12-01",
-      "2026-12-01-2300",
-      "2026-12-03-2300"
-     ],
-     "_all_countries": [
-      "de",
-      "us"
-     ],
-     "_merged_facts": [
-      "Airbus has initiated flight trials in Germany to mature autonomous flight software. The testing directly supports the development of uncrewed helicopter variants including the MQ-72C and U145.",
-      "Airbus initiated flight trials at Donauwörth, Germany, using an H145 testbed to validate automated obstacle avoidance and common autonomy software for its MQ-72C USMC and U145 uncrewed helicopters.",
-      "Defence Industry Europe reported on December 1, 2026, that Airbus Helicopters has begun flight trials at its Donauwörth facility in Germany using an H145 testbed to mature autonomous flight software for its uncrewed MQ-72C and U145 helicopter variants. During "
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Country Focus (Germany): Airbus begins autonomous flight trials on H145 in Donauwörth for MQ-72C and U145",
-        "he": "מיקוד גרמניה: איירבוס החלה בניסויי טיסה אוטונומית במסוק H145 בגרמניה לפיתוח גרסאות MQ-72C ו-U145"
-       },
-       "t": "Defence Industry Europe",
-       "edition": "2026-12-01"
-      },
-      {
-       "h": {
-        "en": "Airbus Begins Flight Testing on Autonomous H145 Helicopter in Germany",
-        "he": "איירבאס החלה בבדיקות טיסה למסוק האוטונומי H145 בגרמניה"
-       },
-       "t": "Aviation Week",
-       "edition": "2026-12-01-2300"
-      },
-      {
-       "h": {
-        "en": "Airbus Advances Autonomous H145 Helicopter Flight Testing Toward Full Development",
-        "he": "איירבאס מקדמת את ניסויי הטיסה האוטונומיים במסוק ה-H145 לקראת פיתוח מלא"
-       },
-       "t": "EDR Magazine",
-       "edition": "2026-12-03-2300"
-      }
-     ]
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full items, 0 briefly noted.",
-     "Country focus coverage: Germany, UAE, Moldova, Philippines, Ukraine, USA, Russia."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
-     "סיוק מיקוד מדינות: גרמניה, איחוד האמירויות, מולדובה, הפיליפינים, אוקראינה, ארה״ב, רוסיה."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Monitor follow-up flight test schedules for the LGM-35A Sentinel ICBM program through 2027.",
-     "Track operational deployment results of newly commissioned Yasen-M submarine Perm in northern fleet patrols.",
-     "Observe ongoing combat integration and performance metrics of European CV90 and Lynx fighting vehicles in Ukraine.",
-     "Evaluate regional GCC responses and tactical integration following EDGE Group's SHAHEEN and SkyLight counter-drone reveals."
-    ],
-    "he": [
-     "עקוב אחר לוחות הזמנים של ניסויי הטיסה העתידיים עבור תוכנית הטילים LGM-35A Sentinel לקראת 2027.",
-     "עקוב אחר תוצאות הפריסה המבצעית של צוללת היסן-M פרום שזה עתה הוכנסה לשירות בסיורי הצי הצפוני.",
-     "בחן את שילוב הלחימה המתמשך ואת מדדי הביצוע של רכבי הקרב האירופיים CV90 ו-Lynx באוקראינה.",
-     "הערך את תגובות מדינות המפרץ ושילובן הטקטי בעקבות חשיפת מיירטי הכטב״מים SHAHEEN ו-SkyLight של קבוצת EDGE."
-    ]
-   },
-   "edition_key": "2026-12-01-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "B1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Airbus-begins-testing-autonomous-flight-on-its-H145-helicopter-in-Germany.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "An Airbus H145 helicopter undergoing autonomous flight testing in Germany.",
-     "caption_he": "מסוק H145 של איירבאס עובר ניסויי טיסה אוטונומיים בגרמניה.",
-     "credit_en": "Photo: Airbus",
-     "credit_he": "תמונה: איירבאס",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Airbus H145 helicopter in flight at an Airbus facility",
-     "context_reason": "The image shows the specific helicopter model (H145) mentioned in the article, operating at an Airbus facility, which directly illustrates the flight testing campaign described.",
-     "dimensions": "1200x800",
-     "local_src": "img/2026-12-01-1700/B1.jpg"
-    },
-    "C1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Northrop-Grumman-says-Sentinel-ICBM-cleared-for-2027-flight-tests-as-U.S.-overhauls-land-based-nuclear-deterrent.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Artist rendering of the LGM-35A Sentinel intercontinental ballistic missile.",
-     "caption_he": "הדמיית אמן של הטיל הבליסטי הבין-יבשתי LGM-35A Sentinel.",
-     "credit_en": "Photo: Northrop Grumman",
-     "credit_he": "תמונה: נורת'רופ גרומן",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "LGM-35A Sentinel ICBM test article in a gantry at Vandenberg Space Force Base",
-     "context_reason": "The image depicts the specific missile system discussed in the article, showing it in a relevant test environment consistent with the story's context.",
-     "dimensions": "900x507",
-     "local_src": "img/2026-12-01-1700/C1.jpg"
-    },
-    "A2": {
-     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/07/Abfangdrohne-Skyron-400_Bilder_Quantum-Systems.jpg",
-     "outlet": "Hartpunkt",
-     "caption_en": "Quantum Systems tactical drone interceptor configured for regional air defense.",
-     "caption_he": "מיירט רחפנים טקטי של קוונטום סיסטמס המותאם להגנה אווירית אזורית.",
-     "credit_en": "Photo: Quantum Systems",
-     "credit_he": "תמונה: קוונטום סיסטמס",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Quantum Systems Skyron-400 interceptor drone",
-     "context_reason": "The image depicts the specific military hardware (Skyron-400) mentioned in the article as the subject of the procurement.",
-     "dimensions": "1400x864",
-     "local_src": "img/2026-12-01-1700/A2.jpg"
-    },
-    "B2": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-uncrewed-YFQ-42A-Vengeance-fired-an-AIM-120-missile-at-a-digital-target.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "The YFQ-42A Vengeance drone conducting weapon tests over the Mojave Desert.",
-     "caption_he": "מל״ט ה-YFQ-42A Vengeance עורך ניסויי חימוש מעל מדבר מוהאבי.",
-     "credit_en": "Photo: U.S. Air Force",
-     "credit_he": "תמונה: חיל האוויר של ארה״ב",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "YFQ-42A Vengeance uncrewed aircraft firing an AIM-120 missile",
-     "context_reason": "The image directly depicts the specific uncrewed aircraft and the missile launch event described in the story headline and summary.",
-     "dimensions": "900x549",
-     "local_src": "img/2026-12-01-1700/B2.jpg"
-    },
-    "C2": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/EDGE-Group-unveils-SHAHEEN-autonomous-counter-drone-interceptor-after-flight-trials.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "The SHAHEEN autonomous counter-drone interceptor system displayed in Abu Dhabi.",
-     "caption_he": "מערכת יירוט הכטב״מים האוטונומית SHAHEEN מוצגת באבו דאבי.",
-     "credit_en": "Photo: EDGE Group",
-     "credit_he": "תמונה: קבוצת EDGE",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "SHAHEEN autonomous counter-drone interceptor",
-     "context_reason": "The image clearly displays the SHAHEEN interceptor system described in the article, including the branding on the unit.",
-     "dimensions": "900x580",
-     "local_src": "img/2026-12-01-1700/C2.jpg"
     }
    }
   },
@@ -47640,6 +47503,237 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
+  "2026-11-29-1700": {
+   "date": "2026-11-29",
+   "slot": "1700",
+   "wstart": "2026-11-29T08:48:00Z",
+   "wend": "2026-11-29T15:44:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Sweden's Saab secures a major EUR 450 million contract to supply Giraffe 1X radars to Ukraine for enhanced low-altitude air defense.",
+      "The Russian Navy commissions its first Tsirkon-capable Yasen-M nuclear attack submarine, the Perm, built at Sevmash.",
+      "Palantir announces that Poland will adopt the Maven Smart System under the local designation Saturn to support advanced military command decisions."
+     ],
+     "he": [
+      "חברת סאאב השוודית זכתה בחוזה בהיקף 450 מיליון אירו לספק אוקראינה מכ״מי Giraffe 1X לשיפור ההגנה האווירית בגובה נמוך.",
+      "הצי הרוסי מפעיל לראשונה את צוללת התקיפה הגרעינית מדגם Yasen-M הראשונה הנושאת טילי צירקון, ה-Perm, שנבנתה במספנות סבמאש.",
+      "פלנטיר מדווחת כי פולין תאמץ את מערכת הבינה המלאכותית Maven Smart System תחת השם סאטורן לתמיכה בהחלטות פיקוד צבאי מתקדמות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "C4ISR / AI Command",
+     "typeHe": "פיקוד ושליטה / בינה מלאכותית",
+     "h": {
+      "en": "Poland to Implement Palantir Maven Smart System as Saturn",
+      "he": "פולין תטמיע את מערכת ה-Maven Smart System של פלנטיר תחת השם סאטורן"
+     },
+     "s": {
+      "en": "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
+      "he": "פולין חתמה על הסכם לרכישת מערכת ה-Maven Smart System של חברת פלנטיר טכנולוגיות, פלטפורמת בינה מלאכותית שתפעל תחת הכינוי סאטורן כדי להאיץ את תהליכי קבלת ההחלטות הצבאיות."
+     },
+     "what": {
+      "en": "Under the newly finalized agreement, the Polish military will integrate Palantir's AI-driven Maven Smart System—locally named Saturn—to process multi-domain sensor data, optimize operational workflows, and support rapid command decisions across armed forces units.",
+      "he": "במסגרת ההסכם שנחתם לאחרונה, צבא פולין ישלב את מערכת ה-Maven Smart System מבוססות ה-AI של פלנטיר — המכונה מקומית סאטורן — כדי לעבד נתוני חיישנים רב-ממדיים, לייעל תהליכי עבודה מבצעיים ולתמוך בהחלטות פיקוד מהירות בכל יחידות הכוחות המזוינים."
+     },
+     "figs": {
+      "seller": "Palantir Technologies",
+      "buyer": "Poland",
+      "item": "Maven Smart System (Saturn)",
+      "val": "Undisclosed",
+      "deal_date": "2026-11-29",
+      "rep_date": "2026-11-29",
+      "en": "seller: Palantir Technologies · buyer: Poland · item: Maven Smart System (Saturn) · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
+      "he": "יצרן/ספק: Palantir Technologies · רוכש/מפעיל: Poland · מערכת/פרויקט: Maven Smart System (Saturn) · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
+     },
+     "why": {
+      "en": "Expands NATO eastern flank defense capabilities with advanced AI data fusion and automated battlefield picture compilation.",
+      "he": "מרחיב את יכולות ההגנה של האגף המזרחי של נאט״ו בעזרת איחוד נתוני AI מתקדם והרכבת תמונת שְׂדֵה קרב אוטומטית."
+     },
+     "israel": {
+      "en": "Reflects the accelerating adoption of defense AI software platforms for command and intelligence fusion in allied military structures.",
+      "he": "משקף את האימוץ המואץ של פלטפורמות תוכנת בינה מלאכותית ביטחונית לפיקוד ומיזוג מודיעין במבנים צבאיים של בעלות ברית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/palantir-says-poland-will-use-maven-smart-system-to-support-military-decisions/"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/"
+      }
+     ],
+     "geo": {
+      "lat": 52.23,
+      "lng": 21.01,
+      "label_en": "Warsaw, Poland",
+      "label_he": "וורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Maven Smart System (Saturn)",
+       "name_en_he": "Maven Smart System (סאטורן)",
+       "manufacturer": "Palantir Technologies",
+       "country": "USA",
+       "category_en": "AI-Powered Military Decision Support Software",
+       "category_he": "תוכנת תמיכה בהחלטות צבאיות מבוססת בינה מלאכותית",
+       "specs_en": "AI data fusion, sensor integration, automated target recognition, and operational decision support.",
+       "specs_en_he": "מיזוג נתוני AI, אינטגרציית חיישנים, זיהוי מטרות אוטומטי ותמיכה בהחלטות מבצעיות."
+      }
+     ],
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Palantir Technologies",
+     "photo_credit_he": "תמונה: פלנטיר טכנולוגיות",
+     "photo_caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
+     "photo_caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 3,
+     "merged_from": [
+      "2026-11-30-2000",
+      "2026-12-01-1130"
+     ],
+     "_all_countries": [
+      "pl"
+     ],
+     "_merged_facts": [
+      "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
+      "Poland has signed a major contract with Palantir Technologies to acquire the Maven Smart System software, enhancing military intelligence processing and operational decision-making with advanced artificial intelligence.",
+      "The Polish military formalized its acquisition of Palantir's Maven Smart System, designed to ingest vast multi-source intelligence feeds and accelerate target identification and tactical analysis through machine learning algorithms."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Poland Adopts Palantir’s Maven Smart System to Power Military AI Decision-Making",
+        "he": "פולין מאמצת את מערכת Maven של פלנטיר להעצמת קבלת החלטות צבאיות מבוססות בינה מלאכותית"
+       },
+       "t": "Defense News",
+       "edition": "2026-11-30-2000"
+      },
+      {
+       "h": {
+        "en": "Poland Adopts Palantir Maven Smart System to Power Military AI Decision-Making",
+        "he": "פולין מאמצת את מערכת Maven Smart System של פלנטיר להעצמת קבלת החלטות צבאית מבוססת בינה מלאכותית"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-01-1130"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted items.",
+     "Country focus observed across Poland, Ukraine, France, Slovakia, Russia, China."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
+     "מיקוד מדינות יושם לגבי פולין, אוקראינה, צרפת, סלובקיה, רוסיה וסין."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Follow-up on Saab Giraffe 1X radar integration timelines for Ukrainian air defense brigades.",
+     "Monitoring Russian naval movements and intelligence recovery operations in the Mediterranean following the Benghazi incident.",
+     "Developments regarding Poland's operational rollout of the Palantir Maven Smart System (Saturn).",
+     "Further imagery analysis of China's high-speed armed compound helicopter UAV prototype."
+    ],
+    "he": [
+     "מעקב אחר לוחות הזמנים לאינטגרציית מכ״מי Saab Giraffe 1X בחטיבות ההגנה האווירית באוקראינה.",
+     "מעקב אחר תנועות הצי הרוסי ומבצעי חילוץ מודיעיני בים התיכון בעקבות תקרית בנגאזי.",
+     "התפתחויות בנוגע לפריסה המבצעית של פולין למערכת המידע Maven Smart System (סאטורן) של פלנטיר.",
+     "ניתוח תמונות נוסף של אב-טיפוס כטב״ם המסוק המורכב המהיר של סין."
+    ]
+   },
+   "edition_key": "2026-11-29-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
+     "caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
+     "credit_en": "Photo: Saab",
+     "credit_he": "תמונה: סאאב",
+     "local_src": "img/2026-11-29-1700/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
+     "caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
+     "credit_en": "Photo: ZŤS Špeciál",
+     "credit_he": "תמונה: ZŤS Špeciál",
+     "local_src": "img/2026-11-29-1700/A2.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
+     "outlet": "X / RupprechtDeino",
+     "caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
+     "caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
+     "credit_en": "Photo: via X / RupprechtDeino",
+     "credit_he": "תמונה: דרך X / RupprechtDeino",
+     "local_src": "img/2026-11-29-1700/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
+     "caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
+     "credit_en": "Photo: Sevmash",
+     "credit_he": "תמונה: סבמאש",
+     "local_src": "img/2026-11-29-1700/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
+     "caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
+     "credit_en": "Photo: Palantir Technologies",
+     "credit_he": "תמונה: פלנטיר טכנולוגיות",
+     "local_src": "img/2026-11-29-1700/D1.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Gobi counter-drone system deployed for French forces.",
+     "caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
+     "credit_en": "Photo: Harmattan AI",
+     "credit_he": "תמונה: הארמאטן AI",
+     "local_src": "img/2026-11-29-1700/A3.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
+     "caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
+     "credit_en": "Photo: H.I. Sutton / Naval News",
+     "credit_he": "תמונה: H.I. Sutton / Naval News",
+     "local_src": "img/2026-11-29-1700/D2.jpg"
+    }
+   }
+  },
   "2026-11-29": {
    "date": "2026-11-29",
    "doc_id": "2026-11-29",
@@ -49640,237 +49734,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_visual": "Infrared targeting footage of a small maritime vessel",
      "context_reason": "The image shows an unclassified infrared feed of a small boat, which is consistent with military surveillance footage of a sea drone interception.",
      "local_src": "img/2026-11-30-2300/A1.jpg"
-    }
-   }
-  },
-  "2026-11-29-1700": {
-   "date": "2026-11-29",
-   "slot": "1700",
-   "wstart": "2026-11-29T08:48:00Z",
-   "wend": "2026-11-29T15:44:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "Sweden's Saab secures a major EUR 450 million contract to supply Giraffe 1X radars to Ukraine for enhanced low-altitude air defense.",
-      "The Russian Navy commissions its first Tsirkon-capable Yasen-M nuclear attack submarine, the Perm, built at Sevmash.",
-      "Palantir announces that Poland will adopt the Maven Smart System under the local designation Saturn to support advanced military command decisions."
-     ],
-     "he": [
-      "חברת סאאב השוודית זכתה בחוזה בהיקף 450 מיליון אירו לספק אוקראינה מכ״מי Giraffe 1X לשיפור ההגנה האווירית בגובה נמוך.",
-      "הצי הרוסי מפעיל לראשונה את צוללת התקיפה הגרעינית מדגם Yasen-M הראשונה הנושאת טילי צירקון, ה-Perm, שנבנתה במספנות סבמאש.",
-      "פלנטיר מדווחת כי פולין תאמץ את מערכת הבינה המלאכותית Maven Smart System תחת השם סאטורן לתמיכה בהחלטות פיקוד צבאי מתקדמות."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "PL",
-     "countryHe": "פולין",
-     "type": "C4ISR / AI Command",
-     "typeHe": "פיקוד ושליטה / בינה מלאכותית",
-     "h": {
-      "en": "Poland to Implement Palantir Maven Smart System as Saturn",
-      "he": "פולין תטמיע את מערכת ה-Maven Smart System של פלנטיר תחת השם סאטורן"
-     },
-     "s": {
-      "en": "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
-      "he": "פולין חתמה על הסכם לרכישת מערכת ה-Maven Smart System של חברת פלנטיר טכנולוגיות, פלטפורמת בינה מלאכותית שתפעל תחת הכינוי סאטורן כדי להאיץ את תהליכי קבלת ההחלטות הצבאיות."
-     },
-     "what": {
-      "en": "Under the newly finalized agreement, the Polish military will integrate Palantir's AI-driven Maven Smart System—locally named Saturn—to process multi-domain sensor data, optimize operational workflows, and support rapid command decisions across armed forces units.",
-      "he": "במסגרת ההסכם שנחתם לאחרונה, צבא פולין ישלב את מערכת ה-Maven Smart System מבוססות ה-AI של פלנטיר — המכונה מקומית סאטורן — כדי לעבד נתוני חיישנים רב-ממדיים, לייעל תהליכי עבודה מבצעיים ולתמוך בהחלטות פיקוד מהירות בכל יחידות הכוחות המזוינים."
-     },
-     "figs": {
-      "seller": "Palantir Technologies",
-      "buyer": "Poland",
-      "item": "Maven Smart System (Saturn)",
-      "val": "Undisclosed",
-      "deal_date": "2026-11-29",
-      "rep_date": "2026-11-29",
-      "en": "seller: Palantir Technologies · buyer: Poland · item: Maven Smart System (Saturn) · val: Undisclosed · deal_date: 2026-11-29 · rep_date: 2026-11-29",
-      "he": "יצרן/ספק: Palantir Technologies · רוכש/מפעיל: Poland · מערכת/פרויקט: Maven Smart System (Saturn) · היקף: Undisclosed · תאריך: 2026-11-29 · דיווח: 2026-11-29"
-     },
-     "why": {
-      "en": "Expands NATO eastern flank defense capabilities with advanced AI data fusion and automated battlefield picture compilation.",
-      "he": "מרחיב את יכולות ההגנה של האגף המזרחי של נאט״ו בעזרת איחוד נתוני AI מתקדם והרכבת תמונת שְׂדֵה קרב אוטומטית."
-     },
-     "israel": {
-      "en": "Reflects the accelerating adoption of defense AI software platforms for command and intelligence fusion in allied military structures.",
-      "he": "משקף את האימוץ המואץ של פלטפורמות תוכנת בינה מלאכותית ביטחונית לפיקוד ומיזוג מודיעין במבנים צבאיים של בעלות ברית."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/palantir-says-poland-will-use-maven-smart-system-to-support-military-decisions/"
-      },
-      {
-       "t": "Defense News",
-       "u": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/"
-      }
-     ],
-     "geo": {
-      "lat": 52.23,
-      "lng": 21.01,
-      "label_en": "Warsaw, Poland",
-      "label_he": "וורשה, פולין"
-     },
-     "systems": [
-      {
-       "name_en": "Maven Smart System (Saturn)",
-       "name_en_he": "Maven Smart System (סאטורן)",
-       "manufacturer": "Palantir Technologies",
-       "country": "USA",
-       "category_en": "AI-Powered Military Decision Support Software",
-       "category_he": "תוכנת תמיכה בהחלטות צבאיות מבוססת בינה מלאכותית",
-       "specs_en": "AI data fusion, sensor integration, automated target recognition, and operational decision support.",
-       "specs_en_he": "מיזוג נתוני AI, אינטגרציית חיישנים, זיהוי מטרות אוטומטי ותמיכה בהחלטות מבצעיות."
-      }
-     ],
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: Palantir Technologies",
-     "photo_credit_he": "תמונה: פלנטיר טכנולוגיות",
-     "photo_caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
-     "photo_caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 3,
-     "merged_from": [
-      "2026-11-30-2000",
-      "2026-12-01-1130"
-     ],
-     "_all_countries": [
-      "pl"
-     ],
-     "_merged_facts": [
-      "Poland has signed an agreement to acquire Palantir Technologies' Maven Smart System, an artificial intelligence platform that will operate under the designation Saturn to accelerate military decision-making.",
-      "Poland has signed a major contract with Palantir Technologies to acquire the Maven Smart System software, enhancing military intelligence processing and operational decision-making with advanced artificial intelligence.",
-      "The Polish military formalized its acquisition of Palantir's Maven Smart System, designed to ingest vast multi-source intelligence feeds and accelerate target identification and tactical analysis through machine learning algorithms."
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Poland Adopts Palantir’s Maven Smart System to Power Military AI Decision-Making",
-        "he": "פולין מאמצת את מערכת Maven של פלנטיר להעצמת קבלת החלטות צבאיות מבוססות בינה מלאכותית"
-       },
-       "t": "Defense News",
-       "edition": "2026-11-30-2000"
-      },
-      {
-       "h": {
-        "en": "Poland Adopts Palantir Maven Smart System to Power Military AI Decision-Making",
-        "he": "פולין מאמצת את מערכת Maven Smart System של פלנטיר להעצמת קבלת החלטות צבאית מבוססת בינה מלאכותית"
-       },
-       "t": "Defense News",
-       "edition": "2026-12-01-1130"
-      }
-     ]
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 4 full items, 2 briefly noted items.",
-     "Country focus observed across Poland, Ukraine, France, Slovakia, Russia, China."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 פריטים בקצרה.",
-     "מיקוד מדינות יושם לגבי פולין, אוקראינה, צרפת, סלובקיה, רוסיה וסין."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Follow-up on Saab Giraffe 1X radar integration timelines for Ukrainian air defense brigades.",
-     "Monitoring Russian naval movements and intelligence recovery operations in the Mediterranean following the Benghazi incident.",
-     "Developments regarding Poland's operational rollout of the Palantir Maven Smart System (Saturn).",
-     "Further imagery analysis of China's high-speed armed compound helicopter UAV prototype."
-    ],
-    "he": [
-     "מעקב אחר לוחות הזמנים לאינטגרציית מכ״מי Saab Giraffe 1X בחטיבות ההגנה האווירית באוקראינה.",
-     "מעקב אחר תנועות הצי הרוסי ומבצעי חילוץ מודיעיני בים התיכון בעקבות תקרית בנגאזי.",
-     "התפתחויות בנוגע לפריסה המבצעית של פולין למערכת המידע Maven Smart System (סאטורן) של פלנטיר.",
-     "ניתוח תמונות נוסף של אב-טיפוס כטב״ם המסוק המורכב המהיר של סין."
-    ]
-   },
-   "edition_key": "2026-11-29-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "A1": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/05/DB_image_613.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Saab Giraffe 1X radar system deployed for tactical air defense operations.",
-     "caption_he": "מערכת המכ״ם סאאב ג'ירף 1X הפרוסה לפעולות הגנה אווירית טקטיות.",
-     "credit_en": "Photo: Saab",
-     "credit_he": "תמונה: סאאב",
-     "local_src": "img/2026-11-29-1700/A1.jpg"
-    },
-    "A2": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_197.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Slovakia's SAM120 automated mortar system configured on a tactical truck chassis.",
-     "caption_he": "מערכת המרגמה האוטומטית SAM120 של סלובקיה מותקנת על תובת משאית טקטית.",
-     "credit_en": "Photo: ZŤS Špeciál",
-     "credit_he": "תמונה: ZŤS Špeciál",
-     "local_src": "img/2026-11-29-1700/A2.jpg"
-    },
-    "B1": {
-     "url": "https://pbs.twimg.com/media/HYSpGp8WkAAJBBw.jpg",
-     "outlet": "X / RupprechtDeino",
-     "caption_en": "New compound helicopter UAV prototype spotted during transit in China.",
-     "caption_he": "אב-טיפוס חדש של כטב״ם מסוק מורכב נצפה במהלך שינוע בסין.",
-     "credit_en": "Photo: via X / RupprechtDeino",
-     "credit_he": "תמונה: דרך X / RupprechtDeino",
-     "local_src": "img/2026-11-29-1700/B1.jpg"
-    },
-    "C1": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/Perm-commisioning.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Russian Navy Yasen-M class nuclear submarine Perm.",
-     "caption_he": "צוללת הגרעין הרוסית מדגם Yasen-M פרום.",
-     "credit_en": "Photo: Sevmash",
-     "credit_he": "תמונה: סבמאש",
-     "local_src": "img/2026-11-29-1700/C1.jpg"
-    },
-    "D1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Palantir-says-Poland-will-use-Maven-Smart-System-to-support-military-decisions.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Palantir Maven Smart System interface for multi-domain command and control.",
-     "caption_he": "ממשק מערכת פלנטיר Maven Smart System לפיקוד ושלט רב-ממדי.",
-     "credit_en": "Photo: Palantir Technologies",
-     "credit_he": "תמונה: פלנטיר טכנולוגיות",
-     "local_src": "img/2026-11-29-1700/D1.jpg"
-    },
-    "A3": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Harmattan-AI-delivers-Gobi-counter-drone-system-to-French-armed-forces-less-than-two-months-after-first-order.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Gobi counter-drone system deployed for French forces.",
-     "caption_he": "מערכת נגד-הכטב״ם גובי פרוסה עבור הכוחות הצרפתיים.",
-     "credit_en": "Photo: Harmattan AI",
-     "credit_he": "תמונה: הארמאטן AI",
-     "local_src": "img/2026-11-29-1700/A3.jpg"
-    },
-    "D2": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/RFS-Admiral-Golovko.jpg",
-     "outlet": "Naval News",
-     "caption_en": "Russian naval convoy operations in the Mediterranean Sea.",
-     "caption_he": "פעילות שיירה ימית רוסית בים התיכון.",
-     "credit_en": "Photo: H.I. Sutton / Naval News",
-     "credit_he": "תמונה: H.I. Sutton / Naval News",
-     "local_src": "img/2026-11-29-1700/D2.jpg"
     }
    }
   },
