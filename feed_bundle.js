@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-0700",
+ "updated_at": "2026-12-04-0800",
  "dates": [
+  "2026-12-04-0800",
   "2026-12-04-0700",
   "2026-12-04-0600",
   "2026-12-04-0400",
@@ -7768,6 +7769,171 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-0800": {
+   "date": "2026-12-04",
+   "slot": "0800",
+   "wstart": "2026-12-04T05:03:00Z",
+   "wend": "2026-12-04T06:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany to supply Ukraine with IRIS-T missiles from Bundeswehr stocks.",
+      "Desan selected to build Multi-Purpose Command Platform for Royal Malaysian Navy.",
+      "NATO confirms US is not blocking Patriot missile deliveries to Ukraine."
+     ],
+     "he": [
+      "גרמניה תספק לאוקראינה טילי IRIS-T ממלאי הבונדסוור.",
+      "חברת Desan נבחרה לבנות פלטפורמת פיקוד רב-תכליתית עבור הצי המלזי.",
+      "נאט״ו מאשרת כי ארה״ב אינה חוסמת משלוחי טילי פטריוט לאוקראינה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MY",
+     "countryHe": "מלזיה",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
+      "he": "חברת Desan תבנה פלטפורמת פיקוד רב-תכליתית עבור הצי המלזי"
+     },
+     "s": {
+      "en": "Turkish shipbuilder Desan has been selected to construct a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The vessel will enhance the navy's command and control capabilities in regional waters.",
+      "he": "מספנת Desan הטורקית נבחרה לבנות פלטפורמת פיקוד רב-תכליתית (MPCP) באורך 94.5 מטרים עבור הצי המלזי. כלי השיט ישפר את יכולות הפיקוד והשליטה של הצי במים האזוריים."
+     },
+     "what": {
+      "en": "The contract involves the design and construction of a specialized command vessel tailored for the Royal Malaysian Navy's operational requirements. This project marks a significant expansion of Turkish-Malaysian defense industrial cooperation.",
+      "he": "החוזה כולל תכנון ובנייה של כלי שיט פיקודי ייעודי המותאם לדרישות המבצעיות של הצי המלזי. פרויקט זה מסמן הרחבה משמעותית של שיתוף הפעולה הביטחוני-תעשייתי בין טורקיה למלזיה."
+     },
+     "figs": {
+      "seller": "Desan (Turkey)",
+      "buyer": "Royal Malaysian Navy",
+      "item": "Multi-Purpose Command Platform",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Desan (Turkey) · buyer: Royal Malaysian Navy · item: Multi-Purpose Command Platform · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Desan (Turkey) · רוכש/מפעיל: Royal Malaysian Navy · מערכת/פרויקט: Multi-Purpose Command Platform · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The MPCP will provide the Malaysian Navy with increased flexibility for multi-domain operations and regional maritime security.",
+      "he": "ה-MPCP תעניק לצי המלזי גמישות מוגברת עבור פעולות רב-זירתיות וביטחון ימי אזורי."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/"
+      }
+     ],
+     "geo": {
+      "lat": 3.13,
+      "lng": 101.68,
+      "label_en": "Kuala Lumpur, Malaysia",
+      "label_he": "קואלה לומפור, מלזיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-0800__d1",
+       "name_en": "Multi-Purpose Command Platform",
+       "name_he": "Multi-Purpose Command Platform (פלטפורמה ימית)",
+       "manufacturer": "Desan (Turkey)",
+       "country": "MY",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Desan (Turkey) · buyer: Royal Malaysian Navy · item: Multi-Purpose Command Platform · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "יצרן/ספק: Desan (Turkey) · רוכש/מפעיל: Royal Malaysian Navy · מערכת/פרויקט: Multi-Purpose Command Platform · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/10/mpms2.jpeg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "MPCP design concept.",
+     "photo_caption_he": "קונספט עיצובי של ה-MPCP.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor German defense industrial output for Ukraine.",
+     "Track Malaysian naval modernization progress.",
+     "Observe US-Ukraine Patriot supply chain status.",
+     "Monitor Russian drone activity near Kyiv."
+    ],
+    "he": [
+     "מעקב אחר התפוקה התעשייתית הביטחונית של גרמניה עבור אוקראינה.",
+     "מעקב אחר התקדמות המודרניזציה של הצי המלזי.",
+     "מעקב אחר סטטוס שרשרת האספקה של טילי פטריוט מארה״ב לאוקראינה.",
+     "מעקב אחר פעילות כטב״מים רוסיים ליד קייב."
+    ]
+   },
+   "edition_key": "2026-12-04-0800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2022_05/thumb_files/630_360_1652497211-570.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "IRIS-T system deployment.",
+     "caption_he": "פריסת מערכת IRIS-T.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRIS-T SLM air defense missile system",
+     "context_reason": "The image clearly depicts the IRIS-T SLM air defense system, which is the exact subject of the news article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-0800/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/10/mpms2.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "MPCP design concept.",
+     "caption_he": "קונספט עיצובי של ה-MPCP.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Malaysian Maritime Enforcement Agency vessel",
+     "context_reason": "The image shows a naval vessel built for a Malaysian maritime agency, which is contextually relevant to the report on a Turkish shipbuilder constructing a platform for the Royal Malaysian Navy.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-04-0800/D1.jpg"
+    }
+   }
+  },
   "2026-12-04-0700": {
    "date": "2026-12-04",
    "slot": "0700",
@@ -11250,7 +11416,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "UPDATE"
      ],
@@ -11290,6 +11456,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191565-germany-to-supply-ukraine-with-batch-of-irist-missiles.html"
+      },
+      {
        "t": "Rotorfocus",
        "u": "https://x.com/Rotorfocus/status/2128559748287221997"
       }
@@ -11317,7 +11487,21 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "UPDATE — Verified via cited open source(s).",
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "Rotorfocus"
+     "photo_outlet": "Rotorfocus",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-0800"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Germany to Supply Ukraine with Batch of IRIS-T Missiles",
+        "he": "גרמניה תספק לאוקראינה סבב נוסף של טילי IRIS-T"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-04-0800"
+      }
+     ]
     },
     {
      "id": "A2",
