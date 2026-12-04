@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-0200",
+ "updated_at": "2026-12-04-0400",
  "dates": [
+  "2026-12-04-0400",
   "2026-12-04-0200",
   "2026-12-04-0100",
   "2026-12-04-0000",
@@ -7765,6 +7766,476 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-0400": {
+   "date": "2026-12-04",
+   "slot": "0400",
+   "wstart": "2026-12-04T01:03:00Z",
+   "wend": "2026-12-04T02:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems unveiled new hard-kill effectors and specialized anti-drone ammunition during live-fire demonstrations in southern Israel.",
+      "Lockheed Martin announced a tripling of PAC-3 MSE interceptor production capacity with plans for the first flight of the PAC-3 ACE variant in 2027.",
+      "ELT Group's ADRIAN counter-UAS suite was selected for Italy's FREMM EVO frigates, establishing Europe's first integrated shipboard anti-drone system."
+     ],
+     "he": [
+      "אלביט מערכות חשפה והדגימה אמצעי יירוט פיזיים (Hard-kill) ותחמושת ייעודית נגד כטב״מים בניסויים באש חיה בדרום ישראל.",
+      "לוקהיד מרטין הודיעה על שילוש קיבולת הייצור של מיירטי PAC-3 MSE ותכנון טיסת בכורה לגרסת PAC-3 ACE בשנת 2027.",
+      "מערכת ADRIAN של קבוצת ELT נבחרה עבור פריגטות FREMM EVO של הצי האיטלקי, ובכך הקימה את מערכת ההגנה הימית הראשונה באירופה נגד כטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מפני טילים",
+     "h": {
+      "en": "Lockheed Martin Triples PAC-3 MSE Production Capacity, Targets PAC-3 ACE First Flight in 2027",
+      "he": "לוקהיד מרטין משלשת את קיבולת הייצור של PAC-3 MSE ומתכננת ניסוי טיסה ל-PAC-3 ACE ב-2027"
+     },
+     "s": {
+      "en": "Lockheed Martin announced investments to triple its PAC-3 Missile Segment Enhancement (MSE) interceptor manufacturing output to meet surging global air defense demand. The company also confirmed plans for the maiden flight of its cost-reduced PAC-3 ACE interceptor variant in 2027.",
+      "he": "לוקהיד מרטין הודיעה על השקעות לשילוש קצב ייצור מיירטי PAC-3 MSE כדי לענות על הביקוש העולמי הגובר. כמו כן אישרה החברה כי טיסת הבכורה של גרסת PAC-3 ACE המוזלת מתוכננת לשנת 2027."
+     },
+     "what": {
+      "en": "Lockheed Martin is expanding facilities, supplier networks, and production lines to triple its annual output of PAC-3 MSE hit-to-kill interceptors. Additionally, development of the PAC-3 Advanced Cost-Effectiveness (ACE) variant is proceeding toward its first flight test in 2027, aiming to significantly reduce per-unit procurement costs while preserving missile intercept performance.",
+      "he": "חברת לוקהיד מרטין מרחיבה מפעלים, שרשראות אספקה וקווי ייצור כדי לשלש את תפוקת הייצור השנתית של מיירטי PAC-3 MSE הפועלים בשיטת פגיעה קינטית (Hit-to-Kill). במקביל, פיתוח גרסת PAC-3 ACE המוזלת מתקדם לקראת טיסת בכורה ב-2027 במטרה להפחית משמעותית את עלות המיירט ללא פגיעה בביצועי היירוט."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "US Military & International Allies",
+      "item": "PAC-3 MSE & PAC-3 ACE Interceptors",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Lockheed Martin · buyer: US Military & International Allies · item: PAC-3 MSE & PAC-3 ACE Interceptors · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: US Military & International Allies · מערכת/פרויקט: PAC-3 MSE & PAC-3 ACE Interceptors · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The prolonged conflicts in Eastern Europe and the Middle East have drained global air defense stockpiles. Tripling PAC-3 MSE production and introducing a lower-cost ACE variant provides NATO and allied armed forces with critical interceptor inventory capacity to counter ballistic and cruise missile threats.",
+      "he": "העימותים המתמשכים במזרח אירופה ובמזרח התיכון דילדלו את מלאי הטילים המיירטים בעולם. שילוש קיבולת הייצור של ה-PAC-3 MSE והכנסת גרסת ACE מוזלת יעניקו לנאט״ו ולבעלות בריתה את הקיבולת הנדרשת להתמודדות עם איומי טילים בליסטיים וטילי שיוט."
+     },
+     "israel": {
+      "en": "Israel relies on multi-tiered integrated missile defense networks that operate alongside US-made Patriot and PAC-3 capabilities, making US interceptor stockpile replenishment vital for regional deterrence.",
+      "he": "מערך ההגנה האווירית הרב-שכבתית של ישראל פועל בסינרגיה עם מערכות פטריוט ו-PAC-3 אמריקאיות, ולכן הרחבת ייצור המיירטים בארה״ב חיונית לשמירה על מלאים ואמצעי הרתעה באזור."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-it-is-tripling-pac-3-mse-production-capacity-and-plans-first-pac-3-ace-flight-in-2027/"
+      }
+     ],
+     "geo": {
+      "lat": 32.7767,
+      "lng": -96.797,
+      "label_en": "Dallas, Texas, USA",
+      "label_he": "דאלאס, טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "PAC-3 MSE / PAC-3 ACE",
+       "name_he": "PAC-3 MSE / PAC-3 ACE",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Surface-to-Air Anti-Ballistic Interceptor",
+       "category_he": "טיל קרקע-אוויר מיירט טילים בליסטיים",
+       "specs_en": "Hit-to-kill kinetic interceptor; dual-pulse solid rocket motor; ka-band active radar seeker.",
+       "specs_he": "מיירט קינטי (Hit-to-kill); מנוע רקטי דו-פעימתי; ראש ביות מכ״ם אקטיבי בתחום Ka."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/Lockheed-Martin-expands-PAC-3-MSE-production-in-Poland-to-strengthen-NATO-supply-chains-and-accelerate-interceptor-output.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "photo_caption_en": "Lockheed Martin PAC-3 MSE missile launch during defense test.",
+     "photo_caption_he": "שיגור טיל PAC-3 MSE של לוקהיד מרטין במהלך ניסוי מבצעי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "כלי טיס בלתי מאוישים",
+     "h": {
+      "en": "USAF General Warns Pilots Face Cognitive Overload When Controlling Future CCA Drones",
+      "he": "גנרל בחיל האוויר האמריקאי מזהיר: טייסים עלולים לסבול מעומס קוגניטיבי בהפעלת כטב״מי ליווי קרבי (CCA)"
+     },
+     "s": {
+      "en": "Senior US Air Force commanders cautioned that fighter pilots operating alongside uncrewed Collaborative Combat Aircraft (CCA) risk being overwhelmed by massive tactical data streams. Military planners are prioritizing AI-driven automated flight and sensor filtering to streamline the pilot-drone interface.",
+      "he": "מפקדים בכירים בחיל האוויר האמריקאי הזהירו כי טייסי קרב המפעילים כלי טיס קרביים שיתופיים (CCA) בלתי מאוישים עומדים בפני סיכון של הצפת מידע קוגניטיבית. מתכננים צבאיים מתעדפים אוטומציה מבוססת בינה מלאכותית כדי להפחית את עומס העבודה בתא הטייס."
+     },
+     "what": {
+      "en": "During air combat doctrine discussions, USAF leadership underscored that requiring crewed fighter pilots to manage multiple Collaborative Combat Aircraft (CCA) wingmen simultaneously creates severe cognitive strain. To prevent pilots from 'drowning in data,' the service is mandating high autonomy levels for CCAs, enabling them to handle target identification, threat prioritization, and flight path execution independently.",
+      "he": "במהלך דיונים על תפיסת ההפעלה של קרב אווירי, הדגיש פיקוד חיל האוויר האמריקאי כי דרישה מטייסי קרב לנהל מספר כטב״מי ליווי קרבי (CCA) במקביל יוצרת עומס קוגניטיבי כבד. כדי למנוע טביעה במידע, החיל מחייב רמת אוטונומיה גבוהה עבור כטב״מי ה-CCA, שתאפשר להם לבצע זיהוי מטרות, תיעדוף איומים ותכנון מסלול באופן עצמאי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "US Air Force",
+      "item": "Collaborative Combat Aircraft (CCA) Interface Architecture",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "buyer: US Air Force · item: Collaborative Combat Aircraft (CCA) Interface Architecture · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "רוכש/מפעיל: US Air Force · מערכת/פרויקט: Collaborative Combat Aircraft (CCA) Interface Architecture · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Crewed-uncrewed teaming (MUM-T) is the foundation of sixth-generation air supremacy. If human pilots are distracted by controlling autonomous drones, overall tactical effectiveness degrades. Resolving human-machine interface bottlenecks through AI autonomy is essential before deploying CCAs at scale in high-threat environments.",
+      "he": "צוותיות מאוישת-בלתי מאוישת (MUM-T) מהווה את היסוד לשליטה אווירית בדור השישי. אם טייסים אנושיים יוטרדו מתפעול יומיומי של כטב״מים, האפקטיביות המבצעית תפגע. פתרון צוואר הבקבוק בממשק אדם-מכונה באמצעות בינה מלאכותית חיוני לפריסת כטב״מי ליווי קרבי בהיקף נרחב."
+     },
+     "israel": {
+      "en": "The Israeli Air Force is closely evaluating MUM-T concepts and autonomous wingman architectures for integration with F-35I Adir fighters, making USAF human-factors research highly relevant to IAF future force construction.",
+      "he": "חיל האוויר הישראלי בוחן מקרוב תפיסות צוותיות מאוישת-בלתי מאוישת (MUM-T) וכטב״מי ליווי עבור מטוסי ה-F-35I אדיר, ולכן ממצאי חיל האוויר האמריקאי בנושא עומס קוגניטיבי רלוונטיים מאוד לבניין הכוח העתידי של צה״ל."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general"
+      }
+     ],
+     "geo": {
+      "lat": 38.871,
+      "lng": -77.056,
+      "label_en": "Pentagon, Arlington, Virginia, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "כלי טיס קרבי שיתופי (CCA)",
+       "manufacturer": "Anduril / General Atomics",
+       "country": "USA",
+       "category_en": "Autonomous Collaborative Combat Unmanned Aircraft",
+       "category_he": "כטב״ם ליווי קרבי אוטונומי שיתופי",
+       "specs_en": "AI-driven autonomy; modular payload bay; networked MUM-T data links.",
+       "specs_he": "אוטונומיה מבוססת בינה מלאכותית; תא מטעוד מודולרי; ערוצי נתונים מקושרים לצוותיות מאוישת-בלתי מאוישת."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/crewed-uncrewed-teaming-workload-concerns-cca-drones-usaf.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: USAF via The War Zone",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "photo_caption_en": "Concept illustration of crewed fighter collaborating with uncrewed CCA drones.",
+     "photo_caption_he": "איור קונספט של מטוס קרב מאויש הפועל בשיתוף פעולה עם כטב״מי ליווי קרבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "איחוד אירופי",
+     "type": "C4ISR",
+     "typeHe": "שליטה ובקרה, תקשוב ומודיעין",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: EU Advances Battlefield Sensor Integration Project Following Eight-Nation Test",
+      "he": "בקצרה: פרויקט האיחוד האירופי לחיבור חיישני שדה קרב מתקדם לאחר ניסוי חי של שמונה מדינות"
+     },
+     "s": {
+      "en": "An eight-nation European consortium led by Thales successfully conducted live tests to interconnect tactical battlefield sensors, enhancing joint situational awareness across European armed forces.",
+      "he": "קונסורציום אירופי של שמונה מדינות בהובלת חברת תאלס השלים בהצלחה ניסויים חיים לקישור חיישנים טקטיים בשדה הקרב, לשיפור תמונת המצב המשותפת של כוחות אירופה."
+     },
+     "what": {
+      "en": "The Thales-led European defense initiative completed an eight-nation live trial connecting airborne and ground battlefield sensors into a unified operational data network. The project aims to harmonize sensor data streams between NATO Eastern Flank defense structures and EU tactical units.",
+      "he": "יוזמת ההגנה האירופית בהובלת תאלס השלימה ניסוי חי בשיתוף שמונה מדינות לחיבור חיישנים אוויריים וקרקעיים לרשת נתונים מבצעית אחודה. הפרויקט נועד לתאם זרמי נתונים בין מערכי ההגנה באגף המזרחי של נאט״ו ליחידות הטקטיות של האיחוד האירופי."
+     },
+     "figs": {
+      "seller": "Thales & 8-Nation Consortium",
+      "buyer": "EU Defense Members",
+      "item": "Tactical Sensor Network Interoperability Platform",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Thales & 8-Nation Consortium · buyer: EU Defense Members · item: Tactical Sensor Network Interoperability Platform · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Thales & 8-Nation Consortium · רוכש/מפעיל: EU Defense Members · מערכת/פרויקט: Tactical Sensor Network Interoperability Platform · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Interoperability between heterogeneous national tactical networks is crucial for multi-domain operations against near-peer adversaries in Europe.",
+      "he": "יכולת עבודה משותפת בין רשתות טקטיות לאומיות שונות חיונית לביצוע מבצעים רב-זרועיים נגד יריבים שווי-כוח באירופה."
+     },
+     "israel": {
+      "en": "Israeli defense electronics exporters regularly supply sensor fusion and C4I systems to European militaries participating in such interoperability frameworks.",
+      "he": "יצואניות האלקטרוניקה הביטחונית מישראל מספקות באופן סדיר מערכות היתוך מידע ותקשוב לצבאות באירופה המשתתפים ביוזמות תאימות אלו."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/"
+      }
+     ],
+     "geo": {
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "EU Integrated Sensor Network",
+       "name_he": "רשת חיישנים משולבת של האיחוד האירופי",
+       "manufacturer": "Thales / Consortium",
+       "country": "EU",
+       "category_en": "Multi-Domain Tactical C4ISR Network",
+       "category_he": "רשת תקשוב ומודיעין טקטית רב-זרועית",
+       "specs_en": "Low-latency tactical data sharing; encrypted multi-domain sensor fusion.",
+       "specs_he": "שיתוף נתונים טקטי בשהוי נמוך; היתוך מידע מוצפן רב-זרועי."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2306536178.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News via Getty Images",
+     "photo_credit_he": "תמונה: Defense News דרך גטי אימג׳ס",
+     "photo_caption_en": "Tactical battlefield sensor array during European multi-domain test.",
+     "photo_caption_he": "מערך חיישנים טקטי במהלך ניסוי אירופי רב-זרועי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "L3Harris and US Navy Expand Manufacturing Contract for Tomahawk Cruise Missile Warheads",
+      "he": "L3Harris והצי האמריקאי מרחיבים את הסכם הייצור של ראשי קרב לטילי שיוט מסוג טומהוק"
+     },
+     "s": {
+      "en": "L3Harris Technologies secured an expanded agreement with the US Navy to boost production of unitary warheads for Raytheon's Tomahawk cruise missiles. The deal accelerates warhead delivery schedules to replenish critical standoff strike munitions stockpiles.",
+      "he": "חברת L3Harris חתמה על הסכם מורחב עם הצי האמריקאי להגדלת ייצור ראשי קרב יחידניים עבור טילי השיוט טומהוק של ריית'און. ההסכם מאיץ את לוחות הזמנים לאספקת ראשי קרב לחידוש מלאי טילי התקיפה מנגד."
+     },
+     "what": {
+      "en": "L3Harris Technologies announced the expansion of its manufacturing contract with the US Navy to produce unitary energetic warheads for the Tomahawk Land Attack Missile (TLAM) program. The agreement builds upon existing missile rocket motor and warhead support deals, ensuring long-term industrial throughput for Block IV and Block V Tomahawk strike weapons.",
+      "he": "חברת L3Harris Technologies הודיעה על הרחבת חוזה הייצור שלה עם הצי האמריקאי לייצור ראשי קרב יחידניים עבור תוכנית טילי השיוט טומהוק (TLAM). ההסכם מתבסס על חוזים קיימים לאספקת מנועים רקטיים וראשי קרב, ומבטיח רציפות ייצור תעשייתית לטילי טומהוק מבלוק IV ו-Block V."
+     },
+     "figs": {
+      "seller": "L3Harris Technologies",
+      "buyer": "US Navy",
+      "item": "Tomahawk Cruise Missile Unitary Warheads",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: L3Harris Technologies · buyer: US Navy · item: Tomahawk Cruise Missile Unitary Warheads · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: L3Harris Technologies · רוכש/מפעיל: US Navy · מערכת/פרויקט: Tomahawk Cruise Missile Unitary Warheads · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Long-range precision strike capacity is vital for Indo-Pacific operational scenarios and ongoing Red Sea maritime security missions. Expanding Tomahawk warhead production lines addresses industrial bottlenecks and ensures deep-strike readiness across surface ships and attack submarines.",
+      "he": "יכולת תקיפה מדויקת לטווחים ארוכים חיונית לתרחישים מבצעיים באזור הפיליפינים והאוקיינוס השקט וכן למבצעים בים האדום. הרחבת קווי הייצור של ראשי הקרב לטומהוק פותרת צווארי בקבוק תעשייתיים ומבטיחה מוכנות תקיפה עמוקה מספינות וצוללות."
+     },
+     "israel": {
+      "en": "While Israel relies on indigenous long-range strike systems, US defense industrial capacity expansions for precision-guided weapons directly impact overall allied readiness and defense aid supply chain stability.",
+      "he": "אף שישראל מתבססת על מערכות תקיפה ארוכות טווח מפיתוח מקומי, הרחבת הקיבולת של התעשייה הביטחונית האמריקאית בחימוש מדויק משפיעה ישירות על יציבות שרשרת האספקה של סיוע ביטחוני לבעלות ברית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/l3harris-and-u-s-navy-expand-manufacturing-deal-to-cover-tomahawk-cruise-missile-warheads/"
+      }
+     ],
+     "geo": {
+      "lat": 28.0836,
+      "lng": -80.6081,
+      "label_en": "Melbourne, Florida, USA",
+      "label_he": "מלבורן, פלורידה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Tomahawk Block V (TLAM)",
+       "name_he": "טומהוק בלוק V",
+       "manufacturer": "Raytheon / L3Harris",
+       "country": "USA",
+       "category_en": "Long-Range Land Attack Cruise Missile",
+       "category_he": "טיל שיוט ארוך טווח לתקיפת מטרות קרקע",
+       "specs_en": "Range >1,600 km; multi-mode seeker; 1,000 lb class blast-fragmentation unitary warhead.",
+       "specs_he": "טווח מעל 1,600 ק״מ; ראש ביות רב-מצבי; ראש קרב יחידני במשקל כ-450 ק״ג."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/Raytheon-wins-22.9-billion-Tomahawk-contract-as-RTX-plans-to-raise-annual-missile-production-above-1000-units.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: US Navy via Defence Industry Europe",
+     "photo_credit_he": "תמונה: הצי האמריקאי דרך Defence Industry Europe",
+     "photo_caption_en": "US Navy guided-missile destroyer launches a Tomahawk cruise missile.",
+     "photo_caption_he": "משחתת טילים מונחים של הצי האמריקאי משגרת טיל שיוט טומהוק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted item.",
+     "Israeli industry prioritized first: Elbit Systems counter-UAS live demonstration listed at A1.",
+     "Deduplication strict check applied: skipped previously covered stories including JASSM ACE, Arrow 4 test, Kraken USV, and USS John F. Kennedy power test."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, פריט אחד בקצרה.",
+     "תעשייה ישראלית בראש: הדגמת חליפת נגד-כטב״מים של אלביט מערכות דורגה ראשונה ב-A1.",
+     "סינון בדיקות כפילות הוחל: הושמטו ידיעות שכבר כוסו כגון JASSM ACE, ניסוי חץ 4, Kraken USV וניסוי החשמל ב-USS John F. Kennedy."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Elbit Systems rollout of SkyBurst counter-UAS ammunition to operational IDF combat units.",
+     "Lockheed Martin milestone progress toward the 2027 flight test of the PAC-3 ACE interceptor.",
+     "Italian Navy FREMM EVO integration milestones for ELT Group's ADRIAN anti-drone suite.",
+     "USAF autonomy developments to alleviate cognitive data overload in CCA pilot interfaces."
+    ],
+    "he": [
+     "קליטת תחמושת SkyBurst נגד כטב״מים של אלביט מערכות ביחידות הלוחמות של צה״ל.",
+     "התקדמות לוקהיד מרטין לקראת ניסוי הטיסה של מיירט PAC-3 ACE בשנת 2027.",
+     "אבני דרך בשילוב מערכת ADRIAN של ELT בפריגטות ה-FREMM EVO של הצי האיטלקי.",
+     "פיתוחי אוטונומיה של חיל האוויר האמריקאי להפחתת עומס המידע בקוקפיט כטב״מי ה-CCA."
+    ]
+   },
+   "edition_key": "2026-12-04-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/SkyBurst_02-300x161.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Elbit Systems demonstrates SkyBurst counter-UAS effector during live-fire testing in Israel.",
+     "caption_he": "אלביט מערכות מדגימה יירוט כטב״ם באמצעות תחמושת SkyBurst במהלך ניסוי באש חיה בישראל.",
+     "credit_en": "Photo: Elbit Systems via EDR Magazine",
+     "credit_he": "תמונה: אלביט מערכות דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Cross-section diagram of SkyBurst air-burst ammunition",
+     "context_reason": "The image provides a technical cutaway view of the specific SkyBurst ammunition mentioned in the article, illustrating its internal components like the fuze and proximity sensor.",
+     "dimensions": "300x161",
+     "local_src": "img/2026-12-04-0400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/Lockheed-Martin-expands-PAC-3-MSE-production-in-Poland-to-strengthen-NATO-supply-chains-and-accelerate-interceptor-output.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Lockheed Martin PAC-3 MSE missile launch during defense test.",
+     "caption_he": "שיגור טיל PAC-3 MSE של לוקהיד מרטין במהלך ניסוי מבצעי.",
+     "credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Missile in flight",
+     "context_reason": "The image depicts a missile in flight, which is directly relevant to the subject of PAC-3 interceptor production and testing discussed in the article.",
+     "dimensions": "900x580",
+     "local_src": "img/2026-12-04-0400/A2.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/crewed-uncrewed-teaming-workload-concerns-cca-drones-usaf.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Concept illustration of crewed fighter collaborating with uncrewed CCA drones.",
+     "caption_he": "איור קונספט של מטוס קרב מאויש הפועל בשיתוף פעולה עם כטב״מי ליווי קרבי.",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35 fighter jet flying in formation with a CCA drone concept",
+     "context_reason": "The image depicts a crewed fighter aircraft alongside an uncrewed CCA drone, which directly illustrates the core subject of the article regarding crewed-uncrewed teaming.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2306536178.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "Tactical battlefield sensor array during European multi-domain test.",
+     "caption_he": "מערך חיישנים טקטי במהלך ניסוי אירופי רב-זרועי.",
+     "credit_en": "Photo: Defense News via Getty Images",
+     "credit_he": "תמונה: Defense News דרך גטי אימג׳ס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "French soldiers deploying a tactical radar system during a field exercise",
+     "context_reason": "The image depicts soldiers setting up a tactical radar, which directly illustrates the 'battlefield sensor integration' and 'tactical sensor' themes of the article.",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-04-0400/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/Raytheon-wins-22.9-billion-Tomahawk-contract-as-RTX-plans-to-raise-annual-missile-production-above-1000-units.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "US Navy guided-missile destroyer launches a Tomahawk cruise missile.",
+     "caption_he": "משחתת טילים מונחים של הצי האמריקאי משגרת טיל שיוט טומהוק.",
+     "credit_en": "Photo: US Navy via Defence Industry Europe",
+     "credit_he": "תמונה: הצי האמריקאי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US Navy Arleigh Burke-class destroyer launching a Tomahawk cruise missile",
+     "context_reason": "The image depicts a US Navy destroyer launching a Tomahawk cruise missile, which is the exact weapon system discussed in the article.",
+     "dimensions": "900x506",
+     "local_src": "img/2026-12-04-0400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-02-15h10m52s744.png",
+     "outlet": "Naval News",
+     "caption_en": "ELT Group ADRIAN anti-drone suite layout for naval platforms.",
+     "caption_he": "מערך מערכת ADRIAN להגנה נגד כטב״מים מבית קבוצת ELT, המיועד להתקנה על פלטפורמות ימיות.",
+     "credit_en": "Photo: ELT Group via Naval News",
+     "credit_he": "תמונה: קבוצת ELT דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Digital rendering of a FREMM EVO frigate",
+     "context_reason": "The image displays a digital rendering of the FREMM EVO frigate, which is the specific naval platform mentioned in the article as the recipient of the ADRIAN C-UAS suite.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/OCEAN-2000-LAFKEN-Submarine-data.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Specifications and design model of Hanwha Ocean's OCEAN 2000 LAFKEN submarine.",
+     "caption_he": "מפרט ודגם תכנון של הצוללת OCEAN 2000 LAFKEN מבית האנווה אושן.",
+     "credit_en": "Photo: Hanwha Ocean via Naval News",
+     "credit_he": "תמונה: האנווה אושן דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "OCEAN 2000 LAFKEN submarine technical specification infographic",
+     "context_reason": "The image is an official promotional infographic for the specific submarine mentioned in the headline, providing relevant technical details and visual representation of the system.",
+     "dimensions": "1039x1513",
+     "local_src": "img/2026-12-04-0400/D2.jpg"
+    }
+   }
+  },
   "2026-12-04-0200": {
    "date": "2026-12-04",
    "slot": "0200",
@@ -17384,9 +17855,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0400"
      ],
      "also": [
       {
@@ -17396,6 +17868,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Italian Navy Selects ELT Group's ADRIAN C-UAS Suite for FREMM EVO Frigates",
+        "he": "הצי האיטלקי בחר במערכת ADRIAN של קבוצת ELT להגנה נגד כטב״מים בפריגטות FREMM EVO"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-04-0400"
       }
      ]
     },
@@ -20824,9 +21304,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-1300"
+      "2026-12-03-1300",
+      "2026-12-04-0400"
      ],
      "also": [
       {
@@ -20836,6 +21317,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-03-1300"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems Demonstrates Next-Generation Counter-UAS Effectors and SkyBurst Ammunition",
+        "he": "אלביט מערכות חשפה והדגימה אמצעי יירוט חדשים ותחמושת SkyBurst להגנה נגד כטב״מים"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-04-0400"
       }
      ]
     },
@@ -23118,10 +23607,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-0800",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0400"
      ],
      "also": [
       {
@@ -23131,6 +23621,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Hanwha Ocean Unveils OCEAN 2000 Submarine and FRIGATE 4000 at ExpoNaval 2026",
+        "he": "האנווה אושן חשפה את הצוללת OCEAN 2000 ואת הפריגטה FRIGATE 4000 בתערוכת ExpoNaval 2026."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-04-0400"
       }
      ]
     },
