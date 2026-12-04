@@ -7831,6 +7831,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/lockheed-martin-says-it-is-tripling-pac-3-mse-production-capacity-and-plans-first-pac-3-ace-flight-in-2027/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled"
       }
      ],
      "geo": {
@@ -7860,7 +7864,21 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-0500"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Lockheed Martin Unveils Ground-Launched JASSM ACE",
+        "he": "לוקהיד מרטין חושפת את ה-JASSM ACE לשיגור מהקרקע"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-0500"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -17761,9 +17779,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0500"
      ],
      "also": [
       {
@@ -21635,9 +21654,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-1400"
+      "2026-12-03-1400",
+      "2026-12-04-0500"
      ],
      "also": [
       {
