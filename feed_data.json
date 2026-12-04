@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-04-evening",
  "dates": [
+  "2026-12-04-2300",
   "2026-12-04-2100",
   "2026-12-04-evening",
   "2026-12-04-1900",
@@ -4847,6 +4848,367 @@
   }
  ],
  "digests": {
+  "2026-12-04-2300": {
+   "date": "2026-12-04",
+   "slot": "2300",
+   "wstart": "2026-12-04T20:03:00Z",
+   "wend": "2026-12-04T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "RTX unit Pratt & Whitney secured a USD 2.5 billion contract to sustain and support the global F135 engine fleet powering F-35 fighters.",
+      "Machina Labs unveiled plans for an AI-powered robotics mega-factory in Huntsville aimed at accelerating structural component manufacturing for JASSM cruise missiles.",
+      "South Korean intelligence reports North Korea's first nuclear-powered attack submarine has entered its final assembly stage."
+     ],
+     "he": [
+      "חטיבת פראט אנד וויטני של RTX זכתה בחוזה בהיקף 2.5 מיליארד דולר לתחזוקה ותמיכה גלובלית בצי מנועי ה-F135 המניעים את מטוסי ה-F-35.",
+      "חברת מאכינה לאבס חשפה תוכנית להקמת מפעל רובוטי מבוסס בינה מלאכותית באלבמה, במטרה להאיץ את ייצור הרכיבים המבניים עבור טיל השיוט JASSM.",
+      "גורמי מודיעין בדרום קוריאה מדווחים כי הצוללת התקיפה הגרעינית הראשונה של צפון קוריאה נכנסה לשלבי הרכבה סופיים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Engine Sustainment / Aircraft Fleet",
+     "typeHe": "תחזוקת מנועים / צי מטוסים",
+     "h": {
+      "en": "Pratt & Whitney Awarded USD 2.5B Support Contract for Global F-35 F135 Engine Fleet",
+      "he": "פראט אנד וויטני זכתה בחוזה תמיכה בהיקף 2.5 מיליארד דולר עבור צי מנועי ה-F135 העולמי של מטוסי ה-F-35"
+     },
+     "s": {
+      "en": "RTX subsidiary Pratt & Whitney secured a massive USD 2.5 billion defense contract for global sustainment and support of F135 propulsion systems. The contract covers technical support, maintenance, and hardware supply for US military services and international F-35 partners.",
+      "he": "חטיבת פראט אנד וויטני מבית RTX זכתה בחוזה ביטחוני בהיקף 2.5 מיליארד דולר למתן שירותי תחזוקה ותמיכה גלובליים למנועי F135. החוזה כולל תמיכה טכנית, תחזוקה ואספקת חלפים עבור כוחות הביטחון של ארה״ב והשותפות הבינלאומיות בפרויקט ה-F-35."
+     },
+     "what": {
+      "en": "The U.S. Department of Defense awarded Pratt & Whitney a contract modification valued at USD 2.5 billion for ongoing fleet sustainment of the F135 engine family, which powers all variants of the F-35 Lightning II joint strike fighter. Work under the contract includes engine operational maintenance, field services support, system engineering, and logistics for U.S. and foreign military sales (FMS) customers across North America, Europe, and Asia-Pacific.",
+      "he": "משרד ההגנה האמריקאי העניק לחברת פראט אנד וויטני הרחבת חוזה בשווי 2.5 מיליארד דולר לתמיכה רציפה בצי מנועי ה-F135, המניעים את כל דגמי מטוס הקרב F-35 לייטנינג II. העבודות בחוזה כוללות תחזוקה מבצעית, שירותי שדה, הנדסת מערכות ולוגיסטיקה עבור הכוחות האמריקאיים ולקוחות רכש צבאי זר (FMS) בצפון אמריקה, אירופה ואסיה-פסיפיק."
+     },
+     "figs": {
+      "seller": "Pratt & Whitney / RTX",
+      "buyer": "US DoD & F-35 International Partners",
+      "item": "F135 Engine Global Fleet Sustainment & Logistics Support",
+      "val": "USD 2.5B",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Pratt & Whitney / RTX · buyer: US DoD & F-35 International Partners · item: F135 Engine Global Fleet Sustainment & Logistics Support · val: USD 2.5B · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Pratt & Whitney / RTX · רוכש/מפעיל: US DoD & F-35 International Partners · מערכת/פרויקט: F135 Engine Global Fleet Sustainment & Logistics Support · היקף: USD 2.5B · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "As global F-35 flight hours scale rapidly and coalition air forces integrate higher operational tempos, securing reliable engine sustainment networks is critical to maintaining combat readiness and preventing supply chain bottlenecks.",
+      "he": "ככל שעות הטיסה של ציי ה-F-35 בעולם גדלות וחילות האוויר של הקואליציה מגבירים את הקצב המבצעי, הבטחת רשת תחזוקת מנועים אמינה הופכת לקריטית לשמירה על כשירות מבצעית ומניעת צווארי בקבוק בשרשרת האספקה."
+     },
+     "israel": {
+      "en": "The Israeli Air Force operates 50 F-35I 'Adir' aircraft with 25 more on order; long-term Pratt & Whitney engine sustainment framework contracts directly impact IAF engine depot readiness and spare availability.",
+      "he": "חיל האוויר הישראלי מפעיל 50 מטוסי F-35I 'אדיר' והזמין 25 נוספים; חוזי התחזוקה ארוכי הטווח של פראט אנד וויטני משפיעים ישירות על כשירות הדרג הטכני וזמינות חלקי החילוף בצה״ל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/rtxs-pratt-whitney-gets-2-5-billion-to-support-f135-engines-powering-global-f-35-fleet/"
+      }
+     ],
+     "geo": {
+      "lat": 41.76,
+      "lng": -72.67,
+      "label_en": "East Hartford, Connecticut, USA",
+      "label_he": "איסט הארטפורד, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F135 Turbofan Engine",
+       "name_he": "מנוע טורבו-מניפה F135",
+       "manufacturer": "Pratt & Whitney / RTX",
+       "country": "USA",
+       "category_en": "Afterburning Turbofan Engine",
+       "category_he": "מנוע טורבו-מניפה מבער אחורי",
+       "specs_en": "43,000 lbs max thrust; integrated health monitoring system; powers F-35A, F-35B, and F-35C.",
+       "specs_he": "דחף מרבי 43,000 ליברות; מערכת ניתור כשירות משולבת; מניע את דגמי F-35A, F-35B ו-F-35C."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/RTXs-Pratt-Whitney-gets-2.5-billion-to-support-F135-engines-powering-global-F-35-fleet.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: RTX Pratt & Whitney via Defence Industry Europe",
+     "photo_credit_he": "תמונה: RTX פראט אנד וויטני דרך Defence Industry Europe",
+     "photo_caption_en": "Pratt & Whitney F135 engine undergoing testing.",
+     "photo_caption_he": "מנוע F135 של פראט אנד וויטני במהלך בדיקות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Advanced Manufacturing / Precision Strike",
+     "typeHe": "ייצור מתקדם / תקיפה מדויקת",
+     "h": {
+      "en": "Machina Labs Plans AI-Powered Robotics Factory in Huntsville to Produce JASSM Missile Components",
+      "he": "מאכינה לאבס מתכננת מפעל רובוטיקה מבוסס בינה מלאכותית באלבמה לייצור רכיבי טיל השיוט JASSM"
+     },
+     "s": {
+      "en": "Advanced defense manufacturing startup Machina Labs announced it will open an AI-automated robotics facility in Huntsville, Alabama, initially focused on producing structural sheet metal components for the AGM-158 JASSM cruise missile.",
+      "he": "חברת ההזנק הביטחונית מאכינה לאבס הודיעה על הקמת מתקן רובוטי אוטונומי מבוסס בינה מלאכותית בהאנטסוויל, אלבמה, שיתמקד בשלב הראשון בייצור רכיבי מתכת מבניים עבור טיל השיוט AGM-158 JASSM."
+     },
+     "what": {
+      "en": "Machina Labs CEO Ed Mehr revealed plans for a new 100,000-square-foot facility in Huntsville featuring AI-driven robotic sheet-metal forming capabilities. The factory's initial production run will build precision parts for the AGM-158 Joint Air-to-Surface Standoff Missile (JASSM), addressing defense industrial base bottlenecks by eliminating traditional custom tooling and drastically reducing manufacturing lead times.",
+      "he": "מנכ״ל מאכינה לאבס, אד מהר, חשף תוכניות להקמת מתקן חדיש בשטח של כ-9,300 מ״ר בהאנטסוויל, הכולל תאי רובוטיקה גמישים מונחי בינה מלאכותית לעיצוב מתכת. קו הייצור הראשוני יספק רכיבים מדויקים עבור טיל השיוט AGM-158 JASSM, במטרה לפתור צווארי בקבוק בתעשייה הביטחונית על ידי ביטול הצורך בתבניות ייצור מסורתיות וקיצור משמעותי של זמני האספקה."
+     },
+     "figs": {
+      "seller": "Machina Labs",
+      "buyer": "US Defense Industrial Base / Missile Manufacturers",
+      "item": "Robotic Metal Forming Facilities for JASSM Components",
+      "val": "Undisclosed Multi-Million USD",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Machina Labs · buyer: US Defense Industrial Base / Missile Manufacturers · item: Robotic Metal Forming Facilities for JASSM Components · val: Undisclosed Multi-Million USD · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Machina Labs · רוכש/מפעיל: US Defense Industrial Base / Missile Manufacturers · מערכת/פרויקט: Robotic Metal Forming Facilities for JASSM Components · היקף: Undisclosed Multi-Million USD · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Surging global demand for long-range precision fires like JASSM and LRASM has strained conventional aerospace manufacturing capacity; introducing flexible, AI-directed robotic forming enables rapid surge production without long tooling lead times.",
+      "he": "הזינוק העולמי בדרישה לחימוש מנגד ארוך טווח דוגמת JASSM ו-LRASM מעמיס על קווי הייצור המסורתיים; הטמעת רובוטיקה גמישה מונחית בינה מלאכותית מאפשרת להגביר תפוקות במהירות ללא המתנה ממושכת לייצור תבניות ייעודיות."
+     },
+     "israel": {
+      "en": "Automation of long-range strike missile manufacturing is closely watched by Israeli defense contractors seeking to augment production output of indigenous standoff strike weapons.",
+      "he": "טכנולוגיות ייצור אוטומטי של חימוש מנגד נבחנות מקרוב על ידי התעשיות הביטחוניות בישראל, השואפות להגדיל את קצבי הייצור של חימוש מדויק ארוך טווח מתוצרת מקומית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/"
+      }
+     ],
+     "geo": {
+      "lat": 34.73,
+      "lng": -86.58,
+      "label_en": "Huntsville, Alabama, USA",
+      "label_he": "האנטסוויל, אלבמה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "AGM-158 JASSM",
+       "name_he": "AGM-158 JASSM",
+       "manufacturer": "Lockheed Martin / Machina Labs (Supplier)",
+       "country": "USA",
+       "category_en": "Low-Observable Air-to-Surface Cruise Missile",
+       "category_he": "טיל שיוט אוויר-קרקע במתווה חמקן",
+       "specs_en": "Range 370-1,000 km (JASSM-ER); 1,000 lb WDU-42/B penetrator warhead; GPS/INS & IIR terminal guidance.",
+       "specs_he": "טווח 370–1,000 ק״מ (גרסת ER); ראש קרב חודר 1,000 ליברות; הנחיית GPS/INS וראש ביות תרמי."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Machina-Labs-RoboCraftsman-Platform_20251-e1796410375516-1024x576.jpeg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Machina Labs via Breaking Defense",
+     "photo_credit_he": "תמונה: מאכינה לאבס דרך Breaking Defense",
+     "photo_caption_en": "Machina Labs RoboCraftsman platform forming custom metal structures.",
+     "photo_caption_he": "פלטפורמת ה-RoboCraftsman של מאכינה לאבס מעצבת מבני מתכת בהתאמה אישית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Acquisition Strategy / Integrated Defense Systems",
+     "typeHe": "אסטרטגיית רכש / מערכות הגנה משולבות",
+     "h": {
+      "en": "US Army Shift to Prioritize 'Plug-and-Play' Modular Architectures for Weapon Systems Spending",
+      "he": "צבא ארה״ב מתעדף ארכיטקטורת רכיבים מודולרית ('Plug-and-Play') בתקציבי ההצטיידות"
+     },
+     "s": {
+      "en": "The U.S. Army is shifting its procurement strategy to strictly mandate modular 'plug-and-play' interfaces across future defense acquisitions. Driven by combat data from Ukraine, the initiative aims to enable seamless software and sensor integration to counter pervasive EW and drone threats.",
+      "he": "צבא ארה״ב משנה את אסטרטגיית הרכש שלו ומחייב ממשקי רכיבים מודולריים ('Plug-and-Play') בכל הצטיידות ביטחונית עתידית. המהלך, שנולד מלקחי המלחמה באוקראינה, נועד לאפשר שילוב חלק של תוכנה וסנסורים להתמודדות עם איומי לוחמה אלקטרונית (ל״א) וכטב״מים."
+     },
+     "what": {
+      "en": "Senior U.S. Army acquisition leaders emphasized that future procurement spending will demand open system architecture (MOSA) compliance. By requiring standardized hardware interfaces and software-defined payloads, the Army aims to quickly swap out sensors, counter-UAS effectors, and electronic warfare modules in response to rapidly evolving tactical threats.",
+      "he": "בכירים במערך הרכש של צבא ארה״ב הדגישו כי תקציבי ההצטיידות העתידיים יותנו בעמידה בתקני ארכיטקטורה פתוחה (MOSA). דרישה זו לממשקי חומרה סטנדרטיים ומטעדים מוגדרי תוכנה תאפשר להחליף במהירות חיישנים, אמצעי יירוט נגד כטב״מים ומודולי לוחמה אלקטרונית בהתאם לאיומים המתפתחים בשטח."
+     },
+     "figs": {
+      "seller": "US Army PEO Portfolios",
+      "buyer": "Defense Industry Vendors",
+      "item": "Modular Open Systems Architecture (MOSA) Integration Mandate",
+      "val": "Undisclosed Multi-Billion USD Portfolio",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: US Army PEO Portfolios · buyer: Defense Industry Vendors · item: Modular Open Systems Architecture (MOSA) Integration Mandate · val: Undisclosed Multi-Billion USD Portfolio · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: US Army PEO Portfolios · רוכש/מפעיל: Defense Industry Vendors · מערכת/פרויקט: Modular Open Systems Architecture (MOSA) Integration Mandate · היקף: Undisclosed Multi-Billion USD Portfolio · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Static, proprietary weapon systems fail quickly in dense EW environments; modular open architectures allow military forces to update combat algorithms and counter-effectors in days rather than multi-year acquisition cycles.",
+      "he": "מערכות נשק קנייניות וסטטיות נכשלות במהירות בסביבות רוויות לוחמה אלקטרונית (ל״א); ארכיטקטורה פתוחה ומודולרית מאפשרת לכוחות צבאיים לעדכן אלגוריתמי לחימה ואמצעי נגד בתוך ימים, במקום להמתין למחזורי רכש הנמשכים שנים."
+     },
+     "israel": {
+      "en": "Israeli defense primes (IAI, Elbit, Rafael) heavily focus on MOSA-compliant sub-assemblies to maintain interoperability and market access for U.S. DoD co-development programs.",
+      "he": "התעשיות הביטחוניות המובילות בישראל (תע״א, אלביט, רפאל) מתמקדות באופן נרחב בתתי-מערכות העומדות בתקן MOSA, כדי לשמר יכולת פעולה הדדית (Interoperability) וגישה לשוק עבור תוכניות פיתוח משותפות עם משרד ההגנה האמריקאי."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "The Pentagon, Arlington, Virginia, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MOSA Compliant C-UAS Suite",
+       "name_he": "מערך נגד כטב״ם בתקן MOSA",
+       "manufacturer": "Various US Prime Contractors",
+       "country": "USA",
+       "category_en": "Modular Open Architecture Air Defense",
+       "category_he": "הגנה אווירית בארכיטקטורה פתוחה ומודולרית",
+       "specs_en": "Plug-and-play sensor interfaces; dynamic software-defined RF effectors; real-time C2 network integration.",
+       "specs_he": "ממשקי חיישנים בשיטת חבר והפעל; משבשי תדר מוגדרי תוכנה; שילוב בזמן אמת ברשתות שליטה ובקרה."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2291585478.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Getty Images / Defense News",
+     "photo_credit_he": "תמונה: גטי אימג'ס / Defense News",
+     "photo_caption_en": "US Army soldier operating modular tactical electronics.",
+     "photo_caption_he": "חייל צבא ארה״ב מפעיל מערכות אלקטרוניקה טקטיות מודולריות.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 1 briefly noted item.",
+     "Verified stories deduplicated against recent digest windows."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, פריט 1 בקצרה.",
+     "סינון כפילויות בוצע בקפדנות מול דיווחים קודמים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "US Army implementation milestones for Open Architecture (MOSA) compliance standards across FY27 program budgets.",
+     "Progress on Machina Labs Huntsville robotics facility construction and JASSM component qualification.",
+     "South Korean intel updates regarding North Korean SSN reactor criticality tests at Sinpo.",
+     "Tactical effectiveness of Ukrainian Mirage 2000 air-to-air engagements during nocturnal Shahed/Geran strike waves."
+    ],
+    "he": [
+     "אבני דרך ביישום תקני ארכיטקטורה פתוחה (MOSA) בתקציב צבא ארה״ב לשנת 2027.",
+     "התקדמות בהקמת המפעל הרובוטי של מאכינה לאבס באלבמה ואישור הרכיבים עבור טיל ה-JASSM.",
+     "עדכוני מודיעין מדרום קוריאה לגבי בדיקות הכור הגרעיני בצוללת הצפון קוריאנית בסינפו.",
+     "יעילות מבצעית של מטוסי מיראז' 2000 אוקראיניים ביירוט נחילי כטב״מים בלילה."
+    ]
+   },
+   "edition_key": "2026-12-04-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/RTXs-Pratt-Whitney-gets-2.5-billion-to-support-F135-engines-powering-global-F-35-fleet.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Pratt & Whitney F135 engine undergoing testing.",
+     "caption_he": "מנוע F135 של פראט אנד וויטני במהלך בדיקות.",
+     "credit_en": "Photo: RTX Pratt & Whitney via Defence Industry Europe",
+     "credit_he": "תמונה: RTX פראט אנד וויטני דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35 Lightning II fighter jet in flight",
+     "context_reason": "The image shows an F-35 fighter jet, which is the platform powered by the F135 engine mentioned in the contract award.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-04-2300/B1.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Machina-Labs-RoboCraftsman-Platform_20251-e1796410375516-1024x576.jpeg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Machina Labs RoboCraftsman platform forming custom metal structures.",
+     "caption_he": "פלטפורמת ה-RoboCraftsman של מאכינה לאבס מעצבת מבני מתכת בהתאמה אישית.",
+     "credit_en": "Photo: Machina Labs via Breaking Defense",
+     "credit_he": "תמונה: מאכינה לאבס דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Machina Labs robotic manufacturing platform",
+     "context_reason": "The image shows the specific AI-powered robotics technology mentioned in the article, which is central to the story about Machina Labs' new manufacturing facility.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-04-2300/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/NORTH-KOREAN-NUCLEAR-SUB.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "North Korea's naval submarine assembly facilities.",
+     "caption_he": "מתקני הרכבת הצוללות של חיל הים הצפון-קוריאני.",
+     "credit_en": "Photo: KCNA / TWZ",
+     "credit_he": "תמונה: KCNA / TWZ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "North Korean submarine hull under construction in a shipyard facility",
+     "context_reason": "The image directly depicts the subject of the article, showing a large submarine hull in a construction facility, which aligns with the report on North Korea's submarine development.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-04-2300/D1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762540808-413.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damage site from drone debris in Kyiv.",
+     "caption_he": "זירת פגיעת שברי כטב״ם בקייב.",
+     "credit_en": "Photo: State Emergency Service of Ukraine via Ukrinform",
+     "credit_he": "תמונה: שירות החירום הממלכתי של אוקראינה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Ukrainian emergency medical services ambulance",
+     "context_reason": "The image shows an ambulance responding to the scene, which directly illustrates the aftermath and emergency response described in the story regarding civilian casualties from drone strikes.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-2300/A2.jpg"
+    },
+    "A3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2291585478.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US Army soldier operating modular tactical electronics.",
+     "caption_he": "חייל צבא ארה״ב מפעיל מערכות אלקטרוניקה טקטיות מודולריות.",
+     "credit_en": "Photo: Getty Images / Defense News",
+     "credit_he": "תמונה: גטי אימג'ס / Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US soldiers assembling a small tactical drone in a field training environment",
+     "context_reason": "The image depicts US military personnel handling tactical drone hardware, which directly aligns with the story's focus on US Army procurement of modular C-UAS and sensor systems.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-04-2300/A3.jpg"
+    }
+   }
+  },
   "2026-12-04-2100": {
    "date": "2026-12-04",
    "slot": "2100",
@@ -8978,7 +9340,11 @@
      },
      "figs": {
       "en": "Operator: Korean People's Navy (DPRK) • Platform: 8,700-ton nuclear-powered guided-missile submarine (SSGN) • Status: Exterior hull in final stage; reactor installation/testing unconfirmed • Assessor: ROK Defense Intelligence Agency (DIA) • Date: 2026-12-04.",
-      "he": "‏מפעילה: צפון קוריאה • פלטפורמה: צוללת טילים גרעינית 8,700 טון (SSGN) • סטטוס: גוף חיצוני בשלבי השלמה סופיים; התקנת כור טרם אומתה • מקור: DIA דרום קוריאה • תאריך: ‪04.12.2026‬."
+      "he": "‏מפעילה: צפון קוריאה • פלטפורמה: צוללת טילים גרעינית 8,700 טון (SSGN) • סטטוס: גוף חיצוני בשלבי השלמה סופיים; התקנת כור טרם אומתה • מקור: DIA דרום קוריאה • תאריך: ‪04.12.2026‬.",
+      "val": "Undisclosed",
+      "seller": "Sinpo South Shipyard / DPRK Defense Industry",
+      "buyer": "Korean People's Navy",
+      "item": "Nuclear-Powered Attack Submarine (SSN Concept)"
      },
      "why": {
       "en": "An operational nuclear-powered missile submarine would grant Pyongyang sustained submerged endurance and a survivable second-strike/SLCM launch capability in the Indo-Pacific.",
@@ -8989,6 +9355,10 @@
       "he": "החשש מהעברת ידע גרעיני-הנעתי מרוסיה לצפון קוריאה ממחיש את סיכוני העברת הטכנולוגיה האסטרטגית בציר מוסקבה–טהרן–פיונגיאנג."
      },
      "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel"
+      },
       {
        "t": "The Korea Times",
        "u": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/n-korea-appears-to-be-nearing-exterior-completion-of-nuclear-powered-sub-lawmaker"
@@ -9023,6 +9393,28 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Operator: Korean People's Navy (DPRK) • Platform: 8,700-ton nuclear-powered guided-missile submarine (SSGN) • Status: Exterior hull in final stage; reactor installation/testing unconfirmed • Assessor: ROK Defense Intelligence Agency (DIA) • Date: 2026-12-04.",
        "specs_he": "‏מפעילה: צפון קוריאה • פלטפורמה: צוללת טילים גרעינית 8,700 טון (SSGN) • סטטוס: גוף חיצוני בשלבי השלמה סופיים; התקנת כור טרם אומתה • מקור: DIA דרום קוריאה • תאריך: ‪04.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-2300"
+     ],
+     "_all_countries": [
+      "kp"
+     ],
+     "_merged_facts": [
+      "South Korea's Defense Intelligence Agency told lawmakers Dec 4 that North Korea's 8,700-ton nuclear-powered strategic guided-missile submarine has reached the final stage of exterior hull construction as allies monitor possible Russian assistance.",
+      "South Korean military intelligence confirmed that North Korea has reached the final construction phase of its first nuclear-powered attack submarine (SSN). Analysts note that while building the hull represents a major breakthrough, operational stealth and reactor reliability remain unproven.",
+      "Assessment from South Korea's Defense Intelligence Agency reveals that construction of Pyongyang's first nuclear-propelled submarine at Sinpo Shipyard has progressed to internal component installation and hull integration. Analysts highlight that technology tr"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "South Korean Intelligence Assesses North Korea's First Nuclear-Powered Submarine Near Completion",
+        "he": "מודיעין דרום קוריאה מדווח: הצוללת הגרעינית הראשונה של צפון קוריאה בשלבי הרכבה מתקדמים"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-2300"
       }
      ]
     },
@@ -13528,6 +13920,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html"
+      },
+      {
+       "t": "presamiga (X)",
+       "u": "https://x.com/presamiga/status/2128955787670426044"
       }
      ],
      "what": {
@@ -13544,7 +13940,11 @@
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources."
+      "he": "Key specifications as reported in cited sources.",
+      "val": "Undisclosed",
+      "seller": "Dassault Aviation (Origin)",
+      "buyer": "Ukrainian Air Force",
+      "item": "Mirage 2000 Interception of Geran-5 UAV"
      },
      "note": {
       "en": "CONFLICT — Verified via cited open source(s).",
@@ -13569,6 +13969,28 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "Key specifications as reported in cited sources."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-2300"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Ukrainian air defenses neutralized 44 Russian drones launched against multiple regions, including Kyiv and Kherson.",
+      "A Ukrainian Air Force Mirage 2000 multirole fighter successfully shot down a Russian Geran-5 long-range strike drone using its internal 30mm cannon near Kyiv. The engagement underlines Ukraine's expanding tactical integration of Western combat aircraft for counter-UAV defense.",
+      "Ukrainian defense channels reported a successful air-to-air interception where a Mirage 2000 jet engaged a low-flying Russian Geran-5 drone approaching Kyiv. The pilot closed to gun range and destroyed the drone using 30mm cannon rounds, conserving guided anti"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukrainian Mirage 2000 Fighter Intercepts Russian Geran-5 Drone with Internal Cannon",
+        "he": "מטוס מיראז' 2000 אוקראיני הפיל כטב״ם גראן-5 רוסי בירי תותח"
+       },
+       "t": "presamiga (X)",
+       "edition": "2026-12-04-2300"
       }
      ]
     }
@@ -18149,6 +18571,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191526-un-mission-describes-latest-russian-attacks-on-kyiv-as-among-most-intense-since-2022.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191867-injuries-from-russian-attack-in-kyivs-shevchenkivskyi-district-rise-to-four.html"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796316923-795.jpg",
@@ -18181,9 +18607,10 @@
        "specs_he": "Key specifications as reported in cited sources."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-0100"
+      "2026-12-04-0100",
+      "2026-12-04-2300"
      ],
      "_all_countries": [
       "ua"
@@ -18201,6 +18628,14 @@
        },
        "t": "Ukrinform",
        "edition": "2026-12-04-0100"
+      },
+      {
+       "h": {
+        "en": "Briefly noted: Russian Drone Attacks Cause Casualties in Kyiv's Shevchenkivskyi District and Sumy",
+        "he": "בקצרה: פגיעות כטב״מים רוסיים במחוז שבצ'נקובסקי בקייב ובאזור סומי גרמו לנפגעים"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-04-2300"
       }
      ]
     },
