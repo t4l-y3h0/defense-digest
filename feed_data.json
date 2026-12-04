@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-0400",
+ "updated_at": "2026-12-04-0600",
  "dates": [
+  "2026-12-04-0600",
   "2026-12-04-0400",
   "2026-12-04-0200",
   "2026-12-04-0100",
@@ -7766,6 +7767,190 @@
   }
  ],
  "digests": {
+  "2026-12-04-0600": {
+   "date": "2026-12-04",
+   "slot": "0600",
+   "wstart": "2026-12-04T03:03:00Z",
+   "wend": "2026-12-04T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Diehl Defence Validates Key FEANIX Cruise Missile Technologies in Flight Test Campaign",
+      "Boeing MQ-28 Ghost Bat Conducts First Live Air-to-Ground Weapon Release",
+      "Ukraine Procurement Office Signs USD 491 Million Order for Saab Giraffe 1X Radars",
+      "Larsen & Toubro Awarded Contract to Build Two Next-Generation Corvettes for Indian Navy"
+     ],
+     "he": [
+      "דיל דיפנס השלימה בהצלחה סדרת ניסויי טיסה לטכנולוגיות הליבה של טיל השיוט FEANIX",
+      "כטב״ם הליווי הקרבי MQ-28 Ghost Bat ביצע שיגור בכורה מוצלח של חימוש אוויר-קרקע",
+      "אוקראינה חתמה על עסקה בשווי 491 מיליון דולר לרכישת מכ״מי Giraffe 1X מחברת סאאב",
+      "חברת לארסן וטוברו תבנה שתי קורבטות מהדור החדש עבור חיל הים ההודי"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CL",
+     "countryHe": "צ׳ילה",
+     "type": "Unmanned Surface Vessels",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "Briefly noted: Aselsan and ASMAR Unveil KAUX USV at EXPONAVAL 2026 in Chile",
+      "he": "בקצרה: Aselsan ו-ASMAR חשפו את הכשב״ם KAUX בתערוכת EXPONAVAL 2026 בצ׳ילה."
+     },
+     "s": {
+      "en": "Turkish defense contractor Aselsan and Chilean state shipbuilder ASMAR unveiled the jointly developed KAUX uncrewed surface vessel at the EXPONAVAL 2026 maritime exhibition in Santiago, targeting South American coastal surveillance markets.",
+      "he": "חברת Aselsan הטורקית ומספנת ASMAR הממשלתית של צ׳ילה חשפו את הכשב״ם KAUX, שפותח במשותף, בתערוכת EXPONAVAL 2026 בסנטיאגו, במטרה לחדור לשוקי המעקב החופי באמריקה הלטינית."
+     },
+     "what": {
+      "en": "Aselsan and Chilean shipbuilder ASMAR revealed the KAUX autonomous surface craft at EXPONAVAL 2026, combining Turkish autonomous control software with Chilean hull manufacturing.",
+      "he": "חברות Aselsan ו-ASMAR חשפו את הכשב״ם האוטונומי KAUX בתערוכת EXPONAVAL 2026, המשלב תוכנת שליטה ובקרה טורקית עם גוף ספינה מתוצרת צ׳ילה."
+     },
+     "figs": {
+      "seller": "Aselsan / ASMAR",
+      "buyer": "Chilean Navy / Export",
+      "item": "KAUX Uncrewed Surface Vessel",
+      "val": "N/A",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-02",
+      "en": "seller: Aselsan / ASMAR · buyer: Chilean Navy / Export · item: KAUX Uncrewed Surface Vessel · deal_date: 2026-12-02 · rep_date: 2026-12-02",
+      "he": "יצרן/ספק: Aselsan / ASMAR · רוכש/מפעיל: Chilean Navy / Export · מערכת/פרויקט: KAUX Uncrewed Surface Vessel · תאריך: 2026-12-02 · דיווח: 2026-12-02"
+     },
+     "why": {
+      "en": "Demonstrates expanding Turkish defense industry presence and technology transfer partnerships in Latin America.",
+      "he": "המהלך מעיד על התרחבות הנוכחות של התעשייה הביטחונית הטורקית ועל שותפויות להעברת טכנולוגיות באמריקה הלטינית."
+     },
+     "israel": {
+      "en": "Competes with Israeli naval tech exporters offering autonomous coastal protection systems to Latin American defense forces.",
+      "he": "המיזם מהווה תחרות ליצואניות ביטחוניות ישראליות המציעות מערכות הגנה ימיות אוטונומיות לצבאות באמריקה הלטינית."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/aselsan-asmar-kaux-usv/"
+      }
+     ],
+     "geo": {
+      "lat": -33.4489,
+      "lng": -70.6693,
+      "label_en": "Santiago, Chile",
+      "label_he": "סנטיאגו, צ׳ילה"
+     },
+     "systems": [
+      {
+       "name_en": "KAUX USV",
+       "name_he": "כשב״ם KAUX",
+       "manufacturer": "Aselsan / ASMAR",
+       "country": "Turkey / Chile",
+       "category_en": "Autonomous Coastal USV",
+       "category_he": "כשב״ם אוטונומי להגנת חופים",
+       "specs_en": "Autonomous navigation; electro-optical payload; secure telemetry linkage.",
+       "specs_he": "ניווט אוטונומי; מכלול אלקטרו-אופטי; ערוץ תקשורת מוצפן."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Aselsan via Naval Technology",
+     "photo_credit_he": "תמונה: אסלסאן דרך נייוואל טכנולוג׳י",
+     "photo_caption_en": "Aselsan and ASMAR KAUX USV at EXPONAVAL 2026.",
+     "photo_caption_he": "הכשב״ם KAUX מתוצרת Aselsan ו-ASMAR בתערוכת EXPONAVAL 2026.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-04-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Diehl_Defence_FEANIX_II.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Diehl Defence FEANIX cruise missile concept testbed.",
+     "caption_he": "פלטפורמת ניסוי לטיל השיוט FEANIX של חברת דיל דיפנס.",
+     "credit_en": "Photo: Diehl Defence via Hartpunkt",
+     "credit_he": "תמונה: דיל דיפנס דרך הארטפונקט",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "3D render of the FEANIX cruise missile",
+     "context_reason": "The image depicts the specific cruise missile system discussed in the article, serving as a direct visual representation of the technology being tested.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0600/C1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/MQ28-ghost-bat-release.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "MQ-28 Ghost Bat releases a Small Diameter Bomb during flight testing.",
+     "caption_he": "כטב״ם MQ-28 Ghost Bat משגר פצצת SDB במהלך ניסוי טיסה.",
+     "credit_en": "Photo: Boeing via The War Zone",
+     "credit_he": "תמונה: בואינג דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing MQ-28 Ghost Bat drone and a GBU-39 Small Diameter Bomb",
+     "context_reason": "The image directly depicts the MQ-28 Ghost Bat and the weapon system mentioned in the headline, confirming the test event.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-04-0600/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/FH-97A.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Chinese FH-97A Collaborative Combat Aircraft prototype on the ramp.",
+     "caption_he": "אב-טיפוס של כלי הטיס הקרבי השיתופי (CCA) הסיני FH-97A על מסלול ההסעה.",
+     "credit_en": "Photo: TWZ via CASC",
+     "credit_he": "תמונה: The War Zone דרך CASC",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "FH-97A Loyal Wingman drone on display",
+     "context_reason": "The image clearly shows the FH-97A drone, which is the specific subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0600/B2.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/kraken-in-cradle.webp",
+     "outlet": "Naval News",
+     "caption_en": "Kraken K3 SCOUT USV recovered aboard HMS Stirling Castle.",
+     "caption_he": "הכשב״ם Kraken K3 SCOUT מועלה לסיפון ה-HMS Stirling Castle.",
+     "credit_en": "Photo: Royal Navy via Naval News",
+     "credit_he": "תמונה: הצי המלכותי דרך נייוואל ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Kraken K3 SCOUT USV being lifted by a launch and recovery system",
+     "context_reason": "The image directly depicts the Kraken K3 USV being handled by a launch and recovery system, which is the primary subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0600/D2.jpg"
+    }
+   }
+  },
   "2026-12-04-0400": {
    "date": "2026-12-04",
    "slot": "0400",
@@ -20492,10 +20677,11 @@
       "label_en": "China (PLA / Beijing)",
       "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-1500",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0600"
      ],
      "also": [
       {
@@ -20513,6 +20699,14 @@
        },
        "t": "The War Zone (FH-97A)",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "China's FH-97A Loyal Wingman Drone Reappears in Flight-Ready Hardware Configuration",
+        "he": "כטב״ם הליווי הקרבי הסיני FH-97A נחשף בתצורה מבצעית מוכנה לטיסה."
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-0600"
       }
      ]
     },
@@ -22803,10 +22997,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-1000",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0600"
      ],
      "also": [
       {
@@ -22824,6 +23019,14 @@
        },
        "t": "Hartpunkt (DE)",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Diehl Defence Validates Key FEANIX Cruise Missile Technologies in Flight Test Campaign",
+        "he": "דיל דיפנס השלימה בהצלחה סדרת ניסויי טיסה לטכנולוגיות הליבה של טיל השיוט FEANIX"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-04-0600"
       }
      ]
     },
@@ -23739,11 +23942,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-1000",
       "2026-12-03",
-      "2026-12-03-2000"
+      "2026-12-03-2000",
+      "2026-12-04-0600"
      ],
      "also": [
       {
@@ -23769,6 +23973,14 @@
        },
        "t": "Naval Technology",
        "edition": "2026-12-03-2000"
+      },
+      {
+       "h": {
+        "en": "Royal Navy Conducts First Launch and Recovery of Kraken K3 USV from HMS Stirling Castle",
+        "he": "הצי המלכותי הבריטי ביצע שיגור והחזרה ראשונים של כשב״ם Kraken K3 מספינת השירות HMS Stirling Castle."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-04-0600"
       }
      ]
     }
@@ -24692,7 +24904,7 @@
     {
      "id": "A2",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -24764,9 +24976,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-1300"
+      "2026-12-03-1300",
+      "2026-12-04-0600"
      ],
      "also": [
       {
@@ -24776,6 +24989,14 @@
        },
        "t": "Army Technology",
        "edition": "2026-12-03-1300"
+      },
+      {
+       "h": {
+        "en": "Ukraine Procurement Office Signs USD 491 Million Order for Saab Giraffe 1X Radars",
+        "he": "אוקראינה חתמה על עסקה בשווי 491 מיליון דולר לרכישת מכ״מי Giraffe 1X מחברת סאאב"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-04-0600"
       }
      ]
     }
@@ -28108,12 +28329,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-02-1200",
       "2026-12-02-1600",
       "2026-12-03-0600",
-      "2026-12-03-1700"
+      "2026-12-03-1700",
+      "2026-12-04-0600"
      ],
      "also": [
       {
@@ -28139,6 +28361,14 @@
        },
        "t": "EDR Magazine",
        "edition": "2026-12-03-1700"
+      },
+      {
+       "h": {
+        "en": "Boeing MQ-28 Ghost Bat Conducts First Live Air-to-Ground Weapon Release",
+        "he": "כטב״ם הליווי הקרבי MQ-28 Ghost Bat ביצע שיגור בכורה מוצלח של חימוש אוויר-קרקע"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-0600"
       }
      ]
     },
@@ -32259,6 +32489,10 @@
       {
        "t": "Hindustan Times",
        "u": "https://www.hindustantimes.com/india-news/lt-bags-up-to-15-000-crore-order-to-build-2-next-gen-navy-corvettes-101796129017241.html"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/larsen-toubro-to-build-two-corvettes-for-the-indian-navy-foc/"
       }
      ],
      "note": {
@@ -32282,6 +32516,20 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Seller: Larsen & Toubro (Kattupalli Shipyard) • Buyer: GRSE (for Indian Navy) • System/Item: 2 Next Generation Corvettes (of 8-ship NGC class) • Value: INR 10,000–15,000 crore (~USD 1.18B–1.77B) • Deal Date: 2026-12-01 • Report Date: 2026-12-01.",
        "specs_he": "מוכר: ‏Larsen & Toubro • קונה: ‏GRSE (עבור הצי ההודי) • פריט: ‏2 קורבטות דור הבא (NGC) • שווי: ‏10,000–15,000 קרור רופי (1.18–1.77 מיליארד דולר) • תאריך עסקה ודיווח: ‪01.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-0600"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Larsen & Toubro Awarded Contract to Build Two Next-Generation Corvettes for Indian Navy",
+        "he": "חברת לארסן וטוברו תבנה שתי קורבטות מהדור החדש עבור חיל הים ההודי."
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-04-0600"
       }
      ]
     },
