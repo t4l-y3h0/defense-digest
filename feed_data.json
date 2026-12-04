@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-0100",
+ "updated_at": "2026-12-04-0200",
  "dates": [
+  "2026-12-04-0200",
   "2026-12-04-0100",
   "2026-12-04-0000",
   "2026-12-03-2300",
@@ -353,6 +354,170 @@
   }
  ],
  "digests": {
+  "2026-12-04-0200": {
+   "date": "2026-12-04",
+   "slot": "0200",
+   "wstart": "2026-12-03T23:03:00Z",
+   "wend": "2026-12-04T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel's Arrow 4 interceptor successfully completes maiden flight test.",
+      "US Army expands VAMPIRE counter-drone system deployment to the Middle East.",
+      "Poland signs deal with Anduril for domestic assembly of Barracuda-500 cruise missiles."
+     ],
+     "he": [
+      "מיירט ה״חץ 4״ הישראלי השלים בהצלחה ניסוי טיסה ראשון.",
+      "צבא ארה״ב מרחיב את פריסת מערכות ה-VAMPIRE להגנה נגד כטב״מים במזרח התיכון.",
+      "פולין חתמה על עסקה עם חברת Anduril להרכבה מקומית של טילי שיוט מסוג Barracuda-500."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
+      "he": "עשרות מערכות VAMPIRE ליירוט כטב״מים בדרכן למזרח התיכון"
+     },
+     "s": {
+      "en": "The US is deploying dozens of VAMPIRE counter-drone systems to the Middle East, utilizing savings from Ukrainian aid programs to fund the transfer.",
+      "he": "ארה״ב פורסת עשרות מערכות VAMPIRE להגנה נגד כטב״מים במזרח התיכון, תוך שימוש ביתרות תקציביות מתוכניות סיוע לאוקראינה למימון המהלך."
+     },
+     "what": {
+      "en": "The VAMPIRE system uses APKWS laser-guided rockets to neutralize drone threats, providing a cost-effective solution for regional security.",
+      "he": "מערכת ה-VAMPIRE משתמשת ברקטות מונחות לייזר מסוג APKWS לנטרול איומי כטב״מים, ומספקת פתרון אפקטיבי וחסכוני לביטחון האזורי."
+     },
+     "figs": {
+      "seller": "US Government",
+      "buyer": "Middle East Partners",
+      "item": "VAMPIRE C-UAS",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: US Government · buyer: Middle East Partners · item: VAMPIRE C-UAS · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: US Government · רוכש/מפעיל: Middle East Partners · מערכת/פרויקט: VAMPIRE C-UAS · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "This deployment addresses the urgent need for mobile, effective counter-drone capabilities in the region.",
+      "he": "פריסה זו נותנת מענה לצורך המבצעי הדחוף ביכולות הגנה ניידות ואפקטיביות נגד כטב״מים באזור."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "VAMPIRE",
+       "name_he": "VAMPIRE",
+       "manufacturer": "L3Harris",
+       "country": "USA",
+       "category_en": "Counter-UAS",
+       "category_he": "הגנה נגד כטב״מים",
+       "specs_en": "Uses APKWS laser-guided rockets.",
+       "specs_he": "משתמש ברקטות מונחות לייזר מסוג APKWS."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/APKWS-VAMPIRE.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "VAMPIRE system.",
+     "photo_caption_he": "מערכת VAMPIRE.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (none), UAE (none), Azerbaijan (none), Singapore (none), India (none), Morocco (none)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (אין), איחוד האמירויות (אין), אזרבייג'ן (אין), סינגפור (אין), הודו (אין), מרוקו (אין)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further flight test results for Arrow 4.",
+     "Track deployment of VAMPIRE systems in the Middle East.",
+     "Observe progress of Polish-Anduril missile assembly facility.",
+     "Watch for additional European SAFE fund applications."
+    ],
+    "he": [
+     "מעקב אחר תוצאות ניסויי טיסה נוספים של חץ 4.",
+     "מעקב אחר פריסת מערכות VAMPIRE במזרח התיכון.",
+     "מעקב אחר התקדמות מתקן ההרכבה הפולני-Anduril.",
+     "מעקב אחר בקשות נוספות לקרן SAFE האירופית."
+    ]
+   },
+   "edition_key": "2026-12-04-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3842.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Barracuda-500 missile system.",
+     "caption_he": "מערכת הטילים Barracuda-500.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Anduril Barracuda-500 cruise missile",
+     "context_reason": "The image clearly displays the Anduril Barracuda-500 cruise missile, which is the specific system mentioned in the story headline and summary.",
+     "dimensions": "1400x896",
+     "local_src": "img/2026-12-04-0200/C1.jpg"
+    },
+    "A2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/APKWS-VAMPIRE.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "VAMPIRE system.",
+     "caption_he": "מערכת VAMPIRE.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "VAMPIRE counter-drone rocket system mounted on a vehicle",
+     "context_reason": "The image clearly depicts the VAMPIRE counter-drone system, which is the primary subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-0200/A2.jpg"
+    }
+   }
+  },
   "2026-12-04-0100": {
    "date": "2026-12-04",
    "slot": "0100",
@@ -9884,10 +10049,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-1300",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0200"
      ],
      "also": [
       {
