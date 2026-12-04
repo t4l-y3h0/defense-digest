@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-evening",
+ "updated_at": "2026-12-05-0000",
  "dates": [
+  "2026-12-05-0000",
   "2026-12-04-2300",
   "2026-12-04-2100",
   "2026-12-04-evening",
@@ -4848,6 +4849,185 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-0000": {
+   "date": "2026-12-05",
+   "slot": "0000",
+   "wstart": "2026-12-04T21:03:00Z",
+   "wend": "2026-12-04T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon confirms awareness of Chinese space-based interceptor test involving Shiyan-33 satellite.",
+      "Russian military expands infrastructure near Finnish border amid rising regional tensions.",
+      "Ukrainian civilian casualties reported following Russian drone strikes in Kyiv and Sumy regions."
+     ],
+     "he": [
+      "הפנטגון מאשר כי הוא מודע לניסוי שביצעה סין במיירט מבוסס חלל באמצעות הלוויין Shiyan-33.",
+      "צבא רוסיה מרחיב תשתיות צבאיות סמוך לגבול פינלנד על רקע המתיחות האזורית הגוברת.",
+      "דיווחים על נפגעים אזרחיים באוקראינה בעקבות תקיפות כטב״מים רוסיים באזורי קייב וסומי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Space Defense",
+     "typeHe": "הגנה בחלל",
+     "h": {
+      "en": "Pentagon Confirms Awareness of Chinese Space-Based Interceptor Test",
+      "he": "הפנטגון מאשר כי הוא מודע לניסוי שביצעה סין במיירט מבוסס חלל"
+     },
+     "s": {
+      "en": "A Pentagon spokesperson confirmed the DoD is aware of a space weapons test by China involving the Shiyan-33 satellite. Reports indicate the satellite fired a projectile to intercept a suborbital missile test.",
+      "he": "דובר הפנטגון אישר כי משרד ההגנה האמריקאי מודע לניסוי בנשק חלל שביצעה סין באמצעות הלוויין Shiyan-33. על פי דיווחים, הלוויין שיגר קליע ליירוט טיל ניסוי תת-מסלולי."
+     },
+     "what": {
+      "en": "The U.S. Department of Defense has acknowledged a recent space-based interceptor test conducted by China. Analysis of the event suggests the Shiyan-33 satellite successfully engaged a suborbital target, marking a significant advancement in China's orbital anti-missile capabilities.",
+      "he": "משרד ההגנה של ארה״ב אישר כי סין ביצעה לאחרונה ניסוי במיירט מבוסס חלל. ניתוח האירוע מעלה כי הלוויין Shiyan-33 ביצע יירוט מוצלח של מטרה תת-מסלולית, מה שמסמן התקדמות משמעותית ביכולות היירוט של סין בחלל."
+     },
+     "figs": {
+      "seller": "China",
+      "buyer": "N/A",
+      "item": "Shiyan-33 Interceptor",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-05",
+      "en": "seller: China · item: Shiyan-33 Interceptor · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: China · מערכת/פרויקט: Shiyan-33 Interceptor · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "This test demonstrates China's capability to neutralize threats from orbit, challenging current U.S. space dominance and missile defense architectures.",
+      "he": "הניסוי מדגים את יכולתה של סין לנטרל איומים מהחלל, ובכך מאתגר את הדומיננטיות האמריקאית בחלל ואת ארכיטקטורת ההגנה מפני טילים הנוכחית."
+     },
+     "israel": {
+      "en": "The development of orbital interceptors poses a long-term threat to satellite-based early warning systems critical for Israeli national security.",
+      "he": "פיתוח מיירטים מסלוליים מהווה איום ארוך טווח על מערכות התרעה מבוססות לוויין, שהן קריטיות לביטחון הלאומי של ישראל."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Shiyan-33",
+       "name_he": "Shiyan-33",
+       "manufacturer": "CAST",
+       "country": "China",
+       "category_en": "Orbital Interceptor Satellite",
+       "category_he": "לוויין יירוט מסלולי",
+       "specs_en": "Equipped with kinetic projectile launch capability for suborbital engagement.",
+       "specs_he": "מצויד ביכולת שיגור קליע קינטי למטרות תת-מסלוליות."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_china_flag_sat_GettyImages-1828720192-e1796414647105-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Getty Images via Breaking Defense",
+     "photo_credit_he": "תמונה: Getty Images דרך Breaking Defense",
+     "photo_caption_en": "Chinese space-based interceptor test analysis.",
+     "photo_caption_he": "ניתוח הניסוי הסיני במיירט מבוסס חלל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further analysis of the Shiyan-33 orbital test.",
+     "Track Russian military expansion near the Finnish border.",
+     "Observe developments in the Ukrainian drone war.",
+     "Watch for updates on the Reagan National Defense Forum."
+    ],
+    "he": [
+     "מעקב אחר ניתוח נוסף של הניסוי המסלולי של Shiyan-33.",
+     "מעקב אחר התרחבות צבא רוסיה סמוך לגבול פינלנד.",
+     "מעקב אחר התפתחויות במלחמת הכטב״מים באוקראינה.",
+     "מעקב אחר עדכונים מפורום ההגנה הלאומי של רייגן."
+    ]
+   },
+   "edition_key": "2026-12-05-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_china_flag_sat_GettyImages-1828720192-e1796414647105-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Chinese space-based interceptor test analysis.",
+     "caption_he": "ניתוח הניסוי הסיני במיירט מבוסס חלל.",
+     "credit_en": "Photo: Getty Images via Breaking Defense",
+     "credit_he": "תמונה: Getty Images דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Silhouette of a satellite against the Chinese national flag",
+     "context_reason": "The image uses a symbolic representation of a Chinese satellite to illustrate the story regarding space-based interceptor tests, which is standard for defense reporting when specific classified imager",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-05-0000/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/DGA-Mirach-100.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Aster 15 firing test.",
+     "caption_he": "ניסוי ירי של טיל Aster 15.",
+     "credit_en": "Photo: DGA via Naval News",
+     "credit_he": "תמונה: DGA דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Mirach 100 aerial target drone launch",
+     "context_reason": "The image shows a Mirach 100 aerial target drone being launched, which is the specific type of target used in the French Navy's Aster 15 live-fire test described in the article.",
+     "dimensions": "1292x727",
+     "local_src": "img/2026-12-05-0000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2024_11/thumb_files/630_360_1732800411-699.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Aftermath of drone debris in Kyiv.",
+     "caption_he": "זירת נפילת שברי כטב״ם בקייב.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Ambulance at night scene",
+     "context_reason": "The image shows an ambulance responding to the scene, which is directly relevant to the report of casualties caused by drone strikes.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-05-0000/A2.jpg"
+    }
+   }
+  },
   "2026-12-04-2300": {
    "date": "2026-12-04",
    "slot": "2300",
@@ -18575,6 +18755,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191867-injuries-from-russian-attack-in-kyivs-shevchenkivskyi-district-rise-to-four.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191855-drone-debris-falls-in-open-area-in-kyivs-shevchenkivskyi-district-casualties-reported.html"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796316923-795.jpg",
@@ -18607,10 +18791,11 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "Key specifications as reported in cited sources."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-0100",
-      "2026-12-04-2300"
+      "2026-12-04-2300",
+      "2026-12-05-0000"
      ],
      "_all_countries": [
       "ua"
@@ -18636,6 +18821,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Ukrinform",
        "edition": "2026-12-04-2300"
+      },
+      {
+       "h": {
+        "en": "Russian Drone Strikes Cause Casualties in Kyiv and Sumy",
+        "he": "תקיפות כטב״מים רוסיים גורמות לנפגעים בקייב ובסומי"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-05-0000"
       }
      ]
     },
@@ -21784,10 +21977,11 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏אונייה: FS Languedoc ‏(D653, FREMM) • טיל: MBDA Aster 15 (טווח ~30 ק\"מ) • תאריך ירי ודיווח: ‪01–03.12.2026‬."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-1800",
-      "2026-12-04-0900"
+      "2026-12-04-0900",
+      "2026-12-05-0000"
      ],
      "_all_countries": [
       "fr"
