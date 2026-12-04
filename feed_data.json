@@ -10026,6 +10026,10 @@
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/fuenfte-p-8a-poseidon-der-marine-in-deutschland-angekommen/"
       }
      ],
      "geo": {
@@ -10055,7 +10059,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-2000"
+     ],
+     "_all_countries": [
+      "de"
+     ],
+     "_merged_facts": [
+      "Boeing has delivered the fifth P-8A Poseidon maritime patrol and anti-submarine warfare aircraft to Germany. This completes Berlin's initial order ahead of receiving three additional airframes under a secondary procurement.",
+      "The German Navy has taken delivery of its fifth and final P-8A Poseidon aircraft from the initial procurement tranche. The fleet is now ready for operational integration.",
+      "The P-8A Poseidon will serve as Germany's primary maritime patrol and anti-submarine warfare platform. The arrival completes the first phase of the modernization program."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Germany Receives Fifth P-8A Poseidon, Completing First Tranche",
+        "he": "גרמניה קיבלה את מטוס ה-P-8A Poseidon החמישי, ובכך השלימה את הסבב הראשון"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-04-2000"
+      }
+     ]
     },
     {
      "id": "D1",
@@ -10260,6 +10286,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/polish-drone-maker-flyfocus-signs-first-deal-to-supply-polaris-drones-to-the-polish-armed-forces/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/flyfocus-secures-first-polaris-reconnaissance-uav-order-from-polish-ministry-of-defence"
       }
      ],
      "geo": {
@@ -10287,7 +10317,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-2000"
+     ],
+     "_all_countries": [
+      "pl"
+     ],
+     "_merged_facts": [
+      "Polish defense technology developer FlyFocus secured its initial contract with the Polish Ministry of Defence to deliver Polaris tactical reconnaissance UAVs following successful military trials.",
+      "Polish defense firm FlyFocus has received its first order for the Polaris reconnaissance UAV from the Polish Ministry of Defence. The system is designed for tactical battlefield intelligence.",
+      "The Polaris UAV is a specialized reconnaissance platform developed to enhance the situational awareness of Polish ground forces. This contract marks a significant milestone for the domestic manufacturer."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "FlyFocus Secures First Polaris Reconnaissance UAV Order from Polish MoD",
+        "he": "חברת FlyFocus זכתה בהזמנה ראשונה לכטב״ם סיור מסוג Polaris ממשרד ההגנה הפולני"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-04-2000"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -13948,6 +14000,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/l3harris-and-u-s-navy-expand-manufacturing-deal-to-cover-tomahawk-cruise-missile-warheads/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery"
       }
      ],
      "geo": {
@@ -13977,7 +14033,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-2000"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "L3Harris Technologies secured an expanded agreement with the US Navy to boost production of unitary warheads for Raytheon's Tomahawk cruise missiles. The deal accelerates warhead delivery schedules to replenish critical standoff strike munitions stockpiles.",
+      "The U.S. Navy has reached the milestone of 10,000 Tomahawk cruise missile deliveries. Notably, variants with a distinct black paint scheme, first seen in strikes on Iran, are being highlighted.",
+      "The black-painted Tomahawks are believed to incorporate specialized stealth or electronic warfare coatings. The delivery milestone underscores the continued reliance on the Tomahawk as a primary strike asset."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery",
+        "he": "טיל השיוט 'טומהוק' השחור חוזר לכותרות עם ציון דרך של 10,000 יחידות שסופקו לצי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-2000"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -18748,12 +18826,13 @@
        "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
       }
      ],
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-03",
       "2026-12-03-2200",
       "2026-12-04-0900",
-      "2026-12-04-1900"
+      "2026-12-04-1900",
+      "2026-12-04-2000"
      ],
      "also": [
       {
@@ -22908,6 +22987,10 @@
        "u": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/"
       },
       {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled"
+      },
+      {
        "t": "Army Recognition",
        "u": "https://www.armyrecognition.com/news/army-news/2026/lockheed-martin-unveils-900-km-jassm-ace-gl-cruise-missile-for-himars-flex-launchers-in-europe"
       }
@@ -22940,12 +23023,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-03-1300",
       "2026-12-03",
       "2026-12-04-0300",
-      "2026-12-04-1800"
+      "2026-12-04-1800",
+      "2026-12-04-2000"
      ],
      "_all_countries": [
       "eu",
@@ -31217,7 +31301,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 8,
+     "merged_count": 9,
      "merged_from": [
       "2026-12-02-2100",
       "2026-12-03-0300",
@@ -31225,7 +31309,8 @@
       "2026-12-03",
       "2026-12-03-2200",
       "2026-12-04-0500",
-      "2026-12-04-1300"
+      "2026-12-04-1300",
+      "2026-12-04-2000"
      ],
      "_all_countries": [
       "il",
