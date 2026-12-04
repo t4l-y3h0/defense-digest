@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1130",
+ "updated_at": "2026-12-04-1200",
  "dates": [
+  "2026-12-04-1200",
   "2026-12-04-1130",
   "2026-12-04-1000",
   "2026-12-04-0900",
@@ -4801,6 +4802,488 @@
   }
  ],
  "digests": {
+  "2026-12-04-1200": {
+   "date": "2026-12-04",
+   "slot": "1200",
+   "wstart": "2026-12-04T09:03:00Z",
+   "wend": "2026-12-04T10:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "China's Navy confirms the operational role of the Z-8D wide-body helicopter for marine amphibious assault operations.",
+      "The U.S. Air Force begins the B-52J re-engining program as the first bomber arrives at Boeing's San Antonio facility.",
+      "Poland's PGZ and Anduril Industries sign a deal for domestic production of the Barracuda-500 cruise missile.",
+      "The French Navy officially stands up its first naval drone flotilla (SLAM-F) in Brest to advance unmanned mine warfare."
+     ],
+     "he": [
+      "הצי הסיני מאשר את כשירותו המבצעית של מסוק ה-Z-8D רחב-הגוף למשימות נחיתה אמפיביות של חיל הנחתים.",
+      "חיל האוויר האמריקאי מתחיל בתוכנית החלפת המנועים (re-engining) של ה-B-52J, עם הגעת המפציץ הראשון למתקן בואינג בסן אנטוניו.",
+      "קבוצת PGZ הפולנית וחברת Anduril Industries חתמו על הסכם לייצור מקומי של טיל השיוט Barracuda-500.",
+      "הצי הצרפתי חנך רשמית את פלגת הכטב״מים הימיים הראשונה שלו (SLAM-F) בברסט, במטרה לקדם את תחום לוחמת המוקשים הבלתי מאוישת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Helicopter",
+     "typeHe": "מסוקים",
+     "h": {
+      "en": "Chinese Navy Confirms Operational Role for Z-8D Wide-Body Helicopter",
+      "he": "הצי הסיני מאשר את תפקידו המבצעי של מסוק ה-Z-8D רחב-הגוף"
+     },
+     "s": {
+      "en": "The People's Liberation Army Navy (PLAN) has detailed the role of the Z-8D, a shipborne helicopter designed to carry light all-terrain vehicles and troops from Type 075 assault ships.",
+      "he": "הצי של צבא שחרור העם הסיני (PLAN) פירט את תפקידו של ה-Z-8D, מסוק ימי שנועד להובלת כלי רכב קלים לכל שטח וכוחות פשיטה מספינות סער אמפיביות מדגם Type 075."
+     },
+     "what": {
+      "en": "The Z-8D features a widened cabin specifically designed to accommodate the internal transport of light vehicles, addressing a previous capability gap in Chinese marine amphibious operations. It will operate primarily from the Type 075 Landing Helicopter Dock (LHD) fleet, enhancing the rapid deployment of mechanized infantry during beachhead assaults.",
+      "he": "ה-Z-8D כולל תא מטען (קבינה) מורחב שתוכנן במיוחד להובלה פנימית של כלי רכב קלים, ובכך הוא נותן מענה לפער יכולת קודם במבצעים האמפיביים של הנחתים הסינים. המסוק יפעל בעיקר מצי נושאות המסוקים (LHD) מדגם Type 075, וישפר את יכולת הפריסה המהירה של חי״ר ממוכן במהלך פשיטות על יעדי חוף."
+     },
+     "figs": {
+      "seller": "Changhe Aircraft Industries Corporation",
+      "buyer": "PLAN",
+      "item": "Z-8D Wide-Body Helicopter",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-04",
+      "en": "seller: Changhe Aircraft Industries Corporation · buyer: PLAN · item: Z-8D Wide-Body Helicopter · val: Undisclosed · deal_date: 2026-12-02 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Changhe Aircraft Industries Corporation · רוכש/מפעיל: PLAN · מערכת/פרויקט: Z-8D Wide-Body Helicopter · היקף: Undisclosed · תאריך: 2026-12-02 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "This development signifies a shift toward more robust air-assault capabilities for China's marines, allowing for the delivery of vehicles rather than just personnel, which is critical for high-intensity island-landing scenarios.",
+      "he": "פיתוח זה מסמן מעבר ליכולות סער אוויריות משמעותיות יותר עבור הנחתים הסינים, המאפשרות הנחתת כלי רכב ולא רק כוח אדם – יכולת קריטית לתרחישי נחיתה באיים בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "The expansion of Chinese amphibious capabilities is closely monitored by global navies, including Israel, as it reflects broader trends in expeditionary warfare and rapid force projection.",
+      "he": "התרחבות היכולות האמפיביות של סין מנוטרת מקרוב על ידי ציים ברחבי העולם, כולל בישראל, שכן היא משקפת מגמות רחבות יותר בלוחמת חיל משלוח (expeditionary warfare) והקרנת כוח מהירה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/chinese-navy-confirms-z-8d-wide-body-helicopters-role/"
+      }
+     ],
+     "geo": {
+      "lat": 31.23,
+      "lng": 121.47,
+      "label_en": "Shanghai, China",
+      "label_he": "שנגחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Z-8D",
+       "name_he": "Z-8D",
+       "manufacturer": "Changhe Aircraft Industries Corporation",
+       "country": "China",
+       "category_en": "Transport Helicopter",
+       "category_he": "מסוק תובלה",
+       "specs_en": "Wide-body variant of Z-8; internal vehicle transport capability; optimized for Type 075 LHD operations.",
+       "specs_he": "גרסה רחבת-גוף של ה-Z-8; יכולת הובלת רכב פנימית; מותאם לפעילות מספינות Type 075."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3860.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "The Z-8D wide-body helicopter designed for Chinese marine operations.",
+     "photo_caption_he": "מסוק ה-Z-8D רחב-הגוף, שתוכנן עבור פעילות חיל הנחתים הסיני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "Danish Reconnaissance Unit Introduces Virtus Loitering Munition",
+      "he": "יחידת הסיור הדנית מצטיידת בחימוש המשוטט Virtus"
+     },
+     "s": {
+      "en": "The Danish Intelligence Regiment has completed training on the Virtus loitering munition system, developed by German tech firm STARK.",
+      "he": "רגימנט המודיעין הדני השלים הכשרה על מערכת החימוש המשוטט Virtus, שפותחה על ידי חברת הטכנולוגיה הגרמנית STARK."
+     },
+     "what": {
+      "en": "Members of the Reconnaissance Regiment in Varde are the first Danish units to be certified as operators for the Virtus system. The system provides tactical units with organic precision strike and surveillance capabilities, allowing for the engagement of targets beyond line-of-sight.",
+      "he": "לוחמי רגימנט הסיור בוארדה הם הכוחות הדניים הראשונים שהוסמכו כמפעילי מערכת ה-Virtus. המערכת מקנה ליחידות טקטיות יכולות תקיפה מדויקת ואיסוף אורגניות, המאפשרות תקיפת מטרות מעבר לקו הראייה (BLOS)."
+     },
+     "figs": {
+      "seller": "STARK (Germany)",
+      "buyer": "Danish Armed Forces",
+      "item": "Virtus Loitering Munition",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: STARK (Germany) · buyer: Danish Armed Forces · item: Virtus Loitering Munition · val: Undisclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: STARK (Germany) · רוכש/מפעיל: Danish Armed Forces · מערכת/פרויקט: Virtus Loitering Munition · היקף: Undisclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "This marks Denmark's first operational integration of loitering munitions, reflecting a NATO-wide trend of equipping lower-level tactical units with 'kamikaze' drone capabilities.",
+      "he": "זהו השילוב המבצעי הראשון של חימוש משוטט בדנמרק, המשקף מגמה כלל-נאט״וית של הצטיידות יחידות טקטיות בדרגים הנמוכים ביכולות כטב״ם ״מתאבד״."
+     },
+     "israel": {
+      "en": "Israel is a pioneer in loitering munitions (e.g., Harop, Hero); the adoption of similar systems by NATO allies like Denmark validates the operational concept pioneered by Israeli industry.",
+      "he": "ישראל היא חלוצה בתחום החימוש המשוטט (לדוגמה ה-Harop וה-Hero); אימוץ מערכות דומות על ידי בעלות ברית בנאט״ו, דוגמת דנמרק, מתקף את התפיסה המבצעית שהובילו התעשיות הביטחוניות הישראליות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/daenische-aufklaerungstruppe-fuehrt-loitering-munition-system-virtus-ein/"
+      }
+     ],
+     "geo": {
+      "lat": 55.62,
+      "lng": 8.48,
+      "label_en": "Varde, Denmark",
+      "label_he": "וארדה, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "Virtus",
+       "name_he": "וירטוס",
+       "manufacturer": "STARK",
+       "country": "Germany",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Tactical loitering munition; integrated ISR and strike; man-portable.",
+       "specs_he": "חימוש משוטט טקטי; יכולות איסוף ותקיפה משולבות; נישא על ידי אדם."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Loitering-Munition-System-Virtus-von-STARK_Bild_Danish-Defence-Command.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Danish Defense Command",
+     "photo_credit_he": "תמונה: פיקוד ההגנה הדני",
+     "photo_caption_en": "Danish soldiers training with the new Virtus loitering munition system.",
+     "photo_caption_he": "חיילים דנים במהלך אימון עם מערכת החימוש המשוטט החדשה Virtus.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Nuclear Infrastructure",
+     "typeHe": "תשתית גרעינית",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Five killed in fire at Russia's Sarov nuclear weapons design center",
+      "he": "בקיצור: חמישה הרוגים בשריפה במרכז לפיתוח נשק גרעיני בסרוב, רוסיה"
+     },
+     "s": {
+      "en": "A fire at the VNIIEF facility in the closed city of Sarov killed five workers during scheduled maintenance; officials claim no radiation threat.",
+      "he": "שריפה במתקן ה-VNIIEF בעיר הסגורה סרוב גבתה את חייהם של חמישה עובדים במהלך עבודות תחזוקה שוטפות; גורמים רשמיים מסרו כי לא נשקפת סכנת קרינה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/five-killed-at-russias-main-nuclear-weapons-center-in-sarov/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3862.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 55.9417,
+      "lng": 37.4539,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1200__c3",
+       "name_en": "Nuclear Infrastructure",
+       "name_he": "תשתית גרעינית",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Procurement",
+     "typeHe": "רכש",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Nine EU nations request 12.1 billion EUR in SAFE defense loans",
+      "he": "בקיצור: תשע ממדינות האיחוד האירופי מבקשות הלוואות ביטחוניות בסך 12.1 מיליארד אירו במסגרת תוכנית SAFE"
+     },
+     "s": {
+      "en": "The European Commission received requests for additional defense financing to support rapid rearmament and industrial capacity across member states.",
+      "he": "הנציבות האירופית קיבלה בקשות למימון ביטחוני נוסף במטרה לתמוך בתהליכי התחמשות מחדש מהירים ובהרחבת היכולת התעשייתית במדינות החברות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/safe-neun-laender-beantragen-weitere-eu-ruestungskredite-in-hoehe-von-121-milliarden-euro/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Flugabwehrpanzer-Gepard_Bild_MoD-Romania-474x311.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 32.1649,
+      "lng": 34.643,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1200__c4",
+       "name_en": "Procurement",
+       "name_he": "רכש",
+       "manufacturer": "EU",
+       "country": "EU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 4 briefly noted.",
+     "Country focus: Germany (SAFE loans, Virtus), France (SLAM-F, Reaper), Poland (Barracuda), China (Z-8D)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 4 בקצרה.",
+     "מיקוד מדינות: גרמניה (הלוואות SAFE, וירטוס), צרפת (SLAM-F, ריפר), פולין (ברקודה), סין (Z-8D)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of Z-8D into Type 075 air groups for South China Sea exercises.",
+     "Timeline for first flight of the re-engined B-52J prototype in San Antonio.",
+     "Establishment of the Barracuda-500 production line in Poland by PGZ.",
+     "Operational testing of the SLAM-F unmanned mine warfare system in the Atlantic."
+    ],
+    "he": [
+     "שילוב ה-Z-8D בקבוצות האוויר של ספינות ה-Type 075 לתרגילים בים סין הדרומי.",
+     "לוח זמנים לטיסה ראשונה של אב-הטיפוס B-52J עם המנועים החדשים בסן אנטוניו.",
+     "הקמת קו הייצור של ה-Barracuda-500 בפולין על ידי PGZ.",
+     "ניסויים מבצעיים של מערכת לוחמת המוקשים הבלתי מאוישת SLAM-F באוקיינוס האטלנטי."
+    ]
+   },
+   "edition_key": "2026-12-04-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3860.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The Z-8D wide-body helicopter designed for Chinese marine operations.",
+     "caption_he": "מסוק ה-Z-8D רחב-הגוף, שתוכנן עבור פעילות חיל הנחתים הסיני.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Z-8D transport helicopter in flight",
+     "context_reason": "The image depicts a Z-8 series helicopter, which is the subject of the article regarding the Chinese Navy's operational use of the Z-8D variant.",
+     "dimensions": "1400x848",
+     "local_src": "img/2026-12-04-1200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3859.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A B-52 bomber arriving at Boeing's facility for the re-engining program.",
+     "caption_he": "מפציץ B-52 מגיע למתקן בואינג כחלק מתוכנית החלפת המנועים.",
+     "credit_en": "Photo: U.S. Air Force",
+     "credit_he": "תמונה: חיל האוויר האמריקאי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "B-52 Stratofortress landing with drag chute deployed",
+     "context_reason": "The image shows a B-52 Stratofortress, which is the exact aircraft system described in the headline and summary.",
+     "dimensions": "1400x915",
+     "local_src": "img/2026-12-04-1200/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Marschflugkoerper-Barracuda-500_Bild_PGZ.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The Barracuda-500 cruise missile, now slated for production in Poland.",
+     "caption_he": "טיל השיוט Barracuda-500, המיועד כעת לייצור בפולין.",
+     "credit_en": "Photo: Anduril Industries",
+     "credit_he": "תמונה: אנדוריל תעשיות",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "pgz und anduril schließen vertrag zur produktion des marschflugkörpers barracuda-500 in polen",
+     "context_reason": "Article photo matched keywords: pgz, anduril, barracuda-500, and",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-04-1200/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Loitering-Munition-System-Virtus-von-STARK_Bild_Danish-Defence-Command.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Danish soldiers training with the new Virtus loitering munition system.",
+     "caption_he": "חיילים דנים במהלך אימון עם מערכת החימוש המשוטט החדשה Virtus.",
+     "credit_en": "Photo: Danish Defense Command",
+     "credit_he": "תמונה: פיקוד ההגנה הדני",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Danish soldiers training with the Virtus loitering munition system",
+     "context_reason": "The image directly depicts military personnel handling the specific loitering munition system mentioned in the article headline and summary.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-04-1200/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/2026_MBST_292_U_002_012.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The inauguration of the SLAM-F Shore Operation Center in Brest.",
+     "caption_he": "טקס חנוכת מרכז המבצעים החופי SLAM-F בברסט.",
+     "credit_en": "Photo: Naval News via YouTube",
+     "credit_he": "תמונה: Naval News דרך יוטיוב",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "French Navy personnel at an inauguration ceremony for the SLAM-F flotilla",
+     "context_reason": "The image shows an official French Navy ceremony, which directly corresponds to the inauguration of the SLAM-F naval drone flotilla mentioned in the headline.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-04-1200/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ima_8be6e99-scaled.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "Representatives from Naval Group and ASMAR signing the MoU in Chile.",
+     "caption_he": "נציגי Naval Group ו-ASMAR במעמד החתימה על מזכר ההבנות בצ׳ילה.",
+     "credit_en": "Photo: Naval Group",
+     "credit_he": "תמונה: נאבאל גרופ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Representatives from Naval Group and ASMAR signing a Memorandum of Understanding",
+     "context_reason": "The image shows the official signing ceremony between the two companies mentioned in the headline, with relevant flags and branding present.",
+     "dimensions": "1600x1445",
+     "local_src": "img/2026-12-04-1200/D2.jpg"
+    },
+    "C3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3862.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Five killed at Russia's main nuclear weapons center in Sarov",
+     "caption_he": "בקיצור: חמישה הרוגים בשריפה במרכז לפיתוח נשק גרעיני בסרוב, רוסיה",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Satellite view of the VNIIEF nuclear research facility in Sarov",
+     "context_reason": "The image provides a relevant aerial view of the specific facility mentioned in the headline, which is standard for reporting on sensitive defense locations.",
+     "dimensions": "1400x1040",
+     "local_src": "img/2026-12-04-1200/C3.jpg"
+    },
+    "C4": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Flugabwehrpanzer-Gepard_Bild_MoD-Romania-474x311.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Flugabwehrkanonenpanzer Gepard",
+     "caption_he": "בקיצור: תשע ממדינות האיחוד האירופי מבקשות הלוואות ביטחוניות בסך 12.1 מיליארד אירו במסגרת תוכנית SAFE",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "flugabwehrkanonenpanzer gepard",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "474x311",
+     "local_src": "img/2026-12-04-1200/C4.jpg"
+    },
+    "B3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3857.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "French Reaper drone starts patrolling the Red Sea from Djibouti",
+     "caption_he": "בקיצור: כטב״ם MQ-9 ריפר (Reaper) צרפתי החל בטיסות סיור מעל הים האדום מבסיסו בג׳יבוטי",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "french reaper drone starts patrolling the red sea from djibouti",
+     "context_reason": "Article photo matched keywords: the, red, french, reaper",
+     "dimensions": "1400x967",
+     "local_src": "img/2026-12-04-1200/B3.jpg"
+    }
+   }
+  },
   "2026-12-04-1130": {
    "date": "2026-12-04",
    "slot": "1130",
@@ -8949,9 +9432,10 @@
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Naval News",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-0600"
+      "2026-12-04-0600",
+      "2026-12-04-1200"
      ],
      "_all_countries": [
       "cl",
@@ -8970,6 +9454,14 @@
        },
        "t": "Naval Technology",
        "edition": "2026-12-04-0600"
+      },
+      {
+       "h": {
+        "en": "Naval Group and ASMAR Sign MoU for Naval Autonomous Systems",
+        "he": "Naval Group ו-ASMAR חתמו על מזכר הבנות (MoU) לפיתוח מערכות ימיות אוטונומיות"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-04-1200"
       }
      ]
     },
@@ -9389,7 +9881,29 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_url": ""
+     "photo_url": "",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1200"
+     ],
+     "_all_countries": [
+      "ca"
+     ],
+     "_merged_facts": [
+      "The first cohort of Royal Canadian Air Force personnel has finished training on Australia's Jindalee Operational Radar Network. This collaboration enhances Canada's expertise in over-the-horizon radar (OTHR) technology for long-range surveillance.",
+      "Canadian personnel have finished training on Australia's Jindalee Operational Radar Network (JORN), enhancing over-the-horizon radar expertise.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: First RCAF cohort completes specialist JORN radar training in Australia",
+        "he": "בקיצור: המחזור הראשון של חיל האוויר המלכותי הקנדי (RCAF) השלים הכשרה ייעודית על מכ״ם ה-JORN באוסטרליה"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-04-1200"
+      }
+     ]
     },
     {
      "id": "D2",
@@ -11935,9 +12449,10 @@
        "specs_he": "‏מפעיל: חיל האוויר והחלל הצרפתי • בסיס: BA 188 בג'יבוטי • פלטפורמה: MQ-9 Reaper (עד 32 שעות שהייה) • גזרה: קרן אפריקה והים האדום • תאריך דיווח: ‪03.12.2026‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-2100"
+      "2026-12-03-2100",
+      "2026-12-04-1200"
      ],
      "_all_countries": [
       "djibouti",
@@ -11956,6 +12471,14 @@
        },
        "t": "Defence Blog",
        "edition": "2026-12-03-2100"
+      },
+      {
+       "h": {
+        "en": "Briefly noted: French MQ-9 Reaper begins Red Sea patrols from Djibouti",
+        "he": "בקיצור: כטב״ם MQ-9 ריפר (Reaper) צרפתי החל בטיסות סיור מעל הים האדום מבסיסו בג׳יבוטי"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-04-1200"
       }
      ]
     },
@@ -12546,7 +13069,7 @@
     {
      "id": "D4",
      "domain": "naval",
-     "priority": "std",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -12570,7 +13093,11 @@
      },
      "figs": {
       "en": "Operator: French Navy (FADN, Brest) • Contractor: Thales (OCCAR MMCM / SLAM-F) • Systems: 12m USVs, SAMDIS sonar, AUVs, MiMap AI & Shore Operation Center • Strategic Mission: SSBN transit route protection • Report Date: 2026-12-02.",
-      "he": "‏מפעילה: הצי הצרפתי (שייטת FADN, ברסט) • ספקית: Thales (תוכנית MMCM/SLAM-F) • מערכות: כשב\"מי 12 מ', סונאר SAMDIS, AUV ומרכז שליטה חופי • ייעוד: אבטחת נתיבי SSBN • תאריך דיווח: ‪02.12.2026‬."
+      "he": "‏מפעילה: הצי הצרפתי (שייטת FADN, ברסט) • ספקית: Thales (תוכנית MMCM/SLAM-F) • מערכות: כשב\"מי 12 מ', סונאר SAMDIS, AUV ומרכז שליטה חופי • ייעוד: אבטחת נתיבי SSBN • תאריך דיווח: ‪02.12.2026‬.",
+      "val": "Undisclosed",
+      "seller": "Thales",
+      "buyer": "French Navy",
+      "item": "SLAM-F Shore Operation Center"
      },
      "why": {
       "en": "Moves European autonomous mine-countermeasures from R&D prototypes into permanent operational flotilla command guarding strategic nuclear-deterrent waters.",
@@ -12581,6 +13108,10 @@
       "he": "אין השלכה ישירה."
      },
      "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/"
+      },
       {
        "t": "Opex360 (FR)",
        "u": "https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/"
@@ -12611,6 +13142,28 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Operator: French Navy (FADN, Brest) • Contractor: Thales (OCCAR MMCM / SLAM-F) • Systems: 12m USVs, SAMDIS sonar, AUVs, MiMap AI & Shore Operation Center • Strategic Mission: SSBN transit route protection • Report Date: 2026-12-02.",
        "specs_he": "‏מפעילה: הצי הצרפתי (שייטת FADN, ברסט) • ספקית: Thales (תוכנית MMCM/SLAM-F) • מערכות: כשב\"מי 12 מ', סונאר SAMDIS, AUV ומרכז שליטה חופי • ייעוד: אבטחת נתיבי SSBN • תאריך דיווח: ‪02.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1200"
+     ],
+     "_all_countries": [
+      "fr"
+     ],
+     "_merged_facts": [
+      "Presided over by French Navy Chief Adm. Christophe Cluzel at Brest on Dec 2, France stood up its first naval drone flotilla (FADN) alongside Thales's Shore Operation Center under the Franco-British MMCM/SLAM-F mine-warfare program.",
+      "The French Navy has inaugurated its Atlantic Naval Drone Flotilla and the Thales-built SLAM-F Shore Operation Center to advance unmanned mine warfare.",
+      "Admiral Christophe Cluzel officially inaugurated the unit, which will manage a fleet of unmanned surface and underwater vehicles (USVs/UUVs) for mine countermeasures (MCM). The SLAM-F program aims to replace traditional minehunters with a 'system of systems' t"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+        "he": "הצי הצרפתי מקים את פלגת הכטב״מים הימיים SLAM-F בברסט"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-04-1200"
       }
      ]
     },
@@ -16254,7 +16807,7 @@
       "seller": "Anduril Industries",
       "buyer": "Poland (PGZ)",
       "item": "Barracuda-500",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-03",
       "rep_date": "2026-12-03",
       "en": "seller: Anduril Industries · buyer: Poland (PGZ) · item: Barracuda-500 · deal_date: 2026-12-03 · rep_date: 2026-12-03",
@@ -16276,6 +16829,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/polands-pgz-group-says-it-will-gain-long-range-missile-technology-under-barracuda-500-deal-with-anduril/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/pgz-und-anduril-schliessen-vertrag-zur-produktion-des-marschflugkoerpers-barracuda-500-in-polen/"
       }
      ],
      "geo": {
@@ -16306,11 +16863,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-1300",
       "2026-12-03",
-      "2026-12-04-0200"
+      "2026-12-04-0200",
+      "2026-12-04-1200"
      ],
      "_all_countries": [
       "pl",
@@ -16337,6 +16895,14 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "PGZ and Anduril to Produce Barracuda-500 Cruise Missiles in Poland",
+        "he": "PGZ ואנדוריל ייצרו את טילי השיוט Barracuda-500 בפולין"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-04-1200"
       }
      ]
     }
@@ -17809,6 +18375,10 @@
        "u": "https://aviationweek.com/defense/aircraft-propulsion/boeing-start-first-b-52-reengining-modification"
       },
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/first-b-52-bomber-lands-in-texas-to-get-new-engines/"
+      },
+      {
        "t": "Air & Space Forces Magazine",
        "u": "https://www.airandspaceforces.com/first-b-52-arrives-boeing-facility-new-engines/"
       },
@@ -17841,10 +18411,11 @@
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Defence Industry Europe",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03",
-      "2026-12-03-1900"
+      "2026-12-03-1900",
+      "2026-12-04-1200"
      ],
      "_all_countries": [
       "us"
@@ -17870,6 +18441,14 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-03-1900"
+      },
+      {
+       "h": {
+        "en": "First B-52 Bomber Arrives in Texas for Rolls-Royce Engine Integration",
+        "he": "מפציץ B-52 ראשון הגיע לטקסס לצורך שילוב מנועי רולס-רויס (Rolls-Royce)"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-04-1200"
       }
      ]
     },
@@ -44912,82 +45491,6 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      }
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "FR",
-     "countryHe": "צרפת",
-     "type": "Naval Systems & AUVs",
-     "typeHe": "מערכות ימיות ורכבים תת-ימיים",
-     "h": {
-      "en": "Briefly noted: French Defense Startup Arsenals Unveils Modular AUV for Rapid Production",
-      "he": "בקצרה: סטארט-אפ ההגנה הצרפתי Arsenals חושף רכב תת-ימי מודולרי לייצור מהיר"
-     },
-     "s": {
-      "en": "At Euronaval 2026, startup Arsenals presented its modular autonomous underwater vehicle engineered for rapid serial manufacturing.",
-      "he": "בתערוכת יורונאבאל 2026, הסטארט-אפ Arsenals הציג את הרכב התת-ימי האוטונומי המודולרי שלו שתוכנן לייצור סדרתי מהיר."
-     },
-     "what": {
-      "en": "During Euronaval 2026 in Paris, defense startup Arsenals showcased a new modular autonomous underwater vehicle (AUV) architecture designed to slash production times and scale naval surveillance capabilities rapidly.",
-      "he": "במהלך תערוכת יורונאבאל 2026 בפריז, הציג סטארט-אפ ההגנה Arsenals ארכיטקטורה חדשה של רכב תת-ימי אוטונומי (AUV) מודולרי שנועד לקצר את זמני הייצור ולהרחיב במהירות את יכולות הפיקוח הימי."
-     },
-     "figs": {
-      "seller": "Arsenals",
-      "buyer": "Naval Forces",
-      "item": "Modular AUV",
-      "val": "Confidential",
-      "deal_date": "2026-11-26",
-      "rep_date": "2026-11-30",
-      "en": "seller: Arsenals · buyer: Naval Forces · item: Modular AUV · val: Confidential · deal_date: 2026-11-26 · rep_date: 2026-11-30",
-      "he": "יצרן/ספק: Arsenals · רוכש/מפעיל: Naval Forces · מערכת/פרויקט: Modular AUV · היקף: Confidential · תאריך: 2026-11-26 · דיווח: 2026-11-30"
-     },
-     "why": {
-      "en": "Addresses European naval requirements for scalable, cost-effective undersea reconnaissance and mine countermeasures assets.",
-      "he": "עונה על דרישות ימיות אירופיות לנכסי סיור תת-ימיים ונגד מוקשים ניתנים להרחבה ובעלי עלות-תועלת משתלמת."
-     },
-     "israel": {
-      "en": "Highlights the growing role of defense tech startups in accelerating maritime autonomous hardware development.",
-      "he": "מציג את תפקידם הגובר של סטארט-אפים בתחום הטכנולוגיה הביטחונית בהאצת פיתוח חומרה ימית אוטונומית."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/euronaval-2026-french-startup-arsenals-unveils-modular-auv/"
-      }
-     ],
-     "geo": {
-      "lat": 48.8566,
-      "lng": 2.3522,
-      "label_en": "Paris, France",
-      "label_he": "פריז, צרפת"
-     },
-     "systems": [
-      {
-       "name_en": "Arsenals Modular AUV",
-       "name_en_he": "רכב תת-ימי מודולרי Arsenals",
-       "manufacturer": "Arsenals",
-       "country": "France",
-       "category_en": "Autonomous Underwater Vehicle",
-       "category_he": "רכב תת-ימי אוטונומי",
-       "specs_en": "Open architecture modular payloads; rapid assembly hull design.",
-       "specs_en_he": "מטענים ייעודיים מודולריים בארכיטקטורה פתוחה; עיצוב גוף להרכבה מהירה."
-      }
-     ],
-     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/Arsenals-Unveils-Modular-AUV-Designed-for-Rapid-Production.jpg",
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: Naval News",
-     "photo_credit_he": "תמונה: נאוואל ניוז",
-     "photo_caption_en": "Arsenals modular AUV displayed at Euronaval 2026.",
-     "photo_caption_he": "הרכב התת-ימי המודולרי של Arsenals מוצג ביורונאבאל 2026.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
     }
    ],
    "runnotes": {
@@ -63352,6 +63855,10 @@
       },
       {
        "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/euronaval-2026-french-startup-arsenals-unveils-modular-auv/"
+      },
+      {
+       "t": "Naval News",
        "u": "https://x.com/navalnewscom/status/2126600309334266125"
       },
       {
@@ -63383,12 +63890,14 @@
        "specs_he": "יצרן/ספק: יורואטלס / EvoLogics · מערכת/פרויקט: Greyshark Bravo UUV · דיווח: 2026-11-26"
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-11-28-1130"
+      "2026-11-28-1130",
+      "2026-11-30-0100"
      ],
      "_all_countries": [
-      "de"
+      "de",
+      "fr"
      ],
      "_merged_facts": [
       "Euroatlas and EvoLogics have moved the battery-powered Greyshark Bravo autonomous underwater vehicle (AUV) into series production. First deliveries are scheduled for late 2026.",
@@ -63403,6 +63912,14 @@
        },
        "t": "Naval News",
        "edition": "2026-11-28-1130"
+      },
+      {
+       "h": {
+        "en": "Briefly noted: French Defense Startup Arsenals Unveils Modular AUV for Rapid Production",
+        "he": "בקצרה: סטארט-אפ ההגנה הצרפתי Arsenals חושף רכב תת-ימי מודולרי לייצור מהיר"
+       },
+       "t": "Naval News",
+       "edition": "2026-11-30-0100"
       }
      ]
     },
@@ -131788,73 +132305,6 @@
        "specs_he": "מפתחת: חברת Bureau 1440 • מערך לווייני: רשת LEO ריבונית לפס רחב (מעל 30 לוויינים פעילים במסלול) • שילוב: טרמינלים לווייניים ממוזערים בגוף רחפני גראן/שהאד • יכולות: עדכון נתיב טיסה בזמן אמת, שידור וידאו חי וחסינות מחסימות ל\"א ו-GPS • מגבלה: חלונות קישוריות מקוטעים (שעה עד שעתיים בכל מעבר לוויין) • תאריך דיווח: 2026-11-07"
       }
      ]
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "France",
-     "countryHe": "צרפת",
-     "type": "Naval Air Defense / Surface Combatant Upgrade",
-     "typeHe": "הגנה אווירית ימית / שדרוג פריגטות קרב",
-     "date": "2026-11-07",
-     "h": {
-      "en": "French DGA finalizes contract with Naval Group and MBDA at Euronaval 2026 to double Aster missile capacity on FDI frigates from 16 to 32 VLS cells",
-      "he": "מנהלת הרכש הביטחוני של צרפת חתמה על חוזה רשמי בתערוכת יורונאבאל להכפלת מלאי טילי היירוט בפריגטות ה-FDI מ-16 ל-32 תאי שיגור אנכיים"
-     },
-     "what": {
-      "en": "The French Directorate General of Armaments (DGA) officially finalized a major contract with Naval Group and MBDA at Euronaval 2026 to double the surface-to-air missile magazine depth of the French Navy's five Defense and Intervention Frigates (FDI). Under the formal agreement, the ships' Vertical Launch System (VLS) capacity will expand from 16 to 32 Sylver A50 cells capable of launching Aster 15 and Aster 30 interceptors. The contract locks in the 32-cell installation for hulls four and five during construction, while establishing a dedicated retrofit framework for the first three frigates, led by the first-in-class Amiral Ronarc'h.",
-      "he": "מנהלת הרכש הביטחוני הצרפתית (DGA) חתמה על חוזה רשמי עם Naval Group ו-MBDA במסגרת תערוכת Euronaval 2026 להכפלת קיבולת טילי הנ\"מ של חמש פריגטות ההגנה וההתערבות (FDI) של הצי הצרפתי. במסגרת ההסכם, יוכפל מספר תאי השיגור האנכי (VLS) מ-16 ל-32 תאים מדגם Sylver A50, המותאמים לשיגור מיירטי Aster 15 ו-Aster 30 ארוכי טווח. החוזה מעגן את התקנת 32 התאים בספינות 4 ו-5 כבר במספנה, לצד מתווה שדרוג והסבה של שלוש הפריגטות הראשונות, בראשן ספינת הדגל Amiral Ronarc'h."
-     },
-     "figs": {
-      "en": "Buyer: French Directorate General of Armaments (DGA) • Contractors: Naval Group and MBDA • Class: Frégate de Défense et d'Intervention (FDI; 4,500-ton data-centric combatants) • VLS modification: Doubled from 16 to 32 Sylver A50 vertical launch cells • Munitions: Mixed load of MBDA Aster 15 and Aster 30 Block 1 NT interceptors • Execution: Built into hulls 4-5 at Lorient shipyard; scheduled retrofits for hulls 1-3 • Report date: 2026-11-07",
-      "he": "רוכשת: מנהלת הרכש הצרפתית (DGA) • קבלניות: Naval Group ו-MBDA • סדרה: פריגטות FDI במשקל 4,500 טון • שינוי משגרים: הכפלה מ-16 ל-32 תאי שיגור אנכיים Sylver A50 • חימוש: שילוב מיירטי MBDA מדגם Aster 15 ו-Aster 30 NT • ביצוע: שילוב מובנה בספינות 4 ו-5 במספנות לוריאן ושדרוג ספינות 1-3 • תאריך דיווח: 2026-11-07"
-     },
-     "why": {
-      "en": "High-intensity naval combat experiences in the Red Sea against Houthi anti-ship ballistic missiles and saturation drone swarms demonstrated that 16 VLS cells leave major surface combatants critically magazine-constrained after only a few engagements. Doubling to 32 cells restores operational autonomy and survivability in contested littoral zones.",
-      "he": "הניסיון המבצעי בים האדום מול טילי חוף-ים בליסטיים ונחילי כטב\"מים של החות'ים הוכיח כי 16 תאי שיגור אינם מספקים עומק מחסנית לעימותים ממושכים ומסכנים את שרידות הספינה. הכפלת התאים ל-32 מעניקה עומק הגנתי חיוני בעת שהייה ממושכת בזירות מאוימות."
-     },
-     "israel": {
-      "en": "Directly parallels the Israeli Navy's design doctrine on the Sa'ar 6 corvettes, which prioritize dense multi-tier air defense loadouts (32 Barak MX and 40 C-Dome interceptors on a compact 2,000-ton hull) to defeat multi-axis saturation strikes.",
-      "he": "תואם במדויק את תפיסת ההגנה של חיל הים הישראלי בקורבטות סער 6, המשלבות עומק מחסנית יירוט יוצא דופן (32 טילי ברק MX ו-40 מיירטי כיפת מגן על גוף קומפקטי של 2,000 טון) להגנה מפני מטחי רוויה."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/france-orders-32-aster-missiles-upgrade-fdi-frigates/"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED — official DGA announcement and Naval Group contract signing at Euronaval 2026.",
-      "he": "מאומת — הודעה רשמית של DGA וחתימת חוזה ביורונאבאל 2026 עם Naval Group."
-     },
-     "s": {
-      "en": "French DGA doubles Aster missile VLS capacity on FDI frigates from 16 to 32 cells at Euronaval 2026",
-      "he": "מנהלת הרכש הצרפתית DGA הכפילה את תאי היירוט בפריגטות ה-FDI מ-16 ל-32"
-     },
-     "geo": {
-      "lat": 48.7654,
-      "lng": 2.2338,
-      "label_en": "France (DGA / Paris)",
-      "label_he": "צרפת (DGA / פריז)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-07-evening__d1",
-       "name_en": "Naval Air Defense / Surface Combatant Upgrade",
-       "name_he": "הגנה אווירית ימית / שדרוג פריגטות קרב",
-       "manufacturer": "France",
-       "country": "France",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "Buyer: French Directorate General of Armaments (DGA) • Contractors: Naval Group and MBDA • Class: Frégate de Défense et d'Intervention (FDI; 4,500-ton data-centric combatants) • VLS modification: Doubled from 16 to 32 Sylver A50 vertical launch cells • Munitions: Mixed load of MBDA Aster 15 and Aster 30 Block 1 NT interceptors • Execution: Built into hulls 4-5 at Lorient shipyard; scheduled retrofits for hulls 1-3 • Report date: 2026-11-07",
-       "specs_he": "רוכשת: מנהלת הרכש הצרפתית (DGA) • קבלניות: Naval Group ו-MBDA • סדרה: פריגטות FDI במשקל 4,500 טון • שינוי משגרים: הכפלה מ-16 ל-32 תאי שיגור אנכיים Sylver A50 • חימוש: שילוב מיירטי MBDA מדגם Aster 15 ו-Aster 30 NT • ביצוע: שילוב מובנה בספינות 4 ו-5 במספנות לוריאן ושדרוג ספינות 1-3 • תאריך דיווח: 2026-11-07"
-      }
-     ]
     }
    ],
    "digest": {
@@ -132878,6 +133328,10 @@
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/mdcn-mk-2-frankreich-will-neue-version-des-marine-marschflugkoerpers-mdcn-einfuehren/"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/france-orders-32-aster-missiles-upgrade-fdi-frigates/"
       }
      ],
      "note": {
@@ -132905,6 +133359,28 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Designation: MBDA MdCN Mk 2 / NCM Mk 2 • Range: >1,000 km (>620 miles) • Speed: High subsonic • Guidance: Anti-jam GNSS, advanced terrain contour matching, and Fastrike AI mission planning • Launch compatibility: Existing SYLVER A70 vertical launch cells (FREMM frigates) and 533mm torpedo tubes (Suffren SSNs) • Delivery: Starting in 2030 across multi-year framework. Report date: 2026-11-06.",
        "specs_he": "דגם: MBDA MdCN Mk 2 • טווח: מעל 1,000 ק\"מ • מהירות: תת-קולית גבוהה • הנחיה: ניווט לווייני מוגן חסימות, התאמת תוואי שטח ואופטימיזציית תקיפה אוטונומית (Fastrike) • תאימות שיגור: תאי שיגור אנכיים SYLVER A70 בפריגטות FREMM וצינורות טורפדו 533 מ\"מ בצוללות Suffren • תחילת אספקה: שנת 2030 במסגרת רב-שנתית • תאריך דיווח: 2026-11-06."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-07-evening"
+     ],
+     "_all_countries": [
+      "fr"
+     ],
+     "_merged_facts": [
+      "French DGA confirms agreement with MBDA for next-gen MdCN Mk 2 naval cruise missiles (>1,000 km)",
+      "French DGA doubles Aster missile VLS capacity on FDI frigates from 16 to 32 cells at Euronaval 2026",
+      "The French Directorate General of Armaments (DGA) officially finalized a major contract with Naval Group and MBDA at Euronaval 2026 to double the surface-to-air missile magazine depth of the French Navy's five Defense and Intervention Frigates (FDI). Under the"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "French DGA finalizes contract with Naval Group and MBDA at Euronaval 2026 to double Aster missile capacity on FDI frigates from 16 to 32 VLS cells",
+        "he": "מנהלת הרכש הביטחוני של צרפת חתמה על חוזה רשמי בתערוכת יורונאבאל להכפלת מלאי טילי היירוט בפריגטות ה-FDI מ-16 ל-32 תאי שיגור אנכיים"
+       },
+       "t": "Naval News",
+       "edition": "2026-11-07-evening"
       }
      ]
     },
@@ -145115,81 +145591,6 @@
      ]
     },
     {
-     "id": "D11",
-     "domain": "naval",
-     "priority": "std",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "Sweden",
-     "countryHe": "שוודיה",
-     "type": "Product Launch",
-     "typeHe": "השקת מוצר",
-     "date": "2026-11-03",
-     "h": {
-      "en": "Saab launches 'Ocean Barrier' scalable seabed and underwater surveillance architecture integrated with 9LV combat management system",
-      "he": "סאאב השיקה את 'Ocean Barrier'—ארכיטקטורת מעקב תת-ימית ומעמקים מודולרית המשולבת במערכת ניהול הקרב 9LV"
-     },
-     "what": {
-      "en": "Swedish defense group Saab unveiled 'Ocean Barrier' at Euronaval 2026—a multi-layered undersea surveillance and critical underwater infrastructure protection architecture designed for littoral seas, Baltic maritime corridors, and offshore energy fields. The system unifies seabed acoustic hydrophone arrays, autonomous underwater gliders, AUVs, and magnetic anomaly sensors into a persistent situational awareness network, feeding directly into Saab's 9LV naval Combat Management System (CMS) and national maritime operations centers to autonomously track covert submarine and diver intrusions.",
-      "he": "קבוצת הביטחון השוודית סאאב (Saab) חשפה בתערוכת Euronaval 2026 את 'Ocean Barrier'—ארכיטקטורה מודולרית ורב-שכבתית למעקב תת-ימי ולהגנה על תשתיות קריטיות בקרקעית הים, המיועדת למים רדודים, לים הבלטי ולחוות אנרגיה ימיות. המערכת משלבת מערכי הידרופונים מעוגנים בקרקעית הים, דאונים תת-ימיים אוטונומיים, צוללות זעירות וחיישנים מגנטיים לרשת מודיעין תת-ימית אחודה, המזינה נתונים בזמן אמת ישירות למערכת ניהול הקרב 9LV של סאאב ולמפקדות ימיות לאומיות לזיהוי חדירות של צוללות וצוללנים."
-     },
-     "figs": {
-      "en": "System concept: Saab Ocean Barrier seabed-to-surface sensor network. Integrated sensors: Seabed fiber-optic hydrophone lines, autonomous underwater gliders, magnetic barrier sensors, and sonobuoy gateways. Data integration: Real-time track fusion via Saab 9LV CMS and automated acoustic AI classification algorithms. Target environment: Shallow-water archipelagos and offshore wind farms.",
-      "he": "תפיסת מערכת: רשת חיישנים תת-ימית אחודה Ocean Barrier. חיישנים משולבים: כבלי הידרופונים סיב-אופטיים בקרקעית, דאונים אוטונומיים, מחסומים מגנטיים ומצופי ממסר. עיבוד נתונים: היתוך ערוצי מעקב בזמן אמת באמצעות שו\"ב 9LV ואלגוריתמי AI לסיווג חתימות אקוסטיות. סביבת פעולה: מים רדודים ומתקני אנרגיה ימיים."
-     },
-     "why": {
-      "en": "Provides a turnkey, sovereign answer to escalating Russian hybrid sabotage threats against European subsea gas pipelines and telecommunication cables.",
-      "he": "מספק מענה מערכתי ריבוני לאיומי החבלה ההיברידיים של רוסיה כנגד צינורות גז וכבלי תקשורת אינטרנט בקרקעית הים הבלטי והים הצפוני."
-     },
-     "israel": {
-      "en": "Direct technological relevance to Israel's offshore gas field security and subsea critical infrastructure defense architectures.",
-      "he": "רלוונטיות טכנולוגית ישירה למערך האבטחה של אסדות הגז והתשתיות התת-ימיות של ישראל במזרח הים התיכון."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/11/euronaval-2026-saab-launches-ocean-barrier-underwater-surveillance-system/"
-      },
-      {
-       "t": "EDR On-Line",
-       "u": "https://www.edrmagazine.eu/saab-ocean-barrier-securing-the-seabed-at-euronaval-2026"
-      },
-      {
-       "t": "Saab Group Press",
-       "u": "https://www.saab.com/newsroom/press-releases/2026/saab-launches-ocean-barrier-for-underwater-infrastructure-protection"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED: Official release and technical briefing by Saab at Euronaval 2026.",
-      "he": "מאומת: הודעה רשמית ותדרוך טכנולוגי של סאאב בתערוכת Euronaval 2026."
-     },
-     "s": {
-      "en": "Saab launches 'Ocean Barrier' scalable seabed and underwater surveillance architecture integrated with 9LV combat management system",
-      "he": "סאאב השיקה את 'Ocean Barrier'—ארכיטקטורת מעקב תת-ימית ומעמקים מודולרית המשולבת במערכת ניהול הקרב 9LV"
-     },
-     "geo": {
-      "lat": 59.2342,
-      "lng": 18.14,
-      "label_en": "Sweden (FMV / Stockholm)",
-      "label_he": "שוודיה (FMV / שטוקהולם)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-03__d11",
-       "name_en": "Product Launch",
-       "name_he": "השקת מוצר",
-       "manufacturer": "Sweden",
-       "country": "Sweden",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "System concept: Saab Ocean Barrier seabed-to-surface sensor network. Integrated sensors: Seabed fiber-optic hydrophone lines, autonomous underwater gliders, magnetic barrier sensors, and sonobuoy gateways. Data integration: Real-time track fusion via Saab 9LV CMS and automated acoustic AI classification algorithms. Target environment: Shallow-water archipelagos and offshore wind farms.",
-       "specs_he": "תפיסת מערכת: רשת חיישנים תת-ימית אחודה Ocean Barrier. חיישנים משולבים: כבלי הידרופונים סיב-אופטיים בקרקעית, דאונים אוטונומיים, מחסומים מגנטיים ומצופי ממסר. עיבוד נתונים: היתוך ערוצי מעקב בזמן אמת באמצעות שו\"ב 9LV ואלגוריתמי AI לסיווג חתימות אקוסטיות. סביבת פעולה: מים רדודים ומתקני אנרגיה ימיים."
-      }
-     ]
-    },
-    {
      "id": "D13",
      "domain": "naval",
      "priority": "std",
@@ -151339,16 +151740,28 @@
      },
      "src": [
       {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/event-news/euronaval-2026/2026/10/saabs-ocean-barrier-concept-builds-multi-layered-sensing-construct-for-maritime-border-security/"
-      },
-      {
        "t": "Saab Official Announcement",
        "u": "https://www.saab.com/newsroom/press-releases/2026/saab-launches-ocean-barrier-underwater-security-solution"
       },
       {
+       "t": "Saab Group Press",
+       "u": "https://www.saab.com/newsroom/press-releases/2026/saab-launches-ocean-barrier-for-underwater-infrastructure-protection"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/event-news/euronaval-2026/2026/10/saabs-ocean-barrier-concept-builds-multi-layered-sensing-construct-for-maritime-border-security/"
+      },
+      {
        "t": "Janes",
        "u": "https://www.janes.com/osint-insights/defence-news/naval-weapons/euronaval-2026-saab-reveals-ocean-barrier-concept"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/11/euronaval-2026-saab-launches-ocean-barrier-underwater-surveillance-system/"
+      },
+      {
+       "t": "EDR On-Line",
+       "u": "https://www.edrmagazine.eu/saab-ocean-barrier-securing-the-seabed-at-euronaval-2026"
       }
      ],
      "note": {
@@ -151376,6 +151789,28 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Developer: Saab (Sweden). Functional layers: 3 perimeters (Detect, Prevent, Protect). Sensor suite: Agnostic acoustic array network, high-frequency active sonars, electric/magnetic field detectors. Scalability: Adaptable from localized port/harbor protection to national maritime border perimeters. Interface: Direct open-architecture link to naval C2 and Coastal Surveillance Systems.",
        "specs_he": "מפתחת: Saab (שוודיה). מעגלי פעולה: 3 שכבות מתואמות (גילוי, מניעה והגנה). חיישנים: רשת סונאר אקוסטית מבוזרת, סונארים אקטיביים בתדר גבוה לגילוי צוללנים, וחיישנים אלקטרו-מגנטיים. גמישות פריסה: מותאמת מהגנה נקודתית על נמלים ומתקני אנרגיה ועד פריסה לאורך קווי חוף לאומיים שלמים. ממשק: חיבור קוד פתוח למערכות שו\"ב ימיות ומערכי הגנת חופים קיימים."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-03"
+     ],
+     "_all_countries": [
+      "se"
+     ],
+     "_merged_facts": [
+      "Saab introduced 'Ocean Barrier', an underwater sensor and perimeter defense architecture for critical subsea infrastructure and maritime borders at Euronaval 2026.",
+      "Saab launches 'Ocean Barrier' scalable seabed and underwater surveillance architecture integrated with 9LV combat management system",
+      "Swedish defense group Saab unveiled 'Ocean Barrier' at Euronaval 2026—a multi-layered undersea surveillance and critical underwater infrastructure protection architecture designed for littoral seas, Baltic maritime corridors, and offshore energy fields. The sy"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Saab launches 'Ocean Barrier' scalable seabed and underwater surveillance architecture integrated with 9LV combat management system",
+        "he": "סאאב השיקה את 'Ocean Barrier'—ארכיטקטורת מעקב תת-ימית ומעמקים מודולרית המשולבת במערכת ניהול הקרב 9LV"
+       },
+       "t": "Naval News",
+       "edition": "2026-11-03"
       }
      ]
     },
