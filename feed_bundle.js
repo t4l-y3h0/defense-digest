@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1800",
+ "updated_at": "2026-12-04-1900",
  "dates": [
+  "2026-12-04-1900",
   "2026-12-04-1800",
   "2026-12-04",
   "2026-12-04-1700",
@@ -4844,6 +4845,459 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-1900": {
+   "date": "2026-12-04",
+   "slot": "1900",
+   "wstart": "2026-12-04T16:33:00Z",
+   "wend": "2026-12-04T17:33:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems unveils SkyBurst, a new multi-layered counter-UAS effector and specialized ammunition suite.",
+      "China debuts the upgraded J-20A 'Mighty Dragon' stealth fighter at the Zhuhai Airshow, featuring enhanced engine performance.",
+      "The US Army details a comprehensive air defense plan for Guam, including the deployment of 20 Indirect Fire Protection Capability (IFPC) launchers.",
+      "The Indian Navy expands its littoral anti-submarine capabilities with the delivery of two new ASW-SWC vessels."
+     ],
+     "he": [
+      "אלביט מערכות חושפת את SkyBurst, מערכת אפקטורים ותחמושת ייעודית חדשה להגנה אווירית רב-שכבתית מפני כטב״מים.",
+      "סין מציגה לראשונה את מטוס הקרב החמקן המשודרג J-20A ״דרקון אדיר״ בתערוכת ג׳וחאי, עם ביצועי מנוע משופרים.",
+      "צבא ארה״ב מפרט תוכנית הגנה אווירית מקיפה לגואם, הכוללת פריסה של 20 משגרי מערכת הגנה מפני איומים עקיפים (IFPC).",
+      "הצי ההודי מרחיב את יכולות הלוחמה נגד צוללות במים רדודים עם קבלת שתי ספינות ASW-SWC חדשות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Support",
+     "typeHe": "תמיכה אסטרטגית",
+     "h": {
+      "en": "Amentum Wins USD 5.24B US Air Force ICBM Support Contract",
+      "he": "אמנטום זכתה בחוזה תמיכה בטילי ICBM של חיל האוויר האמריקאי בשווי 5.24 מיליארד דולר"
+     },
+     "s": {
+      "en": "Amentum has been awarded a massive task order to provide systems engineering and integration support for the US Air Force's intercontinental ballistic missile (ICBM) programs.",
+      "he": "חברת אמנטום זכתה בחוזה ענק לאספקת הנדסת מערכות ותמיכה באינטגרציה עבור תוכניות הטילים הבליסטיים הבין-יבשתיים (ICBM) של חיל האוויר האמריקאי."
+     },
+     "what": {
+      "en": "The US Air Force has awarded Amentum a task order worth up to USD 5.24 billion. The contract focuses on providing comprehensive systems engineering and integration (SE&I) support across the Air Force's ICBM portfolio, including the aging Minuteman III and the transition to the future Sentinel (LGM-35A) missile system. This support is critical for maintaining the reliability and readiness of the land-based leg of the US nuclear triad.",
+      "he": "חיל האוויר האמריקני העניק לחברת Amentum הזמנת עבודה בשווי של עד 5.24 מיליארד דולר. החוזה מתמקד באספקת שירותי הנדסת מערכות ואינטגרציה (SE&I) מקיפים עבור מערך ה-ICBM של חיל האוויר, הכולל את טילי ה-Minuteman III המתיישנים והמעבר למערכת הטילים העתידית Sentinel (LGM-35A). תמיכה זו קריטית לשימור האמינות והמוכנות של הרכיב הקרקעי בטריאדה הגרעינית של ארה״ב."
+     },
+     "figs": {
+      "seller": "Amentum",
+      "buyer": "US Air Force",
+      "item": "ICBM SE&I Support",
+      "val": "USD 5.24B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Amentum · buyer: US Air Force · item: ICBM SE&I Support · val: USD 5.24B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Amentum · רוכש/מפעיל: US Air Force · מערכת/פרויקט: ICBM SE&I Support · היקף: USD 5.24B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Modernizing the ICBM fleet is a top strategic priority for the US. This contract ensures that the technical integration between legacy systems and next-generation platforms remains seamless during a period of heightened global nuclear tensions.",
+      "he": "מודרניזציה של מערך ה-ICBM היא עדיפות אסטרטגית עליונה עבור ארה״ב. חוזה זה מבטיח כי האינטגרציה הטכנית בין מערכות קיימות (Legacy) לפלטפורמות מהדור הבא תישאר רציפה, וזאת בתקופה של מתחים גרעיניים גלובליים גוברים."
+     },
+     "israel": {
+      "en": "While Israel does not operate ICBMs, the strategic stability provided by the US nuclear umbrella is a cornerstone of regional security architecture.",
+      "he": "אף שישראל אינה מפעילה טילי ICBM, היציבות האסטרטגית שמספקת המטרייה הגרעינית של ארה״ב מהווה אבן יסוד בארכיטקטורת הביטחון האזורית."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/amentum-us-airforce-icbm/"
+      }
+     ],
+     "geo": {
+      "lat": 41.13,
+      "lng": -104.86,
+      "label_en": "F.E. Warren AFB, Wyoming",
+      "label_he": "בסיס חיל האוויר וורן, ויומינג"
+     },
+     "systems": [
+      {
+       "name_en": "LGM-35A Sentinel",
+       "name_he": "LGM-35A סנטינל",
+       "manufacturer": "Northrop Grumman (Lead)",
+       "country": "USA",
+       "category_en": "Intercontinental Ballistic Missile",
+       "category_he": "טיל בליסטי בין-יבשתי",
+       "specs_en": "Next-gen ICBM; modular design; enhanced accuracy and survivability.",
+       "specs_he": "ICBM מהדור הבא; עיצוב מודולרי; דיוק ושרידות משופרים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: US Air Force via Airforce Technology",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך Airforce Technology",
+     "photo_caption_en": "Minuteman III ICBM launch facility.",
+     "photo_caption_he": "מתקן שיגור של טיל ICBM מסוג Minuteman III.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "Sikorsky Wins USD 1.8B for 25 Coast Guard MH-60R/CG Helicopters",
+      "he": "סיקורסקי זכתה בחוזה בשווי 1.8 מיליארד דולר לאספקת 25 מסוקי MH-60R/CG למשמר החופים האמריקני"
+     },
+     "s": {
+      "en": "The US Navy has awarded Sikorsky a contract to build 25 uniquely configured MH-60R/CG multi-mission helicopters for the US Coast Guard.",
+      "he": "הצי האמריקני העניק לסיקורסקי חוזה לייצור 25 מסוקי MH-60R/CG רב-משימתיים בתצורה ייחודית עבור משמר החופים האמריקני."
+     },
+     "what": {
+      "en": "Sikorsky Aircraft, a Lockheed Martin company, has secured a USD 1.8 billion contract to develop and produce 25 MH-60R/CG helicopters. These aircraft are 'uniquely configured' to meet the specific requirements of the US Coast Guard, blending the advanced anti-submarine and anti-surface capabilities of the MH-60R Seahawk with the search and rescue (SAR) and law enforcement mission profiles of the Coast Guard. This procurement is part of a broader effort to modernize the Coast Guard's aging rotary-wing fleet.",
+      "he": "חברת סיקורסקי (Sikorsky), חברה בת של לוקהיד מרטין, זכתה בחוזה בשווי 1.8 מיליארד דולר לפיתוח וייצור של 25 מסוקי MH-60R/CG. כלי טיס אלו נבנים ב״תצורה ייחודית״ המותאמת לדרישות משמר החופים האמריקני, ומשלבים בין יכולות הלוחמה נגד צוללות (ASW) והלוחמה מעל פני המים (ASuW) המתקדמות של ה-MH-60R Seahawk, לבין מתארי המשימה של חיפוש והצלה (SAR) ואכיפת חוק. רכש זה הוא חלק ממאמץ נרחב למודרניזציה של מערך המסוקים המתיישן של משמר החופים."
+     },
+     "figs": {
+      "seller": "Sikorsky (Lockheed Martin)",
+      "buyer": "US Coast Guard",
+      "item": "MH-60R/CG Helicopters",
+      "val": "USD 1.8B",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Sikorsky (Lockheed Martin) · buyer: US Coast Guard · item: MH-60R/CG Helicopters · val: USD 1.8B · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Sikorsky (Lockheed Martin) · רוכש/מפעיל: US Coast Guard · מערכת/פרויקט: MH-60R/CG Helicopters · היקף: USD 1.8B · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "The transition to the MH-60R platform provides the Coast Guard with significant commonality with the US Navy fleet, simplifying logistics and training while providing a massive leap in sensor and communication technology.",
+      "he": "המעבר לפלטפורמת ה-MH-60R מעניק למשמר החופים רמת אחידות (Commonality) גבוהה עם צי הצי האמריקני, מה שמפשט את הלוגיסטיקה והאימונים ומספק קפיצת מדרגה טכנולוגית בתחומי החישה והתקשורת."
+     },
+     "israel": {
+      "en": "The IAF and Israeli Navy operate variants of the Blackhawk and Seahawk (SH-60F/R), making this fleet expansion relevant for global sustainment and parts availability.",
+      "he": "חיל האוויר וזרוע הים הישראלית מפעילים גרסאות של ה-Blackhawk וה-Seahawk (דגמי SH-60F/R), מה שהופך את הרחבת המערך הזו לרלוונטית עבור שרשרת האספקה העולמית וזמינות חלפים."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/"
+      }
+     ],
+     "geo": {
+      "lat": 41.2,
+      "lng": -73.13,
+      "label_en": "Stratford, Connecticut",
+      "label_he": "סטרטפורד, קונטיקט"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R/CG",
+       "name_he": "MH-60R/CG",
+       "manufacturer": "Sikorsky",
+       "country": "USA",
+       "category_en": "Multi-Mission Maritime Helicopter",
+       "category_he": "מסוק ימי רב-משימתי",
+       "specs_en": "Advanced sonar/radar; SAR hoist; weaponized for law enforcement.",
+       "specs_he": "סונאר/מכ״ם מתקדם; מנוף חילוץ; חמוש למשימות אכיפת חוק."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Sikorsky via Naval Technology",
+     "photo_credit_he": "תמונה: סיקורסקי דרך Naval Technology",
+     "photo_caption_en": "The MH-60R Seahawk, the basis for the new Coast Guard variant.",
+     "photo_caption_he": "ה-MH-60R Seahawk, המהווה את הבסיס לגרסה החדשה של משמר החופים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "tier": "brief",
+     "h": {
+      "en": "USCG Mohawk Interdicts 10 Tons of Cocaine in Operation Pacific Viper",
+      "he": "ספינת משמר החופים Mohawk סיכלה הברחה של 10 טונות קוקאין במסגרת מבצע Pacific Viper"
+     },
+     "s": {
+      "en": "Crews seized nearly 10 tons of cocaine worth USD 144 million during a three-day interdiction operation.",
+      "he": "צוותי הספינה תפסו קרוב ל-10 טונות קוקאין בשווי מוערך של 144 מיליון דולר במהלך מבצע סיכול שנמשך שלושה ימים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://x.com/defense_news/status/2128890586287468618"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 39.0076,
+      "lng": -77.2351,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1900__d3",
+       "name_en": "Maritime Security",
+       "name_he": "ביטחון ימי",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Drone Strike",
+     "typeHe": "תקיפת כטב״ם",
+     "tier": "brief",
+     "h": {
+      "en": "Russian Drone Strikes Kill Civilians in Kremenchuk and Sloviansk",
+      "he": "תקיפות כטב״מים רוסיות הביאו למותם של אזרחים בקרמנצ'וק ובסלוביאנסק"
+     },
+     "s": {
+      "en": "Russian drone attacks targeted municipal vehicles and roadways, resulting in multiple civilian fatalities and injuries.",
+      "he": "מתקפות הכטב״מים הרוסיות כוונו נגד כלי רכב עירוניים וצירים ראשיים, וגרמו למספר הרוגים ופצועים בקרב האוכלוסייה האזרחית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191812-russian-drone-strikes-roadway-in-kremenchuk-killing-one-injuring-three.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796397687-353.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.3618,
+      "lng": 30.534,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1900__a4",
+       "name_en": "Drone Strike",
+       "name_he": "תקיפת כטב״ם",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 3 briefly noted.",
+     "Israeli Industry (Elbit) prioritized first.",
+     "Country focus: China (J-20A), India (ASW vessels), USA (Guam defense, ICBM, Coast Guard)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
+     "תעשייה ישראלית (אלביט) תועדפה ראשונה.",
+     "מיקוד מדינות: סין (J-20A), הודו (ספינות ASW), ארה״ב (הגנת גואם, ICBM, משמר החופים)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational integration of CCAs in large-scale multi-domain exercises.",
+     "Deployment timelines for the 20 IFPC launchers in Guam.",
+     "Performance of WS-15 engines in the newly debuted J-20A fleet.",
+     "Transition of US Coast Guard rotary-wing assets to the MH-60R/CG platform."
+    ],
+    "he": [
+     "שילוב מבצעי של כטב״מי CCA בתרגילי ענק רב-ממדיים.",
+     "לוחות זמנים לפריסת 20 משגרי ה-IFPC בגואם.",
+     "ביצועי מנועי ה-WS-15 בצי ה-J-20A החדש שנחשף.",
+     "מעבר כלי הטיס של משמר החופים האמריקאי לפלטפורמת ה-MH-60R/CG."
+    ]
+   },
+   "edition_key": "2026-12-04-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/SkyBurst_02-300x161.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Elbit Systems SkyBurst C-UAS effector demonstration.",
+     "caption_he": "הדגמת אפקטור ה-SkyBurst של אלביט מערכות להגנה נגד כטב״מים.",
+     "credit_en": "Photo: Elbit Systems via EDR Magazine",
+     "credit_he": "תמונה: אלביט מערכות דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Cross-section diagram of a specialized ammunition round",
+     "context_reason": "The image shows a technical diagram of the ammunition components (fuze, proximity sensor, warhead) relevant to the SkyBurst counter-UAS effector system described in the article.",
+     "dimensions": "300x161",
+     "local_src": "img/2026-12-04-1900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/J-20A-AT-ZHUHAI-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The upgraded J-20A stealth fighter on display at Zhuhai 2026.",
+     "caption_he": "מטוס הקרב החמקן המשודרג J-20A בתצוגה בג׳וחאי 2026.",
+     "credit_en": "Photo: via The War Zone",
+     "credit_he": "תמונה: דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two J-20 stealth fighters taxiing on an airfield at an airshow",
+     "context_reason": "The image clearly depicts the J-20 aircraft mentioned in the headline at an airshow setting, which is directly relevant to the story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-1900/B1.jpg"
+    },
+    "A2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Conceptual layout of Guam's multi-layered air defense.",
+     "caption_he": "תרשים קונספטואלי של ההגנה האווירית הרב-שכבתית בגואם.",
+     "credit_en": "Photo: US Army via AMR",
+     "credit_he": "תמונה: צבא ארה״ב דרך AMR",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the ipfc is a pallet-mounted air defence missile launcher that will accept different interceptors. this one was photographed in south korea, but they will soon be fielded on guam. (us army)",
+     "context_reason": "Article photo matched keywords: guam, army, ifpc, air",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-04-1900/A2.jpg"
+    },
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The Indian Navy's new ASW-SWC vessel during sea trials.",
+     "caption_he": "ספינת ה-ASW-SWC החדשה של הצי ההודי במהלך ניסויי ים.",
+     "credit_en": "Photo: Indian Navy via AMR",
+     "credit_he": "תמונה: הצי ההודי דרך AMR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Navy officers and officials at a vessel commissioning or delivery ceremony for an Arnala-class ASW-SWC ship",
+     "context_reason": "The image shows Indian Navy personnel and shipyard officials at a formal ceremony in front of a newly built Arnala-class Anti-Submarine Warfare Shallow Water Craft, directly corresponding to the story",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-04-1900/D1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/cca-drones-off-to-exercise-emerald-flag.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "CCA drones prepared for deployment to Exercise Emerald Flag.",
+     "caption_he": "כטב״מי CCA מוכנים לפריסה לתרגיל Emerald Flag.",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "USAF Collaborative Combat Aircraft (CCA) drone prototypes",
+     "context_reason": "The image depicts the specific military hardware (CCA drones) discussed in the article headline and summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-1900/B2.jpg"
+    },
+    "A3": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/APKWS-VAMPIRE.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
+     "caption_he": "עשרות מערכות VAMPIRE להגנה נגד כטב״מים בדרכן למזרח התיכון",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "VAMPIRE counter-drone system mounted on a vehicle",
+     "context_reason": "The image clearly depicts the VAMPIRE laser-guided rocket system, which is the primary subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-1900/A3.jpg"
+    },
+    "A4": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796397687-353.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone strikes roadway in Kremenchuk, killing one, injuring three",
+     "caption_he": "תקיפות כטב״מים רוסיות הביאו למותם של אזרחים בקרמנצ'וק ובסלוביאנסק",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aftermath of a drone strike on a civilian vehicle",
+     "context_reason": "The image depicts the immediate aftermath of a strike on a vehicle, which directly illustrates the story summary regarding Russian drone attacks on municipal vehicles.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-1900/A4.jpg"
+    }
+   }
+  },
   "2026-12-04-1800": {
    "date": "2026-12-04",
    "slot": "1800",
@@ -13764,7 +14218,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1900"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The US is deploying dozens of VAMPIRE counter-drone systems to the Middle East, utilizing savings from Ukrainian aid programs to fund the transfer.",
+      "The US is supplying dozens of VAMPIRE laser-guided rocket systems to the Middle East using savings from Ukraine aid programs.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Dozens of VAMPIRE Counter-Drone Systems Heading to Middle East",
+        "he": "עשרות מערכות VAMPIRE להגנה נגד כטב״מים בדרכן למזרח התיכון"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-1900"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -15112,7 +15588,30 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "Asian Military Review"
+     "photo_outlet": "Asian Military Review",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1900"
+     ],
+     "_all_countries": [
+      "gu",
+      "us"
+     ],
+     "_merged_facts": [
+      "A new Congressional Research Service report details the US Army's plan to deploy 20 Indirect Fire Protection Capability (IFPC) launchers to defend Guam.",
+      "A new report outlines the US Army's plan to deploy 20 Indirect Fire Protection Capability (IFPC) launchers to defend strategic installations on Guam.",
+      "The US Army's strategy for the air defense of Guam involves a multi-layered architecture designed to counter cruise missiles, drones, and rockets. According to a Congressional Research Service (CRS) report, the Army plans to deploy 20 Indirect Fire Protection "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "US Army Details Guam Air Defense Plan with 20 IFPC Launchers",
+        "he": "צבא ארה״ב מפרט את תוכנית ההגנה האווירית לגואם: 20 משגרי IFPC"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-04-1900"
+      }
+     ]
     },
     {
      "id": "B3",
@@ -15545,7 +16044,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1900"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "USAF 'fighter drones' have flown cross-country to participate in a large-scale operational exercise for the first time. Emerald Flag will test the integration of CCAs with crewed fighter jets.",
+      "Collaborative Combat Aircraft (CCA) drones have flown cross-country to participate in Exercise Emerald Flag, marking their first integration into a major operational scenario.",
+      "The US Air Force has reached a milestone in its Collaborative Combat Aircraft (CCA) program as several 'fighter drones' flew cross-country to Eglin Air Force Base for Exercise Emerald Flag. This exercise provides the first opportunity to pair uncrewed CCA plat"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "USAF 'Fighter Drones' Deploy for First Large-Scale Exercise",
+        "he": "כטב״מי ליווי קרבי של חיל האוויר האמריקאי נפרסים לתרגיל רחב היקף ראשון"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-1900"
+      }
+     ]
     },
     {
      "id": "D1",
@@ -18188,6 +18709,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market"
       },
       {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut"
+      },
+      {
        "t": "Aviacionline (LDMF)",
        "u": "https://www.aviacionline.com/english/defence/avic-displays-scale-models-of-a-single-engine-stealth-fighter-in-crewed-and-uncrewed-variants_a6b1178db034b0564045e32f9"
       },
@@ -18223,11 +18748,12 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
       }
      ],
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03",
       "2026-12-03-2200",
-      "2026-12-04-0900"
+      "2026-12-04-0900",
+      "2026-12-04-1900"
      ],
      "also": [
       {
@@ -18253,6 +18779,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-04-0900"
+      },
+      {
+       "h": {
+        "en": "Upgraded J-20A Stealth Fighter Debuts at Zhuhai Airshow",
+        "he": "מטוס הקרב החמקן המשודרג J-20A נחשף בתערוכת האוויר בג׳וחאי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-04-1900"
       }
      ],
      "_all_countries": [
@@ -25129,9 +25663,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-2200"
+      "2026-12-03-2200",
+      "2026-12-04-1900"
      ],
      "_all_countries": [
       "in"
@@ -25149,6 +25684,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Asian Military Review",
        "edition": "2026-12-03-2200"
+      },
+      {
+       "h": {
+        "en": "Indian Navy Receives Two Anti-Submarine Warfare Shallow Water Craft",
+        "he": "הצי ההודי קיבל שתי ספינות לחימה נגד צוללות למים רדודים"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-04-1900"
       }
      ]
     }
@@ -26286,7 +26829,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "Elbit Systems",
       "buyer": "Global Defense",
       "item": "Counter-UAS Effectors",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-02",
       "rep_date": "2026-12-02",
       "en": "seller: Elbit Systems · item: Counter-UAS Effectors · deal_date: 2026-12-02 · rep_date: 2026-12-02",
@@ -26338,10 +26881,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-1300",
-      "2026-12-04-0400"
+      "2026-12-04-0400",
+      "2026-12-04-1900"
      ],
      "_all_countries": [
       "il"
@@ -26367,6 +26911,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-04-0400"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems Unveils SkyBurst Multi-Layered Counter-UAS Effector",
+        "he": "אלביט מערכות חושפת את SkyBurst: אפקטור רב-שכבתי להגנה נגד כטב״מים"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-04-1900"
       }
      ]
     },
@@ -45288,6 +45840,136 @@ window.DEFENSE_BRIEF_FEED = {
      }
     },
     {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Airborne Early Warning",
+     "typeHe": "אזהרה ובקרה אווירית",
+     "h": {
+      "en": "Ukrainian Air Force Publicly Deploys Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
+      "he": "חיל האוויר האוקראיני מפעיל בפומבי את מטוס ההתראה והבקרה Saab 340 ASC 890 בפעילות מבצעית"
+     },
+     "s": {
+      "en": "The Ukrainian Air Force has publicly showcased its Saab 340 AEW&C aircraft equipped with the Erieye radar. The platform serves as a vital airborne force multiplier for detecting incoming long-range Russian drones and cruise missiles.",
+      "he": "חיל האוויר האוקראיני חשף פומבית את מטוס ההתראה והבקרה מסוג Saab 340 המצויד במכ״ם ה-Erieye. הפלטפורמה משמשת כמכפיל כוח אווירי חיוני לאיתור רחפנים ארוכי טווח וטילי שיוט רוסיים מתקרבים."
+     },
+     "what": {
+      "en": "Equipped with advanced Erieye active electronically scanned array radar technology, the Saab 340 ASC 890 provides extended-range aerial surveillance and coordination for Ukrainian air defense networks operating against high-volume missile and drone raids.",
+      "he": "המטוס, המצויד בטכנולוגיית מכ״ם מערך מתוחכם מסוג Erieye, מספק מעקב אווירי לטווח מורחב ותיאום עבור רשתות ההגנה האווירית של אוקראינה הפועלות נגד התקפות המוניות של טילים וכטב״מים."
+     },
+     "figs": {
+      "seller": "Government of Sweden",
+      "buyer": "Ukraine",
+      "item": "Saab 340 ASC 890 AEW&C Aircraft",
+      "val": "Confidential",
+      "deal_date": "2026-11-30",
+      "rep_date": "2026-11-30",
+      "en": "seller: Government of Sweden · buyer: Ukraine · item: Saab 340 ASC 890 AEW&C Aircraft · val: Confidential · deal_date: 2026-11-30 · rep_date: 2026-11-30",
+      "he": "יצרן/ספק: Government of Sweden · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Saab 340 ASC 890 AEW&C Aircraft · היקף: Confidential · תאריך: 2026-11-30 · דיווח: 2026-11-30"
+     },
+     "why": {
+      "en": "Airborne early warning assets dramatically enhance interception rates by providing high-altitude tracking of low-flying cruise missiles and loitering munitions that elude ground-based radars.",
+      "he": "נכסי התראה מוקדמת מוטסים משפרים דרמטית את שיעורי היירוט על ידי אספקת מעקב בגובה רב אחר טילי שיוט וחימוש משוטט טסי-נמך החמקנים ממכ״מים קרקעיים."
+     },
+     "israel": {
+      "en": "Israel’s extensive operational reliance on advanced AEW&C platforms, such as the IAI Phalcon, underscores the indispensable strategic value of airborne radar superiority in modern contested airspace.",
+      "he": "ההסתמכות המבצעית הנרחבת של ישראל על פלטפורמות אזהרה ובקרה מתקדמות, כדוגמת הפלקון של התעשייה האווירית, מדגישה את הערך האסטרטגי ההכרחי של עליונות מכ״ם מוטס במרחב אווירי עוין ומודרני."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Saab 340 ASC 890",
+       "name_he": "סאאב 340 ASC 890",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Airborne Early Warning and Control (AEW&C)",
+       "category_he": "מטוס התראה ובקרה מוטס",
+       "specs_en": "Erieye AESA radar; endurance >5 hours; long-range aerial and maritime surveillance.",
+       "specs_he": "מכ״ם אקטיבי מסוג Erieye; שהייה באוויר מעל 5 שעות; מעקב ימי ואווירי לטווח רחוק."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/UKRAINE-ERIEYE.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone via Ukrainian Armed Forces",
+     "photo_credit_he": "תמונה: דה וור זון דרך כוחות ההגנה של אוקראינה",
+     "photo_caption_en": "Saab 340 ASC 890 aircraft operating in Ukrainian service.",
+     "photo_caption_he": "מטוס Saab 340 ASC 890 בפעילות בשירות אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 5,
+     "merged_from": [
+      "2026-12-01-0700",
+      "2026-12-01",
+      "2026-12-02-0500",
+      "2026-12-02-2300"
+     ],
+     "_all_countries": [
+      "se",
+      "ua"
+     ],
+     "_merged_facts": [
+      "The Ukrainian Air Force has publicly showcased its Saab 340 AEW&C aircraft equipped with the Erieye radar. The platform serves as a vital airborne force multiplier for detecting incoming long-range Russian drones and cruise missiles.",
+      "The Ukrainian Air Force has released footage showcasing the Saab 340-based ASC 890 airborne early warning aircraft operating on combat missions. The aircraft has been flying missions against Russian air threats for eight months.",
+      "Published on the Ukrainian Air Force YouTube channel, the new video highlights the Saab 340 platform equipped with an extensive dorsal radar antenna. The aircraft significantly enhances Ukraine's air surveillance, early warning, and integrated air defense coor"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukraine Unveils First Operational Footage of Swedish-Supplied ASC 890 AEW&C Aircraft",
+        "he": "אוקראינה חושפת תיעוד מבצעי ראשון של מטוס ההתרעה המוקדמת שוודי ASC 890"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-01-0700"
+      },
+      {
+       "h": {
+        "en": "Ukraine publicly reveals Swedish-supplied Saab 340 AEW&C (ASC 890) Erieye radar aircraft in active service",
+        "he": "אוקראינה חשפה לראשונה בתיעוד רשמי מטוס בקרה אווירית Saab 340 AEW&C ‏(ASC 890) בשירות מבצעי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-01"
+      },
+      {
+       "h": {
+        "en": "Ukraine Showcases Saab 340 AEW&C Aircraft",
+        "he": "אוקראינה מציגה את מטוס ההתרעה והבקרה המוקדמת Saab 340"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-0500"
+      },
+      {
+       "h": {
+        "en": "Ukraine Publicly Debuts Saab 340 Erieye AEW&C Aircraft",
+        "he": "אוקראינה חושפת לראשונה את מטוס הבקרה וההתראה Saab 340 Erieye"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-02-2300"
+      }
+     ]
+    },
+    {
      "id": "C1",
      "domain": "strike",
      "priority": "high",
@@ -51465,7 +52147,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A2",
      "domain": "air",
-     "priority": "high",
+     "priority": "standard",
      "statuses": [
       "CONFIRMED"
      ],
@@ -51509,10 +52191,6 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/"
       },
       {
-       "t": "The War Zone",
-       "u": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
-      },
-      {
        "t": "X (JosephHDempsey)",
        "u": "https://x.com/JosephHDempsey/status/2127169564790169806"
       }
@@ -51545,17 +52223,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 7,
+     "merged_count": 2,
      "merged_from": [
-      "2026-11-30-1500",
-      "2026-11-30-2200",
-      "2026-12-01-0700",
-      "2026-12-01",
-      "2026-12-02-0500",
-      "2026-12-02-2300"
+      "2026-11-30-1500"
      ],
      "_all_countries": [
-      "se",
       "ua"
      ],
      "_merged_facts": [
@@ -51571,30 +52243,6 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-11-30-1500"
-      },
-      {
-       "h": {
-        "en": "Ukrainian Air Force Publicly Deploys Saab 340 ASC 890 AEW&C Aircraft in Combat Operations",
-        "he": "חיל האוויר האוקראיני מפעיל בפומבי את מטוס ההתראה והבקרה Saab 340 ASC 890 בפעילות מבצעית"
-       },
-       "t": "The War Zone",
-       "edition": "2026-11-30-2200"
-      },
-      {
-       "h": {
-        "en": "Ukraine Unveils First Operational Footage of Swedish-Supplied ASC 890 AEW&C Aircraft",
-        "he": "אוקראינה חושפת תיעוד מבצעי ראשון של מטוס ההתרעה המוקדמת שוודי ASC 890"
-       },
-       "t": "Defence Blog",
-       "edition": "2026-12-01-0700"
-      },
-      {
-       "h": {
-        "en": "Ukraine publicly reveals Swedish-supplied Saab 340 AEW&C (ASC 890) Erieye radar aircraft in active service",
-        "he": "אוקראינה חשפה לראשונה בתיעוד רשמי מטוס בקרה אווירית Saab 340 AEW&C ‏(ASC 890) בשירות מבצעי"
-       },
-       "t": "The War Zone",
-       "edition": "2026-12-01"
       }
      ]
     },
