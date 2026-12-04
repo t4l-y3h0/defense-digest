@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1000",
+ "updated_at": "2026-12-04-1130",
  "dates": [
+  "2026-12-04-1130",
   "2026-12-04-1000",
   "2026-12-04-0900",
   "2026-12-04-0800",
@@ -4800,6 +4801,379 @@
   }
  ],
  "digests": {
+  "2026-12-04-1130": {
+   "date": "2026-12-04",
+   "slot": "1130",
+   "wstart": "2026-12-04T08:03:00Z",
+   "wend": "2026-12-04T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems Highlights Laser Technology Progress Amid Iron Beam Development",
+      "Aaronia to Deliver AARTOS Hawk T1 Drone Detection Systems to Ukraine",
+      "RAAF E-7A Wedgetail Fleet Achieves Full Operational Capability",
+      "China Unveils High-Speed Compound Version of Z-20 Helicopter"
+     ],
+     "he": [
+      "אלביט מערכות מציגה התקדמות בטכנולוגיית לייזר על רקע פיתוח מערכת ״מגן אור״",
+      "חברת Aaronia תספק לאוקראינה מערכות לגילוי כטב״מים מסוג AARTOS Hawk T1",
+      "צי מטוסי ה-E-7A Wedgetail של חיל האוויר המלכותי האוסטרלי הגיע לכשירות מבצעית מלאה (FOC)",
+      "סין חושפת גרסת ״קומפאונד״ (Compound) מהירה של המסוק Z-20"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "brief",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Directed Energy",
+     "typeHe": "נשק אנרגיה מכוונת",
+     "h": {
+      "en": "Elbit Systems Highlights Laser Technology Progress Amid Iron Beam Development",
+      "he": "אלביט מערכות מציגה התקדמות בטכנולוגיית לייזר על רקע פיתוח מערכת ״מגן אור״"
+     },
+     "s": {
+      "en": "Elbit Systems released a status update highlighting its laser capabilities, which are central to Israel's multi-layered defense strategy.",
+      "he": "אלביט מערכות פרסמה עדכון המדגיש את יכולות הלייזר שלה, המהוות נדבך מרכזי באסטרטגיית ההגנה האווירית הרב-שכבתית של ישראל."
+     },
+     "what": {
+      "en": "In a public statement, Elbit Systems referenced its ongoing work on high-power laser systems, noting their transition from development to operational readiness. The technology is a critical component of the Iron Beam project, designed to intercept rockets, mortars, and drones at a significantly lower cost per kill than kinetic interceptors.",
+      "he": "בהודעה רשמית, התייחסה אלביט מערכות לעבודתה על מערכות לייזר בהספק גבוה, וציינה את המעבר משלב הפיתוח לבשלות מבצעית. הטכנולוגיה מהווה רכיב קריטי במיזם ״מגן אור״, המיועד ליירוט רקטות, פצמ״רים וכטב״מים בעלות נמוכה משמעותית לכל יירוט לעומת מיירטים קינטיים."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "item": "High-Power Laser Systems",
+      "rep_date": "2026-12-04",
+      "en": "seller: Elbit Systems · item: High-Power Laser Systems · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Elbit Systems · מערכת/פרויקט: High-Power Laser Systems · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The operationalization of laser defense is a strategic priority for Israel to counter high-volume attrition fire from regional proxies.",
+      "he": "הפיכת מערכות ההגנה בלייזר למבצעיות היא עדיפות אסטרטגית עבור ישראל, במטרה להתמודד עם מטחי אש התשה בנפח גבוה מצד שלוחים אזוריים."
+     },
+     "israel": {
+      "en": "Elbit is a primary contractor for the laser source in the MoD-led Iron Beam program.",
+      "he": "אלביט משמשת כקבלנית ראשית לאספקת מקור הלייזר בתוכנית ״מגן אור״ שמוביל משרד הביטחון."
+     },
+     "src": [
+      {
+       "t": "Elbit Systems Official",
+       "u": "https://x.com/ElbitSystemsLtd/status/2128772118662033506"
+      }
+     ],
+     "geo": {
+      "lat": 32.79,
+      "lng": 34.98,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Beam (Laser Component)",
+       "name_he": "מגן אור (רכיב הלייזר)",
+       "manufacturer": "Elbit Systems / Rafael",
+       "country": "Israel",
+       "category_en": "Directed Energy Weapon",
+       "category_he": "נשק אנרגיה מכוונת",
+       "specs_en": "100kW+ class liquid-cooled fiber laser; unlimited magazine; near-zero cost per interception.",
+       "specs_he": "לייזר סיב מקורר נוזל בהספק של מעל 100 קילו-וואט; מחסנית בלתי מוגבלת; עלות כמעט אפסית לכל יירוט."
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": ""
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Aaronia to Deliver AARTOS Hawk T1 Drone Detection Systems to Ukraine",
+      "he": "חברת Aaronia תספק לאוקראינה מערכות לגילוי כטב״מים מסוג AARTOS Hawk T1"
+     },
+     "s": {
+      "en": "German firm Aaronia is preparing to deliver its passive RF-based drone detection system to the Ukrainian Armed Forces.",
+      "he": "החברה הגרמנית Aaronia נערכת לאספקת מערכת הגילוי הפסיבית שלה לכטב״מים, המבוססת על תדרי רדיו (RF), לצבא אוקראינה."
+     },
+     "what": {
+      "en": "The AARTOS Hawk T1 is a passive radio-frequency (RF) signal surveillance system designed to detect, track, and identify drones by their emission signatures. Unlike active radar, it does not emit signals, making it difficult for adversaries to locate and target. The system was recently showcased at Land Euro 2026 and is now ready for immediate deployment to the front lines.",
+      "he": "מערכת ה-AARTOS Hawk T1 היא מערכת ניטור פסיבית בתדר רדיו (RF) המיועדת לגילוי, מעקב וזיהוי כטב״מים על בסיס חתימות השידור שלהם. בניגוד למכ״ם אקטיבי, המערכת אינה פולטת קרינה, מה שמקשה על האויב לאתר ולהשמיד אותה. המערכת הוצגה לאחרונה בתערוכת Land Euro 2026 וכעת היא מוכנה לפריסה מבצעית מיידית בקו החזית."
+     },
+     "figs": {
+      "seller": "Aaronia AG",
+      "buyer": "Ukraine",
+      "item": "AARTOS Hawk T1",
+      "rep_date": "2026-12-04",
+      "en": "seller: Aaronia AG · buyer: Ukraine · item: AARTOS Hawk T1 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Aaronia AG · רוכש/מפעיל: Ukraine · מערכת/פרויקט: AARTOS Hawk T1 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Passive detection is essential in high-EW environments where active sensors are vulnerable to anti-radiation missiles and jamming.",
+      "he": "גילוי פסיבי הוא חיוני בסביבות רוויות לוחמה אלקטרונית (ל״א), שבהן חיישנים אקטיביים חשופים לטילים נגד קרינה ולחסימות."
+     },
+     "israel": {
+      "en": "Israeli C-UAS leaders like Rafael (Drone Dome) and Elbit (ReDrone) compete with Aaronia in the European market for passive detection solutions.",
+      "he": "חברות ישראליות מובילות בתחום ההגנה נגד כטב״מים, דוגמת רפאל (Drone Dome) ואלביט (ReDrone), מתחרות ב-Aaronia בשוק האירופי על אספקת פתרונות גילוי פסיביים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/land-euro-2026-aaronia-ready-to-deliver-its-aartos-hawk-t1-surveillance-and-drone-detection-system-to-ukraine"
+      }
+     ],
+     "geo": {
+      "lat": 50.06,
+      "lng": 8.24,
+      "label_en": "Wiesbaden, Germany",
+      "label_he": "ויסבאדן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "AARTOS Hawk T1",
+       "name_he": "AARTOS Hawk T1",
+       "manufacturer": "Aaronia AG",
+       "country": "Germany",
+       "category_en": "Passive RF Drone Detection System",
+       "category_he": "מערכת גילוי כטב״ם RF פסיבית",
+       "specs_en": "Frequency range: 9kHz to 20GHz; 360-degree coverage; multi-target tracking; zero emission.",
+       "specs_he": "טווח תדרים: 9 קילו-הרץ עד 20 גיגה-הרץ; כיסוי של 360 מעלות; מעקב אחר מספר מטרות; אפס פליטה."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Aaronia-Hawk.jpg",
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Rotary Wing",
+     "typeHe": "כלי טיס כנף מסתובבת",
+     "h": {
+      "en": "China Unveils High-Speed Compound Version of Z-20 Helicopter",
+      "he": "סין חושפת גרסה משולבת (Compound) מהירה של המסוק Z-20"
+     },
+     "s": {
+      "en": "New images have emerged of a compound variant of the Z-20 helicopter, featuring auxiliary wings and a pusher propeller for increased speed.",
+      "he": "נחשפו תמונות חדשות של גרסה משולבת (Compound) של המסוק Z-20, הכוללת כנפי עזר ומדחף דוחף להגברת המהירות."
+     },
+     "what": {
+      "en": "The Z-20 compound variant represents China's push into high-speed vertical lift technology. By adding a tail-mounted pusher propeller and short wings, the aircraft can achieve significantly higher cruise speeds than traditional helicopters, mirroring Western developments like the Sikorsky-Boeing SB-1 Defiant.",
+      "he": "הגרסה המשולבת של ה-Z-20 מייצגת את חתירתה של סין לטכנולוגיית עילוי אנכי במהירות גבוהה. באמצעות הוספת מדחף דוחף בזנב וכנפיים קצרות, כלי הטיס מסוגל להגיע למהירויות שיוט גבוהות משמעותית ממסוקים מסורתיים, בדומה לפיתוחים מערביים דוגמת ה-SB-1 Defiant מבית סיקורסקי-בואינג."
+     },
+     "figs": {
+      "seller": "AVIC",
+      "item": "Z-20 Compound Variant",
+      "rep_date": "2026-12-04",
+      "en": "seller: AVIC · item: Z-20 Compound Variant · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: AVIC · מערכת/פרויקט: Z-20 Compound Variant · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "High-speed rotorcraft are critical for rapid troop insertion and medical evacuation in contested environments where traditional helicopters are too slow.",
+      "he": "כלי טיס מסתובבי-כנף במהירות גבוהה הם קריטיים להחדרת כוחות מהירה ולפינוי רפואי בסביבות מאוימות, שבהן מסוקים מסורתיים איטיים מדי."
+     },
+     "israel": {
+      "en": "Israeli intelligence monitors Chinese rotorcraft advancements due to the potential for technology transfer to regional actors.",
+      "he": "המודיעין הישראלי עוקב אחר ההתקדמות הסינית בתחום כלי הטיס מסתובבי-הכנף, בשל הפוטנציאל להעברת טכנולוגיה לגורמים אזוריים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג׳ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Z-20 Compound",
+       "name_he": "Z-20 משולב",
+       "manufacturer": "Harbin Aircraft Industry Group",
+       "country": "China",
+       "category_en": "High-Speed Compound Helicopter",
+       "category_he": "מסוק משולב במהירות גבוהה",
+       "specs_en": "Pusher propeller; auxiliary wings; estimated speed >400 km/h.",
+       "specs_he": "מדחף דחף; כנפי עזר; מהירות מוערכת מעל 400 קמ״ש."
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Z-20-HIGH-SPEED-COMPOUND.jpg?quality=85",
+     "photo_outlet": "The War Zone"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Navigation",
+     "typeHe": "ניווט",
+     "h": {
+      "en": "JAVAD GNSS Develops 20-Gram Navigation Board for Jammed Environments",
+      "he": "חברת JAVAD GNSS פיתחה כרטיס ניווט במשקל 20 גרם לסביבות רוויות חסימות GPS"
+     },
+     "s": {
+      "en": "The TR-1S receiver is designed to keep guided artillery shells, missiles, and drones on course even when GPS signals are jammed or spoofed.",
+      "he": "מקלט ה-TR-1S נועד לשמור על פגזי ארטילריה מונחים, טילים וכטב״מים במסלולם, גם כאשר אותות ה-GPS נחסמים או סובלים מהונאה (spoofing)."
+     },
+     "what": {
+      "en": "JAVAD GNSS has introduced the TR-1S, a miniature 20-gram satellite navigation receiver measuring just 84x29x9mm. It is specifically engineered for high-dynamic platforms like artillery rounds and long-range missiles. The board utilizes advanced anti-jamming and anti-spoofing algorithms to ensure continuous positioning in contested electromagnetic environments.",
+      "he": "חברת JAVAD GNSS הציגה את ה-TR-1S, מקלט ניווט לווייני ממוזער במשקל 20 גרם ובמידות של 84x29x9 מ״מ בלבד. המקלט תוכנן במיוחד עבור פלטפורמות בעלות דינמיקה גבוהה כמו פגזי ארטילריה וטילים ארוכי-טווח. הכרטיס עושה שימוש באלגוריתמים מתקדמים נגד חסימות והונאות כדי להבטיח איכון רציף בסביבות אלקטרומגנטיות מאוימות."
+     },
+     "figs": {
+      "seller": "JAVAD GNSS",
+      "item": "TR-1S Navigation Board",
+      "val": "20 grams",
+      "rep_date": "2026-12-04",
+      "en": "seller: JAVAD GNSS · item: TR-1S Navigation Board · val: 20 grams · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: JAVAD GNSS · מערכת/פרויקט: TR-1S Navigation Board · היקף: 20 grams · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The proliferation of cheap GPS jammers on the battlefield has made traditional GNSS receivers unreliable, necessitating miniaturized, resilient alternatives.",
+      "he": "תפוצתם הנרחבת של חוסמי GPS זולים בשדה הקרב הפכה את מקלטי ה-GNSS המסורתיים לבלתי אמינים, ומחייבת פיתוח מענה בדמות חלופות ממוזערות ועמידות."
+     },
+     "israel": {
+      "en": "Miniaturized, resilient navigation is a core requirement for Israeli precision munitions like the Iron Sting mortar and SPICE bombs.",
+      "he": "יכולת ניווט ממוזערת ועמידה מהווה דרישת ליבה עבור מערכות חימוש מדויק ישראליות, דוגמת פצמ״ר ״עוקץ פלדה״ ופצצות SPICE."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/california-firm-builds-tiny-gps-receiver-for-shells/"
+      }
+     ],
+     "geo": {
+      "lat": 37.33,
+      "lng": -121.88,
+      "label_en": "San Jose, California, USA",
+      "label_he": "סן חוזה, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "TR-1S GNSS Receiver",
+       "name_he": "מקלט GNSS TR-1S",
+       "manufacturer": "JAVAD GNSS",
+       "country": "USA",
+       "category_en": "Anti-Jam Navigation Component",
+       "category_he": "רכיב ניווט חסין חסימות",
+       "specs_en": "Weight: 20g; Dimensions: 84x29x9mm; High-G shock resistance; multi-constellation support.",
+       "specs_he": "משקל: 20 גרם; מידות: 84x29x9 מ״מ; עמידות בזעזועי G גבוהים; תמיכה בריבוי קבוצות לוויינים."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3858.jpg",
+     "photo_outlet": "Defence Blog"
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-04-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Aaronia-Hawk.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Aaronia to Deliver AARTOS Hawk T1 Drone Detection Systems to Ukraine",
+     "caption_he": "חברת Aaronia תספק לאוקראינה מערכות לגילוי כטב״מים מסוג AARTOS Hawk T1",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aaronia AARTOS drone detection hardware unit",
+     "context_reason": "The image displays the specific Aaronia drone detection hardware mentioned in the headline.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-04-1130/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Z-20-HIGH-SPEED-COMPOUND.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover",
+     "caption_he": "סין חושפת גרסה משולבת (Compound) מהירה של המסוק Z-20",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Compound Z-20 helicopter prototype",
+     "context_reason": "The image clearly shows the compound variant of the Z-20 helicopter with the described auxiliary wings and pusher propeller, directly matching the story context.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-04-1130/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3858.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "California firm builds tiny GPS receiver for shells",
+     "caption_he": "חברת JAVAD GNSS פיתחה כרטיס ניווט במשקל 20 גרם לסביבות רוויות חסימות GPS",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "TR-1S GNSS receiver board superimposed over a missile launch",
+     "context_reason": "The image directly depicts the TR-1S receiver board mentioned in the article, contextualized with a missile launch to illustrate its application in guided munitions.",
+     "dimensions": "1400x879",
+     "local_src": "img/2026-12-04-1130/C1.jpg"
+    }
+   }
+  },
   "2026-12-04-1000": {
    "date": "2026-12-04",
    "slot": "1000",
@@ -7940,6 +8314,10 @@
      },
      "src": [
       {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/australia-e-71-wedgetail-upgrade/"
+      },
+      {
        "t": "Asian Military Review",
        "u": "https://www.asianmilitaryreview.com/2026/12/australia-upgrades-wedgetail-aewc-aircraft-foc/"
       }
@@ -7967,7 +8345,29 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "Asian Military Review"
+     "photo_outlet": "Asian Military Review",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1130"
+     ],
+     "_all_countries": [
+      "au"
+     ],
+     "_merged_facts": [
+      "The Royal Australian Air Force (RAAF) has announced that its upgraded Boeing E-7A Wedgetail fleet has reached Final Operational Capability (FOC).",
+      "The Royal Australian Air Force has declared FOC for its E-7A Wedgetail fleet following the completion of the Project AIR5077 modernization program.",
+      "The achievement of Full Operational Capability (FOC) marks the end of a multi-year upgrade cycle that enhanced the aircraft's radar, communications, and electronic warfare suites. The E-7A, based on the Boeing 737-700, provides long-range aerial surveillance a"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "RAAF E-7A Wedgetail Fleet Achieves Full Operational Capability",
+        "he": "צי מטוסי ה-E-7A Wedgetail של חיל האוויר המלכותי האוסטרלי הגיע לכשירות מבצעית מלאה (FOC)"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-04-1130"
+      }
+     ]
     },
     {
      "id": "A5",
