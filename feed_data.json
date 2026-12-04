@@ -16559,9 +16559,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0300"
      ],
      "also": [
       {
@@ -16571,6 +16572,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Indian Navy to Acquire Japanese UNICORN Masts",
+        "he": "הצי ההודי ירכוש תרני UNICORN יפניים"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-04-0300"
       }
      ]
     },
@@ -16665,10 +16674,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-1300",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0300"
      ],
      "also": [
       {
@@ -16686,6 +16696,14 @@
        },
        "t": "Lockheed Martin",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Lockheed Martin Unveils Ground-Launched JASSM ACE",
+        "he": "לוקהיד מרטין חשפה את ה-JASSM ACE בשיגור קרקעי"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-04-0300"
       }
      ]
     },
