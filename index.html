@@ -641,11 +641,91 @@
     }
 
     .ios-tab-inner {
-      max-inline-size: 560px;
+      max-inline-size: 580px;
       margin-inline: auto;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
     }
+
+    /* Weekly Executive Brief Tab */
+    .wk-container { display: flex; flex-direction: column; gap: 16px; padding-bottom: 28px; }
+    .wk-hero {
+      background: linear-gradient(155deg, rgba(225,29,72,0.16) 0%, var(--surface) 55%);
+      border: 0.5px solid var(--hairline); border-radius: var(--radius-card);
+      padding: 18px; box-shadow: var(--card-shadow);
+    }
+    .wk-eyebrow { font-size: 0.72rem; font-weight: 800; color: var(--crimson); text-transform: uppercase; letter-spacing: 0.06em; }
+    .wk-title { font-size: 1.38rem; font-weight: 900; margin: 4px 0 6px; line-height: 1.22; }
+    .wk-thesis { font-size: 0.92rem; color: var(--text-sec); line-height: 1.5; margin: 0 0 14px; }
+    .wk-top-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .wk-select {
+      background: var(--surface-2); color: var(--text-pri); border: 0.5px solid var(--hairline);
+      border-radius: 999px; padding: 6px 14px; font-family: inherit; font-size: 0.82rem; font-weight: 700;
+    }
+    .wk-export-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .wk-export-btn {
+      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+      background: var(--surface-2); color: var(--text-pri); border: 0.5px solid var(--hairline);
+      padding: 7px 13px; border-radius: 999px; font-size: 0.8rem; font-weight: 800;
+      cursor: pointer; font-family: inherit; transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .wk-export-btn.primary { background: var(--crimson); color: #fff; border-color: var(--crimson); }
+    .wk-export-btn:active { transform: scale(0.97); }
+    .wk-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: 10px; margin-top: 14px; }
+    .wk-kpi { background: var(--surface-2); border-radius: 14px; padding: 11px 13px; border: 0.5px solid var(--hairline); }
+    .wk-kpi-val { font-size: 1.35rem; font-weight: 900; color: var(--crimson); font-variant-numeric: tabular-nums; }
+    .wk-kpi-lbl { font-size: 0.74rem; color: var(--text-sec); font-weight: 600; margin-top: 2px; }
+    .wk-section {
+      background: var(--surface); border: 0.5px solid var(--hairline);
+      border-radius: var(--radius-card); padding: 16px; box-shadow: var(--card-shadow);
+    }
+    .wk-sec-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .wk-sec-title { font-size: 1.06rem; font-weight: 900; margin: 0; }
+    .wk-bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; align-items: end; height: 112px; padding-top: 14px; }
+    .wk-bar-col {
+      display: flex; flex-direction: column; align-items: center; gap: 5px; cursor: pointer;
+      padding: 6px 3px; border-radius: 10px; transition: background 0.15s;
+    }
+    .wk-bar-col:hover, .wk-bar-col.active { background: var(--surface-2); }
+    .wk-bar-fill { width: 100%; max-width: 28px; border-radius: 6px 6px 3px 3px; background: var(--crimson); min-height: 6px; transition: opacity 0.15s; }
+    .wk-bar-col.active .wk-bar-fill { box-shadow: 0 0 0 2px var(--text-pri); }
+    .wk-bar-num { font-size: 0.72rem; font-weight: 800; color: var(--text-pri); }
+    .wk-bar-day { font-size: 0.68rem; color: var(--text-sec); font-weight: 700; }
+    .wk-pill-bar { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+    .wk-pill-bar::-webkit-scrollbar { display: none; }
+    .wk-filter-pill {
+      background: var(--surface-2); color: var(--text-sec); border: 0.5px solid var(--hairline);
+      padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+      white-space: nowrap; cursor: pointer; font-family: inherit;
+    }
+    .wk-filter-pill.active { background: var(--crimson); color: #fff; border-color: var(--crimson); }
+    .wk-bluf-list { display: grid; gap: 11px; }
+    .wk-bluf-card {
+      background: var(--surface-2); border-radius: 14px; padding: 13px 15px;
+      border-inline-start: 3.5px solid var(--crimson);
+    }
+    .wk-bluf-t { font-size: 0.96rem; font-weight: 800; margin-bottom: 4px; }
+    .wk-bluf-b { font-size: 0.86rem; color: var(--text-sec); line-height: 1.48; margin-bottom: 6px; }
+    .wk-src-link { font-size: 0.75rem; font-weight: 800; color: var(--crimson); text-decoration: none; }
+    .wk-deals-wrap { overflow-x: auto; margin-top: 8px; }
+    .wk-deals-tbl { width: 100%; border-collapse: collapse; font-size: 0.82rem; min-width: 560px; }
+    .wk-deals-tbl th {
+      text-align: start; padding: 9px 10px; font-size: 0.72rem; text-transform: uppercase;
+      color: var(--text-sec); border-bottom: 1px solid var(--hairline);
+    }
+    .wk-deals-tbl td { padding: 10px; border-bottom: 0.5px solid var(--hairline); vertical-align: top; }
+    .wk-money-badge { font-weight: 900; color: #10b981; white-space: nowrap; }
+    .wk-compare-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;
+      margin-bottom: 12px; padding: 12px; background: var(--surface-2); border-radius: 14px;
+      border: 1px solid var(--crimson);
+    }
+    .wk-fc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+    .wk-fc-card {
+      background: var(--surface-2); border: 0.5px solid var(--hairline); border-radius: 14px;
+      padding: 12px 14px; cursor: pointer; transition: border-color 0.15s;
+    }
+    .wk-fc-card:hover, .wk-fc-card.active { border-color: var(--crimson); }
 
     .ios-tab-item {
       background: none;
@@ -935,6 +1015,7 @@
       <button type="button" class="topic-pill" data-domain="aerial" id="pill-aerial">אווירי ו-CCA</button>
       <button type="button" class="topic-pill" data-domain="strike" id="pill-strike">תקיפה וטילים</button>
       <button type="button" class="topic-pill" data-domain="naval" id="pill-naval">זירה ימית</button>
+      <button type="button" class="topic-pill" data-domain="weekly" id="pill-weekly">סיכום שבועי</button>
       <button type="button" class="topic-pill" data-domain="archive" id="pill-archive">מהדורות</button>
     </div>
 
@@ -952,6 +1033,10 @@
       <button type="button" class="ios-tab-item active" id="nav-today" onclick="switchPrimaryTab('today')">
         <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
         <span id="nav-lbl-today">היום</span>
+      </button>
+      <button type="button" class="ios-tab-item" id="nav-weekly" onclick="switchPrimaryTab('weekly')">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 15v-3M12 15V9M16 15v-5"/></svg>
+        <span id="nav-lbl-weekly">שבועי</span>
       </button>
       <button type="button" class="ios-tab-item" id="nav-audio" onclick="toggleAudioBriefing()">
         <svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
@@ -1210,7 +1295,7 @@
       let userProfile = loadProfile();
       let state = {
         lang: localStorage.getItem("defense_pulse_lang") || "he",
-        tab: "today", // 'today' | 'map'
+        tab: (window.location.hash === "#weekly" ? "weekly" : "today"), // 'today' | 'weekly' | 'map'
         domain: "all", // 'all' | 'personal' | 'air' | 'aerial' | 'strike' | 'naval'
         country: null, // canonical country code, e.g. 'IL', 'US', 'DE', or null
         searchQuery: "",
@@ -1226,7 +1311,14 @@
         audioRate: 1.0,
         analystStory: null,
         analystHistory: [],
-        showKeySetup: false
+        showKeySetup: false,
+        weeklyDate: null,
+        weeklyDomain: "all",
+        weeklyCountry: "all",
+        weeklyDay: null,
+        weeklyDealSearch: "",
+        weeklyDealSort: "score",
+        weeklyCompareIds: []
       };
 
       // ========================================================================
@@ -1596,11 +1688,32 @@
 
       window.switchPrimaryTab = function(tabName) {
         state.tab = tabName;
-        document.getElementById("nav-today").classList.toggle("active", tabName === "today");
-        document.getElementById("nav-map").classList.toggle("active", tabName === "map");
+        const nToday = document.getElementById("nav-today");
+        const nWeekly = document.getElementById("nav-weekly");
+        const nMap = document.getElementById("nav-map");
+        if (nToday) nToday.classList.toggle("active", tabName === "today");
+        if (nWeekly) nWeekly.classList.toggle("active", tabName === "weekly");
+        if (nMap) nMap.classList.toggle("active", tabName === "map");
+        document.querySelectorAll("#domain-pills .topic-pill").forEach(b => {
+          if (tabName === "weekly") {
+            b.classList.toggle("active", b.getAttribute("data-domain") === "weekly");
+          } else if (tabName === "today") {
+            b.classList.toggle("active", b.getAttribute("data-domain") === state.domain);
+          }
+        });
+        try {
+          if (tabName === "weekly") history.replaceState(null, "", "#weekly");
+          else if (window.location.hash === "#weekly") history.replaceState(null, "", window.location.pathname + window.location.search);
+        } catch (e) {}
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
       };
+
+      window.addEventListener("hashchange", () => {
+        if (window.location.hash === "#weekly" && state.tab !== "weekly") {
+          window.switchPrimaryTab("weekly");
+        }
+      });
 
       document.querySelectorAll("#domain-pills .topic-pill").forEach(btn => {
         btn.addEventListener("click", () => {
@@ -1609,12 +1722,19 @@
             openArchiveSheet();
             return;
           }
+          if (dom === "weekly") {
+            window.switchPrimaryTab("weekly");
+            return;
+          }
           state.tab = "today";
           state.domain = dom;
           state.renderedCount = 25;
           document.querySelectorAll("#domain-pills .topic-pill").forEach(b => b.classList.toggle("active", b === btn));
           document.getElementById("nav-today").classList.add("active");
+          const nw = document.getElementById("nav-weekly");
+          if (nw) nw.classList.remove("active");
           document.getElementById("nav-map").classList.remove("active");
+          try { if (window.location.hash === "#weekly") history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) {}
           render();
           window.scrollTo({ top: 0, behavior: "smooth" });
         });
@@ -2754,6 +2874,403 @@ ${relatedContext || "None"}`;
         scrollObserver.observe(s);
       }
 
+      // ========================================================================
+      // WEEKLY EXECUTIVE BRIEF TAB (Timeline, Filters, Deal Comparison & Export)
+      // ========================================================================
+      function buildLiveFallbackWeekly() {
+        const recent = globalTimeline.slice(0, 120);
+        const endD = (sortedDates[0] || "").slice(0, 10) || "2026-12-03";
+        const dayMap = {};
+        recent.forEach(it => {
+          const d = (it._editionKey || endD).slice(0, 10);
+          dayMap[d] = (dayMap[d] || 0) + 1;
+        });
+        const days = Object.keys(dayMap).sort().slice(-7).map(d => ({ date: d, total: dayMap[d], high: 0 }));
+        return {
+          start_date: days[0] ? days[0].date : endD,
+          end_date: endD,
+          kpis: {
+            distinct_stories: recent.length,
+            raw_reports: recent.length,
+            high_priority: recent.filter(x => x.priority === "high").length,
+            deals_tracked: 0,
+            israel_stories: recent.filter(x => x.country === "IL").length,
+            domains: { air: 0, aerial: 0, strike: 0, naval: 0 }
+          },
+          daily_timeline: days,
+          synthesis: {
+            executive_thesis: {
+              he: "סיכום מנהלים שבועי אוטומטי המתעדכן מדי יום ה׳ ב-19:00 שעון ישראל.",
+              en: "Automated Weekly Executive Brief generated every Thursday at 19:00 Israel Time."
+            },
+            bluf: recent.slice(0, 4).map(it => ({
+              title_he: it.h.he, title_en: it.h.en,
+              body_he: it.s.he, body_en: it.s.en,
+              source_title: (it.src && it.src[0] && it.src[0].t) || "Source",
+              source_url: (it.src && it.src[0] && it.src[0].u) || "#"
+            })),
+            curated_deals: [],
+            israel_summary: { he: "", en: "" },
+            adversary_summary: { he: "", en: "" },
+            next_week_watch: []
+          },
+          deals: [],
+          focus_countries: [],
+          adversary_radar: [],
+          israel_spotlight: { count: 0, items: [] },
+          stories: recent.slice(0, 30).map(it => ({
+            uid: it._uid, date: (it._editionKey || endD).slice(0, 10),
+            domain: it.domain, priority: it.priority, country: it.country, countryHe: it.countryHe,
+            h: it.h, s: it.s, why: it.why,
+            best_src: (it.src && it.src[0]) || { t: "Source", u: "#" },
+            src: it.src || [], score: 80
+          })),
+          deliverables: {}
+        };
+      }
+
+      function getActiveWeeklyData() {
+        const wMap = (feed && feed.weekly_editions) || {};
+        const wDates = (feed && feed.weekly_dates && feed.weekly_dates.length) ? feed.weekly_dates : Object.keys(wMap).sort().reverse();
+        if (!wDates.length) return { dates: [], currentKey: null, data: buildLiveFallbackWeekly() };
+        if (!state.weeklyDate || !wMap[state.weeklyDate]) state.weeklyDate = wDates[0];
+        return { dates: wDates, currentKey: state.weeklyDate, data: wMap[state.weeklyDate] };
+      }
+
+      window.setWeeklyEdition = function(val) { state.weeklyDate = val; state.weeklyDay = null; state.weeklyCompareIds = []; render(); };
+      window.setWeeklyDomainFilter = function(dom) { state.weeklyDomain = dom; render(); };
+      window.setWeeklyCountryFilter = function(ctry) { state.weeklyCountry = (state.weeklyCountry === ctry ? "all" : ctry); render(); };
+      window.toggleWeeklyDayFilter = function(dayStr) { state.weeklyDay = (state.weeklyDay === dayStr ? null : dayStr); render(); };
+      window.setWeeklyDealSort = function(s) { state.weeklyDealSort = s; render(); };
+      window.onWeeklyDealSearch = function(val) { state.weeklyDealSearch = val || ""; render(); };
+      window.toggleWeeklyDealCompare = function(idx) {
+        const i = state.weeklyCompareIds.indexOf(idx);
+        if (i >= 0) state.weeklyCompareIds.splice(i, 1);
+        else if (state.weeklyCompareIds.length < 4) state.weeklyCompareIds.push(idx);
+        render();
+      };
+      window.clearWeeklyFilters = function() {
+        state.weeklyDomain = "all"; state.weeklyCountry = "all"; state.weeklyDay = null; state.weeklyDealSearch = ""; state.weeklyCompareIds = [];
+        render();
+      };
+
+      window.exportWeeklyDealsCsv = function() {
+        const { data } = getActiveWeeklyData();
+        const he = state.lang === "he";
+        const deals = (data.synthesis && data.synthesis.curated_deals && data.synthesis.curated_deals.length) ? data.synthesis.curated_deals : (data.deals || []);
+        const headers = he
+          ? ["רוכש", "ספק", "מערכת", "היקף כספי", "משמעות", "מקור", "קישור"]
+          : ["Buyer", "Seller", "System", "Value", "Impact", "Source", "URL"];
+        const rows = deals.map(d => [
+          he ? (d.buyer_he || d.buyer_en) : d.buyer_en,
+          he ? (d.seller_he || d.seller_en) : d.seller_en,
+          he ? (d.system_he || d.system_en) : d.system_en,
+          he ? (d.value_he || d.value_en) : d.value_en,
+          he ? (d.impact_he || d.impact_en) : d.impact_en,
+          d.source_title || "",
+          d.source_url || ""
+        ].map(v => `"${String(v || "").replace(/"/g, '""')}"`).join(","));
+        const csv = "\uFEFF" + [headers.join(","), ...rows].join("\r\n");
+        const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `Defense_Pulse_Weekly_Deals_${data.end_date}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      };
+
+      window.shareWeeklyBrief = async function() {
+        const { data } = getActiveWeeklyData();
+        const he = state.lang === "he";
+        const url = "https://t4l-y3h0.github.io/defense-digest/#weekly";
+        const title = he ? `סיכום מנהלים שבועי — Defense Pulse (${data.start_date} עד ${data.end_date})` : `Defense Pulse Weekly Executive Brief (${data.start_date} – ${data.end_date})`;
+        if (navigator.share) {
+          try { await navigator.share({ title, text: title, url }); return; } catch (e) {}
+        }
+        try { await navigator.clipboard.writeText(`${title}\n${url}`); toast(he ? "קישור הסיכום השבועי הועתק" : "Weekly brief link copied"); } catch (e) {}
+      };
+
+      function renderWeeklyView(he) {
+        const { dates, currentKey, data } = getActiveWeeklyData();
+        const syn = data.synthesis || {};
+        const kpis = data.kpis || {};
+        const deliv = data.deliverables || {};
+        const deckHtmlUrl = he ? (deliv.html_he || `weekly/Weekly_Executive_Brief_${data.end_date}_HE.html`) : (deliv.html_en || `weekly/Weekly_Executive_Brief_${data.end_date}_EN.html`);
+        const deckPdfUrl = he ? (deliv.pdf_he || `weekly/Weekly_Executive_Brief_${data.end_date}_HE.pdf`) : (deliv.pdf_en || `weekly/Weekly_Executive_Brief_${data.end_date}_EN.pdf`);
+        const thesis = (syn.executive_thesis && (he ? syn.executive_thesis.he : syn.executive_thesis.en)) || "";
+
+        const dateOpts = dates.map(d => {
+          const w = feed.weekly_editions[d];
+          const lbl = w ? `${w.start_date} → ${w.end_date}` : d;
+          return `<option value="${esc(d)}" ${d === currentKey ? "selected" : ""}>${esc(lbl)}</option>`;
+        }).join("");
+
+        // 7-day interactive bar chart
+        const tl = data.daily_timeline || [];
+        const maxDay = Math.max(1, ...tl.map(x => x.total || 0));
+        const barsHtml = tl.map(d => {
+          const pct = Math.max(10, Math.round(((d.total || 0) / maxDay) * 74));
+          const shortD = (d.date || "").slice(5).replace("-", "/");
+          const isAct = state.weeklyDay === d.date;
+          return `
+            <div class="wk-bar-col ${isAct ? "active" : ""}" onclick="toggleWeeklyDayFilter('${esc(d.date)}')" title="${esc(d.date)}">
+              <span class="wk-bar-num">${d.total || 0}</span>
+              <div class="wk-bar-fill" style="height:${pct}px;opacity:${state.weeklyDay && !isAct ? 0.38 : 1}"></div>
+              <span class="wk-bar-day">${esc(shortD)}</span>
+            </div>`;
+        }).join("");
+
+        // Domain & Country pills
+        const domOpts = [
+          ["all", he ? "כל התחומים" : "All Domains"],
+          ["air", he ? "הגנ״א ו-C-UAS" : "Air Defense"],
+          ["aerial", he ? "אווירי ו-CCA" : "Aerial & CCA"],
+          ["strike", he ? "תקיפה וטילים" : "Strike"],
+          ["naval", he ? "זירה ימית" : "Naval"]
+        ];
+        const domPills = domOpts.map(([k, lbl]) =>
+          `<button type="button" class="wk-filter-pill ${state.weeklyDomain === k ? "active" : ""}" onclick="setWeeklyDomainFilter('${k}')">${esc(lbl)}</button>`
+        ).join("");
+
+        const ctryOpts = [
+          ["all", he ? "כל המדינות" : "All Countries"],
+          ["IL", he ? "🇮🇱 ישראל" : "🇮🇱 Israel"],
+          ["DE", he ? "🇩🇪 גרמניה" : "🇩🇪 Germany"],
+          ["IN", he ? "🇮🇳 הודו" : "🇮🇳 India"],
+          ["AE", he ? "🇦🇪 האמירויות" : "🇦🇪 UAE"],
+          ["AZ", he ? "🇦🇿 אזרבייג׳ן" : "🇦🇿 Azerbaijan"],
+          ["SG", he ? "🇸🇬 סינגפור" : "🇸🇬 Singapore"],
+          ["MA", he ? "🇲🇦 מרוקו" : "🇲🇦 Morocco"],
+          ["US", he ? "🇺🇸 ארה״ב" : "🇺🇸 USA"],
+          ["RU", he ? "🇷🇺 רוסיה" : "🇷🇺 Russia"],
+          ["CN", he ? "🇨🇳 סין" : "🇨🇳 China"]
+        ];
+        const ctryPills = ctryOpts.map(([k, lbl]) =>
+          `<button type="button" class="wk-filter-pill ${state.weeklyCountry === k ? "active" : ""}" onclick="setWeeklyCountryFilter('${k}')">${esc(lbl)}</button>`
+        ).join("");
+
+        const hasActiveFilter = state.weeklyDomain !== "all" || state.weeklyCountry !== "all" || Boolean(state.weeklyDay) || Boolean(state.weeklyDealSearch);
+
+        // 1. BLUF Cards
+        const blufHtml = (syn.bluf || []).map((b, idx) => `
+          <div class="wk-bluf-card">
+            <div class="wk-bluf-t">${idx + 1}. ${esc(he ? (b.title_he || b.title_en) : b.title_en)}</div>
+            <div class="wk-bluf-b">${esc(he ? (b.body_he || b.body_en) : b.body_en)}</div>
+            <a class="wk-src-link" href="${esc(b.source_url || "#")}" target="_blank" rel="noopener">${esc(b.source_title || (he ? "מקור מאומת" : "Verified Source"))} ↗</a>
+          </div>
+        `).join("");
+
+        // 2. Deals Matrix (filtered + sortable + side-by-side comparison)
+        const baseDeals = (syn.curated_deals && syn.curated_deals.length) ? syn.curated_deals : (data.deals || []);
+        const dq = (state.weeklyDealSearch || "").trim().toLowerCase();
+        let filteredDeals = baseDeals.map((d, i) => ({ ...d, _idx: i })).filter(d => {
+          if (state.weeklyDomain !== "all" && d.domain && d.domain !== state.weeklyDomain) return false;
+          if (state.weeklyCountry !== "all" && d.country && String(d.country).toUpperCase() !== state.weeklyCountry) return false;
+          if (state.weeklyDay && d.date && d.date !== state.weeklyDay) return false;
+          if (dq) {
+            const blob = `${d.buyer_en} ${d.buyer_he} ${d.seller_en} ${d.seller_he} ${d.system_en} ${d.system_he} ${d.value_en}`.toLowerCase();
+            if (!blob.includes(dq)) return false;
+          }
+          return true;
+        });
+        if (state.weeklyDealSort === "buyer") {
+          filteredDeals.sort((a, b) => String(he ? a.buyer_he : a.buyer_en).localeCompare(String(he ? b.buyer_he : b.buyer_en)));
+        } else if (state.weeklyDealSort === "seller") {
+          filteredDeals.sort((a, b) => String(he ? a.seller_he : a.seller_en).localeCompare(String(he ? b.seller_he : b.seller_en)));
+        }
+
+        const comparedDeals = state.weeklyCompareIds.map(i => baseDeals[i]).filter(Boolean);
+        const compareTrayHtml = comparedDeals.length >= 2 ? `
+          <div class="wk-compare-grid">
+            ${comparedDeals.map(cd => `
+              <div style="background:var(--surface);padding:10px 12px;border-radius:10px;border:0.5px solid var(--hairline);">
+                <div style="font-size:0.72rem;font-weight:800;color:var(--crimson);">${esc(he ? (cd.buyer_he || cd.buyer_en) : cd.buyer_en)}</div>
+                <div style="font-size:0.9rem;font-weight:900;margin:2px 0;">${esc(he ? (cd.system_he || cd.system_en) : cd.system_en)}</div>
+                <div style="font-size:0.8rem;color:var(--text-sec);">${esc(he ? (cd.seller_he || cd.seller_en) : cd.seller_en)}</div>
+                <div class="wk-money-badge" style="margin-top:4px;font-size:0.88rem;">${esc(he ? (cd.value_he || cd.value_en) : cd.value_en)}</div>
+                <div style="font-size:0.76rem;color:var(--text-sec);margin-top:4px;">${esc(he ? (cd.impact_he || cd.impact_en) : cd.impact_en)}</div>
+              </div>
+            `).join("")}
+          </div>
+        ` : "";
+
+        const dealsRowsHtml = filteredDeals.map(d => {
+          const checked = state.weeklyCompareIds.includes(d._idx) ? "checked" : "";
+          return `
+            <tr>
+              <td><input type="checkbox" ${checked} onchange="toggleWeeklyDealCompare(${d._idx})" title="${he ? "בחר להשוואה" : "Compare"}"></td>
+              <td style="font-weight:800;">${esc(he ? (d.buyer_he || d.buyer_en) : d.buyer_en)}</td>
+              <td>${esc(he ? (d.seller_he || d.seller_en) : d.seller_en)}</td>
+              <td style="font-weight:700;">${esc(he ? (d.system_he || d.system_en) : d.system_en)}</td>
+              <td class="wk-money-badge">${esc(he ? (d.value_he || d.value_en) : d.value_en)}</td>
+              <td style="color:var(--text-sec);max-width:260px;">${esc(he ? (d.impact_he || d.impact_en) : d.impact_en)}</td>
+              <td><a class="wk-src-link" href="${esc(d.source_url || "#")}" target="_blank" rel="noopener">${esc(d.source_title || "Source")} ↗</a></td>
+            </tr>`;
+        }).join("");
+
+        // 3. Israel & 6 Focus Countries Spotlight
+        const isrSum = (syn.israel_summary && (he ? syn.israel_summary.he : syn.israel_summary.en)) || "";
+        const isrItems = ((data.israel_spotlight && data.israel_spotlight.items) || []).slice(0, 4).map(it => `
+          <div style="padding:9px 0;border-bottom:0.5px solid var(--hairline);">
+            <div style="font-weight:800;font-size:0.88rem;">${esc(he ? it.headline_he : it.headline_en)}</div>
+            <div style="font-size:0.8rem;color:var(--text-sec);margin:2px 0 4px;">${esc(he ? it.summary_he : it.summary_en)}</div>
+            <a class="wk-src-link" href="${esc(it.source_url)}" target="_blank" rel="noopener">${esc(it.source_title)} ↗</a>
+          </div>
+        `).join("");
+
+        const fcHtml = (data.focus_countries || []).map(fc => `
+          <div class="wk-fc-card ${state.weeklyCountry === fc.code ? "active" : ""}" onclick="setWeeklyCountryFilter('${esc(fc.code)}')">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong style="font-size:0.92rem;">${esc(he ? fc.name_he : fc.name_en)} (${esc(fc.code)})</strong>
+              <span style="font-size:0.74rem;font-weight:800;color:${fc.count > 0 ? "var(--crimson)" : "var(--text-ter)"};">${fc.count} ${he ? "דיווחים" : "reports"}</span>
+            </div>
+            ${fc.items && fc.items.length
+              ? `<div style="font-size:0.8rem;color:var(--text-sec);line-height:1.4;">• ${esc(he ? fc.items[0].headline_he : fc.items[0].headline_en)}</div>`
+              : `<div style="font-size:0.78rem;color:var(--text-ter);font-style:italic;">${he ? "0 אירועי רכש/פיתוח מהותיים השבוע" : "0 major milestones this week"}</div>`
+            }
+          </div>
+        `).join("");
+
+        // 4. Adversary Capability Tests & Next-Week Watch
+        const advHtml = (data.adversary_radar || []).map(adv => `
+          <div class="wk-fc-card ${state.weeklyCountry === adv.code ? "active" : ""}" onclick="setWeeklyCountryFilter('${esc(adv.code)}')">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong style="font-size:0.92rem;">${esc(he ? adv.name_he : adv.name_en)}</strong>
+              <span style="font-size:0.74rem;font-weight:800;color:var(--crimson);">${adv.count}</span>
+            </div>
+            ${adv.items && adv.items.length
+              ? `<div style="font-size:0.8rem;color:var(--text-sec);line-height:1.4;">${esc(he ? adv.items[0].headline_he : adv.items[0].headline_en)}</div>`
+              : `<div style="font-size:0.78rem;color:var(--text-ter);">${he ? "ללא חשיפת אמל״ח חריגה השבוע" : "No major new test confirmed"}</div>`
+            }
+          </div>
+        `).join("");
+
+        const watchHtml = (syn.next_week_watch || []).map(w => `
+          <li style="margin-bottom:7px;font-size:0.85rem;line-height:1.45;">
+            ${esc(he ? w.he : w.en)}
+            ${w.source_url ? `<a class="wk-src-link" href="${esc(w.source_url)}" target="_blank" rel="noopener">↗</a>` : ""}
+          </li>
+        `).join("");
+
+        // Filtered Weekly Stories Stream
+        const storiesFiltered = (data.stories || []).filter(st => {
+          if (state.weeklyDomain !== "all" && st.domain !== state.weeklyDomain) return false;
+          if (state.weeklyCountry !== "all" && String(st.country || "").toUpperCase() !== state.weeklyCountry) return false;
+          if (state.weeklyDay && st.date !== state.weeklyDay) return false;
+          return true;
+        });
+        const storiesHtml = storiesFiltered.slice(0, 20).map(st => `
+          <div style="padding:11px 0;border-bottom:0.5px solid var(--hairline);display:flex;gap:12px;align-items:flex-start;">
+            ${st.photo_src ? `<img src="${esc(st.photo_src)}" alt="" loading="lazy" style="width:76px;height:56px;object-fit:cover;border-radius:8px;flex-shrink:0;" onerror="this.style.display='none'">` : ""}
+            <div style="flex:1;min-width:0;">
+              <div style="font-size:0.72rem;font-weight:800;color:var(--crimson);">${esc(st.date)} · ${esc(he ? (st.countryHe || st.country) : st.country)}</div>
+              <div style="font-size:0.92rem;font-weight:800;margin:2px 0;">${esc(he ? st.h.he : st.h.en)}</div>
+              <div style="font-size:0.81rem;color:var(--text-sec);line-height:1.42;">${esc(he ? st.s.he : st.s.en)}</div>
+              <a class="wk-src-link" href="${esc((st.best_src && st.best_src.u) || "#")}" target="_blank" rel="noopener">${esc((st.best_src && st.best_src.t) || "Source")} ↗</a>
+            </div>
+          </div>
+        `).join("");
+
+        return `
+          <div class="wk-container">
+            <section class="wk-hero">
+              <div class="wk-top-row">
+                <span class="wk-eyebrow">${he ? "תדריך הנהלה בכירה · מופק אוטומטית כל יום ה׳ 19:00" : "EXECUTIVE BRIEF · AUTO-PUBLISHED THURSDAYS 19:00 IST"}</span>
+                ${dates.length > 1 ? `<select class="wk-select" onchange="setWeeklyEdition(this.value)">${dateOpts}</select>` : `<span class="wk-select">${esc(data.start_date)} → ${esc(data.end_date)}</span>`}
+              </div>
+              <h2 class="wk-title">${he ? "סיכום מנהלים שבועי — Defense Pulse" : "Weekly Executive Intelligence Brief"}</h2>
+              <p class="wk-thesis">${esc(thesis)}</p>
+              <div class="wk-export-bar">
+                <a class="wk-export-btn primary" href="${esc(deckPdfUrl)}" target="_blank" download>📄 ${he ? "הורד מצגת 16:9 (PDF)" : "Download 16:9 Deck (PDF)"}</a>
+                <a class="wk-export-btn" href="${esc(deckHtmlUrl)}" target="_blank" rel="noopener">🖥️ ${he ? "פתח מצגת אינטראקטיבית (16:9)" : "Open Interactive 16:9 Deck"}</a>
+                <button type="button" class="wk-export-btn" onclick="exportWeeklyDealsCsv()">📥 ${he ? "יצוא עסקאות (CSV)" : "Export Deals (CSV)"}</button>
+                <button type="button" class="wk-export-btn" onclick="shareWeeklyBrief()">📤 ${he ? "שתף" : "Share"}</button>
+              </div>
+              <div class="wk-kpis">
+                <div class="wk-kpi"><div class="wk-kpi-val">${kpis.distinct_stories || 0}</div><div class="wk-kpi-lbl">${he ? "התפתחויות ייחודיות" : "Distinct Stories"}</div></div>
+                <div class="wk-kpi"><div class="wk-kpi-val">${kpis.deals_tracked || baseDeals.length}</div><div class="wk-kpi-lbl">${he ? "חוזים ועסקאות" : "Contracts & Deals"}</div></div>
+                <div class="wk-kpi"><div class="wk-kpi-val">${kpis.high_priority || 0}</div><div class="wk-kpi-lbl">${he ? "עדיפות עליונה" : "High Priority"}</div></div>
+                <div class="wk-kpi"><div class="wk-kpi-val">${kpis.israel_stories || 0}</div><div class="wk-kpi-lbl">${he ? "דיווחי ישראל" : "Israel Stories"}</div></div>
+              </div>
+            </section>
+
+            <section class="wk-section">
+              <div class="wk-sec-head">
+                <h3 class="wk-sec-title">📅 ${he ? "ציר פעילות שבועי וסינון מנהלים" : "Weekly Timeline & Executive Filters"}</h3>
+                ${hasActiveFilter ? `<button type="button" class="wk-export-btn" onclick="clearWeeklyFilters()">✕ ${he ? "נקה סינון" : "Clear Filters"}</button>` : `<span style="font-size:0.75rem;color:var(--text-sec);">${he ? "הקש על יום, תחום או מדינה לסינון" : "Tap day, domain, or country to filter"}</span>`}
+              </div>
+              <div class="wk-bars">${barsHtml}</div>
+              <div class="wk-pill-bar" style="margin-top:12px;">${domPills}</div>
+              <div class="wk-pill-bar" style="margin-top:8px;">${ctryPills}</div>
+            </section>
+
+            <section class="wk-section">
+              <div class="wk-sec-head">
+                <h3 class="wk-sec-title">🎯 ${he ? "1. מה באמת השתנה השבוע (BLUF)" : "1. What Actually Changed This Week (BLUF)"}</h3>
+              </div>
+              <div class="wk-bluf-list">${blufHtml}</div>
+            </section>
+
+            <section class="wk-section">
+              <div class="wk-sec-head">
+                <h3 class="wk-sec-title">💰 ${he ? "2. כסף ועסקאות — השוואת חוזים ותקציבים" : "2. Money & Deals — Contract Comparison"} (${filteredDeals.length})</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <input type="search" value="${esc(state.weeklyDealSearch)}" oninput="onWeeklyDealSearch(this.value)" placeholder="${he ? "סינון עסקה / חברה..." : "Filter deal / prime..."}" class="wk-select" style="min-width:150px;">
+                  <select class="wk-select" onchange="setWeeklyDealSort(this.value)">
+                    <option value="score" ${state.weeklyDealSort === "score" ? "selected" : ""}>${he ? "מיון: חשיבות והיקף" : "Sort: Impact"}</option>
+                    <option value="buyer" ${state.weeklyDealSort === "buyer" ? "selected" : ""}>${he ? "מיון: רוכש" : "Sort: Buyer"}</option>
+                    <option value="seller" ${state.weeklyDealSort === "seller" ? "selected" : ""}>${he ? "מיון: ספק" : "Sort: Seller"}</option>
+                  </select>
+                </div>
+              </div>
+              <div style="font-size:0.76rem;color:var(--text-sec);margin-bottom:6px;">${he ? "סמן 2–4 עסקאות בטבלה להשוואה מהירה צד-בצד:" : "Select 2–4 deals below for side-by-side comparison:"}</div>
+              ${compareTrayHtml}
+              <div class="wk-deals-wrap">
+                <table class="wk-deals-tbl">
+                  <thead>
+                    <tr>
+                      <th>✓</th>
+                      <th>${he ? "רוכש" : "Buyer"}</th>
+                      <th>${he ? "ספק" : "Seller"}</th>
+                      <th>${he ? "מערכת" : "System"}</th>
+                      <th>${he ? "היקף" : "Value"}</th>
+                      <th>${he ? "משמעות" : "Impact"}</th>
+                      <th>${he ? "מקור" : "Source"}</th>
+                    </tr>
+                  </thead>
+                  <tbody>${dealsRowsHtml || `<tr><td colspan="7" style="text-align:center;color:var(--text-sec);padding:18px;">${he ? "לא נמצאו עסקאות התואמות לסינון." : "No deals match current filter."}</td></tr>`}</tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="wk-section">
+              <div class="wk-sec-head">
+                <h3 class="wk-sec-title">🇮🇱 ${he ? "3. זרקור ישראל ו-6 מדינות המיקוד" : "3. Israel & 6 Focus Countries Spotlight"}</h3>
+              </div>
+              ${isrSum ? `<p style="font-size:0.88rem;line-height:1.5;color:var(--text-pri);background:var(--surface-2);padding:12px 14px;border-radius:12px;margin:0 0 10px;">${esc(isrSum)}</p>` : ""}
+              ${isrItems ? `<div style="margin-bottom:14px;">${isrItems}</div>` : ""}
+              <div class="wk-fc-grid">${fcHtml}</div>
+            </section>
+
+            <section class="wk-section">
+              <div class="wk-sec-head">
+                <h3 class="wk-sec-title">🚀 ${he ? "4. איומים, מבחני יכולות יריבים וצפי לשבוע הבא" : "4. Adversary Capability Tests & Next-Week Watch"}</h3>
+              </div>
+              <div class="wk-fc-grid" style="margin-bottom:14px;">${advHtml}</div>
+              ${watchHtml ? `<div style="background:var(--surface-2);border-radius:14px;padding:13px 16px;"><div style="font-weight:900;font-size:0.9rem;margin-bottom:6px;color:var(--crimson);">🔭 ${he ? "צפי ומוקדי מעקב לשבוע הבא" : "Next-Week Watchlist"}</div><ul style="margin:0;padding-inline-start:18px;">${watchHtml}</ul></div>` : ""}
+            </section>
+
+            <section class="wk-section">
+              <div class="wk-sec-head">
+                <h3 class="wk-sec-title">📰 ${he ? "הדיווחים הבולטים השבוע לפי הסינון" : "Top Filtered Weekly Stories"} (${storiesFiltered.length})</h3>
+              </div>
+              <div>${storiesHtml || `<div style="color:var(--text-sec);padding:14px 0;">${he ? "אין דיווחים התואמים לסינון הנוכחי." : "No stories match the active filter."}</div>`}</div>
+            </section>
+          </div>
+        `;
+      }
+
       function render() {
         const he = state.lang === "he";
         document.documentElement.lang = he ? "he" : "en";
@@ -2783,16 +3300,30 @@ ${relatedContext || "None"}`;
         document.getElementById("pill-aerial").textContent = he ? "אווירי ו-CCA" : "Aerial & CCA";
         document.getElementById("pill-strike").textContent = he ? "תקיפה וטילים" : "Strike";
         document.getElementById("pill-naval").textContent = he ? "זירה ימית" : "Naval";
+        const pillWk = document.getElementById("pill-weekly");
+        if (pillWk) pillWk.textContent = he ? "סיכום שבועי" : "Weekly Brief";
         document.getElementById("pill-archive").textContent = he ? "מהדורות" : "Editions";
 
         document.getElementById("nav-lbl-today").textContent = he ? "היום" : "Today";
+        const navWkLbl = document.getElementById("nav-lbl-weekly");
+        if (navWkLbl) navWkLbl.textContent = he ? "שבועי" : "Weekly";
         document.getElementById("nav-lbl-audio").textContent = he ? "תדרוך AI" : "Audio";
         document.getElementById("nav-lbl-map").textContent = he ? "מפה" : "Map";
         document.getElementById("nav-lbl-profile").textContent = he ? "פרופיל" : "Following";
+        document.getElementById("nav-today").classList.toggle("active", state.tab === "today");
+        const navWkBtn = document.getElementById("nav-weekly");
+        if (navWkBtn) navWkBtn.classList.toggle("active", state.tab === "weekly");
 
         const main = document.getElementById("app-main");
         const pillsEl = document.getElementById("domain-pills");
         if (pillsEl) pillsEl.style.display = state.tab === "map" ? "none" : "flex";
+
+        if (state.tab === "weekly") {
+          if (leafletMap) { leafletMap.remove(); leafletMap = null; }
+          main.innerHTML = renderWeeklyView(he);
+          renderMiniplayer();
+          return;
+        }
 
         if (state.tab === "map") {
           main.innerHTML = renderMapView(he);
