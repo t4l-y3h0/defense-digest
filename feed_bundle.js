@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-1300",
+ "updated_at": "2026-12-04-1400",
  "dates": [
+  "2026-12-04-1400",
   "2026-12-04-1300",
   "2026-12-04-1200",
   "2026-12-04-1130",
@@ -4838,6 +4839,475 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-04-1400": {
+   "date": "2026-12-04",
+   "slot": "1400",
+   "wstart": "2026-12-04T11:03:00Z",
+   "wend": "2026-12-04T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF forces are actively operating against armed suspects in the southern Syria security zone.",
+      "Lockheed Martin unveiled the HIMARS FLEX, a multi-mission launcher capable of firing both PAC-3 MSE interceptors and JASSM cruise missiles.",
+      "NATO is accelerating its 'Eastern Flank Deterrence Initiative' with a focus on counter-drone operations and integrated 'kill webs'.",
+      "Germany has committed to an immediate delivery of additional IRIS-T SLM missiles to Ukraine following increased Russian strikes."
+     ],
+     "he": [
+      "כוחות צה״ל פועלים כעת נגד חשודים חמושים במרחב האבטחה בדרום סוריה.",
+      "לוקהיד מרטין חשפה את משגר ה-HIMARS FLEX, משגר רב-משימתי המסוגל לשגר הן מיירטי PAC-3 MSE והן טילי שיוט מסוג JASSM.",
+      "נאט״ו מאיצה את ״יוזמת ההרתעה באגף המזרחי״ תוך התמקדות במבצעי הגנה נגד כטב״מים וברשתות תקיפה משולבות.",
+      "גרמניה התחייבה לאספקה מיידית של טילי IRIS-T SLM נוספים לאוקראינה בעקבות התגברות התקיפות מצד רוסיה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Border Security",
+     "typeHe": "אבטחת גבולות",
+     "h": {
+      "en": "IDF Forces Engage Armed Suspects in Southern Syria Security Zone",
+      "he": "כוחות צה״ל פועלים נגד חשודים חמושים במרחב האבטחה בדרום סוריה"
+     },
+     "s": {
+      "en": "Israeli troops identified and engaged several armed individuals approaching the military security zone in southern Syria. The IDF remains in contact with local border communities as operations continue.",
+      "he": "כוחות צה״ל זיהו ופעלו נגד מספר חמושים שהתקרבו למרחב האבטחה בדרום סוריה. צה״ל שומר על קשר רציף עם היישובים הסמוכים לגזרה בעוד הפעילות המבצעית נמשכת."
+     },
+     "what": {
+      "en": "IDF troops identified several armed suspects approaching the security zone in southern Syria. Forces are currently operating against the suspects to prevent infiltration or hostile activity. The military has not yet released specific details on the nature of the engagement but confirmed that contact with local Israeli communities is being maintained to ensure safety.",
+      "he": "כוחות צה״ל זיהו מספר חשודים חמושים המתקרבים למרחב האבטחה בדרום סוריה. הכוחות פועלים כעת מול החשודים כדי למנוע חדירה או פעילות עוינת. צה״ל טרם פרסם פרטים מדויקים על אופי ההיתקלות, אך אישר כי נשמר קשר שוטף עם היישובים הישראליים באזור להבטחת ביטחונם."
+     },
+     "figs": {
+      "seller": "IDF",
+      "buyer": "N/A",
+      "item": "Border Security Operation",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: IDF · item: Border Security Operation · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: IDF · מערכת/פרויקט: Border Security Operation · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "This incident highlights the ongoing volatility on the Syrian border and the IDF's proactive stance in maintaining a buffer zone to prevent cross-border attacks.",
+      "he": "האירוע מדגיש את הנפיצות המתמשכת בגבול סוריה ואת מדיניותו היזומה של צה״ל לשמירה על מרחב אבטחה למניעת מתקפות חוצות-גבול."
+     },
+     "israel": {
+      "en": "Direct operational activity by IDF forces to secure Israel's northern borders.",
+      "he": "פעילות מבצעית ישירה של כוחות צה״ל לאבטחת גבולותיה הצפוניים של ישראל."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2128820176661737872"
+      },
+      {
+       "t": "Mannie Fabian",
+       "u": "https://x.com/manniefabian/status/2128820838417772624"
+      }
+     ],
+     "geo": {
+      "lat": 32.9,
+      "lng": 35.9,
+      "label_en": "Southern Syria Border",
+      "label_he": "גבול דרום סוריה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1400__c1",
+       "name_en": "Border Security Operation",
+       "name_he": "Border Security Operation (אבטחת גבולות)",
+       "manufacturer": "IDF",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: IDF · item: Border Security Operation · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "יצרן/ספק: IDF · מערכת/פרויקט: Border Security Operation · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "IDF",
+     "photo_credit_en": "Photo: IDF Spokesperson",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "IDF forces maintain vigilance on the northern border.",
+     "photo_caption_he": "כוחות צה״ל שומרים על דריכות גבוהה בגבול הצפון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NATO",
+     "countryHe": "נאט״ו",
+     "type": "C-UAS Initiative",
+     "typeHe": "יוזמת נגד-כטב״ם",
+     "h": {
+      "en": "NATO to Launch Eastern Flank Counter-Drone Deterrence Initiative in 2027",
+      "he": "נאט״ו תשיק בשנת 2027 יוזמת הרתעה והגנה נגד כטב״מים באגף המזרחי"
+     },
+     "s": {
+      "en": "The alliance is moving toward Initial Operational Capability (IOC) for a dedicated counter-drone initiative on its eastern flank to counter Russian UAS threats.",
+      "he": "הברית מתקדמת לעבר כשירות מבצעית ראשונית (IOC) ליוזמת הגנה נגד כטב״מים ייעודית באגפה המזרחי, במטרה להתמודד עם איומי הכטב״מים הרוסיים."
+     },
+     "what": {
+      "en": "NATO's Eastern Flank Deterrence Initiative is scheduled to reach IOC for counter-drone operations in 2027. The program aims to integrate sensors and effectors across member states to create a seamless defensive screen. This follows comments from US Army Maj. Gen. Christopher Norrie regarding the deployment of an advanced 'kill web' that uses AI-driven tools to speed up targeting and response times against aerial threats.",
+      "he": "יוזמת ההרתעה באגף המזרחי של נאט״ו מתוכננת להגיע לכשירות מבצעית ראשונית (IOC) למבצעי הגנה נגד כטב״מים בשנת 2027. התוכנית שואפת לשלב חיישנים ואמצעי תקיפה (אפקטורים) בין המדינות החברות ליצירת מסך הגנה רציף. זאת בהמשך לדבריו של מייג'ור גנרל כריסטופר נורי מצבא ארה״ב בנוגע לפריסת ״רשת הרג״ (kill web) מתקדמת, המשתמשת בכלים מבוססי בינה מלאכותית להאצת קצב רכישת המטרות וזמני התגובה נגד איומים אוויריים."
+     },
+     "figs": {
+      "seller": "NATO Members",
+      "buyer": "NATO Eastern Flank",
+      "item": "Counter-Drone Deterrence Initiative",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: NATO Members · buyer: NATO Eastern Flank · item: Counter-Drone Deterrence Initiative · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: NATO Members · רוכש/מפעיל: NATO Eastern Flank · מערכת/פרויקט: Counter-Drone Deterrence Initiative · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The proliferation of low-cost loitering munitions in the Ukraine conflict has forced NATO to prioritize decentralized, networked C-UAS capabilities over traditional centralized air defense.",
+      "he": "תפוצת החימוש המשוטט המוזל בלחימה באוקראינה אילצה את נאט״ו לתת עדיפות ליכולות מבוזרות ורשתיות של הגנה נגד כטב״מים, על פני הגנה אווירית ריכוזית מסורתית."
+     },
+     "israel": {
+      "en": "Israeli C-UAS technologies from companies like Elbit and Rafael are frequently considered for NATO's integrated defense requirements.",
+      "he": "טכנולוגיות ישראליות להגנה נגד כטב״מים מתוצרת חברות כמו אלביט ורפאל נבחנות לעיתים קרובות מענה לדרישות ההגנה המשולבות של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1400__a1",
+       "name_en": "Counter-Drone Deterrence Initiative",
+       "name_he": "Counter-Drone Deterrence Initiative (יוזמת נגד-כטב״ם)",
+       "manufacturer": "NATO Members",
+       "country": "NATO",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: NATO Members · buyer: NATO Eastern Flank · item: Counter-Drone Deterrence Initiative · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "יצרן/ספק: NATO Members · רוכש/מפעיל: NATO Eastern Flank · מערכת/פרויקט: Counter-Drone Deterrence Initiative · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2246947918.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Getty Images via Defense News",
+     "photo_credit_he": "תמונה: Getty Images דרך Defense News",
+     "photo_caption_en": "NATO forces training for counter-UAS scenarios.",
+     "photo_caption_he": "כוחות נאט״ו מתאמנים לתרחישי הגנה נגד כטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "Amphibious Vessel",
+     "typeHe": "כלי שיט אמפיבי",
+     "h": {
+      "en": "Netherlands Unveils Future Amphibious Transport Ship (ATS) Design",
+      "he": "הולנד חושפת את תכנון ספינת התובלה האמפיבית העתידית (ATS)"
+     },
+     "s": {
+      "en": "Damen Naval and the Dutch MoD unveiled the concept for the Royal Netherlands Navy's next-generation amphibious transport ship at NEDS 2026.",
+      "he": "מספנת דאמן נבאל ומשרד ההגנה ההולנדי חשפו את התפיסה (קונספט) לספינת התובלה האמפיבית מהדור הבא של הצי המלכותי ההולנדי בתערוכת NEDS 2026."
+     },
+     "what": {
+      "en": "At the NEDS 2026 exhibition in Rotterdam, Damen Naval and the Materiel and IT Command (COMMIT) of the Dutch MoD presented the design for the Future Amphibious Transport Ship (ATS). The vessel is designed to replace existing LPDs, focusing on high levels of automation, modularity for uncrewed systems, and the ability to operate in contested littoral environments.",
+      "he": "בתערוכת NEDS 2026 ברוטרדם, הציגו מספנת דאמן נבאל ומפקדת הציוד וה-IT‏ (COMMIT) של משרד ההגנה ההולנדי את התכנון לספינת התובלה האמפיבית העתידית (ATS). כלי השיט נועד להחליף את ספינות ה-LPD הקיימות, תוך התמקדות ברמות גבוהות של אוטומציה, מודולריות להפעלת מערכות בלתי מאוישות ויכולת פעולה בסביבות חופיות מאוימות."
+     },
+     "figs": {
+      "seller": "Damen Naval",
+      "buyer": "Royal Netherlands Navy",
+      "item": "Future Amphibious Transport Ship (ATS)",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Damen Naval · buyer: Royal Netherlands Navy · item: Future Amphibious Transport Ship (ATS) · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Damen Naval · רוכש/מפעיל: Royal Netherlands Navy · מערכת/פרויקט: Future Amphibious Transport Ship (ATS) · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The ATS design reflects a trend toward smaller, more numerous, and highly automated amphibious platforms that can deploy drones and autonomous craft rather than relying solely on large, vulnerable transport docks.",
+      "he": "תכנון ה-ATS משקף מגמה לעבר פלטפורמות אמפיביות קטנות ורבות יותר בעלות רמת אוטומציה גבוהה, המסוגלות לפרוס כטב״מים וכלי שיט אוטונומיים במקום להסתמך אך ורק על ספינות תובלה גדולות ופגיעות."
+     },
+     "israel": {
+      "en": "Israeli naval electronics and EW suites are often integrated into European-built hulls like those from Damen.",
+      "he": "מכלולי אלקטרוניקה ימית וחליפות לוחמה אלקטרונית (ל״א) ישראליים משולבים לעיתים קרובות בגופי ספינות מתוצרת אירופה, כמו אלו של דאמן."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2128816704918573100"
+      }
+     ],
+     "geo": {
+      "lat": 51.92,
+      "lng": 4.48,
+      "label_en": "Rotterdam, Netherlands",
+      "label_he": "רוטרדם, הולנד"
+     },
+     "systems": [
+      {
+       "name_en": "Future Amphibious Transport Ship (ATS)",
+       "name_he": "ספינת תובלה אמפיבית עתידית",
+       "manufacturer": "Damen Naval",
+       "country": "Netherlands",
+       "category_en": "Amphibious Warfare Ship",
+       "category_he": "ספינת מלחמה אמפיבית",
+       "specs_en": "Modular design; optimized for uncrewed surface and aerial vehicle operations.",
+       "specs_he": "תכנון מודולרי; מותאם להפעלת כלי שיט וכלי טיס בלתי מאוישים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Damen Naval via Naval News",
+     "photo_credit_he": "תמונה: דאמן נבאל דרך Naval News",
+     "photo_caption_en": "Concept art of the Dutch Future Amphibious Transport Ship.",
+     "photo_caption_he": "הדמיית קונספט של ספינת התובלה האמפיבית העתידית של הצי ההולנדי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Ammunition Contract",
+     "typeHe": "חוזה תחמושת",
+     "h": {
+      "en": "Rheinmetall Wins Major Framework Deal for 30mm Training Ammunition",
+      "he": "ריינמטאל זכתה בעסקת מסגרת משמעותית לתחמושת אימונים בקוטר 30 מ״מ"
+     },
+     "s": {
+      "en": "The Bundeswehr has awarded Rheinmetall a framework contract worth in the high double-digit million Euro range for hundreds of thousands of 30mm training rounds.",
+      "he": "הבונדסוור העניק לריינמטאל חוזה מסגרת בהיקף של עשרות מיליוני אירו ברף הגבוה, לאספקת מאות אלפי פגזי אימונים בקוטר 30 מ״מ."
+     },
+     "what": {
+      "en": "Rheinmetall has secured a new framework contract from the German Bundeswehr to supply 30mm DM58 training ammunition. The deal covers a six-figure number of cartridges and is valued in the high double-digit million Euro range. This ammunition is primarily intended for use with the Puma infantry fighting vehicle's MK30-2/ABM automatic cannon.",
+      "he": "ריינמטאל הבטיחה חוזה מסגרת חדש מהבונדסוור הגרמני לאספקת תחמושת אימונים 30 מ״מ מסוג DM58. העסקה כוללת כמות שש-ספרתית של פגזים ומוערכת בהיקף של עשרות מיליוני אירו ברף הגבוה. תחמושת זו מיועדת בעיקר לשימוש בתותח האוטומטי MK30-2/ABM של נגמ״ש הלחימה ״פומה״."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Bundeswehr",
+      "item": "30mm DM58 Training Ammunition",
+      "val": "EUR 70M-90M",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Rheinmetall · buyer: Bundeswehr · item: 30mm DM58 Training Ammunition · val: EUR 70M-90M · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Bundeswehr · מערכת/פרויקט: 30mm DM58 Training Ammunition · היקף: EUR 70M-90M · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The contract ensures long-term training readiness for Germany's mechanized infantry units as the Puma fleet continues its integration and modernization.",
+      "he": "החוזה מבטיח כשירות אימונים לטווח ארוך עבור יחידות החי״ר הממוכן של גרמניה, במקביל למשך הטמעתו ומודרניזציית הצי של נגמ״שי ה״פומה״."
+     },
+     "israel": {
+      "en": "The Puma vehicle, which uses this ammunition, features the Israeli-developed Trophy active protection system (APS).",
+      "he": "נגמ״ש ה״פומה״, המשתמש בתחמושת זו, מצויד במערכת ההגנה האקטיבית ״מעיל רוח״ (Trophy) שפותחה בישראל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/framework-contract-with-definite-call-off-rheinmetall-to-supply-the-bundeswehr-with-30mm-training-ammunition-order-value-in-higher-double-digit-million-euro-range"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/rheinmetall-liefert-der-bundeswehr-30-mm-uebungsmunition-aus-rahmenvertrag/"
+      }
+     ],
+     "geo": {
+      "lat": 51.22,
+      "lng": 6.78,
+      "label_en": "Dusseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "30mm DM58 Ammunition",
+       "name_he": "תחמושת 30 מ״מ DM58",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Medium Caliber Ammunition",
+       "category_he": "תחמושת קליבר בינוני",
+       "specs_en": "Training variant for MK30-2/ABM automatic cannon.",
+       "specs_he": "גרסת אימונים עבור תותח אוטומטי MK30-2/ABM."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/99f52bb8-aaf0-4f70-834d-58a0d80ed39f.png",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: ריינמטאל",
+     "photo_caption_en": "Rheinmetall 30mm ammunition for the Puma IFV.",
+     "photo_caption_he": "תחמושת בקוטר 30 מ״מ מתוצרת ריינמטאל עבור נגמ״ש הלחימה פומה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 1 briefly noted.",
+     "Israeli Industry focus: IDF operational update in Syria prioritized.",
+     "Country focus: Germany (Rheinmetall/IRIS-T), Netherlands (Damen ATS)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 1 בקצרה.",
+     "מיקוד תעשייה ישראלית: עדכון מבצעי של צה״ל בסוריה תועדף.",
+     "מיקוד מדינות: גרמניה (ריינמטאל/IRIS-T), הולנד (דאמן ATS)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Escalation of IDF activity in the Syrian buffer zone.",
+     "Allied interest in the HIMARS FLEX multi-mission configuration.",
+     "NATO's integration of AI-driven 'kill webs' on the Eastern Flank.",
+     "Impact of Ukrainian strikes on Russian explosives production capacity."
+    ],
+    "he": [
+     "הסלמה בפעילות צה״ל במרחב האבטחה בסוריה.",
+     "עניין של בעלות הברית בתצורת ה-HIMARS FLEX הרב-משימתית.",
+     "שילוב ״רשתות הרג״ מבוססות בינה מלאכותית באגף המזרחי של נאט״ו.",
+     "השפעת התקיפות האוקראיניות על כושר ייצור חומרי הנפץ הרוסי."
+    ]
+   },
+   "edition_key": "2026-12-04-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-HIMARS-FLEX-dual-pod-launcher-will-support-GMLRS-PrSM-JASSM-ACE-GL-and-PAC-3-MSE-loadouts-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The HIMARS FLEX dual-pod launcher displayed at LANDEURO 2026.",
+     "caption_he": "משגר ה-HIMARS FLEX בעל שני הזבילים מוצג בתערוכת LANDEURO 2026.",
+     "credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "HIMARS FLEX dual-pod launcher system",
+     "context_reason": "The image depicts a HIMARS-style vehicle with a dual-pod configuration, which directly illustrates the HIMARS FLEX system described in the article.",
+     "dimensions": "900x580",
+     "local_src": "img/2026-12-04-1400/C2.jpg"
+    },
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2246947918.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "NATO forces training for counter-UAS scenarios.",
+     "caption_he": "כוחות נאט״ו מתאמנים לתרחישי הגנה נגד כטב״מים.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "תמונה: Getty Images דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldiers preparing a loitering munition or drone for launch",
+     "context_reason": "The image depicts military personnel handling a drone system, which is directly relevant to a story about NATO's counter-drone initiatives and UAS threats.",
+     "dimensions": "1600x1143",
+     "local_src": "img/2026-12-04-1400/A1.jpg"
+    },
+    "C3": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/99f52bb8-aaf0-4f70-834d-58a0d80ed39f.png",
+     "outlet": "EDR Magazine",
+     "caption_en": "Rheinmetall 30mm ammunition for the Puma IFV.",
+     "caption_he": "תחמושת בקוטר 30 מ״מ מתוצרת ריינמטאל עבור נגמ״ש הלחימה פומה.",
+     "credit_en": "Photo: Rheinmetall",
+     "credit_he": "תמונה: ריינמטאל",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "30mm training ammunition round",
+     "context_reason": "The image depicts a 30mm training round, which directly corresponds to the subject matter of the Rheinmetall framework contract for training ammunition.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-04-1400/C3.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/IRIS-T-SLM-scharfer-Schuss-auf-Kreta_Bild_Diehl-Defence.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "IRIS-T SLM launcher in operation.",
+     "caption_he": "משגר IRIS-T SLM במהלך פעילות מבצעית.",
+     "credit_en": "Photo: Diehl Defence",
+     "credit_he": "תמונה: דיהל דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRIS-T SLM air defense system firing a missile",
+     "context_reason": "The image shows the exact military system (IRIS-T SLM) discussed in the article, providing a highly relevant visual representation of the technology being transferred.",
+     "dimensions": "1400x787",
+     "local_src": "img/2026-12-04-1400/A2.jpg"
+    },
+    "C4": {
+     "url": "https://static.ukrinform.com/photos/2026_06/thumb_files/630_360_1782560145-441.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Smoke rises from a targeted industrial site in Russia.",
+     "caption_he": "עשן עולה מאתר תעשייתי שהותקף ברוסיה.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Large fire and smoke plume",
+     "context_reason": "The image depicts a large-scale fire and smoke plume, which is a standard visual representation for the aftermath of a successful long-range strike on an industrial or military facility.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-1400/C4.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HYsPLQSXgAAEfWT.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "US Army Awards Lockheed Martin $10.4M for PAC-3 MSE Block V Seeker Testing",
+     "caption_he": "צבא ארה״ב העניק ללוקהיד מרטין חוזה בסך 10.4 מיליון דולר לניסויי ראש ביות PAC-3 MSE בלוק 5",
+     "credit_en": "Photo via NatSecLedger",
+     "credit_he": "תמונה דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "PAC-3 MSE missile components in a manufacturing or testing facility",
+     "context_reason": "The image shows PAC-3 MSE missile hardware in a production or testing environment, which is directly relevant to the story about Lockheed Martin's seeker testing for this specific system.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-04-1400/A3.jpg"
+    }
+   }
+  },
   "2026-12-04-1300": {
    "date": "2026-12-04",
    "slot": "1300",
@@ -7306,7 +7776,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A2",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -7352,6 +7822,18 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-himars-flex-dual-pod-launcher-will-support-gmlrs-prsm-jassm-ace-gl-and-pac-3-mse-loadouts/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/jassm-ace-gl-lockheed-martin-stellt-kostenguenstige-und-vom-boden-aus-verschiessbare-variante-des-marschflugkoerpers-vor/"
+      },
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2128812023198675277"
       }
      ],
      "geo": {
@@ -7382,9 +7864,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 4,
      "merged_from": [
-      "2026-12-04-0500"
+      "2026-12-04-0500",
+      "2026-12-04-1400"
      ],
      "_all_countries": [
       "us"
@@ -7402,6 +7885,22 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-04-0500"
+      },
+      {
+       "h": {
+        "en": "Lockheed Martin Unveils HIMARS FLEX Supporting PAC-3 MSE and JASSM",
+        "he": "לוקהיד מרטין חשפה את משגר ה-HIMARS FLEX התומך בשיגור טילי PAC-3 MSE ו-JASSM"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-04-1400"
+      },
+      {
+       "h": {
+        "en": "US Army Awards Lockheed Martin $10.4M for PAC-3 MSE Block V Seeker Testing",
+        "he": "צבא ארה״ב העניק ללוקהיד מרטין חוזה בסך 10.4 מיליון דולר לניסויי ראש ביות PAC-3 MSE בלוק 5"
+       },
+       "t": "NatSecLedger",
+       "edition": "2026-12-04-1400"
       }
      ]
     },
@@ -9796,6 +10295,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/ukraine-deutschland-liefert-kurzfristig-weitere-flugkoerper-iris-t-slm/"
+      },
+      {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191565-germany-to-supply-ukraine-with-batch-of-irist-missiles.html"
       },
@@ -9828,9 +10331,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Rotorfocus",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-0800"
+      "2026-12-04-0800",
+      "2026-12-04-1400"
      ],
      "_all_countries": [
       "de"
@@ -9848,6 +10352,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Ukrinform",
        "edition": "2026-12-04-0800"
+      },
+      {
+       "h": {
+        "en": "Germany to Expedite Delivery of IRIS-T SLM Missiles to Ukraine",
+        "he": "גרמניה תאיץ אספקת טילי IRIS-T SLM לאוקראינה"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-04-1400"
       }
      ]
     },
@@ -26183,6 +26695,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4190647-zelensky-orders-escalation-of-strikes-against-russia.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191673-zelensky-confirms-strikes-on-military-factories-in-russia.html"
+      },
+      {
+       "t": "OSINTdefender",
+       "u": "https://x.com/sentdefender/status/2128819983606075648"
       }
      ],
      "geo": {
@@ -26212,7 +26732,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1400"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Ukrainian leadership has formally commanded intensified retaliatory long-range strikes following severe missile attacks. The directive leverages domestic strike capabilities and recent tactical adjustments.",
+      "Ukrainian forces targeted major Russian military-industrial facilities, including explosives and artillery shell producers in Nizhny Novgorod and Krasnodar Krai.",
+      "President Volodymyr Zelensky confirmed that Ukrainian forces conducted several long-range strikes overnight. The targets included Russia's largest producers of explosives, aerial bombs, and artillery shells. Additionally, a military intelligence center and a s"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Zelensky Confirms Long-Range Strikes on Russian Explosives Factories",
+        "he": "זלנסקי מאשר: תקיפות ארוכות טווח נגד מפעלי חומרי נפץ ברוסיה"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-04-1400"
+      }
+     ]
     }
    ],
    "runnotes": {
