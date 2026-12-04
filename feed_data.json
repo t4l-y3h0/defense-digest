@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-04-0600",
+ "updated_at": "2026-12-04-0700",
  "dates": [
+  "2026-12-04-0700",
   "2026-12-04-0600",
   "2026-12-04-0400",
   "2026-12-04-0200",
@@ -7767,6 +7768,701 @@
   }
  ],
  "digests": {
+  "2026-12-04-0700": {
+   "date": "2026-12-04",
+   "slot": "0700",
+   "wstart": "2026-12-04T04:03:00Z",
+   "wend": "2026-12-04T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Head of Israel MOD MANTAK Brig. Gen. Shai Amiel announced a fundamental redesign of future armored combat platforms and tanks.",
+      "Anduril selected Ursa Major under a multimillion-dollar contract to develop mid-size solid rocket motors for its new strike missile program.",
+      "Lockheed Martin proposed a 10-year procurement framework for 850 F-35 stealth fighters, while Rheinmetall finished its first German-built F-35A fuselage."
+     ],
+     "he": [
+      "ראש מנהלת המרכבה והרק״ם (מנת״ק) במשרד הביטחון, תא״ל שי עמיאל, הכריז על תכנון מחדש מהיסוד של טנק המערכה וכלי הרק״ם העתידיים.",
+      "אנדוריל בחרה בחברת אורסה מייג'ור בחוזה של מיליוני דולרים לפיתוח מנועי דלק מוצק לתוכנית טילי התקיפה החדשה שלה.",
+      "לוקהיד מרטין מציעה מסגרת רכש עשורית ל-850 מטוסי חמקן מסוג F-35, בעוד ריינמטאל השלימה את ייצור גוף המטוס הראשון של F-35A בגרמניה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Raytheon Confirms European Patriot Coalition Reaches Nine Nations Supported by 24 Regional Suppliers",
+      "he": "ריית'יאון מאשרת: קואליציית טילי הפטריוט באירופה מונה 9 מדינות ו-24 ספקים מקומיים"
+     },
+     "s": {
+      "en": "Raytheon announced that the Patriot air and missile defense system now forms the primary backbone across nine European allied nations and 19 countries globally. The industrial production chain is sustained by 24 European aerospace sub-tier suppliers producing key radar and interceptor components.",
+      "he": "חברת ריית'יאון הודיעה כי מערכת ההגנה האווירית והטילים פטריוט מהווה כעת את עמוד השדרה העיקרי של 9 מדינות באירופה ו-19 מדינות ברחבי העולם. שרשרת הייצור התעשייתית נתמכת על ידי 24 ספקים אירופיים המייצרים רכיבי מכ״ם ומיירטים."
+     },
+     "what": {
+      "en": "Raytheon confirmed the operational and industrial status of the Patriot missile defense infrastructure across Europe. With nine European nations operating the system, Raytheon has actively expanded European manufacturing networks, bringing 24 aerospace suppliers across the continent into direct production of Patriot GEM-T and PAC-3 assemblies to meet high-tempo interceptor stockpiling.",
+      "he": "חברת ריית'יאון אישרה את הסטטוס המבצעי והתעשייתי של מערך הפטריוט באירופה. עם תשע מדינות המפעילות את המערכת, ריית'יאון הרחיבה את רשת הייצור האירופית וצירפה 24 ספקים מקומיים לייצור רכיבי טילי GEM-T ו-PAC-3, במטרה לעמוד בקצב חידוש המלאים הנדרש."
+     },
+     "figs": {
+      "seller": "Raytheon Technologies",
+      "buyer": "European NATO Operators (9 Nations)",
+      "item": "Patriot Air and Missile Defense Systems & Components",
+      "val": "Multibillion EUR ongoing",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: Raytheon Technologies · buyer: European NATO Operators (9 Nations) · item: Patriot Air and Missile Defense Systems & Components · val: Multibillion EUR ongoing · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Raytheon Technologies · רוכש/מפעיל: European NATO Operators (9 Nations) · מערכת/פרויקט: Patriot Air and Missile Defense Systems & Components · היקף: Multibillion EUR ongoing · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Strengthening European manufacturing resilience for Patriot interceptors alleviates critical missile stockpile shortages caused by operational intercept demands in Eastern Europe and the Middle East.",
+      "he": "חיזוק בסיס הייצור האירופי של מיירטי פטריוט מסייע בפתרון מחסור קריטי במלאי הטילים, הנובע מהדרישות המבצעיות במזרח אירופה ובמזרח התיכון."
+     },
+     "israel": {
+      "en": "The Israeli Air Force operates Patriot (Yahalom) batteries alongside domestic Arrow, David's Sling, and Iron Dome tiers, coordinating multi-tier theater ballistic missile defense doctrine.",
+      "he": "מערך ההגנה האווירית של חיל האוויר הישראלי מפעיל את סוללות הפטריוט (יהלום) כחלק מהגנה אווירית רב-שכבתית לצד מערכות קלע דוד וחץ, תוך תיאום דוקטרינת הגנה מפני טילים בליסטיים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/raytheon-says-patriot-anchors-air-defense-in-nine-european-countries-backed-by-24-european-suppliers/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot",
+       "name_he": "פטריוט MIM-104",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA / Multinational",
+       "category_en": "Long-Range Air and Ballistic Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ונגד טילים בליסטיים לטווח ארוך",
+       "specs_en": "AN/MPQ-65A phased-array radar; intercept range >150 km against aircraft and ballistic missiles; PAC-2 GEM-T and PAC-3 MSE missiles.",
+       "specs_he": "מכ״ם מערך מופע AN/MPQ-65A; טווח יירוט מעל 150 ק״מ נגד מטרות אוויריות וטילים בליסטיים; מיירטי PAC-2 GEM-T ו-PAC-3 MSE."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/07/Ukraine-targets-Patriot-missile-production-capability-by-late-2026-with-initial-work-likely-to-begin-in-safer-European-sites.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Raytheon via Defence Industry Europe",
+     "photo_credit_he": "תמונה: ריית'יאון דרך Defence Industry Europe",
+     "photo_caption_en": "Patriot air defense launch station deployed in European theater.",
+     "photo_caption_he": "משגר טילי פטריוט פרוס בזירה האירופית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS",
+     "typeHe": "לוחמת רחפנים והגנה אווירית",
+     "h": {
+      "en": "Briefly noted: Ukraine Accelerates Integration of Domestic Radars with Western Interceptors",
+      "he": "בקצרה: אוקראינה מאיצה שילוב מכ״מים מקומיים עם טילי יירוט מערביים"
+     },
+     "s": {
+      "en": "Ukrainian defense aerospace engineers are accelerating field integration of domestic radar and fire-control units with donated Western surface-to-air missiles to replenish low-altitude anti-drone interceptor networks.",
+      "he": "מהנדסי תעופה וביטחון באוקראינה מאיצים את שילובן של תחנות מכ״ם ובקרת אש מקומיות עם טילי קרקע-אוויר מערביים לחיזוק רשתות היירוט נגד כטב״מים בגובה נמוך."
+     },
+     "what": {
+      "en": "Ukrainian defense industry specialists outlined ongoing engineering programs adapting domestic sensor suites and legacy launch rails to fire Western anti-aircraft missiles, creating hybrid 'FrankenSAM' platforms to defeat persistent Russian long-range drone and missile salvos.",
+      "he": "מומחי תעופה וביטחון באוקראינה מסרו כי נמשכים מאמצי פיתוח הנדסיים להתאמת חיישנים ומערכי מכ״ם מקומיים לשיגור טילי נ״מ מערביים, במטרה ליצור מערכות הגנה היברידיות (FrankenSAM) ליירוט גלי כטב״מים וטילי שיוט רוסיים."
+     },
+     "figs": {
+      "seller": "Ukrainian Defense Industry / Western Donors",
+      "buyer": "Armed Forces of Ukraine",
+      "item": "Hybrid Air Defense Integration",
+      "val": "Not disclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: Ukrainian Defense Industry / Western Donors · buyer: Armed Forces of Ukraine · item: Hybrid Air Defense Integration · val: Not disclosed · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Ukrainian Defense Industry / Western Donors · רוכש/מפעיל: Armed Forces of Ukraine · מערכת/פרויקט: Hybrid Air Defense Integration · היקף: Not disclosed · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Hybridization maximizes remaining legacy airframe launchers while enabling high-volume consumption of NATO-standard air-to-air and surface-to-air munitions.",
+      "he": "שילוב מערכות אלה מאפשר ניצול מרבי של משגרים קיימים, תוך הזנתם בתחמושת אוויר-אוויר וקרקע-אוויר בתקני נאט״ו."
+     },
+     "israel": {
+      "en": "Israeli defense companies pioneered multi-sensor fire distribution nodes and open-architecture air defense bridges identical to the operational concept deployed in Ukraine.",
+      "he": "התעשיות הביטחוניות בישראל היו חלוצות בפיתוח מרכזי שליטה ובקרה (שו״ב) פתוחי-ארכיטקטורה המגשרים בין חיישנים למיירטים, בדומה לקונספט המבצעי המיושם באוקראינה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191379-aviation-expert-outlines-ukraines-efforts-to-strengthen-air-defences.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Hybrid Air Defense Architecture (FrankenSAM)",
+       "name_he": "מערכת הגנה אווירית היברידית",
+       "manufacturer": "Ukrainian Industry / US DoD Partners",
+       "country": "Ukraine / USA",
+       "category_en": "Short-to-Medium Range Air Defense System",
+       "category_he": "מערכת הגנה אווירית לטווח קצר-בינוני",
+       "specs_en": "Indigenous radar guidance; adapted rails firing AIM-9M, RIM-7, and Patriot missiles.",
+       "specs_he": "הנחיית מכ״ם מקומית; מסילות שיגור מותאמות לירי טילי AIM-9M, RIM-7 ופטריוט."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796308782-683.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Ukrainian air defense personnel operating mobile tracking equipment.",
+     "photo_caption_he": "צוות הגנה אווירית אוקראיני מפעיל עמדת מעקב ניידת.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "5th Gen Fighter Procurement",
+     "typeHe": "רכש מטוסי קרב דור 5",
+     "h": {
+      "en": "Lockheed Martin Proposes 10-Year Framework Agreement for 850 F-35 Stealth Fighters",
+      "he": "לוקהיד מרטין מציעה הסכם מסגרת ל-10 שנים לאספקת 850 מטוסי חמקן F-35"
+     },
+     "s": {
+      "en": "Lockheed Martin is negotiating a multi-year procurement framework with the Pentagon targeting a commitment of 850 F-35 Lightning II aircraft over a 10-year horizon. The deal aims to stabilize the supply chain, depress unit flyaway costs, and support simultaneous Block 4 and future variant rollouts.",
+      "he": "חברת לוקהיד מרטין מנהלת מגעים מול הפנטגון לגיבוש עסקת מסגרת רב-שנתית לאספקת כ-850 מטוסי F-35 לייטנינג 2 על פני עשור. העסקה נועדה לייצב את שרשרת האספקה, להוזיל את עלות המטוס ולתמוך בהטמעת שדרוגי בלוק 4 במקביל לפיתוח גרסאות עתידיות."
+     },
+     "what": {
+      "en": "Lockheed Martin corporate leadership announced ongoing negotiations with the U.S. government on a long-term procurement framework covering 850 F-35 aircraft over the next decade across all three variants (A, B, and C). The framework is designed to replace volatile year-by-year lot contracting with long-lead component security, guaranteed supplier investments, and predictable production run-rates for both U.S. forces and international allies.",
+      "he": "הנהלת לוקהיד מרטין אישרה קיומם של מגעים עם ממשלת ארה״ב לחתימה על הסכם רכש ארוך-טווח ל-10 שנים, שיכלול אספקה של 850 מטוסי F-35 משלושת הדגמים (A, B ו-C). ההסכם נועד להחליף את שיטת הרכש השנתית במחויבות יציבה, להבטיח רכישת רכיבים ארוכי-טווח, להבטיח השקעות ספקים ולייצב את קצב הייצור עבור צבא ארה״ב ובעלות בריתה."
+     },
+     "figs": {
+      "seller": "Lockheed Martin Aeronautics",
+      "buyer": "U.S. Department of War / Armed Services",
+      "item": "F-35 Lightning II Fighters (Variants A/B/C)",
+      "val": "Estimated >USD 70 Billion",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: Lockheed Martin Aeronautics · buyer: U.S. Department of War / Armed Services · item: F-35 Lightning II Fighters (Variants A/B/C) · val: Estimated >USD 70 Billion · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Lockheed Martin Aeronautics · רוכש/מפעיל: U.S. Department of War / Armed Services · מערכת/פרויקט: F-35 Lightning II Fighters (Variants A/B/C) · היקף: Estimated >USD 70 Billion · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Locking in an 850-aircraft pipeline cushions aerospace subcontractors against inflation, guarantees economies of scale amid surging European defense spending, and accelerates retrofitting of the TR-3 compute core enabling Block 4 capabilities.",
+      "he": "הבטחת צבר הזמנות של 850 מטוסים מספקת ודאות לקבלני המשנה בתעופה, מייצרת יתרון לגודל בעידן של עלייה חדה בתקציבי הביטחון באירופה, ומאיצה את קליטת מחשבי ה-TR-3 המאפשרים את יכולות בלוק 4."
+     },
+     "israel": {
+      "en": "The Israeli Air Force operates three squadrons of F-35I Adir fighters, with an additional 25 aircraft currently on order; stable long-term production directly benefits IAF deliveries and indigenous electronics integration.",
+      "he": "חיל האוויר הישראלי מפעיל שלוש טייסות מטוסי קרב מסוג F-35I אדיר והזמין 25 מטוסים נוספים; הסכם מסגרת יציב מסייע ישירות ללוחות הזמנים של אספקת המטוסים לישראל ולהטמעת מערכות אוויוניקה ישראליות ייחודיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-u-s-could-commit-to-850-f-35-fighters-over-10-years-under-new-framework/"
+      }
+     ],
+     "geo": {
+      "lat": 32.77,
+      "lng": -97.44,
+      "label_en": "Fort Worth, Texas, USA",
+      "label_he": "פורט וורת', טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-35 Lightning II",
+       "name_he": "F-35 לייטנינג 2 (אדיר)",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "5th Generation Multi-Role Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי דור 5",
+       "specs_en": "Single Pratt & Whitney F135 engine; internal weapons bays; AN/APG-81 AESA radar; integrated electro-optical targeting system (EOTS).",
+       "specs_he": "מנוע יחיד פראט אנד ויטני F135; תאי חימוש פנימיים; מכ״ם AESA מדגם AN/APG-81; מערכת כוונת אלקטרו-אופטית משולבת (EOTS)."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-U.S.-could-commit-to-850-F-35-fighters-over-10-years-under-new-framework.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "photo_caption_en": "F-35 Lightning II production line in Fort Worth.",
+     "photo_caption_he": "קו ייצור של מטוסי F-35 לייטנינג 2 בפורט וורת'.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aerospace Manufacturing",
+     "typeHe": "ייצור תעופתי צבאי",
+     "h": {
+      "en": "Rheinmetall Completes First German-Built F-35A Centre Fuselage at Weeze Facility",
+      "he": "ריינמטאל השלימה ייצור גוף מרכזי ראשון של מטוס חמקן F-35A במפעלה בוויצה"
+     },
+     "s": {
+      "en": "Rheinmetall has finalized assembly of the first F-35A centre fuselage section at its newly commissioned manufacturing plant in Weeze, Germany. The milestone anchors Germany's industrial role within the global F-35 supply chain for European and Allied air forces.",
+      "he": "חברת ריינמטאל השלימה את הרכבת המקטע המרכזי הראשון של גוף מטוס F-35A במפעלה החדש בוויצה, גרמניה. ציון הדרך מבסס את מעמדה התעשייתי של גרמניה בשרשרת האספקה העולמית של מטוס החמקן עבור חילות אוויר באירופה ובקרב בעלות הברית."
+     },
+     "what": {
+      "en": "Rheinmetall announced completion of the first centre fuselage for the Lockheed Martin F-35A Lightning II at its ultra-modern facility in Weeze, North Rhine-Westphalia. The facility was established to produce up to 400 centre fuselages over the project lifecycle, catering to both the German Luftwaffe's upcoming fleet and international export orders.",
+      "he": "חברת ריינמטאל דיווחה על השלמת ייצור מקטע הגוף המרכזי הראשון עבור מטוס ה-F-35A במפעל ההרכבה החדיש שלה בוויצה, נורדריין-וסטפאליה. המפעל הוקם במטרה לייצר עד 400 גופים מרכזיים במהלך חיי הפרויקט, עבור צי מטוסי ה-F-35 של הלופטוואפה ועבור לקוחות ייצוא בינלאומיים."
+     },
+     "figs": {
+      "seller": "Rheinmetall Aviation Betriebs GmbH",
+      "buyer": "Lockheed Martin / Northrop Grumman Global Supply Chain",
+      "item": "F-35A Centre Fuselage Sections",
+      "val": "Multi-hundred million EUR facility",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-04",
+      "en": "seller: Rheinmetall Aviation Betriebs GmbH · buyer: Lockheed Martin / Northrop Grumman Global Supply Chain · item: F-35A Centre Fuselage Sections · val: Multi-hundred million EUR facility · deal_date: 2026-12-01 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Rheinmetall Aviation Betriebs GmbH · רוכש/מפעיל: Lockheed Martin / Northrop Grumman Global Supply Chain · מערכת/פרויקט: F-35A Centre Fuselage Sections · היקף: Multi-hundred million EUR facility · תאריך: 2026-12-01 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Establishing a second major centre fuselage production line in Europe relieves bottlenecks at Northrop Grumman's Palmdale site and ensures NATO sovereign industrial depth as global F-35 inventories surpass 1,500 airframes.",
+      "he": "הקמת קו ייצור גוף מרכזי נוסף באירופה משחררת עומסים מאתר הייצור של נורת'רופ גרומן בפאלמדייל ומבטיחה עומק תעשייתי ריבוני לנאט״ו, בעת שצי מטוסי ה-F-35 בעולם חוצה את רף ה-1,500 מטוסים."
+     },
+     "israel": {
+      "en": "Israel Aerospace Industries (IAI) manufactures F-35 outer wing sets; Rheinmetall's fuselage line operates in parallel within the same tightly integrated Tier-1 F-35 manufacturing ecosystem.",
+      "he": "התעשייה האווירית לישראל (תע״א) מייצרת את כנפי מטוסי ה-F-35; קו הגוף המרכזי של ריינמטאל פועל במקביל בתוך אותה רשת ספקי Tier-1 אינטגרטיבית של לוקהיד מרטין."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/rheinmetall-germany-f35-fuselage/"
+      }
+     ],
+     "geo": {
+      "lat": 51.62,
+      "lng": 6.22,
+      "label_en": "Weeze, North Rhine-Westphalia, Germany",
+      "label_he": "וויצה, נורדריין-וסטפאליה, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Centre Fuselage",
+       "name_he": "גוף מרכזי F-35A",
+       "manufacturer": "Rheinmetall / Northrop Grumman",
+       "country": "Germany / USA",
+       "category_en": "Aircraft Structural Component",
+       "category_he": "מכלול מבני תעופתי",
+       "specs_en": "Advanced composite and aluminum-lithium core structure supporting wings, internal weapons bays, and engine mounts.",
+       "specs_he": "מבנה ליבה מחומרים מרוכבים מתקדמים וסגסוגת אלומיניום-ליתיום הנושא את הכנפיים, תאי החימוש הפנימיים ותושבות המנוע."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: Rheinmetall via Airforce Technology",
+     "photo_credit_he": "תמונה: ריינמטאל דרך Airforce Technology",
+     "photo_caption_en": "First completed F-35A centre fuselage manufactured at Rheinmetall's Weeze facility.",
+     "photo_caption_he": "גוף מרכזי ראשון של F-35A שיוצר במפעל ריינמטאל בוויצה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Unmanned Systems & Materials",
+     "typeHe": "כטב״מים וחומרים מרוכבים",
+     "h": {
+      "en": "Recycled Carbon-Fiber Drone Nose Cone Flies in UK Sovereign Hunter Trials",
+      "he": "חרטום כטב״ם מסיבי פחמן ממוחזרים שולב בניסויי טיסה בבריטניה"
+     },
+     "s": {
+      "en": "A circular defense innovation milestone was reached in the UK after a drone nose cone manufactured entirely from recycled carbon fiber scrap flew on a Volander military UAS. The component was developed by startup Uplift360 utilizing composite scrap from Leonardo's production line.",
+      "he": "ציון דרך בחדשנות ביטחונית מעגלית נרשם בבריטניה לאחר שחרטום כטב״ם, שיוצר כולו משאריות סיבי פחמן, טס בהצלחה על גבי כטב״ם צבאי מדגם Volander. הרכיב פותח על ידי חברת ההזנק Uplift360 תוך שימוש בפסולת חומרים מרוכבים מקווי הייצור של חברת לאונרדו."
+     },
+     "what": {
+      "en": "British circular economy technology firm Uplift360, partnering with Leonardo UK, announced the successful test flight of a structural carbon fiber nose cone on a Volander unmanned aircraft. The component was manufactured entirely from scrap carbon composite material reclaimed within an 80-kilometer supply loop in southwest England during Leonardo's Sovereign Hunter exercise, demonstrating deployable circular defense manufacturing.",
+      "he": "חברת ההזנק הבריטית Uplift360, בשיתוף לאונרדו בריטניה, הודיעה על ניסוי טיסה מוצלח של חרטום מבני מסיבי פחמן על כטב״ם מדגם Volander. הרכיב יוצר במלואו משאריות פסולת תעשייתית שמוחזרה ברדיוס של כ-80 ק״מ בדרום-מערב אנגליה במסגרת תרגיל Sovereign Hunter של לאונרדו, כהוכחת היתכנות לייצור צבאי מעגלי ובר-קיימא."
+     },
+     "figs": {
+      "seller": "Uplift360",
+      "buyer": "Leonardo UK / UK Ministry of Defence",
+      "item": "Recycled Carbon Fiber Structural Drone Components",
+      "val": "Prototype development funding",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: Uplift360 · buyer: Leonardo UK / UK Ministry of Defence · item: Recycled Carbon Fiber Structural Drone Components · val: Prototype development funding · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Uplift360 · רוכש/מפעיל: Leonardo UK / UK Ministry of Defence · מערכת/פרויקט: Recycled Carbon Fiber Structural Drone Components · היקף: Prototype development funding · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Recycling aerospace-grade carbon fiber eliminates supply vulnerabilities for high-rate drone manufacturing, reducing production energy footprints while guaranteeing resilient domestic production during extended conflicts.",
+      "he": "מיחזור סיבי פחמן ברמה תעופתית מבטל את התלות בשרשראות אספקה פגיעות עבור ייצור המוני של כטב״מים, מצמצם את טביעת הרגל האנרגטית של הייצור ומבטיח כושר ייצור מקומי עמיד במהלך עימותים ממושכים."
+     },
+     "israel": {
+      "en": "Israeli UAV manufacturers such as Elbit and IAI are actively exploring circular manufacturing to mitigate carbon fiber raw material bottlenecks for loitering munition and tactical drone production lines.",
+      "he": "יצרניות כטב״מים ישראליות, דוגמת אלביט והתעשייה האווירית, בוחנות פתרונות ייצור מעגליים כדי לצמצם צווארי בקבוק בחומרי גלם מסיבי פחמן עבור קווי הייצור של חימושים משוטטים וכטב״מים טקטיים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/uk-firm-turns-recycled-carbon-fiber-into-drone-parts/"
+      }
+     ],
+     "geo": {
+      "lat": 51.0,
+      "lng": -2.63,
+      "label_en": "Yeovil, Somerset, United Kingdom",
+      "label_he": "יאוביל, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Volander UAS (Recycled Composite Configuration)",
+       "name_he": "כטב״ם Volander (תצורת חומרים מרוכבים ממוחזרים)",
+       "manufacturer": "Leonardo UK / Uplift360",
+       "country": "United Kingdom",
+       "category_en": "Tactical Uncrewed Aerial System",
+       "category_he": "מערכת כלי טיס בלתי מאויש טקטית",
+       "specs_en": "Zero-virgin raw carbon fiber nosecone; equivalent aerodynamic and structural shear strength; closed-loop local production.",
+       "specs_he": "חרטום מבני ללא סיבי פחמן בתוליים; עמידות אווירודינמית ומאמצי גזירה זהים לחומר מקורי; ייצור במעגל סגור מקומי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3855.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Leonardo / Uplift360 via Defence Blog",
+     "photo_credit_he": "תמונה: לאונרדו / Uplift360 דרך Defence Blog",
+     "photo_caption_en": "Recycled carbon fiber nose cone fitted to Volander drone during test flight.",
+     "photo_caption_he": "חרטום כטב״ם העשוי מסיבי פחמן ממוחזרים מותקן על כטב״ם Volander במהלך ניסוי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space & Directed Energy Warfare",
+     "typeHe": "לוחמת חלל ונשק אנרגיה",
+     "h": {
+      "en": "AeroVironment BlueHalo Secures USD 99.8M USAF Contract for Orbital Battlespace Research",
+      "he": "בלוהאלו מבית אירו-ווירונמנט זכתה בחוזה של 99.8 מיליון דולר מחיל האוויר האמריקני למחקר לוחמת חלל מסלולית."
+     },
+     "s": {
+      "en": "The U.S. Air Force awarded AeroVironment subsidiary BlueHalo a USD 99.8 million contract under the Leveraged Orbital Battlespace Optimization program. The effort focuses on developing advanced space-domain strike, tracking, and resilient orbital warfare capabilities.",
+      "he": "חיל האוויר של ארצות הברית העניק לחברת BlueHalo, חברת בת של אירו-ווירונמנט, חוזה בסך 99.8 מיליון דולר במסגרת תוכנית מיטוב מרחב הלחימה המסלולי. הפרויקט מתמקד בפיתוח יכולות תקיפה, עקיבה ושרידות במרחב החלל."
+     },
+     "what": {
+      "en": "AeroVironment's space and directed-energy subsidiary BlueHalo won a USD 99,800,000 research award from the U.S. Air Force Research Laboratory (AFRL). Under the contract, BlueHalo will develop orbital optical tracking, electronic defense payloads, and kinetic resilience architectures to optimize space operations in contested orbital environments against adversarial counter-space threats.",
+      "he": "חברת BlueHalo, חברת בת של אירו-ווירונמנט המתמחה בטכנולוגיות חלל ואנרגיה מכוונת, זכתה בחוזה מחקר בסך 99.8 מיליון דולר ממעבדת המחקר של חיל האוויר האמריקני (AFRL). במסגרת החוזה, תפתח החברה מטע״די עקיבה אופטית מסלולית, מערכות הגנה אלקטרומגנטית וארכיטקטורות שרידות להבטחת עליונות במרחב החלל מול איומי נגד-חלל של יריבים."
+     },
+     "figs": {
+      "seller": "BlueHalo (AeroVironment subsidiary)",
+      "buyer": "U.S. Air Force Research Laboratory (AFRL)",
+      "item": "Leveraged Orbital Battlespace Optimization R&D",
+      "val": "USD 99.8M",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: BlueHalo (AeroVironment subsidiary) · buyer: U.S. Air Force Research Laboratory (AFRL) · item: Leveraged Orbital Battlespace Optimization R&D · val: USD 99.8M · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: BlueHalo (AeroVironment subsidiary) · רוכש/מפעיל: U.S. Air Force Research Laboratory (AFRL) · מערכת/פרויקט: Leveraged Orbital Battlespace Optimization R&D · היקף: USD 99.8M · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Recent disclosures of adversary on-orbit co-orbital tests highlight that orbital assets are directly targetable, making rapid defensive countermeasures and localized orbital domain awareness top Pentagon priorities.",
+      "he": "חשיפות עדכניות על ניסויי לוחמת חלל שביצעו יריבים ממחישות כי נכסי חלל פגיעים לתקיפה ישירה, מה שמציב את פיתוח מערכות ההגנה והשליטה המסלולית בראש סדר העדיפויות של הפנטגון."
+     },
+     "israel": {
+      "en": "Israel Space Agency and Israel Aerospace Industries (IAI) maintain cutting-edge satellite imaging and offensive-defensive space resilience programs, collaborating closely with U.S. space surveillance networks.",
+      "he": "סוכנות החלל הישראלית והתעשייה האווירית (תע״א) מפתחות לווייני ביון וטכנולוגיות שרידות מסלוליות מתקדמות, תוך שיתוף פעולה הדוק עם מערכי החלל של ארצות הברית."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/aerovironment-us-air-force-contract/"
+      }
+     ],
+     "geo": {
+      "lat": 35.05,
+      "lng": -106.6,
+      "label_en": "Kirtland AFB, Albuquerque, New Mexico, USA",
+      "label_he": "בסיס קירטלנד, אלבקרקי, ניו מקסיקו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Orbital Battlespace Payload Architecture",
+       "name_he": "ארכיטקטורת מטע״ד לחימה מסלולית",
+       "manufacturer": "BlueHalo / AeroVironment",
+       "country": "USA",
+       "category_en": "Space Domain Awareness & Counter-Space Architecture",
+       "category_he": "מודעות מרחב החלל ומערכות נגד-חלל",
+       "specs_en": "Electro-optical orbital tracking; RF spectrum monitoring; autonomous threat response logic for smallsat constellations.",
+       "specs_he": "עקיבה אלקטרו-אופטית מסלולית; ניטור ספקטרום RF; לוגיקת תגובה אוטונומית לאיומים עבור קונסטלציות לוויינים זעירים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: BlueHalo via Airforce Technology",
+     "photo_credit_he": "תמונה: BlueHalo דרך Airforce Technology",
+     "photo_caption_en": "Orbital space sensor test payload concept.",
+     "photo_caption_he": "קונספט מטע״ד ניסוי לחיישן חלל מסלולי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Undersea Warfare",
+     "typeHe": "לוחמה תת-מימית",
+     "h": {
+      "en": "U.S. Navy Returns Fast Attack Submarine USS John Warner Ahead of Schedule Following Overhaul",
+      "he": "צי ארה״ב החזיר לשירות מבצעי את צוללת התקיפה USS John Warner לפני המועד המתוכנן לאחר סיום שיפוץ."
+     },
+     "s": {
+      "en": "Norfolk Naval Shipyard completed the major maintenance overhaul of the Virginia-class nuclear attack submarine USS John Warner (SSN 785) weeks ahead of its revised January 2027 delivery schedule. The rapid turnaround represents a key operational victory in reversing severe shipyard maintenance delays.",
+      "he": "מספנת נורפוק של הצי האמריקני השלימה שיפוץ ותחזוקה מקיפה של צוללת התקיפה הגרעינית מדגם וירג'יניה USS John Warner (SSN 785) שבועות לפני המועד המעודכן לינואר 2027. המהלך מסמן הצלחה תפעולית חשובה במאמץ לצמצום עיכובי התחזוקה במספנות הצי."
+     },
+     "what": {
+      "en": "The U.S. Navy and Norfolk Naval Shipyard officially returned the Virginia-class fast attack submarine USS John Warner (SSN 785) to the fleet. Shipyard engineers accelerated hull overhauls, sensor refits, and acoustic coating reapplications, completing testing weeks ahead of schedule and delivering critical undersea strike and intelligence capacity back to fleet commanders.",
+      "he": "צי ארצות הברית ומספנת נורפוק החזירו לשירות מבצעי את צוללת התקיפה מדגם וירג'יניה USS John Warner (SSN 785). מהנדסי המספנה האיצו את הטיפול במבנה גוף הצוללת, שדרוג מערכות החיישנים ויישום ציפויים אקוסטיים, והשלימו את הבדיקות שבועות לפני המועד המתוכנן, ובכך השיבו לצי יכולות תקיפה ומודיעין תת-ימיות קריטיות."
+     },
+     "figs": {
+      "seller": "Norfolk Naval Shipyard (NNSY)",
+      "buyer": "U.S. Navy Submarine Forces",
+      "item": "SSN 785 Virginia-class Attack Submarine Overhaul",
+      "val": "Overhaul modification funding",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-04",
+      "en": "seller: Norfolk Naval Shipyard (NNSY) · buyer: U.S. Navy Submarine Forces · item: SSN 785 Virginia-class Attack Submarine Overhaul · val: Overhaul modification funding · deal_date: 2026-12-03 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Norfolk Naval Shipyard (NNSY) · רוכש/מפעיל: U.S. Navy Submarine Forces · מערכת/פרויקט: SSN 785 Virginia-class Attack Submarine Overhaul · היקף: Overhaul modification funding · תאריך: 2026-12-03 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "U.S. undersea operational availability has suffered from extensive shipyard backlogs; beating delivery schedules provides vital deterrent presence in the Indo-Pacific and European naval theaters.",
+      "he": "זמינות מערך הצוללות האמריקני נפגעה בשל עומסים כבדים במספנות; עמידה בלוחות זמני האספקה חיונית להקרנת עוצמה והרתעה בזירות הימיות באזור האינדו-פסיפי ובאירופה."
+     },
+     "israel": {
+      "en": "The Israel Navy maintains extreme operational readiness paradigms for its Dolphin-II submarine fleet; accelerating submarine depot turnaround cycles aligns with IDF submarine doctrine.",
+      "he": "שייטת הצוללות של זרוע הים מקפידה על פרדיגמות כשירות מבצעית גבוהה עבור צוללות ה'דולפין-2'; האצת סבבי התחזוקה במספנות עולה בקנה אחד עם תורת הלחימה של צה״ל בתחום הצוללות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-uss-john-warner-returned-to-fleet-weeks-ahead-of-revised-overhaul-schedule/"
+      }
+     ],
+     "geo": {
+      "lat": 36.82,
+      "lng": -76.3,
+      "label_en": "Portsmouth, Virginia, USA",
+      "label_he": "פורטסמות', וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-class Attack Submarine (SSN 785)",
+       "name_he": "צוללת תקיפה מדגם וירג'יניה (SSN 785)",
+       "manufacturer": "General Dynamics Electric Boat / Newport News Shipbuilding",
+       "country": "USA",
+       "category_en": "Nuclear-Powered Fast Attack Submarine (SSN)",
+       "category_he": "צוללת תקיפה גרעינית מהירה",
+       "specs_en": "Displacement 7,800 tons submerged; S9G nuclear reactor; 12 Tomahawk VLS tubes; four 533 mm torpedo tubes for Mk 48 ADCAP.",
+       "specs_he": "הדחק של 7,800 טון בצלילה; כור גרעיני S9G; 12 תאי שיגור אנכיים לטילי שיוט טומהוק; ארבעה צינורות טורפדו 533 מ״מ לטורפדו Mk 48."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-USS-John-Warner-returned-to-fleet-weeks-ahead-of-revised-overhaul-schedule.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: US Navy via Defence Industry Europe",
+     "photo_credit_he": "תמונה: צי ארה״ב דרך Defence Industry Europe",
+     "photo_caption_en": "USS John Warner (SSN 785) preparing for underway trials.",
+     "photo_caption_he": "הצוללת USS John Warner (SSN 785) בהכנות לניסויי ים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 1 briefly noted across domains A, B, C, D.",
+     "Country focus: Germany covered via Rheinmetall F-35A fuselage production; Israeli Industry given top lead treatment with MANTAK tank redesign; Ukraine, US, UK, Italy covered."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, פריט 1 בקצרה בחתך תחומים א-ד.",
+     "מיקוד מדינות: גרמניה כוסתה באמצעות ייצור גוף F-35A בריינמטאל; התעשייה ומשרד הביטחון בישראל הובילו בראש עם מנת״ק; בנוסף כוסו ארה״ב, בריטניה, איטליה ואוקראינה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Pentagon evaluation and congressional review of Lockheed Martin's proposed 10-year, 850-aircraft F-35 framework contract.",
+     "Flight test firing of Anduril's undisclosed long-range strike missile powered by Ursa Major's new solid rocket motor.",
+     "Formal rollout of MANTAK's clean-sheet modular armored chassis and active protection integration milestones for future IDF tanks.",
+     "Expansion of European co-production facilities for Patriot GEM-T interceptor missiles across regional suppliers."
+    ],
+    "he": [
+     "בחינת הפנטגון והקונגרס להצעת עסקת המסגרת העשורית של לוקהיד מרטין לאספקת 850 מטוסי F-35.",
+     "ניסויי שיגור ראשונים של טיל התקיפה החדש של אנדוריל המונע במנוע הדלק המוצק של אורסה מייג'ור.",
+     "חשיפת אבות-טיפוס של תובת השריון המודולרית של מנת״ק והטמעת מערכות הגנה אקטיביות מתקדמות בצה״ל.",
+     "התרחבות פסי הייצור האירופיים של טילי פטריוט GEM-T בקרב 24 קבלני המשנה ביבשת."
+    ]
+   },
+   "edition_key": "2026-12-04-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Israel-Eithan-plus-unmanned_001.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "MANTAK Brig. Gen. Shai Amiel discusses redesigning Israel's armored fighting platforms at DefenseTech Week.",
+     "caption_he": "ראש מנת״ק תא״ל שי עמיאל מציג את תפיסת העיצוב מחדש של רק״ם העתיד בשבוע טכנולוגיות הביטחון.",
+     "credit_en": "Photo: Israel MOD / EDR Magazine",
+     "credit_he": "תמונה: משרד הביטחון / EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Armored vehicle integrated with unmanned aerial systems",
+     "context_reason": "The image depicts an armored vehicle platform operating with drones, which directly illustrates the article's focus on future combat vehicle redesigns, digital sensors, and automated systems.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-04-0700/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/07/Ukraine-targets-Patriot-missile-production-capability-by-late-2026-with-initial-work-likely-to-begin-in-safer-European-sites.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Patriot air defense launch station deployed in European theater.",
+     "caption_he": "משגר טילי פטריוט פרוס בזירה האירופית.",
+     "credit_en": "Photo: Raytheon via Defence Industry Europe",
+     "credit_he": "תמונה: ריית'יאון דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "MIM-104 Patriot missile system test launch",
+     "context_reason": "The image depicts a Patriot missile system launch, which is the exact military hardware discussed in the article regarding European production and supply chains.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-04-0700/A2.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796308782-683.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense personnel operating mobile tracking equipment.",
+     "caption_he": "צוות הגנה אווירית אוקראיני מפעיל עמדת מעקב ניידת.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Aviation expert posing with military hardware",
+     "context_reason": "The image features an aviation expert in front of military hardware, which aligns with the context of reporting on Ukrainian defense technology and air defense integration.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-04-0700/A3.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-U.S.-could-commit-to-850-F-35-fighters-over-10-years-under-new-framework.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "F-35 Lightning II production line in Fort Worth.",
+     "caption_he": "קו ייצור של מטוסי F-35 לייטנינג 2 בפורט וורת'.",
+     "credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35 Lightning II fighter jet in flight",
+     "context_reason": "The image depicts an F-35 Lightning II, which is the exact military system discussed in the article headline and summary.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-04-0700/B1.jpg"
+    },
+    "B3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3855.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Recycled carbon fiber nose cone fitted to Volander drone during test flight.",
+     "caption_he": "חרטום כטב״ם העשוי מסיבי פחמן ממוחזרים מותקן על כטב״ם Volander במהלך ניסוי טיסה.",
+     "credit_en": "Photo: Leonardo / Uplift360 via Defence Blog",
+     "credit_he": "תמונה: לאונרדו / Uplift360 דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Volander military UAS with a carbon-fiber nose cone",
+     "context_reason": "The image directly depicts the Volander UAS featuring the specific carbon-fiber nose cone component discussed in the article.",
+     "dimensions": "1400x803",
+     "local_src": "img/2026-12-04-0700/B3.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/DSC05138-2-scaled-e1796306026638-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Ursa Major solid rocket motor production hardware.",
+     "caption_he": "רכיבי ייצור למנוע דלק מוצק של אורסה מייג'ור.",
+     "credit_en": "Photo: Ursa Major via Breaking Defense",
+     "credit_he": "תמונה: אורסה מייג'ור דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ursa Major solid rocket motor test article",
+     "context_reason": "The image depicts a solid rocket motor test setup, which directly corresponds to the subject matter of the article regarding Ursa Major's propulsion development for Anduril.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-04-0700/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-USS-John-Warner-returned-to-fleet-weeks-ahead-of-revised-overhaul-schedule.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "USS John Warner (SSN 785) preparing for underway trials.",
+     "caption_he": "הצוללת USS John Warner (SSN 785) בהכנות לניסויי ים.",
+     "credit_en": "Photo: US Navy via Defence Industry Europe",
+     "credit_he": "תמונה: צי ארה״ב דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Virginia-class submarine being maneuvered by tugboats",
+     "context_reason": "The image shows a Virginia-class submarine, which matches the specific vessel mentioned in the article, in a maritime environment consistent with shipyard operations.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-04-0700/D1.jpg"
+    }
+   }
+  },
   "2026-12-04-0600": {
    "date": "2026-12-04",
    "slot": "0600",
@@ -15370,7 +16066,7 @@
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -15437,9 +16133,10 @@
        "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04-0700"
      ],
      "also": [
       {
@@ -15449,6 +16146,14 @@
        },
        "t": "Breaking Defense",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Anduril Selects Ursa Major to Build Solid Rocket Motor for Next-Generation Strike Missile",
+        "he": "אנדוריל בחרה באורסה מייג'ור לפיתוח מנוע רקטי בדלק מוצק לטיל תקיפה מהדור הבא."
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-04-0700"
       }
      ]
     },
@@ -22736,7 +23441,21 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-0700"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Italian Navy Validates Private 5G Standalone Network with Leonardo and Ericsson for Multi-Domain Operations",
+        "he": "הצי האיטלקי אימת רשת 5G Standalone פרטית בשיתוף לאונרדו ואריקסון למבצעים רב-זרועיים."
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-04-0700"
+      }
+     ]
     },
     {
      "id": "D2",
@@ -23553,12 +24272,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-02-2200",
       "2026-12-03-1400",
       "2026-12-03",
-      "2026-12-03-2100"
+      "2026-12-03-2100",
+      "2026-12-04-0700"
      ],
      "also": [
       {
