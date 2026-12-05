@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1600",
+ "updated_at": "2026-12-05-1700",
  "dates": [
+  "2026-12-05-1700",
   "2026-12-05-1600",
   "2026-12-05-1500",
   "2026-12-05-1400",
@@ -4861,6 +4862,266 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-1700": {
+   "date": "2026-12-05",
+   "slot": "1700",
+   "wstart": "2026-12-05T14:03:00Z",
+   "wend": "2026-12-05T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukraine Updates Damage Assessment of Strikes on Russian Defense Plants in Nizhny Novgorod",
+      "General Atomics YFQ-42A Vengeance Fires First Air-to-Air Missile from Internal Bay",
+      "Chinese YJ-21E/S Air-Launched Ballistic Missile Emerges Ahead of Zhuhai Airshow",
+      "Dominion Dynamics to Build Drone Minehunter for Royal Canadian Navy"
+     ],
+     "he": [
+      "אוקראינה מעדכנת את הערכת הנזקים מתקיפת מפעלי הביטחון הרוסיים בניז׳ני נובגורוד",
+      "ה-YFQ-42A Vengeance של חברת General Atomics שיגר טיל אוויר-אוויר ראשון מתא חימוש פנימי",
+      "טיל בליסטי סיני לשיגור מהאוויר מדגם YJ-21E/S נחשף לקראת המפגן האווירי בז׳והאי",
+      "חברת Dominion Dynamics תבנה כלי שיט בלתי מאויש (כשב״ם) לציד מוקשים עבור הצי המלכותי הקנדי"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFLICT",
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "Ukraine Updates Damage Assessment of Strikes on Russian Defense Plants in Nizhny Novgorod",
+      "he": "אוקראינה מעדכנת את הערכת הנזקים מתקיפת מפעלי הביטחון הרוסיים בניז׳ני נובגורוד"
+     },
+     "s": {
+      "en": "The Ukrainian General Staff confirmed significant damage to the Sverdlov explosives plant and the 53rd GRAU Arsenal. These facilities are critical for Russian long-range missile and artillery shell production.",
+      "he": "המטה הכללי האוקראיני אישר כי נגרם נזק משמעותי למפעל חומרי הנפץ סברדלוב ולארסנל ה-53 של ה-GRAU. מתקנים אלו קריטיים לייצור טילים ארוכי-טווח ופגזי ארטילריה רוסיים."
+     },
+     "what": {
+      "en": "Following a coordinated drone and missile operation, the Ukrainian General Staff provided updated intelligence on the destruction at the Ya. M. Sverdlov Plant and the 53rd Main Missile and Artillery Directorate (GRAU) Arsenal. The Sverdlov plant is one of Russia's largest manufacturers of industrial explosives and ammunition components, while the 53rd Arsenal serves as a primary storage and distribution hub for precision-guided munitions.",
+      "he": "בעקבות מבצע משולב של כטב״מים וטילים, המטה הכללי האוקראיני סיפק מודיעין מעודכן על ההרס במפעל י.מ. סברדלוב ובארסנל ה-53 של מינהל הטילים והארטילריה הראשי (GRAU). מפעל סברדלוב הוא אחד היצרנים הגדולים ברוסיה של חומרי נפץ תעשייתיים ורכיבי תחמושת, בעוד הארסנל ה-53 משמש כמרכז אחסון והפצה מרכזי לחימוש מונחה מדויק."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Strategic Industrial Facilities",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-12-05",
+      "en": "item: Strategic Industrial Facilities · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: Strategic Industrial Facilities · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Targeting the industrial base directly degrades Russia's ability to sustain high-intensity fires and replenish missile stocks used in strategic bombing campaigns.",
+      "he": "פגיעה בבסיס התעשייתי פוגעת ישירות ביכולתה של רוסיה לקיים אש בעצימות גבוהה ולחדש את מלאי הטילים המשמשים במערכות הפצצה אסטרטגיות."
+     },
+     "israel": {
+      "en": "The methodology of deep strikes against munitions production hubs is closely studied by the IDF and Israeli intelligence for potential application against regional proxy supply chains.",
+      "he": "מתודולוגיית התקיפות בעומק נגד מרכזי ייצור תחמושת נלמדת מקרוב על ידי צה״ל וגורמי המודיעין הישראליים ליישום פוטנציאלי נגד שרשראות האספקה של שלוחיה של איראן באזור."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192016-general-staff-provides-update-on-strikes-against-two-key-russian-defense-industry-facilities-in-nizhny-novgorod-region.html"
+      }
+     ],
+     "geo": {
+      "lat": 56.238,
+      "lng": 43.455,
+      "label_en": "Dzerzhinsk, Nizhny Novgorod, Russia",
+      "label_he": "דזרז׳ינסק, ניז׳ני נובגורוד, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-range Attack Drones",
+       "name_he": "כטב״מי תקיפה לטווח ארוך",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Unmanned Aerial Systems",
+       "category_he": "מערכות כלי טיס בלתי מאוישים",
+       "specs_en": "Range >1,000 km; precision guidance; low-observable profile.",
+       "specs_he": "טווח מעל 1,000 ק״מ; הנחיה מדויקת; חתימה נמוכה."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796467565-425.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: General Staff of the Armed Forces of Ukraine",
+     "photo_credit_he": "תמונה: המטה הכללי של צבא אוקראינה",
+     "photo_caption_en": "Satellite imagery and ground reports confirm damage to Russian munitions infrastructure.",
+     "photo_caption_he": "צילומי לוויין ודיווחים מהשטח מאשרים נזק לתשתית התחמושת הרוסית.",
+     "note": {
+      "en": "CONFLICT/UPDATE — Verified via cited open source(s).",
+      "he": "CONFLICT/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "UAV Swarm",
+     "typeHe": "נחיל כטב״מים",
+     "h": {
+      "en": "Patria Demonstrates AI-Enabled SWARMR Drone System in Finland",
+      "he": "Patria הדגימה את מערכת נחילי הכטב״מים SWARMR מבוססת הבינה המלאכותית בפינלנד."
+     },
+     "s": {
+      "en": "Patria showcased its SWARMR system, which uses AI to coordinate multiple drones for reconnaissance and electronic warfare. The demonstration focused on autonomous tasking and resilience in GPS-denied environments.",
+      "he": "חברת Patria הציגה את מערכת ה-SWARMR שלה, המשתמשת בבינה מלאכותית לתיאום מספר כטב״מים למשימות סיור ולוחמה אלקטרונית. ההדגמה התמקדה בהקצאת משימות אוטונומית ובעמידות בסביבות חסומות GPS."
+     },
+     "what": {
+      "en": "During a closed event at a Finnish training range, Patria demonstrated the SWARMR system's ability to operate as a cohesive unit without direct human control for every individual platform. The AI-driven swarm can distribute sensor tasks, share target data, and maintain formation even when individual units are lost or jammed. This capability is aimed at overcoming modern electronic warfare defenses on the battlefield.",
+      "he": "במהלך אירוע סגור במטווח אימונים פיני, הדגימה Patria את יכולתה של מערכת ה-SWARMR לפעול כיחידה מלוכדת ללא שליטה אנושית ישירה על כל פלטפורמה בנפרד. הנחיל המונחה בינה מלאכותית מסוגל לחלק משימות חיישנים, לשתף נתוני מטרות ולשמור על מבנה גם כאשר יחידות בודדות אובדות או משובשות. יכולת זו נועדה להתגבר על הגנות לוחמה אלקטרונית מודרניות בשדה הקרב."
+     },
+     "figs": {
+      "seller": "Patria",
+      "buyer": "Finnish Defense Forces (Testing)",
+      "item": "SWARMR AI System",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: Patria · buyer: Finnish Defense Forces (Testing) · item: SWARMR AI System · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: Patria · רוכש/מפעיל: Finnish Defense Forces (Testing) · מערכת/פרויקט: SWARMR AI System · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "Swarm technology represents a paradigm shift in aerial warfare, moving from expensive, single-point-of-failure platforms to resilient, low-cost distributed networks.",
+      "he": "טכנולוגיית נחילים מייצגת שינוי פרדיגמה בלוחמה אווירית, במעבר מפלטפורמות יקרות בעלות נקודת כשל בודדת לרשתות מבוזרות, זולות ועמידות."
+     },
+     "israel": {
+      "en": "Israel's Elbit Systems and IAI are also developing advanced swarm capabilities; the Finnish demonstration highlights the growing European market for these technologies, where Israel is a key supplier.",
+      "he": "אלביט מערכות והתעשייה האווירית מפתחות גם הן יכולות נחיל מתקדמות; ההדגמה הפינית מדגישה את השוק האירופי הצומח לטכנולוגיות אלו, שבו ישראל היא ספקית מפתח."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/patria-swarmr-demonstration-finland/"
+      }
+     ],
+     "geo": {
+      "lat": 61.497,
+      "lng": 23.76,
+      "label_en": "Tampere, Finland",
+      "label_he": "טמפרה, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "SWARMR",
+       "name_he": "SWARMR",
+       "manufacturer": "Patria",
+       "country": "Finland",
+       "category_en": "AI-Enabled UAV Swarm",
+       "category_he": "נחיל כטב״מים מבוסס בינה מלאכותית",
+       "specs_en": "Autonomous coordination; GPS-independent navigation; multi-mission (ISR/EW).",
+       "specs_he": "תיאום אוטונומי; ניווט בלתי תלוי ב-GPS; רב-משימתי (איסוף/ל״א)."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Army Technology",
+     "photo_credit_en": "Photo: Patria",
+     "photo_credit_he": "תמונה: פטריה",
+     "photo_caption_en": "Patria's SWARMR drones during a field demonstration in Finland.",
+     "photo_caption_he": "כטב״מי ה-SWARMR של Patria במהלך הדגמת שטח בפינלנד.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796467565-425.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Satellite imagery and ground reports confirm damage to Russian munitions infrastructure.",
+     "caption_he": "צילומי לוויין ודיווחים מהשטח מאשרים נזק לתשתית התחמושת הרוסית.",
+     "credit_en": "Photo: General Staff of the Armed Forces of Ukraine",
+     "credit_he": "תמונה: המטה הכללי של צבא אוקראינה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Nighttime industrial or urban scene with a large fire or explosion glow",
+     "context_reason": "The image depicts a significant fire or explosion at an industrial site, which is consistent with the reported Ukrainian drone strikes on Russian defense facilities.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-05-1700/C1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?quality=85&w=2048",
+     "outlet": "The War Zone",
+     "caption_en": "The YFQ-42A Vengeance during its historic first missile release from an internal bay.",
+     "caption_he": "ה-YFQ-42A Vengeance במהלך שחרור הטיל ההיסטורי הראשון מתא חימוש פנימי.",
+     "credit_en": "Photo: General Atomics ASI",
+     "credit_he": "תמונה: ג׳נרל אטומיקס ASI",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YFQ-42A Vengeance drone firing a missile",
+     "context_reason": "The image directly depicts the YFQ-42A Vengeance drone in flight, which is the specific subject of the article, and illustrates the missile launch event described in the headline.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-05-1700/B1.jpg"
+    },
+    "C2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The YJ-21E/S missile displayed alongside a J-10 fighter, highlighting its tactical scale.",
+     "caption_he": "טיל ה-YJ-21E/S מוצג לצד מטוס קרב J-10, דבר המדגיש את התאמתו למשימות טקטיות.",
+     "credit_en": "Photo via Chinese Social Media",
+     "credit_he": "תמונה דרך הרשתות החברתיות בסין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YJ-21E/S air-launched ballistic missile mounted on a fighter aircraft",
+     "context_reason": "The image clearly shows the specific missile system mentioned in the headline and summary mounted on an aircraft, providing direct visual evidence for the story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1700/C2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Dominion-Dynamics-to-build-drone-minehunter-for-Royal-Canadian-Navy-citing-lessons-from-Ukraine-and-Iran.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Concept art of the new Canadian uncrewed minehunting vessel.",
+     "caption_he": "הדמיית קונספט של כלי השיט הקנדי החדש לציד מוקשים ללא צוות.",
+     "credit_en": "Photo: Dominion Dynamics",
+     "credit_he": "תמונה: דומיניון דיינמיקס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Uncrewed surface vessel (USV) at sea",
+     "context_reason": "The image depicts a modern uncrewed surface vessel, which directly illustrates the subject matter of the article regarding a drone minehunter for the Royal Canadian Navy.",
+     "dimensions": "1200x630",
+     "local_src": "img/2026-12-05-1700/D1.jpg"
+    }
+   }
+  },
   "2026-12-05-1600": {
    "date": "2026-12-05",
    "slot": "1600",
@@ -7660,6 +7921,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Airforce Technology",
        "u": "https://www.airforce-technology.com/news/yfq-42-cca-usaf/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
       }
      ],
      "geo": {
@@ -7689,7 +7954,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1700"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The U.S. Air Force's YFQ-42 Collaborative Combat Aircraft (CCA) demonstrator has achieved a major milestone by launching an AIM-120 AMRAAM from its internal weapons bay.",
+      "The YFQ-42A Vengeance, a key contender for the USAF Collaborative Combat Aircraft (CCA) program, successfully launched a missile from its internal weapons bay. This marks a major milestone in autonomous air combat capabilities.",
+      "General Atomics Aeronautical Systems (GA-ASI) announced that its YFQ-42A Vengeance technology demonstrator has completed its first live-fire test of an air-to-air missile. Crucially, the missile was released from an internal weapons bay, a design feature inten"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "General Atomics YFQ-42A Vengeance Fires First Air-to-Air Missile from Internal Bay",
+        "he": "ה-YFQ-42A Vengeance של חברת General Atomics שיגר טיל אוויר-אוויר ראשון מתא חימוש פנימי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-1700"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -7818,6 +8105,21 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image depicts the specific naval vessel class mentioned in the article as the subject of the contract.",
      "dimensions": "1600x824",
      "local_src": "img/2026-12-05-0700/D2.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?quality=85&w=2048",
+     "outlet": "The War Zone",
+     "caption_en": "The YFQ-42A Vengeance during its historic first missile release from an internal bay.",
+     "caption_he": "ה-YFQ-42A Vengeance במהלך שחרור הטיל ההיסטורי הראשון מתא חימוש פנימי.",
+     "credit_en": "Photo: General Atomics ASI",
+     "credit_he": "תמונה: ג׳נרל אטומיקס ASI",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YFQ-42A Vengeance drone firing a missile",
+     "context_reason": "The image directly depicts the YFQ-42A Vengeance drone in flight, which is the specific subject of the article, and illustrates the missile launch event described in the headline.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-05-1700/B1.jpg"
     }
    }
   },
@@ -8564,7 +8866,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1700"
+     ],
+     "_all_countries": [
+      "ca"
+     ],
+     "_merged_facts": [
+      "Ottawa-based startup Dominion Dynamics has won a C$17 million contract to develop an uncrewed minehunting vessel. The project draws lessons from recent maritime conflicts in Ukraine and Iran.",
+      "Startup Dominion Dynamics secured a CAD 17M contract to develop an uncrewed minehunting vessel. The project incorporates lessons from recent maritime conflicts in Ukraine and the Middle East.",
+      "The Royal Canadian Navy (RCN) has awarded its first major naval contract to Dominion Dynamics, an Ottawa-based startup. The CAD 17 million deal covers the design and construction of a crewless minehunting vessel capable of autonomous detection and neutralizati"
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -11506,7 +11820,9 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources."
+      "he": "Key specifications as reported in cited sources.",
+      "buyer": "NATO / Romania",
+      "item": "F-16 Air Policing"
      },
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
@@ -11530,6 +11846,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "Key specifications as reported in cited sources."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1700"
+     ],
+     "_all_countries": [
+      "tr"
+     ],
+     "_merged_facts": [
+      "No details reported.",
+      "The Turkish Air Force has deployed five F-16 fighters to Romania, taking over the eastern flank air policing mission from Spain. This deployment strengthens NATO's integrated air defense in the Black Sea region.",
+      "Turkey has officially assumed responsibility for NATO's enhanced Air Policing mission in Romania. Five F-16 aircraft and approximately 80 personnel from the Turkish Air Force are now stationed at Mihail Kogălniceanu Air Base. They will conduct Quick Reaction A"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Turkey Assumes NATO Air Defense Mission in Romania with F-16s",
+        "he": "טורקיה קיבלה על עצמה את משימת ההגנה האווירית של נאט״ו ברומניה עם מטוסי F-16."
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-05-1700"
       }
      ]
     },
@@ -28781,7 +29119,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -28823,6 +29161,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/possible-new-chinese-laser-weapon-arrives-at-zhuhai-airshow/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges"
       }
      ],
      "geo": {
@@ -28853,9 +29195,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-05-1700"
      ],
      "_all_countries": [
       "cn"
@@ -28873,6 +29216,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Blog",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Chinese YJ-21E/S Air-Launched Ballistic Missile Emerges Ahead of Zhuhai Airshow",
+        "he": "טיל בליסטי סיני לשיגור מהאוויר מדגם YJ-21E/S נחשף לקראת המפגן האווירי בז׳והאי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-1700"
       }
      ]
     },
