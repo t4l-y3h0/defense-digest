@@ -297,6 +297,59 @@
       padding: 9px 12px;
     }
     .also-reported div { margin-top: 3px; }
+    .update-ref-box {
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: var(--text);
+      background: var(--blue-soft);
+      border: 1px solid var(--border);
+      border-inline-start: 3.5px solid var(--blue);
+      border-radius: 12px;
+      padding: 10px 13px;
+      margin: 8px 0 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .update-ref-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--blue);
+      letter-spacing: 0.01em;
+    }
+    .update-ref-row {
+      font-size: 0.82rem;
+      color: var(--text-sec);
+    }
+    .update-ref-row strong { color: var(--text); }
+    .update-ref-link {
+      align-self: flex-start;
+      background: var(--surface);
+      color: var(--blue);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 5px 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: start;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .update-ref-link:hover { border-color: var(--blue); }
+    .update-ref-link:active { transform: scale(0.98); }
+    @keyframes storyJumpPulse {
+      0% { box-shadow: 0 0 0 0 rgba(10, 132, 255, 0.55); border-color: var(--blue); }
+      50% { box-shadow: 0 0 0 8px rgba(10, 132, 255, 0); border-color: var(--blue); }
+      100% { box-shadow: 0 0 0 0 rgba(10, 132, 255, 0); }
+    }
+    .story-jump-highlight {
+      animation: storyJumpPulse 2.1s ease-out;
+      outline: 2px solid var(--blue);
+    }
     mark.search-hl {
       background: rgba(250, 45, 72, 0.22);
       color: inherit;
@@ -1859,16 +1912,28 @@
       };
 
       window.jumpToStory = function(uid) {
+        if (!uid) return;
         state.tab = "today";
         state.domain = "all";
         state.country = null;
         state.editionFilter = null;
-        state.renderedCount = 120;
+        state.searchQuery = "";
+        const sinp = document.getElementById("search-input");
+        if (sinp) sinp.value = "";
+        const fullList = getFilteredItems();
+        const targetIdx = fullList.findIndex(x => x._uid === uid);
+        state.renderedCount = Math.max(state.renderedCount || 30, targetIdx >= 0 ? targetIdx + 20 : 120);
         render();
         setTimeout(() => {
           const el = document.getElementById("story-" + uid);
-          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-        }, 80);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
+            el.classList.remove("story-jump-highlight");
+            void el.offsetWidth;
+            el.classList.add("story-jump-highlight");
+            setTimeout(() => el.classList.remove("story-jump-highlight"), 2200);
+          }
+        }, 90);
       };
 
       // ========================================================================
@@ -2768,6 +2833,18 @@ ${relatedContext || "None"}`;
             </div>` : "";
           const nSrc = (it.src || []).length;
           const srcBadge = nSrc > 1 ? `<span class="src-count-badge">🔗 ${nSrc} ${he ? "מקורות" : "sources"}</span>` : "";
+          const uo = it.update_of && typeof it.update_of === "object" ? it.update_of : null;
+          const uoDate = uo ? (uo.date || (uo.edition || "").slice(0, 10)) : "";
+          const uoPrev = uo ? tText(uo.prev_summary, state.lang) : "";
+          const uoNew = uo ? tText(uo.new_info, state.lang) : "";
+          const uoHead = uo ? tText(uo.h, state.lang) : "";
+          const updateRefHtml = uo ? `
+            <div class="update-ref-box">
+              <div class="update-ref-badge">🔄 ${he ? `עדכון לפרסום מ-${esc(uoDate)}` : `UPDATE to ${esc(uoDate)} report`}</div>
+              ${uoPrev ? `<div class="update-ref-row"><strong>${he ? "סיכום הפרסום הקודם:" : "Previously reported:"}</strong> ${escAndHighlight(uoPrev, state.searchQuery)}</div>` : ""}
+              ${uoNew ? `<div class="update-ref-row"><strong>${he ? "מה חדש כעת:" : "What's new:"}</strong> ${escAndHighlight(uoNew, state.searchQuery)}</div>` : ""}
+              ${uo.uid ? `<button type="button" class="update-ref-link" onclick="jumpToStory('${esc(uo.uid)}')">${he ? "לפרסום המקורי:" : "Original report:"} ${esc(uoHead || uoDate)} ↗</button>` : ""}
+            </div>` : "";
           const itemCountryCodes = getItemCountryCodes(it);
           const countryEyebrowHtml = itemCountryCodes.length > 0
             ? itemCountryCodes.map(code => `<button type="button" class="eyebrow-country-btn" data-card-country="${esc(code)}">${esc(getCountryDisplay(code, he, true))}</button>`).join(" / ")
@@ -2781,6 +2858,7 @@ ${relatedContext || "None"}`;
                 <span class="mag-time">${formatShortTime(it._wend, he)}</span>
               </div>
 
+              ${updateRefHtml}
               <h2 class="mag-headline">${escAndHighlight(tText(it.h, state.lang), state.searchQuery)}</h2>
               <p class="mag-summary">${escAndHighlight(tText(it.what, state.lang), state.searchQuery)}</p>
 
