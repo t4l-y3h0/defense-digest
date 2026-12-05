@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-05-evening",
  "dates": [
+  "2026-12-05-2300",
   "2026-12-05-2200",
   "2026-12-05-2100",
   "2026-12-05-2000",
@@ -4869,6 +4870,436 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-2300": {
+   "date": "2026-12-05",
+   "slot": "2300",
+   "wstart": "2026-12-05T20:03:00Z",
+   "wend": "2026-12-05T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Pacific Commander Condemns 'Brazen' Chinese Orbital Missile Interceptor Test as New Details Emerge",
+      "Polish Armed Forces Scramble Allied Fighters and Activate Air Defenses Amid Heavy Russian Strikes",
+      "USAF and DIU Select Seven Contenders to Advance MQ-9 Reaper Replacements in MMA Program",
+      "Lockheed Martin Demonstrates ACES Networked Simulation System for Complex Multi-Domain Strike Rehearsal"
+     ],
+     "he": [
+      "מפקד פיקוד האינדו-פסיפיק של ארה״ב מגנה את ניסוי היירוט המסלולי של סין בעקבות חשיפת פרטים חדשים",
+      "צבא פולין מזניק מטוסי קרב ומפעיל מערכי הגנה אווירית בעקבות מטח רוסי כבד",
+      "חיל האוויר האמריקאי ו-DIU בחרו בשבע חברות לפיתוח מחליפים ל-MQ-9 ריפר בתוכנית ה-MMA",
+      "לוקהיד מרטין מציגה את מערכת הסימולציה הרשתית ACES לחזרות תקיפה רב-ממדיות"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space Defense",
+     "typeHe": "הגנת חלל וטילים",
+     "h": {
+      "en": "U.S. Pacific Commander Condemns 'Brazen' Chinese Orbital Missile Interceptor Test as New Details Emerge",
+      "he": "מפקד פיקוד האינדו-פסיפיק של ארה״ב מגנה את ניסוי היירוט המסלולי של סין בעקבות חשיפת פרטים חדשים"
+     },
+     "s": {
+      "en": "Adm. Sam Paparo, commander of U.S. Indo-Pacific Command, publicly addressed China's recent Shiyan-33 orbital missile interceptor test, expressing surprise at Beijing's audacity in employing a weapon from orbit. The remarks confirm that U.S. tracking assets monitored the space-based interceptor engaging a ballistic target directly from orbit.",
+      "he": "אדמירל סאם פאפארו, מפקד פיקוד האינדו-פסיפיק של ארה״ב, התייחס רשמית לניסוי יירוט הטילים המסלולי שביצעה סין באמצעות הלוויין שי-אן 33, והביע תדהמה מתעוזתה של בייג'ינג להפעיל נשק מהחלל. דבריו מאשרים כי מערכות המעקב האמריקאיות עקבו אחר מיירט קינטי ששוגר ממסלול והשמיד מטרה בליסטית."
+     },
+     "what": {
+      "en": "Speaking on regional threats, Adm. Sam Paparo, head of U.S. Indo-Pacific Command (USINDOPACOM), revealed that the U.S. military tracked China's space-launched interceptor firing directly from orbit. Paparo stated that while the Pentagon understood Chinese technical capability in counter-space and co-orbital systems, he was 'surprised by the brazenness of China's employment of a weapon from space.' The disclosure indicates that the Shiyan-33 platform carried a kinetic kill vehicle capable of intercepting exo-atmospheric targets, representing an operational shift toward weaponized orbital defense architectures.",
+      "he": "בנאום שעסק באיומים בזירה, חשף מפקד פיקוד האינדו-פסיפיק (USINDOPACOM), אדמירל סאם פאפארו, כי צבא ארה״ב עקב אחר שיגור המיירט הסיני ישירות ממסלול לווייני. פאפארו ציין כי אף שהפנטגון הכיר את היכולות הטכנולוגיות הסיניות במערכות לווייניות משותפות-מסלול, הוא הופתע ממידת החוצפה והתעוזה שבהפעלת נשק מהחלל. החשיפה מאשרת כי פלטפורמת שי-אן 33 נשאה רכב יירוט קינטי המסוגל לפגוע במטרות מחוץ לאטמוספירה, מה שמסמן שינוי אסטרטגי לעבר ארכיטקטורות חימוש חלליות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Orbital Anti-Missile Interceptor System (Shiyan-33)",
+      "val": "Classified",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "item: Orbital Anti-Missile Interceptor System (Shiyan-33) · val: Classified · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: Orbital Anti-Missile Interceptor System (Shiyan-33) · היקף: Classified · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The public acknowledgment by the top U.S. commander in the Pacific marks a turning point in military space diplomacy. Deploying and testing kinetic weapons in orbit challenges long-standing international norms against weaponizing space and forces the U.S. Space Force and allied nations to accelerate defensive orbital warfare architectures.",
+      "he": "ההתייחסות הפומבית של מפקד הפיקוד הבכיר ביותר באסיה-פסיפיק מהווה נקודת מפנה בדיפלומטיה הצבאית בחלל. הצבה וניסוי של אמצעי לחימה קינטיים במסלול מפרים נורמות בינלאומיות נגד חימוש החלל, ומחייבים את כוח החלל האמריקאי ובנות בריתו להאיץ פיתוח מענים הגנתיים ללוחמת חלל."
+     },
+     "israel": {
+      "en": "Israel, a pioneer in exo-atmospheric missile defense through the Arrow 3 and Arrow 4 programs, closely monitors the weaponization of orbit. Chinese advances in orbital interception highlight technical vectors that could eventually proliferate to regional actors like Iran, reinforcing the necessity of Israel's space situational awareness and multi-tier ballistic missile shields.",
+      "he": "ישראל, מחלוצות ההגנה מפני טילים מחוץ לאטמוספירה באמצעות מערכות חץ 3 וחץ 4, עוקבת מקרוב אחר חימוש החלל. התקדמות סינית ביירוט מסלולי מציגה וקטורים טכנולוגיים שעלולים לזלוג בהמשך לשחקנים אזוריים כמו איראן, ומדגישה את חשיבות מודעות המצב החללית (SSA) ומערכי היירוט הרב-שכבתיים של ישראל."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
+      }
+     ],
+     "geo": {
+      "lat": 21.364,
+      "lng": -157.949,
+      "label_en": "Camp H.M. Smith, Hawaii (USINDOPACOM HQ)",
+      "label_he": "מחנה סמית', הוואי (מפקדת פיקוד האינדו-פסיפיק)"
+     },
+     "systems": [
+      {
+       "name_en": "Shiyan-33 Co-Orbital Kinetic Interceptor",
+       "name_he": "מיירט קינטי מסלולי שי-אן 33",
+       "manufacturer": "CASC / CAST",
+       "country": "China",
+       "category_en": "Orbital Anti-Ballistic / Anti-Satellite Kinetic Weapon",
+       "category_he": "נשק קינטי מסלולי נגד טילים ולוויינים",
+       "specs_en": "Space-based deployment; co-orbital maneuvering; kinetic kill vehicle for exo-atmospheric intercepts.",
+       "specs_he": "פריסה מבוססת חלל; תמרון במסלול מסונכרן; רכב יירוט קינטי (KKV) ליירוט מטרות מחוץ לאטמוספירה."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Satellite-test-by-china-interceptor.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Planet Labs via The War Zone",
+     "photo_credit_he": "תמונה: פלאנט לאבס דרך The War Zone",
+     "photo_caption_en": "Satellite imagery of Chinese launch installations tied to the Shiyan-33 orbital test.",
+     "photo_caption_he": "צילום לוויין של מתקני השיגור הסיניים הקשורים לניסוי המסלולי של שי-אן 33.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-04-evening",
+      "id": "A1",
+      "uid": "2026-12-04-evening__A1",
+      "date": "2026-12-04",
+      "h": {
+       "en": "China Conducts Satellite-Launched Anti-Missile Interceptor Test",
+       "he": "סין ביצעה ניסוי במיירט טילים ששוגר מלוויין"
+      },
+      "prev_summary": {
+       "en": "Commercial satellite imagery identified specialized thrusters and sensors on China's Shiyan-33 satellite, linking it to an orbital projectile interception test.",
+       "he": "צילומי לוויין מסחריים זיהו מנועים וחיישנים מיוחדים על גבי הלוויין הסיני Shiyan-33, המקשרים אותו לניסוי ביירוט קליע מהחלל."
+      },
+      "new_info": {
+       "en": "The U.S. Indo-Pacific Commander officially confirmed that U.S. tracking assets monitored the Shiyan-33 satellite successfully engaging a ballistic target from orbit.",
+       "he": "מפקד פיקוד האינדו-פסיפי של ארה״ב אישר רשמית כי מערכות המעקב האמריקאיות תיעדו את הלוויין Shiyan-33 מיירט בהצלחה מטרה בליסטית מהחלל."
+      }
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Polish Armed Forces Scramble Allied Fighters and Activate Air Defenses Amid Heavy Russian Strikes",
+      "he": "צבא פולין מזניק מטוסי קרב ומפעיל מערכי הגנה אווירית בעקבות מטח רוסי כבד"
+     },
+     "s": {
+      "en": "The Operational Command of the Polish Armed Forces activated all necessary air defense ground systems and scrambled allied combat aircraft following extensive Russian long-range missile and drone attacks near Poland's eastern border. The immediate readiness posture was triggered to protect Polish airspace against potential cruise missile excursions.",
+      "he": "הפיקוד המבצעי של הכוחות המזוינים של פולין הפעיל את כלל מערכות ההגנה האווירית הקרקעיות והזניק מטוסי קרב של בעלות הברית בתגובה למתקפת טילים וכטב״מים רוסית נרחבת סמוך לגבול המזרחי. ההיערכות המיידית נועדה להגן על המרחב האווירי הפולני מפני חדירות של טילי שיוט."
+     },
+     "what": {
+      "en": "On the evening of December 5, 2026, the Operational Command of the Polish Armed Forces announced that ground-based air defense batteries and allied combat jets were placed on immediate combat alert. The deployment followed continuous waves of Russian long-range aviation strikes employing cruise missiles, Iskander-M ballistics, and Shahed-type loitering munitions against Ukrainian infrastructure, particularly near western transit hubs. Allied fighter pairs conducted defensive combat air patrols (CAP) near the border to ensure instantaneous interception in the event of boundary incursions.",
+      "he": "במהלך שעות הערב של ה-5 בדצמבר 2026, הודיע הפיקוד המבצעי של צבא פולין כי סוללות הגנה אווירית קרקעיות וזוגות מטוסי קרב של בעלות הברית הועמדו בכוננות מבצעית מיידית. ההפעלה בוצעה בעקבות גלי תקיפה של תעופת הטווח הרחוק הרוסית, אשר שיגרה טילי שיוט, טילים בליסטיים מדגם איסקנדר-M וחימושים משוטטים לעבר תשתיות במערב אוקראינה. מטוסי הקרב ביצעו סיורי אוויר קרביים (CAP) להבטחת יירוט מיידי במקרה של זליגת חימושים למרחב האווירי הפולני."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "QRA Air Defense Alert & Allied CAP",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "item: QRA Air Defense Alert & Allied CAP · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: QRA Air Defense Alert & Allied CAP · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Repeated Russian strikes close to NATO frontiers test response times and operational cohesion along the eastern flank. Poland's rapid integration of fighter scrambles and ground radar coverage underscores the real-time deterrence readiness of NATO's integrated air and missile defense architecture.",
+      "he": "תקיפות רוסיות חוזרות ונשנות בסמוך לגבולות נאט״ו בוחנות את זמני התגובה ואת הלכידות המבצעית לאורך האגף המזרחי. ההפעלה המהירה של מטוסי יירוט וסוללות הגנה אווירית מדגישה את מוכנות ההרתעה בזמן אמת של ארכיטקטורת ההגנה האווירית והטילאית המשולבת של הברית."
+     },
+     "israel": {
+      "en": "Poland is a major European operator and acquirer of advanced air and missile defense technology, maintaining close technical evaluations of Israeli radar and missile technologies from Rafael and Elbit Systems. The alert emphasizes the vital role of multi-layered C-UAS and missile interception doctrines originally perfected by the IDF.",
+      "he": "פולין היא לקוחה מרכזית ורוכשת פוטנציאלית של טכנולוגיות הגנה אווירית וטילים, ומקיימת מעקב צמוד אחר פתרונות מכ״ם ויירוט מתוצרת רפאל ואלביט מערכות. מצב הכוננות הנוכחי ממחיש את חשיבותן של תפיסות יירוט רב-שכבתיות ומערכות הגנה נגד כטב״מים (C-UAS) שפותחו והוכחו בישראל."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129310490241188083"
+      }
+     ],
+     "geo": {
+      "lat": 52.229,
+      "lng": 21.012,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot / IBCS",
+       "name_he": "פטריוט MIM-104 בשילוב IBCS",
+       "manufacturer": "Raytheon / Northrop Grumman",
+       "country": "USA / Poland",
+       "category_en": "Integrated Air and Missile Defense System",
+       "category_he": "מערכת משולבת להגנה אווירית ומפני טילים",
+       "specs_en": "Network-centric C2 via IBCS; PAC-3 MSE hit-to-kill interceptors; dual-band tracking.",
+       "specs_he": "פיקוד ושליטה רשתי באמצעות IBCS; מיירטי PAC-3 MSE קינטיים; עקיבה במכ״ם דו-ערוצי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYzUmyvWkAEaJhY.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: Polish Armed Forces Operational Command",
+     "photo_credit_he": "תמונה: הפיקוד המבצעי של צבא פולין",
+     "photo_caption_en": "Polish F-16 Block 52+ multirole fighter on Quick Reaction Alert.",
+     "photo_caption_he": "מטוס קרב פולני מסוג F-16 בלוק 52+ בכוננות יירוט מיידית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "כלי טיס בלתי מאוישים",
+     "h": {
+      "en": "USAF and DIU Select Seven Contenders to Advance MQ-9 Reaper Replacements in MMA Program",
+      "he": "חיל האוויר האמריקאי ו-DIU בחרו בשבע חברות לפיתוח מחליפים ל-MQ-9 ריפר בתוכנית ה-MMA"
+     },
+     "s": {
+      "en": "The U.S. Air Force and the Defense Innovation Unit (DIU) selected seven aerospace firms, including General Atomics and several innovative startups, to advance candidate designs for the Multi-Mission Adaptive (MMA) drone program. The initiative seeks a low-cost, modular, and survivable uncrewed aircraft system to replace the venerable MQ-9 Reaper.",
+      "he": "חיל האוויר של ארה״ב ויחידת החדשנות הביטחונית (DIU) בחרו בשבע חברות תעופה וביטחון, בהן ג'נרל אטומיקס ומספר חברות הזנק ביטחוניות, לפיתוח אבות-טיפוס במסגרת תוכנית הכטב״ם הרב-משימתי (MMA). התוכנית נועדה לפתח מערכת בלתי מאוישת זולה, מודולרית ושרידה שתחליף את ה-MQ-9 ריפר הוותיק."
+     },
+     "what": {
+      "en": "The U.S. Air Force, partnering with DIU, awarded prototyping contracts to seven companies to develop next-generation unmanned aerial systems under the Multi-Mission Adaptive (MMA) initiative. While General Atomics—the manufacturer of the MQ-9 Reaper—was selected, several defense tech startups were also included to foster commercial-speed innovation. The MMA platform prioritizes open-architecture mission systems, reduced lifecycle costs, runway independence or short-field operation, and attritable characteristics suitable for contested Indo-Pacific and European combat theaters.",
+      "he": "חיל האוויר האמריקאי, בשיתוף יחידת החדשנות הביטחונית (DIU), העניק חוזי פיתוח אבות-טיפוס לשבע חברות לפיתוח הדור הבא של כלי טיס בלתי מאוישים במסגרת תוכנית ה-Multi-Mission Adaptive (MMA). לצד חברת ג'נרל אטומיקס, יצרנית ה-MQ-9 ריפר, נבחרו מספר חברות הזנק (סטארטאפ) ביטחוניות במטרה לעודד חדשנות מהירה מהשוק המסחרי. פלטפורמת ה-MMA תתבסס על ארכיטקטורה פתוחה, עלויות מחזור חיים מופחתות, עצמאות ממסלולי המראה או יכולת פעולה ממסלולים קצרים, ומאפייני שרידות המותאמים לזירות לחימה מאוימות באזור האינדו-פסיפי ובאירופה."
+     },
+     "figs": {
+      "seller": "General Atomics & Six Selected Defense Contractors",
+      "buyer": "USAF / Defense Innovation Unit (DIU)",
+      "item": "MMA Prototype Development Awards",
+      "val": "Undisclosed Multi-Vendor Prototyping",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: General Atomics & Six Selected Defense Contractors · buyer: USAF / Defense Innovation Unit (DIU) · item: MMA Prototype Development Awards · val: Undisclosed Multi-Vendor Prototyping · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: General Atomics & Six Selected Defense Contractors · רוכש/מפעיל: USAF / Defense Innovation Unit (DIU) · מערכת/פרויקט: MMA Prototype Development Awards · היקף: Undisclosed Multi-Vendor Prototyping · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The MQ-9 Reaper, while effective in permissive airspace, faces extreme vulnerability in high-threat, anti-access/area-denial (A2/AD) environments. The MMA program represents the Air Force's strategic shift toward disaggregated, lower-cost, and resilient medium-altitude uncrewed fleets capable of distributed operations in contested peer conflicts.",
+      "he": "ה-MQ-9 ריפר, על אף יעילותו במרחב אווירי מתירני, סובל מפגיעות קיצונית בסביבות לחימה רוויות איומי נ״מ ושללי-גישה (A2/AD). תוכנית ה-MMA מסמנת את המעבר האסטרטגי של חיל האוויר האמריקאי לעבר ציי כטב״מים בגובה בינוני, בעלי עלות נמוכה ושרידות גבוהה, המסוגלים לפעול באופן מבוזר בעימותים מול מעצמות."
+     },
+     "israel": {
+      "en": "Israeli aerospace manufacturers, led by IAI (Heron series) and Elbit Systems (Hermes 900), are pioneer developers of Medium-Altitude Long-Endurance (MALE) UAS and sub-systems. Israeli sensor payloads, autonomous navigation systems, and EW pods compete directly in this market, offering modular upgrade options for allied multi-mission UAS programs.",
+      "he": "יצרניות התעופה והביטחון הישראליות, ובראשן התעשייה האווירית (סדרת הרון) ואלביט מערכות (הרמס 900), הן חלוצות עולמיות בפיתוח כטב״מי MALE (גובה בינוני, שהות ארוכה) ותתי-מערכות עבורם. מטע״דים, מערכות ניווט אוטונומיות וחליפות לוחמה אלקטרונית מתוצרת ישראל מתחרים באופן ישיר בשוק זה ומציעים אפשרויות שדרוג מודולריות עבור תוכניות כטב״ם רב-משימתיות של בעלות ברית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
+      }
+     ],
+     "geo": {
+      "lat": 38.871,
+      "lng": -77.056,
+      "label_en": "The Pentagon, Arlington, VA, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Multi-Mission Adaptive (MMA) UAS",
+       "name_he": "כטב״ם רב-משימתי סתגלן (MMA)",
+       "manufacturer": "General Atomics / DIU Consortium Vendors",
+       "country": "USA",
+       "category_en": "Medium-Altitude Next-Gen Unmanned Aircraft System",
+       "category_he": "מערכת כלי טיס בלתי מאויש מהדור הבא לגובה בינוני",
+       "specs_en": "Modular open-systems architecture; low-observable or attritable airframe; multi-INT sensor suite; internal payload carriage.",
+       "specs_he": "ארכיטקטורת מערכות פתוחה ומודולרית; גוף בעל חתימה נמוכה או תכנון מתכלה; חליפת חיישנים רב-תחומית; תאי מטע״ד פנימיים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/260909_DVIDS_reaper_taxiing_9746180-scaled-e1788962752983-1024x575.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: U.S. Air Force via Breaking Defense",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב דרך Breaking Defense",
+     "photo_caption_en": "An MQ-9 Reaper taxis on the runway, representing the platform the MMA program aims to replace.",
+     "photo_caption_he": "כטב״ם MQ-9 ריפר מסיע על מסלול ההמראה; זוהי הפלטפורמה שאותה נועדה להחליף תוכנית ה-MMA.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Mission Simulation",
+     "typeHe": "סימולציה ואימון מבצעי",
+     "h": {
+      "en": "Lockheed Martin Demonstrates ACES Networked Simulation System for Complex Multi-Domain Strike Rehearsal",
+      "he": "לוקהיד מרטין מציגה את מערכת הסימולציה הרשתית ACES לחזרות תקיפה רב-ממדיות"
+     },
+     "s": {
+      "en": "Lockheed Martin detailed the deployment of its Advanced Combat Environment System (ACES), a networked simulator architecture engineered to connect disparate flight simulators and digitally model complex strike battleplans. The system allows aircrews and unmanned systems operators to rehearse missions against advanced peer anti-access environments.",
+      "he": "חברת לוקהיד מרטין פירטה את פריסת מערכת ה-ACES (Advanced Combat Environment System), ארכיטקטורת סימולציה רשתית שתוכננה לקשר בין מאמני טיסה שונים ולמדל תוכניות תקיפה מורכבות בסביבה דיגיטלית. המערכת מאפשרת לצוותי אוויר ולמפעילי מערכות בלתי מאוישות לתרגל משימות כנגד מערכי שלילת-גישה מתקדמים של מעצמות."
+     },
+     "what": {
+      "en": "Lockheed Martin presented the operational capabilities of its ACES experimentation and simulator system, designed to integrate live, virtual, and constructive (LVC) simulation environments. By connecting high-fidelity simulator cockpits with high-capacity digital mission modeling, ACES allows joint forces to inject emerging electronic warfare threats, collaborative combat aircraft (CCA) behaviors, and hypersonic threat profiles into large-scale exercise rehearsals without expending real-world flight hours.",
+      "he": "לוקהיד מרטין הציגה את היכולות המבצעיות של מערכת הניסויים והסימולציה ACES, שתוכננה לשלב סביבות אימון חיות, וירטואליות ומבוססות-מחשב (LVC). באמצעות חיבור תאי טייס של מאמנים מתקדמים עם מנועי מידול משימה דיגיטליים בעלי קיבולת גבוהה, המערכת מאפשרת לכוחות משולבים להזריק איומי לוחמה אלקטרונית מתפתחים, התנהגויות של כלי טיס קרבי שיתופי (CCA) ופרופילי איום היפר-קוליים לתרגילי ענק, ללא שחיקת שעות טיסה אמיתיות."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Department of Defense / Allied Air Forces",
+      "item": "ACES Distributed Mission Simulation Environment",
+      "val": "Commercial Defense Architecture",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Lockheed Martin · buyer: U.S. Department of Defense / Allied Air Forces · item: ACES Distributed Mission Simulation Environment · val: Commercial Defense Architecture · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Department of Defense / Allied Air Forces · מערכת/פרויקט: ACES Distributed Mission Simulation Environment · היקף: Commercial Defense Architecture · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "As modern air combat increasingly depends on uncrewed loyal wingmen and contested spectrum operations, physical training ranges are constrained by airspace limitations and security classifications. Networked simulators like ACES enable realistic tactics, techniques, and procedures (TTPs) development in secure, synthetic testbeds.",
+      "he": "ככל שלוחמת האוויר המודרנית נשענת יותר על כטב״מי ליווי קרביים ופעילות בתווך אלקטרומגנטי מאוים, שטחי אימונים פיזיים הופכים מוגבלים בשל אילוצי מרחב אווירי וסיווג ביטחוני. מאמנים רשתיים כמו ACES מאפשרים פיתוח טקטיקות, טכניקות ונהלים (TTPs) בסביבת ניסוי סינתטית ומאובטחת."
+     },
+     "israel": {
+      "en": "The Israeli Air Force relies heavily on networked tactical simulators for F-35I Adir and F-16I Sufa squadrons, developed in close coordination between Elbit Systems and Lockheed Martin. The integration of collaborative combat aircraft simulation into architectures like ACES directly reflects Israel's own roadmap for manned-unmanned teaming rehearsals.",
+      "he": "חיל האוויר הישראלי נשען באופן נרחב על מאמנים טקטיים רשתיים לטייסות ה-F-35I 'אדיר' וה-F-16I 'סופה', שפותחו בשיתוף פעולה הדוק בין אלביט מערכות ולוקהיד מרטין. שילוב סימולציית כלי טיס קרבי שיתופי (CCA) בארכיטקטורות מסוג ACES משקף ישירות את מפת הדרכים הישראלית לחזרות משימה של צוותי אוויר לצד כלים בלתי מאוישים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions"
+      }
+     ],
+     "geo": {
+      "lat": 39.739,
+      "lng": -104.99,
+      "label_en": "Denver, Colorado, USA",
+      "label_he": "דנבר, קולורדו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "ACES (Advanced Combat Environment System)",
+       "name_he": "מערכת סביבת קרב מתקדמת (ACES)",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Distributed Live-Virtual-Constructive (LVC) Mission Simulator",
+       "category_he": "מאמן משימתי מבוזר בסביבה חיה-וירטואלית-סינתטית (LVC)",
+       "specs_en": "High-fidelity digital battleplan modeling; distributed network interoperability; synthetic threat injection; CCA and sensor emulation.",
+       "specs_he": "מידול תוכניות קרב דיגיטליות ברזולוציה גבוהה; תאימות רשתית מבוזרת; הזרקת איומים סינתטית; סימולציית כטב״מי ליווי וחיישנים."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Lockheed-simulator-ACES.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Lockheed Martin via The War Zone",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך The War Zone",
+     "photo_caption_en": "A pilot trains inside Lockheed Martin's ACES networked simulation environment.",
+     "photo_caption_he": "טייס מתאמן בתוך סביבת הסימולציה הרשתית ACES מתוצרת לוקהיד מרטין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Satellite-test-by-china-interceptor.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Satellite imagery of Chinese launch installations tied to the Shiyan-33 orbital test.",
+     "caption_he": "צילום לוויין של מתקני השיגור הסיניים הקשורים לניסוי המסלולי של שי-אן 33.",
+     "credit_en": "Photo: Planet Labs via The War Zone",
+     "credit_he": "תמונה: פלאנט לאבס דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Annotated satellite imagery of the Shiyan-33 orbital platform",
+     "context_reason": "The image provides a direct visual identification and technical breakdown of the Shiyan-33 satellite, which is the specific subject of the news story.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-05-2300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HYzUmyvWkAEaJhY.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Polish F-16 Block 52+ multirole fighter on Quick Reaction Alert.",
+     "caption_he": "מטוס קרב פולני מסוג F-16 בלוק 52+ בכוננות יירוט מיידית.",
+     "credit_en": "Photo: Polish Armed Forces Operational Command",
+     "credit_he": "תמונה: הפיקוד המבצעי של צבא פולין",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-05-2300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/260909_DVIDS_reaper_taxiing_9746180-scaled-e1788962752983-1024x575.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "An MQ-9 Reaper taxis on the runway, representing the platform the MMA program aims to replace.",
+     "caption_he": "כטב״ם MQ-9 ריפר מסיע על מסלול ההמראה; זוהי הפלטפורמה שאותה נועדה להחליף תוכנית ה-MMA.",
+     "credit_en": "Photo: U.S. Air Force via Breaking Defense",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "MQ-9 Reaper drone taxiing on a runway",
+     "context_reason": "The image depicts an MQ-9 Reaper, which is the specific system being replaced in the story, making it a highly relevant file photo for the context of the article.",
+     "dimensions": "1024x575",
+     "local_src": "img/2026-12-05-2300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Lockheed-simulator-ACES.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "A pilot trains inside Lockheed Martin's ACES networked simulation environment.",
+     "caption_he": "טייס מתאמן בתוך סביבת הסימולציה הרשתית ACES מתוצרת לוקהיד מרטין.",
+     "credit_en": "Photo: Lockheed Martin via The War Zone",
+     "credit_he": "תמונה: לוקהיד מרטין דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Pilot in a flight simulator cockpit",
+     "context_reason": "The image depicts a pilot operating a flight simulator, which directly illustrates the ACES networked simulation system described in the article.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-05-2300/B2.jpg"
+    }
+   }
+  },
   "2026-12-05-2200": {
    "date": "2026-12-05",
    "slot": "2200",
