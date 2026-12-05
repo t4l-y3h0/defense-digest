@@ -12365,7 +12365,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0600"
+     ],
+     "_all_countries": [
+      "tr"
+     ],
+     "_merged_facts": [
+      "The Turkish Navy has conducted a live test and qualification firing of the SIPER-1D long-range naval surface-to-air missile from the MİDLAS vertical launch system aboard TCG İstanbul. The milestone validates Turkey's indigenous naval air defense capabilities for major surface combatants.",
+      "The Turkish Navy has successfully completed a qualification firing of the SIPER-1D long-range surface-to-air missile. The test was conducted from the TCG İstanbul frigate, marking a milestone in Turkey's indigenous air defense capabilities.",
+      "The SIPER-1D missile, part of Turkey's multi-layered air defense project, was launched from the TCG İstanbul to validate its integration with naval combat systems. This test confirms the system's ability to engage long-range aerial threats from a maritime plat"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
+        "he": "הצי הטורקי ביצע ניסוי כשירות למיירט SIPER-1D מהפריגטה TCG İstanbul."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-0600"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -15852,7 +15874,18 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0600"
+     ],
+     "_all_countries": [
+      "my"
+     ],
+     "_merged_facts": [
+      "Turkish shipbuilder Desan has been selected to construct a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The vessel will enhance the navy's command and control capabilities in regional waters.",
+      "The MPCP contract represents a significant export win for the Turkish defense industry in Southeast Asia. The vessel will serve as a mobile command center to coordinate naval assets and unmanned systems."
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -19218,10 +19251,11 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Naval News",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-0600",
-      "2026-12-04-1200"
+      "2026-12-04-1200",
+      "2026-12-05-0600"
      ],
      "_all_countries": [
       "cl",
@@ -19248,6 +19282,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-04-1200"
+      },
+      {
+       "h": {
+        "en": "Naval Group and ASMAR Sign MoU to Collaborate on Naval Autonomous Systems",
+        "he": "Naval Group ו-ASMAR חתמו על מזכר הבנות לשיתוף פעולה במערכות ימיות אוטונומיות."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-0600"
       }
      ]
     },
