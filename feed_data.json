@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-0200",
+ "updated_at": "2026-12-05-0400",
  "dates": [
+  "2026-12-05-0400",
   "2026-12-05-0200",
   "2026-12-05-0100",
   "2026-12-05-0000",
@@ -4851,6 +4852,204 @@
   }
  ],
  "digests": {
+  "2026-12-05-0400": {
+   "date": "2026-12-05",
+   "slot": "0400",
+   "wstart": "2026-12-05T01:03:00Z",
+   "wend": "2026-12-05T02:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Conducts Maiden Flight Test of Arrow 4 Interceptor",
+      "Trump Defends Foreign Policy Record, Issues Warning to Iran at Reagan Forum",
+      "Germany to Supply Additional IRIS-T SLM Missiles to Ukraine Immediately",
+      "L&T to Build Two Next-Generation Corvettes for Indian Navy"
+     ],
+     "he": [
+      "ישראל ביצעה טיסת בכורה למיירט ה״חץ 4״",
+      "טראמפ מגן על מדיניות החוץ שלו ומזהיר את איראן בפורום רייגן",
+      "גרמניה תספק מיידית טילי IRIS-T SLM נוספים לאוקראינה",
+      "L&T תבנה שתי קורבטות מהדור הבא עבור הצי ההודי"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Procurement",
+     "typeHe": "רכש ימי",
+     "h": {
+      "en": "L&T to Build Two Next-Generation Corvettes for Indian Navy",
+      "he": "הודו: L&T תבנה שתי קורבטות מהדור הבא עבור הצי ההודי"
+     },
+     "s": {
+      "en": "Larsen & Toubro has secured a contract to build two Next-Generation Corvettes (NGC) in partnership with GRSE.",
+      "he": "חברת Larsen & Toubro זכתה בחוזה לבניית שתי קורבטות מהדור הבא (NGC) בשיתוף עם מספנות GRSE."
+     },
+     "what": {
+      "en": "Larsen & Toubro (L&T) announced that its Precision Engineering & Systems business has secured orders from Garden Reach Shipbuilders & Engineers (GRSE) to build two Next-Generation Corvettes (NGC) for the Indian Navy. The vessels will feature advanced stealth characteristics, multi-role capabilities, and a high degree of indigenous content, aligning with India's 'Atmanirbhar Bharat' initiative.",
+      "he": "חברת Larsen & Toubro (L&T) הודיעה כי חטיבת ההנדסה והמערכות שלה זכתה בחוזה ממספנות Garden Reach Shipbuilders & Engineers (GRSE) לבניית שתי קורבטות מהדור הבא (NGC) עבור הצי ההודי. כלי השיט יכללו מאפייני חמקנות מתקדמים, יכולות רב-משימתיות ושיעור גבוה של רכיבים מתוצרת מקומית, בהתאם ליוזמת ״הודו העצמאית״ (Atmanirbhar Bharat)."
+     },
+     "figs": {
+      "seller": "L&T / GRSE",
+      "buyer": "Indian Navy",
+      "item": "Next-Generation Corvettes",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-04",
+      "en": "seller: L&T / GRSE · buyer: Indian Navy · item: Next-Generation Corvettes · deal_date: 2026-12-01 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: L&T / GRSE · רוכש/מפעיל: Indian Navy · מערכת/פרויקט: Next-Generation Corvettes · תאריך: 2026-12-01 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The NGC program is vital for the Indian Navy's modernization, providing versatile platforms for coastal defense and blue-water operations.",
+      "he": "תוכנית ה-NGC חיונית למודרניזציה של הצי ההודי, ומספקת פלטפורמות ורסטיליות להגנת חופים ופעילות במים עמוקים."
+     },
+     "israel": {
+      "en": "Indian naval vessels frequently integrate Israeli sensors and missile systems, such as the Barak-8.",
+      "he": "כלי שיט של הצי ההודי משלבים לעיתים קרובות חיישנים ומערכות טילים מתוצרת ישראל, כגון ה״ברק 8״."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/larsen-toubro-to-build-two-corvettes-for-the-indian-navy-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 22.57,
+      "lng": 88.36,
+      "label_en": "Kolkata, India",
+      "label_he": "כלכותה, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Next-Generation Corvette (NGC)",
+       "name_he": "קורבטה מהדור הבא (NGC)",
+       "manufacturer": "L&T / GRSE",
+       "country": "India",
+       "category_en": "Surface Combatant",
+       "category_he": "ספינת קרב שטח",
+       "specs_en": "Stealth design, advanced electronic warfare suites, and multi-mission capability.",
+       "specs_he": "עיצוב חמקני, מערכות לוחמה אלקטרונית מתקדמות ויכולת רב-משימתית."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Indian-Corvette-696x392.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: L&T",
+     "photo_credit_he": "תמונה: L&T",
+     "photo_caption_en": "Artist impression of the Indian Navy's Next-Generation Corvette.",
+     "photo_caption_he": "הדמיית קורבטת הדור הבא של הצי ההודי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/trumpr-eagan-1-e1796431018911-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "President Trump speaking at the Reagan National Defense Forum.",
+     "caption_he": "הנשיא טראמפ נואם בפורום רייגן לביטחון לאומי.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Donald Trump speaking at a podium",
+     "context_reason": "The image shows the subject of the article, Donald Trump, speaking at a podium, which is directly relevant to the story about his speech at the Reagan National Defense Forum.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-05-0400/C1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/IRIS-T-SLM-scharfer-Schuss-auf-Kreta_Bild_Diehl-Defence.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "An IRIS-T SLM launcher in operation.",
+     "caption_he": "משגר IRIS-T SLM בפעילות מבצעית.",
+     "credit_en": "Photo: Diehl Defence",
+     "credit_he": "תמונה: Diehl Defence",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRIS-T SLM air defense missile launch",
+     "context_reason": "The image shows the exact military system (IRIS-T SLM) discussed in the article during a live-fire test.",
+     "dimensions": "1400x787",
+     "local_src": "img/2026-12-05-0400/A2.jpg"
+    },
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Indian-Corvette-696x392.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Artist impression of the Indian Navy's Next-Generation Corvette.",
+     "caption_he": "הדמיית קורבטת הדור הבא של הצי ההודי.",
+     "credit_en": "Photo: L&T",
+     "credit_he": "תמונה: L&T",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Naval corvette at sea",
+     "context_reason": "The image depicts a naval corvette, which is the subject of the article, providing relevant visual context for the story.",
+     "dimensions": "696x392",
+     "local_src": "img/2026-12-05-0400/D1.jpg"
+    },
+    "B1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/EDGE-Group-and-Tokai-Tokyo-Financial-Holdings-Agree-to-Explore-Advanced-Technology-Cooperation-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Representatives from EDGE Group and Tokai Tokyo during the signing ceremony.",
+     "caption_he": "נציגי קבוצת EDGE ו-Tokai Tokyo במהלך טקס החתימה.",
+     "credit_en": "Photo: EDGE Group",
+     "credit_he": "תמונה: EDGE Group",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Representatives from EDGE Group and Tokai Tokyo Financial Holdings shaking hands at a signing ceremony",
+     "context_reason": "The image shows the official signing ceremony between the two companies mentioned in the headline, which is highly relevant to the story.",
+     "dimensions": "1600x1028",
+     "local_src": "img/2026-12-05-0400/B1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Marschflugkoerper-Barracuda-500_Bild_PGZ.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The Barracuda-500 autonomous cruise missile.",
+     "caption_he": "טיל השיוט האוטונומי Barracuda-500.",
+     "credit_en": "Photo: Anduril Industries",
+     "credit_he": "תמונה: Anduril Industries",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Barracuda-500 cruise missile model on display",
+     "context_reason": "The image shows a physical model of the Barracuda-500 cruise missile, which is the direct subject of the news article.",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-05-0400/C2.jpg"
+    }
+   }
+  },
   "2026-12-05-0200": {
    "date": "2026-12-05",
    "slot": "0200",
@@ -18728,10 +18927,11 @@
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Rotorfocus",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-0800",
-      "2026-12-04-1400"
+      "2026-12-04-1400",
+      "2026-12-05-0400"
      ],
      "_all_countries": [
       "de"
@@ -18757,6 +18957,14 @@
        },
        "t": "Hartpunkt",
        "edition": "2026-12-04-1400"
+      },
+      {
+       "h": {
+        "en": "Germany to Supply Additional IRIS-T SLM Missiles to Ukraine Immediately",
+        "he": "גרמניה תספק מיידית טילי IRIS-T SLM נוספים לאוקראינה"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-05-0400"
       }
      ]
     },
@@ -23490,7 +23698,7 @@
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "UNCONFIRMED"
      ],
@@ -23512,7 +23720,9 @@
      },
      "figs": {
       "en": "Source: Breaking Defense · Reported 2026-12-03",
-      "he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-03",
+      "seller": "USA",
+      "item": "Strategic Deterrence"
      },
      "why": {
       "en": "Tracked defense technology update verified directly from trade press RSS feed.",
@@ -23526,6 +23736,10 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference/"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/"
       }
      ],
      "note": {
@@ -23551,6 +23765,28 @@
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Source: Breaking Defense · Reported 2026-12-03",
        "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0400"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Make sure you are prepped ahead of this weekend's Reagan National Defense Forum.",
+      "President Trump used a speech at the Reagan National Defense Forum to emphasize U.S. military dominance and issue a direct warning to Tehran.",
+      "During his address at the Reagan National Defense Forum, President Trump defended his administration's foreign policy, specifically mentioning Iran. He stated, 'We can finish them off anytime we want, but we’re waiting for them. We’re trying to be nice.' The s"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Trump Defends Foreign Policy Record, Issues Warning to Iran at Reagan Forum",
+        "he": "טראמפ מגן על מדיניות החוץ שלו ומזהיר את איראן בפורום רייגן"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-05-0400"
       }
      ]
     },
@@ -26158,12 +26394,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-03-1300",
       "2026-12-03",
       "2026-12-04-0200",
-      "2026-12-04-1200"
+      "2026-12-04-1200",
+      "2026-12-05-0400"
      ],
      "_all_countries": [
       "pl",
@@ -28070,11 +28307,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-1400",
       "2026-12-03-2200",
-      "2026-12-04-0900"
+      "2026-12-04-0900",
+      "2026-12-05-0400"
      ],
      "_all_countries": [
       "ae"
@@ -28108,6 +28346,14 @@
        },
        "t": "Asian Military Review",
        "edition": "2026-12-04-0900"
+      },
+      {
+       "h": {
+        "en": "EDGE Group and Tokai Tokyo to Explore Advanced Tech Cooperation",
+        "he": "קבוצת EDGE ו-Tokai Tokyo יבחנו שיתוף פעולה בטכנולוגיות מתקדמות"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-05-0400"
       }
      ]
     },
@@ -33587,7 +33833,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 16,
+     "merged_count": 17,
      "merged_from": [
       "2026-12-02-1300",
       "2026-12-02-1700",
@@ -33603,7 +33849,8 @@
       "2026-12-03-2300",
       "2026-12-04-0100",
       "2026-12-04-0500",
-      "2026-12-04-1300"
+      "2026-12-04-1300",
+      "2026-12-05-0400"
      ],
      "_all_countries": [
       "br",
