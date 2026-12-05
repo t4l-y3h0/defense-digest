@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1400",
+ "updated_at": "2026-12-05-1500",
  "dates": [
+  "2026-12-05-1500",
   "2026-12-05-1400",
   "2026-12-05-1300",
   "2026-12-05-1200",
@@ -4859,6 +4860,694 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-1500": {
+   "date": "2026-12-05",
+   "slot": "1500",
+   "wstart": "2026-12-05T12:03:00Z",
+   "wend": "2026-12-05T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Rheinmetall and Lockheed Martin announce the first ATACMS production line outside the U.S. will be established in Germany.",
+      "X-Bow Systems successfully tests the 'Buckler' C-UAS interceptor, targeting a sub-USD 100,000 price point for mass attrition warfare.",
+      "Anduril partners with Ursa Major to scale solid rocket motor production, addressing critical supply chain bottlenecks for missile systems.",
+      "Baykar completes the first live-fire test of the K2 Kamikaze UAV, integrating the new AZAK E6 munition."
+     ],
+     "he": [
+      "ריינמטאל ולוקהיד מרטין הודיעו כי קו הייצור הראשון של טילי ATACMS מחוץ לארה״ב יוקם בגרמניה.",
+      "חברת X-Bow Systems השלימה בהצלחה ניסויים במיירט הכטב״מים Buckler, המכוון למחיר יעד של פחות מ-100 אלף דולר עבור לוחמת התשה המונית.",
+      "אנדוריל חוברת ל-Ursa Major להרחבת ייצור מנועים רקטיים בדלק מוצק, במטרה לפתור צווארי בקבוק קריטיים בשרשרת האספקה של מערכות טילים.",
+      "חברת Baykar השלימה ניסוי ראשון באש חיה בכטב״ם המתאבד K2, ששולב בו החימוש החדש AZAK E6."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Missile Production",
+     "typeHe": "ייצור טילים",
+     "h": {
+      "en": "Rheinmetall to Establish First International ATACMS Production Line in Germany",
+      "he": "ריינמטאל תקים בגרמניה את קו הייצור הבינלאומי הראשון לטילי ATACMS"
+     },
+     "s": {
+      "en": "Lockheed Martin and Rheinmetall are advancing plans to manufacture ATACMS ballistic missiles in Europe to meet surging NATO demand. This marks the first time the U.S.-designed long-range strike system will be produced outside the United States.",
+      "he": "לוקהיד מרטין וריינמטאל מקדמות תוכניות לייצור הטילים הבליסטיים ATACMS באירופה כדי לענות על הביקוש הגובר בנאט״ו. זו הפעם הראשונה שמערכת התקיפה ארוכת הטווח מתוצרת ארה״ב תיוצר מחוץ לגבולותיה."
+     },
+     "what": {
+      "en": "Lockheed Martin's European division confirmed that progress is underway for a production facility in Germany. The initiative aims to decentralize the supply chain for the Army Tactical Missile System (ATACMS), which has seen extensive use in Ukraine and increased orders from European allies. Production is expected to begin as early as 2027.",
+      "he": "החטיבה האירופית של לוקהיד מרטין אישרה כי חלה התקדמות בהקמת מתקן ייצור בגרמניה. היוזמה נועדה לבזר את שרשרת האספקה של מערכת ה-ATACMS, שנעשה בה שימוש נרחב באוקראינה והיא רושמת גידול בהזמנות מצד בעלות ברית באירופה. הייצור צפוי להתחיל כבר ב-2027."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Rheinmetall",
+      "buyer": "NATO Allies",
+      "item": "ATACMS Production Line",
+      "val": "TBD",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Lockheed Martin / Rheinmetall · buyer: NATO Allies · item: ATACMS Production Line · val: TBD · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Lockheed Martin / Rheinmetall · רוכש/מפעיל: NATO Allies · מערכת/פרויקט: ATACMS Production Line · היקף: TBD · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "This shift represents a major evolution in transatlantic defense industrial cooperation, moving from direct sales to sovereign manufacturing in Europe to ensure rapid replenishment of long-range precision fires.",
+      "he": "מהלך זה מסמן התפתחות משמעותית בשיתוף הפעולה התעשייתי-ביטחוני הטרנס-אטלנטי, במעבר ממכירות ישירות לייצור ריבוני באירופה במטרה להבטיח חידוש מלאים מהיר של אמצעי אש מדויקת לטווח ארוך."
+     },
+     "israel": {
+      "en": "Israel operates similar long-range precision strike capabilities (e.g., LORA); the expansion of global ATACMS production may influence regional missile proliferation and export competition.",
+      "he": "ישראל מפעילה יכולות תקיפה מדויקת מקבילות לטווח ארוך (כגון טילי LORA); הרחבת הייצור הגלובלי של ה-ATACMS עשויה להשפיע על תפוצת הטילים באזור ועל התחרות בשוקי הייצוא."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/"
+      }
+     ],
+     "geo": {
+      "lat": 51.1657,
+      "lng": 10.4515,
+      "label_en": "Germany",
+      "label_he": "גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "ATACMS",
+       "name_he": "אטאקמס",
+       "manufacturer": "Lockheed Martin / Rheinmetall",
+       "country": "USA / Germany",
+       "category_en": "Tactical Ballistic Missile",
+       "category_he": "טיל בליסטי טקטי",
+       "specs_en": "Range: up to 300 km; GPS-aided inertial navigation; submunition or unitary warhead options.",
+       "specs_he": "טווח: עד 300 ק״מ; ניווט אינרציאלי מונחה GPS; אפשרויות לראש קרב אחוד או חימוש מצרר."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3881.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Blog",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Blog",
+     "photo_caption_en": "ATACMS missile launch during a training exercise.",
+     "photo_caption_he": "שיגור טיל ATACMS במהלך תרגיל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "X-Bow's Sub-USD 100K 'Buckler' Drone Killer Completes Three Successful Test Flights",
+      "he": "מיירט הכטב״מים Buckler מתוצרת X-Bow, שעלותו פחות מ-100 אלף דולר, השלים שלושה ניסויי טיסה מוצלחים"
+     },
+     "s": {
+      "en": "X-Bow Systems has concluded its second flight campaign for the Buckler interceptor, a low-cost solution designed to down Shahed-type drones and cruise missiles. The system aims to provide a favorable cost-exchange ratio against massed aerial threats.",
+      "he": "חברת X-Bow Systems השלימה את סדרת ניסויי הטיסה השנייה במיירט ה-Buckler, פתרון בעלות נמוכה המיועד ליירוט כטב״מים ממשפחת שאהד וטילי שיוט. המערכת נועדה לספק יחס עלות-יירוט משתלם מול איומים אוויריים המוניים."
+     },
+     "what": {
+      "en": "The company announced that Flight Campaign 2 ended with three successful flights, providing critical performance data. The Buckler is specifically engineered to be produced at scale for under USD 100,000 per unit, addressing the Pentagon's need for affordable interceptors to counter cheap, persistent drone swarms.",
+      "he": "החברה הודיעה כי סדרת ניסויי הטיסה השנייה הסתיימה בשלוש טיסות מוצלחות, שסיפקו נתוני ביצועים קריטיים. ה-Buckler תוכנן במיוחד לייצור סדרתי המוני בעלות של פחות מ-100,000 דולר ליחידה, כמענה לצורך של הפנטגון במיירטים ברי-השגה מול נחילי כטב״מים זולים ובלתי פוסקים."
+     },
+     "figs": {
+      "seller": "X-Bow Systems",
+      "buyer": "US DoD (Potential)",
+      "item": "Buckler Interceptor",
+      "val": "USD 100,000 per unit",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: X-Bow Systems · buyer: US DoD (Potential) · item: Buckler Interceptor · val: USD 100,000 per unit · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: X-Bow Systems · רוכש/מפעיל: US DoD (Potential) · מערכת/פרויקט: Buckler Interceptor · היקף: USD 100,000 per unit · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Current air defense interceptors often cost millions, making them unsustainable against USD 20,000 drones. Buckler represents a shift toward 'attrition-tolerant' air defense architectures.",
+      "he": "מיירטי הגנה אווירית קיימים עולים לעיתים מיליוני דולרים, עובדה שהופכת את השימוש בהם לבלתי כדאי מול כטב״מים בעלות של 20,000 דולר בלבד. ה-Buckler מייצג מעבר לארכיטקטורת הגנה אווירית 'עמידה בפני התשה'."
+     },
+     "israel": {
+      "en": "Israel faces similar economic challenges in intercepting low-cost UAVs; low-cost kinetic interceptors like Buckler complement multi-layered systems like Iron Dome and Iron Beam.",
+      "he": "ישראל מתמודדת עם אתגרים כלכליים דומים ביירוט כטב״מים זולים; מיירטים קינטיים בעלות נמוכה כמו ה-Buckler נועדו להשלים מערכי הגנה אווירית רב-שכבתית דוגמת 'כיפת ברזל' ו'מגן אור'."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/"
+      }
+     ],
+     "geo": {
+      "lat": 35.0844,
+      "lng": -106.6504,
+      "label_en": "Albuquerque, New Mexico, USA",
+      "label_he": "אלבקרקי, ניו מקסיקו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Buckler",
+       "name_he": "באקלר",
+       "manufacturer": "X-Bow Systems",
+       "country": "USA",
+       "category_en": "Low-Cost C-UAS Interceptor",
+       "category_he": "מיירט כטב״ם בעלות נמוכה",
+       "specs_en": "Unit cost < USD 100k; designed for Shahed-class UAVs and cruise missiles.",
+       "specs_he": "עלות יחידה פחות מ-100 אלף דולר; מיועד לכטב״מים מסוג שאהד וטילי שיוט."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3883.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: X-Bow Systems via Defence Blog",
+     "photo_credit_he": "תמונה: X-Bow Systems דרך Defence Blog",
+     "photo_caption_en": "The Buckler interceptor during its recent flight test campaign.",
+     "photo_caption_he": "מיירט ה-Buckler במהלך סדרת ניסויי הטיסה האחרונה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "Baykar Conducts First Live-Fire Test of K2 Kamikaze UAV with AZAK E6 Munition",
+      "he": "חברת Baykar ביצעה ניסוי ראשון באש חיה בכטב״ם המתאבד K2 עם חימוש AZAK E6"
+     },
+     "s": {
+      "en": "Turkish defense giant Baykar has successfully completed the first live-fire test of its K2 Kamikaze UAV. The test involved the integration and precision strike of the AZAK E6 munition, developed in collaboration with MKE.",
+      "he": "ענקית הביטחון הטורקית Baykar השלימה בהצלחה ניסוי ראשון באש חיה בכטב״ם המתאבד K2 מתוצרתה. הניסוי כלל אינטגרציה ותקיפה מדויקת באמצעות חימוש ה-AZAK E6, שפותח בשיתוף פעולה עם חברת MKE."
+     },
+     "what": {
+      "en": "The K2 Kamikaze UAV, a new addition to Baykar's tactical portfolio, achieved a 'bullseye' strike during the test. The AZAK E6 is a specialized munition designed for high-precision engagement of tactical targets, enhancing the lethality of Turkey's loitering munition fleet.",
+      "he": "הכטב״ם המתאבד K2, תוספת חדשה לסל המוצרים הטקטי של Baykar, רשם פגיעה מדויקת במרכז המטרה במהלך הניסוי. ה-AZAK E6 הוא חימוש ייעודי לפגיעה מדויקת במטרות טקטיות, המעלה את קטלניות מערך החימוש המשוטט של טורקיה."
+     },
+     "figs": {
+      "seller": "Baykar / MKE",
+      "buyer": "Turkish Armed Forces",
+      "item": "K2 Kamikaze UAV / AZAK E6",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Baykar / MKE · buyer: Turkish Armed Forces · item: K2 Kamikaze UAV / AZAK E6 · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Baykar / MKE · רוכש/מפעיל: Turkish Armed Forces · מערכת/פרויקט: K2 Kamikaze UAV / AZAK E6 · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The K2 represents Turkey's continued push into the loitering munition market, leveraging combat lessons from recent regional conflicts to create highly integrated, low-cost strike platforms.",
+      "he": "ה-K2 ממחיש את המשך מאמציה של טורקיה להעמיק את אחיזתה בשוק החימוש המשוטט, תוך הטמעת לקחי לחימה מעימותים אזוריים אחרונים לפיתוח פלטפורמות תקיפה זולות ובעלות אינטגרציה גבוהה."
+     },
+     "israel": {
+      "en": "Israel is a global leader in loitering munitions (e.g., Harop, Hero); the K2 is a direct competitor in the international export market for tactical kamikaze drones.",
+      "he": "ישראל היא מובילה עולמית בתחום החימוש המשוטט (דוגמת ה-Harop וה-Hero); ה-K2 מהווה מתחרה ישיר בשוק הייצוא הבינלאומי לכטב״מים מתאבדים טקטיים."
+     },
+     "src": [
+      {
+       "t": "BaykarTech",
+       "u": "https://x.com/BaykarTech/status/2129184991091343672"
+      }
+     ],
+     "geo": {
+      "lat": 41.0151,
+      "lng": 28.9795,
+      "label_en": "Istanbul, Turkey",
+      "label_he": "איסטנבול, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "K2 Kamikaze UAV",
+       "name_he": "כטב״ם מתאבד K2",
+       "manufacturer": "Baykar",
+       "country": "Turkey",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Integrated with AZAK E6 munition; tactical range; precision guidance.",
+       "specs_he": "משולב עם חימוש AZAK E6; טווח טקטי; הנחיה מדויקת."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "BaykarTech",
+     "photo_credit_en": "Photo: Baykar via X",
+     "photo_credit_he": "תמונה: Baykar דרך X",
+     "photo_caption_en": "The K2 Kamikaze UAV during its first live-fire test.",
+     "photo_caption_he": "הכטב״ם המתאבד K2 במהלך הניסוי הראשון באש חיה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ES",
+     "countryHe": "ספרד",
+     "type": "Micro-Missile",
+     "typeHe": "מיקרו-טיל",
+     "h": {
+      "en": "Spanish Firm AERTEC Unveils FOX Laser-Guided Micro-Missile for Small Drones",
+      "he": "חברת AERTEC הספרדית חשפה את FOX – מיקרו-טיל מונחה לייזר לכטב״מים קטנים"
+     },
+     "s": {
+      "en": "AERTEC has developed the FOX, a 3 kg laser-guided micro-missile designed for integration onto small tactical UAS. The system allows lightweight drones to engage targets with precision at ranges up to 4 km.",
+      "he": "חברת AERTEC פיתחה את ה-FOX, מיקרו-טיל מונחה לייזר במשקל 3 ק״ג המיועד לשילוב בכטב״מים טקטיים קטנים. המערכת מאפשרת לכטב״מים קלי-משקל לפגוע במטרות בדיוק גבוה בטווחים של עד 4 ק״מ."
+     },
+     "what": {
+      "en": "The FOX missile is 900 mm long and weighs approximately 3 kg, making it light enough to be carried by Class I drones. It features a semi-active laser seeker and is intended for use against soft-skinned vehicles and personnel, providing a standoff capability previously reserved for much larger platforms.",
+      "he": "טיל ה-FOX, באורך 900 מ״מ ובמשקל של כ-3 ק״ג בלבד, קל דיו לנשיאה על גבי כטב״מים מקטגוריה 1 (Class I). הטיל מצויד בראש ביות לייזר חצי-אקטיבי ומיועד לפגיעה ברכב רך (לא ממוגן) ובכוחות אויב חשופים, ובכך מעניק יכולת תקיפה מנגד שהייתה שמורה בעבר לפלטפורמות גדולות בהרבה."
+     },
+     "figs": {
+      "seller": "AERTEC",
+      "buyer": "Spanish MoD (Testing)",
+      "item": "FOX Micro-Missile",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: AERTEC · buyer: Spanish MoD (Testing) · item: FOX Micro-Missile · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: AERTEC · רוכש/מפעיל: Spanish MoD (Testing) · מערכת/פרויקט: FOX Micro-Missile · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The FOX addresses the gap between unguided drone-dropped munitions and heavy anti-tank missiles, offering a precision-strike option for the rapidly growing small-UAS market.",
+      "he": "ה-FOX מגשר על הפער שבין חימוש מוטל בלתי-מונחה מכטב״מים לבין טילי נ״ט כבדים, ומציע מענה לתקיפה מדויקת עבור שוק הכטב״מים הקטנים הצומח במהירות."
+     },
+     "israel": {
+      "en": "Israeli companies like Elbit and Rafael produce similar micro-munitions (e.g., SkyStriker, Spike-SR); FOX represents a new European competitor in this niche.",
+      "he": "חברות ישראליות כמו אלביט מערכות ורפאל מייצרות חימושי מיקרו דומים (כגון SkyStriker ו-Spike-SR); ה-FOX מייצג מתחרה אירופי חדש בנישה זו."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/spanish-firm-develops-laser-guided-micro-missile-for-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 37.3891,
+      "lng": -5.9845,
+      "label_en": "Seville, Spain",
+      "label_he": "סביליה, ספרד"
+     },
+     "systems": [
+      {
+       "name_en": "FOX Micro-Missile",
+       "name_he": "מיקרו-טיל FOX",
+       "manufacturer": "AERTEC",
+       "country": "Spain",
+       "category_en": "Laser-Guided Micro-Missile",
+       "category_he": "מיקרו-טיל מונחה לייזר",
+       "specs_en": "Weight: 3 kg; Length: 900 mm; Range: 4 km; Guidance: Semi-active laser.",
+       "specs_he": "משקל: 3 ק״ג; אורך: 900 מ״מ; טווח: 4 ק״מ; הנחיה: לייזר חצי-אקטיבי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3878.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: AERTEC via Defence Blog",
+     "photo_credit_he": "תמונה: AERTEC דרך Defence Blog",
+     "photo_caption_en": "The FOX micro-missile displayed with its launch tube.",
+     "photo_caption_he": "מיקרו-טיל ה-FOX מוצג לצד זביל השיגור שלו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מטילים",
+     "h": {
+      "en": "US Army Awards Lockheed Martin USD 10.4M for PAC-3 MSE Block V Seeker Testing",
+      "he": "צבא ארה״ב העניק ללוקהיד מרטין חוזה בסך 10.4 מיליון דולר לניסויי ראש הביות של PAC-3 MSE Block V"
+     },
+     "s": {
+      "en": "Lockheed Martin has received a sole-source order to support flight testing for the PAC-3 MSE's Block V seeker. This upgrade is critical for maintaining the interceptor's effectiveness against evolving hypersonic and stealthy threats.",
+      "he": "לוקהיד מרטין קיבלה הזמנה כספק יחיד לתמיכה בניסויי טיסה עבור ראש הביות של PAC-3 MSE Block V. שדרוג זה קריטי לשימור יעילותו של טיל היירוט מול איומים היפר-קוליים וחמקניים מתפתחים."
+     },
+     "what": {
+      "en": "The USD 10.4 million contract focuses on the integration and validation of the Block V seeker during upcoming flight tests. The Block V seeker is designed to improve target discrimination and tracking in complex electronic warfare environments.",
+      "he": "החוזה, בהיקף של 10.4 מיליון דולר, מתמקד בשילוב ובתיקוף של ראש הביות מדגם Block V במהלך ניסויי טיסה קרובים. ראש הביות Block V תוכנן לשפר את הפליית המטרות והמעקב אחריהן בסביבות לוחמה אלקטרונית (ל״א) מורכבות."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "US Army",
+      "item": "PAC-3 MSE Block V Seeker Testing",
+      "val": "USD 10.4M",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Lockheed Martin · buyer: US Army · item: PAC-3 MSE Block V Seeker Testing · val: USD 10.4M · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: US Army · מערכת/פרויקט: PAC-3 MSE Block V Seeker Testing · היקף: USD 10.4M · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The PAC-3 MSE is the premier terminal-phase interceptor for the U.S. and its allies; the Block V seeker ensures it remains viable against next-generation cruise and ballistic missiles.",
+      "he": "ה-PAC-3 MSE הוא מיירט השלב הסופי (טרמינלי) המוביל של ארה״ב ובעלות בריתה; ראש הביות Block V מבטיח שיישאר מבצעי ואפקטיבי מול טילי שיוט וטילים בליסטיים מהדור הבא."
+     },
+     "israel": {
+      "en": "Israel integrates Patriot systems within its multi-layered defense; advancements in PAC-3 technology often inform the development of domestic systems like David's Sling.",
+      "he": "ישראל משלבת מערכות פטריוט במערך ההגנה האווירית הרב-שכבתי שלה; התפתחויות בטכנולוגיית ה-PAC-3 מזינות לעיתים קרובות את פיתוחן של מערכות ישראליות מקבילות, דוגמת 'קלע דוד'."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129188761657282967"
+      }
+     ],
+     "geo": {
+      "lat": 32.7767,
+      "lng": -96.797,
+      "label_en": "Dallas, Texas, USA",
+      "label_he": "דאלאס, טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "PAC-3 MSE Block V",
+       "name_he": "פאק-3 MSE בלוק 5",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile Interceptor",
+       "category_he": "מיירט טילים קרקע-אוויר",
+       "specs_en": "Upgraded seeker for enhanced target discrimination; hit-to-kill technology.",
+       "specs_he": "ראש ביות משודרג להבחנה משופרת במטרות; טכנולוגיית פגיעה ישירה (Hit-to-Kill)."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYsPLQSXgAAEfWT.jpg?name=orig",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "PAC-3 MSE interceptor launch.",
+     "photo_caption_he": "שיגור מיירט PAC-3 MSE.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Anti-Submarine Warfare",
+     "typeHe": "לוחמה נגד צוללות",
+     "h": {
+      "en": "UK and Norway Deepen Industrial Ties to Counter Russian Submarines in High North",
+      "he": "בריטניה ונורווגיה מהדקות את הקשרים התעשייתיים כדי להתמודד עם צוללות רוסיות בצפון הרחוק"
+     },
+     "s": {
+      "en": "Britain and Norway have signed a new defense industrial agreement focused on enhancing anti-submarine warfare (ASW) capabilities. The partnership covers warships, helicopters, and autonomous underwater systems to monitor Russian naval activity.",
+      "he": "בריטניה ונורווגיה חתמו על הסכם תעשייתי-ביטחוני חדש, המתמקד בחיזוק יכולות הלוחמה נגד צוללות (נצ״ל / ASW). השותפות מקיפה ספינות קרב, מסוקים ומערכות תת-ימיות אוטונומיות למעקב אחר פעילות הצי הרוסי."
+     },
+     "what": {
+      "en": "The agreement aims to integrate the defense industries of both nations more tightly, specifically for operations in the High North. Key areas of cooperation include the development of next-generation sonar systems, drone-based ASW sensors, and joint procurement of maritime patrol assets.",
+      "he": "ההסכם נועד להדק את השילוב בין התעשיות הביטחוניות של שתי המדינות, במיוחד עבור פעילות מבצעית בצפון הרחוק. תחומי שיתוף הפעולה המרכזיים כוללים פיתוח מערכות סונאר מהדור הבא, חיישני נצ״ל מבוססי כטב״ם ורכש משותף של פלטפורמות סיור ימי."
+     },
+     "figs": {
+      "seller": "UK/Norway Defense Industry",
+      "buyer": "Royal Navy / Norwegian Navy",
+      "item": "ASW Cooperation Agreement",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: UK/Norway Defense Industry · buyer: Royal Navy / Norwegian Navy · item: ASW Cooperation Agreement · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: UK/Norway Defense Industry · רוכש/מפעיל: Royal Navy / Norwegian Navy · מערכת/פרויקט: ASW Cooperation Agreement · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Increased Russian submarine activity in the North Atlantic has made ASW a top priority for NATO's northern flank. This industrial alignment ensures interoperability and shared technological development.",
+      "he": "התגברות פעילות הצוללות הרוסיות בצפון האוקיינוס האטלנטי הפכה את הלוחמה נגד צוללות (נצ״ל) לעדיפות עליונה עבור האגף הצפוני של נאט״ו. שיתוף פעולה תעשייתי זה מבטיח תאימות מבצעית ופיתוח טכנולוגי משותף."
+     },
+     "israel": {
+      "en": "Israel's expertise in naval sensors and autonomous underwater vehicles (AUVs) is highly relevant to European ASW requirements; Israeli firms often partner with European primes on such projects.",
+      "he": "המומחיות הישראלית בחיישנים ימיים ובכלי שיט תת-ימיים אוטונומיים (AUV) רלוונטית ביותר לדרישות הנצ״ל של אירופה; חברות ישראליות חוברות לעיתים קרובות לקבלניות ראשיות (Primes) באירופה בפרויקטים מסוג זה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/britain-and-norway-deepen-defence-and-industrial-ties-to-counter-russian-submarines-in-the-high-north/"
+      }
+     ],
+     "geo": {
+      "lat": 60.472,
+      "lng": 8.4689,
+      "label_en": "Norway",
+      "label_he": "נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "Autonomous Underwater Systems",
+       "name_he": "מערכות תת-ימיות אוטונומיות",
+       "manufacturer": "Joint UK-Norway Development",
+       "country": "UK / Norway",
+       "category_en": "Naval Autonomous Systems",
+       "category_he": "מערכות ימיות אוטונומיות",
+       "specs_en": "Designed for long-endurance ASW monitoring in Arctic conditions.",
+       "specs_he": "מיועדות לניטור ASW לזמן ממושך בתנאים ארקטיים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-and-Norway-deepen-defence-and-industrial-ties-to-counter-Russian-submarines-in-the-High-North-05.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: UK MoD via Defence Industry Europe",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
+     "photo_caption_en": "UK and Norwegian naval assets during a joint exercise.",
+     "photo_caption_he": "כוחות ימיים של בריטניה ונורווגיה במהלך תרגיל משותף.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Drone Strike",
+     "typeHe": "תקיפת כטב״ם",
+     "h": {
+      "en": "Russian Drone Strike Hits Civilians Near Christmas Tree in Zaporizhzhia",
+      "he": "תקיפת כטב״ם רוסית פגעה באזרחים בסמוך לעץ חג המולד בזפוריז׳יה"
+     },
+     "s": {
+      "en": "A Russian drone targeted a central square in Zaporizhzhia, injuring five people, including a two-year-old girl and an infant, as they gathered near a holiday display.",
+      "he": "כטב״ם רוסי תקף כיכר מרכזית בזפוריז׳יה ופצע חמישה בני אדם, בהם פעוטה בת שנתיים ותינוק, שהתקהלו ליד מיצג חג."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russian-drone-deliberately-targets-people-by-christmas-tree/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3880.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 50.3613,
+      "lng": 30.5327,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-1500__a3",
+       "name_en": "Drone Strike",
+       "name_he": "תקיפת כטב״ם",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 2 briefly noted.",
+     "Country focus: Germany (C1), UAE (D2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה (C1), איחוד האמירויות (D2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Timeline for first German-produced ATACMS deliveries in 2027.",
+     "Potential U.S. Army procurement of X-Bow Buckler for Replicator initiative.",
+     "Further integration of AZAK E6 munitions across Baykar's UAV fleet.",
+     "Investigation into the nature of the maritime incident off Fujairah."
+    ],
+    "he": [
+     "לוח זמנים למשלוחי ATACMS ראשונים מייצור גרמני ב-2027.",
+     "רכש פוטנציאלי של ה-Buckler על ידי צבא ארה״ב עבור יוזמת Replicator.",
+     "שילוב נוסף של חימושי AZAK E6 בצי הכטב״מים של Baykar.",
+     "חקירת מהות התקרית הימית מול חופי פוג׳יירה."
+    ]
+   },
+   "edition_key": "2026-12-05-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3881.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "ATACMS missile launch during a training exercise.",
+     "caption_he": "שיגור טיל ATACMS במהלך תרגיל.",
+     "credit_en": "Photo: Lockheed Martin via Defence Blog",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "ATACMS ballistic missiles on display",
+     "context_reason": "The image shows the actual ATACMS missile system, which is the primary subject of the news story.",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-05-1500/C1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3883.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The Buckler interceptor during its recent flight test campaign.",
+     "caption_he": "מיירט ה-Buckler במהלך סדרת ניסויי הטיסה האחרונה.",
+     "credit_en": "Photo: X-Bow Systems via Defence Blog",
+     "credit_he": "תמונה: X-Bow Systems דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "X-Bow Buckler interceptor missile launching from a ground-based test stand",
+     "context_reason": "The image depicts the specific defense system mentioned in the article during a test flight, which directly supports the story context.",
+     "dimensions": "1400x952",
+     "local_src": "img/2026-12-05-1500/A1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3882.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Ursa Major's rocket motor testing facility.",
+     "caption_he": "מתקן הניסויים למנועי רקטה של חברת Ursa Major.",
+     "credit_en": "Photo: Ursa Major via Defence Blog",
+     "credit_he": "תמונה: Ursa Major דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Solid rocket motor static fire test",
+     "context_reason": "The image shows a solid rocket motor undergoing a static fire test, which is directly relevant to the article's focus on the development and manufacturing of SRMs.",
+     "dimensions": "1400x1009",
+     "local_src": "img/2026-12-05-1500/C2.jpg"
+    },
+    "C3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3878.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The FOX micro-missile displayed with its launch tube.",
+     "caption_he": "מיקרו-טיל ה-FOX מוצג לצד זביל השיגור שלו.",
+     "credit_en": "Photo: AERTEC via Defence Blog",
+     "credit_he": "תמונה: AERTEC דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "AERTEC FOX laser-guided micro-missile",
+     "context_reason": "The image clearly shows the specific missile system (labeled FOXF1) described in the article headline and summary.",
+     "dimensions": "1400x822",
+     "local_src": "img/2026-12-05-1500/C3.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HYsPLQSXgAAEfWT.jpg?name=orig",
+     "outlet": "NatSecLedger",
+     "caption_en": "PAC-3 MSE interceptor launch.",
+     "caption_he": "שיגור מיירט PAC-3 MSE.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "PAC-3 MSE interceptor missiles in a production or testing facility",
+     "context_reason": "The image shows PAC-3 MSE interceptors in a Lockheed Martin facility, which directly corresponds to the subject of the article regarding seeker testing for this specific missile system.",
+     "dimensions": "1555x875",
+     "local_src": "img/2026-12-05-1500/A2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-and-Norway-deepen-defence-and-industrial-ties-to-counter-Russian-submarines-in-the-High-North-05.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "UK and Norwegian naval assets during a joint exercise.",
+     "caption_he": "כוחות ימיים של בריטניה ונורווגיה במהלך תרגיל משותף.",
+     "credit_en": "Photo: UK MoD via Defence Industry Europe",
+     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Type 26 frigate",
+     "context_reason": "The image depicts a modern naval frigate, which is directly relevant to the story's focus on UK-Norway anti-submarine warfare and industrial cooperation on warships.",
+     "dimensions": "768x432",
+     "local_src": "img/2026-12-05-1500/D1.jpg"
+    },
+    "A3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3880.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Russian drone deliberately targets people by Christmas tree",
+     "caption_he": "תקיפת כטב״ם רוסית פגעה באזרחים בסמוך לעץ חג המולד בזפוריז׳יה",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "CCTV footage showing a drone strike impact in a public square",
+     "context_reason": "The image directly depicts the combat event described in the article, showing the moment of a drone strike in a civilian area.",
+     "dimensions": "1400x799",
+     "local_src": "img/2026-12-05-1500/A3.jpg"
+    }
+   }
+  },
   "2026-12-05-1400": {
    "date": "2026-12-05",
    "slot": "1400",
@@ -15670,6 +16359,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Sentdefender",
        "u": "https://x.com/sentdefender/status/2129180074947572156"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129197681167814732"
       }
      ],
      "geo": {
@@ -15699,9 +16392,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-05-1400"
+      "2026-12-05-1400",
+      "2026-12-05-1500"
      ],
      "_all_countries": [
       "ae"
@@ -15710,6 +16404,16 @@ window.DEFENSE_BRIEF_FEED = {
       "UKMTO issued a security advisory after an oil tanker reported an engine room fire resulting in crew injuries approximately 9 nautical miles east of Fujairah, UAE.",
       "Two tankers were reportedly struck by unknown projectiles near Fujairah and Dibba; no casualties reported.",
       "The United Kingdom Maritime Trade Operations (UKMTO) issued updates confirming that vessels were struck by unidentified projectiles off the east coast of the UAE. Incident 231-26 involved a projectile strike at approximately 1100 UTC, causing minor damage but "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UKMTO Reports Maritime Security Incident Near Fujairah, UAE",
+        "he": "ה-UKMTO מדווח על תקרית ביטחונית ימית סמוך לפוג׳יירה, איחוד האמירויות"
+       },
+       "t": "sentdefender",
+       "edition": "2026-12-05-1500"
+      }
      ]
     },
     {
@@ -26573,6 +27277,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
       },
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/anduril-hires-ursa-major-to-build-more-rocket-motors-for-missiles/"
+      },
+      {
        "t": "PR Newswire",
        "u": "https://www.prnewswire.com/news-releases/anduril-selects-ursa-major-as-second-source-supplier-for-solid-rocket-motors-302955969.html"
       }
@@ -26602,11 +27310,12 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
       }
      ],
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03",
       "2026-12-04-0700",
-      "2026-12-05-0500"
+      "2026-12-05-0500",
+      "2026-12-05-1500"
      ],
      "_all_countries": [
       "us"
@@ -26640,6 +27349,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Breaking Defense",
        "edition": "2026-12-05-0500"
+      },
+      {
+       "h": {
+        "en": "Anduril Contracts Ursa Major to Expand Solid Rocket Motor Production for Missiles",
+        "he": "אנדוריל חתמה על חוזה עם Ursa Major להרחבת ייצור מנועים רקטיים בדלק מוצק לטילים"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-05-1500"
       }
      ]
     },
