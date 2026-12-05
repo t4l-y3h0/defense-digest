@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-0400",
+ "updated_at": "2026-12-05-0500",
  "dates": [
+  "2026-12-05-0500",
   "2026-12-05-0400",
   "2026-12-05-0200",
   "2026-12-05-0100",
@@ -4852,6 +4853,341 @@
   }
  ],
  "digests": {
+  "2026-12-05-0500": {
+   "date": "2026-12-05",
+   "slot": "0500",
+   "wstart": "2026-12-05T02:03:00Z",
+   "wend": "2026-12-05T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Country Focus (Germany): Germany receives its fifth Boeing P-8A Poseidon maritime patrol aircraft, completing its initial batch order.",
+      "NATO announces an Eastern Flank Deterrence Initiative targeting initial operational capability for integrated counter-drone operations by 2027.",
+      "UK and Norway deepen High North maritime integration around a combined 13-ship Type 26 ASW frigate program and Leonardo AW101 helicopter operations."
+     ],
+     "he": [
+      "מיקוד מדינה (גרמניה): גרמניה קיבלה את מטוס הסיור הימי החמישי מדגם Boeing P-8A Poseidon, ובכך השלימה את מנת הרכש הראשונית שלה.",
+      "נאט״ו משיקה את יוזמת ההרתעה באגף המזרחי, במטרה להגיע לכשירות מבצעית ראשונית (IOC) במערכות הגנה נגד כטב״מים עד שנת 2027.",
+      "בריטניה ונורווגיה מעמיקות את השילוב הימי בצפון הרחוק סביב תוכנית משותפת ל-13 פריגטות נגד צוללות מסוג Type 26 והפעלת מסוקי Leonardo AW101."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Aerospace Industrial Manufacturing",
+     "typeHe": "ייצור תעשייתי תעופתי",
+     "h": {
+      "en": "Pratt & Whitney Opens USD 12.5M Aircraft Engine Component Facility in Kalisz, Poland",
+      "he": "פראט אנד וויטני חונכת מפעל לציפוי רכיבי מנועים בהשקעה של 12.5 מיליון דולר בקאליש, פולין."
+     },
+     "s": {
+      "en": "Pratt & Whitney has officially opened a USD 12.5 million high-tech component plating facility in Kalisz, Poland. The expansion builds internal capacity for critical engine components powering commercial and military aerospace fleets.",
+      "he": "חברת פראט אנד וויטני חנכה רשמית מפעל מתקדם לציפוי רכיבים בהשקעה של 12.5 מיליון דולר בעיר קאליש, פולין. ההתרחבות נועדה להגדיל את כושר הייצור הפנימי של רכיבי מנוע קריטיים עבור ציי מטוסים צבאיים ואזרחיים."
+     },
+     "what": {
+      "en": "The new 3,000-square-meter facility automates chemical plating and thermal barrier processes for military turbine parts. This investment enhances NATO supply chain resilience for aircraft powered by Pratt & Whitney engines across Central and Eastern Europe.",
+      "he": "המפעל החדש, המשתרע על פני 3,000 מ״ר, ממכן תהליכי ציפוי כימי ומחסומי חום עבור רכיבי טורבינה צבאיים. ההשקעה מחזקת את חוסן שרשרת האספקה של נאט״ו עבור מטוסים המונעים במנועי פראט אנד וויטני ברחבי מרכז ומזרח אירופה."
+     },
+     "figs": {
+      "seller": "Pratt & Whitney / RTX",
+      "buyer": "Pratt & Whitney Kalisz Plant",
+      "item": "Aerospace Engine Plating Facility",
+      "val": "USD 12.5M",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Pratt & Whitney / RTX · buyer: Pratt & Whitney Kalisz Plant · item: Aerospace Engine Plating Facility · val: USD 12.5M · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Pratt & Whitney / RTX · רוכש/מפעיל: Pratt & Whitney Kalisz Plant · מערכת/פרויקט: Aerospace Engine Plating Facility · היקף: USD 12.5M · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Shortens maintenance lead times for allied F-35 and F-16 propulsion units by performing specialized electroplating processes within Eastern European NATO territory.",
+      "he": "מקצר את זמני התחזוקה של מנועי מטוסי F-35 ו-F-16 של צבאות הברית באמצעות ביצוע תהליכי ציפוי אלקטרוליטי מתקדמים בתוך שטח נאט״ו באירופה."
+     },
+     "israel": {
+      "en": "Israeli Air Force F-35I Adir and F-16I Sufa fleets rely on Pratt & Whitney engines (F135 and F100), benefitting from globally expanded MRO component supply chains.",
+      "he": "צי מטוסי ה-F-35I אדיר וה-F-16I סופה של חיל האוויר הישראלי מונע במנועי פראט אנד וויטני (F135 ו-F100), ונהנה מהרחבת שרשרת האספקה הגלובלית של רכיבי תחזוקה (MRO)."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/rtxs-pratt-whitney-expands-aircraft-engine-manufacturing-in-poland-with-new-plating-facility/"
+      }
+     ],
+     "geo": {
+      "lat": 51.761,
+      "lng": 18.091,
+      "label_en": "Kalisz, Poland",
+      "label_he": "קאליש, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "F135 / F100 Engine Component Plating Line",
+       "name_he": "קו ציפוי רכיבי מנוע F135 / F100",
+       "manufacturer": "Pratt & Whitney",
+       "country": "USA / Poland",
+       "category_en": "Military Jet Engine Manufacturing Infrastructure",
+       "category_he": "תשתית ייצור מנועי סילון צבאיים",
+       "specs_en": "Automated electroplating system; thermal protection processing; ISO aerospace certified.",
+       "specs_he": "מערכת ציפוי אלקטרוליטי אוטומטית; עיבוד תרמי מתקדם; הסמכה תעופתית בתקן ISO."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/RTXs-Pratt-Whitney-expands-aircraft-engine-manufacturing-in-Poland-with-new-plating-facility.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Pratt & Whitney via Defence Industry Europe",
+     "photo_credit_he": "תמונה: פראט אנד וויטני דרך דיפנס אינדסטרי אירופה",
+     "photo_caption_en": "New Pratt & Whitney engine part plating facility opened in Kalisz, Poland.",
+     "photo_caption_he": "מפעל הציפוי החדש לרכיבי מנוע של פראט אנד וויטני שנפתח בקאליש, פולין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Deep Strike / Long-Range Drones",
+     "typeHe": "תקיפה בעומק / כטב״מי תקיפה ארוכי טווח",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Ukrainian Long-Range Drones Launch Deep Raid Against Defense Facilities in Western Russia",
+      "he": "בקצרה: כטב״מים אוקראיניים ארוכי-טווח ביצעו פשיטת עומק נגד מתקנים ביטחוניים במערב רוסיה."
+     },
+     "s": {
+      "en": "Ukrainian defense forces initiated a massed long-range attack drone strike targeted at Russian defense manufacturing sites and military infrastructure near Leningrad Oblast.",
+      "he": "כוחות הביטחון של אוקראינה שיגרו מתקפת כטב״מים ארוכי-טווח מרוכזת לעבר מפעלי תעשייה ביטחונית ותשתיות צבאיות באזור מחוז לנינגרד."
+     },
+     "what": {
+      "en": "Streams of Ukrainian attack drones crossed into western Russian airspace targeting explosives plants, ammunition storage, and military support logistics overnight.",
+      "he": "גל כטב״מים אוקראיניים חדר למרחב האווירי של מערב רוסיה במהלך הלילה, וכיוון אל מפעלי חומרי נפץ, מחסני תחמושת ובסיסי לוגיסטיקה צבאית."
+     },
+     "figs": {
+      "seller": "Ukrainian Armed Forces / HUR",
+      "buyer": "N/A",
+      "item": "Long-Range Attack Drones",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Ukrainian Armed Forces / HUR · item: Long-Range Attack Drones · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Ukrainian Armed Forces / HUR · מערכת/פרויקט: Long-Range Attack Drones · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Demonstrates Ukraine's expanding deep-strike envelope capable of reaching critical military production nodes over 800 km from the frontlines.",
+      "he": "מציג את התרחבות מעטפת התקיפה בעומק של אוקראינה, המסוגלת להגיע למוקדי ייצור צבאיים קריטיים במרחק של מעל 800 ק״מ מהחזית."
+     },
+     "israel": {
+      "en": "Demonstrates tactical lessons in long-range drone navigation and asymmetric deep-strike doctrine relevant to Middle Eastern theater operations.",
+      "he": "מדגיש לקחים טקטיים בניווט כטב״מים ארוכי טווח ובתורת לחימה לא-סימטרית בעומק, הרלוונטיים לזירה המזרח-תיכונית."
+     },
+     "src": [
+      {
+       "t": "Osinttechnical",
+       "u": "https://x.com/Osinttechnical/status/2129048990574600594"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191673-zelensky-confirms-strikes-on-military-factories-in-russia.html"
+      }
+     ],
+     "geo": {
+      "lat": 59.9343,
+      "lng": 30.3351,
+      "label_en": "Leningrad Oblast, Russia",
+      "label_he": "מחוז לנינגרד, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Ukrainian Long-Range Strike Drone",
+       "name_he": "כטב״ם תקיפה ארוך טווח אוקראיני",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Long-Range Attack UAV / One-Way Loitering Munition",
+       "category_he": "כטב״ם תקיפה ארוך טווח / חימוש משוטט חד-כיווני",
+       "specs_en": "Range: >800 km; GPS/INS guidance; high-explosive warhead payload.",
+       "specs_he": "טווח: מעל 800 ק״מ; ניווט GPS/INS; ראש קרב עם חומר נפץ מרסק."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYvmrPSWYAAXqcn.png",
+     "photo_outlet": "Osinttechnical",
+     "photo_credit_en": "Photo: via Osinttechnical",
+     "photo_credit_he": "תמונה: דרך Osinttechnical",
+     "photo_caption_en": "Ukrainian long-range attack drone in flight during night operation.",
+     "photo_caption_he": "כטב״ם תקיפה אוקראיני ארוך-טווח בטיסה במהלך פעילות לילית.",
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 1 briefly noted item.",
+     "Country focus applied: Germany (Boeing P-8A Poseidon 5th aircraft delivered to German Navy)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, פריט 1 בקצרה.",
+     "מיקוד מדינה הוחל: גרמניה (מסירת מטוס P-8A Poseidon חמישי לצי הגרמני)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring NATO Eastern Flank counter-drone system integration and architecture trials ahead of 2027 IOC.",
+     "Tracking delivery schedule of remaining three P-8A Poseidon aircraft for the German Navy.",
+     "Observing operational deployment of French Navy SLAM-F autonomous USV and AUV mine countermeasures in Atlantic waters.",
+     "Evaluating US domestic solid rocket motor manufacturing scaling under Anduril and Ursa Major partnerships."
+    ],
+    "he": [
+     "מעקב אחר ניסויי האינטגרציה והארכיטקטורה של מערכות נגד כטב״ם באגף המזרחי של נאט״ו לקראת כשירות ב-2027.",
+     "מעקב אחר לוח הזמנים למסירת שלושת מטוסי ה-P-8A Poseidon הנותרים עבור הצי הגרמני.",
+     "בחירת הפריסה המבצעית של כטב״מי המים והצוללות האוטונומיות מסוג SLAM-F של הצי הצרפתי באטלנטי.",
+     "הערכת הרחבת ייצור המנועים הרקטיים המוצקים בארה״ב במסגרת השותפות בין אנדוריל לאורסה מייג'ור."
+    ]
+   },
+   "edition_key": "2026-12-05-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2246947918.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "NATO troops deploy tactical air defense and counter-drone radars during eastern border exercises.",
+     "caption_he": "כוחות נאט״ו פורסים מערכות הגנה אווירית ומכ״ם להגנה נגד כטב״מים במהלך תרגילים באגף המזרחי.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "תמונה: גטי אימג׳ס דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldiers preparing a loitering munition or drone for launch",
+     "context_reason": "The image depicts military personnel handling a drone system, which is directly relevant to the story about NATO's counter-drone and drone-related deterrence initiatives.",
+     "dimensions": "1600x1143",
+     "local_src": "img/2026-12-05-0500/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3863.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "LIG Nex1 L-CIWS 30mm Gatling gun system presented at a South Korean defense exhibition.",
+     "caption_he": "מערכת גאטלינג 30 מ״מ מסוג L-CIWS של חברת LIG Nex1 בתערוכה ביטחונית בדרום קוריאה.",
+     "credit_en": "Photo: LIG Nex1 via Defence Blog",
+     "credit_he": "תמונה: LIG Nex1 דרך דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "LIG Nex1 land-based CIWS 30mm Gatling gun system mounted on a truck",
+     "context_reason": "The image depicts the specific military hardware described in the article, showing a truck-mounted Gatling gun system firing.",
+     "dimensions": "1400x871",
+     "local_src": "img/2026-12-05-0500/A2.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280534990.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "German Navy P-8A Poseidon maritime patrol aircraft on the tarmac.",
+     "caption_he": "מטוס סיור ימי מסוג P-8A Poseidon של הצי הגרמני על מסלול ההסעה.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "תמונה: גטי אימג׳ס דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "German Defense Minister Boris Pistorius in the cockpit of a Boeing P-8A Poseidon",
+     "context_reason": "The image features the German Defense Minister with the specific aircraft system (Boeing P-8A Poseidon) discussed in the article.",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-05-0500/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/RTXs-Pratt-Whitney-expands-aircraft-engine-manufacturing-in-Poland-with-new-plating-facility.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "New Pratt & Whitney engine part plating facility opened in Kalisz, Poland.",
+     "caption_he": "מפעל הציפוי החדש לרכיבי מנוע של פראט אנד וויטני שנפתח בקאליש, פולין.",
+     "credit_en": "Photo: Pratt & Whitney via Defence Industry Europe",
+     "credit_he": "תמונה: פראט אנד וויטני דרך דיפנס אינדסטרי אירופה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial view of the Pratt & Whitney manufacturing facility in Kalisz, Poland",
+     "context_reason": "The image shows the actual industrial facility in Kalisz, Poland, which is the subject of the news article regarding the new engine component plating line.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-05-0500/B2.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/DSC05138-2-scaled-e1796306026638-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Solid rocket motor test firing conducted by Ursa Major.",
+     "caption_he": "ניסוי ירי סטטי של מנוע רקטי מוצק שבוצע על ידי חברת אורסה מייג'ור.",
+     "credit_en": "Photo: Ursa Major via Breaking Defense",
+     "credit_he": "תמונה: אורסה מייג'ור דרך ברייקינג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ursa Major solid rocket motor test article",
+     "context_reason": "The image depicts a solid rocket motor mounted on a test stand, which directly illustrates the core technology and subject matter of the contract between Anduril and Ursa Major.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-05-0500/C1.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HYvmrPSWYAAXqcn.png",
+     "outlet": "Osinttechnical",
+     "caption_en": "Ukrainian long-range attack drone in flight during night operation.",
+     "caption_he": "כטב״ם תקיפה אוקראיני ארוך-טווח בטיסה במהלך פעילות לילית.",
+     "credit_en": "Photo: via Osinttechnical",
+     "credit_he": "תמונה: דרך Osinttechnical",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Geographic map showing drone flight paths and affected regions in Russia",
+     "context_reason": "The image is a situational map illustrating the scope and trajectory of the drone strikes described in the article.",
+     "dimensions": "687x537",
+     "local_src": "img/2026-12-05-0500/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h51m44s776.png",
+     "outlet": "Naval News",
+     "caption_en": "Type 26 frigate rendering showcasing joint UK-Norwegian ASW maritime operational deployment.",
+     "caption_he": "הדמיה של פריגטה מסוג Type 26 המציגה פריסה מבצעית משותפת נגד צוללות של בריטניה ונורווגיה.",
+     "credit_en": "Photo: Royal Navy / Royal Norwegian Navy via Naval News",
+     "credit_he": "תמונה: הצי המלכותי הבריטי / הצי הנורווגי המלכותי דרך נאבל ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Scale model of a Type 26 City-class frigate",
+     "context_reason": "The image displays a detailed scale model of the Type 26 frigate, which is the primary subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-0500/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/2026_MBST_292_U_002_012.jpg",
+     "outlet": "Naval News",
+     "caption_en": "French Navy inaugurates SLAM-F Shore Operation Center in Brest for autonomous naval drone operations.",
+     "caption_he": "הצי הצרפתי חונך את מרכז ההפעלה החופי SLAM-F בברסט להפעלת כטב״מים ימיים אוטונומיים.",
+     "credit_en": "Photo: French Navy via Naval News",
+     "credit_he": "תמונה: הצי הצרפתי דרך נאבל ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "French Navy personnel at an inauguration ceremony for the Atlantic Naval Drone Flotilla",
+     "context_reason": "The image shows a formal French Navy ceremony, which directly corresponds to the inauguration of the Atlantic Naval Drone Flotilla and the Shore Operation Center mentioned in the story.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-05-0500/D2.jpg"
+    }
+   }
+  },
   "2026-12-05-0400": {
    "date": "2026-12-05",
    "slot": "0400",
@@ -8547,7 +8883,11 @@
      },
      "figs": {
       "en": "Developer: LIG D&A (formerly LIG Nex1, South Korea) • Gun: 7-barrel 30mm Gatling (>4,200 rpm) • Architecture: 1 central X-band AESA search radar + multiple gun mounts with local tracker/EO & AI fire control • Targets: Drone swarms, cruise missiles, 240/300mm rockets • Report Date: 2026-12-04.",
-      "he": "‏מפתחת: LIG D&A (דרום קוריאה) • חימוש: תותח גאטלינג 30 מ\"מ 7 קנים (מעל 4,200 פגזים/דקה) • ארכיטקטורה: מכ\"ם חיפוש AESA מרכזי + מספר עמדות עם עוקב אופטי/מכ\"ם ובקרת אש AI • איומים: נחילי רחפנים, טילי שיוט ורקטות 240/300 מ\"מ • תאריך דיווח: ‪04.12.2026‬."
+      "he": "‏מפתחת: LIG D&A (דרום קוריאה) • חימוש: תותח גאטלינג 30 מ\"מ 7 קנים (מעל 4,200 פגזים/דקה) • ארכיטקטורה: מכ\"ם חיפוש AESA מרכזי + מספר עמדות עם עוקב אופטי/מכ\"ם ובקרת אש AI • איומים: נחילי רחפנים, טילי שיוט ורקטות 240/300 מ\"מ • תאריך דיווח: ‪04.12.2026‬.",
+      "val": "Undisclosed",
+      "seller": "LIG Nex1",
+      "buyer": "Republic of Korea Armed Forces",
+      "item": "L-CIWS 30mm Counter-Drone System"
      },
      "why": {
       "en": "Decoupling expensive AESA search radars from individual 30mm gun mounts lowers unit cost per battery while preserving dense terminal gun defense against saturation rocket and swarm attacks.",
@@ -8588,6 +8928,28 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Developer: LIG D&A (formerly LIG Nex1, South Korea) • Gun: 7-barrel 30mm Gatling (>4,200 rpm) • Architecture: 1 central X-band AESA search radar + multiple gun mounts with local tracker/EO & AI fire control • Targets: Drone swarms, cruise missiles, 240/300mm rockets • Report Date: 2026-12-04.",
        "specs_he": "‏מפתחת: LIG D&A (דרום קוריאה) • חימוש: תותח גאטלינג 30 מ\"מ 7 קנים (מעל 4,200 פגזים/דקה) • ארכיטקטורה: מכ\"ם חיפוש AESA מרכזי + מספר עמדות עם עוקב אופטי/מכ\"ם ובקרת אש AI • איומים: נחילי רחפנים, טילי שיוט ורקטות 240/300 מ\"מ • תאריך דיווח: ‪04.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0500"
+     ],
+     "_all_countries": [
+      "kr"
+     ],
+     "_merged_facts": [
+      "LIG D&A unveiled the architecture of its land-based L-CIWS close-in weapon system in Cheongju, pairing a 7-barrel 30mm Gatling gun with a centralized AESA search radar and AI target/aim correction against drone swarms and North Korean rockets.",
+      "South Korea's LIG Nex1 has developed the land-based L-CIWS, a 30mm Gatling gun system capable of firing over 4,200 rounds per minute. The platform incorporates artificial intelligence to track targets and perform real-time automated trajectory correction.",
+      "Unveiled at a Seoul counter-drone exhibition, the land-based Close-In Weapon System (L-CIWS) is optimized to destroy small unmanned aerial vehicles, loitering munitions, and incoming rockets. AI algorithms calculate aim adjustments based on optical and radar t"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "LIG Nex1 Unveils L-CIWS 30mm AI-Powered Gatling System for Counter-Drone Operations",
+        "he": "חברת LIG Nex1 חושפת מערכת גאטלינג 30 מ״מ מבוססת בינה מלאכותית מסוג L-CIWS להגנה נגד כטב״מים."
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-05-0500"
       }
      ]
     },
@@ -12488,7 +12850,7 @@
       "seller": "Boeing",
       "buyer": "German Air Force / Bundeswehr",
       "item": "P-8A Poseidon Maritime Patrol Aircraft",
-      "val": "N/A",
+      "val": "EUR 1.4B (Initial Batch)",
       "deal_date": "2021-06-30",
       "rep_date": "2026-12-04",
       "en": "seller: Boeing · buyer: German Air Force / Bundeswehr · item: P-8A Poseidon Maritime Patrol Aircraft · deal_date: 2021-06-30 · rep_date: 2026-12-04",
@@ -12540,9 +12902,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-2000"
+      "2026-12-04-2000",
+      "2026-12-05-0500"
      ],
      "_all_countries": [
       "de"
@@ -12560,6 +12923,14 @@
        },
        "t": "Hartpunkt",
        "edition": "2026-12-04-2000"
+      },
+      {
+       "h": {
+        "en": "Country Focus (Germany): Germany Accepts Fifth Boeing P-8A Poseidon, Completing First Batch Order",
+        "he": "מיקוד מדינה (גרמניה): גרמניה קיבלה את מטוס ה-Boeing P-8A Poseidon החמישי, להשלמת המנה הראשונה."
+       },
+       "t": "Defense News",
+       "edition": "2026-12-05-0500"
       }
      ]
     },
@@ -12650,9 +13021,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-2100"
+      "2026-12-04-2100",
+      "2026-12-05-0500"
      ],
      "_all_countries": [
       "gb",
@@ -12671,6 +13043,14 @@
        },
        "t": "Aviation Week",
        "edition": "2026-12-04-2100"
+      },
+      {
+       "h": {
+        "en": "UK and Norway Advance Combined 13-Ship Type 26 ASW Fleet and AW101 Helicopter Operations",
+        "he": "בריטניה ונורווגיה מקדמות צי משותף של 13 פריגטות מסוג Type 26 ומסוקי AW101"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-0500"
       }
      ]
     },
@@ -13348,7 +13728,7 @@
       "seller": "NATO Members",
       "buyer": "NATO Eastern Flank",
       "item": "Counter-Drone Deterrence Initiative",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-04",
       "rep_date": "2026-12-04",
       "en": "seller: NATO Members · buyer: NATO Eastern Flank · item: Counter-Drone Deterrence Initiative · deal_date: 2026-12-04 · rep_date: 2026-12-04",
@@ -13400,7 +13780,30 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0500"
+     ],
+     "_all_countries": [
+      "eu",
+      "int"
+     ],
+     "_merged_facts": [
+      "The alliance is moving toward Initial Operational Capability (IOC) for a dedicated counter-drone initiative on its eastern flank to counter Russian UAS threats.",
+      "NATO is accelerating its Eastern Flank Deterrence Initiative to establish a networked counter-drone layer along Europe's eastern border. The program targets initial operational capability in 2027 using advanced sensor fusion and rapid targeting architectures.",
+      "Major General Christopher Norrie, Acting Commanding General of US Army Europe and Africa Command, revealed that NATO is incorporating highly advanced automated targeting tools into an integrated Eastern Flank 'kill web.' The operational architecture aims to de"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "NATO Advances Eastern Flank Deterrence Initiative Targeting Operational Counter-Drone Capability by 2027",
+        "he": "נאט״ו מקדמת את יוזמת ההרתעה באגף המזרחי לקראת כשירות מבצעית להגנה נגד כטב״מים עד 2027."
+       },
+       "t": "Defense News",
+       "edition": "2026-12-05-0500"
+      }
+     ]
     },
     {
      "id": "D1",
@@ -22610,9 +23013,10 @@
        "specs_he": "‏מפעילה: הצי הצרפתי (שייטת FADN, ברסט) • ספקית: Thales (תוכנית MMCM/SLAM-F) • מערכות: כשב\"מי 12 מ', סונאר SAMDIS, AUV ומרכז שליטה חופי • ייעוד: אבטחת נתיבי SSBN • תאריך דיווח: ‪02.12.2026‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-1200"
+      "2026-12-04-1200",
+      "2026-12-05-0500"
      ],
      "_all_countries": [
       "fr"
@@ -22630,6 +23034,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-04-1200"
+      },
+      {
+       "h": {
+        "en": "French Navy Inaugurates Atlantic Naval Drone Flotilla and Shore Operation Center in Brest",
+        "he": "הצי הצרפתי חונך שייטת כטב״מים ימיים ומרכז הפעלה חופי בברסט במסגרת תוכנית SLAM-F"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-0500"
       }
      ]
     },
@@ -23663,10 +24075,11 @@
        "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-03"
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03",
-      "2026-12-04-0700"
+      "2026-12-04-0700",
+      "2026-12-05-0500"
      ],
      "_all_countries": [
       "us"
@@ -23692,6 +24105,14 @@
        },
        "t": "Breaking Defense",
        "edition": "2026-12-04-0700"
+      },
+      {
+       "h": {
+        "en": "Anduril Selects Ursa Major as Second Solid Rocket Motor Supplier for Classified Missile Program",
+        "he": "אנדוריל בוחרת באורסה מייג'ור כספקית שנייה למנועים רקטיים מוצקים עבור תוכנית טילים מסווגת."
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-05-0500"
       }
      ]
     },
