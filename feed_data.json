@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-evening",
+ "updated_at": "2026-12-06-0000",
  "dates": [
+  "2026-12-06-0000",
   "2026-12-05-2300",
   "2026-12-05-2200",
   "2026-12-05-2100",
@@ -4870,6 +4871,175 @@
   }
  ],
  "digests": {
+  "2026-12-06-0000": {
+   "date": "2026-12-06",
+   "slot": "0000",
+   "wstart": "2026-12-05T21:03:00Z",
+   "wend": "2026-12-05T22:01:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "HII lays keel for fourth Ford-class carrier, USS Doris Miller (CVN 81).",
+      "New Chinese trimaran spotted in Shanghai, optimized for containerized drone and missile payloads.",
+      "Pentagon leadership pushes for unified directed energy strategy to accelerate shipboard laser integration."
+     ],
+     "he": [
+      "חברת HII הניחה את השדרית לנושאת המטוסים הרביעית מסדרת פורד, USS Doris Miller (CVN 81).",
+      "ספינת טרימרן סינית חדשה זוהתה בשנגחאי, כשהיא מותאמת לנשיאת כטב״מים וטילים במכולות.",
+      "הנהגת הפנטגון מקדמת אסטרטגיית אנרגיה מכוונת מאוחדת להאצת שילוב לייזרים על גבי ספינות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "UNCONFIRMED"
+     ],
+     "country": "China",
+     "countryHe": "סין",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "Mystery Chinese Trimaran Spotted in Shanghai Shipyard Features Containerized Drone Arsenal",
+      "he": "ספינת טרימרן סינית מסתורית זוהתה במספנה בשנגחאי וכוללת ארסנל כטב״מים במכולות."
+     },
+     "s": {
+      "en": "Satellite imagery reveals a new trimaran-hull vessel in Shanghai designed to maximize modular weapon and sensor payloads. The ship appears optimized for containerized drone and missile systems.",
+      "he": "צילומי לוויין חושפים ספינה חדשה בעלת גוף טרימרן בשנגחאי, שתוכננה למקסם מטען מודולרי של נשק וחיישנים. הספינה נראית מותאמת למערכות כטב״מים וטילים במכולות."
+     },
+     "what": {
+      "en": "The vessel features a unique trimaran design that provides a large deck area for containerized mission modules. Analysts suggest this is a testbed for distributed, modular naval warfare capabilities.",
+      "he": "הספינה כוללת עיצוב טרימרן ייחודי המספק שטח סיפון נרחב עבור מודולים משימתיים במכולות. אנליסטים מעריכים כי מדובר בפלטפורמת ניסוי ליכולות לוחמה ימית מבוזרת ומודולרית."
+     },
+     "figs": {
+      "seller": "Unknown",
+      "buyer": "PLAN",
+      "item": "Trimaran Drone Ship",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-06",
+      "en": "seller: Unknown · buyer: PLAN · item: Trimaran Drone Ship · deal_date: 2026-12-05 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Unknown · רוכש/מפעיל: PLAN · מערכת/פרויקט: Trimaran Drone Ship · תאריך: 2026-12-05 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "This design indicates a shift toward low-cost, high-volume modular naval platforms capable of rapid reconfiguration for diverse mission sets.",
+      "he": "עיצוב זה מעיד על מעבר לפלטפורמות ימיות מודולריות בעלות נמוכה ובנפח גבוה, המסוגלות להגדרה מחדש מהירה עבור מגוון משימות."
+     },
+     "israel": {
+      "en": "The proliferation of modular, containerized naval strike capabilities poses a new challenge for maritime security in the Mediterranean.",
+      "he": "התפשטות יכולות תקיפה ימיות מודולריות במכולות מציבה אתגר חדש לביטחון הימי בים התיכון."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
+      }
+     ],
+     "geo": {
+      "lat": 31.23,
+      "lng": 121.47,
+      "label_en": "Shanghai, China",
+      "label_he": "שנגחאי, סין"
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone via Source",
+     "photo_credit_he": "תמונה: The War Zone דרך מקור",
+     "photo_caption_en": "Satellite view of the new Chinese trimaran.",
+     "photo_caption_he": "מבט לווייני על הטרימרן הסיני החדש.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-03-2200",
+      "id": "D1",
+      "uid": "2026-12-03-2200__D1",
+      "date": "2026-12-03",
+      "h": {
+       "en": "New Chinese Trimaran Naval Ship Spotted on Satellite Imagery",
+       "he": "ספינת טרימרן סינית חדשה נצפתה בצילומי לוויין"
+      },
+      "prev_summary": {
+       "en": "Satellite imagery identified a new Chinese trimaran-hull naval vessel at a shipyard in Shanghai.",
+       "he": "תצלומי לוויין חשפו כלי שיט קרבי סיני חדש בעל גוף תלת-דפני במספנה בשנגחאי."
+      },
+      "new_info": {
+       "en": "New analysis reveals the ship is designed to carry containerized drone systems and modular weapon payloads.",
+       "he": "ממצאים חדשים מצביעים על כך שהספינה מיועדת להפעלת נחילי כטב״מים ומערכות נשק מודולריות במכולות."
+      }
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-0000__d2",
+       "name_en": "Trimaran Drone Ship",
+       "name_he": "Trimaran Drone Ship (פלטפורמות ימיות)",
+       "manufacturer": "Unknown",
+       "country": "China",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Unknown · buyer: PLAN · item: Trimaran Drone Ship · deal_date: 2026-12-05 · rep_date: 2026-12-06",
+       "specs_he": "יצרן/ספק: Unknown · רוכש/מפעיל: PLAN · מערכת/פרויקט: Trimaran Drone Ship · תאריך: 2026-12-05 · דיווח: 2026-12-06"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany C1, India N/A, UAE N/A, Azerbaijan N/A, Singapore N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה C1, הודו N/A, איחוד האמירויות N/A, אזרבייג'ן N/A, סינגפור N/A, מרוקו N/A."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of the Unterlüss ATACMS production line for potential delays.",
+     "Track satellite imagery of the Chinese trimaran for further modular payload testing.",
+     "Observe U.S. Navy carrier construction timelines for CVN 81.",
+     "Watch for further developments in Pentagon directed energy strategy."
+    ],
+    "he": [
+     "מעקב אחר התקדמות קו הייצור של ATACMS באונטרלוס לזיהוי עיכובים פוטנציאליים.",
+     "מעקב אחר צילומי לוויין של הטרימרן הסיני לבחינת ניסויי מטען מודולרי נוספים.",
+     "מעקב אחר לוחות זמנים לבניית נושאת המטוסים CVN 81 של צי ארה״ב.",
+     "מעקב אחר התפתחויות נוספות באסטרטגיית האנרגיה המכוונת של הפנטגון."
+    ]
+   },
+   "edition_key": "2026-12-06-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Satellite view of the new Chinese trimaran.",
+     "caption_he": "מבט לווייני על הטרימרן הסיני החדש.",
+     "credit_en": "Photo: The War Zone via Source",
+     "credit_he": "תמונה: The War Zone דרך מקור",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of a Chinese trimaran drone ship alongside satellite imagery of the vessel",
+     "context_reason": "The image directly depicts the subject of the article, showing both a physical model of the trimaran and the satellite imagery mentioned in the summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-06-0000/D2.jpg"
+    }
+   }
+  },
   "2026-12-05-2300": {
    "date": "2026-12-05",
    "slot": "2300",
@@ -6687,7 +6857,7 @@
      "priority": "high",
      "tier": "full",
      "statuses": [
-      "UNCONFIRMED"
+      "CONFIRMED"
      ],
      "country": "USA",
      "countryHe": "ארה״ב",
@@ -6704,7 +6874,10 @@
      },
      "figs": {
       "en": "Platform: Future USS Doris Miller (CVN 81), fourth Gerald R. Ford-class nuclear aircraft carrier. Builder: HII Newport News Shipbuilding (Virginia). Ceremony: Dec 5, 2026, 16:00Z (11:00 AM EST). Sponsors: Taya Miller & Charlene Austin; Speaker: William F. Mahan (Performing the Duties of Under Secretary of the Navy).",
-      "he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬."
+      "he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬.",
+      "seller": "HII",
+      "buyer": "U.S. Navy",
+      "item": "CVN 81 Aircraft Carrier"
      },
      "why": {
       "en": "Marks a major shipbuilding milestone in the two-carrier CVN 80/81 block buy sustaining U.S. Navy nuclear carrier force structure into the 2030s, while putting earlier renaming speculation to rest.",
@@ -6715,6 +6888,10 @@
       "he": "אין השלכה ישירה."
      },
      "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/"
+      },
       {
        "t": "HII (CVN 81 Keel Laying Event)",
        "u": "https://www.hii.com/events/cvn81"
@@ -6745,6 +6922,28 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Platform: Future USS Doris Miller (CVN 81), fourth Gerald R. Ford-class nuclear aircraft carrier. Builder: HII Newport News Shipbuilding (Virginia). Ceremony: Dec 5, 2026, 16:00Z (11:00 AM EST). Sponsors: Taya Miller & Charlene Austin; Speaker: William F. Mahan (Performing the Duties of Under Secretary of the Navy).",
        "specs_he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-0000"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "HII's Newport News Shipbuilding and the U.S. Navy laid the keel for the fourth Gerald R. Ford-class nuclear aircraft carrier, future USS Doris Miller (CVN 81), at 16:00Z on Dec 5.",
+      "HII's Newport News Shipbuilding officially laid the keel for the future USS Doris Miller (CVN 81) on December 5, 2026. The vessel is scheduled for delivery to the U.S. Navy in 2032.",
+      "The keel-laying ceremony marks a major construction milestone for the fourth Gerald R. Ford-class carrier. The ship is named after Doris Miller, a U.S. Navy sailor who received the Navy Cross for his actions during the attack on Pearl Harbor."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "HII Lays Keel for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81)",
+        "he": "HII הניחה את השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת פורד, USS Doris Miller (CVN 81)."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-06-0000"
       }
      ]
     },
@@ -6917,6 +7116,21 @@
      "credit_en": "Photo: via IDRW",
      "credit_he": "צילום: דרך IDRW",
      "local_src": "img/2026-12-05-evening/D2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navys-newest-Ford-class-aircraft-carrier-Doris-Miller-begins-to-take-shape-with-delivery-set-for-2032-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Keel laying ceremony for CVN 81.",
+     "caption_he": "טקס הנחת השדרית עבור CVN 81.",
+     "credit_en": "Photo: Defence Industry Europe via Source",
+     "credit_he": "תמונה: Defence Industry Europe דרך מקור",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ceremonial keel laying event for the future USS Doris Miller (CVN 81)",
+     "context_reason": "The image depicts the official keel-laying ceremony for the USS Doris Miller, featuring participants with welding equipment and event branding, directly corresponding to the story.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-05-evening/D1.jpg"
     }
    }
   },
@@ -9486,6 +9700,10 @@
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/"
       }
      ],
      "geo": {
@@ -9515,7 +9733,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-0000"
+     ],
+     "_all_countries": [
+      "de"
+     ],
+     "_merged_facts": [
+      "Lockheed Martin and Rheinmetall are advancing plans to manufacture ATACMS ballistic missiles in Europe to meet surging NATO demand. This marks the first time the U.S.-designed long-range strike system will be produced outside the United States.",
+      "Lockheed Martin and Rheinmetall have confirmed progress on establishing the first international ATACMS production line in Unterlüss, Germany.",
+      "The project aims to localize production of the long-range tactical missile system to meet European NATO demand. This is the first time the system will be manufactured outside the U.S."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Lockheed Martin and Rheinmetall Advance ATACMS Production Plans in Germany",
+        "he": "עדכון: לוקהיד מרטין וריינמטאל מקדמות תוכניות לייצור ATACMS בגרמניה."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-06-0000"
+      }
+     ]
     },
     {
      "id": "A1",
