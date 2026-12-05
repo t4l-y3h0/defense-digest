@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1130",
+ "updated_at": "2026-12-05-1200",
  "dates": [
+  "2026-12-05-1200",
   "2026-12-05-1130",
   "2026-12-05-1000",
   "2026-12-05-0700",
@@ -4856,6 +4857,327 @@
   }
  ],
  "digests": {
+  "2026-12-05-1200": {
+   "date": "2026-12-05",
+   "slot": "1200",
+   "wstart": "2026-12-05T09:03:00Z",
+   "wend": "2026-12-05T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel successfully tests the Arrow 4 next-generation interceptor, designed to replace Arrow 2 with advanced terminal capabilities.",
+      "French shipbuilder Kership unveils the SV70 DC, a dedicated drone carrier mothership for mine and seabed warfare.",
+      "China's orbital weapon test involving the Shiyan-33 satellite draws Pentagon attention as space-based threats escalate."
+     ],
+     "he": [
+      "ישראל השלימה בהצלחה ניסוי במיירט ״חץ 4״ מהדור הבא, שנועד להחליף את ״חץ 2״ ומצויד ביכולות יירוט טרמינליות מתקדמות.",
+      "מספנת Kership הצרפתית חשפה את ה-SV70 DC – ספינת אם ייעודית לכלים בלתי מאוישים, המיועדת ללוחמת מוקשים וללוחמה בקרקעית הים.",
+      "ניסוי בנשק מסלולי שביצעה סין באמצעות הלוויין Shiyan-33 מושך את תשומת ליבו של הפנטגון, על רקע החרפת האיומים מבוססי החלל."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מפני טילים",
+     "h": {
+      "en": "Israel Conducts Successful Test of Arrow 4 Next-Generation Interceptor",
+      "he": "ישראל ביצעה בהצלחה ניסוי במיירט ״חץ 4״ מהדור הבא"
+     },
+     "s": {
+      "en": "The Arrow 4, developed by IAI and MAFAT, features advanced terminal intercept capabilities to counter evolving ballistic threats.",
+      "he": "מיירט ״חץ 4״, שפותח על ידי התעשייה האווירית (תע״א) ומפא״ת, כולל יכולות יירוט טרמינליות מתקדמות להתמודדות עם איומים בליסטיים מתפתחים."
+     },
+     "what": {
+      "en": "Israel's Ministry of Defense and Israel Aerospace Industries (IAI) have successfully tested the Arrow 4 interceptor. This next-generation system is designed to replace the aging Arrow 2, which has been in service for nearly three decades. Arrow 4 provides a significantly more advanced terminal intercept capability, optimized to handle more complex and maneuverable threats in the upper atmosphere and beyond.",
+      "he": "משרד הביטחון והתעשייה האווירית (תע״א) השלימו בהצלחה ניסוי במיירט ״חץ 4״. מערכת הדור הבא נועדה להחליף את מערך ״חץ 2״ הוותיק, הנמצא בשירות קרוב לשלושה עשורים. ״חץ 4״ מספק יכולת יירוט טרמינלית מתקדמת משמעותית, המותאמת להתמודדות עם איומים מורכבים ומתמרנים יותר בשכבות האטמוספירה העליונות ומחוצה לה."
+     },
+     "figs": {
+      "seller": "IAI / MoD",
+      "buyer": "Israel",
+      "item": "Arrow 4 Interceptor",
+      "val": "Classified",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-05",
+      "en": "seller: IAI / MoD · buyer: Israel · item: Arrow 4 Interceptor · val: Classified · deal_date: 2026-12-02 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: IAI / MoD · רוכש/מפעיל: Israel · מערכת/פרויקט: Arrow 4 Interceptor · היקף: Classified · תאריך: 2026-12-02 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Arrow 4 is a critical component of Israel's multi-layered defense architecture, ensuring long-term superiority against hypersonic and advanced ballistic missiles from regional adversaries.",
+      "he": "״חץ 4״ מהווה מרכיב קריטי בארכיטקטורת ההגנה הרב-שכבתית של ישראל, ומבטיח עליונות ארוכת טווח מול טילים היפר-קוליים ובליסטיים מתקדמים של יריבים אזוריים."
+     },
+     "israel": {
+      "en": "Primary sovereign development by IAI and MAFAT to secure Israeli airspace.",
+      "he": "פיתוח ריבוני מרכזי בהובלת תע״א ומפא״ת להבטחת ההגנה על שמי ישראל."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+      }
+     ],
+     "geo": {
+      "lat": 31.89,
+      "lng": 34.81,
+      "label_en": "Palmachim Airbase, Israel",
+      "label_he": "בסיס פלמחים, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Arrow 4",
+       "name_he": "חץ 4",
+       "manufacturer": "IAI",
+       "country": "Israel",
+       "category_en": "Anti-Ballistic Missile Interceptor",
+       "category_he": "מיירט טילים בליסטיים",
+       "specs_en": "Advanced terminal interceptor; dual-mode seeker; high maneuverability.",
+       "specs_he": "מיירט טרמינלי מתקדם; ראש ביות דו-מצבי; כושר תמרון גבוה."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/ARROW-4-MISSILE-LAUNCH.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: IAI via The War Zone",
+     "photo_credit_he": "תמונה: תע״א דרך The War Zone",
+     "photo_caption_en": "Launch of the Arrow 4 interceptor during a recent flight test.",
+     "photo_caption_he": "שיגור מיירט ״חץ 4״ במהלך ניסוי טיסה שנערך לאחרונה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Briefly noted: Ukraine Downs 25 Cruise Missiles and 92 Drones in Overnight Barrage",
+      "he": "בקיצור: אוקראינה הפילה 25 טילי שיוט ו-92 כטב״מים במטח לילי."
+     },
+     "s": {
+      "en": "Ukrainian air defenses neutralized a massive Russian combined strike involving cruise missiles and loitering munitions starting late December 4.",
+      "he": "מערך ההגנה האווירית האוקראיני נטרל מתקפה רוסית משולבת ומסיבית של טילי שיוט וחימוש משוטט, שהחלה בשעות הערב המאוחרות של ה-4 בדצמבר."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1791972796-121.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.5675,
+      "lng": 30.3819,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-1200__a3",
+       "name_en": "Air Defense",
+       "name_he": "הגנה אווירית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 2 briefly noted.",
+     "Country focus: Germany (C1), India (D2) included. Israeli Industry (A1) prioritized."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה (C1), הודו (D2) נכללו. תעשייה ישראלית (A1) בעדיפות עליונה."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational deployment timeline for Arrow 4 following successful testing.",
+     "French Navy's formal adoption of the SV70 DC drone carrier design.",
+     "International response to Chinese orbital kinetic weapon demonstrations.",
+     "Integration of AI to reduce pilot workload in CCA programs."
+    ],
+    "he": [
+     "לוח זמנים לפריסה מבצעית של חץ 4 בעקבות הניסוי המוצלח.",
+     "אימוץ רשמי של תכנון נושאת הכטב״מים SV70 DC על ידי הצי הצרפתי.",
+     "תגובה בינלאומית להדגמות הנשק הקינטי המסלולי של סין.",
+     "שילוב בינה מלאכותית להפחתת עומס הטייס בתוכניות CCA."
+    ]
+   },
+   "edition_key": "2026-12-05-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/ARROW-4-MISSILE-LAUNCH.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Launch of the Arrow 4 interceptor during a recent flight test.",
+     "caption_he": "שיגור מיירט ״חץ 4״ במהלך ניסוי טיסה שנערך לאחרונה.",
+     "credit_en": "Photo: IAI via The War Zone",
+     "credit_he": "תמונה: תע״א דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Arrow missile interceptor launch",
+     "context_reason": "The image depicts a missile launch consistent with the Arrow interceptor system described in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1200/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Kership-Unveils-SV70-DC-Drone-Carrier-1.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The SV70 DC design showcased at Euronaval 2026.",
+     "caption_he": "תכנון ה-SV70 DC כפי שהוצג בתערוכת Euronaval 2026.",
+     "credit_en": "Photo: Kership via Naval News",
+     "credit_he": "תמונה: Kership דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the Kership SV70 DC drone carrier",
+     "context_reason": "The image shows a detailed scale model of the SV70 DC vessel, clearly displaying the drone launch and recovery systems described in the article.",
+     "dimensions": "1593x1200",
+     "local_src": "img/2026-12-05-1200/D1.jpg"
+    },
+    "A2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-space-based-weapons-test.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Satellite imagery of the Shiyan-33 spacecraft linked to the orbital weapon test.",
+     "caption_he": "צילום לוויין של החללית Shiyan-33, הקשורה לניסוי בנשק במסלול לווייני.",
+     "credit_en": "Photo: Vantor via Defence Blog",
+     "credit_he": "תמונה: Vantor דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Artistic rendering of satellites in orbit",
+     "context_reason": "The image depicts satellites in space, which is directly relevant to the story regarding a space-based weapon test involving the Shiyan-33 satellite.",
+     "dimensions": "1536x863",
+     "local_src": "img/2026-12-05-1200/A2.jpg"
+    },
+    "C1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Visual-Norderweiterung.png",
+     "outlet": "EDR Magazine",
+     "caption_en": "The KNDS production facility in Munich-Allach.",
+     "caption_he": "מתקן הייצור של KNDS במינכן-אלאך (Munich-Allach).",
+     "credit_en": "Photo: KNDS via EDR Magazine",
+     "credit_he": "תמונה: KNDS דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial view of the KNDS production facility in Munich-Allach",
+     "context_reason": "The image shows the specific industrial site mentioned in the article headline, illustrating the expansion project.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-05-1200/C1.jpg"
+    },
+    "D2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/ASW-SWC-696x464.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The Indian Navy's new ASW Shallow Water Craft during trials.",
+     "caption_he": "כלי השיט החדש לנצ״ל במים רדודים של הצי ההודי במהלך ניסויי ים.",
+     "credit_en": "Photo: GRSE via AMR",
+     "credit_he": "תמונה: GRSE דרך AMR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Navy officers and GRSE officials at a vessel delivery ceremony",
+     "context_reason": "The image shows a formal delivery ceremony for an Indian Navy vessel, featuring naval officers and a plaque identifying the shipbuilder (GRSE), which directly corresponds to the story context.",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-05-1200/D2.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/crewed-uncrewed-teaming-workload-concerns-cca-drones-usaf.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Conceptual rendering of a pilot managing multiple CCA drones.",
+     "caption_he": "הדמיה של טייס המנהל מספר כטב״מי ליווי קרבי (CCA).",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35 fighter jet flying in formation with a Collaborative Combat Aircraft (CCA) concept drone",
+     "context_reason": "The image directly illustrates the crewed-uncrewed teaming concept central to the article's discussion on CCA operations and pilot workload.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1200/B1.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1791972796-121.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukraine downs 25 Russian cruise missiles and 92 drones in overnight barrage",
+     "caption_he": "בקיצור: אוקראינה הפילה 25 טילי שיוט ו-92 כטב״מים במטח לילי.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian mobile air defense machine gun mount",
+     "context_reason": "The image depicts a mobile anti-aircraft machine gun mount used by Ukrainian forces for intercepting drones, which is directly relevant to the story about neutralizing a massive drone and missile barr",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-05-1200/A3.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3873.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Russia hid fighter jet crash on apartment building",
+     "caption_he": "בקיצור: מטוס קרב רוסי מסוג Su-30SM התרסק, על פי הדיווחים, על בניין מגורים בעיר ריאזאן.",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aftermath of an apartment building damaged by a suspected aircraft crash",
+     "context_reason": "The image shows a damaged residential building and debris consistent with the reported incident described in the story.",
+     "dimensions": "1400x882",
+     "local_src": "img/2026-12-05-1200/B2.jpg"
+    }
+   }
+  },
   "2026-12-05-1130": {
    "date": "2026-12-05",
    "slot": "1130",
@@ -7012,9 +7334,9 @@
      },
      "figs": {
       "seller": "China",
-      "buyer": "N/A",
+      "buyer": "PLA",
       "item": "Shiyan-33 Interceptor",
-      "val": "N/A",
+      "val": "Classified",
       "deal_date": "2026-12-04",
       "rep_date": "2026-12-05",
       "en": "seller: China · item: Shiyan-33 Interceptor · deal_date: 2026-12-04 · rep_date: 2026-12-05",
@@ -7032,6 +7354,14 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/new-photos-show-chinese-satellite-linked-to-orbital-weapon-test/"
       }
      ],
      "geo": {
@@ -7061,7 +7391,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1200"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "A Pentagon spokesperson confirmed the DoD is aware of a space weapons test by China involving the Shiyan-33 satellite. Reports indicate the satellite fired a projectile to intercept a suborbital missile test.",
+      "New imagery confirms the Shiyan-33 satellite's role in an orbital projectile test against a terrestrial missile target.",
+      "The Pentagon has confirmed awareness of a Chinese space-based weapon test. High-resolution imagery from Vantor shows the Shiyan-33 satellite, which reportedly fired a projectile from orbit at a missile launched from Earth in October. This demonstration highlig"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Pentagon Monitors Chinese Space-Based Weapon Test via Shiyan-33 Satellite",
+        "he": "הפנטגון עוקב אחר ניסוי סיני בנשק מבוסס חלל באמצעות הלוויין Shiyan-33"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-1200"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -7601,7 +7953,29 @@
      "note": {
       "en": "UNCONFIRMED — Verified via cited open source(s).",
       "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1200"
+     ],
+     "_all_countries": [
+      "ru"
+     ],
+     "_merged_facts": [
+      "Photographs from a disaster site near Ryazan reveal missile and airframe debris from a Russian Su-30SM multirole fighter inside a destroyed three-story apartment building. Local authorities publicly claimed the incident was a routine structural collapse.",
+      "Authorities have described the incident as a fire and partial collapse, but local reports suggest a fighter jet crash with unknown crew status.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Russian Su-30SM Fighter Jet Reportedly Crashes into Apartment Building in Ryazan",
+        "he": "בקיצור: מטוס קרב רוסי מסוג Su-30SM התרסק, על פי הדיווחים, על בניין מגורים בעיר ריאזאן."
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-05-1200"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -18226,7 +18600,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Senior US Air Force commanders cautioned that fighter pilots operating alongside uncrewed Collaborative Combat Aircraft (CCA) risk being overwhelmed by massive tactical data streams. Military planners are prioritizing AI-driven automated flight and sensor filtering to streamline the pilot-drone interface.",
+      "The cognitive workload of managing multiple Collaborative Combat Aircraft (CCA) remains a critical hurdle for future fighter operations.",
+      "A senior U.S. Air Force general has raised concerns regarding the mental workload of pilots tasked with controlling future Collaborative Combat Aircraft (CCA) 'loyal wingmen'. The vast amount of sensor data and tactical decisions required to manage multiple un"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "USAF General Warns Pilots Risk 'Drowning in Data' Controlling Future CCAs",
+        "he": "גנרל בחיל האוויר האמריקאי מזהיר: טייסים עלולים ״לטבוע במידע״ בעת הפעלת כלי טיס קרביים שיתופיים (CCA) עתידיים"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-1200"
+      }
+     ]
     },
     {
      "id": "B2",
@@ -26071,7 +26467,7 @@
     {
      "id": "D1",
      "domain": "naval",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -26112,6 +26508,10 @@
      "src": [
       {
        "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/"
+      },
+      {
+       "t": "Naval News",
        "u": "https://x.com/navalnewscom/status/2128471066158735401"
       }
      ],
@@ -26142,7 +26542,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1200"
+     ],
+     "_all_countries": [
+      "fr"
+     ],
+     "_merged_facts": [
+      "Kership has introduced the SV70 DC, a 70-meter vessel designed to act as a mothership for uncrewed systems in mine and seabed warfare.",
+      "The SV70 DC is a mothership design optimized for mine warfare and seabed surveillance using autonomous systems.",
+      "French shipbuilder Kership, a joint venture between Piriou and Naval Group, unveiled its new SV70 DC (Drone Carrier) design at Euronaval 2026. The vessel is based on the proven hull of the French Navy’s Loire-class offshore support vessels but is heavily modif"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Kership Unveils SV70 DC Dedicated Drone Carrier Design",
+        "he": "Kership חשפה את תכנון ה-SV70 DC – ספינת אם ייעודית לכלים בלתי מאוישים"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-1200"
+      }
+     ]
     },
     {
      "id": "A1",
@@ -26517,6 +26939,21 @@
      "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
      "dimensions": "1116x817",
      "local_src": "img/2026-12-03-1500/D4.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Kership-Unveils-SV70-DC-Drone-Carrier-1.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The SV70 DC design showcased at Euronaval 2026.",
+     "caption_he": "תכנון ה-SV70 DC כפי שהוצג בתערוכת Euronaval 2026.",
+     "credit_en": "Photo: Kership via Naval News",
+     "credit_he": "תמונה: Kership דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the Kership SV70 DC drone carrier",
+     "context_reason": "The image shows a detailed scale model of the SV70 DC vessel, clearly displaying the drone launch and recovery systems described in the article.",
+     "dimensions": "1593x1200",
+     "local_src": "img/2026-12-05-1200/D1.jpg"
     }
    }
   },
@@ -26763,6 +27200,10 @@
        "u": "https://www.hartpunkt.de/knds-deutschland-baut-seinen-muenchener-standort-fuer-300-millionen-euro-aus/"
       },
       {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/allach-site-to-be-expanded-knds-initiates-comprehensive-expansion-and-modernization-in-munich"
+      },
+      {
        "t": "ESUT (DE)",
        "u": "https://esut.de/2026/12/meldungen/77231/knds-in-standort-muenchen-allach/"
       }
@@ -26795,9 +27236,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-05-1200"
      ],
      "_all_countries": [
       "de"
@@ -26815,6 +27257,14 @@
        },
        "t": "Hartpunkt (DE)",
        "edition": "2026-12-03"
+      },
+      {
+       "h": {
+        "en": "Country Focus (Germany): KNDS Initiates Major Expansion of Munich Production Site",
+        "he": "סקירת מדינה (גרמניה): KNDS מתחילה בהרחבה משמעותית של אתר הייצור במינכן"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-05-1200"
       }
      ]
     },
@@ -27774,11 +28224,12 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03",
       "2026-12-03-1900",
-      "2026-12-04-2100"
+      "2026-12-04-2100",
+      "2026-12-05-1200"
      ],
      "_all_countries": [
       "finland",
@@ -27815,6 +28266,14 @@
        },
        "t": "Army Technology",
        "edition": "2026-12-04-2100"
+      },
+      {
+       "h": {
+        "en": "Hanwha Aerospace and Nammo Partner for Artillery Testing in Norway",
+        "he": "Hanwha Aerospace ו-Nammo משתפות פעולה בניסויי ארטילריה בנורווגיה"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-05-1200"
       }
      ]
     },
@@ -30275,10 +30734,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03-2200",
-      "2026-12-04-1900"
+      "2026-12-04-1900",
+      "2026-12-05-1200"
      ],
      "_all_countries": [
       "in"
@@ -30304,6 +30764,14 @@
        },
        "t": "Asian Military Review",
        "edition": "2026-12-04-1900"
+      },
+      {
+       "h": {
+        "en": "Country Focus (India): Indian Navy Receives Two ASW Shallow Water Craft",
+        "he": "סקירת מדינה (הודו): הצי ההודי קיבל שני כלי שיט לנצ״ל (לוחמה נגד צוללות) במים רדודים"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-05-1200"
       }
      ]
     }
