@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1800",
+ "updated_at": "2026-12-05-1900",
  "dates": [
+  "2026-12-05-1900",
   "2026-12-05-1800",
   "2026-12-05-1700",
   "2026-12-05",
@@ -4864,6 +4865,204 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-1900": {
+   "date": "2026-12-05",
+   "slot": "1900",
+   "wstart": "2026-12-05T16:03:00Z",
+   "wend": "2026-12-05T17:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Iranian Forces Capture US Navy 'Corsair' Autonomous Drone Boat in Strait of Hormuz",
+      "Chinese Shiyan-33 Satellite Reportedly Conducted Space-Based Ballistic Missile Intercept Test",
+      "Country Focus (Germany): KNDS Invests EUR 300 Million to Expand Munich Plant for Leopard 2A8 Production",
+      "US Army Senior Leadership Outlines Multi-Domain Deterrence Strategy for NATO Eastern Flank"
+     ],
+     "he": [
+      "כוחות איראניים השתלטו על כלי שיט בלתי מאויש (כשב״ם) אוטונומי מדגם Corsair של הצי האמריקאי במצר הורמוז",
+      "דיווח: הלוויין הסיני Shiyan-33 ביצע ניסוי יירוט טילים בליסטיים מבוסס חלל",
+      "סרגל מדינה (גרמניה): KNDS משקיעה 300 מיליון אירו בהרחבת המפעל במינכן לצורך ייצור טנקי Leopard 2A8",
+      "הפיקוד הבכיר של צבא ארה״ב מציג אסטרטגיית הרתעה רב-ממדית עבור האגף המזרחי של נאט״ו"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS / FPV Attack",
+     "typeHe": "תקיפת כטב״ם FPV / נגד-כטב״ם",
+     "h": {
+      "en": "Briefly Noted: Russian FPV Drone Attacks Ukrainian Emergency Evacuation Vehicle in Donetsk Region",
+      "he": "בקצרה: כטב״ם FPV רוסי תקף רכב פינוי חירום אוקראיני במחוז דוניצק"
+     },
+     "s": {
+      "en": "A Russian FPV loitering munition struck a marked emergency evacuation vehicle operated by the Ukrainian State Emergency Service in Sviatohirsk, Donetsk region.",
+      "he": "חימוש משוטט מסוג FPV רוסי פגע ברכב פינוי חירום מסומן של שירות החירום הממלכתי של אוקראינה בסביאטוהירסק שבמחוז דוניצק."
+     },
+     "what": {
+      "en": "Russian forces launched an FPV strike targeting a vehicle belonging to the Phoenix emergency evacuation team in the Sviatohirsk community, Donetsk region.",
+      "he": "כוחות רוסיים ביצעו תקיפת כטב״ם FPV שכוונתה רכב פינוי חירום של צוות 'פיניקס' ברשות המקומית סביאטוהירסק שבמחוז דוניצק."
+     },
+     "figs": {
+      "seller": "Russian Armed Forces",
+      "buyer": "Target: Ukrainian SES Phoenix Team",
+      "item": "FPV Drone Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Russian Armed Forces · buyer: Target: Ukrainian SES Phoenix Team · item: FPV Drone Strike · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Russian Armed Forces · רוכש/מפעיל: Target: Ukrainian SES Phoenix Team · מערכת/פרויקט: FPV Drone Strike · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Highlights the unconstrained use of tactical FPV strike drones against soft and logistics vehicles in the front-line tactical depth.",
+      "he": "אירוע זה ממחיש את השימוש הבלתי מרוסן בכטב״מי תקיפה טקטיים מסוג FPV נגד רכב רך ורכבי לוגיסטיקה בעומק הטקטי של קו החזית."
+     },
+     "israel": {
+      "en": "Reinforces the vital operational demand for vehicle-mounted passive EW jammer suites and tactical optical sensor detection produced by Israeli tactical defense firms.",
+      "he": "מחזק את הדרישה המבצעית החיונית למערכות חסימה אלקטרונית (ל״א) פסיביות המותקנות על רכבים ולמערכות גילוי באמצעות חיישנים אופטיים טקטיים, המיוצרות על ידי חברות ביטחון טקטיות בישראל."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192074-russian-drone-strikes-evacuation-vehicle-in-donetsk-region.html"
+      }
+     ],
+     "geo": {
+      "lat": 49.03,
+      "lng": 37.57,
+      "label_en": "Sviatohirsk, Donetsk Region, Ukraine",
+      "label_he": "סביאטוהירסק, מחוז דוניצק, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "FPV Attack Drone",
+       "name_he": "כטב״ם תקיפה FPV",
+       "manufacturer": "Russian Tactical Units",
+       "country": "Russia",
+       "category_en": "Loitering Munition / Strike Drone",
+       "category_he": "חימוש משוטט / כטב״ם תקיפה",
+       "specs_en": "First-person-view optic guidance; anti-personnel/anti-armor warhead.",
+       "specs_he": "הנחיה אופטית בגוף ראשון; ראש קרב נגד אדם או חודר שריון."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796483892-556.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: SES of Ukraine via Ukrinform",
+     "photo_credit_he": "תמונה: שירות החירום האוקראיני דרך אוקרינפורם",
+     "photo_caption_en": "Damaged emergency evacuation vehicle following the FPV drone strike in Sviatohirsk.",
+     "photo_caption_he": "רכב פינוי חירום שנפגע בעקבות תקיפת כטב״ם FPV בסביאטוהירסק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3895.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Iranian media broadcast showing the captured U.S. Navy Corsair autonomous surface vessel.",
+     "caption_he": "תיעוד מהתקשורת האיראנית המציג את כלי השיט הבלתי מאויש (כשב״ם) האוטונומי מדגם Corsair של הצי האמריקאי שנפל בשבי.",
+     "credit_en": "Photo: Iranian Media via Defence Blog",
+     "credit_he": "תמונה: תקשורת איראנית דרך דפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. navy corsair drone boat falls into iranian hands",
+     "context_reason": "Article photo matched keywords: drone, iranian, corsair, boat",
+     "dimensions": "1400x1049",
+     "local_src": "img/2026-12-05-1900/D1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3876.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Chinese space defense testing satellite in orbit.",
+     "caption_he": "לוויין הניסוי הסיני להגנת החלל במהלך פעילות במסלולו.",
+     "credit_en": "Photo: China Military via Defence Blog",
+     "credit_he": "תמונה: צבא סין דרך דפנס בלוג",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Annotated satellite imagery of the Shiyan-33 satellite",
+     "context_reason": "The image provides direct visual evidence of the specific satellite mentioned in the headline, including technical annotations relevant to the reported test.",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-05-1900/A1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Leopard-2A8-maker-KNDS-plans-E300-million-Munich-factory-expansion-to-boost-defence-production.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "KNDS Leopard 2A8 main battle tank during active mobility testing.",
+     "caption_he": "טנק מערכה Leopard 2A8 מתוצרת KNDS במהלך מבחני ניידות.",
+     "credit_en": "Photo: KNDS via Defence Industry Europe",
+     "credit_he": "תמונה: KNDS דרך דפנס אינדסטרי אירופה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial view of the KNDS Deutschland industrial facility in Munich",
+     "context_reason": "The image shows the actual industrial site where the investment and production expansion mentioned in the article are taking place.",
+     "dimensions": "990x591",
+     "local_src": "img/2026-12-05-1900/C1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Armys-leaders-say-land-power-shared-data-and-allies-are-keys-to-deterrence-in-Europe-05.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "U.S. Army command vehicles operating within integrated NATO communications nodes.",
+     "caption_he": "רכבי פיקוד של צבא ארה״ב הפועלים במסגרת צמתי תקשורת משולבים של נאט״ו.",
+     "credit_en": "Photo: U.S. Army via Defence Industry Europe",
+     "credit_he": "תמונה: צבא ארה״ב דרך דפנס אינדסטרי אירופה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "U.S. Army leadership speaking at a formal defense conference",
+     "context_reason": "The image depicts official U.S. Army leadership presenting at a formal event, which directly aligns with the story's focus on senior leadership outlining strategic deterrence policies.",
+     "dimensions": "1200x857",
+     "local_src": "img/2026-12-05-1900/B1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796483892-556.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damaged emergency evacuation vehicle following the FPV drone strike in Sviatohirsk.",
+     "caption_he": "רכב פינוי חירום שנפגע בעקבות תקיפת כטב״ם FPV בסביאטוהירסק.",
+     "credit_en": "Photo: SES of Ukraine via Ukrinform",
+     "credit_he": "תמונה: שירות החירום האוקראיני דרך אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ukrainian State Emergency Service vehicle with anti-drone cage armor",
+     "context_reason": "The image shows a vehicle matching the description of the Ukrainian State Emergency Service unit targeted in the report, including the characteristic anti-drone cage armor.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-05-1900/A2.jpg"
+    }
+   }
+  },
   "2026-12-05-1800": {
    "date": "2026-12-05",
    "slot": "1800",
@@ -10781,7 +10980,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "Saronic Technologies",
       "buyer": "USAF",
       "item": "F-16 Fighting Falcon",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-04",
       "rep_date": "2026-12-05",
       "en": "buyer: USAF · item: F-16 Fighting Falcon · deal_date: 2026-12-04 · rep_date: 2026-12-05",
@@ -10807,6 +11006,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-navy-corsair-drone-boat-falls-into-iranian-hands/"
       }
      ],
      "geo": {
@@ -10837,10 +11040,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-05-0300",
-      "2026-12-05-1130"
+      "2026-12-05-1130",
+      "2026-12-05-1900"
      ],
      "_all_countries": [
       "us"
@@ -10866,6 +11070,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-05-1130"
+      },
+      {
+       "h": {
+        "en": "Iranian Forces Capture US Navy 'Corsair' Autonomous Drone Boat in Strait of Hormuz",
+        "he": "כוחות איראניים השתלטו על כלי שיט בלתי מאויש (כשב״ם) אוטונומי מדגם Corsair של הצי האמריקאי במצר הורמוז"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-05-1900"
       }
      ]
     },
@@ -11371,6 +11583,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/new-photos-show-chinese-satellite-linked-to-orbital-weapon-test/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/chinese-space-weapon-tried-to-intercept-missile-tracker-says/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
       }
      ],
      "geo": {
@@ -11401,9 +11621,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-05-1200"
+      "2026-12-05-1200",
+      "2026-12-05-1900"
      ],
      "_all_countries": [
       "cn"
@@ -11421,6 +11642,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-05-1200"
+      },
+      {
+       "h": {
+        "en": "Chinese Shiyan-33 Satellite Reportedly Conducted Space-Based Ballistic Missile Intercept Test",
+        "he": "דיווח: הלוויין הסיני Shiyan-33 ביצע ניסוי יירוט טילים בליסטיים מבוסס חלל"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-05-1900"
       }
      ]
     }
@@ -19645,6 +19874,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-armys-leaders-say-land-power-shared-data-and-allies-are-keys-to-deterrence-in-europe/"
       }
      ],
      "geo": {
@@ -19676,13 +19909,15 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-05-0500"
+      "2026-12-05-0500",
+      "2026-12-05-1900"
      ],
      "_all_countries": [
       "eu",
-      "int"
+      "int",
+      "us"
      ],
      "_merged_facts": [
       "The alliance is moving toward Initial Operational Capability (IOC) for a dedicated counter-drone initiative on its eastern flank to counter Russian UAS threats.",
@@ -19697,6 +19932,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defense News",
        "edition": "2026-12-05-0500"
+      },
+      {
+       "h": {
+        "en": "US Army Senior Leadership Outlines Multi-Domain Deterrence Strategy for NATO Eastern Flank",
+        "he": "בכירי צבא ארה״ב מציגים אסטרטגיית הרתעה רב-ממדית לאגף המזרחי של נאט״ו"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-05-1900"
       }
      ]
     },
@@ -31551,6 +31794,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.edrmagazine.eu/allach-site-to-be-expanded-knds-initiates-comprehensive-expansion-and-modernization-in-munich"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/leopard-2a8-maker-knds-plans-e300-million-munich-factory-expansion-to-boost-defence-production/"
+      },
+      {
        "t": "ESUT (DE)",
        "u": "https://esut.de/2026/12/meldungen/77231/knds-in-standort-muenchen-allach/"
       }
@@ -31583,10 +31830,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-03",
-      "2026-12-05-1200"
+      "2026-12-05-1200",
+      "2026-12-05-1900"
      ],
      "_all_countries": [
       "de"
@@ -31612,6 +31860,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-05-1200"
+      },
+      {
+       "h": {
+        "en": "Country Focus (Germany): KNDS Invests EUR 300 Million to Expand Munich Plant for Leopard 2A8 Production",
+        "he": "סרגל מדינה (גרמניה): KNDS משקיעה 300 מיליון אירו בהרחבת המפעל במינכן לצורך ייצור טנקי Leopard 2A8"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-05-1900"
       }
      ]
     },
