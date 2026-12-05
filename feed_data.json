@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1300",
+ "updated_at": "2026-12-05-1400",
  "dates": [
+  "2026-12-05-1400",
   "2026-12-05-1300",
   "2026-12-05-1200",
   "2026-12-05-1130",
@@ -4858,6 +4859,399 @@
   }
  ],
  "digests": {
+  "2026-12-05-1400": {
+   "date": "2026-12-05",
+   "slot": "1400",
+   "wstart": "2026-12-05T11:03:00Z",
+   "wend": "2026-12-05T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. officials suggest a missile likely downed the F-16 near Hormuz, while Iran claims a friendly fire incident.",
+      "The Virginia-class attack submarine USS Arkansas (SSN 800) has successfully completed its first round of sea trials.",
+      "UKMTO reports multiple tankers struck by unidentified projectiles off the coast of the UAE near Fujairah.",
+      "China confirms the WS-21 rocket system and reveals new integration details for the J-35A stealth fighter."
+     ],
+     "he": [
+      "גורמים רשמיים בארה״ב מעריכים כי טיל הפיל ככל הנראה את מטוס ה-F-16 סמוך למצר הורמוז, בעוד איראן טוענת כי מדובר בתקרית אש ידידותית.",
+      "צוללת התקיפה מסדרת וירג׳יניה, ה-USS Arkansas (SSN 800), השלימה בהצלחה סבב ראשון של ניסויי ים.",
+      "ארגון ה-UKMTO מדווח על מספר מכליות שנפגעו מחימושים בלתי מזוהים מול חופי איחוד האמירויות, סמוך לפוג׳יירה.",
+      "סין מאשרת את קיומה של מערכת הרקטות WS-21 וחושפת פרטי אינטגרציה חדשים עבור מטוס הקרב החמקן J-35A."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFLICT"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Missile Likely Downed F-16 Near Hormuz; Iran Claims U.S. Friendly Fire",
+      "he": "טיל הפיל ככל הנראה את מטוס ה-F-16 סמוך למצר הורמוז; איראן טוענת לאש ידידותית של ארה״ב"
+     },
+     "s": {
+      "en": "New reports suggest the F-16 crash was caused by a missile strike, with Iran claiming it was an accidental shootdown by another U.S. aircraft.",
+      "he": "דיווחים חדשים מצביעים על כך שהתרסקות ה-F-16 נגרמה מפגיעת טיל; איראן טוענת כי מדובר בהפלה בשוגג על ידי מטוס אמריקאי אחר."
+     },
+     "what": {
+      "en": "Following the rescue of a U.S. Air Force F-16 pilot by an uncrewed drone boat, U.S. officials now state a missile likely downed the aircraft. Iran's Khatam al-Anbiya Central Headquarters claims their air defense data shows the missile was fired by another U.S. F-16, rather than Iranian forces. The incident occurred near the strategic Strait of Hormuz during a period of heightened regional tension.",
+      "he": "בעקבות חילוץ טייס ה-F-16 של חיל האוויר האמריקאי באמצעות כשב״ם (כלי שיט בלתי מאויש), גורמים רשמיים בארה״ב מציינים כעת כי טיל הפיל ככל הנראה את המטוס. המפקדה המרכזית 'ח'אתם אל-אנביה' של איראן טוענת כי נתוני ההגנה האווירית שלה מצביעים על כך שהטיל נורה על ידי מטוס F-16 אמריקאי אחר, ולא על ידי כוחות איראניים. התקרית אירעה סמוך למצר הורמוז האסטרטגי בשיאה של מתיחות אזורית."
+     },
+     "figs": {
+      "item": "F-16 Fighting Falcon",
+      "val": "1 aircraft lost",
+      "rep_date": "2026-12-05",
+      "en": "item: F-16 Fighting Falcon · val: 1 aircraft lost · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: F-16 Fighting Falcon · היקף: 1 aircraft lost · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The cause of the downing—whether hostile fire or a catastrophic friendly fire error—has major implications for U.S. air operations and rules of engagement in the Persian Gulf.",
+      "he": "לסיבת ההפלה — בין אם מדובר באש עוינת ובין אם בטעות קטסטרופלית של אש ידידותית — השלכות משמעותיות על הפעילות האווירית של ארה״ב ועל הוראות הפתיחה באש (ROE) במפרץ הפרסי."
+     },
+     "israel": {
+      "en": "The IAF closely monitors air combat incidents in the Gulf to understand evolving threats to F-16 platforms and regional electronic warfare conditions.",
+      "he": "חיל האוויר עוקב מקרוב אחר תקריות קרב אוויריות במפרץ כדי לנתח את האיומים המתפתחים על פלטפורמות ה-F-16 ואת תנאי הלוחמה האלקטרונית (ל״א) באזור."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/missile-likely-downed-f-16-near-hormuz-u-s-official-says/"
+      },
+      {
+       "t": "Sentdefender",
+       "u": "https://x.com/sentdefender/status/2129175727333371909"
+      }
+     ],
+     "geo": {
+      "lat": 26.56,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3877.jpg",
+     "note": {
+      "en": "UPDATE/CONFLICT — Verified via cited open source(s).",
+      "he": "UPDATE/CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Blog"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Submarine",
+     "typeHe": "צוללת",
+     "h": {
+      "en": "USS Arkansas (SSN 800) Completes First Round of Sea Trials",
+      "he": "הצוללת USS Arkansas (SSN 800) השלימה סבב ראשון של ניסויי ים"
+     },
+     "s": {
+      "en": "The newest Virginia-class attack submarine has finished initial sea trials and is expected to be delivered to the U.S. Navy by year-end.",
+      "he": "צוללת התקיפה החדשה ביותר מסדרת וירג׳יניה השלימה ניסויי ים ראשוניים וצפויה להימסר לצי האמריקאי עד סוף השנה."
+     },
+     "what": {
+      "en": "Huntington Ingalls Industries (HII) announced that the future USS Arkansas (SSN 800) successfully completed its first round of sea trials. The trials tested the submarine's systems, components, and propulsion. The vessel is a Block IV Virginia-class submarine, designed for a broad spectrum of open-ocean and littoral missions.",
+      "he": "חברת Huntington Ingalls Industries (HII) הודיעה כי הצוללת העתידית USS Arkansas (SSN 800) השלימה בהצלחה סבב ראשון של ניסויי ים. הניסויים בחנו את מערכות הצוללת, רכיביה ומערכת ההנעה. כלי השיט הוא צוללת מסדרת וירג׳יניה 'בלוק IV', המיועדת למגוון רחב של משימות במים עמוקים ובזירות חופיות (ליטורליות)."
+     },
+     "figs": {
+      "seller": "HII",
+      "buyer": "U.S. Navy",
+      "item": "Virginia-class SSN",
+      "val": "USD 3.4B (est)",
+      "rep_date": "2026-12-05",
+      "en": "seller: HII · buyer: U.S. Navy · item: Virginia-class SSN · val: USD 3.4B (est) · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: HII · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: Virginia-class SSN · היקף: USD 3.4B (est) · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The timely completion of trials for SSN 800 is critical for maintaining U.S. undersea superiority amid increasing global naval competition.",
+      "he": "השלמת הניסויים במועד עבור ה-SSN 800 קריטית לשימור העליונות התת-ימית של ארה״ב לנוכח התחרות הימית הגוברת בעולם."
+     },
+     "israel": {
+      "en": "Israel maintains strategic interest in U.S. submarine technology and deployment patterns as part of broader maritime security cooperation.",
+      "he": "ישראל מגלה עניין אסטרטגי בטכנולוגיית הצוללות האמריקאית ובדפוסי הפריסה שלהן, כחלק משיתוף פעולה רחב יותר בתחום הביטחון הימי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hii-says-virginia-class-submarine-arkansas-completes-first-round-of-sea-trials-is-on-track-for-u-s-navy-delivery/"
+      }
+     ],
+     "geo": {
+      "lat": 36.98,
+      "lng": -76.43,
+      "label_en": "Newport News, Virginia",
+      "label_he": "ניופורט ניוז, וירג׳יניה"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-class Submarine",
+       "name_he": "צוללת מסדרת וירג׳יניה",
+       "manufacturer": "HII / General Dynamics Electric Boat",
+       "country": "USA",
+       "category_en": "Nuclear-powered Attack Submarine",
+       "category_he": "צוללת תקיפה גרעינית"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/HII-says-Virginia-class-submarine-Arkansas-completes-first-round-of-sea-trials-is-on-track-for-U.S.-Navy-delivery-04.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Rocket Artillery",
+     "typeHe": "ארטילריה רקטית",
+     "h": {
+      "en": "China Confirms WS-21 Rocket System Designation Ahead of Zhuhai",
+      "he": "סין מאשרת את סימון מערכת הרקטות WS-21 לקראת המפגן האווירי בז׳והאי"
+     },
+     "s": {
+      "en": "CCTV footage has confirmed the existence of the WS-21 rocket system, a new addition to China's long-range precision strike arsenal.",
+      "he": "תיעוד של רשת CCTV אישר את קיומה של מערכת הרקטות WS-21, תוספת חדשה למערך התקיפה המדויקת לטווח ארוך של סין."
+     },
+     "what": {
+      "en": "State media (CCTV) has officially identified the WS-21 rocket system during preparations for the Zhuhai Airshow. The WS (WeiShi) family is known for long-range multiple launch rocket systems (MLRS), and the WS-21 appears to be an evolution in precision and mobility for the PLA's ground forces.",
+      "he": "התקשורת הממלכתית בסין (CCTV) זיהתה רשמית את מערכת הרקטות WS-21 במהלך ההכנות למפגן האווירי בז׳והאי. משפחת ה-WS (WeiShi) מוכרת בזכות מערכות רקטות רב-קניות (MLRS) לטווח ארוך, וה-WS-21 נראית כהתפתחות ברמת הדיוק והניידות עבור כוחות היבשה של צבא שחרור העם (PLA)."
+     },
+     "figs": {
+      "item": "WS-21 Rocket System",
+      "rep_date": "2026-12-05",
+      "en": "item: WS-21 Rocket System · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: WS-21 Rocket System · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The expansion of the WS series underscores China's focus on cost-effective, long-range precision fires that can challenge regional adversaries' ground and littoral defenses.",
+      "he": "הרחבת סדרת ה-WS מדגישה את המיקוד של סין ביכולות אש מדויקת לטווח ארוך ובעלות נמוכה, העשויות לאתגר את מערכי ההגנה היבשתיים והחופיים של יריבותיה באזור."
+     },
+     "israel": {
+      "en": "Israeli defense analysts track Chinese MLRS developments due to their frequent export to Middle Eastern actors and their impact on the global precision strike market.",
+      "he": "אנליסטים ביטחוניים ישראלים עוקבים מקרוב אחר פיתוחי משגרי הרקטות הרב-קניים (MLRS) הסיניים, על רקע ייצואם התדיר לגורמים במזרח התיכון והשפעתם על שוק התקיפה המדויקת העולמי."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino via X",
+       "u": "https://x.com/RupprechtDeino/status/2129173605485560191"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.42,
+      "label_en": "Zhuhai, China",
+      "label_he": "ז׳והאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "WS-21",
+       "name_he": "WS-21",
+       "manufacturer": "SCAIC",
+       "country": "China",
+       "category_en": "Multiple Launch Rocket System",
+       "category_he": "מערכת רקטות רב-קנית"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HYwuvpvaMAA09Pn.jpg?name=orig",
+     "photo_outlet": "RupprechtDeino via X"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Stealth Fighter",
+     "typeHe": "מטוס קרב חמקן",
+     "h": {
+      "en": "J-35A Stealth Fighter Reveals Integrated Boarding Ladder in New Footage",
+      "he": "מטוס הקרב החמקן J-35A חושף סולם עלייה מובנה בתיעוד חדש"
+     },
+     "s": {
+      "en": "New close-up footage of the J-35A shows an integrated boarding ladder, indicating a focus on operational autonomy and rapid deployment.",
+      "he": "צילומי תקריב חדשים של ה-J-35A חושפים סולם עלייה מובנה לתא הטייס, המעיד על דגש על עצמאות מבצעית ופריסה מהירה."
+     },
+     "what": {
+      "en": "Detailed imagery from the Zhuhai Airshow site has revealed that the J-35A stealth fighter features a built-in boarding ladder. This design choice, similar to the F-35, reduces the need for external ground support equipment, facilitating operations from austere or forward-deployed airfields.",
+      "he": "תיעוד מפורט מהסלון האווירי בז׳והאי חשף כי מטוס הקרב החמקן J-35A כולל סולם עלייה מובנה לתא הטייס. תכנון זה, בדומה ל-F-35, מצמצם את התלות בציוד קרקע תומך ומקל על פריסה והפעלה מבסיסים קדמיים או משדות תעופה בעלי תשתית דלה."
+     },
+     "figs": {
+      "item": "J-35A Stealth Fighter",
+      "rep_date": "2026-12-05",
+      "en": "item: J-35A Stealth Fighter · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: J-35A Stealth Fighter · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The J-35A's design maturity suggests China is nearing full-scale production and operational integration of its second stealth fighter platform.",
+      "he": "בשלות התכנון של ה-J-35A מעידה כי סין מתקרבת לייצור סדרתי מלא ולשילוב מבצעי של פלטפורמת הקרב החמקנית השנייה שלה."
+     },
+     "israel": {
+      "en": "The development of the J-35A is a key benchmark for Israeli intelligence in assessing the global proliferation of 5th-generation fighter capabilities.",
+      "he": "פיתוח ה-J-35A מהווה אבן בוחן מרכזית עבור קהילת המודיעין בישראל בהערכת התפוצה העולמית של יכולות מטוסי קרב מדור חמישי."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino via X",
+       "u": "https://x.com/RupprechtDeino/status/2129173572392251452"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.42,
+      "label_en": "Zhuhai, China",
+      "label_he": "ז׳והאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "J-35A",
+       "name_he": "J-35A",
+       "manufacturer": "Shenyang Aircraft Corporation",
+       "country": "China",
+       "category_en": "5th Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": ""
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 1 briefly noted.",
+     "No new Israeli industry contracts reported in this specific 60-minute window; focus shifted to regional security updates (F-16/Hormuz) and Chinese system debuts.",
+     "Country focus: UAE (D2), China (C1, B2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 1 בקצרה.",
+     "לא דווחו חוזים חדשים של התעשיות הביטחוניות הישראליות בחלון זמן זה; המיקוד עבר לעדכוני ביטחון אזוריים (F-16/הורמוז) וחשיפת מערכות סיניות.",
+     "מיקוד מדינות: איחוד האמירויות (D2), סין (C1, B2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "U.S. investigation into the F-16 downing cause and potential electronic warfare interference.",
+     "Further UKMTO reports on projectile types used in UAE tanker strikes.",
+     "Official performance specs for the WS-21 rocket system at Zhuhai.",
+     "Delivery timeline for USS Arkansas following successful trials."
+    ],
+    "he": [
+     "חקירת ארה״ב לגבי סיבת הפלת ה-F-16 והפרעות לוחמה אלקטרונית אפשריות.",
+     "דיווחים נוספים של UKMTO על סוגי העצמים ששימשו בתקיפות המכליות באיחוד האמירויות.",
+     "מפרטי ביצועים רשמיים של מערכת הרקטות WS-21 בז׳והאי.",
+     "לוח זמני המסירה של USS Arkansas בעקבות הניסויים המוצלחים."
+    ]
+   },
+   "edition_key": "2026-12-05-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3877.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Missile likely downed F-16 near Hormuz, U.S. official says",
+     "caption_he": "טיל הפיל ככל הנראה את מטוס ה-F-16 סמוך למצר הורמוז; איראן טוענת לאש ידידותית של ארה״ב",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "missile or projectile in flight at night",
+     "context_reason": "The image depicts a glowing projectile in flight, which is consistent with the story context of a missile strike or aerial engagement.",
+     "dimensions": "1400x921",
+     "local_src": "img/2026-12-05-1400/B1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/HII-says-Virginia-class-submarine-Arkansas-completes-first-round-of-sea-trials-is-on-track-for-U.S.-Navy-delivery-04.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The newest Virginia-class attack submarine, the future USS Arkansas (SSN 800), has finished its first round of sea trials and is on course to be handed to the U.S. Navy before the end of the year. HII",
+     "caption_he": "הצוללת USS Arkansas (SSN 800) השלימה סבב ראשון של ניסויי ים",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Virginia-class attack submarine at sea",
+     "context_reason": "The image depicts a Virginia-class submarine conducting sea trials, which directly corresponds to the article's subject matter.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-05-1400/D1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYwuvpvaMAA09Pn.jpg?name=orig",
+     "outlet": "RupprechtDeino via X",
+     "caption_en": "CCTV has decided, mercifully, to put me out of my misery and practically said it straight up: this is the WS-21.",
+     "caption_he": "סין מאשרת את סימון מערכת הרקטות WS-21 לקראת המפגן האווירי בז׳והאי",
+     "credit_en": "Photo via RupprechtDeino via X",
+     "credit_he": "תמונה דרך RupprechtDeino via X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Jet engine nozzle on display at an exhibition",
+     "context_reason": "The image shows a military-grade jet engine nozzle at an exhibition, which is consistent with the context of defense technology displays at events like Zhuhai.",
+     "dimensions": "1080x838",
+     "local_src": "img/2026-12-05-1400/C1.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HYxcHKHXkAAoR_p.png",
+     "outlet": "Sentdefender",
+     "caption_en": "UKMTO Reports Tankers Struck by Unidentified Projectiles off UAE Coast",
+     "caption_he": "סוכנות UKMTO מדווחת: מכליות נפגעו מחימושים בלתי מזוהים מול חופי איחוד האמירויות",
+     "credit_en": "Photo via Sentdefender",
+     "credit_he": "תמונה דרך Sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "UKMTO maritime security incident warning map",
+     "context_reason": "The image is an official UKMTO incident report graphic that directly illustrates the location and details of the maritime attack described in the story.",
+     "dimensions": "594x837",
+     "local_src": "img/2026-12-05-1400/D2.jpg"
+    }
+   }
+  },
   "2026-12-05-1300": {
    "date": "2026-12-05",
    "slot": "1300",
@@ -15239,8 +15633,8 @@
      "type": "Maritime Incident",
      "typeHe": "אירוע ימי / תקרית בכלי שיט",
      "h": {
-      "en": "Briefly noted: UKMTO Issues Alert as Engine Room Fire Strikes Tanker Off Fujairah, UAE",
-      "he": "בקצרה: ארגון UKMTO פרסם התרעה בעקבות שריפה בחדר המנועים של מכלית מול חופי פוג׳יירה, איחוד האמירויות"
+      "en": "UKMTO Reports Tankers Struck by Unidentified Projectiles off UAE Coast",
+      "he": "סוכנות UKMTO מדווחת: מכליות נפגעו מחימושים בלתי מזוהים מול חופי איחוד האמירויות"
      },
      "s": {
       "en": "UKMTO issued a security advisory after an oil tanker reported an engine room fire resulting in crew injuries approximately 9 nautical miles east of Fujairah, UAE.",
@@ -15254,7 +15648,7 @@
       "seller": "N/A",
       "buyer": "N/A",
       "item": "Commercial Oil Tanker Emergency",
-      "val": "N/A",
+      "val": "2 incidents",
       "deal_date": "2026-12-04",
       "rep_date": "2026-12-04",
       "en": "item: Commercial Oil Tanker Emergency · deal_date: 2026-12-04 · rep_date: 2026-12-04",
@@ -15272,6 +15666,10 @@
       {
        "t": "Sentdefender / UKMTO",
        "u": "https://x.com/sentdefender/status/2128837213320335868"
+      },
+      {
+       "t": "Sentdefender",
+       "u": "https://x.com/sentdefender/status/2129180074947572156"
       }
      ],
      "geo": {
@@ -15300,7 +15698,19 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1400"
+     ],
+     "_all_countries": [
+      "ae"
+     ],
+     "_merged_facts": [
+      "UKMTO issued a security advisory after an oil tanker reported an engine room fire resulting in crew injuries approximately 9 nautical miles east of Fujairah, UAE.",
+      "Two tankers were reportedly struck by unknown projectiles near Fujairah and Dibba; no casualties reported.",
+      "The United Kingdom Maritime Trade Operations (UKMTO) issued updates confirming that vessels were struck by unidentified projectiles off the east coast of the UAE. Incident 231-26 involved a projectile strike at approximately 1100 UTC, causing minor damage but "
+     ]
     },
     {
      "id": "A3",
