@@ -15450,7 +15450,30 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Aaronia-Hawk.jpg",
-     "photo_outlet": "EDR Magazine"
+     "photo_outlet": "EDR Magazine",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0900"
+     ],
+     "_all_countries": [
+      "de",
+      "ua"
+     ],
+     "_merged_facts": [
+      "German firm Aaronia is preparing to deliver its passive RF-based drone detection system to the Ukrainian Armed Forces.",
+      "German firm Aaronia is preparing to deliver its AARTOS Hawk T1 passive RF signal surveillance and drone detection system to Ukraine.",
+      "The system, unveiled at Eurosatory, provides advanced drone detection capabilities and is now being deployed to support Ukrainian defense efforts."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Aaronia Ready to Deliver AARTOS Hawk T1 to Ukraine",
+        "he": "ארוניה נערכת לספק את מערכת AARTOS Hawk T1 לאוקראינה"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-05-0900"
+      }
+     ]
     },
     {
      "id": "B2",
@@ -18099,16 +18122,28 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-1800"
+      "2026-12-04-1800",
+      "2026-12-05-0900"
      ],
      "_all_countries": [
       "id"
      ],
      "_merged_facts": [
       "PT PAL Indonesia successfully launched a torpedo from its KSOT autonomous submarine off the coast of East Java. The test was supported by the LPD KRI Makassar.",
-      "The KSOT (Kapal Selam Otonom Tanpa Awak) is an indigenously developed autonomous underwater vehicle (AUV). The test involved the successful separation and firing of a torpedo while submerged, supported by the LPD KRI Makassar. This milestone validates the plat"
+      "The KSOT (Kapal Selam Otonom Tanpa Awak) is an indigenously developed autonomous underwater vehicle (AUV). The test involved the successful separation and firing of a torpedo while submerged, supported by the LPD KRI Makassar. This milestone validates the plat",
+      "PT PAL Indonesia successfully executed the first open-water torpedo test from its KSOT autonomous submarine. The test was conducted in coordination with the LPD KRI Makassar."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+        "he": "אינדונזיה מבצעת ניסוי טורפדו ראשון במים פתוחים מצוללת KSOT"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-0900"
+      }
      ]
     }
    ],
@@ -30538,11 +30573,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-1300",
       "2026-12-04-0400",
-      "2026-12-04-1900"
+      "2026-12-04-1900",
+      "2026-12-05-0900"
      ],
      "_all_countries": [
       "il"
@@ -30576,6 +30612,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-04-1900"
+      },
+      {
+       "h": {
+        "en": "Elbit Systems Unveils New Counter-UAS Effectors and Ammunition",
+        "he": "אלביט מערכות חושפת אמצעי יירוט וחימוש חדשים להגנה נגד כטב״מים"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-05-0900"
       }
      ]
     },
