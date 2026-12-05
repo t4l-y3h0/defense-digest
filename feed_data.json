@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-0100",
+ "updated_at": "2026-12-05-0200",
  "dates": [
+  "2026-12-05-0200",
   "2026-12-05-0100",
   "2026-12-05-0000",
   "2026-12-04-2300",
@@ -4850,6 +4851,262 @@
   }
  ],
  "digests": {
+  "2026-12-05-0200": {
+   "date": "2026-12-05",
+   "slot": "0200",
+   "wstart": "2026-12-04T23:03:00Z",
+   "wend": "2026-12-05T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "US F-16 crashes near Strait of Hormuz; pilot rescued by drone boat.",
+      "Dominion Dynamics secures C$17M contract for Royal Canadian Navy minehunter.",
+      "Raytheon delivers 10,000th Tomahawk missile to US Navy."
+     ],
+     "he": [
+      "מטוס F-16 אמריקאי התרסק סמוך למצר הורמוז; הטייס חולץ על ידי כלי שיט בלתי מאויש (כשב״ם).",
+      "חברת Dominion Dynamics זכתה בחוזה בשווי 17 מיליון דולר קנדי לבניית כלי שיט בלתי מאויש לציד מוקשים עבור הצי המלכותי הקנדי.",
+      "חברת Raytheon סיפקה את טיל ה-Tomahawk ה-10,000 לצי האמריקאי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Incident",
+     "typeHe": "תקרית ימית",
+     "h": {
+      "en": "US F-16 Crashes Near Strait of Hormuz, Pilot Rescued by Drone Boat",
+      "he": "מטוס F-16 אמריקאי התרסק סמוך למצר הורמוז, הטייס חולץ על ידי כלי שיט בלתי מאויש"
+     },
+     "s": {
+      "en": "A US Air Force F-16 fighter jet crashed during a mission near the Strait of Hormuz. The pilot successfully ejected and was recovered by an uncrewed surface vessel.",
+      "he": "מטוס קרב מסוג F-16 של חיל האוויר האמריקאי התרסק במהלך משימה סמוך למצר הורמוז. הטייס נטש בהצלחה וחולץ על ידי כלי שיט בלתי מאויש."
+     },
+     "what": {
+      "en": "The aircraft went down in the contested waterway on Friday. While the cause of the crash remains under investigation, the successful rescue by a drone boat highlights the increasing role of autonomous systems in maritime search and rescue operations.",
+      "he": "המטוס התרסק בנתיב השיט השנוי במחלוקת ביום שישי. בעוד סיבת ההתרסקות נותרה תחת חקירה, החילוץ המוצלח על ידי כלי שיט בלתי מאויש מדגיש את התפקיד הגובר של מערכות אוטונומיות במשימות חיפוש והצלה ימיות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "USAF",
+      "item": "F-16 Fighting Falcon",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-05",
+      "en": "buyer: USAF · item: F-16 Fighting Falcon · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+      "he": "רוכש/מפעיל: USAF · מערכת/פרויקט: F-16 Fighting Falcon · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The incident underscores the high-stakes operational environment in the Strait of Hormuz and the utility of autonomous assets in rapid response scenarios.",
+      "he": "התקרית מדגישה את סביבת הפעילות המתוחה במצר הורמוז ואת התועלת בנכסים אוטונומיים בתרחישי תגובה מהירה."
+     },
+     "israel": {
+      "en": "The Strait of Hormuz remains a critical theater for regional security, directly impacting Israeli maritime interests.",
+      "he": "מצר הורמוז נותר זירה קריטית לביטחון האזורי, המשפיעה ישירות על האינטרסים הימיים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/"
+      }
+     ],
+     "geo": {
+      "lat": 26.56,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Single-engine supersonic fighter.",
+       "specs_he": "מטוס קרב על-קולי חד-מנועי."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120442.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "US F-16 fighter jet.",
+     "photo_caption_he": "מטוס קרב F-16 אמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Procurement",
+     "typeHe": "רכש ימי",
+     "h": {
+      "en": "Dominion Dynamics to Build Drone Minehunter for Royal Canadian Navy",
+      "he": "חברת Dominion Dynamics תבנה כלי שיט בלתי מאויש לציד מוקשים עבור הצי המלכותי הקנדי"
+     },
+     "s": {
+      "en": "Ottawa-based startup Dominion Dynamics has won a C$17 million contract to develop an uncrewed minehunting vessel. The project draws lessons from recent maritime conflicts in Ukraine and Iran.",
+      "he": "חברת ההזנק (סטארטאפ) הביטחונית Dominion Dynamics מאוטווה זכתה בחוזה בשווי 17 מיליון דולר קנדי לפיתוח כלי שיט בלתי מאויש לציד מוקשים. הפרויקט מפיק לקחים מעימותים ימיים אחרונים באוקראינה ובאיראן."
+     },
+     "what": {
+      "en": "The contract marks the first major naval win for the startup, focusing on autonomous mine countermeasures to enhance the Royal Canadian Navy's capabilities in contested waters.",
+      "he": "החוזה מסמן את הזכייה הימית המשמעותית הראשונה של חברת ההזנק, תוך התמקדות באמצעי נגד אוטונומיים למוקשים כדי לשפר את יכולות הצי המלכותי הקנדי במים מאוימים."
+     },
+     "figs": {
+      "seller": "Dominion Dynamics",
+      "buyer": "Royal Canadian Navy",
+      "item": "Uncrewed Minehunting Vessel",
+      "val": "CAD 17M",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-05",
+      "en": "seller: Dominion Dynamics · buyer: Royal Canadian Navy · item: Uncrewed Minehunting Vessel · val: CAD 17M · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Dominion Dynamics · רוכש/מפעיל: Royal Canadian Navy · מערכת/פרויקט: Uncrewed Minehunting Vessel · היקף: CAD 17M · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Autonomous minehunting is becoming a critical requirement for modern navies facing asymmetric threats.",
+      "he": "ציד מוקשים אוטונומי הופך לדרישה קריטית עבור ציים מודרניים המתמודדים עם איומים א-סימטריים."
+     },
+     "israel": {
+      "en": "Israel maintains advanced expertise in autonomous maritime systems, often collaborating with international partners on similar technologies.",
+      "he": "ישראל מחזיקה במומחיות מתקדמת במערכות ימיות אוטונומיות, ולעיתים קרובות משתפת פעולה עם שותפים בינלאומיים בטכנולוגיות דומות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/dominion-dynamics-to-build-drone-minehunter-for-royal-canadian-navy-citing-lessons-from-ukraine-and-iran/"
+      }
+     ],
+     "geo": {
+      "lat": 45.42,
+      "lng": -75.69,
+      "label_en": "Ottawa, Canada",
+      "label_he": "אוטווה, קנדה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-0200__d2",
+       "name_en": "Uncrewed Minehunting Vessel",
+       "name_he": "Uncrewed Minehunting Vessel (רכש ימי)",
+       "manufacturer": "Dominion Dynamics",
+       "country": "CA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Dominion Dynamics · buyer: Royal Canadian Navy · item: Uncrewed Minehunting Vessel · val: CAD 17M · deal_date: 2026-12-04 · rep_date: 2026-12-05",
+       "specs_he": "יצרן/ספק: Dominion Dynamics · רוכש/מפעיל: Royal Canadian Navy · מערכת/פרויקט: Uncrewed Minehunting Vessel · היקף: CAD 17M · תאריך: 2026-12-04 · דיווח: 2026-12-05"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Dominion-Dynamics-to-build-drone-minehunter-for-Royal-Canadian-Navy-citing-lessons-from-Ukraine-and-Iran.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Investigation into F-16 crash cause.",
+     "Expansion of autonomous minehunting fleets.",
+     "Tomahawk production rates.",
+     "Regional tensions in the Strait of Hormuz."
+    ],
+    "he": [
+     "חקירת סיבת התרסקות ה-F-16.",
+     "התרחבות ציי ציד מוקשים אוטונומיים.",
+     "קצבי ייצור הטומהוק.",
+     "מתיחות אזורית במצר הורמוז."
+    ]
+   },
+   "edition_key": "2026-12-05-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120442.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US F-16 fighter jet.",
+     "caption_he": "מטוס קרב F-16 אמריקאי.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US Air Force F-16 Fighting Falcon in flight",
+     "context_reason": "The image depicts an F-16 fighter jet, which is the primary military system mentioned in the story headline and summary.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-05-0200/D1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Dominion-Dynamics-to-build-drone-minehunter-for-Royal-Canadian-Navy-citing-lessons-from-Ukraine-and-Iran.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Dominion Dynamics, a defence technology start-up founded in Ottawa only last year, has won its first major naval contract: a C$17 million deal to build a crewless minehunting vessel for the Royal Canadian Navy (RCN). The system is designed to search the seabed and find and identify mines without putting sailors at risk.",
+     "caption_he": "חברת Dominion Dynamics תבנה כלי שיט בלתי מאויש לציד מוקשים עבור הצי המלכותי הקנדי",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Uncrewed surface vessel (USV) at sea",
+     "context_reason": "The image depicts an uncrewed surface vessel, which directly illustrates the type of technology described in the article regarding the Royal Canadian Navy's new minehunting contract.",
+     "dimensions": "1200x630",
+     "local_src": "img/2026-12-05-0200/D2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/08/RTX-secures-22.9-billion-Tomahawk-deal-as-U.S.-Navy-moves-to-accelerate-missile-deliveries-and-expand-munitions-production.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Tomahawk missile production.",
+     "caption_he": "ייצור טילי טומהוק.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US Navy Arleigh Burke-class destroyer launching a Tomahawk cruise missile",
+     "context_reason": "The image depicts a US Navy destroyer firing a Tomahawk missile, which is the exact weapon system and context described in the article.",
+     "dimensions": "900x554",
+     "local_src": "img/2026-12-05-0200/C1.jpg"
+    }
+   }
+  },
   "2026-12-05-0100": {
    "date": "2026-12-05",
    "slot": "0100",
@@ -13297,6 +13554,10 @@
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/raytheon-delivers-10000th-tomahawk-to-u-s-navy-speeds-up-production-and-develops-new-nuclear-cruise-missile/"
       }
      ],
      "systems": [
@@ -13324,7 +13585,29 @@
       "lng": -76.9541,
       "label_en": "United States (Pentagon / DoD)",
       "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Raytheon celebrated the delivery of its 10,000th Tomahawk cruise missile, a milestone reflecting four decades of production and combat use.",
+      "Raytheon has reached a milestone by delivering its 10,000th Tomahawk cruise missile to the US Navy. The company is currently accelerating production and developing a new nuclear-capable variant.",
+      "The delivery underscores the continued reliance on the Tomahawk platform for long-range strike missions. Raytheon is also working on next-generation upgrades to maintain the missile's relevance in modern combat."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Raytheon Delivers 10,000th Tomahawk Missile to US Navy",
+        "he": "Raytheon סיפקה את טיל ה-Tomahawk ה-10,000 לצי האמריקאי"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-05-0200"
+      }
+     ]
     },
     {
      "id": "D1",
