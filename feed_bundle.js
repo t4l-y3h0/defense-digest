@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1200",
+ "updated_at": "2026-12-05-1300",
  "dates": [
+  "2026-12-05-1300",
   "2026-12-05-1200",
   "2026-12-05-1130",
   "2026-12-05-1000",
@@ -4857,6 +4858,234 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-1300": {
+   "date": "2026-12-05",
+   "slot": "1300",
+   "wstart": "2026-12-05T10:03:00Z",
+   "wend": "2026-12-05T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Boeing MQ-28 Ghost Bat Conducts First Small Diameter Bomb Release",
+      "North Korea's First Nuclear Submarine in Final Construction Stage",
+      "Country Focus (Germany): Fifth P-8A Poseidon Arrives in Nordholz",
+      "Blighter Unveils BlighterNexus Link for Large-Scale Radar Networking"
+     ],
+     "he": [
+      "כטב״ם הליווי הקרבי MQ-28 Ghost Bat של בואינג ביצע הטלה ראשונה של פצצת SDB",
+      "הצוללת הגרעינית הראשונה של צפון קוריאה בשלבי בנייה סופיים",
+      "מיקוד מדינה (גרמניה): מטוס ה-P-8A פוסידון החמישי נחת בנורדהולץ",
+      "חברת Blighter חשפה את BlighterNexus Link לרישות מכ״מים רחב היקף"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "CCA",
+     "typeHe": "כטב״ם ליווי קרבי",
+     "h": {
+      "en": "Boeing MQ-28 Ghost Bat Conducts First Small Diameter Bomb Release",
+      "he": "כטב״ם הליווי הקרבי MQ-28 Ghost Bat של בואינג ביצע הטלה ראשונה של פצצת SDB"
+     },
+     "s": {
+      "en": "The Collaborative Combat Aircraft (CCA) successfully released a Small Diameter Bomb (SDB) against a ground target during testing.",
+      "he": "כלי הטיס הקרבי השיתופי (CCA) הטיל בהצלחה פצצת SDB לעבר מטרה קרקעית במהלך ניסוי"
+     },
+     "what": {
+      "en": "Boeing’s MQ-28 Ghost Bat has achieved its first air-to-ground weapon release, dropping a Small Diameter Bomb (SDB) from its internal weapons bay. This test demonstrates the platform's evolving strike capabilities as it moves toward operational service with the Royal Australian Air Force and potential integration with U.S. Air Force programs.",
+      "he": "כטב״ם ה-MQ-28 Ghost Bat של בואינג רשם הטלה ראשונה של חימוש אוויר-קרקע, כאשר שחרר פצצת SDB מתא החימוש הפנימי שלו. הניסוי מדגים את התפתחות יכולות התקיפה של הפלטפורמה לקראת כניסה לשירות מבצעי בחיל האוויר המלכותי האוסטרלי ושילוב אפשרי בתוכניות של חיל האוויר של ארה״ב."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "RAAF",
+      "item": "MQ-28 Ghost Bat",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: Boeing · buyer: RAAF · item: MQ-28 Ghost Bat · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: RAAF · מערכת/פרויקט: MQ-28 Ghost Bat · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "This milestone validates the MQ-28's utility as a lethal wingman capable of performing complex strike missions alongside manned fighters, reducing risk to human pilots.",
+      "he": "אבן דרך זו מאששת את תועלתו של ה-MQ-28 ככטב״ם ליווי קרבי קטלני, המסוגל לבצע משימות תקיפה מורכבות לצד מטוסי קרב מאוישים תוך צמצום הסיכון לטייסים."
+     },
+     "israel": {
+      "en": "Israel is closely monitoring CCA developments for potential integration with its F-35I 'Adir' fleet to enhance multi-domain strike capabilities.",
+      "he": "ישראל עוקבת מקרוב אחר פיתוחי כלי הטיס הקרביים השיתופיים (CCA) לצורך שילוב אפשרי במערך ה״אדיר״ (F-35I), במטרה להעצים את יכולות התקיפה הרב-ממדיות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon"
+      }
+     ],
+     "geo": {
+      "lat": -31.2,
+      "lng": 136.8,
+      "label_en": "Woomera Test Range, Australia",
+      "label_he": "טווח הניסויים וומרה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-28 Ghost Bat",
+       "name_he": "MQ-28 גוסט באט",
+       "manufacturer": "Boeing Australia",
+       "country": "Australia",
+       "category_en": "Collaborative Combat Aircraft",
+       "category_he": "כלי טיס קרבי שיתופי",
+       "specs_en": "Range: 3,700 km; Internal weapons bay; AI-driven autonomous flight.",
+       "specs_he": "טווח: 3,700 ק״מ; תא חימוש פנימי; טיסה אוטונומית מבוססת בינה מלאכותית."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/MQ28-ghost-bat-release.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Boeing via TWZ",
+     "photo_credit_he": "תמונה: בואינג דרך TWZ",
+     "photo_caption_en": "The MQ-28 Ghost Bat releases a Small Diameter Bomb during a test flight.",
+     "photo_caption_he": "כטב״ם ה-MQ-28 Ghost Bat מטיל פצצת SDB במהלך טיסת ניסוי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/MQ28-ghost-bat-release.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The MQ-28 Ghost Bat releases a Small Diameter Bomb during a test flight.",
+     "caption_he": "כטב״ם ה-MQ-28 Ghost Bat מטיל פצצת SDB במהלך טיסת ניסוי.",
+     "credit_en": "Photo: Boeing via TWZ",
+     "credit_he": "תמונה: בואינג דרך TWZ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing MQ-28 Ghost Bat and Small Diameter Bomb",
+     "context_reason": "The image directly depicts the MQ-28 Ghost Bat aircraft and the Small Diameter Bomb mentioned in the headline.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-05-1300/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/NORTH-KOREAN-NUCLEAR-SUB.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Satellite imagery and state media suggest rapid progress on the new submarine class.",
+     "caption_he": "צילומי לוויין ודיווחים בתקשורת הממלכתית מצביעים על התקדמות מהירה בבניית סדרת הצוללות החדשה.",
+     "credit_en": "Photo: KCNA via TWZ",
+     "credit_he": "תמונה: KCNA דרך TWZ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "North Korean submarine under construction",
+     "context_reason": "The image depicts a large submarine hull in a shipyard facility, which directly corresponds to the subject matter of the article regarding North Korea's submarine development.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-05-1300/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Seefernaufklaerer-P-8A-Poseidon_Bild_Bundeswehr_Bjoern-M.jpeg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The fifth German P-8A Poseidon arrives at its home base.",
+     "caption_he": "מטוס ה-P-8A פוסידון הגרמני החמישי נוחת בבסיס האם שלו.",
+     "credit_en": "Photo: German Navy via Hartpunkt",
+     "credit_he": "תמונה: הצי הגרמני דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "German Navy P-8A Poseidon aircraft on the tarmac",
+     "context_reason": "The image directly depicts the P-8A Poseidon aircraft in German Navy livery, which is the exact subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1300/D2.jpg"
+    },
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/BlighterNexus-Link-Diagram-scaled-1-300x200.png",
+     "outlet": "EDR Magazine",
+     "caption_en": "Diagram showing the BlighterNexus Link architecture for multi-radar integration.",
+     "caption_he": "תרשים המציג את ארכיטקטורת BlighterNexus Link לשילוב ריבוי מכ״מים.",
+     "credit_en": "Image: Blighter via EDR",
+     "credit_he": "איור: בלייטר דרך EDR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Technical network architecture diagram of BlighterNexus Link system",
+     "context_reason": "The image is a technical diagram directly illustrating the networking architecture of the BlighterNexus Link system described in the article.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-05-1300/A1.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Machina-Labs-RoboCraftsman-Platform_20251-e1796410375516-1024x576.jpeg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Machina Labs' robotic platform designed for rapid aerospace component manufacturing.",
+     "caption_he": "הפלטפורמה הרובוטית של Machina Labs המיועדת לייצור מהיר של רכיבי תעופה וחלל.",
+     "credit_en": "Photo: Machina Labs via Breaking Defense",
+     "credit_he": "תמונה: מאשינה לאבס דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Machina Labs RoboCraftsman robotic manufacturing platform",
+     "context_reason": "The image shows the specific AI-driven robotic manufacturing technology described in the article as being used for JASSM component production.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-05-1300/C1.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ima_8be6e99-scaled.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "Representatives from Naval Group and ASMAR signing the MoU in Chile.",
+     "caption_he": "נציגי Naval Group ו-ASMAR במעמד החתימה על מזכר ההבנות בצ׳ילה.",
+     "credit_en": "Photo: Naval Group via Naval News",
+     "credit_he": "תמונה: נאבאל גרופ דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Representatives from Naval Group and ASMAR signing a Memorandum of Understanding",
+     "context_reason": "The image shows the official signing ceremony between the two entities mentioned in the headline, which is standard and relevant for defense news coverage.",
+     "dimensions": "1600x1445",
+     "local_src": "img/2026-12-05-1300/D3.jpg"
+    },
+    "B2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/55687842503_64aae1ef4f_o.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "The Polaris UAV is designed for rapid deployment in tactical environments.",
+     "caption_he": "כטב״ם ה-Polaris מיועד לפריסה מהירה בסביבות לחימה טקטיות.",
+     "credit_en": "Photo: FlyFocus via EDR",
+     "credit_he": "תמונה: פליי-פוקוס דרך EDR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Polaris UAV displayed at a Polish Ministry of Defence event",
+     "context_reason": "The image shows the specific UAV system mentioned in the headline in front of a Polish Ministry of Defence backdrop, directly illustrating the procurement announcement.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-05-1300/B2.jpg"
+    }
+   }
+  },
   "2026-12-05-1200": {
    "date": "2026-12-05",
    "slot": "1200",
@@ -7668,7 +7897,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Advanced defense manufacturing startup Machina Labs announced it will open an AI-automated robotics facility in Huntsville, Alabama, initially focused on producing structural sheet metal components for the AGM-158 JASSM cruise missile.",
+      "The new Huntsville facility will use AI-driven robotics to accelerate production of JASSM cruise missile parts.",
+      "Machina Labs has announced plans to open a new AI-powered robotics factory in Huntsville, Alabama. The facility will initially focus on producing components for the JASSM cruise missile, utilizing advanced robotic forming technology that does not require tradi"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Machina Labs to Build AI-Powered Robotics Factory for JASSM Components",
+        "he": "חברת Machina Labs תקים מפעל רובוטיקה מבוסס בינה מלאכותית לייצור רכיבי JASSM."
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-05-1300"
+      }
+     ]
     },
     {
      "id": "A3",
@@ -12229,10 +12480,11 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏מפעילה: צפון קוריאה • פלטפורמה: צוללת טילים גרעינית 8,700 טון (SSGN) • סטטוס: גוף חיצוני בשלבי השלמה סופיים; התקנת כור טרם אומתה • מקור: DIA דרום קוריאה • תאריך: ‪04.12.2026‬."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-2300",
-      "2026-12-05-1000"
+      "2026-12-05-1000",
+      "2026-12-05-1300"
      ],
      "_all_countries": [
       "kp",
@@ -12259,6 +12511,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Aviation_Intel",
        "edition": "2026-12-05-1000"
+      },
+      {
+       "h": {
+        "en": "North Korea's First Nuclear Submarine in Final Construction Stage",
+        "he": "הצוללת הגרעינית הראשונה של צפון קוריאה בשלבי בנייה סופיים"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-1300"
       }
      ]
     },
@@ -14526,10 +14786,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-2000",
-      "2026-12-05-0500"
+      "2026-12-05-0500",
+      "2026-12-05-1300"
      ],
      "_all_countries": [
       "de"
@@ -14555,6 +14816,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defense News",
        "edition": "2026-12-05-0500"
+      },
+      {
+       "h": {
+        "en": "Country Focus (Germany): Fifth P-8A Poseidon Arrives in Nordholz",
+        "he": "מיקוד מדינה (גרמניה): מטוס ה-P-8A פוסידון החמישי הגיע לנורדהולץ"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-05-1300"
       }
      ]
     },
@@ -14750,7 +15019,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1300"
+     ],
+     "_all_countries": [
+      "gb"
+     ],
+     "_merged_facts": [
+      "Blighter Surveillance Systems released BlighterNexus Link, a software-defined architecture capable of linking over 100 electronically scanned array radars for integrated ground and low-altitude counter-drone sensing.",
+      "New technology enables secure networking of over 100 radars to create a unified surveillance picture.",
+      "Blighter Surveillance Systems has launched BlighterNexus Link, a resilient networking solution designed to connect more than 100 ground-based electronic-scanning array (ESA) radars. The system ensures secure data transmission and provides a comprehensive, wide"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Blighter Unveils BlighterNexus Link for Large-Scale Radar Networking",
+        "he": "חברת Blighter חשפה את BlighterNexus Link לקישוריות מכ״מים רחבת-היקף."
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-05-1300"
+      }
+     ]
     },
     {
      "id": "B2",
@@ -14829,9 +15120,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-2000"
+      "2026-12-04-2000",
+      "2026-12-05-1300"
      ],
      "_all_countries": [
       "pl"
@@ -14849,6 +15141,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "EDR Magazine",
        "edition": "2026-12-04-2000"
+      },
+      {
+       "h": {
+        "en": "FlyFocus Secures First Polaris Reconnaissance UAV Order from Poland",
+        "he": "חברת FlyFocus זכתה בהזמנה ראשונה מפולין לכטב״ם הסיור Polaris"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-05-1300"
       }
      ]
     },
@@ -21003,11 +21303,12 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Naval News",
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-04-0600",
       "2026-12-04-1200",
-      "2026-12-05-0600"
+      "2026-12-05-0600",
+      "2026-12-05-1300"
      ],
      "_all_countries": [
       "cl",
