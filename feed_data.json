@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1900",
+ "updated_at": "2026-12-05-2000",
  "dates": [
+  "2026-12-05-2000",
   "2026-12-05-1900",
   "2026-12-05-1800",
   "2026-12-05-1700",
@@ -4865,6 +4866,329 @@
   }
  ],
  "digests": {
+  "2026-12-05-2000": {
+   "date": "2026-12-05",
+   "slot": "2000",
+   "wstart": "2026-12-05T17:03:00Z",
+   "wend": "2026-12-05T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli Air Force AH-64 Apache helicopters from the 190th Squadron executed precise strikes against six armed cell members near the Syrian border fence.",
+      "Germany provided immediate additional deliveries of IRIS-T SLM air defense interceptor missiles to Ukraine from active Bundeswehr stocks.",
+      "Poland's PGZ signed a technology transfer agreement with Anduril Industries to manufacture Barracuda-500 long-range cruise missiles domestically."
+     ],
+     "he": [
+      "מסוקי קרב מסוג AH-64 אפאצ׳י של טייסת 190 בחיל האוויר ביצעו תקיפות מדויקות וחיסלו שישה חמושים בסמוך לגדר הגבול עם סוריה.",
+      "גרמניה העבירה באופן מיידי מיירטים נוספים למערכת ההגנה האווירית IRIS-T SLM לאוקראינה מתוך המלאים המבצעיים של הבונדסוור.",
+      "קונצרן PGZ הפולני חתם על הסכם העברת טכנולוגיה עם חברת Anduril לייצור מקומי של טילי שיוט לטווח ארוך מסוג Barracuda-500."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Attack Helicopters",
+     "typeHe": "מסוקי קרב",
+     "h": {
+      "en": "IAF 190th Squadron Apache Helicopters Neutralize Armed Cell on Syrian Border",
+      "he": "מסוקי אפאצ׳י של טייסת 190 חיסלו חוליית חמושים בגבול סוריה."
+     },
+     "s": {
+      "en": "Israeli Air Force AH-64 Apache helicopters engaged and eliminated six armed insurgents attempting to approach the Golan border fence. Cockpit audio recorded close-quarters air-to-ground coordination near friendly ground positions.",
+      "he": "מסוקי קרב מסוג AH-64 אפאצ׳י של טייסת 190 בחיל האוויר תקפו וחיסלו שישה מחבלים חמושים שניסו להתקרב לגדר הגבול ברמת הגולן. קולות הקשר תיעדו תיאום אוויר-קרקע הדוק בסמוך לכוחותינו."
+     },
+     "what": {
+      "en": "The IDF released cockpit footage and audio logs showing Apache attack helicopters from the 190th Squadron engaging six armed gunmen near the Israeli-Syrian border fence. Golan Brigade (474) commander confirmed that ground forces and air support coordinated pinpoint strikes to prevent a major cross-border raid.",
+      "he": "צה״ל פרסם תיעוד מקוקפיט מסוקי הקרב וקולות קשר המציגים את לוחמי טייסת 190 מחסלים שישה חמושים שהתקרבו לגדר המערכת בדרום סוריה. מפקד חטיבת הגולן (474) אישר כי הכוחות פעלו בשילוב זרועות מדויק ומנעו פיגוע חדירה משמעותי."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Israeli Air Force",
+      "item": "AH-64 Apache Attack Helicopters",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Boeing · buyer: Israeli Air Force · item: AH-64 Apache Attack Helicopters · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Israeli Air Force · מערכת/פרויקט: AH-64 Apache Attack Helicopters · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Highlights the rapid reaction capability and precise air-ground integration of Israeli defense forces along volatile northern frontiers.",
+      "he": "האירוע ממחיש את כושר התגובה המהיר והשילוב המבצעי ההדוק בין כוחות היבשה למסוקי חיל האוויר לאורך גבולות הצפון."
+     },
+     "israel": {
+      "en": "Direct IDF operational action conducted by IAF 190th Squadron protecting northern communities.",
+      "he": "פעילות מבצעית ישירה של צה״ל וטייסת 190 להגנה על יישובי הצפון."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian / X",
+       "u": "https://x.com/manniefabian/status/2129270828978073753"
+      },
+      {
+       "t": "IDF Official / X",
+       "u": "https://x.com/idfonline/status/2129271242137997511"
+      }
+     ],
+     "geo": {
+      "lat": 33.12,
+      "lng": 35.82,
+      "label_en": "Golan Heights Border, Israel/Syria",
+      "label_he": "גבול רמת הגולן, ישראל/סוריה"
+     },
+     "systems": [
+      {
+       "name_en": "AH-64 Apache",
+       "name_he": "AH-64 אפאצ׳י",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Attack Helicopter",
+       "category_he": "מסוק קרב",
+       "specs_en": "Twin-turboshaft attack helicopter equipped with M230 30mm chain gun and Spike/Hellfire missiles.",
+       "specs_he": "מסוק קרב דו-מנועי החמוש בתותח 30 מ״מ מסוג M230 ובטילי ספייק או הלפייר."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "IDF / X",
+     "photo_credit_en": "Photo: IDF Official",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "IDF Apache helicopter engaging targets along the Syrian border.",
+     "photo_caption_he": "מסוק אפאצ׳י של חיל האוויר בעת תקיפת מטרות בגבול סוריה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS / Drone Strike",
+     "typeHe": "התקפת כטב״ם",
+     "h": {
+      "en": "Briefly Noted: Russian Drone Strike Hits Residential Building in Pyriatyn, Poltava Region",
+      "he": "בקיצור: תקיפת כטב״ם רוסי פגעה במבנה מגורים בפיריאטין, מחוז פולטבה."
+     },
+     "s": {
+      "en": "A Russian strike drone hit a two-story residential building in Pyriatyn, Poltava region, triggering fires and injuring three civilians.",
+      "he": "כטב״ם תקיפה רוסי פגע בבניין מגורים דו-קומתי בפיריאטין שבמחוז פולטבה, גרם לדליקות ופצע שלושה אזרחים."
+     },
+     "what": {
+      "en": "Ukrainian emergency services reported that a Russian kamikaze drone struck a residential complex in Pyriatyn, Poltava Oblast, setting the building ablaze and injuring three individuals, including a child.",
+      "he": "שירותי החירום של אוקראינה דיווחו כי כטב״ם מתאבד (חימוש משוטט) רוסי פגע במתחם מגורים בפיריאטין, מחוז פולטבה, העלה את המבנה באש ופצע שלושה בני אדם, בהם ילד."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "N/A",
+      "item": "Attack Uncrewed Aerial Vehicle",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Russia · item: Attack Uncrewed Aerial Vehicle · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Russia · מערכת/פרויקט: Attack Uncrewed Aerial Vehicle · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Illustrates ongoing Russian strikes targeting Ukrainian inland towns and highlights Ukraine's urgent demand for short-range point-defense counter-UAS systems.",
+      "he": "ממחיש את המשך התקיפות הרוסיות נגד עיירות בפנים המדינה באוקראינה, ומדגיש את הצורך הדחוף של קייב במערכות הגנה נקודתיות לטווח קצר נגד כטב״מים (C-UAS)."
+     },
+     "israel": {
+      "en": "Highlights the persistent global threat posed by kamikaze drones against civilian infrastructure.",
+      "he": "מדגיש את האיום הגלובלי המתמשך הנשקף מכטב״מים מתאבדים (חימוש משוטט) נגד תשתיות אזרחיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192079-russian-drone-strike-sets-residential-building-ablaze-in-pyriatyn-injures-three.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.24,
+      "lng": 32.51,
+      "label_en": "Pyriatyn, Ukraine",
+      "label_he": "פיריאטין, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-2000__a2",
+       "name_en": "Attack Uncrewed Aerial Vehicle",
+       "name_he": "Attack Uncrewed Aerial Vehicle (התקפת כטב״ם)",
+       "manufacturer": "Russia",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Russia · item: Attack Uncrewed Aerial Vehicle · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+       "specs_he": "יצרן/ספק: Russia · מערכת/פרויקט: Attack Uncrewed Aerial Vehicle · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796484195-249.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: SES of Ukraine via Ukrinform",
+     "photo_credit_he": "תמונה: שירות החירום של אוקראינה דרך אוקראינפורם",
+     "photo_caption_en": "Damaged residential building in Pyriatyn following Russian drone strike.",
+     "photo_caption_he": "מבנה מגורים שניזוק בפיריאטין בעקבות תקיפת כטב״ם רוסי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full treatment items listed first, 1 briefly noted item.",
+     "Israeli Industry / IDF operational strike listed first (190th Squadron Apache strike on Syrian border cell).",
+     "Dedicated Country Focus included: Germany (A1 - IRIS-T SLM to Ukraine), UAE (C1 - EDGE Group Tokai Tokyo partnership), India (D1 - L&T Next-Gen Corvettes)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים תחילה, פריט 1 בקצרה.",
+     "תעשייה/פעילות מבצעית ישראלית הוצגה ראשונה (טייסת 190 אפאצ׳י בגבול סוריה).",
+     "מיקוד מדינות ייעודי נכלל: גרמניה (A1 - אספקת IRIS-T), איחוד האמירויות (C1 - הסכם EDGE), הודו (D1 - קורבטות L&T)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor IDF Golan Brigade deployment and air support posture along the Syrian border.",
+     "Track Bundeswehr stockpile replenishment rates following rapid IRIS-T SLM missile transfers to Kyiv.",
+     "Observe Poland-Anduril Barracuda-500 facility setup and initial production timelines.",
+     "Follow French Navy operational integration of the SLAM-F autonomous mine warfare flotilla in Brest."
+    ],
+    "he": [
+     "מעקב אחר פריסת חטיבת הגולן וכוננות מסוקי חיל האוויר לאורך גבול סוריה.",
+     "מעקב אחר קצב חידוש המלאים בבונדסוור הגרמני בעקבות העברת טילי IRIS-T לאוקראינה.",
+     "מעקב אחר הקמת מפעל ייצור טילי Barracuda-500 של Anduril ו-PGZ בפולין.",
+     "מעקב אחר שילוב פלגת הכלי שיט הבלתי מאויישים SLAM-F של הצי הצרפתי בברסט."
+    ]
+   },
+   "edition_key": "2026-12-05-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/IRIS-T-SLM-scharfer-Schuss-auf-Kreta_Bild_Diehl-Defence.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "IRIS-T SLM air defense missile launch.",
+     "caption_he": "שיגור טיל הגנה אווירית מסוג IRIS-T SLM.",
+     "credit_en": "Photo: Bundeswehr / Diehl Defence",
+     "credit_he": "תמונה: בונדסוור / דיל דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRIS-T SLM air defense missile launch",
+     "context_reason": "The image shows the exact military system (IRIS-T SLM) discussed in the article during a live-fire test.",
+     "dimensions": "1400x787",
+     "local_src": "img/2026-12-05-2000/A1.jpg"
+    },
+    "C1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/EDGE-Group-and-Tokai-Tokyo-Financial-Holdings-Agree-to-Explore-Advanced-Technology-Cooperation-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "EDGE Group signing MOU with Tokai Tokyo Holdings.",
+     "caption_he": "חתימת מזכר הבנות (MOU) בין קבוצת EDGE לבין Tokai Tokyo Holdings.",
+     "credit_en": "Photo: EDGE Group",
+     "credit_he": "תמונה: קבוצת EDGE",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: tokyo, holdings, tokai, edge",
+     "dimensions": "1600x1028",
+     "local_src": "img/2026-12-05-2000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Indian-Corvette-scaled.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Artist rendering of the Next-Generation Corvette for the Indian Navy.",
+     "caption_he": "הדמיית אמן של הקורבטה מהדור הבא עבור הצי ההודי.",
+     "credit_en": "Photo: L&T Defense",
+     "credit_he": "תמונה: לארסן וטוברו",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Indian Navy corvette at sea",
+     "context_reason": "The image depicts a modern naval corvette, which is directly relevant to the story about the construction of Next-Generation Corvettes for the Indian Navy.",
+     "dimensions": "1600x901",
+     "local_src": "img/2026-12-05-2000/D1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Marschflugkoerper-Barracuda-500_Bild_PGZ.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Anduril Barracuda-500 autonomous cruise missile.",
+     "caption_he": "טיל השיוט האוטונומי Barracuda-500 מתוצרת Anduril.",
+     "credit_en": "Photo: Anduril Industries",
+     "credit_he": "תמונה: אנדוריל תעשיות",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Barracuda-500 cruise missile model on display",
+     "context_reason": "The image shows a physical model of the Barracuda-500 cruise missile, which is the direct subject of the news article.",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-05-2000/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/2026_MBST_292_U_002_012.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Thales SLAM-F naval autonomous surface vessel operating off Brest.",
+     "caption_he": "כלי שיט בלתי מאויש (כשב״ם) ממערכת ה-SLAM-F של Thales בפעילות מול חופי ברסט.",
+     "credit_en": "Photo: French Navy / Thales",
+     "credit_he": "תמונה: הצי הצרפתי / תאלס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "French Navy ceremony at a naval facility with personnel and a drone vessel in the background",
+     "context_reason": "The image shows a formal French Navy ceremony at a facility, which directly corresponds to the inauguration of the Atlantic Naval Drone Flotilla and the SLAM-F operation center mentioned in the story.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-05-2000/D2.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h51m44s776.png",
+     "outlet": "Naval News",
+     "caption_en": "Type 26 ASW frigate render alongside AW101 helicopter.",
+     "caption_he": "הדמיה של פריגטת Type 26 ללוחמה נגד צוללות לצד מסוק AW101.",
+     "credit_en": "Photo: Royal Navy / BAE Systems",
+     "credit_he": "תמונה: הצי המלכותי / BAE סיסטמס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of a Type 26 frigate",
+     "context_reason": "The image displays a detailed scale model of the Type 26 frigate, which is the primary subject of the news article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-2000/D3.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796484195-249.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damaged residential building in Pyriatyn following Russian drone strike.",
+     "caption_he": "מבנה מגורים שניזוק בפיריאטין בעקבות תקיפת כטב״ם רוסי.",
+     "credit_en": "Photo: SES of Ukraine via Ukrinform",
+     "credit_he": "תמונה: שירות החירום של אוקראינה דרך אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Residential building damaged by fire after a drone strike",
+     "context_reason": "The image directly depicts the aftermath of the drone strike described in the story, showing a damaged residential building with visible fire.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-05-2000/A2.jpg"
+    }
+   }
+  },
   "2026-12-05-1900": {
    "date": "2026-12-05",
    "slot": "1900",
@@ -10760,7 +11084,7 @@
     {
      "id": "D1",
      "domain": "naval",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -10784,7 +11108,7 @@
       "seller": "L&T / GRSE",
       "buyer": "Indian Navy",
       "item": "Next-Generation Corvettes",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-01",
       "rep_date": "2026-12-04",
       "en": "seller: L&T / GRSE · buyer: Indian Navy · item: Next-Generation Corvettes · deal_date: 2026-12-01 · rep_date: 2026-12-04",
@@ -10831,7 +11155,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-2000"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "Larsen & Toubro has secured a contract to build two Next-Generation Corvettes (NGC) in partnership with GRSE.",
+      "Indian engineering giant Larsen & Toubro secured an order from Garden Reach Shipbuilders & Engineers to construct two Next-Generation Corvettes for the Indian Navy. The warship construction initiative aims to boost India's indigenous naval combat capability.",
+      "Larsen & Toubro's Precision Engineering & Systems division officially received orders to build two Next-Generation Corvettes (NGC) in partnership with lead shipyard GRSE. The vessels will feature heavy anti-ship, anti-submarine, and air defense armament under "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Country Focus (India): Larsen & Toubro Secures Subcontract to Build Two Next-Generation Corvettes",
+        "he": "מיקוד מדינה (הודו): לארסן וטוברו (L&T) זכתה בחוזה משנה לבניית שתי קורבטות מהדור הבא"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-05-2000"
+      }
+     ]
     }
    ],
    "runnotes": {
@@ -19060,10 +19406,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-2100",
-      "2026-12-05-0500"
+      "2026-12-05-0500",
+      "2026-12-05-2000"
      ],
      "_all_countries": [
       "gb",
@@ -19090,6 +19437,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-05-0500"
+      },
+      {
+       "h": {
+        "en": "UK and Norway Expand Bilateral High North Naval Pact with 13-Ship Type 26 Fleet and AW101 Copters",
+        "he": "בריטניה ונורווגיה מרחיבות את הברית הימית הדו-צדדית ב'צפון הרחוק' עם צי של 13 פריגטות מדגם Type 26 ומסוקי AW101."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-2000"
       }
      ]
     },
@@ -25688,11 +26043,12 @@
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Rotorfocus",
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-04-0800",
       "2026-12-04-1400",
-      "2026-12-05-0400"
+      "2026-12-05-0400",
+      "2026-12-05-2000"
      ],
      "_all_countries": [
       "de"
@@ -25726,6 +26082,14 @@
        },
        "t": "Hartpunkt",
        "edition": "2026-12-05-0400"
+      },
+      {
+       "h": {
+        "en": "Country Focus (Germany): Germany Dispatches Emergency Supply of IRIS-T SLM Missiles to Ukraine",
+        "he": "מיקוד מדינה (גרמניה): גרמניה מספקת בדחיפות טילי IRIS-T SLM נוספים לאוקראינה."
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-05-2000"
       }
      ]
     },
@@ -29393,10 +29757,11 @@
        "specs_he": "‏מפעילה: הצי הצרפתי (שייטת FADN, ברסט) • ספקית: Thales (תוכנית MMCM/SLAM-F) • מערכות: כשב\"מי 12 מ', סונאר SAMDIS, AUV ומרכז שליטה חופי • ייעוד: אבטחת נתיבי SSBN • תאריך דיווח: ‪02.12.2026‬."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-1200",
-      "2026-12-05-0500"
+      "2026-12-05-0500",
+      "2026-12-05-2000"
      ],
      "_all_countries": [
       "fr"
@@ -29422,6 +29787,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-05-0500"
+      },
+      {
+       "h": {
+        "en": "French Navy Establishes Atlantic Naval Drone Flotilla and Thales SLAM-F Operation Center",
+        "he": "הצי הצרפתי מקים פלגת כלי שיט בלתי מאוישים אטלנטית ומרכז מבצעי למערכת SLAM-F"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-2000"
       }
      ]
     },
@@ -33299,13 +33672,14 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-03-1300",
       "2026-12-03",
       "2026-12-04-0200",
       "2026-12-04-1200",
-      "2026-12-05-0400"
+      "2026-12-05-0400",
+      "2026-12-05-2000"
      ],
      "_all_countries": [
       "pl",
@@ -33340,6 +33714,14 @@
        },
        "t": "Hartpunkt",
        "edition": "2026-12-04-1200"
+      },
+      {
+       "h": {
+        "en": "PGZ and Anduril Sign Tech Transfer Agreement to Co-Produce Barracuda-500 Missiles in Poland",
+        "he": "קונצרן PGZ וחברת Anduril חתמו על הסכם העברת טכנולוגיה לייצור משותף של טילי Barracuda-500 בפולין"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-05-2000"
       }
      ]
     }
@@ -35212,12 +35594,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-03-1400",
       "2026-12-03-2200",
       "2026-12-04-0900",
-      "2026-12-05-0400"
+      "2026-12-05-0400",
+      "2026-12-05-2000"
      ],
      "_all_countries": [
       "ae"
