@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-05-1500",
+ "updated_at": "2026-12-05-1600",
  "dates": [
+  "2026-12-05-1600",
   "2026-12-05-1500",
   "2026-12-05-1400",
   "2026-12-05-1300",
@@ -4860,6 +4861,310 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-05-1600": {
+   "date": "2026-12-05",
+   "slot": "1600",
+   "wstart": "2026-12-05T13:03:00Z",
+   "wend": "2026-12-05T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Switzerland Procures Additional IRIS-T SLM Units from Germany",
+      "Upgraded J-20A Stealth Fighter Debuts at Zhuhai Airshow",
+      "Lockheed Martin Unveils Ground-Launched JASSM ACE Cruise Missile",
+      "US Army Details Massive Air Defense Expansion for Guam"
+     ],
+     "he": [
+      "שווייץ רוכשת יחידות IRIS-T SLM נוספות מגרמניה",
+      "מטוס הקרב החמקן המשודרג J-20A נחשף בסלון האווירי בג׳והאי",
+      "לוקהיד מרטין חושפת את טיל השיוט JASSM ACE לשיגור מהקרקע",
+      "צבא ארה״ב מציג תוכנית להרחבה מסיבית של מערך ההגנה האווירית בגואם"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Rare Footage Reveals Ukrainian Use of US-Made Dominator Drones",
+      "he": "תיעוד נדיר חושף שימוש אוקראיני בכטב״מי Dominator מתוצרת ארה״ב"
+     },
+     "s": {
+      "en": "Archival footage has emerged showing Ukrainian crews preparing American-made Dominator kamikaze drones for launch, part of a previously classified US aid program.",
+      "he": "תיעוד ארכיוני שהופץ מציג צוותים אוקראיניים מכינים לשיגור כטב״מים מתאבדים מסוג Dominator מתוצרת ארה״ב, במסגרת תוכנית סיוע אמריקאית שהייתה מסווגת בעבר."
+     },
+     "what": {
+      "en": "The footage, released by the 'White Ravens' group, shows the large twin-tailed drones being readied for missions. While thousands of Phoenix Ghost drones were sent, the Dominator represents a more specialized, long-range capability. Ukrainian operators noted that while effective, these systems often face intense Russian electronic warfare jamming.",
+      "he": "התיעוד, שפורסם על ידי יחידת ״White Ravens״, מראה כטב״מים גדולים בעלי זנב כפול מוכנים למשימה. בעוד שארה״ב סיפקה אלפי כטב״מי Phoenix Ghost, ה-Dominator מעניק יכולת ייעודית לטווחים ארוכים יותר. מפעילים אוקראינים ציינו כי על אף יעילותן, מערכות אלו נתקלות לעיתים קרובות בחסימות לוחמה אלקטרונית (ל״א) רוסיות כבדות."
+     },
+     "figs": {
+      "seller": "USA (Secret Program)",
+      "buyer": "Ukraine",
+      "item": "Dominator Kamikaze UAV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: USA (Secret Program) · buyer: Ukraine · item: Dominator Kamikaze UAV · val: Undisclosed · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: USA (Secret Program) · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Dominator Kamikaze UAV · היקף: Undisclosed · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "The disclosure of the Dominator's use highlights the diversity of uncrewed systems provided by the US and the ongoing battle between Western drone tech and Russian EW.",
+      "he": "חשיפת השימוש ב-Dominator ממחישה את מגוון הכלים הבלתי מאוישים שסיפקו האמריקאים, ואת המאבק המתמשך בין טכנולוגיית הכטב״מים המערבית לבין מערכות הלוחמה האלקטרונית (ל״א) של רוסיה."
+     },
+     "israel": {
+      "en": "The 'Dominator' name is also used by Israel's Aeronautics for a MALE UAV based on a Diamond DA42. While the US version is a different kamikaze platform, the naming overlap often causes intelligence tracking complexities.",
+      "he": "השם ״Dominator״ משמש גם את חברת ״אירונאוטיקס״ הישראלית עבור כטב״ם MALE (רום בינוני, שהייה ממושכת) המבוסס על מטוס ה-Diamond DA42. בעוד שהגרסה האמריקאית היא חימוש משוטט שונה לחלוטין, הכפילות בשמות יוצרת לא פעם מורכבות במעקב המודיעיני."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 48.3794,
+      "lng": 31.1656,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Dominator (US Kamikaze)",
+       "name_he": "Dominator (מתאבד אמריקאי)",
+       "manufacturer": "Undisclosed US Firm",
+       "country": "USA",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Twin-tail design; long-range; precision strike; high-explosive warhead.",
+       "specs_he": "עיצוב זנב כפול; טווח ארוך; תקיפה מדויקת; ראש קרב נפיץ."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3887.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: White Ravens via Defence Blog",
+     "photo_credit_he": "תמונה: White Ravens דרך Defence Blog",
+     "photo_caption_en": "Ukrainian crews preparing a Dominator drone for a strike mission.",
+     "photo_caption_he": "צוותים אוקראיניים מכינים כטב״ם מסוג Dominator למשימת תקיפה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Technology",
+     "typeHe": "טכנולוגיית טילים",
+     "h": {
+      "en": "Mach Industries to Supply Rocket Motors for USAF 'Cheap' Supersonic Missile",
+      "he": "Mach Industries תספק מנועים רקטיים לטיל העל-קולי ה״מוזל״ של חיל האוויר האמריקאי"
+     },
+     "s": {
+      "en": "California startup Mach Industries has partnered with Sierra Nevada to supply rocket motors for a new U.S. Air Force supersonic missile aimed at a sub-USD 500,000 price point.",
+      "he": "חברת ההזנק (סטארטאפ) הביטחונית Mach Industries מקליפורניה שיתפה פעולה עם Sierra Nevada במטרה לספק מנועים רקטיים לטיל על-קולי חדש עבור חיל האוויר האמריקאי, בעלות יעד של פחות מ-500,000 דולר ליחידה."
+     },
+     "what": {
+      "en": "The Air Force is seeking to procure 1,000 to 3,500 of these missiles annually to counter massed aerial threats. Mach Industries specializes in hydrogen-powered and high-efficiency propulsion, which is key to achieving the low cost and high production rates required for this program.",
+      "he": "חיל האוויר האמריקאי מבקש לרכוש בין 1,000 ל-3,500 טילים מסוג זה מדי שנה כדי להתמודד עם איומים אוויריים מסיביים. חברת Mach Industries מתמחה בהנעה מבוססת מימן ובהנעה בעלת יעילות גבוהה – רכיב מפתח להשגת העלות הנמוכה וקצבי הייצור הגבוהים הנדרשים לתוכנית זו."
+     },
+     "figs": {
+      "seller": "Mach Industries",
+      "buyer": "US Air Force (via Sierra Nevada)",
+      "item": "Rocket Motors",
+      "val": "Target < USD 500k per missile",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-05",
+      "en": "seller: Mach Industries · buyer: US Air Force (via Sierra Nevada) · item: Rocket Motors · val: Target < USD 500k per missile · deal_date: 2026-12-03 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Mach Industries · רוכש/מפעיל: US Air Force (via Sierra Nevada) · מערכת/פרויקט: Rocket Motors · היקף: Target < USD 500k per missile · תאריך: 2026-12-03 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "This partnership highlights the Pentagon's shift toward 'affordable mass'—using startups to break the traditional high-cost defense prime model for munitions.",
+      "he": "שותפות זו מדגישה את מעבר הפנטגון לתפיסת ״מסה בת-השגה״ – שימוש בחברות הזנק (סטארטאפ) ביטחוניות כדי לנפץ את מודל קבלניות הביטחון הראשיות עתיר העלויות בתחום החימוש."
+     },
+     "israel": {
+      "en": "Israeli firms like Rafael and IMI (Elbit) are global leaders in rocket motor technology. The emergence of low-cost US startups in this space creates new competition for Israeli propulsion exports in the 'affordable interceptor' market.",
+      "he": "חברות ישראליות כמו רפאל ותע״ש (אלביט) הן מובילות עולמיות בטכנולוגיית מנועים רקטיים. הופעתן של חברות הזנק (סטארטאפ) אמריקאיות נמוכות-עלות בתחום זה יוצרת תחרות חדשה עבור היצוא הישראלי בתחום ההנעה בשוק ״המיירטים בני-ההשגה״."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/mach-to-supply-rocket-motors-for-u-s-air-forces-cheap-missile/"
+      }
+     ],
+     "geo": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "label_en": "San Francisco, CA, USA",
+      "label_he": "סן פרנסיסקו, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Mach Rocket Motor",
+       "name_he": "מנוע רקטי Mach",
+       "manufacturer": "Mach Industries",
+       "country": "USA",
+       "category_en": "Missile Propulsion",
+       "category_he": "הנעה לטילים",
+       "specs_en": "High-efficiency; designed for supersonic interceptors; optimized for mass production.",
+       "specs_he": "יעילות גבוהה; מיועד למיירטים על-קוליים; מותאם לייצור המוני."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3885.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Mach Industries",
+     "photo_credit_he": "תמונה: Mach Industries",
+     "photo_caption_en": "A conceptual render of the high-speed missile powered by Mach Industries motors.",
+     "photo_caption_he": "הדמיית קונספט של הטיל מהיר-הטוס המונע באמצעות מנועי Mach Industries.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/IRIS-T-SLM-scharfer-Schuss-auf-Kreta_Bild_Diehl-Defence.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The IRIS-T SLM air defense system in a firing configuration.",
+     "caption_he": "מערכת ההגנה האווירית IRIS-T SLM בתצורת ירי.",
+     "credit_en": "Photo: Diehl Defence",
+     "credit_he": "תמונה: Diehl Defence",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRIS-T SLM air defense system firing a missile",
+     "context_reason": "The image shows the exact military system (IRIS-T SLM) discussed in the article during a live-fire test, making it highly relevant.",
+     "dimensions": "1400x787",
+     "local_src": "img/2026-12-05-1600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/J-20A-AT-ZHUHAI-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The upgraded J-20A stealth fighter on the tarmac at Zhuhai.",
+     "caption_he": "מטוס הקרב החמקן המשודרג J-20A על רחבת המטוסים בסלון האווירי בג׳והאי.",
+     "credit_en": "Photo: via The War Zone",
+     "credit_he": "תמונה: דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two J-20 stealth fighters taxiing on an airfield",
+     "context_reason": "The image clearly shows J-20 stealth fighters at an airshow, which directly corresponds to the story about the J-20A debut at the Zhuhai Airshow.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1600/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/new-low-cost-jassm-ace-cruise-missile-unveiled.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The new JASSM ACE variant designed for affordable, high-volume strike.",
+     "caption_he": "גרסת ה-JASSM ACE החדשה, שתוכננה לאפשר תקיפות מוזלות בהיקף נרחב.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ground-launched cruise missile system",
+     "context_reason": "The image depicts a cruise missile being launched from a ground-based vehicle, which directly illustrates the subject matter of the article regarding the JASSM ACE ground-launch capability.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1600/C1.jpg"
+    },
+    "A2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/11/IFPC-1-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "An IFPC launcher during testing at White Sands Missile Range.",
+     "caption_he": "משגר IFPC במהלך ניסויים במטווח הטילים ״ווייט סנדס״.",
+     "credit_en": "Photo: US Army",
+     "credit_he": "תמונה: צבא ארה״ב",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US Army Indirect Fire Protection Capability (IFPC) launcher",
+     "context_reason": "The image depicts the exact military hardware (IFPC launcher) discussed in the article, serving as a direct visual representation of the system being deployed to Guam.",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-05-1600/A2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3887.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Ukrainian crews preparing a Dominator drone for a strike mission.",
+     "caption_he": "צוותים אוקראיניים מכינים כטב״ם מסוג Dominator למשימת תקיפה.",
+     "credit_en": "Photo: White Ravens via Defence Blog",
+     "credit_he": "תמונה: White Ravens דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Unmanned aerial vehicle (drone) in flight",
+     "context_reason": "The image depicts a drone in flight, which directly corresponds to the story about the use of Dominator kamikaze drones.",
+     "dimensions": "1400x904",
+     "local_src": "img/2026-12-05-1600/B2.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3885.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A conceptual render of the high-speed missile powered by Mach Industries motors.",
+     "caption_he": "הדמיית קונספט של הטיל מהיר-הטוס המונע באמצעות מנועי Mach Industries.",
+     "credit_en": "Photo: Mach Industries",
+     "credit_he": "תמונה: Mach Industries",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Static fire test of a Mach Industries rocket motor",
+     "context_reason": "The image shows a rocket motor undergoing a static fire test, which is directly relevant to the story about Mach Industries supplying rocket motors for a new missile.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-05-1600/C2.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/TS412-10V-1024x683.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "An MH-60R Seahawk conducting maritime operations.",
+     "caption_he": "מסוק MH-60R Seahawk במהלך פעילות מבצעית בים.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MH-60R Seahawk helicopter in flight",
+     "context_reason": "The image depicts an MH-60R Seahawk helicopter, which is the exact military system discussed in the article.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-05-1600/D1.jpg"
+    }
+   }
+  },
   "2026-12-05-1500": {
    "date": "2026-12-05",
    "slot": "1500",
@@ -9674,7 +9979,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "std",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -9694,7 +9999,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Operator: PLA Air Force (China). Aircraft: Chengdu J-20A upgraded stealth fighter. Key visible mods: Raised cockpit, enlarged dorsal spine, reshaped nose/intakes. Event: Airshow China 2026 rehearsal, Zhuhai (show runs Dec 7–13). Report time: Dec 4, 2026 (17:09Z).",
-      "he": "מפעיל: חיל האוויר הסיני (PLAAF). פלטפורמה: מטוס חמקן J-20A משודרג. שינויים בולטים: חופה מוגבהת, שדרה גבית מוגדלת, עיצוב מחודש של החרטום והכונסים. אירוע: חזרות לסלון ז׳וחאי (‪07–13.12.2026‬). דיווח: ‪2026-12-04 17:09Z‬."
+      "he": "מפעיל: חיל האוויר הסיני (PLAAF). פלטפורמה: מטוס חמקן J-20A משודרג. שינויים בולטים: חופה מוגבהת, שדרה גבית מוגדלת, עיצוב מחודש של החרטום והכונסים. אירוע: חזרות לסלון ז׳וחאי (‪07–13.12.2026‬). דיווח: ‪2026-12-04 17:09Z‬.",
+      "val": "Undisclosed",
+      "seller": "AVIC / Chengdu Aerospace",
+      "buyer": "PLA Air Force",
+      "item": "J-20A Stealth Fighter"
      },
      "why": {
       "en": "Signals active PLAAF operational induction and public confidence in the J-20A baseline upgrade—adding internal avionics/fuel volume and lower supersonic drag alongside expanding J-35A deployments.",
@@ -9740,6 +10049,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Operator: PLA Air Force (China). Aircraft: Chengdu J-20A upgraded stealth fighter. Key visible mods: Raised cockpit, enlarged dorsal spine, reshaped nose/intakes. Event: Airshow China 2026 rehearsal, Zhuhai (show runs Dec 7–13). Report time: Dec 4, 2026 (17:09Z).",
        "specs_he": "מפעיל: חיל האוויר הסיני (PLAAF). פלטפורמה: מטוס חמקן J-20A משודרג. שינויים בולטים: חופה מוגבהת, שדרה גבית מוגדלת, עיצוב מחודש של החרטום והכונסים. אירוע: חזרות לסלון ז׳וחאי (‪07–13.12.2026‬). דיווח: ‪2026-12-04 17:09Z‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1600"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "China's upgraded J-20A stealth fighter (featuring a raised cockpit and enlarged dorsal spine) completed its first public flight demonstration at Zhuhai Airshow rehearsals on December 4.",
+      "China has officially debuted the J-20A, an upgraded variant of its 'Mighty Dragon' stealth fighter, featuring improved airframe refinements and potentially new engines. The aircraft is a centerpiece of the PLA's display at the 2026 Zhuhai Airshow.",
+      "The J-20A features a modified cockpit canopy and airframe contours designed to further reduce its radar cross-section. Analysts suggest the 'A' variant incorporates the WS-15 engine, providing supercruise capabilities and enhanced maneuverability. The debut hi"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Upgraded J-20A Stealth Fighter Debuts at Zhuhai Airshow",
+        "he": "מטוס הקרב החמקן המשודרג J-20A נחשף בסלון האווירי בג׳והאי"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-05-1600"
       }
      ]
     },
@@ -10938,7 +11269,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A2",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -11006,9 +11337,10 @@ window.DEFENSE_BRIEF_FEED = {
       "label_en": "Global Defense Theater",
       "label_he": "זירת הגנה עולמית"
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-evening"
+      "2026-12-04-evening",
+      "2026-12-05-1600"
      ],
      "_all_countries": [
       "ch",
@@ -11028,6 +11360,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Hartpunkt (DE)",
        "edition": "2026-12-04-evening"
+      },
+      {
+       "h": {
+        "en": "Switzerland Procures Additional IRIS-T SLM Units from Germany",
+        "he": "שווייץ רוכשת יחידות IRIS-T SLM נוספות מגרמניה"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-05-1600"
       }
      ]
     },
@@ -15056,7 +15396,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "UPDATE — Verified via cited open source(s).",
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1600"
+     ],
+     "_all_countries": [
+      "es"
+     ],
+     "_merged_facts": [
+      "As Spain prepares to integrate the MH-60R Seahawk, the platform's mission is expanding with new AI-driven sensors and networked maritime warfare capabilities.",
+      "As Spain prepares to receive its first MH-60R Seahawk helicopters, the fleet will feature advanced AI-driven sensors and networked operations to counter evolving submarine threats.",
+      "The Spanish Navy is modernizing its maritime warfare capabilities by replacing aging SH-60B platforms. The new MH-60Rs will incorporate AI for acoustic data processing and multi-static sonar operations, allowing for more effective detection of quiet diesel-ele"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Spain Prepares for MH-60R Fleet Integration with AI-Enhanced Sensors",
+        "he": "ספרד נערכת לקליטת צי מסוקי ה-MH-60R המצויד בחיישנים מבוססי בינה מלאכותית"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-05-1600"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -21854,9 +22216,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Asian Military Review",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-1900"
+      "2026-12-04-1900",
+      "2026-12-05-1600"
      ],
      "_all_countries": [
       "gu",
@@ -21875,6 +22238,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Asian Military Review",
        "edition": "2026-12-04-1900"
+      },
+      {
+       "h": {
+        "en": "US Army Details Massive Air Defense Expansion for Guam",
+        "he": "צבא ארה״ב חושף תוכנית הרחבה מקיפה של מערך ההגנה האווירית בגואם"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-05-1600"
       }
      ]
     },
@@ -29404,7 +29775,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 8,
+     "merged_count": 9,
      "merged_from": [
       "2026-12-03-1300",
       "2026-12-03",
@@ -29412,7 +29783,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-04-1800",
       "2026-12-04-2000",
       "2026-12-04-2200",
-      "2026-12-05-0800"
+      "2026-12-05-0800",
+      "2026-12-05-1600"
      ],
      "_all_countries": [
       "eu",
