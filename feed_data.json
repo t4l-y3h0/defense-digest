@@ -4895,7 +4895,7 @@
       "he": "המטוס התרסק בנתיב השיט השנוי במחלוקת ביום שישי. בעוד סיבת ההתרסקות נותרה תחת חקירה, החילוץ המוצלח על ידי כלי שיט בלתי מאויש מדגיש את התפקיד הגובר של מערכות אוטונומיות במשימות חיפוש והצלה ימיות."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "Saronic Technologies",
       "buyer": "USAF",
       "item": "F-16 Fighting Falcon",
       "val": "N/A",
@@ -4916,6 +4916,10 @@
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-f-16-jet-goes-down-near-iran-saronic-corsair-robot-boat-rescues-pilot/"
       }
      ],
      "geo": {
@@ -4945,7 +4949,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "A US Air Force F-16 fighter jet crashed during a mission near the Strait of Hormuz. The pilot successfully ejected and was recovered by an uncrewed surface vessel.",
+      "A Saronic Technologies Corsair unmanned surface vessel successfully recovered a US Air Force pilot following an F-16 crash. The incident is currently under investigation as a potential hostile shoot-down.",
+      "A US Air Force F-16 Fighting Falcon went down near the Strait of Hormuz on December 4, 2026. A Saronic Technologies Corsair USV was deployed to the crash site and successfully retrieved the pilot. US officials are investigating reports that the aircraft may ha"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Saronic Corsair USV Rescues US Pilot Near Strait of Hormuz",
+        "he": "כשב״ם מדגם Corsair חילץ טייס אמריקני סמוך למצר הורמוז"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-05-0300"
+      }
+     ]
     },
     {
      "id": "D2",
