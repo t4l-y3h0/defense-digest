@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0000",
+ "updated_at": "2026-12-06-0100",
  "dates": [
+  "2026-12-06-0100",
   "2026-12-06-0000",
   "2026-12-05-2300",
   "2026-12-05-2200",
@@ -4871,6 +4872,436 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-0100": {
+   "date": "2026-12-06",
+   "slot": "0100",
+   "wstart": "2026-12-05T22:01:00Z",
+   "wend": "2026-12-05T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. defense leadership issues urgent warnings at the Reagan National Defense Forum, citing an immediate USD 45 billion munitions funding gap and pushing for a USD 1.5 trillion national defense budget.",
+      "U.S. Fleet Forces Command chief Admiral Daryl Caudle calls for an accelerated Pentagon-wide directed energy and shipboard laser strategy to counter evolving drone and missile threats.",
+      "U.S. Army signals industry urgency to advance modularity, open architecture, and modeling and simulation interoperability across coalition networks."
+     ],
+     "he": [
+      "הנהגת מערכת הביטחון האמריקנית מזהירה בפורום רייגן מפני פער תקציבי מיידי של 45 מיליארד דולר לחימושים, ודוחפת לאישור תקציב ביטחון כולל של 1.5 טריליון דולר.",
+      "מפקד פיקוד כוחות הצי האמריקני, אדמירל דריל קודל, קורא לגיבוש אסטרטגיית אנרגיה מכוונת ונשק לייזר כלל-פנטגונית להגנת ספינות מפני איומי כטב״מים וטילים.",
+      "קצין הטכנולוגיה הראשי של צבא ארה״ב קורא לתעשייה להאיץ פיתוח ארכיטקטורות פתוחות ותאימות הדדית של מערכות מידול וסימולציה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Directed Energy / C-UAS",
+     "typeHe": "אנרגיה מכוונת / לוחמה ברחפנים",
+     "h": {
+      "en": "U.S. Fleet Forces Commander Urges Pentagon-Wide Directed Energy Strategy for Shipboard Defense",
+      "he": "מפקד פיקוד כוחות הצי האמריקני קורא לאסטרטגיית אנרגיה מכוונת כלל-פנטגונית להגנת כלי שיט."
+     },
+     "s": {
+      "en": "Admiral Daryl Caudle called for an overarching Pentagon directed energy strategy to accelerate high-energy laser fielding aboard surface combatants. The push aims to provide unlimited-magazine counter-UAS and counter-missile capabilities amid surging interceptor expenditure.",
+      "he": "אדמירל דריל קודל קרא לגבש אסטרטגיה כלל-פנטגונית בתחום האנרגיה המכוונת כדי להאיץ פריסת מערכות לייזר רב-עוצמה על ספינות קרב. המהלך נועד לספק יכולת יירוט רציפה ללא מגבלת מחסנית נגד כטב״מים וטילים, נוכח שחיקת מלאי המיירטים."
+     },
+     "what": {
+      "en": "Speaking on maritime air and missile defense challenges, U.S. Fleet Forces Command Commander Admiral Daryl Caudle advocated for a cohesive, department-wide strategy to transition directed energy weapons from prototypes to standard shipboard installations. Highlighting the operational strain and high financial costs of expending multi-million-dollar kinetic interceptors (such as SM-2, SM-6, and ESSM) against low-cost drones and anti-ship cruise missiles in combat zones like the Red Sea, Caudle emphasized that high-power lasers and high-power microwave systems are essential to achieve deep magazines and favorable cost-exchange ratios.",
+      "he": "בדברים שנשא בנוגע לאתגרי ההגנה האווירית וההגנה מפני טילים בזירה הימית, קרא מפקד פיקוד כוחות הצי של ארה״ב, אדמירל דריל קודל, לגיבוש אסטרטגיה כלל-מערכתית להעברת נשקי אנרגיה מכוונת משלב אבות הטיפוס להתקנות מבצעיות על ספינות קרב. בהדגישו את השחיקה המבצעית והעלויות הכבדות הכרוכות בשיגור מיירטים קינטיים יקרים (דוגמת SM-2, SM-6 ו-ESSM) נגד כטב״מים זולים וטילי שיוט נגד ספינות, הדגיש קודל כי מערכות לייזר ומיקרוגל רב-עוצמה חיוניות להשגת מחסנית ירי בלתי מוגבלת ויחס עלות-תועלת מיטבי."
+     },
+     "figs": {
+      "seller": "U.S. Defense Directed Energy Industrial Base",
+      "buyer": "U.S. Navy / Department of Defense",
+      "item": "Shipboard High-Energy Laser / DEW Systems",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: U.S. Defense Directed Energy Industrial Base · buyer: U.S. Navy / Department of Defense · item: Shipboard High-Energy Laser / DEW Systems · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: U.S. Defense Directed Energy Industrial Base · רוכש/מפעיל: U.S. Navy / Department of Defense · מערכת/פרויקט: Shipboard High-Energy Laser / DEW Systems · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Naval forces face asymmetric economic depletion when engaging low-cost drone swarms with traditional vertical launch system (VLS) interceptors; scaling directed energy is critical for sustainment in contested maritime choke points.",
+      "he": "ציי מלחמה מתמודדים עם שחיקה כלכלית אסימטרית בעת יירוט נחילי כטב״מים זולים באמצעות מיירטים יקרים מתאי שיגור אנכיים (VLS); שילוב נשק אנרגיה מכוונת קריטי לשמירה על רציפות מבצעית במצרי שיט מאוימים."
+     },
+     "israel": {
+      "en": "Aligns directly with Israeli operational integration of the Rafael/Elbit Iron Beam (Magen Or) 100 kW laser air defense system, corroborating shared doctrine on high-energy laser deployment to counter saturated aerial threats.",
+      "he": "הדברים מתכתבים ישירות עם שילובה המבצעי של מערכת 'מגן אור' מתוצרת רפאל ואלביט (לייזר בהספק 100 קילו-ואט), ומאששים את הדוקטרינה המשותפת בדבר נחיצות לייזר רב-עוצמה לבלימת מתקפות רוויה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/"
+      }
+     ],
+     "geo": {
+      "lat": 36.94,
+      "lng": -76.3,
+      "label_en": "Naval Station Norfolk, Virginia, USA",
+      "label_he": "בסיס הצי נורפוק, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "HELIOS / Solid-State High-Energy Laser",
+       "name_he": "הליוס / לייזר מצב מוצק רב-עוצמה",
+       "manufacturer": "Lockheed Martin / U.S. Navy",
+       "country": "USA",
+       "category_en": "Shipboard Directed Energy Weapon System",
+       "category_he": "מערכת נשק אנרגיה מכוונת ימית",
+       "specs_en": "60+ kW class fiber laser with integrated optical-dazzler and surveillance ISR capabilities; designed for DDG 51 Arleigh Burke destroyers.",
+       "specs_he": "לייזר סיב בהספק של מעל 60 קילו-ואט עם מסנוור אופטי ויכולות תצפית ואיסוף מודיעין; מיועד למשחתות מסדרת ארלי ברק."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/Caudle-scaled-e1770755870823-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Admiral Daryl Caudle, Commander of U.S. Fleet Forces Command.",
+     "photo_caption_he": "אדמירל דריל קודל, מפקד פיקוד כוחות הצי של ארה״ב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Munitions Funding",
+     "typeHe": "תקציב חימוש וביטחון",
+     "h": {
+      "en": "Pentagon Comptroller and Leadership Demand USD 45B Year-End Munitions Allocation Within USD 1.5T Defense Topline",
+      "he": "הפנטגון דורש הקצאת חירום של 45 מיליארד דולר לחימושים במסגרת יעד תקציב ביטחון של 1.5 טריליון דולר."
+     },
+     "s": {
+      "en": "Pentagon Comptroller Jay Hurst and incoming defense leaders asserted at the Reagan National Defense Forum that USD 45 billion is urgently required for munitions production. Defense officials warned production lines for offensive and defensive missiles will stall without passing the top-line budget.",
+      "he": "חשב הפנטגון ג'יי הרסט ובכירי מערכת הביטחון האמריקנית הבהירו בפורום רייגן כי נדרשים 45 מיליארד דולר באופן מיידי לרכש וייצור חימושים. בכירי ההגנה הזהירו כי קווי הייצור של טילים התקפיים והגנתיים ייעצרו ללא אישור מסגרת תקציבית מורחבת."
+     },
+     "what": {
+      "en": "Speaking at the Reagan National Defense Forum in Simi Valley, California, Department of Defense Comptroller Jay Hurst revealed that the Pentagon requires an immediate USD 45 billion infusion for munitions procurement and stockpile replenishment in upcoming year-end fiscal negotiations. This was reinforced by statements demanding an overall USD 1.5 trillion national defense budget topline. Senior officials stressed that without this budget surge, industrial production lines cannot expand, naval submarine and surface shipbuilding schedules will falter, and critical inventories of precision-strike missiles and air-defense interceptors will fail to meet global operational requirements for U.S. forces and foreign allies.",
+      "he": "בנאומו בפורום הביטחון הלאומי ע״ש רייגן בסימי ואלי, קליפורניה, חשף חשב הפנטגון ג'יי הרסט כי משרד ההגנה זקוק לתוספת מיידית של 45 מיליארד דולר לרכש חימושים ולחידוש מלאים במסגרת ההסכמים התקציביים לסוף השנה. עמדה זו גובתה בהצהרות הדורשות מסגרת תקציב ביטחון של 1.5 טריליון דולר. גורמי ביטחון בכירים התריעו כי ללא תוספת זו, קווי הייצור התעשייתיים לא יוכלו להתרחב, בניית צוללות וספינות מלחמה תתעכב, ומלאי טילי התקיפה המדויקים ומיירטי ההגנה האווירית לא יענו על הצרכים המבצעיים של ארה״ב ובעלות בריתה."
+     },
+     "figs": {
+      "seller": "U.S. Defense Industrial Base (Lockheed Martin, Raytheon, Boeing, Northrop Grumman)",
+      "buyer": "U.S. Department of Defense / Allied Militaries",
+      "item": "Munitions procurement, stockpile replenishment, and production line expansion",
+      "val": "USD 45B (munitions) / USD 1.5T (total request)",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: U.S. Defense Industrial Base (Lockheed Martin, Raytheon, Boeing, Northrop Grumman) · buyer: U.S. Department of Defense / Allied Militaries · item: Munitions procurement, stockpile replenishment, and production line expansion · val: USD 45B (munitions) / USD 1.5T (total request) · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: U.S. Defense Industrial Base (Lockheed Martin, Raytheon, Boeing, Northrop Grumman) · רוכש/מפעיל: U.S. Department of Defense / Allied Militaries · מערכת/פרויקט: Munitions procurement, stockpile replenishment, and production line expansion · היקף: USD 45B (munitions) / USD 1.5T (total request) · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "High munitions expenditure across the Middle East and Eastern Europe has depleted critical precision-guided munition stockpiles, highlighting that defense supply chain expansion requires massive capital commitments to deter Indo-Pacific contingencies.",
+      "he": "קצב שחיקת החימושים הגבוה במזרח התיכון ובמזרח אירופה דילדל את מאגרי החימוש המונחה המדויק, וממחיש כי הרחבת שרשראות האספקה הביטחוניות מחייבת השקעות הון מסיביות לקראת תרחישי עימות אפשריים בזירת האינדו-פסיפיק."
+     },
+     "israel": {
+      "en": "Crucial for Israel as Foreign Military Financing (FMF), joint missile defense co-production (Tamir/Iron Dome, David's Sling Stunner, Arrow), and prepositioned WRSA-I stockpiles depend directly on U.S. munitions budget appropriations.",
+      "he": "הנושא קריטי עבור ישראל מאחר שסיוע החוץ הביטחוני (FMF), קווי הייצור המשותפים למיירטים (טמיר/כיפת ברזל, קלע דוד וחץ) ומאגרי החירום האמריקניים המוצבים בישראל (WRSA-I) תלויים ישירות בתקציבי החימוש של הפנטגון."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/"
+      },
+      {
+       "t": "NatSecLedger via X",
+       "u": "https://x.com/NatSecLedger/status/2129346419891003861"
+      }
+     ],
+     "geo": {
+      "lat": 34.26,
+      "lng": -118.82,
+      "label_en": "Simi Valley, California, USA",
+      "label_he": "סימי ואלי, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Precision Munitions Stockpile Programs (JASSM, LRASM, PAC-3, SM-6, AMRAAM)",
+       "name_he": "תוכניות הצטיידות בחימוש מדויק (JASSM, LRASM, PAC-3, SM-6, AMRAAM)",
+       "manufacturer": "Lockheed Martin / Raytheon / Boeing",
+       "country": "USA",
+       "category_en": "Precision Guided Munitions & Surface-to-Air Interceptors",
+       "category_he": "חימוש מונחה מדויק ומיירטי קרקע-אוויר",
+       "specs_en": "Strategic deep-strike, anti-ship, and integrated air and missile defense munitions requiring multi-year procurement ramp-ups.",
+       "specs_he": "חימושי תקיפה אסטרטגיים לעומק, נשק נגד ספינות ומערכות הגנה אווירית הדורשים הרחבת ייצור רב-שנתית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/hegseth-reagan-e1796509326807-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Defense leaders address the Reagan National Defense Forum on budget requirements.",
+     "photo_caption_he": "בכירי מערכת הביטחון נואמים בפורום רייגן על דרישות תקציב הביטחון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Modeling & Simulation",
+     "typeHe": "מידול וסימולציה מבצעית",
+     "h": {
+      "en": "U.S. Army CTO Directs Industry Collaboration for Interoperable Modeling and Simulation Frameworks",
+      "he": "קצין הטכנולוגיה הראשי של צבא ארה״ב דורש שיתוף פעולה תעשייתי להאחדת מערכות מידול וסימולציה."
+     },
+     "s": {
+      "en": "U.S. Army Chief Technology Officer Alex Miller urged defense contractors to team up on modular, interoperable architectures for modeling and simulation. The initiative is targeted at rapidly designing and deploying synthetic training environments across coalition multi-domain forces.",
+      "he": "קצין הטכנולוגיה הראשי של צבא ארה״ב אלכס מילר קרא לחברות ביטחוניות לשתף פעולה לפיתוח ארכיטקטורות מודולריות פתוחות בתחום הסימולציה. המהלך נועד להאיץ הטמעת סביבות אימון סינתטיות רב-זרועיות עבור כוחות קואליציה."
+     },
+     "what": {
+      "en": "Addressing defense industry leaders, U.S. Army Chief Technology Officer Alex Miller issued an explicit directive for commercial simulation developers to abandon closed, proprietary software ecosystems and form collaborative consortia. Miller stressed that modern distributed multi-domain operations require plug-and-play simulation architectures capable of networking live, virtual, and constructive (LVC) environments across allied commands. By standardizing open APIs and shared synthetic models, the Army seeks to slash procurement cycle times and ensure that air, ground, and electronic warfare warfighters can rehearse complex integrated tactical scenarios seamlessly.",
+      "he": "בפנייה לבכירי התעשיות הביטחוניות, דרש קצין הטכנולוגיה הראשי של צבא ארה״ב אלכס מילר מחברות פיתוח הסימולציה לנטוש מערכות תוכנה סגורות וקנייניות ולחבור לקונסורציומים משותפים. מילר הדגיש כי פעילות מבצעית רב-ממדית דורשת ארכיטקטורת סימולציה מודולרית במתכונת Plug-and-Play, המסוגלת לקשר סביבות אימון חיות, וירטואליות וממוחשבות (LVC) בין מפקדות בעלות ברית. באמצעות תקנון ממשקי API פתוחים ומודלים סינתטיים אחודים, שואף הצבא לקצר את זמני הרכש ולהבטיח אימונים משותפים במתארי לחימה מורכבים באוויר, ביבשה ובספקטרום האלקטרומגנטי."
+     },
+     "figs": {
+      "seller": "Defense Simulation and Modeling Industry",
+      "buyer": "U.S. Army PEO STRI / Department of Defense",
+      "item": "Open-Architecture Synthetic Training & Interoperable Simulation Software",
+      "val": "N/A",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-05",
+      "en": "seller: Defense Simulation and Modeling Industry · buyer: U.S. Army PEO STRI / Department of Defense · item: Open-Architecture Synthetic Training & Interoperable Simulation Software · deal_date: 2026-12-03 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Defense Simulation and Modeling Industry · רוכש/מפעיל: U.S. Army PEO STRI / Department of Defense · מערכת/פרויקט: Open-Architecture Synthetic Training & Interoperable Simulation Software · תאריך: 2026-12-03 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Synthetic training and digital mission rehearsal environments are critical prerequisites for coordinating Collaborative Combat Aircraft (CCAs), uncrewed ground systems, and air defenses without risking operational assets or revealing sensitive electronic signatures.",
+      "he": "סביבות אימון סינתטיות ותרגול משימה דיגיטלי מהווים תנאי מקדים קריטי לתיאום בין כלי טיס קרביים שיתופיים (CCA), מערכות יבשה בלתי מאוישות ומערכי הגנה אווירית, וזאת מבלי לסכן נכסים מבצעיים או לחשוף חתימות אלקטרוניות מסווגות."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli defense exporters such as Elbit Systems, a global leader in distributed mission training and LVC simulators, positioning Israeli simulation architectures for high compatibility with U.S. Army procurement standards.",
+      "he": "משפיע ישירות על יצואניות ביטחוניות ישראליות כגון אלביט מערכות, המובילה העולמית בתחום אימון משימה מבוזר וסימולטורים מסוג LVC, ומציב את ארכיטקטורות הסימולציה הישראליות בעמדת תאימות גבוהה לתקני הרכש של צבא ארה״ב."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "The Pentagon, Arlington, Virginia, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Synthetic Training Environment (STE) / Live-Virtual-Constructive (LVC)",
+       "name_he": "סביבת אימון סינתטית (STE) / מערכי LVC",
+       "manufacturer": "U.S. Army / Multi-vendor consortia",
+       "country": "USA",
+       "category_en": "Distributed Military Simulation & Training Architecture",
+       "category_he": "ארכיטקטורת אימון ומידול מבוזרת",
+       "specs_en": "Cloud-enabled, common synthetic environment (One World Terrain) connecting tactical cockpits, vehicle simulators, and command nodes.",
+       "specs_he": "סביבה סינתטית מבוססת ענן (One World Terrain) המחברת תאי טייס, סימולטורי רק״ם וחמ״לי פיקוד ושליטה."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10109091-scaled-e1796329434855-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "U.S. Army Chief Technology Officer Alex Miller discusses simulation requirements.",
+     "photo_caption_he": "קצין הטכנולוגיה הראשי של צבא ארה״ב, אלכס מילר, דן בדרישות הסימולציה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Briefly Noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Briefly noted: Russian Artillery Shelling Wounds Two Civilians in Kherson's Novovorontsovka Settlement",
+      "he": "בקצרה: הפגזה ארטילרית רוסית פצעה שני אזרחים ביישוב נובו-וורונצובקה שבמחוז חרסון."
+     },
+     "s": {
+      "en": "Russian ground forces shelled the settlement of Novovorontsovka in the Kherson region with tube artillery on the morning of December 5, injuring two local civilians.",
+      "he": "כוחות יבשה רוסיים הפגיזו בארטילריה קנית את היישוב נובו-וורונצובקה שבמחוז חרסון בבוקר ה-5 בדצמבר, וגרמו לפציעתם של שני אזרחים מקומיים."
+     },
+     "what": {
+      "en": "Russian occupation forces executed heavy artillery strikes against residential infrastructure in Novovorontsovka, located in the right-bank territory of Ukraine's Kherson region, at approximately 05:15 local time on December 5, 2026, wounding two civilians and causing damage to local structures.",
+      "he": "כוחות הכיבוש הרוסיים ביצעו ירי ארטילרי כבד לעבר תשתיות מגורים בנובו-וורונצובקה, השוכנת בגדה הימנית של מחוז חרסון באוקראינה, בסביבות השעה 05:15 (שעון מקומי) ב-5 בדצמבר 2026, וגרמו לפציעת שני אזרחים ולנזק למבנים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Tube artillery strike",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "item: Tube artillery strike · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: Tube artillery strike · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Reflects the ongoing attrition and tactical interdiction tactics along the Dnipro River contact line targeting civilian communities beyond active forward positions.",
+      "he": "משקף את המשך לוחמת השחיקה וטקטיקות השיבוש לאורך קו המגע בנהר הדנייפרו, המכוונות לעבר יישובים אזרחיים הנמצאים מעבר לקווי החזית הפעילים."
+     },
+     "israel": {
+      "en": "Highlights the persistent threat of unguided conventional tube artillery in littoral and riverine battle spaces, reinforcing IDF emphasis on counter-battery counter-fire systems and tactical early warning radars.",
+      "he": "מדגיש את האיום המתמשך של ארטילריה קנית קונבנציונלית במרחבי לחימה גדותיים ונהריים, ומחזק את הדגש של צה״ל על מערכות אש נגד-סוללות ומכ״מי התרעה טקטיים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192120-two-people-injured-in-russian-artillery-attack-in-kherson-region.html"
+      }
+     ],
+     "geo": {
+      "lat": 47.49,
+      "lng": 33.91,
+      "label_en": "Novovorontsovka, Kherson Region, Ukraine",
+      "label_he": "נובו-וורונצובקה, מחוז חרסון, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "152mm Towed/Self-Propelled Artillery (2A65 Msta-B / 2S19 Msta-S)",
+       "name_he": "ארטילריה 152 מ״מ נגררת/מתנייעת (2A65 מסטה-B / 2S19 מסטה-S)",
+       "manufacturer": "Uraltransmash / Russian Defense Industry",
+       "country": "Russia",
+       "category_en": "Heavy Field Artillery System",
+       "category_he": "מערכת ארטילריית שדה כבדה",
+       "specs_en": "152mm caliber heavy artillery; standard high-explosive fragmentation range 24.7 to 28.9 km.",
+       "specs_he": "קליבר 152 מ״מ; טווח פגזי רסס נפיץ סטנדרטיים של 24.7 עד 28.9 ק״מ."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2024_10/thumb_files/630_360_1730304558-605.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Artillery damage in southern Ukraine.",
+     "photo_caption_he": "נזקי ארטילריה בדרום אוקראינה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 1 briefly noted item.",
+     "Strict zero-hallucination verification completed against verified live leads window 2026-12-05T22:01:00Z to 2026-12-05T23:03:00Z.",
+     "Deduplication applied: CVN 81 keel laying (covered in 2026-12-05-evening / D1), F-16 crash/rescue (covered in 2026-12-05-0200 / D1), Fincantieri Albania (covered in 2026-12-04-1300 / D1), Naval Group-ASMAR (covered in 2026-12-03-2100 / D1), Swebal TNT (covered in 2026-11-30-1700 / B2), and Dnipropetrovsk 30+ drone/artillery attacks (covered in 2026-12-05-2100 / B1) were skipped entirely with zero new facts.",
+     "Focus maintained on high-impact strategic defense technology and procurement developments."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, פריט 1 בקצרה.",
+     "אימות קפדני ללא הזיות בוצע מול מקורות חיים מאומתים בחלון 2026-12-05T22:01:00Z עד 2026-12-05T23:03:00Z.",
+     "מניעת כפילויות מלאה: הנחת שדרית CVN 81, התרסקות וחילוץ טייס ה-F-16, עסקת פינקנטיירי-אלבניה, מזכר הבנות נבאל גרופ-צ'ילה, עסקת ה-TNT של סוובאל, ותקיפות הדנייפרופטרובסק סוננו היות שכבר פורסמו במלואן ללא עובדות חדשות.",
+     "דגש על טכנולוגיות הגנה אסטרטגיות ומדיניות הצטיידות."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Congressional debates on the year-end defense supplemental and FY2027 defense authorization ceiling.",
+     "U.S. Navy surface fleet high-energy laser program transitions and shipboard integration timelines.",
+     "Allied simulation consortia adoption of open-architecture standards for multi-domain training.",
+     "Artillery munition supply dynamics and tube wear rates across the southern Ukrainian theater."
+    ],
+    "he": [
+     "דיוני הקונגרס בנוגע לתוספת החירום לביטחון לסוף השנה ותקרת תקציב הביטחון לשנת 2027.",
+     "לוחות זמנים לשילוב מערכות לייזר עתיר-הספק על ספינות השטח של הצי האמריקני.",
+     "אימוץ ארכיטקטורות תוכנה פתוחות על ידי קונסורציומי סימולציה צבאיים לאימונים רב-זרועיים.",
+     "קצב אספקת פגזי ארטילריה ושחיקת קני תותחים בגזרת דרום אוקראינה."
+    ]
+   },
+   "edition_key": "2026-12-06-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/Caudle-scaled-e1770755870823-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Admiral Daryl Caudle, Commander of U.S. Fleet Forces Command.",
+     "caption_he": "אדמירל דריל קודל, מפקד פיקוד כוחות הצי של ארה״ב.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Admiral Daryl Caudle speaking to a crowd of military personnel",
+     "context_reason": "The image depicts Admiral Daryl Caudle, the subject of the article, addressing a military audience, which is appropriate for a defense news story about his policy advocacy.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-06-0100/A1.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/hegseth-reagan-e1796509326807-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Defense leaders address the Reagan National Defense Forum on budget requirements.",
+     "caption_he": "בכירי מערכת הביטחון נואמים בפורום רייגן על דרישות תקציב הביטחון.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Defense official speaking at the Reagan National Defense Forum",
+     "context_reason": "The image depicts a defense official at the Reagan National Defense Forum, which is the specific event mentioned in the story where the munitions budget request was discussed.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-06-0100/C1.jpg"
+    },
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10109091-scaled-e1796329434855-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "U.S. Army Chief Technology Officer Alex Miller discusses simulation requirements.",
+     "caption_he": "קצין הטכנולוגיה הראשי של צבא ארה״ב, אלכס מילר, דן בדרישות הסימולציה.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. soldiers using virtual reality headsets for training",
+     "context_reason": "The image directly depicts soldiers engaged in synthetic training, which is the core subject of the article regarding modeling and simulation frameworks.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-06-0100/B1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2024_10/thumb_files/630_360_1730304558-605.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Artillery damage in southern Ukraine.",
+     "caption_he": "נזקי ארטילריה בדרום אוקראינה.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Rear view of an ambulance vehicle",
+     "context_reason": "The image depicts an ambulance, which is directly relevant to the story context of civilian casualties resulting from an artillery strike.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-06-0100/C2.jpg"
+    }
+   }
+  },
   "2026-12-06-0000": {
    "date": "2026-12-06",
    "slot": "0000",
