@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-06-evening",
  "dates": [
+  "2026-12-06-2300",
   "2026-12-06-2200",
   "2026-12-06-2100",
   "2026-12-06-evening",
@@ -4894,6 +4895,531 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-2300": {
+   "date": "2026-12-06",
+   "slot": "2300",
+   "wstart": "2026-12-06T20:03:00Z",
+   "wend": "2026-12-06T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Central Command formally confirms the loss of an Air Force F-16 over the Strait of Hormuz was due to 'incorrect targeting' (friendly fire).",
+      "The Pentagon officially rebrands the term 'friendly fire' as 'incorrect targeting' following a policy shift under the current administration.",
+      "U.S. Southern Command executes a lethal kinetic strike against a narco-trafficking vessel in the Caribbean.",
+      "Technical analysis of the captured Corsair USV reveals a design philosophy centered on high COTS component integration to mitigate loss impact."
+     ],
+     "he": [
+      "פיקוד המרכז של ארה״ב מאשר רשמית כי אובדן מטוס ה-F-16 מעל מצר הורמוז נבע מ״טיווח שגוי״ (אש ידידותית).",
+      "הפנטגון משנה רשמית את המונח ״אש ידידותית״ ל״טיווח שגוי״, בעקבות שינוי מדיניות של הממשל הנוכחי.",
+      "פיקוד הדרום של ארה״ב ביצע תקיפה קינטית קטלנית נגד כלי שיט להברחת סמים בים הקריבי.",
+      "ניתוח טכני של הכשב״ם מסוג Corsair שנפל בשבי חושף פילוסופיית תכנון המתמקדת בשילוב נרחב של רכיבי מדף (COTS), במטרה למזער את השפעת האובדן."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense / Investigation",
+     "typeHe": "הגנה אווירית / חקירה",
+     "h": {
+      "en": "CENTCOM Confirms F-16 Loss Over Strait of Hormuz Caused by 'Incorrect Targeting'",
+      "he": "פיקוד המרכז (CENTCOM) מאשר: אובדן מטוס ה-F-16 מעל מצר הורמוז נגרם מ״טיווח שגוי״"
+     },
+     "s": {
+      "en": "U.S. Central Command confirmed that the USAF F-16 Fighting Falcon lost last week was shot down by friendly forces. The incident is now officially classified under the new terminology of 'incorrect targeting'.",
+      "he": "פיקוד המרכז של ארה״ב אישר כי מטוס ה-F-16 של חיל האוויר האמריקני שאבד בשבוע שעבר הופל על ידי כוחות ידידותיים. האירוע מסווג כעת רשמית תחת הטרמינולוגיה החדשה ״טיווח שגוי״."
+     },
+     "what": {
+      "en": "U.S. Central Command (CENTCOM) issued a statement confirming preliminary assessments that the loss of a U.S. Air Force F-16 Fighting Falcon over the Strait of Hormuz was a result of friendly fire. The confirmation follows reports initially surfaced by Air & Space Forces Magazine and later major news outlets. The Pentagon is now using the term 'incorrect targeting' to describe such incidents, following a directive from the Department of Defense leadership.",
+      "he": "פיקוד המרכז של ארה״ב (CENTCOM) פרסם הצהרה המאשרת הערכות ראשוניות, לפיהן אובדן מטוס ה-F-16 של חיל האוויר האמריקני מעל מצר הורמוז נבע מאש ידידותית. האישור ניתן בעקבות דיווחים שפורסמו לראשונה במגזין Air & Space Forces ובהמשך בכלי תקשורת מרכזיים. הפנטגון משתמש כעת במונח ״טיווח שגוי״ לתיאור תקריות מסוג זה, בהתאם להנחיית בכירי משרד ההגנה."
+     },
+     "figs": {
+      "item": "F-16 Fighting Falcon",
+      "rep_date": "2026-12-06",
+      "en": "item: F-16 Fighting Falcon · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: F-16 Fighting Falcon · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "This confirmation underscores the severe electronic congestion and combat identification challenges in the highly contested airspace of the Persian Gulf. It also marks the first operational application of the Pentagon's new terminology for fratricide.",
+      "he": "אישור זה מדגיש את העומס האלקטרוני הכבד ואת אתגרי הזיהוי הקרבי במרחב האווירי המאוים של המפרץ הפרסי. כמו כן, זהו היישום המבצעי הראשון של הטרמינולוגיה החדשה של הפנטגון למקרי ירי דו-צדדי (Fratricide)."
+     },
+     "israel": {
+      "en": "The IAF operates a large fleet of F-16s; lessons learned from this incident regarding IFF (Identification Friend or Foe) and deconfliction in dense EW environments are of critical interest to Israeli air defense and flight safety protocols.",
+      "he": "חיל האוויר מפעיל צי נרחב של מטוסי F-16; לקחים שהופקו מתקרית זו בנוגע לזיהוי עמית-טורף (IFF) והפרדת כוחות (Deconfliction) בסביבות לוחמה אלקטרונית (ל״א) צפופות, הם בעלי חשיבות קריטית למערכי ההגנה האווירית ובטיחות הטיסה בישראל."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129678498516054386"
+      }
+     ],
+     "geo": {
+      "lat": 26.5,
+      "lng": 56.2,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-role Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY4jTprWEAAbQOB.jpg?name=orig",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: via sentdefender",
+     "photo_credit_he": "תמונה: דרך sentdefender",
+     "photo_caption_en": "A U.S. Air Force F-16 Fighting Falcon similar to the one lost over the Strait of Hormuz.",
+     "photo_caption_he": "מטוס F-16 של חיל האוויר האמריקני, הדומה למטוס שאבד מעל מצר הורמוז.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Policy",
+     "typeHe": "מדיניות ביטחון",
+     "h": {
+      "en": "Pentagon Rebrands 'Friendly Fire' as 'Incorrect Targeting' in Policy Shift",
+      "he": "שינוי מדיניות: הפנטגון ממתג מחדש את המונח ״אש ידידותית״ כ״טיווח שגוי״"
+     },
+     "s": {
+      "en": "The Department of Defense will no longer use the term 'friendly fire' for blue-on-blue incidents, opting for 'incorrect targeting' following leadership consultations.",
+      "he": "משרד ההגנה האמריקני יחדל מהשימוש במונח ״אש ידידותית״ לתיאור תקריות ירי דו-צדדי, ויעבור למונח ״טיווח שגוי״ בעקבות התייעצויות בדרג הבכיר."
+     },
+     "what": {
+      "en": "Chief Pentagon Spokesman Sean Parnell announced that the Department of Defense (DoD) is officially changing its terminology for fratricide incidents. Moving forward, incidents previously known as 'friendly fire' or 'blue-on-blue' will be referred to as 'incorrect targeting'. This change follows consultations between defense leadership and the White House.",
+      "he": "דובר הפנטגון, שון פארנל, הודיע כי משרד ההגנה (DoD) משנה רשמית את הטרמינולוגיה לתקריות ירי דו-צדדי (Fratricide). מעתה, אירועים שהוגדרו בעבר כ״אש ידידותית״ או ״כחול על כחול״ יכונו ״טיווח שגוי״. השינוי התקבל לאחר התייעצויות בין צמרת משרד ההגנה לבית הלבן."
+     },
+     "figs": {
+      "rep_date": "2026-12-06",
+      "en": "rep_date: 2026-12-06",
+      "he": "דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The shift in terminology may reflect an effort to standardize reporting and reduce the emotional or political weight associated with the traditional term, though it also impacts how such incidents are analyzed in military doctrine.",
+      "he": "השינוי בטרמינולוגיה עשוי לשקף מאמץ להאחדת הדיווחים ולצמצום המשקל הרגשי או הפוליטי הנלווה למונח המסורתי, אך יש לו גם השלכות על אופן ניתוח התקריות בדוקטרינה הצבאית."
+     },
+     "israel": {
+      "en": "As a primary strategic partner, Israel's defense establishment (IDF) closely monitors U.S. doctrinal changes to ensure seamless communication and interoperability during joint operations.",
+      "he": "כשותפה אסטרטגית מרכזית, מערכת הביטחון הישראלית עוקבת מקרוב אחר שינויים דוקטרינריים בארה״ב, במטרה להבטיח תקשורת חלקה ויכולת פעולה משותפת (Interoperability) במהלך מבצעים משולבים."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129680228272488585"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "The Pentagon, Arlington, VA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2300__a2",
+       "name_en": "Defense Policy",
+       "name_he": "מדיניות ביטחון",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "rep_date: 2026-12-06",
+       "specs_he": "דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Strike",
+     "typeHe": "תקיפה ימית",
+     "h": {
+      "en": "U.S. SOUTHCOM Executes Kinetic Strike on Narco-Vessel in Caribbean",
+      "he": "פיקוד הדרום של ארה״ב (SOUTHCOM) ביצע תקיפה קינטית נגד כלי שיט להברחת סמים בים הקריבי"
+     },
+     "s": {
+      "en": "Joint Task Force Western Hemisphere carried out a lethal strike on a 'go-fast' vessel operating along drug trafficking routes in the Caribbean.",
+      "he": "כוח המשימה המשותף ״חצי הכדור המערבי״ ביצע תקיפה קטלנית נגד כלי שיט מהיר (Go-fast) שפעל בנתיבי הברחת סמים בים הקריבי."
+     },
+     "what": {
+      "en": "U.S. Southern Command (SOUTHCOM) announced that forces assigned to Joint Task Force Western Hemisphere (JTF-WHEM) conducted a lethal kinetic strike against a small 'go-fast' vessel. The vessel was identified as operating along known narco-trafficking routes in an undisclosed location within the Caribbean Sea.",
+      "he": "פיקוד הדרום של ארה״ב (SOUTHCOM) הודיע כי כוחות המסופחים לכוח המשימה המשותף ״חצי הכדור המערבי״ (JTF-WHEM) ביצעו תקיפה קינטית קטלנית נגד כלי שיט מהיר קטן. כלי השיט זוהה בעת שפעל בנתיבי הברחת סמים ידועים, במיקום שטרם פורסם בים הקריבי."
+     },
+     "figs": {
+      "item": "Go-fast vessel",
+      "rep_date": "2026-12-06",
+      "en": "item: Go-fast vessel · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: Go-fast vessel · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The use of lethal kinetic force against narco-vessels indicates a high-readiness posture and a potential escalation in the methods used to disrupt maritime trafficking in the region.",
+      "he": "השימוש בכוח קינטי קטלני נגד כלי שיט של מבריחי סמים מעיד על כוננות גבוהה ועל הסלמה אפשרית בשיטות המשמשות לשיבוש הברחות ימיות באזור."
+     },
+     "israel": {
+      "en": "Israeli maritime surveillance and precision strike technologies are frequently exported to partners in the Americas for similar counter-narcotics and coastal defense missions.",
+      "he": "טכנולוגיות מעקב ימי ותקיפה מדויקת ישראליות מיוצאות לעיתים קרובות לשותפים ביבשת אמריקה למשימות דומות של לחימה בסמים והגנת חופים."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129681265259687963"
+      }
+     ],
+     "geo": {
+      "lat": 15.0,
+      "lng": -75.0,
+      "label_en": "Caribbean Sea",
+      "label_he": "הים הקריבי"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2300__d1",
+       "name_en": "Go-fast vessel",
+       "name_he": "Go-fast vessel (תקיפה ימית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Go-fast vessel · rep_date: 2026-12-06",
+       "specs_he": "מערכת/פרויקט: Go-fast vessel · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Uncrewed Surface Vessel",
+     "typeHe": "כלי שיט בלתי מאויש",
+     "h": {
+      "en": "Technical Analysis: Corsair USV Designed with COTS Components for Expendability",
+      "he": "ניתוח טכני: הכשב״ם Corsair תוכנן עם רכיבי מדף אזרחיים (COTS) לצורכי התכלות."
+     },
+     "s": {
+      "en": "The Corsair USV, recently captured by Iranian forces, was intentionally designed using commercial off-the-shelf components to minimize the impact of its loss.",
+      "he": "הכשב״ם Corsair, שנתפס לאחרונה על ידי כוחות איראניים, תוכנן במכוון תוך שימוש ברכיבי מדף אזרחיים כדי למזער את השפעת אובדנו."
+     },
+     "what": {
+      "en": "Following the capture of a Corsair 24 Uncrewed Surface Vessel (USV) by the IRGC, technical experts noted that the platform was designed with a high percentage of Commercial Off-The-Shelf (COTS) components. This design choice was made with the expectation that such small USVs would frequently be lost in operational environments, making them economically and technologically expendable.",
+      "he": "בעקבות תפיסת כשב״ם מסוג Corsair 24 על ידי משמרות המהפכה, מומחים טכניים ציינו כי הפלטפורמה תוכננה עם אחוז גבוה של רכיבי מדף אזרחיים (COTS). בחירה עיצובית זו נעשתה מתוך ציפייה שכשב״מים קטנים כאלה יאבדו לעיתים קרובות בסביבות מבצעיות, מה שהופך אותם למתכלים מבחינה כלכלית וטכנולוגית."
+     },
+     "figs": {
+      "item": "Corsair 24 USV",
+      "rep_date": "2026-12-06",
+      "en": "item: Corsair 24 USV · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: Corsair 24 USV · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "This approach highlights a shift in naval procurement toward low-cost, high-volume uncrewed systems where the loss of a single unit does not compromise sensitive proprietary technology or incur prohibitive costs.",
+      "he": "גישה זו מדגישה שינוי ברכש הימי לעבר מערכות בלתי מאוישות בעלות נמוכה ובכמות גדולה, שבהן אובדן יחידה בודדת אינו מסכן טכנולוגיה קניינית רגישה או גורר עלויות גבוהות מדי."
+     },
+     "israel": {
+      "en": "Israeli companies like Elbit Systems and Rafael are also developing 'attritable' uncrewed systems that balance high performance with cost-effective components for mass deployment.",
+      "he": "חברות ישראליות כמו אלביט מערכות ורפאל מפתחות גם הן מערכות בלתי מאוישות ״מתכלות״ המאזנות בין ביצועים גבוהים לרכיבים חסכוניים לצורך פריסה המונית."
+     },
+     "src": [
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2129675410464210959"
+      }
+     ],
+     "geo": {
+      "lat": 27.1,
+      "lng": 57.1,
+      "label_en": "Sirik, Iran",
+      "label_he": "סיריק, איראן"
+     },
+     "systems": [
+      {
+       "name_en": "Corsair 24 USV",
+       "name_he": "כשב״ם Corsair 24",
+       "manufacturer": "U.S. Navy / Industry Partners",
+       "country": "USA",
+       "category_en": "Uncrewed Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Budget",
+     "typeHe": "תקציב ביטחון",
+     "h": {
+      "en": "Analysis: $1 Trillion U.S. Defense Budget Represents ~3% of Projected GDP",
+      "he": "ניתוח: תקציב ביטחון אמריקני של טריליון דולר מהווה כ-3% מהתמ״ג החזוי."
+     },
+     "s": {
+      "en": "Economic outlooks for 2027 suggest a $1 trillion defense budget would place the U.S. first in raw spending but approximately 28th globally as a percentage of GDP.",
+      "he": "תחזיות כלכליות לשנת 2027 מצביעות על כך שתקציב ביטחון של טריליון דולר יציב את ארה״ב במקום הראשון בהוצאה גולמית, אך במקום ה-28 בעולם כאחוז מהתמ״ג."
+     },
+     "what": {
+      "en": "Analysis of the 2027 economic outlook indicates that a $1 trillion U.S. defense budget—the upper bound of current Democratic Party appetite—would equal roughly 2.9% to 3.0% of projected GDP. While this maintains the U.S. as the world's top spender in absolute dollars, it ranks the nation roughly 28th in terms of defense spending relative to economic output.",
+      "he": "ניתוח של התחזית הכלכלית לשנת 2027 מצביע על כך שתקציב ביטחון אמריקני של טריליון דולר — הרף העליון של התיאבון הנוכחי במפלגה הדמוקרטית — יהיה שווה לכ-2.9% עד 3.0% מהתמ״ג החזוי. בעוד שזה משאיר את ארה״ב כמשקיעה הגדולה בעולם בדולרים מוחלטים, זה מדרג את המדינה בערך במקום ה-28 מבחינת הוצאות ביטחון ביחס לתוצר הכלכלי."
+     },
+     "figs": {
+      "val": "USD 1T",
+      "rep_date": "2026-12-06",
+      "en": "val: USD 1T · rep_date: 2026-12-06",
+      "he": "היקף: USD 1T · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "This fiscal benchmark is critical for long-term procurement planning, especially for high-cost strike and missile programs that require multi-year funding commitments.",
+      "he": "אמת מידה פיסקלית זו קריטית לתכנון רכש ארוך טווח, במיוחד עבור תוכניות תקיפה וטילים בעלות גבוהה הדורשות התחייבויות מימון רב-שנתיות."
+     },
+     "israel": {
+      "en": "The overall U.S. defense topline directly influences the availability of Foreign Military Financing (FMF) and joint funding for Israeli missile defense systems like Iron Dome and David's Sling.",
+      "he": "תקרת תקציב הביטחון הכוללת של ארה״ב משפיעה ישירות על הזמינות של סיוע חוץ ביטחוני (FMF) ומימון משותף למערכות הגנה מפני טילים ישראליות כמו כיפת ברזל וקלע דוד."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129676212100300857"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington, D.C.",
+      "label_he": "וושינגטון די.סי."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2300__c1",
+       "name_en": "Defense Budget",
+       "name_he": "תקציב ביטחון",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "val: USD 1T · rep_date: 2026-12-06",
+       "specs_he": "היקף: USD 1T · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "EOD / Counter-IED",
+     "typeHe": "סילוק פצצות / נגד מטענים",
+     "h": {
+      "en": "British Army Barracks Evacuated Due to Suspected Letter-Bomb IED",
+      "he": "בסיס של הצבא הבריטי פונה בשל חשד למטען חבלה במכתב."
+     },
+     "s": {
+      "en": "Vauxhall Barracks in Didcot was evacuated following the discovery of a possible IED linked to a letter bombing campaign.",
+      "he": "בסיס ווקסהול בדידקוט פונה בעקבות גילוי מטען חבלה אפשרי הקשור לקמפיין של פצצות מכתב."
+     },
+     "what": {
+      "en": "The British Army’s Vauxhall Barracks in Didcot, home to the 11 Explosive Ordnance Disposal and Search Regiment RLC, was evacuated after a suspected Improvised Explosive Device (IED) was found, potentially linked to a wider letter bombing campaign.",
+      "he": "בסיס ווקסהול של הצבא הבריטי בדידקוט, ביתו של רגימנט סילוק הפצצות והחיפוש ה-11, פונה לאחר שנמצא מטען חבלה מאולתר (IED) חשוד, שייתכן וקשור לקמפיין רחב יותר של פצצות מכתב."
+     },
+     "figs": {
+      "rep_date": "2026-12-06",
+      "en": "rep_date: 2026-12-06",
+      "he": "דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The targeting of an EOD-specialized unit suggests a deliberate attempt to strike high-value technical personnel within the British military infrastructure.",
+      "he": "התקיפה של יחידה המתמחה בסילוק פצצות מרמזת על ניסיון מכוון לפגוע באנשי צוות טכניים בעלי ערך גבוה בתוך התשתית הצבאית הבריטית."
+     },
+     "israel": {
+      "en": "Israel's Yahalom unit maintains close professional ties with international EOD units for sharing intelligence on IED trends and disposal techniques.",
+      "he": "יחידת יהל״ם של צה״ל מקיימת קשרים מקצועיים הדוקים עם יחידות סילוק פצצות בינלאומיות לשיתוף מודיעין על מגמות במטעני חבלה וטכניקות נטרול."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129673112241541157"
+      }
+     ],
+     "geo": {
+      "lat": 51.6,
+      "lng": -1.2,
+      "label_en": "Didcot, Oxfordshire, UK",
+      "label_he": "דידקוט, אוקספורדשייר, בריטניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2300__a3",
+       "name_en": "EOD / Counter-IED",
+       "name_he": "סילוק פצצות / נגד מטענים",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "rep_date: 2026-12-06",
+       "specs_he": "דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY4eaLGXEAA727K.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: via sentdefender",
+     "photo_credit_he": "תמונה: דרך sentdefender",
+     "photo_caption_en": "Emergency services at the scene of the Vauxhall Barracks evacuation.",
+     "photo_caption_he": "כוחות חירום בזירת הפינוי בבסיס ווקסהול.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted.",
+     "Updates included for F-16 shootdown confirmation and Corsair USV technical details.",
+     "Excluded non-defense marketing content from The War Zone."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 1 בקצרה.",
+     "נכללו עדכונים לגבי אישור הפלת ה-F-16 ופרטים טכניים על הכשב״ם Corsair.",
+     "הושמט תוכן שיווקי שאינו ביטחוני מאתר The War Zone."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Official DoD policy implementation of 'incorrect targeting' terminology in future incident reports.",
+     "Further technical exploitation results from the captured Corsair USV in Iran.",
+     "U.S. Congressional debate over the $1 trillion defense budget floor vs. $1.5 trillion proposals.",
+     "Investigation into the origin of the letter-bomb campaign targeting UK military facilities."
+    ],
+    "he": [
+     "יישום מדיניות משרד ההגנה האמריקני למונח ״טיווח שגוי״ בדיווחי תקריות עתידיים.",
+     "תוצאות ניצול טכני נוספות מהכשב״ם Corsair שנתפס באיראן.",
+     "הדיון בקונגרס האמריקני על רצפת תקציב הביטחון של טריליון דולר מול הצעות של 1.5 טריליון.",
+     "חקירת מקור קמפיין פצצות המכתב המכוון למתקנים צבאיים בבריטניה."
+    ]
+   },
+   "edition_key": "2026-12-06-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HY4jTprWEAAbQOB.jpg?name=orig",
+     "outlet": "sentdefender",
+     "caption_en": "A U.S. Air Force F-16 Fighting Falcon similar to the one lost over the Strait of Hormuz.",
+     "caption_he": "מטוס F-16 של חיל האוויר האמריקני, הדומה למטוס שאבד מעל מצר הורמוז.",
+     "credit_en": "Photo: via sentdefender",
+     "credit_he": "תמונה: דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Official CENTCOM social media statement regarding the F-16 incident",
+     "context_reason": "The image is a direct screenshot of the official CENTCOM statement confirming the incident described in the headline, making it highly relevant as primary source documentation.",
+     "dimensions": "1600x692",
+     "local_src": "img/2026-12-06-2300/A1.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HY4eaLGXEAA727K.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Emergency services at the scene of the Vauxhall Barracks evacuation.",
+     "caption_he": "כוחות חירום בזירת הפינוי בבסיס ווקסהול.",
+     "credit_en": "Photo: via sentdefender",
+     "credit_he": "תמונה: דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Royal Logistic Corps (RLC) Bomb Disposal vehicle",
+     "context_reason": "The image shows a British Army RLC bomb disposal vehicle, which is directly relevant to a story about a suspected IED at a British Army barracks.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-06-2300/A3.jpg"
+    }
+   }
+  },
   "2026-12-06-2200": {
    "date": "2026-12-06",
    "slot": "2200",
