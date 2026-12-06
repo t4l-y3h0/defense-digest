@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0600",
+ "updated_at": "2026-12-06-0700",
  "dates": [
+  "2026-12-06-0700",
   "2026-12-06-0600",
   "2026-12-06-0500",
   "2026-12-06-0400",
@@ -4877,6 +4878,233 @@
   }
  ],
  "digests": {
+  "2026-12-06-0700": {
+   "date": "2026-12-06",
+   "slot": "0700",
+   "wstart": "2026-12-06T04:02:00Z",
+   "wend": "2026-12-06T05:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Army executes former Major Nidal Hasan following 2009 Fort Hood mass shooting.",
+      "Reports emerge of Russian commanders utilizing AI to fabricate battlefield progress to secure supply allocations.",
+      "The War Zone releases year-end review of defense technology coverage."
+     ],
+     "he": [
+      "צבא ארה״ב הוציא להורג את רס״ן (במיל׳) נידאל חסן בעקבות הטבח בפורט הוד ב-2009.",
+      "דיווחים על מפקדים רוסים המשתמשים בבינה מלאכותית כדי לזייף הישגים בשדה הקרב לצורך קבלת אספקה.",
+      "אתר The War Zone מפרסם סיכום שנתי של סיקור טכנולוגיות ביטחוניות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Military Justice",
+     "typeHe": "משפט צבאי",
+     "h": {
+      "en": "U.S. Army Executes Nidal Hasan for 2009 Fort Hood Attack",
+      "he": "צבא ארה״ב הוציא להורג את נידאל חסן בגין הפיגוע בפורט הוד ב-2009."
+     },
+     "s": {
+      "en": "Former U.S. Army Major Nidal Hasan was executed by firing squad on December 5, 2026. He was convicted for the 2009 mass shooting at Fort Hood, Texas.",
+      "he": "רס״ן (במיל׳) בצבא ארה״ב נידאל חסן הוצא להורג על ידי כיתת יורים ב-5 בדצמבר 2026. הוא הורשע בביצוע הטבח בפורט הוד, טקסס, בשנת 2009."
+     },
+     "what": {
+      "en": "Nidal Hasan, who killed 13 people and injured 32 others in a 2009 mass shooting, was executed by a firing squad of 14 U.S. soldiers at 1:17 p.m. CST on December 5, 2026.",
+      "he": "נידאל חסן, שרצח 13 בני אדם ופצע 32 נוספים בטבח ב-2009, הוצא להורג על ידי כיתת יורים המורכבת מ-14 חיילים אמריקאים בשעה 13:17 (שעון מרכז ארה״ב) ב-5 בדצמבר 2026."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Execution",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-06",
+      "en": "item: Execution · deal_date: 2026-12-05 · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: Execution · תאריך: 2026-12-05 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The execution marks the conclusion of a high-profile legal case involving a major domestic terror attack on a U.S. military installation.",
+      "he": "ההוצאה להורג מסמנת את סיומו של הליך משפטי מתוקשר הנוגע לפיגוע טרור פנימי בבסיס צבאי אמריקאי."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/"
+      }
+     ],
+     "geo": {
+      "lat": 31.13,
+      "lng": -97.77,
+      "label_en": "Fort Hood, Texas",
+      "label_he": "פורט הוד, טקסס"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-0700__c1",
+       "name_en": "Execution",
+       "name_he": "Execution (משפט צבאי)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Execution · deal_date: 2026-12-05 · rep_date: 2026-12-06",
+       "specs_he": "מערכת/פרויקט: Execution · תאריך: 2026-12-05 · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/10/2026-10-08T215437Z_2_LYNXMPEM9721T_RTROPTP_3_USA-MILITARY-EXECUTION.JPG.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "Execution of Nidal Hasan at Fort Hood.",
+     "photo_caption_he": "הוצאתו להורג של נידאל חסן בפורט הוד.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "AI Warfare",
+     "typeHe": "לוחמת בינה מלאכותית",
+     "h": {
+      "en": "Russian Commanders Allegedly Using AI to Fabricate Battlefield Gains",
+      "he": "דיווח: מפקדים רוסים משתמשים בבינה מלאכותית כדי לזייף הישגים בשדה הקרב."
+     },
+     "s": {
+      "en": "Reports indicate Russian military commanders are employing AI tools to create fake progress reports to secure additional supplies.",
+      "he": "דיווחים מצביעים על כך שמפקדים בצבא רוסיה משתמשים בכלי בינה מלאכותית ליצירת דוחות התקדמות פיקטיביים כדי להבטיח הקצאות אספקה נוספות."
+     },
+     "what": {
+      "en": "Intelligence suggests that Russian units are fabricating advancements to manipulate the logistics chain and receive more resources from central command.",
+      "he": "מידע מודיעיני מצביע על כך שיחידות רוסיות מזייפות התקדמות כדי לתמרן את המערך הלוגיסטי ולקבל משאבים נוספים מהפיקוד המרכזי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "AI Logistics Manipulation",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "item: AI Logistics Manipulation · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: AI Logistics Manipulation · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "This highlights the growing risk of AI-driven disinformation in military reporting and its impact on resource allocation.",
+      "he": "ממצא זה מדגיש את הסיכון הגובר של דיסאינפורמציה מבוססת בינה מלאכותית בדיווחים צבאיים ואת השפעתה על הקצאת משאבים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Sentdefender",
+       "u": "https://x.com/sentdefender/status/2129438548591833154"
+      }
+     ],
+     "geo": {
+      "lat": 55.75,
+      "lng": 37.61,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-0700__b1",
+       "name_en": "AI Logistics Manipulation",
+       "name_he": "AI Logistics Manipulation (לוחמת בינה מלאכותית)",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: AI Logistics Manipulation · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+       "specs_he": "מערכת/פרויקט: AI Logistics Manipulation · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Sentdefender",
+     "photo_credit_en": "Photo: Sentdefender via X",
+     "photo_credit_he": "תמונה: Sentdefender דרך X",
+     "photo_caption_en": "AI-generated battlefield report visualization.",
+     "photo_caption_he": "הדמיה של דוח שדה קרב שנוצר באמצעות בינה מלאכותית.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany, UAE, Azerbaijan, Singapore, India, Morocco (No new leads in this window)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה, איחוד האמירויות, אזרבייג'ן, סינגפור, הודו, מרוקו (לא היו ידיעות חדשות בחלון זמן זה)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential fallout from the Fort Hood execution.",
+     "Track further evidence of AI-driven logistics fraud in the Russian military.",
+     "Observe developments in U.S. military justice procedures.",
+     "Watch for additional reports on AI disinformation in conflict zones."
+    ],
+    "he": [
+     "מעקב אחר השלכות אפשריות של ההוצאה להורג בפורט הוד.",
+     "מעקב אחר ראיות נוספות להונאה לוגיסטית מבוססת בינה מלאכותית בצבא רוסיה.",
+     "מעקב אחר התפתחויות בהליכי המשפט הצבאי בארה״ב.",
+     "מעקב אחר דיווחים נוספים על דיסאינפורמציה מבוססת בינה מלאכותית באזורי סכסוך."
+    ]
+   },
+   "edition_key": "2026-12-06-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/10/2026-10-08T215437Z_2_LYNXMPEM9721T_RTROPTP_3_USA-MILITARY-EXECUTION.JPG.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Execution of Nidal Hasan at Fort Hood.",
+     "caption_he": "הוצאתו להורג של נידאל חסן בפורט הוד.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Nidal Hasan in an orange prison jumpsuit",
+     "context_reason": "The image is a direct portrait of the subject of the news story, Nidal Hasan.",
+     "dimensions": "637x424",
+     "local_src": "img/2026-12-06-0700/C1.jpg"
+    }
+   }
+  },
   "2026-12-06-0600": {
    "date": "2026-12-06",
    "slot": "0600",
