@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1800",
+ "updated_at": "2026-12-06-1900",
  "dates": [
+  "2026-12-06-1900",
   "2026-12-06-1800",
   "2026-12-06",
   "2026-12-06-1600",
@@ -4889,6 +4890,321 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-1900": {
+   "date": "2026-12-06",
+   "slot": "1900",
+   "wstart": "2026-12-06T16:33:00Z",
+   "wend": "2026-12-06T17:33:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The IRGC Navy claims to have forced down a U.S. MQM-170 Outlaw target drone near Qeshm Island in the Strait of Hormuz using electronic warfare soft-kill capabilities.",
+      "Ukrainian Foreign Minister Andrii Sybiha formally petitioned Western coalition partners for additional F-16 airframes and an extension of certified flight-hour limits to counter intense Russian strike tempos.",
+      "U.S. Navy Chief of Naval Operations Adm. Daryl Caudle conducted an on-site operational review at defense startup Castelion to evaluate rapid-production hypersonic strike hardware developed for naval forces."
+     ],
+     "he": [
+      "זרוע הים של משמרות המהפכה טוענת כי הנחיתה בכפייה כטב״ם מטרה אמריקאי מסוג MQM-170 Outlaw סמוך לאי קשם שבמצרי הורמוז, באמצעות יכולות לוחמה אלקטרונית (Soft-Kill).",
+      "שר החוץ האוקראיני, אנדריי סיביהה, פנה רשמית לשותפות בקואליציה המערבית בבקשה לקבלת מטוסי F-16 נוספים ולהארכת מגבלות שעות הטיסה המאושרות, זאת כדי להתמודד עם קצב התקיפות הרוסי האינטנסיבי.",
+      "מפקד המבצעים הימיים של צי ארה״ב (CNO), אדמירל דריל קודל, ערך ביקור מקצועי בחברת ההזנק (סטארטאפ) הביטחונית Castelion כדי לבחון חומרת תקיפה היפר-קולית בייצור מהיר המיועדת לכוחות הצי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Electronic Warfare & C-UAS",
+     "typeHe": "לוחמה אלקטרונית ויירוט כטב״מים",
+     "h": {
+      "en": "IRGC-Navy Claims Electronic Warfare Capture of U.S. MQM-170 Outlaw Target Drone Near Qeshm Island",
+      "he": "זרוע הים של משמרות המהפכה טוענת להשתלטות באמצעות לוחמה אלקטרונית על כטב״ם מטרה אמריקאי מסוג MQM-170 Outlaw סמוך לאי קשם"
+     },
+     "s": {
+      "en": "The Islamic Revolutionary Guard Corps Navy announced it captured an American MQM-170 Outlaw target drone off the southern coast of Qeshm Island via electronic warfare. Iranian military sources claimed the incident represents their tenth capture of a U.S. uncrewed system in the Persian Gulf and Strait of Hormuz corridor.",
+      "he": "זרוע הים של משמרות המהפכה הודיעה כי השתלטה באמצעות לוחמה אלקטרונית על כטב״ם מטרה אמריקאי מסוג MQM-170 Outlaw מול החוף הדרומי של האי קשם. גורמים צבאיים איראניים טענו כי זהו המקרה העשירי של תפיסת כלי טיס בלתי מאויש אמריקאי במרחב המפרץ הפרסי ומצרי הורמוז."
+     },
+     "what": {
+      "en": "Iranian state-linked media and military channels published imagery depicting an intact U.S.-made Griffon Aerospace MQM-170 Outlaw target drone allegedly brought down by IRGC-N electronic warfare units near Qeshm Island. The MQM-170 is routinely employed by the U.S. military as an aerial gunnery and missile target system as well as a radar-calibration decoy during maritime exercises. U.S. Central Command has not corroborated the loss, and previous claims of 'captured' targets frequently involved drones recovered after standard offshore target-practice ditchings.",
+      "he": "כלי תקשורת וערוצים צבאיים המזוהים עם המשטר האיראני פרסמו תיעוד של כטב״ם מטרה שלם מתוצרת Griffon Aerospace האמריקאית מדגם MQM-170 Outlaw, שלטענתם הונחת על ידי יחידות הלוחמה האלקטרונית של זרוע הים של משמרות המהפכה סמוך לאי קשם. ה-MQM-170 משמש את צבא ארה״ב באופן שגרתי כמטרה לאימוני ירי וטילים, וכן כדמה לכיול מכ״ם בתרגילים ימיים. פיקוד המרכז של ארה״ב (CENTCOM) לא אישר את אובדן הכלי; בעבר, טענות דומות על 'תפיסת' מטרות התבררו כאיסוף כטב״מים שנחתו בים כמתוכנן בסיום אימון."
+     },
+     "figs": {
+      "operator": "U.S. Navy / CENTCOM (alleged)",
+      "captor": "IRGC-Navy Electronic Warfare Units",
+      "drone_model": "Griffon Aerospace MQM-170 Outlaw",
+      "claimed_tally": "10th U.S. uncrewed platform claimed",
+      "rep_date": "2026-12-06",
+      "en": "operator: U.S. Navy / CENTCOM (alleged) · captor: IRGC-Navy Electronic Warfare Units · drone_model: Griffon Aerospace MQM-170 Outlaw · claimed_tally: 10th U.S. uncrewed platform claimed · rep_date: 2026-12-06",
+      "he": "operator: U.S. Navy / CENTCOM (alleged) · captor: IRGC-Navy Electronic Warfare Units · drone_model: Griffon Aerospace MQM-170 Outlaw · claimed_tally: 10th U.S. uncrewed platform claimed · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The claim follows recent heightened naval friction in the Strait of Hormuz, including the reported beaching of a U.S. Navy Corsair 24 unmanned surface vessel at Sirik. Highlighting soft-kill capabilities reinforces Iran's domestic narrative of technological parity in counter-UAS and radio-frequency jamming across critical Persian Gulf choke points.",
+      "he": "הטענה מגיעה על רקע חיכוך ימי גובר במצרי הורמוז, הכולל דיווחים על כשב״ם מסוג Corsair 24 של הצי האמריקאי שנפלט לחוף בסיריק. הבלטת יכולות ה-'Soft-Kill' מחזקת את הנרטיב האיראני הפנימי בדבר שוויון טכנולוגי בתחומי ההגנה נגד כטב״מים ושיבוש תדרי רדיו בנקודות חנק אסטרטגיות במפרץ הפרסי."
+     },
+     "israel": {
+      "en": "Iranian advancements in GPS spoofing, command-link interruption, and RF warfare demonstrated in the Gulf directly correlate with EW tactics employed by Iranian-backed proxies along Israel's northern borders and in the Red Sea theater.",
+      "he": "ההתקדמות האיראנית בתחומי הטעיית GPS (Spoofing), שיבוש ערוצי פיקוד ושליטה ולוחמה אלקטרונית (RF) כפי שהופגנה במפרץ, קשורה ישירות לטקטיקות הלו״א שמפעילים שלוחיה של איראן בגבול הצפון של ישראל ובזירת ים סוף."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129628218281869592"
+      }
+     ],
+     "geo": {
+      "lat": 26.96,
+      "lng": 56.27,
+      "label_en": "Qeshm Island, Strait of Hormuz, Iran",
+      "label_he": "האי קשם, מצרי הורמוז, איראן"
+     },
+     "systems": [
+      {
+       "name_en": "MQM-170 Outlaw",
+       "name_he": "MQM-170 Outlaw",
+       "manufacturer": "Griffon Aerospace",
+       "country": "USA",
+       "category_en": "Subscale Aerial Target & Decoy Drone",
+       "category_he": "כטב״ם מטרה והטעיה אווירי",
+       "specs_en": "Length: 2.7 m; wingspan: 3.2 m; payload capacity: 20 kg; max speed: 220 km/h; endurance: >4 hours.",
+       "specs_he": "אורך: 2.7 מטר; מוטת כנפיים: 3.2 מטר; כושר נשיאת מטען: 20 ק״ג; מהירות מרבית: 220 קמ״ש; שהייה באוויר: מעל 4 שעות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY30MiaX0AEqqFG.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: Iranian Media via Sentdefender",
+     "photo_credit_he": "תמונה: תקשורת איראנית דרך Sentdefender",
+     "photo_caption_en": "Iranian media imagery showing an alleged U.S. MQM-170 Outlaw target drone claimed to have been captured via electronic warfare near Qeshm Island.",
+     "photo_caption_he": "תיעוד מהתקשורת האיראנית המציג כטב״ם מטרה אמריקאי מסוג MQM-170 Outlaw, שלטענת האיראנים נתפס באמצעות לוחמה אלקטרונית סמוך לאי קשם.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Combat Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Ukraine Urges Western Coalition to Transfer Additional F-16s and Extend Airframe Flight-Hour Limits",
+      "he": "אוקראינה דוחקת בקואליציה המערבית להעביר מטוסי F-16 נוספים ולהאריך את מגבלות שעות הטיסה של גופי המטוס"
+     },
+     "s": {
+      "en": "Ukrainian Foreign Minister Andrii Sybiha confirmed Kyiv is actively lobbying partner governments to supply additional F-16 Fighting Falcon multirole fighters. Sybiha underscored that Ukraine is also formally requesting donor nations to extend manufacturer flight-hour lifespans on already delivered airframes enduring sustained wartime combat sorties.",
+      "he": "שר החוץ האוקראיני, אנדריי סיביהה, אישר כי קייב מפעילה לחץ על ממשלות שותפות לאספקת מטוסי קרב רב-משימתיים נוספים מסוג F-16 Fighting Falcon. סיביהה הדגיש כי אוקראינה מבקשת רשמית מהמדינות התורמות להאריך את אורך חיי שעות הטיסה שקבע היצרן עבור מטוסים שכבר סופקו, המבצעים גיחות קרביות רצופות בתנאי מלחמה."
+     },
+     "what": {
+      "en": "Speaking during diplomatic engagements, Ukrainian Foreign Minister Andrii Sybiha stated that Ukraine has placed the acquisition of further F-16 jets at the forefront of defense negotiations with Western partners. Critically, Sybiha revealed that the operational lifespan and maintenance cycles of current Ukrainian F-16s—transferred from European air forces including Denmark, the Netherlands, and Norway—are nearing technical limits due to continuous point-defense scrambles against Russian cruise missiles and uncrewed strikes. Extending permitted flight hours requires bilateral engineering assessments, depot-level non-destructive inspections, and certified airframe structural re-evaluations.",
+      "he": "במהלך פגישות דיפלומטיות, ציין שר החוץ האוקראיני אנדריי סיביהה כי רכש מטוסי F-16 נוספים ניצב בחזית המשא ומתן הביטחוני עם השותפות המערביות. סיביהה חשף כי אורך החיים המבצעי ומחזורי התחזוקה של מטוסי ה-F-16 הנוכחיים של אוקראינה — שהועברו מחילות אוויר אירופיים ובהם דנמרק, הולנד ונורווגיה — מתקרבים לקצה גבול היכולת הטכנית בשל הזנקות רצופות להגנת נקודה נגד טילי שיוט ותקיפות כטב״מים רוסיים. הארכת שעות הטיסה המותרות מחייבת הערכות הנדסיות דו-צדדיות, בדיקות אל-הרס (NDI) בדרג ד' (Depot) והערכה מבנית מחודשת ומאושרת של גוף המטוס."
+     },
+     "figs": {
+      "buyer": "Ukrainian Air Force",
+      "item": "F-16 Fighting Falcon (MLU Block 15/20)",
+      "key_demand": "Additional airframes + flight-hour certified limit extension",
+      "donors": "European F-16 Coalition (Denmark, Netherlands, Norway, Belgium)",
+      "rep_date": "2026-12-06",
+      "en": "buyer: Ukrainian Air Force · item: F-16 Fighting Falcon (MLU Block 15/20) · key_demand: Additional airframes + flight-hour certified limit extension · donors: European F-16 Coalition (Denmark, Netherlands, Norway, Belgium) · rep_date: 2026-12-06",
+      "he": "רוכש/מפעיל: Ukrainian Air Force · מערכת/פרויקט: F-16 Fighting Falcon (MLU Block 15/20) · key_demand: Additional airframes + flight-hour certified limit extension · donors: European F-16 Coalition (Denmark, Netherlands, Norway, Belgium) · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Legacy European F-16s provided to Ukraine possess considerable airframe hours from decades of NATO service. The high sortie generation required for Ukraine's integrated air defense role rapidly depletes the remaining fatigue life, creating an imminent maintenance cliff unless structural extensions and follow-on airframe deliveries are approved.",
+      "he": "מטוסי ה-F-16 האירופיים הוותיקים שסופקו לאוקראינה צברו שעות טיסה משמעותיות במהלך עשורים של שירות בנאט״ו. קצב הוצאת הגיחות הגבוה הנדרש למערך ההגנה האווירית המשולב של אוקראינה מכלה במהירות את יתרת חיי העייפות של גוף המטוס, מה שיוצר 'מצוק תחזוקתי' מיידי, אלא אם יאושרו הארכות מבניות ומשלוחי מטוסים נוספים."
+     },
+     "israel": {
+      "en": "The Israeli Air Force operates extensive F-16C/D 'Barak' and F-16I 'Sufa' fleets with world-leading depot-level fatigue life extension programs (SLEP), providing valuable technical reference data on structural reinforcement and avionics sustainment under extreme combat sortie rates.",
+      "he": "חיל האוויר הישראלי מפעיל מערכים נרחבים של מטוסי F-16C/D ('ברק') ו-F-16I ('סופה') ומחזיק בתוכניות מובילות בעולם להארכת חיי עייפות בדרג ד' (SLEP), המספקות נתוני ייחוס טכניים יקרי ערך על חיזוק מבני ותחזוקת אוויוניקה תחת קצבי גיחות קרביות קיצוניים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4192335-ukraine-asks-partners-to-increase-number-of-f16s-extend-their-flighthour-limits-sybiha.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon (MLU)",
+       "name_he": "F-16 פייטינג פלקון (MLU)",
+       "manufacturer": "Lockheed Martin / General Dynamics",
+       "country": "USA",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Max speed: Mach 2.0; combat radius: 550 km; hardpoints: 9; primary sensors: AN/APG-66(V)2 radar; weapons: AIM-120 AMRAAM, AIM-9X, JDAM.",
+       "specs_he": "מהירות מרבית: מאך 2.0; רדיוס קרבי: 550 ק״מ; נקודות תלייה: 9; מכ״ם עיקרי: AN/APG-66(V)2; חימוש עיקרי: טילי AIM-120, AIM-9X ופצצות JDAM."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795002030-826.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ministry of Foreign Affairs of Ukraine via Ukrinform",
+     "photo_credit_he": "תמונה: משרד החוץ של אוקראינה דרך Ukrinform",
+     "photo_caption_en": "Ukrainian Foreign Minister Andrii Sybiha during defense consultations regarding combat aircraft transfers and sustainment.",
+     "photo_caption_he": "שר החוץ האוקראיני אנדריי סיביהה במהלך התייעצויות ביטחוניות בנושא העברת מטוסי קרב ותחזוקתם.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Hypersonic Strike",
+     "typeHe": "תקיפה היפר-קולית",
+     "h": {
+      "en": "U.S. Navy Chief of Naval Operations Caudle Inspects Castelion Hypersonic Strike Hardware Ahead of Naval Fielding",
+      "he": "מפקד המבצעים הימיים של צי ארה״ב, אדמירל קודל, בוחן חומרת תקיפה היפר-קולית של חברת Castelion לקראת פריסה מבצעית בצי"
+     },
+     "s": {
+      "en": "U.S. Navy Chief of Naval Operations Admiral Daryl Caudle conducted a high-level site visit to defense contractor Castelion to inspect hypersonic strike weapon hardware currently under development for the Navy. The visit highlights the Pentagon's acceleration of lower-cost, rapid-cycle hypersonic missile architectures designed for naval surface and undersea vertical launch systems.",
+      "he": "מפקד המבצעים הימיים של צי ארה״ב (CNO), אדמירל דריל קודל, ערך ביקור רשמי במתקני חברת ההזנק (סטארטאפ) הביטחונית Castelion כדי לבחון חומרת נשק לתקיפה היפר-קולית הנמצאת בפיתוח עבור הצי. הביקור מדגיש את האצת הפנטגון במעבר לארכיטקטורות של טילים היפר-קוליים בעלות נמוכה ובמחזורי פיתוח מהירים, המיועדים למערכות שיגור אנכי (VLS) בספינות שטח ובצוללות."
+     },
+     "what": {
+      "en": "Castelion hosted Admiral Daryl Caudle, Chief of Naval Operations (CNO), at its development and manufacturing facility to demonstrate manufacturing progress on tactical hypersonic testbeds and production-intent naval strike hardware. Castelion is developing solid-rocket-boosted, high-cadence hypersonic glide systems focused on drastically cutting per-unit procurement costs and shortening development cycles compared to traditional multi-billion-dollar defense prime programs. The CNO's inspection directly aligns with Navy efforts to expand shipboard offensive depth against peer surface action groups and anti-access/area-denial (A2/AD) bastions in the Indo-Pacific.",
+      "he": "חברת Castelion אירחה את אדמירל דריל קודל (CNO) במתקן הפיתוח והייצור שלה כדי להציג התקדמות בייצור פלטפורמות ניסוי טקטיות וחומרת תקיפה ימית היפר-קולית המיועדת לייצור סדרתי. Castelion מפתחת מערכות גלישה היפר-קוליות המונעות בדלק מוצק, תוך התמקדות בהוזלה דרמטית של עלות הרכש ליחידה וקיצור מחזורי הפיתוח בהשוואה לתוכניות הענק (Prime) המסורתיות. ביקורו של ה-CNO עולה בקנה אחד עם מאמצי הצי להרחיב את עומק התקיפה של ספינות הקרב מול קבוצות תקיפה ימיות ומערכי שלילת גישה/מניעת אזור (A2/AD) של יריבים בזירת האינדו-פסיפיק."
+     },
+     "figs": {
+      "customer": "U.S. Navy",
+      "contractor": "Castelion",
+      "program": "Naval Hypersonic Strike / Low-Cost Hypersonic System",
+      "visiting_official": "Adm. Daryl Caudle, Chief of Naval Operations (CNO)",
+      "rep_date": "2026-12-06",
+      "en": "customer: U.S. Navy · contractor: Castelion · program: Naval Hypersonic Strike / Low-Cost Hypersonic System · visiting_official: Adm. Daryl Caudle, Chief of Naval Operations (CNO) · rep_date: 2026-12-06",
+      "he": "customer: U.S. Navy · contractor: Castelion · program: Naval Hypersonic Strike / Low-Cost Hypersonic System · visiting_official: Adm. Daryl Caudle, Chief of Naval Operations (CNO) · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "U.S. naval leadership faces urgent pressure to deploy affordable hypersonic strike capabilities at scale to counter Chinese naval expansion and long-range anti-ship missile umbrellas. By engaging non-traditional defense startups like Castelion that utilize commercial rapid-prototyping, the Navy seeks to bypass legacy acquisition bottlenecks and achieve high-volume magazine depth.",
+      "he": "פיקוד הצי האמריקאי ניצב בפני לחץ דחוף להצטייד בחימוש היפר-קולי בעלות נגישה ובקנה מידה רחב, כדי להתמודד עם התעצמות הצי הסיני ומערכי הטילים נגד ספינות לטווחים ארוכים. באמצעות התקשרות עם חברות הזנק (סטארטאפ) ביטחוניות דוגמת Castelion, המיישמות שיטות פיתוח מואץ מהתחום האזרחי, הצי שואף לעקוף את צווארי הבקבוק בתהליכי הרכש המסורתיים ולהשיג עומק מחסנים משמעותי."
+     },
+     "israel": {
+      "en": "Israeli defense industries, led by Rafael and IAI, are actively advancing hypersonic-capable propulsion and interceptor technologies (such as Rafael's Sky Sonic and IAI's Arrow 3/4), closely monitoring U.S. naval hypersonic propulsion architectures for potential co-development and testing interoperability.",
+      "he": "התעשיות הביטחוניות בישראל, ובראשן רפאל והתעשייה האווירית (תע״א), מקדמות באופן פעיל טכנולוגיות הנעה ויירוט היפר-קוליות (כגון 'Sky Sonic' של רפאל ו'חץ 3/4' של תע״א), תוך מעקב צמוד אחר ארכיטקטורות ההנעה ההיפר-קולית של הצי האמריקאי לבחינת פיתוח משותף ובדיקת יכולות קישוריות (Interoperability)."
+     },
+     "src": [
+      {
+       "t": "Castelion",
+       "u": "https://x.com/Castelion/status/2129629015438749829"
+      }
+     ],
+     "geo": {
+      "lat": 33.91,
+      "lng": -118.39,
+      "label_en": "Castelion Headquarters, Torrance / El Segundo, California, USA",
+      "label_he": "מטה חברת Castelion, טורנס / אל סגונדו, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Castelion Hypersonic Strike System",
+       "name_he": "מערכת תקיפה היפר-קולית מתוצרת Castelion",
+       "manufacturer": "Castelion",
+       "country": "USA",
+       "category_en": "Tactical Hypersonic Boost-Glide Strike Weapon",
+       "category_he": "נשק תקיפה היפר-קולי טקטי בתצורת גלישה",
+       "specs_en": "Solid rocket booster; hypersonic glide body; speed: >Mach 5; mission: rapid, low-cost precision strike against high-value maritime and littoral targets.",
+       "specs_he": "מנוע האצה בדלק מוצק; גוף גלישה היפר-קולי; מהירות: מעל מאך 5; ייעוד: תקיפה מדויקת ומהירה בעלות נמוכה נגד מטרות ימיות וחומיות מוגנות."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Castelion",
+     "photo_credit_en": "Photo: Castelion",
+     "photo_credit_he": "תמונה: Castelion",
+     "photo_caption_en": "Castelion team meeting with U.S. Navy Chief of Naval Operations Adm. Daryl Caudle to review proprietary hypersonic flight hardware.",
+     "photo_caption_he": "צוות חברת Castelion נפגש עם מפקד המבצעים הימיים של צי ארה״ב, אדמירל דריל קודל, לבחינת רכיבי חומרה ייעודיים לטיסה היפר-קולית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Incremental update slot 1900 covers incoming developments between 16:33Z and 17:33Z on 2026-12-06.",
+     "Strict deduplication applied: Skipped previously published Rafah aid warehouse bodycam footage (covered in 1300/1700 slots) and Qatar AIM-9X DSCA approval (covered in 1300 slot C1) to ensure zero redundant coverage.",
+     "Non-defense merchandise item (TWZ apparel) filtered out."
+    ],
+    "he": [
+     "עדכון משלים לחלון 1900 סוקר התפתחויות ביטחוניות בין השעות 16:33Z ל-17:33Z בתאריך 2026-12-06.",
+     "הוחלה מניעת כפילויות מלאה: הושמטו תיעוד מצלמת הגוף של חמאס מרפיח (שפורסם במהדורות 1300/1700) ואישור עסקת טילי ה-AIM-9X לקטאר (שכוסה במהדורת 1300 פריט C1) כדי למנוע חזרות.",
+     "פרסום שאינו ביטחוני-טכנולוגי (ביגוד של TWZ) סונן מראש."
+    ]
+   },
+   "watch": {
+    "en": [
+     "U.S. Navy Central Command / Fifth Fleet official clarification regarding the reported loss or recovery of the MQM-170 Outlaw target drone in the Strait of Hormuz.",
+     "Outcomes of Western defense meetings on approving maintenance extensions and allocating secondary-tier F-16 airframes for Ukraine.",
+     "Castelion flight test milestones and subsequent Navy contract announcements for shipboard hypersonic boost-glide deployment.",
+     "Iranian electronic warfare deployment trends against uncrewed maritime and aerial systems operating in proximity to Qeshm and the Persian Gulf."
+    ],
+    "he": [
+     "הודעת הבהרה רשמית מפיקוד מרכז של צי ארה״ב (הצי החמישי) לגבי דיווחי תפיסת כטב״ם המטרה MQM-170 Outlaw במצרי הורמוז.",
+     "תוצאות מגעים של אוקראינה מול שותפות הקואליציה לאישור הארכת שעות טיסה והקצאת מטוסי F-16 נוספים.",
+     "התקדמות בניסויי הטיסה של Castelion והכרזות על חוזי המשך מול צי ארה״ב לשילוב חימוש היפר-קולי בספינות קרב.",
+     "מעקב אחר פריסת אמצעי לוחמה אלקטרונית איראניים נגד מערכות בלתי מאוישות ימיות ואוויריות במרחב מצרי הורמוז והמפרץ הפרסי."
+    ]
+   },
+   "edition_key": "2026-12-06-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HY30MiaX0AEqqFG.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Iranian media imagery showing an alleged U.S. MQM-170 Outlaw target drone claimed to have been captured via electronic warfare near Qeshm Island.",
+     "caption_he": "תיעוד מהתקשורת האיראנית המציג כטב״ם מטרה אמריקאי מסוג MQM-170 Outlaw, שלטענת האיראנים נתפס באמצעות לוחמה אלקטרונית סמוך לאי קשם.",
+     "credit_en": "Photo: Iranian Media via Sentdefender",
+     "credit_he": "תמונה: תקשורת איראנית דרך Sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Infographic depicting the capture of MQM-170 Outlaw drones by the IRGC",
+     "context_reason": "The image is a direct infographic produced by the IRGC specifically illustrating the claim mentioned in the story regarding the capture of MQM-170 Outlaw drones.",
+     "dimensions": "1154x1200",
+     "local_src": "img/2026-12-06-1900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795002030-826.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian Foreign Minister Andrii Sybiha during defense consultations regarding combat aircraft transfers and sustainment.",
+     "caption_he": "שר החוץ האוקראיני אנדריי סיביהה במהלך התייעצויות ביטחוניות בנושא העברת מטוסי קרב ותחזוקתם.",
+     "credit_en": "Photo: Ministry of Foreign Affairs of Ukraine via Ukrinform",
+     "credit_he": "תמונה: משרד החוץ של אוקראינה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian Foreign Minister Andrii Sybiha at a press briefing",
+     "context_reason": "The image depicts the official mentioned in the story who is actively leading the diplomatic effort regarding the F-16 transfer and policy requests.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-06-1900/B1.jpg"
+    }
+   }
+  },
   "2026-12-06-1800": {
    "date": "2026-12-06",
    "slot": "1800",
