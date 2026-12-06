@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1300",
+ "updated_at": "2026-12-06-1400",
  "dates": [
+  "2026-12-06-1400",
   "2026-12-06-1300",
   "2026-12-06-1200",
   "2026-12-06-1130",
@@ -4884,6 +4885,261 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-1400": {
+   "date": "2026-12-06",
+   "slot": "1400",
+   "wstart": "2026-12-06T11:02:00Z",
+   "wend": "2026-12-06T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India conducts new flight tests of the indigenous KAL long-range one-way attack drone at the Pokhran range.",
+      "U.S. Air Force orders DJI Mavic 4 Pro drones for counter-UAS 'RED' threat training at F.E. Warren nuclear missile base.",
+      "New technical imagery reveals details of the Chinese WS-10C2 engine variant nozzle and configuration."
+     ],
+     "he": [
+      "הודו ביצעה סדרת ניסויי טיסה חדשים בכטב״ם התקיפה החד-כיווני לטווח ארוך KAL, מפיתוח עצמי, בשדה הניסויים פוקראן.",
+      "חיל האוויר האמריקני הזמין רחפני DJI Mavic 4 Pro לצורך אימוני הגנה נגד כטב״מים ודימוי איומי ״כוח אדום״ בבסיס הטילים הגרעיניים F.E. Warren.",
+      "תיעוד טכני חדש חושף פרטים על נחיר הפליטה והתצורה של גרסת המנוע הסיני WS-10C2."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "India Tests Indigenous 'KAL' Long-Range One-Way Attack Drone",
+      "he": "הודו בוחנת את ה-KAL: כטב״ם תקיפה חד-כיווני לטווח ארוך מפיתוח עצמי"
+     },
+     "s": {
+      "en": "India's IG Defence has conducted new flight tests of the KAL drone, a long-range strike platform capable of 1,000 km range and GPS-independent navigation.",
+      "he": "חברת IG Defence ההודית ביצעה ניסויי טיסה חדשים בכטב״ם ה-KAL, פלטפורמת תקיפה לטווח ארוך בעלת טווח של 1,000 ק״מ ויכולת ניווט ללא תלות ב-GPS."
+     },
+     "what": {
+      "en": "The KAL drone, often compared to the Shahed-type architecture, features a 50 kg (110-pound) payload capacity and a range of 1,000 km (620 miles). Recent tests at the Pokhran range in Rajasthan focused on its ability to navigate and strike targets even in GPS-denied environments. The developer, IG Defence, stated the system is designed to advance India's indigenous long-range precision strike capabilities.",
+      "he": "כטב״ם ה-KAL, המושווה לעיתים לארכיטקטורת ה״שאהד״, מצויד ביכולת נשיאת מטען של 50 ק״ג וטווח של 1,000 ק״מ. הניסויים האחרונים שנערכו בשדה הניסויים פוקראן שבמדינת ראג'סטאן התמקדו ביכולת הניווט והתקיפה של המערכת גם בסביבות נטולות GPS. המפתחת, חברת IG Defence, ציינה כי המערכת נועדה לקדם את יכולות התקיפה המדויקת ארוכת הטווח של הודו מפיתוח עצמי."
+     },
+     "figs": {
+      "seller": "IG Defence",
+      "buyer": "Indian Armed Forces (Testing)",
+      "item": "KAL One-Way Attack Drone",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: IG Defence · buyer: Indian Armed Forces (Testing) · item: KAL One-Way Attack Drone · val: Undisclosed · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: IG Defence · רוכש/מפעיל: Indian Armed Forces (Testing) · מערכת/פרויקט: KAL One-Way Attack Drone · היקף: Undisclosed · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The development of the KAL underscores India's push for strategic autonomy in long-range strike systems, reducing reliance on foreign platforms while creating a low-cost, mass-producible deterrent.",
+      "he": "פיתוח ה-KAL מדגיש את חתירתה של הודו לאוטונומיה אסטרטגית במערכות תקיפה ארוכות טווח, תוך צמצום התלות בפלטפורמות זרות ויצירת מענה הרתעתי זול הניתן לייצור המוני."
+     },
+     "israel": {
+      "en": "India is a primary strategic partner for Israeli defense firms; the KAL complements India's existing inventory of Israeli-made loitering munitions like the Harop and Harpy.",
+      "he": "הודו היא שותפה אסטרטגית מרכזית של התעשיות הביטחוניות הישראליות; ה-KAL משלים את המלאי הקיים של הודו הכולל חימושים משוטטים מתוצרת ישראל, דוגמת ה״הארופ״ וה״הארפי״."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/"
+      }
+     ],
+     "geo": {
+      "lat": 26.91,
+      "lng": 71.91,
+      "label_en": "Pokhran Range, Rajasthan, India",
+      "label_he": "שדה הניסויים פוקראן, ראג'סטאן, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "KAL Drone",
+       "name_he": "כטב״ם KAL",
+       "manufacturer": "IG Defence",
+       "country": "India",
+       "category_en": "One-Way Attack UAV",
+       "category_he": "כטב״ם תקיפה חד-כיווני",
+       "specs_en": "Range: 1,000 km; Payload: 50 kg; GPS-independent navigation.",
+       "specs_he": "טווח: 1,000 ק״מ; מטען ייעודי: 50 ק״ג; ניווט ללא תלות ב-GPS."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3903.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: IG Defence via Defence Blog",
+     "photo_credit_he": "תמונה: IG Defence דרך Defence Blog",
+     "photo_caption_en": "The KAL long-range attack drone during flight testing in India.",
+     "photo_caption_he": "כטב״ם התקיפה לטווח ארוך KAL במהלך ניסויי טיסה בהודו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS Training",
+     "typeHe": "אימון הגנה מכטב״מים",
+     "h": {
+      "en": "USAF Orders DJI Drones for Counter-UAS Training at Nuclear Missile Base",
+      "he": "חיל האוויר האמריקני רוכש רחפני DJI לאימוני הגנה נגד כטב״מים בבסיס טילים גרעיניים"
+     },
+     "s": {
+      "en": "The U.S. Air Force has initiated a purchase of seven DJI Mavic 4 Pro drones to serve as 'RED' threat simulators for counter-drone training at F.E. Warren AFB.",
+      "he": "חיל האוויר האמריקני החל ברכישת שבעה רחפני DJI Mavic 4 Pro שישמשו לבימוי איומי ״כוח אדום״ באימוני הגנה נגד כטב״מים בבסיס F.E. Warren."
+     },
+     "what": {
+      "en": "The 90th Contracting Squadron at F.E. Warren Air Force Base, Wyoming, posted a request for quotes for seven current-generation DJI Mavic 4 Pro drones. These Chinese-made commercial systems will be utilized as 'RED' threats during counter-uncrewed aerial system (C-UAS) training exercises. The base houses Minuteman III intercontinental ballistic missiles (ICBMs), making the security of its airspace against small drone incursions a high priority.",
+      "he": "טייסת הרכש ה-90 בבסיס חיל האוויר F.E. Warren שבוויומינג פרסמה בקשה להצעות מחיר עבור שבעה רחפני DJI Mavic 4 Pro מהדור האחרון. המערכות המסחריות מתוצרת סין ישמשו לבימוי איומי ״כוח אדום״ במהלך תרגילי אימון להגנה נגד כטב״מים (C-UAS). הבסיס מאחסן טילים בליסטיים בין-יבשתיים (ICBM) מסוג Minuteman III, מה שהופך את אבטחת המרחב האווירי שלו מפני חדירת רחפנים קטנים למשימה בעדיפות עליונה."
+     },
+     "figs": {
+      "seller": "DJI (via US Vendor)",
+      "buyer": "USAF 90th Contracting Squadron",
+      "item": "DJI Mavic 4 Pro",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-06",
+      "en": "seller: DJI (via US Vendor) · buyer: USAF 90th Contracting Squadron · item: DJI Mavic 4 Pro · val: Undisclosed · deal_date: 2026-12-04 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: DJI (via US Vendor) · רוכש/מפעיל: USAF 90th Contracting Squadron · מערכת/פרויקט: DJI Mavic 4 Pro · היקף: Undisclosed · תאריך: 2026-12-04 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Despite broader restrictions on Chinese technology, the USAF continues to procure DJI systems specifically for 'adversary emulation' to ensure security forces are trained against the most common global drone threats.",
+      "he": "למרות הגבלות נרחבות על שימוש בטכנולוגיה סינית, חיל האוויר האמריקני ממשיך לרכוש מערכות DJI במיוחד לצורך ״דימוי אויב״, כדי להבטיח שכוחות האבטחה יתאמנו מול איומי הכטב״מים הנפוצים ביותר בעולם."
+     },
+     "israel": {
+      "en": "Israel's extensive operational experience in C-UAS and the use of commercial drones for training provides a relevant benchmark for the USAF's tactical security protocols.",
+      "he": "הניסויים המבצעיים הנרחבים של ישראל בתחום ההגנה נגד כטב״מים (C-UAS) והשימוש ברחפנים מסחריים לאימונים מהווים נקודת ייחוס רלוונטית לפרוטוקולי האבטחה הטקטיים של חיל האוויר האמריקני."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-air-force-orders-newest-dji-drones-for-nuclear-missile-base/"
+      }
+     ],
+     "geo": {
+      "lat": 41.14,
+      "lng": -104.86,
+      "label_en": "F.E. Warren Air Force Base, Wyoming, USA",
+      "label_he": "בסיס חיל האוויר F.E. Warren, ויומינג, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "DJI Mavic 4 Pro",
+       "name_he": "DJI Mavic 4 Pro",
+       "manufacturer": "DJI",
+       "country": "China",
+       "category_en": "Commercial Quadcopter (Training Asset)",
+       "category_he": "רחפן מסחרי (אמצעי אימון)",
+       "specs_en": "High-resolution camera; compact foldable design; widely used commercial platform.",
+       "specs_he": "מצלמה ברזולוציה גבוהה; עיצוב מתקפל וקומפקטי; פלטפורמה מסחרית נפוצה ביותר."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3902.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: DJI via Defence Blog",
+     "photo_credit_he": "תמונה: DJI דרך Defence Blog",
+     "photo_caption_en": "A DJI Mavic series drone, similar to those ordered for USAF counter-drone training.",
+     "photo_caption_he": "רחפן מסדרת DJI Mavic, בדומה לאלו שהוזמנו לאימוני הגנה נגד כטב״מים של חיל האוויר האמריקני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 1 briefly noted.",
+     "Country focus: India (C1), USA (A1), China (B1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: הודו (C1), ארה״ב (A1), סין (B1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "CIA Director Ratcliffe's mission to Moscow to counter Russian assessments of the Ukraine war.",
+     "Operational deployment of India's KAL drone following successful Pokhran tests.",
+     "U.S. Air Force counter-UAS training outcomes at strategic nuclear sites.",
+     "Integration of WS-10C2 engines into new production batches of Chinese J-20 or J-16 fighters."
+    ],
+    "he": [
+     "משימתו של ראש ה-CIA רטקליף למוסקבה במטרה להפריך את הערכות רוסיה לגבי המלחמה באוקראינה.",
+     "פריסה מבצעית של כטב״ם ה-KAL ההודי בעקבות הצלחת הניסויים בפוקראן.",
+     "תוצאות אימוני ה-C-UAS של חיל האוויר האמריקני באתרים גרעיניים אסטרטגיים.",
+     "שילוב מנועי WS-10C2 בסדרות ייצור חדשות של מטוסי J-20 או J-16 סיניים."
+    ]
+   },
+   "edition_key": "2026-12-06-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3903.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The KAL long-range attack drone during flight testing in India.",
+     "caption_he": "כטב״ם התקיפה לטווח ארוך KAL במהלך ניסויי טיסה בהודו.",
+     "credit_en": "Photo: IG Defence via Defence Blog",
+     "credit_he": "תמונה: IG Defence דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "KAL long-range one-way attack drone launching from a pickup truck",
+     "context_reason": "The image directly depicts the KAL drone system being tested by IG Defence, matching the story's subject matter perfectly.",
+     "dimensions": "1400x1001",
+     "local_src": "img/2026-12-06-1400/C1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3902.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A DJI Mavic series drone, similar to those ordered for USAF counter-drone training.",
+     "caption_he": "רחפן מסדרת DJI Mavic, בדומה לאלו שהוזמנו לאימוני הגנה נגד כטב״מים של חיל האוויר האמריקני.",
+     "credit_en": "Photo: DJI via Defence Blog",
+     "credit_he": "תמונה: DJI דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "DJI Mavic series drone equipped with an external electronic payload",
+     "context_reason": "The image depicts a DJI Mavic series drone, which matches the specific hardware mentioned in the story as being used for counter-UAS training.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-06-1400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY2ld6ibIAAnC1t.jpg",
+     "outlet": "RupprechtDeino via X",
+     "caption_en": "Detailed view of the WS-10C2 engine nozzle configuration.",
+     "caption_he": "מבט מפורט על תצורת נחיר הפליטה של מנוע ה-WS-10C2.",
+     "credit_en": "Photo: via RupprechtDeino",
+     "credit_he": "תמונה: דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Close-up of J-20A fighter jet exhaust nozzles",
+     "context_reason": "The image shows the serrated exhaust nozzles of a J-20A fighter, which is the specific hardware context discussed in the article regarding the WS-10C2 engine variant.",
+     "dimensions": "900x1200",
+     "local_src": "img/2026-12-06-1400/B1.jpg"
+    }
+   }
+  },
   "2026-12-06-1300": {
    "date": "2026-12-06",
    "slot": "1300",
@@ -25159,8 +25415,8 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "Jet Trainer Aircraft",
      "typeHe": "מטוס אימון סילוני",
      "h": {
-      "en": "Briefly noted: New Imagery Confirms Reheat Afterburner Engines on Chinese JL-15 Trainer Aircraft",
-      "he": "בקצרה: צילומים חדשים מאשרים קיום מנועי מבער אחורי במטוס האימון הסיני JL-15."
+      "en": "New Imagery Reveals Details of Chinese WS-10C2 Engine Variant",
+      "he": "תיעוד חדש חושף פרטים טכניים על גרסת המנוע הסיני WS-10C2"
      },
      "s": {
       "en": "Clear photographic evidence confirms that the Chinese JL-15 advanced jet trainer (airframe no. 05) is equipped with reheated afterburning turbofan engines for supersonic flight training.",
@@ -25174,7 +25430,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "Hongdu Aviation Industry Group",
       "buyer": "PLAAF / PLANAF",
       "item": "JL-15 Supersonic Trainer",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-04",
       "rep_date": "2026-12-04",
       "en": "seller: Hongdu Aviation Industry Group · buyer: PLAAF / PLANAF · item: JL-15 Supersonic Trainer · deal_date: 2026-12-04 · rep_date: 2026-12-04",
@@ -25192,6 +25448,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "X (RupprechtDeino)",
        "u": "https://x.com/RupprechtDeino/status/2128850306469642719"
+      },
+      {
+       "t": "RupprechtDeino via X",
+       "u": "https://x.com/RupprechtDeino/status/2129545204265025876"
       }
      ],
      "geo": {
@@ -25221,7 +25481,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-1400"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "Clear photographic evidence confirms that the Chinese JL-15 advanced jet trainer (airframe no. 05) is equipped with reheated afterburning turbofan engines for supersonic flight training.",
+      "High-resolution imagery has emerged showing the exhaust nozzle and technical configuration of the WS-10C2 engine, a key powerplant for Chinese fighter aircraft.",
+      "New photographs shared by defense analysts provide a detailed look at the WS-10C2 engine variant. The imagery highlights the serrated nozzle design and internal components, which are intended to improve stealth characteristics and thrust efficiency for the Peo"
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
