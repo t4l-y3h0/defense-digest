@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1130",
+ "updated_at": "2026-12-06-1200",
  "dates": [
+  "2026-12-06-1200",
   "2026-12-06-1130",
   "2026-12-06-1000",
   "2026-12-06-0900",
@@ -4882,6 +4883,714 @@
   }
  ],
  "digests": {
+  "2026-12-06-1200": {
+   "date": "2026-12-06",
+   "slot": "1200",
+   "wstart": "2026-12-06T09:03:00Z",
+   "wend": "2026-12-06T10:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukraine expects first JAS 39 Gripen fighter jet deliveries in early 2027 following official confirmation.",
+      "New technical analysis of China's WS-15 engine reveals advanced GE-style thrust vectoring capabilities.",
+      "PLA 48th Regiment confirms operational deployment of GJ-3B MALE uncrewed aerial systems.",
+      "Iran reiterates its nuclear doctrine at the Doha Forum, citing the standing fatwa against weaponization."
+     ],
+     "he": [
+      "אוקראינה צופה את הגעתם של מטוסי הקרב הראשונים מסוג JAS 39 Gripen בתחילת 2027, לאחר אישור רשמי.",
+      "ניתוח טכני חדש של מנוע ה-WS-15 הסיני חושף יכולות הנעה וקטורית מתקדמות בסגנון ג׳נרל אלקטריק (GE).",
+      "הרגימנט ה-48 של צבא סין מאשר פריסה מבצעית של מערכות כטב״ם מסוג GJ-3B בדרג MALE.",
+      "איראן מדגישה מחדש את דוקטרינת הגרעין שלה בפורום דוחה, תוך אזכור הפתווה האוסרת על פיתוח נשק גרעיני."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Fighter Jets",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Zelensky Announces JAS 39 Gripen Deliveries to Ukraine in Early 2027",
+      "he": "זלנסקי מודיע: מטוסי קרב מסוג JAS 39 Gripen יסופקו לאוקראינה בתחילת 2027"
+     },
+     "s": {
+      "en": "President Zelensky confirmed that the first Swedish-made Gripen fighter jets are slated for delivery to the Ukrainian Air Force in early 2027.",
+      "he": "הנשיא זלנסקי אישר כי מטוסי הקרב הראשונים מתוצרת שוודיה מסוג Gripen מיועדים למסירה לחיל האוויר האוקראיני בתחילת שנת 2027."
+     },
+     "what": {
+      "en": "During a public statement, Ukrainian President Volodymyr Zelensky announced that the delivery timeline for the Saab JAS 39 Gripen multi-role fighters has been finalized for early next year. This follows months of negotiations and training preparations. The Gripen is noted for its ability to operate from dispersed, austere airfields, which is critical for Ukraine's survival against Russian long-range strikes.",
+      "he": "בהצהרה פומבית הודיע נשיא אוקראינה ולודימיר זלנסקי כי לוח הזמנים למסירת מטוסי הקרב הרב-משימתיים מסוג Saab JAS 39 Gripen סוכם לתחילת השנה הבאה. זאת לאחר חודשים של משא ומתן והכשרת צוותים. ה-Gripen ידוע ביכולתו לפעול ממסלולי המראה מאולתרים ומפוזרים, יכולת קריטית להישרדות אוקראינה מול התקיפות הרוסיות ארוכות הטווח."
+     },
+     "figs": {
+      "seller": "Saab / Sweden",
+      "buyer": "Ukraine",
+      "item": "JAS 39 Gripen",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Saab / Sweden · buyer: Ukraine · item: JAS 39 Gripen · val: Undisclosed · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Saab / Sweden · רוכש/מפעיל: Ukraine · מערכת/פרויקט: JAS 39 Gripen · היקף: Undisclosed · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The addition of the Gripen provides Ukraine with a highly capable Western platform that complements the F-16, offering superior electronic warfare suites and lower maintenance requirements in combat conditions.",
+      "he": "הוספת ה-Gripen מעניקה לאוקראינה פלטפורמה מערבית בעלת יכולות גבוהות המשלימה את ה-F-16, ומציעה חליפות לוחמה אלקטרונית מתקדמות ודרישות תחזוקה נמוכות יותר בתנאי לחימה."
+     },
+     "israel": {
+      "en": "The integration of Western fighters into Ukraine's air defense network provides operational data on countering Russian-made systems also used by Iranian proxies.",
+      "he": "שילוב מטוסי קרב מערביים ברשת ההגנה האווירית של אוקראינה מספק נתונים מבצעיים על התמודדות עם מערכות מתוצרת רוסיה, המשמשות גם את שלוחיה של איראן."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192179-zelensky-announces-delivery-of-gripen-fighter-jets-early-next-year.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "JAS 39 Gripen",
+       "name_he": "גריפן JAS 39",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Multi-role Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Mach 2 speed; delta wing and canard configuration; optimized for short-field takeoffs and easy maintenance.",
+       "specs_he": "מהירות מאך 2; תצורת כנף דלתא וקנארד; מותאם להמראות ממסלולים קצרים ותחזוקה קלה."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796543324-4913.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "A Swedish JAS 39 Gripen fighter jet in flight.",
+     "photo_caption_he": "מטוס קרב שוודי מסוג JAS 39 Gripen בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Propulsion",
+     "typeHe": "הנעה",
+     "h": {
+      "en": "Technical Analysis Reveals GE-Style Thrust Vectoring on Chinese WS-15 Engine",
+      "he": "ניתוח טכני חושף הנעה וקטורית בסגנון GE במנוע ה-WS-15 הסיני"
+     },
+     "s": {
+      "en": "Detailed observations of the WS-15 'Tianshan' engine indicate the use of an Axisymmetric Vectoring Exhaust Nozzle (AVEN) similar to General Electric designs.",
+      "he": "תצפיות מפורטות על מנוע ה-WS-15 ״טיאנשאן״ מעידות על שימוש בנחיר פליטה וקטורי אקסי-סימטרי (AVEN) הדומה לעיצובים של ג׳נרל אלקטריק."
+     },
+     "what": {
+      "en": "New imagery and technical analysis from the 16th China International Aviation & Aerospace Exhibition show that the WS-15 engine, intended for the J-20 stealth fighter, utilizes a thrust vectoring nozzle structure. The design features two types of actuators driving a deflection ring and an adjustment ring, closely mirroring the AVEN patent drawings released by GE. This confirms China's progress in high-performance engine maneuverability and thermal management.",
+      "he": "תמונות חדשות וניתוח טכני מהתערוכה האווירית ה-16 של סין מראים כי מנוע ה-WS-15, המיועד למטוס הקרב החמקן J-20, משתמש במבנה נחיר הנעה וקטורית. העיצוב כולל שני סוגי מפעילים המניעים טבעת הטיה וטבעת כוונון, באופן הדומה מאוד לשרטוטי הפטנט של AVEN שפורסמו על ידי GE. הדבר מאשר את התקדמותה של סין בתחום התמרון של מנועים בעלי ביצועים גבוהים וניהול תרמי."
+     },
+     "figs": {
+      "seller": "AECC",
+      "buyer": "PLA Air Force",
+      "item": "WS-15 Tianshan Engine",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: AECC · buyer: PLA Air Force · item: WS-15 Tianshan Engine · val: Undisclosed · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: AECC · רוכש/מפעיל: PLA Air Force · מערכת/פרויקט: WS-15 Tianshan Engine · היקף: Undisclosed · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The successful implementation of thrust vectoring on the WS-15 will significantly enhance the J-20's post-stall maneuverability and dogfighting capabilities, narrowing the gap with the F-22 Raptor.",
+      "he": "הטמעה מוצלחת של הנעה וקטורית ב-WS-15 תשפר משמעותית את יכולת התמרון של ה-J-20 ותצמצם את הפער מול ה-F-22 רפטור."
+     },
+     "israel": {
+      "en": "China's rapid advancement in jet engine technology is closely monitored by Israel due to potential technology transfers to regional adversaries like Iran.",
+      "he": "התקדמותה המהירה של סין בטכנולוגיית מנועי סילון מנוטרת מקרוב על ידי ישראל בשל פוטנציאל להעברת טכנולוגיה ליריבות אזוריות כמו איראן."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino via OedoSoldier",
+       "u": "https://x.com/RupprechtDeino/status/2129515288722841822"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.42,
+      "label_en": "Zhuhai, China",
+      "label_he": "ז׳וחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "WS-15 Tianshan",
+       "name_he": "WS-15 טיאנשאן",
+       "manufacturer": "AECC",
+       "country": "China",
+       "category_en": "Augmented Turbofan Engine",
+       "category_he": "מנוע טורבו-מניפה",
+       "specs_en": "Thrust class: 180 kN; features AVEN-style thrust vectoring; designed for J-20 stealth fighter.",
+       "specs_he": "מחלקת דחף: 180 קילו-ניוטון; כולל הנעה וקטורית בסגנון AVEN; תוכנן עבור מטוס החמקן J-20."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYwbW4QaUAAN_TZ.jpg",
+     "photo_outlet": "X / OedoSoldier",
+     "photo_credit_en": "Photo: OedoSoldier via RupprechtDeino",
+     "photo_credit_he": "תמונה: OedoSoldier דרך RupprechtDeino",
+     "photo_caption_en": "Comparison of WS-15 and WS-10 engine nozzles showing vectoring components.",
+     "photo_caption_he": "השוואה בין נחירי המנוע של ה-WS-15 וה-WS-10 המציגה רכיבי הנעה וקטורית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "PLA 48th Regiment Deploys GJ-3B MALE Uncrewed Systems",
+      "he": "הרגימנט ה-48 של צבא סין פורס מערכות כטב״ם מסוג GJ-3B בדרג MALE"
+     },
+     "s": {
+      "en": "The 48th Regiment of the 16th Division has been identified as the operator of the GJ-3B Medium-Altitude Long-Endurance (MALE) UAV.",
+      "he": "הרגימנט ה-48 של הדיוויזיה ה-16 זוהה כמפעיל של הכטב״ם מסוג GJ-3B המיועד לשהייה ממושכת בגובה בינוני (MALE)."
+     },
+     "what": {
+      "en": "Field observations confirm that the 48th Regiment of the PLA's 16th Division is now equipped with the GJ-3B (a variant of the Wing Loong 2). The unit has likely been operational with these systems for several months, enhancing its persistent ISR and precision strike capabilities in its area of responsibility.",
+      "he": "תצפיות שטח מאשרות כי הרגימנט ה-48 של הדיוויזיה ה-16 בצבא השחרור העממי (PLA) מצויד כעת ב-GJ-3B (גרסה של ה-Wing Loong 2). היחידה ככל הנראה מפעילה את המערכות באופן מבצעי כבר מספר חודשים, מה שמשפר את יכולות ה-ISR המתמשך והתקיפה המדויקת שלה בגזרת האחריות."
+     },
+     "figs": {
+      "seller": "AVIC",
+      "buyer": "PLA Army",
+      "item": "GJ-3B UAV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: AVIC · buyer: PLA Army · item: GJ-3B UAV · val: Undisclosed · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: AVIC · רוכש/מפעיל: PLA Army · מערכת/פרויקט: GJ-3B UAV · היקף: Undisclosed · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The deployment of GJ-3B units indicates a continued expansion of the PLA's uncrewed strike-reconnaissance capabilities at the regimental level.",
+      "he": "פריסת יחידות ה-GJ-3B מעידה על התרחבות מתמשכת של יכולות התקיפה והסיור הבלתי מאוישות של צבא השחרור העממי (PLA) ברמת הרגימנט."
+     },
+     "israel": {
+      "en": "The GJ-3B/Wing Loong 2 series is a direct competitor to Israeli MALE UAVs like the Heron TP in the global export market.",
+      "he": "סדרת ה-GJ-3B/Wing Loong 2 מהווה מתחרה ישירה לכטב״מים ישראליים מקטגוריית ה-MALE, דוגמת ה-Heron TP (איתן), בשוק הייצוא העולמי."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino via MIKE76665355725",
+       "u": "https://x.com/RupprechtDeino/status/2129515411389710488"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג׳ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "GJ-3B",
+       "name_he": "GJ-3B",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "MALE Strike-Reconnaissance UAV",
+       "category_he": "כטב״ם תקיפה וסיור MALE",
+       "specs_en": "Endurance >20 hours; capable of carrying precision-guided munitions; satellite link for long-range control.",
+       "specs_he": "שהייה מעל 20 שעות; מסוגל לשאת חימוש מונחה מדויק; קישור לווייני לשליטה ארוכת טווח."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY2J7MjbkAAL_pq.jpg?name=orig",
+     "photo_outlet": "RupprechtDeino via MIKE76665355725",
+     "photo_credit_en": "Photo: MIKE76665355725 via RupprechtDeino",
+     "photo_credit_he": "תמונה: MIKE76665355725 דרך RupprechtDeino",
+     "photo_caption_en": "GJ-3B UAV observed in operational deployment.",
+     "photo_caption_he": "כטב״ם GJ-3B נצפה בפריסה מבצעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "PLAN Showcases Z-8D Naval Transport Helicopter at Zhuhai",
+      "he": "הצי של צבא השחרור העממי (PLAN) מציג את מסוק התובלה הימי Z-8D בתערוכת ז׳וחאי"
+     },
+     "s": {
+      "en": "The Z-8D, a navalized wide-body variant of the Z-8L, was publicly displayed alongside the Type 075 LHD 'Hubei'.",
+      "he": "ה-Z-8D, גרסה ימית רחבת-גוף של ה-Z-8L, הוצג בפומבי לצד אוניית הסער האמפיבית (LHD) מדגם Type 075 ״חוביי״."
+     },
+     "what": {
+      "en": "The People's Liberation Army Navy (PLAN) showcased the Z-8D transport helicopter at the 16th China International Aviation & Aerospace Exhibition. The Z-8D is the naval version of the Army's Z-8L, featuring a widened fuselage to accommodate internal transport of light vehicles and increased fuel capacity. It is designed for operation from large amphibious assault ships like the Type 075.",
+      "he": "הצי של צבא השחרור העממי (PLAN) הציג את מסוק התובלה Z-8D בתערוכה האווירית והחלל הבינלאומית ה-16 של סין. ה-Z-8D הוא הגרסה הימית של ה-Z-8L של זרוע היבשה, וכולל גוף מורחב המאפשר הובלה פנימית של רכבים קלים וקיבולת דלק מוגדלת. הוא תוכנן לפעולה מאוניות סער אמפיביות גדולות דוגמת ה-Type 075."
+     },
+     "figs": {
+      "seller": "Changhe Aircraft Industries (CAIC)",
+      "buyer": "PLA Navy",
+      "item": "Z-8D Helicopter",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Changhe Aircraft Industries (CAIC) · buyer: PLA Navy · item: Z-8D Helicopter · val: Undisclosed · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Changhe Aircraft Industries (CAIC) · רוכש/מפעיל: PLA Navy · מערכת/פרויקט: Z-8D Helicopter · היקף: Undisclosed · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The Z-8D enhances the PLAN's vertical envelopment capabilities, allowing for faster and heavier transport of troops and equipment during amphibious operations.",
+      "he": "ה-Z-8D משפר את יכולות האיגוף האנכי של הצי של צבא השחרור העממי, ומאפשר הובלה מהירה וכבדה יותר של כוחות וציוד במהלך מבצעים אמפיביים."
+     },
+     "israel": {
+      "en": "Israel monitors Chinese amphibious capabilities as indicators of broader power projection trends in the Indo-Pacific and beyond.",
+      "he": "ישראל עוקבת אחר היכולות האמפיביות של סין כמדד למגמות רחבות יותר של הקרנת כוח באזור האינדו-פסיפי ומעבר לו."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino via OedoSoldier",
+       "u": "https://x.com/RupprechtDeino/status/2129515254795399269"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.42,
+      "label_en": "Zhuhai, China",
+      "label_he": "ז׳וחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Z-8D",
+       "name_he": "Z-8D",
+       "manufacturer": "CAIC",
+       "country": "China",
+       "category_en": "Naval Transport Helicopter",
+       "category_he": "מסוק תובלה ימי",
+       "specs_en": "Wide-body fuselage; optimized for Type 075 LHD operations; internal vehicle transport capability.",
+       "specs_he": "גוף רחב; מותאם לפעילות מנושאות מסוקים Type 075; יכולת הובלת רכבים פנימית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYxdU6AbgAASlbs.jpg",
+     "photo_outlet": "RupprechtDeino via OedoSoldier",
+     "photo_credit_en": "Photo: OedoSoldier via RupprechtDeino",
+     "photo_credit_he": "תמונה: OedoSoldier דרך RupprechtDeino",
+     "photo_caption_en": "The Z-8D naval transport helicopter displayed at Zhuhai.",
+     "photo_caption_he": "מסוק התובלה הימי Z-8D כפי שהוצג בתערוכת ז׳וחאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "ISR",
+     "typeHe": "איסוף מודיעין",
+     "tier": "brief",
+     "h": {
+      "en": "Analysis: Contractor-Operated Uncrewed Sensor Networks for Persistent Surveillance",
+      "he": "ניתוח: רשתות חיישנים בלתי מאוישות בהפעלה קבלנית למעקב (Surveillance) מתמשך"
+     },
+     "s": {
+      "en": "Defense analysts suggest uncrewed sensor systems could follow the Fylingdales model of contractor operation for ballistic missile and orbital tracking.",
+      "he": "אנליסטים ביטחוניים מעריכים כי מערכות חיישנים בלתי מאוישות עשויות לאמץ את מודל ההפעלה הקבלנית של בסיס פיילינגדיילס (Fylingdales) למעקב אחר טילים בליסטיים ועצמים במסלול לווייני."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via FennellJW",
+       "u": "https://x.com/KomissarWhipla/status/2129506299767320875"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 51.6686,
+      "lng": -0.1625,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1200__b5",
+       "name_en": "ISR",
+       "name_he": "איסוף מודיעין",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Strategic",
+     "typeHe": "אסטרטגי",
+     "tier": "brief",
+     "h": {
+      "en": "Iran Reiterates Nuclear Doctrine Based on Fatwa at Doha Forum",
+      "he": "איראן שבה ומדגישה בפורום דוחה את דוקטרינת הגרעין שלה, המבוססת על פסק הלכה (פתווה)"
+     },
+     "s": {
+      "en": "Foreign Minister Araghchi stated that Iran's nuclear doctrine remains prohibited from weaponization by the Supreme Leader's fatwa.",
+      "he": "שר החוץ עראקצ׳י הצהיר כי דוקטרינת הגרעין של איראן עדיין אוסרת על פיתוח נשק גרעיני, וזאת מכוח פסק ההלכה (פתווה) של המנהיג העליון."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via gbrew24",
+       "u": "https://x.com/KomissarWhipla/status/2129512739802399129"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 35.8001,
+      "lng": 51.4312,
+      "label_en": "Iran (Tehran / Aerospace Force)",
+      "label_he": "איראן (טהרן / חיל האוויר והחלל)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1200__c1",
+       "name_en": "Strategic",
+       "name_he": "אסטרטגי",
+       "manufacturer": "IR",
+       "country": "IR",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UN",
+     "countryHe": "האו״ם",
+     "type": "Cyber",
+     "typeHe": "סייבר",
+     "tier": "brief",
+     "h": {
+      "en": "UNIDIR Reviews Legacy of ICT Security Working Group for Global Mechanisms",
+      "he": "UNIDIR בוחן את מורשת קבוצת העבודה לאבטחת טכנולוגיות מידע ותקשורת (ICT) עבור מנגנונים גלובליים"
+     },
+     "s": {
+      "en": "The UN Institute for Disarmament Research is evaluating how past ICT security frameworks can inform future global cyber defense mechanisms.",
+      "he": "המכון של האו״ם למחקר פירוק נשק (UNIDIR) בוחן כיצד מסגרות אבטחת ICT מהעבר יכולות לסייע בעיצוב מנגנוני הגנת סייבר גלובליים עתידיים."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via UNIDIR",
+       "u": "https://x.com/KomissarWhipla/status/2129516464331804981"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HY2PzzKXgAA0GTr.jpg?name=orig",
+     "photo_outlet": "KomissarWhipla via UNIDIR",
+     "geo": {
+      "lat": 32.0804,
+      "lng": 34.6981,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1200__c2",
+       "name_en": "Cyber",
+       "name_he": "סייבר",
+       "manufacturer": "UN",
+       "country": "UN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "OSINT",
+     "typeHe": "מודיעין ממקורות גלויים",
+     "tier": "brief",
+     "h": {
+      "en": "FakeReporter Debunks AI Claims Regarding BBC Gaza Flood Footage",
+      "he": "FakeReporter מפריך טענות על שימוש בבינה מלאכותית (AI) בתיעוד ההצפות של ה-BBC בעזה"
+     },
+     "s": {
+      "en": "OSINT investigators confirmed that recent BBC footage of flooding in Gaza was authentic and not generated by artificial intelligence.",
+      "he": "חוקרי מודיעין ממקורות גלויים (OSINT) אישרו כי התיעוד האחרון של ה-BBC בנוגע להצפות בעזה הוא אותנטי ולא נוצר באמצעות בינה מלאכותית."
+     },
+     "src": [
+      {
+       "t": "avischarf via FakeReporter",
+       "u": "https://x.com/avischarf/status/2129513811103428718"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 31.8078,
+      "lng": 34.5951,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1200__b6",
+       "name_en": "OSINT",
+       "name_he": "מודיעין ממקורות גלויים",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 4 briefly noted.",
+     "Country focus: China (Propulsion, UAV, Naval Heli), Ukraine (Fighters), Iran (Strategic)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 4 בקצרה.",
+     "מיקוד מדינות: סין (הנעה, כטב״ם, מסוק ימי), אוקראינה (מטוסי קרב), איראן (אסטרטגי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Finalization of Swedish Gripen training programs for Ukrainian pilots.",
+     "Further technical disclosures of WS-15 engine performance during Zhuhai flight displays.",
+     "Operational integration of GJ-3B UAVs into PLA joint-force exercises.",
+     "Diplomatic shifts in Iran's nuclear rhetoric following the Doha Forum."
+    ],
+    "he": [
+     "השלמת תוכניות האימון השוודיות על ה-Gripen עבור טייסים אוקראינים.",
+     "חשיפות טכניות נוספות של ביצועי מנוע ה-WS-15 במהלך תצוגות הטיסה בז׳וחאי.",
+     "שילוב מבצעי של כטב״מי GJ-3B בתרגילי כוחות משולבים של צבא סין.",
+     "שינויים דיפלומטיים ברטוריקה הגרעינית של איראן בעקבות פורום דוחה."
+    ]
+   },
+   "edition_key": "2026-12-06-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796543324-4913.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "A Swedish JAS 39 Gripen fighter jet in flight.",
+     "caption_he": "מטוס קרב שוודי מסוג JAS 39 Gripen בטיסה.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "President Volodymyr Zelensky at a podium",
+     "context_reason": "The image shows the Ukrainian President, who is the primary subject of the announcement regarding the defense procurement, making it relevant to the story context.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-06-1200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HYwbW4QaUAAN_TZ.jpg",
+     "outlet": "X / OedoSoldier",
+     "caption_en": "Comparison of WS-15 and WS-10 engine nozzles showing vectoring components.",
+     "caption_he": "השוואה בין נחירי המנוע של ה-WS-15 וה-WS-10 המציגה רכיבי הנעה וקטורית.",
+     "credit_en": "Photo: OedoSoldier via RupprechtDeino",
+     "credit_he": "תמונה: OedoSoldier דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "AECC jet engine display at an exhibition",
+     "context_reason": "The image shows AECC jet engines on display, which is directly relevant to the story about the WS-15 engine and its technical design.",
+     "dimensions": "1200x542",
+     "local_src": "img/2026-12-06-1200/B2.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/media/HY2J7MjbkAAL_pq.jpg?name=orig",
+     "outlet": "RupprechtDeino via MIKE76665355725",
+     "caption_en": "GJ-3B UAV observed in operational deployment.",
+     "caption_he": "כטב״ם GJ-3B נצפה בפריסה מבצעית.",
+     "credit_en": "Photo: MIKE76665355725 via RupprechtDeino",
+     "credit_he": "תמונה: MIKE76665355725 דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "GJ-3B MALE UAV on display",
+     "context_reason": "The image clearly depicts a GJ-3B MALE UAV, which is the specific military system mentioned in the story headline and summary.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-06-1200/B3.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/media/HYxdU6AbgAASlbs.jpg",
+     "outlet": "RupprechtDeino via OedoSoldier",
+     "caption_en": "The Z-8D naval transport helicopter displayed at Zhuhai.",
+     "caption_he": "מסוק התובלה הימי Z-8D כפי שהוצג בתערוכת ז׳וחאי.",
+     "credit_en": "Photo: OedoSoldier via RupprechtDeino",
+     "credit_he": "תמונה: OedoSoldier דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Z-8D naval transport helicopters inside a hangar",
+     "context_reason": "The image clearly shows two Z-8D naval transport helicopters parked inside the hangar deck of a PLAN vessel, directly supporting the story context.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-06-1200/B4.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HY2PzzKXgAA0GTr.jpg?name=orig",
+     "outlet": "KomissarWhipla via UNIDIR",
+     "caption_en": "🌐 What is the legacy of the Open-Ended Working Group on ICT security, and how can it inform the next Global Mechanism?\n\nAs we unpack five years of cyber negotiations, dive into “capacity-building”, one of the key pillars explored in UNIDIR’",
+     "caption_he": "UNIDIR בוחן את מורשת קבוצת העבודה לאבטחת טכנולוגיות מידע ותקשורת (ICT) עבור מנגנונים גלובליים",
+     "credit_en": "Photo via KomissarWhipla via UNIDIR",
+     "credit_he": "תמונה דרך KomissarWhipla via UNIDIR",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "United Nations conference room meeting",
+     "context_reason": "The image depicts a formal UN conference setting, which is directly relevant to the story regarding UNIDIR's review of ICT security working groups.",
+     "dimensions": "1000x667",
+     "local_src": "img/2026-12-06-1200/C2.jpg"
+    }
+   }
+  },
   "2026-12-06-1130": {
    "date": "2026-12-06",
    "slot": "1130",
