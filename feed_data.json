@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0000",
+ "updated_at": "2026-12-07-0100",
  "dates": [
+  "2026-12-07-0100",
   "2026-12-07-0000",
   "2026-12-06-2300",
   "2026-12-06-2200",
@@ -4896,6 +4897,139 @@
   }
  ],
  "digests": {
+  "2026-12-07-0100": {
+   "date": "2026-12-07",
+   "slot": "0100",
+   "wstart": "2026-12-06T22:03:00Z",
+   "wend": "2026-12-06T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Rafael achieves system maturity for High-Power Microwave (HPM) air defense.",
+      "Global arms industry revenue hits record USD 766 billion in 2025.",
+      "CENTCOM confirms F-16 loss near Hormuz resulted from 'incorrect targeting'."
+     ],
+     "he": [
+      "רפאל הגיעה לבשלות מערכתית במערכת הגנה אווירית מבוססת מיקרוגל בעוצמה גבוהה (HPM).",
+      "הכנסות תעשיות הביטחון העולמיות הגיעו לשיא של 766 מיליארד דולר בשנת 2025.",
+      "פיקוד המרכז האמריקאי (CENTCOM) מאשר כי אובדן ה-F-16 ליד מצר הורמוז נבע מ-'הכוונת שגויות'."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Rafael Achieves System Maturity for High-Power Microwave (HPM) Air Defense",
+      "he": "רפאל הגיעה לבשלות מערכתית במערכת הגנה אווירית מבוססת מיקרוגל בעוצמה גבוהה (HPM)"
+     },
+     "s": {
+      "en": "Rafael has reached system maturity for its High-Power Microwave (HPM) solution designed to neutralize aerial threats. The system complements the weather-dependent Iron Beam laser defense system.",
+      "he": "רפאל הגיעה לבשלות מערכתית בפתרון המיקרוגל בעוצמה גבוהה (HPM) שנועד לנטרל איומים אוויריים. המערכת משלימה את מערכת ההגנה מבוססת הלייזר 'מגן אור', המושפעת מתנאי מזג האוויר."
+     },
+     "what": {
+      "en": "Rafael Advanced Defense Systems has finalized the development phase for its HPM air defense technology. The system utilizes electromagnetic radiation to disable drone swarms and other aerial threats, providing a robust, all-weather capability that functions independently of atmospheric conditions that might degrade laser-based systems.",
+      "he": "חברת רפאל מערכות לחימה מתקדמות סיימה את שלב הפיתוח של טכנולוגיית ההגנה האווירית מבוססת HPM. המערכת משתמשת בקרינה אלקטרומגנטית כדי לנטרל נחילי כטב״מים ואיומים אוויריים אחרים, ומספקת יכולת חסינה לכל תנאי מזג האוויר, הפועלת ללא תלות בתנאים אטמוספריים העלולים לפגוע במערכות מבוססות לייזר."
+     },
+     "figs": {
+      "seller": "Rafael",
+      "buyer": "N/A",
+      "item": "HPM Air Defense System",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Rafael · item: HPM Air Defense System · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Rafael · מערכת/פרויקט: HPM Air Defense System · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "This capability provides a critical layer in multi-layered defense, specifically addressing the challenge of low-cost, high-volume drone threats that are difficult to engage with traditional interceptors.",
+      "he": "יכולת זו מספקת נדבך קריטי בהגנה אווירית רב-שכבתית, תוך מתן מענה ספציפי לאתגר של איומי כטב״מים זולים ורבי-משתתפים שקשה ליירט באמצעות מיירטים מסורתיים."
+     },
+     "israel": {
+      "en": "Developed by Rafael, this system is a cornerstone of Israel's future multi-layered air defense architecture.",
+      "he": "המערכת, שפותחה על ידי רפאל, מהווה אבן יסוד בארכיטקטורת ההגנה האווירית הרב-שכבתית העתידית של ישראל."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2129701418856501352"
+      }
+     ],
+     "geo": {
+      "lat": 32.79,
+      "lng": 35.02,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "HPM Air Defense",
+       "name_he": "מערכת הגנה אווירית HPM",
+       "manufacturer": "Rafael",
+       "country": "Israel",
+       "category_en": "Directed Energy Weapon",
+       "category_he": "נשק אנרגיה מכוונת",
+       "specs_en": "High-power electromagnetic radiation for non-kinetic neutralization of electronics.",
+       "specs_he": "קרינה אלקטרומגנטית בעוצמה גבוהה לנטרול לא-קינטי של רכיבים אלקטרוניים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: presamiga via X",
+     "photo_credit_he": "תמונה: presamiga דרך X",
+     "photo_caption_en": "Rafael HPM system testing.",
+     "photo_caption_he": "ניסוי במערכת HPM של רפאל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string ״״ and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (none), UAE (none), Azerbaijan (none), Singapore (none), India (none), Morocco (none)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (ללא), איחוד האמירויות (ללא), אזרבייג'ן (ללא), סינגפור (ללא), הודו (ללא), מרוקו (ללא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further details on Rafael's HPM system deployment timeline.",
+     "Track Pentagon policy shifts regarding 'incorrect targeting' terminology.",
+     "Observe potential regional reactions to U.S. kinetic strikes in the Caribbean.",
+     "Monitor global arms industry revenue trends for 2026."
+    ],
+    "he": [
+     "מעקב אחר פרטים נוספים על לוח הזמנים לפריסת מערכת ה-HPM של רפאל.",
+     "מעקב אחר שינויי מדיניות הפנטגון בנוגע למינוח 'הכוונת שגויות'.",
+     "מעקב אחר תגובות אזוריות אפשריות לתקיפות קינטיות אמריקאיות בקריביים.",
+     "מעקב אחר מגמות הכנסות תעשיות הביטחון העולמיות לשנת 2026."
+    ]
+   },
+   "edition_key": "2026-12-07-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-07-0000": {
    "date": "2026-12-07",
    "slot": "0000",
@@ -5270,6 +5404,10 @@
      },
      "src": [
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-military-blames-own-aircraft-for-f-16-loss-near-hormuz/"
+      },
+      {
        "t": "sentdefender",
        "u": "https://x.com/sentdefender/status/2129678498516054386"
       }
@@ -5299,7 +5437,29 @@
      "note": {
       "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
       "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0100"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "U.S. Central Command confirmed that the USAF F-16 Fighting Falcon lost last week was shot down by friendly forces. The incident is now officially classified under the new terminology of 'incorrect targeting'.",
+      "CENTCOM has officially confirmed that the F-16 lost on December 4 was downed by friendly fire, now classified as 'incorrect targeting'. The pilot successfully ejected and survived.",
+      "Following initial reports of a potential missile strike, CENTCOM clarified that the F-16 was brought down by another U.S. aircraft. The Pentagon has adopted the term 'incorrect targeting' to describe such incidents, marking a shift in official terminology."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: CENTCOM Confirms F-16 Loss Over Strait of Hormuz Caused by 'Incorrect Targeting'",
+        "he": "עדכון: פיקוד המרכז האמריקאי מאשר כי אובדן ה-F-16 מעל מצר הורמוז נבע מ-'הכוונת שגויות'"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-07-0100"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -5414,6 +5574,10 @@
       {
        "t": "sentdefender",
        "u": "https://x.com/sentdefender/status/2129681265259687963"
+      },
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2129698479534710831"
       }
      ],
      "geo": {
@@ -5444,7 +5608,19 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0100"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Joint Task Force Western Hemisphere carried out a lethal strike on a 'go-fast' vessel operating along drug trafficking routes in the Caribbean.",
+      "U.S. forces conducted a lethal kinetic strike against a high-speed vessel involved in drug trafficking in the Caribbean. Two individuals were neutralized in the operation.",
+      "U.S. Southern Command (SOUTHCOM) reported that American forces engaged a small, high-speed vessel operating along drug trafficking routes in the Caribbean. The vessel was destroyed during the operation, resulting in two fatalities."
+     ]
     },
     {
      "id": "D2",
