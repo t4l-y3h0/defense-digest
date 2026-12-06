@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1900",
+ "updated_at": "2026-12-06-2000",
  "dates": [
+  "2026-12-06-2000",
   "2026-12-06-1900",
   "2026-12-06-1800",
   "2026-12-06",
@@ -4890,6 +4891,156 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-2000": {
+   "date": "2026-12-06",
+   "slot": "2000",
+   "wstart": "2026-12-06T17:03:00Z",
+   "wend": "2026-12-06T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IRGC-Navy claims electronic warfare capture of U.S. MQM-170 drone near Qeshm Island.",
+      "U.S. startup Covenant secures USD 500 million funding for mass-production of Anthem strike missiles.",
+      "New imagery confirms Chinese trimaran is a modular, containerized uncrewed arsenal ship."
+     ],
+     "he": [
+      "חיל הים של משמרות המהפכה טוען ללכידת כטב״ם אמריקאי מסוג MQM-170 באמצעות לוחמה אלקטרונית ליד האי קשם.",
+      "חברת ההזנק הביטחונית האמריקאית Covenant גייסה 500 מיליון דולר לייצור המוני של טילי תקיפה מסוג Anthem.",
+      "צילומים חדשים מאשרים כי הטרימרן הסיני הוא אוניית ארסנל בלתי מאוישת מודולרית מבוססת מכולות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Production",
+     "typeHe": "ייצור טילים",
+     "h": {
+      "en": "Covenant Raises USD 500 Million to Scale Anthem Strike Missile Production",
+      "he": "חברת Covenant גייסה 500 מיליון דולר להרחבת ייצור טילי התקיפה מסוג Anthem"
+     },
+     "s": {
+      "en": "U.S. defense startup Covenant has secured USD 500 million in funding to reach an annual production capacity of 10,000 Anthem long-range strike missiles. The round values the company at USD 4 billion.",
+      "he": "חברת ההזנק הביטחונית האמריקאית Covenant גייסה 500 מיליון דולר כדי להגיע ליכולת ייצור שנתית של 10,000 טילי תקיפה ארוכי טווח מסוג Anthem. סבב הגיוס מעניק לחברה שווי של 4 מיליארד דולר."
+     },
+     "what": {
+      "en": "Covenant, a developer of long-range strike munitions, announced a USD 500 million investment led by Andreessen Horowitz. The capital is earmarked for scaling manufacturing infrastructure to support the production of 10,000 Anthem missiles annually, reflecting a shift toward high-volume, affordable precision strike capabilities.",
+      "he": "חברת Covenant, מפתחת חימושי תקיפה ארוכי טווח, הודיעה על השקעה של 500 מיליון דולר בהובלת Andreessen Horowitz. ההון מיועד להרחבת תשתית הייצור כדי לתמוך בייצור של 10,000 טילי Anthem בשנה, מה שמשקף מעבר ליכולות תקיפה מדויקות בנפח גבוה ובעלות נמוכה."
+     },
+     "figs": {
+      "seller": "Covenant",
+      "buyer": "U.S. DoD (Anticipated)",
+      "item": "Anthem Strike Missile",
+      "val": "USD 500M",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Covenant · buyer: U.S. DoD (Anticipated) · item: Anthem Strike Missile · val: USD 500M · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Covenant · רוכש/מפעיל: U.S. DoD (Anticipated) · מערכת/פרויקט: Anthem Strike Missile · היקף: USD 500M · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The investment signals a major push by the U.S. defense industrial base to solve munitions bottlenecks through venture-backed, high-rate production models.",
+      "he": "ההשקעה מסמנת דחיפה משמעותית של התעשייה הביטחונית האמריקאית לפתרון צווארי בקבוק בחימוש באמצעות מודלים של ייצור בקצב גבוה המגובים בהון סיכון."
+     },
+     "israel": {
+      "en": "Highlights the global trend of private sector involvement in missile production, relevant to Israel's own high-rate munitions requirements.",
+      "he": "הדבר מדגיש את המגמה העולמית של מעורבות המגזר הפרטי בייצור טילים, הרלוונטית לדרישות החימוש בקצב גבוה של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/covenant-raises-500-million-at-4-billion-valuation-to-build-10000-anthem-strike-missiles-a-year/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2000__c1",
+       "name_en": "Anthem Strike Missile",
+       "name_he": "Anthem Strike Missile (ייצור טילים)",
+       "manufacturer": "Covenant",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Covenant · buyer: U.S. DoD (Anticipated) · item: Anthem Strike Missile · val: USD 500M · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+       "specs_he": "יצרן/ספק: Covenant · רוכש/מפעיל: U.S. DoD (Anticipated) · מערכת/פרויקט: Anthem Strike Missile · היקף: USD 500M · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Covenant-raises-500-million-at-4-billion-valuation-to-build-10000-Anthem-strike-missiles-a-year.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor IRGC-N claims regarding U.S. drone captures for potential escalation.",
+     "Track Covenant's production ramp-up of Anthem missiles.",
+     "Observe Chinese PLAN deployment of modular trimaran vessels.",
+     "Follow U.S. Navy integration of Castelion hardware."
+    ],
+    "he": [
+     "מעקב אחר טענות חיל הים של משמרות המהפכה בנוגע ללכידת כטב״מים אמריקאים להסלמה פוטנציאלית.",
+     "מעקב אחר הגברת הייצור של טילי Anthem על ידי חברת Covenant.",
+     "מעקב אחר פריסת אוניות הטרימרן המודולריות של הצי הסיני.",
+     "מעקב אחר שילוב חומרת Castelion בצי האמריקאי."
+    ]
+   },
+   "edition_key": "2026-12-06-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Covenant-raises-500-million-at-4-billion-valuation-to-build-10000-Anthem-strike-missiles-a-year.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Covenant, a young U.S. company that makes long-range strike weapons, has raised $500 million from investors led by Andreessen Horowitz, in a deal that values it at $4 billion. The Washington-based firm says it will use the money to start mass-producing its Anthem weapon and begin delivering thousands of them early next year.",
+     "caption_he": "חברת Covenant גייסה 500 מיליון דולר להרחבת ייצור טילי התקיפה מסוג Anthem",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A prototype long-range strike missile on a transport stand",
+     "context_reason": "The image depicts a missile system consistent with the 'Anthem' strike missile mentioned in the article, making it highly relevant to the story.",
+     "dimensions": "1200x761",
+     "local_src": "img/2026-12-06-2000/C1.jpg"
+    }
+   }
+  },
   "2026-12-06-1900": {
    "date": "2026-12-06",
    "slot": "1900",
@@ -4940,7 +5091,8 @@ window.DEFENSE_BRIEF_FEED = {
       "claimed_tally": "10th U.S. uncrewed platform claimed",
       "rep_date": "2026-12-06",
       "en": "operator: U.S. Navy / CENTCOM (alleged) · captor: IRGC-Navy Electronic Warfare Units · drone_model: Griffon Aerospace MQM-170 Outlaw · claimed_tally: 10th U.S. uncrewed platform claimed · rep_date: 2026-12-06",
-      "he": "operator: U.S. Navy / CENTCOM (alleged) · captor: IRGC-Navy Electronic Warfare Units · drone_model: Griffon Aerospace MQM-170 Outlaw · claimed_tally: 10th U.S. uncrewed platform claimed · דיווח: 2026-12-06"
+      "he": "operator: U.S. Navy / CENTCOM (alleged) · captor: IRGC-Navy Electronic Warfare Units · drone_model: Griffon Aerospace MQM-170 Outlaw · claimed_tally: 10th U.S. uncrewed platform claimed · דיווח: 2026-12-06",
+      "item": "MQM-170 Outlaw"
      },
      "why": {
       "en": "The claim follows recent heightened naval friction in the Strait of Hormuz, including the reported beaching of a U.S. Navy Corsair 24 unmanned surface vessel at Sirik. Highlighting soft-kill capabilities reinforces Iran's domestic narrative of technological parity in counter-UAS and radio-frequency jamming across critical Persian Gulf choke points.",
@@ -4983,7 +5135,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "UNCONFIRMED — Verified via cited open source(s).",
       "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-2000"
+     ],
+     "_all_countries": [
+      "ir"
+     ],
+     "_merged_facts": [
+      "The Islamic Revolutionary Guard Corps Navy announced it captured an American MQM-170 Outlaw target drone off the southern coast of Qeshm Island via electronic warfare. Iranian military sources claimed the incident represents their tenth capture of a U.S. uncrewed system in the Persian Gulf and Strait of Hormuz corridor.",
+      "The IRGC-Navy reports the capture of a U.S. MQM-170 Outlaw target drone using electronic warfare measures. This incident marks the tenth U.S. uncrewed system allegedly seized by Iranian forces.",
+      "Iranian state-aligned media reports that IRGC-Navy units successfully disrupted the control link of an MQM-170 Outlaw drone operating near the southern coast of Qeshm Island. The IRGC claims this is the 10th U.S. drone captured by their forces, utilizing local"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IRGC-Navy Claims Electronic Warfare Capture of U.S. MQM-170 Drone Near Qeshm Island",
+        "he": "חיל הים של משמרות המהפכה טוען ללכידת כטב״ם אמריקאי מסוג MQM-170 באמצעות לוחמה אלקטרונית ליד האי קשם"
+       },
+       "t": "sentdefender",
+       "edition": "2026-12-06-2000"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -11824,6 +11998,28 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "ממצאים חדשים מצביעים על כך שהספינה מיועדת להפעלת נחילי כטב״מים ומערכות נשק מודולריות במכולות."
       }
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-2000"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "Satellite imagery reveals a new trimaran-hull vessel in Shanghai designed to maximize modular weapon and sensor payloads. The ship appears optimized for containerized drone and missile systems.",
+      "New analysis and imagery confirm that the Chinese 55-meter stealthy trimaran is a modular, containerized uncrewed arsenal ship. The vessel is designed to carry various weapon systems in standardized shipping containers.",
+      "Following initial sightings, updated analysis confirms the Chinese trimaran is an ultra-modular uncrewed arsenal ship. The design utilizes containerized weapon bays, allowing for rapid reconfiguration of mission payloads, including drones and missile systems, "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Imagery Confirms Chinese Trimaran as Modular Uncrewed Arsenal Ship",
+        "he": "עדכון: צילומים מאשרים כי הטרימרן הסיני הוא אוניית ארסנל בלתי מאוישת מודולרית"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-06-2000"
+      }
+     ],
      "systems": [
       {
        "id": "sys-2026-12-06-0000__d2",
