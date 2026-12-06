@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1200",
+ "updated_at": "2026-12-06-1300",
  "dates": [
+  "2026-12-06-1300",
   "2026-12-06-1200",
   "2026-12-06-1130",
   "2026-12-06-1000",
@@ -4883,6 +4884,449 @@
   }
  ],
  "digests": {
+  "2026-12-06-1300": {
+   "date": "2026-12-06",
+   "slot": "1300",
+   "wstart": "2026-12-06T10:02:00Z",
+   "wend": "2026-12-06T11:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The U.S. Marine Corps has issued an urgent commercial call for up to 250 lightweight radars to equip MADIS counter-drone vehicles.",
+      "The U.S. State Department approved a USD 432 million sale of 400 AIM-9X Sidewinder missiles to Qatar following a year of high-intensity regional intercepts.",
+      "Satellite analysis indicates Russian armor storage depots are being replenished with new and refurbished tanks after being depleted earlier in the conflict.",
+      "Sudanese forces destroyed an Il-76 cargo plane in Darfur allegedly transporting weapons to paramilitary groups."
+     ],
+     "he": [
+      "חיל הנחתים האמריקני פרסם פנייה מסחרית דחופה לאספקת עד 250 מכ״מים קלי-משקל עבור רכבי ה-MADIS להגנה נגד כטב״מים.",
+      "מחלקת המדינה של ארה״ב אישרה עסקת מכירה של 400 טילי סיידוויינדר AIM-9X לקטאר בשווי 432 מיליון דולר, בעקבות שנה של יירוטים אזוריים בעצימות גבוהה.",
+      "ניתוח תצלומי לוויין מצביע על כך שמחסני הרק״ם הרוסיים מצטיידים מחדש בטנקים חדשים ומשופצים, לאחר שהתרוקנו בשלבים מוקדמים יותר של העימות.",
+      "כוחות סודאניים השמידו מטוס מטען מסוג אילושין 76 (Il-76) בדארפור, אשר על פי החשד הוביל אמצעי לחימה עבור מיליציות חצי-צבאיות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS Radar",
+     "typeHe": "מכ״ם נגד כטב״ם",
+     "h": {
+      "en": "U.S. Marine Corps Seeks 250 Lightweight Radars for MADIS Counter-Drone Vehicles",
+      "he": "חיל הנחתים האמריקני מבקש לרכוש 250 מכ״מים קלי-משקל עבור רכבי ה-MADIS להגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "The USMC has opened a commercial solutions call for off-the-shelf radars capable of tracking targets from nano-drones to airliners.",
+      "he": "חיל הנחתים האמריקני (USMC) פרסם קול קורא לפתרונות מסחריים עבור מכ״מי מדף המסוגלים לעקוב אחר מטרות בטווח שבין ננו-כטב״מים למטוסי נוסעים."
+     },
+     "what": {
+      "en": "The Program Manager Ground Based Air Defense (PM GBAD) is looking for modular radar systems where each panel weighs less than 60 lbs. The systems are intended for the Marine Air Defense Integrated System (MADIS) and Light-MADIS platforms. Vendors are required to demonstrate functional hardware by January 2027, with a potential procurement of up to 250 units to enhance mobile short-range air defense (SHORAD) capabilities against evolving UAS threats.",
+      "he": "מנהלת תוכנית ההגנה האווירית הקרקעית (PM GBAD) מחפשת מערכות מכ״ם מודולריות שבהן כל פאנל שוקל פחות מ-27 ק״ג. המערכות מיועדות לפלטפורמות ה-MADIS וה-Light-MADIS. הספקים נדרשים להציג חומרה פונקציונלית עד ינואר 2027, כאשר היקף הרכש הפוטנציאלי עומד על עד 250 יחידות לחיזוק יכולות ההגנה האווירית לטווח קצר (SHORAD) נגד איומי כטב״ם מתפתחים."
+     },
+     "figs": {
+      "buyer": "U.S. Marine Corps",
+      "item": "C-UAS Radar Systems",
+      "qty": "250",
+      "weight_limit": "60 lbs per panel",
+      "demo_date": "2027-01-01",
+      "en": "buyer: U.S. Marine Corps · item: C-UAS Radar Systems · qty: 250 · weight_limit: 60 lbs per panel · demo_date: 2027-01-01",
+      "he": "רוכש/מפעיל: U.S. Marine Corps · מערכת/פרויקט: C-UAS Radar Systems · qty: 250 · weight_limit: 60 lbs per panel · demo_date: 2027-01-01"
+     },
+     "why": {
+      "en": "This rapid acquisition highlights the urgent need for distributed, lightweight sensing in modern maneuver warfare where drone swarms are a primary threat.",
+      "he": "הליך רכש מהיר זה מדגיש את הצורך הדחוף בחישה מבוזרת וקלת-משקל בשדה הקרב התמרוני המודרנית, שבה נחילי כטב״מים מהווים איום מרכזי."
+     },
+     "israel": {
+      "en": "Israeli firms like RADA (Leonardo DRS) and Elta are global leaders in this specific niche of tactical C-UAS radars and have previously supplied similar tech to U.S. forces.",
+      "he": "חברות ישראליות דוגמת ראדא (Leonardo DRS) ואלתא הן מובילות עולמיות בנישה הספציפית של מכ״מים טקטיים להגנה נגד כטב״מים (C-UAS), וכבר סיפקו בעבר טכנולוגיה דומה לכוחות האמריקניים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-marines-want-up-to-250-new-radars-for-madis-counter-drone-vehicles/"
+      }
+     ],
+     "geo": {
+      "lat": 38.49,
+      "lng": -77.39,
+      "label_en": "Quantico, Virginia, USA",
+      "label_he": "קוונטיקו, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MADIS",
+       "name_he": "מערכת MADIS",
+       "manufacturer": "Various",
+       "country": "USA",
+       "category_en": "Counter-Unmanned Air System",
+       "category_he": "מערכת נגד כטב״ם",
+       "specs_en": "Integrated air defense system mounted on JLTV platforms.",
+       "specs_he": "מערכת הגנה אווירית משולבת המותקנת על רכבי JLTV."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3900.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: USMC via Defence Blog",
+     "photo_credit_he": "תמונה: חיל הנחתים דרך Defence Blog",
+     "photo_caption_en": "A MADIS vehicle equipped with counter-drone sensors and effectors.",
+     "photo_caption_he": "רכב MADIS המצויד בחיישנים ובאמצעי יירוט (Effectors) להגנה נגד כטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "QA",
+     "countryHe": "קטאר",
+     "type": "Missile Sale",
+     "typeHe": "מכירת טילים",
+     "h": {
+      "en": "U.S. Approves USD 432 Million AIM-9X Sidewinder Sale to Qatar",
+      "he": "ארה״ב אישרה עסקת מכירה של טילי AIM-9X סיידוויינדר לקטאר בשווי 432 מיליון דולר"
+     },
+     "s": {
+      "en": "The sale includes 400 Block II missiles to replenish Qatari stocks following a year of active aerial defense operations.",
+      "he": "העסקה כוללת 400 טילי ״בלוק II״ למילוי המלאים של קטאר, בעקבות שנה של פעילות הגנה אווירית אינטנסיבית."
+     },
+     "what": {
+      "en": "The U.S. State Department has cleared a Foreign Military Sale (FMS) to Qatar for 400 AIM-9X Sidewinder Block II tactical missiles and 60 Tactical Guidance Units. This approval follows a period in 2026 where Qatar reportedly intercepted numerous Iranian-origin drones and missiles. The deal aims to sustain the readiness of Qatar's fighter fleet, including its F-15QA, Rafale, and Typhoon aircraft.",
+      "he": "מחלקת המדינה של ארה״ב אישרה מכירה צבאית למדינות זרות (FMS) לקטאר של 400 טילי AIM-9X סיידוויינדר ״בלוק II״ טקטיים ו-60 יחידות הנחיה טקטיות. האישור ניתן בעקבות דיווחים על כך שבמהלך שנת 2026 יירטה קטאר כטב״מים וטילים רבים מתוצרת איראן. העסקה נועדה לשמר את כשירות צי מטוסי הקרב הקטארי, הכולל מטוסי F-15QA, רפאל וטייפון."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Qatar",
+      "val": "USD 432M",
+      "item": "AIM-9X Sidewinder Block II",
+      "qty": "400",
+      "deal_date": "2026-12-04",
+      "en": "seller: USA · buyer: Qatar · val: USD 432M · item: AIM-9X Sidewinder Block II · qty: 400 · deal_date: 2026-12-04",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Qatar · היקף: USD 432M · מערכת/פרויקט: AIM-9X Sidewinder Block II · qty: 400 · תאריך: 2026-12-04"
+     },
+     "why": {
+      "en": "Qatar is positioning itself as a key node in the regional integrated air and missile defense architecture, necessitating high-volume precision munition stocks.",
+      "he": "קטאר ממצבת את עצמה כצומת מרכזי במערך ההגנה האווירית והטילים האזורי המשולב, מה שמחייב החזקת מלאים גדולים של חימוש מדויק."
+     },
+     "israel": {
+      "en": "The expansion of Qatari missile capabilities is closely monitored by Israel as part of the shifting regional balance of power and the shared threat from Iranian proxies.",
+      "he": "התרחבות יכולות הטילים של קטאר מנוטרת מקרוב בישראל, כחלק מהשינויים במאזן הכוחות האזורי והאיום המשותף מצד הפרוקסים של איראן."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/"
+      }
+     ],
+     "geo": {
+      "lat": 25.27,
+      "lng": 51.53,
+      "label_en": "Doha, Qatar",
+      "label_he": "דוחה, קטאר"
+     },
+     "systems": [
+      {
+       "name_en": "AIM-9X Sidewinder Block II",
+       "name_he": "AIM-9X סיידוויינדר בלוק 2",
+       "manufacturer": "RTX (Raytheon)",
+       "country": "USA",
+       "category_en": "Air-to-Air Missile",
+       "category_he": "טיל אוויר-אוויר",
+       "specs_en": "Infrared-tracking, short-range missile with lock-on-after-launch capability.",
+       "specs_he": "טיל לטווח קצר עם ביות תת-אדום ויכולת נעילה לאחר שיגור."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3896.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: U.S. Navy via Defence Blog",
+     "photo_credit_he": "תמונה: צי ארה״ב דרך Defence Blog",
+     "photo_caption_en": "An AIM-9X Sidewinder missile mounted on a fighter jet.",
+     "photo_caption_he": "טיל AIM-9X סיידוויינדר מותקן על מטוס קרב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Logistics/Armor",
+     "typeHe": "לוגיסטיקה/שריון",
+     "h": {
+      "en": "Satellite Imagery Shows Russian Armor Depots Refilling with New and Refurbished Tanks",
+      "he": "תצלומי לוויין חושפים: מחסני הרק״ם הרוסיים מצטיידים מחדש בטנקים חדשים ומשופצים"
+     },
+     "s": {
+      "en": "Open-source analysts report that storage bases previously picked clean are now seeing hundreds of new vehicles.",
+      "he": "אנליסטים של מודיעין ממקורות גלויים (OSINT) מדווחים כי בסיסי אחסון שרוקנו בעבר כמעט לחלוטין, קולטים כעת מאות כלי רכב חדשים."
+     },
+     "what": {
+      "en": "Satellite imagery analysis reveals that Russian military storage depots, which were significantly depleted during the first two years of the Ukraine conflict, are now being replenished. Analysts have identified hundreds of new and refurbished tanks, infantry fighting vehicles (IFVs), and rocket launchers at these sites. This suggests a significant ramp-up in Russian industrial production and refurbishment capacity to sustain long-term operations.",
+      "he": "ניתוח תצלומי לוויין חושף כי אתרי האחסון הצבאיים של רוסיה, שהתרוקנו משמעותית במהלך השנתיים הראשונות של הלחימה באוקראינה, מתמלאים כעת מחדש. אנליסטים זיהו באתרים אלו מאות טנקים חדשים ומשודרגים, נגמ״שי לחימה (IFV) ומשגרי רקטות. הדבר מעיד על הגברה משמעותית בייצור התעשייתי ובכושר השיפוץ הרוסי, במטרה לתמוך בפעילות מבצעית ממושכת."
+     },
+     "figs": {
+      "item": "Tanks and IFVs",
+      "observation": "Hundreds of units visible via satellite",
+      "rep_date": "2026-12-06",
+      "en": "item: Tanks and IFVs · observation: Hundreds of units visible via satellite · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: Tanks and IFVs · observation: Hundreds of units visible via satellite · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The replenishment of these depots indicates that Russia is successfully transitioning to a long-term war economy, potentially outpacing Western attrition expectations.",
+      "he": "חידוש המלאים במחסנים אלו מעיד כי רוסיה עוברת בהצלחה לכלכלת מלחמה לטווח ארוך, בקצב שעשוי להקדים את תחזיות השחיקה המערביות."
+     },
+     "israel": {
+      "en": "Israeli intelligence monitors Russian industrial output as it directly affects the availability of advanced Russian hardware for regional actors like Syria and Iran.",
+      "he": "קהילת המודיעין בישראל עוקבת מקרוב אחר התפוקה התעשייתית ברוסיה, שכן היא משפיעה ישירות על זמינותם של אמצעי לחימה (אמל״ח) רוסיים מתקדמים עבור שחקנים אזוריים כמו סוריה ואיראן."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russian-empty-tank-depots-are-filling-up-again/"
+      }
+     ],
+     "geo": {
+      "lat": 55.75,
+      "lng": 37.61,
+      "label_en": "Russia",
+      "label_he": "רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Main Battle Tanks",
+       "name_he": "טנקי מערכה",
+       "manufacturer": "Uralvagonzavod",
+       "country": "Russia",
+       "category_en": "Armored Fighting Vehicle",
+       "category_he": "רכב קרבי משוריין",
+       "specs_en": "Includes T-90M and refurbished T-72/T-80 variants.",
+       "specs_he": "כולל גרסאות T-90M וטנקי T-72/T-80 משופצים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3901.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Satellite Imagery via Defence Blog",
+     "photo_credit_he": "תמונה: תצלומי לוויין דרך Defence Blog",
+     "photo_caption_en": "Satellite view of a Russian military storage facility showing rows of armored vehicles.",
+     "photo_caption_he": "תצלום לוויין של מתקן אחסון צבאי רוסי, שבו נראות שורות של כלי רכב קרביים משוריינים (רק״ם).",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "country": "SD",
+     "countryHe": "סודאן",
+     "type": "Aerial Engagement",
+     "typeHe": "עימות אווירי",
+     "h": {
+      "en": "Sudan Army Destroys UAE-Linked Cargo Plane Delivering Arms to RSF in Darfur",
+      "he": "צבא סודאן השמיד מטוס מטען המקושר לאיחוד האמירויות, שהוביל אמל״ח לכוחות ה-RSF בדארפור"
+     },
+     "s": {
+      "en": "An Ilyushin Il-76 was reportedly blown up on the ground at Nyala airport shortly after unloading military supplies.",
+      "he": "על פי הדיווחים, מטוס מטען מסוג אילושין Il-76 הושמד על הקרקע בנמל התעופה ניאלה, זמן קצר לאחר שפרק ציוד צבאי."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/"
+      }
+     ],
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3898.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 24.6074,
+      "lng": 54.1529,
+      "label_en": "UAE (Abu Dhabi / EDGE Group)",
+      "label_he": "איחוד האמירויות (אבו דאבי / EDGE)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1300__b1",
+       "name_en": "Aerial Engagement",
+       "name_he": "עימות אווירי",
+       "manufacturer": "SD",
+       "country": "SD",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted.",
+     "Country focus: USA (A1, C3), Qatar (C1), Russia (C2), Sudan (B1), China (B2).",
+     "Deduplication: Hegseth budget item marked as UPDATE with specific new fiscal breakdown."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: ארה״ב (A1, C3), קטאר (C1), רוסיה (C2), סודאן (B1), סין (B2).",
+     "מניעת כפילויות: פריט תקציב הגסת׳ סומן כעדכון (UPDATE) עם פירוט פיסקלי חדש."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Outcome of USMC MADIS radar demonstration in January 2027.",
+     "Congressional response to the USD 350 billion reconciliation request for defense.",
+     "Potential Qatari deployment of AIM-9X Block II against regional drone threats.",
+     "Russian industrial output trends as observed via satellite imagery of storage depots."
+    ],
+    "he": [
+     "תוצאות הדגמת המכ״ם עבור מערכת MADIS של חיל הנחתים בינואר 2027.",
+     "תגובת הקונגרס לבקשת ה-350 מיליארד דולר באמצעות הליך התאמה לביטחון.",
+     "פריסה קטארית פוטנציאלית של טילי AIM-9X בלוק 2 נגד איומי כטב״ם אזוריים.",
+     "מגמות תפוקה תעשייתית רוסית כפי שנצפו בתצלומי לוויין של מחסני חירום."
+    ]
+   },
+   "edition_key": "2026-12-06-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3900.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A MADIS vehicle equipped with counter-drone sensors and effectors.",
+     "caption_he": "רכב MADIS המצויד בחיישנים ובאמצעי יירוט (Effectors) להגנה נגד כטב״מים.",
+     "credit_en": "Photo: USMC via Defence Blog",
+     "credit_he": "תמונה: חיל הנחתים דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. marines want up to 250 new radars for madis counter-drone vehicles",
+     "context_reason": "Article photo matched keywords: 250, radars, for, marine",
+     "dimensions": "1400x928",
+     "local_src": "img/2026-12-06-1300/A1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3896.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "An AIM-9X Sidewinder missile mounted on a fighter jet.",
+     "caption_he": "טיל AIM-9X סיידוויינדר מותקן על מטוס קרב.",
+     "credit_en": "Photo: U.S. Navy via Defence Blog",
+     "credit_he": "תמונה: צי ארה״ב דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "F-15 fighter jet carrying air-to-air missiles",
+     "context_reason": "The image shows a fighter aircraft equipped with air-to-air missiles, which is highly relevant to a story about the sale of AIM-9X Sidewinder missiles.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-06-1300/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3901.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Satellite view of a Russian military storage facility showing rows of armored vehicles.",
+     "caption_he": "תצלום לוויין של מתקן אחסון צבאי רוסי, שבו נראות שורות של כלי רכב קרביים משוריינים (רק״ם).",
+     "credit_en": "Photo: Satellite Imagery via Defence Blog",
+     "credit_he": "תמונה: תצלומי לוויין דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A line of Russian main battle tanks parked in a field",
+     "context_reason": "The image directly depicts a large number of main battle tanks in a storage or staging area, which is highly relevant to the story about Russian armor depots refilling.",
+     "dimensions": "1400x934",
+     "local_src": "img/2026-12-06-1300/C2.jpg"
+    },
+    "C3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3897.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Secretary Pete Hegseth speaking at the Reagan National Defense Forum.",
+     "caption_he": "שר המלחמה פיט הגסת׳ נואם בפורום הביטחון הלאומי ע״ש ריגן.",
+     "credit_en": "Photo: Reagan Foundation via Defence Blog",
+     "credit_he": "תמונה: קרן ריגן דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Secretary Hegseth speaking at a podium",
+     "context_reason": "The image shows the Secretary of Defense at a formal event, which is directly relevant to a story about his budget request and policy advocacy.",
+     "dimensions": "1400x934",
+     "local_src": "img/2026-12-06-1300/C3.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3898.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Sudan Army Destroys UAE-Linked Cargo Plane Delivering Arms to RSF in Darfur",
+     "caption_he": "צבא סודאן השמיד מטוס מטען המקושר לאיחוד האמירויות, שהוביל אמל״ח לכוחות ה-RSF בדארפור",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Geopolitical map of Sudan and surrounding region highlighting the location of the Il-76 destruction at Nyala Airport",
+     "context_reason": "The image is a relevant situational map that explicitly marks the location of the incident described in the story.",
+     "dimensions": "1400x882",
+     "local_src": "img/2026-12-06-1300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HY2WBUlXMAAzcoe.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "New Imagery Confirms J-20A and J-35A Stealth Fighter Configurations at Airshow China 2026",
+     "caption_he": "תצלומים חדשים מאשרים את תצורות מטוסי הקרב החמקנים J-20A ו-J-35A בסלון האווירי בסין 2026",
+     "credit_en": "Photo via RupprechtDeino",
+     "credit_he": "תמונה דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Chengdu J-20 stealth fighter taxiing at an airfield",
+     "context_reason": "The image shows a J-20 stealth fighter, which is directly relevant to the story regarding J-20A and J-35A configurations at Airshow China.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-06-1300/B2.jpg"
+    }
+   }
+  },
   "2026-12-06-1200": {
    "date": "2026-12-06",
    "slot": "1200",
@@ -7448,6 +7892,10 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/hegseth-presses-congress-for-1-5-trillion/"
       }
      ],
      "geo": {
@@ -7484,9 +7932,10 @@
        "he": "חבר הקונגרס קן קלוורט הודיע כי הקונגרס מתכנן לפצל את בקשת תקציב הביטחון לחבילות מימון קטנות וממוקדות יותר."
       }
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-06-0500"
+      "2026-12-06-0500",
+      "2026-12-06-1300"
      ],
      "_all_countries": [
       "us"
@@ -7507,6 +7956,16 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "buyer: U.S. DoD · item: Defense Budget Topline · val: USD 1.5T · deal_date: 2026-12-06 · rep_date: 2026-12-06",
        "specs_he": "רוכש/מפעיל: U.S. DoD · מערכת/פרויקט: Defense Budget Topline · היקף: USD 1.5T · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+      }
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Secretary Hegseth Details USD 1.5 Trillion Defense Budget Breakdown",
+        "he": "עדכון: שר המלחמה הגסת׳ מפרט את פילוח תקציב הביטחון בסך 1.5 טריליון דולר"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-06-1300"
       }
      ]
     }
@@ -18846,6 +19305,10 @@
       {
        "t": "Global Times",
        "u": "https://www.globaltimes.cn/page/202612/1375641.shtml"
+      },
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2129523172307243472"
       }
      ],
      "note": {
@@ -18893,7 +19356,29 @@
        "en": "The upgraded J-20A variant, featuring a raised cockpit and enlarged dorsal spine, performed its first public flight demonstration.",
        "he": "גרסת ה-J-20A המשודרגת, הכוללת תא טייס מוגבה וגב מוארך, ביצעה את טיסת ההדגמה הפומבית הראשונה שלה."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-1300"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "China's upgraded J-20A stealth fighter (featuring a raised cockpit and enlarged dorsal spine) completed its first public flight demonstration at Zhuhai Airshow rehearsals on December 4.",
+      "High-resolution photos from Zhuhai show both stealth platforms in final preparation for public flight demonstrations.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "New Imagery Confirms J-20A and J-35A Stealth Fighter Configurations at Airshow China 2026",
+        "he": "תצלומים חדשים מאשרים את תצורות מטוסי הקרב החמקנים J-20A ו-J-35A בסלון האווירי בסין 2026"
+       },
+       "t": "RupprechtDeino",
+       "edition": "2026-12-06-1300"
+      }
+     ]
     },
     {
      "id": "B2",
