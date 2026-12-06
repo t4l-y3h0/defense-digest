@@ -15702,6 +15702,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/russian-drone-deliberately-targets-people-by-christmas-tree/"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192294-russian-drone-strikes-car-in-zaporizhzhia-injuring-woman.html"
       }
      ],
      "what": {
@@ -15718,7 +15722,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources."
+      "he": "Key specifications as reported in cited sources.",
+      "item": "FPV / Strike Drone Attack"
      },
      "note": {
       "en": "CONFLICT — Verified via cited open source(s).",
@@ -15743,6 +15748,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "Key specifications as reported in cited sources."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-1700"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "A Russian drone targeted a central square in Zaporizhzhia, injuring five people, including a two-year-old girl and an infant, as they gathered near a holiday display.",
+      "Russian forces conducted a targeted strike with an explosive drone against a civilian passenger car in the Dniprovskyi district of Zaporizhzhia, wounding a civilian occupant.",
+      "On the afternoon of 6 December 2026, Russian forces launched an explosive drone attack targeting a moving passenger vehicle in the Dniprovskyi district of Zaporizhzhia. Head of the Zaporizhzhia Regional Military Administration Ivan Fedorov reported that the st"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Russian FPV Drone Strikes Civilian Vehicle in Zaporizhzhia",
+        "he": "בקצרה: כטב״ם נפץ רוסי תקף רכב אזרחי בזפוריז'יה"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-06-1700"
       }
      ]
     }
