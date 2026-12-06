@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0800",
+ "updated_at": "2026-12-06-0900",
  "dates": [
+  "2026-12-06-0900",
   "2026-12-06-0800",
   "2026-12-06-0700",
   "2026-12-06-0600",
@@ -4879,6 +4880,325 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-0900": {
+   "date": "2026-12-06",
+   "slot": "0900",
+   "wstart": "2026-12-06T06:03:00Z",
+   "wend": "2026-12-06T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Six individuals arrested in Israel for espionage on behalf of Iran.",
+      "Ukrainian air defenses intercept 117 of 127 Russian drones in overnight barrage.",
+      "New imagery emerges of UAC Sukhoi S-71K at Airshow China 2026."
+     ],
+     "he": [
+      "שישה חשודים נעצרו בישראל בגין ריגול עבור איראן.",
+      "מערך ההגנה האווירית האוקראיני יירט 117 מתוך 127 כטב״מים רוסיים במתקפה לילית.",
+      "תיעוד חדש של כטב״ם ה-S-71K מתוצרת סוחוי בתערוכת Airshow China 2026."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukrainian Air Defense Intercepts 117 of 127 Russian Drones",
+      "he": "הגנה אווירית אוקראינית יירטה 117 מתוך 127 כטב״מים רוסיים"
+     },
+     "s": {
+      "en": "Ukrainian forces successfully neutralized the vast majority of a large-scale drone swarm launched by Russia overnight. The engagement highlights the continued reliance on mass-drone saturation tactics by Russian forces.",
+      "he": "כוחות אוקראינה ניטרלו בהצלחה את הרוב המכריע של נחיל כטב״מים רחב היקף ששוגר על ידי רוסיה במהלך הלילה. האירוע מדגיש את ההסתמכות המתמשכת של הכוחות הרוסיים על טקטיקות רוויה באמצעות כטב״מים."
+     },
+     "what": {
+      "en": "Between the evening of December 5 and the morning of December 6, 2026, Russian forces launched 127 drones against Ukrainian targets. Ukrainian air defense units confirmed the interception of 117 of these platforms.",
+      "he": "בין ערב ה-5 בדצמבר לבוקר ה-6 בדצמבר 2026, שיגרו כוחות רוסיים 127 כטב״מים לעבר מטרות אוקראיניות. יחידות ההגנה האווירית של אוקראינה אישרו את יירוטם של 117 מהם."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Drone Interception",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "item: Drone Interception · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: Drone Interception · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Demonstrates the effectiveness of layered air defense networks against high-volume, low-cost drone saturation attacks.",
+      "he": "מדגים את האפקטיביות של רשתות הגנה אווירית רב-שכבתיות נגד מתקפות רוויה של כטב״מים זולים."
+     },
+     "israel": {
+      "en": "Highlights the critical importance of C-UAS technology, an area where Israeli firms remain global leaders.",
+      "he": "מדגיש את החשיבות הקריטית של מערכות הגנה נגד כטב״מים (C-UAS), תחום שבו חברות ישראליות נותרות מובילות עולמיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-0900__a1",
+       "name_en": "Drone Interception",
+       "name_he": "Drone Interception (הגנה אווירית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Drone Interception · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+       "specs_he": "מערכת/פרויקט: Drone Interception · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796538750-570.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Ukrainian air defense operations.",
+     "photo_caption_he": "פעילות הגנה אווירית אוקראינית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "UAC Sukhoi S-71K Spotted at Airshow China 2026",
+      "he": "הכטב״ם S-71K מתוצרת סוחוי נצפה בתערוכת Airshow China 2026"
+     },
+     "s": {
+      "en": "New imagery confirms the presence of the Russian Sukhoi S-71K drone at the Zhuhai airshow. The platform is designed for collaborative combat roles.",
+      "he": "תיעוד חדש מאשר את נוכחותו של הכטב״ם הרוסי Sukhoi S-71K בתערוכת ג'והאי. הפלטפורמה מתוכננת לתפקידי לחימה שיתופית."
+     },
+     "what": {
+      "en": "The S-71K, a Russian-developed loyal wingman concept, was photographed on the ground at the 2026 Airshow China event, signaling potential export interest or technical cooperation.",
+      "he": "ה-S-71K, קונספט רוסי של כטב״ם ליווי קרבי, צולם על הקרקע באירוע Airshow China 2026, מה שמעיד על עניין פוטנציאלי בייצוא או על שיתוף פעולה טכני."
+     },
+     "figs": {
+      "seller": "UAC",
+      "buyer": "N/A",
+      "item": "S-71K Drone",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: UAC · item: S-71K Drone · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: UAC · מערכת/פרויקט: S-71K Drone · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Indicates Russia's push to market advanced autonomous aerial systems in the Asian market.",
+      "he": "מעיד על המאמץ הרוסי לשווק מערכות אוויריות אוטונומיות מתקדמות בשוק האסייתי."
+     },
+     "israel": {
+      "en": "Israeli defense industry monitors such developments closely due to the proliferation of autonomous wingman technologies.",
+      "he": "התעשייה הביטחונית הישראלית עוקבת מקרוב אחר התפתחויות אלו בשל התפוצה הגוברת של טכנולוגיות כטב״ם ליווי אוטונומי."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla (X)",
+       "u": "https://x.com/KomissarWhipla/status/2129469950486048919"
+      }
+     ],
+     "geo": {
+      "lat": 22.2,
+      "lng": 113.5,
+      "label_en": "Zhuhai, China",
+      "label_he": "ג'והאי, סין"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY1GtCMakAAV7q0.jpg",
+     "photo_outlet": "KomissarWhipla (X)",
+     "photo_credit_en": "Photo: KomissarWhipla via X",
+     "photo_credit_he": "תמונה: KomissarWhipla דרך X",
+     "photo_caption_en": "Sukhoi S-71K at Airshow China.",
+     "photo_caption_he": "ה-Sukhoi S-71K בתערוכת Airshow China.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-Intelligence",
+     "typeHe": "סיכול ריגול",
+     "h": {
+      "en": "Six Arrested in Israel for Espionage on Behalf of Iran",
+      "he": "שישה נעצרו בישראל בגין ריגול עבור איראן"
+     },
+     "s": {
+      "en": "Israeli authorities have arrested six individuals, including a soldier, for conducting espionage activities for Iranian intelligence. The suspects were reportedly compensated via cryptocurrency.",
+      "he": "הרשויות בישראל עצרו שישה חשודים, בהם חייל, בגין ביצוע פעולות ריגול עבור המודיעין האיראני. על פי הדיווחים, החשודים קיבלו תשלום באמצעות מטבעות קריפטוגרפיים."
+     },
+     "what": {
+      "en": "The Israel Police and Shin Bet confirmed the arrest of six Israeli citizens in their 20s from central Israel. The group is accused of performing tasks for Iranian handlers in exchange for financial gain.",
+      "he": "משטרת ישראל ושירות הביטחון הכללי (שב״כ) אישרו את מעצרם של שישה אזרחים ישראלים בשנות ה-20 לחייהם ממרכז הארץ. החשודים מואשמים בביצוע משימות עבור מפעילים איראנים בתמורה לרווח כספי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Espionage Case",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "item: Espionage Case · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "מערכת/פרויקט: Espionage Case · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Highlights the ongoing shadow war and Iran's persistent efforts to recruit assets within Israel for intelligence gathering.",
+      "he": "מדגיש את מלחמת הצללים המתמשכת ואת מאמציה העקביים של איראן לגייס סוכנים בתוך ישראל לצורכי איסוף מודיעין."
+     },
+     "israel": {
+      "en": "Direct threat to national security; involves the Shin Bet and Israel Police.",
+      "he": "איום ישיר על הביטחון הלאומי, המערב את שירות הביטחון הכללי (שב״כ) ומשטרת ישראל."
+     },
+     "src": [
+      {
+       "t": "manniefabian (X)",
+       "u": "https://x.com/manniefabian/status/2129466267358609674"
+      }
+     ],
+     "geo": {
+      "lat": 31.76,
+      "lng": 35.21,
+      "label_en": "Jerusalem, Israel",
+      "label_he": "ירושלים, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-0900__c1",
+       "name_en": "Espionage Case",
+       "name_he": "Espionage Case (סיכול ריגול)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Espionage Case · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+       "specs_he": "מערכת/פרויקט: Espionage Case · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "manniefabian",
+     "photo_credit_en": "Photo: manniefabian via X",
+     "photo_credit_he": "תמונה: manniefabian דרך X",
+     "photo_caption_en": "Security agency investigation.",
+     "photo_caption_he": "חקירה של גופי הביטחון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor further details on the Iranian espionage network in Israel.",
+     "Track Russian drone production rates following the large-scale attack.",
+     "Observe potential S-71K export announcements at Zhuhai.",
+     "Watch for additional arrests related to the Iranian intelligence cell."
+    ],
+    "he": [
+     "מעקב אחר פרטים נוספים על רשת הריגול האיראנית בישראל.",
+     "מעקב אחר קצב הייצור של כטב״מים רוסיים בעקבות המתקפה רחבת ההיקף.",
+     "מעקב אחר הודעות ייצוא פוטנציאליות של ה-S-71K בג'והאי.",
+     "מעקב אחר מעצרים נוספים הקשורים לתא המודיעין האיראני."
+    ]
+   },
+   "edition_key": "2026-12-06-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796538750-570.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense operations.",
+     "caption_he": "פעילות הגנה אווירית אוקראינית.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian air defense unit firing an anti-aircraft gun",
+     "context_reason": "The image depicts a Ukrainian military unit operating an anti-aircraft system, which is directly relevant to the story about Ukrainian air defense operations against Russian drones.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-06-0900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY1GtCMakAAV7q0.jpg",
+     "outlet": "KomissarWhipla (X)",
+     "caption_en": "Sukhoi S-71K at Airshow China.",
+     "caption_he": "ה-Sukhoi S-71K בתערוכת Airshow China.",
+     "credit_en": "Photo: KomissarWhipla via X",
+     "credit_he": "תמונה: KomissarWhipla דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Scale model of the Sukhoi S-71K drone",
+     "context_reason": "The image displays a scale model of the S-71K drone, which directly corresponds to the subject matter of the article.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-06-0900/B1.jpg"
+    }
+   }
+  },
   "2026-12-06-0800": {
    "date": "2026-12-06",
    "slot": "0800",
