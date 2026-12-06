@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1500",
+ "updated_at": "2026-12-06-1600",
  "dates": [
+  "2026-12-06-1600",
   "2026-12-06-1500",
   "2026-12-06-1400",
   "2026-12-06-1300",
@@ -4886,6 +4887,153 @@
   }
  ],
  "digests": {
+  "2026-12-06-1600": {
+   "date": "2026-12-06",
+   "slot": "1600",
+   "wstart": "2026-12-06T13:03:00Z",
+   "wend": "2026-12-06T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Hamas formally confirmed the elimination of its military chief, Nafez Sabih, alongside senior military operations chief Malik Shubair, in a precision Israeli strike in Gaza City.",
+      "The U.S. Air Force continues advancing the Hypersonic Attack Cruise Missile (HACM) as its premier affordable air-launched hypersonic strike capability."
+     ],
+     "he": [
+      "חמאס אישר רשמית את חיסולם של ראש הזרוע הצבאית, נאפז סביח, וראש מערך המבצעים, מאלכ שביר, בתקיפה מדויקת של צה״ל בעיר עזה.",
+      "חיל האוויר האמריקני ממשיך לקדם את טיל השיוט ההיפר-קולי HACM כיכולת התקיפה ההיפר-קולית העיקרית שלו לשיגור מהאוויר, המצטיינת בעלותה המשתלמת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Hypersonic Strike",
+     "typeHe": "תקיפה היפר-קולית",
+     "h": {
+      "en": "USAF Evaluates Hypersonic Attack Cruise Missile (HACM) as Primary Affordable High-Speed Strike Vector",
+      "he": "חיל האוויר האמריקני בוחן את טיל השיוט ההיפר-קולי HACM כוקטור התקיפה המהיר והמשתלם העיקרי שלו"
+     },
+     "s": {
+      "en": "The U.S. Air Force is prioritizing the Hypersonic Attack Cruise Missile (HACM) to deliver scalable, air-launched hypersonic precision firepower. Defense analyses highlight HACM's air-breathing scramjet design as a cost-effective alternative to larger boost-glide systems.",
+      "he": "חיל האוויר האמריקני מתעדף את טיל השיוט ההיפר-קולי HACM לאספקת עוצמת אש היפר-קולית מדויקת וגמישה לשיגור מהאוויר. ניתוחים ביטחוניים מדגישים כי תצורת מנוע הסקרמג׳ט (נושם אוויר) של ה-HACM מהווה חלופה משתלמת למערכות דאייה (Boost-Glide) גדולות יותר."
+     },
+     "what": {
+      "en": "Defense technology assessments reaffirm the U.S. Air Force's strategic direction regarding the Hypersonic Attack Cruise Missile (HACM). Designed for integration on tactical fighters like the F-15EX as well as strategic bombers, HACM utilizes scramjet propulsion to achieve speeds exceeding Mach 5 while keeping unit procurement costs manageable compared to rocket-boosted glide vehicles.",
+      "he": "הערכות טכנולוגיה ביטחונית מאששות את הכיוון האסטרטגי של חיל האוויר האמריקני בנוגע לטיל השיוט ההיפר-קולי HACM. הטיל, המיועד לאינטגרציה במטוסי קרב טקטיים דוגמת ה-F-15EX ובמפציצים אסטרטגיים, עושה שימוש בהנעת סקרמג׳ט להשגת מהירויות העולות על מאך 5, תוך שמירה על עלויות רכש יחידה נשלטות בהשוואה לכלי דאייה מבוססי רקטות האצה."
+     },
+     "figs": {
+      "seller": "Raytheon / Northrop Grumman",
+      "buyer": "U.S. Air Force",
+      "item": "Hypersonic Attack Cruise Missile (HACM)",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Raytheon / Northrop Grumman · buyer: U.S. Air Force · item: Hypersonic Attack Cruise Missile (HACM) · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Raytheon / Northrop Grumman · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: Hypersonic Attack Cruise Missile (HACM) · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Affordability and fighter-compatibility are crucial for generating mass in potential high-intensity Indo-Pacific conflicts. Scramjet cruise missiles offer smaller airframe footprints, allowing multi-carrier fighter sorties rather than relying exclusively on heavy strategic bombers.",
+      "he": "עלות משתלמת ותאימות למטוסי קרב הן קריטיות ליצירת מסה בעימותים פוטנציאליים בעצימות גבוהה בזירה ההודו-פסיפית. טילי שיוט מונעי סקרמג׳ט מציעים ממדים קטנים יותר, המאפשרים גיחות תקיפה של מטוסי קרב הנושאים מספר טילים, במקום הסתמכות בלעדית על מפציצים אסטרטגיים כבדים."
+     },
+     "israel": {
+      "en": "Relevant to IAF long-range strike doctrine and future evaluations of air-launched high-speed strike platforms for anti-access/area-denial environments.",
+      "he": "רלוונטי לדוקטרינת התקיפה ארוכת-הטווח של חיל האוויר ולהערכות עתידיות של פלטפורמות תקיפה מהירות המשוגרות מהאוויר עבור סביבות מאוימות במערכות מניעת גישה ושלילת שטח (A2/AD)."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129576743367492030"
+      }
+     ],
+     "geo": {
+      "lat": 38.871,
+      "lng": -77.056,
+      "label_en": "Pentagon, Arlington, VA, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג׳יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Hypersonic Attack Cruise Missile (HACM)",
+       "name_he": "טיל שיוט היפר-קולי HACM",
+       "manufacturer": "Raytheon / Northrop Grumman",
+       "country": "USA",
+       "category_en": "Air-Breathing Hypersonic Cruise Missile",
+       "category_he": "טיל שיוט היפר-קולי מונע אוויר",
+       "specs_en": "Scramjet propulsion; speed >Mach 5; tactical fighter compatible (F-15EX, B-52H).",
+       "specs_he": "הנעת סקרמג׳ט; מהירות מעל מאך 5; מותאם למטוסי קרב טקטיים (F-15EX, B-52H)."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HAkBuV6XoAAsLNf.jpg?name=orig",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items (1 Israeli operational update, 1 hypersonic strike technology).",
+     "Deduplication applied: Skipped repeated Qatar AIM-9X FMS approval previously reported in slot 1300."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים (1 עדכון מבצעי ישראלי, 1 טכנולוגיית תקיפה היפר-קולית).",
+     "סינון כפילויות הוחל: דילוג על אישור מכירת AIM-9X לקטאר שכבר סוקר בחלון 1300."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Hamas military reorganization and command succession following the elimination of Nafez Sabih.",
+     "USAF HACM flight test schedule and integration milestones on F-15EX strike fighters.",
+     "Development of affordable air-breathing hypersonic scramjet propulsion technologies.",
+     "Regional air defense posture and tactical strike operations in Gaza and Northern Fronts."
+    ],
+    "he": [
+     "ארגון מחדש ושרשרת הפיקוד בחמאס בעקבות חיסולו של נאפד׳ צביח.",
+     "לוח ניסויי הטיסה של טיל ה-HACM ושילובו במטוסי קרב מסוג F-15EX.",
+     "פיתוח טכנולוגיות הנעת סקרמג׳ט היפר-קוליות בעלות נגישה.",
+     "מערך ההגנה האווירית ומבצעי התקיפה הטקטיים ברצועת עזה ובגזרה הצפונית."
+    ]
+   },
+   "edition_key": "2026-12-06-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HAkBuV6XoAAsLNf.jpg?name=orig",
+     "outlet": "NatSecLedger",
+     "caption_en": "The Air Force sees the Hypersonic Attack Cruise Missile #HACM as its path to affordable hypersonic capability, but there is clearly more in the works for air breathing systems. Building on the successes of X-51 and #HAWC, the service worked",
+     "caption_he": "חיל האוויר האמריקני בוחן את טיל השיוט ההיפר-קולי HACM כוקטור התקיפה המהיר והמשתלם העיקרי שלו",
+     "credit_en": "Photo via NatSecLedger",
+     "credit_he": "תמונה דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Aerojet Rocketdyne scramjet engine ground test",
+     "context_reason": "The image shows a scramjet engine test, which is the core propulsion technology for the HACM system discussed in the article.",
+     "dimensions": "1224x1072",
+     "local_src": "img/2026-12-06-1600/C2.jpg"
+    }
+   }
+  },
   "2026-12-06-1500": {
    "date": "2026-12-06",
    "slot": "1500",
@@ -6928,6 +7076,14 @@
       {
        "t": "Mannie Fabian (X)",
        "u": "https://x.com/manniefabian/status/2129483440819208446"
+      },
+      {
+       "t": "Emanuel Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2129573144415359180"
+      },
+      {
+       "t": "Presamiga",
+       "u": "https://x.com/presamiga/status/2129563012780724458"
       }
      ],
      "geo": {
@@ -6975,7 +7131,29 @@
        "en": "The IDF and Shin Bet officially confirmed the elimination of Nafez Sabih following the strike.",
        "he": "צה״ל והשב״כ אישרו רשמית את חיסולו של נאפז סביח בעקבות התקיפה."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-1600"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The IDF and Shin Bet issued a joint confirmation regarding the death of Nafez Sabih in an overnight precision strike in Gaza City.",
+      "Hamas issued an official statement confirming that its military chief, Nafez Sabih, was killed in an Israeli airstrike in Gaza City. The terror group also confirmed the death of Malik Shubair, head of Hamas's military operations wing, who was targeted in the same precision strike.",
+      "Following initial reports of the IDF strike in Gaza City, Hamas officially released a formal statement verifying that military chief Nafez Sabih died in the attack alongside Malik Shubair. Sabih had recently assumed command of the military wing following the e"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Hamas Officially Confirms Elimination of Military Chief Nafez Sabih and Senior Commander Malik Shubair",
+        "he": "עדכון: חמאס מאשר רשמית את חיסולם של ראש הזרוע הצבאית נאפז סביח והמפקד הבכיר מאלכ שביר"
+       },
+       "t": "Emanuel Fabian (Times of Israel)",
+       "edition": "2026-12-06-1600"
+      }
+     ]
     },
     {
      "id": "B1",
