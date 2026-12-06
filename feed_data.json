@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-evening",
+ "updated_at": "2026-12-07-0000",
  "dates": [
+  "2026-12-07-0000",
   "2026-12-06-2300",
   "2026-12-06-2200",
   "2026-12-06-2100",
@@ -4895,6 +4896,318 @@
   }
  ],
  "digests": {
+  "2026-12-07-0000": {
+   "date": "2026-12-07",
+   "slot": "0000",
+   "wstart": "2026-12-06T21:03:00Z",
+   "wend": "2026-12-06T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Central Command identifies disabled Gulf of Oman tanker as Angola-flagged M/T Fogas, previously linked to Houthi LPG supply networks.",
+      "U.S. Missile Defense Agency underscores Next Generation Interceptor (NGI) for exo-atmospheric homeland midcourse defense.",
+      "Strategic maritime analysis details China's grey-zone EEZ swarming tactics and unsanctioned marine scientific research operations."
+     ],
+     "he": [
+      "פיקוד המרכז של ארה״ב מזהה את המיכלית שהושבתה במפרץ עומאן כ-M/T Fogas, המפליגה תחת דגל אנגולה וקשורה בעבר לרשתות אספקת גז לחות׳ים.",
+      "סוכנות ההגנה מפני טילים של ארה״ב מדגישה את מרכזיות מיירט הדור הבא (NGI) להגנת המולדת מחוץ לאטמוספירה.",
+      "ניתוח אסטרטגי ימי מפרט את טקטיקות ה״אזור האפור״ של סין, הכוללות נחילי כלי שיט ומחקר ימי לא מורשה באזורים כלכליים בלעדיים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Maritime Security / Precision Strike",
+     "typeHe": "ביטחון ימי / תקיפה מדויקת",
+     "h": {
+      "en": "UPDATE: CENTCOM Identifies Disabled Gulf of Oman Tanker as Houthi-Linked LPG Carrier M/T Fogas",
+      "he": "עדכון: סנטקום מזהה את מיכלית הגז שהושבתה במפרץ עומאן כ-M/T Fogas הקשורה לחות׳ים."
+     },
+     "s": {
+      "en": "U.S. Central Command confirmed the commercial vessel disabled in the Gulf of Oman is the Angola-flagged LPG carrier M/T Fogas. Intelligence indicates the tanker supplied fuel to Houthi rebels in Yemen and was struck by an air-launched precision munition after defying warnings.",
+      "he": "פיקוד המרכז של ארה״ב אישר כי כלי השיט המסחרי שהושבת במפרץ עומאן הוא מיכלית הגז M/T Fogas הנושאת דגל אנגולה. מודיעין מצביע על כך שהמיכלית סיפקה דלק למורדים החות׳ים בתימן ונפגעה מחימוש מדויק מהאוויר לאחר שהתעלמה מאזהרות."
+     },
+     "what": {
+      "en": "U.S. Central Command (CENTCOM) and maritime tracking sources confirmed that the commercial vessel disabled on December 6 in the Gulf of Oman was the M/T Fogas (IMO 9012886), an Angola-flagged Liquefied Petroleum Gas (LPG) tanker. The vessel, which had previously delivered energy supplies to Houthi-controlled territory in Yemen, was targeted by a precision air strike after repeatedly attempting to break the U.S.-enforced naval embargo on Iranian energy illicit shipments.",
+      "he": "פיקוד המרכז של ארה״ב (CENTCOM) ומקורות מעקב ימי אישרו כי הספינה המסחרית שהושבתה ב-6 בדצמבר במפרץ עומאן היא M/T Fogas (IMO 9012886), מיכלית גז פחמימני מעובה (LPG) הנושאת דגל אנגולה. הכלי, שסיפק בעבר משלוחי אנרגיה לשטחים שבשליטת החות׳ים בתימן, הותקף בחימוש מדויק מהאוויר לאחר שניסה שוב ושוב להפר את המצור הימי שארה״ב אוכפת על משלוחי אנרגיה איראניים לא חוקיים."
+     },
+     "figs": {
+      "seller": "",
+      "buyer": "",
+      "item": "M/T Fogas (IMO 9012886) Interdiction",
+      "val": "",
+      "deal_date": "",
+      "rep_date": "2026-12-07",
+      "en": "item: M/T Fogas (IMO 9012886) Interdiction · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: M/T Fogas (IMO 9012886) Interdiction · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The operational detail establishes a direct line between CENTCOM's strict maritime blockade enforcing sanctions on Iranian oil/gas transfers and interdicting Houthi logistics networks. Utilizing precision air-launched munitions to non-lethally disable non-compliant commercial vessels represents a escalated kinetic enforcement standard in Middle Eastern sea lanes.",
+      "he": "הפרטים המבצעיים מבססים קשר ישיר בין אכיפת המצור הימי של סנטקום נגד העברות נפט וגז איראניות לבין סיכול רשתות הלוגיסטיקה של החות׳ים. השימוש בחימוש מדויק מהאוויר להשבתה לא-קטלנית של כלי שיט מסחריים מסרבים מהווה עליית מדרגה בסטנדרט האכיפה הקינטית בנתיבי השיט במזרח התיכון."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli national security by disrupting Houthi energy supply chains that fund and support persistent missile and uncrewed aerial vehicle attacks against southern Israel and Red Sea shipping.",
+      "he": "האירוע משפיע ישירות על הביטחון הלאומי של ישראל על ידי פגיעה בשרשראות אספקת האנרגיה של החות׳ים, המממנות ותומכות במתקפות טילים וכטב״מים מתמשכות נגד דרום ישראל והשיט בים האדום."
+     },
+     "src": [
+      {
+       "t": "sentdefender via X",
+       "u": "https://x.com/sentdefender/status/2129686823572238753"
+      },
+      {
+       "t": "NatSecLedger via X",
+       "u": "https://x.com/NatSecLedger/status/2129692440743358651"
+      },
+      {
+       "t": "presamiga via X",
+       "u": "https://x.com/presamiga/status/2129696988304453875"
+      }
+     ],
+     "geo": {
+      "lat": 24.5,
+      "lng": 58.5,
+      "label_en": "Gulf of Oman",
+      "label_he": "מפרץ עומאן"
+     },
+     "systems": [
+      {
+       "name_en": "Air-Launched Precision Guided Munition",
+       "name_he": "חימוש מדויק מונחה מהאוויר",
+       "manufacturer": "U.S. Defense Industry",
+       "country": "USA",
+       "category_en": "Precision Anti-Ship / Interdiction Weapon",
+       "category_he": "נשק סיכול מדויק נגד כלי שיט",
+       "specs_en": "Air-delivered kinetic or targeted disabling warhead with high-precision standoff guidance.",
+       "specs_he": "ראש קרב מונחה מדויק להשבתת כלי שיט ללא הטבעת פתאומית."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-2200",
+      "id": "D1",
+      "uid": "2026-12-06-2200__D1",
+      "date": "2026-12-06",
+      "h": {
+       "en": "CENTCOM Disables Commercial Tanker in Gulf of Oman",
+       "he": "פיקוד המרכז של ארה״ב (CENTCOM) השבית מכלית מסחרית במפרץ עומאן"
+      },
+      "prev_summary": {
+       "en": "CENTCOM disabled a commercial tanker in the Gulf of Oman on December 6 after the vessel failed to comply with navigational warnings.",
+       "he": "פיקוד המרכז של ארה״ב השבית מכלית מסחרית במפרץ עומאן ב-6 בדצמבר לאחר שהצוות התעלם מהוראות ניווט חוזרות ונשנות."
+      },
+      "new_info": {
+       "en": "The vessel was identified as the Houthi-linked LPG carrier M/T Fogas, which was struck by a precision munition for supplying fuel to rebels.",
+       "he": "הספינה זוהתה כמכלית הגפ״מ M/T Fogas הקשורה לחות׳ים, אשר נפגעה מחימוש מדויק בשל אספקת דלק למורדים."
+      }
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Ballistic Missile Defense",
+     "typeHe": "הגנה מפני טילים בליסטיים",
+     "h": {
+      "en": "Missile Defense Agency Highlights Next Generation Interceptor Progress for Homeland Ballistic Shield",
+      "he": "סוכנות ההגנה מפני טילים של ארה״ב מדגישה את התקדמות פרויקט מיירט הדור הבא (NGI)."
+     },
+     "s": {
+      "en": "The U.S. Missile Defense Agency reaffirmed the Next Generation Interceptor (NGI) as the core pillar of the Ground-Based Midcourse Defense (GMD) system. Designed to intercept complex ICBM threats in exo-atmospheric space, NGI serves as a primary homeland defense vector.",
+      "he": "סוכנות ההגנה מפני טילים של ארה״ב איששה כי מיירט הדור הבא (NGI) מהווה את נדבך הליבה של מערכת ההגנה מחוץ לאטמוספירה (GMD). המיירט נועד ליירט איומי טילים בליסטיים בין-יבשתיים בחלל ומשמש כמרכיב מרכזי בהגנת המולדת."
+     },
+     "what": {
+      "en": "The Missile Defense Agency (MDA) highlighted strategic progress on the Next Generation Interceptor (NGI) baseline program, integrated into the Ground-based Midcourse Defense (GMD) system. Engineered to neutralize advanced intercontinental ballistic missiles (ICBMs) during the midcourse phase in space, NGI utilizes advanced hit-to-kill sensor technology to discriminate complex decoys and hypersonic glide vehicles.",
+      "he": "סוכנות ההגנה מפני טילים (MDA) הדגישה את ההתקדמות האסטרטגית בתוכנית מיירט הדור הבא (NGI), המשולב במערכת ההגנה מחוץ לאטמוספירה (GMD). המיירט מיועד לניטרול טילים בליסטיים בין-יבשתיים (ICBM) בשלב האמצע של מעופם בחלל, תוך שימוש בחיישני Hit-to-Kill מתקדמים להבחנה בין ראשי קרב לבין מטרות דמה וכלי דאייה היפר-קוליים."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Northrop Grumman",
+      "buyer": "U.S. Missile Defense Agency (MDA)",
+      "item": "Next Generation Interceptor (NGI) Program",
+      "val": "",
+      "deal_date": "",
+      "rep_date": "2026-12-07",
+      "en": "seller: Lockheed Martin / Northrop Grumman · buyer: U.S. Missile Defense Agency (MDA) · item: Next Generation Interceptor (NGI) Program · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Lockheed Martin / Northrop Grumman · רוכש/מפעיל: U.S. Missile Defense Agency (MDA) · מערכת/פרויקט: Next Generation Interceptor (NGI) Program · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "As adversary ballistic threats evolve with multiple independent re-entry vehicles (MIRVs) and hypersonic glide capabilities, NGI represents the main technological effort to guarantee homeland missile defense for North America through exo-atmospheric kinetic destruction.",
+      "he": "ככל שהאיומים הבליסטיים מתפתחים וכוללים ראשי קרב מרובים (MIRV) ויכולות דאייה היפר-קוליות, פרויקט NGI מהווה את המאמץ הטכנולוגי המרכזי להבטחת ההגנה הבליסטית על צפון אמריקה באמצעות יירוט קינטי בחלל."
+     },
+     "israel": {
+      "en": "Technological concepts in exo-atmospheric discrimination and hit-to-kill interception closely parallel joint U.S.-Israeli Arrow 3 and Arrow 4 development programs carried out by IAI and Boeing.",
+      "he": "הקונספטים הטכנולוגיים של הבחנה בחלל ויירוט קינטי מקבילים באופן הדוק לתוכניות הפיתוח המשותפות של ארה״ב וישראל במערכות חץ 3 וחץ 4 בהובלת התעשייה האווירית ובואינג."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger via X",
+       "u": "https://x.com/NatSecLedger/status/2129691019012624716"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "Pentagon, Washington D.C., USA",
+      "label_he": "הפנטגון, וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Next Generation Interceptor (NGI)",
+       "name_he": "מיירט הדור הבא (NGI)",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Exo-Atmospheric Hit-to-Kill Interceptor",
+       "category_he": "מיירט קינטי מחוץ לאטמוספירה",
+       "specs_en": "Multi-kill vehicle capability; advanced infrared sensors; integrated with GMD radar node.",
+       "specs_he": "יכולת פיצול ראשי יירוט; חיישני אינפרא-אדום מתקדמים; שילוב במערכי מכ״ם של GMD."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Maritime Strategy / Grey-Zone Operations",
+     "typeHe": "אסטרטגיה ימית / פעילות באזור האפור",
+     "h": {
+      "en": "Analysis Outlines China's Grey-Zone EEZ Swarming and Maritime Research Tactics",
+      "he": "ניתוח ימי מפרט את דפוס הפעולה הסיני להתנפלות בסדר כוחות ומחקר לא מורשה באזורים כלכליים בלעדיים."
+     },
+     "s": {
+      "en": "Naval intelligence analysis highlights Beijing's playbook of deploying swarming maritime law enforcement and survey vessels into foreign Exclusive Economic Zones (EEZs). The strategy overwhelms local maritime security and establishes persistent baseline presence in disputed domains.",
+      "he": "ניתוח מודיעין ימי מצביע על אסטרטגיית בייג׳ינג להזרמת נחילי כלי שיט לאכיפה ימית וספינות מחקר לאזורים כלכליים בלעדיים (EEZ) של מדינות זרות. הטקטיקה נועדה להכריע את גופי האכיפה המקומיים ולבסס נוכחות קבועה בשטח."
+     },
+     "what": {
+      "en": "Strategic maritime security analysis highlights Beijing's Intrusion, Coercion, and Assertiveness Dynamics (ICAD) playbook in regional waters. China leverages maritime law enforcement (MLE) vessels alongside research ships to saturate foreign EEZs, preventing effective law enforcement by coastal states and attempting to alter the territorial status quo without triggering open kinetic conflict.",
+      "he": "ניתוח ביטחון ימי מצביע על דפוס הפעולה של בייג׳ינג הכולל חדירה, כפייה והפגנת נוכחות (ICAD) במים אזוריים. סין משתמשת בספינות אכיפה ימית ובספינות מחקר כדי להציף אזורים כלכליים בלעדיים (EEZ), לשתק את יכולת האכיפה של מדינות החוף ולשנות את הסטטוס-קוו ללא התלקחות עימות צבאי גלוי."
+     },
+     "figs": {
+      "seller": "",
+      "buyer": "",
+      "item": "Grey-Zone EEZ Saturation & Unsanctioned Survey Operations",
+      "val": "",
+      "deal_date": "",
+      "rep_date": "2026-12-07",
+      "en": "item: Grey-Zone EEZ Saturation & Unsanctioned Survey Operations · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Grey-Zone EEZ Saturation & Unsanctioned Survey Operations · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The tactic allows China to conduct dual-use seabed mapping and hydrographic surveying critical for anti-submarine warfare (ASW) while asserting practical control over strategic waterways in the Western Pacific and South China Sea.",
+      "he": "הטקטיקה מאפשרת לסין לבצע מיפוי קרקעית הים ומחקר הידרוגרפי לשימוש דואלי, החיוני ללוחמה נגד צוללות (ASW), תוך הפגנת שליטה בפועל בנתיבי שיט אסטרטגיים בים סין הדרומי ובמערב האוקיינוס השקט."
+     },
+     "israel": {
+      "en": "Provides analytical insights for Israeli naval planners monitoring grey-zone threats and uncrewed/hybrid maritime survey incursions in Eastern Mediterranean economic waters.",
+      "he": "הניתוח מספק תובנות למתכנני חיל הים הישראלי הבוחנים איומי אזור אפור וחדירות של כלי שיט ומחקר היברידיים במים הכלכליים של מזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "CollinSLKoh via X",
+       "u": "https://x.com/CollinSLKoh/status/2129697903941947458"
+      }
+     ],
+     "geo": {
+      "lat": 12.0,
+      "lng": 114.0,
+      "label_en": "South China Sea",
+      "label_he": "ים סין הדרומי"
+     },
+     "systems": [
+      {
+       "name_en": "China Coast Guard & Maritime Survey Fleet",
+       "name_he": "צי משמר החופים וספינות המחקר של סין",
+       "manufacturer": "Chinese State Shipbuilders",
+       "country": "China",
+       "category_en": "Maritime Patrol & Hydrographic Survey Vessels",
+       "category_he": "כלי שיט לסיור ימי ומחקר הידרוגרפי",
+       "specs_en": "Heavy displacement cutters and hydrographic research platforms equipped with high-resolution sonar arrays.",
+       "specs_he": "ספינות סיור כבדות ופלטפורמות מחקר הידרוגרפיות המצוידות בסונארים מתקדמים למיפוי תת-ימי."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string '' and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items processed in slot 0000.",
+     "Strict deduplication rule enforced: updated D1 Gulf of Oman tanker incident with verified IMO and Houthi fuel connection; skipped previously covered items (Ukrainian F-16 missile interception, CNO Caudle hardware inspection)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים עובדו בחלון 0000.",
+     "חוק מניעת כפילויות יושם באופן קפדני: עודכן דיווח D1 על מיכלית המפרץ עם זיהוי IMO וזיקה לחימוש החות׳ים; סוננו ידיעות שכבר פורסמו במהדורות קודמות."
+    ]
+   },
+   "watch": {
+    "en": [
+     "CENTCOM maritime blockade enforcement against shadow tankers and Houthi energy supply chains.",
+     "U.S. Missile Defense Agency Next Generation Interceptor (NGI) subassembly ground tests.",
+     "Chinese maritime law enforcement and survey vessel activity in Western Pacific EEZs.",
+     "Middle East strategic sea lanes interdiction procedures for non-compliant merchant shipping."
+    ],
+    "he": [
+     "אכיפת המצור הימי של סנטקום נגד מיכליות צללים ושרשראות האספקה של החות׳ים.",
+     "ניסויי קרקע ברכיבי מיירט הדור הבא (NGI) של סוכנות ההגנה מפני טילים של ארה״ב.",
+     "פעילות ספינות משמר החופים והמחקר של סין באזורים כלכליים במערב האוקיינוס השקט.",
+     "נהלי סיכול ואכיפה נגד שיט מסחרי מסרב בנתיבי השיט האסטרטגיים במזרח התיכון."
+    ]
+   },
+   "edition_key": "2026-12-07-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-06-2300": {
    "date": "2026-12-06",
    "slot": "2300",
