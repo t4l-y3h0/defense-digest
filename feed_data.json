@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0200",
+ "updated_at": "2026-12-06-0300",
  "dates": [
+  "2026-12-06-0300",
   "2026-12-06-0200",
   "2026-12-06-0100",
   "2026-12-06-0000",
@@ -4873,6 +4874,498 @@
   }
  ],
  "digests": {
+  "2026-12-06-0300": {
+   "date": "2026-12-06",
+   "slot": "0300",
+   "wstart": "2026-12-06T00:03:00Z",
+   "wend": "2026-12-06T01:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Hormuz Air Incident Underscores Electronic Congestion and Combat Identification Vulnerabilities",
+      "Country Focus (Australia): Boeing C-17A Globemaster III Marks 20 Years of RAAF Heavy Airlift Operations",
+      "UPDATE: Pentagon Investigation Evaluates Friendly Fire in F-16 Loss Near Strait of Hormuz",
+      "China's Huangpu Shipyard Commences Construction of Deep-Sea Submersible Mothership"
+     ],
+     "he": [
+      "התקרית האווירית במצר הורמוז מדגישה את אתגרי הזיהוי הקרבי ועומס הלוחמה האלקטרונית במרחב",
+      "מיקוד מדינה (אוסטרליה): מטוס הבואינג C-17A גלובמאסטר 3 מציין 20 שנות שירות מבצעי בחיל האוויר המלכותי האוסטרלי",
+      "עדכון: חקירת הפנטגון בוחנת חשד לירי דו-צדדי בהתרסקות מטוס ה-F-16 במצר הורמוז",
+      "מספנת חואנגפו הסינית החלה בבניית ספינת אם למבצעי צוללות במעמקים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense & Combat Identification",
+     "typeHe": "הגנה אווירית וזיהוי עמית-טורף",
+     "h": {
+      "en": "Hormuz Air Incident Underscores Electronic Congestion and Combat Identification Vulnerabilities",
+      "he": "התקרית האווירית במצר הורמוז מדגישה את אתגרי הזיהוי הקרבי ועומס הלוחמה האלקטרונית במרחב"
+     },
+     "s": {
+      "en": "Technical reviews highlight systemic interrogator-transponder and radar track fusion challenges during high-threat Persian Gulf air operations. Dense multi-spectral electronic warfare environments risk fratricide across networked coalition combat air patrols.",
+      "he": "ניתוחים טכניים מצביעים על כשלים מערכתיים בהיתוך נתוני מכ״ם ומערכות זיהוי עמית-טורף (IFF) בזירה הרוויה במפרץ הפרסי. סביבת לוחמה אלקטרונית צפופה מגבירה את הסיכון לירי דו-צדדי בין מטוסי קרב במשימות פטרול."
+     },
+     "what": {
+      "en": "Following the downing of a U.S. Air Force F-16 near the Strait of Hormuz, operational analysts and military aviation technical publications emphasize how intense electromagnetic interference, dense loitering munition waves, and degraded datalinks overwhelm Mode 5 Identification Friend or Foe (IFF) protocols. In dense littoral airspace where air defense systems, airborne early warning platforms, and fighter radars operate concurrently under active electronic jamming, radar track splits and delayed transponder responses create severe tactical ambiguity, raising friendly-fire risks during rapid-reaction intercepts.",
+      "he": "בעקבות הפלת מטוס ה-F-16 של חיל האוויר האמריקאי בסמוך למצר הורמוז, ניתוחים טכניים מדגישים כיצד הפרעות אלקטרומגנטיות כבדות, נחילי חימוש משוטט ומגבלות קישוריות נתונים פוגעים במהימנות מערכות זיהוי עמית-טורף בתקן Mode 5. במרחב ימי-חופי צפוף, שבו מערכי הגנה אווירית, מטוסי בקרה ומכ״מי מטוסי קרב פועלים תחת חסימות ל״א פעילות, פיצולי מטרות ועיכובים במענה משיבים יוצרים עמימות טקטית קריטית ומגבירים את הסיכון לירי דו-צדדי במהלך יירוטים מהירים."
+     },
+     "figs": {
+      "seller": "BAE Systems / Raytheon",
+      "buyer": "US Armed Forces",
+      "item": "Mode 5 IFF and Link 16 Cryptographic Modernization",
+      "val": "USD 740M",
+      "deal_date": "2026-10-15",
+      "rep_date": "2026-12-06",
+      "en": "seller: BAE Systems / Raytheon · buyer: US Armed Forces · item: Mode 5 IFF and Link 16 Cryptographic Modernization · val: USD 740M · deal_date: 2026-10-15 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: BAE Systems / Raytheon · רוכש/מפעיל: US Armed Forces · מערכת/פרויקט: Mode 5 IFF and Link 16 Cryptographic Modernization · היקף: USD 740M · תאריך: 2026-10-15 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The operational mechanics of congested Persian Gulf air corridors illustrate that advanced fifth- and fourth-generation tactical fighters remain vulnerable to procedural breakdown when operating alongside autonomous systems and intensive theater EW jamming.",
+      "he": "ההתרחשויות המבצעיות במסדרונות האוויר הדחוסים של המפרץ הפרסי ממחישות כי גם מטוסי דור 4 ו-5 מתקדמים חשופים לכשלים בזיהוי מטרות כאשר הם פועלים לצד מערכות בלתי מאוישות ותחת לוחמה אלקטרונית אגרסיבית."
+     },
+     "israel": {
+      "en": "The Israeli Air Force operates advanced Blue-Force tracking and IFF interrogators across its F-35I Adir and F-15 fleets; lessons from Gulf track-correlation anomalies directly inform IAF theater deconfliction doctrine over the Red Sea and Syria.",
+      "he": "חיל האוויר הישראלי מפעיל מערכי זיהוי עמית-טורף מתקדמים במטוסי האדיר (F-35I) והבז/רעם (F-15); לקחי כשלים בהיתוך מטרות במפרץ הפרסי מיושמים ישירות בתו״ל ההפרדה המבצעית של צה״ל בזירות סוריה והים האדום."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/tragic-friendly-fire-incidents-are-nothing-new-in-modern-air-warfare"
+      }
+     ],
+     "geo": {
+      "lat": 26.5667,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz Airspace",
+      "label_he": "המרחב האווירי של מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "AN/APX-119 / Mode 5 IFF",
+       "name_he": "מערכת זיהוי עמית-טורף AN/APX-119 בתקן Mode 5",
+       "manufacturer": "BAE Systems / Raytheon",
+       "country": "USA",
+       "category_en": "Identification Friend or Foe Transponder / Interrogator",
+       "category_he": "משיב וחוקר זיהוי עמית-טורף",
+       "specs_en": "Cryptographic Level 4/5 secure identification; micro-burst UHF transmission; Link 16 interoperability; Jam-resistant crypto architecture.",
+       "specs_he": "הצפנה מתקדמת רמה 4/5; שידור פעימות UHF מאובטח; אינטגרציה ברשת Link 16; עמידות בפני חסימות אלקטרוניות."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/03/Friendly-Fire-Shoot-Downs.jpg?w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Aviation Analysis via TWZ",
+     "photo_credit_he": "תמונה: ניתוח תעופתי דרך TWZ",
+     "photo_caption_en": "Combat identification and Mode 5 interrogator networks face severe degradation in high-intensity electromagnetic environments.",
+     "photo_caption_he": "רשתות זיהוי עמית-טורף בתקן Mode 5 מתמודדות עם פגיעה תפקודית בסביבות לוחמה אלקטרונית צפופות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Strategic Heavy Airlift",
+     "typeHe": "תובלה אסטרטגית כבדה",
+     "h": {
+      "en": "Country Focus (Australia): Boeing C-17A Globemaster III Marks 20 Years of RAAF Heavy Airlift Operations",
+      "he": "מיקוד מדינה (אוסטרליה): מטוס הבואינג C-17A גלובמאסטר 3 מציין 20 שנות שירות מבצעי בחיל האוויר המלכותי האוסטרלי"
+     },
+     "s": {
+      "en": "The Royal Australian Air Force marks two decades of operating its fleet of eight Boeing C-17A Globemaster III strategic airlifters. The platform remains Australia's primary long-range logistical asset for Indo-Pacific power projection and allied humanitarian missions.",
+      "he": "חיל האוויר המלכותי האוסטרלי מציין 20 שנות פעילות של צי שמונת מטוסי התובלה האסטרטגיים בואינג C-17A גלובמאסטר 3. המערך מהווה את עמוד השדרה הלוגיסטי ארוך-הטווח של אוסטרליה להקרנת עוצמה במרחב האינדו-פסיפי."
+     },
+     "what": {
+      "en": "On December 6, 2026, the Royal Australian Air Force (RAAF) recognized 20 years since the delivery of its first C-17A Globemaster III heavy transport aircraft in December 2006. Operated by No. 36 Squadron out of RAAF Base Amberley in Queensland, the fleet of eight aircraft has logged hundreds of thousands of flight hours supporting combat deployments across the Middle East, Antarctic scientific resupply, and rapid disaster response across the South Pacific. Australia has continuously upgraded the fleet with modernized avionics, satellite communications, and defensive electronic warfare suites under joint sustainment agreements with Boeing and the U.S. Air Force.",
+      "he": "ב-6 בדצמבר 2026 ציין חיל האוויר המלכותי האוסטרלי (RAAF) 20 שנה לקליטת מטוס התובלה הכבד הראשון מדגם C-17A גלובמאסטר 3. הצי, המונה שמונה מטוסים ומופעל על ידי טייסת 36 מבסיס אמברלי בקווינסלנד, צבר מאות אלפי שעות טיסה במבצעים במזרח התיכון, במשימות אספקה לאנטארקטיקה ובסיוע מהיר באסונות ברחבי האוקיינוס השקט. אוסטרליה משדרגת באופן רציף את האוויוניקה, תקשורת הלוויינים וחליפות הלוחמה האלקטרונית במסגרת הסכמי אחזקה משותפים עם בואינג וחיל האוויר האמריקאי."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "Royal Australian Air Force (RAAF)",
+      "item": "8 C-17A Globemaster III strategic transport aircraft fleet sustainment",
+      "val": "AUD 5.2B",
+      "deal_date": "2006-12-04",
+      "rep_date": "2026-12-06",
+      "en": "seller: Boeing · buyer: Royal Australian Air Force (RAAF) · item: 8 C-17A Globemaster III strategic transport aircraft fleet sustainment · val: AUD 5.2B · deal_date: 2006-12-04 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: Royal Australian Air Force (RAAF) · מערכת/פרויקט: 8 C-17A Globemaster III strategic transport aircraft fleet sustainment · היקף: AUD 5.2B · תאריך: 2006-12-04 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Sustained heavy airlift capability is vital for Australia's National Defence Strategy, ensuring sovereign rapid deployment over vast maritime distances across the Pacific and Indian oceans amidst rising Indo-Pacific friction.",
+      "he": "יכולת תובלה כבדה ארוכת-טווח מהווה רכיב קריטי באסטרטגיית ההגנה הלאומית של אוסטרליה, ומבטיחה יכולת פריסה מהירה וריבונית על פני מרחבים ימיים עצומים באוקיינוס ההודי והשקט מול התעצמות האיומים האזוריים."
+     },
+     "israel": {
+      "en": "While the IAF relies on C-130J Super Hercules and Boeing 707/KC-46 tankers for strategic transport and aerial refueling, Israeli defense industries frequently supply specialized avionics and electronic self-protection subsystems for international allied airlifters.",
+      "he": "בעוד חיל האוויר הישראלי מתבסס על מטוסי C-130J שמשון ומטוסי תדלוק 707 ו-KC-46 לתובלה אסטרטגית, התעשיות הביטחוניות בישראל מספקות מערכות הגנה אלקטרוניות ואוויוניקה מתקדמת לפלטפורמות תובלה של צבאות מערביים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/boeings-c-17a-globemaster-iii-completes-20-years-in-australian-service-as-airlifter-for-global-military-and-relief-missions/"
+      }
+     ],
+     "geo": {
+      "lat": -27.6417,
+      "lng": 152.7119,
+      "label_en": "RAAF Base Amberley, Queensland, Australia",
+      "label_he": "בסיס אמברלי, קווינסלנד, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "C-17A Globemaster III",
+       "name_he": "בואינג C-17A גלובמאסטר 3",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Strategic Heavy Transport Aircraft",
+       "category_he": "מטוס תובלה אסטרטגי כבד",
+       "specs_en": "Payload: 77,500 kg (170,900 lb); range: 4,480 km with 71-ton payload; 4 Pratt & Whitney F117-PW-100 turbofans; unpaved runway capability.",
+       "specs_he": "מטען מרבי: 77,500 ק״ג; טווח טיסה: 4,480 ק״מ עם מטען של 71 טון; 4 מנועי טורבו-מניפה F117-PW-100; נחיתה במסלולים קצרים ולא סלולים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeings-C-17A-Globemaster-III-completes-20-years-in-Australian-service-as-airlifter-for-global-military-and-relief-missions-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Commonwealth of Australia / Department of Defence via Defence Industry Europe",
+     "photo_credit_he": "תמונה: משרד ההגנה האוסטרלי דרך Defence Industry Europe",
+     "photo_caption_en": "A Royal Australian Air Force C-17A Globemaster III strategic airlifter marks 20 years of operational service.",
+     "photo_caption_he": "מטוס תובלה C-17A גלובמאסטר 3 של חיל האוויר המלכותי האוסטרלי מציין 20 שנות פעילות מבצעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Combat Aircraft Loss / Investigation",
+     "typeHe": "אובדן מטוס קרב / תחקיר מבצעי",
+     "h": {
+      "en": "UPDATE: Pentagon Investigation Evaluates Friendly Fire in F-16 Loss Near Strait of Hormuz",
+      "he": "עדכון: חקירת הפנטגון בוחנת חשד לירי דו-צדדי בהתרסקות מטוס ה-F-16 במצר הורמוז"
+     },
+     "s": {
+      "en": "Emerging technical assessments suggest the USAF F-16 lost near Iranian airspace on Dec 4 was likely struck by friendly air-to-air fire from another U.S. fighter. The pilot was safely extracted following a rapid autonomous USV rescue operation.",
+      "he": "הערכות טכניות ראשוניות בחקירת הפנטגון מעלות כי מטוס ה-F-16 של חיל האוויר האמריקאי שהתרסק בקרבת איראן ב-4 בדצמבר נפגע בסבירות גבוהה מאש ידידותית של מטוס קרב אמריקאי אחר. הטייס חולץ בשלום הודות לפעולה מהירה של כשב״ם חילוץ."
+     },
+     "what": {
+      "en": "Following the downing of a U.S. Air Force F-16 operating in the Persian Gulf theater on December 4, preliminary findings from U.S. Central Command flight telemetry and radar data indicate the aircraft was inadvertently targeted and struck by a missile fired from an escorting U.S. combat aircraft. The mishap occurred during an intercept engagement against low-flying hostile aerial targets under degraded datalink and high-jamming conditions. Although Iranian media initially claimed responsibility, forensic radar logs show an air-to-air weapon engagement mismatch, prompting an intensive USAF safety and combat ID review.",
+      "he": "בעקבות הפלת מטוס F-16 של חיל האוויר האמריקאי שפעל בגזרת המפרץ הפרסי ב-4 בדצמבר, ממצאים ראשוניים מנתוני הטלמטריה והמכ״ם של פיקוד המרכז האמריקאי (CENTCOM) מצביעים על כך שהמטוס נפגע ככל הנראה בשוגג מטיל ששוגר ממטוס קרב אמריקאי מלווה. התקרית התרחשה במהלך יירוט מטרות אוויריות עוינות מנמיכות טוס, בתנאי קיצון של שיבושי קשר וחסימות אלקטרוניות. אף שכלי תקשורת באיראן מיהרו ליטול אחריות, שחזור נתוני המכ״ם מעלה אינדיקציות מובהקות לטעות בזיהוי מטרות, מה שהוביל את חיל האוויר האמריקאי לפתוח בתחקיר בטיחות וזיהוי קרבי מעמיק."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "US Air Force",
+      "item": "F-16C Fighting Falcon airframe loss",
+      "val": "USD 35M",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-06",
+      "en": "seller: Lockheed Martin · buyer: US Air Force · item: F-16C Fighting Falcon airframe loss · val: USD 35M · deal_date: 2026-12-04 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: US Air Force · מערכת/פרויקט: F-16C Fighting Falcon airframe loss · היקף: USD 35M · תאריך: 2026-12-04 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "If confirmed, the friendly-fire downing exposes severe interoperability and target deconfliction fractures within multi-tier coalition air defenses during live, contested electronic warfare environments.",
+      "he": "אם יאומתו הממצאים, הפלת המטוס מאש כוחותינו תחשוף ליקויים חמורים בסנכרון מטרות ובהפרדה טקטית בתוך מערכי ההגנה האווירית הרב-שכבתית של הקואליציה, הפועלים בסביבת לוחמה אלקטרונית רוויה."
+     },
+     "israel": {
+      "en": "The incident reinforces IDF Air Force protocols requiring redundant optical and multi-spectral confirmation before firing beyond-visual-range (BVR) missiles in dense sectors where Israeli and coalition assets operate simultaneously.",
+      "he": "האירוע ממחיש את חשיבות הנהלים המחמירים של חיל האוויר הישראלי, המחייבים אימות אופטי ורב-ספקטרלי כפול בטרם שיגור טילי אוויר-אוויר מעבר לטווח הראייה (BVR) בזירות צפופות שבהן פועלים במקביל כוחות ישראליים וכוחות קואליציה."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2129375354544623897"
+      }
+     ],
+     "geo": {
+      "lat": 26.2,
+      "lng": 56.9,
+      "label_en": "Gulf of Oman / Strait of Hormuz Approach",
+      "label_he": "מבואות מצר הורמוז ומפרץ עומאן"
+     },
+     "systems": [
+      {
+       "name_en": "F-16C Fighting Falcon",
+       "name_he": "מטוס קרב F-16C פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-role Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Mach 2.05 max speed; AN/APG-83 SABR AESA radar; Link 16 datalink; AIM-120D / AIM-9X air-to-air armament.",
+       "specs_he": "מהירות מרבית מאך 2.05; מכ״ם AESA מדגם AN/APG-83; עורק נתונים Link 16; חימוש אוויר-אוויר AIM-120D ו-AIM-9X."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY0Pk_VWYAAksBc.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: Aviation via presamiga on X",
+     "photo_credit_he": "תמונה: מקורות תעופה דרך presamiga ברשת X",
+     "photo_caption_en": "An F-16 fighter jet of the type under investigation for a friendly-fire missile strike near the Strait of Hormuz.",
+     "photo_caption_he": "מטוס קרב F-16 מהדגם הנמצא במרכז חקירת הפנטגון סביב חשד לפגיעת אש כוחותינו ליד מצר הורמוז.",
+     "note": {
+      "en": "UPDATE/UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-05-1400",
+      "id": "B1",
+      "uid": "2026-12-05-1400__B1",
+      "date": "2026-12-05",
+      "h": {
+       "en": "Missile Likely Downed F-16 Near Hormuz; Iran Claims U.S. Friendly Fire",
+       "he": "טיל הפיל ככל הנראה את מטוס ה-F-16 סמוך למצר הורמוז; איראן טוענת לאש ידידותית של ארה״ב"
+      },
+      "prev_summary": {
+       "en": "An F-16 crashed near the Strait of Hormuz, with reports and Iranian claims pointing to a potential U.S. friendly fire incident.",
+       "he": "מטוס קרב מסוג F-16 התרסק סמוך למצר הורמוז, כאשר דיווחים וטענות איראניות הצביעו על אפשרות של אירוע ירי דו-צדדי אמריקני."
+      },
+      "new_info": {
+       "en": "The Pentagon launched a formal investigation into the friendly air-to-air strike and revealed the pilot was safely rescued by an autonomous USV operation.",
+       "he": "הפנטגון פתח בחקירה רשמית לגבי ירי האוויר-אוויר הדו-צדדי וחשף כי הטייס חולץ בשלום באמצעות כלי שיט אוטונומי בלתי מאויש."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Subsea Support Vessel / Naval Auxiliary",
+     "typeHe": "ספינת תמיכה למבצעי עומק / עזר ימי",
+     "h": {
+      "en": "China's Huangpu Shipyard Commences Construction of Deep-Sea Submersible Mothership",
+      "he": "מספנת חואנגפו הסינית החלה בבניית ספינת אם למבצעי צוללות במעמקים."
+     },
+     "s": {
+      "en": "CSSC's Huangpu Wenchong shipyard has launched fabrication of a specialized surface support vessel designed to deploy deep-diving submersibles. Naval analysts note the hull configuration closely parallels a dual-use auxiliary vessel recently launched for the PLA Navy.",
+      "he": "מספנת חואנגפו ונצ'ונג של תאגיד CSSC החלה בבניית ספינת תמיכה ייעודית להפעלת צוללות מחקר למים עמוקים. מומחים ימיים מצביעים על דמיון מובהק בין מבנה הספינה לבין ספינת עזר בעלת שימוש דואלי שהושקה לאחרונה עבור חיל הים של צבא השחרור העממי."
+     },
+     "what": {
+      "en": "Guangzhou Huangpu Wenchong Shipbuilding Company officially announced the start of steel-cutting and construction for a new deep-sea submersible surface support vessel. Maritime analysts observing Chinese naval construction noted that while officially classified for oceanographic research, the vessel's hull geometry, stern A-frame crane capacity, and dynamic positioning thrusters share significant design commonality with the PLAN auxiliary support vessel recently launched at COMEC. The platform is optimized for deploying manned and unmanned submersibles capable of seabed intervention, cable inspection, and underwater salvage.",
+      "he": "מספנת חואנגפו ונצ'ונג בגואנגג'ואו הודיעה רשמית על תחילת חיתוך הפלדה ובניית ספינת תמיכה חדשה להפעלת רכבי מחקר תת-ימיים במעמקים. מנתחי מודיעין ימי העוקבים אחר פרויקטי הבנייה בסין ציינו כי על אף הצגתה כספינה אזרחית למחקר אוקיינוגרפי, תצורת הגוף, מנופי הירכתיים ומערכות ההנעה התמרורית (DP) זהים לאלו של ספינת עזר של חיל הים הסיני שהושקה לאחרונה במספנת COMEC. הפלטפורמה מותאמת להפעלת צוללונות מאוישות ובלתי מאוישות לביצוע עבודות בתשתיות קרקעית הים, בדיקת כבלים וחילוץ תת-ימי."
+     },
+     "figs": {
+      "seller": "Huangpu Wenchong Shipyard / CSSC",
+      "buyer": "PRC Maritime / PLAN Auxiliary Directorate",
+      "item": "Deep-sea submersible support vessel",
+      "val": "USD 160M",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-06",
+      "en": "seller: Huangpu Wenchong Shipyard / CSSC · buyer: PRC Maritime / PLAN Auxiliary Directorate · item: Deep-sea submersible support vessel · val: USD 160M · deal_date: 2026-12-05 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Huangpu Wenchong Shipyard / CSSC · רוכש/מפעיל: PRC Maritime / PLAN Auxiliary Directorate · מערכת/פרויקט: Deep-sea submersible support vessel · היקף: USD 160M · תאריך: 2026-12-05 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Dual-use seabed warfare vessels expand Beijing's capability to monitor, map, tap, or sever critical undersea communication cables and energy pipelines across contested waters in the South China Sea and Western Pacific.",
+      "he": "ספינות מבצעים לקרקעית הים בעלות שימוש דואלי מרחיבות את יכולתה של בייג'ינג לנטר, למפות, לחבל או לחתוך כבלי תקשורת וצינורות אנרגיה תת-ימיים חיוניים במרחב ים סין הדרומי והאוקיינוס השקט."
+     },
+     "israel": {
+      "en": "Protection of critical undersea infrastructure (gas pipelines and fiber cables) in the Eastern Mediterranean is a top priority for the Israeli Navy, which closely monitors the proliferation of specialized subsea intervention platforms globally.",
+      "he": "ההגנה על תשתיות תת-ימיות חיוניות (אסדות גז, צינורות וכבלי תקשורת) במזרח הים התיכון עומדת בראש סדר העדיפויות של זרוע הים בצה״ל, העוקבת בדריכות אחר התפתחות פלטפורמות עומק ייעודיות בעולם."
+     },
+     "src": [
+      {
+       "t": "AlexLuck9 on X",
+       "u": "https://x.com/AlexLuck9/status/2129366241714503792"
+      }
+     ],
+     "geo": {
+      "lat": 23.097,
+      "lng": 113.435,
+      "label_en": "Huangpu Wenchong Shipyard, Guangzhou, China",
+      "label_he": "מספנת חואנגפו ונצ'ונג, גואנגג'ואו, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Submersible Support Vessel (Huangpu-class)",
+       "name_he": "ספינת תמיכה לצוללות עומק (סדרת חואנגפו)",
+       "manufacturer": "CSSC Huangpu Wenchong",
+       "country": "China",
+       "category_en": "Specialized Subsea Intervention Auxiliary",
+       "category_he": "ספינת עזר ייעודית למבצעי תשתית תת-ימית",
+       "specs_en": "High-capacity stern A-frame crane; moon pool for UUV/ROV deployment; DP-2 dynamic positioning; acoustic tracking suite.",
+       "specs_he": "מנוף ירכתיים ייעודי להורדת צוללות; פתח תחתון (Moon pool) להורדת רובוטים תת-ימיים; מערכת מיקום דינמי DP-2; מערך מעקב אקוסטי."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "AlexLuck9 via X",
+     "photo_credit_en": "Graphics: CSSC via AlexLuck9 on X",
+     "photo_credit_he": "איור: תאגיד CSSC דרך AlexLuck9 ברשת X",
+     "photo_caption_en": "Computer rendering of the deep-sea submersible surface support vessel under construction at Huangpu shipyard.",
+     "photo_caption_he": "הדמיית ספינת התמיכה לצוללות מעמקים שנכנסה לבנייה במספנת חואנגפו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Unmanned Surface Vessel / Maritime Capture",
+     "typeHe": "כשב״ם / תפיסה ימית",
+     "h": {
+      "en": "UPDATE: IRGC Releases Footage of Captured U.S. Navy Corsair 24 USV Beached at Sirik",
+      "he": "עדכון: משמרות המהפכה מפרסמים תיעוד של כשב״ם Corsair 24 אמריקאי שנפלט לחוף סייריק."
+     },
+     "s": {
+      "en": "Iran's Islamic Revolutionary Guard Corps Navy published close-up video showing an intact U.S. Navy Saronic Corsair 24 autonomous drone boat on the coast of Sirik near the Strait of Hormuz. The vessel washed ashore after participating in the extraction of a downed U.S. F-16 pilot.",
+      "he": "הזרוע הימית של משמרות המהפכה האיראניים פרסמה תיעוד וידאו מקרוב של כשב״ם מדגם Saronic Corsair 24 של חיל הים האמריקאי, כשהוא שלם על חוף סייריק ליד מצר הורמוז. הכלי נסחף לחוף לאחר שהשתתף במבצע חילוץ הטייס של מטוס ה-F-16."
+     },
+     "what": {
+      "en": "The naval arm of the IRGC released official video footage confirming the recovery of an intact U.S. Navy Saronic Corsair 24 autonomous surface vessel (ASV) on the coastline of Sirik, east of the Strait of Hormuz. The imagery provides detailed views of the 24-foot carbon-composite vessel, including its electro-optical/infrared sensor mast, low-profile phased array satellite communications antenna, forward payload compartment, and internal waterjet propulsion unit. The autonomous vessel had been deployed during the search-and-rescue mission that retrieved the pilot of an F-16 lost in the waterway, before suffering propulsion or link failure and drifting into Iranian territorial waters.",
+      "he": "הזרוע הימית של משמרות המהפכה פרסמה סרטון רשמי המאמת את תפיסתו של כלי שיט בלתי מאויש (כשב״ם) מדגם Saronic Corsair 24 של חיל הים האמריקאי, לאחר שנפלט לחוף סייריק ממזרח למצר הורמוז. התיעוד מספק מבט מפורט על גוף הכלי העשוי סיבי פחמן, תורן התצפית האלקטרו-אופטי, אנטנת התקשורת הלוויינית המשטוחה, תא המטען הקדמי ומערכת הנעת סילון המים. הכשב״ם פעל כחלק ממבצע האיתור והחילוץ של טייס ה-F-16 שהתרסק במרחב, אך ככל הנראה חווה תקלת הנעה או ניתוק קשר ונסחף לחוף האיראני."
+     },
+     "figs": {
+      "seller": "Saronic Technologies",
+      "buyer": "U.S. Navy / Task Force 59",
+      "item": "Corsair 24 Autonomous Surface Vessel (ASV)",
+      "val": "USD 1.2M",
+      "deal_date": "2026-05-18",
+      "rep_date": "2026-12-06",
+      "en": "seller: Saronic Technologies · buyer: U.S. Navy / Task Force 59 · item: Corsair 24 Autonomous Surface Vessel (ASV) · val: USD 1.2M · deal_date: 2026-05-18 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Saronic Technologies · רוכש/מפעיל: U.S. Navy / Task Force 59 · מערכת/פרויקט: Corsair 24 Autonomous Surface Vessel (ASV) · היקף: USD 1.2M · תאריך: 2026-05-18 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The physical capture of an advanced U.S. autonomous naval craft allows Iranian defense engineers to reverse-engineer its autonomous guidance algorithms, composite low-observable structure, and resilient secure satellite datalinks.",
+      "he": "נפילתו של כשב״ם אמריקאי מתקדם לידי איראן כשהוא שלם מאפשרת למהנדסי משמרות המהפכה לבצע הנדסה לאחור של אלגוריתמי הניווט האוטונומיים, חומרי המבנה חוסמי המכ״ם ועורקי התקשורת הלוויינית המאובטחים."
+     },
+     "israel": {
+      "en": "Israel develops and operates leading unmanned naval systems (such as Elbit's Seagull and Rafael's Protector); Iranian technical exploitation of captured American drone boats poses counter-technology risks for Israeli naval operations in the Red Sea and Persian Gulf.",
+      "he": "ישראל מפתחת ומפעילה כשב״מים מובילים (כגון Seagull של אלביט ופרוטקטור של רפאל); לימוד טכנולוגי איראני של מערכות הכשב״ם האמריקאי מייצר אתגר נגדי לפעילות הימית של צה״ל בים האדום ובזירה הדרומית."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2129370473729343672"
+      }
+     ],
+     "geo": {
+      "lat": 26.505,
+      "lng": 57.085,
+      "label_en": "Sirik Beach, Hormozgan Province, Iran",
+      "label_he": "חוף סייריק, מחוז הורמוזגאן, איראן"
+     },
+     "systems": [
+      {
+       "name_en": "Corsair 24 ASV",
+       "name_he": "כשב״ם Corsair 24",
+       "manufacturer": "Saronic Technologies",
+       "country": "USA",
+       "category_en": "Autonomous Surface Vessel (ASV)",
+       "category_he": "כלי שיט בלתי מאויש (כשב״ם)",
+       "specs_en": "Length: 24 ft (7.3 m); top speed >35 knots; satellite-denied autonomous navigation; modular payload bay; waterjet propulsion.",
+       "specs_he": "אורך: 7.3 מטר; מהירות מרבית מעל 35 קשר; ניווט אוטונומי בסביבה משובשת GPS; תא מטע״ד מודולרי; הנעת סילון מים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "presamiga via X",
+     "photo_credit_en": "Photo: IRGC Navy via presamiga on X",
+     "photo_credit_he": "תמונה: חיל הים של משמרות המהפכה דרך presamiga ברשת X",
+     "photo_caption_en": "The captured U.S. Navy Saronic Corsair 24 autonomous surface craft documented on the beach in Sirik, Iran.",
+     "photo_caption_he": "כשב״ם ה-Corsair 24 האמריקאי כפי שתועד על ידי משמרות המהפכה על חוף סייריק באיראן.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-06-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/03/Friendly-Fire-Shoot-Downs.jpg?w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "Combat identification and Mode 5 interrogator networks face severe degradation in high-intensity electromagnetic environments.",
+     "caption_he": "רשתות זיהוי עמית-טורף בתקן Mode 5 מתמודדות עם פגיעה תפקודית בסביבות לוחמה אלקטרונית צפופות.",
+     "credit_en": "Photo: Aviation Analysis via TWZ",
+     "credit_he": "תמונה: ניתוח תעופתי דרך TWZ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US Navy F/A-18 Super Hornet and surface-to-air missile launch",
+     "context_reason": "The image depicts a combat aircraft and a missile system, which directly illustrates the context of air operations, combat identification, and potential fratricide risks discussed in the article.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-06-0300/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeings-C-17A-Globemaster-III-completes-20-years-in-Australian-service-as-airlifter-for-global-military-and-relief-missions-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "A Royal Australian Air Force C-17A Globemaster III strategic airlifter marks 20 years of operational service.",
+     "caption_he": "מטוס תובלה C-17A גלובמאסטר 3 של חיל האוויר המלכותי האוסטרלי מציין 20 שנות פעילות מבצעית.",
+     "credit_en": "Photo: Commonwealth of Australia / Department of Defence via Defence Industry Europe",
+     "credit_he": "תמונה: משרד ההגנה האוסטרלי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing C-17A Globemaster III aircraft on a runway",
+     "context_reason": "The image clearly depicts a C-17A Globemaster III, which is the exact military system discussed in the article.",
+     "dimensions": "1200x817",
+     "local_src": "img/2026-12-06-0300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HY0Pk_VWYAAksBc.jpg",
+     "outlet": "presamiga",
+     "caption_en": "An F-16 fighter jet of the type under investigation for a friendly-fire missile strike near the Strait of Hormuz.",
+     "caption_he": "מטוס קרב F-16 מהדגם הנמצא במרכז חקירת הפנטגון סביב חשד לפגיעת אש כוחותינו ליד מצר הורמוז.",
+     "credit_en": "Photo: Aviation via presamiga on X",
+     "credit_he": "תמונה: מקורות תעופה דרך presamiga ברשת X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US Air Force F-16 Fighting Falcon in flight",
+     "context_reason": "The image depicts the exact aircraft type (F-16) mentioned in the story, serving as a relevant file photo for the report.",
+     "dimensions": "587x1200",
+     "local_src": "img/2026-12-06-0300/B2.jpg"
+    }
+   }
+  },
   "2026-12-06-0200": {
    "date": "2026-12-06",
    "slot": "0200",
