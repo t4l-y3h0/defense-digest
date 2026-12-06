@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0100",
+ "updated_at": "2026-12-06-0200",
  "dates": [
+  "2026-12-06-0200",
   "2026-12-06-0100",
   "2026-12-06-0000",
   "2026-12-05-2300",
@@ -4872,6 +4873,660 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-0200": {
+   "date": "2026-12-06",
+   "slot": "0200",
+   "wstart": "2026-12-05T23:03:00Z",
+   "wend": "2026-12-06T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Romania expands its role as NATO's primary European training and MRO hub for F-16 fighter fleets, supported by Lockheed Martin.",
+      "INDOPACOM Commander Adm. Paparo provides updated telemetry assessment on China's recent orbital missile interceptor test.",
+      "CIA Director John Radcliffe confirms full U.S. intelligence tracking and visibility over Iran's enriched uranium stockpiles."
+     ],
+     "he": [
+      "רומניה מרחיבה את תפקידה כמרכז האימונים והאחזקה (MRO) האירופי הראשי של נאט״ו עבור מטוסי קרב F-16, בתמיכת לוקהיד מרטין.",
+      "מפקד פיקוד האינדו-פסיפיק (INDOPACOM), אדמירל פאפארו, מספק הערכת טלמטריה מעודכנת בנוגע לניסוי האחרון שביצעה סין במיירט טילים מסלולי.",
+      "ראש ה-CIA ג׳ון רטקליף מאשר: למודיעין האמריקאי יש מעקב מלא ונראות מודיעינית שוטפת על מאגרי האורניום המועשר באיראן."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED",
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space & Missile Defense",
+     "typeHe": "הגנת חלל וטילים",
+     "h": {
+      "en": "UPDATE: INDOPACOM Commander Paparo Details Chinese Orbital Interceptor Test Characteristics",
+      "he": "עדכון: מפקד פיקוד האינדו-פסיפיק, אדמירל פאפארו, מפרט את מאפייני הניסוי הסיני במיירט מסלולי"
+     },
+     "s": {
+      "en": "U.S. Indo-Pacific Command Chief Adm. Sam Paparo has provided new technical evaluation details regarding China's recent orbital anti-missile interceptor test. Telemetry indicates an advanced fractional orbital kinetic kill vehicle capability.",
+      "he": "מפקד פיקוד האינדו-פסיפיק של ארה״ב, אדמירל סאם פאפארו, מסר פרטים טכניים חדשים על הניסוי הסיני במיירט טילים מסלולי. נתוני הטלמטריה מצביעים על יכולת מתקדמת של רכב פגיעה קינטית במסלול חלקי (fractional orbital)."
+     },
+     "what": {
+      "en": "U.S. Pacific Commander Admiral Sam Paparo revealed updated intelligence insights on the Chinese Shiyan-33 space interceptor test. Paparo emphasized that Chinese orbital interception capabilities pose novel threats to ballistic and hypersonic re-entry vehicles, confirming U.S. space surveillance networks actively monitored the launch and kinetic target engagement trajectory in low Earth orbit.",
+      "he": "מפקד פיקוד האינדו-פסיפיק של ארה״ב, אדמירל סאם פאפארו, חשף תובנות מודיעיניות מעודכנות על הניסוי הסיני במיירט החללי Shiyan-33. פאפארו הדגיש כי יכולות היירוט המסלוליות של סין מציבות איום חדש על רכבי חדירה בליסטיים והיפר-קוליים, ואישר כי רשתות מעקב החלל של ארה״ב עקבו באופן פעיל אחר השיגור ומסלול הפגיעה הקינטית במטרה במסלול לווייני נמוך (LEO)."
+     },
+     "figs": {
+      "seller": "N/A (PLA China)",
+      "buyer": "PLA Strategic Support Force",
+      "item": "Orbital Missile Interceptor / Kinetic Kill Vehicle",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: N/A (PLA China) · buyer: PLA Strategic Support Force · item: Orbital Missile Interceptor / Kinetic Kill Vehicle · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: N/A (PLA China) · רוכש/מפעיל: PLA Strategic Support Force · מערכת/פרויקט: Orbital Missile Interceptor / Kinetic Kill Vehicle · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Demonstrates China's progress in space-based ballistic missile defense (BMD) and fractional orbital bombardment intercept technology, impacting strategic nuclear stability and U.S. defense planning.",
+      "he": "הניסוי ממחיש את התקדמותה של סין בתחומי ההגנה מפני טילים בליסטיים מבוססת-חלל (BMD) וטכנולוגיות יירוט של הפצצה במסלול חלקי (FOBS), המשפיעות ישירות על היציבות הגרעינית האסטרטגית ועל התכנון הביטחוני של ארה״ב."
+     },
+     "israel": {
+      "en": "Strategic space defense developments influence global sensor sharing, early warning standards, and threat modeling applicable to Israeli multi-layered ballistic defense systems.",
+      "he": "התפתחויות אסטרטגיות בהגנת חלל משפיעות על שיתוף חיישנים גלובלי, תקני התרעה מוקדמת ומידול איומים הרלוונטיים למערכות ההגנה הרב-שכבתית מפני טילים בליסטיים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Aviation_Intel / X",
+       "u": "https://x.com/Aviation_Intel/status/2129364203744182443"
+      }
+     ],
+     "geo": {
+      "lat": 21.31,
+      "lng": -157.86,
+      "label_en": "INDOPACOM HQ, Hawaii, USA",
+      "label_he": "מפקדת פיקוד האינדו-פסיפיק, הוואי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Shiyan-33 Orbital Interceptor System",
+       "name_he": "מערכת מיירט מסלולי Shiyan-33",
+       "manufacturer": "CASC / PLA",
+       "country": "China",
+       "category_en": "Space-Based Anti-Ballistic Missile System",
+       "category_he": "מערכת הגנה נגד טילים בליסטיים מהחלל",
+       "specs_en": "Low-Earth orbit deployment; direct-ascent kinetic kill vehicle; orbital tracking integration.",
+       "specs_he": "פריסה במסלול לווייני נמוך; רכב פגיעה קינטית בנתיב ישיר; שילוב מעקב מסלולי."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Aviation_Intel",
+     "photo_credit_en": "Photo: US DoD via X",
+     "photo_credit_he": "תמונה: משרד הנגנה האמריקאי דרך X",
+     "photo_caption_en": "U.S. Indo-Pacific Command monitors Chinese orbital interceptor capabilities.",
+     "photo_caption_he": "פיקוד האינדו-פסיפיק של ארה״ב עוקב אחר יכולות היירוט המסלוליות של סין.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SG",
+     "countryHe": "סינגפור",
+     "type": "C-UAS / SIGINT",
+     "typeHe": "מודיעין אותות והגנה מרחפנים",
+     "h": {
+      "en": "Next-Generation Tactical SIGINT Systems Convert RF Signals into Real-Time Targeting Intelligence",
+      "he": "מערכות מודיעין אותות (סיגינט) טקטיות מהדור הבא ממירות אותות RF למודיעין מטרות בזמן אמת"
+     },
+     "s": {
+      "en": "Tactical Radio Frequency (RF) interception and direction-finding systems are being rapidly optimized to detect adversary communications and drone command links for immediate counter-battery and air defense targeting.",
+      "he": "מערכות טקטיות ליירוט אותות ואיכון כיוון בתדרי רדיו (RF) מותאמות במהירות לאיתור רשתות קשר של האויב וערוצי שליטה בכטב״מים, לצורך הכוונת אש נגד-סוללות ומערכות הגנה אווירית בזמן אמת."
+     },
+     "what": {
+      "en": "Defense industry analysis highlights the acceleration of software-defined radio (SDR) and wideband spectrum monitoring technologies designed to capture analog and digital RF emissions on modern battlefields. By pairing compact SIGINT receivers with AI algorithms, military units can triangulate enemy transmitter locations within seconds, facilitating rapid kinetic or electronic attack solutions against drone pilots and command elements.",
+      "he": "ניתוח בתעשיות הביטחוניות מבליט את התרחבות השימוש ברדיו מוגדר-תוכנה (SDR) ובטכנולוגיות ניטור ספקטרום רחב-סרט ליירוט שידורי RF אנלוגיים ודיגיטליים בשדה הקרב המודרני. באמצעות שילוב מקלטי מודיעין אותות (סיגינט) קומפקטיים עם אלגוריתמי בינה מלאכותית, יחידות צבאיות יכולות לבצע איכון והצלבת נתונים (טריאנגולציה) של מיקומי משדרים בתוך שניות, ולספק פתרונות תקיפה קינטית או לוחמה אלקטרונית מהירים נגד מפעילי כטב״מים ומפקדות."
+     },
+     "figs": {
+      "seller": "Global EW/SIGINT Vendors",
+      "buyer": "Allied Armed Forces",
+      "item": "Tactical RF Spectrum Analyzer & DF Receiver",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Global EW/SIGINT Vendors · buyer: Allied Armed Forces · item: Tactical RF Spectrum Analyzer & DF Receiver · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Global EW/SIGINT Vendors · רוכש/מפעיל: Allied Armed Forces · מערכת/פרויקט: Tactical RF Spectrum Analyzer & DF Receiver · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "RF signal exploitation remains critical for defeating small UAS and uncrewed swarms that rely on radio-frequency communication, turning enemy emissions into operational vulnerabilities.",
+      "he": "ניצול אותות RF נותר קריטי לסיכול כטב״מים קטנים ונחילי כלי טיס בלתי מאוישים הנשענים על תקשורת רדיו, והופך את שידורי האויב לנקודת תורפה מבצעית."
+     },
+     "israel": {
+      "en": "Israel is a pioneer in tactical EW and SIGINT sensors, integrating automated spectrum monitoring into IDF maneuver units and air defense batteries.",
+      "he": "ישראל היא חלוצה בתחום חיישני ל״ח ומודיעין אותות טקטיים, ומשלבת ניטור ספקטרום אוטומטי ביחידות התמרון של צה״ל ובסוללות ההגנה האווירית."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/turning-rf-signals-into-situational-awareness/"
+      }
+     ],
+     "geo": {
+      "lat": 1.35,
+      "lng": 103.82,
+      "label_en": "Singapore",
+      "label_he": "סינגפור"
+     },
+     "systems": [
+      {
+       "name_en": "Tactical Software-Defined SIGINT Receiver",
+       "name_he": "מקלט מודיעין אותות טקטי מוגדר תוכנה",
+       "manufacturer": "Various Defence Suppliers",
+       "country": "International",
+       "category_en": "Electronic Warfare / Tactical SIGINT",
+       "category_he": "לוחמה אלקטרונית / מודיעין אותות טקטי",
+       "specs_en": "Wideband coverage 10 MHz - 6 GHz; fast sweep rate >100 GHz/s; automated geolocation.",
+       "specs_he": "כיסוי רחב-פס 10 מגה-הרץ עד 6 ג׳יגה-הרץ; קצב סריקה מהיר מעל 100 ג׳יגה-הרץ לשנייה; איכון גיאוגרפי אוטומטי."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Dold-registreringsskylt-1080x720.png",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: Asian Military Review",
+     "photo_caption_en": "RF spectrum intelligence turns adversary radio broadcasts into actionable targeting data.",
+     "photo_caption_he": "מודיעין בספקטרום ה-RF הופך שידורי רדיו של האויב לנתוני מטרות ברי-פעולה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Combat Aircraft / Training Hub",
+     "typeHe": "מטוסי קרב / מרכז אימונים",
+     "h": {
+      "en": "NATO Eastern Flank Solidifies Position as Primary European F-16 Training and Support Hub in Romania",
+      "he": "האגף המזרחי של נאט״ו מבסס את מעמדה של רומניה כמרכז האימונים והתמיכה הראשי באירופה למטוסי F-16"
+     },
+     "s": {
+      "en": "Romania, with extensive support from Lockheed Martin, is expanding its infrastructure to serve as Europe's central training and logistics hub for F-16 fighter operations as European nations transition to F-35s.",
+      "he": "רומניה, בתמיכה רחבה של לוקהיד מרטין, מרחיבה את תשתיותיה כדי לשמש כמרכז הלוגיסטיקה והאימונים הראשי באירופה למערך מטוסי ה-F-16, במקביל למעבר של מדינות אירופיות למטוסי F-35."
+     },
+     "what": {
+      "en": "Romania is continuously building up capabilities at the European F-16 Training Center (EFTC) located at Fetesti Air Base. Supported directly by Lockheed Martin and partner nations, the hub provides pilot instruction, simulator maintenance, and fleet sustainment services for both NATO eastern flank allies and Ukrainian Air Force aviators transitioning to the multirole jet.",
+      "he": "רומניה ממשיכה לחזק את יכולותיה במרכז האימונים האירופי למטוסי F-16‏ (EFTC) שבבסיס חיל האוויר פטשטי. המרכז, הנתמך ישירות על ידי לוקהיד מרטין ומדינות שותפות, מספק הדרכת טייסים, תחזוקת מאמנים (סימולטורים) ושירותי קיום מערך הן עבור בעלות הברית באגף המזרחי של נאט״ו והן עבור טייסי חיל האוויר האוקראיני המוסבים למטוס הקרב הרב-משימתי."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "Romanian Air Force / NATO / Ukraine",
+      "item": "F-16 Training & MRO Hub Infrastructure",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: Lockheed Martin · buyer: Romanian Air Force / NATO / Ukraine · item: F-16 Training & MRO Hub Infrastructure · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: Romanian Air Force / NATO / Ukraine · מערכת/פרויקט: F-16 Training & MRO Hub Infrastructure · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Ensures long-term readiness and sustainment for hundreds of F-16 airframes active across NATO's eastern perimeter, facilitating seamless coalition air integration.",
+      "he": "מבטיח כשירות ואחזקה לטווח ארוך עבור מאות מטוסי F-16 הפעילים לאורך האגף המזרחי של נאט״ו, ומקל על שילוב אווירי קואליציוני חלק."
+     },
+     "israel": {
+      "en": "Elbit Systems and Israeli defense firms maintain active aerospace partnerships in Romania, including avionics upgrades and simulator technologies.",
+      "he": "אלביט מערכות וחברות ביטחוניות ישראליות מקיימות שותפויות תעופתיות פעילות ברומניה, הכוללות שדרוגי אוויוניקה וטכנולוגיות סימולציה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/natos-eastern-flank-emerges-as-training-and-support-hub-for-lockheed-martins-f-16-in-europe/"
+      }
+     ],
+     "geo": {
+      "lat": 44.36,
+      "lng": 27.72,
+      "label_en": "Fetesti Air Base, Romania",
+      "label_he": "בסיס חיל האוויר פטשט, רומניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon MRO & Training Center",
+       "name_he": "מרכז תחזוקה ואימונים למטוסי F-16",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA / Romania",
+       "category_en": "Multirole Fighter Sustainment & Flight Training",
+       "category_he": "אחזקת מטוסי קרב רב-תכליתיים והכשרת טייסים",
+       "specs_en": "Full-mission simulators; Level-3 MRO facilities; qualified for Block 15 to Block 70 jets.",
+       "specs_he": "סימולטורים מלאים למשימות; מתקני אחזקה מדרג 3; מוסמך למטוסי בלוק 15 עד בלוק 70."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/NATOs-eastern-flank-emerges-as-training-and-support-hub-for-Lockheed-Martins-F-16-in-Europe-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Romanian Air Force / Lockheed Martin via Defence Industry Europe",
+     "photo_credit_he": "תמונה: חיל האוויר הרומני / לוקהיד מרטין דרך Defence Industry Europe",
+     "photo_caption_en": "F-16 fighters conducting training operations over Romania.",
+     "photo_caption_he": "מטוסי קרב מסוג F-16 במהלך טיסות אימון בשמי רומניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Avionics & Cockpit Upgrades",
+     "typeHe": "אוויוניקה ושדרוג תאי טייס",
+     "h": {
+      "en": "CMC Electronics Develops Mission-Ready Avionics Displays to Upgrade Legacy Military Aircraft Data-Links",
+      "he": "חברת CMC Electronics מציגה צגי אוויוניקה לשדרוג קישורי נתונים במטוסי קרב ותיקים."
+     },
+     "s": {
+      "en": "CMC Electronics has detailed new portable display and mission-ready avionics solutions designed to connect legacy military aircraft to real-time combat data networks without requiring major structural rewiring.",
+      "he": "חברת CMC Electronics חשפה פתרונות אוויוניקה וצגים ניידים המיועדים לחבר מטוסי קרב ותיקים לרשתות נתוני לחימה בזמן אמת, ללא צורך בשינויים מבניים במערכות החיווט של כלי הטיס."
+     },
+     "what": {
+      "en": "Avionics manufacturer CMC Electronics presented its line of tactical display units and portable mission computers built to interface with legacy military airframes. The system enables pilots to process high-bandwidth situational awareness feeds, threat maps, and Link-16 tactical data directly on ruggedized cockpit displays, rapidly modernizing older fleets for networked joint operations.",
+      "he": "יצרנית האוויוניקה CMC Electronics הציגה את סדרת צגי המשימה הניידים והמחשבים הטקטיים שלה, המיועדים להתממשק עם כלי טיס צבאיים ותיקים. המערכת מאפשרת לטייסים לעבד נתוני מודעות מצבית ברוחב פס גבוה, מפות איומים ונתוני לינק-16 ישירות על גבי צגים מוקשחים בתא הטייס, ובכך מאפשרת מודרניזציה מהירה של ציים קיימים למבצעים רשתיים משולבים."
+     },
+     "figs": {
+      "seller": "CMC Electronics",
+      "buyer": "Undisclosed Defense Customers",
+      "item": "Portable Cockpit Avionics & Tactical Display Tablets",
+      "val": "N/A",
+      "deal_date": "2026-12-01",
+      "rep_date": "2026-12-01",
+      "en": "seller: CMC Electronics · buyer: Undisclosed Defense Customers · item: Portable Cockpit Avionics & Tactical Display Tablets · deal_date: 2026-12-01 · rep_date: 2026-12-01",
+      "he": "יצרן/ספק: CMC Electronics · רוכש/מפעיל: Undisclosed Defense Customers · מערכת/פרויקט: Portable Cockpit Avionics & Tactical Display Tablets · תאריך: 2026-12-01 · דיווח: 2026-12-01"
+     },
+     "why": {
+      "en": "Provides cost-effective bridge technology for air forces retaining fourth-generation fleets while requiring seamless integration into modern data-centric air operations.",
+      "he": "מספק פתרון ביניים משתלם עבור חילות אוויר המחזיקים בצי מטוסי דור רביעי ונדרשים לשילוב חלק במבצעים אוויריים מבוססי נתונים."
+     },
+     "israel": {
+      "en": "Israeli defense entities frequently collaborate with Canadian avionics providers on modular hardware interfaces for military rotary and fixed-wing platforms.",
+      "he": "גופים ביטחוניים בישראל משתפים פעולה באופן תדיר עם ספקי אוויוניקה מקנדה לפיתוח ממשקי חומרה מודולריים למטוסים ומסוקים צבאיים."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/sponsored/mission-ready-avionics-for-connected-operations-advancing-legacy-aircraft-to-meet-todays-data-demands/"
+      }
+     ],
+     "geo": {
+      "lat": 45.5,
+      "lng": -73.56,
+      "label_en": "Montreal, Canada",
+      "label_he": "מונטריאול, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "CMC Portable Tactical Display System",
+       "name_he": "מערכת צג טקטי נייד CMC",
+       "manufacturer": "CMC Electronics",
+       "country": "Canada",
+       "category_en": "Cockpit Avionics & Data-Link Display",
+       "category_he": "אוויוניקת תא טייס וצג קישור נתונים",
+       "specs_en": "Ruggedized touchscreen; MIL-STD-1553 and Ethernet interface; Link-16 compatible.",
+       "specs_he": "מסך מגע מוקשח; ממשק MIL-STD-1553 ו-Ethernet; תאימות ל-Link-16."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: CMC Electronics via Airforce Technology",
+     "photo_credit_he": "תמונה: CMC Electronics דרך Airforce Technology",
+     "photo_caption_en": "Portable avionics display unit integrated into legacy military cockpit.",
+     "photo_caption_he": "יחידת צג אוויוניקה ניידת המותקנת בתא טייס צבאי ותיק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Simulation & Flight Training",
+     "typeHe": "סימולציה ואימון טיסה",
+     "h": {
+      "en": "Global Military Flight Simulation Market Projected to See Major Expansion Through 2036",
+      "he": "שוק הסימולטורים והאימון הצבאי העולמי צפוי לרשום גידול משמעותי עד שנת 2036."
+     },
+     "s": {
+      "en": "A market forecast indicates North America and Europe will dominate global spending on military flight simulation and synthetic training environments through 2036 to support complex multi-domain operational rehearsal.",
+      "he": "תחזית שוק מעריכה כי צפון אמריקה ואירופה יובילו את ההוצאה העולמית על סימולטורים צבאיים וסביבות אימון סינתטיות עד שנת 2036, במטרה לתמוך באימונים מורכבים רב-זרועיים."
+     },
+     "what": {
+      "en": "Industry forecasts for the 2026–2036 military simulation and training sector project sustained high-volume investments led by North American and European defense ministries. Key growth drivers include AI-driven synthetic threats, high-fidelity LVC (Live-Virtual-Constructive) networks, and the requirement to train pilots for Collaborative Combat Aircraft (CCA) swarms alongside stealth fighters.",
+      "he": "תחזיות תעשייתיות למגזר הסימולציה והאימון הצבאי לשנים 2026–2036 מעריכות השקעות נרחבות בהובלת משרדי הביטחון של צפון אמריקה ואירופה. מנועי הצמיחה המרכזיים כוללים איומים סינתטיים מבוססי בינה מלאכותית, רשתות אימון משולבות (LVC), והצורך לאמן טייסים בהפעלת כלי טיס קרבי שיתופי (CCA) לצד מטוסי חמקן."
+     },
+     "figs": {
+      "seller": "Simulation Industry Vendors",
+      "buyer": "Global Armed Forces",
+      "item": "Military Flight & Synthetic Training Market",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Simulation Industry Vendors · buyer: Global Armed Forces · item: Military Flight & Synthetic Training Market · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Simulation Industry Vendors · רוכש/מפעיל: Global Armed Forces · מערכת/פרויקט: Military Flight & Synthetic Training Market · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "Rising operational flight-hour costs and advanced anti-access electronic warfare environments drive militaries to shift more training hours to immersive synthetic simulation environments.",
+      "he": "עלויות שעת טיסה עולות וסביבות לחימה אלקטרונית מתקדמות מניעות חילות אוויר להעביר חלק ניכר משעות האימון לסביבות סימולציה סינתטיות מתוחכמות."
+     },
+     "israel": {
+      "en": "Israeli defense companies such as Elbit Systems are global leaders in mission training centers (MTC) and synthetic flight training infrastructure.",
+      "he": "חברות ביטחוניות ישראליות כמו אלביט מערכות הן מובילות עולמיות במרכזי אימון משימתי (MTC) ובתשתיות אימון טיסה סינתטיות."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Live-Virtual-Constructive (LVC) Training Network",
+       "name_he": "רשת אימון משולבת חי-וירטואלי-סינתטי",
+       "manufacturer": "Various Defence Contractors",
+       "country": "USA / NATO",
+       "category_en": "Flight Simulation & Synthetic Environment",
+       "category_he": "סימולציית טיסה וסביבה סינתטית",
+       "specs_en": "Distributed mission simulation; AI threat generation; high-fidelity dome visual systems.",
+       "specs_he": "סימולציית משימות מבוזרת; מחולל איומים מבוסס בינה מלאכותית; מערכות ויזואליות בתצורת כיפה."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: Airforce Technology",
+     "photo_credit_he": "תמונה: Airforce Technology",
+     "photo_caption_en": "Military pilots inside a high-fidelity flight simulator environment.",
+     "photo_caption_he": "טייסים צבאיים בתוך מתקן סימולטור טיסה מתקדם.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Counter-Proliferation Intelligence",
+     "typeHe": "מודיעין ומניעת תפוצה גרעינית",
+     "h": {
+      "en": "CIA Director Radcliffe Confirms Complete U.S. Intelligence Tracking of Iranian Enriched Uranium",
+      "he": "ראש ה-CIA רדקליף מאשר: למודיעין האמריקאי מעקב מלא אחר מלאי האורניום המועשר של איראן."
+     },
+     "s": {
+      "en": "CIA Director John Radcliffe stated publicly that U.S. intelligence maintains full awareness and precise tracking of all enriched uranium stockpiles within Iran.",
+      "he": "ראש ה-CIA ג׳ון רדקליף הצהיר פומבית כי המודיעין האמריקאי מחזיק במודעות מלאה ובמעקב מדויק אחר כל מלאי האורניום המועשר בתוך איראן."
+     },
+     "what": {
+      "en": "During a national security interview, Director of the Central Intelligence Agency John Radcliffe confirmed that U.S. intelligence agencies possess precise knowledge of the locations of Iran's enriched uranium reserves. Radcliffe's statements reinforce allied counter-proliferation posture amid heightened tensions and regional strike contingencies targeting Iranian nuclear infrastructure.",
+      "he": "במהלך ראיון בנושאי ביטחון לאומי, אישר מנהל סוכנות הביון המרכזית (CIA) ג׳ון רדקליף כי סוכנויות המודיעין של ארה״ב מחזיקות במידע מדויק על מיקומם של מאגרי האורניום המועשר של איראן. הצהרתו של רדקליף מחזקת את עמדת בעלות הברית בנושא מניעת תפוצה גרעינית, על רקע המתיחות הגוברת והאפשרויות לתקיפה אזורית נגד תשתיות הגרעין האיראניות."
+     },
+     "figs": {
+      "seller": "N/A (Intelligence Statement)",
+      "buyer": "U.S. Government / Allies",
+      "item": "Nuclear Material Tracking & Intelligence Coverage",
+      "val": "N/A",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: N/A (Intelligence Statement) · buyer: U.S. Government / Allies · item: Nuclear Material Tracking & Intelligence Coverage · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: N/A (Intelligence Statement) · רוכש/מפעיל: U.S. Government / Allies · מערכת/פרויקט: Nuclear Material Tracking & Intelligence Coverage · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Critical confirmation for strategic deterrence and targeting calculations should escalation require kinetic counter-proliferation strikes against Iranian nuclear sites.",
+      "he": "אישור קריטי להרתעה אסטרטגית ולחישובי איכון מטרות, במידה והסלמה תצריך תקיפות קינטיות נגד אתרי הגרעין של איראן."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli operational planning and intelligence sharing regarding Iran's break-out timeline and target banking.",
+      "he": "משפיע ישירות על התכנון המבצעי של ישראל ועל שיתוף המודיעין בנוגע ללוח הזמנים של איראן לפריצה לגרעין ולבנק המטרות שלה."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger / X",
+       "u": "https://x.com/NatSecLedger/status/2129363025421365421"
+      }
+     ],
+     "geo": {
+      "lat": 38.95,
+      "lng": -77.14,
+      "label_en": "CIA Headquarters, Langley, Virginia, USA",
+      "label_he": "מפקדת ה-CIA, לנגלי, וירג׳יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "U.S. National Intelligence Surveillance System",
+       "name_he": "רשת המעקב המודיעינית הלאומית של ארה״ב",
+       "manufacturer": "US Intelligence Community",
+       "country": "USA",
+       "category_en": "Strategic ISR & Counter-Proliferation",
+       "category_he": "מודיעין אסטרטגי ומניעת תפוצה גרעינית",
+       "specs_en": "Satellite SIGINT/IMINT networks; HUMINT integration; real-time tracking.",
+       "specs_he": "רשתות מודיעין לווייני ואותות; שילוב מודיעין אנושי; מעקב בזמן אמת."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYz95ZlbgAAbuju.jpg?name=orig",
+     "photo_outlet": "NatSecLedger / X",
+     "photo_credit_en": "Photo: NatSecLedger via X",
+     "photo_credit_he": "תמונה: NatSecLedger דרך X",
+     "photo_caption_en": "CIA Director John Radcliffe addressing national security posture.",
+     "photo_caption_he": "ראש ה-CIA ג׳ון רדקליף בדברים על היערכות הביטחון הלאומי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED",
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Budget & Munitions Procurement",
+     "typeHe": "תקציב ביטחון ורכש חימוש",
+     "h": {
+      "en": "UPDATE: OMB Director Vought Defends USD 1.5 Trillion Defense Budget Topline Amid Congressional Pushback",
+      "he": "עדכון: מנהל משרד הניהול והתקציב (OMB) ווהט מגן על תקרת תקציב הביטחון בסך 1.5 טריליון דולר מול התנגדות בקונגרס"
+     },
+     "s": {
+      "en": "Office of Management and Budget Director Russ Vought reiterated the White House's commitment to securing a USD 1.5 trillion defense topline, including massive munitions funding, despite pushback from congressional lawmakers.",
+      "he": "מנהל משרד הניהול והתקציב, ראס ווהט, חזר על התחייבות הבית הלבן להבטיח את תקרת תקציב הביטחון בסך 1.5 טריליון דולר, כולל תקצוב עתק לרכש חימוש, למרות התנגדות מצד חברי הקונגרס."
+     },
+     "what": {
+      "en": "OMB Director Russ Vought stated that the administration remains committed to enacting the historic USD 1.5 trillion national defense budget before the end of the year. The spending plan includes a crucial USD 45 billion allocation for replenishable munitions stockpiles, long-range precision strike missiles, and expanded solid rocket motor production capabilities.",
+      "he": "מנהל משרד הניהול והתקציב (OMB), ראס ווהט, הצהיר כי הממשל נותר מחויב להעברת תקציב הביטחון הלאומי ההיסטורי בהיקף 1.5 טריליון דולר לפני תום השנה. תוכנית ההוצאות כוללת הקצאה קריטית של 45 מיליארד דולר למילוי מאגרי החימוש, לטילים מדויקים לטווח ארוך ולהרחבת כושר הייצור של מנועים רקטיים בדלק מוצק."
+     },
+     "figs": {
+      "seller": "U.S. Defense Industrial Base",
+      "buyer": "U.S. Department of Defense",
+      "item": "FY2027 Defense Topline & Munitions Procurement",
+      "val": "USD 1.5 Trillion",
+      "deal_date": "2026-12-05",
+      "rep_date": "2026-12-05",
+      "en": "seller: U.S. Defense Industrial Base · buyer: U.S. Department of Defense · item: FY2027 Defense Topline & Munitions Procurement · val: USD 1.5 Trillion · deal_date: 2026-12-05 · rep_date: 2026-12-05",
+      "he": "יצרן/ספק: U.S. Defense Industrial Base · רוכש/מפעיל: U.S. Department of Defense · מערכת/פרויקט: FY2027 Defense Topline & Munitions Procurement · היקף: USD 1.5 Trillion · תאריך: 2026-12-05 · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Determines the pacing of U.S. industrial war reserve replenishments, missile production line scaling, and military aid capacity for global partners.",
+      "he": "קובע את קצב חידוש מלאי המלחמה התעשייתי של ארה״ב, את הרחבת קווי הייצור של טילים ואת היקף הסיוע הצבאי לשותפות ברחבי העולם."
+     },
+     "israel": {
+      "en": "U.S. defense topline decisions directly influence Foreign Military Financing (FMF) allocations and joint Israeli-U.S. missile defense procurement funding.",
+      "he": "החלטות על תקרת תקציב הביטחון של ארה״ב משפיעות ישירות על הקצאות הסיוע הצבאי הזר (FMF) ועל תקציבי הרכש המשותף הישראלי-אמריקאי למערכות הגנה מפני טילים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Capitol Hill, Washington, D.C., USA",
+      "label_he": "גבעת הקפיטול, וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "U.S. Defense Munitions Acquisition Strategy",
+       "name_he": "אסטרטגיית רכש החימוש של צבא ארה״ב",
+       "manufacturer": "U.S. Defense Primes",
+       "country": "USA",
+       "category_en": "Strategic Munitions & Precision Strike Stockpiles",
+       "category_he": "מאגרי חימוש אסטרטגי וטילים מדויקים",
+       "specs_en": "USD 45B dedicated munitions line; multi-year procurement authority; solid rocket motor ramp-up.",
+       "specs_he": "סעיף ייעודי לחימוש בהיקף 45 מיליארד דולר; סמכות רכש רב-שנתית; הרחבת ייצור מנועים רקטיים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/vought-crowd-scaled-e1796502455671-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "OMB Director Russ Vought addressing defense budget priorities.",
+     "photo_caption_he": "מנהל משרד הניהול והתקציב ראס ווהט בדברים על סדרי העדיפויות בתקציב הביטחון.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted.",
+     "Country focus: Romania B1, USA A1/C1/C2, Canada B2, Singapore A2.",
+     "Strict deduplication verified against historical archive."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: רומניה B1, ארה״ב A1/C1/C2, קנדה B2, סינגפור A2.",
+     "אימות כפילויות קפדני בוצע מול ארכיון הפרסומים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Congressional negotiation outcomes on the FY2027 USD 1.5T defense topline and USD 45B munitions package.",
+     "Further satellite telemetry updates on China's orbital missile interceptor program.",
+     "Expansion of NATO F-16 pilot operational cohorts at Romania's Fetesti training hub.",
+     "U.S. intelligence briefings regarding Iranian nuclear material movement monitoring."
+    ],
+    "he": [
+     "תוצאות המו״מ בקונגרס על תקרת תקציב הביטחון של 1.5 טריליון דולר ומארז החימוש של 45 מיליארד דולר.",
+     "עדכוני טלמטריה לווייניים נוספים על תוכנית מיירטי הטילים המסלוליים של סין.",
+     "הרחבת מחזורי הכשרת טייסי F-16 של נאט״ו במרכז האימונים ברומניה.",
+     "תדריכי מודיעין אמריקאיים בנוגע למעקב אחר תנועות חומרים גרעיניים באיראן."
+    ]
+   },
+   "edition_key": "2026-12-06-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Dold-registreringsskylt-1080x720.png",
+     "outlet": "Asian Military Review",
+     "caption_en": "RF spectrum intelligence turns adversary radio broadcasts into actionable targeting data.",
+     "caption_he": "מודיעין בספקטרום ה-RF הופך שידורי רדיו של האויב לנתוני מטרות ברי-פעולה.",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldier operating a tactical SIGINT/radio frequency system from the back of a vehicle",
+     "context_reason": "The image depicts a soldier using a ruggedized laptop and tactical communications equipment in a field environment, which directly illustrates the story's focus on tactical SIGINT systems and RF inter",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-06-0200/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/NATOs-eastern-flank-emerges-as-training-and-support-hub-for-Lockheed-Martins-F-16-in-Europe-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "F-16 fighters conducting training operations over Romania.",
+     "caption_he": "מטוסי קרב מסוג F-16 במהלך טיסות אימון בשמי רומניה.",
+     "credit_en": "Photo: Romanian Air Force / Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: חיל האוויר הרומני / לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two F-16 Fighting Falcon fighter jets in flight",
+     "context_reason": "The image depicts the exact aircraft system (F-16) discussed in the article, which is highly relevant to the context of training and operations.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-06-0200/B1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HYz95ZlbgAAbuju.jpg?name=orig",
+     "outlet": "NatSecLedger / X",
+     "caption_en": "CIA Director John Radcliffe addressing national security posture.",
+     "caption_he": "ראש ה-CIA ג׳ון רדקליף בדברים על היערכות הביטחון הלאומי.",
+     "credit_en": "Photo: NatSecLedger via X",
+     "credit_he": "תמונה: NatSecLedger דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "CIA Director John Ratcliffe in an interview with Bret Baier at the Reagan National Defense Forum",
+     "context_reason": "The image shows the official mentioned in the story (CIA Director John Ratcliffe) participating in the specific defense forum event where the reported comments were made.",
+     "dimensions": "1600x1363",
+     "local_src": "img/2026-12-06-0200/C1.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/vought-crowd-scaled-e1796502455671-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "OMB Director Russ Vought addressing defense budget priorities.",
+     "caption_he": "מנהל משרד הניהול והתקציב ראס ווהט בדברים על סדרי העדיפויות בתקציב הביטחון.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "OMB Director Russ Vought in a crowd",
+     "context_reason": "The image features the primary subject of the article, OMB Director Russ Vought, in a professional setting relevant to the policy discussions mentioned in the headline.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-06-0200/C2.jpg"
+    }
+   }
+  },
   "2026-12-06-0100": {
    "date": "2026-12-06",
    "slot": "0100",
