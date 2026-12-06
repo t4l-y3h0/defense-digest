@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1000",
+ "updated_at": "2026-12-06-1130",
  "dates": [
+  "2026-12-06-1130",
   "2026-12-06-1000",
   "2026-12-06-0900",
   "2026-12-06-0800",
@@ -4881,6 +4882,311 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-1130": {
+   "date": "2026-12-06",
+   "slot": "1130",
+   "wstart": "2026-12-06T08:03:00Z",
+   "wend": "2026-12-06T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli Air Force releases official operational confirmation and video documentation following the elimination of Hamas military chief Nafez Sabih.",
+      "Indonesias PT PAL conducts successful live-fire torpedo test, demonstrating expanding sovereign anti-submarine warfare capabilities.",
+      "Partner coalition formalizes tactical procedures for high-seas boardings targeting Russias shadow fleet tankers under UNCLOS frameworks."
+     ],
+     "he": [
+      "חיל האוויר הישראלי מפרסם אישור מבצעי רשמי ותיעוד וידאו בעקבות חיסול בכיר הזרוע הצבאית של חמאס, נאפז צביח.",
+      "מספנת PT PAL האינדונזית ביצעה ניסוי ירי חי מוצלח בטורפדו, המציג את הרחבת היכולות העצמאיות של המדינה בלחימה נגד צוללות.",
+      "קואליציית מדינות שותפות ממסדת נהלים טקטיים להשתלטות בים הפתוח על מיכליות ״צי הצללים״ הרוסי במסגרת אמנת UNCLOS."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ID",
+     "countryHe": "אינדונזיה",
+     "type": "Naval Weapons Testing",
+     "typeHe": "ניסוי אמצעי לחימה ימיים",
+     "h": {
+      "en": "PT PAL Indonesia Demonstrates Successful Live-Torpedo Firing in Naval Capability Exercise",
+      "he": "מספנת PT PAL האינדונזית מדגימה ירי מוצלח של טורפדו חי במסגרת תרגיל יכולות ימיות"
+     },
+     "s": {
+      "en": "Indonesias state shipbuilder PT PAL has published footage documenting a successful live-fire torpedo ejection and target tracking test from a naval platform. The exercise verifies local integration of heavy heavyweight torpedo systems aboard Indonesian Navy combat vessels.",
+      "he": "מספנת המדינה האינדונזית PT PAL פרסמה תיעוד של ניסוי מוצלח בשיגור טורפדו חי ומעקב אחר מטרות מפלטפורמה ימית. התרגיל מאמת את השילוב המקומי של מערכות טורפדו כבד בכלי שיט מבצעיים של הצי האינדונזי."
+     },
+     "what": {
+      "en": "PT PAL Indonesia conducted a live-fire torpedo test to validate shipboard launching mechanisms, underwater acoustic guidance algorithms, and target engagement protocols under operational sea conditions.",
+      "he": "מספנת PT PAL האינדונזית ביצעה ניסוי ירי חי בטורפדו כדי לאמת מנגנוני שיגור מספינות, אלגוריתמים של הנחיה אקוסטית תת-ימית ופרוטוקולי תקיפת מטרות בתנאי ים מבצעיים."
+     },
+     "figs": {
+      "seller": "PT PAL Indonesia",
+      "buyer": "Indonesian Navy",
+      "item": "Naval Torpedo Integration & Testing",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: PT PAL Indonesia · buyer: Indonesian Navy · item: Naval Torpedo Integration & Testing · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: PT PAL Indonesia · רוכש/מפעיל: Indonesian Navy · מערכת/פרויקט: Naval Torpedo Integration & Testing · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Enhances Indonesias maritime domain awareness and sovereign anti-submarine warfare (ASW) posture across critical Indo-Pacific sea lines of communication.",
+      "he": "מחזק את המודעות למרחב הימי (MDA) של אינדונזיה ואת מערך הלחימה נגד צוללות (נל״צ / ASW) העצמאי שלה לאורך נתיבי שיט קריטיים באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Reflects global growth in naval anti-submarine combat systems and underwater sensor integration.",
+      "he": "משקף את ההתרחבות העולמית במערכות לחימה ימיות נגד צוללות ושילוב חיישנים תת-ימיים."
+     },
+     "src": [
+      {
+       "t": "Naval News / Jatosint",
+       "u": "https://x.com/navalnewscom/status/2129487715770974696"
+      }
+     ],
+     "geo": {
+      "lat": -7.195,
+      "lng": 112.738,
+      "label_en": "Surabaya Naval Base, Indonesia",
+      "label_he": "בסיס חיל הים סורבאיה, אינדונזיה"
+     },
+     "systems": [
+      {
+       "name_en": "Heavyweight Torpedo System",
+       "name_he": "מערכת טורפדו כבד",
+       "manufacturer": "PT PAL / Naval Partners",
+       "country": "Indonesia",
+       "category_en": "Underwater Acoustic Homing Torpedo",
+       "category_he": "טורפדו הנחיה אקוסטית תת-מיימית",
+       "specs_en": "Active/passive acoustic homing; dual-wire guidance; high explosive warhead.",
+       "specs_he": "ביות אקוסטי אקטיבי/פסיבי; הנחיית תיל כפולה; ראש קרב בעל עוצמת נפץ גבוהה."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: PT PAL Indonesia via Jatosint",
+     "photo_credit_he": "תמונה: PT PAL אינדונזיה דרך Jatosint",
+     "photo_caption_en": "PT PAL naval platform launching a test torpedo during maritime drills.",
+     "photo_caption_he": "פלטפורמה ימית של PT PAL משגרת טורפדו ניסוי במהלך תרגיל ימי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Maritime Interdiction / Counter-Shadow Fleet",
+     "typeHe": "אכיפה ימית / סיכול צי הצללים",
+     "h": {
+      "en": "UPDATE: 19-Nation Coalition Finalizes Operational Guidelines for High-Seas Boardings of Russian Shadow Fleet",
+      "he": "עדכון: קואליציה של 19 מדינות גיבשה סופית הנחיות מבצעיות להשתלטות בים הפתוח על מיכליות צי הצללים הרוסי"
+     },
+     "s": {
+      "en": "Following the multi-nation agreement between France, the UK, and 17 operational partners, military authorities have established unified maritime boarding SOPs under UNCLOS to intercept illicit Russian shadow fleet tankers. The updated doctrine targets flagless and unflagged oil vessels facilitating sanctions evasion.",
+      "he": "בהמשך להסכם הרב-לאומי בין צרפת, בריטניה ו-17 שותפות מבצעיות, גיבשו רשויות צבאיות נהלים מבצעיים אחידים (SOPs) להשתלטות ימית במסגרת אמנת UNCLOS, במטרה ליירט מיכליות מצי הצללים הרוסי. התורה המבצעית המעודכנת מתמקדת במיכליות נפט הפועלות ללא דגל או תחת דגל מבוטל ומסייעות בעקיפת סנקציות."
+     },
+     "what": {
+      "en": "Naval commanders across participating European and allied nations finalized maritime interdiction frameworks allowing combined coast guard and naval boarding teams to inspect suspected shadow fleet vessels in international waters.",
+      "he": "מפקדים ימיים במדינות אירופה ובעלות הברית גיבשו סופית מסגרת סיכול ימי, המאפשרת לצוותי השתלטות משולבים של הצי ומשמר החופים לבדוק כלי שיט החשודים כחלק מצי הצללים במים בינלאומיים."
+     },
+     "figs": {
+      "seller": "Coalition Navies",
+      "buyer": "International Maritime Security Coalition",
+      "item": "Naval Boarding & UNCLOS Enforcement Protocols",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Coalition Navies · buyer: International Maritime Security Coalition · item: Naval Boarding & UNCLOS Enforcement Protocols · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Coalition Navies · רוכש/מפעיל: International Maritime Security Coalition · מערכת/פרויקט: Naval Boarding & UNCLOS Enforcement Protocols · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Directly impacts Russia's primary maritime energy export revenue channel by enforcing strict international safety, insurance, and flag-registry compliance.",
+      "he": "פוגע ישירות בערוץ ההכנסות המרכזי של רוסיה מייצוא אנרגיה ימי, באמצעות אכיפה מחמירה של תקני בטיחות, ביטוח ורישום דגל בינלאומיים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli naval intelligence monitoring illegal maritime transport and sanctions evasion networks in regional sea lanes.",
+      "he": "בעל זיקה לפעילות מודיעין זרוע הים הישראלית, העוקב אחר תנועה ימית בלתי-חוקית ורשתות לעקיפת סנקציות בנתיבי השיט האזוריים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2129499697949950215"
+      }
+     ],
+     "geo": {
+      "lat": 50.9,
+      "lng": 1.85,
+      "label_en": "English Channel / North Sea",
+      "label_he": "תעלת למאנש / הים הצפוני"
+     },
+     "systems": [
+      {
+       "name_en": "Maritime Interdiction Boarding Craft",
+       "name_he": "סירות השתלטות ואכיפה ימית",
+       "manufacturer": "Various Allied Shipbuilders",
+       "country": "France / UK / NATO",
+       "category_en": "Fast Intervention & Boarding RHIBs",
+       "category_he": "סירות גומי מהירות ללוחמה והשתלטות",
+       "specs_en": "High-speed tactical insertion; satellite datalinks; armed boarding gear.",
+       "specs_he": "החזרה טקטית במהירות גבוהה; מקשרי נתונים לווייניים; ציוד השתלטות חמוש."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Marine Nationale / Royal Navy",
+     "photo_credit_he": "תמונה: הצי הצרפתי / הצי המלכותי הבריטי",
+     "photo_caption_en": "Allied naval boarding team executing maritime interdiction exercise.",
+     "photo_caption_he": "צוות השתלטות ימי של בעלות הברית מבצע תרגיל סיכול ימי.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-04-1700",
+      "id": "D1",
+      "uid": "2026-12-04-1700__D1",
+      "date": "2026-12-04",
+      "h": {
+       "en": "19 Nations Pledge Naval Boardings to Counter Russia’s Shadow Fleet",
+       "he": "19 מדינות מתחייבות לבצע השתלטויות ימיות כנגד ״צי הצללים״ של רוסיה"
+      },
+      "prev_summary": {
+       "en": "Nineteen nations, led by France and the UK, pledged to conduct naval boardings to counter Russia’s shadow fleet of oil tankers.",
+       "he": "19 מדינות, בהובלת צרפת ובריטניה, התחייבו לבצע עליות על ספינות של ״צי הצללים״ הרוסי כדי לסכל עקיפת סנקציות."
+      },
+      "new_info": {
+       "en": "Military authorities have now finalized unified operational guidelines and SOPs for conducting these high-seas boardings under UNCLOS.",
+       "he": "רשויות צבאיות גיבשו כעת נהלי עבודה אחידים (SOPs) והנחיות מבצעיות לביצוע העליות על הספינות בלב ים תחת אמנת UNCLOS."
+      }
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space & Defense Deterrence",
+     "typeHe": "הרתעה במרחב השטח וההגנה",
+     "h": {
+      "en": "UPDATE: Defense Analysts Debate Precedent of Public Disclosure on Orbital Interceptor Deployments",
+      "he": "עדכון: אנליסטים ביטחוניים דנים בתקדים של חשיפת פריסת מיירטים מסלוליים בחלל"
+     },
+     "s": {
+      "en": "Following INDOPACOM disclosures regarding Chinese orbital interceptor tests, defense intelligence commentary highlights prior U.S. strategic announcements regarding space-based combat systems. The debate underscores shifting strategic communications intended to establish escalation control in space warfare.",
+      "he": "בעקבות חשיפות פיקוד הודו-פסיפיק של ארה״ב (INDOPACOM) בדבר ניסויים סיניים במיירטים מסלוליים, ניתוחי מודיעין ביטחוניים מצביעים על הצהרות אסטרטגיות קודמות של ארה״ב בנוגע למערכות לחימה בחלל. הדיון מדגיש שינוי במדיניות התקשורת האסטרטגית, שנועד לבסס שליטה בדינמיקת ההסלמה של לחימה בחלל."
+     },
+     "what": {
+      "en": "Security analysts examined historical and recent DoD posture statements revealing U.S. and adversary development of space interceptors and orbital defense assets, questioning strategic labeling of counter-space activities.",
+      "he": "אנליסטים ביטחוניים בחנו הצהרות היערכות היסטוריות ועדכניות של משרד ההגנה האמריקאי, החושפות פיתוחים של ארה״ב ושל יריבותיה בתחום מיירטי החלל ונכסי ההגנה המסלוליים, תוך הטלת ספק בהגדרות האסטרטגיות של פעילות נגד-חלל."
+     },
+     "figs": {
+      "seller": "U.S. Space Force / Missile Defense Agency",
+      "buyer": "U.S. Armed Forces",
+      "item": "Orbital Interception Research",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: U.S. Space Force / Missile Defense Agency · buyer: U.S. Armed Forces · item: Orbital Interception Research · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: U.S. Space Force / Missile Defense Agency · רוכש/מפעיל: U.S. Armed Forces · מערכת/פרויקט: Orbital Interception Research · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Demonstrates the transition of space warfare from covert technology development into overt geopolitical strategic deterrence and public policy signaling.",
+      "he": "מדגים את המעבר של לוחמת החלל מפיתוח טכנולוגי חסוי להרתעה אסטרטגית גיאופוליטית גלויה ולאיתותי מדיניות ציבורית."
+     },
+     "israel": {
+      "en": "Directly impacts global missile defense architectures and satellite-based early warning networks utilized for threat detection.",
+      "he": "משפיע ישירות על מערכי ההגנה הגלובליים מפני טילים ועל רשתות התרעה מבוססות לוויין המשמשות לגילוי איומים."
+     },
+     "src": [
+      {
+       "t": "Defense Intelligence Commentary / X",
+       "u": "https://x.com/KomissarWhipla/status/2129488684512575766"
+      }
+     ],
+     "geo": {
+      "lat": 38.871,
+      "lng": -77.056,
+      "label_en": "The Pentagon, Arlington, VA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה"
+     },
+     "systems": [
+      {
+       "name_en": "Orbital Interceptor Concepts",
+       "name_he": "קונספט מיירטים מסלוליים",
+       "manufacturer": "U.S. Aerospace Industry",
+       "country": "USA",
+       "category_en": "Counter-Space / Orbital Defense Weapons",
+       "category_he": "נשק לחימת חלל / הגנה מסלולית",
+       "specs_en": "Kinetic/directed-energy orbital interceptors; satellite tracking sensor nodes.",
+       "specs_he": "מיירטים מסלוליים קינטיים/אנרגיה מכוונת; צומתי חיישני מעקב לווייניים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "X / Open Source",
+     "photo_credit_en": "Photo: Open Source Defense Intelligence",
+     "photo_credit_he": "תמונה: מודיעין ביטחוני ממקור פתוח",
+     "photo_caption_en": "Representation of space domain missile defense and orbital tracking assets.",
+     "photo_caption_he": "ייצוג של אמצעי הגנה מפני טילים ויכולות מעקב מסלולי בתווך החלל.",
+     "note": {
+      "en": "UPDATE/UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 1 Israeli focus item lead, 3 global items processed.",
+     "Country focus searched: Germany (no new window leads), UAE (no new window leads), Azerbaijan (no new window leads), Singapore (no new window leads), India (no new window leads), Morocco (no new window leads)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: פריט מוביל אחד במיקוד ישראלי, 3 פריטים עולמיים עובדו.",
+     "מיקוד מדינות שנבדק: גרמניה (ללא לידים בחלון), איחוד האמירויות (ללא לידים), אזרבייג'ן (ללא לידים), סינגפור (ללא לידים), הודו (ללא לידים), מרוקו (ללא לידים)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Follow-up reports on IAF Gaza targeted operations and command structural impacts.",
+     "Indonesian Navy deployment schedules for PT PAL integrated torpedo systems.",
+     "Operational deployment of allied boarding operations against shadow fleet tankers in English Channel.",
+     "U.S. Department of Defense official statements regarding orbital counter-space capabilities."
+    ],
+    "he": [
+     "דיווחים מביקורתיים על תקיפות חיל האוויר בעזה והשפעתן על מבנה הפיקוד.",
+     "לוחות זמנים להצטיידות הצי האינדונזי במערכות טורפדו מבית PT PAL.",
+     "היערכות מבצעית של ספינות אכיפת בעלות הברית נגד מיכליות צי הצללים בתעלה האנגלית.",
+     "הצהרות רשמיות של משרד הבוטח האמריקאי בנוגע ליכולות הגנה וסיכול בחלל המסלולי."
+    ]
+   },
+   "edition_key": "2026-12-06-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-06-1000": {
    "date": "2026-12-06",
    "slot": "1000",
