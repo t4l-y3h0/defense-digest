@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-06-evening",
  "dates": [
+  "2026-12-06-2200",
   "2026-12-06-2100",
   "2026-12-06-evening",
   "2026-12-06-2000",
@@ -4893,6 +4894,197 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-2200": {
+   "date": "2026-12-06",
+   "slot": "2200",
+   "wstart": "2026-12-06T19:03:00Z",
+   "wend": "2026-12-06T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Gadi Eisenkot announces the formation of a new Israeli government.",
+      "Ukrainian F-16AM successfully intercepts a Russian Kh-101 cruise missile.",
+      "U.S. State Department approves USD 432 million AIM-9X sale to Qatar."
+     ],
+     "he": [
+      "גדי איזנקוט הודיע על הקמת ממשלה חדשה בישראל.",
+      "מטוס F-16AM אוקראיני יירט בהצלחה טיל שיוט רוסי מסוג Kh-101.",
+      "מחלקת המדינה של ארה״ב אישרה מכירת טילי AIM-9X לקטר בשווי 432 מיליון דולר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukrainian F-16AM Intercepts Russian Kh-101 Cruise Missile",
+      "he": "מטוס F-16AM אוקראיני יירט טיל שיוט רוסי מסוג Kh-101"
+     },
+     "s": {
+      "en": "Footage confirms a Ukrainian Air Force F-16AM successfully engaged and destroyed an incoming Russian Kh-101 cruise missile. The debris from the intercepted missile impacted an open field.",
+      "he": "תיעוד מאשר כי מטוס F-16AM של חיל האוויר האוקראיני יירט והשמיד בהצלחה טיל שיוט רוסי מסוג Kh-101 שהיה בדרכו למטרה. שרידי הטיל המייורט נפלו בשטח פתוח."
+     },
+     "what": {
+      "en": "Video evidence from the past week shows the F-16AM platform utilizing its air-to-air capabilities to neutralize a Russian Kh-101 cruise missile, marking a successful operational integration of Western airframes in Ukrainian air defense.",
+      "he": "תיעוד וידאו מהשבוע האחרון מציג את פלטפורמת ה-F-16AM מנצלת את יכולות האוויר-אוויר שלה לניטרול טיל שיוט רוסי מסוג Kh-101, צעד המסמן שילוב מבצעי מוצלח של כלי טיס מערביים במערך ההגנה האווירית של אוקראינה."
+     },
+     "figs": {
+      "platform": "F-16AM Fighting Falcon",
+      "target": "Kh-101 Cruise Missile",
+      "outcome": "Successful Interception",
+      "en": "platform: F-16AM Fighting Falcon · target: Kh-101 Cruise Missile · outcome: Successful Interception",
+      "he": "platform: F-16AM Fighting Falcon · target: Kh-101 Cruise Missile · outcome: Successful Interception"
+     },
+     "why": {
+      "en": "Demonstrates the efficacy of F-16 integration into Ukraine's integrated air defense network against long-range Russian precision strike assets.",
+      "he": "ממחיש את האפקטיביות של שילוב מטוסי F-16 ברשת ההגנה האווירית המשולבת של אוקראינה מול אמצעי תקיפה מדויקת ארוכי-טווח של רוסיה."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129667887136723056"
+      }
+     ],
+     "geo": {
+      "lat": 48.3794,
+      "lng": 31.1656,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2200__a1",
+       "name_en": "Air Defense",
+       "name_he": "הגנה אווירית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "platform: F-16AM Fighting Falcon · target: Kh-101 Cruise Missile · outcome: Successful Interception",
+       "specs_he": "platform: F-16AM Fighting Falcon · target: Kh-101 Cruise Missile · outcome: Successful Interception"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "OM",
+     "countryHe": "עומאן",
+     "type": "Naval Incident",
+     "typeHe": "תקרית ימית",
+     "h": {
+      "en": "CENTCOM Disables Commercial Tanker in Gulf of Oman",
+      "he": "פיקוד המרכז של ארה״ב (CENTCOM) השבית מכלית מסחרית במפרץ עומאן"
+     },
+     "s": {
+      "en": "U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman on December 6 after the crew repeatedly ignored navigational directions.",
+      "he": "פיקוד המרכז של ארה״ב (CENTCOM) השבית מכלית מסחרית במפרץ עומאן ב-6 בדצמבר, לאחר שצוותה התעלם שוב ושוב מהנחיות השיוט."
+     },
+     "what": {
+      "en": "The vessel was intercepted following non-compliance with maritime safety protocols, leading to a forced disablement by U.S. forces in the region.",
+      "he": "כלי השיט יורט בעקבות אי-ציות לנהלי בטיחות ימיים, מה שהוביל להשבתתו הכפויה בידי כוחות ארה״ב באזור."
+     },
+     "why": {
+      "en": "Highlights ongoing maritime security challenges and the enforcement of safety protocols in the critical Gulf of Oman transit corridor.",
+      "he": "מבליט את אתגרי הביטחון הימי המתמשכים ואת אכיפת נהלי הבטיחות במסדרון השיט הקריטי של מפרץ עומאן."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129667282930487754"
+      }
+     ],
+     "geo": {
+      "lat": 24.0,
+      "lng": 59.0,
+      "label_en": "Gulf of Oman",
+      "label_he": "מפרץ עומאן"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "systems": [
+      {
+       "id": "sys-2026-12-06-2200__d1",
+       "name_en": "Naval Incident",
+       "name_he": "תקרית ימית",
+       "manufacturer": "OM",
+       "country": "OM",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Qatar (C1), Oman (D1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: קטר (C1), עומאן (D1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor political stability in Israel following Gadi Eisenkot's government formation announcement.",
+     "Track further developments regarding the disabled tanker in the Gulf of Oman.",
+     "Observe potential Russian reaction to F-16 intercept capabilities in Ukraine.",
+     "Monitor regional reaction to the U.S.-Qatar missile sale."
+    ],
+    "he": [
+     "מעקב אחר היציבות הפוליטית בישראל בעקבות הודעת גדי איזנקוט על הקמת ממשלה.",
+     "מעקב אחר התפתחויות נוספות בנוגע למכלית שהושבתה במפרץ עומאן.",
+     "מעקב אחר תגובה רוסית אפשרית ליכולות היירוט של ה-F-16 באוקראינה.",
+     "מעקב אחר תגובות אזוריות לעסקת הטילים בין ארה״ב לקטר."
+    ]
+   },
+   "edition_key": "2026-12-06-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-06-2100": {
    "date": "2026-12-06",
    "slot": "2100",
@@ -7903,6 +8095,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-department-of-state-approves-possible-432-million-sale-of-aim-9x-sidewinder-missiles-to-qatar/"
       }
      ],
      "geo": {
@@ -7932,7 +8128,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-06-2200"
+     ],
+     "_all_countries": [
+      "qa"
+     ],
+     "_merged_facts": [
+      "The sale includes 400 Block II missiles to replenish Qatari stocks following a year of active aerial defense operations.",
+      "The U.S. State Department has approved the potential sale of 400 AIM-9X Sidewinder Block II missiles to Qatar. This procurement aims to replenish Qatari stocks following intensive aerial defense operations.",
+      "The deal, valued at up to USD 432 million, includes the missiles and associated support equipment to maintain Qatar's air-to-air combat readiness."
+     ]
     },
     {
      "id": "C2",
