@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0500",
+ "updated_at": "2026-12-06-0600",
  "dates": [
+  "2026-12-06-0600",
   "2026-12-06-0500",
   "2026-12-06-0400",
   "2026-12-06-0300",
@@ -4876,6 +4877,140 @@
   }
  ],
  "digests": {
+  "2026-12-06-0600": {
+   "date": "2026-12-06",
+   "slot": "0600",
+   "wstart": "2026-12-06T03:03:00Z",
+   "wend": "2026-12-06T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF and Shin Bet execute targeted precision strike against a senior Hamas operative in the Gaza Strip to suppress command reconstitution.",
+      "Ukrainian frontline units document disassembling 120mm M830A1 HEAT-MP-T tank rounds to extract RDX Composition A3 explosive for drone-dropped munitions.",
+      "Naval Technology forecast projects substantial expansion in the global military simulation and training sector through 2036 led by North America and Europe."
+     ],
+     "he": [
+      "צה״ל ושב״כ ביצעו סיכול ממוקד נגד מפקד בכיר בארגון הטרור חמאס ברצועת עזה לבלימת מאמצי שיקום פיקודיים.",
+      "יחידות אוקראיניות בקו החזית מתעדות פירוק פגזי טנק 120 מ״מ מדגם M830A1 HEAT-MP-T להפקת חומר נפץ מסוג RDX Composition A3 לחימושי רחפנים.",
+      "תחזית שוק ביטחונית של Naval Technology צופה גידול מואץ בהשקעות בסימולציה ובאימון צבאי עד שנת 2036, בהובלת צפון אמריקה ואירופה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Munitions Adaptation",
+     "typeHe": "הסבת חימושים",
+     "h": {
+      "en": "Ukrainian Troops Repurpose 120mm M830A1 HEAT Tank Rounds to Harvest RDX Explosives for Drone Bombs",
+      "he": "כוחות אוקראינה מפרקים פגזי טנק 120 מ״מ מדגם M830A1 להפקת חומר נפץ RDX עבור חימושי רחפנים."
+     },
+     "s": {
+      "en": "Frontline visual evidence shows a Ukrainian combatant disassembling an American 120mm M830A1 HEAT-MP-T tank shell to extract approximately 1.4 kg of Composition A3 Type II high explosive. The harvested RDX-based filler is recast into customized bomblets for precision drops from tactical multirotor drones.",
+      "he": "תיעוד מבצעי מקו החזית באוקראינה מציג לוחם המפרק פגז טנק 120 מ״מ אמריקאי מדגם M830A1 HEAT-MP-T כדי להפיק כ-1.4 ק״ג חומר נפץ מסוג Composition A3 Type II. חומר הנפץ מבוסס ה-RDX מעובד ומוטען מחדש בחימושים קטנים להטלה מדויקת מרחפנים טקטיים."
+     },
+     "what": {
+      "en": "Combat footage circulated on December 6, 2026, illustrates Ukrainian frontline personnel manually breaking down a 120mm M830A1 High Explosive Anti-Tank Multi-Purpose Tracer (HEAT-MP-T) cartridge—originally supplied by the United States for M1A1 Abrams tanks. By removing the discarding sabot and nose casing, the technician extracts approximately 1.4 kg of Composition A3 Type II high explosive (comprising 91% RDX and 9% desensitizing wax). With tactical multirotor and FPV drone units consuming vast numbers of small air-dropped bomblets daily, military personnel are increasingly tapping heavy tank ammunition reserves to source stable, high-brisance military-grade explosives for decentralized munition fabrication workshops.",
+      "he": "תיעוד חזותי שפורסם ב-6 בדצמבר 2026 מציג לוחמים אוקראינים מפרקים בתנאי שדה פגז טנק 120 מ״מ מסוג M830A1 HEAT-MP-T, שסופק מארה״ב עבור טנקי M1A1 אברמס. באמצעות פירוק מנעל הפגז ומעטפת החרטום, מחולצים כ-1.4 ק״ג של חומר נפץ מסוג Composition A3 Type II (המכיל 91% RDX ו-9% שעווה מייצבת). לנוכח הצריכה היומית הגבוהה של חימושים קלים ביחידות הרחפנים ורחפני ה-FPV, לוחמים ממחזרים תחמושת שריון כבדה לשם הפקת חומר נפץ תקני עבור סדנאות ייצור חימושים מאולתרים."
+     },
+     "figs": {
+      "round_type": "120mm M830A1 HEAT-MP-T",
+      "explosive_type": "Composition A3 Type II (91% RDX, 9% wax)",
+      "filler_weight": "~1.4 kg",
+      "intended_delivery": "Multirotor & FPV tactical UAS",
+      "rep_date": "2026-12-06",
+      "en": "round_type: 120mm M830A1 HEAT-MP-T · explosive_type: Composition A3 Type II (91% RDX, 9% wax) · filler_weight: ~1.4 kg · intended_delivery: Multirotor & FPV tactical UAS · rep_date: 2026-12-06",
+      "he": "round_type: 120mm M830A1 HEAT-MP-T · explosive_type: Composition A3 Type II (91% RDX, 9% wax) · filler_weight: ~1.4 kg · intended_delivery: Multirotor & FPV tactical UAS · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The cannibalization of high-value tank rounds for drone ordnance underscores tactical-level adaptation to munition shortages and evolving doctrine, where small, highly precise drone-delivered charges frequently offer greater lethality and localized tactical impact per kilogram of explosive than direct-fire armored engagements.",
+      "he": "השימוש בפגזי טנקים לטובת חימושי רחפנים מדגיש את כושר האלתור הטקטי לנוכח מחסור בתחמושת, ומשקף תפיסה מבצעית שבה מטענים קטנים המוטלים מרחפנים מספקים לעיתים אפקטיביות טקטית ודיוק גבוהים יותר לכל קילוגרם חומר נפץ בהשוואה לירי שריון קלאסי."
+     },
+     "israel": {
+      "en": "The repurposing of heavy tank rounds into improvised drone munitions is closely analyzed by IDF counter-UAS and combat engineering specialists evaluating low-cost explosive threats and non-standard explosive device fabrication in modern conflict zones.",
+      "he": "הסבת פגזי שריון כבדים לחימושי רחפנים נלמדת בקפידה על ידי מומחי חיל ההנדסה הקרבית, מפא״ת ומערכי ההגנה נגד כטב״מים בצה״ל, הבוחנים איומי חימוש מאולתר ואמצעי התמודדות עימם."
+     },
+     "src": [
+      {
+       "t": "Presamiga / Defense Observer",
+       "u": "https://x.com/presamiga/status/2129413888244637784"
+      }
+     ],
+     "geo": {
+      "lat": 48.0,
+      "lng": 37.5,
+      "label_en": "Donbas Frontline, Ukraine",
+      "label_he": "חזית דונבאס, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "M830A1 HEAT-MP-T",
+       "name_he": "M830A1 HEAT-MP-T פגז טנק רב-תכליתי",
+       "manufacturer": "Alliant Techsystems (Northrop Grumman)",
+       "country": "USA",
+       "category_en": "120mm Tank Ammunition",
+       "category_he": "תחמושת טנקים 120 מ״מ",
+       "specs_en": "120mm saboted multi-purpose anti-tank round; features proximity airburst fuzing for anti-helicopter capability; contains 1.4 kg Comp A3 high explosive.",
+       "specs_he": "פגז מטען חלול מנעל 120 מ״מ בעל מרעום קרבה להתפוצצות באוויר כנגד מסוקים; מכיל כ-1.4 ק״ג חומר נפץ מסוג Comp A3 מבוסס RDX."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Presamiga via X",
+     "photo_credit_en": "Photo: Defense Observer via X",
+     "photo_credit_he": "תמונה: מקור ביטחוני דרך רשת X",
+     "photo_caption_en": "Ukrainian personnel field-disassembling an M830A1 tank round to reclaim explosive material.",
+     "photo_caption_he": "לוחם אוקראיני מפרק פגז טנק M830A1 לחילוץ חומר נפץ בקו החזית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string '' and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Processed incremental leads strictly from verified live leads matching the active time window.",
+     "IDF/Shin Bet precision strike prioritized first under Israeli operational precedence.",
+     "Strict zero-hallucination policy applied: unverified blog/merchandise entries from TWZ excluded."
+    ],
+    "he": [
+     "עובדו מבזקים חדשותיים מתוך רשימת המקורות המאומתים בחלון הזמן הרלוונטי בלבד.",
+     "סיכול ממוקד של צה״ל ושב״כ מוקם ראשון בהתאם למדיניות עדיפות עליונה לביטחון ישראל.",
+     "יושמה מדיניות אפס-הזיות מחמירה: פריטי פורום ומרצ'נדייז מ-TWZ סוננו ולא נכללו בדיווח."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Confirmation and identity disclosure of targeted senior Hamas commander in Gaza by IDF/Shin Bet.",
+     "Spread of tank munition cannibalization techniques among Ukrainian drone battalions and safety protocols.",
+     "U.S. Navy and allied procurement awards in distributed LVC simulation and autonomous threat modeling.",
+     "Subsequent operational developments across Syrian and Lebanese border sectors following targeted strikes."
+    ],
+    "he": [
+     "אימות ופרסום זהותו של המחבל הבכיר בחמאס שהותקף ברצועת עזה על ידי צה״ל ושב״כ.",
+     "התרחבות תופעת פירוק פגזי השריון בגדודי הרחפנים באוקראינה ופרוטוקולי הבטיחות המופעלים.",
+     "מכרזי הצטיידות של הצי האמריקאי ונאט״ו במערכות סימולציה מתקדמות ואימון LVC מבוסס AI.",
+     "התפתחויות מבצעיות בגזרות הגבול בצפון בעקבות סיכולים ממוקדים מתמשכים."
+    ]
+   },
+   "edition_key": "2026-12-06-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-06-0500": {
    "date": "2026-12-06",
    "slot": "0500",
@@ -6073,6 +6208,10 @@
       {
        "t": "Army Technology",
        "u": "https://www.army-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/"
       }
      ],
      "geo": {
@@ -6103,9 +6242,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-06-0400"
+      "2026-12-06-0400",
+      "2026-12-06-0600"
      ],
      "_all_countries": [
       "us"
@@ -6123,6 +6263,14 @@
        },
        "t": "Army Technology",
        "edition": "2026-12-06-0400"
+      },
+      {
+       "h": {
+        "en": "Global Military Simulation and Training Market Forecast to See Substantial Growth Through 2036",
+        "he": "שוק הסימולציה וההדרכה הצבאית הגלובלי צפוי לרשום גידול מואץ עד 2036."
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-06-0600"
       }
      ]
     },
@@ -88304,6 +88452,10 @@
        "u": "https://x.com/IAFsite/status/2125564690621215023"
       },
       {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2129423782200610954"
+      },
+      {
        "t": "IDF Online",
        "u": "https://x.com/idfonline/status/2125854051485016564"
       }
@@ -88318,6 +88470,37 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
+     "merged_count": 3,
+     "merged_from": [
+      "2026-12-06-0600",
+      "2026-11-26-1130"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The IDF and Shin Bet confirmed the elimination of Muhammad Abu al-Awf, a senior Hamas internal security commander. The strike was conducted overnight in the northern Gaza Strip.",
+      "The Israel Defense Forces and the Israel Security Agency (Shin Bet) launched a joint precision airstrike targeting a senior Hamas commander in the Gaza Strip. The operation leverages real-time intelligence fusion to deny organizational reconstitution and disrupt militant command structures.",
+      "In an official operational update released on December 6, 2026, the IDF and the Shin Bet confirmed a joint precision strike against a senior operative in the Hamas terrorist organization within the Gaza Strip. The kinetic action was executed using precision-gu"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IDF and Shin Bet Conduct Targeted Precision Strike on Senior Hamas Commander in Gaza",
+        "he": "צה״ל ושב״כ ביצעו סיכול ממוקד נגד מפקד בכיר בחמאס ברצועת עזה."
+       },
+       "t": "IDF Official",
+       "edition": "2026-12-06-0600"
+      },
+      {
+       "h": {
+        "en": "IDF Eliminates Senior Hamas Official Khaled Abu Nada in Gaza",
+        "he": "צה״ל חיסל את בכיר חמאס חאלד אבו נדא ברצועת עזה"
+       },
+       "t": "IDF Online",
+       "edition": "2026-11-26-1130"
+      }
+     ],
      "geo": {
       "lat": 32.0776,
       "lng": 35.0326,
@@ -88335,28 +88518,6 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "item: Targeted Strike · deal_date: 2026-11-25 · rep_date: 2026-11-25",
        "specs_he": "מערכת/פרויקט: שביתה ממוקדת · תאריך: 2026-11-25 · דיווח: 2026-11-25"
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-26-1130"
-     ],
-     "_all_countries": [
-      "il"
-     ],
-     "_merged_facts": [
-      "The IDF and Shin Bet confirmed the elimination of Muhammad Abu al-Awf, a senior Hamas internal security commander. The strike was conducted overnight in the northern Gaza Strip.",
-      "The IDF and Shin Bet confirmed the elimination of Khaled Abu Nada, a senior Hamas official responsible for the terror group's economy and education portfolios. The strike was conducted overnight in Deir al-Balah.",
-      "Following intelligence provided by the Shin Bet, the IDF targeted and killed Khaled Abu Nada in central Gaza. Abu Nada served as the head of the economy department in the Hamas political bureau and as the minister of education in the Hamas government."
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "IDF Eliminates Senior Hamas Official Khaled Abu Nada in Gaza",
-        "he": "צה״ל חיסל את בכיר חמאס חאלד אבו נדא ברצועת עזה"
-       },
-       "t": "IDF Online",
-       "edition": "2026-11-26-1130"
       }
      ]
     },
