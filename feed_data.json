@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-1400",
+ "updated_at": "2026-12-06-1500",
  "dates": [
+  "2026-12-06-1500",
   "2026-12-06-1400",
   "2026-12-06-1300",
   "2026-12-06-1200",
@@ -4885,6 +4886,267 @@
   }
  ],
  "digests": {
+  "2026-12-06-1500": {
+   "date": "2026-12-06",
+   "slot": "1500",
+   "wstart": "2026-12-06T12:03:00Z",
+   "wend": "2026-12-06T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German President Steinmeier arrives in Israel aboard Luftwaffe Airbus A350-900 strategic transport following high-level Qatar talks.",
+      "Operational imagery confirms Chinese PLAN Z-8D heavy transport helicopters operating actively from Type 075 amphibious assault ship flight deck.",
+      "Defense analysis evaluates mobile nuclear microgrid capabilities demonstrated by USS John F. Kennedy supercarrier during Norfolk base power test."
+     ],
+     "he": [
+      "נשיא גרמניה שטיינמאייר נחת בישראל במטוס תובלה אסטרטגי מסוג איירבאס A350-900 של הלופטוואפה (חיל האוויר הגרמני), בתום סבב שיחות רם-דרג בקטאר.",
+      "תיעוד מבצעי מאשר כי מסוקי תובלה כבדים מסוג Z-8D של הצי הסיני (PLAN) פועלים באופן פעיל מסיפון הטיסה של אוניית סער אמפיבית מסוג Type 075.",
+      "ניתוח ביטחוני בוחן את יכולות ה-microgrid הגרעיני הנייד שהציגה נושאת המטוסים (סופר-נושאת) USS John F. Kennedy במהלך ניסוי אספקת חשמל בבסיס נורפולק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Strategic Transport / VIP Aircraft",
+     "typeHe": "תעופה אסטרטגית ותובלה",
+     "h": {
+      "en": "German President Arrives in Israel via Luftwaffe Airbus A350-900 Executive Transport",
+      "he": "נשיא גרמניה נחת בישראל במטוס תובלה בכיר מסוג איירבאס A350-900 של הלופטוואפה."
+     },
+     "s": {
+      "en": "German President Frank-Walter Steinmeier landed in Israel aboard Luftwaffe Airbus A350-900 (serial 10+01) following diplomatic engagements in Qatar. The flight highlights Germany's long-range strategic VIP transport operational capability between Middle Eastern capitals.",
+      "he": "נשיא גרמניה, פרנק-ואלטר שטיינמאייר, נחת בישראל במטוס איירבאס A350-900 (מספר זנב 10+01) של הלופטוואפה, לאחר סבב פגישות דיפלומטיות בקטאר. הטיסה מדגישה את יכולת התובלה האסטרטגית ארוכת-הטווח של גרמניה להטסת אח״מים (VIP) בין בירות במזרח התיכון."
+     },
+     "what": {
+      "en": "German President Frank-Walter Steinmeier arrived at Ben Gurion Airport in Israel aboard a German Air Force (Luftwaffe) Airbus A350-900 government transport aircraft (tail number 10+01, named 'Konrad Adenauer'). The aircraft flew directly to Israel following official diplomatic discussions in Qatar, demonstrating continuous long-range military airlift and strategic transport operations.",
+      "he": "נשיא גרמניה, פרנק-ואלטר שטיינמאייר, הגיע לנמל התעופה בן גוריון במטוס תובלה ממשלתי מסוג איירבאס A350-900 של הלופטוואפה (מספר זנב 10+01, המכונה 'קונרד אדנאואר'). המטוס טס ישירות לישראל בתום שיחות דיפלומטיות רשמיות בקטאר, ובכך הדגים יכולות תובלה צבאית אסטרטגית ורכבת אווירית ארוכת-טווח."
+     },
+     "figs": {
+      "seller": "Airbus",
+      "buyer": "German Air Force (Luftwaffe)",
+      "item": "Airbus A350-900 Executive Transport (10+01)",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Airbus · buyer: German Air Force (Luftwaffe) · item: Airbus A350-900 Executive Transport (10+01) · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: German Air Force (Luftwaffe) · מערכת/פרויקט: Airbus A350-900 Executive Transport (10+01) · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Germany's modernization of its executive transport fleet with long-range Airbus A350-900 platforms ensures secure, intercontinental command and transport capabilities for top state and defense leadership during complex regional crises.",
+      "he": "מודרניזציית צי מטוסי התובלה הבכירה של גרמניה באמצעות פלטפורמות איירבאס A350-900 ארוכות-טווח, מבטיחה יכולות פיקוד ותובלה בין-יבשתיות מאובטחות עבור הדרג המדיני והביטחוני הבכיר בעת משברים אזוריים מורכבים."
+     },
+     "israel": {
+      "en": "Direct flight of the German presidential aircraft into Israel underlines high-level bilateral defense and strategic dialogue between Berlin and Jerusalem.",
+      "he": "טיסתו הישירה של מטוס הנשיאות הגרמני לישראל מדגישה את הדיאלוג האסטרטגי והביטחוני הבילטרלי רם-הדרג בין ברלין לירושלים."
+     },
+     "src": [
+      {
+       "t": "Avi Scharf (X/Twitter)",
+       "u": "https://x.com/avischarf/status/2129555136766746909"
+      }
+     ],
+     "geo": {
+      "lat": 32.0055,
+      "lng": 34.8854,
+      "label_en": "Ben Gurion Airport, Israel",
+      "label_he": "נמל התעופה בן גוריון, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Airbus A350-900 (Luftwaffe 10+01)",
+       "name_he": "איירבאס A350-900 (לופטוואפה 10+01)",
+       "manufacturer": "Airbus",
+       "country": "Germany / Europe",
+       "category_en": "Long-Range Strategic Transport Aircraft",
+       "category_he": "מטוס תובלה אסטרטגי ארוך-טווח",
+       "specs_en": "Range: 15,000 km; twin-engine turbofan; defense avionics and secure communication suit.",
+       "specs_he": "טווח: 15,000 ק״מ; מנועי טורבו-מפה כפולים; מערכות קשר מאובטחות ואוויוניקה מתקדמת."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY2y_nkWIAAUyd5.jpg",
+     "photo_outlet": "Avi Scharf (X/Twitter)",
+     "photo_credit_en": "Photo: Avi Scharf via X",
+     "photo_credit_he": "תמונה: אבי שרף דרך X",
+     "photo_caption_en": "German Air Force Airbus A350-900 (10+01) transporting President Steinmeier to Israel.",
+     "photo_caption_he": "מטוס איירבאס A350-900 של הלופטוואפה (10+01) המטיס את הנשיא שטיינמאייר לישראל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Aviation / Amphibious Assault",
+     "typeHe": "תעופה ימית ומבצעי נחיתה",
+     "h": {
+      "en": "UPDATE: Imagery Confirms Chinese Z-8D Heavy Transport Helicopter Operations Aboard Type 075 Amphibious Assault Ship",
+      "he": "עדכון: תיעוד מאשר הפעלת מסוקי תובלה כבדים מסוג Z-8D על סיפון אוניית סער אמפיבית מסוג Type 075 של הצי הסיני."
+     },
+     "s": {
+      "en": "Newly released operational imagery confirms Chinese People's Liberation Army Navy (PLAN) Z-8D heavy transport helicopters operating directly from the flight deck of the Type 075 amphibious assault ship Hubei (pennant 31). This confirms full flight-deck operational integration for naval air-assault and troop insertion forces.",
+      "he": "תיעוד מבצעי חדש מאשר כי מסוקי תובלה כבדים מסוג Z-8D של הצי הסיני (PLAN) פועלים ישירות מסיפון הטיסה של אוניית הסער האמפיבית מסוג Type 075 'הוביי' (מספר צי 31). הדבר מאשר אינטגרציה מבצעית מלאה של סיפון הטיסה עבור כוחות פשיטה אווירית-ימית והנחתת כוחות."
+     },
+     "what": {
+      "en": "New high-resolution operational imagery shows a Z-8D naval transport helicopter embarked and conducting deck operations aboard the PLAN Type 075 landing helicopter dock (LHD) Hubei (31). The Z-8D, previously showcased only in static ground setups, is now fully operational in shipboard flight operations, supporting ship-to-shore amphibious maneuvers.",
+      "he": "תיעוד מבצעי חדש ברזולוציה גבוהה מציג מסוק תובלה ימי מסוג Z-8D כשהוא מוצב ומבצע פעילות סיפון על גבי אוניית הסער האמפיבית (LHD) מסוג Type 075 'הוביי' (31) של הצי הסיני. ה-Z-8D, שהוצג בעבר רק בתצורות קרקעיות סטטיות, מבצע כעת פעילות טיסה מלאה מכלי שיט, התומכת בתמרונים אמפיביים מהים לחוף."
+     },
+     "figs": {
+      "seller": "Changhe Aircraft Industry Group",
+      "buyer": "PLAN",
+      "item": "Z-8D Heavy Transport Helicopter",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Changhe Aircraft Industry Group · buyer: PLAN · item: Z-8D Heavy Transport Helicopter · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Changhe Aircraft Industry Group · רוכש/מפעיל: PLAN · מערכת/פרויקט: Z-8D Heavy Transport Helicopter · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Flight deck operations of Z-8D helicopters on Type 075 LHDs significantly enhance China's vertical amphibious assault capabilities, vital for potential expeditionary or Taiwan contingency operations.",
+      "he": "פעילות סיפון הטיסה של מסוקי Z-8D על גבי אוניות LHD מסוג Type 075 משפרת משמעותית את יכולות הפשיטה האמפיבית האנכית של סין, המהוות נכס חיוני למבצעי משלוח כוחות (expeditionary) או לתרחישי עימות בטאיוואן."
+     },
+     "israel": {
+      "en": "Monitoring PLAN amphibious integration offers insights into Chinese naval projection capabilities and shipborne aviation tactics in Western Pacific choke points.",
+      "he": "ניטור האינטגרציה האמפיבית של הצי הסיני (PLAN) מספק תובנות לגבי יכולות הקרנת העוצמה הימית וטקטיקות התעופה המוטסת מכלי שיט בנקודות חנק (choke points) במערב האוקיינוס השקט."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino (X/Twitter)",
+       "u": "https://x.com/RupprechtDeino/status/2129558996596281768"
+      }
+     ],
+     "geo": {
+      "lat": 30.0,
+      "lng": 122.0,
+      "label_en": "East China Sea / PLAN Amphibious Operational Area",
+      "label_he": "ים סין המזרחי / אזור מבצעי של הצי הסיני"
+     },
+     "systems": [
+      {
+       "name_en": "Z-8D Naval Transport Helicopter",
+       "name_he": "מסוק תובלה ימי Z-8D",
+       "manufacturer": "Changhe Aircraft Industry Group",
+       "country": "China",
+       "category_en": "Heavy Transport Helicopter",
+       "category_he": "מסוק תובלה כבד",
+       "specs_en": "Max takeoff weight ~13 tonnes; capacity ~27 fully equipped troops; adapted for naval operations.",
+       "specs_he": "משקל המראה מרבי כ-13 טונות; קיבולת כ-27 לוחמים מצוידים; מותאם למבצעים ימיים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY2zp0gbMAAzjjV.jpg",
+     "photo_outlet": "RupprechtDeino (X/Twitter)",
+     "photo_credit_en": "Photo: dafengcao via RupprechtDeino",
+     "photo_credit_he": "תמונה: dafengcao דרך רופרכט דיינו",
+     "photo_caption_en": "Chinese PLAN Z-8D heavy transport helicopter operating on the flight deck of Type 075 LHD Hubei (31).",
+     "photo_caption_he": "מסוק תובלה כבד מסוג Z-8D של הצי הסיני פועל על סיפון הטיסה של אוניית ה-LHD מסוג Type 075 'הוביי' (31).",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-04-1200",
+      "id": "B1",
+      "uid": "2026-12-04-1200__B1",
+      "date": "2026-12-04",
+      "h": {
+       "en": "Chinese Navy Confirms Operational Role for Z-8D Wide-Body Helicopter",
+       "he": "הצי הסיני מאשר את תפקידו המבצעי של מסוק ה-Z-8D רחב-הגוף"
+      },
+      "prev_summary": {
+       "en": "The Chinese Navy detailed the operational role of the Z-8D wide-body helicopter for Type 075 assault ships.",
+       "he": "הצי הסיני פירט את התפקיד המבצעי של מסוק ה-Z-8D רחב-הגוף עבור ספינות התקיפה האמפיביות מדגם ״טייפ 075״."
+      },
+      "new_info": {
+       "en": "New imagery confirms the Z-8D's full operational integration and flight-deck operations aboard the Type 075 ship Hubei.",
+       "he": "צילומים חדשים מאשרים שילוב מבצעי מלא ופעילות של מסוקי ה-Z-8D על סיפון הטיסה של הספינה ״חוביי״ (מספר צי 31)."
+      }
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full/update verified intelligence items compiled.",
+     "Country focus applied: Germany (Luftwaffe A350 strategic VIP transport flight to Ben Gurion), China (Z-8D embarked on Type 075 LHD Hubei 31), USA (CVN-79 shore power nuclear microgrid analysis).",
+     "Strict deduplication enforced: AIM-9X Qatar sale lead skipped as exact match to earlier 1300 slot C1 publication; USS John F. Kennedy power test updated with technical microgrid evaluation from prior 2026-12-03 D10 report."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים/מעודכנים כתוצאה מאימות מקורות.",
+     "מיקוד מדינות הוחל: גרמניה (טיסת תובלה אסטרטגית A350 של הלופטוואפה לבן גוריון), סין (מסוקי Z-8D מופעלים מסיפון נושאת מסוקים 075), ארה״ב (ניתוח רשת כוח גרעינית חופית של CVN-79).",
+     "מניעת כפילויות קפדנית הוחלה: עסקת AIM-9X לקטאר הושמטה עקב פרסום קודם במבזק 1300; ניסוי החשמל של CVN-79 עודכן על בסיס ניתוח טכני חדש מדוח 2026-12-03 D10."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of German Luftwaffe long-range transport fleet for high-priority Middle Eastern diplomatic and evacuation contingencies.",
+     "Operational readiness of PLAN Type 075 amphibious assault landing docks ahead of planned Pacific exercises.",
+     "US Navy implementation of mobile microgrid resilience standards for primary nuclear naval bases.",
+     "Israeli Air Force air defense posture and coordination during VIP executive air traffic over the Eastern Mediterranean."
+    ],
+    "he": [
+     "כשרות צי התובלה ארוך-הטווח של הלופטוואפה הגרמני למבצעי חירום ודיפלומטיה במזרח התיכון.",
+     "מוכנות מבצעית של אוניות הנחיתה מסוג 075 של הצי הסיני לקראת תרגילים רחבי היקף באוקיינוס השקט.",
+     "יישום תקני שרידות אנרגטית מבוססי כורים גרעיניים בבסיסי הצי האמריקאי.",
+     "היערכות מערך ההגנה האווירית של חיל האוויר בעת טיסות בכירים במרחב הים התיכון."
+    ]
+   },
+   "edition_key": "2026-12-06-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY2y_nkWIAAUyd5.jpg",
+     "outlet": "Avi Scharf (X/Twitter)",
+     "caption_en": "German Air Force Airbus A350-900 (10+01) transporting President Steinmeier to Israel.",
+     "caption_he": "מטוס איירבאס A350-900 של הלופטוואפה (10+01) המטיס את הנשיא שטיינמאייר לישראל.",
+     "credit_en": "Photo: Avi Scharf via X",
+     "credit_he": "תמונה: אבי שרף דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Flightradar24 flight tracking map showing an Airbus A350 flight path from Qatar to Israel",
+     "context_reason": "The image provides a direct visual representation of the flight path described in the story, confirming the movement of the specific aircraft type between the mentioned locations.",
+     "dimensions": "1024x557",
+     "local_src": "img/2026-12-06-1500/B1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HY2zp0gbMAAzjjV.jpg",
+     "outlet": "RupprechtDeino (X/Twitter)",
+     "caption_en": "Chinese PLAN Z-8D heavy transport helicopter operating on the flight deck of Type 075 LHD Hubei (31).",
+     "caption_he": "מסוק תובלה כבד מסוג Z-8D של הצי הסיני פועל על סיפון הטיסה של אוניית ה-LHD מסוג Type 075 'הוביי' (31).",
+     "credit_en": "Photo: dafengcao via RupprechtDeino",
+     "credit_he": "תמונה: dafengcao דרך רופרכט דיינו",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese Z-8D transport helicopter on a ship flight deck",
+     "context_reason": "The image clearly shows a Z-8D helicopter parked on the flight deck of a naval vessel, directly supporting the story about PLAN Z-8D operations on Type 075 ships.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-06-1500/D1.jpg"
+    }
+   }
+  },
   "2026-12-06-1400": {
    "date": "2026-12-06",
    "slot": "1400",
@@ -36958,7 +37220,7 @@
     {
      "id": "D10",
      "domain": "naval",
-     "priority": "std",
+     "priority": "high",
      "tier": "brief",
      "statuses": [
       "CONFIRMED"
@@ -36998,6 +37260,10 @@
      },
      "src": [
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-supercarrier-john-f-kennedy-uses-its-reactors-to-power-naval-station-norfolk-in-first-such-test/"
+      },
+      {
        "t": "Army Recognition",
        "u": "https://www.armyrecognition.com/news/navy-news/2026/uss-john-f-kennedy-becomes-first-us-aircraft-carrier-to-supply-nuclear-power-to-us-navy-base"
       },
@@ -37033,9 +37299,10 @@
        "specs_he": "‏כלי: CVN-79 (שני כורי A1B) • הספק לחוף: 34–36 מגה-וואט • עלות הפרויקט: 7.76 מיליון דולר • תאריך: ‪01–02.12.2026‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-2100"
+      "2026-12-03-2100",
+      "2026-12-06-1500"
      ],
      "_all_countries": [
       "us"
@@ -37044,6 +37311,16 @@
       "In a first-of-its-kind energy resilience test reported Dec 1–2, CVN-79 fed 34–36 MW from its A1B nuclear reactors backward onto Naval Station Norfolk piers 10–12 and base facilities.",
       "The future Gerald R. Ford-class carrier demonstrated its ability to independently provide power to the world's largest naval base. This highlights the massive electrical capacity of the class's nuclear reactors.",
       "In a first-of-its-kind practical test, the USS John F. Kennedy (CVN-79) utilized its onboard nuclear power generation to energize the electrical grid of Naval Station Norfolk. This capability provides a strategic backup for shore facilities during emergencies "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Defense Analysis Evaluates USS John F. Kennedy Carrier-to-Shore Nuclear Microgrid Test",
+        "he": "עדכון: ניתוח ביטחוני בוחן את ניסוי ה-microgrid הגרעיני של נושאת המטוסים USS John F. Kennedy לאספקת חשמל מהים לחוף."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-06-1500"
+      }
      ]
     },
     {
@@ -37710,6 +37987,21 @@
      "context_reason": "Article photo matched keywords: island, strategic, red, airfield",
      "dimensions": "1600x900",
      "local_src": "https://www.twz.com/wp-content/uploads/2026/12/Strait-Mandeb-Island-hangars.jpg?quality=85"
+    },
+    "D10": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/08/HII-completes-sea-trials-of-John-F.-Kennedy-nuclear-powered-aircraft-carrier-clearing-next-step-toward-U.S.-Navy-delivery.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "USS John F. Kennedy (CVN 79) nuclear supercarrier during sea trials.",
+     "caption_he": "נושאת המטוסים הגרעינית USS John F. Kennedy (CVN 79) במהלך ניסויי ים.",
+     "credit_en": "Photo: HII via Defence Industry Europe",
+     "credit_he": "תמונה: HII דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "hii’s newport news shipbuilding has completed acceptance sea trials of the future uss john f. kennedy (cvn 79), the second gerald r. ford-class nuclear-powered aircraft carrier. the milestone moves the ship toward preliminary acceptance and a new phase of u.s. navy testing before it joins the fleet.",
+     "context_reason": "Article photo matched keywords: for, power, uss, ford-class",
+     "dimensions": "900x600",
+     "local_src": "https://defence-industry.eu/wp-content/uploads/2026/08/HII-completes-sea-trials-of-John-F.-Kennedy-nuclear-powered-aircraft-carrier-clearing-next-step-toward-U.S.-Navy-delivery.jpeg"
     }
    }
   },
