@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-06-0900",
+ "updated_at": "2026-12-06-1000",
  "dates": [
+  "2026-12-06-1000",
   "2026-12-06-0900",
   "2026-12-06-0800",
   "2026-12-06-0700",
@@ -4880,6 +4881,436 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-06-1000": {
+   "date": "2026-12-06",
+   "slot": "1000",
+   "wstart": "2026-12-06T07:03:00Z",
+   "wend": "2026-12-06T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF and Shin Bet formally confirm the elimination of Hamas military chief Nafez Sabih in a precision Gaza strike.",
+      "HAL leadership outlines strategic trajectory for India's indigenous aerospace and fighter programs.",
+      "Defense media analysis evaluates the growing impact of AI and stealth technology on modern operational environments."
+     ],
+     "he": [
+      "צה״ל ושב״כ מאשרים רשמית את חיסולו של ראש הזרוע הצבאית של חמאס, נאפז סביח, בתקיפה מדויקת בעזה.",
+      "הנהלת HAL מתווה את הכיוון האסטרטגי לתוכניות התעופה, החלל ומטוסי הקרב מפיתוח עצמי בהודו.",
+      "ניתוח בתקשורת הביטחונית מעריך את השפעתן הגוברת של בינה מלאכותית וטכנולוגיות חמקנות על שדה הקרב המודרני."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "IDF and Shin Bet Formally Confirm Elimination of Hamas Military Chief Nafez Sabih",
+      "he": "צה״ל ושב״כ מאשרים רשמית: חוסל ראש הזרוע הצבאית של חמאס, נאפז סביח"
+     },
+     "s": {
+      "en": "The IDF and Shin Bet issued a joint confirmation regarding the death of Nafez Sabih in an overnight precision strike in Gaza City.",
+      "he": "צה״ל ושב״כ פרסמו הודעה משותפת המאשרת את חיסולו של נאפז סביח בתקיפה מדויקת הלילה בעיר עזה."
+     },
+     "what": {
+      "en": "Following initial reports of an overnight strike, the IDF and Shin Bet have formally confirmed that Nafez Sabih, the commander of Hamas's military wing, was killed. The operation targeted an apartment within a residential tower in Gaza City. Reports from the ground indicate that three other individuals were killed in the strike, including a six-year-old child. Sabih had recently assumed leadership of the military wing following previous Israeli operations against the group's high command.",
+      "he": "בעקבות דיווחים ראשוניים על תקיפה לילית, צה״ל ושב״כ אישרו רשמית כי נאפז סביח, מפקד הזרוע הצבאית של חמאס, חוסל. התקיפה כוונה לדירה בתוך מגדל מגורים בעיר עזה. מדיווחים מהשטח עולה כי שלושה בני אדם נוספים נהרגו בתקיפה, בהם ילד בן שש. סביח קיבל לידיו לאחרונה את הפיקוד על הזרוע הצבאית בעקבות סיכולים קודמים של צה״ל בצמרת הארגון."
+     },
+     "figs": {
+      "seller": "IDF / Shin Bet",
+      "buyer": "N/A",
+      "item": "Targeted Precision Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: IDF / Shin Bet · item: Targeted Precision Strike · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: IDF / Shin Bet · מערכת/פרויקט: Targeted Precision Strike · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "The elimination of Sabih represents a significant blow to Hamas's efforts to reconstitute its military command structure and coordinate tactical operations against Israeli forces.",
+      "he": "חיסולו של סביח מהווה פגיעה קשה במאמצי חמאס לשקם את שרשרת הפיקוד הצבאית שלו ולתאם פעולות טקטיות נגד כוחות צה״ל."
+     },
+     "israel": {
+      "en": "This was a direct IDF and Shin Bet operation as part of ongoing counter-terrorism efforts in the Gaza Strip.",
+      "he": "המבצע הוצא לפועל במשותף על ידי צה״ל ושב״כ במסגרת הפעילות המתמשכת לסיכול טרור ברצועת עזה."
+     },
+     "src": [
+      {
+       "t": "IDF Official Website",
+       "u": "https://www.idf.il/356881"
+      },
+      {
+       "t": "Mannie Fabian (X)",
+       "u": "https://x.com/manniefabian/status/2129483440819208446"
+      }
+     ],
+     "geo": {
+      "lat": 31.5,
+      "lng": 34.46,
+      "label_en": "Gaza City, Gaza Strip",
+      "label_he": "עזה, רצועת עזה"
+     },
+     "systems": [
+      {
+       "name_en": "Precision Guided Munition",
+       "name_he": "חימוש מונחה מדויק",
+       "manufacturer": "Israeli Defense Industry",
+       "country": "Israel",
+       "category_en": "Air-to-Surface Munition",
+       "category_he": "חימוש אוויר-קרקע",
+       "specs_en": "High-precision strike capability designed to minimize collateral damage in dense urban environments.",
+       "specs_he": "יכולת תקיפה בדיוק גבוה המיועדת למזער נזק סביבתי בסביבות עירוניות צפופות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY1y52uWgAEc4dT.jpg",
+     "photo_outlet": "IDF Official Website",
+     "photo_credit_en": "Photo: IDF via Official Statement",
+     "photo_credit_he": "תמונה: צה״ל דרך הודעה רשמית",
+     "photo_caption_en": "IDF documentation confirming the elimination of Nafez Sabih.",
+     "photo_caption_he": "תיעוד צה״ל המאשר את חיסולו של נאפז סביח.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-0800",
+      "id": "C1",
+      "uid": "2026-12-06-0800__C1",
+      "date": "2026-12-06",
+      "h": {
+       "en": "IDF Conducts Overnight Precision Strike Targeting Hamas Military Wing Chief Nafez Sabih in Gaza",
+       "he": "צה״ל ביצע תקיפה ממוקדת לילית ברצועת עזה נגד ראש הזרוע הצבאית של חמאס, נאפז סביח."
+      },
+      "prev_summary": {
+       "en": "The IDF conducted a precision strike targeting the new Hamas military wing commander, Nafez Sabih, in Gaza.",
+       "he": "צה״ל ביצע תקיפה מדויקת נגד מפקד הזרוע הצבאית החדש של חמאס, נאפז סביח, ברצועת עזה."
+      },
+      "new_info": {
+       "en": "The IDF and Shin Bet officially confirmed the elimination of Nafez Sabih following the strike.",
+       "he": "צה״ל והשב״כ אישרו רשמית את חיסולו של נאפז סביח בעקבות התקיפה."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Aerospace Strategy",
+     "typeHe": "אסטרטגיית תעופה וחלל",
+     "h": {
+      "en": "HAL Leadership Outlines Future Strategy for Indian Indigenous Aerospace Development",
+      "he": "הנהלת HAL מתווה את האסטרטגיה העתידית לפיתוח תעופה וחלל מתוצרת הודו"
+     },
+     "s": {
+      "en": "Senior leadership from Hindustan Aeronautics Limited (HAL) discussed the strategic trajectory of India's domestic fighter and helicopter programs.",
+      "he": "בכירים בחברת Hindustan Aeronautics Limited (HAL) דנו בכיוון האסטרטגי של תוכניות מטוסי הקרב והמסוקים מפיתוח עצמי בהודו."
+     },
+     "what": {
+      "en": "Group Captain HVT of HAL provided detailed insights into the current state of Indian aerospace development during a recent defense podcast. The discussion focused on the progress of indigenous platforms such as the Tejas MK1A and the Advanced Medium Combat Aircraft (AMCA). The leadership emphasized the importance of domestic intellectual property and the transition toward self-reliance in high-end aerospace manufacturing, while acknowledging the complexities of integrating advanced sensors and propulsion systems.",
+      "he": "גרופ קפטן (אל״ם) HVT מחברת HAL סיפק תובנות מעמיקות לגבי תמונת המצב בפיתוח התעופה והחלל בהודו במהלך פודקאסט ביטחוני שנערך לאחרונה. הדיון התמקד בהתקדמות פלטפורמות מפיתוח עצמי כמו ה-Tejas MK1A ומטוס הקרב הבינוני המתקדם (AMCA). בכירי החברה הדגישו את חשיבות השליטה בקניין רוחני מקומי והמעבר לעצמאות בייצור תעופתי מתקדם, לצד הכרה במורכבות השילוב של חיישנים מתקדמים ומערכות הנעה."
+     },
+     "figs": {
+      "seller": "HAL",
+      "buyer": "Indian Ministry of Defence",
+      "item": "Indigenous Aerospace Development",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: HAL · buyer: Indian Ministry of Defence · item: Indigenous Aerospace Development · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: HAL · רוכש/מפעיל: Indian Ministry of Defence · מערכת/פרויקט: Indigenous Aerospace Development · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "India's push for indigenous aerospace capabilities is critical for its long-term strategic autonomy and reducing its historical dependence on Russian and Western defense imports.",
+      "he": "חתירתה של הודו לעצמאות ביכולות תעופה וחלל קריטית לאוטונומיה האסטרטגית שלה בטווח הארוך, ולצמצום תלותה ההיסטורית ברכש ביטחוני מרוסיה ומהמערב."
+     },
+     "israel": {
+      "en": "HAL maintains extensive partnerships with Israeli defense firms, including IAI and Elbit Systems, for the supply of radars, avionics, and electronic warfare suites for Indian aircraft.",
+      "he": "HAL מקיימת שותפויות הדוקות עם התעשיות הביטחוניות בישראל, בהן התעשייה האווירית (תע״א) ואלביט מערכות, לאספקת מכ״מים, מערכות אוויוניקה וחליפות לוחמה אלקטרונית (ל״א) למטוסים הודים."
+     },
+     "src": [
+      {
+       "t": "Livefist / CtrlAltDefence",
+       "u": "https://youtu.be/h_Wn6SRnO9g?si=pO2kXsV24mBbPynp"
+      }
+     ],
+     "geo": {
+      "lat": 12.97,
+      "lng": 77.59,
+      "label_en": "Bangalore, India",
+      "label_he": "בנגלור, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "HAL Tejas / AMCA",
+       "name_he": "HAL טג׳אס / AMCA",
+       "manufacturer": "Hindustan Aeronautics Limited",
+       "country": "India",
+       "category_en": "Indigenous Fighter Aircraft",
+       "category_he": "מטוס קרב מקומי",
+       "specs_en": "Multi-role light and medium combat aircraft featuring domestic avionics and composite materials.",
+       "specs_he": "מטוסי קרב רב-משימתיים קלים ובינוניים הכוללים אוויוניקה מקומית וחומרים מרוכבים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY1wbazbEAA13sS.jpg",
+     "photo_outlet": "Livefist / CtrlAltDefence",
+     "photo_credit_en": "Photo: Livefist via CtrlAltDefence",
+     "photo_credit_he": "תמונה: Livefist דרך CtrlAltDefence",
+     "photo_caption_en": "HAL leadership discussing Indian aerospace strategy.",
+     "photo_caption_he": "הנהלת HAL דנה באסטרטגיית התעופה והחלל של הודו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Analysis",
+     "typeHe": "ניתוח ביטחוני",
+     "h": {
+      "en": "Defense Analysis Evaluates Impact of AI and Emerging Technologies on Modern Warfare",
+      "he": "ניתוח ביטחוני בוחן את השפעת הבינה המלאכותית והטכנולוגיות המתפתחות על הלוחמה המודרנית"
+     },
+     "s": {
+      "en": "The War Zone's latest analysis reviews weekly defense developments, focusing on the integration of AI and the evolution of stealth technologies.",
+      "he": "הניתוח העדכני של The War Zone סוקר את ההתפתחויות הביטחוניות השבועיות, בדגש על שילוב בינה מלאכותית והתפתחות טכנולוגיות החמקנות."
+     },
+     "israel": {
+      "en": "The analysis covers global trends in AI and drone warfare, areas where Israel is a primary technological driver.",
+      "he": "הניתוח סוקר מגמות עולמיות בבינה מלאכותית ובלוחמת כטב״מים — תחומים שבהם ישראל מהווה מנוע טכנולוגי מרכזי."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85",
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.8353,
+      "lng": -77.2565,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1000__a1",
+       "name_en": "Defense Analysis",
+       "name_he": "ניתוח ביטחוני",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Analysis",
+     "typeHe": "ניתוח ביטחוני",
+     "h": {
+      "en": "Retrospective Defense Review Examines Historical Operational Trends and Media Coverage",
+      "he": "סקירה ביטחונית במבט לאחור בוחנת מגמות מבצעיות היסטוריות וסיקור תקשורתי"
+     },
+     "s": {
+      "en": "A secondary analysis from The War Zone reflects on previous defense reporting and the long-term evolution of military platforms.",
+      "he": "ניתוח משלים של The War Zone בוחן דיווחים ביטחוניים קודמים ואת ההתפתחות ארוכת הטווח של פלטפורמות צבאיות"
+     },
+     "israel": {
+      "en": "Historical operational trends often include Israeli combat experience as a benchmark for platform performance.",
+      "he": "מגמות מבצעיות היסטוריות כוללות לעיתים קרובות את הניסיון המבצעי הישראלי כמדד ייחוס לביצועי פלטפורמות"
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-217"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85&w=768",
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.9041,
+      "lng": -76.9511,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-06-1000__d1",
+       "name_en": "Defense Analysis",
+       "name_he": "ניתוח ביטחוני",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 2 briefly noted.",
+     "Country focus: India (B1) and Israel (C1) prioritized.",
+     "Deduplication: Nafez Sabih strike updated with official IDF/Shin Bet confirmation and casualty details."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: הודו (B1) וישראל (C1) תועדפו.",
+     "מניעת כפילויות: תקיפת נאפיד׳ צביח עודכנה עם אישור רשמי של צה״ל/שב״כ ופרטי נפגעים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Hamas leadership succession following the death of Nafez Sabih.",
+     "Progress of India's AMCA and Tejas MK1A indigenous fighter programs.",
+     "Integration of AI in battlefield decision-making and autonomous systems.",
+     "Israeli precision strike tactics in high-density urban environments."
+    ],
+    "he": [
+     "ירושת הנהגת חמאס בעקבות מותו של נאפיד׳ צביח.",
+     "התקדמות תוכניות מטוסי הקרב המקומיים של הודו, AMCA ו-Tejas MK1A.",
+     "שילוב בינה מלאכותית בקבלת החלטות בשדה הקרב ובמערכות אוטונומיות.",
+     "טקטיקות תקיפה מדויקת ישראליות בסביבות עירוניות בצפיפות גבוהה."
+    ]
+   },
+   "edition_key": "2026-12-06-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HY1y52uWgAEc4dT.jpg",
+     "outlet": "IDF Official Website",
+     "caption_en": "IDF documentation confirming the elimination of Nafez Sabih.",
+     "caption_he": "תיעוד צה״ל המאשר את חיסולו של נאפז סביח.",
+     "credit_en": "Photo: IDF via Official Statement",
+     "credit_he": "תמונה: צה״ל דרך הודעה רשמית",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Official IDF/Shin Bet announcement graphic featuring a portrait of Nafez Sabih",
+     "context_reason": "The image is an official military-issued infographic confirming the identity and elimination of the subject mentioned in the story.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-06-1000/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY1wbazbEAA13sS.jpg",
+     "outlet": "Livefist / CtrlAltDefence",
+     "caption_en": "HAL leadership discussing Indian aerospace strategy.",
+     "caption_he": "הנהלת HAL דנה באסטרטגיית התעופה והחלל של הודו.",
+     "credit_en": "Photo: Livefist via CtrlAltDefence",
+     "credit_he": "תמונה: Livefist דרך CtrlAltDefence",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Defense podcast interview featuring industry experts discussing Indian aerospace programs",
+     "context_reason": "The image shows a panel discussion from a defense-focused podcast, which is relevant to the story about HAL leadership discussing indigenous aerospace strategy.",
+     "dimensions": "1101x1200",
+     "local_src": "img/2026-12-06-1000/B1.jpg"
+    },
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+     "caption_he": "ניתוח ביטחוני בוחן את השפעת הבינה המלאכותית והטכנולוגיות המתפתחות על הלוחמה המודרנית",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US military personnel operating specialized communications or control equipment",
+     "context_reason": "The image depicts US military personnel interacting with complex technical systems, which aligns with the story's focus on defense technology and modern warfare systems.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-06-1000/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85&w=768",
+     "outlet": "The War Zone",
+     "caption_en": "First Lt. Allia Martinez, 320th Missile Squadron missile combat crew commander and 2nd Lt. Benjamin Lenos, 320th MS deputy combat crew commander perform checks on the strategic automated command and control system in a launch control center",
+     "caption_he": "סקירה ביטחונית במבט לאחור בוחנת מגמות מבצעיות היסטוריות וסיקור תקשורתי",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US Air Force missile combat crew in a launch control center",
+     "context_reason": "The image depicts US military personnel operating strategic command and control systems, which is highly relevant to a retrospective review of military platforms and operational history.",
+     "dimensions": "768x432",
+     "local_src": "img/2026-12-06-1000/D1.jpg"
+    }
+   }
+  },
   "2026-12-06-0900": {
    "date": "2026-12-06",
    "slot": "0900",
