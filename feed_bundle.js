@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0500",
+ "updated_at": "2026-12-07-0600",
  "dates": [
+  "2026-12-07-0600",
   "2026-12-07-0500",
   "2026-12-07-0300",
   "2026-12-07-0200",
@@ -4900,6 +4901,232 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-0600": {
+   "date": "2026-12-07",
+   "slot": "0600",
+   "wstart": "2026-12-07T03:03:00Z",
+   "wend": "2026-12-07T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Taiwan expands maritime patrol capabilities with the commissioning of its largest ocean-going patrol vessel.",
+      "Home Front Command schedules routine siren testing in Kfar HaNassi.",
+      "Defense industry news remains focused on regional maritime expansion and domestic readiness."
+     ],
+     "he": [
+      "טייוואן מרחיבה את יכולות הסיור הימי שלה עם כניסתה לשירות של ספינת הסיור הגדולה ביותר שלה המיועדת לשיט באוקיינוס.",
+      "פיקוד העורף יקיים בדיקת צופרים שגרתית בכפר הנשיא.",
+      "חדשות התעשייה הביטחונית מתמקדות בהרחבת הנוכחות הימית באזור ובמוכנות המבצעית המקומית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TW",
+     "countryHe": "טייוואן",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "Taiwan Commissions Largest Siraya-Class Ocean-Going Patrol Vessel",
+      "he": "טייוואן משיקה את ספינת הסיור הגדולה ביותר שלה מסדרת Siraya"
+     },
+     "s": {
+      "en": "The Taiwan Coast Guard Administration has received its first 5,200-tonne Siraya-class patrol vessel. The ship is specifically designed for operations in high-latitude waters.",
+      "he": "משמר החופים של טייוואן קיבל את ספינת הסיור הראשונה מסדרת Siraya, בעלת הדחק של 5,200 טון. הספינה תוכננה במיוחד למשימות בקווי רוחב גבוהים."
+     },
+     "what": {
+      "en": "On November 18, 2026, the Taiwan Coast Guard Administration (CGA) officially took delivery of the first Siraya-class patrol vessel in Kaohsiung. At 5,200 tonnes, it surpasses the previous Chiayi-class (5,044 tonnes) as the largest vessel in the fleet, enhancing Taiwan's ability to conduct long-range maritime patrols.",
+      "he": "ב-18 בנובמבר 2026, קיבל משמר החופים של טייוואן (CGA) רשמית את ספינת הסיור הראשונה מסדרת Siraya בנמל קאושיונג. עם הדחק של 5,200 טון, היא עוקפת את סדרת Chiayi הקודמת (5,044 טון) והופכת לכלי השיט הגדול ביותר בצי, מה שמשפר את יכולתה של טייוואן לבצע סיורים ימיים ארוכי טווח."
+     },
+     "figs": {
+      "seller": "CSBC Corporation",
+      "buyer": "Taiwan Coast Guard",
+      "item": "Siraya-class Patrol Vessel",
+      "val": "N/A",
+      "deal_date": "2026-11-18",
+      "rep_date": "2026-12-07",
+      "en": "seller: CSBC Corporation · buyer: Taiwan Coast Guard · item: Siraya-class Patrol Vessel · deal_date: 2026-11-18 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: CSBC Corporation · רוכש/מפעיל: Taiwan Coast Guard · מערכת/פרויקט: Siraya-class Patrol Vessel · תאריך: 2026-11-18 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The vessel increases Taiwan's maritime presence and endurance in contested waters, supporting sovereignty claims and search-and-rescue operations.",
+      "he": "כלי השיט מגדיל את הנוכחות והשהות המבצעית של טייוואן במים שנויים במחלוקת, ומסייע בביסוס תביעות ריבונות ובמבצעי חיפוש והצלה."
+     },
+     "israel": {
+      "en": "No direct Israeli involvement reported in this procurement.",
+      "he": "לא דווח על מעורבות ישראלית ישירה בעסקה זו."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/taiwan-introduces-its-largest-ocean-going-coast-guard-ship-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 22.62,
+      "lng": 120.31,
+      "label_en": "Kaohsiung, Taiwan",
+      "label_he": "קאושיונג, טייוואן"
+     },
+     "systems": [
+      {
+       "name_en": "Siraya-class Patrol Vessel",
+       "name_he": "ספינת סיור מסדרת Siraya",
+       "manufacturer": "CSBC Corporation",
+       "country": "Taiwan",
+       "category_en": "Ocean-going Patrol Vessel",
+       "category_he": "ספינת סיור אוקיינית",
+       "specs_en": "5,200 tonnes displacement; designed for high-latitude operations.",
+       "specs_he": "הדחק של 5,200 טון; מיועדת לפעילות בקווי רוחב גבוהים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Siraya-696x392.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Civil Defense",
+     "typeHe": "הגנה אזרחית",
+     "h": {
+      "en": "Home Front Command Schedules Siren Test in Kfar HaNassi",
+      "he": "פיקוד העורף יקיים בדיקת צופרים בכפר הנשיא"
+     },
+     "s": {
+      "en": "The IDF Home Front Command will conduct a routine siren test today at 12:05 in Kfar HaNassi. Residents are advised that in the event of a real emergency, alerts will be issued via the Home Front Command app.",
+      "he": "פיקוד העורף יקיים היום בשעה 12:05 בדיקת צופרים שגרתית בכפר הנשיא. במקרה של התרעת אמת, יופעלו התראות ביישומון פיקוד העורף."
+     },
+     "what": {
+      "en": "As part of ongoing readiness maintenance, the Home Front Command is testing warning systems in the northern community of Kfar HaNassi. The test is scheduled for 12:05 local time.",
+      "he": "כחלק משמירה על מוכנות שוטפת, פיקוד העורף בוחן את מערכות ההתרעה ביישוב הצפוני כפר הנשיא. הבדיקה מתוכננת לשעה 12:05 (שעון מקומי)."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Siren System Test",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "item: Siren System Test · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Siren System Test · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Ensures operational readiness of civilian warning infrastructure in northern Israel.",
+      "he": "מבטיח את הכשירות המבצעית של תשתית ההתרעה האזרחית בצפון הארץ."
+     },
+     "israel": {
+      "en": "Direct IDF Home Front Command operation.",
+      "he": "פעילות ישירה של פיקוד העורף."
+     },
+     "src": [
+      {
+       "t": "idfonline",
+       "u": "https://x.com/idfonline/status/2129788549251715078"
+      }
+     ],
+     "geo": {
+      "lat": 32.96,
+      "lng": 35.58,
+      "label_en": "Kfar HaNassi, Israel",
+      "label_he": "כפר הנשיא, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-0600__a1",
+       "name_en": "Siren System Test",
+       "name_he": "Siren System Test (הגנה אזרחית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Siren System Test · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "מערכת/פרויקט: Siren System Test · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Taiwan's naval expansion and potential regional reactions.",
+     "Track Home Front Command readiness exercises across northern Israel.",
+     "Watch for further developments in maritime patrol vessel procurement in the Indo-Pacific.",
+     "Observe any updates regarding regional siren testing protocols."
+    ],
+    "he": [
+     "מעקב אחר ההתרחבות הימית של טייוואן ותגובות אזוריות פוטנציאליות.",
+     "מעקב אחר תרגילי מוכנות של פיקוד העורף ברחבי צפון ישראל.",
+     "מעקב אחר התפתחויות נוספות ברכש ספינות סיור ימיות באזור האינדו-פסיפי.",
+     "מעקב אחר עדכונים בנוגע לפרוטוקולי בדיקת צופרים אזוריים."
+    ]
+   },
+   "edition_key": "2026-12-07-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Siraya-696x392.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Siraya is the first of a new class of ocean-going patrol vessels built for Taiwan’s Coast Guard Administration. (Taiwan CGA)",
+     "caption_he": "טייוואן משיקה את ספינת הסיור הגדולה ביותר שלה מסדרת Siraya",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Taiwan Coast Guard Siraya-class patrol vessel at sea",
+     "context_reason": "The image clearly depicts the specific Siraya-class patrol vessel mentioned in the headline and summary.",
+     "dimensions": "696x392",
+     "local_src": "img/2026-12-07-0600/D1.jpg"
+    }
+   }
+  },
   "2026-12-07-0500": {
    "date": "2026-12-07",
    "slot": "0500",
