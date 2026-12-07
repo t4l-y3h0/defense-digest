@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1130",
+ "updated_at": "2026-12-07-1200",
  "dates": [
+  "2026-12-07-1200",
   "2026-12-07-1130",
   "2026-12-07-1000",
   "2026-12-07-0900",
@@ -4906,6 +4907,592 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-1200": {
+   "date": "2026-12-07",
+   "slot": "1200",
+   "wstart": "2026-12-07T09:03:00Z",
+   "wend": "2026-12-07T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Rheinmetall unveiled a new turret design for the IRIS-T SLS air defense system as part of Germany's NNbS program.",
+      "NATO is transitioning Baltic air defense from a policing mission to an 'integrated shield' following increased Russian activity.",
+      "New technical data for Russia's S-71 drone-missile family reveals a maximum weight of 1,100 kg and a 290 km range.",
+      "Ukraine's HUR identified foreign components and specific manufacturers behind Russia's Molniya strike drones."
+     ],
+     "he": [
+      "ריינמטאל חשפה תצורת צריח חדשה למערכת ההגנה האווירית IRIS-T SLS, כחלק מתוכנית ה-NNbS הגרמנית.",
+      "נאט״ו משנה את מתכונת ההגנה האווירית במדינות הבלטיות ממשימת שיטור אווירי ל׳מגן משולב׳, בעקבות התגברות הפעילות הרוסית.",
+      "נתונים טכניים חדשים על משפחת הכטב״מים-טילים S-71 של רוסיה חושפים משקל המראה מרבי של 1,100 ק״ג וטווח של 290 ק״מ.",
+      "מינהלת המודיעין הראשית של אוקראינה (HUR) זיהתה רכיבים זרים ויצרנים ספציפיים המשמשים לייצור כטב״מי התקיפה הרוסיים מסוג Molniya."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Rheinmetall Unveils New Turret Design for IRIS-T SLS Air Defense System",
+      "he": "ריינמטאל חושפת תצורת צריח חדשה למערכת ההגנה האווירית IRIS-T SLS"
+     },
+     "s": {
+      "en": "Rheinmetall publicly demonstrated the IRIS-T SLS (Short Range) air defense tank with a redesigned turret for the Bundeswehr's NNbS program.",
+      "he": "ריינמטאל הציגה בפומבי את מערכת ההגנה האווירית המתנייעת IRIS-T SLS (לטווח קצר) עם צריח בתצורה מחודשת, עבור תוכנית ה-NNbS של הבונדסוור."
+     },
+     "what": {
+      "en": "During a ceremony for the Army Air Defense Corps, Rheinmetall showcased the latest iteration of the IRIS-T SLS mounted on a Boxer 8x8 vehicle. The new turret design optimizes sensor integration and missile launch parameters for the 'Nah- und Nächstbereichsschutz' (NNbS) project, which aims to close capability gaps in short and very short-range mobile air defense.",
+      "he": "במהלך טקס של מערך ההגנה האווירית של צבא גרמניה, הציגה ריינמטאל את הגרסה העדכנית של ה-IRIS-T SLS המותקנת על גבי רכב בוקסר 8x8. תצורת הצריח החדשה מייעלת את שילוב החיישנים ואת פרמטרי שיגור הטילים עבור פרויקט ה-NNbS, שנועד לסגור פערים ביכולות הגנה אווירית ניידת לטווח קצר וקצר מאוד (VSHORAD)."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Bundeswehr",
+      "item": "IRIS-T SLS Flarakpanzer",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Rheinmetall · buyer: Bundeswehr · item: IRIS-T SLS Flarakpanzer · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Bundeswehr · מערכת/פרויקט: IRIS-T SLS Flarakpanzer · היקף: Undisclosed · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The NNbS program is critical for Germany's contribution to NATO's integrated air defense, providing mobile protection for ground forces against drones, helicopters, and cruise missiles.",
+      "he": "תוכנית ה-NNbS חיונית לתרומתה של גרמניה למערך ההגנה האווירית המשולב של נאט״ו, והיא מספקת הגנה ניידת לכוחות הקרקע מפני כטב״מים, מסוקים וטילי שיוט."
+     },
+     "israel": {
+      "en": "The IRIS-T SLS competes globally with Rafael's SPYDER system; developments in German turret design influence the technical benchmarks for mobile short-range air defense (SHORAD) solutions.",
+      "he": "מערכת ה-IRIS-T SLS מתחרה בשוק העולמי במערכת ה-SPYDER של רפאל; ההתפתחויות בתצורת הצריח הגרמני משפיעות על רף הביצועים הטכני (Benchmarks) עבור פתרונות הגנה אווירית ניידת לטווח קצר (SHORAD)."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/rheinmetall-zeigt-erstmals-flarakpanzer-iris-t-sls-mit-neuem-turmdesign/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "IRIS-T SLS",
+       "name_he": "IRIS-T SLS",
+       "manufacturer": "Diehl Defence / Rheinmetall",
+       "country": "Germany",
+       "category_en": "Short-Range Air Defense System",
+       "category_he": "מערכת הגנה אווירית לטווח קצר",
+       "specs_en": "Mounted on Boxer 8x8; utilizes IRIS-T infrared homing missiles; integrated with Hensoldt Spexer radar.",
+       "specs_he": "מותקנת על גבי בוקסר 8x8; משתמשת בטילי IRIS-T עם ביות תת-אדום; משולבת עם מכ״ם Spexer של הנסולט."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Rheinmetall-zeigt-erstmals-Flarakpanzer-IRIS-T-SLS-mit-neuem-Turmdesign_Bilder_Lars-Hoffmann.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "NATO",
+     "countryHe": "נאט״ו",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "UPDATE: NATO Upgrades Baltic Air Defense to Integrated Shield Status",
+      "he": "עדכון: נאט״ו משדרגת את מערך ההגנה האווירית במדינות הבלטיות למעמד של ׳מגן משולב׳"
+     },
+     "s": {
+      "en": "Following recent intercepts, NATO is shifting its Baltic mission from temporary air policing to a permanent integrated shield against drones and missiles.",
+      "he": "בעקבות היירוטים האחרונים, נאט״ו משנה את אופי המשימה במדינות הבלטיות משיטור אווירי זמני למערך ׳מגן משולב׳ קבוע נגד כטב״מים וטילים."
+     },
+     "what": {
+      "en": "The upgrade involves the deployment of additional ground-based air defense systems and enhanced sensor networks to create a continuous defensive posture. This shift responds to increased Russian transponder-off flights and drone incursions in the region.",
+      "he": "השדרוג כולל פריסת מערכות הגנה אווירית קרקעיות נוספות ורשתות חיישנים משופרות ליצירת היערכות הגנתית רציפה. המהלך מגיע בתגובה לעלייה בטיסות רוסיות המבוצעות ללא משדרים (Transponders) ובחדירות כטב״מים לאזור."
+     },
+     "figs": {
+      "item": "Integrated Air Defense Shield",
+      "rep_date": "2026-12-07",
+      "en": "item: Integrated Air Defense Shield · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Integrated Air Defense Shield · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Transitioning to an integrated shield signifies a move toward a more combat-ready and persistent defensive architecture on NATO's eastern flank.",
+      "he": "המעבר למודל ׳מגן משולב׳ מסמל מעבר לארכיטקטורת הגנה קבועה ובעלת מוכנות גבוהה יותר ללחימה באגף המזרחי של נאט״ו."
+     },
+     "israel": {
+      "en": "Israeli defense firms often provide the radar and electronic warfare components used in NATO's integrated defense architectures.",
+      "he": "חברות ביטחוניות ישראליות מספקות לעיתים קרובות את רכיבי המכ״ם והלוחמה האלקטרונית (ל״א) המשולבים במערכי ההגנה של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/nato-upgrades-baltic-air-defence-into-integrated-shield-against-drones-aircraft-and-missiles/"
+      }
+     ],
+     "geo": {
+      "lat": 59.25,
+      "lng": 24.21,
+      "label_en": "Ämari Air Base, Estonia",
+      "label_he": "בסיס חיל האוויר אמארי, אסטוניה"
+     },
+     "systems": [
+      {
+       "name_en": "Eurofighter Typhoon",
+       "name_he": "יורופייטר טייפון",
+       "manufacturer": "Eurofighter GmbH",
+       "country": "Europe",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/NATO-upgrades-Baltic-air-defence-into-integrated-shield-against-drones-aircraft-and-missiles-.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe",
+     "update_of": {
+      "edition": "2026-12-07-0500",
+      "id": "A1",
+      "uid": "2026-12-07-0500__A1",
+      "date": "2026-12-07",
+      "h": {
+       "en": "German Eurofighter Typhoons Scramble for NATO QRA Over Baltic Sea",
+       "he": "מטוסי יורופייטר טייפון גרמניים הוזנקו במסגרת כוננות יירוט (QRA) של נאט״ו מעל הים הבלטי."
+      },
+      "prev_summary": {
+       "en": "German Eurofighter Typhoons intercepted five Russian aircraft over the Baltic Sea as part of NATO's air policing mission.",
+       "he": "מטוסי יורופייטר טייפון גרמניים יירטו חמישה כלי טיס רוסיים מעל הים הבלטי במסגרת משימת שיטור האוויר של נאט״ו."
+      },
+      "new_info": {
+       "en": "NATO is upgrading its Baltic mission to a permanent Integrated Shield status to counter drone and missile threats.",
+       "he": "נאט״ו משדרגת את המשימה בים הבלטי למעמד של ״מגן משולב״ קבוע למענה נגד איומי כטב״מים וטילים."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "UCAV / Cruise Missile",
+     "typeHe": "כטב״ם תקיפה / טיל שיוט",
+     "h": {
+      "en": "UPDATE: Technical Specs Revealed for Russian S-71 Jet-Powered Strike Drones",
+      "he": "עדכון: נחשפו מפרטים טכניים של כטב״מי התקיפה הסילוניים הרוסיים מסוג S-71"
+     },
+     "s": {
+      "en": "Rostec has disclosed technical details for the S-71 family, confirming the largest variant weighs 1,100 kg and features a 290 km operational range.",
+      "he": "תאגיד ׳רוסטק׳ חשף פרטים טכניים על משפחת ה-S-71, ואישר כי הגרסה הגדולה ביותר שוקלת 1,100 ק״ג ובעלת טווח מבצעי של 290 ק״מ."
+     },
+     "what": {
+      "en": "New promotional data from Airshow China 2026 details four versions of the S-71: two S-71K (Kovyor) and two S-71M (Monokhrom). The S-71K is designed as an air-launched, jet-powered loitering munition or cruise missile, while the S-71M features more advanced stealth and seeker capabilities. Rostec claims these systems are already seeing operational use in Ukraine.",
+      "he": "נתונים שיווקיים חדשים מתערוכת Airshow China 2026 מפרטים ארבע גרסאות של ה-S-71: שתיים מדגם S-71K (קובייר) ושתיים מדגם S-71M (מונוכרום). ה-S-71K תוכנן כחימוש משוטט סילוני או כטיל שיוט המשוגר מהאוויר, בעוד ה-S-71M כולל יכולות חמקנות וראש ביות מתקדמים יותר. ברוסטק טוענים כי מערכות אלו כבר נמצאות בשימוש מבצעי באוקראינה."
+     },
+     "figs": {
+      "item": "S-71K Strike Drone",
+      "weight": "1,100 kg",
+      "range": "290 km",
+      "rep_date": "2026-12-07",
+      "en": "item: S-71K Strike Drone · weight: 1,100 kg · range: 290 km · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: S-71K Strike Drone · weight: 1,100 kg · range: 290 km · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The S-71 represents Russia's push to bridge the gap between traditional cruise missiles and low-cost loitering munitions using jet propulsion for high-speed strikes.",
+      "he": "ה-S-71 מייצג את המאמץ הרוסי לגשר על הפער שבין טילי שיוט מסורתיים לחימוש משוטט זול, תוך שימוש בהנעה סילונית לביצוע תקיפות במהירות גבוהה."
+     },
+     "israel": {
+      "en": "The proliferation of jet-powered loitering munitions is a key threat vector monitored by Israel, particularly regarding potential technology transfers to regional proxies.",
+      "he": "התפשטות החימוש המשוטט מונע הסילון מהווה וקטור איום מרכזי המנוטר על ידי ישראל, בדגש על העברות טכנולוגיה פוטנציאליות לשלוחים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russia-shows-s-71-drone-missiles-at-chinas-biggest-airshow/"
+      }
+     ],
+     "geo": {
+      "lat": 22.006,
+      "lng": 113.484,
+      "label_en": "Zhuhai Airshow, China",
+      "label_he": "תערוכת האוויר ז׳וחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "S-71K Kovyor",
+       "name_he": "S-71K קובייר",
+       "manufacturer": "Sukhoi / Rostec",
+       "country": "Russia",
+       "category_en": "Jet-Powered Loitering Munition",
+       "category_he": "חימוש משוטט סילוני"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3910.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "S-71K strike drone displayed at Airshow China 2026.",
+     "photo_caption_he": "כטב״ם תקיפה מדגם S-71K מוצג בתערוכת האוויר בסין 2026.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-0900",
+      "id": "B1",
+      "uid": "2026-12-06-0900__B1",
+      "date": "2026-12-06",
+      "h": {
+       "en": "UAC Sukhoi S-71K Spotted at Airshow China 2026",
+       "he": "הכטב״ם S-71K מתוצרת סוחוי נצפה בתערוכת Airshow China 2026"
+      },
+      "prev_summary": {
+       "en": "The Russian Sukhoi S-71K collaborative combat drone was spotted for the first time at the Zhuhai airshow.",
+       "he": "כטב״ם הקרב הרוסי סוחוי S-71K נצפה לראשונה בתערוכה האווירית בג׳והאי שבסין."
+      },
+      "new_info": {
+       "en": "Rostec released specific technical specifications for the S-71 family, including a weight of 1,100 kg and a range of 290 km.",
+       "he": "חברת רוסטק חשפה מפרטים טכניים עבור משפחת ה-S-71, הכוללים משקל של 1,100 ק״ג וטווח מבצעי של 290 ק״מ."
+      }
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Intelligence / UAS",
+     "typeHe": "מודיעין / כטב״ם",
+     "h": {
+      "en": "Ukraine Intelligence Identifies Foreign Components in Russian Molniya Drones",
+      "he": "המודיעין האוקראיני מזהה רכיבים זרים בכטב״מי ה-Molniya הרוסיים."
+     },
+     "s": {
+      "en": "Ukraine's HUR released a detailed report on the Russian Molniya drone, naming involved manufacturers and identifying critical foreign-made electronic components.",
+      "he": "ה-HUR האוקראיני פרסם דו״ח מפורט על כטב״ם ה-Molniya הרוסי, שבו צוינו שמות היצרנים המעורבים וזוהו רכיבים אלקטרוניים קריטיים מתוצרת חוץ."
+     },
+     "what": {
+      "en": "The Main Intelligence Directorate (HUR) of Ukraine published data on the supply chains for the Molniya drone, a small strike platform. The report includes names of Russian employees and companies involved in production, as well as a list of Western and Asian components found in downed units, highlighting ongoing sanctions evasion.",
+      "he": "מינהלת המודיעין הראשית (HUR) של אוקראינה פרסמה נתונים על שרשראות האספקה של כטב״ם ה-Molniya, פלטפורמת תקיפה קטנה. הדו״ח כולל שמות של עובדים וחברות רוסיות המעורבות בייצור, וכן רשימת רכיבים מערביים ואסיאתיים שנמצאו בכלים שהופלו, דבר המדגיש את המשך עקיפת הסנקציות."
+     },
+     "figs": {
+      "item": "Molniya Drone",
+      "rep_date": "2026-12-07",
+      "en": "item: Molniya Drone · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Molniya Drone · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Exposing the technical DNA of Russian drones allows for better electronic warfare countermeasures and provides evidence for tightening international export controls.",
+      "he": "חשיפת ה-DNA הטכני של כטב״מים רוסיים מאפשרת פיתוח אמצעי נגד יעילים יותר בלוחמה אלקטרונית ומספקת ראיות להידוק בקרת הייצוא הבינלאומית."
+     },
+     "israel": {
+      "en": "Israel monitors these intelligence releases to understand the evolving electronic warfare landscape and the types of commercial-off-the-shelf (COTS) components being weaponized.",
+      "he": "ישראל מנטרת פרסומי מודיעין אלו כדי להבין את נוף הלוחמה האלקטרונית המתפתח ואת סוגי הרכיבים האזרחיים (COTS) שהופכים לאמצעי לחימה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192492-foreign-components-manufacturers-modifications-ukraines-intelligence-reveals-details-of-russias-molniya-drone.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Molniya",
+       "name_he": "מולניה",
+       "country": "Russia",
+       "category_en": "Small Strike Drone",
+       "category_he": "כטב״ם תקיפה קטן"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796633144-771.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Russian Molniya drone components analyzed by Ukrainian intelligence.",
+     "photo_caption_he": "רכיבי כטב״ם Molniya רוסי שנותחו על ידי המודיעין האוקראיני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Maritime Policy",
+     "typeHe": "מדיניות ימית",
+     "h": {
+      "en": "French Navy Proposes Updating Maritime Encounter Codes to Include Uncrewed Systems",
+      "he": "הצי הצרפתי מציע לעדכן את קוד המפגשים הימיים כך שיכלול מערכות בלתי מאוישות."
+     },
+     "s": {
+      "en": "Following the Western Pacific Naval Symposium, France is pushing to update the Code for Unplanned Encounters at Sea (CUES) to cover drones and undersea cables.",
+      "he": "בעקבות הסימפוזיון הימי של מערב האוקיינוס השקט, צרפת פועלת לעדכון קוד המפגשים הבלתי מתוכננים בים (CUES) כך שיחול גם על כטב״מים וכבלים תת-ימיים."
+     },
+     "what": {
+      "en": "French Navy Captain Geoffroy detailed plans to modernize CUES, a non-binding agreement designed to prevent accidents between naval vessels. The proposed updates aim to establish protocols for interactions involving uncrewed surface and underwater vehicles (USVs/UUVs) and to strengthen the protection of critical undersea infrastructure.",
+      "he": "קפטן ג׳ופרואה מהצי הצרפתי פירט תוכניות למודרניזציה של ה-CUES, הסכם לא מחייב שנועד למנוע תאונות בין כלי שיט צבאיים. העדכונים המוצעים שואפים לקבוע פרוטוקולים לאינטראקציות הכוללות כלי שיט בלתי מאוישים (USV) וכלי שיט תת-ימיים בלתי מאוישים (UUV), ולחזק את ההגנה על תשתיות תת-ימיות קריטיות."
+     },
+     "figs": {
+      "item": "CUES Update Proposal",
+      "rep_date": "2026-12-07",
+      "en": "item: CUES Update Proposal · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: CUES Update Proposal · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "As uncrewed systems become ubiquitous in naval operations, clear international protocols are necessary to avoid miscalculation and escalation in contested waters.",
+      "he": "ככל שמערכות בלתי מאוישות הופכות לנפוצות במבצעים ימיים, נדרשים פרוטוקולים בינלאומיים ברורים כדי למנוע טעויות בחישוב והסלמה במים שנויים במחלוקת."
+     },
+     "israel": {
+      "en": "Israel's Navy, which increasingly utilizes uncrewed systems for ISR and defense, has a direct interest in international standards for maritime drone encounters.",
+      "he": "לחיל הים הישראלי, המשתמש יותר ויותר במערכות בלתי מאוישות לאיסוף מודיעין ולהגנה, יש עניין ישיר בתקנים בינלאומיים למפגשי כטב״מים ימיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/"
+      }
+     ],
+     "geo": {
+      "lat": -17.535,
+      "lng": -149.567,
+      "label_en": "Papeete, French Polynesia",
+      "label_he": "פאפיטי, פולינזיה הצרפתית"
+     },
+     "systems": [
+      {
+       "name_en": "Uncrewed Surface Vehicles (USV)",
+       "name_he": "כלי שיט בלתי מאוישים (כשב״ם)",
+       "category_en": "Naval Uncrewed Systems",
+       "category_he": "מערכות ימיות בלתי מאוישות"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-WPNS-26-gp-MN.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: French Navy via Naval News",
+     "photo_credit_he": "תמונה: הצי הצרפתי דרך Naval News",
+     "photo_caption_en": "French Navy representatives at the WPNS summit in Papeete.",
+     "photo_caption_he": "נציגי הצי הצרפתי בפסגת ה-WPNS בפאפיטי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Defense",
+     "typeHe": "הגנה בחלל",
+     "h": {
+      "en": "U.S. Advances Space-Based Interceptor and ASAT Technology Development",
+      "he": "ארה״ב מקדמת פיתוח טכנולוגיות מיירטים מבוססי חלל ונשק נגד לוויינים."
+     },
+     "s": {
+      "en": "The U.S. is reportedly accelerating the development of space-based interceptors and anti-satellite (ASAT) weapons to counter orbital threats.",
+      "he": "דווח כי ארה״ב מאיצה את הפיתוח של מיירטים מבוססי חלל ונשק נגד לוויינים (ASAT) כדי להתמודד עם איומים במסלול."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via X",
+       "u": "https://x.com/KomissarWhipla/status/2129865155626348771"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 38.787,
+      "lng": -77.1931,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1200__a3",
+       "name_en": "Space Defense",
+       "name_he": "הגנה בחלל",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted.",
+     "Country focus: Germany (A1), NATO/Baltic (A2), Russia (B1), Ukraine (B2), France (D1), USA (A3).",
+     "Deduplication: S-71 and NATO Baltic items updated with materially new technical and strategic facts."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (A1), נאט״ו/בלטיות (A2), רוסיה (B1), אוקראינה (B2), צרפת (D1), ארה״ב (A3).",
+     "מניעת כפילויות: פריטי ה-S-71 וההגנה הבלטית עודכנו עם עובדות טכניות ואסטרטגיות חדשות מהותית."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Potential Russian Sarmat ICBM test following social media reports.",
+     "Implementation of NATO's 'Integrated Shield' in the Baltic states.",
+     "International response to the French proposal for uncrewed maritime encounter codes.",
+     "Further technical disclosures regarding Russian S-71 variants at Zhuhai."
+    ],
+    "he": [
+     "ניסוי פוטנציאלי בטיל סרמט (Sarmat) הרוסי בעקבות דיווחים ברשתות החברתיות.",
+     "יישום ׳המגן המשולב׳ של נאט״ו במדינות הבלטיות.",
+     "תגובה בינלאומית להצעה הצרפתית לקוד מפגשים ימיים למערכות בלתי מאוישות.",
+     "חשיפות טכניות נוספות בנוגע לגרסאות ה-S-71 הרוסיות בז׳וחאי."
+    ]
+   },
+   "edition_key": "2026-12-07-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Rheinmetall-zeigt-erstmals-Flarakpanzer-IRIS-T-SLS-mit-neuem-Turmdesign_Bilder_Lars-Hoffmann.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Im Rahmen des Vorhabens Luftverteidigungssystem Nah- und Nächstbereichsschutz (NNbS) werden bei der Bundeswehr mehrere unterschiedliche Flugabwehrsysteme eingeführt, darunter auch der sogenannte Flarakpanzer IRIS-T SLS, den Rheinmetall am heutigen Montag im Rahmen des Aufstellungsappells der Heeresflugabwehrtruppe erstmals öffentlich zeigte.",
+     "caption_he": "ריינמטאל חושפת תצורת צריח חדשה למערכת ההגנה האווירית IRIS-T SLS",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rheinmetall IRIS-T SLS air defense vehicle with new turret design",
+     "context_reason": "The image directly depicts the specific military hardware mentioned in the headline and summary, showing the IRIS-T SLS system on a Boxer chassis.",
+     "dimensions": "1600x953",
+     "local_src": "img/2026-12-07-1200/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/NATO-upgrades-Baltic-air-defence-into-integrated-shield-against-drones-aircraft-and-missiles-.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Eurofighter Typhoon jets defending the Baltic states for NATO have had a busy few months, shooting down a drone in August and intercepting a Russian aircraft flying with its transponder off in early December. The incidents came as Italy and Germany rotated their fighters through the region, and as the alliance turns its long-standing air policing mission into a wider Integrated Air and Missile Defence (IAMD) system.",
+     "caption_he": "עדכון: נאט״ו משדרגת את מערך ההגנה האווירית במדינות הבלטיות למעמד של ׳מגן משולב׳",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Italian Air Force Eurofighter Typhoon on a runway",
+     "context_reason": "The image depicts a Eurofighter Typhoon, which is the specific aircraft mentioned in the story context as being used for NATO Baltic air policing.",
+     "dimensions": "1200x801",
+     "local_src": "img/2026-12-07-1200/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3910.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "S-71K strike drone displayed at Airshow China 2026.",
+     "caption_he": "כטב״ם תקיפה מדגם S-71K מוצג בתערוכת האוויר בסין 2026.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the Russian S-71 drone",
+     "context_reason": "The image shows a scale model of the S-71 drone, which is the specific subject of the article.",
+     "dimensions": "1400x1050",
+     "local_src": "img/2026-12-07-1200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796633144-771.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian Molniya drone components analyzed by Ukrainian intelligence.",
+     "caption_he": "רכיבי כטב״ם Molniya רוסי שנותחו על ידי המודיעין האוקראיני.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Russian Molniya drone in flight",
+     "context_reason": "The image depicts a fixed-wing drone consistent with the Molniya system discussed in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-1200/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-WPNS-26-gp-MN.jpg",
+     "outlet": "Naval News",
+     "caption_en": "French Navy representatives at the WPNS summit in Papeete.",
+     "caption_he": "נציגי הצי הצרפתי בפסגת ה-WPNS בפאפיטי.",
+     "credit_en": "Photo: French Navy via Naval News",
+     "credit_he": "תמונה: הצי הצרפתי דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Group photo of naval officers at the Western Pacific Naval Symposium",
+     "context_reason": "The image depicts the official naval leadership gathering at the summit where the CUES update proposal was discussed, making it highly relevant to the story context.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-07-1200/D1.jpg"
+    }
+   }
+  },
   "2026-12-07-1130": {
    "date": "2026-12-07",
    "slot": "1130",
