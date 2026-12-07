@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1200",
+ "updated_at": "2026-12-07-1300",
  "dates": [
+  "2026-12-07-1300",
   "2026-12-07-1200",
   "2026-12-07-1130",
   "2026-12-07-1000",
@@ -4907,6 +4908,506 @@
   }
  ],
  "digests": {
+  "2026-12-07-1300": {
+   "date": "2026-12-07",
+   "slot": "1300",
+   "wstart": "2026-12-07T10:03:00Z",
+   "wend": "2026-12-07T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "NATO's NSPA signs framework agreement with Germany's Quantum Systems for Twister VTOL reconnaissance drones.",
+      "U.S. Navy CNO reviews 'Blackbeard' hypersonic maritime strike missile development at Castelion.",
+      "Germany expands front-line medical capabilities with 16 additional Rheinmetall Role 2B mobile units."
+     ],
+     "he": [
+      "סוכנות הרכש של נאט״ו (NSPA) חתמה על הסכם מסגרת עם חברת Quantum Systems הגרמנית לאספקת כטב״מי סיור מסוג Twister בעלי יכולת המראה ונחיתה אנכית (VTOL).",
+      "ראש המבצעים הימיים (CNO) של הצי האמריקני בחן את פיתוח הטיל ההיפר-קולי לתקיפה ימית 'Blackbeard' במתקני חברת Castelion.",
+      "גרמניה מרחיבה את יכולות הרפואה בקו החזית באמצעות רכש של 16 יחידות רפואיות ניידות נוספות בתקן Role 2B מתוצרת Rheinmetall."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "UAS",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "NATO NSPA Signs Framework Agreement with Quantum Systems for Twister Reconnaissance Drones",
+      "he": "סוכנות ה-NSPA של נאט״ו חתמה על הסכם מסגרת עם חברת Quantum Systems לאספקת כטב״מי סיור מסוג Twister"
+     },
+     "s": {
+      "en": "The NATO Support and Procurement Agency (NSPA) has established a framework for the procurement of Twister VTOL drones to support the Alliance Ground Surveillance program. The German-made systems will provide tactical reconnaissance and surveillance capabilities across NATO operations.",
+      "he": "סוכנות התמיכה והרכש של נאט״ו (NSPA) גיבשה מסגרת לרכישת כטב״מי Twister בעלי יכולת המראה ונחיתה אנכית (VTOL) לתמיכה בתוכנית ה-Alliance Ground Surveillance (AGS). המערכות מתוצרת גרמניה יספקו יכולות סיור ותצפית טקטיות במבצעי נאט״ו."
+     },
+     "what": {
+      "en": "Quantum Systems announced the framework agreement with NSPA for the Twister reconnaissance drone. The contract was awarded under the 'Alliance Ground Surveillance' (AGS) program, facilitating streamlined procurement for NATO member states. The Twister is a high-endurance VTOL platform designed for persistent surveillance in complex environments.",
+      "he": "חברת Quantum Systems הודיעה על חתימת הסכם מסגרת עם סוכנות ה-NSPA עבור כטב״ם הסיור Twister. החוזה הוענק במסגרת תוכנית ה-Alliance Ground Surveillance (AGS), המפשטת את הליכי הרכש עבור המדינות החברות בנאט״ו. ה-Twister הוא פלטפורמת VTOL בעלת שהייה ממושכת, המיועדת למשימות תצפית רציפה בסביבות מורכבות."
+     },
+     "figs": {
+      "seller": "Quantum Systems",
+      "buyer": "NATO NSPA",
+      "item": "Twister VTOL UAS",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Quantum Systems · buyer: NATO NSPA · item: Twister VTOL UAS · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Quantum Systems · רוכש/מפעיל: NATO NSPA · מערכת/פרויקט: Twister VTOL UAS · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "This agreement solidifies Quantum Systems' position as a key supplier for NATO's tactical drone requirements and enhances the alliance's integrated ground surveillance architecture with modern VTOL technology.",
+      "he": "הסכם זה מבצר את מעמדה של Quantum Systems כספקית מפתח למענה על דרישות הכטב״מים הטקטיים של נאט״ו, ומחזק את מערך המודיעין הקרקעי המשולב של הברית באמצעות טכנולוגיית VTOL מודרנית."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit Systems and Aeronautics (Rafael) compete in the same tactical VTOL market within Europe; this framework agreement represents significant competition for Israeli solutions in NATO procurement channels.",
+      "he": "חברות ישראליות דוגמת אלביט מערכות ואירונאוטיקס (מקבוצת רפאל) מתחרות באותו שוק VTOL טקטי באירופה; הסכם מסגרת זה מציב תחרות משמעותית לפתרונות הישראליים בערוצי הרכש של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/aufklaerungsdrohne-twister-nspa-schliesst-rahmenvertrag-mit-quantum-systems/"
+      }
+     ],
+     "geo": {
+      "lat": 48.1351,
+      "lng": 11.582,
+      "label_en": "Munich, Germany",
+      "label_he": "מינכן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Twister",
+       "name_he": "Twister",
+       "manufacturer": "Quantum Systems",
+       "country": "Germany",
+       "category_en": "VTOL Reconnaissance UAS",
+       "category_he": "כטב״ם סיור VTOL",
+       "specs_en": "Vertical Take-Off and Landing; optimized for tactical reconnaissance; integrated into NATO AGS program.",
+       "specs_he": "המראה ונחיתה אנכית; מותאם לסיור טקטי; משולב בתוכנית ה-AGS של נאט״ו."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Aufklaerungsdrohne-Twister_Bild_Quantum-Systems.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Support Platforms",
+     "typeHe": "פלטפורמות סיוע",
+     "h": {
+      "en": "Germany Orders 16 Additional Role 2B Protected Medical Units from Rheinmetall",
+      "he": "גרמניה הזמינה 16 יחידות רפואיות ממוגנות נוספות בתקן Role 2B מחברת Rheinmetall"
+     },
+     "s": {
+      "en": "The German Bundeswehr has awarded Rheinmetall a contract for 16 additional 'NATO Role 2B' mobile medical facilities. These highly mobile, protected units provide life-saving emergency surgery and intensive care capabilities near the front lines.",
+      "he": "הבונדסוור (צבא גרמניה) העניק ל-Rheinmetall חוזה לאספקת 16 מתקנים רפואיים ניידים נוספים בתקן 'NATO Role 2B'. יחידות ממוגנות וניידות אלו מספקות יכולות כירורגיית חירום וטיפול נמרץ מציל חיים בקרבת קווי החזית."
+     },
+     "what": {
+      "en": "Rheinmetall received its largest military medical contract to date from the Bundeswehr for 16 Role 2B units. These facilities are designed to be rapidly deployed and provide advanced medical support, including surgical intervention, in high-threat environments. The deal is valued in the hundreds of millions of euros.",
+      "he": "חברת Rheinmetall זכתה בחוזה הרפואי-צבאי הגדול ביותר שלה עד כה מהבונדסוור לאספקת 16 יחידות Role 2B. מתקנים אלו תוכננו לפריסה מהירה ומספקים מענה רפואי מתקדם, כולל התערבות כירורגית, בסביבות מאוימות. שווי העסקה נאמד במאות מיליוני אירו."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Germany (Bundeswehr)",
+      "item": "Role 2B Medical Units",
+      "val": "EUR 300M+",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Rheinmetall · buyer: Germany (Bundeswehr) · item: Role 2B Medical Units · val: EUR 300M+ · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Germany (Bundeswehr) · מערכת/פרויקט: Role 2B Medical Units · היקף: EUR 300M+ · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "This procurement addresses a critical gap in mobile medical support for high-intensity conflict, ensuring that NATO-standard trauma care can be maintained during rapid maneuvers.",
+      "he": "רכש זה נותן מענה לפער קריטי במענה הרפואי הנייד בעימותים בעצימות גבוהה, ומבטיח את שימור רמת הטיפול בטראומה לפי תקני נאט״ו גם במהלך תמרונים מהירים."
+     },
+     "israel": {
+      "en": "Rheinmetall is a major strategic partner for Israeli defense companies; the expansion of its mobile platform portfolio often involves integration opportunities for Israeli-made sensors or protection systems.",
+      "he": "חברת Rheinmetall היא שותפה אסטרטגית מרכזית עבור התעשיות הביטחוניות בישראל; הרחבת סל הפלטפורמות הניידות שלה מייצרת לעיתים קרובות הזדמנויות לשילוב חיישנים או מערכות מיגון מתוצרת ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/germany-orders-16-more-role-2b-units-in-rheinmetalls-largest-military-medical-contract/"
+      }
+     ],
+     "geo": {
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "label_en": "Dusseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "NATO Role 2B Medical Unit",
+       "name_he": "יחידה רפואית Role 2B",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Mobile Protected Medical Facility",
+       "category_he": "מתקן רפואי ממוגן נייד",
+       "specs_en": "Emergency surgery; intensive care; highly mobile; NATO Role 2B compliant.",
+       "specs_he": "ניתוחי חירום; טיפול נמרץ; ניידות גבוהה; עמידה בתקן Role 2B של נאט״ו."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Germany-orders-16-more-Role-2B-units-in-Rheinmetalls-largest-military-medical-contract.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Hypersonic Weapons",
+     "typeHe": "נשק היפר-קולי",
+     "h": {
+      "en": "UPDATE: U.S. Navy Chief Reviews 'Blackbeard' Hypersonic Maritime Strike Missile at Castelion",
+      "he": "עדכון: מפקד הצי האמריקני בחן את פיתוח הטיל ההיפר-קולי לתקיפה ימית 'Blackbeard' במתקני Castelion"
+     },
+     "s": {
+      "en": "CNO Admiral Daryl Caudle's visit to Castelion confirmed the development of the 'Blackbeard' hypersonic missile. The system is being designed for deployment from F/A-18 Super Hornets, HIMARS launchers, and Uncrewed Surface Vessels (USVs).",
+      "he": "ביקורו של אדמירל דריל קאודל במתקני Castelion אישר את דבר פיתוחו של הטיל ההיפר-קולי 'Blackbeard'. המערכת מתוכננת לשיגור ממטוסי F/A-18 סופר הורנט, משגרי HIMARS וכלי שיט בלתי מאוישים (כשב״מים)."
+     },
+     "what": {
+      "en": "Chief of Naval Operations Admiral Daryl Caudle conducted a detailed review of the Blackbeard hypersonic maritime strike missile during a visit to Castelion. The Blackbeard is a compact hypersonic weapon intended to provide rapid, long-range strike capabilities against maritime and land targets. It is specifically being integrated for use with the Navy's carrier-based fighters and autonomous surface platforms.",
+      "he": "ראש המבצעים הימיים (CNO), אדמירל דריל קאודל, ערך סקירה מפורטת של הטיל ההיפר-קולי לתקיפה ימית 'Blackbeard' במהלך ביקורו ב-Castelion. ה-'Blackbeard' הוא חימוש היפר-קולי קומפקטי שנועד לספק יכולת תקיפה מהירה לטווחים ארוכים נגד מטרות ימיות ויבשתיות, והוא עובר אינטגרציה ייעודית להפעלה ממטוסי הקרב של הצי ומפלטפורמות שטח אוטונומיות."
+     },
+     "figs": {
+      "seller": "Castelion",
+      "buyer": "U.S. Navy",
+      "item": "Blackbeard Hypersonic Missile",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Castelion · buyer: U.S. Navy · item: Blackbeard Hypersonic Missile · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Castelion · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: Blackbeard Hypersonic Missile · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The Blackbeard represents a shift toward affordable, multi-platform hypersonic weapons that can be deployed in large numbers, addressing the Navy's need for high-speed maritime interdiction.",
+      "he": "ה-'Blackbeard' מייצג מגמה של מעבר לחימוש היפר-קולי רב-פלטפורמי וזול יחסית הניתן לפריסה רחבה, ובכך נותן מענה לצורך של הצי ביכולות סיכול ימי במהירות גבוהה."
+     },
+     "israel": {
+      "en": "Israel's MAFAT and Rafael are closely monitoring U.S. hypersonic developments like Blackbeard to inform the development of the 'Sky Sonic' interceptor and potential offensive hypersonic capabilities.",
+      "he": "מפא״ת ורפאל עוקבים מקרוב אחר פיתוחים היפר-קוליים בארה״ב, דוגמת ה-'Blackbeard', כדי להפיק תובנות עבור פיתוח המיירט 'Sky Sonic' ויכולות היפר-קוליות התקפיות פוטנציאליות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Blackbeard",
+       "name_he": "Blackbeard",
+       "manufacturer": "Castelion",
+       "country": "USA",
+       "category_en": "Hypersonic Maritime Strike Missile",
+       "category_he": "טיל תקיפה ימי היפר-קולי",
+       "specs_en": "Hypersonic speed; compatible with F/A-18, HIMARS, and USVs; maritime and land strike capability.",
+       "specs_he": "מהירות היפר-קולית; תואם ל-F/A-18, HIMARS וכשב״מים; יכולת תקיפה ימית ויבשתית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/HY4xkx6WwAASB1p.jpeg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News via Castelion",
+     "photo_credit_he": "תמונה: Naval News דרך Castelion",
+     "photo_caption_en": "U.S. Navy CNO Admiral Daryl Caudle reviews Blackbeard hypersonic missile hardware.",
+     "photo_caption_he": "מפקד המבצעים הימיים (CNO) של הצי האמריקני, אדמירל דריל קאודל, בוחן את רכיבי הטיל ההיפר-קולי Blackbeard.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-1900",
+      "id": "C1",
+      "uid": "2026-12-06-1900__C1",
+      "date": "2026-12-06",
+      "h": {
+       "en": "U.S. Navy Chief of Naval Operations Caudle Inspects Castelion Hypersonic Strike Hardware Ahead of Naval Fielding",
+       "he": "מפקד המבצעים הימיים של צי ארה״ב, אדמירל קודל, בוחן חומרת תקיפה היפר-קולית של חברת Castelion לקראת פריסה מבצעית בצי"
+      },
+      "prev_summary": {
+       "en": "Admiral Daryl Caudle inspected Castelion's hypersonic strike hardware intended for Navy surface and undersea launch systems.",
+       "he": "אדמירל דריל קאודל בחן את חומרת התקיפה ההיפר-סונית של חברת Castelion המיועדת למערכות שיגור ימיות ותת-ימיות."
+      },
+      "new_info": {
+       "en": "The visit confirmed the development of the 'Blackbeard' missile, which is also planned for deployment from F/A-18 jets, HIMARS, and uncrewed surface vessels.",
+       "he": "הביקור אישר את פיתוח הטיל ההיפר-סוני ״Blackbeard״, המיועד לפריסה גם ממטוסי F/A-18, משגרי HIMARS וכלי שיט בלתי מאוישים."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Finance/Infrastructure",
+     "typeHe": "מימון ותשתיות",
+     "h": {
+      "en": "European Investment Bank and Public Lenders to Launch EUR 500 Million Defense Infrastructure Fund",
+      "he": "בנק ההשקעות האירופי וגופי מימון ציבוריים ישיקו קרן בסך 500 מיליון אירו לתשתיות ביטחוניות"
+     },
+     "s": {
+      "en": "Six of Europe's largest public lenders, led by the European Investment Bank (EIB), plan to invest EUR 500 million into two new funds targeting defense infrastructure. The initiative aims to attract private capital into the European defense sector.",
+      "he": "שישה ממוסדות המימון הציבוריים הגדולים באירופה, בהובלת בנק ההשקעות האירופי (EIB), מתכננים להשקיע 500 מיליון אירו בשתי קרנות חדשות המיועדות לתשתיות ביטחוניות. היוזמה נועדה למשוך הון פרטי למגזר הביטחוני האירופי."
+     },
+     "what": {
+      "en": "The EIB and five other major European public financial institutions have committed at least EUR 500 million to unlock private investment for defense-related infrastructure. This move reflects a broader shift in European financial policy to support the defense industry amid heightened security concerns. The funds will focus on dual-use infrastructure and industrial capacity expansion.",
+      "he": "ה-EIB וחמישה מוסדות פיננסיים ציבוריים אירופיים מרכזיים התחייבו להקצות לפחות 500 מיליון אירו במטרה לתמרץ השקעות פרטיות בתשתיות ביטחוניות. צעד זה משקף שינוי רחב יותר במדיניות הפיננסית האירופית לתמיכה בתעשייה הביטחונית על רקע המתיחות הביטחונית הגוברת. הקרנות יתמקדו בתשתיות דו-שימושיות ובהרחבת כושר הייצור התעשייתי."
+     },
+     "figs": {
+      "seller": "EIB / Public Lenders",
+      "buyer": "European Defense Industry",
+      "item": "Defense Infrastructure Fund",
+      "val": "EUR 500M",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: EIB / Public Lenders · buyer: European Defense Industry · item: Defense Infrastructure Fund · val: EUR 500M · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: EIB / Public Lenders · רוכש/מפעיל: European Defense Industry · מערכת/פרויקט: Defense Infrastructure Fund · היקף: EUR 500M · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "By providing public guarantees and initial capital, the EIB aims to de-risk defense investments for private institutional investors, potentially scaling the available capital for European rearmament.",
+      "he": "באמצעות מתן ערבויות ציבוריות והון ראשוני, ה-EIB שואף לצמצם את הסיכון בהשקעות ביטחוניות עבור משקיעים מוסדיים פרטיים, ובכך להגדיל את ההון הזמין לחימוש מחדש של אירופה."
+     },
+     "israel": {
+      "en": "Israeli defense startups and established firms operating in Europe may benefit from increased infrastructure spending and a more favorable private investment climate in the EU defense sector.",
+      "he": "חברות הזנק (סטארטאפ) ביטחוניות ישראליות וחברות ותיקות הפועלות באירופה עשויות להפיק תועלת מהגדלת ההוצאה על תשתיות ומאקלים השקעות פרטי נוח יותר במגזר הביטחוני של האיחוד האירופי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/european-investment-bank-says-e500-million-funds-push-to-unlock-private-capital-for-defence-infrastructure/"
+      }
+     ],
+     "geo": {
+      "lat": 49.6116,
+      "lng": 6.1319,
+      "label_en": "Luxembourg City, Luxembourg",
+      "label_he": "לוקסמבורג סיטי, לוקסמבורג"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1300__d1",
+       "name_en": "Defense Infrastructure Fund",
+       "name_he": "Defense Infrastructure Fund (מימון ותשתיות)",
+       "manufacturer": "EIB / Public Lenders",
+       "country": "EU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: EIB / Public Lenders · buyer: European Defense Industry · item: Defense Infrastructure Fund · val: EUR 500M · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "יצרן/ספק: EIB / Public Lenders · רוכש/מפעיל: European Defense Industry · מערכת/פרויקט: Defense Infrastructure Fund · היקף: EUR 500M · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/European-Investment-Bank-says-E500-million-funds-push-to-unlock-private-capital-for-defence-infrastructure.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Industrial Analysis",
+     "typeHe": "ניתוח תעשייתי",
+     "h": {
+      "en": "Briefly noted: Analysts Evaluate Chinese and Russian Long-Range Drone Production Capacities",
+      "he": "בקצרה: אנליסטים מעריכים את כושר הייצור של כטב״מים ארוכי-טווח בסין וברוסיה"
+     },
+     "s": {
+      "en": "Defense analysts suggest Chinese state claims of 100,000 annual drone production capacity may be exaggerated, while noting Russia currently produces over 5,000 Shahed-class drones monthly.",
+      "he": "אנליסטים ביטחוניים מעריכים כי טענות הממשל הסיני לכושר ייצור שנתי של 100,000 כטב״מים עשויות להיות מוגזמות, ומציינים כי רוסיה מייצרת כיום למעלה מ-5,000 כטב״מים ממשפחת ה'שהאד' מדי חודש."
+     },
+     "what": {
+      "en": "Recent reports from Chinese state media claiming a 100,000-unit annual production capacity for advanced drones are being met with skepticism by Western analysts. However, the scale of the 'axis of drones' (China, Iran, Russia, North Korea) continues to grow, with Russia already achieving a sustained output of over 5,000 Shahed-class loitering munitions per month to support its operations in Ukraine.",
+      "he": "דיווחים אחרונים בתקשורת המדינתית בסין, הטוענים לכושר ייצור שנתי של 100,000 כטב״מים מתקדמים, נתקלים בספקנות מצד אנליסטים מערביים. עם זאת, היקף 'ציר הכטב״מים' (סין, איראן, רוסיה וצפון קוריאה) ממשיך להתרחב, כאשר רוסיה כבר הגיעה לתפוקה יציבה של למעלה מ-5,000 חימושים משוטטים ממשפחת ה'שהאד' בחודש לתמיכה במבצעיה באוקראינה."
+     },
+     "figs": {
+      "seller": "China / Russia",
+      "item": "Long-range Drones / Shahed-class",
+      "val": "5,000+ units/month",
+      "rep_date": "2026-12-07",
+      "en": "seller: China / Russia · item: Long-range Drones / Shahed-class · val: 5,000+ units/month · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: China / Russia · מערכת/פרויקט: Long-range Drones / Shahed-class · היקף: 5,000+ units/month · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The massive scale of drone production by adversarial states poses a significant challenge to Western air defense stocks and necessitates a rapid increase in C-UAS production.",
+      "he": "היקף הייצור העצום של כטב״מים על ידי מדינות יריבות מציב אתגר משמעותי למלאי ההגנה האווירית המערבי, ומחייב הגדלה מהירה של ייצור מערכות הגנה נגד כטב״מים (C-UAS)."
+     },
+     "israel": {
+      "en": "Israel's defense establishment monitors these production rates to calibrate its own multi-layered air defense requirements and to counter Iranian-designed systems used globally.",
+      "he": "מערכת הביטחון הישראלית עוקבת אחר קצבי ייצור אלו כדי לכייל את דרישות ההגנה האווירית הרב-שכבתית שלה, וכדי להתמודד עם מערכות מפיתוח איראני הנמצאות בשימוש ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129894309583339665"
+      }
+     ],
+     "geo": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Shahed-class Drones",
+       "name_he": "כטב״מים מסוג שהאד",
+       "manufacturer": "Various (Iran/Russia)",
+       "country": "Iran / Russia",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Long-range one-way attack; mass-produced; low-cost.",
+       "specs_he": "תקיפה חד-כיוונית לטווח רחוק; ייצור המוני; עלות נמוכה."
+      }
+     ],
+     "photo_url": "",
+     "tier": "brief",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 1 briefly noted.",
+     "Country focus: Germany (Quantum Systems, Rheinmetall), USA (Castelion Update), EU (EIB Fund).",
+     "Deduplication: Skipped Airbus/Paras and Norway/AW101 as they were previously covered."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (Quantum Systems, Rheinmetall), ארה״ב (עדכון Castelion), האיחוד האירופי (קרן EIB).",
+     "מניעת כפילויות: הושמטו Airbus/Paras ו-Norway/AW101 מכיוון שכבר כוסו בעבר."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of Twister drones into NATO's Alliance Ground Surveillance architecture.",
+     "Flight testing milestones for Castelion's Blackbeard from F/A-18 and USV platforms.",
+     "Impact of EIB's EUR 500 million fund on private defense investment in Europe.",
+     "Verification of Chinese state claims regarding 100,000-unit annual drone production."
+    ],
+    "he": [
+     "שילוב כטב״מי Twister בארכיטקטורת ה-Alliance Ground Surveillance של נאט״ו.",
+     "אבני דרך בניסויי טיסה של ה-Blackbeard של Castelion מפלטפורמות F/A-18 וכשב״מים.",
+     "השפעת קרן ה-EIB בסך 500 מיליון אירו על השקעות ביטחוניות פרטיות באירופה.",
+     "אימות טענות הממשל הסיני בנוגע ליכולת ייצור שנתית של 100,000 כטב״מים."
+    ]
+   },
+   "edition_key": "2026-12-07-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Aufklaerungsdrohne-Twister_Bild_Quantum-Systems.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Aufklärungsdrohne Twister – NSPA schließt Rahmenvertrag mit Quantum Systems",
+     "caption_he": "סוכנות ה-NSPA של נאט״ו חתמה על הסכם מסגרת עם חברת Quantum Systems לאספקת כטב״מי סיור מסוג Twister",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Quantum Systems Twister VTOL drone in flight",
+     "context_reason": "The image clearly depicts the specific drone system mentioned in the headline and summary, confirming its relevance to the story.",
+     "dimensions": "1280x853",
+     "local_src": "img/2026-12-07-1300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Germany-orders-16-more-Role-2B-units-in-Rheinmetalls-largest-military-medical-contract.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Germany’s Bundeswehr has ordered 16 more protected mobile medical units from Rheinmetall in a deal worth hundreds of millions of euros. Rheinmetall put the value at the high end of that range and said the order was its largest in the sector, with deliveries due between 2029 and 2034.",
+     "caption_he": "גרמניה הזמינה 16 יחידות רפואיות ממוגנות נוספות בתקן Role 2B מחברת Rheinmetall",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rheinmetall NATO Role 2B mobile medical facility system",
+     "context_reason": "The image depicts the exact military medical system described in the headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-07-1300/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/HY4xkx6WwAASB1p.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "U.S. Navy CNO Admiral Daryl Caudle reviews Blackbeard hypersonic missile hardware.",
+     "caption_he": "מפקד המבצעים הימיים (CNO) של הצי האמריקני, אדמירל דריל קאודל, בוחן את רכיבי הטיל ההיפר-קולי Blackbeard.",
+     "credit_en": "Photo: Naval News via Castelion",
+     "credit_he": "תמונה: Naval News דרך Castelion",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Navy leadership inspecting a hypersonic missile prototype at a defense facility",
+     "context_reason": "The image shows military leadership inspecting the specific hardware (Blackbeard missile) mentioned in the article summary at a development facility.",
+     "dimensions": "1600x1143",
+     "local_src": "img/2026-12-07-1300/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/European-Investment-Bank-says-E500-million-funds-push-to-unlock-private-capital-for-defence-infrastructure.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Six of Europe's biggest public lenders are planning to put at least €500 million into two new funds that will invest in defence infrastructure, hoping to persuade private investors to follow. The European Investment Bank (EIB) Group and five national development banks have signed a letter of intent setting out the plan.",
+     "caption_he": "בנק ההשקעות האירופי וגופי מימון ציבוריים ישיקו קרן בסך 500 מיליון אירו לתשתיות ביטחוניות",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "six of europe's biggest public lenders are planning to put at least €500 million into two new funds that will invest in defence infrastructure, hoping to persuade private investors to follow. the european investment bank (eib) group and five national development banks have signed a letter of intent setting out the plan.",
+     "context_reason": "Article photo matched keywords: european, two, europe, plan",
+     "dimensions": "1070x600",
+     "local_src": "img/2026-12-07-1300/D1.jpg"
+    }
+   }
+  },
   "2026-12-07-1200": {
    "date": "2026-12-07",
    "slot": "1200",
