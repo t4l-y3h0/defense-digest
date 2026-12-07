@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1300",
+ "updated_at": "2026-12-07-1400",
  "dates": [
+  "2026-12-07-1400",
   "2026-12-07-1300",
   "2026-12-07-1200",
   "2026-12-07-1130",
@@ -4908,6 +4909,506 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-1400": {
+   "date": "2026-12-07",
+   "slot": "1400",
+   "wstart": "2026-12-07T11:03:00Z",
+   "wend": "2026-12-07T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "USAF officially acknowledges Hypersonic Attack Cruise Missile (HACM) flight testing over land in Australia.",
+      "Technical analysis of J-20A stealth fighter reveals a new 'emerald' EOTS and additional nose-mounted optical windows.",
+      "Visual evidence confirms the phasing out of legacy Chinese fighter airframes as 5th-generation platforms scale."
+     ],
+     "he": [
+      "חיל האוויר האמריקני מאשר רשמית ביצוע ניסויי טיסה של טיל השיוט ההיפר-קולי (HACM) מעל שטח יבשתי באוסטרליה.",
+      "ניתוח טכני של מטוס החמקן J-20A חושף מערכת הכוונה אלקטרו-אופטית (EOTS) חדשה בגוון 'ברקת' וחלונות אופטיים נוספים בחרטום.",
+      "תיעוד חזותי מאשר את הוצאתם מהשירות של מטוסי קרב סיניים מדורות קודמים, במקביל להתרחבות צי מטוסי הדור החמישי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Hypersonic Weapons",
+     "typeHe": "נשק היפר-קולי",
+     "h": {
+      "en": "USAF Confirms Hypersonic Attack Cruise Missile (HACM) Flight Test in Australia",
+      "he": "חיל האוויר האמריקני מאשר ניסוי טיסה של טיל השיוט ההיפר-קולי (HACM) באוסטרליה"
+     },
+     "s": {
+      "en": "The USAF has acknowledged a successful over-land flight test of the HACM in Australia, marking a key milestone for the joint SCIFiRE program.",
+      "he": "חיל האוויר של ארה״ב אישר ביצוע מוצלח של ניסוי טיסה בטיל ה-HACM מעל יבשה באוסטרליה — ציון דרך מרכזי בתוכנית SCIFiRE המשותפת."
+     },
+     "what": {
+      "en": "The U.S. Air Force (USAF) recently confirmed the execution of a flight test for the Hypersonic Attack Cruise Missile (HACM) in Australia. While joint US-Australian hypersonic testing has been planned for years under the Southern Cross Integrated Flight Research Experiment (SCIFiRE) program, this acknowledgment specifically highlights the transition to over-land testing for the air-breathing scramjet weapon. The HACM is designed to be integrated into tactical aircraft like the F-15E Strike Eagle and F/A-18F Super Hornet, providing a high-speed, long-range strike capability against time-sensitive targets.",
+      "he": "חיל האוויר האמריקני (USAF) אישר לאחרונה את ביצועו של ניסוי טיסה בטיל השיוט ההיפר-קולי (HACM) באוסטרליה. בעוד שניסויים היפר-קוליים משותפים לארה״ב ול אוסטרליה מתוכננים זה שנים במסגרת תוכנית SCIFiRE, אישור זה מדגיש בפרט את המעבר לניסויים מעל יבשה עבור הנשק המונע במנוע סילון-על (Scramjet). ה-HACM מיועד להשתלב במטוסי קרב טקטיים דוגמת ה-F-15E וה-F/A-18F, ולהקנות יכולת תקיפה מהירה וארוכת-טווח נגד מטרות רגישות לזמן."
+     },
+     "figs": {
+      "seller": "Raytheon / Northrop Grumman",
+      "buyer": "USAF / RAAF",
+      "item": "HACM Scramjet Missile",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Raytheon / Northrop Grumman · buyer: USAF / RAAF · item: HACM Scramjet Missile · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Raytheon / Northrop Grumman · רוכש/מפעיל: USAF / RAAF · מערכת/פרויקט: HACM Scramjet Missile · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Over-land testing in Australia provides a unique environment for gathering high-fidelity telemetry data that is difficult to capture in sea-range tests. This confirmation signals that the HACM program is moving toward operational maturity and potential co-production with Australia.",
+      "he": "ניסויים מעל שטח יבשתי באוסטרליה מספקים סביבה ייחודית לאיסוף נתוני טלמטריה ברמת אמינות גבוהה, שקשה לקלוט בניסויים במטווחים ימיים. אישור זה מאותת כי תוכנית ה-HACM מתקדמת לעבר בשלות מבצעית ואפשרות לייצור משותף עם אוסטרליה."
+     },
+     "israel": {
+      "en": "Israel is closely monitoring hypersonic developments to inform the requirements for the Arrow 4 interceptor and potential future offensive hypersonic capabilities to counter regional threats.",
+      "he": "ישראל עוקבת מקרוב אחר התפתחויות בתחום ההיפר-קולי כדי לגבש את הדרישות עבור מיירט ״חץ 4״ ויכולות התקפיות היפר-קוליות עתידיות למענה לאיומים אזוריים."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129899754075095548"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY7sgwIWgAIP5qc.jpg",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: USAF via NatSecLedger",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך NatSecLedger",
+     "photo_caption_en": "HACM hypersonic missile concept and testing visualization.",
+     "photo_caption_he": "הדמיית קונספט וניסויי הטיסה של טיל ה-HACM.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-10",
+      "id": "C3",
+      "uid": "2026-11-10__C3",
+      "date": "2026-11-10",
+      "h": {
+       "en": "U.S. Air Force schedules Hypersonic Attack Cruise Missile (HACM) operational testing for March 2027",
+       "he": "חיל האוויר של ארה\"ב מתכנן להתחיל בניסויים מבצעיים של טיל השיוט ההיפר-קולי HACM במרץ 2027"
+      },
+      "prev_summary": {
+       "en": "The U.S. Air Force scheduled operational testing for the Hypersonic Attack Cruise Missile (HACM) for March 2027.",
+       "he": "חיל האוויר האמריקני קבע לוח זמנים לניסויים מבצעיים בטיל השיוט ההיפר-סוני HACM למרץ 2027."
+      },
+      "new_info": {
+       "en": "The USAF confirmed the completion of a successful flight test of the HACM in Australia under the joint SCIFiRE program.",
+       "he": "חיל האוויר האמריקני אישר את ביצועו המוצלח של ניסוי טיסה בטיל ה-HACM באוסטרליה כחלק מתוכנית ה-SCIFiRE המשותפת."
+      }
+     },
+     "geo": {
+      "lat": 39.012,
+      "lng": -76.9962,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1400__c1",
+       "name_en": "HACM Scramjet Missile",
+       "name_he": "HACM Scramjet Missile (נשק היפר-קולי)",
+       "manufacturer": "Raytheon / Northrop Grumman",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Raytheon / Northrop Grumman · buyer: USAF / RAAF · item: HACM Scramjet Missile · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "יצרן/ספק: Raytheon / Northrop Grumman · רוכש/מפעיל: USAF / RAAF · מערכת/פרויקט: HACM Scramjet Missile · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Stealth Fighter",
+     "typeHe": "מטוס קרב חמקן",
+     "h": {
+      "en": "Technical Analysis Reveals Advanced 'Emerald' EOTS on Chinese J-20A",
+      "he": "ניתוח טכני חושף מערכת EOTS מתקדמת בגוון 'ברקת' במטוס ה-J-20A הסיני"
+     },
+     "s": {
+      "en": "New imagery of the J-20A stealth fighter details a redesigned Electro-Optical Targeting System (EOTS) with a distinct emerald aperture and additional nose sensors.",
+      "he": "תצלומי איכות חדשים של מטוס החמקן J-20A חושפים מערכת הכוונה אלקטרו-אופטית (EOTS) משודרגת בעלת מפתח בגוון ברקת ייחודי וחיישני חרטום נוספים."
+     },
+     "what": {
+      "en": "Detailed imagery from recent displays of the Chengdu J-20A 'Mighty Dragon' has revealed significant upgrades to its sensor suite. The aircraft features a brand-new Electro-Optical Targeting System (EOTS) characterized by an emerald-colored optical coating, likely designed to optimize performance in specific infrared bands or reduce radar cross-section (RCS). Furthermore, small optical windows have been identified on both sides of the nose, suggesting the integration of a distributed aperture system (DAS) or enhanced situational awareness sensors to provide 360-degree coverage for the pilot.",
+      "he": "צילומים מפורטים מתצוגות אחרונות של ה-Chengdu J-20A 'דרקון אדיר' חשפו שדרוגים משמעותיים בחליפת החיישנים שלו. המטוס מצויד במערכת הכוונה אלקטרו-אופטית (EOTS) חדשה לגמרי בעלת ציפוי אופטי בגוון ברקת, שנועד ככל הנראה לטיוב הביצועים בפסי תדר אינפרא-אדום ספציפיים או להפחתת חתימת המכ״ם (RCS). כמו כן, זוהו חלונות אופטיים קטנים משני צידי החרטום, המעידים על שילוב מערכת מפתח מבוזרת (DAS) או חיישני מודעות מצבית מוגברת המספקים לטייס כיסוי של 360 מעלות."
+     },
+     "figs": {
+      "seller": "Chengdu Aircraft Industry Group",
+      "buyer": "PLA Air Force (PLAAF)",
+      "item": "J-20A Sensor Suite",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Chengdu Aircraft Industry Group · buyer: PLA Air Force (PLAAF) · item: J-20A Sensor Suite · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Chengdu Aircraft Industry Group · רוכש/מפעיל: PLA Air Force (PLAAF) · מערכת/פרויקט: J-20A Sensor Suite · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The refinement of the J-20A's optical sensors indicates China's progress in closing the technological gap with Western 5th-generation fighters like the F-35, particularly in passive targeting and multi-spectral situational awareness.",
+      "he": "שכלול החיישנים האופטיים ב-J-20A מעיד על התקדמותה של סין בצמצום הפער הטכנולוגי מול מטוסי דור חמישי מערביים, דוגמת ה-F-35, בעיקר בתחומי הטרגוט הפסיבי והמודעות המצבית הרב-ספקטרלית."
+     },
+     "israel": {
+      "en": "The proliferation of advanced EOTS and DAS technology in the East influences the global electronic warfare landscape, requiring the IAF to continuously evolve its F-35 Adir sensor fusion and EW capabilities.",
+      "he": "תפוצת טכנולוגיות EOTS ו-DAS מתקדמות במזרח משפיעה על זירת הלוחמה האלקטרונית (ל״א) העולמית, ומחייבת את חיל האוויר לשכלל באופן רציף את יכולות היתוך החיישנים והל״א במטוסי ה-״אדיר״ (F-35)."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2129904168198656151"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "J-20A Mighty Dragon",
+       "name_he": "J-20A מייטי דראגון",
+       "manufacturer": "Chengdu Aircraft Industry Group",
+       "country": "China",
+       "category_en": "5th Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי",
+       "specs_en": "Upgraded WS-15 engines; advanced EOTS; distributed aperture system (DAS); stealth-optimized airframe.",
+       "specs_he": "מנועי WS-15 משודרגים; מערכת EOTS מתקדמת; מערכת מפתח מבוזר (DAS); שלדה מותאמת לחמקנות."
+      }
+     ],
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HY7mgUMaMAAFhE0.jpg?name=orig",
+     "photo_outlet": "RupprechtDeino",
+     "geo": {
+      "lat": 39.9905,
+      "lng": 116.4125,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Force Modernization",
+     "typeHe": "מודרניזציה של הכוח",
+     "h": {
+      "en": "Imagery Confirms Phasing Out of Legacy Chinese Fighter Airframes",
+      "he": "תיעוד חזותי מאשר את הוצאתם מהשירות של מטוסי קרב סיניים מדורות קודמים"
+     },
+     "s": {
+      "en": "Visual evidence from Chinese airbases indicates an accelerated transition as legacy fighters are retired to make way for J-20 and J-16 platforms.",
+      "he": "תיעוד חזותי מבסיסי חיל האוויר הסיני מצביע על תהליך הצטיידות מואץ, שבמסגרתו מוצאים מטוסי קרב ותיקים מהשירות כדי לפנות מקום לפלטפורמות ה-J-20 וה-J-16."
+     },
+     "what": {
+      "en": "Recent imagery shared by defense analysts shows older generations of Chinese fighter aircraft being moved to storage or secondary roles. This shift coincides with the mass production and deployment of the J-20A stealth fighter and the J-16 multirole strike fighter, reflecting a broader PLAAF strategy to field an all-modern, high-tech aerial force.",
+      "he": "צילומים מהעת האחרונה שפרסמו אנליסטים ביטחוניים מראים כי מטוסי קרב סיניים מדורות קודמים מועברים לאחסון או לשימוש בתפקידים משניים. תהליך זה מתרחש במקביל לייצור ההמוני ולפריסתם של מטוס החמקן J-20A ומטוס הקרב הרב-משימתי J-16, כחלק מאסטרטגיה רחבה יותר של חיל האוויר הסיני (PLAAF) לבניית כוח אווירי מודרני ומתקדם טכנולוגית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "PLAAF",
+      "item": "Legacy Fighter Airframes",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "buyer: PLAAF · item: Legacy Fighter Airframes · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "רוכש/מפעיל: PLAAF · מערכת/פרויקט: Legacy Fighter Airframes · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The retirement of legacy airframes reduces maintenance overhead and allows the PLAAF to concentrate resources on high-end capabilities required for potential conflict in the Indo-Pacific.",
+      "he": "הוצאת מטוסי הקרב הוותיקים מהשירות מפחיתה את נטל התחזוקה ומאפשרת לחיל האוויר הסיני לרכז משאבים ביכולות הקצה הנדרשות לעימות פוטנציאלי באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "The rapid modernization of the PLAAF serves as a benchmark for the pace of technological turnover that global air forces, including the IAF, must account for in long-term planning.",
+      "he": "המודרניזציה המהירה של חיל האוויר הסיני (PLAAF) מהווה אמת מידה לקצב התחלופה הטכנולוגית שחילות אוויר בעולם, ובכללם חיל האוויר הישראלי, נדרשים להביא בחשבון בתכנון לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2129907521968341303"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY7FCOUbUAAkn_W.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: via RupprechtDeino",
+     "photo_credit_he": "תמונה: דרך RupprechtDeino",
+     "photo_caption_en": "Legacy Chinese fighter airframes seen in transition.",
+     "photo_caption_he": "מטוסי קרב סיניים מדורות קודמים (Legacy) נצפו בתהליך מעבר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 40.1105,
+      "lng": 116.529,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1400__b2",
+       "name_en": "Legacy Fighter Airframes",
+       "name_he": "Legacy Fighter Airframes (מודרניזציה של הכוח)",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: PLAAF · item: Legacy Fighter Airframes · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "רוכש/מפעיל: PLAAF · מערכת/פרויקט: Legacy Fighter Airframes · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Hypersonic Infrastructure",
+     "typeHe": "תשתית היפר-קולית",
+     "h": {
+      "en": "Briefly noted: Australia Solidifies Role as Primary Hypersonic Testing Hub for U.S. Programs",
+      "he": "בקצרה: אוסטרליה מבססת את מעמדה כמרכז ניסויים היפר-קולי ראשי עבור תוכניות פיתוח אמריקאיות."
+     },
+     "s": {
+      "en": "The recent HACM flight test underscores Australia's critical role in providing the vast, instrumented ranges necessary for high-speed weapon development.",
+      "he": "ניסוי הטיסה האחרון של ה-HACM מדגיש את תפקידה המכריע של אוסטרליה באספקת שדות הניסוי הנרחבים והמנוטרים הנדרשים לפיתוח אמצעי לחימה מהירים."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129899754075095548"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HY7sgwIWgAIP5qc.jpg",
+     "photo_outlet": "NatSecLedger",
+     "geo": {
+      "lat": -35.1744,
+      "lng": 149.0265,
+      "label_en": "Australia (Canberra / ADF)",
+      "label_he": "אוסטרליה (קנברה / צבא אוסטרליה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1400__c2",
+       "name_en": "Hypersonic Infrastructure",
+       "name_he": "תשתית היפר-קולית",
+       "manufacturer": "AU",
+       "country": "AU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Leadership",
+     "typeHe": "מנהיגות אסטרטגית",
+     "h": {
+      "en": "Briefly noted: Incoming U.S. National Security Leadership Expected to Prioritize Defense Tech Scaling",
+      "he": "בקצרה: הנהגת הביטחון הלאומי הנכנסת בארה״ב צפויה לתת עדיפות להרחבת היקף הייצור וההטמעה (Scaling) של טכנולוגיות ביטחוניות."
+     },
+     "s": {
+      "en": "The appointment of key China-hawks to national security roles signals a continued focus on rapid acquisition and deployment of advanced aerial and strike platforms.",
+      "he": "מינוי דמויות מפתח המזוהות כ״ניצים״ מול סין לתפקידי ביטחון לאומי מאותת על המשך המיקוד ברכש ובפריסה מהירים של פלטפורמות תקיפה ואוויר מתקדמות."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2129908690123977068"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 38.666,
+      "lng": -77.0463,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1400__b3",
+       "name_en": "Strategic Leadership",
+       "name_he": "מנהיגות אסטרטגית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 2 briefly noted.",
+     "Country focus: USA (C1, B3), China (B1, B2), Australia (C2).",
+     "Deduplicated items regarding Rheinmetall medical units and Airbus-Paras partnership as they were covered in previous editions."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: ארה״ב (C1, B3), סין (B1, B2), אוסטרליה (C2).",
+     "הוסרו פריטים כפולים בנוגע ליחידות רפואיות של Rheinmetall ושותפות Airbus-Paras שכן הם כוסו במהדורות קודמות."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of HACM onto RAAF F/A-18F Super Hornet platforms for operational trials.",
+     "Performance metrics of the J-20A's new 'emerald' EOTS in high-electronic warfare environments.",
+     "Potential for further US-Australian hypersonic testing under the SCIFiRE program in 2027.",
+     "Impact of new U.S. national security appointments on defense budget allocations for hypersonic programs."
+    ],
+    "he": [
+     "שילוב ה-HACM במטוסי F/A-18F Super Hornet של חיל האוויר האוסטרלי לניסויים מבצעיים.",
+     "מדדי ביצועים של מערכת ה-EOTS 'ברקת' החדשה של ה-J-20A בסביבות לוחמה אלקטרונית עצימות.",
+     "פוטנציאל לניסויים היפר-קוליים נוספים של ארה״ב ואוסטרליה תחת תוכנית SCIFiRE בשנת 2027.",
+     "השפעת מינויי הביטחון הלאומי החדשים בארה״ב על הקצאות תקציב הביטחון לתוכניות היפר-קוליות."
+    ]
+   },
+   "edition_key": "2026-12-07-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HY7sgwIWgAIP5qc.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "HACM hypersonic missile concept and testing visualization.",
+     "caption_he": "הדמיית קונספט וניסויי הטיסה של טיל ה-HACM.",
+     "credit_en": "Photo: USAF via NatSecLedger",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1199x652",
+     "local_src": "img/2026-12-07-1400/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY7mgUMaMAAFhE0.jpg?name=orig",
+     "outlet": "RupprechtDeino",
+     "caption_en": "The J-20A features a brand-new EOTS that resembles an emerald, and the small optical windows on both sides of the nose are the EODAS.",
+     "caption_he": "ניתוח טכני חושף מערכת EOTS מתקדמת בגוון 'ברקת' במטוס ה-J-20A הסיני",
+     "credit_en": "Photo via RupprechtDeino",
+     "credit_he": "תמונה דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the j-20a features a brand-new eots that resembles an emerald, and the small optical windows on both sides of the nose are the eodas.",
+     "context_reason": "Article photo matched keywords: emerald, the, and, nose",
+     "dimensions": "1557x893",
+     "local_src": "img/2026-12-07-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HY7FCOUbUAAkn_W.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "Legacy Chinese fighter airframes seen in transition.",
+     "caption_he": "מטוסי קרב סיניים מדורות קודמים (Legacy) נצפו בתהליך מעבר.",
+     "credit_en": "Photo: via RupprechtDeino",
+     "credit_he": "תמונה: דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-07-1400/B2.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HY7sgwIWgAIP5qc.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "Briefly noted: Australia Solidifies Role as Primary Hypersonic Testing Hub for U.S. Programs",
+     "caption_he": "בקצרה: אוסטרליה מבססת את מעמדה כמרכז ניסויים היפר-קולי ראשי עבור תוכניות פיתוח אמריקאיות.",
+     "credit_en": "Photo via NatSecLedger",
+     "credit_he": "תמונה דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1199x652",
+     "local_src": "img/2026-12-07-1400/C2.jpg"
+    }
+   }
+  },
   "2026-12-07-1300": {
    "date": "2026-12-07",
    "slot": "1300",
