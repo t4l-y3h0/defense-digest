@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-07-evening",
  "dates": [
+  "2026-12-07-2300",
   "2026-12-07-2200",
   "2026-12-07-2100",
   "2026-12-07-evening",
@@ -4918,6 +4919,430 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-2300": {
+   "date": "2026-12-07",
+   "slot": "2300",
+   "wstart": "2026-12-07T20:05:00Z",
+   "wend": "2026-12-07T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "An LNG tanker was struck by an unknown object 9 nautical miles off Khasab, Oman, escalating maritime security risks in the Strait of Hormuz following Iranian mine claims.",
+      "Japanese SAR satellite operator Synspective announced plans for orbital edge-compute AI processing to accelerate real-time tactical radar imagery delivery.",
+      "Northrop Grumman's B-21 Raider stealth bomber advances operational flight testing ahead of initial base delivery planned for 2027."
+     ],
+     "he": [
+      "מיכלית גז טבעי נוזלי (LNG) נפגעה מעצם לא מזוהה 9 מיל ימי מול ח׳סב, עומאן, דבר המעלה את רמת הסיכון הימי במצר הורמוז בעקבות טענות איראניות למיקוש האזור.",
+      "חברת סינספקטיב (Synspective) היפנית הודיעה על תוכניות לעיבוד בינה מלאכותית על גבי הלוויין (Edge Computing) כדי להאיץ את העברת תוצרי המכ״ם הטקטי בזמן אמת.",
+      "מפציץ החמקן B-21 ריידר מתקדם בסדרת טיסות ניסוי מבצעיות לקראת הגעתו לבסיס האם המתוכננת ל-2027."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Space ISR / AI Compute",
+     "typeHe": "מודיעין חללי / עיבוד בינה מלאכותית",
+     "h": {
+      "en": "Synspective Plans On-Orbit Orbital AI Edge Compute for Tactical Synthetic Aperture Radar Processing",
+      "he": "סינספקטיב מתכננת עיבוד בינה מלאכותית על גבי לוויינים בזמן אמת עבור מכ״ם מפתח סינתטי (SAR)."
+     },
+     "s": {
+      "en": "Japanese satellite earth-observation firm Synspective announced plans to demonstrate on-orbit Synthetic Aperture Radar (SAR) data crunching utilizing edge AI processors. The technology aims to drastically reduce intelligence delivery latency by processing raw radar captures directly in space before downlinking actionable targets.",
+      "he": "חברת תצפית הלוויין היפנית סינספקטיב הודיעה על תוכנית להדגמת עיבוד נתוני מכ״ם מפתח סינתטי (SAR) בחלל באמצעות מעבדי בינה מלאכותית. הטכנולוגיה נועדה לקצר דרמטית את זמן אספקת המודיעין על ידי עיבוד האותות הגולמיים בלוויין טרם שידורם לקרקע."
+     },
+     "what": {
+      "en": "Synspective is integrating orbital compute payloads onto partner satellite platforms to evaluate onboard AI algorithms for automated target detection, change analysis, and image formation. This bypassed traditional ground station processing pipelines, enabling rapid delivery of combat-relevant radar products directly to tactical commanders.",
+      "he": "סינספקטיב משלבת מטעני עיבוד נתונים על גבי לווייני שותפים כדי לבחון אלגוריתמי בינה מלאכותית לזיהוי מטרות אוטומטי, ניתוח שינויים ויצירת תמונות. תהליך זה עוקף את תחנות הקרקע המסורתיות ומאפשר העברת מוצרי מודיעין רלוונטיים ללחימה ישירות למפקדים בשטח."
+     },
+     "figs": {
+      "seller": "Synspective",
+      "buyer": "Commercial / Defense Sector",
+      "item": "Orbital SAR Edge Compute AI Payload Demonstration",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Synspective · buyer: Commercial / Defense Sector · item: Orbital SAR Edge Compute AI Payload Demonstration · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Synspective · רוכש/מפעיל: המגזר המסחרי / המגזר הביטחוני · מערכת/פרויקט: הדגמת מטען ייעודי לבינה מלאכותית ועיבוד קצה בלווייני SAR · היקף: לא פורסם · תאריך: 07/12/2026 · דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "On-orbit SAR edge processing solves critical bandwidth bottlenecks in space-based ISR, transforming day/night all-weather radar constellation outputs into real-time targeting cues for sensor-to-shooter strike networks.",
+      "he": "עיבוד SAR על גבי הלוויין פותר צווארי בקבוק של רוחב פס במודיעין חללי, והופך נתוני מכ״ם (הפועלים בכל מזג אוויר וביום/לילה) לאותות רכישת מטרות בזמן אמת עבור רשתות תקיפה."
+     },
+     "israel": {
+      "en": "Israeli satellite imagery firms and defense intelligence entities closely monitor global edge-compute developments in SAR constellations to enhance real-time situational awareness over conflict zones.",
+      "he": "חברות תצפית לוויינית וגופי מודיעין ביטחוני בישראל עוקבים מקרוב אחר פיתוחי עיבוד נתונים על גבי לוויינים (Edge Computing) במערכי SAR להגברת התפיסה המצבית בזמן אמת מעל אזורי עימות."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/space/satellites/synspective-plans-sar-data-crunching-orbital-compute-satellites"
+      }
+     ],
+     "geo": {
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "label_en": "Tokyo, Japan",
+      "label_he": "טוקיו, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "Synspective StriX SAR Satellite Constellation",
+       "name_he": "מערך לווייני מכ״ם StriX SAR של סינספקטיב",
+       "manufacturer": "Synspective",
+       "country": "Japan",
+       "category_en": "Space-Based Synthetic Aperture Radar ISR",
+       "category_he": "לוויין מודיעין ומכ״ם מפתח סינתטי בחלל",
+       "specs_en": "X-band SAR payload; high-resolution stripmap and sliding spotlight modes; cloud/night all-weather imaging.",
+       "specs_he": "מטען מכ״ם בתחום X; מצבי צילום ברזולוציה גבוהה; דימוי ביום, בלילה ובכל מזג אוויר."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY9vNbUW4AAeUAS.jpg",
+     "photo_outlet": "Aviation Week",
+     "photo_credit_en": "Photo: Synspective via Aviation Week",
+     "photo_credit_he": "תמונה: סינספקטיב דרך תעופה וויק",
+     "photo_caption_en": "Illustration of Synspective SAR satellite processing radar intelligence in orbit.",
+     "photo_caption_he": "איור של לוויין מפתח סינתטי מבית סינספקטיב המעבד נתוני מכ״ם בחלל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Stealth Bomber / Strategic Aviation",
+     "typeHe": "מפציץ חמקן / תעופה אסטרטגית",
+     "h": {
+      "en": "USAF Advances B-21 Raider Test Sorties Ahead of 2027 Main Operating Base Deployment",
+      "he": "חיל האוויר האמריקאי מקדם טיסות ניסוי של ה-B-21 ריידר לקראת פריסה מבצעית ב-2027."
+     },
+     "s": {
+      "en": "Northrop Grumman's B-21 Raider stealth bomber continues flying operational flight test sorties at Edwards Air Force Base while low-rate initial production accelerates. The U.S. Air Force confirmed that infrastructure preparations are underway for its first operational basing at Ellsworth AFB next year.",
+      "he": "מפציץ החמקן B-21 ריידר מתוצרת נורת׳רופ גראמן ממשיך בביצוע טיסות ניסוי מבצעיות בבסיס אדוארדס במקביל להאצת הייצור הראשוני. חיל האוויר האמריקאי אישר כי הכנות התשתית נמשכות לקראת פריסתו בבסיס אלסוורת׳ בשנה הבאה."
+     },
+     "what": {
+      "en": "The B-21 program maintains momentum with multiple flight test airframes actively expanding the aircraft's flight envelope and stealth calibration. Neither Russia (PAK DA) nor China (H-20) has publicly demonstrated operational next-generation stealth bomber prototypes, securing a technological lead for the USAF.",
+      "he": "תוכנית ה-B-21 שומרת על קצב גבוה כאשר מספר מטוסי ניסוי מרחיבים את מעטפת הטיסה והכיול החמקני. נכון לעכשיו, לא רוסיה (PAK DA) ולא סין (H-20) הציגו פומבית אבטיפוס פעיל של מפציץ חמקן מתקדם, דבר המעניק יתרון טכנולוגי לארה״ב."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "U.S. Air Force",
+      "item": "B-21 Raider Next-Generation Long-Range Strike Bomber",
+      "val": "USD 2B Infrastructure Investment",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Northrop Grumman · buyer: U.S. Air Force · item: B-21 Raider Next-Generation Long-Range Strike Bomber · val: USD 2B Infrastructure Investment · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: חיל האוויר האמריקאי · מערכת/פרויקט: מפציץ תקיפה ארוך-טווח מהדור הבא B-21 Raider · היקף: השקעה בתשתית בסך 2 מיליארד דולר · תאריך: 07/12/2026 · דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "The operational fielding of the B-21 Raider strengthens the air-launched leg of the U.S. nuclear triad and provides unmatched long-range conventional strike capability against highly contested Anti-Access/Area-Denial (A2/AD) networks.",
+      "he": "הכנסתו לשירות מבצעי של ה-B-21 ריידר מחזקת את הזרוע האווירית של השילוש הגרעיני האמריקאי ומספקת יכולת תקיפה קונבנציונלית ארוכת-טווח חסרת תקדים נגד מערכי מניעת גישה ושלילת מרחב (A2/AD) מאוימים."
+     },
+     "israel": {
+      "en": "U.S. long-range stealth strike capabilities provide strategic deterrence in the Middle East, anchoring theater-level power projection that impacts regional security dynamics.",
+      "he": "יכולות התקיפה החמקניות ארוכות-הטווח של ארה״ב מהוות נדבך הרתעתי אסטרטגי במזרח התיכון, ומעגנות הקרנת כוח ברמת הזירה המשפיעה על הדינמיקה הביטחונית האזורית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/northrop-grumman-b-21-raider-gives-u-s-air-force-lead-over-russia-and-china-in-next-generation-bomber-race/"
+      }
+     ],
+     "geo": {
+      "lat": 34.924,
+      "lng": -117.891,
+      "label_en": "Edwards Air Force Base, California, USA",
+      "label_he": "בסיס חיל האוויר אדוארדס, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "B-21 Raider",
+       "name_he": "B-21 ריידר",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Next-Generation Long-Range Stealth Strategic Bomber",
+       "category_he": "מפציץ אסטרטגי חמקן ארוך טווח מהדור הבא",
+       "specs_en": "Open-architecture avionics; broadband stealth signatures; nuclear and conventional precision payload capacity.",
+       "specs_he": "אוויוניקה בארכיטקטורה פתוחה; חתימת מכ״ם נמוכה רחבת ספקטרום; נשיאת חימוש מדויק גרעיני וקונבנציונלי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/U.S.-Air-Force-says-it-plans-2-billion-in-infrastructure-investment-for-B-21-Raider-stealth-bombers-at-Dyess.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: U.S. Air Force via Defence Industry Europe",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב דרך Defence Industry Europe",
+     "photo_caption_en": "Northrop Grumman B-21 Raider during flight testing.",
+     "photo_caption_he": "מפציץ ה-B-21 ריידר מתוצרת נורת׳רופ גראמן במהלך טיסות ניסוי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Unmanned Ground Vehicles / Robotics",
+     "typeHe": "כלי רכב יבשתיים בלתי מאוישים / רובוטיקה",
+     "h": {
+      "en": "Movex Innovation Launches Modular Electric and Hybrid Military Tracked UGV",
+      "he": "חברת מובקס אינוביישן משיקה כרב״ם זחלי מודולרי בהנעה חשמלית והיברידית."
+     },
+     "s": {
+      "en": "Canadian equipment manufacturer Movex Innovation has unveiled a new modular tracked unmanned ground vehicle (UGV) designed for military logistics, engineering support, and hazardous area operations. The system is offered in all-electric and hybrid power configurations.",
+      "he": "יצרנית הציוד הקנדית מובקס אינוביישן חשפה כלי רכב יבשתי בלתי מאויש (כרב״ם) זחלי מודולרי חדש, המיועד למשימות לוגיסטיקה צבאית, הנדסה ופעילות באזורים מסוכנים. המערכת מוצעת בתצורות הנעה חשמלית מלאה והיברידית."
+     },
+     "what": {
+      "en": "Leveraging experience in industrial mini-dozers, Movex Innovation developed a ruggedized chassis capable of mounting operational payloads for EOD, combat logistics resupply, and remote sensor placement. The company offers variable battery and power generator packages to optimize endurance and acoustic signature.",
+      "he": "בהתבסס על ניסיונה בתחום הדחפורים הזעירים לתעשייה, פיתחה מובקס אינוביישן מרכב מוקשח המסוגל לשאת מטענים מבצעיים לניטרול מטעני חבלה (EOD), אספקה לוגיסטית ופריסת חיישנים מרחוק. החברה מציעה חבילות סוללות ומחוללי כוח משתנים למיטוב טווח הפעולה והחתימה האקוסטית."
+     },
+     "figs": {
+      "seller": "Movex Innovation",
+      "buyer": "Defense Market",
+      "item": "Modular Tracked Military UGV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Movex Innovation · buyer: Defense Market · item: Modular Tracked Military UGV · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Movex Innovation · רוכש/מפעיל: השוק הביטחוני · מערכת/פרויקט: כלי רכב קרקעי בלתי מאויש (כรก״ם) מודולרי זחלי · היקף: לא פורסם · תאריך: 07/12/2026 · דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Commercial-to-military technology adaptations accelerate the availability of expendable, multi-role robotic ground platforms needed for contested frontline resupply and assault engineering operations.",
+      "he": "הסבת טכנולוגיות אזרחיות לשימוש צבאי מאיצה את הזמינות של פלטפורמות רובוטיות יבשתיות מתכלות ורב-תכליתיות, הנדרשות למשימות לוגיסטיקה והנדסה בקו החזית."
+     },
+     "israel": {
+      "en": "IDF ground maneuver doctrine increasingly relies on hybrid and electric UGVs for last-mile combat logistics and route clearance in urban combat zones.",
+      "he": "תפיסת התמרון היבשתי של צה״ל נשענת במידה גוברת על כרב״מים היברידיים וחשמליים למשימות לוגיסטיקה ב'מייל האחרון' ופתיחת צירים באזורים בנויים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/canadian-maker-of-mini-dozers-turns-to-military-ugvs/"
+      }
+     ],
+     "geo": {
+      "lat": 46.5668,
+      "lng": -72.7508,
+      "label_en": "Shawinigan, Quebec, Canada",
+      "label_he": "שאוויניגן, קוויבק, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "Movex Modular Military Tracked UGV",
+       "name_he": "כרב״ם זחלי מודולרי צבאי של מובקס",
+       "manufacturer": "Movex Innovation",
+       "country": "Canada",
+       "category_en": "Unmanned Ground Vehicle (UGV) / Combat Support",
+       "category_he": "כלי רכב יבשתי בלתי מאויש / סיוע קרבי",
+       "specs_en": "Tracked chassis; modular electric/hybrid powertrain; low acoustic signature; payload interfaces for EOD/logistics.",
+       "specs_he": "שלדה זחלית; הנעה מודולרית חשמלית/היברידית; חתימה אקוסטית נמוכה; ממשקי מטען לניטרול מטענים ולוגיסטיקה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3915.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Movex Innovation via Defence Blog",
+     "photo_credit_he": "תמונה: מובקס אינוביישן דרך Defence Blog",
+     "photo_caption_en": "Movex Innovation modular tracked unmanned ground vehicle.",
+     "photo_caption_he": "כלי רכב יבשתי בלתי מאויש זחלי מודולרי מתוצרת מובקס אינוביישן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UN",
+     "countryHe": "או״ם",
+     "type": "Counter-Space Policy / Air & Space Defense",
+     "typeHe": "מדיניות נגד-חלל / הגנת אוויר וחלל",
+     "h": {
+      "en": "UN Treaty Negotiations on Space Arms Control Stall Amid Rapid Counter-Space Weapon Proliferation",
+      "he": "שיחות האו״ם למניעת מרוץ חימוש בחלל נקלעות למבוי סתום על רקע התרחבות איומי נגד-חלל."
+     },
+     "s": {
+      "en": "United Nations talks aimed at establishing binding norms to prevent space warfare have hit a diplomatic standstill in Geneva. Analysts cite escalating geopolitical divisions and rapid development of co-orbital interceptors, ground lasers, and EW counter-space weapons as key drivers.",
+      "he": "שיחות האו״ם שמטרתן לקבוע נורמות מחייבות למניעת מלחמה בחלל נקלעו למבוי סתום דיפלומטי בג׳נבה. אנליסטים מצביעים על קיטוב גיאופוליטי גובר ועל פיתוח מהיר של מיירטים מסלוליים, לייזרים קרקעיים ונשק לוחמה אלקטרונית נגד לוויינים כגורמים המרכזיים לכך."
+     },
+     "what": {
+      "en": "Working group sessions in Geneva failed to reach consensus on defining space weapons or regulating dual-use orbital maneuvering systems. Senior space researchers noted that opposing superpower blocs are pursuing divergent operational definitions, rendering multilateral treaties unenforceable while counter-space capabilities expand rapidly.",
+      "he": "מפגשי קבוצת העבודה בג׳נבה לא הצליחו להגיע להסכמה על הגדרת נשק בחלל או פיקוח על מערכות תמרון במסלול בעלות שימוש כפול. חוקרי חלל בכירים ציינו כי הגושים היריבים מקדמים הגדרות מבצעיות מנוגדות, דבר המונע את אכיפתן של אמנות רב-לאומיות בשעה שיכולות הנגד-חלל מתרחבות במהירות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "UN Disarmament Conference on Space Arms Race (PAROS)",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "item: UN Disarmament Conference on Space Arms Race (PAROS) · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: ועידת האו״ם לפירוק נשק בנושא מרוץ חימוש בחלל (PAROS) · תאריך: 07/12/2026 · דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "The breakdown of space arms control talks increases the probability of unconstrained deployment of anti-satellite (ASAT) kinetic and non-kinetic weapons, placing military GPS, early-warning, and satellite communications constellations at heightened risk.",
+      "he": "כישלון השיחות לפירוק נשק בחלל מגביר את הסבירות לפריסה לא מבוקרת של נשק נגד לוויינים (ASAT) קינטי ושאינו קינטי, ומציב מערכי GPS צבאי, התרעה מוקדמת ותקשורת לוויינית בסיכון מוגבר."
+     },
+     "israel": {
+      "en": "Israel relies on robust strategic space assets for tactical reconnaissance and missile warning; unconstrained counter-space proliferation emphasizes the critical need for resilient defense architecture.",
+      "he": "ישראל נשענת על נכסי חלל אסטרטגיים למודיעין טקטי ולהתרעת טילים; התרחבות איומי נגד-חלל מדגישה את הצורך הקריטי בארכיטקטורת הגנה עמידה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/"
+      }
+     ],
+     "geo": {
+      "lat": 46.2227,
+      "lng": 6.1396,
+      "label_en": "UN Headquarters, Geneva, Switzerland",
+      "label_he": "מטה האו״ם, ג׳נבה, שווייץ"
+     },
+     "systems": [
+      {
+       "name_en": "Anti-Satellite (ASAT) & Counter-Space Systems",
+       "name_he": "מערכות נגד לוויינים (ASAT) ולוחמת חלל",
+       "manufacturer": "Global Powers",
+       "country": "International",
+       "category_en": "Counter-Space Warfare / Kinetic & Non-Kinetic ASAT",
+       "category_he": "לוחמת נגד-חלל / נשק קינטי ושאינו קינטי נגד לוויינים",
+       "specs_en": "Co-orbital kill vehicles, direct-ascent kinetic interceptors, high-power lasers, and satellite EW jammers.",
+       "specs_he": "מיירטים מסלוליים, טילים להשמדה ישירה, לייזרים רבי-עוצמה וחסימות לוחמה אלקטרונית בלוויינים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/230203_un_geneva_GettyImages-1144038762-scaled-e1675453594661-1024x576.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Getty Images via Breaking Defense",
+     "photo_credit_he": "תמונה: גטי אימג׳ס דרך Breaking Defense",
+     "photo_caption_en": "United Nations Geneva headquarters during multilateral negotiations.",
+     "photo_caption_he": "מטה האו״ם בג׳נבה במהלך המשא ומתן הרב-צדדי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 routine briefly noted items (outdated archive items strictly omitted).",
+     "Strict deduplication enforced: Skip duplicated Qatar AIM-9X sale, USS Doris Miller keel laying, Fincantieri Albanian vessel, and SIPRI annual revenue leads already published in earlier editions.",
+     "Tracked live update on Strait of Hormuz LNG tanker strike following IRGC sea mine claims."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 פריטים בקצרה (דיווחים כפולים מהארכיון הושמטו בהתאם לכללים).",
+     "סינון כפילויות קפדני הוחל: דיווחים על אישור מכירת AIM-9X לקטר, הנחת שדרת USS Doris Miller, חוזה פינקנטיירי לאלבניה ודו״ח SIPRI הושמטו כיוון שכבר כוסו.",
+     "עודכן דיווח חי על פגיעת מיכלית גז במצר הורמוז בעקבות טענות משמרות המהפכה למיקוש ימי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Escalation of maritime mine countermeasures (MCM) operations in the Strait of Hormuz by CENTCOM and allied navies.",
+     "On-orbit demonstration results of Synspective SAR compute payloads on smallsat constellations.",
+     "Flight test progress of second and third test airframes of the B-21 Raider stealth bomber at Edwards AFB.",
+     "Diplomatic reactions and unilateral counter-space testing notifications following the UN space arms control impasse."
+    ],
+    "he": [
+     "הסלמה בפעילויות נגד מוקשים ימיים (MCM) במצר הורמוז על ידי מפקדת מרכז של ארה״ב (CENTCOM) והציים השותפים.",
+     "תוצאות הדגמת עיבוד נתוני מכ״ם מפתח סינתטי (SAR) בחלל על גבי לוויינים זעירים של סינספקטיב.",
+     "התקדמות טיסות הניסוי של המטוס השני והשלישי של מפציץ ה-B-21 ריידר בבסיס אדוארדס.",
+     "תגובות דיפלומטיות והודעות על ניסויי נגדו-חלל חד-צדדיים בעקבות המבוי הסתום בשיחות האו״ם."
+    ]
+   },
+   "edition_key": "2026-12-07-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY9vNbUW4AAeUAS.jpg",
+     "outlet": "Aviation Week",
+     "caption_en": "Illustration of Synspective SAR satellite processing radar intelligence in orbit.",
+     "caption_he": "איור של לוויין מפתח סינתטי מבית סינספקטיב המעבד נתוני מכ״ם בחלל.",
+     "credit_en": "Photo: Synspective via Aviation Week",
+     "credit_he": "תמונה: סינספקטיב דרך תעופה וויק",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Artist rendering of a Synspective StriX SAR satellite in orbit",
+     "context_reason": "The image depicts the specific Synspective StriX satellite constellation mentioned in the article, illustrating the context of space-based SAR operations.",
+     "dimensions": "800x502",
+     "local_src": "img/2026-12-07-2300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/U.S.-Air-Force-says-it-plans-2-billion-in-infrastructure-investment-for-B-21-Raider-stealth-bombers-at-Dyess.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Northrop Grumman B-21 Raider during flight testing.",
+     "caption_he": "מפציץ ה-B-21 ריידר מתוצרת נורת׳רופ גראמן במהלך טיסות ניסוי.",
+     "credit_en": "Photo: U.S. Air Force via Defence Industry Europe",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "B-21 Raider stealth bomber in a hangar",
+     "context_reason": "The image depicts the B-21 Raider, which is the primary subject of the article, making it highly relevant despite the caption mentioning a different base.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-07-2300/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3915.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Movex Innovation modular tracked unmanned ground vehicle.",
+     "caption_he": "כלי רכב יבשתי בלתי מאויש זחלי מודולרי מתוצרת מובקס אינוביישן.",
+     "credit_en": "Photo: Movex Innovation via Defence Blog",
+     "credit_he": "תמונה: מובקס אינוביישן דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Movex Innovation modular tracked UGV in a field test environment",
+     "context_reason": "The image directly depicts the specific military tracked UGV system described in the article.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-07-2300/C1.jpg"
+    },
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/230203_un_geneva_GettyImages-1144038762-scaled-e1675453594661-1024x576.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "United Nations Geneva headquarters during multilateral negotiations.",
+     "caption_he": "מטה האו״ם בג׳נבה במהלך המשא ומתן הרב-צדדי.",
+     "credit_en": "Photo: Getty Images via Breaking Defense",
+     "credit_he": "תמונה: גטי אימג׳ס דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "United Nations headquarters in Geneva",
+     "context_reason": "The image depicts the United Nations headquarters in Geneva, which is the specific location mentioned in the article regarding the stalled space arms control negotiations.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-07-2300/A1.jpg"
+    }
+   }
+  },
   "2026-12-07-2200": {
    "date": "2026-12-07",
    "slot": "2200",
@@ -123588,7 +124013,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Incident Time: ~15:00Z, Nov 20, 2026 (UKMTO Warning 214-26). Location: 8 nm north of Khasab, Oman (Strait of Hormuz). Weekly Context: Orbital Risk Intelligence tallied 7 vessel strikes in Persian Gulf/Hormuz/Gulf of Oman in 7 days (4 tankers hit within 13 nm of Khasab in 3 days).",
-      "he": "מועד: ~15:00Z, 20 בנובמבר 2026 (אזהרת UKMTO 214-26). מיקום: 8 מיילים ימיים מצפון לחסאב, עומאן. הקשר: 7 פגיעות בכלי שיט באזור המפרץ ומצר הורמוז תוך שבוע (4 מכליות תוך 3 ימים)."
+      "he": "מועד: ~15:00Z, 20 בנובמבר 2026 (אזהרת UKMTO 214-26). מיקום: 8 מיילים ימיים מצפון לחסאב, עומאן. הקשר: 7 פגיעות בכלי שיט באזור המפרץ ומצר הורמוז תוך שבוע (4 מכליות תוך 3 ימים).",
+      "item": "LNG Tanker Strike Event"
      },
      "why": {
       "en": "Four tanker strikes within 13 nm of Khasab in 72 hours—coupled with competing projectile vs. naval-mine claims—signals acute escalation along the Musandam chokepoint.",
@@ -123610,6 +124036,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Iran International (Qeshm context)",
        "u": "https://www.iranintl.com/en/liveblog/202611143682"
+      },
+      {
+       "t": "sentdefender (X/Twitter)",
+       "u": "https://x.com/sentdefender/status/2130033535519949121"
       }
      ],
      "note": {
@@ -123621,6 +124051,31 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "UKMTO דיווח על מכלית שעלתה באש מפגיעת חימוש מצפון לחסאב ב-15:00Z; משמרות המהפכה טוענים למוקש ימי."
      },
      "photo": "img/j/D1.jpg",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-2300"
+     ],
+     "_all_countries": [
+      "ir",
+      "om",
+      "oman",
+      "strait of hormuz"
+     ],
+     "_merged_facts": [
+      "UKMTO reported an outbound tanker caught fire after a projectile strike 8 nm north of Khasab at 15:00Z; IRGC Navy claimed a naval mine strike.",
+      "The United Kingdom Maritime Trade Operations (UKMTO) reported that an LNG tanker operating 9 nautical miles northeast of Khasab, Oman, was struck by an unidentified projectile or mine. The incident occurs amidst heightened regional tensions following claims by Iran's IRGC regarding naval mine deployments in the Strait of Hormuz.",
+      "According to official UKMTO advisories, the commercial LNG carrier suffered an impact from an explosive device or submerged mine 9 nm off Khasab. Damage assessment and casualty reports are currently being compiled while international naval coalitions monitor t"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: LNG Tanker Struck Off Khasab Following IRGC Strait of Hormuz Mine Claims",
+        "he": "עדכון: מיכלית גז נפגעה מול ח׳סב בעקבות טענות משמרות המהפכה למיקוש מצר הורמוז."
+       },
+       "t": "sentdefender (X/Twitter)",
+       "edition": "2026-12-07-2300"
+      }
+     ],
      "geo": {
       "lat": 35.668,
       "lng": 51.4535,
@@ -123630,8 +124085,8 @@ window.DEFENSE_BRIEF_FEED = {
      "systems": [
       {
        "id": "sys-2026-11-20-evening__d1",
-       "name_en": "Maritime Security Escalation",
-       "name_he": "הסלמה ותקיפה ימית",
+       "name_en": "LNG Tanker Strike Event",
+       "name_he": "LNG Tanker Strike Event (הסלמה ותקיפה ימית)",
        "manufacturer": "Oman / Iran / Strait of Hormuz",
        "country": "Oman / Iran / Strait of Hormuz",
        "category_en": "Naval Combat System",
