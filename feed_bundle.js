@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0000",
+ "updated_at": "2026-12-08-0100",
  "dates": [
+  "2026-12-08-0100",
   "2026-12-08-0000",
   "2026-12-07-2300",
   "2026-12-07-2200",
@@ -4920,6 +4921,139 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-0100": {
+   "date": "2026-12-08",
+   "slot": "0100",
+   "wstart": "2026-12-07T13:05:00Z",
+   "wend": "2026-12-07T23:05:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Global arms industry revenues hit a record USD 766 billion in 2025, driven by sustained conflict and AI-integrated systems.",
+      "Ukraine intelligence reports Russia maintains a stockpile of 450 Kalibr cruise missiles and fewer than 10 Oreshnik IRBMs.",
+      "U.S. defense startup Covenant secures USD 500 million to scale production of the Anthem long-range strike missile."
+     ],
+     "he": [
+      "הכנסות תעשיות הביטחון העולמיות הגיעו לשיא של 766 מיליארד דולר בשנת 2025, על רקע סכסוכים מתמשכים וביקוש למערכות משולבות בינה מלאכותית.",
+      "מודיעין אוקראינה מדווח כי רוסיה מחזיקה במלאי של 450 טילי שיוט מסוג Kalibr ופחות מ-10 טילים בליסטיים לטווח ביניים (IRBM) מסוג Oreshnik.",
+      "חברת ההזנק הביטחונית האמריקאית Covenant גייסה 500 מיליון דולר להרחבת הייצור של טיל התקיפה ארוך הטווח Anthem."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Fincantieri Wins USD 129M Contract to Build Albanian Navy Vessel",
+      "he": "Fincantieri זכתה בחוזה של 129 מיליון דולר לבניית כלי שיט עבור הצי האלבני"
+     },
+     "s": {
+      "en": "Italian shipbuilder Fincantieri has signed a contract worth approximately EUR 120 million (USD 129 million) to design and build a new naval vessel for Albania. The agreement includes an option for a second ship.",
+      "he": "יצרנית הספינות האיטלקית Fincantieri חתמה על חוזה בשווי של כ-120 מיליון אירו (129 מיליון דולר) לתכנון ובניית כלי שיט חדש עבור הצי האלבני. ההסכם כולל אופציה לספינה שנייה."
+     },
+     "what": {
+      "en": "The vessel will enhance Albania's maritime surveillance and patrol capabilities in the Adriatic Sea, aligning with NATO interoperability standards.",
+      "he": "כלי השיט ישפר את יכולות המעקב והסיור הימי של אלבניה בים האדריאטי, תוך עמידה בתקני תאימות מבצעית (Interoperability) של נאט״ו."
+     },
+     "figs": {
+      "seller": "Fincantieri",
+      "buyer": "Albania",
+      "item": "Naval Vessel",
+      "val": "USD 129M",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: Fincantieri · buyer: Albania · item: Naval Vessel · val: USD 129M · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Fincantieri · רוכש/מפעיל: Albania · מערכת/פרויקט: Naval Vessel · היקף: USD 129M · תאריך: 2026-12-07 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Modernization of the Albanian fleet strengthens NATO's southern flank maritime security.",
+      "he": "מודרניזציה של הצי האלבני מחזקת את הביטחון הימי באגף הדרומי של נאט״ו."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/fincantieri-albanian-navy-vessel/"
+      }
+     ],
+     "geo": {
+      "lat": 41.32,
+      "lng": 19.81,
+      "label_en": "Tirana, Albania",
+      "label_he": "טירנה, אלבניה"
+     },
+     "systems": [
+      {
+       "name_en": "Naval Patrol Vessel",
+       "name_he": "ספינת סיור ימית",
+       "manufacturer": "Fincantieri",
+       "country": "Italy",
+       "category_en": "Patrol Vessel",
+       "category_he": "ספינת סיור",
+       "specs_en": "Maritime surveillance and patrol.",
+       "specs_he": "מעקב וסיור ימי."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval Technology",
+     "photo_credit_en": "Photo: Naval Technology",
+     "photo_credit_he": "תמונה: Naval Technology",
+     "photo_caption_en": "Fincantieri naval vessel design.",
+     "photo_caption_he": "תכנון כלי שיט מבית Fincantieri.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany N/A, UAE N/A, Azerbaijan N/A, Singapore N/A, India N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה לא רלוונטי, איחוד האמירויות לא רלוונטי, אזרבייג'ן לא רלוונטי, סינגפור לא רלוונטי, הודו לא רלוונטי, מרוקו לא רלוונטי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Russian long-range missile stockpile depletion rates.",
+     "Track U.S. defense budget debates regarding troop deployments.",
+     "Observe SIPRI global arms revenue trends for 2027.",
+     "Follow developments in Sudan drone strike investigations."
+    ],
+    "he": [
+     "מעקב אחר קצב התרוקנות מלאי הטילים ארוכי הטווח של רוסיה.",
+     "מעקב אחר דיוני תקציב הביטחון בארה״ב בנוגע לפריסות כוחות.",
+     "מעקב אחר מגמות הכנסות הנשק העולמיות של SIPRI לשנת 2027.",
+     "מעקב אחר התפתחויות בחקירות תקיפות הכטב״ם בסודאן."
+    ]
+   },
+   "edition_key": "2026-12-08-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {}
+  },
   "2026-12-08-0000": {
    "date": "2026-12-08",
    "slot": "0000",
@@ -8411,7 +8545,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Seller: Thales UK • Buyer: UK MoD (National Armaments / RAF) • What: Operation & through-life support of RAF Cranwell High-G Centrifuge • Value: GBP 31.7M • Start Date: August 2027 • Deal & Report Date: 2026-12-07.",
-      "he": "‏ספק: Thales UK • קונה: משרד ההגנה הבריטי • מהות: הפעלה ותחזוקת צנטריפוגת High-G ב-RAF Cranwell • שווי: 31.7 מיליון ליש״ט • תחילת חוזה: אוגוסט ‪2027‬ • תאריך דיווח: ‪07.12.2026‬."
+      "he": "‏ספק: Thales UK • קונה: משרד ההגנה הבריטי • מהות: הפעלה ותחזוקת צנטריפוגת High-G ב-RAF Cranwell • שווי: 31.7 מיליון ליש״ט • תחילת חוזה: אוגוסט ‪2027‬ • תאריך דיווח: ‪07.12.2026‬.",
+      "val": "USD 41M",
+      "seller": "Thales",
+      "buyer": "UK MoD",
+      "item": "High-G Centrifuge Operations"
      },
      "why": {
       "en": "Secures core fast-jet pilot physiological readiness while bridging infrastructure from legacy Typhoon/F-35 cockpits toward GCAP.",
@@ -8425,6 +8563,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "GOV.UK (Official)",
        "u": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/uk-awards-thales-41m-to-run-rafs-high-g-pilot-training-centrifuge/"
       },
       {
        "t": "UK Defence Journal",
@@ -8457,7 +8599,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0100"
+     ],
+     "_all_countries": [
+      "gb"
+     ],
+     "_merged_facts": [
+      "UK National Armaments awarded Thales UK a GBP 31.7M contract starting August 2027 to operate and support the RAF Cranwell High-G Testing and Training Facility (+9G in under 1 second) for Typhoon, F-35, Hawk, and future GCAP aircrew.",
+      "The UK Ministry of Defence has awarded Thales a GBP 31.7 million (USD 41 million) contract to continue operating the Royal Air Force's pilot training centrifuge. This facility is the only human centrifuge in the country.",
+      "The centrifuge is essential for training pilots to withstand high-G forces experienced in modern combat aircraft like the Typhoon and F-35, and will support the future GCAP program."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UK Awards Thales GBP 31.7M Contract for RAF High-G Centrifuge",
+        "he": "בריטניה העניקה ל-Thales חוזה בהיקף 31.7 מיליון ליש״ט להפעלת צנטריפוגת High-G עבור חיל האוויר המלכותי (RAF)"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-0100"
+      }
+     ]
     },
     {
      "id": "B10",
@@ -10185,7 +10349,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Source: Naval News · Reported 2026-12-07",
-      "he": "מקור: Naval News · דווח ב-2026-12-07"
+      "he": "מקור: Naval News · דווח ב-2026-12-07",
+      "val": "AUD 175M",
+      "seller": "Kongsberg",
+      "buyer": "Australia",
+      "item": "Naval Strike Missiles"
      },
      "why": {
       "en": "Tracked defense technology update verified directly from trade press RSS feed.",
@@ -10205,6 +10373,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/kongsberg-says-australia-signs-a175-million-full-rate-production-order-for-locally-made-naval-strike-missiles/"
       },
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/australia-orders-naval-strike-missiles/"
+      },
+      {
        "t": "Kongsberg PR (NTB)",
        "u": "https://kommunikasjon.ntb.no/pressemelding/19167133/first-domestic-missile-production-order-for-kongsbergs-australian-missile-factory?publisherId=17849150&lang=en"
       },
@@ -10219,10 +10391,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://www.navalnews.com/wp-content/uploads/2024/07/Royal-Australian-Navy-Fires-NSM-from-HMAS-Sydney-1-scaled.jpg",
      "photo_outlet": "Naval News",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-07-1600",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08-0100"
      ],
      "_all_countries": [
       "au",
@@ -10250,6 +10423,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Kongsberg PR (NTB)",
        "edition": "2026-12-07"
+      },
+      {
+       "h": {
+        "en": "Kongsberg Secures AUD 175M Order for Australian-Made Naval Strike Missiles",
+        "he": "קונגסברג זוכה בהזמנה בשווי 175 מיליון דולר אוסטרלי לייצור מקומי של טילי תקיפה ימיים"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-0100"
       }
      ],
      "geo": {
@@ -10261,9 +10442,9 @@ window.DEFENSE_BRIEF_FEED = {
      "systems": [
       {
        "id": "sys-2026-12-07-1500__d1",
-       "name_en": "Naval Warfare",
-       "name_he": "לוחמה ימית",
-       "manufacturer": "US",
+       "name_en": "Naval Strike Missiles",
+       "name_he": "Naval Strike Missiles (לוחמה ימית)",
+       "manufacturer": "Kongsberg",
        "country": "US",
        "category_en": "Naval Combat System",
        "category_he": "מערכת לוחמה ימית",
@@ -11196,6 +11377,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/germany-orders-16-more-role-2b-units-in-rheinmetalls-largest-military-medical-contract/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/germany-protected-field-hospital/"
       }
      ],
      "geo": {
@@ -11222,10 +11407,11 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Defence Industry Europe",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-07-1500",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08-0100"
      ],
      "_all_countries": [
       "de"
@@ -11251,6 +11437,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Rheinmetall PR",
        "edition": "2026-12-07"
+      },
+      {
+       "h": {
+        "en": "Germany Orders 16 Additional Protected Field Hospitals from Rheinmetall",
+        "he": "גרמניה מזמינה 16 בתי חולים שדה ממוגנים נוספים מחברת ריינמטאל"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-0100"
       }
      ]
     },
@@ -17196,7 +17390,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C1",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -17238,6 +17432,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/covenant-raises-500-million-at-4-billion-valuation-to-build-10000-anthem-strike-missiles-a-year/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/covenant-mass-produce-missile/"
       }
      ],
      "geo": {
@@ -17268,7 +17466,18 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0100"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "U.S. defense startup Covenant has secured USD 500 million in funding to reach an annual production capacity of 10,000 Anthem long-range strike missiles. The round values the company at USD 4 billion.",
+      "The funding will be utilized to establish mass-production facilities for the Anthem missile, a system designed for high-volume, long-range precision strikes. This investment reflects a broader U.S. defense strategy to replenish stockpiles and scale advanced mu"
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -19403,6 +19612,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/u-s-department-of-state-approves-possible-432-million-sale-of-aim-9x-sidewinder-missiles-to-qatar/"
+      },
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/us-qatar-aim-9x-missile/"
       }
      ],
      "geo": {
@@ -19433,12 +19646,14 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-06-2200"
+      "2026-12-06-2200",
+      "2026-12-08-0100"
      ],
      "_all_countries": [
-      "qa"
+      "qa",
+      "us"
      ],
      "_merged_facts": [
       "The sale includes 400 Block II missiles to replenish Qatari stocks following a year of active aerial defense operations.",
@@ -26373,6 +26588,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/u-s-navys-newest-ford-class-aircraft-carrier-doris-miller-begins-to-take-shape-with-delivery-set-for-2032/"
       },
       {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/doris-miller-hii-keel/"
+      },
+      {
        "t": "HII (CVN 81 Keel Laying Event)",
        "u": "https://www.hii.com/events/cvn81"
       },
@@ -26408,11 +26627,12 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬."
       }
      ],
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-06-0000",
       "2026-12-06-0400",
-      "2026-12-07-0500"
+      "2026-12-07-0500",
+      "2026-12-08-0100"
      ],
      "_all_countries": [
       "us"
@@ -26438,6 +26658,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "sentdefender",
        "edition": "2026-12-07-0500"
+      },
+      {
+       "h": {
+        "en": "HII Lays Keel for Future USS Doris Miller (CVN 81)",
+        "he": "חברת HII הניחה את השדרית לנושאת המטוסים העתידית USS Doris Miller (CVN 81)"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-08-0100"
       }
      ]
     },
