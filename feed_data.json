@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0300",
+ "updated_at": "2026-12-07-0500",
  "dates": [
+  "2026-12-07-0500",
   "2026-12-07-0300",
   "2026-12-07-0200",
   "2026-12-07-0100",
@@ -4899,6 +4900,153 @@
   }
  ],
  "digests": {
+  "2026-12-07-0500": {
+   "date": "2026-12-07",
+   "slot": "0500",
+   "wstart": "2026-12-07T01:03:00Z",
+   "wend": "2026-12-07T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German Eurofighter Typhoons scrambled to intercept Russian aircraft over the Baltic Sea.",
+      "U.S. Navy officially lays the keel for the fourth Ford-class carrier, USS Doris Miller (CVN 81).",
+      "Technical analysis confirms the design philosophy of the captured Corsair USV relies on COTS components for expendability."
+     ],
+     "he": [
+      "מטוסי יורופייטר טייפון גרמניים הוזנקו ליירוט כלי טיס רוסיים מעל הים הבלטי.",
+      "צי ארה״ב הניח רשמית את השדרית לנושאת המטוסים הרביעית מסדרת פורד, USS Doris Miller (CVN 81).",
+      "ניתוח טכני מאשר כי תפיסת התכנון של כלי השיט הבלתי מאויש (כשב״ם) Corsair שנלכד מתבססת על רכיבי מדף (COTS) המיועדים לשימוש ככלי מתכלה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "German Eurofighter Typhoons Scramble for NATO QRA Over Baltic Sea",
+      "he": "מטוסי יורופייטר טייפון גרמניים הוזנקו במסגרת כוננות יירוט (QRA) של נאט״ו מעל הים הבלטי."
+     },
+     "s": {
+      "en": "German Air Force Eurofighter Typhoons operating from Ämari Air Base intercepted five Russian aircraft in international airspace. The mission was conducted under NATO's Quick Reaction Alert (QRA) framework.",
+      "he": "מטוסי יורופייטר טייפון של חיל האוויר הגרמני, הפועלים מבסיס אמארי באסטוניה, יירטו חמישה כלי טיס רוסיים במרחב האווירי הבינלאומי. המשימה בוצעה במסגרת כוננות התגובה המהירה (QRA) של נאט״ו."
+     },
+     "what": {
+      "en": "German Eurofighter Typhoons, currently deployed to Ämari Air Base in Estonia for NATO's Baltic Air Policing mission, were scrambled to intercept a formation of five Russian military aircraft detected operating over the Baltic Sea. The interception was a standard procedure to ensure the security of the Baltic airspace.",
+      "he": "מטוסי יורופייטר טייפון גרמניים, המוצבים בבסיס אמארי באסטוניה כחלק ממשימת השיטור האווירי של נאט״ו בים הבלטי, הוזנקו ליירוט מבנה של חמישה כלי טיס צבאיים רוסיים שזוהו מעל הים הבלטי. היירוט בוצע כנוהל סטנדרטי להבטחת ביטחון המרחב האווירי הבלטי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Eurofighter Typhoon",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "item: Eurofighter Typhoon · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Eurofighter Typhoon · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "This incident highlights the ongoing tension and the critical role of NATO's eastern flank air defense posture in deterring Russian aerial incursions.",
+      "he": "תקרית זו מדגישה את המתיחות המתמשכת ואת התפקיד הקריטי של מערך ההגנה האווירית באגף המזרחי של נאט״ו בהרתעת חדירות אוויריות רוסיות."
+     },
+     "israel": {
+      "en": "Germany remains a key strategic partner for Israel, with shared interests in European security and defense technology cooperation.",
+      "he": "גרמניה נותרה שותפה אסטרטגית מרכזית של ישראל, עם אינטרסים משותפים בביטחון אירופה ובשיתוף פעולה טכנולוגי-ביטחוני."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129759861286011207"
+      }
+     ],
+     "geo": {
+      "lat": 59.26,
+      "lng": 24.52,
+      "label_en": "Ämari Air Base, Estonia",
+      "label_he": "בסיס אמארי, אסטוניה"
+     },
+     "systems": [
+      {
+       "name_en": "Eurofighter Typhoon",
+       "name_he": "יורופייטר טייפון",
+       "manufacturer": "Eurofighter Jagdflugzeug GmbH",
+       "country": "Germany/UK/Italy/Spain",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Twin-engine, canard-delta wing, high-agility air superiority fighter.",
+       "specs_he": "דו-מנועי, כנף דלתא עם קנארדים, מטוס עליונות אווירית בעל יכולת תמרון גבוהה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY5tTomXAAAKKPh.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "German Eurofighter Typhoon during Baltic QRA mission.",
+     "photo_caption_he": "מטוס יורופייטר טייפון גרמני במהלך משימת כוננות בים הבלטי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Baltic QRA activity for further Russian incursions.",
+     "Track progress of CVN 81 construction milestones.",
+     "Observe potential Iranian exploitation of captured USV technology."
+    ],
+    "he": [
+     "מעקב אחר פעילות כוננות נאט״ו בבלטי לאיתור חדירות רוסיות נוספות.",
+     "מעקב אחר אבני דרך בבניית נושאת המטוסים CVN 81.",
+     "מעקב אחר ניצול איראני פוטנציאלי של טכנולוגיית הכטב״ם שנלכד."
+    ]
+   },
+   "edition_key": "2026-12-07-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HY5tTomXAAAKKPh.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "German Eurofighter Typhoon during Baltic QRA mission.",
+     "caption_he": "מטוס יורופייטר טייפון גרמני במהלך משימת כוננות בים הבלטי.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two Eurofighter Typhoon fighter jets in flight",
+     "context_reason": "The image depicts two Eurofighter Typhoon aircraft, which directly matches the primary subject of the story regarding German Air Force operations.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-07-0500/A1.jpg"
+    }
+   }
+  },
   "2026-12-07-0300": {
    "date": "2026-12-07",
    "slot": "0300",
@@ -6136,7 +6284,8 @@
       "item": "Corsair 24 USV",
       "rep_date": "2026-12-06",
       "en": "item: Corsair 24 USV · rep_date: 2026-12-06",
-      "he": "מערכת/פרויקט: Corsair 24 USV · דיווח: 2026-12-06"
+      "he": "מערכת/פרויקט: Corsair 24 USV · דיווח: 2026-12-06",
+      "buyer": "U.S. Navy"
      },
      "why": {
       "en": "This approach highlights a shift in naval procurement toward low-cost, high-volume uncrewed systems where the loss of a single unit does not compromise sensitive proprietary technology or incur prohibitive costs.",
@@ -6150,6 +6299,10 @@
       {
        "t": "Aviation_Intel",
        "u": "https://x.com/Aviation_Intel/status/2129675410464210959"
+      },
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2129767467174220195"
       }
      ],
      "geo": {
@@ -6177,7 +6330,29 @@
      "note": {
       "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
       "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0500"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The Corsair USV, recently captured by Iranian forces, was intentionally designed using commercial off-the-shelf components to minimize the impact of its loss.",
+      "Analysts confirm that the Corsair USV, recently captured by Iranian forces, was intentionally designed with commercial off-the-shelf (COTS) components to ensure expendability.",
+      "Following the capture of the Corsair USV near Sirik, technical assessments indicate that the platform's architecture relies heavily on COTS hardware. This design choice allows for rapid production and deployment, accepting the risk of loss in contested environ"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Technical Analysis Confirms Corsair USV Design Philosophy",
+        "he": "ניתוח טכני מאשר את תפיסת התכנון של כלי השיט הבלתי מאויש (כשב״ם) Corsair."
+       },
+       "t": "Aviation_Intel",
+       "edition": "2026-12-07-0500"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -16360,6 +16535,10 @@
       {
        "t": "HII (CVN 81 Keel Laying Event)",
        "u": "https://www.hii.com/events/cvn81"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129771804386607466"
       }
      ],
      "note": {
@@ -16389,10 +16568,11 @@
        "specs_he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-06-0000",
-      "2026-12-06-0400"
+      "2026-12-06-0400",
+      "2026-12-07-0500"
      ],
      "_all_countries": [
       "us"
@@ -16410,6 +16590,14 @@
        },
        "t": "Naval News",
        "edition": "2026-12-06-0000"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Lays Keel for Future USS Doris Miller (CVN 81)",
+        "he": "צי ארה״ב הניח את השדרית לנושאת המטוסים העתידית USS Doris Miller (CVN 81)."
+       },
+       "t": "sentdefender",
+       "edition": "2026-12-07-0500"
       }
      ]
     },
