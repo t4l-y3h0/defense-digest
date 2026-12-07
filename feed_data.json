@@ -5310,7 +5310,10 @@
      },
      "figs": {
       "en": "Source: Ukrinform · Reported 2026-12-07",
-      "he": "מקור: Ukrinform · דווח ב-2026-12-07"
+      "he": "מקור: Ukrinform · דווח ב-2026-12-07",
+      "seller": "Russian Industry",
+      "buyer": "Russian Armed Forces",
+      "item": "Molniya & Italmas Drones"
      },
      "why": {
       "en": "Tracked defense technology update verified directly from trade press RSS feed.",
@@ -5324,6 +5327,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4192564-russian-forces-attack-residential-area-in-sumy-this-morning.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192655-russian-forces-strike-sumy-drones-hit-near-shopping-mall-apartment-building.html"
       }
      ],
      "note": {
@@ -5349,6 +5356,29 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Source: Ukrinform · Reported 2026-12-07",
        "specs_he": "מקור: Ukrinform · דווח ב-2026-12-07"
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-1700"
+     ],
+     "_all_countries": [
+      "ru",
+      "ua"
+     ],
+     "_merged_facts": [
+      "Russian forces launched a drone strike using ‘Molniya’ drones this morning on a residential area in the Zarichne district of Sumy, damaging cars.",
+      "Russian forces launched targeted drone strikes against Sumy, hitting areas near a shopping center and damaging apartment windows in the Zarichnyi district. Unexploded Molniya and Italmas strike drones were recovered at the impact sites.",
+      "Russian forces executed precision drone strikes targeting civilian and commercial zones in Sumy. Impact assessments confirmed that a Molniya drone failed to detonate near a local shopping center, while an Italmas strike drone impacted close to a residential ap"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russian Drone Strikes Impact Sumy Shopping Center and Residential District",
+        "he": "תקיפות כטב״מים רוסיות פגעו במרכז קניות ובשכונת מגורים בסומי"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-07-1700"
       }
      ]
     }
@@ -12968,81 +12998,6 @@
      ]
     },
     {
-     "id": "B2",
-     "domain": "aerial",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "India / Oman",
-     "countryHe": "הודו / עומאן",
-     "type": "Loitering Munition / Export & Trials",
-     "typeHe": "חימוש משוטט / ניסויי טיסה וייצוא",
-     "date": "2026-12-06",
-     "h": {
-      "en": "Country Focus (India): IG Defence advances Pokhran flight-testing of 1,000 km GPS-free 'KAL' loitering munition and secures Oman export contract",
-      "he": "מיקוד מדינות (הודו): IG Defence מתקדמת בניסויי הטיסה בפוקראן של החימוש המשוטט KAL לטווח 1,000 ק״מ ללא GPS וחותמת על חוזה ייצוא לעומאן"
-     },
-     "s": {
-      "en": "Indian firm IG Defence announced Dec 6 progress in Pokhran flight tests of its 95%-indigenous KAL Shahed-type loitering munition—featuring 1,000 km SATCOM range, a 50 kg warhead, and Visual Odometry GPS-denied navigation—alongside an export deal with Oman.",
-      "he": "חברת IG Defence ההודית הציגה ב-6 בדצמבר התקדמות בניסויי הטיסה בפוקראן של כטב״ם התקיפה KAL (טווח 1,000 ק״מ, רש״ק 50 ק״ג, ניווט חזותי ללא GPS ו-95% תוצרת הודו), לצד חוזה ייצוא שנחתם עם עומאן."
-     },
-     "what": {
-      "en": "Reported December 6 across Raksha Anirveda (09:17Z), Defence Blog (11:18Z), and India Today (14:43Z), Noida-based IG Defence disclosed ongoing Pokhran Field Firing Range flight tests of its indigenous KAL long-range one-way attack drone. Designed with 95% local content in a delta-wing Shahed-136-style configuration, KAL carries a 50 kg high-explosive warhead out to 1,000 km with 7–8 hours endurance and ~200 km/h speed, pairing satellite communications (SATCOM) BLOS links with Visual Odometry navigation and GRID Strike AI autonomy for GPS-denied flight. IG Defence also confirmed an export contract with Oman (following a Nov MoU with Oman's MSA Global) and talks with additional Gulf states; contract value was not disclosed.",
-      "he": "לפי דיווחים מ-‪6 בדצמבר 2026‬ ב-Raksha Anirveda,‏ Defence Blog ו-India Today, מבצעת חברת IG Defence ההודית ניסויי טיסה מתקדמים בשדה הניסויים בפוקראן לחימוש המשוטט ארוך-הטווח KAL. הכלי, בתצורת כנף דלתא עם 95% רכיבים מקומיים, נושא רש״ק של 50 ק״ג לטווח של עד ‪1,000 ק״מ‬ (שהייה של 7–8 שעות ומהירות ~200 קמ״ש), ומשלב תקשורת לוויינית (SATCOM BLOS), ניווט Visual Odometry ללא תלות ב-GPS ואוטונומיית AI מדגם GRID Strike. החברה אישרה גם זכייה בחוזה ייצוא לעומאן (בהמשך למזכר הבנות מנובמבר) ומגעים עם מדינות מפרץ נוספות."
-     },
-     "figs": {
-      "en": "Seller: IG Defence (India) • Export Buyer: Oman (value undisclosed) • System: KAL One-Way Attack UAV • Range: Up to 1,000 km (SATCOM BLOS) • Warhead: 50 kg HE • Endurance/Speed: 7–8 hr / ~200 km/h • Navigation: Visual Odometry (GPS-free) + GRID Strike AI • Report Date: 2026-12-06.",
-      "he": "‏יצרנית: IG Defence (הודו) • לקוח ייצוא: עומאן (שווי לא פורסם) • מערכת: חימוש משוטט KAL • טווח: עד ‪1,000 ק״מ‬ (SATCOM) • רש״ק: 50 ק״ג • שהייה/מהירות: 7–8 שעות / ~200 קמ״ש • ניווט: Visual Odometry ללא GPS • תאריך דיווח: ‪06.12.2026‬."
-     },
-     "why": {
-      "en": "Marks India's entry into mass-producible, GPS-denied 1,000 km-class one-way attack drones with an immediate Middle East export customer.",
-      "he": "מסמן את כניסת התעשייה הפרטית בהודו לשוק החימושים המשוטטים לטווח 1,000 ק״מ חסיני-שיבוש, תוך פריצת ייצוא למפרץ."
-     },
-     "israel": {
-      "en": "Introduces a lower-cost Indian competitor in Gulf loitering-munition tenders, while highlighting growing Gulf demand for GPS-independent deep-strike UAVs.",
-      "he": "יוצר תחרות הודית זולה יותר במכרזי חימוש משוטט במפרץ, וממחיש את הביקוש הגובר במדינות האזור ליכולות תקיפה חסינות-שיבוש GPS."
-     },
-     "src": [
-      {
-       "t": "Raksha Anirveda",
-       "u": "https://raksha-anirveda.com/india-advances-its-indigenous-long-range-strike-kal-drone-programme-in-pokhran/"
-      },
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/"
-      },
-      {
-       "t": "India Today",
-       "u": "https://www.indiatoday.in/india/story/india-tests-1000-km-range-kal-strike-drone-capable-of-gps-free-flight-in-pokhran-secures-oman-export-contract-3055385-2026-12-06"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED across three independent Indian and international defense outlets (3 sources).",
-      "he": "מאומת בשלושה כלי תקשורת הודיים ובינלאומיים (3 מקורות)."
-     },
-     "geo": {
-      "lat": 28.47,
-      "lng": 77.2843,
-      "label_en": "India (DRDO / New Delhi)",
-      "label_he": "הודו (DRDO / ניו דלהי)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-06__b2",
-       "name_en": "Loitering Munition / Export & Trials",
-       "name_he": "חימוש משוטט / ניסויי טיסה וייצוא",
-       "manufacturer": "India / Oman",
-       "country": "India / Oman",
-       "category_en": "Aerial & Uncrewed Platform",
-       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
-       "specs_en": "Seller: IG Defence (India) • Export Buyer: Oman (value undisclosed) • System: KAL One-Way Attack UAV • Range: Up to 1,000 km (SATCOM BLOS) • Warhead: 50 kg HE • Endurance/Speed: 7–8 hr / ~200 km/h • Navigation: Visual Odometry (GPS-free) + GRID Strike AI • Report Date: 2026-12-06.",
-       "specs_he": "‏יצרנית: IG Defence (הודו) • לקוח ייצוא: עומאן (שווי לא פורסם) • מערכת: חימוש משוטט KAL • טווח: עד ‪1,000 ק״מ‬ (SATCOM) • רש״ק: 50 ק״ג • שהייה/מהירות: 7–8 שעות / ~200 קמ״ש • ניווט: Visual Odometry ללא GPS • תאריך דיווח: ‪06.12.2026‬."
-      }
-     ]
-    },
-    {
      "id": "B4",
      "domain": "aerial",
      "priority": "std",
@@ -14089,6 +14044,18 @@
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/"
+      },
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/ig-defence-kal-loitering-munition/"
+      },
+      {
+       "t": "Raksha Anirveda",
+       "u": "https://raksha-anirveda.com/india-advances-its-indigenous-long-range-strike-kal-drone-programme-in-pokhran/"
+      },
+      {
+       "t": "India Today",
+       "u": "https://www.indiatoday.in/india/story/india-tests-1000-km-range-kal-strike-drone-capable-of-gps-free-flight-in-pokhran-secures-oman-export-contract-3055385-2026-12-06"
       }
      ],
      "geo": {
@@ -14118,7 +14085,30 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 3,
+     "merged_from": [
+      "2026-12-06"
+     ],
+     "_all_countries": [
+      "in",
+      "oman"
+     ],
+     "_merged_facts": [
+      "India's IG Defence has conducted new flight tests of the KAL drone, a long-range strike platform capable of 1,000 km range and GPS-independent navigation.",
+      "Indian firm IG Defence announced Dec 6 progress in Pokhran flight tests of its 95%-indigenous KAL Shahed-type loitering munition—featuring 1,000 km SATCOM range, a 50 kg warhead, and Visual Odometry GPS-denied navigation—alongside an export deal with Oman.",
+      "Reported December 6 across Raksha Anirveda (09:17Z), Defence Blog (11:18Z), and India Today (14:43Z), Noida-based IG Defence disclosed ongoing Pokhran Field Firing Range flight tests of its indigenous KAL long-range one-way attack drone. Designed with 95% loca"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "India's IG Defence Advances KAL Loitering Munition Flight Testing and Secures Oman Export",
+        "he": "חברת IG Defence ההודית מקדמת את ניסויי הטיסה של החימוש המשוטט KAL ומבטיחה הסכם ייצוא לעומאן"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-06"
+      }
+     ]
     },
     {
      "id": "A1",
