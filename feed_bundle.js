@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0800",
+ "updated_at": "2026-12-07-0900",
  "dates": [
+  "2026-12-07-0900",
   "2026-12-07-0800",
   "2026-12-07-0700",
   "2026-12-07-0600",
@@ -4903,6 +4904,262 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-0900": {
+   "date": "2026-12-07",
+   "slot": "0900",
+   "wstart": "2026-12-07T06:03:00Z",
+   "wend": "2026-12-07T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Japan and Australia formulate strategic plans for co-production of precision guided missiles to solidify Indo-Pacific defense supply chains.",
+      "Airshow China 2026 showcases the YX-716 tactical strike and reconnaissance uncrewed aerial platform featuring stealth geometry.",
+      "Ukrainian air defenses destroy 88 Russian long-range strike drones overnight, while one loitering munition causes casualties in Kryvyi Rih."
+     ],
+     "he": [
+      "יפן ואוסטרליה מגבשות תוכניות אסטרטגיות לייצור משותף של טילים מונחים מדויקים בחיזוק שרשראות האספקה באינדו-פסיפי.",
+      "תערוכת האוויר בסין חושפת את כלי הטיס הבלתי מאויש לתקיפה וסיור YX-716 בעל גיאומטריה חמקנית.",
+      "מערכות ההגנה האווירית של אוקראינה יירטו 88 כטב״מי תקיפה רוסיים במהלך הלילה, בעוד פגיעת כטב״ם בודד גרמה לנפגעים בקריבוי רוג."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Precision Guided Munitions Co-Production",
+     "typeHe": "ייצור משותף של חימוש מדויק",
+     "h": {
+      "en": "Japan Formulates Plan to Co-Produce Advanced Guided Missiles in Australia",
+      "he": "יפן מגבשת תוכניות לייצור משותף של טילים מונחים באוסטרליה"
+     },
+     "s": {
+      "en": "Japan is preparing a bilateral agreement with Australia to co-produce precision guided missiles on Australian soil. The strategic initiative aims to expand sovereign munition manufacturing capacity and reduce reliance on U.S. defense industrial supply chains.",
+      "he": "יפן מכינה הסכם דו-צדדי עם אוסטרליה לייצור משותף של טילים מונחים מדויקים על אדמת אוסטרליה. היוזמה האסטרטגית נועדה להרחיב את כושר הייצור הריבוני של חימוש ולהפחית את התלויות בשרשראות האספקה הביטחוניות של ארה״ב."
+     },
+     "what": {
+      "en": "Under the initiative revealed in regional defense disclosures, Tokyo and Canberra are structuring an industrial partnership for the joint assembly and component manufacturing of tactical guided missiles in Australia. The initiative builds upon expanding Quad and bilateral defense technology cooperation, addressing severe munitions stockpiling bottlenecks across the Indo-Pacific.",
+      "he": "כחלק מהיוזמה שנחשפה בדיווחים ביטחוניים באזור, טוקיו וקנברה מנסחות שותפות תעשייתית להרכבה משותפת וייצור רכיבים של טילים מונחים טקטיים באוסטרליה. היוזמה מבוססת על הרחבת השיתוף הפעולה הטכנולוגי-ביטחוני הבילטרלי ובמסגרת ברית Quad, במטרה לטפל במחסור במלאי חימוש באזור האינדו-פסיפי."
+     },
+     "figs": {
+      "seller": "Japan / Defense Industry",
+      "buyer": "Australia / Japan Military Forces",
+      "item": "Guided Missile Co-Production Partnership",
+      "val": "TBD",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Japan / Defense Industry · buyer: Australia / Japan Military Forces · item: Guided Missile Co-Production Partnership · val: TBD · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Japan / Defense Industry · רוכש/מפעיל: Australia / Japan Military Forces · מערכת/פרויקט: Guided Missile Co-Production Partnership · היקף: TBD · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The agreement highlights how Indo-Pacific allies are establishing secondary manufacturing hubs outside North America to sustain long-range precision strike inventories in high-intensity conflict scenarios.",
+      "he": "ההסכם מדגיש כיצד בעלות ברית באזור האינדו-פסיפי מקימות מוקדי ייצור משניים מחוץ לצפון אמריקה כדי להבטיח רציפות של מלאי חימוש מדויק ארוך-טווח בתרחישי עימות בעוצמה גבוהה."
+     },
+     "israel": {
+      "en": "The move underscores global acceleration toward distributed missile production, reflecting Israeli defense export strategies focused on localized assembly partnerships in partner nations.",
+      "he": "המהלך מחיש את ההאצה העולמית לעבר ייצור טילים מבוזר, במקביל לאסטרטגיות היצוא של התעשיות הביטחוניות בישראל המתמקדות בשותפויות הרכבה מקומיות במדינות יעד."
+     },
+     "src": [
+      {
+       "t": "AlexLuck9 / X",
+       "u": "https://x.com/AlexLuck9/status/2129831417488302232"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "Precision Guided Missiles",
+       "name_he": "טילים מונחים מדויקים",
+       "manufacturer": "Japanese / Australian Defense Contractors",
+       "country": "Japan / Australia",
+       "category_en": "Guided Munitions",
+       "category_he": "חימוש מונחה",
+       "specs_en": "Co-produced tactical surface-to-surface and anti-ship guided munitions.",
+       "specs_he": "חימוש מונחה טקטי נגד ספינות וקרקע-קרקע בייצור משותף."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Tactical Unmanned Aerial Systems",
+     "typeHe": "מערכות כטב״ם טקטיות",
+     "h": {
+      "en": "China Displays YX-716 Tactical Strike Uncrewed Aerial Vehicle at Airshow China 2026",
+      "he": "סין מציגה את הכטב״ם התקיפה הטקטי YX-716 בתערוכת אוויר סינה 2026"
+     },
+     "s": {
+      "en": "New photographic evidence from Airshow China 2026 highlights the YX-716 uncrewed aerial platform designed for tactical strike and reconnaissance missions. The aircraft features an optimized stealthy airframe and internal weapons stowage for contested combat environments.",
+      "he": "תיעוד צילומי חדש מתערוכת Airshow China 2026 חושף את הפלטפורמה הבלתי מאוישת YX-716 המיועדת למשימות תקיפה וסיור טקטי. כלי הטיס כולל מבנה גוף חמקני ותא חימוש פנימי לזירות לחימה מוכות איום."
+     },
+     "what": {
+      "en": "Exhibits at Airshow China 2026 revealed the YX-716 tactical strike UAS platform, designated for precise tactical attack and real-time ISTAR roles. Visual analysis indicates low-observable edge treatments and modular sensor bays suited for operating in contested frontline airspaces.",
+      "he": "מוצגים בתערוכת התעופה בסין 2026 חשפו את כלי הטיס הבלתי מאויש YX-716, המיועד למשימות תקיפה טקטית מדויקת ומודיעין בזמן אמת. ניתוח חזותי מצביע על שוליים מופחתי חתימה ותאי חיישנים מודולריים המותאמים לפעילות במרחב אווירי מאוים."
+     },
+     "figs": {
+      "seller": "Chinese Aviation Industry",
+      "buyer": "PLA / Export Market",
+      "item": "YX-716 Tactical Strike UAS",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Chinese Aviation Industry · buyer: PLA / Export Market · item: YX-716 Tactical Strike UAS · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Chinese Aviation Industry · רוכש/מפעיל: PLA / Export Market · מערכת/פרויקט: YX-716 Tactical Strike UAS · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The unveiling reflects Beijing's ongoing expansion of tactical stealthy uncrewed platforms intended to complement piloted fighters and provide mass strike options in peer conflicts.",
+      "he": "החשיפה משקפת את ההתרחבות המתמשכת של בייג׳ינג בתחום כלי הטיס הבלתי מאוישים החמקניים, המיועדים להשלים מטוסי קרב מאוישים ולספק נפח תקיפה בעימותים בין מעצמות."
+     },
+     "israel": {
+      "en": "Proliferation of tactical Chinese stealth UAS designs informs Israeli defense technology requirements for advanced counter-UAS sensors and radar detection systems.",
+      "he": "התפשטות דגמי כטב״ם חמקניים טקטיים מתוצרת סין מזינה את דרישות המערכת הישראליות לפיתוח חיישני גילוי ומכ״ם מתקדמים נגד כטב״ם."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino / X",
+       "u": "https://x.com/RupprechtDeino/status/2129823273206825397"
+      }
+     ],
+     "geo": {
+      "lat": 22.0083,
+      "lng": 113.3761,
+      "label_en": "Zhuhai, China",
+      "label_he": "ג׳והאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "YX-716 Strike UAS",
+       "name_he": "כטב״ם תקיפה YX-716",
+       "manufacturer": "Chinese Defense Sector",
+       "country": "China",
+       "category_en": "Tactical Strike / Reconnaissance Uncrewed Aerial Vehicle",
+       "category_he": "כטב״ם תקיפה טקטי וסיור",
+       "specs_en": "Stealth airframe shaping, internal weapon carriage, modular sensor payloads.",
+       "specs_he": "תכנון גוף חמקני, תא חימוש פנימי, מטעני ייעוד מודולריים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY5my9ybUAAGS0k.jpg",
+     "photo_outlet": "RupprechtDeino / X",
+     "photo_credit_en": "Photo: MuxelAero via RupprechtDeino",
+     "photo_credit_he": "תמונה: MuxelAero דרך רופרכט דיינו",
+     "photo_caption_en": "YX-716 tactical strike uncrewed aerial platform on display at Airshow China 2026.",
+     "photo_caption_he": "כלי טיס בלתי מאויש לתקיפה טקטית YX-716 מוצג בתערוכת האוויר ג׳והאי 2026.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Deduplication filter applied: skipped Destinus Ruta Block 2 tweet as headline was previously reported on Dec 6.",
+     "Reader profile applied: 4 full treatment items synthesized across Air & Missile Defense, Aerial Platforms, and Strike domains.",
+     "Country Focus search: Australia / Japan guided missile co-production initiative covered in Item C1."
+    ],
+    "he": [
+     "מסנן מניעת כפילויות הוחל: הושמט דיווח חוזר על כטב״ם רוטה בלוק 2 של דסטינוס מכיוון שדווח ב-6 בדצמבר.",
+     "פרופיל קורא הוחל: סינתזה של 4 פריטים מלאים בתחומי הגנה אווירית, פלטפורמות אוויריות וחימוש תקיפה.",
+     "מיקוד מדינות: יפן ואוסטרליה - ייצור משותף של טילים מונחים כוסה בפריט C1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring implementation details for Japanese guided missile manufacturing lines in Australia.",
+     "Tracking operational deployment of Chinese YX-716 stealthy uncrewed systems following Zhuhai showcase.",
+     "Observing Ukrainian interceptor munition consumption rates during ongoing winter drone salvoes.",
+     "Evaluating advancements in C-UAS acoustic and electro-optical targeting networks in Eastern Europe."
+    ],
+    "he": [
+     "מעקב אחר פרטי הניסוח והיישום של קווי ייצור הטילים המונחים ליפן באוסטרליה.",
+     "מעקב אחר שילוב מבצעי של כטב״מי YX-716 חמקניים בסין בעקבות החשיפה בג׳והאי.",
+     "בחינת קצב צריכת טילי המיירט של אוקראינה במהלך מטחי הכטב״מים בחורף.",
+     "הערכת התקדמות ברשתות רכישת המטרות וה-C-UAS האלקטרו-אופטיות במזרח אירופה."
+    ]
+   },
+   "edition_key": "2026-12-07-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY5my9ybUAAGS0k.jpg",
+     "outlet": "RupprechtDeino / X",
+     "caption_en": "YX-716 tactical strike uncrewed aerial platform on display at Airshow China 2026.",
+     "caption_he": "כלי טיס בלתי מאויש לתקיפה טקטית YX-716 מוצג בתערוכת האוויר ג׳והאי 2026.",
+     "credit_en": "Photo: MuxelAero via RupprechtDeino",
+     "credit_he": "תמונה: MuxelAero דרך רופרכט דיינו",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YX-716 UAV scale model on display at Airshow China",
+     "context_reason": "The image clearly shows a scale model of the YX-716 UAV at an exhibition booth, matching the story's subject and context.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-07-0900/B1.jpg"
+    },
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796624636-183.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense forces engaged in nighttime drone interception operations.",
+     "caption_he": "כוחות ההגנה האווירית של אוקראינה במהלך פעילות יירוט כטב״מים לילית.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "air defenses down 88 drones used by russian to attack ukraine overnight",
+     "context_reason": "Article photo matched keywords: drones, attack, overnight, air",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-0900/A1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1779084494-161.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Emergency personnel respond to structural damage from a drone strike in Kryvyi Rih.",
+     "caption_he": "צוותי חירום מטפלים בנזקי מבנה בעקבות פגיעת כטב״ם בקריבוי רוג.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Shahed-136/Geran-2 loitering munition in flight over a residential area",
+     "context_reason": "The image depicts the specific type of military hardware (Shahed-136/Geran-2) mentioned in the story summary as the cause of the strike.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-0900/A2.jpg"
+    }
+   }
+  },
   "2026-12-07-0800": {
    "date": "2026-12-07",
    "slot": "0800",
@@ -12424,10 +12681,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "בין ערב ה-5 בדצמבר לבוקר ה-6 בדצמבר 2026, שיגרו כוחות רוסיים 127 כטב״מים לעבר מטרות אוקראיניות. יחידות ההגנה האווירית של אוקראינה אישרו את יירוטם של 117 מהם."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "Russia / Unmanned Systems",
       "buyer": "N/A",
       "item": "Drone Interception",
-      "val": "N/A",
+      "val": "88 Drones Intercepted",
       "deal_date": "2026-12-06",
       "rep_date": "2026-12-06",
       "en": "item: Drone Interception · deal_date: 2026-12-06 · rep_date: 2026-12-06",
@@ -12445,6 +12702,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html"
       }
      ],
      "geo": {
@@ -12475,7 +12736,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0900"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Ukrainian forces successfully neutralized the vast majority of a large-scale drone swarm launched by Russia overnight. The engagement highlights the continued reliance on mass-drone saturation tactics by Russian forces.",
+      "Ukrainian mobile fire groups and missile units successfully neutralized 88 Russian one-way attack drones launched during overnight operations across multiple regions. Defense forces engaged incoming targets using layered air defense radars, EW suppressors, and kinetic interceptors.",
+      "Ukraine's Air Force Command reported that 88 Russian long-range strike drones were downed during overnight strikes into December 7. Active electronic warfare systems disrupted guidance signals for additional air vehicles while ground-based interceptors and aco"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukrainian Air Defense Intercepts 88 Russian Strike Drones in Overnight Wave",
+        "he": "ההגנה האווירית של אוקראינה יירטה 88 כטב״מי תקיפה רוסיים במטח לילי"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-07-0900"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -17024,12 +17307,12 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "C-UAS / Drone Strike",
      "typeHe": "התקפת כטב״ם",
      "h": {
-      "en": "Briefly Noted: Russian Drone Strike Hits Residential Building in Pyriatyn, Poltava Region",
-      "he": "בקיצור: תקיפת כטב״ם רוסי פגעה במבנה מגורים בפיריאטין, מחוז פולטבה."
+      "en": "Russian Strike Drone Impacts Residential Building in Kryvyi Rih",
+      "he": "כטב״ם תקיפה רוסי פגע בבניין מגורים בקריבוי רוג."
      },
      "s": {
-      "en": "A Russian strike drone hit a two-story residential building in Pyriatyn, Poltava region, triggering fires and injuring three civilians.",
-      "he": "כטב״ם תקיפה רוסי פגע בבניין מגורים דו-קומתי בפיריאטין שבמחוז פולטבה, גרם לדליקות ופצע שלושה אזרחים."
+      "en": "A Russian strike drone penetrated local defenses and struck a multi-story residential building in Kryvyi Rih, resulting in one fatality and six injuries. Emergency response crews cleared rubble and extinguished fires caused by secondary detonations.",
+      "he": "כטב״ם תקיפה רוסי חדר את מערכי ההגנה המקומיים ופגע בבניין מגורים רב-קומות בקריבוי רוג; כתוצאה מהפגיעה נהרג אדם אחד ושישה נפצעו. צוותי חילוץ והצלה פינו הריסות וכיבו שריפות שפרצו כתוצאה מפיצוצי משנה."
      },
      "what": {
       "en": "Ukrainian emergency services reported that a Russian kamikaze drone struck a residential complex in Pyriatyn, Poltava Oblast, setting the building ablaze and injuring three individuals, including a child.",
@@ -17039,7 +17322,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "Russia",
       "buyer": "N/A",
       "item": "Attack Uncrewed Aerial Vehicle",
-      "val": "N/A",
+      "val": "1 Fatal, 6 Injured",
       "deal_date": "2026-12-05",
       "rep_date": "2026-12-05",
       "en": "seller: Russia · item: Attack Uncrewed Aerial Vehicle · deal_date: 2026-12-05 · rep_date: 2026-12-05",
@@ -17057,6 +17340,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4192079-russian-drone-strike-sets-residential-building-ablaze-in-pyriatyn-injures-three.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192417-one-person-killed-six-injured-as-russian-drone-hits-apartment-building-in-kryvyi-rih.html"
       }
      ],
      "geo": {
@@ -17087,7 +17374,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0900"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "A Russian strike drone hit a two-story residential building in Pyriatyn, Poltava region, triggering fires and injuring three civilians.",
+      "A Russian strike drone penetrated local defenses and struck a multi-story residential building in Kryvyi Rih, resulting in one fatality and six injuries. Emergency response crews cleared rubble and extinguished fires caused by secondary detonations.",
+      "Local civil defense authorities confirmed that a suicide drone impacted a multi-floor residential tower in Kryvyi Rih early on December 7. The detonation damaged structural elements and ignited fires, causing civilian casualties despite active localized counte"
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string and our verified photo extractor will fetch the exact real image from src.",
