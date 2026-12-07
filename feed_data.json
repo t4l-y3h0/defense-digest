@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1000",
+ "updated_at": "2026-12-07-1130",
  "dates": [
+  "2026-12-07-1130",
   "2026-12-07-1000",
   "2026-12-07-0900",
   "2026-12-07-0800",
@@ -4905,6 +4906,451 @@
   }
  ],
  "digests": {
+  "2026-12-07-1130": {
+   "date": "2026-12-07",
+   "slot": "1130",
+   "wstart": "2026-12-07T08:03:00Z",
+   "wend": "2026-12-07T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force selects seven firms to develop low-cost, mass-producible Reaper successor drones.",
+      "Ukraine reports Russian Iskander-M launchers have withdrawn from Crimea following successful strikes.",
+      "U.S. Navy leadership inspects Castelion's Blackbeard hypersonic missile hardware."
+     ],
+     "he": [
+      "חיל האוויר האמריקאי בחר בשבע חברות לפיתוח כטב״מים זולים לייצור המוני, כמחליפי ה-Reaper.",
+      "אוקראינה מדווחת כי משגרי איסקנדר-M רוסיים נסוגו מחצי האי קרים בעקבות תקיפות מוצלחות.",
+      "בכירי הצי האמריקאי סקרו את רכיבי הטיל ההיפר-קולי Blackbeard של חברת Castelion."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Missile Systems",
+     "typeHe": "מערכות טילים",
+     "h": {
+      "en": "Russian Iskander-M Launchers Withdrawn from Crimea",
+      "he": "משגרי איסקנדר-M רוסיים נסוגו מחצי האי קרים"
+     },
+     "s": {
+      "en": "Ukrainian Commander-in-Chief Lt. Gen. Mykhailo Drapatyi confirmed that Russia has relocated its Iskander-M ballistic missile launchers from Crimea to the Novorossiysk region.",
+      "he": "המפקד העליון של צבא אוקראינה, רב-אלוף מיכאילו דרפאטי, אישר כי רוסיה העבירה את משגרי הטילים הבליסטיים איסקנדר-M שלה מקרים לאזור נובורוסייסק."
+     },
+     "what": {
+      "en": "The withdrawal follows a series of successful Ukrainian strikes on the peninsula. Since August 2026, Ukraine claims to have struck 13 Russian missile launchers, significantly degrading Russian strike capabilities in the theater.",
+      "he": "הנסיגה מגיעה בעקבות סדרת תקיפות אוקראיניות מוצלחות בחצי האי. מאז אוגוסט 2026, אוקראינה טוענת כי פגעה ב-13 משגרי טילים רוסיים, מה שפגע משמעותית ביכולות התקיפה הרוסיות בזירה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Iskander-M Launchers",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-07",
+      "en": "item: Iskander-M Launchers · deal_date: 2026-12-06 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Iskander-M Launchers · תאריך: 2026-12-06 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The relocation indicates a successful Ukrainian campaign to push Russian high-value assets out of range of precision strikes.",
+      "he": "ההעברה מעידה על קמפיין אוקראיני מוצלח לדחיקת נכסים רוסיים בעלי ערך גבוה מטווח תקיפות מדויקות."
+     },
+     "israel": {
+      "en": "Israeli defense analysts monitor these developments to assess the effectiveness of long-range precision fires against hardened mobile targets.",
+      "he": "אנליסטים ביטחוניים ישראלים עוקבים אחר התפתחויות אלו כדי להעריך את האפקטיביות של אש מדויקת לטווח ארוך נגד מטרות ניידות מבוצרות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/iskander-m-launchers-leave-crimea-ukraines-military-chief-says/"
+      }
+     ],
+     "geo": {
+      "lat": 44.95,
+      "lng": 34.1,
+      "label_en": "Crimea",
+      "label_he": "קרים"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1130__c1",
+       "name_en": "Iskander-M Launchers",
+       "name_he": "Iskander-M Launchers (מערכות טילים)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Iskander-M Launchers · deal_date: 2026-12-06 · rep_date: 2026-12-07",
+       "specs_he": "מערכת/פרויקט: Iskander-M Launchers · תאריך: 2026-12-06 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3904.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "Iskander-M missile system.",
+     "photo_caption_he": "מערכת הטילים איסקנדר-M.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-evening",
+      "id": "C3",
+      "uid": "2026-12-06-evening__C3",
+      "date": "2026-12-06",
+      "h": {
+       "en": "Ukraine CinC Drapatyi Discloses 13 of ~70 Russian Iskander Launchers Struck Since Aug 2026 and >=80% Jet-Shahed Interception Rate",
+       "he": "מפקד צבא אוקראינה דראפאטי חושף: 13 מתוך כ-70 משגרי Iskander רוסיים נפגעו מאז אוגוסט ושיעור היירוט של שאהד סילוני עומד על לפחות 80%"
+      },
+      "prev_summary": {
+       "en": "Ukrainian Commander-in-Chief Lt. Gen. Drapatyi disclosed that Ukraine struck 13 Russian Iskander launchers and maintained an interception rate over 80% against jet Shahed drones.",
+       "he": "מפקד צבא אוקראינה, לוטננט גנרל דראפטי, חשף כי כוחותיו פגעו ב-13 משגרי איסקנדר רוסיים והשיגו שיעור יירוט של למעלה מ-80% מכטב״מי שהאד."
+      },
+      "new_info": {
+       "en": "Drapatyi confirmed that Russia has withdrawn its Iskander-M ballistic missile launchers from Crimea and relocated them to the Novorossiysk region.",
+       "he": "דראפטי אישר כי רוסיה הסיגה את משגרי הטיליים הבליסטיים איסקנדר-M מחצי האי קרים והעבירה אותם לאזור נובורוסיסק."
+      }
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "Lithuanian Startup AMI WINGS Tests Satellite-Guided Strike Drones",
+      "he": "חברת ההזנק (סטארטאפ) הליטאית AMI WINGS בוחנת כטב״מי תקיפה מונחי לוויין."
+     },
+     "s": {
+      "en": "AMI WINGS successfully tested its W-1E long-range strike drone, achieving a 170 km flight with a 10 kg payload in challenging weather conditions.",
+      "he": "חברת AMI WINGS השלימה בהצלחה ניסוי בכטב״ם התקיפה לטווח ארוך W-1E; הכלי טס למרחק של 170 ק״מ עם מטע״ד של 10 ק״ג בתנאי מזג אוויר מאתגרים."
+     },
+     "what": {
+      "en": "The W-1E utilizes satellite guidance to maintain precision over long distances. The company is developing a family of drones designed for high-endurance, all-weather strike operations.",
+      "he": "ה-W-1E מתבסס על הנחיית לוויין לשמירה על דיוק בטווחים ארוכים. החברה מפתחת משפחת כטב״מים המיועדים למשימות תקיפה בכל תנאי מזג אוויר ובעלי יכולת שהייה ממושכת באוויר."
+     },
+     "figs": {
+      "seller": "AMI WINGS",
+      "buyer": "N/A",
+      "item": "W-1E Strike Drone",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: AMI WINGS · item: W-1E Strike Drone · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: AMI WINGS · מערכת/פרויקט: W-1E Strike Drone · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The emergence of low-cost, satellite-guided strike drones in Europe highlights the democratization of precision strike capabilities.",
+      "he": "הופעתם של כטב״מי תקיפה בעלות נמוכה מונחי לוויין באירופה מדגישה את ה״דמוקרטיזציה״ של יכולות התקיפה המדויקת."
+     },
+     "israel": {
+      "en": "Israeli industry monitors these European developments to refine C-UAS and electronic warfare countermeasures against satellite-linked threats.",
+      "he": "התעשיות הביטחוניות בישראל עוקבות אחר ההתפתחויות באירופה במטרה לשכלל את מערכות ההגנה נגד כטב״מים (C-UAS) ואמצעי הלוחמה האלקטרונית (ל״א) מול איומים מבוססי תקשורת לוויינית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/lithuanian-startup-develops-satellite-guided-strike-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 55.25,
+      "lng": 24.75,
+      "label_en": "Ukmergė, Lithuania",
+      "label_he": "אוקמרגה, ליטא"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1130__b2",
+       "name_en": "W-1E Strike Drone",
+       "name_he": "W-1E Strike Drone (פלטפורמות אוויריות)",
+       "manufacturer": "AMI WINGS",
+       "country": "LT",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: AMI WINGS · item: W-1E Strike Drone · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "יצרן/ספק: AMI WINGS · מערכת/פרויקט: W-1E Strike Drone · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3906.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: Defence Blog",
+     "photo_caption_en": "AMI WINGS W-1E drone.",
+     "photo_caption_he": "כטב״ם ה-W-1E של חברת AMI WINGS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Naval Shipbuilding",
+     "typeHe": "בניית ספינות",
+     "h": {
+      "en": "TKMS Reports Record Results and Anticipates F127 Frigate Contract",
+      "he": "חברת TKMS מדווחת על תוצאות שיא וצופה חתימה על חוזה להספקת פריגטות F127."
+     },
+     "s": {
+      "en": "German shipbuilder TKMS achieved its best annual financial results to date and expects a contract for the F127 frigate program shortly.",
+      "he": "מספנת TKMS הגרמנית רשמה את התוצאות הפיננסיות השנתיות הטובות בתולדותיה, והיא צופה כי החוזה עבור תוכנית הפריגטות F127 ייחתם בקרוב."
+     },
+     "what": {
+      "en": "The company reported significant growth in order backlog and profitability. The F127 program is a cornerstone of the German Navy's future surface combatant fleet.",
+      "he": "החברה דיווחה על צמיחה משמעותית בצבר ההזמנות וברווחיות. תוכנית ה-F127 מהווה אבן יסוד בצי כלי השיט המשטחיים העתידי של הצי הגרמני."
+     },
+     "figs": {
+      "seller": "TKMS",
+      "buyer": "German Navy",
+      "item": "F127 Frigate",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: TKMS · buyer: German Navy · item: F127 Frigate · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: TKMS · רוכש/מפעיל: German Navy · מערכת/פרויקט: F127 Frigate · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The F127 program is critical for European maritime security and NATO's northern flank defense.",
+      "he": "תוכנית ה-F127 חיונית לביטחון הימי של אירופה ולהגנה על האגף הצפוני של נאט״ו."
+     },
+     "israel": {
+      "en": "German-Israeli naval cooperation remains strong, with shared interests in advanced surface combatant technologies.",
+      "he": "שיתוף הפעולה הימי בין גרמניה לישראל נותר איתן, על רקע אינטרסים משותפים בטכנולוגיות מתקדמות לכלי שיט קרביים משטחיים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/tkms-erzielt-rekordergebnis-und-erwartet-zeitnah-eine-f127-beauftragung/"
+      }
+     ],
+     "geo": {
+      "lat": 54.32,
+      "lng": 10.14,
+      "label_en": "Kiel, Germany",
+      "label_he": "קיל, גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1130__d1",
+       "name_en": "F127 Frigate",
+       "name_he": "F127 Frigate (בניית ספינות)",
+       "manufacturer": "TKMS",
+       "country": "DE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: TKMS · buyer: German Navy · item: F127 Frigate · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "יצרן/ספק: TKMS · רוכש/מפעיל: German Navy · מערכת/פרויקט: F127 Frigate · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Luftverteidigungsfregatte-F127_Symbolbild_TKMS.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt",
+     "photo_credit_he": "תמונה: Hartpunkt",
+     "photo_caption_en": "TKMS shipyard operations.",
+     "photo_caption_he": "פעילות מספנות TKMS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Missile Technology",
+     "typeHe": "טכנולוגיית טילים",
+     "h": {
+      "en": "India Inaugurates Missile Technology Startup Village at DRDO Hyderabad",
+      "he": "הודו חנכה ״כפר חברות הזנק״ (סטארטאפ) לטכנולוגיית טילים במרכז DRDO בהיידראבאד."
+     },
+     "s": {
+      "en": "Indian Defense Minister Rajnath Singh inaugurated the SRIJAN startup village and new wind tunnel facilities at the Dr APJ Abdul Kalam Missile Complex.",
+      "he": "שר ההגנה ההודי, ראג׳נאת׳ סינג, חנך את כפר חברות ההזנק (סטארטאפ) SRIJAN ומתקני מנהרת רוח חדשים במתחם הטילים על שם ד״ר עבדול קלאם."
+     },
+     "what": {
+      "en": "The initiative aims to accelerate indigenous missile development by integrating private sector innovation with DRDO's research infrastructure.",
+      "he": "היוזמה נועדה להאיץ את פיתוח הטילים המקומי באמצעות שילוב חדשנות מהמגזר הפרטי בתשתיות המחקר של ה-DRDO."
+     },
+     "figs": {
+      "seller": "DRDO",
+      "buyer": "N/A",
+      "item": "SRIJAN Startup Village",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: DRDO · item: SRIJAN Startup Village · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: DRDO · מערכת/פרויקט: SRIJAN Startup Village · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "This move is part of India's 'Atmanirbhar Bharat' (Self-Reliant India) strategy to achieve defense technology independence.",
+      "he": "מהלך זה הוא חלק מאסטרטגיית 'Atmanirbhar Bharat' (הודו בהסתמכות עצמית) של הודו, שנועדה להשיג עצמאות טכנולוגית ביטחונית."
+     },
+     "israel": {
+      "en": "Israel and India maintain deep defense R&D ties, with potential for future collaboration in missile technology startups.",
+      "he": "ישראל והודו מקיימות קשרי מו״פ ביטחוניים עמוקים, עם פוטנציאל לשיתוף פעולה עתידי עם חברות הזנק (סטארטאפ) ביטחוניות בתחום טכנולוגיית הטילים."
+     },
+     "src": [
+      {
+       "t": "DRDO India",
+       "u": "https://x.com/DRDO_India/status/2129849959499677998"
+      }
+     ],
+     "geo": {
+      "lat": 17.38,
+      "lng": 78.48,
+      "label_en": "Hyderabad, India",
+      "label_he": "היידראבאד, הודו"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1130__a2",
+       "name_en": "SRIJAN Startup Village",
+       "name_he": "SRIJAN Startup Village (טכנולוגיית טילים)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: DRDO · item: SRIJAN Startup Village · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "יצרן/ספק: DRDO · מערכת/פרויקט: SRIJAN Startup Village · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY6_NKsaAAAu3V3.jpg",
+     "photo_outlet": "DRDO India",
+     "photo_credit_en": "Photo: DRDO India",
+     "photo_credit_he": "תמונה: DRDO India",
+     "photo_caption_en": "Inauguration of SRIJAN startup village.",
+     "photo_caption_he": "חניכת כפר חברות ההזנק (סטארטאפים) SRIJAN.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany D1, India A2."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה D1, הודו A2."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of the USAF Massed Modul program for potential Israeli industry participation.",
+     "Track Russian Iskander-M redeployment patterns in the Black Sea region.",
+     "Observe F127 contract finalization for TKMS.",
+     "Follow Indian missile startup integration with DRDO."
+    ],
+    "he": [
+     "מעקב אחר התקדמות תוכנית Massed Modul של חיל האוויר האמריקאי להשתתפות פוטנציאלית של התעשייה הישראלית.",
+     "מעקב אחר דפוסי פריסה מחדש של משגרי איסקנדר-M רוסיים באזור הים השחור.",
+     "מעקב אחר סגירת חוזה ה-F127 עבור TKMS.",
+     "מעקב אחר שילוב סטארטאפים הודיים בתחום הטילים עם ה-DRDO."
+    ]
+   },
+   "edition_key": "2026-12-07-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3904.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Iskander-M missile system.",
+     "caption_he": "מערכת הטילים איסקנדר-M.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian Iskander-M mobile short-range ballistic missile system",
+     "context_reason": "The image clearly depicts the Iskander-M missile system, which is the specific subject of the news story.",
+     "dimensions": "1400x847",
+     "local_src": "img/2026-12-07-1130/C1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3906.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "AMI WINGS W-1E drone.",
+     "caption_he": "כטב״ם ה-W-1E של חברת AMI WINGS.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "AMI WINGS W-1E strike drone on a launch rail",
+     "context_reason": "The image directly depicts the specific drone system mentioned in the article headline and summary, shown in a field testing environment.",
+     "dimensions": "1400x1050",
+     "local_src": "img/2026-12-07-1130/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Luftverteidigungsfregatte-F127_Symbolbild_TKMS.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "TKMS shipyard operations.",
+     "caption_he": "פעילות מספנות TKMS.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the F127 frigate design by TKMS",
+     "context_reason": "The image shows a physical scale model of the F127 frigate, which is the specific subject of the article.",
+     "dimensions": "1600x1041",
+     "local_src": "img/2026-12-07-1130/D1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HY6_NKsaAAAu3V3.jpg",
+     "outlet": "DRDO India",
+     "caption_en": "Inauguration of SRIJAN startup village.",
+     "caption_he": "חניכת כפר חברות ההזנק (סטארטאפים) SRIJAN.",
+     "credit_en": "Photo: DRDO India",
+     "credit_he": "תמונה: DRDO India",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Defense Minister Rajnath Singh at a formal event",
+     "context_reason": "The image shows the Indian Defense Minister, who is the subject of the story, attending an official DRDO event.",
+     "dimensions": "1200x1064",
+     "local_src": "img/2026-12-07-1130/A2.jpg"
+    }
+   }
+  },
   "2026-12-07-1000": {
    "date": "2026-12-07",
    "slot": "1000",
@@ -9366,7 +9812,10 @@
       "visiting_official": "Adm. Daryl Caudle, Chief of Naval Operations (CNO)",
       "rep_date": "2026-12-06",
       "en": "customer: U.S. Navy · contractor: Castelion · program: Naval Hypersonic Strike / Low-Cost Hypersonic System · visiting_official: Adm. Daryl Caudle, Chief of Naval Operations (CNO) · rep_date: 2026-12-06",
-      "he": "customer: U.S. Navy · contractor: Castelion · program: Naval Hypersonic Strike / Low-Cost Hypersonic System · visiting_official: Adm. Daryl Caudle, Chief of Naval Operations (CNO) · דיווח: 2026-12-06"
+      "he": "customer: U.S. Navy · contractor: Castelion · program: Naval Hypersonic Strike / Low-Cost Hypersonic System · visiting_official: Adm. Daryl Caudle, Chief of Naval Operations (CNO) · דיווח: 2026-12-06",
+      "seller": "Castelion",
+      "buyer": "U.S. Navy",
+      "item": "Blackbeard Hypersonic Missile"
      },
      "why": {
       "en": "U.S. naval leadership faces urgent pressure to deploy affordable hypersonic strike capabilities at scale to counter Chinese naval expansion and long-range anti-ship missile umbrellas. By engaging non-traditional defense startups like Castelion that utilize commercial rapid-prototyping, the Navy seeks to bypass legacy acquisition bottlenecks and achieve high-volume magazine depth.",
@@ -9377,6 +9826,10 @@
       "he": "התעשיות הביטחוניות בישראל, ובראשן רפאל והתעשייה האווירית (תע״א), מקדמות באופן פעיל טכנולוגיות הנעה ויירוט היפר-קוליות (כגון 'Sky Sonic' של רפאל ו'חץ 3/4' של תע״א), תוך מעקב צמוד אחר ארכיטקטורות ההנעה ההיפר-קולית של הצי האמריקאי לבחינת פיתוח משותף ובדיקת יכולות קישוריות (Interoperability)."
      },
      "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-navy-chief-tours-blackbeard-hypersonic-missile-maker/"
+      },
       {
        "t": "Castelion",
        "u": "https://x.com/Castelion/status/2129629015438749829"
@@ -9409,7 +9862,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-1130"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "U.S. Navy Chief of Naval Operations Admiral Daryl Caudle conducted a high-level site visit to defense contractor Castelion to inspect hypersonic strike weapon hardware currently under development for the Navy. The visit highlights the Pentagon's acceleration of lower-cost, rapid-cycle hypersonic missile architectures designed for naval surface and undersea vertical launch systems.",
+      "Adm. Daryl Caudle and MCPON John Perryman visited Castelion's headquarters to inspect the Blackbeard hypersonic missile, intended for carrier-based aircraft.",
+      "The visit highlights the U.S. Navy's accelerated push to field hypersonic strike capabilities. Castelion is developing the Blackbeard system to provide high-speed, long-range strike options for carrier air wings."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "U.S. Navy Chief Tours Castelion Hypersonic Missile Facility",
+        "he": "מפקד הצי האמריקאי סייר במתקן הטילים ההיפר-קוליים של Castelion"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-07-1130"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -9478,6 +9953,21 @@
      "context_reason": "The image depicts the official mentioned in the story who is actively leading the diplomatic effort regarding the F-16 transfer and policy requests.",
      "dimensions": "630x360",
      "local_src": "img/2026-12-06-1900/B1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3905.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Blackbeard hypersonic missile development.",
+     "caption_he": "פיתוח הטיל ההיפר-קולי Blackbeard.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Navy leadership touring a defense facility with a hypersonic missile prototype",
+     "context_reason": "The image shows military personnel inspecting a missile system in a facility, directly aligning with the story about the U.S. Navy Chief visiting the Castelion headquarters.",
+     "dimensions": "1400x997",
+     "local_src": "img/2026-12-06-1900/C1.jpg"
     }
    }
   },
@@ -16521,6 +17011,10 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/"
       }
      ],
      "geo": {
@@ -16550,7 +17044,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-1130"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The U.S. Air Force and the Defense Innovation Unit (DIU) selected seven aerospace firms, including General Atomics and several innovative startups, to advance candidate designs for the Multi-Mission Adaptive (MMA) drone program. The initiative seeks a low-cost, modular, and survivable uncrewed aircraft system to replace the venerable MQ-9 Reaper.",
+      "The U.S. Air Force and DIU have awarded contracts to seven companies to design a low-cost, mass-producible drone. The platform is intended to carry a 1,270 kg payload over long distances.",
+      "Under the Massed Modul program, the USAF is seeking a cost-effective, expendable drone to replace the MQ-9 Reaper. The initiative focuses on leveraging non-traditional defense startups to scale production to 500 units by 2032."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "USAF Selects Seven Firms for Reaper Successor Drone Program",
+        "he": "חיל האוויר האמריקאי בחר בשבע חברות לתוכנית מחליף ה-Reaper"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-07-1130"
+      }
+     ]
     },
     {
      "id": "B2",
