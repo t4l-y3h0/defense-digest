@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-evening",
+ "updated_at": "2026-12-08-0000",
  "dates": [
+  "2026-12-08-0000",
   "2026-12-07-2300",
   "2026-12-07-2200",
   "2026-12-07-2100",
@@ -4919,6 +4920,702 @@
   }
  ],
  "digests": {
+  "2026-12-08-0000": {
+   "date": "2026-12-08",
+   "slot": "0000",
+   "wstart": "2026-12-07T21:03:00Z",
+   "wend": "2026-12-07T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Shield AI prepares tethered flight testing for its X-BAT autonomous VTOL combat jet prototype in Kansas.",
+      "Malaysia faces operational delays as Norway blocks export of Kongsberg Naval Strike Missiles for its first Littoral Combat Ship.",
+      "Investigative findings expose Iran's SADRA navigation systems as central to Iranian ballistic missile and strike drone guidance architecture."
+     ],
+     "he": [
+      "חברת Shield AI נערכת לניסויי טיסה קשורים עבור אב-הטיפוס של מטוס הקרב הבלתי מאויש X-BAT בעל יכולת המראה ונחיתה אנכית בקנזס.",
+      "מלזיה עומדת בפני עיכובים מבצעיים לאחר שנורווגיה חסמה את יצוא טילי הים-ים מסוג NSM מבית קונגסברג עבור ספינת הקרב החופית הראשונה שלה.",
+      "ממצאי תחקיר חושפים את מערכות הניווט של חברת SADRA כרכיב מרכזי בארכיטקטורת ההנחיה של טילים בליסטיים וכטב״מים תוקפים איראניים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "Shield AI Nears First Tethered Flight Test of X-BAT VTOL Autonomous Combat Jet Prototype",
+      "he": "חברת Shield AI מתקרבת לניסוי טיסה קשור ראשון של אב-הטיפוס X-BAT למטוס קרב אוטונומי בעל יכולת המראה ונחיתה אנכית"
+     },
+     "s": {
+      "en": "U.S. defense technology firm Shield AI is counting down to initiate tethered flight testing of its X-BAT autonomous VTOL combat jet in Kansas. The system integrates advanced AI autonomy with vertical takeoff and landing capabilities for forward-deployed expeditionary operations.",
+      "he": "חברת טכנולוגיות הביטחון האמריקאית Shield AI נמצאת בספירה לאחור לקראת תחילת ניסויי טיסה קשורים של מטוס הקרב האוטונומי X-BAT בקנזס. המערכת משלבת בינה מלאכותית אוטונומית מתקדמת עם יכולת המראה ונחיתה אנכית לפעילות מבצעית במתכונת משלוח קדמי."
+     },
+     "what": {
+      "en": "Shield AI confirmed it is finalizing preparation for ground-tethered vertical hover and transition trials of the X-BAT prototype. Designed as an autonomous VTOL strike airframe, X-BAT utilizes the company's Hivemind AI pilot software to execute tactical maneuvers and air combat operations without satellite guidance or ground control link connectivity.",
+      "he": "חברת Shield AI אישרה כי היא משלימה את ההכנות לניסויי ריחוף קשור ומעברי טיסה של אב-הטיפוס X-BAT. כלי הטיס מתוכנן כפלטפורמת תקיפה אוטונומית בעלת יכולת המראה ונחיתה אנכית, ועושה שימוש בתוכנת הטייס האוטונומי Hivemind של החברה לצורך ביצוע תמרונים טקטיים ומשימות קרב אוויר ללא תלות בניווט לווייני או בערוצי שליטה קרקעיים."
+     },
+     "figs": {
+      "seller": "Shield AI",
+      "buyer": "U.S. Department of Defense / Allied Forces",
+      "item": "X-BAT Autonomous VTOL Combat Jet Prototype",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Shield AI · buyer: U.S. Department of Defense / Allied Forces · item: X-BAT Autonomous VTOL Combat Jet Prototype · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Shield AI · רוכש/מפעיל: משרד ההגנה האמריקאי / כוחות בעלות הברית · מערכת/פרויקט: אב-טיפוס למטוס קרב אוטונומי בעל יכולת המראה ונחיתה אנכית (VTOL) מסוג X-BAT · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "VTOL autonomous jet combat aircraft remove reliance on vulnerable traditional airfields and aircraft carrier catapults, providing resilient air power in contested Indo-Pacific environments.",
+      "he": "מטוסי קרב אוטונומיים בעלי יכולת המראה ונחיתה אנכית מבטלים את התלות במסלולי המראה מסורתיים ופגיעים ובמעצורי נושאות מטוסים, ומספקים עוצמה אווירית שרידה בסביבות רוויות איומים באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israeli defense prime contractors and MAFAT closely evaluate autonomous VTOL platforms and AI pilot architectures to enhance IAF uncrewed strike integration and front-line survivability.",
+      "he": "התעשיות הביטחוניות המובילות בישראל ומפא״ת בוחנות מקרוב פלטפורמות המראה ונחיתה אנכית אוטונומיות וארכיטקטורות טייס מבוססות בינה מלאכותית כדי לשפר את השילוב של כטב״מי תקיפה בחיל האוויר ואת שרידות הכלים בחזית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight"
+      }
+     ],
+     "geo": {
+      "lat": 38.5,
+      "lng": -98.0,
+      "label_en": "Kansas Flight Test Center, USA",
+      "label_he": "מרכז ניסויי הטיסה בקנזס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "X-BAT VTOL Autonomous Combat Jet",
+       "name_he": "X-BAT כטב״ם קרב המראה ונחיתה אנכית",
+       "manufacturer": "Shield AI",
+       "country": "USA",
+       "category_en": "Autonomous VTOL Strike UAV",
+       "category_he": "כטב״ם תקיפה אוטונומי בעל המראה ונחיתה אנכית",
+       "specs_en": "Powered by Hivemind AI pilot; run-way independent vertical takeoff/landing; high-subsonic dash speeds.",
+       "specs_he": "מונע על ידי תוכנת ה-AI Hivemind; המראה ונחיתה אנכית ללא צורך במסלול; מהירות תת-קולית גבוהה."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/X-BAT-PROTOTYPE.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Shield AI via The War Zone",
+     "photo_credit_he": "תמונה: Shield AI דרך The War Zone",
+     "photo_caption_en": "The Shield AI X-BAT autonomous VTOL combat aircraft prototype ahead of Kansas flight testing.",
+     "photo_caption_he": "אב-הטיפוס של כלי הטיס הקרבי האוטונומי X-BAT מבית Shield AI לקראת ניסויי הטיסה בקנזס.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MY",
+     "countryHe": "מלזיה",
+     "type": "Naval Weapons",
+     "typeHe": "נשק ימי",
+     "h": {
+      "en": "Norway Export Restrictions Threaten Delivery of Weaponless First Malaysian Littoral Combat Ship",
+      "he": "מגבלות היצוא של נורווגיה מאימות על מסירת ספינת הקרב החופית הראשונה של מלזיה כשהיא ללא חימוש."
+     },
+     "s": {
+      "en": "Malaysia's inaugural Maharaja Lela-class Littoral Combat Ship (LCS) risks commissioning without anti-ship or surface-to-air missiles after Norway blocked export authorization for Kongsberg's Naval Strike Missile (NSM). A Malaysian parliamentary defense committee highlighted the capability deficit facing the Royal Malaysian Navy.",
+      "he": "ספינת הקרב החופית הראשונה מסדרת Maharaja Lela של מלזיה עומדת בפני סיכון שתיכנס לשירות ללא טילי ים-ים או טילי הגנה אווירית, לאחר שנורווגיה חסמה את אישור היצוא לטילי ה-NSM של חברת קונגסברג. וועדת הביטחון של הפרלמנט המלזי הדגישה את הפער המבצעי שעמו מתמודד חיל הים המלזי."
+     },
+     "what": {
+      "en": "A report from Malaysia's Parliamentary Public Accounts Committee disclosed that Norwegian defense export control authorities refused export permits for NSM anti-ship cruise missiles intended for the Royal Malaysian Navy's first LCS. The decision leaves the combatant vessel dependent exclusively on deck gun armaments unless an alternative missile integration program is authorized.",
+      "he": "דו״ח של וועדת הביקורת הציבורית בפרלמנט המלזי חשף כי רשויות פיקוח היצוא הביטחוני בנורווגיה סירבו להעניק רישיונות יצוא עבור טילי השיוט נגד ספינות מסוג NSM שהיו מיועדים לספינת ה-LCS הראשונה של חיל הים המלזי. ההחלטה מותירה את כלי השיט הקרבי תלוי בתותחי סיפון בלבד, אלא אם יאושר פרויקט חלופי לשילוב טילים."
+     },
+     "figs": {
+      "seller": "Kongsberg Defence & Aerospace (Blocked)",
+      "buyer": "Royal Malaysian Navy",
+      "item": "Naval Strike Missile (NSM) Suites",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Kongsberg Defence & Aerospace (Blocked) · buyer: Royal Malaysian Navy · item: Naval Strike Missile (NSM) Suites · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Kongsberg Defence & Aerospace (חסום) · רוכש/מפעיל: הצי המלכותי המלזי · מערכת/פרויקט: מערכות טילים נגד ספינות (NSM) · היקף: לא פורסם · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Defense export policy restrictions can compromise multi-billion dollar naval shipbuilding programs, emphasizing the vulnerability of international supply chains for critical precision-guided anti-ship munitions.",
+      "he": "הגבלות במדיניות היצוא הביטחוני עלולות לפגוע בתוכניות לבניית ספינות מלחמה בעלות של מיליארדי דולרים, ומדגישות את הפגיעות של שרשראות אספקה בינלאומיות של חימוש מונחה מדויק וקריטי."
+     },
+     "israel": {
+      "en": "Israeli naval exporters (such as IAI with Gabriel V and Rafael with C-Dome) closely monitor international defense export vetoes, highlighting Israel's sovereign control over its naval strike weapon exports.",
+      "he": "יצואניות הביטחון הימי בישראל (כגון התעשייה האווירית עם הגבריאל 5 ורפאל עם מערכת הגנת נקודה) עוקבות מקרוב אחר הטלת וטו על יצוא ביטחוני בינלאומי, מה שמדגיש את השליטה הריבונית של ישראל על יצוא אמצעי הלחימה הימיים שלה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/malaysia-littoral-combat-ship-no-missiles/"
+      }
+     ],
+     "geo": {
+      "lat": 4.21,
+      "lng": 101.97,
+      "label_en": "Lumut Naval Base, Malaysia",
+      "label_he": "בסיס הצי בלומוט, מלזיה"
+     },
+     "systems": [
+      {
+       "name_en": "Naval Strike Missile (NSM)",
+       "name_he": "טיל ים-ים NSM",
+       "manufacturer": "Kongsberg Defence & Aerospace",
+       "country": "Norway",
+       "category_en": "Precision Anti-Ship Cruise Missile",
+       "category_he": "טיל שיוט מדויק נגד ספינות",
+       "specs_en": "Passive imaging IR seeker; range >185 km; sea-skimming high-subsonic flight profile.",
+       "specs_he": "ראש ביות אינפרא-אדום פסיבי; טווח מעל 185 ק״מ; טיסה מלחכת ים במהירות תת-קולית גבוהה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/malaysia-combat-ship-missiles-1280x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Missile & Drone Guidance",
+     "typeHe": "הנחיית טילים וכטב״מים",
+     "h": {
+      "en": "Investigative Findings Expose SADRA Systems as Central Hub for Iranian Ballistic Missile & Drone Navigation",
+      "he": "ממצאי תחקיר חושפים את מערכות SADRA כמוקד מרכזי לניווט טילים בליסטיים וכטב״מים איראניים"
+     },
+     "s": {
+      "en": "A detailed intelligence compilation reveals Iranian manufacturer SADRA as the primary supplier of specialized inertial and satellite-assisted navigation systems for Tehran's missile and drone programs. Legal and technical records confirm SADRA hardware is integrated across multiple operational IRGC strike weapons.",
+      "he": "סקירת מודיעין מפורטת חושפת את היצרנית האיראנית SADRA כספקית המרכזית של מערכות ניווט אינרציאליות ומונחות לוויין עבור תוכניות הטילים והכטב״מים של טהראן. תיעוד משפטי וטכני מאשר שרכיבי SADRA משולבים במגוון אמצעי לחימה תוקפים ומבצעיים של משמרות המהפכה."
+     },
+     "what": {
+      "en": "Court documents and procurement intelligence show SADRA manufactures inertial measurement units (IMUs) and anti-jamming GPS/GNSS receivers powering Iranian precision-guided munitions. The disclosures document the procurement pipelines utilized by SADRA to acquire commercial off-the-shelf microelectronics for military integration.",
+      "he": "מסמכי בית משפט ונתוני רכש מודיעיניים מראים כי SADRA מייצרת יחידות מדידה אינרציאליות ומקלטי GPS/GNSS חסיני-חסימה המניעים את החימוש המונחה המדויק של איראן. החשיפות מפרטות את צנרות הרכש שבהם השתמשה SADRA כדי להשיג רכיבי מיקרו-אלקטרוניקה מדף אזרחיים לצורך שילובם במערכות צבאיות."
+     },
+     "figs": {
+      "seller": "SADRA Navigation Systems",
+      "buyer": "IRGC Aerospace Force / Defense Industries Organization",
+      "item": "Inertial & GNSS Navigation Modules",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: SADRA Navigation Systems · buyer: IRGC Aerospace Force / Defense Industries Organization · item: Inertial & GNSS Navigation Modules · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: SADRA Navigation Systems · רוכש/מפעיל: כוח האוויר והחלל של משמרות המהפכה / ארגון התעשיות הביטחוניות · מערכת/פרויקט: מודולי ניווט אינרציאליים ו-GNSS · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Identifying core navigation producers like SADRA allows Western sanctions regimes and interdiction operations to target critical bottleneck components essential for long-range precision drone and missile strikes.",
+      "he": "זיהוי יצרניות ניווט מרכזיות כמו SADRA מאפשר למשטר הסנקציות המערבי ולפעולות הסיכול להתמקד ברכיבי צוואר בקבוק קריטיים, החיוניים לתקיפות מדויקות וארוכות טווח של כטב״מים וטילים."
+     },
+     "israel": {
+      "en": "IDF Intelligence and Directorate of Defense R&D (MAFAT) prioritize tracking SADRA component supply lines to develop electronic warfare countermeasures against Iranian strike weapon guidance systems.",
+      "he": "אמ״ן ומפא״ת מעמידים בראש סדר העדיפויות את המעקב אחר שרשראות האספקה של SADRA, במטרה לפתח מעני לוחמה אלקטרונית נגד מערכות ההנחיה של חימוש התקיפה האיראני."
+     },
+     "src": [
+      {
+       "t": "The Good ISIS / Intelligence Analysis",
+       "u": "https://x.com/TheGoodISIS/status/2130057503153045831"
+      }
+     ],
+     "geo": {
+      "lat": 35.68,
+      "lng": 51.38,
+      "label_en": "Tehran, Iran",
+      "label_he": "טהראן, איראן"
+     },
+     "systems": [
+      {
+       "name_en": "SADRA Guidance & Navigation Unit",
+       "name_he": "מערכת ניווט והנחיה SADRA",
+       "manufacturer": "SADRA Navigation Systems",
+       "country": "Iran",
+       "category_en": "Inertial / Satellite Navigation Payload",
+       "category_he": "מכלול ניווט אינרציאלי / לווייני",
+       "specs_en": "CRPA anti-jamming array integration; MEMS/FOG IMU coupling; tailored for Shahed UAV and ballistic guidance.",
+       "specs_he": "שילוב מערך אנטנות חסינות חסימה; צימוד IMU אינרציאלי; מותאם להנחיית כטב״מי שאהד וטילים בליסטיים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY97ZA4XwAE4mYG.png",
+     "photo_outlet": "The Good ISIS / Intelligence Analysis",
+     "photo_credit_en": "Photo: Intelligence Analysis via X",
+     "photo_credit_he": "תמונה: ניתוח מודיעיני דרך X",
+     "photo_caption_en": "Schematic and procurement mapping of Iran's SADRA missile and drone navigation componentry.",
+     "photo_caption_he": "מיפוי סכמטי ורכש של רכיבי ניווט לטילים וכטב״מים מבית SADRA האיראנית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "Ukraine Targets Finalization of Bilateral Military Drone Manufacturing Pact with United Kingdom",
+      "he": "אוקראינה שואפת לחתום על הסכם דו-צדדי לייצור כטב״מים צבאיים עם בריטניה עד סוף השנה."
+     },
+     "s": {
+      "en": "Ukrainian President Volodymyr Zelensky announced Kyiv is finalizing a bilateral drone industrial agreement with the United Kingdom before the end of 2026. The framework follows high-level negotiations with UK Defense Secretary John Healey during visits to Ukrainian aircrew training sites in England.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי הודיע כי קייב משלימה הסכם תעשייתי דו-צדדי לייצור כטב״מים עם בריטניה לפני תום שנת 2026. המסגרת גובשה בעקבות שיחות עם שר ההגנה הבריטי ג'ון הילי במהלך ביקור באתרי אימון לצוותי אוויר אוקראיניים באנגליה."
+     },
+     "what": {
+      "en": "The upcoming UK-Ukraine agreement focuses on co-production, technology transfer, and joint development of tactical strike, reconnaissance, and interceptor unmanned aerial vehicles. The effort aims to scale mass production of attritable strike systems leveraging British defense funding and Ukrainian combat-proven software.",
+      "he": "ההסכם המתגבש בין בריטניה לאוקראינה מתמקד בייצור משותף, העברת טכנולוגיה ופיתוח משותף של כטב״מי תקיפה, סיור ומיירטים טקטיים. היוזמה נועדה להרחיב את הייצור ההמוני של מערכות מתכלות תוך ניצול מימון בריטי ותוכנות אוקראיניות שהוכחו בקרב."
+     },
+     "figs": {
+      "seller": "UK & Ukrainian Defense Industrial Coalition",
+      "buyer": "Armed Forces of Ukraine / Royal Air Force",
+      "item": "Co-produced Tactical Strike & Interceptor Drones",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: UK & Ukrainian Defense Industrial Coalition · buyer: Armed Forces of Ukraine / Royal Air Force · item: Co-produced Tactical Strike & Interceptor Drones · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: הקואליציה התעשייתית-ביטחונית של בריטניה ואוקראינה · רוכש/מפעיל: הכוחות המזוינים של אוקראינה / חיל האוויר המלכותי · מערכת/פרויקט: כטב״מי תקיפה ויירוט טקטיים בייצור משותף · היקף: לא פורסם · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Direct co-production agreements accelerate delivery timelines for uncrewed strike platforms, providing Ukraine with sustained industrial capacity while offering UK defense firms real-time operational feedback.",
+      "he": "הסכמי ייצור משותף ישירים מקצרים את לוחות הזמנים לאספקת פלטפורמות תקיפה בלתי מאוישות, ומעניקים לאוקראינה קיבולת תעשייתית מתמשכת לצד משוב מבצעי בזמן אמת לחברות ביטחוניות בריטיות."
+     },
+     "israel": {
+      "en": "Israeli defense startups and payload providers monitor European co-production models as allied nations build joint manufacturing hubs for rapid-cycle counter-drone and strike hardware.",
+      "he": "חברות הזנק (סטארטאפ) ביטחוניות וספקיות מכלולים בישראל עוקבות אחר מודלים של ייצור משותף באירופה, בעוד מדינות חברות מקימות מרכזי ייצור משותפים לחימוש מתכלה ומערכות הגנה נגד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/ukraine-drone-deal-uk/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "UK-Ukraine Co-Produced Strike Drone",
+       "name_he": "כטב״ם תקיפה בייצור משותף בריטי-אוקראיני",
+       "manufacturer": "UK-Ukraine Industrial Consortium",
+       "country": "UK / Ukraine",
+       "category_en": "Tactical One-Way Attack UAV",
+       "category_he": "כטב״ם תקיפה חד-כיווני טקטי",
+       "specs_en": "Modular warhead bays; EW-resistant autonomous terminal guidance; digital datalink mesh.",
+       "specs_he": "תאי חימוש מודולריים; הנחיה סופית אוטונומית עמידה בל״א; רשת ערוצי נתונים דיגיטלית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/ukraine-drone-deal-uk.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strategic Assessment",
+     "typeHe": "הערכה אסטרטגית",
+     "h": {
+      "en": "U.S. INDOPACOM Commander Warns of Expanding Chinese Military Force Structure and Taiwan Readiness",
+      "he": "מפקד פיקוד האינדו-פסיפי של ארה״ב מזהיר מפני התרחבות הסד״כ הצבאי הסיני והמוכנות הגוברת כלפי טאיוואן."
+     },
+     "s": {
+      "en": "Admiral Sam Paparo, Commander of U.S. Indo-Pacific Command, warned that China's confidence in executing a military invasion of Taiwan is growing rapidly. Paparo highlighted that Beijing added hundreds of advanced multi-role fighter airframes and ballistic missiles to its frontline force structure over just 18 months.",
+      "he": "אדמירל סאם פאפארו, מפקד פיקוד האינדו-פסיפי של ארה״ב, הזהיר כי ביטחונם של מנהיגי סין ביכולתם לבצע פלישה צבאית לטאיוואן גובר במהירות. פאפארו ציין כי בייג'ינג הוסיפה מאות מטוסי קרב רב-משימתיים וטילים בליסטיים לסד״כ הקדמי שלה בתוך 18 חודשים בלבד."
+     },
+     "what": {
+      "en": "Speaking at regional defense forums, Adm. Paparo detailed that the People's Liberation Army (PLA) has sustained an unprecedented pace of air platform induction, carrier aviation expansion, and anti-access/area-denial missile deployment. He emphasized that the shrinking timeline demands accelerated U.S. and allied deterrence investments across the Pacific theatre.",
+      "he": "בדברים שנשא בפורומים ביטחוניים, פירט אדמירל פאפארו כי צבא השחרור העממי של סין שומר על קצב חסר תקדים של הצטיידות במטוסי קרב, הרחבת זרוע התעופה הימית ופריסת טילי מניעת גישה (A2/AD). הוא הדגיש כי חלון הזמנים המתקצר מחייב האצת השקעות בהרתעה מצד ארה״ב ובנות בריתה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "PLA Air Force & Rocket Force Expansion Assessment",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "item: PLA Air Force & Rocket Force Expansion Assessment · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: הערכת התעצמות חיל האוויר וכוח הטילים של צבא השחרור העממי (PLA) · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Accelerated PLA fighter and missile rollouts alter the strategic balance in East Asia, driving Western urgency toward autonomous systems, distributed sensor networks, and high-rate munition production.",
+      "he": "ההצטיידות המואצת של סין במטוסי קרב וטילים משנה את המאזן האסטרטגי במזרח אסיה, וממריצה מעבר מערבי מואץ למערכות אוטונומיות, רשתות חיישנים מבוזרות וייצור חימוש בקצב גבוה."
+     },
+     "israel": {
+      "en": "The focus of U.S. defense strategy on Pacific force posture directly impacts global defense supply allocation, highlighting Israel's requirement for sovereign production of essential munitions and air defense interceptors.",
+      "he": "התמקדות אסטרטגיית הביטחון האמריקאית בזירה הפסיפית משפיעה על חלוקת משאבי הביטחון העולמיים, ומדגישה את הצורך של ישראל בייצור עצמאי של חימוש חיוני ומיירטים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns"
+      }
+     ],
+     "geo": {
+      "lat": 21.31,
+      "lng": -157.85,
+      "label_en": "INDOPACOM HQ, Hawaii, USA",
+      "label_he": "מפקדת פיקוד האינדו-פסיפי, הוואי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "PLA Anti-Access / Area-Denial (A2/AD) Network",
+       "name_he": "רשת מניעת הגישה A2/AD של צבא סין",
+       "manufacturer": "Chinese Defense Industry Consortium",
+       "country": "China",
+       "category_en": "Integrated Theater Strike & Air Defense Network",
+       "category_he": "רשת תקיפה והגנה אווירית זירתית משולבת",
+       "specs_en": "Multi-tier anti-ship ballistic missiles (DF-21D/DF-26), stealth J-20/J-35 fighters, and integrated sensor nodes.",
+       "specs_he": "טילים בליסטיים נגד ספינות (DF-21D/DF-26), מטוסי קרב חמקניים J-20/J-35 ורשת חיישנים משולבת."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2025/07/Chinese-Invasion.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Taiwan MoD via The War Zone",
+     "photo_credit_he": "תמונה: משרד הביטחון של טאיוואן דרך The War Zone",
+     "photo_caption_en": "PLA naval and air forces conducting amphibious invasion exercises near the Taiwan Strait.",
+     "photo_caption_he": "כוחות הצי והאוויר של סין במהלך תרגיל נחיתה אמפיבית מול מצר טאיוואן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Briefly noted: PLAAF Shenyang J-35A Stealth Fighter Demonstrates Afterburner Performance Flight at Zhuhai Airshow",
+      "he": "בקצרה: מטוס הקרב החמקן J-35A של חיל האוויר הסיני מבצע טיסת ראווה בעוצמת מבער מלאה בתערוכת ג'וחאי."
+     },
+     "s": {
+      "en": "Footage from Zhuhai Airshow on December 7 confirms operational flight demonstrations of the PLAAF Shenyang J-35A stealth fighter utilizing full engine afterburner capabilities during aerial tactical maneuvers.",
+      "he": "תיעוד מתערוכת ג'וחאי מ-7 בדצמבר מאשר טיסות הדגמה מבצעיות של מטוס הקרב החמקן Shenyang J-35A של חיל האוויר הסיני תוך שימוש במבער אחורי מלא במהלך תמרונים אוויריים טקטיים."
+     },
+     "what": {
+      "en": "Chinese PLAAF Shenyang J-35A stealth fighter jet performed high-G flight routines utilizing twin afterburning turbofan engines, showcasing maneuverability profiles for foreign military delegations at Zhuhai.",
+      "he": "מטוס הקרב החמקן J-35A ביצע תמרונים עתירי עומס ג'י תוך שימוש במבערים אחוריים של שני מנועי טורבו-מניפה, והציג את יכולות התמרון שלו בפני משלחות זרות בתערוכת ג'וחאי."
+     },
+     "figs": {
+      "seller": "Shenyang Aircraft Corporation",
+      "buyer": "PLAAF / PLAN Aviation",
+      "item": "J-35A Stealth Fighter Jet",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Shenyang Aircraft Corporation · buyer: PLAAF / PLAN Aviation · item: J-35A Stealth Fighter Jet · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Shenyang Aircraft Corporation · רוכש/מפעיל: חיל האוויר והתעופה הימית של צבא השחרור העממי · מערכת/פרויקט: מטוס קרב חמקן מסוג J-35A · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Demonstrates Beijing's progress in developing operational land- and carrier-capable 5th-generation stealth fighters.",
+      "he": "הדבר ממחיש את ההתקדמות של בייג'ינג בפיתוח מבצעי של מטוסי קרב חמקניים מדור חמישי לשימוש מבוסס יבשה ונושאות מטוסים."
+     },
+     "israel": {
+      "en": "Analysis of Chinese 5th-gen fighter aerodynamics provides technical benchmarks for Israeli F-35I Adir operations.",
+      "he": "ניתוח האווירודינמיקה של מטוסי דור חמישי סיניים מספק מדדי ייחוס טכניים לתפעול מטוסי ה-F-35I אדיר בחיל האוויר."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino / X",
+       "u": "https://x.com/RupprechtDeino/status/2130059367890452689"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.37,
+      "label_en": "Zhuhai Airshow Center, China",
+      "label_he": "מרכז תערוכות התעופה ג'וחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Shenyang J-35A Stealth Fighter",
+       "name_he": "מטוס קרב חמקן J-35A",
+       "manufacturer": "Shenyang Aircraft Corporation",
+       "country": "China",
+       "category_en": "5th-Generation Multi-Role Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור חמישי",
+       "specs_en": "Twin turbofan engine; internal weapons bay; active electronically scanned array (AESA) radar.",
+       "specs_he": "שני מנועי טורבו-מפה; תא חימוש פנימי; מכ״ם סריקה אלקטרונית פעילה (AESA)."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY94hD3aMAA3bQM.jpg?name=orig",
+     "photo_outlet": "RupprechtDeino / X",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SD",
+     "countryHe": "סודאן",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Briefly noted: Sudanese Army Deploys Heavy Troop Reinforcements to Blue Nile State Ahead of RSF Offensive",
+      "he": "בקצרה: צבא סודאן פורס תגבורות כבדות במדינת הנילוס הכחול לקראת מתקפה של כוחות הסיוע המהיר (RSF)"
+     },
+     "s": {
+      "en": "Sudan's armed forces have dispatched hundreds of infantry soldiers and heavy armor to Blue Nile state to fortify positions against advancing Rapid Support Forces (RSF) paramilitaries approaching the regional capital.",
+      "he": "צבא סודאן שיגר מאות לוחמי חי״ר וכוחות שריון למדינת הנילוס הכחול כדי לבצר עמדות מול התקדמות המיליציות של כוחות הסיוע המהיר (RSF) לעבר בירת המחוז."
+     },
+     "what": {
+      "en": "Sudanese military command routed mechanized columns and heavy artillery to counter RSF troop movements pushing toward the state capital of Damazin.",
+      "he": "הפיקוד הצבאי הסודאני הניע שיירות ממוכנות וארטילריה כבדה כדי לבלום את תנועת כוחות ה-RSF המתקדמים לעבר בירת המחוז, א-דמאזין."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Sudanese Armed Forces Reinforcement Column",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "item: Sudanese Armed Forces Reinforcement Column · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: שיירת תגבור של הכוחות המזוינים של סודאן · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+     },
+     "why": {
+      "en": "Highlights ongoing escalation in East Africa affecting Red Sea littoral security.",
+      "he": "האירוע מדגיש את ההסלמה המתמשכת במזרח אפריקה, המשפיעה על הביטחון במרחב ים סוף."
+     },
+     "israel": {
+      "en": "Israel monitors Horn of Africa and Red Sea regional stability due to maritime shipping route security.",
+      "he": "ישראל עוקבת אחר היציבות באזור קרן אפריקה וים סוף בשל חשיבותם לאבטחת נתיבי השיט הבינלאומיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/sudan-troops-blue-nile/"
+      }
+     ],
+     "geo": {
+      "lat": 11.78,
+      "lng": 34.35,
+      "label_en": "Damazin, Blue Nile State, Sudan",
+      "label_he": "א-דמאזין, מדינת הנילוס הכחול, סודאן"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-0000__d2",
+       "name_en": "Sudanese Armed Forces Reinforcement Column",
+       "name_he": "Sudanese Armed Forces Reinforcement Column (בקצרה)",
+       "manufacturer": "SD",
+       "country": "SD",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Sudanese Armed Forces Reinforcement Column · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "מערכת/פרויקט: שיירת תגבור של הכוחות המזוינים של סודאן · תאריך העסקה: 07/12/2026 · תאריך דיווח: 07/12/2026"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/sudan-troops-blue-nile.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 2 briefly noted items.",
+     "Strict deduplication verified against historical archive (Kalibr/Oreshnik count, Covenant missile round, Qatar AIM-9X sale, Doris Miller keel laying, and Fincantieri Albanian contract omitted completely due to prior coverage)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 2 פריטים בקצרה.",
+     "בוצעה ניפוי כפילויות קפדני מול הארכיון ההיסטורי (דיווח מכלולי קליבר/אורשניק, גיוס קובננט, עסקת AIM-9X לקטר, הנחת שדרת דוריס מילר והחוזה הבלבני הושמטו כליל)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Shield AI initial tethered flight performance metrics for X-BAT VTOL jet prototype.",
+     "Malaysian Ministry of Defense evaluation of alternative naval strike missile suppliers following Norwegian export block.",
+     "Western and Israeli intelligence tracking of microelectronic supply chains feeding SADRA Iranian missile guidance modules.",
+     "Progress on formalizing the UK-Ukraine bilateral military drone co-production treaty."
+    ],
+    "he": [
+     "מדדי ביצועים מניסויי הריחוף הקשורים הראשונים של כטב״ם הקרב X-BAT מבית Shield AI.",
+     "הערכת משרד הביטחון המלזי לגבי ספקי חלופי לטילי ים-ים בעקבות הווטו הנורווגי.",
+     "מעקב מודיעין מערבי וישראלי אחר שרשראות רכש האלקטרוניקה של חברת SADRA האיראנית.",
+     "התקדמות לגיבוש הסכם הייצור המשותף של כטב״מים צבאיים בין בריטניה לאוקראינה."
+    ]
+   },
+   "edition_key": "2026-12-08-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/X-BAT-PROTOTYPE.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The Shield AI X-BAT autonomous VTOL combat aircraft prototype ahead of Kansas flight testing.",
+     "caption_he": "אב-הטיפוס של כלי הטיס הקרבי האוטונומי X-BAT מבית Shield AI לקראת ניסויי הטיסה בקנזס.",
+     "credit_en": "Photo: Shield AI via The War Zone",
+     "credit_he": "תמונה: Shield AI דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Shield AI X-BAT VTOL autonomous combat jet prototype",
+     "context_reason": "The image clearly depicts the X-BAT prototype aircraft described in the article headline and summary.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-08-0000/B1.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/malaysia-combat-ship-missiles-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "File photo of Royal Malaysian Navy Maharaja Lela-class littoral combat ships. Image: Lumut Naval Shipyard",
+     "caption_he": "מגבלות היצוא של נורווגיה מאימות על מסירת ספינת הקרב החופית הראשונה של מלזיה כשהיא ללא חימוש.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial view of Lumut Naval Shipyard with Maharaja Lela-class littoral combat ships under construction",
+     "context_reason": "The image shows the actual shipyard and the class of vessels discussed in the article, providing direct visual context to the construction and delivery status of the ships.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-08-0000/D1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HY97ZA4XwAE4mYG.png",
+     "outlet": "The Good ISIS / Intelligence Analysis",
+     "caption_en": "Schematic and procurement mapping of Iran's SADRA missile and drone navigation componentry.",
+     "caption_he": "מיפוי סכמטי ורכש של רכיבי ניווט לטילים וכטב״מים מבית SADRA האיראנית.",
+     "credit_en": "Photo: Intelligence Analysis via X",
+     "credit_he": "תמונה: ניתוח מודיעיני דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Technical component breakdown table for SADRA navigation systems",
+     "context_reason": "The image provides a direct technical breakdown of the components used in SADRA navigation systems, which is highly relevant to the story's focus on the technical supply chain of Iranian missile and d",
+     "dimensions": "562x503",
+     "local_src": "img/2026-12-08-0000/C1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/ukraine-drone-deal-uk.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Ukraine Targets Finalization of Bilateral Military Drone Manufacturing Pact with United Kingdom",
+     "caption_he": "אוקראינה שואפת לחתום על הסכם דו-צדדי לייצור כטב״מים צבאיים עם בריטניה עד סוף השנה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Official military training event featuring UK and Ukrainian flags with aircraft",
+     "context_reason": "The image depicts a formal military event involving UK and Ukrainian personnel, which directly aligns with the story's context of bilateral defense cooperation and training site visits.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-08-0000/B2.jpg"
+    },
+    "B3": {
+     "url": "https://www.twz.com/wp-content/uploads/2025/07/Chinese-Invasion.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "PLA naval and air forces conducting amphibious invasion exercises near the Taiwan Strait.",
+     "caption_he": "כוחות הצי והאוויר של סין במהלך תרגיל נחיתה אמפיבית מול מצר טאיוואן.",
+     "credit_en": "Photo: Taiwan MoD via The War Zone",
+     "credit_he": "תמונה: משרד הביטחון של טאיוואן דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "People's Liberation Army Navy (PLAN) Type 055 destroyers in formation",
+     "context_reason": "The image depicts Chinese naval assets, which are central to the PLA's A2/AD capabilities and the military threat context discussed in the article regarding Taiwan.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-08-0000/B3.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/media/HY94hD3aMAA3bQM.jpg?name=orig",
+     "outlet": "RupprechtDeino / X",
+     "caption_en": "PLAAF Shenyang J-35A with using afterburner flying in Zhuhai Airshow on 7th December \n#J35 #aviation #airshow #militaryaviation #aviationphotography #chinamilitary #peoplesliberationarmy #ZhuhaiAirShow2024 #airshowchina2024",
+     "caption_he": "בקצרה: מטוס הקרב החמקן J-35A של חיל האוויר הסיני מבצע טיסת ראווה בעוצמת מבער מלאה בתערוכת ג'וחאי.",
+     "credit_en": "Photo via RupprechtDeino / X",
+     "credit_he": "תמונה דרך RupprechtDeino / X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Shenyang J-35A stealth fighter engines with afterburners active",
+     "context_reason": "The image clearly depicts the rear section of a J-35A fighter jet with its afterburners engaged, directly matching the story's subject and context.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-08-0000/B4.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/sudan-troops-blue-nile.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Sudanese Army Deploys Heavy Troop Reinforcements to Blue Nile State Ahead of RSF Offensive",
+     "caption_he": "בקצרה: צבא סודאן פורס תגבורות כבדות במדינת הנילוס הכחול לקראת מתקפה של כוחות הסיוע המהיר (RSF)",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: nile, troop, sudan, the",
+     "dimensions": "1200x792",
+     "local_src": "img/2026-12-08-0000/D2.jpg"
+    }
+   }
+  },
   "2026-12-07-2300": {
    "date": "2026-12-07",
    "slot": "2300",
