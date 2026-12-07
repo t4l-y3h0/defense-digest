@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0600",
+ "updated_at": "2026-12-07-0700",
  "dates": [
+  "2026-12-07-0700",
   "2026-12-07-0600",
   "2026-12-07-0500",
   "2026-12-07-0300",
@@ -4901,6 +4902,156 @@
   }
  ],
  "digests": {
+  "2026-12-07-0700": {
+   "date": "2026-12-07",
+   "slot": "0700",
+   "wstart": "2026-12-07T04:02:00Z",
+   "wend": "2026-12-07T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF and Shin Bet confirm elimination of Hamas military wing chief Nafez Sabih.",
+      "Home Front Command schedules siren test in Kfar HaNassi.",
+      "DRDO India commemorates Armed Forces Flag Day."
+     ],
+     "he": [
+      "צה״ל ושב״כ מאשרים את חיסולו של בכיר הזרוע הצבאית של חמאס, נאפיד׳ צביח.",
+      "פיקוד העורף יקיים היום בדיקת צופרים בכפר הנשיא.",
+      "ארגון המחקר והפיתוח הביטחוני של הודו (DRDO) מציין את יום דגל הכוחות המזוינים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Defense Commemoration",
+     "typeHe": "הנצחה ביטחונית",
+     "h": {
+      "en": "DRDO India Commemorates Armed Forces Flag Day",
+      "he": "ארגון DRDO ההודי מציין את יום דגל הכוחות המזוינים"
+     },
+     "s": {
+      "en": "The Defence Research and Development Organisation (DRDO) of India paid tribute to the nation's armed forces on Armed Forces Flag Day. The organization honored the courage and selfless service of veterans and active personnel.",
+      "he": "ארגון המחקר והפיתוח הביטחוני (DRDO) של הודו הוקיר את הכוחות המזוינים של המדינה ביום דגל הכוחות המזוינים. הארגון ציין לשבח את גבורתם ומסירותם של הווטרנים ואנשי הצבא בשירות פעיל."
+     },
+     "what": {
+      "en": "DRDO leadership and staff expressed gratitude for the sacrifices made by Indian military personnel to safeguard national sovereignty.",
+      "he": "הנהגת ה-DRDO ועובדיו הביעו הוקרה על הקרבתם של אנשי הצבא ההודי למען שמירה על ריבונות המדינה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Commemoration",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "item: Commemoration · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "מערכת/פרויקט: Commemoration · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Reinforces the bond between India's defense research sector and the military establishment.",
+      "he": "מהלך המחזק את הקשר בין מגזר המחקר הביטחוני של הודו לבין הממסד הצבאי."
+     },
+     "israel": {
+      "en": "India is a key strategic partner for Israeli defense exports and R&D collaboration.",
+      "he": "הודו היא שותפה אסטרטגית מרכזית של ישראל בתחומי הייצוא הביטחוני ושיתופי הפעולה במו״פ."
+     },
+     "src": [
+      {
+       "t": "DRDO_India",
+       "u": "https://x.com/DRDO_India/status/2129803056397345146"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.2,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-0700__b1",
+       "name_en": "Commemoration",
+       "name_he": "Commemoration (הנצחה ביטחונית)",
+       "manufacturer": "IN",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: Commemoration · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+       "specs_he": "מערכת/פרויקט: Commemoration · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY6UlDPbAAABcRM.jpg",
+     "photo_outlet": "DRDO_India",
+     "photo_credit_en": "Photo: DRDO_India via Twitter",
+     "photo_credit_he": "תמונה: DRDO_India דרך טוויטר",
+     "photo_caption_en": "DRDO Armed Forces Flag Day tribute.",
+     "photo_caption_he": "מחווה של ארגון המחקר והפיתוח הביטחוני (DRDO) ליום דגל הכוחות המזוינים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: India B1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: הודו B1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential follow-up on the U.S. DOJ investigation into Alice Huang.",
+     "Track regional security developments in Gaza following the elimination of Nafez Sabih.",
+     "Observe ongoing India-Israel defense technology collaboration.",
+     "Monitor global arms industry trends per SIPRI data."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בחקירת משרד המשפטים האמריקאי בנוגע לאליס הואנג.",
+     "מעקב אחר המצב הביטחוני בעזה בעקבות חיסול נאפיד׳ צביח.",
+     "מעקב אחר שיתופי פעולה טכנולוגיים-ביטחוניים בין ישראל להודו.",
+     "מעקב אחר מגמות בתעשייה הביטחונית העולמית לפי נתוני SIPRI."
+    ]
+   },
+   "edition_key": "2026-12-07-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY6UlDPbAAABcRM.jpg",
+     "outlet": "DRDO_India",
+     "caption_en": "DRDO Armed Forces Flag Day tribute.",
+     "caption_he": "מחווה של ארגון המחקר והפיתוח הביטחוני (DRDO) ליום דגל הכוחות המזוינים.",
+     "credit_en": "Photo: DRDO_India via Twitter",
+     "credit_he": "תמונה: DRDO_India דרך טוויטר",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "DRDO Armed Forces Flag Day commemorative graphic",
+     "context_reason": "The image is an official commemorative graphic released by DRDO specifically for Armed Forces Flag Day, directly supporting the story context.",
+     "dimensions": "1200x1200",
+     "local_src": "img/2026-12-07-0700/B1.jpg"
+    }
+   }
+  },
   "2026-12-07-0600": {
    "date": "2026-12-07",
    "slot": "0600",
@@ -5072,7 +5223,19 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0700"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The IDF Home Front Command will conduct a routine siren test today at 12:05 in Kfar HaNassi. Residents are advised that in the event of a real emergency, alerts will be issued via the Home Front Command app.",
+      "The IDF Home Front Command has scheduled a siren test for Kfar HaNassi today at 12:05 local time. Residents are advised that in the event of a real emergency, alerts will be pushed via the Home Front Command app.",
+      "Routine siren testing is being conducted to ensure operational readiness of the alert systems in the northern region."
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -11406,6 +11569,10 @@
       {
        "t": "Presamiga",
        "u": "https://x.com/presamiga/status/2129563012780724458"
+      },
+      {
+       "t": "idfonline",
+       "u": "https://x.com/idfonline/status/2129803483431739699"
       }
      ],
      "geo": {
@@ -11454,9 +11621,10 @@
        "he": "צה״ל והשב״כ אישרו רשמית את חיסולו של נאפז סביח בעקבות התקיפה."
       }
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-06-1600"
+      "2026-12-06-1600",
+      "2026-12-07-0700"
      ],
      "_all_countries": [
       "il"
@@ -11474,6 +11642,14 @@
        },
        "t": "Emanuel Fabian (Times of Israel)",
        "edition": "2026-12-06-1600"
+      },
+      {
+       "h": {
+        "en": "IDF and Shin Bet Confirm Elimination of Hamas Military Wing Chief Nafez Sabih",
+        "he": "צה״ל ושב״כ מאשרים את חיסולו של בכיר הזרוע הצבאית של חמאס, נאפיד׳ צביח"
+       },
+       "t": "idfonline",
+       "edition": "2026-12-07-0700"
       }
      ]
     },
