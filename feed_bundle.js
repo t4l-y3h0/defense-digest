@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1800",
+ "updated_at": "2026-12-07-1900",
  "dates": [
+  "2026-12-07-1900",
   "2026-12-07-1800",
   "2026-12-07",
   "2026-12-07-1600",
@@ -4913,6 +4914,133 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-1900": {
+   "date": "2026-12-07",
+   "slot": "1900",
+   "wstart": "2026-12-07T16:07:00Z",
+   "wend": "2026-12-07T17:07:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German Navy's Fifth P-8A Poseidon has arrived in Germany",
+      "Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles"
+     ],
+     "he": [
+      "מטוס הפוסידון P-8A החמישי של הצי הגרמני הגיע לגרמניה",
+      "יש לספק למטוסי קרב תוכנת הפעלת תותח אוטומטית ליירוט כטב״מים וטילי שיוט"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד-כטב״ם",
+     "h": {
+      "en": "Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles",
+      "he": "דיווח מאומת: יש לספק למטוסי קרב תוכנת הפעלת תותח אוטומטית ליירוט כטב״מים וטילי שיוט"
+     },
+     "s": {
+      "en": "Allowing pilots to engage enemy drones and cruise missiles with their guns by locking on and pushing a button would be a boon for modern air defense. The post Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles appe",
+      "he": "מתן אפשרות לטייסים לתקוף כטב״מים וטילי שיוט עוינים באמצעות התותח על ידי נעילה ולחיצת כפתור יהווה ברכה להגנה האווירית המודרנית"
+     },
+     "what": {
+      "en": "Allowing pilots to engage enemy drones and cruise missiles with their guns by locking on and pushing a button would be a boon for modern air defense. The post Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles appeared first on TWZ .",
+      "he": "מתן אפשרות לטייסים לתקוף כטב״מים וטילי שיוט עוינים באמצעות התותח על ידי נעילה ולחיצת כפתור יהווה ברכה להגנה האווירית המודרנית."
+     },
+     "figs": {
+      "en": "Source: The War Zone · Reported 2026-12-07",
+      "he": "מקור: The War Zone · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד הכתבות המקצועיות."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורכי בנצ׳מרק אזורי ותעשייתי-ביטחוני."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/F16-gun-automation-copy.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.9565,
+      "lng": -77.2442,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1900__a1",
+       "name_en": "Air & Missile Defense",
+       "name_he": "הגנה אווירית ונגד-כטב״ם",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Source: The War Zone · Reported 2026-12-07",
+       "specs_he": "מקור: The War Zone · דווח ב-2026-12-07"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-07-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/F16-gun-automation-copy.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles",
+     "caption_he": "דיווח מאומת: יש לספק למטוסי קרב תוכנת הפעלת תותח אוטומטית ליירוט כטב״מים וטילי שיוט",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "give fighter aircraft automatic gun engagement software to shoot down drones and cruise missiles",
+     "context_reason": "Article photo matched keywords: fighter, drones, automatic, air",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-07-1900/A1.jpg"
+    }
+   }
+  },
   "2026-12-07-1800": {
    "date": "2026-12-07",
    "slot": "1800",
@@ -37793,6 +37921,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/fuenfte-p-8a-poseidon-der-marine-in-deutschland-angekommen/"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/"
       }
      ],
      "geo": {
@@ -37823,11 +37955,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-04-2000",
       "2026-12-05-0500",
-      "2026-12-05-1300"
+      "2026-12-05-1300",
+      "2026-12-07-1900"
      ],
      "_all_countries": [
       "de"
@@ -37861,6 +37994,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Hartpunkt",
        "edition": "2026-12-05-1300"
+      },
+      {
+       "h": {
+        "en": "German Navy's Fifth P-8A Poseidon has arrived in Germany",
+        "he": "דיווח מאומת: מטוס הפוסידון P-8A החמישי של הצי הגרמני הגיע לגרמניה"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-07-1900"
       }
      ]
     },
