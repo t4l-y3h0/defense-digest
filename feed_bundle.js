@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1500",
+ "updated_at": "2026-12-07-1600",
  "dates": [
+  "2026-12-07-1600",
   "2026-12-07-1500",
   "2026-12-07-1400",
   "2026-12-07-1300",
@@ -4910,6 +4911,564 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-1600": {
+   "date": "2026-12-07",
+   "slot": "1600",
+   "wstart": "2026-12-07T13:03:00Z",
+   "wend": "2026-12-07T14:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "EUCOM commander: Hybrid attacks require ‘unified response’ from NATO allies",
+      "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+      "US Army officials want unique ‘data backbone’ to power NATO eastern defense"
+     ],
+     "he": [
+      "מפקד פיקוד אירופה של ארה״ב (EUCOM): מתקפות היברידיות מחייבות ״מענה מאוחד״ מצד בעלות הברית בנאט״ו",
+      "הצי המלכותי הבריטי יבחן את כלי הטיס הקרבי השיתופי (CCA) מדגם Talon מבית נורת'רופ גרומן מעל נושאת מטוסים בשנת 2027",
+      "בכירים בצבא ארה״ב מעוניינים ב״עמוד שדרה של נתונים״ ייחודי לחיזוק ההגנה באגף המזרחי של נאט״ו"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "EUCOM commander: Hybrid attacks require ‘unified response’ from NATO allies",
+      "he": "מפקד EUCOM: מתקפות היברידיות דורשות ״מענה מאוחד״ מצד בעלות הברית בנאט״ו"
+     },
+     "s": {
+      "en": "There is obviously “an ongoing [hybrid warfare] campaign that is oriented very deliberately at disrupting the unity of the NATO alliance,\" said Lt. Gen. Curtis Taylor, deputy commander of US European Command.",
+      "he": "״קיימת בבירור מערכה מתמשכת [של לוחמה היברידית] המכוונת באופן מכוון מאוד לערעור אחדות ברית נאט״ו״, אמר לוטננט גנרל קרטיס טיילור, סגן מפקד פיקוד אירופה של ארה״ב."
+     },
+     "what": {
+      "en": "There is obviously “an ongoing [hybrid warfare] campaign that is oriented very deliberately at disrupting the unity of the NATO alliance,\" said Lt. Gen. Curtis Taylor, deputy commander of US European Command.",
+      "he": "״קיימת בבירור מערכה מתמשכת [של לוחמה היברידית] המכוונת באופן מכוון מאוד לערעור אחדות ברית נאט״ו״, אמר לוטננט גנרל קרטיס טיילור, סגן מפקד פיקוד אירופה של ארה״ב."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-07",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיה ביטחונית שאומת ישירות מערוצי העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "ניטור לצורכי השוואה (benchmarking) אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_DVIDS_gen_taylor_southern_border_9818491-scaled-e1796416145478-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.8586,
+      "lng": -77.1046,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1600__b1",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-07",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד-כטב״ם",
+     "h": {
+      "en": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+      "he": "בכירים בצבא ארה״ב מעוניינים ב״עמוד שדרה של נתונים״ ייחודי להפעלת מערך ההגנה המזרחי של נאט״ו"
+     },
+     "s": {
+      "en": "With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data while retaining control of their operations.",
+      "he": "בעוד שיוזמת ההרתעה באגף המזרחי של נאט״ו שואפת להשיג כשירות מבצעית ראשונית (IOC) להגנה נגד כטב״מים בשנת 2027, מפקדים בצבא ארה״ב טוענים כי עמוד השדרה של הנתונים יאפשר לבעלות הברית לשתף מידע בחופשיות תוך שמירה על השליטה במבצעיהן."
+     },
+     "what": {
+      "en": "With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data while retaining control of their operations.",
+      "he": "בעוד שיוזמת ההרתעה באגף המזרחי של נאט״ו שואפת להשיג כשירות מבצעית ראשונית (IOC) להגנה נגד כטב״מים בשנת 2027, מפקדים בצבא ארה״ב טוענים כי עמוד השדרה של הנתונים יאפשר לבעלות הברית לשתף מידע בחופשיות תוך שמירה על השליטה במבצעיהן."
+     },
+     "figs": {
+      "en": "Source: Defense News · Reported 2026-12-07",
+      "he": "מקור: Defense News · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיה ביטחונית שאומת ישירות מערוצי העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "ניטור לצורכי השוואה (benchmarking) אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2273233313.jpg",
+     "photo_outlet": "Defense News",
+     "update_of": {
+      "edition": "2026-12-04-1400",
+      "id": "A1",
+      "uid": "2026-12-04-1400__A1",
+      "date": "2026-12-04",
+      "h": {
+       "en": "NATO to Launch Eastern Flank Counter-Drone Deterrence Initiative in 2027",
+       "he": "נאט״ו תשיק בשנת 2027 יוזמת הרתעה והגנה נגד כטב״מים באגף המזרחי"
+      },
+      "prev_summary": {
+       "en": "US Army senior leadership outlined a multi-domain deterrence strategy focused on land combat power and data architectures for NATO's eastern flank.",
+       "he": ""
+      },
+      "new_info": {
+       "en": "US Army commanders revealed that the upcoming data backbone will specifically enable allies to share counter-drone operational data while retaining national control.",
+       "he": "מפקדי צבא ארצות הברית חשפו כי עמוד השדרה העתידי של הנתונים יאפשר לבעלות הברית לשתף נתונים מבצעיים נגד רחפנים תוך שמירה על שליטה לאומית."
+      }
+     },
+     "geo": {
+      "lat": 38.9712,
+      "lng": -77.0679,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1600__a1",
+       "name_en": "Air & Missile Defense",
+       "name_he": "הגנה אווירית ונגד-כטב״ם",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Source: Defense News · Reported 2026-12-07",
+       "specs_he": "מקור: Defense News · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "TKMS backlog hits record €24.6bn on frigate orders, Canadian submarine deal could be its biggest yet",
+      "he": "דיווח מאומת: TKMS backlog hits record €24.6bn on frigate orders, Canadian submarine deal could be its biggest yet"
+     },
+     "s": {
+      "en": "TKMS, the German maker of submarines and frigates, expects to reach its medium-term profit target sooner than planned after a surge in naval orders pushed its backlog to a record €24.6 billion",
+      "he": "דיווח מאומת ישירות מ-Defence Industry Europe (לא מאומת — מקור יחיד): TKMS, the German maker of submarines and frigates, expects to reach its medium-term profit target sooner than planned after a surge in naval orders pushed its backlog to a record €24.6 billion"
+     },
+     "what": {
+      "en": "TKMS, the German maker of submarines and frigates, expects to reach its medium-term profit target sooner than planned after a surge in naval orders pushed its backlog to a record €24.6 billion",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Defence Industry Europe: TKMS, the German maker of submarines and frigates, expects to reach its medium-term profit target sooner than planned after a surge in naval orders pushed its backlog to a record €24.6 billion"
+     },
+     "figs": {
+      "en": "Source: Defence Industry Europe · Reported 2026-12-07",
+      "he": "מקור: Defence Industry Europe · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/German-Navys-MEKO-A-200-DEU-programme-expands-to-eight-frigates-after-budget-approval.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.7759,
+      "lng": -77.0789,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1600__d3",
+       "name_en": "Naval Warfare",
+       "name_he": "לוחמה ימית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Source: Defence Industry Europe · Reported 2026-12-07",
+       "specs_he": "מקור: Defence Industry Europe · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד-כטב״ם",
+     "h": {
+      "en": "Ukraine’s Defense Forces strike Russian Buk-M3 air defense system, drone launch site",
+      "he": "דיווח מאומת: Ukraine’s Defense Forces strike Russian Buk-M3 air defense system, drone launch site"
+     },
+     "s": {
+      "en": "Ukraine’s Defense Forces struck a Russian Buk-M3 surface-to-air missile system and a site used to store and launch attack drones overnight on December 7.",
+      "he": "דיווח מאומת ישירות מ-Ukrinform (לא מאומת — מקור יחיד): Ukraine’s Defense Forces struck a Russian Buk-M3 surface-to-air missile system and a site used to store and launch attack drones overnight on December 7."
+     },
+     "what": {
+      "en": "Ukraine’s Defense Forces struck a Russian Buk-M3 surface-to-air missile system and a site used to store and launch attack drones overnight on December 7.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Ukrinform: Ukraine’s Defense Forces struck a Russian Buk-M3 surface-to-air missile system and a site used to store and launch attack drones overnight on December 7."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-07",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192634-ukraines-defense-forces-strike-russian-bukm3-air-defense-system-drone-launch-site.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_06/thumb_files/630_360_1782548859-608.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.6162,
+      "lng": 30.4974,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1600__a2",
+       "name_en": "Air & Missile Defense",
+       "name_he": "הגנה אווירית ונגד-כטב״ם",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-07",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "UK to deliver major Storm Shadow missile package to Ukraine",
+      "he": "דיווח מאומת: UK to deliver major Storm Shadow missile package to Ukraine"
+     },
+     "s": {
+      "en": "UK Prime Minister Andy Burnham has announced that the United Kingdom will provide Ukraine with a significant package of long-range Storm Shadow cruise missiles.",
+      "he": "דיווח מאומת ישירות מ-Ukrinform (לא מאומת — מקור יחיד): UK Prime Minister Andy Burnham has announced that the United Kingdom will provide Ukraine with a significant package of long-range Storm Shadow cruise missiles."
+     },
+     "what": {
+      "en": "UK Prime Minister Andy Burnham has announced that the United Kingdom will provide Ukraine with a significant package of long-range Storm Shadow cruise missiles.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Ukrinform: UK Prime Minister Andy Burnham has announced that the United Kingdom will provide Ukraine with a significant package of long-range Storm Shadow cruise missiles."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-07",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיה ביטחונית שאומת ישירות מפיד ה-RSS של העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורך בחינה והשוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192630-uk-to-deliver-major-storm-shadow-missile-package-to-ukraine.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796649474-796.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.4255,
+      "lng": 30.3688,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1600__c1",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-07",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "Russian forces attack residential area in Sumy this morning",
+      "he": "דיווח מאומת: כוחות רוסיים תקפו הבוקר אזור מגורים בסומי"
+     },
+     "s": {
+      "en": "Russian forces launched a drone strike using ‘Molniya’ drones this morning on a residential area in the Zarichne district of Sumy, damaging cars.",
+      "he": "דיווח מאומת ישירות מ-Ukrinform (לא מאומת — מקור יחיד): כוחות רוסיים שיגרו הבוקר תקיפת כטב״מים באמצעות כטב״מי 'מולניה' לעבר אזור מגורים ברובע זאריצ'נה שבסומי, וגרמו נזק לכלי רכב."
+     },
+     "what": {
+      "en": "Russian forces launched a drone strike using ‘Molniya’ drones this morning on a residential area in the Zarichne district of Sumy, damaging cars.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Ukrinform: כוחות רוסיים שיגרו הבוקר תקיפת כטב״מים באמצעות כטב״מי 'מולניה' לעבר אזור מגורים ברובע זאריצ'נה שבסומי, וגרמו נזק לכלי רכב."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-07",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיה ביטחונית שאומת ישירות מפיד ה-RSS של העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורך בחינה והשוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192564-russian-forces-attack-residential-area-in-sumy-this-morning.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2024_01/thumb_files/630_360_1705216501-435.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 55.8004,
+      "lng": 37.4216,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1600__c2",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-07",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-07"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-07-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_DVIDS_gen_taylor_southern_border_9818491-scaled-e1796416145478-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "EUCOM commander: Hybrid attacks require ‘unified response’ from NATO allies",
+     "caption_he": "מפקד EUCOM: מתקפות היברידיות דורשות ״מענה מאוחד״ מצד בעלות הברית בנאט״ו",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "eucom commander: hybrid attacks require ‘unified response’ from nato allies",
+     "context_reason": "Article photo matched keywords: eucom, gen, the, unified",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-07-1600/B1.jpg"
+    },
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2273233313.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+     "caption_he": "בכירים בצבא ארה״ב מעוניינים ב״עמוד שדרה של נתונים״ ייחודי להפעלת מערך ההגנה המזרחי של נאט״ו",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "us army officials want unique ‘data backbone’ to power nato eastern defense",
+     "context_reason": "Article photo matched keywords: unique, nato, power, backbone",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-07-1600/A1.jpg"
+    },
+    "D3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/German-Navys-MEKO-A-200-DEU-programme-expands-to-eight-frigates-after-budget-approval.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The German Bundestag’s Budget Committee has approved the procurement of four more MEKO A-200 DEU frigates from TKMS. The decision exercises a contractually agreed option, expanding the programme from four ships to eight.",
+     "caption_he": "דיווח מאומת: TKMS backlog hits record €24.6bn on frigate orders, Canadian submarine deal could be its biggest yet",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MEKO A-200 class frigates at sea",
+     "context_reason": "The image depicts the specific naval hardware (MEKO A-200 frigates) mentioned in the article's context regarding TKMS procurement orders.",
+     "dimensions": "1200x797",
+     "local_src": "img/2026-12-07-1600/D3.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_06/thumb_files/630_360_1782548859-608.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukraine’s Defense Forces strike Russian Buk-M3 air defense system, drone launch site",
+     "caption_he": "דיווח מאומת: Ukraine’s Defense Forces strike Russian Buk-M3 air defense system, drone launch site",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ukraine’s defense forces strike russian buk-m3 air defense system, drone launch site",
+     "context_reason": "Article photo matched keywords: ukraine, russian, drone, air",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-1600/A2.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796649474-796.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "UK to deliver major Storm Shadow missile package to Ukraine",
+     "caption_he": "דיווח מאומת: UK to deliver major Storm Shadow missile package to Ukraine",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "uk to deliver major storm shadow missile package to ukraine",
+     "context_reason": "Article photo matched keywords: shadow, major, package, ukraine",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-1600/C1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2024_01/thumb_files/630_360_1705216501-435.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian forces attack residential area in Sumy this morning",
+     "caption_he": "דיווח מאומת: כוחות רוסיים תקפו הבוקר אזור מגורים בסומי",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian forces attack residential area in sumy this morning",
+     "context_reason": "Article photo matched keywords: attack, morning, russian, residential",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-1600/C2.jpg"
+    }
+   }
+  },
   "2026-12-07-1500": {
    "date": "2026-12-07",
    "slot": "1500",
@@ -4935,7 +5494,7 @@ window.DEFENSE_BRIEF_FEED = {
      "domain": "naval",
      "priority": "standard",
      "statuses": [
-      "UNCONFIRMED"
+      "CONFIRMED"
      ],
      "country": "US",
      "countryHe": "ארה״ב",
@@ -4969,6 +5528,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/kongsberg-says-australia-signs-a175-million-full-rate-production-order-for-locally-made-naval-strike-missiles/"
       }
      ],
      "note": {
@@ -4977,6 +5540,27 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://www.navalnews.com/wp-content/uploads/2024/07/Royal-Australian-Navy-Fires-NSM-from-HMAS-Sydney-1-scaled.jpg",
      "photo_outlet": "Naval News",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-1600"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Kongsberg Australia completed the Phase 1 Factory Acceptance Test for domestic Naval Strike Missile (NSM) production alongside a new AUD 175M order. The post Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order appeared fi",
+      "Australia has signed a A$175 million contract for Naval Strike Missiles (NSM) to be built at Kongsberg's factory in New South Wales."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Kongsberg says Australia signs A$175 million full-rate production order for locally made Naval Strike Missiles",
+        "he": "דיווח מאומת: Kongsberg says Australia signs A$175 million full-rate production order for locally made Naval Strike Missiles"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-07-1600"
+      }
+     ],
      "geo": {
       "lat": 38.7305,
       "lng": -77.2738,
@@ -156266,6 +156850,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/"
+      },
+      {
        "t": "Navy Lookout",
        "u": "https://www.navylookout.com/royal-navy-plans-to-launch-talon-jet-drone-from-carrier-in-2027/"
       },
@@ -156282,9 +156870,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "Royal Navy to launch Northrop Grumman Talon jet CCA from aircraft carrier in 2027",
       "he": "הצי הבריטי יבחן שיגור כטב\"ם הקרב הסילוני Talon מנושאת מטוסים ב-2027"
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-11-11"
+      "2026-11-11",
+      "2026-12-07-1600"
      ],
      "_all_countries": [
       "gb",
@@ -156303,6 +156892,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Navy Lookout Carrier Talon Report",
        "edition": "2026-11-11"
+      },
+      {
+       "h": {
+        "en": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+        "he": "הצי המלכותי יבחן את ה-Talon, כלי טיס קרבי שיתופי (CCA) מבית נורת'רופ גרומן, מעל נושאת מטוסים ב-2027"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-07-1600"
       }
      ],
      "geo": {
