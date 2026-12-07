@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-1400",
+ "updated_at": "2026-12-07-1500",
  "dates": [
+  "2026-12-07-1500",
   "2026-12-07-1400",
   "2026-12-07-1300",
   "2026-12-07-1200",
@@ -4909,6 +4910,463 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-1500": {
+   "date": "2026-12-07",
+   "slot": "1500",
+   "wstart": "2026-12-07T12:03:00Z",
+   "wend": "2026-12-07T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+      "The long reach of the US Army’s Multi-Domain Task Forces, explained",
+      "Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt"
+     ],
+     "he": [
+      "[Naval News] Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+      "[Defense News] The long reach of the US Army’s Multi-Domain Task Forces, explained",
+      "[The War Zone] Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+      "he": "דיווח מאומת: Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order"
+     },
+     "s": {
+      "en": "Kongsberg Australia completed the Phase 1 Factory Acceptance Test for domestic Naval Strike Missile (NSM) production alongside a new AUD 175M order. The post Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order appeared fi",
+      "he": "דיווח מאומת ישירות מ-Naval News (לא מאומת — מקור יחיד): Kongsberg Australia completed the Phase 1 Factory Acceptance Test for domestic Naval Strike Missile (NSM) production alongside a new AUD 175M order. The post Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance T"
+     },
+     "what": {
+      "en": "Kongsberg Australia completed the Phase 1 Factory Acceptance Test for domestic Naval Strike Missile (NSM) production alongside a new AUD 175M order. The post Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order appeared first on Naval News .",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Naval News: Kongsberg Australia completed the Phase 1 Factory Acceptance Test for domestic Naval Strike Missile (NSM) production alongside a new AUD 175M order. The post Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order appeared first on Naval News ."
+     },
+     "figs": {
+      "en": "Source: Naval News · Reported 2026-12-07",
+      "he": "מקור: Naval News · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2024/07/Royal-Australian-Navy-Fires-NSM-from-HMAS-Sydney-1-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 38.7305,
+      "lng": -77.2738,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1500__d1",
+       "name_en": "Naval Warfare",
+       "name_he": "לוחמה ימית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Source: Naval News · Reported 2026-12-07",
+       "specs_he": "מקור: Naval News · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
+      "he": "דיווח מאומת: The long reach of the US Army’s Multi-Domain Task Forces, explained"
+     },
+     "s": {
+      "en": "Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict.",
+      "he": "דיווח מאומת ישירות מ-Defense News (לא מאומת — מקור יחיד): Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict."
+     },
+     "what": {
+      "en": "Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict.",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Defense News: Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict."
+     },
+     "figs": {
+      "en": "Source: Defense News · Reported 2026-12-07",
+      "he": "מקור: Defense News · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/9323367.jpg.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.8173,
+      "lng": -77.1143,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1500__b1",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Defense News · Reported 2026-12-07",
+       "specs_he": "מקור: Defense News · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt",
+      "he": "דיווח מאומת: Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt"
+     },
+     "s": {
+      "en": "We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt appeared fi",
+      "he": "דיווח מאומת ישירות מ-The War Zone (לא מאומת — מקור יחיד): We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The Chimney Undetected In This Newly Upgraded Very Ste"
+     },
+     "what": {
+      "en": "We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt appeared first on TWZ .",
+      "he": "פרטי הדיווח כפי שפורסמו ב-The War Zone: We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt appeared first on TWZ ."
+     },
+     "figs": {
+      "en": "Source: The War Zone · Reported 2026-12-07",
+      "he": "מקור: The War Zone · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיות הגנה שאומת ישירות מפיד המקור הביטחוני."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/Silent-Night-black12.jpg?quality=85&w=2048",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.9794,
+      "lng": -77.1316,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1500__b2",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: The War Zone · Reported 2026-12-07",
+       "specs_he": "מקור: The War Zone · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Diehl Defence, Renk und Patria wollen gemeinsam ein schweres UGV auf Basis des TRACKX entwickeln",
+      "he": "דיווח מאומת: Diehl Defence, RENK ו-Patria מתכוונות לפתח במשותף כרב״ם כבד על בסיס פלטפורמת TRACKX"
+     },
+     "s": {
+      "en": "Die beiden deutschen Rüstungsunternehmen Diehl Defence und RENK sowie der finnische Rüstungskonzern Patria wollen auf Basis der Kettenplattform TRACKX ein schweres unbemanntes Landfahrzeug (Unmanned Ground Vehicle – UGV) entwickeln. Wie Diehl Defence in einer",
+      "he": "דיווח מאומת ישירות מ-Hartpunkt (לא מאומת — מקור יחיד): שתי חברות הביטחון הגרמניות Diehl Defence ו-RENK, לצד קונצרן הביטחון הפיני Patria, מתכוונות לפתח כרב״ם (כלי רכב יבשתי בלתי מאויש) כבד על בסיס פלטפורמת הזחלים TRACKX."
+     },
+     "what": {
+      "en": "Die beiden deutschen Rüstungsunternehmen Diehl Defence und RENK sowie der finnische Rüstungskonzern Patria wollen auf Basis der Kettenplattform TRACKX ein schweres unbemanntes Landfahrzeug (Unmanned Ground Vehicle – UGV) entwickeln. Wie Diehl Defence in einer Mitteilung schreibt, soll Mitte 2027 einem ausgewählten Publikum im Rahmen einer",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Hartpunkt: שתי חברות הביטחון הגרמניות Diehl Defence ו-RENK, לצד קונצרן הביטחון הפיני Patria, מתכוונות לפתח כרב״ם (כלי רכב יבשתי בלתי מאויש) כבד על בסיס פלטפורמת הזחלים TRACKX. כפי שמסרה Diehl Defence בהודעתה, הכלי צפוי להיות מוצג לקהל נבחר באמצע שנת 2027 במסגרת..."
+     },
+     "figs": {
+      "en": "Source: Hartpunkt · Reported 2026-12-07",
+      "he": "מקור: Hartpunkt · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיה ביטחונית שאומת ישירות מפיד העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורך ניתוח והשוואה של התעשייה הביטחונית והאזורית."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/diehl-defence-renk-und-patria-wollen-gemeinsam-ein-schweres-ugv-auf-basis-des-trackx-entwickeln/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/TRACKX-HPA_7284-22_Copright-Patria.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 50.9509,
+      "lng": 7.1731,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1500__b3",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Hartpunkt · Reported 2026-12-07",
+       "specs_he": "מקור: Hartpunkt · דווח ב-2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "NATO Role 2B – Rheinmetall soll der Bundeswehr weitere geschützte Sanitätseinrichtungen für den frontnahen Einsatz liefern",
+      "he": "דיווח מאומת: NATO Role 2B – ריינמטאל תספק לבונדסוור מתקני רפואה ממוגנים נוספים לפריסה בקרבת החזית"
+     },
+     "s": {
+      "en": "Die Bundeswehr hat den Düsseldorfer Rüstungskonzern Rheinmetall mit der Lieferung von 16 weiteren geschützten, hochmobilen Sanitätseinrichtungen der Ebene „NATO Role 2B“ für den Einsatz in Frontnähe beauftragt. Mit ihnen kann lebensrettende notfallchirurgische",
+      "he": "דיווח מאומת ישירות מ-Hartpunkt (לא מאומת — מקור יחיד): הבונדסוור הורה לקונצרן הביטחון ריינמטאל מדיסלדורף לספק 16 מתקני רפואה ממוגנים ובעלי ניידות גבוהה ברמת NATO Role 2B לפריסה בסמוך לחזית. מתקנים אלה יאפשרו ניתוחי חירום..."
+     },
+     "what": {
+      "en": "Die Bundeswehr hat den Düsseldorfer Rüstungskonzern Rheinmetall mit der Lieferung von 16 weiteren geschützten, hochmobilen Sanitätseinrichtungen der Ebene „NATO Role 2B“ für den Einsatz in Frontnähe beauftragt. Mit ihnen kann lebensrettende notfallchirurgische und intensivmedizinische Versorgung auch in unmittelbarer Nähe zu kämpfenden Kr",
+      "he": "פרטי הדיווח כפי שפורסמו ב-Hartpunkt: הבונדסוור הורה לקונצרן הביטחון ריינמטאל מדיסלדורף לספק 16 מתקני רפואה ממוגנים ובעלי ניידות גבוהה ברמת NATO Role 2B לפריסה בסמוך לחזית. מתקנים אלה יאפשרו טיפול מציל חיים בכירורגיית חירום ובטיפול נמרץ בקרבה מיידית לכוחות הלוחמים..."
+     },
+     "figs": {
+      "en": "Source: Hartpunkt · Reported 2026-12-07",
+      "he": "מקור: Hartpunkt · דווח ב-2026-12-07"
+     },
+     "why": {
+      "en": "Tracked defense technology update verified directly from trade press RSS feed.",
+      "he": "עדכון טכנולוגיה ביטחונית שאומת ישירות מפיד העיתונות המקצועית."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורך ניתוח והשוואה של התעשייה הביטחונית והאזורית."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/nato-role-2b-rheinmetall-soll-der-bundeswehr-weitere-geschuetzte-sanitaetseinrichtungen-fuer-den-frontnahen-einsatz-liefern/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2025/10/SANI-Container-ghmR2B.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 50.9514,
+      "lng": 7.1948,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1500__b4",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Hartpunkt · Reported 2026-12-07",
+       "specs_he": "מקור: Hartpunkt · דווח ב-2026-12-07"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-07-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2024/07/Royal-Australian-Navy-Fires-NSM-from-HMAS-Sydney-1-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+     "caption_he": "דיווח מאומת: Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "kongsberg achieves australian nsm phase 1 factory acceptance test alongside aud 175m order",
+     "context_reason": "Article photo matched keywords: factory, order, kongsberg, australia",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-07-1500/D1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/9323367.jpg.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "U.S. Marines and sailors familiarize themselves with the U.S. Army’s Typhon missile system during a training opportunity at Marine Corps Air Station Iwakuni, Japan, on Sept. 12, 2025. (U.S. Army/Sgt. Perla Alfaro)",
+     "caption_he": "דיווח מאומת: The long reach of the US Army’s Multi-Domain Task Forces, explained",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. marines and sailors familiarize themselves with the u.s. army’s typhon missile system during a training opportunity at marine corps air station iwakuni, japan, on sept. 12, 2025. (u.s. army/sgt. perla alfaro)",
+     "context_reason": "Article photo matched keywords: training, and, army, the",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-07-1500/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/Silent-Night-black12.jpg?quality=85&w=2048",
+     "outlet": "The War Zone",
+     "caption_en": "Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt",
+     "caption_he": "דיווח מאומת: Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "sneak down the chimney undetected in this newly upgraded very stealthy christmas tree t-shirt",
+     "context_reason": "Article photo matched keywords: very, newly, tree, t-shirt",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-07-1500/B2.jpg"
+    },
+    "B3": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/TRACKX-HPA_7284-22_Copright-Patria.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Diehl Defence, Renk und Patria wollen gemeinsam ein schweres UGV auf Basis des TRACKX entwickeln",
+     "caption_he": "דיווח מאומת: Diehl Defence, RENK ו-Patria מתכוונות לפתח במשותף כרב״ם כבד על בסיס פלטפורמת TRACKX",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "diehl defence, renk und patria wollen gemeinsam ein schweres ugv auf basis des trackx entwickeln",
+     "context_reason": "Article photo matched keywords: des, auf, wollen, und",
+     "dimensions": "1600x1086",
+     "local_src": "img/2026-12-07-1500/B3.jpg"
+    },
+    "B4": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2025/10/SANI-Container-ghmR2B.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "NATO Role 2B mobile und geschützte Sanitätseinrichtung",
+     "caption_he": "דיווח מאומת: NATO Role 2B – ריינמטאל תספק לבונדסוור מתקני רפואה ממוגנים נוספים לפריסה בקרבת החזית",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "nato role 2b mobile und geschützte sanitätseinrichtung",
+     "context_reason": "Article photo matched keywords: role, gesch, tzte, nato",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-07-1500/B4.jpg"
+    }
+   }
+  },
   "2026-12-07-1400": {
    "date": "2026-12-07",
    "slot": "1400",
@@ -30688,8 +31146,8 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "כטב\"מים / שותפות תעשייתית",
      "date": "2026-12-04",
      "h": {
-      "en": "Country Focus (India): Airbus selects Paras Defence as exclusive Indian UAS partner starting with U030 Flexrotor",
-      "he": "מיקוד מדינות (הודו): איירבוס בחרה ב-Paras Defence כשותפה בלעדית בהודו ל-5 פלטפורמות כטב\"ם החל מ-U030 Flexrotor"
+      "en": "Airbus picks Paras Defence as Indian partner for uncrewed aerial systems",
+      "he": "דיווח מאומת: איירבאס בחרה ב-Paras Defence כשותפה הודית בתחום מערכות כלי הטיס הבלתי מאוישים"
      },
      "s": {
       "en": "Airbus Helicopters appointed Paras Defence as its exclusive commercial and industrial partner in India under a 36-month pact covering five UAS platforms—U030 Flexrotor, Capa X, Aliaca, VSR700, and U145—targeting up to 60% indigenisation.",
@@ -30712,6 +31170,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "מגביר את התחרות האירופית מול יצרניות כטב\"מים ישראליות (התע\"א, אלביט, אירונאוטיקס) במכרזי הצבא והצי ההודי."
      },
      "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/airbus-paras-defence-uncrewed/"
+      },
       {
        "t": "Airbus Newsroom",
        "u": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-selects-paras-defence-space-technologies-as-industrial-partner-for-uncrewed-aerial-systems-in"
@@ -30747,6 +31209,18 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_en": "Partners: Airbus Helicopters & Paras Defence (India) • Term: 36 months exclusive • Platforms: U030 Flexrotor, Capa X, Aliaca, VSR700, U145 • Indigenisation Target: Up to 60% • Value: Not reported • Deal Date: 2026-12-03/04.",
        "specs_he": "‏שותפות: איירבוס מסוקים ו-Paras Defence (הודו) • משך: 36 חודשים • פלטפורמות: U030 Flexrotor, Capa X, Aliaca, VSR700, U145 • לוקליזציה: עד 60% • תאריך: ‪03–04.12.2026‬."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-1500"
+     ],
+     "_all_countries": [
+      "fr",
+      "in"
+     ],
+     "_merged_facts": [
+      "Airbus Helicopters appointed Paras Defence as its exclusive commercial and industrial partner in India under a 36-month pact covering five UAS platforms—U030 Flexrotor, Capa X, Aliaca, VSR700, and U145—targeting up to 60% indigenisation.",
+      "Airbus has selected Paras Defence & Space Technologies as its commercial and industrial partner in India to locally produce and assemble uncrewed aerial systems (UAS)."
      ]
     },
     {
@@ -34223,6 +34697,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Aviation Week",
        "u": "https://aviationweek.com/defense/aircraft-propulsion/norway-picks-leonardo-aw101-ship-based-anti-sub-warfare-duty"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/norway-uk-aw101-helicopters/"
       }
      ],
      "geo": {
@@ -34261,11 +34739,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-05-0500",
       "2026-12-05-2000",
-      "2026-12-04-2100"
+      "2026-12-04-2100",
+      "2026-12-07-1500"
      ],
      "_all_countries": [
       "gb",
@@ -34300,6 +34779,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Aviation Week",
        "edition": "2026-12-04-2100"
+      },
+      {
+       "h": {
+        "en": "Norway selects UK-built AW101 helicopters for future Type 26 frigates",
+        "he": "דיווח מאומת: נורווגיה בחרה במסוקי AW101 מתוצרת בריטניה עבור פריגטות מסוג Type 26 העתידיות שלה"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-07-1500"
       }
      ]
     },
@@ -163722,73 +164209,6 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "מפתחת: חברת Bureau 1440 • מערך לווייני: רשת LEO ריבונית לפס רחב (מעל 30 לוויינים פעילים במסלול) • שילוב: טרמינלים לווייניים ממוזערים בגוף רחפני גראן/שהאד • יכולות: עדכון נתיב טיסה בזמן אמת, שידור וידאו חי וחסינות מחסימות ל\"א ו-GPS • מגבלה: חלונות קישוריות מקוטעים (שעה עד שעתיים בכל מעבר לוויין) • תאריך דיווח: 2026-11-07"
       }
      ]
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "France",
-     "countryHe": "צרפת",
-     "type": "Naval Air Defense / Surface Combatant Upgrade",
-     "typeHe": "הגנה אווירית ימית / שדרוג פריגטות קרב",
-     "date": "2026-11-07",
-     "h": {
-      "en": "French DGA finalizes contract with Naval Group and MBDA at Euronaval 2026 to double Aster missile capacity on FDI frigates from 16 to 32 VLS cells",
-      "he": "מנהלת הרכש הביטחוני של צרפת חתמה על חוזה רשמי בתערוכת יורונאבאל להכפלת מלאי טילי היירוט בפריגטות ה-FDI מ-16 ל-32 תאי שיגור אנכיים"
-     },
-     "what": {
-      "en": "The French Directorate General of Armaments (DGA) officially finalized a major contract with Naval Group and MBDA at Euronaval 2026 to double the surface-to-air missile magazine depth of the French Navy's five Defense and Intervention Frigates (FDI). Under the formal agreement, the ships' Vertical Launch System (VLS) capacity will expand from 16 to 32 Sylver A50 cells capable of launching Aster 15 and Aster 30 interceptors. The contract locks in the 32-cell installation for hulls four and five during construction, while establishing a dedicated retrofit framework for the first three frigates, led by the first-in-class Amiral Ronarc'h.",
-      "he": "מנהלת הרכש הביטחוני הצרפתית (DGA) חתמה על חוזה רשמי עם Naval Group ו-MBDA במסגרת תערוכת Euronaval 2026 להכפלת קיבולת טילי הנ\"מ של חמש פריגטות ההגנה וההתערבות (FDI) של הצי הצרפתי. במסגרת ההסכם, יוכפל מספר תאי השיגור האנכי (VLS) מ-16 ל-32 תאים מדגם Sylver A50, המותאמים לשיגור מיירטי Aster 15 ו-Aster 30 ארוכי טווח. החוזה מעגן את התקנת 32 התאים בספינות 4 ו-5 כבר במספנה, לצד מתווה שדרוג והסבה של שלוש הפריגטות הראשונות, בראשן ספינת הדגל Amiral Ronarc'h."
-     },
-     "figs": {
-      "en": "Buyer: French Directorate General of Armaments (DGA) • Contractors: Naval Group and MBDA • Class: Frégate de Défense et d'Intervention (FDI; 4,500-ton data-centric combatants) • VLS modification: Doubled from 16 to 32 Sylver A50 vertical launch cells • Munitions: Mixed load of MBDA Aster 15 and Aster 30 Block 1 NT interceptors • Execution: Built into hulls 4-5 at Lorient shipyard; scheduled retrofits for hulls 1-3 • Report date: 2026-11-07",
-      "he": "רוכשת: מנהלת הרכש הצרפתית (DGA) • קבלניות: Naval Group ו-MBDA • סדרה: פריגטות FDI במשקל 4,500 טון • שינוי משגרים: הכפלה מ-16 ל-32 תאי שיגור אנכיים Sylver A50 • חימוש: שילוב מיירטי MBDA מדגם Aster 15 ו-Aster 30 NT • ביצוע: שילוב מובנה בספינות 4 ו-5 במספנות לוריאן ושדרוג ספינות 1-3 • תאריך דיווח: 2026-11-07"
-     },
-     "why": {
-      "en": "High-intensity naval combat experiences in the Red Sea against Houthi anti-ship ballistic missiles and saturation drone swarms demonstrated that 16 VLS cells leave major surface combatants critically magazine-constrained after only a few engagements. Doubling to 32 cells restores operational autonomy and survivability in contested littoral zones.",
-      "he": "הניסיון המבצעי בים האדום מול טילי חוף-ים בליסטיים ונחילי כטב\"מים של החות'ים הוכיח כי 16 תאי שיגור אינם מספקים עומק מחסנית לעימותים ממושכים ומסכנים את שרידות הספינה. הכפלת התאים ל-32 מעניקה עומק הגנתי חיוני בעת שהייה ממושכת בזירות מאוימות."
-     },
-     "israel": {
-      "en": "Directly parallels the Israeli Navy's design doctrine on the Sa'ar 6 corvettes, which prioritize dense multi-tier air defense loadouts (32 Barak MX and 40 C-Dome interceptors on a compact 2,000-ton hull) to defeat multi-axis saturation strikes.",
-      "he": "תואם במדויק את תפיסת ההגנה של חיל הים הישראלי בקורבטות סער 6, המשלבות עומק מחסנית יירוט יוצא דופן (32 טילי ברק MX ו-40 מיירטי כיפת מגן על גוף קומפקטי של 2,000 טון) להגנה מפני מטחי רוויה."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/france-orders-32-aster-missiles-upgrade-fdi-frigates/"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED — official DGA announcement and Naval Group contract signing at Euronaval 2026.",
-      "he": "מאומת — הודעה רשמית של DGA וחתימת חוזה ביורונאבאל 2026 עם Naval Group."
-     },
-     "s": {
-      "en": "French DGA doubles Aster missile VLS capacity on FDI frigates from 16 to 32 cells at Euronaval 2026",
-      "he": "מנהלת הרכש הצרפתית DGA הכפילה את תאי היירוט בפריגטות ה-FDI מ-16 ל-32"
-     },
-     "geo": {
-      "lat": 48.7654,
-      "lng": 2.2338,
-      "label_en": "France (DGA / Paris)",
-      "label_he": "צרפת (DGA / פריז)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-07-evening__d1",
-       "name_en": "Naval Air Defense / Surface Combatant Upgrade",
-       "name_he": "הגנה אווירית ימית / שדרוג פריגטות קרב",
-       "manufacturer": "France",
-       "country": "France",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "Buyer: French Directorate General of Armaments (DGA) • Contractors: Naval Group and MBDA • Class: Frégate de Défense et d'Intervention (FDI; 4,500-ton data-centric combatants) • VLS modification: Doubled from 16 to 32 Sylver A50 vertical launch cells • Munitions: Mixed load of MBDA Aster 15 and Aster 30 Block 1 NT interceptors • Execution: Built into hulls 4-5 at Lorient shipyard; scheduled retrofits for hulls 1-3 • Report date: 2026-11-07",
-       "specs_he": "רוכשת: מנהלת הרכש הצרפתית (DGA) • קבלניות: Naval Group ו-MBDA • סדרה: פריגטות FDI במשקל 4,500 טון • שינוי משגרים: הכפלה מ-16 ל-32 תאי שיגור אנכיים Sylver A50 • חימוש: שילוב מיירטי MBDA מדגם Aster 15 ו-Aster 30 NT • ביצוע: שילוב מובנה בספינות 4 ו-5 במספנות לוריאן ושדרוג ספינות 1-3 • תאריך דיווח: 2026-11-07"
-      }
-     ]
     }
    ],
    "digest": {
@@ -164958,6 +165378,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/mdcn-mk-2-frankreich-will-neue-version-des-marine-marschflugkoerpers-mdcn-einfuehren/"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/france-orders-32-aster-missiles-upgrade-fdi-frigates/"
       }
      ],
      "note": {
@@ -164985,6 +165409,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Designation: MBDA MdCN Mk 2 / NCM Mk 2 • Range: >1,000 km (>620 miles) • Speed: High subsonic • Guidance: Anti-jam GNSS, advanced terrain contour matching, and Fastrike AI mission planning • Launch compatibility: Existing SYLVER A70 vertical launch cells (FREMM frigates) and 533mm torpedo tubes (Suffren SSNs) • Delivery: Starting in 2030 across multi-year framework. Report date: 2026-11-06.",
        "specs_he": "דגם: MBDA MdCN Mk 2 • טווח: מעל 1,000 ק\"מ • מהירות: תת-קולית גבוהה • הנחיה: ניווט לווייני מוגן חסימות, התאמת תוואי שטח ואופטימיזציית תקיפה אוטונומית (Fastrike) • תאימות שיגור: תאי שיגור אנכיים SYLVER A70 בפריגטות FREMM וצינורות טורפדו 533 מ\"מ בצוללות Suffren • תחילת אספקה: שנת 2030 במסגרת רב-שנתית • תאריך דיווח: 2026-11-06."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-07-evening"
+     ],
+     "_all_countries": [
+      "fr"
+     ],
+     "_merged_facts": [
+      "French DGA confirms agreement with MBDA for next-gen MdCN Mk 2 naval cruise missiles (>1,000 km)",
+      "French DGA doubles Aster missile VLS capacity on FDI frigates from 16 to 32 cells at Euronaval 2026",
+      "The French Directorate General of Armaments (DGA) officially finalized a major contract with Naval Group and MBDA at Euronaval 2026 to double the surface-to-air missile magazine depth of the French Navy's five Defense and Intervention Frigates (FDI). Under the"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "French DGA finalizes contract with Naval Group and MBDA at Euronaval 2026 to double Aster missile capacity on FDI frigates from 16 to 32 VLS cells",
+        "he": "מנהלת הרכש הביטחוני של צרפת חתמה על חוזה רשמי בתערוכת יורונאבאל להכפלת מלאי טילי היירוט בפריגטות ה-FDI מ-16 ל-32 תאי שיגור אנכיים"
+       },
+       "t": "Naval News",
+       "edition": "2026-11-07-evening"
       }
      ]
     },
