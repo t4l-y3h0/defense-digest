@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0700",
+ "updated_at": "2026-12-07-0800",
  "dates": [
+  "2026-12-07-0800",
   "2026-12-07-0700",
   "2026-12-07-0600",
   "2026-12-07-0500",
@@ -4902,6 +4903,408 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-0800": {
+   "date": "2026-12-07",
+   "slot": "0800",
+   "wstart": "2026-12-07T05:03:00Z",
+   "wend": "2026-12-07T06:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF confirms elimination of Hamas military wing chief Nafez Sabih in Gaza strike.",
+      "Ukrainian forces report first combat kill of Russian Ajax V300 reconnaissance drone.",
+      "DRDO India hosts high-level outreach conference on autonomous unmanned systems."
+     ],
+     "he": [
+      "צה״ל מאשר את חיסולו של בכיר בזרוע הצבאית של חמאס, נאפז סביח, בתקיפה ברצועת עזה.",
+      "כוחות אוקראיניים מדווחים על הפלה מבצעית ראשונה של כטב״ם סיור רוסי מדגם Ajax V300.",
+      "ארגון DRDO ההודי קיים כנס מקצועי בנושא מערכות בלתי מאוישות אוטונומיות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Counter-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "Ukrainian Paratroopers Down Russian Ajax V300 Recon Drone",
+      "he": "צנחנים אוקראינים הפילו כטב״ם סיור רוסי מדגם Ajax V300."
+     },
+     "s": {
+      "en": "The 82nd Bukovyna Air Assault Brigade successfully intercepted a Russian Ajax V300 reconnaissance drone. This marks the first recorded combat loss of this specific platform.",
+      "he": "חטיבת התקיפה האווירית ה-82 של אוקראינה יירטה בהצלחה כטב״ם סיור רוסי מדגם Ajax V300. זוהי ההפלה המבצעית הראשונה המתועדת של פלטפורמה זו."
+     },
+     "what": {
+      "en": "During Operation Whale in the Oleksandrivka sector, Ukrainian forces detected and engaged the Ajax V300, a Russian reconnaissance asset, resulting in its destruction.",
+      "he": "במהלך מבצע 'לווייתן' בגזרת אולקסנדריבקה, כוחות אוקראיניים זיהו ופגעו בכטב״ם הסיור הרוסי Ajax V300, והביאו להשמדתו."
+     },
+     "figs": {
+      "unit": "82nd Bukovyna Air Assault Brigade",
+      "target": "Ajax V300",
+      "event": "First combat kill",
+      "rep_date": "2026-12-07",
+      "en": "unit: 82nd Bukovyna Air Assault Brigade · target: Ajax V300 · event: First combat kill · rep_date: 2026-12-07",
+      "he": "unit: 82nd Bukovyna Air Assault Brigade · target: Ajax V300 · event: First combat kill · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Demonstrates evolving Ukrainian electronic warfare and kinetic interception capabilities against new Russian ISR assets.",
+      "he": "האירוע מדגים את היכולות המתפתחות של אוקראינה בתחומי הלוחמה האלקטרונית והיירוט הקינטי נגד נכסי מודיעין רוסיים חדשים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192419-ukrainian-paratroopers-shoot-down-russian-ajax-v300-reconnaissance-drone-for-first-time.html"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796578664-516.png",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 50.5672,
+      "lng": 30.4987,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-0800__b1",
+       "name_en": "Counter-UAS",
+       "name_he": "הגנה נגד כטב״מים",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "unit: 82nd Bukovyna Air Assault Brigade · target: Ajax V300 · event: First combat kill · rep_date: 2026-12-07",
+       "specs_he": "unit: 82nd Bukovyna Air Assault Brigade · target: Ajax V300 · event: First combat kill · דיווח: 2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "DRDO India Hosts Outreach Conference on Autonomous Unmanned Systems",
+      "he": "ארגון DRDO ההודי קיים כנס מקצועי בנושא מערכות בלתי מאוישות אוטונומיות."
+     },
+     "s": {
+      "en": "The Technology Development Fund (TDF) of DRDO organized a round-table conference on Unmanned Autonomous Systems. The event focused on accelerating indigenous development for defense applications.",
+      "he": "קרן פיתוח הטכנולוגיה (TDF) של DRDO ארגנה שולחן עגול בנושא מערכות אוטונומיות בלתי מאוישות. האירוע התמקד בהאצת הפיתוח המקומי ליישומים ביטחוניים."
+     },
+     "what": {
+      "en": "The conference at DRDO Bhawan brought together industry and military stakeholders to discuss the roadmap for autonomous drone swarms and AI-driven navigation.",
+      "he": "הכנס ב-DRDO Bhawan הפגיש נציגי תעשייה וצבא לדיון במפת הדרכים עבור נחילי כטב״מים אוטונומיים וניווט מבוסס בינה מלאכותית."
+     },
+     "figs": {
+      "organizer": "DRDO TDF",
+      "focus": "Autonomous Unmanned Systems",
+      "rep_date": "2026-12-07",
+      "en": "organizer: DRDO TDF · focus: Autonomous Unmanned Systems · rep_date: 2026-12-07",
+      "he": "organizer: DRDO TDF · focus: Autonomous Unmanned Systems · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "India is aggressively scaling its domestic drone industry to reduce reliance on foreign imports.",
+      "he": "הודו מרחיבה באופן נמרץ את תעשיית הכטב״מים המקומית שלה כדי לצמצם את התלות בייבוא זר."
+     },
+     "israel": {
+      "en": "India remains a key partner for Israeli defense firms in the UAV sector.",
+      "he": "הודו נותרה שותפה מרכזית עבור חברות ביטחוניות ישראליות בתחום הכטב״מים."
+     },
+     "src": [
+      {
+       "t": "DRDO India (X)",
+       "u": "https://x.com/DRDO_India/status/2129813320685486571"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HYnQUtna0AAmwc-.jpg?name=orig",
+     "photo_outlet": "DRDO India (X)",
+     "geo": {
+      "lat": 28.6026,
+      "lng": 77.4201,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-0800__b2",
+       "name_en": "Unmanned Systems",
+       "name_he": "מערכות בלתי מאוישות",
+       "manufacturer": "IN",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "organizer: DRDO TDF · focus: Autonomous Unmanned Systems · rep_date: 2026-12-07",
+       "specs_he": "organizer: DRDO TDF · focus: Autonomous Unmanned Systems · דיווח: 2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Aviation",
+     "typeHe": "תעופה",
+     "h": {
+      "en": "Airshow China 2026 Highlights Next-Gen Chinese Launch Vehicles",
+      "he": "תערוכת Airshow China 2026 מציגה את הדור הבא של משגרי הלוויינים הסיניים"
+     },
+     "s": {
+      "en": "New imagery from Airshow China 2026 showcases advanced Chinese launch vehicle concepts. The display emphasizes modularity and heavy-lift capabilities.",
+      "he": "תמונות חדשות מתערוכת Airshow China 2026 חושפות קונספטים מתקדמים של משגרי לוויינים סיניים. התצוגה מדגישה מודולריות ויכולות שיגור למשקלים כבדים."
+     },
+     "what": {
+      "en": "The Zhuhai exhibition featured scale models and technical briefings on upcoming Chinese launch platforms, signaling a shift toward rapid, reusable space access.",
+      "he": "בתערוכה ב-Zhuhai הוצגו דגמים ותדרוכים טכניים על פלטפורמות שיגור סיניות עתידיות, המעידים על מעבר לגישה מהירה ורב-פעמית לחלל."
+     },
+     "figs": {
+      "event": "Airshow China 2026",
+      "focus": "Launch Vehicles",
+      "rep_date": "2026-12-07",
+      "en": "event: Airshow China 2026 · focus: Launch Vehicles · rep_date: 2026-12-07",
+      "he": "event: Airshow China 2026 · focus: Launch Vehicles · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Advancements in launch vehicles directly impact China's military satellite constellation deployment speed.",
+      "he": "ההתקדמות בתחום משגרי הלוויינים משפיעה ישירות על קצב פריסת מערך הלוויינים הצבאי של סין."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla (X)",
+       "u": "https://x.com/KomissarWhipla/status/2129807789585317943"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HY6Wh5jakAAfh6p.jpg?name=orig",
+     "photo_outlet": "KomissarWhipla (X)",
+     "geo": {
+      "lat": 39.9036,
+      "lng": 116.36,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-0800__a2",
+       "name_en": "Aviation",
+       "name_he": "תעופה",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "event: Airshow China 2026 · focus: Launch Vehicles · rep_date: 2026-12-07",
+       "specs_he": "event: Airshow China 2026 · focus: Launch Vehicles · דיווח: 2026-12-07"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval History",
+     "typeHe": "היסטוריה ימית",
+     "h": {
+      "en": "U.S. Navy Commemorates 85th Anniversary of Pearl Harbor",
+      "he": "הצי האמריקאי מציין 85 שנה למתקפה על פרל הארבור"
+     },
+     "s": {
+      "en": "The U.S. Navy marked the 85th anniversary of the Pearl Harbor attack with commemorative imagery and historical reflections. The event honors the service and sacrifice of the 1941 fleet.",
+      "he": "הצי האמריקאי ציין 85 שנה למתקפה על פרל הארבור באמצעות תמונות הנצחה וסקירות היסטוריות. האירוע מוקיר את פועלם והקרבתם של אנשי הצי ב-1941."
+     },
+     "what": {
+      "en": "Historical imagery of the USS Oglala, Tennessee, and Nevada was released to reflect on the tactical lessons learned from the 1941 surprise attack.",
+      "he": "תמונות היסטוריות של האוניות USS Oglala, Tennessee ו-Nevada פורסמו כדי להפיק לקחים טקטיים מהמתקפה המפתיעה ב-1941."
+     },
+     "figs": {
+      "event": "Pearl Harbor 85th Anniversary",
+      "rep_date": "2026-12-07",
+      "en": "event: Pearl Harbor 85th Anniversary · rep_date: 2026-12-07",
+      "he": "event: Pearl Harbor 85th Anniversary · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Serves as a reminder of the importance of maritime readiness and intelligence in the modern era.",
+      "he": "האירוע משמש תזכורת לחשיבות המוכנות הימית והמודיעין בעידן המודרני."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "CavasShips (X)",
+       "u": "https://x.com/CavasShips/status/2129804015425016101"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY6TS5-X0AAbFOg.jpg",
+     "photo_outlet": "CavasShips (X)",
+     "photo_credit_en": "Photo: CavasShips via X",
+     "photo_credit_he": "תמונה: CavasShips דרך X",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.8435,
+      "lng": -76.9025,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-0800__d1",
+       "name_en": "Naval History",
+       "name_he": "היסטוריה ימית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "event: Pearl Harbor 85th Anniversary · rep_date: 2026-12-07",
+       "specs_he": "event: Pearl Harbor 85th Anniversary · דיווח: 2026-12-07"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: India B2, China A2/B3, Ukraine B1, USA D1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: הודו B2, סין A2/B3, אוקראינה B1, ארה״ב D1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential escalation in Gaza following the elimination of Nafez Sabih.",
+     "Track further developments in Russian drone technology showcased at Zhuhai.",
+     "Observe Indian defense industry progress in autonomous systems.",
+     "Watch for additional Ukrainian reports on Russian drone attrition."
+    ],
+    "he": [
+     "מעקב אחר הסלמה אפשרית בעזה בעקבות חיסול נאפז סביח.",
+     "מעקב אחר התפתחויות נוספות בטכנולוגיית הכטב״מים הרוסית שהוצגה ב-Zhuhai.",
+     "מעקב אחר התקדמות התעשייה הביטחונית ההודית במערכות אוטונומיות.",
+     "מעקב אחר דיווחים אוקראיניים נוספים על שחיקת כטב״מים רוסיים."
+    ]
+   },
+   "edition_key": "2026-12-07-0800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796578664-516.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian paratroopers shoot down Russian Ajax V300 reconnaissance drone for first time",
+     "caption_he": "צנחנים אוקראינים הפילו כטב״ם סיור רוסי מדגם Ajax V300.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ajax V300 VTOL reconnaissance drone",
+     "context_reason": "The image depicts the specific drone model mentioned in the headline, serving as a relevant visual reference for the system discussed.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-0800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HYnQUtna0AAmwc-.jpg?name=orig",
+     "outlet": "DRDO India (X)",
+     "caption_en": "TDF DRDO successfully organised a Round Table Conference (Outreach) on \"Unmanned Autonomous Systems\" today at DRDO Bhawan, chaired by Ms. Nidhi Bansal (OS & Director DTDF) #TDF #DRDO",
+     "caption_he": "ארגון DRDO ההודי קיים כנס מקצועי בנושא מערכות בלתי מאוישות אוטונומיות.",
+     "credit_en": "Photo via DRDO India (X)",
+     "credit_he": "תמונה דרך DRDO India (X)",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "DRDO officials and stakeholders at a round-table conference",
+     "context_reason": "The image shows the actual event described in the story, featuring officials and stakeholders in a conference setting at DRDO Bhawan.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-07-0800/B2.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HY6Wh5jakAAfh6p.jpg?name=orig",
+     "outlet": "KomissarWhipla (X)",
+     "caption_en": "What will the next generation of Chinese launch vehicles look like? At the  #AirshowChina2026 in Zhuhai, South China’s Guangdong Province, the state-owned aerospace giant China Aerospace Science and Technology Corporation (#CASC) offered it",
+     "caption_he": "תערוכת Airshow China 2026 מציגה את הדור הבא של משגרי הלוויינים הסיניים",
+     "credit_en": "Photo via KomissarWhipla (X)",
+     "credit_he": "תמונה דרך KomissarWhipla (X)",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "CASC launch vehicle model and engine cluster display at Airshow China",
+     "context_reason": "The image directly depicts the CASC exhibit at Airshow China, showing a scale model of a launch vehicle and its engine configuration, which is perfectly aligned with the story context.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-07-0800/A2.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HY6TS5-X0AAbFOg.jpg",
+     "outlet": "CavasShips (X)",
+     "caption_en": "U.S. Navy Commemorates 85th Anniversary of Pearl Harbor",
+     "caption_he": "הצי האמריקאי מציין 85 שנה למתקפה על פרל הארבור",
+     "credit_en": "Photo: CavasShips via X",
+     "credit_he": "תמונה: CavasShips דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial view of the 1941 Pearl Harbor attack",
+     "context_reason": "The image is a historical photograph of the Pearl Harbor attack, which is directly relevant to a story commemorating the 85th anniversary of that event.",
+     "dimensions": "1200x946",
+     "local_src": "img/2026-12-07-0800/D1.jpg"
+    }
+   }
+  },
   "2026-12-07-0700": {
    "date": "2026-12-07",
    "slot": "0700",
@@ -11573,6 +11976,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "idfonline",
        "u": "https://x.com/idfonline/status/2129803483431739699"
+      },
+      {
+       "t": "Mannie Fabian (X)",
+       "u": "https://x.com/manniefabian/status/2129815881534370115"
       }
      ],
      "geo": {
@@ -11621,10 +12028,11 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "צה״ל והשב״כ אישרו רשמית את חיסולו של נאפז סביח בעקבות התקיפה."
       }
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-06-1600",
-      "2026-12-07-0700"
+      "2026-12-07-0700",
+      "2026-12-07-0800"
      ],
      "_all_countries": [
       "il"
@@ -11650,6 +12058,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "idfonline",
        "edition": "2026-12-07-0700"
+      },
+      {
+       "h": {
+        "en": "IDF Confirms Elimination of Hamas Military Wing Chief Nafez Sabih",
+        "he": "צה״ל מאשר את חיסולו של בכיר בזרוע הצבאית של חמאס, נאפז סביח."
+       },
+       "t": "Mannie Fabian (X)",
+       "edition": "2026-12-07-0800"
       }
      ]
     },
@@ -12106,6 +12522,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "KomissarWhipla (X)",
        "u": "https://x.com/KomissarWhipla/status/2129469950486048919"
+      },
+      {
+       "t": "KomissarWhipla (X)",
+       "u": "https://x.com/KomissarWhipla/status/2129807546663768213"
       }
      ],
      "geo": {
@@ -12136,7 +12556,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-0800"
+     ],
+     "_all_countries": [
+      "cn",
+      "ru"
+     ],
+     "_merged_facts": [
+      "New imagery confirms the presence of the Russian Sukhoi S-71K drone at the Zhuhai airshow. The platform is designed for collaborative combat roles.",
+      "The S-71K, a collaborative combat drone, was showcased to international audiences, highlighting Russia's intent to market its CCA-style technology."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UAC Sukhoi S-71K Displayed at Airshow China 2026",
+        "he": "הכטב״ם הרוסי Sukhoi S-71K הוצג בתערוכת Airshow China 2026"
+       },
+       "t": "KomissarWhipla (X)",
+       "edition": "2026-12-07-0800"
+      }
+     ]
     },
     {
      "id": "C1",
