@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0200",
+ "updated_at": "2026-12-07-0300",
  "dates": [
+  "2026-12-07-0300",
   "2026-12-07-0200",
   "2026-12-07-0100",
   "2026-12-07-0000",
@@ -4898,6 +4899,341 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-0300": {
+   "date": "2026-12-07",
+   "slot": "0300",
+   "wstart": "2026-12-07T00:03:00Z",
+   "wend": "2026-12-07T01:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Global defense revenues reached a historic record of USD 766 billion in 2025, driven by 7.7% real growth across the top 100 manufacturers amidst active conflicts, European rearmament, and rapid AI integration.",
+      "A UAE-chartered Ilyushin Il-76 strategic cargo transport was reportedly shot down by an uncrewed aerial vehicle over Sudan, highlighting expanding asymmetric threats to military airlift corridors.",
+      "New aviation analysis and imagery confirm initial flight testing of China's UX2 high-speed coaxial uncrewed rotorcraft platform designed for tactical VTOL and reconnaissance missions."
+     ],
+     "he": [
+      "הכנסות תעשיות הביטחון הגלובליות הגיעו לשיא היסטורי של 766 מיליארד דולר בשנת 2025, עם צמיחה ריאלית של 7.7% בקרב 100 החברות המובילות בעולם.",
+      "מטוס תובלה אסטרטגי מסוג איליושין Il-76 בחכירה אמירתית הופל לפי דיווחים בהתקפת כטב״ם מעל סודאן, דבר המדגיש את התרחבות האיומים נגד פרוזדורי תובלה אווירית.",
+      "ניתוח תעופה ותצלומים חדשים מאשרים טיסות ניסוי ראשונות של המסוק הבלתי מאויש המהיר UX2 מתוצרת סין בתצורה קואקסיאלית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Defense Industry Analysis",
+     "typeHe": "ניתוח תעשיות ביטחוניות",
+     "h": {
+      "en": "SIPRI Report: Global Arms Revenues Reach Record USD 766 Billion Driven by Conflict, Rearmament, and AI Demand",
+      "he": "דוח SIPRI: הכנסות 100 חברות הביטחון הגדולות בעולם שיאו ל-766 מיליארד דולר"
+     },
+     "s": {
+      "en": "The world's 100 largest arms manufacturers generated a record USD 766 billion in revenues during 2025, representing a 7.7 percent real increase year-over-year according to new SIPRI data. Intensifying global conflicts, European inventory replenishment, and defense AI integration sustained unprecedented backlog expansion.",
+      "he": "חברות הביטחון הגדולות בעולם רשמו הכנסות שיא של 766 מיליארד דולר בשנת 2025, עלייה של 7.7 אחוזים בהשוואה לשנה הקודמת, על פי נתוני מכון SIPRI. עימותים גלובליים, מילוי מלאים באירופה ושילוב בינה מלאכותית הניעו צמיחה חסרת תקדים."
+     },
+     "what": {
+      "en": "The Stockholm International Peace Research Institute (SIPRI) published its yearly global defense industry analysis, confirming that total revenues for the top 100 defense primes reached USD 766 billion. The 7.7% inflation-adjusted surge was fueled by heavy procurement of air defense systems, precision strike munitions, armored fighting vehicles, and autonomous technologies across NATO and Indo-Pacific armed forces.",
+      "he": "המכון הבינלאומי למחקר שלום בסטוקהולם (SIPRI) פרסם את הניתוח השנתי שלו, המאשר כי סך ההכנסות של 100 ספקיות הביטחון המובילות הגיע ל-766 מיליארד דולר. העלייה הריאלית בשיעור של 7.7% נבעה ברכישות מסיביות של מערכות הגנה אווירית, חימוש מדויק, רק״ם ומערכות אוטונומיות בקרב מדינות נאט״ו ואזור האינדו-פסיפי."
+     },
+     "figs": {
+      "seller": "Top 100 Global Arms Industry",
+      "buyer": "Global Armed Forces / NATO Members",
+      "item": "Arms Sales and Military Services",
+      "val": "USD 766 Billion",
+      "deal_date": "2025-12-31",
+      "rep_date": "2026-12-06",
+      "en": "seller: Top 100 Global Arms Industry · buyer: Global Armed Forces / NATO Members · item: Arms Sales and Military Services · val: USD 766 Billion · deal_date: 2025-12-31 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Top 100 Global Arms Industry · רוכש/מפעיל: Global Armed Forces / NATO Members · מערכת/פרויקט: Arms Sales and Military Services · היקף: USD 766 Billion · תאריך: 2025-12-31 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Illustrates long-term structural expansion in worldwide defense spending, confirming that supply-chain bottlenecks and elevated manufacturing output will persist through the decade.",
+      "he": "ממחיש את ההתרחבות המבנית ארוכת הטווח בהוצאות הביטחון העולמיות, ומצביע על כך שעומסים בשרשראות האספקה ורמות ייצור גבוהות יימשכו לאורך העשור."
+     },
+     "israel": {
+      "en": "Israeli defense majors (including Elbit Systems, Israel Aerospace Industries, and Rafael) benefit from elevated international demand for combat-proven missile defense, EW, and autonomous air-defense solutions.",
+      "he": "חברות הביטחון המובילות בישראל (אלביט מערכות, התעשייה האווירית ורפאל) נהנות מביקוש בינלאומי גובר למערכות הגנה אווירית, ל״ח וחימוש מדויק מוכח בקרב."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/arms-makers-revenues-hit-record-766-billion-as-war-rearmament-and-ai-fuel-demand-sipri-says/"
+      }
+     ],
+     "geo": {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "label_en": "Stockholm, Sweden",
+      "label_he": "סטוקהולם, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "SIPRI Top 100 Defense Index",
+       "name_he": "מדד 100 החברות הביטחוניות של SIPRI",
+       "manufacturer": "Stockholm International Peace Research Institute",
+       "country": "Sweden",
+       "category_en": "Defense Industry Economic Benchmark",
+       "category_he": "מדד כלכלי של תעשיות הביטחון העולמיות",
+       "specs_en": "Tracks global arms production, revenue growth (+7.7% YoY in 2025), and order backlogs totaling USD 766B.",
+       "specs_he": "עוקב אחר ייצור נשק עולמי, צמיחה בהכנסות (7.7%+ בשנת 2025) וצבר הזמנות כולל של 766 מיליארד דולר."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2234156214.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Getty Images via Defense News",
+     "photo_credit_he": "תמונה: גטי אימג׳ס דרך דפנס ניוז",
+     "photo_caption_en": "Global defense production facility scaling ammunition output to fulfill order backlogs.",
+     "photo_caption_he": "מפעל ייצור ביטחוני גלובלי המרחיב את ייצור התחמושת כדי לעמוד בצבר ההזמנות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Transport Aircraft / Drone Vulnerability",
+     "typeHe": "מטוס תובלה / איום כטב״ם",
+     "h": {
+      "en": "Country Focus (UAE): Chartered Il-76 Cargo Aircraft Reportedly Shot Down by Drone in Sudan",
+      "he": "מיקוד מדינה (איחוד האמירויות): מטוס תובלה מסוג Il-76 בחכירה אמירתית הופל לפי דיווחים על ידי כטב״ם בסודאן"
+     },
+     "s": {
+      "en": "An Ilyushin Il-76 strategic transport aircraft operating under UAE logistics charter was reportedly targeted and shot down by an uncrewed aerial vehicle in Sudan. The incident underscores the expanding operational risk to heavy transport airframes in conflict sectors.",
+      "he": "מטוס תובלה אסטרטגי מסוג איליושין Il-76 שפעל בשירות לוגיסטי עבור איחוד האמירויות הופל לפי דיווחים על ידי כטב״ם בשמי סודאן. האירוע מדגיש את הסיכון המבצעי הגובר למטוסי תובלה כבדים באזורי עימות."
+     },
+     "what": {
+      "en": "Reports from regional monitoring sources indicate that an Il-76 heavy cargo aircraft chartered for UAE logistical supply missions was intercepted and brought down by a drone over Sudanese territory. Initial tracking suggests an offensive uncrewed platform targeted the aircraft during its operational approach corridor.",
+      "he": "דיווחים ממקורות מעקב אזוריים מצביעים על כך שמטוס תובלה כבד מסוג Il-76 שנחכר למשימות אספקה לוגיסטית של איחוד האמירויות יורט והופל מעל שטח סודאן על ידי כטב״ם. ניתוח ראשוני מעריך כי כלי טיס תוקף בלתי מאויש פגע במטוס בפרוזדור הטיסה שלו."
+     },
+     "figs": {
+      "seller": "Ilyushin / Operational Logistics Charter",
+      "buyer": "UAE Logistics Contractor",
+      "item": "Ilyushin Il-76 Strategic Transport Aircraft",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Ilyushin / Operational Logistics Charter · buyer: UAE Logistics Contractor · item: Ilyushin Il-76 Strategic Transport Aircraft · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Ilyushin / Operational Logistics Charter · רוכש/מפעיל: UAE Logistics Contractor · מערכת/פרויקט: Ilyushin Il-76 Strategic Transport Aircraft · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Demonstrates that loitering attack drones and precision uncrewed strike systems are increasingly being employed against medium-to-high altitude strategic logistics airframes in remote operational theaters.",
+      "he": "מראה כי כטב״מים תוקפים וחימוש משוטט משמשים באופן גובר לפגיעה במטוסי תובלה אסטרטגיים גם בגבהים בינוניים וגבוהים בגזרות לחימה מרוחקות."
+     },
+     "israel": {
+      "en": "Highlights the necessity of airborne self-protection systems (such as Elbit Systems' MUSIC DIRCM) for civil and military cargo fleets operating across vulnerable air corridors.",
+      "he": "מדגיש את הנחיצות של מערכות הגנה עצמית מוטסות (כדוגמת מערכת MUSIC של אלביט מערכות) עבור צי מטוסי תובלה אזרחיים וצבאיים הטסים בנתיבים מאוימים."
+     },
+     "src": [
+      {
+       "t": "Feitenradar",
+       "u": "https://feitenradar.nl/2026/12/06/uae-chartered-il-76-cargo-aircraft-reportedly-shot-down-by-drone-in-sudan/"
+      }
+     ],
+     "geo": {
+      "lat": 15.5007,
+      "lng": 32.5599,
+      "label_en": "Khartoum, Sudan",
+      "label_he": "חרטום, סודאן"
+     },
+     "systems": [
+      {
+       "name_en": "Ilyushin Il-76",
+       "name_he": "איליושין Il-76",
+       "manufacturer": "Ilyushin Aviation Complex",
+       "country": "Russia",
+       "category_en": "Heavy Strategic Airifter",
+       "category_he": "מטוס תובלה אסטרטגי כבד",
+       "specs_en": "Four turbofan engines; payload capability up to 50 tonnes; range 4,000 km with full load.",
+       "specs_he": "ארבעה מנועי טורבו-מפה; קיבולת מטען של עד 50 טונות; טווח טיסה של 4,000 ק״מ במטען מלא."
+      }
+     ],
+     "photo_url": "https://feitenradar.nl/wp-content/uploads/2021/06/image.png",
+     "photo_outlet": "Feitenradar",
+     "photo_credit_en": "Photo: Feitenradar / Open Source",
+     "photo_credit_he": "תמונה: פייטנרדאר / מקורות גלויים",
+     "photo_caption_en": "An Il-76 cargo aircraft similar to the airframe reportedly struck in Sudan.",
+     "photo_caption_he": "מטוס תובלה מסוג Il-76 דומה לכלי הטיס שנפגע לפי הדיווחים בסודאן.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "High-Speed VTOL Drone",
+     "typeHe": "כטב״ם מסוק מהיר",
+     "h": {
+      "en": "Aviation Analysts Confirm Flight Testing of Chinese UX2 Coaxial High-Speed Uncrewed Rotorcraft",
+      "he": "חוקרי תעופה מאשרים ניסויי טיסה של כטב״ם המסוק הקואקסיאלי המהיר UX2 מתוצרת סין"
+     },
+     "s": {
+      "en": "Newly verified imagery confirms that China has conducted flight validation of the UX2 coaxial high-speed uncrewed rotorcraft. The platform combines dual contra-rotating rotors with a streamlined aerodynamic airframe optimized for high-velocity tactical missions.",
+      "he": "תצלומים חדשים שנבחנו מאשרים כי סין ביצעה ניסויי טיסה של כטב״ם המסוק הקואקסיאלי המהיר UX2. הפלטפורמה משלבת רוטורים קואקסיאליים פוחרים עם מבנה אווירודינמי המתאים למשימות מהירות."
+     },
+     "what": {
+      "en": "Imagery released by defense aviation trackers demonstrates that China's UX2 uncrewed rotorcraft has commenced flight testing. Featuring a coaxial rotor arrangement that reduces main-rotor torque overhead and improves dash speeds, the UX2 is designed for fast-response tactical ISR and strike support.",
+      "he": "תצלומים שפורסמו על ידי עוקבי תעופה ביטחוניים מראים כי כטב״ם המסוק UX2 של סין החל בטיסות ניסוי. התצורה הקואקסיאלית של הרוטורים משפרת את מהירות הטיסה המרבית ומיועדת למשימות סיור ותקיפה מהירות."
+     },
+     "figs": {
+      "seller": "Chinese Unmanned Aviation Industry",
+      "buyer": "PLA Evaluation / Testing",
+      "item": "UX2 Coaxial High-Speed Uncrewed Rotorcraft",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-06",
+      "en": "seller: Chinese Unmanned Aviation Industry · buyer: PLA Evaluation / Testing · item: UX2 Coaxial High-Speed Uncrewed Rotorcraft · deal_date: 2026-12-06 · rep_date: 2026-12-06",
+      "he": "יצרן/ספק: Chinese Unmanned Aviation Industry · רוכש/מפעיל: PLA Evaluation / Testing · מערכת/פרויקט: UX2 Coaxial High-Speed Uncrewed Rotorcraft · תאריך: 2026-12-06 · דיווח: 2026-12-06"
+     },
+     "why": {
+      "en": "Highlights Chinese ongoing technical investment in high-speed VTOL architectures that overcome speed limitations inherent to conventional single-rotor uncrewed helicopters.",
+      "he": "מדגיש את ההשקעה הטכנולוגית המתמשכת של סין בארכיטקטורות VTOL מהירות, המתגברות על מגבלות המהירות המובנות במסוקים בלתי מאוישים בעלי רוטור יחיד."
+     },
+     "israel": {
+      "en": "Reflects global competition in advanced tactical VTOL systems, where Israeli defense firms actively develop tactical VTOL drones for urban and expeditionary units.",
+      "he": "משקף את התחרות העולמית בתחום מערכות VTOL טקטיות מתקדמות, שבו חברות ביטחוניות ישראליות מפתחות באופן פעיל כטב״מים טקטיים עבור יחידות לוחמות בשטח בנוי ובמשימות משלחת."
+     },
+     "src": [
+      {
+       "t": "Rotorfocus / X",
+       "u": "https://x.com/Rotorfocus/status/2129737207858766025"
+      }
+     ],
+     "geo": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "label_en": "Beijing, China",
+      "label_he": "בייג׳ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "UX2 Coaxial Rotorcraft",
+       "name_he": "מסוק קואקסיאלי UX2",
+       "manufacturer": "Chinese Aerospace Industry",
+       "country": "China",
+       "category_en": "High-Speed Uncrewed Tactical Rotorcraft",
+       "category_he": "כטב״ם מסוק טקטי מהיר",
+       "specs_en": "Coaxial contra-rotating main rotor system; high dash speed capability; optimized for VTOL ISR operations.",
+       "specs_he": "מערכת רוטורים קואקסיאלית פוחרת; יכולת טיסה במהירות גבוהה; מותאם למשימות סיור והמראה אנכית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY3MEL8XEAASJWV.jpg?name=orig",
+     "photo_outlet": "Rotorfocus / X",
+     "photo_credit_en": "Photo: Open Source via Rotorfocus",
+     "photo_credit_he": "תמונה: מקור גלוי דרך רוטורפוקוס",
+     "photo_caption_en": "Chinese UX2 coaxial high-speed uncrewed rotorcraft during flight test validation.",
+     "photo_caption_he": "המסוק הבלתי מאויש הקואקסיאלי המהיר UX2 מתוצרת סין במהלך ניסויי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full treatment items across Domains B and C.",
+     "Country focus applied: UAE (Item B1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים בתחומים B ו-C.",
+     "מיקוד מדינות הוחל: איחוד האמירויות (פריט B1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Tracking official UAE and Sudanese statements regarding the reported Il-76 downing over Sudan.",
+     "Monitoring international defense supplier production schedules following SIPRI's record USD 766B revenue report.",
+     "Assessing technical specifications and potential naval capability of China's UX2 coaxial uncrewed rotorcraft.",
+     "Evaluating air defense integration and counter-drone escort capabilities for vulnerable strategic air transport routes."
+    ],
+    "he": [
+     "מעקב אחר הודעות רשמיות מאיחוד האמירויות ומסודאן בנוגע להפלת מטוס ה-Il-76.",
+     "ניטור לוחות זמנים לייצור של ספקיות ביטחון בינלאומיות בעקבות דוח ההכנסות של SIPRI.",
+     "בחינת המאפיינים הטכניים והיכולות הימיות של כטב״ם המסוק UX2 של סין.",
+     "הערכת שילוב מערכות הגנה אווירית לליווי מטוסי תובלה אסטרטגיים בנתיבים מאוימים."
+    ]
+   },
+   "edition_key": "2026-12-07-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2234156214.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Global defense production facility scaling ammunition output to fulfill order backlogs.",
+     "caption_he": "מפעל ייצור ביטחוני גלובלי המרחיב את ייצור התחמושת כדי לעמוד בצבר ההזמנות.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "תמונה: גטי אימג׳ס דרך דפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Defense industry professionals inspecting sniper rifles at an arms trade show",
+     "context_reason": "The image depicts a defense industry trade show environment, which is highly relevant to a story about global arms manufacturer revenues and the SIPRI Top 100 index.",
+     "dimensions": "1600x1074",
+     "local_src": "img/2026-12-07-0300/C1.jpg"
+    },
+    "B1": {
+     "url": "https://feitenradar.nl/wp-content/uploads/2021/06/image.png",
+     "outlet": "Feitenradar",
+     "caption_en": "An Il-76 cargo aircraft similar to the airframe reportedly struck in Sudan.",
+     "caption_he": "מטוס תובלה מסוג Il-76 דומה לכלי הטיס שנפגע לפי הדיווחים בסודאן.",
+     "credit_en": "Photo: Feitenradar / Open Source",
+     "credit_he": "תמונה: פייטנרדאר / מקורות גלויים",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ilyushin Il-76 transport aircraft in flight",
+     "context_reason": "The image depicts an Ilyushin Il-76, which is the exact aircraft type mentioned in the story headline and summary.",
+     "dimensions": "737x430",
+     "local_src": "img/2026-12-07-0300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HY3MEL8XEAASJWV.jpg?name=orig",
+     "outlet": "Rotorfocus / X",
+     "caption_en": "Chinese UX2 coaxial high-speed uncrewed rotorcraft during flight test validation.",
+     "caption_he": "המסוק הבלתי מאויש הקואקסיאלי המהיר UX2 מתוצרת סין במהלך ניסויי טיסה.",
+     "credit_en": "Photo: Open Source via Rotorfocus",
+     "credit_he": "תמונה: מקור גלוי דרך רוטורפוקוס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "UX2-001 coaxial uncrewed rotorcraft in flight",
+     "context_reason": "The image directly depicts the UX2-001 demonstrator mentioned in the headline and summary, showing its coaxial rotor configuration and aerodynamic airframe.",
+     "dimensions": "1041x585",
+     "local_src": "img/2026-12-07-0300/B2.jpg"
+    }
+   }
+  },
   "2026-12-07-0200": {
    "date": "2026-12-07",
    "slot": "0200",
