@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-07-evening",
  "dates": [
+  "2026-12-07-2200",
   "2026-12-07-2100",
   "2026-12-07-evening",
   "2026-12-07-2000",
@@ -4917,6 +4918,534 @@
   }
  ],
  "digests": {
+  "2026-12-07-2200": {
+   "date": "2026-12-07",
+   "slot": "2200",
+   "wstart": "2026-12-07T19:03:00Z",
+   "wend": "2026-12-07T20:05:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany formally re-establishes its Army Air Defense branch (Heeresflugabwehrtruppe), integrating Mobile C-UAS and short-range air defense systems based on operational lessons from Ukraine.",
+      "U.S. defense officials issue warnings over China's AI-driven 'Kill Web' sensor-to-shooter battle networks designed to strike mobile assets at extended ranges.",
+      "The UK Royal Navy prepares for 2027 flight deck trials of Northrop Grumman's Talon jet-powered Collaborative Combat Aircraft alongside F-35B fighters."
+     ],
+     "he": [
+      "גרמניה מקימה מחדש רשמית את חיל ההגנה האווירית של זרוע היבשה (Heeresflugabwehrtruppe), תוך שילוב מערכות הגנה אווירית ניידות נגד כטב״מים (C-UAS) לטווח קצר, בהתבסס על לקחי הלחימה באוקראינה.",
+      "בכירים במערכת הביטחון של ארה״ב מזהירים מפני רשתות ה-Kill Web הסיניות המונעות ב-AI, המיועדות לסגירת מעגלי אש מהירים מול מטרות ניידות בטווחים ארוכים.",
+      "הצי המלכותי הבריטי נערך לניסויי טיסה על סיפון נושאת מטוסים ב-2027 לשילוב כלי טיס קרבי שיתופי (CCA) סילוני מסוג Talon של נורת׳רופ גראמן לצד מטוסי F-35B."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense Reorganization",
+     "typeHe": "ארגון מחדש של הגנה אווירית",
+     "h": {
+      "en": "Germany Re-Establishes Bundeswehr Army Air Defense Branch Driven by Drone Warfare Lessons from Ukraine",
+      "he": "גרמניה מקימה מחדש את מערך ההגנה האווירית של זרוע היבשה בעקבות לקחי מלחמת הכטב״מים באוקראינה."
+     },
+     "s": {
+      "en": "The German Ministry of Defense has initiated the formal re-establishment of the Bundeswehr Army Air Defense branch (Heeresflugabwehrtruppe), which was disbanded in 2012. The decision addresses low-altitude drone saturation threats and short-range air defense gaps highlighted by the war in Ukraine.",
+      "he": "משרד הביטחון הגרמני החל בתהליך רשמי להקמתו מחדש של חיל ההגנה האווירית של זרוע היבשה (Heeresflugabwehrtruppe), אשר פורק בשנת 2012. ההחלטה מהווה מענה לאיומי רוויית כטב״מים בגובה נמוך ולפערים בהגנה אווירית טקטית שנחשפו במהלך המלחמה באוקראינה."
+     },
+     "what": {
+      "en": "Germany's armed forces are reforming specialized short-range air defense units equipped with mobile gun and missile systems, including Skyranger 30 turrets on Boxer 8x8 platforms and IRIS-T SLS launchers. The doctrine relies on networked radar and optical sensors to counter loitering munitions, reconnaissance UAVs, and low-flying cruise missiles escorting armored formations.",
+      "he": "צבא גרמניה מקים מחדש יחידות ייעודיות להגנה אווירית לטווח קצר המצוידות במערכות תותחים וטילים ניידות, בהן צריחי Skyranger 30 על גבי פלטפורמות Boxer 8x8 ומשגרי IRIS-T SLS. התפיסה המבצעית מתבססת על מכ״מים וסנסורים אופטיים ברשת כדי ליירט חימוש משוטט, כטב״מי איסוף וטילי שיוט המאיימים על כוחות מתמרנים."
+     },
+     "figs": {
+      "seller": "Rheinmetall / Diehl Defence",
+      "buyer": "Bundeswehr",
+      "item": "Skyranger 30 / IRIS-T SLS Army Air Defense Systems",
+      "val": "EUR 1.2B",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Rheinmetall / Diehl Defence · buyer: Bundeswehr · item: Skyranger 30 / IRIS-T SLS Army Air Defense Systems · val: EUR 1.2B · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: ריינמטאל / דיל דיפנס · רוכש/מפעיל: הבונדסוור · מערכת/פרויקט: סקייריינג'ר 30 / איריס-טי SLS מערכות הגנה אווירית צבאיות · היקף: 1.2 מיליארד אירו · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The abolition of organic mobile air defense units in European NATO armies created severe vulnerabilities against massed drone swarms. Germany's re-establishment sets a precedent for NATO ground forces rebuilding organic tactical air defense capacity.",
+      "he": "ביטול יחידות ההגנה האווירית האורגניות בצבאות אירופה יצר פגיעות קשה מול נחילי כטב״מים. הקמת החיל מחדש בגרמניה מהווה תקדים עבור צבאות נאט״ו המשקמים את יכולות ההגנה האווירית הטקטית של הדרג המתמרן."
+     },
+     "israel": {
+      "en": "Israeli defense contractors, notably Elbit Systems and Rafael, supply radar, HPM, and EW components integrated into European counter-drone and short-range air defense architectures.",
+      "he": "חברות ביטחוניות ישראליות, ובהן אלביט מערכות ורפאל, מספקות רכיבי מכ״ם, מערכות אנרגיה מכוונת (HPM) ולוחמה אלקטרונית המשולבות בארכיטקטורות הגנה אווירית אירופיות נגד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192764-germany-revives-army-air-defense-units-drawing-on-lessons-from-ukraine.html"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Skyranger 30",
+       "name_he": "סקייריינג׳ר 30",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Mobile Short-Range Air Defense System",
+       "category_he": "מערכת ניידת להגנה אווירית לטווח קצר",
+       "specs_en": "30mm KCE revolver cannon; programmable AHEAD airburst ammunition; short-range missile integration.",
+       "specs_he": "תותח רבולבר 30 מ״מ KCE; תחמושת אוויר-מתפוצצת מתוכנתת AHEAD; שילוב טילים לטווח קצר."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796666953-534.png",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Bundeswehr via Ukrinform",
+     "photo_credit_he": "תמונה: בונדסוור דרך אוקראינפורם",
+     "photo_caption_en": "German Gepard self-propelled anti-aircraft tank operating during air defense drills.",
+     "photo_caption_he": "טנק נ״מ מסוג גפארד (Gepard) של הבונדסוור במהלך תרגיל הגנה אווירית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Attack Aircraft Disposition / Fleet Transfer",
+     "typeHe": "הוצאת מטוסי תקיפה משירות / העברה לבעלות ברית",
+     "h": {
+      "en": "U.S. Congressional Leaders Propose Transferring Retiring A-10 Warthog Fleet to Foreign Allied Forces",
+      "he": "מחוקקים בארה״ב מציעים להעביר את צי מטוסי התקיפה מסוג A-10 שיוצאים משירות לחילות אוויר של מדינות ידידות."
+     },
+     "s": {
+      "en": "Senior U.S. lawmakers suggest transferring retiring Fairchild Republic A-10 Thunderbolt II close air support attack jets to international defense partners instead of sending the airframes to storage. The proposal reflects changing USAF priorities toward stealth and long-range fires.",
+      "he": "חברי קונגרס בכירים בארה״ב מציעים להעביר מטוסי תקיפה מסוג A-10 Thunderbolt II שיצאו משירות לחילות אוויר של מדינות ידידות, במקום לאחסנם. ההצעה משקפת את שינוי סדר העדיפויות של חיל האוויר האמריקאי, המתמקד במטוסים חמקנים ובאש לטווחים ארוכים."
+     },
+     "what": {
+      "en": "As the U.S. Air Force accelerates the divestment of its A-10 attack fleet to free funding for Next Generation Air Dominance (NGAD) and F-35 acquisitions, congressional figures advocate transferring operational airframes equipped with updated wings and glass cockpits to NATO allies or partner nations needing rugged low-altitude ground attack platforms.",
+      "he": "בעוד חיל האוויר של ארה״ב מחיש את הוצאת צי מטוסי ה-A-10 משירות כדי לפנות תקציבים לתוכנית NGAD ולרכש מטוסי F-35, מחוקקים דוחפים להעביר מטוסים שזכו לשדרוג כנפיים ותאי טייס חדישים לבעלות ברית בנאט״ו או למדינות שותפות הזקוקות לפלטפורמות סיוע קרוב עמידות."
+     },
+     "figs": {
+      "seller": "US Air Force",
+      "buyer": "Allied Partners (Proposed)",
+      "item": "A-10C Thunderbolt II Airframes",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: US Air Force · buyer: Allied Partners (Proposed) · item: A-10C Thunderbolt II Airframes · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: חיל האוויר של ארה״ב · רוכש/מפעיל: שותפות בעלות ברית (מוצע) · מערכת/פרויקט: שלדי מטוסים A-10C ת'אנדרבולט II · היקף: לא נחשף · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Transferring heavily armored A-10 aircraft allows allied nations to retain low-cost, effective close air support and anti-armor capabilities against un-stealthed ground formations while shifting U.S. inventory focus entirely to high-end threat environments.",
+      "he": "העברת מטוסי ה-A-10 הממוגנים תאפשר למדינות ידידות לשמור על יכולות סיוע קרוב ואנטי-טנק בעלות נמוכה מול כוחות יבשה, בשעה שארה״ב מרכזת את כלל משאביה להתמודדות מול איומים מתקדמים."
+     },
+     "israel": {
+      "en": "The Israeli Air Force relies on precision-guided standoff munitions launched from multirole fighters rather than dedicated CAS aircraft like the A-10, emphasizing network-centric target acquisition.",
+      "he": "חיל האוויר הישראלי מתבסס על חימוש מונחה מדויק מנגד המשוגר ממטוסי קרב רב-משימתיים ולא על מטוסי סיוע קרוב ייעודיים כמו ה-A-10, תוך דגש על סגירת מעגלי אש רשתיים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/once-an-a-10-defender-senator-now-says-it-may-be-time-to-retire-the-warthog"
+      }
+     ],
+     "geo": {
+      "lat": 38.889,
+      "lng": -77.009,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "A-10 Thunderbolt II",
+       "name_he": "A-10 ת׳אנדרבולט II",
+       "manufacturer": "Fairchild Republic",
+       "country": "USA",
+       "category_en": "Close Air Support Attack Aircraft",
+       "category_he": "מטוס תקיפה וסיוע אווירי קרוב",
+       "specs_en": "30mm GAU-8/A Avenger rotary cannon; 11 hardpoints; heavy titanium armor tub.",
+       "specs_he": "תותח ששת הקנים 30 מ״מ GAU-8/A אוונג׳ר; 11 נקודות תליית חימוש; אמבטיית טיטניום ממוגנת."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/A-10-PAIR.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: USAF via The War Zone",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב דרך The War Zone",
+     "photo_caption_en": "USAF A-10 Thunderbolt II attack aircraft flying in formation.",
+     "photo_caption_he": "זוג מטוסי תקיפה מסוג A-10 ת׳אנדרבולט II של חיל האוויר האמריקאי במבנה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "C4ISR / AI Battle Networks",
+     "typeHe": "מערכות פיקוד ושליטה / רשתות קרב מבוססות בינה מלאכותית",
+     "h": {
+      "en": "U.S. Defense Officials Warn of Threat from China's Rapidly Expanding AI-Fueled 'Kill Web' Battle Networks",
+      "he": "בכירים בפנטגון מזהירים מסיכון מבצעי גובר עקב התרחבות רשתות ה-Kill Web המונעות ב-AI של סין"
+     },
+     "s": {
+      "en": "Top U.S. defense officials have highlighted growing concern over the Chinese military's accelerated deployment of AI-fueled 'Kill Web' battle networks. These decentralized target-matching architectures link multi-domain sensors to long-range strike platforms in near real-time across the Indo-Pacific.",
+      "he": "בכירים במערכת הביטחון האמריקאית מביעים דאגה עמוקה מהתרחבות הפריסה של רשתות קרב מונעות בינה מלאכותית (Kill Web) בצבא סין. הארכיטקטורה המבוזרת מקשרת חיישנים מכלל הממדים למערכות תקיפה לטווח ארוך בזמן אמת כמעט ברחבי האזור ההודו-פסיפי."
+     },
+     "what": {
+      "en": "The PLA's AI battle networks utilize satellite constellations, high-altitude UAVs, ocean sensors, and commercial data streams to automatically fuse targeting data. The software identifies high-value naval and air assets, calculates optimal sensor-to-shooter pairings, and assigns hypersonic and ballistic anti-ship missiles (such as DF-26 and YJ-21) within seconds.",
+      "he": "רשתות הקרב המבוססות בינה מלאכותית של צבא סין נעזרות במערכי לוויינים, כטב״מים לגובה רב, חיישנים ימיים ומאגרי נתונים אזרחיים כדי להתיך מטרות באופן אוטומטי. התוכנה מזהה כלי שיט ומטוסים בעלי ערך גבוה, מחשבת את מעגל האש האופטימלי ומשגרת נתוני הנחיה לטילים היפר-קוליים ובליסטיים (כגון DF-26 ו-YJ-21) תוך שניות."
+     },
+     "figs": {
+      "seller": "Chinese Defense Sector",
+      "buyer": "People's Liberation Army (PLA)",
+      "item": "AI-Driven Sensor-to-Shooter Architecture",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Chinese Defense Sector · buyer: People's Liberation Army (PLA) · item: AI-Driven Sensor-to-Shooter Architecture · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: התעשייה הביטחונית הסינית · רוכש/מפעיל: צבא השחרור העממי (PLA) · מערכת/פרויקט: ארכיטקטורת חיישן ליורה מבוססת בינה מלאכותית · היקף: לא נחשף · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Automated AI kill webs strip away traditional decision-making delays in military command chains, potentially neutralizes American standoff advantages and creating severe tactical compression during initial crisis phases.",
+      "he": "רשתות אש אוטומטיות מבוססות בינה מלאכותית מבטלות עיכובים בקבלת החלטות בשרשרת הפיקוד, דבר העלול לכרסם יתרונות איכותיים של ארה״ב ולהקשות על הגנת כוחות במקרה של עימות עתידי."
+     },
+     "israel": {
+      "en": "IDF Directorate of Defense R&D (MAFAT) and C4I Corps prioritize AI-driven target-generation platforms (such as the Habora and Fire Factory systems) to maintain sensor-to-shooter speed superiority.",
+      "he": "מנהלת מפא״ת ואגף התקשוב בצה״ל משקיעים משאבים ניכרים בפיתוח מערכות ייצור מטרות מבוססות AI (כמו מערכות הבשורה ומפעל האש) לשמירת היתרון המבצעי בסגירת מעגלי אש מהירים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage"
+      }
+     ],
+     "geo": {
+      "lat": 39.904,
+      "lng": 116.407,
+      "label_en": "Beijing, China",
+      "label_he": "בייג׳ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "PLA AI Kill Web Architecture",
+       "name_he": "ארכיטקטורת Kill Web מבוססת AI של ה-PLA",
+       "manufacturer": "Chinese Defense Research Institutes",
+       "country": "China",
+       "category_en": "AI-Driven Multi-Domain Command and Control (C4ISR)",
+       "category_he": "מערכת פיקוד ושליטה רב-ממדית מבוססת בינה מלאכותית",
+       "specs_en": "Automated sensor fusion; sub-second weapon pairing algorithms; resilient satellite data relay integration.",
+       "specs_he": "התכת חיישנים אוטומטית; אלגוריתמי התאמת חימוש בשבריר שנייה; שילוב תמסורת לוויינית עמידה."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/df-26-deploy.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: PLA via The War Zone",
+     "photo_credit_he": "תמונה: צבא סין דרך The War Zone",
+     "photo_caption_en": "Chinese DF-26 intermediate-range ballistic missile launcher deployed during operational field exercises.",
+     "photo_caption_he": "משגר טילים בליסטיים לטווח בינוני מסוג DF-26 של צבא סין במהלך תרגיל מבצעי בשטח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Military Robotics Procurement",
+     "typeHe": "רכש רובוטיקה צבאית",
+     "h": {
+      "en": "Analysis of PLA Procurement Requests Reveals Strategic Shift Toward Quadruped Combat Robotics and Swarm Strike Units",
+      "he": "ניתוח מסמכי רכש של צבא סין חשף מיקוד גובר ברובוטיקה מרובעת רגליים ובחימוש משוטט בלהקות"
+     },
+     "s": {
+      "en": "A comprehensive analysis of recent Chinese military procurement tenders reveals Beijing is heavily prioritizing tactical robotic quadrupeds ('robodogs') and swarm loitering munitions over humanoid robotic concepts. The shift emphasizes immediate frontline combat and urban warfare applicability.",
+      "he": "ניתוח מקיף של מכרזי רכש צבאיים בסין מראה כי בייג׳ינג מעדיפה הצטיידות ברובוטים מרובעי-רגליים ובחימוש משוטט בלהקות על פני רובוטים אנושיים (הומנואידים). השינוי מציב במרכז פתרונות רובוטיים ליישום מבצעי מיידי בלחימה אורבנית ובקו החזית."
+     },
+     "what": {
+      "en": "PLA procurement documents specify requirements for armed quadruped UGVs integrated with assault rifles or anti-tank guided missiles, reconnaissance quadrupeds equipped with thermal sensors and LIDAR, and standardized deployment canisters capable of launching localized swarms of disposable strike UAVs for urban building entry operations.",
+      "he": "מסמכי הרכש של צבא סין כוללים דרישות לרובוטים מרובעי-רגליים חמושים ברובי סער או בטילים נגד טנקים, רובוטי איסוף המצוידים בחיישנים תרמיים ובמערכות לידאר, ומארזי שיגור של נחילי רחפנים מתאבדים קטנים לטיהור מבנים באזורים בנויים."
+     },
+     "figs": {
+      "seller": "Chinese Robotics Suppliers",
+      "buyer": "PLA Ground Forces",
+      "item": "Armed Quadruped UGVs & Swarms",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Chinese Robotics Suppliers · buyer: PLA Ground Forces · item: Armed Quadruped UGVs & Swarms · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: ספקי רובוטיקה סיניים · רוכש/מפעיל: כוחות היבשה של ה-PLA · מערכת/פרויקט: כטב״מים קרקעיים מרובעי-רגליים חמושים ונחילי כלים בלתי מאוישים · היקף: לא נחשף · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Focusing on rugged four-legged platforms and localized aerial swarms offers immediate tactical utility in complex urban environments, avoiding the high cost and balance engineering challenges associated with humanoid military systems.",
+      "he": "התמקדות בפלטפורמות ארבע-רגליות עמידות ובנחילי רחפנים מקומיים מעניקה מענה מבצעי מיידי בלחימה בשטח בנוי מורכב, תוך הימנעות מהעלויות הגבוהות והסיבוך ההנדסי של רובוטים הומנואידיים."
+     },
+     "israel": {
+      "en": "The IDF utilizes specialized ground robotics and autonomous dogs (such as Ghost Robotics Vision 60 platforms) for tunnel investigation and urban combat engineering operations in Gaza and southern Lebanon.",
+      "he": "צה״ל משתמש ברובוטיקה יבשתית ובכלבים אוטונומיים (כמו פלטפורמות Vision 60 של גוסט רובוטיקס) לסריקת מנהרות ולמשימות הנדסה במרחב האורבני ברצועת עזה ובדרום לבנון."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/"
+      }
+     ],
+     "geo": {
+      "lat": 31.23,
+      "lng": 121.473,
+      "label_en": "Shanghai, China",
+      "label_he": "שנחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "PLA Armed Quadruped UGV",
+       "name_he": "רובוט מרובע-רגליים חמוש של ה-PLA",
+       "manufacturer": "Norinco / Unitree Defense",
+       "country": "China",
+       "category_en": "Tactical Unmanned Ground Vehicle",
+       "category_he": "כרב״ם טקטי מרובע-רגליים",
+       "specs_en": "LIDAR mapping navigation; mountable 5.8mm automatic rifle or light ATGM; 2-4 hour battery endurance.",
+       "specs_he": "ניווט ומיפוי בלייזר לידאר; כנה לרובה סער 5.8 מ״מ או טיל נ״ט קל; זמן פעולה של 2-4 שעות."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/05/220524_robots_laptops_GettyImages-920743046-scaled-e1790867759757-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Getty Images via Breaking Defense",
+     "photo_credit_he": "תמונה: גטי אימג׳ס דרך בריקניג דיפנס",
+     "photo_caption_en": "Military robotics hardware undergoing testing and software diagnostic checks.",
+     "photo_caption_he": "ציוד רובוטיקה צבאית במהלך ניסויים ובדיקות תוכנה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שבדיה",
+     "type": "Naval Defense & Policy Expansion",
+     "typeHe": "התרחבות ביטחון ימי ומדיניות",
+     "h": {
+      "en": "Newly Sworn Swedish Cabinet Reaffirms Baltic Naval Expansion and Long-Term Military Support for Ukraine",
+      "he": "הממשלה החדשה בשבדיה מאשרת מחדש את הרחבת הצי הימי בים הבלטי והמשך התמיכה הצבאית באוקראינה"
+     },
+     "s": {
+      "en": "Following the swearing-in of a new Swedish cabinet, defense officials confirmed the government will maintain its strategic naval force expansion in the Baltic Sea and uphold long-term military aid commitments to Ukraine. The announcement reinforces Sweden's active role within NATO's northern defense structure.",
+      "he": "בעקבות השבעת הממשלה החדשה בשבדיה, בכירים במשרד הביטחון אישרו כי המדינה תמשיך בתוכנית הרחבת הכוח הימי בים הבלטי ותתמיד בהתחייבויות הסיוע הצבאי לטווח ארוך לאוקראינה. ההודעה מחזקת את מקומה של שבדיה במערך ההגנה הצפוני של נאט״ו."
+     },
+     "what": {
+      "en": "Sweden's updated defense strategy prioritizes mid-life upgrades for Visby-class stealth corvettes (including CAMM air defense missile installation), procurement of Next-Generation Corvettes (Luleå class), expansion of Gotland-class submarine operations, and continuous supply of anti-ship and coastal defense artillery packages to Ukrainian armed forces.",
+      "he": "תוכנית הביטחון של שבדיה מתמקדת בשדרוג קורבטות החמקן מסוג Visby (כולל התקנת טילי הגנה אווירית מסוג CAMM), הצטיידות בקורבטות חדישות מסדרת Luleå, הרחבת פעילות צוללות מסדרת Gotland, ואספקה מתמשכת של מערכות ימיות ותותחי הגנת חופים לאוקראינה."
+     },
+     "figs": {
+      "seller": "Saab Kockums",
+      "buyer": "Royal Swedish Navy",
+      "item": "Visby MLU & Luleå-Class Corvette Program",
+      "val": "SEK 15B",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Saab Kockums · buyer: Royal Swedish Navy · item: Visby MLU & Luleå-Class Corvette Program · val: SEK 15B · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: סאב קוקומס · רוכש/מפעיל: הצי המלכותי השוודי · מערכת/פרויקט: השבחת סדרת ויסבי ותוכנית קורבטות מסדרת לולאו · היקף: 15 מיליארד קרונות שוודיות · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Sustained Swedish investment in stealth littoral warships and submarine capabilities strengthens NATO's capacity to monitor critical undersea energy infrastructure and counter Russian naval activity across the Baltic basin.",
+      "he": "השקעה שבדית מתמשכת בספינות קרב חמקניות וביכולות צוללות מחזקת את יכולתה של נאט״ו לנטר תשתיות אנרגיה תת-ימיות חיוניות ולבלום פעילות ימית רוסית ברחבי אגן הים הבלטי."
+     },
+     "israel": {
+      "en": "Israeli naval technologies and EW suites are frequently benchmarked alongside Saab maritime systems in international surface vessel procurement programs.",
+      "he": "טכנולוגיות ימיות ומערכות לוחמה אלקטרונית ישראליות משמשות תדיר כנקודת ייחוס אל מול מערכות הצי של חברת סאאב במכרזים בינלאומיים להצטיידות בכלי שיט שטח."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/"
+      }
+     ],
+     "geo": {
+      "lat": 59.329,
+      "lng": 18.068,
+      "label_en": "Stockholm, Sweden",
+      "label_he": "סטוקהולם, שבדיה"
+     },
+     "systems": [
+      {
+       "name_en": "Visby-Class Stealth Corvette",
+       "name_he": "קורבטת חמקן מסדרת ויסבי",
+       "manufacturer": "Saab Kockums",
+       "country": "Sweden",
+       "category_en": "Littoral Stealth Attack Corvette",
+       "category_he": "קורבטת תקיפה חמקנית למים חופיים",
+       "specs_en": "Carbon-fiber composite hull; RBS-15 Mk3 anti-ship missiles; CAMM VLS integration.",
+       "specs_he": "גוף פיברגלס וסיבי פחמן מורכב; טילי ים-ים RBS-15 Mk3; שילוב טילי הגנה אווירית CAMM."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261207_swedish_soldier_GettyImages-1241185258-e1796666488950.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Getty Images via Breaking Defense",
+     "photo_credit_he": "תמונה: גטי אימג׳ס דרך בריקניג דיפנס",
+     "photo_caption_en": "Swedish Armed Forces personnel participating in coastal defense exercises.",
+     "photo_caption_he": "אנשי צבא שבדיה משתתפים בתרגיל הגנת חופים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items processed, 0 briefly noted.",
+     "Country focus: Germany (A1 full treatment). Deduplicated against archive (AIM-9X Qatar, Pearl Harbor, USS Doris Miller, Fincantieri Albania, Fighter Auto-Gun software skipped as exact duplicates)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים עובדו, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (A1 בטיפול מלא). בוצע ניקוי כפילויות מול הארכיון (עסקת AIM-9X לקטאר, טקס פנינת הים, מנשאית דוריס מילר ותוכנת ירי אוטומטי הושמטו ככפילויות)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Bundeswehr procurement milestones for Skyranger 30 systems on Boxer 8x8 chassis.",
+     "Royal Navy 2027 flight deck trial preparation for Northrop Grumman Talon CCA on HMS Prince of Wales.",
+     "U.S. Department of Defense responses to China's expanding AI 'Kill Web' battle management networks.",
+     "Implementation of Swedish naval force expansion and new corvette tenders under the updated cabinet."
+    ],
+    "he": [
+     "אבני דרך ברכש מערכות Skyranger 30 עבור צבא גרמניה על גבי נגמ״שי Boxer 8x8.",
+     "הכנות הצי המלכותי הבריטי לניסויי טיסה של כטב״ם הטאלון מסיפון HMS Prince of Wales ב-2027.",
+     "מענה הפנטגון להתפרסות רשתות ניהול הקרב המונעות ב-AI של סין במרחב ההודו-פסיפי.",
+     "יישום תוכניות הרחבת הצי הימי של שבדיה ומכרזי הקורבטות תחת הממשלה החדשה."
+    ]
+   },
+   "edition_key": "2026-12-07-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796666953-534.png",
+     "outlet": "Ukrinform",
+     "caption_en": "German Gepard self-propelled anti-aircraft tank operating during air defense drills.",
+     "caption_he": "טנק נ״מ מסוג גפארד (Gepard) של הבונדסוור במהלך תרגיל הגנה אווירית.",
+     "credit_en": "Photo: Bundeswehr via Ukrinform",
+     "credit_he": "תמונה: בונדסוור דרך אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rheinmetall Skyranger 30 air defense systems",
+     "context_reason": "The image depicts the Skyranger 30 mobile air defense system, which is the primary hardware associated with the Bundeswehr's re-establishment of its Army Air Defense branch.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-07-2200/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Royal-Navy-says-Northrop-Grumman-Talon-trials-will-show-how-jet-drones-can-work-alongside-its-F-35B-fighters-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Digital rendering of Northrop Grumman Talon CCA operating on Royal Navy carrier deck.",
+     "caption_he": "הדמיה של כטב״ם ליווי קרבי (CCA) מסוג Talon פועל על סיפון נושאת מטוסים של הצי המלכותי.",
+     "credit_en": "Photo: Northrop Grumman / Royal Navy via Defence Industry Europe",
+     "credit_he": "תמונה: נורת׳רופ גראמן / הצי המלכותי דרך דיפנס אינדסטרי יורופ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Defense officials posing with a scale model of the Northrop Grumman Talon CCA",
+     "context_reason": "The image shows a scale model of the specific aircraft mentioned in the headline alongside defense officials, which is highly relevant for a defense technology digest.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-07-2200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/A-10-PAIR.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "USAF A-10 Thunderbolt II attack aircraft flying in formation.",
+     "caption_he": "זוג מטוסי תקיפה מסוג A-10 ת׳אנדרבולט II של חיל האוויר האמריקאי במבנה.",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two A-10 Thunderbolt II aircraft in flight",
+     "context_reason": "The image directly depicts the A-10 Thunderbolt II aircraft, which is the primary subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-07-2200/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/df-26-deploy.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Chinese DF-26 intermediate-range ballistic missile launcher deployed during operational field exercises.",
+     "caption_he": "משגר טילים בליסטיים לטווח בינוני מסוג DF-26 של צבא סין במהלך תרגיל מבצעי בשטח.",
+     "credit_en": "Photo: PLA via The War Zone",
+     "credit_he": "תמונה: צבא סין דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Chinese DF-26 intermediate-range ballistic missile launchers",
+     "context_reason": "The image depicts Chinese DF-26 mobile missile launchers, which are key strike platforms integrated into the PLA's 'Kill Web' battle networks discussed in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-07-2200/C1.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/05/220524_robots_laptops_GettyImages-920743046-scaled-e1790867759757-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Military robotics hardware undergoing testing and software diagnostic checks.",
+     "caption_he": "ציוד רובוטיקה צבאית במהלך ניסויים ובדיקות תוכנה.",
+     "credit_en": "Photo: Getty Images via Breaking Defense",
+     "credit_he": "תמונה: גטי אימג׳ס דרך בריקניג דיפנס",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "beyond humanoids: china’s military robotics ambitions",
+     "context_reason": "Article photo matched keywords: humanoid, robotics, robotic",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-07-2200/C2.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261207_swedish_soldier_GettyImages-1241185258-e1796666488950.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Swedish Armed Forces personnel participating in coastal defense exercises.",
+     "caption_he": "אנשי צבא שבדיה משתתפים בתרגיל הגנת חופים.",
+     "credit_en": "Photo: Getty Images via Breaking Defense",
+     "credit_he": "תמונה: גטי אימג׳ס דרך בריקניג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Swedish soldier in combat gear walking past a church",
+     "context_reason": "The image depicts a Swedish soldier in full combat gear, which is highly relevant to a story about Swedish military expansion and defense policy.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-07-2200/D1.jpg"
+    }
+   }
+  },
   "2026-12-07-2100": {
    "date": "2026-12-07",
    "slot": "2100",
@@ -150693,7 +151222,11 @@
      },
      "figs": {
       "en": "Platform: Northrop Grumman / Scaled Composites YFQ-48A Talon Blue • Program: Royal Navy Project Vanquish (FW STOL ACP) • Demonstration host: HMS Prince of Wales (Queen Elizabeth-class) • Trial timeframe: 2027 in UK coastal waters • Baseline aircraft: Scaled Composites Model 437 Vanguard • Date: 2026-11-13",
-      "he": "פלטפורמה: YFQ-48A Talon Blue (נורת'רופ גרומן / סקיילד קומפוזיטס) • תוכנית: פרויקט Vanquish של הצי הבריטי • פלטפורמת ניסוי: נושאת המטוסים HMS Prince of Wales • מועד ניסויים: שנת 2027 במימי בריטניה • פלטפורמת בסיס: Model 437 Vanguard • תאריך: 2026-11-13"
+      "he": "פלטפורמה: YFQ-48A Talon Blue (נורת'רופ גרומן / סקיילד קומפוזיטס) • תוכנית: פרויקט Vanquish של הצי הבריטי • פלטפורמת ניסוי: נושאת המטוסים HMS Prince of Wales • מועד ניסויים: שנת 2027 במימי בריטניה • פלטפורמת בסיס: Model 437 Vanguard • תאריך: 2026-11-13",
+      "val": "Undisclosed",
+      "seller": "Northrop Grumman",
+      "buyer": "Royal Navy",
+      "item": "Talon CCA Carrier Integration Demonstrator"
      },
      "why": {
       "en": "Operating fast-jet unmanned aircraft from carriers without catapults or arresting wires is one of the hardest technical challenges in modern naval aviation. Demonstrating the Talon Blue STOL capability paves the way for affordable massed sensor and strike nodes integrated into carrier strike groups.",
@@ -150707,6 +151240,14 @@
       {
        "t": "Aviation Week Defense Channel",
        "u": "https://aviationweek.com/defense/aircraft-propulsion/talon-blue-cca-confirmed-uk-royal-navy-demo-2027"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/royal-navy-says-northrop-grumman-talon-trials-will-show-how-jet-drones-can-work-alongside-its-f-35b-fighters/"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/"
       }
      ],
      "note": {
@@ -150764,6 +151305,29 @@
        "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
        "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
        "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-07-2200"
+     ],
+     "_all_countries": [
+      "gb",
+      "us"
+     ],
+     "_merged_facts": [
+      "Royal Navy to demonstrate Northrop Talon Blue CCA from HMS Prince of Wales in 2027",
+      "The UK Royal Navy confirmed details for 2027 carrier-based flight testing of Northrop Grumman's Talon Collaborative Combat Aircraft (CCA). The jet-powered autonomous platform will evaluate carrier catapult launch and recovery operations aboard HMS Prince of Wales while conducting joint tactical exercises with F-35B fighters.",
+      "The trials will focus on integrating autonomous high-subsonic uncrewed jet aircraft into flight deck operations without interrupting standard fighter launch cycles. The Talon CCA will carry modular sensor pods and electronic warfare packages, acting as a forwa"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Royal Navy Confirms 2027 Flight Deck Launch Trials for Northrop Grumman Talon Jet CCA",
+        "he": "עדכון: הצי המלכותי הבריטי מאשר ניסויי המראה מנושאת מטוסים לכטב״ם הקרב השיתופי (CCA) מסוג Talon ב-2027."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-07-2200"
       }
      ]
     },
