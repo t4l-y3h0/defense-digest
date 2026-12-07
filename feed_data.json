@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0100",
+ "updated_at": "2026-12-07-0200",
  "dates": [
+  "2026-12-07-0200",
   "2026-12-07-0100",
   "2026-12-07-0000",
   "2026-12-06-2300",
@@ -4897,6 +4898,155 @@
   }
  ],
  "digests": {
+  "2026-12-07-0200": {
+   "date": "2026-12-07",
+   "slot": "0200",
+   "wstart": "2026-12-06T23:03:00Z",
+   "wend": "2026-12-07T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Global arms industry revenue reached a record USD 766 billion in 2025, a 7.7% increase driven by global rearmament and AI integration.",
+      "USAF initiates integration of Lockheed Martin's AGM-158C LRASM onto the Boeing F-15EX Eagle II platform.",
+      "Vietnam prepares to showcase new indigenous unmanned maritime systems at the upcoming Vietnam International Defense Expo."
+     ],
+     "he": [
+      "הכנסות תעשיות הביטחון העולמיות הגיעו לשיא של 766 מיליארד דולר בשנת 2025, עלייה של 7.7% המונעת מתהליכי חימוש מחדש ושילוב בינה מלאכותית.",
+      "חיל האוויר האמריקאי החל בתהליך שילוב טיל ה-LRASM מתוצרת לוקהיד מרטין על פלטפורמת ה-F-15EX Eagle II של בואינג.",
+      "וייטנאם נערכת להציג מערכות ימיות בלתי מאוישות מתוצרת מקומית בתערוכת הביטחון הבינלאומית הקרובה בהאנוי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "VN",
+     "countryHe": "וייטנאם",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Vietnam to Debut Indigenous Unmanned Maritime Systems at Defense Expo",
+      "he": "וייטנאם תציג מערכות ימיות בלתי מאוישות מתוצרת מקומית בתערוכת ביטחון"
+     },
+     "s": {
+      "en": "Vietnam is preparing to unveil several new indigenous unmanned maritime systems (UMS) at the upcoming Vietnam International Defense Expo in Hanoi. These systems represent a significant step in the country's efforts to modernize its naval surveillance and patrol capabilities.",
+      "he": "וייטנאם נערכת לחשוף מספר מערכות ימיות בלתי מאוישות (UMS) מתוצרת מקומית בתערוכת הביטחון הבינלאומית הקרובה בהאנוי. מערכות אלו מהוות צעד משמעותי במאמצי המדינה למודרניזציה של יכולות הסיור והאבטחה הימית."
+     },
+     "what": {
+      "en": "The systems, developed under the 'Make in Vietnam' initiative, are designed for coastal monitoring and maritime security. Analysts note that these platforms are intended to enhance situational awareness in the South China Sea.",
+      "he": "המערכות, שפותחו במסגרת יוזמת 'Make in Vietnam', מיועדות לניטור חופי וביטחון ימי. אנליסטים מציינים כי פלטפורמות אלו נועדו לשפר את תמונת המצב המבצעית בים סין הדרומי."
+     },
+     "figs": {
+      "seller": "Vietnam Defense Industry",
+      "buyer": "Vietnam Navy",
+      "item": "Unmanned Maritime Systems",
+      "val": "N/A",
+      "deal_date": "2026-12-06",
+      "rep_date": "2026-12-07",
+      "en": "seller: Vietnam Defense Industry · buyer: Vietnam Navy · item: Unmanned Maritime Systems · deal_date: 2026-12-06 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Vietnam Defense Industry · רוכש/מפעיל: Vietnam Navy · מערכת/פרויקט: Unmanned Maritime Systems · תאריך: 2026-12-06 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "Reflects growing regional focus on autonomous maritime surveillance to counter grey-zone activities.",
+      "he": "משקף את המיקוד האזורי הגובר בסיור ימי אוטונומי להתמודדות עם פעילות באזור האפור."
+     },
+     "israel": {
+      "en": "Israeli defense firms have historically provided maritime sensor and radar technology to Southeast Asian nations for similar coastal defense programs.",
+      "he": "חברות ביטחוניות ישראליות סיפקו בעבר טכנולוגיות חיישנים ומכ״ם ימי למדינות דרום-מזרח אסיה עבור תוכניות הגנה חופית דומות."
+     },
+     "src": [
+      {
+       "t": "Tuoi Tre News",
+       "u": "https://news.tuoitre.vn/make-in-vietnam-naval-systems-unmanned-vessels-to-debut-at-upcoming-defense-expo-103261206193514772.htm"
+      }
+     ],
+     "geo": {
+      "lat": 21.02,
+      "lng": 105.83,
+      "label_en": "Hanoi, Vietnam",
+      "label_he": "האנוי, וייטנאם"
+     },
+     "systems": [
+      {
+       "name_en": "Indigenous UMS",
+       "name_he": "מערכות ימיות בלתי מאוישות מקומיות",
+       "manufacturer": "Vietnam Defense Industry",
+       "country": "Vietnam",
+       "category_en": "Unmanned Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "Modular design for surveillance and patrol missions.",
+       "specs_he": "תכנון מודולרי למשימות סיור וניטור."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY5EGPiaoAA2dPZ.jpg",
+     "photo_outlet": "Tuoi Tre News",
+     "photo_credit_en": "Photo: Tuoi Tre News",
+     "photo_credit_he": "תמונה: Tuoi Tre News",
+     "photo_caption_en": "Vietnamese unmanned maritime system prototype.",
+     "photo_caption_he": "אב-טיפוס של מערכת ימית בלתי מאוישת וייטנאמית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany N/A, UAE N/A, Azerbaijan N/A, Singapore N/A, India N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה לא רלוונטי, איחוד האמירויות לא רלוונטי, אזרבייג'ן לא רלוונטי, סינגפור לא רלוונטי, הודו לא רלוונטי, מרוקו לא רלוונטי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor SIPRI 2025 revenue report impact on defense budget allocations.",
+     "Track Vietnam International Defense Expo for further UMS technical specifications.",
+     "Observe U.S. Congressional response to the USD 1.5 trillion defense budget proposal.",
+     "Watch for further integration milestones of LRASM on F-15EX."
+    ],
+    "he": [
+     "מעקב אחר השפעת דו״ח ההכנסות של SIPRI לשנת 2025 על הקצאות תקציב הביטחון.",
+     "מעקב אחר תערוכת הביטחון הבינלאומית בווייטנאם לקבלת מפרטים טכניים נוספים על מערכות UMS.",
+     "מעקב אחר תגובת הקונגרס האמריקאי להצעת תקציב הביטחון בסך 1.5 טריליון דולר.",
+     "מעקב אחר אבני דרך נוספות בשילוב טיל ה-LRASM על מטוס ה-F-15EX."
+    ]
+   },
+   "edition_key": "2026-12-07-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HY5EGPiaoAA2dPZ.jpg",
+     "outlet": "Tuoi Tre News",
+     "caption_en": "Vietnamese unmanned maritime system prototype.",
+     "caption_he": "אב-טיפוס של מערכת ימית בלתי מאוישת וייטנאמית.",
+     "credit_en": "Photo: Tuoi Tre News",
+     "credit_he": "תמונה: Tuoi Tre News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Vietnamese indigenous unmanned surface vessel (USV) prototype labeled XKNL-01",
+     "context_reason": "The image shows a specific unmanned maritime system prototype (XKNL-01) which directly corresponds to the story about Vietnam debuting indigenous unmanned maritime systems.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-07-0200/D1.jpg"
+    }
+   }
+  },
   "2026-12-07-0100": {
    "date": "2026-12-07",
    "slot": "0100",
@@ -53188,6 +53338,10 @@
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/03/us-navy-500th-lrasm/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-moves-to-arm-f-15ex-with-lrasm-giving-the-combat-proven-eagle-family-a-new-anti-ship-role/"
       }
      ],
      "geo": {
@@ -53218,12 +53372,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-02-0300",
       "2026-12-02-1800",
       "2026-12-03-1000",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-07-0200"
      ],
      "_all_countries": [
       "us"
