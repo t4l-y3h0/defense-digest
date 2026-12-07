@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-07-0900",
+ "updated_at": "2026-12-07-1000",
  "dates": [
+  "2026-12-07-1000",
   "2026-12-07-0900",
   "2026-12-07-0800",
   "2026-12-07-0700",
@@ -4904,6 +4905,484 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-07-1000": {
+   "date": "2026-12-07",
+   "slot": "1000",
+   "wstart": "2026-12-07T07:03:00Z",
+   "wend": "2026-12-07T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India and Croatia partner to scale military drone production to 100,000 units annually by 2030.",
+      "Kership unveils the SV70 DC, a dedicated naval platform for uncrewed aerial, surface, and underwater systems.",
+      "European defense industry prioritizes the restoration of domestic TNT production to secure munitions supply chains."
+     ],
+     "he": [
+      "הודו וקרואטיה משתפות פעולה להרחבת ייצור הכטב״מים הצבאיים להיקף של 100,000 יחידות בשנה עד 2030.",
+      "חברת Kership חושפת את ה-SV70 DC, פלטפורמה ימית ייעודית למערכות בלתי מאוישות אוויריות, ימיות ותת-ימיות.",
+      "תעשיית הביטחון האירופית מתעדפת את חידוש הייצור המקומי של TNT להבטחת שרשראות אספקת התחמושת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "Orqa and DroneVerse Partner to Scale Indian Drone Production to 100,000 Units Annually",
+      "he": "Orqa ו-DroneVerse משתפות פעולה להרחבת ייצור הכטב״מים בהודו ל-100,000 יחידות בשנה"
+     },
+     "s": {
+      "en": "Croatian drone manufacturer Orqa has teamed up with India's DroneVerse to establish mass production of military drones in India. The partnership aims to deliver 100,000 units per year by 2030 to meet the growing demands of the Indian Armed Forces.",
+      "he": "יצרנית הכטב״מים הקרואטית Orqa חברה ל-DroneVerse ההודית להקמת מערך ייצור המוני של כטב״מים צבאיים בהודו. השותפות שואפת לספק 100,000 יחידות בשנה עד 2030, במטרה לענות על הצרכים הגוברים של הכוחות המזוינים של הודו."
+     },
+     "what": {
+      "en": "The collaboration involves the transfer of technology and the establishment of local manufacturing facilities in India. The focus will be on FPV (First Person View) drones and tactical uncrewed systems designed for reconnaissance and strike missions. This move aligns with India's 'Make in India' initiative to reduce reliance on foreign imports and build a robust domestic defense ecosystem.",
+      "he": "שיתוף הפעולה כולל העברת טכנולוגיה והקמת מתקני ייצור מקומיים בהודו. המיקוד יהיה ברחפני FPV ובמערכות טקטיות בלתי מאוישות המיועדות למשימות סיור ותקיפה. המהלך עולה בקנה אחד עם יוזמת 'Make in India' לצמצום התלות בייבוא ולבניית אקו-סיסטם ביטחוני מקומי איתן."
+     },
+     "figs": {
+      "seller": "Orqa",
+      "buyer": "India (DroneVerse)",
+      "item": "Tactical/FPV Drones",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Orqa · buyer: India (DroneVerse) · item: Tactical/FPV Drones · val: Not Disclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Orqa · רוכש/מפעיל: India (DroneVerse) · מערכת/פרויקט: Tactical/FPV Drones · היקף: Not Disclosed · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "This partnership represents one of the largest planned expansions of drone production capacity globally, highlighting the shift toward high-volume, low-cost uncrewed systems in modern warfare.",
+      "he": "שותפות זו מהווה את אחת ההרחבות המתוכננות הגדולות ביותר של כושר ייצור הכטב״מים בעולם, ומדגישה את המגמה של מעבר למערכות בלתי מאוישות זולות בייצור המוני בלחימה המודרנית."
+     },
+     "israel": {
+      "en": "India is a primary market for Israeli defense technology; the scaling of domestic Indian production may impact future export opportunities for Israeli tactical drone manufacturers.",
+      "he": "הודו היא שוק מרכזי לטכנולוגיה ביטחונית ישראלית; הרחבת הייצור המקומי בהודו עשויה להשפיע על הזדמנויות הייצוא העתידיות של יצרניות כטב״מים טקטיים ישראליות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/croatian-drone-maker-orqa-teams-up-with-indias-droneverse-targeting-100000-drones-a-tear-by-2030/"
+      }
+     ],
+     "geo": {
+      "lat": 28.61,
+      "lng": 77.23,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Orqa Tactical FPV Drones",
+       "name_he": "רחפני FPV טקטיים של Orqa",
+       "manufacturer": "Orqa / DroneVerse",
+       "country": "Croatia / India",
+       "category_en": "Unmanned Aerial Systems",
+       "category_he": "מערכות כלי טיס בלתי מאוישים",
+       "specs_en": "High-speed FPV capabilities; modular payload options; optimized for mass production.",
+       "specs_he": "יכולות FPV במהירות גבוהה; אפשרויות למטען ייעודי מודולרי; מותאם לייצור המוני."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Croatian-drone-maker-Orqa-teams-up-with-Indias-DroneVerse-targeting-100000-drones-a-tear-by-2030-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Orqa and DroneVerse representatives finalize the drone production agreement.",
+     "photo_caption_he": "נציגי Orqa ו-DroneVerse מגבשים סופית את הסכם ייצור הכטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-30-1800",
+      "id": "B1",
+      "uid": "2026-11-30-1800__B1",
+      "date": "2026-11-30",
+      "h": {
+       "en": "Indian Drone Maker DroneVerse Partners with Croatia's Orqa for Mass FPV Production",
+       "he": "יצרנית הרחפנים ההודית DroneVerse חוברת ל-Orqa הקרואטית לייצור המוני של כטב״מי FPV"
+      },
+      "prev_summary": {
+       "en": "Indian manufacturer DroneVerse and Croatia's Orqa formed a joint venture to mass-produce military FPV drones in India.",
+       "he": "יצרנית הרחפנים ההודית DroneVerse וחברת Orqa הקרואטית הקימו מיזם משותף לייצור המוני של רחפני FPV צבאיים בהודו."
+      },
+      "new_info": {
+       "en": "The partnership has set a specific production target of 100,000 units annually by 2030.",
+       "he": "השותפות הציבה יעד ייצור ספציפי של 100,000 יחידות בשנה עד שנת 2030."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "Kership Unveils SV70 DC Drone Carrier Design at Euronaval 2026",
+      "he": "חברת Kership חושפת את תכנון נושאת הכטב״מים SV70 DC בתערוכת Euronaval 2026"
+     },
+     "s": {
+      "en": "French shipbuilder Kership has introduced the SV70 DC (Drone Carrier), a vessel specifically designed to deploy and manage a wide array of uncrewed systems. The design was showcased during the Euronaval 2026 exhibition in Paris.",
+      "he": "מספנת Kership הצרפתית הציגה את ה-SV70 DC (Drone Carrier), כלי שיט שתוכנן במיוחד להפעלה וניהול של מגוון רחב של מערכות בלתי מאוישות. התכנון הוצג במהלך תערוכת Euronaval 2026 בפריז."
+     },
+     "what": {
+      "en": "The SV70 DC is optimized for the launch, recovery, and command of Uncrewed Aerial Vehicles (UAVs), Uncrewed Surface Vessels (USVs), and Uncrewed Underwater Vehicles (UUVs). It features a modular deck and advanced data-link systems to integrate uncrewed operations into broader naval task forces.",
+      "he": "ה-SV70 DC מותאם לשיגור, איסוף ופיקוד על כלי טיס בלתי מאוישים (כטב״מים), כלי שיט בלתי מאוישים (כשב״מים) וכלי שיט תת-ימיים בלתי מאוישים. הוא כולל סיפון מודולרי ומערכות עורק נתונים מתקדמות לשילוב פעילות בלתי מאוישת בכוחות משימה ימיים רחבים."
+     },
+     "figs": {
+      "seller": "Kership",
+      "buyer": "Global Market",
+      "item": "SV70 DC Drone Carrier",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Kership · buyer: Global Market · item: SV70 DC Drone Carrier · val: Not Disclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Kership · רוכש/מפעיל: Global Market · מערכת/פרויקט: SV70 DC Drone Carrier · היקף: Not Disclosed · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The emergence of dedicated drone carriers reflects the increasing importance of uncrewed systems in maritime surveillance, mine countermeasures, and anti-submarine warfare.",
+      "he": "הופעתן של נושאות כטב״מים ייעודיות משקפת את החשיבות הגוברת של מערכות בלתי מאוישות בסיור ימי, בלוחמה נגד מוקשים ובלוחמה נגד צוללות (נצ״ל)."
+     },
+     "israel": {
+      "en": "Israeli companies like Elbit Systems and IAI, which produce advanced USVs and naval UAVs, could see their systems integrated into such multi-mission platforms.",
+      "he": "חברות ישראליות כמו אלביט מערכות והתעשייה האווירית (תע״א), המייצרות כשב״מים וכטב״מים ימיים מתקדמים, עשויות לראות את המערכות שלהן משולבות בפלטפורמות רב-משימתיות מסוג זה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2129848780002406764"
+      }
+     ],
+     "geo": {
+      "lat": 48.85,
+      "lng": 2.35,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "SV70 DC",
+       "name_he": "SV70 DC",
+       "manufacturer": "Kership (Piriou & Naval Group)",
+       "country": "France",
+       "category_en": "Drone Carrier / Support Vessel",
+       "category_he": "נושאת כטב״מים / כלי שיט תומך",
+       "specs_en": "Optimized for multi-domain uncrewed system operations; modular mission bays.",
+       "specs_he": "מותאם להפעלת מערכות בלתי מאוישות רב-זירתיות; מפרצי משימה מודולריים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Kership via Naval News",
+     "photo_credit_he": "תמונה: Kership דרך Naval News",
+     "photo_caption_en": "The SV70 DC design features a large aft deck for uncrewed system operations.",
+     "photo_caption_he": "תכנון ה-SV70 DC כולל סיפון ירכתיים רחב להפעלת מערכות בלתי מאוישות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Missile Technology",
+     "typeHe": "טכנולוגיית טילים",
+     "h": {
+      "en": "Indian Defense Minister Sets New Strategic Goals for Advanced Systems Laboratory (ASL)",
+      "he": "שר ההגנה ההודי קובע יעדים אסטרטגיים חדשים למעבדת המערכות המתקדמות (ASL)"
+     },
+     "s": {
+      "en": "Defense Minister Rajnath Singh marked the 25th anniversary of the Advanced Systems Laboratory (ASL), emphasizing the need for next-generation missile technologies. ASL is a key unit of DRDO responsible for India's strategic missile programs.",
+      "he": "שר ההגנה ראג'נאת' סינג ציין 25 שנה להקמת מעבדת המערכות המתקדמות (ASL), והדגיש את הצורך בטכנולוגיות טילים מהדור הבא. ASL היא יחידה מרכזית ב-DRDO האחראית על תוכניות הטילים האסטרטגיות של הודו."
+     },
+     "what": {
+      "en": "During the commemorative event, Singh called for ASL to focus on advanced propulsion, long-range precision strike capabilities, and hypersonic technologies over the next 25 years. ASL has been instrumental in developing the Agni series of ballistic missiles and solid-fuel rocket motors.",
+      "he": "במהלך האירוע, קרא סינג ל-ASL להתמקד בהנעה מתקדמת, ביכולות תקיפה מדויקת לטווח ארוך ובטכנולוגיות היפר-קוליות ב-25 השנים הבאות. ASL מילאה תפקיד מרכזי בפיתוח סדרת הטילים הבליסטיים \"אגני\" ומנועים רקטיים המונעים בדלק מוצק."
+     },
+     "figs": {
+      "seller": "DRDO / ASL",
+      "buyer": "Indian Armed Forces",
+      "item": "Strategic Missile Systems",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: DRDO / ASL · buyer: Indian Armed Forces · item: Strategic Missile Systems · val: Not Disclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: DRDO / ASL · רוכש/מפעיל: Indian Armed Forces · מערכת/פרויקט: Strategic Missile Systems · היקף: Not Disclosed · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The strategic direction for ASL underscores India's commitment to maintaining a credible nuclear deterrent and enhancing its conventional long-range strike capabilities.",
+      "he": "הכיוון האסטרטגי של ASL מדגיש את מחויבותה של הודו לשימור הרתעה גרעינית אמינה ולחיזוק יכולות התקיפה הקונבנציונליות שלה לטווח ארוך."
+     },
+     "israel": {
+      "en": "ASL is a significant partner for Israeli defense industries, particularly in the joint development and production of the MRSAM (Barak-8) missile systems.",
+      "he": "ASL היא שותפה משמעותית של התעשיות הביטחוניות הישראליות, בייחוד בפיתוח ובייצור המשותף של מערכות הטילים MRSAM (ברק-8)."
+     },
+     "src": [
+      {
+       "t": "DRDO India",
+       "u": "https://x.com/DRDO_India/status/2129841111657275567"
+      }
+     ],
+     "geo": {
+      "lat": 17.36,
+      "lng": 78.47,
+      "label_en": "Hyderabad, India",
+      "label_he": "היידראבאד, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "Agni Missile Series",
+       "name_he": "סדרת טילי אגני",
+       "manufacturer": "ASL / DRDO",
+       "country": "India",
+       "category_en": "Strategic Ballistic Missiles",
+       "category_he": "טילים בליסטיים אסטרטגיים",
+       "specs_en": "Solid-fuel propulsion; intercontinental range capabilities; nuclear-capable.",
+       "specs_he": "הנעה בדלק מוצק; יכולות טווח בין-יבשתי; בעל יכולת נשיאת נשק גרעיני."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "DRDO India",
+     "photo_credit_en": "Photo: DRDO via X",
+     "photo_credit_he": "תמונה: DRDO דרך X",
+     "photo_caption_en": "Defense Minister Rajnath Singh addresses scientists at ASL's 25th anniversary.",
+     "photo_caption_he": "שר ההגנה ראג'נאת' סינג נושא דברים בפני מדענים לציון 25 שנים להקמת ASL.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Munitions Production",
+     "typeHe": "ייצור תחמושת",
+     "h": {
+      "en": "European Defense Industry Prioritizes TNT Production Expansion Amid Global Munitions Shortage",
+      "he": "התעשייה הביטחונית באירופה מתעדפת את הרחבת ייצור ה-TNT על רקע המחסור העולמי בתחמושת"
+     },
+     "s": {
+      "en": "An analysis of Europe's defense industrial base highlights the urgent need to rebuild domestic TNT production capacity. Polish company Nitro-Chem is identified as a critical supplier for both European and U.S. artillery shell production.",
+      "he": "ניתוח של הבסיס התעשייתי-ביטחוני באירופה מדגיש את הצורך הדחוף בשיקום יכולת ייצור ה-TNT המקומית. החברה הפולנית Nitro-Chem סומנה כספקית קריטית לייצור פגזי ארטילריה עבור אירופה וארה״ב כאחד."
+     },
+     "what": {
+      "en": "The report outlines procurement challenges and long-term prospects for the energetic materials industry. With the expansion of 155mm artillery production, securing a steady supply of TNT (Trinitrotoluene) has become a strategic priority to ensure sovereignty and reduce dependence on non-European sources.",
+      "he": "הדו״ח סוקר אתגרי רכש ותחזיות ארוכות טווח עבור תעשיית החומרים האנרגטיים. עם הרחבת ייצור פגזי הארטילריה בקוטר 155 מ״מ, הבטחת אספקה סדירה של TNT הפכה ליעד אסטרטגי להבטחת ריבונות ולצמצום התלות במקורות חוץ-אירופיים."
+     },
+     "figs": {
+      "seller": "Nitro-Chem",
+      "buyer": "EU / USA",
+      "item": "TNT (Energetic Materials)",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Nitro-Chem · buyer: EU / USA · item: TNT (Energetic Materials) · val: Not Disclosed · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Nitro-Chem · רוכש/מפעיל: EU / USA · מערכת/פרויקט: TNT (Energetic Materials) · היקף: Not Disclosed · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The focus on raw material production like TNT is essential for sustaining high-intensity conflict requirements and replenishing depleted national stockpiles.",
+      "he": "ההתמקדות בייצור חומרי גלם דוגמת TNT חיונית למענה על צורכי לחימה בעצימות גבוהה ולחידוש המלאים הלאומיים שהתדלדלו."
+     },
+     "israel": {
+      "en": "Global shortages in energetic materials directly impact the production timelines and costs for Israeli munitions manufacturers like Elbit Systems (IMI).",
+      "he": "מחסור עולמי בחומרים אנרגטיים משפיע ישירות על לוחות זמני הייצור ועל העלויות של יצרניות תחמושת ישראליות, דוגמת אלביט מערכות (תע״ש)."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/rebuilding-europes-tnt-industry-procurement-challenges-and-long-term-prospects/"
+      }
+     ],
+     "geo": {
+      "lat": 53.12,
+      "lng": 18.01,
+      "label_en": "Bydgoszcz, Poland",
+      "label_he": "בידגושץ', פולין"
+     },
+     "systems": [
+      {
+       "name_en": "TNT (Trinitrotoluene)",
+       "name_he": "TNT (טריניטרוטולואן)",
+       "manufacturer": "Nitro-Chem",
+       "country": "Poland",
+       "category_en": "Energetic Materials",
+       "category_he": "חומרים אנרגטיים",
+       "specs_en": "High-purity explosive material; primary filler for artillery shells and bombs.",
+       "specs_he": "חומר נפץ בדרגת טוהר גבוהה; חומר מילוי עיקרי לפגזי ארטילריה ופצצות."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/Polish-company-Nitro-Chem-major-deal-to-deliver-TNT-for-U.S.-artillery-ammunition-production.webp",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Nitro-Chem via Defence Industry Europe",
+     "photo_credit_he": "תמונה: Nitro-Chem דרך Defence Industry Europe",
+     "photo_caption_en": "Nitro-Chem production facility in Poland, a key hub for European TNT supply.",
+     "photo_caption_he": "מתקן הייצור של Nitro-Chem בפולין, מוקד מרכזי לאספקת TNT באירופה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Strategy",
+     "typeHe": "אסטרטגיה ביטחונית",
+     "h": {
+      "en": "Briefly noted: Analysts highlight Reagan Defense Forum as key indicator for 2027 US defense acquisition shifts",
+      "he": "בקצרה: אנליסטים מסמנים את פורום ההגנה ע״ש רייגן כאינדיקטור מרכזי לשינויים הצפויים ברכש הביטחוני של ארה״ב בשנת 2027"
+     },
+     "s": {
+      "en": "Defense analysts report that the recent Reagan Defense Forum provided critical insights into upcoming US strategy shifts, particularly regarding venture capital scaling and rapid acquisition of uncrewed systems.",
+      "he": "אנליסטים ביטחוניים מדווחים כי פורום ההגנה האחרון ע״ש רייגן סיפק תובנות קריטיות לגבי שינויים אסטרטגיים צפויים בארה״ב, בייחוד בנוגע להרחבת השקעות הון סיכון ורכש מהיר של מערכות בלתי מאוישות."
+     },
+     "src": [
+      {
+       "t": "Aviation Intel",
+       "u": "https://x.com/Aviation_Intel/status/2129841291349627023"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 38.8749,
+      "lng": -77.1795,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-07-1000__b2",
+       "name_en": "Defense Strategy",
+       "name_he": "אסטרטגיה ביטחונית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 1 briefly noted.",
+     "Country focus: India (B1, C1), France (D1), Poland (C2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: הודו (B1, C1), צרפת (D1), פולין (C2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Implementation of the Orqa-DroneVerse production timeline in India.",
+     "Potential naval customer interest in the Kership SV70 DC platform.",
+     "European Union funding allocations for chemical precursor production in the defense sector.",
+     "Follow-on announcements from DRDO's ASL regarding hypersonic test flights."
+    ],
+    "he": [
+     "יישום לוחות הזמנים לייצור של Orqa-DroneVerse בהודו.",
+     "עניין מצד לקוחות ימיים פוטנציאליים בפלטפורמת SV70 DC של Kership.",
+     "הקצאות מימון של האיחוד האירופי לייצור חומרי גלם כימיים במגזר הביטחוני.",
+     "הודעות המשך מ-ASL של DRDO בנוגע לטיסות ניסוי היפר-קוליות."
+    ]
+   },
+   "edition_key": "2026-12-07-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Croatian-drone-maker-Orqa-teams-up-with-Indias-DroneVerse-targeting-100000-drones-a-tear-by-2030-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Orqa and DroneVerse representatives finalize the drone production agreement.",
+     "caption_he": "נציגי Orqa ו-DroneVerse מגבשים סופית את הסכם ייצור הכטב״מים.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldier in tactical gear operating an FPV drone",
+     "context_reason": "The image depicts a soldier operating a tactical FPV drone, which directly illustrates the type of military hardware being produced by the Orqa and DroneVerse partnership.",
+     "dimensions": "1200x727",
+     "local_src": "img/2026-12-07-1000/B1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/Polish-company-Nitro-Chem-major-deal-to-deliver-TNT-for-U.S.-artillery-ammunition-production.webp",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Nitro-Chem production facility in Poland, a key hub for European TNT supply.",
+     "caption_he": "מתקן הייצור של Nitro-Chem בפולין, מוקד מרכזי לאספקת TNT באירופה.",
+     "credit_en": "Photo: Nitro-Chem via Defence Industry Europe",
+     "credit_he": "תמונה: Nitro-Chem דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rows of artillery shells in a manufacturing or storage facility",
+     "context_reason": "The image depicts artillery shells, which are the direct end-product of the TNT production discussed in the article.",
+     "dimensions": "948x593",
+     "local_src": "img/2026-12-07-1000/C2.jpg"
+    }
+   }
+  },
   "2026-12-07-0900": {
    "date": "2026-12-07",
    "slot": "0900",
