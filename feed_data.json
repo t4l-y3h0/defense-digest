@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1900",
+ "updated_at": "2026-12-08-2000",
  "dates": [
+  "2026-12-08-2000",
   "2026-12-08-1900",
   "2026-12-08-1800",
   "2026-12-08",
@@ -4940,6 +4941,519 @@
   }
  ],
  "digests": {
+  "2026-12-08-2000": {
+   "date": "2026-12-08",
+   "slot": "2000",
+   "wstart": "2026-12-08T17:07:00Z",
+   "wend": "2026-12-08T18:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems demonstrates advanced integration of its Iron Fist active protection system with the longer-range Iron Hawk drone interceptor in southern Israel.",
+      "Sweden deploys Patriot air and missile defense systems to Rzeszow, Poland, taking over protection of the vital NATO logistics and Ukraine aid hub.",
+      "BAE Systems secures a second U.S. Air Force order for its dual-mode APKWS guided rocket to counter mass drone threats using laser and infrared guidance."
+     ],
+     "he": [
+      "חברת אלביט מערכות מדגימה שילוב מתקדם של מערכת ההגנה האקטיבית איירון פיסט עם מיירט הכטב״מים ארוך-הטווח איירון הוק בדרום הארץ.",
+      "שוודיה מציבה מערכות הגנה אווירית וטילים מסוג פטריוט בעיר ז׳שוב בפולין, ולוקחת לידיה את הגנת מרכז הלוגיסטיקה והסיוע החיוני של נאט״ו לאוקראינה.",
+      "חברת BAE Systems זוכה בהזמנה שנייה מחיל האוויר האמריקאי עבור רקטת APKWS מונחית בעלת מצב כפול להתמודדות מול איומי כטב״מים המוניים באמצעות הנחיית לייזר ואינפרא-אדום."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Sweden Deploys Patriot Air Defense System to Poland to Protect NATO Ukraine Aid Hub",
+      "he": "שוודיה מציבה את מערכת ההגנה האווירית פטריוט בפולין להגנת מרכז הסיוע של נאט״ו לאוקראינה"
+     },
+     "s": {
+      "en": "Swedish military personnel operating Patriot air and missile defense systems have formally taken over the protection of the critical NATO logistics and aid hub in Rzeszow, Poland. The deployment reinforces the eastern flank's air shield for equipment transfers to Ukraine.",
+      "he": "אנשי צבא שוודים המפעילים מערכות הגנה אווירית וטילים מסוג פטריוט קיבלו לידיהם באופן רשמי את הגנת מרכז הלוגיסטיקה והסיוע הקריטי של נאט״ו בעיר ז׳שוב בפולין. הפריסה מחזקת את מעטפת ההגנה האווירית של האגף המזרחי עבור העברות ציוד לאוקראינה."
+     },
+     "what": {
+      "en": "Swedish armed forces have deployed units equipped with the Patriot air defense system to Rzeszow-Jasionka Airport in southeastern Poland. The detachment assumed air shield responsibilities from allied units, securing the primary international transit node through which military and humanitarian aid flows into Ukraine.",
+      "he": "הכוחות המזוינים של שוודיה פרסו יחידות המצוידות במערכת ההגנה האווירית פטריוט לנמל התעופה ז׳שוב-יאסיאונקה בדרום-מזרח פולין. היחידה לקחה על עצמה את אחריות המגן האווירי מיחידות בעלות הברית, במטרה לאבטח את צומת המעבר הבינלאומי המרכזי שדרכו זורם סיוע צבאי והומניטרי לאוקראינה."
+     },
+     "figs": {
+      "seller": "Raytheon / Sweden MoD",
+      "buyer": "NATO / Poland / Ukraine Aid",
+      "item": "Patriot Air Defense Battery Deployment",
+      "val": "Confidential",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Raytheon / Sweden MoD · buyer: NATO / Poland / Ukraine Aid · item: Patriot Air Defense Battery Deployment · val: Confidential · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: רייתאון / משרד הביטחון השוודי · קונה: נאט״ו / פולין / סיוע לאוקראינה · פריט: פריסת סוללת הגנה אווירית פטריוט · ערך: סודי · תאריך_עסקה: 08-12-2026 · תאריך_דיווח: 08-12-2026"
+     },
+     "why": {
+      "en": "Securing the Rzeszow hub is vital for maintaining uninterrupted Western military resupply to Ukraine while deterring potential Russian aerial provocations along the border.",
+      "he": "אבטחת מרכז ז׳שוב חיונית לשמירה על רציפות האספקה הצבאית המערבית לאוקראינה תוך הרתעת פרובוקציות אוויריות רוסיות פוטנציאליות לאורך הגבול."
+     },
+     "israel": {
+      "en": "Advanced air defense architectures and radar tracking methodologies share tactical similarities with Israel's multi-tier air defense doctrine.",
+      "he": "ארכיטקטורות הגנה אווירית מתקדמות ומתודולוגיות מעקב מכ״ם חולקות דמיון טקטי עם דוקטרינת ההגנה האווירית רב-שכבתית של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/sweden-deploys-patriot-air-and-missile-defense-system-to-poland-shielding-natos-ukraine-aid-hub/"
+      }
+     ],
+     "geo": {
+      "lat": 50.113,
+      "lng": 22.018,
+      "label_en": "Rzeszow, Poland",
+      "label_he": "ז׳שוב, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot",
+       "name_he": "פטריוט MIM-104",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילים קרקע-אוויר",
+       "specs_en": "Long-range air defense system capable of intercepting tactical ballistic missiles, cruise missiles, and aircraft.",
+       "specs_he": "מערכת הגנה אווירית ארוכת-טווח המסוגלת ליירט טילים בליסטיים טקטיים, טילי שיוט וכלי טיס."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Sweden-deploys-Patriot-air-and-missile-defense-system-to-Poland-shielding-NATOs-Ukraine-aid-hub-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe via Swedish Armed Forces",
+     "photo_credit_he": "תמונה: דיפנס אינדסטרי אירופ דרך הכוחות המזוינים של שוודיה",
+     "photo_caption_en": "Swedish Patriot air defense system deployed in Poland.",
+     "photo_caption_he": "מערכת ההגנה האווירית פטריוט השוודית פרוסה בפולין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C-UAS & Guided Rockets",
+     "typeHe": "הגנה נגד רחפנים ורקטות מונחות",
+     "h": {
+      "en": "BAE Systems Secures Second U.S. Air Force Order for Dual-Mode APKWS Guided Rocket",
+      "he": "BAE Systems זוכה בהזמנה שנייה מחיל האוויר האמריקאי עבור רקטת APKWS מונחית בעלת מצב כפול"
+     },
+     "s": {
+      "en": "BAE Systems has been awarded a second production order by the U.S. Air Force for its upgraded APKWS guided rocket featuring dual-mode laser and infrared guidance. The weapon is optimized for low-cost, high-volume counter-drone engagements.",
+      "he": "חברת BAE Systems זכתה בהזמנת ייצור שנייה מחיל האוויר האמריקאי עבור רקטת APKWS המעודכנת הכוללת הנחיית לייזר ואינפרא-אדום כפולה. הנשק מותאם למשימות יירוט כטב״מים בעלות נמוכה ובנפח גבוה."
+     },
+     "what": {
+      "en": "The U.S. Air Force exercised contract options for the dual-mode APKWS laser- and infrared-guided rocket system developed by BAE Systems. The weapon incorporates seeker enhancements enabling reliable tracking and destruction of small uncrewed aerial systems without expending expensive missile assets.",
+      "he": "חיל האוויר האמריקאי מימש אופציות חוזיות עבור מערכת הרקטות המונחות בלייזר ובאינפרא-אדום מסוג APKWS שפותחה על ידי BAE Systems. הנשק כולל שדרוגי ראש ראייה המאפשרים מעקב והשמדה אמינים של מערכות טיס בלתי מאוישות קטנות מבלי להוציא אמצעי לחימה יקרים."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "U.S. Air Force",
+      "item": "Dual-Mode APKWS Rocket Order",
+      "val": "Confidential",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: BAE Systems · buyer: U.S. Air Force · item: Dual-Mode APKWS Rocket Order · val: Confidential · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: U.S. Air Force · מערכת/פרויקט: Dual-Mode APKWS Rocket Order · היקף: Confidential · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Provides an economically sustainable kinetic effect against massed drone attacks, relieving pressure on high-end air defense inventories.",
+      "he": "מספק אפקט קינטי בר-קיימא מבחינה כלכלית נגד התקפות כטב״מים המוניות, ומקל על השחיקה במלאי ההגנה האווירית היוקרתי."
+     },
+     "israel": {
+      "en": "Cost-per-intercept economics are a critical focus for Israel's multi-layered air defense architecture when confronting mass drone salvos.",
+      "he": "כלכלת עלות-ליירוט מהווה מוקד מרכזי עבור ארכיטקטורת ההגנה האווירית הרב-שכבתית של ישראל בהתמודדות מול מטחי כטב״מים המוניים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/bae-systems-new-dual-mode-apkws-rocket-targets-drone-threats-with-laser-and-infrared-guidance/"
+      }
+     ],
+     "geo": {
+      "lat": 38.895,
+      "lng": -77.036,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "APKWS Dual-Mode",
+       "name_he": "APKWS מצב כפול",
+       "manufacturer": "BAE Systems",
+       "country": "USA",
+       "category_en": "Precision-Guided Rocket",
+       "category_he": "רקטת הנחיה מדויקת",
+       "specs_en": "70mm rocket equipped with semi-active laser and infrared guidance for counter-UAS.",
+       "specs_he": "רקטת 70 מ״מ המצוידת בהנחיית לייזר חצי-אקטיבית ואינפרא-אדום להגנה נגד כטב״מים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/BAE-Systems-new-dual-mode-APKWS-rocket-targets-drone-threats-with-laser-and-infrared-guidance.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: BAE Systems",
+     "photo_credit_he": "תמונה: BAE Systems",
+     "photo_caption_en": "Dual-mode APKWS rocket in flight testing configuration.",
+     "photo_caption_he": "רקטת APKWS במצב כפול בתצורת ניסוי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Helicopter & Naval Aviation",
+     "typeHe": "מסוק ותעופה ימית",
+     "h": {
+      "en": "China Unveils Shipborne Anti-Submarine Helicopter at Zhuhai Airshow",
+      "he": "סין חושפת מסוק נגד צוללות ימי בתערוכת האוויר בזהובאי"
+     },
+     "s": {
+      "en": "China has unveiled a long-awaited shipborne anti-submarine helicopter at the Zhuhai Airshow, bolstering airborne submarine protection for its growing aircraft carrier strike groups.",
+      "he": "סין חשפה מסוק נגד צוללות ימי לו ציפתה רבות במסגרת תערוכת האוויר בזהובאי, ובכך חיזקה את הגנת הצוללות האווירית עבור קבוצות התקיפה של נושאות המטוסים הצומחות שלה."
+     },
+     "what": {
+      "en": "During the Airshow China exhibition in Zhuhai, Chinese defense authorities debuted a specialized shipborne anti-submarine warfare helicopter. Analysts note the platform is designed to close a critical airborne ASW capability gap, providing People's Liberation Army Navy aircraft carriers with screening protection comparable to U.S. carrier air wings.",
+      "he": "במהלך תערוכת האוויר בזהובאי, חשפו רשויות ההגנה הסיניות מסוק ייעודי ללוחמה נגד צוללות ימית. אנליסטים מציינים כי הפלטפורמה מתוכננת לסגור פער יכולות ASW אווירי קריטי, ולספק לנושאות המטוסים של צי חיל הים של צבא השחרור העממי הגנה היקפית הדומה לזו של כנפי נושאות המטוסים האמריקאיות."
+     },
+     "figs": {
+      "seller": "AVIC / PLA Navy",
+      "buyer": "PLA Navy Carrier Strike Groups",
+      "item": "Shipborne ASW Helicopter",
+      "val": "Confidential",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: AVIC / PLA Navy · buyer: PLA Navy Carrier Strike Groups · item: Shipborne ASW Helicopter · val: Confidential · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: AVIC / צי צבא השחרור העממי · קונה: קבוצות נושאות מטוסים של צי צבא השחרור העממי · פריט: מסוק ASW נישא על ספינה · ערך: סודי · תאריך_עסקה: 8 בדצמבר 2026 · תאריך_דיווח: 8 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Significantly enhances the blue-water anti-submarine defense capabilities of Chinese aircraft carrier task forces operating in the Indo-Pacific.",
+      "he": "משפר משמעותית את יכולות ההגנה נגד צוללות במים עמוקים של כוחות המשימה של נושאות המטוסים הסיניות הפועלות באזור אינדו-פסיפיק."
+     },
+     "israel": {
+      "en": "Naval aviation screening and ASW integration remain vital considerations for maritime choke-point defense in regional theaters.",
+      "he": "סינון תעופה ימית ושילוב ASW נותרו שיקולים חיוניים להגנת נתיבי מים אסטרטגיים בזירות אזוריות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/"
+      }
+     ],
+     "geo": {
+      "lat": 22.27,
+      "lng": 113.576,
+      "label_en": "Zhuhai, Guangdong, China",
+      "label_he": "זהובאי, גואנגדונג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "PLA Navy Carrier ASW Helicopter",
+       "name_he": "מסוק ASW לנושאות מטוסים סיניות",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Anti-Submarine Warfare Helicopter",
+       "category_he": "מסוק לוחמה נגד צוללות",
+       "specs_en": "Carrier-based rotary-wing aircraft equipped with dipping sonar and anti-submarine torpedoes.",
+       "specs_he": "כלי טיס רב-להבי מבוסס נושאת מטוסים המצויד בסונאר טבילה וטורפדו נגד צוללות."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-08T074329Z_2_LYNXMPEMB70BF_RTROPTP_4_CHINA-AIRSHOW.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Reuters / China Airshow",
+     "photo_credit_he": "תמונה: רויטרס / תערוכת האוויר סין",
+     "photo_caption_en": "New shipborne anti-submarine helicopter on display at Zhuhai Airshow.",
+     "photo_caption_he": "מסוק נגד צוללות ימי חדש מוצג בתערוכת האוויר בזהובאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Missile Strikes & Highway Security",
+     "typeHe": "תקיפות טילים ואבטחת צירי תחבורה",
+     "h": {
+      "en": "Russian Drone and Missile Strikes Hit Kyiv-Chop Highway in Zhytomyr Region, Four Injured",
+      "he": "תקיפות כטב״מים וטילים רוסיות פוגעות בכביש קייב-צ׳ופ במחוז ז׳יטומיר, ארבעה פצועים"
+     },
+     "s": {
+      "en": "Russian forces launched repeated drone strikes targeting the strategic Kyiv-Chop highway in Ukraine's Zhytomyr region throughout the day, resulting in four injuries and vehicle damage.",
+      "he": "כוחות רוסיים שיגרו תקיפות כטב״מים חוזרות ונשנות לעבר כביש קייב-צ׳ופ האסטרטגי במחוז ז׳יטומיר באוקראינה לאורך היום, מה שהביא לארבעה פצועים ולנזק לכלי רכב."
+     },
+     "what": {
+      "en": "Throughout the operational period, Russian forces conducted sustained missile and uncrewed aerial vehicle attacks along the vital Kyiv-Chop highway corridor within the Zhytomyr region. Regional authorities confirmed that several impacts and subsequent crashes injured four civilians and disrupted logistics movement.",
+      "he": "לאורך תקופת הפעילות, ביצעו כוחות רוסיים התקפות מתמשכות של טילים וכלי טיס בלתי מאוישים לאורך פרוזדור הכביש החיוני קייב-צ׳ופ בתחום מחוז ז׳יטומיר. הרשויות האזוריות אישרו כי מספר פגיעות והתרסקויות שבאו בעקבותיהן פצעו ארבעה אזרחים ושיבשו את תנועת הלוגיסטיקה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Highway Logistics Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "item: Highway Logistics Strike · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מערכת/פרויקט: Highway Logistics Strike · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Highlights the persistent vulnerability of critical inland supply arteries to long-range loitering munitions and cruise missile harassment.",
+      "he": "מדגיש את הפגיעות המתמשכת של עורקי אספקה פנימיים קריטיים בפני חימושים משוטטים ארוכי-טווח והטרדות טילי שיוט."
+     },
+     "israel": {
+      "en": "Protection of vital national highway grids and logistical lifelines under missile and drone bombardment remains a key civilian defense priority.",
+      "he": "הגנת רשתות כבישים לאומיות חיוניות ועורקי חיים לוגיסטיים תחת הפגזות טילים וכטב״מים נותרה עדיפות הגנה אזרחית מרכזית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193127-russian-forces-attack-kyivchop-highway-in-zhytomyr-region-four-injured.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.254,
+      "lng": 28.658,
+      "label_en": "Zhytomyr Region, Ukraine",
+      "label_he": "מחוז ז׳יטומיר, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Loitering Munition / Cruise Missiles",
+       "name_he": "חימוש משוטט / טילי שיוט",
+       "manufacturer": "Various Russian State Enterprises",
+       "country": "Russia",
+       "category_en": "Precision Strike Munition",
+       "category_he": "חימוש תקיפה מדויק",
+       "specs_en": "Long-range precision strike weapons used against transportation and infrastructure nodes.",
+       "specs_he": "נשק תקיפה מדויק ארוך-טווח המשמש נגד מוקדי תחבורה ותשתית."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796747337-699.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Emergency response operations following highway strike in Zhytomyr region.",
+     "photo_caption_he": "פעולות חירום בעקבות תקיפת הכביש במחוז ז׳יטומיר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval Architecture & Modular Platforms",
+     "typeHe": "ארכיטקטורה ימית ופלטפורמות מודולריות",
+     "h": {
+      "en": "Ultimate Maritime Solutions Introduces Modular Catamaran Family for Navies",
+      "he": "אולטימייט מאריטיים סולושנס מציגה משפחת קטמרנים מודולרית עבור חילות יים"
+     },
+     "s": {
+      "en": "Ultimate Maritime Solutions has launched a mission-modular catamaran family ranging from small craft up to 100 meters, engineered for acoustic signature reduction and rapid quayside role changes.",
+      "he": "חברת אולטימייט מאריטיים סולושנס הושקה משפחת קטמרנים מודולרית למשימות המשתרעת מקטנות ועד לאורך של 100 מטרים, המהונדסת להפחתת חתימה אקוסטית ושינויי ייעודיים מהירים ברציף."
+     },
+     "what": {
+      "en": "Ultimate Maritime Solutions unveiled a new portfolio of mission-modular catamaran hulls designed for navies and coast guards. The vessels feature advanced acoustic dampening allowing them to operate with diesels stopped, combined with modular payload bays enabling quayside role reconfiguration from patrol to mine countermeasures or survey duties.",
+      "he": "אולטימייט מאריטיים סולושנס חשפה תיק עבודות חדש של גופי קטמרן מודולריים למשימות המיועדים לחילות יים ומשמרות חופים. כלי השיט כוללים השתקה אקוסטית מתקדמת המאפשרת להם לפעול כאשר מנועי הדיזל כבויים, בשילוב תאי מטען מודולריים המאפשרים שינוי תצורה ברציף מסיור למשימות נגד מוקשים או סקרים."
+     },
+     "figs": {
+      "seller": "Ultimate Maritime Solutions",
+      "buyer": "Global Navies & Coast Guards",
+      "item": "Modular Catamaran Vessel Family",
+      "val": "Confidential",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Ultimate Maritime Solutions · buyer: Global Navies & Coast Guards · item: Modular Catamaran Vessel Family · val: Confidential · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: Ultimate Maritime Solutions · קונה: חילות ים ומשמרות חופים גלובליים · פריט: משפחת כלי שיט קטמרן מודולריים · ערך: חסוי · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Provides multi-mission flexibility and low signature characteristics essential for modern littoral warfare and clandestine surveillance.",
+      "he": "מספק גמישות רב-משימתית ומאפייני חתימה נמוכה החיוניים ללוחמה חופית מודולרית ולסיור חשאי."
+     },
+     "israel": {
+      "en": "Low-signature modular craft concepts align closely with littoral security requirements in restricted maritime theaters.",
+      "he": "קונפציות כלי שיט מודולריים בעלי חתימה נמוכה מתאימות היטב לדרישות האבטחה החופית בזירות ימיות מצומצמות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/ums-rethinking-naval-platforms/"
+      }
+     ],
+     "geo": {
+      "lat": 51.507,
+      "lng": -0.127,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "UMS Modular Catamaran",
+       "name_he": "קטמרן מודולרי UMS",
+       "manufacturer": "Ultimate Maritime Solutions",
+       "country": "United Kingdom",
+       "category_en": "Mission-Modular Catamaran Naval Craft",
+       "category_he": "כלי שיט קטמרן מודולרי למשימות",
+       "specs_en": "Catamaran hulls up to 100m with silent running capability and interchangeable mission modules.",
+       "specs_en_he": "גופי קטמרן באורך של עד 100 מטר עם יכולת פעולה שקטה ומודולי משימה מתחלפים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/themes/defensepost/img/ads/ums-coast-guard.webp",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Ultimate Maritime Solutions",
+     "photo_credit_he": "תמונה: אולטימייט מאריטיים סולושנס",
+     "photo_caption_en": "Concept rendering of UMS modular naval catamaran.",
+     "photo_caption_en_he": "הדמיית קונספט של קטמרן ימי מודולרי מבית UMS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor India's GTRE Kaveri engine integration milestones on the lent Tejas airframe over the 18-month test campaign.",
+     "Track operational deployments of Sweden's Patriot battery protecting the Rzeszow logistics hub in Poland.",
+     "Observe further developments in the Philippines-Vietnam bilateral military logistics support agreement signing this week.",
+     "Follow Elbit Systems' continued trials of the Iron Fist and Iron Hawk counter-drone integration architecture."
+    ],
+    "he": [
+     "מעקב אחר אבני הדרך בשילוב מנוע הקאוורי של GTRE ההודית על גוף התגאס המושאל במהלך קמפיין הניסויים בן 18 החודשים.",
+     "מעקב אחר פריסות מבצעיות של סוללת הפטריוט השוודית המגנה על מרכז הלוגיסטיקה בז׳שוב בפולין.",
+     "בחינת התפתחויות נוספות בחתימה על הסכם התמיכה הלוגיסטית הצבאית הדו-צדדית בין הפיליפינים לוייטנאם השבוע.",
+     "מעקב אחר הניסויים המתמשכים של אלביט מערכות בשילוב מערכות איירון פיסט ואיירון הוק להגנה נגד כטב״מים."
+    ]
+   },
+   "edition_key": "2026-12-08-2000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Sweden-deploys-Patriot-air-and-missile-defense-system-to-Poland-shielding-NATOs-Ukraine-aid-hub-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Swedish Patriot air defense system deployed in Poland.",
+     "caption_he": "מערכת ההגנה האווירית פטריוט השוודית פרוסה בפולין.",
+     "credit_en": "Photo: Defence Industry Europe via Swedish Armed Forces",
+     "credit_he": "תמונה: דיפנס אינדסטרי אירופ דרך הכוחות המזוינים של שוודיה",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "swedish troops with patriot air defense systems have taken over protection of the nato logistics hub in rzeszow, poland, through which aid to ukraine flows. it is the first time sweden has sent patriot on an international mission, and the unit is under nato command.",
+     "context_reason": "Article photo matched keywords: shield, aid, protect, ukraine",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-08-2000/A2.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/BAE-Systems-new-dual-mode-APKWS-rocket-targets-drone-threats-with-laser-and-infrared-guidance.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Dual-mode APKWS rocket in flight testing configuration.",
+     "caption_he": "רקטת APKWS במצב כפול בתצורת ניסוי טיסה.",
+     "credit_en": "Photo: BAE Systems",
+     "credit_he": "תמונה: BAE Systems",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "bae systems has won a second u.s. air force order for a new version of its apkws guided rocket, designed to shoot down drones cheaply and in large numbers. under the order, placed by eglin air force base, the company will deliver 200 prototype rounds of the dual-mode variant.",
+     "context_reason": "Article photo matched keywords: for, its, force, the",
+     "dimensions": "1200x676",
+     "local_src": "img/2026-12-08-2000/A3.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-08T074329Z_2_LYNXMPEMB70BF_RTROPTP_4_CHINA-AIRSHOW.jpg",
+     "outlet": "Defense News",
+     "caption_en": "New shipborne anti-submarine helicopter on display at Zhuhai Airshow.",
+     "caption_he": "מסוק נגד צוללות ימי חדש מוצג בתערוכת האוויר בזהובאי.",
+     "credit_en": "Photo: Reuters / China Airshow",
+     "credit_he": "תמונה: רויטרס / תערוכת האוויר סין",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "china unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+     "context_reason": "Article photo matched keywords: submarine, airshow, unveils, carrier",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-08-2000/B2.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796747337-699.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Emergency response operations following highway strike in Zhytomyr region.",
+     "caption_he": "פעולות חירום בעקבות תקיפת הכביש במחוז ז׳יטומיר.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Kyiv-Chop highway scene",
+     "context_reason": "The image depicts the specific highway mentioned in the report, providing visual context for the location of the reported strike.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-08-2000/C2.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/themes/defensepost/img/ads/ums-coast-guard.webp",
+     "outlet": "The Defense Post",
+     "caption_en": "Concept rendering of UMS modular naval catamaran.",
+     "caption_he": "אולטימייט מאריטיים סולושנס מציגה משפחת קטמרנים מודולרית עבור חילות יים",
+     "credit_en": "Photo: Ultimate Maritime Solutions",
+     "credit_he": "תמונה: אולטימייט מאריטיים סולושנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ultimate Maritime Solutions UMS45 Coast Guard catamaran",
+     "context_reason": "The image directly depicts the UMS45 catamaran mentioned in the article, illustrating the modular platform concept.",
+     "dimensions": "1600x412",
+     "local_src": "img/2026-12-08-2000/D2.jpg"
+    }
+   }
+  },
   "2026-12-08-1900": {
    "date": "2026-12-08",
    "slot": "1900",
@@ -13466,6 +13980,10 @@
        "u": "https://defence-industry.eu/chunmoo-maker-hanwha-aerospace-joins-safran-and-mbda-in-long-range-strike-push-focused-on-france/"
       },
       {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-hanwha-aerospace-partners-with-safran-and-mbda-on-long-range-precision-strike-cooperation"
+      },
+      {
        "t": "AeroTime",
        "u": "https://www.aerotime.aero/articles/hanwha-safran-mbda-chunmoo-thundart-partnership"
       },
@@ -13502,8 +14020,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-08-2000",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -13512,8 +14031,8 @@
      ],
      "_merged_facts": [
       "South Korea's Hanwha Aerospace has agreed to explore cooperation with French firms Safran and MBDA on long-range precision strike capabilities. The move focuses on integrating Hanwha's Chunmoo expertise into French sovereign defense requirements.",
-      "Hanwha Aerospace, Safran Electronics & Defense, and MBDA signed a tripartite MoU at K-DEX 2026 on Dec 8 to pursue joint long-range precision-strike opportunities in France (FLP-T), Europe, and export markets combining K239 Chunmoo and THUNDART.",
-      "Signed and announced Dec 8, 2026 at the K-DEX 2026 exhibition in Goyang and covered by AeroTime, Defence Industry Europe, and DefenseMirror, South Korea's Hanwha Aerospace signed a tripartite Memorandum of Understanding with France's Safran Electronics & Defen"
+      "South Korea's Hanwha Aerospace has signed a memorandum of understanding with French defense firms Safran Electronics & Defense and MBDA to explore cooperative development of long-range precision strike capabilities.",
+      "Hanwha Aerospace formalized a strategic partnership via an MoU with Safran and MBDA to collaborate on advanced long-range precision strike systems. The agreement merges Hanwha's artillery and missile propulsion expertise with European missile and guidance tech"
      ],
      "also": [
       {
@@ -15819,7 +16338,7 @@
     {
      "id": "D3",
      "domain": "naval",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -15843,7 +16362,7 @@
       "seller": "Philippines / Vietnam Governments",
       "buyer": "Armed Forces of the Philippines / Vietnam People's Army",
       "item": "MLSA Defense Pact",
-      "val": "N/A",
+      "val": "Confidential",
       "deal_date": "2026-12-07",
       "rep_date": "2026-12-08",
       "en": "seller: Philippines / Vietnam Governments · buyer: Armed Forces of the Philippines / Vietnam People's Army · item: MLSA Defense Pact · deal_date: 2026-12-07 · rep_date: 2026-12-08",
@@ -15861,6 +16380,10 @@
       {
        "t": "Philippine News Agency",
        "u": "https://www.pna.gov.ph/article/ph-vietnam-beef-up-defense-cooperation"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/philippines-vietnam-military-logistics-pact/"
       }
      ],
      "geo": {
@@ -15890,7 +16413,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-2000"
+     ],
+     "_all_countries": [
+      "ph"
+     ],
+     "_merged_facts": [
+      "Manila and Hanoi are set to formalize a bilateral Military Logistics Support Agreement (MLSA), marking the first such pact signed between the Philippines and any ASEAN member state.",
+      "The Philippines has lined up its first-ever military logistics support agreement with a fellow ASEAN member state, with Vietnam set to formally sign the pact this week.",
+      "The Philippine Department of National Defense announced that Manila and Hanoi are finalizing a bilateral Military Logistics Support Agreement (MLSA). This landmark pact marks the first defense logistics framework signed between the Philippines and any Southeas"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Philippines and Vietnam to Sign Historic Military Logistics Support Pact",
+        "he": "הפיליפינים ווייטנאם יחתמו על הסכם תמיכה לוגיסטית צבאית היסטורי"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-2000"
+      }
+     ]
     },
     {
      "id": "A1",
@@ -20530,7 +21075,7 @@
     {
      "id": "B7",
      "domain": "aerial",
-     "priority": "standard",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -20541,8 +21086,8 @@
      "typeHe": "הנעת מטוסי קרב / מיקוד מדינות",
      "date": "2026-12-07",
      "h": {
-      "en": "Country Focus (India): IAF Hands Over Tejas Airframe to DRDO/GTRE for 18-Month Indigenous Kaveri Jet Engine Trials",
-      "he": "מיקוד מדינות (הודו): חיל האוויר העביר שלדת Tejas ל-DRDO/GTRE לניסויי שילוב מנוע הסילון המקומי Kaveri במשך 18 חודשים"
+      "en": "Indian Air Force Lends Tejas Fighter to Test Indigenous Kaveri Jet Engine",
+      "he": "חיל האוויר ההודי משאיל מטוס תגאס לבדיקת מנוע סילון מקומי מסוג קאוורי"
      },
      "s": {
       "en": "IAF Chief Air Chief Marshal Ashutosh Dixit announced Dec 7 that the Indian Air Force has lent a Tejas LCA airframe to DRDO's GTRE for an 18-month campaign to integrate the indigenous Kaveri engine for ground, high-speed taxi, and potential flight tests.",
@@ -20554,7 +21099,11 @@
      },
      "figs": {
       "en": "Host Airframe: IAF Tejas LCA (18-month loan) • Engine: DRDO/GTRE indigenous Kaveri turbofan • Scope: Integration, ground trials, high-speed taxi tests, potential flight tests • Report Date: 2026-12-07.",
-      "he": "‏פלטפורמה: מטוס Tejas LCA (השאלה ל-18 חודשים) • מנוע: DRDO/GTRE Kaveri • שלב: שילוב, הרצות קרקע, הסעה מהירה ואופציה לטיסה • תאריך דיווח: ‪07.12.2026‬."
+      "he": "‏פלטפורמה: מטוס Tejas LCA (השאלה ל-18 חודשים) • מנוע: DRDO/GTRE Kaveri • שלב: שילוב, הרצות קרקע, הסעה מהירה ואופציה לטיסה • תאריך דיווח: ‪07.12.2026‬.",
+      "val": "Confidential",
+      "seller": "HAL / IAF",
+      "buyer": "DRDO GTRE",
+      "item": "Tejas Airframe for Kaveri Engine Tests"
      },
      "why": {
       "en": "Addresses India's most acute aerospace bottleneck—foreign engine dependence—by giving GTRE a dedicated flying testbed airframe to validate Kaveri integration.",
@@ -20565,6 +21114,10 @@
       "he": "רלוונטי למערכות אוויוניקה וחימוש ישראליות המשולבות במערך מטוסי ה-Tejas ההודיים."
      },
      "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/india-homegrown-kaveri-engine/"
+      },
       {
        "t": "India Today",
        "u": "https://www.indiatoday.in/india/story/indian-air-force-chief-ashutosh-dixit-says-tejas-lca-drdo-kaveri-jet-engine-test-ge-itspc-3056101-2026-12-07"
@@ -20600,7 +21153,19 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-2000"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "IAF Chief Air Chief Marshal Ashutosh Dixit announced Dec 7 that the Indian Air Force has lent a Tejas LCA airframe to DRDO's GTRE for an 18-month campaign to integrate the indigenous Kaveri engine for ground, high-speed taxi, and potential flight tests.",
+      "The Indian Air Force has transferred a Tejas light combat aircraft airframe to the Gas Turbine Research Establishment (GTRE) under DRDO for an 18-month flight and ground test campaign to integrate the long-delayed homegrown Kaveri jet engine.",
+      "In a decisive push for defense self-reliance, the Indian Air Force handed over an operational Tejas LCA airframe to DRDO's GTRE division. The airframe will serve as the flying testbed for the dry variant of the indigenous Kaveri turbofan engine, paving the way"
+     ]
     },
     {
      "id": "B9",
