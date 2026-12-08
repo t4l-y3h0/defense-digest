@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1500",
+ "updated_at": "2026-12-08-1600",
  "dates": [
+  "2026-12-08-1600",
   "2026-12-08-1500",
   "2026-12-08-1400",
   "2026-12-08-1300",
@@ -4935,6 +4936,706 @@
   }
  ],
  "digests": {
+  "2026-12-08-1600": {
+   "date": "2026-12-08",
+   "slot": "1600",
+   "wstart": "2026-12-08T13:03:00Z",
+   "wend": "2026-12-08T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Polish Borsuk IFV Conducts First Live Fire of Rafael Spike LR Missiles",
+      "US Army Tests AI-Driven Automated Drone Defeat Systems in CENTCOM",
+      "Russia Claims First Interception of Ukrainian 'Bars' Jet-Powered Missile-Drone",
+      "Japan to Initiate Construction of VLS-Equipped Long-Range Missile Submarines by 2031"
+     ],
+     "he": [
+      "נגמ״ש הבורסוק הפולני ביצע ירי חי ראשון של טילי ספייק LR מתוצרת רפאל",
+      "צבא ארה״ב בוחן מערכות אוטומטיות ליירוט כטב״מים מבוססות בינה מלאכותית בפיקוד המרכז",
+      "רוסיה טוענת ליירוט ראשון של כטב״ם-התקיפה מונע הסילון האוקראיני ״בארס״",
+      "יפן תחל בבניית צוללות חמושות בטילים ארוכי טווח ומשגרי VLS עד 2031"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Anti-Tank",
+     "typeHe": "נגד טנקים",
+     "h": {
+      "en": "Polish Borsuk IFV Conducts First Live Fire of Rafael Spike LR Missiles",
+      "he": "נגמ״ש הבורסוק הפולני ביצע ירי חי ראשון של טילי ספייק LR מתוצרת רפאל"
+     },
+     "s": {
+      "en": "The Polish 15th Mechanized Brigade successfully integrated and fired Spike LR anti-tank guided missiles from the new Borsuk infantry fighting vehicle.",
+      "he": "חטיבת המכאניזציה ה-15 של פולין שילבה וירו בהצלחה טילי נ״ט מונחים מסוג ספייק LR מתוך נגמ״ש הלחימה החדש ״בורסוק״."
+     },
+     "what": {
+      "en": "Polish soldiers conducted the first verification firings of Spike anti-tank guided missiles (ATGM) from the Borsuk IFV's ZSSW-30 remote turret. This milestone confirms the vehicle's ability to engage heavy armor at ranges exceeding its 30mm cannon's reach, marking a critical step toward full operational capability for Poland's indigenous armored platform.",
+      "he": "חיילים פולנים ביצעו את ניסויי הירי הראשונים של טילי נ״ט מונחים (ATGM) מסוג ספייק מתוך הצריח המופעל מרחוק ZSSW-30 של נגמ״ש הבורסוק. אבן דרך זו מאשרת את יכולתו של הרכב להשמיד שריון כבד בטווחים העולים על טווח התותח 30 מ״מ שלו, ומהווה צעד קריטי לקראת כשירות מבצעית מלאה של הפלטפורמה המשוריינת המקומית של פולין."
+     },
+     "figs": {
+      "seller": "Rafael / Mesko",
+      "buyer": "Poland",
+      "item": "Spike LR ATGM Integration",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Rafael / Mesko · buyer: Poland · item: Spike LR ATGM Integration · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Rafael / Mesko · רוכש/מפעיל: Poland · מערכת/פרויקט: Spike LR ATGM Integration · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The integration of Israeli missile technology into Poland's primary next-generation IFV solidifies the long-term strategic defense partnership between Jerusalem and Warsaw.",
+      "he": "שילוב טכנולוגיית הטילים הישראלית בנגמ״ש הלחימה המרכזי של פולין מהדור הבא מהדק את השותפות האסטרטגית ארוכת הטווח בין ירושלים לוורשה."
+     },
+     "israel": {
+      "en": "The Spike LR missile is developed by Israel's Rafael Advanced Defense Systems and produced under license in Poland by Mesko.",
+      "he": "טיל הספייק LR פותח על ידי חברת רפאל מערכות לחימה מתקדמות ומיוצר ברישיון בפולין על ידי חברת מסקו (Mesko)."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/poland-fires-spike-missiles-from-borsuk-for-the-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 53.89,
+      "lng": 22.36,
+      "label_en": "Orzysz Training Ground, Poland",
+      "label_he": "שטח אימונים אוז׳יש, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Spike LR",
+       "name_he": "ספייק LR",
+       "manufacturer": "Rafael",
+       "country": "Israel",
+       "category_en": "Anti-Tank Guided Missile",
+       "category_he": "טיל נגד טנקים מונחה",
+       "specs_en": "Range: 4km; Electro-optical seeker; Fire-and-forget or man-in-the-loop.",
+       "specs_he": "טווח: 4 ק״מ; ראש ביות אלקטרו-אופטי; יכולת ״שגר ושכח״ או שליטת מפעיל."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3934.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Polish Ministry of National Defence via Defence Blog",
+     "photo_credit_he": "תמונה: משרד ההגנה הפולני דרך Defence Blog",
+     "photo_caption_en": "A Polish Borsuk IFV fires a Spike LR missile during verification trials.",
+     "photo_caption_he": "נגמ״ש בורסוק פולני משגר טיל ספייק LR במהלך ניסויי אימות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "US Army Tests AI-Driven Automated Drone Defeat Systems in CENTCOM",
+      "he": "צבא ארה״ב בוחן מערכות אוטומטיות ליירוט כטב״מים מבוססות בינה מלאכותית בפיקוד המרכז"
+     },
+     "s": {
+      "en": "The Army's C5ISR Center is evaluating AI targeting software to automate the detection and neutralization of drone swarms in the Middle East.",
+      "he": "מרכז ה-C5ISR של הצבא בוחן תוכנת מיקוד מבוססת בינה מלאכותית לאוטומציה של זיהוי ונטרול נחילי כטב״מים במזרח התיכון."
+     },
+     "what": {
+      "en": "Engineers from the Army’s C5ISR Center have deployed to the CENTCOM area of responsibility to test AI-enabled targeting systems. The goal is to reduce the cognitive load on operators by automating the 'kill chain' for drone defense, allowing systems to identify, track, and engage multiple threats simultaneously with minimal human intervention.",
+      "he": "מהנדסים ממרכז ה-C5ISR של הצבא נפרסו באזור האחריות של פיקוד המרכז (CENTCOM) כדי לבחון מערכות מיקוד מבוססות בינה מלאכותית. המטרה היא להפחית את העומס הקוגניטיבי על המפעילים באמצעות אוטומציה של ״שרשרת הקטל״ בהגנה מפני כטב״מים, מה שיאפשר למערכות לזהות, לעקוב ולתקוף איומים מרובים בו-זמנית עם התערבות אנושית מינימלית."
+     },
+     "figs": {
+      "seller": "US Army C5ISR Center",
+      "buyer": "US CENTCOM",
+      "item": "AI Targeting Software",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: US Army C5ISR Center · buyer: US CENTCOM · item: AI Targeting Software · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: US Army C5ISR Center · רוכש/מפעיל: US CENTCOM · מערכת/פרויקט: AI Targeting Software · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The shift toward automation is a direct response to the increasing complexity and volume of drone attacks faced by U.S. forces in the region.",
+      "he": "המעבר לאוטומציה מהווה תגובה ישירה למורכבות הגוברת ולנפח התקפות הכטב״מים שאיתן מתמודדים כוחות ארה״ב באזור."
+     },
+     "israel": {
+      "en": "CENTCOM operations frequently involve coordination with Israeli defense systems and shared intelligence on regional drone threats.",
+      "he": "פעילות פיקוד המרכז כוללת לעיתים קרובות תיאום עם מערכות הגנה ישראליות ומודיעין משותף על איומי כטב״מים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/"
+      }
+     ],
+     "geo": {
+      "lat": 25.27,
+      "lng": 51.53,
+      "label_en": "CENTCOM Area of Responsibility",
+      "label_he": "אזור האחריות של פיקוד המרכז"
+     },
+     "systems": [
+      {
+       "name_en": "AI Drone Defeat System",
+       "name_he": "מערכת בינה מלאכותית ליירוט כטב״מים",
+       "manufacturer": "US Army C5ISR Center",
+       "country": "USA",
+       "category_en": "C-UAS Software",
+       "category_he": "תוכנת לוחמה בכטב״מים",
+       "specs_en": "Automated target recognition; multi-threat tracking; integrated with kinetic and EW effectors.",
+       "specs_he": "זיהוי מטרות אוטומטי; מעקב אחר איומים מרובים; אינטגרציה עם אמצעי תקיפה קינטיים ולוחמה אלקטרונית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/image-2-1-e1796306565337-1024x496.png",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: US Army via Breaking Defense",
+     "photo_credit_he": "תמונה: צבא ארה״ב דרך Breaking Defense",
+     "photo_caption_en": "An AI-enabled sensor system undergoing testing for drone detection.",
+     "photo_caption_he": "מערכת חיישנים מבוססת בינה מלאכותית במהלך ניסוי לזיהוי כטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "UAV Interception",
+     "typeHe": "יירוט כטב״מים",
+     "h": {
+      "en": "Russia Claims First Interception of Ukrainian 'Bars' Jet-Powered Missile-Drone",
+      "he": "רוסיה טוענת ליירוט ראשון של כטב״ם-התקיפה מונע הסילון האוקראיני ״בארס״"
+     },
+     "s": {
+      "en": "Russian forces released footage allegedly showing an interceptor drone shooting down a Ukrainian Bars, a high-speed jet-powered strike UAV.",
+      "he": "כוחות רוסיים פרסמו תיעוד המראה לכאורה כטב״ם מיירט הפועל להפלת ״בארס״ אוקראיני, כטב״ם תקיפה מהיר מונע סילון."
+     },
+     "what": {
+      "en": "The Russian Rubikon drone unit published video evidence of what they claim is the first confirmed kill of a Ukrainian Bars missile-drone. The Bars is a small, jet-powered UAV designed for long-range, high-speed strikes, functioning similarly to a cruise missile. The interception was reportedly carried out by a specialized Russian interceptor drone.",
+      "he": "יחידת הכטב״מים הרוסית ״רוביקון״ פרסמה תיעוד וידאו של מה שהם טוענים שהוא ההפלה המאושרת הראשונה של כטב״ם-טיל אוקראיני מסוג ״בארס״. הבארס הוא כטב״ם קטן מונע סילון המיועד לתקיפות ארוכות טווח במהירות גבוהה, ופועל באופן דומה לטיל שיוט. היירוט בוצע על ידי כטב״ם מיירט רוסי ייעודי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Bars Missile-Drone Interception",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "item: Bars Missile-Drone Interception · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מערכת/פרויקט: Bars Missile-Drone Interception · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The use of jet-powered drones by Ukraine represents an escalation in strike speed, while Russia's use of interceptor drones highlights a shift toward low-cost aerial combat between unmanned systems.",
+      "he": "השימוש בכטב״מים מונעי סילון על ידי אוקראינה מייצג עליית מדרגה במהירות התקיפה, בעוד השימוש הרוסי בכטב״מים מיירטים מדגיש מעבר ללחימה אווירית בעלות נמוכה בין מערכות בלתי מאוישות."
+     },
+     "israel": {
+      "en": "Israel is a global leader in both high-speed loitering munitions and drone-on-drone interception technologies.",
+      "he": "ישראל היא מובילה עולמית הן בחימוש משוטט מהיר והן בטכנולוגיות יירוט כטב״ם-מול-כטב״ם."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russia-claims-first-shootdown-of-a-ukrainian-bars-missile-drone/"
+      }
+     ],
+     "geo": {
+      "lat": 50.0,
+      "lng": 36.0,
+      "label_en": "Ukraine-Russia Border Region",
+      "label_he": "אזור גבול אוקראינה-רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Bars Missile-Drone",
+       "name_he": "כטב״ם-טיל בארס",
+       "manufacturer": "Ukraine (Indigenous)",
+       "country": "Ukraine",
+       "category_en": "Jet-Powered Strike UAV",
+       "category_he": "כטב״ם תקיפה מונע סילון",
+       "specs_en": "Jet propulsion; high subsonic speed; long-range strike capability.",
+       "specs_he": "הנעת סילון; מהירות תת-קולית גבוהה; יכולת תקיפה לטווח ארוך."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3937.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Rubikon Center via Defence Blog",
+     "photo_credit_he": "תמונה: מרכז רוביקון דרך Defence Blog",
+     "photo_caption_en": "Still image from video allegedly showing the interception of a Bars drone.",
+     "photo_caption_he": "תמונה מתוך סרטון המראה לכאורה את יירוט כטב״ם הבארס.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Submarine Warfare",
+     "typeHe": "לוחמת צוללות",
+     "h": {
+      "en": "Japan to Initiate Construction of VLS-Equipped Long-Range Missile Submarines by 2031",
+      "he": "יפן תחל בבניית צוללות חמושות בטילים ארוכי טווח ומשגרי VLS עד 2031"
+     },
+     "s": {
+      "en": "Japan's Ministry of Defense plans to begin building large submarines equipped with vertical launch systems (VLS) for long-range standoff missiles.",
+      "he": "משרד ההגנה של יפן מתכנן להתחיל בבניית צוללות גדולות המצוידות במערכות שיגור אנכיות (VLS) עבור טילים ארוכי טווח."
+     },
+     "what": {
+      "en": "Japan has reportedly moved to start the construction of a new class of large submarines by fiscal year 2031. These vessels will feature vertical launch systems (VLS) capable of firing long-range cruise missiles, significantly enhancing Japan's 'counterstrike' capability and maritime deterrence against regional threats.",
+      "he": "דווח כי יפן החלה לפעול להתחלת בניית סדרה חדשה של צוללות גדולות עד שנת הכספים 2031. כלים אלו יכללו מערכות שיגור אנכיות (VLS) המסוגלות לשגר טילי שיוט ארוכי טווח, מה שישפר משמעותית את יכולת ״מכת הנגד״ של יפן ואת ההרתעה הימית מול איומים אזוריים."
+     },
+     "figs": {
+      "seller": "Japanese Shipyards (MHI/KHI)",
+      "buyer": "Japan MSDF",
+      "item": "VLS Missile Submarines",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Japanese Shipyards (MHI/KHI) · buyer: Japan MSDF · item: VLS Missile Submarines · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: מספנות יפן (MHI/KHI) · רוכש/מפעיל: חיל הים היפני (JMSDF) · מערכת/פרויקט: צוללות טילי VLS · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "This move marks a major shift in Japan's naval doctrine, moving from purely defensive diesel-electric attack submarines to platforms capable of strategic standoff strikes.",
+      "he": "מהלך זה מסמן שינוי משמעותי בדוקטרינה הימית של יפן, במעבר מצוללות תקיפה דיזל-חשמליות הגנתיות גרידא לפלטפורמות המסוגלות לבצע תקיפות אסטרטגיות ממרחק."
+     },
+     "israel": {
+      "en": "Israel's Dolphin-class submarines are also widely reported to possess standoff strike capabilities, a key component of national deterrence.",
+      "he": "על פי דיווחים זרים, צוללות מסדרת ״דולפין״ של ישראל מחזיקות גם הן ביכולות תקיפה ממרחק, המהוות מרכיב מרכזי בהרתעה הלאומית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/japan-long-range-missile-submarines/"
+      }
+     ],
+     "geo": {
+      "lat": 35.68,
+      "lng": 139.76,
+      "label_en": "Tokyo, Japan",
+      "label_he": "טוקיו, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "VLS Missile Submarine",
+       "name_he": "צוללת טילים עם VLS",
+       "manufacturer": "Mitsubishi / Kawasaki Heavy Industries",
+       "country": "Japan",
+       "category_en": "Attack Submarine",
+       "category_he": "צוללת תקיפה",
+       "specs_en": "Equipped with Vertical Launch System (VLS); long-range cruise missile capability.",
+       "specs_he": "מצוידת במערכת שיגור אנכית (VLS); יכולת שיגור טילי שיוט ארוכי טווח."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/japan-building-missile-submarines-lib.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "Japan is expanding its submarine fleet capabilities to include long-range standoff missiles.",
+     "photo_caption_he": "יפן מרחיבה את יכולות צי הצוללות שלה לכלול טילים ארוכי טווח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Trainer Aircraft",
+     "typeHe": "מטוס אימון",
+     "h": {
+      "en": "China's Hongdu Aviation Unveils 'Smart Eagle' Turboprop Trainer",
+      "he": "חברת הונגדו הסינית חושפת את מטוס האימון ״סמארט איגל״"
+     },
+     "s": {
+      "en": "The new Hongdu XJJ turboprop trainer has been officially designated as the 'Smart Eagle' (Zhi Ying).",
+      "he": "מטוס האימון החדש מונע הטורבו-פרופ של חברת הונגדו, ה-XJJ, קיבל את השם הרשמי ״סמארט איגל״ (Zhi Ying)."
+     },
+     "what": {
+      "en": "Hongdu Aviation Industry Group has officially named its latest turboprop trainer aircraft, previously known by the project code XJJ, as the 'Smart Eagle'. The aircraft is designed to provide advanced basic training for pilots, bridging the gap between primary trainers and high-performance jet trainers.",
+      "he": "קבוצת תעשיית התעופה הונגדו העניקה רשמית את השם ״סמארט איגל״ (Smart Eagle) למטוס האימון החדש שלה מונע הטורבו-פרופ, שהיה מוכר עד כה תחת קוד הפרויקט XJJ. המטוס תוכנן לספק אימון בסיסי מתקדם לטייסים, ולגשר על הפער בין מטוסי אימון ראשוניים למטוסי אימון סילוניים בעלי ביצועים גבוהים."
+     },
+     "figs": {
+      "seller": "Hongdu Aviation",
+      "buyer": "PLAAF",
+      "item": "Smart Eagle Trainer",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Hongdu Aviation · buyer: PLAAF · item: Smart Eagle Trainer · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Hongdu Aviation · רוכש/מפעיל: PLAAF · מערכת/פרויקט: Smart Eagle Trainer · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The Smart Eagle reflects China's ongoing efforts to modernize its pilot training pipeline with more efficient and technologically advanced indigenous platforms.",
+      "he": "ה״סמארט איגל״ משקף את המאמצים המתמשכים של סין למודרניזציה של מסלול הכשרת הטייסים שלה באמצעות פלטפורמות מקומיות יעילות ומתקדמות טכנולוגית."
+     },
+     "israel": {
+      "en": "Israel's Elbit Systems provides advanced avionics and training systems for various international trainer aircraft platforms.",
+      "he": "חברת אלביט מערכות הישראלית מספקת מערכות אוויוניקה ואימון מתקדמות למגוון פלטפורמות של מטוסי אימון בינלאומיים."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2130299012670755273"
+      }
+     ],
+     "geo": {
+      "lat": 28.6,
+      "lng": 115.9,
+      "label_en": "Nanchang, China",
+      "label_he": "נאנצ'אנג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Smart Eagle (Zhi Ying)",
+       "name_he": "סמארט איגל (Zhi Ying)",
+       "manufacturer": "Hongdu Aviation Industry Group",
+       "country": "China",
+       "category_en": "Turboprop Trainer",
+       "category_he": "מטוס אימון טורבו-פרופ",
+       "specs_en": "Turboprop engine; advanced glass cockpit; tandem seating.",
+       "specs_he": "מנוע טורבו-פרופ; קוקפיט זכוכית מתקדם; מושבי טנדם."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZBXhfCXgAEkDBb.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: via RupprechtDeino",
+     "photo_credit_he": "תמונה: דרך RupprechtDeino",
+     "photo_caption_en": "The Hongdu Smart Eagle turboprop trainer on the tarmac.",
+     "photo_caption_he": "מטוס האימון הונגדו סמארט איגל על מסלול ההמראה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Satellite Communications",
+     "typeHe": "תקשורת לוויינית",
+     "h": {
+      "en": "Viasat Awarded 53M USD Contract for Australian Military Satellite Ground Station Support",
+      "he": "ויאסאט זכתה בחוזה של 53 מיליון דולר לתמיכה בתחנת קרקע לוויינית צבאית באוסטרליה"
+     },
+     "s": {
+      "en": "Viasat will maintain and sustain a critical satellite ground station linking Australian military networks to orbital assets.",
+      "he": "חברת ויאסאט תתחזק ותתפעל תחנת קרקע לוויינית קריטית המקשרת בין רשתות הצבא האוסטרלי לנכסים במסלול."
+     },
+     "what": {
+      "en": "The Australian Department of Defence has selected Viasat for a 53 million USD contract to sustain a military satellite ground station. This facility is a vital link in Australia's sovereign satellite communications infrastructure, ensuring secure and resilient data transfer between ground forces and space-based platforms.",
+      "he": "משרד ההגנה האוסטרלי בחר בחברת ויאסאט לחוזה בשווי 53 מיליון דולר לתחזוקת תחנת קרקע לוויינית צבאית. מתקן זה מהווה קישור חיוני בתשתית התקשורת הלוויינית הריבונית של אוסטרליה, ומבטיח העברת נתונים מאובטחת ועמידה בין כוחות הקרקע לפלטפורמות מבוססות חלל."
+     },
+     "figs": {
+      "seller": "Viasat",
+      "buyer": "Australia",
+      "item": "Satellite Ground Station Sustainment",
+      "val": "USD 53M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Viasat · buyer: Australia · item: Satellite Ground Station Sustainment · val: USD 53M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Viasat · רוכש/מפעיל: Australia · מערכת/פרויקט: Satellite Ground Station Sustainment · היקף: USD 53M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Maintaining robust satellite ground infrastructure is essential for Australia's regional power projection and its integration into allied space networks.",
+      "he": "תחזוקת תשתית קרקע לוויינית חסונה חיונית להקרנת הכוח האזורית של אוסטרליה ולשילובה ברשתות החלל של בעלות הברית."
+     },
+     "israel": {
+      "en": "Israeli firms like Gilat Satellite Networks and Elbit Systems are major players in the global military satellite ground station market.",
+      "he": "חברות ישראליות כמו גילת רשתות לוויין ואלביט מערכות הן שחקניות מרכזיות בשוק העולמי של תחנות קרקע לווייניות צבאיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/viasat-australian-satellite-ground-station/"
+      }
+     ],
+     "geo": {
+      "lat": -35.28,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "Military Satellite Ground Station",
+       "name_he": "תחנת קרקע לוויינית צבאית",
+       "manufacturer": "Viasat",
+       "country": "USA / Australia",
+       "category_en": "SATCOM Infrastructure",
+       "category_he": "תשתית תקשורת לוויינית",
+       "specs_en": "Secure X-band and Ka-band links; high-resiliency data processing.",
+       "specs_he": "קישורי X-band ו-Ka-band מאובטחים; עיבוד נתונים בעמידות גבוהה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/viasat-satellite-ground-station.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "Australia is investing in sovereign satellite ground infrastructure to secure military communications.",
+     "photo_caption_he": "אוסטרליה משקיעה בתשתית קרקע לוויינית ריבונית לאבטחת תקשורת צבאית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Strategic Analysis",
+     "typeHe": "ניתוח אסטרטגי",
+     "h": {
+      "en": "Strategic Report Urges Gulf Nations to Localize Defense Production by 2035",
+      "he": "דו״ח אסטרטגי קורא למדינות המפרץ להעביר את ייצור הביטחון למקומי עד 2035"
+     },
+     "s": {
+      "en": "A new white paper by Horvath argues that Gulf nations must significantly increase domestic defense manufacturing to meet 2035 capability goals.",
+      "he": "נייר עמדה חדש של חברת הורבאט טוען כי מדינות המפרץ חייבות להגדיל משמעותית את ייצור הביטחון המקומי כדי לעמוד ביעדי היכולות לשנת 2035."
+     },
+     "what": {
+      "en": "A report by German consulting firm Horvath highlights the need for Gulf Cooperation Council (GCC) nations to shift from defense importers to domestic producers. The report suggests that to expand defense capabilities by 2035, regional powers like the UAE and Saudi Arabia must invest in local R&D and manufacturing hubs to ensure sovereign security and economic diversification.",
+      "he": "דו״ח של חברת הייעוץ הגרמנית הורבאט מדגיש את הצורך של מדינות מועצת המפרץ (GCC) לעבור ממעמד של יבואניות ביטחון ליצרניות מקומיות. הדו״ח מציע כי כדי להרחיב את היכולות הביטחוניות עד 2035, מעצמות אזוריות כמו איחוד האמירויות וערב הסעודית חייבות להשקיע במחקר ופיתוח מקומי ובמרכזי ייצור כדי להבטיח ביטחון ריבוני וגיוון כלכלי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "GCC Nations",
+      "item": "Defense Localization Strategy",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "buyer: GCC Nations · item: Defense Localization Strategy · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "רוכש/מפעיל: GCC Nations · מערכת/פרויקט: Defense Localization Strategy · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Localization is a key pillar of regional strategic visions (e.g., Saudi Vision 2030), aiming to reduce reliance on foreign suppliers and build a high-tech industrial base.",
+      "he": "לוקליזציה היא נדבך מרכזי בחזונות האסטרטגיים האזוריים (כמו חזון סעודיה 2030), במטרה להפחית את התלות בספקים זרים ולבנות בסיס תעשייתי עתיר טכנולוגיה."
+     },
+     "israel": {
+      "en": "Israeli defense companies are increasingly seeking joint ventures and local production agreements in the Gulf following the Abraham Accords.",
+      "he": "חברות ביטחוניות ישראליות מחפשות יותר ויותר מיזמים משותפים והסכמי ייצור מקומיים במפרץ בעקבות הסכמי אברהם."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report/"
+      }
+     ],
+     "geo": {
+      "lat": 24.45,
+      "lng": 54.37,
+      "label_en": "Abu Dhabi, UAE",
+      "label_he": "אבו דאבי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1600__c2",
+       "name_en": "Defense Localization Strategy",
+       "name_he": "Defense Localization Strategy (ניתוח אסטרטגי)",
+       "manufacturer": "AE",
+       "country": "AE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: GCC Nations · item: Defense Localization Strategy · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+       "specs_he": "רוכש/מפעיל: GCC Nations · מערכת/פרויקט: Defense Localization Strategy · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/02/250218_calidus_heda_missile_AGNES-scaled-e1739876302257-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Gulf nations are increasingly showcasing indigenously developed missile systems.",
+     "photo_caption_he": "מדינות המפרץ מציגות יותר ויותר מערכות טילים שפותחו באופן מקומי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 9 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 9 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-08-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3934.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A Polish Borsuk IFV fires a Spike LR missile during verification trials.",
+     "caption_he": "נגמ״ש בורסוק פולני משגר טיל ספייק LR במהלך ניסויי אימות.",
+     "credit_en": "Photo: Polish Ministry of National Defence via Defence Blog",
+     "credit_he": "תמונה: משרד ההגנה הפולני דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "poland fires spike missiles from borsuk for the first time",
+     "context_reason": "Article photo matched keywords: and, the, borsuk, missiles",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-08-1600/C1.jpg"
+    },
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/image-2-1-e1796306565337-1024x496.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "An AI-enabled sensor system undergoing testing for drone detection.",
+     "caption_he": "מערכת חיישנים מבוססת בינה מלאכותית במהלך ניסוי לזיהוי כטב״מים.",
+     "credit_en": "Photo: US Army via Breaking Defense",
+     "credit_he": "תמונה: צבא ארה״ב דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "army tests ai targeting system to down drones in centcom",
+     "context_reason": "Article photo matched keywords: tests, army, centcom, drone",
+     "dimensions": "1024x496",
+     "local_src": "img/2026-12-08-1600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3937.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Still image from video allegedly showing the interception of a Bars drone.",
+     "caption_he": "תמונה מתוך סרטון המראה לכאורה את יירוט כטב״ם הבארס.",
+     "credit_en": "Photo: Rubikon Center via Defence Blog",
+     "credit_he": "תמונה: מרכז רוביקון דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russia claims first shootdown of a ukrainian bars missile-drone",
+     "context_reason": "Article photo matched keywords: bars, down, missile-drone, claims",
+     "dimensions": "1400x802",
+     "local_src": "img/2026-12-08-1600/B1.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/japan-building-missile-submarines-lib.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Japan is expanding its submarine fleet capabilities to include long-range standoff missiles.",
+     "caption_he": "יפן מרחיבה את יכולות צי הצוללות שלה לכלול טילים ארוכי טווח.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: japan, missile, building, submarines",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-08-1600/D1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/media/HZBXhfCXgAEkDBb.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "The Hongdu Smart Eagle turboprop trainer on the tarmac.",
+     "caption_he": "מטוס האימון הונגדו סמארט איגל על מסלול ההמראה.",
+     "credit_en": "Photo: via RupprechtDeino",
+     "credit_he": "תמונה: דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x887",
+     "local_src": "img/2026-12-08-1600/B2.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/viasat-satellite-ground-station.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Australia is investing in sovereign satellite ground infrastructure to secure military communications.",
+     "caption_he": "אוסטרליה משקיעה בתשתית קרקע לוויינית ריבונית לאבטחת תקשורת צבאית.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: station, satellite, ground, viasat",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-08-1600/D2.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/02/250218_calidus_heda_missile_AGNES-scaled-e1739876302257-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Gulf nations are increasingly showcasing indigenously developed missile systems.",
+     "caption_he": "מדינות המפרץ מציגות יותר ויותר מערכות טילים שפותחו באופן מקומי.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "to expand defense capabilities by 2035, gulf nations should look inward: report",
+     "context_reason": "Article photo matched keywords: nations, gulf, 2035",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-08-1600/C2.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2023/09/Houthi-rebels.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Saudi-led coalition intercepts Houthi ballistic missile targeted at Riyadh.",
+     "caption_he": "בקצרה: הקואליציה בהובלת סעודיה יירטה טיל בליסטי של החות׳ים שכוון לעבר ריאד.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, houthi",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-08-1600/A2.jpg"
+    }
+   }
+  },
   "2026-12-08-1500": {
    "date": "2026-12-08",
    "slot": "1500",
@@ -15156,6 +15857,10 @@
        "u": "https://thedefensepost.com/2026/12/07/uk-awards-thales-41m-to-run-rafs-high-g-pilot-training-centrifuge/"
       },
       {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/thales-uk-secures-raf-high-g-centrifuge-extension/"
+      },
+      {
        "t": "UK Defence Journal",
        "u": "https://ukdefencejournal.org.uk/thales-wins-contract-to-run-raf-pilot-centrifuge/"
       }
@@ -15187,9 +15892,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-08-0100"
+      "2026-12-08-0100",
+      "2026-12-08-1600"
      ],
      "_all_countries": [
       "gb"
@@ -15207,6 +15913,14 @@
        },
        "t": "The Defense Post",
        "edition": "2026-12-08-0100"
+      },
+      {
+       "h": {
+        "en": "Thales UK Secures Multi-Year Extension for RAF High-G Centrifuge Training",
+        "he": "תאלס בריטניה זכתה בהארכת חוזה לאימון צנטריפוגה בעומסי G גבוהים עבור חיל האוויר המלכותי"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-08-1600"
       }
      ]
     },
@@ -127439,6 +128153,10 @@
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/saudi-coalition-downed-houthi-missile/"
+      },
+      {
        "t": "Saudi Gazette",
        "u": "https://saudigazette.com.sa/article/666416/saudi-arabia/saudi-air-defenses-intercept-3-houthi-missiles-fired-toward-riyadh"
       },
@@ -127476,6 +128194,29 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Target: Riyadh & Southern Saudi Arabia • Intercepted: 3 Houthi ballistic missiles + 2 drones (Saudi Gazette) • Casualties: None reported • Time: ~02:00 local, 2026-11-21 • Report Date: 2026-11-21.",
        "specs_he": "יעד: ריאד ודרום סעודיה • יירוטים: 3 טילים בליסטיים ו-2 כטב\"מים • נפגעים: לא דווח • מועד: ~02:00 שעון מקומי, ‪21.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-1600"
+     ],
+     "_all_countries": [
+      "sa",
+      "yemen"
+     ],
+     "_merged_facts": [
+      "Early Nov 21, Saudi air defenses destroyed three Houthi ballistic missiles fired toward Riyadh—marking a third consecutive night of capital alerts—plus two drones targeting southern Saudi Arabia.",
+      "The interception occurred a day after a Houthi drone strike hit an office tower in the Saudi capital.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Saudi-led coalition intercepts Houthi ballistic missile targeted at Riyadh.",
+        "he": "בקצרה: הקואליציה בהובלת סעודיה יירטה טיל בליסטי של החות׳ים שכוון לעבר ריאד."
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-1600"
       }
      ]
     },
