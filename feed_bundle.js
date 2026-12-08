@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1130",
+ "updated_at": "2026-12-08-1200",
  "dates": [
+  "2026-12-08-1200",
   "2026-12-08-1130",
   "2026-12-08-1000",
   "2026-12-08-0900",
@@ -4931,6 +4932,549 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-1200": {
+   "date": "2026-12-08",
+   "slot": "1200",
+   "wstart": "2026-12-08T09:03:00Z",
+   "wend": "2026-12-08T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India doubles the range of BrahMos supersonic missiles following operational use in Operation Sindoor.",
+      "Royal Air Force Typhoons deploy low-cost APKWS laser-guided rockets for counter-drone missions in the Middle East.",
+      "Australian startup Hypersonix secures a second Pentagon contract for its 3D-printed DART AE hypersonic test aircraft.",
+      "The European Union releases a USD 1.94 billion defense tranche to Ukraine specifically for air defense and drone systems."
+     ],
+     "he": [
+      "הודו מכפילה את טווח טילי ה-BrahMos העל-קוליים בעקבות שימוש מבצעי במבצע ״סינדור״.",
+      "מטוסי טייפון של חיל האוויר המלכותי הבריטי פורסים רקטות APKWS מונחות לייזר למשימות הגנה נגד כטב״מים במזרח התיכון.",
+      "חברת הזנק (סטארטאפ) ביטחונית / חלל האוסטרלית Hypersonix מבטיחה חוזה שני מהפנטגון עבור כלי הטיס ההיפר-קולי המודפס בתלת-ממד DART AE.",
+      "האיחוד האירופי משחרר סיוע ביטחוני בסך 1.94 מיליארד דולר לאוקראינה המיועד במיוחד למערכות הגנה אווירית וכטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Missile Systems",
+     "typeHe": "מערכות טילים",
+     "h": {
+      "en": "India Doubles BrahMos Missile Range Following Operation Sindoor Deployment",
+      "he": "הודו מכפילה את טווח טילי ה-BrahMos בעקבות פריסה במבצע ״סינדור״"
+     },
+     "s": {
+      "en": "India has successfully doubled the range of the BrahMos supersonic cruise missile after utilizing a 400-km variant during recent operations.",
+      "he": "הודו הכפילה בהצלחה את טווח הטיל העל-קולי BrahMos לאחר שימוש בגרסת ה-400 ק״מ במהלך פעילות מבצעית אחרונה."
+     },
+     "what": {
+      "en": "Reports indicate that during 'Operation Sindoor', the Indian military deployed a 400-km extended-range version of the BrahMos. Following the success of this deployment, India has moved to double the missile's range capability, likely reaching the 800-km threshold. This evolution reflects India's growing confidence in its primary precision-strike asset, developed in collaboration with Russia but increasingly indigenized.",
+      "he": "דיווחים מצביעים על כך שבמהלך מבצע ״סינדור״, צבא הודו פרס גרסה לטווח מורחב של 400 ק״מ של טיל ה-BrahMos. בעקבות הצלחת הפריסה, הודו פעלה להכפלת יכולת הטווח של הטיל, שככל הנראה תגיע לסף של 800 ק״מ. התפתחות זו משקפת את הביטחון הגובר של הודו בנכס התקיפה המדויקת העיקרי שלה, שפותח בשיתוף פעולה עם רוסיה אך עובר תהליכי ייצור מקומי גוברים."
+     },
+     "figs": {
+      "seller": "BrahMos Aerospace",
+      "buyer": "Indian Armed Forces",
+      "item": "BrahMos ER (Extended Range)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: BrahMos Aerospace · buyer: Indian Armed Forces · item: BrahMos ER (Extended Range) · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: BrahMos Aerospace · רוכש/מפעיל: הכוחות המזוינים של הודו · מערכת/פרויקט: טיל BrahMos ER (טווח מוגדל) · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Doubling the range of the BrahMos significantly alters the strategic balance in the Indo-Pacific, allowing India to strike deep-inland targets or maritime threats from much safer standoff distances.",
+      "he": "הכפלת הטווח של ה-BrahMos משנה משמעותית את המאזן האסטרטגי באזור ההודו-פסיפי, ומאפשרת להודו לתקוף מטרות בעומק היבשה או איומים ימיים ממרחקי עמידה (Standoff) בטוחים בהרבה."
+     },
+     "israel": {
+      "en": "Israel's IAI and Rafael maintain extensive joint ventures with Indian defense firms; advancements in Indian long-range strike often involve Israeli-made seekers or data links in parallel programs.",
+      "he": "התעשייה האווירית ורפאל מקיימות מיזמים משותפים נרחבים עם חברות ביטחוניות הודיות; התקדמות ביכולות התקיפה ארוכות הטווח של הודו משלבת לעיתים קרובות ראשים בייתים או עורקי נתונים מתוצרת ישראל בתוכניות מקבילות."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via X",
+       "u": "https://x.com/KomissarWhipla/status/2130230118983356515"
+      }
+     ],
+     "geo": {
+      "lat": 17.4486,
+      "lng": 78.3908,
+      "label_en": "Hyderabad, India",
+      "label_he": "היידראבאד, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "BrahMos",
+       "name_he": "בראמוס",
+       "manufacturer": "BrahMos Aerospace",
+       "country": "India / Russia",
+       "category_en": "Supersonic Cruise Missile",
+       "category_he": "טיל שיוט על-קולי",
+       "specs_en": "Speed: Mach 2.8-3.0; New Range: ~800 km; Launch platforms: Land, Sea, Air.",
+       "specs_he": "מהירות: 2.8-3.0 מאך; טווח חדש: כ-800 ק״מ; פלטפורמות שיגור: יבשה, ים, אוויר."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "RAF Typhoons Deploy APKWS Laser-Guided Rockets for Low-Cost Drone Interception",
+      "he": "מטוסי טייפון של חיל האוויר המלכותי פורסים רקטות APKWS מונחות לייזר ליירוט כטב״מים בעלות נמוכה"
+     },
+     "s": {
+      "en": "The Royal Air Force has integrated APKWS laser-guided rockets onto Typhoon fighters to counter the rising threat of one-way attack drones in the Middle East.",
+      "he": "חיל האוויר המלכותי הבריטי שילב רקטות APKWS מונחות לייזר במטוסי הקרב טייפון כדי להתמודד עם האיום הגובר של כטב״מי נפץ חד-כיווניים במזרח התיכון."
+     },
+     "what": {
+      "en": "Royal Air Force (RAF) Typhoon FGR4 aircraft operating in the Middle East are now armed with the Advanced Precision Kill Weapon System (APKWS). This move follows a rapid two-month transition from testing to front-line deployment. The APKWS provides a cost-effective alternative to traditional air-to-air missiles, which can cost over USD 1 million per shot, whereas the laser-guided rocket is significantly cheaper and optimized for slow-moving, uncrewed aerial targets.",
+      "he": "מטוסי טייפון FGR4 של חיל האוויר המלכותי (RAF) הפועלים במזרח התיכון חומשו במערכת חימוש מדויק מתקדם (APKWS). המהלך מגיע לאחר מעבר מהיר של חודשיים משלב הניסויים ועד לפריסה בקו הראשון. ה-APKWS מספקת חלופה חסכונית לטילי אוויר-אוויר מסורתיים, שעלותם עשויה לעלות על מיליון דולר לשיגור, בעוד שהרקטה מונחית הלייזר זולה משמעותית ומותאמת למטרות אוויריות בלתי מאוישות ואיטיות."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "Royal Air Force",
+      "item": "APKWS Laser-Guided Rockets",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: BAE Systems · buyer: Royal Air Force · item: APKWS Laser-Guided Rockets · val: Undisclosed · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: חיל האוויר המלכותי (RAF) · מערכת/פרויקט: רקטות מונחות לייזר מסוג APKWS · היקף: לא פורסם · תאריך עסקה: 07/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The proliferation of cheap 'one-way attack' drones necessitates an asymmetric economic response; using high-end interceptors against low-cost drones is financially unsustainable for modern air forces.",
+      "he": "תפוצת כטב״מי הנפץ הזולים מחייבת מענה כלכלי אסימטרי; שימוש במיירטים יקרים נגד כטב״מים זולים אינו בר-קיימא מבחינה כלכלית עבור חילות אוויר מודרניים."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit Systems and Rafael produce similar laser-guided rocket solutions (e.g., GATR) and have long advocated for low-cost kinetic interception of UAV swarms.",
+      "he": "חברות ישראליות כמו אלביט מערכות ורפאל מייצרות פתרונות רקטות מונחות לייזר דומים (כדוגמת GATR) ומקדמות מזה זמן רב פתרונות יירוט קינטי בעלות נמוכה נגד נחילי כטב״מים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/british-typhoons-get-apkws-rockets-to-shoot-down-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 34.59,
+      "lng": 32.98,
+      "label_en": "RAF Akrotiri, Cyprus",
+      "label_he": "בסיס אקרוטירי, קפריסין"
+     },
+     "systems": [
+      {
+       "name_en": "APKWS",
+       "name_he": "APKWS",
+       "manufacturer": "BAE Systems",
+       "country": "USA / UK",
+       "category_en": "Laser-Guided Rocket",
+       "category_he": "רקטה מונחית לייזר",
+       "specs_en": "Converts unguided 70mm rockets into precision munitions; semi-active laser guidance.",
+       "specs_he": "הופכת רקטות 70 מ״מ לא מונחות לחימוש מדויק; הנחיית לייזר חצי-אקטיבית."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3921.jpg",
+     "photo_outlet": "Defence Blog",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Hypersonics",
+     "typeHe": "היפר-קול",
+     "h": {
+      "en": "Australian Startup Hypersonix Wins Second Pentagon Contract for 3D-Printed DART AE",
+      "he": "חברת הזנק (סטארטאפ) ביטחונית / חלל האוסטרלית Hypersonix זוכה בחוזה שני מהפנטגון עבור ה-DART AE המודפס בתלת-ממד"
+     },
+     "s": {
+      "en": "Hypersonix has secured a follow-on deal with the U.S. Defense Innovation Unit to build an additional DART AE hypersonic test vehicle.",
+      "he": "חברת Hypersonix הבטיחה חוזה המשך עם היחידה לחדשנות ביטחונית (DIU) של ארה״ב לבניית כלי טיס היפר-קולי נוסף לניסויים מדגם DART AE."
+     },
+     "what": {
+      "en": "The Brisbane-based startup Hypersonix announced a second contract with the Pentagon's Defense Innovation Unit (DIU) for its DART AE hypersonic aircraft. This follows a successful flight in February 2026 where the vehicle exceeded Mach 5. The DART AE is notable for its hydrogen-powered scramjet engine and its 3D-printed airframe, which significantly reduces manufacturing time and cost for high-speed test platforms.",
+      "he": "חברת ההזנק Hypersonix מבריסביין הודיעה על חוזה שני עם היחידה לחדשנות ביטחונית (DIU) של הפנטגון עבור כלי הטיס ההיפר-קולי DART AE. זאת בעקבות טיסה מוצלחת בפברואר 2026 שבה הכלי עבר את מהירות 5 מאך. ה-DART AE בולט במנוע הסקראמג׳ט המונע במימן ובגוף המטוס המודפס בתלת-ממד, מה שמפחית באופן משמעותי את זמן הייצור ועלויות הפיתוח של פלטפורמות ניסוי במהירות גבוהה."
+     },
+     "figs": {
+      "seller": "Hypersonix",
+      "buyer": "U.S. Department of Defense (DIU)",
+      "item": "DART AE Hypersonic Test Aircraft",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Hypersonix · buyer: U.S. Department of Defense (DIU) · item: DART AE Hypersonic Test Aircraft · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Hypersonix · רוכש/מפעיל: משרד ההגנה האמריקאי (DIU) · מערכת/פרויקט: כלי טיס ניסויי היפרסוני מסוג DART AE · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The U.S. is accelerating hypersonic testing to close the gap with China and Russia; low-cost, rapidly producible testbeds like DART AE are critical for high-cadence flight data collection.",
+      "he": "ארה״ב מאיצה את הניסויים ההיפר-קוליים כדי לצמצם את הפער מול סין ורוסיה; פלטפורמות ניסוי זולות ומהירות לייצור כמו DART AE הן חיוניות לאיסוף נתוני טיסה בקצב גבוה."
+     },
+     "israel": {
+      "en": "Israel's Rafael is developing the 'Sky Sonic' hypersonic interceptor; advancements in hypersonic testbeds directly inform the threat profiles these interceptors must counter.",
+      "he": "רפאל הישראלית מפתחת את המיירט ההיפר-קולי 'Sky Sonic'; התקדמות בפלטפורמות ניסוי היפר-קוליות משפיעה ישירות על פרופילי האיום שנגדם נדרשים המיירטים הללו להתמודד."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ustralian-3d-printed-hypersonic-aircraft-gets-second-pentagon-deal/"
+      }
+     ],
+     "geo": {
+      "lat": -27.4698,
+      "lng": 153.0251,
+      "label_en": "Brisbane, Australia",
+      "label_he": "בריסביין, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "DART AE",
+       "name_he": "DART AE",
+       "manufacturer": "Hypersonix",
+       "country": "Australia",
+       "category_en": "Hypersonic Test Vehicle",
+       "category_he": "כלי רכב היפר-קולי לניסויים",
+       "specs_en": "Speed: Mach 5+; Engine: SPARTAN hydrogen scramjet; Airframe: 3D-printed high-temperature alloy.",
+       "specs_he": "מהירות: 5+ מאך; מנוע: סקראמג׳ט מימן SPARTAN; גוף: סגסוגת עמידה בטמפרטורות גבוהות בהדפסת תלת-ממד."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3920.jpg",
+     "photo_outlet": "Defence Blog",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BE",
+     "countryHe": "בלגיה",
+     "type": "Mine Countermeasures",
+     "typeHe": "לוחמה במוקשים",
+     "h": {
+      "en": "Belgian Navy's Third rMCM Vessel Brugge Completes Initial Sea Trials",
+      "he": "ספינת ה-rMCM השלישית של הצי הבלגי, Brugge, השלימה ניסויים ימיים ראשונים."
+     },
+     "s": {
+      "en": "The Belgian Navy's third mine countermeasures vessel, Brugge (M942), has finished four days of sea trials ahead of its 2027 delivery.",
+      "he": "ספינת הלוחמה במוקשים השלישית של הצי הבלגי, Brugge (M942), סיימה ארבעה ימי ניסויים ימיים לקראת מסירתה ב-2027."
+     },
+     "what": {
+      "en": "The Brugge (M942), the third vessel in the joint Belgian-Dutch rMCM (Replacement Mine Countermeasures) program, completed its initial sea trials off Concarneau, France. The trials, which lasted four days, tested the ship's propulsion and navigation systems. The vessel is part of a 12-ship order (6 for Belgium, 6 for the Netherlands) designed to utilize a 'toolbox' of autonomous underwater and surface vehicles for mine detection and neutralization.",
+      "he": "ה-Brugge (M942), הספינה השלישית בתוכנית ה-rMCM המשותפת לבלגיה ולהולנד, השלימה את ניסוייה הימיים הראשונים מול חופי קונקרנו, צרפת. הניסויים, שנמשכו ארבעה ימים, בחנו את מערכות ההנעה והניווט של הספינה. הכלי הוא חלק מהזמנה של 12 ספינות (6 לבלגיה, 6 להולנד) שנועדו להפעיל ״ארגז כלים״ של כלי שיט וצוללות אוטונומיים לגילוי ונטרול מוקשים."
+     },
+     "figs": {
+      "seller": "Kership (Naval Group / Piriou)",
+      "buyer": "Belgian Navy",
+      "item": "City-class MCM Vessel",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Kership (Naval Group / Piriou) · buyer: Belgian Navy · item: City-class MCM Vessel · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Kership (Naval Group / Piriou) · רוכש/מפעיל: הצי הבלגי · מערכת/פרויקט: כלי שיט ללוחמה במוקשים ימיים (MCM) מסדרת City · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The rMCM program represents a shift toward 'stand-off' mine warfare, where the mother ship remains outside the danger zone while autonomous systems perform the high-risk work.",
+      "he": "תוכנית ה-rMCM מייצגת מעבר ללוחמת מוקשים במתכונת Stand-off, שבה ספינת האם נשארת מחוץ לאזור הסכנה בעוד מערכות אוטונומיות מבצעות את העבודה בסיכון גבוה."
+     },
+     "israel": {
+      "en": "Israel Shipyards and Elbit Systems are also active in the autonomous naval domain, with Elbit's Seagull USV offering similar mine-hunting capabilities to international customers.",
+      "he": "מספנות ישראל ואלביט מערכות פעילות גם הן בתחום הימי האוטונומי, כאשר כלי השיט הבלתי מאויש (כשב״ם) 'Seagull' של אלביט מציע יכולות ציד מוקשים דומות ללקוחות בינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/belgian-navys-3rd-rmcm-vessel-brugge-completes-first-sea-trials/"
+      }
+     ],
+     "geo": {
+      "lat": 47.8728,
+      "lng": -3.9226,
+      "label_en": "Concarneau, France",
+      "label_he": "קונקרנו, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Brugge (M942)",
+       "name_he": "ברוז׳ (M942)",
+       "manufacturer": "Kership",
+       "country": "France",
+       "category_en": "Mine Countermeasures Vessel",
+       "category_he": "ספינת לוחמה במוקשים",
+       "specs_en": "Length: 82.6m; Displacement: 2,800 tons; Capacity: Carries UMIS toolbox of drones.",
+       "specs_he": "אורך: 82.6 מטר; הדחק: 2,800 טון; קיבולת: נושאת את ״ארגז הכלים״ UMIS של כטב״מים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/HYsCCWoXMAAptMa.jpeg",
+     "photo_outlet": "Naval News",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Defense Aid",
+     "typeHe": "סיוע ביטחוני",
+     "tier": "brief",
+     "h": {
+      "en": "EU Releases USD 1.94 Billion Defense Tranche to Ukraine for Air Systems and Drones",
+      "he": "האיחוד האירופי מאשר סיוע ביטחוני בסך 1.94 מיליארד דולר לאוקראינה עבור מערכות אוויר וכטב״מים."
+     },
+     "s": {
+      "en": "The European Commission has allocated EUR 1.79 billion (USD 1.94 billion) to support Ukraine's immediate requirements for air defense and uncrewed systems.",
+      "he": "הנציבות האירופית הקצתה 1.79 מיליארד אירו (1.94 מיליארד דולר) לתמיכה בדרישות המיידיות של אוקראינה להגנה אווירית ומערכות בלתי מאוישות."
+     },
+     "src": [
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/eu-ukraine-defence-tranche/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 50.5894,
+      "lng": 30.5442,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1200__a2",
+       "name_en": "Defense Aid",
+       "name_he": "סיוע ביטחוני",
+       "manufacturer": "EU",
+       "country": "EU",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Training",
+     "typeHe": "הדרכה",
+     "tier": "brief",
+     "h": {
+      "en": "UK Begins Training Ukrainian Pilots as Military Flight Instructors",
+      "he": "בריטניה החלה בהכשרת טייסים אוקראינים כמדריכי טיסה צבאיים."
+     },
+     "s": {
+      "en": "The UK is training experienced Ukrainian pilots to become instructors for both fixed-wing and helicopter platforms to build long-term indigenous training capacity.",
+      "he": "בריטניה מכשירה טייסים אוקראינים מנוסים לשמש כמדריכים עבור פלטפורמות כנף קבועה ומסוקים, במטרה לבנות יכולת הדרכה מקומית ארוכת טווח."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/uk-trains-ukrainian-flight-instructors/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2024/08/ukraine-f-16-jets.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 51.5328,
+      "lng": -0.0657,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1200__b2",
+       "name_en": "Training",
+       "name_he": "הדרכה",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 2 briefly noted.",
+     "Country focus: India (C1), Australia (C2) included.",
+     "Deduplication: Talon (B1) treated as UPDATE due to new technical details on autonomous takeoff."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: הודו (C1), אוסטרליה (C2) נכללו.",
+     "מניעת כפילויות: ה-Talon (B1) טופל כעדכון (UPDATE) בשל פרטים טכניים חדשים על המראה אוטונומית."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational results of APKWS against Houthi or Russian-origin drones in the Middle East.",
+     "Further range extension tests for the BrahMos missile in India.",
+     "Progress of the DART AE 3D-printed hypersonic vehicle toward Mach 7 targets.",
+     "Integration of autonomous 'toolbox' systems on the Belgian rMCM vessel Brugge."
+    ],
+    "he": [
+     "תוצאות מבצעיות של ה-APKWS נגד כטב״מים מתוצרת חות׳ית או רוסית במזרח התיכון.",
+     "ניסויי הרחבת טווח נוספים עבור טיל ה-BrahMos בהודו.",
+     "התקדמות כלי הטיס ההיפר-קולי המודפס DART AE לעבר יעדי 7 מאך.",
+     "שילוב מערכות ״ארגז הכלים״ האוטונומיות בספינה הבלגית Brugge."
+    ]
+   },
+   "edition_key": "2026-12-08-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3921.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "British Typhoons get APKWS rockets to shoot down drones",
+     "caption_he": "מטוסי טייפון של חיל האוויר המלכותי פורסים רקטות APKWS מונחות לייזר ליירוט כטב״מים בעלות נמוכה",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "british typhoons get apkws rockets to shoot down drones",
+     "context_reason": "Article photo matched keywords: rockets, drones, apkws, typhoon",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-08-1200/A1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3920.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Australian 3D-printed hypersonic aircraft gets second Pentagon deal",
+     "caption_he": "חברת הזנק (סטארטאפ) ביטחונית / חלל האוסטרלית Hypersonix זוכה בחוזה שני מהפנטגון עבור ה-DART AE המודפס בתלת-ממד",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Hypersonix DART AE hypersonic test vehicle",
+     "context_reason": "The image depicts the DART AE hypersonic test vehicle, which is the specific subject of the news article.",
+     "dimensions": "1400x892",
+     "local_src": "img/2026-12-08-1200/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/HYsCCWoXMAAptMa.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "Belgian Navy’s 3rd rMCM Vessel Brugge Completes First Sea Trials",
+     "caption_he": "ספינת ה-rMCM השלישית של הצי הבלגי, Brugge, השלימה ניסויים ימיים ראשונים.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "View from the deck of a naval vessel during sea trials",
+     "context_reason": "The image shows the deck and weapon system of a naval vessel at sea, which is consistent with the context of the Brugge (M942) mine countermeasures vessel undergoing sea trials.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-08-1200/D1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2024/08/ukraine-f-16-jets.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "UK Begins Training Ukrainian Pilots as Military Flight Instructors",
+     "caption_he": "בריטניה החלה בהכשרת טייסים אוקראינים כמדריכי טיסה צבאיים.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Two fighter jets flying in formation",
+     "context_reason": "The image depicts fighter jets, which are directly relevant to the story about training Ukrainian pilots on fixed-wing platforms.",
+     "dimensions": "1213x718",
+     "local_src": "img/2026-12-08-1200/B2.jpg"
+    }
+   }
+  },
   "2026-12-08-1130": {
    "date": "2026-12-08",
    "slot": "1130",
@@ -156242,6 +156786,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/uk-to-test-talon-drone-wingman-for-its-f-35-fighter-jets/"
       }
      ],
      "note": {
@@ -156301,7 +156849,7 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-07-2200"
      ],
@@ -156317,8 +156865,8 @@ window.DEFENSE_BRIEF_FEED = {
      "also": [
       {
        "h": {
-        "en": "UPDATE: Royal Navy Confirms 2027 Flight Deck Launch Trials for Northrop Grumman Talon Jet CCA",
-        "he": "עדכון: הצי המלכותי הבריטי מאשר ניסויי המראה מנושאת מטוסים לכטב״ם הקרב השיתופי (CCA) מסוג Talon ב-2027."
+        "en": "Royal Navy Confirms Autonomous Talon CCA Launch from Unmodified Carrier Deck",
+        "he": "הצי המלכותי מאשר שיגור אוטונומי של כטב״ם ליווי קרבי (CCA) מדגם Talon מסיפון נושאת מטוסים לא משודרג."
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-07-2200"
