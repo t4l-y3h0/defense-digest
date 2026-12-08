@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1200",
+ "updated_at": "2026-12-08-1300",
  "dates": [
+  "2026-12-08-1300",
   "2026-12-08-1200",
   "2026-12-08-1130",
   "2026-12-08-1000",
@@ -4932,6 +4933,911 @@
   }
  ],
  "digests": {
+  "2026-12-08-1300": {
+   "date": "2026-12-08",
+   "slot": "1300",
+   "wstart": "2026-12-08T10:03:00Z",
+   "wend": "2026-12-08T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "L3Harris secures a USD 500 million US Army contract for advanced electro-optical/infrared counter-drone sensors.",
+      "The UK Royal Navy unveils Project Mako, a rapidly deployable autonomous system for maritime mine neutralization.",
+      "Germany provides technical details on the IRIS-T SLS air defense system, featuring integrated secondary C-UAS weaponry."
+     ],
+     "he": [
+      "חברת L3Harris זכתה בחוזה של צבא ארה״ב בשווי 500 מיליון דולר לאספקת חיישנים אלקטרו-אופטיים/אינפרא-אדום (EO/IR) מתקדמים להגנה נגד כטב״מים.",
+      "הצי המלכותי הבריטי חשף את פרויקט 'מאקו' (Mako) – מערכת אוטונומית בפריסה מהירה לנטרול מוקשים ימיים.",
+      "גרמניה חושפת פרטים טכניים על מערכת ההגנה האווירית IRIS-T SLS, הכוללת חימוש משני משולב להגנה נגד כטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "L3Harris Wins USD 500M US Army Contract for Counter-Drone Sensors",
+      "he": "חברת L3Harris זכתה בחוזה של צבא ארה״ב בשווי 500 מיליון דולר לאספקת חיישנים להגנה נגד כטב״מים."
+     },
+     "s": {
+      "en": "L3Harris has been awarded a major framework contract to supply electro-optical and infrared (EO/IR) sensors for the US Army's multi-layered drone defense systems.",
+      "he": "חברת L3Harris זכתה בחוזה מסגרת משמעותי לאספקת חיישנים אלקטרו-אופטיים ואינפרא-אדום (EO/IR) עבור מערכות ההגנה האווירית הרב-שכבתיות של צבא ארה״ב נגד כטב״מים."
+     },
+     "what": {
+      "en": "The US Army selected L3Harris to provide advanced sensor suites designed to detect, track, and identify small unmanned aerial systems (sUAS). The contract, valued at up to USD 500 million, focuses on enhancing the situational awareness and targeting capabilities of ground-based air defense units facing evolving drone threats.",
+      "he": "צבא ארה״ב בחר ב-L3Harris לאספקת חליפות חיישנים מתקדמות המיועדות לגילוי, מעקב וזיהוי של כלי טיס בלתי מאוישים קטנים (sUAS). החוזה, ששוויו עד 500 מיליון דולר, מתמקד בשיפור המודעות המצבית ויכולות סגירת המעגל של יחידות הגנה אווירית קרקעיות המתמודדות עם איומי כטב״ם מתפתחים."
+     },
+     "figs": {
+      "seller": "L3Harris",
+      "buyer": "US Army",
+      "item": "EO/IR Counter-Drone Sensors",
+      "val": "USD 500M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: L3Harris · buyer: US Army · item: EO/IR Counter-Drone Sensors · val: USD 500M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: L3Harris · רוכש/מפעיל: US Army · מערכת/פרויקט: EO/IR Counter-Drone Sensors · היקף: USD 500M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "This contract underscores the US Army's urgent shift toward industrial-scale procurement of C-UAS capabilities, moving beyond rapid prototyping to sustained fleet integration.",
+      "he": "חוזה זה מדגיש את המעבר הדחוף של צבא ארה״ב לרכש בקנה מידה תעשייתי של יכולות הגנה נגד כטב״מים, תוך מעבר מאבות-טיפוס מהירים לשילוב מבצעי מתמשך בצי הכלים."
+     },
+     "israel": {
+      "en": "L3Harris maintains extensive partnerships with Israeli defense firms and provides EO/IR components (such as Wescam systems) used by the IDF for reconnaissance and strike platforms.",
+      "he": "ל-L3Harris שותפויות נרחבות עם חברות ביטחוניות ישראליות, והיא מספקת רכיבי EO/IR (כגון מערכות Wescam) המשמשים את צה״ל בפלטפורמות איסוף ותקיפה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/l3harris-us-army-counter-drone-sensors/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "L3Harris EO/IR Sensor Suite",
+       "name_he": "חליפת חיישני EO/IR של L3Harris",
+       "manufacturer": "L3Harris",
+       "country": "USA",
+       "category_en": "Target Acquisition & Surveillance",
+       "category_he": "רכישת מטרות ותצפית",
+       "specs_en": "High-definition thermal imaging; automated target recognition (ATR); integrated laser rangefinder.",
+       "specs_he": "דימות תרמי ברזולוציה גבוהה; זיהוי מטרות אוטומטי (ATR); מד טווח לייזר משולב."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/WESCAM-500M-1024x574.avif",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Germany Details IRIS-T SLS Turret with Integrated C-UAS Secondary Armament",
+      "he": "גרמניה חושפת פרטים על צריח ה-IRIS-T SLS הכולל חימוש משני להגנה נגד כטב״מים."
+     },
+     "s": {
+      "en": "New technical details reveal the IRIS-T SLS air defense vehicle features a Rheinmetall RCWS 320 for close-in drone defense alongside its primary missiles.",
+      "he": "פרטים טכניים חדשים חושפים כי רכב ההגנה האווירית IRIS-T SLS כולל עמדת נשק נשלטת מרחוק (RCWS) מדגם 320 של ריינמטאל להגנה קרובה נגד כטב״מים, לצד הטילים העיקריים."
+     },
+     "what": {
+      "en": "The IRIS-T SLS (Surface Launched Short Range) system, presented in Lüneburg, features a turret equipped with four Diehl Defense missiles. Crucially, it incorporates a Rheinmetall RCWS 320 C-UAS station on the right side of the roof for self-protection against small drones. The system also utilizes a modular reload concept to maintain high operational tempo.",
+      "he": "מערכת ה-IRIS-T SLS (שיגור קרקעי לטווח קצר), שהוצגה בלונבורג, כוללת צריח המצויד בארבעה טילי Diehl Defense. באופן משמעותי, היא משלבת עמדת RCWS 320 להגנה נגד כטב״מים בצד הימני של הגג להגנה עצמית מפני רחפנים קטנים. המערכת משתמשת גם בקונספט טעינה מחדש מודולרי לשמירה על קצב מבצעי גבוה."
+     },
+     "figs": {
+      "seller": "Diehl Defense / Rheinmetall",
+      "buyer": "Bundeswehr",
+      "item": "IRIS-T SLS Air Defense System",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: Diehl Defense / Rheinmetall · buyer: Bundeswehr · item: IRIS-T SLS Air Defense System · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Diehl Defense / Rheinmetall · רוכש/מפעיל: הבונדסוור (Bundeswehr) · מערכת/פרויקט: מערכת הגנה אווירית IRIS-T SLS · תאריך עסקה: 07/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The integration of a dedicated C-UAS machine gun station on a primary SAM platform reflects the lessons of the Ukraine conflict, where high-value air defense assets require organic protection against low-cost loitering munitions.",
+      "he": "שילוב עמדת מקלע ייעודית להגנה נגד כטב״מים על פלטפורמת נ״מ עיקרית משקף את לקחי הלחימה באוקראינה, שבה נכסי הגנה אווירית יקרי ערך זקוקים להגנה אורגנית מפני חימוש משוטט זול."
+     },
+     "israel": {
+      "en": "The IRIS-T system is a competitor to Israel's SPYDER system, though German-Israeli cooperation in air defense remains strong through the Arrow 3 program.",
+      "he": "מערכת ה-IRIS-T מתחרה במערכת ה-SPYDER הישראלית, אם כי שיתוף הפעולה הגרמני-ישראלי בהגנה אווירית נותר איתן דרך תוכנית ה'חץ 3'."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/flarakpanzer-iris-t-sls-details-zur-zweitbewaffnung-und-zum-nachladekonzept/"
+      }
+     ],
+     "geo": {
+      "lat": 53.2464,
+      "lng": 10.4115,
+      "label_en": "Lüneburg, Germany",
+      "label_he": "לונבורג, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "IRIS-T SLS",
+       "name_he": "IRIS-T SLS",
+       "manufacturer": "Diehl Defense",
+       "country": "Germany",
+       "category_en": "Short-Range Air Defense (SHORAD)",
+       "category_he": "הגנה אווירית לטווח קצר (SHORAD)",
+       "specs_en": "4x IRIS-T missiles; integrated RCWS 320 C-UAS; tracked or wheeled chassis compatibility.",
+       "specs_he": "4 טילי IRIS-T; עמדת RCWS 320 C-UAS משולבת; תאימות לשילדה זחלית או גלגלית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/FlaRakPanzer-IRIS-T-SLS_Bilder_hartpunkt_Lars-Hoffmann.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "UK Royal Navy Readies Project 'Mako' Autonomous Mine Neutralization System",
+      "he": "הצי המלכותי הבריטי מכין את פרויקט 'מאקו' לנטרול מוקשים אוטונומי."
+     },
+     "s": {
+      "en": "The Royal Navy has demonstrated a new autonomous mine counter-measures system pairing Vahana USVs with Rovtech Valor submersibles.",
+      "he": "הצי המלכותי הבריטי הדגים מערכת אוטונומית חדשה לנטרול מוקשים המשלבת כלי שיט בלתי מאוישים (כשב״ם) מסוג Vahana עם כלי שיט תת-ימיים בלתי מאוישים מסוג Rovtech Valor."
+     },
+     "what": {
+      "en": "Project Mako is a rapidly fielded autonomous mine counter-measures (MCM) 'system of systems'. It utilizes the Vahana Uncrewed Surface Vessel (USV) to transport and deploy the Rovtech Valor Remotely Operated Vehicle (ROV). The system is designed to identify and neutralize sea mines without putting human divers or crewed vessels at risk.",
+      "he": "פרויקט 'מאקו' הוא 'מערכת של מערכות' אוטונומית לנטרול מוקשים ימיים (MCM) בפריסה מהירה. המערכת משתמשת בכלי שיט בלתי מאויש (USV) מסוג Vahana להובלה ופריסה של כלי רכב תת-ימי המופעל מרחוק (ROV) מסוג Rovtech Valor. המערכת נועדה לזהות ולנטרל מוקשים ימיים מבלי לסכן צוללנים אנושיים או כלי שיט מאוישים."
+     },
+     "figs": {
+      "seller": "Rovtech / Various",
+      "buyer": "Royal Navy",
+      "item": "Project Mako MCM System",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Rovtech / Various · buyer: Royal Navy · item: Project Mako MCM System · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Rovtech / Various · רוכש/מפעיל: Royal Navy · מערכת/פרויקט: Project Mako MCM System · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "This represents a shift toward 'off-board' mine warfare, where autonomous mother-ships deploy smaller robotic effectors, significantly increasing the speed and safety of clearing strategic waterways.",
+      "he": "זהו ייצוג של המעבר ללוחמת מוקשים 'מחוץ לסיפון', שבה ספינות-אם אוטונומיות פורסות אפקטורים רובוטיים קטנים יותר, מה שמגדיל משמעותית את המהירות והבטיחות של טיהור נתיבי מים אסטרטגיים."
+     },
+     "israel": {
+      "en": "Israel's Elbit Systems produces the Seagull USV, a direct technological peer to the Vahana/Mako system used for similar MCM missions.",
+      "he": "אלביט מערכות הישראלית מייצרת את ה-Seagull USV, מקבילה טכנולוגית ישירה למערכת Vahana/Mako המשמשת למשימות MCM דומות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/"
+      }
+     ],
+     "geo": {
+      "lat": 50.8126,
+      "lng": -1.1085,
+      "label_en": "Portsmouth, UK",
+      "label_he": "פורטסמות', בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Rovtech Valor ROV",
+       "name_he": "Rovtech Valor ROV",
+       "manufacturer": "Rovtech Solutions",
+       "country": "UK",
+       "category_en": "Remotely Operated Vehicle (ROV)",
+       "category_he": "כלי רכב המופעל מרחוק (ROV)",
+       "specs_en": "High-bandwidth fiber optic tether; multi-sensor payload; autonomous station-keeping.",
+       "specs_he": "סיב אופטי ברוחב פס גבוה; מטען ייעודי מרובה חיישנים; שמירת מיקום אוטונומית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-RN-Valor-MCM-hybrid-2-CC-MoD-26-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: UK MoD via Naval News",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Naval News",
+     "photo_caption_en": "The Rovtech Valor ROV being prepared for autonomous mine neutralization tests.",
+     "photo_caption_he": "ה-ROV מדגם Rovtech Valor בהכנות למבחני נטרול מוקשים אוטונומיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Missiles",
+     "typeHe": "טילים ימיים",
+     "h": {
+      "en": "U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake",
+      "he": "הצי האמריקאי בחן משגר סיפון אדפטיבי עם טילי ESSM בצ'יינה לייק."
+     },
+     "s": {
+      "en": "The U.S. Navy successfully tested BAE Systems' Adaptable Deck Launcher (ADL) to replace legacy MK 29 launchers on carriers and amphibious ships.",
+      "he": "הצי האמריקאי בחן בהצלחה את משגר הסיפון האדפטיבי (ADL) מתוצרת BAE Systems, שנועד להחליף את משגרי ה-MK 29 המיושנים על נושאות מטוסים וספינות אמפיביות."
+     },
+     "what": {
+      "en": "The test involved firing an Evolved SeaSparrow Missile (ESSM) from the ADL at the China Lake land-based range. The ADL is designed to provide a low-cost, flexible alternative to the MK 41 Vertical Launch System (VLS) for ships that cannot accommodate deep-strike cells, allowing them to carry modern defensive missiles.",
+      "he": "הניסוי כלל שיגור טיל SeaSparrow משופר (ESSM) ממשגר ה-ADL במטווח הקרקעי בצ'יינה לייק. ה-ADL תוכנן לספק חלופה גמישה וזולה למערכת השיגור האנכי (VLS) מסוג MK 41 עבור ספינות שאינן יכולות להכיל תאי שיגור עמוקים, ובכך מאפשר להן לשאת טילי הגנה מודרניים."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "US Navy",
+      "item": "Adaptable Deck Launcher (ADL)",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: BAE Systems · buyer: US Navy · item: Adaptable Deck Launcher (ADL) · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: US Navy · מערכת/פרויקט: Adaptable Deck Launcher (ADL) · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The ADL allows the Navy to upgrade the self-defense capabilities of older or smaller vessels without extensive structural modifications, ensuring they can counter modern supersonic anti-ship missiles.",
+      "he": "ה-ADL מאפשר לצי לשדרג את יכולות ההגנה העצמית של ספינות ישנות או קטנות יותר ללא שינויים מבניים נרחבים, ומבטיח את יכולתן להתמודד עם טילים מודרניים נגד ספינות במהירות על-קולית."
+     },
+     "israel": {
+      "en": "The ESSM is a key component of naval defense for many Western navies; Israel utilizes the Barak-8 and C-Dome for similar point-defense roles.",
+      "he": "ה-ESSM הוא מרכיב מרכזי בהגנה ימית עבור ציים מערביים רבים; ישראל משתמשת במערכות 'ברק-8' ו'כיפה ימית' (C-Dome) לתפקידי הגנה נקודתית דומים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake/"
+      }
+     ],
+     "geo": {
+      "lat": 35.6858,
+      "lng": -117.6911,
+      "label_en": "China Lake, California, USA",
+      "label_he": "צ'יינה לייק, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Adaptable Deck Launcher (ADL)",
+       "name_he": "משגר סיפון אדפטיבי (ADL)",
+       "manufacturer": "BAE Systems",
+       "country": "USA",
+       "category_en": "Naval Missile Launcher",
+       "category_he": "משגר טילים ימי",
+       "specs_en": "Compatible with ESSM Block 1 and 2; modular deck-mount design; reduced maintenance footprint.",
+       "specs_he": "תואם ל-ESSM בלוק 1 ו-2; עיצוב מודולרי להתקנה על הסיפון; טביעת רגל תחזוקתית מופחתת."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/U.S.-Navy-Tests-Adaptable-Deck-Launcher-with-ESSM-at-China-Lake.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "U.S. Marines Buy AI Sensor Kits for MQ-9A Reaper Fleet",
+      "he": "המארינס רוכשים ערכות חיישני בינה מלאכותית עבור צי ה-MQ-9A ריפר."
+     },
+     "s": {
+      "en": "The U.S. Marine Corps has ordered 15 AI-enabled 'Smart Sensor Payload System' kits for its Reaper drones in an USD 11.1 million deal.",
+      "he": "חיל המארינס של ארה״ב הזמין 15 ערכות 'מערכת מטען חיישן חכם' (Smart Sensor Payload System) מבוססות בינה מלאכותית עבור כטב״מי הריפר שלו, בעסקה בשווי 11.1 מיליון דולר."
+     },
+     "what": {
+      "en": "Naval Air Systems Command placed an order with General Atomics for 15 SSPS A-kits. These kits integrate AI to automate sensor management and target identification, reducing the cognitive load on operators during long-endurance surveillance missions.",
+      "he": "פיקוד המערכות האוויריות של הצי ביצע הזמנה מ-General Atomics עבור 15 ערכות SSPS. ערכות אלו משלבות בינה מלאכותית לאוטומציה של ניהול החיישנים וזיהוי מטרות, ובכך מפחיתות את העומס הקוגניטיבי על המפעילים במהלך משימות תצפית ארוכות טווח."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "US Marine Corps",
+      "item": "Smart Sensor Payload System (SSPS) Kits",
+      "val": "USD 11.1M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: General Atomics · buyer: US Marine Corps · item: Smart Sensor Payload System (SSPS) Kits · val: USD 11.1M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: חיל הנחתים של ארה״ב (USMC) · מערכת/פרויקט: ערכות מערכת חיישנים חכמים (SSPS) · היקף עסקה: 11.1 מיליון דולר · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "This procurement highlights the trend of retrofitting legacy UAV platforms with 'edge AI' to maintain relevance in data-saturated combat environments.",
+      "he": "רכש זה מדגיש את המגמה של שדרוג פלטפורמות כטב״ם ותיקות בטכנולוגיית 'בינה מלאכותית בקצה' (Edge AI) כדי לשמור על רלוונטיות בסביבות לחימה רוויות נתונים."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit and IAI are global leaders in AI-driven sensor automation for UAVs, often competing with or supplying components for similar US programs.",
+      "he": "חברות ישראליות כמו אלביט ותע״א הן מובילות עולמיות באוטומציית חיישנים מבוססת בינה מלאכותית לכטב״מים, ולעיתים קרובות מתחרות או מספקות רכיבים לתוכניות אמריקאיות דומות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-marines-buy-ai-sensor-kits-for-their-mq-9a-reaper-fleet/"
+      }
+     ],
+     "geo": {
+      "lat": 38.2683,
+      "lng": -76.4508,
+      "label_en": "NAS Patuxent River, Maryland, USA",
+      "label_he": "בסיס פטוקסנט ריבר, מרילנד, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-9A Reaper SSPS",
+       "name_he": "MQ-9A ריפר SSPS",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "AI-Enabled Sensor Suite",
+       "category_he": "חליפת חיישנים מבוססת בינה מלאכותית",
+       "specs_en": "Automated target tracking; real-time data filtering; edge-compute processing.",
+       "specs_he": "מעקב מטרות אוטומטי; סינון נתונים בזמן אמת; עיבוד נתונים בקצה המערכת."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3927.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Blog"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ET",
+     "countryHe": "אתיופיה",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Ethiopia Takes Delivery of Chinese Wing Loong III UAVs",
+      "he": "אתיופיה קיבלה משלוח של כטב״מי Wing Loong III מסין."
+     },
+     "s": {
+      "en": "Satellite imagery analysis confirms that Ethiopia has received the advanced Wing Loong III unmanned aerial vehicles from China.",
+      "he": "ניתוח תצלומי לוויין מאשר כי אתיופיה קיבלה את כלי הטיס הבלתי מאוישים המתקדמים מסוג Wing Loong III מסין."
+     },
+     "what": {
+      "en": "Imagery analysis by IISS indicates the presence of Wing Loong III UAVs at Ethiopian airbases. The Wing Loong III is a significant upgrade over previous variants, offering longer endurance, higher payload capacity, and the ability to carry a wider array of precision-guided munitions.",
+      "he": "ניתוח תמונות של מכון IISS מצביע על נוכחות כטב״מי Wing Loong III בבסיסי חיל האוויר האתיופי. ה-Wing Loong III מהווה שדרוג משמעותי לעומת גרסאות קודמות, ומציע שהייה ממושכת יותר באוויר, קיבולת מטען גבוהה יותר ויכולת לשאת מגוון רחב יותר של חימוש מונחה מדויק."
+     },
+     "figs": {
+      "seller": "AVIC / China",
+      "buyer": "Ethiopia",
+      "item": "Wing Loong III UAV",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: AVIC / China · buyer: Ethiopia · item: Wing Loong III UAV · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: AVIC / China · רוכש/מפעיל: Ethiopia · מערכת/פרויקט: Wing Loong III UAV · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The acquisition of Wing Loong III cements Ethiopia's position as a major drone power in East Africa and highlights China's continued dominance in the regional export market for high-end MALE UAVs.",
+      "he": "רכישת ה-Wing Loong III מבססת את מעמדה של אתיופיה כמעצמת כטב״מים מרכזית במזרח אפריקה ומדגישה את הדומיננטיות המתמשכת של סין בשוק הייצוא האזורי של כטב״מי MALE מתקדמים."
+     },
+     "israel": {
+      "en": "Ethiopia has historically operated Israeli-made UAVs (such as Aerostar); the shift toward Chinese platforms reflects broader geopolitical realignments in African defense procurement.",
+      "he": "אתיופיה הפעילה בעבר כטב״מים מתוצרת ישראל (כגון ה-Aerostar); המעבר לפלטפורמות סיניות משקף שינויים גיאופוליטיים רחבים יותר ברכש הביטחוני באפריקה."
+     },
+     "src": [
+      {
+       "t": "Rotorfocus / IISS",
+       "u": "https://x.com/Rotorfocus/status/2130246462457913845"
+      }
+     ],
+     "geo": {
+      "lat": 8.7234,
+      "lng": 38.9582,
+      "label_en": "Bishoftu Airbase, Ethiopia",
+      "label_he": "בסיס חיל האוויר בישופטו, אתיופיה"
+     },
+     "systems": [
+      {
+       "name_en": "Wing Loong III",
+       "name_he": "Wing Loong III",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "MALE UAV",
+       "category_he": "כטב״ם MALE",
+       "specs_en": "Intercontinental range; 16 hardpoints for munitions; satellite-link control.",
+       "specs_he": "טווח בין-יבשתי; 16 נקודות תלייה לחימוש; שליטה באמצעות ערוץ לווייני."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Laser Weapon",
+     "typeHe": "נשק לייזר",
+     "h": {
+      "en": "U.S. Air Force Buys LOCUST X3 Laser Weapon for Training",
+      "he": "חיל האוויר האמריקאי רוכש את נשק הלייזר LOCUST X3 לאימונים."
+     },
+     "s": {
+      "en": "The USAF has purchased a single LOCUST X3 laser system for USD 12.93 million to train operators and develop tactics.",
+      "he": "חיל האוויר האמריקאי רכש מערכת לייזר בודדת מסוג LOCUST X3 תמורת 12.93 מיליון דולר לצורך אימון מפעילים ופיתוח טקטיקות."
+     },
+     "what": {
+      "en": "AeroVironment (AV) announced the sale of one LOCUST X3 laser weapon to the Air Force. While the Army recently signed a massive production deal for the same system, the USAF will use this unit in New Mexico to refine how personnel operate and integrate directed-energy weapons into airbase defense.",
+      "he": "חברת AeroVironment (AV) הודיעה על מכירת מערכת נשק לייזר אחת מסוג LOCUST X3 לחיל האוויר האמריקאי. בעוד שצבא ארה״ב חתם לאחרונה על עסקת ייצור רחבת היקף לאותה מערכת, חיל האוויר ישתמש ביחידה זו בניו מקסיקו כדי לשכלל את אופן ההפעלה והשילוב של נשק אנרגיה מכוונת במערכי הגנת בסיסי טיסה."
+     },
+     "figs": {
+      "seller": "AeroVironment",
+      "buyer": "US Air Force",
+      "item": "LOCUST X3 Laser Weapon",
+      "val": "USD 12.93M",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: AeroVironment · buyer: US Air Force · item: LOCUST X3 Laser Weapon · val: USD 12.93M · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: AeroVironment · רוכש/מפעיל: US Air Force · מערכת/פרויקט: LOCUST X3 Laser Weapon · היקף: USD 12.93M · תאריך: 2026-12-07 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The purchase indicates the USAF is moving toward operationalizing laser weapons for C-UAS, focusing on the human-machine interface and tactical doctrine before full-scale deployment.",
+      "he": "הרכישה מעידה על כך שחיל האוויר האמריקאי פועל להפיכת נשק הלייזר למבצעי עבור הגנה נגד כטב״מים (C-UAS), תוך התמקדות בממשק אדם-מכונה ובפיתוח דוקטרינה טקטית לקראת פריסה רחבה."
+     },
+     "israel": {
+      "en": "Israel is a pioneer in this field with the 'Iron Beam' (Magen Or) system, which is expected to enter operational service soon.",
+      "he": "ישראל נחשבת לחלוצה בתחום זה עם מערכת 'מגן אור' (Iron Beam), הצפויה להיכנס לשירות מבצעי בקרוב."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-air-force-buys-locust-x3-laser-weapon/"
+      }
+     ],
+     "geo": {
+      "lat": 32.3333,
+      "lng": -106.4833,
+      "label_en": "White Sands Missile Range, New Mexico, USA",
+      "label_he": "מטווח הטילים וייט סנדס, ניו מקסיקו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "LOCUST X3",
+       "name_he": "LOCUST X3",
+       "manufacturer": "AeroVironment",
+       "country": "USA",
+       "category_en": "Directed Energy Weapon (DEW)",
+       "category_he": "נשק אנרגיה מכוונת (DEW)",
+       "specs_en": "High-energy laser; precision tracking; optimized for Group 1 and 2 UAS.",
+       "specs_he": "לייזר באנרגיה גבוהה; מעקב מדויק; מיועד לכטב״מים מקבוצות 1 ו-2."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3926.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Blog"
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "C-UAS Training",
+     "typeHe": "אימון נגד כטב״מים",
+     "h": {
+      "en": "Japanese Troops Practice Surviving Drone Attacks in Netted Trenches",
+      "he": "כוחות יפניים מתרגלים הישרדות מול תקיפות כטב״מים באמצעות שוחות מרושתות"
+     },
+     "s": {
+      "en": "The Japan Ground Self-Defense Force's 6th Division conducted exercises using anti-drone netting over trenches to counter small UAS threats, drawing lessons from the war in Ukraine.",
+      "he": "הדיוויזיה ה-6 של צבא יפן ביצעה תרגילים הכוללים פריסת רשתות הגנה נגד כטב״מים מעל שוחות, במטרה להתמודד עם איומי רחפנים וזאת על בסיס לקחי המלחמה באוקראינה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/japanese-troops-practice-surviving-drone-attacks-in-netted-trenches/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3925.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 35.8768,
+      "lng": 139.7408,
+      "label_en": "Japan (ATLA / Tokyo)",
+      "label_he": "יפן (ATLA / טוקיו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1300__a4",
+       "name_en": "C-UAS Training",
+       "name_he": "אימון נגד כטב״מים",
+       "manufacturer": "JP",
+       "country": "JP",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AF",
+     "countryHe": "אפגניסטן",
+     "type": "Airstrike",
+     "typeHe": "תקיפה אווירית",
+     "h": {
+      "en": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
+      "he": "אפגניסטן מדווחת: תקיפה אווירית פקיסטנית הביאה למותם של שלושה אנשי ביטחון"
+     },
+     "s": {
+      "en": "A Pakistani airstrike targeted Nimroz province in Afghanistan, reportedly in retaliation for a militant attack on a mine in Pakistan; three Afghan personnel were killed.",
+      "he": "תקיפה אווירית פקיסטנית בוצעה במחוז נימרוז שבאפגניסטן, ככל הנראה כנקמה על מתקפת חמושים נגד מכרה בפקיסטן; בתקרית נהרגו שלושה אנשי ביטחון אפגנים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/afghanistan-pakistani-airstrike/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/afghanistan-pakistani-airstrike.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.0024,
+      "lng": 34.7445,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1300__c1",
+       "name_en": "Airstrike",
+       "name_he": "תקיפה אווירית",
+       "manufacturer": "AF",
+       "country": "AF",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "A5",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aviation Safety",
+     "typeHe": "בטיחות תעופה",
+     "h": {
+      "en": "US Lawmakers Agree on ADS-B In Mandate for 2031",
+      "he": "מחוקקים בארה״ב הגיעו להסכמה על חובת התקנת מערכות ADS-B In עד שנת 2031"
+     },
+     "s": {
+      "en": "A new legislative agreement mandates that commercial aircraft and others with ADS-B Out must also be equipped with ADS-B In capability by the end of 2031 to enhance situational awareness.",
+      "he": "הסכם חקיקה חדש מחייב כלי טיס מסחריים ואחרים המצוידים במערכות ADS-B Out, להצטייד גם ביכולת ADS-B In עד סוף שנת 2031, וזאת במטרה לשפר את המודעות המצבית."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/air-transport/safety-ops-regulation/us-lawmakers-agree-ads-b-mandate"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://aviationweek.com/sites/default/files/styles/crop_freeform/public/2026-12/dca_crash_jan_29_2025_ntsb_investigation_in_hangar_2_photo_source_ntsb.jpg?itok=rRtY3ydS",
+     "photo_outlet": "Aviation Week",
+     "geo": {
+      "lat": 39.0413,
+      "lng": -76.8319,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1300__a5",
+       "name_en": "Aviation Safety",
+       "name_he": "בטיחות תעופה",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 3 briefly noted.",
+     "Country focus: Germany (A2), UK (D1), Ethiopia (B2), Japan (A4).",
+     "Deduplication: Skipped LNG tanker update and Hanwha/Safran MOU as they were in the previous archive."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
+     "מיקוד מדינות: גרמניה (A2), בריטניה (D1), אתיופיה (B2), יפן (A4).",
+     "מניעת כפילויות: עדכון מכלית ה-LNG והסכם Hanwha/Safran הושמטו כיוון שהופיעו בארכיון הקודם."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Deployment of Wing Loong III in East African border conflicts.",
+     "US Army's transition of LOCUST X3 from testing to full-scale production.",
+     "Integration of AI sensor kits across the global MQ-9 fleet.",
+     "UK Royal Navy's first operational deployment of Project Mako."
+    ],
+    "he": [
+     "פריסת Wing Loong III בסכסוכי גבול במזרח אפריקה.",
+     "מעבר מערכת ה-LOCUST X3 של צבא ארה״ב משלב הניסויים לייצור המוני.",
+     "שילוב ערכות חיישני בינה מלאכותית בצי ה-MQ-9 העולמי.",
+     "הפריסה המבצעית הראשונה של פרויקט 'מאקו' בצי המלכותי הבריטי."
+    ]
+   },
+   "edition_key": "2026-12-08-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/WESCAM-500M-1024x574.avif",
+     "outlet": "The Defense Post",
+     "caption_en": "L3Harris’ WESCAM MX-Series EO/IR sensor systems provide advanced surveillance targeting capabilities for counter-drone defense. Photo: L3Harris",
+     "caption_he": "חברת L3Harris זכתה בחוזה של צבא ארה״ב בשווי 500 מיליון דולר לאספקת חיישנים להגנה נגד כטב״מים.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Electro-optical/infrared (EO/IR) sensor feed display",
+     "context_reason": "The image shows a typical EO/IR sensor interface, which directly illustrates the technology described in the article regarding L3Harris sensor systems.",
+     "dimensions": "1024x574",
+     "local_src": "img/2026-12-08-1300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/FlaRakPanzer-IRIS-T-SLS_Bilder_hartpunkt_Lars-Hoffmann.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Der am gestrigen Montag im Rahmen der Neuaufstellung der Heeresflugabwehr in Lüneburg erstmals präsentierte FlaRakPanzer IRIS-T SLS wird neben vier Boden-Luft-Raketen von Diehl auch eine separate Waffenstation des Typs RCWS 320 C-UAS von Rheinmetall auf der rechten Seite des Turmdachs erhalten.",
+     "caption_he": "גרמניה חושפת פרטים על צריח ה-IRIS-T SLS הכולל חימוש משני להגנה נגד כטב״מים.",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRIS-T SLS air defense vehicle with RCWS 320 turret",
+     "context_reason": "The image directly depicts the IRIS-T SLS system mentioned in the headline, including a close-up inset of the specific RCWS 320 turret discussed in the article.",
+     "dimensions": "1600x822",
+     "local_src": "img/2026-12-08-1300/A2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-RN-Valor-MCM-hybrid-2-CC-MoD-26-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The Rovtech Valor ROV being prepared for autonomous mine neutralization tests.",
+     "caption_he": "ה-ROV מדגם Rovtech Valor בהכנות למבחני נטרול מוקשים אוטונומיים.",
+     "credit_en": "Photo: UK MoD via Naval News",
+     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Vahana USVs equipped with Rovtech Valor ROVs",
+     "context_reason": "The image directly depicts the Vahana USVs and Rovtech Valor submersibles mentioned in the story summary.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-08-1300/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/U.S.-Navy-Tests-Adaptable-Deck-Launcher-with-ESSM-at-China-Lake.jpg",
+     "outlet": "Naval News",
+     "caption_en": "U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake",
+     "caption_he": "הצי האמריקאי בחן משגר סיפון אדפטיבי עם טילי ESSM בצ'יינה לייק.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Missile launch from a deck launcher system",
+     "context_reason": "The image shows a missile being fired from a deck-mounted launcher, which directly corresponds to the story about the U.S. Navy testing the Adaptable Deck Launcher (ADL) with an ESSM.",
+     "dimensions": "1501x1200",
+     "local_src": "img/2026-12-08-1300/D2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3927.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. Marines buy AI sensor kits for their MQ-9A Reaper fleet",
+     "caption_he": "המארינס רוכשים ערכות חיישני בינה מלאכותית עבור צי ה-MQ-9A ריפר.",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MQ-9 Reaper drone on a flight line",
+     "context_reason": "The image depicts an MQ-9 Reaper drone, which is the exact system mentioned in the story headline and summary.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-08-1300/B1.jpg"
+    },
+    "A3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3926.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. Air Force buys LOCUST X3 laser weapon",
+     "caption_he": "חיל האוויר האמריקאי רוכש את נשק הלייזר LOCUST X3 לאימונים.",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Laser weapon system mounted on a ship deck",
+     "context_reason": "The image depicts a directed energy weapon system, which is consistent with the subject matter of the LOCUST X3 laser weapon mentioned in the article.",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-08-1300/A3.jpg"
+    },
+    "A4": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3925.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Japanese troops practice surviving drone attacks in netted trenches",
+     "caption_he": "כוחות יפניים מתרגלים הישרדות מול תקיפות כטב״מים באמצעות שוחות מרושתות",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Japanese Ground Self-Defense Force soldiers training in trenches protected by anti-drone netting",
+     "context_reason": "The image directly depicts the military exercise described in the headline and summary, showing the specific anti-drone netting over trench positions.",
+     "dimensions": "1400x905",
+     "local_src": "img/2026-12-08-1300/A4.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/afghanistan-pakistani-airstrike.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
+     "caption_he": "אפגניסטן מדווחת: תקיפה אווירית פקיסטנית הביאה למותם של שלושה אנשי ביטחון",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: afghan, afghanistan, pakistani, airstrike",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-08-1300/C1.jpg"
+    },
+    "A5": {
+     "url": "https://aviationweek.com/sites/default/files/styles/crop_freeform/public/2026-12/dca_crash_jan_29_2025_ntsb_investigation_in_hangar_2_photo_source_ntsb.jpg?itok=rRtY3ydS",
+     "outlet": "Aviation Week",
+     "caption_en": "NTSB investigators examining remnants of the aircraft involved in the mid-air collision near Washington's Reagan National Airport in January 2025. Credit: NTSB",
+     "caption_he": "מחוקקים בארה״ב הגיעו להסכמה על חובת התקנת מערכות ADS-B In עד שנת 2031",
+     "credit_en": "Photo via Aviation Week",
+     "credit_he": "תמונה דרך Aviation Week",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "ntsb investigating dca crash",
+     "context_reason": "Article photo matched keywords: the, aircraft, for",
+     "dimensions": "800x534",
+     "local_src": "img/2026-12-08-1300/A5.jpg"
+    }
+   }
+  },
   "2026-12-08-1200": {
    "date": "2026-12-08",
    "slot": "1200",
