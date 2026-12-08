@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0000",
+ "updated_at": "2026-12-09-0100",
  "dates": [
+  "2026-12-09-0100",
   "2026-12-09-0000",
   "2026-12-08-2300",
   "2026-12-08-2200",
@@ -4946,6 +4947,248 @@
   }
  ],
  "digests": {
+  "2026-12-09-0100": {
+   "date": "2026-12-09",
+   "slot": "0100",
+   "wstart": "2026-12-08T22:08:00Z",
+   "wend": "2026-12-08T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force Secretary confirms active testing of space-based weapons systems.",
+      "Lockheed Martin achieves production milestone with five GPS IIIF satellites on factory floor.",
+      "U.S. Navy leadership identifies sustainment of unmanned surface vessels as primary operational hurdle."
+     ],
+     "he": [
+      "מזכיר חיל האוויר של ארה״ב מאשר כי מתבצעים ניסויים פעילים במערכות נשק מבוססות חלל.",
+      "לוקהיד מרטין הגיעה לאבן דרך בייצור עם חמישה לווייני GPS IIIF הנמצאים כעת על רצפת הייצור.",
+      "פיקוד הצי האמריקני מזהה את תחזוקת כלי השיט הבלתי מאוישים (כשב״מים) כאתגר המבצעי העיקרי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Defense",
+     "typeHe": "הגנת חלל",
+     "h": {
+      "en": "U.S. Air Force Confirms Space Weapons Testing Amid China’s Acceleration",
+      "he": "חיל האוויר האמריקני מאשר ניסויים בנשק חלל על רקע האצת הפיתוח הסיני"
+     },
+     "s": {
+      "en": "Air Force Secretary Troy Meink confirmed the U.S. has initiated space-based weapons testing. The move is framed as necessary to secure access to critical orbital economic zones.",
+      "he": "מזכיר חיל האוויר, טרוי מיינק, אישר כי ארה״ב החלה בניסויים בנשק מבוסס חלל. המהלך מוצג כחיוני להבטחת גישה לאזורים כלכליים קריטיים במסלול סביב כדור הארץ."
+     },
+     "what": {
+      "en": "Secretary Meink stated that the U.S. is actively testing weapons in space, citing the strategic importance of orbital economic zones. This confirmation follows reports of China's own rapid acceleration in space-based military capabilities.",
+      "he": "המזכיר מיינק הצהיר כי ארה״ב בוחנת באופן פעיל נשק בחלל, תוך ציון החשיבות האסטרטגית של אזורים כלכליים במסלול. אישור זה מגיע בעקבות דיווחים על האצה מהירה של סין ביכולות צבאיות מבוססות חלל."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "USAF",
+      "item": "Space-based weapons",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "buyer: USAF · item: Space-based weapons · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: USAF · מערכת/פרויקט: Space-based weapons · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The shift signals a formalization of space as a contested warfighting domain, moving beyond surveillance to active kinetic or non-kinetic deterrence.",
+      "he": "השינוי מסמן את הפיכת החלל לזירת לחימה רשמית, מעבר למודיעין בלבד לעבר הרתעה קינטית או לא-קינטית פעילה."
+     },
+     "israel": {
+      "en": "Israel maintains close cooperation with the U.S. on space situational awareness and missile defense, which are increasingly linked to orbital security.",
+      "he": "ישראל מקיימת שיתוף פעולה הדוק עם ארה״ב בנושאי מודעות מצבית בחלל והגנה מפני טילים, הקשורים יותר ויותר לאבטחת מסלולים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0100__a1",
+       "name_en": "Space-based weapons",
+       "name_he": "Space-based weapons (הגנת חלל)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: USAF · item: Space-based weapons · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: USAF · מערכת/פרויקט: Space-based weapons · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/09/55527031747_41e1ab8c96_c.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "U.S. Air Force space operations center.",
+     "photo_caption_he": "מרכז מבצעי חלל של חיל האוויר האמריקני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Unmanned Surface Vessels",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "Navy Admiral: Sustainment of Drone Boats Remains Primary Challenge",
+      "he": "אדמירל בצי האמריקני: תחזוקת כלי שיט בלתי מאוישים נותרה האתגר המבצעי העיקרי"
+     },
+     "s": {
+      "en": "Adm. Daryl Caudle stated that while the U.S. Navy has mastered the operation of USVs, deploying and sustaining them across oceans remains a significant hurdle.",
+      "he": "האדמירל דריל קודל הצהיר כי בעוד שהצי האמריקני שולט בהפעלת כשב״מים, פריסתם ותחזוקתם לאורך אוקיינוסים נותרה מכשול משמעותי."
+     },
+     "what": {
+      "en": "The Navy is currently evaluating logistics and maintenance frameworks to support long-range deployment of autonomous surface fleets, moving beyond experimental phases to operational integration.",
+      "he": "הצי בוחן כעת מסגרות לוגיסטיות ותחזוקה לתמיכה בפריסה ארוכת טווח של ציים אוטונומיים, במעבר משלבי ניסוי לשילוב מבצעי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "US Navy",
+      "item": "USV Sustainment",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "buyer: US Navy · item: USV Sustainment · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: US Navy · מערכת/פרויקט: USV Sustainment · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Effective naval drone warfare requires not just platform capability, but a robust global supply chain for remote maintenance and repair.",
+      "he": "לוחמה ימית מבוססת כשב״מים דורשת לא רק יכולת פלטפורמה, אלא שרשרת אספקה גלובלית איתנה לתחזוקה ותיקון מרחוק."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit and IAI are leaders in autonomous naval systems, often focusing on modular maintenance solutions relevant to these challenges.",
+      "he": "חברות ישראליות כמו אלביט ותע״א הן מובילות בתחום המערכות הימיות האוטונומיות, ולעיתים קרובות מתמקדות בפתרונות תחזוקה מודולריים הרלוונטיים לאתגרים אלו."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part"
+      }
+     ],
+     "geo": {
+      "lat": 36.96,
+      "lng": -76.3,
+      "label_en": "Norfolk, USA",
+      "label_he": "נורפוק, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0100__d1",
+       "name_en": "USV Sustainment",
+       "name_he": "USV Sustainment (כלי שיט בלתי מאוישים)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: US Navy · item: USV Sustainment · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: US Navy · מערכת/פרויקט: USV Sustainment · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/06/saronic-corsair-usv-gulf-of-oman-rescue.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "Saronic Corsair USV in the Gulf of Oman.",
+     "photo_caption_he": "כלי שיט בלתי מאויש (כשב״ם) מדגם Saronic Corsair במפרץ עומאן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Houthi-Saudi reciprocal strikes in Riyadh and Yemen.",
+     "Track U.S. Congressional budget negotiations for FY27.",
+     "Observe developments in Ukraine's 'Operation Whale' tactical successes.",
+     "Follow Lockheed Martin's GPS IIIF production throughput."
+    ],
+    "he": [
+     "מעקב אחר תקיפות הדדיות בין החות'ים לסעודיה בריאד ובתימן.",
+     "מעקב אחר משא ומתן תקציבי בקונגרס האמריקני לשנת הכספים 2027.",
+     "מעקב אחר התפתחויות בהצלחות הטקטיות של אוקראינה ב-'מבצע לווייתן'.",
+     "מעקב אחר קצב הייצור של לווייני GPS IIIF של לוקהיד מרטין."
+    ]
+   },
+   "edition_key": "2026-12-09-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/09/55527031747_41e1ab8c96_c.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "U.S. Air Force space operations center.",
+     "caption_he": "מרכז מבצעי חלל של חיל האוויר האמריקני.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Air Force Secretary Troy Meink speaking at a podium",
+     "context_reason": "The image features the official mentioned in the story summary, which is appropriate for a defense news digest.",
+     "dimensions": "799x533",
+     "local_src": "img/2026-12-09-0100/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/06/saronic-corsair-usv-gulf-of-oman-rescue.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Saronic Corsair USV in the Gulf of Oman.",
+     "caption_he": "כלי שיט בלתי מאויש (כשב״ם) מדגם Saronic Corsair במפרץ עומאן.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Saronic Corsair unmanned surface vessel (USV) at sea",
+     "context_reason": "The image depicts an unmanned surface vessel, which is the exact subject matter discussed in the article regarding US Navy drone boat sustainment challenges.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-09-0100/D1.jpg"
+    }
+   }
+  },
   "2026-12-09-0000": {
    "date": "2026-12-09",
    "slot": "0000",
