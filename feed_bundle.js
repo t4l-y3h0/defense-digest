@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1400",
+ "updated_at": "2026-12-08-1500",
  "dates": [
+  "2026-12-08-1500",
   "2026-12-08-1400",
   "2026-12-08-1300",
   "2026-12-08-1200",
@@ -4934,6 +4935,673 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-1500": {
+   "date": "2026-12-08",
+   "slot": "1500",
+   "wstart": "2026-12-08T12:03:00Z",
+   "wend": "2026-12-08T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems secures USD 150 million contract for next-generation multi-channel communication systems.",
+      "India's DRDO launches strategic alliance for 5th-generation fighter aircraft engine development.",
+      "Finland announces EUR 340 million military aid package for Ukraine including air defense systems.",
+      "German Navy receives its fifth P-8A Poseidon maritime patrol aircraft."
+     ],
+     "he": [
+      "אלביט מערכות זכתה בחוזה בשווי 150 מיליון דולר לאספקת מערכות תקשורת רב-ערוציות מהדור הבא.",
+      "ה-DRDO ההודי השיק ברית אסטרטגית לפיתוח מנוע עבור מטוס הקרב מהדור החמישי.",
+      "פינלנד הכריזה על חבילת סיוע צבאי לאוקראינה בשווי 340 מיליון אירו, הכוללת מערכות הגנה אווירית.",
+      "הצי הגרמני קיבל את מטוס הסיור הימי החמישי מדגם P-8A Poseidon."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Communications",
+     "typeHe": "תקשורת",
+     "h": {
+      "en": "Elbit Systems Awarded USD 150M Contract for Multi-Channel Communication Systems",
+      "he": "אלביט מערכות זכתה בחוזה של 150 מיליון דולר למערכות תקשורת רב-ערוציות"
+     },
+     "s": {
+      "en": "Elbit Systems will supply next-generation multi-channel communication systems to an international customer under a contract valued at approximately USD 150 million. The systems are designed to provide secure, high-capacity data and voice links for modern battlefield operations.",
+      "he": "אלביט מערכות תספק מערכות תקשורת רב-ערוציות מהדור הבא ללקוח בינלאומי במסגרת חוזה בשווי של כ-150 מיליון דולר. המערכות נועדו לספק קישורי נתונים וקול מאובטחים בקיבולת גבוהה עבור פעולות בשדה הקרב המודרני."
+     },
+     "what": {
+      "en": "Elbit Systems announced on December 8, 2026, that it has been awarded contracts totaling approximately USD 150 million to supply its advanced multi-channel communication systems. These systems enable seamless interoperability between different branches of the military and support high-bandwidth applications required for network-centric warfare.",
+      "he": "חברת אלביט מערכות הודיעה ב-8 בדצמבר 2026 כי זכתה בחוזים בסך כולל של כ-150 מיליון דולר לאספקת מערכות התקשורת הרב-ערוציות המתקדמות שלה. מערכות אלו מאפשרות קישוריות חלקה בין זרועות צבא שונות ותומכות ביישומים עתירי רוחב פס הנדרשים ללוחמה מבוססת רשת."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "International Customer",
+      "item": "Multi-channel communication systems",
+      "val": "USD 150M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Elbit Systems · buyer: International Customer · item: Multi-channel communication systems · val: USD 150M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: אלביט מערכות · קונה: לקוח בינלאומי · פריט: מערכות תקשורת רב-ערוציות · שווי: 150 מיליון דולר · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "This contract reinforces Elbit's position as a global leader in tactical communications and highlights the growing demand for integrated, secure communication backbones in modern defense architectures.",
+      "he": "חוזה זה מחזק את מעמדה של אלביט כמובילה עולמית בתחום התקשורת הטקטית ומדגיש את הדרישה הגוברת לתשתיות תקשורת משולבות ומאובטחות בארכיטקטורות הגנה מודרניות."
+     },
+     "israel": {
+      "en": "Elbit Systems is a major Israeli defense contractor; the technology is developed and manufactured in Israel.",
+      "he": "אלביט מערכות היא קבלן ביטחוני ישראלי מרכזי; הטכנולוגיה מפותחת ומיוצרת בישראל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/elbit-systems-awarded-approximately-150-million-in-contracts-to-supply-next-generation-multi-channel-communication-systems-to-an-international-customer"
+      }
+     ],
+     "geo": {
+      "lat": 32.794,
+      "lng": 34.989,
+      "label_en": "Haifa, Israel",
+      "label_he": "חיפה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Multi-Channel Communication Systems",
+       "name_he": "מערכות תקשורת רב-ערוציות",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Tactical Communications",
+       "category_he": "תקשורת טקטית",
+       "specs_en": "Software-defined radio (SDR) architecture; multi-band support; high-speed data encryption.",
+       "specs_he": "ארכיטקטורת רדיו מוגדר תוכנה (SDR); תמיכה בריבוי תדרים; הצפנת נתונים במהירות גבוהה."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/e-lynx.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Propulsion",
+     "typeHe": "הנעה",
+     "h": {
+      "en": "India DRDO Launches Strategic Alliance for 5th-Generation Fighter Engine",
+      "he": "ה-DRDO ההודי משיק ברית אסטרטגית למנוע מטוס קרב דור חמישי"
+     },
+     "s": {
+      "en": "The Indian Defense Research and Development Organization (DRDO) has inaugurated a workshop to form a strategic alliance with domestic industry for developing a 5th-generation fighter aircraft engine. The initiative aims to achieve self-reliance in high-performance jet propulsion.",
+      "he": "הארגון למחקר ופיתוח ביטחוני של הודו (DRDO) חנך סדנה להקמת ברית אסטרטגית עם התעשייה המקומית לפיתוח מנוע למטוס קרב מהדור החמישי. היוזמה שואפת להשיג עצמאות בתחום הנעת סילון בעלת ביצועים גבוהים."
+     },
+     "what": {
+      "en": "Defense Secretary Rajesh Kumar Singh inaugurated the workshop at the Gas Turbine Research Establishment (GTRE) in Bangalore. The focus is on creating a collaborative framework between DRDO and Indian private industry to design and manufacture engines for the Advanced Medium Combat Aircraft (AMCA).",
+      "he": "מזכיר ההגנה ראג'ש קומאר סינג חנך את הסדנה במכון לחקר טורבינות גז (GTRE) בבנגלור. המיקוד הוא ביצירת מסגרת שיתופית בין ה-DRDO לתעשייה הפרטית ההודית לתכנון וייצור מנועים עבור מטוס הקרב הבינוני המתקדם (AMCA)."
+     },
+     "figs": {
+      "seller": "Indian Industry Alliance",
+      "buyer": "Indian Air Force",
+      "item": "5th Gen Fighter Engine",
+      "val": "TBD",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Indian Industry Alliance · buyer: Indian Air Force · item: 5th Gen Fighter Engine · val: TBD · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: ברית התעשייה ההודית · קונה: חיל האוויר ההודי · פריט: מנוע מטוס קרב מהדור החמישי · ערך: ייקבע בהמשך · תאריך_עסקה: 08/12/2026 · תאריך_דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Engine technology remains one of the most complex hurdles for India's indigenous fighter programs; this alliance marks a shift toward involving private industry in core strategic technologies.",
+      "he": "טכנולוגיית מנועים נותרה אחד המכשולים המורכבים ביותר עבור תוכניות מטוסי הקרב המקומיים של הודו; ברית זו מסמנת שינוי לכיוון שיתוף התעשייה הפרטית בטכנולוגיות ליבה אסטרטגיות."
+     },
+     "israel": {
+      "en": "Israel and India maintain deep defense ties, particularly in aerospace and engine components, which may offer future partnership opportunities.",
+      "he": "ישראל והודו מקיימות קשרים ביטחוניים עמוקים, במיוחד בתחומי התעופה ורכיבי מנועים, מה שעשוי להציע הזדמנויות לשותפות בעתיד."
+     },
+     "src": [
+      {
+       "t": "DRDO India",
+       "u": "https://x.com/DRDO_India/status/2130279533370818787"
+      }
+     ],
+     "geo": {
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "label_en": "GTRE Bangalore, India",
+      "label_he": "GTRE בנגלור, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "AMCA Engine",
+       "name_he": "מנוע AMCA",
+       "manufacturer": "GTRE / Indian Industry",
+       "country": "India",
+       "category_en": "Turbofan Engine",
+       "category_he": "מנוע טורבו-מניפה",
+       "specs_en": "Targeting 110kN thrust class; supercruise capability; low radar signature nozzle.",
+       "specs_he": "יעד לדחף של 110 קילו-ניוטון; יכולת שיוט על-קולי (Supercruise); נחיר בעל חתימת מכ״ם נמוכה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZBF5yxaIAAzMsC.jpg",
+     "photo_outlet": "DRDO India",
+     "photo_credit_en": "Photo: DRDO India",
+     "photo_credit_he": "תמונה: DRDO הודו",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Military Aid",
+     "typeHe": "סיוע צבאי",
+     "h": {
+      "en": "Finland to Provide EUR 340M Military Aid Package to Ukraine",
+      "he": "פינלנד תספק חבילת סיוע צבאי בשווי 340 מיליון אירו לאוקראינה"
+     },
+     "s": {
+      "en": "Finland has announced its 36th military aid package for Ukraine, valued at EUR 340 million. The package includes air defense equipment and other critical military hardware to bolster Ukraine's defense against Russian strikes.",
+      "he": "פינלנד הכריזה על חבילת הסיוע הצבאי ה-36 שלה לאוקראינה, בשווי 340 מיליון אירו. החבילה כוללת ציוד הגנה אווירית וחומרה צבאית קריטית אחרת לחיזוק ההגנה של אוקראינה מפני תקיפות רוסיות."
+     },
+     "what": {
+      "en": "The announcement followed a meeting between Ukrainian President Zelensky and Finnish Prime Minister Petteri Orpo in Helsinki. The aid focuses on strengthening air defense and building shelters, reflecting Ukraine's urgent needs for winter protection.",
+      "he": "ההודעה הגיעה בעקבות פגישה בין נשיא אוקראינה זלנסקי לראש ממשלת פינלנד פטרי אורפו בהלסינקי. הסיוע מתמקד בחיזוק ההגנה האווירית ובניית מקלטים, מה שמשקף את הצרכים הדחופים של אוקראינה להגנה בחורף."
+     },
+     "figs": {
+      "seller": "Finland",
+      "buyer": "Ukraine",
+      "item": "Air defense and military equipment",
+      "val": "EUR 340M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Finland · buyer: Ukraine · item: Air defense and military equipment · val: EUR 340M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Finland · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Air defense and military equipment · היקף: EUR 340M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Finland's consistent support highlights the strategic importance of Nordic allies in sustaining Ukraine's defensive capabilities through long-term equipment transfers.",
+      "he": "התמיכה העקבית של פינלנד מדגישה את החשיבות האסטרטגית של בעלות הברית הנורדיות בשימור יכולות ההגנה של אוקראינה באמצעות העברות ציוד לטווח ארוך."
+     },
+     "israel": {
+      "en": "Finland recently procured the David's Sling air defense system from Israel, showcasing the high level of trust in Israeli defense technology.",
+      "he": "פינלנד רכשה לאחרונה את מערכת ההגנה האווירית 'קלע דוד' מישראל, מה שמראה על רמת האמון הגבוהה בטכנולוגיה הביטחונית הישראלית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4192982-finland-to-provide-ukraine-with-new-eur-340m-military-aid-package-orpo.html"
+      }
+     ],
+     "geo": {
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "label_en": "Helsinki, Finland",
+      "label_he": "הלסינקי, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "Air Defense Equipment",
+       "name_he": "ציוד הגנה אווירית",
+       "manufacturer": "Various",
+       "country": "Finland",
+       "category_en": "Air Defense",
+       "category_he": "הגנה אווירית",
+       "specs_en": "Specific systems not disclosed for security reasons; includes interceptors and sensors.",
+       "specs_he": "מערכות ספציפיות לא פורסמו מטעמי אבטחה; כולל מיירטים וחיישנים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796727588-323.png",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Ukrinform"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Training Systems",
+     "typeHe": "מערכות אימון",
+     "h": {
+      "en": "Saab Wins USD 292M Contract for US Marine Corps Live Training Support",
+      "he": "סאאב זכתה בחוזה של 292 מיליון דולר לתמיכה באימונים חיים של המארינס"
+     },
+     "s": {
+      "en": "Saab Inc. has been awarded a USD 291.7 million contract to sustain live force-on-force training systems for the U.S. Marine Corps. The systems are used for combat rehearsals at bases in the United States and Japan.",
+      "he": "חברת סאאב (Saab Inc) זכתה בחוזה בשווי 291.7 מיליון דולר לתחזוקת מערכות אימון חי 'כוח מול כוח' עבור חיל הנחתים האמריקני. המערכות משמשות לחזרות קרב בבסיסים בארה״ב וביפן."
+     },
+     "what": {
+      "en": "The contract covers the maintenance and operation of the Marine Corps' tactical engagement simulation systems. These systems provide realistic feedback during field exercises, allowing Marines to practice tactics against simulated adversaries using laser-based and digital tracking technology.",
+      "he": "החוזה מכסה את התחזוקה והתפעול של מערכות סימולציית המעורבות הטקטית של חיל הנחתים. מערכות אלו מספקות משוב מציאותי במהלך תרגילי שטח, ומאפשרות לנחתים לתרגל טקטיקות נגד יריבים מדומים באמצעות טכנולוגיית מעקב מבוססת לייזר ודיגיטלית."
+     },
+     "figs": {
+      "seller": "Saab Inc.",
+      "buyer": "U.S. Marine Corps",
+      "item": "Live force-on-force training systems",
+      "val": "USD 291.7M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Saab Inc. · buyer: U.S. Marine Corps · item: Live force-on-force training systems · val: USD 291.7M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Saab Inc. · רוכש/מפעיל: U.S. Marine Corps · מערכת/פרויקט: Live force-on-force training systems · היקף: USD 291.7M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Maintaining high-fidelity training environments is essential for readiness, especially as the Marine Corps shifts its focus toward littoral operations and island-hopping scenarios in the Indo-Pacific.",
+      "he": "שמירה על סביבות אימון ברמת דיוק גבוהה חיונית למוכנות, במיוחד כאשר חיל הנחתים מעתיק את המיקוד שלו לעבר פעולות חופיות ותרחישי דילוג בין איים באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit Systems and Bagira Systems are major competitors in the global live training and simulation market.",
+      "he": "חברות ישראליות כמו אלביט מערכות ובאגירה מערכות הן מתחרות מרכזיות בשוק העולמי של אימונים חיים וסימולציות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/saab-sustain-usmc-training/"
+      }
+     ],
+     "geo": {
+      "lat": 38.4861,
+      "lng": -77.3066,
+      "label_en": "Quantico, Virginia, USA",
+      "label_he": "קוונטיקו, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Force-on-Force Training Systems",
+       "name_he": "מערכות אימון כוח מול כוח",
+       "manufacturer": "Saab",
+       "country": "Sweden / USA",
+       "category_en": "Simulation & Training",
+       "category_he": "סימולציה ואימון",
+       "specs_en": "Laser-based engagement monitoring; GPS tracking; real-time casualty assessment.",
+       "specs_he": "ניטור מעורבות מבוסס לייזר; מעקב GPS; הערכת נפגעים בזמן אמת."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/saab-marine-corps-training.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "DroneShield Expands RfRecon for Dismounted and Vehicle Operations",
+      "he": "דרונשילד מרחיבה את מערכת RfRecon למבצעים רגליים ורכובים"
+     },
+     "s": {
+      "en": "DroneShield has announced the expansion of its RfRecon wideband RF intelligence system to support dismounted, vehicle, and expeditionary operations. The system uses AI to identify and track drone signals across a broad spectrum.",
+      "he": "חברת דרונשילד (DroneShield) הודיעה על הרחבת מערכת המודיעין RfRecon רחבת הפס שלה לתמיכה במבצעים רגליים, רכובים ומשלחות. המערכת משתמשת בבינה מלאכותית לזיהוי ומעקב אחר אותות כטב״ם על פני ספקטרום רחב."
+     },
+     "what": {
+      "en": "The updated RfRecon architecture is mission-configurable, allowing it to be deployed in mobile or temporary fixed-site configurations. It integrates the RfAI-3 software engine, which provides enhanced detection capabilities for complex RF environments.",
+      "he": "ארכיטקטורת RfRecon המעודכנת ניתנת להגדרה לפי משימה, מה שמאפשר לפרוס אותה בתצורות ניידות או באתרים קבועים זמניים. היא משלבת את מנוע התוכנה RfAI-3, המספק יכולות זיהוי משופרות לסביבות RF מורכבות."
+     },
+     "figs": {
+      "seller": "DroneShield",
+      "buyer": "Global Defense Markets",
+      "item": "RfRecon C-UAS System",
+      "val": "TBD",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: DroneShield · buyer: Global Defense Markets · item: RfRecon C-UAS System · val: TBD · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: DroneShield · רוכש/מפעיל: Global Defense Markets · מערכת/פרויקט: RfRecon C-UAS System · היקף: TBD · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "As drone threats become more sophisticated and varied, the ability to detect them using passive RF sensors across different operational modes is a critical requirement for modern force protection.",
+      "he": "ככל שאיומי הכטב״ם הופכים למתוחכמים ומגוונים יותר, היכולת לזהות אותם באמצעות חיישני RF פסיביים במצבי פעולה שונים היא דרישה קריטית להגנת כוחות מודרנית."
+     },
+     "israel": {
+      "en": "Israeli companies like Netline and MCTECH specialize in similar RF-based drone detection and jamming technologies.",
+      "he": "חברות ישראליות כמו נטליין (Netline) ו-MCTECH מתמחות בטכנולוגיות דומות לזיהוי ושיבוש כטב״מים מבוססות RF."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/droneshield-expands-rfrecon-for-dismounted-vehicle-and-expeditionary-operations"
+      }
+     ],
+     "geo": {
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "label_en": "Sydney, Australia",
+      "label_he": "סידני, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "RfRecon",
+       "name_he": "RfRecon",
+       "manufacturer": "DroneShield",
+       "country": "Australia",
+       "category_en": "C-UAS / RF Intelligence",
+       "category_he": "לוחמה בכטב״ם / מודיעין RF",
+       "specs_en": "Wideband RF detection; AI-driven signal classification; mission-configurable hardware.",
+       "specs_he": "זיהוי RF רחב פס; סיווג אותות מבוסס בינה מלאכותית; חומרה ניתנת להגדרה לפי משימה."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/DroneShield-RfRecon.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BE",
+     "countryHe": "בלגיה",
+     "type": "Helicopter Maintenance",
+     "typeHe": "תחזוקת מסוקים",
+     "h": {
+      "en": "Belgium NH90 TTH Undergoes Major Disassembly for Maintenance",
+      "he": "מסוק NH90 TTH בלגי עובר פירוק משמעותי לצורכי תחזוקה"
+     },
+     "s": {
+      "en": "Images have surfaced showing a Belgian Air Force NH90 TTH (Tactical Transport Helicopter) partially disassembled for deep maintenance. The process highlights the intensive sustainment requirements for the NH90 fleet.",
+      "he": "תמונות שנחשפו מראות מסוק NH90 TTH (מסוק תובלה טקטי) של חיל האוויר הבלגי מפורק חלקית לצורך תחזוקה עמוקה. התהליך מדגיש את דרישות האחזקה האינטנסיביות של צי מסוקי ה-NH90."
+     },
+     "what": {
+      "en": "The aircraft, identified as RN-08, is undergoing scheduled heavy maintenance. This level of disassembly is required to inspect the airframe and internal systems for wear and corrosion, a known challenge for the NH90 platform in various operating environments.",
+      "he": "כלי הטיס, שזוהה כ-RN-08, עובר תחזוקה כבדה מתוכננת. רמה זו של פירוק נדרשת כדי לבדוק את גוף המטוס והמערכות הפנימיות לאיתור בלאי וקורוזיה, אתגר ידוע עבור פלטפורמת ה-NH90 בסביבות פעולה שונות."
+     },
+     "figs": {
+      "seller": "NHIndustries",
+      "buyer": "Belgium",
+      "item": "NH90 TTH Maintenance",
+      "val": "TBD",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: NHIndustries · buyer: Belgium · item: NH90 TTH Maintenance · val: TBD · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: NHIndustries · רוכש/מפעיל: Belgium · מערכת/פרויקט: NH90 TTH Maintenance · היקף: TBD · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The high maintenance burden of the NH90 has led several nations to reconsider their commitment to the platform, making efficient sustainment practices critical for remaining operators like Belgium.",
+      "he": "נטל התחזוקה הגבוה של ה-NH90 הוביל מספר מדינות לשקול מחדש את מחויבותן לפלטפורמה, מה שהופך שיטות אחזקה יעילות לקריטיות עבור מפעילים שנותרו, כמו בלגיה."
+     },
+     "israel": {
+      "en": "Israel's IAI Bedek division is a global leader in heavy maintenance and life-extension programs for various military and commercial aircraft.",
+      "he": "חטיבת בדק של התעשייה האווירית היא מובילה עולמית בתוכניות תחזוקה כבדה והארכת חיי שירות עבור כלי טיס צבאיים ואזרחיים שונים."
+     },
+     "src": [
+      {
+       "t": "Gareth Jennings",
+       "u": "https://x.com/GarethJennings3/status/2130276989965619220"
+      }
+     ],
+     "geo": {
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "NH90 TTH",
+       "name_he": "NH90 TTH",
+       "manufacturer": "NHIndustries",
+       "country": "Europe",
+       "category_en": "Tactical Transport Helicopter",
+       "category_he": "מסוק תובלה טקטי",
+       "specs_en": "Fly-by-wire controls; composite airframe; twin-engine propulsion.",
+       "specs_he": "בקרת טיסה באמצעות חוט (Fly-by-wire); גוף מטוס מחומרים מרוכבים; הנעה דו-מנועית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZBDmRkXwAAt9nB.png",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Gareth Jennings"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Naval Support",
+     "typeHe": "תמיכה ימית",
+     "h": {
+      "en": "Briefly noted: ISTEC Services Awarded Royal Navy Weapon Mount Support Deal",
+      "he": "בקצרה: חברת ISTEC Services זכתה בחוזה לתמיכה בתושבות נשק של הצי המלכותי"
+     },
+     "s": {
+      "en": "ISTEC Services will continue providing support for weapon mounts across the Royal Navy and Royal Fleet Auxiliary surface fleet.",
+      "he": "חברת ISTEC Services תמשיך לספק תמיכה עבור תושבות נשק בכל צי השטח של הצי המלכותי וצי העזר המלכותי."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/istec-services-awarded-royal-navy-weapon-mount-support-deal/"
+      }
+     ],
+     "tier": "brief",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 51.6174,
+      "lng": 0.0506,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1500__d2",
+       "name_en": "Naval Support",
+       "name_he": "תמיכה ימית",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 2 briefly noted.",
+     "Israeli industry (Elbit) prioritized.",
+     "Country focus: Germany (P-8A), India (5th Gen Engine) included."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 2 בקצרה.",
+     "תעשייה ישראלית (אלביט) תועדפה.",
+     "מיקוד מדינות: גרמניה (P-8A), הודו (מנוע דור 5) נכללו."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Development of the Indian 5th-generation fighter engine alliance.",
+     "Further details on the international customer for Elbit's communication systems.",
+     "Operational status of the LNG tanker in the Strait of Hormuz.",
+     "Integration of the fifth P-8A into German Navy operations."
+    ],
+    "he": [
+     "פיתוח ברית מנוע מטוס הקרב מהדור החמישי בהודו.",
+     "פרטים נוספים על הלקוח הבינלאומי למערכות התקשורת של אלביט.",
+     "מצבה המבצעי של מכלית ה-LNG במצר הורמוז.",
+     "שילוב מטוס ה-P-8A החמישי בפעילות הצי הגרמני."
+    ]
+   },
+   "edition_key": "2026-12-08-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/e-lynx.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Elbit Systems Awarded USD 150M Contract for Multi-Channel Communication Systems",
+     "caption_he": "אלביט מערכות זכתה בחוזה של 150 מיליון דולר למערכות תקשורת רב-ערוציות",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-08-1500/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZBF5yxaIAAzMsC.jpg",
+     "outlet": "DRDO India",
+     "caption_en": "India DRDO Launches Strategic Alliance for 5th-Generation Fighter Engine",
+     "caption_he": "ה-DRDO ההודי משיק ברית אסטרטגית למנוע מטוס קרב דור חמישי",
+     "credit_en": "Photo: DRDO India",
+     "credit_he": "תמונה: DRDO הודו",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x799",
+     "local_src": "img/2026-12-08-1500/B1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796727588-323.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Finland to provide Ukraine with new EUR 340M military aid package – Orpo",
+     "caption_he": "פינלנד תספק חבילת סיוע צבאי בשווי 340 מיליון אירו לאוקראינה",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "finland to provide ukraine with new eur 340m military aid package – orpo",
+     "context_reason": "Article photo matched keywords: 340, provide, package, finland",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-08-1500/A2.jpg"
+    },
+    "A3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/saab-marine-corps-training.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Saab Wins USD 292M Contract for US Marine Corps Live Training Support",
+     "caption_he": "סאאב זכתה בחוזה של 292 מיליון דולר לתמיכה באימונים חיים של המארינס",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US Marines conducting tactical training exercises",
+     "context_reason": "The image depicts US Marines in combat gear, which directly illustrates the 'force-on-force training' context of the Saab contract.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-08-1500/A3.jpg"
+    },
+    "A4": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/DroneShield-RfRecon.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "DroneShield Expands RfRecon for Dismounted and Vehicle Operations",
+     "caption_he": "דרונשילד מרחיבה את מערכת RfRecon למבצעים רגליים ורכובים",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: droneshield, rfrecon, drone",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-08-1500/A4.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/media/HZBDmRkXwAAt9nB.png",
+     "outlet": "Gareth Jennings",
+     "caption_en": "Belgium NH90 TTH Undergoes Major Disassembly for Maintenance",
+     "caption_he": "מסוק NH90 TTH בלגי עובר פירוק משמעותי לצורכי תחזוקה",
+     "credit_en": "Photo via Gareth Jennings",
+     "credit_he": "תמונה דרך Gareth Jennings",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "596x546",
+     "local_src": "img/2026-12-08-1500/B3.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/lng-tanker-strait-hormuz.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+     "caption_he": "בקצרה: מכלית גז טבעי (LNG) עלתה באש מפגיעת קליע במצר הורמוז",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: strait, lng, the, hormuz",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-08-1500/D1.jpg"
+    }
+   }
+  },
   "2026-12-08-1400": {
    "date": "2026-12-08",
    "slot": "1400",
@@ -46234,6 +46902,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/german-navy-takes-delivery-of-fifth-boeing-p-8a-poseidon-with-three-more-aircraft-due-by-2029/"
       }
      ],
      "geo": {
@@ -46264,12 +46936,13 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-04-2000",
       "2026-12-05-0500",
       "2026-12-05-1300",
-      "2026-12-07-1900"
+      "2026-12-07-1900",
+      "2026-12-08-1500"
      ],
      "_all_countries": [
       "de"
@@ -130977,6 +131650,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/"
+      },
+      {
        "t": "gCaptain",
        "u": "https://gcaptain.com/another-tanker-hit-in-strait-of-hormuz-as-maritime-attacks-surge-worldwide/"
       },
@@ -131002,9 +131679,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "UKMTO דיווח על מכלית שעלתה באש מפגיעת חימוש מצפון לחסאב ב-15:00Z; משמרות המהפכה טוענים למוקש ימי."
      },
      "photo": "img/j/D1.jpg",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-07-2300"
+      "2026-12-07-2300",
+      "2026-12-08-1500"
      ],
      "_all_countries": [
       "ir",
@@ -131025,6 +131703,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "sentdefender (X/Twitter)",
        "edition": "2026-12-07-2300"
+      },
+      {
+       "h": {
+        "en": "Briefly noted: LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+        "he": "בקצרה: מכלית גז טבעי (LNG) עלתה באש מפגיעת קליע במצר הורמוז"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-1500"
       }
      ],
      "geo": {
