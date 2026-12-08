@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-evening",
+ "updated_at": "2026-12-09-0000",
  "dates": [
+  "2026-12-09-0000",
   "2026-12-08-2300",
   "2026-12-08-2200",
   "2026-12-08-2100",
@@ -4945,6 +4946,250 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-0000": {
+   "date": "2026-12-09",
+   "slot": "0000",
+   "wstart": "2026-12-08T12:08:00Z",
+   "wend": "2026-12-08T22:08:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Vantor's 'Space Sentry' reveals detailed imagery of China's reusable spaceplane payload bay.",
+      "Ukrainian PM and German Ambassador discuss expanded air defense and joint production.",
+      "Saab secures USD 292M contract for USMC training systems.",
+      "China targets mass production of Shahed-like drones at automotive scale."
+     ],
+     "he": [
+      "מערכת 'Space Sentry' של חברת Vantor חושפת תמונות מפורטות של תא המטען במטוס החלל הרב-פעמי הסיני.",
+      "ראש ממשלת אוקראינה ושגריר גרמניה דנים בהרחבת ההגנה האווירית ובייצור משותף.",
+      "חברת Saab זכתה בחוזה בשווי 292 מיליון דולר עבור מערכות אימון של חיל הנחתים האמריקני.",
+      "סין מכוונת לייצור המוני של כטב״מים דמויי שאהד בקנה מידה של תעשיית הרכב."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukraine and Germany Discuss Air Defense Expansion and Joint Production",
+      "he": "אוקראינה וגרמניה דנות בהרחבת ההגנה האווירית ובייצור משותף."
+     },
+     "s": {
+      "en": "Ukrainian Prime Minister Sergii Koretskyi met with German Ambassador Boris Ruge to coordinate air defense reinforcements. The talks focused on accelerating joint defense industrial initiatives.",
+      "he": "ראש ממשלת אוקראינה, דניס שמיהל, נפגש עם שגריר גרמניה, מרטין יגר, לתיאום תגבור מערכי ההגנה האווירית. השיחות התמקדו בהאצת יוזמות תעשייתיות-ביטחוניות משותפות."
+     },
+     "what": {
+      "en": "The meeting addressed the urgent need for enhanced air defense capabilities in Ukraine and explored frameworks for localizing defense production in partnership with German firms.",
+      "he": "הפגישה עסקה בצורך הדחוף בשיפור יכולות ההגנה האווירית באוקראינה ובבחינת מסגרות ללוקליזציה של ייצור ביטחוני בשיתוף פעולה עם חברות גרמניות."
+     },
+     "figs": {
+      "seller": "Germany",
+      "buyer": "Ukraine",
+      "item": "Air Defense Systems",
+      "val": "TBD",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Germany · buyer: Ukraine · item: Air Defense Systems · val: TBD · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Germany · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Air Defense Systems · היקף: TBD · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Strengthening Ukrainian air defense remains a critical priority for NATO-aligned nations to counter persistent Russian missile and drone strikes.",
+      "he": "חיזוק ההגנה האווירית האוקראינית נותר עדיפות קריטית עבור מדינות נאט״ו כדי להתמודד עם מתקפות הטילים והכטב״מים הרוסיות הבלתי פוסקות."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4193184-ukrainian-pm-german-ambassador-discuss-strengthening-air-defense-joint-defense-production.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796758117-597.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Ukrainian PM and German Ambassador meeting.",
+     "photo_caption_he": "פגישת ראש ממשלת אוקראינה ושגריר גרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0000__a1",
+       "name_en": "Air Defense Systems",
+       "name_he": "Air Defense Systems (הגנה אווירית)",
+       "manufacturer": "Germany",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Germany · buyer: Ukraine · item: Air Defense Systems · val: TBD · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "יצרן/ספק: Germany · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Air Defense Systems · היקף: TBD · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "UAV Production",
+     "typeHe": "ייצור כטב״מים",
+     "h": {
+      "en": "China Targets Automotive-Scale Production for New Shahed-Like Drones",
+      "he": "סין מכוונת לייצור המוני של כטב״מים דמויי שאהד בקנה מידה של תעשיית הרכב."
+     },
+     "s": {
+      "en": "China is developing two new models of Shahed-like attack drones with the goal of reaching an annual production capacity of 100,000 units. The strategy leverages automotive manufacturing techniques.",
+      "he": "סין מפתחת שני דגמים חדשים של כטב״מים תוקפים דמויי שאהד במטרה להגיע ליכולת ייצור שנתית של 100,000 יחידות. האסטרטגיה מנצלת טכניקות ייצור מעולם הרכב."
+     },
+     "what": {
+      "en": "The initiative aims to revolutionize drone warfare by applying mass-production efficiencies to loitering munitions, significantly lowering unit costs.",
+      "he": "היוזמה נועדה לחולל מהפכה בלוחמת הכטב״מים באמצעות יישום יעילות של ייצור המוני על חימוש משוטט, דבר המפחית משמעותית את עלות היחידה."
+     },
+     "figs": {
+      "seller": "China",
+      "buyer": "N/A",
+      "item": "Shahed-like Drones",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: China · item: Shahed-like Drones · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: China · מערכת/פרויקט: Shahed-like Drones · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The shift to automotive-scale production of loitering munitions poses a significant challenge to existing air defense inventories globally.",
+      "he": "המעבר לייצור חימוש משוטט בהיקפים של תעשיית הרכב מציב אתגר משמעותי למערכי ההגנה האווירית הקיימים ברחבי העולם."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Cloud-Shadow-200.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "Conceptual rendering of Chinese drone production.",
+     "photo_caption_he": "הדמיה קונספטואלית של ייצור כטב״מים בסין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0000__b2",
+       "name_en": "Shahed-like Drones",
+       "name_he": "Shahed-like Drones (ייצור כטב״מים)",
+       "manufacturer": "China",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: China · item: Shahed-like Drones · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "יצרן/ספק: China · מערכת/פרויקט: Shahed-like Drones · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Chinese drone production output rates.",
+     "Track German-Ukrainian defense industrial cooperation.",
+     "Observe Vantor's future orbital monitoring releases.",
+     "Follow USMC training system integration progress."
+    ],
+    "he": [
+     "מעקב אחר קצב הייצור של כטב״מים סיניים.",
+     "מעקב אחר שיתוף הפעולה הביטחוני-תעשייתי בין גרמניה לאוקראינה.",
+     "מעקב אחר פרסומים עתידיים של Vantor בנושאי ניטור מסלולי.",
+     "מעקב אחר התקדמות הטמעת מערכות האימון של חיל הנחתים."
+    ]
+   },
+   "edition_key": "2026-12-09-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796758117-597.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian PM and German Ambassador meeting.",
+     "caption_he": "פגישת ראש ממשלת אוקראינה ושגריר גרמניה.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Diplomatic meeting between Ukrainian and German officials",
+     "context_reason": "The image shows a formal meeting between Ukrainian and German representatives, which directly corresponds to the story about bilateral defense discussions.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-0000/A1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Cloud-Shadow-200.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Conceptual rendering of Chinese drone production.",
+     "caption_he": "הדמיה קונספטואלית של ייצור כטב״מים בסין.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Multiple Chinese-made Shahed-style loitering munitions displayed in a row",
+     "context_reason": "The image directly depicts the specific type of military hardware (Shahed-like drones) discussed in the article, illustrating the scale of production mentioned.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-09-0000/B2.jpg"
+    }
+   }
+  },
   "2026-12-08-2300": {
    "date": "2026-12-08",
    "slot": "2300",
@@ -6887,7 +7132,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "std",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -6907,7 +7152,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Platform: Space Sentry (built on Tensorglobe) • Imagery Satellites: WorldView-2 (196 km range, Nov 23) & WorldView-3 (121 km range, 6.1 cm SSD, Nov 30) • Target: Chinese reusable experimental spaceplane (Mission 4, launched Feb 7, 2026) • Bay Dimensions: ~1 m × 2.5 m × ~1 m deep • Solar Array: ~2.8 m × 2.8 m (appears stowed inside bay) • Report Date: 2026-12-08.",
-      "he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬."
+      "he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬.",
+      "item": "Space Surveillance Data"
      },
      "why": {
       "en": "Demonstrates high-resolution commercial space-domain awareness (SDA) capable of resolving internal payload-bay geometry and mission-architecture shifts on secretive adversarial orbital vehicles.",
@@ -6925,6 +7171,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Aviationist",
        "u": "https://theaviationist.com/2026/12/08/heres-our-first-look-inside-the-open-payload-bay-of-chinas-reusable-spaceplane/"
+      },
+      {
+       "t": "JosephHDempsey",
+       "u": "https://x.com/JosephHDempsey/status/2130324660596117655"
       }
      ],
      "note": {
@@ -6953,6 +7203,29 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Platform: Space Sentry (built on Tensorglobe) • Imagery Satellites: WorldView-2 (196 km range, Nov 23) & WorldView-3 (121 km range, 6.1 cm SSD, Nov 30) • Target: Chinese reusable experimental spaceplane (Mission 4, launched Feb 7, 2026) • Bay Dimensions: ~1 m × 2.5 m × ~1 m deep • Solar Array: ~2.8 m × 2.8 m (appears stowed inside bay) • Report Date: 2026-12-08.",
        "specs_he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-0000"
+     ],
+     "_all_countries": [
+      "cn",
+      "us"
+     ],
+     "_merged_facts": [
+      "Vantor launched Space Sentry Dec 8 (15:21Z–17:56Z) and released WorldView-2/3 non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay and ~2.8 m × 2.8 m solar array inside China's reusable orbital spaceplane.",
+      "New imagery from the Space Sentry satellite confirms the dimensions of the payload bay on China's reusable spaceplane. The bay measures approximately 1m x 2.5m x 1m.",
+      "Vantor released high-resolution imagery showing the open payload bay and a 2.8m solar array, providing unprecedented technical insight into the spaceplane's configuration."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Vantor 'Space Sentry' Imagery Reveals China's Spaceplane Payload Bay",
+        "he": "עדכון: תמונות 'Space Sentry' של Vantor חושפות את תא המטען של מטוס החלל הסיני."
+       },
+       "t": "JosephHDempsey",
+       "edition": "2026-12-09-0000"
       }
      ]
     }
@@ -12267,6 +12540,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/saab-to-support-u-s-marine-corps-live-training-through-2031-under-contract-worth-up-to-291-6-million/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/saab-us-marine-corps-training-contract/"
       }
      ],
      "geo": {
@@ -12293,9 +12570,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "The Defense Post",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-08-2300"
+      "2026-12-08-2300",
+      "2026-12-09-0000"
      ],
      "_all_countries": [
       "us"
@@ -12304,6 +12582,16 @@ window.DEFENSE_BRIEF_FEED = {
       "Saab Inc. has been awarded a USD 291.7 million contract to sustain live force-on-force training systems for the U.S. Marine Corps. The systems are used for combat rehearsals at bases in the United States and Japan.",
       "Saab has been awarded a contract worth up to USD 291.6 million to upgrade and sustain the U.S. Marine Corps' live-training systems through 2031.",
       "The U.S. Department of Defense awarded Saab a lifecycle sustainment contract for the Marine Corps' FoFTS-Next (Force-on-Force Training Systems) program. The contract covers the period from 2027 to 2031 and focuses on upgrading live-training infrastructure."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Saab Wins USD 292M Contract for US Marine Corps Training Systems",
+        "he": "סאאב (Saab) זכתה בחוזה בהיקף 292 מיליון דולר עבור מערכות אימון של חיל הנחתים האמריקני."
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-09-0000"
+      }
      ]
     },
     {
@@ -13816,6 +14104,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/08/l3harris-us-army-counter-drone-sensors/"
+      },
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/l3harris-us-army-counter-drone-sensors/"
       }
      ],
      "geo": {
@@ -13841,7 +14133,19 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "The Defense Post"
+     "photo_outlet": "The Defense Post",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-0000"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "L3Harris has been awarded a major framework contract to supply electro-optical and infrared (EO/IR) sensors for the US Army's multi-layered drone defense systems.",
+      "L3Harris Technologies has secured an IDIQ contract worth up to USD 500 million to supply WESCAM MX-Series EO/IR targeting systems. The sensors will support the U.S. Army's 'Domestic Shield' counter-unmanned aerial systems (C-UAS) architecture.",
+      "The contract focuses on delivering high-performance electro-optical and infrared sensors to detect, track, and identify small unmanned aerial systems. This is part of a broader effort to enhance domestic and expeditionary counter-drone capabilities."
+     ]
     },
     {
      "id": "A2",
@@ -18313,6 +18617,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/u-s-army-turns-black-hawk-into-self-flying-helicopter-able-to-fly-missions-without-a-crew/"
       },
       {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/"
+      },
+      {
        "t": "Defense WarRoom",
        "u": "https://defensewarroom.com/2026/12/08/army-autonomous-black-hawk-redstone-mission/"
       }
@@ -18346,8 +18654,9 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-09-0000",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -18355,8 +18664,8 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "_merged_facts": [
       "A U.S. Army Black Hawk helicopter successfully completed a two-hour autonomous mission without human intervention. The platform demonstrated capabilities including terrain-following flight and automated landing.",
-      "Disclosed Dec 8, a U.S. Army optionally piloted RUC-60 Black Hawk conversion led by Near Earth Autonomy completed a two-hour autonomous BVLOS takeoff, terrain-following, hazard-avoiding landing mission supervised from >45 nm away at Redstone.",
-      "Reported Dec 8, 2026 by Defence Industry Europe and Defense WarRoom (citing U.S. Army disclosures), the U.S. Army's Responsive Uncrewed Capability-60 (RUC-60)—an optionally piloted UH-60L Black Hawk conversion kit developed under a USD 15 million CATALYST Phas"
+      "The U.S. Army successfully completed a demonstration of a UH-60L Black Hawk operating without human intervention. The platform performed terrain-following flight and automated landing sequences.",
+      "The demonstration marks a significant milestone in the Army's effort to convert existing UH-60L airframes into optionally piloted aircraft. The test confirmed the system's ability to navigate and land safely in a simulated operational environment."
      ],
      "also": [
       {
@@ -54796,6 +55105,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval Technology",
        "u": "https://www.naval-technology.com/news/norway-uk-aw101-helicopters/"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2130408422994825420"
       }
      ],
      "geo": {
@@ -54834,12 +55147,13 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-05-0500",
       "2026-12-05-2000",
       "2026-12-04-2100",
-      "2026-12-07-1500"
+      "2026-12-07-1500",
+      "2026-12-09-0000"
      ],
      "_all_countries": [
       "gb",
