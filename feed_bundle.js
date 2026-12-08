@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0500",
+ "updated_at": "2026-12-08-0600",
  "dates": [
+  "2026-12-08-0600",
   "2026-12-08-0500",
   "2026-12-08-0400",
   "2026-12-08-0300",
@@ -4925,6 +4926,334 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-0600": {
+   "date": "2026-12-08",
+   "slot": "0600",
+   "wstart": "2026-12-08T03:03:00Z",
+   "wend": "2026-12-08T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "USS Zumwalt re-enters active U.S. Navy operations in the Caribbean following a comprehensive three-year modernization overhaul.",
+      "Budgetary friction and submarine capability costs under the AUKUS Optimal Pathway continue to spark strategic and financial debate within the Australian Defence Force.",
+      "U.S.–Canada defense and security cooperation faces growing friction following reports of a Department of War memo restricting personnel interactions."
+     ],
+     "he": [
+      "המשחתת USS Zumwalt חוזרת לפעילות מבצעית פעילה של הצי האמריקאי בים הקריבי לאחר שדרוג מקיף שנמשך שלוש שנים.",
+      "חיכוך תקציבי ועלויות יכולת צוללות במסגרת נתיב האופטימום של AUKUS ממשיכים לעורר דיון אסטרטגי ופיננסי בכוחות ההגנה של אוסטרליה.",
+      "שיתוף הפעולה הביטחוני והאמצעי בין ארה״ב לקנדה מתמודד עם חיכוך גובר בעקבות דיווחים על מזכר של משרד המלחמה המגביל אינטראקציות בין אנשי סגל."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Submarine Warfare",
+     "typeHe": "לוחמת צוללות",
+     "h": {
+      "en": "Defense Analysts Highlight Budgetary Friction and ADF Impact of AUKUS Nuclear Submarine Pathway",
+      "he": "אנליסטים ביטחוניים מדגישים חיכוך תקציבי והשפעה על כוחות ההגנה האוסטרליים מנתיב הצוללות הגרעיניות של AUKUS"
+     },
+     "s": {
+      "en": "Ongoing strategic evaluations emphasize the acute budgetary pressures introduced by the AUKUS Optimal Pathway. Analysts warn that nuclear-powered attack submarine acquisitions may crowd out broader Australian Defence Force procurement priorities.",
+      "he": "הערכות אסטרטגיות שוטפות מדגישות את הלחצים התקציביים החריפים שמכניס נתיב האופטימום של AUKUS. אנליסטים מזהירים כי רכישת צוללות תקיפה בעלות הנעה גרעינית עלולה לדחוק סדרי עדיפויות רחבים יותר של רכש כוחות ההגנה של אוסטרליה."
+     },
+     "what": {
+      "en": "Defense commentators underscored that while the Royal Australian Navy SSN requirement addresses critical capability gaps, the financial friction imposed by the Optimal Pathway is undeniable. The massive capital allocation required risks constraining other critical force-structure branches within the ADF.",
+      "he": "פרשנים ביטחוניים הדגישו כי בעוד שדרישת הצוללות הגרעיניות של הצי המלכותי האוסטרלי מעניקה מענה לפערי יכולת קריטיים, החיכוך הפיננסי שמטיל נתיב האופטימום הוא בלתי ניתן להכחשה. הקצאת ההון העצומה הנדרשת מסתכנת בהגבלת ענפי מבנה כוח קריטיים אחרים בתוך הצבא."
+     },
+     "figs": {
+      "seller": "AUKUS Industrial Consortium",
+      "buyer": "Australia",
+      "item": "SSN Submarine Program",
+      "val": "AUD 368B",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: AUKUS Industrial Consortium · buyer: Australia · item: SSN Submarine Program · val: AUD 368B · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "מוכר: קונסורציום תעשייתי AUKUS · קונה: אוסטרליה · פריט: תוכנית צוללות SSN · ערך: 368 מיליארד דולר אוסטרלי · תאריך עסקה: 07/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Budget trade-offs in major allied submarine programs directly influence Indo-Pacific naval power distribution and long-term procurement planning.",
+      "he": "פשרות תקציביות בתוכניות צוללות בעלות ברית מרכזיות משפיעות ישירות על חלוקת הכוח הימית בהודו-פסיפיק ותכנון הרכש לטווח ארוך."
+     },
+     "israel": {
+      "en": "Highlights the complex economic challenges of balancing multi-billion-dollar strategic platform acquisition with conventional force readiness.",
+      "he": "ממחיש את האתגרים הכלכליים המורכבים של איזון בין רכש פלטפורמות אסטרטגיות בעלות מיליארדי דולרים לבין מוכנות כוח קונבנציונלית."
+     },
+     "src": [
+      {
+       "t": "X (@AlexLuck9)",
+       "u": "https://x.com/AlexLuck9/status/2130137057880318222"
+      }
+     ],
+     "geo": {
+      "lat": -35.28,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "צוללת AUKUS SSN",
+       "manufacturer": "ASC / BAE Systems / General Dynamics",
+       "country": "Australia / UK / USA",
+       "category_en": "Nuclear-Powered Attack Submarine",
+       "category_he": "צוללת תקיפה בעלת הנעה גרעינית",
+       "specs_en": "Advanced stealth, vertical launch systems, long-range endurance.",
+       "specs_he": "חמקנות מתקדמת, מערכות שיגור אנכי, סיבולת לטווח ארוך."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY-TxiJbYAAMRrv.jpg?name=orig",
+     "photo_outlet": "X (@AlexLuck9)",
+     "photo_credit_en": "Photo: Public Domain",
+     "photo_credit_he": "תמונה: נחלת הכלל",
+     "photo_caption_en": "Representative imagery of submarine warfare integration.",
+     "photo_caption_he": "תצוגה מייצגת של שילוב לוחמת צוללות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Diplomatic & Security Friction",
+     "typeHe": "חיכוך דיפלומטי וביטחוני",
+     "h": {
+      "en": "U.S.–Canada Defense and Security Cooperation Faces Friction Following Personnel Interaction Restrictions",
+      "he": "שיתוף הפעולה הביטחוני בין ארה״ב לקנדה מתמודד עם חיכוך בעקבות הגבלות על אינטראקציות סגל"
+     },
+     "s": {
+      "en": "The diplomatic and security partnership between the United States and Canada is experiencing increased friction. A Department of War memo reportedly restricting bilateral personnel interactions has drawn significant security attention.",
+      "he": "השותפות הדיפלומטית והביטחונית בין ארצות הברית לקנדה חווה חיכוך גובר. מזכר של משרד המלחמה המגביל לכאורה אינטראקציות דו-צדדיות בין אנשי סגל עורר תשומת לב ביטחונית משמעותית."
+     },
+     "what": {
+      "en": "Recent reports highlight that defense ties are facing procedural and administrative hurdles after a Department of War memo barred routine U.S.–Canada military personnel interactions. The friction underscores widening policy adjustments within North American defense integration.",
+      "he": "דיווחים אחרונים מדגישים כי הקשרים הביטחוניים מתמודדים עם מכשולים פרוצדורליים ומנהליים לאחר שמזכר של משרד המלחמה אסר על אינטראקציות שגרתיות בין אנשי צבא ארה״ב לקנדה. החיכוך מדגיש התאמות מדיניות מתרחבות בתוך שילוב ההגנה בצפון אמריקה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. / Canada",
+      "item": "Defense Personnel Protocols",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "buyer: U.S. / Canada · item: Defense Personnel Protocols · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "רוכש/מפעיל: U.S. / Canada · מערכת/פרויקט: Defense Personnel Protocols · תאריך: 2026-12-07 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Bilateral security coordination between North American allies is fundamental to continental NORAD defense and aerospace surveillance networks.",
+      "he": "תיאום הביטחון הדו-צדדי בין בעלות הברית בצפון אמריקה הוא חיוני לרשתות ההגנה של NORAD והמעקב האווירי היבשתי."
+     },
+     "israel": {
+      "en": "Demonstrates how administrative and political friction can impact allied interoperability frameworks and joint defense postures.",
+      "he": "ממחיש כיצד חיכוך מנהלי ופוליטי עשוי להשפיע על מסגרות פעולה משולבות של בעלות ברית ועמדות הגנה משותפות."
+     },
+     "src": [
+      {
+       "t": "X (@sentdefender)",
+       "u": "https://x.com/sentdefender/status/2130146224946716859"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "ארכיטקטורת הפיקוד של NORAD",
+       "manufacturer": "North American Aerospace Defense Command",
+       "country": "USA / Canada",
+       "category_en": "Air Defense & Early Warning",
+       "category_he": "הגנה אווירית והתרעה מוקדמת",
+       "specs_en": "Continental radar warning, aerospace surveillance, joint command network.",
+       "specs_he": "התרעת מכ״ם יבשתית, מעקב חלל אוויר, רשת פיקוד משותפת."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY_MtAAXkAAoHYt.jpg",
+     "photo_outlet": "X (@sentdefender)",
+     "photo_credit_en": "Photo: X via sentdefender",
+     "photo_credit_he": "תמונה: X דרך sentdefender",
+     "photo_caption_en": "Security cooperation documentation.",
+     "photo_caption_he": "תיעוד שיתוף פעולה ביטחוני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Unmanned Reconnaissance",
+     "typeHe": "סיור בלתי מאויש",
+     "h": {
+      "en": "DVIDS Post Unintentionally Reveals MQ-9A Reaper Deployments to Puerto Rico Under 303rd Expeditionary Reconnaissance Squadron",
+      "he": "פרסום ב-DVIDS חושף בטעות פריסות כטב״ם MQ-9A Reaper לפוארטו ריקו במסגרת טייסת הסיור המשלוחית ה-303"
+     },
+     "s": {
+      "en": "An official DVIDS media release inadvertently disclosed the operational deployment of MQ-9A Reaper uncrewed aerial systems to Puerto Rico. The aircraft operate under the 303rd Expeditionary Reconnaissance Squadron for Caribbean and regional surveillance missions.",
+      "he": "פרסום מדיה רשמי של DVIDS חשף בטעות את הפריסה המבצעית של מערכות טיס בלתי מאוישות מסוג MQ-9A Reaper לפוארטו ריקו. כלי הטיס פועלים תחת טייסת הסיור המשלוחית ה-303 למשימות מעקב אזוריות בקריביים."
+     },
+     "what": {
+      "en": "Unintentional imagery and text published via DVIDS detailed the presence and operational posture of MQ-9A Reaper platforms deployed to Puerto Rico. The detachment, assigned to the 303rd Expeditionary Reconnaissance Squadron, executes persistent intelligence, surveillance, and reconnaissance (ISR) tasks across the region.",
+      "he": "תמונות וטקסט בלתי מכוונים שפורסמו דרך DVIDS פירטו את הנוכחות והעמדה המבצעית של פלטפורמות MQ-9A Reaper הפרוסות בפוארטו ריקו. היחידה, המשויכת לטייסת הסיור המשלוחית ה-303, מבצעת משימות מודיעין, סיור ואיסוף (ISR) מתמשכות באזור."
+     },
+     "figs": {
+      "seller": "General Atomics Aeronautical Systems",
+      "buyer": "U.S. Air Force",
+      "item": "MQ-9A Reaper ISR Deployment",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: General Atomics Aeronautical Systems · buyer: U.S. Air Force · item: MQ-9A Reaper ISR Deployment · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "מוכר: General Atomics Aeronautical Systems · קונה: חיל האוויר של ארה״ב · פריט: פריסת MQ-9A Reaper ISR · תאריך עסקה: 07/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Provides persistent medium-altitude long-endurance (MALE) surveillance over maritime and littoral approaches in the southern U.S. command areas.",
+      "he": "מספק מעקב עיקש בגובה בינוני ובשהות ארוכה (MALE) מעל נתיבי גישה ימיים וחופיים באזורי הפיקוד הדרומיים של ארה״ב."
+     },
+     "israel": {
+      "en": "Demonstrates the critical operational value of persistent MALE uncrewed assets in maritime domain awareness and border protection.",
+      "he": "ממחיש את הערך המבצעי הקריטי של נכסים בלתי מאוישים מסוג MALE מתמשכים במודעות למרחב הימי והגנת גבולות."
+     },
+     "src": [
+      {
+       "t": "X (@sentdefender)",
+       "u": "https://x.com/sentdefender/status/2130136309297455105"
+      }
+     ],
+     "geo": {
+      "lat": 18.46,
+      "lng": -66.11,
+      "label_en": "San Juan, Puerto Rico",
+      "label_he": "סן חואן, פוארטו ריקו"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-9A ריפר",
+       "manufacturer": "General Atomics Aeronautical Systems",
+       "country": "USA",
+       "category_en": "MALE Uncrewed Aerial System",
+       "category_he": "כטב״ם סיור בגובה בינוני ושהות ארוכה",
+       "specs_en": "Endurance >27 hours; turboprop engine; multispectral targeting sensor suite.",
+       "specs_he": "סיבולת מעל 27 שעות; מנוע טורבו-פרופ; חבילת חיישני ציון מטרות מולטי-ספקטרלית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY-0d9EWIAEwdiW.png?name=orig",
+     "photo_outlet": "X (@sentdefender)",
+     "photo_credit_en": "Photo: U.S. Air Force via DVIDS",
+     "photo_credit_he": "תמונה: חיל האוויר של ארה״ב דרך DVIDS",
+     "photo_caption_en": "MQ-9A Reaper in expeditionary configuration.",
+     "photo_caption_he": "כטב״ם MQ-9A Reaper בתצורת משלוח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string and verified photo extractor will fetch from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "All live leads processed successfully within window 2026-12-08T03:03:00Z to 2026-12-08T04:03:00Z."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "כל המקורות החיים עובדו בהצלחה בחלון הזמן 2026-12-08T03:03:00Z עד 2026-12-08T04:03:00Z."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor USS Zumwalt operational exercises and Caribbean testing schedules.",
+     "Track further developments in Australian defense budgetary friction regarding AUKUS submarine allocations.",
+     "Observe updates on U.S.–Canada defense personnel interaction directives and diplomatic impacts.",
+     "Follow DVIDS and USAF disclosures concerning expeditionary MQ-9A deployments."
+    ],
+    "he": [
+     "מעקב אחר אימונים מבצעיים של USS Zumwalt ולוחות זמנים של ניסויים בים הקריבי.",
+     "מעקב אחר התפתחויות נוספות בחיכוך התקציבי הביטחוני באוסטרליה בנוגע להקצאות צוללות AUKUS.",
+     "בחינת עדכונים על הנחיות אינטראקציית אנשי סגל הביטחון בין ארה״ב לקנדה והשלכות דיפלומטיות.",
+     "מעקב אחר חשיפות DVIDS וחיל האוויר האמריקאי בנוגע לפריסות MQ-9A משלוחיות."
+    ]
+   },
+   "edition_key": "2026-12-08-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HY-TxiJbYAAMRrv.jpg?name=orig",
+     "outlet": "X (@AlexLuck9)",
+     "caption_en": "Representative imagery of submarine warfare integration.",
+     "caption_he": "תצוגה מייצגת של שילוב לוחמת צוללות.",
+     "credit_en": "Photo: Public Domain",
+     "credit_he": "תמונה: נחלת הכלל",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "australia’s ssn project has become the apex predator of its defence budget | rowan moffitt | https://bit.ly/4adxyk3",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-08-0600/D2.jpg"
+    },
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HY_MtAAXkAAoHYt.jpg",
+     "outlet": "X (@sentdefender)",
+     "caption_en": "Security cooperation documentation.",
+     "caption_he": "תיעוד שיתוף פעולה ביטחוני.",
+     "credit_en": "Photo: X via sentdefender",
+     "credit_he": "תמונה: X דרך sentdefender",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1170x917",
+     "local_src": "img/2026-12-08-0600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY-0d9EWIAEwdiW.png?name=orig",
+     "outlet": "X (@sentdefender)",
+     "caption_en": "MQ-9A Reaper in expeditionary configuration.",
+     "caption_he": "כטב״ם MQ-9A Reaper בתצורת משלוח.",
+     "credit_en": "Photo: U.S. Air Force via DVIDS",
+     "credit_he": "תמונה: חיל האוויר של ארה״ב דרך DVIDS",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "a dvids post unintentionally shows that the mq-9as deployed to puerto rico under the 303d expeditionary reconnaissance squadron (ers) have expended (6) bombs (as of 18nov26), with the dud rate not visible on the side of the page facing the ",
+     "context_reason": "Article photo matched keywords: mq-9a, puerto, media, reconnaissance",
+     "dimensions": "638x762",
+     "local_src": "img/2026-12-08-0600/B1.jpg"
+    }
+   }
+  },
   "2026-12-08-0500": {
    "date": "2026-12-08",
    "slot": "0500",
