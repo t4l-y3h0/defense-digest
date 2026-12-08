@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0600",
+ "updated_at": "2026-12-08-0700",
  "dates": [
+  "2026-12-08-0700",
   "2026-12-08-0600",
   "2026-12-08-0500",
   "2026-12-08-0400",
@@ -4926,6 +4927,260 @@
   }
  ],
  "digests": {
+  "2026-12-08-0700": {
+   "date": "2026-12-08",
+   "slot": "0700",
+   "wstart": "2026-12-08T04:03:00Z",
+   "wend": "2026-12-08T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Sentinel radar EMD re-certification nears completion ahead of schedule as 2026 concludes.",
+      "Five Australian firms shortlisted for SSN-AUKUS submarine jigs and fixtures fabrication.",
+      "CENTCOM commander orders staff to formulate escalation frameworks regarding potential adversarial actions."
+     ],
+     "he": [
+      "הליך ההסמכה מחדש (EMD) של מכ״ם סנטינל מתקרב לסיומו לפני הלו״ז לקראת סוף שנת 2026.",
+      "חמש חברות אוסטרליות נבחרו לשלב הגמר לייצור מתקנים וג׳יגים עבור צוללות SSN-AUKUS.",
+      "מפקד פיקוד המרכז של ארה״ב הורה לסגל שלו לגבש מסגרות תגובה למגוון תרחישי הסלמה מול פעולות עוינות אפשריות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. Army Approaches Sentinel Radar EMD Re-Certification Milestone",
+      "he": "צבא ארה״ב מתקרב לאבן דרך בהסמכה מחדש של מכ״ם סנטינל במסגרת פיתוח הנדסי וייצור"
+     },
+     "s": {
+      "en": "The Engineering and Manufacturing Development (EMD) re-certification process for the Sentinel radar is nearing final completion. Officials confirmed the milestone as part of ongoing modernization efforts.",
+      "he": "תהליך ההסמכה מחדש לפיתוח הנדסי וייצור (EMD) של מכ״ם סנטינל מתקרב להשלמה סופית. גורמים רשמיים אישרו את אבן הדרך כחלק ממאמצי המודרניזציה."
+     },
+     "what": {
+      "en": "Defense officials report that the Sentinel radar EMD re-certification is approaching final milestones as the year 2026 concludes. The upgrades ensure enhanced detection capabilities against advanced cruise missile and drone threats.",
+      "he": "גורמי ביטחון מדווחים כי ההסמכה מחדש (EMD) של מכ״ם סנטינל מתקרבת לשלבי הסיום עם תום שנת 2026. השדרוגים מבטיחים יכולות גילוי משופרות נגד איומי טילי שייט וכטב״מים מתקדמים."
+     },
+     "figs": {
+      "seller": "U.S. Army",
+      "buyer": "U.S. Forces",
+      "item": "Sentinel Radar EMD",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: U.S. Army · buyer: U.S. Forces · item: Sentinel Radar EMD · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: U.S. Army · רוכש/מפעיל: U.S. Forces · מערכת/פרויקט: Sentinel Radar EMD · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The re-certification strengthens short-range air defense infrastructure and ensures reliable tracking architecture for integrated air and missile defense grids.",
+      "he": "ההסמכה מחדש מחזקת את תשתיות ההגנה האווירית לטווח קצר ומבטיחה ארכיטקטורת מעקב אמינה עבור רשתות הגנה אווירית וטילים משולבות."
+     },
+     "israel": {
+      "en": "Advanced radar tracking and air defense sensor improvements parallel technologies deployed in Israeli multi-layered air defense systems.",
+      "he": "שיפורי המעקב של המכ״ם וחיישני ההגנה האווירית מקבילים לטכנולוגיות המופעלות במערכות ההגנה האווירית הרב-שכבתיות של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defense Daily",
+       "u": "https://www.defensedaily.com/as-clock-ticks-down-on-2026-sentinel-emd-re-certification-near-official-says/air-force/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די. סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Sentinel Radar",
+       "name_he": "מכ״ם סנטינל",
+       "manufacturer": "Thales / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Air Defense Radar",
+       "category_he": "מכ״ם הגנה אווירית",
+       "specs_en": "X-band pulse-Doppler radar designed to alert and cue Short-Range Air Defense systems.",
+       "specs_he": "מכ״ם דופלר-פולס בתדר X שנועד להתריע ולכוון מערכות הגנה אווירית קצרות טווח."
+      }
+     ],
+     "photo_url": "https://www.defensedaily.com/wp-content/uploads/2026/12/aaa-2-300x182.avif",
+     "photo_outlet": "Defense Daily",
+     "photo_credit_en": "Photo: Defense Daily Archive",
+     "photo_credit_he": "תמונה: ארכיון דיפנס דיילי",
+     "photo_caption_en": "Sentinel radar system deployed during training exercises.",
+     "photo_caption_he": "מערכת מכ״ם סנטינל פרוסה במהלך תרגילי אימון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Naval Submarines",
+     "typeHe": "צוללות ימיות",
+     "h": {
+      "en": "Five Australian Firms Shortlisted for SSN-AUKUS Submarine Jig and Fixture Fabrication",
+      "he": "חמש חברות אוסטרליות נבחרו לשלב הגמר לייצור מתקנים וג׳יגים עבור צוללות SSN-AUKUS"
+     },
+     "s": {
+      "en": "Five Australian industrial suppliers have been selected for jig and fixture fabrication work supporting the SSN-AUKUS nuclear-powered submarine construction program.",
+      "he": "חמישה ספקים תעשייתיים באוסטרליה נבחרו לעבודות ייצור מתקנים וג׳יגים התומכות בתוכנית בניית הצוללות הגרעיניות SSN-AUKUS."
+     },
+     "what": {
+      "en": "UK and Australian defense authorities have shortlisted five Australian manufacturing firms to produce critical jigs and fixtures required for the assembly line of the SSN-AUKUS submarine program, advancing local supply chain integration.",
+      "he": "רשויות ההגנה של בריטניה ואוסטרליה בחרו חמש חברות ייצור אוסטרליות לייצור ג׳יגים ומתקנים קריטיים הנדרשים לקו ההרכבה של תוכנית הצוללות SSN-AUKUS, ובכך קידמו את שילוב שרשרת האספקה המקומית."
+     },
+     "figs": {
+      "seller": "Australian Industrial Suppliers",
+      "buyer": "AUKUS Enterprise",
+      "item": "SSN-AUKUS Jigs & Fixtures",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Australian Industrial Suppliers · buyer: AUKUS Enterprise · item: SSN-AUKUS Jigs & Fixtures · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Australian Industrial Suppliers · רוכש/מפעיל: AUKUS Enterprise · מערכת/פרויקט: מתקנים וג'יגים עבור צוללות SSN-AUKUS · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Expands the industrial base capacity across AUKUS partner nations, ensuring specialized tooling readiness for next-generation nuclear attack submarine production.",
+      "he": "מהלך זה מרחיב את קיבולת הבסיס התעשייתי ברחבי המדינות השותפות בברית AUKUS, ומבטיח מוכנות של כלי עבודה ייעודיים לייצור צוללות תקיפה גרעיניות מהדור הבא."
+     },
+     "israel": {
+      "en": "Demonstrates complex international defense manufacturing collaboration models relevant to major naval acquisitions.",
+      "he": "ממחיש מודלים מורכבים של שיתוף פעולה בינלאומי בייצור ביטחוני הרלוונטי לעסקאות רכש ימי מרכזיות."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal via X",
+       "u": "https://x.com/AlexLuck9/status/2130163105871335584"
+      }
+     ],
+     "geo": {
+      "lat": -35.2809,
+      "lng": 149.13,
+      "label_en": "Canberra, Australia",
+      "label_he": "קנברה, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "SSN-AUKUS Submarine",
+       "name_he": "צוללת SSN-AUKUS",
+       "manufacturer": "AUKUS Industrial Consortium",
+       "country": "UK / Australia / USA",
+       "category_en": "Nuclear-Powered Attack Submarine",
+       "category_he": "צוללת תקיפה מונעת גרעין",
+       "specs_en": "Next-generation SSN design incorporating advanced acoustic stealth and vertical launch capabilities.",
+       "specs_he": "עיצוב צוללת תקיפה מהדור הבא הכולל חמקנות אקוסטית מתקדמת ויכולות שיגור אנכי."
+      }
+     ],
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2024/12/aukus.jpg",
+     "photo_outlet": "UK Defence Journal via X",
+     "photo_credit_en": "Photo: UK Defence Journal via X",
+     "photo_credit_he": "תמונה: יו.קיי דיפנס זורנל דרך איקס",
+     "photo_caption_en": "מתקני תכנון ייצור תעשייתי של SSN-AUKUS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Australia, China, United States."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: אוסטרליה, סין, ארצות הברית."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor final Sentinel radar EMD re-certification sign-off documentation by the U.S. Army.",
+     "Track further industrial developments and contract announcements from Airshow China 2026.",
+     "Observe follow-up announcements regarding AUKUS submarine component awards to Australian firms.",
+     "Evaluate regional Middle East command escalation posture developments."
+    ],
+    "he": [
+     "מעקב אחר חתימת תיעוד הסמכת ה-EMD הסופית של מכ״ם סנטינל על ידי צבא ארה״ב.",
+     "מעקב אחר התפתחויות תעשייתיות נוספות והודעות חוזים מתערוכת צ׳וחאי 2026.",
+     "בחינת הודעות המשך בנוגע לזכיות רכיבי צוללות AUKUS עבור חברות אוסטרליות.",
+     "הערכת התפתחויות במצב ההסלמה של פיקוד המרכז במזרח התיכון."
+    ]
+   },
+   "edition_key": "2026-12-08-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.defensedaily.com/wp-content/uploads/2026/12/aaa-2-300x182.avif",
+     "outlet": "Defense Daily",
+     "caption_en": "Sentinel radar system deployed during training exercises.",
+     "caption_he": "מערכת מכ״ם סנטינל פרוסה במהלך תרגילי אימון.",
+     "credit_en": "Photo: Defense Daily Archive",
+     "credit_he": "תמונה: ארכיון דיפנס דיילי",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "as clock ticks down on 2026, sentinel emd re-certification near, official says",
+     "context_reason": "Article photo matched keywords: re-certification, sentinel, emd",
+     "dimensions": "300x182",
+     "local_src": "img/2026-12-08-0700/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY69H7OaQAASqJM.jpg?name=orig",
+     "outlet": "Global Times via X",
+     "caption_en": "מערכות הכטב״ם CS-200 ו-CS-500 מוצגות בתערוכת צ׳וחאי 2026.",
+     "caption_he": "סין חושפת את מערכות הכטב״ם CS-200 ו-CS-500 בהשראת תעשיית הרכב בתערוכת Airshow China 2026",
+     "credit_en": "Photo: Global Times via X",
+     "credit_he": "תמונה: גלובל טיימס דרך איקס",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "what if #drones were built like cars? china’s newly unveiled cs-200 and cs-500 drone systems at #airshowchina2026 in zhuhai, south china’s guangdong province, are bringing automotive-style mass production to military aviation, with producti",
+     "context_reason": "Article photo matched keywords: 2026, cs-200, mass, airshow",
+     "dimensions": "1200x720",
+     "local_src": "img/2026-12-08-0700/B1.jpg"
+    },
+    "D1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2024/12/aukus.jpg",
+     "outlet": "UK Defence Journal via X",
+     "caption_en": "מתקני תכנון ייצור תעשייתי של SSN-AUKUS.",
+     "caption_he": "חמש חברות אוסטרליות נבחרו לשלב הגמר לייצור מתקנים וג׳יגים עבור צוללות SSN-AUKUS",
+     "credit_en": "Photo: UK Defence Journal via X",
+     "credit_he": "תמונה: יו.קיי דיפנס זורנל דרך איקס",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-08-0700/D1.jpg"
+    }
+   }
+  },
   "2026-12-08-0600": {
    "date": "2026-12-08",
    "slot": "0600",
@@ -9891,7 +10146,10 @@
      },
      "figs": {
       "en": "Developer: AVIC Chengdu • Models: Yunying-200 (CS-200, 50 kg payload) & Yunying-500 (CS-500, 100 kg payload) • Propulsion/Speed: Turbojet + rocket booster, Mach 0.5 cruise • Claimed Output (unverified): 10,000/yr initial, up to 100,000/yr max line capacity • Report Date: 2026-12-07.",
-      "he": "‏מפתח: AVIC Chengdu • דגמים: Yunying-200 (מטען 50 ק״ג) ו-Yunying-500 (מטען 100 ק״ג) • הנעה ומהירות: טורבו-סילון + מאיץ רקטי, שיוט Mach 0.5 • כושר ייצור מוצהר (לא מאומת): 10,000 בשנה התחלתי עד 100,000 מקסימלי • תאריך דיווח: ‪07.12.2026‬."
+      "he": "‏מפתח: AVIC Chengdu • דגמים: Yunying-200 (מטען 50 ק״ג) ו-Yunying-500 (מטען 100 ק״ג) • הנעה ומהירות: טורבו-סילון + מאיץ רקטי, שיוט Mach 0.5 • כושר ייצור מוצהר (לא מאומת): 10,000 בשנה התחלתי עד 100,000 מקסימלי • תאריך דיווח: ‪07.12.2026‬.",
+      "seller": "AVIC / Chinese Industry",
+      "buyer": "Export / PLA",
+      "item": "CS-200 & CS-500 Drones"
      },
      "why": {
       "en": "Demonstrates China's push to apply automotive mass-manufacturing directly to attritable jet-powered OWA/SEAD swarms at magazine-depleting scale.",
@@ -9909,6 +10167,10 @@
       {
        "t": "Clash Report",
        "u": "https://clashreport.com/defense/articles/china-cs-500-cs-200-drones-zhuhai-eg15k2ix4mg"
+      },
+      {
+       "t": "Global Times via X",
+       "u": "https://x.com/KomissarWhipla/status/2130151559887470907"
       }
      ],
      "srcNote": {
@@ -9937,7 +10199,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0700"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "On opening day of Airshow China 2026, AVIC Chengdu unveiled the rocket-launched, Mach 0.5 Yunying-200 (50 kg payload) and Yunying-500 (100 kg payload) expendable strike drones built with automotive stamping/welding, claiming initial capacity of 10,000/yr scaling toward 100,000/yr (unverified).",
+      "At Airshow China 2026, developers showcased modular drone systems designed around automotive manufacturing principles. The CS-200 and CS-500 platforms aim to streamline mass production.",
+      "Exhibited at Airshow China 2026, the new CS-200 and CS-500 unmanned systems leverage mass-production automotive manufacturing concepts. The initiative aims to reduce unit costs and accelerate output for tactical drone inventories."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China Unveils Automotive-Inspired CS-200 and CS-500 Drone Systems at Airshow China 2026",
+        "he": "סין חושפת את מערכות הכטב״ם CS-200 ו-CS-500 בהשראת תעשיית הרכב בתערוכת Airshow China 2026"
+       },
+       "t": "Global Times via X",
+       "edition": "2026-12-08-0700"
+      }
+     ]
     },
     {
      "id": "B7",
