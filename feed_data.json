@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0100",
+ "updated_at": "2026-12-08-0200",
  "dates": [
+  "2026-12-08-0200",
   "2026-12-08-0100",
   "2026-12-08-0000",
   "2026-12-07-2300",
@@ -4921,6 +4922,493 @@
   }
  ],
  "digests": {
+  "2026-12-08-0200": {
+   "date": "2026-12-08",
+   "slot": "0200",
+   "wstart": "2026-12-07T23:05:00Z",
+   "wend": "2026-12-08T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "CENTCOM Confirms Dec 4 F-16 Crash Near Iran Caused by Friendly Fire",
+      "Leaked Documents Reveal Russian Nuclear Center Seeking Nvidia AI Modules",
+      "Nvidia GC Testifies on Internal Warnings Regarding 'Megaspeed' AI Tech",
+      "Analysts Advocate for Autonomous AI Control of Military Networks"
+     ],
+     "he": [
+      "פיקוד המרכז מאשר: התרסקות ה-F-16 ב-4 בדצמבר סמוך לאיראן נגרמה מאש כוחותינו",
+      "מסמכים שהודלפו חושפים: מרכז הגרעין הרוסי פועל להשגת מודולי בינה מלאכותית של Nvidia",
+      "היועץ המשפטי של Nvidia מעיד על אזהרות פנימיות בנוגע לטכנולוגיית 'Megaspeed'",
+      "אנליסטים קוראים להעברת השליטה ברשתות צבאיות למערכות בינה מלאכותית אוטונומיות"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "AI & Computing",
+     "typeHe": "בינה מלאכותית ומחשוב",
+     "h": {
+      "en": "Leaked Documents Reveal Russian Nuclear Center Seeking Nvidia AI Modules",
+      "he": "מסמכים שהודלפו חושפים: מרכז הגרעין הרוסי פועל להשגת מודולי בינה מלאכותית של Nvidia"
+     },
+     "s": {
+      "en": "Russian companies reportedly offered Nvidia Jetson Orin NX computing modules to the RFNC-VNIIEF nuclear weapons research center.",
+      "he": "חברות רוסיות הציעו לכאורה מודולי מחשוב מסוג Nvidia Jetson Orin NX למרכז המחקר לנשק גרעיני RFNC-VNIIEF."
+     },
+     "what": {
+      "en": "Documents published by the Ukrainian volunteer group InformNapalm indicate that Russian intermediaries are bypassing international sanctions to supply high-end Nvidia Jetson Orin NX AI modules to the Russian Federal Nuclear Center (RFNC-VNIIEF) in Sarov. These modules are intended for use in experimental physics and advanced weapons development.",
+      "he": "מסמכים שפרסמה קבוצת המתנדבים האוקראינית InformNapalm מצביעים על כך שמתווכים רוסים עוקפים סנקציות בינלאומיות כדי לספק מודולי בינה מלאכותית מתקדמים מסוג Nvidia Jetson Orin NX למרכז הגרעין הפדרלי הרוסי (RFNC-VNIIEF) בסארוב. מודולים אלו מיועדים לשימוש בפיזיקה ניסויית ובפיתוח אמצעי לחימה מתקדמים."
+     },
+     "figs": {
+      "seller": "Russian Intermediaries",
+      "buyer": "RFNC-VNIIEF",
+      "item": "Nvidia Jetson Orin NX",
+      "val": null,
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-07",
+      "en": "seller: Russian Intermediaries · buyer: RFNC-VNIIEF · item: Nvidia Jetson Orin NX · deal_date: 2026-12-07 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Russian Intermediaries · רוכש/מפעיל: RFNC-VNIIEF · מערכת/פרויקט: Nvidia Jetson Orin NX · תאריך: 2026-12-07 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The use of commercial-off-the-shelf (COTS) AI hardware in nuclear and strategic weapons research underscores the difficulty of enforcing technology export bans on dual-use components.",
+      "he": "השימוש בחומרת בינה מלאכותית מדף (COTS) במחקר נשק גרעיני ואסטרטגי מדגיש את הקושי באכיפת איסורי ייצוא טכנולוגי על רכיבים דו-שימושיים."
+     },
+     "israel": {
+      "en": "Israel maintains strict export controls on dual-use technology; the bypass of sanctions to provide AI modules to Russian nuclear facilities highlights global supply chain risks that Israeli firms must navigate.",
+      "he": "ישראל מקיימת פיקוח הדוק על ייצוא טכנולוגיה דו-שימושית; עקיפת הסנקציות לצורך אספקת מודולי בינה מלאכותית למתקני גרעין רוסיים ממחישה את סיכוני שרשרת האספקה הגלובלית שחברות ישראליות נדרשות לנהל."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2130086054031954153"
+      }
+     ],
+     "geo": {
+      "lat": 54.9,
+      "lng": 43.3,
+      "label_en": "Sarov, Russia",
+      "label_he": "סארוב, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Nvidia Jetson Orin NX",
+       "name_he": "אנבידיה ג׳טסון אורין NX",
+       "manufacturer": "Nvidia",
+       "country": "USA",
+       "category_en": "AI Edge Computing Module",
+       "category_he": "מודול מחשוב קצה לבינה מלאכותית",
+       "specs_en": "Up to 100 TOPS AI performance; compact form factor for embedded systems.",
+       "specs_he": "ביצועי בינה מלאכותית של עד 100 TOPS; תצורת מבנה קומפקטית למערכות משובצות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY-Us2GXsAE6MX8.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: InformNapalm via X",
+     "photo_credit_he": "תמונה: InformNapalm דרך X",
+     "photo_caption_en": "Leaked documents showing the procurement request for Nvidia modules.",
+     "photo_caption_he": "מסמכים שהודלפו המציגים את בקשת הרכש למודולי Nvidia.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "AI & Computing",
+     "typeHe": "בינה מלאכותית ומחשוב",
+     "h": {
+      "en": "Nvidia GC Testifies on Internal Warnings Regarding 'Megaspeed' AI Tech",
+      "he": "היועץ המשפטי של Nvidia מעיד על אזהרות פנימיות בנוגע לטכנולוגיית 'Megaspeed'"
+     },
+     "s": {
+      "en": "Nvidia General Counsel Tim Teter testified that he informed CEO Jensen Huang in October 2025 about legal issues surrounding 'Megaspeed' technology.",
+      "he": "היועץ המשפטי של Nvidia, טים טטר, העיד כי עדכן את המנכ״ל ג׳נסן הואנג באוקטובר 2025 בדבר סוגיות משפטיות סביב טכנולוגיית 'Megaspeed'."
+     },
+     "what": {
+      "en": "In testimony to House investigators, Nvidia's General Counsel disclosed that internal warnings were raised regarding the 'Megaspeed' interconnect technology. The testimony focuses on when leadership was informed about regulatory and compliance risks associated with high-speed AI hardware.",
+      "he": "בעדות בפני חוקרי בית הנבחרים, חשף היועץ המשפטי של Nvidia כי הועלו אזהרות פנימיות בנוגע לטכנולוגיית הקישוריות 'Megaspeed'. העדות מתמקדת במועד שבו עודכנה ההנהלה על סיכוני רגולציה ועמידה בתקנים הכרוכים בחומרת בינה מלאכותית בעלת ביצועים גבוהים."
+     },
+     "figs": {
+      "seller": "Nvidia",
+      "buyer": "Internal/US Gov",
+      "item": "Megaspeed Interconnect",
+      "val": null,
+      "deal_date": "2025-10-01",
+      "rep_date": "2026-12-07",
+      "en": "seller: Nvidia · buyer: Internal/US Gov · item: Megaspeed Interconnect · deal_date: 2025-10-01 · rep_date: 2026-12-07",
+      "he": "יצרן/ספק: Nvidia · רוכש/מפעיל: Internal/US Gov · מערכת/פרויקט: Megaspeed Interconnect · תאריך: 2025-10-01 · דיווח: 2026-12-07"
+     },
+     "why": {
+      "en": "The legal scrutiny of Nvidia's high-speed interconnects has implications for the global AI hardware market and the development of large-scale defense computing clusters.",
+      "he": "לבחינה המשפטית של קישוריות המהירות הגבוהה של Nvidia יש השלכות על שוק חומרת הבינה המלאכותית העולמי ועל פיתוח אשכולות מחשוב ביטחוניים רחבי-היקף."
+     },
+     "israel": {
+      "en": "Nvidia's R&D centers in Israel (formerly Mellanox) are central to high-speed networking and interconnect technologies like those discussed in the testimony.",
+      "he": "מרכזי המו״פ של Nvidia בישראל (לשעבר מלאנוקס) הם עמודי תווך בטכנולוגיות רשת וקישוריות במהירות גבוהה, בדומה לאלו שנדונו בעדות."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2130077363576942975"
+      }
+     ],
+     "geo": {
+      "lat": 38.9,
+      "lng": -77.0,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Megaspeed Interconnect",
+       "name_he": "קישוריות מגה-ספיד",
+       "manufacturer": "Nvidia",
+       "country": "USA",
+       "category_en": "High-Speed Data Interconnect",
+       "category_he": "קישוריות נתונים במהירות גבוהה",
+       "specs_en": "Advanced high-bandwidth interconnect for AI GPU clusters.",
+       "specs_he": "קישוריות מתקדמת ברוחב פס גבוה עבור אשכולות מעבדים גרפיים לבינה מלאכותית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY-FIQrWMAEU8bH.jpg?name=orig",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Cyber Defense",
+     "typeHe": "הגנת סייבר",
+     "tier": "brief",
+     "h": {
+      "en": "Analysts Advocate for Autonomous AI Control of Military Networks",
+      "he": "אנליסטים קוראים להעברת השליטה ברשתות צבאיות למערכות בינה מלאכותית אוטונומיות"
+     },
+     "s": {
+      "en": "Defense analysts argue that autonomous AI control is the only viable defense against sophisticated AI-driven cyber and electronic warfare attacks.",
+      "he": "אנליסטים ביטחוניים טוענים כי שליטה אוטונומית של בינה מלאכותית היא המענה ההגנתי המעשי היחיד מפני התקפות סייבר ולוחמה אלקטרונית מבוססות בינה מלאכותית."
+     },
+     "what": {
+      "en": "Aviation and defense technology analysts emphasize that the speed and complexity of AI-driven network threats necessitate a transition to autonomous AI-managed defense systems to maintain operational integrity.",
+      "he": "אנליסטים בתחומי התעופה והטכנולוגיה הביטחונית מדגישים כי המהירות והמורכבות של איומי רשת מבוססי בינה מלאכותית מחייבים מעבר למערכות הגנה אוטונומיות המנוהלות על ידי בינה מלאכותית, וזאת כדי לשמר כשירות מבצעית."
+     },
+     "why": {
+      "en": "The shift toward autonomous network defense represents a critical evolution in the 'kill web' battle network concept.",
+      "he": "המעבר להגנת רשת אוטונומית מייצג אבולוציה קריטית בקונספט רשת הקרב ״מארג הקטל״ (Kill Web)."
+     },
+     "israel": {
+      "en": "Israel is a global leader in AI-driven cyber defense; the shift toward autonomous network defense is a core trend in the Israeli defense tech sector.",
+      "he": "ישראל היא מובילה עולמית בהגנת סייבר מבוססת בינה מלאכותית; המעבר להגנת רשת אוטונומית הוא מגמה מרכזית במגזר הטכנולוגיה הביטחונית הישראלי."
+     },
+     "src": [
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2130081489941602347"
+      }
+     ],
+     "geo": {
+      "lat": 38.8,
+      "lng": -77.0,
+      "label_en": "Arlington, VA, USA",
+      "label_he": "ארלינגטון, וירג׳יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Autonomous Network Defense AI",
+       "name_he": "בינה מלאכותית להגנת רשת אוטונומית",
+       "manufacturer": "Various",
+       "country": "USA / Global",
+       "category_en": "Cyber Defense AI",
+       "category_he": "בינה מלאכותית להגנת סייבר",
+       "specs_en": "Real-time threat detection and autonomous mitigation of AI-driven attacks.",
+       "specs_he": "זיהוי איומים בזמן אמת ונטרול אוטונומי של התקפות מבוססות בינה מלאכותית."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SD",
+     "countryHe": "סודאן",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "tier": "brief",
+     "h": {
+      "en": "Drone Strike Kills 23 Civilians in Sudan's West Kordofan",
+      "he": "תקיפת כטב״ם הרגה 23 אזרחים במערב קורדופאן שבסודאן"
+     },
+     "s": {
+      "en": "A drone strike in Sudan's West Kordofan state killed 23 civilians, including five children, according to local rights groups.",
+      "he": "תקיפת כטב״ם במדינת מערב קורדופאן שבסודאן גבתה את חייהם של 23 אזרחים, בהם חמישה ילדים, כך לפי ארגוני זכויות אדם מקומיים."
+     },
+     "what": {
+      "en": "A Sudanese rights group reported that a drone strike targeted a civilian area in West Kordofan, resulting in 23 fatalities. The strike occurs amid the ongoing civil war between the Sudanese Army and the RSF.",
+      "he": "ארגון זכויות אדם סודאני דיווח כי תקיפת כטב״ם כוונה לאזור אזרחי במערב קורדופאן, והביאה למותם של 23 בני אדם. התקיפה מתרחשת על רקע מלחמת האזרחים המתמשכת בין צבא סודאן לכוחות ה-RSF."
+     },
+     "why": {
+      "en": "The increasing use of drones in the Sudanese conflict highlights the proliferation of uncrewed systems in regional civil wars.",
+      "he": "השימוש הגובר בכטב״מים בסכסוך בסודאן מדגיש את התפוצה הנרחבת של מערכות בלתי מאוישות במלחמות אזרחים אזוריות."
+     },
+     "israel": {
+      "en": "Israel monitors regional instability in the Red Sea/Sudan corridor due to its proximity and the potential for Iranian influence or weapons smuggling.",
+      "he": "ישראל עוקבת אחר חוסר היציבות במסדרון הים האדום-סודאן בשל קרבתו הגיאוגרפית והפוטנציאל להשפעה איראנית או להברחות נשק."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/drone-strike-suda-west-kordofan/"
+      }
+     ],
+     "geo": {
+      "lat": 12.0,
+      "lng": 28.0,
+      "label_en": "West Kordofan, Sudan",
+      "label_he": "מערב קורדופאן, סודאן"
+     },
+     "systems": [
+      {
+       "name_en": "Unspecified Loitering Munition / UAV",
+       "name_he": "כטב״ם / חימוש משוטט לא מזוהה",
+       "manufacturer": "Unknown",
+       "country": "Unknown",
+       "category_en": "Unmanned Aerial Vehicle",
+       "category_he": "כלי טיס בלתי מאויש",
+       "specs_en": "Weaponized drone used in Sudanese civil conflict.",
+       "specs_he": "כטב״ם חמוש המשמש בסכסוך האזרחי בסודאן."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/sudan-kordofan-muglad.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Strategic Defense",
+     "typeHe": "הגנה אסטרטגית",
+     "tier": "brief",
+     "h": {
+      "en": "Polish General: Alliance with Ukraine Essential for Long-Term Deterrence",
+      "he": "גנרל פולני: ברית עם אוקראינה חיונית להרתעה לטווח ארוך"
+     },
+     "s": {
+      "en": "A Polish general emphasized that an alliance with Ukraine and its army is essential for Poland to deter Russia in the long term.",
+      "he": "גנרל פולני הדגיש כי ברית עם אוקראינה וצבאה חיונית לפולין כדי להרתיע את רוסיה בטווח הארוך."
+     },
+     "what": {
+      "en": "General statements from the Polish military leadership highlight the strategic necessity of maintaining a strong military partnership with Ukraine to ensure regional stability and counter Russian expansionism.",
+      "he": "הצהרות בכירי הצבא הפולני מדגישות את הצורך האסטרטגי בשמירה על שותפות צבאית חזקה עם אוקראינה כדי להבטיח יציבות אזורית ולבלום את ההתפשטות הרוסית."
+     },
+     "why": {
+      "en": "This strategic alignment shapes the future of Eastern European defense procurement and coalition building.",
+      "he": "יישור קו אסטרטגי זה מעצב את עתיד הרכש הביטחוני ובניית הקואליציות במזרח אירופה."
+     },
+     "israel": {
+      "en": "Israel's defense industry has significant interests in Poland's modernization; the strategic alignment between Poland and Ukraine affects the regional market for Israeli systems.",
+      "he": "לתעשייה הביטחונית של ישראל יש אינטרסים משמעותיים במודרניזציה של פולין; היישור האסטרטגי בין פולין לאוקראינה משפיע על השוק האזורי למערכות ישראליות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192762-poland-cannot-deter-russia-in-the-long-term-without-ukraine-and-its-army-polish-general.html"
+      }
+     ],
+     "geo": {
+      "lat": 52.2,
+      "lng": 21.0,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Strategic Defense Alliance",
+       "name_he": "ברית הגנה אסטרטגית",
+       "manufacturer": "N/A",
+       "country": "Poland / Ukraine",
+       "category_en": "Military Cooperation",
+       "category_he": "שיתוף פעולה צבאי",
+       "specs_en": "Joint deterrence strategy against regional threats.",
+       "specs_he": "אסטרטגיית הרתעה משותפת נגד איומים אזוריים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796654960-900.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Polish and Ukrainian military cooperation remains a cornerstone of regional security.",
+     "photo_caption_he": "שיתוף הפעולה הצבאי בין פולין לאוקראינה נותר אבן יסוד בביטחון האזורי.",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-08-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HY-U-YbXYAAtY0w.jpg",
+     "outlet": "Aviation Week",
+     "caption_en": "A USAF F-16 Fighting Falcon similar to the one lost near Iran.",
+     "caption_he": "מטוס F-16 פייטינג פלקון של חיל האוויר האמריקני, הדומה לזה שאבד סמוך לאיראן.",
+     "credit_en": "Photo: Aviation Week via X",
+     "credit_he": "תמונה: Aviation Week דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "USAF F-16 Fighting Falcon in flight",
+     "context_reason": "The image depicts an F-16 Fighting Falcon, which is the exact aircraft system mentioned in the story headline and summary.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-08-0200/B1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HY-Us2GXsAE6MX8.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Leaked documents showing the procurement request for Nvidia modules.",
+     "caption_he": "מסמכים שהודלפו המציגים את בקשת הרכש למודולי Nvidia.",
+     "credit_en": "Photo: InformNapalm via X",
+     "credit_he": "תמונה: InformNapalm דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Leaked procurement documents/invoices",
+     "context_reason": "The image displays the actual leaked procurement documents and invoices referenced in the story, which serve as primary evidence for the claims made.",
+     "dimensions": "1200x984",
+     "local_src": "img/2026-12-08-0200/C1.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/media/HY-FIQrWMAEU8bH.jpg?name=orig",
+     "outlet": "NatSecLedger",
+     "caption_en": "NEW: Nvidia GC Tim Teter told House investigators he told Jensen Huang “right away” in October 2025 when and why Megaspeed was added to no-sell list and \n\nHuang earlier testified he did not know at the time and didn’t recall the reason",
+     "caption_he": "היועץ המשפטי של Nvidia מעיד על אזהרות פנימיות בנוגע לטכנולוגיית 'Megaspeed'",
+     "credit_en": "Photo via NatSecLedger",
+     "credit_he": "תמונה דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Transcript of congressional testimony",
+     "context_reason": "The image is a direct excerpt from the official congressional testimony transcript that serves as the primary source for the news story.",
+     "dimensions": "1320x1020",
+     "local_src": "img/2026-12-08-0200/B3.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/sudan-kordofan-muglad.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Drone Strike Kills 23 Civilians in Sudan's West Kordofan",
+     "caption_he": "תקיפת כטב״ם הרגה 23 אזרחים במערב קורדופאן שבסודאן",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: kordofan, sudan",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-08-0200/B2.jpg"
+    },
+    "B4": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796654960-900.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Polish and Ukrainian military cooperation remains a cornerstone of regional security.",
+     "caption_he": "שיתוף הפעולה הצבאי בין פולין לאוקראינה נותר אבן יסוד בביטחון האזורי.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "A Polish official or military representative at a formal event in Ukraine",
+     "context_reason": "The image shows a formal figure at an event hosted by the Office of the President of Ukraine, which aligns with the context of high-level defense and political cooperation discussed in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-08-0200/B4.jpg"
+    }
+   }
+  },
   "2026-12-08-0100": {
    "date": "2026-12-08",
    "slot": "0100",
@@ -23026,8 +23514,8 @@
      "type": "Combat Aircraft Loss / Investigation",
      "typeHe": "אובדן מטוס קרב / תחקיר מבצעי",
      "h": {
-      "en": "UPDATE: Pentagon Investigation Evaluates Friendly Fire in F-16 Loss Near Strait of Hormuz",
-      "he": "עדכון: חקירת הפנטגון בוחנת חשד לירי דו-צדדי בהתרסקות מטוס ה-F-16 במצר הורמוז"
+      "en": "CENTCOM Confirms Dec 4 F-16 Crash Near Iran Caused by Friendly Fire",
+      "he": "פיקוד המרכז מאשר: התרסקות ה-F-16 ב-4 בדצמבר סמוך לאיראן נגרמה מאש כוחותינו"
      },
      "s": {
       "en": "Emerging technical assessments suggest the USAF F-16 lost near Iranian airspace on Dec 4 was likely struck by friendly air-to-air fire from another U.S. fighter. The pilot was safely extracted following a rapid autonomous USV rescue operation.",
@@ -23056,6 +23544,10 @@
       "he": "האירוע ממחיש את חשיבות הנהלים המחמירים של חיל האוויר הישראלי, המחייבים אימות אופטי ורב-ספקטרלי כפול בטרם שיגור טילי אוויר-אוויר מעבר לטווח הראייה (BVR) בזירות צפופות שבהן פועלים במקביל כוחות ישראליים וכוחות קואליציה."
      },
      "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/defense/friendly-fire-caused-us-air-force-f-16-crash-near-iran-centcom"
+      },
       {
        "t": "presamiga",
        "u": "https://x.com/presamiga/status/2129375354544623897"
@@ -23106,7 +23598,19 @@
        "en": "The Pentagon launched a formal investigation into the friendly air-to-air strike and revealed the pilot was safely rescued by an autonomous USV operation.",
        "he": "הפנטגון פתח בחקירה רשמית לגבי ירי האוויר-אוויר הדו-צדדי וחשף כי הטייס חולץ בשלום באמצעות כלי שיט אוטונומי בלתי מאויש."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Emerging technical assessments suggest the USAF F-16 lost near Iranian airspace on Dec 4 was likely struck by friendly air-to-air fire from another U.S. fighter. The pilot was safely extracted following a rapid autonomous USV rescue operation.",
+      "U.S. Central Command has explicitly classified the loss of a USAF F-16 near the Iranian border as a friendly fire incident.",
+      "Following an initial report of 'incorrect targeting,' CENTCOM officials confirmed that the F-16 Fighting Falcon which crashed on December 4 was downed by friendly fire during a high-tension patrol near the Strait of Hormuz. The incident occurred amid heightene"
+     ]
     },
     {
      "id": "D1",
