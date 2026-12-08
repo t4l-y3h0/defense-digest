@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1000",
+ "updated_at": "2026-12-08-1130",
  "dates": [
+  "2026-12-08-1130",
   "2026-12-08-1000",
   "2026-12-08-0900",
   "2026-12-08-0800",
@@ -4930,6 +4931,670 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-1130": {
+   "date": "2026-12-08",
+   "slot": "1130",
+   "wstart": "2026-12-08T08:03:00Z",
+   "wend": "2026-12-08T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Saab and Ukraine's NOCTIS partner to develop advanced counter-drone systems including the ZIRKA platform.",
+      "Hanwha Aerospace joins French giants Safran and MBDA to explore long-range precision strike solutions for France.",
+      "Singapore's ST Engineering reaches Full Operational Capability for SAFTI City Phase 1, enhancing urban warfare training.",
+      "The U.S. Navy executes a strategic SSBN fleet swap between the Atlantic and Pacific to optimize nuclear deterrence."
+     ],
+     "he": [
+      "חברת Saab ו-NOCTIS האוקראינית משתפות פעולה בפיתוח מערכות מתקדמות להגנה נגד כטב״מים, כולל פלטפורמת ZIRKA.",
+      "חברת Hanwha Aerospace מצטרפת לענקיות הצרפתיות Safran ו-MBDA לבחינת פתרונות תקיפה מדויקת לטווח ארוך עבור צרפת.",
+      "חברת ST Engineering מסינגפור הכריזה על כשירות מבצעית מלאה (FOC) לשלב א׳ של עיר האימונים SAFTI ללוחמה בשטח בנוי.",
+      "הצי האמריקני ביצע החלפה אסטרטגית של צוללות טילים בליסטיים (SSBN) בין הצי האטלנטי לצי הפסיפי לשיפור ההרתעה הגרעינית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "C-UAS",
+     "typeHe": "נגד כטב״ם",
+     "h": {
+      "en": "Saab Partners with Ukraine's NOCTIS to Develop ZIRKA Counter-Drone System",
+      "he": "Saab משתפת פעולה עם NOCTIS האוקראינית בפיתוח מערכת ZIRKA להגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "Swedish defense group Saab signed an agreement with Ukrainian developer NOCTIS to explore cooperation on mass drone defense. The partnership focuses on the ZIRKA system to counter evolving aerial threats in high-intensity conflict.",
+      "he": "קבוצת הביטחון השוודית Saab חתמה על הסכם עם המפתחת האוקראינית NOCTIS לבחינת שיתוף פעולה בהגנה מפני מתקפות כטב״מים המוניות. השותפות מתמקדת במערכת ZIRKA כמענה לאיומים אוויריים מתפתחים בעימותים בעצימות גבוהה."
+     },
+     "what": {
+      "en": "Saab and NOCTIS will jointly explore technical integration and production of counter-uncrewed aerial systems (C-UAS). The ZIRKA platform is designed to detect, track, and neutralize swarms of low-cost attrition drones, leveraging lessons learned from the ongoing conflict in Ukraine.",
+      "he": "Saab ו-NOCTIS יבחנו במשותף שילוב טכנולוגי וייצור של מערכות הגנה נגד כטב״מים (C-UAS). פלטפורמת ZIRKA מיועדת לזהות, לעקוב ולנטרל נחילי כטב״מים זולים, תוך ניצול לקחים שנלמדו מהלחימה המתמשכת באוקראינה."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Ukraine (NOCTIS)",
+      "item": "ZIRKA C-UAS Cooperation",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Saab · buyer: Ukraine (NOCTIS) · item: ZIRKA C-UAS Cooperation · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Ukraine (NOCTIS) · מערכת/פרויקט: ZIRKA C-UAS Cooperation · היקף: Undisclosed · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "This deal represents a strategic move by Saab to integrate battle-proven Ukrainian drone technology with Western industrial standards, addressing the global demand for scalable C-UAS solutions.",
+      "he": "עסקה זו מייצגת צעד אסטרטגי של Saab לשילוב טכנולוגיית כטב״מים אוקראינית שהוכחה בקרב עם סטנדרטים תעשייתיים מערביים, כמענה לדרישה העולמית לפתרונות C-UAS ניתנים להרחבה."
+     },
+     "israel": {
+      "en": "Israeli firms like Rafael and Elbit are global leaders in C-UAS; this European-Ukrainian partnership increases competition in the rapidly growing market for drone swarm defense.",
+      "he": "חברות ישראליות כמו רפאל ואלביט הן מובילות עולמיות בתחום ה-C-UAS; שותפות אירופית-אוקראינית זו מגבירה את התחרות בשוק הצומח במהירות של הגנה מפני נחילי כטב״מים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/saab-signs-deal-with-ukraines-noctis-to-explore-counter-drone-systems-including-zirka/"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "ZIRKA",
+       "name_he": "ZIRKA",
+       "manufacturer": "NOCTIS / Saab",
+       "country": "Ukraine / Sweden",
+       "category_en": "Counter-UAS System",
+       "category_he": "מערכת נגד כטב״ם",
+       "specs_en": "Designed for mass drone defense; modular architecture; optimized for high-attrition environments.",
+       "specs_he": "מיועדת להגנה מפני כטב״ם המוני; ארכיטקטורה מודולרית; מותאמת לסביבות שחיקה גבוהה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Saab-signs-deal-with-Ukraines-NOCTIS-to-explore-counter-drone-systems-including-ZIRKA.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "Hanwha Aerospace Joins Safran and MBDA for French Long-Range Strike Initiative",
+      "he": "Hanwha Aerospace מצטרפת ל-Safran ו-MBDA ביוזמת תקיפה לטווח ארוך בצרפת"
+     },
+     "s": {
+      "en": "South Korea's Hanwha Aerospace has agreed to explore cooperation with French firms Safran and MBDA on long-range precision strike capabilities. The move focuses on integrating Hanwha's Chunmoo expertise into French sovereign defense requirements.",
+      "he": "חברת Hanwha Aerospace מדרום קוריאה הסכימה לבחון שיתוף פעולה עם החברות הצרפתיות Safran ו-MBDA בפיתוח יכולות תקיפה מדויקת לטווח ארוך. המהלך מתמקד בשילוב המומחיות של Hanwha במערכת Chunmoo בדרישות הביטחון הריבוניות של צרפת."
+     },
+     "what": {
+      "en": "The collaboration aims to address the French Army's need for sovereign long-range strike capabilities (THUNDART). Hanwha, the manufacturer of the Chunmoo rocket launcher, will work with Safran Electronics & Defense and MBDA to explore technical synergies and potential industrialization in France.",
+      "he": "שיתוף הפעולה נועד לתת מענה לצורך של צבא צרפת ביכולות תקיפה ריבוניות לטווח ארוך (THUNDART). חברת Hanwha, יצרנית משגר הרקטות Chunmoo, תעבוד עם Safran Electronics & Defense ו-MBDA לבחינת סינרגיות טכניות ותיעוש פוטנציאלי בצרפת."
+     },
+     "figs": {
+      "seller": "Hanwha Aerospace",
+      "buyer": "France (Safran/MBDA Partnership)",
+      "item": "Long-Range Strike Cooperation",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Hanwha Aerospace · buyer: France (Safran/MBDA Partnership) · item: Long-Range Strike Cooperation · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Hanwha Aerospace · רוכש/מפעיל: צרפת (שותפות Safran/MBDA) · מערכת/פרויקט: שיתוף פעולה בתחום תקיפה לטווח ארוך · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "This partnership marks a significant entry for South Korean defense technology into the core of European sovereign programs, potentially challenging traditional European and American dominance in the rocket artillery sector.",
+      "he": "שותפות זו מסמנת כניסה משמעותית של טכנולוגיה ביטחונית דרום קוריאנית לליבת התוכניות הריבוניות האירופיות, מה שעשוי לאתגר את הדומיננטיות המסורתית של אירופה וארה״ב במגזר הארטילריה הרקטית."
+     },
+     "israel": {
+      "en": "Hanwha's Chunmoo is a direct competitor to Elbit Systems' PULS rocket artillery; this expansion into France intensifies the global competition for Israeli long-range strike exports.",
+      "he": "מערכת ה-Chunmoo של Hanwha היא מתחרה ישירה של מערכת ה-PULS של אלביט מערכות; התרחבות זו לצרפת מגבירה את התחרות העולמית על ייצוא מערכות תקיפה ישראליות לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/chunmoo-maker-hanwha-aerospace-joins-safran-and-mbda-in-long-range-strike-push-focused-on-france/"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Chunmoo K-MLRS",
+       "name_he": "Chunmoo K-MLRS",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "South Korea",
+       "category_en": "Multi-Launch Rocket System",
+       "category_he": "מערכת שיגור רקטות רב-קנית",
+       "specs_en": "Capable of firing 130mm, 230mm, and 239mm rockets; range up to 80km (standard) or 290km (tactical missile).",
+       "specs_he": "מסוגלת לירות רקטות 130 מ״מ, 230 מ״מ ו-239 מ״מ; טווח של עד 80 ק״מ (סטנדרטי) או 290 ק״מ (טיל טקטי)."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/MBDA-Safran-selected-to-supply-THUNDART-as-French-Armys-sovereign-long-range-strike-capability-for-high-intensity-conflict.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: MBDA/Safran via Defence Industry Europe",
+     "photo_credit_he": "תמונה: MBDA/Safran דרך Defence Industry Europe",
+     "photo_caption_en": "MBDA and Safran selected for French THUNDART long-range strike program.",
+     "photo_caption_he": "MBDA ו-Safran נבחרו לתוכנית התקיפה לטווח ארוך THUNDART של צרפת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SG",
+     "countryHe": "סינגפור",
+     "type": "Training Systems",
+     "typeHe": "מערכות אימון",
+     "h": {
+      "en": "ST Engineering Achieves FOC for SAFTI City Phase 1 Urban Warfare Center",
+      "he": "ST Engineering הכריזה על כשירות מבצעית מלאה (FOC) לשלב א׳ של עיר האימונים SAFTI"
+     },
+     "s": {
+      "en": "ST Engineering has integrated smart training capabilities at SAFTI City, which officially launched in March 2025. Phase 1 provides a realistic built-up environment for Singapore Armed Forces (SAF) urban warfare training.",
+      "he": "חברת ST Engineering שילבה יכולות אימון חכמות בעיר האימונים SAFTI, שהושקה רשמית במרץ 2025. שלב א׳ מספק סביבה בנויה מציאותית לאימוני לוחמה בשטח בנוי של צבא סינגפור (SAF)."
+     },
+     "what": {
+      "en": "The facility uses advanced sensors, data analytics, and simulated effects to provide high-fidelity training. Phase 2 is currently under development, focusing on industrial environments such as container parks to further diversify tactical scenarios.",
+      "he": "המתקן משתמש בחיישנים מתקדמים, ניתוח נתונים ואפקטים מדומים כדי לספק אימון ברמת דיוק גבוהה. שלב ב׳ נמצא כעת בפיתוח ומתמקד בסביבות תעשייתיות כמו פארקי מכולות כדי לגוון את התרחישים הטקטיים."
+     },
+     "figs": {
+      "seller": "ST Engineering",
+      "buyer": "Singapore Armed Forces",
+      "item": "SAFTI City Phase 1",
+      "val": "Undisclosed",
+      "deal_date": "2025-03-01",
+      "rep_date": "2026-12-08",
+      "en": "seller: ST Engineering · buyer: Singapore Armed Forces · item: SAFTI City Phase 1 · val: Undisclosed · deal_date: 2025-03-01 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: ST Engineering · רוכש/מפעיל: צבא סינגפור · מערכת/פרויקט: SAFTI City שלב 1 · היקף: לא פורסם · תאריך עסקה: 01/03/2025 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "SAFTI City represents the pinnacle of smart military training infrastructure, allowing for data-driven after-action reviews and realistic urban combat preparation in a constrained geographic environment.",
+      "he": "עיר האימונים SAFTI מייצגת את פסגת תשתית האימונים הצבאיים, ומאפשרת תחקירים מבוססי נתונים והכנה מציאותית ללחימה בשטח בנוי בסביבה גיאוגרפית מוגבלת."
+     },
+     "israel": {
+      "en": "Singapore and Israel share extensive defense ties; SAFTI City is comparable to the IDF's advanced urban warfare training centers (like Tze'elim), reflecting shared doctrines in urban combat.",
+      "he": "סינגפור וישראל חולקות קשרים ביטחוניים ענפים; עיר האימונים SAFTI דומה למרכזי האימונים המתקדמים ללוחמה בשטח בנוי של צה״ל (כמו צאלים), ומשקפת דוקטרינות לחימה עירונית משותפות."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/st-engineering-integrates-smart-training-capabilities-at-safti-city-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 1.3483,
+      "lng": 103.6783,
+      "label_en": "SAFTI City, Singapore",
+      "label_he": "עיר האימונים SAFTI, סינגפור"
+     },
+     "systems": [
+      {
+       "name_en": "Smart Training System",
+       "name_he": "מערכת אימון חכמה",
+       "manufacturer": "ST Engineering",
+       "country": "Singapore",
+       "category_en": "Urban Warfare Training Infrastructure",
+       "category_he": "תשתית אימון ללוחמה בשטח בנוי",
+       "specs_en": "Integrated sensors; real-time data tracking; simulated battlefield effects; industrial and residential zones.",
+       "specs_he": "חיישנים משולבים; מעקב נתונים בזמן אמת; אפקטים מדומים של שדה קרב; אזורי תעשייה ומגורים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/SAFTI-696x464.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Strategic Submarines",
+     "typeHe": "צוללות אסטרטגיות",
+     "h": {
+      "en": "U.S. Navy Swaps SSBNs Between Atlantic and Pacific Fleets",
+      "he": "הצי האמריקני מבצע סבב צוללות טילים בליסטיים (SSBN) בין הצי האטלנטי לצי הפסיפי."
+     },
+     "s": {
+      "en": "The U.S. Navy has repositioned its ballistic missile submarines (SSBNs), moving the newer USS Wyoming to the Pacific while the older USS Pennsylvania moves to the Atlantic.",
+      "he": "הצי האמריקני ביצע שינוי פריסה בצוללות הטילים הבליסטיים (SSBN) שלו: צוללת ה-USS Wyoming החדישה עברה לאוקיינוס השקט, בעוד ה-USS Pennsylvania הוותיקה עברה לאוקיינוס האטלנטי."
+     },
+     "what": {
+      "en": "This strategic rotation ensures that the most modern capabilities are deployed in the Indo-Pacific theater to counter rising regional threats. The swap involves the Ohio-class submarines, which form the sea-based leg of the U.S. nuclear triad.",
+      "he": "סבב אסטרטגי זה מבטיח שהיכולות המודרניות ביותר ייפרסו בזירה האינדו-פסיפית למענה לאיומים אזוריים גוברים. ההחלפה כוללת צוללות מסדרת 'אוהיו', המהוות את הזרוע הימית של השילוש הגרעיני האמריקני."
+     },
+     "figs": {
+      "seller": "U.S. Navy",
+      "buyer": "Strategic Command (STRATCOM)",
+      "item": "SSBN Fleet Realignment",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: U.S. Navy · buyer: Strategic Command (STRATCOM) · item: SSBN Fleet Realignment · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: U.S. Navy · רוכש/מפעיל: Strategic Command (STRATCOM) · מערכת/פרויקט: SSBN Fleet Realignment · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The move reflects the Pentagon's prioritization of the Pacific theater and the need for high-readiness nuclear deterrence against near-peer adversaries.",
+      "he": "המהלך משקף את סדר העדיפויות של הפנטגון בזירה הפסיפית ואת הצורך בהרתעה גרעינית במוכנות גבוהה מול יריבים שווי-ערך."
+     },
+     "israel": {
+      "en": "U.S. strategic posture and the health of its nuclear triad are critical for global stability and the security umbrella extended to allies, including Israel.",
+      "he": "ההיערכות האסטרטגית של ארה״ב ותקינות השילוש הגרעיני שלה קריטיות ליציבות העולמית ולמטריית הביטחון המורחבת לבעלות בריתה, כולל ישראל."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla (via @nukestrat)",
+       "u": "https://x.com/KomissarWhipla/status/2130213163073220837"
+      }
+     ],
+     "geo": {
+      "lat": 21.3445,
+      "lng": -157.9394,
+      "label_en": "Pearl Harbor, Hawaii",
+      "label_he": "פרל הארבור, הוואי"
+     },
+     "systems": [
+      {
+       "name_en": "Ohio-class SSBN",
+       "name_he": "צוללת SSBN מסדרת אוהיו",
+       "manufacturer": "General Dynamics Electric Boat",
+       "country": "USA",
+       "category_en": "Ballistic Missile Submarine",
+       "category_he": "צוללת טילים בליסטיים",
+       "specs_en": "Armed with 20 Trident II D5 missiles; stealthy operation; long endurance.",
+       "specs_he": "חמושה ב-20 טילי טריידנט 2 D5; פעולה חשאית; שהייה ארוכה בים."
+      }
+     ],
+     "photo_url": "https://www.armyrecognition.com/images/stories/news/2026/october/U.S.%20Navy%20Moves%20Newer%20Ohio-Class%20Nuclear%20Submarine%20to%20Pacific%20Ahead%20of%20Columbia-Class%20Transition%201920%20001.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "KomissarWhipla (via @nukestrat)"
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Systems",
+     "typeHe": "מערכות חלל",
+     "h": {
+      "en": "NASA's Roman Space Telescope Exceeds Expectations in First Images",
+      "he": "טלסקופ החלל 'רומן' של נאס״א עולה על הציפיות בתמונות ראשונות."
+     },
+     "s": {
+      "en": "NASA's Nancy Grace Roman Space Telescope has transmitted its first images, with BAE Systems reporting that the observatory's performance is exceeding initial expectations.",
+      "he": "טלסקופ החלל ננסי גרייס רומן של נאס״א שידר את תמונותיו הראשונות, וחברת BAE Systems מדווחת כי ביצועי המצפה עולים על הציפיות הראשוניות."
+     },
+     "what": {
+      "en": "BAE Systems built a key part of the telescope's main camera system. The Roman telescope is designed to study dark energy, exoplanets, and infrared astrophysics with a field of view 100 times greater than Hubble.",
+      "he": "חברת BAE Systems בנתה חלק מרכזי במערכת המצלמה הראשית של הטלסקופ. טלסקופ 'רומן' מיועד לחקור אנרגיה אפלה, כוכבי לכת מחוץ למערכת השמש ואסטרופיזיקה בתת-אדום, עם שדה ראייה הגדול פי 100 מזה של טלסקופ האבל."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "NASA",
+      "item": "Roman Telescope Camera Components",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: BAE Systems · buyer: NASA · item: Roman Telescope Camera Components · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: NASA · מערכת/פרויקט: Roman Telescope Camera Components · היקף: Undisclosed · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The success of the Roman telescope validates advanced optical and sensor technologies that have significant dual-use applications in high-resolution orbital surveillance.",
+      "he": "הצלחת טלסקופ 'רומן' מאששת את יעילותן של טכנולוגיות אופטיקה וחיישנים מתקדמות, בעלות יישומים דו-שימושיים משמעותיים בתחום המעקב מהחלל ברזולוציה גבוהה."
+     },
+     "israel": {
+      "en": "Israel's space industry, led by IAI, focuses on high-resolution Earth observation; advancements in large-scale infrared sensors are of high interest for future Israeli orbital capabilities.",
+      "he": "תעשיית החלל הישראלית, בהובלת התעשייה האווירית, מתמקדת בתצפית כדור הארץ ברזולוציה גבוהה; התקדמות בחיישני תת-אדום בקנה מידה גדול מעוררת עניין רב עבור יכולות מסלוליות ישראליות עתידיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/nasas-roman-telescope-sends-back-first-images-and-bae-systems-says-it-is-beating-expectations/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8977,
+      "lng": -77.0365,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Nancy Grace Roman Space Telescope",
+       "name_he": "טלסקופ החלל ננסי גרייס רומן",
+       "manufacturer": "NASA / BAE Systems / Ball Aerospace",
+       "country": "USA",
+       "category_en": "Space Observatory",
+       "category_he": "מצפה חלל",
+       "specs_en": "2.4-meter primary mirror; Wide Field Instrument (WFI); 100x field of view of Hubble.",
+       "specs_he": "מראה ראשית של 2.4 מטר; מכשיר שדה רחב (WFI); שדה ראייה פי 100 מזה של האבל."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/NASAs-Roman-telescope-sends-back-first-images-and-BAE-Systems-says-it-is-beating-expectations.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Conflict Update",
+     "typeHe": "עדכון לחימה",
+     "h": {
+      "en": "Briefly noted: Russian drone strike hits apartment block in Poltava, injuring five.",
+      "he": "בקצרה: תקיפת כטב״ם רוסי פגעה בבניין מגורים בפולטבה; חמישה פצועים."
+     },
+     "s": {
+      "en": "A Russian drone struck a block of flats in Poltava, causing injuries and damage to civilian infrastructure.",
+      "he": "כטב״ם רוסי פגע בבניין מגורים בפולטבה, וגרם לנפגעים ולנזק לתשתיות אזרחיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192843-russian-drone-strikes-apartment-block-in-poltava-injuring-five-people.html"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1748325145-713.jpg",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.2452,
+      "lng": 30.478,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1130__a2",
+       "name_en": "Conflict Update",
+       "name_he": "עדכון לחימה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Security Report",
+     "typeHe": "דיווח ביטחוני",
+     "h": {
+      "en": "Briefly noted: Haaretz investigation highlights severe humanitarian conditions for 1.4 million Gazans in tent camps.",
+      "he": "בקצרה: תחקיר 'הארץ' מצביע על תנאים הומניטריים קשים של 1.4 מיליון עזתים השוהים במחנות אוהלים."
+     },
+     "s": {
+      "en": "A detailed report maps the crowding and sanitation crisis facing displaced residents in Gaza after three years of conflict.",
+      "he": "דו״ח מפורט ממפה את משבר הצפיפות והתברואה שאליו נקלעו תושבים עקורים בעזה לאחר שלוש שנות לחימה."
+     },
+     "src": [
+      {
+       "t": "Haaretz",
+       "u": "https://www.haaretz.co.il/news/security/2026-12-08/ty-article-magazine/.premium/000001a2-0238-d9ff-a7b6-93be6fee0000"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://img.haarets.co.il/bs/000001a2-4f96-d276-abae-dfd7dac60001/b9/54/144f6ac74db584ee4c044fd11dcd/392323-2-copy.jpg",
+     "photo_outlet": "Haaretz",
+     "geo": {
+      "lat": 31.8892,
+      "lng": 34.6416,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1130__d2",
+       "name_en": "Security Report",
+       "name_he": "דיווח ביטחוני",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 2 briefly noted.",
+     "Country focus: Singapore (B1), Germany/Poland (B2), France (C1), Ukraine (A1, A2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: סינגפור (B1), גרמניה/פולין (B2), צרפת (C1), אוקראינה (A1, A2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of Hanwha Chunmoo into French THUNDART program.",
+     "Operational feedback from ZIRKA C-UAS deployment in Ukraine.",
+     "Phase 2 development of SAFTI City industrial training zones.",
+     "U.S. SSBN readiness levels following fleet realignment."
+    ],
+    "he": [
+     "שילוב מערכת Chunmoo של Hanwha בתוכנית THUNDART הצרפתית.",
+     "משוב מבצעי מפריסת מערכת ZIRKA נגד כטב״ם באוקראינה.",
+     "פיתוח שלב ב׳ של אזורי אימון תעשייתיים בעיר האימונים SAFTI.",
+     "רמות המוכנות של צוללות ה-SSBN האמריקניות בעקבות ההיערכות מחדש."
+    ]
+   },
+   "edition_key": "2026-12-08-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Saab-signs-deal-with-Ukraines-NOCTIS-to-explore-counter-drone-systems-including-ZIRKA.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Swedish defence group Saab has signed an agreement with Ukrainian drone developer NOCTIS to explore cooperation on defences against mass drone attacks. The work will include NOCTIS’s ZIRKA interceptor and consider how different types of drone defences could be combined at a manageable cost.",
+     "caption_he": "Saab משתפת פעולה עם NOCTIS האוקראינית בפיתוח מערכת ZIRKA להגנה נגד כטב״מים",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "ZIRKA counter-drone interceptor system",
+     "context_reason": "The image depicts the ZIRKA interceptor system, which is the primary subject of the news article.",
+     "dimensions": "1200x1067",
+     "local_src": "img/2026-12-08-1130/A1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/MBDA-Safran-selected-to-supply-THUNDART-as-French-Armys-sovereign-long-range-strike-capability-for-high-intensity-conflict.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "MBDA and Safran selected for French THUNDART long-range strike program.",
+     "caption_he": "MBDA ו-Safran נבחרו לתוכנית התקיפה לטווח ארוך THUNDART של צרפת.",
+     "credit_en": "Photo: MBDA/Safran via Defence Industry Europe",
+     "credit_he": "תמונה: MBDA/Safran דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "THUNDART long-range rocket launcher system",
+     "context_reason": "The image displays the THUNDART system, which is the subject of the French long-range strike initiative discussed in the article.",
+     "dimensions": "900x565",
+     "local_src": "img/2026-12-08-1130/C1.jpg"
+    },
+    "B1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/SAFTI-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "SAFTI City (Phase 1) is an urban warfare training complex comprising 71 buildings simulating a city environment. (Roy Choo)",
+     "caption_he": "ST Engineering הכריזה על כשירות מבצעית מלאה (FOC) לשלב א׳ של עיר האימונים SAFTI",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial view of SAFTI City urban warfare training complex",
+     "context_reason": "The image directly depicts the SAFTI City urban warfare training complex mentioned in the headline and summary.",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-08-1130/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.armyrecognition.com/images/stories/news/2026/october/U.S.%20Navy%20Moves%20Newer%20Ohio-Class%20Nuclear%20Submarine%20to%20Pacific%20Ahead%20of%20Columbia-Class%20Transition%201920%20001.jpg",
+     "outlet": "KomissarWhipla (via @nukestrat)",
+     "caption_en": "USS Wyoming (SSBN-742), an Ohio-class ballistic-missile submarine armed with Trident II D5 submarine-launched ballistic missiles, has shifted to Naval Base Kitsap-Bangor as the U.S. Navy repositions newer SSBNs in the Pacific ahead of the C",
+     "caption_he": "הצי האמריקני מבצע סבב צוללות טילים בליסטיים (SSBN) בין הצי האטלנטי לצי הפסיפי.",
+     "credit_en": "Photo via KomissarWhipla (via @nukestrat)",
+     "credit_he": "תמונה דרך KomissarWhipla (via @nukestrat)",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ohio-class ballistic missile submarine",
+     "context_reason": "The image depicts an Ohio-class SSBN, which is the exact subject matter of the article regarding the repositioning of these specific vessels.",
+     "dimensions": "1600x1031",
+     "local_src": "img/2026-12-08-1130/D1.jpg"
+    },
+    "B3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/NASAs-Roman-telescope-sends-back-first-images-and-BAE-Systems-says-it-is-beating-expectations.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "NASA's Nancy Grace Roman Space Telescope has sent back its first images. BAE Systems, which built a key part of the telescope's main camera system, says the observatory is doing better than expected.",
+     "caption_he": "טלסקופ החלל 'רומן' של נאס״א עולה על הציפיות בתמונות ראשונות.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Deep space astronomical image captured by a telescope",
+     "context_reason": "The image is a direct representation of the data/output produced by the Nancy Grace Roman Space Telescope, which is the subject of the article.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-08-1130/B3.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1748325145-713.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone strikes apartment block in Poltava, injuring five people",
+     "caption_he": "בקצרה: תקיפת כטב״ם רוסי פגעה בבניין מגורים בפולטבה; חמישה פצועים.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Damaged window and debris at a building site",
+     "context_reason": "The image shows physical damage to a building, which is consistent with the report of a drone strike on an apartment block.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-08-1130/A2.jpg"
+    },
+    "D2": {
+     "url": "https://img.haarets.co.il/bs/000001a2-4f96-d276-abae-dfd7dac60001/b9/54/144f6ac74db584ee4c044fd11dcd/392323-2-copy.jpg",
+     "outlet": "Haaretz",
+     "caption_en": "Briefly noted: Haaretz investigation highlights severe humanitarian conditions for 1.4 million Gazans in tent camps.",
+     "caption_he": "בקצרה: תחקיר 'הארץ' מצביע על תנאים הומניטריים קשים של 1.4 מיליון עזתים השוהים במחנות אוהלים.",
+     "credit_en": "Photo via Haaretz",
+     "credit_he": "תמונה דרך Haaretz",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Displaced residents in a tent camp in Gaza",
+     "context_reason": "The image directly illustrates the humanitarian conditions and tent camps described in the story headline and summary.",
+     "dimensions": "1600x1068",
+     "local_src": "img/2026-12-08-1130/D2.jpg"
+    }
+   }
+  },
   "2026-12-08-1000": {
    "date": "2026-12-08",
    "slot": "1000",
@@ -11856,8 +12521,8 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "לוגיסטיקה צבאית / מיקוד מדינות",
      "date": "2026-12-07",
      "h": {
-      "en": "Briefly noted (Country Focus — Germany): Daimler Truck to Supply Up to 160 Mercedes-Benz Zetros 6x6 Tractors for Polish TRASZKA Heavy Transport System",
-      "he": "בקצרה (מיקוד מדינות — גרמניה): Daimler Truck תספק עד 160 גוררי Zetros 6x6 למערכת התובלה הכבדה TRASZKA של פולין"
+      "en": "Poland Procures Mercedes-Benz Zetros Heavy-Duty Trucks for Military Logistics",
+      "he": "פולין רוכשת משאיות Mercedes-Benz Zetros למשימות לוגיסטיקה צבאית כבדה."
      },
      "s": {
       "en": "ES&T reported Dec 7 that Daimler Truck will deliver Mercedes-Benz Zetros 6x6 heavy tractor units (with options up to 160 vehicles, 2027–2030) paired with Dobrowolski low-loaders for Poland's >60-tonne TRASZKA armored transport program.",
@@ -11869,7 +12534,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Seller: Daimler Truck (Germany) • Buyer: Polish Armed Forces (TRASZKA program) • What: Up to 160 Mercedes-Benz Zetros 6x6 heavy tractor units • Value: Undisclosed • Delivery: 2027–2030 • Report Date: 2026-12-07.",
-      "he": "‏ספק: Daimler Truck (גרמניה) • קונה: צבא פולין • מהות: עד 160 גוררי Zetros 6x6 • שווי: לא פורסם • אספקה: ‪2027–2030‬ • תאריך דיווח: ‪07.12.2026‬."
+      "he": "‏ספק: Daimler Truck (גרמניה) • קונה: צבא פולין • מהות: עד 160 גוררי Zetros 6x6 • שווי: לא פורסם • אספקה: ‪2027–2030‬ • תאריך דיווח: ‪07.12.2026‬.",
+      "val": "Undisclosed",
+      "seller": "Daimler Truck Defence",
+      "buyer": "Polish Armed Forces",
+      "item": "Mercedes-Benz Zetros Trucks"
      },
      "why": {
       "en": "Briefly noted in the digest (non-combat heavy logistics truck order; flagged under Country Focus Germany).",
@@ -11880,6 +12549,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "אין השלכה ישירה."
      },
      "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/polnische-streitkraefte-beschaffen-mercedes-benz-zetros-fuer-schwerlasttransporte/"
+      },
       {
        "t": "ES&T (DE)",
        "u": "https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/"
@@ -11913,7 +12586,20 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://esut.de/wp-content/uploads/2026/12/Zetros-Zugmaschine-Polen_Daimler-Truck.jpg",
-     "photo_outlet": "ES&T (DE)"
+     "photo_outlet": "ES&T (DE)",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-1130"
+     ],
+     "_all_countries": [
+      "de",
+      "pl"
+     ],
+     "_merged_facts": [
+      "ES&T reported Dec 7 that Daimler Truck will deliver Mercedes-Benz Zetros 6x6 heavy tractor units (with options up to 160 vehicles, 2027–2030) paired with Dobrowolski low-loaders for Poland's >60-tonne TRASZKA armored transport program.",
+      "Daimler Truck Defence will deliver Mercedes-Benz Zetros off-road tractor units to the Polish Armed Forces. Deliveries are scheduled to begin in 2027 and conclude by 2030.",
+      "The contract includes heavy-duty tractor units designed for transporting heavy equipment and armor in challenging terrain. The program also includes options for additional vehicles and long-term maintenance support."
+     ]
     },
     {
      "id": "C14",
