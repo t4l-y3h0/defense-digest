@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0300",
+ "updated_at": "2026-12-08-0400",
  "dates": [
+  "2026-12-08-0400",
   "2026-12-08-0300",
   "2026-12-08-0200",
   "2026-12-08-0100",
@@ -4923,6 +4924,156 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-0400": {
+   "date": "2026-12-08",
+   "slot": "0400",
+   "wstart": "2026-12-08T01:03:00Z",
+   "wend": "2026-12-08T02:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Global arms industry revenues hit a record USD 766 billion in 2025, driven by sustained conflict and AI-integrated systems.",
+      "U.S. Army successfully demonstrates fully autonomous Black Hawk helicopter flight, marking a milestone in crewless mission capability.",
+      "Ukraine reports an 80% interception rate against Russian jet-powered Shahed drones, highlighting the strain on existing air defense stockpiles."
+     ],
+     "he": [
+      "הכנסות תעשיות הביטחון העולמיות הגיעו לשיא של 766 מיליארד USD בשנת 2025, כתוצאה מסכסוכים מתמשכים וביקוש למערכות משולבות בינה מלאכותית.",
+      "צבא ארה״ב הדגים בהצלחה טיסה אוטונומית מלאה של מסוק בלק הוק, ציון דרך ביכולות משימה ללא צוות.",
+      "אוקראינה מדווחת על שיעור יירוט של 80% נגד כטב״מים רוסיים מונעי סילון מסוג שאהד, מה שמדגיש את העומס על מלאי מערכות ההגנה האווירית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Autonomous Systems",
+     "typeHe": "מערכות אוטונומיות",
+     "h": {
+      "en": "U.S. Army Demonstrates Fully Autonomous Black Hawk Flight",
+      "he": "צבא ארה״ב מדגים טיסה אוטונומית מלאה של מסוק בלק הוק"
+     },
+     "s": {
+      "en": "A U.S. Army Black Hawk helicopter successfully completed a two-hour autonomous mission without human intervention. The platform demonstrated capabilities including terrain-following flight and automated landing.",
+      "he": "מסוק בלק הוק של צבא ארה״ב השלים בהצלחה משימה אוטונומית בת שעתיים ללא התערבות אנושית. הפלטפורמה הדגימה יכולות הכוללות טיסה בגובה נמוך מעל פני השטח ונחיתה אוטומטית."
+     },
+     "what": {
+      "en": "The test flight involved the aircraft taking off, skimming treetops, scanning for hazards, and executing a landing without pilot input. This development is part of the Army's push toward optionally-piloted logistics and reconnaissance platforms.",
+      "he": "טיסת הניסוי כללה המראה, טיסה בגובה נמוך מעל צמרות עצים, סריקת מפגעים וביצוע נחיתה ללא קלט טייס. פיתוח זה הוא חלק מהדחיפה של הצבא לעבר פלטפורמות לוגיסטיקה וסיור מאוישות-אופציונלית."
+     },
+     "figs": {
+      "seller": "Sikorsky/Lockheed Martin",
+      "buyer": "U.S. Army",
+      "item": "Black Hawk Autonomous Upgrade",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Sikorsky/Lockheed Martin · buyer: U.S. Army · item: Black Hawk Autonomous Upgrade · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: סיקורסקי/לוקהיד מרטין · קונה: צבא ארה״ב · פריט: שדרוג אוטונומי של בלק הוק · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Autonomous rotorcraft reduce risk to personnel in contested environments and increase operational tempo for supply and surveillance missions.",
+      "he": "כלי טיס רוטוריים אוטונומיים מפחיתים את הסיכון לצוותים בסביבות מאוימות ומגבירים את קצב המבצעים למשימות אספקה וסיור."
+     },
+     "israel": {
+      "en": "Israeli industry, particularly Elbit Systems, is a global leader in autonomous flight control and mission systems for rotary-wing aircraft.",
+      "he": "התעשייה הישראלית, ובפרט אלביט מערכות, היא מובילה עולמית בבקרת טיסה אוטונומית ומערכות משימה לכלי טיס בעלי כנף סובבת."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-army-turns-black-hawk-into-self-flying-helicopter-able-to-fly-missions-without-a-crew/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-0400__b1",
+       "name_en": "Black Hawk Autonomous Upgrade",
+       "name_he": "Black Hawk Autonomous Upgrade (מערכות אוטונומיות)",
+       "manufacturer": "Sikorsky/Lockheed Martin",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Sikorsky/Lockheed Martin · buyer: U.S. Army · item: Black Hawk Autonomous Upgrade · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+       "specs_he": "מוכר: סיקורסקי/לוקהיד מרטין · קונה: צבא ארה״ב · פריט: שדרוג אוטונומי של בלק הוק · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-turns-Black-Hawk-into-self-flying-helicopter-able-to-fly-missions-without-a-crew-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "U.S. Army Black Hawk conducting autonomous flight test.",
+     "photo_caption_he": "מסוק בלק הוק של צבא ארה״ב בטיסת ניסוי אוטונומית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor U.S. political rhetoric regarding potential troop withdrawals from NATO and Ukraine.",
+     "Track further developments in Vietnam's indigenous missile and UUV programs.",
+     "Observe J-20A and J-35A performance data releases from Airshow China.",
+     "Monitor reports on mental health and personnel readiness within U.S. carrier strike groups."
+    ],
+    "he": [
+     "מעקב אחר רטוריקה פוליטית בארה״ב בנוגע לנסיגת כוחות אפשרית מנאט״ו ומאוקראינה.",
+     "מעקב אחר התפתחויות נוספות בתוכניות הטילים והצוללות הבלתי מאוישות של וייטנאם.",
+     "מעקב אחר נתוני ביצועים של J-20A ו-J-35A מהתערוכה האווירית בסין.",
+     "מעקב אחר דיווחים על בריאות הנפש ומוכנות כוח אדם בקבוצות תקיפה של נושאות מטוסים אמריקאיות."
+    ]
+   },
+   "edition_key": "2026-12-08-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Army-turns-Black-Hawk-into-self-flying-helicopter-able-to-fly-missions-without-a-crew-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "U.S. Army Black Hawk conducting autonomous flight test.",
+     "caption_he": "מסוק בלק הוק של צבא ארה״ב בטיסת ניסוי אוטונומית.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Army Black Hawk helicopter in flight",
+     "context_reason": "The image depicts a U.S. Army Black Hawk helicopter, which is the exact subject of the news story regarding autonomous flight testing.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-08-0400/B1.jpg"
+    }
+   }
+  },
   "2026-12-08-0300": {
    "date": "2026-12-08",
    "slot": "0300",
@@ -15434,6 +15585,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/arms-makers-revenues-hit-record-766-billion-as-war-rearmament-and-ai-fuel-demand-sipri-says/"
       },
       {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/arms-makers-revenues-hit-record-766-billion-sipri-says/"
+      },
+      {
        "t": "SIPRI Press Release",
        "u": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
       },
@@ -15470,9 +15625,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08-0400"
      ],
      "_all_countries": [
       "il",
@@ -15491,6 +15647,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "SIPRI Press Release",
        "edition": "2026-12-07"
+      },
+      {
+       "h": {
+        "en": "Global Arms Industry Revenues Reach Record USD 766 Billion",
+        "he": "הכנסות תעשיות הביטחון העולמיות הגיעו לשיא של 766 מיליארד USD"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-08-0400"
       }
      ]
     },
@@ -17655,10 +17819,10 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C3",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "tier": "full",
      "statuses": [
-      "UNCONFIRMED"
+      "CONFIRMED"
      ],
      "country": "Ukraine / Russia",
      "countryHe": "אוקראינה / רוסיה",
@@ -17675,7 +17839,9 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Russian Iskander-M threat force: ~70 launchers • Destroyed/damaged since Aug 2026: 13 launchers (incl. 5 in Nov 2026) • Jet-powered strike drone interception rate: >=80% • Four AD development tiers: (1) frontline anti-FPV/Molniya, (2) mid-range Shahed/interceptor drones, (3) anti-cruise missile, (4) anti-ballistic defense.",
-      "he": "מערך שיגור Iskander-M רוסי מוערך: כ-70 משגרים • הושמדו/ניזוקו מאז אוגוסט 2026: ‏13 משגרים • שיעור יירוט כטב״מים סילוניים: ‏80%+ • ארבע שכבות הגנה בפיתוח: חזית מול FPV/Molniya, ביניים מול שאהד, נגד טילי שיוט והגנה בליסטית."
+      "he": "מערך שיגור Iskander-M רוסי מוערך: כ-70 משגרים • הושמדו/ניזוקו מאז אוגוסט 2026: ‏13 משגרים • שיעור יירוט כטב״מים סילוניים: ‏80%+ • ארבע שכבות הגנה בפיתוח: חזית מול FPV/Molniya, ביניים מול שאהד, נגד טילי שיוט והגנה בליסטית.",
+      "buyer": "Ukraine",
+      "item": "Air Defense Interceptors"
      },
      "why": {
       "en": "Highlights Ukraine's shift toward active 'left-of-launch' / post-launch drone hunting of mobile ballistic TELs to offset Patriot/SAMP-T anti-ballistic interceptor shortages, while quantifying operational interception performance against faster jet-powered Shahed variants.",
@@ -17687,16 +17853,20 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/ukraine-downs-jet-powered-drones/"
+      },
+      {
+       "t": "Ukrinform (Dec 6 Briefing)",
+       "u": "https://www.ukrinform.net/rubric-ato/4192360-cinc-drapatyi-russia-failing-on-battlefield-and-hopes-to-break-ukraines-resistance-in-rear.html"
+      },
+      {
        "t": "Militarnyi (Iskander Launchers)",
        "u": "https://militarnyi.com/en/news/russia-uses-about-70-iskander-launchers-against-ukraine-13-already-destroyed-or-damaged-ukraine-s-commander-in-chief/"
       },
       {
        "t": "Militarnyi (4-Tier Air Defense)",
        "u": "https://militarnyi.com/en/news/from-fpv-drones-to-ballistic-missiles-ukraine-s-commander-in-chief-outlines-four-areas-for-developing-air-defense/"
-      },
-      {
-       "t": "Ukrinform (Dec 6 Briefing)",
-       "u": "https://www.ukrinform.net/rubric-ato/4192360-cinc-drapatyi-russia-failing-on-battlefield-and-hopes-to-break-ukraines-resistance-in-rear.html"
       }
      ],
      "note": {
@@ -17727,7 +17897,30 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "photo_url": "https://militarnyi.com/wp-content/uploads/2026/10/Myhajlo-Drapatyj-2026.jpg",
-     "photo_outlet": "Militarnyi (4-Tier Air Defense)"
+     "photo_outlet": "Militarnyi (4-Tier Air Defense)",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0400"
+     ],
+     "_all_countries": [
+      "ru",
+      "ua"
+     ],
+     "_merged_facts": [
+      "Ukrainian CinC Lt. Gen. Drapatyi stated Dec 6 (18:15Z–18:36Z) that Ukraine has struck 13 of ~70 deployed Russian Iskander launchers since August and intercepts >=80% of Russian jet-powered strike drones.",
+      "Ukrainian military leadership confirms that air defense forces are neutralizing at least 80% of incoming jet-powered Shahed drones. The high speed of these platforms is placing significant strain on existing interceptor inventories.",
+      "The Ukrainian Army Chief disclosed that the transition to jet-powered Shahed variants by Russian forces has necessitated a rapid response from air defense units. Despite the high interception rate, the increased velocity of these drones is depleting intercepto"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukraine Reports 80% Interception Rate Against Russian Jet-Powered Shahed Drones",
+        "he": "אוקראינה מדווחת על שיעור יירוט של 80% נגד כטב״מים רוסיים מונעי סילון מסוג שאהד"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-0400"
+      }
+     ]
     },
     {
      "id": "D1",
