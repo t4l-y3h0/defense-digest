@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1300",
+ "updated_at": "2026-12-08-1400",
  "dates": [
+  "2026-12-08-1400",
   "2026-12-08-1300",
   "2026-12-08-1200",
   "2026-12-08-1130",
@@ -4933,6 +4934,953 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-1400": {
+   "date": "2026-12-08",
+   "slot": "1400",
+   "wstart": "2026-12-08T11:03:00Z",
+   "wend": "2026-12-08T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany exercises EUR 500M option for 248 additional Patria 6x6 armored vehicles, including NEMO turreted mortars.",
+      "Greece signs USD 262M contract with Leonardo to modernize and support its C-27J Spartan transport aircraft fleet.",
+      "Thales UK successfully tests a new remote-operated launcher for the Lightweight Multirole Missile (LMM) optimized for C-UAS."
+     ],
+     "he": [
+      "גרמניה מממשת אופציה בשווי של מעל 500 מיליון אירו לרכישת 248 רכבי Patria 6x6 נוספים, כולל מרגמות צריחיות מסוג NEMO.",
+      "יוון חותמת על חוזה בשווי 262 מיליון דולר עם Leonardo למודרניזציה ותמיכה בצי מטוסי התובלה C-27J Spartan שלה.",
+      "חברת Thales UK השלימה ניסוי מוצלח במשגר חדש המופעל מרחוק עבור הטיל הרב-משימתי הקל (LMM), המותאם למערכות הגנה נגד כטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "C-UAS",
+     "typeHe": "נגד כטב״ם",
+     "h": {
+      "en": "Thales UK Tests Remote-Operated LMM Launcher for C-UAS",
+      "he": "Thales UK בוחנת משגר LMM המופעל מרחוק למערכות הגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "Thales UK has demonstrated a new remote launcher for the Lightweight Multirole Missile (LMM) using a cost-effective mount from Instro Precision. The system is designed to provide a rapidly deployable, crew-safe solution for intercepting small aerial threats.",
+      "he": "חברת Thales UK הדגימה משגר חדש המופעל מרחוק עבור הטיל הרב-משימתי הקל (LMM), העושה שימוש בתושבת חסכונית של חברת Instro Precision. המערכת תוכננה לספק פתרון מהיר לפריסה ובטוח למפעיל ליירוט איומים אוויריים קטנים."
+     },
+     "what": {
+      "en": "The test firing, conducted in late October and revealed today, utilized a motorized mount from Kent-based Instro Precision instead of a traditional, more expensive Remote Weapon Station (RWS). The LMM, also known as Martlet, is already in service with the Royal Navy and Ukraine, but this new configuration allows for remote operation from protected positions, reducing risk to personnel during drone interception missions.",
+      "he": "ניסוי הירי, שבוצע בסוף אוקטובר ונחשף היום, עשה שימוש בתושבת ממונעת של חברת Instro Precision מקנט, במקום בעמדת נשק בשלט רחוק (RWS) מסורתית ויקרה יותר. טיל ה-LMM, המוכר גם בשם Martlet, כבר נמצא בשירות הצי המלכותי ובאוקראינה, אך התצורה החדשה מאפשרת הפעלה מרחוק מעמדות מוגנות, ובכך מפחיתה את הסיכון לצוות במהלך משימות יירוט כטב״מים."
+     },
+     "figs": {
+      "seller": "Thales UK / Instro Precision",
+      "buyer": "Internal R&D",
+      "item": "Remote LMM Launcher",
+      "val": "Undisclosed",
+      "deal_date": "2026-10-31",
+      "rep_date": "2026-12-08",
+      "en": "seller: Thales UK / Instro Precision · buyer: Internal R&D · item: Remote LMM Launcher · val: Undisclosed · deal_date: 2026-10-31 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Thales UK / Instro Precision · רוכש/מפעיל: מו״פ פנימי · מערכת/פרויקט: משגר LMM בשליטה מרחוק · היקף: לא פורסם · תאריך עסקה: 31/10/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The move toward lower-cost, modular remote launchers reflects a shift in C-UAS doctrine, prioritizing mass and affordability to counter the proliferation of cheap loitering munitions.",
+      "he": "המעבר לעבר משגרים מרוחקים ומודולריים בעלות נמוכה משקף שינוי בדוקטרינת ההגנה נגד כטב״מים, תוך מתן עדיפות למסה וליכולת כלכלית כדי להתמודד עם תפוצת החימושים המשוטטים הזולים."
+     },
+     "israel": {
+      "en": "Direct competition for Israeli C-UAS solutions from Rafael and Elbit, which offer high-end RWS like the Typhoon and Samson for similar interceptor roles.",
+      "he": "מדובר בתחרות ישירה לפתרונות ההגנה נגד כטב״מים הישראליים של רפאל ואלביט מערכות, המציעות עמדות נשק מתקדמות כמו ה-Typhoon וה-Samson לתפקידי יירוט דומים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/kent-built-mount-turns-thales-lmm-into-remote-anti-drone-weapon/"
+      }
+     ],
+     "geo": {
+      "lat": 51.27,
+      "lng": 0.52,
+      "label_en": "Kent, United Kingdom",
+      "label_he": "קנט, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Lightweight Multirole Missile (LMM)",
+       "name_he": "טיל רב-משימתי קל (LMM)",
+       "manufacturer": "Thales UK",
+       "country": "United Kingdom",
+       "category_en": "Precision Guided Missile",
+       "category_he": "טיל מונחה מדויק",
+       "specs_en": "Laser-beam riding guidance; speed Mach 1.5; range 6-8 km; weight 13 kg.",
+       "specs_he": "הנחיית רכיבה על קרן לייזר; מהירות 1.5 מאך; טווח 6-8 ק״מ; משקל 13 ק״ג."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3930.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Thales UK via Defence Blog",
+     "photo_credit_he": "תמונה: Thales UK דרך Defence Blog",
+     "photo_caption_en": "The new remote LMM launcher during test firing.",
+     "photo_caption_he": "משגר ה-LMM החדש המופעל מרחוק במהלך ניסוי ירי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GR",
+     "countryHe": "יוון",
+     "type": "Transport Aircraft",
+     "typeHe": "מטוס תובלה",
+     "h": {
+      "en": "Greece Signs USD 262M Contract with Leonardo for C-27J Spartan Fleet Modernization",
+      "he": "יוון חותמת על חוזה בשווי 262 מיליון דולר עם Leonardo למודרניזציה של צי מטוסי ה-C-27J Spartan"
+     },
+     "s": {
+      "en": "The Hellenic Air Force has secured a major support and upgrade package for its C-27J Spartan fleet to extend operational life and improve readiness. The deal includes technical support, spare parts, and avionics enhancements.",
+      "he": "חיל האוויר היווני הבטיח חבילת תמיכה ושדרוג משמעותית עבור צי מטוסי ה-C-27J Spartan שלו, במטרה להאריך את חייו המבצעיים ולשפר את המוכנות. העסקה כוללת תמיכה טכנית, חלקי חילוף ושדרוגי אוויוניקה."
+     },
+     "what": {
+      "en": "The contract, signed with Italian aerospace giant Leonardo, covers the long-term sustainment of the Hellenic Air Force's tactical transport capabilities. The upgrades will focus on ensuring the fleet meets modern airspace requirements and remains capable of performing diverse missions, including medical evacuation and disaster relief, alongside tactical troop transport.",
+      "he": "החוזה, שנחתם עם ענקית התעופה והחלל האיטלקית Leonardo, מכסה את האחזקה ארוכת הטווח של יכולות התובלה הטקטית של חיל האוויר היווני. השדרוגים יתמקדו בהבטחת עמידת הצי בדרישות המרחב האווירי המודרני ושמירה על יכולתו לבצע משימות מגוונות, כולל פינוי רפואי וסיוע באסונות, לצד תובלת כוחות טקטית."
+     },
+     "figs": {
+      "seller": "Leonardo",
+      "buyer": "Greece",
+      "item": "C-27J Spartan Support & Upgrade",
+      "val": "USD 262M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Leonardo · buyer: Greece · item: C-27J Spartan Support & Upgrade · val: USD 262M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Leonardo · רוכש/מפעיל: Greece · מערכת/פרויקט: C-27J Spartan Support & Upgrade · היקף: USD 262M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Maintaining a robust tactical airlift capability is critical for Greece's regional security posture and its ability to respond to crises across its island territories.",
+      "he": "שמירה על יכולת תובלה טקטית חזקה היא קריטית עבור תפיסת הביטחון האזורית של יוון ויכולתה להגיב למשברים ברחבי שטחי האיים שלה."
+     },
+     "israel": {
+      "en": "Israel and Greece maintain close defense ties; Leonardo is also a key partner for the IAF's flight training school, and regional interoperability is a shared strategic goal.",
+      "he": "ישראל ויוון מקיימות קשרים ביטחוניים הדוקים; Leonardo היא גם שותפה מרכזית בבית הספר לטיסה של חיל האוויר הישראלי, ושיתוף פעולה אזורי הוא יעד אסטרטגי משותף."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/greece-upgrade-transport-aircraft/"
+      }
+     ],
+     "geo": {
+      "lat": 37.98,
+      "lng": 23.72,
+      "label_en": "Athens, Greece",
+      "label_he": "אתונה, יוון"
+     },
+     "systems": [
+      {
+       "name_en": "C-27J Spartan",
+       "name_he": "C-27J Spartan",
+       "manufacturer": "Leonardo",
+       "country": "Italy",
+       "category_en": "Tactical Transport Aircraft",
+       "category_he": "מטוס תובלה טקטי",
+       "specs_en": "Twin-turboprop; max payload 11,500 kg; range 1,759 km with max payload.",
+       "specs_he": "דו-מנועי טורבו-פרופ; מטען מרבי 11,500 ק״ג; טווח 1,759 ק״מ עם מטען מרבי."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/greece-upgrade-transport-aircraft-0-1024x626.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Leonardo via The Defense Post",
+     "photo_credit_he": "תמונה: Leonardo דרך The Defense Post",
+     "photo_caption_en": "A Hellenic Air Force C-27J Spartan tactical transport aircraft.",
+     "photo_caption_he": "מטוס תובלה טקטי C-27J Spartan של חיל האוויר היווני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Drone Launcher",
+     "typeHe": "משגר כטב״ם",
+     "h": {
+      "en": "ISS Aerospace Unveils 'Desert Storm' Variant of HAL10 Multi-Drone Launcher",
+      "he": "ISS Aerospace חושפת גרסת 'סופת מדבר' למשגר הרב-כטב״ם HAL10"
+     },
+     "s": {
+      "en": "British firm ISS Aerospace has introduced a desert-optimized version of its HAL10 launcher, capable of rapid-firing 10 drones. The new finish and configuration target urban and arid operational environments.",
+      "he": "החברה הבריטית ISS Aerospace הציגה גרסה מותאמת למדבר של משגר ה-HAL10 שלה, המסוגל לשגר ברצף 10 כטב״מים. הגימור והתצורה החדשים מיועדים לסביבות מבצעיות עירוניות וצחיחות."
+     },
+     "what": {
+      "en": "The HAL10 'Desert Storm' features a specialized sand-colored finish designed to blend into arid environments. The system is a containerized launcher that can deploy a swarm of 10 drones in rapid succession, providing tactical units with immediate aerial reconnaissance or strike capabilities in challenging climates.",
+      "he": "ה-HAL10 'סופת מדבר' כולל גימור מיוחד בצבע חול שנועד להיטמע בסביבות צחיחות. המערכת היא משגר במכולה שיכול לפרוס נחיל של 10 כטב״מים ברצף מהיר, ובכך לספק ליחידות טקטיות יכולות סיור אווירי או תקיפה מיידיות באקלים מאתגר."
+     },
+     "figs": {
+      "seller": "ISS Aerospace",
+      "buyer": "Global Export Market",
+      "item": "HAL10 Desert Storm Launcher",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: ISS Aerospace · buyer: Global Export Market · item: HAL10 Desert Storm Launcher · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: ISS Aerospace · רוכש/מפעיל: שוק הייצוא העולמי · מערכת/פרויקט: משגר HAL10 Desert Storm · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The development indicates a strategic push by UK drone manufacturers to capture market share in the Middle East and North Africa, where arid-optimized hardware is in high demand.",
+      "he": "הפיתוח מעיד על מאמץ אסטרטגי של יצרני כטב״מים בריטיים לתפוס נתח שוק במזרח התיכון ובצפון אפריקה, אזורים שבהם קיים ביקוש גבוה לחומרה המותאמת לתנאי אקלים צחיחים."
+     },
+     "israel": {
+      "en": "Israeli companies like SpearUAV and Elbit develop similar containerized and tube-launched drone systems, making this a direct competitor in the global export market.",
+      "he": "חברות ישראליות כמו SpearUAV ואלביט מפתחות מערכות כטב״ם דומות המשוגרות ממכולות או מצינורות, מה שהופך את המערכת הזו למתחרה ישירה בשוק הייצוא העולמי."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/desert-paint-hints-british-drone-firing-box-is-chasing-new-markets/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5,
+      "lng": -0.12,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "HAL10 Multi-Drone Launcher",
+       "name_he": "משגר רב-כטב״ם HAL10",
+       "manufacturer": "ISS Aerospace",
+       "country": "United Kingdom",
+       "category_en": "Drone Launch System",
+       "category_he": "מערכת שיגור כטב״ם",
+       "specs_en": "10-cell rapid fire launcher; optimized for urban/arid environments; containerized design.",
+       "specs_he": "משגר 10 תאים לירי מהיר; מותאם לסביבות עירוניות/צחיחות; עיצוב במכולה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3929.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: ISS Aerospace via Defence Blog",
+     "photo_credit_he": "תמונה: ISS Aerospace דרך Defence Blog",
+     "photo_caption_en": "The HAL10 'Desert Storm' multi-drone launcher in its new sand finish.",
+     "photo_caption_he": "משגר הרב-כטב״ם HAL10 'סופת מדבר' בגימור החול החדש.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Strategic Airlifter",
+     "typeHe": "מטוס תובלה אסטרטגי",
+     "h": {
+      "en": "China Conducts Water-Spray Taxiing Tests for Y-20 Strategic Airlifter",
+      "he": "סין מבצעת ניסויי הסעה בהתזת מים למטוס התובלה האסטרטגי Y-20"
+     },
+     "s": {
+      "en": "Footage released by CCTV Military shows the Xian Y-20 undergoing taxiing tests on a water-sprayed runway. These tests evaluate the aircraft's engine and airframe performance in heavy rain and standing water conditions.",
+      "he": "תיעוד שפורסם על ידי ערוץ הצבא של CCTV מציג את מטוס ה-Xian Y-20 עובר ניסויי הסעה על מסלול מוצף מים. ניסויים אלו נועדו להעריך את ביצועי המנוע וגוף המטוס בתנאי גשם כבד ומים עומדים."
+     },
+     "what": {
+      "en": "The Y-20 'Kunpeng' was filmed performing high-speed taxiing maneuvers through significant water spray. This type of testing is essential for certifying the aircraft for all-weather operations and ensuring that the engines do not ingest excessive water, which could lead to flameouts or damage during takeoff and landing on poorly drained runways.",
+      "he": "מטוס ה-Y-20 'קונפנג' צולם מבצע תמרוני הסעה במהירות גבוהה תוך התזת מים משמעותית. סוג זה של ניסוי חיוני לאישור המטוס לפעילות בכל מזג אוויר ולהבטחה שהמנועים לא ישאבו כמות מוגזמת של מים, דבר שעלול להוביל לכיבוי מנוע או לנזק במהלך המראה ונחיתה על מסלולים עם ניקוז לקוי."
+     },
+     "figs": {
+      "seller": "Xian Aircraft Industrial Corporation",
+      "buyer": "PLAAF",
+      "item": "Y-20 Strategic Airlifter",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Xian Aircraft Industrial Corporation · buyer: PLAAF · item: Y-20 Strategic Airlifter · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Xian Aircraft Industrial Corporation · רוכש/מפעיל: חיל האוויר הסיני (PLAAF) · מערכת/פרויקט: מטוס תובלה אסטרטגי Y-20 · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "The tests demonstrate China's ongoing efforts to mature the Y-20 platform, ensuring it can support global power projection and humanitarian missions in diverse environmental conditions.",
+      "he": "הניסויים מדגימים את מאמציה המתמשכים של סין להביא את פלטפורמת ה-Y-20 לבשלות מבצעית, תוך הבטחת יכולתה לתמוך בהקרנת כוח גלובלית ובמשימות הומניטריות בתנאים סביבתיים מגוונים."
+     },
+     "israel": {
+      "en": "China's increasing strategic airlift capability enhances its ability to deploy forces and equipment rapidly to regions of interest, including the Middle East.",
+      "he": "יכולת התובלה האסטרטגית הגוברת של סין משפרת את יכולתה לפרוס כוחות וציוד במהירות לאזורי עניין, כולל המזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino via X",
+       "u": "https://x.com/RupprechtDeino/status/2130270881062764793"
+      }
+     ],
+     "geo": {
+      "lat": 34.65,
+      "lng": 109.23,
+      "label_en": "Xian, China",
+      "label_he": "שיאן, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Xian Y-20 Kunpeng",
+       "name_he": "Xian Y-20 Kunpeng",
+       "manufacturer": "Xian Aircraft Industrial Corporation",
+       "country": "China",
+       "category_en": "Strategic Airlifter",
+       "category_he": "מטוס תובלה אסטרטגי",
+       "specs_en": "Max takeoff weight 220 tons; payload 66 tons; range 7,800 km.",
+       "specs_he": "משקל המראה מרבי 220 טון; מטען 66 טון; טווח 7,800 ק״מ."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZAryIuaoAAjjum.jpg?name=orig",
+     "photo_outlet": "RupprechtDeino via X",
+     "photo_credit_en": "Photo: CCTV Military via RupprechtDeino",
+     "photo_credit_he": "תמונה: CCTV Military דרך RupprechtDeino",
+     "photo_caption_en": "A Y-20 strategic airlifter during water-spray taxiing tests.",
+     "photo_caption_he": "מטוס תובלה אסטרטגי Y-20 במהלך ניסויי הסעה בהתזת מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Armored Vehicle",
+     "typeHe": "רכב משוריין",
+     "h": {
+      "en": "Germany Exercises Option for 248 Patria 6x6 Vehicles Including NEMO Mortar Systems",
+      "he": "גרמניה מממשת אופציה לרכישת 248 רכבי Patria 6x6 הכוללים מערכות מרגמה מסוג NEMO"
+     },
+     "s": {
+      "en": "The German Bundeswehr has ordered an additional 248 Patria 6x6 armored vehicles in a deal worth over EUR 500 million. The order includes variants equipped with the NEMO 120mm turreted mortar system.",
+      "he": "הבונדסוור הגרמני הזמין 248 רכבי Patria 6x6 משוריינים נוספים בעסקה ששוויה מעל 500 מיליון אירו. ההזמנה כוללת גרסאות המצוידות במערכת המרגמה הצריחית NEMO בקוטר 120 מ״מ."
+     },
+     "what": {
+      "en": "This order exercises an option from a framework agreement signed in December 2025 under the Common Armoured Vehicle System (CAVS) program. The procurement includes various configurations, most notably the NEMO turreted mortar, which provides high-mobility indirect fire support. The first German-built units are expected to be delivered in 2027.",
+      "he": "הזמנה זו מממשת אופציה מהסכם מסגרת שנחתם בדצמבר 2025 במסגרת תוכנית ה-Common Armoured Vehicle System (CAVS). הרכש כולל תצורות שונות, ובראשן מרגמת ה-NEMO הצריחית, המספקת סיוע באש עקיפה בניידות גבוהה. היחידות הראשונות מתוצרת גרמניה צפויות להימסר בשנת 2027."
+     },
+     "figs": {
+      "seller": "Patria",
+      "buyer": "Germany",
+      "item": "Patria 6x6 CAVS",
+      "val": "EUR 500M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Patria · buyer: Germany · item: Patria 6x6 CAVS · val: EUR 500M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Patria · רוכש/מפעיל: Germany · מערכת/פרויקט: Patria 6x6 CAVS · היקף: EUR 500M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The acquisition significantly bolsters the German Army's tactical mobility and organic fire support capabilities, aligning with NATO's focus on rapid-response ground forces.",
+      "he": "הרכישה מחזקת משמעותית את הניידות הטקטית של צבא גרמניה ואת יכולות הסיוע באש האורגניות שלו, בהלימה למיקוד של נאט״ו בכוחות קרקע לתגובה מהירה."
+     },
+     "israel": {
+      "en": "Elbit Systems' Crossbow turreted mortar is a direct competitor to the NEMO system; this large-scale European order reinforces the competitive landscape for Israeli mortar technology in NATO markets.",
+      "he": "המרגמה הצריחית Crossbow של אלביט מערכות מהווה מתחרה ישירה למערכת ה-NEMO; הזמנה אירופית רחבת היקף זו מחזקת את התחרותיות של טכנולוגיית המרגמות הישראלית בשווקי נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/germany-orders-248-more-patria-6x6-vehicles-for-over-e500-million-with-first-german-built-units-due-in-2027/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Patria 6x6 CAVS",
+       "name_he": "Patria 6x6 CAVS",
+       "manufacturer": "Patria",
+       "country": "Finland",
+       "category_en": "Armored Personnel Carrier",
+       "category_he": "נגמ״ש",
+       "specs_en": "6x6 drive; modular protection; amphibious capability; integrated NEMO mortar option.",
+       "specs_he": "הנעה 6x6; מיגון מודולרי; יכולת אמפיבית; אופציה למרגמת NEMO משולבת."
+      },
+      {
+       "name_en": "NEMO 120mm Mortar",
+       "name_he": "מרגמה 120 מ״מ NEMO",
+       "manufacturer": "Patria",
+       "country": "Finland",
+       "category_en": "Turreted Mortar System",
+       "category_he": "מערכת מרגמה צריחית",
+       "specs_en": "Remote-controlled; 120mm smoothbore; Multiple Round Simultaneous Impact (MRSI) capability.",
+       "specs_he": "נשלטת מרחוק; קנה חלק 120 מ״מ; יכולת פגיעה בו-זמנית של מספר פגזים (MRSI)."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3931.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Patria via Defence Blog",
+     "photo_credit_he": "תמונה: Patria דרך Defence Blog",
+     "photo_caption_en": "A Patria 6x6 armored vehicle equipped with the NEMO turreted mortar system.",
+     "photo_caption_he": "רכב משוריין Patria 6x6 מצויד במערכת המרגמה הצריחית NEMO.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Industrial Expansion",
+     "typeHe": "התרחבות תעשייתית",
+     "h": {
+      "en": "Turkish Gunmaker CANIK to Quadruple 30mm Cannon Production in United Kingdom",
+      "he": "יצרנית הנשק הטורקית CANIK תגדיל פי ארבעה את ייצור תותחי ה-30 מ״מ בבריטניה"
+     },
+     "s": {
+      "en": "Turkish arms manufacturer CANIK Group plans to significantly expand its UK subsidiary, AEI Systems, to quadruple production of 30mm cannons and begin manufacturing remote weapon stations by mid-2028.",
+      "he": "קבוצת CANIK הטורקית מתכננת להרחיב משמעותית את חברת הבת הבריטית שלה, AEI Systems, כדי להגדיל פי ארבעה את ייצור תותחי ה-30 מ״מ ולהתחיל בייצור עמדות נשק בשלט רחוק עד אמצע 2028."
+     },
+     "what": {
+      "en": "The expansion program, set to begin in March 2027, focuses on AEI Systems, which CANIK describes as the UK's largest medium-caliber cannon manufacturer. The project will increase the output of 30mm cannons and introduce the production of remote turrets, allowing crews to operate the weaponry from within the safety of an armored vehicle.",
+      "he": "תוכנית ההתרחבות, שצפויה להתחיל במרץ 2027, מתמקדת ב-AEI Systems, ש-CANIK מתארת כיצרנית תותחי הקליבר הבינוני הגדולה בבריטניה. הפרויקט יגדיל את תפוקת תותחי ה-30 מ״מ ויכניס לייצור צריחים בשלט רחוק, המאפשרים לצוותים להפעיל את החימוש מתוך המיגון של הרכב המשוריין."
+     },
+     "figs": {
+      "seller": "CANIK Group / AEI Systems",
+      "buyer": "UK / Export Market",
+      "item": "30mm Cannon Production Expansion",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: CANIK Group / AEI Systems · buyer: UK / Export Market · item: 30mm Cannon Production Expansion · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: CANIK Group / AEI Systems · רוכש/מפעיל: בריטניה / שוק הייצוא · מערכת/פרויקט: הרחבת ייצור תותחי 30 מ״מ · היקף: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "This move strengthens Turkey's defense industrial footprint in Europe and positions CANIK as a major supplier of medium-caliber weapon systems for the UK and international markets.",
+      "he": "מהלך זה מחזק את הנוכחות של התעשייה הביטחונית הטורקית באירופה ומציב את CANIK כספקית מרכזית של מערכות נשק בקליבר בינוני עבור השוק הבריטי והבינלאומי."
+     },
+     "israel": {
+      "en": "Increased competition for Israeli RWS manufacturers like Elbit and Rafael, who are active in the UK market and provide similar 30mm turret solutions.",
+      "he": "תחרות גוברת עבור יצרניות עמדות הנשק הנשלטות מרוק (RWS) הישראליות כמו אלביט ורפאל, הפעילות בשוק הבריטי ומספקות פתרונות צריח דומים בקליבר 30 מ״מ."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/turkish-gunmaker-to-quadruple-30mm-cannon-production-in-uk/"
+      }
+     ],
+     "geo": {
+      "lat": 51.4,
+      "lng": 0.1,
+      "label_en": "Ascot, United Kingdom",
+      "label_he": "אסקוט, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "AEI 30mm Cannon",
+       "name_he": "תותח 30 מ״מ AEI",
+       "manufacturer": "AEI Systems (CANIK)",
+       "country": "United Kingdom / Turkey",
+       "category_en": "Medium Caliber Cannon",
+       "category_he": "תותח קליבר בינוני",
+       "specs_en": "30mm caliber; optimized for remote weapon stations and armored vehicles.",
+       "specs_he": "קוטר 30 מ״מ; מותאם לעמדות נשק בשלט רחוק ורכבים משוריינים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3932.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: CANIK via Defence Blog",
+     "photo_credit_he": "תמונה: CANIK דרך Defence Blog",
+     "photo_caption_en": "A 30mm cannon manufactured by AEI Systems.",
+     "photo_caption_he": "תותח 30 מ״מ מתוצרת חברת AEI Systems.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Briefly noted: German foreign intelligence service (BND) reportedly preparing to share military target data inside Russia with Ukraine.",
+      "he": "בקצרה: שירות הביון החוץ של גרמניה (BND) נערך לכאורה לשתף עם אוקראינה נתוני מודיעין על מטרות צבאיות בתוך שטח רוסיה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/german-spy-agency-support-ukraine/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/06/Screenshot-2026-06-25-at-9.57.14-PM-780x470.png",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.8347,
+      "lng": 7.2148,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1400__c3",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "ML",
+     "countryHe": "מאלי",
+     "h": {
+      "en": "Briefly noted: Human Rights Watch accuses Mali's military of executing and mutilating five Fulani civilians in central Mali.",
+      "he": "בקצרה: ארגון Human Rights Watch מאשים את צבא מאלי בהוצאה להורג ובהשחתת גופות של חמישה אזרחים בני בני הפולאני במרכז המדינה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/mali-military-fulani-civilians/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+     },
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/mali-military-killed-civilians-lib.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.27,
+      "lng": 34.7696,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1400__c4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "ML",
+       "country": "ML",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+      }
+     ]
+    },
+    {
+     "id": "C5",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SO",
+     "countryHe": "סומליה",
+     "h": {
+      "en": "Briefly noted: Rival forces loyal to a former regional president seize most of Baidoa, Somalia, following two days of heavy fighting.",
+      "he": "בקצרה: מיליציות יריבות הנאמנות לנשיא מחוז לשעבר השתלטו על מרבית העיר באידואה שבסומליה בעקבות יומיים של קרבות כבדים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/rival-forces-seize-somalia-baidoa/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2024/06/Somalia-soldiers.jpeg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.0616,
+      "lng": 34.9961,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1400__c5",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "SO",
+       "country": "SO",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "h": {
+      "en": "Briefly noted: Russian naval and aerial hardware displayed at Vietnam Defense Expo 2026 (VIDEX-2026) in Hanoi.",
+      "he": "בקצרה: אמצעי לחימה ימיים ואוויריים רוסיים מוצגים בתערוכת הביטחון של וייטנאם (VIDEX-2026) בהאנוי."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via X",
+       "u": "https://x.com/KomissarWhipla/status/2130262879668486350"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZAl3gNasAAs3pv.jpg?name=orig",
+     "photo_outlet": "KomissarWhipla via X",
+     "geo": {
+      "lat": 55.7218,
+      "lng": 37.675,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1400__d1",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוינים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 5 briefly noted.",
+     "Country focus: Germany (Patria order), UK (Thales/CANIK/ISS), Greece (C-27J), China (Y-20).",
+     "Deduplicated LOCUST X3 and Storm Shadow items already present in the 1300/1600 editions."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 5 בקצרה.",
+     "מיקוד מדינות: גרמניה (הזמנת Patria), בריטניה (Thales/CANIK/ISS), יוון (C-27J), סין (Y-20).",
+     "הוסרו פריטי LOCUST X3 ו-Storm Shadow שכבר הופיעו במהדורות 1300/1600."
+    ]
+   },
+   "watch": {
+    "en": [
+     "German BND intelligence sharing impact on Ukrainian long-range strike accuracy.",
+     "Operational deployment of Thales remote LMM launchers in frontline C-UAS roles.",
+     "Expansion of Turkish defense manufacturing footprint in the UK via CANIK/AEI.",
+     "Certification of Y-20 for all-weather strategic airlift following water-spray tests."
+    ],
+    "he": [
+     "השפעת שיתוף המודיעין של ה-BND הגרמני על דיוק התקיפות ארוכות הטווח של אוקראינה.",
+     "פריסה מבצעית של משגרי LMM מרוחקים של Thales בתפקידי נגד כטב״ם בקו החזית.",
+     "התרחבות טביעת הרגל של הייצור הביטחוני הטורקי בבריטניה באמצעות CANIK/AEI.",
+     "אישור ה-Y-20 לתובלה אסטרטגית בכל מזג אוויר בעקבות ניסויי התזת המים."
+    ]
+   },
+   "edition_key": "2026-12-08-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3930.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The new remote LMM launcher during test firing.",
+     "caption_he": "משגר ה-LMM החדש המופעל מרחוק במהלך ניסוי ירי.",
+     "credit_en": "Photo: Thales UK via Defence Blog",
+     "credit_he": "תמונה: Thales UK דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Thales Lightweight Multirole Missile (LMM) being fired from a remote-operated mount",
+     "context_reason": "The image directly depicts the test firing of the LMM system described in the article, showing the specific remote launcher mount.",
+     "dimensions": "1400x842",
+     "local_src": "img/2026-12-08-1400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/greece-upgrade-transport-aircraft-0-1024x626.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "A Hellenic Air Force C-27J Spartan tactical transport aircraft.",
+     "caption_he": "מטוס תובלה טקטי C-27J Spartan של חיל האוויר היווני.",
+     "credit_en": "Photo: Leonardo via The Defense Post",
+     "credit_he": "צילום: לאונרדו, באדיבות The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Official contract signing ceremony between Leonardo and Greek defense representatives",
+     "context_reason": "The image depicts the actual event described in the article, showing the signing of the defense contract between the relevant parties.",
+     "dimensions": "1024x626",
+     "local_src": "img/2026-12-08-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3929.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The HAL10 'Desert Storm' multi-drone launcher in its new sand finish.",
+     "caption_he": "משגר הרב-כטב״ם HAL10 'סופת מדבר' בגימור החול החדש.",
+     "credit_en": "Photo: ISS Aerospace via Defence Blog",
+     "credit_he": "תמונה: ISS Aerospace דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "ISS Aerospace HAL10 multi-drone launcher in desert finish",
+     "context_reason": "The image clearly shows the specific military hardware described in the headline and summary, including the 'ISSHAL10' branding and the desert-optimized paint scheme.",
+     "dimensions": "1400x832",
+     "local_src": "img/2026-12-08-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/media/HZAryIuaoAAjjum.jpg?name=orig",
+     "outlet": "RupprechtDeino via X",
+     "caption_en": "A Y-20 strategic airlifter during water-spray taxiing tests.",
+     "caption_he": "מטוס תובלה אסטרטגי Y-20 במהלך ניסויי הסעה בהתזת מים.",
+     "credit_en": "Photo: CCTV Military via RupprechtDeino",
+     "credit_he": "תמונה: CCTV Military דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "china's cctv military channel has released footage for the first time of the y-20 undergoing taxiing tests on a water-sprayed runway, takeoff and landing tests on field runways, and high-altitude natural icing tests, dispelling the rumor th",
+     "context_reason": "Article photo matched keywords: and, taxiing, water-sprayed, cctv",
+     "dimensions": "1600x687",
+     "local_src": "img/2026-12-08-1400/B3.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3931.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A Patria 6x6 armored vehicle equipped with the NEMO turreted mortar system.",
+     "caption_he": "רכב משוריין Patria 6x6 מצויד במערכת המרגמה הצריחית NEMO.",
+     "credit_en": "Photo: Patria via Defence Blog",
+     "credit_he": "תמונה: Patria דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1400x934",
+     "local_src": "img/2026-12-08-1400/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3932.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A 30mm cannon manufactured by AEI Systems.",
+     "caption_he": "תותח 30 מ״מ מתוצרת חברת AEI Systems.",
+     "credit_en": "Photo: CANIK via Defence Blog",
+     "credit_he": "תמונה: CANIK דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Armored vehicle equipped with a remote weapon station firing a cannon",
+     "context_reason": "The image depicts a military vehicle equipped with a remote weapon station and cannon, which directly illustrates the technology and production focus of the AEI Systems subsidiary mentioned in the art",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-08-1400/C2.jpg"
+    },
+    "C3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/06/Screenshot-2026-06-25-at-9.57.14-PM-780x470.png",
+     "outlet": "The Defense Post",
+     "caption_en": "NATO personnel receive a briefing on FPV drone training at Joint Multinational Training Group-Ukraine in Germany in 2025. Photo: 1st Lt. Tam Le/DVIDS",
+     "caption_he": "בקצרה: שירות הביון החוץ של גרמניה (BND) נערך לכאורה לשתף עם אוקראינה נתוני מודיעין על מטרות צבאיות בתוך שטח רוסיה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 75,
+     "context_visual": "US Army personnel conducting FPV drone training",
+     "context_reason": "While the story focuses on German intelligence sharing, the image depicts NATO-aligned military training relevant to the broader context of the Ukraine conflict and defense technology.",
+     "dimensions": "780x470",
+     "local_src": "img/2026-12-08-1400/C3.jpg"
+    },
+    "C4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/mali-military-killed-civilians-lib.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Human Rights Watch accuses Mali's military of executing and mutilating five Fulani civilians in central Mali.",
+     "caption_he": "בקצרה: ארגון Human Rights Watch מאשים את צבא מאלי בהוצאה להורג ובהשחתת גופות של חמישה אזרחים בני בני הפולאני במרכז המדינה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: mali, civilians",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-08-1400/C4.jpg"
+    },
+    "C5": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2024/06/Somalia-soldiers.jpeg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Rival forces loyal to a former regional president seize most of Baidoa, Somalia, following two days of heavy fighting.",
+     "caption_he": "בקצרה: מיליציות יריבות הנאמנות לנשיא מחוז לשעבר השתלטו על מרבית העיר באידואה שבסומליה בעקבות יומיים של קרבות כבדים.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Somali National Army soldiers in uniform",
+     "context_reason": "The image depicts soldiers wearing Somali flag patches, which is directly relevant to a story about military conflict in Somalia.",
+     "dimensions": "1240x827",
+     "local_src": "img/2026-12-08-1400/C5.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZAl3gNasAAs3pv.jpg?name=orig",
+     "outlet": "KomissarWhipla via X",
+     "caption_en": "\"Here come the Bears\"\n\nRussian hardware chilling inside the exhibition space of Vietnam Defense Expo 2026 (VIDEX-2026). Similar to its American counterpart, the Russian lot is scaled back a bit compared to last year but it still holds some ",
+     "caption_he": "בקצרה: אמצעי לחימה ימיים ואוויריים רוסיים מוצגים בתערוכת הביטחון של וייטנאם (VIDEX-2026) בהאנוי.",
+     "credit_en": "Photo via KomissarWhipla via X",
+     "credit_he": "תמונה דרך KomissarWhipla via X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian Pantsir-S1 air defense system displayed at a defense exhibition",
+     "context_reason": "The image clearly shows Russian military hardware (Pantsir-S1) at an outdoor exhibition, directly supporting the story about Russian hardware at the Vietnam Defense Expo.",
+     "dimensions": "1536x768",
+     "local_src": "img/2026-12-08-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-08-1300": {
    "date": "2026-12-08",
    "slot": "1300",
@@ -6859,6 +7807,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Haaretz",
        "u": "https://www.haaretz.co.il/news/security/2026-12-08/ty-article-magazine/.premium/000001a2-0238-d9ff-a7b6-93be6fee0000"
+      },
+      {
+       "t": "Haaretz",
+       "u": "https://www.haaretz.com/israel-news/security-aviation/2026-12-08/ty-article-magazine/how-gaza-became-the-worlds-largest-tent-city/000001a2-4fe2-d1ea-abaa-cfffc4520000"
       }
      ],
      "what": {
@@ -6883,6 +7835,16 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://img.haarets.co.il/bs/000001a2-4f96-d276-abae-dfd7dac60001/b9/54/144f6ac74db584ee4c044fd11dcd/392323-2-copy.jpg",
      "photo_outlet": "Haaretz",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-1400"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "A detailed report maps the crowding and sanitation crisis facing displaced residents in Gaza after three years of conflict."
+     ],
      "geo": {
       "lat": 31.8892,
       "lng": 34.6416,
