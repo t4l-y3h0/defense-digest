@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0200",
+ "updated_at": "2026-12-08-0300",
  "dates": [
+  "2026-12-08-0300",
   "2026-12-08-0200",
   "2026-12-08-0100",
   "2026-12-08-0000",
@@ -4922,6 +4923,156 @@
   }
  ],
  "digests": {
+  "2026-12-08-0300": {
+   "date": "2026-12-08",
+   "slot": "0300",
+   "wstart": "2026-12-08T00:03:00Z",
+   "wend": "2026-12-08T01:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "China unveils 55-meter trimaran USV 'Flying Blade' capable of acting as a mothership for missiles and drones.",
+      "SIPRI reports global arms industry revenues reached a record USD 766 billion in 2025.",
+      "U.S. President-elect Trump links potential government shutdown to withdrawal of troops from NATO and Ukraine."
+     ],
+     "he": [
+      "סין חשפה כלי שיט בלתי מאויש (כשב״ם) בתצורת טרימרן באורך 55 מטרים, המסוגל לשמש כספינת אם לטילים ולכטב״מים.",
+      "מכון SIPRI מדווח כי הכנסות תעשיות הביטחון העולמיות הגיעו לשיא של 766 מיליארד דולר בשנת 2025.",
+      "הנשיא הנבחר טראמפ קושר בין השבתת ממשל אפשרית לבין נסיגת כוחות מארה״ב מנאט״ו ומאוקראינה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Uncrewed Surface Vessel",
+     "typeHe": "כלי שיט בלתי מאויש",
+     "h": {
+      "en": "China Unveils 55-Meter 'Flying Blade' Trimaran USV Mothership",
+      "he": "סין חושפת כלי שיט בלתי מאויש (כשב״ם) בתצורת טרימרן באורך 55 מטרים בשם 'הלהב המעופף'"
+     },
+     "s": {
+      "en": "China has debuted a 55-meter carbon-fiber trimaran USV capable of a 2,500-mile range. The vessel features four 20-foot container bays for missiles and serves as a launch platform for aerial and maritime drones.",
+      "he": "סין הציגה כלי שיט בלתי מאויש עשוי סיבי פחמן באורך 55 מטרים בעל טווח של 2,500 מייל. הכלי כולל ארבעה תאי מכולות לשיגור טילים ומשמש כפלטפורמת אם לכטב״מים ולכלי שיט בלתי מאוישים נוספים."
+     },
+     "what": {
+      "en": "The 'Flying Blade' USV utilizes a trimaran hull design for stability and speed. It is equipped with modular container bays capable of housing cruise or ballistic missiles, as well as acting as a command-and-control hub for swarms of uncrewed systems.",
+      "he": "הכלי 'הלהב המעופף' משתמש בתצורת טרימרן ליציבות ולמהירות. הוא מצויד בתאי מכולות מודולריים המסוגלים לשאת טילי שיוט או טילים בליסטיים, ומשמש כמרכז שליטה ובקרה לנחילי מערכות בלתי מאוישות."
+     },
+     "figs": {
+      "seller": "China",
+      "buyer": "PLA Navy",
+      "item": "Flying Blade USV",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: China · buyer: PLA Navy · item: Flying Blade USV · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: China · רוכש/מפעיל: PLA Navy · מערכת/פרויקט: Flying Blade USV · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "This platform significantly enhances the PLA's ability to project power in the Indo-Pacific through distributed, autonomous maritime strike capabilities.",
+      "he": "פלטפורמה זו משפרת משמעותית את יכולת צבא סין להקרין כוח באזור האינדו-פסיפי באמצעות יכולות תקיפה ימיות אוטונומיות ומבוזרות."
+     },
+     "israel": {
+      "en": "The development highlights the global trend toward modular, containerized naval strike systems, a field where Israeli firms like IAI and Rafael are also active.",
+      "he": "הפיתוח מדגיש את המגמה העולמית לעבר מערכות תקיפה ימיות מודולריות מבוססות מכולות, תחום שבו חברות ישראליות כמו תע״א ורפאל פעילות גם הן."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2130090839888298056"
+      }
+     ],
+     "geo": {
+      "lat": 30.0,
+      "lng": 120.0,
+      "label_en": "Zhuhai, China",
+      "label_he": "ג'והאי, סין"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-0300__d1",
+       "name_en": "Flying Blade USV",
+       "name_he": "Flying Blade USV (כלי שיט בלתי מאויש)",
+       "manufacturer": "China",
+       "country": "CN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: China · buyer: PLA Navy · item: Flying Blade USV · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+       "specs_he": "יצרן/ספק: China · רוכש/מפעיל: PLA Navy · מערכת/פרויקט: Flying Blade USV · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY-aS_YWEAEksLX.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: presamiga via X",
+     "photo_credit_he": "תמונה: presamiga דרך X",
+     "photo_caption_en": "Flying Blade trimaran USV at display.",
+     "photo_caption_he": "כלי השיט הבלתי מאויש 'הלהב המעופף' בתצוגה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor U.S. government shutdown impact on NATO troop deployments.",
+     "Track further developments in Chinese USV mothership capabilities.",
+     "Observe Russian missile usage rates in Ukraine.",
+     "Watch for SIPRI-related defense spending policy shifts."
+    ],
+    "he": [
+     "מעקב אחר השפעת השבתת הממשל בארה״ב על פריסת כוחות נאט״ו.",
+     "מעקב אחר התפתחויות נוספות ביכולות ספינות האם הבלתי מאוישות של סין.",
+     "מעקב אחר קצב השימוש בטילים רוסיים באוקראינה.",
+     "מעקב אחר שינויים במדיניות הוצאות הביטחון בעקבות דו״ח SIPRI."
+    ]
+   },
+   "edition_key": "2026-12-08-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HY-aS_YWEAEksLX.jpg",
+     "outlet": "presamiga",
+     "caption_en": "Flying Blade trimaran USV at display.",
+     "caption_he": "כלי השיט הבלתי מאויש 'הלהב המעופף' בתצוגה.",
+     "credit_en": "Photo: presamiga via X",
+     "credit_he": "תמונה: presamiga דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery of the 'Flying Blade' trimaran USV",
+     "context_reason": "The image shows an overhead satellite view of the specific trimaran vessel described in the article, which is a known Chinese USV design.",
+     "dimensions": "768x432",
+     "local_src": "img/2026-12-08-0300/D1.jpg"
+    }
+   }
+  },
   "2026-12-08-0200": {
    "date": "2026-12-08",
    "slot": "0200",
@@ -18935,7 +19086,8 @@
      },
      "figs": {
       "en": "Kalibr Stockpile: ~450 missiles • Kalibr Production: Up to ~30/month • Oreshnik Inventory: <10 (no serial production; 3 documented launches) • Weekly Russian Salvo (Zelenskyy): 82 missiles, 1,750 drones, >1,600 KABs • Report Date: 2026-12-06.",
-      "he": "‏מלאי Kalibr: ~450 טילים • קצב ייצור Kalibr: עד ~30/חודש • מלאי Oreshnik: <10 טילים (ללא ייצור סדרתי) • מטח שבועי ברוסיה: 82 טילים, 1,750 כטב״מים ו->1,600 פצצות גולשות • תאריך: ‪06.12.2026‬."
+      "he": "‏מלאי Kalibr: ~450 טילים • קצב ייצור Kalibr: עד ~30/חודש • מלאי Oreshnik: <10 טילים (ללא ייצור סדרתי) • מטח שבועי ברוסיה: 82 טילים, 1,750 כטב״מים ו->1,600 פצצות גולשות • תאריך: ‪06.12.2026‬.",
+      "item": "Kalibr/Oreshnik Inventory"
      },
      "why": {
       "en": "Provides updated quantitative intelligence on Russian cruise-missile reserve rebuilding versus limited high-end IRBM inventory.",
@@ -18946,6 +19098,10 @@
       "he": "אין השלכה ישירה."
      },
      "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/07/russia-kalibr-missiles-oreshniks/"
+      },
       {
        "t": "RBC-Ukraine",
        "u": "https://newsukraine.rbc.ua/news/russia-stockpiles-450-kalibr-missiles-intel-1796559393.html"
@@ -18980,6 +19136,29 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Kalibr Stockpile: ~450 missiles • Kalibr Production: Up to ~30/month • Oreshnik Inventory: <10 (no serial production; 3 documented launches) • Weekly Russian Salvo (Zelenskyy): 82 missiles, 1,750 drones, >1,600 KABs • Report Date: 2026-12-06.",
        "specs_he": "‏מלאי Kalibr: ~450 טילים • קצב ייצור Kalibr: עד ~30/חודש • מלאי Oreshnik: <10 טילים (ללא ייצור סדרתי) • מטח שבועי ברוסיה: 82 טילים, 1,750 כטב״מים ו->1,600 פצצות גולשות • תאריך: ‪06.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0300"
+     ],
+     "_all_countries": [
+      "ru",
+      "ua"
+     ],
+     "_merged_facts": [
+      "In a Dec 6 disclosure, Ukraine's Military Intelligence (HUR) reported Russia retains roughly 450 Kalibr sea-launched cruise missiles (producing up to 30/month) and under 10 non-serial Oreshnik IRBMs used largely for strategic intimidation.",
+      "Ukraine's HUR reports Russia retains approximately 450 Kalibr cruise missiles and fewer than 10 Oreshnik IRBMs. This update provides specific inventory figures following recent long-range strike activity.",
+      "The HUR assessment confirms that despite ongoing production of roughly 30 Kalibr missiles per month, the Russian stockpile remains constrained. The Oreshnik IRBMs are noted as non-serial, experimental variants."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Ukraine Intelligence Estimates Russian Arsenal at 450 Kalibr Missiles",
+        "he": "עדכון: מודיעין אוקראינה מעריך את ארסנל הטילים הרוסי ב-450 טילי קליבר"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-08-0300"
       }
      ]
     },
