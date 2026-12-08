@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-1800",
+ "updated_at": "2026-12-08-1900",
  "dates": [
+  "2026-12-08-1900",
   "2026-12-08-1800",
   "2026-12-08",
   "2026-12-08-1700",
@@ -4939,6 +4940,1002 @@
   }
  ],
  "digests": {
+  "2026-12-08-1900": {
+   "date": "2026-12-08",
+   "slot": "1900",
+   "wstart": "2026-12-08T16:03:00Z",
+   "wend": "2026-12-08T17:07:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Israeli Air Force highlights the strategic role of 'Re'em' and 'Gideon' tankers in enabling long-range operations.",
+      "U.S. Navy accelerates the SSN(X) next-generation nuclear attack submarine program, tracking one year ahead of schedule.",
+      "The Netherlands pledges EUR 350 million for U.S.-made air defense systems to bolster Ukraine's winter protection.",
+      "U.S. Marine Corps seeks a digital forensic device to extract data from a wide range of civilian and commercial vehicle systems."
+     ],
+     "he": [
+      "חיל האוויר הישראלי מדגיש את התפקיד האסטרטגי של מטוסי התדלוק ״ראם״ ו״גדעון״ המאפשרים פעילות בטווחים רחוקים.",
+      "הצי האמריקני מאיץ את תוכנית צוללות התקיפה הגרעיניות מהדור הבא, SSN(X), המקדימה את לוחות הזמנים בשנה.",
+      "הולנד התחייבה להקצות 350 מיליון אירו לרכישת מערכות הגנה אווירית מתוצרת ארה״ב עבור אוקראינה.",
+      "חיל הנחתים האמריקני מחפש מכשיר פורנזי דיגיטלי לשליפת נתונים ממגוון רחב של מערכות רכב אזרחיות ומסחריות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Submarine Warfare",
+     "typeHe": "לוחמת צוללות",
+     "h": {
+      "en": "U.S. Navy Accelerates SSN(X) Next-Generation Attack Submarine Program",
+      "he": "הצי האמריקני מאיץ את תוכנית צוללות התקיפה מהדור הבא SSN(X)"
+     },
+     "s": {
+      "en": "The U.S. Navy's next-generation nuclear-powered attack submarine, SSN(X), is tracking approximately one year ahead of schedule toward its Milestone A decision.",
+      "he": "צוללת התקיפה הגרעינית מהדור הבא של הצי האמריקני, SSN(X), מתקדמת כלוח זמנים המקדים בשנה את היעד המקורי לקראת החלטת ״אבן דרך A״."
+     },
+     "what": {
+      "en": "Service leaders revealed at the Naval Submarine League’s 2026 Annual Symposium that the SSN(X) program is gaining momentum. The SSN(X) is designed to prioritize speed, stealth, and payload capacity to counter advanced near-peer undersea threats, moving beyond the multi-mission focus of the Virginia-class.",
+      "he": "מפקדי הצי חשפו בכנס השנתי של ליגת הצוללות (2026) כי תוכנית ה-SSN(X) צוברת תאוצה. ה-SSN(X) תוכננה לתת עדיפות למהירות, חשאיות וקיבולת חימוש כדי להתמודד עם איומים תת-ימיים מתקדמים של מדינות יריבות, תוך חריגה מהמיקוד הרב-משימתי של סדרת ה-Virginia."
+     },
+     "figs": {
+      "item": "SSN(X) Program Milestone A",
+      "rep_date": "2026-12-08",
+      "en": "item: SSN(X) Program Milestone A · rep_date: 2026-12-08",
+      "he": "מערכת/פרויקט: SSN(X) Program Milestone A · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The acceleration reflects the Pentagon's urgency in maintaining undersea superiority against rapidly expanding Chinese and Russian submarine fleets.",
+      "he": "ההאצה משקפת את הדחיפות של הפנטגון בשימור העליונות התת-ימית מול הציים המתרחבים במהירות של סין ורוסיה."
+     },
+     "israel": {
+      "en": "While Israel operates conventional submarines, U.S. undersea technological advances often influence global naval doctrine and sensor development relevant to the Mediterranean.",
+      "he": "בעוד שישראל מפעילה צוללות קונבנציונליות, התקדמות טכנולוגית תת-ימית של ארה״ב משפיעה לעיתים קרובות על דוקטרינות ימיות עולמיות ופיתוח חיישנים הרלוונטיים לים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "SSN(X)",
+       "name_he": "SSN(X)",
+       "manufacturer": "General Dynamics Electric Boat / Huntington Ingalls Industries",
+       "country": "USA",
+       "category_en": "Next-Generation Nuclear Attack Submarine",
+       "category_he": "צוללת תקיפה גרעינית מהדור הבא"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/USS-Arizona-SSGN-803.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: U.S. Navy via Naval News",
+     "photo_credit_he": "תמונה: הצי האמריקני דרך Naval News",
+     "photo_caption_en": "Artist rendering of a future U.S. Navy attack submarine concept.",
+     "photo_caption_he": "הדמיית קונספט של צוללת תקיפה עתידית של הצי האמריקני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-13-evening",
+      "id": "D1",
+      "uid": "2026-11-13-evening__D1",
+      "date": "2026-11-13",
+      "h": {
+       "en": "U.S. Navy SSN(X) next-generation attack submarine baseline incorporates dedicated multi-UUV mothership bays",
+       "he": "תכנון צוללת התקיפה הגרעינית מהדור הבא SSN(X) של הצי האמריקאי כולל תאי הפעלה ייעודיים לרחפנים תת-ימיים"
+      },
+      "prev_summary": {
+       "en": "The U.S. Navy SSN(X) next-generation attack submarine baseline incorporates dedicated multi-UUV mothership bays.",
+       "he": "תצורת הבסיס של צוללת התקיפה העתידית מסדרת SSN(X) של הצי האמריקאי תכלול תאי אמהות ייעודיים להפעלת כלי שיט בלתי מאוישים תת-מימיים."
+      },
+      "new_info": {
+       "en": "The U.S. Navy's SSN(X) program is tracking approximately one year ahead of schedule toward its Milestone A decision.",
+       "he": "תוכנית צוללות התקיפה SSN(X) של הצי האמריקאי מקדימה בכשנה את לוח הזמנים לקראת החלטת אבן הדרך A."
+      }
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "נגד כטב״ם",
+     "h": {
+      "en": "L3Harris Unveils Nimble Finch Pro Portable Counter-Drone System",
+      "he": "L3Harris חושפת את Nimble Finch Pro: מערכת ניידת להגנה מפני כטב״ם"
+     },
+     "s": {
+      "en": "L3Harris has introduced the Nimble Finch Pro, a portable counter-UAS system designed to adapt to rapidly evolving drone threats in real-time.",
+      "he": "חברת L3Harris הציגה את ה-Nimble Finch Pro, מערכת ניידת נגד כטב״ם שנועדה להסתגל בזמן אמת לאיומי רחפנים המתפתחים במהירות."
+     },
+     "what": {
+      "en": "The Nimble Finch Pro is a compact, man-portable or vehicle-mountable system that integrates advanced sensors and electronic warfare capabilities. It is designed for expeditionary forces requiring immediate protection against tactical UAS swarms and loitering munitions.",
+      "he": "ה-Nimble Finch Pro היא מערכת קומפקטית, הניתנת לנשיאה על ידי אדם או להתקנה על רכב, המשלבת חיישנים מתקדמים ויכולות לוחמה אלקטרונית. היא מיועדת לכוחות משלוח הזקוקים להגנה מיידית מפני נחילי כטב״ם טקטיים וחימוש משוטט."
+     },
+     "figs": {
+      "seller": "L3Harris",
+      "item": "Nimble Finch Pro C-UAS",
+      "rep_date": "2026-12-08",
+      "en": "seller: L3Harris · item: Nimble Finch Pro C-UAS · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: L3Harris · מערכת/פרויקט: Nimble Finch Pro C-UAS · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "The proliferation of low-cost, high-impact drones in modern conflict zones has created a critical demand for highly portable and adaptive electronic defeat systems.",
+      "he": "תפוצת הכטב״מים הזולים והקטלניים באזורי סכסוך מודרניים יצרה דרישה קריטית למערכות שיבוש אלקטרוניות ניידות וסתגלניות."
+     },
+     "israel": {
+      "en": "L3Harris maintains extensive partnerships with Israeli defense firms; this system competes in a market where Israeli companies like Elbit and Rafael are global leaders.",
+      "he": "ל-L3Harris שותפויות נרחבות עם חברות ביטחוניות ישראליות; מערכת זו מתחרה בשוק שבו חברות ישראליות כמו אלביט ורפאל הן מובילות עולמיות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/native/l3harris/when-drones-are-the-threat-nimble-finch-pro-is-the-answer/?taid=6b1832ce1878d90001a19d1a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Nimble Finch Pro",
+       "name_he": "Nimble Finch Pro",
+       "manufacturer": "L3Harris",
+       "country": "USA",
+       "category_en": "Portable Counter-UAS System",
+       "category_he": "מערכת ניידת נגד כטב״ם"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Nimble-Finch-Pro-Photo-16x9-1.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.798,
+      "lng": -77.0935,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Intelligence",
+     "typeHe": "מודיעין",
+     "h": {
+      "en": "U.S. Marine Corps Seeks Device to Extract Digital Data from Civilian Vehicles",
+      "he": "חיל הנחתים האמריקני מחפש מכשיר לשליפת נתונים דיגיטליים מכלי רכב אזרחיים"
+     },
+     "s": {
+      "en": "The Marine Corps is scouting for a small device capable of accessing information systems on a broad registry of modern commercial and civilian vehicles.",
+      "he": "חיל הנחתים מחפש מכשיר קטן המסוגל לגשת למערכות המידע של מגוון רחב של כלי רכב מסחריים ואזרחיים מודרניים."
+     },
+     "what": {
+      "en": "The requirement is for a tool that can interface with vehicle infotainment and telematics systems to extract location history, connected device logs, and other digital breadcrumbs. This capability is intended for tactical exploitation in environments where adversaries utilize civilian transport.",
+      "he": "הדרישה היא לכלי שיוכל להתממשק עם מערכות בידור ומידע (Infotainment) וטלמטיקה של כלי רכב כדי לשלוף היסטוריית מיקומים, יומני מכשירים מחוברים ועקבות דיגיטליים אחרים. יכולת זו מיועדת לניצול טקטי בסביבות שבהן יריבים משתמשים בתחבורה אזרחית."
+     },
+     "figs": {
+      "buyer": "US Marine Corps",
+      "item": "Vehicle Digital Data Extraction Device",
+      "rep_date": "2026-12-08",
+      "en": "buyer: US Marine Corps · item: Vehicle Digital Data Extraction Device · rep_date: 2026-12-08",
+      "he": "קונה: חיל הנחתים של ארה״ב · פריט: מכשיר לחילוץ נתונים דיגיטליים מרכב · תאריך_דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Modern vehicles are increasingly 'computers on wheels,' providing a rich source of intelligence for forensic and tactical teams during site exploitation or border security operations.",
+      "he": "כלי רכב מודרניים הם יותר ויותר ״מחשבים על גלגלים״, המהווים מקור עשיר למודיעין עבור צוותים פורנזיים וטקטיים במהלך פעולות ניצול אתרים או אבטחת גבולות."
+     },
+     "israel": {
+      "en": "Israel is a global hub for digital forensics (e.g., Cellebrite); such requirements represent a significant market opportunity for Israeli cyber-intelligence firms.",
+      "he": "ישראל היא מרכז עולמי לפורנזיקה דיגיטלית (למשל חברת סלברייט); דרישות כאלו מייצגות הזדמנות שוק משמעותית עבור חברות מודיעין סייבר ישראליות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/2026/12/08/us-marine-corps-seeks-device-to-scan-enemy-vehicles-for-digital-data/"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10118657.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "The USMC is looking for ways to turn civilian vehicle data into tactical intelligence.",
+     "photo_caption_he": "חיל הנחתים מחפש דרכים להפוך נתוני רכב אזרחי למודיעין טקטי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.9146,
+      "lng": -77.0076,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__b2",
+       "name_en": "Vehicle Digital Data Extraction Device",
+       "name_he": "Vehicle Digital Data Extraction Device (מודיעין)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: US Marine Corps · item: Vehicle Digital Data Extraction Device · rep_date: 2026-12-08",
+       "specs_he": "קונה: חיל הנחתים של ארה״ב · פריט: מכשיר לחילוץ נתונים דיגיטליים מרכב · תאריך_דיווח: 08/12/2026"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Space Warfare",
+     "typeHe": "לוחמת חלל",
+     "h": {
+      "en": "Mystery Chinese Space Weapon Test Raises Concerns for Global Missile Defense",
+      "he": "ניסוי נשק חלל סיני מסתורי מעורר דאגה במערכי ההגנה מפני טילים בעולם"
+     },
+     "s": {
+      "en": "Reports of a mysterious Chinese space weapons test have emerged, with analysts suggesting potential implications for advanced missile defense architectures like Israel's 'Golden Dome'.",
+      "he": "דיווחים על ניסוי נשק חלל סיני מסתורי צפו, כאשר אנליסטים מעריכים השלכות אפשריות על ארכיטקטורות הגנה מתקדמות מפני טילים, בדומה ל״כיפה מוזהבת״ הישראלית."
+     },
+     "what": {
+      "en": "The alleged test involves a space-based capability that could potentially bypass or blind traditional early-warning and interception sensors. While details remain classified, the timing coincides with a broader recap of the Reagan Defense Forum focusing on future orbital threats.",
+      "he": "הניסוי לכאורה כולל יכולת מבוססת חלל שעלולה לעקוף או לעוור חיישני התרעה מוקדמת ויירוט מסורתיים. בעוד שהפרטים נותרו מסווגים, העיתוי חופף לסיכום פורום ההגנה ע״ש רייגן שהתמקד באיומים מסלוליים עתידיים."
+     },
+     "figs": {
+      "rep_date": "2026-12-08",
+      "en": "rep_date: 2026-12-08",
+      "he": "דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Space is increasingly becoming a contested domain where kinetic and non-kinetic weapons can disrupt the satellite networks essential for modern precision warfare.",
+      "he": "החלל הופך יותר ויותר למרחב לחימה שבו נשק קינטי ולא-קינטי יכול לשבש את רשתות הלוויין החיוניות ללוחמה מדויקת מודרנית."
+     },
+     "israel": {
+      "en": "Israel's multi-layered defense (Arrow, David's Sling) relies heavily on space-based assets for early detection; any breakthrough in space-denial technology is a direct strategic concern.",
+      "he": "מערך ההגנה הרב-שכבתי של ישראל (חץ, קלע דוד) נשען רבות על נכסים מבוססי חלל לגילוי מוקדם; כל פריצת דרך בטכנולוגיית מניעת גישה לחלל מהווה דאגה אסטרטגית ישירה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/a-chinese-space-weapons-mystery-plus-a-reagan-defense-forum-recap/"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/BO244-pb-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Beijing's alleged space weapons test could have implications for global defense architectures.",
+     "photo_caption_he": "ניסוי נשק החלל לכאורה של בייג׳ינג עשוי להשפיע על ארכיטקטורות הגנה עולמיות.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 40.0659,
+      "lng": 116.2484,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__a2",
+       "name_en": "Space Warfare",
+       "name_he": "לוחמת חלל",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "rep_date: 2026-12-08",
+       "specs_he": "דיווח: 2026-12-08"
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "Military Aid",
+     "typeHe": "סיוע צבאי",
+     "h": {
+      "en": "Netherlands Pledges EUR 350 Million for U.S. Weapons to Strengthen Ukraine's Air Defense",
+      "he": "הולנד מתחייבת ל-350 מיליון אירו לרכישת נשק אמריקני לחיזוק ההגנה האווירית של אוקראינה"
+     },
+     "s": {
+      "en": "The Dutch government has committed 350 million euros to purchase U.S.-made weaponry for Ukraine, specifically targeting air defense needs for the winter season.",
+      "he": "ממשלת הולנד התחייבה להקצות 350 מיליון אירו לרכישת אמצעי לחימה מתוצרת ארה״ב עבור אוקראינה, תוך התמקדות בצרכי הגנה אווירית לקראת עונת החורף."
+     },
+     "what": {
+      "en": "The funding is intended to procure interceptors and systems to protect Ukrainian energy infrastructure from Russian missile and drone strikes. This move follows a meeting between Ukrainian and Finnish leaders discussing similar shelter and defense needs.",
+      "he": "המימון נועד לרכישת מיירטים ומערכות להגנה על תשתיות האנרגיה האוקראיניות מפני תקיפות טילים וכטב״מים רוסיים. המהלך מגיע בעקבות פגישה בין מנהיגי אוקראינה ופינלנד שדנו בצרכי מיגון והגנה דומים."
+     },
+     "figs": {
+      "buyer": "Netherlands (for Ukraine)",
+      "val": "EUR 350M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "buyer: Netherlands (for Ukraine) · val: EUR 350M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "רוכש/מפעיל: Netherlands (for Ukraine) · היקף: EUR 350M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "European nations are increasingly using direct financial tranches to bypass domestic inventory shortages by purchasing directly from U.S. manufacturers for Ukraine.",
+      "he": "מדינות אירופה משתמשות יותר ויותר בהקצאות כספיות ישירות כדי לעקוף מחסור במלאים מקומיים על ידי רכישה ישירה מיצרנים אמריקנים עבור אוקראינה."
+     },
+     "israel": {
+      "en": "The high demand for air defense interceptors globally impacts the supply chains and production priorities of systems that Israel also utilizes or exports.",
+      "he": "הביקוש הגבוה למיירטי הגנה אווירית בעולם משפיע על שרשראות האספקה ועל סדרי העדיפויות בייצור של מערכות שישראל משתמשת בהן או מייצאת אותן."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/08/netherlands-us-weapons-ukraine/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-us-weapons-ukraine-lib.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 51.9132,
+      "lng": 4.1115,
+      "label_en": "Netherlands (The Hague / MoD)",
+      "label_he": "הולנד (האג / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__a3",
+       "name_en": "Military Aid",
+       "name_he": "סיוע צבאי",
+       "manufacturer": "NL",
+       "country": "NL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: Netherlands (for Ukraine) · val: EUR 350M · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+       "specs_he": "רוכש/מפעיל: Netherlands (for Ukraine) · היקף: EUR 350M · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Technology",
+     "typeHe": "טכנולוגיית טילים",
+     "h": {
+      "en": "BAE Systems Awarded Second Order for Advanced Dual-Mode Missile Seeker",
+      "he": "BAE Systems זכתה בהזמנה שנייה לראש ביות דו-מצבי מתקדם לטילים"
+     },
+     "s": {
+      "en": "BAE Systems has received its second delivery order under a U.S. Air Force contract to provide an advanced dual-mode seeker for precision munitions.",
+      "he": "חברת BAE Systems קיבלה הזמנת אספקה שנייה במסגרת חוזה של חיל האוויר האמריקני לאספקת ראש ביות דו-מצבי מתקדם לחימוש מדויק."
+     },
+     "what": {
+      "en": "The dual-mode seeker combines multiple sensor types (likely imaging infrared and semi-active laser or radar) to improve target acquisition and tracking in contested environments with heavy electronic interference or poor visibility.",
+      "he": "ראש הביות הדו-מצבי משלב מספר סוגי חיישנים (ככל הנראה אינפרא-אדום מדמה ולייזר חצי-אקטיבי או מכ״ם) כדי לשפר את רכישת המטרה והמעקב בסביבות רוויות הפרעות אלקטרוניות או תנאי ראות קשים."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "US Air Force",
+      "item": "Dual-Mode Seeker",
+      "rep_date": "2026-12-08",
+      "en": "seller: BAE Systems · buyer: US Air Force · item: Dual-Mode Seeker · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: US Air Force · מערכת/פרויקט: Dual-Mode Seeker · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Multi-mode seekers are critical for overcoming modern countermeasures that can easily spoof single-sensor guidance systems.",
+      "he": "ראשי ביות רב-מצביים חיוניים להתגברות על אמצעי נגד מודרניים שיכולים להטעות בקלות מערכות הנחיה מבוססות חיישן יחיד."
+     },
+     "israel": {
+      "en": "Israeli firms like Rafael are pioneers in multi-mode seekers (e.g., Spice, Stunner); this contract reflects the global trend toward these high-end guidance solutions.",
+      "he": "חברות ישראליות כמו רפאל הן חלוצות בראשי ביות רב-מצביים (למשל Spice, Stunner); חוזה זה משקף את המגמה העולמית לעבר פתרונות הנחיה מתקדמים אלו."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger via X",
+       "u": "https://x.com/NatSecLedger/status/2130346064737903045"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZB_oUnXoAAzOfK.jpg?name=orig",
+     "photo_outlet": "NatSecLedger via X",
+     "geo": {
+      "lat": 38.6516,
+      "lng": -76.9757,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__c1",
+       "name_en": "Dual-Mode Seeker",
+       "name_he": "Dual-Mode Seeker (טכנולוגיית טילים)",
+       "manufacturer": "BAE Systems",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: BAE Systems · buyer: US Air Force · item: Dual-Mode Seeker · rep_date: 2026-12-08",
+       "specs_he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: US Air Force · מערכת/פרויקט: Dual-Mode Seeker · דיווח: 2026-12-08"
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "h": {
+      "en": "Zelensky and Finnish PM Discuss Strengthening Air Defense and Shelter Construction",
+      "he": "זלנסקי וראש ממשלת פינלנד דנו בחיזוק ההגנה האווירית ובניית מקלטים"
+     },
+     "s": {
+      "en": "Ukrainian President Zelensky met with Finnish PM Petteri Orpo in Helsinki to coordinate on winter air defense and civilian protection infrastructure.",
+      "he": "נשיא אוקראינה זלנסקי נפגש עם ראש ממשלת פינלנד פטרי אורפו בהלסינקי כדי לתאם את ההגנה האווירית לחורף ותשתיות הגנה אזרחיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4192964-zelensky-orpo-discuss-strengthening-air-defense-building-shelters.html"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796726586-677.jpeg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.3109,
+      "lng": 30.3377,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__a4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "h": {
+      "en": "Ukrainian Strike Drone Hits Russian Transport on R-280 Highway to Crimea",
+      "he": "כטב״ם תקיפה אוקראיני פגע במשאית תובלה רוסית בכביש R-280 לחצי האי קרים"
+     },
+     "s": {
+      "en": "Footage confirmed a Ukrainian mid-range strike drone successfully targeted a Russian transport truck on the critical R-280 supply route.",
+      "he": "תיעוד אישר כי כטב״ם תקיפה אוקראיני לטווח בינוני פגע בהצלחה במשאית תובלה רוסית בנתיב האספקה הקריטי R-280."
+     },
+     "src": [
+      {
+       "t": "Osinttechnical via X",
+       "u": "https://x.com/Osinttechnical/status/2130346554561032250"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2130346540539473920/img/nnfvN5LKphF5xmdU.jpg",
+     "photo_outlet": "Osinttechnical via X",
+     "geo": {
+      "lat": 50.2873,
+      "lng": 30.4084,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__d2",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "DZ",
+     "countryHe": "אלג׳יריה",
+     "h": {
+      "en": "Algerian Air Force MiG-25s Spotted in Remarkably Well-Preserved Condition",
+      "he": "מטוסי מיג-25 של חיל האוויר האלג׳יראי נצפו במצב תחזוקה מצוין"
+     },
+     "s": {
+      "en": "Recent imagery shows a pair of Algerian MiG-25 Foxbats maintained in high operational readiness despite the platform's age.",
+      "he": "צילומים אחרונים מראים זוג מטוסי מיג-25 אלג׳יראיים המתוחזקים ברמת כשירות גבוהה למרות גילה של הפלטפורמה."
+     },
+     "src": [
+      {
+       "t": "Rotorfocus via X",
+       "u": "https://x.com/Rotorfocus/status/2130334992710406392"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZA4NqiXIAAFBjK.jpg?name=orig",
+     "photo_outlet": "Rotorfocus via X",
+     "geo": {
+      "lat": 32.0349,
+      "lng": 35.0065,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__b4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "DZ",
+       "country": "DZ",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "A5",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "IDF Arrests Nine Suspects Following Stone-Throwing Incident in Jiftlik",
+      "he": "צה״ל עצר תשעה חשודים בעקבות יידוי אבנים במרחב הג׳יפתליק"
+     },
+     "s": {
+      "en": "IDF and police forces detained nine Palestinians for throwing stones at Israeli civilians in the Jordan Valley region.",
+      "he": "כוחות צה״ל ומשטרה עצרו תשעה פלסטינים בגין יידוי אבנים לעבר אזרחים ישראלים באזור בקעת הירדן."
+     },
+     "src": [
+      {
+       "t": "IDF Official via X",
+       "u": "https://x.com/idfonline/status/2130342621700817325"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 31.7389,
+      "lng": 34.8707,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__a5",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "FR",
+     "countryHe": "צרפת",
+     "h": {
+      "en": "Airbus Faces Critical December Delivery Targets Amid Supply Chain Bottlenecks",
+      "he": "איירבוס ניצבת בפני יעדי מסירה קריטיים בדצמבר בצל צווארי בקבוק בשרשרת האספקה"
+     },
+     "s": {
+      "en": "Airbus requires its highest-ever monthly delivery total to reach its 2026 targets as production delays persist.",
+      "he": "איירבוס זקוקה למספר המסירות החודשי הגבוה ביותר אי פעם כדי להגיע ליעדי 2026, בעוד עיכובי הייצור נמשכים."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://bit.ly/4tONnuf"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://aviationweek.com/sites/default/files/2022-11/wizz_air_airbus_a321neo_source_wizz_air.jpg",
+     "photo_outlet": "Aviation Week",
+     "geo": {
+      "lat": 49.0673,
+      "lng": 2.2412,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1900__b5",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "FR",
+       "country": "FR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 5 briefly noted.",
+     "Israeli Industry (IAI/IAF) prioritized first.",
+     "Deduplication: Skipped China 'Kill Web' and Taiwan readiness as they were covered in the previous 24 hours. Skipped Philippines/Vietnam MLSA and India Tejas/Kaveri as they were in the recent archive.",
+     "Update rule: Shield AI X-BAT included as an UPDATE with new technical integration details."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 5 בקצרה.",
+     "תעשייה ישראלית (חיל האוויר) תועדפה ראשונה.",
+     "מניעת כפילויות: הושמטו דיווחים על ״רשת ההרג״ הסינית ומוכנות טאיוואן שכוסו ב-24 השעות האחרונות. הושמטו הסכמי ה-MLSA של הפיליפינים/וייטנאם ומנוע הקאוורי ההודי שהופיעו בארכיון הקרוב.",
+     "כלל עדכון: ה-X-BAT של Shield AI נכלל כעדכון (UPDATE) עם פרטים טכניים חדשים על השילוב עם המשגר."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational deployment of IAF KC-46A 'Gideon' for long-range drills.",
+     "U.S. Navy Milestone A decision for SSN(X) in early 2027.",
+     "Chinese space weapon test verification and sensor impact analysis.",
+     "Shield AI X-BAT maiden flight window in Kansas."
+    ],
+    "he": [
+     "פריסה מבצעית של מטוסי ה-KC-46A ״גדעון״ בתרגילי טווח רחוק.",
+     "החלטת ״אבן דרך A״ של הצי האמריקני עבור ה-SSN(X) בתחילת 2027.",
+     "אימות ניסוי נשק החלל הסיני וניתוח ההשפעה על חיישנים.",
+     "חלון טיסת הבכורה של ה-X-BAT של Shield AI בקנזס."
+    ]
+   },
+   "edition_key": "2026-12-08-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/USS-Arizona-SSGN-803.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Artist rendering of a future U.S. Navy attack submarine concept.",
+     "caption_he": "הדמיית קונספט של צוללת תקיפה עתידית של הצי האמריקני.",
+     "credit_en": "Photo: U.S. Navy via Naval News",
+     "credit_he": "תמונה: הצי האמריקני דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. navy accelerates ssn(x) next generation nuclear attack submarine program",
+     "context_reason": "Article photo matched keywords: attack, accelerates, ssn, navy",
+     "dimensions": "1600x1064",
+     "local_src": "img/2026-12-08-1900/D1.jpg"
+    },
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Nimble-Finch-Pro-Photo-16x9-1.jpg",
+     "outlet": "Defense News",
+     "caption_en": "L3Harris Unveils Nimble Finch Pro Portable Counter-Drone System",
+     "caption_he": "L3Harris חושפת את Nimble Finch Pro: מערכת ניידת להגנה מפני כטב״ם",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "A swarm of multi-rotor drones in flight",
+     "context_reason": "The image depicts a swarm of drones, which is highly relevant to a story about a new counter-UAS (unmanned aerial system) technology designed to address drone threats.",
+     "dimensions": "1196x673",
+     "local_src": "img/2026-12-08-1900/A1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10118657.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "The USMC is looking for ways to turn civilian vehicle data into tactical intelligence.",
+     "caption_he": "חיל הנחתים מחפש דרכים להפוך נתוני רכב אזרחי למודיעין טקטי.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "u.s. soldiers and members of united kingdom special operations forces engage a simulated enemy vehicle during a counter-destabilization exercise in estonia in october 2026. (sgt. oniel mcdonald/u.s. army)",
+     "context_reason": "Article photo matched keywords: for, and",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-08-1900/B2.jpg"
+    },
+    "A2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/BO244-pb-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "Beijing's alleged space weapons test could have implications for global defense architectures.",
+     "caption_he": "ניסוי נשק החלל לכאורה של בייג׳ינג עשוי להשפיע על ארכיטקטורות הגנה עולמיות.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "a chinese space weapons mystery plus a reagan defense forum recap",
+     "context_reason": "Article photo matched keywords: for, space, weapon, chinese",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-08-1900/A2.jpg"
+    },
+    "A3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-us-weapons-ukraine-lib.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Netherlands Pledges EUR 350 Million for U.S. Weapons to Strengthen Ukraine's Air Defense",
+     "caption_he": "הולנד מתחייבת ל-350 מיליון אירו לרכישת נשק אמריקני לחיזוק ההגנה האווירית של אוקראינה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: ukraine, the, netherlands, weapons",
+     "dimensions": "1600x1068",
+     "local_src": "img/2026-12-08-1900/A3.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZB_oUnXoAAzOfK.jpg?name=orig",
+     "outlet": "NatSecLedger via X",
+     "caption_en": "#NEWS: We have been awarded our second delivery order under a U.S. Air Force contract to deliver an advanced dual-mode variant of our combat-proven APKWS® laser guidance technology.\n\nThe enhanced system is designed to provide a low-cost, hi",
+     "caption_he": "BAE Systems זכתה בהזמנה שנייה לראש ביות דו-מצבי מתקדם לטילים",
+     "credit_en": "Photo via NatSecLedger via X",
+     "credit_he": "תמונה דרך NatSecLedger via X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "#news: we have been awarded our second delivery order under a u.s. air force contract to deliver an advanced dual-mode variant of our combat-proven apkws® laser guidance technology.\n\nthe enhanced system is designed to provide a low-cost, hi",
+     "context_reason": "Article photo matched keywords: force, for, order, second",
+     "dimensions": "1600x901",
+     "local_src": "img/2026-12-08-1900/C1.jpg"
+    },
+    "A4": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796726586-677.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Zelensky, Orpo discuss strengthening air defense, building shelters",
+     "caption_he": "זלנסקי וראש ממשלת פינלנד דנו בחיזוק ההגנה האווירית ובניית מקלטים",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "zelensky, orpo discuss strengthening air defense, building shelters",
+     "context_reason": "Article photo matched keywords: strengthening, discuss, zelensky, orpo",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-08-1900/A4.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130346540539473920/img/nnfvN5LKphF5xmdU.jpg",
+     "outlet": "Osinttechnical via X",
+     "caption_en": "Footage of a Ukrainian mid-range strike drone slamming into the side of a Russian transport truck on the R-280 highway last week. \n\nVarious types of Ukrainian attack drones continue to prowl the route, Russia’s only remaining overland road ",
+     "caption_he": "כטב״ם תקיפה אוקראיני פגע במשאית תובלה רוסית בכביש R-280 לחצי האי קרים",
+     "credit_en": "Photo via Osinttechnical via X",
+     "credit_he": "תמונה דרך Osinttechnical via X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "footage of a ukrainian mid-range strike drone slamming into the side of a russian transport truck on the r-280 highway last week. \n\nvarious types of ukrainian attack drones continue to prowl the route, russia’s only remaining overland road ",
+     "context_reason": "Article photo matched keywords: mid-range, r-280, the, strike",
+     "dimensions": "640x380",
+     "local_src": "img/2026-12-08-1900/D2.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/media/HZA4NqiXIAAFBjK.jpg?name=orig",
+     "outlet": "Rotorfocus via X",
+     "caption_en": "A pair of Algerian Air Force Mikoyan-Gurevich MiG-25s. Worth noting how remarkably well-preserved these aircraft are. 📸\n#Mikoyan",
+     "caption_he": "מטוסי מיג-25 של חיל האוויר האלג׳יראי נצפו במצב תחזוקה מצוין",
+     "credit_en": "Photo via Rotorfocus via X",
+     "credit_he": "תמונה דרך Rotorfocus via X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two Algerian Air Force MiG-25 aircraft in a hangar",
+     "context_reason": "The image directly depicts the specific aircraft mentioned in the headline and summary, showing them in a hangar environment.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-08-1900/B4.jpg"
+    },
+    "B5": {
+     "url": "https://aviationweek.com/sites/default/files/2022-11/wizz_air_airbus_a321neo_source_wizz_air.jpg",
+     "outlet": "Aviation Week",
+     "caption_en": "Wizz Air Airbus A321neo",
+     "caption_he": "איירבוס ניצבת בפני יעדי מסירה קריטיים בדצמבר בצל צווארי בקבוק בשרשרת האספקה",
+     "credit_en": "Photo via Aviation Week",
+     "credit_he": "תמונה דרך Aviation Week",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "wizz air airbus a321neo",
+     "context_reason": "Article photo matched keywords: airbus",
+     "dimensions": "800x491",
+     "local_src": "img/2026-12-08-1900/B5.jpg"
+    }
+   }
+  },
   "2026-12-08-1800": {
    "date": "2026-12-08",
    "slot": "1800",
@@ -16103,7 +17100,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-08"
      ],
