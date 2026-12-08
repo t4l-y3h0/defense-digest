@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0400",
+ "updated_at": "2026-12-08-0500",
  "dates": [
+  "2026-12-08-0500",
   "2026-12-08-0400",
   "2026-12-08-0300",
   "2026-12-08-0200",
@@ -4924,6 +4925,356 @@
   }
  ],
  "digests": {
+  "2026-12-08-0500": {
+   "date": "2026-12-08",
+   "slot": "0500",
+   "wstart": "2026-12-08T02:03:00Z",
+   "wend": "2026-12-08T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "USS Zumwalt returns to active U.S. Navy service, currently underway in the Caribbean following a three-year modernization program.",
+      "President Trump links a potential U.S. government shutdown to mandated troop withdrawals from Europe and Asia, alongside halting foreign aid.",
+      "Malaysia's inaugural Maharaja Lela-class Littoral Combat Ship faces commissioning without anti-ship or anti-air missile suites."
+     ],
+     "he": [
+      "המשחתת USS Zumwalt חוזרת לשירות פעיל בצי ארה״ב ונמצאת כעת בהפלגה בים הריבי לאחר תוכנית מודרניזציה בת שלוש שנים.",
+      "הנשיא טראמפ קושר בין השבתה אפשרית של ממשלת ארה״ב לבין נסיגת חיילים מחובה באירופה ובאסיה, לצד הפסקת סיוע חוץ.",
+      "ספינת הקורבטה הראשונה של מלזיה מסדרת Maharaja Lela צפויה להימסר לצי ללא מערכות טילים נגד ספינות או הגנה אווירית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "MY",
+     "countryHe": "מלזיה",
+     "type": "Littoral Combat Ship",
+     "typeHe": "ספינת קרב חופית",
+     "h": {
+      "en": "Malaysia's Inaugural Maharaja Lela-Class LCS Risks Commissioning Without Anti-Ship or Air Defense Missiles",
+      "he": "ספינת הקורבטה הראשונה מסדרת Maharaja Lela של מלזיה צפויה להימסר ללא טילי נגד ספינות או הגנה אווירית."
+     },
+     "s": {
+      "en": "Malaysia's first Maharaja Lela-class Littoral Combat Ship (LCS) may be delivered to the Royal Malaysian Navy without its primary anti-surface and anti-air missile launchers due to procurement and export roadblocks.",
+      "he": "ספינת הקורבטה הראשונה מסדרת Maharaja Lela של מלזיה עלולה להימסר לצי המלכותי של מלזיה ללא משגרי טילי נגד ספינות והגנה אווירית עיקריים עקב מכשולי רכש וייצוא."
+     },
+     "what": {
+      "en": "Parliamentary Public Accounts Committee (PAC) findings revealed that the lead Maharaja Lela-class vessel, KD Maharaja Lela, could be handed over to the navy operating strictly as an anti-submarine warfare platform lacking surface-to-surface and air defense missile systems. The shortfall stems from prior export authorization delays and supply bottlenecks regarding Kongsberg's Naval Strike Missile and associated defense packages.",
+      "he": "מסקנות ועדת החשבונות הציבוריים של הפרלמנט (PAC) גילו כי כלי השיט המוביל מסדרת Maharaja Lela, ה-KD Maharaja Lela, עשוי להימסר לצי כשהוא מתפקד אך ורק כפלטפורמת לוחמה נגד צוללות בהיעדר מערכות טילי שטח-שטח והגנה אווירית. החוסר נובע מעיכובי אישור ייצוא קודמים ומצווארי בקבוק באספקה ​​הקשורים לטיל ה-Naval Strike Missile של חברת Kongsberg וחבילות ההגנה הנלוות."
+     },
+     "figs": {
+      "seller": "Boustead Naval Shipyard / Kongsberg",
+      "buyer": "Royal Malaysian Navy",
+      "item": "KD Maharaja Lela LCS",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: Boustead Naval Shipyard / Kongsberg · buyer: Royal Malaysian Navy · item: KD Maharaja Lela LCS · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "מוכר: מספנת בואסטד נבל / קונגסברג · קונה: חיל הים המלכותי של מלזיה · פריט: KD Maharaja Lela LCS · תאריך עסקה: 07/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "Highlights vulnerable defense supply chains where naval surface combatants risk commissioning with severely degraded combat capabilities.",
+      "he": "מדגיש שרשראות אספקה ​​ביטחוניות פגיעות שבהן כלי שיט שטח ימיים נמצאים בסיכון להימסר עם יכולות לחימה פגומות משמעותית."
+     },
+     "israel": {
+      "en": "Demonstrates the critical importance of domestic missile integration and robust indigenous defense supply chains.",
+      "he": "ממחיש את החשיבות הקריטית של שילוב טילים מקומי ושרשראות אספקה ​​ביטחוניות מקומיות חסונות."
+     },
+     "src": [
+      {
+       "t": "The Star",
+       "u": "https://www.thestar.com.my/news/nation/2026/12/07/pac-first-littoral-combat-ship-could-be-handed-over-to-navy-without-missile-systems"
+      }
+     ],
+     "geo": {
+      "lat": 3.139,
+      "lng": 101.6869,
+      "label_en": "Kuala Lumpur, Malaysia",
+      "label_he": "קואלה לומפור, מלזיה"
+     },
+     "systems": [
+      {
+       "name_en": "Maharaja Lela-class LCS",
+       "name_he": "קורבטה מסדרת Maharaja Lela",
+       "manufacturer": "Boustead Naval Shipyard",
+       "country": "Malaysia",
+       "category_en": "Littoral Combat Ship / Frigate",
+       "category_he": "ספינת קרב חופית / פריגטה",
+       "specs_en": "Length 111 meters; displacement ~3,100 tons; modular mission capability.",
+       "specs_he": "אורך 111 מטרים; הדחק כ-3,100 טון; יכולת משימה מודולרית."
+      }
+     ],
+     "photo_url": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4250026.jpg",
+     "photo_outlet": "The Star",
+     "photo_credit_en": "Photo: The Star / File",
+     "photo_credit_he": "תמונה: The Star / ארכיון",
+     "photo_caption_en": "KD Maharaja Lela during construction phases prior to prospective missile-less handover.",
+     "photo_caption_he": "הספינה KD Maharaja Lela במהלך שלבי הבנייה טרם מסירה אפשרית ללא מערכות טילים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-13",
+      "id": "C4",
+      "uid": "2026-11-13__C4",
+      "date": "2026-11-13",
+      "h": {
+       "en": "Malaysia selects Turkey's Roketsan Atmaca anti-ship missile as alternative for NSM to equip Maharaja Lela-class Littoral Combat Ships",
+       "he": "מלזיה בחרה בטיל השיוט נגד ספינות אטמג'ה מתוצרת רוקטסאן הטורקית לחימוש ספינות הקרב מסדרת מהראג'ה ללה"
+      },
+      "prev_summary": {
+       "en": "Malaysia selected Turkey's Roketsan Atmaca anti-ship missile to equip its Maharaja Lela-class Littoral Combat Ships.",
+       "he": "מלזיה בחרה בטיל נגד ספינות טורקי מסוג רוקטסן אטמאקה עבור סדרת ספינות הקורבטה מסדרת מהאראג'ה ללה."
+      },
+      "new_info": {
+       "en": "Malaysia's first Maharaja Lela-class LCS risks being delivered without anti-ship or air defense missiles due to procurement and export roadblocks.",
+       "he": "ספינת הקורבטה הראשונה מסדרת מהאראג'ה ללה עלולה להימסר ללא טילי הגנה או תקיפה עקב מכשולי רכש ויצוא."
+      }
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PH",
+     "countryHe": "הפיליפינים",
+     "type": "Military Logistics Support Agreement",
+     "typeHe": "הסכם תמיכה לוגיסטית צבאית",
+     "h": {
+      "en": "The Philippines and Vietnam to Sign Historic Military Logistics Support Agreement",
+      "he": "הפיליפינים ווייטנאם יחתמו על הסכם תמיכה לוגיסטית צבאית היסטורי."
+     },
+     "s": {
+      "en": "Manila and Hanoi are set to formalize a bilateral Military Logistics Support Agreement (MLSA), marking the first such pact signed between the Philippines and any ASEAN member state.",
+      "he": "מנילה והאנוי צפויות לחתום על הסכם תמיכה לוגיסטית צבאית (MLSA) דו-צדדי, המסמן את ההסכם הראשון מסוגו שנחתם בין הפיליפינים לבין מדינה חברה ב-ASEAN."
+     },
+     "what": {
+      "en": "Philippine News Agency reports indicate that Manila and Vietnam will sign an MLSA to deepen defense collaboration and joint logistical interoperability. Sharing strategic convergences regarding South China Sea security, the pact establishes formal frameworks for mutual logistical assistance, supply replenishment, and defense hardware maintenance.",
+      "he": "דיווחים של סוכנות הידיעות הפיליפינית מעידים כי מנילה ווייטנאם יחתמו על הסכם MLSA כדי להעמיק את שיתוף הפעולה הביטחוני ואת interoperability (כשירות הפעולה המשותפת) הלוגיסטית. בהתאם להסכמות אסטרטגיות לגבי ביטחון ים סין הדרומי, ההסכם קובע מסגרות רשמיות לסיוע לוגיסטי הדדי, חידוש מלאי ותחזוקת חומרה צבאית."
+     },
+     "figs": {
+      "seller": "Philippines / Vietnam Governments",
+      "buyer": "Armed Forces of the Philippines / Vietnam People's Army",
+      "item": "MLSA Defense Pact",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: Philippines / Vietnam Governments · buyer: Armed Forces of the Philippines / Vietnam People's Army · item: MLSA Defense Pact · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "מוכר: ממשלות הפיליפינים / וייטנאם · קונה: הכוחות המזוינים של הפיליפינים / צבא העם של וייטנאם · פריט: הסכם הגנה MLSA · תאריך_עסקה: 07-12-2026 · תאריך_דיווח: 08-12-2026"
+     },
+     "why": {
+      "en": "Significantly strengthens regional maritime security architecture and bilateral deterrence among South China Sea claimants.",
+      "he": "מחזק משמעותית את ארכיטקטורת הביטחון הימי האזורית וההרתעה הדו-צדדית בקרב מדינות הטוענות לריבונות בים סון סין השחור."
+     },
+     "israel": {
+      "en": "Reflects how regional defense partnerships are evolving to secure maritime chokepoints against expansive strategic pressures.",
+      "he": "משקף כיצד שותפויות הגנה אזוריות מתפתחות כדי לאבטח נקודות ציר ימיות מפני לחצים אסטרטגיים מתרחבים."
+     },
+     "src": [
+      {
+       "t": "Philippine News Agency",
+       "u": "https://www.pna.gov.ph/article/ph-vietnam-beef-up-defense-cooperation"
+      }
+     ],
+     "geo": {
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "label_en": "Manila, Philippines",
+      "label_he": "מנילה, הפיליפינים"
+     },
+     "systems": [
+      {
+       "name_en": "ASEAN Maritime Defense Framework",
+       "name_en_he": "מסגרת הגנה ימית של ASEAN",
+       "manufacturer": "Multinational",
+       "country": "ASEAN",
+       "category_en": "Logistics and Interoperability Framework",
+       "category_he": "מסגרת לוגיסטיקה ושיתוף פעולה",
+       "specs_en": "Standardized logistical support, cross-servicing of naval and air assets.",
+       "specs_he": "תמיכה לוגיסטית סטנדרטית, שירות צולב של נכסים ימיים ואוויריים."
+      }
+     ],
+     "photo_url": "https://www.pna.gov.ph/_ipx/f_webp&q_75&s_480x296/_assets/storage/photo-assets/lYJ69xAz1SwmiAnRH210tx9ziMPvwpbDTS5uVED6.webp",
+     "photo_outlet": "Philippine News Agency",
+     "photo_credit_en": "Photo: PNA / File",
+     "photo_credit_he": "תמונה: PNA / ארכיון",
+     "photo_caption_en": "Defense officials preparing for regional security pact signing.",
+     "photo_caption_he": "בכירים ביטחוניים נערכים לחתימה על הסכם הביטחון האזורי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Funding & Force Posture",
+     "typeHe": "תקציב ביטחון ומבנה כוחות",
+     "h": {
+      "en": "President Trump Links Potential Government Shutdown to Mandated U.S. Troop Withdrawals from Europe and Asia",
+      "he": "הנשיא טראמפ קושר בין השבתת ממשלה אפשרית לבין נסיגת כוחות חובה של ארה״ב מאירופה ומאסיה"
+     },
+     "s": {
+      "en": "President Donald Trump announced that a pending government shutdown would force the United States to withdraw military forces from Europe, Asia, and Africa, while halting foreign aid.",
+      "he": "הנשיא דונלד טראמפ הודיע ​​כי השבתת ממשלה מתקרבת תאלץ את ארה״ב לסגת כוחות צבא מאירופה, מאסיה ומאפריקה, תוך עצירת סיוע החוץ."
+     },
+     "what": {
+      "en": "In a statement posted on Truth Social ahead of federal funding expiration deadlines, President Trump stated that a government shutdown would compel the immediate relocation of U.S. troops stationed in allied theaters including Europe, NATO member states, Ukraine, and Asia, alongside cutting off international assistance packages.",
+      "he": "בהצהרה שפורסמה ברשת Truth Social לקראת מועדי פקיעת התוקף של המימון הפדרלי, הצהיר הנשיא טראמפ כי השבתת ממשלה תחייב העברה מיידית של חיילי ארה״ב המוצבים בזירות בעלות ברית כולל אירופה, חברות נאט״ו, אוקראינה ואסיה, לצד ניתוק חבילות סיוע בינלאומיות."
+     },
+     "figs": {
+      "seller": "U.S. Federal Government",
+      "buyer": "U.S. Armed Forces",
+      "item": "Global Force Posture",
+      "val": "N/A",
+      "deal_date": "2026-12-07",
+      "rep_date": "2026-12-08",
+      "en": "seller: U.S. Federal Government · buyer: U.S. Armed Forces · item: Global Force Posture · deal_date: 2026-12-07 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: U.S. Federal Government · רוכש/מפעיל: U.S. Armed Forces · מערכת/פרויקט: Global Force Posture · תאריך: 2026-12-07 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Introduces severe uncertainty into allied defense planning and overseas force commitments across NATO and Indo-Pacific theaters.",
+      "he": "מכניס אי-ודאות חמורה לתכנון ההגנה של בעלות הברית ולהתחייבויות הכוחות מעבר לים בכל זירות נאט״ו והאזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Emphasizes the strategic necessity for allied nations to maintain robust domestic defense manufacturing and independent sovereign deterrence.",
+      "he": "מדגיש את ההכרח האסטרטגי עבור מדינות בעלות ברית לשמור על ייצור ביטחוני מקומי חסון והרתעה ריבונית עצמאית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/trump-ties-shutdown-to-troop-moves-from-europe-and-asia/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "U.S. Global Force Posture",
+       "name_en_he": "פריסת הכוחות הגלובלית של ארה״ב",
+       "manufacturer": "U.S. Department of Defense",
+       "country": "USA",
+       "category_en": "Strategic Deployment Infrastructure",
+       "category_he": "תשתית פריסה אסטרטגית",
+       "specs_en": "Forward-deployed military personnel, logistics depots, and alliance support networks.",
+       "specs_he": "אנשי צבא פרוסים קדימה, מחסני לוגיסטיקה ורשתות תמיכה בריתות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3916.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog via file",
+     "photo_credit_he": "תמונה: Defence Blog דרך ארכיון",
+     "photo_caption_en": "U.S. military force posture deployments affected by budget policy debates.",
+     "photo_caption_he": "פריסת כוחות הצבא של ארה״ב המושפעת מוויכוחי מדיניות תקציבית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: United States, China, Malaysia, Philippines, Vietnam."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: ארצות הברית, סין, מלזיה, הפיליפינים, וייטנאם."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor shipyard schedules for the operational deployment timeline of USS Zumwalt's hypersonic missile payload integration.",
+     "Track developments regarding Malaysia's resolution of export bottlenecks for KD Maharaja Lela missile systems.",
+     "Evaluate potential impacts of U.S. budget debates and funding deadlines on global forward-deployed force posture.",
+     "Follow bilateral implementation milestones following the signing of the Philippines-Vietnam MLSA defense pact."
+    ],
+    "he": [
+     "עקוב אחר לוחות הזמנים של המספנות לשילוב מטעני הטילים ההיפר-קולים במשחתת USS Zumwalt.",
+     "עקוב אחר ההתפתחויות בפתרון צווארי בקבוק הייצוא של מלזיה עבור מערכות הטילים של KD Maharaja Lela.",
+     "הערך השפעות פוטנציאליות של דיוני התקציב בארה״ב ומועדי מימון על פריסת הכוחות הקדמית הגלובלית.",
+     "עקוב אחר אבני דרך ביישום הדו-צדדי בעקבות חתימת הסכם ההגנה בין הפיליפינים לווייטנאם."
+    ]
+   },
+   "edition_key": "2026-12-08-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D2": {
+     "url": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4250026.jpg",
+     "outlet": "The Star",
+     "caption_en": "KD Maharaja Lela during construction phases prior to prospective missile-less handover.",
+     "caption_he": "הספינה KD Maharaja Lela במהלך שלבי הבנייה טרם מסירה אפשרית ללא מערכות טילים.",
+     "credit_en": "Photo: The Star / File",
+     "credit_he": "תמונה: The Star / ארכיון",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "pac: first littoral combat ship could be handed over to navy without missile systems",
+     "context_reason": "Article photo matched keywords: combat, ship, littoral, and",
+     "dimensions": "620x412",
+     "local_src": "img/2026-12-08-0500/D2.jpg"
+    },
+    "D3": {
+     "url": "https://www.pna.gov.ph/_ipx/f_webp&q_75&s_480x296/_assets/storage/photo-assets/lYJ69xAz1SwmiAnRH210tx9ziMPvwpbDTS5uVED6.webp",
+     "outlet": "Philippine News Agency",
+     "caption_en": "Defense officials preparing for regional security pact signing.",
+     "caption_he": "בכירים ביטחוניים נערכים לחתימה על הסכם הביטחון האזורי.",
+     "credit_en": "Photo: PNA / File",
+     "credit_he": "תמונה: PNA / ארכיון",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "sandigan issues hold departure order vs legarda, 2 others",
+     "context_reason": "Article photo matched keywords: and, the, set",
+     "dimensions": "480x296",
+     "local_src": "img/2026-12-08-0500/D3.jpg"
+    },
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3916.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. military force posture deployments affected by budget policy debates.",
+     "caption_he": "פריסת כוחות הצבא של ארה״ב המושפעת מוויכוחי מדיניות תקציבית.",
+     "credit_en": "Photo: Defence Blog via file",
+     "credit_he": "תמונה: Defence Blog דרך ארכיון",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "trump ties shutdown to troop moves from europe and asia",
+     "context_reason": "Article photo matched keywords: shutdown, and, trump, troop",
+     "dimensions": "1400x934",
+     "local_src": "img/2026-12-08-0500/A1.jpg"
+    }
+   }
+  },
   "2026-12-08-0400": {
    "date": "2026-12-08",
    "slot": "0400",
@@ -7553,6 +7904,10 @@
       {
        "t": "KomissarWhipla / X",
        "u": "https://x.com/KomissarWhipla/status/2130001291132781033"
+      },
+      {
+       "t": "X / AlexLuck9",
+       "u": "https://x.com/AlexLuck9/status/2130133644413153387"
       }
      ],
      "geo": {
@@ -7582,7 +7937,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-08-0500"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "Official exhibition display materials in China have revealed key tactical role and performance metrics for the YJ-20 anti-ship missile. The weapon is specifically designed for high-speed, long-range anti-surface strikes against large naval combatants including aircraft carriers.",
+      "Official exhibition display boards in China have detailed performance specifications for the YJ-20 supersonic anti-ship missile. The weapon is specifically configured for high-speed, long-range engagements against large naval surface combatants.",
+      "According to defence analyst reports sharing official exhibition introduction boards from China, the YJ-20 anti-ship missile system is primarily tasked with conducting long-range rapid strikes against large and medium-sized enemy surface formations. The techni"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China Official Exhibition Details Tactical Role and Performance Metrics of YJ-20 Anti-Ship Missile",
+        "he": "תצוגה רשמית בסין חושפת את התפקיד הטקטי ומדדי הביצועים של טיל נגד ספינות מסוג YJ-20."
+       },
+       "t": "X / AlexLuck9",
+       "edition": "2026-12-08-0500"
+      }
+     ]
     }
    ],
    "runnotes": {
