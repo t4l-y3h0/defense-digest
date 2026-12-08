@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0800",
+ "updated_at": "2026-12-08-0900",
  "dates": [
+  "2026-12-08-0900",
   "2026-12-08-0800",
   "2026-12-08-0700",
   "2026-12-08-0600",
@@ -4928,6 +4929,430 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-08-0900": {
+   "date": "2026-12-08",
+   "slot": "0900",
+   "wstart": "2026-12-08T06:03:00Z",
+   "wend": "2026-12-08T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German startup NOWALYS unveils 'BRAVO' suitcase-integrated AI radar system for rapid mobile counter-drone (C-UAS) defense.",
+      "Daimler Truck Defence receives order for 61 Mercedes-Benz Unimog tactical trucks for the New Zealand Defence Force fleet modernization program.",
+      "Turkish defense technology leader HAVELSAN opens strategic regional headquarters in Jakarta to expand naval C4ISR and combat management exports across Southeast Asia."
+     ],
+     "he": [
+      "חברת ההזנק הגרמנית NOWALYS חושפת את מערכת המכ״ם BRAVO המותקנת במזוודה להגנה ניידת ומהירה מפני כטב״מים.",
+      "חברת Daimler Truck Defence זכתה בחוזה לאספקת 61 משאיות טקטיות מסוג מרצדס-בנץ אונימוג לצי של צבא ניו זילנד.",
+      "ענקית הטכנולוגיה הביטחונית הטורקית HAVELSAN חונכת מטה אזורי בג׳קרטה להרחבת יצוא מערכות שליטה ובקרה ימיות בדרום-מזרח אסיה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "C-UAS Radar",
+     "typeHe": "מכ״ם לילוח ברחפנים",
+     "h": {
+      "en": "Munich Startup NOWALYS Develops Portable BRAVO Suitcase Radar for Mobile Counter-Drone Defense",
+      "he": "חברת ההזנק הגרמנית NOWALYS מפתחת את BRAVO: מערכת מכ״ם ניידת במזוודה להגנה מפני כטב״מים"
+     },
+     "s": {
+      "en": "Munich-based defense tech startup NOWALYS has unveiled the 'BRAVO' suitcase-integrated radar system designed for rapid-deployment counter-drone operations. Powered by artificial intelligence algorithms, the compact system detects small aerial targets without requiring complex assembly or lengthy setup times.",
+      "he": "חברת הזנק הטכנולוגיה הביטחונית NOWALYS ממינכן חשפה את מערכת המכ״ם BRAVO המותקנת במזוודה, שמיועדת למבצעי הגנה מהירים נגד כטב״מים. המערכת המבוססת על אלגוריתמים של בינה מלאכותית מזהה כלי טיס קטנים ללא צורך בהרכבה מורכבת או זמני היערכות ארוכים."
+     },
+     "what": {
+      "en": "NOWALYS GmbH co-founder Bernd R. Sickinger revealed the development of the 'BRAVO' system, which packs a complete AI-assisted radar detection capability into a portable suitcase format. The solution aims to provide point-defense protection against small unmanned aerial systems (sUAS) for tactical units and critical infrastructure with zero setup delay.",
+      "he": "מייסד שותף בחברת NOWALYS, ברנד ר. זיקינגר, חשף את פיתוח מערכת BRAVO המאגדת יכולת גילוי מכ״ם נתמכת בינה מלאכותית במארז מזוודה נייד. הפתרון נועד לספק הגנה נקודתית מפני רחפנים וכלי טיס בלתי מאוישים קטנים עבור יחידות טקטיות ותשתיות קריטיות ללא שיהוי בהיערכות."
+     },
+     "figs": {
+      "seller": "NOWALYS GmbH",
+      "buyer": "Tactical Forces / Undisclosed",
+      "item": "BRAVO Suitcase-based C-UAS Radar",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: NOWALYS GmbH · buyer: Tactical Forces / Undisclosed · item: BRAVO Suitcase-based C-UAS Radar · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: NOWALYS GmbH · קונה: Tactical Forces / לא פורסם · פריט: מכ״ם C-UAS נייד מסוג BRAVO · ערך: לא פורסם · תאריך עסקה: 08/12/2026 · תאריך דיווח: 08/12/2026"
+     },
+     "why": {
+      "en": "As small kamikaze and reconnaissance drones dominate modern conflict zones, rapid-deployment, light-footprint sensor suites are essential for mobile infantry and convoy defense where heavy stationary radars cannot operate.",
+      "he": "ככל שרחפנים קטנים וחימושים משוטטים שולטים בשדה הקרב המודרני, ערכות חיישנים ניידות וקלות משקל חיוניות להגנה על חי״ר נייד ושיירות במקומות שבהם מכ״מים נייחים כבדים אינם יכולים לפעול."
+     },
+     "israel": {
+      "en": "Israeli defense firms such as Elbit Systems and Israel Shipyards (Aeroneus) are also pioneering ultra-portable counter-drone sensors; German tactical developments complement NATO counter-UAS sensor interoperability.",
+      "he": "חברות ביטחוניות ישראליות כמו אלביט מערכות ומספנות ישראל (ארונאוס) מפתחות אף הן חיישני הגנה ניידים מפני רחפנים; הפיתוחים הטקטיים הגרמניים משלימים את יכולות היירוט והגילוי של ברית נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/bravo-nowalys-entwickelt-kofferbasierte-radarloesung-fuer-die-drohnenabwehr/"
+      }
+     ],
+     "geo": {
+      "lat": 48.1371,
+      "lng": 11.5754,
+      "label_en": "Munich, Germany",
+      "label_he": "מינכן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "BRAVO C-UAS Radar",
+       "name_he": "מכ״ם BRAVO להגנה מפני כטב״מים",
+       "manufacturer": "NOWALYS GmbH",
+       "country": "Germany",
+       "category_en": "Portable AI-Assisted Counter-Drone Radar",
+       "category_he": "מכ״ם נייד מבוסס בינה מלאכותית להגנה מפני רחפנים",
+       "specs_en": "Suitcase-integrated footprint; rapid setup; AI-assisted detection and tracking of small UAS.",
+       "specs_he": "מארז מזוודה נייד; פריסה מהירה; גילוי ומעקב נתמכי בינה מלאכותית אחר כטב״מים קטנים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Symbolbild_NOWALYS.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NZ",
+     "countryHe": "ניו זילנד",
+     "type": "Tactical Logistics Fleet",
+     "typeHe": "צי לוגיסטיקה טקטית",
+     "h": {
+      "en": "New Zealand Defense Force Orders 61 Mercedes-Benz Unimog Tactical Logistics Vehicles",
+      "he": "צבא ניו זילנד מזמין 61 רכבי לוגיסטיקה טקטיים מסוג מרצדס-בנץ אונימוג"
+     },
+     "s": {
+      "en": "Daimler Truck Defence has secured a contract to supply 61 Mercedes-Benz Unimog tactical trucks to the New Zealand Defence Force (NZDF) as part of a comprehensive fleet modernization program. The vehicles will enhance off-road mobility and tactical supply lines for New Zealand armed forces operations.",
+      "he": "חברת Daimler Truck Defence זכתה בחוזה לאספקת 61 משאיות טקטיות מסוג מרצדס-בנץ אונימוג עבור צבא ניו זילנד (NZDF) כחלק מתוכנית מקיפה לחידוש הצי. הרכבים ישפרו את הניידות בשטח ואת קווי האספקה הטקטיים במבצעי כוחות הביטחון של ניו זילנד."
+     },
+     "what": {
+      "en": "Daimler Truck Defence announced an agreement with the New Zealand Ministry of Defence to deliver 61 all-terrain Unimog trucks. The fleet procurement replaces legacy tactical support platforms, ensuring higher payload capacity and improved crew protection across expeditionary missions.",
+      "he": "חברת Daimler Truck Defence הודיעה כי חתמה על הסכם עם משרד הביטחון של ניו זילנד לאספקת 61 משאיות שטח מסוג אונימוג. רכש הצי מחליף פלטפורמות סיוע טקטיות ותיקות ויבטיח קיבולת מטען גדולה יותר והגנה משופרת על הצוות במשימות מחוץ לגבולות המדינה."
+     },
+     "figs": {
+      "seller": "Daimler Truck Defence",
+      "buyer": "New Zealand Defence Force (NZDF)",
+      "item": "61 Mercedes-Benz Unimog tactical trucks",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "seller: Daimler Truck Defence · buyer: New Zealand Defence Force (NZDF) · item: 61 Mercedes-Benz Unimog tactical trucks · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מוכר: Daimler Truck Defence · קונה: כוחות ההגנה של ניו זילנד (NZDF) · פריט: 61 משאיות טקטיות מדגם מרצדס-בנץ אונימוג · ערך: לא פורסם · תאריך_עסקה: 8 בדצמבר 2026 · תאריך_דיווח: 8 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Tactical mobility and robust logistical support fleets are critical for rapid force deployment, combat support, and disaster relief operations across the Indo-Pacific region.",
+      "he": "ניידות טקטית וצי אספקה לוגיסטי אמין חיוניים לפריסת כוחות מהירה, לסיוע בלחימה ולמבצעי סיוע באסונות ברחבי אזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israeli tactical logistics forces also rely on heavy-duty off-road transport trucks for forward supply lines, with Israeli defense suppliers developing autonomous convoy systems for tactical transport fleets.",
+      "he": "כוחות הלוגיסטיקה הטקטיים של צה״ל מסתמכים אף הם על משאיות שטח כבדות לקווי אספקה קדמיים, כאשר חברות ישראליות מפתחות מערכות שיירה אוטונומיות למשאיות טקטיות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/61-mercedes-benz-unimog-fuer-die-neuseelaendischen-streitkraefte/"
+      }
+     ],
+     "geo": {
+      "lat": -41.2865,
+      "lng": 174.7762,
+      "label_en": "Wellington, New Zealand",
+      "label_he": "וולינגטון, ניו זילנד"
+     },
+     "systems": [
+      {
+       "name_en": "Mercedes-Benz Unimog Tactical Truck",
+       "name_he": "משאית טקטית מרצדס-בנץ אונימוג",
+       "manufacturer": "Daimler Truck Defence",
+       "country": "Germany",
+       "category_en": "All-Terrain Tactical Logistics Vehicle",
+       "category_he": "רכב לוגיסטיקה טקטי לכל תנאי שטח",
+       "specs_en": "High mobility 4x4 off-road chassis; multi-role cargo and personnel transport capability.",
+       "specs_he": "שלדת שטח 4x4 בעלת ניידות גבוהה; יכולת הובלת מטען ולוחמים רב-תכליתית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Unimog_Bild_Daimler-Truck-Defence.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ID",
+     "countryHe": "אינדונזיה",
+     "type": "Naval & Defense Industrial Expansion",
+     "typeHe": "התרחבות תעשייה ביטחונית וימית",
+     "h": {
+      "en": "Turkish Defense Giant HAVELSAN Inaugurates New Regional Headquarters in Jakarta to Drive Southeast Asian Naval and C4ISR Exports",
+      "he": "ענקית הטכנולוגיה הביטחונית הטורקית HAVELSAN חונכת מטה אזורי חדש בג'קרטה להרחבת יצוא מערכות ימיות ו-C4ISR לדרום-מזרח אסיה"
+     },
+     "s": {
+      "en": "Turkish defense technology company HAVELSAN has officially established a new operational office in Jakarta, Indonesia, aimed at strengthening strategic maritime combat systems, naval command-and-control (ADVENT C4ISR), and simulation exports across Southeast Asia. The opening ceremony was attended by Prof. Dr. Haluk Görgün, President of Türkiye's Defence Industry Agency (SSB).",
+      "he": "חברת הטכנולוגיה הביטחונית הטורקית HAVELSAN חנכה רשמית משרד מבצעי חדש בג׳קרטה, אינדונזיה, שמטרתו לחזק מערכות לחימה ימיות אסטרטגיות, שליטה ובקרה ימית (ADVENT C4ISR) ויצוא סימולטורים בדרום-מזרח אסיה. בטקס הפתיחה נכח ראש תעשיית הביטחון הטורקית (SSB), פרופ׳ ד״ר חלוק גורגון."
+     },
+     "what": {
+      "en": "HAVELSAN's expansion into Indonesia consolidates its long-term industrial defense cooperation with the Indonesian Armed Forces (TNI). The new office will serve as a regional hub for fielding naval combat management systems, autonomous uncrewed surface vehicles (USVs), and network-centric C4ISR architectures to Indo-Pacific defense partners.",
+      "he": "התרחבותה של HAVELSAN לאינדונזיה מצרפת נדבך נוסף לשיתוף הפעולה התעשייתי-ביטחוני ארוך הטווח עם צבא אינדונזיה (TNI). המשרד החדש ישמש כמרכז אזורי לאספקת מערכות ניהול קרב ימיות, כלי שיט בלתי מאוישים (USVs) וארכיטקטורות C4ISR רשתיות לשותפות באזור האינדו-פסיפי."
+     },
+     "figs": {
+      "seller": "HAVELSAN",
+      "buyer": "Indonesia / Southeast Asian Militaries",
+      "item": "Regional Headquarters & Naval C4ISR Support",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-02",
+      "rep_date": "2026-12-08",
+      "en": "seller: HAVELSAN · buyer: Indonesia / Southeast Asian Militaries · item: Regional Headquarters & Naval C4ISR Support · val: Undisclosed · deal_date: 2026-12-02 · rep_date: 2026-12-08",
+      "he": "מוכר: HAVELSAN · קונה: אינדונזיה / צבאות דרום-מזרח אסיה · פריט: מפקדה אזורית ותמיכה ב-C4ISR ימי · ערך: לא פורסם · תאריך_עסקה: 2/12/2026 · תאריך_דיווח: 8/12/2026"
+     },
+     "why": {
+      "en": "Türkiye is rapidly expanding its defense footprint in Asia-Pacific, competing directly with Western and Asian naval shipbuilders by supplying combat management systems, autonomous platforms, and military software.",
+      "he": "טורקיה מרחיבה במהירות את אחיזתה הביטחונית באזור אסיה-פסיפיק, תוך התמודדות ישירה מול מספנות מערביות ואסיאתיות באספקת מערכות ניהול קרב, פלטפורמות אוטונומיות ותוכנות צבאיות."
+     },
+     "israel": {
+      "en": "Turkish industrial expansion in Indonesia highlights the competitive dynamics of naval combat electronics and autonomous systems in Asia-Pacific markets, where Israeli defense firms like Elbit and IAI also market naval C4ISR and EW solutions.",
+      "he": "ההתפשטות התעשייתית הטורקית באינדונזיה מדגישה את התחרות הגוברת בשוק מערכות האלקטרוניקה הימית והמערכות האוטונומיות באסיה-פסיפיק, שבה פועלות גם חברות ישראליות כמו אלביט ותע״א בתחומי ה-C4ISR והלוחמה האלקטרונית."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/havelsan-opens-jakarta-office-strengthening-its-presence-in-southeast-asia/"
+      }
+     ],
+     "geo": {
+      "lat": -6.2088,
+      "lng": 106.8456,
+      "label_en": "Jakarta, Indonesia",
+      "label_he": "ג׳קרטה, אינדונזיה"
+     },
+     "systems": [
+      {
+       "name_en": "ADVENT Combat Management System",
+       "name_he": "מערכת ניהול קרב ADVENT",
+       "manufacturer": "HAVELSAN",
+       "country": "Turkey",
+       "category_en": "Naval Network-Centric Command & Control (C4ISR)",
+       "category_he": "מערכת שליטה ובקרה ימית רשתית",
+       "specs_en": "Integrated multi-domain naval warfare C2; tactical data link interoperability; automated threat evaluation.",
+       "specs_he": "מערכת שליטה ובקרה ימית רב-זירתית משולבת; עורקי נתונים טקטיים; הערכת איומים אוטומטית."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/ileti-2026-12-02-16-39-59-652_007.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Defense Policy / Alliances",
+     "typeHe": "מדיניות ביטחון / בריתות",
+     "h": {
+      "en": "Briefly noted: Czech Lawmaker Asserts Ukraine Could Achieve Full NATO Accession Prior to EU Membership",
+      "he": "בקצרה: מחוקק צ׳כי טוען כי אוקראינה עשויה להשלים את הצטרפותה לנאט״ו עוד לפני הצטרפותה לאיחוד האירופי"
+     },
+     "s": {
+      "en": "A Czech parliamentary representative stated that Ukraine could potentially complete its accession process into NATO prior to securing full European Union membership. The political assessment highlights prioritizing defense integration and Euro-Atlantic security guarantees amidst ongoing regional conflicts.",
+      "he": "חבר פרלמנט צ׳כי ציין כי אוקראינה עשויה להשלים את תהליך הצטרפותה לברית נאט״ו עוד לפני השגת חברות מלאה באיחוד האירופי. ההערכה המדינית מדגישה את מתן התיעדוף לשילוב ביטחוני ולערבויות ביטחון יורו-אטלנטיות ברקע הלחימה הנמשכת."
+     },
+     "what": {
+      "en": "Czech MP remarks indicated political momentum within Eastern European NATO members to fast-track Kyiv's security alliance integration, decoupled from the lengthier economic standardizations required for EU accession.",
+      "he": "דברי חבר הפרלמנט הצ׳כי מצביעים על מומנטום פוליטי בקרב מדינות נאט״ו במזרח אירופה להחשת השילוב הביטחוני של קייב, בנפרד מתהליכי התקינה הכלכליים הארוכים יותר הנדרשים לחברות באיחוד האירופי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "NATO Accession Pathway",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-08",
+      "en": "item: NATO Accession Pathway · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+      "he": "מערכת/פרויקט: NATO Accession Pathway · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "Accelerating NATO accession could establish binding collective security obligations over Ukrainian territory faster than traditional EU integration timelines allow.",
+      "he": "האצת ההצטרפות לנאט״ו עשויה להחיל מחויבויות ביטחון קולקטיביות מחייבות על שטח אוקראינה במהירות גבוהה יותר מזו שמאפשרים לוחות הזמנים של האיחוד האירופי."
+     },
+     "israel": {
+      "en": "Shifts in NATO integration models and European security umbrellas directly influence international military cooperation frameworks and defense exports from non-NATO allies like Israel.",
+      "he": "שינויים במודלי השילוב בנאט״ו ובמטריה הביטחונית האירופית משפיעים ישירות על מסגרות שיתוף הפעולה הצבאי והיצוא הביטחוני מבעלות ברית שאינן חברות בברית, כדוגמת ישראל."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4192806-ukraine-could-join-nato-before-eu-czech-mp-says.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-0900__c1",
+       "name_en": "NATO Accession Pathway",
+       "name_he": "NATO Accession Pathway (מדיניות ביטחון / בריתות)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: NATO Accession Pathway · deal_date: 2026-12-08 · rep_date: 2026-12-08",
+       "specs_he": "מערכת/פרויקט: NATO Accession Pathway · תאריך: 2026-12-08 · דיווח: 2026-12-08"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796638922-174.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקראינפורם",
+     "photo_caption_en": "Czech legislative statements reflect evolving NATO accession discussions regarding Ukraine.",
+     "photo_caption_he": "הצהרות הפרלמנט הצ׳כי משקפות את השיחות המתפתחות בנוגע להצטרפות אוקראינה לנאט״ו.",
+     "tier": "brief",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full treatment items listed first, 1 briefly noted item.",
+     "Country Focus applied: Germany (NOWALYS C-UAS suitcase radar development)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים תחילה, 1 פריט בקצרה.",
+     "מיקוד מדינה הוחל: גרמניה (פיתוח מכ״ם מזוודה נגד כטב״מים בחברת NOWALYS)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Deployment of suitcase-integrated AI radar suites for tactical sUAS perimeter defense in urban European operations.",
+     "Final delivery and operational fielding schedule for New Zealand's 61 Unimog tactical trucks.",
+     "HAVELSAN ADVENT C4ISR integration contracts across Southeast Asian surface combatant programs.",
+     "Legislative and diplomatic developments regarding accelerated NATO accession timelines for Ukraine."
+    ],
+    "he": [
+     "מעקב אחר פריסת ערכות מכ״ם בינה מלאכותית במזוודה להגנה היקפית מפני כטב״מים במבצעים טקטיים.",
+     "לוחות זמנים לאספקה ולכשירות מבצעית של 61 משאיות אונימוג טקטיות בניו זילנד.",
+     "חוזי שילוב מערכות ADVENT C4ISR מבית HAVELSAN לספינות קרב בדרום-מזרח אסיה.",
+     "התפתחויות חקיקתיות ודיפלומטיות בנוגע להאצת לוחות הזמנים להצטרפות אוקראינה לנאט״ו."
+    ]
+   },
+   "edition_key": "2026-12-08-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Symbolbild_NOWALYS.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Mit dem System „BRAVO“ entwickelt das Münchner Start-up NOWALYS eine kofferbasierte Radarlösung für eine besonders mobile Drohnenabwehr.",
+     "caption_he": "חברת ההזנק הגרמנית NOWALYS מפתחת את BRAVO: מערכת מכ״ם ניידת במזוודה להגנה מפני כטב״מים",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "mit dem system „bravo“ entwickelt das münchner start-up nowalys eine kofferbasierte radarlösung für eine besonders mobile drohnenabwehr.",
+     "context_reason": "Article photo matched keywords: bravo, radar, mobile, nowalys",
+     "dimensions": "1501x1200",
+     "local_src": "img/2026-12-08-0900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Unimog_Bild_Daimler-Truck-Defence.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Daimler Truck Defence wird das neuseeländische Verteidigungsministerium und die neuseeländischen Streitkräfte (New Zealand Defence Force, NZDF) im Rahmen eines Flottenerneuerungsprogramms mit 61 Mercedes-Benz Unimog beliefern.",
+     "caption_he": "צבא ניו זילנד מזמין 61 רכבי לוגיסטיקה טקטיים מסוג מרצדס-בנץ אונימוג",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "daimler truck defence wird das neuseeländische verteidigungsministerium und die neuseeländischen streitkräfte (new zealand defence force, nzdf) im rahmen eines flottenerneuerungsprogramms mit 61 mercedes-benz unimog beliefern.",
+     "context_reason": "Article photo matched keywords: daimler, truck, zealand, unimog",
+     "dimensions": "1280x851",
+     "local_src": "img/2026-12-08-0900/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/ileti-2026-12-02-16-39-59-652_007.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Turkish Defense Giant HAVELSAN Inaugurates New Regional Headquarters in Jakarta to Drive Southeast Asian Naval and C4ISR Exports",
+     "caption_he": "ענקית הטכנולוגיה הביטחונית הטורקית HAVELSAN חונכת מטה אזורי חדש בג'קרטה להרחבת יצוא מערכות ימיות ו-C4ISR לדרום-מזרח אסיה",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: asia, asian",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-08-0900/D1.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796638922-174.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Czech legislative statements reflect evolving NATO accession discussions regarding Ukraine.",
+     "caption_he": "הצהרות הפרלמנט הצ׳כי משקפות את השיחות המתפתחות בנוגע להצטרפות אוקראינה לנאט״ו.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "ukraine could join nato before eu, czech mp says",
+     "context_reason": "Article photo matched keywords: ukraine, czech, nato",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-08-0900/C1.jpg"
+    }
+   }
+  },
   "2026-12-08-0800": {
    "date": "2026-12-08",
    "slot": "0800",
