@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-08-0900",
+ "updated_at": "2026-12-08-1000",
  "dates": [
+  "2026-12-08-1000",
   "2026-12-08-0900",
   "2026-12-08-0800",
   "2026-12-08-0700",
@@ -4929,6 +4930,231 @@
   }
  ],
  "digests": {
+  "2026-12-08-1000": {
+   "date": "2026-12-08",
+   "slot": "1000",
+   "wstart": "2026-12-08T07:03:00Z",
+   "wend": "2026-12-08T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF Chief of Staff Emphasizes Resilience During Visit to Wounded Soldiers",
+      "Lithuania and Netherlands Procure Polish PIORUN MANPADS in Joint Defense Move"
+     ],
+     "he": [
+      "הרמטכ״ל הדגיש את חשיבות החוסן הלאומי בביקור פצועי צה״ל במרכז לוינשטיין",
+      "ליטא והולנד רוכשות מערכות נ״מ ניידות (MANPADS) מסוג PIORUN מפולין"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Military Leadership",
+     "typeHe": "הנהגה צבאית",
+     "tier": "full",
+     "h": {
+      "en": "IDF Chief of Staff Emphasizes Resilience During Visit to Wounded Soldiers",
+      "he": "הרמטכ״ל הדגיש את חשיבות החוסן הלאומי בביקור פצועי צה״ל במרכז לוינשטיין"
+     },
+     "s": {
+      "en": "Lt. Gen. Herzi Halevi met with wounded IDF personnel at the Loewenstein Rehabilitation Center to light Hanukkah candles and discuss national resilience.",
+      "he": "הרמטכ״ל, רב-אלוף הרצי הלוי, נפגש עם פצועי צה״ל במרכז הרפואי לשיקום לוינשטיין להדלקת נרות חנוכה ולשיחה על חוסן לאומי."
+     },
+     "what": {
+      "en": "During a Hanukkah candle-lighting ceremony at the Loewenstein Medical Rehabilitation Center, IDF Chief of Staff Lt. Gen. Herzi Halevi addressed wounded soldiers, stating that the strength of the nation and its warriors is measured by their spirit and sense of responsibility. He linked the story of the Maccabees to the current determination required to defend Israel's existence.",
+      "he": "במהלך טקס הדלקת נרות חנוכה במרכז הרפואי לשיקום לוינשטיין, פנה הרמטכ״ל, רב-אלוף הרצי הלוי, לפצועי צה״ל ואמר כי עוצמתם של עם ישראל ולוחמיו נמדדת בראש ובראשונה ברוחם ובאחריות שהם נושאים. הוא קשר בין סיפורם של המכבים לנחישות הנדרשת כיום להגנה על קיומה של המדינה."
+     },
+     "figs": {
+      "item": "Hanukkah Visit",
+      "location": "Ra'anana, Israel",
+      "date": "2026-12-08",
+      "en": "item: Hanukkah Visit · location: Ra'anana, Israel · date: 2026-12-08",
+      "he": "פריט: ביקור חנוכה · מיקום: רעננה, ישראל · תאריך: 08.12.2026"
+     },
+     "why": {
+      "en": "High-level military engagement with wounded personnel is vital for maintaining morale and highlighting the human cost and resilience of the defense forces during prolonged conflict.",
+      "he": "מעורבות הדרג הצבאי הבכיר עם פצועי צה״ל חיונית לשמירה על המורל ולהדגשת המחיר האנושי והחוסן של כוחות הביטחון במהלך עימות ממושך."
+     },
+     "israel": {
+      "en": "Direct involvement of the IDF Chief of Staff in supporting the recovery and rehabilitation of soldiers injured in operational activity.",
+      "he": "מעורבות ישירה של הרמטכ״ל בתהליכי ההחלמה והשיקום של חיילים שנפצעו בפעילות מבצעית."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2130199117460557986"
+      }
+     ],
+     "geo": {
+      "lat": 32.1844,
+      "lng": 34.8714,
+      "label_en": "Loewenstein Rehabilitation Center, Ra'anana, Israel",
+      "label_he": "המרכז הרפואי לשיקום לוינשטיין, רעננה, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-1000__a1",
+       "name_en": "Hanukkah Visit",
+       "name_he": "Hanukkah Visit (הנהגה צבאית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Hanukkah Visit · location: Ra'anana, Israel · date: 2026-12-08",
+       "specs_he": "פריט: ביקור חנוכה · מיקום: רעננה, ישראל · תאריך: 08.12.2026"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HY_8yyDX0AAqJYC.jpg",
+     "photo_outlet": "IDF Official",
+     "photo_credit_en": "Photo: IDF via X",
+     "photo_credit_he": "תמונה: צה״ל דרך X",
+     "photo_caption_en": "IDF Chief of Staff Lt. Gen. Herzi Halevi lighting Hanukkah candles with wounded soldiers.",
+     "photo_caption_he": "הרמטכ״ל, רב-אלוף הרצי הלוי, מדליק נרות חנוכה עם פצועי צה״ל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "tier": "full",
+     "h": {
+      "en": "Lithuania and Netherlands Procure Polish PIORUN MANPADS in Joint Defense Move",
+      "he": "ליטא והולנד רוכשות מערכות נ״מ ניידות (MANPADS) מסוג PIORUN מפולין"
+     },
+     "s": {
+      "en": "The defense ministries of Lithuania and the Netherlands have signed contracts with Poland's Mesko for the PIORUN man-portable air-defense system.",
+      "he": "משרדי הביטחון של ליטא והולנד חתמו על חוזים עם חברת Mesko הפולנית לאספקת מערכות הגנה אווירית ניידות (MANPADS) מדגם PIORUN."
+     },
+     "what": {
+      "en": "Lithuania and the Netherlands have officially joined the list of European nations adopting the Polish-made PIORUN MANPADS. The contracts, signed on December 4, 2026, through the Polish Ministry of Defense's procurement agency, involve the delivery of an undisclosed number of units to bolster short-range air defense capabilities against low-altitude threats, including drones and helicopters.",
+      "he": "ליטא והולנד הצטרפו רשמית לרשימת המדינות האירופיות המצטיידות במערכת ה-PIORUN מתוצרת פולין. החוזים, שנחתמו ב-4 בדצמבר 2026 באמצעות סוכנות הרכש של משרד ההגנה הפולני, כוללים אספקת מספר לא מפורט של יחידות לחיזוק יכולות ההגנה האווירית לטווח קצר מפני איומים בגובה נמוך, בהם כטב״מים ומסוקים."
+     },
+     "figs": {
+      "seller": "Mesko S.A.",
+      "buyer": "Lithuania and Netherlands",
+      "item": "PIORUN MANPADS",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-08",
+      "en": "seller: Mesko S.A. · buyer: Lithuania and Netherlands · item: PIORUN MANPADS · val: Undisclosed · deal_date: 2026-12-04 · rep_date: 2026-12-08",
+      "he": "יצרן/ספק: Mesko S.A. · רוכש/מפעיל: Lithuania and Netherlands · מערכת/פרויקט: PIORUN MANPADS · היקף: Undisclosed · תאריך: 2026-12-04 · דיווח: 2026-12-08"
+     },
+     "why": {
+      "en": "This joint procurement underscores the shift toward intra-European defense cooperation and the rising prominence of Polish defense technology in the NATO market, particularly following the system's high success rate in the Ukrainian theater.",
+      "he": "רכש משותף זה מדגיש את המגמה של שיתוף פעולה ביטחוני פנים-אירופי ואת מעמדה העולה של התעשייה הביטחונית הפולנית בשוק של נאט״ו, בפרט לאחר הצלחת המערכת בזירה האוקראינית."
+     },
+     "israel": {
+      "en": "Israeli defense firms like Rafael and Elbit compete in the global SHORAD market. The adoption of PIORUN by NATO allies reflects the competitive pressure from combat-proven Eastern European systems in the short-range interceptor segment.",
+      "he": "חברות ביטחוניות ישראליות כגון רפאל ואלביט מתחרות בשוק העולמי של מערכות הגנה אווירית לטווח קצר (SHORAD). אימוץ ה-PIORUN על ידי בעלות ברית בנאט״ו משקף את הלחץ התחרותי מצד מערכות מזרח-אירופיות שהוכיחו את עצמן בשדה הקרב במקטע המיירטים לטווח קצר."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/manpads-litauen-und-die-niederlande-beschaffen-piorun-aus-polen/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "PIORUN",
+       "name_he": "PIORUN",
+       "manufacturer": "Mesko S.A.",
+       "country": "Poland",
+       "category_en": "MANPADS",
+       "category_he": "מערכת נ״מ ניידת",
+       "specs_en": "Range: 400m-6.5km; Altitude: 10m-4km; Digital seeker with high resistance to interference.",
+       "specs_he": "טווח: 400 מטר עד 6.5 ק״מ; גובה: 10 מטר עד 4 ק״מ; ראש ביות דיגיטלי עם עמידות גבוהה להפרעות."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2025/09/MANPADS-Piorun_Bild_Mesko.jpeg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Mesko S.A.",
+     "photo_credit_he": "תמונה: Mesko S.A.",
+     "photo_caption_en": "The PIORUN MANPADS is designed to engage low-altitude aerial targets.",
+     "photo_caption_he": "מערכת ה-PIORUN מיועדת ליירוט מטרות אוויריות בגובה נמוך.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-08-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HY_8yyDX0AAqJYC.jpg",
+     "outlet": "IDF Official",
+     "caption_en": "IDF Chief of Staff Lt. Gen. Herzi Halevi lighting Hanukkah candles with wounded soldiers.",
+     "caption_he": "הרמטכ״ל, רב-אלוף הרצי הלוי, מדליק נרות חנוכה עם פצועי צה״ל.",
+     "credit_en": "Photo: IDF via X",
+     "credit_he": "תמונה: צה״ל דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IDF Chief of Staff Lt. Gen. Herzi Halevi speaking at a podium",
+     "context_reason": "The image shows the subject of the article, IDF Chief of Staff Herzi Halevi, in his official military uniform, which is directly relevant to the story context.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-08-1000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2025/09/MANPADS-Piorun_Bild_Mesko.jpeg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The PIORUN MANPADS is designed to engage low-altitude aerial targets.",
+     "caption_he": "מערכת ה-PIORUN מיועדת ליירוט מטרות אוויריות בגובה נמוך.",
+     "credit_en": "Photo: Mesko S.A.",
+     "credit_he": "תמונה: Mesko S.A.",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "manpads – schweden beschafft piorun",
+     "context_reason": "Article photo matched keywords: piorun, mesko, manpads",
+     "dimensions": "1151x768",
+     "local_src": "img/2026-12-08-1000/A2.jpg"
+    }
+   }
+  },
   "2026-12-08-0900": {
    "date": "2026-12-08",
    "slot": "0900",
