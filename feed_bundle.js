@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-09-evening",
  "dates": [
+  "2026-12-09-2300",
   "2026-12-09-2200",
   "2026-12-09-evening",
   "2026-12-09-2000",
@@ -4969,6 +4970,749 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-2300": {
+   "date": "2026-12-09",
+   "slot": "2300",
+   "wstart": "2026-12-09T20:03:00Z",
+   "wend": "2026-12-09T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukraine reports a total halt in U.S. Patriot missile deliveries since September, severely straining ballistic missile defense capacity.",
+      "The U.S. Navy accelerates the SSN(X) next-generation attack submarine timeline by one year while eliminating post-shakedown maintenance for Virginia-class subs to boost fleet availability.",
+      "France's DGA commissions ArianeGroup to study a 2,500km-range conventional ballistic missile, marking a major shift in European deep-strike doctrine."
+     ],
+     "he": [
+      "אוקראינה מדווחת על עצירה מוחלטת של משלוחי טילי פטריוט מארה״ב מאז ספטמבר, מה שיוצר עומס כבד על יכולות ההגנה מפני טילים בליסטיים.",
+      "צי ארה״ב מאיץ בשנה את לוח הזמנים לפיתוח צוללת התקיפה מהדור הבא SSN(X), ובמקביל מבטל את תקופות התחזוקה לאחר מסירה לצוללות מסדרת וירג׳יניה כדי להגדיל את זמינות הצי.",
+      "סוכנות הרכש הצרפתית (DGA) הטילה על ArianeGroup מחקר לפיתוח טיל בליסטי קונבנציונלי לטווח של 2,500 ק״מ, המהווה שינוי משמעותי בדוקטרינת התקיפה העמוקה האירופית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Zelenskyy Reports Zero U.S. Patriot Missile Deliveries Since September",
+      "he": "זלנסקי מדווח: אפס משלוחי טילי פטריוט מארה״ב מאז ספטמבר"
+     },
+     "s": {
+      "en": "President Zelenskyy stated that Ukraine has not received any Patriot interceptors from the U.S. in three months, leaving air defenses vulnerable to Russian ballistic strikes.",
+      "he": "הנשיא זלנסקי הצהיר כי אוקראינה לא קיבלה מיירטי פטריוט מארה״ב מזה שלושה חודשים, מה שמותיר את מערך ההגנה האווירית חשוף לתקיפות בליסטיות רוסיות."
+     },
+     "what": {
+      "en": "In an interview with The Telegraph, President Volodymyr Zelenskyy confirmed that despite ongoing Russian aerial campaigns, the United States has failed to deliver Patriot air defense missiles since September 2026. This supply gap has significantly thinned Ukraine's multi-layered defense, particularly against high-speed ballistic threats that only the Patriot and SAMP/T systems can reliably intercept.",
+      "he": "בראיון ל-The Telegraph, אישר הנשיא ולודימיר זלנסקי כי למרות המערכה האווירית הרוסית המתמשכת, ארה״ב לא סיפקה טילי הגנה אווירית מסוג פטריוט מאז ספטמבר 2026. פער אספקה זה דילל משמעותית את ההגנה האווירית רב-שכבתית של אוקראינה, במיוחד נגד איומים בליסטיים מהירים שרק מערכות הפטריוט וה-SAMP/T מסוגלות ליירט באופן אמין."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Ukraine",
+      "item": "Patriot Interceptors",
+      "val": "Unknown",
+      "deal_date": "2026-09-01",
+      "rep_date": "2026-12-09",
+      "en": "seller: USA · buyer: Ukraine · item: Patriot Interceptors · val: Unknown · deal_date: 2026-09-01 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Patriot Interceptors · היקף: Unknown · תאריך: 2026-09-01 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The disclosure highlights a critical bottleneck in Western munitions production and political allocation, potentially forcing Ukraine to ration interceptors during peak winter strike periods.",
+      "he": "החשיפה מדגישה צוואר בקבוק קריטי בייצור התחמושת המערבי ובהקצאה הפוליטית, מה שעלול לאלץ את אוקראינה לבצע קיצוב במיירטים במהלך תקופות שיא של תקיפות בחורף."
+     },
+     "israel": {
+      "en": "Israel, as a major operator of Patriot (Yahalom) batteries, monitors global interceptor stockpiles closely, as U.S. prioritization of Ukraine or other theaters directly impacts regional availability.",
+      "he": "ישראל, כמפעילה מרכזית של סוללות פטריוט (יהלום), עוקבת מקרוב אחר מלאי המיירטים העולמי, שכן תעדוף אמריקאי לאוקראינה או לזירות אחרות משפיע ישירות על הזמינות האזורית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/zelenskyy-says-u-s-has-sent-ukraine-no-patriot-missiles-since-september-leaving-ballistic-defense-thin/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot",
+       "name_he": "MIM-104 פטריוט",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילי קרקע-אוויר",
+       "specs_en": "Capable of intercepting tactical ballistic missiles, cruise missiles, and advanced aircraft.",
+       "specs_he": "מסוגלת ליירט טילים בליסטיים טקטיים, טילי שיוט וכלי טיס מתקדמים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/05/Norway-to-provide-302-million-for-Ukraine-air-defence-package-including-Patriot-missiles-under-PURL.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KP",
+     "countryHe": "קוריאה הצפונית",
+     "type": "Missile Launch",
+     "typeHe": "שיגור טילים",
+     "h": {
+      "en": "Briefly noted: U.S. Pacific Command Monitors Fresh North Korean Ballistic Missile Launches",
+      "he": "בקצרה: פיקוד האוקיינוס השקט של ארה״ב עוקב אחר שיגורי טילים בליסטיים חדשים של קוריאה הצפונית"
+     },
+     "s": {
+      "en": "USPACOM confirmed awareness of multiple missile launches by the DPRK, coordinating with regional allies to assess the threat.",
+      "he": "פיקוד האוקיינוס השקט (USPACOM) אישר כי הוא מודע למספר שיגורי טילים על ידי קוריאה הצפונית, ומתאם עם בעלות ברית אזוריות להערכת האיום."
+     },
+     "src": [
+      {
+       "t": "USPACOM via X",
+       "u": "https://x.com/KomissarWhipla/status/2130765259229041037"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 38.9003,
+      "lng": 125.9096,
+      "label_en": "North Korea (Pyongyang / Missile General Bureau)",
+      "label_he": "צפון קוריאה (פיונגיאנג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-2300__a3",
+       "name_en": "Missile Launch",
+       "name_he": "שיגור טילים",
+       "manufacturer": "KP",
+       "country": "KP",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "U.S. Army MV-75 Tiltrotor Design Centered on Modular Open Systems Architecture",
+      "he": "תכנון ה-MV-75 Tiltrotor של צבא ארה״ב מתמקד בארכיטקטורת מערכות פתוחות מודולריות (MOSA)"
+     },
+     "s": {
+      "en": "The future MV-75 tiltrotor is being developed with a strict MOSA focus to enable rapid field upgrades and multi-mission flexibility.",
+      "he": "ה-MV-75 Tiltrotor העתידי מפותח עם דגש קפדני על MOSA כדי לאפשר שדרוגי שטח מהירים וגמישות רב-משימתית."
+     },
+     "what": {
+      "en": "The U.S. Army's MV-75 tiltrotor program is prioritizing Modular Open Systems Architecture (MOSA) to ensure the platform can integrate new sensors, electronic warfare suites, and AI-driven flight controls without proprietary hardware locks. This approach is designed to reduce long-term sustainment costs and accelerate the deployment of new capabilities in response to evolving battlefield threats.",
+      "he": "תוכנית ה-MV-75 Tiltrotor של צבא ארה״ב מתעדפת ארכיטקטורת מערכות פתוחות מודולריות (MOSA) כדי להבטיח שהפלטפורמה תוכל לשלב חיישנים חדשים, חליפות לוחמה אלקטרונית ובקרי טיסה מבוססי בינה מלאכותית ללא נעילת חומרה קניינית. גישה זו נועדה להפחית עלויות תחזוקה ארוכות טווח ולהאיץ את פריסת היכולות החדשות בתגובה לאיומים משתנים בשדה הקרב."
+     },
+     "figs": {
+      "seller": "Bell / Industry",
+      "buyer": "US Army",
+      "item": "MV-75 Tiltrotor Development",
+      "val": "Unknown",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Bell / Industry · buyer: US Army · item: MV-75 Tiltrotor Development · val: Unknown · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Bell / Industry · רוכש/מפעיל: US Army · מערכת/פרויקט: MV-75 Tiltrotor Development · היקף: Unknown · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "MOSA is becoming the standard for next-generation vertical lift, allowing the military to bypass traditional slow acquisition cycles for software and sensor upgrades.",
+      "he": "MOSA הופכת לתקן עבור הדור הבא של כלי טיס בעלי יכולת המראה ונחיתה אנכית, ומאפשרת לצבא לעקוף מחזורי רכש מסורתיים ואיטיים לצורך שדרוגי תוכנה וחיישנים."
+     },
+     "israel": {
+      "en": "Israeli defense firms like Elbit and IAI are global leaders in modular avionics and could potentially supply sub-systems for MOSA-compliant U.S. platforms.",
+      "he": "חברות ביטחוניות ישראליות כמו אלביט ותע״א הן מובילות עולמיות באוויוניקה מודולרית, ועשויות לספק תתי-מערכות עבור פלטפורמות אמריקאיות התואמות לתקן MOSA."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/how-the-armys-mv-75-tiltrotor-of-the-future-is-shaped-by-mosa/"
+      }
+     ],
+     "geo": {
+      "lat": 34.73,
+      "lng": -86.58,
+      "label_en": "Redstone Arsenal, Alabama, USA",
+      "label_he": "רדסטון ארסנל, אלבמה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MV-75 Tiltrotor",
+       "name_he": "MV-75 Tiltrotor",
+       "manufacturer": "Bell",
+       "country": "USA",
+       "category_en": "Next-Generation Vertical Lift",
+       "category_he": "כלי טיס בעל המראה אנכית מהדור הבא",
+       "specs_en": "MOSA-compliant; high-speed tiltrotor for transport and multi-mission roles.",
+       "specs_he": "תואם MOSA; כלי טיס בעל רוטור מוטה במהירות גבוהה לתובלה ומשימות מגוונות."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Bell-MH75-1-1024x768.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Bell via Breaking Defense",
+     "photo_credit_he": "תמונה: בל דרך Breaking Defense",
+     "photo_caption_en": "Concept art of the MV-75 tiltrotor highlighting its modular design.",
+     "photo_caption_he": "איור קונספט של ה-MV-75 בעל הרוטור המוצמד (Tiltrotor), המדגיש את התכנון המודולרי שלו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Operational Strike",
+     "typeHe": "תקיפה מבצעית",
+     "h": {
+      "en": "Briefly noted: Ukrainian Missile Strike Hits Atlant Aero Drone Factory in Taganrog",
+      "he": "בקצרה: תקיפת טילים אוקראינית פגעה במפעל הכטב״מים Atlant Aero בטאגאנרוג."
+     },
+     "s": {
+      "en": "Several missiles struck a workshop at the Atlant Aero factory in Taganrog, Russia, causing fatalities and disrupting drone production.",
+      "he": "מספר טילים פגעו בסדנה במפעל Atlant Aero בטאגאנרוג שברוסיה, וגרמו להרוגים ולשיבוש בייצור הכטב״מים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193546-rocket-attack-hits-military-factories-in-taganrog-with-fatalities-and-injuries-reported-by-media.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796844238-571.jpg",
+     "photo_outlet": "Ukrinform",
+     "update_of": {
+      "edition": "2026-12-09-1300",
+      "id": "C3",
+      "uid": "2026-12-09-1300__C3",
+      "date": "2026-12-09",
+      "h": {
+       "en": "Ukrainian Drone Attack Ignites Fire at Rosneft Oil Depot in Kuban",
+       "he": "תקיפת כטב״ם אוקראינית הציתה אש במסוף נפט של רוסנפט בקובין"
+      },
+      "prev_summary": {
+       "en": "OSINT reports suggested Ukrainian missile strikes on the Atlant Aero UAV plant in Taganrog and a drone attack on a Rosneft oil depot.",
+       "he": "דיווחים ברשתות ה-OSINT הצביעו על תקיפות טילים אוקראיניות במפעל המל״טים ״אטלנט ארו״ בטגנרוג ועל תקיפת כטב״מים במחסן דלק של רוסנפט."
+      },
+      "new_info": {
+       "en": "Official confirmation of the strike on the Atlant Aero factory indicates the attack caused fatalities and disrupted drone production.",
+       "he": "אישור רשמי לתקיפה במפעל ״אטלנט ארו״ מצביע על כך שהפגיעה גרמה לאבדות בנפש ושיבשה את ייצור המל״טים."
+      }
+     },
+     "geo": {
+      "lat": 55.9147,
+      "lng": 37.5316,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-2300__c2",
+       "name_en": "Operational Strike",
+       "name_he": "תקיפה מבצעית",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Border Security",
+     "typeHe": "ביטחון שוטף",
+     "h": {
+      "en": "Briefly noted: IDF Bolsters Syria Border Following Suspicious Movements",
+      "he": "בקצרה: צה״ל מתגבר כוחות בגבול סוריה בעקבות זיהוי תנועות חשודות."
+     },
+     "s": {
+      "en": "The IDF dispatched forces and bolstered the border following a fresh assessment of suspicious movements in southern Syria to rule out infiltration.",
+      "he": "צה״ל שיגר כוחות ותגבר את הגבול בעקבות הערכת מצב עדכנית ותנועות חשודות בדרום סוריה, במטרה לשלול חדירה."
+     },
+     "src": [
+      {
+       "t": "Emanuel Fabian via X",
+       "u": "https://x.com/manniefabian/status/2130769291444097327"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 32.0592,
+      "lng": 34.8552,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-2300__c3",
+       "name_en": "Border Security",
+       "name_he": "ביטחון שוטף",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Submarines",
+     "typeHe": "צוללות",
+     "h": {
+      "en": "U.S. Navy SSN(X) Next-Gen Attack Submarine Tracking One Year Ahead of Schedule",
+      "he": "תוכנית צוללת התקיפה מהדור הבא SSN(X) של צי ארה״ב מקדימה את לוח הזמנים בשנה."
+     },
+     "s": {
+      "en": "The SSN(X) program is progressing faster than anticipated, potentially entering service earlier to counter growing undersea threats.",
+      "he": "תוכנית ה-SSN(X) מתקדמת מהר מהצפוי ועשויה להיכנס לשירות מוקדם מהמתוכנן כדי להתמודד עם איומים תת-ימיים גוברים."
+     },
+     "what": {
+      "en": "The U.S. Navy's next-generation nuclear-powered attack submarine, SSN(X), is currently tracking approximately one year ahead of its original development schedule. This acceleration is attributed to streamlined design processes and early integration of advanced propulsion and sensor technologies. The SSN(X) is designed to prioritize speed, stealth, and payload capacity to maintain undersea dominance against peer adversaries.",
+      "he": "צוללת התקיפה הגרעינית מהדור הבא של צי ארה״ב, SSN(X), מקדימה כעת את לוח הזמנים המקורי שלה בכשנה. האצה זו מיוחסת לתהליכי תכנון יעילים ושילוב מוקדם של טכנולוגיות הנעה וחיישנים מתקדמות. ה-SSN(X) תוכננה לתעדף מהירות, חמקנות וקיבולת חימוש כדי לשמור על עליונות תת-ימית מול יריבים שווי-כוח."
+     },
+     "figs": {
+      "seller": "US Navy / Industry",
+      "buyer": "US Navy",
+      "item": "SSN(X) Development",
+      "val": "Unknown",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: US Navy / Industry · buyer: US Navy · item: SSN(X) Development · val: Unknown · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: US Navy / Industry · רוכש/מפעיל: US Navy · מערכת/פרויקט: SSN(X) Development · היקף: Unknown · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Early delivery of the SSN(X) is vital as the current Virginia-class production faces delays and the older Los Angeles-class fleet nears retirement.",
+      "he": "מסירה מוקדמת של ה-SSN(X) חיונית, שכן ייצור צוללות הווירג׳יניה הנוכחי מתמודד עם עיכובים וצי צוללות הלוס אנג׳לס הוותיק מתקרב ליציאה משירות."
+     },
+     "israel": {
+      "en": "Israel's submarine fleet (Dolphin-class) shares the strategic goal of undersea stealth and long-range strike, though on a conventional scale compared to the U.S. nuclear fleet.",
+      "he": "צי הצוללות של ישראל (מסדרת דולפין) שותף ליעד האסטרטגי של חמקנות תת-ימית ותקיפה ארוכת טווח, אם כי בקנה מידה קונבנציונלי בהשוואה לצי הגרעיני האמריקאי."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2130766144512389141"
+      }
+     ],
+     "geo": {
+      "lat": 41.35,
+      "lng": -72.09,
+      "label_en": "Groton, Connecticut, USA",
+      "label_he": "גרוטון, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "SSN(X)",
+       "name_he": "SSN(X)",
+       "manufacturer": "General Dynamics Electric Boat / HII",
+       "country": "USA",
+       "category_en": "Next-Generation Attack Submarine",
+       "category_he": "צוללת תקיפה מהדור הבא",
+       "specs_en": "Nuclear-powered; optimized for high-speed blue water operations and stealth.",
+       "specs_he": "מונעת גרעינית; מותאמת למבצעים במים עמוקים במהירות גבוהה וחמקנות."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/11/SSN_X_render.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Maintenance",
+     "typeHe": "תחזוקה ימית",
+     "h": {
+      "en": "U.S. Navy Eliminates Post-Shakedown Availability for Most Virginia-Class Submarines",
+      "he": "צי ארה״ב מבטל את תקופת התחזוקה לאחר מסירה (Post-Shakedown Availability) לרוב צוללות הווירג׳יניה."
+     },
+     "s": {
+      "en": "The Navy is waiving post-shakedown availability (PSA) to accelerate the deployment of new Virginia-class submarines to active duty.",
+      "he": "הצי האמריקני מוותר על תקופת התיקונים שלאחר ההרצה (PSA) כדי להאיץ את הכנסתן של צוללות הווירג׳יניה החדשות לשירות מבצעי."
+     },
+     "what": {
+      "en": "Vice Adm. Rick Seif announced that the U.S. Navy is eliminating the 'post-shakedown availability' (PSA) maintenance period for most new Virginia-class submarines. Traditionally, PSA is a months-long period where a new vessel returns to the shipyard to fix issues identified during initial trials. By waiving this, the Navy aims to get submarines into the hands of operational commanders faster to meet global demand.",
+      "he": "סגן אדמירל ריק סייף הודיע כי צי ארה״ב מבטל את תקופת התחזוקה המכונה 'Post-Shakedown Availability' (PSA) עבור רוב צוללות הווירג׳יניה החדשות. באופן מסורתי, מדובר בתקופה בת מספר חודשים שבה כלי שיט חדש חוזר למספנה לתיקון ליקויים שהתגלו בניסויים הראשוניים. באמצעות ויתור על הליך זה, הצי שואף להעביר את הצוללות לידי המפקדים בשטח במהירות רבה יותר, כדי לענות על הצרכים המבצעיים הגלובליים."
+     },
+     "figs": {
+      "seller": "US Navy",
+      "buyer": "Operational Fleet",
+      "item": "Virginia-class Submarines",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: US Navy · buyer: Operational Fleet · item: Virginia-class Submarines · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: US Navy · רוכש/מפעיל: Operational Fleet · מערכת/פרויקט: Virginia-class Submarines · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "This policy change reflects an urgent need for hull availability in contested waters, prioritizing immediate operational presence over perfect post-delivery refinement.",
+      "he": "שינוי מדיניות זה משקף צורך דחוף בזמינות כלי שיט בזירות לחימה, תוך העדפת נוכחות מבצעית מיידית על פני השלמת תהליכי שכלול לאחר המסירה."
+     },
+     "israel": {
+      "en": "The U.S. Navy's submarine availability directly impacts the security umbrella in the Eastern Mediterranean and Red Sea, where Virginia-class subs often operate.",
+      "he": "זמינות הצוללות של צי ארה״ב משפיעה ישירות על מעטפת ההגנה במזרח התיכון ובים האדום, זירות שבהן פועלות לעיתים קרובות צוללות מסדרת וירג׳יניה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/"
+      }
+     ],
+     "geo": {
+      "lat": 36.94,
+      "lng": -76.32,
+      "label_en": "Naval Station Norfolk, USA",
+      "label_he": "בסיס הצי נורפולק, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-class Submarine",
+       "name_he": "צוללת מסדרת וירג׳יניה",
+       "manufacturer": "General Dynamics Electric Boat / HII",
+       "country": "USA",
+       "category_en": "Nuclear Attack Submarine",
+       "category_he": "צוללת תקיפה גרעינית",
+       "specs_en": "Advanced stealth; Tomahawk VLS; specialized for littoral and deep-water missions.",
+       "specs_he": "חמקנות מתקדמת; משגרי טומהוק; מותאמת למשימות במים רדודים ועמוקים."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260328-N-TV979-1719.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defense News"
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "Briefly noted: USS Zumwalt (DDG 1000) Departs Pascagoula Following Post-Delivery Work",
+      "he": "בקצרה: המשחתת USS Zumwalt (DDG 1000) עוזבת את פסקגולה לאחר סיום עבודות התאמה"
+     },
+     "s": {
+      "en": "The lead ship of the Zumwalt-class destroyers has departed Mississippi following the completion of critical post-delivery upgrades.",
+      "he": "הספינה המובילה מסדרת המשחתות 'זומוואלט' עזבה את מיסיסיפי לאחר השלמת שדרוגים קריטיים שלאחר המסירה."
+     },
+     "src": [
+      {
+       "t": "WarshipCam via X",
+       "u": "https://x.com/KomissarWhipla/status/2130761718296936629"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZGlKyMWkAA_Ks9.jpg?name=orig",
+     "photo_outlet": "WarshipCam via X",
+     "geo": {
+      "lat": 38.8158,
+      "lng": -76.8804,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-2300__d3",
+       "name_en": "Naval Platforms",
+       "name_he": "פלטפורמות ימיות",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 4 briefly noted.",
+     "Country focus: Germany (via ArianeGroup/DGA context), USA (Naval/Space), Ukraine (Air Defense), France (Strike)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 4 בקצרה.",
+     "מיקוד מדינות: גרמניה (דרך הקשר ArianeGroup/DGA), ארה״ב (צי/חלל), אוקראינה (הגנה אווירית), צרפת (תקיפה)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "U.S. Patriot production rates and potential emergency transfers to Ukraine.",
+     "French ArianeGroup study milestones for the 2,500km ballistic missile.",
+     "DPRK missile flight profiles and regional interceptor readiness.",
+     "U.S. Navy maintenance policy impacts on Virginia-class reliability."
+    ],
+    "he": [
+     "קצבי ייצור הפטריוט בארה״ב והעברות חירום פוטנציאליות לאוקראינה.",
+     "אבני דרך במחקר ArianeGroup הצרפתי עבור הטיל הבליסטי לטווח 2,500 ק״מ.",
+     "פרופילי הטיסה של טילי קוריאה הצפונית ומוכנות המיירטים האזורית.",
+     "השפעות מדיניות התחזוקה של צי ארה״ב על אמינות צוללות הווירג׳יניה."
+    ]
+   },
+   "edition_key": "2026-12-09-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/05/Norway-to-provide-302-million-for-Ukraine-air-defence-package-including-Patriot-missiles-under-PURL.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Norway will allocate approximately $302 million to a new support package for Ukraine systems and is intended to strengthen Ukraine’s protection against aerial threats.",
+     "caption_he": "זלנסקי מדווח: אפס משלוחי טילי פטריוט מארה״ב מאז ספטמבר",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "MIM-104 Patriot missile system launcher",
+     "context_reason": "The image depicts a Patriot missile launcher, which is the exact military system discussed in the article regarding air defense shortages.",
+     "dimensions": "900x507",
+     "local_src": "img/2026-12-09-2300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/10/0703f47c-954b-4c19-803a-a70366cfa403_ecccd604.jpg?itok=h1Ktgc3s&v=1796845684",
+     "outlet": "South China Morning Post",
+     "caption_en": "UPDATE: U.S. Air Force Confirms 2027 Target for Orbital Space Weapon Test",
+     "caption_he": "עדכון: חיל האוויר של ארה״ב מאשר יעד ל-2027 לניסוי בנשק חלל מסלולי",
+     "credit_en": "Photo via South China Morning Post",
+     "credit_he": "תמונה דרך South China Morning Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Official US government presentation boards depicting space-based missile defense systems",
+     "context_reason": "The image shows official US government briefing materials regarding space-based defense capabilities, which is directly relevant to the context of orbital space weapon development and policy.",
+     "dimensions": "1200x630",
+     "local_src": "img/2026-12-09-2300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Bell-MH75-1-1024x768.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Concept art of the MV-75 tiltrotor highlighting its modular design.",
+     "caption_he": "איור קונספט של ה-MV-75 בעל הרוטור המוצמד (Tiltrotor), המדגיש את התכנון המודולרי שלו.",
+     "credit_en": "Photo: Bell via Breaking Defense",
+     "credit_he": "תמונה: בל דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Personnel inside an MV-75 tiltrotor flight simulator or cockpit evaluation station",
+     "context_reason": "The image depicts personnel conducting a user evaluation of the MV-75 system, which directly aligns with the story context regarding the development and testing of the aircraft.",
+     "dimensions": "1024x768",
+     "local_src": "img/2026-12-09-2300/B1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796844238-571.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Rocket attack hits military factories in Taganrog, with fatalities and injuries reported by media",
+     "caption_he": "בקצרה: תקיפת טילים אוקראינית פגעה במפעל הכטב״מים Atlant Aero בטאגאנרוג.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Large plume of smoke rising from an industrial or urban site",
+     "context_reason": "The image depicts a large smoke plume consistent with the aftermath of a missile strike on an industrial facility, directly supporting the story of the attack on the Atlant Aero factory.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-2300/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/11/SSN_X_render.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Concept rendering of the U.S. Navy SSN(X) next-generation nuclear-powered attack submarine",
+     "caption_he": "תוכנית צוללת התקיפה מהדור הבא SSN(X) של צי ארה״ב מקדימה את לוח הזמנים בשנה.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Concept rendering of the SSN(X) next-generation attack submarine",
+     "context_reason": "The image is an official U.S. Navy concept rendering of the specific submarine program discussed in the article.",
+     "dimensions": "1280x668",
+     "local_src": "img/2026-12-09-2300/D1.jpg"
+    },
+    "D2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260328-N-TV979-1719.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US Navy to eliminate ‘most’ post-shakedown availability for Virginia-class subs",
+     "caption_he": "צי ארה״ב מבטל את תקופת התחזוקה לאחר מסירה (Post-Shakedown Availability) לרוב צוללות הווירג׳יניה.",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Virginia-class submarine alongside USS Constitution",
+     "context_reason": "The image features a US Navy Virginia-class submarine, which is the exact subject of the article.",
+     "dimensions": "1600x1057",
+     "local_src": "img/2026-12-09-2300/D2.jpg"
+    },
+    "D3": {
+     "url": "https://pbs.twimg.com/media/HZGlKyMWkAA_Ks9.jpg?name=orig",
+     "outlet": "WarshipCam via X",
+     "caption_en": "USS Zumwalt (DDG 1000) Zumwalt-class guided missile destroyer leaving Pascagoula, Mississippi after having been delivered back to the Navy after 3-year modernization - December 3, 2026     SRC: FB- HII\n\nOther ships in the background (right ",
+     "caption_he": "בקצרה: המשחתת USS Zumwalt (DDG 1000) עוזבת את פסקגולה לאחר סיום עבודות התאמה",
+     "credit_en": "Photo via WarshipCam via X",
+     "credit_he": "תמונה דרך WarshipCam via X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "USS Zumwalt (DDG 1000) departing a shipyard",
+     "context_reason": "The image clearly shows the USS Zumwalt (DDG 1000) departing a shipyard, which directly corresponds to the story headline and summary.",
+     "dimensions": "1600x1078",
+     "local_src": "img/2026-12-09-2300/D3.jpg"
+    }
+   }
+  },
   "2026-12-09-2200": {
    "date": "2026-12-09",
    "slot": "2200",
@@ -8970,6 +9714,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability"
       },
       {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/franzoesische-dga-vergibt-risikominimierungsstudie-fuer-konventionelle-ballistische-rakete-an-arianegroup/"
+      },
+      {
        "t": "ArianeGroup",
        "u": "https://www.ariane.group/actualite/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/"
       },
@@ -9001,10 +9749,11 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏מפתחת: ArianeGroup • קונה: סוכנות הרכש הצרפתית DGA • פריט: מחקר דו-שנתי (ELR) לטיל בליסטי קונבנציונלי דו-שלבי (>2,500 ק״מ) • שווי: לא פורסם • לו״ז: חוזה מימוש ב-‪2028‬, כשירות ב-‪2035–2036‬ • תאריך דיווח: ‪09.12.2026‬."
       }
      ],
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-09-2100",
-      "2026-12-09-2200"
+      "2026-12-09-2200",
+      "2026-12-09-2300"
      ],
      "_all_countries": [
       "fr"
@@ -9030,6 +9779,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-09-2200"
+      },
+      {
+       "h": {
+        "en": "France Commissions ArianeGroup for 2,500km Conventional Ballistic Missile Study",
+        "he": "צרפת הטילה על ArianeGroup לבצע מחקר לפיתוח טיל בליסטי קונבנציונלי לטווח 2,500 ק״מ."
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-09-2300"
       }
      ]
     },
@@ -17761,7 +18518,7 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "המזכיר מיינק הצהיר כי ארה״ב בוחנת באופן פעיל נשק בחלל, תוך ציון החשיבות האסטרטגית של אזורים כלכליים במסלול. אישור זה מגיע בעקבות דיווחים על האצה מהירה של סין ביכולות צבאיות מבוססות חלל."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "US Air Force",
       "buyer": "USAF",
       "item": "Space-based weapons",
       "val": "N/A",
@@ -17782,6 +18539,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/"
+      },
+      {
+       "t": "South China Morning Post",
+       "u": "https://www.scmp.com/news/world/united-states-canada/article/3377491/us-plans-space-weapon-test-2027-air-force-chief-says?utm_medium=Social&utm_source=Twitter#Echobox=1796847265"
       }
      ],
      "geo": {
@@ -17812,7 +18573,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-2300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Air Force Secretary Troy Meink confirmed the U.S. has initiated space-based weapons testing. The move is framed as necessary to secure access to critical orbital economic zones.",
+      "The U.S. Air Force Chief confirmed a 2027 timeline for testing new orbital space weapons, accelerating the 'Project Pericles' framework.",
+      "The U.S. Air Force Chief of Staff has formally announced plans to conduct a major space weapon test in 2027. This follows the recent disclosure of 'Project Pericles,' a strategic initiative aimed at maintaining orbital superiority. The test is expected to vali"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: U.S. Air Force Confirms 2027 Target for Orbital Space Weapon Test",
+        "he": "עדכון: חיל האוויר של ארה״ב מאשר יעד ל-2027 לניסוי בנשק חלל מסלולי"
+       },
+       "t": "South China Morning Post",
+       "edition": "2026-12-09-2300"
+      }
+     ]
     },
     {
      "id": "D1",
