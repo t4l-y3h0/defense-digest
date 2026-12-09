@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0500",
+ "updated_at": "2026-12-09-0600",
  "dates": [
+  "2026-12-09-0600",
   "2026-12-09-0500",
   "2026-12-09-0400",
   "2026-12-09-0300",
@@ -4951,6 +4952,247 @@
   }
  ],
  "digests": {
+  "2026-12-09-0600": {
+   "date": "2026-12-09",
+   "slot": "0600",
+   "wstart": "2026-12-09T03:03:00Z",
+   "wend": "2026-12-09T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Russian Air Force reports loss of military aircraft during operations against Ukraine.",
+      "Japan advances design of Aegis System Equipped Vessel (ASEV) with high-profile superstructure.",
+      "U.S. Navy readiness concerns mount following years of extended deployments."
+     ],
+     "he": [
+      "חיל האוויר הרוסי מדווח על אובדן כלי טיס צבאי במהלך פעילות מבצעית מול אוקראינה.",
+      "יפן מקדמת את תכנון ספינת ה-Aegis (ASEV) בעלת מבנה-על גבוה במיוחד.",
+      "חששות גוברים בצי ארה״ב בנוגע למוכנות המבצעית לאחר שנים של פריסות ממושכות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Military Aircraft",
+     "typeHe": "כלי טיס צבאי",
+     "h": {
+      "en": "Russian Air Force Telegram Channel Reports Missing Aircraft",
+      "he": "ערוץ טלגרם המקושר לחיל האוויר הרוסי מדווח על כלי טיס נעדר."
+     },
+     "s": {
+      "en": "A Telegram channel linked to the Russian Air Force suggested the loss of a military aircraft during operations against Ukraine. The post stated that a plane has gone missing and the crew is currently being searched for.",
+      "he": "ערוץ טלגרם המקושר לחיל האוויר הרוסי רמז על אובדן כלי טיס צבאי במהלך פעילות מול אוקראינה. בפוסט צוין כי מטוס נעלם וכי מתבצעות סריקות אחר הצוות."
+     },
+     "what": {
+      "en": "The FighterBomber Telegram channel, known for its links to the Russian Air Force, published an ambiguous statement regarding a missing aircraft. No specific model or location was provided, but the context implies an operational loss in the ongoing conflict with Ukraine.",
+      "he": "ערוץ הטלגרם FighterBomber, הידוע בקשריו לחיל האוויר הרוסי, פרסם הודעה מעורפלת בנוגע לכלי טיס נעדר. לא צוין דגם ספציפי או מיקום, אך ההקשר מרמז על אובדן מבצעי בעימות המתמשך מול אוקראינה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Military Aircraft",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "item: Military Aircraft · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Military Aircraft · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The loss of additional airframes further strains the Russian Aerospace Forces' limited inventory during high-intensity operations.",
+      "he": "אובדן כלי טיס נוספים מעיק על המלאי המוגבל של חיל האוויר הרוסי במהלך לחימה בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "No direct connection to Israel.",
+      "he": "אין קשר ישיר לישראל."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2130507171427143723"
+      }
+     ],
+     "geo": {
+      "lat": 55.75,
+      "lng": 37.61,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0600__b1",
+       "name_en": "Military Aircraft",
+       "name_he": "Military Aircraft (כלי טיס צבאי)",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: Military Aircraft · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "מערכת/פרויקט: Military Aircraft · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZEU-xeWMAA9ZF_.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "FighterBomber Telegram post regarding missing aircraft.",
+     "photo_caption_he": "פוסט בטלגרם של FighterBomber בנוגע לכלי הטיס הנעדר.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Naval Vessel",
+     "typeHe": "כלי שיט",
+     "h": {
+      "en": "Japan Maritime Self-Defense Force Reveals Aegis Vessel Design",
+      "he": "חיל ההגנה הימי של יפן חושף את תכנון ספינת ה-Aegis."
+     },
+     "s": {
+      "en": "The Japan Maritime Self-Defense Force's Aegis System Equipped Vessel (ASEV) design features a notably tall superstructure and mast. This configuration is intended to optimize the integration of advanced radar and sensor suites.",
+      "he": "תכנון ספינת ה-Aegis (ASEV) של חיל ההגנה הימי של יפן כולל מבנה-על ותורן גבוהים במיוחד. תצורה זו נועדה לייעל את שילוב מערכות המכ״ם והחיישנים המתקדמות."
+     },
+     "what": {
+      "en": "Recent imagery and analysis indicate that the ASEV design prioritizes a high-profile superstructure to accommodate the Aegis combat system's radar arrays, reflecting Japan's focus on long-range ballistic missile defense.",
+      "he": "ניתוח ותמונות עדכניות מצביעים על כך שתכנון ה-ASEV מתעדף מבנה-על בעל פרופיל גבוה כדי להכיל את מערכי המכ״ם של מערכת ה-Aegis, דבר המשקף את המיקוד של יפן בהגנה מפני טילים בליסטיים לטווח ארוך."
+     },
+     "figs": {
+      "seller": "Mitsubishi Heavy Industries",
+      "buyer": "JMSDF",
+      "item": "ASEV",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Mitsubishi Heavy Industries · buyer: JMSDF · item: ASEV · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Mitsubishi Heavy Industries · רוכש/מפעיל: JMSDF · מערכת/פרויקט: ASEV · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The ASEV is critical to Japan's strategy to counter regional missile threats, providing a mobile, sea-based intercept capability.",
+      "he": "ספינת ה-ASEV קריטית לאסטרטגיה של יפן להתמודדות עם איומי טילים אזוריים, ומספקת יכולת יירוט ניידת מבוססת ים."
+     },
+     "israel": {
+      "en": "Israel maintains close defense technology ties with Japan, particularly in radar and sensor integration.",
+      "he": "ישראל מקיימת קשרי טכנולוגיה ביטחונית הדוקים עם יפן, בדגש על תחומי המכ״ם ושילוב חיישנים."
+     },
+     "src": [
+      {
+       "t": "CollinSLKoh",
+       "u": "https://x.com/CollinSLKoh/status/2130498967561765110"
+      }
+     ],
+     "geo": {
+      "lat": 35.67,
+      "lng": 139.65,
+      "label_en": "Tokyo, Japan",
+      "label_he": "טוקיו, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "Aegis Combat System",
+       "name_he": "מערכת לחימה Aegis",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לחימה ימית",
+       "specs_en": "Integrated naval weapons system for air and missile defense.",
+       "specs_he": "מערכת נשק ימית משולבת להגנה אווירית וטילים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZBEbU9bAAAG6hy.jpg?name=orig",
+     "photo_outlet": "CollinSLKoh",
+     "photo_credit_en": "Photo: CollinSLKoh via X",
+     "photo_credit_he": "תמונה: CollinSLKoh דרך X",
+     "photo_caption_en": "Conceptual layout of the ASEV superstructure.",
+     "photo_caption_he": "מתווה קונספטואלי של מבנה-העל של ה-ASEV.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Russian Air Force operational status reports.",
+     "Track Japan's ASEV construction milestones.",
+     "Assess U.S. Navy fleet readiness reports.",
+     "Monitor sovereign AI defense integration trends."
+    ],
+    "he": [
+     "מעקב אחר דוחות סטטוס מבצעי של חיל האוויר הרוסי.",
+     "מעקב אחר אבני דרך בבניית ה-ASEV של יפן.",
+     "הערכת דוחות מוכנות הצי של ארה״ב.",
+     "מעקב אחר מגמות שילוב בינה מלאכותית ריבונית בהגנה."
+    ]
+   },
+   "edition_key": "2026-12-09-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZEU-xeWMAA9ZF_.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "FighterBomber Telegram post regarding missing aircraft.",
+     "caption_he": "פוסט בטלגרם של FighterBomber בנוגע לכלי הטיס הנעדר.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Screenshot of a Telegram post from the Fighterbomber channel regarding a missing aircraft",
+     "context_reason": "The image is a direct screenshot of the primary source material mentioned in the story, providing context for the reported event.",
+     "dimensions": "1200x808",
+     "local_src": "img/2026-12-09-0600/B1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZBEbU9bAAAG6hy.jpg?name=orig",
+     "outlet": "CollinSLKoh",
+     "caption_en": "Conceptual layout of the ASEV superstructure.",
+     "caption_he": "מתווה קונספטואלי של מבנה-העל של ה-ASEV.",
+     "credit_en": "Photo: CollinSLKoh via X",
+     "credit_he": "תמונה: CollinSLKoh דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Construction of the Japan Maritime Self-Defense Force Aegis System Equipped Vessel (ASEV) superstructure",
+     "context_reason": "The image shows the actual construction site of the ASEV, specifically highlighting the tall superstructure and mast design discussed in the article.",
+     "dimensions": "1200x1600",
+     "local_src": "img/2026-12-09-0600/D1.jpg"
+    }
+   }
+  },
   "2026-12-09-0500": {
    "date": "2026-12-09",
    "slot": "0500",
