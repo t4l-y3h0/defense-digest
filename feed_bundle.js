@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0800",
+ "updated_at": "2026-12-09-0900",
  "dates": [
+  "2026-12-09-0900",
   "2026-12-09-0800",
   "2026-12-09-0700",
   "2026-12-09-0600",
@@ -4954,6 +4955,436 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-0900": {
+   "date": "2026-12-09",
+   "slot": "0900",
+   "wstart": "2026-12-09T06:03:00Z",
+   "wend": "2026-12-09T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "South Korea approves acquisition strategy for Jangbogo-N nuclear-powered submarine program.",
+      "Latvia mandates security scans for all vehicles entering from Russia.",
+      "IDF Chief of Staff emphasizes the critical role of NCOs in maintaining force readiness."
+     ],
+     "he": [
+      "דרום קוריאה אישרה את אסטרטגיית הרכש לתוכנית הצוללות הגרעיניות מסדרת Jangbogo-N.",
+      "לטביה מחייבת ביצוע סריקות ביטחוניות לכל כלי הרכב הנכנסים משטח רוסיה.",
+      "הרמטכ״ל הדגיש את תפקידם הקריטי של הנגדים בשמירה על כשירות צה״ל."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Submarine",
+     "typeHe": "צוללת",
+     "h": {
+      "en": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
+      "he": "דרום קוריאה אישרה את אסטרטגיית הרכש הבסיסית לצוללת הגרעינית מסדרת Jangbogo-N."
+     },
+     "s": {
+      "en": "South Korea's DAPA has approved the acquisition roadmap for the Jangbogo-N nuclear-powered submarine. The program targets a 2027 launch with service entry expected in the late 2030s.",
+      "he": "מינהל הרכש הביטחוני (DAPA) של דרום קוריאה אישר את מפת הדרכים לרכש הצוללת הגרעינית מסדרת Jangbogo-N. התוכנית מכוונת להשקה ב-2027 וכניסה לשירות בסוף שנות ה-30."
+     },
+     "what": {
+      "en": "The Defense Acquisition Program Administration (DAPA) finalized the strategy for the Jangbogo-N, marking a significant shift in South Korean naval capabilities toward nuclear propulsion to counter regional threats.",
+      "he": "מינהל הרכש הביטחוני (DAPA) סיכם את האסטרטגיה עבור פרויקט Jangbogo-N, מהלך המציין שינוי משמעותי ביכולות הימיות של דרום קוריאה לעבר הנעה גרעינית כמענה לאיומים אזוריים."
+     },
+     "figs": {
+      "seller": "Hanwha Ocean / HD Hyundai",
+      "buyer": "ROK Navy",
+      "item": "Jangbogo-N Submarine",
+      "val": "TBD",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Hanwha Ocean / HD Hyundai · buyer: ROK Navy · item: Jangbogo-N Submarine · val: TBD · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Hanwha Ocean / HD Hyundai · רוכש/מפעיל: ROK Navy · מערכת/פרויקט: Jangbogo-N Submarine · היקף: TBD · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Nuclear propulsion provides extended endurance and stealth, essential for long-term maritime surveillance and deterrence in the Indo-Pacific.",
+      "he": "הנעה גרעינית מספקת טווח שהייה וחמקנות משופרים, החיוניים למשימות מעקב ימי ארוכות טווח ולהרתעה באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "No direct Israeli involvement; however, Israeli naval sensor and combat management system expertise remains a benchmark for regional submarine modernization.",
+      "he": "אין מעורבות ישראלית ישירה; עם זאת, המומחיות הישראלית במערכות ניהול קרב וחיישנים ימיים נותרה אמת מידה למודרניזציה של צוללות במדינות שונות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/"
+      }
+     ],
+     "geo": {
+      "lat": 37.5665,
+      "lng": 126.978,
+      "label_en": "Seoul, South Korea",
+      "label_he": "סיאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0900__d1",
+       "name_en": "Jangbogo-N Submarine",
+       "name_he": "Jangbogo-N Submarine (צוללת)",
+       "manufacturer": "Hanwha Ocean / HD Hyundai",
+       "country": "KR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Hanwha Ocean / HD Hyundai · buyer: ROK Navy · item: Jangbogo-N Submarine · val: TBD · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "יצרן/ספק: Hanwha Ocean / HD Hyundai · רוכש/מפעיל: ROK Navy · מערכת/פרויקט: Jangbogo-N Submarine · היקף: TBD · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/05/Model-for-KSS-N.png",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "Jangbogo-N concept rendering.",
+     "photo_caption_he": "הדמיית קונספט של צוללת מסדרת Jangbogo-N.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LV",
+     "countryHe": "לטביה",
+     "type": "Border Security",
+     "typeHe": "אבטחת גבולות",
+     "h": {
+      "en": "Latvia Implements Mandatory Security Scans for Vehicles Entering from Russia",
+      "he": "לטביה מחילה חובת סריקות ביטחוניות על כלי רכב הנכנסים משטח רוסיה."
+     },
+     "s": {
+      "en": "Latvia's Ministry of the Interior has mandated security scans for all vehicles crossing the Russian border as of December 8. This measure aims to tighten border control amid heightened regional tensions.",
+      "he": "משרד הפנים הלטבי הורה על ביצוע סריקות ביטחוניות לכל כלי הרכב החוצים את הגבול הרוסי החל מה-8 בדצמבר. הצעד נועד להדק את הפיקוח בגבול על רקע המתיחות האזורית."
+     },
+     "what": {
+      "en": "The new protocol requires comprehensive scanning of all incoming traffic from Russia to detect illicit materials or unauthorized personnel, reflecting a broader NATO effort to secure the eastern flank.",
+      "he": "הפרוטוקול החדש מחייב סריקה מקיפה של כל התנועה הנכנסת מרוסיה כדי לאתר חומרים אסורים או גורמים לא מורשים, ומשקף מאמץ רחב של נאט״ו לאבטחת האגף המזרחי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Latvian Border Guard",
+      "item": "Security Scanning Infrastructure",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "buyer: Latvian Border Guard · item: Security Scanning Infrastructure · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: משמר הגבול הלטבי · מערכת/פרויקט: תשתית סריקה ביטחונית · תאריך עסקה: 08/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "Enhanced border security is critical for preventing hybrid threats and ensuring the integrity of the NATO-Russia border.",
+      "he": "אבטחת גבולות מוגברת היא קריטית למניעת איומים היברידיים ולהבטחת שלמות הגבול בין נאט״ו לרוסיה."
+     },
+     "israel": {
+      "en": "Israeli border security technology, including advanced scanning and AI-driven surveillance, is frequently utilized by European partners for similar border hardening projects.",
+      "he": "טכנולוגיות אבטחת גבולות ישראליות, לרבות מערכות סריקה מתקדמות ומעקב מבוסס בינה מלאכותית, משמשות לעיתים קרובות שותפות אירופיות בפרויקטים דומים לביצור גבולות."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2130543959361417285"
+      }
+     ],
+     "geo": {
+      "lat": 56.8796,
+      "lng": 24.6032,
+      "label_en": "Latvia-Russia Border",
+      "label_he": "גבול לטביה-רוסיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0900__a1",
+       "name_en": "Security Scanning Infrastructure",
+       "name_he": "Security Scanning Infrastructure (אבטחת גבולות)",
+       "manufacturer": "LV",
+       "country": "LV",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: Latvian Border Guard · item: Security Scanning Infrastructure · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: משמר הגבול הלטבי · מערכת/פרויקט: תשתית סריקה ביטחונית · תאריך עסקה: 08/12/2026 · תאריך דיווח: 09/12/2026"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZE2cJWWgAAJxrt.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Latvian border crossing point.",
+     "photo_caption_he": "מעבר גבול לטבי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Military Personnel",
+     "typeHe": "כוח אדם צבאי",
+     "h": {
+      "en": "IDF Chief of Staff Honors NCOs, Emphasizing Force Readiness",
+      "he": "הרמטכ״ל בטקס הוקרה לנגדים: ״אתם מבטיחים את עתיד צה״ל״"
+     },
+     "s": {
+      "en": "IDF Chief of Staff Lt. Gen. Herzi Halevi addressed NCOs at an awards ceremony, highlighting their essential role in maintaining the operational readiness and long-term strength of the IDF.",
+      "he": "הרמטכ״ל, רב-אלוף הרצי הלוי, נשא דברים בטקס הענקת פרסים לנגדים, והדגיש את תפקידם החיוני בשמירה על הכשירות המבצעית ועוצמתו ארוכת הטווח של צה״ל."
+     },
+     "what": {
+      "en": "During the ceremony, the Chief of Staff emphasized that the daily work of NCOs is the foundation of the IDF's ability to maintain its technological and operational edge.",
+      "he": "במהלך הטקס הדגיש הרמטכ״ל כי עבודתם היומיומית של הנגדים מהווה את הבסיס ליכולתו של צה״ל לשמר את יתרונו הטכנולוגי והמבצעי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "IDF",
+      "item": "NCO Excellence Award",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: IDF · item: NCO Excellence Award · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: IDF · מערכת/פרויקט: NCO Excellence Award · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The professionalization of the NCO corps is a strategic priority for the IDF to manage complex, multi-domain warfare systems.",
+      "he": "מקצוענות מערך הנגדים היא עדיפות אסטרטגית עבור צה״ל לצורך ניהול מערכות לחימה מורכבות ורב-זירתיות."
+     },
+     "israel": {
+      "en": "Direct IDF internal policy and personnel development.",
+      "he": "הנחיית מדיניות פנימית ופיתוח כוח אדם בצה״ל."
+     },
+     "src": [
+      {
+       "t": "idfonline",
+       "u": "https://x.com/idfonline/status/2130552670901428444"
+      }
+     ],
+     "geo": {
+      "lat": 31.92,
+      "lng": 34.85,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0900__b1",
+       "name_en": "NCO Excellence Award",
+       "name_he": "NCO Excellence Award (כוח אדם צבאי)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: IDF · item: NCO Excellence Award · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: IDF · מערכת/פרויקט: NCO Excellence Award · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZE-W-3XAAAeSck.jpg",
+     "photo_outlet": "idfonline",
+     "photo_credit_en": "Photo: idfonline via X",
+     "photo_credit_he": "תמונה: idfonline דרך X",
+     "photo_caption_en": "IDF Chief of Staff at the NCO awards ceremony.",
+     "photo_caption_he": "הרמטכ״ל בטקס הענקת אותות הצטיינות לנגדים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Russian Drone Strikes Cause Fires in Chernivtsi and Kirovohrad Regions",
+      "he": "מתקפות כטב״מים רוסיות גרמו לשריפות במחוזות צ'רנוביץ וקירובוהראד"
+     },
+     "s": {
+      "en": "Russian forces launched drone strikes on the night of December 8-9, hitting civilian infrastructure in Chernivtsi and Kirovohrad, resulting in multiple injuries and property damage.",
+      "he": "כוחות רוסיים פתחו במתקפות כטב״מים בלילה שבין ה-8 ל-9 בדצמבר, שפגעו בתשתיות אזרחיות במחוזות צ'רנוביץ וקירובוהראד, וגרמו למספר פצועים ולנזק לרכוש."
+     },
+     "what": {
+      "en": "The strikes targeted shopping centers and residential areas, highlighting the ongoing vulnerability of Ukrainian civilian infrastructure to persistent drone attrition.",
+      "he": "התקיפות כוונו למרכזים מסחריים ולאזורי מגורים, עובדה המדגישה את פגיעותן המתמשכת של תשתיות אזרחיות באוקראינה לשחיקה בלתי פוסקת מצד כטב״מים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Drone Strike Damage",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "item: Drone Strike Damage · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Drone Strike Damage · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "These strikes demonstrate the continued reliance on low-cost loitering munitions to strain Ukrainian air defense resources.",
+      "he": "תקיפות אלו מדגימות את ההסתמכות המתמשכת על חימוש משוטט זול כדי להתיש את משאבי ההגנה האווירית של אוקראינה."
+     },
+     "israel": {
+      "en": "The conflict continues to serve as a real-world testing ground for C-UAS technologies, many of which are being evaluated by Israeli defense firms.",
+      "he": "הסכסוך ממשיך לשמש שדה ניסויים בזמן אמת לטכנולוגיות הגנה נגד כטב״מים (C-UAS), שרבות מהן נבחנות על ידי חברות ביטחוניות ישראליות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193235-russian-drone-attack-causes-fires-at-shopping-center-several-businesses-in-chernivtsi-one-injured.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193227-two-injured-in-russian-drone-attack-on-kirovohrad-region.html"
+      }
+     ],
+     "geo": {
+      "lat": 48.2921,
+      "lng": 25.9359,
+      "label_en": "Chernivtsi, Ukraine",
+      "label_he": "צ'רנוביץ, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0900__a2",
+       "name_en": "Drone Strike Damage",
+       "name_he": "Drone Strike Damage (הגנה אווירית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Drone Strike Damage · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "מערכת/פרויקט: Drone Strike Damage · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1748647915-339.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Aftermath of drone strike in Kirovohrad.",
+     "photo_caption_he": "זירת תקיפת הכטב״ם בקירובוהראד.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string ״״ and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor J-35A prototype development and serial production status.",
+     "Track Russian border security measures in the Baltic region.",
+     "Follow South Korean nuclear submarine program milestones.",
+     "Observe ongoing drone strike patterns in Ukraine."
+    ],
+    "he": [
+     "מעקב אחר פיתוח אב-טיפוס J-35A וסטטוס ייצור סדרתי.",
+     "מעקב אחר צעדי אבטחת הגבולות של רוסיה באזור הבלטי.",
+     "מעקב אחר אבני דרך בתוכנית הצוללות הגרעיניות של דרום קוריאה.",
+     "מעקב אחר דפוסי תקיפות כטב״מים באוקראינה."
+    ]
+   },
+   "edition_key": "2026-12-09-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/05/Model-for-KSS-N.png",
+     "outlet": "Naval News",
+     "caption_en": "Jangbogo-N concept rendering.",
+     "caption_he": "הדמיית קונספט של צוללת מסדרת Jangbogo-N.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the KSS-N nuclear-powered submarine",
+     "context_reason": "The image shows an official scale model of the specific submarine system discussed in the article, provided by the Ministry of National Defense.",
+     "dimensions": "1095x507",
+     "local_src": "img/2026-12-09-0900/D1.jpg"
+    },
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZE2cJWWgAAJxrt.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Latvian border crossing point.",
+     "caption_he": "מעבר גבול לטבי.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Latvian border guard patrolling the border with Russia",
+     "context_reason": "The image shows a soldier at a border fence with a sign indicating a state border, which directly illustrates the context of Latvia's border security measures.",
+     "dimensions": "1193x796",
+     "local_src": "img/2026-12-09-0900/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZE-W-3XAAAeSck.jpg",
+     "outlet": "idfonline",
+     "caption_en": "IDF Chief of Staff at the NCO awards ceremony.",
+     "caption_he": "הרמטכ״ל בטקס הענקת אותות הצטיינות לנגדים.",
+     "credit_en": "Photo: idfonline via X",
+     "credit_he": "תמונה: idfonline דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "IDF officers shaking hands at an official ceremony",
+     "context_reason": "The image depicts IDF personnel in uniform at an official event, which directly aligns with the story about the IDF Chief of Staff honoring NCOs.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-09-0900/B1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1748647915-339.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Aftermath of drone strike in Kirovohrad.",
+     "caption_he": "זירת תקיפת הכטב״ם בקירובוהראד.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Ukrainian emergency ambulance vehicle",
+     "context_reason": "The image shows an ambulance responding to the scene, which is directly relevant to the report of injuries caused by the drone strikes.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-0900/A2.jpg"
+    }
+   }
+  },
   "2026-12-09-0800": {
    "date": "2026-12-09",
    "slot": "0800",
