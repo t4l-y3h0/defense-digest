@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0400",
+ "updated_at": "2026-12-09-0500",
  "dates": [
+  "2026-12-09-0500",
   "2026-12-09-0400",
   "2026-12-09-0300",
   "2026-12-09-0200",
@@ -4950,6 +4951,248 @@
   }
  ],
  "digests": {
+  "2026-12-09-0500": {
+   "date": "2026-12-09",
+   "slot": "0500",
+   "wstart": "2026-12-09T02:03:00Z",
+   "wend": "2026-12-09T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Congress debates USD 1.1 trillion defense policy bill amid partisan friction over Iran and department naming.",
+      "U.S. Navy continues integration testing of F-35C Lightning II aboard the new USS John F. Kennedy (CVN 79).",
+      "Global defense discourse intensifies regarding the strategic threat of Chinese AI-fueled 'Kill Web' battle networks."
+     ],
+     "he": [
+      "הקונגרס האמריקאי דן בהצעת חוק ביטחונית בהיקף 1.1 טריליון דולר על רקע מחלוקות מפלגתיות בנושאי איראן ושמות מתקני משרד ההגנה.",
+      "הצי האמריקאי ממשיך בניסויי אינטגרציה של מטוסי F-35C Lightning II על גבי נושאת המטוסים החדשה USS John F. Kennedy (CVN 79).",
+      "השיח הביטחוני העולמי מתמקד באיום האסטרטגי של רשתות קרב סיניות מבוססות בינה מלאכותית מסוג 'Kill Web'."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Policy",
+     "typeHe": "מדיניות ביטחון",
+     "h": {
+      "en": "U.S. House Appropriators Face Standoff Over USD 1.1 Trillion Defense Policy Bill",
+      "he": "מבוי סתום בוועדת ההקצבות של בית הנבחרים סביב הצעת חוק ביטחונית בהיקף 1.1 טריליון דולר."
+     },
+     "s": {
+      "en": "The proposed USD 1.1 trillion defense policy bill faces significant legislative hurdles, including opposition from senior Democrats regarding specific provisions. The current draft notably excludes controversial measures such as renaming Department of Defense facilities or imposing new Iran-specific restrictions.",
+      "he": "הצעת חוק הביטחון בהיקף 1.1 טריליון דולר נתקלת בקשיים חקיקתיים משמעותיים, כולל התנגדות מצד דמוקרטים בכירים לסעיפים מסוימים. הטיוטה הנוכחית אינה כוללת צעדים שנויים במחלוקת כגון שינוי שמות מתקני משרד ההגנה או הטלת מגבלות חדשות על איראן."
+     },
+     "what": {
+      "en": "The House Armed Services Committee's ranking Democrat, Representative Adam Smith, has signaled he will not support the current version of the USD 1.1 trillion defense policy bill. The legislation, which serves as a cornerstone for fiscal planning, has been stripped of several contentious political riders, including mandates to rename military installations and specific restrictions targeting Iranian entities.",
+      "he": "הדמוקרט הבכיר בוועדת הכוחות המזוינים של בית הנבחרים, חבר הקונגרס אדם סמית', הצהיר כי לא יתמוך בנוסח הנוכחי של הצעת חוק הביטחון. החקיקה, המהווה נדבך מרכזי בתכנון הפיסקאלי, נוקתה מסעיפים פוליטיים שנויים במחלוקת, כולל דרישות לשינוי שמות בסיסים צבאיים ומגבלות ספציפיות על גופים איראניים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Department of Defense",
+      "item": "FY2027 Defense Policy Bill",
+      "val": "USD 1.1 Trillion",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: U.S. Department of Defense · item: FY2027 Defense Policy Bill · val: USD 1.1 Trillion · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: משרד ההגנה האמריקאי · מערכת/פרויקט: חוק מדיניות הביטחון לשנת הכספים 2027 · היקף: 1.1 טריליון דולר · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "The bill is critical for maintaining operational readiness and funding modernization programs across all military branches, including AI and cyber infrastructure.",
+      "he": "הצעת החוק קריטית לשמירה על מוכנות מבצעית ומימון תוכניות מודרניזציה בכלל הזרועות, לרבות תשתיות בינה מלאכותית וסייבר."
+     },
+     "israel": {
+      "en": "The bill's passage is essential for continued U.S.-Israel defense cooperation and funding for joint missile defense programs.",
+      "he": "אישור החוק חיוני להמשך שיתוף הפעולה הביטחוני בין ארה״ב לישראל ולמימון תוכניות הגנה מפני טילים משותפות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+      }
+     ],
+     "geo": {
+      "lat": 38.88,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/12/roger-smith-scaled-e1734463410948-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Representative Adam Smith, ranking Democrat on the House Armed Services Committee.",
+     "photo_caption_he": "חבר הקונגרס אדם סמית', הדמוקרט הבכיר בוועדת הכוחות המזוינים של בית הנבחרים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0500__c1",
+       "name_en": "FY2027 Defense Policy Bill",
+       "name_he": "FY2027 Defense Policy Bill (מדיניות ביטחון)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: U.S. Department of Defense · item: FY2027 Defense Policy Bill · val: USD 1.1 Trillion · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: משרד ההגנה האמריקאי · מערכת/פרויקט: חוק מדיניות הביטחון לשנת הכספים 2027 · היקף: 1.1 טריליון דולר · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "U.S. Navy Advances F-35C Integration on USS John F. Kennedy",
+      "he": "הצי האמריקאי מקדם את אינטגרציית ה-F-35C על נושאת המטוסים USS John F. Kennedy."
+     },
+     "s": {
+      "en": "The U.S. Navy's Air Test and Evaluation Squadron (VX) 23 has commenced flight operations with the F-35C Lightning II from the deck of the pre-commissioning unit USS John F. Kennedy (CVN 79). This testing phase is critical for validating the carrier's advanced electromagnetic launch and recovery systems.",
+      "he": "טייסת הניסוי וההערכה (VX) 23 של הצי האמריקאי החלה בפעילות טיסה עם מטוסי F-35C Lightning II מסיפון נושאת המטוסים USS John F. Kennedy (CVN 79). שלב ניסוי זה קריטי לאימות מערכות השיגור והנחיתה האלקטרומגנטיות המתקדמות של הספינה."
+     },
+     "what": {
+      "en": "The 'Salty Dogs' of VX-23 are conducting rigorous flight deck certification and integration trials aboard the CVN 79. These tests ensure the compatibility of the F-35C's airframe and systems with the carrier's next-generation flight deck infrastructure, marking a significant step toward the ship's full operational deployment.",
+      "he": "טייסת ה-Salty Dogs של VX-23 מבצעת ניסויי הסמכת סיפון ואינטגרציה קפדניים על גבי ה-CVN 79. ניסויים אלו מוודאים את התאימות של שלדת ה-F-35C והמערכות שלו לתשתית סיפון הטיסה מהדור הבא של נושאת המטוסים, צעד משמעותי לקראת פריסה מבצעית מלאה."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Navy",
+      "item": "F-35C Lightning II",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Lockheed Martin · buyer: U.S. Navy · item: F-35C Lightning II · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: F-35C Lightning II · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Successful integration of the F-35C onto the Ford-class carrier is essential for maintaining U.S. naval air superiority in contested environments.",
+      "he": "אינטגרציה מוצלחת של ה-F-35C על נושאת המטוסים מסדרת פורד חיונית לשמירה על עליונות אווירית ימית אמריקאית בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "Israel, as a key F-35 operator, monitors these integration trials to optimize its own carrier-capable and land-based F-35I Adir maintenance and operational protocols.",
+      "he": "ישראל, כמפעילה מרכזית של ה-F-35, עוקבת אחר ניסויי אינטגרציה אלו כדי לייעל את פרוטוקולי התחזוקה והתפעול של מטוסי ה-F-35I אדיר שלה."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2130487912806416824"
+      }
+     ],
+     "geo": {
+      "lat": 36.95,
+      "lng": -76.3,
+      "label_en": "Norfolk, Virginia, USA",
+      "label_he": "נורפוק, וירג'יניה, ארה״ב"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZEDIe5WEAAYYpv.jpg",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "F-35C Lightning II taking off from the USS John F. Kennedy (CVN 79).",
+     "photo_caption_he": "F-35C לייטנינג II ממריא מנושאת המטוסים USS ג'ון פ. קנדי (CVN 79).",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of the USD 1.1 trillion defense bill in the House.",
+     "Track further flight test milestones for the USS John F. Kennedy.",
+     "Observe international reactions to Chinese AI-fueled 'Kill Web' developments.",
+     "Watch for updates on the CavasShips podcast regarding naval shipbuilding trends."
+    ],
+    "he": [
+     "מעקב אחר התקדמות הצעת חוק הביטחון בהיקף 1.1 טריליון דולר בבית הנבחרים.",
+     "מעקב אחר אבני דרך נוספות בניסויי הטיסה של ה-USS John F. Kennedy.",
+     "מעקב אחר תגובות בינלאומיות לפיתוחי 'רשתות הקרב' מבוססות הבינה המלאכותית של סין.",
+     "מעקב אחר עדכונים בפודקאסט CavasShips בנוגע למגמות בבניית ספינות מלחמה."
+    ]
+   },
+   "edition_key": "2026-12-09-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/12/roger-smith-scaled-e1734463410948-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Representative Adam Smith, ranking Democrat on the House Armed Services Committee.",
+     "caption_he": "חבר הקונגרס אדם סמית', הדמוקרט הבכיר בוועדת הכוחות המזוינים של בית הנבחרים.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US political figures/lawmakers",
+     "context_reason": "The image depicts US lawmakers, which is highly relevant to a story about a legislative standoff regarding a defense policy bill.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-09-0500/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZEDIe5WEAAYYpv.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "F-35C Lightning II taking off from the USS John F. Kennedy (CVN 79).",
+     "caption_he": "F-35C לייטנינג II ממריא מנושאת המטוסים USS ג'ון פ. קנדי (CVN 79).",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35C Lightning II launching from an aircraft carrier",
+     "context_reason": "The image depicts an F-35C aircraft performing a carrier launch, which directly illustrates the story about F-35C integration and flight operations on the USS John F. Kennedy.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-09-0500/B1.jpg"
+    }
+   }
+  },
   "2026-12-09-0400": {
    "date": "2026-12-09",
    "slot": "0400",
