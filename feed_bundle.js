@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0100",
+ "updated_at": "2026-12-09-0200",
  "dates": [
+  "2026-12-09-0200",
   "2026-12-09-0100",
   "2026-12-09-0000",
   "2026-12-08-2300",
@@ -4947,6 +4948,448 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-0200": {
+   "date": "2026-12-09",
+   "slot": "0200",
+   "wstart": "2026-12-08T23:03:00Z",
+   "wend": "2026-12-09T00:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Saudi Arabia confirms completion of THAAD battery training in Texas as regional tensions escalate.",
+      "U.S. Space Force initiates new 'force design' for maneuverable satellites to counter orbital threats.",
+      "Ukrainian paratroopers report successful destruction of enemy bunkers and drone operators in Operation Whale."
+     ],
+     "he": [
+      "ערב הסעודית מאשרת את השלמת האימון על סוללות THAAD בטקסס על רקע הסלמה אזורית.",
+      "חיל החלל האמריקאי יוזם תכנון כוח חדש ללוויינים מתמרנים כדי להתמודד עם איומים במרחב האורביטלי.",
+      "צנחנים אוקראינים מדווחים על השמדת בונקרים ונטרול מפעילי כטב״ם של האויב במסגרת 'מבצע לווייתן'."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SA",
+     "countryHe": "ערב הסעודית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Saudi Arabia Completes THAAD Battery Training in Texas",
+      "he": "ערב הסעודית השלימה את האימון על סוללות THAAD בטקסס"
+     },
+     "s": {
+      "en": "The Saudi Ministry of Defense announced the fifth THAAD battery has completed training at Fort Bliss. This follows a 2017 procurement deal for seven batteries, 44 launchers, and 360 interceptors.",
+      "he": "משרד ההגנה הסעודי הודיע כי הסוללה החמישית של מערכת THAAD השלימה אימון בפורט בלייס. זאת בהמשך לעסקת רכש מ-2017 הכוללת שבע סוללות, 44 משגרים ו-360 מיירטים."
+     },
+     "what": {
+      "en": "Saudi Arabia has finalized training for its fifth THAAD battery at Fort Bliss, Texas. The procurement package, approved in 2017, includes 44 launchers, 360 interceptors, seven AN/TPY-2 radars, and 16 fire control centers to bolster the Kingdom's multi-layered air defense.",
+      "he": "ערב הסעודית השלימה את הכשרת הסוללה החמישית של מערכת THAAD בפורט בלייס, טקסס. חבילת הרכש, שאושרה ב-2017, כוללת 44 משגרים, 360 מיירטים, שבעה מכ״מי AN/TPY-2 ו-16 מרכזי בקרת אש לחיזוק מערך ההגנה האווירית רב-השכבתית של הממלכה."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Saudi Arabia",
+      "item": "THAAD Battery",
+      "val": "N/A",
+      "deal_date": "2017",
+      "rep_date": "2026-12-09",
+      "en": "seller: USA · buyer: Saudi Arabia · item: THAAD Battery · deal_date: 2017 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Saudi Arabia · מערכת/פרויקט: THAAD Battery · תאריך: 2017 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The operationalization of THAAD batteries provides Saudi Arabia with critical high-altitude interception capabilities against ballistic missile threats.",
+      "he": "מבצוע סוללות THAAD מעניק לערב הסעודית יכולות יירוט קריטיות בגובה רב נגד איומי טילים בליסטיים."
+     },
+     "israel": {
+      "en": "The deployment of advanced U.S. air defense systems in the region aligns with broader efforts to integrate regional air defense architectures.",
+      "he": "פריסת מערכות הגנה אווירית אמריקאיות מתקדמות באזור עולה בקנה אחד עם המאמצים לשילוב ארכיטקטורות הגנה אווירית אזוריות."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2130453184590320075"
+      }
+     ],
+     "geo": {
+      "lat": 31.84,
+      "lng": -106.48,
+      "label_en": "Fort Bliss, Texas",
+      "label_he": "פורט בלייס, טקסס"
+     },
+     "systems": [
+      {
+       "name_en": "THAAD",
+       "name_he": "THAAD",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Terminal High Altitude Area Defense",
+       "category_he": "מערכת הגנה אווירית בגובה רב",
+       "specs_en": "Intercepts short, medium, and intermediate-range ballistic missiles.",
+       "specs_he": "מיירטת טילים בליסטיים לטווח קצר, בינוני ובינוני-ארוך."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZDj4MHXcAADLFS.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: presamiga via X",
+     "photo_credit_he": "תמונה: presamiga דרך X",
+     "photo_caption_en": "THAAD battery training exercise.",
+     "photo_caption_he": "תרגיל אימון של סוללת THAAD.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Warfare",
+     "typeHe": "לוחמת חלל",
+     "h": {
+      "en": "U.S. Space Force Accelerates Shift to Maneuverable Satellites",
+      "he": "חיל החלל האמריקאי מאיץ את המעבר ללוויינים מתמרנים"
+     },
+     "s": {
+      "en": "Chief of Space Operations Gen. Doug Schiess announced a new 'force design' team focused on sustained space maneuverability to maintain a decisive edge.",
+      "he": "מפקד חיל החלל, גנרל דאג שיס, הודיע על הקמת צוות 'תכנון כוח' המתמקד ביכולת תמרון מתמשכת בחלל כדי לשמור על יתרון מכריע."
+     },
+     "what": {
+      "en": "The U.S. Space Force is prioritizing the development of maneuverable satellite architectures. Gen. Doug Schiess confirmed that a mission area design team is currently working on a force design for sustained space maneuver, aiming to move away from static orbital assets that are vulnerable to modern anti-satellite threats.",
+      "he": "חיל החלל האמריקאי מתעדף פיתוח ארכיטקטורות לוויינים מתמרנים. גנרל דאג שיס אישר כי צוות תכנון משימתי עובד כעת על תכנון כוח לתמרון חללי מתמשך, במטרה להתרחק מנכסים מסלוליים סטטיים הפגיעים לאיומים מודרניים נגד לוויינים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Space Force",
+      "item": "Maneuverable Satellite Force Design",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "buyer: U.S. Space Force · item: Maneuverable Satellite Force Design · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: חיל החלל האמריקאי · מערכת/פרויקט: תכנון כוח לוויינים מתמרנים · תאריך עסקה: 08/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "Maneuverability is essential for survivability in an increasingly contested orbital environment where adversaries possess kinetic and non-kinetic counter-space capabilities.",
+      "he": "יכולת תמרון היא חיונית להישרדות בסביבה מסלולית מאוימת, שבה ליריבים יש יכולות נגד-חלל קינטיות ולא-קינטיות."
+     },
+     "israel": {
+      "en": "Israel maintains close cooperation with U.S. space commands regarding orbital situational awareness and satellite resilience.",
+      "he": "ישראל מקיימת שיתוף פעולה הדוק עם פיקודי החלל של ארה״ב בנושאי מודעות מצבית מסלולית וחוסן לווייני."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0200__d1",
+       "name_en": "Maneuverable Satellite Force Design",
+       "name_he": "Maneuverable Satellite Force Design (לוחמת חלל)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: U.S. Space Force · item: Maneuverable Satellite Force Design · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: חיל החלל האמריקאי · מערכת/פרויקט: תכנון כוח לוויינים מתמרנים · תאריך עסקה: 08/12/2026 · תאריך דיווח: 09/12/2026"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/Schiess-scaled-e1796770639936-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Gen. Doug Schiess, Chief of Space Operations.",
+     "photo_caption_he": "גנרל דאג שיס, מפקד חיל החלל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "SA",
+     "countryHe": "ערב הסעודית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Saudi Ministry Confirms Damage to Riyadh Tower Following Houthi Missile Attack",
+      "he": "משרד ההגנה הסעודי מאשר: נגרם נזק למגדל בריאד בעקבות מתקפת טילים של החות'ים"
+     },
+     "s": {
+      "en": "Saudi Joint Forces Command confirmed the interception of two Houthi ballistic missiles, with one impacting near the Kingdom Tower, causing structural damage.",
+      "he": "פיקוד הכוחות המשותפים הסעודי אישר את יירוטם של שני טילים בליסטיים ששיגרו החות'ים, כאשר אחד מהם נפל סמוך למגדל אל-ממלכה וגרם לנזק מבני."
+     },
+     "what": {
+      "en": "The Saudi Ministry of Defense reported that two ballistic missiles launched by Houthi forces were intercepted over Riyadh. Despite the interception, debris or impact resulted in damage to an unnamed tower near the iconic Kingdom Tower. Authorities are currently assessing the extent of the damage.",
+      "he": "משרד ההגנה הסעודי דיווח כי שני טילים בליסטיים ששוגרו על ידי הכוחות החות'יים יורטו מעל ריאד. למרות היירוט, שברי יירוט או פגיעה היקפית גרמו לנזק במגדל סמוך למגדל אל-ממלכה האייקוני. הרשויות מעריכות כעת את היקף הנזק."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Ballistic Missile Attack",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "item: Ballistic Missile Attack · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Ballistic Missile Attack · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The successful penetration of the defense perimeter to cause damage highlights the persistent threat posed by Houthi long-range strike capabilities.",
+      "he": "חדירת מעטפת ההגנה וגרימת הנזק מדגישות את האיום המתמשך הנשקף מיכולות התקיפה לטווח ארוך של החות'ים."
+     },
+     "israel": {
+      "en": "Regional air defense cooperation remains a critical focus for Israel in light of shared threats from Iranian-backed proxies.",
+      "he": "שיתוף פעולה אזורי בתחום ההגנה האווירית נותר נדבך קריטי עבור ישראל, לאור האיומים המשותפים מצד שלוחי איראן."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2130451397795803140"
+      }
+     ],
+     "geo": {
+      "lat": 24.71,
+      "lng": 46.67,
+      "label_en": "Riyadh, Saudi Arabia",
+      "label_he": "ריאד, ערב הסעודית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0200__a2",
+       "name_en": "Ballistic Missile Attack",
+       "name_he": "Ballistic Missile Attack (הגנה אווירית)",
+       "manufacturer": "SA",
+       "country": "SA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Ballistic Missile Attack · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "מערכת/פרויקט: Ballistic Missile Attack · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Riyadh skyline following the attack.",
+     "photo_caption_he": "קו הרקיע של ריאד לאחר התקיפה.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-21",
+      "id": "A6",
+      "uid": "2026-11-21__A6",
+      "date": "2026-11-21",
+      "h": {
+       "en": "Saudi air defenses intercept three Houthi ballistic missiles targeting Riyadh and drones over southern region",
+       "he": "מערכות ההגנה האווירית של ערב הסעודית יירטו שלושה טילים בליסטיים של החות'ים לעבר ריאד ושני כטב\"מים בדרום המדינה"
+      },
+      "prev_summary": {
+       "en": "The Saudi-led coalition reported the interception of a Houthi ballistic missile aimed at Riyadh.",
+       "he": "הקואליציה בהובלת סעודיה דיווחה על יירוט טיל בליסטי של החות׳ים שכוונה לעבר ריאד."
+      },
+      "new_info": {
+       "en": "Saudi authorities confirmed that two missiles were intercepted, with one causing structural damage near the Kingdom Tower.",
+       "he": "הרשויות בסעודיה אישרו כי יורטו שני טילים, כאשר אחד מהם גרם לנזק מבני בקרבת מגדל הממלכה."
+      }
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Satellite Production",
+     "typeHe": "ייצור לוויינים",
+     "h": {
+      "en": "Lockheed Martin Achieves Milestone with Five GPS IIIF Satellites in Assembly",
+      "he": "לוקהיד מרטין רושמת אבן דרך: חמישה לווייני GPS IIIF נמצאים במקביל בשלבי הרכבה"
+     },
+     "s": {
+      "en": "Lockheed Martin has reached a production milestone by having five next-generation GPS IIIF satellites on the factory floor simultaneously.",
+      "he": "לוקהיד מרטין הגיעה לאבן דרך בייצור, כאשר חמישה לווייני GPS IIIF מהדור הבא נמצאים בו-זמנית על רצפת הייצור."
+     },
+     "what": {
+      "en": "Lockheed Martin has completed a key assembly step on its fifth next-generation GPS IIIF satellite. This marks the first time the company has had five of these advanced navigation satellites in various stages of assembly on its factory floor, signaling an acceleration in production capacity for the U.S. Space Force.",
+      "he": "לוקהיד מרטין השלימה שלב הרכבה מרכזי בלוויין ה-GPS IIIF החמישי מהדור הבא. זוהי הפעם הראשונה שבה נמצאים במפעל החברה חמישה לווייני ניווט מתקדמים מסוג זה בשלבי הרכבה שונים בו-זמנית, נתון המצביע על האצת קצב הייצור עבור חיל החלל של ארה״ב."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Space Force",
+      "item": "GPS IIIF Satellites",
+      "val": "N/A",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Lockheed Martin · buyer: U.S. Space Force · item: GPS IIIF Satellites · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Space Force · מערכת/פרויקט: GPS IIIF Satellites · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Increased production rates for GPS satellites are vital for maintaining the resilience and accuracy of global positioning, navigation, and timing (PNT) services.",
+      "he": "הגברת קצב הייצור של לווייני GPS חיונית לשמירה על החוסן והדיוק של שירותי איכון, ניווט ותזמון (PNT) ברחבי העולם."
+     },
+     "israel": {
+      "en": "Israel relies on GPS/GNSS integrity for precision-guided munitions and civilian infrastructure.",
+      "he": "ישראל מסתמכת על אמינות ורציפות אותות ה-GPS/GNSS לצורך הפעלת חימושים מונחים מדויקים ותשתיות אזרחיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-has-five-assembled-gps-satellites-on-its-factory-floor-at-once-a-first-for-the-program/"
+      }
+     ],
+     "geo": {
+      "lat": 39.93,
+      "lng": -105.12,
+      "label_en": "Denver, USA",
+      "label_he": "דנבר, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "GPS IIIF",
+       "name_he": "GPS IIIF",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Navigation Satellite",
+       "category_he": "לוויין ניווט",
+       "specs_en": "Enhanced anti-jamming, increased accuracy, and longer service life.",
+       "specs_he": "יכולות שיבוש משופרות, דיוק מוגבר וחיי שירות ארוכים יותר."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-has-five-assembled-GPS-satellites-on-its-factory-floor-at-once-a-first-for-the-program.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Saudi-Houthi escalation and potential impact on regional energy infrastructure.",
+     "Track U.S. Space Force maneuverable satellite development timelines.",
+     "Observe Ukrainian tactical shifts in drone-heavy combat zones.",
+     "Follow Lockheed Martin's GPS production throughput."
+    ],
+    "he": [
+     "מעקב אחר ההסלמה בין סעודיה לחות'ים והשפעה פוטנציאלית על תשתיות אנרגיה אזוריות.",
+     "מעקב אחר לוחות זמנים לפיתוח לוויינים מתמרנים של חיל החלל האמריקאי.",
+     "מעקב אחר שינויים טקטיים אוקראיניים באזורי לחימה עתירי כטב״ם.",
+     "מעקב אחר קצב הייצור של לווייני GPS בלוקהיד מרטין."
+    ]
+   },
+   "edition_key": "2026-12-09-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZDj4MHXcAADLFS.jpg",
+     "outlet": "presamiga",
+     "caption_en": "THAAD battery training exercise.",
+     "caption_he": "תרגיל אימון של סוללת THAAD.",
+     "credit_en": "Photo: presamiga via X",
+     "credit_he": "תמונה: presamiga דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Saudi military personnel posing with THAAD missile launchers",
+     "context_reason": "The image shows Saudi military personnel in front of THAAD missile launchers, directly illustrating the training completion event described in the article.",
+     "dimensions": "961x640",
+     "local_src": "img/2026-12-09-0200/A1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/Schiess-scaled-e1796770639936-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Gen. Doug Schiess, Chief of Space Operations.",
+     "caption_he": "גנרל דאג שיס, מפקד חיל החלל.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Space Force General saluting",
+     "context_reason": "The image depicts a U.S. Space Force General, which directly corresponds to the subject of the article regarding Chief of Space Operations Gen. Doug Schiess.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-09-0200/D1.jpg"
+    },
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796722816-345.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian armored vehicle during operations.",
+     "caption_he": "רק״ם אוקראיני במהלך פעילות מבצעית.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian Marder 1A3 infantry fighting vehicle",
+     "context_reason": "The image shows a Marder 1A3 IFV, which is a primary armored vehicle used by the Ukrainian 82nd Air Assault Brigade in combat operations.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-0200/B1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-has-five-assembled-GPS-satellites-on-its-factory-floor-at-once-a-first-for-the-program.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Lockheed Martin has completed a key assembly step on its fifth next-generation GPS IIIF satellite. With that, five assembled GPS satellites are on its production floor at the same time for the first time.",
+     "caption_he": "לוקהיד מרטין רושמת אבן דרך: חמישה לווייני GPS IIIF נמצאים במקביל בשלבי הרכבה",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "GPS IIIF satellite assembly at Lockheed Martin facility",
+     "context_reason": "The image directly depicts the GPS IIIF satellite production process at a Lockheed Martin facility, which is the exact subject of the news story.",
+     "dimensions": "1200x703",
+     "local_src": "img/2026-12-09-0200/D2.jpg"
+    }
+   }
+  },
   "2026-12-09-0100": {
    "date": "2026-12-09",
    "slot": "0100",
@@ -28752,7 +29195,8 @@ window.DEFENSE_BRIEF_FEED = {
       "event": "First combat kill",
       "rep_date": "2026-12-07",
       "en": "unit: 82nd Bukovyna Air Assault Brigade · target: Ajax V300 · event: First combat kill · rep_date: 2026-12-07",
-      "he": "יחידה: חטיבת תקיפה אווירית 82 של בוקובינה · יעד: Ajax V300 · אירוע: הרג קרב ראשון · תאריך תשובה: 2026-12-07"
+      "he": "יחידה: חטיבת תקיפה אווירית 82 של בוקובינה · יעד: Ajax V300 · אירוע: הרג קרב ראשון · תאריך תשובה: 2026-12-07",
+      "item": "Tactical Operation"
      },
      "why": {
       "en": "Demonstrates evolving Ukrainian electronic warfare and kinetic interception capabilities against new Russian ISR assets.",
@@ -28766,6 +29210,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4192419-ukrainian-paratroopers-shoot-down-russian-ajax-v300-reconnaissance-drone-for-first-time.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192932-operation-whale-paratroopers-describe-how-they-destroyed-concrete-bunkers-and-enemy-drone-operators.html"
       }
      ],
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796578664-516.png",
@@ -28793,6 +29241,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "unit: 82nd Bukovyna Air Assault Brigade · target: Ajax V300 · event: First combat kill · rep_date: 2026-12-07",
        "specs_he": "יחידה: חטיבת תקיפה אווירית 82 של בוקובינה · יעד: Ajax V300 · אירוע: הרג קרב ראשון · תאריך תשובה: 2026-12-07"
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-0200"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "The 82nd Bukovyna Air Assault Brigade successfully intercepted a Russian Ajax V300 reconnaissance drone. This marks the first recorded combat loss of this specific platform.",
+      "The 82nd Air Assault Brigade successfully destroyed concrete bunkers and neutralized enemy drone operators on the Oleksandrivka axis.",
+      "During 'Operation Whale' on the Oleksandrivka axis, Ukrainian paratroopers from the 82nd Air Assault Brigade utilized armored vehicles to breach enemy defenses. The operation resulted in the destruction of concrete pillboxes and the elimination of Russian dron"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukrainian Paratroopers Execute 'Operation Whale' Against Russian Positions",
+        "he": "צנחנים אוקראינים ביצעו את 'מבצע לווייתן' נגד עמדות רוסיות"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-09-0200"
       }
      ]
     },
