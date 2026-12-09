@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-evening",
+ "updated_at": "2026-12-10-0000",
  "dates": [
+  "2026-12-10-0000",
   "2026-12-09-2300",
   "2026-12-09-2200",
   "2026-12-09-evening",
@@ -4970,6 +4971,280 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-0000": {
+   "date": "2026-12-10",
+   "slot": "0000",
+   "wstart": "2026-12-09T21:03:00Z",
+   "wend": "2026-12-09T22:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon reclassifies friendly-fire incidents as 'incorrect targeting' following F-16 loss.",
+      "NATO assumes command of Ukraine security assistance from U.S. Army.",
+      "Space Force initiates new strategy to mitigate launch capacity constraints."
+     ],
+     "he": [
+      "הפנטגון מסווג מחדש אירועי ירי דו-צדדי כ'מיקוד שגוי' בעקבות אובדן מטוס F-16.",
+      "נאט״ו נוטלת את הפיקוד על הסיוע הביטחוני לאוקראינה מידי צבא ארה״ב.",
+      "חיל החלל האמריקאי יוזם אסטרטגיה חדשה לצמצום מגבלות כושר השיגור."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Pentagon Adopts 'Incorrect Targeting' Terminology Following F-16 Friendly-Fire Incident",
+      "he": "הפנטגון מאמץ את המונח 'מיקוד שגוי' בעקבות תקרית הירי הדו-צדדי במטוס F-16."
+     },
+     "s": {
+      "en": "The Pentagon has officially retired the term 'friendly fire' in favor of 'incorrect targeting' to describe Monday's incident where a U.S. F-16 was downed by another U.S. aircraft. The shift reflects a new policy to address the complexities of modern combat environments.",
+      "he": "הפנטגון הוציא רשמית משימוש את המונח 'ירי דו-צדדי' לטובת 'מיקוד שגוי' כדי לתאר את התקרית מיום שני שבה הופל מטוס F-16 אמריקאי על ידי מטוס אמריקאי אחר. השינוי משקף מדיניות חדשה להתמודדות עם מורכבות סביבות הלחימה המודרניות."
+     },
+     "what": {
+      "en": "Following the loss of a U.S. F-16 in a fratricide incident, the Department of Defense announced that it will now categorize such events as 'incorrect targeting' or 'fog of conflict'. This linguistic shift is intended to better capture the technical and situational failures inherent in high-intensity, multi-domain operations.",
+      "he": "בעקבות אובדן מטוס F-16 אמריקאי בתקרית ירי דו-צדדי, הודיע משרד ההגנה כי יסווג מעתה אירועים מסוג זה כ'מיקוד שגוי' או 'ערפל קרב'. השינוי הלשוני נועד לשקף טוב יותר את הכשלים הטכניים והמצביים הטבועים בפעולות רב-זירתיות בעצימות גבוהה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "F-16 Fighting Falcon",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-10",
+      "en": "item: F-16 Fighting Falcon · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+      "he": "מערכת/פרויקט: F-16 Fighting Falcon · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The change signals a broader Pentagon effort to modernize military doctrine and accountability frameworks in an era of increasingly autonomous and complex air combat.",
+      "he": "השינוי מסמן מאמץ רחב יותר של הפנטגון למודרניזציה של הדוקטרינה הצבאית ומסגרות האחריות בעידן של לחימה אווירית מורכבת ואוטונומית יותר."
+     },
+     "israel": {
+      "en": "The incident highlights the critical importance of IFF (Identification Friend or Foe) systems, a field where Israeli defense firms like Rafael and Elbit Systems maintain global leadership.",
+      "he": "התקרית מדגישה את החשיבות הקריטית של מערכות זיהוי עמית-טורף (IFF), תחום שבו חברות ביטחוניות ישראליות כמו רפאל ואלביט מערכות שומרות על הובלה עולמית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/?taid=6b19cfaacd0c570001c49e33&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "Pentagon, Arlington, VA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Single-engine, supersonic, multi-role fighter aircraft.",
+       "specs_he": "מטוס קרב רב-משימתי, חד-מנועי, על-קולי."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120434.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "U.S. F-16 Fighting Falcon.",
+     "photo_caption_he": "מטוס F-16 פייטינג פלקון אמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-2300",
+      "id": "A2",
+      "uid": "2026-12-06-2300__A2",
+      "date": "2026-12-06",
+      "h": {
+       "en": "Pentagon Rebrands 'Friendly Fire' as 'Incorrect Targeting' in Policy Shift",
+       "he": "שינוי מדיניות: הפנטגון ממתג מחדש את המונח ״אש ידידותית״ כ״טיווח שגוי״"
+      },
+      "prev_summary": {
+       "en": "The Pentagon announced a policy shift to replace the term 'friendly fire' with 'incorrect targeting'.",
+       "he": "הפנטגון הודיע על שינוי מדיניות לפיו המונח 'אש ידידותית' יוחלף במונח 'מיקוד שגוי'."
+      },
+      "new_info": {
+       "en": "The Pentagon officially applied the new terminology to a specific recent incident involving a U.S. F-16 downed by friendly fire.",
+       "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "US Air Force Defends Multi-Design Strategy for MQ-9 Reaper Replacement",
+      "he": "חיל האוויר האמריקאי מגן על אסטרטגיית ריבוי העיצובים להחלפת ה-MQ-9 ריפר."
+     },
+     "s": {
+      "en": "The U.S. Air Force is pursuing multiple large combat drone designs to address diverse mission requirements, moving away from a single-platform replacement for the MQ-9 Reaper.",
+      "he": "חיל האוויר האמריקאי מקדם מספר עיצובים של כטב״מים קרביים גדולים כדי לענות על דרישות משימה מגוונות, תוך נטישת הגישה של פלטפורמה אחת להחלפת ה-MQ-9 ריפר."
+     },
+     "what": {
+      "en": "General overseeing Air Force weapons testing confirmed that the service requires a portfolio of large combat drones rather than a one-size-fits-all solution. This approach aims to optimize for specific operational needs, including long-endurance surveillance and high-threat strike capabilities.",
+      "he": "הגנרל המפקח על ניסויי הנשק של חיל האוויר אישר כי החיל זקוק לפורטפוליו של כטב״מים קרביים גדולים ולא לפתרון אחיד. גישה זו נועדה לבצע אופטימיזציה לצרכים מבצעיים ספציפיים, כולל מודיעין ארוך-טווח ויכולות תקיפה בסביבות מאוימות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "USAF",
+      "item": "Next-Gen Combat Drone Portfolio",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-10",
+      "en": "buyer: USAF · item: Next-Gen Combat Drone Portfolio · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+      "he": "רוכש/מפעיל: USAF · מערכת/פרויקט: Next-Gen Combat Drone Portfolio · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "This strategy reflects the shift toward modular, mission-specific autonomous platforms that can operate in contested environments.",
+      "he": "אסטרטגיה זו משקפת את המעבר לפלטפורמות אוטונומיות מודולריות ומותאמות-משימה המסוגלות לפעול בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "Israeli industry, particularly IAI and Elbit, has pioneered this modular approach with platforms like the Heron TP and Hermes 900, which are highly adaptable for diverse mission sets.",
+      "he": "התעשייה הישראלית, ובמיוחד התעשייה האווירית ואלביט, הובילה גישה מודולרית זו עם פלטפורמות כמו איתן (Heron TP) והרמס 900, הניתנות להתאמה גבוהה למגוון משימות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/"
+      }
+     ],
+     "geo": {
+      "lat": 38.87,
+      "lng": -77.05,
+      "label_en": "Pentagon, Arlington, VA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-9 Reaper",
+       "name_he": "MQ-9 ריפר",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "MALE UAV",
+       "category_he": "כטב״ם MALE",
+       "specs_en": "Medium-altitude, long-endurance unmanned aerial vehicle.",
+       "specs_he": "כלי טיס בלתי מאויש בגובה בינוני ושהות ארוכה."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514_7ef468.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "MQ-9 Reaper drone.",
+     "photo_caption_he": "כטב״ם MQ-9 ריפר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany N/A, UAE N/A, Azerbaijan N/A, Singapore N/A, India N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה לא רלוונטי, איחוד האמירויות לא רלוונטי, אזרבייג'ן לא רלוונטי, סינגפור לא רלוונטי, הודו לא רלוונטי, מרוקו לא רלוונטי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Congressional progress on the Dec 11 funding deadline.",
+     "Track NATO's operational transition in Ukraine.",
+     "Follow developments in the T-7 training jet restrictions.",
+     "Observe Russian drone export activities at international airshows."
+    ],
+    "he": [
+     "מעקב אחר התקדמות הקונגרס בנוגע לדד-ליין התקציבי ב-11 בדצמבר.",
+     "מעקב אחר המעבר המבצעי של נאט״ו באוקראינה.",
+     "מעקב אחר התפתחויות בהגבלות על מטוס האימון T-7.",
+     "מעקב אחר פעילויות ייצוא כטב״מים רוסיים בתערוכות אוויריות בינלאומיות."
+    ]
+   },
+   "edition_key": "2026-12-10-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120434.jpg",
+     "outlet": "Defense News",
+     "caption_en": "U.S. F-16 Fighting Falcon.",
+     "caption_he": "מטוס F-16 פייטינג פלקון אמריקאי.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. F-16 Fighting Falcon in flight",
+     "context_reason": "The image depicts an F-16 Fighting Falcon, which is the specific aircraft system mentioned in the story regarding the friendly-fire incident.",
+     "dimensions": "1600x1065",
+     "local_src": "img/2026-12-10-0000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514_7ef468.jpg",
+     "outlet": "Defense News",
+     "caption_en": "MQ-9 Reaper drone.",
+     "caption_he": "כטב״ם MQ-9 ריפר.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US Air Force XQ-58 Valkyrie combat drone firing a weapon",
+     "context_reason": "The image depicts a modern US Air Force combat drone, which is directly relevant to the article's discussion of future MQ-9 Reaper replacement strategies and multi-design drone programs.",
+     "dimensions": "1600x976",
+     "local_src": "img/2026-12-10-0000/B1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/06/GPS-III-SV-8-launch-May-30-2025-scaled-e1749157831838-1024x577.jpeg",
+     "outlet": "Breaking Defense",
+     "caption_en": "GPS III satellite launch.",
+     "caption_he": "שיגור לוויין מסדרת GPS III.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Space launch vehicle lifting off from a launch pad",
+     "context_reason": "The image depicts a rocket launch, which directly illustrates the topic of US launch capacity and orbital asset deployment discussed in the article.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-10-0000/D1.jpg"
+    }
+   }
+  },
   "2026-12-09-2300": {
    "date": "2026-12-09",
    "slot": "2300",
@@ -18149,6 +18424,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/lockheed-martin-has-five-assembled-gps-satellites-on-its-factory-floor-at-once-a-first-for-the-program/"
       },
       {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity/"
+      },
+      {
        "t": "Air & Space Forces",
        "u": "https://www.airandspaceforces.com/schiess-ussf-must-be-ready-to-prosecute-hundreds-of-targets-in-space/"
       }
@@ -18182,9 +18461,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10-0000"
      ],
      "_all_countries": [
       "us"
@@ -18202,6 +18482,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Military Times",
        "edition": "2026-12-09"
+      },
+      {
+       "h": {
+        "en": "Space Force Develops New Plan to Expand US Launch Capacity",
+        "he": "חיל החלל האמריקאי מפתח תוכנית חדשה להרחבת כושר השיגור של ארה״ב."
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-10-0000"
       }
      ]
     },
