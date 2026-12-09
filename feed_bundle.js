@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-1500",
+ "updated_at": "2026-12-09-1600",
  "dates": [
+  "2026-12-09-1600",
   "2026-12-09-1500",
   "2026-12-09-1400",
   "2026-12-09-1300",
@@ -4961,6 +4962,779 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-1600": {
+   "date": "2026-12-09",
+   "slot": "1600",
+   "wstart": "2026-12-09T13:03:00Z",
+   "wend": "2026-12-09T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "US-Israel Military Integration Measures Dropped from Annual Defense Bill",
+      "IDF Reservist Detained for Smuggling Captagon into Gaza",
+      "Romania Joins Germany in Buying Airbus SAMOC Air Defense Centers",
+      "Ukraine Neutralizes Over 500,000 Russian Drones in 2026"
+     ],
+     "he": [
+      "צעדי השילוב הצבאי בין ארה״ב לישראל הוסרו מהצעת חוק הביטחון השנתית",
+      "חייל מילואים נעצר בחשד להברחת כדורי קפטגון לרצועת עזה",
+      "רומניה מצטרפת לגרמניה ברכש מרכזי שליטה ובקרה SAMOC של Airbus",
+      "אוקראינה נטרלה למעלה מ-500,000 כטב״מים רוסיים בשנת 2026"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Policy",
+     "typeHe": "מדיניות ביטחון",
+     "h": {
+      "en": "US-Israel Military Integration Measures Dropped from Annual Defense Bill",
+      "he": "צעדי השילוב הצבאי בין ארה״ב לישראל הוסרו מהצעת חוק הביטחון השנתית"
+     },
+     "s": {
+      "en": "Provisions aimed at tightening U.S.-Israel military integration and increasing intelligence sharing have been removed from the final version of the annual defense policy bill.",
+      "he": "סעיפים שנועדו להדק את השילוב הצבאי בין ארה״ב לישראל ולהגביר את שיתוף הפעולה המודיעיני הוסרו מהנוסח הסופי של חוק תקציב הביטחון השנתי."
+     },
+     "what": {
+      "en": "Sources indicate that legislative provisions intended to formalize deeper integration between the IDF and U.S. CENTCOM, as well as enhanced intelligence-sharing protocols, were excluded from the National Defense Authorization Act (NDAA). This follows a period of intense debate over regional security architecture and the 'Golden Dome' layered defense concept.",
+      "he": "מקורות מצביעים על כך שסעיפי חקיקה שנועדו למסד שילוב עמוק יותר בין צה״ל לפיקוד המרכז של ארה״ב (CENTCOM), לצד פרוטוקולים משופרים לשיתוף מודיעין, הוצאו מחוק אישור ההגנה הלאומית (NDAA). זאת לאחר תקופה של דיונים אינטנסיביים על ארכיטקטורת הביטחון האזורית ותפיסת ההגנה הרב-שכבתית המכונה ״כיפת הזהב״."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "US / Israel",
+      "item": "Defense Integration Provisions",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: US / Israel · item: Defense Integration Provisions · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: US / Israel · מערכת/פרויקט: Defense Integration Provisions · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The removal of these measures suggests a shift or a pause in the formalization of a unified regional air and missile defense architecture, potentially complicating long-term deterrence-by-denial strategies against Iranian threats.",
+      "he": "הסרת הצעדים הללו מרמזת על שינוי או השהיה במיסוד ארכיטקטורת הגנה אווירית וטילים אזורית מאוחדת, מה שעלול לסבך אסטרטגיות הרתעה ארוכות טווח מול האיום האיראני."
+     },
+     "israel": {
+      "en": "Directly impacts the legal and budgetary framework for IDF cooperation with U.S. forces and the speed of intelligence transfer during active conflicts.",
+      "he": "משפיע ישירות על המסגרת המשפטית והתקציבית לשיתוף הפעולה של צה״ל עם הכוחות האמריקאיים ועל מהירות העברת המודיעין בזמן עימותים פעילים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/"
+      },
+      {
+       "t": "KomissarWhipla",
+       "u": "https://x.com/KomissarWhipla/status/2130653528888643786"
+      }
+     ],
+     "geo": {
+      "lat": 38.8895,
+      "lng": -77.0352,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__a1",
+       "name_en": "Defense Integration Provisions",
+       "name_he": "Defense Integration Provisions (מדיניות ביטחון)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: US / Israel · item: Defense Integration Provisions · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: US / Israel · מערכת/פרויקט: Defense Integration Provisions · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-07T183307Z_1124146574_RC203PAZT85S_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Reuters via Defense News",
+     "photo_credit_he": "תמונה: רויטרס דרך Defense News",
+     "photo_caption_en": "U.S. and Israeli military cooperation faces legislative hurdles in the latest defense bill.",
+     "photo_caption_he": "שיתוף הפעולה הצבאי בין ארה״ב לישראל ניצב בפני מכשולים חקיקתיים בחוק הביטחון האחרון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Military Discipline",
+     "typeHe": "משמעת צבאית",
+     "h": {
+      "en": "IDF Reservist Detained for Smuggling Captagon into Gaza",
+      "he": "חייל מילואים נעצר בחשד להברחת כדורי קפטגון לרצועת עזה"
+     },
+     "s": {
+      "en": "A resident of a Bedouin hamlet in the Negev serving in active reserve duty was detained for allegedly smuggling thousands of Captagon pills into Gaza.",
+      "he": "תושב יישוב בדואי בנגב המשרת במילואים פעילים נעצר בחשד להברחת אלפי כדורי קפטגון לתוך רצועת עזה."
+     },
+     "src": [
+      {
+       "t": "Emanuel Fabian",
+       "u": "https://x.com/manniefabian/status/2130663939612524903"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZGhM55W8AAVBvX.jpg",
+     "photo_outlet": "Emanuel Fabian",
+     "geo": {
+      "lat": 31.7827,
+      "lng": 34.7715,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__a2",
+       "name_en": "Military Discipline",
+       "name_he": "משמעת צבאית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Ukraine Neutralizes Over 500,000 Russian Drones in 2026",
+      "he": "אוקראינה נטרלה למעלה מ-500,000 כטב״מים רוסיים בשנת 2026"
+     },
+     "s": {
+      "en": "The Ukrainian Ministry of Defence reported neutralizing half a million Russian drones this year, including 42,600 Shahed-type loitering munitions.",
+      "he": "משרד ההגנה האוקראיני דיווח על נטרול חצי מיליון כטב״מים רוסיים השנה, כולל 42,600 חימושים משוטטים מסוג שאהד."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraine-says-it-has-taken-out-more-than-half-a-aillion-russian-drones-this-year-including-42600-shaheds/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Ukraine-says-private-air-defence-teams-have-shot-down-nearly-90-aerial-targets-since-they-began-operating-in-spring-2026.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 50.2986,
+      "lng": 30.626,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__a4",
+       "name_en": "C-UAS",
+       "name_he": "לוחמה בכטב״ם",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "UGV",
+     "typeHe": "כרב״ם",
+     "h": {
+      "en": "Poland Orders GEREON Unmanned Ground Vehicles from ARX Robotics",
+      "he": "פולין מזמינה כלי רכב קרקעיים בלתי מאוישים מדגם GEREON מחברת ARX Robotics"
+     },
+     "s": {
+      "en": "The Polish Ministry of Defense has contracted Munich-based ARX Robotics to deliver several dozen GEREON UGVs by the end of 2026.",
+      "he": "משרד ההגנה הפולני חתם על חוזה עם חברת ARX Robotics ממינכן לאספקת עשרות כרב״מים מדגם GEREON עד סוף שנת 2026."
+     },
+     "what": {
+      "en": "This marks Poland's first-ever procurement of medium-sized UGVs for operational use. The GEREON vehicles, already in use by Ukrainian forces, will be utilized for logistics, supply transport, and medical evacuation (medevac) of wounded soldiers.",
+      "he": "זהו הרכש הראשון אי פעם של פולין לכלי רכב קרקעיים בלתי מאוישים (כרב״ם) בגודל בינוני לשימוש מבצעי. רכבי ה-GEREON, שכבר נמצאים בשימוש הכוחות האוקראיניים, ישמשו ללוגיסטיקה, הובלת אספקה ופינוי רפואי של חיילים פצועים."
+     },
+     "figs": {
+      "seller": "ARX Robotics",
+      "buyer": "Poland",
+      "item": "GEREON UGVs",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: ARX Robotics · buyer: Poland · item: GEREON UGVs · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: ARX Robotics · רוכש/מפעיל: Poland · מערכת/פרויקט: GEREON UGVs · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The acquisition reflects a growing trend in European militaries to integrate autonomous ground systems to reduce personnel risk in frontline logistics.",
+      "he": "הרכישה משקפת מגמה גוברת בצבאות אירופה לשילוב מערכות קרקעיות אוטונומיות במטרה לצמצם את הסיכון לכוח אדם בלוגיסטיקה בקו החזית."
+     },
+     "israel": {
+      "en": "ARX Robotics competes with Israeli UGV manufacturers like Elbit Systems and IAI, who offer similar modular ground platforms.",
+      "he": "חברת ARX Robotics מתחרה ביצרניות כרב״מים ישראליות כמו אלביט מערכות והתעשייה האווירית, המציעות פלטפורמות קרקעיות מודולריות דומות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/poland-orders-arx-robotics-gereon-uncrewed-ground-vehicles/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/polen-beauftragt-arx-robotics-mit-lieferung-von-ugv/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "GEREON",
+       "name_he": "GEREON",
+       "manufacturer": "ARX Robotics",
+       "country": "Germany",
+       "category_en": "Medium Unmanned Ground Vehicle",
+       "category_he": "כלי רכב קרקעי בלתי מאויש בינוני",
+       "specs_en": "Modular payload; logistics and medevac capable; combat-proven in Ukraine.",
+       "specs_he": "מטען מודולרי; יכולות לוגיסטיקה ופינוי רפואי; מוכח קרבית באוקראינה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3957.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: ARX Robotics via Defence Blog",
+     "photo_credit_he": "תמונה: ARX Robotics דרך Defence Blog",
+     "photo_caption_en": "The GEREON UGV is designed for high-risk logistics and casualty evacuation.",
+     "photo_caption_he": "הכרב״ם GEREON תוכנן ללוגיסטיקה בסיכון גבוה ופינוי נפגעים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Small Arms",
+     "typeHe": "נק״ל",
+     "h": {
+      "en": "Denmark Procures FN EVOLYS Light Machine Guns",
+      "he": "דנמרק רוכשת מקלעים קלים מדגם FN EVOLYS"
+     },
+     "s": {
+      "en": "The Danish Ministry of Defence (DALO) signed a contract for the delivery of new FN EVOLYS light machine guns for the Army and Home Guard.",
+      "he": "משרד ההגנה הדני (DALO) חתם על חוזה לאספקת מקלעים קלים חדשים מדגם FN EVOLYS עבור הצבא והמשמר הלאומי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/evolys-daenemark-beschafft-neue-leichte-maschinengewehre/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Maschinengewehr-FN-EVOLYS_Bild_DALO.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 31.9849,
+      "lng": 34.6564,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__b2",
+       "name_en": "Small Arms",
+       "name_he": "נק״ל",
+       "manufacturer": "DK",
+       "country": "DK",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Export Control",
+     "typeHe": "בקרת ייצוא",
+     "h": {
+      "en": "US Removes Syria From Arms Embargo Export Control List",
+      "he": "ארה״ב מסירה את סוריה מרשימת אמברגו הנשק ובקרת הייצוא"
+     },
+     "s": {
+      "en": "The U.S. Commerce Department has officially removed Syria from its list of arms-embargoed countries, easing restrictions on military-related exports.",
+      "he": "משרד המסחר האמריקאי הסיר רשמית את סוריה מרשימת המדינות תחת אמברגו נשק, ובכך הקל על ההגבלות על ייצוא הקשור לציוד צבאי."
+     },
+     "what": {
+      "en": "The policy shift eases export controls on a range of military items and opens the door for broader U.S. trade with Damascus. This follows significant regional geopolitical shifts and internal U.S. policy reviews regarding the Syrian conflict.",
+      "he": "השינוי במדיניות מקל על בקרת הייצוא של מגוון פריטים צבאיים ופותח פתח לסחר אמריקאי רחב יותר עם דמשק. זאת בעקבות שינויים גיאופוליטיים אזוריים משמעותיים ובחינה מחדש של המדיניות האמריקאית בנוגע לסכסוך בסוריה."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Syria",
+      "item": "Military Export Licenses",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: USA · buyer: Syria · item: Military Export Licenses · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Syria · מערכת/פרויקט: Military Export Licenses · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "This represents a major pivot in U.S. Middle East policy, potentially signaling a normalization of relations or a strategic attempt to influence the Syrian government through economic and security engagement.",
+      "he": "זהו שינוי כיוון משמעותי במדיניות ארה״ב במזרח התיכון, שעשוי לאותת על נורמליזציה של היחסים או ניסיון אסטרטגי להשפיע על ממשלת סוריה באמצעות מעורבות כלכלית וביטחונית."
+     },
+     "israel": {
+      "en": "Directly impacts Israel's security calculations on its northern border and the potential for advanced technology to reach the Syrian military.",
+      "he": "משפיע ישירות על שיקולי הביטחון של ישראל בגבולה הצפוני ועל הפוטנציאל של טכנולוגיה מתקדמת להגיע לצבא סוריה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/us-removes-syria-from-arms-embargo-export-control-list/"
+      }
+     ],
+     "geo": {
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "label_en": "Damascus, Syria",
+      "label_he": "דמשק, סוריה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__c1",
+       "name_en": "Military Export Licenses",
+       "name_he": "Military Export Licenses (בקרת ייצוא)",
+       "manufacturer": "USA",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: USA · buyer: Syria · item: Military Export Licenses · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "יצרן/ספק: USA · רוכש/מפעיל: Syria · מערכת/פרויקט: Military Export Licenses · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/07/01KA60PM7QCRVA2BYD4P1G6MNZ.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "SA",
+     "countryHe": "ערב הסעודית",
+     "type": "Missile Strike",
+     "typeHe": "תקיפת טילים",
+     "h": {
+      "en": "UPDATE: Houthi Strike on Riyadh’s Kingdom Tower Injured 13",
+      "he": "עדכון: תקיפת החות׳ים על מגדל הממלכה בריאד פצעה 13 בני אדם"
+     },
+     "s": {
+      "en": "Saudi Civil Defense confirmed that 13 people were injured in the Houthi projectile strike on a landmark tower in Riyadh.",
+      "he": "ההגנה האזרחית הסעודית אישרה כי 13 בני אדם נפצעו בתקיפת הטיל של החות׳ים על מגדל בולט בריאד."
+     },
+     "what": {
+      "en": "Saudi Arabia's Civil Defense issued a statement confirming that the recent Houthi attack on the capital resulted in 13 injuries and significant material damage. This clarifies the impact of the strike which penetrated Riyadh's air defenses earlier this week.",
+      "he": "ההגנה האזרחית של ערב הסעודית פרסמה הצהרה המאשרת כי המתקפה האחרונה של החות׳ים על הבירה גרמה ל-13 פצועים ונזק חומרי משמעותי. הדבר מבהיר את השפעת התקיפה שחדרה את מערכות ההגנה האווירית של ריאד בתחילת השבוע."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Houthi Missile/Drone Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "item: Houthi Missile/Drone Strike · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Houthi Missile/Drone Strike · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The confirmation of casualties increases the pressure on Saudi Arabia to respond and highlights vulnerabilities in the defense of high-value urban targets.",
+      "he": "אישור קיומם של נפגעים מגביר את הלחץ על ערב הסעודית להגיב ומדגיש את נקודות התורפה בהגנה על מטרות עירוניות בעלות ערך גבוה."
+     },
+     "israel": {
+      "en": "The Houthi capability to strike deep into Riyadh with casualties is closely monitored by Israel as a proxy for potential threats to Israeli territory.",
+      "he": "היכולת של החות׳ים לתקוף בעומק ריאד ולגרום לנפגעים מנוטרת מקרוב על ידי ישראל כאינדיקציה לאיומים פוטנציאליים על שטח ישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/saudi-arabia-houthi-strike/"
+      }
+     ],
+     "geo": {
+      "lat": 24.7117,
+      "lng": 46.6744,
+      "label_en": "Kingdom Tower, Riyadh",
+      "label_he": "מגדל הממלכה, ריאד"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__c2",
+       "name_en": "Houthi Missile/Drone Strike",
+       "name_he": "Houthi Missile/Drone Strike (תקיפת טילים)",
+       "manufacturer": "SA",
+       "country": "SA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Houthi Missile/Drone Strike · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "מערכת/פרויקט: Houthi Missile/Drone Strike · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/houthi-strike-kingdom-tower-0.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-06-evening",
+      "id": "C1",
+      "uid": "2026-12-06-evening__C1",
+      "date": "2026-12-06",
+      "h": {
+       "en": "UPDATE: Houthi Drone Strikes Landmark Al Faisaliah Tower in Downtown Riyadh After Dec 5 Threat",
+       "he": "עדכון: כטב״ם חות׳י פגע במגדל אל-פייסליה בלב ריאד בעקבות איום מ-5 בדצמבר"
+      },
+      "prev_summary": {
+       "en": "A Houthi drone struck the Al Faisaliah Tower in Riyadh on December 6, initially reported as causing only material damage.",
+       "he": "כטב״ם חות׳י פגע במגדל אל-פייסליה בריאד ב-6 בדצמבר, וגרם לנזק חומרי ללא דיווח על נפגעים."
+      },
+      "new_info": {
+       "en": "Saudi authorities confirmed that 13 individuals were injured in the strike on the landmark building.",
+       "he": "רשויות ההגנה האזרחית בסעודיה אישרו כי 13 בני אדם נפצעו כתוצאה מפגיעת הטיל במגדל."
+      }
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Sanctions",
+     "typeHe": "סנקציות",
+     "h": {
+      "en": "US Sanctions Shipping Network Moving Iranian Oil for IRGC",
+      "he": "ארה״ב הטילה סנקציות על רשת ספנות המעבירה נפט איראני עבור משמרות המהפכה"
+     },
+     "s": {
+      "en": "The US Treasury sanctioned a global network moving hundreds of millions of dollars in Iranian oil, including vessels linked to the Revolutionary Guards.",
+      "he": "משרד האוצר האמריקאי הטיל סנקציות על רשת עולמית שהעבירה מאות מיליוני דולרים בנפט איראני, כולל כלי שיט הקשורים למשמרות המהפכה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/us-sanctions-shipping-network/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/sanctions-iranian-oil-network-0.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 38.6722,
+      "lng": -77.1944,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1600__c3",
+       "name_en": "Sanctions",
+       "name_he": "סנקציות",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים מרכזיים כפי שדווחו במקורות המצוינים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 9 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 9 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-09-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-07T183307Z_1124146574_RC203PAZT85S_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg",
+     "outlet": "Defense News",
+     "caption_en": "U.S. and Israeli military cooperation faces legislative hurdles in the latest defense bill.",
+     "caption_he": "שיתוף הפעולה הצבאי בין ארה״ב לישראל ניצב בפני מכשולים חקיקתיים בחוק הביטחון האחרון.",
+     "credit_en": "Photo: Reuters via Defense News",
+     "credit_he": "תמונה: רויטרס דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "us-israel integration measures dropped from defense bill, sources say",
+     "context_reason": "Article photo matched keywords: us-israel, measures, integration, dropped",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-09-1600/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZGhM55W8AAVBvX.jpg",
+     "outlet": "Emanuel Fabian",
+     "caption_en": "IDF Reservist Detained for Smuggling Captagon into Gaza",
+     "caption_he": "חייל מילואים נעצר בחשד להברחת כדורי קפטגון לרצועת עזה",
+     "credit_en": "Photo via Emanuel Fabian",
+     "credit_he": "תמונה דרך Emanuel Fabian",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Seized containers filled with Captagon pills",
+     "context_reason": "The image shows the physical evidence (Captagon pills in containers) directly related to the smuggling incident described in the article.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-09-1600/A2.jpg"
+    },
+    "A4": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Ukraine-says-private-air-defence-teams-have-shot-down-nearly-90-aerial-targets-since-they-began-operating-in-spring-2026.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Ukraine’s private air defence teams have shot down nearly 90 aerial targets since they began operating in spring 2026, the Ministry of Defence said. The ministry had reported more than 60 shootdowns by late October.",
+     "caption_he": "אוקראינה נטרלה למעלה מ-500,000 כטב״מים רוסיים בשנת 2026",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian mobile air defense team operating a heavy machine gun mounted on a pickup truck",
+     "context_reason": "The image depicts a mobile air defense unit, which is directly relevant to the story about neutralizing drones in Ukraine.",
+     "dimensions": "1200x975",
+     "local_src": "img/2026-12-09-1600/A4.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3957.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "The GEREON UGV is designed for high-risk logistics and casualty evacuation.",
+     "caption_he": "הכרב״ם GEREON תוכנן ללוגיסטיקה בסיכון גבוה ופינוי נפגעים.",
+     "credit_en": "Photo: ARX Robotics via Defence Blog",
+     "credit_he": "צילום: ארקס רובוטיקס באמצעות דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "ARX Robotics GEREON unmanned ground vehicle",
+     "context_reason": "The image depicts the GEREON UGV, which is the specific military system mentioned in the article headline and summary.",
+     "dimensions": "1400x951",
+     "local_src": "img/2026-12-09-1600/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Maschinengewehr-FN-EVOLYS_Bild_DALO.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Die dänische Beschaffungs- und Logistikorganisation des Verteidigungsministeriums (Danish Ministry of Defence Acquisition and Logistics Organisation, DALO) hat einen Vertrag über die Lieferung neuer leichter Maschinengewehre für das dänische Heer und die Heimwehr (Hjemmeværnet) vergeben.",
+     "caption_he": "דנמרק רוכשת מקלעים קלים מדגם FN EVOLYS",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "die dänische beschaffungs- und logistikorganisation des verteidigungsministeriums (danish ministry of defence acquisition and logistics organisation, dalo) hat einen vertrag über die lieferung neuer leichter maschinengewehre für das dänische heer und die heimwehr (hjemmeværnet) vergeben.",
+     "context_reason": "Article photo matched keywords: evolys, and, danish, ministry",
+     "dimensions": "1280x853",
+     "local_src": "img/2026-12-09-1600/B2.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/07/01KA60PM7QCRVA2BYD4P1G6MNZ.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "US Removes Syria From Arms Embargo Export Control List",
+     "caption_he": "ארה״ב מסירה את סוריה מרשימת אמברגו הנשק ובקרת הייצוא",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1280x719",
+     "local_src": "img/2026-12-09-1600/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/houthi-strike-kingdom-tower-0.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "UPDATE: Houthi Strike on Riyadh’s Kingdom Tower Injured 13",
+     "caption_he": "עדכון: תקיפת החות׳ים על מגדל הממלכה בריאד פצעה 13 בני אדם",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Riyadh skyline featuring the Kingdom Centre tower",
+     "context_reason": "The image depicts the Riyadh skyline, specifically the Kingdom Centre tower mentioned in the headline, providing relevant geographical context for the reported strike.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-09-1600/C2.jpg"
+    },
+    "C3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/sanctions-iranian-oil-network-0.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "US Sanctions Shipping Network Moving Iranian Oil for IRGC",
+     "caption_he": "ארה״ב הטילה סנקציות על רשת ספנות המעבירה נפט איראני עבור משמרות המהפכה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A naval vessel observing a commercial oil tanker at sea",
+     "context_reason": "The image depicts a naval ship monitoring a tanker, which directly illustrates the context of maritime sanctions enforcement and the monitoring of oil shipping networks.",
+     "dimensions": "1000x667",
+     "local_src": "img/2026-12-09-1600/C3.jpg"
+    }
+   }
+  },
   "2026-12-09-1500": {
    "date": "2026-12-09",
    "slot": "1500",
@@ -5681,6 +6455,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/09/romania-air-defense-centers/"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/"
       }
      ],
      "geo": {
@@ -5706,7 +6484,29 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "The Defense Post"
+     "photo_outlet": "The Defense Post",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-1600"
+     ],
+     "_all_countries": [
+      "ro"
+     ],
+     "_merged_facts": [
+      "The Romanian Ministry of Defense has moved to acquire two Airbus-built air and missile defense command centers. The deal, valued at approximately EUR 158 million, aims to bolster security in the Black Sea region.",
+      "The Romanian Ministry of National Defence plans to procure two Surface-to-Air Missile Operations Center (SAMOC) systems from Airbus Defence and Space.",
+      "Romania is leveraging a joint procurement framework with Germany to acquire the SAMOC systems. These centers will provide a unified command and control architecture for Romania's multi-layered ground-based air defense (GBAD) assets, specifically targeting enha"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Romania Joins Germany in Buying Airbus SAMOC Air Defense Centers",
+        "he": "רומניה מצטרפת לגרמניה ברכש מרכזי שליטה ובקרה SAMOC של Airbus"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-09-1600"
+      }
+     ]
     },
     {
      "id": "A3",
