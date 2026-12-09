@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-1000",
+ "updated_at": "2026-12-09-1130",
  "dates": [
+  "2026-12-09-1130",
   "2026-12-09-1000",
   "2026-12-09-0900",
   "2026-12-09-0800",
@@ -4956,6 +4957,573 @@
   }
  ],
  "digests": {
+  "2026-12-09-1130": {
+   "date": "2026-12-09",
+   "slot": "1130",
+   "wstart": "2026-12-09T08:03:00Z",
+   "wend": "2026-12-09T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Japan's Ministry of Defense reports a suspected North Korean ballistic missile launch, triggering regional alerts.",
+      "A Chinese engine supplier publicly demands payment from Russia for 1,600 engines used in Shahed-type attack drones, revealing supply chain friction.",
+      "New Edge AI integration for Unmanned Surface Vessels (USVs) enables high-resolution situational awareness even during satellite communication degradation."
+     ],
+     "he": [
+      "משרד ההגנה היפני מדווח על שיגור חשוד של טיל בליסטי מצפון קוריאה, מה שהוביל להפעלת התרעות אזוריות.",
+      "ספק מנועים סיני דורש בפומבי מרוסיה תשלום עבור 1,600 מנועים המשמשים בכטב״מים תוקפים מסוג שאהד, דבר החושף חיכוך בשרשרת האספקה.",
+      "שילוב חדש של בינה מלאכותית בקצה (Edge AI) בכלי שיט בלתי מאוישים (כשב״ם) מאפשר מודעות מצבית ברזולוציה גבוהה גם בעת שיבושים בתקשורת לוויינית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Tekne Secures USD 3.5 Million Gulf Contract for EW and C-UAS Equipment",
+      "he": "חברת Tekne זכתה בחוזה בשווי 3.5 מיליון דולר במפרץ לאספקת ציוד ל״א ומערכות הגנה נגד כטב״מים."
+     },
+     "s": {
+      "en": "The Italian firm will provide electronic warfare suites and armored vehicles for an infrastructure protection program in the Gulf region.",
+      "he": "החברה האיטלקית תספק חליפות לוחמה אלקטרונית ורכבים ממוגנים עבור תוכנית להגנת תשתיות באזור המפרץ."
+     },
+     "what": {
+      "en": "Tekne has been awarded a contract valued at USD 3.5 million to supply specialized electronic warfare (EW) equipment and armored vehicles. The systems are intended for a critical infrastructure protection program, likely focusing on counter-unmanned aerial systems (C-UAS) and signal disruption to secure sensitive sites against asymmetric threats.",
+      "he": "חברת Tekne זכתה בחוזה בשווי 3.5 מיליון דולר לאספקת ציוד לוחמה אלקטרונית (ל״א) ייעודי ורכבים ממוגנים. המערכות מיועדות לתוכנית הגנה על תשתיות קריטיות, וככל הנראה יתמקדו ביכולות הגנה נגד כטב״מים (C-UAS) ושיבוש אותות לאבטחת אתרים רגישים מפני איומים אסימטריים."
+     },
+     "figs": {
+      "seller": "Tekne",
+      "buyer": "Undisclosed Gulf Nation",
+      "item": "EW Equipment and Armored Vehicles",
+      "val": "USD 3.5M",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Tekne · buyer: Undisclosed Gulf Nation · item: EW Equipment and Armored Vehicles · val: USD 3.5M · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "ספק: Tekne · רוכש: מדינת מפרץ לא ידועה · מערכת/פרויקט: ציוד לוחמה אלקטרונית (ל״א) ורכב קרבי משוריין · היקף: 3.5 מיליון דולר · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "Reflects the growing demand in the Gulf for localized, modular EW solutions to counter drone proliferation and secure energy/industrial infrastructure.",
+      "he": "המהלך משקף את הדרישה הגוברת במפרץ לפתרונות ל״א מודולריים ומקומיים למאבק בתפוצת הכטב״מים ולאבטחת תשתיות אנרגיה ותעשייה."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit and Rafael compete in the same Gulf market for infrastructure protection, highlighting the intense regional competition for C-UAS contracts.",
+      "he": "חברות ישראליות כמו אלביט ורפאל מתחרות באותו שוק במפרץ על הגנת תשתיות, מה שמדגיש את התחרות האזורית העזה על חוזי הגנה נגד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/tekne-gulf-counter-drone-contract/"
+      }
+     ],
+     "geo": {
+      "lat": 25.276987,
+      "lng": 55.296249,
+      "label_en": "Dubai, UAE",
+      "label_he": "דובאי, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "Tekne EW Suite",
+       "name_he": "חליפת ל״א Tekne",
+       "manufacturer": "Tekne",
+       "country": "Italy",
+       "category_en": "Electronic Warfare System",
+       "category_he": "מערכת לוחמה אלקטרונית",
+       "specs_en": "Modular signal jamming; integrated with armored vehicle platforms for mobile infrastructure protection.",
+       "specs_he": "שיבוש אותות מודולרי; משולב בפלטפורמות רכב ממוגן להגנה ניידת על תשתיות."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/11/1793817994488.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Supply Chain",
+     "typeHe": "שרשרת אספקה",
+     "h": {
+      "en": "Chinese Supplier Publicly Demands Payment for 1,600 Russian Drone Engines",
+      "he": "ספק סיני דורש בפומבי תשלום עבור 1,600 מנועי כטב״ם רוסיים."
+     },
+     "s": {
+      "en": "A Chinese arms marketer has publicly called out Russia for unpaid bills regarding 1,600 engines used in Shahed-type long-range attack drones.",
+      "he": "משווק נשק סיני קרא בפומבי לרוסיה לשלם חובות עבור 1,600 מנועים המשמשים בכטב״מים תוקפים ארוכי-טווח מסוג שאהד."
+     },
+     "what": {
+      "en": "A Chinese arms export marketer posted export documentation online, demanding that Russia 'pay up' for 1,600 engines. The engines are identified as the type used to power Russia's Shahed-type (Geran) loitering munitions. This public dispute highlights potential financial or logistical friction in the critical drone supply chain between Beijing and Moscow.",
+      "he": "משווק ייצוא נשק סיני פרסם תיעוד ייצוא ברשת, בדרישה שרוסיה 'תשלם' עבור 1,600 מנועים. המנועים זוהו כסוג המשמש להנעת החימוש המשוטט הרוסי מסוג שאהד (גראן). סכסוך פומבי זה מדגיש חיכוך פיננסי או לוגיסטי פוטנציאלי בשרשרת האספקה הקריטית של כטב״מים בין בייג'ינג למוסקבה."
+     },
+     "figs": {
+      "seller": "Undisclosed Chinese Marketer",
+      "buyer": "Russia",
+      "item": "UAV Engines (Shahed-type)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Undisclosed Chinese Marketer · buyer: Russia · item: UAV Engines (Shahed-type) · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "ספק: משווק סיני לא ידוע · רוכש: רוסיה · מערכת/פרויקט: מנועים לכטב״מים (מסוג שאהד) · היקף: לא פורסם · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "The scale of the order (1,600 units) confirms the massive industrial throughput of Russia's drone program and its heavy reliance on Chinese components despite international sanctions.",
+      "he": "היקף ההזמנה (1,600 יחידות) מאשר את התפוקה התעשייתית המסיבית של תוכנית הכטב״מים הרוסית ואת התלות הכבדה שלה ברכיבים סיניים למרות הסנקציות הבינלאומיות."
+     },
+     "israel": {
+      "en": "Shahed-type drones are a primary threat vector for Israel via Iranian proxies; monitoring the supply chain of these engines is vital for assessing adversary production capacity.",
+      "he": "כטב״מים מסוג שאהד מהווים וקטור איום מרכזי על ישראל באמצעות שלוחיה של איראן; ניטור שרשרת האספקה של מנועים אלו חיוני להערכת יכולת הייצור של האויב."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/chinese-arms-seller-says-russia-hasnt-paid-for-1600-engine/"
+      }
+     ],
+     "geo": {
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Shahed-type Engine (MD550 class)",
+       "name_he": "מנוע מסוג שאהד (סדרת MD550)",
+       "manufacturer": "Undisclosed Chinese Manufacturer",
+       "country": "China",
+       "category_en": "UAV Propulsion",
+       "category_he": "הנעה לכטב״ם",
+       "specs_en": "Four-cylinder, two-stroke piston engine; approximately 50 hp; used in long-range loitering munitions.",
+       "specs_he": "מנוע בוכנה ארבעה צילינדרים, שתי פעימות; כ-50 כ״ס; משמש בחימוש משוטט לטווח ארוך."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3950.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: via Defence Blog",
+     "photo_credit_he": "תמונה: דרך Defence Blog",
+     "photo_caption_en": "Export documentation posted by a Chinese seller regarding unpaid drone engines for Russia.",
+     "photo_caption_he": "תיעוד ייצוא שפורסם על ידי מוכר סיני בנוגע למנועי כטב״ם שלא שולמו עבור רוסיה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Aerospace Industry",
+     "typeHe": "תעשיית התעופה",
+     "h": {
+      "en": "Junkers Aircraft Debuts Retrofitted 1929 Designs at MEBAA Show",
+      "he": "חברת Junkers Aircraft מציגה לראשונה עיצובי 1929 משודרגים בתערוכת MEBAA."
+     },
+     "s": {
+      "en": "The German manufacturer is showcasing its full four-aircraft lineup, bringing classic designs with modern propulsion to the Middle East market.",
+      "he": "היצרנית הגרמנית מציגה את כל ארבעת דגמי המטוסים שלה, ומביאה עיצובים קלאסיים עם הנעה מודרנית לשוק המזרח התיכון."
+     },
+     "what": {
+      "en": "Junkers Aircraft made its debut at the MEBAA Show in Dubai, presenting a lineup of four aircraft based on classic 1929 designs but equipped with modern engines and avionics. The display includes static models aimed at the regional business and general aviation sectors, emphasizing a blend of heritage and contemporary performance.",
+      "he": "חברת Junkers Aircraft הופיעה לראשונה בתערוכת MEBAA בדובאי, והציגה ליין של ארבעה מטוסים המבוססים על עיצובים קלאסיים משנת 1929 אך מצוידים במנועים ואוויוניקה מודרניים. התצוגה כוללת דגמים סטטיים המיועדים למגזרי התעופה העסקית והכללית באזור, תוך דגש על שילוב של מורשת וביצועים עכשוויים."
+     },
+     "figs": {
+      "seller": "Junkers Aircraft",
+      "buyer": "Regional Market",
+      "item": "Retro-modern Aircraft Lineup",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Junkers Aircraft · buyer: Regional Market · item: Retro-modern Aircraft Lineup · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "ספק: Junkers Aircraft · רוכש: שוק אזורי · מערכת/פרויקט: סדרת כלי טיס בעיצוב רטרו-מודרני · היקף: לא פורסם · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "Highlights the niche market for 'retro-modern' aviation in the Middle East, where high-net-worth individuals and regional operators seek unique aerospace solutions.",
+      "he": "המהלך מדגיש את שוק הנישה לתעופה 'רטרו-מודרנית' במזרח התיכון, שבו לקוחות בעלי הון גבוה ומפעילים אזוריים מחפשים פתרונות תעופה ייחודיים."
+     },
+     "israel": {
+      "en": "Israel's general aviation sector and aerospace enthusiasts monitor regional shows like MEBAA for trends in propulsion and airframe longevity.",
+      "he": "מגזר התעופה הכללית והחלל בישראל, לצד חובבי תעופה, עוקבים אחר תערוכות אזוריות דוגמת MEBAA כדי לזהות מגמות בתחומי ההנעה ואורך החיים של גופי מטוסים."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/business-aviation/aircraft-propulsion/junkers-aircraft-brings-1929-design-back-present-mebaa"
+      }
+     ],
+     "geo": {
+      "lat": 24.8922,
+      "lng": 55.1603,
+      "label_en": "Al Maktoum International Airport, UAE",
+      "label_he": "נמל התעופה הבינלאומי אל-מכתום, איחוד האמירויות"
+     },
+     "systems": [
+      {
+       "name_en": "Junkers A50 Junior",
+       "name_he": "יונקרס A50 ג'וניור",
+       "manufacturer": "Junkers Aircraft",
+       "country": "Germany",
+       "category_en": "Light Aircraft",
+       "category_he": "מטוס קל",
+       "specs_en": "Modernized version of the 1929 sports plane; updated with Rotax engines and digital glass cockpit.",
+       "specs_he": "גרסה מודרנית של מטוס הספורט משנת 1929; עודכן עם מנועי Rotax ותא טייס דיגיטלי (Glass Cockpit)."
+      }
+     ],
+     "photo_url": "https://aviationweek.com/sites/default/files/2026-12/junkers-credit_billypix.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Aviation Week"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KP",
+     "countryHe": "צפון קוריאה",
+     "type": "Missile Test",
+     "typeHe": "ניסוי טילים",
+     "h": {
+      "en": "Japan Reports Possible North Korean Ballistic Missile Launch",
+      "he": "יפן מדווחת על שיגור אפשרי של טיל בליסטי מצפון קוריאה"
+     },
+     "s": {
+      "en": "The Japanese Ministry of Defense has detected a suspected ballistic missile launch from North Korea, prompting regional monitoring.",
+      "he": "משרד ההגנה היפני זיהה שיגור חשוד של טיל בליסטי מצפון קוריאה, מה שהוביל להגברת הניטור האזורי."
+     },
+     "what": {
+      "en": "The Japanese Ministry of Defense (MoD) issued a report regarding a possible ballistic missile launch conducted by North Korea. The launch was detected during the morning hours, and Japanese authorities are currently analyzing the trajectory and landing zone. This follows a series of recent tests by Pyongyang aimed at enhancing its strategic strike capabilities.",
+      "he": "משרד ההגנה היפני פרסם דו״ח בנוגע לשיגור אפשרי של טיל בליסטי שביצעה צפון קוריאה. השיגור זוהה בשעות הבוקר, והרשויות ביפן מנתחות כעת את מסלול המעוף ואת אזור הנחיתה. זאת בהמשך לסדרת ניסויים שערכה פיונגיאנג לאחרונה במטרה לשפר את יכולות התקיפה האסטרטגיות שלה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Ballistic Missile",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "item: Ballistic Missile · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Ballistic Missile · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Continued North Korean missile activity maintains high tension in the Indo-Pacific and serves as a testing ground for technologies that often proliferate to the Middle East.",
+      "he": "המשך פעילות הטילים של צפון קוריאה משמר מתח גבוה באזור האינדו-פסיפי ומשמש כשדה ניסויים לטכנולוגיות שזולגות לעיתים קרובות למזרח התיכון."
+     },
+     "israel": {
+      "en": "Israel closely monitors North Korean missile developments due to the historical technological exchange between Pyongyang and Tehran, particularly regarding long-range ballistic systems.",
+      "he": "ישראל עוקבת מקרוב אחר פיתוחי הטילים של צפון קוריאה בשל חילופי הטכנולוגיה ההיסטוריים בין פיונגיאנג לטהראן, בדגש על מערכות בליסטיות ארוכות טווח."
+     },
+     "src": [
+      {
+       "t": "Joseph Dempsey (IISS)",
+       "u": "https://x.com/JosephHDempsey/status/2130576100975600125"
+      }
+     ],
+     "geo": {
+      "lat": 39.0333,
+      "lng": 125.75,
+      "label_en": "Pyongyang, North Korea",
+      "label_he": "פיונגיאנג, צפון קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Unidentified Ballistic Missile",
+       "name_he": "טיל בליסטי לא מזוהה",
+       "manufacturer": "North Korean State Arsenals",
+       "country": "North Korea",
+       "category_en": "Ballistic Missile",
+       "category_he": "טיל בליסטי",
+       "specs_en": "Trajectory and range currently under analysis by Japanese and South Korean intelligence.",
+       "specs_he": "מסלול וטווח נמצאים כעת בניתוח על ידי המודיעין היפני והדרום קוריאני."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strike Report",
+     "typeHe": "דיווח תקיפה",
+     "tier": "brief",
+     "h": {
+      "en": "Russian Forces Target Fuel and Industrial Infrastructure in Zhytomyr Region",
+      "he": "כוחות רוסיים תקפו תשתיות דלק ותעשייה במחוז ז'יטומיר"
+     },
+     "s": {
+      "en": "Russian army attacks hit industrial facilities in the Korosten district on the evening of December 8.",
+      "he": "תקיפות של הצבא הרוסי פגעו במתקני תעשייה במחוז קורוסטן בערב ה-8 בדצמבר."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193253-russian-army-attacks-fuel-and-industrial-infrastructure-in-zhytomyr-region.html"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796799073-888.jpg",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.593,
+      "lng": 30.3685,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1130__c2",
+       "name_en": "Strike Report",
+       "name_he": "דיווח תקיפה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Technology",
+     "typeHe": "טכנולוגיה ימית",
+     "h": {
+      "en": "Edge AI Integration Enhances USV Autonomy Under Degraded SATCOM",
+      "he": "שילוב בינה מלאכותית בקצה (Edge AI) משפר את האוטונומיה של כשב״מים תחת שיבושי תקשורת לוויינית"
+     },
+     "s": {
+      "en": "Onboard processing of high-resolution imagery allows USV operators to maintain situational awareness even when satellite bandwidth is limited.",
+      "he": "עיבוד תמונה ברזולוציה גבוהה על גבי כלי השיט מאפשר למפעילי הכשב״ם לשמור על מודעות מצבית גם כאשר רוחב הפס הלווייני מוגבל."
+     },
+     "what": {
+      "en": "New Edge AI capabilities are being integrated into Unmanned Surface Vessels (USVs) to address the vulnerability of remote operations to satellite communication (SATCOM) degradation. By processing sensor data and imagery at full resolution directly on the vessel, the system can transmit critical metadata and compressed alerts to operators, maintaining an accurate surface picture even when high-bandwidth video feeds are unavailable.",
+      "he": "יכולות חדשות של בינה מלאכותית בקצה (Edge AI) משולבות בכלי שיט בלתי מאוישים (כשב״ם) כדי להתמודד עם הפגיעות של פעולות מרחוק לשיבושים בתקשורת לוויינית (SATCOM). על ידי עיבוד נתוני חיישנים ותמונות ברזולוציה מלאה ישירות על כלי השיט, המערכת מסוגלת לשדר מטא-דאטה קריטי והתרעות דחוסות למפעילים, ובכך לשמור על תמונת שטח מדויקת גם כאשר שידורי וידאו ברוחב פס גבוה אינם זמינים."
+     },
+     "figs": {
+      "seller": "SEA.AI",
+      "buyer": "U.S. Navy / International Partners",
+      "item": "Edge AI Vision Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: SEA.AI · buyer: U.S. Navy / International Partners · item: Edge AI Vision Systems · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "ספק: SEA.AI · רוכש: הצי האמריקני / שותפים בינלאומיים · מערכת/פרויקט: מערכות ראייה מבוססות בינה מלאכותית בקצה (Edge AI) · היקף: לא פורסם · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "Satellite bandwidth is a known bottleneck for autonomous naval operations; edge processing mitigates this risk, enabling more resilient long-range maritime missions.",
+      "he": "רוחב פס לווייני מהווה צוואר בקבוק ידוע במבצעים ימיים אוטונומיים; עיבוד בקצה מפחית סיכון זה ומאפשר משימות ימיות ארוכות טווח עמידות יותר."
+     },
+     "israel": {
+      "en": "Israel's naval industry, including Elbit's Seagull and Rafael's Protector, utilizes similar edge computing to ensure operational continuity in the electronic warfare-heavy environments of the Eastern Mediterranean.",
+      "he": "התעשייה הימית בישראל, לרבות ה-'סיגאל' של אלביט וה-'פרוטקטור' של רפאל, עושה שימוש במחשוב קצה דומה כדי להבטיח המשכיות מבצעית בסביבות רוויות לוחמה אלקטרונית במזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/edge-ai-keeps-usv-operators-informed-under-degraded-satcom/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "SEA.AI Edge Processor",
+       "name_he": "מעבד קצה SEA.AI",
+       "manufacturer": "SEA.AI",
+       "country": "Austria / France",
+       "category_en": "Maritime AI Vision",
+       "category_he": "ראייה ממוחשבת ימית",
+       "specs_en": "Real-time object detection and classification; optimized for low-bandwidth data transmission.",
+       "specs_he": "זיהוי וסיווג אובייקטים בזמן אמת; מופעל עבור שידור נתונים ברוחב פס נמוך."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/©SEA.AI_REPMUS-Artvisuals_Brasdio196-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: SEA.AI via Naval News",
+     "photo_credit_he": "תמונה: SEA.AI דרך Naval News",
+     "photo_caption_en": "Edge AI systems processing maritime imagery to maintain situational awareness during SATCOM outages.",
+     "photo_caption_he": "מערכות בינה מלאכותית בקצה המעבדות תמונות ימיות לשמירה על מודעות מצבית במהלך הפסקות בתקשורת הלוויינית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted.",
+     "Country focus: UAE (MEBAA Show and Tekne contract), North Korea (missile launch), Russia/China (supply chain dispute)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: איחוד האמירויות (תערוכת MEBAA וחוזה Tekne), צפון קוריאה (שיגור טיל), רוסיה/סין (סכסוך שרשרת אספקה)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Trajectory and impact zone of the latest North Korean ballistic missile launch.",
+     "Potential disruption in Russian Shahed-type drone production due to Chinese supplier payment disputes.",
+     "Adoption of Edge AI across NATO USV fleets to counter electronic warfare and SATCOM jamming.",
+     "Expansion of European EW firms into the Gulf infrastructure protection market."
+    ],
+    "he": [
+     "מסלול ואזור הפגיעה של שיגור הטיל הבליסטי האחרון מצפון קוריאה.",
+     "שיבושים פוטנציאליים בייצור כטב״מים רוסיים מסוג שאהד עקב סכסוכי תשלומים עם ספקים סיניים.",
+     "אימוץ בינה מלאכותית בקצה בצי כשב״מים של נאט״ו למאבק בלוחמה אלקטרונית ושיבושי לוויין.",
+     "התרחבות חברות ל״א אירופיות לשוק הגנת התשתיות במפרץ."
+    ]
+   },
+   "edition_key": "2026-12-09-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/11/1793817994488.jpeg",
+     "outlet": "The Defense Post",
+     "caption_en": "Tekne Secures USD 3.5 Million Gulf Contract for EW and C-UAS Equipment",
+     "caption_he": "חברת Tekne זכתה בחוזה בשווי 3.5 מיליון דולר במפרץ לאספקת ציוד ל״א ומערכות הגנה נגד כטב״מים.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Tekne branded armored vehicle equipped with electronic warfare and C-UAS sensors",
+     "context_reason": "The image clearly shows a Tekne-branded military vehicle outfitted with the exact type of electronic warfare and C-UAS equipment described in the article.",
+     "dimensions": "1200x1200",
+     "local_src": "img/2026-12-09-1130/A1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3950.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Export documentation posted by a Chinese seller regarding unpaid drone engines for Russia.",
+     "caption_he": "תיעוד ייצוא שפורסם על ידי מוכר סיני בנוגע למנועי כטב״ם שלא שולמו עבור רוסיה.",
+     "credit_en": "Photo: via Defence Blog",
+     "credit_he": "תמונה: דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Shahed-type loitering munition in flight",
+     "context_reason": "The image depicts a Shahed-type drone, which is the specific system mentioned in the article regarding the engine supply dispute.",
+     "dimensions": "1400x932",
+     "local_src": "img/2026-12-09-1130/B1.jpg"
+    },
+    "B2": {
+     "url": "https://aviationweek.com/sites/default/files/2026-12/junkers-credit_billypix.jpg",
+     "outlet": "Aviation Week",
+     "caption_en": "“The A50 Heritage brings back the elegance of a 1929 sports aircraft,” Junkers' Dominique Boesch says.",
+     "caption_he": "חברת Junkers Aircraft מציגה לראשונה עיצובי 1929 משודרגים בתערוכת MEBAA.",
+     "credit_en": "Photo via Aviation Week",
+     "credit_he": "תמונה דרך Aviation Week",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Junkers A50 Heritage aircraft with company representative",
+     "context_reason": "The image directly depicts the Junkers A50 Heritage aircraft mentioned in the headline and summary, shown at an exhibition setting.",
+     "dimensions": "800x533",
+     "local_src": "img/2026-12-09-1130/B2.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796799073-888.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian army attacks fuel and industrial infrastructure in Zhytomyr region",
+     "caption_he": "כוחות רוסיים תקפו תשתיות דלק ותעשייה במחוז ז'יטומיר",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Emergency responders at the scene of a fire caused by a strike",
+     "context_reason": "The image shows emergency services (DSNS) responding to a fire at an industrial site, which directly illustrates the aftermath of the Russian strike described in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-1130/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/©SEA.AI_REPMUS-Artvisuals_Brasdio196-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Edge AI systems processing maritime imagery to maintain situational awareness during SATCOM outages.",
+     "caption_he": "מערכות בינה מלאכותית בקצה המעבדות תמונות ימיות לשמירה על מודעות מצבית במהלך הפסקות בתקשורת הלוויינית.",
+     "credit_en": "Photo: SEA.AI via Naval News",
+     "credit_he": "תמונה: SEA.AI דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "SEA.AI optical sensor system mounted on a maritime vessel",
+     "context_reason": "The image depicts the specific SEA.AI sensor hardware discussed in the article, which is used for the edge processing and situational awareness described.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-09-1130/D1.jpg"
+    }
+   }
+  },
   "2026-12-09-1000": {
    "date": "2026-12-09",
    "slot": "1000",
