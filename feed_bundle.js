@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-1300",
+ "updated_at": "2026-12-09-1400",
  "dates": [
+  "2026-12-09-1400",
   "2026-12-09-1300",
   "2026-12-09-1200",
   "2026-12-09-1130",
@@ -4959,6 +4960,738 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-1400": {
+   "date": "2026-12-09",
+   "slot": "1400",
+   "wstart": "2026-12-09T11:03:00Z",
+   "wend": "2026-12-09T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli firm Camero-Tech integrates AI visualization into its Xaver through-wall radar systems to enhance urban situational awareness.",
+      "Romania allocates USD 172 million for two Airbus air defense command centers to secure Black Sea airspace.",
+      "South Korean defense giants Hanwha and KAI unveil new autonomous ground vehicles and low-cost loitering munitions at K-DEX 2026.",
+      "U.S. House Republicans drop their version of the NDAA, signaling a major legislative impasse for the final defense bill."
+     ],
+     "he": [
+      "חברת קמרו-טק הישראלית משלבת ויזואליזציה מבוססת בינה מלאכותית במערכות המכ״ם מסדרת Xaver לחישה מבעד לקירות, כדי לשפר את המודעות המצבית בתווך העירוני.",
+      "רומניה מקצה 172 מיליון דולר לשני מרכזי פיקוד להגנה אווירית מתוצרת איירבוס לשם אבטחת המרחב האווירי בים השחור.",
+      "ענקיות הביטחון הדרום-קוריאניות האנווה וקאי חושפות רכבים קרקעיים אוטונומיים וחימושים משוטטים זולים בתערוכת K-DEX 2026.",
+      "הרפובליקנים בבית הנבחרים של ארה״ב מושכים את גרסתם לחוק סמכות ההגנה הלאומית (NDAA), במה שמסמן מבוי סתום חקיקתי משמעותי לקראת אישור תקציב הביטחון הסופי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Intelligence & Surveillance",
+     "typeHe": "מודיעין ותצפית",
+     "h": {
+      "en": "Camero-Tech Unveils AI-Driven Visualization for Through-Wall Radar Systems",
+      "he": "קמרו-טק חושפת ויזואליזציה מבוססת בינה מלאכותית למערכות מכ״ם חודר קירות"
+     },
+     "s": {
+      "en": "Israeli company Camero-Tech has introduced next-generation AI visualization for its Xaver Sense-Through-The-Wall (STTW) radar systems. The update allows for clearer object classification and real-time situational awareness in complex urban environments.",
+      "he": "חברת קמרו-טק הישראלית הציגה ויזואליזציה מבוססת בינה מלאכותית מהדור הבא עבור מערכות המכ״ם חודר הקירות (STTW) מסדרת Xaver. העדכון מאפשר סיווג מדויק יותר של אובייקטים ומודעות מצבית בזמן אמת בסביבות עירוניות מורכבות."
+     },
+     "what": {
+      "en": "Camero-Tech, based in Netanya, announced the integration of advanced AI algorithms into its Xaver line of STTW systems. This technology enhances the raw radar data, transforming it into intuitive 3D visualizations that distinguish between human targets, animals, and inanimate objects. The system utilizes Ultra-Wideband (UWB) pulse radar to detect movement and static objects behind solid barriers, providing tactical teams with a significant advantage in hostage rescue and counter-terrorism operations.",
+      "he": "חברת קמרו-טק מנתניה הודיעה על שילוב אלגוריתמי בינה מלאכותית מתקדמים בקו מערכות ה-STTW מסדרת Xaver. הטכנולוגיה משפרת את נתוני המכ״ם הגולמיים והופכת אותם לוויזואליזציות תלת-ממדיות אינטואיטיביות המבחינות בין מטרות אנושיות, בעלי חיים וחפצים דוממים. המערכת משתמשת במכ״ם פעימות בפס רחב במיוחד (UWB) לזיהוי תנועה ואובייקטים סטטיים מאחורי מחסומים מוצקים, ומעניקה לצוותים טקטיים יתרון משמעותי במבצעי חילוץ בני ערובה ולוחמה בטרור."
+     },
+     "figs": {
+      "seller": "Camero-Tech",
+      "buyer": "Global Defense/LE Markets",
+      "item": "Xaver AI Visualization Upgrade",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Camero-Tech · buyer: Global Defense/LE Markets · item: Xaver AI Visualization Upgrade · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: קמרו-טק · רוכש/מפעיל: שווקים ביטחוניים ורשויות אכיפת חוק · מערכת/פרויקט: שדרוג הדמיית בינה מלאכותית למערכות קסאבר · היקף: לא פורסם · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The integration of AI into STTW sensors addresses the 'clutter' problem in urban combat, reducing cognitive load for operators and speeding up decision-making in high-stakes environments.",
+      "he": "שילוב הבינה המלאכותית בחיישני ה-STTW פותר את בעיית ה״רעש״ בלוחמה עירונית, מפחית את העומס הקוגניטיבי על המפעילים ומאיץ את תהליך קבלת ההחלטות בסביבות עתירות סיכון."
+     },
+     "israel": {
+      "en": "Camero-Tech is an Israeli world leader in STTW technology; this development reinforces Israel's position as a hub for AI-driven tactical sensors.",
+      "he": "קמרו-טק היא מובילה עולמית ישראלית בטכנולוגיית STTW; פיתוח זה מחזק את מעמדה של ישראל כמוקד מוביל לחיישנים טקטיים מבוססי בינה מלאכותית."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/camero-tech-introduces-next-generation-ai-visualization-to-enhance-through-wall-situational-awareness"
+      }
+     ],
+     "geo": {
+      "lat": 32.3215,
+      "lng": 34.8532,
+      "label_en": "Netanya, Israel",
+      "label_he": "נתניה, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Xaver Series STTW",
+       "name_he": "סדרת Xaver לחישה מבעד לקירות",
+       "manufacturer": "Camero-Tech",
+       "country": "Israel",
+       "category_en": "Sense-Through-The-Wall Radar",
+       "category_he": "מכ״ם חודר קירות",
+       "specs_en": "UWB pulse radar; AI-driven 3D visualization; human/animal classification.",
+       "specs_he": "מכ״ם פעימות UWB; ויזואליזציה תלת-ממדית מבוססת בינה מלאכותית; סיווג אדם/חיה."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/xaver-lr40.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Romania Procures Two Airbus Air Defense Command Centers for USD 172 Million",
+      "he": "רומניה רוכשת שני מרכזי פיקוד להגנה אווירית מתוצרת איירבוס תמורת 172 מיליון דולר"
+     },
+     "s": {
+      "en": "The Romanian Ministry of Defense has moved to acquire two Airbus-built air and missile defense command centers. The deal, valued at approximately EUR 158 million, aims to bolster security in the Black Sea region.",
+      "he": "משרד ההגנה הרומני פעל לרכישת שני מרכזי פיקוד להגנה אווירית וטילים מתוצרת איירבוס. העסקה, ששוויה כ-158 מיליון אירו, נועדה לחזק את הביטחון באזור הים השחור."
+     },
+     "what": {
+      "en": "Romania is investing in two advanced command and control (C2) centers from Airbus to integrate its multi-layered air defense assets. This procurement is part of a broader modernization effort triggered by increased regional instability and the need for a unified air picture compatible with NATO standards.",
+      "he": "רומניה משקיעה בשני מרכזי פיקוד ובקרה (C2) מתקדמים מתוצרת איירבוס לשם שילוב נכסי ההגנה האווירית הרב-שכבתיים שלה. רכש זה מהווה חלק ממאמץ רחב יותר למודרניזציה, על רקע התגברות חוסר היציבות האזורית והצורך בתמונה אווירית מאוחדת התואמת את תקני נאט״ו."
+     },
+     "figs": {
+      "seller": "Airbus",
+      "buyer": "Romania",
+      "item": "Air Defense Command Centers",
+      "val": "USD 172M",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Airbus · buyer: Romania · item: Air Defense Command Centers · val: USD 172M · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: Romania · מערכת/פרויקט: Air Defense Command Centers · היקף: USD 172M · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The Black Sea has become a critical theater for NATO; these command centers will allow Romania to better coordinate its Patriot and SAMP/T batteries against evolving threats.",
+      "he": "הים השחור הפך לזירה קריטית עבור נאט״ו; מרכזי הפיקוד החדשים יאפשרו לרומניה לתאם טוב יותר את סוללות הפטריוט וסוללות ה-SAMP/T שלה מול איומים מתפתחים."
+     },
+     "israel": {
+      "en": "Romania is a significant user of Israeli defense technology, including Elbit systems; integration with European C2 centers is vital for future joint operations.",
+      "he": "רומניה היא צרכנית משמעותית של טכנולוגיה ביטחונית ישראלית, לרבות מערכות מתוצרת אלביט מערכות; השילוב עם מרכזי פיקוד ובקרה אירופיים חיוני לפעילות מבצעית משותפת בעתיד."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/romania-air-defense-centers/"
+      }
+     ],
+     "geo": {
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "label_en": "Bucharest, Romania",
+      "label_he": "בוקרשט, רומניה"
+     },
+     "systems": [
+      {
+       "name_en": "Airbus Air Defense C2",
+       "name_he": "מערכת פיקוד ובקרה להגנה אווירית של איירבוס",
+       "manufacturer": "Airbus",
+       "country": "France/Germany",
+       "category_en": "Command and Control",
+       "category_he": "פיקוד ובקרה",
+       "specs_en": "Multi-sensor integration; NATO Link-16 compatible; real-time threat evaluation.",
+       "specs_he": "שילוב רב-חיישנים; תאימות ל-Link-16 של נאט״ו; הערכת איומים בזמן אמת."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/romania-airbus-air-defense.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Legislation",
+     "typeHe": "חקיקה",
+     "h": {
+      "en": "UPDATE: U.S. House Republicans Drop NDAA Version Amid Legislative Standoff",
+      "he": "עדכון: הרפובליקנים בבית הנבחרים של ארה״ב מושכים את גרסת ה-NDAA על רקע מבוי סתום בחקיקה"
+     },
+     "s": {
+      "en": "Efforts to pass a final National Defense Authorization Act (NDAA) have hit a significant snag as House Republicans dropped their version of the bill. This development complicates the timeline for securing defense funding for 2027.",
+      "he": "המאמצים לאישור סופי של חוק סמכות ההגנה הלאומית (NDAA) נתקלו במכשול משמעותי לאחר שהרפובליקנים בבית הנבחרים משכו את גרסתם להצעת החוק. התפתחות זו מטילה ספק בלוחות הזמנים להבטחת תקציבי הביטחון לשנת 2027."
+     },
+     "what": {
+      "en": "The legislative process for the 2027 NDAA has stalled after House Republicans withdrew their proposal. This move follows internal disagreements over funding priorities and policy riders. Without a unified bill, the Department of Defense faces potential delays in authorizing new programs and multi-year procurement contracts.",
+      "he": "הליך החקיקה של חוק ה-NDAA לשנת 2027 נעצר לאחר שהרפובליקנים בבית הנבחרים חזרו בהם מהצעתם. מהלך זה מגיע בעקבות מחלוקות פנימיות סביב סדרי עדיפויות תקציביים וסעיפי מדיניות. בהיעדר חוק מאוחד, משרד ההגנה האמריקאי ניצב בפני עיכובים אפשריים באישור תוכניות חדשות ובחוזי רכש רב-שנתיים."
+     },
+     "why": {
+      "en": "A delay in the NDAA impacts long-term strategic planning and the ability to respond to emerging threats in the Indo-Pacific and Middle East.",
+      "he": "עיכוב באישור ה-NDAA פוגע בתכנון האסטרטגי לטווח ארוך וביכולת המענה לאיומים מתפתחים בזירת האינדו-פסיפיק ובמזרח התיכון."
+     },
+     "israel": {
+      "en": "The NDAA includes critical authorizations for U.S.-Israel missile defense cooperation and security assistance; any delay could impact the timing of these funds.",
+      "he": "ה-NDAA כולל אישורים קריטיים לשיתוף פעולה בהגנה מפני טילים וסיוע ביטחוני בין ארה״ב לישראל; כל עיכוב עלול להשפיע על עיתוי העברת הכספים הללו."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2130625081177223509"
+      }
+     ],
+     "geo": {
+      "lat": 38.8899,
+      "lng": -77.0091,
+      "label_en": "U.S. Capitol, Washington D.C.",
+      "label_he": "הקפיטול, וושינגטון די.סי."
+     },
+     "photo_url": "",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1400__a3",
+       "name_en": "Legislation",
+       "name_he": "חקיקה",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "UGV",
+     "typeHe": "רכב קרקעי בלתי מאויש",
+     "h": {
+      "en": "Hanwha Aerospace Debuts 'GRUNT' Unmanned Ground Vehicle at K-DEX 2026",
+      "he": "האנווה אירוספייס חושפת את הרכב הקרקעי הבלתי מאויש GRUNT בתערוכת K-DEX 2026"
+     },
+     "s": {
+      "en": "Hanwha Aerospace has unveiled its new GRUNT (GRound UNcrewed Transporter) UGV at the inaugural K-DEX exhibition. The 6x6 platform is designed for autonomous logistics and tactical support in high-threat environments.",
+      "he": "חברת האנווה אירוספייס חשפה את ה-GRUNT, רכב קרקעי בלתי מאויש חדש, בתערוכת K-DEX הראשונה. הפלטפורמה בתצורת 6x6 מיועדת ללוגיסטיקה אוטונומית וסיוע טקטי בסביבות מאוימות."
+     },
+     "what": {
+      "en": "The GRUNT UGV features a modular design capable of carrying various payloads, including medical evacuation kits, ammunition, and surveillance equipment. It utilizes advanced AI for autonomous navigation and obstacle avoidance. The vehicle is part of Hanwha's broader push into unmanned systems to address South Korea's shrinking military manpower.",
+      "he": "הרכב הקרקעי GRUNT כולל תכנון מודולרי המסוגל לשאת מטענים שונים, כולל ערכות פינוי רפואי, תחמושת וציוד תצפית. הוא משתמש בבינה מלאכותית מתקדמת לניווט אוטונומי והימנעות ממכשולים. הרכב הוא חלק מהדחיפה הרחבה של האנווה למערכות בלתי מאוישות כדי לתת מענה לצמצום כוח האדם הצבאי בדרום קוריאה."
+     },
+     "figs": {
+      "seller": "Hanwha Aerospace",
+      "buyer": "ROK Army (Target)",
+      "item": "GRUNT UGV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Hanwha Aerospace · buyer: ROK Army (Target) · item: GRUNT UGV · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Hanwha Aerospace · רוכש/מפעיל: ROK Army (Target) · מערכת/פרויקט: GRUNT UGV · היקף: Undisclosed · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The shift toward UGVs like GRUNT highlights the global trend of replacing human personnel with autonomous systems for 'dull, dirty, and dangerous' missions.",
+      "he": "המעבר לרכבים קרקעיים בלתי מאוישים כמו ה-GRUNT מדגיש את המגמה העולמית של החלפת כוח אדם במערכות אוטונומיות למשימות ״משעממות, מלוכלכות ומסוכנות״."
+     },
+     "israel": {
+      "en": "Hanwha competes and collaborates with Israeli firms like Elbit and IAI in the global UGV market; the GRUNT platform shares conceptual similarities with Israel's PROBOT.",
+      "he": "האנווה מתחרה ומשתפת פעולה עם חברות ישראליות כמו אלביט ותע״א בשוק ה-UGV העולמי; פלטפורמת ה-GRUNT חולקת דמיון קונספטואלי ל-PROBOT הישראלי."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-hanwha-updates-its-ugv-portfolio-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 37.5665,
+      "lng": 126.978,
+      "label_en": "Seoul, South Korea",
+      "label_he": "סיאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "GRUNT UGV",
+       "name_he": "רכב קרקעי בלתי מאויש GRUNT",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "South Korea",
+       "category_en": "Unmanned Ground Vehicle",
+       "category_he": "רכב קרקעי בלתי מאויש",
+       "specs_en": "6x6 drive; autonomous navigation; modular payload capacity.",
+       "specs_he": "הנעה 6x6; ניווט אוטונומי; קיבולת מטען מודולרית."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/GRUNT-696x465.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Communications",
+     "typeHe": "תקשורת",
+     "h": {
+      "en": "Lite Coms Unveils Raptor Multi-Orbit Terminals for Simultaneous GEO/LEO Connectivity",
+      "he": "לייט קומס חושפת את מסופי Raptor הרב-מסלוליים לקישוריות GEO/LEO בו-זמנית"
+     },
+     "s": {
+      "en": "Lite Coms has launched the Raptor family of multi-orbit Communications-on-the-Move (COTM) terminals. These systems provide simultaneous connectivity to GEO and LEO satellite constellations alongside 5G integration.",
+      "he": "חברת לייט קומס (Lite Coms) השיקה את משפחת מסופי ה-Raptor לתקשורת בתנועה (COTM) רב-מסלולית. מערכות אלו מספקות קישוריות בו-זמנית לקבוצות לוויינים במסלול GEO ו-LEO לצד שילוב דור 5 (5G)."
+     },
+     "what": {
+      "en": "The Raptor-O and Raptor-S terminals are designed for vehicle integration, allowing military units to maintain high-bandwidth data links even when switching between different satellite orbits. This redundancy is critical for maintaining command and control in electronically contested environments where single-orbit networks may be jammed or degraded.",
+      "he": "מסופי ה-Raptor-O וה-Raptor-S מיועדים לשילוב ברכבים, ומאפשרים ליחידות צבאיות לשמור על ערוצי נתונים ברוחב פס גבוה גם בעת מעבר בין מסלולי לוויין שונים. יתירות זו קריטית לשמירה על פיקוד ובקרה בסביבות מאוימות אלקטרונית שבהן רשתות במסלול יחיד עלולות להיחסם או להיפגע."
+     },
+     "figs": {
+      "seller": "Lite Coms",
+      "buyer": "Global Defense Markets",
+      "item": "Raptor COTM Terminals",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Lite Coms · buyer: Global Defense Markets · item: Raptor COTM Terminals · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: לייט קומס · רוכש/מפעיל: שווקים ביטחוניים גלובליים · מערכת/פרויקט: מסופי תקשורת בתנועה ראפטור · היקף: לא פורסם · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The shift to multi-orbit SATCOM reflects the military's need for resilient, 'always-on' connectivity that leverages the low latency of LEO and the broad coverage of GEO.",
+      "he": "המעבר לתקשורת לוויינית רב-מסלולית משקף את הצורך הצבאי בקישוריות עמידה וזמינה תמיד, המנצלת את השיהוי הנמוך של LEO ואת הכיסוי הרחב של GEO."
+     },
+     "israel": {
+      "en": "Israeli firms like Gilat and Orbit are major players in the COTM market; the Raptor family represents direct competition in the high-end tactical terminal segment.",
+      "he": "חברות ישראליות כמו גילת ואורביט הן שחקניות מרכזיות בשוק ה-COTM; משפחת ה-Raptor מהווה תחרות ישירה במגזר המסופים הטקטיים המתקדמים."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/lite-coms-unveils-raptor-family-of-multi-orbit-cotm-terminals-delivering-simultaneous-geo-and-leo-connectivity-with-5g-in-a-single-vehicle-terminal"
+      }
+     ],
+     "geo": {
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Raptor COTM Terminals",
+       "name_he": "מסופי תקשורת Raptor",
+       "manufacturer": "Lite Coms",
+       "country": "USA",
+       "category_en": "Satellite Communications",
+       "category_he": "תקשורת לוויינית",
+       "specs_en": "Simultaneous GEO/LEO/5G; vehicle-mounted; high-bandwidth.",
+       "specs_he": "קישוריות GEO/LEO/5G בו-זמנית; מותקן על רכב; רוחב פס גבוה."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Lite-Coms-Raptor.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "KAI Unveils Low-Cost Loitering Munition Inspired by Shahed-136 Design",
+      "he": "קאי חושפת חימוש משוטט בעלות נמוכה בהשראת תכנון ה-Shahed-136"
+     },
+     "s": {
+      "en": "Korea Aerospace Industries (KAI) has debuted a new low-cost loitering munition at K-DEX 2026. The system, which mirrors the design of the Iranian Shahed-136, is intended for mass-production and saturation attacks.",
+      "he": "חברת קאי (KAI) הציגה חימוש משוטט חדש בעלות נמוכה בתערוכת K-DEX 2026. המערכת, המזכירה בעיצובה את ה-Shahed-136 האיראני, מיועדת לייצור המוני ולמתקפות רוויה."
+     },
+     "what": {
+      "en": "KAI's new loitering munition, referred to as the Korean Low-Cost Unmanned Combat Air system, is designed to provide a cost-effective strike capability against fixed and mobile targets. It features a delta-wing configuration and is optimized for long-range missions. The development highlights South Korea's focus on asymmetric warfare capabilities to counter North Korean threats.",
+      "he": "החימוש המשוטט החדש של קאי, המכונה ״מערכת קרב אווירית בלתי מאוישת דרום-קוריאנית בעלות נמוכה״, תוכנן לספק יכולת תקיפה חסכונית נגד מטרות נייחות וניידות. הוא כולל תצורת כנף דלתא ומותאם למשימות ארוכות טווח. הפיתוח מדגיש את המיקוד של דרום קוריאה ביכולות לוחמה אסימטרית למול האיומים מצפון קוריאה."
+     },
+     "figs": {
+      "seller": "Korea Aerospace Industries (KAI)",
+      "buyer": "ROK Armed Forces (Target)",
+      "item": "Low-Cost Loitering Munition",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Korea Aerospace Industries (KAI) · buyer: ROK Armed Forces (Target) · item: Low-Cost Loitering Munition · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: תעשיות התעופה והחלל של קוריאה · רוכש/מפעיל: צבא דרום קוריאה · מערכת/פרויקט: חימוש משוטט מוזל · היקף: לא פורסם · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The global proliferation of Shahed-style 'suicide drones' has led major defense contractors to develop their own low-cost equivalents for mass-scale deployment.",
+      "he": "התפוצה העולמית של ״כטב״מי התאבדות״ בסגנון השאהד הובילה קבלני ביטחון גדולים לפתח גרסאות זולות משלהם לפריסה בקנה מידה רחב."
+     },
+     "israel": {
+      "en": "Israel is a pioneer in loitering munitions (Harop, Hero); KAI's entry into this segment increases competition for Israeli exports in the Indo-Pacific.",
+      "he": "ישראל היא חלוצה בתחום החימוש המשוטט (הארופ, הירו); הכניסה של קאי למגזר זה מגבירה את התחרות על הייצוא הישראלי באזור האינדו-פסיפי."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-kai-unveils-a-new-low-cost-loitering-munition-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 35.1796,
+      "lng": 128.0847,
+      "label_en": "Sacheon, South Korea",
+      "label_he": "סאצ'און, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Korean Low-Cost Unmanned Combat Air",
+       "name_he": "חימוש משוטט קוריאני בעלות נמוכה",
+       "manufacturer": "KAI",
+       "country": "South Korea",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Delta-wing design; long-range; optimized for mass production.",
+       "specs_he": "תצורת כנף דלתא; טווח ארוך; מותאם לייצור המוני."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/K-LUCAS-696x463.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Asian Military Review"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Propulsion",
+     "typeHe": "הנעה ימית",
+     "h": {
+      "en": "Leonardo DRS Selected to Provide Turbine Generators for U.S. Nuclear-Powered Fleet",
+      "he": "לאונרדו די-אר-אס נבחרה לספק גנרטורים של טורבינות עבור הצי הגרעיני של ארה״ב"
+     },
+     "s": {
+      "en": "Leonardo DRS has been chosen as a production source for turbine generators for the U.S. Naval Reactors Program. The contract will support the construction of nuclear-powered submarines and aircraft carriers.",
+      "he": "חברת לאונרדו די-אר-אס (Leonardo DRS) נבחרה כספקית ייצור לגנרטורים של טורבינות עבור תוכנית הכורים הימיים של ארה״ב. החוזה יתמוך בבניית צוללות ונושאות מטוסים המונעות באנרגיה גרעינית."
+     },
+     "what": {
+      "en": "The selection of Leonardo DRS adds critical supply chain capacity for the U.S. Navy's most advanced platforms, including the Columbia-class ballistic missile submarines and Ford-class aircraft carriers. These turbine generators are essential for converting nuclear reactor heat into electrical power for propulsion and onboard systems.",
+      "he": "בחירתה של לאונרדו DRS מוסיפה יכולת קריטית לשרשרת האספקה עבור הפלטפורמות המתקדמות ביותר של הצי האמריקני, בהן צוללות הטילים הבליסטיים מדגם ״קולומביה״ ונושאות המטוסים מדגם ״פורד״. טורבו-גנרטורים אלו חיוניים להמרת חום מהכור הגרעיני לאנרגיה חשמלית לצורך הנעה ומערכות הספינה."
+     },
+     "figs": {
+      "seller": "Leonardo DRS",
+      "buyer": "U.S. Navy",
+      "item": "Turbine Generators",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Leonardo DRS · buyer: U.S. Navy · item: Turbine Generators · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Leonardo DRS · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: Turbine Generators · היקף: Undisclosed · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Expanding the industrial base for nuclear components is a top priority for the U.S. Navy to avoid production bottlenecks in its fleet modernization schedule.",
+      "he": "הרחבת הבסיס התעשייתי לרכיבים גרעיניים היא עדיפות עליונה עבור הצי האמריקני, במטרה למנוע צווארי בקבוק בייצור במסגרת לוח הזמנים של מודרניזציית הצי."
+     },
+     "israel": {
+      "en": "Leonardo DRS is the parent company of RADA, a major Israeli defense electronics firm; this contract strengthens the overall financial position of the group.",
+      "he": "לאונרדו DRS היא חברת האם של ״ראדא״ (RADA), מחברות האלקטרוניקה הביטחונית המרכזיות בישראל; חוזה זה מחזק את חוסנה הפיננסי הכולל של הקבוצה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/turbine-generators-us-nuclear-warships/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8719,
+      "lng": -77.0563,
+      "label_en": "The Pentagon, Arlington, VA",
+      "label_he": "הפנטגון, ארלינגטון, וירג'יניה"
+     },
+     "systems": [
+      {
+       "name_en": "Naval Turbine Generators",
+       "name_he": "גנרטורים של טורבינות ימיות",
+       "manufacturer": "Leonardo DRS",
+       "country": "USA",
+       "category_en": "Nuclear Propulsion Components",
+       "category_he": "רכיבי הנעה גרעינית",
+       "specs_en": "High-output electrical generation; nuclear-grade reliability.",
+       "specs_he": "ייצור חשמל בהספק גבוה; אמינות ברמה גרעינית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/06/9514824-scaled.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "Legal/Surveillance",
+     "typeHe": "משפטי/מעקב",
+     "h": {
+      "en": "Briefly noted: Dutch Regulators Urged to Probe Microsoft's Role in Israeli Surveillance",
+      "he": "בקצרה: קריאה לרגולטורים בהולנד לחקור את מעורבותה של מיקרוסופט בפעולות מעקב ישראליות"
+     },
+     "s": {
+      "en": "Rights groups have requested Dutch authorities to investigate whether Microsoft assisted Israeli surveillance of Palestinians in the West Bank.",
+      "he": "ארגוני זכויות אדם פנו לרשויות בהולנד בבקשה לחקור האם מיקרוסופט סייעה למאמצי המעקב הישראליים אחר פלסטינים ביהודה ושומרון."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/dutch-microsofts-israel-surveillance-palestinians/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/06/AFP__20260614__MEI-PSE-MS-WBHIS-20260613-030__v1__MidRes__WestBankHebronIsraeliSettl.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 51.8492,
+      "lng": 4.2481,
+      "label_en": "Netherlands (The Hague / MoD)",
+      "label_he": "הולנד (האג / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1400__a4",
+       "name_en": "Legal/Surveillance",
+       "name_he": "משפטי/מעקב",
+       "manufacturer": "NL",
+       "country": "NL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 1 update, 1 briefly noted.",
+     "Country focus: Israel (Camero-Tech), Romania (Airbus), South Korea (Hanwha/KAI), USA (NDAA/Leonardo/Navy)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, עדכון אחד, פריט אחד בקצרה.",
+     "מיקוד מדינות: ישראל (קמרו-טק), רומניה (איירבוס), דרום קוריאה (האנווה/קאי), ארה״ב (NDAA/לאונרדו/הצי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of AI into urban combat sensors for real-time object classification.",
+     "Romanian air defense modernization and Black Sea security architecture.",
+     "U.S. House Republican strategy following the withdrawal of the NDAA version.",
+     "Proliferation of low-cost, Shahed-style loitering munitions in the Indo-Pacific."
+    ],
+    "he": [
+     "שילוב בינה מלאכותית בחיישני לוחמה עירונית לסיווג אובייקטים בזמן אמת.",
+     "מודרניזציית ההגנה האווירית של רומניה וארכיטקטורת הביטחון בים השחור.",
+     "האסטרטגיה של הרפובליקנים בבית הנבחרים של ארה״ב לאחר משיכת גרסת ה-NDAA.",
+     "תפוצת חימושים משוטטים זולים בסגנון שאהד באזור האינדו-פסיפי."
+    ]
+   },
+   "edition_key": "2026-12-09-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/xaver-lr40.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Camero-Tech Unveils AI-Driven Visualization for Through-Wall Radar Systems",
+     "caption_he": "קמרו-טק חושפת ויזואליזציה מבוססת בינה מלאכותית למערכות מכ״ם חודר קירות",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: xaver",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-09-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/romania-airbus-air-defense.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Romania Procures Two Airbus Air Defense Command Centers for USD 172 Million",
+     "caption_he": "רומניה רוכשת שני מרכזי פיקוד להגנה אווירית מתוצרת איירבוס תמורת 172 מיליון דולר",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, airbus, air, romania",
+     "dimensions": "1600x1039",
+     "local_src": "img/2026-12-09-1400/A2.jpg"
+    },
+    "B1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/GRUNT-696x465.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "The hybrid-engined GRound UNcrewed Transport (GRUNT) builds upon the success of the ARION-SMET 6x6 vehicle. (Gordon Arthur)",
+     "caption_he": "האנווה אירוספייס חושפת את הרכב הקרקעי הבלתי מאויש GRUNT בתערוכת K-DEX 2026",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "grunt",
+     "context_reason": "Article photo matched keywords: ground, the, uncrewed, 6x6",
+     "dimensions": "696x465",
+     "local_src": "img/2026-12-09-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Lite-Coms-Raptor.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Lite Coms Unveils Raptor Multi-Orbit Terminals for Simultaneous GEO/LEO Connectivity",
+     "caption_he": "לייט קומס חושפת את מסופי Raptor הרב-מסלוליים לקישוריות GEO/LEO בו-זמנית",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: raptor, coms, lite",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-09-1400/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/K-LUCAS-696x463.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "KAI publicly showed its K-LUCAS low-cost loitering munition for the first time at K-DEX 2026. (Gordon Arthur)",
+     "caption_he": "קאי חושפת חימוש משוטט בעלות נמוכה בהשראת תכנון ה-Shahed-136",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "k-lucas",
+     "context_reason": "Article photo matched keywords: the, k-dex, 2026, low-cost",
+     "dimensions": "696x463",
+     "local_src": "img/2026-12-09-1400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/06/9514824-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Leonardo DRS Selected to Provide Turbine Generators for U.S. Nuclear-Powered Fleet",
+     "caption_he": "לאונרדו די-אר-אס נבחרה לספק גנרטורים של טורבינות עבור הצי הגרעיני של ארה״ב",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-09-1400/D1.jpg"
+    },
+    "A4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/06/AFP__20260614__MEI-PSE-MS-WBHIS-20260613-030__v1__MidRes__WestBankHebronIsraeliSettl.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Dutch Regulators Urged to Probe Microsoft's Role in Israeli Surveillance",
+     "caption_he": "בקצרה: קריאה לרגולטורים בהולנד לחקור את מעורבותה של מיקרוסופט בפעולות מעקב ישראליות",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, israeli, west, bank",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-09-1400/A4.jpg"
+    }
+   }
+  },
   "2026-12-09-1300": {
    "date": "2026-12-09",
    "slot": "1300",
@@ -19553,7 +20286,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "BAE Systems",
       "buyer": "US Navy",
       "item": "Adaptable Deck Launcher (ADL)",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-08",
       "rep_date": "2026-12-08",
       "en": "seller: BAE Systems · buyer: US Navy · item: Adaptable Deck Launcher (ADL) · deal_date: 2026-12-08 · rep_date: 2026-12-08",
@@ -19575,6 +20308,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/navy-successfully-tests-adaptable-deck-launcher"
       }
      ],
      "geo": {
@@ -19601,8 +20338,9 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Naval News",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-09-1400",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -19610,10 +20348,18 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "_merged_facts": [
       "The U.S. Navy successfully tested BAE Systems' Adaptable Deck Launcher (ADL) to replace legacy MK 29 launchers on carriers and amphibious ships.",
-      "The U.S. Navy's NATO SEASPARROW Office (PMX-312) announced Dec 7 (20:18Z) and Naval News reported Dec 8 completion of China Lake live-fire tests for BAE Systems' above-deck Adaptable Deck Launcher, doubling carrier/amphibious ESSM capacity.",
-      "Announced by DVIDS / PAE Munitions on Dec 7 (20:18Z) and covered Dec 8, 2026 by Naval News, the U.S. Navy and 12-nation NATO SEASPARROW Program Office (PMX-312) completed a test series at NAWS China Lake firing Evolved SeaSparrow Missiles (ESSM) from BAE Syste"
+      "The NATO Sea Sparrow Program Office has successfully tested an Adaptable Deck Launcher (ADL). The system is designed to provide flexible missile launch capabilities for ships without traditional Vertical Launch Systems (VLS).",
+      "The ADL is a modular, deck-mounted launcher capable of firing various missiles, including the Evolved Sea Sparrow Missile (ESSM). The recent test demonstrated the system's ability to integrate with existing shipboard combat systems and successfully engage targ"
      ],
      "also": [
+      {
+       "h": {
+        "en": "U.S. Navy Successfully Tests Adaptable Deck Launcher for Surface Combatants",
+        "he": "הצי האמריקני השלים ניסוי מוצלח במשגר סיפון ורסטילי (Adaptable Deck Launcher) עבור כלי שיט קרביים"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-09-1400"
+      },
       {
        "h": {
         "en": "U.S. Navy Completes China Lake Live-Fire Tests of BAE Systems' Modular Adaptable Deck Launcher With Quad-Packed ESSMs",
