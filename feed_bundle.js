@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-1200",
+ "updated_at": "2026-12-09-1300",
  "dates": [
+  "2026-12-09-1300",
   "2026-12-09-1200",
   "2026-12-09-1130",
   "2026-12-09-1000",
@@ -4958,6 +4959,912 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-1300": {
+   "date": "2026-12-09",
+   "slot": "1300",
+   "wstart": "2026-12-09T10:03:00Z",
+   "wend": "2026-12-09T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Reports emerge of a U.S. freeze on military aid transfers to Israel, creating a liquidity crisis for the Ministry of Defense.",
+      "The Pentagon estimates the cost of Operation Epic Fury against Iran has exceeded USD 46.6 billion as of late 2026.",
+      "Denmark and South Korea announce major military overhauls, pivoting toward AI, drones, and uncrewed systems over traditional heavy armor."
+     ],
+     "he": [
+      "דיווחים על הקפאת העברות סיוע צבאי מארה״ב לישראל, המייצרת משבר נזילות במשרד הביטחון.",
+      "הפנטגון מעריך כי עלות מבצע Epic Fury נגד איראן חצתה את רף ה-46.6 מיליארד דולר נכון לסוף 2026.",
+      "דנמרק ודרום קוריאה הכריזו על ארגון מחדש של צבאותיהן, תוך הסטת משאבים לבינה מלאכותית, כטב״מים ומערכות בלתי מאוישות על חשבון שריון כבד."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Policy",
+     "typeHe": "מדיניות ביטחון",
+     "h": {
+      "en": "U.S. Reportedly Freezes Military Aid Transfers to Israel Amid Funding Shortfall",
+      "he": "דיווח: ארה״ב מקפיאה העברות סיוע צבאי לישראל בשל מחסור תקציבי"
+     },
+     "s": {
+      "en": "The United States has reportedly suspended military aid transfers to Israel, leaving the Ministry of Defense with a cash shortage for existing arms contracts.",
+      "he": "ארצות הברית השעתה לכאורה העברות סיוע צבאי לישראל, מה שהותיר את משרד הביטחון עם מחסור במזומנים למימון חוזי נשק קיימים."
+     },
+     "what": {
+      "en": "Senior Israeli military officers have indicated that the suspension of aid transfers is impacting the Ministry of Defense's ability to fulfill payments for signed contracts. The freeze is reportedly linked to broader U.S. budgetary constraints or policy shifts, though official confirmation from Washington is pending. This development follows the release of the final U.S. defense bill which excluded certain war-related limits.",
+      "he": "קצינים בכירים בצה״ל ציינו כי השעיית העברות הסיוע משפיעה על יכולתו של משרד הביטחון לעמוד בתשלומים עבור חוזים חתומים. הדיווחים קושרים את ההקפאה למגבלות תקציביות רחבות יותר בארה״ב או לשינויי מדיניות, אם כי טרם התקבל אישור רשמי מוושינגטון. התפתחות זו מגיעה בעקבות פרסום נוסח חוק תקציב הביטחון האמריקאי הסופי שהשמיט מגבלות מסוימות הקשורות למלחמה."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Israel",
+      "item": "Military Aid Transfers (FMF)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: USA · buyer: Israel · item: Military Aid Transfers (FMF) · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Israel · מערכת/פרויקט: Military Aid Transfers (FMF) · היקף: Undisclosed · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "A sustained freeze could disrupt the procurement of critical munitions and long-term platform upgrades, potentially affecting Israel's operational readiness during ongoing regional conflicts.",
+      "he": "הקפאה ממושכת עלולה לשבש את הרכש של חימושים קריטיים ושדרוגי פלטפורמות ארוכי טווח, מה שעשוי להשפיע על המוכנות המבצעית של ישראל במהלך עימותים אזוריים מתמשכים."
+     },
+     "israel": {
+      "en": "Directly impacts the Israeli Ministry of Defense and major contractors like IAI, Elbit, and Rafael who rely on FMF-funded contracts.",
+      "he": "משפיע ישירות על משרד הביטחון הישראלי ועל קבלניות גדולות כמו תע״א, אלביט ורפאל המסתמכות על חוזים במימון סיוע חוץ (FMF)."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/us-freezes-military-aid-israel/"
+      }
+     ],
+     "geo": {
+      "lat": 32.05,
+      "lng": 34.76,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1300__a1",
+       "name_en": "Military Aid Transfers (FMF)",
+       "name_he": "Military Aid Transfers (FMF) (מדיניות ביטחון)",
+       "manufacturer": "USA",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: USA · buyer: Israel · item: Military Aid Transfers (FMF) · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "יצרן/ספק: USA · רוכש/מפעיל: Israel · מערכת/פרויקט: Military Aid Transfers (FMF) · היקף: Undisclosed · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/07/p20250707dt-0356_54640735731_o.jpeg",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UAE",
+     "countryHe": "איחוד האמירויות הערביות",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Insitu Awarded USD 80 Million Contract to Harden ScanEagle Drones for Middle East Customer",
+      "he": "חברת Insitu זכתה בחוזה של 80 מיליון דולר להקשחת כטב״מי ScanEagle עבור לקוח במזרח התיכון"
+     },
+     "s": {
+      "en": "Insitu will upgrade ScanEagle surveillance drones for a Middle Eastern military to enhance resilience and endurance in contested environments.",
+      "he": "חברת Insitu תשדרג כטב״מי איסוף מסוג ScanEagle עבור צבא במזרח התיכון כדי לשפר את השרידות והשהייה בסביבות לחימה רוויות."
+     },
+     "what": {
+      "en": "The multi-year contract focuses on hardening the ScanEagle platform against electronic warfare and improving its survivability. The upgrades are designed to ensure the tactical UAV can operate effectively in high-threat areas where GPS and communications may be degraded.",
+      "he": "החוזה הרב-שנתי מתמקד בהקשחת פלטפורמת ה-ScanEagle מפני לוחמה אלקטרונית ושיפור שרידותה. השדרוגים נועדו להבטיח שהכטב״ם הטקטי יוכל לפעול ביעילות באזורי איום גבוה שבהם ה-GPS והתקשורת עלולים להיות משובשים."
+     },
+     "figs": {
+      "seller": "Insitu (Boeing)",
+      "buyer": "Middle East Military (Undisclosed)",
+      "item": "ScanEagle Upgrades",
+      "val": "USD 80M",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Insitu (Boeing) · buyer: Middle East Military (Undisclosed) · item: ScanEagle Upgrades · val: USD 80M · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מוכר: Insitu (Boeing) · קונה: צבא המזרח התיכון (לא פורסם) · פריט: שדרוגים של ScanEagle · מחיר: 80 מיליון דולר · תאריך עסקה: 9 בדצמבר 2026 · תאריך דיווח: 9 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Reflects a growing regional demand for tactical ISR assets that can survive modern electronic warfare and anti-access/area-denial (A2/AD) environments.",
+      "he": "משקף דרישה אזורית גוברת לאמצעי איסוף ותצפית (ISR) טקטיים המסוגלים לשרוד לוחמה אלקטרונית מודרנית וסביבות מנע גישה (A2/AD)."
+     },
+     "israel": {
+      "en": "The proliferation of hardened ISR drones in the Gulf influences the regional balance of electronic warfare capabilities.",
+      "he": "תפוצת כטב״מי איסוף מוקשחים במפרץ משפיעה על מאזן היכולות האזורי בתחום הלוחמה האלקטרונית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/insitu-middle-east-scaneagle-drones/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "ScanEagle",
+       "name_he": "סקאן-איגל",
+       "manufacturer": "Insitu",
+       "country": "USA",
+       "category_en": "Small Tactical Unmanned Aircraft System",
+       "category_he": "מערכת כטב״ם טקטית קטנה",
+       "specs_en": "Endurance >20 hours; ceiling 19,500 ft; modular payload integration.",
+       "specs_he": "שהייה מעל 20 שעות; רום טיסה 19,500 רגל; שילוב מטען ייעודי מודולרי."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-insitu-scaneagle-drones-middle-east.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 24.2395,
+      "lng": 54.5061,
+      "label_en": "UAE (Abu Dhabi / EDGE Group)",
+      "label_he": "איחוד האמירויות (אבו דאבי / EDGE)"
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Fixed-Wing",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Russian Su-30SM Fighter Crashes into Sea of Azov; Friendly Fire Suspected",
+      "he": "מטוס קרב רוסי מסוג Su-30SM התרסק בים אזוב; חשד לירי דו-צדדי"
+     },
+     "s": {
+      "en": "A Russian multirole fighter crashed on December 8, with reports suggesting it may have been accidentally targeted by Russian air defenses.",
+      "he": "מטוס קרב רב-משימתי רוסי התרסק ב-8 בדצמבר, כאשר דיווחים מצביעים על כך שייתכן והופל בטעות על ידי מערכות ההגנה האווירית של רוסיה."
+     },
+     "what": {
+      "en": "The Su-30SM, carrying two pilots, went down in the Sea of Azov. Search and rescue operations have so far failed to locate the crew. Russian military bloggers and Ukrainian monitoring channels suggest the incident might be a result of a friendly fire malfunction within the Russian integrated air defense network.",
+      "he": "מטוס ה-Su-30SM, ובו שני טייסים, צלל לים אזוב. פעולות חיפוש והצלה טרם הצליחו לאתר את הצוות. בלוגרים צבאיים רוסים וערוצי ניטור אוקראיניים מעריכים כי האירוע עשוי להיות תוצאה של תקלת ירי דו-צדדי בתוך רשת ההגנה האווירית הרוסית."
+     },
+     "figs": {
+      "item": "Su-30SM Multirole Fighter",
+      "loss_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "item: Su-30SM Multirole Fighter · loss_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "פריט: מטוס קרב רב-תכליתי מדגם סוחוי Su-30SM · תאריך אובדן: 8 בדצמבר 2026 · תאריך דיווח: 9 בדצמבר 2026"
+     },
+     "why": {
+      "en": "The loss of a modern multirole fighter and its crew highlights ongoing coordination challenges within Russian aerospace forces and the high attrition rate of the conflict.",
+      "he": "אובדן מטוס קרב מודרני וצוותו מדגיש את אתגרי התיאום המתמשכים בתוך כוחות האוויר והחלל של רוסיה ואת שיעור השחיקה הגבוה בעימות."
+     },
+     "israel": {
+      "en": "Operational failures in Russian air defense coordination are monitored by Israel to assess the effectiveness of Russian-made systems deployed in the Middle East.",
+      "he": "כשלי תיאום מבצעיים בהגנה האווירית הרוסית מנוטרים על ידי ישראל כדי להעריך את יעילות המערכות מתוצרת רוסיה הפרוסות במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/russian-su-30sm-fighter-crashes-into-sea-of-azov/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Su-30SM",
+       "name_he": "סוחוי Su-30SM",
+       "manufacturer": "Sukhoi",
+       "country": "Russia",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Twin-engine, two-seat supermaneuverable fighter; equipped with N011M Bars radar.",
+       "specs_he": "דו-מנועי, דו-מושבי, בעל יכולת תמרון-על; מצויד במכ״ם N011M Bars."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3956.jpg",
+     "photo_outlet": "Defence Blog",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 55.8502,
+      "lng": 37.6286,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Strategic Pivot",
+     "typeHe": "שינוי אסטרטגי",
+     "h": {
+      "en": "Denmark Reallocates Defense Funding from Tanks to Drones and Hybrid Naval Fleet",
+      "he": "דנמרק מסיטה תקציבי ביטחון מטנקים לטובת כטב״מים וצי ימי היברידי"
+     },
+     "s": {
+      "en": "Citing lessons from Ukraine, Denmark is reducing its planned tank procurement to invest in autonomous technology and a hybrid naval fleet.",
+      "he": "בהתבסס על לקחי המלחמה באוקראינה, דנמרק מצמצמת את רכש הטנקים המתוכנן לטובת השקעה בטכנולוגיה אוטונומית ובצי ימי היברידי."
+     },
+     "what": {
+      "en": "The Danish Defense Minister announced a shift in the country's investment strategy, prioritizing drones for the army and the development of a hybrid naval fleet. The decision stems from observations of how technology is being utilized in new ways on the Ukrainian battlefield, leading to a reduction in traditional heavy armor investments.",
+      "he": "שר הביטחון הדני הכריז על שינוי באסטרטגיית ההשקעות של המדינה, תוך מתן עדיפות לכטב״מים עבור הצבא ופיתוח צי ימי היברידי. ההחלטה נובעת מתצפיות על האופן שבו טכנולוגיה מנוצלת בדרכים חדשות בשדה הקרב האוקראיני, מה שהוביל לצמצום ההשקעות בשריון כבד מסורתי."
+     },
+     "figs": {
+      "buyer": "Denmark",
+      "rep_date": "2026-12-09",
+      "en": "buyer: Denmark · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: Denmark · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "This move reflects a broader European trend of re-evaluating force structure in favor of high-tech, lower-cost autonomous systems over legacy platforms.",
+      "he": "מהלך זה משקף מגמה אירופית רחבה יותר של הערכה מחדש של מבנה הכוח לטובת מערכות אוטונומיות עתירות טכנולוגיה וזולות יותר על פני פלטפורמות מורשת."
+     },
+     "israel": {
+      "en": "Danish interest in drones and hybrid naval systems presents opportunities for Israeli defense firms specializing in maritime autonomy and tactical UAVs.",
+      "he": "העניין הדני בכטב״מים ובמערכות ימיות היברידיות מייצר הזדמנויות עבור חברות ביטחוניות ישראליות המתמחות באוטונומיה ימית ובכטב״מים טקטיים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/07/2411_denmark-mod-mq-9b-seaguardian-2_a2-594x420mm_l16062-2025-artikel2-e1753280407520-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 31.8721,
+      "lng": 34.8058,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1300__b3",
+       "name_en": "Strategic Pivot",
+       "name_he": "שינוי אסטרטגי",
+       "manufacturer": "DK",
+       "country": "DK",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: Denmark · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: Denmark · דיווח: 2026-12-09"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "USA",
+     "countryHe": "ארה״ב",
+     "type": "Operations Finance",
+     "typeHe": "מימון מבצעים",
+     "h": {
+      "en": "Pentagon Estimates Operation Epic Fury Costs Surpass USD 46.6 Billion",
+      "he": "הפנטגון מעריך: עלויות מבצע Epic Fury חצו את רף ה-46.6 מיליארד דולר"
+     },
+     "s": {
+      "en": "The cost of the combined strike campaign against Iran has reached a massive milestone as of late September 2026.",
+      "he": "עלות מערכת התקיפה המשולבת נגד איראן הגיעה לאבן דרך משמעותית נכון לסוף ספטמבר 2026."
+     },
+     "what": {
+      "en": "According to a Lead Inspector General report to Congress, the Pentagon estimates that Operation Epic Fury—the sustained strike campaign against Iranian targets—has cost USD 46.6 billion through September 30, 2026. The figure includes munitions expenditure, carrier strike group deployments, and logistical support.",
+      "he": "על פי דו״ח המפקח הכללי לקונגרס, הפנטגון מעריך כי מבצע Epic Fury — מערכת התקיפות המתמשכת נגד מטרות איראניות — עלה 46.6 מיליארד דולר עד ל-30 בספטמבר 2026. הנתון כולל הוצאות על חימושים, פריסת קבוצות תקיפה של נושאות מטוסים ותמיכה לוגיסטית."
+     },
+     "figs": {
+      "buyer": "USA",
+      "item": "Operation Epic Fury Expenditure",
+      "val": "USD 46.6B",
+      "rep_date": "2026-12-09",
+      "en": "buyer: USA · item: Operation Epic Fury Expenditure · val: USD 46.6B · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: USA · מערכת/פרויקט: Operation Epic Fury Expenditure · היקף: USD 46.6B · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The immense financial scale of the operation underscores the intensity of the conflict and the significant strain on U.S. munitions stockpiles and defense budgets.",
+      "he": "ההיקף הכספי העצום של המבצע מדגיש את עצימות העימות ואת העומס המשמעותי על מלאי החימושים ותקציבי הביטחון של ארה״ב."
+     },
+     "israel": {
+      "en": "Israel is a key strategic partner in the regional architecture supported by Operation Epic Fury, benefiting from the degradation of Iranian military infrastructure.",
+      "he": "ישראל היא שותפה אסטרטגית מרכזית בארכיטקטורה האזורית הנתמכת על ידי מבצע Epic Fury, ונהנית מהשחיקה של התשתית הצבאית האיראנית."
+     },
+     "src": [
+      {
+       "t": "OSINTdefender",
+       "u": "https://x.com/sentdefender/status/2130619366815207452"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZF64r4XgAArXFT.jpg",
+     "photo_outlet": "OSINTdefender",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 38.9528,
+      "lng": -77.0485,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "USA",
+     "countryHe": "ארה״ב",
+     "type": "Defense Policy",
+     "typeHe": "מדיניות ביטחון",
+     "h": {
+      "en": "Final U.S. Defense Bill Excludes Limits on Iran Conflict",
+      "he": "הגרסה הסופית של חוק תקציב הביטחון האמריקאי אינה כוללת מגבלות על המלחמה באיראן"
+     },
+     "s": {
+      "en": "The final text of the USD 1.14 trillion FY2027 defense bill authorizes full funding without imposing legislative constraints on the war with Iran.",
+      "he": "הנוסח הסופי של חוק תקציב הביטחון לשנת 2027, בסך 1.14 טריליון דולר, מאשר מימון מלא מבלי להטיל מגבלות חקיקתיות על המלחמה באיראן."
+     },
+     "what": {
+      "en": "U.S. lawmakers released the final text of the fiscal 2027 National Defense Authorization Act (NDAA). While it addresses various administrative issues, it notably omits proposed amendments that would have limited the executive branch's authority to conduct operations against Iran. This ensures continued funding for Operation Epic Fury.",
+      "he": "מחוקקים בארה״ב פרסמו את הנוסח הסופי של חוק אישור ההגנה הלאומית (NDAA) לשנת 2027. בעוד שהוא עוסק בנושאים מנהלתיים שונים, הוא משמיט באופן בולט תיקונים מוצעים שהיו מגבילים את סמכות הרשות המבצעת לנהל מבצעים נגד איראן. הדבר מבטיח המשך מימון למבצע Epic Fury."
+     },
+     "figs": {
+      "buyer": "USA",
+      "item": "FY2027 NDAA",
+      "val": "USD 1.14T",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: USA · item: FY2027 NDAA · val: USD 1.14T · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: USA · מערכת/פרויקט: FY2027 NDAA · היקף: USD 1.14T · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The lack of legislative limits grants the U.S. military significant flexibility in its regional strike campaign, signaling a long-term commitment to the current operational tempo.",
+      "he": "היעדר מגבלות חקיקתיות מעניק לצבא ארה״ב גמישות משמעותית במערכת התקיפות האזורית שלו, ומאותת על מחויבות ארוכת טווח לקצב המבצעי הנוכחי."
+     },
+     "israel": {
+      "en": "Ensures the continued U.S. military pressure on Iran, which is a primary strategic objective for Israel.",
+      "he": "מבטיח את המשך הלחץ הצבאי האמריקאי על איראן, המהווה יעד אסטרטגי ראשון במעלה עבור ישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/us-defense-bill-iran-limits/"
+      }
+     ],
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-defense-bill-iran-0.jpg",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 38.8122,
+      "lng": -76.9925,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Military Reform",
+     "typeHe": "רפורמה צבאית",
+     "h": {
+      "en": "South Korea Unveils Military Overhaul Centered on AI, Space, and Drones",
+      "he": "דרום קוריאה חשפה תוכנית לבנייה מחדש של הצבא סביב בינה מלאכותית, חלל וכטב״מים"
+     },
+     "s": {
+      "en": "Facing a shrinking manpower pool, Seoul is rebuilding its military around artificial intelligence and crewed-uncrewed combat systems.",
+      "he": "אל מול מאגר כוח אדם מצטמצם, סיאול בונה מחדש את צבאה סביב בינה מלאכותית ומערכות לחימה מאוישות-בלתי מאוישות."
+     },
+     "what": {
+      "en": "South Korea's new defense plan focuses on integrating AI across all domains, expanding space-based capabilities, and deploying a wide array of drones. The overhaul is a response to demographic shifts reducing the number of available troops and the evolving nature of drone warfare seen globally.",
+      "he": "תוכנית הביטחון החדשה של דרום קוריאה מתמקדת בשילוב בינה מלאכותית בכלל הממדים, הרחבת יכולות מבוססות חלל ופריסת מגוון רחב של כטב״מים. הארגון מחדש הוא מענה לשינויים דמוגרפיים המצמצמים את מספר החיילים הזמינים ולאופי המשתנה של לוחמת הכטב״מים בעולם."
+     },
+     "figs": {
+      "buyer": "South Korea",
+      "rep_date": "2026-12-09",
+      "en": "buyer: South Korea · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: South Korea · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "South Korea is positioning itself as a leader in AI-driven warfare, aiming to maintain a qualitative edge despite quantitative personnel challenges.",
+      "he": "דרום קוריאה ממצבת את עצמה כמובילה בלוחמה מבוססת בינה מלאכותית, במטרה לשמור על יתרון איכותי למרות אתגרים כמותיים בכוח האדם."
+     },
+     "israel": {
+      "en": "South Korea often looks to Israeli expertise in AI and uncrewed systems for its modernization programs, potentially leading to new joint ventures.",
+      "he": "דרום קוריאה בוחנת לעיתים קרובות את המומחיות הישראלית בבינה מלאכותית ובמערכות בלתי מאוישות עבור תוכניות המודרניזציה שלה, מה שעשוי להוביל למיזמים משותפים חדשים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/south-korea-military-overhaul/"
+      }
+     ],
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1300__b4",
+       "name_en": "Military Reform",
+       "name_he": "רפורמה צבאית",
+       "manufacturer": "KR",
+       "country": "KR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: South Korea · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: South Korea · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/south-korea-military-overhaul.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 37.755,
+      "lng": 126.9084,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     }
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Turkey Denies F-16 Airstrikes in Somalia's Baidoa Region",
+      "he": "טורקיה מכחישה ביצוע תקיפות אוויריות באמצעות F-16 באזור באידואה שבסומליה"
+     },
+     "s": {
+      "en": "Ankara has officially denied reports that its fighter jets were involved in strikes against militias in Somalia.",
+      "he": "אנקרה הכחישה רשמית דיווחים לפיהם מטוסי הקרב שלה היו מעורבים בתקיפות נגד מיליציות בסומליה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/turkey-f16s-somalia-baidoa/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/turkey-f-16-baidoa.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 39.7917,
+      "lng": 32.8392,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1300__b5",
+       "name_en": "Briefly noted",
+       "name_he": "בקצרה",
+       "manufacturer": "TR",
+       "country": "TR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Russian Drone Strike Targets Police Vehicle in Kherson, Injuring Two",
+      "he": "תקיפת כטב״ם רוסי כוונה נגד רכב משטרה בחבל חרסון; שני פצועים"
+     },
+     "s": {
+      "en": "Two police officers were injured in the Kherson region following a targeted Russian drone attack on their vehicle.",
+      "he": "שני שוטרים נפצעו בחבל חרסון בעקבות תקיפת כטב״ם רוסי ממוקדת על רכבם."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193311-russian-drone-attacks-police-car-in-kherson-region-causing-casualties.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1789139739-343.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.3182,
+      "lng": 30.5691,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1300__b6",
+       "name_en": "Briefly noted",
+       "name_he": "בקצרה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Ukrainian Drone Attack Ignites Fire at Rosneft Oil Depot in Kuban",
+      "he": "תקיפת כטב״ם אוקראינית הציתה אש במסוף נפט של רוסנפט בקובין"
+     },
+     "s": {
+      "en": "A fire broke out at the Dinskaya oil depot in Russia's Krasnodar Territory following a late-night drone strike.",
+      "he": "שריפה פרצה במסוף הנפט דינסקאיה במחוז קרסנודאר שברוסיה בעקבות תקיפת כטב״ם לילית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193260-fire-raging-at-rosneft-oil-depot-in-kuban-after-drone-attack-media.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796801641-505.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 55.6328,
+      "lng": 37.7043,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-1300__c3",
+       "name_en": "Briefly noted",
+       "name_he": "בקצרה",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 3 briefly noted.",
+     "Israeli MoD liquidity crisis prioritized due to direct industry impact.",
+     "Country focus: UAE (Insitu deal), Germany (CAVS - skipped as duplicate), South Korea (Military overhaul)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
+     "משבר הנזילות במשרד הביטחון תועדף בשל השפעה ישירה על התעשייה.",
+     "מיקוד מדינות: איחוד האמירויות (עסקת Insitu), גרמניה (CAVS - הושמט ככפול), דרום קוריאה (ארגון מחדש של הצבא)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Official U.S. response to reports of military aid freeze to Israel.",
+     "Impact of aid freeze on major Israeli defense contracts and production timelines.",
+     "Further details on the suspected friendly fire incident involving the Russian Su-30SM.",
+     "Danish and South Korean procurement tenders for autonomous systems following strategic pivots."
+    ],
+    "he": [
+     "תגובה רשמית של ארה״ב לדיווחים על הקפאת הסיוע הצבאי לישראל.",
+     "השפעת הקפאת הסיוע על חוזי ביטחון ישראליים מרכזיים ולוחות זמני ייצור.",
+     "פרטים נוספים על תקרית הירי הדו-צדדי החשודה במטוס ה-Su-30SM הרוסי.",
+     "מכרזי רכש דניים ודרום קוריאניים למערכות אוטונומיות בעקבות השינויים האסטרטגיים."
+    ]
+   },
+   "edition_key": "2026-12-09-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/07/p20250707dt-0356_54640735731_o.jpeg",
+     "outlet": "The Defense Post",
+     "caption_en": "U.S. Reportedly Freezes Military Aid Transfers to Israel Amid Funding Shortfall",
+     "caption_he": "דיווח: ארה״ב מקפיאה העברות סיוע צבאי לישראל בשל מחסור תקציבי",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Donald Trump and Benjamin Netanyahu meeting",
+     "context_reason": "The image features the Israeli Prime Minister, who is central to the diplomatic and military aid context described in the article.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-09-1300/A1.jpg"
+    },
+    "B1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-insitu-scaneagle-drones-middle-east.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Insitu Awarded USD 80 Million Contract to Harden ScanEagle Drones for Middle East Customer",
+     "caption_he": "חברת Insitu זכתה בחוזה של 80 מיליון דולר להקשחת כטב״מי ScanEagle עבור לקוח במזרח התיכון",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Insitu ScanEagle drone on a launch rail",
+     "context_reason": "The image directly depicts the ScanEagle drone system, which is the specific subject of the contract award mentioned in the headline.",
+     "dimensions": "1600x1087",
+     "local_src": "img/2026-12-09-1300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3956.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Russian Su-30SM fighter crashes into Sea of Azov",
+     "caption_he": "מטוס קרב רוסי מסוג Su-30SM התרסק בים אזוב; חשד לירי דו-צדדי",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Russian Su-30SM fighter aircraft in flight",
+     "context_reason": "The image depicts a Russian Su-30SM fighter jet, which is the exact military system identified in the story headline and summary.",
+     "dimensions": "1400x875",
+     "local_src": "img/2026-12-09-1300/B2.jpg"
+    },
+    "B3": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/07/2411_denmark-mod-mq-9b-seaguardian-2_a2-594x420mm_l16062-2025-artikel2-e1753280407520-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+     "caption_he": "דנמרק מסיטה תקציבי ביטחון מטנקים לטובת כטב״מים וצי ימי היברידי",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "denmark adjusts defense investments: fewer tanks, more drones for army and hybrid naval fleet",
+     "context_reason": "Article photo matched keywords: fleet, invest, denmark, tank",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-09-1300/B3.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZF64r4XgAArXFT.jpg",
+     "outlet": "OSINTdefender",
+     "caption_en": "Pentagon Estimates Operation Epic Fury Costs Surpass USD 46.6 Billion",
+     "caption_he": "הפנטגון מעריך: עלויות מבצע Epic Fury חצו את רף ה-46.6 מיליארד דולר",
+     "credit_en": "Photo via OSINTdefender",
+     "credit_he": "תמונה דרך OSINTdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Official Lead Inspector General report cover page for Operation Epic Fury",
+     "context_reason": "The image is the primary source document (Inspector General report) directly referencing the operation and cost reporting mentioned in the story.",
+     "dimensions": "927x1200",
+     "local_src": "img/2026-12-09-1300/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-defense-bill-iran-0.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Final U.S. Defense Bill Excludes Limits on Iran Conflict",
+     "caption_he": "הגרסה הסופית של חוק תקציב הביטחון האמריקאי אינה כוללת מגבלות על המלחמה באיראן",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "US military personnel walking in front of the US Capitol building",
+     "context_reason": "The image depicts the US Capitol, which is the appropriate setting for legislative news regarding the US defense bill.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-09-1300/C2.jpg"
+    },
+    "B4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/south-korea-military-overhaul.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "South Korea Unveils Military Overhaul Centered on AI, Space, and Drones",
+     "caption_he": "דרום קוריאה חשפה תוכנית לבנייה מחדש של הצבא סביב בינה מלאכותית, חלל וכטב״מים",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Unmanned aerial vehicle (drone) in flight",
+     "context_reason": "The image depicts a drone, which is a core technology mentioned in the article regarding South Korea's military overhaul and focus on uncrewed systems.",
+     "dimensions": "1600x1068",
+     "local_src": "img/2026-12-09-1300/B4.jpg"
+    },
+    "B5": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/turkey-f-16-baidoa.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Turkey Denies F-16 Airstrikes in Somalia's Baidoa Region",
+     "caption_he": "טורקיה מכחישה ביצוע תקיפות אוויריות באמצעות F-16 באזור באידואה שבסומליה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: baidoa, turkey, f-16",
+     "dimensions": "1600x1048",
+     "local_src": "img/2026-12-09-1300/B5.jpg"
+    },
+    "B6": {
+     "url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1789139739-343.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone attacks police car in Kherson region, causing casualties",
+     "caption_he": "תקיפת כטב״ם רוסי כוונה נגד רכב משטרה בחבל חרסון; שני פצועים",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian drone attacks police car in kherson region, causing casualties",
+     "context_reason": "Article photo matched keywords: russian, attack, region, police",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-1300/B6.jpg"
+    },
+    "C3": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796801641-505.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Fire raging at Rosneft oil depot in Kuban after drone attack – media",
+     "caption_he": "תקיפת כטב״ם אוקראינית הציתה אש במסוף נפט של רוסנפט בקובין",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "fire raging at rosneft oil depot in kuban after drone attack – media",
+     "context_reason": "Article photo matched keywords: kuban, attack, oil, fire",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-1300/C3.jpg"
+    }
+   }
+  },
   "2026-12-09-1200": {
    "date": "2026-12-09",
    "slot": "1200",
