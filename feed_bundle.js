@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-1130",
+ "updated_at": "2026-12-09-1200",
  "dates": [
+  "2026-12-09-1200",
   "2026-12-09-1130",
   "2026-12-09-1000",
   "2026-12-09-0900",
@@ -4957,6 +4958,520 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-1200": {
+   "date": "2026-12-09",
+   "slot": "1200",
+   "wstart": "2026-12-09T09:03:00Z",
+   "wend": "2026-12-09T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "UPDATE: Houthi Missile Strike on Riyadh’s Kingdom Tower Injures 13",
+      "Japan Launches Prototype Combat Support Multipurpose USV",
+      "USAF Invests USD 8.2 Million in Automated Battery Swapping for Robot Dogs",
+      "Lockheed Martin Awarded USD 40.8 Million for TB-37A Towed Sonar Arrays"
+     ],
+     "he": [
+      "עדכון: 13 פצועים מפגיעת טיל חות׳י במגדל הממלכה בריאד",
+      "יפן השיקה אב-טיפוס של כלי שיט בלתי מאויש (כשב״ם) רב-תכליתי לתמיכה בקרב",
+      "חיל האוויר האמריקני משקיע 8.2 מיליון דולר בטכנולוגיית החלפת סוללות אוטומטית לכלבים רובוטיים",
+      "לוקהיד מרטין זכתה בחוזה בשווי 40.8 מיליון דולר עבור מערכי סונאר נגררים מדגם TB-37A"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "USV",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "Japan Launches Prototype Combat Support Multipurpose USV",
+      "he": "יפן השיקה אב-טיפוס של כלי שיט בלתי מאויש (כשב״ם) רב-תכליתי לתמיכה בקרב"
+     },
+     "s": {
+      "en": "Mitsubishi Heavy Industries launched the prototype USV in Kesennuma as part of an ATLA program to develop modular autonomous naval platforms.",
+      "he": "מיצובישי (MHI) השיקה את אב-הטיפוס של הכשב״ם בקסנומה כחלק מתוכנית ATLA לפיתוח פלטפורמות ימיות אוטונומיות מודולריות."
+     },
+     "what": {
+      "en": "Japan's Acquisition, Technology & Logistics Agency (ATLA) and Mitsubishi Heavy Industries (MHI) launched the prototype of the Combat Support Multipurpose USV on December 9. The vessel is designed to support crewed warships across various mission profiles, including mine warfare and ISR, using a common modular design.",
+      "he": "הסוכנות לרכש, טכנולוגיה ולוגיסטיקה של יפן (ATLA) וחברת מיצובישי (MHI) השיקו ב-9 בדצמבר את אב-הטיפוס של הכשב״ם הרב-תכליתי לתמיכה בקרב. הכלי תוכנן לתמוך בספינות מאוישות במגוון משימות, כולל לוחמת מוקשים ואיסוף מודיעין (ISR), תוך שימוש בתכנון מודולרי משותף."
+     },
+     "figs": {
+      "seller": "Mitsubishi Heavy Industries",
+      "buyer": "Japan ATLA",
+      "item": "Combat Support Multipurpose USV Prototype",
+      "rep_date": "2026-12-09",
+      "en": "seller: Mitsubishi Heavy Industries · buyer: Japan ATLA · item: Combat Support Multipurpose USV Prototype · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: מיצובישי תעשיות כבדות · רוכש/מפעיל: סוכנות הרכש והטכנולוגיה היפנית · מערכת/פרויקט: אב-טיפוס של כלי שיט בלתי מאויש (כשב״ם) רב-תכליתי לסיוע קרבי · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "This launch represents Japan's strategic shift toward autonomous naval systems to compensate for demographic challenges and to enhance maritime domain awareness in contested waters.",
+      "he": "השקה זו מייצגת את השינוי האסטרטגי של יפן לעבר מערכות ימיות אוטונומיות כדי לפצות על אתגרים דמוגרפיים ולחזק את המודעות למרחב הימי במים שנויים במחלוקת."
+     },
+     "israel": {
+      "en": "Israel's defense industry, particularly Elbit and IAI, are global leaders in USV technology (e.g., Seagull), and Japan's entry into this space offers potential for future technological cooperation or competition.",
+      "he": "התעשיות הביטחוניות בישראל, ובמיוחד אלביט ותע״א, הן מובילות עולמיות בטכנולוגיית כשב״ם (כמו ה-Seagull), והכניסה של יפן לתחום זה מציעה פוטנציאל לשיתוף פעולה טכנולוגי או לתחרות בעתיד."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/japan-launches-combat-support-multipurpose-usv-prototype/"
+      }
+     ],
+     "geo": {
+      "lat": 38.9081,
+      "lng": 141.5703,
+      "label_en": "Kesennuma, Japan",
+      "label_he": "קסנומה, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "Combat Support Multipurpose USV",
+       "name_he": "כשב״ם רב-תכליתי לתמיכה בקרב",
+       "manufacturer": "Mitsubishi Heavy Industries",
+       "country": "Japan",
+       "category_en": "Unmanned Surface Vehicle",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "Modular payload design; autonomous navigation; integrated with crewed fleet command.",
+       "specs_he": "תכנון מטען מודולרי; ניווט אוטונומי; אינטגרציה עם פיקוד הצי המאויש."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/ATLA-USV-image.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: ATLA via Naval News",
+     "photo_credit_he": "תמונה: ATLA דרך Naval News",
+     "photo_caption_en": "The prototype USV during its launch ceremony in Japan.",
+     "photo_caption_he": "אב-הטיפוס של הכשב״ם במהלך טקס ההשקה ביפן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Autonomous Systems",
+     "typeHe": "מערכות אוטונומיות",
+     "h": {
+      "en": "USAF Invests USD 8.2 Million in Automated Battery Swapping for Robot Dogs",
+      "he": "חיל האוויר האמריקני משקיע 8.2 מיליון דולר בטכנולוגיית החלפת סוללות אוטומטית לכלבים רובוטיים"
+     },
+     "s": {
+      "en": "Asylon received a contract to develop automated battery-swapping stations for its DroneDog robots to ensure persistent base security patrols.",
+      "he": "חברת Asylon קיבלה חוזה לפיתוח תחנות החלפת סוללות אוטומטיות עבור רובוטי ה-DroneDog שלה, במטרה להבטיח סיורי אבטחה רציפים בבסיסים."
+     },
+     "what": {
+      "en": "The U.S. Air Force awarded Asylon an USD 8.2 million contract for 'Automated Battery Swap Technology for Persistent Quadruped Unmanned Ground Vehicle-Based Security.' The technology allows robot dogs to automatically swap depleted batteries for fresh ones at charging stations, eliminating the downtime required for traditional plug-in charging.",
+      "he": "חיל האוויר האמריקני העניק לחברת Asylon חוזה בשווי 8.2 מיליון דולר עבור 'טכנולוגיית החלפת סוללות אוטומטית לאבטחה מבוססת כלי רכב קרקעיים בלתי מאוישים מרובעי-רגליים'. הטכנולוגיה מאפשרת לכלבים רובוטיים להחליף סוללות ריקות בחדשות באופן אוטומטי בתחנות טעינה, ובכך מייתרת את זמן ההשבתה הנדרש לטעינה רגילה."
+     },
+     "figs": {
+      "seller": "Asylon",
+      "buyer": "U.S. Air Force",
+      "val": "USD 8.2M",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Asylon · buyer: U.S. Air Force · val: USD 8.2M · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Asylon · רוכש/מפעיל: U.S. Air Force · היקף: USD 8.2M · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Persistent autonomy is the 'holy grail' of robotic security; automated battery swapping enables 24/7 coverage without human intervention, significantly reducing manpower requirements for base perimeter defense.",
+      "he": "אוטונומיה רציפה היא 'הגביע הקדוש' של אבטחה רובוטית; החלפת סוללות אוטומטית מאפשרת כיסוי 24/7 ללא התערבות אנושית, מה שמפחית משמעותית את הצורך בכוח אדם להגנת היקף הבסיס."
+     },
+     "israel": {
+      "en": "The IDF uses similar quadruped robots for tunnel exploration and urban ISR; persistent power solutions are a key requirement for Israeli autonomous ground operations.",
+      "he": "צה״ל משתמש ברובוטים מרובעי-רגליים דומים לסריקת מנהרות ואיסוף מודיעין (ISR) בשטח בנוי; פתרונות אנרגיה רציפים הם דרישת מפתח למבצעים קרקעיים אוטונומיים בצה״ל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/robot-dogs-guarding-u-s-bases-will-swap-batteries-automatically/"
+      }
+     ],
+     "geo": {
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "label_en": "Philadelphia, PA, USA",
+      "label_he": "פילדלפיה, פנסילבניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "DroneDog",
+       "name_he": "דרון-דוג",
+       "manufacturer": "Asylon / Ghost Robotics",
+       "country": "USA",
+       "category_en": "Quadruped Unmanned Ground Vehicle (Q-UGV)",
+       "category_he": "כלי רכב קרקעי בלתי מאויש מרובע רגליים",
+       "specs_en": "Based on Ghost Robotics Vision 60; integrated with Asylon automated battery swap station.",
+       "specs_he": "מבוסס על ה-Vision 60 של Ghost Robotics; משולב עם תחנת החלפת סוללות אוטומטית של Asylon."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3955.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Asylon via Defence Blog",
+     "photo_credit_he": "תמונה: Asylon דרך Defence Blog",
+     "photo_caption_en": "An Asylon DroneDog robot at an automated battery swapping station.",
+     "photo_caption_he": "רובוט DroneDog מתוצרת Asylon בתחנת החלפת סוללות אוטומטית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "ASW",
+     "typeHe": "לוחמה נגד צוללות",
+     "h": {
+      "en": "Lockheed Martin Awarded USD 40.8 Million for TB-37A Towed Sonar Arrays",
+      "he": "לוקהיד מרטין זכתה בחוזה בשווי 40.8 מיליון דולר עבור מערכי סונאר נגררים מדגם TB-37A."
+     },
+     "s": {
+      "en": "The contract covers the production of next-generation towed sonar arrays for both the U.S. Navy and the Japan Maritime Self-Defense Force.",
+      "he": "החוזה כולל ייצור מערכי סונאר נגררים מהדור הבא עבור הצי האמריקני וצי ההגנה העצמית הימי של יפן."
+     },
+     "what": {
+      "en": "Lockheed Martin will manufacture TB-37A Multi-Function Towed Arrays (MFTA) under a USD 40.8 million contract. These long, thin sonar receivers are towed behind destroyers to detect and track submarines. The order includes units for Japan under a Foreign Military Sales (FMS) agreement, with work expected to conclude by November 2031.",
+      "he": "לוקהיד מרטין תייצר מערכי סונאר נגררים רב-תכליתיים (MFTA) מדגם TB-37A במסגרת חוזה של 40.8 מיליון דולר. מקלטי סונאר ארוכים ודקים אלו נגררים מאחורי משחתות לצורך גילוי ומעקב אחר צוללות. ההזמנה כוללת יחידות עבור יפן במסגרת הסכם מכירה צבאית למדינות חוץ (FMS), והעבודה צפויה להסתיים עד נובמבר 2031."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Navy / Japan",
+      "item": "TB-37A Towed Sonar Arrays",
+      "val": "USD 40.8M",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-09",
+      "en": "seller: Lockheed Martin · buyer: U.S. Navy / Japan · item: TB-37A Towed Sonar Arrays · val: USD 40.8M · deal_date: 2026-12-04 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Navy / Japan · מערכת/פרויקט: TB-37A Towed Sonar Arrays · היקף: USD 40.8M · תאריך: 2026-12-04 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The TB-37A provides enhanced detection capabilities in littoral environments, critical for countering the proliferation of quiet diesel-electric submarines in the Indo-Pacific.",
+      "he": "ה-TB-37A מספק יכולות גילוי משופרות בסביבות חופיות, נתון קריטי להתמודדות עם התרבות צוללות הדיזל-חשמל השקטות באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israel's Navy utilizes advanced sonar systems on its Sa'ar 6 corvettes; developments in towed array technology are relevant for Israel's underwater defense posture in the Mediterranean.",
+      "he": "חיל הים הישראלי מפעיל מערכות סונאר מתקדמות בספינות הסער 6; פיתוחים בטכנולוגיית מערכים נגררים רלוונטיים לתפיסת ההגנה התת-ימית של ישראל בים התיכון."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-navy-and-japan-order-new-towed-sonar-arrays-from-lockheed-martin/"
+      }
+     ],
+     "geo": {
+      "lat": 42.1275,
+      "lng": -75.9172,
+      "label_en": "Binghamton, NY, USA",
+      "label_he": "בינגהמטון, ניו יורק, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "TB-37A Multi-Function Towed Array (MFTA)",
+       "name_he": "מערך סונאר נגרר רב-תכליתי TB-37A",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Towed Array Sonar",
+       "category_he": "סונאר נגרר",
+       "specs_en": "Next-generation thin-line array; improved reliability and acoustic performance.",
+       "specs_he": "מערך 'קו דק' מהדור הבא; אמינות וביצועים אקוסטיים משופרים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3953.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: U.S. Navy via Defence Blog",
+     "photo_credit_he": "תמונה: הצי האמריקני דרך Defence Blog",
+     "photo_caption_en": "A U.S. Navy destroyer deploying a towed sonar array.",
+     "photo_caption_he": "משחתת של הצי האמריקני פורסת מערך סונאר נגרר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Exoskeleton",
+     "typeHe": "שלד חיצוני",
+     "h": {
+      "en": "Ukrainian Troops Evaluate Edgerun Powered Exoskeletons for Frontline Logistics",
+      "he": "כוחות אוקראיניים בוחנים שלדים חיצוניים ממונעים מתוצרת Edgerun ללוגיסטיקה בקו החזית."
+     },
+     "s": {
+      "en": "Soldiers in Ukraine are testing U.S.-made powered exoskeletons to assist with heavy lifting and long-distance foot patrols necessitated by drone threats.",
+      "he": "חיילים באוקראינה בוחנים שלדים חיצוניים ממונעים מתוצרת ארה״ב כדי לסייע בנשיאת משקלים כבדים ובסיורים רגליים ארוכים שנכפו בשל איומי כטב״מים."
+     },
+     "what": {
+      "en": "Ukrainian military units, including engineers and artillery crews, have begun field trials of powered exoskeletons from U.S. startup Edgerun. The devices are intended to reduce physical strain during logistics tasks and long-distance movements, as Russian drone activity has made the use of armored vehicles for transport increasingly hazardous.",
+      "he": "יחידות צבאיות אוקראיניות, בהן יחידות הנדסה וארטילריה, החלו בניסויי שדה של שלדים חיצוניים ממונעים מתוצרת חברת ההזנק האמריקנית Edgerun. המכשירים נועדו להפחית את המאמץ הפיזי במהלך משימות לוגיסטיות ותנועות ארוכות-טווח, שכן פעילות כטב״מים רוסיים הפכה את השימוש ברכבים משוריינים להובלה למסוכן יותר ויותר."
+     },
+     "figs": {
+      "seller": "Edgerun",
+      "buyer": "Ukraine (Trial)",
+      "item": "Powered Exoskeletons",
+      "rep_date": "2026-12-09",
+      "en": "seller: Edgerun · buyer: Ukraine (Trial) · item: Powered Exoskeletons · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Edgerun · רוכש/מפעיל: Ukraine (Trial) · מערכת/פרויקט: Powered Exoskeletons · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The shift toward 'dismounted' logistics due to drone-saturated battlefields is driving a new requirement for human augmentation technologies to maintain operational tempo.",
+      "he": "המעבר ללוגיסטיקה 'רגלית' בשל שדות קרב רוויי כטב״מים מניע דרישה חדשה לטכנולוגיות הגברת יכולות אנושיות כדי לשמור על קצב מבצעי."
+     },
+     "israel": {
+      "en": "Israeli defense firms have explored exoskeleton technology for medical and combat support; the Ukrainian experience provides critical data on the durability of these systems in high-intensity conflict.",
+      "he": "חברות ביטחוניות ישראליות בחנו טכנולוגיית שלד חיצוני לצרכים רפואיים ותמיכה בלחימה; הניסיון האוקראיני מספק נתונים קריטיים על עמידות המערכות הללו בעימות בעצימות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ukrainian-troops-show-interest-in-u-s-made-edgerun-exoskeletons/"
+      }
+     ],
+     "geo": {
+      "lat": 48.3794,
+      "lng": 31.1656,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Edgerun Powered Exoskeleton",
+       "name_he": "שלד חיצוני ממונע Edgerun",
+       "manufacturer": "Edgerun",
+       "country": "USA",
+       "category_en": "Human Augmentation System",
+       "category_he": "מערכת הגברת יכולות אנושיות",
+       "specs_en": "Battery-powered; assists with load bearing and mobility; designed for rugged environments.",
+       "specs_he": "מופעל באמצעות סוללה; מסייע בנשיאת משאות וניידות; תוכנן לסביבות קשוחות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3952.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Edgerun via Defence Blog",
+     "photo_credit_he": "תמונה: Edgerun דרך Defence Blog",
+     "photo_caption_en": "A Ukrainian soldier testing an Edgerun exoskeleton.",
+     "photo_caption_he": "חייל אוקראיני בוחן שלד חיצוני של Edgerun.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Armored Vehicles",
+     "typeHe": "רכבים משוריינים",
+     "h": {
+      "en": "UPDATE: DIRKS Defence to Manufacture Patria 6x6 Structures in Germany",
+      "he": "עדכון: DIRKS Defence תייצר רכיבי מבנה עבור ה-Patria 6x6 בגרמניה"
+     },
+     "s": {
+      "en": "Following Germany's order for 248 vehicles, DIRKS Defence has been selected to manufacture key structures at its Emden facility.",
+      "he": "בעקבות הזמנת 248 רכבים על ידי גרמניה, חברת DIRKS Defence נבחרה לייצר רכיבי מבנה מרכזיים במפעלה שבאמדן."
+     },
+     "what": {
+      "en": "Patria has awarded DIRKS Defence a contract to manufacture key vehicle structures for the German Common Armoured Vehicle System (CAVS) program. This localization effort will take place at the Defence Park in Emden, supporting the delivery of the 248 Patria 6x6 vehicles recently ordered by the Bundeswehr.",
+      "he": "חברת Patria העניקה ל-DIRKS Defence חוזה לייצור רכיבי מבנה מרכזיים לרכבים במסגרת תוכנית ה-CAVS הגרמנית. מאמץ הייצור המקומי יתבצע בפארק הביטחוני באמדן, ויתמוך באספקת 248 רכבי ה-Patria 6x6 שהוזמנו לאחרונה עבור הבונדסוור (צבא גרמניה)."
+     },
+     "figs": {
+      "seller": "Patria",
+      "buyer": "DIRKS Defence (Subcontractor)",
+      "item": "Patria 6x6 Vehicle Structures",
+      "rep_date": "2026-12-09",
+      "en": "seller: Patria · buyer: DIRKS Defence (Subcontractor) · item: Patria 6x6 Vehicle Structures · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: פטריה · רוכש/מפעיל: דירקס דיפנס (קבלן משנה) · מערכת/פרויקט: מרכבי רק״ם פטריה 6 על 6 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Localizing production is a key requirement for major German defense procurements, ensuring industrial participation and supply chain security within Germany.",
+      "he": "ייצור מקומי הוא דרישת סף במכרזי רכש ביטחוניים גדולים בגרמניה, במטרה להבטיח שיתוף פעולה תעשייתי ואת רציפות שרשרת האספקה בתוך המדינה."
+     },
+     "israel": {
+      "en": "Israeli firms often partner with German industry for local production (e.g., Rafael's EuroSpike); this industrial model is standard for large-scale European defense deals.",
+      "he": "חברות ביטחוניות ישראליות משתפות פעולה לעיתים קרובות עם התעשייה הגרמנית לצורך ייצור מקומי (לדוגמה, מיזם EuroSpike של רפאל); מודל תעשייתי זה נחשב לסטנדרט בעסקאות ביטחוניות רחבות היקף באירופה."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-dirks-defence-awarded-manufacturing-contract-by-patria-under-the-cavs-programme"
+      }
+     ],
+     "geo": {
+      "lat": 53.3667,
+      "lng": 7.2,
+      "label_en": "Emden, Germany",
+      "label_he": "אמדן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Patria 6x6 (CAVS)",
+       "name_he": "פטריה 6x6",
+       "manufacturer": "Patria / DIRKS Defence",
+       "country": "Finland / Germany",
+       "category_en": "Armored Personnel Carrier",
+       "category_he": "נגמ״ש גלגלי",
+       "specs_en": "Modular 6x6 platform; optimized for troop transport and specialized variants like NEMO mortar.",
+       "specs_he": "פלטפורמת 6x6 מודולרית; מותאמת לתובלת גייסות וגרסאות ייעודיות כמו מרגמת NEMO."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Patria via EDR Magazine",
+     "photo_credit_he": "תמונה: Patria דרך EDR Magazine",
+     "photo_caption_en": "A Patria 6x6 armored vehicle.",
+     "photo_caption_he": "רכב קרבי משוריין (רק״ם) Patria 6x6.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-08-1400",
+      "id": "C1",
+      "uid": "2026-12-08-1400__C1",
+      "date": "2026-12-08",
+      "h": {
+       "en": "Germany Exercises Option for 248 Patria 6x6 Vehicles Including NEMO Mortar Systems",
+       "he": "גרמניה מממשת אופציה לרכישת 248 רכבי Patria 6x6 הכוללים מערכות מרגמה מסוג NEMO"
+      },
+      "prev_summary": {
+       "en": "Germany ordered 248 Patria 6x6 armored vehicles, including variants with NEMO mortar systems, in a deal worth over 500 million euros.",
+       "he": "גרמניה הזמינה 248 רכבים קרביים משוריינים מדגם Patria 6x6, כולל גרסאות המצוידות במערכת מרגמה NEMO, בעסקה ששויה עולה על 500 מיליון אירו."
+      },
+      "new_info": {
+       "en": "DIRKS Defence has been chosen to produce key structural components for the vehicles at its Emden facility in Germany.",
+       "he": "חברת DIRKS Defence נבחרה לייצר רכיבים מבניים מרכזיים עבור הרכבים במפעלה שבעיר אמדן בגרמניה."
+      }
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-09-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3951.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Damage to the Kingdom Tower in Riyadh following the Houthi missile strike.",
+     "caption_he": "נזק למגדל הממלכה בריאד בעקבות פגיעת הטיל החות׳י.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "houthi missile hits riyadh’s kingdom tower",
+     "context_reason": "Article photo matched keywords: tower, riyadh, kingdom, houthi",
+     "dimensions": "1400x935",
+     "local_src": "img/2026-12-09-1200/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ATLA-USV-image.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The prototype USV during its launch ceremony in Japan.",
+     "caption_he": "אב-הטיפוס של הכשב״ם במהלך טקס ההשקה ביפן.",
+     "credit_en": "Photo: ATLA via Naval News",
+     "credit_he": "תמונה: ATLA דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Technical infographic of the Japanese Combat Support Multipurpose USV program",
+     "context_reason": "The image is an official ATLA technical diagram illustrating the operational concept, modular payload capabilities, and remote control systems of the specific USV mentioned in the story.",
+     "dimensions": "764x791",
+     "local_src": "img/2026-12-09-1200/D1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3955.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "An Asylon DroneDog robot at an automated battery swapping station.",
+     "caption_he": "רובוט DroneDog מתוצרת Asylon בתחנת החלפת סוללות אוטומטית.",
+     "credit_en": "Photo: Asylon via Defence Blog",
+     "credit_he": "תמונה: Asylon דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Asylon DroneDog robot with an automated battery-swapping station",
+     "context_reason": "The image directly depicts the Asylon DroneDog system and its automated charging/swapping infrastructure, which is the specific subject of the news article.",
+     "dimensions": "1400x1073",
+     "local_src": "img/2026-12-09-1200/B1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3953.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A U.S. Navy destroyer deploying a towed sonar array.",
+     "caption_he": "משחתת של הצי האמריקני פורסת מערך סונאר נגרר.",
+     "credit_en": "Photo: U.S. Navy via Defence Blog",
+     "credit_he": "תמונה: הצי האמריקני דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "U.S. Navy sailor handling a towed sonar array cable",
+     "context_reason": "The image depicts a U.S. Navy sailor performing maintenance on a towed sonar array system, which is directly relevant to the TB-37A MFTA contract story.",
+     "dimensions": "1400x996",
+     "local_src": "img/2026-12-09-1200/D2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3952.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A Ukrainian soldier testing an Edgerun exoskeleton.",
+     "caption_he": "חייל אוקראיני בוחן שלד חיצוני של Edgerun.",
+     "credit_en": "Photo: Edgerun via Defence Blog",
+     "credit_he": "תמונה: Edgerun דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldier wearing a powered exoskeleton system",
+     "context_reason": "The image clearly depicts a soldier equipped with a powered exoskeleton, which directly corresponds to the subject matter of the article.",
+     "dimensions": "1400x911",
+     "local_src": "img/2026-12-09-1200/B2.jpg"
+    }
+   }
+  },
   "2026-12-09-1130": {
    "date": "2026-12-09",
    "slot": "1130",
@@ -14580,6 +15095,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "RupprechtDeino (X)",
        "u": "https://x.com/RupprechtDeino/status/2130311944116514910"
+      },
+      {
+       "t": "RupprechtDeino via X",
+       "u": "https://x.com/RupprechtDeino/status/2130592122709381451"
       }
      ],
      "geo": {
@@ -14609,7 +15128,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-1200"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "Imagery released from Chinese aviation testing facilities shows a modified Shaanxi Y-8C transport aircraft serving as a radome testbed for the J-35 fifth-generation carrier-borne stealth fighter. The aircraft features a modified nosecone housing the J-35's active electronically scanned array (AESA) radar for airborne calibration.",
+      "A modified Y-8C aircraft has been identified testing a new AESA radar suite intended for the J-35 stealth fighter.",
+      "A Y-8C flying testbed was observed carrying a specialized nose radome, likely housing the Active Electronically Scanned Array (AESA) radar suite for the J-35 stealth fighter program. This indicates the program is moving into advanced sensor integration and fli"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Chinese Y-8C Flying Testbed Spotted Testing AESA Radar for J-35 Program",
+        "he": "מטוס ניסוי סיני מדגם Y-8C נצפה במהלך בחינת מכ״ם AESA עבור תוכנית ה-J-35"
+       },
+       "t": "RupprechtDeino via X",
+       "edition": "2026-12-09-1200"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -22353,6 +22894,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/"
       },
       {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/army-showcases-self-navigating-black-hawk-helicopter"
+      },
+      {
        "t": "Defense WarRoom",
        "u": "https://defensewarroom.com/2026/12/08/army-autonomous-black-hawk-redstone-mission/"
       }
@@ -22386,9 +22931,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-09-0000",
+      "2026-12-09-1200",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -22400,6 +22946,14 @@ window.DEFENSE_BRIEF_FEED = {
       "The demonstration marks a significant milestone in the Army's effort to convert existing UH-60L airframes into optionally piloted aircraft. The test confirmed the system's ability to navigate and land safely in a simulated operational environment."
      ],
      "also": [
+      {
+       "h": {
+        "en": "U.S. Army Demonstrates Self-Navigating Black Hawk Helicopter in Complex Terrain",
+        "he": "צבא ארה״ב הציג מסוק בלאק הוק בעל יכולת ניווט עצמי בתנאי שטח מורכבים."
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-09-1200"
+      },
       {
        "h": {
         "en": "U.S. Army Autonomous RUC-60 Black Hawk Completes Two-Hour BVLOS Mission Under Remote Ground Supervision at Redstone",
@@ -35324,7 +35878,9 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Target: Al Faisaliah Tower (267 m, 30-floor office/commercial skyscraper, Riyadh, Saudi Arabia) • Strike time: ~18:15 AST (15:15Z), Dec 6, 2026 • Casualties: 0 reported • Damage: Limited material damage (Saudi Civil Defense) vs. 'significant damage' (Houthi claim) • Prior threat issued: Dec 5, 2026.",
-      "he": "מטרה: מגדל אל-פייסליה (גובה 267 מ׳, 30 קומות, מרכז ריאד) • שעת פגיעה: כ-‪15:15Z‬ (‪18:15 AST‬), ‪2026-12-06‬ • נפגעים: ‏0 מדווחים • נזק: חומרי מוגבל (הגנה אזרחית סעודית) לעומת טענת החות׳ים ל״נזק משמעותי״."
+      "he": "מטרה: מגדל אל-פייסליה (גובה 267 מ׳, 30 קומות, מרכז ריאד) • שעת פגיעה: כ-‪15:15Z‬ (‪18:15 AST‬), ‪2026-12-06‬ • נפגעים: ‏0 מדווחים • נזק: חומרי מוגבל (הגנה אזרחית סעודית) לעומת טענת החות׳ים ל״נזק משמעותי״.",
+      "val": "13 injured",
+      "item": "Houthi Missile Impact"
      },
      "why": {
       "en": "Marks a second consecutive urban strike in Riyadh within days despite active air-defense interceptions, demonstrating that low-altitude one-way attack drones can still exploit urban clutter and terminal gaps around high-profile civilian infrastructure.",
@@ -35335,6 +35891,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "מדגיש את דפוס החדירה בגובה נמוך של כטב״מי תקיפה חות׳יים ארוכי-טווח (>1,000 ק״מ) והצורך בכיסוי גילוי ויירוט בגובה נמוך מעל מרכזי ערים בישראל."
      },
      "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/houthi-missile-hits-riyadhs-kingdom-tower/"
+      },
       {
        "t": "The National",
        "u": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/"
@@ -35380,7 +35940,30 @@ window.DEFENSE_BRIEF_FEED = {
       }
      ],
      "photo_url": "https://www.thenationalnews.com/resizer/v2/PCOPJMIR4BCJFFEJJOGVAJ7MHA.jpg?auth=72e7c0a8d2de26d879f3d79553b6eea043b3000550b249668b44b42dca5639a7&smart=true&width=1200&height=630",
-     "photo_outlet": "The National"
+     "photo_outlet": "The National",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-1200"
+     ],
+     "_all_countries": [
+      "sa",
+      "yemen"
+     ],
+     "_merged_facts": [
+      "A low-flying Houthi drone penetrated Riyadh air defenses around 15:15Z on Dec 6 and struck the 267-meter Al Faisaliah Tower, causing limited material damage and no injuries.",
+      "New details confirm 13 injuries and a specific impact time of 01:27 local time following the Houthi strike on the 302-meter skyscraper.",
+      "The Houthi missile struck the Kingdom Tower in Riyadh at 01:27 a.m. local time. Saudi Civil Defense reported 13 injuries, including seven Saudi citizens and six foreign residents. The tower's owner, Prince Alwaleed bin Talal, stated that structural repairs wou"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Houthi Missile Strike on Riyadh’s Kingdom Tower Injures 13",
+        "he": "עדכון: 13 פצועים מפגיעת טיל חות׳י במגדל הממלכה בריאד"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-09-1200"
+      }
+     ]
     },
     {
      "id": "C2",
