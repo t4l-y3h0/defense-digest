@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0700",
+ "updated_at": "2026-12-09-0800",
  "dates": [
+  "2026-12-09-0800",
   "2026-12-09-0700",
   "2026-12-09-0600",
   "2026-12-09-0500",
@@ -4953,6 +4954,248 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-0800": {
+   "date": "2026-12-09",
+   "slot": "0800",
+   "wstart": "2026-12-09T05:03:00Z",
+   "wend": "2026-12-09T06:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Congress rejects Department of War rebranding in USD 1.15 trillion defense policy bill.",
+      "Royal Engineers assist Estonian border fortification efforts against Russian threat.",
+      "Satellite imagery confirms Ethiopian acquisition of Chinese Wing Loong III UAVs."
+     ],
+     "he": [
+      "הקונגרס האמריקאי דחה את המיתוג מחדש של משרד ההגנה ל'משרד המלחמה' במסגרת חוק תקציב הביטחון בהיקף 1.15 טריליון דולר.",
+      "חיל ההנדסה המלכותי הבריטי מסייע למאמצי ביצור הגבול האסטוני מול האיום הרוסי.",
+      "ניתוח תצלומי לוויין מאשר כי אתיופיה קלטה כטב״מים סיניים מדגם Wing Loong III."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Policy",
+     "typeHe": "מדיניות",
+     "h": {
+      "en": "U.S. Congress Rejects 'Department of War' Rebranding in Defense Policy Bill",
+      "he": "הקונגרס האמריקאי דחה את המיתוג מחדש של משרד ההגנה ל'משרד המלחמה'"
+     },
+     "s": {
+      "en": "Legislators have officially blocked the Trump Administration's proposal to rename the Department of Defense. The provision was excluded from the final USD 1.15 trillion defense policy package.",
+      "he": "המחוקקים חסמו רשמית את הצעת ממשל טראמפ למיתוג מחדש של משרד ההגנה. הסעיף הושמט מחבילת חוק תקציב הביטחון הסופית בהיקף 1.15 טריליון דולר."
+     },
+     "what": {
+      "en": "The effort, spearheaded by Defense Secretary Pete Hegseth, sought to rebrand the Pentagon as the 'Department of War'. The final legislative text released on December 8 confirms the department will retain its current title.",
+      "he": "המהלך, שהובל על ידי שר ההגנה פיט הגסת׳, ביקש למתג מחדש את הפנטגון כ׳משרד המלחמה׳. נוסח החקיקה הסופי שפורסם ב-8 בדצמבר מאשר כי המשרד ישמור על שמו הנוכחי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Defense Policy Bill",
+      "val": "USD 1.15 Trillion",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "item: Defense Policy Bill · val: USD 1.15 Trillion · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Defense Policy Bill · היקף: USD 1.15 Trillion · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The decision maintains institutional continuity and avoids significant administrative disruption within the U.S. defense establishment.",
+      "he": "ההחלטה שומרת על רציפות מוסדית ומונעת שיבושים מנהליים משמעותיים בתוך מערכת הביטחון האמריקאית."
+     },
+     "israel": {
+      "en": "Maintains stability in the primary U.S.-Israel defense cooperation framework.",
+      "he": "שומרת על יציבות במסגרת שיתוף הפעולה הביטחוני המרכזי בין ארה״ב לישראל."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2130535388544409881"
+      }
+     ],
+     "geo": {
+      "lat": 38.8719,
+      "lng": -77.0563,
+      "label_en": "The Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZEupSCXcAAWful.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Legislative text regarding the defense budget.",
+     "photo_caption_he": "נוסח החקיקה בנוגע לתקציב הביטחון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0800__a1",
+       "name_en": "Defense Policy Bill",
+       "name_he": "Defense Policy Bill (מדיניות)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Defense Policy Bill · val: USD 1.15 Trillion · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+       "specs_he": "מערכת/פרויקט: Defense Policy Bill · היקף: USD 1.15 Trillion · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EE",
+     "countryHe": "אסטוניה",
+     "type": "Fortification",
+     "typeHe": "ביצורים",
+     "h": {
+      "en": "Royal Engineers Assist Estonian Border Fortification Efforts",
+      "he": "חיל ההנדסה המלכותי הבריטי מסייע למאמצי ביצור הגבול האסטוני"
+     },
+     "s": {
+      "en": "Approximately 100 British Royal Engineers are currently constructing defensive fortifications along the Estonia-Russia border. The project includes the digging of dozens of miles of trenches.",
+      "he": "כ-100 חיילי הנדסה קרבית בריטים בונים ביצורים הגנתיים לאורך הגבול בין אסטוניה לרוסיה. הפרויקט כולל חפירת עשרות קילומטרים של תעלות."
+     },
+     "what": {
+      "en": "The deployment is part of NATO's enhanced forward presence, focusing on hardening the eastern flank against potential Russian incursions through physical defensive infrastructure.",
+      "he": "הפריסה היא חלק מנוכחות נאט״ו המתוגברת (eFP), המתמקדת בחיזוק האגף המזרחי מול חדירות רוסיות פוטנציאליות באמצעות תשתית הגנתית פיזית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Border Fortifications",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "item: Border Fortifications · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מערכת/פרויקט: Border Fortifications · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Physical fortifications remain a critical component of modern deterrence, forcing adversaries to contend with prepared defensive positions.",
+      "he": "ביצורים פיזיים נותרו מרכיב קריטי בהרתעה המודרנית, ומאלצים את האויב להתמודד עם מערכי הגנה ערוכים."
+     },
+     "israel": {
+      "en": "Demonstrates NATO's commitment to eastern flank security, relevant to broader regional stability.",
+      "he": "המהלך ממחיש את מחויבות נאט״ו לביטחון האגף המזרחי, ורלוונטי ליציבות האזורית הכוללת."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2130531000522363332"
+      }
+     ],
+     "geo": {
+      "lat": 58.5953,
+      "lng": 25.0136,
+      "label_en": "Estonia-Russia Border",
+      "label_he": "גבול אסטוניה-רוסיה"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZEqp00XMAAtdlf.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Royal Engineers constructing trench lines.",
+     "photo_caption_he": "לוחמי הנדסה של הצבא הבריטי בונים קווי תעלות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-0800__d1",
+       "name_en": "Border Fortifications",
+       "name_he": "Border Fortifications (ביצורים)",
+       "manufacturer": "EE",
+       "country": "EE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Border Fortifications · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "מערכת/פרויקט: Border Fortifications · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor U.S. defense budget implementation for FY2027.",
+     "Track Ethiopian integration of Wing Loong III into regional operations.",
+     "Observe NATO eastern flank fortification progress.",
+     "Watch for further developments in U.S. naval unmanned systems integration."
+    ],
+    "he": [
+     "מעקב אחר יישום תקציב הביטחון האמריקאי לשנת 2027.",
+     "מעקב אחר שילוב ה-Wing Loong III בפעילות האזורית של אתיופיה.",
+     "מעקב אחר התקדמות ביצורי האגף המזרחי של נאט״ו.",
+     "מעקב אחר התפתחויות נוספות בשילוב מערכות בלתי מאוישות בצי האמריקאי."
+    ]
+   },
+   "edition_key": "2026-12-09-0800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZEupSCXcAAWful.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Legislative text regarding the defense budget.",
+     "caption_he": "נוסח החקיקה בנוגע לתקציב הביטחון.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A man standing in front of a building with a sign reading 'Department of War'",
+     "context_reason": "The image directly illustrates the subject of the article regarding the proposed rebranding of the Department of Defense to the Department of War.",
+     "dimensions": "1040x693",
+     "local_src": "img/2026-12-09-0800/A1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZEqp00XMAAtdlf.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Royal Engineers constructing trench lines.",
+     "caption_he": "לוחמי הנדסה של הצבא הבריטי בונים קווי תעלות.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "British soldiers in winter gear conducting training exercises in a snowy, forested environment.",
+     "context_reason": "The image depicts British soldiers in winter combat gear, which is consistent with the context of British Royal Engineers operating in the cold, forested terrain of Estonia.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-09-0800/D1.jpg"
+    }
+   }
+  },
   "2026-12-09-0700": {
    "date": "2026-12-09",
    "slot": "0700",
@@ -16896,7 +17139,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "AVIC / China",
       "buyer": "Ethiopia",
       "item": "Wing Loong III UAV",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-08",
       "rep_date": "2026-12-08",
       "en": "seller: AVIC / China · buyer: Ethiopia · item: Wing Loong III UAV · deal_date: 2026-12-08 · rep_date: 2026-12-08",
@@ -16914,6 +17157,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Rotorfocus / IISS",
        "u": "https://x.com/Rotorfocus/status/2130246462457913845"
+      },
+      {
+       "t": "AlexLuck9",
+       "u": "https://x.com/AlexLuck9/status/2130541072585732492"
       },
       {
        "t": "@JosephHDempsey (X / IISS)",
@@ -16943,8 +17190,9 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-09-0800",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -16954,8 +17202,8 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "_merged_facts": [
       "Satellite imagery analysis confirms that Ethiopia has received the advanced Wing Loong III unmanned aerial vehicles from China.",
-      "IISS researcher Joseph Dempsey reported (shared Dec 8 on X) that Nov 29 satellite imagery shows two 24m-wingspan Chinese Wing Loong III CISR UAVs beside newly built hangars at Ethiopia's Debre Zeit Air Base—the variant's first observed export delivery.",
-      "Shared Dec 8, 2026 on X by IISS defense analyst Joseph Dempsey (linking to a Dec 7 IISS Military Balance Blog analysis), Nov 29, 2026 satellite imagery of Debre Zeit Air Base revealed two ~24-meter-wingspan Chinese Wing Loong III UAVs (up to 10,000 km range, 4"
+      "The IISS analysis identified the presence of the Wing Loong III, a high-end MALE/HALE drone capable of carrying a diverse array of precision-guided munitions, within Ethiopian air force inventory.",
+      "IISS researcher Joseph Dempsey reported (shared Dec 8 on X) that Nov 29 satellite imagery shows two 24m-wingspan Chinese Wing Loong III CISR UAVs beside newly built hangars at Ethiopia's Debre Zeit Air Base—the variant's first observed export delivery."
      ],
      "also": [
       {
