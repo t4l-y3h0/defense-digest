@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0200",
+ "updated_at": "2026-12-09-0300",
  "dates": [
+  "2026-12-09-0300",
   "2026-12-09-0200",
   "2026-12-09-0100",
   "2026-12-09-0000",
@@ -4948,6 +4949,153 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-0300": {
+   "date": "2026-12-09",
+   "slot": "0300",
+   "wstart": "2026-12-09T00:03:00Z",
+   "wend": "2026-12-09T01:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German startup NOWALYS unveils AI-powered BRAVO suitcase radar for mobile C-UAS.",
+      "U.S. Air Force selects seven firms, including Anduril and Shield AI, to develop MQ-9A Reaper replacement.",
+      "Saudi Arabia completes training for fifth THAAD battery in Texas."
+     ],
+     "he": [
+      "חברת ההזנק הגרמנית NOWALYS משיקה מכ״ם נייד מבוסס בינה מלאכותית מסוג BRAVO למערכות הגנה נגד כטב״מים.",
+      "חיל האוויר האמריקאי בחר בשבע חברות, בהן Anduril ו-Shield AI, לפיתוח מחליף לכטב״ם ה-MQ-9A Reaper.",
+      "ערב הסעודית השלימה את הכשרת הסוללה החמישית של מערכת ה-THAAD בטקסס."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "U.S. Air Force Selects Seven Firms to Develop MQ-9A Reaper Replacement",
+      "he": "חיל האוויר האמריקאי בחר בשבע חברות לפיתוח מחליף לכטב״ם ה-MQ-9A Reaper."
+     },
+     "s": {
+      "en": "The U.S. Air Force has selected seven companies, including Anduril, General Atomics, and Shield AI, to design a cost-effective drone to replace the MQ-9A Reaper fleet.",
+      "he": "חיל האוויר האמריקאי בחר בשבע חברות, בהן Anduril, General Atomics ו-Shield AI, לתכנון כטב״ם חסכוני שיחליף את צי ה-MQ-9A Reaper."
+     },
+     "what": {
+      "en": "The initiative aims to modernize the Air Force's medium-altitude, long-endurance drone capabilities with more affordable and technologically advanced platforms.",
+      "he": "היוזמה נועדה למודרניזציה של יכולות הכטב״ם בגובה בינוני ושהייה ממושכת (MALE) של חיל האוויר באמצעות פלטפורמות זולות ומתקדמות טכנולוגית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "USAF",
+      "item": "MQ-9A Replacement",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: USAF · item: MQ-9A Replacement · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: USAF · מערכת/פרויקט: MQ-9A Replacement · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Replacing the aging Reaper fleet is critical for maintaining persistent surveillance and strike capabilities in contested environments.",
+      "he": "החלפת צי ה-Reaper המתיישן היא קריטית לשמירה על יכולות מודיעין ותקיפה מתמשכות בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "Israeli industry maintains strong ties with U.S. drone programs; potential for future collaboration on next-gen platforms.",
+      "he": "התעשייה הישראלית מקיימת קשרים הדוקים עם תוכניות כטב״ם אמריקאיות; קיימת אפשרות לשיתוף פעולה עתידי בפלטפורמות הדור הבא."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/anduril-general-atomics-shield-ai-among-seven-firms-chosen-to-replace-u-s-air-forces-mq-9-reaper/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-9A Reaper",
+       "name_he": "MQ-9A Reaper",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "MALE UAV",
+       "category_he": "כטב״ם MALE",
+       "specs_en": "Medium-altitude, long-endurance surveillance and strike.",
+       "specs_he": "גובה בינוני, שהייה ממושכת, מודיעין ותקיפה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/NAVAIR-confirms-first-MQ-9A-Reaper-unmanned-aircraft-flight-with-SkyTower-II-and-RDESS-SOAR-pods.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "MQ-9A Reaper replacement program.",
+     "photo_caption_he": "תוכנית החלפת ה-MQ-9A Reaper.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Houthi missile activity in Riyadh",
+     "Track U.S. shipbuilding task force progress",
+     "Follow development of 70mm RF-guided interceptors"
+    ],
+    "he": [
+     "מעקב אחר פעילות טילים של החות'ים בריאד",
+     "מעקב אחר התקדמות כוח המשימה לבניית ספינות בארה״ב",
+     "מעקב אחר פיתוח מיירטים מונחי תדר רדיו בקוטר 70 מ״מ"
+    ]
+   },
+   "edition_key": "2026-12-09-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/NAVAIR-confirms-first-MQ-9A-Reaper-unmanned-aircraft-flight-with-SkyTower-II-and-RDESS-SOAR-pods.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "MQ-9A Reaper replacement program.",
+     "caption_he": "תוכנית החלפת ה-MQ-9A Reaper.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "MQ-9A Reaper drone in flight",
+     "context_reason": "The image depicts an MQ-9A Reaper, which is the specific system being discussed in the context of its replacement program.",
+     "dimensions": "860x484",
+     "local_src": "img/2026-12-09-0300/B1.jpg"
+    }
+   }
+  },
   "2026-12-09-0200": {
    "date": "2026-12-09",
    "slot": "0200",
@@ -5042,7 +5190,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-0300"
+     ],
+     "_all_countries": [
+      "sa"
+     ],
+     "_merged_facts": [
+      "The Saudi Ministry of Defense announced the fifth THAAD battery has completed training at Fort Bliss. This follows a 2017 procurement deal for seven batteries, 44 launchers, and 360 interceptors.",
+      "The Saudi Ministry of Defense announced that the fifth THAAD battery has completed training at Fort Bliss, Texas. The kingdom is procuring seven batteries in total as part of a 2017 deal.",
+      "The procurement includes 44 launchers, 360 interceptors, seven AN/TPY-2 radars, and 16 fire control centers."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Saudi Arabia Completes Training for Fifth THAAD Battery",
+        "he": "ערב הסעודית השלימה את הכשרת הסוללה החמישית של מערכת ה-THAAD."
+       },
+       "t": "presamiga",
+       "edition": "2026-12-09-0300"
+      }
+     ]
     },
     {
      "id": "D1",
@@ -17487,6 +17657,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Militarnyi",
        "u": "https://militarnyi.com/en/news/germany-bravo-radar-for-drone-detection/"
+      },
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2130455409076891659"
       }
      ],
      "geo": {
@@ -17517,8 +17691,9 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-09-0300",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -17526,10 +17701,18 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "_merged_facts": [
       "Munich-based defense tech startup NOWALYS has unveiled the 'BRAVO' suitcase-integrated radar system designed for rapid-deployment counter-drone operations. Powered by artificial intelligence algorithms, the compact system detects small aerial targets without requiring complex assembly or lengthy setup times.",
-      "German defense startup NOWALYS unveiled its <10 kg two-suitcase BRAVO AI-assisted C-UAS radar on Dec 8, delivering 360-degree detection of moving and hovering micro-drones to 2.5 km with <60-second setup.",
-      "Reported Dec 8, 2026 by hartpunkt and Militarnyi, Munich-based startup NOWALYS GmbH (founded Oct 2025) revealed BRAVO, a compact two-suitcase radar detection and embedded-AI classification system for counter-UAS defense. Weighing under 10 kg split across a sen"
+      "Munich-based NOWALYS has introduced the BRAVO suitcase-integrated radar system for rapid-deployment counter-drone operations. The system utilizes AI algorithms to detect and classify small drones at ranges up to 2.5 km with 360-degree coverage.",
+      "The BRAVO system is designed for tactical mobility, allowing operators to distinguish between friendly and hostile drones in real-time. Serial production is scheduled to commence in 2027."
      ],
      "also": [
+      {
+       "h": {
+        "en": "Munich Startup NOWALYS Unveils BRAVO Portable AI Radar for Counter-Drone Defense",
+        "he": "חברת ההזנק הגרמנית NOWALYS משיקה את מכ״ם ה-BRAVO הנייד מבוסס הבינה המלאכותית להגנה נגד כטב״מים."
+       },
+       "t": "presamiga",
+       "edition": "2026-12-09-0300"
+      },
       {
        "h": {
         "en": "Country Focus (Germany): Munich Startup NOWALYS Unveils <10 kg Two-Suitcase 'BRAVO' AI C-UAS Radar With 2.5 km Range",
