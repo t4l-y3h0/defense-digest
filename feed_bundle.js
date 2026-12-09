@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-0000",
+ "updated_at": "2026-12-10-0100",
  "dates": [
+  "2026-12-10-0100",
   "2026-12-10-0000",
   "2026-12-09-2300",
   "2026-12-09-2200",
@@ -4971,6 +4972,254 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-0100": {
+   "date": "2026-12-10",
+   "slot": "0100",
+   "wstart": "2026-12-09T22:03:00Z",
+   "wend": "2026-12-09T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF eliminates senior Hamas military intelligence commander and drone development lead in Gaza.",
+      "Pentagon adopts 'incorrect targeting' terminology following F-16 friendly-fire incident.",
+      "Russia showcases 1,000km-range Garpiya attack drone at Airshow China 2026.",
+      "Patria, RENK, and Diehl Defence announce joint development of heavy unmanned ground vehicles."
+     ],
+     "he": [
+      "צה״ל חיסל מפקד בכיר במודיעין הצבאי של חמאס ואחראי על פיתוח כטב״מים ברצועת עזה.",
+      "הפנטגון אימץ את המונח 'הכוונה שגויה' בעקבות תקרית הירי הדו-צדדי במטוס ה-F-16.",
+      "רוסיה הציגה את החימוש המשוטט Garpiya בעל טווח של 1,000 ק״מ בתערוכת Airshow China 2026.",
+      "החברות Patria, RENK ו-Diehl Defence הכריזו על פיתוח משותף של כלי רכב קרקעיים בלתי מאוישים כבדים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "Russia Showcases 1,000km-Range Garpiya Attack Drone at Airshow China 2026",
+      "he": "רוסיה הציגה את החימוש המשוטט Garpiya בעל טווח של 1,000 ק״מ בתערוכת Airshow China 2026."
+     },
+     "s": {
+      "en": "Russia has publicly displayed its Garpiya-A1(E) long-range loitering munition at Airshow China 2026. The system, which features a 1,000km range, is being offered for export with options for local production.",
+      "he": "רוסיה הציגה בפומבי את החימוש המשוטט ארוך הטווח Garpiya-A1(E) בתערוכת Airshow China 2026. המערכת, בעלת טווח של 1,000 ק״מ, מוצעת לייצוא עם אפשרויות לייצור מקומי."
+     },
+     "what": {
+      "en": "The Garpiya-A1(E) was showcased in Zhuhai, marking its first international appearance. Russian representatives are actively marketing the system to foreign partners, emphasizing its long-range strike capability and modular production potential.",
+      "he": "ה-Garpiya-A1(E) הוצג בתערוכת Zhuhai, בהופעתו הבינלאומית הראשונה. נציגים רוסים משווקים את המערכת באופן פעיל לשותפים זרים, תוך הדגשת יכולות התקיפה ארוכות הטווח שלה ופוטנציאל הייצור המודולרי."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "International",
+      "item": "Garpiya-A1(E)",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-10",
+      "en": "seller: Russia · buyer: International · item: Garpiya-A1(E) · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: Russia · רוכש/מפעיל: International · מערכת/פרויקט: Garpiya-A1(E) · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The export of long-range loitering munitions by Russia signals a strategic effort to expand its influence in the global drone market.",
+      "he": "ייצוא חימוש משוטט ארוך-טווח על ידי רוסיה מסמן מאמץ אסטרטגי להרחבת השפעתה בשוק הכטב״מים העולמי."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/russia-shows-off-1000km-range-garpiya-attack-drone-in-china-offers-buyers-local-production/"
+      }
+     ],
+     "geo": {
+      "lat": 22.27,
+      "lng": 113.56,
+      "label_en": "Zhuhai, China",
+      "label_he": "ג'והאי, סין"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0100__b1",
+       "name_en": "Garpiya-A1(E)",
+       "name_he": "Garpiya-A1(E) (חימוש משוטט)",
+       "manufacturer": "Russia",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Russia · buyer: International · item: Garpiya-A1(E) · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+       "specs_he": "יצרן/ספק: Russia · רוכש/מפעיל: International · מערכת/פרויקט: Garpiya-A1(E) · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Russia-shows-off-1000km-range-Garpiya-attack-drone-in-China-offers-buyers-local-production.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Garpiya-A1(E) display at Airshow China.",
+     "photo_caption_he": "תצוגת ה-Garpiya-A1(E) בתערוכת Airshow China.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Unmanned Ground Vehicle",
+     "typeHe": "כלי רכב קרקעי בלתי מאויש",
+     "h": {
+      "en": "Patria, RENK, and Diehl Defence Plan to Develop Heavy Unmanned Ground Vehicle Technology",
+      "he": "החברות Patria, RENK ו-Diehl Defence מתכננות לפתח טכנולוגיית כלי רכב קרקעיים בלתי מאוישים (UGV) כבדים"
+     },
+     "s": {
+      "en": "European defense firms Patria, RENK Group, and Diehl Defence have signed an agreement to jointly develop heavy unmanned ground vehicle (UGV) capabilities. The partnership aims to integrate advanced mobility and defense systems into autonomous platforms.",
+      "he": "חברות הביטחון האירופיות Patria, RENK Group ו-Diehl Defence חתמו על הסכם לפיתוח משותף של יכולות כלי רכב קרקעיים בלתי מאוישים (UGV) כבדים. השותפות שואפת לשלב מערכות ניידות והגנה מתקדמות בפלטפורמות אוטונומיות."
+     },
+     "what": {
+      "en": "The collaboration leverages Patria's vehicle expertise, RENK's drivetrain technology, and Diehl's defense systems to create a new class of heavy UGVs. This initiative is designed to meet the growing demand for autonomous ground support in high-intensity conflict zones.",
+      "he": "שיתוף הפעולה ממנף את המומחיות של Patria בתחום הרכב, את טכנולוגיית מערכות ההנעה של RENK ואת מערכות ההגנה של Diehl כדי ליצור דור חדש של כלי רכב קרקעיים בלתי מאוישים כבדים. יוזמה זו נועדה לענות על הביקוש הגובר לתמיכה קרקעית אוטונומית באזורי לחימה בעצימות גבוהה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Heavy UGV Development",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-10",
+      "en": "item: Heavy UGV Development · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+      "he": "מערכת/פרויקט: Heavy UGV Development · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "This partnership strengthens European sovereign defense capabilities in the autonomous ground vehicle sector.",
+      "he": "שותפות זו מחזקת את יכולות ההגנה הריבוניות של אירופה במגזר כלי הרכב הקרקעיים האוטונומיים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-patria-renk-and-diehl-defence-plan-to-develop-heavy-unmanned-ground-vehicle-technology-capabilities"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0100__d1",
+       "name_en": "Heavy UGV Development",
+       "name_he": "Heavy UGV Development (כלי רכב קרקעי בלתי מאויש)",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Heavy UGV Development · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+       "specs_he": "מערכת/פרויקט: Heavy UGV Development · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: EDR Magazine",
+     "photo_credit_he": "תמונה: EDR Magazine",
+     "photo_caption_en": "Heavy UGV development partnership announcement.",
+     "photo_caption_he": "הכרזה על שותפות לפיתוח כלי רכב קרקעי בלתי מאויש (UGV) כבד.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-07-1500",
+      "id": "B3",
+      "uid": "2026-12-07-1500__B3",
+      "date": "2026-12-07",
+      "h": {
+       "en": "Diehl Defense, Renk and Patria want to jointly develop a heavy UGV based on the TRACKX",
+       "he": "Diehl Defence, RENK ו-Patria מתכוונות לפתח במשותף כרב״ם כבד על בסיס פלטפורמת TRACKX"
+      },
+      "prev_summary": {
+       "en": "Diehl Defense, Renk, and Patria announced their intent to collaborate on the development of a heavy unmanned ground vehicle based on the TRACKX platform.",
+       "he": "חברות הביטחון דיל דיפנס, רנק ופטריה הודיעו על כוונתן לשתף פעולה בפיתוח רכב קרקעי בלתי מאויש כבד המבוסס על פלטפורמת ה-TRACKX."
+      },
+      "new_info": {
+       "en": "The three companies have officially signed a formal agreement to proceed with the joint development of heavy UGV technology.",
+       "he": "שלוש החברות חתמו רשמית על הסכם מחייב לקידום הפיתוח המשותף של טכנולוגיית רכב קרקעי בלתי מאויש כבד."
+      }
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany D1, UAE N/A, Azerbaijan N/A, Singapore N/A, India N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה D1, איחוד האמירויות לא רלוונטי, אזרבייג'ן לא רלוונטי, סינגפור לא רלוונטי, הודו לא רלוונטי, מרוקו לא רלוונטי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor developments in the U.S. Congressional defense budget standoff.",
+     "Track the impact of the new 'incorrect targeting' terminology on military accountability.",
+     "Observe the integration of heavy UGVs into European NATO force structures.",
+     "Watch for further Russian export announcements regarding the Garpiya drone series."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות במבוי הסתום של תקציב הביטחון בקונגרס האמריקאי.",
+     "מעקב אחר ההשפעה של הטרמינולוגיה החדשה 'הכוונה שגויה' על האחריותיות הצבאית.",
+     "מעקב אחר שילוב כלי רכב קרקעיים בלתי מאוישים כבדים במבני כוחות נאט״ו באירופה.",
+     "מעקב אחר הודעות ייצוא נוספות של רוסיה בנוגע לסדרת הכטב״מים Garpiya."
+    ]
+   },
+   "edition_key": "2026-12-10-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Russia-shows-off-1000km-range-Garpiya-attack-drone-in-China-offers-buyers-local-production.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Garpiya-A1(E) display at Airshow China.",
+     "caption_he": "תצוגת ה-Garpiya-A1(E) בתערוכת Airshow China.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Garpiya-A1(E) loitering munition on display at a Rosoboronexport booth",
+     "context_reason": "The image clearly shows the Garpiya-A1(E) drone at a trade show, directly matching the article's subject matter.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-10-0100/B1.jpg"
+    }
+   }
+  },
   "2026-12-10-0000": {
    "date": "2026-12-10",
    "slot": "0000",
@@ -5084,7 +5333,18 @@ window.DEFENSE_BRIEF_FEED = {
        "en": "The Pentagon officially applied the new terminology to a specific recent incident involving a U.S. F-16 downed by friendly fire.",
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-10-0100"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The Pentagon has officially retired the term 'friendly fire' in favor of 'incorrect targeting' to describe Monday's incident where a U.S. F-16 was downed by another U.S. aircraft. The shift reflects a new policy to address the complexities of modern combat environments.",
+      "Following the loss of an F-16 in a fratricide incident on Monday, Pentagon officials stated that 'incorrect targeting' and the 'fog of conflict' are the new standard descriptors for such events. This update clarifies the administrative language used for intern"
+     ]
     },
     {
      "id": "B1",
@@ -134301,6 +134561,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IAFsite",
        "u": "https://x.com/IAFsite/status/2130711601166590192"
+      },
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2130787589640667567"
       }
      ],
      "photo_url": "https://pbs.twimg.com/media/HX-FyXQXwAAZVPg.jpg",
@@ -134313,7 +134577,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-06-0600",
       "2026-11-26-1130",
