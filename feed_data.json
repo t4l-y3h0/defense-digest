@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0900",
+ "updated_at": "2026-12-09-1000",
  "dates": [
+  "2026-12-09-1000",
   "2026-12-09-0900",
   "2026-12-09-0800",
   "2026-12-09-0700",
@@ -4955,6 +4956,168 @@
   }
  ],
  "digests": {
+  "2026-12-09-1000": {
+   "date": "2026-12-09",
+   "slot": "1000",
+   "wstart": "2026-12-09T07:03:00Z",
+   "wend": "2026-12-09T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Denmark contracts Copenhagen Global for ORCA Unmanned Surface Vehicles (USVs), marking the Royal Danish Navy's first concrete step toward a hybrid fleet.",
+      "Ukrainian air defense units neutralize 50 Russian attack drones overnight amid combined missile and loitering munition strikes targeting national infrastructure."
+     ],
+     "he": [
+      "דנמרק חתמה על חוזה מול חברת Copenhagen Global לרכישת כלי שיט בלתי מאוישים (כשב״מים) מסוג ORCA, כצעד ראשון להקמת צי היברידי עבור הצי הדני המלכותי.",
+      "מערכות ההגנה האווירית של אוקראינה יירטו 50 כטב״מי תקיפה רוסיים במהלך הלילה, במסגרת מתקפה משולבת של טילים וחימוש משוטט שכוונה לתשתיות לאומיות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Unmanned Surface Vehicles",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "Denmark Procures Domestically Built ORCA USVs to Launch Hybrid Naval Fleet",
+      "he": "דנמרק רוכשת כשב״מים מסוג ORCA מפיתוח מקומי כצעד ראשון להקמת צי ימי היברידי."
+     },
+     "s": {
+      "en": "Denmark's Ministry of Defence has selected Copenhagen Global to supply domestically built ORCA Unmanned Surface Vehicles for the Royal Danish Navy. The contract represents Denmark's initial step toward integrating autonomous capabilities into its conventional naval force structure.",
+      "he": "משרד הביטחון הדני בחר בחברת Copenhagen Global לאספקת כלי שיט בלתי מאוישים (כשב״מים) מסוג ORCA בייצור מקומי עבור הצי הדני המלכותי. החוזה מהווה צעד ראשון של דנמרק בשילוב יכולות אוטונומיות במבנה הכוח הימי הקונבנציונלי שלה."
+     },
+     "what": {
+      "en": "Denmark has formally announced the decision to acquire locally produced ORCA Unmanned Surface Vehicles (USVs) from defense firm Copenhagen Global. The acquisition aims to establish operational foundations for a hybrid fleet, pairing crewed surface combatants with uncrewed modular vessels designed for continuous maritime domain awareness, reconnaissance, and coastal patrol in the Baltic Sea and North Atlantic environments.",
+      "he": "דנמרק הודיעה רשמית על החלטתה לרכוש כלי שיט בלתי מאוישים (כשב״מים) מסוג ORCA מתוצרת חברת Copenhagen Global. הרכישה נועדה לבסס תשתית מבצעית לצי היברידי, המשלב ספינות קרב מאוישות לצד כלי שיט אוטונומיים מודולריים המיועדים למשימות תמונת מצב ימית, סיור והגנת חופים בים הבלטי ובצפון האוקיינוס האטלנטי."
+     },
+     "figs": {
+      "seller": "Copenhagen Global",
+      "buyer": "Royal Danish Navy",
+      "item": "ORCA Unmanned Surface Vehicles (USVs)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Copenhagen Global · buyer: Royal Danish Navy · item: ORCA Unmanned Surface Vehicles (USVs) · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: קופנהגן גלובל · רוכש/מפעיל: הצי המלכותי הדני · מערכת/פרויקט: כלי שיט בלתי מאוישים (כשב״ם) מדגם אורקה · היקף: לא פורסם · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The transaction underlines a growing push among Baltic and NATO maritime forces to field distributed, low-cost autonomous platforms that augment naval presence and persistent surveillance without tying up high-value crewed warships.",
+      "he": "העסקה מדגישה מגמה מתרחבת בקרב חילות הים של נאט״ו במרחב הבלטי לשילוב פלטפורמות אוטונומיות מוזלות, המרחיבות את הנוכחות הימית והסיור הרציף מבלי לרתק כלי שיט מאוישים יקרים."
+     },
+     "israel": {
+      "en": "Israeli defense prime contractors such as Elbit Systems (Seagull USV) and IAI possess advanced autonomous surface technologies and modular sensor suites that align with European hybrid fleet operational requirements.",
+      "he": "חברות ביטחוניות מובילות בישראל, דוגמת אלביט מערכות (עם כשב״ם ה-Seagull) והתעשייה האווירית, מחזיקות בטכנולוגיות ימיות אוטונומיות מתקדמות ובחליפות חיישנים התואמות את הדרישות המבצעיות של ציים היברידיים באירופה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title/"
+      }
+     ],
+     "geo": {
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "label_en": "Copenhagen, Denmark",
+      "label_he": "קופנהגן, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "ORCA USV",
+       "name_he": "כשב״ם ORCA",
+       "manufacturer": "Copenhagen Global",
+       "country": "Denmark",
+       "category_en": "Unmanned Surface Vehicle",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "Modular autonomous surface vessel for maritime surveillance, hybrid fleet support, and littoral patrol.",
+       "specs_he": "כלי שיט משטחי אוטונומי ומודולרי למשימות סיור ימי, תמיכה בצי היברידי והגנת חופים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Copenhagen-Global-Orca-USV.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Copenhagen Global via Naval News",
+     "photo_credit_he": "תמונה: Copenhagen Global דרך Naval News",
+     "photo_caption_en": "Copenhagen Global ORCA Unmanned Surface Vehicle selected for the Royal Danish Navy.",
+     "photo_caption_he": "כלי שיט בלתי מאויש מסוג ORCA מתוצרת Copenhagen Global שנבחר עבור הצי הדני המלכותי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 1 full treatment item (Naval Warfare), 1 briefly noted item (Air Defense).",
+     "Deduplication strict check: Jangbogo-N strategy lead skipped as previously published without new facts; Defense News video skipped as previously covered in archive."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: פריט אחד בהרחבה מלאה (לחימה ימית), פריט אחד בקצרה (הגנה אווירית).",
+     "סינון כפילויות קפדני: הידיעה על הצוללת הציאנגבוגו-נ הושמטה עקב כיסוי קודם ללא חידוש; סרטון דפנס ניוז הושמט עקב הופעה קודמת בארכיון."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Royal Danish Navy hybrid fleet procurement timeline for secondary payload sensor modules.",
+     "Ukrainian mobile C-UAS group ammo consumption rates during winter baseline attacks.",
+     "NATO Baltic littoral autonomous surface sensor network operational integration.",
+     "Israeli naval defense export potential for hybrid surface combatant sensor suites."
+    ],
+    "he": [
+     "לוחות הזמנים של הצי הדני המלכותי להצטיידות במודולי חיישנים לצי ההיברידי.",
+     "קצב צריכת התחמושת של צוותי הנ״מ הניידים באוקראינה במהלך מתקפות החורף.",
+     "שילוב רשתות חיישנים אוטונומיות של נאט״ו במרחב הבלטי.",
+     "פוטנציאל הייצוא של מערכות ים ישראליות עבור חליפות חיישנים לספינות היברידיות."
+    ]
+   },
+   "edition_key": "2026-12-09-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Copenhagen-Global-Orca-USV.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Copenhagen Global ORCA Unmanned Surface Vehicle selected for the Royal Danish Navy.",
+     "caption_he": "כלי שיט בלתי מאויש מסוג ORCA מתוצרת Copenhagen Global שנבחר עבור הצי הדני המלכותי.",
+     "credit_en": "Photo: Copenhagen Global via Naval News",
+     "credit_he": "צילום: קופנהגן גלובל באמצעות נאבאל ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "denmark acquires orca usvs as first step toward a hybrid naval fleet",
+     "context_reason": "Article photo matched keywords: fleet, step, naval, global",
+     "dimensions": "1280x854",
+     "local_src": "img/2026-12-09-1000/D1.jpg"
+    },
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1791972796-121.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian mobile air defense crew operating during overnight operational assignments.",
+     "caption_he": "צוות הגנה אווירית נייד אוקראיני במהלך פעילות מבצעית לילית.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ukrainian mobile anti-drone machine gun mount",
+     "context_reason": "The image depicts a mobile anti-aircraft machine gun mount used by Ukrainian forces for night-time drone interception, directly matching the story context.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-1000/A1.jpg"
+    }
+   }
+  },
   "2026-12-09-0900": {
    "date": "2026-12-09",
    "slot": "0900",
@@ -39279,7 +39442,7 @@
      },
      "figs": {
       "seller": "Russia / Unmanned Systems",
-      "buyer": "N/A",
+      "buyer": "Ukraine Air Force",
       "item": "Drone Interception",
       "val": "88 Drones Intercepted",
       "deal_date": "2026-12-06",
@@ -39303,6 +39466,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193239-russian-ballistic-missile-and-drone-attack-on-ukraine-air-defenses-down-50-uavs-overnight.html"
       }
      ],
      "geo": {
@@ -39334,9 +39501,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-07-0900"
+      "2026-12-07-0900",
+      "2026-12-09-1000"
      ],
      "_all_countries": [
       "ua"
@@ -39354,6 +39522,14 @@
        },
        "t": "Ukrinform",
        "edition": "2026-12-07-0900"
+      },
+      {
+       "h": {
+        "en": "Briefly noted: Ukrainian Air Defenses Intercept 50 Russian Drones Overnight",
+        "he": "בקצרה: מערכות ההגנה האווירית של אוקראינה יירטו 50 כטב״מים רוסיים במהלך הלילה."
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-09-1000"
       }
      ]
     },
