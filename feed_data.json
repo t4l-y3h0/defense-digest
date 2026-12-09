@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-1400",
+ "updated_at": "2026-12-09-1500",
  "dates": [
+  "2026-12-09-1500",
   "2026-12-09-1400",
   "2026-12-09-1300",
   "2026-12-09-1200",
@@ -4960,6 +4961,587 @@
   }
  ],
  "digests": {
+  "2026-12-09-1500": {
+   "date": "2026-12-09",
+   "slot": "1500",
+   "wstart": "2026-12-09T12:03:00Z",
+   "wend": "2026-12-09T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Turkish defense giant Aselsan accelerates production of KILIÇ swarming autonomous underwater vehicles for anti-submarine warfare.",
+      "Russia initiates sea trials for the Admiral Nakhimov nuclear-powered cruiser and warns Japan against hypersonic missile deployments in Hokkaido.",
+      "The U.S. Senate clears a path for a civil nuclear cooperation agreement with Saudi Arabia, carrying significant regional strategic weight."
+     ],
+     "he": [
+      "ענקית הביטחון הטורקית Aselsan מאיצה את ייצור כלי השיט התת-מימיים האוטונומיים KILIÇ המיועדים ללוחמה נגד צוללות בנחילים.",
+      "רוסיה החלה בניסויים בים עבור סיירת הטילים הגרעינית ״אדמירל נחימוב״ ומזהירה את יפן מפני הצבת טילים היפר-קוליים בהוקאידו.",
+      "הסנאט האמריקאי סלל את הדרך להסכם שיתוף פעולה גרעיני אזרחי עם סעודיה, צעד בעל משמעות אסטרטגית אזורית כבדת משקל."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Baykar Conducts Successful Firing Test of K2 GÖZÜKARA Serial Production Variant",
+      "he": "חברת Baykar ביצעה ניסוי ירי מוצלח בגרסת הייצור הסדרתי של הכטב״ם K2 GÖZÜKARA"
+     },
+     "s": {
+      "en": "Baykar has successfully completed a road takeoff and bull's-eye firing test for the serial production variant of its K2 GÖZÜKARA UAV.",
+      "he": "חברת Baykar השלימה בהצלחה ניסוי המראה מכביש וירי מדויק למטרה עבור גרסת הייצור הסדרתי של הכטב״ם K2 GÖZÜKARA."
+     },
+     "what": {
+      "en": "The test involved the K2 GÖZÜKARA, a tactical UAV designed for rapid deployment. The serial production variant demonstrated its ability to operate from improvised runways (roads) and deliver precision strikes, achieving a direct hit on the target during the live-fire phase.",
+      "he": "הניסוי כלל את ה-K2 GÖZÜKARA, כטב״ם טקטי המיועד לפריסה מהירה. גרסת הייצור הסדרתי הוכיחה יכולת פעולה ממסלולים מאולתרים (כבישים) וביצוע תקיפות מדויקות, תוך פגיעה ישירה במטרה במהלך שלב האש החיה."
+     },
+     "figs": {
+      "seller": "Baykar",
+      "buyer": "Turkish Armed Forces",
+      "item": "K2 GÖZÜKARA UAV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Baykar · buyer: Turkish Armed Forces · item: K2 GÖZÜKARA UAV · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Baykar · רוכש/מפעיל: Turkish Armed Forces · מערכת/פרויקט: K2 GÖZÜKARA UAV · היקף: Undisclosed · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The transition to serial production and the validation of road-based operations enhance the survivability and flexibility of Turkish unmanned systems in contested environments.",
+      "he": "המעבר לייצור סדרתי ותיקוף היכולת לפעול מכבישים מגבירים את השרידות והגמישות של המערכות הבלתי מאוישות הטורקיות בסביבות לחימה מאוימות."
+     },
+     "israel": {
+      "en": "The proliferation of advanced Turkish tactical UAVs continues to shape the regional balance of power and competition in the global export market for loitering munitions and tactical drones.",
+      "he": "תפוצת הכטב״מים הטקטיים המתקדמים מתוצרת טורקיה ממשיכה לעצב את מאזן הכוחות האזורי ואת התחרות בשוק הייצוא העולמי של חימושים משוטטים וכטב״מים טקטיים."
+     },
+     "src": [
+      {
+       "t": "BaykarTech",
+       "u": "https://x.com/BaykarTech/status/2130648490623533205"
+      }
+     ],
+     "geo": {
+      "lat": 41.25,
+      "lng": 28.23,
+      "label_en": "Baykar Flight Training and Test Center, Turkey",
+      "label_he": "מרכז ניסויי הטיסה של Baykar, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "K2 GÖZÜKARA",
+       "name_he": "K2 GÖZÜKARA",
+       "manufacturer": "Baykar",
+       "country": "Turkey",
+       "category_en": "Tactical UAV",
+       "category_he": "כטב״ם טקטי",
+       "specs_en": "Serial production variant; road-takeoff capable; precision strike capability.",
+       "specs_he": "גרסת ייצור סדרתי; יכולת המראה מכביש; יכולת תקיפה מדויקת."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZGVgMHWYAAhHIC.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "BaykarTech"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Logistics Platform",
+     "typeHe": "פלטפורמת לוגיסטיקה",
+     "h": {
+      "en": "Trident Airships Advances Hybrid Cargo Airship Development for Military Logistics",
+      "he": "חברת Trident Airships מקדמת פיתוח ספינות אוויר היברידיות למטען עבור לוגיסטיקה צבאית"
+     },
+     "s": {
+      "en": "U.S. startup Trident Airships is developing hybrid cargo airships aimed at solving heavy-lift logistics challenges in remote or infrastructure-poor environments.",
+      "he": "חברת ההזנק האמריקאית Trident Airships מפתחת ספינות אוויר היברידיות למטען, במטרה לפתור אתגרי לוגיסטיקה של משקלים כבדים בסביבות מרוחקות או דלות בתשתית."
+     },
+     "what": {
+      "en": "Trident Airships is focusing on a hybrid design that combines buoyant lift with aerodynamic lift. The platform is intended to carry significant cargo loads over long distances without requiring traditional runways, making it suitable for expeditionary military logistics.",
+      "he": "חברת Trident Airships מתמקדת בתכנון היברידי המשלב עילוי סטטי (ציפה) עם עילוי אווירודינמי. הפלטפורמה מיועדת לשאת מטענים משמעותיים למרחקים ארוכים ללא צורך במסלולי המראה מסורתיים, מה שהופך אותה למתאימה ללוגיסטיקה צבאית במשימות משלוח."
+     },
+     "figs": {
+      "seller": "Trident Airships",
+      "buyer": "Commercial/Military Market",
+      "item": "Hybrid Cargo Airship",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Trident Airships · buyer: Commercial/Military Market · item: Hybrid Cargo Airship · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מוכר: Trident Airships · קונה: שוק מסחרי/צבאי · פריט: ספינת אוויר היברידית למטען · ערך: לא פורסם · תאריך עסקה: 9 בדצמבר 2026 · תאריך דיווח: 9 בדצמבר 2026"
+     },
+     "why": {
+      "en": "The revival of airship technology for cargo addresses the 'middle mile' logistics gap, providing a lower-cost alternative to heavy-lift helicopters and a more flexible option than fixed-wing aircraft.",
+      "he": "תחיית טכנולוגיית ספינות האוויר למטען נותנת מענה לפער הלוגיסטי ב'מייל האמצעי', ומספקת חלופה זולה יותר למסוקי תובלה כבדים ואופציה גמישה יותר ממטוסים בעלי כנף קבועה."
+     },
+     "israel": {
+      "en": "Israeli logistics and defense firms often monitor heavy-lift innovations for potential application in rapid supply to remote units or humanitarian aid missions.",
+      "he": "חברות לוגיסטיקה וביטחון ישראליות עוקבות לעיתים קרובות אחר חידושים בתחום התובלה הכבדה לצורך יישום אפשרי באספקה מהירה ליחידות מרוחקות או במשימות סיוע הומניטרי."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/aerospace/aircraft-propulsion/startup-trident-plots-path-hybrid-cargo-airships"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Trident Hybrid Airship",
+       "name_he": "ספינת אוויר היברידית Trident",
+       "manufacturer": "Trident Airships",
+       "country": "USA",
+       "category_en": "Hybrid Cargo Airship",
+       "category_he": "ספינת אוויר היברידית למטען",
+       "specs_en": "Combines buoyancy and aerodynamic lift; vertical takeoff and landing (VTOL) capability; heavy-lift capacity.",
+       "specs_he": "משלבת ציפה ועילוי אווירודינמי; יכולת המראה ונחיתה אנכית (VTOL); קיבולת מטען כבדה."
+      }
+     ],
+     "photo_url": "https://aviationweek.com/sites/default/files/2026-11/trident_comp_no_solar_17.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Aviation Week"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Hypersonic Missiles",
+     "typeHe": "טילים היפר-קוליים",
+     "h": {
+      "en": "Russia Threatens Countermeasures Over Japan's Planned Hypersonic Missile Deployment in Hokkaido",
+      "he": "רוסיה מאיימת בצעדי נגד עקב כוונת יפן להציב טילים היפר-קוליים בהוקאידו"
+     },
+     "s": {
+      "en": "Moscow has lodged a formal protest against Tokyo's plan to station hypersonic missiles on Hokkaido, warning of military countermeasures.",
+      "he": "מוסקבה הגישה מחאה רשמית נגד תוכניתה של טוקיו להציב טילים היפר-קוליים באי הוקאידו, והזהירה מפני צעדי נגד צבאיים."
+     },
+     "what": {
+      "en": "The Russian Ministry of Foreign Affairs stated that the permanent deployment of hypersonic weapons in northern Japan constitutes a direct threat to Russian security. This follows Japan's strategic shift toward acquiring long-range 'counterstrike' capabilities to deter regional adversaries.",
+      "he": "משרד החוץ הרוסי הצהיר כי הצבה קבועה של נשק היפר-קולי בצפון יפן מהווה איום ישיר על ביטחון רוסיה. זאת בהמשך לשינוי האסטרטגי של יפן לעבר רכישת יכולות 'מכת נגד' ארוכות טווח להרתעת יריבים אזוריים."
+     },
+     "figs": {
+      "seller": "Japan (Domestic/US)",
+      "buyer": "Japan Self-Defense Forces",
+      "item": "Hypersonic Missiles",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Japan (Domestic/US) · buyer: Japan Self-Defense Forces · item: Hypersonic Missiles · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מוכר: יפן (מקומי/ארה״ב) · קונה: כוחות ההגנה העצמית של יפן · פריט: טילים היפרסוניים · ערך: לא פורסם · תאריך_עסקה: 9 בדצמבר 2026 · תאריך_דיווח: 9 בדצמבר 2026"
+     },
+     "why": {
+      "en": "The deployment marks a significant escalation in the North Pacific arms race, reflecting Japan's move away from its traditional pacifist posture in response to Russian and Chinese military activities.",
+      "he": "ההצבה מסמנת הסלמה משמעותית במרוץ החימוש בצפון האוקיינוס השקט, ומשקפת את התרחקותה של יפן מעמדתה הפציפיסטית המסורתית בתגובה לפעילות הצבאית של רוסיה וסין."
+     },
+     "israel": {
+      "en": "Israel monitors regional hypersonic developments closely, as the technology's proliferation influences global missile defense requirements and strategic stability.",
+      "he": "ישראל עוקבת מקרוב אחר פיתוחים היפר-קוליים אזוריים, שכן תפוצת הטכנולוגיה משפיעה על דרישות ההגנה מפני טילים ועל היציבות האסטרטגית העולמית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/russia-countermeasures-japan-missiles/"
+      }
+     ],
+     "geo": {
+      "lat": 43.06,
+      "lng": 141.35,
+      "label_en": "Hokkaido, Japan",
+      "label_he": "הוקאידו, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "Hypersonic Counterstrike Missiles",
+       "name_he": "טילים היפר-קוליים למכת נגד",
+       "manufacturer": "Mitsubishi Heavy Industries / US Partners",
+       "country": "Japan / USA",
+       "category_en": "Hypersonic Weapon System",
+       "category_he": "מערכת נשק היפר-קולית",
+       "specs_en": "Long-range; high-speed maneuverability; designed for counterstrike missions.",
+       "specs_he": "טווח ארוך; כושר תמרון במהירות גבוהה; מיועד למשימות מכת נגד."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/09/Launch_test_of_the_Hyper_Velocity_Gliding_Projectile-1-1024x683.jpg",
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SA",
+     "countryHe": "סעודיה",
+     "type": "Strategic Policy",
+     "typeHe": "מדיניות אסטרטגית",
+     "h": {
+      "en": "US Senate Rejects Bid to Block Civil Nuclear Cooperation Agreement with Saudi Arabia",
+      "he": "הסנאט האמריקאי דחה ניסיון לחסום את הסכם שיתוף הפעולה הגרעיני האזרחי עם סעודיה"
+     },
+     "s": {
+      "en": "The U.S. Senate has cleared the way for a civil nuclear deal with Saudi Arabia, despite concerns over nonproliferation safeguards.",
+      "he": "הסנאט האמריקאי סלל את הדרך להסכם גרעין אזרחי עם סעודיה, למרות חששות בנוגע למנגנוני הגנה מפני תפוצה גרעינית."
+     },
+     "what": {
+      "en": "A resolution to block the agreement was narrowly defeated. The deal allows for the transfer of nuclear technology and materials to Saudi Arabia for peaceful energy purposes, though critics argue it lacks the 'Gold Standard' (prohibition on domestic enrichment and reprocessing).",
+      "he": "הצעה לחסום את ההסכם נדחתה ברוב דחוק. ההסכם מאפשר העברת טכנולוגיה וחומרים גרעיניים לסעודיה למטרות אנרגיה אזרחית, אם כי המבקרים טוענים כי הוא חסר את 'תקן הזהב' (איסור על העשרה ועיבוד מחדש מקומיים)."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Saudi Arabia",
+      "item": "Civil Nuclear Cooperation Agreement",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: USA · buyer: Saudi Arabia · item: Civil Nuclear Cooperation Agreement · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מוכר: ארה״ב · קונה: ערב הסעודית · פריט: הסכם שיתוף פעולה גרעיני אזרחי · ערך: לא פורסם · תאריך עסקה: 09-12-2026 · תאריך דיווח: 09-12-2026"
+     },
+     "why": {
+      "en": "This is a pivotal step in the U.S.-Saudi strategic relationship and a key component of broader regional normalization efforts, while also raising long-term questions about nuclear proliferation in the Middle East.",
+      "he": "זהו צעד מכריע ביחסים האסטרטגיים בין ארה״ב לסעודיה ומרכיב מרכזי במאמצי הנורמליזציה האזוריים הרחבים יותר, תוך שהוא מעלה שאלות ארוכות טווח לגבי תפוצה גרעינית במזרח התיכון."
+     },
+     "israel": {
+      "en": "Israel views the Saudi nuclear program with extreme caution, balancing the potential for regional normalization against the risk of a nuclear arms race with Iran.",
+      "he": "ישראל בוחנת את תוכנית הגרעין הסעודית בזהירות רבה, תוך איזון בין הפוטנציאל לנורמליזציה אזורית לבין הסיכון למרוץ חימוש גרעיני מול איראן."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/us-senate-saudi-nuclear-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 24.71,
+      "lng": 46.67,
+      "label_en": "Riyadh, Saudi Arabia",
+      "label_he": "ריאד, סעודיה"
+     },
+     "systems": [
+      {
+       "name_en": "Civil Nuclear Technology",
+       "name_he": "טכנולוגיה גרעינית אזרחית",
+       "manufacturer": "U.S. Nuclear Industry",
+       "country": "USA",
+       "category_en": "Nuclear Energy",
+       "category_he": "אנרגיה גרעינית",
+       "specs_en": "Power generation; technology transfer; subject to IAEA safeguards.",
+       "specs_he": "ייצור חשמל; העברת טכנולוגיה; כפוף לפיקוח סבא״א."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/senate-saudi-nuclear-deal-0.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "AUV",
+     "typeHe": "כלי שיט תת-מימי אוטונומי",
+     "h": {
+      "en": "Aselsan Ramps Up Production of KILIÇ Swarming Autonomous Underwater Vehicles",
+      "he": "חברת Aselsan מגבירה את קצב הייצור של כלי שיט תת-מימיים אוטונומיים מדגם KILIÇ"
+     },
+     "s": {
+      "en": "Turkish defense firm Aselsan has accelerated the production of its KILIÇ AUVs, designed for swarming anti-submarine warfare (ASW) operations.",
+      "he": "חברת הביטחון הטורקית Aselsan הגבירה את קצב הייצור של ה-AUV מדגם KILIÇ, המיועדים למבצעי לוחמה נגד צוללות (ASW) בנחילים."
+     },
+     "what": {
+      "en": "The KILIÇ is an autonomous underwater vehicle capable of operating in coordinated swarms to detect, track, and potentially engage enemy submarines. Aselsan confirmed that multiple units are now rolling off the production line to meet increasing naval requirements.",
+      "he": "ה-KILIÇ הוא כלי שיט תת-מימי אוטונומי המסוגל לפעול בנחילים מתואמים לצורך גילוי, מעקב ואפשרות לתקיפת צוללות אויב. Aselsan אישרה כי יחידות רבות יורדות כעת מפס הייצור כדי לענות על הדרישות הימיות הגוברות."
+     },
+     "figs": {
+      "seller": "Aselsan",
+      "buyer": "Turkish Naval Forces",
+      "item": "KILIÇ AUV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Aselsan · buyer: Turkish Naval Forces · item: KILIÇ AUV · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: Aselsan · רוכש/מפעיל: Turkish Naval Forces · מערכת/פרויקט: KILIÇ AUV · היקף: Undisclosed · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The use of low-cost, swarming AUVs represents a paradigm shift in underwater warfare, providing a scalable and persistent alternative to traditional manned ASW platforms.",
+      "he": "השימוש ב-AUV זולים הפועלים בנחילים מייצג שינוי פרדיגמה בלוחמה תת-מימית, ומספק חלופה ניתנת להרחבה ומתמשכת לפלטפורמות ASW מאוישות מסורתיות."
+     },
+     "israel": {
+      "en": "Israel is a leader in autonomous naval systems (e.g., IAI's BlueWhale); the rapid production of Turkish equivalents increases regional competition in the underwater domain.",
+      "he": "ישראל היא מובילה במערכות ימיות אוטונומיות (למשל ה-BlueWhale של תע״א); הייצור המהיר של מקבילים טורקיים מגביר את התחרות האזורית בתווך התת-מימי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/aselsan-steps-up-production-of-kilic-underwater-drones-that-can-hunt-submarines-in-swarms/"
+      }
+     ],
+     "geo": {
+      "lat": 39.93,
+      "lng": 32.85,
+      "label_en": "Ankara, Turkey",
+      "label_he": "אנקרה, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "KILIÇ AUV",
+       "name_he": "KILIÇ AUV",
+       "manufacturer": "Aselsan",
+       "country": "Turkey",
+       "category_en": "Autonomous Underwater Vehicle",
+       "category_he": "כלי שיט תת-מימי אוטונומי",
+       "specs_en": "Swarm capability; anti-submarine warfare focus; autonomous navigation and detection.",
+       "specs_he": "יכולת פעולה בנחיל; התמחות בלוחמה נגד צוללות; ניווט וגילוי אוטונומיים."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Aselsan-steps-up-production-of-KILIC-underwater-drones-that-can-hunt-submarines-in-swarms.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Defence Industry Europe"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "Russian Nuclear-Powered Cruiser Admiral Nakhimov Begins Sea Trials in White Sea",
+      "he": "סיירת הטילים הגרעינית הרוסית ״אדמירל נחימוב״ החלה בניסויים בים הלבן"
+     },
+     "s": {
+      "en": "The heavily modernized Kirov-class nuclear-powered missile cruiser Admiral Nakhimov has entered the White Sea for its initial sea trials.",
+      "he": "סיירת הטילים הגרעינית מסדרת ״קירוב״, ״אדמירל נחימוב״, שעברה מודרניזציה עמוקה, נכנסה לים הלבן לצורך ניסויי הים הראשוניים שלה."
+     },
+     "what": {
+      "en": "After years of extensive refitting at the Sevmash shipyard, the Admiral Nakhimov is testing its propulsion systems and basic navigation. The cruiser is expected to be equipped with advanced missile systems, including Zircon hypersonics and Kalibr cruise missiles, upon re-entry into service.",
+      "he": "לאחר שנים של שיפוץ נרחב במספנת סבמאש (Sevmash), ה״אדמירל נחימוב״ בוחנת את מערכות ההנעה והניווט הבסיסיות שלה. הסיירת צפויה להיות מצוידת במערכות טילים מתקדמות, כולל טילי ״צירקון״ היפר-קוליים וטילי שיוט ״קליבר״, עם חזרתה לשירות."
+     },
+     "figs": {
+      "seller": "Sevmash Shipyard",
+      "buyer": "Russian Navy",
+      "item": "Admiral Nakhimov (Project 11442M)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Sevmash Shipyard · buyer: Russian Navy · item: Admiral Nakhimov (Project 11442M) · val: Undisclosed · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "מוכר: מספנת סבמש · קונה: חיל הים הרוסי · פריט: אדמירל נחימוב (פרויקט 11442M) · מחיר: לא פורסם · תאריך_עסקה: 9 בדצמבר 2026 · תאריך_דיווח: 9 בדצמבר 2026"
+     },
+     "why": {
+      "en": "The return of the Kirov-class cruisers significantly boosts the Russian Navy's blue-water capabilities and long-range strike potential, serving as a major symbol of naval power projection.",
+      "he": "חזרתן של סיירות מסדרת ״קירוב״ מחזקת משמעותית את יכולות המים העמוקים של הצי הרוסי ואת פוטנציאל התקיפה ארוכת הטווח שלו, ומשמשת כסמל מרכזי להקרנת עוצמה ימית."
+     },
+     "israel": {
+      "en": "The deployment of such platforms in the Mediterranean or Atlantic affects the global maritime security environment in which the Israeli Navy operates.",
+      "he": "הצבת פלטפורמות כאלה בים התיכון או באוקיינוס האטלנטי משפיעה על סביבת הביטחון הימית הגלובלית שבה פועל חיל הים הישראלי."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla (X)",
+       "u": "https://x.com/KomissarWhipla/status/2130640023305257105"
+      }
+     ],
+     "geo": {
+      "lat": 64.58,
+      "lng": 39.83,
+      "label_en": "Severodvinsk, Russia",
+      "label_he": "סברודבינסק, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Admiral Nakhimov (Project 11442M)",
+       "name_he": "אדמירל נחימוב (פרויקט 11442M)",
+       "manufacturer": "Sevmash",
+       "country": "Russia",
+       "category_en": "Nuclear-Powered Missile Cruiser",
+       "category_he": "סיירת טילים גרעינית",
+       "specs_en": "Nuclear propulsion; heavy missile armament (Zircon, Kalibr, S-400F); extensive electronic warfare suite.",
+       "specs_he": "הנעה גרעינית; חימוש טילים כבד (צירקון, קליבר, S-400F); חליפת לוחמה אלקטרונית נרחבת."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZDB2BgX0AAYsJW.jpg?name=orig",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "KomissarWhipla (X)"
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 1 briefly noted.",
+     "Deduplication: Skipped Romania SAMOC, Hanwha/France, F-35 Supersonic, and Centum/Rafael as they were previously covered or matched archive entries.",
+     "Country focus: Turkey (B1, D1), Russia (C1, D2), USA (B2, B3, C2), Saudi Arabia (C2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 1 בקצרה.",
+     "מניעת כפילויות: הושמטו דיווחים על מרכזי SAMOC ברומניה, שיתוף הפעולה Hanwha/צרפת, ניסויי F-35 והמיזם המשותף Centum/Rafael מאחר שכבר כוסו.",
+     "מיקוד מדינות: טורקיה (B1, D1), רוסיה (C1, D2), ארה״ב (B2, B3, C2), סעודיה (C2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Russian military response to Japanese missile deployments in Hokkaido.",
+     "Implementation of IAEA safeguards in the U.S.-Saudi nuclear agreement.",
+     "Operational deployment of Aselsan KILIÇ AUV swarms in the Mediterranean.",
+     "Impact of the Qatar-Iran tanker incident on regional energy security."
+    ],
+    "he": [
+     "תגובה צבאית רוסית להצבת טילים יפניים בהוקאידו.",
+     "יישום מנגנוני הפיקוח של סבא״א בהסכם הגרעין בין ארה״ב לסעודיה.",
+     "פריסה מבצעית של נחילי AUV מדגם KILIÇ של Aselsan בים התיכון.",
+     "השפעת תקרית המכלית בין קטאר לאיראן על ביטחון האנרגיה האזורי."
+    ]
+   },
+   "edition_key": "2026-12-09-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZGVgMHWYAAhHIC.jpg",
+     "outlet": "BaykarTech",
+     "caption_en": "#K2 GÖZÜKARA ✈️🚀\n\n✅ Serial Production Variant Road Takeoff and Firing Test\n\n🎯 Bull’s Eye\n\n#NationalTechnologyInitiative 🌍🇹🇷",
+     "caption_he": "חברת Baykar ביצעה ניסוי ירי מוצלח בגרסת הייצור הסדרתי של הכטב״ם K2 GÖZÜKARA",
+     "credit_en": "Photo via BaykarTech",
+     "credit_he": "תמונה דרך BaykarTech",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "K2 GÖZÜKARA UAV in flight",
+     "context_reason": "The image shows the K2 GÖZÜKARA UAV in flight, which directly corresponds to the subject of the news article regarding its successful testing.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-09-1500/B1.jpg"
+    },
+    "B2": {
+     "url": "https://aviationweek.com/sites/default/files/2026-11/trident_comp_no_solar_17.jpg",
+     "outlet": "Aviation Week",
+     "caption_en": "Trident Airships plans to develop a smaller prototype of its planned hybrid cargo airship into an operational vehicle.",
+     "caption_he": "חברת Trident Airships מקדמת פיתוח ספינות אוויר היברידיות למטען עבור לוגיסטיקה צבאית",
+     "credit_en": "Photo via Aviation Week",
+     "credit_he": "תמונה דרך Aviation Week",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Trident Airships hybrid cargo airship concept rendering",
+     "context_reason": "The image depicts the specific hybrid cargo airship system being developed by Trident Airships, directly matching the article's subject matter.",
+     "dimensions": "800x450",
+     "local_src": "img/2026-12-09-1500/B2.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/09/Launch_test_of_the_Hyper_Velocity_Gliding_Projectile-1-1024x683.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "(Representative only.) Japan’s 25HGP, which the sea-launched hypersonic missile will be based on, being launched. Image: Wikimedia Commons",
+     "caption_he": "רוסיה מאיימת בצעדי נגד עקב כוונת יפן להציב טילים היפר-קוליים בהוקאידו",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Launch of a Hyper Velocity Gliding Projectile (HVGP)",
+     "context_reason": "The image depicts the specific Japanese hypersonic missile technology mentioned in the article, making it highly relevant to the story context.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-09-1500/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/senate-saudi-nuclear-deal-0.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "US Senate Rejects Bid to Block Civil Nuclear Cooperation Agreement with Saudi Arabia",
+     "caption_he": "הסנאט האמריקאי דחה ניסיון לחסום את הסכם שיתוף הפעולה הגרעיני האזרחי עם סעודיה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "United States Capitol building",
+     "context_reason": "The image shows the U.S. Capitol building, which is the appropriate visual context for a story regarding a U.S. Senate legislative decision.",
+     "dimensions": "1000x667",
+     "local_src": "img/2026-12-09-1500/C2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Aselsan-steps-up-production-of-KILIC-underwater-drones-that-can-hunt-submarines-in-swarms.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Turkish defence company Aselsan has begun turning out its KILIÇ autonomous underwater vehicles in greater numbers, with several now rolling off the production line. The vehicles are designed to find, track and destroy submarines, warships and port facilities, and Aselsan is also selling them abroad.",
+     "caption_he": "חברת Aselsan מגבירה את קצב הייצור של כלי שיט תת-מימיים אוטונומיים מדגם KILIÇ",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aselsan KILIÇ autonomous underwater vehicles on display at a defense exhibition",
+     "context_reason": "The image shows the actual KILIÇ AUV systems being showcased at an Aselsan exhibition booth, which directly corresponds to the subject of the article.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-09-1500/D1.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HZDB2BgX0AAYsJW.jpg?name=orig",
+     "outlet": "KomissarWhipla (X)",
+     "caption_en": "Project 11442M Kirov-class heavy nuclear-powered missile cruiser \"Admiral Nakhimov\".\n🗺️ Severodvinsk-> White sea.\n📸 S. Romanovskaya (Dec. 4, 2026).\nPlease be considerate—when you use photos, credit the photographer.",
+     "caption_he": "סיירת הטילים הגרעינית הרוסית ״אדמירל נחימוב״ החלה בניסויים בים הלבן",
+     "credit_en": "Photo via KomissarWhipla (X)",
+     "credit_he": "תמונה דרך KomissarWhipla (X)",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Admiral Nakhimov Kirov-class cruiser",
+     "context_reason": "The image depicts the Admiral Nakhimov cruiser, which is the exact subject of the news story.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-09-1500/D2.jpg"
+    }
+   }
+  },
   "2026-12-09-1400": {
    "date": "2026-12-09",
    "slot": "1400",
@@ -15754,6 +16336,10 @@
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/"
+      },
+      {
        "t": "Maritime Executive",
        "u": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz"
       },
@@ -15791,6 +16377,30 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Vessel: Umm Slal (266,000 m3 Q-Max LNG carrier, Nakilat / Qatar) • Location: ~9 nm NE of Khasab, Oman (Strait of Hormuz) • Attribution Conflict: Qatar accuses Iran of projectile strike; IRGC separately claims naval-mine blasts • Report Date: 2026-12-07 / 2026-12-08.",
        "specs_he": "‏אונייה: מכלית ה-LNG הקטארית Umm Slal (266,000 מ״ק) • מיקום: ~9 מייל ימי מח׳סב, עומאן • סתירה בייחוס: קטאר מאשימה את איראן בפגיעת קליע; איראן טוענת למוקשים • תאריך דיווח: ‪07–08.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-1500"
+     ],
+     "_all_countries": [
+      "ir",
+      "qa",
+      "qatar",
+      "strait of hormuz"
+     ],
+     "_merged_facts": [
+      "Qatari LNG carrier Umm Slal caught fire after an unknown projectile hit ~9 nm off Khasab, Oman late Dec 7; Qatar condemned Iran for targeting the ship on Dec 8 while Iran's IRGC issued unverified claims of tankers striking naval mines in the Strait.",
+      "Qatar has officially accused Iran of conducting a strike against one of its LNG tankers in the Gulf, calling it a grave escalation."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Qatar Blames Iran for Attack on LNG Tanker in Gulf",
+        "he": "בקצרה: קטאר מאשימה את איראן בתקיפת מכלית גז טבעי נוזלי (LNG) במפרץ"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-09-1500"
       }
      ]
     },
@@ -18439,6 +19049,10 @@
       {
        "t": "Naval Technology",
        "u": "https://www.naval-technology.com/news/saab-us-marine-corps-training-contract/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-signs-contract-for-continued-live-training-support-with-u-s-marine-corps"
       }
      ],
      "geo": {
@@ -18465,12 +19079,14 @@
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "The Defense Post",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-08-2300",
-      "2026-12-09-0000"
+      "2026-12-09-0000",
+      "2026-12-09-1500"
      ],
      "_all_countries": [
+      "se",
       "us"
      ],
      "_merged_facts": [
@@ -18486,6 +19102,14 @@
        },
        "t": "Naval Technology",
        "edition": "2026-12-09-0000"
+      },
+      {
+       "h": {
+        "en": "Saab Secures Long-Term Live Training Support Contract for U.S. Marine Corps",
+        "he": "חברת Saab זכתה בחוזה ארוך טווח לתמיכה באימונים חיים עבור חיל הנחתים האמריקאי"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-09-1500"
       }
      ]
     },
