@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0600",
+ "updated_at": "2026-12-09-0700",
  "dates": [
+  "2026-12-09-0700",
   "2026-12-09-0600",
   "2026-12-09-0500",
   "2026-12-09-0400",
@@ -4952,6 +4953,414 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-0700": {
+   "date": "2026-12-09",
+   "slot": "0700",
+   "wstart": "2026-12-09T04:03:00Z",
+   "wend": "2026-12-09T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukrainian Unmanned Systems Forces Commander Robert 'Madyar' Brovdi briefs NATO military leadership on operational drone recommendations derived from high-intensity combat experience.",
+      "Defense tech integration focus shifts heavily to Sovereign AI architectures to protect battle command networks and target-identification algorithms from external cloud vulnerability.",
+      "Allied space agencies advance unified space power architecture to secure multi-orbit satellite constellations against anti-satellite and hypersonic glide weapons."
+     ],
+     "he": [
+      "מפקד חיל המערכות הבלתי מאוישות של אוקראינה, רוברט ׳מדיאר׳ ברובדי, תדרך את פיקוד נא״טו בנוגע להמלצות מבצעיות הנגזרות מניסיון קרבי עתיר-עצימות בלוחמת כטב״מים.",
+      "המיקוד בשילוב טכנולוגיות ביטחוניות עובר לתשתיות בינה מלאכותית ריבונית, במטרה להגן על רשתות פיקוד ואלגוריתמי זיהוי מטרות מפני פגיעות של עננים חיצוניים.",
+      "סוכנויות חלל ביטחוניות של בעלות הברית מקדמות ארכיטקטורת עוצמה מאוחדת בחלל, להגנה על מערכי לוויינים רב-מסלוליים מפני נשק נגד לוויינים וטילים היפר-קוליים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Unmanned Systems Strategy",
+     "typeHe": "אסטרטגיית מערכות בלתי מאוישות",
+     "h": {
+      "en": "Ukrainian Unmanned Systems Forces Commander Presents NATO with Combat-Tested Drone Recommendations",
+      "he": "מפקד חיל המערכות הבלתי מאוישות של אוקראינה הציג לנא״טו המלצות מבוססות ניסיון קרבי"
+     },
+     "s": {
+      "en": "Commander Robert 'Madyar' Brovdi of Ukraine's Unmanned Systems Forces has presented NATO military leaders with critical recommendations derived from frontline drone warfare operations. The briefing outlines tactical adjustments, standardized electronic warfare integration, and rapid drone scaling strategies.",
+      "he": "מפקד חיל המערכות הבלתי מאוישות של אוקראינה, רוברט ׳מדיאר׳ ברובדי, הציג למפקדי נא״טו המלצות קריטיות שנלמדו מלוחמת כטב״מים בחזית. התדרוך מפרט התאמות טקטיות, שילוב לוחמה אלקטרונית סטנדרטי ואסטרטגיות להרחבה מהירה של מערכי כטב״מים."
+     },
+     "what": {
+      "en": "Robert 'Madyar' Brovdi, Commander of the Ukrainian Armed Forces' Unmanned Systems Forces, delivered a comprehensive set of operational recommendations to NATO defense officials. Drawing on extensive combat data from the ongoing conflict with Russian forces, Brovdi highlighted the urgent need for modular drone architectures, resilient frequency-hopping control links, and decentralized command-and-control protocols. The recommendations emphasize that traditional NATO air defense and ISR structures must rapidly adapt to counter swarms of low-cost loitering munitions and jet-powered interceptors.",
+      "he": "רוברט ׳מדיאר׳ ברובדי, מפקד חיל המערכות הבלתי מאוישות של צבא אוקראינה, הציג סדרה מקיפה של המלצות מבצעיות לגורמי ביטחון בנא״טו. על בסיס נתוני לחימה נרחבים מהעימות עם כוחות רוסיה, ברובדי הדגיש את הצורך הדחוף בארכיטקטורת כטב״מים מודולרית, ערוצי תקשורת עמידים לחסימות (Frequency Hopping) ופרוטוקולי פיקוד ושליטה מבוזרים. ההמלצות מדגישות כי מבני ההגנה האווירית והמודיעין המסורתיים של נא״טו חייבים להסתגל במהירות להתמודדות עם נחילי חימוש משוטט וטילים מונעי סילון."
+     },
+     "figs": {
+      "seller": "Ukraine Armed Forces",
+      "buyer": "NATO",
+      "item": "Unmanned Warfare Operational Recommendations",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: Ukraine Armed Forces · buyer: NATO · item: Unmanned Warfare Operational Recommendations · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "ספק: הכוחות המזוינים של אוקראינה · רוכש/מפעיל: נאט״ו · מערכת/פרויקט: המלצות מבצעיות ללוחמה בלתי מאוישת · תאריך עסקה: 2026-12-09 · תאריך דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Ukraine remains the world's primary operational testbed for high-intensity uncrewed aerial systems warfare. The insights provided to NATO could fundamentally alter Western force structure planning and defense procurement, accelerating the integration of low-cost autonomous systems across allied militaries.",
+      "he": "אוקראינה מהווה את שדה הניסוי המבצעי המרכזי בעולם ללוחמת מערכות אוויריות בלתי מאוישות בעצימות גבוהה. התובנות שנמסרו לנא״טו עשויות לשנות מהותית את תכנון בניין הכוח והרכש הביטחוני במערב, ולהאיץ את השילוב של מערכות אוטונומיות בעלות נמוכה בכלל צבאות הברית."
+     },
+     "israel": {
+      "en": "Israeli defense contractors operating in the tactical UAS and EW countermeasure sectors closely track Ukrainian drone operational lessons to refine systems such as Iron Fist, Drone Dome, and tactical SIGINT packages.",
+      "he": "חברות ביטחוניות בישראל הפועלות בתחומי הכטב״מים הטקטיים והגנה נגד כטב״מים (C-UAS) עוקבות מקרוב אחר הלקחים המבצעיים מאוקראינה כדי לשדרג מערכות כמו ׳דרקון׳ (Drone Dome), ׳אגרוף ברזל׳ ומארזי מודיעין אותות (SIGINT) טקטיים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193117-madyar-presents-nato-with-recommendations-to-strengthen-alliance-defence-capabilities.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "label_en": "NATO Headquarters, Brussels, Belgium",
+      "label_he": "מפקדת נא״טו, בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "Unmanned Systems Architecture",
+       "name_he": "ארכיטקטורת מערכות בלתי מאוישות",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Tactical UAS & C-UAS Ecosystem",
+       "category_he": "מערך כטב״מים טקטי ונגד כטב״מים",
+       "specs_en": "Decentralized FPV networks, AI-assisted target acquisition, agile RF switching.",
+       "specs_he": "רשתות FPV מבוזרות, רכישת מטרות בסיוע בינה מלאכותית, דילוג תדרים מהיר."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790590633-460.png",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקראינפורם",
+     "photo_caption_en": "Commander Robert 'Madyar' Brovdi of Ukraine's Unmanned Systems Forces.",
+     "photo_caption_he": "מפקד חיל המערכות הבלתי מאוישות של אוקראינה, רוברט ׳מדיאר׳ ברובדי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Sovereign AI & C2 Systems",
+     "typeHe": "בינה מלאכותית ריבונית ומערכות שו״ב",
+     "h": {
+      "en": "Defense Industry Accelerates Sovereign AI Frameworks to Secure Autonomous Battle Networks",
+      "he": "תעשיות הביטחון מאיצות פיתוח תשתיות בינה מלאכותית ריבונית לאבטחת רשתות קרב אוטונומיות"
+     },
+     "s": {
+      "en": "Defense sector tech leaders are deploying specialized Sovereign AI architectures to ensure defense departments maintain operational control and data privacy over critical military algorithms. The movement responds to risks associated with foreign supply chain dependencies and commercial cloud vulnerability.",
+      "he": "מובילי טכנולוגיה במגזר הביטחוני מציבים ארכיטקטורות בינה מלאכותית ריבונית כדי להבטיח שמשרדי ביטחון ישמרו על שליטה מבצעית ופרטיות מידע באלגוריתמים צבאיים קריטיים. צעד זה מגיע בתגובה לסיכוני תלות בשרשראות אספקה זרות ופגיעות בעננים מסחריים."
+     },
+     "what": {
+      "en": "A concerted push within defense technology integration focuses on Sovereign AI infrastructure, establishing baseline requirements for air defense, early warning, and autonomous C2 architectures. By embedding fully localized, on-premise, and air-gapped Large Language Models (LLMs) and neural networks into tactical command nodes, defense organizations aim to prevent adversarial data poisoning and backdoors while sustaining real-time processing capabilities.",
+      "he": "מאמץ משולב בשילוב טכנולוגיות ביטחון מתמקד בתשתיות בינה מלאכותית ריבונית, תוך קביעת דרישות יסוד להגנה אווירית, התרעה מוקדמת וארכיטקטורות פיקוד ושליטה אוטונומיות. באמצעות הטמעת מודלי שפה ורשתות נוירונים מקומיים, בסביבות מנותקות רשת (Air-gapped), ארגוני ביטחון שואפים למנוע הרעלת נתונים ודלתות אחוריות מצד יריבים, לצד שימור יכולות עיבוד בזמן אמת."
+     },
+     "figs": {
+      "seller": "Defense AI Infrastructure Coalition",
+      "buyer": "Global Allied Militaries",
+      "item": "Sovereign AI Tactical Compute Engines",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Defense AI Infrastructure Coalition · buyer: Global Allied Militaries · item: Sovereign AI Tactical Compute Engines · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "ספק: הקואליציה לתשתיות בינה מלאכותית ביטחונית · רוכש/מפעיל: צבאות בעלות ברית גלובליים · מערכת/פרויקט: מנועי חישוב טקטיים מבוססי בינה מלאכותית ריבונית · היקף: לא פורסם · תאריך עסקה: 2026-12-08 · תאריך דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "As autonomous systems and C-UAS grids increasingly rely on deep learning model inference for target identification, national sovereignty over model weights and training datasets has become a strategic defense imperative.",
+      "he": "ככל שמערכות אוטונומיות ורשתות הגנה נגד כטב״מים נשענות יותר ויותר על הסקת מודלים של למידה עמוקה לזיהוי מטרות, ריבונות לאומית על משקולות המודלים ומאגרי האימון הופכת לצורך אסטרטגי חיוני."
+     },
+     "israel": {
+      "en": "Israel's MoD Directorate of Defense R&D (MAFAT) heavily emphasizes indigenous sovereign AI algorithms to power multi-layered air defense networks like Iron Dome and David's Sling without external cloud reliance.",
+      "he": "מפא״ת במשרד הביטחון משקיע מאמצים כבירים בפיתוח אלגוריתמי בינה מלאכותית ריבונית להפעלת מערכות הגנה אווירית רב-שכבתית כמו ׳כיפת ברזל׳ ו׳קלע דוד׳ ללא תלות בעננים חיצוניים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/sovereign-ai-building-the-foundations-for-greater-defense-capability/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8719,
+      "lng": -77.0563,
+      "label_en": "The Pentagon, Arlington, VA, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג׳יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Sovereign Tactical AI Engine",
+       "name_he": "מנוע בינה מלאכותית טקטי ריבוני",
+       "manufacturer": "Defense Tech Contractors",
+       "country": "USA / International",
+       "category_en": "Secure On-Premises AI Infrastructure",
+       "category_he": "תשתית בינה מלאכותית מאובטחת ומקומית",
+       "specs_en": "Air-gapped deployment, zero external cloud dependencies, real-time threat detection inference.",
+       "specs_he": "פריסה בסביבה מנותקת רשת, אפס תלות בענן חיצוני, הסקת זיהוי איומים בזמן אמת."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/0ab80d790cfbb4e110e8673a9ed987df.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: ברייקינג דיפנס",
+     "photo_caption_en": "Sovereign AI framework deployment for tactical military networks.",
+     "photo_caption_he": "פריסת תשתית בינה מלאכותית ריבונית עבור רשתות צבאיות טקטיות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space Domain Awareness",
+     "typeHe": "מודעות למרחב הלווייני",
+     "h": {
+      "en": "Allied Defense Agencies Advance Joint Space Power Architecture and Tactical Satellite Integration",
+      "he": "סוכנויות ביטחון של בעלות הברית מקדמות ארכיטקטורת עוצמה בחלל ושילוב לווייני טקטי"
+     },
+     "s": {
+      "en": "Defense stakeholders are reinforcing coalition frameworks for joint space operations, targeting interconnected orbital sensing and resilient satellite architectures. The initiative focuses on unified space power to counter emerging co-orbital threats and hypersonic missile tracking.",
+      "he": "גורמים במערכת הביטחון מחדדים מסגרות קואליציוניות למבצעים משותפים בחלל, תוך מיקוד ברשתות חישה מסלוליות עמידות. היוזמה מתמקדת באיחוד עוצמה בחלל למענה נגד איומים במסלול ומעקב אחר טילים היפר-קוליים."
+     },
+     "what": {
+      "en": "Defense space agencies are coordinating to standardize multi-orbit satellite architecture, linking low-Earth orbit (LEO) reconnaissance constellations with geostationary missile warning platforms. By establishing shared data pipelines and interoperable ground segment infrastructure, partner nations aim to build a unified defensive space umbrella capable of detecting co-orbital anti-satellite weapons and high-altitude hypersonic glide vehicles.",
+      "he": "סוכנויות חלל ביטחוניות מתאמות את התקנון של ארכיטקטורת לוויינים רב-מסלולית, המקשרת בין מערכי איסוף במסלול נמוך (LEO) לבין פלטפורמות התרעת טילים במסלול גאו-סטציונרי. על ידי הקמת ערוצי נתונים משותפים ותשתית תחנות קרקע בעלת יכולת פעולה הדדית (Interoperability), מדינות שותפות שואפות לבנות מטריית הגנה חללית מאוחדת המסוגלת לזהות נשק נגד לוויינים וכלי טיס היפר-קוליים במרומים."
+     },
+     "figs": {
+      "seller": "Coalition Space Industry",
+      "buyer": "US Space Force & Allied Militaries",
+      "item": "Integrated Space Architecture Ground & Satellite Links",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Coalition Space Industry · buyer: US Space Force & Allied Militaries · item: Integrated Space Architecture Ground & Satellite Links · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "ספק: תעשיית החלל הקואליציונית · רוכש/מפעיל: חיל החלל האמריקאי וצבאות בעלות ברית · מערכת/פרויקט: ארכיטקטורת חלל משולבת – קישורי קרקע ולוויין · היקף: לא פורסם · תאריך עסקה: 2026-12-08 · תאריך דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "As outer space becomes increasingly contested and militarized by near-peer adversaries, cross-border interoperability in space-based sensor arrays is essential to maintain global missile defense coverage.",
+      "he": "ככל שהחלל החיצון הופך למרחב מאוים וממוסחר על ידי מעצמות יריבות, תאימות תפעולית רב-לאומית במערכי חיישנים מבוססי חלל הופכת לחיונית לשימור כיסוי גלובלי של הגנה מפני טילים."
+     },
+     "israel": {
+      "en": "Israel's Space Agency and defense firms (IAI, Elbit) maintain tight strategic alignment with US Space Force programs, offering advanced electro-optical sensors (Ofek series) and micro-satellite solutions.",
+      "he": "סוכנות החלל הישראלית והתעשיות הביטחוניות (תע״א, אלביט) מקיימות תיאום אסטרטגי הדוק עם פיקוד החלל האמריקני, תוך אספקת חיישנים אלקטרו-אופטיים מתקדמים (סדרת אופק) ופתרונות לוויינים זעירים."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/building-space-power-together/"
+      }
+     ],
+     "geo": {
+      "lat": 38.834,
+      "lng": -104.799,
+      "label_en": "Peterson Space Force Base, Colorado, USA",
+      "label_he": "בסיס פיטרסון של חיל החלל, קולורדו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Multi-Orbit Defense Satellite Constellation",
+       "name_he": "מערך לווייני הגנה רב-מסלולי",
+       "manufacturer": "Allied Space Coalition",
+       "country": "USA / International",
+       "category_en": "Space Domain Awareness & Missile Warning",
+       "category_he": "מודעות למרחב החלל והתרעת טילים",
+       "specs_en": "High-bandwidth optical inter-satellite links, persistent infrared tracking, modular payload architecture.",
+       "specs_he": "תקשורת אופטית בין-לוויינית ברוחב פס גבוה, מעקב אינפרא-אדום רציף, ארכיטקטורת מטעדים מודולרית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/static-fire-2-1024x576.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: ברייקינג דיפנס",
+     "photo_caption_en": "Static fire test supporting joint space propulsion and defense architecture development.",
+     "photo_caption_he": "ניסוי הרצה סטטי (Static Fire) התומך בפיתוח מערכות הנעה ואנרגיה עבור ארכיטקטורת הגנה בחלל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Nuclear Enterprise Expenditure",
+     "typeHe": "תקציב מנהלת הגרעין הביטחונית",
+     "h": {
+      "en": "UK Defense Nuclear Enterprise Expenditure Escalates Toward 20 Percent of Total MoD Budget",
+      "he": "הוצאות מנהלת הגרעין הביטחונית של בריטניה מטפסות לכדי 20 אחוזים מסך תקציב משרד הביטחון"
+     },
+     "s": {
+      "en": "Reports indicate the UK Defense Nuclear Enterprise (DNE) currently accounts for 18 to 20 percent of the Ministry of Defence's total budget, with spending projected to rise further. The fiscal surge reflects heavy investments in the Dreadnought-class SSBN submarine fleet and Astraea warhead modernization.",
+      "he": "דיווחים מצביעים על כך שמנהלת הגרעין הביטחונית (DNE) בבריטניה מהווה כיום כ-18 עד 20 אחוזים מסך תקציב משרד הביטחון הבריטי, כאשר ההוצאות צפויות להמשיך ולעלות. הזינוק התקציבי משקף השקעות עתק בצי צוללות הטילים הבליסטיים מסדרת Dreadnought ובמודרניזציה של ראשי הקרב מסוג Astraea."
+     },
+     "what": {
+      "en": "Financial assessments of the UK Ministry of Defence budget highlight significant fiscal pressure driven by the Defense Nuclear Enterprise (DNE). Representing between 18% and 20% of total MoD spending, DNE costs are rising rapidly to sustain the continuous at-sea deterrent (CASD), construct four Dreadnought-class ballistic missile submarines, and re-capitalize key infrastructure at Faslane and Aldermaston.",
+      "he": "ניתוחים פיננסיים של תקציב משרד הביטחון הבריטי מדגישים לחץ תקציבי משמעותי הנובע מפעילות מנהלת הגרעין הביטחונית (DNE). עלויות ה-DNE, המהוות בין 18% ל-20% מסך הוצאות הביטחון, עולות במהירות כדי לתחזק את ההרתעה הימית הרציפה (CASD), לבנות ארבע צוללות טילים בליסטיים מסדרת Dreadnought ולחדש תשתיות קריטיות בבסיסי פאסליין ואלדרמאסטון."
+     },
+     "figs": {
+      "seller": "UK Ministry of Defence",
+      "buyer": "Royal Navy Submarine Service",
+      "item": "Dreadnought SSBN & Nuclear Enterprise Sustainment",
+      "val": "20% MoD Annual Budget",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: UK Ministry of Defence · buyer: Royal Navy Submarine Service · item: Dreadnought SSBN & Nuclear Enterprise Sustainment · val: 20% MoD Annual Budget · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "ספק: משרד ההגנה הבריטי · רוכש/מפעיל: זרוע הצוללות של הצי המלכותי · מערכת/פרויקט: צוללות מסדרת דרדנוט ותחזוקת המערך הגרעיני · היקף: 20% מתקציב משרד ההגנה השנתי · תאריך עסקה: 2026-12-09 · תאריך דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The soaring cost of the UK's nuclear deterrent is crowding out conventional defense procurement, creating intense competition for resources across land, air, and surface naval modernization programs.",
+      "he": "העלות המאמירה של מנגנון ההרתעה הגרעיני הבריטי דוחקת את הרכש הביטחוני הקונבנציונלי ומייצרת תחרות עזה על משאבים מול תוכניות המודרניזציה של זרועות היבשה, האוויר והים."
+     },
+     "israel": {
+      "en": "Israel tracks European defense budgetary reallocations closely, as shifts toward strategic deterrence impact available UK export financing and joint industrial technology R&D partnerships.",
+      "he": "ישראל עוקבת מקרוב אחר השינויים בסדרי העדיפויות התקציביים באירופה, שכן הסטת משאבים להרתעה אסטרטגית משפיעה על מימון יצוא ביטחוני בריטי ועל שותפויות מו״פ תעשייתיות."
+     },
+     "src": [
+      {
+       "t": "Defense Analysis / X",
+       "u": "https://x.com/KomissarWhipla/status/2130514617289838659"
+      }
+     ],
+     "geo": {
+      "lat": 56.0664,
+      "lng": -4.8144,
+      "label_en": "HMNB Clyde (Faslane), Scotland, UK",
+      "label_he": "בסיס הצי המלכותי קלייד (פאסליין), סקוטלנד, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Dreadnought-class SSBN",
+       "name_he": "צוללת טילים בליסטיים מסדרת Dreadnought",
+       "manufacturer": "BAE Systems Maritime / Rolls-Royce",
+       "country": "United Kingdom",
+       "category_en": "Nuclear-Powered Ballistic Missile Submarine",
+       "category_he": "צוללת גרעינית לנושאת טילים בליסטיים",
+       "specs_en": "Displacement 17,200 tonnes; PWR3 nuclear reactor; equipped with Trident II D5 SLBMs.",
+       "specs_he": "הדחק 17,200 טונות; כור גרעיני PWR3; מצוידת בטילי Trident II D5 משוגרי צוללות."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F.",
+     "Strict deduplication verified: Defense News episode 12.8.26 omitted as identical to published archive item [2026-12-07-1800 / B1]."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F.",
+     "וידוא כפילויות קפדני: פרק דיפנס ניוז מ-12.8.26 הושמט עקב זהות מלאה לפריט בארכיון."
+    ]
+   },
+   "watch": {
+    "en": [
+     "NATO defense ministerial adoption of Ukrainian Unmanned Systems Forces tactical recommendations.",
+     "Implementation guidelines for Sovereign AI edge node security across NATO Command Structures.",
+     "Deployment schedules for coalition LEO satellite arrays dedicated to hypersonic threat detection.",
+     "UK MoD budget allocations for conventional force procurement vs. DNE nuclear sustainment."
+    ],
+    "he": [
+     "אימוץ המלצות טקטיות של חיל המערכות הבלתי מאוישות מאוקראינה בדרג שרי הביטחון של נא״טו.",
+     "הנחיות יישום לאבטחת רכיבי בינה מלאכותית ריבונית בקצה הרשת במבני הפיקוד של נא״טו.",
+     "לוחות זמנים לפריסת מערכי לווייני LEO של הקואליציה המיועדים לזיהוי איומים היפר-קוליים.",
+     "הקצאות תקציב משרד הביטחון הבריטי לרכש כוחות קונבנציונליים מול תחזוקת מערך הגרעין DNE."
+    ]
+   },
+   "edition_key": "2026-12-09-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790590633-460.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Commander Robert 'Madyar' Brovdi of Ukraine's Unmanned Systems Forces.",
+     "caption_he": "מפקד חיל המערכות הבלתי מאוישות של אוקראינה, רוברט ׳מדיאר׳ ברובדי.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Robert 'Madyar' Brovdi, Commander of Ukraine's Unmanned Systems Forces",
+     "context_reason": "The image depicts the specific military official mentioned in the headline, wearing his official uniform and insignia, which is directly relevant to the story context.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-0700/B1.jpg"
+    },
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/0ab80d790cfbb4e110e8673a9ed987df.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Sovereign AI framework deployment for tactical military networks.",
+     "caption_he": "פריסת תשתית בינה מלאכותית ריבונית עבור רשתות צבאיות טקטיות.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: ברייקינג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Communication towers and satellite dishes",
+     "context_reason": "The image depicts telecommunications infrastructure, which serves as a relevant visual metaphor for the data networks and connectivity required for autonomous battle networks and sovereign AI framewor",
+     "dimensions": "636x452",
+     "local_src": "img/2026-12-09-0700/A1.jpg"
+    },
+    "B2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/static-fire-2-1024x576.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Static fire test supporting joint space propulsion and defense architecture development.",
+     "caption_he": "ניסוי הרצה סטטי (Static Fire) התומך בפיתוח מערכות הנעה ואנרגיה עבור ארכיטקטורת הגנה בחלל.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: ברייקינג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Static fire test of a rocket propulsion system",
+     "context_reason": "The image depicts a propulsion system test, which is directly relevant to the development of satellite architectures and space power systems mentioned in the story.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-09-0700/B2.jpg"
+    }
+   }
+  },
   "2026-12-09-0600": {
    "date": "2026-12-09",
    "slot": "0600",
