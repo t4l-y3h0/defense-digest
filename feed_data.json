@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-09-0300",
+ "updated_at": "2026-12-09-0400",
  "dates": [
+  "2026-12-09-0400",
   "2026-12-09-0300",
   "2026-12-09-0200",
   "2026-12-09-0100",
@@ -4949,6 +4950,551 @@
   }
  ],
  "digests": {
+  "2026-12-09-0400": {
+   "date": "2026-12-09",
+   "slot": "0400",
+   "wstart": "2026-12-09T01:03:00Z",
+   "wend": "2026-12-09T02:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "UPDATE: Technical Details Disclose Merops AS4 AI Interceptor Drone Behind Historic Head-On Geran-5 Kill",
+      "70mm Radio Frequency-Guided Anti-Air Interceptor Overcomes Laser Line-of-Sight Bottlenecks for Multi-Domain C-UAS",
+      "U.S. Air Force Details Dual-Mode Air-to-Air APKWS with Long-Wave Infrared Seeker and Proximity Fusing",
+      "Atlantic Council Proposes 'Lighthouse Projects' to Rescue Strained U.S. Naval Shipbuilding Capacity"
+     ],
+     "he": [
+      "עדכון: נחשפו פרטים טכניים על רחפן היירוט Merops AS4 שהפיל כטב״ם גראן-5 סילוני במפגש חזיתי",
+      "מיירט נ״מ 70 מ״מ מונחה תדר רדיו מסיר את תלות ציוני הלייזר בהגנה נגד כטב״מים רב-זירתית",
+      "חיל האוויר האמריקני חושף פרטים על רקטת APKWS אוויר-אוויר בעלת ראש ביות תת-אדום ומרעום קרבה",
+      "המועצה האטלנטית מציגה 'פרויקטי מגדלור' לשיקום תעשיית בניית הספינות של הצי האמריקני"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS",
+     "typeHe": "הגנה מפני כטב״מים",
+     "h": {
+      "en": "UPDATE: Technical Details Disclose Merops AS4 AI Interceptor Drone Behind Historic Head-On Geran-5 Kill",
+      "he": "עדכון: נחשפו פרטים טכניים על רחפן היירוט Merops AS4 שהפיל כטב״ם גראן-5 סילוני במפגש חזיתי"
+     },
+     "s": {
+      "en": "Newly released operational disclosures identify the autonomous interceptor that destroyed a Russian jet-powered Geran-5 strike drone as the Merops AS4, developed jointly by Perennial Autonomy and Ukrainian engineering teams. The platform relies on edge computing AI algorithms that predict intercept points and execute high-g head-on collisions rather than chasing high-speed targets from behind.",
+      "he": "פרטים מבצעיים חדשים מזהים את רחפן היירוט האוטונומי שהפיל כטב״ם תקיפה סילוני רוסי מדגם גראן-5 כמערכת Merops AS4, שפותחה בשיתוף חברת Perennial Autonomy וצוותים אוקראיניים. המערכת מבוססת על אלגוריתם בינה מלאכותית מקומי המחשב נקודת מפגש ומבצע פגיעה קינטית חזיתית במהירות גבוהה במקום מרדף זנב ממושך."
+     },
+     "what": {
+      "en": "Technical updates from Ukrainian defense innovation circles reveal that the interceptor employed in the first recorded kinetic shootdown of a Russian jet-propelled Geran-5 is the Merops AS4 drone. Operating with an advanced edge AI suite, the Merops AS4 identifies incoming hostile aerial tracks, calculates the optimal collision vector, and makes rapid autonomous flight trajectory corrections. By executing a frontal intercept profile instead of pursuing the target from the rear, the system overcomes the significant velocity disparity between propeller-driven interceptor multicopters and jet-powered one-way attack drones.",
+      "he": "חשיפות טכניות מצד גורמי חדשנות ביטחונית באוקראינה מאשרות כי רחפן היירוט שביצע את הפלת הבכורה הקינטית של כטב״ם סילוני רוסי מדגם גראן-5 הוא דגם ה-Merops AS4. הרחפן מצויד במעבד בינה מלאכותית מוטס המזהה מטרות אוויריות, מחשב וקטור התנגשות מיטבי ומבצע תיקוני מסלול עצמאיים במהירות גבוהה. שיטת הפעולה במפגש חזיתי (Head-on) פותרת את פערי המהירות המובנים מול כטב״מי תקיפה סילוניים ומייתרת מרדף מאחור."
+     },
+     "figs": {
+      "seller": "Perennial Autonomy",
+      "buyer": "Armed Forces of Ukraine",
+      "item": "Merops AS4 Autonomous C-UAS Interceptor",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Perennial Autonomy · buyer: Armed Forces of Ukraine · item: Merops AS4 Autonomous C-UAS Interceptor · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "מוכר: Perennial Autonomy · קונה: כוחות הביטחון של אוקראינה · פריט: מיירט C-UAS אוטונומי מדגם Merops AS4 · מחיר: לא פורסם · תאריך עסקה: 8 בדצמבר 2026 · תאריך דיווח: 9 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Jet-powered loitering munitions such as the Geran-5 present severe challenges to traditional counter-drone systems, as their speeds exceed 400 to 500 km/h, making tail-chase intercepts by low-cost drones impossible. The demonstrated success of the Merops AS4 validates a revolutionary concept of operations in automated tactical air defense, utilizing predictive AI algorithms to achieve head-on kinetic defeats at a fraction of the cost of surface-to-air missiles.",
+      "he": "חימושים משוטטים בעלי הנעה סילונית דוגמת גראן-5 מציבים אתגר חמור למערכות הגנה נגד כטב״מים קונבנציונליות עקב מהירויות טיסה העולות על 400 עד 500 קמ״ש, השוללות אפשרות למרדף זנב מצד רחפנים. הצלחת ה-Merops AS4 מוכיחה היתכנות מבצעית לשיטת יירוט מבוססת אלגוריתמיקה מתקדמת המנטרלת איומים מהירים בעלות נמוכה בהרבה מטילי נ״מ."
+     },
+     "israel": {
+      "en": "Israeli defense manufacturers, including Rafael and Elbit Systems, are closely evaluating autonomous intercept concepts to counter high-speed cruise missiles and jet-powered loitering munitions operated by regional adversaries.",
+      "he": "התעשיות הביטחוניות הישראליות, ובראשן רפאל ואלביט מערכות, עוקבות מקרוב אחר טקטיקות יירוט חזיתי אוטונומי נגד טילי שיוט וחימושים משוטטים סילוניים בזירה האזורית."
+     },
+     "src": [
+      {
+       "t": "presamiga via X",
+       "u": "https://x.com/presamiga/status/2130477045557989876"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Merops AS4",
+       "name_he": "מרופס AS4",
+       "manufacturer": "Perennial Autonomy",
+       "country": "USA / Ukraine",
+       "category_en": "AI-Guided Autonomous Kinetic C-UAS Interceptor",
+       "category_he": "רחפן יירוט קינטי אוטונומי מונחה בינה מלאכותית",
+       "specs_en": "Head-on collision trajectory optimization; onboard neural edge processing; designed to defeat high-speed jet OWA-UAVs.",
+       "specs_he": "ייעול מסלול התנגשות חזיתי; עיבוד קצה עצבי מוטס; מותאם להפלת כטב״מי תקיפה סילוניים מהירים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZD5kKTXwAAHEg8.jpg",
+     "photo_outlet": "presamiga via X",
+     "photo_credit_en": "Photo: presamiga via X",
+     "photo_credit_he": "תמונה: presamiga דרך רשת X",
+     "photo_caption_en": "Merops AS4 autonomous interceptor drone shown tracking and executing a head-on kinetic intercept against a Russian Geran-5 jet drone.",
+     "photo_caption_he": "רחפן היירוט האוטונומי Merops AS4 בעת יירוט חזיתי קינטי של כטב״ם סילוני רוסי מסוג גראן-5.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-08-1700",
+      "id": "A1",
+      "uid": "2026-12-08-1700__A1",
+      "date": "2026-12-08",
+      "h": {
+       "en": "Perennial Autonomy AI-Guided Interceptor Drone Scores First Head-On Kill Against Russian Geran-5 Jet UAV",
+       "he": "כטב״ם מיירט מונחה בינה מלאכותית של Perennial Autonomy רושם יירוט חזיתי ראשון של כטב״ם סילוני מסוג גראן-5"
+      },
+      "prev_summary": {
+       "en": "A Perennial Autonomy AI-guided interceptor drone successfully performed the first head-on kinetic kill of a Russian Geran-5 UAV in Ukraine.",
+       "he": "רחפן יירוט מונחה בינה מלאכותית מתוצרת חברת Perennial Autonomy ביצע יירוט קינטי חזיתי ראשון של כטב״ם תקיפה רוסי מסוג Geran-5 באוקראינה."
+      },
+      "new_info": {
+       "en": "The interceptor is identified as the Merops AS4, a joint development between Perennial Autonomy and Ukrainian engineers utilizing edge computing for high-g maneuvers.",
+       "he": "נחשף כי רחפן היירוט הוא ה-Merops AS4, פיתוח משותף של Perennial Autonomy ומהנדסים אוקראינים המשתמש במחשוב קצה לביצוע תמרוני יירוט בעומס ג׳י גבוה."
+      }
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Guided Munitions",
+     "typeHe": "חימוש מונחה",
+     "h": {
+      "en": "U.S. Air Force Details Dual-Mode Air-to-Air APKWS with Long-Wave Infrared Seeker and Proximity Fusing",
+      "he": "חיל האוויר האמריקני חושף פרטים על רקטת APKWS אוויר-אוויר בעלת ראש ביות תת-אדום ומרעום קרבה"
+     },
+     "s": {
+      "en": "New program disclosures confirm that the dual-mode APKWS entering U.S. Air Force service is delivered as a complete air-to-air weapon system rather than a bolt-on guidance kit. The upgraded rocket integrates an enhanced long-wave infrared (LWIR) seeker, an optimized fragmentation warhead, and a specialized target proximity fuse designed to intercept aerial targets.",
+      "he": "פרסומים חדשים מאשרים כי רקטות ה-APKWS הדו-מצביות שייקלטו בחיל האוויר האמריקני יסופקו כמערכת נשק אוויר-אוויר שלמה ולא רק כערכת שדרוג רקטות. הרקטה המשודרגת משלבת ראש ביות תת-אדום בגלים ארוכים (LWIR), ראש קרב מותאם ומרעום קרבה ייעודי ליירוט מטרות אוויריות."
+     },
+     "what": {
+      "en": "Contract and technical disclosures reveal significant engineering evolution in the U.S. Air Force procurement of BAE Systems' Dual-Mode APKWS. While standard APKWS packages function as semi-active laser guidance sections threaded between standard Hydra 70 rocket motors and warheads, this specialized air-to-air variant delivers an integrated system featuring an advanced long-wave infrared (LWIR) seeker, a specialized proximity fuse, and an optimized high-lethality warhead capable of destroying maneuvering aerial targets autonomously.",
+      "he": "גילויים טכניים וחוזיים חושפים שדרוג הנדסי מהותי ברכש רקטות ה-APKWS הדו-מצביות של BAE Systems עבור חיל האוויר האמריקני. בעוד ערכות APKWS סטנדרטיות מתפקדות כקטע הנחיית לייזר המוברג בין מנוע רקטי Hydra 70 לראש קרב, גרסת האוויר-אוויר הייעודית הזו כוללת מערכת משולבת עם ראש ביות תת-אדום גל ארוך (LWIR), מרעום קרבה ייעודי וראש קרב בעל קטלניות גבוהה המותאם להשמדת מטרות אוויריות מתמרנות באופן אוטונומי."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "U.S. Air Force",
+      "item": "Dual-Mode Air-to-Air APKWS Guided Rockets",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: BAE Systems · buyer: U.S. Air Force · item: Dual-Mode Air-to-Air APKWS Guided Rockets · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: חיל האוויר האמריקני · מערכת/פרויקט: רקטות מונחות APKWS דו-מצביות אוויר-אוויר · היקף: לא נחשף · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Integrating dual-mode semi-active laser and uncooled LWIR seekers directly onto 70mm airframes converts low-cost guided rockets into high-volume anti-drone and cruise missile interceptors for combat aircraft, drastically lowering engagement costs compared to AIM-9X or AIM-120 missiles.",
+      "he": "שילוב ראש ביות דואלי הכולל לייזר חצי-אקטיבי וראש ביות LWIR מקורר ישירות על גבי רקטות 70 מ״מ, הופך רקטות מונחות זולות למיירטי כטב״מים וטילי שיוט בנפח גבוה עבור מטוסי קרב, ובכך מפחית דרמטית את עלויות היירוט בהשוואה לטילי AIM-9X או AIM-120."
+     },
+     "israel": {
+      "en": "The Israeli Air Force frequently utilizes combat aircraft to intercept hostile drones entering Israeli airspace, and low-cost guided air-to-air rockets represent a crucial capability to conserve advanced air-to-air missile stockpiles.",
+      "he": "חיל האוויר הישראלי מפעיל תדיר מטוסי קרב ליירוט כטב״מים עוינים החודרים למרחב האווירי של ישראל, ורקטות אוויר-אוויר מונחות וזולות מהוות יכולת קריטית לשימור מלאי טילי האוויר-אוויר המתקדמים."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger via X",
+       "u": "https://x.com/NatSecLedger/status/2130482928727490953"
+      }
+     ],
+     "geo": {
+      "lat": 42.99,
+      "lng": -71.45,
+      "label_en": "BAE Systems, Nashua, New Hampshire, USA",
+      "label_he": "BAE Systems, נאשואה, ניו המפשייר, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Dual-Mode APKWS Air-to-Air",
+       "name_he": "APKWS אוויר-אוויר דו-מצבית",
+       "manufacturer": "BAE Systems",
+       "country": "USA",
+       "category_en": "Air-to-Air Guided Rocket System",
+       "category_he": "מערכת רקטות אוויר-אוויר מונחות",
+       "specs_en": "Dual SAL/LWIR seeker; proximity fusing; 70mm caliber; optimized air-to-air fragmentation warhead.",
+       "specs_he": "ראש ביות משולב לייזר/LWIR; מרעום קרבה; קוטר 70 מ״מ; ראש קרב רסס מותאם למטרות אוויר."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZD-6rnWYAAM3RU.jpg",
+     "photo_outlet": "NatSecLedger via X",
+     "photo_credit_en": "Photo: NatSecLedger via X",
+     "photo_credit_he": "תמונה: NatSecLedger דרך רשת X",
+     "photo_caption_en": "Dual-Mode APKWS guidance section and rocket motor layout configured for air-to-air drone interception missions.",
+     "photo_caption_he": "תצורת קטע הנחיה ומנוע רקטי של ה-APKWS הדו-מצבי, המותאמת למשימות יירוט כטב״מים אוויר-אוויר.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-08-2000",
+      "id": "A3",
+      "uid": "2026-12-08-2000__A3",
+      "date": "2026-12-08",
+      "h": {
+       "en": "BAE Systems Secures Second U.S. Air Force Order for Dual-Mode APKWS Guided Rocket",
+       "he": "BAE Systems זוכה בהזמנה שנייה מחיל האוויר האמריקאי עבור רקטת APKWS מונחית בעלת מצב כפול"
+      },
+      "prev_summary": {
+       "en": "BAE Systems received a second U.S. Air Force production order for an upgraded APKWS guided rocket featuring dual-mode laser and infrared guidance.",
+       "he": "חברת BAE Systems קיבלה הזמנת ייצור שנייה מחיל האוויר האמריקאי עבור רקטת APKWS משודרגת בעלת הנחיית לייזר ואינפרא-אדום כפולה."
+      },
+      "new_info": {
+       "en": "The system is confirmed as a complete air-to-air weapon featuring a long-wave infrared seeker, optimized fragmentation warhead, and proximity fusing.",
+       "he": "אושר כי המערכת היא טיל אוויר-אוויר מלא הכולל ביות אינפרא-אדום ארוך-טווח, רש״ק רסס מותאם ומרעום קרבה ליירוט מטרות אוויריות."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Shipbuilding Policy",
+     "typeHe": "מדיניות בניין כוח ימי",
+     "h": {
+      "en": "Atlantic Council Proposes 'Lighthouse Projects' to Rescue Strained U.S. Naval Shipbuilding Capacity",
+      "he": "המועצה האטלנטית מציעה 'פרויקטי מגדלור' לשיקום כושר בניית הספינות של הצי האמריקני."
+     },
+     "s": {
+      "en": "The Atlantic Council's Revitalizing US Shipbuilding Task Force has issued a landmark proposal urging the Pentagon to launch targeted 'lighthouse projects' to revitalize the American maritime industrial base. The blueprint calls for leveraging commercial-military modular hull designs, modernizing workforce pipelines, and partnering with allied shipbuilders in Asia and Europe.",
+      "he": "כוח המשימה לשיקום בניית הספינות של המועצה האטלנטית פרסם הצעה מכוננת הקוראת לפנטגון להשיק 'פרויקטי מגדלור' ממוקדים להבראת בסיס התעשייה הימית האמריקנית. התוכנית קוראת למינוף תכנוני גוף מודולריים המשלבים צרכים מסחריים וצבאיים, מודרניזציה של הכשרת כוח אדם ושיתוף פעולה עם מספנות של בעלות ברית באסיה ובאירופה."
+     },
+     "what": {
+      "en": "A task force established by the Atlantic Council has published a comprehensive study detailing three core strategies to pull the U.S. shipbuilding industrial base out of systemic delays and cost overruns. The report recommends funding immediate 'lighthouse projects' that introduce modular, commercial-specification auxiliary and combatant hull forms, deploying advanced automated manufacturing and robotics into domestic shipyards, and integrating production capacity with allied nations such as South Korea, Japan, and European partners.",
+      "he": "כוח משימה שהוקם על ידי המועצה האטלנטית פרסם מחקר מקיף המפרט שלוש אסטרטגיות ליבה לחילוץ בסיס התעשייה הימית האמריקנית מעיכובים מערכתיים וחריגות תקציב. הדו״ח ממליץ על מימון מיידי של 'פרויקטי מגדלור' שיטמיעו גופי ספינות מודולריים בתקן מסחרי, יכניסו אוטומציה ורובוטיקה מתקדמת למספנות מקומיות, וישלבו כושר ייצור עם בעלות ברית כגון דרום קוריאה, יפן ושותפות אירופיות."
+     },
+     "figs": {
+      "seller": "Atlantic Council Task Force",
+      "buyer": "U.S. Navy / DoD",
+      "item": "U.S. Shipbuilding Revitalization Strategy",
+      "val": "Policy Proposal",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: Atlantic Council Task Force · buyer: U.S. Navy / DoD · item: U.S. Shipbuilding Revitalization Strategy · val: Policy Proposal · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: צוות משימה של האצטלנטיק קאונסิล · רוכש/מפעיל: הצי האמריקני / מחלקת ההגנה של ארה״ב · מערכת/פרויקט: אסטרטגיית חידוש בניית האניות של ארה״ב · היקף: הצעה מדינית · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "With China commanding more than 50% of the world's commercial shipbuilding capacity and expanding its naval fleet at unprecedented rates, the U.S. Navy faces severe structural backlogs in building and maintaining submarines, destroyers, and logistics ships. Demonstrating rapid prototyping via lighthouse projects is considered essential to prevent widening maritime power imbalances in the Indo-Pacific.",
+      "he": "כאשר סין מחזיקה בלמעלה מ-50% מכושר בניית הספינות המסחרי העולמי ומרחיבה את הצי שלה בקצב חסר תקדים, הצי האמריקני מתמודד עם פיגורים מבניים קשים בבנייה ובתחזוקה של צוללות, משחתות וספינות לוגיסטיות. הפגנת יכולת פיתוח מואץ באמצעות פרויקטי מגדלור נתפסת כחיונית למניעת התרחבות חוסר האיזון בכוח הימי במרחב ההודו-פסיפי."
+     },
+     "israel": {
+      "en": "Israel Shipyards and the Israeli Navy, which rely on modular design philosophies and efficient production models for missile corvettes and patrol vessels, demonstrate parallel operational lessons in agile naval procurement.",
+      "he": "מספנות ישראל וחיל הים הישראלי, הנשענים על תפיסות תכנון מודולריות ומודלי ייצור יעילים עבור קורבטות טילים וכלי ביטחון שוטף, מדגימים לקחים מבצעיים מקבילים ברכש ימי גמיש."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding/"
+      }
+     ],
+     "geo": {
+      "lat": 38.9,
+      "lng": -77.04,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Modular Naval Auxiliary and Combatant Hulls",
+       "name_he": "גופי ספינות קרב ואספקה מודולריים",
+       "manufacturer": "U.S. Shipbuilding Base",
+       "country": "USA",
+       "category_en": "Naval Surface Vessel Design",
+       "category_he": "תכנון כלי שיט קרביים ימיים",
+       "specs_en": "Commercial-spec construction standards; rapid modular payload integration; automated shipyard welding and fabrication.",
+       "specs_he": "תקני בנייה מסחריים מותאמים; שילוב מודולרי של מטע״דים צבאיים; שיטות ריתוך וייצור רובוטיות."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/5596973.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Sightline Media Group via Defense News",
+     "photo_credit_he": "תמונה: Sightline Media Group דרך Defense News",
+     "photo_caption_en": "Dry docks and industrial shipbuilding infrastructure highlighted by the Atlantic Council task force report.",
+     "photo_caption_he": "מבדוק יבש ותשתיות מספנות תעשייתיות כפי שהודגשו בדו״ח כוח המשימה של המועצה האטלנטית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Aerospace Industrial Dynamics",
+     "typeHe": "תעשייה אווירית וחלל",
+     "h": {
+      "en": "Three Decades of Airshow China Highlights Beijing's Rapid Aerospace Transition from Licensed Copies to Export Powerhouse",
+      "he": "שלושה עשורים לסלון התעופה בסין: המעבר המהיר של בייג׳ינג מהעתקות מורשות למעצמת ייצוא תעופתית."
+     },
+     "s": {
+      "en": "An industry retrospective marking 30 years since the inception of Airshow China details Beijing's rapid rise in aerospace engineering, moving from foreign-dependent manufacturing to indigenous stealth fighters, CCAs, and advanced sensors. Despite intensifying geopolitical competition, global aerospace supply chain interactions continue to shape the exhibition.",
+      "he": "סקירה תעשייתית לציון 30 שנה להקמת סלון התעופה בסין (Airshow China) מפרטת את הזינוק המהיר של בייג׳ינג בהנדסת תעופה, שעברה מייצור התלוי בגורמים זרים לייצור עצמאי של מטוסי קרב חמקניים, כלי טיס קרביים שיתופיים (CCA) וחיישנים מתקדמים. למרות התחרות הגיאופוליטית הגוברת, שרשראות האספקה הגלובליות בתחום התעופה ממשיכות לעצב את התערוכה."
+     },
+     "what": {
+      "en": "A comprehensive retrospective review by Asian Military Review examines the strategic evolution of Airshow China since its launch in 1996. Over thirty years, the exhibition has shifted from displaying imported Russian designs to serving as the premier showcase for cutting-edge Chinese defense hardware, including the J-20 and J-35 stealth fighters, carrier-borne early warning aircraft, unmanned collaborative combat aircraft (CCA), and integrated air defense complexes, while maintaining commercial aerospace ties with international industry.",
+      "he": "סקירה מקיפה של Asian Military Review בוחנת את ההתפתחות האסטרטגית של סלון התעופה בסין מאז השקתו ב-1996. במהלך שלושה עשורים, התערוכה עברה מהצגת דגמים רוסיים מיובאים לשמש כבמה המרכזית להצגת חומרה ביטחונית סינית מתקדמת, כולל מטוסי חמקן J-20 ו-J-35, מטוסי התרעה מוקדמת מוטסים, כלי טיס קרביים שיתופיים (CCA) ומערכי הגנה אווירית משולבים, תוך שמירה על קשרים מסחריים עם התעשייה הבינלאומית."
+     },
+     "figs": {
+      "seller": "AVIC / CASIC / Chinese Defense Industry",
+      "buyer": "Global / Regional Air Forces",
+      "item": "Aerospace Defense Exhibition Portfolio",
+      "val": "Multibillion Trade Pipeline",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: AVIC / CASIC / Chinese Defense Industry · buyer: Global / Regional Air Forces · item: Aerospace Defense Exhibition Portfolio · val: Multibillion Trade Pipeline · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: AVIC / CASIC / התעשייה הביטחונית הסינית · רוכש/מפעיל: חילות אוויר גלובליים / אזוריים · מערכת/פרויקט: תיק עבודות לתערוכות הגנה אווירית וחלל · היקף: צנרת מסחר בהיקף של מיליארדי דולרים · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Airshow China serves not only as a defense export venue but as a primary barometer of the People's Liberation Army's technological parity with Western defense systems. The maturation of China's domestic engines, stealth coatings, and autonomous unmanned wingmen directly influences the operational calculations of Indo-Pacific air forces.",
+      "he": "סלון התעופה בסין משמש לא רק כפלטפורמת ייצוא ביטחוני, אלא כברומטר מרכזי לשוויון הטכנולוגי של צבא השחרור העממי מול מערכות מערביות. הבשלת המנועים מתוצרת סין, הציפויים החמקניים וכלי הטיס הבלתי מאוישים (כטב״מי ליווי קרביים) משפיעה ישירות על החישובים המבצעיים של חילות אוויר במרחב ההודו-פסיפי."
+     },
+     "israel": {
+      "en": "Israeli aerospace planners closely monitor Chinese export developments, particularly as advanced Chinese radar, electronic warfare systems, and armed UAVs are actively procured by nations across the Middle East and Central Asia.",
+      "he": "גורמי תכנון ביטחוני בישראל עוקבים מקרוב אחר התפתחויות הייצוא הסיני, בפרט נוכח העובדה שמערכות מכ״ם, לוחמה אלקטרונית וכטב״מים חמושים מתוצרת סין נרכשים באופן פעיל על ידי מדינות ברחבי המזרח התיכון ומרכז אסיה."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/celebrating-30-years-u-s-industry-continues-to-advance-partnership-and-trade-at-airshow-china/"
+      }
+     ],
+     "geo": {
+      "lat": 22.01,
+      "lng": 113.38,
+      "label_en": "Zhuhai, Guangdong, China",
+      "label_he": "ג׳והאי, גואנגדונג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Chinese 5th Gen Fighters & CCAs (J-35 / J-20 / FH-97A)",
+       "name_he": "מטוסי קרב חמקניים דור 5 וכטב״מי ליווי קרביים סיניים",
+       "manufacturer": "AVIC / Shenyang / Chengdu",
+       "country": "China",
+       "category_en": "Manned/Unmanned Aerial Combat Ecosystem",
+       "category_he": "מערך קרב אווירי מאויש ובלתי מאויש",
+       "specs_en": "AESA radar suites; internal weapons bays; Collaborative Combat Aircraft teaming; advanced composite airframes.",
+       "specs_he": "מכ״מי AESA; תאי חימוש פנימיים; צוותיות מאוישת-בלתי-מאוישת; גופי מטוס מחומרים מרוכבים."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/airshow-china-2026.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: Asian Military Review",
+     "photo_caption_en": "Flight demonstrations and static displays marking thirty years of aerospace developments at Airshow China.",
+     "photo_caption_he": "מפגני טיסה ותצוגות נייחות לציון שלושים שנה להתפתחות התעופה בסלון האווירי בסין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Small Arms Control",
+     "typeHe": "בקרת נשק קל",
+     "h": {
+      "en": "Briefly noted: Ukraine Registers Over 26,400 Civilian Firearms and 17 Million Rounds Under Wartime Control System",
+      "he": "בקצרה: אוקראינה רשמה מעל 26,400 כלי נשק אזרחיים ו-17 מיליון כדורי תחמושת תחת מערכת פיקוח מלחמתית."
+     },
+     "s": {
+      "en": "Ukraine's Ministry of Internal Affairs reported that Ukrainian citizens have formally declared and registered 26,449 firearms and nearly 17 million rounds of ammunition under the nationwide digital Unified Weapons Register established to manage arms distributed for territorial defense during the conflict.",
+      "he": "משרד הפנים של אוקראינה דיווח כי אזרחים הצהירו ורשמו באופן רשמי 26,449 כלי נשק וכמעט 17 מיליון כדורי תחמושת במסגרת מרשם הנשק הדיגיטלי המאוחד, שהוקם לניהול כלי הנשק שחולקו להגנה מרחבית במהלך הלחימה."
+     },
+     "what": {
+      "en": "Ukrainian law enforcement authorities announced that under the new statutory framework governing civilian firearms declaration during wartime, citizens have officially accounted for 26,449 individual firearms and approximately 17 million rounds of small arms ammunition in the state's unified electronic firearms database.",
+      "he": "רשויות אכיפת החוק באוקראינה הודיעו כי במסגרת החקיקה החדשה המסדירה הצהרת כלי נשק אזרחיים בעת מלחמה, רשמו אזרחים באופן רשמי 26,449 כלי ירייה אישיים וכ-17 מיליון כדורי תחמושת קלה במאגר הנשק האלקטרוני המאוחד של המדינה."
+     },
+     "figs": {
+      "seller": "N/A (State Regulatory Registry)",
+      "buyer": "Ukrainian Ministry of Internal Affairs",
+      "item": "Civilian Firearms & Munitions Registration",
+      "val": "26,449 Weapons / 17M Rounds",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-09",
+      "en": "seller: N/A (State Regulatory Registry) · buyer: Ukrainian Ministry of Internal Affairs · item: Civilian Firearms & Munitions Registration · val: 26,449 Weapons / 17M Rounds · deal_date: 2026-12-08 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: לא רלוונטי (מרשם רגולטורי ממלכתי) · רוכש/מפעיל: משרד הפנים של אוקראינה · מערכת/פרויקט: רישום נשק אזרחי ותחמושת · היקף: 26,449 כלי נשק / 17 מיליון כדורים · תאריך: 2026-12-08 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "Establishing rigid electronic tracking of small arms distributed in the early days of the Russian invasion is essential for post-conflict security, counter-smuggling efforts, and integrating territorial militia weapons inventories with national defense command structures.",
+      "he": "הקמת מערך מעקב דיגיטלי הדוק אחר נשק קל שחולק בראשית הפלישה הרוסית חיונית לביטחון שלאחר הסכסוך, למאמצי סיכול הברחות, ולשילוב מלאי הנשק של המיליציות הטריטוריאליות במבני הפיקוד של מערכת הביטחון הלאומית."
+     },
+     "israel": {
+      "en": "Israel has conducted parallel reforms in firearms licensing and digitized tracking protocols following the wide expansion of civilian rapid-response teams (Kitat Konenut).",
+      "he": "ישראל ביצעה רפורמות מקבילות ברישוי כלי ירייה ובפרוטוקולי מעקב דיגיטליים בעקבות הרחבתן המשמעותית של כיתות הכוננות האזרחיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-society/4192807-ukrainians-declare-26400-firearms.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Unified Weapons Register (UWR)",
+       "name_he": "מרשם הנשק המאוחד (UWR)",
+       "manufacturer": "Ukrainian Ministry of Internal Affairs",
+       "country": "Ukraine",
+       "category_en": "Small Arms Digital Control Database",
+       "category_he": "מאגר דיגיטלי לפיקוח ובקרת נשק קל",
+       "specs_en": "Centralized database tracking civilian and militia arms; biometric ownership link; QR-based tracking for declared weapons.",
+       "specs_he": "מאגר נתונים מרכזי למעקב אחר נשק אזרחי ומיליציות; קישור ביומטרי לבעלים; מעקב דיגיטלי מבוסס קוד QR."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796686347-838.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Ukrainian police and defense officials oversee the processing of registered small arms and ammunition.",
+     "photo_caption_he": "גורמי משטרה וביטחון באוקראינה מפקחים על תהליך הרישום של כלי הנשק הקל והתחמושת.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-09-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZD5kKTXwAAHEg8.jpg",
+     "outlet": "presamiga via X",
+     "caption_en": "Merops AS4 autonomous interceptor drone shown tracking and executing a head-on kinetic intercept against a Russian Geran-5 jet drone.",
+     "caption_he": "רחפן היירוט האוטונומי Merops AS4 בעת יירוט חזיתי קינטי של כטב״ם סילוני רוסי מסוג גראן-5.",
+     "credit_en": "Photo: presamiga via X",
+     "credit_he": "תמונה: presamiga דרך רשת X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Small unmanned aerial vehicle (drone) on a stand",
+     "context_reason": "The image depicts a tactical drone consistent with the description of an autonomous interceptor platform, making it highly relevant to the story about the Merops AS4.",
+     "dimensions": "1199x675",
+     "local_src": "img/2026-12-09-0400/A1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZD-6rnWYAAM3RU.jpg",
+     "outlet": "NatSecLedger via X",
+     "caption_en": "Dual-Mode APKWS guidance section and rocket motor layout configured for air-to-air drone interception missions.",
+     "caption_he": "תצורת קטע הנחיה ומנוע רקטי של ה-APKWS הדו-מצבי, המותאמת למשימות יירוט כטב״מים אוויר-אוויר.",
+     "credit_en": "Photo: NatSecLedger via X",
+     "credit_he": "תמונה: NatSecLedger דרך רשת X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "APKWS guided rocket system",
+     "context_reason": "The image depicts an APKWS guided rocket, which is the exact weapon system discussed in the article.",
+     "dimensions": "1181x664",
+     "local_src": "img/2026-12-09-0400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/5596973.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Dry docks and industrial shipbuilding infrastructure highlighted by the Atlantic Council task force report.",
+     "caption_he": "מבדוק יבש ותשתיות מספנות תעשייתיות כפי שהודגשו בדו״ח כוח המשימה של המועצה האטלנטית.",
+     "credit_en": "Photo: Sightline Media Group via Defense News",
+     "credit_he": "תמונה: Sightline Media Group דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Naval shipbuilding construction site with large modular hull sections",
+     "context_reason": "The image depicts the industrial construction of a large naval vessel, which directly illustrates the topic of US naval shipbuilding capacity and modular hull design discussed in the article.",
+     "dimensions": "1600x1068",
+     "local_src": "img/2026-12-09-0400/D1.jpg"
+    },
+    "B1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/airshow-china-2026.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Flight demonstrations and static displays marking thirty years of aerospace developments at Airshow China.",
+     "caption_he": "מפגני טיסה ותצוגות נייחות לציון שלושים שנה להתפתחות התעופה בסלון האווירי בסין.",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Chinese J-10 fighter jets performing an aerobatic display with colored smoke trails",
+     "context_reason": "The image depicts Chinese military aircraft in an aerial formation, which is highly relevant to a story about Airshow China and the evolution of Chinese aerospace capabilities.",
+     "dimensions": "1600x959",
+     "local_src": "img/2026-12-09-0400/B1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796686347-838.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian police and defense officials oversee the processing of registered small arms and ammunition.",
+     "caption_he": "גורמי משטרה וביטחון באוקראינה מפקחים על תהליך הרישום של כלי הנשק הקל והתחמושת.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Infographic from the National Police of Ukraine regarding firearm registration statistics",
+     "context_reason": "The image is an official infographic directly summarizing the statistics mentioned in the article regarding the registration of civilian firearms in Ukraine.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-09-0400/C2.jpg"
+    }
+   }
+  },
   "2026-12-09-0300": {
    "date": "2026-12-09",
    "slot": "0300",
@@ -11500,7 +12046,7 @@
       "seller": "L3Harris Technologies",
       "buyer": "U.S. Navy / NAVAIR",
       "item": "RF Seeker C-UAS Missile Integration for VAMPIRE",
-      "val": "N/A",
+      "val": "Undisclosed",
       "deal_date": "2026-12-08",
       "rep_date": "2026-12-08",
       "en": "seller: L3Harris Technologies · buyer: U.S. Navy / NAVAIR · item: RF Seeker C-UAS Missile Integration for VAMPIRE · deal_date: 2026-12-08 · rep_date: 2026-12-08",
@@ -11518,6 +12064,10 @@
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/u-s-navy-l3harris-test-new-seeker-against-aerial-target/"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods"
       },
       {
        "t": "L3Harris Official",
@@ -11552,8 +12102,9 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-09-0400",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -11561,10 +12112,18 @@
      ],
      "_merged_facts": [
       "L3Harris Technologies and the U.S. Navy conducted a successful live-fire test at Yuma Proving Ground involving a counter-drone missile retrofitted with an autonomous radio-frequency (RF) seeker. Fired from the VAMPIRE platform, the RF seeker enables all-weather target tracking without requiring continuous laser illumination from human operators.",
-      "L3Harris and the U.S. Navy fired a missile equipped with a new L3Harris radio-frequency seeker from a VAMPIRE launcher at Yuma Proving Ground against an aerial target, advancing toward fire-and-forget C-UAS engagement in clouds, smoke, and dust.",
-      "Disclosed by L3Harris on Dec 7 and reported in trade press Dec 8, 2026 by Defence Blog, L3Harris Technologies and the U.S. Navy fired a missile fitted with a newly developed L3Harris radio-frequency (RF) seeker from a VAMPIRE launcher at Yuma Proving Ground, A"
+      "Detailed technical analysis reveals that the new 70mm radio frequency-guided anti-air rocket being adapted for systems like L3Harris VAMPIRE provides a genuine fire-and-forget engagement capability. By integrating an active or semi-active RF seeker into a standard 70mm airframe, defense forces can engage multiple simultaneous drones through clouds, fog, and battlefield smoke screens.",
+      "An in-depth technical examination reveals the operational significance of the newly developed 70mm radio frequency (RF) guided anti-air interceptor. Standard APKWS laser-guided rockets require continuous laser designation from the launch platform or a secondar"
      ],
      "also": [
+      {
+       "h": {
+        "en": "70mm Radio Frequency-Guided Anti-Air Interceptor Overcomes Laser Line-of-Sight Bottlenecks for Multi-Domain C-UAS",
+        "he": "מיירט נ״מ 70 מ״מ מונחה תדר רדיו מסיר את תלות ציוני הלייזר בהגנה נגד כטב״מים רב-זירתית"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-09-0400"
+      },
       {
        "h": {
         "en": "UPDATE: U.S. Navy & L3Harris Live-Fire VAMPIRE Missile With New All-Weather RF Seeker Against Aerial Target",
