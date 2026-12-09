@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-09-evening",
  "dates": [
+  "2026-12-09-2200",
   "2026-12-09-evening",
   "2026-12-09-2000",
   "2026-12-09-1900",
@@ -4968,6 +4969,156 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-09-2200": {
+   "date": "2026-12-09",
+   "slot": "2200",
+   "wstart": "2026-12-09T18:03:00Z",
+   "wend": "2026-12-09T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "France initiates development of a new conventional medium-range ballistic missile to enhance deep-strike capabilities.",
+      "U.S. Army to conduct flight tests of a new long-range airborne electronic warfare jammer at Fort Bragg this spring.",
+      "IDF Chief of Staff emphasizes the necessity of force expansion and readiness during Hanukkah candle lighting with reservists."
+     ],
+     "he": [
+      "צרפת יוזמת פיתוח טיל בליסטי קונבנציונלי לטווח בינוני לשיפור יכולות התקיפה לעומק.",
+      "צבא ארה״ב יבצע באביב הקרוב ניסויי טיסה למשבש לוחמה אלקטרונית מוטס לטווח ארוך בפורט בראג.",
+      "הרמטכ״ל הדגיש את הצורך בהרחבת הכוח ובמוכנות במהלך הדלקת נרות חנוכה עם לוחמי מילואים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "U.S. Army to Test Aerial Jammer at Fort Bragg This Spring",
+      "he": "צבא ארה״ב יבחן משבש מוטס בפורט בראג באביב הקרוב"
+     },
+     "s": {
+      "en": "The U.S. Army is set to test a new Long-Range Airborne Electronic Warfare (LRAEW) pod this spring. The system serves as the successor to the discontinued Multi-Function EW Air Large program.",
+      "he": "צבא ארה״ב ערוך לבחון באביב הקרוב פוד לוחמה אלקטרונית מוטס לטווח ארוך (LRAEW). המערכת מהווה יורשת לתוכנית הלוחמה האלקטרונית הרב-תכליתית המוטסת שבוטלה."
+     },
+     "what": {
+      "en": "The LRAEW pod, designed for integration on platforms like the MQ-1C Gray Eagle, aims to provide enhanced standoff jamming capabilities. The upcoming tests at Fort Bragg will evaluate the pod's performance in realistic operational environments.",
+      "he": "פוד ה-LRAEW, המיועד לשילוב על פלטפורמות כגון ה-MQ-1C Gray Eagle, נועד לספק יכולות שיבוש מרוחקות משופרות. הניסויים הקרובים בפורט בראג יבחנו את ביצועי המערכת בסביבות מבצעיות ריאליסטיות."
+     },
+     "figs": {
+      "seller": "U.S. Army",
+      "buyer": "U.S. Army",
+      "item": "LRAEW Pod",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "seller: U.S. Army · buyer: U.S. Army · item: LRAEW Pod · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "יצרן/ספק: U.S. Army · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: LRAEW Pod · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "This capability is critical for neutralizing enemy air defense networks and communication links in contested environments, a key lesson from recent conflicts.",
+      "he": "יכולת זו קריטית לנטרול רשתות הגנה אווירית וקישורי תקשורת של האויב בסביבות מאוימות – לקח מרכזי מעימותים אחרונים."
+     },
+     "israel": {
+      "en": "Israel maintains advanced indigenous airborne EW capabilities, often integrated into its own UAV fleet for similar standoff missions.",
+      "he": "ישראל מחזיקה ביכולות לוחמה אלקטרונית מוטסות מתקדמות מתוצרת עצמית, המשולבות לעיתים קרובות בצי הכטב״מים שלה למשימות דומות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/army-to-test-aerial-jammer-at-fort-bragg-this-spring/"
+      }
+     ],
+     "geo": {
+      "lat": 35.13,
+      "lng": -79.0,
+      "label_en": "Fort Bragg, USA",
+      "label_he": "פורט בראג, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-2200__a2",
+       "name_en": "LRAEW Pod",
+       "name_he": "LRAEW Pod (לוחמה אלקטרונית)",
+       "manufacturer": "U.S. Army",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: U.S. Army · buyer: U.S. Army · item: LRAEW Pod · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "יצרן/ספק: U.S. Army · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: LRAEW Pod · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/08/Gray-Eagle-1024x576.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "MQ-1C Gray Eagle platform for EW testing.",
+     "photo_caption_he": "פלטפורמת MQ-1C Gray Eagle לניסויי לוחמה אלקטרונית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor French DGA risk-reduction study outcomes for conventional ballistic missiles.",
+     "Track U.S. Army LRAEW pod performance during Fort Bragg spring trials.",
+     "Observe operational deployment timeline for USS Zumwalt's hypersonic strike capability.",
+     "Follow IDF force expansion discussions in light of current security requirements."
+    ],
+    "he": [
+     "מעקב אחר תוצאות מחקר הפחתת הסיכונים של ה-DGA הצרפתי לטילים בליסטיים קונבנציונליים.",
+     "מעקב אחר ביצועי פוד ה-LRAEW של צבא ארה״ב במהלך ניסויי האביב בפורט בראג.",
+     "מעקב אחר לוח הזמנים לפריסה מבצעית של יכולת התקיפה ההיפר-קולית של ה-USS Zumwalt.",
+     "מעקב אחר דיוני הרחבת הכוח בצה״ל לאור דרישות הביטחון הנוכחיות."
+    ]
+   },
+   "edition_key": "2026-12-09-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/08/Gray-Eagle-1024x576.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "MQ-1C Gray Eagle platform for EW testing.",
+     "caption_he": "פלטפורמת MQ-1C Gray Eagle לניסויי לוחמה אלקטרונית.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "MQ-1C Gray Eagle unmanned aerial system",
+     "context_reason": "The MQ-1C Gray Eagle is the primary platform used by the U.S. Army for testing and deploying aerial electronic warfare pods, making it a highly relevant visual for a story about LRAEW testing.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-09-2200/A2.jpg"
+    }
+   }
+  },
   "2026-12-09-evening": {
    "date": "2026-12-09_evening",
    "doc_id": "2026-12-09-evening",
@@ -8815,6 +8966,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/france-launches-push-for-2500km-conventional-ballistic-missile-taps-arianegroup-for-initial-study/"
       },
       {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability"
+      },
+      {
        "t": "ArianeGroup",
        "u": "https://www.ariane.group/actualite/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/"
       },
@@ -8846,9 +9001,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏מפתחת: ArianeGroup • קונה: סוכנות הרכש הצרפתית DGA • פריט: מחקר דו-שנתי (ELR) לטיל בליסטי קונבנציונלי דו-שלבי (>2,500 ק״מ) • שווי: לא פורסם • לו״ז: חוזה מימוש ב-‪2028‬, כשירות ב-‪2035–2036‬ • תאריך דיווח: ‪09.12.2026‬."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
-      "2026-12-09-2100"
+      "2026-12-09-2100",
+      "2026-12-09-2200"
      ],
      "_all_countries": [
       "fr"
@@ -8866,6 +9022,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defense News",
        "edition": "2026-12-09-2100"
+      },
+      {
+       "h": {
+        "en": "France Eyes Conventional Medium-Range Ballistic Missile Capability",
+        "he": "צרפת בוחנת פיתוח טיל בליסטי קונבנציונלי לטווח בינוני"
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-09-2200"
       }
      ]
     },
@@ -22657,6 +22821,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/huntington-ingalls-industries-says-uss-zumwalt-modernization-complete-ready-for-first-hypersonic-weapon/"
+      },
+      {
        "t": "SeaWaves Magazine",
        "u": "https://seawaves.com/hiis-ingalls-completes-sea-trials-of-uss-zumwalt/"
       },
@@ -22688,9 +22856,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏ספינה: USS Zumwalt (DDG 1000) • מספנה: HII Ingalls (מיסיסיפי) • הסבה: החלפת תותחי 155 מ״מ ב-4 תאי LMVLS (עד 12 טילי CPS היפרסוניים) • מצב: שבה לצי והחלה הפלגה בים הקריבי • תאריך דיווח: ‪07–08.12.2026‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-09-2100"
+      "2026-12-09-2100",
+      "2026-12-09-2200"
      ],
      "_all_countries": [
       "us"
@@ -22708,6 +22877,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-09-2100"
+      },
+      {
+       "h": {
+        "en": "USS Zumwalt (DDG 1000) Returns to U.S. Navy After Hypersonic Conversion",
+        "he": "המשחתת USS Zumwalt חזרה לצי ארה״ב לאחר הסבה לשיגור טילים היפר-קוליים"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-09-2200"
       }
      ]
     },
