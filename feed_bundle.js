@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-1130",
+ "updated_at": "2026-12-10-1200",
  "dates": [
+  "2026-12-10-1200",
   "2026-12-10-1130",
   "2026-12-10-1000",
   "2026-12-10-0900",
@@ -4981,6 +4982,627 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-1200": {
+   "date": "2026-12-10",
+   "slot": "1200",
+   "wstart": "2026-12-10T09:04:00Z",
+   "wend": "2026-12-10T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+      "Russia-Linked Group Claims Failed Attacks on Estonian Drone Maker",
+      "US Air Force Names 58 Companies to $16.1B Engine Technology Pool"
+     ],
+     "he": [
+      "הפנטגון מאמץ את המונח ״זיהוי מטרה שגוי״ וזונח את ״ירי כוחותינו״ בעקבות הפלת מטוס F-16",
+      "קבוצה המזוהה עם רוסיה טוענת כי ביצעה מתקפות כושלות נגד יצרנית כטב״מים אסטונית",
+      "חיל האוויר האמריקאי בחר ב-58 חברות למאגר טכנולוגיית מנועים בהיקף של 16.1 מיליארד דולר"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Russia-Linked Group Claims Failed Attacks on Estonian Drone Maker",
+      "he": "קבוצה המזוהה עם רוסיה טוענת כי ביצעה מתקפות כושלות נגד יצרנית כטב״מים אסטונית"
+     },
+     "s": {
+      "en": "A group Estonia's security service links to Russian intelligence has claimed two failed attacks on drone maker Threod Systems and threatened more, ERR News reported.",
+      "he": "קבוצה ששירות הביטחון של אסטוניה מקשר למודיעין הרוסי טענה כי ביצעה שני ניסיונות מתקפה כושלים נגד יצרנית הכטב״מים ת'ריוד סיסטמס (Threod Systems) ואיימה במתקפות נוספות, כך דווח ב-ERR News."
+     },
+     "what": {
+      "en": "A group Estonia's security service links to Russian intelligence has claimed two failed attacks on drone maker Threod Systems and threatened more, ERR News reported.",
+      "he": "קבוצה ששירות הביטחון של אסטוניה מקשר למודיעין הרוסי טענה כי ביצעה שני ניסיונות מתקפה כושלים נגד יצרנית הכטב״מים ת'ריוד סיסטמס (Threod Systems) ואיימה במתקפות נוספות, כך דווח ב-ERR News."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/russia-linked-group-estonia-attack/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/russia-estonian-drone-maker.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 55.6002,
+      "lng": 37.8004,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1200__b2",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "US Air Force Names 58 Companies to $16.1B Engine Technology Pool",
+      "he": "חיל האוויר האמריקאי בחר ב-58 חברות למאגר טכנולוגיית מנועים בהיקף של 16.1 מיליארד דולר"
+     },
+     "s": {
+      "en": "The US Air Force has awarded 58 companies places on a $16.1-billion contract for advanced propulsion work, weeks after the Pentagon withdrew an erroneous announcement.",
+      "he": "חיל האוויר של ארה״ב צירף 58 חברות לחוזה בהיקף של 16.1 מיליארד דולר לעבודות הנעה מתקדמות, שבועות ספורים לאחר שהפנטגון ביטל הודעה שגויה."
+     },
+     "what": {
+      "en": "The US Air Force has awarded 58 companies places on a $16.1-billion contract for advanced propulsion work, weeks after the Pentagon withdrew an erroneous announcement.",
+      "he": "חיל האוויר של ארה״ב צירף 58 חברות לחוזה בהיקף של 16.1 מיליארד דולר לעבודות הנעה מתקדמות, שבועות ספורים לאחר שהפנטגון ביטל הודעה שגויה."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/us-air-force-engine-technology-pool/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/air-force-engine-technology.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 39.036,
+      "lng": -77.2454,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1200__b3",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "South Korea Gets Finnish Backing to Use NATO Artillery Software",
+      "he": "דרום קוריאה מקבלת את תמיכת פינלנד לשימוש בתוכנת ארטילריה של נאט״ו"
+     },
+     "s": {
+      "en": "South Korea has signed a deal with Finland that opens the way for its K9 self-propelled howitzers to run NATO's standard artillery fire-control software, Yonhap reported.",
+      "he": "דרום קוריאה חתמה על הסכם עם פינלנד הסולל את הדרך להפעלת תוכנת בקרת האש הארטילרית הסטנדרטית של נאט״ו בתומ״תים (תותחים מתנייעים) מדגם K9 מתוצרתה, כך דיווחה סוכנות הידיעות יונהאפ (Yonhap)."
+     },
+     "what": {
+      "en": "South Korea has signed a deal with Finland that opens the way for its K9 self-propelled howitzers to run NATO's standard artillery fire-control software, Yonhap reported.",
+      "he": "דרום קוריאה חתמה על הסכם עם פינלנד הסולל את הדרך להפעלת תוכנת בקרת האש הארטילרית הסטנדרטית של נאט״ו בתומ״תים (תותחים מתנייעים) מדגם K9 מתוצרתה, כך דיווחה סוכנות הידיעות יונהאפ (Yonhap)."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/south-korea-nato-artillery-software/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2023/08/20230721adf8658961_1639-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 37.3682,
+      "lng": 126.8528,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1200__c1",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "KR",
+       "country": "KR",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד-כטב״ם",
+     "h": {
+      "en": "Germany Clears $2.6B Order for 400 Patriot Missiles: Report",
+      "he": "דיווח: גרמניה אישרה רכישת 400 טילי פטריוט בשווי 2.6 מיליארד דולר"
+     },
+     "s": {
+      "en": "Germany has reportedly cleared an order for about 400 Patriot air defense missiles after the governing coalition settled a last-minute dispute over how to pay for them.",
+      "he": "על פי הדיווחים, גרמניה אישרה רכש של כ-400 טילי הגנה אווירית מסוג פטריוט, לאחר שקואליציית השלטון יישבה ברגע האחרון מחלוקת לגבי אופן מימונם."
+     },
+     "what": {
+      "en": "Germany has reportedly cleared an order for about 400 Patriot air defense missiles after the governing coalition settled a last-minute dispute over how to pay for them.",
+      "he": "על פי הדיווחים, גרמניה אישרה רכש של כ-400 טילי הגנה אווירית מסוג פטריוט, לאחר שקואליציית השלטון יישבה ברגע האחרון מחלוקת לגבי אופן מימונם."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/germany-clears-patriot-order/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2023/02/FpE8-5UXEAMq3KJ-1024x683.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.8953,
+      "lng": 7.2329,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "patriot-pac3",
+       "name_en": "Patriot PAC-3 MSE / LTAMDS",
+       "name_he": "מערכת פטריוט PAC-3 MSE ומכ״ם LTAMDS",
+       "manufacturer": "RTX (Raytheon) & Lockheed Martin",
+       "country": "United States",
+       "category_en": "Long-Range Air & Ballistic Missile Defense",
+       "category_he": "מערכת הגנה אווירית ויירוט טילים בליסטיים",
+       "specs_en": "Dual-pulse solid rocket motor with 180 attitude control motors (ACMs) for hit-to-kill kinetic intercept against TBM, aeroballistic, and cruise missiles.",
+       "specs_he": "מיירט Hit-to-Kill דו-פולסי עם 180 מנועי ניהוג זעירים ליירוט טילים בליסטיים טקטיים, טילי שיוט ומטרות מתמרנות."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike",
+      "he": "צרפת משיקה תוכנית טילים בליסטיים המשוגרים מהקרקע לתקיפה עמוקה"
+     },
+     "s": {
+      "en": "France has ordered ArianeGroup to begin de-risking a conventional ground-launched ballistic missile with a 2,500-kilometer-plus range, kicking off a deep-strike program aimed at the mid-2030s.",
+      "he": "צרפת הנחתה את חברת ArianeGroup להתחיל בשלב הפחתת הסיכונים לפיתוח טיל בליסטי קונבנציונלי המשוגר מהקרקע לטווח של למעלה מ-2,500 ק״מ, ובכך הזניקה תוכנית תקיפה בעומק המיועדת לאמצע שנות ה-30."
+     },
+     "what": {
+      "en": "France has ordered ArianeGroup to begin de-risking a conventional ground-launched ballistic missile with a 2,500-kilometer-plus range, kicking off a deep-strike program aimed at the mid-2030s.",
+      "he": "צרפת הנחתה את חברת ArianeGroup להתחיל בשלב הפחתת הסיכונים לפיתוח טיל בליסטי קונבנציונלי המשוגר מהקרקע לטווח של למעלה מ-2,500 ק״מ, ובכך הזניקה תוכנית תקיפה בעומק המיועדת לאמצע שנות ה-30."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/france-ground-launched-ballistic-missile/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/france-ballistic-missile-program.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 49.0149,
+      "lng": 2.5517,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1200__c2",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "FR",
+       "country": "FR",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "Rheinmetall unveils Bundeswehr’s future Boxer missile vehicle with IRIS-T SLS and anti-drone weapon station",
+      "he": "ריינמטאל חושפת את רכב הטילים העתידי של הבונדסוור מסוג \"בוקסר\", המצויד ב-IRIS-T SLS ובעמדת נשק להגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "Rheinmetall has shown a mock-up of the Boxer-based air defence missile vehicle it is developing for the Bundeswehr, the first time the design has been seen in public.",
+      "he": "רייןמטאל הציגה אב-טיפוס (מוק-אפ) של רכב טילי ההגנה האווירית מבוסס ה-Boxer שהיא מפתחת עבור הבונדסוור, בפעם הראשונה שהעיצוב נחשף בפומבי."
+     },
+     "what": {
+      "en": "Rheinmetall has shown a mock-up of the Boxer-based air defence missile vehicle it is developing for the Bundeswehr, the first time the design has been seen in public.",
+      "he": "רייןמטאל הציגה אב-טיפוס (מוק-אפ) של רכב טילי ההגנה האווירית מבוסס ה-Boxer שהיא מפתחת עבור הבונדסוור, בפעם הראשונה שהעיצוב נחשף בפומבי."
+     },
+     "figs": {
+      "en": "Source: Defence Industry Europe · Reported 2026-12-10",
+      "he": "מקור: Defence Industry Europe · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Defence Industry Europe.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Defence Industry Europe."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורך השוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/rheinmetall-unveils-bundeswehrs-future-boxer-missile-vehicle-with-iris-t-sls-and-anti-drone-weapon-station/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Rheinmetall-unveils-Bundeswehrs-future-Boxer-missile-vehicle-with-IRIS-T-SLS-and-anti-drone-weapon-station.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 50.8883,
+      "lng": 7.0887,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "iris-t-slm",
+       "name_en": "IRIS-T SLM / SLX Air Defense System",
+       "name_he": "מערכת הגנה אווירית IRIS-T SLM / SLX",
+       "manufacturer": "Diehl Defence",
+       "country": "Germany",
+       "category_en": "Medium-Range Surface-to-Air Missile System",
+       "category_he": "מערכת הגנה אווירית לטווח בינוני",
+       "specs_en": "TRML-4D AESA radar (250 km detection) + thrust-vectoring imaging-IR homing interceptor; SLM range 40 km / altitude 20 km (SLX up to 80 km).",
+       "specs_he": "מכ״ם Hensoldt TRML-4D AESA ומיירט מונחה הדמאה תרמית (IIR) בעל ניהוג וקטורי; טווח SLM עד 40 ק״מ וגובה 20 ק״מ (SLX עד 80 ק״מ)."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "CinC Drapatyi introduces Commander Sukharevskyi to Ukrainian Marines",
+      "he": "מפקד כוחות היבשה דרפאטי הציג את המפקד סוחרבסקי בפני חיל הנחתים האוקראיני"
+     },
+     "s": {
+      "en": "Commander-in-Chief of the Ukrainian Armed Forces Lieutenant General Mykhailo Drapatyi has introduced the new Commander of the Ukrainian Navy's Marine Corps, Hero of Ukraine Colonel Vadym Sukharevskyi, to the troops.",
+      "he": "מפקד צבא אוקראינה, לוטננט-גנרל מיכאילו דרפאטי, הציג בפני הכוחות את מפקד חיל הנחתים החדש של הצי האוקראיני, גיבור אוקראינה אל״ם ואדים סוחארבסקי."
+     },
+     "what": {
+      "en": "Commander-in-Chief of the Ukrainian Armed Forces Lieutenant General Mykhailo Drapatyi has introduced the new Commander of the Ukrainian Navy's Marine Corps, Hero of Ukraine Colonel Vadym Sukharevskyi, to the troops.",
+      "he": "מפקד צבא אוקראינה, לוטננט-גנרל מיכאילו דרפאטי, הציג בפני הכוחות את מפקד חיל הנחתים החדש של הצי האוקראיני, גיבור אוקראינה אל״ם ואדים סוחארבסקי."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-10",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Ukrinform.",
+      "he": "פיתוח טכנולוגי-ביטחוני שדווח על ידי סוכנות הידיעות Ukrinform."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב לצורך השוואה אזורית ותעשייתית-ביטחונית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193698-cinc-drapatyi-introduces-commander-sukharevskyi-to-ukrainian-marines.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796891745-344.jpeg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.3347,
+      "lng": 30.4417,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1200__d1",
+       "name_en": "Naval Warfare",
+       "name_he": "לוחמה ימית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-10",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-10"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-10-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/russia-estonian-drone-maker.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Russia-Linked Group Claims Failed Attacks on Estonian Drone Maker",
+     "caption_he": "קבוצה המזוהה עם רוסיה טוענת כי ביצעה מתקפות כושלות נגד יצרנית כטב״מים אסטונית",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: drone, estonian, maker, estonia",
+     "dimensions": "1024x768",
+     "local_src": "img/2026-12-10-1200/B2.jpg"
+    },
+    "B3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/air-force-engine-technology.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "US Air Force Names 58 Companies to $16.1B Engine Technology Pool",
+     "caption_he": "חיל האוויר האמריקאי בחר ב-58 חברות למאגר טכנולוגיית מנועים בהיקף של 16.1 מיליארד דולר",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: force, the, technology, engine",
+     "dimensions": "1600x1002",
+     "local_src": "img/2026-12-10-1200/B3.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2023/08/20230721adf8658961_1639-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "South Korea Gets Finnish Backing to Use NATO Artillery Software",
+     "caption_he": "דרום קוריאה מקבלת את תמיכת פינלנד לשימוש בתוכנת ארטילריה של נאט״ו",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-10-1200/C1.jpg"
+    },
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2023/02/FpE8-5UXEAMq3KJ-1024x683.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "German Armed Forces' Patriot missile systems. Photo: MBDA Germany",
+     "caption_he": "דיווח: גרמניה אישרה רכישת 400 טילי פטריוט בשווי 2.6 מיליארד דולר",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "german armed forces' patriot missile systems",
+     "context_reason": "Article photo matched keywords: patriot, the, germany, for",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-10-1200/A1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/france-ballistic-missile-program.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike",
+     "caption_he": "צרפת משיקה תוכנית טילים בליסטיים המשוגרים מהקרקע לתקיפה עמוקה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: france, ballistic, program, the",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-10-1200/C2.jpg"
+    },
+    "C3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Rheinmetall-unveils-Bundeswehrs-future-Boxer-missile-vehicle-with-IRIS-T-SLS-and-anti-drone-weapon-station.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Rheinmetall has shown a mock-up of the Boxer-based air defence missile vehicle it is developing for the Bundeswehr, the first time the design has been seen in public. The vehicle carries four IRIS-T SLS missiles that can hit air targets up to 12 km away and can be fired while it is driving.",
+     "caption_he": "ריינמטאל חושפת את רכב הטילים העתידי של הבונדסוור מסוג \"בוקסר\", המצויד ב-IRIS-T SLS ובעמדת נשק להגנה נגד כטב״מים",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "rheinmetall has shown a mock-up of the boxer-based air defence missile vehicle it is developing for the bundeswehr, the first time the design has been seen in public. the vehicle carries four iris-t sls missiles that can hit air targets up to 12 km away and can be fired while it is driving.",
+     "context_reason": "Article photo matched keywords: seen, future, public, has",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-10-1200/C3.jpg"
+    },
+    "D1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796891745-344.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "CinC Drapatyi introduces Commander Sukharevskyi to Ukrainian Marines",
+     "caption_he": "מפקד כוחות היבשה דרפאטי הציג את המפקד סוחרבסקי בפני חיל הנחתים האוקראיני",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "cinc drapatyi introduces commander sukharevskyi to ukrainian marines",
+     "context_reason": "Article photo matched keywords: introduces, marines, ukrainian, commander",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-1200/D1.jpg"
+    }
+   }
+  },
   "2026-12-10-1130": {
    "date": "2026-12-10",
    "slot": "1130",
@@ -9328,14 +9950,15 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 8,
+     "merged_count": 9,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
       "2026-12-10-0500",
       "2026-12-10-0600",
       "2026-12-10-0800",
-      "2026-12-10-0900"
+      "2026-12-10-0900",
+      "2026-12-10-1200"
      ],
      "_all_countries": [
       "us"
@@ -9361,6 +9984,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defense News",
        "edition": "2026-12-10-0900"
+      },
+      {
+       "h": {
+        "en": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+        "he": "הפנטגון מאמץ את המונח ״זיהוי מטרה שגוי״ וזונח את ״ירי כוחותינו״ בעקבות הפלת מטוס F-16"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-10-1200"
       }
      ]
     },
