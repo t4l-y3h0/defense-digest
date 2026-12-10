@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-1300",
+ "updated_at": "2026-12-10-1400",
  "dates": [
+  "2026-12-10-1400",
   "2026-12-10-1300",
   "2026-12-10-1200",
   "2026-12-10-1130",
@@ -4983,6 +4984,629 @@
   }
  ],
  "digests": {
+  "2026-12-10-1400": {
+   "date": "2026-12-10",
+   "slot": "1400",
+   "wstart": "2026-12-10T11:03:00Z",
+   "wend": "2026-12-10T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German Bundestag budget committee approves purchase of additional Patriot GEM-T air defense missiles through NATO agency following recent transfers to Ukraine.",
+      "France conducts successful initial flight tests of AI navigation software on a modified Mirage 2000D to plan optimal routes through enemy air defenses.",
+      "South Korea's Hanwha Aerospace unveils seven advanced combat vehicle prototypes at Changwon and K-DEX 2026, including unmanned infantry fighting platforms."
+     ],
+     "he": [
+      "ועדת התקציב של הבונדסטאג הגרמני מאשרת רכש נוסף של טילי הגנה אווירית מדגם Patriot GEM-T דרך סוכנות נאט״ו בעקבות העברות קודמות לאוקראינה.",
+      "צרפת מבצעת טיסות ניסוי מוצלחות ראשונות בתוכנת ניווט מבוססת בינה מלאכותית על גבי מטוס Mirage 2000D מוסב לתכנון נתיבי טיסה מיטביים בשמי האויב.",
+      "חברת התעופה והחלל הדרום-קוריאנית Hanwha Aerospace חושפת שבעה אבות-טיפוס מתקדמים של רכבי קרב בצנגוון ובתערוכת K-DEX 2026, הכוללים פלטפורמות חי״ר לא מאוישות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "German Bundestag Budget Committee Approves Additional Patriot GEM-T Missile Procurement",
+      "he": "ועדת התקציב של הבונדסטאג הגרמני מאשרת רכש נוסף של טילי Patriot GEM-T"
+     },
+     "s": {
+      "en": "The German Bundestag budget committee has cleared funds to purchase additional Patriot GEM-T air defense missiles via the NATO Support and Procurement Agency. The procurement replenishes stocks following previous donations of Patriot batteries and interceptors to Ukraine.",
+      "he": "ועדת התקציב של הבונדסטאג הגרמני אישרה תקציב לרכש טילי הגנה אווירית נוספים מדגם Patriot GEM-T באמצעות סוכנות התמיכה והרכש של נאט״ו. הרכש נועד למלא מחדש את המלאים בעקבות תרומת סוללות ומיירטים קודמים לאוקראינה."
+     },
+     "what": {
+      "en": "Lawmakers in the German parliament approved the funding mechanism through the NATO agency to acquire replacement Patriot Guidance Enhanced Missile-Tactical (GEM-T) interceptors. Germany recently transferred significant air defense assets to support Ukrainian forces, leaving a critical readiness gap that this new acquisition cycle aims to close.",
+      "he": "מחוקקים בפרלמנט הגרמני אישרו מנגנון מימון דרך סוכנות נאט״ו לרכש מיירטי Patriot Guidance Enhanced Missile-Tactical (GEM-T) חלופיים. גרמניה העבירה לאחרונה נכסי הגנה אווירית משמעותיים לתמיכה בכוחות אוקראיניים, מה שיצר פער כשירות קריטי שסדרת רכש חדשה זו נועדה לסגור."
+     },
+     "figs": {
+      "seller": "Raytheon / Lockheed Martin / NATO",
+      "buyer": "Germany",
+      "item": "Patriot GEM-T Missiles",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Raytheon / Lockheed Martin / NATO · buyer: Germany · item: Patriot GEM-T Missiles · val: Undisclosed · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: רייתאון / לוקהיד מרטין / נאט״ו · קונה: גרמניה · פריט: טילים מסוג פטריוט GEM-T · ערך: לא פורסם · תאריך_עסקה: 10/12/2026 · תאריך_דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "This approval highlights European efforts to rebuild depleted air defense stockpiles while sustaining regional deterrence postures against long-range missile threats.",
+      "he": "אישור זה מדגיש את המאמצים האירופיים לבנות מחדש מלאי הגנה אווירית מרוקן תוך שמירה על עמדות הרתעה אזוריות נגד איומי טילים לטווח ארוך."
+     },
+     "israel": {
+      "en": "The Patriot system relies on advanced radar and interception technologies developed in part through US-Israeli joint engineering frameworks, sharing operational concepts with Israel's multi-layered air defense architecture.",
+      "he": "מערכת הפטריוט מתבססת על טכנולוגיות מכ״ם ויירוט מתקדמות שפותחו בחלקן במסגרת מיזמי הנדסה משותפים של ארה״ב וישראל, וחולקת תפיסות הפעלה עם ארכיטקטורת ההגנה האוירית הרב-שכבתית של ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/germanys-bundestag-budget-committee-approves-purchase-of-more-patriot-gem-t-missiles-through-nato-agency/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot GEM-T",
+       "name_he": "פטריוט GEM-T",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילי קרקע-אוויר",
+       "specs_en": "Advanced tactical air defense interceptor optimized against tactical ballistic missiles, cruise missiles, and aircraft.",
+       "specs_he": "מיירט הגנה אווירית טקטי מתקדם המותאם נגד טילים בליסטיים טקטיים, טילי שיוט וכלי טיס."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/Sweden-joins-NATO-coalition-for-enhanced-Patriot-GEM-T-missile-procurement.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: דפנס אינדסטרי איירופ",
+     "photo_caption_en": "Patriot air defense launcher deployment.",
+     "photo_caption_he": "פריסת משגר הגנה אווירית פטריוט.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "הגנה רחפנית",
+     "h": {
+      "en": "Lighthouse Avionics VICTOR V3 Passive Drone Detector Joins Pentagon C-UAS Marketplace",
+      "he": "גלאי הרחפנים הפסיבי VICTOR V3 של חברת Lighthouse Avionics מצטרף לזירת המסחר של הפנטגון למערכות יירוט כטב״מים"
+     },
+     "s": {
+      "en": "Ohio-based Lighthouse Avionics announced that its VICTOR V3 passive drone detection system has been accepted into the U.S. government's Counter-Unmanned Aircraft Systems Marketplace, managed by Joint Interagency Task Force 401.",
+      "he": "חברת Lighthouse Avionics מאוהיו הודיעה כי מערכת גילוי הרחפנים הפסיבית VICTOR V3 התקבלה לזירת המסחר של ממשלת ארה״ב למערכות נגד כלי טיס בלתי מאוישים, המנוהלת בידי כוח המשימה הבין-סוכני המשותף 401."
+     },
+     "what": {
+      "en": "The acceptance into the official federal online catalog allows military units and federal agencies to directly order vetted counter-drone hardware. The VICTOR V3 utilizes passive radio-frequency sensing to identify incoming unmanned platforms without emitting detectable signatures.",
+      "he": "הקבלה לקטלוג המקוונת הפדרלי הרשמי מאפשרת ליחידות צבאיות ולסוכנויות פדרליות להזמין ישירות חומרת הגנה נגד כטב״מים מאושרת. מערכת VICTOR V3 משתמשת בחישה פסיבית של תדרי רדיו כדי לזהות פלטפורמות בלתי מאוישות מתקרבות מבלי לפלוט חתימות הניתנות לגילוי."
+     },
+     "figs": {
+      "seller": "Lighthouse Avionics",
+      "buyer": "U.S. DoD / Federal Agencies",
+      "item": "VICTOR V3 C-UAS Detector",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Lighthouse Avionics · buyer: U.S. DoD / Federal Agencies · item: VICTOR V3 C-UAS Detector · val: Undisclosed · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: Lighthouse Avionics · קונה: משרד ההגנה של ארה״ב / סוכנויות פדרליות · פריט: גלאי VICTOR V3 C-UAS · ערך: לא פורסם · תאריך עסקה: 10/12/2026 · תאריך דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "Streamlines procurement of commercial off-the-shelf passive sensors for frontline units combating low-cost drone swarms.",
+      "he": "מייעל את רכש החיישנים הפסיביים המסחריים מהמדף עבור יחידות קו ראשון המתמודדות עם נחילי כטב״מים בעלות נמוכה."
+     },
+     "israel": {
+      "en": "Reflects global military reliance on multi-layered passive sensor networks akin to tactical C-UAS architectures deployed along Israeli borders.",
+      "he": "משקף את ההסתמכות הצבאית העולמית על רשתות חיישנים פסיביות רב-שכבתיות הדומה לארכיטקטורות הגנה נגד כטב״מים טקטיות הפרוסות לאורך גבולות ישראל."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/ohio-firms-passive-drone-detector-joins-pentagons-marketplace/"
+      }
+     ],
+     "geo": {
+      "lat": 40.4173,
+      "lng": -82.9071,
+      "label_en": "Ohio, United States",
+      "label_he": "אוהיו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "VICTOR V3",
+       "name_he": "VICTOR V3",
+       "manufacturer": "Lighthouse Avionics",
+       "country": "USA",
+       "category_en": "Passive RF Drone Detection System",
+       "category_he": "מערכת גילוי רחפנים פסיבית בתדרי רדיו",
+       "specs_en": "Low-profile passive radio frequency sensor for tactical detection of uncrewed aerial systems.",
+       "specs_he": "חיישן תדרי רדיו פסיבי נמיך פרופיל לגילוי טקטי של מערכות אוויריות בלתי מאוישות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3974.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דפנס בלוג",
+     "photo_caption_en": "VICTOR V3 passive drone detection system.",
+     "photo_caption_he": "מערכת גילוי רחפנים פסיבית מסוג VICTOR V3.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "French Air Force Conducts First AI Flight Tests on Modified Mirage 2000D",
+      "he": "חיל האוויר הצרפתי מבצע טיסות ניסוי ראשונות בבינה מלאכותית על גבי מטוס Mirage 2000D מוסב"
+     },
+     "s": {
+      "en": "The French Air and Space Force successfully flew a modified Mirage 2000D equipped with artificial intelligence software developed by Thales on December 8. The AI system is designed to autonomously plot optimal flight routes through hostile air defense networks.",
+      "he": "חיל האוויר והחלל הצרפתי הטיס בהצלחה ב-8 בדצמבר מטוס Mirage 2000D מוסב המצויד בתוכנת בינה מלאכותית שפותחה על ידי חברת Thales. מערכת הבינה המלאכותית מיועדת לתכנן באופן אוטונומי נתיבי טיסה מיטביים דרך רשתות הגנה אווירית עוינות."
+     },
+     "what": {
+      "en": "During the test flight at a French military facility, the onboard Thales AI software calculated real-time route adjustments to circumvent simulated enemy radar coverage and surface-to-air missile threats. This milestone marks the formal integration phase of advanced tactical decision-making algorithms into legacy combat platforms.",
+      "he": "במהלך טיסת הניסוי במתקן צבאי צרפתי, תוכנת הבינה המלאכותית של חברת Thales חישבה התאמות נתיב בזמן אמת כדי לעקוף כיסוי מכ״ם אויב מדומה ואיומי טילי קרקע-אוויר. ציון דרך זה מסמן את שלב השילוב הרשמי של אלגוריתמים מתקדמים לקבלת החלטות טקטיות בפלטפורמות קרב וותיקות."
+     },
+     "figs": {
+      "seller": "Thales / Dassault Aviation",
+      "buyer": "French Air and Space Force",
+      "item": "AI Flight Navigation Software for Mirage 2000D",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-08",
+      "rep_date": "2026-12-10",
+      "en": "seller: Thales / Dassault Aviation · buyer: French Air and Space Force · item: AI Flight Navigation Software for Mirage 2000D · val: Undisclosed · deal_date: 2026-12-08 · rep_date: 2026-12-10",
+      "he": "מוכר: תאלס / דסו אוויאסיון · קונה: חיל האוויר והחלל הצרפתי · פריט: תוכנת ניווט טיסה מבוססת בינה מלאכותית עבור מיראז' 2000D · ערך: לא פורסם · תאריך עסקה: 8 בדצמבר 2026 · תאריך דיווח: 10 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Demonstrates how legacy combat aircraft can be cost-effectively upgraded with autonomous tactical routing capabilities to survive contested airspace.",
+      "he": "ממחיש כיצד ניתן לשדרג בעלות משתלמת מטוסי קרב וותיקים ביכולות ניתוב טקטי אוטונומיות כדי לשרוד במרחב אווירי עוין."
+     },
+     "israel": {
+      "en": "Parallels Israeli defense modernization efforts focusing on embedding artificial intelligence into combat aircraft to enhance survivability against dense multi-domain air defenses.",
+      "he": "מקביל למאמצי המודרניזציה הביטחונית של ישראל המתמקדים בהטמעת בינה מלאכותית במטוסי קרב כדי לשפר את שרידותם מול הגנות אוויריות רב-ממדיות צפופות."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/france-starts-ai-flight-tests-on-modified-mirage-2000ds/"
+      }
+     ],
+     "geo": {
+      "lat": 46.6033,
+      "lng": 1.8883,
+      "label_en": "France",
+      "label_he": "צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Mirage 2000D",
+       "name_he": "מיראז׳ 2000D",
+       "manufacturer": "Dassault Aviation",
+       "country": "France",
+       "category_en": "All-Weather Attack Fighter",
+       "category_he": "מטוס קרב ותקיפה כל-מזג-אוויר",
+       "specs_en": "Upgraded strike variant integrated with Thales AI tactical routing software for contested penetration.",
+       "specs_en_he": "גרסת תקיפה משודרגת המשולבת עם תוכנת ניתוב טקטי מבוססת בינה מלאכותית של חברת Thales לחדירה למרחבים מאוימים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3973.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דפנס בלוג",
+     "photo_caption_en": "French Mirage 2000D configured for AI flight tests.",
+     "photo_caption_he": "מטוס Mirage 2000D צרפתי המוגדר לניסויי טיסה בבינה מלאכותית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Armored Combat Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "Hanwha Aerospace Unveils Seven New Armored Vehicle Prototypes at Changwon",
+      "he": "חברת Hanwha Aerospace חושפת שבעה אבות-טיפוס חדשים של רכבי קרב בצנגוון"
+     },
+     "s": {
+      "en": "Hanwha Aerospace showcased seven novel combat vehicle prototypes during a two-day event in Changwon held alongside K-DEX 2026. The lineup features a 45-ton infantry fighting vehicle, an uncrewed variant of the K21, and a wheeled 155 mm howitzer.",
+      "he": "חברת Hanwha Aerospace הציגה שבעה אבות-טיפוס חדשים של רכבי קרב במהלך אירוע בן יומיים בצנגוון שנערך במקביל לתערוכת K-DEX 2026. הליין כולל רכב קרב חי״ר משוריין במשקל 45 טון, גרסה לא מאוישת של ה-K21, ותותח מתמשך אופני בקוטר 155 מ״מ."
+     },
+     "what": {
+      "en": "The comprehensive rollout on December 9-10 includes heavy tracked platforms, autonomous armored personnel carriers, and mobile artillery systems designed to meet evolving export and domestic requirements. The uncrewed K21 variant and the wheeled self-propelled howitzer highlight Hanwha's strategic pivot toward robotic integration and high-mobility artillery.",
+      "he": "החשיפה המקיפה ב-9-10 בדצמבר כוללת פלטפורמות זחליות כבדות, נגמ״שים אוטונומיים ומערכות ארטילריה ניידות שנועדו לענות על דרישות ייצוא ודרישות מקומיות מתפתחות. גרסת ה-K21 הלא מאוישת והתותח המתמשך האופני מדגישים את המפנה האסטרטגי של חברת Hanwha לעבר שילוב רובוטיקה וארטילריה בעלת ניידות גבוהה."
+     },
+     "figs": {
+      "seller": "Hanwha Aerospace",
+      "buyer": "Republic of Korea Armed Forces / Export Markets",
+      "item": "Seven Armored Vehicle Prototypes",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Hanwha Aerospace · buyer: Republic of Korea Armed Forces / Export Markets · item: Seven Armored Vehicle Prototypes · val: Undisclosed · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: Hanwha Aerospace · קונה: כוחות הביטחון של הרפובליקה של קוריאה /שווקי ייצוא · פריט: שבעה אבות טיפוס של רכבים משוריינים · ערך: לא פורסם · תאריך עסקה: 10-12-2026 · תאריך דיווח: 10-12-2026"
+     },
+     "why": {
+      "en": "Expands South Korea's footprint in international defense markets with advanced modular and robotic armored solutions.",
+      "he": "מרחיב את דריסת הרגל של דרום קוריאה בשווקים הביטחוניים הבינלאומיים באמצעות פתרונות משוריינים מודולריים ורובוטיים מתקדמים."
+     },
+     "israel": {
+      "en": "Demonstrates industrial parallels to Israeli armored vehicle development stressing unmanned turrets, active protection, and modular autonomous mobility.",
+      "he": "ממחיש מקבילות תעשייתיות לפיתוח רכבי קרב משוריינים בישראלי הדורש צריחים בלתי מאוישים, הגנה אקטיבית וניידות אוטונומית מודולרית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/hanwha-rolls-out-seven-new-armored-vehicle-prototypes/"
+      }
+     ],
+     "geo": {
+      "lat": 35.2281,
+      "lng": 128.6811,
+      "label_en": "Changwon, South Korea",
+      "label_he": "צנגוון, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Hanwha K21 Uncrewed Variant",
+       "name_en_he": "גרסה לא מאוישת Hanwha K21",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "South Korea",
+       "category_en": "Uncrewed Infantry Fighting Vehicle",
+       "category_he": "רכב קרב חי״ר בלתי מאויש",
+       "specs_en": "Robotic tracked combat vehicle prototype equipped for autonomous infantry support.",
+       "specs_he": "אב-טיפוס רכב קרב זחלי רובוטי המצויד לתמיכת חי״ר אוטונומית."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3971.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דפנס בלוג",
+     "photo_caption_en": "Hanwha armored vehicle prototype showcase in Changwon.",
+     "photo_caption_he": "הצגת אב-טיפוס רכב משוריין של חברת Hanwha בצנגוון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Ballistic Missiles",
+     "typeHe": "טילים בליסטיים",
+     "h": {
+      "en": "North Korea Fires Missiles for Second Straight Day Prompting Trilateral Security Talks",
+      "he": "צפון קוריאה משגרת טילים במשך יומיים רצופים ומעוררת שיחות ביטחון תלת-צדדיות"
+     },
+     "s": {
+      "en": "North Korea launched multiple short-range missiles from the Pyongyang area, following ballistic missile tests exceeding 800 kilometers. The consecutive launches prompted immediate emergency security consultations between South Korea, Japan, and the United States.",
+      "he": "קוריאה הצפונית שיגרה מספר טילים לטווח קצר מאזור פיונגיאנג, לאחר ניסויי טילים בליסטיים שטווחם עלה על 800 קילומטרים. השיגורים הרצופים הובילו להתייעצויות ביטחוניות מיידיות בין קוריאה הדרומית, יפן וארצות הברית."
+     },
+     "what": {
+      "en": "The South Korean Joint Chiefs of Staff confirmed the latest volley of short-range projectiles, which followed an extensive ballistic missile test the previous day. In response, security officials from Seoul, Tokyo, and Washington convened to coordinate regional deterrence strategies and monitor ongoing escalations.",
+      "he": "הטות המטות המשולבים של דרום קוריאה אישרו את מטחת הקליעים קצרי הטווח האחרונה, שבאה בעקבות ניסוי טילים בליסטיים נרחב ביום הקודם. בתגובה, בכירים ביטחוניים מסאול, טוקיו וושינגטון התכנסו כדי לתאם אסטרטגיות הרתעה אזוריות ולעקוב אחר ההסלמה הנמשכת."
+     },
+     "figs": {
+      "seller": "North Korea (State)",
+      "buyer": "Korean People's Army",
+      "item": "Short-Range and Ballistic Missiles",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: North Korea (State) · buyer: Korean People's Army · item: Short-Range and Ballistic Missiles · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: צפון קוריאה (מדינה) · קונה: צבא העם הקוריאני · פריט: טילים בליסטיים וטווח קצר · תאריך_עסקה: 10/12/2026 · תאריך_דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "Accelerates regional alliance coordination and reinforces joint anti-missile defense readiness across the Korean Peninsula.",
+      "he": "מאיץ את התיאום הברית האזורי ומחזק את מוכנות הגנת הטילים המשותפת ברחבי חצי האי הקוריאני."
+     },
+     "israel": {
+      "en": "Underscores the global security implications of proliferated ballistic missile technologies and multi-tier active interception requirements.",
+      "he": "מדגיש את השלכות הביטחון הגלובלי של הפצת טכנולוגיות טילים בליסטיים ודרישות יירוט פעיל רב-שכבתיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/north-korea-missiles-second-day/"
+      }
+     ],
+     "geo": {
+      "lat": 39.0392,
+      "lng": 125.7625,
+      "label_en": "Pyongyang, North Korea",
+      "label_he": "פיונגיאנג, צפון קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "North Korean Short-Range Ballistic Missile",
+       "name_en_he": "טיל בליסטי צפון קוריאני קצר טווח",
+       "manufacturer": "Second Economic Committee",
+       "country": "North Korea",
+       "category_en": "Tactical Ballistic Missile",
+       "category_he": "טיל בליסטי טקטי",
+       "specs_en": "Mobile solid-fuel ballistic missile tested over ranges exceeding 590 to 800 kilometers.",
+       "specs_en_he": "טיל בליסטי נייד בעל הנעה מוצקה שנבדק לטווחים העולים על 590 עד 800 קילומטרים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2025/08/AFP__20230218__AR-20230218192445_KINQ1_JK3_0450-1_192442636__v1__HighRes__NKoreaFire-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: AFP via Getty",
+     "photo_credit_he": "תמונה: AFP דרך גטי",
+     "photo_caption_en": "Missile launch monitoring in the region.",
+     "photo_caption_he": "מעקב אחר שיגורי טילים באזור.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Naval Drones",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "Aselsan Scales Up Serial Production of KILIÇ Swarming Autonomous Underwater Vehicles",
+      "he": "חברת Aselsan מרחיבה את הייצור הסדרתי של כלי השייט האוטונומיים התת-ימיים מסדרת KILIÇ"
+     },
+     "s": {
+      "en": "Turkish defense electronics giant Aselsan has ramped up full serial production of its KILIÇ autonomous underwater vehicle family. Turkish Naval Forces Commander Admiral Ercüment Tatlıoğlu inspected the production lines during a facility visit.",
+      "he": "ענקית האלקטרוניקה הביטחונית הטורקית Aselsan האיצה את הייצור הסדרתי המלא של משפחת הרכבים האוטונומיים התת-ימיים KILIÇ. מפקד חיל הים הטורקיי, האדמירל ארג׳ומנט טטלוֹגלו, בדק מקרוב את קווי הייצור במהלך ביקור במתקן."
+     },
+     "what": {
+      "en": "The KILIÇ AUV family is engineered for swarming anti-submarine warfare, seabed surveillance, and kamikaze neutralization missions in contested littoral zones. Admiral Tatlıoğlu's review emphasized the Turkish Navy's reliance on indigenous autonomous systems to secure maritime choke points.",
+      "he": "משפחת כלי השייט התת-ימיים KILIÇ מתוכננת למשימות לוחמה נגד צוללות בנחילים, סיפוח קרקעית הים ומשימות נטרול מתאבדות באזורים חופיים עוינים. בדיקתו של האדמירל טטלוֹגלו הדגישה את הסתמכות חיל הים הטורקי על מערכות אוטונומיות מקומיות לאבטחת צווארי בקבוק ימיים."
+     },
+     "figs": {
+      "seller": "Aselsan",
+      "buyer": "Turkish Naval Forces",
+      "item": "KILIÇ AUV Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Aselsan · buyer: Turkish Naval Forces · item: KILIÇ AUV Systems · val: Undisclosed · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: Aselsan · רוכש/מפעיל: Turkish Naval Forces · מערכת/פרויקט: KILIÇ AUV Systems · היקף: Undisclosed · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "Advances swarming underwater robotic warfare capabilities, altering littoral defense and mine countermeasure strategies.",
+      "he": "מקדם יכולות לוחמה רובוטית תת-ימית בנחיליים, ומשנה אסטרטגיות הגנה חופית ואמצעי נגד מוקשים ימיים."
+     },
+     "israel": {
+      "en": "Highlights the accelerating regional race for uncrewed underwater tactical systems, impacting maritime security considerations in the Eastern Mediterranean.",
+      "he": "ממחיש את המרוץ האזורי המואץ אחר מערכות טקטיות תת-ימיות בלתי מאוישות, המשפיע על שיקולי ביטחון ימי במזרח הים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/aselsan-kilic-autonomous-underwater-vehicle/"
+      }
+     ],
+     "geo": {
+      "lat": 39.9334,
+      "lng": 32.8597,
+      "label_en": "Ankara, Turkey",
+      "label_he": "אנקרה, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "KILIÇ AUV",
+       "name_en_he": "כלי שייט תת-ימי KILIÇ",
+       "manufacturer": "Aselsan",
+       "country": "Turkey",
+       "category_en": "Swarming Autonomous Underwater Vehicle",
+       "category_he": "כלי שייט תת-ימי אוטונומי בנחילים",
+       "specs_en": "Modular swarming AUV configured for anti-submarine warfare and precision underwater strike missions.",
+       "specs_en_he": "כלי שייט תת-ימי מודולרי בנחילים המוגדר ללוחמה נגד צוללות ומשימות תקיפה תת-ימיות מדויקות."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/06/Aselsan-Kilic-Kamikaze-Drone.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News / Aselsan",
+     "photo_credit_he": "תמונה: נאוואל ניוז / אסלסאן",
+     "photo_caption_en": "Aselsan KILIÇ autonomous underwater vehicle.",
+     "photo_caption_he": "כלי שייט תת-ימי אוטונומי מדגם KILIÇ של חברת Aselsan.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-09-1500",
+      "id": "D1",
+      "uid": "2026-12-09-1500__D1",
+      "date": "2026-12-09",
+      "h": {
+       "en": "Aselsan Ramps Up Production of KILIÇ Swarming Autonomous Underwater Vehicles",
+       "he": "חברת Aselsan מגבירה את קצב הייצור של כלי שיט תת-מימיים אוטונומיים מדגם KILIÇ"
+      },
+      "prev_summary": {
+       "en": "Aselsan announced the acceleration of production for its KILIÇ swarming autonomous underwater vehicles designed for anti-submarine warfare.",
+       "he": "חברת ״אסלסאן״ הטורקית הודיעה על האצת ייצור הכשב״מים (כלי שיט בלתי מאוישים) האוטונומיים מדגם KILIÇ המיועדים ללוחמה נגד צוללות."
+      },
+      "new_info": {
+       "en": "Turkish Naval Forces Commander Admiral Ercüment Tatlıoğlu conducted an official inspection of the KILIÇ production lines during a facility visit.",
+       "he": "מפקד הצי הטורקי, אדמירל ארג׳ומנט טטליאולו, ערך ביקור רשמי במתקני החברה וסקר מקרוב את קווי הייצור הסדרתי של הכשב״מים."
+      }
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full verified items across air, aerial, strike, and naval domains.",
+     "Country focus: Germany (A1), France (B1), South Korea (C1, C2), Turkey (D1), USA (A2, D2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים מאומתים בתחומי אוויר, פלטפורמות אוויריות, תקיפה וימית.",
+     "מיקוד מדינות: גרמניה (A1), צרפת (B1), דרום קוריאה (C1, C2), טורקיה (D1), ארה״ב (A2, D2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor NATO Patriot replenishment deliveries to European allies following recent Ukrainian transfers.",
+     "Track further flight test milestones for AI-enabled navigation software on French combat aircraft.",
+     "Observe operational deployment timelines for Aselsan KILIÇ swarming AUVs in Turkish naval exercises.",
+     "Follow trilateral security responses from Washington, Seoul, and Tokyo regarding North Korean missile launches."
+    ],
+    "he": [
+     "מעקב אחר משלוחי חידוש מלאי טילי Patriot של נאט״ו לבעלות ברית אירופיות בעקבות העברות קודמות לאוקראינה.",
+     "מעקב אחר אבני דרך נוספות בניסויי טיסה של תוכנת ניווט מבוססת בינה מלאכותית במטוסי קרב צרפתיים.",
+     "בחינת ציר הזמן לפריסה מבצעית של כלי שייט תת-ימיים אוטונומיים מסדרת KILIÇ של Aselsan בתרגילי הצי הטורקי.",
+     "מעקב אחר תגובות ביטחוניות תלת-צדדיות מצד וושינגטון, סאול וטוקיו בנוגע לשיגורי הטילים הצפון-קוריאניים."
+    ]
+   },
+   "edition_key": "2026-12-10-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/Sweden-joins-NATO-coalition-for-enhanced-Patriot-GEM-T-missile-procurement.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Patriot air defense launcher deployment.",
+     "caption_he": "פריסת משגר הגנה אווירית פטריוט.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: דפנס אינדסטרי איירופ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the nato support and procurement agency (nspa) has announced that sweden has joined a coalition of nations",
+     "context_reason": "Article photo matched keywords: nato, patriot, the, procurement",
+     "dimensions": "901x675",
+     "local_src": "img/2026-12-10-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3974.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "VICTOR V3 passive drone detection system.",
+     "caption_he": "מערכת גילוי רחפנים פסיבית מסוג VICTOR V3.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ohio firm’s passive drone detector joins pentagon’s marketplace",
+     "context_reason": "Article photo matched keywords: detector, joins, passive, marketplace",
+     "dimensions": "1400x1100",
+     "local_src": "img/2026-12-10-1400/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3973.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "French Mirage 2000D configured for AI flight tests.",
+     "caption_he": "מטוס Mirage 2000D צרפתי המוגדר לניסויי טיסה בבינה מלאכותית.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "france starts ai flight tests on modified mirage 2000ds",
+     "context_reason": "Article photo matched keywords: tests, 2000d, modified, flight",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-10-1400/B1.jpg"
+    },
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3971.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Hanwha armored vehicle prototype showcase in Changwon.",
+     "caption_he": "הצגת אב-טיפוס רכב משוריין של חברת Hanwha בצנגוון.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "hanwha rolls out seven new armored vehicle prototypes",
+     "context_reason": "Article photo matched keywords: hanwha, armored, prototypes, seven",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-10-1400/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2025/08/AFP__20230218__AR-20230218192445_KINQ1_JK3_0450-1_192442636__v1__HighRes__NKoreaFire-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Missile launch monitoring in the region.",
+     "caption_he": "מעקב אחר שיגורי טילים באזור.",
+     "credit_en": "Photo: AFP via Getty",
+     "credit_he": "תמונה: AFP דרך גטי",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, korea",
+     "dimensions": "1600x1061",
+     "local_src": "img/2026-12-10-1400/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/06/Aselsan-Kilic-Kamikaze-Drone.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Aselsan KILIÇ autonomous underwater vehicle.",
+     "caption_he": "כלי שייט תת-ימי אוטונומי מדגם KILIÇ של חברת Aselsan.",
+     "credit_en": "Photo: Naval News / Aselsan",
+     "credit_he": "תמונה: נאוואל ניוז / אסלסאן",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "aselsan scales up serial production of kiliç autonomous underwater vehicles",
+     "context_reason": "Article photo matched keywords: autonomous, naval, vehicles, production",
+     "dimensions": "1600x997",
+     "local_src": "img/2026-12-10-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-10-1300": {
    "date": "2026-12-10",
    "slot": "1300",
@@ -18872,6 +19496,10 @@
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/09/turbine-generators-us-nuclear-warships/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/leonardo-us-navy-turbine-generator/"
       }
      ],
      "geo": {
@@ -18897,7 +19525,29 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "The Defense Post"
+     "photo_outlet": "The Defense Post",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-10-1400"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Leonardo DRS has been chosen as a production source for turbine generators for the U.S. Naval Reactors Program. The contract will support the construction of nuclear-powered submarines and aircraft carriers.",
+      "Leonardo DRS has been chosen as an additional production source for turbine generators supporting the U.S. Naval Reactors Program, providing critical power components for nuclear-powered submarines and aircraft carriers.",
+      "The selection integrates Leonardo DRS into the specialized industrial base supplying high-reliability turbine generators for Columbia-class ballistic missile submarines and Virginia-class attack submarines. This award expands manufacturing redundancy for the U"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Leonardo DRS Selected as Additional Turbine Generator Source for U.S. Navy Nuclear Fleet",
+        "he": "חברת Leonardo DRS נבחרה כמקור נוסף לייצור מחוללי טורבינות עבור הצי הגרעיני של צי ארה״ב"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-10-1400"
+      }
+     ]
     },
     {
      "id": "A4",
