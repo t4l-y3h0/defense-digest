@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-0700",
+ "updated_at": "2026-12-10-0900",
  "dates": [
+  "2026-12-10-0900",
   "2026-12-10-0700",
   "2026-12-10-0600",
   "2026-12-10-0500",
@@ -4978,6 +4979,247 @@
   }
  ],
  "digests": {
+  "2026-12-10-0900": {
+   "date": "2026-12-10",
+   "slot": "0900",
+   "wstart": "2026-12-10T06:03:00Z",
+   "wend": "2026-12-10T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Quantum Tencore Industries begins production of TerMIT UGVs in Germany for Ukraine.",
+      "Hypersonica and Magellan Aerospace form strategic partnership for Canadian hypersonic development.",
+      "Pentagon adopts 'incorrect targeting' terminology following F-16 friendly-fire incident."
+     ],
+     "he": [
+      "חברת Quantum Tencore Industries החלה בייצור כלי רכב קרקעיים בלתי מאוישים מסוג TerMIT בגרמניה עבור אוקראינה.",
+      "חברת Hypersonica ו-Magellan Aerospace הקימו שותפות אסטרטגית לפיתוח יכולות היפר-קוליות בקנדה.",
+      "הפנטגון אימץ את המונח 'יעד שגוי' (incorrect targeting) בעקבות תקרית הירי הדו-צדדי במטוס F-16."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Unmanned Ground Vehicle",
+     "typeHe": "כלי רכב קרקעי בלתי מאויש",
+     "h": {
+      "en": "Quantum Tencore Industries Begins TerMIT UGV Production in Germany",
+      "he": "חברת Quantum Tencore Industries החלה בייצור כלי רכב קרקעיים בלתי מאוישים מסוג TerMIT בגרמניה"
+     },
+     "s": {
+      "en": "The German-Ukrainian joint venture has initiated production of TerMIT UGVs to fulfill an initial order of 2,000 units for the Ukrainian Armed Forces. This move marks a significant expansion of domestic production capacity for autonomous ground systems in Germany.",
+      "he": "מיזם משותף גרמני-אוקראיני החל בייצור כלי רכב קרקעיים בלתי מאוישים מסוג TerMIT כדי לעמוד בהזמנה ראשונית של 2,000 יחידות עבור צבא אוקראינה. מהלך זה מסמן הרחבה משמעותית של כושר הייצור המקומי למערכות קרקעיות אוטונומיות בגרמניה."
+     },
+     "what": {
+      "en": "Quantum Tencore Industries (QTI), a partnership between Quantum Systems and Tencore, has commenced manufacturing of the TerMIT UGV platform. The production line in Germany is currently focused on delivering 2,000 units to support Ukrainian frontline logistics and tactical operations.",
+      "he": "חברת Quantum Tencore Industries, מיזם משותף של Quantum Systems ו-Tencore, החלה בייצור פלטפורמת ה-TerMIT. קו הייצור בגרמניה מתמקד כעת באספקת 2,000 יחידות לתמיכה בלוגיסטיקה קדמית ובפעולות טקטיות של צבא אוקראינה."
+     },
+     "figs": {
+      "seller": "Quantum Tencore Industries",
+      "buyer": "Ukraine",
+      "item": "TerMIT UGV",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Quantum Tencore Industries · buyer: Ukraine · item: TerMIT UGV · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: Quantum Tencore Industries · רוכש/מפעיל: Ukraine · מערכת/פרויקט: TerMIT UGV · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The scaling of UGV production in Europe addresses the critical need for autonomous logistics and force multiplication in high-intensity conflict zones.",
+      "he": "הרחבת הייצור של כלי רכב בלתי מאוישים באירופה נותנת מענה לצורך הקריטי בלוגיסטיקה אוטונומית ובהכפלת כוח באזורי לחימה בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "Quantum Systems maintains strong technological ties with Israeli defense innovation ecosystems regarding sensor integration.",
+      "he": "לחברת Quantum Systems קשרים טכנולוגיים הדוקים עם אקו-סיסטם החדשנות הביטחונית בישראל בתחום שילוב חיישנים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/quantum-tencore-industries-beginnt-mit-ugv-produktion-in-deutschland/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "TerMIT UGV",
+       "name_he": "TerMIT UGV",
+       "manufacturer": "Quantum Tencore Industries",
+       "country": "Germany/Ukraine",
+       "category_en": "Unmanned Ground Vehicle",
+       "category_he": "כלי רכב קרקעי בלתי מאויש",
+       "specs_en": "Modular autonomous platform designed for logistics and tactical support.",
+       "specs_he": "פלטפורמה אוטונומית מודולרית המיועדת ללוגיסטיקה ותמיכה טקטית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/TERMIT-UGV_Bild_QTI.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt",
+     "photo_credit_he": "תמונה: Hartpunkt",
+     "photo_caption_en": "TerMIT UGV production facility.",
+     "photo_caption_he": "מתקן ייצור של TerMIT UGV.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Hypersonic Weapons",
+     "typeHe": "נשק היפר-קולי",
+     "h": {
+      "en": "Hypersonica and Magellan Aerospace Partner for Hypersonic Development",
+      "he": "חברת Hypersonica ו-Magellan Aerospace משתפות פעולה בפיתוח נשק היפר-קולי"
+     },
+     "s": {
+      "en": "German startup Hypersonica has signed an MOU with Canada's Magellan Aerospace to establish industrial capabilities for sovereign hypersonic weapon development. The partnership aims to leverage Canadian manufacturing for advanced strike technologies.",
+      "he": "חברת ההזנק הגרמנית Hypersonica חתמה על מזכר הבנות עם חברת Magellan Aerospace הקנדית להקמת יכולות תעשייתיות לפיתוח נשק היפר-קולי ריבוני. השותפות נועדה למנף את הייצור הקנדי עבור טכנולוגיות תקיפה מתקדמות."
+     },
+     "what": {
+      "en": "The agreement focuses on creating a framework for the development and production of hypersonic strike systems, combining German R&D expertise with Canadian industrial infrastructure.",
+      "he": "ההסכם מתמקד ביצירת מסגרת לפיתוח וייצור מערכות תקיפה היפר-קוליות, תוך שילוב מומחיות מחקר ופיתוח גרמנית עם תשתית תעשייתית קנדית."
+     },
+     "figs": {
+      "seller": "Hypersonica",
+      "buyer": "Canada",
+      "item": "Hypersonic Strike R&D",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Hypersonica · buyer: Canada · item: Hypersonic Strike R&D · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: Hypersonica · רוכש/מפעיל: Canada · מערכת/פרויקט: Hypersonic Strike R&D · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "This partnership signals a growing trend of international collaboration in the hypersonic domain to counter emerging global threats.",
+      "he": "שותפות זו מסמנת מגמה גוברת של שיתוף פעולה בינלאומי בתחום ההיפר-קולי כדי להתמודד עם איומים גלובליים מתהווים."
+     },
+     "israel": {
+      "en": "Israel remains a global leader in hypersonic defense and interceptor technology, often consulted on such international frameworks.",
+      "he": "ישראל נותרה מובילה עולמית בטכנולוגיית הגנה ויירוט היפר-קולית, ולעיתים קרובות מתייעצים איתה במסגרות בינלאומיות מסוג זה."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/deep-strike-hypersonica-und-magellan-wollen-kooperieren/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0900__c1",
+       "name_en": "Hypersonic Strike R&D",
+       "name_he": "Hypersonic Strike R&D (נשק היפר-קולי)",
+       "manufacturer": "Hypersonica",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Hypersonica · buyer: Canada · item: Hypersonic Strike R&D · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+       "specs_he": "יצרן/ספק: Hypersonica · רוכש/מפעיל: Canada · מערכת/פרויקט: Hypersonic Strike R&D · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Magellan_Hypersonica_MoU.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Hartpunkt",
+     "photo_credit_he": "תמונה: Hartpunkt",
+     "photo_caption_en": "Hypersonica strategic partnership announcement.",
+     "photo_caption_he": "הודעה על שותפות אסטרטגית של Hypersonica.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string ״״ and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted.",
+     "Country focus: Germany (B1, C1), Ukraine (B1, A3), USA (A2), Canada (C1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (B1, C1), אוקראינה (B1, A3), ארה״ב (A2), קנדה (C1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor USSF space-based interceptor test progress for 2027.",
+     "Track MilDef leadership restructuring impact on international IT hardware supply.",
+     "Observe further developments in German-Ukrainian UGV production scaling.",
+     "Watch for additional Pentagon terminology shifts in operational reporting."
+    ],
+    "he": [
+     "מעקב אחר התקדמות ניסוי המיירטים מבוססי החלל של ה-USSF לשנת 2027.",
+     "מעקב אחר השפעת ארגון מחדש בהנהגת MilDef על אספקת חומרת IT בינלאומית.",
+     "מעקב אחר התפתחויות נוספות בהרחבת הייצור של כלי רכב בלתי מאוישים גרמניים-אוקראיניים.",
+     "מעקב אחר שינויים נוספים בטרמינולוגיה של הפנטגון בדיווחים מבצעיים."
+    ]
+   },
+   "edition_key": "2026-12-10-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/TERMIT-UGV_Bild_QTI.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "TerMIT UGV production facility.",
+     "caption_he": "מתקן ייצור של TerMIT UGV.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "TerMIT UGV on a test track",
+     "context_reason": "The image clearly depicts the TerMIT UGV mentioned in the headline and summary, including the manufacturer's branding.",
+     "dimensions": "1591x1080",
+     "local_src": "img/2026-12-10-0900/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Magellan_Hypersonica_MoU.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Hypersonica strategic partnership announcement.",
+     "caption_he": "הודעה על שותפות אסטרטגית של Hypersonica.",
+     "credit_en": "Photo: Hartpunkt",
+     "credit_he": "תמונה: Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Representatives from Magellan Aerospace and Hypersonica signing an MOU",
+     "context_reason": "The image shows the official signing ceremony between the two companies mentioned in the headline, which is highly relevant to the story.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-10-0900/C1.jpg"
+    }
+   }
+  },
   "2026-12-10-0700": {
    "date": "2026-12-10",
    "slot": "0700",
@@ -7378,13 +7620,14 @@
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 7,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
       "2026-12-10-0500",
       "2026-12-10-0600",
-      "2026-12-10-0800"
+      "2026-12-10-0800",
+      "2026-12-10-0900"
      ],
      "_all_countries": [
       "us"
@@ -7402,6 +7645,14 @@
        },
        "t": "Defense News",
        "edition": "2026-12-10-0800"
+      },
+      {
+       "h": {
+        "en": "Pentagon Adopts 'Incorrect Targeting' Terminology",
+        "he": "הפנטגון אימץ את המונח 'יעד שגוי' (Incorrect Targeting)"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-10-0900"
       }
      ]
     },
@@ -110314,6 +110565,14 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193622-russian-drone-attacks-on-dnipropetrovsk-region-leave-one-dead-one-injured.html"
       }
      ],
      "type": "Defense Tech",
@@ -110342,10 +110601,11 @@
       "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1796018537-369.jpeg",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-01-1000",
-      "2026-12-04-1000"
+      "2026-12-04-1000",
+      "2026-12-10-0900"
      ],
      "_all_countries": [
       "ua"
@@ -110363,6 +110623,14 @@
        },
        "t": "Ukrinform",
        "edition": "2026-12-04-1000"
+      },
+      {
+       "h": {
+        "en": "Ukrainian Air Defenses Neutralize 81 Russian Drones",
+        "he": "הגנה אווירית אוקראינית יירטה 81 כטב״מים רוסיים"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-10-0900"
       }
      ],
      "geo": {
