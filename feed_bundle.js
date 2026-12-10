@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-0600",
+ "updated_at": "2026-12-10-0700",
  "dates": [
+  "2026-12-10-0700",
   "2026-12-10-0600",
   "2026-12-10-0500",
   "2026-12-10-0400",
@@ -4977,6 +4978,515 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-0700": {
+   "date": "2026-12-10",
+   "slot": "0700",
+   "wstart": "2026-12-10T04:05:00Z",
+   "wend": "2026-12-10T05:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "South Korean startup 'The Peach' debuts ultra-low-cost cardboard UAVs at K-DEX 2026, signaling a shift toward mass-producible attritable systems.",
+      "The U.S. Navy reveals the Arizona (SSGN 803), the first Virginia-class submarine configured for guided missile strikes, significantly boosting undersea vertical launch capacity.",
+      "Pentagon officials defend the USD 1.5 trillion defense budget to Congress, arguing the cost of losing military superiority to China far outweighs current spending."
+     ],
+     "he": [
+      "חברת ההזנק הדרום-קוריאנית The Peach חושפת כטב״מים זולים במיוחד מקרטון בתערוכת K-DEX 2026, המאותתים על מעבר למערכות מתכלות בייצור המוני.",
+      "צי ארה״ב חושף את ה-Arizona (SSGN 803), הצוללת הראשונה מסדרת וירג׳יניה בתצורת טילים מונחים, המגדילה משמעותית את יכולת השיגור האנכי מתחת למים.",
+      "בכירי הפנטגון מגנים על תקציב הביטחון בסך 1.5 טריליון דולר בפני הקונגרס, בטענה שעלות אובדן העליונות הצבאית מול סין עולה בהרבה על ההוצאה הנוכחית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "קוריאה הדרומית",
+     "type": "Unmanned Aerial Systems",
+     "typeHe": "מערכות כלי טיס בלתי מאוישים",
+     "h": {
+      "en": "South Korean Startup 'The Peach' Unveils Low-Cost Cardboard UAVs at K-DEX 2026",
+      "he": "חברת ההזנק הדרום-קוריאנית The Peach חושפת כטב״מים זולים מקרטון בתערוכת K-DEX 2026"
+     },
+     "s": {
+      "en": "The Peach showcased two variants of cardboard-based unmanned aerial vehicles designed for extreme low-cost mass production and attritable mission profiles.",
+      "he": "חברת The Peach הציגה שני דגמים של כלי טיס בלתי מאוישים מבוססי קרטון, המיועדים לייצור המוני בעלות נמוכה במיוחד ולמשימות שבהן הכלי נחשב למתכלה."
+     },
+     "what": {
+      "en": "At the inaugural K-DEX 2026 exhibition in Seoul, South Korean company 'The Peach' (founded in 2020) presented its portfolio of cardboard UAVs. The company offers two distinct types, focusing on simplicity and rapid assembly. These systems are intended to provide a cost-effective solution for reconnaissance or one-way strike missions where high-end, expensive platforms are not economically viable.",
+      "he": "בתערוכת K-DEX 2026 הראשונה בסיאול, חברת The Peach הדרום-קוריאנית (שהוקמה ב-2020) הציגה את פורטפוליו הכטב״מים מקרטון שלה. החברה מציעה שני סוגים נפרדים, המתמקדים בפשטות ובהרכבה מהירה. מערכות אלו נועדו לספק פתרון חסכוני למשימות סיור או תקיפה חד-כיווניות שבהן שימוש בפלטפורמות יקרות ומתקדמות אינו כדאי מבחינה כלכלית."
+     },
+     "figs": {
+      "seller": "The Peach",
+      "buyer": "N/A (Exhibition Debut)",
+      "item": "Cardboard UAV Portfolio",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: The Peach · buyer: N/A (Exhibition Debut) · item: Cardboard UAV Portfolio · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: The Peach · רוכש/מפעיל: N/A (Exhibition Debut) · מערכת/פרויקט: Cardboard UAV Portfolio · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The emergence of cardboard drones reflects a global trend toward 'attritable' warfare, where the quantity and low cost of systems allow for high-risk operations without significant financial or strategic loss.",
+      "he": "הופעתם של כטב״מים מקרטון משקפת מגמה עולמית של לוחמה 'מתכלה' (Attritable), שבה הכמות והעלות הנמוכה של המערכות מאפשרות ביצוע מבצעים בסיכון גבוה ללא אובדן כלכלי או אסטרטגי משמעותי."
+     },
+     "israel": {
+      "en": "Israeli defense firms like Rafael and Elbit have pioneered low-cost loitering munitions; the South Korean approach to cardboard structures mirrors global interest in 'disposable' ISR and strike capabilities relevant to IDF northern border scenarios.",
+      "he": "חברות ביטחוניות ישראליות כמו רפאל ואלביט היו חלוצות בתחום החימוש המשוטט הזול; הגישה הדרום-קוריאנית למבני קרטון משקפת עניין עולמי ביכולות איסוף ותקיפה 'מתכלות' הרלוונטיות לתרחישי צה״ל בגבול הצפון."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-cardboard-drones-now-come-in-peach-flavour-foc/"
+      }
+     ],
+     "geo": {
+      "lat": 37.5665,
+      "lng": 126.978,
+      "label_en": "Seoul, South Korea",
+      "label_he": "סיאול, קוריאה הדרומית"
+     },
+     "systems": [
+      {
+       "name_en": "The Peach Cardboard UAV",
+       "name_he": "כטב״ם קרטון The Peach",
+       "manufacturer": "The Peach",
+       "country": "South Korea",
+       "category_en": "Attritable Unmanned Aerial Vehicle",
+       "category_he": "כלי טיס בלתי מאויש מתכלה",
+       "specs_en": "Cardboard airframe; modular electronics; optimized for low-cost mass production.",
+       "specs_he": "גוף מקרטון; אלקטרוניקה מודולרית; מותאם לייצור המוני בעלות נמוכה."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/PapyDrone-800-696x464.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: Asian Military Review",
+     "photo_caption_en": "Cardboard UAV designs displayed at K-DEX 2026 in Seoul.",
+     "photo_caption_he": "דגמי כטב״ם מקרטון המוצגים בתערוכת K-DEX 2026 בסיאול.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Submarines",
+     "typeHe": "צוללות",
+     "h": {
+      "en": "U.S. Navy Reveals First Virginia-class SSGN Arizona (SSGN 803)",
+      "he": "צי ארה״ב חושף את הצוללת הראשונה מסדרת וירג׳יניה בתצורת SSGN, ה-Arizona (SSGN 803)"
+     },
+     "s": {
+      "en": "The Arizona (SSGN 803) is the first Virginia-class submarine specifically configured as a guided missile platform, featuring expanded vertical launch capabilities.",
+      "he": "הצוללת אריזונה (SSGN 803) היא הראשונה מסדרת וירג׳יניה המוגדרת כפלטפורמת טילים מונחים, הכוללת יכולות שיגור אנכי מורחבות."
+     },
+     "what": {
+      "en": "Official imagery has confirmed the configuration of the USS Arizona (SSGN 803), marking its status as the first Virginia-class Guided Missile Submarine (SSGN). This variant incorporates the Virginia Payload Module (VPM), which adds four large-diameter vertical launch tubes, significantly increasing the number of Tomahawk cruise missiles or future hypersonic weapons the vessel can carry compared to standard attack variants.",
+      "he": "צילומים רשמיים אישרו את התצורה של ה-USS Arizona (SSGN 803), המציינת את מעמדה כצוללת הטילים המונחים (SSGN) הראשונה מסדרת וירג׳יניה. דגם זה כולל את מודול המטען של וירג׳יניה (VPM), המוסיף ארבעה צינורות שיגור אנכיים בקוטר גדול, מה שמגדיל משמעותית את מספר טילי השיוט מסוג טומהוק או נשק היפר-קולי עתידי שהצוללת יכולה לשאת בהשוואה לדגמי התקיפה הסטנדרטיים."
+     },
+     "figs": {
+      "seller": "General Dynamics Electric Boat / Huntington Ingalls Industries",
+      "buyer": "U.S. Navy",
+      "item": "Virginia-class SSGN (SSGN 803)",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: General Dynamics Electric Boat / Huntington Ingalls Industries · buyer: U.S. Navy · item: Virginia-class SSGN (SSGN 803) · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: General Dynamics Electric Boat / Huntington Ingalls Industries · רוכש/מפעיל: הצי האמריקני · מערכת/פרויקט: צוללת מסדרת וירג'יניה (SSGN 803) · תאריך עסקה: 10/12/2026 · תאריך דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "The transition of the Virginia class to include SSGN capabilities is critical for maintaining U.S. undersea strike volume as the aging Ohio-class SSGNs approach retirement.",
+      "he": "המעבר של סדרת וירג׳יניה לכלול יכולות SSGN הוא קריטי לשימור נפח התקיפה התת-ימי של ארה״ב, בעוד צוללות ה-SSGN המזדקנות מסדרת אוהיו מתקרבות להוצאה משירות."
+     },
+     "israel": {
+      "en": "Israel's Dolphin-II class submarines also emphasize multi-role strike capabilities; the U.S. shift toward higher-volume vertical launch systems is a technical trend monitored by the Israeli Navy for future underwater platform requirements.",
+      "he": "צוללות ה-Dolphin-II של ישראל מדגישות גם הן יכולות תקיפה רב-משימתיות; המעבר האמריקני למערכות שיגור אנכי בנפח גבוה הוא מגמה טכנולוגית הנבחנת על ידי חיל הים הישראלי עבור דרישות פלטפורמה תת-ימיות עתידיות."
+     },
+     "src": [
+      {
+       "t": "X (KomissarWhipla)",
+       "u": "https://x.com/KomissarWhipla/status/2130876568373260531"
+      }
+     ],
+     "geo": {
+      "lat": 41.3497,
+      "lng": -72.0775,
+      "label_en": "Groton, Connecticut, USA",
+      "label_he": "גרוטון, קונטיקט, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-class SSGN",
+       "name_he": "צוללת וירג׳יניה בתצורת SSGN",
+       "manufacturer": "General Dynamics Electric Boat",
+       "country": "USA",
+       "category_en": "Nuclear-Powered Guided Missile Submarine",
+       "category_he": "צוללת טילים מונחים מונעת גרעינית",
+       "specs_en": "Includes Virginia Payload Module (VPM); capacity for 28+ additional large-diameter missiles.",
+       "specs_he": "כוללת את מודול המטען של וירג׳יניה (VPM); קיבולת ל-28+ טילים נוספים בקוטר גדול."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZJhCMNbMAAlbYa.jpg",
+     "photo_outlet": "X (KomissarWhipla)",
+     "photo_credit_en": "Photo: @USN_Submariner via X",
+     "photo_credit_he": "תמונה: @USN_Submariner דרך X",
+     "photo_caption_en": "The first Virginia-class SSGN, Arizona (SSGN 803).",
+     "photo_caption_he": "הצוללת הראשונה מסדרת וירג׳יניה בתצורת SSGN, אריזונה (SSGN 803).",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Defense Budget",
+     "typeHe": "תקציב ביטחון",
+     "h": {
+      "en": "UPDATE: Pentagon Defends USD 1.5 Trillion Budget as Essential to Prevent Economic Loss to China",
+      "he": "עדכון: הפנטגון מגן על הצעת תקציב בסך 1.5 טריליון דולר ומגדיר אותה חיונית למניעת הפסד כלכלי לסין"
+     },
+     "s": {
+      "en": "Following the rejection of the 'Department of War' rebranding, the Pentagon argued that the USD 1.5 trillion budget is a necessary cost to avoid catastrophic economic damage from losing military parity with China.",
+      "he": "בעקבות דחיית מהלך המיתוג מחדש כ'מחלקת המלחמה', טען הפנטגון כי תקציב בסך 1.5 טריליון דולר הוא מחיר הכרחי למניעת נזק כלכלי הרסני כתוצאה מאובדן השוויון הצבאי מול סין."
+     },
+     "what": {
+      "en": "Pentagon leadership informed Congress that while the USD 1.5 trillion budget is unprecedented, it represents a strategic investment. They argued that the economic fallout of China achieving military dominance in the Indo-Pacific would cost the U.S. economy far more than the current defense expenditure. This justification aims to secure funding despite the failure of the symbolic rebranding effort.",
+      "he": "צמרת הפנטגון הודיעה לקונגרס כי אף שתקציב בסך 1.5 טריליון דולר הוא חסר תקדים, מדובר בהשקעה אסטרטגית. בכירי המשרד טענו כי ההשלכות הכלכליות של השגת עליונות צבאית סינית באזור האינדו-פסיפי יעלו לכלכלת ארה״ב הרבה יותר מהוצאות הביטחון הנוכחיות. הצדקה זו נועדה להבטיח את אישור המימון, למרות כישלון מהלך המיתוג מחדש הסמלי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Government",
+      "item": "Defense Budget Justification",
+      "val": "USD 1.5T",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: U.S. Government · item: Defense Budget Justification · val: USD 1.5T · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: U.S. Government · מערכת/פרויקט: Defense Budget Justification · היקף: USD 1.5T · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+     },
+     "why": {
+      "en": "The shift in rhetoric from purely military capability to economic survival highlights the increasing integration of national security and global economic stability in U.S. strategic planning.",
+      "he": "השינוי ברטוריקה – משיח על יכולת צבאית טהורה להתמקדות בהישרדות כלכלית – מדגיש את הזיקה הגוברת בין ביטחון לאומי ליציבות כלכלית גלובלית בתכנון האסטרטגי של ארה״ב."
+     },
+     "israel": {
+      "en": "A stable and well-funded U.S. defense budget is vital for continued Foreign Military Financing (FMF) and joint R&D projects with Israel, particularly in missile defense and AI.",
+      "he": "תקציב ביטחון אמריקני יציב וממומן היטב חיוני להמשך תוכנית הסיוע הביטחוני (FMF) ולפרויקטים משותפים של מחקר ופיתוח (מו״פ) עם ישראל, בייחוד בתחומי ההגנה מפני טילים והבינה המלאכותית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-department-of-war-says-losing-edge-to-china-would-cost-far-more-than-1-5-trillion-budget/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8719,
+      "lng": -77.0563,
+      "label_en": "The Pentagon, Arlington, VA, USA",
+      "label_he": "הפנטגון, ארלינגטון, וירג׳יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0700__a2",
+       "name_en": "Defense Budget Justification",
+       "name_he": "Defense Budget Justification (תקציב ביטחון)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: U.S. Government · item: Defense Budget Justification · val: USD 1.5T · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: U.S. Government · מערכת/פרויקט: Defense Budget Justification · היקף: USD 1.5T · תאריך: 2026-12-09 · דיווח: 2026-12-09"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/Lockheed-Martin-CEO-says-F-35-framework-backs-decade-of-production-and-850-U.S.-jets.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "photo_caption_en": "The Pentagon argues that high defense spending is necessary to maintain a competitive edge.",
+     "photo_caption_he": "הפנטגון טוען כי הוצאות ביטחון גבוהות נחוצות כדי לשמור על יתרון תחרותי.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Infrastructure",
+     "typeHe": "תשתית",
+     "h": {
+      "en": "Eighteen U.S. States Submit Proposals for New Strategic Military Base Locations",
+      "he": "שמונה-עשרה מדינות בארה״ב הגישו הצעות למיקומם של בסיסים צבאיים אסטרטגיים חדשים"
+     },
+     "s": {
+      "en": "The Pentagon has received approximately 36 site nominations from 18 states competing to host a new U.S. military base.",
+      "he": "הפנטגון קיבל כ-36 הצעות לאתרים מ-18 מדינות המתחרות על אירוח בסיס צבאי אמריקני חדש."
+     },
+     "what": {
+      "en": "Officials from 18 U.S. states, representing both political parties, have nominated sites for a new base competition. The Pentagon is reviewing these proposals as part of a broader effort to modernize and redistribute strategic assets to enhance domestic resilience and operational readiness.",
+      "he": "בכירים מ-18 מדינות בארה״ב, המייצגים את שתי המפלגות, הגישו הצעות לאתרים במסגרת התחרות להקמת בסיס חדש. הפנטגון בוחן הצעות אלו כחלק ממאמץ נרחב למודרניזציה ולחלוקה מחדש של נכסים אסטרטגיים, במטרה להגביר את החוסן הפנימי ואת המוכנות המבצעית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Department of Defense",
+      "item": "New Base Site Nominations",
+      "val": "36 sites",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-09",
+      "en": "buyer: U.S. Department of Defense · item: New Base Site Nominations · val: 36 sites · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+      "he": "רוכש/מפעיל: משרד ההגנה האמריקני · מערכת/פרויקט: מועמדות לאתרי בסיסים חדשים · היקף: 36 אתרים · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+     },
+     "why": {
+      "en": "The establishment of new bases often signals a shift in strategic focus, such as increased emphasis on space operations, cyber defense, or rapid deployment capabilities.",
+      "he": "הקמת בסיסים חדשים מאותתת לעיתים קרובות על שינוי במיקוד האסטרטגי, כגון מתן דגש מוגבר על מבצעים בחלל, הגנת סייבר או יכולות פריסה מהירה."
+     },
+     "israel": {
+      "en": "U.S. base infrastructure modernization often includes facilities for joint training and prepositioned stocks (WRSA-I) that are critical for Israeli security during emergencies.",
+      "he": "מודרניזציה של תשתיות הבסיסים בארה״ב כוללת לעיתים קרובות מתקנים לאימונים משותפים ומאגרי חירום מראש (WRSA-I), החיוניים לביטחון ישראל בעת חירום."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0700__a3",
+       "name_en": "New Base Site Nominations",
+       "name_he": "New Base Site Nominations (תשתית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: U.S. Department of Defense · item: New Base Site Nominations · val: 36 sites · deal_date: 2026-12-09 · rep_date: 2026-12-09",
+       "specs_he": "רוכש/מפעיל: משרד ההגנה האמריקני · מערכת/פרויקט: מועמדות לאתרי בסיסים חדשים · היקף: 36 אתרים · תאריך עסקה: 09/12/2026 · תאריך דיווח: 09/12/2026"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/10055178-e1793217680853-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "The Pentagon is evaluating sites for a new military base.",
+     "photo_caption_he": "הפנטגון בוחן אתרים להקמת בסיס צבאי חדש.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Geopolitics",
+     "typeHe": "גיאופוליטיקה",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Zelenskyy warns of escalating global tensions as Russia deepens ties with Iran and North Korea.",
+      "he": "בקצרה: זלנסקי מזהיר מפני הסלמת המתיחות העולמית, בעוד רוסיה מעמיקה את קשריה עם איראן וצפון קוריאה."
+     },
+     "s": {
+      "en": "President Zelenskyy stated that Russia's increasing cooperation with American adversaries is escalating conflicts in both Ukraine and the Middle East.",
+      "he": "הנשיא זלנסקי הצהיר כי שיתוף הפעולה הגובר של רוסיה עם יריבותיה של ארה״ב מסלים את העימותים הן באוקראינה והן במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308179793.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 50.5013,
+      "lng": 30.5839,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0700__a4",
+       "name_en": "Geopolitics",
+       "name_he": "גיאופוליטיקה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted.",
+     "Country focus: South Korea (K-DEX 2026), USA (Acquisition/Naval).",
+     "Deduplication: Skipped 'Incorrect Targeting' story as it was already covered in the previous edition."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: קוריאה הדרומית (K-DEX 2026), ארה״ב (רכש/צי).",
+     "מניעת כפילויות: הושמט הסיפור על 'Incorrect Targeting' מאחר שכבר כוסה במהדורה הקודמת."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Selection process for the new U.S. military base and its primary mission focus.",
+     "Operational testing of the Virginia-class SSGN Arizona's payload module.",
+     "Potential export of South Korean cardboard UAV technology to Eastern Europe.",
+     "Congressional response to the Pentagon's USD 1.5 trillion economic justification."
+    ],
+    "he": [
+     "תהליך הבחירה של הבסיס הצבאי האמריקני החדש והתמקדות המשימה העיקרית שלו.",
+     "ניסויים מבצעיים של מודול המטען בצוללת ה-SSGN אריזונה מסדרת וירג׳יניה.",
+     "פוטנציאל ייצוא של טכנולוגיית הכטב״ם מקרטון הדרום-קוריאנית למזרח אירופה.",
+     "תגובת הקונגרס להצדקה הכלכלית של הפנטגון לתקציב של 1.5 טריליון דולר."
+    ]
+   },
+   "edition_key": "2026-12-10-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/PapyDrone-800-696x464.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Cardboard UAV designs displayed at K-DEX 2026 in Seoul.",
+     "caption_he": "דגמי כטב״ם מקרטון המוצגים בתערוכת K-DEX 2026 בסיאול.",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "PapyDrone-800 cardboard UAV prototype",
+     "context_reason": "The image directly depicts the cardboard UAV system described in the article headline and summary.",
+     "dimensions": "696x464",
+     "local_src": "img/2026-12-10-0700/B1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZJhCMNbMAAlbYa.jpg",
+     "outlet": "X (KomissarWhipla)",
+     "caption_en": "The first Virginia-class SSGN, Arizona (SSGN 803).",
+     "caption_he": "הצוללת הראשונה מסדרת וירג׳יניה בתצורת SSGN, אריזונה (SSGN 803).",
+     "credit_en": "Photo: @USN_Submariner via X",
+     "credit_he": "תמונה: @USN_Submariner דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Virginia-class submarine hull section under construction",
+     "context_reason": "The image shows a Virginia-class submarine hull section in a shipyard, which is directly relevant to the construction and configuration of the SSGN 803.",
+     "dimensions": "929x929",
+     "local_src": "img/2026-12-10-0700/D1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/Lockheed-Martin-CEO-says-F-35-framework-backs-decade-of-production-and-850-U.S.-jets.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The Pentagon argues that high defense spending is necessary to maintain a competitive edge.",
+     "caption_he": "הפנטגון טוען כי הוצאות ביטחון גבוהות נחוצות כדי לשמור על יתרון תחרותי.",
+     "credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "F-35 Lightning II fighter jet in flight",
+     "context_reason": "The image depicts a U.S. F-35 fighter jet, which is a core component of the Pentagon's military modernization and budget priorities discussed in the article.",
+     "dimensions": "1200x827",
+     "local_src": "img/2026-12-10-0700/A2.jpg"
+    },
+    "A3": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/10055178-e1793217680853-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "The Pentagon is evaluating sites for a new military base.",
+     "caption_he": "הפנטגון בוחן אתרים להקמת בסיס צבאי חדש.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Two individuals in suits inside a military vehicle",
+     "context_reason": "The image shows officials inspecting military hardware, which is contextually relevant to defense procurement and base infrastructure discussions.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-10-0700/A3.jpg"
+    },
+    "A4": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308179793.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Russia escalates global tensions by deepening ties with American adversaries, Zelenskyy says",
+     "caption_he": "בקצרה: זלנסקי מזהיר מפני הסלמת המתיחות העולמית, בעוד רוסיה מעמיקה את קשריה עם איראן וצפון קוריאה.",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "President Volodymyr Zelenskyy",
+     "context_reason": "The image features the primary subject of the story, President Zelenskyy, whose statements are the focus of the article.",
+     "dimensions": "1600x1042",
+     "local_src": "img/2026-12-10-0700/A4.jpg"
+    }
+   }
+  },
   "2026-12-10-0600": {
    "date": "2026-12-10",
    "slot": "0600",
@@ -21441,6 +21951,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/pentagon/2026/12/09/military-acquisition-reforms-risk-keeping-old-system-under-a-new-label-gao-says/"
       }
      ],
      "geo": {
@@ -21470,7 +21984,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-10-0700"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "A new Government Accountability Office (GAO) report warns that institutional inertia risks perpetuating traditional, program-centric weapon acquisition practices under new organizational labels across the Department of Defense.",
+      "A new GAO report suggests that military plans to overhaul weapons acquisition may fail to address core issues, potentially keeping the old system under new labels.",
+      "The Government Accountability Office (GAO) has released a critical assessment of the U.S. military's ongoing acquisition reform efforts. The report warns that without fundamental changes to oversight and accountability, the services risk implementing the same "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "GAO Warns Pentagon Acquisition Reforms Risk Rebranding Existing Inefficiencies",
+        "he": "משרד מבקר המדינה האמריקני (GAO) מזהיר: הרפורמות ברכש הביטחוני עלולות להסתכם במיתוג מחדש של כשלים קיימים"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-10-0700"
+      }
+     ]
     },
     {
      "id": "C3",
