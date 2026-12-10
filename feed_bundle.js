@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-1200",
+ "updated_at": "2026-12-10-1300",
  "dates": [
+  "2026-12-10-1300",
   "2026-12-10-1200",
   "2026-12-10-1130",
   "2026-12-10-1000",
@@ -4982,6 +4983,653 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-1300": {
+   "date": "2026-12-10",
+   "slot": "1300",
+   "wstart": "2026-12-10T10:03:00Z",
+   "wend": "2026-12-10T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Plans Multi-Year Defense Budget Increase to USD 56.5 Billion to Expand Local Munitions Production",
+      "U.S. Navy Exercises USD 3.95 Billion F-35 Fleet Logistics Option with Lockheed Martin Through 2027",
+      "U.S. Army Expands L3Harris Tactical Radio Foreign Military Sales Contract by USD 6 Billion",
+      "Turkish Air Force Pilots Complete First Solo Eurofighter Typhoon Flights in UK Ahead of Deliveries"
+     ],
+     "he": [
+      "ישראל מתכננת להגדיל את תקציב הביטחון הרב-שנתי ל-56.5 מיליארד דולר לצורך הרחבת ייצור החימוש המקומי",
+      "צי ארה״ב מימש אופציה בשווי 3.95 מיליארד דולר מול לוקהיד מרטין לתמיכה לוגיסטית בצי מטוסי ה-F-35 עד 2027",
+      "צבא ארה״ב הרחיב ב-6 מיליארד דולר את החוזה לאספקת מכשירי קשר טקטיים של L3Harris עבור מכירות צבאיות לחו״ל (FMS)",
+      "טייסי חיל האוויר הטורקי השלימו טיסות סולו ראשונות על מטוסי אירופייטר טייפון בבריטניה לקראת מסירתם"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Budget & Strategy",
+     "typeHe": "תקציב ואסטרטגיה ביטחונית",
+     "h": {
+      "en": "Israel Plans Multi-Year Defense Budget Increase to USD 56.5 Billion to Expand Local Munitions Production",
+      "he": "ישראל מתכננת להגדיל את תקציב הביטחון הרב-שנתי ל-56.5 מיליארד דולר לצורך הרחבת ייצור החימוש המקומי"
+     },
+     "s": {
+      "en": "Israel's incoming political coalition plans to increase annual defense spending to 185 billion ILS (USD 56.5 billion). The expansion focuses on securing sovereign weapons stockpiles and accelerating domestic industrial manufacturing.",
+      "he": "הקואליציה הנכנסת בישראל מתכננת להגדיל את תקציב הביטחון השנתי ל-185 מיליארד ש״ח (כ-56.5 מיליארד דולר). ההרחבה מתמקדת בהבטחת מלאי חימוש ריבוני ובהאצת הייצור התעשייתי המקומי."
+     },
+     "what": {
+      "en": "Israel's new government plan mandates a substantial increase in military funding to 185 billion ILS (USD 56.5 billion) over a multi-year timeline. The framework prioritizes expanding domestic procurement from defense primes including IAI, Rafael, and Elbit Systems, reducing foreign supply chain bottlenecks, and expanding air defense and strike inventories following extended regional combat operations.",
+      "he": "תכנית הממשלה החדשה בישראל מורה על הגדלה משמעותית של התקציב הביטחוני ל-185 מיליארד ש״ח (כ-56.5 מיליארד דולר) בפריסה רב-שנתית. המתווה מתעדף את הרחבת הרכש המקומי מהתעשיות הביטחוניות המובילות, בהן התעשייה האווירית, רפאל ואלביט מערכות, לצד צמצום צווארי בקבוק בשרשרת האספקה הזרה והגדלת מלאי ההגנה האווירית והתקיפה בעקבות הלחימה האזורית הממושכת."
+     },
+     "figs": {
+      "seller": "Israeli Defense Industry (IAI, Rafael, Elbit Systems)",
+      "buyer": "Israel Ministry of Defense",
+      "item": "Multi-year defense capability, local munitions production, and air defense inventory expansion",
+      "val": "USD 56.5B (185B ILS)",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Israeli Defense Industry (IAI, Rafael, Elbit Systems) · buyer: Israel Ministry of Defense · item: Multi-year defense capability, local munitions production, and air defense inventory expansion · val: USD 56.5B (185B ILS) · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: תעשיות הביטחון הישראליות (IAI, רפאל, אלביט מערכות) · קונה: משרד הביטחון הישראלי · פריט: יכולת ביטחונית רב-שנתית, ייצור תחמושת מקומי והרחבת מלאי ההגנה האווירית · ערך: 56.5 מיליארד דולר (185 מיליארד ש״ח) · תאריך עסקה: 10/12/2026 · תאריך דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "The unprecedented budget growth guarantees long-term capital backing for Israeli defense primes to build scalable automated production lines for guided munitions, interceptors, and autonomous combat assets.",
+      "he": "הגידול חסר התקדים בתקציב מבטיח גב כלכלי ארוך טווח לתעשיות הביטחוניות בישראל, לצורך הקמת קווי ייצור אוטומטיים בעלי יכולת הרחבה (scalable) עבור חימוש מונחה, מיירטים ואמצעי לחימה אוטונומיים."
+     },
+     "israel": {
+      "en": "Directly drives domestic defense industrial capacity, funding major programs across IAI, Rafael, and Elbit Systems.",
+      "he": "המהלך מניע ישירות את יכולת הייצור של התעשייה הביטחונית המקומית ומממן פרויקטים מרכזיים בתעשייה האווירית, רפאל ואלביט מערכות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/israels-raise-defense-budget/"
+      }
+     ],
+     "geo": {
+      "lat": 32.052,
+      "lng": 34.752,
+      "label_en": "Ministry of Defense HQ, Tel Aviv, Israel",
+      "label_he": "קריאת משרד הביטחון, תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Iron Dome / David's Sling / Arrow 3",
+       "name_he": "כיפת ברזל / קלע דוד / חץ 3",
+       "manufacturer": "Rafael / IAI",
+       "country": "Israel",
+       "category_en": "Multi-Layered Air and Missile Defense Network",
+       "category_he": "מערך הגנה אווירית ונגד טילים רב-שכבתי",
+       "specs_en": "Integrated multi-tier operational interceptors covering short-range rockets to exo-atmospheric ballistic missiles.",
+       "specs_he": "מיירטים מבצעיים בשילוב רב-שכבתי המכסים מרוקטות לטווח קצר ועד טילים בליסטיים מחוץ לאטמוספירה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2024/09/AFP__20240727__MEI-Palestine-WBM-PWPAIS-20240726-030__v1__HighRes__PalestiniansWeekl-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Defense Post via Israeli MoD",
+     "photo_credit_he": "תמונה: דפנס פוסט דרך משרד הביטחון",
+     "photo_caption_en": "IDF military capabilities undergoing multi-year strategic expansion.",
+     "photo_caption_he": "יכולותיו הצבאיות של צה״ל עוברות תהליך של התרחבות אסטרטגית רב-שנתית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-25-2200",
+      "id": "A1",
+      "uid": "2026-11-25-2200__A1",
+      "date": "2026-11-25",
+      "h": {
+       "en": "Israel Increases Defense Budget by USD 5 Billion Amid Funding Concerns",
+       "he": "ישראל מגדילה את תקציב הביטחון ב-5 מיליארד דולר על רקע חששות מהמשך המימון"
+      },
+      "prev_summary": {
+       "en": "The Israeli government approved a USD 5 billion increase to its defense budget to sustain ongoing military operations.",
+       "he": "ממשלת ישראל אישרה הגדלה של 5 מיליארד דולר בתקציב הביטחון למימון הלחימה השוטפת והרכש."
+      },
+      "new_info": {
+       "en": "The incoming political coalition plans a broader multi-year defense spending expansion to USD 56.5 billion focused on boosting domestic munitions production.",
+       "he": "הקואליציה הנכנסת מתכננת להגדיל את תקציב הביטחון השנתי ל-56.5 מיליארד דולר במסגרת תוכנית רב-שנתית להרחבת ייצור החימוש המקומי."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Aircraft Logistics & Sustainment",
+     "typeHe": "לוגיסטיקה ותחזוקת מטוסים",
+     "h": {
+      "en": "U.S. Navy Exercises USD 3.95 Billion F-35 Fleet Logistics Option with Lockheed Martin Through 2027",
+      "he": "צי ארה״ב מימש אופציה בשווי 3.95 מיליארד דולר מול לוקהיד מרטין לתמיכה לוגיסטית בצי מטוסי ה-F-35 עד 2027"
+     },
+     "s": {
+      "en": "The U.S. Navy has awarded Lockheed Martin a USD 3.95 billion contract option extension for ongoing sustainment and logistics support across global F-35 Lightning II fleets. The agreement covers operational maintenance, training, and spares for U.S. services and allied operators.",
+      "he": "צי ארה״ב העניק ללוקהיד מרטין מימוש אופציה להרחבת חוזה בשווי 3.95 מיליארד דולר, עבור תמיכה לוגיסטית ותחזוקה שוטפת של מערך מטוסי ה-F-35 Lightning II ברחבי העולם. ההסכם כולל תחזוקה מבצעית, הדרכה וחלקי חילוף עבור הזרועות השונות של צבא ארה״ב ומדינות שותפות."
+     },
+     "what": {
+      "en": "Under the USD 3.95 billion contract modification exercised by Naval Air Systems Command (NAVAIR), Lockheed Martin will supply ground support equipment, depot-level maintenance, supply chain management, and software support for F-35A, F-35B, and F-35C variants through 2027. The scope encompasses operations for the U.S. Air Force, U.S. Marine Corps, U.S. Navy, non-U.S. Department of Defense participants, and Foreign Military Sales (FMS) customers.",
+      "he": "במסגרת עדכון החוזה בשווי 3.95 מיליארד דולר שמומש על ידי מפקדת מערכות האוויר של הצי (NAVAIR), לוקהיד מרטין תספק ציוד תמיכה קרקעי, תחזוקה בדרג ד' (Depot), ניהול שרשרת אספקה ותמיכת תוכנה עבור דגמי F-35A, F-35B ו-F-35C עד שנת 2027. ההסכם מקיף את פעילות חיל האוויר, חיל הנחתים והצי של ארה״ב, וכן שותפות בינלאומיות ולקוחות מכירות צבאיות לחו״ל (FMS)."
+     },
+     "figs": {
+      "seller": "Lockheed Martin Aeronautics",
+      "buyer": "U.S. Navy (NAVAIR) / U.S. Armed Forces / FMS Allies",
+      "item": "F-35 Lightning II Enterprise Sustainment and Global Logistics Support",
+      "val": "USD 3.95B",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Lockheed Martin Aeronautics · buyer: U.S. Navy (NAVAIR) / U.S. Armed Forces / FMS Allies · item: F-35 Lightning II Enterprise Sustainment and Global Logistics Support · val: USD 3.95B · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: Lockheed Martin Aeronautics · קונה: חיל הים של ארה״ב (NAVAIR) / הכוחות המזוינים של ארה״ב / בעלות הברית של FMS · פריט: תחזוקת F-35 Lightning II Enterprise ותמיכה לוגיסטית גלובלית · ערך: 3.95 מיליארד דולר · תאריך עסקה: 10/12/2026 · תאריך דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "Ensures baseline operational readiness and fleet availability for over 1,000 deployed F-35 fighters worldwide as combat operations and air patrol requirements expand globally.",
+      "he": "מבטיח את רמת הכשירות המבצעית וזמינות הצי עבור יותר מ-1,000 מטוסי F-35 הפרוסים ברחבי העולם, על רקע התרחבות משימות הלחימה והסיור האווירי הגלובליות."
+     },
+     "israel": {
+      "en": "Directly impacts global supply chain performance and depot spare parts availability for the Israeli Air Force's F-35I Adir fleet.",
+      "he": "משפיע ישירות על ביצועי שרשרת האספקה העולמית ועל זמינות חלקי החילוף בדרג ד' עבור מערך מטוסי ה-F-35I 'אדיר' של חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/lockheed-f35-logistics-support/"
+      }
+     ],
+     "geo": {
+      "lat": 32.76,
+      "lng": -97.35,
+      "label_en": "Lockheed Martin Aeronautics, Fort Worth, Texas, USA",
+      "label_he": "לוקהיד מרטין ארונאוטיקס, פורט וורת', טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-35 Lightning II",
+       "name_he": "F-35 לייטנינג II",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "5th Generation Stealth Multi-Role Fighter",
+       "category_he": "מטוס קרב רב-משימתי חמקן מדור 5",
+       "specs_en": "Mach 1.6 top speed; combat radius ~1,200 km; internal weapons bays; advanced sensor fusion.",
+       "specs_he": "מהירות מרבית מאך 1.6; רדיוס קרבי כ-1,200 ק״מ; תאי חימוש פנימיים; היתוך חיישנים מתקדם."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/pentagon-lockheed-f35-logistics.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: U.S. Navy / Lockheed Martin",
+     "photo_credit_he": "תמונה: צי ארה״ב / לוקהיד מרטין",
+     "photo_caption_en": "U.S. Navy F-35C Lightning II receiving maintenance on aircraft carrier deck.",
+     "photo_caption_he": "מטוס F-35C של הצי האמריקאי עובר עבודות תחזוקה על סיפון נושאת מטוסים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "KP",
+     "countryHe": "צפון קוריאה",
+     "type": "Ballistic Missiles & Proliferation",
+     "typeHe": "טילים בליסטיים ותפוצת נשק",
+     "h": {
+      "en": "UPDATE: North Korea Conducts Second Day of Ballistic Missile Launches Over 590km Range",
+      "he": "עדכון: צפון קוריאה ביצעה יום שני ברציפות של שיגורי טילים בליסטיים לטווח של מעל 590 ק״מ"
+     },
+     "s": {
+      "en": "North Korea fired multiple short-range ballistic missiles into the Sea of Japan for the second consecutive day on Dec 10. Japan's Ministry of Defense tracked two specific missile salvos flying over 560 km and 590 km at peak altitudes of 70 km.",
+      "he": "צפון קוריאה שיגרה מספר טילים בליסטיים לטווח קצר לעבר ים יפן זה היום השני ברציפות ב-10 בדצמבר. משרד הביטחון של יפן עקב אחר שני מטחים שהגיעו לטווחים של מעל 560 ק״מ ו-590 ק״מ בגובה שיא של 70 ק״מ."
+     },
+     "what": {
+      "en": "According to official flight telemetries published by the Japanese Ministry of Defense, North Korea launched ballistic missiles at 16:04 and 16:16 local time from interior launch sites. The first missile traveled over 560 km reaching an apogee of 70 km, while the second flew over 590 km at a similar altitude before impacting outside Japan's Exclusive Economic Zone (EEZ). The sequential tests demonstrate operational salvo firing readiness.",
+      "he": "על פי נתוני טלמטריה רשמיים שפרסם משרד הביטחון היפני, צפון קוריאה שיגרה טילים בליסטיים בשעות 16:04 ו-16:16 לפי שעון מקומי מאזורי שיגור פנימיים. הטיל הראשון טס מעל 560 ק״מ והגיע לגובה שיא של 70 ק״מ, בעוד השני טס מעל 590 ק״מ בגובה דומה בטרם נפל מחוץ למים הכלכליים של יפן (EEZ)."
+     },
+     "figs": {
+      "seller": "North Korean Strategic Rocket Forces",
+      "buyer": "N/A (Operational Test)",
+      "item": "Short-Range Ballistic Missiles (SRBM)",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: North Korean Strategic Rocket Forces · buyer: N/A (Operational Test) · item: Short-Range Ballistic Missiles (SRBM) · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: כוחות הטילים האסטרטגיים של צפון קוריאה · קונה: לא רלוונטי (בדיקה מבצעית) · פריט: טילים בליסטיים לטווח קצר (SRBM) · תאריך_עסקה: 10/12/2026 · תאריך_דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "Consecutive multi-missile salvo launches highlight North Korea's tactical ballistic missile reliability and saturation tactics against regional air defense networks in East Asia.",
+      "he": "שיגורי מטחים ברצף יומי ממחישים את אמינות הטילים הבליסטיים הטקטיים של צפון קוריאה וטקטיקות הצפה מול מערכי הגנה אווירית במזרח אסיה."
+     },
+     "israel": {
+      "en": "North Korean tactical ballistic missile designs (such as KN-23) share direct technological traits with missiles proliferated to Iran and its regional proxies.",
+      "he": "דגמי הטילים הבליסטיים הטקטיים של צפון קוריאה (כדוגמת KN-23) חולקים מאפיינים טכנולוגיים ישירים עם טילים שסופקו לאיראן ולגרורותיה במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Japan Ministry of Defense",
+       "u": "https://www.mod.go.jp/j/press/news/2026/12/10d.html"
+      }
+     ],
+     "geo": {
+      "lat": 39.03,
+      "lng": 125.75,
+      "label_en": "Pyongyang Launch Area, North Korea",
+      "label_he": "אזור שיגור פיונגיאנג, צפון קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "KN-23 / KN-24 SRBM",
+       "name_he": "טיל בליסטי לטווח קצר KN-23 / KN-24",
+       "manufacturer": "North Korean Defense Industry",
+       "country": "North Korea",
+       "category_en": "Short-Range Tactical Ballistic Missile",
+       "category_he": "טיל בליסטי טקטי לטווח קצר",
+       "specs_en": "Quasi-ballistic trajectory; maneuverable reentry vehicle; solid-fuel propulsion; range 400-600 km.",
+       "specs_he": "מסלול כמעט-בליסטי; רכב חדירה מתמרן; הנעה בדלק מוצק; טווח 400-600 ק״מ."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZK48GhXYAALtmK.png",
+     "photo_outlet": "Japan Ministry of Defense",
+     "photo_credit_en": "Photo: Japan Ministry of Defense",
+     "photo_credit_he": "תמונה: משרד הביטחון של יפן",
+     "photo_caption_en": "Japan MoD flight trajectory map tracking North Korean ballistic missile impacts.",
+     "photo_caption_he": "מפת מסלולי הטיסה של משרד הביטחון היפני המציגה את נפילות הטילים מצפון קוריאה.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-09-1130",
+      "id": "C1",
+      "uid": "2026-12-09-1130__C1",
+      "date": "2026-12-09",
+      "h": {
+       "en": "Japan Reports Possible North Korean Ballistic Missile Launch",
+       "he": "יפן מדווחת על שיגור אפשרי של טיל בליסטי מצפון קוריאה"
+      },
+      "prev_summary": {
+       "en": "Japan reported detecting a suspected North Korean ballistic missile launch.",
+       "he": "יפן דיווחה על זיהוי שיגור משוער של טיל בליסטי מצפון קוריאה."
+      },
+      "new_info": {
+       "en": "North Korea conducted a second consecutive day of missile tests, launching multiple short-range ballistic missiles over ranges up to 590 km.",
+       "he": "צפון קוריאה ביצעה יום שני ברציפות של שיגורים, עם מטווח של מספר טילים בליסטיים לטווח קצר המגיעים למרחק של עד 590 ק״מ."
+      }
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CO",
+     "countryHe": "קולומביה",
+     "type": "C-UAS & Asymmetric Warfare",
+     "typeHe": "נגד כטב״ם ולחימה אסימטרית",
+     "h": {
+      "en": "Drone Attack Targeting Colombian Presidential Flight Contingent Kills Civilian in Pasto",
+      "he": "מתקפת כטב״ם שכוונתה הייתה לפגוע במערך הטיסה הנשיאותי בקולומביה הרגה אזרחית בעיר פאסטו"
+     },
+     "s": {
+      "en": "A weaponized drone attack in the southwestern Colombian city of Pasto targeted a presidential security transport unit, killing a civilian woman. Colombian President Gustavo Petro confirmed the drone targeted his security aircraft detachment.",
+      "he": "מתקפת כטב״ם חמוש בעיר פאסטו בדרום-מערב קולומביה פגעה ביחידת אבטחה נשיאותית והרגה אזרחית. נשיא קולומביה גוסטבו פטרו אישר כי הכטב״ם כוון לעבר המטוס שהוקצה לאבטחתו."
+     },
+     "what": {
+      "en": "Insurgent groups deployed an explosive FPV or commercial light attack drone in Pasto targeting vehicles and transport aircraft assigned to President Gustavo Petro's security detachment. The detonation killed one civilian bystander and injured security personnel, marking an escalation in insurgent drone employment against high-profile political and military targets in South America.",
+      "he": "ארגוני מורדים הפעילו כטב״ם נפץ מסוג FPV או כטב״ם אזרחי חמוש בעיר פאסטו לעבר כלי רכב ומטוס תובלה המשויכים למערך האבטחה של הנשיא פטרו. הפיצוץ גרם למותה של אזרחית ולפציעת אנשי אבטחה, ומסמן הסלמה בשימוש של ארגוני מורדים בכטב״מים נגד יעדים שלטוניים בדרום אמריקה."
+     },
+     "figs": {
+      "seller": "Non-State Insurgent Group",
+      "buyer": "N/A (Asymmetric Attack)",
+      "item": "Weaponized Commercial / FPV Attack Drone",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Non-State Insurgent Group · buyer: N/A (Asymmetric Attack) · item: Weaponized Commercial / FPV Attack Drone · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: קבוצת מורדים לא-ממשלתית · קונה: לא רלוונטי (מתקפה אסימטרית) · פריט: כלי טיס מסחרי/כלי טיס תוקף עם מצלמת FPV שהוסב לנשק · תאריך_עסקה: 10 בדצמבר 2026 · תאריך_דיווח: 10 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Demonstrates the worldwide proliferation of improvised strike drones into non-state actor arsenals for targeted assassination and anti-access operations against VIP transports.",
+      "he": "ממחיש את התפשטות השימוש בכטב״מי תקיפה מאולתרים בקרב ארגונים לא-מדינתיים להתנקשויות ממוקדות ופגיעה בכלי טיס של דרגים בכירים."
+     },
+     "israel": {
+      "en": "Underscores international market urgency for Israeli tactical counter-drone defenses, such as Smart Shooter's SMASH fire control and Rafael's Drone Dome.",
+      "he": "מדגיש את הדרישה הגלובלית הגוברת למערכות נגד כטב״ם טקטיות מישראל, דוגמת בקרת האש SMASH של סמארט שוטר ודום דרון של רפאל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/colombian-president-helicopter-attack/"
+      }
+     ],
+     "geo": {
+      "lat": 1.213,
+      "lng": -77.281,
+      "label_en": "Pasto, Nariño Department, Colombia",
+      "label_he": "פאסטו, מחוז נאריניו, קולומביה"
+     },
+     "systems": [
+      {
+       "name_en": "Weaponized FPV / Light Attack Drone",
+       "name_he": "כטב״ם תקיפה קל / FPV חמוש",
+       "manufacturer": "Improvised Non-State Modification",
+       "country": "Colombia",
+       "category_en": "Improvised Loitering Munition / Strike UAV",
+       "category_he": "חימוש משוטט מאולתר / כטב״ם תקיפה",
+       "specs_en": "Commercial quadcopter airframe modified with high-explosive warhead; RF remote or video guidance.",
+       "specs_he": "שלדת רחפן אזרחית שעברה הסבה עם ראש קרב ייעודי; הנחיית וידאו או שלט רחוק בתדר רדיו."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/colombian-president-drone-attack.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: AFP via Defense Post",
+     "photo_credit_he": "תמונה: אי-אף-פי דרך דפנס פוסט",
+     "photo_caption_en": "Security presence outside military airbase facilities following drone incident in Colombia.",
+     "photo_caption_he": "נוכחות כוחות ביטחון מחוץ למתקן צבאי בעקבות אירוע הכטב״ם בקולומביה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "MY",
+     "countryHe": "מלזיה",
+     "type": "Defense Industry & Naval Tech",
+     "typeHe": "תעשייה ביטחונית וטכנולוגיה ימית",
+     "h": {
+      "en": "HAVELSAN Expands Southeast Asian Presence with New Office and Strategic Defense Deal in Malaysia",
+      "he": "האבלסאן הטורקית מרחיבה את נוכחותה בדרום-מזרח אסיה עם משרד חדש והסכם ביטחוני במלזיה"
+     },
+     "s": {
+      "en": "Turkish defense electronics contractor HAVELSAN has officially opened a new regional office in Cyberjaya, Malaysia, and signed a Strategic Collaboration Agreement with Malaysian defense firm Boustead Holdings.",
+      "he": "חברת האלקטרוניקה הביטחונית הטורקית HAVELSAN פתחה רשמית משרד אזורי חדש בסייברג'איה, מלזיה, וחתמה על הסכם שיתוף פעולה אסטרטגי מול חברת בוסטד המלזית."
+     },
+     "what": {
+      "en": "HAVELSAN Malaysia Sdn Bhd established its regional operational hub in Cyberjaya following a similar expansion in Jakarta. In parallel, HAVELSAN signed a Strategic Collaboration Agreement (SCA) with Boustead Holdings Berhad to co-develop combat management systems, simulator platforms, and C4ISR technologies tailored for the Royal Malaysian Navy and armed forces.",
+      "he": "HAVELSAN Malaysia Sdn Bhd הקימה את מרכז התפעול האזורי שלה בסייברג'איה בעקבות הרחבה דומה בג'קרטה. במקביל, HAVELSAN חתמה על הסכם שיתוף פעולה אסטרטגי (SCA) עם Boustead Holdings Berhad כדי לפתח במשותף מערכות ניהול לחימה, פלטפורמות סימולטור וטכנולוגיות C4ISR המותאמות לצי המלכותי של מלזיה ולכוחות המזוינים."
+     },
+     "figs": {
+      "seller": "HAVELSAN (Turkey)",
+      "buyer": "Boustead Holdings Berhad / Malaysian Armed Forces",
+      "item": "Naval combat management systems, simulation tech, and local C4ISR integration",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: HAVELSAN (Turkey) · buyer: Boustead Holdings Berhad / Malaysian Armed Forces · item: Naval combat management systems, simulation tech, and local C4ISR integration · val: Undisclosed · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מוכר: HAVELSAN (טורקיה) · קונה: Boustead Holdings Berhad / כוחות הצבא של מלזיה · פריט: מערכות ניהול לחימה ימית, טכנולוגיית סימולציה ושילוב C4ISR מקומי · שווי: לא פורסם · תאריך_עסקה: 10-12-2026 · תאריך_דיווח: 10-12-2026"
+     },
+     "why": {
+      "en": "Underscores Turkey's aggressive defense export strategy across Southeast Asia, establishing local joint ventures to capture naval modernization programs in Indo-Pacific littoral states.",
+      "he": "משקף את אסטרטגיית יצוא הביטחון האגרסיבית של טורקיה בדרום-מזרח אסיה תוך הקמת מיזמים משותפים לכידת פרויקטי מודרניזציה ימית."
+     },
+     "israel": {
+      "en": "Reflects direct commercial competition between Turkish and Israeli defense electronics firms in Southeast Asian naval combat systems markets.",
+      "he": "מייצג תחרות מסחרית ישירה בין תעשיות האלקטרוניקה הביטחונית הטורקיות והישראליות בשוק המערכות הימיות בדרום-מזרח אסיה."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/havelsan-opens-regional-office-in-malaysia-and-signs-strategic-collaboration-agreement-with-boustead/"
+      }
+     ],
+     "geo": {
+      "lat": 2.921,
+      "lng": 101.655,
+      "label_en": "Cyberjaya, Selangor, Malaysia",
+      "label_he": "סייברג'איה, סלנגור, מלזיה"
+     },
+     "systems": [
+      {
+       "name_en": "HAVELSAN ADVENT Combat Management System",
+       "name_he": "מערכת ניהול קרב HAVELSAN ADVENT",
+       "manufacturer": "HAVELSAN",
+       "country": "Turkey",
+       "category_en": "Naval Network-Centric Combat Management System",
+       "category_he": "מערכת ניהול קרב ימית רשתית",
+       "specs_en": "Multi-agent command and control; integrated radar/sonar fusion; automated sensor-to-shooter weapon pairing.",
+       "specs_he": "פיקוד ושליטה מרובה יחידות; היתוך נתוני מכ״ם וסונאר; ציווד אוטומטי בין חיישן למיירט."
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/HAVELSAN_033-1.jpg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: HAVELSAN",
+     "photo_credit_he": "תמונה: HAVELSAN",
+     "photo_caption_en": "HAVELSAN executives signing defense collaboration agreement in Malaysia.",
+     "photo_caption_he": "בכירי חברת HAVELSAN במעמד חתימת ההסכם הביטחוני במלזיה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IE",
+     "countryHe": "אירלנד",
+     "type": "Defense Policy & Deployments",
+     "typeHe": "מדיניות ביטחון ופריסת כוחות",
+     "h": {
+      "en": "Briefly noted: Irish Parliament Passes Bill to Abolish UN Approval Requirement for Overseas Troop Deployments",
+      "he": "בקצרה: הפרלמנט האירי אישר חוק המבטל את צורך אישור האו״ם לפריסת כוחות צבא בחו״ל"
+     },
+     "s": {
+      "en": "Ireland's lower house of parliament passed legislation removing the mandatory UN Security Council mandate requirement for overseas military deployments, dismantling the nation's traditional 'triple lock' policy.",
+      "he": "הבית התחתון של הפרלמנט באירלנד אישר חוק המבטל את החובה לקבל מנדט ממועצת הביטחון של האו״ם לפריסת כוחות צבאיים בחו״ל, ובכך פירק את מדיניות 'המנעול המשולש' ההיסטורית."
+     },
+     "what": {
+      "en": "Irish lawmakers voted to end the requirement that military missions abroad over 12 personnel obtain prior UN Security Council authorization. The legislative change allows Ireland to participate more flexibly in EU, NATO-led, or multinational peacekeeping and crisis management missions without facing potential UN Security Council vetoes.",
+      "he": "המחוקקים באירלנד הצביעו על ביטול הדרישה כי משימות צבאיות מחוץ למדינה הכוללות מעל 12 חיילים ידרשו אישור מראש של מועצת הביטחון של האו״ם. השינוי החוקתי מאפשר לאירלנד להשתתף באופן גמיש יותר במשימות של האיחוד האירופי ושימור שלום ללא חשש מווטו באו״ם."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Irish Defence Forces",
+      "item": "Defense deployment legislative reform",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "buyer: Irish Defence Forces · item: Defense deployment legislative reform · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "רוכש: כוחות ההגנה של אירלנד · פריט: רפורמה חקיקתית בפריסת ההגנה · תאריך עסקה: 10/12/2026 · תאריך דיווח: 10/12/2026"
+     },
+     "why": {
+      "en": "Facilitates greater participation of Irish Defence Forces in rapid-reaction European defense coalitions and international peacekeeping without diplomatic lockouts.",
+      "he": "מאפשר השתתפות נרחבת יותר של כוחות הביטחון האיריים בקואליציות הגנה אירופיות לתגובה מהירה ומשימות בינלאומיות."
+     },
+     "israel": {
+      "en": "Relevant to UNIFIL deployment dynamics in Southern Lebanon, where Irish peacekeepers constitute a key operational battalion.",
+      "he": "רלוונטי לדינמיקת הפריסה של כוח יוניפי״ל בדרום לבנון, שבו גדוד אירי מהווה מרכיב מבצעי מרכזי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/ireland-vote-un-approval-deployments/"
+      }
+     ],
+     "geo": {
+      "lat": 53.34,
+      "lng": -6.25,
+      "label_en": "Dáil Éireann, Dublin, Ireland",
+      "label_he": "הפרלמנט האירי, דבלין, אירלנד"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1300__c3",
+       "name_en": "Defense deployment legislative reform",
+       "name_he": "Defense deployment legislative reform (מדיניות ביטחון ופריסת כוחות)",
+       "manufacturer": "IE",
+       "country": "IE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: Irish Defence Forces · item: Defense deployment legislative reform · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+       "specs_he": "רוכש: כוחות ההגנה של אירלנד · פריט: רפורמה חקיקתית בפריסת ההגנה · תאריך עסקה: 10/12/2026 · תאריך דיווח: 10/12/2026"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/irish-un-troop-deployments.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Irish Defence Forces",
+     "photo_credit_he": "תמונה: כוחות הביטחון של אירלנד",
+     "photo_caption_en": "Irish Defence Forces personnel on peacekeeping deployment.",
+     "photo_caption_he": "חיילי כוחות הביטחון של אירלנד במשימת שימור שלום.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-10-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2024/09/AFP__20240727__MEI-Palestine-WBM-PWPAIS-20240726-030__v1__HighRes__PalestiniansWeekl-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "IDF military capabilities undergoing multi-year strategic expansion.",
+     "caption_he": "יכולותיו הצבאיות של צה״ל עוברות תהליך של התרחבות אסטרטגית רב-שנתית.",
+     "credit_en": "Photo: Defense Post via Israeli MoD",
+     "credit_he": "תמונה: דפנס פוסט דרך משרד הביטחון",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-10-1300/A1.jpg"
+    },
+    "B1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/pentagon-lockheed-f35-logistics.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "U.S. Navy F-35C Lightning II receiving maintenance on aircraft carrier deck.",
+     "caption_he": "מטוס F-35C של הצי האמריקאי עובר עבודות תחזוקה על סיפון נושאת מטוסים.",
+     "credit_en": "Photo: U.S. Navy / Lockheed Martin",
+     "credit_he": "תמונה: צי ארה״ב / לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, logistics, lockheed",
+     "dimensions": "1600x1064",
+     "local_src": "img/2026-12-10-1300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/l3harris-radios-partner-nations.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "L3Harris tactical radio equipment deployed in military field communications.",
+     "caption_he": "ציוד רדיו טקטי של L3Harris בשימוש תקשורת בשטח.",
+     "credit_en": "Photo: L3Harris",
+     "credit_he": "תמונה: L3Harris",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: partner, nations, the, l3harris",
+     "dimensions": "1220x684",
+     "local_src": "img/2026-12-10-1300/B2.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZK48GhXYAALtmK.png",
+     "outlet": "Japan Ministry of Defense",
+     "caption_en": "Japan MoD flight trajectory map tracking North Korean ballistic missile impacts.",
+     "caption_he": "מפת מסלולי הטיסה של משרד הביטחון היפני המציגה את נפילות הטילים מצפון קוריאה.",
+     "credit_en": "Photo: Japan Ministry of Defense",
+     "credit_he": "תמונה: משרד הביטחון של יפן",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "442x390",
+     "local_src": "img/2026-12-10-1300/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/colombian-president-drone-attack.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Security presence outside military airbase facilities following drone incident in Colombia.",
+     "caption_he": "נוכחות כוחות ביטחון מחוץ למתקן צבאי בעקבות אירוע הכטב״ם בקולומביה.",
+     "credit_en": "Photo: AFP via Defense Post",
+     "credit_he": "תמונה: אי-אף-פי דרך דפנס פוסט",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, drone, attack, colombian",
+     "dimensions": "1558x920",
+     "local_src": "img/2026-12-10-1300/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/HAVELSAN_033-1.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "HAVELSAN executives signing defense collaboration agreement in Malaysia.",
+     "caption_he": "בכירי חברת HAVELSAN במעמד חתימת ההסכם הביטחוני במלזיה.",
+     "credit_en": "Photo: HAVELSAN",
+     "credit_he": "תמונה: HAVELSAN",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: asian, havelsan",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-10-1300/D1.jpg"
+    },
+    "C3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/irish-un-troop-deployments.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Irish Defence Forces personnel on peacekeeping deployment.",
+     "caption_he": "חיילי כוחות הביטחון של אירלנד במשימת שימור שלום.",
+     "credit_en": "Photo: Irish Defence Forces",
+     "credit_he": "תמונה: כוחות הביטחון של אירלנד",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: irish, the, troop, deployments",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-10-1300/C3.jpg"
+    }
+   }
+  },
   "2026-12-10-1200": {
    "date": "2026-12-10",
    "slot": "1200",
@@ -42876,8 +43524,8 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "אימוני קרב",
      "date": "2026-12-07",
      "h": {
-      "en": "Briefly noted: Turkish Air Force Trainee Pilot Completes First Solo Eurofighter Typhoon Flight in UK",
-      "he": "בקצרה: טייס חניך של חיל האוויר הטורקי השלים טיסת סולו ראשונה במטוס Eurofighter Typhoon בבריטניה"
+      "en": "Turkish Air Force Pilots Complete First Solo Eurofighter Typhoon Flights in UK Ahead of Deliveries",
+      "he": "טייסים טורקים השלימו טיסות סולו ראשונות במטוסי אירופייטר טייפון בבריטניה לקראת אספקת המטוסים"
      },
      "s": {
       "en": "Türkiye's Defense Ministry announced Dec 7 that a Turkish Air Force pilot undergoing conversion training with RAF No. 29 Squadron at RAF Coningsby completed their first solo Eurofighter Typhoon flight ahead of Türkiye's 20-jet procurement.",
@@ -42889,7 +43537,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Operator: Turkish Air Force (at RAF Coningsby) • Aircraft: Eurofighter Typhoon • Milestone: First Turkish pilot solo flight • Report Date: 2026-12-07.",
-      "he": "‏מפעיל: חיל האוויר הטורקי (בבריטניה) • מטוס: Eurofighter Typhoon • אבן דרך: טיסת סולו ראשונה • תאריך דיווח: ‪07.12.2026‬."
+      "he": "‏מפעיל: חיל האוויר הטורקי (בבריטניה) • מטוס: Eurofighter Typhoon • אבן דרך: טיסת סולו ראשונה • תאריך דיווח: ‪07.12.2026‬.",
+      "val": "Undisclosed",
+      "seller": "Eurofighter Partner Companies (BAE Systems / RAF)",
+      "buyer": "Turkish Air Force",
+      "item": "Eurofighter Typhoon operational conversion flight training (40 aircraft pending order)"
      },
      "why": {
       "en": "Briefly noted in the digest (routine conversion training milestone under an existing acquisition).",
@@ -42900,6 +43552,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "מעקב אחר קצב ההסבה של חיל האוויר הטורקי לקראת קליטת מטוסי ה-Typhoon ב-2030."
      },
      "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/turkish-pilots-complete-first-solo-eurofighter-typhoon-flights-in-uk-ahead-of-2030-deliveries/"
+      },
       {
        "t": "Clash Report",
        "u": "https://clashreport.com/defense/articles/turkish-pilot-first-solo-eurofighter-typhoon-ho99dfsn41u"
@@ -42937,7 +43593,20 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/uploads/news/e8fbd99d-bf62-4f7d-b95a-5ce55cc16e0a.jpg/w=1200,h=630,fit=cover,gravity=auto,quality=85",
-     "photo_outlet": "Clash Report"
+     "photo_outlet": "Clash Report",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-10-1300"
+     ],
+     "_all_countries": [
+      "gb",
+      "tr"
+     ],
+     "_merged_facts": [
+      "Türkiye's Defense Ministry announced Dec 7 that a Turkish Air Force pilot undergoing conversion training with RAF No. 29 Squadron at RAF Coningsby completed their first solo Eurofighter Typhoon flight ahead of Türkiye's 20-jet procurement.",
+      "Two Turkish Air Force pilots have successfully completed their first solo flights aboard Royal Air Force Eurofighter Typhoon jets at RAF Coningsby. The training milestone precedes planned Typhoon deliveries to Turkey scheduled to begin by 2030.",
+      "Turkish fighter pilots conducted solo conversion flights following extensive simulator and dual-control operational training with the Royal Air Force's 29 Squadron in Lincolnshire. Turkey is in negotiations to procure 40 Eurofighter Typhoon Tranche 4 multi-rol"
+     ]
     },
     {
      "id": "C3",
@@ -73395,12 +74064,12 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "מכירות צבאיות / סחר",
      "tier": "brief",
      "h": {
-      "en": "Briefly noted: US Army Foreign Military Sales Reach USD 39.3 Billion in FY2026",
-      "he": "בקצרה: המכירות הצבאיות לחו״ל (FMS) של צבא ארה״ב הגיעו ל-39.3 מיליארד דולר בשנת הכספים 2026"
+      "en": "U.S. Army Expands L3Harris Tactical Radio Foreign Military Sales Contract by USD 6 Billion",
+      "he": "צבא ארה״ב הרחיב ב-6 מיליארד דולר את החוזה לאספקת מכשירי קשר טקטיים של L3Harris עבור מכירות צבאיות לחו״ל (FMS)"
      },
      "s": {
-      "en": "The US Army Security Assistance Command reported USD 39.3 billion in new business for FY2026, with Middle East orders doubling to USD 15.9 billion while European sales declined.",
-      "he": "פיקוד הסיוע הביטחוני של צבא ארה״ב דיווח על עסקאות חדשות בהיקף של 39.3 מיליארד דולר בשנת הכספים 2026. ההזמנות מהמזרח התיכון הוכפלו ל-15.9 מיליארד דולר, בעוד המכירות לאירופה רשמו ירידה."
+      "en": "The U.S. Army has added USD 6.005 billion to an existing contract with L3Harris Technologies for tactical radios, bringing the ceiling to USD 9.8 billion. The equipment will support Foreign Military Sales to partner nations.",
+      "he": "צבא ארה״ב הוסיף 6.005 מיליארד דולר לחוזה קיים עם חברת L3Harris Technologies עבור מכשירי קשר טקטיים, ובכך העלה את תקרת החוזה ל-9.8 מיליארד דולר. הציוד יתמוך במכירות צבאיות לחו״ל (FMS) למדינות שותפות."
      },
      "what": {
       "en": "The surge in Middle East orders reflects ongoing regional tensions and the demand for advanced missile defense and strike systems, contrasting with a cooling of the initial surge in European orders following the start of the Ukraine conflict.",
@@ -73428,6 +74097,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Blog",
        "u": "https://defence-blog.com/europes-u-s-army-arms-orders-drop-by-half-after-two-year-surge/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/l3harris-radios-partner-nations/"
       }
      ],
      "geo": {
@@ -73458,7 +74131,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "UPDATE — Verified via cited open source(s).",
       "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-10-1300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The US Army Security Assistance Command reported USD 39.3 billion in new business for FY2026, with Middle East orders doubling to USD 15.9 billion while European sales declined.",
+      "The U.S. Army has added USD 6.005 billion to an existing contract with L3Harris Technologies for tactical radios, bringing the ceiling to USD 9.8 billion. The equipment will support Foreign Military Sales to partner nations.",
+      "The U.S. Army Contracting Command modified the multi-year Indefinite-Delivery/Indefinite-Quantity (IDIQ) contract with L3Harris, raising total potential value from USD 3.8 billion to USD 9.81 billion. The amendment provides tactical handheld, manpack, and vehi"
+     ]
     },
     {
      "id": "C3",
