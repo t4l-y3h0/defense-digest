@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-0000",
+ "updated_at": "2026-12-11-0100",
  "dates": [
+  "2026-12-11-0100",
   "2026-12-11-0000",
   "2026-12-10-2300",
   "2026-12-10-2200",
@@ -9433,6 +9434,278 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-0100": {
+   "date": "2026-12-11",
+   "slot": "0100",
+   "wstart": "2026-12-10T22:03:00Z",
+   "wend": "2026-12-10T23:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "MAFAT hosts 'Aerial Complex' demonstration at HaBonim airstrip with 600 industry participants.",
+      "U.S. Navy establishes 9th Fleet to centralize global nuclear deterrence and ballistic missile submarine command.",
+      "Anduril UK secures contract to develop autonomous 'loyal wingman' drones for British Army Apache helicopters."
+     ],
+     "he": [
+      "מפא״ת קיימה את אירוע ״המכלול האווירי״ במנחת הבונים בהשתתפות 600 נציגי תעשיות וצה״ל.",
+      "צי ארה״ב מקים את הצי ה-9 לריכוז הפיקוד על כוחות ההרתעה הגרעינית וצוללות הטילים הבליסטיים.",
+      "חברת Anduril UK זכתה בחוזה לפיתוח כטב״מי ליווי קרבי אוטונומיים עבור מסוקי האפאצ׳י של הצבא הבריטי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "MAFAT Hosts 'Aerial Complex' Drone Superiority Demonstration at HaBonim",
+      "he": "מפא״ת קיימה את אירוע הדגמת עליונות הכטב״מים ״המכלול האווירי״ במנחת הבונים."
+     },
+     "s": {
+      "en": "MAFAT, in collaboration with Rafael, IAI, and Elbit, demonstrated advanced drone capabilities to 600 defense and industry officials. The event focused on integrating autonomous systems into the modern battlefield.",
+      "he": "מפא״ת, בשיתוף רפאל, התעשייה האווירית ואלביט, הציגה יכולות כטב״ם מתקדמות ל-600 נציגי מערכת הביטחון והתעשיות. האירוע התמקד בשילוב מערכות אוטונומיות בשדה הקרב המודרני."
+     },
+     "what": {
+      "en": "The 'Aerial Complex' event brought together 600 participants from the IDF, defense industries, and startups to showcase cutting-edge drone technology. Key partners included UVID, Aeromedia, and Paradive, highlighting the synergy between state-run defense entities and the private sector.",
+      "he": "אירוע ״המכלול האווירי״ ריכז כ-600 משתתפים מצה״ל, מהתעשיות הביטחוניות ומחברות הזנק ביטחוניות להצגת טכנולוגיות כטב״ם פורצות דרך. השותפים המרכזיים כללו את UVID, אירומדיה ופרדייב, תוך הדגשת הסינרגיה בין גופי הביטחון למגזר הפרטי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "MAFAT",
+      "item": "Drone Superiority Demonstration",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-11",
+      "en": "buyer: MAFAT · item: Drone Superiority Demonstration · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+      "he": "רוכש/מפעיל: MAFAT · מערכת/פרויקט: Drone Superiority Demonstration · תאריך: 2026-12-10 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This demonstration underscores Israel's commitment to maintaining technological superiority in the drone domain through rapid integration of startup innovation with established defense platforms.",
+      "he": "הדגמה זו מדגישה את מחויבות ישראל לשמירה על עליונות טכנולוגית בתחום הכטב״ם באמצעות שילוב מהיר של חדשנות מחברות הזנק עם פלטפורמות ביטחוניות מבוססות."
+     },
+     "israel": {
+      "en": "The event was organized by MAFAT, the Israeli Ministry of Defense's research and development arm, involving major Israeli defense contractors.",
+      "he": "האירוע אורגן על ידי מפא״ת, גוף המחקר והפיתוח של משרד הביטחון, בהשתתפות הקבלנים הביטחוניים המרכזיים בישראל."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2131155225880690777"
+      }
+     ],
+     "geo": {
+      "lat": 32.62,
+      "lng": 34.93,
+      "label_en": "HaBonim Airstrip, Israel",
+      "label_he": "מנחת הבונים, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0100__b1",
+       "name_en": "Drone Superiority Demonstration",
+       "name_he": "Drone Superiority Demonstration (פלטפורמות אוויריות)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: MAFAT · item: Drone Superiority Demonstration · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+       "specs_he": "רוכש/מפעיל: MAFAT · מערכת/פרויקט: Drone Superiority Demonstration · תאריך: 2026-12-10 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2131155184382255104/img/lsbAvIwcsaa3tZhB.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: presamiga via X",
+     "photo_credit_he": "תמונה: presamiga דרך X",
+     "photo_caption_en": "Aerial Complex event at HaBonim.",
+     "photo_caption_he": "אירוע ״המכלול האווירי״ במנחת הבונים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "EU Reaches Deal on 'Military Schengen' Mobility Rules",
+      "he": "האיחוד האירופי הגיע להסכמה על כללי ניידות במסגרת ״שנגן צבאי״"
+     },
+     "s": {
+      "en": "EU lawmakers have reached a provisional agreement to cut red tape for moving troops and equipment across borders. The deal aims to reduce permit timelines from 45 days to five.",
+      "he": "מחוקקי האיחוד האירופי הגיעו להסכם זמני לצמצום הבירוקרטיה בהעברת כוחות וציוד מעבר לגבולות. ההסכם נועד לקצר את זמני קבלת ההיתרים מ-45 ימים לחמישה בלבד."
+     },
+     "what": {
+      "en": "The 'Military Schengen' initiative is designed to facilitate rapid deployment of military assets across member states, enhancing the EU's collective defense posture and response time to regional crises.",
+      "he": "יוזמת ״שנגן צבאי״ נועדה להקל על פריסה מהירה של נכסים צבאיים בין מדינות חברות, תוך שיפור עמדת ההגנה הקולקטיבית של האיחוד וזמן התגובה למשברים אזוריים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "EU Member States",
+      "item": "Military Mobility Rules",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-11",
+      "en": "buyer: EU Member States · item: Military Mobility Rules · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+      "he": "רוכש/מפעיל: EU Member States · מערכת/פרויקט: Military Mobility Rules · תאריך: 2026-12-10 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Rapid mobility is a critical enabler for modern deterrence, ensuring that forces can be positioned effectively before a conflict escalates.",
+      "he": "ניידות מהירה היא מרכיב קריטי בהרתעה המודרנית, המבטיח כי כוחות יוכלו להיערך בצורה אפקטיבית בטרם הסלמה של עימות."
+     },
+     "israel": {
+      "en": "Israel monitors European defense integration as it impacts NATO-related security architectures and regional stability.",
+      "he": "ישראל עוקבת אחר תהליכי האינטגרציה הביטחונית באירופה, בשל השפעתם על ארכיטקטורות הביטחון של נאט״ו ועל היציבות האזורית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/eu-military-mobility-rules/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0100__d3",
+       "name_en": "Military Mobility Rules",
+       "name_he": "Military Mobility Rules (לוחמה ימית)",
+       "manufacturer": "EU",
+       "country": "EU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: EU Member States · item: Military Mobility Rules · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+       "specs_he": "רוכש/מפעיל: EU Member States · מערכת/פרויקט: Military Mobility Rules · תאריך: 2026-12-10 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/themes/defensepost/img/ads/spectrum-control-aoc2026.webp",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: The Defense Post",
+     "photo_credit_he": "תמונה: The Defense Post",
+     "photo_caption_en": "EU military mobility discussion.",
+     "photo_caption_he": "דיון בנושא ניידות צבאית באיחוד האירופי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string ״״ and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor progress of Project Nyx integration with British Apache helicopters.",
+     "Track U.S. 9th Fleet operational milestones and strategic command shifts.",
+     "Observe EU implementation of 'Military Schengen' permit reductions.",
+     "Watch for further MAFAT-led drone demonstrations in 2027."
+    ],
+    "he": [
+     "מעקב אחר התקדמות שילוב Project Nyx במסוקי האפאצ׳י הבריטיים.",
+     "מעקב אחר אבני דרך מבצעיות ושינויי פיקוד אסטרטגי בצי ה-9 של ארה״ב.",
+     "מעקב אחר יישום הפחתת היתרי ה'שנגן הצבאי' באיחוד האירופי.",
+     "מעקב אחר הדגמות כטב״ם נוספות בהובלת מפא״ת במהלך 2027."
+    ]
+   },
+   "edition_key": "2026-12-11-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131155184382255104/img/lsbAvIwcsaa3tZhB.jpg",
+     "outlet": "presamiga",
+     "caption_en": "Aerial Complex event at HaBonim.",
+     "caption_he": "אירוע ״המכלול האווירי״ במנחת הבונים.",
+     "credit_en": "Photo: presamiga via X",
+     "credit_he": "תמונה: presamiga דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Defense personnel operating drone equipment at a test site",
+     "context_reason": "The image shows an individual wearing tactical communication headsets and sunglasses, consistent with personnel managing drone flight demonstrations at a test site like HaBonim.",
+     "dimensions": "848x432",
+     "local_src": "img/2026-12-11-0100/B1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/07/BAE-Systems-FalconWorks-advances-Nyan-strike-drone-as-UK-Armed-Forces-test-system-across-land-and-maritime-operations-VIDEO.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Nyan strike drone testing.",
+     "caption_he": "ניסוי כטב״ם התקיפה Nyan.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Nyan one-way effector drone on a maritime launch platform",
+     "context_reason": "The image directly depicts the specific uncrewed aerial system mentioned in the article being tested in a maritime environment.",
+     "dimensions": "900x506",
+     "local_src": "img/2026-12-11-0100/D2.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZNon_1W0AE9l_N.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "Kill Vehicle concept art.",
+     "caption_he": "אמנות קונספט של רכב השמדה.",
+     "credit_en": "Photo: NatSecLedger via X",
+     "credit_he": "תמונה: NatSecLedger דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Lockheed Martin Next Generation Interceptor (NGI) Kill Vehicle component",
+     "context_reason": "The image depicts a specialized aerospace component consistent with the structural design of a missile defense kill vehicle, directly supporting the story about Lockheed Martin's new KV flight test.",
+     "dimensions": "1200x686",
+     "local_src": "img/2026-12-11-0100/A2.jpg"
+    },
+    "D3": {
+     "url": "https://thedefensepost.com/wp-content/themes/defensepost/img/ads/spectrum-control-aoc2026.webp",
+     "outlet": "The Defense Post",
+     "caption_en": "EU military mobility discussion.",
+     "caption_he": "דיון בנושא ניידות צבאית באיחוד האירופי.",
+     "credit_en": "Photo: The Defense Post",
+     "credit_he": "תמונה: The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "spectrum control: see what matters. mission-configurable, multi-channel, wideband front ends for digital sampling. aoc 2026, booth 700, december 8 to 10, national harbor, maryland.",
+     "context_reason": "Article photo matched keywords: for, and, the",
+     "dimensions": "1600x840",
+     "local_src": "img/2026-12-11-0100/D3.jpg"
+    }
+   }
+  },
   "2026-12-11-0000": {
    "date": "2026-12-11",
    "slot": "0000",
@@ -10941,6 +11214,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2131148212899852457"
       }
      ],
      "geo": {
@@ -10971,9 +11248,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-11-0000"
+      "2026-12-11-0000",
+      "2026-12-11-0100"
      ],
      "_all_countries": [
       "us"
@@ -10991,6 +11269,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-11-0000"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Stands Up 9th Fleet for Nuclear Command",
+        "he": "צי ארה״ב מקים את הצי ה-9 לריכוז הפיקוד הגרעיני."
+       },
+       "t": "sentdefender",
+       "edition": "2026-12-11-0100"
       }
      ]
     },
@@ -11785,6 +12071,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/"
       }
      ],
      "note": {
@@ -11793,9 +12083,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/BRITISH-ARMY-AH-64-APACHE.jpg?quality=85",
      "photo_outlet": "The War Zone",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-10-2100"
+      "2026-12-10-2100",
+      "2026-12-11-0100"
      ],
      "_all_countries": [
       "gb"
@@ -11813,6 +12104,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Breaking Defense",
        "edition": "2026-12-10-2100"
+      },
+      {
+       "h": {
+        "en": "Anduril Wins Contract for British Apache 'Loyal Wingman' Drones",
+        "he": "Anduril זכתה בחוזה לפיתוח כטב״מי ליווי קרבי למסוקי האפאצ׳י הבריטיים."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-11-0100"
       }
      ],
      "geo": {
@@ -12319,6 +12618,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "NatSecLedger X",
        "u": "https://x.com/NatSecLedger/status/2131028276483424744"
+      },
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2131162111665639866"
       }
      ],
      "geo": {
@@ -12348,7 +12651,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-11-0100"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Lockheed Martin's QuadStar missile successfully hit its target during its inaugural guided flight test at Dugway Proving Ground. The system aims to outperform legacy Stinger missiles in accuracy and cost.",
+      "Lockheed Martin announced an upcoming flight test for a new missile defense Kill Vehicle (KV). The mission will utilize a commercial launch platform provided by Rocket Lab.",
+      "The test is part of a broader demonstration strategy aimed at validating new interceptor technologies. By leveraging commercial launch providers, the company seeks to accelerate development cycles for missile defense components."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Lockheed Martin Prepares New Kill Vehicle Flight Test",
+        "he": "לוקהיד מרטין נערכת לניסוי טיסה של רכב השמדה (Kill Vehicle) חדש"
+       },
+       "t": "NatSecLedger",
+       "edition": "2026-12-11-0100"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -212305,7 +212630,9 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Vessel: HMS Queen Elizabeth (R08) • Operator: 700X Naval Air Squadron • Drones evaluated: Tekever AR5 (fixed-wing maritime surveillance) and Nyan (jet-powered strike drone) • Launch profile: Flight deck ramp launch • Mission roles: Autonomous maritime patrol, radar surveillance, electronic warfare, and precision strike • Report date: 2026-11-08.",
-      "he": "נושאת מטוסים: HMS Queen Elizabeth (R08) • יחידה מפעילה: טייסת 700X של הצי המלכותי • כטב\"מים שנבחנו: Tekever AR5 (סיור ימי) וכטב\"ם סילוני Nyan (תקיפה) • שיטת שיגור: שיגור ישיר ממקפצת הסיפון • משימות: סיור ימי אוטונומי, מכ\"ם מוטס, לוחמה אלקטרונית ותקיפת מטרות שטח • תאריך דיווח: 2026-11-08."
+      "he": "נושאת מטוסים: HMS Queen Elizabeth (R08) • יחידה מפעילה: טייסת 700X של הצי המלכותי • כטב\"מים שנבחנו: Tekever AR5 (סיור ימי) וכטב\"ם סילוני Nyan (תקיפה) • שיטת שיגור: שיגור ישיר ממקפצת הסיפון • משימות: סיור ימי אוטונומי, מכ\"ם מוטס, לוחמה אלקטרונית ותקיפת מטרות שטח • תאריך דיווח: 2026-11-08.",
+      "buyer": "Royal Navy",
+      "item": "One-way strike drones"
      },
      "why": {
       "en": "Demonstrates the Royal Navy's transition toward hybrid carrier air wings, combining high-end manned stealth strike fighters with low-cost, attritable fixed-wing drones to extend sensor range and magazine depth at sea.",
@@ -212323,6 +212650,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval Technology",
        "u": "https://www.naval-technology.com/news/royal-navy-nyan-drone-launch/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hms-queen-elizabeth-becomes-first-royal-navy-carrier-to-launch-one-way-strike-drones-ahead-of-nato-role/"
       }
      ],
      "note": {
@@ -212351,9 +212682,10 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "נושאת המטוסים ביצעה לראשונה גם שיגור של כטב״מי איסוף מודיעין מסוג Tekever AR5 לצד אמצעי התקיפה."
       }
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-11-16"
+      "2026-11-16",
+      "2026-12-11-0100"
      ],
      "_all_countries": [
       "gb"
@@ -212371,6 +212703,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval Technology",
        "edition": "2026-11-16"
+      },
+      {
+       "h": {
+        "en": "HMS Queen Elizabeth Deploys One-Way Strike Drones",
+        "he": "נושאת המטוסים HMS Queen Elizabeth מפעילה כטב״מי תקיפה חד-פעמיים"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-11-0100"
       }
      ],
      "geo": {
