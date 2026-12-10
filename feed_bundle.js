@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-1500",
+ "updated_at": "2026-12-10-1600",
  "dates": [
+  "2026-12-10-1600",
   "2026-12-10-1500",
   "2026-12-10-1400",
   "2026-12-10-1300",
@@ -4985,6 +4986,299 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-1600": {
+   "date": "2026-12-10",
+   "slot": "1600",
+   "wstart": "2026-12-10T13:03:00Z",
+   "wend": "2026-12-10T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+      "Russian forces strike central Romny in Sumy region, damaging shops and homes, injuring four",
+      "Russian drone crash damages windows at sports school in Kyiv's Obolonskyi district"
+     ],
+     "he": [
+      "הפנטגון מאמץ את המונח 'טרגוט שגוי' ומוציא משימוש את 'אש כוחותינו' בעקבות הפלת F-16",
+      "כוחות רוסיים תקפו את מרכז רומני במחוז סומי, פגעו בחנויות ובבתים ופצעו ארבעה בני אדם",
+      "נפילת כטב״ם רוסי גורמת נזק לחלונות בבית ספר לחינוך גופני ברובע אובולונסקי בקייב"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "Russian forces strike central Romny in Sumy region, damaging shops and homes, injuring four",
+      "he": "כוחות רוסיים תקפו את מרכז רומני במחוז סומי, פגעו בחנויות ובבתים ופצעו ארבעה בני אדם"
+     },
+     "s": {
+      "en": "Russian forces attacked the central part of Romny in the Sumy region with a drone, injuring two women and two men.",
+      "he": "כוחות רוסיים תקפו באמצעות כטב״ם את מרכז העיר רומני שבמחוז סומי; שני גברים ושתי נשים נפצעו בתקיפה."
+     },
+     "what": {
+      "en": "Russian forces attacked the central part of Romny in the Sumy region with a drone, injuring two women and two men.",
+      "he": "כוחות רוסיים תקפו באמצעות כטב״ם את מרכז העיר רומני שבמחוז סומי; שני גברים ושתי נשים נפצעו בתקיפה."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-10",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Ukrinform.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Ukrinform."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193812-russian-forces-strike-central-romny-in-sumy-region-damaging-shops-and-homes-injuring-four.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796907563-414.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 55.8419,
+      "lng": 37.7119,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1600__c1",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-10",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Russian drone crash damages windows at sports school in Kyiv's Obolonskyi district",
+      "he": "נפילת כטב״ם רוסי גורמת נזק לחלונות בבית ספר לחינוך גופני ברובע אובולונסקי בקייב"
+     },
+     "s": {
+      "en": "Windows at a children's sports school in Kyiv's Obolonskyi district were damaged after a Russian drone crashed nearby.",
+      "he": "חלונות בבית ספר לספורט לילדים במחוז אובולונסקי שבקייב ניזוקו לאחר שמל״ט רוסי התרסק בקרבת מקום."
+     },
+     "what": {
+      "en": "Windows at a children's sports school in Kyiv's Obolonskyi district were damaged after a Russian drone crashed nearby.",
+      "he": "חלונות בבית ספר לספורט לילדים במחוז אובולונסקי שבקייב ניזוקו לאחר שמל״ט רוסי התרסק בקרבת מקום."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-10",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Ukrinform.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Ukrinform."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193746-russian-drone-crash-damages-windows-at-sports-school-in-kyivs-obolonskyi-district.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1764923871-852.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.2486,
+      "lng": 30.568,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1600__b2",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-10",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Witkoff outlines Ukraine-U.S.-European talks on security guarantees",
+      "he": "ויטקוף מתאר את השיחות בין אוקראינה, ארה״ב ואירופה בנושא ערבויות ביטחוניות"
+     },
+     "s": {
+      "en": "Representatives of the United States, Ukraine, the E-5 countries, NATO and the European Union discussed the future architecture of Euro-Atlantic security, security guarantees for Ukraine and further diplomatic efforts to end the war.",
+      "he": "נציגי ארצות הברית, אוקראינה, מדינות ה-E-5, נאט״ו והאיחוד האירופי דנו במבנה העתידי של הביטחון האירו-אטלנטי, בערבויות הביטחוניות לאוקראינה ובמאמצים דיפלומטיים נוספים לסיים את המלחמה."
+     },
+     "what": {
+      "en": "Representatives of the United States, Ukraine, the E-5 countries, NATO and the European Union discussed the future architecture of Euro-Atlantic security, security guarantees for Ukraine and further diplomatic efforts to end the war.",
+      "he": "נציגי ארצות הברית, אוקראינה, מדינות ה-E-5, נאט״ו והאיחוד האירופי דנו במבנה העתידי של הביטחון האירו-אטלנטי, בערבויות הביטחוניות לאוקראינה ובמאמצים דיפלומטיים נוספים לסיים את המלחמה."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-10",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Ukrinform.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Ukrinform."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4193654-witkoff-outlines-ukraineuseuropean-talks-on-security-guarantees.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1788716123-188.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.6624,
+      "lng": 30.6384,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1600__b3",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-10",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-10"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-10-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796907563-414.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian forces strike central Romny in Sumy region, damaging shops and homes, injuring four",
+     "caption_he": "כוחות רוסיים תקפו את מרכז רומני במחוז סומי, פגעו בחנויות ובבתים ופצעו ארבעה בני אדם",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian forces strike central romny in sumy region, damaging shops and homes, injuring four",
+     "context_reason": "Article photo matched keywords: strike, romny, sumy, damaging",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-1600/C1.jpg"
+    },
+    "B2": {
+     "url": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1764923871-852.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone crash damages windows at sports school in Kyiv's Obolonskyi district",
+     "caption_he": "נפילת כטב״ם רוסי גורמת נזק לחלונות בבית ספר לחינוך גופני ברובע אובולונסקי בקייב",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian drone crash damages windows at sports school in kyiv's obolonskyi district",
+     "context_reason": "Article photo matched keywords: russian, kyiv, sports, obolonskyi",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-1600/B2.jpg"
+    },
+    "B3": {
+     "url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1788716123-188.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Witkoff outlines Ukraine-U.S.-European talks on security guarantees",
+     "caption_he": "ויטקוף מתאר את השיחות בין אוקראינה, ארה״ב ואירופה בנושא ערבויות ביטחוניות",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "witkoff outlines ukraine-u.s.-european talks on security guarantees",
+     "context_reason": "Article photo matched keywords: ukraine, for, security, guarantees",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-1600/B3.jpg"
+    }
+   }
+  },
   "2026-12-10-1500": {
    "date": "2026-12-10",
    "slot": "1500",
@@ -11844,7 +12138,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 10,
+     "merged_count": 11,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -11853,7 +12147,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-10-0800",
       "2026-12-10-0900",
       "2026-12-10-1200",
-      "2026-12-10-1500"
+      "2026-12-10-1500",
+      "2026-12-10-1600"
      ],
      "_all_countries": [
       "us"
