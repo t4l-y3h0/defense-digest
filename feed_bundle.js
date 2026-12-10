@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-1700",
+ "updated_at": "2026-12-10-1800",
  "dates": [
+  "2026-12-10-1800",
   "2026-12-10-1700",
   "2026-12-10-1600",
   "2026-12-10-1500",
@@ -4987,6 +4988,217 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-1800": {
+   "date": "2026-12-10",
+   "slot": "1800",
+   "wstart": "2026-12-10T15:03:00Z",
+   "wend": "2026-12-10T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+      "Aaronia Shows Integrated Counter-Drone Electronic Warfare System at AOC 2026",
+      "Germany Gets First Look at Army’s Future Missile Air Defense Vehicle"
+     ],
+     "he": [
+      "הפנטגון מאמץ את המונח 'רכישת מטרה שגויה' וזונח את 'אש כוחותינו' בעקבות הפלת מטוס F-16",
+      "ארוניה תציג מערכת לוחמה אלקטרונית משולבת להגנה נגד כטב״מים בכנס AOC 2026",
+      "גרמניה מקבלת הצצה ראשונה לרכב ההגנה האווירית הטילים העתידי של הצבא"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד-כטב״ם",
+     "h": {
+      "en": "Aaronia Shows Integrated Counter-Drone Electronic Warfare System at AOC 2026",
+      "he": "ארוניה תציג מערכת לוחמה אלקטרונית משולבת להגנה נגד כטב״מים בכנס AOC 2026"
+     },
+     "s": {
+      "en": "The German company's AARTOS X9, HAWK T1, and Programmable Smart Jammer combine spectrum sensing, emitter geolocation, and targeted jamming in one architecture.",
+      "he": "מערכות ה-AARTOS X9 וה-HAWK T1 של החברה הגרמנית, לצד המשבש החכם הניתן לתכנות, משלבות חישה ספקטרלית, איכון משדרים ושיבוש ממוקד בארכיטקטורה אחודה אחת."
+     },
+     "what": {
+      "en": "The German company's AARTOS X9, HAWK T1, and Programmable Smart Jammer combine spectrum sensing, emitter geolocation, and targeted jamming in one architecture.",
+      "he": "מערכות ה-AARTOS X9 וה-HAWK T1 של החברה הגרמנית, לצד המשבש החכם הניתן לתכנות, משלבות חישה ספקטרלית, איכון משדרים ושיבוש ממוקד בארכיטקטורה אחודה אחת."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/aaronia-aoc-2026/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/hawk_1080.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.7761,
+      "lng": 7.0337,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1800__a1",
+       "name_en": "Air & Missile Defense",
+       "name_he": "הגנה אווירית ונגד-כטב״ם",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד-כטב״ם",
+     "h": {
+      "en": "Germany Gets First Look at Army’s Future Missile Air Defense Vehicle",
+      "he": "גרמניה מקבלת הצצה ראשונה לרכב ההגנה האווירית הטילים העתידי של הצבא"
+     },
+     "s": {
+      "en": "Germany has gotten its first look at a Boxer-based missile vehicle designed to give army combat troops mobile protection against airborne threats, including drones.",
+      "he": "גרמניה זכתה להצצה ראשונה לרכב טילים המבוסס על בוקסר, שנועד לספק לכוחות הקרב של הצבא הגנה ניידת מפני איומים אוויריים, כולל מזל״טים."
+     },
+     "what": {
+      "en": "Germany has gotten its first look at a Boxer-based missile vehicle designed to give army combat troops mobile protection against airborne threats, including drones.",
+      "he": "גרמניה זכתה להצצה ראשונה לרכב טילים המבוסס על בוקסר, שנועד לספק לכוחות הקרב של הצבא הגנה ניידת מפני איומים אוויריים, כולל מזל״טים."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/germany-gets-first-look-at-armys-future-missile-air-defense-vehicle/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/germany-air-defense-vehicle.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.5446,
+      "lng": 6.9621,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1800__a2",
+       "name_en": "Air & Missile Defense",
+       "name_he": "הגנה אווירית ונגד-כטב״ם",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-10-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/hawk_1080.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Aaronia Shows Integrated Counter-Drone Electronic Warfare System at AOC 2026",
+     "caption_he": "ארוניה תציג מערכת לוחמה אלקטרונית משולבת להגנה נגד כטב״מים בכנס AOC 2026",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, 2026, hawk",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-10-1800/A1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/germany-air-defense-vehicle.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Germany Gets First Look at Army’s Future Missile Air Defense Vehicle",
+     "caption_he": "גרמניה מקבלת הצצה ראשונה לרכב ההגנה האווירית הטילים העתידי של הצבא",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: air, germany, vehicle",
+     "dimensions": "1600x575",
+     "local_src": "img/2026-12-10-1800/A2.jpg"
+    }
+   }
+  },
   "2026-12-10-1700": {
    "date": "2026-12-10",
    "slot": "1700",
@@ -12687,7 +12899,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 11,
+     "merged_count": 12,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -12697,7 +12909,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-10-0900",
       "2026-12-10-1200",
       "2026-12-10-1500",
-      "2026-12-10-1600"
+      "2026-12-10-1600",
+      "2026-12-10-1800"
      ],
      "_all_countries": [
       "us"
