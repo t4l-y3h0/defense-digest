@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-1400",
+ "updated_at": "2026-12-10-1500",
  "dates": [
+  "2026-12-10-1500",
   "2026-12-10-1400",
   "2026-12-10-1300",
   "2026-12-10-1200",
@@ -4984,6 +4985,627 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-1500": {
+   "date": "2026-12-10",
+   "slot": "1500",
+   "wstart": "2026-12-10T12:03:00Z",
+   "wend": "2026-12-10T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
+      "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+      "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down"
+     ],
+     "he": [
+      "חיל האוויר שואף לקצץ במחצית את זמן עדכון הל״א באמצעות בינה מלאכותית חדשה, 'אנוביס'",
+      "אלביט מערכות מוכרת את מפעל מנועי הכטב״מים שלה בבריטניה בעקבות שנים של מחאות נגד ישראל",
+      "הפנטגון מאמץ את המונח ״הכוונת שגיאה״ וגונז את המונח ״אש כוחותינו״ בעקבות הפלת מטוס F-16"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
+      "he": "חיל האוויר שואף לקצץ במחצית את זמן עדכון הל״א באמצעות בינה מלאכותית חדשה, 'אנוביס'"
+     },
+     "s": {
+      "en": "The long-term goal: After an aircraft spots a threat, an updated Mission Data File could be developed and uploaded in-flight.",
+      "he": "היעד לטווח הארוך: לאחר שכלי טיס מזהה איום, ניתן יהיה לפתח קובץ נתוני משימה מעודכן ולהעלות אותו תוך כדי טיסה."
+     },
+     "what": {
+      "en": "The long-term goal: After an aircraft spots a threat, an updated Mission Data File could be developed and uploaded in-flight.",
+      "he": "היעד לטווח הארוך: לאחר שכלי טיס מזהה איום, ניתן יהיה לפתח קובץ נתוני משימה מעודכן ולהעלות אותו תוך כדי טיסה."
+     },
+     "figs": {
+      "en": "Source: Breaking Defense · Reported 2026-12-10",
+      "he": "מקור: Breaking Defense · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Breaking Defense.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Breaking Defense."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261209_DVIDS_f35_flying_9910506-scaled-e1796848710538-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.9485,
+      "lng": -77.0008,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__b1",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Breaking Defense · Reported 2026-12-10",
+       "specs_he": "מקור: Breaking Defense · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+      "he": "אלביט מערכות מוכרת את מפעל מנועי הכטב״מים שלה בבריטניה בעקבות שנים של מחאות נגד ישראל"
+     },
+     "s": {
+      "en": "Owned by Elbit since 1995, the facility became a prominent target of demonstrations and vandalism by anti-Israel groups from across the United Kingdom.",
+      "he": "המתקן, הנמצא בבעלות אלביט מאז 1995, הפך ליעד בולט להפגנות ולמעשי ונדליזם מצד קבוצות אנטי-ישראליות מכל רחבי בריטניה."
+     },
+     "what": {
+      "en": "Owned by Elbit since 1995, the facility became a prominent target of demonstrations and vandalism by anti-Israel groups from across the United Kingdom.",
+      "he": "המתקן, הנמצא בבעלות אלביט מאז 1995, הפך ליעד בולט להפגנות ולמעשי ונדליזם מצד קבוצות אנטי-ישראליות מכל רחבי בריטניה."
+     },
+     "figs": {
+      "en": "Source: Defense News · Reported 2026-12-10",
+      "he": "מקור: Defense News · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Defense News.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Defense News."
+     },
+     "israel": {
+      "en": "Direct Israeli defense relevance.",
+      "he": "רלוונטיות ישירה לתעשייה הביטחונית הישראלית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2197684663.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 31.943,
+      "lng": 34.64,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__b2",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: Defense News · Reported 2026-12-10",
+       "specs_he": "מקור: Defense News · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "UK Troops Help Estonia Build Anti-Tank Defenses Near Russian Border",
+      "he": "כוחות בריטיים מסייעים לאסטוניה לבנות ביצורים נגד טנקים ליד הגבול הרוסי"
+     },
+     "s": {
+      "en": "The UK is helping Estonia build anti-tank defenses near its border with Russia as part of a wider effort to reinforce NATO’s eastern flank.",
+      "he": "בריטניה מסייעת לאסטוניה לבנות מערכי הגנה נגד טנקים ליד גבולה עם רוסיה, כחלק ממאמץ רחב יותר לחיזוק האגף המזרחי של נאט״ו."
+     },
+     "what": {
+      "en": "The UK is helping Estonia build anti-tank defenses near its border with Russia as part of a wider effort to reinforce NATO’s eastern flank.",
+      "he": "בריטניה מסייעת לאסטוניה לבנות מערכי הגנה נגד טנקים ליד גבולה עם רוסיה, כחלק ממאמץ רחב יותר לחיזוק האגף המזרחי של נאט״ו."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/uk-estonia-defense-russian-border/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2024/09/54002019935_6dc0789202_o-1024x640.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 51.5725,
+      "lng": -0.3006,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__b4",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "GB",
+       "country": "GB",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Moldova Finds Wreckage of Suspected Russian Jet-Powered Drone",
+      "he": "מולדובה מוצאת שרידים של כלי טיס בלתי מאויש חשוד מתוצרת רוסיה המונע על ידי מנוע סילון"
+     },
+     "s": {
+      "en": "Moldovan police found the wreckage of a suspected Russian drone that crashed and exploded in a wooded area in the country’s north.",
+      "he": "המשטרה המולדובנית מצאה את שרידי מה שנראה ככטב״ם רוסי שהתרסק והתפוצץ באזור מיוער בצפון המדינה."
+     },
+     "what": {
+      "en": "Moldovan police found the wreckage of a suspected Russian drone that crashed and exploded in a wooded area in the country’s north.",
+      "he": "המשטרה המולדובנית מצאה את שרידי מה שנראה ככטב״ם רוסי שהתרסק והתפוצץ באזור מיוער בצפון המדינה."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/moldova-wreckage-russian-drone/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2023/09/Fmctc-MWIAAyVBC.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 55.7536,
+      "lng": 37.8129,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__b5",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Aerial & Uncrewed Systems",
+     "typeHe": "מערכות אוויריות וכטב״מים",
+     "h": {
+      "en": "Greece Holds Off on New Funding for NATO’s Ukraine Arms Program",
+      "he": "יוון מעכבת מימון חדש לתוכנית הנשק של נאט״ו לאוקראינה"
+     },
+     "s": {
+      "en": "Greece has told NATO it will hold off on making another contribution to the Prioritized Ukraine Requirements List.",
+      "he": "יוון הודיעה לנאט״ו שהיא תדחה את מתן התרומה הנוספת לרשימת הדרישות המועדפות של אוקראינה."
+     },
+     "what": {
+      "en": "Greece has told NATO it will hold off on making another contribution to the Prioritized Ukraine Requirements List.",
+      "he": "יוון הודיעה לנאט״ו שהיא תדחה את מתן התרומה הנוספת לרשימת הדרישות המועדפות של אוקראינה."
+     },
+     "figs": {
+      "en": "Source: The Defense Post · Reported 2026-12-10",
+      "he": "מקור: The Defense Post · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by The Defense Post.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי The Defense Post."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/greece-natos-ukraine-arms-program/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2025/05/8268516-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.2428,
+      "lng": 30.5477,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__b6",
+       "name_en": "Aerial & Uncrewed Systems",
+       "name_he": "מערכות אוויריות וכטב״מים",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Source: The Defense Post · Reported 2026-12-10",
+       "specs_he": "מקור: The Defense Post · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "Restructuring of the Bundeswehr’s air defence force: Rheinmetall unveils new air defence missile vehicle for the first time",
+      "he": "ארגון מחדש של כוחות ההגנה האווירית של הבונדסוור: ריינמטאל חושפת לראשונה רכב טילים חדש להגנה אווירית"
+     },
+     "s": {
+      "en": "Rheinmetall is making a significant contribution to the expansion of the Bundeswehr’s ground-based air defence. At the activation ceremony of",
+      "he": "חברת ריינמטאל תורמת תרומה משמעותית להרחבת מערך ההגנה האווירית הקרקעית של הבונדסוור. בטקס ההפעלה של"
+     },
+     "what": {
+      "en": "Rheinmetall is making a significant contribution to the expansion of the Bundeswehr’s ground-based air defence. At the activation ceremony of",
+      "he": "חברת ריינמטאל תורמת תרומה משמעותית להרחבת מערך ההגנה האווירית הקרקעית של הבונדסוור. בטקס ההפעלה של"
+     },
+     "figs": {
+      "en": "Source: EDR Magazine · Reported 2026-12-10",
+      "he": "מקור: EDR Magazine · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by EDR Magazine.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי EDR Magazine."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/restructuring-of-the-bundeswehrs-air-defence-force-rheinmetall-unveils-new-air-defence-missile-vehicle-for-the-first-time"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/IMG_0097.jpg",
+     "photo_outlet": "EDR Magazine",
+     "geo": {
+      "lat": 50.7289,
+      "lng": 7.0463,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__c1",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: EDR Magazine · Reported 2026-12-10",
+       "specs_he": "מקור: EDR Magazine · דווח ב-2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strike & Munitions",
+     "typeHe": "מערכות תקיפה וחימוש",
+     "h": {
+      "en": "Russian army attacks infrastructure facility in Kryvyi Rih",
+      "he": "הצבא הרוסי תוקף מתקן תשתית בקריבי ריה"
+     },
+     "s": {
+      "en": "Russian forces have carried out a drone strike on Kryvyi Rih in the Dnipropetrovsk region, damaging an infrastructure facility.",
+      "he": "כוחות רוסיים ביצעו מתקפת מזל״טים על קריבי ריה באזור דניפרופטרובסק, וגרמו נזק למתקן תשתית."
+     },
+     "what": {
+      "en": "Russian forces have carried out a drone strike on Kryvyi Rih in the Dnipropetrovsk region, damaging an infrastructure facility.",
+      "he": "כוחות רוסיים ביצעו מתקפת מזל״טים על קריבי ריה באזור דניפרופטרובסק, וגרמו נזק למתקן תשתית."
+     },
+     "figs": {
+      "en": "Source: Ukrinform · Reported 2026-12-10",
+      "he": "מקור: Ukrinform · דווח ב-2026-12-10"
+     },
+     "why": {
+      "en": "Defense technology development reported by Ukrinform.",
+      "he": "עדכון בתחום הטכנולוגיות הביטחוניות שדווח על ידי Ukrinform."
+     },
+     "israel": {
+      "en": "Monitored for regional and defense-industrial benchmarking.",
+      "he": "במעקב להשוואה טכנולוגית ותעשייתית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193779-russian-army-attacks-infrastructure-facility-in-kryvyi-rih.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790421489-503.png",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 55.6182,
+      "lng": 37.6111,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-1500__c2",
+       "name_en": "Strike & Munitions",
+       "name_he": "מערכות תקיפה וחימוש",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Source: Ukrinform · Reported 2026-12-10",
+       "specs_he": "מקור: Ukrinform · דווח ב-2026-12-10"
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted (Deterministic RSS Fallback).",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה (סינתזת גיבוי מ-RSS מאומת).",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג'ן 0, סינגפור 0, הודו 0, מרוקו 0."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-10-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261209_DVIDS_f35_flying_9910506-scaled-e1796848710538-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
+     "caption_he": "חיל האוויר שואף לקצץ במחצית את זמן עדכון הל״א באמצעות בינה מלאכותית חדשה, 'אנוביס'",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "air force aims to slash ew update time in half with new ai, ‘anubis’",
+     "context_reason": "Article photo matched keywords: air, half, force, anubis",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-10-1500/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2197684663.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+     "caption_he": "אלביט מערכות מוכרת את מפעל מנועי הכטב״מים שלה בבריטניה בעקבות שנים של מחאות נגד ישראל",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "elbit systems sells uk drone engine plant following years of anti-israel protests",
+     "context_reason": "Article photo matched keywords: sells, years, drone, plant",
+     "dimensions": "1600x1048",
+     "local_src": "img/2026-12-10-1500/B2.jpg"
+    },
+    "B4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2024/09/54002019935_6dc0789202_o-1024x640.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Interior of a new Estonian Defence Forces military camp near the Russian border. Photo: Estonian Centre for Defence Investments",
+     "caption_he": "כוחות בריטיים מסייעים לאסטוניה לבנות ביצורים נגד טנקים ליד הגבול הרוסי",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "interior of a new estonian defence forces military camp near the russian border. photo: estonian centre for defence investments",
+     "context_reason": "Article photo matched keywords: russian, the, russia, estonia",
+     "dimensions": "1024x640",
+     "local_src": "img/2026-12-10-1500/B4.jpg"
+    },
+    "B5": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2023/09/Fmctc-MWIAAyVBC.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Moldova Finds Wreckage of Suspected Russian Jet-Powered Drone",
+     "caption_he": "מולדובה מוצאת שרידים של כלי טיס בלתי מאויש חשוד מתוצרת רוסיה המונע על ידי מנוע סילון",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-10-1500/B5.jpg"
+    },
+    "B6": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2025/05/8268516-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Greece Holds Off on New Funding for NATO’s Ukraine Arms Program",
+     "caption_he": "יוון מעכבת מימון חדש לתוכנית הנשק של נאט״ו לאוקראינה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-10-1500/B6.jpg"
+    },
+    "C1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/IMG_0097.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Restructuring of the Bundeswehr’s air defence force: Rheinmetall unveils new air defence missile vehicle for the first time",
+     "caption_he": "ארגון מחדש של כוחות ההגנה האווירית של הבונדסוור: ריינמטאל חושפת לראשונה רכב טילים חדש להגנה אווירית",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-10-1500/C1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1790421489-503.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian army attacks infrastructure facility in Kryvyi Rih",
+     "caption_he": "הצבא הרוסי תוקף מתקן תשתית בקריבי ריה",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian army attacks infrastructure facility in kryvyi rih",
+     "context_reason": "Article photo matched keywords: infrastructure, army, facility, russian",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-1500/C2.jpg"
+    }
+   }
+  },
   "2026-12-10-1400": {
    "date": "2026-12-10",
    "slot": "1400",
@@ -11222,7 +11844,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 9,
+     "merged_count": 10,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -11230,7 +11852,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-10-0600",
       "2026-12-10-0800",
       "2026-12-10-0900",
-      "2026-12-10-1200"
+      "2026-12-10-1200",
+      "2026-12-10-1500"
      ],
      "_all_countries": [
       "us"
