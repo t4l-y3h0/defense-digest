@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-2100",
+ "updated_at": "2026-12-10-2200",
  "dates": [
+  "2026-12-10-2200",
   "2026-12-10-2100",
   "2026-12-10-2000",
   "2026-12-10-1900",
@@ -9430,6 +9431,338 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-2200": {
+   "date": "2026-12-10",
+   "slot": "2200",
+   "wstart": "2026-12-10T19:03:00Z",
+   "wend": "2026-12-10T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF concludes tenure of Defense Minister Israel Katz with General Staff farewell.",
+      "US Navy establishes 9th Fleet to centralize command of ballistic missile submarines and nuclear communications.",
+      "Airbus integrates Link 16 and Mistral missiles on Tiger helicopters for enhanced C-UAS capabilities.",
+      "US Army selects Oshkosh Defense for Common Autonomous Multi-Domain Launcher (CAML) development."
+     ],
+     "he": [
+      "צה״ל מקיים טקס פרידה משר הביטחון ישראל כ״ץ בהשתתפות פורום מטכ״ל.",
+      "צי ארה״ב מקים את הצי ה-9 לריכוז הפיקוד על צוללות טילים בליסטיים ומערכות תקשורת גרעיניות.",
+      "איירבוס משלבת מערכות Link 16 וטילי מיסטרל במסוקי טייגר לשיפור יכולות ההגנה נגד כטב״מים.",
+      "צבא ארה״ב בחר באושקוש דיפנס לפיתוח משגר רב-תחומי אוטונומי משותף (CAML)."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Airbus Enhances Tiger Helicopter with C-UAS Capabilities",
+      "he": "איירבוס משדרגת את מסוק הטייגר ליכולות הגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "The French military has successfully modified Tiger helicopters with Link 16 and Mistral air-to-air missiles to counter drone threats. This upgrade follows operational success in the Middle East.",
+      "he": "צבא צרפת ביצע התאמות מוצלחות במסוקי טייגר באמצעות שילוב מערכות Link 16 וטילי אוויר-אוויר מסוג מיסטרל להתמודדות עם איומי כטב״מים. השדרוג מגיע בעקבות הצלחה מבצעית במזרח התיכון."
+     },
+     "what": {
+      "en": "Airbus is promoting the Tiger helicopter's new role as a 'drone-killer' after the French military integrated Link 16 data links and Mistral missiles. These rapid modifications allow the platform to detect and neutralize unmanned aerial systems in contested environments.",
+      "he": "איירבוס מקדמת את תפקידו החדש של מסוק הטייגר כ״קוטל כטב״מים״ לאחר שהצבא הצרפתי שילב בו קישורי נתונים מסוג Link 16 וטילי מיסטרל. התאמות מהירות אלו מאפשרות לפלטפורמה לזהות ולנטרל כלי טיס בלתי מאוישים בסביבות לחימה מאוימות."
+     },
+     "figs": {
+      "seller": "Airbus",
+      "buyer": "French Armed Forces",
+      "item": "Tiger Helicopter C-UAS Upgrade",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: Airbus · buyer: French Armed Forces · item: Tiger Helicopter C-UAS Upgrade · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: French Armed Forces · מערכת/פרויקט: Tiger Helicopter C-UAS Upgrade · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "This development highlights the shift toward using rotary-wing assets for counter-drone missions, providing a mobile and responsive layer of air defense.",
+      "he": "פיתוח זה מדגיש את המעבר לשימוש בנכסים בעלי כנף סובבת למשימות הגנה נגד כטב״מים, תוך מתן שכבת הגנה אווירית ניידת ומגיבה."
+     },
+     "israel": {
+      "en": "The French deployment in the Middle East underscores the regional necessity for advanced C-UAS solutions, a field where Israeli industry remains a global leader.",
+      "he": "הפריסה הצרפתית במזרח התיכון מדגישה את הצורך האזורי בפתרונות הגנה נגד כטב״מים מתקדמים, תחום שבו התעשייה הישראלית נותרה מובילה עולמית."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/"
+      }
+     ],
+     "geo": {
+      "lat": 48.85,
+      "lng": 2.35,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Tiger Helicopter",
+       "name_he": "מסוק טייגר",
+       "manufacturer": "Airbus",
+       "country": "France/Germany",
+       "category_en": "Attack Helicopter",
+       "category_he": "מסוק קרב",
+       "specs_en": "Equipped with Link 16 and Mistral missiles for C-UAS.",
+       "specs_he": "מצויד ב-Link 16 וטילי מיסטרל למשימות הגנה נגד כטב״מים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Capture-decran-le-2026-12-10-a-11.48.18-scaled-e1796932714392-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "French Tiger helicopter modified for C-UAS.",
+     "photo_caption_he": "מסוק טייגר צרפתי שעבר התאמות למשימות הגנה נגד כטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Command",
+     "typeHe": "פיקוד ימי",
+     "h": {
+      "en": "US Navy Stands Up 9th Fleet for Nuclear Command",
+      "he": "צי ארה״ב מקים את הצי ה-9 לפיקוד גרעיני"
+     },
+     "s": {
+      "en": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet to oversee ballistic missile submarines and strategic communications. This reorganization centralizes control over the nuclear triad's maritime leg.",
+      "he": "האדמירל דריל קודל הכריז על הקמת הצי ה-9 של ארה״ב לפיקוח על צוללות טילים בליסטיים ותקשורת אסטרטגית. ארגון מחדש זה מרכז את השליטה על הזרוע הימית של השילוש הגרעיני."
+     },
+     "what": {
+      "en": "The new 9th Fleet will manage E-6B Mercury aircraft, ballistic missile submarine facilities, and bases responsible for nuclear fleet communications. The move aims to streamline command and control for strategic deterrence.",
+      "he": "הצי ה-9 החדש ינהל את מטוסי ה-E-6B מרקורי, מתקני צוללות טילים בליסטיים ובסיסים האחראים על תקשורת הצי הגרעיני. המהלך נועד לייעל את הפיקוד והשליטה עבור הרתעה אסטרטגית."
+     },
+     "figs": {
+      "seller": "US Navy",
+      "buyer": "US Navy",
+      "item": "9th Fleet Command Structure",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: US Navy · buyer: US Navy · item: 9th Fleet Command Structure · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: US Navy · רוכש/מפעיל: US Navy · מערכת/פרויקט: 9th Fleet Command Structure · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "Centralizing nuclear command under a dedicated fleet reflects the increasing complexity of strategic maritime operations and the need for resilient communications.",
+      "he": "ריכוז הפיקוד הגרעיני תחת צי ייעודי משקף את המורכבות הגוברת של פעולות ימיות אסטרטגיות ואת הצורך בתקשורת עמידה."
+     },
+     "israel": {
+      "en": "Israel maintains close strategic coordination with the US Navy regarding maritime security and regional deterrence.",
+      "he": "ישראל מקיימת תיאום אסטרטגי הדוק עם צי ארה״ב בנושאי ביטחון ימי והרתעה אזורית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "E-6B Mercury",
+       "name_he": "E-6B מרקורי",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Airborne Command Post",
+       "category_he": "מטוס פיקוד מוטס",
+       "specs_en": "Strategic communications and command platform.",
+       "specs_he": "פלטפורמת תקשורת ופיקוד אסטרטגית."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/uss-nebraska.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "USS Nebraska, a ballistic missile submarine.",
+     "photo_caption_he": "הצוללת USS Nebraska, צוללת טילים בליסטיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Leadership",
+     "typeHe": "הנהגה",
+     "h": {
+      "en": "IDF Bids Farewell to Defense Minister Israel Katz",
+      "he": "צה״ל נפרד משר הביטחון ישראל כ״ץ"
+     },
+     "s": {
+      "en": "The IDF held a farewell ceremony for outgoing Defense Minister Israel Katz at Camp Rabin. Chief of Staff Lt. Gen. Eyal Zamir and the General Staff Forum thanked him for his service.",
+      "he": "צה״ל קיים טקס פרידה משר הביטחון היוצא ישראל כ״ץ במחנה רבין. הרמטכ״ל רב-אלוף הרצי הלוי ופורום מטכ״ל הודו לו על פועלו."
+     },
+     "what": {
+      "en": "Defense Minister Israel Katz met with the General Staff Forum for a final discussion. The IDF leadership expressed appreciation for his contributions to national security during his tenure.",
+      "he": "שר הביטחון ישראל כ״ץ נפגש עם פורום המטה הכללי לשיחת פרידה. פיקוד צה״ל הביע הערכה לתרומתו לביטחון הלאומי במהלך כהונתו."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Ministerial Transition",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "item: Ministerial Transition · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "מערכת/פרויקט: Ministerial Transition · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The transition marks a change in the political oversight of the Israeli defense establishment during a period of high regional tension.",
+      "he": "חילופי התפקידים מסמנים שינוי בדרג המדיני המפקח על מערכת הביטחון בתקופה של מתיחות אזורית גבוהה."
+     },
+     "israel": {
+      "en": "This is a domestic Israeli political and military transition.",
+      "he": "מדובר בתהליך חילופי תפקידים פוליטי וצבאי פנימי בישראל."
+     },
+     "src": [
+      {
+       "t": "IDF Online",
+       "u": "https://www.idf.il/357287"
+      }
+     ],
+     "geo": {
+      "lat": 32.07,
+      "lng": 34.78,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2200__b1",
+       "name_en": "Ministerial Transition",
+       "name_he": "Ministerial Transition (הנהגה)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: Ministerial Transition · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+       "specs_he": "מערכת/פרויקט: Ministerial Transition · תאריך: 2026-12-10 · דיווח: 2026-12-10"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZM-RAFXoAAetYG.jpg",
+     "photo_outlet": "IDF Online",
+     "photo_credit_en": "Photo: IDF Spokesperson",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "Minister Israel Katz at the farewell ceremony.",
+     "photo_caption_he": "השר ישראל כ״ץ בטקס הפרידה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor US House Intelligence Committee hearings on AI chip diversion.",
+     "Track developments in the Ukraine-Czech 'Drone Deal' initiative.",
+     "Observe Russian military activity in Kaliningrad following Putin's defense statements."
+    ],
+    "he": [
+     "מעקב אחר שימועי ועדת המודיעין של בית הנבחרים בנושא זליגת שבבי AI.",
+     "מעקב אחר התפתחויות ביוזמת 'עסקת הכטב״מים' בין אוקראינה לצ׳כיה.",
+     "מעקב אחר פעילות צבאית רוסית בקלינינגרד בעקבות הצהרות פוטין."
+    ]
+   },
+   "edition_key": "2026-12-10-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Capture-decran-le-2026-12-10-a-11.48.18-scaled-e1796932714392-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "French Tiger helicopter modified for C-UAS.",
+     "caption_he": "מסוק טייגר צרפתי שעבר התאמות למשימות הגנה נגד כטב״מים.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "French Army Airbus Tiger attack helicopter",
+     "context_reason": "The image clearly depicts the Airbus Tiger helicopter, which is the primary subject of the article.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-10-2200/A1.jpg"
+    },
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/uss-nebraska.jpg",
+     "outlet": "Defense News",
+     "caption_en": "USS Nebraska, a ballistic missile submarine.",
+     "caption_he": "הצוללת USS Nebraska, צוללת טילים בליסטיים.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ohio-class ballistic missile submarine",
+     "context_reason": "The image depicts a US Navy ballistic missile submarine, which is the primary subject of the story regarding the formation of the 9th Fleet.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-10-2200/D1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZM-RAFXoAAetYG.jpg",
+     "outlet": "IDF Online",
+     "caption_en": "Minister Israel Katz at the farewell ceremony.",
+     "caption_he": "השר ישראל כ״ץ בטקס הפרידה.",
+     "credit_en": "Photo: IDF Spokesperson",
+     "credit_he": "תמונה: דובר צה״ל",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IDF Chief of Staff Lt. Gen. Herzi Halevi presenting a gift to outgoing Defense Minister Israel Katz",
+     "context_reason": "The image depicts the specific individuals mentioned in the story context during an official military farewell ceremony.",
+     "dimensions": "1199x800",
+     "local_src": "img/2026-12-10-2200/B1.jpg"
+    }
+   }
+  },
   "2026-12-10-2100": {
    "date": "2026-12-10",
    "slot": "2100",
