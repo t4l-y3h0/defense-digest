@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-0500",
+ "updated_at": "2026-12-10-0600",
  "dates": [
+  "2026-12-10-0600",
   "2026-12-10-0500",
   "2026-12-10-0400",
   "2026-12-10-0300",
@@ -4976,6 +4977,156 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-10-0600": {
+   "date": "2026-12-10",
+   "slot": "0600",
+   "wstart": "2026-12-09T18:05:00Z",
+   "wend": "2026-12-10T04:05:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon adopts 'incorrect targeting' terminology following F-16 friendly-fire incident.",
+      "U.S. Congress faces Dec. 11 deadline for continuing resolution as funding negotiations stall.",
+      "GAO warns military acquisition reforms may be superficial rebranding of legacy systems."
+     ],
+     "he": [
+      "הפנטגון מאמץ את המונח 'הכוונה שגויה' בעקבות תקרית הירי הדו-צדדי במטוס F-16.",
+      "הקונגרס האמריקאי ניצב בפני דד-ליין ב-11 בדצמבר לאישור תקציב המשכי, בעוד המו״מ תקוע.",
+      "דוח ה-GAO מזהיר כי רפורמות ברכש הצבאי עלולות להסתכם במיתוג מחדש של מערכות מיושנות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Policy",
+     "typeHe": "מדיניות",
+     "h": {
+      "en": "U.S. Congress Faces Dec. 11 Deadline for Continuing Resolution",
+      "he": "הקונגרס האמריקאי ניצב בפני דד-ליין ב-11 בדצמבר לאישור תקציב המשכי"
+     },
+     "s": {
+      "en": "House and Senate leaders have failed to reach a consensus on a continuing resolution (CR) to fund the government, with a deadline set for December 11. Failure to pass the measure risks a partial government shutdown affecting defense procurement timelines.",
+      "he": "מנהיגי בית הנבחרים והסנאט לא הצליחו להגיע להסכמה על תקציב המשכי (CR) למימון הממשל, כאשר הדד-ליין נקבע ל-11 בדצמבר. אי-אישור המהלך מסכן השבתה חלקית של הממשל שתשפיע על לוחות זמני הרכש הביטחוני."
+     },
+     "what": {
+      "en": "The House passed a stopgap funding measure, but the Senate has deferred its vote, creating a legislative impasse. The uncertainty threatens to delay critical defense programs and infrastructure projects currently awaiting fiscal authorization.",
+      "he": "בית הנבחרים העביר הצעת מימון זמנית, אך הסנאט דחה את ההצבעה, מה שיוצר מבוי סתום חקיקתי. אי-הוודאות מאיימת לעכב תוכניות ביטחוניות קריטיות ופרויקטי תשתית הממתינים כעת לאישור תקציבי."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Government Funding",
+      "val": "N/A",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-10",
+      "en": "item: Government Funding · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+      "he": "מערכת/פרויקט: Government Funding · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "Fiscal instability directly impacts the Pentagon's ability to execute long-term procurement strategies and maintain readiness.",
+      "he": "חוסר יציבות פיסקאלית משפיע ישירות על יכולת הפנטגון להוציא לפועל אסטרטגיות רכש ארוכות טווח ולשמור על כשירות מבצעית."
+     },
+     "israel": {
+      "en": "Delays in U.S. defense appropriations can impact the timing of Foreign Military Financing (FMF) disbursements for Israeli procurement.",
+      "he": "עיכובים בהקצאות תקציב הביטחון האמריקאי עלולים להשפיע על תזמון העברת כספי הסיוע הצבאי (FMF) לרכש ישראלי."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
+      }
+     ],
+     "geo": {
+      "lat": 38.88,
+      "lng": -77.0,
+      "label_en": "U.S. Capitol, Washington D.C.",
+      "label_he": "הקפיטול, וושינגטון די.סי."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-0600__d1",
+       "name_en": "Government Funding",
+       "name_he": "Government Funding (מדיניות)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Government Funding · deal_date: 2026-12-09 · rep_date: 2026-12-10",
+       "specs_he": "מערכת/פרויקט: Government Funding · תאריך: 2026-12-09 · דיווח: 2026-12-10"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/02/240229_schumer_johnson_GettyImages-1850746392-scaled-e1709241737460-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Senate and House leadership in negotiations.",
+     "photo_caption_he": "הנהגת הסנאט ובית הנבחרים במו״מ.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Congressional vote on Dec 11 CR.",
+     "Pentagon base competition site selection.",
+     "Zelenskyy's reports on Russia-Iran cooperation.",
+     "GAO follow-up on acquisition reform efficacy."
+    ],
+    "he": [
+     "הצבעת הקונגרס על תקציב המשכי ב-11 בדצמבר.",
+     "בחירת אתרים לתחרות בסיסי הפנטגון.",
+     "דיווחיו של זלנסקי על שיתוף פעולה רוסי-איראני.",
+     "מעקב GAO אחר יעילות רפורמות הרכש."
+    ]
+   },
+   "edition_key": "2026-12-10-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/02/240229_schumer_johnson_GettyImages-1850746392-scaled-e1709241737460-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Senate and House leadership in negotiations.",
+     "caption_he": "הנהגת הסנאט ובית הנבחרים במו״מ.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "house passes funding stopgap, while senate defers vote on its cr version",
+     "context_reason": "Article photo matched keywords: house, fund, pass, senate",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-10-0600/D1.jpg"
+    }
+   }
+  },
   "2026-12-10-0500": {
    "date": "2026-12-10",
    "slot": "0500",
@@ -6717,11 +6868,12 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 4,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
-      "2026-12-10-0500"
+      "2026-12-10-0500",
+      "2026-12-10-0600"
      ],
      "_all_countries": [
       "us"
@@ -77490,6 +77642,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal"
       }
      ],
      "geo": {
@@ -77538,10 +77694,11 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "אבות-הטיפוס של ה-CCA נפרסו בהצלחה בטיסה חוצת-יבשת כדי להתחיל בניסויי אינטגרציה מבצעיים עם מטוסי קרב מאוישים."
       }
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-1900",
-      "2026-12-05-1000"
+      "2026-12-05-1000",
+      "2026-12-10-0600"
      ],
      "_all_countries": [
       "us"
@@ -77567,6 +77724,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-05-1000"
+      },
+      {
+       "h": {
+        "en": "USAF Collaborative Combat Aircraft Complete 1,700-Mile Unescorted Transit",
+        "he": "כלי טיס קרביים שיתופיים (CCA) של חיל האוויר האמריקאי השלימו טיסה ללא ליווי לטווח של 1,700 מייל."
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-10-0600"
       }
      ]
     },
