@@ -7378,12 +7378,13 @@
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
       "2026-12-10-0500",
-      "2026-12-10-0600"
+      "2026-12-10-0600",
+      "2026-12-10-0800"
      ],
      "_all_countries": [
       "us"
@@ -7392,6 +7393,16 @@
       "The Pentagon has officially retired the term 'friendly fire' in favor of 'incorrect targeting' to describe Monday's incident where a U.S. F-16 was downed by another U.S. aircraft. The shift reflects a new policy to address the complexities of modern combat environments.",
       "Following the loss of an F-16 in a fratricide incident on Monday, Pentagon officials stated that 'incorrect targeting' and the 'fog of conflict' are the new standard descriptors for such events. This update clarifies the administrative language used for intern",
       "Following the loss of an F-16 on Monday, officials stated that 'incorrect targeting' and the 'fog of conflict' are more accurate descriptors for the technical and human factors involved in the engagement."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Pentagon Adopts 'Incorrect Targeting' Terminology Following F-16 Incident",
+        "he": "הפנטגון מאמץ את המונח 'מיקוד שגוי' בעקבות תקרית ה-F-16"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-10-0800"
+      }
      ]
     },
     {
@@ -45965,7 +45976,7 @@
     {
      "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -46007,6 +46018,10 @@
       {
        "t": "idfonline",
        "u": "https://x.com/idfonline/status/2129788549251715078"
+      },
+      {
+       "t": "idfonline",
+       "u": "https://x.com/idfonline/status/2130905731079483671"
       }
      ],
      "geo": {
@@ -46038,9 +46053,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-07-0700"
+      "2026-12-07-0700",
+      "2026-12-10-0800"
      ],
      "_all_countries": [
       "il"
@@ -46049,6 +46065,16 @@
       "The IDF Home Front Command will conduct a routine siren test today at 12:05 in Kfar HaNassi. Residents are advised that in the event of a real emergency, alerts will be issued via the Home Front Command app.",
       "The IDF Home Front Command has scheduled a siren test for Kfar HaNassi today at 12:05 local time. Residents are advised that in the event of a real emergency, alerts will be pushed via the Home Front Command app.",
       "Routine siren testing is being conducted to ensure operational readiness of the alert systems in the northern region."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Home Front Command Siren Test in Tal Shahar",
+        "he": "בדיקת צופרים של פיקוד העורף במושב טל שחר"
+       },
+       "t": "idfonline",
+       "edition": "2026-12-10-0800"
+      }
      ]
     }
    ],
