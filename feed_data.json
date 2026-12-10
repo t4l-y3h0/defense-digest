@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-10-2200",
+ "updated_at": "2026-12-10-2300",
  "dates": [
+  "2026-12-10-2300",
   "2026-12-10-2200",
   "2026-12-10-2100",
   "2026-12-10-2000",
@@ -9431,6 +9432,1157 @@
   }
  ],
  "digests": {
+  "2026-12-10-2300": {
+   "date": "2026-12-10",
+   "slot": "2300",
+   "wstart": "2026-12-10T20:03:00Z",
+   "wend": "2026-12-10T21:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Gadi Eisenkot is sworn in as Israel's 15th Prime Minister, signaling a major shift in defense and security policy.",
+      "Ukraine and France discuss the development of the 'Freyja' anti-ballistic missile system to counter Russian strikes.",
+      "EU lawmakers reach a landmark agreement on a 'Military Schengen' zone to expedite troop and equipment movement.",
+      "New imagery confirms China's KJ-600 carrier-based AEW&C aircraft has reached at least three airframes in advanced testing."
+     ],
+     "he": [
+      "גדי איזנקוט הושבע לראש הממשלה ה-15 של ישראל, מהלך המסמן שינוי משמעותי במדיניות הביטחון וההגנה.",
+      "אוקראינה וצרפת דנות בפיתוח מערכת 'פרייה' (Freyja) להגנה מפני טילים בליסטיים כמענה למתקפות הרוסיות.",
+      "מחוקקי האיחוד האירופי הגיעו להסכם היסטורי על אזור 'שנגן צבאי' לזירוז תנועת כוחות וציוד צבאי.",
+      "תיעוד חדש מאשר כי מטוס השליטה והבקרה הסיני KJ-600 הגיע לפחות לשלושה שלדי מטוסים בשלבי ניסוי מתקדמים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Strategic Policy",
+     "typeHe": "מדיניות אסטרטגית",
+     "h": {
+      "en": "Gadi Eisenkot Sworn In as Israel's 15th Prime Minister",
+      "he": "גדי איזנקוט הושבע לראש הממשלה ה-15 של מדינת ישראל"
+     },
+     "s": {
+      "en": "Former IDF Chief of Staff Gadi Eisenkot has been officially sworn in as Prime Minister following a Knesset vote, replacing Benjamin Netanyahu.",
+      "he": "הרמטכ״ל לשעבר גדי איזנקוט הושבע רשמית לתפקיד ראש הממשלה לאחר הצבעת הכנסת, כשהוא מחליף את בנימין נתניהו."
+     },
+     "what": {
+      "en": "In a significant political and strategic shift, the Knesset approved Gadi Eisenkot as the 15th Prime Minister of Israel. Eisenkot, who previously served as the IDF Chief of Staff and a member of the War Cabinet, takes office during a period of intense regional security challenges. His appointment is expected to bring a focus on long-term defense planning and a potential restructuring of the multi-year defense budget to address munitions production and border security.",
+      "he": "בשינוי פוליטי ואסטרטגי משמעותי, הכנסת אישרה את מינויו של גדי איזנקוט לראש הממשלה ה-15 של ישראל. איזנקוט, ששימש בעבר כרמטכ״ל וכחבר בקבינט המלחמה, נכנס לתפקידו בתקופה של אתגרים ביטחוניים אזוריים מורכבים. מינויו צפוי להביא להתמקדות בתכנון ביטחוני ארוך טווח ובארגון מחדש אפשרי של תקציב הביטחון הרב-שנתי לטובת ייצור תחמושת ואבטחת גבולות."
+     },
+     "figs": {
+      "item": "Prime Ministership",
+      "rep_date": "2026-12-10",
+      "en": "item: Prime Ministership · rep_date: 2026-12-10",
+      "he": "מערכת/פרויקט: Prime Ministership · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The transition to a former military chief as Prime Minister likely signals a more structured, defense-centric approach to Israel's regional strategy and military-industrial priorities.",
+      "he": "המעבר לרמטכ״ל לשעבר כראש ממשלה מסמן ככל הנראה גישה מובנית וממוקדת ביטחון לאסטרטגיה האזורית של ישראל ולסדרי העדיפויות הביטחוניים-תעשייתיים."
+     },
+     "israel": {
+      "en": "Direct leadership change in the State of Israel with immediate implications for MoD and MAFAT strategic direction.",
+      "he": "שינוי הנהגה ישיר במדינת ישראל עם השלכות מיידיות על הכיוון האסטרטגי של משרד הביטחון ומפא״ת."
+     },
+     "src": [
+      {
+       "t": "Sentdefender",
+       "u": "https://x.com/sentdefender/status/2131121632840175664"
+      },
+      {
+       "t": "Osinttechnical",
+       "u": "https://x.com/Osinttechnical/status/2131127108454039677"
+      }
+     ],
+     "geo": {
+      "lat": 31.7767,
+      "lng": 35.2007,
+      "label_en": "The Knesset, Jerusalem",
+      "label_he": "הכנסת, ירושלים"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZNIz0cXEAEtvWJ.jpg",
+     "photo_outlet": "Osinttechnical",
+     "photo_credit_en": "Photo: Osinttechnical via X",
+     "photo_credit_he": "תמונה: Osinttechnical דרך X",
+     "photo_caption_en": "Gadi Eisenkot officially sworn in as Israel's Prime Minister.",
+     "photo_caption_he": "גדי איזנקוט הושבע רשמית לראש ממשלת ישראל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__c1",
+       "name_en": "Prime Ministership",
+       "name_he": "Prime Ministership (מדיניות אסטרטגית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Prime Ministership · rep_date: 2026-12-10",
+       "specs_he": "מערכת/פרויקט: Prime Ministership · דיווח: 2026-12-10"
+      }
+     ]
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Ukraine and France Discuss 'Freyja' Anti-Ballistic Missile System Development",
+      "he": "אוקראינה וצרפת דנות בפיתוח מערכת 'פרייה' להגנה מפני טילים בליסטיים"
+     },
+     "s": {
+      "en": "President Zelensky and President Macron held talks regarding the Freyja system, a new anti-ballistic missile capability aimed at protecting Ukrainian infrastructure.",
+      "he": "הנשיא זלנסקי והנשיא מקרון קיימו שיחות בנוגע למערכת 'פרייה' (Freyja), יכולת חדשה להגנה מפני טילים בליסטיים שנועדה להגן על תשתיות אוקראיניות."
+     },
+     "what": {
+      "en": "Ukrainian President Volodymyr Zelensky and French President Emmanuel Macron discussed the ongoing work on the Freyja anti-ballistic missile system. While technical specifications remain classified, the system is part of a broader effort to provide Ukraine with advanced kinetic interceptors capable of neutralizing Russian ballistic threats. The discussion also touched on the integration of French defense technology into Ukraine's multi-layered air defense network.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי ונשיא צרפת עמנואל מקרון דנו בעבודה המתמשכת על מערכת הטילים נגד טילים 'פרייה'. בעוד שהמפרט הטכני נותר מסווג, המערכת היא חלק ממאמץ רחב יותר לספק לאוקראינה מיירטים קינטיים מתקדמים המסוגלים לנטרל איומים בליסטיים רוסיים. הדיון עסק גם בשילוב טכנולוגיית הגנה צרפתית ברשת ההגנה האווירית הרב-שכבתית של אוקראינה."
+     },
+     "figs": {
+      "seller": "France",
+      "buyer": "Ukraine",
+      "item": "Freyja ABM System",
+      "rep_date": "2026-12-10",
+      "en": "seller: France · buyer: Ukraine · item: Freyja ABM System · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: France · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Freyja ABM System · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The development of a dedicated anti-ballistic system like Freyja highlights the shift toward high-end interceptors to counter the increasing use of ballistic missiles in the conflict.",
+      "he": "פיתוח מערכת ייעודית נגד טילים בליסטיים כמו 'פרייה' מדגיש את המעבר למיירטים מתקדמים כדי להתמודד עם השימוש הגובר בטילים בליסטיים בעימות."
+     },
+     "israel": {
+      "en": "Relevant to Israel's interest in global ABM proliferation and the performance of European interceptors against Russian-made ballistic missiles.",
+      "he": "רלוונטי לעניין של ישראל בתפוצת מערכות הגנה נגד טילים בליסטיים (ABM) בעולם ובביצועי מיירטים אירופיים מול טילים בליסטיים מתוצרת רוסיה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4193967-zelensky-macron-discuss-work-on-freyja-antiballistic-missile-system.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Freyja",
+       "name_he": "פרייה",
+       "manufacturer": "French Defense Industry",
+       "country": "France",
+       "category_en": "Anti-Ballistic Missile System",
+       "category_he": "מערכת להגנה מפני טילים בליסטיים"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796930469-742.jpg",
+     "photo_outlet": "Ukrinform"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Police Logs Reveal Inadequate Defenses During Langley AFB Drone Incursions",
+      "he": "יומני המשטרה חושפים הגנות לקויות במהלך חדירות כטב״מים לבסיס לנגלי"
+     },
+     "s": {
+      "en": "Newly released police records show that local law enforcement struggled to track drone intruders while base defenses were deemed inadequate.",
+      "he": "רישומי משטרה שפורסמו לאחרונה מראים כי רשויות אכיפת החוק המקומיות התקשו לעקוב אחר כטב״מים פולשים, בעוד שהגנות הבסיס נמצאו לא מספקות."
+     },
+     "what": {
+      "en": "Detailed police logs obtained via FOIA requests describe a frantic hunt for unidentified drones over Langley Air Force Base. The records indicate that the base's own counter-drone systems were 'not adequate to counter the current threat,' forcing local police to chase the aircraft night after night. The incursions involved multiple drones operating in coordinated patterns, highlighting a significant vulnerability at a critical U.S. strategic site.",
+      "he": "יומני משטרה מפורטים שהושגו באמצעות בקשות חופש המידע מתארים מצוד קדחתני אחר כטב״מים לא מזוהים מעל בסיס חיל האוויר לנגלי. הרישומים מצביעים על כך שמערכות ההגנה נגד כטב״מים של הבסיס עצמו 'לא היו מספקות כדי להתמודד עם האיום הנוכחי', מה שאילץ את המשטרה המקומית לרדוף אחר הכלים לילה אחר לילה. החדירות כללו מספר כטב״מים שפעלו בדפוסים מתואמים, מה שמדגיש פגיעות משמעותית באתר אסטרטגי קריטי של ארה״ב."
+     },
+     "why": {
+      "en": "The failure of military-grade C-UAS to detect and neutralize low-cost commercial or improvised drones at a major airbase underscores a global gap in base security technology.",
+      "he": "הכישלון של מערכות הגנה נגד כטב״מים צבאיות לזהות ולנטרל כטב״מים מסחריים או מאולתרים זולים בבסיס חיל אוויר מרכזי מדגיש פער עולמי בטכנולוגיית אבטחת בסיסים."
+     },
+     "israel": {
+      "en": "Israel faces similar threats to its airbases and can draw lessons from the integration of civilian and military response to drone swarms.",
+      "he": "ישראל מתמודדת עם איומים דומים על בסיסי חיל האוויר שלה ויכולה להפיק לקחים משילוב המענה האזרחי והצבאי לנחילי כטב״מים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb"
+      }
+     ],
+     "geo": {
+      "lat": 37.083,
+      "lng": -76.36,
+      "label_en": "Langley AFB, Virginia",
+      "label_he": "בסיס לנגלי, וירג'יניה"
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/F22-Langley-Drones.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "F-22 Raptors at Langley AFB, where drone incursions exposed defense gaps.",
+     "photo_caption_he": "מטוסי F-22 רפטור בבסיס לנגלי, שם חדירות כטב״מים חשפו פערים בהגנה.",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__a2",
+       "name_en": "C-UAS",
+       "name_he": "לוחמה בכטב״ם",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "AEW&C",
+     "typeHe": "שליטה ובקרה",
+     "h": {
+      "en": "China's KJ-600 Carrier-Based AWACS Reaches Advanced Testing with Multiple Airframes",
+      "he": "מטוס האבקת״ן (AWACS) הסיני KJ-600 מגיע לשלבי ניסוי מתקדמים עם מספר אבות-טיפוס"
+     },
+     "s": {
+      "en": "New imagery confirms the existence of at least three KJ-600 airframes (numbered 81, 82, and 83), indicating progress toward carrier integration.",
+      "he": "תיעוד חדש מאשר את קיומם של לפחות שלושה גופי מטוס KJ-600 (מספרים 81, 82 ו-83), מה שמצביע על התקדמות לקראת שילוב בנושאות מטוסים."
+     },
+     "what": {
+      "en": "Recent sightings at Chinese flight test facilities have revealed KJ-600 airframes with tactical numbers 81, 82, and 83. The KJ-600 is China's equivalent to the U.S. Navy's E-2D Advanced Hawkeye, designed to operate from the Type 003 Fujian aircraft carrier using electromagnetic catapults. The presence of multiple airframes suggests that the program has moved beyond initial prototyping into a more intensive flight test and evaluation phase.",
+      "he": "תצפיות אחרונות במתקני ניסויי טיסה סיניים חשפו גופי מטוס KJ-600 עם המספרים הטקטיים 81, 82 ו-83. ה-KJ-600 הוא המקבילה הסינית ל-E-2D Advanced Hawkeye של הצי האמריקאי, ותוכנן לפעול מנושאת המטוסים 'פוג'יין' (Type 003) באמצעות מעליות אלקטרומגנטיות. נוכחותם של מספר גופים מעידה על כך שהתוכנית עברה את שלב האב-טיפוס הראשוני לשלב ניסויי טיסה והערכה אינטנסיבי יותר."
+     },
+     "why": {
+      "en": "The KJ-600 is a critical enabler for China's blue-water navy, providing long-range radar coverage and battle management for carrier strike groups.",
+      "he": "ה-KJ-600 הוא מכפיל כוח קריטי עבור הצי הסיני במים עמוקים, המספק כיסוי מכ״ם ארוך טווח וניהול קרב לקבוצות תקיפה של נושאות מטוסים."
+     },
+     "israel": {
+      "en": "Israeli intelligence monitors Chinese naval aviation progress as a benchmark for regional AEW&C capabilities and potential export variants.",
+      "he": "המודיעין הישראלי עוקב אחר התקדמות התעופה הימית הסינית כמדד ליכולות בקרָה, איתור והתראה מוקדמת (AEW&C) אזוריות וגרסאות ייצוא פוטנציאליות."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2131124704010281045"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "KJ-600",
+       "name_he": "KJ-600",
+       "manufacturer": "Xian Aircraft Industrial Corporation",
+       "country": "China",
+       "category_en": "Carrier-Based AEW&C",
+       "category_he": "מטוס שליטה ובקרה מבוסס נושאת מטוסים"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZNFxLkXwAARipt.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: RupprechtDeino via X",
+     "photo_credit_he": "תמונה: RupprechtDeino דרך X",
+     "photo_caption_en": "New imagery of KJ-600 airframe number 83.",
+     "photo_caption_he": "תיעוד חדש של גוף מטוס KJ-600 מספר 83.",
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 39.7938,
+      "lng": 116.4729,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Space Defense",
+     "typeHe": "הגנה בחלל",
+     "h": {
+      "en": "Germany Awards Contracts for 'Responsive Launch' Satellite Demonstration",
+      "he": "גרמניה מעניקה חוזים להדגמת לוויינים במסגרת 'שיגור תגובתי'"
+     },
+     "s": {
+      "en": "Reflex Aerospace and Berlin Space Technologies have been selected to develop the 'Schwert' and 'Schild' satellites for rapid orbital deployment.",
+      "he": "חברות ההזנק הביטחוניות Reflex Aerospace ו-Berlin Space Technologies נבחרו לפתח את הלוויינים 'חרב' (Schwert) ו'מגן' (Schild) לפריסה מסלולית מהירה."
+     },
+     "what": {
+      "en": "The German Ministry of Defense and the Ministry of Research have awarded contracts for the Responsive Launch Demonstration. The project aims to prove that satellites can be manufactured, launched into low Earth orbit (LEO), and operated rapidly in response to security needs. Reflex Aerospace and Berlin Space Technologies will lead the development of the 'Schwert' (Sword) and 'Schild' (Shield) satellite systems, focusing on space security and resilient orbital infrastructure.",
+      "he": "משרד ההגנה הגרמני ומשרד המחקר העניקו חוזים להדגמת 'שיגור תגובתי' (Responsive Launch). הפרויקט נועד להוכיח שניתן לייצר לוויינים, לשגרם למסלול לווייני נמוך (LEO) ולהפעילם במהירות בתגובה לצרכים ביטחוניים. החברות Reflex Aerospace ו-Berlin Space Technologies יובילו את פיתוח מערכות הלוויין 'חרב' (Schwert) ו'מגן' (Schild), תוך התמקדות בביטחון בחלל ותשתיות מסלוליות עמידות."
+     },
+     "why": {
+      "en": "Responsive launch capabilities are essential for replacing disabled satellites during a conflict and maintaining space-based situational awareness.",
+      "he": "יכולות שיגור תגובתי חיוניות להחלפת לוויינים שהושבתו במהלך עימות ולשמירה על מודעות מצבית מבוססת חלל."
+     },
+     "israel": {
+      "en": "Israel is a leader in rapid satellite deployment; German progress in this field offers opportunities for bilateral cooperation in space security.",
+      "he": "ישראל היא מובילה בפריסה מהירה של לוויינים; ההתקדמות הגרמנית בתחום זה מציעה הזדמנויות לשיתוף פעולה דו-צדדי בביטחון בחלל."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/responsive-launch-reflex-aerospace-und-berlin-space-technologies-erhalten-auftraege-fuer-schwert-und-schild/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/Weltraumoperationen_Bild_KI-Generiert.jpg",
+     "photo_outlet": "Hartpunkt",
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__b2",
+       "name_en": "Space Defense",
+       "name_he": "הגנה בחלל",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strategic Defense",
+     "typeHe": "הגנה אסטרטגית",
+     "h": {
+      "en": "Russia to Strengthen Kaliningrad Defenses with New Weapon Deployments",
+      "he": "רוסיה תחזק את ההגנה בקלינינגרד באמצעות פריסת אמצעי לחימה חדשים"
+     },
+     "s": {
+      "en": "President Putin announced plans to bolster the military posture of the Kaliningrad exclave, citing Western threats in the Baltic region.",
+      "he": "הנשיא פוטין הודיע על תוכניות לחיזוק המערך הצבאי במובלעת קלינינגרד, תוך ציון איומים מערביים באזור הבלטי."
+     },
+     "what": {
+      "en": "Russian President Vladimir Putin stated that Russia will strengthen the military defenses of its Kaliningrad exclave and deploy new weapons systems there. Putin cited alleged 'Western designs' on the Baltic territory as the justification for the buildup. The move likely includes the deployment of advanced electronic warfare units, coastal defense missiles, and potentially additional Iskander-M ballistic missile systems to counter NATO's presence in the Baltic Sea.",
+      "he": "נשיא רוסיה ולדימיר פוטין הצהיר כי רוסיה תחזק את ההגנה הצבאית של מובלעת קלינינגרד ותפרוס שם מערכות נשק חדשות. פוטין ציין 'תוכניות מערביות' לכאורה כלפי הטריטוריה הבלטית כהצדקה להתעצמות. המהלך כולל ככל הנראה פריסת יחידות לוחמה אלקטרונית מתקדמות, טילי הגנת חוף, וייתכן שגם מערכות טילים בליסטיים נוספות מסוג איסקנדר-M כדי להתמודד עם נוכחות נאט״ו בים הבלטי."
+     },
+     "why": {
+      "en": "Kaliningrad remains a critical strategic 'bastion' for Russia, and its further militarization increases the risk of friction with neighboring NATO members Poland and Lithuania.",
+      "he": "קלינינגרד נותרה 'מעוז' אסטרטגי קריטי עבור רוסיה, וחימושה הנוסף מגביר את הסיכון לחיכוך עם חברות נאט״ו השכנות פולין וליטא."
+     },
+     "israel": {
+      "en": "Russian strategic posturing in Europe often correlates with its military footprint and technology testing in the Middle East.",
+      "he": "מיצוב אסטרטגי רוסי באירופה מתואם לעיתים קרובות עם טביעת הרגל הצבאית וניסויי הטכנולוגיה שלה במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/"
+      }
+     ],
+     "geo": {
+      "lat": 54.71,
+      "lng": 20.45,
+      "label_en": "Kaliningrad, Russia",
+      "label_he": "קלינינגרד, רוסיה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/putin-russia-kaliningrad-defenses.jpg",
+     "photo_outlet": "The Defense Post",
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__c2",
+       "name_en": "Strategic Defense",
+       "name_he": "הגנה אסטרטגית",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Naval Policy",
+     "typeHe": "מדיניות ימית",
+     "h": {
+      "en": "Japan to Allow Nuclear-Armed Ship Port Calls in Emergencies",
+      "he": "יפן תאפשר עגינת כלי שיט חמושים בנשק גרעיני במצבי חירום"
+     },
+     "s": {
+      "en": "A reported policy shift would allow nuclear-armed vessels to enter Japanese ports or territorial waters during emergencies, modifying long-standing non-nuclear principles.",
+      "he": "שינוי מדיניות מדווח יאפשר לכלי שיט חמושים בנשק גרעיני להיכנס לנמלים או למים הטריטוריאליים של יפן במהלך מצבי חירום, ובכך ישנה עקרונות אי-גרעין ארוכי שנים."
+     },
+     "what": {
+      "en": "Japan is reportedly planning to allow nuclear-armed ships to make port calls or pass through its territorial waters in emergency situations. This move represents a significant carve-out to Japan's decades-old 'Three Non-Nuclear Principles' (not possessing, not producing, and not permitting the introduction of nuclear weapons). The shift is driven by the deteriorating security environment in East Asia and the need for closer operational coordination with the U.S. Navy's nuclear deterrent forces.",
+      "he": "על פי הדיווחים, יפן מתכננת לאפשר לכלי שיט חמושים בנשק גרעיני לעגון בנמליה או לעבור במים הטריטוריאליים שלה במצבי חירום. מהלך זה מהווה חריגה משמעותית מ'שלושת עקרונות אי-הגרעין' של יפן הנהוגים מזה עשורים (אי-החזקה, אי-ייצור ואי-התרת הכנסת נשק גרעיני). השינוי מונע מהידרדרות המצב הביטחוני במזרח אסיה והצורך בתיאום מבצעי הדוק יותר עם כוחות ההרתעה הגרעיניים של הצי האמריקאי."
+     },
+     "why": {
+      "en": "This policy adjustment strengthens the U.S.-Japan alliance's extended deterrence posture against regional nuclear threats from North Korea and China.",
+      "he": "התאמת מדיניות זו מחזקת את עמדת ההרתעה המורחבת של ברית ארה״ב-יפן מול איומים גרעיניים אזוריים מצד צפון קוריאה וסין."
+     },
+     "israel": {
+      "en": "Israel monitors shifts in non-nuclear principles globally, particularly among key U.S. allies facing similar existential threats.",
+      "he": "ישראל עוקבת אחר שינויים בעקרונות אי-גרעין בעולם, במיוחד בקרב בעלות ברית מרכזיות של ארה״ב המתמודדות עם איומים קיומיים דומים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/japan-nuclear-ships-port-calls/"
+      }
+     ],
+     "geo": {
+      "lat": 35.676,
+      "lng": 139.65,
+      "label_en": "Tokyo, Japan",
+      "label_he": "טוקיו, יפן"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/02/virginia-class-submarine-featured-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__d1",
+       "name_en": "Naval Policy",
+       "name_he": "מדיניות ימית",
+       "manufacturer": "JP",
+       "country": "JP",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Procurement",
+     "typeHe": "רכש ימי",
+     "h": {
+      "en": "Trump-Class Battleship Faces New Legislative Hurdles in Dueling Defense Bills",
+      "he": "אוניית המערכה מסדרת 'טראמפ' ניצבת בפני מכשולים חקיקתיים חדשים בהצעות חוק הביטחון"
+     },
+     "s": {
+      "en": "The House and Senate have agreed on imposing roadblocks for the proposed Trump-class battleships, demanding more rigorous cost and utility analysis.",
+      "he": "הבית והסנאט הסכימו על הצבת חסמים בפני אוניות המערכה המוצעות מסדרת 'טראמפ', בדרישה לניתוח עלות-תועלת קפדני יותר."
+     },
+     "what": {
+      "en": "While the House and Senate have competing drafts for the annual defense policy bill, they have found common ground in imposing guardrails on the 'Trump-class' battleship initiative. The legislation requires the Navy to provide detailed survivability studies and long-term maintenance cost estimates before any construction funds can be released. This bipartisan skepticism reflects concerns over the relevance of large surface combatants in an era of long-range anti-ship missiles.",
+      "he": "בעוד שלבית ולסנאט יש טיוטות מתחרות לחוק מדיניות הביטחון השנתי, הם מצאו מכנה משותף בהטלת מגבלות על יוזמת אוניות המערכה 'מסדרת טראמפ'. החקיקה דורשת מהצי לספק מחקרי שרידות מפורטים והערכות עלות תחזוקה ארוכות טווח לפני שניתן יהיה לשחרר כספי בנייה כלשהם. ספקנות דו-מפלגתית זו משקפת חששות לגבי הרלוונטיות של כלי שיט שטח גדולים בעידן של טילים נגד ספינות לטווח ארוך."
+     },
+     "why": {
+      "en": "The legislative pushback indicates a shift toward prioritizing distributed lethality and smaller, more numerous platforms over traditional capital ships.",
+      "he": "ההתנגדות החקיקתית מעידה על מעבר לתעדוף קטלניות מבוזרת ופלטפורמות קטנות ורבות יותר על פני ספינות מערכה מסורתיות."
+     },
+     "israel": {
+      "en": "The debate over large vs. small naval platforms is highly relevant to the Israeli Navy's future force structure and its reliance on Sa'ar 6-class corvettes.",
+      "he": "הוויכוח על פלטפורמות ימיות גדולות מול קטנות רלוונטי מאוד למבנה הכוח העתידי של חיל הים הישראלי ולהסתמכותו על ספינות הטילים מסדרת סער 6."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills"
+      }
+     ],
+     "geo": {
+      "lat": 38.889,
+      "lng": -77.009,
+      "label_en": "U.S. Capitol, Washington D.C.",
+      "label_he": "הקפיטול, וושינגטון"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/congress-presses-forward-with-trump-class-battleship-guardrails.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__d2",
+       "name_en": "Naval Procurement",
+       "name_he": "רכש ימי",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Logistics",
+     "typeHe": "לוגיסטיקה",
+     "h": {
+      "en": "EU Lawmakers Reach Agreement on 'Military Schengen' for Rapid Troop Movement",
+      "he": "מחוקקי האיחוד האירופי הגיעו להסכם על 'שנגן צבאי' לתנועת כוחות מהירה"
+     },
+     "s": {
+      "en": "The new rules will cut red tape for moving troops and military equipment across EU borders, reducing permit timelines from 45 days to just five.",
+      "he": "הכללים החדשים יצמצמו את הבירוקרטיה להעברת כוחות וציוד צבאי מעבר לגבולות האיחוד האירופי, ויקצרו את לוחות הזמנים לאישורים מ-45 ימים לחמישה בלבד."
+     },
+     "what": {
+      "en": "European Union policymakers have reached a provisional deal to create a 'military Schengen' zone. The agreement mandates that member states approve cross-border military transport permits within five calendar days, a significant reduction from current timelines that can take up to 45 days. The framework is also open to Ukraine and Moldova, facilitating faster logistics for NATO and EU defense operations in Eastern Europe.",
+      "he": "קובעי המדיניות באיחוד האירופי הגיעו להסכם זמני ליצירת אזור 'שנגן צבאי'. ההסכם מחייב את המדינות החברות לאשר היתרי הובלה צבאית חוצי גבולות תוך חמישה ימים קלנדריים, הפחתה משמעותית מלוחות הזמנים הנוכחיים שיכולים להימשך עד 45 ימים. המסגרת פתוחה גם לאוקראינה ומולדובה, מה שיקל על לוגיסטיקה מהירה יותר עבור פעולות ההגנה של נאט״ו והאיחוד האירופי במזרח אירופה."
+     },
+     "why": {
+      "en": "Rapid mobility is a cornerstone of modern deterrence; reducing administrative delays is critical for responding to sudden escalations on the EU's eastern flank.",
+      "he": "ניידות מהירה היא אבן יסוד בהרתעה מודרנית; צמצום עיכובים אדמיניסטרטיביים הוא קריטי לתגובה להסלמות פתאומיות באגף המזרחי של האיחוד האירופי."
+     },
+     "israel": {
+      "en": "Israel's defense industry relies on efficient European logistics for the transport of components and systems; streamlined rules may benefit Israeli defense exports.",
+      "he": "תעשיית הביטחון של ישראל מסתמכת על לוגיסטיקה אירופית יעילה לשינוע רכיבים ומערכות; כללים מפושטים עשויים להועיל לייצוא הביטחוני הישראלי."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/EU-flag-e1790968111975.png",
+     "photo_outlet": "Breaking Defense",
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__d3",
+       "name_en": "Logistics",
+       "name_he": "לוגיסטיקה",
+       "manufacturer": "EU",
+       "country": "EU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "country": "UA",
+     "h": {
+      "en": "Briefly noted: Ukraine's air defenses shot down over 250 cruise missiles and six ballistic missiles in November.",
+      "he": "בקצרה: מערך ההגנה האווירית של אוקראינה יירט למעלה מ-250 טילי שיוט ושישה טילים בליסטיים במהלך חודש נובמבר."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraines-defence-ministry-says-its-forces-shot-down-more-than-250-cruise-missiles-in-november/"
+      }
+     ],
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "countryHe": "כלי טיס בלתי מאויש (כטב״ם)",
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיות ביטחוניות (Defense Tech)",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/European-Commission-says-E21.3-billion-in-SAFE-loans-available-for-defence-and-Ukraine-support.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 50.6359,
+      "lng": 30.3831,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__a3",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיות ביטחוניות (Defense Tech)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "tier": "brief",
+     "country": "UA",
+     "h": {
+      "en": "Briefly noted: Ukraine has submitted eight sanctions packages to international partners targeting Russian ballistic missile manufacturers.",
+      "he": "בקצרה: אוקראינה הגישה לשותפיה הבינלאומיים שמונה חבילות סנקציות המכוונות נגד יצרני טילים בליסטיים רוסיים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4193938-ukraine-submits-eight-sanctions-packages-targeting-russian-ballistic-missile-manufacturers-to-partners-mfa.html"
+      }
+     ],
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "countryHe": "כלי טיס בלתי מאויש (כטב״ם)",
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיות ביטחוניות (Defense Tech)",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2018_11/thumb_files/630_360_1543426059-237.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.5404,
+      "lng": 30.5579,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__c3",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיות ביטחוניות (Defense Tech)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "tier": "brief",
+     "country": "CN",
+     "h": {
+      "en": "Briefly noted: China has released a reference list decoding its export weapon prefixes, such as VT for tanks and SH for howitzers.",
+      "he": "בקצרה: סין פרסמה רשימת ייחוס המפענחת את קידומות מערכות הנשק לייצוא שלה, כגון VT לטנקים ו-SH לתותחים מתנייעים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/china-decodes-its-export-weapon-names/"
+      }
+     ],
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "countryHe": "סין",
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיות ביטחוניות (Defense Tech)",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3975.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 39.8576,
+      "lng": 116.2484,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__c4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיות ביטחוניות (Defense Tech)",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D4",
+     "domain": "naval",
+     "tier": "brief",
+     "country": "US",
+     "h": {
+      "en": "Briefly noted: U.S. shipbuilder RECONCRAFT announced a major expansion in Oregon, doubling its production capacity for naval vessels.",
+      "he": "בקצרה: מספנת RECONCRAFT האמריקאית הודיעה על הרחבה משמעותית של פעילותה באורגון, שתכפיל את כושר הייצור שלה לכלי שיט צבאיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/reconcraft-shipbuilding-expansion-oregon/"
+      }
+     ],
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "countryHe": "ארה״ב",
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיות ביטחוניות (Defense Tech)",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Picture1.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 38.8018,
+      "lng": -76.8319,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-10-2300__d4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיות ביטחוניות (Defense Tech)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 9 full items, 4 briefly noted.",
+     "Israeli focus: Gadi Eisenkot swearing-in prioritized.",
+     "Country focus: Germany (B2), EU (D3), China (B1, C4), Japan (D1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 9 פריטים מלאים, 4 בקצרה.",
+     "מיקוד ישראל: השבעת גדי איזנקוט תועדפה.",
+     "מיקוד מדינות: גרמניה (B2), האיחוד האירופי (D3), סין (B1, C4), יפן (D1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational integration of KJ-600 on the Fujian carrier.",
+     "Technical specifications of the French-Ukrainian Freyja ABM system.",
+     "Implementation of the 5-day military transport rule across EU borders.",
+     "Potential deployment of new Russian EW systems in Kaliningrad."
+    ],
+    "he": [
+     "שילוב מבצעי של ה-KJ-600 על נושאת המטוסים פוג'יין.",
+     "מפרט טכני של מערכת ה-ABM הצרפתית-אוקראינית 'פרייה'.",
+     "יישום כלל 5 הימים להובלה צבאית מעבר לגבולות האיחוד האירופי.",
+     "פריסה פוטנציאלית של מערכות לוחמה אלקטרונית רוסיות חדשות בקלינינגרד."
+    ]
+   },
+   "edition_key": "2026-12-10-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZNIz0cXEAEtvWJ.jpg",
+     "outlet": "Osinttechnical",
+     "caption_en": "Gadi Eisenkot officially sworn in as Israel's Prime Minister.",
+     "caption_he": "גדי איזנקוט הושבע רשמית לראש ממשלת ישראל.",
+     "credit_en": "Photo: Osinttechnical via X",
+     "credit_he": "תמונה: Osinttechnical דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Gadi Eisenkot at the Knesset during a confidence vote",
+     "context_reason": "The image shows the subject of the article, Gadi Eisenkot, in the Knesset during the official proceedings described in the headline.",
+     "dimensions": "1200x608",
+     "local_src": "img/2026-12-10-2300/C1.jpg"
+    },
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796930469-742.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Zelensky, Macron discuss work on Freyja anti-ballistic missile system",
+     "caption_he": "אוקראינה וצרפת דנות בפיתוח מערכת 'פרייה' להגנה מפני טילים בליסטיים",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "President Zelensky in an office setting",
+     "context_reason": "The image depicts the Ukrainian President in an official capacity, which is contextually relevant to high-level defense policy discussions and diplomatic meetings regarding military systems.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-2300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/F22-Langley-Drones.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "F-22 Raptors at Langley AFB, where drone incursions exposed defense gaps.",
+     "caption_he": "מטוסי F-22 רפטור בבסיס לנגלי, שם חדירות כטב״מים חשפו פערים בהגנה.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "police logs detail frantic hunt for drone intruders over langley afb",
+     "context_reason": "Article photo matched keywords: police, logs, afb, drone",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-10-2300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZNFxLkXwAARipt.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "New imagery of KJ-600 airframe number 83.",
+     "caption_he": "תיעוד חדש של גוף מטוס KJ-600 מספר 83.",
+     "credit_en": "Photo: RupprechtDeino via X",
+     "credit_he": "תמונה: RupprechtDeino דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two KJ-600 airborne early warning and control aircraft parked on an airfield",
+     "context_reason": "The image clearly depicts the KJ-600 aircraft discussed in the headline, confirming the subject matter of the article.",
+     "dimensions": "1200x664",
+     "local_src": "img/2026-12-10-2300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/Weltraumoperationen_Bild_KI-Generiert.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Luftwaffe baut offensive Weltraumfähigkeiten sowie Weltraumstreitkräfte auf",
+     "caption_he": "גרמניה מעניקה חוזים להדגמת לוויינים במסגרת 'שיגור תגובתי'",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "AI-generated illustration of satellites, ground stations, and a rocket launch over Earth",
+     "context_reason": "The image depicts space-based assets, satellite communications, and launch capabilities, which directly illustrate the 'responsive launch' and satellite development context of the article.",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-10-2300/B2.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/putin-russia-kaliningrad-defenses.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Russia to Strengthen Kaliningrad Defenses with New Weapon Deployments",
+     "caption_he": "רוסיה תחזק את ההגנה בקלינינגרד באמצעות פריסת אמצעי לחימה חדשים",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Vladimir Putin at a public event",
+     "context_reason": "The image features the Russian President, who is the primary subject of the story regarding the announcement of new military deployments.",
+     "dimensions": "1600x987",
+     "local_src": "img/2026-12-10-2300/C2.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/02/virginia-class-submarine-featured-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Japan to Allow Nuclear-Armed Ship Port Calls in Emergencies",
+     "caption_he": "יפן תאפשר עגינת כלי שיט חמושים בנשק גרעיני במצבי חירום",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Virginia-class submarine being escorted by a tugboat",
+     "context_reason": "The image depicts a nuclear-powered submarine, which is directly relevant to the story regarding nuclear-armed vessel port calls.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-10-2300/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/congress-presses-forward-with-trump-class-battleship-guardrails.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Trump Class Battleship Faces New Hurdles In Dueling Defense Policy Bills",
+     "caption_he": "אוניית המערכה מסדרת 'טראמפ' ניצבת בפני מכשולים חקיקתיים חדשים בהצעות חוק הביטחון",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Artist rendering of a Trump-class battleship in combat",
+     "context_reason": "The image is a direct conceptual rendering of the specific naval system discussed in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-10-2300/D2.jpg"
+    },
+    "D3": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/EU-flag-e1790968111975.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "EU lawmakers reach agreement to create a military Schengen zone in case of war",
+     "caption_he": "מחוקקי האיחוד האירופי הגיעו להסכם על 'שנגן צבאי' לתנועת כוחות מהירה",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "European Union flags flying outside an EU institution building",
+     "context_reason": "The image depicts the European Union headquarters, which is the appropriate setting for policy and legislative agreements regarding EU-wide military initiatives.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-10-2300/D3.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/European-Commission-says-E21.3-billion-in-SAFE-loans-available-for-defence-and-Ukraine-support.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The European Commission has invited EU governments to apply for €21.3 billion in a second round of SAFE defence loans, encouraging joint purchases with Ukraine. All member states can participate, with air and missile defence, drones, counter-drone systems, ammunition and missiles identified as urgent priorities.",
+     "caption_he": "בקצרה: מערך ההגנה האווירית של אוקראינה יירט למעלה מ-250 טילי שיוט ושישה טילים בליסטיים במהלך חודש נובמבר.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian soldier operating a MANPADS air defense system",
+     "context_reason": "The image depicts a soldier with a man-portable air-defense system, which is directly relevant to the story about Ukraine's air defense operations against missiles.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-10-2300/A3.jpg"
+    },
+    "C3": {
+     "url": "https://static.ukrinform.com/photos/2018_11/thumb_files/630_360_1543426059-237.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukraine submits eight sanctions packages targeting Russian ballistic missile manufacturers to partners – MFA",
+     "caption_he": "בקצרה: אוקראינה הגישה לשותפיה הבינלאומיים שמונה חבילות סנקציות המכוונות נגד יצרני טילים בליסטיים רוסיים.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Russian state emblem on a building behind barbed wire",
+     "context_reason": "The image depicts the Russian state emblem, which is contextually relevant to a story about sanctions targeting Russian state-linked ballistic missile manufacturers.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-10-2300/C3.jpg"
+    },
+    "C4": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3975.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "China decodes its export weapon names",
+     "caption_he": "בקצרה: סין פרסמה רשימת ייחוס המפענחת את קידומות מערכות הנשק לייצוא שלה, כגון VT לטנקים ו-SH לתותחים מתנייעים.",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Chinese military vehicle models including a rocket launcher system",
+     "context_reason": "The image displays Chinese military hardware models, which directly illustrates the context of Chinese export weapon systems discussed in the article.",
+     "dimensions": "1400x913",
+     "local_src": "img/2026-12-10-2300/C4.jpg"
+    },
+    "D4": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Picture1.jpg",
+     "outlet": "Naval News",
+     "caption_en": "RECONCRAFT employees gather around a Combatant Craft in the company’s indoor test pool in Clackamas, Ore. (Photo courtesy of RECONCRAFT)",
+     "caption_he": "בקצרה: מספנת RECONCRAFT האמריקאית הודיעה על הרחבה משמעותית של פעילותה באורגון, שתכפיל את כושר הייצור שלה לכלי שיט צבאיים.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "RECONCRAFT employees at their Oregon facility with a naval combatant craft in a test pool",
+     "context_reason": "The image directly depicts the company mentioned in the headline at their production facility with one of their naval vessels, providing clear visual context for the expansion story.",
+     "dimensions": "1430x804",
+     "local_src": "img/2026-12-10-2300/D4.jpg"
+    }
+   }
+  },
   "2026-12-10-2200": {
    "date": "2026-12-10",
    "slot": "2200",
