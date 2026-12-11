@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1600",
+ "updated_at": "2026-12-11-1700",
  "dates": [
+  "2026-12-11-1700",
   "2026-12-11-1600",
   "2026-12-11-1500",
   "2026-12-11-1400",
@@ -9448,6 +9449,377 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-1700": {
+   "date": "2026-12-11",
+   "slot": "1700",
+   "wstart": "2026-12-11T14:03:00Z",
+   "wend": "2026-12-11T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukrainian Brigadier General killed in central Kyiv car bomb attack.",
+      "Space Force establishes new acquisition office for global orbital cargo logistics.",
+      "Lockheed Martin prepares new missile defense Kill Vehicle for February flight test."
+     ],
+     "he": [
+      "תת-אלוף אוקראיני נהרג בפיצוץ מכונית תופת במרכז קייב.",
+      "חיל החלל האמריקאי מקים משרד רכש חדש ללוגיסטיקת מטען מסלולית גלובלית.",
+      "לוקהיד מרטין מכינה רכב השמדה (Kill Vehicle) חדש להגנה מפני טילים לקראת ניסוי טיסה בפברואר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מפני טילים",
+     "h": {
+      "en": "Lockheed Martin Readies New Missile Defense Kill Vehicle for February Test",
+      "he": "לוקהיד מרטין מכינה רכב השמדה חדש להגנה מפני טילים לניסוי בפברואר"
+     },
+     "s": {
+      "en": "Lockheed Martin has shipped a new missile defense Kill Vehicle to Wallops Island for a flight test scheduled for February. The mission will utilize a commercial launch platform provided by Rocket Lab.",
+      "he": "לוקהיד מרטין שינעה רכב השמדה חדש להגנה מפני טילים לאי וולופס לקראת ניסוי טיסה המתוכנן לפברואר. המשימה תתבצע באמצעות פלטפורמת שיגור מסחרית של חברת רוקט לאב."
+     },
+     "what": {
+      "en": "The company confirmed the shipment of the next-generation interceptor component to the Wallops Island facility. The upcoming test aims to validate the performance of the Kill Vehicle in a realistic flight environment using Rocket Lab's launch services.",
+      "he": "החברה אישרה את שינוע רכיב המיירט מהדור הבא למתקן באי וולופס. הניסוי הקרוב נועד לאמת את ביצועי רכב ההשמדה בסביבת טיסה ריאליסטית תוך שימוש בשירותי השיגור של רוקט לאב."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Missile Defense Agency",
+      "item": "Kill Vehicle",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Lockheed Martin · buyer: U.S. Missile Defense Agency · item: Kill Vehicle · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Missile Defense Agency · מערכת/פרויקט: Kill Vehicle · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This test is critical for advancing U.S. capabilities against evolving ballistic and hypersonic threats.",
+      "he": "ניסוי זה קריטי לקידום יכולות ארה״ב מול איומים בליסטיים והיפר-קוליים מתפתחים."
+     },
+     "israel": {
+      "en": "The technology shares lineage with Israeli-U.S. collaborative interceptor programs.",
+      "he": "הטכנולוגיה חולקת שורשים עם תוכניות מיירטים משותפות לישראל ולארה״ב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-readies-new-missile-defense-kill-vehicle-for-february-test-with-rocket-lab/"
+      }
+     ],
+     "geo": {
+      "lat": 37.93,
+      "lng": -75.47,
+      "label_en": "Wallops Island, USA",
+      "label_he": "אי וולופס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Kill Vehicle",
+       "name_he": "רכב השמדה",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Missile Interceptor Component",
+       "category_he": "רכיב מיירט טילים",
+       "specs_en": "Kinetic energy interceptor for exo-atmospheric engagement.",
+       "specs_he": "מיירט אנרגיה קינטית ליירוט מחוץ לאטמוספירה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-readies-new-missile-defense-kill-vehicle-for-February-test-with-Rocket-Lab.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Kill Vehicle preparation for flight test.",
+     "photo_caption_he": "הכנת רכב ההשמדה לניסוי טיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-10-1700",
+      "id": "A2",
+      "uid": "2026-12-10-1700__A2",
+      "date": "2026-12-10",
+      "h": {
+       "en": "Lockheed Martin QuadStar Missile Completes First Guided Flight Test",
+       "he": "טילי ה-QuadStar של לוקהיד מרטין השלימו ניסוי טיסה מונחה ראשון"
+      },
+      "prev_summary": {
+       "en": "Lockheed Martin announced an upcoming flight test for a new missile defense Kill Vehicle using a Rocket Lab launch platform.",
+       "he": "לוקהיד מרטין הודיעה על ניסוי טיסה קרוב לרכב השמדה חדש להגנה מפני טילים, שיבוצע באמצעות פלטפורמת שיגור של חברת רוקט לאב."
+      },
+      "new_info": {
+       "en": "The Kill Vehicle has been shipped to Wallops Island, and the flight test is officially scheduled for February.",
+       "he": "רכב ההשמדה שונע לאי וולופס, וניסוי הטיסה נקבע רשמית לחודש פברואר."
+      }
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Terrorism",
+     "typeHe": "טרור",
+     "h": {
+      "en": "Ukrainian General Among Four Killed in Kyiv Car Bomb Attack",
+      "he": "תת-אלוף אוקראיני בין ארבעת ההרוגים בפיצוץ מכונית בקייב"
+     },
+     "s": {
+      "en": "A car bomb explosion on Velyka Zhytomyrska Street in central Kyiv killed four people, including a Ukrainian Brigadier General. Authorities have launched a formal terrorism investigation.",
+      "he": "פיצוץ מכונית תופת ברחוב וליקה ז'יטומירסקה במרכז קייב גבה את חייהם של ארבעה בני אדם, בהם תת-אלוף אוקראיני. הרשויות פתחו בחקירת טרור רשמית."
+     },
+     "what": {
+      "en": "The attack targeted a military vehicle, resulting in the deaths of Brigadier General Serhii Anatoliiovych Sirchenko and other military personnel. The incident is being treated as a targeted assassination.",
+      "he": "הפיגוע כוון נגד רכב צבאי, וכתוצאה מכך נהרגו תת-אלוף סרהיי אנטוליוביץ' סירצ'נקו ואנשי צבא נוספים. האירוע מטופל כחיסול ממוקד."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "N/A",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The assassination of high-ranking military officials in the capital signals a significant escalation in internal security threats.",
+      "he": "חיסול קצינים בכירים בבירה מסמן הסלמה משמעותית באיומי הביטחון הפנים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/ukrainian-general-killed-kyiv/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1700__c1",
+       "name_en": "Terrorism",
+       "name_he": "Terrorism (טרור)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZRCm3zWYAAqxBf.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Scene of the car bomb attack in central Kyiv.",
+     "photo_caption_he": "זירת פיגוע מכונית התופת במרכז קייב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-11-1500",
+      "id": "C2",
+      "uid": "2026-12-11-1500__C2",
+      "date": "2026-12-11",
+      "h": {
+       "en": "Briefly noted: Deadly Car Bomb Explosion in Central Kyiv Investigated as Terror Attack",
+       "he": "בקצרה: פיצוץ מכונית תופת במרכז קייב נחקר כאירוע טרור קטלני."
+      },
+      "prev_summary": {
+       "en": "A car bomb explosion on Velyka Zhytomyrska Street in central Kyiv killed at least four people, prompting a terrorism investigation.",
+       "he": "פיצוץ מכונית תופת ברחוב וליקה ז'יטומירסקה במרכז קייב גרם למותם של ארבעה בני אדם לפחות, מה שהוביל לפתיחת חקירת טרור."
+      },
+      "new_info": {
+       "en": "Authorities have confirmed that one of the four victims killed in the Kyiv car bomb attack was a Ukrainian Brigadier General.",
+       "he": "הרשויות אישרו כי אחד מארבעת ההרוגים בפיגוע מכונית התופת בקייב היה תת-אלוף בצבא אוקראינה."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Logistics",
+     "typeHe": "לוגיסטיקה",
+     "h": {
+      "en": "Space Force Standing Up New Acquisition Shop for Global Orbital Cargo Delivery",
+      "he": "חיל החלל האמריקאי מקים משרד רכש חדש לשינוע מטען מסלולי גלובלי"
+     },
+     "s": {
+      "en": "The U.S. Space Force is launching a new acquisition program to develop a mature space logistics network for global cargo delivery. Maj. Gen. Stephen Purdy confirmed the initiative aims to streamline orbital transport.",
+      "he": "חיל החלל האמריקאי משיק תוכנית רכש חדשה לפיתוח רשת לוגיסטית חללית מבצעית למשלוחי מטען גלובליים. מייג'ור גנרל סטיבן פרדי אישר כי היוזמה נועדה לייעל תובלה מסלולית."
+     },
+     "what": {
+      "en": "The program focuses on creating a reliable infrastructure for rapid orbital cargo delivery, leveraging commercial partnerships to enhance military logistics capabilities.",
+      "he": "התוכנית מתמקדת ביצירת תשתית אמינה למשלוחי מטען מסלוליים מהירים, תוך מינוף שותפויות מסחריות לשיפור יכולות הלוגיסטיקה הצבאית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "U.S. Space Force",
+      "item": "Orbital Cargo Network",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "buyer: U.S. Space Force · item: Orbital Cargo Network · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "רוכש/מפעיל: U.S. Space Force · מערכת/פרויקט: Orbital Cargo Network · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This initiative represents a shift toward utilizing space as a contested but viable logistics domain for rapid global reach.",
+      "he": "יוזמה זו מסמנת מעבר לשימוש בחלל כמרחב לוגיסטי מאוים אך בר-קיימא, המאפשר הגעה גלובלית מהירה."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1700__d1",
+       "name_en": "Orbital Cargo Network",
+       "name_he": "Orbital Cargo Network (לוגיסטיקה)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: U.S. Space Force · item: Orbital Cargo Network · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "רוכש/מפעיל: U.S. Space Force · מערכת/פרויקט: Orbital Cargo Network · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/07/rocket_Cargo-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Concept art for orbital cargo delivery.",
+     "photo_caption_he": "הדמיית קונספט לשינוע מטענים במסלול לווייני.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Follow-up on the Kyiv terror investigation findings.",
+     "Updates on the U.S. Space Force orbital cargo acquisition timeline.",
+     "Monitoring the February Lockheed Martin Kill Vehicle flight test results.",
+     "Tracking potential regional reactions to Iran's Hormuz transit ban."
+    ],
+    "he": [
+     "מעקב אחר ממצאי חקירת הטרור בקייב.",
+     "עדכונים על לוח הזמנים של רכש המטען המסלולי של חיל החלל האמריקאי.",
+     "ניטור תוצאות ניסוי הטיסה של רכב ההשמדה של לוקהיד מרטין בפברואר.",
+     "מעקב אחר תגובות אזוריות אפשריות לאיסור המעבר של איראן במצרי הורמוז."
+    ]
+   },
+   "edition_key": "2026-12-11-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-readies-new-missile-defense-kill-vehicle-for-February-test-with-Rocket-Lab.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Kill Vehicle preparation for flight test.",
+     "caption_he": "הכנת רכב ההשמדה לניסוי טיסה.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Lockheed Martin missile defense kill vehicle component",
+     "context_reason": "The image depicts the specific aerospace hardware described in the article, which is a Lockheed Martin missile defense kill vehicle.",
+     "dimensions": "1200x686",
+     "local_src": "img/2026-12-11-1700/A1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZRCm3zWYAAqxBf.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Scene of the car bomb attack in central Kyiv.",
+     "caption_he": "זירת פיגוע מכונית התופת במרכז קייב.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1116x781",
+     "local_src": "img/2026-12-11-1700/C1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/07/rocket_Cargo-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "Concept art for orbital cargo delivery.",
+     "caption_he": "הדמיית קונספט לשינוע מטענים במסלול לווייני.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Concept art of a rocket landing in a disaster zone for humanitarian cargo delivery",
+     "context_reason": "The image illustrates the concept of the Space Force's Rocket Cargo program, which aims to deliver supplies rapidly to remote or disaster-stricken areas.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-11-1700/D1.jpg"
+    }
+   }
+  },
   "2026-12-11-1600": {
    "date": "2026-12-11",
    "slot": "1600",
