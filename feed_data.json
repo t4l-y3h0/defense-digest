@@ -16307,6 +16307,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/hanwha-aerospace-expands-land-systems-line-up-with-seven-new-combat-vehicle-prototypes/"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-hanwha-rolls-out-seven-new-armoured-vehicle-prototypes-foc/"
       }
      ],
      "geo": {
@@ -16337,10 +16341,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-10-1700",
-      "2026-12-10-2100"
+      "2026-12-10-2100",
+      "2026-12-11-0700"
      ],
      "_all_countries": [
       "kr"
@@ -16366,6 +16371,14 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-10-2100"
+      },
+      {
+       "h": {
+        "en": "Hanwha Aerospace Unveils Seven New Armored Vehicle Prototypes at K-DEX 2026",
+        "he": "Hanwha Aerospace חושפת שבעה אבות-טיפוס חדשים של רק״ם בתערוכת K-DEX 2026"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-11-0700"
       }
      ]
     },
@@ -22381,7 +22394,7 @@
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 16,
+     "merged_count": 17,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -22395,7 +22408,8 @@
       "2026-12-10-1800",
       "2026-12-10-1900",
       "2026-12-11-0500",
-      "2026-12-11-0600"
+      "2026-12-11-0600",
+      "2026-12-11-0700"
      ],
      "_all_countries": [
       "us"
