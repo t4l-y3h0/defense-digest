@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1400",
+ "updated_at": "2026-12-11-1500",
  "dates": [
+  "2026-12-11-1500",
   "2026-12-11-1400",
   "2026-12-11-1300",
   "2026-12-11-1200",
@@ -9446,6 +9447,441 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-1500": {
+   "date": "2026-12-11",
+   "slot": "1500",
+   "wstart": "2026-12-11T12:03:00Z",
+   "wend": "2026-12-11T13:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "China's J-35 carrier-borne stealth fighter completes catapult takeoffs from Fujian's Catapult No. 3.",
+      "India selects Bharat Forge consortium to build five AMCA stealth fighter prototypes, establishing a second production line outside HAL.",
+      "Pentagon formally replaces the term 'friendly fire' with 'incorrect targeting' following the investigation into the downed U.S. F-16."
+     ],
+     "he": [
+      "מטוס הקרב החמקן הסיני J-35, המיועד לנושאות מטוסים, השלים המראות ממזניק מס' 3 של נושאת המטוסים פוג'יאן.",
+      "הודו בחרה בקונסורציום בהובלת בהראט פורג' לייצור חמישה אבות-טיפוס של מטוס הקרב החמקן AMCA, תוך הקמת קו ייצור שני מחוץ ל-HAL.",
+      "הפנטגון מחליף רשמית את המונח 'אש ידידותית' ב'רכישת מטרות שגויה' בעקבות חקירת הפלת מטוס ה-F-16 האמריקאי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Aviation / Stealth Fighters",
+     "typeHe": "תעופה ימית / מטוסי קרב חמקנים",
+     "h": {
+      "en": "China's J-35 Stealth Fighter Conducts Catapult Launch from Carrier Fujian's Catapult No. 3",
+      "he": "מטוס הקרב החמקן הסיני J-35 מבצע המראה ממזניק מס' 3 של נושאת המטוסים פוג'יאן"
+     },
+     "s": {
+      "en": "New video and photographic evidence confirms the naval variant of China's J-35 stealth fighter has executed catapult-assisted takeoffs from waist Catapult No. 3 aboard the Type 003 aircraft carrier Fujian. This development demonstrates operational progress in China's electromagnetic aircraft launch system (EMALS) integration trials.",
+      "he": "תיעוד חזותי חדש מאשר כי הגרסה הימית של מטוס הקרב החמקן הסיני J-35 ביצעה המראות ממזניק (קטפולטה) מס' 3 של נושאת המטוסים טייפ 003 פוג'יאן. פריצת דרך זו מעידה על התקדמות מבצעית בניסויי השילוב של מערכת השיגור האלקטרומגנטית (EMALS) הסינית."
+     },
+     "what": {
+      "en": "Visual intelligence released on December 11 shows a J-35 carrier-capable stealth fighter launching from the waist catapult (Catapult Position No. 3) of China's newest aircraft carrier, the Fujian (CV-18). Previous sea trial updates highlighted catapult tests with dummy loads and early J-15T/J-35 touch-and-go runs, but launching from the waist catapult confirms that all launch positions on the electromagnetic system are actively conducting flight operations.",
+      "he": "מודיעין חזותי שפורסם ב-11 בדצמבר מציג מטוס קרב חמקן מותאם לנושאות מטוסים מסוג J-35 ממריא ממזניק המותניים (עמדת מזניק מס' 3) של נושאת המטוסים החדשה של סין, פוג'יאן (CV-18). עדכונים קודמים מניסויי הים התמקדו בבדיקות משקולות דמה והקפות של מטוסי J-15T ו-J-35, אך המראה מתועדת ממזניק המותניים מאשרת כי כל עמדות השיגור במערכת האלקטרומגנטית פועלות באופן מבצעי."
+     },
+     "figs": {
+      "seller": "Shenyang Aircraft Corporation (SAC)",
+      "buyer": "People's Liberation Army Navy (PLAN)",
+      "item": "J-35 Carrier-Borne Stealth Fighter",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Shenyang Aircraft Corporation (SAC) · buyer: People's Liberation Army Navy (PLAN) · item: J-35 Carrier-Borne Stealth Fighter · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Shenyang Aircraft Corporation (SAC) · רוכש/מפעיל: הצי של צבא השחרור העממי (PLAN) · מערכת/פרויקט: מטוס קרב חמקן J-35 מבוסס נושאת מטוסים · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Catapult launching the twin-engine J-35 stealth fighter from waist positions proves the operational flexibility of the PLAN's EMALS layout on the Fujian. It establishes China as only the second nation after the United States to operate electromagnetic catapult launches for fifth-generation carrier stealth aircraft, significantly raising the tactical strike tempo of Chinese carrier battle groups.",
+      "he": "שיגור מטוס הקרב החמקן הדו-מנועי J-35 ממזניק המותניים מוכיח את הגמישות המבצעית של מערך ה-EMALS של צי צבא השחרור העממי על גבי הפוג'יאן. הישג זה מציב את סין כמדינה השנייה בלבד בעולם אחרי ארה״ב המפעילה שיגור אלקטרומגנטי של מטוסי חמקן דור חמישי מנושאות מטוסים, דבר שמעלה משמעותית את קצב התקיפה הטקטי של קבוצות הקרב הסיניות."
+     },
+     "israel": {
+      "en": "Israel's defense establishment closely tracks Chinese naval aviation carrier strike advancements due to tech proliferation risks to Middle Eastern actors and Chinese defense export positioning in Asian and Gulf maritime corridors.",
+      "he": "מערכת הביטחון הישראלית עוקבת מקרוב אחר התקדמות הזרוע האווירית של הצי הסיני בשל סיכוני זליגת טכנולוגיה לגורמים במזרח התיכון והתרחבות היצוא הביטחוני הסיני במרחב הימי של אסיה והמפרץ הפרסי."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino (X / Visual Intelligence)",
+       "u": "https://x.com/RupprechtDeino/status/2131364446337679389"
+      }
+     ],
+     "geo": {
+      "lat": 31.23,
+      "lng": 121.47,
+      "label_en": "East China Sea / Shanghai Shipyard",
+      "label_he": "ים סין המזרחי / מספנות שנגחאי"
+     },
+     "systems": [
+      {
+       "name_en": "Shenyang J-35",
+       "name_he": "שניאנג J-35",
+       "manufacturer": "Shenyang Aircraft Corporation",
+       "country": "China",
+       "category_en": "5th Gen Carrier-Borne Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי לנושאות מטוסים",
+       "specs_en": "Twin WS-19 turbofans; CATOBAR compatible; internal weapons bay; electro-optical targeting system (EOTS).",
+       "specs_he": "זוג מנועי טורבו-מפה WS-19; מותאם לשיגור במזניק ונחיתה בכבלים (CATOBAR); תא חימוש פנימי; מערכת יירוט ואיתור אלקטרו-אופטית (EOTS)."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZQgk9uW4AAyzLC.jpg",
+     "photo_outlet": "RupprechtDeino (X / Visual Intelligence)",
+     "photo_credit_en": "Photo: @vXnmde via RupprechtDeino",
+     "photo_credit_he": "תמונה: @vXnmde דרך RupprechtDeino",
+     "photo_caption_en": "Chinese J-35 stealth fighter launches from Catapult No. 3 aboard the Type 003 aircraft carrier Fujian.",
+     "photo_caption_he": "מטוס קרב חמקן סיני J-35 ממריא ממזניק מס' 3 על גבי נושאת המטוסים טייפ 003 פוג'יאן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "איחוד אירופי",
+     "type": "Military Artificial Intelligence / Policy & Doctrine",
+     "typeHe": "בינה מלאכותית צבאית / מדיניות ודוקטרינה",
+     "h": {
+      "en": "French President Macron Calls for Joint European Military AI Initiative with Human Oversight",
+      "he": "נשיא צרפת מקרון קורא ליוזמה אירופית משותפת לבינה מלאכותית צבאית תחת פיקוח אנושי"
+     },
+     "s": {
+      "en": "French President Emmanuel Macron has urged European nations to consolidate military artificial intelligence research and procurement to avoid lagging behind the US and China. Macron stressed that future autonomous combat networks must enforce strict human-in-the-loop operational oversight.",
+      "he": "נשיא צרפת עמנואל מקרון קרא למדינות אירופה לאחד כוחות במחקר ורכש של בינה מלאכותית צבאית כדי למנוע פיגור טכנולוגי מול ארה״ב וסין. מקרון הדגיש כי רשתות קרב אוטונומיות עתידיות חייבות לכלול פיקוח אנושי הדוק בכל דרגי ההפעלה."
+     },
+     "what": {
+      "en": "Speaking at a defense innovation symposium, French President Emmanuel Macron outlined a framework for joint European development of tactical AI models, operational algorithms, and decision-support tools. He warned that fragmented national R&D projects risk ceding technological sovereignty to American and Chinese defense primes, while asserting that European AI systems must structurally preserve human command over target engagement.",
+      "he": "בנאום בכנס חדשנות ביטחונית, הציג נשיא צרפת עמנואל מקרון מסגרת לפיתוח אירופי משותף של מודלי בינה מלאכותית טקטיים, אלגוריתמים מבצעיים וכלי תמיכה בהחלטות. הוא הזהיר כי פרויקטי מחקר ופיתוח לאומיים מפוצלים מסכנים את הריבונות הטכנולוגית של אירופה מול חברות הענק בארה״ב ובסין, והבהיר כי מערכות אירופיות חייבות לשמור מבנית על שליטה אנושית בפתיחה באש."
+     },
+     "figs": {
+      "seller": "French Presidency / DGA",
+      "buyer": "European Union Member States",
+      "item": "Joint European Defense AI Framework",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: French Presidency / DGA · buyer: European Union Member States · item: Joint European Defense AI Framework · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: נשיאות צרפת / DGA · רוכש/מפעיל: מדינות האיחוד האירופי · מערכת/פרויקט: מסגרת בינה מלאכותית משותפת להגנה אירופית · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "As Western forces integrate AI into sensor-to-shooter loops, drone swarms, and air combat adjuncts, Europe faces acute fragmentation in software standardization. Aligning EU defense AI architectures could streamline interoperability for programs like FCAS and MGCS while setting ethical boundaries for autonomous weapon systems.",
+      "he": "בעוד צבאות המערב משלבים בינה מלאכותית בסגירת מעגלי אש, נחילי כטב״מים ומטוסי ליווי קרביים, אירופה מתמודדת עם פיצול חריף בתקני תוכנה. תיאום ארכיטקטורות ה-AI הביטחוניות באיחוד האירופי עשוי לייעל את התאימות המבצעית בתוכניות כמו FCAS ו-MGCS, תוך קביעת גבולות אתיים למערכות נשק אוטונומיות."
+     },
+     "israel": {
+      "en": "Israeli defense exporters are global leaders in operational tactical AI, predictive maintenance algorithms, and autonomous target processing (such as Elbit's and IAI's AI edge suites), making European defense software policies directly relevant to Israeli defense exports.",
+      "he": "חברות היצוא הביטחוני הישראליות הן מובילות עולמיות ב-AI טקטי מבצעי, אלגוריתמים לתחזוקה חזויה ועיבוד מטרות אוטונומי (כדוגמת ערכות ה-AI של אלביט והתעשייה האווירית), עובדה ההופכת את מדיניות התוכנה האירופית לבעלת זיקה ישירה ליצוא הביטחוני הישראלי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/macron-joint-european-military-ai/"
+      }
+     ],
+     "geo": {
+      "lat": 48.85,
+      "lng": 2.35,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Tactical AI & Autonomous Decision Systems",
+       "name_he": "מערכות בינה מלאכותית טקטית וקבלת החלטות אוטונומית",
+       "manufacturer": "European Defense Industry",
+       "country": "France / EU",
+       "category_en": "Decision-Support & Combat AI Software",
+       "category_he": "תוכנת תמיכה בהחלטות ו-AI לניהול קרב",
+       "specs_en": "Edge processing; automated target identification; real-time sensor fusion; human-in-the-loop control logic.",
+       "specs_he": "עיבוד בקצה; זיהוי מטרות אוטומטי; היתוך מידע בזמן אמת; לוגיקת שליטה המבטיחה פיקוח אנושי."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2022/11/macron-france-1024x682.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: French Presidency via The Defense Post",
+     "photo_credit_he": "תמונה: נשיאות צרפת דרך The Defense Post",
+     "photo_caption_en": "French President Macron addresses European defense innovation conference on military AI.",
+     "photo_caption_he": "נשיא צרפת מקרון נואם בוועידת חדשנות ביטחונית אירופית בנושא AI צבאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Briefly Noted / Internal Security",
+     "typeHe": "בקצרה / ביטחון פנים",
+     "h": {
+      "en": "Briefly noted: Deadly Car Bomb Explosion in Central Kyiv Investigated as Terror Attack",
+      "he": "בקצרה: פיצוץ מכונית תופת במרכז קייב נחקר כאירוע טרור קטלני."
+     },
+     "s": {
+      "en": "A car exploded on Velyka Zhytomyrska Street in central Kyiv, killing at least four people, with Ukrainian prosecutors initiating a formal terrorism investigation.",
+      "he": "מכונית התפוצצה ברחוב וליקה ז'יטומירסקה במרכז קייב והביאה למותם של לפחות ארבעה בני אדם; התביעה הכללית באוקראינה פתחה בחקירת טרור רשמית."
+     },
+     "what": {
+      "en": "A severe car bomb detonation occurred in central Kyiv on Velyka Zhytomyrska Street. Kyiv Mayor Vitali Klitschko confirmed four fatalities, while the Interior Ministry and Prosecutor's Office categorized the targeted bombing as an act of terror.",
+      "he": "פיצוץ עז של מכונית תופת אירע במרכז קייב ברחוב וליקה ז'יטומירסקה. ראש עיריית קייב ויטאלי קליצ'קו אישר כי ארבעה בני אדם נהרגו, בעוד משרד הפנים והתביעה הכללית הגדירו את הפיגוע כאירוע טרור."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Central Kyiv Car Bomb Explosion",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "item: Central Kyiv Car Bomb Explosion · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: Central Kyiv Car Bomb Explosion · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Highlighting persistent sabotage and targeted proxy strikes deep inside Ukrainian urban centers behind active frontlines.",
+      "he": "מבליט את איום החבלה הנמשך והתקיפות הממוקדות בעומק המרכזים העירוניים באוקראינה, מאחורי קווי החזית."
+     },
+     "israel": {
+      "en": "Israeli intelligence agencies continuously monitor targeted explosive assassinations and urban sabotage tactics in active conflict zones.",
+      "he": "קהילת המודיעין הישראלית עוקבת באופן רציף אחר טקטיקות של סיכולים ממוקדים באמצעות מטעני חבלה ופעולות חבלה עירונית באזורי עימות פעילים."
+     },
+     "src": [
+      {
+       "t": "sentdefender (X)",
+       "u": "https://x.com/sentdefender/status/2131365282652270742"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1500__c2",
+       "name_en": "Central Kyiv Car Bomb Explosion",
+       "name_he": "Central Kyiv Car Bomb Explosion (בקצרה / ביטחון פנים)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Central Kyiv Car Bomb Explosion · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מערכת/פרויקט: Central Kyiv Car Bomb Explosion · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2131365013906477056/img/H9LJPXkiOndATXhQ.jpg",
+     "photo_outlet": "sentdefender (X)",
+     "photo_credit_en": "Photo: Sentdefender via X",
+     "photo_credit_he": "תמונה: Sentdefender דרך X",
+     "photo_caption_en": "Explosion site on Velyka Zhytomyrska Street in Kyiv.",
+     "photo_caption_he": "זירת הפיצוץ ברחוב וליקה ז'יטומירסקה בקייב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Briefly Noted / Force Buildup",
+     "typeHe": "בקצרה / בניין כוח",
+     "h": {
+      "en": "Briefly noted: Ukrainian President Warns Russia Building 40,000-Troop Force in Kaliningrad Exclave",
+      "he": "בקצרה: נשיא אוקראינה מזהיר כי רוסיה מקימה כוח של 40,000 חיילים במובלעת קלינינגרד."
+     },
+     "s": {
+      "en": "Ukrainian President Volodymyr Zelensky warned that Russia plans to assemble a combined arms force of over 40,000 troops in the Kaliningrad exclave, comparing the concentration to pre-2022 Crimean operational deployments.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי הזהיר כי רוסיה מתכננת להקים כוח משולב של מעל 40,000 חיילים במובלעת קלינינגרד, והשווה את היערכות הכוחות לריכוז הצבאי בקרים ערב הפלישה ב-2022."
+     },
+     "what": {
+      "en": "Speaking during a defense briefing, Zelensky stated that intelligence reports point to a planned Russian force concentration exceeding 40,000 personnel in Kaliningrad, equipped with heavy armor and strike systems near NATO Baltic borders.",
+      "he": "במהלך תדרוך ביטחוני ציין זלנסקי כי דוחות מודיעין מצביעים על כוונה רוסית לרכז כוח של מעל 40,000 חיילים בקלינינגרד, המצויד בשריון כבד ומערכות תקיפה בסמוך לגבולות מדינות נאט״ו הבלטיות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Russian Armed Forces",
+      "item": "Kaliningrad Combined Arms Force Buildup",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "buyer: Russian Armed Forces · item: Kaliningrad Combined Arms Force Buildup · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "רוכש/מפעיל: הכוחות המזוינים של רוסיה · מערכת/פרויקט: עיבוי כוחות משולבים במובלעת קלינינגרד · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Indicates Russian strategic intent to maintain threat posture against NATO's Suwalki Gap and Baltic flank.",
+      "he": "מעיד על כוונה אסטרטגית רוסית לשמר עמדת איום מול מעבר סובאלקי והאגף הבלטי של נאט״ו."
+     },
+     "israel": {
+      "en": "Strategic troop concentrations and anti-access/area-denial (A2/AD) postures in Kaliningrad provide doctrine case studies for Israeli defense planners monitoring regional A2/AD developments.",
+      "he": "ריכוזי כוחות אסטרטגיים ומערכי מניעת גישה ושיבוש מרחב (A2/AD) בקלינינגרד מהווים מקרה בוחן עבור מתכננים ביטחוניים בישראל העוקבים אחר התפתחויות בתחום ה-A2/AD באזורנו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/russia-arms-force-kaliningrad/"
+      }
+     ],
+     "geo": {
+      "lat": 54.71,
+      "lng": 20.51,
+      "label_en": "Kaliningrad, Baltic Sea",
+      "label_he": "קלינינגרד, הים הבלטי"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1500__d1",
+       "name_en": "Kaliningrad Combined Arms Force Buildup",
+       "name_he": "Kaliningrad Combined Arms Force Buildup (בקצרה / בניין כוח)",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: Russian Armed Forces · item: Kaliningrad Combined Arms Force Buildup · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "רוכש/מפעיל: הכוחות המזוינים של רוסיה · מערכת/פרויקט: עיבוי כוחות משולבים במובלעת קלינינגרד · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2023/03/Zelensky-frontline-1024x683.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Defense Ministry via The Defense Post",
+     "photo_credit_he": "תמונה: משרד הביטחון דרך The Defense Post",
+     "photo_caption_en": "Russian military deployment in Kaliningrad exclave.",
+     "photo_caption_he": "היערכות צבא רוסיה במובלעת קלינינגרד.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "update_of_hint": {
+    "orig_edition": "2026-12-10",
+    "orig_id": "A1",
+    "prev_summary_en": "Initial investigation into the downed U.S. F-16 over the Middle East indicated friendly fire caused by radar lock from another U.S. fighter.",
+    "prev_summary_he": "חקירה ראשונית של הפלת מטוס ה-F-16 האמריקאי במזרח התיכון הראתה כי ירי דו-צדדי נגרם כתוצאה מנעילת מכ״ם של מטוס קרב אמריקאי אחר.",
+    "new_info_en": "Pentagon officially adopts the terms 'incorrect targeting' and 'fog of conflict' while phasing out the phrase 'friendly fire' in official terminology following the investigation.",
+    "new_info_he": "הפנטגון אימץ רשמית את המונחים 'רכישת מטרות שגויה' ו'ערפל קרב' תוך הוצאת המונח 'אש ידידותית' מהלקסיקון הרשמי בעקבות חקירת האירוע."
+   },
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items listed first across aerial and air defense, 2 briefly noted items.",
+     "Strict deduplication enforced: USS Doris Miller CVN 81 keel laying (covered Dec 5), CSG Estonian plant (covered Dec 10), Rheinmetall Boxer air defense (covered earlier today), NCM Mk2 (covered earlier today), BAE Typhoon contract (covered earlier today), and Mirage 2000 AI flight test (covered earlier today) skipped or deduplicated.",
+     "Country Focus: India (AMCA prototype manufacturing partnership with Bharat Forge consortium)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים תחילה בתחומי תעופה והגנה אווירית, 2 פריטים בקצרה.",
+     "מנגנון מניעת כפילויות הוחל באופן קפדני: הושמטו או עודכנו נושאים שכוסו בעבר (נושאת המטוסים דוריס מילר, מפעל חומרי הנפץ באסטוניה, רכב ההגנה האווירית בוקסר, טיל ה-NCM Mk2, חוזה הטייפון וניסוי ה-AI במיראז').",
+     "מיקוד מדינה: הודו (הסכם לייצור אבות-טיפוס של מטוס ה-AMCA עם קונסורציום בהראט פורג')."
+    ]
+   },
+   "watch": {
+    "en": [
+     "PLAN Fujian EMALS catapult launches with operational J-15T and J-35 combat aircraft detachments.",
+     "Engine supplier selection and flight testing milestones for India's AMCA 5th-gen fighter prototype program.",
+     "European Defense Fund allocation for unified military AI software standards across FCAS and ground combat systems.",
+     "U.S. Air Force tactical data link and IFF software patches following the F-16 incorrect targeting incident."
+    ],
+    "he": [
+     "ניסויי שיגור EMALS בנושאת המטוסים הסינית פוג'יאן עם מטוסי J-15T ו-J-35.",
+     "בחירת ספק המנועים ואבני הדרך לניסויי הטיסה של אבות-הטיפוס של ה-AMCA בהודו.",
+     "הקצאות קרן הביטחון האירופית לתקני תוכנה ואלגוריתמי AI צבאיים בתוכניות FCAS ופלטפורמות יבשה.",
+     "עדכוני תוכנה בערוצי הנתונים הטקטיים ובמערכות הזע״ט בחיל האוויר האמריקאי בעקבות אירוע הפלת ה-F-16."
+    ]
+   },
+   "edition_key": "2026-12-11-1500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZQgk9uW4AAyzLC.jpg",
+     "outlet": "RupprechtDeino (X / Visual Intelligence)",
+     "caption_en": "Chinese J-35 stealth fighter launches from Catapult No. 3 aboard the Type 003 aircraft carrier Fujian.",
+     "caption_he": "מטוס קרב חמקן סיני J-35 ממריא ממזניק מס' 3 על גבי נושאת המטוסים טייפ 003 פוג'יאן.",
+     "credit_en": "Photo: @vXnmde via RupprechtDeino",
+     "credit_he": "תמונה: @vXnmde דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Shenyang J-35 stealth fighter on the flight deck of a Chinese aircraft carrier",
+     "context_reason": "The image directly depicts a J-35 fighter on the flight deck of a Chinese aircraft carrier, which is the exact subject of the story.",
+     "dimensions": "1200x676",
+     "local_src": "img/2026-12-11-1500/B1.jpg"
+    },
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2022/11/macron-france-1024x682.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "French President Macron addresses European defense innovation conference on military AI.",
+     "caption_he": "נשיא צרפת מקרון נואם בוועידת חדשנות ביטחונית אירופית בנושא AI צבאי.",
+     "credit_en": "Photo: French Presidency via The Defense Post",
+     "credit_he": "תמונה: נשיאות צרפת דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "French President Emmanuel Macron speaking at a press conference",
+     "context_reason": "The image features the primary subject of the article, French President Emmanuel Macron, who is the official driving the policy initiative discussed in the story.",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-11-1500/A1.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131365013906477056/img/H9LJPXkiOndATXhQ.jpg",
+     "outlet": "sentdefender (X)",
+     "caption_en": "Explosion site on Velyka Zhytomyrska Street in Kyiv.",
+     "caption_he": "זירת הפיצוץ ברחוב וליקה ז'יטומירסקה בקייב.",
+     "credit_en": "Photo: Sentdefender via X",
+     "credit_he": "תמונה: Sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Burning vehicle wreckage on a city street",
+     "context_reason": "The image directly depicts the aftermath of the car explosion described in the story headline and summary.",
+     "dimensions": "675x1200",
+     "local_src": "img/2026-12-11-1500/C2.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2023/03/Zelensky-frontline-1024x683.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Russian military deployment in Kaliningrad exclave.",
+     "caption_he": "היערכות צבא רוסיה במובלעת קלינינגרד.",
+     "credit_en": "Photo: Defense Ministry via The Defense Post",
+     "credit_he": "תמונה: משרד הביטחון דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Ukrainian President Volodymyr Zelensky visiting military personnel in a trench",
+     "context_reason": "The image features the primary subject of the article (President Zelensky) in a military context, which is standard for illustrating news regarding his statements on national security and defense.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-11-1500/D1.jpg"
+    }
+   }
+  },
   "2026-12-11-1400": {
    "date": "2026-12-11",
    "slot": "1400",
@@ -26236,7 +26672,7 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "בעקבות אובדן מטוס F-16 אמריקאי בתקרית ירי דו-צדדי, הודיע משרד ההגנה כי יסווג מעתה אירועים מסוג זה כ'מיקוד שגוי' או 'ערפל קרב'. השינוי הלשוני נועד לשקף טוב יותר את הכשלים הטכניים והמצביים הטבועים בפעולות רב-זירתיות בעצימות גבוהה."
      },
      "figs": {
-      "seller": "N/A",
+      "seller": "U.S. Department of Defense",
       "buyer": "USAF",
       "item": "F-16 Fighting Falcon",
       "val": "N/A",
@@ -26305,7 +26741,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 21,
+     "merged_count": 22,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -26324,7 +26760,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-11-0800",
       "2026-12-11-0900",
       "2026-12-11-1000",
-      "2026-12-11-1200"
+      "2026-12-11-1200",
+      "2026-12-11-1500"
      ],
      "_all_countries": [
       "us"
@@ -58951,6 +59388,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://aviationweek.com/defense/aircraft-propulsion/beml-confirms-indian-stealth-fighter-win"
       },
       {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/india-amca-bharat-forge/"
+      },
+      {
        "t": "Economic Times",
        "u": "https://economictimes.indiatimes.com/news/defence/bharat-forge-beml-data-patterns-consortium-wins-rs-15000-crore-amca-project/articleshow/136532728.cms"
       },
@@ -58994,9 +59435,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-09-1900"
+      "2026-12-09-1900",
+      "2026-12-11-1500"
      ],
      "_all_countries": [
       "in"
@@ -59005,6 +59447,16 @@ window.DEFENSE_BRIEF_FEED = {
       "India selected a Bharat Forge (50%), BEML (30%), and Data Patterns (20%) consortium to partner with DRDO/ADA on five prototypes of the 5th-generation AMCA stealth fighter in an INR 15,000 crore (~USD 1.65B–1.77B) program—ending state-owned HAL's combat-aircraft monopoly.",
       "Bharat Earth Movers Limited (BEML) has been confirmed as a primary member of the industrial consortium tasked with building India's first indigenous fifth-generation stealth fighter, the AMCA.",
       "BEML confirmed its selection to participate in the manufacturing phase of the Advanced Medium Combat Aircraft (AMCA) program. The consortium, which includes other major Indian defense firms, will work under the guidance of the Aeronautical Development Agency ("
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Country Focus (India): Bharat Forge Consortium Selected to Build Five AMCA Stealth Fighter Prototypes",
+        "he": "מיקוד מדינה (הודו): קונסורציום בראשות בהראט פורג' נבחר לבנות חמישה אבות-טיפוס של מטוס הקרב החמקן AMCA"
+       },
+       "t": "Airforce Technology",
+       "edition": "2026-12-11-1500"
+      }
      ]
     },
     {
