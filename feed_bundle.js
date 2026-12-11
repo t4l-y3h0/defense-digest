@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1500",
+ "updated_at": "2026-12-11-1600",
  "dates": [
+  "2026-12-11-1600",
   "2026-12-11-1500",
   "2026-12-11-1400",
   "2026-12-11-1300",
@@ -9447,6 +9448,579 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-1600": {
+   "date": "2026-12-11",
+   "slot": "1600",
+   "wstart": "2026-12-11T13:03:00Z",
+   "wend": "2026-12-11T14:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany plans a massive EUR 8 billion procurement of artillery and rockets, including Elbit Systems' EXTRA-S missiles.",
+      "The IRGC purportedly captured a U.S. Navy Mk 18 Mod 2 'Kingfish' UUV in the Strait of Hormuz, posing a significant tech-leak risk.",
+      "President Trump reveals Iraq is interested in purchasing Turkey's Russian-made S-400 systems to resolve the F-35 deadlock.",
+      "South Korea expands production of its Haeryong naval strike missiles with a new USD 560 million budget approval."
+     ],
+     "he": [
+      "גרמניה מתכננת רכש ענק בשווי 8 מיליארד אירו של תחמושת ארטילרית ורקטות, הכולל את טילי ה-EXTRA-S של אלביט מערכות.",
+      "משמרות המהפכה טוענים כי תפסו כלי שיט תת-ימי בלתי מאויש (כשב״ם) מסוג Mk 18 Mod 2 ״Kingfish״ של הצי האמריקני במצר הורמוז.",
+      "הנשיא טראמפ חשף כי עיראק מעוניינת לרכוש את מערכות ה-S-400 הרוסיות שבידי טורקיה, מה שעשוי לפתור את המבוי הסתום בעסקת ה-F-35.",
+      "דרום קוריאה מרחיבה את ייצור טילי התקיפה הימיים ״הריונג״ עם אישור תקציב חדש של כ-560 מיליון דולר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Precision Munitions",
+     "typeHe": "חימוש מדויק",
+     "h": {
+      "en": "Germany to Procure EUR 8 Billion in Munitions Including Elbit EXTRA-S Missiles",
+      "he": "גרמניה מתכננת רכש תחמושת ב-8 מיליארד אירו הכולל טילי EXTRA-S של אלביט"
+     },
+     "s": {
+      "en": "The Bundeswehr is preparing a massive order for SMArt 155 artillery shells and EXTRA-S long-range rockets to replenish stocks and enhance strike capabilities.",
+      "he": "הבונדסוור נערך להזמנת ענק של פגזי ארטילריה מסוג SMArt 155 ורקטות ארוכות טווח מסוג EXTRA-S לחידוש המלאים ושיפור יכולות התקיפה."
+     },
+     "what": {
+      "en": "According to budget documents, the German Ministry of Defense plans to request over EUR 8 billion for the procurement of SMArt 155 sensor-fuzed ammunition and EXTRA-S (Extended Range Artillery) precision rockets. The request is expected to be presented to the Bundestag Budget Committee next week. The EXTRA-S system provides high-precision strikes at ranges up to 150km.",
+      "he": "על פי מסמכי תקציב, משרד ההגנה הגרמני מתכנן לבקש מעל 8 מיליארד אירו לרכש תחמושת ארטילרית מונחית SMArt 155 ורקטות מדויקות מסוג EXTRA-S. הבקשה צפויה להיות מוגשת לוועדת התקציב של הבונדסטאג בשבוע הבא. מערכת ה-EXTRA-S מספקת יכולת תקיפה מדויקת לטווחים של עד 150 ק״מ."
+     },
+     "figs": {
+      "seller": "Elbit Systems / Diehl Defence",
+      "buyer": "Germany",
+      "item": "SMArt 155 & EXTRA-S Munitions",
+      "val": "EUR 8,000M",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Elbit Systems / Diehl Defence · buyer: Germany · item: SMArt 155 & EXTRA-S Munitions · val: EUR 8,000M · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Elbit Systems / Diehl Defence · רוכש/מפעיל: Germany · מערכת/פרויקט: SMArt 155 & EXTRA-S Munitions · היקף: EUR 8,000M · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This represents one of Germany's largest single munitions investments, signaling a shift toward long-range precision fires and a significant win for Israeli technology in the European market.",
+      "he": "זוהי אחת מהשקעות התחמושת הגדולות ביותר של גרמניה אי פעם, המאותתת על מעבר לאש מדויקת לטווחים ארוכים ומהווה ניצחון משמעותי לטכנולוגיה ישראלית בשוק האירופי."
+     },
+     "israel": {
+      "en": "The EXTRA-S is a flagship precision rocket developed by Elbit Systems Land, highlighting the critical role of Israeli defense industry in European rearmament.",
+      "he": "ה-EXTRA-S היא רקטת דגל מדויקת שפותחה על ידי אלביט מערכות יבשה, מה שמדגיש את התפקיד הקריטי של התעשייה הביטחונית הישראלית בחימוש מחדש של אירופה."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/ueber-acht-milliarden-euro-bundeswehr-plant-grossbestellung-von-smart-und-raketenartilleriemunition/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "EXTRA-S",
+       "name_he": "EXTRA-S",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Long-Range Precision Rocket",
+       "category_he": "רקטה מדויקת לטווח ארוך",
+       "specs_en": "Range: 150km; Accuracy: <10m CEP; Warhead: 120kg.",
+       "specs_he": "טווח: 150 ק״מ; דיוק: פחות מ-10 מטרים CEP; ראש קרב: 120 ק״ג."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Suchzuendermunition-Artillerie-SMArt-155-und-Raketenartillerie_Bilder_Diehl-Defence-und-Rheinmetall.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "UUV",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "IRGC Purportedly Seizes U.S. Navy Mk 18 Mod 2 'Kingfish' UUV in Strait of Hormuz",
+      "he": "משמרות המהפכה טוענים לתפיסת כשב״ם Mk 18 Mod 2 ״Kingfish״ של הצי האמריקני במצר הורמוז"
+     },
+     "s": {
+      "en": "Iranian media published images showing IRGC personnel handling what appears to be a captured U.S. Navy unmanned underwater vehicle used for mine countermeasures.",
+      "he": "כלי תקשורת איראניים פרסמו תמונות המראות את אנשי משמרות המהפכה מטפלים במה שנראה ככלי שיט תת-ימי בלתי מאויש של הצי האמריקני המשמש לנטרול מוקשים."
+     },
+     "what": {
+      "en": "Images released by IRGC-affiliated media show Iranian forces with a Mk 18 Mod 2 'Kingfish' UUV. The vehicle was reportedly seized in the Strait of Hormuz. The Mk 18 Mod 2 is a sophisticated underwater drone based on the REMUS 600, equipped with advanced side-scan sonar for high-resolution undersea mapping and mine detection.",
+      "he": "תמונות שפורסמו על ידי כלי תקשורת המזוהים עם משמרות המהפכה מראות את הכוחות האיראניים עם כשב״ם מסוג Mk 18 Mod 2 ״Kingfish״. הכלי נתפס לכאורה במצר הורמוז. ה-Mk 18 Mod 2 הוא כלי שיט תת-ימי בלתי מאויש מתוחכם המבוסס על ה-REMUS 600, ומצויד בסונאר סריקת צד מתקדם למיפוי תת-ימי ברזולוציה גבוהה וגילוי מוקשים."
+     },
+     "figs": {
+      "item": "Mk 18 Mod 2 Kingfish UUV",
+      "rep_date": "2026-12-11",
+      "en": "item: Mk 18 Mod 2 Kingfish UUV · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: Mk 18 Mod 2 Kingfish UUV · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "If confirmed, the capture allows Iran to conduct reverse-engineering on sensitive U.S. sonar and autonomous navigation technology, potentially compromising Western mine-clearing capabilities.",
+      "he": "אם יאומת, התפיסה תאפשר לאיראן לבצע הנדסה לאחור של טכנולוגיות סונאר וניווט אוטונומי רגישות של ארה״ב, מה שעלול לסכן את יכולות פינוי המוקשים המערביות."
+     },
+     "israel": {
+      "en": "The proliferation of UUV technology to Iran directly threatens Israeli offshore infrastructure and naval freedom of movement in the Red Sea and Persian Gulf.",
+      "he": "זליגת טכנולוגיית כשב״ם לאיראן מאיימת ישירות על תשתיות המים הכלכליים של ישראל ועל חופש השיט של חיל הים בים האדום ובמפרץ הפרסי."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2131382893289111929"
+      }
+     ],
+     "geo": {
+      "lat": 26.56,
+      "lng": 56.25,
+      "label_en": "Strait of Hormuz",
+      "label_he": "מצר הורמוז"
+     },
+     "systems": [
+      {
+       "name_en": "Mk 18 Mod 2 Kingfish",
+       "name_he": "Mk 18 Mod 2 קינגפיש",
+       "manufacturer": "Huntington Ingalls Industries (HII)",
+       "country": "USA",
+       "category_en": "Unmanned Underwater Vehicle (UUV)",
+       "category_he": "כלי שיט תת-מימי בלתי מאויש (כשב״ם)",
+       "specs_en": "Based on REMUS 600; depth rating: 600m; endurance: 24+ hours.",
+       "specs_he": "מבוסס על REMUS 600; עומק מרבי: 600 מטר; שהייה: מעל 24 שעות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZQsMEjXAAEJ7_j.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: via sentdefender",
+     "photo_credit_he": "תמונה: דרך sentdefender",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IQ",
+     "countryHe": "עיראק",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Trump: Iraq Eyeing Purchase of Turkey's Russian S-400 Systems",
+      "he": "טראמפ: עיראק בוחנת את רכישת מערכות ה-S-400 הרוסיות של טורקיה"
+     },
+     "s": {
+      "en": "President Trump stated that Iraq is interested in acquiring Turkey's S-400 air defenses, which could facilitate Turkey's return to the F-35 program.",
+      "he": "הנשיא טראמפ הצהיר כי עיראק מעוניינת ברכישת הגנה אווירית מסוג S-400 מטורקיה, מה שעשוי להקל על חזרתה של טורקיה לתוכנית ה-F-35."
+     },
+     "what": {
+      "en": "U.S. President Donald Trump revealed that Iraq is looking at buying Turkey's Russian-made S-400 air defense systems. This move would allow Turkey to divest the systems that caused its expulsion from the F-35 program while providing Iraq with advanced long-range SAM capabilities. The U.S. has previously demanded Turkey physically remove the S-400s from its soil to regain access to stealth fighters.",
+      "he": "נשיא ארה״ב דונלד טראמפ חשף כי עיראק בוחנת את רכישת מערכות ההגנה האווירית הרוסיות S-400 שבידי טורקיה. מהלך זה יאפשר לטורקיה להיפטר מהמערכות שגרמו לסילוקה מתוכנית ה-F-35, תוך אספקת יכולות נ״מ מתקדמות ארוכות טווח לעיראק. ארה״ב דרשה בעבר מטורקיה להוציא פיזית את ה-S-400 משטחה כדי לקבל מחדש גישה למטוסי החמקן."
+     },
+     "figs": {
+      "seller": "Turkey",
+      "buyer": "Iraq",
+      "item": "S-400 Triumf Systems",
+      "rep_date": "2026-12-11",
+      "en": "seller: Turkey · buyer: Iraq · item: S-400 Triumf Systems · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Turkey · רוכש/מפעיל: Iraq · מערכת/פרויקט: S-400 Triumf Systems · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This potential three-way deal could reshape Middle Eastern air superiority dynamics and resolve a major NATO-Turkey friction point.",
+      "he": "עסקה משולשת פוטנציאלית זו עשויה לעצב מחדש את דינמיקת העליונות האווירית במזרח התיכון ולפתור נקודת חיכוך מרכזית בין נאט״ו לטורקיה."
+     },
+     "israel": {
+      "en": "The deployment of S-400 systems in Iraq would create a significant anti-access/area denial (A2/AD) challenge for the Israeli Air Force on its eastern flight paths.",
+      "he": "פריסת מערכות S-400 בעיראק תיצור אתגר משמעותי של מניעת גישה וחסימת מרחב (A2/AD) עבור חיל האוויר הישראלי בנתיבי הטיסה המזרחיים שלו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/trump-iraq-eyeing-turkey-s400/"
+      }
+     ],
+     "geo": {
+      "lat": 33.31,
+      "lng": 44.36,
+      "label_en": "Baghdad, Iraq",
+      "label_he": "בגדאד, עיראק"
+     },
+     "systems": [
+      {
+       "name_en": "S-400 Triumf",
+       "name_he": "S-400 טריומף",
+       "manufacturer": "Almaz-Antey",
+       "country": "Russia",
+       "category_en": "Long-Range Surface-to-Air Missile System",
+       "category_he": "מערכת טילי קרקע-אוויר לטווח ארוך",
+       "specs_en": "Range: up to 400km; targets: aircraft, cruise missiles, ballistic missiles.",
+       "specs_he": "טווח: עד 400 ק״מ; מטרות: מטוסים, טילי שיוט, טילים בליסטיים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/mea-1-1280x720.jpg",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post",
+     "update_of": {
+      "edition": "2026-12-01-evening",
+      "id": "B1",
+      "uid": "2026-12-01-evening__B1",
+      "date": "2026-12-01",
+      "h": {
+       "en": "Trump Offers to Lift F-35 Ban on Turkey if S-400 Systems are Abandoned",
+       "he": "טראמפ מציע לבטל את האיסור על מכירת F-35 לטורקיה אם תוותר על מערכות ה-S-400."
+      },
+      "prev_summary": {
+       "en": "President Trump offered to allow Turkey back into the F-35 program on the condition that they dispose of their Russian S-400 missile systems.",
+       "he": "הנשיא טראמפ הציע להחזיר את טורקיה לתוכנית ה-F-35 בתנאי שתוותר על מערכות ה-S-400 הרוסיות שברשותה."
+      },
+      "new_info": {
+       "en": "Iraq has expressed interest in purchasing the S-400 systems from Turkey, potentially facilitating the deal with the United States.",
+       "he": "עיראק הביעה עניין ברכישת מערכות ה-S-400 מטורקיה, צעד שעשוי לסלול את הדרך להשלמת העסקה מול ארצות הברית."
+      }
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Naval Strike",
+     "typeHe": "תקיפה ימית",
+     "h": {
+      "en": "South Korea Approves USD 560 Million Expansion of Haeryong Missile Production",
+      "he": "דרום קוריאה אישרה את הרחבת ייצור טילי ״האריונג״ בהיקף של 560 מיליון דולר"
+     },
+     "s": {
+      "en": "The South Korean government has increased the budget for its Haeryong ship-to-shore missile program to equip new naval frigates.",
+      "he": "ממשלת דרום קוריאה הגדילה את התקציב לתוכנית טילי הים-יבשה ״האריונג״ כדי לצייד את הפריגטות החדשות של הצי."
+     },
+     "what": {
+      "en": "South Korea's Defense Acquisition Program Administration (DAPA) approved additional production of the Haeryong (Sea Dragon) tactical ship-to-land missile. The program's total budget has been raised to 741 billion won (approximately USD 560.4 million). The missiles are intended for the Navy's Batch-II and Batch-III frigates to enhance precision strike capabilities against coastal targets.",
+      "he": "מינהל הרכש הביטחוני של דרום קוריאה (DAPA) אישר ייצור נוסף של הטיל הטקטי ים-יבשה ״האריונג״ (״דרקון הים״). התקציב הכולל של התוכנית הוגדל ל-741 מיליארד וון (כ-560.4 מיליון דולר). הטילים מיועדים לפריגטות מסדרות Batch-II ו-Batch-III של הצי, במטרה לשפר את יכולות התקיפה המדויקת נגד מטרות חוף."
+     },
+     "figs": {
+      "seller": "LIG Nex1",
+      "buyer": "South Korea (ROK Navy)",
+      "item": "Haeryong (SSM-701K) Missiles",
+      "val": "USD 560.4M",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: LIG Nex1 · buyer: South Korea (ROK Navy) · item: Haeryong (SSM-701K) Missiles · val: USD 560.4M · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: LIG Nex1 · רוכש/מפעיל: South Korea (ROK Navy) · מערכת/פרויקט: Haeryong (SSM-701K) Missiles · היקף: USD 560.4M · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This expansion strengthens South Korea's 'Kill Chain' preemptive strike system, focusing on neutralizing North Korean coastal artillery and command centers.",
+      "he": "הרחבה זו מחזקת את מערך המכה המקדימה ״Kill Chain״ של דרום קוריאה, המתמקדת בנטרול ארטילריית החוף ומרכזי הפיקוד של צפון קוריאה."
+     },
+     "israel": {
+      "en": "South Korea's focus on ship-to-shore precision mirrors Israel's naval strategy, where systems like the Gabriel V and Sea Breaker are used for similar multi-domain strike roles.",
+      "he": "ההתמקדות של דרום קוריאה ביכולות דיוק ים-יבשה משקפת את האסטרטגיה הימית של ישראל, שבה מערכות כמו ״גבריאל 5״ ו-Sea Breaker משמשות למשימות תקיפה רב-ממדיות דומות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/south-korea-haeryong-naval-missiles/"
+      }
+     ],
+     "geo": {
+      "lat": 37.56,
+      "lng": 126.97,
+      "label_en": "Seoul, South Korea",
+      "label_he": "סיאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Haeryong (SSM-701K)",
+       "name_he": "הריונג (SSM-701K)",
+       "manufacturer": "LIG Nex1",
+       "country": "South Korea",
+       "category_en": "Tactical Ship-to-Land Missile",
+       "category_he": "טיל טקטי ים-יבשה",
+       "specs_en": "Range: 200km; GPS/INS guidance with submunition warhead.",
+       "specs_he": "טווח: 200 ק״מ; הנחיית GPS/INS עם ראש קרב מצרר."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TW",
+     "countryHe": "טייוואן",
+     "h": {
+      "en": "Taiwan to Implement 14-Day Annual Reservist Training Starting 2027",
+      "he": "טייוואן תחיל אימוני מילואים שנתיים של 14 ימים החל משנת 2027"
+     },
+     "s": {
+      "en": "Taiwan has overhauled its reserve training to require 14 days of service annually for four consecutive years to bolster defense readiness.",
+      "he": "טייוואן ארגנה מחדש את מערך אימוני המילואים שלה, כך שידרוש 14 ימי שירות בשנה במשך ארבע שנים רצופות, במטרה לחזק את המוכנות הביטחונית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/taiwan-train-reservists/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיות ביטחוניות",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/apac-3.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 24.9185,
+      "lng": 121.5075,
+      "label_en": "Taiwan (NCSIST / Taipei)",
+      "label_he": "טייוואן (NCSIST / טאיפיי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1600__b1",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיות ביטחוניות",
+       "manufacturer": "TW",
+       "country": "TW",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "h": {
+      "en": "Russian Missile Strike on Kherson Farm Kills Three",
+      "he": "שלושה הרוגים בתקיפת טילים רוסית על חווה במחוז חרסון"
+     },
+     "s": {
+      "en": "A Russian missile attack targeted a farm in the Velyka Oleksandrivka community of the Kherson region, resulting in three civilian fatalities.",
+      "he": "תקיפת טילים רוסית פגעה בחווה בקהילת וליקה אלכסנדריבקה שבמחוז חרסון, וגרמה למותם של שלושה אזרחים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194246-russian-missile-strike-on-farm-in-kherson-region-kills-three.html"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיות ביטחוניות",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווחו פרטים נוספים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769278340-327.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.55,
+      "lng": 30.3952,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1600__c3",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיות ביטחוניות",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 2 briefly noted.",
+     "Country focus: Germany (C1) included with high priority due to Elbit connection.",
+     "Deduplication: Skipped duplicate reports on Estonia explosives, Rheinmetall air defense, and F-16 friendly fire investigation already covered in previous slots."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה (C1) נכללה בעדיפות גבוהה בשל הקשר לאלביט.",
+     "מניעת כפילויות: הושמטו דיווחים חוזרים על מפעל חומרי הנפץ באסטוניה, מערכת ההגנה האווירית של ריינמטאל וחקירת הירי הדו-צדדי של ה-F-16 שכבר כוסו בחלונות קודמים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "U.S. Navy response to the purported capture of the Mk 18 UUV by Iran.",
+     "Bundestag Budget Committee vote on the EUR 8 billion munitions package next week.",
+     "Diplomatic movement regarding the Iraq-Turkey S-400 transfer proposal.",
+     "Taiwanese public response to the extended reservist training requirements."
+    ],
+    "he": [
+     "תגובת הצי האמריקני לתפיסה לכאורה של כשב״ם ה-Mk 18 על ידי איראן.",
+     "הצבעת ועדת התקציב של הבונדסטאג על חבילת התחמושת בשווי 8 מיליארד אירו בשבוע הבא.",
+     "תנועה דיפלומטית בנוגע להצעת העברת ה-S-400 מטורקיה לעיראק.",
+     "תגובת הציבור בטייוואן להארכת דרישות אימוני המילואים."
+    ]
+   },
+   "edition_key": "2026-12-11-1600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Suchzuendermunition-Artillerie-SMArt-155-und-Raketenartillerie_Bilder_Diehl-Defence-und-Rheinmetall.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Den hartpunkt vorliegenden Informationen zufolge plant die Bundeswehr, Suchzündermunition Artillerie (SMArt 155) sowie Übungsraketen und weitreichende Raketenartilleriemunition des Typs EXTRA-S im Gesamtwert von über acht Milliarden Euro zu beschaffen.",
+     "caption_he": "גרמניה מתכננת רכש תחמושת ב-8 מיליארד אירו הכולל טילי EXTRA-S של אלביט",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "SMArt 155 artillery shells and a rocket artillery launch system",
+     "context_reason": "The image directly depicts the specific munitions (SMArt 155) and the type of rocket artillery system mentioned in the article headline and summary.",
+     "dimensions": "1334x640",
+     "local_src": "img/2026-12-11-1600/C1.jpg"
+    },
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZQsMEjXAAEJ7_j.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "IRGC Purportedly Seizes U.S. Navy Mk 18 Mod 2 'Kingfish' UUV in Strait of Hormuz",
+     "caption_he": "משמרות המהפכה טוענים לתפיסת כשב״ם Mk 18 Mod 2 ״Kingfish״ של הצי האמריקני במצר הורמוז",
+     "credit_en": "Photo: via sentdefender",
+     "credit_he": "תמונה: דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IRGC personnel handling a captured Mk 18 Mod 2 Kingfish UUV",
+     "context_reason": "The image directly depicts the subject matter described in the headline and summary, showing personnel with the specific UUV mentioned.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-11-1600/D1.jpg"
+    },
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/mea-1-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "File photo of a Russian S-400 Triumf air defense missile system. Image: Russian Ministry of Defence",
+     "caption_he": "טראמפ: עיראק בוחנת את רכישת מערכות ה-S-400 הרוסיות של טורקיה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian S-400 Triumf air defense missile system",
+     "context_reason": "The image depicts the exact military hardware (S-400 Triumf) discussed in the article headline and summary.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-11-1600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/apac-3.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Taiwan to Implement 14-Day Annual Reservist Training Starting 2027",
+     "caption_he": "טייוואן תחיל אימוני מילואים שנתיים של 14 ימים החל משנת 2027",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Taiwanese soldier in camouflage uniform and gear inside a military vehicle",
+     "context_reason": "The image depicts a Taiwanese soldier in field gear, which is highly relevant to a story about Taiwan's military reservist training program.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-11-1600/B1.jpg"
+    },
+    "C3": {
+     "url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769278340-327.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian missile strike on farm in Kherson region kills three",
+     "caption_he": "שלושה הרוגים בתקיפת טילים רוסית על חווה במחוז חרסון",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Plume of smoke against a clear sky",
+     "context_reason": "The image depicts a smoke plume consistent with the aftermath of a missile strike, which directly illustrates the reported event.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-1600/C3.jpg"
+    }
+   }
+  },
   "2026-12-11-1500": {
    "date": "2026-12-11",
    "slot": "1500",
