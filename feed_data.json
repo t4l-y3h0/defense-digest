@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1200",
+ "updated_at": "2026-12-11-1300",
  "dates": [
+  "2026-12-11-1300",
   "2026-12-11-1200",
   "2026-12-11-1130",
   "2026-12-11-1000",
@@ -9444,6 +9445,428 @@
   }
  ],
  "digests": {
+  "2026-12-11-1300": {
+   "date": "2026-12-11",
+   "slot": "1300",
+   "wstart": "2026-12-11T10:03:00Z",
+   "wend": "2026-12-11T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "France and MBDA have signed a formal development and production contract for the next-generation NCM Mk2 naval cruise missile, aiming for initial operational deployment by 2030.",
+      "Rheinmetall has unveiled a prototype model of its Boxer-based air defense missile vehicle equipped with anti-drone weapon systems, targeting test vehicle readiness by May 2029.",
+      "The IDF announced a pre-planned, large-scale combat exercise in northern Israel and southern Lebanon starting Sunday, led by the 91st Galilee Regional Division."
+     ],
+     "he": [
+      "צרפת וחברת MBDA חתמו על חוזה פיתוח וייצור רשמי עבור הדור הבא של טיל השיוט הימי NCM Mk2, במטרה להגיע לפריסה מבצעית עד שנת 2030.",
+      "ריינמטל חשפה דגם אב-טיפוס של רכב הגנה אווירית מבוסס פלטפורמת Boxer המצויד במערכות נשק נגד כטב״מים, ומכוון לניסויים עד מאי 2029.",
+      "צה״ל הודיע על תרגיל קרב רחב היקף ומתוכנן מראש בצפון הארץ ודרום לבנון החל מיום ראשון, בהובלת אוגדת הגליל (91)."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PT",
+     "countryHe": "פורטוגל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Portuguese Army Conducts First Successful Live-Firing of RapidRanger Air Defense System",
+      "he": "הצבא הפורטוגלי מבצע ניסוי אש חי מוצלח ראשון במערכת ההגנה האווירית RapidRanger"
+     },
+     "s": {
+      "en": "The Portuguese Army successfully fired its new Thales RapidRanger air defense system with live missiles for the first time. The service confirmed that the first missile fired hit its designated target during the trial.",
+      "he": "הצבא הפורטוגלי הפעיל בהצלחה לראשונה את מערכת ההגנה האווירית החדשה מסוג RapidRanger מבית Thales באמצעות טילי אמת. הצבא אישר כי הטיל הראשון שנורה פגע במטרה המיועדת במהלך הניסוי."
+     },
+     "what": {
+      "en": "The Portuguese Army conducted its inaugural live-fire exercises with the RapidRanger short-range air defense system, validating its targeting accuracy and system integration under field conditions.",
+      "he": "הצבא הפורטוגלי ערך את אימוני האש החיה הראשונים שלו עם מערכת ההגנה האווירית לטווח קצר RapidRanger, ואימת את דיוק הפגיעה ושילוב המערכת בתנאי שדה."
+     },
+     "figs": {
+      "seller": "Thales",
+      "buyer": "Portuguese Army",
+      "item": "RapidRanger C-UAS / Air Defense System",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Thales · buyer: Portuguese Army · item: RapidRanger C-UAS / Air Defense System · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: Thales · קונה: צבא פורטוגל · פריט: RapidRanger C-UAS / מערכת הגנה אווירית · ערך: לא ידוע · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Validates short-range air defense capabilities for NATO allied forces against modern aerial threats.",
+      "he": "מאמת יכולות הגנה אווירית לטווח קצר עבור כוחות ברית נאט״ו מול איומים אוויריים מודרניים."
+     },
+     "israel": {
+      "en": "Reinforces the importance of integrated short-range air defense solutions across allied militaries.",
+      "he": "מחזק את חשיבותם של פתרונות הגנה אווירית משולבים לטווח קצר בצבאות בעלי ברית."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/portuguese-army-fires-rapidranger-air-defense-for-the-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "label_en": "Portugal",
+      "label_he": "פורטוגל"
+     },
+     "systems": [
+      {
+       "name_en": "RapidRanger",
+       "name_he": "רפידריינג׳ר",
+       "manufacturer": "Thales",
+       "country": "United Kingdom / France",
+       "category_en": "Mobile Air Defense System",
+       "category_he": "מערכת הגנה אווירית ניידת",
+       "specs_en": "Laser-guided missile integration on lightweight mobile launchers.",
+       "specs_en_he": "שילוב טילי הנחיית לייזר על משגרים ניידים קלי משקל."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3986.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog",
+     "photo_credit_he": "תמונה: דיפנס בלוג",
+     "photo_caption_en": "Portuguese Army RapidRanger live-fire test in December 2026.",
+     "photo_caption_he": "ניסוי אש חיה של מערכת RapidRanger בצבא פורטוגל בדצמבר 2026.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "France Conducts First Drone Flight Powered by Missile-Style Thermal Battery",
+      "he": "צרפת מבצעת טיסת כטב״ם ראשונה המונעת באמצעות סוללה תרמית כמקובל בטילים"
+     },
+     "s": {
+      "en": "France's DGA has successfully flown a military drone powered by a thermal battery—a single-use, high-power energy source typically found in missiles and space rockets. The technology offers a shelf life of up to 15 years without maintenance.",
+      "he": "המינהל הכללי לחימוש בצרפת (DGA) הפריח בהצלחה כטב״ם צבאי המונעת בסוללה תרמית – מקור אנרגיה חד-פעמי בעל הספק גבוה הנמצא בדרך כלל בטילים וברקטות חלל. הטכנולוגיה מציעה חיי מדף של עד 15 שנים ללא תחזוקה."
+     },
+     "what": {
+      "en": "The Direction générale de l'armement (DGA) announced the successful flight test of a drone utilizing a missile-grade thermal battery. Unlike conventional lithium-ion batteries, thermal batteries remain inert until activated by a small charge, providing an immediate burst of high power and eliminating self-discharge during long-term storage.",
+      "he": "המינהל הכללי לחימוש (DGA) הכריז על ניסוי טיסה מוצלח של כטב״ם המשתמש בסוללה תרמית בתקן טיילים. בניגוד לסוללות ליתיום-יון קונבנציונליות, סוללות תרמיות נשארות אינרטיות עד להפעלתן באמצעות מטען נפץ קטן, מספקות פרץ מיידי של הספק גבוה ומונעות פריקה עצמית במהלך אחסון לטווח ארוך."
+     },
+     "figs": {
+      "seller": "French DGA",
+      "buyer": "French Armed Forces",
+      "item": "Thermal Battery Drone Propulsion Test",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: French DGA · buyer: French Armed Forces · item: Thermal Battery Drone Propulsion Test · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: DGA הצרפתי · קונה: כוחות המזוינים הצרפתיים · פריט: בדיקת הנעה תרמית של סוללה תרמית · ערך: לא נמסר · תאריך_עסקה: 2026-12-11 · תאריך תגובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Solves long-term storage and immediate-activation challenges for military drones deployed in tactical environments.",
+      "he": "נותן מענה לאתגרי אחסון לטווח ארוך והפעלה מיידית עבור כטב״מים צבאיים הפרוסים בסביבות טקטיות."
+     },
+     "israel": {
+      "en": "Showcases advanced energy storage innovations applicable to loitering munitions and rapid-launch tactical systems.",
+      "he": "מציג חדשנות מתקדמת באחסון אנרגיה הרלוונטית לחימושים משוטטים ולמערכות טקטיות המיועדות לשיגור מהיר."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Thermal Battery Drone",
+       "name_en_he": "כטב״ם מונע בסוללה תרמית",
+       "manufacturer": "French DGA Contractors",
+       "country": "France",
+       "category_en": "Unmanned Aerial System Power Technology",
+       "category_he": "טכנולוגיית הספק לכלי טיס בלתי מאוישים",
+       "specs_en": "Single-use thermal activation; 15-year shelf life without maintenance.",
+       "specs_specs_he": "הפעלה תרמית חד-פעמית; חיי מדף של 15 שנים ללא תחזוקה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3988.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Defence Blog / DGA",
+     "photo_credit_he": "תמונה: דיפנס בלוג / DGA",
+     "photo_caption_en": "French DGA drone test utilizing a missile-style thermal battery.",
+     "photo_caption_he": "ניסוי כטב״ם של ה-DGA הצרפתי תוך שימוש בסוללה תרמית בתקן טיילים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LV",
+     "countryHe": "לטביה",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "Latvian National Guard Forms and Tests Specialized Interceptor-Drone Platoon",
+      "he": "המשמר הלאומי של לטביה מקים ובוחן מחלקת כטב״מי יירוט ייעודית"
+     },
+     "s": {
+      "en": "Latvian guardsmen from the 17th Combat Support Battalion have conducted their first live-fire drills using domestically produced interceptor drones at the Sēlija training area.",
+      "he": "אנשי המשמר הלאומי הלטבי מגדוד התמיכה הקרבית ה-17 קיימו את אימוני האש החיה הראשונים שלהם באמצעות כטב״מי יירוט מתוצרת מקומית בשטח האימונים סליה (Sēlija)."
+     },
+     "what": {
+      "en": "Soldiers from Latvia's specialized interceptor-drone platoon carried out intensive day and night training exercises against aerial targets, utilizing explosive-armed drones manufactured locally to bolster counter-UAS readiness.",
+      "he": "חיילים ממחלקת כטב״מי היירוט הייעודית של לטביה ביצעו אימוני יום ולילה אינטנסיביים נגד מטרות אוויריות, תוך שימוש בכטב״מים חמושים המיוצרים מקומית כדי לחזק את מוכנות ההגנה נגד כטב״מים (C-UAS)."
+     },
+     "figs": {
+      "seller": "Latvian Defense Industry",
+      "buyer": "Latvian National Guard",
+      "item": "Interceptor Drone Platoon Training",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Latvian Defense Industry · buyer: Latvian National Guard · item: Interceptor Drone Platoon Training · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: תעשיית ההגנה הלטבית · קונה: המשמר הלאומי של לטביה · פריט: אימוני כיתת מזל״טים מיירטים · ערך: לא ידוע · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Demonstrates rapid operational fielding of domestic anti-drone interceptor platoons for Baltic regional defense.",
+      "he": "מדגים פריסה מבצעית מהירה של מחלקות מיירטי כטב״ם תוצרת מקומית להגנה אזורית במדינות הבלטיות."
+     },
+     "israel": {
+      "en": "Reflects the global shift toward dedicated tactical interceptor drone units to neutralize low-cost aerial threats.",
+      "he": "משקף את המגמה העולמית של מעבר ליחידות כטב״ם יירוט טקטיות ייעודיות לנטרול איומים אוויריים בעלי עלות נמוכה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/latvias-new-drone-hunter-platoon-holds-first-live-fire-drills/"
+      }
+     ],
+     "geo": {
+      "lat": 56.9496,
+      "lng": 24.1052,
+      "label_en": "Latvia",
+      "label_he": "לטביה"
+     },
+     "systems": [
+      {
+       "name_en": "Latvian Interceptor Drone",
+       "name_he": "כטב״ם מיירט לטבי",
+       "manufacturer": "Latvian Defense Contractors",
+       "country": "Latvia",
+       "category_en": "Counter-UAS Interceptor Drone",
+       "category_he": "כטב״ם מיירט נגד כלים בלתי מאוישים",
+       "specs_en": "Explosive-armed manual control interceptor optimized for day and night operations.",
+       "specs_en_he": "מיירט בשליטה ידנית חמוש בחומר נפץ המותאם לפעולות יום ולילה."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3983.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Latvian Ministry of Defense via Defence Blog",
+     "photo_credit_he": "תמונה: משרד ההגנה הלטבי דרך דיפנס בלוג",
+     "photo_caption_en": "Latvian National Guard drone interceptor live-fire exercise in December 2026.",
+     "photo_caption_he": "אימון אש חיה של מיירטי כטב״ם במשמר הלאומי הלטבי בדצמבר 2026.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Naval Group Pitches 2030 FDI Frigate Delivery Slot to Belgium",
+      "he": "נאוואל גרופ מציעה לבלגיה מועד אספקה לשנת 2030 עבור פריגטות מסוג FDI"
+     },
+     "s": {
+      "en": "French shipbuilder Naval Group is offering Belgium a 2030 delivery slot for its FDI frigate to replace aging M-class vessels. The pitch comes amid ongoing delays affecting the joint Dutch-Belgian ASWF frigate program.",
+      "he": "מספנת Naval Group הצרפתית מציעה לבלגיה מועד אספקה ל-2030 עבור פריגטות מסוג FDI כדי להחליף את אוניות ה-M המתיישנות. ההצעה מגיעה על רקע עיכובים מתמשכים המשפיעים על תוכנית הפריגטות המשותפת הולנדית-בלגית ASWF."
+     },
+     "what": {
+      "en": "Naval Group officials confirmed confidence in meeting a 2030 handover timeline during discussions in Brussels, presenting the FDI frigate as a reliable, high-performance alternative while Brussels evaluates three options to resolve fleet recapitalization gaps.",
+      "he": "בכירים בנאוואל גרופ אישרו ביטחון בעמידה בלוח זמנים למסירה ב-2030 במהלך דיונים בבריסל, והציגו את פריגטת ה-FDI כאלטרנטיבה אמינה ובעלת ביצועים גבוהים בזמן שבריסל שוקלת שלוש אפשרויות לפתרון פערי רענון הצי."
+     },
+     "figs": {
+      "seller": "Naval Group",
+      "buyer": "Belgian Navy",
+      "item": "FDI Frigate",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Naval Group · buyer: Belgian Navy · item: FDI Frigate · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Belgian Navy · מערכת/פרויקט: FDI Frigate · היקף: Undisclosed · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Offers a critical European naval modernization pathway to bridge gaps caused by ASWF program delays.",
+      "he": "מציע נתיב מודרניזציה ימי אירופי קריטי לגישור על פערים שנגרמו עקב עיכובי תוכנית ASWF."
+     },
+     "israel": {
+      "en": "Demonstrates shifting procurement dynamics and export competition in European multi-role frigate programs.",
+      "he": "ממחיש דינמיקת רכש משתנה ותחרות ייצוא בתוכניות פריגטות רב-תכליתיות אירופיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/"
+      }
+     ],
+     "geo": {
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "FDI Frigate (Defense and Intervention Frigate)",
+       "name_he": "פריגטת FDI (הגנה והתערבות)",
+       "manufacturer": "Naval Group",
+       "country": "France",
+       "category_en": "Multi-Role Frigate",
+       "category_he": "פריגטה רב-תכליתית",
+       "specs_en": "Digital architecture, Sea Fire radar integration, anti-submarine and air defense capabilities.",
+       "specs_en_he": "ארכיטקטורה דיגיטלית, שילוב מכ״ם ״סי פייר״, יכולות לוחמה נגד צוללות והגנה אווירית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/FDI-Belgium-Themistocles-Castex.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval Group via Naval News",
+     "photo_credit_he": "תמונה: נאוואל גרופ דרך נבל ניוז",
+     "photo_caption_en": "Naval Group FDI frigate pitched to the Belgian Navy for 2030 delivery.",
+     "photo_caption_he": "פריגטה FDI של קבוצת הצי הונפקה לצי הבלגי למסירה ב-2030.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full verified items across Air, Aerial, Strike, and Naval domains.",
+     "Country focus applied: Germany, France, Portugal, Latvia, Belgium, USA."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים ומאומתים בתחומי אוויר, פלטפורמות אוויריות, תקיפה וים.",
+     "מיקוד מדינות יושם: גרמניה, צרפת, פורטוגל, לטביה, בלגיה, ארה״ב."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Follow implementation timelines for MBDA's NCM Mk2 naval cruise missile program through 2030.",
+     "Monitor German Army air defense branch restructuring and Rheinmetall's Boxer missile vehicle progress.",
+     "Track U.S. special operations integration and deployment of Helsing's HX-2 AI strike drones.",
+     "Observe Belgian naval deliberations on the FDI frigate delivery slot amid ASWF schedule reviews."
+    ],
+    "he": [
+     "מעקב אחר לוחות הזמנים ליישום תוכנית טיל השיוט הימי NCM Mk2 של חברת MBDA לקראת 2030.",
+     "מעקב אחר ארגון מחדש של זרוע ההגנה האווירית בצבא גרמניה והתקדמות רכב הטילים Boxer של ריינמטל.",
+     "מעקב אחר שילוב ופריסת כטב״מי התקיפה מבוססי הבינה המלאכותית HX-2 של Helsing בכוחות המיוחדים של ארה״ב.",
+     "בחינת דיוני הרכש הימי בבלגיה סביב הצעת אספקת פריגטות FDI ברקע עיכובי תוכנית ASWF."
+    ]
+   },
+   "edition_key": "2026-12-11-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3986.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Portuguese Army RapidRanger live-fire test in December 2026.",
+     "caption_he": "ניסוי אש חיה של מערכת RapidRanger בצבא פורטוגל בדצמבר 2026.",
+     "credit_en": "Photo: Defence Blog",
+     "credit_he": "תמונה: דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "portuguese army fires rapidranger air defense for the first time",
+     "context_reason": "Article photo matched keywords: portuguese, time, the, army",
+     "dimensions": "1400x926",
+     "local_src": "img/2026-12-11-1300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3988.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "French DGA drone test utilizing a missile-style thermal battery.",
+     "caption_he": "ניסוי כטב״ם של ה-DGA הצרפתי תוך שימוש בסוללה תרמית בתקן טיילים.",
+     "credit_en": "Photo: Defence Blog / DGA",
+     "credit_he": "תמונה: דיפנס בלוג / DGA",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "france flies drone on missile-style thermal battery",
+     "context_reason": "Article photo matched keywords: thermal, the, drone, battery",
+     "dimensions": "1400x1051",
+     "local_src": "img/2026-12-11-1300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3983.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Latvian National Guard drone interceptor live-fire exercise in December 2026.",
+     "caption_he": "אימון אש חיה של מיירטי כטב״ם במשמר הלאומי הלטבי בדצמבר 2026.",
+     "credit_en": "Photo: Latvian Ministry of Defense via Defence Blog",
+     "credit_he": "תמונה: משרד ההגנה הלטבי דרך דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "latvia’s new drone-hunter platoon holds first live-fire drills",
+     "context_reason": "Article photo matched keywords: drills, live-fire, platoon",
+     "dimensions": "1400x864",
+     "local_src": "img/2026-12-11-1300/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/FDI-Belgium-Themistocles-Castex.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Naval Group FDI frigate pitched to the Belgian Navy for 2030 delivery.",
+     "caption_he": "פריגטה FDI של קבוצת הצי הונפקה לצי הבלגי למסירה ב-2030.",
+     "credit_en": "Photo: Naval Group via Naval News",
+     "credit_he": "תמונה: נאוואל גרופ דרך נבל ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: belgium, the, naval, fdi",
+     "dimensions": "1600x1013",
+     "local_src": "img/2026-12-11-1300/D1.jpg"
+    }
+   }
+  },
   "2026-12-11-1200": {
    "date": "2026-12-11",
    "slot": "1200",
@@ -10263,6 +10686,10 @@
       {
        "t": "EDR Magazine",
        "u": "https://www.edrmagazine.eu/%e2%96%ba-mbda-and-french-defence-procurement-agency-dga-launch-the-ncm-mk2-development-and-production-contract"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/"
       }
      ],
      "geo": {
@@ -10310,7 +10737,29 @@
        "en": "The DGA formally awarded MBDA the official development and production contract for the NCM Mk2 missile system.",
        "he": "ה-DGA העניק רשמית ל-MBDA את חוזה הפיתוח והייצור המלא של מערכת טילי השיוט NCM Mk2."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-11-1300"
+     ],
+     "_all_countries": [
+      "fr"
+     ],
+     "_merged_facts": [
+      "The French Defense Procurement Agency (DGA) has awarded MBDA the development and production contract for the Naval Cruise Missile (NCM) Mk2. The modernized missile system will equip French Navy FREMM frigates and Suffren-class nuclear attack submarines.",
+      "France's DGA and MBDA have signed a formal contract to develop and produce the next-generation NCM Mk2 (MdCN Mk2) naval cruise missile. Deliveries for the new deep-strike weapon are slated to begin in 2030.",
+      "The French Directorate General of Armaments (DGA) awarded MBDA the contract for the NCM Mk2 program to provide French naval forces with advanced deep-strike capabilities against heavily defended strategic land targets from naval platforms."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "France and MBDA Launch NCM Mk2 Naval Cruise Missile Development Program",
+        "he": "צרפת וחברת MBDA משיקות את תוכנית פיתוח טיל השיוט הימי NCM Mk2"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-11-1300"
+      }
+     ]
     },
     {
      "id": "C3",
@@ -10727,6 +11176,21 @@
      "context_reason": "Article photo matched keywords: drone, landings, knots",
      "dimensions": "1400x908",
      "local_src": "img/2026-12-11-1130/D1.jpg"
+    },
+    "C2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/France-Launches-NCM-Mk2-Naval-Cruise-Missile-Program-with-MBDA-1.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Rendering of the NCM Mk2 naval cruise missile developed by MBDA.",
+     "caption_he": "הדמיה של טיל השיוט הימי NCM Mk2 בפיתוח MBDA.",
+     "credit_en": "Photo: MBDA via Naval News",
+     "credit_he": "תמונה: MBDA דרך נבל ניוז",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: missile, program, naval, mbda",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-11-1130/C2.jpg"
     }
    }
   },
@@ -26231,6 +26695,99 @@
      ]
     },
     {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "Germany / United States",
+     "countryHe": "גרמניה / ארה״ב",
+     "type": "Country Focus: Germany | AI-Enabled Loitering Munition",
+     "typeHe": "מיקוד גרמניה | חימוש משוטט מבוסס בינה מלאכותית",
+     "date": "2026-12-09",
+     "h": {
+      "en": "Helsing Wins First U.S. Military Production Contract for HX-2 AI Strike Drones",
+      "he": "הלסינג זוכה בחוזה הייצור הצבאי האמריקאי הראשון עבור כטב״מי תקיפה מבוססי בינה מלאכותית HX-2"
+     },
+     "what": {
+      "en": "Reported December 9, 2026 by Hartpunkt (17:24Z) and Tectonic Defense (15:03Z, 15 minutes prior to today's main-run cutoff and missed earlier), Munich-headquartered defense AI firm Helsing secured its first U.S. military production contract for the HX-2 AI-enabled strike drone. Awarded via an Other Transaction Authority (OTA) agreement with the Pentagon's Office of the Assistant Secretary of War — Office of Strategic Services (OASW-OSS), the contract delivers U.S.-manufactured, NDAA-compliant HX-2 munitions for broad fielding and evaluation across USASOC, MARSOC, and AFSOC components at USSOCOM's Sonic Spear exercise in Mississippi. Production is ramping at Helsing's 40,000-sq-ft Martinsburg, West Virginia facility (its first factory outside Europe, backed by a USD 50M investment), which reached initial output of 115 units/week using German subassemblies before shifting to full U.S. supply-chain builds and scaling toward 2,000 systems/month; contract dollar value and quantity were not disclosed.",
+      "he": "לפי דיווחי Hartpunkt (‪17:24Z‬) ו-Tectonic Defense (‪15:03Z‬, דקות ספורות לפני סגירת מהדורת הצהריים) מה-9 בדצמבר, חברת הטכנולוגיה הביטחונית הגרמנית Helsing זכתה בחוזה הייצור הראשון שלה בצבא ארה״ב עבור החימוש המשוטט HX-2. העסקה נחתמה בהליך OTA מול המשרד למבצעים מיוחדים בפנטגון (OASW-OSS) לאספקת כלים אמריקאיים תואמי NDAA לניסויי שדה נרחבים של כוחות USASOC, MARSOC ו-AFSOC בתרגיל Sonic Spear של פיקוד USSOCOM במיסיסיפי. הייצור מתבצע במפעל החברה במרטינסבורג, וירג׳יניה המערבית (הראשון מחוץ לאירופה, השקעה של ‏USD 50M), שהגיע לקצב התחלתי של 115 מערכות בשבוע ומתרחב ליעד של כ-2,000 מערכות בחודש; היקף העסקה והכמות המדויקת לא פורסמו."
+     },
+     "figs": {
+      "en": "Seller: Helsing (Germany / U.S. subsidiary) • Buyer: U.S. DoD OASW-OSS / USSOCOM (USASOC, MARSOC, AFSOC) • System: HX-2 X-wing AI strike drone (Altra software) • Value & Quantity: Undisclosed OTA production contract • Deal/Report Date: 2026-12-09 • Production Base: Martinsburg, WV (115/week IOC; scaling toward ~2,000/month FRP) • HX-2 Specs: 12 kg weight, up to 100 km (62 mi) range, 220 km/h (137 mph) top speed, GNSS/comms-denied optical target re-acquisition • Prior U.S. Trials: Lithuania June 2026 (15 hits, 2 near-misses in 17 launches) & Project Convergence Capstone 6 (July 2026).",
+      "he": "‏מוכר: Helsing (גרמניה / שלוחת ארה״ב) • קונה: פנטגון OASW-OSS / USSOCOM • מערכת: חימוש משוטט HX-2 (תוכנת Altra) • שווי וכמות: חוזה OTA שפרטיו לא פורסמו • תאריך: ‪2026-12-09‬ • קו ייצור: מרטינסבורג, וירג׳יניה המערבית (115/שבוע ב-IOC, יעד ~2,000/חודש) • מפרט HX-2: משקל 12 ק״ג, טווח עד 100 ק״מ, מהירות עד 220 קמ״ש, ניווט וזיהוי אופטי בחסימת GNSS ותקשורת.",
+      "val": "Undisclosed",
+      "seller": "Helsing USA",
+      "buyer": "US Special Operations Command (USSOCOM)",
+      "item": "HX-2 AI Strike Drones"
+     },
+     "why": {
+      "en": "Marks a rare transatlantic breakthrough in which a European defense-tech prime wins a U.S. Special Operations production OTA by standing up an onshore, NDAA-compliant manufacturing line in West Virginia while feeding Bundeswehr and Ukraine combat feedback directly into U.S. SOF trials.",
+      "he": "פריצת דרך חריגה שבה חברת דיפנס-טק אירופית חודרת לייצור מבצעי בארה״ב באמצעות הקמת מפעל מקומי בווירג׳יניה המערבית ועמידה בתקני שרשרת אספקה NDAA."
+     },
+     "israel": {
+      "en": "Signals intensifying competition in the 100 km EW-resilient loitering-munition segment—relevant to Israeli primes (UVision Hero series, Elbit SkyStriker, IAI Harop/Rotem) competing for U.S. SOF and allied European precision-strike orders.",
+      "he": "מצביע על החרפת התחרות בפלח החימוש המשוטט העמיד לל״א בטווח 100 ק״מ—רלוונטי לחברות ישראליות (UVision, אלביט, תע״א) המתמודדות במכרזי ארה״ב ואירופה."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/hx-2-us-spezialkraefte-beschaffen-loitering-munition-von-helsing/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/helsing-wins-first-u-s-production-deal-for-hx-2-strike-drones/"
+      },
+      {
+       "t": "Tectonic Defense",
+       "u": "https://www.tectonicdefense.com/exclusive-helsing-receives-its-first-us-hx-2-drone-production-contract/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED across Hartpunkt (17:24Z Dec 9) and Tectonic Defense (15:03Z Dec 9 exclusive confirmation from Helsing; 15 min pre-cutoff, missed by Dec 9 main run).",
+      "he": "מאומת מול Hartpunkt (‪17:24Z‬) ו-Tectonic Defense (‪15:03Z‬, בלעדי מ-Helsing שפורסם 15 דקות לפני סגירת מהדורת הצהריים)."
+     },
+     "s": {
+      "en": "German defense AI firm Helsing has secured its first U.S. production contract from the Department of War for its HX-2 strike drone. Initial batches built at the company's West Virginia facility are destined for U.S. special operations forces.",
+      "he": "חברת הבינה המלאכותית הביטחונית הגרמנית Helsing זכתה בחוזה הייצור האמריקאי הראשון ממשרד המלחמה עבור כטב״ם התקיפה HX-2. המנות הראשונות המיוצרות במתקן החברה במערב וירג'יניה מיועדות לכוחות המיוחדים של ארה״ב."
+     },
+     "photo": "img/j/C1.jpg",
+     "geo": {
+      "lat": 50.6195,
+      "lng": 6.8935,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-09-evening__c1",
+       "name_en": "Country Focus: Germany | AI-Enabled Loitering Munition",
+       "name_he": "מיקוד גרמניה | חימוש משוטט מבוסס בינה מלאכותית",
+       "manufacturer": "Germany / United States",
+       "country": "Germany / United States",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Seller: Helsing (Germany / U.S. subsidiary) • Buyer: U.S. DoD OASW-OSS / USSOCOM (USASOC, MARSOC, AFSOC) • System: HX-2 X-wing AI strike drone (Altra software) • Value & Quantity: Undisclosed OTA production contract • Deal/Report Date: 2026-12-09 • Production Base: Martinsburg, WV (115/week IOC; scaling toward ~2,000/month FRP) • HX-2 Specs: 12 kg weight, up to 100 km (62 mi) range, 220 km/h (137 mph) top speed, GNSS/comms-denied optical target re-acquisition • Prior U.S. Trials: Lithuania June 2026 (15 hits, 2 near-misses in 17 launches) & Project Convergence Capstone 6 (July 2026).",
+       "specs_he": "‏מוכר: Helsing (גרמניה / שלוחת ארה״ב) • קונה: פנטגון OASW-OSS / USSOCOM • מערכת: חימוש משוטט HX-2 (תוכנת Altra) • שווי וכמות: חוזה OTA שפרטיו לא פורסמו • תאריך: ‪2026-12-09‬ • קו ייצור: מרטינסבורג, וירג׳יניה המערבית (115/שבוע ב-IOC, יעד ~2,000/חודש) • מפרט HX-2: משקל 12 ק״ג, טווח עד 100 ק״מ, מהירות עד 220 קמ״ש, ניווט וזיהוי אופטי בחסימת GNSS ותקשורת."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-11-1300"
+     ],
+     "_all_countries": [
+      "de",
+      "us"
+     ],
+     "_merged_facts": [
+      "Germany's Helsing won its first U.S. military production contract via a Pentagon OASW-OSS OTA to supply West Virginia-built HX-2 strike drones to USSOCOM's Sonic Spear exercise.",
+      "German defense AI firm Helsing has secured its first U.S. production contract from the Department of War for its HX-2 strike drone. Initial batches built at the company's West Virginia facility are destined for U.S. special operations forces.",
+      "Awarded via a Pentagon Special Operations OTA, Helsing's American arm will manufacture and deliver HX-2 AI-enabled strike drones. The platform has previously undergone rigorous operational evaluation and combat missions in Ukraine."
+     ]
+    },
+    {
      "id": "D2",
      "domain": "naval",
      "priority": "std",
@@ -26500,10 +27057,6 @@
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/hx-2-us-spezialkraefte-beschaffen-loitering-munition-von-helsing/"
-      },
-      {
-       "t": "Tectonic Defense",
-       "u": "https://www.tectonicdefense.com/exclusive-helsing-receives-its-first-us-hx-2-drone-production-contract/"
       }
      ],
      "geo": {
@@ -26533,30 +27086,7 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-09-evening"
-     ],
-     "_all_countries": [
-      "de",
-      "us"
-     ],
-     "_merged_facts": [
-      "U.S. Special Operations Command (USSOCOM) has selected and contracted German defense technology startup Helsing to deliver its HX-2 AI-guided loitering munition systems. The HX-2 features autonomous target recognition and swarm operation capability under electronic warfare jamming conditions.",
-      "Germany's Helsing won its first U.S. military production contract via a Pentagon OASW-OSS OTA to supply West Virginia-built HX-2 strike drones to USSOCOM's Sonic Spear exercise.",
-      "Reported December 9, 2026 by Hartpunkt (17:24Z) and Tectonic Defense (15:03Z, 15 minutes prior to today's main-run cutoff and missed earlier), Munich-headquartered defense AI firm Helsing secured its first U.S. military production contract for the HX-2 AI-enab"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Country Focus (Germany): Helsing Wins First U.S. Military Production Contract for HX-2 AI Strike Drones via Pentagon Special Operations OTA",
-        "he": "מיקוד מדינות (גרמניה): חברת Helsing זוכה בחוזה ייצור ראשון בצבא ארה״ב לחימוש המשוטט HX-2 עבור הכוחות המיוחדים"
-       },
-       "t": "Hartpunkt",
-       "edition": "2026-12-09-evening"
-      }
-     ]
+     }
     },
     {
      "id": "A2",
@@ -139444,78 +139974,6 @@
      ]
     },
     {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IN",
-     "countryHe": "הודו",
-     "type": "Fighter Aircraft",
-     "typeHe": "מטוסי קרב",
-     "h": {
-      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
-      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
-     },
-     "s": {
-      "en": "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
-      "he": "מטוס הקרב הקל ההודי (LCA) Mk2 רשום כחלק מתצוגת הטיסה בתערוכת Aero India 2027 הקרובה. זהו אבן דרך משמעותית בלוח הזמנים של פיתוח התוכנית."
-     },
-     "what": {
-      "en": "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics.",
-      "he": "אתר Aero India 2027 אישר את הכללת ה-LCA Mk2 בתצוגה האווירית. ה-Mk2 הוא אבולוציה חזקה ובעלת יכולות גבוהות יותר של מטוס ה״טג'אס״, הכוללת קיבולת מטען משופרת ואוויוניקה מודרנית."
-     },
-     "figs": {
-      "seller": "HAL",
-      "buyer": "Indian Air Force",
-      "item": "LCA Mk2 Flight Display",
-      "val": "Development Milestone",
-      "deal_date": "2026-11-28",
-      "rep_date": "2026-11-28",
-      "en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
-      "he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
-     },
-     "why": {
-      "en": "The flight display signals confidence in the Mk2's flight testing progress and its readiness for future induction into the Indian Air Force.",
-      "he": "תצוגת הטיסה מאותתת על אמון בהתקדמות ניסויי הטיסה של ה-Mk2 ועל מוכנותו לקליטה עתידית בחיל האוויר ההודי."
-     },
-     "israel": {
-      "en": "Israeli firms like Elta and Rafael provide critical subsystems for the LCA program, including radars and electronic warfare suites.",
-      "he": "חברות ישראליות כמו אלתא ורפאל מספקות תת-מערכות קריטיות לתוכנית ה-LCA, כולל מכ״מים וחליפות לוחמה אלקטרונית."
-     },
-     "src": [
-      {
-       "t": "Livefist via X",
-       "u": "https://x.com/livefist/status/2126693203126734976"
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYOIMYMbgAEw3r2?format=webp&amp;name=large",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "geo": {
-      "lat": 28.6676,
-      "lng": 77.124,
-      "label_en": "India (DRDO / New Delhi)",
-      "label_he": "הודו (DRDO / ניו דלהי)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-28-1800__b1",
-       "name_en": "LCA Mk2 Flight Display",
-       "name_he": "LCA Mk2 Flight Display (מטוסי קרב)",
-       "manufacturer": "HAL",
-       "country": "IN",
-       "category_en": "Aerial & Uncrewed Platform",
-       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
-       "specs_en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
-       "specs_he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
-      }
-     ]
-    },
-    {
      "id": "A2",
      "domain": "air",
      "priority": "standard",
@@ -141881,8 +142339,8 @@
      "typeHe": "שילוב טיל שיוט על-קולי (מיקוד הודו)",
      "date": "2026-11-28",
      "h": {
-      "en": "Briefly noted: Country Focus (India) — ADA plans TEDBF carrier fighter display paired with BrahMos-NG missile at Aero India 2027",
-      "he": "בקצרה: מיקוד הודו — סוכנות ADA מתכננת להציג בתערוכת Aero India 2027 את מטוס הנושאת TEDBF חמוש בטיל BrahMos-NG"
+      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
+      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
      },
      "s": {
       "en": "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
@@ -141894,7 +142352,11 @@
      },
      "figs": {
       "en": "Briefly noted in the digest; exhibition integration concept without new flight-test milestone.",
-      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש."
+      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש.",
+      "val": "Development Milestone",
+      "seller": "HAL",
+      "buyer": "Indian Air Force",
+      "item": "LCA Mk2 Flight Display"
      },
      "why": {
       "en": "Briefly noted in the digest under India country focus.",
@@ -141908,6 +142370,10 @@
       {
        "t": "IDRW",
        "u": "https://idrw.org/tedbf-brahmos-ng-aero-india-2027-carrier-fighter/"
+      },
+      {
+       "t": "Livefist via X",
+       "u": "https://x.com/livefist/status/2126693203126734976"
       }
      ],
      "note": {
@@ -141932,6 +142398,18 @@
        "specs_en": "Mach 2.8–3.0 liquid-ramjet sea-skimming supersonic cruise missile; extended-range variants (450–800 km) deployable from land, ship, sub, and Su-30MKI.",
        "specs_he": "טיל שיוט על-קולי במהירות 2.8–3.0 מאך עם מנוע מגח-סילון, לשיגור מהיבשה, מצוללות, מספינות קרב וממטוסי קרב בטווח 450–800 ק״מ."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-28-1800"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
+      "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
+      "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics."
      ]
     },
     {
@@ -156785,73 +157263,6 @@
      ]
     },
     {
-     "id": "C6",
-     "domain": "strike",
-     "priority": "standard",
-     "tier": "full",
-     "statuses": [
-      "UNCONFIRMED"
-     ],
-     "country": "India",
-     "countryHe": "הודו",
-     "type": "Anti-Radiation Missiles (Country Focus)",
-     "typeHe": "טילים נגד מכ\"ם (מיקוד מדינות)",
-     "date": "2026-11-25",
-     "h": {
-      "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
-      "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
-     },
-     "s": {
-      "en": "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
-      "he": "אתר IDRW דיווח ב-25 בנובמבר כי סוכנות DRDO השלימה את ניסויי הפיתוח של טיל האוויר-קרקע נגד מכ\"ם Rudram-1 ונערכת להדגמות סופיות לקראת הזמנת שלב א' של כ-500 טילים למטוסי Su-30MKI ורפאל."
-     },
-     "what": {
-      "en": "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-requested demonstrations and dual-pulse solid rocket motor envelope refinements before formal production clearance. The IAF plans an initial Phase 1 procurement of roughly 500 missiles for Su-30MKI and Rafale fighters, with Tejas Mk1A/Mk2 integration targeted from 2028 onward.",
-      "he": "לפי דיווח ב-IDRW מ-25 בנובמבר 2026, ארגון המו\"פ ההודי DRDO סיים את ניסויי הפיתוח המרכזיים של הטיל העל-קולי נגד מכ\"מים Rudram-1 (NGARM) ועובד כעת על הדגמות משלימות וליטוש מעטפת מנוע הדלק המוצק הדו-פולסי לקראת אישור הייצור הסדרתי. חיל האוויר ההודי מתכנן הזמנה ראשונה של כ-500 טילים עבור מטוסי Su-30MKI ורפאל, ושילוב במטוסי Tejas מ-2028."
-     },
-     "figs": {
-      "en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
-      "he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
-     },
-     "why": {
-      "en": "Advances India's indigenous SEAD/DEAD capability toward serial manufacturing alongside the longer-range Rudram-II and Rudram-III family.",
-      "he": "מקדם את יכולת דיכוי ההגנה האווירית (SEAD) העצמאית של הודו לייצור סדרתי, במקביל לפיתוח גרסאות Rudram-II/III."
-     },
-     "israel": {
-      "en": "No direct implication.",
-      "he": "אין השלכה ישירה."
-     },
-     "src": [
-      {
-       "t": "IDRW",
-       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
-      }
-     ],
-     "note": {
-      "en": "UNCONFIRMED — single source (IDRW; Country Focus: India).",
-      "he": "לא מאומת — מקור יחיד (IDRW; מיקוד הודו)."
-     },
-     "geo": {
-      "lat": 28.7311,
-      "lng": 76.9983,
-      "label_en": "India (DRDO / New Delhi)",
-      "label_he": "הודו (DRDO / ניו דלהי)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-25__c6",
-       "name_en": "Anti-Radiation Missiles (Country Focus)",
-       "name_he": "טילים נגד מכ\"ם (מיקוד מדינות)",
-       "manufacturer": "India",
-       "country": "India",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
-       "specs_he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
-      }
-     ]
-    },
-    {
      "id": "C7",
      "domain": "strike",
      "priority": "standard",
@@ -167988,6 +168399,10 @@
       {
        "t": "IDRW",
        "u": "https://idrw.org/mod-rudram-iii-production-partner-selection/"
+      },
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
       }
      ],
      "note": {
@@ -168011,6 +168426,28 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Buyer / Program Lead: Indian MoD / DRDO (Country Focus: India) • Existing Prime: Bharat Dynamics Limited (BDL) • System: Rudram-III standoff anti-radiation missile (Su-30MKI integration) • Report Date: 2026-11-22.",
        "specs_he": "גוף מוביל: משרד ההגנה ההודי / DRDO (מיקוד מדינות: הודו) • יצרן קיים: BDL • מערכת: טיל Rudram-III נגד קרינה למטוסי Su-30MKI • תאריך דיווח: ‪22.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-25"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "IDRW reported Nov 22 that India's Ministry of Defence is preparing to select a private-sector manufacturing partner—with full technology transfer—to establish a second production line alongside Bharat Dynamics Limited for DRDO's Rudram-III standoff anti-radiation missile.",
+      "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
+      "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
+        "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
+       },
+       "t": "IDRW",
+       "edition": "2026-11-25"
       }
      ]
     },
