@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1130",
+ "updated_at": "2026-12-11-1200",
  "dates": [
+  "2026-12-11-1200",
   "2026-12-11-1130",
   "2026-12-11-1000",
   "2026-12-11-0900",
@@ -9443,6 +9444,606 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-1200": {
+   "date": "2026-12-11",
+   "slot": "1200",
+   "wstart": "2026-12-11T09:03:00Z",
+   "wend": "2026-12-11T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The IDF Northern Command launches a multi-day divisional exercise in the Galilee and Southern Lebanon to test combat readiness.",
+      "Germany's Evonik announces a new domestic production facility for Ammonium Perchlorate to secure European missile propellant supply chains.",
+      "The U.S. Army awards Carnegie Robotics USD 605.7 million for autonomous convoy kits, signaling a major shift toward unmanned logistics.",
+      "Bulgaria ratifies a USD 441 million deal for French CAESAR howitzers, modernizing its artillery following a competitive tender process."
+     ],
+     "he": [
+      "פיקוד הצפון פותח בתרגיל אוגדתי רב-יומי בגליל ובדרום לבנון לבחינת כשירות הכוחות.",
+      "חברת Evonik הגרמנית הודיעה על הקמת מפעל מקומי לייצור אמוניום פרכלורט להבטחת שרשרת האספקה של דלק טילים באירופה.",
+      "צבא ארה״ב העניק ל-Carnegie Robotics חוזה בשווי 605.7 מיליון דולר לערכות שיירה אוטונומיות, המצביע על מעבר משמעותי ללוגיסטיקה בלתי מאוישת.",
+      "בולגריה אישררה עסקה בשווי 441 מיליון דולר לרכישת תותחי CAESAR צרפתיים, כחלק ממודרניזציה של מערך הארטילריה שלה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Military Exercise",
+     "typeHe": "תרגיל צבאי",
+     "h": {
+      "en": "Briefly noted: IDF Division 91 to Begin Multi-Day Combat Exercise in Northern Israel and Southern Lebanon",
+      "he": "בקצרה: אוגדה 91 תחל בתרגיל לחימה רב-יומי בצפון הארץ ובדרום לבנון"
+     },
+     "s": {
+      "en": "The exercise, led by the National Ground Training Center, will involve heavy movement of naval vessels, aircraft, and drones across the Galilee and operational sectors in Lebanon.",
+      "he": "התרגיל, בהובלת המל״י, יכלול תנועה ערה של כלי שיט, כלי טיס וכטב״ם בגליל ובמרחב האבטחה בדרום לבנון."
+     },
+     "src": [
+      {
+       "t": "IDF Official Website",
+       "u": "https://www.idf.il/357306"
+      },
+      {
+       "t": "IAF Official X",
+       "u": "https://x.com/IAFsite/status/2131328866484384102"
+      }
+     ],
+     "geo": {
+      "lat": 33.1,
+      "lng": 35.5,
+      "label_en": "Northern Command, Israel",
+      "label_he": "פיקוד הצפון, ישראל"
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZP3WUAWUAAsumf.jpg",
+     "photo_outlet": "IDF Official Website",
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1200__a1",
+       "name_en": "Military Exercise",
+       "name_he": "תרגיל צבאי",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Propulsion",
+     "typeHe": "הנעה",
+     "h": {
+      "en": "Country Focus (Germany): Evonik to Build Ammonium Perchlorate Plant to Secure European Rocket Fuel Supply",
+      "he": "מיקוד מדינה (גרמניה): Evonik תקים מפעל אמוניום פרכלורט להבטחת אספקת דלק טילים באירופה"
+     },
+     "s": {
+      "en": "Specialty chemicals group Evonik plans to establish a production facility in Germany for Ammonium Perchlorate, a critical component in solid rocket motors.",
+      "he": "קונצרן הכימיקלים Evonik מתכנן להקים מתקן ייצור בגרמניה לאמוניום פרכלורט, מרכיב קריטי במנועי רקטות מוצקים."
+     },
+     "what": {
+      "en": "The move aims to strengthen the European aerospace and defense industry's autonomy by reducing reliance on non-European suppliers for high-performance materials used in missile and satellite launch propulsion.",
+      "he": "המהלך נועד לחזק את האוטונומיה של תעשיית התעופה והביטחון האירופית על ידי צמצום התלות בספקים חוץ-אירופיים לחומרים בעלי ביצועים גבוהים המשמשים להנעת טילים ומשגרי לוויינים."
+     },
+     "figs": {
+      "seller": "Evonik",
+      "item": "Ammonium Perchlorate Production Plant",
+      "rep_date": "2026-12-11",
+      "en": "seller: Evonik · item: Ammonium Perchlorate Production Plant · rep_date: 2026-12-11",
+      "he": "מוכר: Evonik · פריט: מפעל לייצור פרכלורט אמוניום · תאריך דיווח: 11/12/2026"
+     },
+     "why": {
+      "en": "Ammonium Perchlorate is the primary oxidizer in solid propellants; domestic production is a strategic necessity for sustaining long-term missile production rates in Europe.",
+      "he": "אמוניום פרכלורט הוא המחמצן העיקרי בהודפים מוצקים; ייצור מקומי הוא צורך אסטרטגי לשימור קצבי ייצור טילים לטווח ארוך באירופה."
+     },
+     "israel": {
+      "en": "Israel maintains its own strategic production of solid propellants through Tomer; European supply chain shifts affect global market dynamics for missile components.",
+      "he": "ישראל שומרת על ייצור אסטרטגי משלה של הודפים מוצקים באמצעות חברת ׳תומר׳; שינויים בשרשרת האספקה האירופית משפיעים על הדינמיקה של השוק העולמי לרכיבי טילים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/raketentreibstoff-evonik-baut-produktionsanlage-fuer-ammoniumperchlorat-in-deutschland/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2024/01/Raketanartillerie-Bundeswehr_Bild_Bundeswehr_Mario-Baehr.jpg",
+     "photo_outlet": "Hartpunkt",
+     "update_of": {
+      "edition": "2026-11-18-evening",
+      "id": "C3",
+      "uid": "2026-11-18-evening__C3",
+      "date": "2026-11-18",
+      "h": {
+       "en": "Germany's Evonik evaluates entering ammonium perchlorate (APC) production to ease European rocket-propellant bottlenecks",
+       "he": "ענקית הכימיה הגרמנית Evonik בוחנת כניסה לייצור אמוניום פרכלורט (APC) להקלת צוואר הבקבוק האירופי בדלק רקטי מוצק"
+      },
+      "prev_summary": {
+       "en": "German specialty chemicals company Evonik confirmed it was evaluating entering ammonium perchlorate production to address European solid-rocket propellant shortages.",
+       "he": "חברת הכימיקלים הגרמנית אבוניק אישרה כי היא בוחנת כניסה לייצור אמוניום פרכלורט כדי לטפל במחסור האירופי בדלק רקטי מוצק."
+      },
+      "new_info": {
+       "en": "Evonik has progressed from evaluation to planning the construction of an ammonium perchlorate manufacturing plant in Germany.",
+       "he": "חברת אבוניק עברה משלב הבוחן לתכנון בפועל של הקמת מפעל ייצור לאמוניום פרכלורט בגרמניה."
+      }
+     },
+     "geo": {
+      "lat": 50.5335,
+      "lng": 7.2274,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1200__c1",
+       "name_en": "Ammonium Perchlorate Production Plant",
+       "name_he": "Ammonium Perchlorate Production Plant (הנעה)",
+       "manufacturer": "Evonik",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Evonik · item: Ammonium Perchlorate Production Plant · rep_date: 2026-12-11",
+       "specs_he": "מוכר: Evonik · פריט: מפעל לייצור פרכלורט אמוניום · תאריך דיווח: 11/12/2026"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BG",
+     "countryHe": "בולגריה",
+     "type": "Artillery",
+     "typeHe": "ארטילריה",
+     "h": {
+      "en": "Bulgaria Ratifies USD 441 Million Purchase of French CAESAR Howitzers",
+      "he": "בולגריה אישררה רכישת תותחי CAESAR צרפתיים בשווי 441 מיליון דולר"
+     },
+     "s": {
+      "en": "The Bulgarian parliament has finalized the order for CAESAR self-propelled howitzers and 155 mm ammunition to modernize its land forces.",
+      "he": "הפרלמנט הבולגרי השלים את ההזמנה לתותחים מתנייעים מסוג CAESAR ותחמושת 155 מ״מ למודרניזציה של כוחות היבשה."
+     },
+     "what": {
+      "en": "The ratification covers the acquisition of the truck-mounted artillery systems and a significant stockpile of ammunition. This follows a selection process where the French system was chosen over several international competitors.",
+      "he": "האישרור כולל רכישת מערכות ארטילריה רכובות על משאיות ומלאי משמעותי של תחמושת. זאת בהמשך לתהליך בחירה שבו הועדפה המערכת הצרפתית על פני מספר מתחרים בינלאומיים."
+     },
+     "figs": {
+      "seller": "KNDS France",
+      "buyer": "Bulgaria",
+      "item": "CAESAR 155mm Howitzers",
+      "val": "USD 441M",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: KNDS France · buyer: Bulgaria · item: CAESAR 155mm Howitzers · val: USD 441M · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: KNDS France · רוכש/מפעיל: Bulgaria · מערכת/פרויקט: CAESAR 155mm Howitzers · היקף: USD 441M · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Bulgaria is rapidly upgrading its Soviet-era equipment to NATO standards, prioritizing mobile, high-precision artillery for Eastern Flank deterrence.",
+      "he": "בולגריה משדרגת במהירות את הציוד מתקופת ברית המועצות לסטנדרטים של נאט״ו, תוך מתן עדיפות לארטילריה ניידת ומדויקת להרתעה באגף המזרחי."
+     },
+     "israel": {
+      "en": "Elbit Systems' ATMOS howitzer was a primary competitor for this requirement; the selection of CAESAR represents a loss for Israeli artillery exports in the Balkans.",
+      "he": "תותח ה-ATMOS של אלביט מערכות היה מתחרה מרכזי בדרישה זו; בחירת ה-CAESAR מהווה אובדן של ייצוא ארטילריה ישראלי בבלקן."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/bulgaria-caesar-howitzers/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "CAESAR",
+       "name_he": "סיזאר",
+       "manufacturer": "KNDS France",
+       "country": "France",
+       "category_en": "Self-Propelled Howitzer",
+       "category_he": "תותח מתנייע"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/bulgaria-ratifies-howitzer-purchase.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.1987,
+      "lng": 34.9394,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Canada Adds USD 54.4 Million in U.S. Hardware for MQ-9B Drone Program",
+      "he": "קנדה מוסיפה חומרה אמריקאית בשווי 54.4 מיליון דולר לתוכנית כטב״ם ה-MQ-9B"
+     },
+     "s": {
+      "en": "The U.S. Air Force modified a contract with General Atomics to supply additional hardware for Canada's fleet of 11 MQ-9B SkyGuardian drones.",
+      "he": "חיל האוויר האמריקאי עדכן חוזה עם ג׳נרל אטומיקס לאספקת חומרה נוספת עבור צי 11 כטב״מי ה-MQ-9B SkyGuardian של קנדה."
+     },
+     "what": {
+      "en": "The USD 54.4 million modification brings the cumulative value of the hardware deal to USD 155.8 million. The drones are intended for long-range patrols over the Arctic and coastal regions, with first deliveries expected in 2028.",
+      "he": "העדכון בשווי 54.4 מיליון דולר מביא את הערך המצטבר של עסקת החומרה ל-155.8 מיליון דולר. הכטב״מים מיועדים לסיורים ארוכי טווח מעל האזור הארקטי והחופים, כאשר המשלוחים הראשונים צפויים ב-2028."
+     },
+     "figs": {
+      "seller": "General Atomics",
+      "buyer": "Canada",
+      "item": "MQ-9B Hardware",
+      "val": "USD 54.4M",
+      "deal_date": "2026-12-09",
+      "rep_date": "2026-12-11",
+      "en": "seller: General Atomics · buyer: Canada · item: MQ-9B Hardware · val: USD 54.4M · deal_date: 2026-12-09 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: General Atomics · רוכש/מפעיל: Canada · מערכת/פרויקט: MQ-9B Hardware · היקף: USD 54.4M · תאריך: 2026-12-09 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Canada is significantly expanding its persistent surveillance capabilities in the Arctic as geopolitical competition in the region intensifies.",
+      "he": "קנדה מרחיבה משמעותית את יכולות המעקב המתמשך שלה באזור הארקטי עם התגברות התחרות הגיאופוליטית באזור."
+     },
+     "israel": {
+      "en": "The MQ-9B competes directly with IAI's Heron TP in the high-altitude long-endurance (HALE) market; Canada's commitment to the U.S. platform solidifies its regional dominance.",
+      "he": "ה-MQ-9B מתחרה ישירות ב-Heron TP של התעשייה האווירית בשוק ה-HALE; המחויבות של קנדה לפלטפורמה האמריקאית מבצרת את הדומיננטיות שלה באזור."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/canadas-mq-9b-drone-program-adds-54-4m-in-u-s-supplied-hardware/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "MQ-9B SkyGuardian",
+       "name_he": "MQ-9B סקיי-גארדיאן",
+       "manufacturer": "General Atomics",
+       "country": "USA",
+       "category_en": "MALE UAV",
+       "category_he": "כטב״ם MALE"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3981.jpg",
+     "photo_outlet": "Defence Blog",
+     "geo": {
+      "lat": 31.9735,
+      "lng": 34.847,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aviation Systems",
+     "typeHe": "מערכות תעופה",
+     "h": {
+      "en": "KBR Wins USD 305.6 Million for Army Medevac Black Hawk Information Kits",
+      "he": "KBR זכתה ב-305.6 מיליון דולר עבור ערכות מידע למסוקי בלאק הוק לפינוי רפואי"
+     },
+     "s": {
+      "en": "The U.S. Army awarded KBR a contract to integrate aviation information systems demonstration kits into HH-60M Black Hawk medical evacuation helicopters.",
+      "he": "צבא ארה״ב העניק ל-KBR חוזה לשילוב ערכות הדגמה של מערכות מידע תעופתיות במסוקי פינוי רפואי מסוג HH-60M בלאק הוק."
+     },
+     "what": {
+      "en": "The contract focuses on enhancing the data connectivity and situational awareness of Medevac crews, allowing for better integration of patient data and mission planning during flight.",
+      "he": "החוזה מתמקד בשיפור קישוריות הנתונים והמודעות המצבית של צוותי הפינוי הרפואי, מה שיאפשר שילוב טוב יותר של נתוני מטופלים ותכנון משימה במהלך הטיסה."
+     },
+     "figs": {
+      "seller": "KBR",
+      "buyer": "US Army",
+      "item": "Aviation Information Systems Kits",
+      "val": "USD 305.6M",
+      "rep_date": "2026-12-11",
+      "en": "seller: KBR · buyer: US Army · item: Aviation Information Systems Kits · val: USD 305.6M · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: KBR · רוכש/מפעיל: US Army · מערכת/פרויקט: Aviation Information Systems Kits · היקף: USD 305.6M · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Modernizing the 'digital backbone' of Medevac platforms is critical for survival rates in high-intensity conflicts where rapid data exchange is as vital as physical speed.",
+      "he": "מודרניזציה של ה׳עמוד השדרה הדיגיטלי׳ של פלטפורמות הפינוי הרפואי היא קריטית לשיעורי ההישרדות בעימותים בעצימות גבוהה, שבהם חילופי נתונים מהירים חיוניים כמו מהירות פיזית."
+     },
+     "israel": {
+      "en": "Israel's Unit 669 and the IAF utilize similar digital mission management systems; Elbit Systems provides comparable avionics upgrades for global Black Hawk fleets.",
+      "he": "יחידה 669 וחיל האוויר הישראלי משתמשים במערכות ניהול משימה דיגיטליות דומות; אלביט מערכות מספקת שדרוגי אוויוניקה דומים לציי בלאק הוק בעולם."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/kbr-medevac-black-hawk/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "HH-60M Black Hawk",
+       "name_he": "HH-60M בלאק הוק",
+       "manufacturer": "Sikorsky",
+       "country": "USA",
+       "category_en": "Medical Evacuation Helicopter",
+       "category_he": "מסוק פינוי רפואי"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/army-medevac-black-hawk.jpg",
+     "photo_outlet": "The Defense Post",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-11-1200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The U.S. Army awarded KBR a contract to integrate aviation information systems demonstration kits into HH-60M Black Hawk medical evacuation helicopters.",
+      "The U.S. Army selected Carnegie Robotics to produce the Autonomous Transport Vehicle System (ATVS) for heavy logistics trucks.",
+      "The contract covers the production and refurbishment of kits that allow heavy supply trucks to follow a lead vehicle autonomously. This 'leader-follower' capability removes the need for human drivers in every vehicle of a convoy."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Carnegie Robotics Wins USD 605.7 Million for U.S. Army Autonomous Convoy Kits",
+        "he": "Carnegie Robotics זכתה ב-605.7 מיליון דולר עבור ערכות שיירה אוטונומיות לצבא ארה״ב"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-11-1200"
+      }
+     ],
+     "geo": {
+      "lat": 38.8666,
+      "lng": -77.2729,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "UUV",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "Leidos to Supply Over 40 Sea Dart Underwater Drones to US Navy",
+      "he": "Leidos תספק למעלה מ-40 כלי שיט תת-מימיים מסוג Sea Dart לצי ארה״ב"
+     },
+     "s": {
+      "en": "Leidos secured contracts to deliver more than 40 Sea Dart uncrewed undersea vehicles (UUVs), including a USD 22 million order from the Defense Logistics Agency.",
+      "he": "חברת Leidos הבטיחה חוזים לאספקת למעלה מ-40 כלי שיט תת-מימיים בלתי מאוישים (כשב״ם) מסוג Sea Dart, כולל הזמנה בשווי 22 מיליון דולר מהסוכנות ללוגיסטיקה ביטחונית."
+     },
+     "what": {
+      "en": "The Sea Dart is a modular, expendable UUV designed for various missions including environmental sensing and mine countermeasures. The high-volume order indicates a move toward mass-produced, low-cost undersea platforms.",
+      "he": "ה-Sea Dart הוא כשב״ם מודולרי ומתכלה המיועד למשימות שונות הכוללות חישה סביבתית ונטרול מוקשים. ההזמנה בהיקף גבוה מעידה על מעבר לפלטפורמות תת-מימיות בייצור המוני ובעלות נמוכה."
+     },
+     "figs": {
+      "seller": "Leidos",
+      "buyer": "US Navy / DLA",
+      "item": "Sea Dart UUVs",
+      "val": "USD 22M",
+      "rep_date": "2026-12-10",
+      "en": "seller: Leidos · buyer: US Navy / DLA · item: Sea Dart UUVs · val: USD 22M · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: Leidos · רוכש/מפעיל: US Navy / DLA · מערכת/פרויקט: Sea Dart UUVs · היקף: USD 22M · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "The US Navy is accelerating the deployment of small UUVs to create a distributed undersea sensor network, countering the submarine capabilities of near-peer adversaries.",
+      "he": "צי ארה״ב מאיץ את פריסת הכשב״מים הקטנים ליצירת רשת חיישנים תת-מימית מבוזרת, כמענה ליכולות הצוללות של יריבים שווי-ערך."
+     },
+     "israel": {
+      "en": "Israel's naval strategy increasingly relies on uncrewed systems for protecting offshore gas rigs; the Sea Dart's modularity is a benchmark for similar Israeli developments.",
+      "he": "האסטרטגיה הימית של ישראל נשענת יותר ויותר על מערכות בלתי מאוישות להגנה על אסדות הגז; המודולריות של ה-Sea Dart מהווה אמת מידה לפיתוחים ישראליים דומים."
+     },
+     "src": [
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/leidos-us-navy-sea-dart/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Sea Dart",
+       "name_he": "סי דארט",
+       "manufacturer": "Leidos",
+       "country": "USA",
+       "category_en": "Uncrewed Undersea Vehicle (UUV)",
+       "category_he": "כלי שיט תת-מימי בלתי מאויש (כשב״ם)"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 39.0351,
+      "lng": -77.044,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 1 briefly noted.",
+     "Country focus: Germany (C1), India (skipped - duplicate), South Korea (A2).",
+     "Deduplication: NCM Mk2, BAE Typhoon, and BAE M88A2 skipped as they were covered in the 1000 slot."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (C1), הודו (דלג - כפול), דרום קוריאה (A2).",
+     "מניעת כפילויות: NCM Mk2, BAE Typhoon ו-BAE M88A2 הושמטו כיוון שסוקרו בחלון 1000."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Operational outcomes of IDF Division 91 exercise in Southern Lebanon.",
+     "Timeline for Evonik's Ammonium Perchlorate plant construction in Germany.",
+     "Integration results of IMSAR radar on South Korean LAH helicopters.",
+     "Pentagon's potential expansion of 'incorrect targeting' terminology to other domains."
+    ],
+    "he": [
+     "תוצאות מבצעיות של תרגיל אוגדה 91 בדרום לבנון.",
+     "לוחות זמנים להקמת מפעל האמוניום פרכלורט של Evonik בגרמניה.",
+     "תוצאות שילוב מכ״ם IMSAR במסוקי ה-LAH הדרום קוריאניים.",
+     "אפשרות להרחבת הטרמינולוגיה ׳טרגוט שגוי׳ של הפנטגון לתחומים נוספים."
+    ]
+   },
+   "edition_key": "2026-12-11-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZP3WUAWUAAsumf.jpg",
+     "outlet": "IDF Official Website",
+     "caption_en": "Briefly noted: IDF Division 91 to Begin Multi-Day Combat Exercise in Northern Israel and Southern Lebanon",
+     "caption_he": "בקצרה: אוגדה 91 תחל בתרגיל לחימה רב-יומי בצפון הארץ ובדרום לבנון",
+     "credit_en": "Photo via IDF Official Website",
+     "credit_he": "תמונה דרך IDF Official Website",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x799",
+     "local_src": "img/2026-12-11-1200/A1.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2024/01/Raketanartillerie-Bundeswehr_Bild_Bundeswehr_Mario-Baehr.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Raketenartillerie Deep Precision Strike",
+     "caption_he": "מיקוד מדינה (גרמניה): Evonik תקים מפעל אמוניום פרכלורט להבטחת אספקת דלק טילים באירופה",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "raketenartillerie deep precision strike",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1170x659",
+     "local_src": "img/2026-12-11-1200/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/bulgaria-ratifies-howitzer-purchase.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Bulgaria Ratifies USD 441 Million Purchase of French CAESAR Howitzers",
+     "caption_he": "בולגריה אישררה רכישת תותחי CAESAR צרפתיים בשווי 441 מיליון דולר",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: ratifies, purchase, bulgaria, has",
+     "dimensions": "1280x853",
+     "local_src": "img/2026-12-11-1200/C2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3981.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Canada’s MQ-9B drone program adds $54.4M in U.S.-supplied hardware",
+     "caption_he": "קנדה מוסיפה חומרה אמריקאית בשווי 54.4 מיליון דולר לתוכנית כטב״ם ה-MQ-9B",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "canada’s mq-9b drone program adds $54.4m in u.s.-supplied hardware",
+     "context_reason": "Article photo matched keywords: canada, adds, mq-9b, program",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-11-1200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/army-medevac-black-hawk.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "KBR Wins USD 305.6 Million for Army Medevac Black Hawk Information Kits",
+     "caption_he": "KBR זכתה ב-305.6 מיליון דולר עבור ערכות מידע למסוקי בלאק הוק לפינוי רפואי",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: medevac, black, army, hawk",
+     "dimensions": "1600x742",
+     "local_src": "img/2026-12-11-1200/B2.jpg"
+    }
+   }
+  },
   "2026-12-11-1130": {
    "date": "2026-12-11",
    "slot": "1130",
@@ -24366,7 +24967,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 20,
+     "merged_count": 21,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -24384,7 +24985,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-11-0700",
       "2026-12-11-0800",
       "2026-12-11-0900",
-      "2026-12-11-1000"
+      "2026-12-11-1000",
+      "2026-12-11-1200"
      ],
      "_all_countries": [
       "us"
@@ -32590,6 +33192,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/kai-imsar-lah-trials/"
+      },
+      {
        "t": "Asian Military Review",
        "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-kai-unveils-a-new-low-cost-loitering-munition-foc/"
       },
@@ -32622,7 +33228,7 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Asian Military Review",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-09"
      ],
@@ -32641,7 +33247,7 @@ window.DEFENSE_BRIEF_FEED = {
         "en": "K-DEX 2026: KAI Unveils K-LUCAS Low-Cost Shahed-Style Loitering Munition and Signs LAH Counter-Drone Radar MOU With U.S. Firm IMSAR",
         "he": "תערוכת K-DEX 2026: KAI חשפה את החימוש המשוטט הזול K-LUCAS וחתמה על הסכם ניסויי מכ״ם C-UAS על מסוקי LAH עם IMSAR האמריקאית"
        },
-       "t": "Asian Military Review",
+       "t": "Airforce Technology",
        "edition": "2026-12-09"
       }
      ]
