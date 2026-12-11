@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-0200",
+ "updated_at": "2026-12-11-0300",
  "dates": [
+  "2026-12-11-0300",
   "2026-12-11-0200",
   "2026-12-11-0100",
   "2026-12-11-0000",
@@ -56,8 +57,8 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-08-2300",
   "2026-12-08-2200",
   "2026-12-08-2100",
-  "2026-12-08-2000",
   "2026-12-08-evening",
+  "2026-12-08-2000",
   "2026-12-08-1900",
   "2026-12-08-1800",
   "2026-12-08",
@@ -131,12 +132,12 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-05-2300",
   "2026-12-05-2200",
   "2026-12-05-2100",
-  "2026-12-05-2000",
   "2026-12-05-evening",
+  "2026-12-05-2000",
   "2026-12-05-1900",
   "2026-12-05-1800",
-  "2026-12-05-1700",
   "2026-12-05",
+  "2026-12-05-1700",
   "2026-12-05-1600",
   "2026-12-05-1500",
   "2026-12-05-1400",
@@ -155,8 +156,8 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-04-2000",
   "2026-12-04-1900",
   "2026-12-04-1800",
-  "2026-12-04",
   "2026-12-04-1700",
+  "2026-12-04",
   "2026-12-04-1600",
   "2026-12-04-1500",
   "2026-12-04-1400",
@@ -176,8 +177,8 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-12-03-2000",
   "2026-12-03-1900",
   "2026-12-03-1800",
-  "2026-12-03-1700",
   "2026-12-03",
+  "2026-12-03-1700",
   "2026-12-03-1600",
   "2026-12-03-1500",
   "2026-12-03-1400",
@@ -9435,6 +9436,799 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-0300": {
+   "date": "2026-12-11",
+   "slot": "0300",
+   "wstart": "2026-12-11T00:00:00Z",
+   "wend": "2026-12-11T01:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "USAF F-15 Fleet Integrates New Adapters to Carry Up to 70 Laser-Guided Rockets for Counter-Drone Missions",
+      "Briefly noted: Ukrainian C-UAS Interceptions Force Russian Forces to Alter Drone Flight Paths and Tactics",
+      "Country Focus (Germany): German Air Force Completes First F-35A Lightning II Flight Operations in Arkansas",
+      "Lockheed Martin Skunk Works Unveils 'Vectis' Autonomous CCA Adjunct for Contested Airspace"
+     ],
+     "he": [
+      "צי מטוסי ה-F-15 של חיל האוויר האמריקאי משלב מתאמים חדשים לנשיאת עד 70 רקטות מונחות לייזר למשימות הגנה נגד כטב״מים",
+      "בקצרה: יירוטי כטב״מים של צבא אוקראינה מאלצים את הכוחות הרוסיים לשנות נתיבי טיסה וטקטיקות",
+      "מיקוד מדינה (גרמניה): חיל האוויר הגרמני השלים טיסות בכורה במטוסי F-35A Lightning II בארקנסו",
+      "חטיבת Skunk Works של לוקהיד מרטין חשפה את 'Vectis': כטב״ם ליווי קרבי אוטונומי למרחב אווירי מאוים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "C-UAS / Tactical Air Defense",
+     "typeHe": "נגד כטב״מים / הגנה אווירית טקטית",
+     "h": {
+      "en": "USAF F-15 Fleet Integrates New Adapters to Carry Up to 70 Laser-Guided Rockets for Counter-Drone Missions",
+      "he": "צי מטוסי ה-F-15 של חיל האוויר האמריקאי משלב מתאמים חדשים לנשיאת עד 70 רקטות מונחות לייזר למשימות הגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "The U.S. Air Force is evaluating new multi-rail wing adapters allowing F-15 Eagle fighters to carry LAU-131/A rocket pods directly on standard air-to-air missile stations. This modification drastically increases magazine capacity up to 70 AGR-20 Advanced Precision Kill Weapon System (APKWS) laser-guided rockets for cost-effective drone interception.",
+      "he": "חיל האוויר של ארה״ב בוחן מתאמי כנף מרובי-מסילות חדשים המאפשרים למטוסי F-15 איגל לשאת מארזי רקטות LAU-131/A ישירות על תושבות טילי אוויר-אוויר תקניות. התאמה זו מגדילה דרמטית את קיבולת החימוש לעד 70 רקטות מונחות לייזר מסוג APKWS ליירוט כטב״מים בעלות נמוכה."
+     },
+     "what": {
+      "en": "Defense engineering teams have developed specialized mounting adapters that attach LAU-131/A seven-shot rocket pods onto standard F-15 missile rails. By equipping APKWS laser-guided 70mm rockets, fighters gain a vast precision magazine depth tailored for countering massed drone threats without expending high-cost AIM-120 or AIM-9X air-to-air missiles.",
+      "he": "צוותי הנדסה ביטחונית פיתחו מתאמי התקנה ייעודיים לחיבור מארזי רקטות LAU-131/A (בעלי 7 קנים) ישירות למסילות הטילים התקניות של ה-F-15. באמצעות הצטיידות ברקטות 70 מ״מ מונחות לייזר מסוג APKWS, מטוסי הקרב משיגים עומק חימוש מדויק המותאם להתמודדות עם איומי כטב״מים בהיקף נרחב, מבלי להשתמש בטילי אוויר-אוויר יקרים מסוג AIM-120 או AIM-9X."
+     },
+     "figs": {
+      "seller": "BAE Systems / USAF",
+      "buyer": "U.S. Air Force",
+      "item": "LAU-131/A multi-rail adapters for APKWS rocket pods on F-15",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-10",
+      "en": "seller: BAE Systems / USAF · buyer: U.S. Air Force · item: LAU-131/A multi-rail adapters for APKWS rocket pods on F-15 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: BAE Systems / חיל האוויר האמריקאי · רוכש/מפעיל: חיל האוויר האמריקאי · מערכת/פרויקט: מתאמי מסילה מרובים LAU-131/A עבור תרמילי רקטות APKWS למטוסי F-15 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "Using high-end air-to-air interceptors against low-cost loitering munitions creates an unsustainable cost asymmetry. Deploying 70 precision laser-guided rockets per sortie enables tactical aircraft to clear large swarms of uncrewed aerial vehicles at a fraction of the cost per kill.",
+      "he": "שימוש בטילי יירוט אוויר-אוויר יקרים נגד חימוש משוטט זול יוצר חוסר איזון כלכלי בלתי-בר-קיימא. פריסת 70 רקטות מונחות לייזר מדויקות בכל גיחה מאפשרת למטוסי קרב טקטיים לטהר להקות כטב״מים בשבר מהעלות לכל יירוט."
+     },
+     "israel": {
+      "en": "The Israeli Air Force (IAF) operates extensive F-15 fleets (Baz and Ra'am) and faces relentless multi-front drone attacks; adapting laser-guided rocket pods onto fighter missile rails presents a potential low-cost operational template for IAF air defense operations.",
+      "he": "חיל האוויר הישראלי מפעיל צי נרחב של מטוסי F-15 (בז ורעם) ומתמודד עם התקפות כטב״מים רב-זירתיות; התאמת מארזי רקטות מונחות לייזר למסילות הטילים של מטוסי הקרב מציגה מודל מבצעי פוטנציאלי בעלות נמוכה עבור מערך ההגנה האווירית של חיל האוויר."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters"
+      }
+     ],
+     "geo": {
+      "lat": 34.92,
+      "lng": -117.89,
+      "label_en": "Edwards Air Force Base, USA",
+      "label_he": "בסיס חיל האוויר אדוארדס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "APKWS / LAU-131A Adapter",
+       "name_he": "APKWS / מתאם LAU-131A",
+       "manufacturer": "BAE Systems / U.S. Air Force",
+       "country": "USA",
+       "category_en": "Laser-Guided Rocket Counter-Drone Kit",
+       "category_he": "ערכת רקטות מונחות לייזר נגד כטב״מים",
+       "specs_en": "70mm Hydra-70 rocket with laser guidance kit; 7-round pod mounted on standard air-to-air missile rails; max capacity 70 rounds on F-15.",
+       "specs_he": "רקטת הידרה 70 מ״מ עם ערכת הנחיית לייזר; מארז 7 צינורות המורכב על מסילות טילי אוויר-אוויר תקניות; קיבולת מרבית של 70 רקטות על F-15."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/F-15-rocket-pods-missile-rail-adapter.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: USAF via The War Zone",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "photo_caption_en": "F-15 carrying multi-shot laser-guided rocket pods on standard air-to-air missile rails.",
+     "photo_caption_he": "מטוס F-15 נושא מארזי רקטות מונחות לייזר על מסילות טילי אוויר-אוויר תקניות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS Operations",
+     "typeHe": "מבצעי נגד כטב״מים",
+     "h": {
+      "en": "Briefly noted: Ukrainian C-UAS Interceptions Force Russian Forces to Alter Drone Flight Paths and Tactics",
+      "he": "בקצרה: יירוטי כטב״מים של צבא אוקראינה מאלצים את הכוחות הרוסיים לשנות נתיבי טיסה וטקטיקות"
+     },
+     "s": {
+      "en": "A Ukrainian military officer reported that high-density mobile and electronic drone interceptions have successfully neutralized targeted sectors, forcing Russian operators to abandon established vectors and alter their tactical flight routes.",
+      "he": "קצין בצבא אוקראינה דיווח כי יירוטים יעילים של כטב״מים באמצעות צוותים ניידים ואמצעי לוחמה אלקטרונית ניטרלו גזרות ספציפיות, ומאלצים את המפעילים הרוסים לנטוש נתיבים קבועים ולשנות את טקטיקות החדירה שלהם."
+     },
+     "what": {
+      "en": "Ukrainian air defense officers confirmed that systematic multi-layered drone shootdowns over specific strike corridors force Russian command to continually search for new unprotected corridors, decreasing overall strike efficiency.",
+      "he": "קציני הגנה אווירית באוקראינה אישרו כי הפלות שיטתיות של כטב״מים במסדרונות תקיפה ספציפיים מאלצות את המפקדה הרוסית לחפש ללא הרף מסדרונות בלתי מוגנים, דבר המפחית את יעילות התקיפה הכוללת."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "why": {
+      "en": "Demonstrates how tactical C-UAS density alters operational-level adversary planning and ammunition expenditure.",
+      "he": "מדגים כיצד צפיפות מערכי הגנה נגד כטב״מים ברמה הטקטית משנה את התכנון המבצעי וניצול התחמושת של היריב."
+     },
+     "israel": {
+      "en": "Relevant to IDF multi-layered anti-drone air defense posture against persistent swarm tactics across northern and southern borders.",
+      "he": "רלוונטי למערך ההגנה האווירית הרב-שכבתי של צה״ל נגד טקטיקות להקות כטב״מים בגבולות הצפון והדרום."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193903-military-officer-explains-how-effective-drone-interceptions-force-russians-to-change-tactics.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0300__a2",
+       "name_en": "C-UAS Operations",
+       "name_he": "מבצעי נגד כטב״מים",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796899637-870.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקראינפורם",
+     "photo_caption_en": "Ukrainian air defense unit engaging incoming aerial targets.",
+     "photo_caption_he": "יחידת הגנה אווירית אוקראינית מיירטת מטרות אוויריות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Tactical Aviation",
+     "typeHe": "תעופה טקטית",
+     "h": {
+      "en": "Country Focus (Germany): German Air Force Completes First F-35A Lightning II Flight Operations in Arkansas",
+      "he": "מיקוד מדינה (גרמניה): חיל האוויר הגרמני השלים טיסות בכורה במטוסי F-35A Lightning II בארקנסו"
+     },
+     "s": {
+      "en": "German Air Force pilots successfully executed their first operational flights in German-owned F-35A Lightning II stealth fighters on December 9, 2026, at Ebbing Air National Guard Base in Fort Smith, Arkansas. The flights mark the active training phase for Luftwaffe personnel ahead of primary deliveries to Büchel Air Base.",
+      "he": "טייסי חיל האוויר הגרמני ביצעו בהצלחה טיסות מבצעיות ראשונות במטוסי קרב חמקנים מסוג F-35A Lightning II בבעלות גרמנית ב-9 בדצמבר 2026, בבסיס משמר האוויר הלאומי אבינג בפורט סמית', ארקנסו. הטיסות מסמנות את תחילת שלב ההכשרה המבצעית של צוותי הלופטוואפה לקראת מסירת המטוסים לבסיס ביכל בגרמניה."
+     },
+     "what": {
+      "en": "Luftwaffe pilots completed initial flight maneuvers following the arrival of the first batch of German F-35A aircraft at the international training center in Arkansas. Germany ordered 35 F-35A aircraft to fulfill its NATO nuclear sharing commitment, replacing the aging Panavia Tornado fleet for deep precision strike operations.",
+      "he": "טייסי הלופטוואפה השלימו תמרוני טיסה ראשוניים לאחר הגעת המנה הראשונה של מטוסי F-35A גרמניים למרכז האימונים הבינלאומי בארקנסו. גרמניה הזמינה 35 מטוסי F-35A כדי לממש את מחויבותה לשיתוף גרעיני במסגרת נאט״ו, ולהחליף את צי מטוסי הטורנדו הוותיק במשימות תקיפה מדויקת לעומק."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / U.S. Air Force",
+      "buyer": "German Air Force (Luftwaffe)",
+      "item": "35 F-35A Lightning II Fighter Aircraft & Pilot Training",
+      "val": "EUR 9.9B",
+      "deal_date": "2022-12-14",
+      "rep_date": "2026-12-11",
+      "en": "seller: Lockheed Martin / U.S. Air Force · buyer: German Air Force (Luftwaffe) · item: 35 F-35A Lightning II Fighter Aircraft & Pilot Training · val: EUR 9.9B · deal_date: 2022-12-14 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: לוקהיד מרטין / חיל האוויר האמריקאי · רוכש/מפעיל: חיל האוויר הגרמני (לופטוואפה) · מערכת/פרויקט: 35 מטוסי קרב F-35A Lightning II והכשרת טייסים · היקף: 9.9 מיליארד אירו · תאריך עסקה: 2022-12-14 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Transitioning Luftwaffe crews to 5th-generation stealth fighters strengthens NATO's northern and central European air power integration while securing Germany's tactical deterrent posture.",
+      "he": "מעבר צוותי הלופטוואפה למטוסי קרב חמקנים מדור חמישי מחזק את שילוב עוצמת האוויר של נאט״ו בצפון ובמרכז אירופה, ומבטיח את יכולת ההרתעה הטקטית של גרמניה."
+     },
+     "israel": {
+      "en": "The Israeli Air Force operates the F-35I Adir; Germany's integration of F-35A platforms expands global user-group interoperability and joint maintenance/spares supply chain efficiencies.",
+      "he": "חיל האוויר הישראלי מפעיל את מטוסי ה-F-35I אדיר; שילוב מערכי F-35A בגרמניה מרחיב את השיתופיות הבינלאומית ואת יעילות שרשרת האספקה של חלפים ותחזוקה עבור הפלטפורמה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/german-air-force-completes-its-first-f-35a-lightning-ii-flights-at-u-s-training-base-in-arkansas/"
+      }
+     ],
+     "geo": {
+      "lat": 35.33,
+      "lng": -94.36,
+      "label_en": "Ebbing ANGB, Fort Smith, Arkansas, USA",
+      "label_he": "בסיס משמר האוויר אבינג, פורט סמית', ארקנסו, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_he": "F-35A לייטנינג II",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "5th Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור חמישי",
+       "specs_en": "Mach 1.6 max speed; internal weapons bays; APG-81 AESA radar; sensor fusion; stealth signature.",
+       "specs_he": "מהירות מרבית מאך 1.6; תאי חימוש פנימיים; מכ״ם APG-81 AESA; היתוך חיישנים; חתימת חמקנות."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/German-Air-Force-completes-its-first-F-35A-Lightning-II-flights-at-U.S.-training-base-in-Arkansas-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: USAF via Defence Industry Europe",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי דרך Defence Industry Europe",
+     "photo_caption_en": "German Air Force F-35A Lightning II executing flight operations over Arkansas.",
+     "photo_caption_he": "מטוס F-35A של חיל האוויר הגרמני במהלך טיסה מבצעית בארקנסו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Autonomous Air Systems",
+     "typeHe": "מערכות אוויר אוטונומיות",
+     "h": {
+      "en": "Lockheed Martin Skunk Works Unveils 'Vectis' Autonomous CCA Adjunct for Contested Airspace",
+      "he": "חטיבת Skunk Works של לוקהיד מרטין חשפה את 'Vectis': כטב״ם ליווי קרבי אוטונומי לאזורים מאוימים."
+     },
+     "s": {
+      "en": "Lockheed Martin's Skunk Works division has detailed 'Vectis', a purpose-built autonomous Collaborative Combat Aircraft (CCA) engineered to operate as a tactical adjunct to 5th and 6th-generation manned fighters in heavily contested environments. Designed without legacy aggressor roots, Vectis prioritizes operational survivability and high-autonomy combat teaming.",
+      "he": "חטיבת Skunk Works של לוקהיד מרטין חשפה פרטים על Vectis, כלי טיס קרבי שיתופי (CCA) אוטונומי שנבנה מהיסוד לתפקד כתוספת טקטית למטוסי קרב מאוישים מדור חמישי ושישי בסביבות מאוימות. המטוס תוכנן ללא תלות בפלטפורמות אגרסור ישנות, בדגש על שרידות מבצעית וצוותיות קרבית אוטונומית."
+     },
+     "what": {
+      "en": "Skunk Works confirmed that Vectis is an entirely clean-sheet autonomous tactical aircraft built explicitly to operate alongside F-35, F-22, and future NGAD fighters. The aircraft features low-observable shaping, advanced artificial intelligence algorithms for autonomous tasking, modular mission bays for electronic warfare and precision strike payloads, and deep integration with NATO combat data links.",
+      "he": "חטיבת Skunk Works אישרה כי Vectis הינו כטב״ם ליווי קרבי שנבנה באופן ייעודי לפעול לצד מטוסי F-35, F-22 ומטוסי הדור הבא (NGAD). המטוס כולל תכנון חמקני, אלגוריתמי בינה מלאכותית מתקדמים להקצאת משימות אוטונומית, תאי משימה מודולריים למטעני לוחמה אלקטרונית ותקיפה מדויקת, ושילוב עמוק ברשתות נתונים קרביות של נאט״ו."
+     },
+     "figs": {
+      "seller": "Lockheed Martin Skunk Works",
+      "buyer": "U.S. Air Force / International Partners",
+      "item": "Vectis Autonomous Collaborative Combat Aircraft (CCA)",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-10",
+      "en": "seller: Lockheed Martin Skunk Works · buyer: U.S. Air Force / International Partners · item: Vectis Autonomous Collaborative Combat Aircraft (CCA) · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: לוקהיד מרטין Skunk Works · רוכש/מפעיל: חיל האוויר האמריקאי / שותפים בינלאומיים · מערכת/פרויקט: כלי טיס קרבי שיתופי (CCA) אוטונומי מסוג Vectis · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "Vectis represents a fundamental shift toward clean-sheet, highly survivable unmanned combat adjuncts capable of absorbing risk, conducting forward sensor penetration, and delivering firepower alongside expensive crewed stealth fighters.",
+      "he": "המטוס Vectis מייצג תפיסה חדשה של כטב״ם ליווי קרבי בעל שרידות גבוהה, המסוגל לספוג סיכונים, לבצע חדירת חיישנים קדמית ולספק עוצמת אש לצד מטוסי קרב חמקנים מאוישים."
+     },
+     "israel": {
+      "en": "As Israel explores autonomous wingmen concepts for its F-35I fleet under IAF tactical doctrine, Skunk Works' Vectis offers a benchmark architecture for future IAF uncrewed adjunct integrations.",
+      "he": "כחלק מבחינת תפיסות כטב״ם ליווי קרבי בצי ה-F-35I של חיל האוויר הישראלי, פלטפורמת Vectis מציגה ארכיטקטורת ייחוס עבור שילוב כלי טיס לא מאוישים בעתיד."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2131187282149282234"
+      }
+     ],
+     "geo": {
+      "lat": 34.61,
+      "lng": -118.08,
+      "label_en": "Palmdale, California, USA",
+      "label_he": "פלמדייל, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Vectis CCA",
+       "name_he": "Vectis CCA",
+       "manufacturer": "Lockheed Martin Skunk Works",
+       "country": "USA",
+       "category_en": "Autonomous Collaborative Combat Aircraft",
+       "category_he": "כלי טיס קרבי שיתופי אוטונומי",
+       "specs_en": "Clean-sheet low-observable airframe; AI autonomous mission management; internal payload bay for strike/EW; high-bandwidth tactical data links.",
+       "specs_he": "גוף חמקני חדש; ניהול משימה אוטונומי מבוסס בינה מלאכותית; תא מטענים פנימי לתקיפה ולוחמה אלקטרונית; קישורי נתונים טקטיים עתירי רוחב פס."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2131185245311373312/img/NaCjkcNN9Wxy8KMS.jpg",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: Lockheed Martin via NatSecLedger",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך NatSecLedger",
+     "photo_caption_en": "Rendering of Lockheed Martin Skunk Works Vectis autonomous Collaborative Combat Aircraft.",
+     "photo_caption_he": "הדמיה של כטב״ם הליווי הקרבי Vectis מבית Skunk Works של לוקהיד מרטין.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Armored Combat Vehicles",
+     "typeHe": "רכבי קרב משוריינים",
+     "h": {
+      "en": "U.S. Army Awards BAE Systems USD 136.8 Million Contract to Upgrade M88A2 Hercules Recovery Vehicles",
+      "he": "צבא ארה״ב מעניק ל-BAE Systems חוזה בשווי 136.8 מיליון דולר לשדרוג רכבי החילוץ המשוריינים M88A2 Hercules."
+     },
+     "s": {
+      "en": "The U.S. Army has awarded BAE Systems a USD 136.8 million contract modify and modernize M88A2 Hercules heavy armored recovery vehicles. The upgrade suite enhances winching capacity, chassis durability, and towing performance to support heavier combat vehicles including upgraded Abrams main battle tanks.",
+      "he": "צבא ארה״ב העניק לחברת BAE Systems חוזה בשווי 136.8 מיליון דולר להשבחה ומודרניזציה של רכבי החילוץ המשוריינים הכבדים מסוג M88A2 Hercules. ערכת השדרוג משפרת את כושר הגרירה, עמידות השלדה וביצועי המנוע לתמיכה ברק״ם כבד, כולל טנקי אברמס מודרניים."
+     },
+     "what": {
+      "en": "Under the modernization deal, BAE Systems will overhaul legacy M88 chassis into upgraded M88A2 configurations featuring enhanced winching power, upgraded armor protection, and modernized drivetrain components. The upgrades enable single-vehicle recovery operations for heavy armored units operating 70-ton main battle tanks.",
+      "he": "במסגרת עסקת המודרניזציה, חברת BAE Systems תבצע שדרוג לשלדות M88 ותביא אותן לתצורת M88A2 משופרת הכוללת כוח כננת מוגבר, הגנת שריון משודרגת ומכלולי חטיבת כוח חדישים. השדרוג מאפשר חילוץ ברכב יחיד עבור יחידות משוריינות המפעילות טנקי מערכה במשקל 70 טון."
+     },
+     "figs": {
+      "seller": "BAE Systems Land & Armaments",
+      "buyer": "U.S. Army",
+      "item": "M88A2 Hercules Armored Recovery Vehicle Modernization",
+      "val": "USD 136.8M",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-10",
+      "en": "seller: BAE Systems Land & Armaments · buyer: U.S. Army · item: M88A2 Hercules Armored Recovery Vehicle Modernization · val: USD 136.8M · deal_date: 2026-12-10 · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: BAE Systems Land & Armaments · רוכש/מפעיל: צבא ארה״ב · מערכת/פרויקט: מודרניזציה לרכב חילוץ משוריין M88A2 Hercules · היקף: 136.8 מיליון דולר · תאריך עסקה: 2026-12-10 · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "As modern main battle tanks like the Abrams M1A2 SEPv3 increase in armor weight, heavy recovery infrastructure is vital for sustaining forward operational logistics and preventing battlefield abandonment.",
+      "he": "ככל שמשקל השריון של טנקי מערכה מודרניים דוגמת ה-Abrams M1A2 SEPv3 עולה, תשתיות חילוץ כבדות הופכות לחיוניות לשימור הלוגיסטיקה המבצעית בשטח ולמניעת נטישת רק״ם."
+     },
+     "israel": {
+      "en": "The IDF operates M88 recovery vehicles alongside Merkava Mk 4 tanks and Namer IFVs; modernization trends in heavy armored recovery reflect shared mechanical requirements for maintaining heavy combat formations.",
+      "he": "צה״ל מפעיל רכבי חילוץ מסוג M88 לצד טנקי מרכבה סימן 4 ונגמ״שי נמ״ר; מגמות המודרניזציה ברק״ם חילוץ כבד משקפות צרכים טכניים דומים בתחזוקת עוצבות משוריינות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/bae-systems-to-upgrade-u-s-armys-m88a2-hercules-recovery-vehicles-under-136-8-million-contract/"
+      }
+     ],
+     "geo": {
+      "lat": 40.0,
+      "lng": -77.0,
+      "label_en": "York, Pennsylvania, USA",
+      "label_he": "יורק, פנסילבניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "M88A2 Hercules",
+       "name_he": "M88A2 הרקולס",
+       "manufacturer": "BAE Systems",
+       "country": "USA",
+       "category_en": "Heavy Armored Recovery Vehicle",
+       "category_he": "רכב חילוץ משוריין כבד",
+       "specs_en": "70-ton towing capacity; 35-ton boom capacity; 1,050 hp Continental AVDS diesel engine; reinforced hull armor.",
+       "specs_he": "כושר גרירה של 70 טון; כושר מנוף של 35 טון; מנוע דיזל קונטיננטל 1,050 כ״ס; שריון גוף מחוזק."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/BAE-Systems-to-upgrade-U.S.-Armys-M88A2-Hercules-recovery-vehicles-under-136.8-million-contract.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: BAE Systems via Defence Industry Europe",
+     "photo_credit_he": "תמונה: BAE Systems דרך Defence Industry Europe",
+     "photo_caption_en": "U.S. Army M88A2 Hercules heavy armored recovery vehicle.",
+     "photo_caption_he": "רכב חילוץ משוריין כבד מסוג M88A2 Hercules של צבא ארה״ב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-01-1500",
+      "id": "C1",
+      "uid": "2026-12-01-1500__C1",
+      "date": "2026-12-01",
+      "h": {
+       "en": "U.S. Army Awards BAE Systems USD 56.3M for M88A2 Hercules After Scrapping M88A3 Upgrade",
+       "he": "צבא ארה״ב מעניק ל-BAE Systems חוזה בסך 56.3 מיליון דולר עבור M88A2 הרקולס לאחר ביטול שדרוג M88A3"
+      },
+      "prev_summary": {
+       "en": "The U.S. Army awarded BAE Systems $56.3 million for M88A2 Hercules recovery vehicles following the cancellation of the M88A3 upgrade program.",
+       "he": "צבא ארה״ב העניק ל-BAE Systems חוזה בשווי 56.3 מיליון דולר עבור רכבי חילוץ M88A2 הרקולס בעקבות ביטול תוכנית ה-M88A3."
+      },
+      "new_info": {
+       "en": "BAE Systems received a larger $136.8 million contract to modernize M88A2 vehicles with enhanced winching, chassis, and towing capabilities.",
+       "he": "חברת BAE Systems זכתה בחוזה חדש בשווי 136.8 מיליון דולר למודרניזציה של רכבי ה-M88A2, הכוללת שיפורי כננת, עמידות שלדה וכושר גרירה."
+      }
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Defense Policy & Coalition Operations",
+     "typeHe": "מדיניות ביטחון ופעילות קואליציונית",
+     "h": {
+      "en": "European Parliament Group Proposes 100,000-Strong Joint Rapid Reaction Force Incorporating Ukrainian Troops",
+      "he": "קבוצה בפרלמנט האירופי מציעה הקמת כוח תגובה מהירה משותף בן 100,000 חיילים בשילוב כוחות אוקראיניים."
+     },
+     "s": {
+      "en": "The largest political grouping in the European Parliament has drafted a proposal to create a 100,000-strong European rapid reaction corps that would integrate battle-tested Ukrainian armed forces. The concept is envisioned as an autonomous 'Plan B' defense structure to ensure European security if NATO consensus decision-making faces political impasses.",
+      "he": "הסיעה הפוליטית הגדולה ביותר בפרלמנט האירופי ניסחה הצעה להקמת קורפוס תגובה מהירה אירופי בן 100,000 חיילים שישלב את הכוחות המזוינים של אוקראינה. הקונספט מתוכנן כמבנה הגנה אוטונומי שיהווה 'תוכנית ב' להבטחת ביטחון אירופה במקרה של מבוי סתום פוליטי בנאט״ו."
+     },
+     "what": {
+      "en": "The proposal calls for establishing a standing European military corps with dedicated command infrastructure, high-readiness brigades, and direct integration of Ukrainian veteran units. While formal adoption of the draft document was temporarily postponed due to internal parliamentary disagreements on command sovereignty and financing, debates over structural European defense autonomy are accelerating.",
+      "he": "ההצעה קוראת להקמת קורפוס צבאי אירופי קבוע בעל תשתיות פיקוד ייעודיות, חטיבות בכשירות מבצעית גבוהה ושילוב ישיר של יחידות אוקראיניות מנוסות. בעוד שאימוץ המסמך הרשמי נדחה זמנית עקב חילוקי דעות בפרלמנט בנושאי ריבונות פיקודית ותקצוב, הדיונים על עצמאות ביטחונית אירופית תופסים תאוצה."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": null,
+      "item": "Proposed 100,000-troop EU-Ukraine Rapid Reaction Corps",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-11",
+      "en": "item: Proposed 100,000-troop EU-Ukraine Rapid Reaction Corps · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: הצעה להקמת כוח תגובה מהירה אירופי-אוקראיני בהיקף של 100,000 חיילים · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Reflects growing European anxiety regarding trans-Atlantic security guarantees and highlights Ukraine's operational combat expertise as an indispensable pillar for future continental defense posture.",
+      "he": "המהלך משקף את החשש האירופי הגובר בנוגע לערבויות הביטחון הטראנס-אטלנטיות, ומדגיש את הניסיון המבצעי של אוקראינה כנדבך מרכזי בתפיסת ההגנה היבשתית העתידית."
+     },
+     "israel": {
+      "en": "Increased European defense regionalization and military integration opens new export pathways for Israeli defense vendors offering C4I systems, air defense batteries, and electronic warfare suites tailored for interoperable multinational corps.",
+      "he": "ההתלכדות האזורית בהגנה האירופית פותחת מסלולי ייצוא חדשים עבור חברות ביטחוניות מישראל, המציעות מערכות תקשוב (C4I), הגנה אווירית ולוחמה אלקטרונית המותאמות לקורפוסים רב-לאומיים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4193681-european-parliament-discusses-joint-rapid-reaction-force-with-ukraine-as-plan-b-for-europes-defense.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.84,
+      "lng": 4.37,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0300__c2",
+       "name_en": "Proposed 100,000-troop EU-Ukraine Rapid Reaction Corps",
+       "name_he": "Proposed 100,000-troop EU-Ukraine Rapid Reaction Corps (מדיניות ביטחון ופעילות קואליציונית)",
+       "manufacturer": "EU",
+       "country": "EU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Proposed 100,000-troop EU-Ukraine Rapid Reaction Corps · rep_date: 2026-12-11",
+       "specs_he": "מערכת/פרויקט: הצעה להקמת כוח תגובה מהירה אירופי-אוקראיני בהיקף של 100,000 חיילים · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2024_05/thumb_files/630_360_1716980883-596.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: European Parliament via Ukrinform",
+     "photo_credit_he": "תמונה: הפרלמנט האירופי דרך אוקראינפורם",
+     "photo_caption_en": "European Parliament chamber during plenary debates on defense coordination.",
+     "photo_caption_he": "מליאת הפרלמנט האירופי במהלך דיונים על תיאום הגנה.",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Unmanned Ground Systems",
+     "typeHe": "מערכות יבשתיות בלתי מאוישות",
+     "h": {
+      "en": "Country Focus (Germany): Bundeswehr Evaluates Tactical Integration of Unmanned Ground Vehicles Across Land Forces",
+      "he": "מיקוד מדינה (גרמניה): הבונדסוור בוחן שילוב טקטי של כלי רכב יבשתיים בלתי מאוישים (UGV) בכוחות היבשה."
+     },
+     "s": {
+      "en": "A new German military technology evaluation highlights the Bundeswehr's strategic push to define future operational concepts for Unmanned Ground Vehicles (UGVs). Defense analysts emphasize transitioning from isolated tactical testing to integrated 'robotics ecosystems' for logistics, reconnaissance, and ground combat support.",
+      "he": "ניתוח טכנולוגי צבאי בגרמניה מדגיש את המאמץ האסטרטגי של הבונדסוור להגדיר תפיסות מבצעיות עתידיות עבור כלי רכב יבשתיים בלתי מאוישים (UGV). אנליסטים ביטחוניים מדגישים את המעבר מניסויים טקטיים בודדים ל'אקו-סיסטם רובוטי' משולב ללוגיסטיקה, סיור וסיוע בלחימה יבשתית."
+     },
+     "what": {
+      "en": "German military planners are assessing whether to deploy multi-role standard UGV platforms or specialized fleets tailored for specific tasks such as explosive ordnance disposal (EOD), casualty evacuation (CASEVAC), and armed reconnaissance. Lessons from high-intensity ground combat emphasize the requirement for robust autonomous mobility, anti-jamming mesh communications, and modular weapon stations.",
+      "he": "מתכננים צבאיים בגרמניה בוחנים האם לפרוס פלטפורמות UGV רב-משימתיות אחידות או ציים ייעודיים למשימות ספציפיות, כגון ניטרול מטענים (EOD), פינוי נפגעים (CASEVAC) וסיור חמוש. לקחים מלחימה יבשתית בעצימות גבוהה מדגישים את הצורך בניידות אוטונומית עמידה, תקשורת רשת חסינה משיבושים ועמדות נשק מודולריות."
+     },
+     "figs": {
+      "seller": "German Defense Industry / Bundeswehr",
+      "buyer": "German Armed Forces (Bundeswehr)",
+      "item": "Unmanned Ground Vehicle (UGV) Force Structure Concept",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-10",
+      "en": "seller: German Defense Industry / Bundeswehr · buyer: German Armed Forces (Bundeswehr) · item: Unmanned Ground Vehicle (UGV) Force Structure Concept · rep_date: 2026-12-10",
+      "he": "יצרן/ספק: התעשייה הביטחונית הגרמנית / הבונדסוור · רוכש/מפעיל: הכוחות המזוינים של גרמניה (בונדסוור) · מערכת/פרויקט: תפיסת מבנה כוח של כלי רכב קרקעיים בלתי מאוישים (UGV) · דיווח: 2026-12-10"
+     },
+     "why": {
+      "en": "As land warfare increasingly incorporates uncrewed hardware, establishing clear UGV integration doctrines is essential for maintaining ground capability and mitigating soldier casualty risk in frontline contested corridors.",
+      "he": "ככל שהלחימה היבשתית משלבת יותר אמצעים בלתי מאוישים, גיבוש תורת לחימה ברורה לשילוב UGV הופך לחיוני לשמירה על כושר מבצעי יבשתי וצמצום הסיכון לחיילים בקו העימות."
+     },
+     "israel": {
+      "en": "Israeli defense companies (Elbit Systems, IAI/ELTA) are global leaders in UGV platforms and autonomous ground mobility systems (such as the Rex MK II and Robopearo); German UGV requirements present direct export opportunities for Israeli land defense technologies.",
+      "he": "חברות הביטחון הישראליות (אלביט מערכות, תעשייה אווירית/אלתא) הן מובילות עולמיות בפלטפורמות UGV ובמערכות ניידות יבשתית אוטונומית (כדוגמת Rex MK II ורובופירו); דרישות ה-UGV הגרמניות מציגות הזדמנויות ייצוא ישירות לטכנולוגיות יבשתיות מישראל."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/eierlegende-wollmilchsau-oder-robotikzoo-zukunft-von-ugv-in-den-streitkraeften/"
+      }
+     ],
+     "geo": {
+      "lat": 50.73,
+      "lng": 7.09,
+      "label_en": "Bonn, Germany",
+      "label_he": "בון, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Tactical UGV Systems",
+       "name_he": "מערכות UGV טקטיות",
+       "manufacturer": "Rheinmetall / Diehl / Patria",
+       "country": "Germany",
+       "category_en": "Unmanned Ground Vehicle Framework",
+       "category_he": "תשתית כלי רכב יבשתיים בלתי מאוישים",
+       "specs_en": "Autonomous navigation; anti-jamming C2 link; modular payload bay (EOD, CASEVAC, RCWS); hybrid-electric propulsion.",
+       "specs_he": "ניווט אוטונומי; קישור פיקוד ושליטה חסין שיבוש; תא מטענים מודולרי (ניטרול מטענים, פינוי, עמדת נשק); הנעה היברידית-חשמלית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/UGV-Gereon-und-Waffentraeger-Wiesel_Symbolbild_Bundeswehr_Marco-Dorow.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Bundeswehr via Hartpunkt",
+     "photo_credit_he": "תמונה: הבונדסוור דרך Hartpunkt",
+     "photo_caption_en": "Unmanned ground vehicle prototype undergoing tactical mobility trials.",
+     "photo_caption_he": "אב-טיפוס של כלי רכב יבשתי בלתי מאויש במהלך ניסויי ניידות טקטיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Drone Strikes",
+     "typeHe": "תקיפות כטב״מים",
+     "h": {
+      "en": "Briefly noted: Russian Drone Attacks Civilian Vehicle in Ukraine's Sumy Region Causing Casualties",
+      "he": "בקצרה: כטב״ם רוסי תקף רכב אזרחי במחוז סומי באוקראינה וגרם לנפגעים."
+     },
+     "s": {
+      "en": "A Russian strike drone targeted a civilian vehicle carrying a family in the Krasnopillia community of Sumy region, resulting in civilian fatalities and injuries, local Ukrainian authorities confirmed.",
+      "he": "כטב״ם תקיפה רוסי פגע ברכב אזרחי שבו נסעה משפחה בקהילת קרסנופילייה שבמחוז סומי, וגרם להרוגים ופצועים אזרחיים, כך אישרו הרשויות המקומיות באוקראינה."
+     },
+     "what": {
+      "en": "Russian tactical loitering munitions continue to target civilian transit routes near the border in Sumy region, underscoring ongoing risks to non-combatant logistics in frontline communities.",
+      "he": "חימוש משוטט רוסי טקטי ממשיך לתקוף צירי תנועה אזרחיים סמוך לגבול במחוז סומי, מציאות המדגישה את הסיכונים המתמשכים לאזרחים בקהילות קו העימות."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "why": {
+      "en": "Highlights the persistent threat posed by tactical FPV and loitering munitions to civilian infrastructure and logistics in border zones.",
+      "he": "האירוע מדגיש את האיום המתמשך של כטב״מי FPV וחימוש משוטט טקטי על תשתיות אזרחיות ולוגיסטיקה באזורי ספר."
+     },
+     "israel": {
+      "en": "Underlines the tactical rationale behind IDF Home Front Command vehicle security advisories and multi-layered localized C-UAS warning systems.",
+      "he": "האירוע מדגיש את הרציונל הטקטי שבהנחיות אבטחת הרכבים של פיקוד העורף ובמערכות הגנה נגד כטב״מים (C-UAS) מקומיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193915-russian-drone-strikes-civilian-car-in-sumy-region-casualties-reported.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.77,
+      "lng": 35.26,
+      "label_en": "Krasnopillia, Sumy Region, Ukraine",
+      "label_he": "קרסנופילייה, מחוז סומי, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0300__c4",
+       "name_en": "Drone Strikes",
+       "name_he": "תקיפות כטב״מים",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_04/thumb_files/630_360_1745327016-911.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Emergency Services via Ukrinform",
+     "photo_credit_he": "תמונה: שירותי חירום דרך אוקראינפורם",
+     "photo_caption_en": "Damage following Russian drone strike in Sumy region.",
+     "photo_caption_he": "נזק שנגרם עקב תקיפת כטב״ם רוסי במחוז סומי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-11-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/F-15-rocket-pods-missile-rail-adapter.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "F-15 carrying multi-shot laser-guided rocket pods on standard air-to-air missile rails.",
+     "caption_he": "מטוס F-15 נושא מארזי רקטות מונחות לייזר על מסילות טילי אוויר-אוויר תקניות.",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-15 fighter aircraft equipped with LAU-131/A rocket pods",
+     "context_reason": "The image directly depicts the F-15 aircraft and the specific rocket pod hardware discussed in the article.",
+     "dimensions": "1543x868",
+     "local_src": "img/2026-12-11-0300/A1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796899637-870.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense unit engaging incoming aerial targets.",
+     "caption_he": "יחידת הגנה אווירית אוקראינית מיירטת מטרות אוויריות.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian military officer in uniform",
+     "context_reason": "The image shows a Ukrainian military officer, which aligns with the story summary stating that a Ukrainian military officer reported on the drone interceptions.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-0300/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/German-Air-Force-completes-its-first-F-35A-Lightning-II-flights-at-U.S.-training-base-in-Arkansas-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "German Air Force F-35A Lightning II executing flight operations over Arkansas.",
+     "caption_he": "מטוס F-35A של חיל האוויר הגרמני במהלך טיסה מבצעית בארקנסו.",
+     "credit_en": "Photo: USAF via Defence Industry Europe",
+     "credit_he": "תמונה: חיל האוויר האמריקאי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35A Lightning II fighter jet on the tarmac",
+     "context_reason": "The image depicts an F-35A Lightning II, which is the exact military system discussed in the article regarding the German Air Force's training operations.",
+     "dimensions": "1200x798",
+     "local_src": "img/2026-12-11-0300/B1.jpg"
+    },
+    "B2": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131185245311373312/img/NaCjkcNN9Wxy8KMS.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "Rendering of Lockheed Martin Skunk Works Vectis autonomous Collaborative Combat Aircraft.",
+     "caption_he": "הדמיה של כטב״ם הליווי הקרבי Vectis מבית Skunk Works של לוקהיד מרטין.",
+     "credit_en": "Photo: Lockheed Martin via NatSecLedger",
+     "credit_he": "תמונה: לוקהיד מרטין דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Lockheed Martin promotional rendering of a fleet of autonomous CCA aircraft",
+     "context_reason": "The image is an official Lockheed Martin rendering depicting a fleet of autonomous aircraft, which directly aligns with the story about the 'Vectis' CCA program.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-11-0300/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/BAE-Systems-to-upgrade-U.S.-Armys-M88A2-Hercules-recovery-vehicles-under-136.8-million-contract.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "U.S. Army M88A2 Hercules heavy armored recovery vehicle.",
+     "caption_he": "רכב חילוץ משוריין כבד מסוג M88A2 Hercules של צבא ארה״ב.",
+     "credit_en": "Photo: BAE Systems via Defence Industry Europe",
+     "credit_he": "תמונה: BAE Systems דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "M88A2 Hercules armored recovery vehicle",
+     "context_reason": "The image clearly depicts an M88A2 Hercules recovery vehicle, which is the exact subject of the news article.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-11-0300/C1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2024_05/thumb_files/630_360_1716980883-596.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "European Parliament chamber during plenary debates on defense coordination.",
+     "caption_he": "מליאת הפרלמנט האירופי במהלך דיונים על תיאום הגנה.",
+     "credit_en": "Photo: European Parliament via Ukrinform",
+     "credit_he": "תמונה: הפרלמנט האירופי דרך אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "European Parliament building exterior",
+     "context_reason": "The image shows the European Parliament building, which is the primary institution proposing the policy discussed in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-0300/C2.jpg"
+    },
+    "C3": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/UGV-Gereon-und-Waffentraeger-Wiesel_Symbolbild_Bundeswehr_Marco-Dorow.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Unmanned ground vehicle prototype undergoing tactical mobility trials.",
+     "caption_he": "אב-טיפוס של כלי רכב יבשתי בלתי מאויש במהלך ניסויי ניידות טקטיים.",
+     "credit_en": "Photo: Bundeswehr via Hartpunkt",
+     "credit_he": "תמונה: הבונדסוור דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "German Bundeswehr soldiers operating a Wiesel armored vehicle alongside a Gereon UGV",
+     "context_reason": "The image directly depicts the specific UGV and military vehicle mentioned in the article's caption, illustrating the tactical integration of unmanned systems with manned platforms.",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-11-0300/C3.jpg"
+    },
+    "C4": {
+     "url": "https://static.ukrinform.com/photos/2025_04/thumb_files/630_360_1745327016-911.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damage following Russian drone strike in Sumy region.",
+     "caption_he": "נזק שנגרם עקב תקיפת כטב״ם רוסי במחוז סומי.",
+     "credit_en": "Photo: Emergency Services via Ukrinform",
+     "credit_he": "תמונה: שירותי חירום דרך אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Shattered glass with a bullet or projectile impact hole",
+     "context_reason": "The image depicts the aftermath of a projectile strike on a vehicle window, which directly illustrates the consequences of the drone attack described in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-0300/C4.jpg"
+    }
+   }
+  },
   "2026-12-11-0200": {
    "date": "2026-12-11",
    "slot": "0200",
@@ -36499,6 +37293,193 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
+  "2026-12-08-evening": {
+   "date": "2026-12-08_evening",
+   "doc_id": "2026-12-08-evening",
+   "title_suffix": "evening",
+   "wstart": "2026-12-08T15:17:00Z",
+   "wend": "2026-12-08T18:51:00Z",
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "China / United States",
+     "countryHe": "סין / ארה״ב",
+     "type": "Military Spaceplane / Non-Earth Orbital Intelligence",
+     "typeHe": "מטוס חלל צבאי / מודיעין לווייני מסלולי",
+     "date": "2026-12-08",
+     "h": {
+      "en": "Vantor Launches 'Space Sentry' AI Orbital Monitor and Releases First Imagery Inside Open Payload Bay of China's Reusable Spaceplane",
+      "he": "חברת Vantor משיקה את תוכנת Space Sentry וחושפת לראשונה תיעוד מתוך תא המטען הפתוח של מטוס החלל הסיני הרב-פעמי"
+     },
+     "what": {
+      "en": "On December 8 (15:21Z–17:56Z across Vantor's official release and The Aviationist), spatial-intelligence firm Vantor (formerly Maxar Intelligence) launched Space Sentry, an AI-powered software platform combining non-Earth imagery (NEI), sensor telemetry, and tracking data to monitor orbital spacecraft behavior. Alongside the launch, Vantor released previously unpublished WorldView-2 (Nov 23, 2026 from 196 km) and WorldView-3 (Nov 30, 2026 from 121 km, 6.1 cm sample distance) images showing China's experimental reusable spaceplane during its fourth mission (launched Feb 7, 2026) with payload-bay doors open, an internal component visible, and a ~2.8 m × 2.8 m solar array extended. Combining orthogonal and oblique angles yielded the first public dimensions of the cargo bay (~1 m wide, 2.5 m long, and ~1 m deep), contrasting with the rear-mounted >10 m docked satellite observed on its 2024 third mission; Vantor also published an August 23, 2026 motion sequence of China's Shiyan-33 satellite.",
+      "he": "ב-8 בדצמבר (‪15:21Z–17:56Z‬ בהודעת Vantor וב-The Aviationist) השיקה חברת המודיעין המרחבי Vantor (לשעבר Maxar Intelligence) את מערכת Space Sentry המבוססת בינה מלאכותית לניטור רציף של עצמים בחלל באמצעות צילומי חלל-לחלל (NEI), טלמטריה וחיישנים. במקביל פרסמה החברה תצלומים שטרם נראו מלווייני WorldView-2 (מ-23 בנובמבר ממרחק 196 ק״מ) ו-WorldView-3 (מ-30 בנובמבר ממרחק 121 ק״מ וברזולוציית 6.1 ס״מ) של מטוס החלל הניסיוני הסיני במשימתו הרביעית (ששוגרה ב-7 בפברואר 2026), כשדלתות תא המטען פתוחות, רכיב פנימי נראה בתוכו ומערך סולארי של כ-‪2.8×2.8‬ מ׳ פרוש ממנו. שילוב הזוויות סיפק הערכת מידות ציבורית ראשונה של תא המטען (כ-1 מ׳ רוחב, 2.5 מ׳ אורך ועומק של כ-1 מ׳), לעומת לוויין עגון מאחור עם פאנלים מעל 10 מ׳ שנצפה במשימה השלישית ב-2024; כמו כן פורסם רצף תנועה של הלוויין הסיני Shiyan-33."
+     },
+     "figs": {
+      "en": "Platform: Space Sentry (built on Tensorglobe) • Imagery Satellites: WorldView-2 (196 km range, Nov 23) & WorldView-3 (121 km range, 6.1 cm SSD, Nov 30) • Target: Chinese reusable experimental spaceplane (Mission 4, launched Feb 7, 2026) • Bay Dimensions: ~1 m × 2.5 m × ~1 m deep • Solar Array: ~2.8 m × 2.8 m (appears stowed inside bay) • Report Date: 2026-12-08.",
+      "he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬.",
+      "item": "Space Surveillance Data"
+     },
+     "why": {
+      "en": "Demonstrates high-resolution commercial space-domain awareness (SDA) capable of resolving internal payload-bay geometry and mission-architecture shifts on secretive adversarial orbital vehicles.",
+      "he": "מדגים יכולת מודיעין מסלולי מסחרי (SDA) ברזולוציה המאפשרת מדידת פנים תא המטען וזיהוי שינויי תצורה בין משימות של רכבי חלל צבאיים מסווגים."
+     },
+     "israel": {
+      "en": "Highlights growing operational utility of commercial non-Earth orbital inspection for tracking adversarial dual-use spacecraft, relevant to Israeli space situational awareness and missile-warning resilience.",
+      "he": "מדגיש את החשיבות הגוברת של צילומי לוויין חלל-לחלל במעקב אחר איומי מסלול, רלוונטי למוכנות מערכי החלל וההתרעה של ישראל."
+     },
+     "src": [
+      {
+       "t": "Vantor",
+       "u": "https://vantor.com/blog/vantor-space-sentry-space-domain-awareness/"
+      },
+      {
+       "t": "The Aviationist",
+       "u": "https://theaviationist.com/2026/12/08/heres-our-first-look-inside-the-open-payload-bay-of-chinas-reusable-spaceplane/"
+      },
+      {
+       "t": "JosephHDempsey",
+       "u": "https://x.com/JosephHDempsey/status/2130324660596117655"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED across Vantor's official Space Sentry launch post (updated 15:21Z Dec 8) and The Aviationist (17:56Z Dec 8).",
+      "he": "מאומת מול הודעת השקת Space Sentry הרשמית של Vantor (‪15:21Z‬) ודיווח The Aviationist (‪17:56Z‬)."
+     },
+     "s": {
+      "en": "Vantor launched Space Sentry Dec 8 (15:21Z–17:56Z) and released WorldView-2/3 non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay and ~2.8 m × 2.8 m solar array inside China's reusable orbital spaceplane.",
+      "he": "חברת Vantor השיקה ב-8 בדצמבר (‪15:21Z–17:56Z‬) את Space Sentry וחשפה בצילומי WorldView-2/3 תא מטען פתוח (‪1×2.5×1‬ מ׳) ומערך סולארי של ‪2.8×2.8‬ מ׳ במטוס החלל הסיני הרב-פעמי."
+     },
+     "photo": "img/j/B1.jpg",
+     "geo": {
+      "lat": 39.8352,
+      "lng": 116.2579,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-08-evening__b1",
+       "name_en": "Military Spaceplane / Non-Earth Orbital Intelligence",
+       "name_he": "מטוס חלל צבאי / מודיעין לווייני מסלולי",
+       "manufacturer": "China / United States",
+       "country": "China / United States",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Platform: Space Sentry (built on Tensorglobe) • Imagery Satellites: WorldView-2 (196 km range, Nov 23) & WorldView-3 (121 km range, 6.1 cm SSD, Nov 30) • Target: Chinese reusable experimental spaceplane (Mission 4, launched Feb 7, 2026) • Bay Dimensions: ~1 m × 2.5 m × ~1 m deep • Solar Array: ~2.8 m × 2.8 m (appears stowed inside bay) • Report Date: 2026-12-08.",
+       "specs_he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-09-0000"
+     ],
+     "_all_countries": [
+      "cn",
+      "us"
+     ],
+     "_merged_facts": [
+      "Vantor launched Space Sentry Dec 8 (15:21Z–17:56Z) and released WorldView-2/3 non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay and ~2.8 m × 2.8 m solar array inside China's reusable orbital spaceplane.",
+      "New imagery from the Space Sentry satellite confirms the dimensions of the payload bay on China's reusable spaceplane. The bay measures approximately 1m x 2.5m x 1m.",
+      "Vantor released high-resolution imagery showing the open payload bay and a 2.8m solar array, providing unprecedented technical insight into the spaceplane's configuration."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "UPDATE: Vantor 'Space Sentry' Imagery Reveals China's Spaceplane Payload Bay",
+        "he": "עדכון: תמונות 'Space Sentry' של Vantor חושפות את תא המטען של מטוס החלל הסיני."
+       },
+       "t": "JosephHDempsey",
+       "edition": "2026-12-09-0000"
+      }
+     ]
+    }
+   ],
+   "digest": {
+    "bluf": {
+     "en": [
+      "Vantor Launches 'Space Sentry' & Releases First Imagery Inside Open Payload Bay of China's Reusable Spaceplane (CONFIRMED): On Dec 8 (15:21Z–17:56Z across Vantor and The Aviationist), Vantor unveiled its AI-powered Space Sentry orbital-monitoring software alongside WorldView-2 (Nov 23, 196 km range) and WorldView-3 (Nov 30, 121 km range, 6.1 cm SSD) non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay, an internal component, and a ~2.8 m × 2.8 m deployable solar array on China's experimental spaceplane during its fourth mission (B1).",
+      "U.S. Navy Accelerates SSN(X) Next-Generation Attack Submarine Program ~1 Year Ahead of Schedule (UNCONFIRMED, UPDATE): Updating 2026-11-13-evening D1, Naval News reported Dec 8 (16:44Z) from the Naval Submarine League's 2026 Annual Symposium that SSN(X) is tracking roughly one year ahead of schedule toward Milestone A approval, transitioning into Technology Maturation and Risk Reduction (TMRR) ahead of mid-2040s service entry while 19 Virginia-class Block V/VI hulls adopt the SSGN designation (D1)."
+     ],
+     "he": [
+      "חברת Vantor משיקה את תוכנת Space Sentry וחושפת תיעוד ראשון מתוך תא המטען הפתוח של מטוס החלל הסיני הרב-פעמי (מאומת): ב-8 בדצמבר (‪15:21Z–17:56Z‬ דרך Vantor ו-The Aviationist) השיקה החברה את כלי הבינה המלאכותית Space Sentry ופרסמה תצלומי לוויין לא-ארציים של WorldView-2 ו-WorldView-3 המציגים לראשונה מידות תא מטען של כ-‪1×2.5×1‬ מ׳, רכיב פנימי ומערך סולארי מתקפל של ‪2.8×2.8‬ מ׳ במטוס החלל הניסיוני של סין במשימתו הרביעית (ב1).",
+      "הצי האמריקאי מאיץ את תוכנית צוללת התקיפה הגרעינית מהדור הבא SSN(X) בכשנה לפני לוח הזמנים (לא מאומת, עדכון): בעדכון ל-‪2026-11-13-evening D1‬ דיווח Naval News ב-8 בדצמבר (‪16:44Z‬) מסימפוזיון ליגת הצוללות 2026 כי תוכנית SSN(X) מתקדמת כשנה לפני היעד לקראת אישור Milestone A ומעבר לשלב הבשלת טכנולוגיה והפחתת סיכונים (TMRR), בעוד 19 צוללות Virginia מבלוקים V ו-VI מקבלות סיווג SSGN (ד1)."
+     ]
+    }
+   },
+   "notes": {
+    "en": [
+     "This evening digest covers open-source defense disclosures between 2026-12-08T15:17:00Z and 2026-12-08T18:51:00Z on 8 December 2026. All cited URLs passed live HTTP 200 GET verification via verify_digest_integrity.py --strict --min-items 2. Gmail MCP lacked an OAuth token in this session (matching today's main run). Item B1 (Vantor Space Sentry launch and WorldView-2/3 non-Earth imagery inside China's reusable spaceplane payload bay) is CONFIRMED across Vantor's official release (vantor.com, updated 15:21Z Dec 8) and The Aviationist (17:56Z Dec 8). Item D1 (U.S. Navy SSN(X) tracking ~1 year ahead of schedule toward Milestone A) is tagged UNCONFIRMED, UPDATE (single trade report by Naval News at 16:44Z Dec 8 updating 2026-11-13-evening D1). Two authentic source images are embedded (B1, D1). All figures and timestamps were directly verified."
+    ],
+    "he": [
+     "מהדורת ערב זו מכסה פרסומי ביטחון וטכנולוגיה ממקורות גלויים בין השעות ‪2026-12-08T15:17:00Z‬ ל-‪2026-12-08T18:51:00Z‬ ב-8 בדצמבר 2026. כל הקישורים המצוטטים עברו אימות HTTP 200 חי באמצעות verify_digest_integrity.py --strict --min-items 2. חיבור Gmail MCP לא היה מאומת בסשן זה (בדומה למהדורה הראשית היום). פריט ב1 (השקת Space Sentry וחשיפת תיעוד תא המטען הפתוח של מטוס החלל הסיני) מאומת מול הודעת Vantor הרשמית (‪15:21Z‬) ודיווח The Aviationist (‪17:56Z‬). פריט ד1 (האצת תוכנית הצוללות הגרעיניות SSN(X) של הצי האמריקאי בכשנה לקראת Milestone A) מסומן כלא מאומת, עדכון (דיווח יחיד ב-Naval News מ-‪16:44Z‬ המעדכן את ‪2026-11-13-evening D1‬). שתי תמונות מקור אותנטיות הוטמעו (ב1, ד1)."
+    ]
+   },
+   "runnotes": {
+    "en": [
+     "Defense Digest [AGY] Evening Run. Window covered: 2026-12-08T15:17:00Z – 2026-12-08T18:51:00Z. Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0.",
+     "Watchdog check: Today's main [AGY] log verified in Drive (1QGAha7gxknXdlFfp_Jjq7RdBCwAsdMn7 — Defense Digest Log [AGY] run 2026-12-08T15:17Z) and main Telegram delivery confirmed complete in scripts/out/telegram_sent_2026-12-08.json & digest/2026-12-08/run.json (2026-12-08T15:27Z via send_telegram.py). Backup Mode not required; Evening Mode executed. Minimum search gate satisfied: 31 targeted web queries, 29 RSS feeds + 12 HTML listing/prime-newsroom checks (Militarnyi, The Defense Post, TurDef, TWZ, mod.gov.az, mindef.gov.sg, edgegroup.ae, pib.gov.in, BAE Systems, Saab, L3Harris, Lockheed Martin), 46-account X harvest (41 tweets in window; @wwwmodgovaz failed ID resolution and mod.gov.az checked via direct/search), and Gmail lead check attempted (unauthenticated OAuth). Pre-15:17Z / already-covered items excluded (BAE Systems USD 145M Dual-Mode APKWS 15:00Z PRNewswire; Lockheed Martin Peru 24 F-16 Block 70 15:10Z Aviacionline; L3Harris USD 544M Viper Shield 13:00Z BusinessWire; Sweden Patriot Rzeszow handover 11:50Z Forsvarsmakten; USAF Edwards F-35 supersonic 6-weapon clearance Dec 7 15:18Z DVIDS; Saudi 5th THAAD company graduation 10:57Z Ajel; Saab USD 291.65M USMC FoFTS-Next Dec 7 sustainment; UK Parliament Dec 7 F-35 TR-3 Block 4 & Protector 2027 rebaselining answers; plus Dec 8 afternoon pickups of Hanwha-Safran-MBDA, AV LOCUST X3, Centum-Rafael, Netherlands PURL, RN Talon, China Z-20F/UX2-001, SIPRI Top 100, and Sverdlov Dec 4 strike) and logged in state/carry_over.json. All URLs verified HTTP 200; 2 authentic source photos embedded (B1, D1)."
+    ],
+    "he": [
+     "מהדורת ערב [AGY]. חלון זמן מכוסה: ‪2026-12-08T15:17:00Z – 2026-12-08T18:51:00Z‬. פרופיל קורא יושם: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג׳ן 0, סינגפור 0, הודו 0, מרוקו 0.",
+     "בדיקת Watchdog: יומן [AGY] הראשי להיום אומת בדרייב (1QGAha7gxknXdlFfp_Jjq7RdBCwAsdMn7) ומסירת הטלגרם הראשית אומתה כהושלמה (‪15:27Z‬). שער החיפוש המינימלי הושלם: 31 שאילתות חיפוש ממוקדות, סריקת 29 הזנות RSS ו-12 דפי שער וחדרי עיתונות, סריקת 46 חשבונות X (41 ציוצים בחלון) וניסיון בדיקת Gmail. פריטים שקדמו לחלון (‪15:17Z‬) או שכבר סוקרו סוננו ותועדו ב-state/carry_over.json. כל הקישורים אומתו HTTP 200; שתי תמונות מקור אותנטיות הוטמעו (ב1, ד1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "BAE Systems Dual-Mode APKWS C-UAS Order (USD 145M IDIQ, 200 prototypes): Published Dec 8 at 15:00Z (10:00 ET) prior to 15:17Z cutoff; carry forward to Dec 9 main run.",
+     "Lockheed Martin Peru 24 F-16 Block 70 Contract & L3Harris USD 544M Viper Shield EW Contract: Published Dec 8 pre-15:17Z (13:00Z–15:10Z) with afternoon trade pickups; carry forward to Dec 9 main run.",
+     "USAF Edwards F-35 Supersonic Internal Weapons Release (6 munition types in <6 weeks) & Sweden Patriot Deployment to Rzeszow, Poland: Published Dec 7 15:18Z / Dec 8 11:50Z pre-window; verify/track for Dec 9 main run.",
+     "Russian RS-28 Sarmat NOTAM Window Dec 8–10, K-DEX 2026 (Dec 8–11) & VIDEX 2026 (Dec 10–13): Continue monitoring Yasny–Kura telemetry and regional expo contract announcements."
+    ],
+    "he": [
+     "הזמנת המשך של BAE Systems לגרסת APKWS דו-מצבית (לייזר + LWIR, 200 אבות-טיפוס תחת חוזה מסגרת עד ‏USD 145M): פורסם ב-8.12 בשעה ‪15:00Z‬; להעברה למהדורת 9 בדצמבר.",
+     "חתימת פרו על 24 מטוסי F-16 Block 70 מלוקהיד מרטין וחוזה Viper Shield של L3Harris בסך ‏USD 544M: פורסמו לפני ‪15:17Z‬; למעקב ואימות במהדורת 9 בדצמבר.",
+     "הסמכת F-35 של חיל האוויר האמריקאי לשחרור על-קולי של 6 חימושים פנימיים בפחות משישה שבועות ופריסת סוללת Patriot שוודית לז׳שוב בפולין: פורסמו לפני חלון הערב; לבדיקה במהדורת 9 בדצמבר.",
+     "חלון ה-NOTAM של RS-28 Sarmat (‪8–10.12‬) ותערוכות K-DEX 2026 ו-VIDEX 2026: המשך מעקב אחר שיגורים ועסקאות חדשות."
+    ]
+   },
+   "docs": {
+    "en": "https://docs.google.com/document/d/1ZwPoWyllmmxa9iL7vjzVnmP2oqDNl9JZd_9aZOCQX6s/edit",
+    "he": "https://docs.google.com/document/d/1VWcEQS-g3AvRhZtv8Srq8cuoQqIJIrvn81gtMvDA-ws/edit"
+   },
+   "pdf_ids": {
+    "Defense_Tech_Digest_2026-12-08_evening_AGY_EN.pdf": "1JMMagxXaDmsEQw1imrfQJNCdMpaiu2Yv",
+    "Defense_Tech_Digest_2026-12-08_evening_AGY_HE.pdf": "1k2Jd5RgnynKwPjl0o6rwfOOUNhoMcZGE",
+    "Defense_Team_Brief_2026-12-08_evening_AGY_EN.pdf": "10pvsOhXfdLaeu-1B5bWy52_fjDLrkIg6",
+    "Defense_Team_Brief_2026-12-08_evening_AGY_HE.pdf": "17gLDI8VN9vV0EduKtTKhRVH7HCOh5ZJY"
+   },
+   "photos": {
+    "B1": {
+     "file": "B1.jpg",
+     "url": "https://theaviationist.com/2026/12/08/heres-our-first-look-inside-the-open-payload-bay-of-chinas-reusable-spaceplane/",
+     "outlet": "Vantor / The Aviationist",
+     "caption_en": "WorldView-2 non-Earth imagery captured Nov 23, 2026 showing China's experimental reusable spaceplane in orbit with open payload-bay doors, internal component, and extended ~2.8 m × 2.8 m solar array.",
+     "caption_he": "צילום לוויין לא-ארצי של WorldView-2 מ-23 בנובמבר 2026 המציג את מטוס החלל הניסיוני של סין במסלול עם דלתות תא מטען פתוחות, רכיב פנימי ומערך סולארי פרוש של כ-‪2.8×2.8‬ מ׳.",
+     "credit_en": "Satellite Image: Vantor, via The Aviationist",
+     "credit_he": "צילום לוויין: Vantor, דרך The Aviationist",
+     "local_src": "img/2026-12-08-evening/B1.jpg"
+    },
+    "D1": {
+     "file": "D1.jpg",
+     "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+     "outlet": "U.S. Navy / Naval News",
+     "caption_en": "U.S. Navy conceptual rendering of the clean-sheet SSN(X) next-generation nuclear-powered attack submarine.",
+     "caption_he": "הדמיית קונספט של הצי האמריקאי לצוללת התקיפה הגרעינית מהדור הבא SSN(X).",
+     "credit_en": "Rendering: U.S. Navy / Director Submarine Programs, via Naval News",
+     "credit_he": "הדמיה: הצי האמריקאי, דרך Naval News",
+     "local_src": "img/2026-12-08-evening/D1.jpg"
+    }
+   }
+  },
   "2026-12-08-2000": {
    "date": "2026-12-08",
    "slot": "2000",
@@ -37087,193 +38068,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image directly depicts the UMS45 catamaran mentioned in the article, illustrating the modular platform concept.",
      "dimensions": "1600x412",
      "local_src": "img/2026-12-08-2000/D2.jpg"
-    }
-   }
-  },
-  "2026-12-08-evening": {
-   "date": "2026-12-08_evening",
-   "doc_id": "2026-12-08-evening",
-   "title_suffix": "evening",
-   "wstart": "2026-12-08T15:17:00Z",
-   "wend": "2026-12-08T18:51:00Z",
-   "items": [
-    {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "China / United States",
-     "countryHe": "סין / ארה״ב",
-     "type": "Military Spaceplane / Non-Earth Orbital Intelligence",
-     "typeHe": "מטוס חלל צבאי / מודיעין לווייני מסלולי",
-     "date": "2026-12-08",
-     "h": {
-      "en": "Vantor Launches 'Space Sentry' AI Orbital Monitor and Releases First Imagery Inside Open Payload Bay of China's Reusable Spaceplane",
-      "he": "חברת Vantor משיקה את תוכנת Space Sentry וחושפת לראשונה תיעוד מתוך תא המטען הפתוח של מטוס החלל הסיני הרב-פעמי"
-     },
-     "what": {
-      "en": "On December 8 (15:21Z–17:56Z across Vantor's official release and The Aviationist), spatial-intelligence firm Vantor (formerly Maxar Intelligence) launched Space Sentry, an AI-powered software platform combining non-Earth imagery (NEI), sensor telemetry, and tracking data to monitor orbital spacecraft behavior. Alongside the launch, Vantor released previously unpublished WorldView-2 (Nov 23, 2026 from 196 km) and WorldView-3 (Nov 30, 2026 from 121 km, 6.1 cm sample distance) images showing China's experimental reusable spaceplane during its fourth mission (launched Feb 7, 2026) with payload-bay doors open, an internal component visible, and a ~2.8 m × 2.8 m solar array extended. Combining orthogonal and oblique angles yielded the first public dimensions of the cargo bay (~1 m wide, 2.5 m long, and ~1 m deep), contrasting with the rear-mounted >10 m docked satellite observed on its 2024 third mission; Vantor also published an August 23, 2026 motion sequence of China's Shiyan-33 satellite.",
-      "he": "ב-8 בדצמבר (‪15:21Z–17:56Z‬ בהודעת Vantor וב-The Aviationist) השיקה חברת המודיעין המרחבי Vantor (לשעבר Maxar Intelligence) את מערכת Space Sentry המבוססת בינה מלאכותית לניטור רציף של עצמים בחלל באמצעות צילומי חלל-לחלל (NEI), טלמטריה וחיישנים. במקביל פרסמה החברה תצלומים שטרם נראו מלווייני WorldView-2 (מ-23 בנובמבר ממרחק 196 ק״מ) ו-WorldView-3 (מ-30 בנובמבר ממרחק 121 ק״מ וברזולוציית 6.1 ס״מ) של מטוס החלל הניסיוני הסיני במשימתו הרביעית (ששוגרה ב-7 בפברואר 2026), כשדלתות תא המטען פתוחות, רכיב פנימי נראה בתוכו ומערך סולארי של כ-‪2.8×2.8‬ מ׳ פרוש ממנו. שילוב הזוויות סיפק הערכת מידות ציבורית ראשונה של תא המטען (כ-1 מ׳ רוחב, 2.5 מ׳ אורך ועומק של כ-1 מ׳), לעומת לוויין עגון מאחור עם פאנלים מעל 10 מ׳ שנצפה במשימה השלישית ב-2024; כמו כן פורסם רצף תנועה של הלוויין הסיני Shiyan-33."
-     },
-     "figs": {
-      "en": "Platform: Space Sentry (built on Tensorglobe) • Imagery Satellites: WorldView-2 (196 km range, Nov 23) & WorldView-3 (121 km range, 6.1 cm SSD, Nov 30) • Target: Chinese reusable experimental spaceplane (Mission 4, launched Feb 7, 2026) • Bay Dimensions: ~1 m × 2.5 m × ~1 m deep • Solar Array: ~2.8 m × 2.8 m (appears stowed inside bay) • Report Date: 2026-12-08.",
-      "he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬.",
-      "item": "Space Surveillance Data"
-     },
-     "why": {
-      "en": "Demonstrates high-resolution commercial space-domain awareness (SDA) capable of resolving internal payload-bay geometry and mission-architecture shifts on secretive adversarial orbital vehicles.",
-      "he": "מדגים יכולת מודיעין מסלולי מסחרי (SDA) ברזולוציה המאפשרת מדידת פנים תא המטען וזיהוי שינויי תצורה בין משימות של רכבי חלל צבאיים מסווגים."
-     },
-     "israel": {
-      "en": "Highlights growing operational utility of commercial non-Earth orbital inspection for tracking adversarial dual-use spacecraft, relevant to Israeli space situational awareness and missile-warning resilience.",
-      "he": "מדגיש את החשיבות הגוברת של צילומי לוויין חלל-לחלל במעקב אחר איומי מסלול, רלוונטי למוכנות מערכי החלל וההתרעה של ישראל."
-     },
-     "src": [
-      {
-       "t": "Vantor",
-       "u": "https://vantor.com/blog/vantor-space-sentry-space-domain-awareness/"
-      },
-      {
-       "t": "The Aviationist",
-       "u": "https://theaviationist.com/2026/12/08/heres-our-first-look-inside-the-open-payload-bay-of-chinas-reusable-spaceplane/"
-      },
-      {
-       "t": "JosephHDempsey",
-       "u": "https://x.com/JosephHDempsey/status/2130324660596117655"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED across Vantor's official Space Sentry launch post (updated 15:21Z Dec 8) and The Aviationist (17:56Z Dec 8).",
-      "he": "מאומת מול הודעת השקת Space Sentry הרשמית של Vantor (‪15:21Z‬) ודיווח The Aviationist (‪17:56Z‬)."
-     },
-     "s": {
-      "en": "Vantor launched Space Sentry Dec 8 (15:21Z–17:56Z) and released WorldView-2/3 non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay and ~2.8 m × 2.8 m solar array inside China's reusable orbital spaceplane.",
-      "he": "חברת Vantor השיקה ב-8 בדצמבר (‪15:21Z–17:56Z‬) את Space Sentry וחשפה בצילומי WorldView-2/3 תא מטען פתוח (‪1×2.5×1‬ מ׳) ומערך סולארי של ‪2.8×2.8‬ מ׳ במטוס החלל הסיני הרב-פעמי."
-     },
-     "photo": "img/j/B1.jpg",
-     "geo": {
-      "lat": 39.8352,
-      "lng": 116.2579,
-      "label_en": "China (PLA / Beijing)",
-      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-08-evening__b1",
-       "name_en": "Military Spaceplane / Non-Earth Orbital Intelligence",
-       "name_he": "מטוס חלל צבאי / מודיעין לווייני מסלולי",
-       "manufacturer": "China / United States",
-       "country": "China / United States",
-       "category_en": "Aerial & Uncrewed Platform",
-       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
-       "specs_en": "Platform: Space Sentry (built on Tensorglobe) • Imagery Satellites: WorldView-2 (196 km range, Nov 23) & WorldView-3 (121 km range, 6.1 cm SSD, Nov 30) • Target: Chinese reusable experimental spaceplane (Mission 4, launched Feb 7, 2026) • Bay Dimensions: ~1 m × 2.5 m × ~1 m deep • Solar Array: ~2.8 m × 2.8 m (appears stowed inside bay) • Report Date: 2026-12-08.",
-       "specs_he": "‏מערכת: Space Sentry (על פלטפורמת Tensorglobe) • לווייני צילום: WorldView-2 (טווח 196 ק״מ, ‪23.11‬) ו-WorldView-3 (טווח 121 ק״מ, רזולוציה 6.1 ס״מ, ‪30.11‬) • מטרה: מטוס החלל הניסיוני הסיני (משימה 4, שיגור ‪7.2.2026‬) • מידות תא המטען: כ-‪1×2.5×1‬ מ׳ • מערך סולארי: כ-‪2.8×2.8‬ מ׳ • תאריך: ‪2026-12-08‬."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-09-0000"
-     ],
-     "_all_countries": [
-      "cn",
-      "us"
-     ],
-     "_merged_facts": [
-      "Vantor launched Space Sentry Dec 8 (15:21Z–17:56Z) and released WorldView-2/3 non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay and ~2.8 m × 2.8 m solar array inside China's reusable orbital spaceplane.",
-      "New imagery from the Space Sentry satellite confirms the dimensions of the payload bay on China's reusable spaceplane. The bay measures approximately 1m x 2.5m x 1m.",
-      "Vantor released high-resolution imagery showing the open payload bay and a 2.8m solar array, providing unprecedented technical insight into the spaceplane's configuration."
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "UPDATE: Vantor 'Space Sentry' Imagery Reveals China's Spaceplane Payload Bay",
-        "he": "עדכון: תמונות 'Space Sentry' של Vantor חושפות את תא המטען של מטוס החלל הסיני."
-       },
-       "t": "JosephHDempsey",
-       "edition": "2026-12-09-0000"
-      }
-     ]
-    }
-   ],
-   "digest": {
-    "bluf": {
-     "en": [
-      "Vantor Launches 'Space Sentry' & Releases First Imagery Inside Open Payload Bay of China's Reusable Spaceplane (CONFIRMED): On Dec 8 (15:21Z–17:56Z across Vantor and The Aviationist), Vantor unveiled its AI-powered Space Sentry orbital-monitoring software alongside WorldView-2 (Nov 23, 196 km range) and WorldView-3 (Nov 30, 121 km range, 6.1 cm SSD) non-Earth imagery revealing a ~1 m × 2.5 m × 1 m open payload bay, an internal component, and a ~2.8 m × 2.8 m deployable solar array on China's experimental spaceplane during its fourth mission (B1).",
-      "U.S. Navy Accelerates SSN(X) Next-Generation Attack Submarine Program ~1 Year Ahead of Schedule (UNCONFIRMED, UPDATE): Updating 2026-11-13-evening D1, Naval News reported Dec 8 (16:44Z) from the Naval Submarine League's 2026 Annual Symposium that SSN(X) is tracking roughly one year ahead of schedule toward Milestone A approval, transitioning into Technology Maturation and Risk Reduction (TMRR) ahead of mid-2040s service entry while 19 Virginia-class Block V/VI hulls adopt the SSGN designation (D1)."
-     ],
-     "he": [
-      "חברת Vantor משיקה את תוכנת Space Sentry וחושפת תיעוד ראשון מתוך תא המטען הפתוח של מטוס החלל הסיני הרב-פעמי (מאומת): ב-8 בדצמבר (‪15:21Z–17:56Z‬ דרך Vantor ו-The Aviationist) השיקה החברה את כלי הבינה המלאכותית Space Sentry ופרסמה תצלומי לוויין לא-ארציים של WorldView-2 ו-WorldView-3 המציגים לראשונה מידות תא מטען של כ-‪1×2.5×1‬ מ׳, רכיב פנימי ומערך סולארי מתקפל של ‪2.8×2.8‬ מ׳ במטוס החלל הניסיוני של סין במשימתו הרביעית (ב1).",
-      "הצי האמריקאי מאיץ את תוכנית צוללת התקיפה הגרעינית מהדור הבא SSN(X) בכשנה לפני לוח הזמנים (לא מאומת, עדכון): בעדכון ל-‪2026-11-13-evening D1‬ דיווח Naval News ב-8 בדצמבר (‪16:44Z‬) מסימפוזיון ליגת הצוללות 2026 כי תוכנית SSN(X) מתקדמת כשנה לפני היעד לקראת אישור Milestone A ומעבר לשלב הבשלת טכנולוגיה והפחתת סיכונים (TMRR), בעוד 19 צוללות Virginia מבלוקים V ו-VI מקבלות סיווג SSGN (ד1)."
-     ]
-    }
-   },
-   "notes": {
-    "en": [
-     "This evening digest covers open-source defense disclosures between 2026-12-08T15:17:00Z and 2026-12-08T18:51:00Z on 8 December 2026. All cited URLs passed live HTTP 200 GET verification via verify_digest_integrity.py --strict --min-items 2. Gmail MCP lacked an OAuth token in this session (matching today's main run). Item B1 (Vantor Space Sentry launch and WorldView-2/3 non-Earth imagery inside China's reusable spaceplane payload bay) is CONFIRMED across Vantor's official release (vantor.com, updated 15:21Z Dec 8) and The Aviationist (17:56Z Dec 8). Item D1 (U.S. Navy SSN(X) tracking ~1 year ahead of schedule toward Milestone A) is tagged UNCONFIRMED, UPDATE (single trade report by Naval News at 16:44Z Dec 8 updating 2026-11-13-evening D1). Two authentic source images are embedded (B1, D1). All figures and timestamps were directly verified."
-    ],
-    "he": [
-     "מהדורת ערב זו מכסה פרסומי ביטחון וטכנולוגיה ממקורות גלויים בין השעות ‪2026-12-08T15:17:00Z‬ ל-‪2026-12-08T18:51:00Z‬ ב-8 בדצמבר 2026. כל הקישורים המצוטטים עברו אימות HTTP 200 חי באמצעות verify_digest_integrity.py --strict --min-items 2. חיבור Gmail MCP לא היה מאומת בסשן זה (בדומה למהדורה הראשית היום). פריט ב1 (השקת Space Sentry וחשיפת תיעוד תא המטען הפתוח של מטוס החלל הסיני) מאומת מול הודעת Vantor הרשמית (‪15:21Z‬) ודיווח The Aviationist (‪17:56Z‬). פריט ד1 (האצת תוכנית הצוללות הגרעיניות SSN(X) של הצי האמריקאי בכשנה לקראת Milestone A) מסומן כלא מאומת, עדכון (דיווח יחיד ב-Naval News מ-‪16:44Z‬ המעדכן את ‪2026-11-13-evening D1‬). שתי תמונות מקור אותנטיות הוטמעו (ב1, ד1)."
-    ]
-   },
-   "runnotes": {
-    "en": [
-     "Defense Digest [AGY] Evening Run. Window covered: 2026-12-08T15:17:00Z – 2026-12-08T18:51:00Z. Reader profile applied: 2 full items, 0 briefly noted.",
-     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 0, Morocco 0.",
-     "Watchdog check: Today's main [AGY] log verified in Drive (1QGAha7gxknXdlFfp_Jjq7RdBCwAsdMn7 — Defense Digest Log [AGY] run 2026-12-08T15:17Z) and main Telegram delivery confirmed complete in scripts/out/telegram_sent_2026-12-08.json & digest/2026-12-08/run.json (2026-12-08T15:27Z via send_telegram.py). Backup Mode not required; Evening Mode executed. Minimum search gate satisfied: 31 targeted web queries, 29 RSS feeds + 12 HTML listing/prime-newsroom checks (Militarnyi, The Defense Post, TurDef, TWZ, mod.gov.az, mindef.gov.sg, edgegroup.ae, pib.gov.in, BAE Systems, Saab, L3Harris, Lockheed Martin), 46-account X harvest (41 tweets in window; @wwwmodgovaz failed ID resolution and mod.gov.az checked via direct/search), and Gmail lead check attempted (unauthenticated OAuth). Pre-15:17Z / already-covered items excluded (BAE Systems USD 145M Dual-Mode APKWS 15:00Z PRNewswire; Lockheed Martin Peru 24 F-16 Block 70 15:10Z Aviacionline; L3Harris USD 544M Viper Shield 13:00Z BusinessWire; Sweden Patriot Rzeszow handover 11:50Z Forsvarsmakten; USAF Edwards F-35 supersonic 6-weapon clearance Dec 7 15:18Z DVIDS; Saudi 5th THAAD company graduation 10:57Z Ajel; Saab USD 291.65M USMC FoFTS-Next Dec 7 sustainment; UK Parliament Dec 7 F-35 TR-3 Block 4 & Protector 2027 rebaselining answers; plus Dec 8 afternoon pickups of Hanwha-Safran-MBDA, AV LOCUST X3, Centum-Rafael, Netherlands PURL, RN Talon, China Z-20F/UX2-001, SIPRI Top 100, and Sverdlov Dec 4 strike) and logged in state/carry_over.json. All URLs verified HTTP 200; 2 authentic source photos embedded (B1, D1)."
-    ],
-    "he": [
-     "מהדורת ערב [AGY]. חלון זמן מכוסה: ‪2026-12-08T15:17:00Z – 2026-12-08T18:51:00Z‬. פרופיל קורא יושם: 2 פריטים מלאים, 0 בקצרה.",
-     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג׳ן 0, סינגפור 0, הודו 0, מרוקו 0.",
-     "בדיקת Watchdog: יומן [AGY] הראשי להיום אומת בדרייב (1QGAha7gxknXdlFfp_Jjq7RdBCwAsdMn7) ומסירת הטלגרם הראשית אומתה כהושלמה (‪15:27Z‬). שער החיפוש המינימלי הושלם: 31 שאילתות חיפוש ממוקדות, סריקת 29 הזנות RSS ו-12 דפי שער וחדרי עיתונות, סריקת 46 חשבונות X (41 ציוצים בחלון) וניסיון בדיקת Gmail. פריטים שקדמו לחלון (‪15:17Z‬) או שכבר סוקרו סוננו ותועדו ב-state/carry_over.json. כל הקישורים אומתו HTTP 200; שתי תמונות מקור אותנטיות הוטמעו (ב1, ד1)."
-    ]
-   },
-   "watch": {
-    "en": [
-     "BAE Systems Dual-Mode APKWS C-UAS Order (USD 145M IDIQ, 200 prototypes): Published Dec 8 at 15:00Z (10:00 ET) prior to 15:17Z cutoff; carry forward to Dec 9 main run.",
-     "Lockheed Martin Peru 24 F-16 Block 70 Contract & L3Harris USD 544M Viper Shield EW Contract: Published Dec 8 pre-15:17Z (13:00Z–15:10Z) with afternoon trade pickups; carry forward to Dec 9 main run.",
-     "USAF Edwards F-35 Supersonic Internal Weapons Release (6 munition types in <6 weeks) & Sweden Patriot Deployment to Rzeszow, Poland: Published Dec 7 15:18Z / Dec 8 11:50Z pre-window; verify/track for Dec 9 main run.",
-     "Russian RS-28 Sarmat NOTAM Window Dec 8–10, K-DEX 2026 (Dec 8–11) & VIDEX 2026 (Dec 10–13): Continue monitoring Yasny–Kura telemetry and regional expo contract announcements."
-    ],
-    "he": [
-     "הזמנת המשך של BAE Systems לגרסת APKWS דו-מצבית (לייזר + LWIR, 200 אבות-טיפוס תחת חוזה מסגרת עד ‏USD 145M): פורסם ב-8.12 בשעה ‪15:00Z‬; להעברה למהדורת 9 בדצמבר.",
-     "חתימת פרו על 24 מטוסי F-16 Block 70 מלוקהיד מרטין וחוזה Viper Shield של L3Harris בסך ‏USD 544M: פורסמו לפני ‪15:17Z‬; למעקב ואימות במהדורת 9 בדצמבר.",
-     "הסמכת F-35 של חיל האוויר האמריקאי לשחרור על-קולי של 6 חימושים פנימיים בפחות משישה שבועות ופריסת סוללת Patriot שוודית לז׳שוב בפולין: פורסמו לפני חלון הערב; לבדיקה במהדורת 9 בדצמבר.",
-     "חלון ה-NOTAM של RS-28 Sarmat (‪8–10.12‬) ותערוכות K-DEX 2026 ו-VIDEX 2026: המשך מעקב אחר שיגורים ועסקאות חדשות."
-    ]
-   },
-   "docs": {
-    "en": "https://docs.google.com/document/d/1ZwPoWyllmmxa9iL7vjzVnmP2oqDNl9JZd_9aZOCQX6s/edit",
-    "he": "https://docs.google.com/document/d/1VWcEQS-g3AvRhZtv8Srq8cuoQqIJIrvn81gtMvDA-ws/edit"
-   },
-   "pdf_ids": {
-    "Defense_Tech_Digest_2026-12-08_evening_AGY_EN.pdf": "1JMMagxXaDmsEQw1imrfQJNCdMpaiu2Yv",
-    "Defense_Tech_Digest_2026-12-08_evening_AGY_HE.pdf": "1k2Jd5RgnynKwPjl0o6rwfOOUNhoMcZGE",
-    "Defense_Team_Brief_2026-12-08_evening_AGY_EN.pdf": "10pvsOhXfdLaeu-1B5bWy52_fjDLrkIg6",
-    "Defense_Team_Brief_2026-12-08_evening_AGY_HE.pdf": "17gLDI8VN9vV0EduKtTKhRVH7HCOh5ZJY"
-   },
-   "photos": {
-    "B1": {
-     "file": "B1.jpg",
-     "url": "https://theaviationist.com/2026/12/08/heres-our-first-look-inside-the-open-payload-bay-of-chinas-reusable-spaceplane/",
-     "outlet": "Vantor / The Aviationist",
-     "caption_en": "WorldView-2 non-Earth imagery captured Nov 23, 2026 showing China's experimental reusable spaceplane in orbit with open payload-bay doors, internal component, and extended ~2.8 m × 2.8 m solar array.",
-     "caption_he": "צילום לוויין לא-ארצי של WorldView-2 מ-23 בנובמבר 2026 המציג את מטוס החלל הניסיוני של סין במסלול עם דלתות תא מטען פתוחות, רכיב פנימי ומערך סולארי פרוש של כ-‪2.8×2.8‬ מ׳.",
-     "credit_en": "Satellite Image: Vantor, via The Aviationist",
-     "credit_he": "צילום לוויין: Vantor, דרך The Aviationist",
-     "local_src": "img/2026-12-08-evening/B1.jpg"
-    },
-    "D1": {
-     "file": "D1.jpg",
-     "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
-     "outlet": "U.S. Navy / Naval News",
-     "caption_en": "U.S. Navy conceptual rendering of the clean-sheet SSN(X) next-generation nuclear-powered attack submarine.",
-     "caption_he": "הדמיית קונספט של הצי האמריקאי לצוללת התקיפה הגרעינית מהדור הבא SSN(X).",
-     "credit_en": "Rendering: U.S. Navy / Director Submarine Programs, via Naval News",
-     "credit_he": "הדמיה: הצי האמריקאי, דרך Naval News",
-     "local_src": "img/2026-12-08-evening/D1.jpg"
     }
    }
   },
@@ -71258,6 +72052,418 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
+  "2026-12-05-evening": {
+   "date": "2026-12-05_evening",
+   "doc_id": "2026-12-05-evening",
+   "title_suffix": "evening",
+   "wstart": "2026-12-05T15:01:00Z",
+   "wend": "2026-12-05T18:55:00Z",
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "Russia / Ukraine",
+     "countryHe": "רוסיה / אוקראינה",
+     "type": "Strategic Strike Aviation / BDA",
+     "typeHe": "תעופה אסטרטגית / הערכת נזקי תקיפה",
+     "date": "2026-12-05",
+     "h": {
+      "en": "Satellite Imagery Confirms Three Kinzhal-Carrying MiG-31I Jets and One Su-34 Destroyed at Russia's Savasleyka Airbase",
+      "he": "צילומי לוויין מאשרים השמדת שלושה מטוסי MiG-31I נושאי Kinzhal ומטוס Su-34 בבסיס Savasleyka ברוסיה"
+     },
+     "what": {
+      "en": "Commercial satellite imagery published December 5 (reported by Ukrainska Pravda at 15:24Z and Militarnyi at 16:34Z, citing Ukrainian OSINT group Absolutely Reliable Source) confirmed severe hangar fire damage from Ukraine's November 25 drone strike on Russia's Savasleyka airfield in Nizhny Novgorod Oblast. Objective imagery analysis assessed that three MiG-31I jets and one Su-34 fighter-bomber were destroyed inside the burned hangars, while a second Su-34 was damaged. The MiG-31I is a specialized Kh-47M2 Kinzhal aeroballistic missile carrier equipped with an automated trajectory and launch-control suite.",
+      "he": "צילומי לוויין מסחריים שפורסמו ב-5 בדצמבר (Ukrainska Pravda ב-‪15:24Z‬ ו-Militarnyi ב-‪16:34Z‬, לפי קבוצת ה-OSINT האוקראינית Absolutely Reliable Source) אישרו שריפות והרס נרחב בהאנגרים בבסיס חיל האוויר הרוסי Savasleyka במחוז ניז׳ני נובגורוד בעקבות תקיפת הכטב״מים האוקראינית ב-25 בנובמבר. לפי ניתוח התצלומים הושמדו בהאנגרים שלושה מטוסי MiG-31I ומטוס קרב-הפצצה Su-34 אחד, ומטוס Su-34 נוסף נפגע. דגם ה-MiG-31I משמש כפלטפורמת שיגור אווירית לטיל האירו-בליסטי Kh-47M2 Kinzhal עם מערכת הנחיה ושיגור אוטומטית."
+     },
+     "figs": {
+      "en": "Location: Savasleyka Airbase, Nizhny Novgorod Oblast, Russia. Strike date: Nov 25, 2026; satellite BDA released: Dec 5, 2026 (15:24Z–16:34Z). Confirmed losses: 3x MiG-31I (Kinzhal carrier) + 1x Su-34 destroyed; 1x Su-34 damaged (vs. earlier Ukrainian General Staff claim of 3 MiG-31s and 2 Su-34s). Estimated Su-34 export price: ~USD 50M.",
+      "he": "מיקום: בסיס חיל האוויר Savasleyka, מחוז ניז׳ני נובגורוד, רוסיה. תאריך התקיפה: ‪2026-11-25‬; פרסום אימות הלוויין: ‪2026-12-05 15:24Z–16:34Z‬. אבידות מאומתות: ‏3 מטוסי MiG-31I (נושאי Kinzhal) + מטוס Su-34 אחד שהושמדו ו-Su-34 נוסף שנפגע. שווי ייצוא מוערך של Su-34: כ-‏USD 50M."
+     },
+     "why": {
+      "en": "Attrition of three scarce MiG-31I launch platforms in hardened/covered hangars directly reduces Russian Long-Range Aviation's operational Kinzhal launch capacity and highlights continued Ukrainian deep-strike effectiveness against strategic airfields.",
+      "he": "שחיקת שלושה מטוסי MiG-31I נדירים בתוך האנגרים מצמצמת ישירות את זמינות פלטפורמות השיגור האוויריות של טילי Kinzhal בידי רוסיה וממחישה את יכולת התקיפה העמוקה של אוקראינה נגד בסיסי אוויר אסטרטגיים."
+     },
+     "israel": {
+      "en": "Underscores the vulnerability of high-value strike aircraft in non-dispersed hangars to long-range one-way attack drones, reinforcing Israeli Air Force hardened-shelter and counter-UAS base-defense priorities.",
+      "he": "מחדד את פגיעותם של כלי טיס אסטרטגיים בהאנגרים לתקיפות כטב״מים ארוכי-טווח, ומחזק את חשיבות המיגון והגנת הבסיסים מפני כטב״מים בחיל האוויר."
+     },
+     "src": [
+      {
+       "t": "Ukrainska Pravda",
+       "u": "https://www.pravda.com.ua/eng/news/2026/12/05/8066224/"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russia-loses-three-mig-31i-and-su-34-savasleyka-airbase/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED across two independent live HTTP 200 sources (Ukrainska Pravda 15:24Z & Militarnyi 16:34Z) publishing commercial satellite BDA imagery.",
+      "he": "מאומת מול שני מקורות HTTP 200 חיים ועצמאיים (Ukrainska Pravda ‪15:24Z‬ ו-Militarnyi ‪16:34Z‬) המפרסמים צילומי לוויין."
+     },
+     "s": {
+      "en": "Satellite imagery published Dec 5 confirmed Ukraine's strike on Savasleyka airbase destroyed three Kinzhal-carrying MiG-31I jets and one Su-34 while damaging another Su-34.",
+      "he": "צילומי לוויין שפורסמו ב-5 בדצמבר אישרו כי התקיפה האוקראינית בבסיס Savasleyka השמידה שלושה מטוסי MiG-31I נושאי Kinzhal ומטוס Su-34 וגרמה נזק ל-Su-34 נוסף."
+     },
+     "photo": "img/j/B1.jpg",
+     "geo": {
+      "lat": 55.5574,
+      "lng": 37.5866,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-evening__b1",
+       "name_en": "Strategic Strike Aviation / BDA",
+       "name_he": "תעופה אסטרטגית / הערכת נזקי תקיפה",
+       "manufacturer": "Russia / Ukraine",
+       "country": "Russia / Ukraine",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Location: Savasleyka Airbase, Nizhny Novgorod Oblast, Russia. Strike date: Nov 25, 2026; satellite BDA released: Dec 5, 2026 (15:24Z–16:34Z). Confirmed losses: 3x MiG-31I (Kinzhal carrier) + 1x Su-34 destroyed; 1x Su-34 damaged (vs. earlier Ukrainian General Staff claim of 3 MiG-31s and 2 Su-34s). Estimated Su-34 export price: ~USD 50M.",
+       "specs_he": "מיקום: בסיס חיל האוויר Savasleyka, מחוז ניז׳ני נובגורוד, רוסיה. תאריך התקיפה: ‪2026-11-25‬; פרסום אימות הלוויין: ‪2026-12-05 15:24Z–16:34Z‬. אבידות מאומתות: ‏3 מטוסי MiG-31I (נושאי Kinzhal) + מטוס Su-34 אחד שהושמדו ו-Su-34 נוסף שנפגע. שווי ייצוא מוערך של Su-34: כ-‏USD 50M."
+      }
+     ],
+     "update_of": {
+      "edition": "2026-11-25",
+      "id": "B4",
+      "uid": "2026-11-25__B4",
+      "date": "2026-11-25",
+      "h": {
+       "en": "Ukraine strikes Russia's Savasleyka Airbase, damaging three MiG-31 (Kinzhal-capable) interceptors and two Su-34s",
+       "he": "אוקראינה תקפה את בסיס סבאסלייקה ברוסיה: שלושה מטוסי MiG-31 (נושאי קינז'אל) ושני Su-34 נפגעו"
+      },
+      "prev_summary": {
+       "en": "Ukraine reported long-range strikes on Russia's Savasleyka Airbase that damaged several MiG-31 and Su-34 aircraft.",
+       "he": "אוקראינה דיווחה על תקיפות ארוכות טווח בבסיס האוויר הרוסי סבאסלייקה שגרמו נזק למספר מטוסי מיג-31 וסוחוי-34."
+      },
+      "new_info": {
+       "en": "Satellite imagery confirmed the destruction of three MiG-31I jets and one Su-34, providing definitive battle damage assessment.",
+       "he": "צילומי לוויין אישרו את השמדתם של שלושה מטוסי מיג-31I ומטוס סוחוי-34 אחד, ובכך סיפקו הערכת נזק סופית לזירה."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "USA",
+     "countryHe": "ארה״ב",
+     "type": "Nuclear Aircraft Carrier / Shipbuilding",
+     "typeHe": "נושאת מטוסים גרעינית / בנייה ימית",
+     "date": "2026-12-05",
+     "h": {
+      "en": "U.S. Navy & HII Lay Keel for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81)",
+      "he": "הצי האמריקאי ו-HII הניחו את השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת Ford — USS Doris Miller (CVN 81)"
+     },
+     "what": {
+      "en": "At 16:00Z (11:00 AM EST) on December 5, 2026, HII's Newport News Shipbuilding division hosted the formal keel-laying ceremony for the future Gerald R. Ford-class nuclear-powered aircraft carrier USS Doris Miller (CVN 81) in Newport News, Virginia (HII event portal; corroborated by U.S. Navy press release Article 4669516, though navy.mil returned HTTP 403 to automated verification). Performing the duties of Under Secretary of the Navy William F. Mahan served as guest speaker as ship sponsors Taya Miller and Charlene Austin chalked their initials onto steel plates embossed and welded onto the keel.",
+      "he": "בשעה ‪16:00Z‬ (‪11:00 EST‬) ב-5 בדצמבר 2026 קיימה מספנת Newport News Shipbuilding של חברת HII בווירג׳יניה את טקס הנחת השדרית הרשמי של נושאת המטוסים הגרעינית העתידית USS Doris Miller (CVN 81), הרביעית בסדרת Gerald R. Ford (אתר האירוע של HII; אומת במקביל בהודעת הצי האמריקאי 4669516 שהחזירה HTTP 403 בבדיקה אוטומטית). ממלא מקום תת-מזכיר הצי ויליאם מהאן נשא דברים, והספונסריות טאיה מילר ושרלין אוסטין חתמו בגיר על לוחות פלדה שרותכו לשדרית האונייה."
+     },
+     "figs": {
+      "en": "Platform: Future USS Doris Miller (CVN 81), fourth Gerald R. Ford-class nuclear aircraft carrier. Builder: HII Newport News Shipbuilding (Virginia). Ceremony: Dec 5, 2026, 16:00Z (11:00 AM EST). Sponsors: Taya Miller & Charlene Austin; Speaker: William F. Mahan (Performing the Duties of Under Secretary of the Navy).",
+      "he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬.",
+      "seller": "HII",
+      "buyer": "U.S. Navy",
+      "item": "CVN 81 Aircraft Carrier"
+     },
+     "why": {
+      "en": "Marks a major shipbuilding milestone in the two-carrier CVN 80/81 block buy sustaining U.S. Navy nuclear carrier force structure into the 2030s, while putting earlier renaming speculation to rest.",
+      "he": "מהווה אבן דרך מרכזית בתוכנית הרכש הדו-אונייתית (CVN 80/81) לשימור צי נושאות המטוסים הגרעיניות של ארה״ב לעשור הבא."
+     },
+     "israel": {
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navys-newest-ford-class-aircraft-carrier-doris-miller-begins-to-take-shape-with-delivery-set-for-2032/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/doris-miller-hii-keel/"
+      },
+      {
+       "t": "HII (CVN 81 Keel Laying Event)",
+       "u": "https://www.hii.com/events/cvn81"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2129771804386607466"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — single source (1 live HTTP 200 URL at HII.com; official U.S. Navy release Article 4669516 returned HTTP 403 to automated GET verification). No photo attached (HII event page contains only a graphic logo).",
+      "he": "לא מאומת — מקור יחיד (קישור HTTP 200 חי אחד ב-HII.com; הודעת הצי האמריקאי 4669516 החזירה HTTP 403 לבדיקה אוטומטית). ללא תמונה (דף האירוע הכיל לוגו גרפי בלבד)."
+     },
+     "s": {
+      "en": "HII's Newport News Shipbuilding and the U.S. Navy laid the keel for the fourth Gerald R. Ford-class nuclear aircraft carrier, future USS Doris Miller (CVN 81), at 16:00Z on Dec 5.",
+      "he": "חברת HII והצי האמריקאי קיימו ב-5 בדצמבר (‪16:00Z‬) את טקס הנחת השדרית של נושאת המטוסים הגרעינית הרביעית מסדרת Ford — USS Doris Miller (CVN 81)."
+     },
+     "geo": {
+      "lat": 39.0969,
+      "lng": -77.0031,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-evening__d1",
+       "name_en": "Nuclear Aircraft Carrier / Shipbuilding",
+       "name_he": "נושאת מטוסים גרעינית / בנייה ימית",
+       "manufacturer": "USA",
+       "country": "USA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Platform: Future USS Doris Miller (CVN 81), fourth Gerald R. Ford-class nuclear aircraft carrier. Builder: HII Newport News Shipbuilding (Virginia). Ceremony: Dec 5, 2026, 16:00Z (11:00 AM EST). Sponsors: Taya Miller & Charlene Austin; Speaker: William F. Mahan (Performing the Duties of Under Secretary of the Navy).",
+       "specs_he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬."
+      }
+     ],
+     "merged_count": 5,
+     "merged_from": [
+      "2026-12-06-0000",
+      "2026-12-06-0400",
+      "2026-12-07-0500",
+      "2026-12-08-0100"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "HII's Newport News Shipbuilding and the U.S. Navy laid the keel for the fourth Gerald R. Ford-class nuclear aircraft carrier, future USS Doris Miller (CVN 81), at 16:00Z on Dec 5.",
+      "HII's Newport News Shipbuilding officially laid the keel for the future USS Doris Miller (CVN 81) on December 5, 2026. The vessel is scheduled for delivery to the U.S. Navy in 2032.",
+      "The keel-laying ceremony marks a major construction milestone for the fourth Gerald R. Ford-class carrier. The ship is named after Doris Miller, a U.S. Navy sailor who received the Navy Cross for his actions during the attack on Pearl Harbor."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "HII Lays Keel for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81)",
+        "he": "HII הניחה את השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת פורד, USS Doris Miller (CVN 81)."
+       },
+       "t": "Naval News",
+       "edition": "2026-12-06-0000"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Lays Keel for Future USS Doris Miller (CVN 81)",
+        "he": "צי ארה״ב הניח את השדרית לנושאת המטוסים העתידית USS Doris Miller (CVN 81)."
+       },
+       "t": "sentdefender",
+       "edition": "2026-12-07-0500"
+      },
+      {
+       "h": {
+        "en": "HII Lays Keel for Future USS Doris Miller (CVN 81)",
+        "he": "חברת HII הניחה את השדרית לנושאת המטוסים העתידית USS Doris Miller (CVN 81)"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-08-0100"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "std",
+     "tier": "brief",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "India",
+     "countryHe": "הודו",
+     "type": "Naval EOD / Armoured Support Vehicle",
+     "typeHe": "סילוק פצצות ימי / רכב ממוגן",
+     "date": "2026-12-05",
+     "h": {
+      "en": "Briefly noted (Country Focus — India / UNCONFIRMED): Indian Navy EOD Unit Observed Operating Modified Bharat Forge Kalyani M4 Armoured Vehicle (ERCCV)",
+      "he": "בקצרה (מיקוד מדינה — הודו / לא מאומת): יחידת EOD של הצי ההודי תועדה מפעילה רכב ממוגן Kalyani M4 (ERCCV) מותאם"
+     },
+     "what": {
+      "en": "Reported December 5 (15:40Z) by IDRW, street imagery surfaced showing an Indian Navy Explosive Ordnance Disposal (EOD) / Clearance Diving unit operating a desert-tan Bharat Forge / Kalyani M4 4x4 armoured vehicle stenciled 'ERCCV' and 'CCDT(V)'. While the M4 is widely operated by the Indian Army, the sighting highlights naval adoption for coastal UXO and mine-response missions; vehicle count and specific modifications were not disclosed.",
+      "he": "לפי דיווח IDRW מ-5 בדצמבר (‪15:40Z‬), תועד רכב שטח ממוגן מסוג Kalyani M4 (מתוצרת Bharat Forge) בשירות יחידת סילוק פצצות וצלילה (EOD / CCDT(V)) של הצי ההודי עם הכיתוב ERCCV. הממצא מצביע על הרחבת השימוש בפלטפורמת M4 מהצבא היבשתי גם לצורכי סילוק נפלים ומוקשים של הצי, אך היקף הכלים וההתאמות המדויקות טרם נמסרו."
+     },
+     "figs": {
+      "en": "Country Focus: India • Operator: Indian Navy EOD / Clearance Diving Team (CCDT(V)) • Platform: Bharat Forge Kalyani M4 (ERCCV variant) • Report time: Dec 5, 2026 (15:40Z).",
+      "he": "מיקוד מדינה: הודו • מפעיל: יחידת ‏EOD / CCDT(V) של הצי ההודי • פלטפורמה: ‏Bharat Forge Kalyani M4 (ERCCV) • דיווח: ‪2026-12-05 15:40Z‬."
+     },
+     "why": {
+      "en": "Briefly noted in the digest under Country Focus (India) as an unconfirmed single-source naval support platform sighting without procurement numbers or technical specifications.",
+      "he": "סוקר בקצרה במסגרת מיקוד הודו כתצפית לא מאומתת ממקור יחיד של כלי סיוע ימי ללא נתוני רכש."
+     },
+     "israel": {
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/indian-navy-eod-kalyani-m4-armoured-vehicle/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — single source (1 live HTTP 200 defense blog report).",
+      "he": "לא מאומת — מקור יחיד (דיווח HTTP 200 יחיד ב-IDRW)."
+     },
+     "s": {
+      "en": "IDRW reported Dec 5 (15:40Z) that imagery shows an Indian Navy EOD unit operating a modified Bharat Forge Kalyani M4 armoured vehicle marked 'ERCCV'.",
+      "he": "אתר IDRW דיווח ב-5 בדצמבר (‪15:40Z‬) על תיעוד רכב ממוגן Kalyani M4 מותאם בסימון ERCCV בשירות יחידת ה-EOD של הצי ההודי."
+     },
+     "photo": "img/j/D2.jpg",
+     "geo": {
+      "lat": 28.6392,
+      "lng": 77.264,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-05-evening__d2",
+       "name_en": "Naval EOD / Armoured Support Vehicle",
+       "name_he": "סילוק פצצות ימי / רכב ממוגן",
+       "manufacturer": "India",
+       "country": "India",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Country Focus: India • Operator: Indian Navy EOD / Clearance Diving Team (CCDT(V)) • Platform: Bharat Forge Kalyani M4 (ERCCV variant) • Report time: Dec 5, 2026 (15:40Z).",
+       "specs_he": "מיקוד מדינה: הודו • מפעיל: יחידת ‏EOD / CCDT(V) של הצי ההודי • פלטפורמה: ‏Bharat Forge Kalyani M4 (ERCCV) • דיווח: ‪2026-12-05 15:40Z‬."
+      }
+     ]
+    }
+   ],
+   "digest": {
+    "bluf": {
+     "en": [
+      "Satellite BDA Confirms Three Kinzhal-Carrying MiG-31I Jets & One Su-34 Destroyed at Savasleyka (HIGH PRIORITY / CONFIRMED): Commercial satellite imagery published Dec 5 (Ukrainska Pravda 15:24Z; Militarnyi 16:34Z) confirmed hangar fires from Ukraine's Nov 25 strike at Savasleyka airbase destroyed three MiG-31I aeroballistic missile carriers and one Su-34 while damaging a second Su-34 (B1).",
+      "Saudi-Led Coalition Strikes Sanaa Fuel Facility & Six Yemeni Governorates; Houthis Threaten Riyadh Landmarks (HIGH PRIORITY / UPDATE / CONFIRMED): Updating today's main-run C2, Coalition jets hit the Al-Sabahah central fuel station in western Sanaa and targets across six governorates after issuing evacuation warnings (Anadolu Agency 16:30Z; Xinhua; House of Saud 15:47Z), prompting Houthi threats against Riyadh's Al-Faisaliah Tower and Saudi Aramco HQ (C1).",
+      "Keel Laid for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81) (HIGH PRIORITY / UNCONFIRMED — single HTTP 200 URL): HII's Newport News Shipbuilding hosted the ceremonial keel laying for CVN 81 at 16:00Z on Dec 5 (HII; corroborated by Navy.mil Article 4669516, HTTP 403 to curl), welding sponsors Taya Miller and Charlene Austin's initial plates onto the keel (D1).",
+      "Berdiansk Rubicon UAV Base Strike Update & Country Focus India (Briefly Noted): Operational Command South released thermal UAV strike footage and OSINT geolocation confirming destruction of Russia's Rubicon command post and drone depot at Berdiansk's Berizka resort and Ruta hotel (Militarnyi 16:59Z, updating main-run B6) (B2), while IDRW (15:40Z) published imagery of an Indian Navy EOD unit operating a modified Kalyani M4 armoured vehicle (ERCCV) (D2)."
+     ],
+     "he": [
+      "צילומי לוויין מאשרים השמדת שלושה מטוסי MiG-31I נושאי Kinzhal ומטוס Su-34 בבסיס Savasleyka ברוסיה (עדיפות גבוהה / מאומת): תצלומי לוויין שפורסמו ב-5 בדצמבר (Ukrainska Pravda ‪15:24Z‬; Militarnyi ‪16:34Z‬) אישרו שריפות בהאנגרים והשמדת שלושה מטוסי MiG-31I, מטוס Su-34 אחד ופגיעה ב-Su-34 נוסף מתקיפת 25 בנובמבר (ב1).",
+      "הקואליציה בהובלת סעודיה תקפה את מאגר הדלק Al-Sabahah בצנעא ושישה מחוזות בתימן; החות׳ים איימו על ריאד (עדיפות גבוהה / עדכון / מאומת): בהמשך לפריט C2 של הבוקר, מטוסי הקואליציה תקפו את תחנת הדלק המרכזית ב-Al-Sabahah ומטרות בשישה מחוזות לאחר התראות פינוי (Anadolu Agency ‪16:30Z‬; Xinhua; House of Saud ‪15:47Z‬), והחות׳ים איימו לתקוף את מגדל אל-פייסליה ומטה ארמקו בריאד (ג1).",
+      "הונחה השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת Ford — USS Doris Miller (CVN 81) (עדיפות גבוהה / לא מאומת — קישור HTTP 200 יחיד): מספנת Newport News של HII קיימה ב-‪16:00Z‬ טקס הנחת שדרית רשמי (HII; אומת במקביל בהודעת Navy.mil מספר 4669516 שהחזירה HTTP 403 לבדיקה אוטומטית) (ד1).",
+      "עדכון תקיפת בסיס הכטב״מים Rubicon בברדיאנסק ומיקוד הודו (בקצרה): פיקוד דרום האוקראיני פרסם תיעוד תקיפה תרמי ואימות מיקום להשמדת מפקדת ומחסני Rubicon באתר הנופש Berizka ומלון Ruta (Militarnyi ‪16:59Z‬, עדכון ל-B6 הבוקר) (ב2), ובמקביל פרסם IDRW (‪15:40Z‬) תיעוד של יחידת EOD בצי ההודי עם רכב Kalyani M4 מותאם (ERCCV) (ד2)."
+     ]
+    }
+   },
+   "notes": {
+    "en": [
+     "This evening digest covers open-source defense disclosures between 2026-12-05T15:01:00Z and 2026-12-05T18:55:00Z on 5 December 2026. All cited URLs passed live HTTP 200 GET verification via verify_digest_integrity.py --strict --min-items 5. Gmail MCP lacked an OAuth token in this session (matching the main run). Items B1 (Savasleyka MiG-31I/Su-34 satellite BDA via Ukrainska Pravda and Militarnyi), B2 (Berdiansk Rubicon strike update via Ukrinform and Militarnyi), and C1 (Saudi-led Coalition Sanaa Al-Sabahah airstrikes & Houthi Riyadh threats via Anadolu Agency, Xinhua, and House of Saud) are CONFIRMED across two or more live HTTP 200 sources. Item D1 (USS Doris Miller CVN 81 keel laying via HII.com) is tagged UNCONFIRMED (single live HTTP 200 URL; official U.S. Navy release Article 4669516 returned HTTP 403 to automated GET) and carries no image because the HII event page only carried a graphic logo. Item D2 (Indian Navy EOD Kalyani M4 ERCCV via IDRW) is tagged UNCONFIRMED (single HTTP 200 source). Four authentic source photos are embedded (B1, B2, C1, D2). All currency values use ISO notation (no dollar-sign character)."
+    ],
+    "he": [
+     "מהדורת ערב זו מכסה פרסומי ביטחון וטכנולוגיה ממקורות גלויים בין השעות ‪2026-12-05T15:01:00Z‬ ל-‪2026-12-05T18:55:00Z‬ ב-5 בדצמבר 2026. כל הקישורים המצוטטים עברו אימות HTTP 200 חי באמצעות verify_digest_integrity.py --strict --min-items 5. חיבור Gmail MCP לא היה מאומת בסשן זה (בדומה למהדורה הראשית). פריטים ב1 (אימות לווייני להשמדת מטוסי MiG-31I ו-Su-34 ב-Savasleyka דרך Ukrainska Pravda ו-Militarnyi), ב2 (עדכון תקיפת בסיס Rubicon בברדיאנסק דרך Ukrinform ו-Militarnyi) ו-ג1 (תקיפות הקואליציה במאגר הדלק Al-Sabahah בצנעא ובשישה מחוזות ואיומי החות׳ים על ריאד דרך Anadolu Agency, Xinhua ו-House of Saud) מאומתים מול שני מקורות HTTP 200 חיים או יותר. פריט ד1 (הנחת השדרית של USS Doris Miller CVN 81 דרך HII.com) מסומן כלא מאומת (קישור HTTP 200 יחיד; הודעת הצי האמריקאי 4669516 החזירה HTTP 403 בבדיקה אוטומטית) ומוגש ללא תמונה מאחר שדף האירוע הכיל לוגו גרפי בלבד. פריט ד2 (רכב Kalyani M4 ERCCV בשירות יחידת EOD של הצי ההודי דרך IDRW) מסומן כלא מאומת (מקור HTTP 200 יחיד). ארבעה תצלומי מקור אותנטיים הוטמעו (ב1, ב2, ג1, ד2). כל הסכומים מוצגים בסימון מטבע תקני (ללא סימן דולר)."
+    ]
+   },
+   "runnotes": {
+    "en": [
+     "Defense Digest [AGY] Evening Run. Window covered: 2026-12-05T15:01:00Z – 2026-12-05T18:55:00Z. Reader profile applied: 3 full items, 2 briefly noted.",
+     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 1 (D2), Morocco 0.",
+     "Watchdog check: Today's main [AGY] log verified in Drive (14nJ6vBbHLz-XmPjlGOIQtePpubm6uNvR — Defense Digest Log [AGY] run 2026-12-05T15:01Z) and main Telegram delivery confirmed complete in scripts/out/telegram_sent_2026-12-05.json & digest/2026-12-05/run.json (2026-12-05T15:27Z via send_telegram.py). Minimum search gate satisfied: 29 targeted web queries, 38 RSS feeds (28 reachable) and 25 official/prime/trade listing sweeps, 46-account X harvest (19 tweets in window; @wwwmodgovaz failed ID resolution and mod.gov.az / azertag.az / trend.az were checked directly), and Gmail lead check attempted (unauthenticated OAuth). Pre-window / already-covered items excluded (ESUT Hensoldt SferiRec Nov 30 PR; DIE Patriot IBCS Dec 4 LANDEURO; TWZ/Defence Blog F-16 & Corsair USV pickups covered in main-run B1/D2; TurDef TCG Istanbul SIPER 1-D Dec 4; India BEML SPMB Dec 3; Singapore 143/26 commissioning parade; SpaceX NROL-132 scheduled 19:48Z post-window) and logged in state/carry_over.json. All URLs verified HTTP 200; 4 authentic source photos embedded (B1, B2, C1, D2)."
+    ],
+    "he": [
+     "מהדורת ערב [AGY]. חלון זמן מכוסה: ‪2026-12-05T15:01:00Z – 2026-12-05T18:55:00Z‬. פרופיל קורא יושם: 3 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג׳ן 0, סינגפור 0, הודו 1 (ד2), מרוקו 0.",
+     "בדיקת Watchdog: יומן [AGY] הראשי להיום אומת בדרייב (14nJ6vBbHLz-XmPjlGOIQtePpubm6uNvR) ומסירת הטלגרם הראשית אומתה כהושלמה (15:27Z). שער החיפוש המינימלי הושלם: 29 שאילתות חיפוש ממוקדות, סריקת 38 הזנות RSS ו-25 דפי שער רשמיים ומסחריים, סריקת 46 חשבונות X (19 ציוצים בחלון ובדיקה ישירה של מקורות אזרבייג׳ן) וניסיון בדיקת Gmail. כל הקישורים אומתו HTTP 200; ארבעה תצלומי מקור אותנטיים הוטמעו (ב1, ב2, ג1, ד2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Track post-evening SpaceX Falcon 9 NROL-132 launch outcome (window opening 19:48Z Dec 5 from SLC-4E Vandenberg) for next main run.",
+     "Monitor Russian Aerospace Forces Kinzhal/MiG-31I sortie adjustments after Savasleyka hangar BDA (B1) and any further Rubicon/Berdiansk BDA (B2).",
+     "Track Red Sea / Arabian Peninsula escalation following Coalition strikes on Sanaa Al-Sabahah fuel depot & six governorates and Houthi threats against Riyadh Aramco HQ and Al-Faisaliah Tower (C1).",
+     "Follow U.S. Navy / CENTCOM official findings on the Hormuz F-16 loss & Saronic Corsair #323 claim, and HII Newport News CVN 81 construction milestones (D1)."
+    ],
+    "he": [
+     "מעקב אחר תוצאות שיגור NROL-132 על גבי Falcon 9 של SpaceX (חלון השיגור נפתח ב-‪19:48Z‬ ב-5 בדצמבר מוונדנברג).",
+     "מעקב אחר היערכות כוחות האוויר הרוסיים ומערך ה-MiG-31I/Kinzhal בעקבות אימות הפגיעה ב-Savasleyka (ב1) והתפתחויות בזירת הכטב״מים בברדיאנסק (ב2).",
+     "מעקב אחר ההסלמה בין הקואליציה הסעודית לחות׳ים לאחר תקיפת מאגר הדלק Al-Sabahah בצנעא ושישה מחוזות ואיומי החות׳ים על מטה ארמקו ומגדל אל-פייסליה בריאד (ג1).",
+     "מעקב אחר ממצאי החקירה של הצי האמריקאי ו-CENTCOM בפרשת אובדן ה-F-16 והכט״ם הימי Corsair #323, ואבני דרך בבניית CVN 81 (ד1)."
+    ]
+   },
+   "docs": {
+    "en": "https://docs.google.com/document/d/1SKlRo55ULcUpdUZrMbVtWG1KC-bZIeHksCz5uKa_pUM/edit",
+    "he": "https://docs.google.com/document/d/1sJSdJB4td9d4-PSrDf9duwh1UneWHD84LmsROgCeZe4/edit"
+   },
+   "pdf_ids": {
+    "Defense_Tech_Digest_2026-12-05_evening_AGY_EN.pdf": "1Kubd4ZBEFglYpKNfkK6ANf7yDlyWwd9j",
+    "Defense_Tech_Digest_2026-12-05_evening_AGY_HE.pdf": "1pSsZ-CiMtDIaR2jlGeGJY2Z-icFZcXrN",
+    "Defense_Team_Brief_2026-12-05_evening_AGY_EN.pdf": "17KKf4f8SbZDqqguyjDhovkgXmLNBf0en",
+    "Defense_Team_Brief_2026-12-05_evening_AGY_HE.pdf": "1jMgUN0tJ_egDBlZOnkOogwEmSwY1u4eP"
+   },
+   "photos": {
+    "B1": {
+     "file": "B1.jpg",
+     "url": "https://militarnyi.com/en/news/russia-loses-three-mig-31i-and-su-34-savasleyka-airbase/",
+     "outlet": "Militarnyi",
+     "caption_en": "Commercial satellite imagery published Dec. 5 showing burned-out aircraft hangars and a parked Su-34 at Russia's Savasleyka airfield following Ukraine's Nov. 25 strike.",
+     "caption_he": "תצלום לוויין מסחרי שפורסם ב-5 בדצמבר ומתעד האנגרים שרופים ומטוס Su-34 בבסיס Savasleyka ברוסיה בעקבות התקיפה האוקראינית ב-25 בנובמבר.",
+     "credit_en": "Satellite image: Absolutely Reliable Source, via Militarnyi",
+     "credit_he": "תצלום לוויין: Absolutely Reliable Source, דרך Militarnyi",
+     "local_src": "img/2026-12-05-evening/B1.jpg"
+    },
+    "B2": {
+     "file": "B2.jpg",
+     "url": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/",
+     "outlet": "Militarnyi",
+     "caption_en": "Thermal UAV camera frame released Dec. 5 by Ukraine's Operational Command South showing a strike on Russia's Rubicon drone unit base in occupied Berdiansk.",
+     "caption_he": "פריים תרמי ממצלמת כטב״ם שפרסם פיקוד דרום האוקראיני ב-5 בדצמבר, המתעד פגיעה בבסיס יחידת הכטב״מים הרוסית Rubicon בברדיאנסק הכבושה.",
+     "credit_en": "Video frame: Operational Command South, via Militarnyi",
+     "credit_he": "פריים וידאו: פיקוד דרום האוקראיני, דרך Militarnyi",
+     "local_src": "img/2026-12-05-evening/B2.jpg"
+    },
+    "C1": {
+     "file": "C1.jpg",
+     "url": "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-oil-facility-in-yemen-s-capital-sanaa/4149071",
+     "outlet": "Anadolu Agency",
+     "caption_en": "Damage and charred fuel tankers behind hazard tape at the Al-Sabahah central fuel station in western Sanaa following Saudi-led Coalition airstrikes on Dec. 5, 2026.",
+     "caption_he": "נזק ומכליות דלק שרופות מאחורי סרט סימון בתחנת הדלק המרכזית Al-Sabahah במערב צנעא לאחר תקיפות הקואליציה ב-5 בדצמבר 2026.",
+     "credit_en": "Photo: Anadolu Agency",
+     "credit_he": "צילום: סוכנות הידיעות אנאדולו (Anadolu Agency)",
+     "local_src": "img/2026-12-05-evening/C1.jpg"
+    },
+    "D2": {
+     "file": "D2.jpg",
+     "url": "https://idrw.org/indian-navy-eod-kalyani-m4-armoured-vehicle/",
+     "outlet": "IDRW",
+     "caption_en": "Indian Navy EOD/Clearance Diving modified Bharat Forge Kalyani M4 armoured vehicle marked 'ERCCV' and 'CCDT(V)' observed in coastal service.",
+     "caption_he": "רכב ממוגן Bharat Forge Kalyani M4 מותאם עם הסימונים ERCCV ו-CCDT(V) של יחידת ה-EOD בצי ההודי.",
+     "credit_en": "Photo: via IDRW",
+     "credit_he": "צילום: דרך IDRW",
+     "local_src": "img/2026-12-05-evening/D2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navys-newest-Ford-class-aircraft-carrier-Doris-Miller-begins-to-take-shape-with-delivery-set-for-2032-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Keel laying ceremony for CVN 81.",
+     "caption_he": "טקס הנחת השדרית עבור CVN 81.",
+     "credit_en": "Photo: Defence Industry Europe via Source",
+     "credit_he": "תמונה: Defence Industry Europe דרך מקור",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ceremonial keel laying event for the future USS Doris Miller (CVN 81)",
+     "context_reason": "The image depicts the official keel-laying ceremony for the USS Doris Miller, featuring participants with welding equipment and event branding, directly corresponding to the story.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-05-evening/D1.jpg"
+    }
+   }
+  },
   "2026-12-05-2000": {
    "date": "2026-12-05",
    "slot": "2000",
@@ -71674,418 +72880,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image directly depicts the aftermath of the drone strike described in the story, showing a damaged residential building with visible fire.",
      "dimensions": "630x360",
      "local_src": "img/2026-12-05-2000/A2.jpg"
-    }
-   }
-  },
-  "2026-12-05-evening": {
-   "date": "2026-12-05_evening",
-   "doc_id": "2026-12-05-evening",
-   "title_suffix": "evening",
-   "wstart": "2026-12-05T15:01:00Z",
-   "wend": "2026-12-05T18:55:00Z",
-   "items": [
-    {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "UPDATE",
-      "CONFIRMED"
-     ],
-     "country": "Russia / Ukraine",
-     "countryHe": "רוסיה / אוקראינה",
-     "type": "Strategic Strike Aviation / BDA",
-     "typeHe": "תעופה אסטרטגית / הערכת נזקי תקיפה",
-     "date": "2026-12-05",
-     "h": {
-      "en": "Satellite Imagery Confirms Three Kinzhal-Carrying MiG-31I Jets and One Su-34 Destroyed at Russia's Savasleyka Airbase",
-      "he": "צילומי לוויין מאשרים השמדת שלושה מטוסי MiG-31I נושאי Kinzhal ומטוס Su-34 בבסיס Savasleyka ברוסיה"
-     },
-     "what": {
-      "en": "Commercial satellite imagery published December 5 (reported by Ukrainska Pravda at 15:24Z and Militarnyi at 16:34Z, citing Ukrainian OSINT group Absolutely Reliable Source) confirmed severe hangar fire damage from Ukraine's November 25 drone strike on Russia's Savasleyka airfield in Nizhny Novgorod Oblast. Objective imagery analysis assessed that three MiG-31I jets and one Su-34 fighter-bomber were destroyed inside the burned hangars, while a second Su-34 was damaged. The MiG-31I is a specialized Kh-47M2 Kinzhal aeroballistic missile carrier equipped with an automated trajectory and launch-control suite.",
-      "he": "צילומי לוויין מסחריים שפורסמו ב-5 בדצמבר (Ukrainska Pravda ב-‪15:24Z‬ ו-Militarnyi ב-‪16:34Z‬, לפי קבוצת ה-OSINT האוקראינית Absolutely Reliable Source) אישרו שריפות והרס נרחב בהאנגרים בבסיס חיל האוויר הרוסי Savasleyka במחוז ניז׳ני נובגורוד בעקבות תקיפת הכטב״מים האוקראינית ב-25 בנובמבר. לפי ניתוח התצלומים הושמדו בהאנגרים שלושה מטוסי MiG-31I ומטוס קרב-הפצצה Su-34 אחד, ומטוס Su-34 נוסף נפגע. דגם ה-MiG-31I משמש כפלטפורמת שיגור אווירית לטיל האירו-בליסטי Kh-47M2 Kinzhal עם מערכת הנחיה ושיגור אוטומטית."
-     },
-     "figs": {
-      "en": "Location: Savasleyka Airbase, Nizhny Novgorod Oblast, Russia. Strike date: Nov 25, 2026; satellite BDA released: Dec 5, 2026 (15:24Z–16:34Z). Confirmed losses: 3x MiG-31I (Kinzhal carrier) + 1x Su-34 destroyed; 1x Su-34 damaged (vs. earlier Ukrainian General Staff claim of 3 MiG-31s and 2 Su-34s). Estimated Su-34 export price: ~USD 50M.",
-      "he": "מיקום: בסיס חיל האוויר Savasleyka, מחוז ניז׳ני נובגורוד, רוסיה. תאריך התקיפה: ‪2026-11-25‬; פרסום אימות הלוויין: ‪2026-12-05 15:24Z–16:34Z‬. אבידות מאומתות: ‏3 מטוסי MiG-31I (נושאי Kinzhal) + מטוס Su-34 אחד שהושמדו ו-Su-34 נוסף שנפגע. שווי ייצוא מוערך של Su-34: כ-‏USD 50M."
-     },
-     "why": {
-      "en": "Attrition of three scarce MiG-31I launch platforms in hardened/covered hangars directly reduces Russian Long-Range Aviation's operational Kinzhal launch capacity and highlights continued Ukrainian deep-strike effectiveness against strategic airfields.",
-      "he": "שחיקת שלושה מטוסי MiG-31I נדירים בתוך האנגרים מצמצמת ישירות את זמינות פלטפורמות השיגור האוויריות של טילי Kinzhal בידי רוסיה וממחישה את יכולת התקיפה העמוקה של אוקראינה נגד בסיסי אוויר אסטרטגיים."
-     },
-     "israel": {
-      "en": "Underscores the vulnerability of high-value strike aircraft in non-dispersed hangars to long-range one-way attack drones, reinforcing Israeli Air Force hardened-shelter and counter-UAS base-defense priorities.",
-      "he": "מחדד את פגיעותם של כלי טיס אסטרטגיים בהאנגרים לתקיפות כטב״מים ארוכי-טווח, ומחזק את חשיבות המיגון והגנת הבסיסים מפני כטב״מים בחיל האוויר."
-     },
-     "src": [
-      {
-       "t": "Ukrainska Pravda",
-       "u": "https://www.pravda.com.ua/eng/news/2026/12/05/8066224/"
-      },
-      {
-       "t": "Militarnyi",
-       "u": "https://militarnyi.com/en/news/russia-loses-three-mig-31i-and-su-34-savasleyka-airbase/"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED across two independent live HTTP 200 sources (Ukrainska Pravda 15:24Z & Militarnyi 16:34Z) publishing commercial satellite BDA imagery.",
-      "he": "מאומת מול שני מקורות HTTP 200 חיים ועצמאיים (Ukrainska Pravda ‪15:24Z‬ ו-Militarnyi ‪16:34Z‬) המפרסמים צילומי לוויין."
-     },
-     "s": {
-      "en": "Satellite imagery published Dec 5 confirmed Ukraine's strike on Savasleyka airbase destroyed three Kinzhal-carrying MiG-31I jets and one Su-34 while damaging another Su-34.",
-      "he": "צילומי לוויין שפורסמו ב-5 בדצמבר אישרו כי התקיפה האוקראינית בבסיס Savasleyka השמידה שלושה מטוסי MiG-31I נושאי Kinzhal ומטוס Su-34 וגרמה נזק ל-Su-34 נוסף."
-     },
-     "photo": "img/j/B1.jpg",
-     "geo": {
-      "lat": 55.5574,
-      "lng": 37.5866,
-      "label_en": "Russia (Moscow / MoD)",
-      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-05-evening__b1",
-       "name_en": "Strategic Strike Aviation / BDA",
-       "name_he": "תעופה אסטרטגית / הערכת נזקי תקיפה",
-       "manufacturer": "Russia / Ukraine",
-       "country": "Russia / Ukraine",
-       "category_en": "Aerial & Uncrewed Platform",
-       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
-       "specs_en": "Location: Savasleyka Airbase, Nizhny Novgorod Oblast, Russia. Strike date: Nov 25, 2026; satellite BDA released: Dec 5, 2026 (15:24Z–16:34Z). Confirmed losses: 3x MiG-31I (Kinzhal carrier) + 1x Su-34 destroyed; 1x Su-34 damaged (vs. earlier Ukrainian General Staff claim of 3 MiG-31s and 2 Su-34s). Estimated Su-34 export price: ~USD 50M.",
-       "specs_he": "מיקום: בסיס חיל האוויר Savasleyka, מחוז ניז׳ני נובגורוד, רוסיה. תאריך התקיפה: ‪2026-11-25‬; פרסום אימות הלוויין: ‪2026-12-05 15:24Z–16:34Z‬. אבידות מאומתות: ‏3 מטוסי MiG-31I (נושאי Kinzhal) + מטוס Su-34 אחד שהושמדו ו-Su-34 נוסף שנפגע. שווי ייצוא מוערך של Su-34: כ-‏USD 50M."
-      }
-     ],
-     "update_of": {
-      "edition": "2026-11-25",
-      "id": "B4",
-      "uid": "2026-11-25__B4",
-      "date": "2026-11-25",
-      "h": {
-       "en": "Ukraine strikes Russia's Savasleyka Airbase, damaging three MiG-31 (Kinzhal-capable) interceptors and two Su-34s",
-       "he": "אוקראינה תקפה את בסיס סבאסלייקה ברוסיה: שלושה מטוסי MiG-31 (נושאי קינז'אל) ושני Su-34 נפגעו"
-      },
-      "prev_summary": {
-       "en": "Ukraine reported long-range strikes on Russia's Savasleyka Airbase that damaged several MiG-31 and Su-34 aircraft.",
-       "he": "אוקראינה דיווחה על תקיפות ארוכות טווח בבסיס האוויר הרוסי סבאסלייקה שגרמו נזק למספר מטוסי מיג-31 וסוחוי-34."
-      },
-      "new_info": {
-       "en": "Satellite imagery confirmed the destruction of three MiG-31I jets and one Su-34, providing definitive battle damage assessment.",
-       "he": "צילומי לוויין אישרו את השמדתם של שלושה מטוסי מיג-31I ומטוס סוחוי-34 אחד, ובכך סיפקו הערכת נזק סופית לזירה."
-      }
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "USA",
-     "countryHe": "ארה״ב",
-     "type": "Nuclear Aircraft Carrier / Shipbuilding",
-     "typeHe": "נושאת מטוסים גרעינית / בנייה ימית",
-     "date": "2026-12-05",
-     "h": {
-      "en": "U.S. Navy & HII Lay Keel for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81)",
-      "he": "הצי האמריקאי ו-HII הניחו את השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת Ford — USS Doris Miller (CVN 81)"
-     },
-     "what": {
-      "en": "At 16:00Z (11:00 AM EST) on December 5, 2026, HII's Newport News Shipbuilding division hosted the formal keel-laying ceremony for the future Gerald R. Ford-class nuclear-powered aircraft carrier USS Doris Miller (CVN 81) in Newport News, Virginia (HII event portal; corroborated by U.S. Navy press release Article 4669516, though navy.mil returned HTTP 403 to automated verification). Performing the duties of Under Secretary of the Navy William F. Mahan served as guest speaker as ship sponsors Taya Miller and Charlene Austin chalked their initials onto steel plates embossed and welded onto the keel.",
-      "he": "בשעה ‪16:00Z‬ (‪11:00 EST‬) ב-5 בדצמבר 2026 קיימה מספנת Newport News Shipbuilding של חברת HII בווירג׳יניה את טקס הנחת השדרית הרשמי של נושאת המטוסים הגרעינית העתידית USS Doris Miller (CVN 81), הרביעית בסדרת Gerald R. Ford (אתר האירוע של HII; אומת במקביל בהודעת הצי האמריקאי 4669516 שהחזירה HTTP 403 בבדיקה אוטומטית). ממלא מקום תת-מזכיר הצי ויליאם מהאן נשא דברים, והספונסריות טאיה מילר ושרלין אוסטין חתמו בגיר על לוחות פלדה שרותכו לשדרית האונייה."
-     },
-     "figs": {
-      "en": "Platform: Future USS Doris Miller (CVN 81), fourth Gerald R. Ford-class nuclear aircraft carrier. Builder: HII Newport News Shipbuilding (Virginia). Ceremony: Dec 5, 2026, 16:00Z (11:00 AM EST). Sponsors: Taya Miller & Charlene Austin; Speaker: William F. Mahan (Performing the Duties of Under Secretary of the Navy).",
-      "he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬.",
-      "seller": "HII",
-      "buyer": "U.S. Navy",
-      "item": "CVN 81 Aircraft Carrier"
-     },
-     "why": {
-      "en": "Marks a major shipbuilding milestone in the two-carrier CVN 80/81 block buy sustaining U.S. Navy nuclear carrier force structure into the 2030s, while putting earlier renaming speculation to rest.",
-      "he": "מהווה אבן דרך מרכזית בתוכנית הרכש הדו-אונייתית (CVN 80/81) לשימור צי נושאות המטוסים הגרעיניות של ארה״ב לעשור הבא."
-     },
-     "israel": {
-      "en": "No direct implication.",
-      "he": "אין השלכה ישירה."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/"
-      },
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/u-s-navys-newest-ford-class-aircraft-carrier-doris-miller-begins-to-take-shape-with-delivery-set-for-2032/"
-      },
-      {
-       "t": "Naval Technology",
-       "u": "https://www.naval-technology.com/news/doris-miller-hii-keel/"
-      },
-      {
-       "t": "HII (CVN 81 Keel Laying Event)",
-       "u": "https://www.hii.com/events/cvn81"
-      },
-      {
-       "t": "sentdefender",
-       "u": "https://x.com/sentdefender/status/2129771804386607466"
-      }
-     ],
-     "note": {
-      "en": "UNCONFIRMED — single source (1 live HTTP 200 URL at HII.com; official U.S. Navy release Article 4669516 returned HTTP 403 to automated GET verification). No photo attached (HII event page contains only a graphic logo).",
-      "he": "לא מאומת — מקור יחיד (קישור HTTP 200 חי אחד ב-HII.com; הודעת הצי האמריקאי 4669516 החזירה HTTP 403 לבדיקה אוטומטית). ללא תמונה (דף האירוע הכיל לוגו גרפי בלבד)."
-     },
-     "s": {
-      "en": "HII's Newport News Shipbuilding and the U.S. Navy laid the keel for the fourth Gerald R. Ford-class nuclear aircraft carrier, future USS Doris Miller (CVN 81), at 16:00Z on Dec 5.",
-      "he": "חברת HII והצי האמריקאי קיימו ב-5 בדצמבר (‪16:00Z‬) את טקס הנחת השדרית של נושאת המטוסים הגרעינית הרביעית מסדרת Ford — USS Doris Miller (CVN 81)."
-     },
-     "geo": {
-      "lat": 39.0969,
-      "lng": -77.0031,
-      "label_en": "United States (Pentagon / DoD)",
-      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-05-evening__d1",
-       "name_en": "Nuclear Aircraft Carrier / Shipbuilding",
-       "name_he": "נושאת מטוסים גרעינית / בנייה ימית",
-       "manufacturer": "USA",
-       "country": "USA",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "Platform: Future USS Doris Miller (CVN 81), fourth Gerald R. Ford-class nuclear aircraft carrier. Builder: HII Newport News Shipbuilding (Virginia). Ceremony: Dec 5, 2026, 16:00Z (11:00 AM EST). Sponsors: Taya Miller & Charlene Austin; Speaker: William F. Mahan (Performing the Duties of Under Secretary of the Navy).",
-       "specs_he": "פלטפורמה: ‏USS Doris Miller (CVN 81), נושאת המטוסים הגרעינית הרביעית מסדרת Gerald R. Ford. מספנה: ‏HII Newport News Shipbuilding, וירג׳יניה. מועד הטקס: ‪2026-12-05 16:00Z‬."
-      }
-     ],
-     "merged_count": 5,
-     "merged_from": [
-      "2026-12-06-0000",
-      "2026-12-06-0400",
-      "2026-12-07-0500",
-      "2026-12-08-0100"
-     ],
-     "_all_countries": [
-      "us"
-     ],
-     "_merged_facts": [
-      "HII's Newport News Shipbuilding and the U.S. Navy laid the keel for the fourth Gerald R. Ford-class nuclear aircraft carrier, future USS Doris Miller (CVN 81), at 16:00Z on Dec 5.",
-      "HII's Newport News Shipbuilding officially laid the keel for the future USS Doris Miller (CVN 81) on December 5, 2026. The vessel is scheduled for delivery to the U.S. Navy in 2032.",
-      "The keel-laying ceremony marks a major construction milestone for the fourth Gerald R. Ford-class carrier. The ship is named after Doris Miller, a U.S. Navy sailor who received the Navy Cross for his actions during the attack on Pearl Harbor."
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "HII Lays Keel for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81)",
-        "he": "HII הניחה את השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת פורד, USS Doris Miller (CVN 81)."
-       },
-       "t": "Naval News",
-       "edition": "2026-12-06-0000"
-      },
-      {
-       "h": {
-        "en": "U.S. Navy Lays Keel for Future USS Doris Miller (CVN 81)",
-        "he": "צי ארה״ב הניח את השדרית לנושאת המטוסים העתידית USS Doris Miller (CVN 81)."
-       },
-       "t": "sentdefender",
-       "edition": "2026-12-07-0500"
-      },
-      {
-       "h": {
-        "en": "HII Lays Keel for Future USS Doris Miller (CVN 81)",
-        "he": "חברת HII הניחה את השדרית לנושאת המטוסים העתידית USS Doris Miller (CVN 81)"
-       },
-       "t": "Naval Technology",
-       "edition": "2026-12-08-0100"
-      }
-     ]
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "std",
-     "tier": "brief",
-     "statuses": [
-      "UNCONFIRMED"
-     ],
-     "country": "India",
-     "countryHe": "הודו",
-     "type": "Naval EOD / Armoured Support Vehicle",
-     "typeHe": "סילוק פצצות ימי / רכב ממוגן",
-     "date": "2026-12-05",
-     "h": {
-      "en": "Briefly noted (Country Focus — India / UNCONFIRMED): Indian Navy EOD Unit Observed Operating Modified Bharat Forge Kalyani M4 Armoured Vehicle (ERCCV)",
-      "he": "בקצרה (מיקוד מדינה — הודו / לא מאומת): יחידת EOD של הצי ההודי תועדה מפעילה רכב ממוגן Kalyani M4 (ERCCV) מותאם"
-     },
-     "what": {
-      "en": "Reported December 5 (15:40Z) by IDRW, street imagery surfaced showing an Indian Navy Explosive Ordnance Disposal (EOD) / Clearance Diving unit operating a desert-tan Bharat Forge / Kalyani M4 4x4 armoured vehicle stenciled 'ERCCV' and 'CCDT(V)'. While the M4 is widely operated by the Indian Army, the sighting highlights naval adoption for coastal UXO and mine-response missions; vehicle count and specific modifications were not disclosed.",
-      "he": "לפי דיווח IDRW מ-5 בדצמבר (‪15:40Z‬), תועד רכב שטח ממוגן מסוג Kalyani M4 (מתוצרת Bharat Forge) בשירות יחידת סילוק פצצות וצלילה (EOD / CCDT(V)) של הצי ההודי עם הכיתוב ERCCV. הממצא מצביע על הרחבת השימוש בפלטפורמת M4 מהצבא היבשתי גם לצורכי סילוק נפלים ומוקשים של הצי, אך היקף הכלים וההתאמות המדויקות טרם נמסרו."
-     },
-     "figs": {
-      "en": "Country Focus: India • Operator: Indian Navy EOD / Clearance Diving Team (CCDT(V)) • Platform: Bharat Forge Kalyani M4 (ERCCV variant) • Report time: Dec 5, 2026 (15:40Z).",
-      "he": "מיקוד מדינה: הודו • מפעיל: יחידת ‏EOD / CCDT(V) של הצי ההודי • פלטפורמה: ‏Bharat Forge Kalyani M4 (ERCCV) • דיווח: ‪2026-12-05 15:40Z‬."
-     },
-     "why": {
-      "en": "Briefly noted in the digest under Country Focus (India) as an unconfirmed single-source naval support platform sighting without procurement numbers or technical specifications.",
-      "he": "סוקר בקצרה במסגרת מיקוד הודו כתצפית לא מאומתת ממקור יחיד של כלי סיוע ימי ללא נתוני רכש."
-     },
-     "israel": {
-      "en": "No direct implication.",
-      "he": "אין השלכה ישירה."
-     },
-     "src": [
-      {
-       "t": "IDRW",
-       "u": "https://idrw.org/indian-navy-eod-kalyani-m4-armoured-vehicle/"
-      }
-     ],
-     "note": {
-      "en": "UNCONFIRMED — single source (1 live HTTP 200 defense blog report).",
-      "he": "לא מאומת — מקור יחיד (דיווח HTTP 200 יחיד ב-IDRW)."
-     },
-     "s": {
-      "en": "IDRW reported Dec 5 (15:40Z) that imagery shows an Indian Navy EOD unit operating a modified Bharat Forge Kalyani M4 armoured vehicle marked 'ERCCV'.",
-      "he": "אתר IDRW דיווח ב-5 בדצמבר (‪15:40Z‬) על תיעוד רכב ממוגן Kalyani M4 מותאם בסימון ERCCV בשירות יחידת ה-EOD של הצי ההודי."
-     },
-     "photo": "img/j/D2.jpg",
-     "geo": {
-      "lat": 28.6392,
-      "lng": 77.264,
-      "label_en": "India (DRDO / New Delhi)",
-      "label_he": "הודו (DRDO / ניו דלהי)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-05-evening__d2",
-       "name_en": "Naval EOD / Armoured Support Vehicle",
-       "name_he": "סילוק פצצות ימי / רכב ממוגן",
-       "manufacturer": "India",
-       "country": "India",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "Country Focus: India • Operator: Indian Navy EOD / Clearance Diving Team (CCDT(V)) • Platform: Bharat Forge Kalyani M4 (ERCCV variant) • Report time: Dec 5, 2026 (15:40Z).",
-       "specs_he": "מיקוד מדינה: הודו • מפעיל: יחידת ‏EOD / CCDT(V) של הצי ההודי • פלטפורמה: ‏Bharat Forge Kalyani M4 (ERCCV) • דיווח: ‪2026-12-05 15:40Z‬."
-      }
-     ]
-    }
-   ],
-   "digest": {
-    "bluf": {
-     "en": [
-      "Satellite BDA Confirms Three Kinzhal-Carrying MiG-31I Jets & One Su-34 Destroyed at Savasleyka (HIGH PRIORITY / CONFIRMED): Commercial satellite imagery published Dec 5 (Ukrainska Pravda 15:24Z; Militarnyi 16:34Z) confirmed hangar fires from Ukraine's Nov 25 strike at Savasleyka airbase destroyed three MiG-31I aeroballistic missile carriers and one Su-34 while damaging a second Su-34 (B1).",
-      "Saudi-Led Coalition Strikes Sanaa Fuel Facility & Six Yemeni Governorates; Houthis Threaten Riyadh Landmarks (HIGH PRIORITY / UPDATE / CONFIRMED): Updating today's main-run C2, Coalition jets hit the Al-Sabahah central fuel station in western Sanaa and targets across six governorates after issuing evacuation warnings (Anadolu Agency 16:30Z; Xinhua; House of Saud 15:47Z), prompting Houthi threats against Riyadh's Al-Faisaliah Tower and Saudi Aramco HQ (C1).",
-      "Keel Laid for Fourth Ford-Class Nuclear Aircraft Carrier Future USS Doris Miller (CVN 81) (HIGH PRIORITY / UNCONFIRMED — single HTTP 200 URL): HII's Newport News Shipbuilding hosted the ceremonial keel laying for CVN 81 at 16:00Z on Dec 5 (HII; corroborated by Navy.mil Article 4669516, HTTP 403 to curl), welding sponsors Taya Miller and Charlene Austin's initial plates onto the keel (D1).",
-      "Berdiansk Rubicon UAV Base Strike Update & Country Focus India (Briefly Noted): Operational Command South released thermal UAV strike footage and OSINT geolocation confirming destruction of Russia's Rubicon command post and drone depot at Berdiansk's Berizka resort and Ruta hotel (Militarnyi 16:59Z, updating main-run B6) (B2), while IDRW (15:40Z) published imagery of an Indian Navy EOD unit operating a modified Kalyani M4 armoured vehicle (ERCCV) (D2)."
-     ],
-     "he": [
-      "צילומי לוויין מאשרים השמדת שלושה מטוסי MiG-31I נושאי Kinzhal ומטוס Su-34 בבסיס Savasleyka ברוסיה (עדיפות גבוהה / מאומת): תצלומי לוויין שפורסמו ב-5 בדצמבר (Ukrainska Pravda ‪15:24Z‬; Militarnyi ‪16:34Z‬) אישרו שריפות בהאנגרים והשמדת שלושה מטוסי MiG-31I, מטוס Su-34 אחד ופגיעה ב-Su-34 נוסף מתקיפת 25 בנובמבר (ב1).",
-      "הקואליציה בהובלת סעודיה תקפה את מאגר הדלק Al-Sabahah בצנעא ושישה מחוזות בתימן; החות׳ים איימו על ריאד (עדיפות גבוהה / עדכון / מאומת): בהמשך לפריט C2 של הבוקר, מטוסי הקואליציה תקפו את תחנת הדלק המרכזית ב-Al-Sabahah ומטרות בשישה מחוזות לאחר התראות פינוי (Anadolu Agency ‪16:30Z‬; Xinhua; House of Saud ‪15:47Z‬), והחות׳ים איימו לתקוף את מגדל אל-פייסליה ומטה ארמקו בריאד (ג1).",
-      "הונחה השדרית לנושאת המטוסים הגרעינית הרביעית מסדרת Ford — USS Doris Miller (CVN 81) (עדיפות גבוהה / לא מאומת — קישור HTTP 200 יחיד): מספנת Newport News של HII קיימה ב-‪16:00Z‬ טקס הנחת שדרית רשמי (HII; אומת במקביל בהודעת Navy.mil מספר 4669516 שהחזירה HTTP 403 לבדיקה אוטומטית) (ד1).",
-      "עדכון תקיפת בסיס הכטב״מים Rubicon בברדיאנסק ומיקוד הודו (בקצרה): פיקוד דרום האוקראיני פרסם תיעוד תקיפה תרמי ואימות מיקום להשמדת מפקדת ומחסני Rubicon באתר הנופש Berizka ומלון Ruta (Militarnyi ‪16:59Z‬, עדכון ל-B6 הבוקר) (ב2), ובמקביל פרסם IDRW (‪15:40Z‬) תיעוד של יחידת EOD בצי ההודי עם רכב Kalyani M4 מותאם (ERCCV) (ד2)."
-     ]
-    }
-   },
-   "notes": {
-    "en": [
-     "This evening digest covers open-source defense disclosures between 2026-12-05T15:01:00Z and 2026-12-05T18:55:00Z on 5 December 2026. All cited URLs passed live HTTP 200 GET verification via verify_digest_integrity.py --strict --min-items 5. Gmail MCP lacked an OAuth token in this session (matching the main run). Items B1 (Savasleyka MiG-31I/Su-34 satellite BDA via Ukrainska Pravda and Militarnyi), B2 (Berdiansk Rubicon strike update via Ukrinform and Militarnyi), and C1 (Saudi-led Coalition Sanaa Al-Sabahah airstrikes & Houthi Riyadh threats via Anadolu Agency, Xinhua, and House of Saud) are CONFIRMED across two or more live HTTP 200 sources. Item D1 (USS Doris Miller CVN 81 keel laying via HII.com) is tagged UNCONFIRMED (single live HTTP 200 URL; official U.S. Navy release Article 4669516 returned HTTP 403 to automated GET) and carries no image because the HII event page only carried a graphic logo. Item D2 (Indian Navy EOD Kalyani M4 ERCCV via IDRW) is tagged UNCONFIRMED (single HTTP 200 source). Four authentic source photos are embedded (B1, B2, C1, D2). All currency values use ISO notation (no dollar-sign character)."
-    ],
-    "he": [
-     "מהדורת ערב זו מכסה פרסומי ביטחון וטכנולוגיה ממקורות גלויים בין השעות ‪2026-12-05T15:01:00Z‬ ל-‪2026-12-05T18:55:00Z‬ ב-5 בדצמבר 2026. כל הקישורים המצוטטים עברו אימות HTTP 200 חי באמצעות verify_digest_integrity.py --strict --min-items 5. חיבור Gmail MCP לא היה מאומת בסשן זה (בדומה למהדורה הראשית). פריטים ב1 (אימות לווייני להשמדת מטוסי MiG-31I ו-Su-34 ב-Savasleyka דרך Ukrainska Pravda ו-Militarnyi), ב2 (עדכון תקיפת בסיס Rubicon בברדיאנסק דרך Ukrinform ו-Militarnyi) ו-ג1 (תקיפות הקואליציה במאגר הדלק Al-Sabahah בצנעא ובשישה מחוזות ואיומי החות׳ים על ריאד דרך Anadolu Agency, Xinhua ו-House of Saud) מאומתים מול שני מקורות HTTP 200 חיים או יותר. פריט ד1 (הנחת השדרית של USS Doris Miller CVN 81 דרך HII.com) מסומן כלא מאומת (קישור HTTP 200 יחיד; הודעת הצי האמריקאי 4669516 החזירה HTTP 403 בבדיקה אוטומטית) ומוגש ללא תמונה מאחר שדף האירוע הכיל לוגו גרפי בלבד. פריט ד2 (רכב Kalyani M4 ERCCV בשירות יחידת EOD של הצי ההודי דרך IDRW) מסומן כלא מאומת (מקור HTTP 200 יחיד). ארבעה תצלומי מקור אותנטיים הוטמעו (ב1, ב2, ג1, ד2). כל הסכומים מוצגים בסימון מטבע תקני (ללא סימן דולר)."
-    ]
-   },
-   "runnotes": {
-    "en": [
-     "Defense Digest [AGY] Evening Run. Window covered: 2026-12-05T15:01:00Z – 2026-12-05T18:55:00Z. Reader profile applied: 3 full items, 2 briefly noted.",
-     "Country focus: Germany 0, UAE 0, Azerbaijan 0, Singapore 0, India 1 (D2), Morocco 0.",
-     "Watchdog check: Today's main [AGY] log verified in Drive (14nJ6vBbHLz-XmPjlGOIQtePpubm6uNvR — Defense Digest Log [AGY] run 2026-12-05T15:01Z) and main Telegram delivery confirmed complete in scripts/out/telegram_sent_2026-12-05.json & digest/2026-12-05/run.json (2026-12-05T15:27Z via send_telegram.py). Minimum search gate satisfied: 29 targeted web queries, 38 RSS feeds (28 reachable) and 25 official/prime/trade listing sweeps, 46-account X harvest (19 tweets in window; @wwwmodgovaz failed ID resolution and mod.gov.az / azertag.az / trend.az were checked directly), and Gmail lead check attempted (unauthenticated OAuth). Pre-window / already-covered items excluded (ESUT Hensoldt SferiRec Nov 30 PR; DIE Patriot IBCS Dec 4 LANDEURO; TWZ/Defence Blog F-16 & Corsair USV pickups covered in main-run B1/D2; TurDef TCG Istanbul SIPER 1-D Dec 4; India BEML SPMB Dec 3; Singapore 143/26 commissioning parade; SpaceX NROL-132 scheduled 19:48Z post-window) and logged in state/carry_over.json. All URLs verified HTTP 200; 4 authentic source photos embedded (B1, B2, C1, D2)."
-    ],
-    "he": [
-     "מהדורת ערב [AGY]. חלון זמן מכוסה: ‪2026-12-05T15:01:00Z – 2026-12-05T18:55:00Z‬. פרופיל קורא יושם: 3 פריטים מלאים, 2 בקצרה.",
-     "מיקוד מדינות: גרמניה 0, איחוד האמירויות 0, אזרבייג׳ן 0, סינגפור 0, הודו 1 (ד2), מרוקו 0.",
-     "בדיקת Watchdog: יומן [AGY] הראשי להיום אומת בדרייב (14nJ6vBbHLz-XmPjlGOIQtePpubm6uNvR) ומסירת הטלגרם הראשית אומתה כהושלמה (15:27Z). שער החיפוש המינימלי הושלם: 29 שאילתות חיפוש ממוקדות, סריקת 38 הזנות RSS ו-25 דפי שער רשמיים ומסחריים, סריקת 46 חשבונות X (19 ציוצים בחלון ובדיקה ישירה של מקורות אזרבייג׳ן) וניסיון בדיקת Gmail. כל הקישורים אומתו HTTP 200; ארבעה תצלומי מקור אותנטיים הוטמעו (ב1, ב2, ג1, ד2)."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Track post-evening SpaceX Falcon 9 NROL-132 launch outcome (window opening 19:48Z Dec 5 from SLC-4E Vandenberg) for next main run.",
-     "Monitor Russian Aerospace Forces Kinzhal/MiG-31I sortie adjustments after Savasleyka hangar BDA (B1) and any further Rubicon/Berdiansk BDA (B2).",
-     "Track Red Sea / Arabian Peninsula escalation following Coalition strikes on Sanaa Al-Sabahah fuel depot & six governorates and Houthi threats against Riyadh Aramco HQ and Al-Faisaliah Tower (C1).",
-     "Follow U.S. Navy / CENTCOM official findings on the Hormuz F-16 loss & Saronic Corsair #323 claim, and HII Newport News CVN 81 construction milestones (D1)."
-    ],
-    "he": [
-     "מעקב אחר תוצאות שיגור NROL-132 על גבי Falcon 9 של SpaceX (חלון השיגור נפתח ב-‪19:48Z‬ ב-5 בדצמבר מוונדנברג).",
-     "מעקב אחר היערכות כוחות האוויר הרוסיים ומערך ה-MiG-31I/Kinzhal בעקבות אימות הפגיעה ב-Savasleyka (ב1) והתפתחויות בזירת הכטב״מים בברדיאנסק (ב2).",
-     "מעקב אחר ההסלמה בין הקואליציה הסעודית לחות׳ים לאחר תקיפת מאגר הדלק Al-Sabahah בצנעא ושישה מחוזות ואיומי החות׳ים על מטה ארמקו ומגדל אל-פייסליה בריאד (ג1).",
-     "מעקב אחר ממצאי החקירה של הצי האמריקאי ו-CENTCOM בפרשת אובדן ה-F-16 והכט״ם הימי Corsair #323, ואבני דרך בבניית CVN 81 (ד1)."
-    ]
-   },
-   "docs": {
-    "en": "https://docs.google.com/document/d/1SKlRo55ULcUpdUZrMbVtWG1KC-bZIeHksCz5uKa_pUM/edit",
-    "he": "https://docs.google.com/document/d/1sJSdJB4td9d4-PSrDf9duwh1UneWHD84LmsROgCeZe4/edit"
-   },
-   "pdf_ids": {
-    "Defense_Tech_Digest_2026-12-05_evening_AGY_EN.pdf": "1Kubd4ZBEFglYpKNfkK6ANf7yDlyWwd9j",
-    "Defense_Tech_Digest_2026-12-05_evening_AGY_HE.pdf": "1pSsZ-CiMtDIaR2jlGeGJY2Z-icFZcXrN",
-    "Defense_Team_Brief_2026-12-05_evening_AGY_EN.pdf": "17KKf4f8SbZDqqguyjDhovkgXmLNBf0en",
-    "Defense_Team_Brief_2026-12-05_evening_AGY_HE.pdf": "1jMgUN0tJ_egDBlZOnkOogwEmSwY1u4eP"
-   },
-   "photos": {
-    "B1": {
-     "file": "B1.jpg",
-     "url": "https://militarnyi.com/en/news/russia-loses-three-mig-31i-and-su-34-savasleyka-airbase/",
-     "outlet": "Militarnyi",
-     "caption_en": "Commercial satellite imagery published Dec. 5 showing burned-out aircraft hangars and a parked Su-34 at Russia's Savasleyka airfield following Ukraine's Nov. 25 strike.",
-     "caption_he": "תצלום לוויין מסחרי שפורסם ב-5 בדצמבר ומתעד האנגרים שרופים ומטוס Su-34 בבסיס Savasleyka ברוסיה בעקבות התקיפה האוקראינית ב-25 בנובמבר.",
-     "credit_en": "Satellite image: Absolutely Reliable Source, via Militarnyi",
-     "credit_he": "תצלום לוויין: Absolutely Reliable Source, דרך Militarnyi",
-     "local_src": "img/2026-12-05-evening/B1.jpg"
-    },
-    "B2": {
-     "file": "B2.jpg",
-     "url": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/",
-     "outlet": "Militarnyi",
-     "caption_en": "Thermal UAV camera frame released Dec. 5 by Ukraine's Operational Command South showing a strike on Russia's Rubicon drone unit base in occupied Berdiansk.",
-     "caption_he": "פריים תרמי ממצלמת כטב״ם שפרסם פיקוד דרום האוקראיני ב-5 בדצמבר, המתעד פגיעה בבסיס יחידת הכטב״מים הרוסית Rubicon בברדיאנסק הכבושה.",
-     "credit_en": "Video frame: Operational Command South, via Militarnyi",
-     "credit_he": "פריים וידאו: פיקוד דרום האוקראיני, דרך Militarnyi",
-     "local_src": "img/2026-12-05-evening/B2.jpg"
-    },
-    "C1": {
-     "file": "C1.jpg",
-     "url": "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-oil-facility-in-yemen-s-capital-sanaa/4149071",
-     "outlet": "Anadolu Agency",
-     "caption_en": "Damage and charred fuel tankers behind hazard tape at the Al-Sabahah central fuel station in western Sanaa following Saudi-led Coalition airstrikes on Dec. 5, 2026.",
-     "caption_he": "נזק ומכליות דלק שרופות מאחורי סרט סימון בתחנת הדלק המרכזית Al-Sabahah במערב צנעא לאחר תקיפות הקואליציה ב-5 בדצמבר 2026.",
-     "credit_en": "Photo: Anadolu Agency",
-     "credit_he": "צילום: סוכנות הידיעות אנאדולו (Anadolu Agency)",
-     "local_src": "img/2026-12-05-evening/C1.jpg"
-    },
-    "D2": {
-     "file": "D2.jpg",
-     "url": "https://idrw.org/indian-navy-eod-kalyani-m4-armoured-vehicle/",
-     "outlet": "IDRW",
-     "caption_en": "Indian Navy EOD/Clearance Diving modified Bharat Forge Kalyani M4 armoured vehicle marked 'ERCCV' and 'CCDT(V)' observed in coastal service.",
-     "caption_he": "רכב ממוגן Bharat Forge Kalyani M4 מותאם עם הסימונים ERCCV ו-CCDT(V) של יחידת ה-EOD בצי ההודי.",
-     "credit_en": "Photo: via IDRW",
-     "credit_he": "צילום: דרך IDRW",
-     "local_src": "img/2026-12-05-evening/D2.jpg"
-    },
-    "D1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navys-newest-Ford-class-aircraft-carrier-Doris-Miller-begins-to-take-shape-with-delivery-set-for-2032-02.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Keel laying ceremony for CVN 81.",
-     "caption_he": "טקס הנחת השדרית עבור CVN 81.",
-     "credit_en": "Photo: Defence Industry Europe via Source",
-     "credit_he": "תמונה: Defence Industry Europe דרך מקור",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Ceremonial keel laying event for the future USS Doris Miller (CVN 81)",
-     "context_reason": "The image depicts the official keel-laying ceremony for the USS Doris Miller, featuring participants with welding equipment and event branding, directly corresponding to the story.",
-     "dimensions": "1200x800",
-     "local_src": "img/2026-12-05-evening/D1.jpg"
     }
    }
   },
@@ -72623,175 +73417,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "Article photo matched keywords: bundeswehr",
      "dimensions": "696x392",
      "local_src": "img/2026-12-05-1800/C5.jpg"
-    }
-   }
-  },
-  "2026-12-05-1700": {
-   "date": "2026-12-05",
-   "slot": "1700",
-   "wstart": "2026-12-05T14:03:00Z",
-   "wend": "2026-12-05T15:03:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "Ukraine Updates Damage Assessment of Strikes on Russian Defense Plants in Nizhny Novgorod",
-      "General Atomics YFQ-42A Vengeance Fires First Air-to-Air Missile from Internal Bay",
-      "Chinese YJ-21E/S Air-Launched Ballistic Missile Emerges Ahead of Zhuhai Airshow",
-      "Dominion Dynamics to Build Drone Minehunter for Royal Canadian Navy"
-     ],
-     "he": [
-      "אוקראינה מעדכנת את הערכת הנזקים מתקיפת מפעלי הביטחון הרוסיים בניז׳ני נובגורוד",
-      "ה-YFQ-42A Vengeance של חברת General Atomics שיגר טיל אוויר-אוויר ראשון מתא חימוש פנימי",
-      "טיל בליסטי סיני לשיגור מהאוויר מדגם YJ-21E/S נחשף לקראת המפגן האווירי בז׳והאי",
-      "חברת Dominion Dynamics תבנה כלי שיט בלתי מאויש (כשב״ם) לציד מוקשים עבור הצי המלכותי הקנדי"
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "CONFLICT",
-      "UPDATE"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "type": "Strategic Strike",
-     "typeHe": "תקיפה אסטרטגית",
-     "h": {
-      "en": "Ukraine Updates Damage Assessment of Strikes on Russian Defense Plants in Nizhny Novgorod",
-      "he": "אוקראינה מעדכנת את הערכת הנזקים מתקיפת מפעלי הביטחון הרוסיים בניז׳ני נובגורוד"
-     },
-     "s": {
-      "en": "The Ukrainian General Staff confirmed significant damage to the Sverdlov explosives plant and the 53rd GRAU Arsenal. These facilities are critical for Russian long-range missile and artillery shell production.",
-      "he": "המטה הכללי האוקראיני אישר כי נגרם נזק משמעותי למפעל חומרי הנפץ סברדלוב ולארסנל ה-53 של ה-GRAU. מתקנים אלו קריטיים לייצור טילים ארוכי-טווח ופגזי ארטילריה רוסיים."
-     },
-     "what": {
-      "en": "Following a coordinated drone and missile operation, the Ukrainian General Staff provided updated intelligence on the destruction at the Ya. M. Sverdlov Plant and the 53rd Main Missile and Artillery Directorate (GRAU) Arsenal. The Sverdlov plant is one of Russia's largest manufacturers of industrial explosives and ammunition components, while the 53rd Arsenal serves as a primary storage and distribution hub for precision-guided munitions.",
-      "he": "בעקבות מבצע משולב של כטב״מים וטילים, המטה הכללי האוקראיני סיפק מודיעין מעודכן על ההרס במפעל י.מ. סברדלוב ובארסנל ה-53 של מינהל הטילים והארטילריה הראשי (GRAU). מפעל סברדלוב הוא אחד היצרנים הגדולים ברוסיה של חומרי נפץ תעשייתיים ורכיבי תחמושת, בעוד הארסנל ה-53 משמש כמרכז אחסון והפצה מרכזי לחימוש מונחה מדויק."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "N/A",
-      "item": "Strategic Industrial Facilities",
-      "val": "N/A",
-      "deal_date": "N/A",
-      "rep_date": "2026-12-05",
-      "en": "item: Strategic Industrial Facilities · rep_date: 2026-12-05",
-      "he": "מערכת/פרויקט: Strategic Industrial Facilities · דיווח: 2026-12-05"
-     },
-     "why": {
-      "en": "Targeting the industrial base directly degrades Russia's ability to sustain high-intensity fires and replenish missile stocks used in strategic bombing campaigns.",
-      "he": "פגיעה בבסיס התעשייתי פוגעת ישירות ביכולתה של רוסיה לקיים אש בעצימות גבוהה ולחדש את מלאי הטילים המשמשים במערכות הפצצה אסטרטגיות."
-     },
-     "israel": {
-      "en": "The methodology of deep strikes against munitions production hubs is closely studied by the IDF and Israeli intelligence for potential application against regional proxy supply chains.",
-      "he": "מתודולוגיית התקיפות בעומק נגד מרכזי ייצור תחמושת נלמדת מקרוב על ידי צה״ל וגורמי המודיעין הישראליים ליישום פוטנציאלי נגד שרשראות האספקה של שלוחיה של איראן באזור."
-     },
-     "src": [
-      {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4192016-general-staff-provides-update-on-strikes-against-two-key-russian-defense-industry-facilities-in-nizhny-novgorod-region.html"
-      }
-     ],
-     "geo": {
-      "lat": 56.238,
-      "lng": 43.455,
-      "label_en": "Dzerzhinsk, Nizhny Novgorod, Russia",
-      "label_he": "דזרז׳ינסק, ניז׳ני נובגורוד, רוסיה"
-     },
-     "systems": [
-      {
-       "name_en": "Long-range Attack Drones",
-       "name_he": "כטב״מי תקיפה לטווח ארוך",
-       "manufacturer": "Ukrainian Defense Industry",
-       "country": "Ukraine",
-       "category_en": "Unmanned Aerial Systems",
-       "category_he": "מערכות כלי טיס בלתי מאוישים",
-       "specs_en": "Range >1,000 km; precision guidance; low-observable profile.",
-       "specs_he": "טווח מעל 1,000 ק״מ; הנחיה מדויקת; חתימה נמוכה."
-      }
-     ],
-     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796467565-425.jpg",
-     "photo_outlet": "Ukrinform",
-     "photo_credit_en": "Photo: General Staff of the Armed Forces of Ukraine",
-     "photo_credit_he": "תמונה: המטה הכללי של צבא אוקראינה",
-     "photo_caption_en": "Satellite imagery and ground reports confirm damage to Russian munitions infrastructure.",
-     "photo_caption_he": "צילומי לוויין ודיווחים מהשטח מאשרים נזק לתשתית התחמושת הרוסית.",
-     "note": {
-      "en": "CONFLICT/UPDATE — Verified via cited open source(s).",
-      "he": "CONFLICT/UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full items, 0 briefly noted."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
-    ]
-   },
-   "watch": {
-    "en": [],
-    "he": []
-   },
-   "edition_key": "2026-12-05-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "C1": {
-     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796467565-425.jpg",
-     "outlet": "Ukrinform",
-     "caption_en": "Satellite imagery and ground reports confirm damage to Russian munitions infrastructure.",
-     "caption_he": "צילומי לוויין ודיווחים מהשטח מאשרים נזק לתשתית התחמושת הרוסית.",
-     "credit_en": "Photo: General Staff of the Armed Forces of Ukraine",
-     "credit_he": "תמונה: המטה הכללי של צבא אוקראינה",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 90,
-     "context_visual": "Nighttime industrial or urban scene with a large fire or explosion glow",
-     "context_reason": "The image depicts a significant fire or explosion at an industrial site, which is consistent with the reported Ukrainian drone strikes on Russian defense facilities.",
-     "dimensions": "630x360",
-     "local_src": "img/2026-12-05-1700/C1.jpg"
-    },
-    "C2": {
-     "url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
-     "outlet": "The War Zone",
-     "caption_en": "The YJ-21E/S missile displayed alongside a J-10 fighter, highlighting its tactical scale.",
-     "caption_he": "טיל ה-YJ-21E/S מוצג לצד מטוס קרב J-10, דבר המדגיש את התאמתו למשימות טקטיות.",
-     "credit_en": "Photo via Chinese Social Media",
-     "credit_he": "תמונה דרך הרשתות החברתיות בסין",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "YJ-21E/S air-launched ballistic missile mounted on a fighter aircraft",
-     "context_reason": "The image clearly shows the specific missile system mentioned in the headline and summary mounted on an aircraft, providing direct visual evidence for the story.",
-     "dimensions": "1600x900",
-     "local_src": "img/2026-12-05-1700/C2.jpg"
-    },
-    "D1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Dominion-Dynamics-to-build-drone-minehunter-for-Royal-Canadian-Navy-citing-lessons-from-Ukraine-and-Iran.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Concept art of the new Canadian uncrewed minehunting vessel.",
-     "caption_he": "הדמיית קונספט של כלי השיט הקנדי החדש לציד מוקשים ללא צוות.",
-     "credit_en": "Photo: Dominion Dynamics",
-     "credit_he": "תמונה: דומיניון דיינמיקס",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "Uncrewed surface vessel (USV) at sea",
-     "context_reason": "The image depicts a modern uncrewed surface vessel, which directly illustrates the subject matter of the article regarding a drone minehunter for the Royal Canadian Navy.",
-     "dimensions": "1200x630",
-     "local_src": "img/2026-12-05-1700/D1.jpg"
     }
    }
   },
@@ -74168,6 +74793,175 @@ window.DEFENSE_BRIEF_FEED = {
      "credit_en": "Photo: Philippine Coast Guard, via Inquirer",
      "credit_he": "צילום: משמר החופים הפיליפיני, דרך Inquirer",
      "local_src": "img/2026-12-05/D6.jpg"
+    }
+   }
+  },
+  "2026-12-05-1700": {
+   "date": "2026-12-05",
+   "slot": "1700",
+   "wstart": "2026-12-05T14:03:00Z",
+   "wend": "2026-12-05T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukraine Updates Damage Assessment of Strikes on Russian Defense Plants in Nizhny Novgorod",
+      "General Atomics YFQ-42A Vengeance Fires First Air-to-Air Missile from Internal Bay",
+      "Chinese YJ-21E/S Air-Launched Ballistic Missile Emerges Ahead of Zhuhai Airshow",
+      "Dominion Dynamics to Build Drone Minehunter for Royal Canadian Navy"
+     ],
+     "he": [
+      "אוקראינה מעדכנת את הערכת הנזקים מתקיפת מפעלי הביטחון הרוסיים בניז׳ני נובגורוד",
+      "ה-YFQ-42A Vengeance של חברת General Atomics שיגר טיל אוויר-אוויר ראשון מתא חימוש פנימי",
+      "טיל בליסטי סיני לשיגור מהאוויר מדגם YJ-21E/S נחשף לקראת המפגן האווירי בז׳והאי",
+      "חברת Dominion Dynamics תבנה כלי שיט בלתי מאויש (כשב״ם) לציד מוקשים עבור הצי המלכותי הקנדי"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFLICT",
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "Ukraine Updates Damage Assessment of Strikes on Russian Defense Plants in Nizhny Novgorod",
+      "he": "אוקראינה מעדכנת את הערכת הנזקים מתקיפת מפעלי הביטחון הרוסיים בניז׳ני נובגורוד"
+     },
+     "s": {
+      "en": "The Ukrainian General Staff confirmed significant damage to the Sverdlov explosives plant and the 53rd GRAU Arsenal. These facilities are critical for Russian long-range missile and artillery shell production.",
+      "he": "המטה הכללי האוקראיני אישר כי נגרם נזק משמעותי למפעל חומרי הנפץ סברדלוב ולארסנל ה-53 של ה-GRAU. מתקנים אלו קריטיים לייצור טילים ארוכי-טווח ופגזי ארטילריה רוסיים."
+     },
+     "what": {
+      "en": "Following a coordinated drone and missile operation, the Ukrainian General Staff provided updated intelligence on the destruction at the Ya. M. Sverdlov Plant and the 53rd Main Missile and Artillery Directorate (GRAU) Arsenal. The Sverdlov plant is one of Russia's largest manufacturers of industrial explosives and ammunition components, while the 53rd Arsenal serves as a primary storage and distribution hub for precision-guided munitions.",
+      "he": "בעקבות מבצע משולב של כטב״מים וטילים, המטה הכללי האוקראיני סיפק מודיעין מעודכן על ההרס במפעל י.מ. סברדלוב ובארסנל ה-53 של מינהל הטילים והארטילריה הראשי (GRAU). מפעל סברדלוב הוא אחד היצרנים הגדולים ברוסיה של חומרי נפץ תעשייתיים ורכיבי תחמושת, בעוד הארסנל ה-53 משמש כמרכז אחסון והפצה מרכזי לחימוש מונחה מדויק."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Strategic Industrial Facilities",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-12-05",
+      "en": "item: Strategic Industrial Facilities · rep_date: 2026-12-05",
+      "he": "מערכת/פרויקט: Strategic Industrial Facilities · דיווח: 2026-12-05"
+     },
+     "why": {
+      "en": "Targeting the industrial base directly degrades Russia's ability to sustain high-intensity fires and replenish missile stocks used in strategic bombing campaigns.",
+      "he": "פגיעה בבסיס התעשייתי פוגעת ישירות ביכולתה של רוסיה לקיים אש בעצימות גבוהה ולחדש את מלאי הטילים המשמשים במערכות הפצצה אסטרטגיות."
+     },
+     "israel": {
+      "en": "The methodology of deep strikes against munitions production hubs is closely studied by the IDF and Israeli intelligence for potential application against regional proxy supply chains.",
+      "he": "מתודולוגיית התקיפות בעומק נגד מרכזי ייצור תחמושת נלמדת מקרוב על ידי צה״ל וגורמי המודיעין הישראליים ליישום פוטנציאלי נגד שרשראות האספקה של שלוחיה של איראן באזור."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4192016-general-staff-provides-update-on-strikes-against-two-key-russian-defense-industry-facilities-in-nizhny-novgorod-region.html"
+      }
+     ],
+     "geo": {
+      "lat": 56.238,
+      "lng": 43.455,
+      "label_en": "Dzerzhinsk, Nizhny Novgorod, Russia",
+      "label_he": "דזרז׳ינסק, ניז׳ני נובגורוד, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-range Attack Drones",
+       "name_he": "כטב״מי תקיפה לטווח ארוך",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Unmanned Aerial Systems",
+       "category_he": "מערכות כלי טיס בלתי מאוישים",
+       "specs_en": "Range >1,000 km; precision guidance; low-observable profile.",
+       "specs_he": "טווח מעל 1,000 ק״מ; הנחיה מדויקת; חתימה נמוכה."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796467565-425.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: General Staff of the Armed Forces of Ukraine",
+     "photo_credit_he": "תמונה: המטה הכללי של צבא אוקראינה",
+     "photo_caption_en": "Satellite imagery and ground reports confirm damage to Russian munitions infrastructure.",
+     "photo_caption_he": "צילומי לוויין ודיווחים מהשטח מאשרים נזק לתשתית התחמושת הרוסית.",
+     "note": {
+      "en": "CONFLICT/UPDATE — Verified via cited open source(s).",
+      "he": "CONFLICT/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-05-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796467565-425.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Satellite imagery and ground reports confirm damage to Russian munitions infrastructure.",
+     "caption_he": "צילומי לוויין ודיווחים מהשטח מאשרים נזק לתשתית התחמושת הרוסית.",
+     "credit_en": "Photo: General Staff of the Armed Forces of Ukraine",
+     "credit_he": "תמונה: המטה הכללי של צבא אוקראינה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Nighttime industrial or urban scene with a large fire or explosion glow",
+     "context_reason": "The image depicts a significant fire or explosion at an industrial site, which is consistent with the reported Ukrainian drone strikes on Russian defense facilities.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-05-1700/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/yj-21es-missile-j-10-fighter-china-zhuhai-airshow-2026.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The YJ-21E/S missile displayed alongside a J-10 fighter, highlighting its tactical scale.",
+     "caption_he": "טיל ה-YJ-21E/S מוצג לצד מטוס קרב J-10, דבר המדגיש את התאמתו למשימות טקטיות.",
+     "credit_en": "Photo via Chinese Social Media",
+     "credit_he": "תמונה דרך הרשתות החברתיות בסין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YJ-21E/S air-launched ballistic missile mounted on a fighter aircraft",
+     "context_reason": "The image clearly shows the specific missile system mentioned in the headline and summary mounted on an aircraft, providing direct visual evidence for the story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-05-1700/C2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Dominion-Dynamics-to-build-drone-minehunter-for-Royal-Canadian-Navy-citing-lessons-from-Ukraine-and-Iran.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Concept art of the new Canadian uncrewed minehunting vessel.",
+     "caption_he": "הדמיית קונספט של כלי השיט הקנדי החדש לציד מוקשים ללא צוות.",
+     "credit_en": "Photo: Dominion Dynamics",
+     "credit_he": "תמונה: דומיניון דיינמיקס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Uncrewed surface vessel (USV) at sea",
+     "context_reason": "The image depicts a modern uncrewed surface vessel, which directly illustrates the subject matter of the article regarding a drone minehunter for the Royal Canadian Navy.",
+     "dimensions": "1200x630",
+     "local_src": "img/2026-12-05-1700/D1.jpg"
     }
    }
   },
@@ -81372,6 +82166,830 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
+  "2026-12-04-1700": {
+   "date": "2026-12-04",
+   "slot": "1700",
+   "wstart": "2026-12-04T14:03:00Z",
+   "wend": "2026-12-04T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "US Air Force awards multi-million dollar contracts to Anduril, Castelion, and SNC for the low-cost containerized missile program (CAMP).",
+      "Lithuania strengthens its short-range air defense through a joint EU-funded procurement of Polish Piorun MANPADS.",
+      "A 19-nation coalition led by France and the UK pledges aggressive naval boardings to intercept Russia's shadow oil fleet.",
+      "US Army foreign military sales in fiscal 2026 reached USD 39.3 billion, with Middle East orders more than doubling."
+     ],
+     "he": [
+      "חיל האוויר של ארה״ב העניק חוזים בשווי מיליוני דולרים לחברות Anduril, Castelion ו-SNC במסגרת תוכנית הטילים המוזלים המשוגרים ממכולות (CAMP).",
+      "ליטא מחזקת את מערך ההגנה האווירית לטווח קצר שלה באמצעות רכש משותף במימון האיחוד האירופי של טילי כתף פולניים מסוג Piorun.",
+      "קואליציה של 19 מדינות בהובלת צרפת ובריטניה התחייבה לבצע השתלטויות ימיות תקיפות כדי ליירט את ״צי הצללים״ של הנפט הרוסי.",
+      "היקף עסקאות היצוא הצבאי למדינות זרות (FMS) של צבא ארה״ב בשנת הכספים 2026 הגיע ל-39.3 מיליארד דולר, כאשר ההזמנות מהמזרח התיכון יותר מהוכפלו."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Lithuania Procures Polish Piorun Air Defense Missiles via EU SAFE Program",
+      "he": "ליטא רוכשת טילי הגנה אווירית פולניים מסוג Piorun במסגרת תוכנית SAFE של האיחוד האירופי"
+     },
+     "s": {
+      "en": "Lithuania signed a contract to acquire Polish-made Piorun MANPADS, marking the first time Poland's Armament Agency acted as a central purchasing body for another nation.",
+      "he": "ליטא חתמה על חוזה לרכישת טילי כתף (MANPADS) מסוג Piorun מתוצרת פולין — הפעם הראשונה שבה סוכנות החימוש הפולנית משמשת כגוף רכש מרכזי עבור מדינה אחרת."
+     },
+     "what": {
+      "en": "The contract was signed in Warsaw under the European Union's Security Action for Europe (SAFE) loan program. The Piorun (Thunderbolt) is a modernized version of the Grom MANPADS, designed to target low-flying aircraft, helicopters, and UAVs. This procurement is part of a broader Baltic effort to enhance short-range air defense (SHORAD) capabilities against regional threats.",
+      "he": "החוזה נחתם בוורשה במסגרת תוכנית ההלוואות SAFE של האיחוד האירופי. ה-Piorun (ברק) הוא גרסה משודרגת של טיל הכתף Grom, המיועד לפגוע בכלי טיס מנמיכי טוס, מסוקים וכטב״מים. רכש זה הוא חלק ממאמץ בלטי נרחב יותר לחיזוק יכולות ההגנה האווירית לטווח קצר (SHORAD) מול איומים אזוריים."
+     },
+     "figs": {
+      "seller": "Mesko (Poland)",
+      "buyer": "Lithuania",
+      "item": "Piorun MANPADS",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Mesko (Poland) · buyer: Lithuania · item: Piorun MANPADS · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Mesko (Poland) · רוכש/מפעיל: Lithuania · מערכת/פרויקט: Piorun MANPADS · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The deal demonstrates the growing role of EU financial mechanisms in streamlining defense procurement and highlights Poland's emergence as a key regional supplier of effective, combat-proven SHORAD systems.",
+      "he": "העסקה מדגימה את התפקיד הגובר של המנגנונים הפיננסיים של האיחוד האירופי בייעול הרכש הביטחוני, ומדגישה את הפיכתה של פולין לספקית אזורית מרכזית של מערכות SHORAD יעילות ומוכחות בקרב."
+     },
+     "israel": {
+      "en": "Israeli firms like Rafael and Elbit compete in the global SHORAD market; the selection of Piorun reflects a preference for European-integrated solutions within the SAFE framework.",
+      "he": "חברות ישראליות כמו רפאל ואלביט מתחרות בשוק ה-SHORAD העולמי; בחירת ה-Piorun משקפת העדפה לפתרונות אירופיים משולבים במסגרת תוכנית SAFE."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/lithuania-signs-deal-for-polish-piorun-air-defense-missiles/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Piorun MANPADS",
+       "name_he": "פיורון",
+       "manufacturer": "Mesko",
+       "country": "Poland",
+       "category_en": "Man-Portable Air-Defense System",
+       "category_he": "מערכת הגנה אווירית נישאת כתף",
+       "specs_en": "Range: 400m to 6.5km; Altitude: 10m to 4km; Proximity fuse for small targets.",
+       "specs_he": "טווח: 400 מטר עד 6.5 ק״מ; גובה: 10 מטר עד 4 ק״מ; מרעום קרבה למטרות קטנות."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3867.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Polish Ministry of National Defense via Defence Blog",
+     "photo_credit_he": "תמונה: משרד ההגנה הפולני דרך Defence Blog",
+     "photo_caption_en": "Lithuanian and Polish officials sign the Piorun procurement contract in Warsaw.",
+     "photo_caption_he": "בכירים מליטא ומפולין חותמים בוורשה על חוזה הרכש של טילי ה-Piorun.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0700"
+     ],
+     "_all_countries": [
+      "lt"
+     ],
+     "_merged_facts": [
+      "Lithuania signed a contract to acquire Polish-made Piorun MANPADS, marking the first time Poland's Armament Agency acted as a central purchasing body for another nation.",
+      "Lithuania has signed a contract to purchase Polish-made Piorun shoulder-fired air defense missiles via the EU's SAFE loan program.",
+      "The contract was signed in Warsaw, marking the first time Poland's Armament Agency acted as a procurement agent for another country. The Piorun (Thunderbolt) is a modernized MANPADS that has proven highly effective in the Ukraine conflict against drones and lo"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Lithuania Signs Contract for Polish Piorun Air Defense Missiles",
+        "he": "ליטא חתמה על חוזה לרכישת טילי הגנה אווירית פולניים מסוג Piorun"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-05-0700"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C2 / Integration",
+     "typeHe": "שו״ב / אינטגרציה",
+     "h": {
+      "en": "US Army 10th AAMDC Integrates Patriot Units via IBCS in Europe",
+      "he": "פיקוד ההגנה האווירית והטילים ה-10 של צבא ארה״ב משלב יחידות פטריוט באמצעות מערכת IBCS באירופה"
+     },
+     "s": {
+      "en": "Commanders in Europe are fielding Patriot units linked through the Integrated Battle Command System (IBCS) to enhance interoperability with NATO allies.",
+      "he": "מפקדים באירופה מבצעים פריסה של יחידות פטריוט המקושרות באמצעות מערכת השו״ב הקרבית המשולבת (IBCS), במטרה לשפר את התאימות המבצעית עם בעלות הברית בנאט״ו."
+     },
+     "what": {
+      "en": "The 10th Army Air and Missile Defense Command (AAMDC) is utilizing IBCS to create a unified network of sensors and shooters. This allows for a more resilient air defense architecture that can share data across different platforms and national forces, specifically targeting the integration of allied air defenses in the European theater.",
+      "he": "פיקוד ההגנה האווירית והטילים ה-10 של צבא ארה״ב (AAMDC) משתמש ב-IBCS כדי ליצור רשת מאוחדת של חיישנים ואמצעי אש. רשת זו מאפשרת ארכיטקטורת הגנה אווירית שרידה יותר, המסוגלת לשתף נתונים בין פלטפורמות שונות וכוחות לאומיים, תוך התמקדות בשילוב מערכי ההגנה האווירית של בעלות הברית בזירה האירופית."
+     },
+     "figs": {
+      "seller": "Northrop Grumman",
+      "buyer": "US Army",
+      "item": "IBCS Integration",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Northrop Grumman · buyer: US Army · item: IBCS Integration · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: US Army · מערכת/פרויקט: IBCS Integration · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "IBCS is the cornerstone of the US Army's modernization, moving away from 'stovepiped' systems to a 'any sensor, best shooter' paradigm, which is critical for countering sophisticated Russian aerial threats.",
+      "he": "מערכת ה-IBCS היא אבן הפינה בתהליך המודרניזציה של צבא ארה״ב, ומסמנת מעבר ממערכות ייעודיות מבודדות לפרדיגמה של ״כל חיישן – היורה הטוב ביותר״, הקריטית להתמודדות עם איומים אוויריים רוסיים מתוחכמים."
+     },
+     "israel": {
+      "en": "Israel's multi-tier defense system (Arrow, David's Sling, Iron Dome) already utilizes a highly integrated C2 architecture; the US shift toward IBCS mirrors this successful Israeli operational philosophy.",
+      "he": "מערך ההגנה הרב-שכבתי של ישראל (חץ, קלע דוד, כיפת ברזל) כבר מתבסס על ארכיטקטורת שו״ב משולבת במיוחד; המעבר האמריקאי ל-IBCS משקף את הפילוסופיה המבצעית הישראלית המוצלחת הזו."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-army-air-defense-chiefs-in-europe-stress-ally-links/"
+      }
+     ],
+     "geo": {
+      "lat": 50.0826,
+      "lng": 8.24,
+      "label_en": "Wiesbaden, Germany",
+      "label_he": "ויסבאדן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "IBCS",
+       "name_he": "מערכת ניהול קרב משולבת",
+       "manufacturer": "Northrop Grumman",
+       "country": "USA",
+       "category_en": "Integrated Air and Missile Defense Command and Control",
+       "category_he": "מערכת פיקוד ושליטה משולבת להגנה אווירית",
+       "specs_en": "Modular, open-architecture system; integrates Patriot, Sentinel, and LTAMDS sensors.",
+       "specs_he": "מערכת מודולרית בעלת ארכיטקטורה פתוחה; משלבת חיישני פטריוט, סנטינל ו-LTAMDS."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3870.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: US Army via Defence Blog",
+     "photo_credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
+     "photo_caption_en": "US Army air defense units training with integrated command systems in Europe.",
+     "photo_caption_he": "יחידות הגנה אווירית של צבא ארה״ב מתאמנות עם מערכות שו״ב משולבות באירופה.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missiles",
+     "typeHe": "טילים",
+     "h": {
+      "en": "US Air Force Awards Contracts for Low-Cost Containerized Missile Program (CAMP)",
+      "he": "חיל האוויר של ארה״ב העניק חוזים במסגרת תוכנית הטילים המוזלים המשוגרים ממכולות (CAMP)"
+     },
+     "s": {
+      "en": "Anduril, Castelion, and SNC have been awarded multi-million-dollar contracts to develop the Containerized Air-Launched Missile Program (CAMP).",
+      "he": "החברות Anduril, Castelion ו-SNC זכו בחוזים בשווי מיליוני דולרים לפיתוח תוכנית הטילים המשוגרים ממכולות (CAMP)."
+     },
+     "what": {
+      "en": "The CAMP initiative aims to develop low-cost, mass-producible missiles that can be launched from standard shipping containers. This 'missile in a box' concept is designed to provide rapid, scalable strike capabilities that can be deployed from various platforms, including cargo aircraft and ground vehicles, to overwhelm adversary defenses.",
+      "he": "מיזם CAMP שואף לפתח טילים מוזלים הניתנים לייצור המוני ולשיגור ממכולות משא סטנדרטיות. תפיסת ״טיל בקופסה״ מיועדת לספק יכולת תקיפה מהירה וגמישה שניתן לפרוס ממגוון פלטפורמות, בהן מטוסי תובלה ורכבים קרקעיים, במטרה להציף את מערכי ההגנה של היריב."
+     },
+     "figs": {
+      "seller": "Anduril, Castelion, SNC",
+      "buyer": "US Air Force",
+      "item": "CAMP Development Contracts",
+      "val": "Multi-Million USD",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Anduril, Castelion, SNC · buyer: US Air Force · item: CAMP Development Contracts · val: Multi-Million USD · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Anduril, Castelion, SNC · רוכש/מפעיל: US Air Force · מערכת/פרויקט: CAMP Development Contracts · היקף: Multi-Million USD · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "CAMP represents a shift toward 'affordable mass' in aerial warfare, allowing the US to deploy large volumes of precision munitions without relying solely on expensive, high-end stealth platforms.",
+      "he": "תוכנית CAMP מייצגת מעבר לתפיסת ״מסה במחיר נגיש״ בלוחמה אווירית, המאפשרת לארה״ב לפרוס היקפים גדולים של חימוש מדויק מבלי להסתמך בלעדית על פלטפורמות חמקניות יקרות ומתוחכמות."
+     },
+     "israel": {
+      "en": "Israel's IAI already markets the LORA (Long Range Attack) missile in a containerized configuration; the US CAMP program validates this Israeli-pioneered operational concept.",
+      "he": "התעשייה האווירית (תע״א) כבר משווקת את הטיל LORA בתצורת מכולה; תוכנית CAMP האמריקאית מעניקה תוקף לתפיסה מבצעית זו שבה התעשייה הישראלית הייתה חלוצה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/"
+      }
+     ],
+     "geo": {
+      "lat": 30.4605,
+      "lng": -86.5506,
+      "label_en": "Eglin Air Force Base, USA",
+      "label_he": "בסיס חיל האוויר אגלין, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "CAMP",
+       "name_he": "קאמפ",
+       "manufacturer": "Anduril / Castelion / SNC",
+       "country": "USA",
+       "category_en": "Containerized Precision Strike Missile",
+       "category_he": "טיל תקיפה מדויק משוגר ממכולה",
+       "specs_en": "Low-cost, modular design; compatible with standard ISO containers; air and ground launchable.",
+       "specs_he": "עלות נמוכה, עיצוב מודולרי; תואם למכולות ISO סטנדרטיות; ניתן לשיגור מהאוויר ומהקרקע."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261203_DVIDS_containerized_missile_launch_8087778-e1796320941577-1024x575.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: DVIDS via Breaking Defense",
+     "photo_credit_he": "תמונה: DVIDS דרך Breaking Defense",
+     "photo_caption_en": "A conceptual demonstration of a containerized missile launch system.",
+     "photo_caption_he": "הדגמת קונספט של מערכת שיגור טילים ממכולה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-17",
+      "id": "A5",
+      "uid": "2026-11-17__A5",
+      "date": "2026-11-17",
+      "h": {
+       "en": "U.S. Air Force awards Anduril and Castelion prototype contracts under Counter-Air Missile Program (CAMP)",
+       "he": "חיל האוויר האמריקאי מעניק חוזי אב-טיפוס לאנדוריל ולקסטליון בתוכנית טילי ההגנה הזולים CAMP"
+      },
+      "prev_summary": {
+       "en": "The U.S. Air Force awarded initial prototype contracts to Anduril and Castelion for the CAMP missile program.",
+       "he": "חיל האוויר האמריקאי העניק חוזי אב-טיפוס ראשוניים לחברות Anduril ו-Castelion עבור תוכנית הטילים CAMP."
+      },
+      "new_info": {
+       "en": "The program has expanded to include SNC as a contract recipient for the development of the containerized missile system.",
+       "he": "התוכנית התרחבה וכוללת כעת את חברת SNC כזוכה בחוזה לפיתוח מערכת הטילים המכולתית."
+      }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0700"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Anduril, Castelion, and SNC have been awarded multi-million-dollar contracts to develop the Containerized Air-Launched Missile Program (CAMP).",
+      "The U.S. Air Force has awarded multi-million-dollar contracts to Anduril, Castelion, and SNC for the Collaborative Affordable Missile Program (CAMP).",
+      "The CAMP initiative aims to develop low-cost, containerized missiles that can be deployed rapidly and in large volumes. The program focuses on modularity and ease of production to address munitions stockpile concerns in high-intensity conflict scenarios. A ser"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "US Air Force Awards Contracts for 'CAMP' Containerized Missile Program",
+        "he": "חיל האוויר האמריקני העניק חוזים לתוכנית CAMP לטילים משוגרי-מכולות"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-05-0700"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "FMS / Trade",
+     "typeHe": "מכירות צבאיות / סחר",
+     "tier": "brief",
+     "h": {
+      "en": "U.S. Army Expands L3Harris Tactical Radio Foreign Military Sales Contract by USD 6 Billion",
+      "he": "צבא ארה״ב הרחיב ב-6 מיליארד דולר את החוזה לאספקת מכשירי קשר טקטיים של L3Harris עבור מכירות צבאיות לחו״ל (FMS)"
+     },
+     "s": {
+      "en": "The U.S. Army has added USD 6.005 billion to an existing contract with L3Harris Technologies for tactical radios, bringing the ceiling to USD 9.8 billion. The equipment will support Foreign Military Sales to partner nations.",
+      "he": "צבא ארה״ב הוסיף 6.005 מיליארד דולר לחוזה קיים עם חברת L3Harris Technologies עבור מכשירי קשר טקטיים, ובכך העלה את תקרת החוזה ל-9.8 מיליארד דולר. הציוד יתמוך במכירות צבאיות לחו״ל (FMS) למדינות שותפות."
+     },
+     "what": {
+      "en": "The surge in Middle East orders reflects ongoing regional tensions and the demand for advanced missile defense and strike systems, contrasting with a cooling of the initial surge in European orders following the start of the Ukraine conflict.",
+      "he": "הזינוק בהזמנות מהמזרח התיכון משקף את המתיחות האזורית המתמשכת ואת הביקוש למערכות מתקדמות להגנה מפני טילים ולתקיפה, בניגוד להתקררות הזינוק הראשוני בהזמנות מאירופה שהגיע בעקבות פרוץ הסכסוך באוקראינה."
+     },
+     "figs": {
+      "seller": "US Army (USASAC)",
+      "buyer": "Global (Mideast focus)",
+      "item": "Foreign Military Sales",
+      "val": "USD 39.3 Billion",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: US Army (USASAC) · buyer: Global (Mideast focus) · item: Foreign Military Sales · val: USD 39.3 Billion · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: US Army (USASAC) · רוכש/מפעיל: Global (Mideast focus) · מערכת/פרויקט: Foreign Military Sales · היקף: USD 39.3 Billion · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The data highlights the Middle East's return as the primary driver of US land-power exports, even as the US maintains a heavy focus on European deterrence.",
+      "he": "הנתונים מדגישים את חזרתו של המזרח התיכון כמנוע הצמיחה המרכזי של ייצוא אמצעי הלחימה היבשתיים מארה״ב, אף שארה״ב מוסיפה לשים דגש רב על ההרתעה באירופה."
+     },
+     "israel": {
+      "en": "Israel is a major recipient of US military aid and a key partner in regional defense architectures that drive these sales figures.",
+      "he": "ישראל היא מקבלת מרכזית של סיוע ביטחוני אמריקאי ושותפת מפתח בארכיטקטורות הגנה אזוריות המניעות את נתוני המכירות הללו."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/europes-u-s-army-arms-orders-drop-by-half-after-two-year-surge/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/10/l3harris-radios-partner-nations/"
+      }
+     ],
+     "geo": {
+      "lat": 34.6814,
+      "lng": -86.65,
+      "label_en": "Redstone Arsenal, Alabama, USA",
+      "label_he": "רדסטון ארסנל, אלבמה, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1700__c2",
+       "name_en": "Foreign Military Sales",
+       "name_he": "Foreign Military Sales (מכירות צבאיות / סחר)",
+       "manufacturer": "US Army (USASAC)",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: US Army (USASAC) · buyer: Global (Mideast focus) · item: Foreign Military Sales · val: USD 39.3 Billion · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "יצרן/ספק: US Army (USASAC) · רוכש/מפעיל: Global (Mideast focus) · מערכת/פרויקט: Foreign Military Sales · היקף: USD 39.3 Billion · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3869.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: US Army via Defence Blog",
+     "photo_credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
+     "photo_caption_en": "US Army equipment prepared for foreign military transfer.",
+     "photo_caption_he": "ציוד של צבא ארה״ב המיועד להעברה צבאית לחו״ל.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-10-1300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The US Army Security Assistance Command reported USD 39.3 billion in new business for FY2026, with Middle East orders doubling to USD 15.9 billion while European sales declined.",
+      "The U.S. Army has added USD 6.005 billion to an existing contract with L3Harris Technologies for tactical radios, bringing the ceiling to USD 9.8 billion. The equipment will support Foreign Military Sales to partner nations.",
+      "The U.S. Army Contracting Command modified the multi-year Indefinite-Delivery/Indefinite-Quantity (IDIQ) contract with L3Harris, raising total potential value from USD 3.8 billion to USD 9.81 billion. The amendment provides tactical handheld, manpack, and vehi"
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "Small Arms",
+     "typeHe": "נשק קל",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Netherlands Selects Colt Canada MRR as New Standard Service Rifle",
+      "he": "בקצרה: הולנד בחרה ברובה ה-Colt Canada MRR כרובה השירות האישי החדש שלה"
+     },
+     "s": {
+      "en": "The Dutch Ministry of Defence has chosen the Modular Rail Rifle (MRR) from Colt Canada to replace its aging C7/C8 fleet for both active and reserve forces.",
+      "he": "משרד הביטחון ההולנדי בחר ברובה ה-Modular Rail Rifle (MRR) תוצרת Colt Canada כדי להחליף את מערך רובי ה-C7/C8 המתיישן של כוחות הסדיר והמילואים."
+     },
+     "what": {
+      "en": "The MRR features an integrated monolithic upper receiver with a continuous rail system for optics and accessories. The contract includes a full transition for the regular army and the reserve units, with older functional rifles being phased out.",
+      "he": "ה-MRR כולל מכלול עליון מונוליטי אחוד עם מערכת מסילות רציפה לאופטיקה ולאביזרים. החוזה כולל מעבר מלא עבור הצבא הסדיר ויחידות המילואים, כאשר רובים ישנים שתקינים יוצאו משימוש בהדרגה."
+     },
+     "figs": {
+      "seller": "Colt Canada",
+      "buyer": "Netherlands",
+      "item": "Modular Rail Rifle (MRR)",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Colt Canada · buyer: Netherlands · item: Modular Rail Rifle (MRR) · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Colt Canada · רוכש/מפעיל: Netherlands · מערכת/פרויקט: Modular Rail Rifle (MRR) · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The selection maintains the Dutch military's long-standing relationship with Colt Canada while modernizing the individual soldier's lethality and modularity.",
+      "he": "הבחירה משמרת את ההתקשרות ארוכת השנים של צבא הולנד עם קולט קנדה (Colt Canada), תוך שדרוג הקטלניות והמודולריות של הלוחם הבודד."
+     },
+     "israel": {
+      "en": "Israeli small arms manufacturers like IWI (Tavor/Arad) often compete for European service rifle contracts; the Dutch decision reinforces the dominance of AR-platform derivatives in NATO.",
+      "he": "יצרניות נשק קל ישראליות כמו IWI (תבור/ערד) מתחרות לעיתים קרובות במכרזי רובי שירות באירופה; ההחלטה ההולנדית מחזקת את הדומיננטיות של נגזרות מבוססות פלטפורמת ה-AR בנאט״ו."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/sturmgewehr-beschaffung-die-niederlaendischen-streitkraefte-entscheiden-sich-fuer-das-mrr-von-colt-canada/"
+      }
+     ],
+     "geo": {
+      "lat": 52.0907,
+      "lng": 5.1214,
+      "label_en": "Utrecht, Netherlands",
+      "label_he": "אוטרכט, הולנד"
+     },
+     "systems": [
+      {
+       "name_en": "Colt Canada MRR",
+       "name_he": "קולט קנדה MRR",
+       "manufacturer": "Colt Canada",
+       "country": "Canada",
+       "category_en": "Assault Rifle",
+       "category_he": "רובה סער",
+       "specs_en": "Monolithic upper receiver; M-LOK attachment points; 5.56x45mm NATO caliber.",
+       "specs_he": "מסילה עליונה מונוליטית; נקודות חיבור M-LOK; קליבר 5.56x45 מ״מ נאט״ו."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldat-des-niederlaendischen-Heeres_Symbolbild_Defensie.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Colt Canada via Hartpunkt",
+     "photo_credit_he": "תמונה: קולט קנדה דרך Hartpunkt",
+     "photo_caption_en": "The Colt Canada Modular Rail Rifle (MRR).",
+     "photo_caption_he": "רובה ה-Modular Rail Rifle (MRR) של קולט קנדה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "19 Nations Pledge Naval Boardings to Counter Russia’s Shadow Fleet",
+      "he": "19 מדינות מתחייבות לבצע השתלטויות ימיות כנגד ״צי הצללים״ של רוסיה"
+     },
+     "s": {
+      "en": "France, the UK, and 17 partner nations agreed to step up naval boardings and UNCLOS inspections on Russia’s shadow fleet of oil tankers.",
+      "he": "צרפת, בריטניה ו-17 מדינות שותפות הסכימו להגביר את ההשתלטויות הימיות והבדיקות לפי אמנת הים (UNCLOS) על ״צי הצללים״ של מכליות הנפט הרוסיות."
+     },
+     "what": {
+      "en": "The agreement, reached in Paris, focuses on enforcing international maritime law and insurance checks on vessels suspected of bypassing sanctions. The coalition will utilize naval assets to conduct boardings and inspections in international waters, targeting the aging and under-insured fleet that Russia uses to export oil.",
+      "he": "ההסכם, שהושג בפריז, מתמקד באכיפת המשפט הימי הבינלאומי ובביצוע בדיקות ביטוח לכלי שיט החשודים בעקיפת סנקציות. הקואליציה תפעיל אמצעים ימיים לביצוע השתלטויות ובדיקות במים בינלאומיים, תוך התמקדות בצי המיושן והנמצא בתת-ביטוח שבו משתמשת רוסיה לייצוא נפט."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "International Coalition",
+      "item": "Naval Enforcement Action",
+      "val": "N/A",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "buyer: International Coalition · item: Naval Enforcement Action · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "רוכש/מפעיל: International Coalition · מערכת/פרויקט: Naval Enforcement Action · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "This marks a significant escalation in the enforcement of energy sanctions, moving from financial penalties to direct physical intervention at sea to mitigate environmental risks and economic evasion.",
+      "he": "צעד זה מסמן עליית מדרגה משמעותית באכיפת סנקציות האנרגיה — מעבר מקנסות כספיים להתערבות פיזית ישירה בים כדי לצמצם סיכונים סביבתיים והתחמקות כלכלית."
+     },
+     "israel": {
+      "en": "Israel closely monitors maritime sanctions enforcement due to similar 'shadow' tactics used by Iran to export oil and smuggle weapons.",
+      "he": "ישראל עוקבת מקרוב אחר אכיפת הסנקציות הימיות, לאור טקטיקות ״צללים״ דומות שבהן משתמשת איראן לייצוא נפט ולהברחת אמצעי לחימה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-04-1700__d1",
+       "name_en": "Naval Enforcement Action",
+       "name_he": "Naval Enforcement Action (ביטחון ימי)",
+       "manufacturer": "FR",
+       "country": "FR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "buyer: International Coalition · item: Naval Enforcement Action · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+       "specs_he": "רוכש/מפעיל: International Coalition · מערכת/פרויקט: Naval Enforcement Action · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: UK MoD via Naval News",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Naval News",
+     "photo_caption_en": "A naval intercept of a commercial vessel in international waters.",
+     "photo_caption_he": "יירוט ימי של כלי שיט מסחרי במים בינלאומיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-0700"
+     ],
+     "_all_countries": [
+      "fr"
+     ],
+     "_merged_facts": [
+      "France, the UK, and 17 partner nations agreed to step up naval boardings and UNCLOS inspections on Russia’s shadow fleet of oil tankers.",
+      "France, the UK, and 17 partner nations have agreed to step up naval boardings and inspections of Russia's shadow fleet to enforce UNCLOS and insurance regulations.",
+      "In a meeting in Paris, the coalition pledged to use naval assets to intercept and inspect vessels suspected of bypassing sanctions or operating without valid insurance. The move targets the aging tankers Russia uses to export oil, which pose significant enviro"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "19 Nations Pledge Naval Boardings Against Russia’s Shadow Fleet",
+        "he": "19 מדינות מתחייבות לבצע השתלטויות ימיות על ״צי הצללים״ של רוסיה"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-05-0700"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "ES",
+     "countryHe": "ספרד",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "Spain Joins MH-60R Fleet as Mission Profile Expands to Networked ASW",
+      "he": "ספרד מצטרפת לצי ה-MH-60R, כאשר פרופיל המשימה מתרחב ללוחמה מבוססת-רשת נגד צוללות (ASW)"
+     },
+     "s": {
+      "en": "As Spain prepares to integrate the MH-60R Seahawk, the platform's mission is expanding with new AI-driven sensors and networked maritime warfare capabilities.",
+      "he": "בעוד ספרד נערכת לקליטת מסוקי ה-MH-60R Seahawk, פרופיל המשימה של הפלטפורמה מתרחב באמצעות חיישנים חדשים מבוססי בינה מלאכותית ויכולות לוחמה ימית מבוססות-רשת."
+     },
+     "what": {
+      "en": "The MH-60R is evolving from a traditional anti-submarine warfare (ASW) platform into a networked sensor node. New upgrades include advanced sonar processing and AI algorithms to detect quieter diesel-electric submarines. Spain's acquisition is part of a broader European trend to modernize maritime strike and surveillance capabilities.",
+      "he": "ה-MH-60R מתפתח מפלטפורמת לוחמה נגד צוללות (ASW) מסורתית ל-node (צומת) חיישנים מרושת. השדרוגים החדשים כוללים עיבוד סונאר מתקדם ואלגוריתמי בינה מלאכותית לגילוי צוללות דיזל-חשמליות שקטות במיוחד. הרכש הספרדי הוא חלק ממגמה אירופית רחבה יותר למודרניזציה של יכולות תקיפה וסיור ימיות."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Sikorsky",
+      "buyer": "Spain",
+      "item": "MH-60R Seahawk",
+      "val": "Not Disclosed",
+      "deal_date": "2026-12-04",
+      "rep_date": "2026-12-04",
+      "en": "seller: Lockheed Martin / Sikorsky · buyer: Spain · item: MH-60R Seahawk · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
+      "he": "יצרן/ספק: Lockheed Martin / Sikorsky · רוכש/מפעיל: Spain · מערכת/פרויקט: MH-60R Seahawk · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
+     },
+     "why": {
+      "en": "The integration of AI and networked operations allows the MH-60R to act as a force multiplier for the fleet, providing real-time data to other surface and air assets.",
+      "he": "שילוב בינה מלאכותית ובלחימה מבוססת-רשת מאפשר ל-MH-60R לשמש כמכפיל כוח עבור הצי, תוך הזרמת נתונים בזמן אמת לכלי שיט וכלי טיס אחרים."
+     },
+     "israel": {
+      "en": "The Israeli Navy operates the SH-60F Seahawk; advancements in the MH-60R's sensor suite are of high interest for future Israeli maritime capability upgrades.",
+      "he": "זרוע הים הישראלית מפעילה את מסוקי ה-SH-60F Seahawk; ההתפתחויות בחליפת החיישנים של ה-MH-60R מעוררות עניין רב לצורך שדרוג היכולות הימיות העתידיות של ישראל."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission/"
+      }
+     ],
+     "geo": {
+      "lat": 36.62,
+      "lng": -6.35,
+      "label_en": "Rota Naval Base, Spain",
+      "label_he": "בסיס הצי רוטה, ספרד"
+     },
+     "systems": [
+      {
+       "name_en": "MH-60R Seahawk",
+       "name_he": "MH-60R סיהוק",
+       "manufacturer": "Sikorsky (Lockheed Martin)",
+       "country": "USA",
+       "category_en": "Multi-Mission Maritime Helicopter",
+       "category_he": "מסוק ימי רב-משימתי",
+       "specs_en": "Advanced ALQ-210 ESM; APS-153(V)1 radar; AI-enhanced sonar processing.",
+       "specs_he": "מערכת ESM מתקדמת ALQ-210; מכ״ם APS-153(V)1; עיבוד סונאר מוגבר בינה מלאכותית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/TS412-10V-1024x683.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Lockheed Martin via Breaking Defense",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Breaking Defense",
+     "photo_caption_en": "The MH-60R Seahawk conducting maritime operations.",
+     "photo_caption_he": "מסוק MH-60R Seahawk במהלך פעילות מבצעית ימית.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-05-1600"
+     ],
+     "_all_countries": [
+      "es"
+     ],
+     "_merged_facts": [
+      "As Spain prepares to integrate the MH-60R Seahawk, the platform's mission is expanding with new AI-driven sensors and networked maritime warfare capabilities.",
+      "As Spain prepares to receive its first MH-60R Seahawk helicopters, the fleet will feature advanced AI-driven sensors and networked operations to counter evolving submarine threats.",
+      "The Spanish Navy is modernizing its maritime warfare capabilities by replacing aging SH-60B platforms. The new MH-60Rs will incorporate AI for acoustic data processing and multi-static sonar operations, allowing for more effective detection of quiet diesel-ele"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Spain Prepares for MH-60R Fleet Integration with AI-Enhanced Sensors",
+        "he": "ספרד נערכת לקליטת צי מסוקי ה-MH-60R המצויד בחיישנים מבוססי בינה מלאכותית"
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-05-1600"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 2 briefly noted.",
+     "Country focus: Lithuania (A1), USA (A2, C1, C2), Russia (B1), Netherlands (C3), France/UK (D1), Spain (D2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: ליטא (A1), ארה״ב (A2, C1, C2), רוסיה (B1), הולנד (C3), צרפת/בריטניה (D1), ספרד (D2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Implementation of naval boardings against the Russian shadow fleet in the North Sea and Mediterranean.",
+     "First flight tests of the CAMP containerized missile prototypes in 2027.",
+     "Integration of IBCS with non-US Patriot batteries in Poland and Germany.",
+     "Spanish Navy's operational transition to the MH-60R platform."
+    ],
+    "he": [
+     "יישום הפשיטות הימיות נגד צי הצללים הרוסי בים הצפוני ובים התיכון.",
+     "ניסויי טיסה ראשונים של אבות-טיפוס של טיל ה-CAMP המשוגר ממכולה בשנת 2027.",
+     "שילוב מערכת ה-IBCS עם סוללות פטריוט שאינן אמריקאיות בפולין וגרמניה.",
+     "המעבר המבצעי של הצי הספרדי לפלטפורמת ה-MH-60R."
+    ]
+   },
+   "edition_key": "2026-12-04-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3867.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Lithuanian and Polish officials sign the Piorun procurement contract in Warsaw.",
+     "caption_he": "בכירים מליטא ומפולין חותמים בוורשה על חוזה הרכש של טילי ה-Piorun.",
+     "credit_en": "Photo: Polish Ministry of National Defense via Defence Blog",
+     "credit_he": "תמונה: משרד ההגנה הפולני דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Piorun MANPADS missile",
+     "context_reason": "The image clearly displays a Piorun MANPADS missile, which is the exact military system mentioned in the story headline and summary.",
+     "dimensions": "1400x837",
+     "local_src": "img/2026-12-04-1700/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3870.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "US Army air defense units training with integrated command systems in Europe.",
+     "caption_he": "יחידות הגנה אווירית של צבא ארה״ב מתאמנות עם מערכות שו״ב משולבות באירופה.",
+     "credit_en": "Photo: US Army via Defence Blog",
+     "credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "u.s. army air defense chiefs in europe stress ally links",
+     "context_reason": "Article photo matched keywords: army, europe",
+     "dimensions": "1400x1001",
+     "local_src": "img/2026-12-04-1700/A2.jpg"
+    },
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261203_DVIDS_containerized_missile_launch_8087778-e1796320941577-1024x575.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "A conceptual demonstration of a containerized missile launch system.",
+     "caption_he": "הדגמת קונספט של מערכת שיגור טילים ממכולה.",
+     "credit_en": "Photo: DVIDS via Breaking Defense",
+     "credit_he": "תמונה: DVIDS דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "going camping: air force shares timeline for &#8216;low cost' containerized missile program",
+     "context_reason": "Article photo matched keywords: force, for, camp, containerized",
+     "dimensions": "1024x575",
+     "local_src": "img/2026-12-04-1700/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3869.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "US Army equipment prepared for foreign military transfer.",
+     "caption_he": "ציוד של צבא ארה״ב המיועד להעברה צבאית לחו״ל.",
+     "credit_en": "Photo: US Army via Defence Blog",
+     "credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "AH-64 Apache attack helicopter",
+     "context_reason": "The image depicts a US-manufactured AH-64 Apache attack helicopter, which is a primary system involved in US Army Foreign Military Sales, making it a relevant visual representation for a story about d",
+     "dimensions": "1400x934",
+     "local_src": "img/2026-12-04-1700/C2.jpg"
+    },
+    "C3": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldat-des-niederlaendischen-Heeres_Symbolbild_Defensie.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "The Colt Canada Modular Rail Rifle (MRR).",
+     "caption_he": "רובה ה-Modular Rail Rifle (MRR) של קולט קנדה.",
+     "credit_en": "Photo: Colt Canada via Hartpunkt",
+     "credit_he": "תמונה: קולט קנדה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "die niederländischen streitkräfte wollen die derzeit genutzten c7/c8-sturmgewehre in den regulären truppenteilen durch sturmgewehre des typs „modular rail rifle“ (mrr) des herstellers colt canada ersetzen.",
+     "context_reason": "Article photo matched keywords: rail, rifle, mrr, modular",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-04-1700/C3.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "A naval intercept of a commercial vessel in international waters.",
+     "caption_he": "יירוט ימי של כלי שיט מסחרי במים בינלאומיים.",
+     "credit_en": "Photo: UK MoD via Naval News",
+     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Military helicopter conducting a boarding operation on a large tanker ship at sea",
+     "context_reason": "The image depicts a naval boarding operation involving a helicopter and a tanker, which directly illustrates the story about intercepting Russia's shadow fleet.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-04-1700/D1.jpg"
+    },
+    "D2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/TS412-10V-1024x683.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "The MH-60R Seahawk conducting maritime operations.",
+     "caption_he": "מסוק MH-60R Seahawk במהלך פעילות מבצעית ימית.",
+     "credit_en": "Photo: Lockheed Martin via Breaking Defense",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "spain is preparing to receive its first mh-60r helicopters, which are capable of supporting both anti-surface and anti-submarine warfare efforts.",
+     "context_reason": "Article photo matched keywords: spain, and, warfare, mh-60r",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-04-1700/D2.jpg"
+    }
+   }
+  },
   "2026-12-04": {
    "date": "2026-12-04",
    "doc_id": "2026-12-04",
@@ -83975,830 +85593,6 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image depicts a ground-based satellite antenna, which is directly representative of the 'space ground control' and 'telemetry networks' infrastructure discussed in the article regarding Project Hy",
      "dimensions": "1024x576",
      "local_src": "img/2026-12-04/A11.jpg"
-    }
-   }
-  },
-  "2026-12-04-1700": {
-   "date": "2026-12-04",
-   "slot": "1700",
-   "wstart": "2026-12-04T14:03:00Z",
-   "wend": "2026-12-04T15:03:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "US Air Force awards multi-million dollar contracts to Anduril, Castelion, and SNC for the low-cost containerized missile program (CAMP).",
-      "Lithuania strengthens its short-range air defense through a joint EU-funded procurement of Polish Piorun MANPADS.",
-      "A 19-nation coalition led by France and the UK pledges aggressive naval boardings to intercept Russia's shadow oil fleet.",
-      "US Army foreign military sales in fiscal 2026 reached USD 39.3 billion, with Middle East orders more than doubling."
-     ],
-     "he": [
-      "חיל האוויר של ארה״ב העניק חוזים בשווי מיליוני דולרים לחברות Anduril, Castelion ו-SNC במסגרת תוכנית הטילים המוזלים המשוגרים ממכולות (CAMP).",
-      "ליטא מחזקת את מערך ההגנה האווירית לטווח קצר שלה באמצעות רכש משותף במימון האיחוד האירופי של טילי כתף פולניים מסוג Piorun.",
-      "קואליציה של 19 מדינות בהובלת צרפת ובריטניה התחייבה לבצע השתלטויות ימיות תקיפות כדי ליירט את ״צי הצללים״ של הנפט הרוסי.",
-      "היקף עסקאות היצוא הצבאי למדינות זרות (FMS) של צבא ארה״ב בשנת הכספים 2026 הגיע ל-39.3 מיליארד דולר, כאשר ההזמנות מהמזרח התיכון יותר מהוכפלו."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "A1",
-     "domain": "air",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "LT",
-     "countryHe": "ליטא",
-     "type": "Air Defense",
-     "typeHe": "הגנה אווירית",
-     "h": {
-      "en": "Lithuania Procures Polish Piorun Air Defense Missiles via EU SAFE Program",
-      "he": "ליטא רוכשת טילי הגנה אווירית פולניים מסוג Piorun במסגרת תוכנית SAFE של האיחוד האירופי"
-     },
-     "s": {
-      "en": "Lithuania signed a contract to acquire Polish-made Piorun MANPADS, marking the first time Poland's Armament Agency acted as a central purchasing body for another nation.",
-      "he": "ליטא חתמה על חוזה לרכישת טילי כתף (MANPADS) מסוג Piorun מתוצרת פולין — הפעם הראשונה שבה סוכנות החימוש הפולנית משמשת כגוף רכש מרכזי עבור מדינה אחרת."
-     },
-     "what": {
-      "en": "The contract was signed in Warsaw under the European Union's Security Action for Europe (SAFE) loan program. The Piorun (Thunderbolt) is a modernized version of the Grom MANPADS, designed to target low-flying aircraft, helicopters, and UAVs. This procurement is part of a broader Baltic effort to enhance short-range air defense (SHORAD) capabilities against regional threats.",
-      "he": "החוזה נחתם בוורשה במסגרת תוכנית ההלוואות SAFE של האיחוד האירופי. ה-Piorun (ברק) הוא גרסה משודרגת של טיל הכתף Grom, המיועד לפגוע בכלי טיס מנמיכי טוס, מסוקים וכטב״מים. רכש זה הוא חלק ממאמץ בלטי נרחב יותר לחיזוק יכולות ההגנה האווירית לטווח קצר (SHORAD) מול איומים אזוריים."
-     },
-     "figs": {
-      "seller": "Mesko (Poland)",
-      "buyer": "Lithuania",
-      "item": "Piorun MANPADS",
-      "val": "Not Disclosed",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "seller: Mesko (Poland) · buyer: Lithuania · item: Piorun MANPADS · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "יצרן/ספק: Mesko (Poland) · רוכש/מפעיל: Lithuania · מערכת/פרויקט: Piorun MANPADS · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "The deal demonstrates the growing role of EU financial mechanisms in streamlining defense procurement and highlights Poland's emergence as a key regional supplier of effective, combat-proven SHORAD systems.",
-      "he": "העסקה מדגימה את התפקיד הגובר של המנגנונים הפיננסיים של האיחוד האירופי בייעול הרכש הביטחוני, ומדגישה את הפיכתה של פולין לספקית אזורית מרכזית של מערכות SHORAD יעילות ומוכחות בקרב."
-     },
-     "israel": {
-      "en": "Israeli firms like Rafael and Elbit compete in the global SHORAD market; the selection of Piorun reflects a preference for European-integrated solutions within the SAFE framework.",
-      "he": "חברות ישראליות כמו רפאל ואלביט מתחרות בשוק ה-SHORAD העולמי; בחירת ה-Piorun משקפת העדפה לפתרונות אירופיים משולבים במסגרת תוכנית SAFE."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/lithuania-signs-deal-for-polish-piorun-air-defense-missiles/"
-      }
-     ],
-     "geo": {
-      "lat": 52.2297,
-      "lng": 21.0122,
-      "label_en": "Warsaw, Poland",
-      "label_he": "ורשה, פולין"
-     },
-     "systems": [
-      {
-       "name_en": "Piorun MANPADS",
-       "name_he": "פיורון",
-       "manufacturer": "Mesko",
-       "country": "Poland",
-       "category_en": "Man-Portable Air-Defense System",
-       "category_he": "מערכת הגנה אווירית נישאת כתף",
-       "specs_en": "Range: 400m to 6.5km; Altitude: 10m to 4km; Proximity fuse for small targets.",
-       "specs_he": "טווח: 400 מטר עד 6.5 ק״מ; גובה: 10 מטר עד 4 ק״מ; מרעום קרבה למטרות קטנות."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3867.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: Polish Ministry of National Defense via Defence Blog",
-     "photo_credit_he": "תמונה: משרד ההגנה הפולני דרך Defence Blog",
-     "photo_caption_en": "Lithuanian and Polish officials sign the Piorun procurement contract in Warsaw.",
-     "photo_caption_he": "בכירים מליטא ומפולין חותמים בוורשה על חוזה הרכש של טילי ה-Piorun.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-05-0700"
-     ],
-     "_all_countries": [
-      "lt"
-     ],
-     "_merged_facts": [
-      "Lithuania signed a contract to acquire Polish-made Piorun MANPADS, marking the first time Poland's Armament Agency acted as a central purchasing body for another nation.",
-      "Lithuania has signed a contract to purchase Polish-made Piorun shoulder-fired air defense missiles via the EU's SAFE loan program.",
-      "The contract was signed in Warsaw, marking the first time Poland's Armament Agency acted as a procurement agent for another country. The Piorun (Thunderbolt) is a modernized MANPADS that has proven highly effective in the Ukraine conflict against drones and lo"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Lithuania Signs Contract for Polish Piorun Air Defense Missiles",
-        "he": "ליטא חתמה על חוזה לרכישת טילי הגנה אווירית פולניים מסוג Piorun"
-       },
-       "t": "Defence Blog",
-       "edition": "2026-12-05-0700"
-      }
-     ]
-    },
-    {
-     "id": "A2",
-     "domain": "air",
-     "priority": "standard",
-     "statuses": [
-      "UPDATE"
-     ],
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "type": "C2 / Integration",
-     "typeHe": "שו״ב / אינטגרציה",
-     "h": {
-      "en": "US Army 10th AAMDC Integrates Patriot Units via IBCS in Europe",
-      "he": "פיקוד ההגנה האווירית והטילים ה-10 של צבא ארה״ב משלב יחידות פטריוט באמצעות מערכת IBCS באירופה"
-     },
-     "s": {
-      "en": "Commanders in Europe are fielding Patriot units linked through the Integrated Battle Command System (IBCS) to enhance interoperability with NATO allies.",
-      "he": "מפקדים באירופה מבצעים פריסה של יחידות פטריוט המקושרות באמצעות מערכת השו״ב הקרבית המשולבת (IBCS), במטרה לשפר את התאימות המבצעית עם בעלות הברית בנאט״ו."
-     },
-     "what": {
-      "en": "The 10th Army Air and Missile Defense Command (AAMDC) is utilizing IBCS to create a unified network of sensors and shooters. This allows for a more resilient air defense architecture that can share data across different platforms and national forces, specifically targeting the integration of allied air defenses in the European theater.",
-      "he": "פיקוד ההגנה האווירית והטילים ה-10 של צבא ארה״ב (AAMDC) משתמש ב-IBCS כדי ליצור רשת מאוחדת של חיישנים ואמצעי אש. רשת זו מאפשרת ארכיטקטורת הגנה אווירית שרידה יותר, המסוגלת לשתף נתונים בין פלטפורמות שונות וכוחות לאומיים, תוך התמקדות בשילוב מערכי ההגנה האווירית של בעלות הברית בזירה האירופית."
-     },
-     "figs": {
-      "seller": "Northrop Grumman",
-      "buyer": "US Army",
-      "item": "IBCS Integration",
-      "val": "Not Disclosed",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "seller: Northrop Grumman · buyer: US Army · item: IBCS Integration · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "יצרן/ספק: Northrop Grumman · רוכש/מפעיל: US Army · מערכת/פרויקט: IBCS Integration · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "IBCS is the cornerstone of the US Army's modernization, moving away from 'stovepiped' systems to a 'any sensor, best shooter' paradigm, which is critical for countering sophisticated Russian aerial threats.",
-      "he": "מערכת ה-IBCS היא אבן הפינה בתהליך המודרניזציה של צבא ארה״ב, ומסמנת מעבר ממערכות ייעודיות מבודדות לפרדיגמה של ״כל חיישן – היורה הטוב ביותר״, הקריטית להתמודדות עם איומים אוויריים רוסיים מתוחכמים."
-     },
-     "israel": {
-      "en": "Israel's multi-tier defense system (Arrow, David's Sling, Iron Dome) already utilizes a highly integrated C2 architecture; the US shift toward IBCS mirrors this successful Israeli operational philosophy.",
-      "he": "מערך ההגנה הרב-שכבתי של ישראל (חץ, קלע דוד, כיפת ברזל) כבר מתבסס על ארכיטקטורת שו״ב משולבת במיוחד; המעבר האמריקאי ל-IBCS משקף את הפילוסופיה המבצעית הישראלית המוצלחת הזו."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/u-s-army-air-defense-chiefs-in-europe-stress-ally-links/"
-      }
-     ],
-     "geo": {
-      "lat": 50.0826,
-      "lng": 8.24,
-      "label_en": "Wiesbaden, Germany",
-      "label_he": "ויסבאדן, גרמניה"
-     },
-     "systems": [
-      {
-       "name_en": "IBCS",
-       "name_he": "מערכת ניהול קרב משולבת",
-       "manufacturer": "Northrop Grumman",
-       "country": "USA",
-       "category_en": "Integrated Air and Missile Defense Command and Control",
-       "category_he": "מערכת פיקוד ושליטה משולבת להגנה אווירית",
-       "specs_en": "Modular, open-architecture system; integrates Patriot, Sentinel, and LTAMDS sensors.",
-       "specs_he": "מערכת מודולרית בעלת ארכיטקטורה פתוחה; משלבת חיישני פטריוט, סנטינל ו-LTAMDS."
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3870.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: US Army via Defence Blog",
-     "photo_credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
-     "photo_caption_en": "US Army air defense units training with integrated command systems in Europe.",
-     "photo_caption_he": "יחידות הגנה אווירית של צבא ארה״ב מתאמנות עם מערכות שו״ב משולבות באירופה.",
-     "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "UPDATE",
-      "CONFIRMED"
-     ],
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "type": "Missiles",
-     "typeHe": "טילים",
-     "h": {
-      "en": "US Air Force Awards Contracts for Low-Cost Containerized Missile Program (CAMP)",
-      "he": "חיל האוויר של ארה״ב העניק חוזים במסגרת תוכנית הטילים המוזלים המשוגרים ממכולות (CAMP)"
-     },
-     "s": {
-      "en": "Anduril, Castelion, and SNC have been awarded multi-million-dollar contracts to develop the Containerized Air-Launched Missile Program (CAMP).",
-      "he": "החברות Anduril, Castelion ו-SNC זכו בחוזים בשווי מיליוני דולרים לפיתוח תוכנית הטילים המשוגרים ממכולות (CAMP)."
-     },
-     "what": {
-      "en": "The CAMP initiative aims to develop low-cost, mass-producible missiles that can be launched from standard shipping containers. This 'missile in a box' concept is designed to provide rapid, scalable strike capabilities that can be deployed from various platforms, including cargo aircraft and ground vehicles, to overwhelm adversary defenses.",
-      "he": "מיזם CAMP שואף לפתח טילים מוזלים הניתנים לייצור המוני ולשיגור ממכולות משא סטנדרטיות. תפיסת ״טיל בקופסה״ מיועדת לספק יכולת תקיפה מהירה וגמישה שניתן לפרוס ממגוון פלטפורמות, בהן מטוסי תובלה ורכבים קרקעיים, במטרה להציף את מערכי ההגנה של היריב."
-     },
-     "figs": {
-      "seller": "Anduril, Castelion, SNC",
-      "buyer": "US Air Force",
-      "item": "CAMP Development Contracts",
-      "val": "Multi-Million USD",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "seller: Anduril, Castelion, SNC · buyer: US Air Force · item: CAMP Development Contracts · val: Multi-Million USD · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "יצרן/ספק: Anduril, Castelion, SNC · רוכש/מפעיל: US Air Force · מערכת/פרויקט: CAMP Development Contracts · היקף: Multi-Million USD · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "CAMP represents a shift toward 'affordable mass' in aerial warfare, allowing the US to deploy large volumes of precision munitions without relying solely on expensive, high-end stealth platforms.",
-      "he": "תוכנית CAMP מייצגת מעבר לתפיסת ״מסה במחיר נגיש״ בלוחמה אווירית, המאפשרת לארה״ב לפרוס היקפים גדולים של חימוש מדויק מבלי להסתמך בלעדית על פלטפורמות חמקניות יקרות ומתוחכמות."
-     },
-     "israel": {
-      "en": "Israel's IAI already markets the LORA (Long Range Attack) missile in a containerized configuration; the US CAMP program validates this Israeli-pioneered operational concept.",
-      "he": "התעשייה האווירית (תע״א) כבר משווקת את הטיל LORA בתצורת מכולה; תוכנית CAMP האמריקאית מעניקה תוקף לתפיסה מבצעית זו שבה התעשייה הישראלית הייתה חלוצה."
-     },
-     "src": [
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/"
-      }
-     ],
-     "geo": {
-      "lat": 30.4605,
-      "lng": -86.5506,
-      "label_en": "Eglin Air Force Base, USA",
-      "label_he": "בסיס חיל האוויר אגלין, ארה״ב"
-     },
-     "systems": [
-      {
-       "name_en": "CAMP",
-       "name_he": "קאמפ",
-       "manufacturer": "Anduril / Castelion / SNC",
-       "country": "USA",
-       "category_en": "Containerized Precision Strike Missile",
-       "category_he": "טיל תקיפה מדויק משוגר ממכולה",
-       "specs_en": "Low-cost, modular design; compatible with standard ISO containers; air and ground launchable.",
-       "specs_he": "עלות נמוכה, עיצוב מודולרי; תואם למכולות ISO סטנדרטיות; ניתן לשיגור מהאוויר ומהקרקע."
-      }
-     ],
-     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261203_DVIDS_containerized_missile_launch_8087778-e1796320941577-1024x575.jpg",
-     "photo_outlet": "Breaking Defense",
-     "photo_credit_en": "Photo: DVIDS via Breaking Defense",
-     "photo_credit_he": "תמונה: DVIDS דרך Breaking Defense",
-     "photo_caption_en": "A conceptual demonstration of a containerized missile launch system.",
-     "photo_caption_he": "הדגמת קונספט של מערכת שיגור טילים ממכולה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "update_of": {
-      "edition": "2026-11-17",
-      "id": "A5",
-      "uid": "2026-11-17__A5",
-      "date": "2026-11-17",
-      "h": {
-       "en": "U.S. Air Force awards Anduril and Castelion prototype contracts under Counter-Air Missile Program (CAMP)",
-       "he": "חיל האוויר האמריקאי מעניק חוזי אב-טיפוס לאנדוריל ולקסטליון בתוכנית טילי ההגנה הזולים CAMP"
-      },
-      "prev_summary": {
-       "en": "The U.S. Air Force awarded initial prototype contracts to Anduril and Castelion for the CAMP missile program.",
-       "he": "חיל האוויר האמריקאי העניק חוזי אב-טיפוס ראשוניים לחברות Anduril ו-Castelion עבור תוכנית הטילים CAMP."
-      },
-      "new_info": {
-       "en": "The program has expanded to include SNC as a contract recipient for the development of the containerized missile system.",
-       "he": "התוכנית התרחבה וכוללת כעת את חברת SNC כזוכה בחוזה לפיתוח מערכת הטילים המכולתית."
-      }
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-05-0700"
-     ],
-     "_all_countries": [
-      "us"
-     ],
-     "_merged_facts": [
-      "Anduril, Castelion, and SNC have been awarded multi-million-dollar contracts to develop the Containerized Air-Launched Missile Program (CAMP).",
-      "The U.S. Air Force has awarded multi-million-dollar contracts to Anduril, Castelion, and SNC for the Collaborative Affordable Missile Program (CAMP).",
-      "The CAMP initiative aims to develop low-cost, containerized missiles that can be deployed rapidly and in large volumes. The program focuses on modularity and ease of production to address munitions stockpile concerns in high-intensity conflict scenarios. A ser"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "US Air Force Awards Contracts for 'CAMP' Containerized Missile Program",
-        "he": "חיל האוויר האמריקני העניק חוזים לתוכנית CAMP לטילים משוגרי-מכולות"
-       },
-       "t": "Breaking Defense",
-       "edition": "2026-12-05-0700"
-      }
-     ]
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "UPDATE"
-     ],
-     "country": "US",
-     "countryHe": "ארה״ב",
-     "type": "FMS / Trade",
-     "typeHe": "מכירות צבאיות / סחר",
-     "tier": "brief",
-     "h": {
-      "en": "U.S. Army Expands L3Harris Tactical Radio Foreign Military Sales Contract by USD 6 Billion",
-      "he": "צבא ארה״ב הרחיב ב-6 מיליארד דולר את החוזה לאספקת מכשירי קשר טקטיים של L3Harris עבור מכירות צבאיות לחו״ל (FMS)"
-     },
-     "s": {
-      "en": "The U.S. Army has added USD 6.005 billion to an existing contract with L3Harris Technologies for tactical radios, bringing the ceiling to USD 9.8 billion. The equipment will support Foreign Military Sales to partner nations.",
-      "he": "צבא ארה״ב הוסיף 6.005 מיליארד דולר לחוזה קיים עם חברת L3Harris Technologies עבור מכשירי קשר טקטיים, ובכך העלה את תקרת החוזה ל-9.8 מיליארד דולר. הציוד יתמוך במכירות צבאיות לחו״ל (FMS) למדינות שותפות."
-     },
-     "what": {
-      "en": "The surge in Middle East orders reflects ongoing regional tensions and the demand for advanced missile defense and strike systems, contrasting with a cooling of the initial surge in European orders following the start of the Ukraine conflict.",
-      "he": "הזינוק בהזמנות מהמזרח התיכון משקף את המתיחות האזורית המתמשכת ואת הביקוש למערכות מתקדמות להגנה מפני טילים ולתקיפה, בניגוד להתקררות הזינוק הראשוני בהזמנות מאירופה שהגיע בעקבות פרוץ הסכסוך באוקראינה."
-     },
-     "figs": {
-      "seller": "US Army (USASAC)",
-      "buyer": "Global (Mideast focus)",
-      "item": "Foreign Military Sales",
-      "val": "USD 39.3 Billion",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "seller: US Army (USASAC) · buyer: Global (Mideast focus) · item: Foreign Military Sales · val: USD 39.3 Billion · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "יצרן/ספק: US Army (USASAC) · רוכש/מפעיל: Global (Mideast focus) · מערכת/פרויקט: Foreign Military Sales · היקף: USD 39.3 Billion · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "The data highlights the Middle East's return as the primary driver of US land-power exports, even as the US maintains a heavy focus on European deterrence.",
-      "he": "הנתונים מדגישים את חזרתו של המזרח התיכון כמנוע הצמיחה המרכזי של ייצוא אמצעי הלחימה היבשתיים מארה״ב, אף שארה״ב מוסיפה לשים דגש רב על ההרתעה באירופה."
-     },
-     "israel": {
-      "en": "Israel is a major recipient of US military aid and a key partner in regional defense architectures that drive these sales figures.",
-      "he": "ישראל היא מקבלת מרכזית של סיוע ביטחוני אמריקאי ושותפת מפתח בארכיטקטורות הגנה אזוריות המניעות את נתוני המכירות הללו."
-     },
-     "src": [
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/europes-u-s-army-arms-orders-drop-by-half-after-two-year-surge/"
-      },
-      {
-       "t": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/10/l3harris-radios-partner-nations/"
-      }
-     ],
-     "geo": {
-      "lat": 34.6814,
-      "lng": -86.65,
-      "label_en": "Redstone Arsenal, Alabama, USA",
-      "label_he": "רדסטון ארסנל, אלבמה, ארה״ב"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-04-1700__c2",
-       "name_en": "Foreign Military Sales",
-       "name_he": "Foreign Military Sales (מכירות צבאיות / סחר)",
-       "manufacturer": "US Army (USASAC)",
-       "country": "US",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "seller: US Army (USASAC) · buyer: Global (Mideast focus) · item: Foreign Military Sales · val: USD 39.3 Billion · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-       "specs_he": "יצרן/ספק: US Army (USASAC) · רוכש/מפעיל: Global (Mideast focus) · מערכת/פרויקט: Foreign Military Sales · היקף: USD 39.3 Billion · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-      }
-     ],
-     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3869.jpg",
-     "photo_outlet": "Defence Blog",
-     "photo_credit_en": "Photo: US Army via Defence Blog",
-     "photo_credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
-     "photo_caption_en": "US Army equipment prepared for foreign military transfer.",
-     "photo_caption_he": "ציוד של צבא ארה״ב המיועד להעברה צבאית לחו״ל.",
-     "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-10-1300"
-     ],
-     "_all_countries": [
-      "us"
-     ],
-     "_merged_facts": [
-      "The US Army Security Assistance Command reported USD 39.3 billion in new business for FY2026, with Middle East orders doubling to USD 15.9 billion while European sales declined.",
-      "The U.S. Army has added USD 6.005 billion to an existing contract with L3Harris Technologies for tactical radios, bringing the ceiling to USD 9.8 billion. The equipment will support Foreign Military Sales to partner nations.",
-      "The U.S. Army Contracting Command modified the multi-year Indefinite-Delivery/Indefinite-Quantity (IDIQ) contract with L3Harris, raising total potential value from USD 3.8 billion to USD 9.81 billion. The amendment provides tactical handheld, manpack, and vehi"
-     ]
-    },
-    {
-     "id": "C3",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "NL",
-     "countryHe": "הולנד",
-     "type": "Small Arms",
-     "typeHe": "נשק קל",
-     "tier": "brief",
-     "h": {
-      "en": "Briefly noted: Netherlands Selects Colt Canada MRR as New Standard Service Rifle",
-      "he": "בקצרה: הולנד בחרה ברובה ה-Colt Canada MRR כרובה השירות האישי החדש שלה"
-     },
-     "s": {
-      "en": "The Dutch Ministry of Defence has chosen the Modular Rail Rifle (MRR) from Colt Canada to replace its aging C7/C8 fleet for both active and reserve forces.",
-      "he": "משרד הביטחון ההולנדי בחר ברובה ה-Modular Rail Rifle (MRR) תוצרת Colt Canada כדי להחליף את מערך רובי ה-C7/C8 המתיישן של כוחות הסדיר והמילואים."
-     },
-     "what": {
-      "en": "The MRR features an integrated monolithic upper receiver with a continuous rail system for optics and accessories. The contract includes a full transition for the regular army and the reserve units, with older functional rifles being phased out.",
-      "he": "ה-MRR כולל מכלול עליון מונוליטי אחוד עם מערכת מסילות רציפה לאופטיקה ולאביזרים. החוזה כולל מעבר מלא עבור הצבא הסדיר ויחידות המילואים, כאשר רובים ישנים שתקינים יוצאו משימוש בהדרגה."
-     },
-     "figs": {
-      "seller": "Colt Canada",
-      "buyer": "Netherlands",
-      "item": "Modular Rail Rifle (MRR)",
-      "val": "Not Disclosed",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "seller: Colt Canada · buyer: Netherlands · item: Modular Rail Rifle (MRR) · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "יצרן/ספק: Colt Canada · רוכש/מפעיל: Netherlands · מערכת/פרויקט: Modular Rail Rifle (MRR) · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "The selection maintains the Dutch military's long-standing relationship with Colt Canada while modernizing the individual soldier's lethality and modularity.",
-      "he": "הבחירה משמרת את ההתקשרות ארוכת השנים של צבא הולנד עם קולט קנדה (Colt Canada), תוך שדרוג הקטלניות והמודולריות של הלוחם הבודד."
-     },
-     "israel": {
-      "en": "Israeli small arms manufacturers like IWI (Tavor/Arad) often compete for European service rifle contracts; the Dutch decision reinforces the dominance of AR-platform derivatives in NATO.",
-      "he": "יצרניות נשק קל ישראליות כמו IWI (תבור/ערד) מתחרות לעיתים קרובות במכרזי רובי שירות באירופה; ההחלטה ההולנדית מחזקת את הדומיננטיות של נגזרות מבוססות פלטפורמת ה-AR בנאט״ו."
-     },
-     "src": [
-      {
-       "t": "Hartpunkt",
-       "u": "https://www.hartpunkt.de/sturmgewehr-beschaffung-die-niederlaendischen-streitkraefte-entscheiden-sich-fuer-das-mrr-von-colt-canada/"
-      }
-     ],
-     "geo": {
-      "lat": 52.0907,
-      "lng": 5.1214,
-      "label_en": "Utrecht, Netherlands",
-      "label_he": "אוטרכט, הולנד"
-     },
-     "systems": [
-      {
-       "name_en": "Colt Canada MRR",
-       "name_he": "קולט קנדה MRR",
-       "manufacturer": "Colt Canada",
-       "country": "Canada",
-       "category_en": "Assault Rifle",
-       "category_he": "רובה סער",
-       "specs_en": "Monolithic upper receiver; M-LOK attachment points; 5.56x45mm NATO caliber.",
-       "specs_he": "מסילה עליונה מונוליטית; נקודות חיבור M-LOK; קליבר 5.56x45 מ״מ נאט״ו."
-      }
-     ],
-     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldat-des-niederlaendischen-Heeres_Symbolbild_Defensie.jpg",
-     "photo_outlet": "Hartpunkt",
-     "photo_credit_en": "Photo: Colt Canada via Hartpunkt",
-     "photo_credit_he": "תמונה: קולט קנדה דרך Hartpunkt",
-     "photo_caption_en": "The Colt Canada Modular Rail Rifle (MRR).",
-     "photo_caption_he": "רובה ה-Modular Rail Rifle (MRR) של קולט קנדה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D1",
-     "domain": "naval",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "FR",
-     "countryHe": "צרפת",
-     "type": "Maritime Security",
-     "typeHe": "ביטחון ימי",
-     "h": {
-      "en": "19 Nations Pledge Naval Boardings to Counter Russia’s Shadow Fleet",
-      "he": "19 מדינות מתחייבות לבצע השתלטויות ימיות כנגד ״צי הצללים״ של רוסיה"
-     },
-     "s": {
-      "en": "France, the UK, and 17 partner nations agreed to step up naval boardings and UNCLOS inspections on Russia’s shadow fleet of oil tankers.",
-      "he": "צרפת, בריטניה ו-17 מדינות שותפות הסכימו להגביר את ההשתלטויות הימיות והבדיקות לפי אמנת הים (UNCLOS) על ״צי הצללים״ של מכליות הנפט הרוסיות."
-     },
-     "what": {
-      "en": "The agreement, reached in Paris, focuses on enforcing international maritime law and insurance checks on vessels suspected of bypassing sanctions. The coalition will utilize naval assets to conduct boardings and inspections in international waters, targeting the aging and under-insured fleet that Russia uses to export oil.",
-      "he": "ההסכם, שהושג בפריז, מתמקד באכיפת המשפט הימי הבינלאומי ובביצוע בדיקות ביטוח לכלי שיט החשודים בעקיפת סנקציות. הקואליציה תפעיל אמצעים ימיים לביצוע השתלטויות ובדיקות במים בינלאומיים, תוך התמקדות בצי המיושן והנמצא בתת-ביטוח שבו משתמשת רוסיה לייצוא נפט."
-     },
-     "figs": {
-      "seller": "N/A",
-      "buyer": "International Coalition",
-      "item": "Naval Enforcement Action",
-      "val": "N/A",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "buyer: International Coalition · item: Naval Enforcement Action · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "רוכש/מפעיל: International Coalition · מערכת/פרויקט: Naval Enforcement Action · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "This marks a significant escalation in the enforcement of energy sanctions, moving from financial penalties to direct physical intervention at sea to mitigate environmental risks and economic evasion.",
-      "he": "צעד זה מסמן עליית מדרגה משמעותית באכיפת סנקציות האנרגיה — מעבר מקנסות כספיים להתערבות פיזית ישירה בים כדי לצמצם סיכונים סביבתיים והתחמקות כלכלית."
-     },
-     "israel": {
-      "en": "Israel closely monitors maritime sanctions enforcement due to similar 'shadow' tactics used by Iran to export oil and smuggle weapons.",
-      "he": "ישראל עוקבת מקרוב אחר אכיפת הסנקציות הימיות, לאור טקטיקות ״צללים״ דומות שבהן משתמשת איראן לייצוא נפט ולהברחת אמצעי לחימה."
-     },
-     "src": [
-      {
-       "t": "Naval News",
-       "u": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/"
-      }
-     ],
-     "geo": {
-      "lat": 48.8566,
-      "lng": 2.3522,
-      "label_en": "Paris, France",
-      "label_he": "פריז, צרפת"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-04-1700__d1",
-       "name_en": "Naval Enforcement Action",
-       "name_he": "Naval Enforcement Action (ביטחון ימי)",
-       "manufacturer": "FR",
-       "country": "FR",
-       "category_en": "Naval Combat System",
-       "category_he": "מערכת לוחמה ימית",
-       "specs_en": "buyer: International Coalition · item: Naval Enforcement Action · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-       "specs_he": "רוכש/מפעיל: International Coalition · מערכת/פרויקט: Naval Enforcement Action · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-      }
-     ],
-     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
-     "photo_outlet": "Naval News",
-     "photo_credit_en": "Photo: UK MoD via Naval News",
-     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Naval News",
-     "photo_caption_en": "A naval intercept of a commercial vessel in international waters.",
-     "photo_caption_he": "יירוט ימי של כלי שיט מסחרי במים בינלאומיים.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-05-0700"
-     ],
-     "_all_countries": [
-      "fr"
-     ],
-     "_merged_facts": [
-      "France, the UK, and 17 partner nations agreed to step up naval boardings and UNCLOS inspections on Russia’s shadow fleet of oil tankers.",
-      "France, the UK, and 17 partner nations have agreed to step up naval boardings and inspections of Russia's shadow fleet to enforce UNCLOS and insurance regulations.",
-      "In a meeting in Paris, the coalition pledged to use naval assets to intercept and inspect vessels suspected of bypassing sanctions or operating without valid insurance. The move targets the aging tankers Russia uses to export oil, which pose significant enviro"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "19 Nations Pledge Naval Boardings Against Russia’s Shadow Fleet",
-        "he": "19 מדינות מתחייבות לבצע השתלטויות ימיות על ״צי הצללים״ של רוסיה"
-       },
-       "t": "Naval News",
-       "edition": "2026-12-05-0700"
-      }
-     ]
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "UPDATE"
-     ],
-     "country": "ES",
-     "countryHe": "ספרד",
-     "type": "Naval Aviation",
-     "typeHe": "תעופה ימית",
-     "h": {
-      "en": "Spain Joins MH-60R Fleet as Mission Profile Expands to Networked ASW",
-      "he": "ספרד מצטרפת לצי ה-MH-60R, כאשר פרופיל המשימה מתרחב ללוחמה מבוססת-רשת נגד צוללות (ASW)"
-     },
-     "s": {
-      "en": "As Spain prepares to integrate the MH-60R Seahawk, the platform's mission is expanding with new AI-driven sensors and networked maritime warfare capabilities.",
-      "he": "בעוד ספרד נערכת לקליטת מסוקי ה-MH-60R Seahawk, פרופיל המשימה של הפלטפורמה מתרחב באמצעות חיישנים חדשים מבוססי בינה מלאכותית ויכולות לוחמה ימית מבוססות-רשת."
-     },
-     "what": {
-      "en": "The MH-60R is evolving from a traditional anti-submarine warfare (ASW) platform into a networked sensor node. New upgrades include advanced sonar processing and AI algorithms to detect quieter diesel-electric submarines. Spain's acquisition is part of a broader European trend to modernize maritime strike and surveillance capabilities.",
-      "he": "ה-MH-60R מתפתח מפלטפורמת לוחמה נגד צוללות (ASW) מסורתית ל-node (צומת) חיישנים מרושת. השדרוגים החדשים כוללים עיבוד סונאר מתקדם ואלגוריתמי בינה מלאכותית לגילוי צוללות דיזל-חשמליות שקטות במיוחד. הרכש הספרדי הוא חלק ממגמה אירופית רחבה יותר למודרניזציה של יכולות תקיפה וסיור ימיות."
-     },
-     "figs": {
-      "seller": "Lockheed Martin / Sikorsky",
-      "buyer": "Spain",
-      "item": "MH-60R Seahawk",
-      "val": "Not Disclosed",
-      "deal_date": "2026-12-04",
-      "rep_date": "2026-12-04",
-      "en": "seller: Lockheed Martin / Sikorsky · buyer: Spain · item: MH-60R Seahawk · val: Not Disclosed · deal_date: 2026-12-04 · rep_date: 2026-12-04",
-      "he": "יצרן/ספק: Lockheed Martin / Sikorsky · רוכש/מפעיל: Spain · מערכת/פרויקט: MH-60R Seahawk · היקף: Not Disclosed · תאריך: 2026-12-04 · דיווח: 2026-12-04"
-     },
-     "why": {
-      "en": "The integration of AI and networked operations allows the MH-60R to act as a force multiplier for the fleet, providing real-time data to other surface and air assets.",
-      "he": "שילוב בינה מלאכותית ובלחימה מבוססת-רשת מאפשר ל-MH-60R לשמש כמכפיל כוח עבור הצי, תוך הזרמת נתונים בזמן אמת לכלי שיט וכלי טיס אחרים."
-     },
-     "israel": {
-      "en": "The Israeli Navy operates the SH-60F Seahawk; advancements in the MH-60R's sensor suite are of high interest for future Israeli maritime capability upgrades.",
-      "he": "זרוע הים הישראלית מפעילה את מסוקי ה-SH-60F Seahawk; ההתפתחויות בחליפת החיישנים של ה-MH-60R מעוררות עניין רב לצורך שדרוג היכולות הימיות העתידיות של ישראל."
-     },
-     "src": [
-      {
-       "t": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission/"
-      }
-     ],
-     "geo": {
-      "lat": 36.62,
-      "lng": -6.35,
-      "label_en": "Rota Naval Base, Spain",
-      "label_he": "בסיס הצי רוטה, ספרד"
-     },
-     "systems": [
-      {
-       "name_en": "MH-60R Seahawk",
-       "name_he": "MH-60R סיהוק",
-       "manufacturer": "Sikorsky (Lockheed Martin)",
-       "country": "USA",
-       "category_en": "Multi-Mission Maritime Helicopter",
-       "category_he": "מסוק ימי רב-משימתי",
-       "specs_en": "Advanced ALQ-210 ESM; APS-153(V)1 radar; AI-enhanced sonar processing.",
-       "specs_he": "מערכת ESM מתקדמת ALQ-210; מכ״ם APS-153(V)1; עיבוד סונאר מוגבר בינה מלאכותית."
-      }
-     ],
-     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/TS412-10V-1024x683.jpg",
-     "photo_outlet": "Breaking Defense",
-     "photo_credit_en": "Photo: Lockheed Martin via Breaking Defense",
-     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Breaking Defense",
-     "photo_caption_en": "The MH-60R Seahawk conducting maritime operations.",
-     "photo_caption_he": "מסוק MH-60R Seahawk במהלך פעילות מבצעית ימית.",
-     "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-05-1600"
-     ],
-     "_all_countries": [
-      "es"
-     ],
-     "_merged_facts": [
-      "As Spain prepares to integrate the MH-60R Seahawk, the platform's mission is expanding with new AI-driven sensors and networked maritime warfare capabilities.",
-      "As Spain prepares to receive its first MH-60R Seahawk helicopters, the fleet will feature advanced AI-driven sensors and networked operations to counter evolving submarine threats.",
-      "The Spanish Navy is modernizing its maritime warfare capabilities by replacing aging SH-60B platforms. The new MH-60Rs will incorporate AI for acoustic data processing and multi-static sonar operations, allowing for more effective detection of quiet diesel-ele"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Spain Prepares for MH-60R Fleet Integration with AI-Enhanced Sensors",
-        "he": "ספרד נערכת לקליטת צי מסוקי ה-MH-60R המצויד בחיישנים מבוססי בינה מלאכותית"
-       },
-       "t": "Breaking Defense",
-       "edition": "2026-12-05-1600"
-      }
-     ]
-    }
-   ],
-   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full items, 2 briefly noted.",
-     "Country focus: Lithuania (A1), USA (A2, C1, C2), Russia (B1), Netherlands (C3), France/UK (D1), Spain (D2)."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
-     "מיקוד מדינות: ליטא (A1), ארה״ב (A2, C1, C2), רוסיה (B1), הולנד (C3), צרפת/בריטניה (D1), ספרד (D2)."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Implementation of naval boardings against the Russian shadow fleet in the North Sea and Mediterranean.",
-     "First flight tests of the CAMP containerized missile prototypes in 2027.",
-     "Integration of IBCS with non-US Patriot batteries in Poland and Germany.",
-     "Spanish Navy's operational transition to the MH-60R platform."
-    ],
-    "he": [
-     "יישום הפשיטות הימיות נגד צי הצללים הרוסי בים הצפוני ובים התיכון.",
-     "ניסויי טיסה ראשונים של אבות-טיפוס של טיל ה-CAMP המשוגר ממכולה בשנת 2027.",
-     "שילוב מערכת ה-IBCS עם סוללות פטריוט שאינן אמריקאיות בפולין וגרמניה.",
-     "המעבר המבצעי של הצי הספרדי לפלטפורמת ה-MH-60R."
-    ]
-   },
-   "edition_key": "2026-12-04-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "A1": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3867.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "Lithuanian and Polish officials sign the Piorun procurement contract in Warsaw.",
-     "caption_he": "בכירים מליטא ומפולין חותמים בוורשה על חוזה הרכש של טילי ה-Piorun.",
-     "credit_en": "Photo: Polish Ministry of National Defense via Defence Blog",
-     "credit_he": "תמונה: משרד ההגנה הפולני דרך Defence Blog",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Piorun MANPADS missile",
-     "context_reason": "The image clearly displays a Piorun MANPADS missile, which is the exact military system mentioned in the story headline and summary.",
-     "dimensions": "1400x837",
-     "local_src": "img/2026-12-04-1700/A1.jpg"
-    },
-    "A2": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3870.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "US Army air defense units training with integrated command systems in Europe.",
-     "caption_he": "יחידות הגנה אווירית של צבא ארה״ב מתאמנות עם מערכות שו״ב משולבות באירופה.",
-     "credit_en": "Photo: US Army via Defence Blog",
-     "credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 80,
-     "context_visual": "u.s. army air defense chiefs in europe stress ally links",
-     "context_reason": "Article photo matched keywords: army, europe",
-     "dimensions": "1400x1001",
-     "local_src": "img/2026-12-04-1700/A2.jpg"
-    },
-    "C1": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261203_DVIDS_containerized_missile_launch_8087778-e1796320941577-1024x575.jpg",
-     "outlet": "Breaking Defense",
-     "caption_en": "A conceptual demonstration of a containerized missile launch system.",
-     "caption_he": "הדגמת קונספט של מערכת שיגור טילים ממכולה.",
-     "credit_en": "Photo: DVIDS via Breaking Defense",
-     "credit_he": "תמונה: DVIDS דרך Breaking Defense",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "going camping: air force shares timeline for &#8216;low cost' containerized missile program",
-     "context_reason": "Article photo matched keywords: force, for, camp, containerized",
-     "dimensions": "1024x575",
-     "local_src": "img/2026-12-04-1700/C1.jpg"
-    },
-    "C2": {
-     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3869.jpg",
-     "outlet": "Defence Blog",
-     "caption_en": "US Army equipment prepared for foreign military transfer.",
-     "caption_he": "ציוד של צבא ארה״ב המיועד להעברה צבאית לחו״ל.",
-     "credit_en": "Photo: US Army via Defence Blog",
-     "credit_he": "תמונה: צבא ארה״ב דרך Defence Blog",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 90,
-     "context_visual": "AH-64 Apache attack helicopter",
-     "context_reason": "The image depicts a US-manufactured AH-64 Apache attack helicopter, which is a primary system involved in US Army Foreign Military Sales, making it a relevant visual representation for a story about d",
-     "dimensions": "1400x934",
-     "local_src": "img/2026-12-04-1700/C2.jpg"
-    },
-    "C3": {
-     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldat-des-niederlaendischen-Heeres_Symbolbild_Defensie.jpg",
-     "outlet": "Hartpunkt",
-     "caption_en": "The Colt Canada Modular Rail Rifle (MRR).",
-     "caption_he": "רובה ה-Modular Rail Rifle (MRR) של קולט קנדה.",
-     "credit_en": "Photo: Colt Canada via Hartpunkt",
-     "credit_he": "תמונה: קולט קנדה דרך Hartpunkt",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "die niederländischen streitkräfte wollen die derzeit genutzten c7/c8-sturmgewehre in den regulären truppenteilen durch sturmgewehre des typs „modular rail rifle“ (mrr) des herstellers colt canada ersetzen.",
-     "context_reason": "Article photo matched keywords: rail, rifle, mrr, modular",
-     "dimensions": "1600x1067",
-     "local_src": "img/2026-12-04-1700/C3.jpg"
-    },
-    "D1": {
-     "url": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
-     "outlet": "Naval News",
-     "caption_en": "A naval intercept of a commercial vessel in international waters.",
-     "caption_he": "יירוט ימי של כלי שיט מסחרי במים בינלאומיים.",
-     "credit_en": "Photo: UK MoD via Naval News",
-     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Naval News",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Military helicopter conducting a boarding operation on a large tanker ship at sea",
-     "context_reason": "The image depicts a naval boarding operation involving a helicopter and a tanker, which directly illustrates the story about intercepting Russia's shadow fleet.",
-     "dimensions": "1600x1066",
-     "local_src": "img/2026-12-04-1700/D1.jpg"
-    },
-    "D2": {
-     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/TS412-10V-1024x683.jpg",
-     "outlet": "Breaking Defense",
-     "caption_en": "The MH-60R Seahawk conducting maritime operations.",
-     "caption_he": "מסוק MH-60R Seahawk במהלך פעילות מבצעית ימית.",
-     "credit_en": "Photo: Lockheed Martin via Breaking Defense",
-     "credit_he": "תמונה: לוקהיד מרטין דרך Breaking Defense",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "spain is preparing to receive its first mh-60r helicopters, which are capable of supporting both anti-surface and anti-submarine warfare efforts.",
-     "context_reason": "Article photo matched keywords: spain, and, warfare, mh-60r",
-     "dimensions": "1024x683",
-     "local_src": "img/2026-12-04-1700/D2.jpg"
     }
    }
   },
@@ -93511,408 +94305,6 @@ window.DEFENSE_BRIEF_FEED = {
     }
    }
   },
-  "2026-12-03-1700": {
-   "date": "2026-12-03",
-   "slot": "1700",
-   "wstart": "2026-12-03T14:03:00Z",
-   "wend": "2026-12-03T15:03:00Z",
-   "digest": {
-    "bluf": {
-     "en": [
-      "The UK government injects an additional GBP 2.2 billion into the Ajax armored vehicle program, directly impacting Elbit Systems UK's ongoing turret and sensor integration work.",
-      "Boeing's MQ-28 Ghost Bat and General Atomics' YFQ-42A Vengeance achieve historic strike milestones, signaling a shift toward operationalizing Collaborative Combat Aircraft (CCA).",
-      "Australia secures its largest-ever defense export deal, a USD 2.5 billion agreement to provide Canada with advanced over-the-horizon radar (OTHR) capabilities for Arctic defense."
-     ],
-     "he": [
-      "ממשלת בריטניה מזרימה 2.2 מיליארד ליש״ט נוספים לתוכנית הרק״ם Ajax, צעד בעל השפעה ישירה על פעילות אלביט מערכות בריטניה בשילוב צריחים וחיישנים.",
-      "מטוסי הליווי הקרבי MQ-28 Ghost Bat ו-YFQ-42A Vengeance רשמו הישגי תקיפה היסטוריים, המבשרים על מעבר לשלב מבצעי בתוכניות כלי הטיס הקרביים השיתופיים (CCA).",
-      "אוסטרליה הבטיחה את עסקת הייצוא הביטחוני הגדולה בתולדותיה: הסכם בשווי 2.5 מיליארד דולר לאספקת מכ״ם מעבר לאופק (OTHR) לקנדה להגנת הקוטב הצפוני."
-     ]
-    }
-   },
-   "items": [
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "UPDATE"
-     ],
-     "country": "GB",
-     "countryHe": "בריטניה",
-     "type": "Armored Vehicles",
-     "typeHe": "רכב קרבי משוריין",
-     "h": {
-      "en": "UK Ajax Program Budget Surges by GBP 2.2 Billion Amid Elbit Systems Integration",
-      "he": "תקציב תוכנית ה-Ajax הבריטית גדל ב-2.2 מיליארד ליש״ט על רקע שילוב מערכות אלביט"
-     },
-     "s": {
-      "en": "The British Army's Ajax armored vehicle program has received a GBP 2.2 billion funding boost, raising the total cost to GBP 8.5 billion. Elbit Systems UK remains a critical partner, providing the vehicle's advanced turret systems and situational awareness suites.",
-      "he": "תוכנית הרק״ם Ajax של הצבא הבריטי זכתה לתוספת תקציבית של 2.2 מיליארד ליש״ט, שהעלתה את העלות הכוללת ל-8.5 מיליארד ליש״ט. אלביט מערכות בריטניה ממשיכה לשמש כשותפה קריטית באספקת מערכות צריח ומודעות מצבית."
-     },
-     "what": {
-      "en": "The UK Ministry of Defence confirmed an additional GBP 2.2 billion allocation to stabilize and complete the Ajax program, which has faced significant technical delays. The funding covers continued testing, production, and the integration of complex electronic architectures. Each vehicle is now estimated to cost over GBP 14 million, making it one of the most expensive platforms in its class globally.",
-      "he": "משרד ההגנה הבריטי אישר הקצאה נוספת של 2.2 מיליארד ליש״ט לייצוב והשלמת תוכנית ה-Ajax, שסבלה מעיכובים טכניים משמעותיים. המימון מכסה המשך ניסויים, ייצור ושילוב ארכיטקטורות אלקטרוניות מורכבות. עלות כל כלי רכב מוערכת כעת ביותר מ-14 מיליון ליש״ט, מה שהופך אותו לאחת הפלטפורמות היקרות מסוגה בעולם."
-     },
-     "figs": {
-      "seller": "General Dynamics UK / Elbit Systems UK",
-      "buyer": "UK Ministry of Defence",
-      "item": "Ajax AFV Program Funding Increase",
-      "val": "GBP 2.2B",
-      "deal_date": "2026-12-03",
-      "rep_date": "2026-12-03",
-      "en": "seller: General Dynamics UK / Elbit Systems UK · buyer: UK Ministry of Defence · item: Ajax AFV Program Funding Increase · val: GBP 2.2B · deal_date: 2026-12-03 · rep_date: 2026-12-03",
-      "he": "יצרן/ספק: General Dynamics UK / Elbit Systems UK · רוכש/מפעיל: UK Ministry of Defence · מערכת/פרויקט: Ajax AFV Program Funding Increase · היקף: GBP 2.2B · תאריך: 2026-12-03 · דיווח: 2026-12-03"
-     },
-     "why": {
-      "en": "The budget increase ensures the survival of the British Army's primary digital armored capability, which is essential for NATO's heavy division requirements. For industry, it secures long-term sustainment and integration work for subcontractors.",
-      "he": "הגדלת התקציב מבטיחה את הישרדות היכולת המשוריינת הדיגיטלית העיקרית של הצבא הבריטי, החיונית לדרישות הדיוויזיה הכבדה של נאט״ו. עבור התעשייה, הדבר מבטיח עבודות תחזוקה ושילוב ארוכות טווח לקבלני המשנה."
-     },
-     "israel": {
-      "en": "Elbit Systems UK is a major subcontractor for the Ajax program, responsible for the digital turret systems and advanced optronics, making this budget stability vital for Elbit's UK operations.",
-      "he": "אלביט מערכות בריטניה היא קבלנית משנה מרכזית בתוכנית ה-Ajax, האחראית על מערכות הצריח הדיגיטליות והאופטרוניקה המתקדמת, מה שהופך את היציבות התקציבית הזו לחיונית עבור פעילות אלביט בבריטניה."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/britain-to-spend-extra-2-2-billion-on-ajax-combat-vehicles-lifting-total-programme-cost-to-8-5-billion/"
-      },
-      {
-       "t": "Army Technology",
-       "u": "https://www.army-technology.com/news/british-armys-ajax-cost-now-exceeds-14m-per-vehicle/"
-      }
-     ],
-     "geo": {
-      "lat": 51.5074,
-      "lng": -0.1278,
-      "label_en": "London, United Kingdom",
-      "label_he": "לונדון, בריטניה"
-     },
-     "systems": [
-      {
-       "name_en": "Ajax AFV",
-       "name_he": "רק״ם Ajax",
-       "manufacturer": "General Dynamics Land Systems",
-       "country": "United Kingdom",
-       "category_en": "Armored Fighting Vehicle",
-       "category_he": "רכב קרבי משוריין",
-       "specs_en": "40mm cased telescoped cannon; digital electronic architecture; integrated sensor suite.",
-       "specs_he": "תותח 40 מ״מ; ארכיטקטורה אלקטרונית דיגיטלית; חליפת חיישנים משולבת."
-      }
-     ],
-     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
-     "photo_outlet": "Defence Industry Europe",
-     "photo_credit_en": "Photo: UK MoD via Defence Industry Europe",
-     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
-     "photo_caption_en": "The Ajax armored vehicle during field trials in the UK.",
-     "photo_caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
-     "note": {
-      "en": "UPDATE — Verified via cited open source(s).",
-      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "DE",
-     "countryHe": "גרמניה",
-     "type": "Infantry Equipment",
-     "typeHe": "ציוד חי״ר",
-     "h": {
-      "en": "Bundeswehr to Procure Thousands of Exoskeletons for Infantry Support",
-      "he": "הבונדסוור ירכוש אלפי מערכות שלד חיצוני לתמיכה בכוחות החי״ר"
-     },
-     "s": {
-      "en": "The German Bundeswehr has launched a major procurement program for up to 2,500 exoskeleton sets to reduce physical strain on soldiers. The initiative focuses on lower back and shoulder support for heavy-load tasks.",
-      "he": "הבונדסוור הגרמני השיק תוכנית רכש בהיקף נרחב של עד 2,500 מערכות שלד חיצוני להפחתת העומס הפיזי על חיילים. היוזמה מתמקדת במתן תמיכה לגב התחתון ולכתפיים במשימות הכוללות נשיאת משאות כבדים."
-     },
-     "what": {
-      "en": "The BAAINBw procurement office published a tender for 2,000 'lower back' exoskeleton sets and 500 'shoulder' sets. These passive and active systems are designed to assist infantry and logistics personnel in carrying heavy equipment and performing repetitive lifting, aiming to reduce long-term musculoskeletal injuries.",
-      "he": "משרד הרכש BAAINBw פרסם מכרז ל-2,000 מערכות שלד חיצוני המיועדות לגב התחתון ו-500 מערכות לכתפיים. מערכות פסיביות ואקטיביות אלו נועדו לסייע לאנשי חי״ר ולוגיסטיקה בנשיאת ציוד כבד ובביצוע פעולות הרמה חוזרות ונשנות, במטרה לצמצם פציעות שלד-שריר ארוכות טווח."
-     },
-     "figs": {
-      "seller": "TBD (Tender)",
-      "buyer": "Bundeswehr (Germany)",
-      "item": "Exoskeleton Sets",
-      "val": "Undisclosed",
-      "deal_date": "2026-12-03",
-      "rep_date": "2026-12-03",
-      "en": "seller: TBD (Tender) · buyer: Bundeswehr (Germany) · item: Exoskeleton Sets · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
-      "he": "יצרן/ספק: TBD (Tender) · רוכש/מפעיל: Bundeswehr (Germany) · מערכת/פרויקט: Exoskeleton Sets · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
-     },
-     "why": {
-      "en": "As infantry loads continue to increase due to advanced electronics and protection, exoskeletons are becoming a critical component of soldier modernization programs to maintain combat endurance.",
-      "he": "ככל שעומסי לוחמי החי״ר ממשיכים לגדול בשל אמצעים אלקטרוניים ומערכות מיגון מתקדמות, שלדים חיצוניים הופכים למרכיב קריטי בתוכניות המודרניזציה של החייל לשמירה על כשירות ועמידות מבצעית."
-     },
-     "israel": {
-      "en": "Israeli startups and defense firms like Elbit are also developing exoskeleton solutions for the IDF's 'Digital Soldier' programs, making the German tender a potential benchmark for the industry.",
-      "he": "חברות הזנק (סטארטאפ) ותעשיות ביטחוניות בישראל כמו אלביט מפתחות גם הן פתרונות שלד חיצוני עבור תוכניות 'החייל הדיגיטלי' של צה״ל, והמכרז הגרמני מהווה עבורן נקודת ייחוס פוטנציאלית לתעשייה."
-     },
-     "src": [
-      {
-       "t": "Hartpunkt",
-       "u": "https://www.hartpunkt.de/bundeswehr-will-mehrere-tausend-exoskelette-beschaffen/"
-      }
-     ],
-     "geo": {
-      "lat": 50.3567,
-      "lng": 7.5995,
-      "label_en": "Koblenz, Germany",
-      "label_he": "קובלנץ, גרמניה"
-     },
-     "systems": [
-      {
-       "name_en": "Infantry Exoskeleton",
-       "name_he": "שלד חיצוני לחי״ר",
-       "manufacturer": "TBD",
-       "country": "Germany",
-       "category_en": "Soldier Modernization",
-       "category_he": "מודרניזציה של החייל",
-       "specs_en": "Passive/Active support; weight reduction for spine/shoulders; modular fit.",
-       "specs_he": "תמיכה פסיבית/אקטיבית; הפחתת משקל לעמוד השדרה/כתפיים; התאמה מודולרית."
-      }
-     ],
-     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
-     "photo_outlet": "Hartpunkt",
-     "photo_credit_en": "Photo: Bundeswehr",
-     "photo_credit_he": "תמונה: בונדסוור",
-     "photo_caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
-     "photo_caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C3",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFLICT"
-     ],
-     "country": "UA",
-     "countryHe": "אוקראינה",
-     "tier": "brief",
-     "type": "Conflict Update",
-     "typeHe": "עדכון לחימה",
-     "h": {
-      "en": "Russian Drone Strikes Injure Civilians in Kyiv and Sumy Regions",
-      "he": "תקיפות כטב״מים רוסיות פצעו אזרחים במחוזות קייב וסומי"
-     },
-     "s": {
-      "en": "Russian Molniya and Shahed-type drones struck residential buildings in Chabany and Sumy on December 3, causing fires and injuring multiple civilians.",
-      "he": "כטב״מים רוסיים מסוג 'מולניה' ו'שהד' פגעו ב-3 בדצמבר במבני מגורים בצ'באני ובסומי, גרמו לדליקות ופצעו מספר אזרחים."
-     },
-     "src": [
-      {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4191265-russian-drone-strikes-apartment-block-in-chabany-two-injured.html"
-      },
-      {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4191231-russian-forces-strike-sumy-with-drone-in-morning-attack-buildings-cars-damaged.html"
-      },
-      {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4191714-drone-strikes-hospital-in-chernihiv-region-injuring-one-man.html"
-      }
-     ],
-     "what": {
-      "en": "No details reported.",
-      "he": "דיווח מאומת: No details reported."
-     },
-     "why": {
-      "en": "No details reported.",
-      "he": "דיווח מאומת: No details reported."
-     },
-     "israel": {
-      "en": "No details reported.",
-      "he": "דיווח מאומת: No details reported."
-     },
-     "figs": {
-      "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources.",
-      "item": "Russian Strike Drone Strike"
-     },
-     "note": {
-      "en": "CONFLICT — Verified via cited open source(s).",
-      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796291301-200.jpeg",
-     "photo_outlet": "Ukrinform",
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-04-1500"
-     ],
-     "_all_countries": [
-      "ua"
-     ],
-     "_merged_facts": [
-      "Russian Molniya and Shahed-type drones struck residential buildings in Chabany and Sumy on December 3, causing fires and injuring multiple civilians.",
-      "A Russian unmanned aerial vehicle struck the grounds of Semenivka City Hospital in Ukraine's Chernihiv region, injuring a 60-year-old civilian.",
-      "Russian forces conducted a targeted drone strike impacting the grounds of Semenivka City Hospital in Chernihiv region. Local Ukrainian administrative authorities confirmed damage to civil medical infrastructure and one civilian casualty."
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Briefly noted: Russian Drone Strikes Hospital Grounds in Chernihiv Region, Injuring Civilian",
-        "he": "בקצרה: כטב״ם רוסי פגע בשטח בית חולים במחוז צ׳רניהיב; אזרח נפצע"
-       },
-       "t": "Ukrinform",
-       "edition": "2026-12-04-1500"
-      }
-     ],
-     "geo": {
-      "lat": 50.588,
-      "lng": 30.4421,
-      "label_en": "Ukraine (Kyiv Defense Theater)",
-      "label_he": "אוקראינה (זירת קייב)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-03-1700__c3",
-       "name_en": "Russian Strike Drone Strike",
-       "name_he": "Russian Strike Drone Strike (עדכון לחימה)",
-       "manufacturer": "UA",
-       "country": "UA",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Key specifications as reported in cited sources.",
-       "specs_he": "Key specifications as reported in cited sources."
-      }
-     ]
-    }
-   ],
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 6 full items, 2 briefly noted.",
-     "Country focus: Germany (C2), Australia (A1), UK (C1, A2), Russia (D1), USA (B1, B2)."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
-     "מיקוד מדינות: גרמניה (C2), אוסטרליה (A1), בריטניה (C1, A2), רוסיה (D1), ארה״ב (B1, B2)."
-    ]
-   },
-   "watch": {
-    "en": [
-     "Final selection of the UK's LMV program winner following the exclusion of Ineos Grenadier.",
-     "Operational deployment of the first Canadian OTHR site in the Arctic.",
-     "US Air Force decision on the first production batch of CCA platforms (Increment 1).",
-     "Potential Russian Zircon missile tests from the newly commissioned Perm submarine."
-    ],
-    "he": [
-     "בחירה סופית של הזוכה בתוכנית ה-LMV הבריטית לאחר פסילת ה-Ineos Grenadier.",
-     "פריסה מבצעית של אתר ה-OTHR הקנדי הראשון בקוטב הצפוני.",
-     "החלטת חיל האוויר האמריקאי לגבי מנת הייצור הראשונה של פלטפורמות CCA (Increment 1).",
-     "ניסויי טילים פוטנציאליים של הצירקון מהצוללת 'פרם' החדשה."
-    ]
-   },
-   "edition_key": "2026-12-03-1700",
-   "notes": {
-    "en": [
-     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
-    ],
-    "he": [
-     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
-    ]
-   },
-   "photos": {
-    "C1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "The Ajax armored vehicle during field trials in the UK.",
-     "caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
-     "credit_en": "Photo: UK MoD via Defence Industry Europe",
-     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "the uk government will put another £2.2 billioninto the british army's troubled ajax armoured vehicle programme, taking its total budget to £8.5 billion. the decision was set out on 30 november, the same day an independent review concluded that the vehicles \"simply\" were not ready to be deployed when the ministry of defence (mod) declared them operational in 2025.",
-     "context_reason": "Article photo matched keywords: program, ajax, billion, british",
-     "dimensions": "1200x800",
-     "local_src": "img/2026-12-03-1700/C1.jpg"
-    },
-    "A1": {
-     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australias-record-2.5-billion-defence-export-deal-to-give-Canada-Arctic-radar-capability.jpg",
-     "outlet": "Defence Industry Europe",
-     "caption_en": "Australian OTHR installations provide the basis for the new Canadian Arctic capability.",
-     "caption_he": "מתקני OTHR אוסטרליים מהווים את הבסיס ליכולת הארקטית הקנדית החדשה.",
-     "credit_en": "Photo: Australian DoD",
-     "credit_he": "תמונה: משרד ההגנה האוסטרלי",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "canada is developing an over-the-horizon radar capability for the arctic under a $2.5 billion agreement with australia, the largest defence export deal in australia’s history. the two governments signed the agreement in june 2026, drawing on radar technology and expertise australia has developed over decades of operating its jindalee operational radar network.",
-     "context_reason": "Article photo matched keywords: has, arctic, agreement, canada",
-     "dimensions": "1200x802",
-     "local_src": "img/2026-12-03-1700/A1.jpg"
-    },
-    "B1": {
-     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
-     "outlet": "EDR Magazine",
-     "caption_en": "The MQ-28 Ghost Bat during its historic strike test.",
-     "caption_he": "ה-MQ-28 Ghost Bat במהלך ניסוי התקיפה ההיסטורי שלו.",
-     "credit_en": "Photo: Boeing",
-     "credit_he": "תמונה: בואינג",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 71,
-     "context_visual": "Editorial source photo",
-     "context_reason": "Article photo matched keywords: mugu",
-     "dimensions": "1024x684",
-     "local_src": "img/2026-12-03-1700/B1.jpg"
-    },
-    "C2": {
-     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
-     "outlet": "Hartpunkt",
-     "caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
-     "caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
-     "credit_en": "Photo: Bundeswehr",
-     "credit_he": "תמונה: בונדסוור",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 71,
-     "context_visual": "die bundeswehr will mehrere tausend exoskelette beschaffen, die die leistungsfähigkeit und ausdauer der soldaten bei körperlich anstrengenden tätigkeiten erhöhen sollen.",
-     "context_reason": "Article photo matched keywords: bundeswehr",
-     "dimensions": "1400x788",
-     "local_src": "img/2026-12-03-1700/C2.jpg"
-    },
-    "A2": {
-     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg",
-     "outlet": "Defense News",
-     "caption_en": "US forces respond to unauthorized drone activity at RAF Lakenheath",
-     "caption_he": "חיל האוויר האמריקאי הגיב לפעילות כטב״מים בלתי מורשית בבסיס RAF לייקנהית׳",
-     "credit_en": "Photo via Defense News",
-     "credit_he": "תמונה דרך Defense News",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "us forces respond to unauthorized drone activity at raf lakenheath",
-     "context_reason": "Article photo matched keywords: lakenheath, drone, activity, force",
-     "dimensions": "999x640",
-     "local_src": "img/2026-12-03-1700/A2.jpg"
-    },
-    "C3": {
-     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796291301-200.jpeg",
-     "outlet": "Ukrinform",
-     "caption_en": "Russian drone strikes apartment block in Chabany, two injured",
-     "caption_he": "תקיפות כטב״מים רוסיות פצעו אזרחים במחוזות קייב וסומי",
-     "credit_en": "Photo via Ukrinform",
-     "credit_he": "תמונה דרך Ukrinform",
-     "context_verified": true,
-     "context_method": "heuristic",
-     "context_confidence": 90,
-     "context_visual": "russian drone strikes apartment block in chabany, two injured",
-     "context_reason": "Article photo matched keywords: drone, chabany, russian, injure",
-     "dimensions": "630x360",
-     "local_src": "img/2026-12-03-1700/C3.jpg"
-    }
-   }
-  },
   "2026-12-03": {
    "date": "2026-12-03",
    "doc_id": "2026-12-03",
@@ -97310,6 +97702,408 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "Article photo matched keywords: s-400, sell, turkey, the",
      "dimensions": "1600x900",
      "local_src": "img/2026-12-10-1130/B3.jpg"
+    }
+   }
+  },
+  "2026-12-03-1700": {
+   "date": "2026-12-03",
+   "slot": "1700",
+   "wstart": "2026-12-03T14:03:00Z",
+   "wend": "2026-12-03T15:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The UK government injects an additional GBP 2.2 billion into the Ajax armored vehicle program, directly impacting Elbit Systems UK's ongoing turret and sensor integration work.",
+      "Boeing's MQ-28 Ghost Bat and General Atomics' YFQ-42A Vengeance achieve historic strike milestones, signaling a shift toward operationalizing Collaborative Combat Aircraft (CCA).",
+      "Australia secures its largest-ever defense export deal, a USD 2.5 billion agreement to provide Canada with advanced over-the-horizon radar (OTHR) capabilities for Arctic defense."
+     ],
+     "he": [
+      "ממשלת בריטניה מזרימה 2.2 מיליארד ליש״ט נוספים לתוכנית הרק״ם Ajax, צעד בעל השפעה ישירה על פעילות אלביט מערכות בריטניה בשילוב צריחים וחיישנים.",
+      "מטוסי הליווי הקרבי MQ-28 Ghost Bat ו-YFQ-42A Vengeance רשמו הישגי תקיפה היסטוריים, המבשרים על מעבר לשלב מבצעי בתוכניות כלי הטיס הקרביים השיתופיים (CCA).",
+      "אוסטרליה הבטיחה את עסקת הייצוא הביטחוני הגדולה בתולדותיה: הסכם בשווי 2.5 מיליארד דולר לאספקת מכ״ם מעבר לאופק (OTHR) לקנדה להגנת הקוטב הצפוני."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Armored Vehicles",
+     "typeHe": "רכב קרבי משוריין",
+     "h": {
+      "en": "UK Ajax Program Budget Surges by GBP 2.2 Billion Amid Elbit Systems Integration",
+      "he": "תקציב תוכנית ה-Ajax הבריטית גדל ב-2.2 מיליארד ליש״ט על רקע שילוב מערכות אלביט"
+     },
+     "s": {
+      "en": "The British Army's Ajax armored vehicle program has received a GBP 2.2 billion funding boost, raising the total cost to GBP 8.5 billion. Elbit Systems UK remains a critical partner, providing the vehicle's advanced turret systems and situational awareness suites.",
+      "he": "תוכנית הרק״ם Ajax של הצבא הבריטי זכתה לתוספת תקציבית של 2.2 מיליארד ליש״ט, שהעלתה את העלות הכוללת ל-8.5 מיליארד ליש״ט. אלביט מערכות בריטניה ממשיכה לשמש כשותפה קריטית באספקת מערכות צריח ומודעות מצבית."
+     },
+     "what": {
+      "en": "The UK Ministry of Defence confirmed an additional GBP 2.2 billion allocation to stabilize and complete the Ajax program, which has faced significant technical delays. The funding covers continued testing, production, and the integration of complex electronic architectures. Each vehicle is now estimated to cost over GBP 14 million, making it one of the most expensive platforms in its class globally.",
+      "he": "משרד ההגנה הבריטי אישר הקצאה נוספת של 2.2 מיליארד ליש״ט לייצוב והשלמת תוכנית ה-Ajax, שסבלה מעיכובים טכניים משמעותיים. המימון מכסה המשך ניסויים, ייצור ושילוב ארכיטקטורות אלקטרוניות מורכבות. עלות כל כלי רכב מוערכת כעת ביותר מ-14 מיליון ליש״ט, מה שהופך אותו לאחת הפלטפורמות היקרות מסוגה בעולם."
+     },
+     "figs": {
+      "seller": "General Dynamics UK / Elbit Systems UK",
+      "buyer": "UK Ministry of Defence",
+      "item": "Ajax AFV Program Funding Increase",
+      "val": "GBP 2.2B",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: General Dynamics UK / Elbit Systems UK · buyer: UK Ministry of Defence · item: Ajax AFV Program Funding Increase · val: GBP 2.2B · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: General Dynamics UK / Elbit Systems UK · רוכש/מפעיל: UK Ministry of Defence · מערכת/פרויקט: Ajax AFV Program Funding Increase · היקף: GBP 2.2B · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "The budget increase ensures the survival of the British Army's primary digital armored capability, which is essential for NATO's heavy division requirements. For industry, it secures long-term sustainment and integration work for subcontractors.",
+      "he": "הגדלת התקציב מבטיחה את הישרדות היכולת המשוריינת הדיגיטלית העיקרית של הצבא הבריטי, החיונית לדרישות הדיוויזיה הכבדה של נאט״ו. עבור התעשייה, הדבר מבטיח עבודות תחזוקה ושילוב ארוכות טווח לקבלני המשנה."
+     },
+     "israel": {
+      "en": "Elbit Systems UK is a major subcontractor for the Ajax program, responsible for the digital turret systems and advanced optronics, making this budget stability vital for Elbit's UK operations.",
+      "he": "אלביט מערכות בריטניה היא קבלנית משנה מרכזית בתוכנית ה-Ajax, האחראית על מערכות הצריח הדיגיטליות והאופטרוניקה המתקדמת, מה שהופך את היציבות התקציבית הזו לחיונית עבור פעילות אלביט בבריטניה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/britain-to-spend-extra-2-2-billion-on-ajax-combat-vehicles-lifting-total-programme-cost-to-8-5-billion/"
+      },
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/british-armys-ajax-cost-now-exceeds-14m-per-vehicle/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, United Kingdom",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Ajax AFV",
+       "name_he": "רק״ם Ajax",
+       "manufacturer": "General Dynamics Land Systems",
+       "country": "United Kingdom",
+       "category_en": "Armored Fighting Vehicle",
+       "category_he": "רכב קרבי משוריין",
+       "specs_en": "40mm cased telescoped cannon; digital electronic architecture; integrated sensor suite.",
+       "specs_he": "תותח 40 מ״מ; ארכיטקטורה אלקטרונית דיגיטלית; חליפת חיישנים משולבת."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: UK MoD via Defence Industry Europe",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
+     "photo_caption_en": "The Ajax armored vehicle during field trials in the UK.",
+     "photo_caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Infantry Equipment",
+     "typeHe": "ציוד חי״ר",
+     "h": {
+      "en": "Bundeswehr to Procure Thousands of Exoskeletons for Infantry Support",
+      "he": "הבונדסוור ירכוש אלפי מערכות שלד חיצוני לתמיכה בכוחות החי״ר"
+     },
+     "s": {
+      "en": "The German Bundeswehr has launched a major procurement program for up to 2,500 exoskeleton sets to reduce physical strain on soldiers. The initiative focuses on lower back and shoulder support for heavy-load tasks.",
+      "he": "הבונדסוור הגרמני השיק תוכנית רכש בהיקף נרחב של עד 2,500 מערכות שלד חיצוני להפחתת העומס הפיזי על חיילים. היוזמה מתמקדת במתן תמיכה לגב התחתון ולכתפיים במשימות הכוללות נשיאת משאות כבדים."
+     },
+     "what": {
+      "en": "The BAAINBw procurement office published a tender for 2,000 'lower back' exoskeleton sets and 500 'shoulder' sets. These passive and active systems are designed to assist infantry and logistics personnel in carrying heavy equipment and performing repetitive lifting, aiming to reduce long-term musculoskeletal injuries.",
+      "he": "משרד הרכש BAAINBw פרסם מכרז ל-2,000 מערכות שלד חיצוני המיועדות לגב התחתון ו-500 מערכות לכתפיים. מערכות פסיביות ואקטיביות אלו נועדו לסייע לאנשי חי״ר ולוגיסטיקה בנשיאת ציוד כבד ובביצוע פעולות הרמה חוזרות ונשנות, במטרה לצמצם פציעות שלד-שריר ארוכות טווח."
+     },
+     "figs": {
+      "seller": "TBD (Tender)",
+      "buyer": "Bundeswehr (Germany)",
+      "item": "Exoskeleton Sets",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-03",
+      "rep_date": "2026-12-03",
+      "en": "seller: TBD (Tender) · buyer: Bundeswehr (Germany) · item: Exoskeleton Sets · val: Undisclosed · deal_date: 2026-12-03 · rep_date: 2026-12-03",
+      "he": "יצרן/ספק: TBD (Tender) · רוכש/מפעיל: Bundeswehr (Germany) · מערכת/פרויקט: Exoskeleton Sets · היקף: Undisclosed · תאריך: 2026-12-03 · דיווח: 2026-12-03"
+     },
+     "why": {
+      "en": "As infantry loads continue to increase due to advanced electronics and protection, exoskeletons are becoming a critical component of soldier modernization programs to maintain combat endurance.",
+      "he": "ככל שעומסי לוחמי החי״ר ממשיכים לגדול בשל אמצעים אלקטרוניים ומערכות מיגון מתקדמות, שלדים חיצוניים הופכים למרכיב קריטי בתוכניות המודרניזציה של החייל לשמירה על כשירות ועמידות מבצעית."
+     },
+     "israel": {
+      "en": "Israeli startups and defense firms like Elbit are also developing exoskeleton solutions for the IDF's 'Digital Soldier' programs, making the German tender a potential benchmark for the industry.",
+      "he": "חברות הזנק (סטארטאפ) ותעשיות ביטחוניות בישראל כמו אלביט מפתחות גם הן פתרונות שלד חיצוני עבור תוכניות 'החייל הדיגיטלי' של צה״ל, והמכרז הגרמני מהווה עבורן נקודת ייחוס פוטנציאלית לתעשייה."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/bundeswehr-will-mehrere-tausend-exoskelette-beschaffen/"
+      }
+     ],
+     "geo": {
+      "lat": 50.3567,
+      "lng": 7.5995,
+      "label_en": "Koblenz, Germany",
+      "label_he": "קובלנץ, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Infantry Exoskeleton",
+       "name_he": "שלד חיצוני לחי״ר",
+       "manufacturer": "TBD",
+       "country": "Germany",
+       "category_en": "Soldier Modernization",
+       "category_he": "מודרניזציה של החייל",
+       "specs_en": "Passive/Active support; weight reduction for spine/shoulders; modular fit.",
+       "specs_he": "תמיכה פסיבית/אקטיבית; הפחתת משקל לעמוד השדרה/כתפיים; התאמה מודולרית."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Bundeswehr",
+     "photo_credit_he": "תמונה: בונדסוור",
+     "photo_caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
+     "photo_caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFLICT"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "tier": "brief",
+     "type": "Conflict Update",
+     "typeHe": "עדכון לחימה",
+     "h": {
+      "en": "Russian Drone Strikes Injure Civilians in Kyiv and Sumy Regions",
+      "he": "תקיפות כטב״מים רוסיות פצעו אזרחים במחוזות קייב וסומי"
+     },
+     "s": {
+      "en": "Russian Molniya and Shahed-type drones struck residential buildings in Chabany and Sumy on December 3, causing fires and injuring multiple civilians.",
+      "he": "כטב״מים רוסיים מסוג 'מולניה' ו'שהד' פגעו ב-3 בדצמבר במבני מגורים בצ'באני ובסומי, גרמו לדליקות ופצעו מספר אזרחים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191265-russian-drone-strikes-apartment-block-in-chabany-two-injured.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191231-russian-forces-strike-sumy-with-drone-in-morning-attack-buildings-cars-damaged.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4191714-drone-strikes-hospital-in-chernihiv-region-injuring-one-man.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "דיווח מאומת: No details reported."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "Key specifications as reported in cited sources.",
+      "item": "Russian Strike Drone Strike"
+     },
+     "note": {
+      "en": "CONFLICT — Verified via cited open source(s).",
+      "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796291301-200.jpeg",
+     "photo_outlet": "Ukrinform",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-04-1500"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Russian Molniya and Shahed-type drones struck residential buildings in Chabany and Sumy on December 3, causing fires and injuring multiple civilians.",
+      "A Russian unmanned aerial vehicle struck the grounds of Semenivka City Hospital in Ukraine's Chernihiv region, injuring a 60-year-old civilian.",
+      "Russian forces conducted a targeted drone strike impacting the grounds of Semenivka City Hospital in Chernihiv region. Local Ukrainian administrative authorities confirmed damage to civil medical infrastructure and one civilian casualty."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Russian Drone Strikes Hospital Grounds in Chernihiv Region, Injuring Civilian",
+        "he": "בקצרה: כטב״ם רוסי פגע בשטח בית חולים במחוז צ׳רניהיב; אזרח נפצע"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-04-1500"
+      }
+     ],
+     "geo": {
+      "lat": 50.588,
+      "lng": 30.4421,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-03-1700__c3",
+       "name_en": "Russian Strike Drone Strike",
+       "name_he": "Russian Strike Drone Strike (עדכון לחימה)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "Key specifications as reported in cited sources."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 2 briefly noted.",
+     "Country focus: Germany (C2), Australia (A1), UK (C1, A2), Russia (D1), USA (B1, B2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה (C2), אוסטרליה (A1), בריטניה (C1, A2), רוסיה (D1), ארה״ב (B1, B2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Final selection of the UK's LMV program winner following the exclusion of Ineos Grenadier.",
+     "Operational deployment of the first Canadian OTHR site in the Arctic.",
+     "US Air Force decision on the first production batch of CCA platforms (Increment 1).",
+     "Potential Russian Zircon missile tests from the newly commissioned Perm submarine."
+    ],
+    "he": [
+     "בחירה סופית של הזוכה בתוכנית ה-LMV הבריטית לאחר פסילת ה-Ineos Grenadier.",
+     "פריסה מבצעית של אתר ה-OTHR הקנדי הראשון בקוטב הצפוני.",
+     "החלטת חיל האוויר האמריקאי לגבי מנת הייצור הראשונה של פלטפורמות CCA (Increment 1).",
+     "ניסויי טילים פוטנציאליים של הצירקון מהצוללת 'פרם' החדשה."
+    ]
+   },
+   "edition_key": "2026-12-03-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Britain-to-spend-extra-2.2-billion-on-Ajax-combat-vehicles-lifting-total-programme-cost-to-8.5-billion.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The Ajax armored vehicle during field trials in the UK.",
+     "caption_he": "רק״ם ה-Ajax במהלך ניסויי שדה בבריטניה.",
+     "credit_en": "Photo: UK MoD via Defence Industry Europe",
+     "credit_he": "תמונה: משרד ההגנה הבריטי דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the uk government will put another £2.2 billioninto the british army's troubled ajax armoured vehicle programme, taking its total budget to £8.5 billion. the decision was set out on 30 november, the same day an independent review concluded that the vehicles \"simply\" were not ready to be deployed when the ministry of defence (mod) declared them operational in 2025.",
+     "context_reason": "Article photo matched keywords: program, ajax, billion, british",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-03-1700/C1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australias-record-2.5-billion-defence-export-deal-to-give-Canada-Arctic-radar-capability.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Australian OTHR installations provide the basis for the new Canadian Arctic capability.",
+     "caption_he": "מתקני OTHR אוסטרליים מהווים את הבסיס ליכולת הארקטית הקנדית החדשה.",
+     "credit_en": "Photo: Australian DoD",
+     "credit_he": "תמונה: משרד ההגנה האוסטרלי",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "canada is developing an over-the-horizon radar capability for the arctic under a $2.5 billion agreement with australia, the largest defence export deal in australia’s history. the two governments signed the agreement in june 2026, drawing on radar technology and expertise australia has developed over decades of operating its jindalee operational radar network.",
+     "context_reason": "Article photo matched keywords: has, arctic, agreement, canada",
+     "dimensions": "1200x802",
+     "local_src": "img/2026-12-03-1700/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/MQ28_MUGU_110426_GoPro_SDB01-hires.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "The MQ-28 Ghost Bat during its historic strike test.",
+     "caption_he": "ה-MQ-28 Ghost Bat במהלך ניסוי התקיפה ההיסטורי שלו.",
+     "credit_en": "Photo: Boeing",
+     "credit_he": "תמונה: בואינג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: mugu",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-03-1700/B1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Soldatin-der-Bundeswehr-mit-Exoskelett_Bild_Bundeswehr.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "German soldiers testing exoskeleton prototypes during field exercises.",
+     "caption_he": "חיילים גרמנים בוחנים אבות-טיפוס של שלד חיצוני במהלך אימוני שדה.",
+     "credit_en": "Photo: Bundeswehr",
+     "credit_he": "תמונה: בונדסוור",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "die bundeswehr will mehrere tausend exoskelette beschaffen, die die leistungsfähigkeit und ausdauer der soldaten bei körperlich anstrengenden tätigkeiten erhöhen sollen.",
+     "context_reason": "Article photo matched keywords: bundeswehr",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-03-1700/C2.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-83.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+     "caption_he": "חיל האוויר האמריקאי הגיב לפעילות כטב״מים בלתי מורשית בבסיס RAF לייקנהית׳",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "us forces respond to unauthorized drone activity at raf lakenheath",
+     "context_reason": "Article photo matched keywords: lakenheath, drone, activity, force",
+     "dimensions": "999x640",
+     "local_src": "img/2026-12-03-1700/A2.jpg"
+    },
+    "C3": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796291301-200.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone strikes apartment block in Chabany, two injured",
+     "caption_he": "תקיפות כטב״מים רוסיות פצעו אזרחים במחוזות קייב וסומי",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian drone strikes apartment block in chabany, two injured",
+     "context_reason": "Article photo matched keywords: drone, chabany, russian, injure",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-03-1700/C3.jpg"
     }
    }
   },
