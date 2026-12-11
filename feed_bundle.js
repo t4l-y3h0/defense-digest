@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-0900",
+ "updated_at": "2026-12-11-1000",
  "dates": [
+  "2026-12-11-1000",
   "2026-12-11-0900",
   "2026-12-11-0800",
   "2026-12-11-0600",
@@ -9441,6 +9442,486 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-1000": {
+   "date": "2026-12-11",
+   "slot": "1000",
+   "wstart": "2026-12-11T07:03:00Z",
+   "wend": "2026-12-11T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany enters negotiations with Poland and Romania for the deployment of long-range radars to bolster European air defense.",
+      "The Pentagon officially adopts the term 'incorrect targeting' to replace 'friendly fire' following the recent F-16 shootdown incident.",
+      "NATO ambassadors conduct a high-level visit to the French nuclear submarine base at Île Longue to review strategic deterrence.",
+      "Rheinmetall unveils its 'Giga PtX' concept aimed at securing energy supplies for European defense readiness."
+     ],
+     "he": [
+      "גרמניה פתחה במגעים עם פולין ורומניה להצבת מכ״מים ארוכי טווח לחיזוק מערך ההגנה האווירית האירופי.",
+      "הפנטגון מאמץ רשמית את המונח ״טרגוט שגוי״ במקום ״אש ידידותית״ בעקבות תקרית הפלת מטוס ה-F-16 האחרונה.",
+      "שגרירי נאט״ו קיימו ביקור רם דרג בבסיס הצוללות הגרעיניות הצרפתי איל לונג לבחינת ההרתעה האסטרטגית.",
+      "ריינמטאל חשפה את קונספט ה-Giga PtX שנועד להבטיח אספקת אנרגיה למוכנות הביטחונית של אירופה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Germany Negotiates Long-Range Radar Deployment in Poland and Romania",
+      "he": "גרמניה מנהלת מגעים להצבת מכ״מים ארוכי טווח בפולין ורומניה"
+     },
+     "s": {
+      "en": "Germany is in talks with Poland and Romania to station long-range radars on their soil as part of a broader European effort to strengthen air and missile defense.",
+      "he": "גרמניה מקיימת שיחות עם פולין ורומניה להצבת מכ״מים ארוכי טווח בשטחן, כחלק ממאמץ אירופי רחב לחיזוק ההגנה האווירית והגנה מפני טילים."
+     },
+     "what": {
+      "en": "Germany is seeking to expand its early warning and surveillance perimeter by negotiating the placement of advanced long-range radar systems in Poland and Romania. This move is intended to provide deeper coverage of the eastern flank and improve the reaction time of European air defense networks against potential threats from the east.",
+      "he": "גרמניה פועלת להרחבת מעטפת ההתרעה המוקדמת והמעקב שלה באמצעות משא ומתן על הצבת מערכות מכ״ם מתקדמות ארוכות טווח בפולין ורומניה. המהלך נועד לספק כיסוי עמוק יותר של האגף המזרחי ולשפר את זמן התגובה של רשתות ההגנה האווירית האירופיות מפני איומים פוטנציאליים ממזרח."
+     },
+     "figs": {
+      "seller": "Germany",
+      "buyer": "Poland/Romania (Host Nations)",
+      "item": "Long-range Radar Stations",
+      "val": "TBD",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Germany · buyer: Poland/Romania (Host Nations) · item: Long-range Radar Stations · val: TBD · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Germany · רוכש/מפעיל: Poland/Romania (Host Nations) · מערכת/פרויקט: Long-range Radar Stations · היקף: TBD · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "This initiative reflects the ongoing shift toward a more integrated and forward-deployed European air defense architecture, reducing reliance on individual national capabilities and enhancing collective security.",
+      "he": "יוזמה זו משקפת את המעבר המתמשך לעבר ארכיטקטורת הגנה אווירית אירופית משולבת ופרוסה קדימה יותר, תוך צמצום ההסתמכות על יכולות לאומיות בודדות ושיפור הביטחון הקולקטיבי."
+     },
+     "israel": {
+      "en": "Israeli defense firms, particularly IAI/ELTA, are major suppliers of radar technology to Germany (e.g., Arrow 3 and Hensoldt partnerships), making them potential candidates for providing the underlying hardware for these sites.",
+      "he": "חברות ביטחוניות ישראליות, ובמיוחד התעשייה האווירית/אלתא, הן ספקיות מרכזיות של טכנולוגיית מכ״ם לגרמניה (למשל, עסקת חץ 3 ושותפויות עם Hensoldt), מה שהופך אותן למועמדות פוטנציאליות לאספקת החומרה לאתרים אלו."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz via X",
+       "u": "https://x.com/Fab_Hinz/status/2131294142521094174"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-Range Surveillance Radar",
+       "name_he": "מכ״ם מעקב ארוך טווח",
+       "manufacturer": "Hensoldt / IAI-ELTA",
+       "country": "Germany / Israel",
+       "category_en": "Ground-Based Air Defense Radar",
+       "category_he": "מכ״ם הגנה אווירית קרקעי",
+       "specs_en": "High-resolution tracking; range exceeding 400km; ballistic missile detection capabilities.",
+       "specs_he": "מעקב ברזולוציה גבוהה; טווח העולה על 400 ק״מ; יכולות זיהוי טילים בליסטיים."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Strategic Deterrence",
+     "typeHe": "הרתעה אסטרטגית",
+     "h": {
+      "en": "NATO Ambassadors Visit French Nuclear Submarine Base Île Longue",
+      "he": "שגרירי נאט״ו ביקרו בבסיס הצוללות הגרעיניות הצרפתי איל לונג"
+     },
+     "s": {
+      "en": "The NATO Secretary General and member state ambassadors visited the Île Longue naval base, the home of France's nuclear-powered ballistic missile submarines (SSBNs).",
+      "he": "מזכ״ל נאט״ו ושגרירי המדינות החברות ביקרו בבסיס הימי איל לונג, ביתן של הצוללות הגרעיניות נושאות הטילים הבליסטיים (SSBN) של צרפת."
+     },
+     "what": {
+      "en": "A high-level NATO delegation, including the Secretary General and ambassadors, conducted a rare visit to the Île Longue base in Brittany. The visit focused on France's contribution to European strategic deterrence and the operational readiness of the Force Océanique Stratégique (FOST).",
+      "he": "משלחת רמת דרג של נאט״ו, כולל המזכ״ל והשגרירים, קיימה ביקור נדיר בבסיס איל לונג בברטאן. הביקור התמקד בתרומתה של צרפת להרתעה האסטרטגית האירופית ובמוכנות המבצעית של הכוח האסטרטגי האוקיינוסי (FOST)."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Triomphant-class SSBN",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-11",
+      "en": "item: Triomphant-class SSBN · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: Triomphant-class SSBN · תאריך: 2026-12-10 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The visit underscores the increasing importance of independent European nuclear capabilities within the NATO framework amidst shifting global security dynamics.",
+      "he": "הביקור מדגיש את החשיבות הגוברת של יכולות גרעיניות אירופיות עצמאיות במסגרת נאט״ו על רקע דינמיקת הביטחון העולמית המשתנה."
+     },
+     "israel": {
+      "en": "Israel maintains a strategic interest in the naval deterrence capabilities of its Mediterranean partners, and its own Dolphin-class submarines are often cited in discussions regarding regional strategic stability.",
+      "he": "ישראל מחזיקה באינטרס אסטרטגי ביכולות ההרתעה הימיות של שותפותיה באגן הים התיכון, כאשר צוללות ה״דולפין״ שלה מוזכרות לעיתים קרובות בהקשר של יציבות אסטרטגית אזורית."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla via X",
+       "u": "https://x.com/KomissarWhipla/status/2131292053501784312"
+      }
+     ],
+     "geo": {
+      "lat": 48.304,
+      "lng": -4.504,
+      "label_en": "Île Longue Naval Base, France",
+      "label_he": "בסיס הצי איל לונג, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Triomphant-class SSBN",
+       "name_he": "צוללת מסדרת טריומפאנט",
+       "manufacturer": "Naval Group",
+       "country": "France",
+       "category_en": "Nuclear-Powered Ballistic Missile Submarine",
+       "category_he": "צוללת גרעינית נושאת טילים בליסטיים",
+       "specs_en": "Armed with 16 M51 SLBMs; stealth-optimized hull; nuclear propulsion.",
+       "specs_he": "חמושה ב-16 טילי M51; גוף מותאם לחשאיות; הנעה גרעינית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZNaYiFWAAAALby.jpg?name=orig",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "KomissarWhipla via X"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Defense Infrastructure",
+     "typeHe": "תשתית ביטחונית",
+     "h": {
+      "en": "Rheinmetall Proposes 'Giga PtX' Concept for European Defense Energy Security",
+      "he": "ריינמטאל מציגה את קונספט ה-Giga PtX לביטחון אנרגטי ומוכנות ביטחונית באירופה"
+     },
+     "s": {
+      "en": "Rheinmetall has presented its Giga PtX concept to the European Parliament as a solution for securing energy supplies and enhancing defense readiness through sustainable fuel production.",
+      "he": "חברת ריינמטאל הציגה בפני הפרלמנט האירופי את קונספט ה-Giga PtX כפתרון להבטחת אספקת האנרגיה ולשיפור המוכנות הביטחונית באמצעות ייצור דלקים בני-קיימא."
+     },
+     "what": {
+      "en": "The Giga PtX (Power-to-X) concept involves large-scale production of synthetic fuels and hydrogen to ensure military logistics and infrastructure remain operational during energy crises. Rheinmetall argues that decentralized, secure energy production is a critical component of modern national defense.",
+      "he": "קונספט ה-Giga PtX (Power-to-X) מבוסס על ייצור רחב היקף של דלקים סינתטיים ומימן, במטרה להבטיח רציפות תפקודית של הלוגיסטיקה והתשתיות הצבאיות בעת משברי אנרגיה. ריינמטאל טוענת כי ייצור אנרגיה מבוזר ומאובטח מהווה מרכיב קריטי בביטחון הלאומי המודרני."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "European Union / Member States",
+      "item": "Giga PtX Energy Infrastructure",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Rheinmetall · buyer: European Union / Member States · item: Giga PtX Energy Infrastructure · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: ריינמטאל · רוכש/מפעיל: האיחוד האירופי / המדינות החברות · מערכת/פרויקט: תשתית אנרגיה גיגה פאוור-טו-אקס · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Energy resilience is increasingly viewed as a primary defense requirement, particularly in Europe, where dependence on external energy sources has been identified as a strategic vulnerability.",
+      "he": "חוסן אנרגטי נתפס כיום יותר ויותר כצורך ביטחוני מרכזי, במיוחד באירופה, שבה התלות במקורות אנרגיה חיצוניים הוגדרה כנקודת תורפה אסטרטגית."
+     },
+     "israel": {
+      "en": "Israeli defense companies like Elbit Systems have extensive partnerships with Rheinmetall; advancements in energy-independent logistics could influence future joint vehicle and base-protection projects.",
+      "he": "לחברות ביטחוניות ישראליות, דוגמת אלביט מערכות, שותפויות נרחבות עם ריינמטאל; פריצות דרך בתחום הלוגיסטיקה בעלת עצמאות אנרגטית עשויות להשפיע על פרויקטים משותפים עתידיים בתחומי הרכב והגנת המחנות."
+     },
+     "src": [
+      {
+       "t": "Rheinmetall AG",
+       "u": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-11-rheinmetall-giga-ptx-as-a-solution-for-securing-the-energy-supply"
+      }
+     ],
+     "geo": {
+      "lat": 50.833,
+      "lng": 4.382,
+      "label_en": "European Parliament, Brussels",
+      "label_he": "הפרלמנט האירופי, בריסל"
+     },
+     "systems": [
+      {
+       "name_en": "Giga PtX System",
+       "name_he": "מערכת Giga PtX",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "Energy Production Infrastructure",
+       "category_he": "תשתית ייצור אנרגיה",
+       "specs_en": "Synthetic fuel synthesis; hydrogen electrolysis; modular and scalable design.",
+       "specs_he": "סינתזת דלק סינתטי; אלקטרוליזה של מימן; עיצוב מודולרי וניתן להרחבה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZPkM3UWEAA46TQ.jpg",
+     "photo_outlet": "Rheinmetall AG",
+     "photo_credit_en": "Photo: Rheinmetall AG",
+     "photo_credit_he": "תמונה: ריינמטאל",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "AI & Software",
+     "typeHe": "בינה מלאכותית ותוכנה",
+     "h": {
+      "en": "Accenture Highlights Mission-Centric 'Super Intelligence' at the Tactical Edge",
+      "he": "אקסנצ׳ר מדגישה את חשיבותה של ״בינת-על״ ממוקדת-משימה בקצה הטקטי"
+     },
+     "s": {
+      "en": "Accenture argues that operational 'Super Intelligence' (SI) at the tactical edge must prioritize mission context and trusted data over generic AI models.",
+      "he": "אקסנצ׳ר טוענת כי ״בינת-על״ (SI) מבצעית בקצה הטקטי חייבת לתעדף את הקשר המשימה ונתונים מהימנים על פני מודלי בינה מלאכותית (AI) גנריים."
+     },
+     "what": {
+      "en": "In a new strategic outlook, Accenture emphasizes that for AI to be effective in combat environments (the 'tactical edge'), it requires realistic infrastructure and mission-specific data rather than just large-scale general models. This approach aims to move AI from demonstration phases to reliable operational deployment.",
+      "he": "בסקירה אסטרטגית חדשה, מדגישה אקסנצ׳ר כי כדי שבינה מלאכותית תהיה אפקטיבית בסביבות לחימה (״הקצה הטקטי״), היא זקוקה לתשתית ריאליסטית ולנתונים ייעודיים למשימה, ולא רק למודלים כלליים רחבי היקף. גישה זו נועדה להעביר את ה-AI משלבי ההדגמה לפריסה מבצעית אמינה."
+     },
+     "figs": {
+      "seller": "Accenture",
+      "buyer": "US Department of Defense",
+      "item": "Tactical Edge AI Framework",
+      "val": "N/A",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-11",
+      "en": "seller: Accenture · buyer: US Department of Defense · item: Tactical Edge AI Framework · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: אקסנצ'ר · רוכש/מפעיל: משרד הביטחון של ארה״ב · מערכת/פרויקט: תשתית בינה מלאכותית לקצה הטקטי · תאריך: 2026-12-10 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The shift toward 'Edge AI' is critical for maintaining decision superiority in contested environments where cloud connectivity may be severed.",
+      "he": "המעבר ל-״AI בקצה״ (Edge AI) חיוני לשמירה על עליונות החלטית בסביבות לחימה מאותגרות, שבהן הקישוריות לענן עלולה להיקטע."
+     },
+     "israel": {
+      "en": "Israeli startups like Hailo and Cortica are leaders in edge AI processing; the IDF's 'Digital Transformation' branch is actively integrating similar mission-centric AI into frontline units.",
+      "he": "חברות הזנק (סטארטאפ) ישראליות כמו Hailo ו-Cortica נחשבות למובילות בעיבוד AI בקצה; מנהלת הטרנספורמציה הדיגיטלית בצה״ל פועלת להטמעת בינה מלאכותית דומה, ממוקדת-משימה, ביחידות הקצה המבצעיות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/super-intelligence-at-the-edge-starts-with-the-mission-not-the-model/"
+      }
+     ],
+     "geo": {
+      "lat": 38.895,
+      "lng": -77.036,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Tactical Edge SI",
+       "name_he": "סופר-אינטליגנציה בקצה הטקטי",
+       "manufacturer": "Accenture / Various",
+       "country": "USA",
+       "category_en": "Artificial Intelligence Software",
+       "category_he": "תוכנת בינה מלאכותית",
+       "specs_en": "Low-latency processing; mission-context integration; hardened for contested environments.",
+       "specs_he": "עיבוד בשיהוי נמוך; שילוב הקשר משימה; מוקשח לסביבות מאוימות."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Accenture-tactical-edge-1-1024x681.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Accenture via Breaking Defense",
+     "photo_credit_he": "תמונה: אקסנצ׳ר דרך Breaking Defense",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Russian missile and drone strikes on Dnipro kill three and injure nine",
+      "he": "בקיצור: שלושה הרוגים ותשעה פצועים בתקיפות טילים וכטב״מים רוסיות על דניפרו"
+     },
+     "s": {
+      "en": "Russian forces launched a massive missile and FPV drone attack on Dnipro and the surrounding region, resulting in civilian casualties and infrastructure damage.",
+      "he": "כוחות רוסיים פתחו במתקפה משולבת של טילים וכטב״מי FPV על דניפרו וסביבתה, שהובילה לנפגעים בקרב אזרחים ולנזק כבד לתשתיות."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194061-three-killed-nine-injured-in-russian-attacks-on-dnipro-and-region.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796972973-587.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.6286,
+      "lng": 30.6882,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1000__a3",
+       "name_en": "Air Defense",
+       "name_he": "הגנה אווירית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 1 briefly noted.",
+     "Country focus: Germany (A1, A2), USA (B1, B2), France (D1), Ukraine (A3).",
+     "Deduplication: F-16 story (B1) is a material update to the terminology shift following the 2026-12-09 investigation."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 1 בקצרה.",
+     "מיקוד מדינות: גרמניה (A1, A2), ארה״ב (B1, B2), צרפת (D1), אוקראינה (A3).",
+     "מניעת כפילויות: סיפור ה-F-16 (B1) הוא עדכון מהותי לשינוי הטרמינולוגיה בעקבות החקירה מ-09.12.2026."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Specific radar models selected for Poland/Romania deployment.",
+     "Implementation of 'incorrect targeting' terminology in future Pentagon casualty reports.",
+     "NATO's next steps in integrating French strategic assets into collective planning.",
+     "Potential drop in Russian drone usage frequency following recent strike patterns."
+    ],
+    "he": [
+     "דגמי המכ״ם הספציפיים שייבחרו להצבה בפולין ורומניה.",
+     "יישום המונח ״טרגוט שגוי״ בדוחות נפגעים עתידיים של הפנטגון.",
+     "צעדי נאט״ו הבאים בשילוב נכסים אסטרטגיים צרפתיים בתכנון הקולקטיבי.",
+     "ירידה פוטנציאלית בתדירות השימוש בכטב״מים רוסיים בעקבות דפוסי התקיפה האחרונים."
+    ]
+   },
+   "edition_key": "2026-12-11-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZNaYiFWAAAALby.jpg?name=orig",
+     "outlet": "KomissarWhipla via X",
+     "caption_en": "☢️🇫🇷 Yesterday, the Secretary General and the ambassadors of NATO member countries visited the Île Longue base, which is home to the French strategic missile submarines, responsible for the oceanic component of the French deterrent. The pre",
+     "caption_he": "שגרירי נאט״ו ביקרו בבסיס הצוללות הגרעיניות הצרפתי איל לונג",
+     "credit_en": "Photo via KomissarWhipla via X",
+     "credit_he": "תמונה דרך KomissarWhipla via X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "☢️🇫🇷 yesterday, the secretary general and the ambassadors of nato member countries visited the île longue base, which is home to the french strategic missile submarines, responsible for the oceanic component of the french deterrent. the pre",
+     "context_reason": "Article photo matched keywords: base, nato, submarine, ambassadors",
+     "dimensions": "1199x798",
+     "local_src": "img/2026-12-11-1000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZPkM3UWEAA46TQ.jpg",
+     "outlet": "Rheinmetall AG",
+     "caption_en": "Rheinmetall Proposes 'Giga PtX' Concept for European Defense Energy Security",
+     "caption_he": "ריינמטאל מציגה את קונספט ה-Giga PtX לביטחון אנרגטי ומוכנות ביטחונית באירופה",
+     "credit_en": "Photo: Rheinmetall AG",
+     "credit_he": "תמונה: ריינמטאל",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Conceptual illustration of renewable energy sources and hydrogen production",
+     "context_reason": "The image illustrates the core themes of the 'Giga PtX' (Power-to-X) concept, specifically renewable energy integration and hydrogen production, which are central to the story.",
+     "dimensions": "1024x512",
+     "local_src": "img/2026-12-11-1000/A2.jpg"
+    },
+    "B2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Accenture-tactical-edge-1-1024x681.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Super Intelligence at the edge starts with the mission, not the model",
+     "caption_he": "אקסנצ׳ר מדגישה את חשיבותה של ״בינת-על״ ממוקדת-משימה בקצה הטקטי",
+     "credit_en": "Photo: Accenture via Breaking Defense",
+     "credit_he": "תמונה: אקסנצ׳ר דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US Air Force HH-60G Pave Hawk helicopter on a flight line",
+     "context_reason": "The image depicts a US military aircraft at a tactical location, which serves as a relevant visual representation for a story about tactical edge technology and mission-centric operations.",
+     "dimensions": "1024x681",
+     "local_src": "img/2026-12-11-1000/B2.jpg"
+    },
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796972973-587.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Three killed, nine injured in Russian attacks on Dnipro and region",
+     "caption_he": "בקיצור: שלושה הרוגים ותשעה פצועים בתקיפות טילים וכטב״מים רוסיות על דניפרו",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Residential building on fire at night following an attack",
+     "context_reason": "The image depicts the aftermath of a missile or drone strike on a residential area, which directly illustrates the story's context regarding infrastructure damage and civilian casualties.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-1000/A3.jpg"
+    }
+   }
+  },
   "2026-12-11-0900": {
    "date": "2026-12-11",
    "slot": "0900",
@@ -23172,7 +23653,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 19,
+     "merged_count": 20,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -23189,7 +23670,8 @@ window.DEFENSE_BRIEF_FEED = {
       "2026-12-11-0600",
       "2026-12-11-0700",
       "2026-12-11-0800",
-      "2026-12-11-0900"
+      "2026-12-11-0900",
+      "2026-12-11-1000"
      ],
      "_all_countries": [
       "us"
