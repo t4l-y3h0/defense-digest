@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-0800",
+ "updated_at": "2026-12-11-0900",
  "dates": [
+  "2026-12-11-0900",
   "2026-12-11-0800",
   "2026-12-11-0600",
   "2026-12-11-0500",
@@ -9440,6 +9441,359 @@
   }
  ],
  "digests": {
+  "2026-12-11-0900": {
+   "date": "2026-12-11",
+   "slot": "0900",
+   "wstart": "2026-12-11T06:03:00Z",
+   "wend": "2026-12-11T07:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Avigdor Liberman assumes role as Israel's Defense Minister following government transition.",
+      "Germany expands armored vehicle fleet with EUR 500M order for 248 Patria 6x6 units.",
+      "Pentagon reclassifies F-16 friendly-fire incident as 'incorrect targeting' to replace 'friendly fire' terminology."
+     ],
+     "he": [
+      "אביגדור ליברמן נכנס לתפקידו כשר הביטחון לאחר חילופי הממשל.",
+      "גרמניה מרחיבה את צי הרק״ם שלה עם הזמנה בשווי 500 מיליון אירו ל-248 רכבי Patria 6x6.",
+      "הפנטגון מסווג מחדש את תקרית הירי הדו-צדדי ב-F-16 כ'הכוונת מטרה שגויה' במקום 'אש ידידותית'."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Leadership",
+     "typeHe": "הנהגה ביטחונית",
+     "h": {
+      "en": "Avigdor Liberman Holds First Meeting as Defense Minister with IDF Chief of Staff",
+      "he": "אביגדור ליברמן מקיים פגישת עבודה ראשונה כשר הביטחון עם הרמטכ״ל"
+     },
+     "s": {
+      "en": "Newly sworn-in Defense Minister Avigdor Liberman met with Lt. Gen. Eyal Zamir to discuss immediate security priorities. This follows the formal transition of the defense portfolio last night.",
+      "he": "שר הביטחון הנכנס אביגדור ליברמן נפגש עם הרמטכ״ל רב-אלוף אייל זמיר לדיון בסדרי עדיפויות ביטחוניים מיידיים. הפגישה התקיימה לאחר העברת תיק הביטחון אמש."
+     },
+     "what": {
+      "en": "Defense Minister Avigdor Liberman conducted his inaugural work meeting with IDF Chief of Staff Lt. Gen. Eyal Zamir this morning. The meeting focused on the current operational landscape and the transition of the ministry following the swearing-in of the new government.",
+      "he": "שר הביטחון אביגדור ליברמן קיים הבוקר את פגישת העבודה הראשונה שלו עם הרמטכ״ל רב-אלוף אייל זמיר. הפגישה התמקדה במצב המבצעי הנוכחי ובהעברת סמכויות המשרד בעקבות השבעת הממשלה החדשה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Defense Ministry Leadership",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "item: Defense Ministry Leadership · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: Defense Ministry Leadership · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The meeting marks the official start of the new defense administration's oversight of the IDF's strategic and operational activities.",
+      "he": "הפגישה מסמנת את תחילת עבודתו הרשמית של שר הביטחון החדש בפיקוח על הפעילות האסטרטגית והמבצעית של צה״ל."
+     },
+     "israel": {
+      "en": "Direct impact on Israeli national security policy and IDF command structure.",
+      "he": "השפעה ישירה על מדיניות הביטחון הלאומי של ישראל ומבנה הפיקוד של צה״ל."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian (X)",
+       "u": "https://x.com/manniefabian/status/2131282503306809792"
+      }
+     ],
+     "geo": {
+      "lat": 31.77,
+      "lng": 35.21,
+      "label_en": "Jerusalem, Israel",
+      "label_he": "ירושלים, ישראל"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZPWAfHWIAATRqJ.jpg",
+     "photo_outlet": "Mannie Fabian (X)",
+     "photo_credit_en": "Photo: Mannie Fabian via X",
+     "photo_credit_he": "תמונה: מאני פביאן דרך X",
+     "photo_caption_en": "Defense Minister Avigdor Liberman and IDF Chief of Staff Lt. Gen. Eyal Zamir.",
+     "photo_caption_he": "שר הביטחון אביגדור ליברמן והרמטכ״ל רב-אלוף אייל זמיר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-10-2200",
+      "id": "B1",
+      "uid": "2026-12-10-2200__B1",
+      "date": "2026-12-10",
+      "h": {
+       "en": "IDF Bids Farewell to Defense Minister Israel Katz",
+       "he": "צה״ל נפרד משר הביטחון ישראל כ״ץ"
+      },
+      "prev_summary": {
+       "en": "The IDF held a farewell ceremony for outgoing Defense Minister Israel Katz.",
+       "he": "צה״ל ערך טקס פרידה משר הביטחון היוצא ישראל כץ."
+      },
+      "new_info": {
+       "en": "Newly appointed Defense Minister Avigdor Liberman held his first working meeting with the IDF Chief of Staff to discuss security priorities.",
+       "he": "שר הביטחון הנכנס אביגדור ליברמן קיים את פגישת העבודה הראשונה שלו עם הרמטכ״ל לדיון בסדרי עדיפויות ביטחוניים."
+      }
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0900__a1",
+       "name_en": "Defense Ministry Leadership",
+       "name_he": "Defense Ministry Leadership (הנהגה ביטחונית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Defense Ministry Leadership · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מערכת/פרויקט: Defense Ministry Leadership · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Unmanned Surface Vessels",
+     "typeHe": "כלי שיט בלתי מאוישים",
+     "h": {
+      "en": "China Unveils 'Pentamaran' Strike USV Concept at Zhuhai Airshow",
+      "he": "סין חושפת קונספט של כלי שיט בלתי מאויש תוקף מסוג 'פנטמרן' בתערוכת ג'והאי"
+     },
+     "s": {
+      "en": "China State Shipbuilding Corporation (CSSC) showcased its 'Flying Blade' pentamaran USV concept at Zhuhai 2026. The 420-tonne vessel is designed for high-payload surface warfare missions.",
+      "he": "תאגיד בניית הספינות של סין (CSSC) הציג את קונספט כלי השיט הבלתי מאויש 'Flying Blade' בתצורת פנטמרן בתערוכת ג'והאי 2026. הכלי, במשקל 420 טון, מיועד למשימות לוחמה ימית עם מטען ייעודי כבד."
+     },
+     "what": {
+      "en": "The 'Flying Blade' USV, first identified in satellite imagery in November 2026, was officially displayed at the Zhuhai Airshow. The pentamaran hull design is intended to provide high stability and speed for strike operations.",
+      "he": "כלי השיט הבלתי מאויש 'Flying Blade', שזוהה לראשונה בצילומי לוויין בנובמבר 2026, הוצג רשמית בתערוכת ג'והאי. תצורת גוף הפנטמרן נועדה לספק יציבות ומהירות גבוהות עבור פעולות תקיפה."
+     },
+     "figs": {
+      "seller": "CSSC",
+      "buyer": "N/A",
+      "item": "Flying Blade USV",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: CSSC · item: Flying Blade USV · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: CSSC · מערכת/פרויקט: Flying Blade USV · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The development highlights China's aggressive expansion into autonomous naval strike platforms for contested maritime environments.",
+      "he": "הפיתוח מדגיש את ההתרחבות האגרסיבית של סין לפלטפורמות תקיפה ימיות אוטונומיות עבור סביבות ימיות מאוימות."
+     },
+     "israel": {
+      "en": "Monitoring Chinese naval technology proliferation is critical for regional maritime security assessments.",
+      "he": "ניטור התפשטות הטכנולוגיה הימית הסינית הוא קריטי להערכות ביטחון ימי אזוריות."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/china-teases-with-pentamaran-strike-usv-concept-in-zhuhai-show-foc/"
+      }
+     ],
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Flying-Blade.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "photo_credit_en": "Photo: Asian Military Review",
+     "photo_credit_he": "תמונה: Asian Military Review",
+     "photo_caption_en": "Flying Blade pentamaran USV concept.",
+     "photo_caption_he": "קונספט כלי שיט בלתי מאויש פנטמרן Flying Blade.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 39.9837,
+      "lng": 116.5726,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0900__d2",
+       "name_en": "Flying Blade USV",
+       "name_he": "Flying Blade USV (כלי שיט בלתי מאוישים)",
+       "manufacturer": "CSSC",
+       "country": "CN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: CSSC · item: Flying Blade USV · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "יצרן/ספק: CSSC · מערכת/פרויקט: Flying Blade USV · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-Terrorism",
+     "typeHe": "לוחמה בטרור",
+     "h": {
+      "en": "IDF Razes Home of Terrorist Responsible for Gush Etzion Car-Ramming Attack",
+      "he": "צה״ל הרס את בית המחבל שביצע את פיגוע הדריסה בצומת גוש עציון"
+     },
+     "s": {
+      "en": "IDF forces demolished the home of Amjad al-Natsha, who carried out a car-ramming attack in Gush Etzion on May 31. The attack resulted in injuries to two Israeli teenagers.",
+      "he": "כוחות צה״ל הרסו את ביתו של אמג'ד אל-נאטשה, שביצע פיגוע דריסה בצומת גוש עציון ב-31 במאי. בפיגוע נפצעו שתי נערות ישראליות."
+     },
+     "what": {
+      "en": "Following legal procedures, IDF engineering units razed the Hebron-based residence of the terrorist responsible for the May 31 attack at a Gush Etzion bus stop. The operation was conducted as part of the IDF's ongoing counter-terrorism enforcement policy.",
+      "he": "בהמשך להליכים משפטיים, יחידות הנדסה של צה״ל הרסו את ביתו בחברון של המחבל האחראי לפיגוע ב-31 במאי בתחנת אוטובוס בגוש עציון. הפעולה בוצעה כחלק ממדיניות האכיפה נגד טרור של צה״ל."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Counter-Terrorism Enforcement",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "item: Counter-Terrorism Enforcement · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: Counter-Terrorism Enforcement · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The demolition serves as a deterrent measure against future terror attacks in the West Bank sector.",
+      "he": "ההריסה משמשת כאמצעי הרתעה מפני פיגועי טרור עתידיים בגזרת יהודה ושומרון."
+     },
+     "israel": {
+      "en": "Direct IDF operational activity in the West Bank.",
+      "he": "פעילות מבצעית ישירה של צה״ל ביהודה ושומרון."
+     },
+     "src": [
+      {
+       "t": "IDF Online",
+       "u": "https://www.idf.il/357297"
+      }
+     ],
+     "geo": {
+      "lat": 31.62,
+      "lng": 35.11,
+      "label_en": "Hebron, West Bank",
+      "label_he": "חברון, יהודה ושומרון"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZPVSRrXwAA_Dtz.jpg",
+     "photo_outlet": "IDF Online",
+     "photo_credit_en": "Photo: IDF",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "IDF engineering forces operating in Hebron.",
+     "photo_caption_he": "כוחות הנדסה של צה״ל פועלים בחברון.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0900__a3",
+       "name_en": "Counter-Terrorism Enforcement",
+       "name_he": "Counter-Terrorism Enforcement (לוחמה בטרור)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Counter-Terrorism Enforcement · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מערכת/פרויקט: Counter-Terrorism Enforcement · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany D1, China D2."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה D1, סין D2."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential policy shifts under new Defense Minister Liberman.",
+     "Track German integration of Patria 6x6 vehicles into NATO exercises.",
+     "Observe French progress on conventional ballistic missile risk-reduction studies.",
+     "Watch for further technical details on China's 'Flying Blade' USV capabilities."
+    ],
+    "he": [
+     "מעקב אחר שינויי מדיניות פוטנציאליים תחת שר הביטחון החדש ליברמן.",
+     "מעקב אחר שילוב רכבי Patria 6x6 הגרמניים בתרגילי נאט״ו.",
+     "מעקב אחר התקדמות צרפת במחקרי הפחתת סיכונים לטילים בליסטיים קונבנציונליים.",
+     "מעקב אחר פרטים טכניים נוספים על יכולות כלי השיט הבלתי מאויש 'Flying Blade' של סין."
+    ]
+   },
+   "edition_key": "2026-12-11-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZPWAfHWIAATRqJ.jpg",
+     "outlet": "Mannie Fabian (X)",
+     "caption_en": "Defense Minister Avigdor Liberman and IDF Chief of Staff Lt. Gen. Eyal Zamir.",
+     "caption_he": "שר הביטחון אביגדור ליברמן והרמטכ״ל רב-אלוף אייל זמיר.",
+     "credit_en": "Photo: Mannie Fabian via X",
+     "credit_he": "תמונה: מאני פביאן דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Avigdor Liberman meeting with an IDF officer",
+     "context_reason": "The image depicts the exact meeting described in the story, showing the Defense Minister in a formal discussion with a high-ranking IDF official.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-11-0900/A1.jpg"
+    },
+    "D2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/Flying-Blade.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Flying Blade pentamaran USV concept.",
+     "caption_he": "קונספט כלי שיט בלתי מאויש פנטמרן Flying Blade.",
+     "credit_en": "Photo: Asian Military Review",
+     "credit_he": "תמונה: Asian Military Review",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: flying, 2026, blade",
+     "dimensions": "1280x960",
+     "local_src": "img/2026-12-11-0900/D2.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HZPVSRrXwAA_Dtz.jpg",
+     "outlet": "IDF Online",
+     "caption_en": "IDF engineering forces operating in Hebron.",
+     "caption_he": "כוחות הנדסה של צה״ל פועלים בחברון.",
+     "credit_en": "Photo: IDF",
+     "credit_he": "תמונה: דובר צה״ל",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "IDF soldiers using rotary hammers to drill into a wall",
+     "context_reason": "The image depicts IDF soldiers performing structural drilling, which is a standard procedure during the preparation of a home demolition operation.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-11-0900/A3.jpg"
+    }
+   }
+  },
   "2026-12-11-0800": {
    "date": "2026-12-11",
    "slot": "0800",
@@ -22818,7 +23172,7 @@
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 18,
+     "merged_count": 19,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -22834,7 +23188,8 @@
       "2026-12-11-0500",
       "2026-12-11-0600",
       "2026-12-11-0700",
-      "2026-12-11-0800"
+      "2026-12-11-0800",
+      "2026-12-11-0900"
      ],
      "_all_countries": [
       "us"
@@ -27786,6 +28141,10 @@
        "u": "https://www.hartpunkt.de/franzoesische-dga-vergibt-risikominimierungsstudie-fuer-konventionelle-ballistische-rakete-an-arianegroup/"
       },
       {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/france-arianegroup-ballistic-missile/"
+      },
+      {
        "t": "ArianeGroup",
        "u": "https://www.ariane.group/actualite/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/"
       },
@@ -27817,11 +28176,12 @@
        "specs_he": "‏מפתחת: ArianeGroup • קונה: סוכנות הרכש הצרפתית DGA • פריט: מחקר דו-שנתי (ELR) לטיל בליסטי קונבנציונלי דו-שלבי (>2,500 ק״מ) • שווי: לא פורסם • לו״ז: חוזה מימוש ב-‪2028‬, כשירות ב-‪2035–2036‬ • תאריך דיווח: ‪09.12.2026‬."
       }
      ],
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-09-2100",
       "2026-12-09-2200",
-      "2026-12-09-2300"
+      "2026-12-09-2300",
+      "2026-12-11-0900"
      ],
      "_all_countries": [
       "fr"
@@ -27855,6 +28215,14 @@
        },
        "t": "Hartpunkt",
        "edition": "2026-12-09-2300"
+      },
+      {
+       "h": {
+        "en": "France Commissions ArianeGroup for 2,500km-plus Ballistic Missile Study",
+        "he": "צרפת מזמינה מ-ArianeGroup מחקר לפיתוח טיל בליסטי לטווח של מעל 2,500 ק״מ"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-11-0900"
       }
      ]
     },
@@ -45678,6 +46046,10 @@
        "u": "https://www.edrmagazine.eu/germany-exercises-an-option-for-248-patria-6x6-vehicles"
       },
       {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/germany-patria-cavs-vehicles/"
+      },
+      {
        "t": "hartpunkt (DE)",
        "u": "https://www.hartpunkt.de/cavs-deutschland-beschafft-248-weitere-patria-radpanzer/"
       },
@@ -45728,9 +46100,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-09-2100",
+      "2026-12-11-0900",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -45749,6 +46122,14 @@
        },
        "t": "EDR Magazine",
        "edition": "2026-12-09-2100"
+      },
+      {
+       "h": {
+        "en": "Germany Exercises Option for 248 Patria 6x6 Armored Vehicles",
+        "he": "גרמניה מממשת אופציה ל-248 רכבים משוריינים מסוג Patria 6x6"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-11-0900"
       },
       {
        "h": {
