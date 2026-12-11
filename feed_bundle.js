@@ -17314,6 +17314,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/france-orders-mbdas-stealthier-ncm-mk2-cruise-missile-able-to-hit-targets-more-than-1000-km-away/"
+      },
+      {
        "t": "Defense War Room",
        "u": "https://defensewarroom.com/2026/12/11/france-ncm-mk2-cruise-missile/"
       }
@@ -17364,7 +17368,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "ה-DGA העניק רשמית ל-MBDA את חוזה הפיתוח והייצור המלא של מערכת טילי השיוט NCM Mk2."
       }
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-11-1300",
       "2026-12-11"
@@ -17441,6 +17445,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "EDR Magazine",
        "u": "https://www.edrmagazine.eu/oshkosh-defense-selected-to-support-u-s-armys-common-autonomous-multi-domain-launcher-medium-program"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
       }
      ],
      "geo": {
@@ -17470,7 +17478,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-11-2000"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Oshkosh Defense has been selected by the U.S. Army to support the Common Autonomous Multi-Domain Launcher Medium (CAML-M) program. The effort aims to field unmanned heavy tactical launcher chassis for distributed long-range precision fires.",
+      "The U.S. Army has awarded Oshkosh Defense a contract to develop an autonomous vehicle platform for the Common Autonomous Multi-Domain Launcher (CAML) medium program.",
+      "Oshkosh will build the autonomous mobility platform that controls the optionally crewed base and the munitions pallet. This system is designed to enhance logistics and fire support in contested environments."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Oshkosh Defense Selected for U.S. Army's CAML-Medium Autonomous Launcher",
+        "he": "Oshkosh Defense נבחרה לפיתוח משגר אוטונומי בינוני מסוג CAML עבור צבא ארה״ב."
+       },
+       "t": "Breaking Defense",
+       "edition": "2026-12-11-2000"
+      }
+     ]
     },
     {
      "id": "C4",
@@ -26240,6 +26270,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/germanys-bundestag-budget-committee-approves-purchase-of-more-patriot-gem-t-missiles-through-nato-agency/"
       },
       {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/"
+      },
+      {
        "t": "German MoD (BMVg)",
        "u": "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114"
       },
@@ -26276,9 +26310,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-11-2000"
      ],
      "_all_countries": [
       "de",
@@ -26297,6 +26332,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "German MoD (BMVg)",
        "edition": "2026-12-11"
+      },
+      {
+       "h": {
+        "en": "German Bundestag Budget Committee Clears EUR 3 Billion Military Procurement Package",
+        "he": "ועדת התקציב של הבונדסטאג אישרה חבילת רכש צבאי בהיקף 3 מיליארד אירו."
+       },
+       "t": "Defense News",
+       "edition": "2026-12-11-2000"
       }
      ]
     },
