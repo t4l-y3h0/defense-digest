@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1300",
+ "updated_at": "2026-12-11-1400",
  "dates": [
+  "2026-12-11-1400",
   "2026-12-11-1300",
   "2026-12-11-1200",
   "2026-12-11-1130",
@@ -9445,6 +9446,879 @@
   }
  ],
  "digests": {
+  "2026-12-11-1400": {
+   "date": "2026-12-11",
+   "slot": "1400",
+   "wstart": "2026-12-11T11:03:00Z",
+   "wend": "2026-12-11T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli Defense Minister Avigdor Liberman holds high-level deliberations with IDF Chief of Staff and MAG regarding conscription legislation.",
+      "German Bundestag budget committee clears funding framework for four additional Boeing P-8A Poseidon maritime patrol aircraft.",
+      "U.S. Navy awards USD 241.9 million trilateral AUKUS contract to Product Development Associates for submarine combat system hardware."
+     ],
+     "he": [
+      "שר הביטחון אביגדור ליברמן קיים דיון אסטרטגי עם הרמטכ״ל והפצ״ר בנושא חוק הגיוס.",
+      "ועדת התקציב של הבונדסטאג הגרמני אישרה את המסגרת התקציבית לרכישת ארבעה מטוסי סיור ימיים נוספים מדגם P-8A Poseidon.",
+      "צי ארה״ב העניק חוזה תלת-לאומי במסגרת AUKUS בשווי 241.9 מיליון דולר לחברת Product Development Associates לאספקת חומרה למערכות קרב של צוללות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CH",
+     "countryHe": "שווייץ",
+     "type": "C-UAS",
+     "typeHe": "נגד כטב״מים",
+     "h": {
+      "en": "Swiss Acoustic Sensor System Tracks Drones in 3D by Passive Sound Signature",
+      "he": "מערכת חיישנים אקוסטיים שווייצרית עוקבת אחר כטב״מים בתלת-ממד באמצעות חתימת קול פסיבית."
+     },
+     "s": {
+      "en": "A new acoustic sensing system developed in Switzerland provides 3D tracking of incoming drones relying solely on sound emissions, bypassing radio-frequency silence tactics. The system offers an effective counter-drone detection layer for high-value static infrastructure.",
+      "he": "מערכת גילוי אקוסטית חדשה שפותחה בשווייץ מספקת מעקב תלת-ממדי אחר כטב״מים מתקרבים על בסיס פליטת הקול שלהם בלבד, תוך עקיפת טקטיקות של דממת אלחוט. המערכת מספקת שכבת גילוי יעילה להגנת תשתיות קריטיות."
+     },
+     "what": {
+      "en": "Defense researchers in Switzerland have demonstrated a passive acoustic sensor architecture capable of detecting and triangulating small uncrewed aerial systems (sUAS) in 3D space by their acoustic signatures. Because modern tactical loitering munitions and reconnaissance drones increasingly operate under strict radio frequency (RF) silence and low radar cross-section profiles, passive acoustic detection provides a continuous ground-based tracking feed without emitting active signals.",
+      "he": "חוקרי ביטחון בשווייץ הציגו ארכיטקטורת חיישנים אקוסטיים פסיביים המסוגלת לגלות ולבצע טריאנגולציה בתלת-ממד של כלי טיס בלתי מאוישים קטנים (sUAS) לפי החתימה האקוסטית שלהם. מכיוון שחימושים משוטטים וכטב״מי סיור מודרניים פועלים יותר ויותר תחת דממת אלחוט (RF) ובעלי שטח חתך מכ״ם נמוך, הגילוי האקוסטי הפסיבי מספק מעקב רציף ללא פליטת אותות אקטיביים."
+     },
+     "figs": {
+      "seller": "Swiss Defense Tech Developers",
+      "buyer": "Global Defense Procurement",
+      "item": "Passive 3D Acoustic Drone Tracking Array",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Swiss Defense Tech Developers · buyer: Global Defense Procurement · item: Passive 3D Acoustic Drone Tracking Array · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: מפתחי טכנולוגיות הגנה שווייצריים · קונה: רכש הגנה גלובלי · פריט: מערך מעקב פסיבי תלת-ממדי אקוסטי אחר רחפנים · ערך: לא פורסם · תאריך עסקה: 11/12/2026 · תאריך דיווח: 11/12/2026"
+     },
+     "why": {
+      "en": "Acoustic tracking addresses a key vulnerability in layered air defense where autonomous, RF-silent strike drones evade traditional electronic warfare direction finders and short-range radars.",
+      "he": "מעקב אקוסטי מספק מענה לפער מבצעי בולט בהגנה אווירית רב-שכבתית, שבה כטב״מים תוקפים ואוטונומיים הפועלים בדממת אלחוט עוקפים מקלטי לוחמה אלקטרונית ומכ״מים לטווח קצר."
+     },
+     "israel": {
+      "en": "Complements Israeli multi-layered C-UAS arrays (such as Elbit's ReFlight and Rafael's Drone Dome) by integrating passive acoustic nodes for urban and dense terrain defense.",
+      "he": "המערכת משלימה מערכי הגנה נגד כטב״מים (C-UAS) ישראליים (כגון Drone Dome של רפאל ומערכות אלביט) באמצעות שילוב חיישנים אקוסטיים פסיביים להגנה במתווים אורבניים ושטח צפוף."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/sensors-drones-3d-sound/"
+      }
+     ],
+     "geo": {
+      "lat": 46.948,
+      "lng": 7.4474,
+      "label_en": "Bern, Switzerland",
+      "label_he": "ברן, שווייץ"
+     },
+     "systems": [
+      {
+       "name_en": "Acoustic 3D C-UAS Sensor",
+       "name_he": "חיישן אקוסטי בתלת-ממד נגד כטב״מים",
+       "manufacturer": "Swiss Defense Tech",
+       "country": "Switzerland",
+       "category_en": "Passive Acoustic Drone Detection",
+       "category_he": "גילוי כטב״מים אקוסטי פסיבי",
+       "specs_en": "3D acoustic triangulation; RF-independent; passive non-emitting array.",
+       "specs_he": "טריאנגולציה אקוסטית בתלת-ממד; בלתי תלוי בתדרי רדיו; מערך פסיבי ללא פליטה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-swiss-sensors-drones-sound.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Policy / Military Governance",
+     "typeHe": "מדיניות / מנהל צבאי",
+     "h": {
+      "en": "Defense Minister Liberman Meets IDF Chief of Staff and MAG to Discuss Conscription Law Reforms",
+      "he": "שר הביטחון ליברמן נועד עם הרמטכ״ל והפצ״ר לדיון ברפורמות בחוק הגיוס."
+     },
+     "s": {
+      "en": "Newly appointed Israeli Defense Minister Avigdor Liberman convened an urgent strategic working session with IDF Chief of Staff Lt. Gen. Eyal Zamir and Military Advocate General Maj. Gen. Itai Ofir to address military conscription legislation. Liberman expressed full confidence in formulating an effective framework for IDF manpower mobilization.",
+      "he": "שר הביטחון הנכנס אביגדור ליברמן כינס פגישת עבודה אסטרטגית עם הרמטכ״ל רב-אלוף אייל זמיר והפרקליט הצבאי הראשי אלוף איתי אופיר בנושא חוק הגיוס. ליברמן הביע אמון מלא בגיבוש מתווה יעיל לגיוס וניהול משאבי האנוש בצה״ל."
+     },
+     "what": {
+      "en": "Israel's Defense Ministry confirmed that Minister Avigdor Liberman held detailed consultations with Lt. Gen. Eyal Zamir and Maj. Gen. Itai Ofir. The discussion centered on aligning legal parameters with defense force requirements, ensuring operational readiness and force structure durability following extended regional combat operations across multiple fronts.",
+      "he": "משרד הביטחון אישר כי השר אביגדור ליברמן קיים התייעצות מפורטת עם רב-אלוף אייל זמיר ואלוף איתי אופיר. הדיון התמקד בהתאמת המתווה המשפטי לצורכי הסד״כ של צה״ל, תוך הבטחת הכשירות המבצעית ושימור מבנה הכוח בעקבות הלחימה הממושכת במספר גזרות."
+     },
+     "figs": {
+      "seller": "Israel Ministry of Defense",
+      "buyer": "Israel Defense Forces",
+      "item": "Military Conscription Legislative Framework",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Israel Ministry of Defense · buyer: Israel Defense Forces · item: Military Conscription Legislative Framework · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: משרד הביטחון הישראלי · קונה: צבא ההגנה לישראל · פריט: מסגרת חקיקה לגיוס לצבא · ערך: לא נמסר · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Manpower legislation directly dictates IDF active-duty and reserve sustainability, impacting structural readiness for long-term multi-front operational defense requirements.",
+      "he": "חקיקת הגיוס משפיעה ישירות על יכולת ההתמדה של צה״ל בסדיר ובמילואים, וקובעת את מוכנות המבנה הארגוני לצרכים המבצעיים ארוכי הטווח."
+     },
+     "israel": {
+      "en": "Direct Israeli MoD policy and IDF supreme command strategic planning session.",
+      "he": "דיון מדיניות ישיר של שר הביטחון הישראלי והפיקוד העליון של צה״ל."
+     },
+     "src": [
+      {
+       "t": "Emmanuel Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2131357182557823180"
+      }
+     ],
+     "geo": {
+      "lat": 32.0537,
+      "lng": 34.7597,
+      "label_en": "Camp Rabin (Kirya), Tel Aviv, Israel",
+      "label_he": "מחנה רבין (הקריה), תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1400__b1",
+       "name_en": "Military Conscription Legislative Framework",
+       "name_he": "Military Conscription Legislative Framework (מדיניות / מנהל צבאי)",
+       "manufacturer": "Israel Ministry of Defense",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Israel Ministry of Defense · buyer: Israel Defense Forces · item: Military Conscription Legislative Framework · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מוכר: משרד הביטחון הישראלי · קונה: צבא ההגנה לישראל · פריט: מסגרת חקיקה לגיוס לצבא · ערך: לא נמסר · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Maritime Patrol Aircraft",
+     "typeHe": "מטוס סיור ימי",
+     "h": {
+      "en": "Country Focus (Germany): Bundestag Budget Committee Clears Path for Four Additional P-8A Poseidon Aircraft",
+      "he": "מיקוד מדינה (גרמניה): ועדת התקציב של הבונדסטאג סללה את הדרך לרכישת 4 מטוסי P-8A Poseidon נוספים"
+     },
+     "s": {
+      "en": "German parliamentary budget lawmakers have created the financial prerequisites in the 2027 defense budget planning to expand the German Navy's maritime patrol fleet with four additional Boeing P-8A Poseidon aircraft. The expansion reinforces Baltic and North Sea anti-submarine warfare (ASW) capabilities.",
+      "he": "מחוקקי התקציב בפרלמנט הגרמני אישרו את התנאים הכספיים בדיוני תקציב 2027 להרחבת צי מטוסי הסיור הימיים של הצי הגרמני בארבעה מטוסי Boeing P-8A Poseidon נוספים. ההרחבה תחזק את יכולות לחימת נגד צוללות (ASW) בים הבלטי ובים הצפוני."
+     },
+     "what": {
+      "en": "During negotiations for the 2027 federal budget, the Bundestag Budget Committee approved dedicated financial allocations allowing the Ministry of Defense to procure four additional P-8A Poseidon maritime surveillance and anti-submarine warfare aircraft. This decision increases Germany's overall planned Poseidon fleet beyond the initial eight platforms ordered under US Foreign Military Sales (FMS).",
+      "he": "במהלך המשא ומתן על התקציב הפדרלי לשנת 2027, ועדת התקציב של הבונדסטאג אישרה הקצאות כספיות ייעודיות המאפשרות למשרד ההגנה לרכוש ארבעה מטוסי מעקב ימיים נוספים מסוג P-8A פוסידון ולוחמה נגד צוללות. החלטה זו מגדילה את צי הפוסידון המתוכנן הכולל של גרמניה מעבר לשמונה הפלטפורמות הראשוניות שהוזמנו במסגרת מכירות צבאיות חוץ אמריקאיות (FMS)."
+     },
+     "figs": {
+      "seller": "Boeing / US Navy (FMS)",
+      "buyer": "German Navy (Bundeswehr)",
+      "item": "4 P-8A Poseidon Maritime Patrol Aircraft",
+      "val": "Undisclosed (Multi-Billion EUR line item)",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Boeing / US Navy (FMS) · buyer: German Navy (Bundeswehr) · item: 4 P-8A Poseidon Maritime Patrol Aircraft · val: Undisclosed (Multi-Billion EUR line item) · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: בואינג / הצי האמריקאי (FMS) · קונה: הצי הגרמני (בונדסווהר) · פריט: 4 P-8A מטוסי סיור ימיים של פוסידון · ערך: לא ידוע (פריט שורה של מיליארדי אירו) · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12"
+     },
+     "why": {
+      "en": "Expanding the P-8A fleet secures NATO's northern flank against Russian submarine activity and ensures continuous long-range maritime surveillance capability following the retirement of Germany's P-3C Orion fleet.",
+      "he": "הרחבת צי ה-P-8A מבטיחה את הגנת האגף הצפוני של נאט״ו מפני פעילות צוללות רוסיות ומבטיחה רציפות מבצעית בסיור ימי ארוך-טווח בעקבות הוצאת מטוסי ה-P-3C אוריון משירות."
+     },
+     "israel": {
+      "en": "Germany's expanded naval ASW sensors integrate advanced radar sub-components, reflecting wider European adoption of modern maritime patrol systems.",
+      "he": "הרחבת מערכי הסיור הימי של גרמניה משתלבת במגמה האירופית לחיזוק חיישנים ימיים וציוד לחימה נגד צוללות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/kauf-von-vier-weiteren-p-8a-poseidon-fuer-die-deutsche-marine-rueckt-naeher/"
+      }
+     ],
+     "geo": {
+      "lat": 52.5186,
+      "lng": 13.3763,
+      "label_en": "Bundestag, Berlin, Germany",
+      "label_he": "בונדסטאג, ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "P-8A Poseidon",
+       "name_he": "P-8A פוסידון",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "Maritime Patrol & Anti-Submarine Warfare Aircraft",
+       "category_he": "מטוס סיור ימי ולחימה נגד צוללות",
+       "specs_en": "APY-10 multi-mission maritime radar; sonobuoy dispensers; Mk 54 torpedoes and Harpoon missiles.",
+       "specs_he": "מכ״ם ימי APY-10; משגרי מצופים אקוסטיים; טורפדו Mk 54 וטילי הרפון."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2025/10/Seefernaufklaerer-und-U-Boot-Jaeger-Poseidon-P-8A-der-Deutschen-Marine_Bild_Bundeswehr_Benny-Rudloff.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Concept Experimentation",
+     "typeHe": "ניסוי קונספטים מבצעיים",
+     "h": {
+      "en": "Briefly noted: Tec-Masters Wins USD 200 Million U.S. Army Deal for Future Force Concept Experimentation",
+      "he": "בקצרה: חברת Tec-Masters זכתה בחוזה בשווי 200 מיליון דולר מצבא ארה״ב לניסוי קונספטים של כוחות עתידיים"
+     },
+     "s": {
+      "en": "The U.S. Army awarded Alabama-based Tec-Masters Inc. a sole-source contract worth up to USD 200 million for current and future force concept experimentation through December 2033.",
+      "he": "צבא ארה״ב העניק לחברת Tec-Masters מאלבמה חוזה בספק יחיד בשווי של עד 200 מיליון דולר לביצוע ניסויים בקונספטים של כוחות בהווה ובעתיד עד דצמבר 2033."
+     },
+     "what": {
+      "en": "The U.S. Army Contracting Command finalized a sole-source contract with Tec-Masters to model, test, and evaluate future tactical force structures, integrated autonomous systems, and modern warfare operational concepts.",
+      "he": "פיקוד הרכש של צבא ארה״ב חתם על חוזה בספק יחיד עם Tec-Masters לבחינה, ניסוי והערכה של מבני כוח טקטיים עתידיים, מערכות אוטונומיות משולבות ותפיסות לחימה מודרניות."
+     },
+     "figs": {
+      "seller": "Tec-Masters Inc.",
+      "buyer": "U.S. Army",
+      "item": "Force Concept Experimentation Support Services",
+      "val": "USD 200M",
+      "deal_date": "2026-12-10",
+      "rep_date": "2026-12-11",
+      "en": "seller: Tec-Masters Inc. · buyer: U.S. Army · item: Force Concept Experimentation Support Services · val: USD 200M · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+      "he": "מוכר: Tec-Masters Inc. · קונה: צבא ארה״ב · פריט: Force Concept Experimentation Support Services · ערך: 200 מיליון דולר · תאריך_עסקה: 2026-12-10 · תאריך תשובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Accelerates U.S. Army force structure transformation toward highly dispersed, autonomous-heavy tactical formations.",
+      "he": "מאיץ את השינוי במבנה הכוח של צבא ארה״ב לעבר מערכים טקטיים מבוזרים עתירי מערכות אוטונומיות."
+     },
+     "israel": {
+      "en": "Aligns with IDF ongoing joint experimentation programs focusing on tactical edge autonomy and combined human-machine teaming.",
+      "he": "תואם תוכניות ניסוי משותפות של צה״ל המתמקדות באוטונומיה בקצה הטקטי וצוותי אדם-מכונה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/tec-masters-wins-200m-u-s-army-deal-to-test-how-future-forces-fight/"
+      }
+     ],
+     "geo": {
+      "lat": 34.7304,
+      "lng": -86.5861,
+      "label_en": "Huntsville, Alabama, USA",
+      "label_he": "האנטסוויל, אלבמה, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1400__b3",
+       "name_en": "Force Concept Experimentation Support Services",
+       "name_he": "Force Concept Experimentation Support Services (ניסוי קונספטים מבצעיים)",
+       "manufacturer": "Tec-Masters Inc.",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Tec-Masters Inc. · buyer: U.S. Army · item: Force Concept Experimentation Support Services · val: USD 200M · deal_date: 2026-12-10 · rep_date: 2026-12-11",
+       "specs_he": "מוכר: Tec-Masters Inc. · קונה: צבא ארה״ב · פריט: Force Concept Experimentation Support Services · ערך: 200 מיליון דולר · תאריך_עסקה: 2026-12-10 · תאריך תשובה: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3982.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: U.S. Army / Defence Blog",
+     "photo_credit_he": "תמונה: צבא ארה״ב / דיפנס בלוג",
+     "photo_caption_en": "U.S. Army forces during concept experimentation maneuvers.",
+     "photo_caption_he": "כוחות צבא ארה״ב במהלך תרגול קונספטים מבצעיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Artillery Precision Guidance",
+     "typeHe": "הנחיית דיוק לארטילריה",
+     "h": {
+      "en": "Mercury Systems to Supply Anti-Jamming Guidance Modules for L3Harris U.S. Army Artillery Kits",
+      "he": "מרקורי סיסטמס תספק רכיבי הנחיה חסיני חסימות עבור ערכות הארטילריה של L3Harris לצבא ארה״ב"
+     },
+     "s": {
+      "en": "Mercury Systems received production orders to supply specialized guidance modules for L3Harris' U.S. Army artillery precision kits. The modules enable precise 155mm artillery strikes in electronic warfare environments where GPS signals are heavily disrupted.",
+      "he": "חברת מרקורי סיסטמס קיבלה הזמנות ייצור לאספקת רכיבי הנחיה ייעודיים עבור ערכות הדיוק הארטילריות של L3Harris לצבא ארה״ב. הרכיבים מאפשרים ירי ארטילרי מדויק בקוטר 155 מ״מ בסביבות לחימה אלקטרונית בעלות חסימות GPS כבדות."
+     },
+     "what": {
+      "en": "Mercury Systems signed new supply contracts to manufacture resilient guidance components integrated into precision guidance kits (PGK) supplied by L3Harris to the U.S. Army. The hardware utilizes advanced anti-jamming architecture and inertial measurement units (IMUs) to maintain terminal accuracy for unguided 155mm projectiles when opponents deploy high-power GPS spoofing and jamming.",
+      "he": "חברת מרקורי סיסטמס חתמה על חוזי אספקה חדשים לייצור רכיבי הנחיה עמידים המשולבים בערכות הנחיה מדויקות (PGK) המסופקות על ידי L3Harris לצבא ארה״ב. החומרה מבוססת על ארכיטקטורת נגד חסימות ויחידות מדידה אינרציאליות (IMU) לשמירה על דיוק פגיעה של פגזי 155 מ״מ גם תחת חסימות ושיבושי GPS כבדים."
+     },
+     "figs": {
+      "seller": "Mercury Systems",
+      "buyer": "L3Harris / U.S. Army",
+      "item": "Anti-Jamming GPS Guidance Sub-Modules for PGK",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Mercury Systems · buyer: L3Harris / U.S. Army · item: Anti-Jamming GPS Guidance Sub-Modules for PGK · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: Mercury Systems · קונה: L3Harris / צבא ארה״ב · פריט: תתי-מודולי GPS Guidance Anti-Jamming עבור PGK · ערך: לא ידוע · תאריך_עסקה: 2026-12-11 · תאריך חזר: 2026-12-11"
+     },
+     "why": {
+      "en": "Heavy electronic warfare in Ukraine and the Middle East has proven that standard GPS-guided artillery shells are vulnerable to jamming, driving rapid adoption of anti-jam guidance hardware.",
+      "he": "לחימה אלקטרונית מסיבית באוקראינה ובמזרח התיכון הוכיחה כי פגזים מונחי GPS רגילים פגיעים לחסימות, דבר המאיץ הצטיידות ברכיבי הנחיה חסיני חסימה."
+     },
+     "israel": {
+      "en": "Parallel to Israeli artillery modernization efforts (such as Elbit's Silver Bullet PGK) emphasizing anti-jam GPS/INS strike precision.",
+      "he": "מקביל לתוכניות שדרוג הארטילריה בישראל (כגון ערכות דיוק של אלביט מערכות) המתמקדות בדיוק ירי תחת חסימות GPS."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/mercury-l3harris-army-guidance-kit/"
+      }
+     ],
+     "geo": {
+      "lat": 42.493,
+      "lng": -71.2668,
+      "label_en": "Andover, Massachusetts, USA",
+      "label_he": "אנדובר, מסצ'וסטס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "M1156 Precision Guidance Kit (PGK) / Mercury Anti-Jam Module",
+       "name_he": "ערכת הנחיה מדויקת M1156 / רכיב נגד חסימות מרקורי",
+       "manufacturer": "L3Harris / Mercury Systems",
+       "country": "USA",
+       "category_en": "Precision Artillery Fuze / Guidance Kit",
+       "category_he": "מנגנון הנחיה מדויק לארטילריה",
+       "specs_en": "Fits standard 155mm artillery shells; anti-jam GPS/INS guidance; CEP <10m under active EW.",
+       "specs_he": "מתאים לפגזי 155 מ״מ תקניים; הנחיית GPS/INS חסינת חסימות; שגיאה מעגלית מוערכת קטנה מ-10 מטרים בסביבת לוחמה אלקטרונית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/article-msl-ae-m-code-10k-hero_0-1024x574.avif",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Defense Export & Partnership",
+     "typeHe": "ייצוא ביטחוני ושיתוף פעולה",
+     "h": {
+      "en": "Briefly noted: Ukraine Seeks Cyprus Partnership to Expand Global Defense Exports and Joint Production",
+      "he": "בקצרה: אוקראינה בוחנת שיתוף פעולה עם קפריסין להרחבת הייצוא הביטחוני והייצור המשותף"
+     },
+     "s": {
+      "en": "Ukrainian Deputy Defense Minister Anna Gvozdiar met with Cyprus' ambassador to explore leveraging Cyprus' commercial and maritime networks to promote Ukrainian defense products in new export markets.",
+      "he": "סגנית שר הביטחון של אוקראינה אנה גווזדיאר נועדה עם שגריר קפריסין לבחינת ניצול הקשרים המסחריים והימיים של קפריסין לקידום מוצרים ביטחוניים אוקראיניים בשווקים בינלאומיים."
+     },
+     "what": {
+      "en": "Ukraine's Ministry of Defense held formal bilateral discussions with Cypriot diplomats to evaluate joint defense tech investments, overseas manufacturing setups, and military training initiatives.",
+      "he": "משרד הביטחון של אוקראינה קיים דיונים בילטרליים עם דיפלומטים מקפריסין לבחינת השקעות משותפות בטכנולוגיות ביטחוניות, הקמת קווי ייצור מעבר לים ויוזמות אימון צבאי."
+     },
+     "figs": {
+      "seller": "Ukrainian Defense Industry Consortium",
+      "buyer": "Republic of Cyprus / International Buyers",
+      "item": "Defense Tech Joint Venture & Export Facilitation",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Ukrainian Defense Industry Consortium · buyer: Republic of Cyprus / International Buyers · item: Defense Tech Joint Venture & Export Facilitation · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: קונסורציום תעשיית ההגנה האוקראינית · קונה: הרפובליקה של קפריסין / קונים בינלאומיים · פריט: Defence Tech Joint Venture & Export Facilitation · ערך: לא נמסר · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Reflects Ukraine's strategy to monetize and scale domestic defense innovations (especially combat-proven drones and EW platforms) globally.",
+      "he": "משקף את האסטרטגיה של אוקראינה למסחר ולהרחיב ייצור טכנולוגיות ביטחוניות שפותחו בלחימה (במיוחד כטב״מים ומערכות לוחמה אלקטרונית)."
+     },
+     "israel": {
+      "en": "Highlights Eastern Mediterranean maritime defense connectivity and emerging regional security hubs relevant to Israeli defense exporters.",
+      "he": "מדגיש את הקשר הביטחוני במזרח הים התיכון ואת התפתחות קפריסין כמרכז ביטחוני אזורי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/ukraine-cyprus-defense-exports/"
+      }
+     ],
+     "geo": {
+      "lat": 35.1856,
+      "lng": 33.3823,
+      "label_en": "Nicosia, Cyprus",
+      "label_he": "ניקוסיה, קפריסין"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1400__c2",
+       "name_en": "Defense Tech Joint Venture & Export Facilitation",
+       "name_he": "Defense Tech Joint Venture & Export Facilitation (ייצוא ביטחוני ושיתוף פעולה)",
+       "manufacturer": "Ukrainian Defense Industry Consortium",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Ukrainian Defense Industry Consortium · buyer: Republic of Cyprus / International Buyers · item: Defense Tech Joint Venture & Export Facilitation · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מוכר: קונסורציום תעשיית ההגנה האוקראינית · קונה: הרפובליקה של קפריסין / קונים בינלאומיים · פריט: Defence Tech Joint Venture & Export Facilitation · ערך: לא נמסר · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/large_2-jpg-9ba6b04ba1-1280x720.webp",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Additive Manufacturing Tech",
+     "typeHe": "טכנולוגיית הדפסה תלת-ממדית",
+     "h": {
+      "en": "Briefly noted: UK Startup Nexus Additive Secures USD 4.6 Million for 3D-Printed Defense Component Defect Detection",
+      "he": "בקצרה: סטארטאפ בריטי Nexus Additive גייס 4.6 מיליון דולר לזיהוי פגמים ברכיבים ביטחוניים מודפסים בתלת-ממד"
+     },
+     "s": {
+      "en": "UK tech startup Nexus Additive raised USD 4.6 million in seed funding to build real-time defect detection software for 3D-printed metal defense and aerospace components.",
+      "he": "חברת ההזנק הבריטית Nexus Additive גייסה 4.6 מיליון דולר לפיתוח תוכנה לזיהוי פגמים בזמן אמת עבור רכיבי מתכת מודפסים בתלת-ממד למערכות ביטחון ותעופה."
+     },
+     "what": {
+      "en": "Nexus Additive secured funding to accelerate commercial deployment of automated quality assurance software that monitors melt pool anomalies during metal 3D printing for rocket motors, ammunition casings, and naval structural joints.",
+      "he": "חברת Nexus Additive גייסה הון להאצת פריסת תוכנת ניטור איכות אוטומטית המזהה פגמים במהלך הדפסת מתכת של מנועים רקטיים, זבילים ורכיבים מבניים ימיים."
+     },
+     "figs": {
+      "seller": "Nexus Additive",
+      "buyer": "Defense Venture Investors",
+      "item": "Additive Manufacturing Quality Control Software",
+      "val": "USD 4.6M",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Nexus Additive · buyer: Defense Venture Investors · item: Additive Manufacturing Quality Control Software · val: USD 4.6M · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: Nexus Additive · קונה: Defense Venture Investors · פריט: תוכנת בקרת איכות לייצור תוספתי · שווי: 4.6 מיליון דולר · תאריך העסקה: 11 בדצמבר 2026 · תאריך דיווח: 11 בדצמבר 2026"
+     },
+     "why": {
+      "en": "Speeds up field-level additive manufacturing of critical munition and missile spare parts by validating component structural integrity in real time.",
+      "he": "מאיץ ייצור מבוזר של חלקי חילוף וחימושים קריטיים על ידי אימות תוך-כדי-ייצור של עמידות הרכיב."
+     },
+     "israel": {
+      "en": "Relevant to Israeli MoD efforts to deploy 3D printing of spare parts at forward logistics bases.",
+      "he": "רלוונטי למאמצי צה״ל ומשרד הביטחון להטמעת מדפסות תלת-ממד לייצור חלפים בבסיסים קדמיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/nexus-3d-printing-defect-detection/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, UK",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1400__c3",
+       "name_en": "Additive Manufacturing Quality Control Software",
+       "name_he": "Additive Manufacturing Quality Control Software (טכנולוגיית הדפסה תלת-ממדית)",
+       "manufacturer": "Nexus Additive",
+       "country": "GB",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Nexus Additive · buyer: Defense Venture Investors · item: Additive Manufacturing Quality Control Software · val: USD 4.6M · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מוכר: Nexus Additive · קונה: Defense Venture Investors · פריט: תוכנת בקרת איכות לייצור תוספתי · שווי: 4.6 מיליון דולר · תאריך העסקה: 11 בדצמבר 2026 · תאריך דיווח: 11 בדצמבר 2026"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/Nexus_impeller-defect-labeled_1-1-1280x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Submarine Combat Systems",
+     "typeHe": "מערכות קרב לצוללות",
+     "h": {
+      "en": "U.S. Navy Awards USD 241.9 Million Trilateral Submarine Combat Hardware Deal to Product Development Associates for AUKUS Fleets",
+      "he": "צי ארה״ב מעניק חוזה תלת-לאומי בשווי 241.9 מיליון דולר ל-Product Development Associates למערכות קרב של צוללות עבור AUKUS"
+     },
+     "s": {
+      "en": "Minnesota-based Product Development Associates secured a USD 241.9 million contract from the U.S. Navy to manufacture, integrate, and sustain submarine combat system hardware. The procurement directly supports operational fleets across the U.S. Navy, British Royal Navy, and Royal Australian Navy under the AUKUS framework.",
+      "he": "חברת Product Development Associates ממינסוטה זכתה בחוזה בשווי 241.9 מיליון דולר מצי ארה״ב לייצור, שילוב ותחזוקה של חומרה למערכות קרב של צוללות. הרכש תומך ישירות בצי הצי האמריקאי, המלכותי הבריטי והאוסטרלי במסגרת ברית AUKUS."
+     },
+     "what": {
+      "en": "The U.S. Naval Sea Systems Command (NAVSEA) finalized a USD 241,900,000 multi-year contract with Product Development Associates (PDA). Under the terms, PDA will supply integrated tactical processing hardware, sonar data interfaces, and combat control cabinets for Virginia-class, Astute-class, and future AUKUS nuclear-powered attack submarines.",
+      "he": "פיקוד המערכות הימיות של צי ארה״ב (NAVSEA) חתם על חוזה רב-שנתי בשווי 241.9 מיליון דולר עם חברת Product Development Associates. במסגרת העסקה, החברה תספק חומרת עיבוד טקטית משולבת, ממשקי נתוני סונאר וארונות פיקוד קרבי עבור צוללות תקיפה גרעיניות מסדרת וירג'יניה, אסטיוט וצוללות עתידיות של AUKUS."
+     },
+     "figs": {
+      "seller": "Product Development Associates (PDA)",
+      "buyer": "U.S. Navy / UK Royal Navy / Royal Australian Navy (AUKUS)",
+      "item": "Submarine Combat System Tactical Processing & Sonar Hardware",
+      "val": "USD 241.9M",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Product Development Associates (PDA) · buyer: U.S. Navy / UK Royal Navy / Royal Australian Navy (AUKUS) · item: Submarine Combat System Tactical Processing & Sonar Hardware · val: USD 241.9M · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: Product Development Associates (PDA) · קונה: הצי האמריקאי / הצי המלכותי של בריטניה / הצי המלכותי האוסטרלי (AUKUS) · פריט: עיבוד טקטי וחומרת סונאר של מערכת לחימה צוללות · ערך: 241.9 מיליון דולר · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12"
+     },
+     "why": {
+      "en": "Standardizing tactical combat system hardware across all three AUKUS navies ensures seamless operational interoperability and shared supply chain support for Indo-Pacific underwater deterrence.",
+      "he": "סטנדרטיזציה של חומרת מערכות הקרב הטקטיות בשלושת ציו AUKUS מבטיחה שילוב מבצעי חלק ושרשרת אספקה משותפת להרתעה תת-ימית באזור ההודו-פסיפי."
+     },
+     "israel": {
+      "en": "Reflects global convergence toward standardized submarine combat architectures, relevant as Israel MoD prepares the integration of advanced combat suites on Dakar-class submarines.",
+      "he": "משקף מגמה עולמית של אחידות בארכיטקטורת מערכות קרב של צוללות, הרלוונטית לשילוב מערכות הקרב בצוללות מסדרת דקור של חיל הים הישראלי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/11/submarine-combat-hardware-us-uk-australia/"
+      }
+     ],
+     "geo": {
+      "lat": 44.9778,
+      "lng": -93.265,
+      "label_en": "Minneapolis, Minnesota, USA",
+      "label_he": "מינאפוליס, מינסוטה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "AN/BYG-1 Submarine Tactical Control System",
+       "name_he": "מערכת פיקוד טקטי לצוללות AN/BYG-1",
+       "manufacturer": "Product Development Associates / General Dynamics",
+       "country": "USA",
+       "category_en": "Submarine Combat System Hardware",
+       "category_he": "חומרת מערכת קרב לצוללות",
+       "specs_en": "Open-architecture C2 payload interface; target tracking and torpedo fire control integration.",
+       "specs_he": "ממשק שליטה ובקרה בארכיטקטורה פתוחה; מעקב מטרות ובקרת אש לטורפדו."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/submarine-combat-hardware-deal.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Industrial Restructuring",
+     "typeHe": "שינוי מבני בתעשייה",
+     "h": {
+      "en": "Briefly noted: Leonardo Establishes New Dedicated Land Platforms & Defense Division",
+      "he": "בקצרה: לאונרדו מקימה חטיבה חדשה וייעודית לפלטפורמות יבשתיות והגנה"
+     },
+     "s": {
+      "en": "Italian defense prime Leonardo announced the creation of a new specialized 'Land Platforms & Defense' division to consolidate armored ground combat and naval defense system production.",
+      "he": "ענקית הביטחון האיטלקית Leonardo הודיעה על הקמת חטיבה חדשה בשם 'Land Platforms & Defense' לאיחוד ייצור רק״ם יבשתי ומערכות הגנה ימיות."
+     },
+     "what": {
+      "en": "Leonardo's Board of Directors approved an internal reorganization establishing a dedicated Land Platforms & Defense operational unit aimed at capturing accelerating European defense vehicle recapitalization programs.",
+      "he": "דירקטוריון לאונרדו אישר מחדש מבנה ארגוני והקים יחידה תפעולית ייעודית לפלטפורמות יבשתיות במטרה לממש הזדמנויות בתוכניות הצטיידות אירופיות בשריין."
+     },
+     "figs": {
+      "seller": "Leonardo S.p.A.",
+      "buyer": "European & Global Defense Procurement",
+      "item": "Corporate Division Restructuring",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Leonardo S.p.A. · buyer: European & Global Defense Procurement · item: Corporate Division Restructuring · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מוכר: Leonardo S.p.A. · קונה: רכש ביטחוני אירופי וגלובלי · פריט: ארגון מחדש של חטיבה תאגידית · ערך: לא ידוע · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+     },
+     "why": {
+      "en": "Positions Leonardo to execute large-scale land defense projects, including joint armored vehicle initiatives with Rheinmetall for the Italian Army.",
+      "he": "מציב את לאונרדו במיקום מיטבי למימוש פרויקטי יבשה בהיקף נרחב, כולל יוזמות רק״ם משותפות עם ריינמטאל עבור צבא איטליה."
+     },
+     "israel": {
+      "en": "Leonardo's land systems division collaborates and competes with Israeli land defense suppliers in European armored vehicle sub-system tenders.",
+      "he": "חטיבת מערכות היבשה של לאונרדו משתפת פעולה ומתחרה מול תעשיות הביטחון הישראליות במכרזים אירופיים לרק״ם."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-leonardo-establishes-a-new-division-for-land-and-naval-defence"
+      }
+     ],
+     "geo": {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "label_en": "Rome, Italy",
+      "label_he": "רומא, איטליה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1400__d2",
+       "name_en": "Corporate Division Restructuring",
+       "name_he": "Corporate Division Restructuring (שינוי מבני בתעשייה)",
+       "manufacturer": "Leonardo S.p.A.",
+       "country": "IT",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Leonardo S.p.A. · buyer: European & Global Defense Procurement · item: Corporate Division Restructuring · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מוכר: Leonardo S.p.A. · קונה: רכש ביטחוני אירופי וגלובלי · פריט: ארגון מחדש של חטיבה תאגידית · ערך: לא ידוע · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12-11"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 4 briefly noted.",
+     "Israeli MoD policy update listed first (Defense Minister Liberman meeting with Chief of Staff and MAG).",
+     "Country focus: Germany (P-8A Poseidon budget approval cleared by Bundestag committee)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 4 בקצרה.",
+     "עדכון מדיניות משרד הביטחון מופיע ראשון (פגישת שר הביטחון ליברמן עם הרמטכ״ל והפצ״ר).",
+     "מיקוד מדינות: גרמניה (אישור תקציבי לבונדסטאג לרכישת מטוסי P-8A Poseidon)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring legislative drafting progress of the IDF military conscription bill under Defense Minister Liberman.",
+     "Tracking final German Bundestag full-house sign-off for the four additional P-8A Poseidon aircraft.",
+     "Observing sub-component deliveries for AUKUS submarine combat hardware under NAVSEA contracts.",
+     "Evaluating deployment of passive acoustic 3D sensors in front-line C-UAS trials."
+    ],
+    "he": [
+     "מעקב אחר התקדמות ניסוח חוק הגיוס לצה״ל בהובלת שר הביטחון ליברמן.",
+     "מעקב אחר אישור מליאת הבונדסטאג הסופי לרכישת ארבעה מטוסי P-8A פוסידון נוספים לגרמניה.",
+     "מעקב אחר אספקת רכיבי חומרה למערכות הקרב של צוללות AUKUS במסגרת חוזי NAVSEA.",
+     "הערכת פריסת חיישנים אקוסטיים פסיביים בתלת-ממד בניסויי נגד כטב״מים בקו העימות."
+    ]
+   },
+   "edition_key": "2026-12-11-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-swiss-sensors-drones-sound.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Swiss Acoustic Sensor System Tracks Drones in 3D by Passive Sound Signature",
+     "caption_he": "מערכת חיישנים אקוסטיים שווייצרית עוקבת אחר כטב״מים בתלת-ממד באמצעות חתימת קול פסיבית.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: sensor, drones, sound, the",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-11-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796986010-878.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense forces engaged incoming targets during an overnight Russian missile and drone attack.",
+     "caption_he": "כוחות ההגנה האווירית של אוקראינה פעלו ליירוט איומים במהלך מתקפת הטילים והכטב״מים הרוסית הלילה.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "air defenses down 34 missiles, 130 drones in russian overnight attack on ukraine",
+     "context_reason": "Article photo matched keywords: air, overnight, missiles, drones",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-1400/A2.jpg"
+    },
+    "B2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2025/10/Seefernaufklaerer-und-U-Boot-Jaeger-Poseidon-P-8A-der-Deutschen-Marine_Bild_Bundeswehr_Benny-Rudloff.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Seefernaufklärer und U-Boot Jäger Poseidon P-8A der Deutschen Marine",
+     "caption_he": "מיקוד מדינה (גרמניה): ועדת התקציב של הבונדסטאג סללה את הדרך לרכישת 4 מטוסי P-8A Poseidon נוספים",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "seefernaufklärer und u-boot jäger poseidon p-8a der deutschen marine",
+     "context_reason": "Article photo matched keywords: p-8a, poseidon",
+     "dimensions": "1400x788",
+     "local_src": "img/2026-12-11-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3982.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "U.S. Army forces during concept experimentation maneuvers.",
+     "caption_he": "כוחות צבא ארה״ב במהלך תרגול קונספטים מבצעיים.",
+     "credit_en": "Photo: U.S. Army / Defence Blog",
+     "credit_he": "תמונה: צבא ארה״ב / דיפנס בלוג",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "tec-masters wins $200m u.s. army deal to test how future forces fight",
+     "context_reason": "Article photo matched keywords: wins, army, force, deal",
+     "dimensions": "1400x933",
+     "local_src": "img/2026-12-11-1400/B3.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/article-msl-ae-m-code-10k-hero_0-1024x574.avif",
+     "outlet": "The Defense Post",
+     "caption_en": "Precision-guided munitions shown in production illustrate one of many operational systems benefiting from modernized M-Code GPS. Photo: Northrop Grumman",
+     "caption_he": "מרקורי סיסטמס תספק רכיבי הנחיה חסיני חסימות עבור ערכות הארטילריה של L3Harris לצבא ארה״ב",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "precision-guided munitions shown in production illustrate one of many operational systems benefiting from modernized m-code gps.",
+     "context_reason": "Article photo matched keywords: production, precision, the, gps",
+     "dimensions": "1024x574",
+     "local_src": "img/2026-12-11-1400/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/large_2-jpg-9ba6b04ba1-1280x720.webp",
+     "outlet": "The Defense Post",
+     "caption_en": "Ukraine and Cyprus officials discuss ways to cooperate in relation to the defense industry. Photo: Ukraine Ministry of Defence",
+     "caption_he": "בקצרה: אוקראינה בוחנת שיתוף פעולה עם קפריסין להרחבת הייצוא הביטחוני והייצור המשותף",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "ukraine and cyprus officials discuss ways to cooperate in relation to the defense industry.",
+     "context_reason": "Article photo matched keywords: ukraine, and, cyprus",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-11-1400/C2.jpg"
+    },
+    "C3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/Nexus_impeller-defect-labeled_1-1-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Nexus Additive's AI-powered quality assurance platform, capable of detecting defects in metal 3D printed components from sensor data captured during the manufacturing process. Photo: NexusAM",
+     "caption_he": "בקצרה: סטארטאפ בריטי Nexus Additive גייס 4.6 מיליון דולר לזיהוי פגמים ברכיבים ביטחוניים מודפסים בתלת-ממד",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "nexus additive's ai-powered quality assurance platform, capable of detecting defects in metal 3d printed components from sensor data captured during the manufacturing process",
+     "context_reason": "Article photo matched keywords: additive, defect, components, nexus",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-11-1400/C3.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/submarine-combat-hardware-deal.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "U.S. Navy Awards USD 241.9 Million Trilateral Submarine Combat Hardware Deal to Product Development Associates for AUKUS Fleets",
+     "caption_he": "צי ארה״ב מעניק חוזה תלת-לאומי בשווי 241.9 מיליון דולר ל-Product Development Associates למערכות קרב של צוללות עבור AUKUS",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: submarine, the, hardware, deal",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-11-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-11-1300": {
    "date": "2026-12-11",
    "slot": "1300",
@@ -71605,6 +72479,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4193239-russian-ballistic-missile-and-drone-attack-on-ukraine-air-defenses-down-50-uavs-overnight.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html"
       }
      ],
      "geo": {
@@ -71636,10 +72514,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-07-0900",
-      "2026-12-09-1000"
+      "2026-12-09-1000",
+      "2026-12-11-1400"
      ],
      "_all_countries": [
       "ua"
@@ -71665,6 +72544,14 @@
        },
        "t": "Ukrinform",
        "edition": "2026-12-09-1000"
+      },
+      {
+       "h": {
+        "en": "Briefly noted: Ukrainian Air Defenses Intercept 34 Missiles and 130 Drones in Mass Russian Overnight Attack",
+        "he": "בקצרה: מערך ההגנה האווירית של אוקראינה יירט 34 טילים ו-130 כטב״מים במהלך מתקפה רוסית נרחבת."
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-11-1400"
       }
      ]
     },
