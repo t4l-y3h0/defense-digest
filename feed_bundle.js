@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-1000",
+ "updated_at": "2026-12-11-1130",
  "dates": [
+  "2026-12-11-1130",
   "2026-12-11-1000",
   "2026-12-11-0900",
   "2026-12-11-0800",
@@ -9442,6 +9443,692 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-11-1130": {
+   "date": "2026-12-11",
+   "slot": "1130",
+   "wstart": "2026-12-11T08:03:00Z",
+   "wend": "2026-12-11T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Director General of Israel's Ministry of Defense Amir Baram has announced his resignation following the appointment of Defense Minister Avigdor Liberman.",
+      "France and MBDA formalize the development contract for the NCM Mk2 naval deep-strike cruise missile, enhancing naval standoff capabilities.",
+      "Oshkosh Defense is selected to support the U.S. Army's Common Autonomous Multi-Domain Launcher (CAML) program for next-generation unmanned strike platforms."
+     ],
+     "he": [
+      "מנכ״ל משרד הביטחון, אלוף (מיל׳) אמיר ברעם, הודיע על סיום תפקידו בעקבות כניסתו של שר הביטחון אביגדור ליברמן.",
+      "צרפת וחברת MBDA חתמו על חוזה לפיתוח וייצור טיל השיוט הימי לטווח ארוך NCM Mk2 עבור הצי הצרפתי.",
+      "חברת Oshkosh Defense נבחרה לתמוך בתוכנית המשגר הרב-תחומי האוטונומי של צבא ארה״ב (CAML-M)."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BF",
+     "countryHe": "בורקינה פאסו",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Burkina Faso Integrates Chinese-Made LY-80 Medium-Range Air Defense System",
+      "he": "בורקינה פאסו קולטת מערכת הגנה אווירית לטווח בינוני מסוג LY-80 מתוצרת סין"
+     },
+     "s": {
+      "en": "Government footage released by Burkinabè authorities confirms the deployment of Chinese LY-80 air defense systems. The mobile system provides medium-range coverage capable of intercepting aerial threats up to 70 kilometers.",
+      "he": "תיעוד רשמי שפרסמו שלטונות בורקינה פאסו מאשר קליטת מערכות הגנה אווירית סיניות מסוג LY-80. המערכת הניידת מספקת מענה לטווחים בינוניים ומסוגלת ליירט מטרות אוויריות במרחק של עד 70 קילומטרים."
+     },
+     "what": {
+      "en": "Burkinabè military footage identified by defense analysts reveals the presence of the Chinese-manufactured LY-80 (export variant of the HQ-16) surface-to-air missile system. The platform features vertical launch canisters mounted on heavy tactical trucks paired with phased-array radar units to engagement capability against aircraft and precision munitions.",
+      "he": "תיעוד מופץ של צבא בורקינה פאסו חשף את פריסתה של מערכת טילי קרקע-אוויר מסוג LY-80 (גרסת היצוא של HQ-16) מתוצרת סין. המערכת כוללת זבילי שיגור אנכיים המותקנים על משאיות טקטיות כבדות לצד מכ״ם פאזה אלקטרוני, ומספקת יכולת יירוט נגד כלי טיס וחימוש מדויק."
+     },
+     "figs": {
+      "seller": "China (ALIT / SAST)",
+      "buyer": "Burkina Faso",
+      "item": "LY-80 (HQ-16E) SAM System",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: China (ALIT / SAST) · buyer: Burkina Faso · item: LY-80 (HQ-16E) SAM System · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: China (ALIT / SAST) · רוכש/מפעיל: Burkina Faso · מערכת/פרויקט: LY-80 (HQ-16E) SAM System · היקף: Undisclosed · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The arrival of the LY-80 highlights China's expanding defense export footprint in Sahelian Africa, shifting regional military balances toward multi-layered surface-to-air defense infrastructure.",
+      "he": "הגעת מערכת ה-LY-80 מדגישה את התרחבות היצוא הביטחוני הסיני באזור הסאהל באפריקה, ומשנה את המאזן הצבאי האזורי לכיוון בניה של הגנה אווירית רב-שכבתית."
+     },
+     "israel": {
+      "en": "No direct Israeli involvement reported; provides operational context regarding Chinese air defense export penetration in West Africa.",
+      "he": "אין מעורבות ישירה לישראל; הדיווח מספק הקשר מבצעי לגבי חדירת מערכות הגנה אווירית סיניות למערב אפריקה."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/chinese-made-ly-80-air-defense-system-spotted-in-burkina-faso/"
+      }
+     ],
+     "geo": {
+      "lat": 12.3714,
+      "lng": -1.5197,
+      "label_en": "Ouagadougou, Burkina Faso",
+      "label_he": "ואגאדוגו, בורקינה פאסו"
+     },
+     "systems": [
+      {
+       "name_en": "LY-80 (HQ-16E)",
+       "name_he": "LY-80 (HQ-16E)",
+       "manufacturer": "SAST / CASC",
+       "country": "China",
+       "category_en": "Medium-Range Surface-to-Air Missile System",
+       "category_he": "מערכת טילי קרקע-אוויר לטווח בינוני",
+       "specs_en": "Range: ~70 km; Operational altitude: 15-18,000 m; Vertical cold launch.",
+       "specs_he": "טווח: כ-70 ק״מ; גובה מבצעי: 15–18,000 מטרים; שיגור אנכי קר."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3976.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Burkinabè MoD via Defence Blog",
+     "photo_credit_he": "תמונה: משרד הביטחון של בורקינה פאסו דרך Defence Blog",
+     "photo_caption_en": "Chinese-supplied LY-80 air defense missile launcher vehicle operating in Burkina Faso.",
+     "photo_caption_he": "משגר טילי הגנה אווירית מסוג LY-80 מתוצרת סין בפעילות מבצעית בבורקינה פאסו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Leadership",
+     "typeHe": "מנהיגות ביטחונית",
+     "h": {
+      "en": "Israel MoD Director General Amir Baram Announces Resignation Following Ministerial Shift",
+      "he": "מנכ״ל משרד הביטחון אמיר ברעם הודיע על התפטרותו עם כניסת שר הביטחון אביגדור ליברמן"
+     },
+     "s": {
+      "en": "Israel Defense Ministry Director General Amir Baram has notified newly appointed Defense Minister Avigdor Liberman of his intention to step down after two years in office. The leadership transition coincides with the formation of Israel's 38th government.",
+      "he": "מנכ״ל משרד הביטחון, אלוף (מיל׳) אמיר ברעם, הודיע לשר הביטחון הנכנס אביגדור ליברמן על כוונתו לסיים את תפקידו לאחר שנתיים. חילופי הגברי מתרחשים עם הקמת הממשלה ה-38 של מדינת ישראל."
+     },
+     "what": {
+      "en": "Major General (Ret.) Amir Baram submitted his resignation letter to Defense Minister Avigdor Liberman, citing the transition to the new government standard practice. Baram had led the Defense Ministry's operational procurement and localized defense-industrial scaling efforts during his two-year tenure.",
+      "he": "אלוף (מיל׳) אמיר ברעם הגיש את מכתב התפטרותו לשר הביטחון אביגדור ליברמן על רקע חילופי הממשלות. ברעם הוביל בשנתיים האחרונות את תהליכי הרכש המבצעי והרחבת הייצור הביטחוני המקומי במשרד הביטחון."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "MoD Director General Transition",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "item: MoD Director General Transition · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: MoD Director General Transition · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The resignation clears the path for Defense Minister Liberman to appoint a new Director General to oversee Israel's expanding 56.5 billion USD defense budget restructuring and multi-year procurement goals.",
+      "he": "ההתפטרות סוללת את הדרך למינוי מנכ״ל חדש על ידי שר הביטחון ליברמן, אשר יוביל את עיצוב תקציב הביטחון המורחב בסך 56.5 מיליארד דולר ואת תוכניות הרכש הרב-שנתיות."
+     },
+     "israel": {
+      "en": "Direct strategic development involving senior Israel Defense Ministry executive leadership.",
+      "he": "אירוע מרכזי בצמרת הניהולית של משרד הביטחון הישראלי."
+     },
+     "src": [
+      {
+       "t": "Manni Fabian (X)",
+       "u": "https://x.com/manniefabian/status/2131301435593683246"
+      }
+     ],
+     "geo": {
+      "lat": 32.0543,
+      "lng": 34.7818,
+      "label_en": "Kirya MoD Headquarters, Tel Aviv, Israel",
+      "label_he": "מפקדת משרד הביטחון הקריה, תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-1130__c1",
+       "name_en": "MoD Director General Transition",
+       "name_he": "MoD Director General Transition (מנהיגות ביטחונית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: MoD Director General Transition · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "מערכת/פרויקט: MoD Director General Transition · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Naval Cruise Missile",
+     "typeHe": "טיל שיוט ימי",
+     "h": {
+      "en": "France Launches NCM Mk2 Deep-Strike Cruise Missile Development and Production Contract",
+      "he": "צרפת ומב״דא משיקות את חוזה הפיתוח והייצור של טיל השיוט הימי NCM Mk2"
+     },
+     "s": {
+      "en": "The French Defense Procurement Agency (DGA) has awarded MBDA the development and production contract for the Naval Cruise Missile (NCM) Mk2. The modernized missile system will equip French Navy FREMM frigates and Suffren-class nuclear attack submarines.",
+      "he": "מינהל הרכש הביטחוני הצרפתי (DGA) וחברת MBDA חתמו על חוזה לפיתוח וייצור של טיל השיוט הימי NCM Mk2. המערכת המשודרגת תצויד בפריגטות FREMM וצוללות התקיפה הגרעיניות מסדרת Suffren של הצי הצרפתי."
+     },
+     "what": {
+      "en": "MBDA and the French DGA formalized the NCM Mk2 (MdCN Mk2) contract to upgrade France's long-range naval strike inventory. The Mk2 variant incorporates enhanced target acquisition sensors, anti-jamming navigation suites, and extended operational standoff range for underwater and surface launching platforms.",
+      "he": "חברת MBDA ומינהל הרכש הצרפתי חתמו רשמית על חוזה ה-NCM Mk2 לשדרוג מערך התקיפה הימי לטווח ארוך של צרפת. הדגם החדש כולל חיישני רכישת מטרות מתקדמים, מערכות ניווט עמידות בחסימות, וטווח שיגור מורחב עבור צוללות וספינות שטח."
+     },
+     "figs": {
+      "seller": "MBDA",
+      "buyer": "DGA / French Navy",
+      "item": "NCM Mk2 (MdCN Mk2) Missile Contract",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: MBDA · buyer: DGA / French Navy · item: NCM Mk2 (MdCN Mk2) Missile Contract · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: MBDA · רוכש/מפעיל: DGA / French Navy · מערכת/פרויקט: NCM Mk2 (MdCN Mk2) Missile Contract · היקף: Undisclosed · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The NCM Mk2 program reinforces European strategic autonomy in high-precision deep strike capability, maintaining a sovereign sovereign naval standoff operational edge against sophisticated multi-domain anti-access networks.",
+      "he": "תוכנית ה-NCM Mk2 מחזקת את האוטונומיה האסטרטגית האירופית ביכולות תקיפה עמוקה ומדויקת, ומבטיחה יכולת הרתעה ימית נגד מערכי מניעת גישה מתקדמים."
+     },
+     "israel": {
+      "en": "Provides competitive benchmark data for long-range naval land-attack cruise missile technologies globally.",
+      "he": "מספק נתוני השוואה טכנולוגיים בתחום טילי השיוט הימיים לתקיפת מטרות קרקע בעולם."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-mbda-and-french-defence-procurement-agency-dga-launch-the-ncm-mk2-development-and-production-contract"
+      }
+     ],
+     "geo": {
+      "lat": 48.8375,
+      "lng": 2.2747,
+      "label_en": "DGA Headquarters, Balard, Paris, France",
+      "label_he": "מפקדת DGA, באלאר, פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "NCM Mk2 / MdCN Mk2",
+       "name_he": "NCM Mk2 / MdCN Mk2",
+       "manufacturer": "MBDA",
+       "country": "France",
+       "category_en": "Naval Deep-Strike Cruise Missile",
+       "category_he": "טיל שיוט ימי לתקיפה בעומק",
+       "specs_en": "Sub-surface and surface launch; GPS/INS/TERCOM guidance; range >1,000 km.",
+       "specs_he": "שיגור ממשטח ומתחת למים; הנחיית GPS/INS/TERCOM; טווח מעל 1,000 ק״מ."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-07",
+      "id": "C2",
+      "uid": "2026-11-07__C2",
+      "date": "2026-11-07",
+      "h": {
+       "en": "French DGA confirms agreement with MBDA to procure next-generation MdCN Mk 2 deep-strike naval cruise missiles (>1,000 km range) for frigates and submarines at Euronaval 2026",
+       "he": "מינהל הרכש של צרפת (DGA) הודיע על הסכם עם חברת MBDA לרכש טילי שיוט ימיים עתידיים מדגם MdCN Mk 2 לטווח של מעל 1,000 ק\"מ עבור פריגטות וצוללות בתערוכת Euronaval 2026"
+      },
+      "prev_summary": {
+       "en": "The French DGA announced an initial agreement with MBDA at Euronaval 2026 to procure next-generation MdCN Mk 2 naval cruise missiles.",
+       "he": "מינהל הרכש הביטחוני הצרפתי (DGA) אישר הסכם עם חברת MBDA לרכישת טילי שיוט ימיים מסוג MdCN Mk 2."
+      },
+      "new_info": {
+       "en": "The DGA formally awarded MBDA the official development and production contract for the NCM Mk2 missile system.",
+       "he": "ה-DGA העניק רשמית ל-MBDA את חוזה הפיתוח והייצור המלא של מערכת טילי השיוט NCM Mk2."
+      }
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Autonomous Multi-Domain Launcher",
+     "typeHe": "משגר אוטונומי רב-תחומי",
+     "h": {
+      "en": "Oshkosh Defense Selected for U.S. Army's Common Autonomous Multi-Domain Launcher Medium Program",
+      "he": "חברת Oshkosh Defense נבחרה לתוכנית המשגר הרב-תחומי האוטונומי של צבא ארה״ב"
+     },
+     "s": {
+      "en": "Oshkosh Defense has been selected by the U.S. Army to support the Common Autonomous Multi-Domain Launcher Medium (CAML-M) program. The effort aims to field unmanned heavy tactical launcher chassis for distributed long-range precision fires.",
+      "he": "חברת Oshkosh Defense נבחרה על ידי צבא ארה״ב לתמוך בתוכנית המשגר הרב-תחומי האוטונומי הבינוני (CAML-M). התוכנית נועדה לפרוס מרכבי שיגור טקטיים בלתי מאויישים עבור אש מדויקת לטווחים ארוכים."
+     },
+     "what": {
+      "en": "Oshkosh Defense will adapt its proven heavy tactical vehicle platforms into unmanned, multi-domain autonomous launchers capable of carrying and firing diverse rocket and missile effectors. CAML-M is designed to operate seamlessly within multi-domain task forces to expand artillery footprint and decrease crew exposure in contested littoral regions.",
+      "he": "חברת Oshkosh Defense תתאים את מרכבי הרכב הטקטי הכבד שלה למשגרים אוטונומיים בלתי מאוישים המסוגלים לשגר מגוון רקטות וטילים. מערכת CAML-M תפעל במסגרת צוותי קרב רב-תחומיים להגדלת פריסת האש וצמצום הסיכון ללוחמים."
+     },
+     "figs": {
+      "seller": "Oshkosh Defense",
+      "buyer": "U.S. Army",
+      "item": "CAML-M Platform Development",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Oshkosh Defense · buyer: U.S. Army · item: CAML-M Platform Development · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Oshkosh Defense · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: CAML-M Platform Development · היקף: Undisclosed · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Unmanned, remote-operated missile launchers are key to the U.S. military's distributed lethality concepts in high-intensity operational theaters.",
+      "he": "משגרי טילים אוטונומיים בלתי מאוישים מהווים רכיב קריטי בתפיסת אש מבוזרת של צבא ארה״ב בזירות לחימה בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "Relevant to IDF ground forces requirements for autonomous logistics and uncrewed strike platforms.",
+      "he": "רלוונטי לדרישות זרוע היבשה בצה״ל בתחומי הלוגיסטיקה האוטונומית ומערכות שיגור בלתי מאוישות."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/oshkosh-defense-selected-to-support-u-s-armys-common-autonomous-multi-domain-launcher-medium-program"
+      }
+     ],
+     "geo": {
+      "lat": 44.0247,
+      "lng": -88.5426,
+      "label_en": "Oshkosh Defense HQ, Oshkosh, Wisconsin, USA",
+      "label_he": "מפקדת אושקוש דיפנס, אושקוש, ויסקונסין, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "CAML-M",
+       "name_he": "CAML-M",
+       "manufacturer": "Oshkosh Defense",
+       "country": "USA",
+       "category_en": "Common Autonomous Multi-Domain Launcher Medium",
+       "category_he": "משגר אוטונומי רב-תחומי בינוני",
+       "specs_en": "Drive-by-wire autonomous mobility; modular missile pod integration.",
+       "specs_he": "ניידות אוטונומית בשיטת Drive-by-Wire; שילוב מודולרי של זבילי שיגור."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/CAML-Medium.webp",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Fire Control Systems",
+     "typeHe": "מערכות בקרת אש",
+     "h": {
+      "en": "Saab Awarded BAE Systems Order for UTAAS Universal Fire Control Systems",
+      "he": "חברת סאאב קיבלה הזמנה מחברת BAE Systems למערכות בקרת אש מסוג UTAAS"
+     },
+     "s": {
+      "en": "Saab has received a supply contract from BAE Systems for its Universal Tank and Anti-Aircraft System (UTAAS) sight and fire control suite. The system will be integrated into modern infantry fighting vehicles for international armored vehicle customers.",
+      "he": "חברת סאאב שוודיה קיבלה חוזה מ-BAE Systems לאספקת כוונות ומערכות בקרת אש מסוג UTAAS (מערכת אוניברסלית לטנקים ונ״מ). המערכת תורכב על נגמ״שי לחימה עבור לקוחות בינלאומיים."
+     },
+     "what": {
+      "en": "BAE Systems placed an order for Saab's UTAAS fire control solution, which enables armored combat vehicles to engage moving ground targets and low-flying aerial threats while moving. The modular optic and ballistic calculation suite allows high-precision fire for 30mm-40mm autocannons under day/night and adverse thermal conditions.",
+      "he": "חברת BAE Systems סגרה עסקה להצטיידות במערכות בקרת האש UTAAS של סאאב, המאפשרות לנגמ״שי לחימה לירות במטרות קרקעיות ואוויריות נמוכות תוך כדי תנועה. הכוונת המודולרית מעניקה דיוק ירי גבוה בתותחי 30 עד 40 מ״מ בתנאי יום, לילה ומזג אוויר קשה."
+     },
+     "figs": {
+      "seller": "Saab AB",
+      "buyer": "BAE Systems / Armored Vehicle Operators",
+      "item": "UTAAS Sight & Fire Control Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Saab AB · buyer: BAE Systems / Armored Vehicle Operators · item: UTAAS Sight & Fire Control Systems · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: סאאב · רוכש/מפעיל: בי-איי-אי סיסטמס / מפעילי רכב קרבי משוריין · מערכת/פרויקט: מערכות כוונות ובקרת אש יוטא״ס · היקף: לא פורסם · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Continued reliance on UTAAS highlights the demand for integrated direct-fire and anti-drone capabilities across modern European tracked combat vehicle fleets like the CV90.",
+      "he": "ההזמנה המתמשכת של מערכות UTAAS ממחישה את הביקוש הגובר למערכות בקרת אש עמידות נגד רחפנים ומטרות יבשתיות ברק״ם אירופי דוגמת ה-CV90."
+     },
+     "israel": {
+      "en": "Competes in global electro-optic fire control markets alongside Israeli providers such as Elbit Systems and Rafael.",
+      "he": "מתחרה בשוק העולמי של מערכות בקרת אש ואלקטרו-אופטיקה מול חברות ישראליות כמו אלביט מערכות ורפאל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-receives-order-for-utaas-sight-and-fire-control-system-2"
+      }
+     ],
+     "geo": {
+      "lat": 58.4108,
+      "lng": 15.6214,
+      "label_en": "Saab Headquarters, Linköping, Sweden",
+      "label_he": "מפקדת סאאב, לינשופינג, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "UTAAS",
+       "name_he": "UTAAS",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Universal Tank and Anti-Aircraft System",
+       "category_he": "מערכת כוונת ובקרת אש אוניברסלית לטנקים ונ״מ",
+       "specs_en": "Stabilized line-of-sight optic; integrated laser rangefinder and thermal camera.",
+       "specs_he": "קו ראייה מיוצב; מד טווח לייזר ומצלמה תרמית משולבת."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/8ce6d50505830b95_org.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C5",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Defense Partnership",
+     "typeHe": "שותפות ביטחונית",
+     "h": {
+      "en": "Hanwha Aerospace Unveils Long-Term Strategic Defense Partnership Plan for Saudi Arabia",
+      "he": "חברת Hanwha Aerospace חושפת אסטרטגיית שותפות ביטחונית ארוכת טווח עם ערב הסעודית"
+     },
+     "s": {
+      "en": "At K-DEX 2026, South Korea's Hanwha Aerospace outlined a comprehensive industrial localization initiative tailored for Saudi Arabia. The strategy includes joint production of land systems, artillery, and ammunition.",
+      "he": "במהלך תערוכת K-DEX 2026, חברת Hanwha Aerospace הדרום קוריאנית הציגה תוכנית להעברת טכנולוגיה וייצור מקומי בערב הסעודית. האסטרטגיה כוללת ייצור משותף של מערכות יבשה, ארטילריה ותחמושת."
+     },
+     "what": {
+      "en": "Hanwha Aerospace presented its dedicated partnership plan for Saudi Arabia's defense sector, focusing on localized assembly of K9 Thunder artillery, armored chassis, and rocket systems. The plan aligns with Saudi Arabia's Vision 2030 objective to localize more than 50% of domestic military procurement.",
+      "he": "חברת Hanwha Aerospace הציגה תוכנית עבודה מפורטת עבור מכלול הביטחון הסעודי, המתמקדת בהרכבה מקומית של תותחי K9 Thunder, רק״ם ומערכות רקטיות. התוכנית תואמת את יעד חזון 2030 של ערב הסעודית להבטיח מעל 50% ייצור מקומי של הרכש הצבאי."
+     },
+     "figs": {
+      "seller": "Hanwha Aerospace",
+      "buyer": "Saudi Arabia (GAMI / SAMI)",
+      "item": "Industrial Defense Localization Program",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Hanwha Aerospace · buyer: Saudi Arabia (GAMI / SAMI) · item: Industrial Defense Localization Program · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: האנווה אירוספייס · רוכש/מפעיל: ערב הסעודית (גאמ״י / סאמ״י) · מערכת/פרויקט: התוכנית לביסוס תעשייה ביטחונית מקומית · היקף: לא פורסם · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "South Korea's aggressive expansion into Gulf defense markets challenges traditional Western suppliers and shifts Middle Eastern procurement towards rapid delivery Asian land warfare systems.",
+      "he": "התרחבותה המהירה של דרום קוריאה בשוקי הביטחון של מפרץ הפרסי מאתגרת את הספקים המערביים המסורתיים ומשנה את מפות הרכש של יבשה באזור."
+     },
+     "israel": {
+      "en": "Reflects competitive dynamics in Middle Eastern defense exports and localized defense manufacturing trends.",
+      "he": "משקף את מגמות הייצור המקומי והתחרות הבינלאומית בשוק הרכש הביטחוני במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-hanwha-unveils-its-strategy-for-a-trusted-long-term-partnership-with-saudi-arabia"
+      }
+     ],
+     "geo": {
+      "lat": 37.6688,
+      "lng": 126.7461,
+      "label_en": "K-DEX 2026, Goyang, South Korea",
+      "label_he": "תערוכת K-DEX 2026, גוייאנג, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "K9 Thunder",
+       "name_he": "K9 Thunder",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "South Korea",
+       "category_en": "155mm Self-Propelled Howitzer",
+       "category_he": "תותח מתנייע 155 מ״מ",
+       "specs_en": "Range: 40-50 km; firing rate: 6-8 rounds/min; armored mobile chassis.",
+       "specs_he": "טווח: 40–50 ק״מ; קצב אש: 6–8 פגזים בדקה; מרכב ממוגן נייד."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Shipboard Drone Recovery",
+     "typeHe": "נחיתת כטב״ם על כלי שיט",
+     "h": {
+      "en": "Performance Drone Works Demonstrates Autonomous Shipboard Landings at 12 Knots",
+      "he": "חברת Performance Drone Works מציגה נחיתות אוטונומיות על גבי ספינה במהירות 12 קשר"
+     },
+     "s": {
+      "en": "U.S. UAV manufacturer Performance Drone Works (PDW) partnered with WaiV Robotics to successfully execute dozens of autonomous landings of its C100 quadcopter aboard a 15-meter vessel underway at 12 knots off Virginia Beach.",
+      "he": "יצרנית הכטב״מים האמריקאית Performance Drone Works (PDW), בשיתוף WaiV Robotics, ביצעה בהצלחה עשרות נחיתות אוטונומיות של רחפן ה-C100 מתוצרתה על גבי כלי שיט באורך 15 מטרים שהפליג במהירות 12 קשר מול חופי וירג'יניה ביץ'."
+     },
+     "what": {
+      "en": "PDW and WaiV Robotics conducted trials off the coast of Virginia Beach testing dynamic maritime drone precision landing. The test validated the C100 drone's real-time optical flight adjustments onto a moving, pitching landing pad on a 15-meter vessel traveling at 12 knots (~22 km/h).",
+      "he": "חברות PDW ו-WaiV Robotics ביצעו ניסויים מול חופי וירג'יניה ביץ' לבחינת נחיתה ימית מדויקת ודינמית של כטב״מים. הניסוי תיקף את יכולתו של רחפן ה-C100 לבצע תיקוני טיסה אופטיים בזמן אמת אל משטח נחיתה נע ומיטלטל על גבי כלי שיט באורך 15 מטרים המפליג במהירות 12 קשר (כ-22 קמ״ש)."
+     },
+     "figs": {
+      "seller": "Performance Drone Works (PDW) / WaiV Robotics",
+      "buyer": "U.S. Navy / USMC / SOCOM (Evaluators)",
+      "item": "C100 Autonomous Maritime Landing Capability",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Performance Drone Works (PDW) / WaiV Robotics · buyer: U.S. Navy / USMC / SOCOM (Evaluators) · item: C100 Autonomous Maritime Landing Capability · val: Undisclosed · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: פרפורמנס דרון וורקס / וייב רובוטיקס · רוכש/מפעיל: הצי האמריקאי / חיל הנחתים של ארה״ב / פיקוד המבצעים המיוחדים של ארה״ב (מעריכים) · מערכת/פרויקט: יכולת נחיתה ימית אוטונומית C100 · היקף: לא פורסם · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Autonomous landing on moving naval craft removes high operator fatigue and precise pilot requirements during small vessel operations in rough seas, unlocking organic tactical ISR for small boat units.",
+      "he": "נחיתה אוטונומית על גבי כלי שיט מלחמתי בתנועה מבטלת את שחיקת המפעיל הגבוהה ואת הצורך בכישורי הטסה מדויקים בעת הפעלה מכלי שיט קטנים בים סוער, ובכך מנגישה יכולת מודיעין, תצפית וסיור (ISR) טקטית ואורגנית עבור יחידות שיט קטנות."
+     },
+     "israel": {
+      "en": "Highly relevant for Israeli Navy fast patrol craft (Shaldag / Dvora) and special naval warfare units operating tactical uncrewed aerial systems.",
+      "he": "רלוונטי מאוד עבור ספינות הבט״ש המהירות של זרוע הים (שלדג / דבורה) ויחידות קומנדו ימי המפעילות כלי טיס בלתי מאוישים טקטיים."
+     },
+     "src": [
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/u-s-drone-maker-tests-landings-on-boat-moving-at-12-knots/"
+      }
+     ],
+     "geo": {
+      "lat": 36.8529,
+      "lng": -75.978,
+      "label_en": "Virginia Beach Offshore Operational Zone, Virginia, USA",
+      "label_he": "אזור הניסויים הימי מול וירג'יניה ביץ', וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "PDW C100",
+       "name_he": "PDW C100",
+       "manufacturer": "Performance Drone Works (PDW)",
+       "country": "USA",
+       "category_en": "Tactical Multi-Rotor UAV",
+       "category_he": "רחפן טקטי רב-להבי",
+       "specs_en": "Autonomous dynamic vessel landing; heavy payload capacity; military ISR package.",
+       "specs_he": "נחיתה אוטונומית על כלי שיט נעים; כושר נשיאת מטעדים כבדים; מכלול איסוף טקטי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3978.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: PDW via Defence Blog",
+     "photo_credit_he": "תמונה: PDW דרך Defence Blog",
+     "photo_caption_en": "PDW C100 drone recovering autonomously onto a platform aboard a vessel moving at 12 knots.",
+     "photo_caption_he": "רחפן ה-PDW C100 נוחת באופן אוטונומי על גבי משטח בספינה המפליגה במהירות 12 קשר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full treatment items and 1 briefly noted item compiled across domains A, C, and D.",
+     "Israeli MoD leadership item (Director General Amir Baram resignation) listed first under Domain C.",
+     "Deduplication archive reconciled: Excluded duplicate Rheinmetall Giga PtX lead per linked publication history."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים ופריט אחד בקצרה לוקטו בתחומים א', ג' ו-ד'.",
+     "פריט מנהיגות משרד הביטחון הישראלי (התפטרות המנכ״ל אמיר ברעם) מורד כראשון בתחום ג'.",
+     "בדיקת כפילויות בוצעה: הושמט הדיווח החוזר על פרויקט Giga PtX של ריינמטאל בהתאם לארכיון הפרסומים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Appointment of incoming Israel MoD Director General under Defense Minister Avigdor Liberman.",
+     "Further operational deployments of Chinese LY-80 air defense batteries across West Africa.",
+     "Submarine integration milestone schedule for French Navy NCM Mk2 cruise missiles.",
+     "U.S. Navy and USMC evaluation results for PDW WaiV autonomous shipboard drone recovery systems."
+    ],
+    "he": [
+     "מינוי מנכ״ל משרד הביטחון הבא תחת שר הביטחון אביגדור ליברמן.",
+     "פריסת סוללות נוספות של מערכת ההגנה האווירית הסינית LY-80 במערב אפריקה.",
+     "לוח זמנים לשילוב טילי NCM Mk2 בצוללות הצי הצרפתי.",
+     "תוצאות הניסויים של הצי והמארינס של ארה״ב במערכות הנחיתה האוטונומיות של PDW."
+    ]
+   },
+   "edition_key": "2026-12-11-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3976.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Chinese-supplied LY-80 air defense missile launcher vehicle operating in Burkina Faso.",
+     "caption_he": "משגר טילי הגנה אווירית מסוג LY-80 מתוצרת סין בפעילות מבצעית בבורקינה פאסו.",
+     "credit_en": "Photo: Burkinabè MoD via Defence Blog",
+     "credit_he": "תמונה: משרד הביטחון של בורקינה פאסו דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "LY-80 air defense missile system launchers and radar unit",
+     "context_reason": "The image clearly depicts the LY-80 air defense system, which is the specific subject of the news article.",
+     "dimensions": "1400x886",
+     "local_src": "img/2026-12-11-1130/A1.jpg"
+    },
+    "C3": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/CAML-Medium.webp",
+     "outlet": "EDR Magazine",
+     "caption_en": "Oshkosh Defense Selected for U.S. Army's Common Autonomous Multi-Domain Launcher Medium Program",
+     "caption_he": "חברת Oshkosh Defense נבחרה לתוכנית המשגר הרב-תחומי האוטונומי של צבא ארה״ב",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: medium, caml-m",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-11-1130/C3.jpg"
+    },
+    "C4": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/8ce6d50505830b95_org.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Saab Awarded BAE Systems Order for UTAAS Universal Fire Control Systems",
+     "caption_he": "חברת סאאב קיבלה הזמנה מחברת BAE Systems למערכות בקרת אש מסוג UTAAS",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Combat vehicle equipped with Saab UTAAS fire control system",
+     "context_reason": "The image explicitly highlights the UTAAS fire control system mounted on an armored vehicle, directly matching the subject of the article.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-11-1130/C4.jpg"
+    },
+    "C6": {
+     "url": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1763115270-458.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Wreckage of civilian vehicle targeted by Russian drone in Sumy region.",
+     "caption_he": "שרידי רכב אזרחי שהותקף על ידי כטב״ם רוסי במחוז סומי.",
+     "credit_en": "Photo: National Police of Ukraine via Ukrinform",
+     "credit_he": "תמונה: המשטרה הלאומית של אוקראינה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "russian drone strike on car in sumy region kills mother and daughter, injures two sons",
+     "context_reason": "Article photo matched keywords: sumy, drone, daughter, mother",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-11-1130/C6.jpg"
+    },
+    "D1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3978.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "PDW C100 drone recovering autonomously onto a platform aboard a vessel moving at 12 knots.",
+     "caption_he": "רחפן ה-PDW C100 נוחת באופן אוטונומי על גבי משטח בספינה המפליגה במהירות 12 קשר.",
+     "credit_en": "Photo: PDW via Defence Blog",
+     "credit_he": "תמונה: PDW דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "u.s. drone maker tests landings on boat moving at 12 knots",
+     "context_reason": "Article photo matched keywords: drone, landings, knots",
+     "dimensions": "1400x908",
+     "local_src": "img/2026-12-11-1130/D1.jpg"
+    }
+   }
+  },
   "2026-12-11-1000": {
    "date": "2026-12-11",
    "slot": "1000",
@@ -12146,6 +12833,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4193915-russian-drone-strikes-civilian-car-in-sumy-region-casualties-reported.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194070-russian-drone-strike-on-car-in-sumy-region-kills-mother-and-daughter-injures-two-sons.html"
       }
      ],
      "geo": {
@@ -12176,7 +12867,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-11-1130"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "A Russian strike drone targeted a civilian vehicle carrying a family in the Krasnopillia community of Sumy region, resulting in civilian fatalities and injuries, local Ukrainian authorities confirmed.",
+      "A Russian drone struck a civilian vehicle carrying a family in the Krasnopillia community of Ukraine's Sumy region, killing a mother and daughter and injuring two others.",
+      "Russian forces launched a direct drone attack against a private car in the Krasnopillia area of Sumy region. The strike killed a 41-year-old woman and her 22-year-old daughter, while injuring her two sons aged 18 and 20."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Russian Drone Attack Kills Two Civilians in Sumy Region",
+        "he": "בקצרה: תקיפת כטב״ם רוסי באזור סומי גרמה למותם של שני אזרחים"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-11-1130"
+      }
+     ]
     }
    ],
    "runnotes": {
