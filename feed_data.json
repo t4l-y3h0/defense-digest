@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-11-0600",
+ "updated_at": "2026-12-11-0800",
  "dates": [
+  "2026-12-11-0800",
   "2026-12-11-0600",
   "2026-12-11-0500",
   "2026-12-11-0400",
@@ -9439,6 +9440,429 @@
   }
  ],
  "digests": {
+  "2026-12-11-0800": {
+   "date": "2026-12-11",
+   "slot": "0800",
+   "wstart": "2026-12-11T05:03:00Z",
+   "wend": "2026-12-11T06:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Senate Armed Services Committee grilled USNORTHCOM nominee Lt. Gen. Patrick Frank regarding air defense and force protection failures during drone and missile attacks on U.S. personnel in the Middle East.",
+      "The Pentagon officially introduced new operational taxonomy, replacing the phrase 'friendly fire' with 'incorrect targeting' and 'fog of conflict' following the recent F-16 shootdown.",
+      "Former U.S. defense leadership published major structural recommendations to address systemic bottlenecks in naval shipbuilding capacity and fleet readiness."
+     ],
+     "he": [
+      "ועדת הכוחות המזוינים של הסנאט חקרה את המועמד לפיקוד צפון (USNORTHCOM), רב-אלוף פטריק פרנק, בנוגע לכשלי הגנה אווירית והגנת כוחות במהלך תקיפות כטב״מים וטילים על חיילים אמריקאים במזרח התיכון.",
+      "הפנטגון אימץ רשמית מושגים מבצעיים חדשים, והחליף את המונח המסורתי 'אש כוחותינו' בתיאורים 'פגיעה שגויה במטרה' ו'ערפל הקרב' בעקבות הפלת מטוס ה-F-16.",
+      "בכירים לשעבר במערכת הביטחון האמריקאית הציגו המלצות לקידום רפורמות מבניות בבסיס התעשייתי לבניית ספינות וצוללות של הצי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense / Force Protection",
+     "typeHe": "הגנה אווירית / הגנת כוחות",
+     "h": {
+      "en": "Senate Hearing Scrutinizes NORTHCOM Nominee Over Middle East Air Defense Failures",
+      "he": "שימוע בסנאט: מועמד לפיקוד צפון נחקר על כשלים בהגנה האווירית במזרח התיכון."
+     },
+     "s": {
+      "en": "U.S. Senate Armed Services Committee members heavily questioned Lt. Gen. Patrick Frank regarding force protection measures and counter-drone readiness during his nomination hearing for U.S. Northern Command.",
+      "he": "חברי ועדת הכוחות המזוינים בסנאט האמריקאי תחקרו בנוקשות את רב-אלוף פטריק פרנק לגבי תפקוד מערכות ההגנה האווירית והגנת הכוחות מפני כטב״מים במהלך שימוע המועמדות שלו לתפקיד מפקד פיקוד צפון."
+     },
+     "what": {
+      "en": "During a Senate Armed Services Committee hearing, lawmakers challenged U.S. Northern Command nominee Lt. Gen. Patrick Frank over his prior command responsibilities in the Middle East. Senators specifically pressed him on air and missile defense capabilities, counter-UAS integration, and intelligence sharing after repeated drone attacks caused casualties among U.S. service members. Frank defended the operational posture while acknowledging the evolving threat environment posed by low-altitude unmanned aerial systems.",
+      "he": "במהלך שימוע בוועדת הכוחות המזוינים של הסנאט, עימתו מחוקקים את המועמד לפיקוד צפון (NORTHCOM), רב-אלוף פטריק פרנק, לגבי תפקידו הקודם בפיקוד המרכז ומענה לתקיפות נגד כוחות ארה״ב במזרח התיכון. הסנאטורים התמקדו ביעילות מערכי ההגנה האווירית, הגנה נגד כטב״מים (C-UAS) וזרימת המודיעין הטקטי, בעקבות תקיפות כטב״ם שגרמו לנפגעים. פרנק הבהיר כי המפקדה פועלת להתאמת מערכי ה-C-UAS לאיומים המתפתחים."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": null,
+      "item": "USNORTHCOM Command Nomination",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-11",
+      "en": "item: USNORTHCOM Command Nomination · rep_date: 2026-12-11",
+      "he": "מערכת/פרויקט: USNORTHCOM Command Nomination · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The intense Senate scrutiny underlines growing congressional frustration with air defense gaps against asymmetric drone warfare facing U.S. deployments worldwide.",
+      "he": "הביקורת הנוקשה בסנאט משקפת את התסכול הגובר בקונגרס מכשלי ההגנה האווירית והחוסרים במערכות הגנה נגד כטב״מים (C-UAS) המגנות על בסיסים אמריקאיים פרוסים."
+     },
+     "israel": {
+      "en": "Developments in U.S. force protection against regional drone vectors directly parallel IDF multi-layered C-UAS operational lessons in the Middle East theater.",
+      "he": "התמודדות כוחות ארה״ב מול איומי כטב״מים במזרח התיכון מקבילה ישירות למאמצי ההגנה האווירית הרב-שכבתית של צה״ל וללחימה נגד חימושים משוטטים באזור."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/northcom-nominee-grilled-over-handling-of-attacks-on-us-forces-in-middle-east/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.01,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Counter-Unmanned Aerial Systems (C-UAS)",
+       "name_he": "מערכות נגד כלי טיס בלתי מאוישים (C-UAS)",
+       "manufacturer": "Various Defense Suppliers",
+       "country": "USA",
+       "category_en": "Point & Area Air Defense Systems",
+       "category_he": "מערכות הגנה אווירית נקודתית ואזורית",
+       "specs_en": "Multi-sensor radar/RF detection coupled with kinetic and electronic warfare effectors.",
+       "specs_he": "גילוי מולטי-סנסורי במכ״ם ו-RF בשילוב אמצעי יירוט קינטיים ולוחמה אלקטרונית."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261210_patrick_frank_norad_nom_GettyImages-2308616487-e1796937024806.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Getty Images via Breaking Defense",
+     "photo_credit_he": "תמונה: גטי אימג׳ס דרך ברייקינג דיפנס",
+     "photo_caption_en": "Lt. Gen. Patrick Frank testifies before the Senate Armed Services Committee.",
+     "photo_caption_he": "רב-אלוף פטריק פרנק מעיד בפני ועדת הכוחות המזוינים בסנאט.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Shipbuilding / Fleet Modernization",
+     "typeHe": "בניית כלי שיט מלחמתיים / מודרניזציה של הצי",
+     "h": {
+      "en": "Former Defense Officials Propose Major Structural Reforms to Fix U.S. Naval Shipbuilding",
+      "he": "בכירים לשעבר בפנטגון מציעים רפורמות מבניות דחופות במספנות הצי האמריקאי."
+     },
+     "s": {
+      "en": "Former Secretary of Defense Mark Esper and former senior Navy leaders published strategic recommendations urging systemic overhaul of U.S. naval shipbuilding and shipyard infrastructure.",
+      "he": "שר ההגנה האמריקאי לשעבר מארק אספר ובכירים לשעבר בצי פרסמו המלצות אסטרטגיות לרפורמה מקיפה בתהליכי הרכש והבנייה של ספינות וצוללות מלחמה."
+     },
+     "what": {
+      "en": "Former U.S. Secretary of Defense Mark Esper, alongside former Navy officials Christine Fox and Kenneth Braithwaite, published a comprehensive analysis targeting bottlenecks in U.S. naval shipbuilding. The proposal advocates for multi-year block-buys, expansion of commercial shipyard sub-contracting, regulatory relief for defense maritime suppliers, and workforce retention programs to recover schedule delays across submarine construction and surface combatant programs.",
+      "he": "שר ההגנה לשעבר מארק אספר, יחד עם בכירי הצי לשעבר כריסטין פוקס וקנת' בריית'ווייט, פרסמו ניתוח מדיניות המפרט צעדים חיוניים לחילוץ המספנות הצבאיות מבעיות צבירת העומס והעיכובים. התוכנית כוללת התקשרויות רכש רב-שנתיות מרוכזות, שילוב מספנות אזרחיות בבניית תת-רכיבים, הקלות רגולטוריות לספקים ימיים והשקעה מורחבת בהכשרת כוח אדם מקצועי לבניית צוללות וספינות שטח."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": "U.S. Navy",
+      "item": "Naval Shipbuilding Strategy Reforms",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-11",
+      "en": "buyer: U.S. Navy · item: Naval Shipbuilding Strategy Reforms · rep_date: 2026-12-11",
+      "he": "רוכש/מפעיל: הצי האמריקני · פריט: רפורמות באסטרטגיית בניין הכוח הימי · תאריך דיווח: 11/12/2026"
+     },
+     "why": {
+      "en": "U.S. naval shipyard constraints directly impair fleet sizing and readiness in the Indo-Pacific, forcing the Department of Defense to consider radical acquisition restructuring.",
+      "he": "מגבלות מספנות הצי האמריקאי פוגעות ישירות בגודל הצי ובמוכנותו במרחב האינדו-פסיפי, ומאלצות את משרד ההגנה לשקול ארגון מחדש של תהליכי הרכש."
+     },
+     "israel": {
+      "en": "Israeli Navy ship procurement projects rely heavily on U.S. defense industrial capacity and foreign military financing for hull components and advanced combat systems.",
+      "he": "פרויקטי רכש כלי השיט של חיל הים הישראלי נשענים במידה רבה על כושר הייצור של התעשייה הביטחונית בארה״ב ועל כספי סיוע חוץ אמריקאי עבור רכיבי גוף ומערכות לחימה מתקדמות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/"
+      }
+     ],
+     "geo": {
+      "lat": 36.96,
+      "lng": -76.33,
+      "label_en": "Norfolk Naval Shipyard, VA, USA",
+      "label_he": "מספנת הצי בנורפוק, וירג׳יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Virginia-class Submarine & Constellation-class Frigate",
+       "name_he": "צוללות מסדרת וירג׳יניה ופריגטות מסדרת קונסטליישן",
+       "manufacturer": "General Dynamics Electric Boat / Huntington Ingalls / Fincantieri Marine Group",
+       "country": "USA",
+       "category_en": "Nuclear Attack Submarines & Guided Missile Frigates",
+       "category_he": "צוללות תקיפה גרעיניות ופריגטות טילים מונחים",
+       "specs_en": "Advanced stealth underwater warfare capabilities and Aegis-integrated surface strike combatants.",
+       "specs_he": "יכולות לחימה תת-ימית מתקדמות וחמקניות וספינות שטח המצוידות במערכת איג׳יס."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/11/231108_DVIDS_submarine_construction_820194-e1699443296744-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: DVIDS via Breaking Defense",
+     "photo_credit_he": "תמונה: DVIDS דרך ברייקינג דיפנס",
+     "photo_caption_en": "Submarine module undergoing fabrication at a U.S. naval manufacturing facility.",
+     "photo_caption_he": "תהליך ייצור מודול צוללת במתקן ייצור ימי של הצי האמריקאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Defense Diplomacy & Security Assistance",
+     "typeHe": "דיפלומטיה ביטחונית וסיוע צבאי",
+     "h": {
+      "en": "Zelenskyy Questions Shift in U.S. Strategy as Congressional Lawmakers Debate Foreign Assistance",
+      "he": "זלנסקי מביע דאגה משינוי במדיניות ארה״ב בעוד חברי קונגרס דנים בסיוע החוץ."
+     },
+     "s": {
+      "en": "Ukrainian President Volodymyr Zelenskyy expressed concern regarding future U.S. security guarantees and missile assistance commitments amidst evolving policy proposals in Washington.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי הביע דאגה לגבי עתיד ערבויות הביטחון והתחייבויות אספקת הטילים מצד ארה״ב, על רקע הצעות מדיניות מתפתחות בוושינגטון."
+     },
+     "what": {
+      "en": "Ukrainian President Volodymyr Zelenskyy publicly addressed shifting signals from Washington, noting uncertainty over future U.S. long-range precision strike munitions supply and air defense interceptor deliveries. His remarks coincided with discussions among U.S. House lawmakers proposing revised frameworks for Ukraine aid, focusing on accelerated co-production of military hardware in Europe and enhanced monitoring of strategic weapon inventories.",
+      "he": "נשיא אוקראינה וולודימיר זלנסקי התייחס פומבית למסרים המשתנים מוושינגטון, והביע חוסר ודאות לגבי המשך אספקת חימושים מדויקים לטווח ארוך ומיירטי הגנה אווירית מארה״ב. דבריו נאמרו במקביל לדיונים בבית הנבחרים האמריקאי על מודלים חדשים לסיוע לאוקראינה, המתמקדים בייצור משותף מואץ של אמצעי לחימה באירופה ובפיקוח הדוק על מלאי אמצעי לחימה אסטרטגיים."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Ukraine",
+      "item": "Military Aid & Munitions Transfers",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-11",
+      "en": "seller: USA · buyer: Ukraine · item: Military Aid & Munitions Transfers · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Military Aid & Munitions Transfers · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Sustained long-range precision strike capabilities for Ukraine depend heavily on U.S. munition stockpiles and continuous congressional defense appropriations.",
+      "he": "שימור יכולות תקיפה מדויקת לטווח ארוך עבור אוקראינה תלוי במידה רבה במלאי התחמושת האמריקאי ובאישור תקציבי ביטחון מתמשכים בקונגרס."
+     },
+     "israel": {
+      "en": "U.S. defense aid allocation debates directly impact defense industrial manufacturing priority queues for precision guided munitions shared between allied partners.",
+      "he": "הדיונים על הקצאת סיוע ביטחוני אמריקאי משפיעים ישירות על סדרי העדיפויות בקווי הייצור של חימושים מונחים מדויקים המשותפים לבעלות ברית."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "MGM-140 ATACMS / GMLRS",
+       "name_he": "טיל ATACMS / רקטות GMLRS",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Precision Surface-to-Surface Strike Missiles",
+       "category_he": "טילי תקיפה מדויקים קרקע-קרקע",
+       "specs_en": "GPS/INS guided; range 70-300 km; unitary warhead for high-value targets.",
+       "specs_he": "הנחיית GPS/INS; טווח 70–300 ק״מ; ראש קרב יחידני לתקיפת מטרות איכות."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/AP25059667476448-1.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: AP via Defense News",
+     "photo_credit_he": "תמונה: AP דרך דיפנס ניוז",
+     "photo_caption_en": "Ukrainian President Volodymyr Zelenskyy speaks during a press briefing on international security support.",
+     "photo_caption_he": "נשיא אוקראינה וולודימיר זלנסקי נואם במהלך תדרוך עיתונאים בנושא תמיכה ביטחונית בינלאומית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Governance / Ethics Legislation",
+     "typeHe": "ממשל ביטחוני / חקיקת אתיקה",
+     "h": {
+      "en": "Briefly noted: U.S. Senators Reintroduce Ethics Legislation for Retired Military Advisors",
+      "he": "בקצרה: סנאטורים בארה״ב מקדמים מחדש חקיקה לאתיקה של יועצים צבאיים בדימוס."
+     },
+     "s": {
+      "en": "U.S. Senators Elizabeth Warren and Chuck Grassley reintroduced the Retired Officers Conflict of Interest Act to enforce reporting requirements and financial penalties on former military personnel consulting for foreign governments.",
+      "he": "הסנאטורים אליזבת וורן וצ׳אק גראסלי הגישו מחדש את ׳חוק ניגוד העניינים לקצינים בדימוס׳, במטרה לאכוף דרישות דיווח והטלת קנסות כספיים על אנשי צבא לשעבר המייעצים לממשלות זרות."
+     },
+     "what": {
+      "en": "U.S. Senators Elizabeth Warren and Chuck Grassley introduced updated bipartisan legislation aiming to limit retired military officers from taking employment or advisory roles with foreign governments. The bill establishes new transparency compliance measures, mandatory approval thresholds, and strict civil monetary penalties for violations involving sensitive defense consultancy.",
+      "he": "הסנאטורים אליזבת וורן וצ׳אק גראסלי הציגו חקיקה דו-מפלגתית מעודכנת המיועדת להגביל קצינים צבאיים בדימוס מלקבל תפקידי ייעוץ או העסקה אצל ממשלות זרות. החוק קובע מנגנוני שקיפות חדשים, ספי אישור מחייבים וקנסות אזרחיים כבדים על הפרות בתחומי ייעוץ ביטחוני רגיש."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": null,
+      "item": "Retired Officers Conflict of Interest Act",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-11",
+      "en": "item: Retired Officers Conflict of Interest Act · rep_date: 2026-12-11",
+      "he": "פריט: חוק ניגוד עניינים לקצינים בדימוס · תאריך דיווח: 11/12/2026"
+     },
+     "why": {
+      "en": "The legislation seeks to prevent foreign powers from exploiting specialized U.S. tactical and technical defense expertise for operational gain.",
+      "he": "החקיקה נועדה למנוע ממדינות זרות לנצל מומחיות טקטית וטכנולוגית ביטחונית אמריקאית לטובת הישגים מבצעיים."
+     },
+     "israel": {
+      "en": "Israeli defense tech exporters and consultancies frequently collaborate with retired U.S. defense advisors and must monitor changing U.S. foreign employment compliance standards.",
+      "he": "חברות ייעוץ וטכנולוגיה ביטחונית בישראל משתפות פעולה לעיתים קרובות עם יועצים ביטחוניים אמריקאים בדימוס, ועליהן לעקוב אחר השינויים בתקני הציות האמריקאיים להעסקה זרה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/warren-grassley-re-up-push-for-oversight-of-retired-military-working-for-foreign-powers/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.0,
+      "label_en": "U.S. Capitol, Washington, D.C., USA",
+      "label_he": "גבעת הקפיטול, וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-11-0800__c2",
+       "name_en": "Retired Officers Conflict of Interest Act",
+       "name_he": "Retired Officers Conflict of Interest Act (ממשל ביטחוני / חקיקת אתיקה)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Retired Officers Conflict of Interest Act · rep_date: 2026-12-11",
+       "specs_he": "פריט: חוק ניגוד עניינים לקצינים בדימוס · תאריך דיווח: 11/12/2026"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/02/warren-scaled-1024x576.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: ברייקינג דיפנס",
+     "photo_caption_en": "U.S. Senator Elizabeth Warren.",
+     "photo_caption_he": "הסנאטורית האמריקאית אליזבת וורן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items listed first across key domains, 1 briefly noted item included.",
+     "Strict deduplication applied: Linked UPDATE provided for F-16 shootdown terminology revision with orig_edition and orig_id metadata."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים בראש הדיווח, פריט 1 בקצרה.",
+     "מנגנון מניעת כפילויות הוחל: הופק עדכון מקושר (UPDATE) לגבי שינוי הטרמינולוגיה בתקרית ה-F-16 כולל מזהי מהדורה קודמת."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Senate confirmation proceedings for USNORTHCOM leadership and resulting force-protection counter-drone procurement shifts.",
+     "Track U.S. Air Force investigation outcomes regarding tactical datalink and IFF enhancements following the F-16 reclassification.",
+     "Observe U.S. Congressional action on naval shipbuilding multi-year procurement authorization packages.",
+     "Follow updates on Ukraine security aid packages and joint defense co-production initiatives in Europe."
+    ],
+    "he": [
+     "מעקב אחר הליכי השימוע בסנאט למינוי מפקד פיקוד צפון ושינויי רכש רלוונטיים במערכות נגד כטב״מים.",
+     "מעקב אחר ממצאי חקירת חיל האוויר האמריקאי ושילוב שיפורי קישורי נתונים ורשתות זיהוי עמית-טורף בעקבות הפלת ה-F-16.",
+     "מעקב אחר יוזמות חקיקה בקונגרס האמריקאי להסדרת רכש רב-שנתי והרחבת תשתיות המספנות של הצי.",
+     "מעקב אחר אישור חבילות סיוע הביטחון לאוקראינה ויוזמות הייצור המשותף של אמצעי לחימה באירופה."
+    ]
+   },
+   "edition_key": "2026-12-11-0800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261210_patrick_frank_norad_nom_GettyImages-2308616487-e1796937024806.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Lt. Gen. Patrick Frank testifies before the Senate Armed Services Committee.",
+     "caption_he": "רב-אלוף פטריק פרנק מעיד בפני ועדת הכוחות המזוינים בסנאט.",
+     "credit_en": "Photo: Getty Images via Breaking Defense",
+     "credit_he": "תמונה: גטי אימג׳ס דרך ברייקינג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Lt. Gen. Patrick Frank testifying at a Senate Armed Services Committee hearing",
+     "context_reason": "The image shows the subject of the article, Lt. Gen. Patrick Frank, at the specific Senate hearing described in the story.",
+     "dimensions": "867x488",
+     "local_src": "img/2026-12-11-0800/A1.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/11/231108_DVIDS_submarine_construction_820194-e1699443296744-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Submarine module undergoing fabrication at a U.S. naval manufacturing facility.",
+     "caption_he": "תהליך ייצור מודול צוללת במתקן ייצור ימי של הצי האמריקאי.",
+     "credit_en": "Photo: DVIDS via Breaking Defense",
+     "credit_he": "תמונה: DVIDS דרך ברייקינג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Virginia-class submarine under construction at Newport News Shipbuilding",
+     "context_reason": "The image depicts a U.S. Navy submarine in a shipyard, which directly illustrates the subject of naval shipbuilding infrastructure discussed in the article.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-11-0800/D1.jpg"
+    },
+    "C1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/AP25059667476448-1.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Ukrainian President Volodymyr Zelenskyy speaks during a press briefing on international security support.",
+     "caption_he": "נשיא אוקראינה וולודימיר זלנסקי נואם במהלך תדרוך עיתונאים בנושא תמיכה ביטחונית בינלאומית.",
+     "credit_en": "Photo: AP via Defense News",
+     "credit_he": "תמונה: AP דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ukrainian President Volodymyr Zelenskyy meeting with Donald Trump",
+     "context_reason": "The image depicts the primary subject of the article (Zelenskyy) in a high-level political meeting directly related to the context of U.S. foreign assistance and policy debates.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-11-0800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/02/warren-scaled-1024x576.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "U.S. Senator Elizabeth Warren.",
+     "caption_he": "הסנאטורית האמריקאית אליזבת וורן.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: ברייקינג דיפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Senator Elizabeth Warren",
+     "context_reason": "The image features Senator Elizabeth Warren, one of the primary sponsors of the legislation discussed in the article.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-11-0800/C2.jpg"
+    }
+   }
+  },
   "2026-12-11-0600": {
    "date": "2026-12-11",
    "slot": "0600",
@@ -22394,7 +22818,7 @@
        "he": "הפנטגון החיל רשמית את המינוח החדש על תקרית ספציפית מהימים האחרונים, שבה מטוס F-16 אמריקאי הופל על ידי כוחות ידידותיים."
       }
      },
-     "merged_count": 17,
+     "merged_count": 18,
      "merged_from": [
       "2026-12-10-0100",
       "2026-12-10-0400",
@@ -22409,7 +22833,8 @@
       "2026-12-10-1900",
       "2026-12-11-0500",
       "2026-12-11-0600",
-      "2026-12-11-0700"
+      "2026-12-11-0700",
+      "2026-12-11-0800"
      ],
      "_all_countries": [
       "us"
