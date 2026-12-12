@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0000",
+ "updated_at": "2026-12-13-0100",
  "dates": [
+  "2026-12-13-0100",
   "2026-12-13-0000",
   "2026-12-12-2300",
   "2026-12-12-2200",
@@ -9463,6 +9464,156 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-0100": {
+   "date": "2026-12-13",
+   "slot": "0100",
+   "wstart": "2026-12-12T22:02:00Z",
+   "wend": "2026-12-12T23:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukraine and Russia agree to a holiday ceasefire, potentially signaling a path toward broader diplomatic engagement.",
+      "Global electronic warfare market projected to sustain 10% annual growth through 2036 amid rising contested spectrum threats.",
+      "Hanwha Aerospace unveils seven new armored vehicle prototypes, including uncrewed K21 variants, at Changwon facility."
+     ],
+     "he": [
+      "אוקראינה ורוסיה הסכימו על הפסקת אש לחגי סוף השנה, מה שעשוי לאותת על פתיחת נתיב למגעים דיפלומטיים רחבים יותר.",
+      "שוק הלוחמה האלקטרונית העולמי צפוי לשמור על צמיחה שנתית של 10% עד שנת 2036, על רקע התגברות האיומים במרחב האלקטרומגנטי.",
+      "חברת Hanwha Aerospace חשפה שבעה אבות-טיפוס חדשים של כלי רכב משוריינים, בהם גרסאות לא מאוישות של ה-K21, במתקן הייצור בצ'אנגוון."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Diplomacy / Conflict",
+     "typeHe": "דיפלומטיה / סכסוך",
+     "h": {
+      "en": "Ukraine and Russia Agree to Holiday Ceasefire",
+      "he": "אוקראינה ורוסיה הסכימו על הפסקת אש לחגי סוף השנה"
+     },
+     "s": {
+      "en": "U.S. Ambassador to NATO Matthew Whitaker confirmed a holiday ceasefire agreement between Ukraine and Russia. The pause is viewed as a potential precursor to broader negotiations in early 2027.",
+      "he": "שגריר ארה״ב בנאט״ו, מתיו ויטאקר, אישר את הסכם הפסקת האש בין אוקראינה לרוסיה במהלך חגי סוף השנה. ההפוגה נתפסת כצעד שעשוי להוביל למשא ומתן רחב יותר בתחילת 2027."
+     },
+     "what": {
+      "en": "Following diplomatic efforts, both sides have committed to a temporary cessation of hostilities over the New Year and Christmas holidays. U.S. officials expressed optimism that this window could facilitate a more permanent de-escalation framework.",
+      "he": "בעקבות מאמצים דיפלומטיים, התחייבו שני הצדדים להפסקת פעולות איבה זמנית במהלך חגי סוף השנה. גורמים אמריקאים הביעו אופטימיות כי חלון זמן זה עשוי לסייע בגיבוש מסגרת קבועה יותר להפחתת המתיחות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Holiday Ceasefire",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-13",
+      "en": "item: Holiday Ceasefire · deal_date: 2026-12-12 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Holiday Ceasefire · תאריך: 2026-12-12 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "A successful holiday ceasefire could provide the necessary political space for both nations to explore long-term peace terms.",
+      "he": "הפסקת אש מוצלחת בחגים עשויה לספק את המרחב הפוליטי הדרוש לשתי המדינות לבחינת תנאי שלום ארוכי טווח."
+     },
+     "israel": {
+      "en": "Israel maintains a neutral stance while monitoring the impact of the ceasefire on regional stability and global energy markets.",
+      "he": "ישראל שומרת על עמדה ניטרלית תוך מעקב אחר השפעת הפסקת האש על היציבות האזורית ועל שוקי האנרגיה העולמיים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4194540-holiday-ceasefire-between-ukraine-and-russia-could-pave-way-for-broader-deal-whitaker.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-0100__c1",
+       "name_en": "Holiday Ceasefire",
+       "name_he": "Holiday Ceasefire (דיפלומטיה / סכסוך)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Holiday Ceasefire · deal_date: 2026-12-12 · rep_date: 2026-12-13",
+       "specs_he": "מערכת/פרויקט: Holiday Ceasefire · תאריך: 2026-12-12 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_02/thumb_files/630_360_1770651022-236.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "U.S. Ambassador to NATO Matthew Whitaker.",
+     "photo_caption_he": "שגריר ארה״ב בנאט״ו, מתיו ויטאקר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor the implementation of the Ukraine-Russia holiday ceasefire.",
+     "Track Hanwha Aerospace's progress in securing international orders for the new K21 variants.",
+     "Observe global EW market shifts as the 10% growth projection takes hold.",
+     "Watch for further developments in European energy security via Rheinmetall's Giga PtX."
+    ],
+    "he": [
+     "מעקב אחר יישום הפסקת האש בין אוקראינה לרוסיה בחגים.",
+     "מעקב אחר התקדמות Hanwha Aerospace בהשגת הזמנות בינלאומיות לגרסאות ה-K21 החדשות.",
+     "מעקב אחר שינויים בשוק הלוחמה האלקטרונית העולמי עם התממשות תחזית הצמיחה של 10%.",
+     "מעקב אחר התפתחויות נוספות בביטחון האנרגטי האירופי באמצעות פרויקט Giga PtX של Rheinmetall."
+    ]
+   },
+   "edition_key": "2026-12-13-0100",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_02/thumb_files/630_360_1770651022-236.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "U.S. Ambassador to NATO Matthew Whitaker.",
+     "caption_he": "שגריר ארה״ב בנאט״ו, מתיו ויטאקר.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Ambassador to NATO Matthew Whitaker speaking at an event",
+     "context_reason": "The image depicts the primary subject of the story, U.S. Ambassador to NATO Matthew Whitaker, who is the source of the reported ceasefire information.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-13-0100/C1.jpg"
+    }
+   }
+  },
   "2026-12-13-0000": {
    "date": "2026-12-13",
    "slot": "0000",
@@ -34172,6 +34323,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/hanwha-aerospace-expands-land-systems-line-up-with-seven-new-combat-vehicle-prototypes/"
       },
       {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/news/hanwha-aerospace-combat-vehicles/"
+      },
+      {
        "t": "Asian Military Review",
        "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-hanwha-rolls-out-seven-new-armoured-vehicle-prototypes-foc/"
       }
@@ -34204,10 +34359,11 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-10-1700",
       "2026-12-10-2100",
+      "2026-12-13-0100",
       "2026-12-11-0700",
       "2026-12-11"
      ],
@@ -34238,19 +34394,19 @@ window.DEFENSE_BRIEF_FEED = {
       },
       {
        "h": {
+        "en": "Hanwha Aerospace Unveils Seven New Armored Vehicle Prototypes",
+        "he": "Hanwha Aerospace חשפה שבעה אבות-טיפוס חדשים של כלי רכב משוריינים"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-13-0100"
+      },
+      {
+       "h": {
         "en": "Hanwha Aerospace Unveils Seven New Armored Vehicle Prototypes at K-DEX 2026",
         "he": "Hanwha Aerospace חושפת שבעה אבות-טיפוס חדשים של רק״ם בתערוכת K-DEX 2026"
        },
        "t": "Asian Military Review",
        "edition": "2026-12-11-0700"
-      },
-      {
-       "h": {
-        "en": "K-DEX 2026: Hanwha Aerospace Rolls Out Seven New Armored Vehicle Prototypes Including Redback-eX and Unmanned IFV",
-        "he": "תערוכת K-DEX 2026: Hanwha Aerospace חשפה 7 אבות-טיפוס של רק״ם חדש, כולל נגמ״ש Redback-eX ונגמ״ש בלתי-מאויש"
-       },
-       "t": "Defence Blog",
-       "edition": "2026-12-11"
       }
      ]
     },
