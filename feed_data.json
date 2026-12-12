@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-12-evening",
+ "updated_at": "2026-12-13-0000",
  "dates": [
+  "2026-12-13-0000",
   "2026-12-12-2300",
   "2026-12-12-2200",
   "2026-12-12-2100",
@@ -9462,6 +9463,368 @@
   }
  ],
  "digests": {
+  "2026-12-13-0000": {
+   "date": "2026-12-13",
+   "slot": "0000",
+   "wstart": "2026-12-12T21:04:00Z",
+   "wend": "2026-12-12T22:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Raytheon Expands Andover Plant by 23,000 Sq Ft for LTAMDS Radar Production",
+      "Latvian National Guard Deploys Explosive-Armed Interceptor Drones to Shield Riga and Eastern Border",
+      "Taiwan Formally Accepts First Two MQ-9B SkyGuardian Drones for Long-Endurance Maritime Surveillance",
+      "UK MoD Outlines Service-Level Targets in GBP 3.85B Typhoon TyTAN Next-Gen Contract"
+     ],
+     "he": [
+      "ריית'יאון מרחיבה את מפעל אנדובר ב-2,100 מ״ר לייצור מואץ של מכ״מי LTAMDS",
+      "המשמר הלאומי הלטבי פורס כטב״מי יירוט חמושים בראשי נפץ להגנת ריגה והגבול המזרחי",
+      "טייוואן מקבלת רשמית את צמד כטב״מי ה-MQ-9B SkyGuardian הראשונים לסיור ימי ארוך-טווח",
+      "משרד ההגנה הבריטי מפרט יעדי שירות בהסכם TyTAN Next-Gen לטייפון בשווי 3.85 מיליארד ליש״ט"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "LV",
+     "countryHe": "לטביה",
+     "type": "C-UAS / Interceptor Drones",
+     "typeHe": "לוחמה ברחפנים / כטב״מי יירוט",
+     "h": {
+      "en": "Latvian National Guard Deploys Explosive-Armed Interceptor Drones to Shield Riga and Eastern Border",
+      "he": "המשמר הלאומי הלטבי פורס כטב״מי יירוט חמושים בראשי נפץ להגנת ריגה והגבול המזרחי"
+     },
+     "s": {
+      "en": "Latvia has operationalized a newly formed National Guard drone-hunting platoon equipped with locally manufactured, explosive-armed interceptor drones. The specialized unit is designated to neutralize hostile reconnaissance and strike unmanned systems targeting the capital Riga and critical infrastructure along the eastern border.",
+      "he": "לטביה הפכה למבצעית מחלקת יירוט כטב״מים חדשה במשמר הלאומי, המצוידת בכטב״מי יירוט נפיצים מייצור מקומי. היחידה הייעודית הוסמכה לנטרל כלי טיס בלתי מאוישים עוינים לאיסוף ולתקיפה המאיימים על עיר הבירה ריגה ועל תשתיות חיוניות לאורך הגבול המזרחי."
+     },
+     "what": {
+      "en": "Following live-fire qualification drills at the Sēlija military training grounds, the Latvian National Guard's 17th Combat Support Battalion validated tactical procedures for deploying FPV-style kamikaze interceptor drones against incoming hostile unmanned aerial systems. The platform carries a directional explosive fragmentation payload triggered upon proximity to incoming Shahed-type or reconnaissance UAVs, offering an attritable, low-cost counter-air solution.",
+      "he": "בעקבות תרגילי ירי חי בשטח האימונים הצבאי סלייה, גדוד הסיוע הקרבי ה-17 של המשמר הלאומי הלטבי אימת תורות לחימה להפעלת כטב״מי יירוט מתאבדים מבוססי FPV נגד כטב״מי אויב. הפלטפורמה נושאת ראש קרב מבוסס רסס כיווני המופעל בקרבת כטב״מי תקיפה מסוג 'שהאד' או כלי איסוף, ומספקת פתרון יירוט זול ומתכלה."
+     },
+     "figs": {
+      "seller": "Latvian Domestic Drone Manufacturers",
+      "buyer": "Latvian National Guard (17th Combat Support Battalion)",
+      "item": "Explosive Interceptor C-UAS Platoon Set",
+      "val": "Classified / Undisclosed",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "seller: Latvian Domestic Drone Manufacturers · buyer: Latvian National Guard (17th Combat Support Battalion) · item: Explosive Interceptor C-UAS Platoon Set · val: Classified / Undisclosed · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: יצרני כטב״מים מקומיים בלטביה · רוכש/מפעיל: המשמר הלאומי הלטבי (גדוד הסיוע הקרבי ה-17) · מערכת/פרויקט: מערך מחלקתי של מיירטים מתפוצצים להגנה נגד כטב״מים · היקף: מסווג / לא פורסם · תאריך עסקה: 12.12.2026 · תאריך דיווח: 12.12.2026"
+     },
+     "why": {
+      "en": "The Baltic states face chronic airspace incursions by low-flying Russian loitering munitions and surveillance drones that evade high-end radar belts or cost-prohibitively deplete surface-to-air missile inventories. Establishing dedicated, decentralized drone-hunting interceptor platoons represents a cost-effective, rapidly scalable layer in NATO's eastern flank air defense network.",
+      "he": "המדינות הבלטיות מתמודדות עם חדירות חוזרות של חימוש משוטט וכטב״מי ביון רוסיים הטסים בגובה נמוך, החומקים מגילוי מכ״ם סטנדרטי או שוחקים מלאי טילי קרקע-אוויר יקרים. הקמת מחלקות יירוט מבוזרות ומצוידות ברחפנים נפיצים מהווה שכבת הגנה זולה וברת-הרחבה מהירה במערך ההגנה האווירית של מזרח נאט״ו."
+     },
+     "israel": {
+      "en": "The shift toward kinetic drone-on-drone interception closely tracks operational doctrines pioneered in Israel, where Israeli defense firms (including Smart Shooter, Rafael, and Elbit Systems) are developing automated hard-kill interceptors, fire-control sights, and optical counter-UAS tracking algorithms tailored for contested airspace.",
+      "he": "המעבר ליירוט קינטי של כטב״ם מול כטב״ם תואם את תפיסות ההפעלה המבצעיות המפותחות בישראל, שבה חברות ביטחוניות (בהן סמארט שוטר, רפאל ואלביט מערכות) מפתחות מיירטים קשיחים (Hard-kill), כוונות בקרת אש מתקדמות ואלגוריתמי עקיבה אופטיים לסיכול כטב״מים במרחב רווי איומים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/12/latvia-trains-new-drone-hunting-platoon-with-live-explosive-interceptors/"
+      }
+     ],
+     "geo": {
+      "lat": 56.5411,
+      "lng": 25.5922,
+      "label_en": "Sēlija Training Area, Latvia",
+      "label_he": "שטח אימונים סלייה, לטביה"
+     },
+     "systems": [
+      {
+       "name_en": "Latvian Kinetic C-UAS Interceptor",
+       "name_he": "כטב״ם יירוט קינטי לטבי נגד רחפנים",
+       "manufacturer": "Latvian Defense Industry",
+       "country": "Latvia",
+       "category_en": "Hard-Kill Drone Interceptor",
+       "category_he": "כטב״ם יירוט קינטי נגד רחפנים",
+       "specs_en": "High-speed multirotor interceptor; proximity-fuzed explosive fragmentation warhead; manual FPV and algorithmic optical lock.",
+       "specs_he": "רחפן רב-להב מהיר ליירוט; ראש קרב רסס נפיץ עם מרעום קרבה; שליטת FPV ידנית ונעילה אופטית אלגוריתמית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/latvia-drone-hunting-platoon.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Latvian Ministry of Defence",
+     "photo_credit_he": "תמונה: משרד ההגנה של לטביה",
+     "photo_caption_en": "Latvian National Guard operators conducting live-fire counter-drone interception exercises.",
+     "photo_caption_he": "מפעילי המשמר הלאומי הלטבי מבצעים אימוני יירוט חי נגד כטב״מים.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-11-1300",
+      "id": "B2",
+      "uid": "2026-12-11-1300__B2",
+      "date": "2026-12-11",
+      "h": {
+       "en": "Latvian National Guard Forms and Tests Specialized Interceptor-Drone Platoon",
+       "he": "המשמר הלאומי של לטביה מקים ובוחן מחלקת כטב״מי יירוט ייעודית"
+      },
+      "prev_summary": {
+       "en": "The Latvian National Guard conducted initial live-fire testing of domestically produced interceptor drones.",
+       "he": "המשמר הלאומי הלטבי ביצע ניסויי אש חיים ראשוניים ברחפני יירוט מתוצרת מקומית."
+      },
+      "new_info": {
+       "en": "The specialized drone-hunting unit has been officially operationalized to protect Riga and critical infrastructure along the eastern border.",
+       "he": "היחידה הייעודית לציד רחפנים הוכרזה כמבצעית במטרה להגן על ריגה ועל תשתיות קריטיות לאורך הגבול המזרחי."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "TW",
+     "countryHe": "טייוואן",
+     "type": "MALE UAS / Maritime Surveillance",
+     "typeHe": "כטב״ם MALE / סיור ימי",
+     "h": {
+      "en": "Taiwan Formally Accepts First Two MQ-9B SkyGuardian Drones for Long-Endurance Maritime Surveillance",
+      "he": "טייוואן מקבלת רשמית את צמד כטב״מי ה-MQ-9B SkyGuardian הראשונים לסיור ימי ארוך-טווח"
+     },
+     "s": {
+      "en": "The Republic of China Air Force has completed formal acceptance protocols for its initial pair of General Atomics MQ-9B SkyGuardian long-endurance drones delivered under a USD 658.5 million Foreign Military Sales contract. The platforms have transitioned to operational maritime patrols monitoring People's Liberation Army naval and amphibious maneuvers around Taiwan.",
+      "he": "חיל האוויר של טייוואן השלים את פרוטוקולי הקבלה הפורמליים עבור צמד כטב״מי ה-MQ-9B SkyGuardian הראשונים מתוצרת ג'נרל אטומיקס, שנמסרו במסגרת עסקת רכש צבאי (FMS) בשווי 658.5 מיליון דולר. הפלטפורמות החלו בביצוע סיורים ימיים מבצעיים לניטור תנועות הצי וצבא השחרור העממי סביב האי."
+     },
+     "what": {
+      "en": "Taiwan officially approved the operational handover of the first two MQ-9B SkyGuardian remotely piloted aircraft at Hualien Air Base following technical flight verification and integration into Taiwan's national command-and-control network. Equipped with SeaVue maritime multi-mode radar and electro-optical/infrared suites, the aircraft provide over 35 hours of endurance per sortie to maintain continuous real-time intelligence coverage over the Taiwan Strait and Bashi Channel.",
+      "he": "טייוואן אישרה רשמית את המסירה המבצעית של שני כטב״מי ה-MQ-9B SkyGuardian הראשונים בבסיס חיל האוויר חואליין, לאחר סדרת טיסות אימות טכניות ושילובם ברשת השליטה והבקרה הלאומית. המטוסים מצוידים במכ״ם סיור ימי רב-מצבי מסוג SeaVue ובמטעדי איסוף אלקטרו-אופטיים/תרמיים, ומאפשרים שהייה רצופה של מעל 35 שעות בכל גיחה לשמירה על תמונת מודיעין בזמן אמת במצר טייוואן ובתעלת באשי."
+     },
+     "figs": {
+      "seller": "General Atomics Aeronautical Systems / U.S. Government",
+      "buyer": "Republic of China Air Force (Taiwan)",
+      "item": "MQ-9B SkyGuardian (2 of 4 platforms accepted)",
+      "val": "USD 658.5M (TWD 21.7B)",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "seller: General Atomics Aeronautical Systems / U.S. Government · buyer: Republic of China Air Force (Taiwan) · item: MQ-9B SkyGuardian (2 of 4 platforms accepted) · val: USD 658.5M (TWD 21.7B) · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: ג׳נרל אטומיקס (GA-ASI) / ממשלת ארה״ב · רוכש/מפעיל: חיל האוויר של טאיוואן · מערכת/פרויקט: MQ-9B SkyGuardian (התקבלו 2 מתוך 4 פלטפורמות) · היקף: 658.5 מיליון דולר (21.7 מיליארד דולר טאיוואני) · תאריך עסקה: 12.12.2026 · תאריך דיווח: 12.12.2026"
+     },
+     "why": {
+      "en": "Continuous Chinese military drills and gray-zone naval encircling maneuvers around Taiwan have stressed the Taiwanese air force's crewed reconnaissance fleet. The operational entry of MQ-9B provides an asymmetric persistence capability, allowing Taipei to preserve crewed combat aircraft flight hours while maintaining unbroken maritime domain awareness.",
+      "he": "התמרונים הצבאיים התכופים ופעילות 'האזור האפור' של סין סביב טייוואן שחקו את צי מטוסי הסיור המאוישים של חיל האוויר המקומי. כניסתם המבצעית של כטב״מי ה-MQ-9B מעניקה יכולת שהייה א-סימטרית מתמשכת, המאפשרת לחסוך בשעות טיסה של מטוסי קרב מאוישים תוך שמירה על תמונת מצב ימית רציפה."
+     },
+     "israel": {
+      "en": "Taiwan's maritime surveillance strategy closely reflects operational concepts developed by the Israel Defense Forces and Israeli industry, where long-endurance MALE platforms such as the IAI Heron TP (Eitan) and Elbit Hermes 900 provide persistent coastal and deep-sea intelligence surveillance and target acquisition (ISTAR).",
+      "he": "אסטרטגיית הסיור הימי של טייוואן תואמת את תפיסות ההפעלה שפותחו בצה״ל ובתעשיות הביטחוניות בישראל, שבהן כטב״מי MALE לשהייה ארוכה כגון 'איתן' (Heron TP) של תע״א ו'הרמס 900' של אלביט מערכות מבצעים משימות מודיעין, איסוף ורכישת מטרות (ISTAR) מעל מרחבים ימיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/12/taiwan-formally-accepts-first-mq-9b-skyguardian-surveillance-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 23.9911,
+      "lng": 121.6178,
+      "label_en": "Hualien Air Base, Taiwan",
+      "label_he": "בסיס חיל האוויר חואליין, טייוואן"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-9B SkyGuardian",
+       "name_he": "MQ-9B SkyGuardian",
+       "manufacturer": "General Atomics Aeronautical Systems",
+       "country": "USA",
+       "category_en": "Medium-Altitude Long-Endurance (MALE) UAS",
+       "category_he": "כטב״ם MALE לשהייה ממושכת בגובה בינוני",
+       "specs_en": "Wingspan 24 m; flight endurance >35 hours; SATCOM beyond-line-of-sight control; SeaVue maritime radar.",
+       "specs_he": "מוטת כנפיים 24 מטר; שהייה מעל 35 שעות; תקשורת לוויינית מעבר לאופק; מכ״ם סיור ימי SeaVue."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/taiwan-mq9b-skyguardian-drones.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: General Atomics via The Defense Post",
+     "photo_credit_he": "תמונה: ג'נרל אטומיקס דרך The Defense Post",
+     "photo_caption_en": "An MQ-9B SkyGuardian remotely piloted aircraft in maritime patrol configuration.",
+     "photo_caption_he": "כטב״ם MQ-9B SkyGuardian בתצורת סיור ימי.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-08",
+      "id": "B2",
+      "uid": "2026-12-08__B2",
+      "date": "2026-12-08",
+      "h": {
+       "en": "Taiwan Formally Inducts First Two U.S.-Made MQ-9B SkyGuardian / SeaGuardian Long-Endurance Drones at Hualien",
+       "he": "טייוואן קלטה רשמית את שני כטב״מי ה-MQ-9B SkyGuardian / SeaGuardian הראשונים בבסיס הואליאן"
+      },
+      "prev_summary": {
+       "en": "Taiwan held an induction ceremony for its first two MQ-9B long-endurance drones at Hualien Air Base.",
+       "he": "טייוואן קיימה טקס קליטה לשני כטב״מים ראשונים מסוג MQ-9B לטווח ארוך בבסיס חיל האוויר חואליין."
+      },
+      "new_info": {
+       "en": "The drones have completed formal acceptance protocols and have transitioned to active operational maritime patrol missions.",
+       "he": "הכטמ״מים השלימו את פרוטוקולי הקבלה הרשמיים ועברו למשימות מבצעיות של סיור ימי."
+      }
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Fleet Sustainment / Fighter Modernization",
+     "typeHe": "אחזקת צי / מודרניזציה של מטוסי קרב",
+     "h": {
+      "en": "UK MoD Outlines Service-Level Targets in GBP 3.85B Typhoon TyTAN Next-Gen Contract",
+      "he": "משרד ההגנה הבריטי מפרט יעדי שירות בהסכם TyTAN Next-Gen לטייפון בשווי 3.85 מיליארד ליש״ט"
+     },
+     "s": {
+      "en": "The UK Ministry of Defence and BAE Systems have finalized technical operational benchmarks for the 10-year, GBP 3.85 billion TyTAN Next Generation sustainment framework. The agreement binds contractor support directly to fleet readiness metrics, mission-critical avionics upgrades, and supply availability for 124 Royal Air Force Typhoon fighters.",
+      "he": "משרד ההגנה הבריטי וחברת BAE Systems גיבשו את מדדי הביצוע הטכניים של תוכנית האחזקה TyTAN Next Generation בהיקף של 3.85 מיליארד ליש״ט לעשור הקרוב. ההסכם קושר את תמיכת הקבלן ישירות למדדי כוננות הצי, שדרוגי אוויוניקה קריטיים וזמינות חלפים עבור 124 מטוסי הטייפון של חיל האוויר המלכותי."
+     },
+     "what": {
+      "en": "Under the finalized TyTAN Next-Gen contract, BAE Systems assumes direct performance-based logistics management across RAF Coningsby and RAF Lossiemouth, guaranteeing fleet operational flight-hour availability while co-developing continuous software iterations. The structure incorporates rapid insertion pathways for ECRS Mk2 active electronically scanned array radars and deep-strike weapons integration through 2036.",
+      "he": "במסגרת חוזה ה-TyTAN Next-Gen, חברת BAE Systems לוקחת על עצמה ניהול לוגיסטיקה מבוסס-ביצועים בבסיסי חיל האוויר קונינגסבי ולוסימות', תוך התחייבות לזמינות שעות טיסה מבצעיות ופיתוח רציף של עדכוני תוכנה. המבנה החוזי כולל נתיבים מהירים לשילוב מכ״מי AESA מדגם ECRS Mk2 ואינטגרציית חימושי תקיפה עמוקה עד לשנת 2036."
+     },
+     "figs": {
+      "seller": "BAE Systems / Eurofighter Partner Companies",
+      "buyer": "UK Ministry of Defence (Royal Air Force)",
+      "item": "TyTAN Next Generation 10-Year Sustainment Contract",
+      "val": "GBP 3.85B (USD ~4.97B)",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-12",
+      "en": "seller: BAE Systems / Eurofighter Partner Companies · buyer: UK Ministry of Defence (Royal Air Force) · item: TyTAN Next Generation 10-Year Sustainment Contract · val: GBP 3.85B (USD ~4.97B) · deal_date: 2026-12-11 · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: BAE Systems / שותפות יורופייטר · רוכש/מפעיל: משרד ההגנה הבריטי (חיל האוויר המלכותי) · מערכת/פרויקט: חוזה תחזוקה עשור לדור הבא של ה-TyTAN · היקף: 3.85 מיליארד ליש״ט (כ-4.97 מיליארד דולר) · תאריך עסקה: 11.12.2026 · תאריך דיווח: 12.12.2026"
+     },
+     "why": {
+      "en": "As the UK prepares for the future Global Combat Air Programme (GCAP) sixth-generation fighter, maintaining high readiness and combat relevance across the existing Typhoon fleet represents the linchpin of British homeland air defense (Quick Reaction Alert) and NATO collective expeditionary commitments in Eastern Europe and the Middle East.",
+      "he": "בזמן שבריטניה נערכת לקליטת מטוס הקרב מהדור השישי במסגרת פרויקט GCAP, שמירה על כשירות גבוהה ורלוונטיות מבצעית של צי הטייפון מהווה את עמוד התווך בהגנת שמי הממלכה (כוננות QRA) ובמילוי מחויבויות נאט״ו במזרח אירופה ובמזרח התיכון."
+     },
+     "israel": {
+      "en": "Israeli defense electronics suppliers, including Elbit Systems UK and Rafael, regularly interface with UK MoD aerospace platforms. Rafael's Litening targeting pods equip Typhoon variants, and Israeli synthetic training systems contribute to RAF operational fast-jet pilot qualification pipelines.",
+      "he": "ספקיות אלקטרוניקה ביטחונית מישראל, בהן אלביט מערכות בריטניה ורפאל, משתלבות באופן תדיר במערכי האוויר של משרד ההגנה הבריטי. מטעדי הציון והתקיפה 'לייטנינג' מתוצרת רפאל מותקנים על מטוסי טייפון, ומערכות אימון וירטואליות ישראליות משולבות בהכשרת טייסי הקרב של חיל האוויר המלכותי."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/news/raf-typhoon-bae-systems/"
+      }
+     ],
+     "geo": {
+      "lat": 53.0933,
+      "lng": -0.1656,
+      "label_en": "RAF Coningsby, United Kingdom",
+      "label_he": "בסיס חיל האוויר המלכותי קונינגסבי, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Eurofighter Typhoon",
+       "name_he": "יורופייטר טייפון",
+       "manufacturer": "Eurofighter Jagdflugzeug GmbH / BAE Systems",
+       "country": "United Kingdom / Germany / Italy / Spain",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Twin-engine canard-delta wing fighter; Mach 2.0+ max speed; 13 hardpoints; ECRS Mk2 AESA radar capability.",
+       "specs_he": "מטוס קרב דו-מנועי בתצורת כנף דלתא וקנארד; מהירות מרבית מעל מאך 2.0; 13 נקודות תליית חימוש; תמיכה במכ״ם AESA מדגם ECRS Mk2."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Airforce Technology",
+     "photo_credit_en": "Photo: UK MoD via Airforce Technology",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי דרך Airforce Technology",
+     "photo_caption_en": "Royal Air Force Eurofighter Typhoon executing combat maneuvers during high-readiness patrol.",
+     "photo_caption_he": "מטוס קרב יורופייטר טייפון של חיל האוויר המלכותי הבריטי במהלך גיחת פטרול בכוננות גבוהה.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-11-0200",
+      "id": "B1",
+      "uid": "2026-12-11-0200__B1",
+      "date": "2026-12-11",
+      "h": {
+       "en": "UK Awards BAE Systems USD 5 Billion Contract to Sustain Typhoon Fleet",
+       "he": "בריטניה מעניקה ל-BAE Systems חוזה בשווי 5 מיליארד דולר לתחזוקת צי ה-Typhoon"
+      },
+      "prev_summary": {
+       "en": "BAE Systems was awarded a 10-year, GBP 3.85 billion contract to sustain the RAF's Typhoon fleet.",
+       "he": "חברת BAE Systems זכתה בחוזה עשר-שנתי בשווי 3.85 מיליארד ליש״ט לתחזוקת צי מטוסי הטייפון של חיל האוויר המלכותי."
+      },
+      "new_info": {
+       "en": "The UK MoD and BAE Systems have finalized specific technical operational benchmarks and fleet readiness metrics for the contract.",
+       "he": "משרד ההגנה הבריטי ו-BAE Systems גיבשו מדדים טכניים ומבצעיים ספציפיים למוכנות הצי במסגרת החוזה."
+      }
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-13-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/latvia-drone-hunting-platoon.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Latvian National Guard operators conducting live-fire counter-drone interception exercises.",
+     "caption_he": "מפעילי המשמר הלאומי הלטבי מבצעים אימוני יירוט חי נגד כטב״מים.",
+     "credit_en": "Photo: Latvian Ministry of Defence",
+     "credit_he": "תמונה: משרד ההגנה של לטביה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "FPV-style quadcopter drone in a carrying case",
+     "context_reason": "The image depicts a tactical quadcopter drone, which is the specific technology described in the article regarding Latvia's new drone-hunting platoon.",
+     "dimensions": "1600x1064",
+     "local_src": "img/2026-12-13-0000/A2.jpg"
+    },
+    "B1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/taiwan-mq9b-skyguardian-drones.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "An MQ-9B SkyGuardian remotely piloted aircraft in maritime patrol configuration.",
+     "caption_he": "כטב״ם MQ-9B SkyGuardian בתצורת סיור ימי.",
+     "credit_en": "Photo: General Atomics via The Defense Post",
+     "credit_he": "תמונה: ג'נרל אטומיקס דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MQ-9B SkyGuardian drone inside a hangar",
+     "context_reason": "The image clearly depicts an MQ-9B SkyGuardian drone, which is the exact military system described in the article.",
+     "dimensions": "1000x667",
+     "local_src": "img/2026-12-13-0000/B1.jpg"
+    }
+   }
+  },
   "2026-12-12-2300": {
    "date": "2026-12-12",
    "slot": "2300",
@@ -31551,7 +31914,7 @@
     {
      "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -31573,7 +31936,11 @@
      },
      "figs": {
       "en": "Source: Defence Industry Europe · Reported 2026-12-10",
-      "he": "מקור: Defence Industry Europe · דווח ב-2026-12-10"
+      "he": "מקור: Defence Industry Europe · דווח ב-2026-12-10",
+      "val": "USD 53M",
+      "seller": "Raytheon (RTX)",
+      "buyer": "U.S. Army / International Customers",
+      "item": "LTAMDS Manufacturing Facility Expansion"
      },
      "why": {
       "en": "Defense technology development reported by Defence Industry Europe.",
@@ -31591,6 +31958,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/raytheon-says-expanded-andover-plant-will-become-final-integration-hub-for-ltamds-radars-as-global-demand-grows/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/raytheon-expands-massachusetts-plant-to-build-more-ltamds/"
       }
      ],
      "note": {
@@ -31599,6 +31970,37 @@
      },
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/Raytheon-demonstrates-SM-6-integration-with-LTAMDS-and-IBCS.jpg",
      "photo_outlet": "Defence Industry Europe",
+     "merged_count": 3,
+     "merged_from": [
+      "2026-12-13-0000",
+      "2026-12-11"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Raytheon has finished a $53 million expansion of its plant in Andover, Massachusetts, so it can build its new Lower Tier Air and Missile Defense Sensor (LTAMDS) radar faster.",
+      "Raytheon has completed a USD 53 million expansion of its Andover, Massachusetts facility, adding 2,100 square meters of specialized cleanrooms and integration bays. The enlarged footprint will accelerate full-rate production of the 360-degree Lower Tier Air and Missile Defense Sensor (LTAMDS) replacing legacy Patriot radars.",
+      "Raytheon finalized the physical infrastructure buildout of its Andover manufacturing complex, dedicating roughly 2,100 square meters (23,000 square feet) strictly to the LTAMDS radar line. The gallium nitride (GaN)-based active electronically scanned array (AE"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Raytheon Expands Andover Plant by 23,000 Sq Ft for LTAMDS Radar Production",
+        "he": "ריית'יאון מרחיבה את מפעל אנדובר ב-2,100 מ״ר לייצור מואץ של מכ״מי LTAMDS"
+       },
+       "t": "Defence Blog",
+       "edition": "2026-12-13-0000"
+      },
+      {
+       "h": {
+        "en": "Raytheon Completes USD 53 Million Andover Expansion as Final Integration Hub for U.S. and Polish LTAMDS Radars",
+        "he": "ריית׳און השלימה הרחבת מפעל ב-53 מיליון דולר באנדובר לשילוב סופי של מכ״מי LTAMDS לארה״ב ולפולין"
+       },
+       "t": "RTX Newsroom",
+       "edition": "2026-12-11"
+      }
+     ],
      "geo": {
       "lat": 38.93,
       "lng": -77.1348,
@@ -31616,28 +32018,6 @@
        "category_he": "מערכת הגנה אווירית ויירוט טילים בליסטיים",
        "specs_en": "Dual-pulse solid rocket motor with 180 attitude control motors (ACMs) for hit-to-kill kinetic intercept against TBM, aeroballistic, and cruise missiles.",
        "specs_he": "מיירט Hit-to-Kill דו-פולסי עם 180 מנועי ניהוג זעירים ליירוט טילים בליסטיים טקטיים, טילי שיוט ומטרות מתמרנות."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-11"
-     ],
-     "_all_countries": [
-      "us"
-     ],
-     "_merged_facts": [
-      "Raytheon has finished a $53 million expansion of its plant in Andover, Massachusetts, so it can build its new Lower Tier Air and Missile Defense Sensor (LTAMDS) radar faster.",
-      "RTX's Raytheon announced Dec 10 the completion of a USD 53M, 23,000-sq-ft expansion in Andover, Massachusetts, serving as the final integration hub for the U.S. Army's 360-degree LTAMDS Patriot radar and export customer Poland.",
-      "Announced Dec 10, 2026 by RTX and covered by Defence Industry Europe, Raytheon completed a 23,000-square-foot expansion backed by a USD 53 million capital investment at its Andover, Massachusetts plant. The wing serves as the final integration and test hub for"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Raytheon Completes USD 53 Million Andover Expansion as Final Integration Hub for U.S. and Polish LTAMDS Radars",
-        "he": "ריית׳און השלימה הרחבת מפעל ב-53 מיליון דולר באנדובר לשילוב סופי של מכ״מי LTAMDS לארה״ב ולפולין"
-       },
-       "t": "RTX Newsroom",
-       "edition": "2026-12-11"
       }
      ]
     }
