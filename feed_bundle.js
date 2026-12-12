@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-12-evening",
  "dates": [
+  "2026-12-12-2300",
   "2026-12-12-2200",
   "2026-12-12-2100",
   "2026-12-12-2000",
@@ -9461,6 +9462,305 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-12-2300": {
+   "date": "2026-12-12",
+   "slot": "2300",
+   "wstart": "2026-12-12T11:04:00Z",
+   "wend": "2026-12-12T21:04:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF eliminates PIJ commander Musa Khaled Mousa in Central Gaza strike.",
+      "Ukraine strikes OKB-Planeta plant, disrupting Russian Iskander and Kinzhal missile production.",
+      "Lockheed Martin demonstrates autonomous 30-drone swarm control and successful guided flight of Stinger successor."
+     ],
+     "he": [
+      "צה״ל חיסל את מפקד הגא״פ מוסא חאלד מוסא בתקיפה במרכז רצועת עזה.",
+      "אוקראינה תקפה את מפעל OKB-Planeta, ובכך שיבשה את ייצור טילי האיסקנדר והקינזאל הרוסיים.",
+      "לוקהיד מרטין הדגימה שליטה אוטונומית בנחיל של 30 כטב״מים וטיסת ניסוי מוצלחת למחליף של טיל הסטיינגר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Autonomous Systems",
+     "typeHe": "מערכות אוטונומיות",
+     "h": {
+      "en": "Lockheed Martin Demonstrates Autonomous 30-Drone Swarm and Stinger Successor",
+      "he": "לוקהיד מרטין הדגימה נחיל של 30 כטב״מים אוטונומיים וטיל מחליף לסטיינגר."
+     },
+     "s": {
+      "en": "Lockheed Martin successfully validated single-operator control over a 30-drone swarm using Lion Swarm Autonomy software. Additionally, the company's new short-range air defense missile achieved its first guided hit.",
+      "he": "לוקהיד מרטין אימתה בהצלחה שליטה של מפעיל בודד על נחיל של 30 כטב״מים באמצעות תוכנת Lion Swarm Autonomy. בנוסף, טיל ההגנה האווירית לטווח קצר החדש של החברה רשם פגיעה מונחית ראשונה."
+     },
+     "what": {
+      "en": "The Grand Sky test demonstrated that a single operator can manage 30+ autonomous drones capable of searching, tracking, and attacking targets. Simultaneously, the company's Stinger replacement candidate successfully locked onto and hit its target in a guided flight test.",
+      "he": "ניסוי Grand Sky הדגים שמפעיל בודד יכול לנהל מעל 30 כטב״מים אוטונומיים המסוגלים לחפש, לעקוב ולתקוף מטרות. במקביל, הטיל המועמד להחליף את הסטיינגר של החברה ננעל בהצלחה ופגע במטרתו בניסוי טיסה מונחה."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Army",
+      "item": "Lion Swarm Autonomy / Stinger Replacement",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "seller: Lockheed Martin · buyer: U.S. Army · item: Lion Swarm Autonomy / Stinger Replacement · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: לוקהיד מרטין · רוכש/מפעיל: צבא ארה״ב · מערכת/פרויקט: אוטונומיית נחיל Lion / תחליף לטילי סטינגר · תאריך עסקה: 12-12-2026 · תאריך דיווח: 12-12-2026"
+     },
+     "why": {
+      "en": "These advancements represent a significant leap in autonomous swarm capability and the modernization of short-range air defense systems.",
+      "he": "התקדמויות אלו מייצגות קפיצת מדרגה משמעותית ביכולת נחיל אוטונומית ובמודרניזציה של מערכות הגנה אווירית לטווח קצר."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-ai-drone-swarm-moved-from-human-control-to-autonomous-missions-in-grand-sky-test/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/12/would-be-stinger-successor-locks-on-hits-target-in-single-flight/"
+      }
+     ],
+     "geo": {
+      "lat": 40.23,
+      "lng": -112.23,
+      "label_en": "Dugway Proving Ground, USA",
+      "label_he": "שטח הניסויים דאגווי, ארה״ב"
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-AI-drone-swarm-moved-from-human-control-to-autonomous-missions-in-Grand-Sky-test-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "photo_caption_en": "Autonomous drone swarm test.",
+     "photo_caption_he": "ניסוי נחיל כטב״מים אוטונומי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-11",
+      "id": "B18",
+      "uid": "2026-12-11__B18",
+      "date": "2026-12-11",
+      "h": {
+       "en": "Lockheed Martin Demonstrates 'Lion Swarm Autonomy' Orchestrating 30+ Mixed Drones With Sub-Second Strike Handoff",
+       "he": "לוקהיד מרטין הדגימה את מערכת 'Lion Swarm Autonomy' לניהול נחיל מעורב של 30+ כטב״מים והעברת מטרות בפחות משנייה"
+      },
+      "prev_summary": {
+       "en": "Lockheed Martin demonstrated the Lion Swarm Autonomy system coordinating over 30 drones in North Dakota.",
+       "he": "לוקהיד מרטין הדגימה את מערכת ה-Lion Swarm Autonomy בתיאום מעל 30 כטב״מים בצפון דקוטה."
+      },
+      "new_info": {
+       "en": "The company successfully conducted the first guided test flight of its new short-range air defense missile.",
+       "he": "החברה ביצעה בהצלחה ניסוי טיסה מונחה ראשון של טיל ההגנה האווירית החדש לטווח קצר שלה."
+      }
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2300__b1",
+       "name_en": "Lion Swarm Autonomy / Stinger Replacement",
+       "name_he": "Lion Swarm Autonomy / Stinger Replacement (מערכות אוטונומיות)",
+       "manufacturer": "Lockheed Martin",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Lockheed Martin · buyer: U.S. Army · item: Lion Swarm Autonomy / Stinger Replacement · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+       "specs_he": "יצרן/ספק: לוקהיד מרטין · רוכש/מפעיל: צבא ארה״ב · מערכת/פרויקט: אוטונומיית נחיל Lion / תחליף לטילי סטינגר · תאריך עסקה: 12-12-2026 · תאריך דיווח: 12-12-2026"
+      }
+     ]
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "C-UAS",
+     "typeHe": "הגנה אווירית נגד כטב״מים",
+     "h": {
+      "en": "French Tiger Helicopters Successfully Intercept Iranian Drones",
+      "he": "מסוקי טייגר צרפתיים יירטו בהצלחה כטב״מים איראניים"
+     },
+     "s": {
+      "en": "Airbus confirmed that French Tiger attack helicopters have been utilized to intercept Iranian-made drones in the Middle East. The helicopters were modified with Link 16 and Mistral missiles for this role.",
+      "he": "חברת איירבוס אישרה כי מסוקי תקיפה מסוג טייגר של צבא צרפת שימשו ליירוט כטב״מים מתוצרת איראן במזרח התיכון. המסוקים הותאמו למשימה זו באמצעות שילוב מערכות Link 16 וטילי מיסטרל."
+     },
+     "what": {
+      "en": "The French military successfully integrated air-to-air capabilities into the Tiger helicopter fleet to counter the proliferation of low-cost drone threats. This operational success highlights the versatility of the platform in contested environments.",
+      "he": "צבא צרפת שילב בהצלחה יכולות אוויר-אוויר בצי מסוקי הטייגר כדי להתמודד עם התפשטות איומי הכטב״מים הזולים. הצלחה מבצעית זו מדגישה את הרב-גוניות של הפלטפורמה בסביבות לחימה מאוימות."
+     },
+     "figs": {
+      "seller": "Airbus",
+      "buyer": "France",
+      "item": "Tiger Helicopter Upgrades",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "seller: Airbus · buyer: France · item: Tiger Helicopter Upgrades · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: Airbus · רוכש/מפעיל: France · מערכת/פרויקט: Tiger Helicopter Upgrades · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Using attack helicopters for C-UAS missions provides a flexible, mobile response to drone threats in regional conflicts.",
+      "he": "שימוש במסוקי תקיפה למשימות הגנה נגד כטב״מים (C-UAS) מספק מענה גמיש ונייד לאיומי כטב״מים בסכסוכים אזוריים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/12/french-tiger-helicopters-intercepted-iranian-drones-airbus-says/"
+      }
+     ],
+     "geo": {
+      "lat": 25.27,
+      "lng": 55.29,
+      "label_en": "Middle East",
+      "label_he": "מזרח תיכון"
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tiger-helicopters-iranian-drones.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: The Defense Post",
+     "photo_credit_he": "תמונה: The Defense Post",
+     "photo_caption_en": "French Tiger helicopter.",
+     "photo_caption_he": "מסוק טייגר צרפתי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-10-2200",
+      "id": "A1",
+      "uid": "2026-12-10-2200__A1",
+      "date": "2026-12-10",
+      "h": {
+       "en": "Airbus Enhances Tiger Helicopter with C-UAS Capabilities",
+       "he": "איירבוס משדרגת את מסוק הטייגר ליכולות הגנה נגד כטב״מים"
+      },
+      "prev_summary": {
+       "en": "The French military modified Tiger helicopters with Link 16 and Mistral missiles to counter drone threats.",
+       "he": "צבא צרפת שדרג מסוקי טייגר עם מערכות Link 16 וטילי מיסטרל כדי להתמודד עם איומי כטב״מים."
+      },
+      "new_info": {
+       "en": "Airbus confirmed that these modified helicopters have now been operationally deployed to intercept Iranian-made drones in the Middle East.",
+       "he": "איירבוס אישרה כי המסוקים המשודרגים הופעלו מבצעית ליירוט כטב״מים מתוצרת איראנית במזרח התיכון."
+      }
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2300__a1",
+       "name_en": "Tiger Helicopter Upgrades",
+       "name_he": "Tiger Helicopter Upgrades (הגנה אווירית נגד כטב״מים)",
+       "manufacturer": "Airbus",
+       "country": "FR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Airbus · buyer: France · item: Tiger Helicopter Upgrades · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+       "specs_he": "יצרן/ספק: Airbus · רוכש/מפעיל: France · מערכת/פרויקט: Tiger Helicopter Upgrades · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential escalation in Gaza following PIJ commander elimination.",
+     "Track Ukrainian long-range strike effectiveness against Russian industrial targets.",
+     "Observe integration of autonomous swarm tech into U.S. military units.",
+     "Follow Taiwan's operational deployment of MQ-9B drones."
+    ],
+    "he": [
+     "מעקב אחר הסלמה אפשרית בעזה בעקבות חיסול מפקד הגא״פ.",
+     "מעקב אחר יעילות התקיפות ארוכות הטווח של אוקראינה נגד מטרות תעשייתיות רוסיות.",
+     "מעקב אחר שילוב טכנולוגיית נחיל אוטונומית ביחידות צבא ארה״ב.",
+     "מעקב אחר פריסה מבצעית של כטב״מי MQ-9B בטייוואן."
+    ]
+   },
+   "edition_key": "2026-12-12-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2025_08/thumb_files/630_360_1755625166-597.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian missile production facility.",
+     "caption_he": "מתקן ייצור טילים רוסי.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Large fire and smoke plume at an industrial facility",
+     "context_reason": "The image depicts a significant fire and smoke plume consistent with a strike on an industrial plant, directly illustrating the reported event.",
+     "dimensions": "613x350",
+     "local_src": "img/2026-12-12-2300/C2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-AI-drone-swarm-moved-from-human-control-to-autonomous-missions-in-Grand-Sky-test-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Autonomous drone swarm test.",
+     "caption_he": "ניסוי נחיל כטב״מים אוטונומי.",
+     "credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A collection of various unmanned aerial vehicles (drones) and swarm systems displayed in a hangar",
+     "context_reason": "The image directly depicts the drone swarm technology and hardware discussed in the article, providing a clear visual representation of the subject matter.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-12-2300/B1.jpg"
+    },
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tiger-helicopters-iranian-drones.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "French Tiger helicopter.",
+     "caption_he": "מסוק טייגר צרפתי.",
+     "credit_en": "Photo: The Defense Post",
+     "credit_he": "תמונה: The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "French Tiger attack helicopter",
+     "context_reason": "The image depicts a French Tiger attack helicopter, which is the primary subject of the news story.",
+     "dimensions": "1558x830",
+     "local_src": "img/2026-12-12-2300/A1.jpg"
+    }
+   }
+  },
   "2026-12-12-2200": {
    "date": "2026-12-12",
    "slot": "2200",
@@ -10243,7 +10543,9 @@ window.DEFENSE_BRIEF_FEED = {
       "system": "Torpedo-Tube UUV",
       "rep_date": "2026-12-12",
       "en": "vessel: USS Montana (SSN 794) · class: Virginia-class Block IV · system: Torpedo-Tube UUV · rep_date: 2026-12-12",
-      "he": "כלי שיט: USS Montana (SSN 794) · דגם: וירג׳יניה בלוק IV · מערכת: כלי שיט תת-ימי בלתי מאויש לשיגור מצינור טורפדו · תאריך דיווח: 2026-12-12"
+      "he": "כלי שיט: USS Montana (SSN 794) · דגם: וירג׳יניה בלוק IV · מערכת: כלי שיט תת-ימי בלתי מאויש לשיגור מצינור טורפדו · תאריך דיווח: 2026-12-12",
+      "seller": "U.S. Navy",
+      "item": "TETRA ROV Integration"
      },
      "why": {
       "en": "The ability to launch and recover UUVs from standard torpedo tubes significantly enhances the tactical flexibility of the submarine fleet in contested waters like the South China Sea.",
@@ -10257,6 +10559,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/u-s-navy-says-attack-submarine-uss-montana-expanded-pacific-missions-with-torpedo-tube-launched-robot/"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/"
       }
      ],
      "geo": {
@@ -10286,7 +10592,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-12-2300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The Virginia-class attack submarine USS Montana successfully deployed and recovered a remotely operated underwater robot via its torpedo tubes during a Pacific mission.",
+      "The Virginia-class submarine USS Montana successfully integrated and operated the TETRA remotely operated vehicle (ROV) via its torpedo tubes. This capability significantly expands the submarine's undersea domain awareness.",
+      "During a mission in the Western Pacific, the USS Montana launched and recovered the TETRA ROV while submerged. The system allows for real-time control and data collection, enhancing the submarine's ability to conduct covert surveillance."
+     ]
     },
     {
      "id": "B4",
@@ -10774,6 +11092,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IDF Official",
        "u": "https://x.com/idfonline/status/2131685365840764939"
+      },
+      {
+       "t": "IDF Online",
+       "u": "https://x.com/idfonline/status/2131853941075800086"
       }
      ],
      "geo": {
@@ -10799,12 +11121,24 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "IDF Official"
+     "photo_outlet": "IDF Official",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-12-2300"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The IDF and Shin Bet targeted and killed Musa Khaled Mousa, a deputy sector commander for Palestinian Islamic Jihad, who was previously portrayed as a national basketball player.",
+      "The IDF and Shin Bet confirmed the elimination of PIJ commander Musa Khaled Mousa during operations in Central Gaza. The strike is part of ongoing efforts to target terror leadership violating maritime and ground security.",
+      "Israeli forces identified and targeted Musa Khaled Mousa, a deputy sector commander for Palestinian Islamic Jihad, in Central Gaza. Separately, the Israeli Navy neutralized two terror operatives attempting to breach the maritime blockade in the southern sector"
+     ]
     },
     {
      "id": "C2",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -10845,6 +11179,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194559-ukraine-strikes-russian-plant-supplying-electronics-for-iskander-and-kinzhal-missiles.html"
+      },
+      {
        "t": "Sentdefender",
        "u": "https://x.com/sentdefender/status/2131737783462998026"
       }
@@ -10872,7 +11210,29 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "Sentdefender"
+     "photo_outlet": "Sentdefender",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-12-2300"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Ukrainian Unmanned Systems Forces struck a critical electronics factory in Veliky Novgorod, 700 km from the border, which produces components for Iskander and Kinzhal missiles.",
+      "Ukrainian Defense Forces successfully struck the OKB-Planeta plant in Veliky Novgorod, Russia. The facility is a critical node in the production chain for Iskander and Kinzhal missile microwave circuit boards.",
+      "The strike targeted the OKB-Planeta facility, which specializes in microwave electronics essential for Russian precision-guided munitions. This operation aims to disrupt the supply chain for high-end missile systems used in the ongoing conflict."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Ukraine Strikes Russian OKB-Planeta Plant Supplying Missile Electronics",
+        "he": "אוקראינה תקפה את מפעל OKB-Planeta הרוסי המספק רכיבים אלקטרוניים לטילים."
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-12-2300"
+      }
+     ]
     },
     {
      "id": "C3",
@@ -12644,7 +13004,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Seller: Oshkosh Defense LLC • Buyer: U.S. Marine Corps (PEO Land Systems) • System: Up to 300 JLTV A1.1 tactical vehicles & C2 kits (for MADIS C-UAS & NMESIS) • Value: Up to USD 152M • Deal Date: 2026-12-11 • Report Date: 2026-12-11/12.",
-      "he": "‏ספק: Oshkosh Defense • קונה: חיל הנחתים האמריקאי • מערכת: עד 300 רכבי JLTV A1.1 וערכות קשר (עבור MADIS ו-NMESIS) • שווי: עד 152 מיליון דולר • תאריך עסקה: ‪11.12.2026‬ • דיווח: ‪12.12.2026‬."
+      "he": "‏ספק: Oshkosh Defense • קונה: חיל הנחתים האמריקאי • מערכת: עד 300 רכבי JLTV A1.1 וערכות קשר (עבור MADIS ו-NMESIS) • שווי: עד 152 מיליון דולר • תאריך עסקה: ‪11.12.2026‬ • דיווח: ‪12.12.2026‬.",
+      "val": "USD 152M",
+      "seller": "Oshkosh Defense",
+      "buyer": "USMC",
+      "item": "JLTV A1.1"
      },
      "why": {
       "en": "Highlights Pentagon willingness to bypass single-source prime bottlenecks via emergency dual-sourcing to protect high-priority mobile SHORAD/C-UAS and coastal anti-ship missile fielding.",
@@ -12660,12 +13024,16 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-blog.com/oshkosh-returns-to-jltv-production-with-152m-marine-corps-deal/"
       },
       {
-       "t": "Joint Forces News",
-       "u": "https://www.joint-forces.com/defence-equipment-news/96138-oshkosh-selected-as-second-usmc-jltv-source"
-      },
-      {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/12/us-marine-corps-fast-tracks-oshkosh-light-tactical-vehicle-buy-in-152m-deal/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-marine-corps-selects-oshkosh-defense-as-second-production-source-for-jltv-in-152-million-contract/"
+      },
+      {
+       "t": "Joint Forces News",
+       "u": "https://www.joint-forces.com/defence-equipment-news/96138-oshkosh-selected-as-second-usmc-jltv-source"
       }
      ],
      "srcNote": {
@@ -12689,6 +13057,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Seller: Oshkosh Defense LLC • Buyer: U.S. Marine Corps (PEO Land Systems) • System: Up to 300 JLTV A1.1 tactical vehicles & C2 kits (for MADIS C-UAS & NMESIS) • Value: Up to USD 152M • Deal Date: 2026-12-11 • Report Date: 2026-12-11/12.",
        "specs_he": "‏ספק: Oshkosh Defense • קונה: חיל הנחתים האמריקאי • מערכת: עד 300 רכבי JLTV A1.1 וערכות קשר (עבור MADIS ו-NMESIS) • שווי: עד 152 מיליון דולר • תאריך עסקה: ‪11.12.2026‬ • דיווח: ‪12.12.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-12-2300"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Invoking 'unusual and compelling urgency' amid AM General JLTV A2 delivery delays, the U.S. Marine Corps awarded Oshkosh Defense up to USD 152M for up to 300 JLTV A1.1 vehicles starting in 2027, primarily to field MADIS C-UAS and NMESIS anti-ship missile units.",
+      "The U.S. Marine Corps has awarded Oshkosh Defense a USD 152 million contract to serve as a second production source for the Joint Light Tactical Vehicle (JLTV). The move aims to accelerate fielding for air defense and anti-ship missile systems.",
+      "Oshkosh Defense will increase production capacity to support the USMC's modernization efforts. The JLTVs are specifically prioritized for integration with MADIS air defense and NMESIS anti-ship missile platforms."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "USMC Selects Oshkosh Defense for JLTV Production in USD 152M Deal",
+        "he": "חיל הנחתים האמריקאי בחר ב-Oshkosh Defense לייצור רכבי JLTV בעסקה בשווי 152 מיליון דולר"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-12-2300"
       }
      ]
     },
@@ -36986,6 +37376,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.hartpunkt.de/quantum-tencore-industries-beginnt-mit-ugv-produktion-in-deutschland/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraines-battle-tested-termit-ground-robot-goes-into-production-in-germany-under-2000-unit-order/"
+      },
+      {
        "t": "United24 Media",
        "u": "https://united24media.com/defense-tech/german-ukrainian-venture-launches-production-of-2000-termit-ground-robots-for-ukraine-25114"
       },
@@ -37022,8 +37416,9 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
+      "2026-12-12-2300",
       "2026-12-11"
      ],
      "_all_countries": [
@@ -37032,10 +37427,18 @@ window.DEFENSE_BRIEF_FEED = {
      ],
      "_merged_facts": [
       "The German-Ukrainian joint venture has initiated production of TerMIT UGVs to fulfill an initial order of 2,000 units for the Ukrainian Armed Forces. This move marks a significant expansion of domestic production capacity for autonomous ground systems in Germany.",
-      "Reported Dec 10 by hartpunkt, Ukrainska Pravda, and United24 Media, Quantum Tencore Industries began serial production in Lower Saxony of 2,000 modular TerMIT tracked UGVs funded by Germany's MoD for Ukraine.",
-      "Reported Dec 10, 2026 by hartpunkt, Ukrainska Pravda, and United24 Media, Quantum Tencore Industries—a joint venture between German drone firm Quantum Systems and Ukrainian UGV maker Tencore under Berlin's 'Build with Ukraine' program—secured export clearances"
+      "A German-Ukrainian joint venture has commenced production of TerMIT unmanned ground vehicles in Germany. The initial order covers 2,000 units intended for the Ukrainian Armed Forces.",
+      "The TerMIT UGV, which has seen extensive combat testing in Ukraine, is now being manufactured at scale in Germany to meet a 2,000-unit procurement contract. The platform is designed for logistics and tactical support in contested environments."
      ],
      "also": [
+      {
+       "h": {
+        "en": "German-Ukrainian Joint Venture Begins Production of TerMIT UGVs",
+        "he": "מיזם משותף גרמני-אוקראיני החל בייצור כלי רכב קרקעיים בלתי מאוישים מסוג TerMIT."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-12-2300"
+      },
       {
        "h": {
         "en": "Country Focus (Germany): German-Ukrainian JV Quantum Tencore Industries Starts Serial Production of 2,000 TerMIT UGVs",
@@ -58185,6 +58588,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/taiwan-takes-delivery-of-first-mq-9b-drones-for-surveillance-of-taiwan-strait-and-western-pacific/"
+      },
+      {
        "t": "Reuters (via Internazionale)",
        "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/taiwan-s-first-new-us-made-skyguardian-drones-enter-service"
       },
@@ -58224,9 +58631,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏מוכרת: General Atomics (FMS ארה״ב) • קונה: חיל האוויר הטייוואני • כמות: 4 כטב״מי MQ-9B + תחנות בקרה (2 נקלטו ב-8 בדצמבר; 2 ב-‪2027‬) • שווי: ~600 מיליון דולר FMS / תקציב של >21.7 מיליארד TWD (~658.5 מיליון דולר) • ביצועים: מוטת כנפיים 24 מ׳, שהייה >30 שעות, טווח >5,000 מייל ימי • תאריך: ‪08.12.2026‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-10-2000"
+      "2026-12-10-2000",
+      "2026-12-12-2300"
      ],
      "_all_countries": [
       "tw",
@@ -58245,6 +58653,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-10-2000"
+      },
+      {
+       "h": {
+        "en": "Taiwan Formally Inducts First MQ-9B SkyGuardian Drones",
+        "he": "טייוואן קלטה רשמית את כטב״מי ה-MQ-9B SkyGuardian הראשונים."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-12-2300"
       }
      ]
     },
