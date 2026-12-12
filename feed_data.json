@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-12-evening",
  "dates": [
+  "2026-12-12-2200",
   "2026-12-12-2100",
   "2026-12-12-2000",
   "2026-12-12-evening",
@@ -9459,6 +9460,663 @@
   }
  ],
  "digests": {
+  "2026-12-12-2200": {
+   "date": "2026-12-12",
+   "slot": "2200",
+   "wstart": "2026-12-12T19:02:00Z",
+   "wend": "2026-12-12T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Country Focus (Germany): Poland Procures Vector AI Reconnaissance Drones from Quantum Systems",
+      "Country Focus (Germany): Patria, RENK, and Diehl Defence Partner for Uncrewed TRACKX Prototype",
+      "UPDATE: Satellite Imagery Reveals Total Devastation of Serbian Explosives Plant",
+      "Pentagon's GenAI.mil Platform Deploys 600,000 AI Agents in First Year"
+     ],
+     "he": [
+      "מיקוד מדינה (גרמניה): פולין רוכשת כטב״מי איסוף מודיעין מסוג Vector AI מחברת Quantum Systems",
+      "מיקוד מדינה (גרמניה): Patria, RENK ו-Diehl Defence משתפות פעולה לפיתוח אב-טיפוס בלתי מאויש של ה-TRACKX",
+      "עדכון: צילומי לוויין חושפים הרס מוחלט במפעל חומרי הנפץ בסרביה",
+      "פלטפורמת ה-GenAI.mil של הפנטגון הטמיעה 600,000 סוכני בינה מלאכותית בשנה הראשונה לפעילותה"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Country Focus (Germany): Poland Procures Vector AI Reconnaissance Drones from Quantum Systems",
+      "he": "מיקוד מדינה (גרמניה): פולין רוכשת כטב״מי איסוף מודיעין מסוג Vector AI מחברת Quantum Systems"
+     },
+     "s": {
+      "en": "The Polish Armament Agency has signed a contract with Germany's Quantum Systems for the delivery of Vector AI vertical take-off and landing (VTOL) drones.",
+      "he": "סוכנות החימוש הפולנית חתמה על חוזה עם חברת Quantum Systems הגרמנית לאספקת כטב״מי Vector AI בעלי יכולת המראה ונחיתה אנכית (VTOL)."
+     },
+     "what": {
+      "en": "The Polish Ministry of Defense confirmed the procurement of the Vector AI system to bolster tactical reconnaissance. The Vector AI is known for its modular design, allowing it to be reconfigured as the Scorpion multicopter, and features advanced AI-driven edge processing for target detection and tracking.",
+      "he": "משרד ההגנה הפולני אישר את רכישת מערכת ה-Vector AI לחיזוק יכולות הסיור הטקטי. ה-Vector AI ידוע בתכנונו המודולרי, המאפשר את הסבתו לרחפן Scorpion, וכולל עיבוד קצה מתקדם מבוסס בינה מלאכותית לזיהוי ומעקב אחר מטרות."
+     },
+     "figs": {
+      "seller": "Quantum Systems",
+      "buyer": "Poland",
+      "item": "Vector AI VTOL UAVs",
+      "rep_date": "2026-12-12",
+      "en": "seller: Quantum Systems · buyer: Poland · item: Vector AI VTOL UAVs · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: Quantum Systems · רוכש/מפעיל: Poland · מערכת/פרויקט: Vector AI VTOL UAVs · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "This procurement highlights Poland's rapid modernization of its uncrewed fleet and its increasing reliance on German tactical drone technology to secure its eastern borders.",
+      "he": "רכישה זו מדגישה את המודרניזציה המהירה של צי הכטב״מים הפולני ואת ההסתמכות הגוברת על טכנולוגיית רחפנים טקטיים גרמנית לאבטחת גבולותיה המזרחיים."
+     },
+     "israel": {
+      "en": "Poland remains a primary market for Israeli defense exports; the selection of German systems for tactical reconnaissance reflects the competitive landscape in the European UAV market.",
+      "he": "פולין נותרה שוק יעד מרכזי לייצוא ביטחוני ישראלי; בחירת מערכות גרמניות לסיור טקטי משקפת את הנוף התחרותי בשוק הכטב״מים האירופי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/vector-ai-polen-beschafft-deutsche-aufklaerungsdrohnen/"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Vector AI",
+       "name_he": "Vector AI",
+       "manufacturer": "Quantum Systems",
+       "country": "Germany",
+       "category_en": "VTOL Reconnaissance UAV",
+       "category_he": "כטב״ם סיור VTOL",
+       "specs_en": "Flight time up to 180 minutes; encrypted mesh link; AI-integrated sensor gimbal.",
+       "specs_he": "זמן טיסה עד 180 דקות; קישוריות Mesh מוצפנת; גימבל חיישנים משולב בינה מלאכותית."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/VECTOR-AI-Aufklaerungsdrohne-Polen_Bild_Agencja-Uzbrojenia.jpg",
+     "photo_outlet": "Hartpunkt"
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Uncrewed Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "Country Focus (Germany): Patria, RENK, and Diehl Defence Partner for Uncrewed TRACKX Prototype",
+      "he": "מיקוד מדינה (גרמניה): Patria, RENK ו-Diehl Defence משתפות פעולה לפיתוח אב-טיפוס בלתי מאויש של ה-TRACKX"
+     },
+     "s": {
+      "en": "A consortium of European defense firms has agreed to develop an autonomous version of the TRACKX armored vehicle, with a prototype expected by mid-2027.",
+      "he": "קונסורציום של חברות ביטחוניות אירופיות הסכים לפתח גרסה אוטונומית של הרכב המשוריין TRACKX, כאשר אב-טיפוס צפוי להיות מוכן באמצע 2027."
+     },
+     "what": {
+      "en": "Patria (Finland), RENK (Germany), and Diehl Defence (Germany) signed a cooperation agreement to integrate autonomous driving and remote operation capabilities into the TRACKX platform. Diehl will provide the uncrewed technology and sensor suites, while RENK focuses on the mobility and transmission systems.",
+      "he": "החברות Patria (פינלנד), RENK (גרמניה) ו-Diehl Defence (גרמניה) חתמו על הסכם שיתוף פעולה לשילוב יכולות נהיגה אוטונומית והפעלה מרחוק בפלטפורמת ה-TRACKX. חברת Diehl תספק את הטכנולוגיה הבלתי מאוישת וחליפות החיישנים, בעוד RENK תתמקד במערכות הניידות והתמסורת."
+     },
+     "figs": {
+      "seller": "Diehl / RENK / Patria",
+      "item": "TRACKX Uncrewed Prototype",
+      "rep_date": "2026-12-12",
+      "en": "seller: Diehl / RENK / Patria · item: TRACKX Uncrewed Prototype · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: דיל / רנק / פטריה · מערכת/פרויקט: אב-טיפוס בלתי מאויש טראקס · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "This partnership accelerates the development of heavy uncrewed ground vehicles (UGVs) for European NATO members, focusing on high-mobility platforms for contested environments.",
+      "he": "שותפות זו מאיצה את הפיתוח של כלי רכב קרקעיים בלתי מאוישים (UGV) כבדים עבור חברות נאט״ו באירופה, תוך התמקדות בפלטפורמות בעלות ניידות גבוהה לסביבות לחימה מאתגרות."
+     },
+     "israel": {
+      "en": "Diehl and RENK are key strategic partners for Israeli firms like Rafael and Elbit, often integrating Israeli systems like Trophy APS and Spike missiles into European platforms.",
+      "he": "החברות Diehl ו-RENK הן שותפות אסטרטגיות מרכזיות של חברות ישראליות כמו רפאל ואלביט, ולעיתים קרובות משלבות מערכות ישראליות כמו 'מעיל רוח' וטילי 'ספייק' בפלטפורמות אירופיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/"
+      }
+     ],
+     "geo": {
+      "lat": 48.3705,
+      "lng": 10.8978,
+      "label_en": "Augsburg, Germany",
+      "label_he": "אוגסבורג, גרמניה"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Patria-RENK-and-Diehl-Defence-agree-to-develop-an-uncrewed-prototype-of-the-TRACKX-armoured-vehicle.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2200__b2",
+       "name_en": "TRACKX Uncrewed Prototype",
+       "name_he": "TRACKX Uncrewed Prototype (מערכות בלתי מאוישות)",
+       "manufacturer": "Diehl / RENK / Patria",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Diehl / RENK / Patria · item: TRACKX Uncrewed Prototype · rep_date: 2026-12-12",
+       "specs_he": "יצרן/ספק: דיל / רנק / פטריה · מערכת/פרויקט: אב-טיפוס בלתי מאויש טראקס · דיווח: 2026-12-12"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "RS",
+     "countryHe": "סרביה",
+     "type": "Industrial Sabotage",
+     "typeHe": "חבלה תעשייתית",
+     "h": {
+      "en": "UPDATE: Satellite Imagery Reveals Total Devastation of Serbian Explosives Plant",
+      "he": "עדכון: צילומי לוויין חושפים הרס מוחלט במפעל חומרי הנפץ בסרביה"
+     },
+     "s": {
+      "en": "New satellite and drone imagery confirm that the Prva Iskra–Namenska explosives plant in Baric has been almost entirely leveled following massive explosions.",
+      "he": "צילומי לוויין ורחפן חדשים מאשרים כי מפעל חומרי הנפץ Prva Iskra–Namenska בבאריץ' נמחק כמעט לחלוטין בעקבות סדרת פיצוצי ענק."
+     },
+     "what": {
+      "en": "Imagery from Planet and Reuters shows the magnitude of the destruction at the state-owned munitions facility. Very few structures remain standing, and the surrounding industrial area in Baric has sustained severe damage. The facility was a critical node for producing TNT, RDX, and HMX for European and global markets.",
+      "he": "צילומים מ-Planet ו-Reuters מראים את היקף ההרס במתקן התחמושת הממשלתי. מבנים מעטים נותרו עומדים, והאזור התעשייתי הסובב בבאריץ' ספג נזק כבד. המתקן היווה צומת קריטי לייצור TNT, RDX ו-HMX עבור השוק האירופי והעולמי."
+     },
+     "why": {
+      "en": "The total loss of this facility will cause significant disruptions to the global supply chain for high explosives, potentially impacting munitions production for several NATO and non-NATO countries.",
+      "he": "האובדן המוחלט של מתקן זה יגרום לשיבושים משמעותיים בשרשרת האספקה העולמית של חומרי נפץ תקניים, ועלול להשפיע על ייצור התחמושת עבור מספר מדינות נאט״ו ומדינות נוספות."
+     },
+     "israel": {
+      "en": "Israeli defense firms monitor global explosives supply chains closely; a shortage of RDX/HMX could lead to increased costs for precision-guided munition components.",
+      "he": "חברות ביטחוניות ישראליות עוקבות מקרוב אחר שרשראות האספקה העולמיות של חומרי נפץ; מחסור ב-RDX/HMX עלול להוביל לעליית מחירי רכיבי חימוש מונחה מדויק."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2131838811311055172"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2131833691894616299"
+      }
+     ],
+     "geo": {
+      "lat": 44.6522,
+      "lng": 20.2611,
+      "label_en": "Baric, Serbia",
+      "label_he": "באריץ', סרביה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2131760370331136000/img/D0jqpTNJeyJpU9VR.jpg",
+     "photo_outlet": "sentdefender",
+     "update_of": {
+      "edition": "2026-12-12-2000",
+      "id": "C3",
+      "uid": "2026-12-12-2000__C3",
+      "date": "2026-12-12",
+      "h": {
+       "en": "Massive Explosion at Serbian Munitions Plant Kills 11, Injures Over 1,600",
+       "he": "פיצוץ ענק במפעל תחמושת בסרביה: 11 הרוגים ומעל 1,600 פצועים"
+      },
+      "prev_summary": {
+       "en": "A massive explosion at the Prva Iskra-Namenska munitions plant in Serbia resulted in numerous casualties and catastrophic damage.",
+       "he": "פיצוץ עז במפעל התחמושת ״פרבה איסקרה-נמנסקה״ בסרביה הוביל לנפגעים רבים ולנזק קטסטרופלי."
+      },
+      "new_info": {
+       "en": "Newly released satellite and drone imagery provide visual confirmation that the facility was almost entirely leveled.",
+       "he": "תצלומי לוויין ורחפנים חדשים שפורסמו מספקים אישור חזותי לכך שהמתקן נחרב כמעט לחלוטין."
+      }
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2200__c1",
+       "name_en": "Industrial Sabotage",
+       "name_he": "חבלה תעשייתית",
+       "manufacturer": "RS",
+       "country": "RS",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Artificial Intelligence",
+     "typeHe": "בינה מלאכותית",
+     "h": {
+      "en": "Pentagon's GenAI.mil Platform Deploys 600,000 AI Agents in First Year",
+      "he": "פלטפורמת ה-GenAI.mil של הפנטגון הטמיעה 600,000 סוכני בינה מלאכותית בשנה הראשונה לפעילותה."
+     },
+     "s": {
+      "en": "The U.S. military's generative AI platform has seen massive adoption, with personnel building over 600,000 agents to automate routine staff work.",
+      "he": "פלטפורמת הבינה המלאכותית היוצרת של צבא ארה״ב זכתה לאימוץ נרחב, כאשר כוח האדם בנה למעלה מ-600,000 סוכנים לאוטומציה של עבודת מטה שגרתית."
+     },
+     "what": {
+      "en": "Google reported that in its first year, the GenAI.mil platform has transitioned from simple chat functions to complex automation of staff tasks. The platform is used by both military and civilian personnel to streamline data analysis, report generation, and administrative workflows within a secure environment.",
+      "he": "גוגל דיווחה כי בשנה הראשונה לפעילותה, פלטפורמת ה-GenAI.mil עברה מפונקציות צ'אט בסיסיות לאוטומציה מורכבת של משימות מטה. הפלטפורמה משמשת אנשי צבא ואזרחים לייעול ניתוח נתונים, הפקת דוחות ותהליכי עבודה אדמיניסטרטיביים בסביבה מאובטחת."
+     },
+     "figs": {
+      "buyer": "US Department of Defense",
+      "item": "GenAI.mil Platform Usage",
+      "val": "600,000 AI Agents",
+      "rep_date": "2026-12-12",
+      "en": "buyer: US Department of Defense · item: GenAI.mil Platform Usage · val: 600,000 AI Agents · rep_date: 2026-12-12",
+      "he": "רוכש/מפעיל: משרד ההגנה של ארה״ב · מערכת/פרויקט: שימוש בפלטפורמת הבינה המלאכותית ג׳ן-אי-איי.מיל · היקף: 600,000 סוכני בינה מלאכותית · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "The scale of adoption indicates a fundamental shift in how the Pentagon manages information and administrative overhead, potentially freeing up thousands of man-hours for operational tasks.",
+      "he": "היקף האימוץ מעיד על שינוי יסודי באופן שבו הפנטגון מנהל מידע ועומס אדמיניסטרטיבי, מה שעשוי לפנות אלפי שעות אדם למשימות מבצעיות."
+     },
+     "israel": {
+      "en": "The IDF is also integrating generative AI into its digital transformation strategy; the U.S. experience provides a benchmark for scaling secure military AI applications.",
+      "he": "צה״ל משלב גם הוא בינה מלאכותית יוצרת באסטרטגיית הטרנספורמציה הדיגיטלית שלו; הניסיון האמריקאי מהווה אמת מידה להרחבת יישומי בינה מלאכותית צבאיים מאובטחים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/12/genai-mil-users-build-600000-ai-agents-in-pentagon-platforms-first-year/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8719,
+      "lng": -77.0563,
+      "label_en": "The Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/genai-mil-ai-agents.jpg",
+     "photo_outlet": "The Defense Post",
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2200__b3",
+       "name_en": "GenAI.mil Platform Usage",
+       "name_he": "GenAI.mil Platform Usage (בינה מלאכותית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: US Department of Defense · item: GenAI.mil Platform Usage · val: 600,000 AI Agents · rep_date: 2026-12-12",
+       "specs_he": "רוכש/מפעיל: משרד ההגנה של ארה״ב · מערכת/פרויקט: שימוש בפלטפורמת הבינה המלאכותית ג׳ן-אי-איי.מיל · היקף: 600,000 סוכני בינה מלאכותית · דיווח: 2026-12-12"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Land Systems",
+     "typeHe": "מערכות יבשה",
+     "h": {
+      "en": "Allison Transmission Licenses Poland's HSW to Produce Combat Vehicle Transmissions",
+      "he": "Allison Transmission מעניקה רישיון ל-HSW הפולנית לייצור תמסורות לרק״ם."
+     },
+     "s": {
+      "en": "U.S.-based Allison Transmission has authorized Polish manufacturer Huta Stalowa Wola (HSW) to produce transmissions for tracked military vehicles in Poland.",
+      "he": "חברת Allison Transmission האמריקאית הסמיכה את היצרנית הפולנית Huta Stalowa Wola (HSW) לייצר תמסורות לכלי רכב קרביים זחליים בפולין."
+     },
+     "what": {
+      "en": "The agreement allows HSW to join a select group of international partners (including South Korea, Turkey, and the UK) authorized to manufacture Allison's heavy-duty transmissions. This move is part of Poland's effort to localize the production and maintenance of its rapidly expanding armored fleet.",
+      "he": "ההסכם מאפשר ל-HSW להצטרף לקבוצה נבחרת של שותפים בינלאומיים (כולל דרום קוריאה, טורקיה ובריטניה) המוסמכים לייצר את התמסורות הכבדות של Allison. מהלך זה הוא חלק ממאמציה של פולין להעביר את ייצור ותחזוקת צי הרכב המשוריין המתרחב שלה לייצור מקומי."
+     },
+     "figs": {
+      "seller": "Allison Transmission",
+      "buyer": "Huta Stalowa Wola (HSW)",
+      "item": "Transmission Production License",
+      "rep_date": "2026-12-12",
+      "en": "seller: Allison Transmission · buyer: Huta Stalowa Wola (HSW) · item: Transmission Production License · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: אליסון טרנסמישן · רוכש/מפעיל: הוטה סטאלובה וולה · מערכת/פרויקט: רישיון ייצור תמסורות · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Localizing transmission production is a critical step for Poland's industrial sovereignty, ensuring faster repair cycles and reduced dependence on foreign supply chains for its main battle tanks and IFVs.",
+      "he": "לוקליזציה של ייצור התמסורות היא צעד קריטי לריבונות התעשייתית של פולין, המבטיחה מחזורי תיקון מהירים יותר ותלות מופחתת בשרשראות אספקה זרות עבור טנקי המערכה ונגמ״שי הלחימה שלה."
+     },
+     "israel": {
+      "en": "HSW is a major partner for Israeli defense firms in Poland, including collaborations on mortar systems and artillery components.",
+      "he": "HSW היא שותפה מרכזית של חברות ביטחוניות ישראליות בפולין, כולל בשיתופי פעולה בתחומי מערכות מרגמה ורכיבי ארטילריה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/allison-picks-polands-hsw-to-produce-combat-vehicle-transmissions-joining-korea-turkey-and-uk/"
+      }
+     ],
+     "geo": {
+      "lat": 50.5706,
+      "lng": 22.0544,
+      "label_en": "Stalowa Wola, Poland",
+      "label_he": "סטאלובה וולה, פולין"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/05/Polands-PGZ-Group-clinches-new-EUR-1.8bn-contract-for-second-batch-of-Borsuk-infantry-fighting-vehicles.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2200__c2",
+       "name_en": "Transmission Production License",
+       "name_he": "Transmission Production License (מערכות יבשה)",
+       "manufacturer": "Allison Transmission",
+       "country": "PL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Allison Transmission · buyer: Huta Stalowa Wola (HSW) · item: Transmission Production License · rep_date: 2026-12-12",
+       "specs_he": "יצרן/ספק: אליסון טרנסמישן · רוכש/מפעיל: הוטה סטאלובה וולה · מערכת/פרויקט: רישיון ייצור תמסורות · דיווח: 2026-12-12"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "SIGINT",
+     "typeHe": "מודיעין אותות",
+     "h": {
+      "en": "USAF RC-135W Diverted to Ramstein After Reported French Overflight Denial",
+      "he": "מטוס RC-135W של חיל האוויר האמריקאי הופנה לרמשטיין לאחר דיווח על סירוב צרפתי למעבר אווירי."
+     },
+     "s": {
+      "en": "A U.S. Air Force RC-135W 'Rivet Joint' signals intelligence aircraft landed at Ramstein Air Base after being diverted around French airspace.",
+      "he": "מטוס ביון מסוג RC-135W 'Rivet Joint' של חיל האוויר האמריקאי נחת בבסיס רמשטיין לאחר שהופנה למסלול עוקף למרחב האווירי של צרפת."
+     },
+     "what": {
+      "en": "Flight tracking data indicated that the RC-135W was denied overflight of French airspace, forcing a diversion. The aircraft spent approximately 2.5 hours on the ground at Ramstein before continuing its mission. The reason for the overflight denial remains unconfirmed by official sources.",
+      "he": "נתוני מעקב טיסה מצביעים על כך שסורב אישור מעבר במרחב האווירי של צרפת למטוס ה-RC-135W, מה שאילץ אותו לסטות ממסלולו. המטוס שהה כ-2.5 שעות על הקרקע בבסיס רמשטיין לפני שהמשיך במשימתו. הסיבה לסירוב טרם אושרה על ידי מקורות רשמיים."
+     },
+     "why": {
+      "en": "This incident suggests potential diplomatic or operational friction regarding U.S. intelligence-gathering flights over European territory.",
+      "he": "תקרית זו עשויה להעיד על חיכוך דיפלומטי או מבצעי בנוגע לטיסות איסוף מודיעין אמריקניות מעל שטח אירופה."
+     },
+     "israel": {
+      "en": "The RC-135W fleet is a critical asset for monitoring regional threats in the Middle East; operational constraints in Europe can impact the global rotation of these high-demand platforms.",
+      "he": "מערך מטוסי ה-RC-135W מהווה נכס חיוני לניטור איומים אזוריים במזרח התיכון; מגבלות מבצעיות באירופה עלולות להשפיע על סבב הפריסה העולמי של פלטפורמות אלו, המאופיינות בביקוש מבצעי גבוה."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2131829836494639462"
+      }
+     ],
+     "geo": {
+      "lat": 49.4368,
+      "lng": 7.6003,
+      "label_en": "Ramstein Air Base, Germany",
+      "label_he": "בסיס חיל האוויר רמשטיין, גרמניה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZXFqQNXcAEY6rI.jpg",
+     "photo_outlet": "sentdefender",
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2200__b4",
+       "name_en": "SIGINT",
+       "name_he": "מודיעין אותות",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Intelligence Strategy",
+     "typeHe": "אסטרטגיית מודיעין",
+     "h": {
+      "en": "Canada Unveils First Intelligence Strategy to Expand Foreign Human Intelligence",
+      "he": "קנדה חושפת אסטרטגיית מודיעין ראשונה להרחבת מערך המודיעין האנושי (HUMINT) בחו״ל"
+     },
+     "s": {
+      "en": "Canada's first-ever intelligence strategy aims to allow its main spy agency to gather human intelligence abroad to close gaps within the Five Eyes alliance.",
+      "he": "אסטרטגיית המודיעין הראשונה בתולדות קנדה נועדה לאפשר לסוכנות הביון המרכזית שלה לאסוף מודיעין אנושי (HUMINT) מחוץ לגבולות המדינה, במטרה לצמצם פערים בתוך ברית ״חמש העיניים״ (Five Eyes)."
+     },
+     "what": {
+      "en": "The strategy focuses on expanding the Canadian Security Intelligence Service's (CSIS) mandate to collect intelligence on diplomacy, economic issues, and geopolitics outside of Canada. This shift is intended to make Canada a more proactive contributor to the Five Eyes intelligence-sharing network.",
+      "he": "האסטרטגיה מתמקדת בהרחבת המנדט של שירות הביון הביטחוני הקנדי (CSIS) לאיסוף מודיעין בתחומי הדיפלומטיה, הכלכלה והגיאופוליטיקה מחוץ לקנדה. המהלך נועד להפוך את קנדה לשותפה פרואקטיבית יותר ברשת שיתוף המודיעין של ברית ה-Five Eyes."
+     },
+     "why": {
+      "en": "This marks a significant shift in Canada's national security posture, moving from a primarily domestic focus to a more active global intelligence role.",
+      "he": "זהו שינוי משמעותי בתפיסת הביטחון הלאומי של קנדה, המעביר את מרכז הכובד ממיקוד פנימי לתפקיד מודיעיני גלובלי פעיל יותר."
+     },
+     "israel": {
+      "en": "Israel maintains close intelligence cooperation with Canada; an expanded Canadian foreign intelligence mandate could lead to deeper bilateral sharing on shared regional threats.",
+      "he": "ישראל מקיימת שיתוף פעולה מודיעיני הדוק עם קנדה; הרחבת המנדט של המודיעין הקנדי בחו״ל עשויה להוביל להידוק שיתוף הפעולה הדו-צדדי בנוגע לאיומים אזוריים משותפים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/canada-wants-its-spies-working-abroad-as-first-intelligence-strategy-targets-five-eyes-gap/"
+      }
+     ],
+     "geo": {
+      "lat": 45.4215,
+      "lng": -75.6972,
+      "label_en": "Ottawa, Canada",
+      "label_he": "אוטווה, קנדה"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Canada-wants-its-spies-working-abroad-as-first-intelligence-strategy-targets-Five-Eyes-gap.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "systems": [
+      {
+       "id": "sys-2026-12-12-2200__b6",
+       "name_en": "Intelligence Strategy",
+       "name_he": "אסטרטגיית מודיעין",
+       "manufacturer": "CA",
+       "country": "CA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-12-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/VECTOR-AI-Aufklaerungsdrohne-Polen_Bild_Agencja-Uzbrojenia.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Die polnischen Streitkräfte werden mit Aufklärungsdrohnen des Typs Vector AI des deutschen Drohnenherstellers Quantum Systems ausgerüstet.",
+     "caption_he": "מיקוד מדינה (גרמניה): פולין רוכשת כטב״מי איסוף מודיעין מסוג Vector AI מחברת Quantum Systems",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Quantum Systems Vector AI drone being operated by a soldier",
+     "context_reason": "The image clearly depicts the specific Vector AI drone mentioned in the article, being handled by military personnel.",
+     "dimensions": "1200x828",
+     "local_src": "img/2026-12-12-2200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Patria-RENK-and-Diehl-Defence-agree-to-develop-an-uncrewed-prototype-of-the-TRACKX-armoured-vehicle.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Patria, RENK and Diehl Defence have agreed to develop an uncrewed version of Patria’s TRACKX armoured vehicle, with a working prototype due to be unveiled in mid-2027. The agreement, announced on 7 December, takes forward a concept that Patria and RENK presented at Eurosatory 2026.",
+     "caption_he": "מיקוד מדינה (גרמניה): Patria, RENK ו-Diehl Defence משתפות פעולה לפיתוח אב-טיפוס בלתי מאויש של ה-TRACKX",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Patria TRACKX armored vehicle prototype on display at a defense exhibition",
+     "context_reason": "The image shows the specific armored vehicle mentioned in the headline and summary at a trade show, which is highly relevant to the story.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-12-2200/B2.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131760370331136000/img/D0jqpTNJeyJpU9VR.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Before and after satellite imagery from Plante, via @kromark, of the area around the Prva Iskra–Namenska explosives plant in Baric, Serbia shows the magnitude of devastation following the series of blasts early this morning. Very little of ",
+     "caption_he": "עדכון: צילומי לוויין חושפים הרס מוחלט במפעל חומרי הנפץ בסרביה",
+     "credit_en": "Photo via sentdefender",
+     "credit_he": "תמונה דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery of the Prva Iskra–Namenska explosives plant site",
+     "context_reason": "The image is a direct satellite view of the facility mentioned in the headline, providing visual evidence of the site's layout and condition.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-12-2200/C1.jpg"
+    },
+    "B3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/genai-mil-ai-agents.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Pentagon's GenAI.mil Platform Deploys 600,000 AI Agents in First Year",
+     "caption_he": "פלטפורמת ה-GenAI.mil של הפנטגון הטמיעה 600,000 סוכני בינה מלאכותית בשנה הראשונה לפעילותה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US military personnel presenting at a GenAI.mil briefing",
+     "context_reason": "The image shows a military officer presenting in front of a screen explicitly labeled 'GenAI.mil', which is directly relevant to the story about the platform's deployment.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-12-2200/B3.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/05/Polands-PGZ-Group-clinches-new-EUR-1.8bn-contract-for-second-batch-of-Borsuk-infantry-fighting-vehicles.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Poland’s defence procurement agency has signed a contract with a consortium of state-owned companies, led by PGZ Group, for a second batch of domestically developed Borsuk infantry fighting vehicles.",
+     "caption_he": "Allison Transmission מעניקה רישיון ל-HSW הפולנית לייצור תמסורות לרק״ם.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Borsuk infantry fighting vehicle",
+     "context_reason": "The image depicts the Borsuk IFV, which is manufactured by Huta Stalowa Wola (HSW), the company mentioned in the article as the recipient of the Allison Transmission licensing agreement.",
+     "dimensions": "900x599",
+     "local_src": "img/2026-12-12-2200/C2.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/media/HZXFqQNXcAEY6rI.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "USAF RC-135W Diverted to Ramstein After Reported French Overflight Denial",
+     "caption_he": "מטוס RC-135W של חיל האוויר האמריקאי הופנה לרמשטיין לאחר דיווח על סירוב צרפתי למעבר אווירי.",
+     "credit_en": "Photo via sentdefender",
+     "credit_he": "תמונה דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Flightradar24 tracking map showing a USAF RC-135W flight path",
+     "context_reason": "The image is a direct flight tracking visualization of the specific aircraft and mission context described in the article.",
+     "dimensions": "1200x742",
+     "local_src": "img/2026-12-12-2200/B4.jpg"
+    },
+    "B6": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Canada-wants-its-spies-working-abroad-as-first-intelligence-strategy-targets-Five-Eyes-gap.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Canada plans to let its main spy agency gather human intelligence abroad on diplomacy, economic issues and geopolitics, under the country's first-ever intelligence strategy. Prime Minister Mark Carney said Canada is the only member of the Five Eyes alliance without the legal power to do this.",
+     "caption_he": "קנדה חושפת אסטרטגיית מודיעין ראשונה להרחבת מערך המודיעין האנושי (HUMINT) בחו״ל",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Canadian government official at a press conference",
+     "context_reason": "The image shows a government official at a podium with official Canadian flags, which is appropriate for a story regarding national intelligence policy and government strategy.",
+     "dimensions": "1200x960",
+     "local_src": "img/2026-12-12-2200/B6.jpg"
+    }
+   }
+  },
   "2026-12-12-2100": {
    "date": "2026-12-12",
    "slot": "2100",
@@ -249678,12 +250336,16 @@
      },
      "src": [
       {
-       "t": "USNI News",
-       "u": "https://news.usni.org/2026/11/02/enterprise-hulk-towed-from-newport-news-shipbuilding"
-      },
-      {
        "t": "U.S. Navy Press Office",
        "u": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4639076/ex-enterprise-cvn-65-begins-final-voyage/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/uss-enterprise-the-worlds-first-nuclear-powered-carrier-makes-final-voyage-to-mobile/"
+      },
+      {
+       "t": "USNI News",
+       "u": "https://news.usni.org/2026/11/02/enterprise-hulk-towed-from-newport-news-shipbuilding"
       }
      ],
      "note": {
@@ -249694,6 +250356,28 @@
       "en": "Ex-USS Enterprise (CVN 65) begins final voyage from Newport News to Alabama for commercial dismantling",
       "he": "נושאת המטוסים הגרעינית הראשונה בעולם ex-USS Enterprise החלה במסעה האחרון לגריטה מסחרית באלבמה"
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-12-2200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Ex-USS Enterprise (CVN 65) begins final voyage from Newport News to Alabama for commercial dismantling",
+      "The former USS Enterprise (CVN-65) has begun its final journey to Mobile, Alabama, for dismantling after decades of service.",
+      "The world's first nuclear-powered aircraft carrier is being towed to a specialized facility for the final stages of its decommissioning and scrapping. The process involves complex environmental and radiological safety protocols due to its eight nuclear reactor"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "World's First Nuclear Carrier USS Enterprise Begins Final Voyage to Scrapping Site",
+        "he": "נושאת המטוסים הגרעינית הראשונה בעולם, USS Enterprise, יוצאת למסעה האחרון בדרך לגריטה."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-12-2200"
+      }
+     ],
      "geo": {
       "lat": 38.9663,
       "lng": -77.2473,
