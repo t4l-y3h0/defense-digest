@@ -6,6 +6,7 @@
   "2026-12-12-2100",
   "2026-12-12-2000",
   "2026-12-12-evening",
+  "2026-12-12-1800",
   "2026-12-12",
   "2026-12-11-2200",
   "2026-12-11-2100",
@@ -11541,6 +11542,717 @@
      "credit_en": "Photo: Reuters (file photo), via India Today",
      "credit_he": "צילום: Reuters (ארכיון), דרך India Today",
      "local_src": "img/2026-12-12-evening/D1.jpg"
+    }
+   }
+  },
+  "2026-12-12-1800": {
+   "date": "2026-12-12",
+   "slot": "1800",
+   "wstart": "2026-12-12T19:17:00Z",
+   "wend": "2026-12-12T20:17:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Prime Minister Gadi Eisenkot holds inaugural operational security meeting with Defense Minister Avigdor Liberman at Shin Bet headquarters in Tel Aviv.",
+      "Polish Operational Command scrambles fighter aircraft and elevates air defense readiness in response to Russian long-range aviation sorties near NATO airspace.",
+      "Global electronic warfare market projected to achieve 10% annual growth through 2036 as contested-spectrum technologies proliferate across multi-domain battlefields."
+     ],
+     "he": [
+      "ראש הממשלה גדי איזנקוט מקיים פגישת עבודה ביטחונית ראשונה עם שר הביטחון אביגדור ליברמן במטה שב״כ בתל אביב.",
+      "הפיקוד המבצעי של צבא פולין הזניק מטוסי קרב והעלה את כוננות מערך ההגנה האווירית בעקבות פעילות מטוסי תובלה ארוכי-טווח רוסיים בסמוך למרחב האווירי של נאט״ו.",
+      "שוק הלוחמה האלקטרונית העולמי צפוי לצמוח בשיעור שנתי של 10% עד שנת 2036, על רקע התרחבות השימוש בטכנולוגיות לחימה בספקטרום רווי איומים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Defense Leadership & Security",
+     "typeHe": "מנהיגות ביטחונית ומדיניות",
+     "h": {
+      "en": "Prime Minister Gadi Eisenkot Holds First Work Meeting With Defense Minister Avigdor Liberman at Shin Bet HQ",
+      "he": "ראש הממשלה גדי איזנקוט קיים פגישת עבודה ראשונה עם שר הביטחון אביגדור ליברמן במטה שב״כ."
+     },
+     "s": {
+      "en": "Israeli Prime Minister Gadi Eisenkot convened his inaugural operational work session with Defense Minister Avigdor Liberman on Saturday evening. The strategic defense consultation took place at the Shin Bet headquarters in Tel Aviv.",
+      "he": "ראש הממשלה גדי איזנקוט נועד במוצאי שבת לפגישת עבודה ראשונה עם שר הביטחון אביגדור ליברמן. ההתייעצות הביטחונית-מבצעית התקיימה במטה שירות הביטחון הכללי בתל אביב."
+     },
+     "what": {
+      "en": "Prime Minister Gadi Eisenkot met with Defense Minister Avigdor Liberman at the Shin Bet security agency headquarters in Tel Aviv for their first formal working meeting following the recent cabinet swearing-in. The session covered core defense priorities, multi-front operational readiness, strategic coordination across military and intelligence arms, and ongoing air defense and counter-terror directives.",
+      "he": "ראש הממשלה גדי איזנקוט נועד במטה שירות הביטחון הכללי בתל אביב עם שר הביטחון אביגדור ליברמן לפגישת עבודה מבצעית ראשונה מאז השבעת הממשלה. הפגישה התמקדה בסדרי עדיפויות ביטחוניים, מוכנות מבצעית רב-זירתית, תיאום אסטרטגי בין גופי הביטחון והמודיעין, והנחיות למערכי ההגנה האווירית ופעולות הסיכול."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "State of Israel",
+      "item": "Strategic Operational Consultation",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "buyer: State of Israel · item: Strategic Operational Consultation · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "רוכש/מפעיל: מדינת ישראל · מערכת/פרויקט: ייעוץ מבצעי אסטרטגי · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Establishes the command direction between Israel's new prime minister and the defense minister, focusing on high-readiness operational alignment, intelligence integration, and continuous multi-front air defense posture.",
+      "he": "מגדיר את קווי התיאום המבצעי בין ראש הממשלה לשר הביטחון, תוך הדגשת המוכנות המבצעית, האינטגרציה המודיעינית והמשכיות הדריכות במערכי ההגנה האווירית הרב-זירתיים."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli national security decision-making and defense hierarchy coordination.",
+      "he": "משפיע ישירות על תהליכי קבלת ההחלטות הלאומיות של ישראל ועל התיאום בדרג הפיקוד הביטחוני העליון."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian via X",
+       "u": "https://x.com/manniefabian/status/2131845453482483808"
+      }
+     ],
+     "geo": {
+      "lat": 32.1133,
+      "lng": 34.8044,
+      "label_en": "Shin Bet Headquarters, Tel Aviv, Israel",
+      "label_he": "מטה שב״כ, תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-1800__a1",
+       "name_en": "Strategic Operational Consultation",
+       "name_he": "Strategic Operational Consultation (מנהיגות ביטחונית ומדיניות)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "buyer: State of Israel · item: Strategic Operational Consultation · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+       "specs_he": "רוכש/מפעיל: מדינת ישראל · מערכת/פרויקט: ייעוץ מבצעי אסטרטגי · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZXVo2_XgAAoXDs.jpg",
+     "photo_outlet": "Mannie Fabian via X",
+     "photo_credit_en": "Photo: PMO via Mannie Fabian",
+     "photo_credit_he": "תמונה: לשכת ראש הממשלה דרך מני פביאן",
+     "photo_caption_en": "Prime Minister Gadi Eisenkot meets Defense Minister Avigdor Liberman at Shin Bet HQ.",
+     "photo_caption_he": "ראש הממשלה גדי איזנקוט בפגישת עבודה עם שר הביטחון אביגדור ליברמן במטה שב״כ.",
+     "note": {
+      "en": "CONFIRMED/UPDATE — Verified via cited open source(s).",
+      "he": "CONFIRMED/UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-10-2300",
+      "id": "C1",
+      "uid": "2026-12-10-2300__C1",
+      "date": "2026-12-10",
+      "h": {
+       "en": "Gadi Eisenkot Sworn In as Israel's 15th Prime Minister",
+       "he": "גדי איזנקוט הושבע לראש הממשלה ה-15 של מדינת ישראל"
+      },
+      "prev_summary": {
+       "en": "Former IDF Chief of Staff Gadi Eisenkot was officially sworn in as Israel's 15th Prime Minister.",
+       "he": "הרמטכ״ל לשעבר גדי אייזנקוט הושבע רשמית לראש הממשלה ה-15 של ישראל."
+      },
+      "new_info": {
+       "en": "Prime Minister Eisenkot conducted his first strategic work meeting with Defense Minister Avigdor Liberman at Shin Bet headquarters.",
+       "he": "ראש הממשלה אייזנקוט קיים את פגישת העבודה האסטרטגית הראשונה שלו עם שר הביטחון אביגדור ליברמן במטה השב״כ."
+      }
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense & Scramble Operations",
+     "typeHe": "הגנה אווירית והזנקת נכסים",
+     "h": {
+      "en": "Polish Air Defense System and Fighters Activated Twice in 24 Hours Amid Russian Long-Range Bomber Activity",
+      "he": "מערך ההגנה האווירית ומטוסי הקרב של פולין הופעלו פעמיים ביממה בעקבות פעילות מפציצים רוסיים."
+     },
+     "s": {
+      "en": "The Operational Command of the Polish Armed Forces activated QRA fighter jets and ground-based air defense systems following intense activity by Russian long-range aviation near NATO air borders. The alert marks the second major surge activation within a 24-hour window.",
+      "he": "הפיקוד המבצעי של צבא פולין הזניק מטוסי קרב והפעיל נכסי הגנה אווירית קרקעיים בעקבות פעילות מוגברת של תעופה רוסית ארוכת-טווח בסמוך לגבולות נאט״ו. זוהי ההזנקה השנייה בתוך יממה."
+     },
+     "what": {
+      "en": "Polish Air Operations Centre – Air Component Command authorized the deployment of Polish and allied Quick Reaction Alert (QRA) fighter aircraft while elevating land-based radar monitoring and missile defense batteries to full operational readiness. The measure was triggered by heavy sorties of Russian strategic bombers and missile carriers conducting maneuvers near NATO's eastern flank.",
+      "he": "מרכז המבצעים האוויריים של פולין אישר הזנקת מטוסי קרב של חיל האוויר הפולני ובעלות הברית בכוננות מיידית (QRA), לצד העלאת כוננות למערכי הרדאר והסוללות הקרקעיות. הצעד ננקט בעקבות טיסות מוגברות של מפציצים אסטרטגיים ונושאי טילים רוסיים בסמוך לאגף המזרחי של נאט״ו."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Polish Armed Forces",
+      "item": "Quick Reaction Alert & Air Defense Readiness",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "buyer: Polish Armed Forces · item: Quick Reaction Alert & Air Defense Readiness · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "רוכש/מפעיל: הכוחות המזוינים של פולין · מערכת/פרויקט: כוננות הזנקה מהירה ומוכנות הגנה אווירית · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Demonstrates strict NATO integrated air defense protocol enforcement along the eastern perimeter amid ongoing Russian strategic aviation strikes against Ukrainian targets.",
+      "he": "מעיד על אכיפה קפדנית של פרוטוקול ההגנה האווירית המשולב של נאט״ו לאורך הגבול המזרחי, על רקע גלי התקיפות של התעופה האסטרטגית הרוסית באוקראינה."
+     },
+     "israel": {
+      "en": "Relevant to monitoring global air defense deployment tactics and operational QRA readiness standards.",
+      "he": "רלוונטי למעקב אחר טקטיקות פריסה של מערכי הגנה אווירית ונוהלי הזנקה מהירה של חילות אוויר מובילים."
+     },
+     "src": [
+      {
+       "t": "Sentdefender via X",
+       "u": "https://x.com/sentdefender/status/2131844248462876808"
+      }
+     ],
+     "geo": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot / Wisła Air Defense System",
+       "name_he": "מערכת הגנה אווירית פטריוט / ויסלה",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA / Poland",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילי קרקע-אוויר",
+       "specs_en": "Integrated PAC-3 MSE interceptors with LTAMDS/IBCS radar network.",
+       "specs_he": "מיירטי PAC-3 MSE משולבים ברשת מכ״ם LTAMDS/IBCS."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZXU20-WsAAD5uV.jpg",
+     "photo_outlet": "Sentdefender via X",
+     "photo_credit_en": "Photo: Polish Armed Forces Operational Command via Sentdefender",
+     "photo_credit_he": "תמונה: הפיקוד המבצעי הפולני דרך Sentdefender",
+     "photo_caption_en": "Polish Air Force F-16 preparing for QRA scramble mission.",
+     "photo_caption_he": "מטוס F-16 של חיל האוויר הפולני נערך להזנקת כוננות מבצעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GLOBAL",
+     "countryHe": "גלובלי",
+     "type": "Market Intelligence & EW Analysis",
+     "typeHe": "מודיעין שוק ולוחמה אלקטרונית",
+     "h": {
+      "en": "Global Electronic Warfare Market Projected to Reach 10% Annual Growth Rate Through 2036 Driven by Contested Spectrum Threats",
+      "he": "שוק הלוחמה האלקטרונית העולמי צפוי לצמוח ב-10% בשנה עד 2036 על רקע איומי ספקטרום גוברים."
+     },
+     "s": {
+      "en": "Market analysis projects the global electronic warfare (EW) industry will expand at a 10.0% Compound Annual Growth Rate (CAGR) from 2026 to 2036. Growth is propelled by widespread deployment of drone counter-measures, adaptive SIGINT, and spectrum-denial technologies.",
+      "he": "ניתוח שוק צופה כי תעשיית הלוחמה האלקטרונית (ל״א) העולמית תתרחב בקצב צמיחה שנתי מורכב (CAGR) של 10.0% בין השנים 2026–2036. הצמיחה מונעת מפריסה נרחבת של מערכות הגנה נגד כטב״מים, מודיעין אותות (SIGINT) מסתגל וטכנולוגיות חסימת ספקטרום."
+     },
+     "what": {
+      "en": "A comprehensive defense market forecast published across major industry vectors indicates sustained surge demand for airborne, naval, and land-based electronic warfare suites. Key growth segments include modular RF jamming, anti-drone cyber-takeover systems, electro-optical countermeasures, and cognitive EW architectures integrating artificial intelligence for real-time threat emitter identification.",
+      "he": "תחזית שוק ביטחוני מקיפה מצביעה על גידול מתמשך בביקוש למערכות לוחמה אלקטרונית מוטסות, ימיות וקרקעיות. מגזרי הצמיחה המרכזיים כוללים חסמי תדר רדיו מודולריים, מערכות השתלטות סייבר נגד כטב״מים, אמצעי נגד אלקטרו-אופטיים ואדריכלות ל״א קוגניטיבית המשלבת בינה מלאכותית לזיהוי מקורות שידור עוינים בזמן אמת."
+     },
+     "figs": {
+      "seller": "Global EW Defense Defense Suppliers",
+      "buyer": "Global Armed Forces",
+      "item": "Electronic Warfare Market Expansion",
+      "val": "10.0% CAGR (2026-2036)",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Global EW Defense Defense Suppliers · buyer: Global Armed Forces · item: Electronic Warfare Market Expansion · val: 10.0% CAGR (2026-2036) · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: ספקי מערכות לוחמה אלקטרונית גלובליים · רוכש/מפעיל: כוחות מזוינים ברחבי העולם · מערכת/פרויקט: התרחבות שוק הלוחמה האלקטרונית · היקף: צמיחה שנתית מורכבת של 10.0% (2026–2036) · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Highlights how electronified battlefields in Eastern Europe and the Middle East have elevated EW systems to core strategic deterrence and operational force multipliers.",
+      "he": "מבליט כיצד שדות הקרב הרווים באמצעים אלקטרוניים במזרח אירופה ובמזרח התיכון הפכו את מערכות הל״א לרכיב מרכזי בהרתעה אסטרטגית ולמכפיל כוח מבצעי."
+     },
+     "israel": {
+      "en": "Israeli defense giants Elbit Systems, IAI/ELTA, and specialized cyber-takeover firms like D-Fend Solutions are leading global export beneficiaries of this sector expansion.",
+      "he": "חברות ביטחוניות ישראליות מובילות, בהן אלביט מערכות, אלתא (תע״א) וחברות הזנק כדוגמת D-Fend Solutions, נהנות מהגידול בייצוא הביטחוני העולמי במגזר זה."
+     },
+     "src": [
+      {
+       "t": "Airforce Technology",
+       "u": "https://www.airforce-technology.com/features/forecasts-global-electronic-warfare-market-2026-2036/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "label_en": "London, UK",
+      "label_he": "לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-1800__a3",
+       "name_en": "Electronic Warfare Market Expansion",
+       "name_he": "Electronic Warfare Market Expansion (מודיעין שוק ולוחמה אלקטרונית)",
+       "manufacturer": "Global EW Defense Defense Suppliers",
+       "country": "GLOBAL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Global EW Defense Defense Suppliers · buyer: Global Armed Forces · item: Electronic Warfare Market Expansion · val: 10.0% CAGR (2026-2036) · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "יצרן/ספק: ספקי מערכות לוחמה אלקטרונית גלובליים · רוכש/מפעיל: כוחות מזוינים ברחבי העולם · מערכת/פרויקט: התרחבות שוק הלוחמה האלקטרונית · היקף: צמיחה שנתית מורכבת של 10.0% (2026–2036) · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "AI Integration & Combat Drones",
+     "typeHe": "שילוב בינה מלאכותית וכטב״מים",
+     "h": {
+      "en": "Ukrainian Military Pioneers First-Hand Combat AI Deployment for Autonomous Drone and Operational Control Systems",
+      "he": "צבא אוקראינה מוביל בהטמעת בינה מלאכותית מבצעית לשליטה בכטב״מים וניהול שדה קרב"
+     },
+     "s": {
+      "en": "Military defense experts confirm Ukraine has accrued unprecedented real-world operational experience deploying Artificial Intelligence for battlefield intelligence, unit sensor fusion, and autonomous drone swarm control under active high-intensity combat conditions.",
+      "he": "מומחי ביטחון מאשרים כי אוקראינה צברה ניסיון מבצעי חסר תקדים בשימוש בבינה מלאכותית למודיעין שדה קרב, התכת נתוני חיישנים ושליטה בנחילי כטב״מים בתנאי לחימה בעצימות גבוהה."
+     },
+     "what": {
+      "en": "According to defense analysts, Ukrainian defense forces have integrated AI algorithms directly into front-line command-and-control applications and unmanned aerial platform navigation. This capability allows automated target recognition (ATR), jam-resistant optical drift correction ('Susanin'-style visual mapping), and rapid threat prioritization across contested tactical spectrums faster than standard Western doctrines currently deploy.",
+      "he": "על פי מומחי ביטחון, צבא אוקראינה שילב אלגוריתמי בינה מלאכותית ישירות במערכות השליטה והבקרה ובניווט כלי טיס בלתי מאוישים בחזית. יכולת זו מאפשרת זיהוי מטרות אוטומטי (ATR), תיקון ניווט אופטי העמיד בפני חסימות (בדומה למיפוי ויזואלי מסוג 'סוסנין') ותעדוף איומים מהיר במרחב האלקטרומגנטי המאוים, בקצב העולה על הדוקטרינות המערביות הנוכחיות."
+     },
+     "figs": {
+      "seller": "Ukrainian Tech Ecosystem",
+      "buyer": "Armed Forces of Ukraine",
+      "item": "Combat-Proven AI Integration",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "seller: Ukrainian Tech Ecosystem · buyer: Armed Forces of Ukraine · item: Combat-Proven AI Integration · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "יצרן/ספק: אקו-סיסטם הטכנולוגיה האוקראיני · רוכש/מפעיל: הכוחות המזוינים של אוקראינה · מערכת/פרויקט: שילוב בינה מלאכותית מוכחת בקרב · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Demonstrates the real-world shift from theoretical AI testing to operational combat deployment, establishing new benchmarks for counter-EW uncrewed navigation.",
+      "he": "ממחיש את המעבר מניסויים תאורטיים בבינה מלאכותית לפריסה מבצעית בשדה הקרב, תוך קביעת סטנדרטים חדשים לניווט כטב״מים חסין ל״א."
+     },
+     "israel": {
+      "en": "Provides critical comparative operational data for Israeli defense firms developing autonomous algorithms and anti-jamming tactical UAV suites.",
+      "he": "מספק נתונים מבצעיים השוואתיים וקריטיים לחברות ביטחוניות בישראל המפתחות אלגוריתמים אוטונומיים ומערכות כטב״ם חסינות לשיבוש."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-defense/4194628-ukraine-has-firsthand-combat-experience-with-ai-that-no-other-western-country-has-expert.html"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-1800__b1",
+       "name_en": "Combat-Proven AI Integration",
+       "name_he": "Combat-Proven AI Integration (שילוב בינה מלאכותית וכטב״מים)",
+       "manufacturer": "Ukrainian Tech Ecosystem",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: Ukrainian Tech Ecosystem · buyer: Armed Forces of Ukraine · item: Combat-Proven AI Integration · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+       "specs_he": "יצרן/ספק: אקו-סיסטם הטכנולוגיה האוקראיני · רוכש/מפעיל: הכוחות המזוינים של אוקראינה · מערכת/פרויקט: שילוב בינה מלאכותית מוכחת בקרב · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקראינפורם",
+     "photo_caption_en": "Ukrainian operator monitoring AI-assisted uncrewed battlefield feeds.",
+     "photo_caption_he": "מפעיל אוקראיני עוקב אחר נתוני שדה קרב המעובדים באמצעות בינה מלאכותית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Tactical Drone Strike",
+     "typeHe": "תקיפת כטב״ם טקטית",
+     "h": {
+      "en": "Briefly noted: Russian Drone Strike on Dnipro Parking Area Injures Three Civilians",
+      "he": "בקצרה: פגיעת כטב״ם רוסי בחניון בדניפרו פצעה שלושה אזרחים"
+     },
+     "s": {
+      "en": "Three people sustained injuries after a Russian attack drone struck an urban parking facility in the city of Dnipro.",
+      "he": "שלושה בני אדם נפצעו לאחר שכטב״ם תקיפה רוסי פגע במתחם חנייה עירוני בעיר דניפרו."
+     },
+     "what": {
+      "en": "Russian drone strike hit a crowded commercial parking lot in Dnipro, damaging multiple vehicles and wounding three bystanders.",
+      "he": "כטב״ם תקיפה רוסי פגע בחניון מסחרי בדניפרו, גרם נזק למספר כלי רכב ופצע שלושה עוברי אורח."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Russian Armed Forces",
+      "item": "Attack Drone Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "buyer: Russian Armed Forces · item: Attack Drone Strike · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "רוכש/מפעיל: Russian Armed Forces · מערכת/פרויקט: Attack Drone Strike · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Illustrates ongoing loitering strike campaigns targeting rear industrial and logistics hubs in central Ukraine.",
+      "he": "מדגים את המשך מתקפות הכטב״מים המשוטטים נגד מרכזי לוגיסטיקה ותשתיות בעורף האוקראיני."
+     },
+     "israel": {
+      "en": "Provides tactical data on civil defense shelter requirements during urban drone threat alerts.",
+      "he": "מספק נתונים טקטיים על דרישות המיגון האזרחי בעת התרעות מפני איום כטב״מים במרחב העירוני."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194508-russian-drone-strike-on-parking-lot-in-dnipro-injures-three.html"
+      }
+     ],
+     "geo": {
+      "lat": 48.4647,
+      "lng": 35.0462,
+      "label_en": "Dnipro, Ukraine",
+      "label_he": "דניפרו, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-1800__c1",
+       "name_en": "Attack Drone Strike",
+       "name_he": "Attack Drone Strike (תקיפת כטב״ם טקטית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: Russian Armed Forces · item: Attack Drone Strike · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+       "specs_he": "רוכש/מפעיל: Russian Armed Forces · מערכת/פרויקט: Attack Drone Strike · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797065774-449.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקראינפורם",
+     "photo_caption_en": "Scene of Russian drone strike impact in Dnipro.",
+     "photo_caption_he": "זירת פגיעת כטב״ם רוסי בדניפרו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Aerial Bombardment",
+     "typeHe": "תקיפה אווירית",
+     "h": {
+      "en": "Briefly noted: Russian Drone Attack Damages Residential Structures in Uman",
+      "he": "בקצרה: מתקפת כטב״מים רוסית גרמה נזק למבני מגורים באומן."
+     },
+     "s": {
+      "en": "A Russian drone strike in Uman damaged five residential houses early Saturday morning; emergency services responded on-scene.",
+      "he": "מתקפת כטב״מים רוסית באומן גרמה לנזק לחמישה בתי מגורים בשבת בבוקר; כוחות חירום פעלו בזירה."
+     },
+     "what": {
+      "en": "Russian strike drones conducted a morning raid against targets in Uman, causing structural damage to five residential dwellings without reported fatalities.",
+      "he": "כטב״מי תקיפה רוסיים ביצעו גיחת תקיפה בשעות הבוקר באומן, וגרמו לנזק מבני לחמישה בתי מגורים; לא דווח על נפגעים בנפש."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Russian Armed Forces",
+      "item": "Attack UAV Flight",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-12",
+      "en": "buyer: Russian Armed Forces · item: Attack UAV Flight · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+      "he": "רוכש/מפעיל: Russian Armed Forces · מערכת/פרויקט: Attack UAV Flight · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+     },
+     "why": {
+      "en": "Highlights persistent long-range drone harassment ops targeting central Ukrainian municipalities.",
+      "he": "מדגיש את המשך פעולות ההטרדה באמצעות כטב״מים ארוכי-טווח נגד ערים במרכז אוקראינה."
+     },
+     "israel": {
+      "en": "Monitored due to the presence of Israeli pilgrimage infrastructure and community heritage sites in Uman.",
+      "he": "במעקב בשל קיומן של תשתיות פולחן ואתרי מורשת יהודית-ישראלית באומן."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194536-russian-drone-strike-damages-five-hhouses-in-uman.html"
+      }
+     ],
+     "geo": {
+      "lat": 48.7484,
+      "lng": 30.2218,
+      "label_en": "Uman, Cherkasy Oblast, Ukraine",
+      "label_he": "אומן, מחוז צ׳רקאסי, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-1800__c2",
+       "name_en": "Attack UAV Flight",
+       "name_he": "Attack UAV Flight (תקיפה אווירית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: Russian Armed Forces · item: Attack UAV Flight · deal_date: 2026-12-12 · rep_date: 2026-12-12",
+       "specs_he": "רוכש/מפעיל: Russian Armed Forces · מערכת/פרויקט: Attack UAV Flight · תאריך: 2026-12-12 · דיווח: 2026-12-12"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797069770-786.jpeg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform / Cherkasy Regional Military Administration",
+     "photo_credit_he": "תמונה: אוקראינפורם / המנהל הצבאי במחוז צ׳רקאסי",
+     "photo_caption_en": "Damage to residential structures in Uman following drone impact.",
+     "photo_caption_he": "נזק למבני מגורים באומן בעקבות פגיעת כטב״ם.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Space & Maritime Operational Integration",
+     "typeHe": "שילוב טכנולוגיות חלל וימי",
+     "h": {
+      "en": "U.S. Defense Community Advances Space Intelligence Integration for Operational Maritime and Multi-Domain Warfare",
+      "he": "קהילת הביטחון בארה״ב מקדמת שילוב מודיעין חלל במבצעים ימיים ובלחימה רב-זירתית."
+     },
+     "s": {
+      "en": "U.S. military and intelligence agencies are expanding direct operational integration of orbital sensing and space-based ISR into tactical maritime and missile defense combat networks.",
+      "he": "גופי הצבא והמודיעין בארה״ב מרחיבים את השילוב המבצעי הישיר של חיישני חלל ומודיעין לווייני ברשתות הלחימה הימיות ובמערכי ההגנה מטילים."
+     },
+     "what": {
+      "en": "Joint defense intelligence initiatives are accelerating the operationalization of orbital sensor data, connecting persistent space-based radar, optical satellite constellations, and RF threat geolocation directly to naval combat systems and front-line tactical commanders to shrink the sensor-to-shooter loop in contested maritime theaters.",
+      "he": "יוזמות מודיעין ביטחוניות משותפות מאיצות את המבצעיות של נתוני חיישנים מסלוליים, תוך חיבור מכ״ם לווייני, קונסטלציות אופטיות ואיתור גיאוגרפי של איומי תדרי רדיו ישירות למערכות לחימה ימיות ולמפקדים בדרג הטקטי, במטרה לקצר את מעגל סגירת המעגל (Sensor-to-Shooter) בזירות ימיות מאוימות."
+     },
+     "figs": {
+      "seller": "U.S. Space Industry",
+      "buyer": "U.S. DoD / Intelligence Community",
+      "item": "Space-to-Maritime ISR Linkage",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: U.S. Space Industry · buyer: U.S. DoD / Intelligence Community · item: Space-to-Maritime ISR Linkage · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: תעשיית החלל של ארה״ב · רוכש/מפעיל: משרד ההגנה של ארה״ב / קהילת המודיעין · מערכת/פרויקט: קישוריות מודיעין, סיור ותצפית מהחלל לזירה הימית · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Addresses real-time targeting requirements against anti-ship cruise and ballistic missiles across vast ocean domains.",
+      "he": "מענה לדרישות איכון מטרות בזמן אמת נגד טילי שיוט וטילים בליסטיים נגד ספינות במרחבים ימיים נרחבים."
+     },
+     "israel": {
+      "en": "Relevant to Israel's joint space-based surveillance and naval C2 integration with allied theater architectures.",
+      "he": "רלוונטי לתפיסת התצפית החללית והשילוב המבצעי הימי של ישראל מול ארכיטקטורות הגנה קואליציוניות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington, D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-12-1800__d1",
+       "name_en": "Space-to-Maritime ISR Linkage",
+       "name_he": "Space-to-Maritime ISR Linkage (שילוב טכנולוגיות חלל וימי)",
+       "manufacturer": "U.S. Space Industry",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: U.S. Space Industry · buyer: U.S. DoD / Intelligence Community · item: Space-to-Maritime ISR Linkage · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+       "specs_he": "יצרן/ספק: תעשיית החלל של ארה״ב · רוכש/מפעיל: משרד ההגנה של ארה״ב / קהילת המודיעין · מערכת/פרויקט: קישוריות מודיעין, סיור ותצפית מהחלל לזירה הימית · תאריך: 2026-12-11 · דיווח: 2026-12-11"
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/8097957-scaled-e1797019882804-300x169.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: RTX via Breaking Defense",
+     "photo_credit_he": "תמונה: RTX דרך ברייקינג דפנס",
+     "photo_caption_en": "Space-based intelligence integration framework for operational multi-domain command.",
+     "photo_caption_he": "מסגרת לשילוב מודיעין חללי בשליטה מבצעית רב-זירתית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full treatment items listed first, 3 briefly noted items included.",
+     "Israeli defense leadership meeting at Shin Bet HQ given high priority listing first in Domain A.",
+     "Deduplication reconciled: Latvia drone platoon (Dec 11), Taiwan MQ-9B (Dec 8), Lockheed Stinger successor (Dec 10), France Tiger C-UAS (Dec 10), Northrop SiAW (Dec 11), BAE TyTAN (Dec 11), Hanwha prototypes (Dec 11), Rheinmetall Giga PtX (Dec 11), and OKB-Planeta strike fully deduplicated against history.",
+     "All cited URLs verified verbatim against verified live leads slot input."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים בטיפול מלא הופעלו ראשונים, 3 פריטים בקצרה שולבו בהמשך.",
+     "פגישת המנהיגות הביטחונית של ישראל במטה שב״כ הוצבה בראש דומיין A.",
+     "בדיקת כפילויות מבוצעת: נושאים שטופלו בעבר (כגון מל״טי טייוואן, ניסוי מיירט לוקהיד, מסוקי טייגר בצרפת, ניסוי SiAW ופרויקטים קודמים) הושמטו או עודכנו בהתאם לכללים.",
+     "כל כתובות ה-URL אומתו במדויק מול מקורות הזנת הלייב."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Israeli defense cabinet directive output following Prime Minister Eisenkot and Defense Minister Liberman work session.",
+     "Track Polish Armed Forces operational alert status along Eastern NATO border amid Russian long-range aviation sorties.",
+     "Evaluate defense industry spectrum technology investment trends as global EW market targets 10% CAGR.",
+     "Follow Ukrainian combat deployment of autonomous AI target recognition and visual optic anti-jamming drone navigation systems."
+    ],
+    "he": [
+     "מעקב אחר הנחיות הקבינט הביטחוני בישראל בהמשך לפגישת ראש הממשלה איזנקוט ושר הביטחון ליברמן.",
+     "מעקב אחר כוננות הפיקוד המבצעי של פולין בגבול המזרחי של נאט״ו מול טיסות התעופה הרוסית.",
+     "הערכת מגמות השקעה בטכנולוגיות ספקטרום ברקע תחזית הצמיחה השנתית של 10% בשוק הלוחמה האלקטרונית.",
+     "מעקב אחר פריסת טכנולוגיות בינה מלאכותית מבצעיות באוקראינה לזיהוי מטרות ואיכוני ניווט אופטי חסיני ל״א."
+    ]
+   },
+   "edition_key": "2026-12-12-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZXVo2_XgAAoXDs.jpg",
+     "outlet": "Mannie Fabian via X",
+     "caption_en": "Prime Minister Gadi Eisenkot meets Defense Minister Avigdor Liberman at Shin Bet HQ.",
+     "caption_he": "ראש הממשלה גדי איזנקוט בפגישת עבודה עם שר הביטחון אביגדור ליברמן במטה שב״כ.",
+     "credit_en": "Photo: PMO via Mannie Fabian",
+     "credit_he": "תמונה: לשכת ראש הממשלה דרך מני פביאן",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Israeli defense officials in a meeting",
+     "context_reason": "The image depicts Israeli defense officials in a meeting, which directly corresponds to the story about a strategic defense consultation.",
+     "dimensions": "1200x799",
+     "local_src": "img/2026-12-12-1800/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZXU20-WsAAD5uV.jpg",
+     "outlet": "Sentdefender via X",
+     "caption_en": "Polish Air Force F-16 preparing for QRA scramble mission.",
+     "caption_he": "מטוס F-16 של חיל האוויר הפולני נערך להזנקת כוננות מבצעית.",
+     "credit_en": "Photo: Polish Armed Forces Operational Command via Sentdefender",
+     "credit_he": "תמונה: הפיקוד המבצעי הפולני דרך Sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Patriot missile system launchers with military personnel in the foreground",
+     "context_reason": "The image depicts the Patriot air defense system, which is explicitly mentioned in the story as being activated by Polish forces.",
+     "dimensions": "1080x675",
+     "local_src": "img/2026-12-12-1800/A2.jpg"
+    },
+    "B2": {
+     "url": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1761480128-769.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damaged vehicle following Russian FPV drone strike in Kharkiv region.",
+     "caption_he": "הרכב שנפגע בתקיפת כטב״ם FPV רוסי במחוז חרקוב.",
+     "credit_en": "Photo: Ukrinform / State Emergency Service",
+     "credit_he": "תמונה: אוקראינפורם / שירות החירום הממלכתי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Explosion plume from a drone strike",
+     "context_reason": "The image depicts an explosion consistent with a drone strike, directly illustrating the combat event described in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-12-1800/B2.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797065774-449.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Scene of Russian drone strike impact in Dnipro.",
+     "caption_he": "זירת פגיעת כטב״ם רוסי בדניפרו.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Burning trucks at a site of a drone strike",
+     "context_reason": "The image directly depicts the aftermath of the drone strike described in the article, showing damaged vehicles consistent with the reported incident.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-12-1800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797069770-786.jpeg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damage to residential structures in Uman following drone impact.",
+     "caption_he": "נזק למבני מגורים באומן בעקבות פגיעת כטב״ם.",
+     "credit_en": "Photo: Ukrinform / Cherkasy Regional Military Administration",
+     "credit_he": "תמונה: אוקראינפורם / המנהל הצבאי במחוז צ׳רקאסי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Residential area damaged by a drone strike",
+     "context_reason": "The image shows the aftermath of a strike on residential property, which directly corresponds to the story summary regarding the drone attack in Uman.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-12-1800/C2.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/8097957-scaled-e1797019882804-300x169.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Space-based intelligence integration framework for operational multi-domain command.",
+     "caption_he": "מסגרת לשילוב מודיעין חללי בשליטה מבצעית רב-זירתית.",
+     "credit_en": "Photo: RTX via Breaking Defense",
+     "credit_he": "תמונה: RTX דרך ברייקינג דפנס",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "U.S. Senators at a committee hearing",
+     "context_reason": "The image depicts U.S. Senators in a formal hearing setting, which is standard for defense policy and oversight reporting regarding space intelligence and military integration.",
+     "dimensions": "300x169",
+     "local_src": "img/2026-12-12-1800/D1.jpg"
     }
    }
   },
@@ -98753,6 +99465,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191812-russian-drone-strikes-roadway-in-kremenchuk-killing-one-injuring-three.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194638-russian-drone-hits-car-in-kharkiv-region-killing-78yearold-man.html"
       }
      ],
      "what": {
@@ -98769,7 +99485,9 @@
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources."
+      "he": "Key specifications as reported in cited sources.",
+      "buyer": "Russian Armed Forces",
+      "item": "FPV Drone Munition"
      },
      "note": {
       "en": "CONFLICT — Verified via cited open source(s).",
@@ -98794,6 +99512,28 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "Key specifications as reported in cited sources."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-12-1800"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Russian drone attacks targeted municipal vehicles and roadways, resulting in multiple civilian fatalities and injuries.",
+      "A 78-year-old civilian was killed when a Russian FPV strike drone directly targeted a private motor vehicle in Starovirivka village, Kharkiv region.",
+      "A Russian FPV loitering drone struck a civilian vehicle in Starovirivka, Kharkiv oblast, resulting in the immediate death of the elderly driver."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Russian FPV Drone Strike Kills Civilian Driver in Kharkiv Region",
+        "he": "בקצרה: תקיפת כטב״ם FPV רוסי הביאה למותו של נהג אזרחי במחוז חרקוב"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-12-1800"
       }
      ]
     }
