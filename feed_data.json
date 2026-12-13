@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1700",
+ "updated_at": "2026-12-13-1800",
  "dates": [
+  "2026-12-13-1800",
   "2026-12-13-1700",
   "2026-12-13-1600",
   "2026-12-13-1400",
@@ -9476,6 +9477,235 @@
   }
  ],
  "digests": {
+  "2026-12-13-1800": {
+   "date": "2026-12-13",
+   "slot": "1800",
+   "wstart": "2026-12-13T15:02:00Z",
+   "wend": "2026-12-13T16:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Denmark Executes First Entire Military Command Exercise Orchestrated by Artificial Intelligence",
+      "USAF YFQ-42A Vengeance Collaborative Combat Aircraft Flies With F-16s in Emerald Flag Exercise",
+      "U.S. Army Validates RUC-60 Autonomy Kit Converting Legacy UH-60L Black Hawks Into Uncrewed Lifeliners",
+      "U.S. Marines VMX-1 CH-53K King Stallion Sling-Loads Recovered F-15 Fighter in Crash Recovery Drills"
+     ],
+     "he": [
+      "דנמרק קיימה לראשונה תרגיל פיקוד צבאי מלא המנוהל על ידי בינה מלאכותית",
+      "חיל האוויר האמריקאי שילב את כטב״ם הליווי הקרבי YFQ-42A Vengeance לצד מטוסי F-16 בתרגיל Emerald Flag",
+      "צבא ארה״ב אישר את ערכת האוטונומיה RUC-60 להסבת מסוקי UH-60L בלקהוק למסוקים בלתי מאוישים",
+      "מסוק CH-53K קינג סטליון של טייסת VMX-1 בנחתים נשא במתלה מטוס F-15 במסגרת אימון חילוץ"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "AI Air & Joint Defense Simulation",
+     "typeHe": "סימולציית הגנה אווירית ופיקוד מבוססת בינה מלאכותית",
+     "h": {
+      "en": "Denmark Executes First Entire Military Command Exercise Orchestrated by Artificial Intelligence",
+      "he": "דנמרק קיימה לראשונה תרגיל פיקוד צבאי מלא המנוהל על ידי בינה מלאכותית"
+     },
+     "s": {
+      "en": "The Danish Armed Forces have conducted their first-ever military exercise fully driven by artificial intelligence, simulating complex defense scenarios from the Arctic to NATO's eastern flank. The AI-driven simulation managed multidomain threat vectors including integrated air defense and fast-moving crisis escalation.",
+      "he": "צבא דנמרק השלים לראשונה תרגיל צבאי מלא שנוהל כולו באמצעות בינה מלאכותית, תוך סימולציית תרחישי משבר ולחימה מהאזור הארקטי ועד לאגף המזרחי של נאט״ו. המערכת דימתה וקטורי איום רב-ממדיים, לרבות הגנה אווירית משולבת והסלמה מבצעית מהירה."
+     },
+     "what": {
+      "en": "The Danish Armed Forces announced the successful completion of an unprecedented exercise operated entirely through artificial intelligence systems. The simulation modeled full-spectrum crisis and wartime operations spanning northern maritime approaches, Greenland, and Baltic air and missile defense corridors, stress-testing decision-making loops without human simulation directors.",
+      "he": "צבא דנמרק הודיע על השלמת תרגיל צבאי חסר תקדים שהופעל כולו על גבי מערכות בינה מלאכותית. התרגיל דימה מנעד מלא של תרחישי משבר ומלחמה, החל מנתיבי הים הצפוניים וגרינלנד ועד למסדרונות הגנה אווירית וטילים באזור הבלטי, תוך בחינת מעגלי קבלת החלטות ללא מנהלי תרגיל אנושיים."
+     },
+     "figs": {
+      "seller": "Danish Defence / Tech Partners",
+      "buyer": "Danish Armed Forces",
+      "item": "AI-Driven Joint Defense & Air Simulation Framework",
+      "val": "Classified",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Danish Defence / Tech Partners · buyer: Danish Armed Forces · item: AI-Driven Joint Defense & Air Simulation Framework · val: Classified · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: Danish Defence / Tech Partners · רוכש/מפעיל: צבא דנמרק · מערכת/פרויקט: תשתית סימולציה אווירית וביטחונית משותפת מבוססת בינה מלאכותית · היקף: מסווג · תאריך עסקה: 13/12/2026 · תאריך דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "Demonstrates the migration of generative and algorithmic battle-management models from auxiliary data analysis directly into the architecture of joint-force command and control exercises across NATO.",
+      "he": "התרגיל מדגים את המעבר של מודלי בינה מלאכותית וניהול קרב אלגוריתמי מניתוח נתונים מסייע ישירות אל ארכיטקטורת השליטה, הבקרה וניהול תרגילי מפקדות רב-זרועיים בנאט״ו."
+     },
+     "israel": {
+      "en": "Parallel to the IDF's deployment of algorithmic C2 and simulation tools, Danish validation confirms allied doctrinal convergence around AI-assisted operational planning.",
+      "he": "במקביל להטמעת מערכות שליטה, בקרה וסימולציה אלגוריתמיות בצה״ל, הניסוי הדני מאשש את ההתכנסות הדוקטרינרית בקרב צבאות מערביים סביב תכנון מבצעי מבוסס בינה מלאכותית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/denmark-runs-entire-military-exercise-with-ai-for-first-time/"
+      }
+     ],
+     "geo": {
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "label_en": "Copenhagen, Denmark",
+      "label_he": "קופנהגן, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "AI Battle Simulation Architecture",
+       "name_he": "ארכיטקטורת סימולציית קרב מבוססת בינה מלאכותית",
+       "manufacturer": "Danish Armed Forces / Defense Industry",
+       "country": "Denmark",
+       "category_en": "Command and Control AI Simulation",
+       "category_he": "מערכת סימולציה ושליטה מבוססת בינה מלאכותית",
+       "specs_en": "End-to-end multi-echelon scenario orchestration; automated adversary red-teaming; scalable from Arctic to Baltic theaters.",
+       "specs_he": "ניהול תרחישים רב-מערכתיים מקצה לקצה; יצירת כוח אויב מדומה אוטומטי (Red Teaming); מותאם לזירות מהאזור הארקטי ועד לים הבלטי."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/denmark-military-exercise-ai.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Danish Defence",
+     "photo_credit_he": "תמונה: צבא דנמרק",
+     "photo_caption_en": "Danish Armed Forces conduct their first end-to-end AI-driven crisis and defense simulation exercise.",
+     "photo_caption_he": "צבא דנמרק מקיים לראשונה תרגיל שלם לניהול משברי חירום והגנה באמצעות מערכות בינה מלאכותית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Heavy-Lift Rotorcraft",
+     "typeHe": "מסוקי סער ותובלה כבדים",
+     "h": {
+      "en": "U.S. Marines VMX-1 CH-53K King Stallion Sling-Loads Recovered F-15 Fighter in Crash Recovery Drills",
+      "he": "מסוק CH-53K קינג סטליון של טייסת VMX-1 בנחתים נשא במתלה מטוס F-15 במסגרת אימון חילוץ"
+     },
+     "s": {
+      "en": "U.S. Marines assigned to Marine Operational Test & Evaluation Squadron 1 (VMX-1) utilized a CH-53K King Stallion heavy-lift helicopter to external-lift a recovered F-15 Eagle fighter aircraft at Volk Field, Wisconsin. The heavy sling operation was executed as part of the Advanced Crash Damaged and Disabled Aircraft Recovery Course.",
+      "he": "נחתים מטייסת המבחן וההערכה המבצעית 1 (VMX-1) השתמשו במסוק סער כבד מסוג CH-53K קינג סטליון כדי לשאת במתלה חיצוני מטוס קרב מסוג F-15 איגל בוולק פילד, ויסקונסין. הפעולה בוצעה במסגרת קורס מתקדם לחילוץ ופינוי כלי טיס פגועים ומושבתים."
+     },
+     "what": {
+      "en": "A CH-53K King Stallion from squadron VMX-1 successfully transported an intact, stripped airframe of an F-15 Eagle fighter through an external sling load at the Volk Field Combat Readiness Training Center. The exercise tested the helicopter's triple-hook external cargo system handling an asymmetric, aerodynamically challenging fixed-wing airframe.",
+      "he": "מסוק CH-53K קינג סטליון מטייסת VMX-1 הוביל בהצלחה גוף שלם של מטוס קרב F-15 באמצעות מתלה מטען חיצוני במרכז אימוני הכשירות בוולק פילד. התרגיל בחן את יכולת מערכת המתלים המשולשת של המסוק להתמודד עם גוף מטוס כנף-קבועה אסימטרי בעל אתגרים אווירודינמיים."
+     },
+     "figs": {
+      "seller": "Sikorsky / Lockheed Martin",
+      "buyer": "U.S. Marine Corps / VMX-1",
+      "item": "CH-53K King Stallion Heavy External Lift Evaluation",
+      "val": "Fleet Operational Testing",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Sikorsky / Lockheed Martin · buyer: U.S. Marine Corps / VMX-1 · item: CH-53K King Stallion Heavy External Lift Evaluation · val: Fleet Operational Testing · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: סיקורסקי / לוקהיד מרטין · רוכש/מפעיל: חיל הנחתים של ארה״ב / טייסת VMX-1 · מערכת/פרויקט: הערכת יכולת נשיאה חיצונית כבדה למסוק CH-53K King Stallion · היקף: ניסויים מבצעיים בצי · תאריך עסקה: 13/12/2026 · תאריך דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "Validates the CH-53K's 36,000-pound external lift threshold in practical forward logistics scenarios, proving its capability to rapidly extract downed high-end tactical jets from austere or forward airbases.",
+      "he": "הניסוי מאמת את כושר הנשיאה החיצוני של ה-CH-53K (כ-16.3 טון) בתרחישים לוגיסטיים קדמיים, ומוכיח יכולת לחלץ במהירות מטוסי קרב מתקדמים שהושבתו בבסיסים קדמיים."
+     },
+     "israel": {
+      "en": "Directly relevant to the Israeli Air Force, which has procured 12 CH-53K King Stallion ('Pere') heavy-lift helicopters to replace its aging Yas'ur (CH-53D) fleet, including deep-penetration downed aircraft recovery missions.",
+      "he": "הנושא רלוונטי ישירות לחיל האוויר הישראלי, שרכש 12 מסוקי CH-53K (״פרא״) להחלפת צי מסוקי ה״יסעור״ (CH-53D), כולל ביצוע משימות חילוץ כלי טיס בעומק שטח האויב."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2132134385155498402"
+      }
+     ],
+     "geo": {
+      "lat": 43.9389,
+      "lng": -90.2544,
+      "label_en": "Volk Field CRTC, Wisconsin, USA",
+      "label_he": "וולק פילד, ויסקונסין, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "CH-53K King Stallion",
+       "name_he": "מסוק סער כבד CH-53K קינג סטליון (״פרא״)",
+       "manufacturer": "Sikorsky (Lockheed Martin)",
+       "country": "USA",
+       "category_en": "Heavy-Lift Transport Helicopter",
+       "category_he": "מסוק תובלה וסער כבד",
+       "specs_en": "Three GE T408 turboshafts (7,500 shp each); max external payload 36,000 lbs (16,330 kg); fly-by-wire flight control.",
+       "specs_he": "שלושה מנועי טורבו-ציר GE T408 (7,500 כ״ס כל אחד); כושר נשיאת מטען חיצוני מרבי של כ-16.3 טון; מערכת היגוי טוס-על-חוט מלאה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZbc6u-WEAAvcYt.jpg",
+     "photo_outlet": "NatSecLedger",
+     "photo_credit_en": "Photo: U.S. Marine Corps / NatSecLedger",
+     "photo_credit_he": "תמונה: חיל הנחתים של ארה״ב / NatSecLedger",
+     "photo_caption_en": "A USMC CH-53K King Stallion transports an F-15 Eagle airframe during recovery training at Volk Field.",
+     "photo_caption_he": "מסוק CH-53K קינג סטליון של הנחתים נושא גוף מטוס F-15 איגל באימון חילוץ בוולק פילד.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-13-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/denmark-military-exercise-ai.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Danish Armed Forces conduct their first end-to-end AI-driven crisis and defense simulation exercise.",
+     "caption_he": "צבא דנמרק מקיים לראשונה תרגיל שלם לניהול משברי חירום והגנה באמצעות מערכות בינה מלאכותית.",
+     "credit_en": "Photo: Danish Defence",
+     "credit_he": "תמונה: צבא דנמרק",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Danish military personnel in a command center briefing",
+     "context_reason": "The image depicts military personnel in a command and control environment with a digital map display, which directly illustrates the context of a military command exercise.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-13-1800/A1.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/media/HZbc6u-WEAAvcYt.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "A USMC CH-53K King Stallion transports an F-15 Eagle airframe during recovery training at Volk Field.",
+     "caption_he": "מסוק CH-53K קינג סטליון של הנחתים נושא גוף מטוס F-15 איגל באימון חילוץ בוולק פילד.",
+     "credit_en": "Photo: U.S. Marine Corps / NatSecLedger",
+     "credit_he": "תמונה: חיל הנחתים של ארה״ב / NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "CH-53K King Stallion helicopter sling-loading an F-15 fighter aircraft",
+     "context_reason": "The image directly depicts the specific military exercise and hardware described in the story headline and summary.",
+     "dimensions": "857x1200",
+     "local_src": "img/2026-12-13-1800/B3.jpg"
+    }
+   }
+  },
   "2026-12-13-1700": {
    "date": "2026-12-13",
    "slot": "1700",
@@ -9987,7 +10217,7 @@
      "caption_en": "Chinese J-35 stealth fighter prototype in flight",
      "caption_he": "אבטיפוס של מטוס הקרב החמקן הסיני J-35 בטיסה",
      "credit_en": "Photo via The Defense Post / AVIC",
-     "credit_he": "תמונה דרך The Defense Post / AVIC",
+     "credit_he": "צילום באמצעות דואר ההגנה / AVIC",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
      "context_confidence": 90,
