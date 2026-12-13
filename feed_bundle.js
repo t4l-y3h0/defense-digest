@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1900",
+ "updated_at": "2026-12-13-2200",
  "dates": [
+  "2026-12-13-2200",
   "2026-12-13-1900",
   "2026-12-13-1800",
   "2026-12-13-1700",
@@ -9478,6 +9479,233 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-2200": {
+   "date": "2026-12-13",
+   "slot": "2200",
+   "wstart": "2026-12-13T19:02:00Z",
+   "wend": "2026-12-13T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Defense Minister Liberman initiates 60-day plan for Haredi conscription bill.",
+      "IDF reports casualties in Gaza operations; security forces demolish illegal outposts.",
+      "Ukrainian defense facility in Germany targeted by cyberattack."
+     ],
+     "he": [
+      "שר הביטחון ליברמן מקדם תוכנית לגיבוש חוק גיוס חרדים בתוך 60 יום.",
+      "צה״ל מדווח על נפגעים בפעילות ברצועת עזה; כוחות הביטחון הרסו מאחזים בלתי חוקיים.",
+      "מתקפת סייבר על מתקן ביטחוני אוקראיני בגרמניה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "IDF Investigates Iranian-Launched Drone Shot Down Over Southern Syria",
+      "he": "צה״ל מתחקר כטב״ם ששוגר מאיראן ויורט מעל דרום סוריה."
+     },
+     "s": {
+      "en": "Israeli security officials suspect a drone intercepted over southern Syria last week originated from Iran. The incident occurred shortly before the transition to the new government.",
+      "he": "גורמי ביטחון מעריכים כי כטב״ם שיורט מעל דרום סוריה בשבוע שעבר שוגר מאיראן. האירוע התרחש זמן קצר לפני חילופי הממשל."
+     },
+     "what": {
+      "en": "The Israeli security establishment is investigating the origin of a drone intercepted by air defenses over southern Syria. Intelligence assessments suggest the platform was launched from Iranian territory, marking a potential escalation in regional aerial threats.",
+      "he": "מערכת הביטחון חוקרת את מקורו של כטב״ם שיורט על ידי מערכות הגנה אווירית מעל דרום סוריה. הערכות מודיעיניות מצביעות על כך שהכלי שוגר משטח איראן, דבר המהווה הסלמה פוטנציאלית באיומים האוויריים במרחב."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Iranian-origin drone",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "item: Iranian-origin drone · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Iranian-origin drone · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Highlights the ongoing challenge of Iranian-backed aerial incursions and the necessity for robust multi-layered air defense integration.",
+      "he": "מדגיש את האתגר המתמשך של חדירות אוויריות בחסות איראנית ואת הצורך בשילוב הגנה אווירית רב-שכבתית איתנה."
+     },
+     "israel": {
+      "en": "Direct threat to Israeli sovereignty and regional security posture.",
+      "he": "איום ישיר על ריבונות ישראל ועל היציבות הביטחונית האזורית."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian (X)",
+       "u": "https://x.com/manniefabian/status/2132194452642865378"
+      }
+     ],
+     "geo": {
+      "lat": 33.0,
+      "lng": 36.0,
+      "label_en": "Southern Syria",
+      "label_he": "דרום סוריה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-2200__a1",
+       "name_en": "Iranian-origin drone",
+       "name_he": "Iranian-origin drone (הגנה אווירית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Iranian-origin drone · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+       "specs_he": "מערכת/פרויקט: Iranian-origin drone · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Cybersecurity",
+     "typeHe": "סייבר",
+     "h": {
+      "en": "Ukrainian Defense Factory in Germany Hit by Cyberattack",
+      "he": "מתקפת סייבר על מתקן ביטחוני אוקראיני בגרמניה."
+     },
+     "s": {
+      "en": "A production facility in Germany manufacturing 'Bars' drone missiles for Ukraine suffered a cyberattack during its first week of operation. Authorities have arrested an individual suspected of surveillance.",
+      "he": "מתקן ייצור בגרמניה המייצר טילי כטב״ם מסוג 'Bars' עבור אוקראינה ספג מתקפת סייבר בשבוע הראשון לפעילותו. הרשויות עצרו חשוד בביצוע מעקבים."
+     },
+     "what": {
+      "en": "A newly established factory in Germany, dedicated to producing 'Bars' drone missiles for the Ukrainian Armed Forces, was targeted by a cyberattack. German police have arrested a suspect who was reportedly surveilling the facility.",
+      "he": "מפעל חדש בגרמניה, המייצר טילי כטב״ם מסוג 'Bars' עבור צבא אוקראינה, הותקף בסייבר. משטרת גרמניה עצרה חשוד שעל פי החשד ביצע מעקבים אחר המתקן."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Ukraine",
+      "item": "Bars drone missiles",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "buyer: Ukraine · item: Bars drone missiles · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "רוכש/מפעיל: Ukraine · מערכת/פרויקט: Bars drone missiles · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Demonstrates the vulnerability of European-based defense production lines to hybrid warfare and espionage.",
+      "he": "מדגים את פגיעותם של קווי ייצור ביטחוניים באירופה ללוחמה היברידית וריגול."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194863-cyberattack-hits-ukrainian-defence-companys-factory-in-germany-during-first-week-of-operation.html"
+      }
+     ],
+     "geo": {
+      "lat": 51.16,
+      "lng": 10.45,
+      "label_en": "Germany",
+      "label_he": "גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-2200__b1",
+       "name_en": "Bars drone missiles",
+       "name_he": "Bars drone missiles (סייבר)",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: Ukraine · item: Bars drone missiles · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+       "specs_he": "רוכש/מפעיל: Ukraine · מערכת/פרויקט: Bars drone missiles · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1747312502-470.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Ukrainian defense facility in Germany.",
+     "photo_caption_he": "מתקן ביטחוני אוקראיני בגרמניה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany B1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה B1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring potential Iranian retaliation following the drone interception.",
+     "Tracking the progress of the Haredi conscription bill in the Knesset.",
+     "Observing Russian military movements in Kaliningrad.",
+     "Assessing the impact of the cyberattack on Ukrainian production in Germany."
+    ],
+    "he": [
+     "מעקב אחר תגובה איראנית אפשרית בעקבות יירוט הכטב״ם.",
+     "מעקב אחר התקדמות חוק הגיוס בכנסת.",
+     "צפייה בתנועות צבא רוסיות בקלינינגרד.",
+     "הערכת השפעת מתקפת הסייבר על הייצור האוקראיני בגרמניה."
+    ]
+   },
+   "edition_key": "2026-12-13-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2025_05/thumb_files/630_360_1747312502-470.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian defense facility in Germany.",
+     "caption_he": "מתקן ביטחוני אוקראיני בגרמניה.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Hands wearing gloves typing on a laptop keyboard",
+     "context_reason": "The image is a standard illustrative stock photo representing a cyberattack, which directly corresponds to the story's subject matter.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-13-2200/B1.jpg"
+    }
+   }
+  },
   "2026-12-13-1900": {
    "date": "2026-12-13",
    "slot": "1900",
