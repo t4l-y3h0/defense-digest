@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0400",
+ "updated_at": "2026-12-13-0500",
  "dates": [
+  "2026-12-13-0500",
   "2026-12-13-0400",
   "2026-12-13-0300",
   "2026-12-13-0200",
@@ -9467,6 +9468,151 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-0500": {
+   "date": "2026-12-13",
+   "slot": "0500",
+   "wstart": "2026-12-13T02:02:00Z",
+   "wend": "2026-12-13T03:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "New high-resolution imagery confirms the presence of the secret GJ-X stealth UCAV at Malan Airbase.",
+      "Chinese state media releases footage of an 8-ton class tiltrotor aircraft in flight.",
+      "Defense analysts highlight the widening gap between offensive effector proliferation and defensive infrastructure capacity."
+     ],
+     "he": [
+      "תיעוד חדש ברזולוציה גבוהה מאשר את נוכחות כטב״ם התקיפה החמקני הסודי GJ-X בבסיס חיל האוויר מאלאן.",
+      "כלי תקשורת סיניים מפרסמים תיעוד של כלי טיס בעל רוטור מוטה (Tiltrotor) במשקל 8 טון בטיסה.",
+      "אנליסטים ביטחוניים מצביעים על הפער המתרחב בין התרבות אמצעי התקיפה לבין יכולת התשתית ההגנתית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "China Showcases 8-Ton Class Tiltrotor Aircraft in Flight",
+      "he": "סין מציגה כלי טיס בעל רוטור מוטה (Tiltrotor) במשקל 8 טון בטיסה"
+     },
+     "s": {
+      "en": "CCTV footage has confirmed the flight capabilities of a new 8-ton class tiltrotor aircraft. The video demonstrates both vertical takeoff and level flight transitions.",
+      "he": "תיעוד של רשת CCTV אישר את יכולות הטיסה של כלי טיס חדש בעל רוטור מוטה במשקל 8 טון. הווידאו מדגים המראה אנכית ומעבר לטיסה אופקית."
+     },
+     "what": {
+      "en": "State media released footage showing the tiltrotor aircraft performing vertical takeoff and transitioning to forward flight, indicating progress in Chinese rotorcraft technology.",
+      "he": "כלי תקשורת ממשלתיים פרסמו תיעוד המציג את כלי הטיס בעל הרוטור המוטה מבצע המראה אנכית ומעבר לטיסה אופקית, מה שמעיד על התקדמות בטכנולוגיית כלי הטיס הסיניים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "PLA",
+      "item": "8-ton Tiltrotor",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "buyer: PLA · item: 8-ton Tiltrotor · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "רוכש/מפעיל: PLA · מערכת/פרויקט: 8-ton Tiltrotor · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Tiltrotor technology offers unique operational flexibility for rapid deployment and logistics in contested environments.",
+      "he": "טכנולוגיית רוטור מוטה מציעה גמישות מבצעית ייחודית לפריסה מהירה ולוגיסטיקה בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "Israeli defense planners monitor tiltrotor developments for potential applications in special operations and rapid medical evacuation.",
+      "he": "מתכנני ביטחון ישראלים עוקבים אחר פיתוחי רוטור מוטה עבור יישומים פוטנציאליים במבצעים מיוחדים ופינוי רפואי מהיר."
+     },
+     "src": [
+      {
+       "t": "AlexLuck9 via X",
+       "u": "https://x.com/AlexLuck9/status/2131935066507166034"
+      }
+     ],
+     "geo": {
+      "lat": 39.9,
+      "lng": 116.4,
+      "label_en": "Beijing, China",
+      "label_he": "בייג'ינג, סין"
+     },
+     "systems": [
+      {
+       "name_en": "8-Ton Tiltrotor",
+       "name_he": "כלי טיס בעל רוטור מוטה 8 טון",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "Tiltrotor Aircraft",
+       "category_he": "כלי טיס בעל רוטור מוטה",
+       "specs_en": "8-ton class, vertical takeoff and landing (VTOL), level flight transition.",
+       "specs_he": "מחלקת 8 טון, המראה ונחיתה אנכית (VTOL), מעבר לטיסה אופקית."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2131706709999800320/img/GkchAI2q0RnRGSgz.jpg",
+     "photo_outlet": "AlexLuck9 via X"
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Chinese progress on tiltrotor integration into naval amphibious groups.",
+     "Track potential US response to GJ-X stealth UCAV deployment.",
+     "Assess infrastructure expansion challenges for Hardened Aircraft Shelters (HAS).",
+     "Observe geopolitical tensions regarding territorial integrity and alliance trust."
+    ],
+    "he": [
+     "מעקב אחר התקדמות סין בשילוב רוטור מוטה בקבוצות אמפיביות ימיות.",
+     "מעקב אחר תגובה אמריקאית פוטנציאלית לפריסת כטב״ם התקיפה החמקני GJ-X.",
+     "הערכת אתגרי הרחבת התשתית עבור דירים מוגנים למטוסים (HAS).",
+     "צפייה במתיחויות גיאופוליטיות בנוגע לשלמות טריטוריאלית ואמון בבריתות."
+    ]
+   },
+   "edition_key": "2026-12-13-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B2": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131706709999800320/img/GkchAI2q0RnRGSgz.jpg",
+     "outlet": "AlexLuck9 via X",
+     "caption_en": "CCTV reporting on the 8-ton class tiltrotor aircraft shows footage of its vertical taking off and level flight.\nSpecifications:\nMTOW 7.5 tons\nCruise speed 500km/h, \nRange 1200km, \nService ceilling 7500m.",
+     "caption_he": "סין מציגה כלי טיס בעל רוטור מוטה (Tiltrotor) במשקל 8 טון בטיסה",
+     "credit_en": "Photo via AlexLuck9 via X",
+     "credit_he": "תמונה דרך AlexLuck9 via X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese 8-ton class tiltrotor aircraft at an airshow",
+     "context_reason": "The image shows the specific tiltrotor aircraft described in the headline and summary, captured during a CCTV news broadcast.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-13-0500/B2.jpg"
+    }
+   }
+  },
   "2026-12-13-0400": {
    "date": "2026-12-13",
    "slot": "0400",
@@ -11797,7 +11943,8 @@ window.DEFENSE_BRIEF_FEED = {
       "design_type": "Flying Wing",
       "rep_date": "2026-12-12",
       "en": "item: GJ-X Stealth UCAV · location: Malan Airbase, China · design_type: Flying Wing · rep_date: 2026-12-12",
-      "he": "מערכת/פרויקט: כטב״ם תקיפה חמקן GJ-X · מיקום: בסיס האוויר מאלאן, סין · תצורת תכנון: כנף מעופפת · תאריך דיווח: 2026-12-12"
+      "he": "מערכת/פרויקט: כטב״ם תקיפה חמקן GJ-X · מיקום: בסיס האוויר מאלאן, סין · תצורת תכנון: כנף מעופפת · תאריך דיווח: 2026-12-12",
+      "buyer": "PLAAF"
      },
      "why": {
       "en": "The deployment of a stealth UCAV of this class signals China's closing gap in low-observable uncrewed technology, posing a direct challenge to regional air superiority and carrier strike group defenses.",
@@ -11811,6 +11958,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "RupprechtDeino via X",
        "u": "https://x.com/RupprechtDeino/status/2131823784411955384"
+      },
+      {
+       "t": "AlexLuck9 via X",
+       "u": "https://x.com/AlexLuck9/status/2131934820649648385"
       }
      ],
      "geo": {
@@ -11840,7 +11991,28 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-0500"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "High-resolution imagery has surfaced showing the GJ-X stealth unmanned combat aerial vehicle (UCAV) at Malan Airbase, a key site for Chinese uncrewed testing.",
+      "New photographic evidence confirms the GJ-X stealth UCAV is undergoing active testing at Malan Airbase, a facility known for Chinese uncrewed aerial system development."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "New Imagery Confirms Status of Chinese GJ-X Stealth UCAV at Malan Airbase",
+        "he": "תיעוד חדש מאשר את נוכחות כטב״ם התקיפה החמקני הסיני GJ-X בבסיס מאלאן"
+       },
+       "t": "AlexLuck9 via X",
+       "edition": "2026-12-13-0500"
+      }
+     ]
     },
     {
      "id": "D1",
