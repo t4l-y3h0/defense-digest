@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0900",
+ "updated_at": "2026-12-13-1000",
  "dates": [
+  "2026-12-13-1000",
   "2026-12-13-0900",
   "2026-12-13-0500",
   "2026-12-13-0400",
@@ -9469,6 +9470,153 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-1000": {
+   "date": "2026-12-13",
+   "slot": "1000",
+   "wstart": "2026-12-13T07:02:00Z",
+   "wend": "2026-12-13T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Russian loitering munitions damage municipal heating and agricultural infrastructure in Ukraine's Mykolaiv region.",
+      "Geospatial intelligence and aerial mapping detail structural spatial transformations across the Gaza theater."
+     ],
+     "he": [
+      "חימושים משוטטים רוסיים פגעו בתשתיות חימום וחקלאות במחוז מיקולאייב שבאוקראינה.",
+      "מודיעין גיאוגרפי (GEOINT) ומיפוי אווירי מפרטים את השינויים המרחביים והמבניים בזירת עזה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense / C-UAS",
+     "typeHe": "הגנה אווירית / נגד כטב״מים",
+     "h": {
+      "en": "Briefly noted: Russian Drone Strikes Damage Mykolaiv Heating Plant and Farm, Injuring Two",
+      "he": "בקיצור: תקיפות כטב״מים רוסיים פגעו במתקן חימום ובחווה במחוז מיקולאייב; שני פצועים."
+     },
+     "s": {
+      "en": "Russian attack drones struck infrastructure in Ukraine's Mykolaiv region over the past 24 hours, damaging a district heating facility and agricultural property. Two civilians were injured in the strike.",
+      "he": "כטב״מי תקיפה רוסיים פגעו בתשתיות במחוז מיקולאייב שבאוקראינה ביממה האחרונה, וגרמו נזק למתקן חימום מחוזי ולרכוש חקלאי. שני אזרחים נפצעו בתקיפה."
+     },
+     "what": {
+      "en": "Loitering munitions targeted municipal targets in Mykolaiv Oblast, resulting in direct impact on heating utility infrastructure and farm buildings. Ukrainian emergency services were deployed to control damage and restore thermal services.",
+      "he": "חימושים משוטטים שוגרו לעבר יעדים עירוניים במחוז מיקולאייב, ופגעו ישירות בתשתיות חימום ובמבנים חקלאיים. כוחות החירום האוקראיניים הוזנקו לזירה כדי להשתלט על הנזק ולחדש את אספקת החום."
+     },
+     "figs": {
+      "seller": "Russia",
+      "buyer": "N/A",
+      "item": "Shahed / Geran Series Attack Drones",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Russia · item: Shahed / Geran Series Attack Drones · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: Russia · מערכת/פרויקט: Shahed / Geran Series Attack Drones · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Underscores persistent Russian operational targeting of civilian heating and energy infrastructure during winter months to stress municipal power networks.",
+      "he": "מדגיש את המאמץ המבצעי הרוסי המתמשך לפגוע בתשתיות חימום ואנרגיה אזרחיות בחודשי החורף, במטרה ליצור עומס על רשתות החשמל העירוניות."
+     },
+     "israel": {
+      "en": "Provides operational counter-drone operational data on layered point defense against low-altitude attack drone swarms.",
+      "he": "מספק נתונים מבצעיים על הגנה נגד כטב״מים (C-UAS) ועל הגנה נקודתית שכבתית מפני נחילי כטב״מי תקיפה הטסים בגובה נמוך."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194680-drone-attacks-damage-heating-facility-in-mykolaiv-region-two-civilians-injured.html"
+      }
+     ],
+     "geo": {
+      "lat": 46.975,
+      "lng": 31.994,
+      "label_en": "Mykolaiv Oblast, Ukraine",
+      "label_he": "מחוז מיקולאייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Geran-2 / Shahed-136",
+       "name_he": "גראן-2 / שהאד-136",
+       "manufacturer": "Iran / Russia",
+       "country": "Iran / Russia",
+       "category_en": "One-Way Attack Loitering Munition",
+       "category_he": "חימוש משוטט לתקיפה חד-כיוונית",
+       "specs_en": "Range ~2,500 km; 40-50 kg warhead; delta-wing geometry.",
+       "specs_he": "טווח כ-2,500 ק״מ; ראש קרב 40-50 ק״ג; תצורת כנף דלתא."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1788674025-630.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקראינפורם",
+     "photo_caption_en": "Damaged regional municipal infrastructure in Mykolaiv after a Russian drone strike.",
+     "photo_caption_he": "תשתיות עירוניות במחוז מיקולאייב שניזוקו בעקבות תקיפת כטב״מים רוסיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 1 full item (aerial reconnaissance mapping), 1 briefly noted item (air defense drone strike).",
+     "Strict zero-hallucination URL verification active; all items directly grounded in live feed input."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: פריט מלא אחד (מיפוי וסיור אווירי), פריט אחד בקצרה (תקיפת כטב״ם והגנה אווירית).",
+     "אימות קישורים קפדני ועיקרון אפס-הזיות פעיל; כל הפריטים מבוססים על מקורות המידע המאומתים בלבד."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Ukrainian winter municipal power and thermal energy resilience against Russian loitering munition barrages.",
+     "Evolution of commercial GEOINT and satellite imagery applications in active battleground monitoring.",
+     "Black Sea coastal air defense deployments against low-altitude attack drone swarms.",
+     "Strategic integration of commercial optical and SAR satellite sensors for operational damage assessment."
+    ],
+    "he": [
+     "עמידות תשתיות החשמל והחימום של אוקראינה בחורף מול מטחי חימוש משוטט רוסי.",
+     "התפתחות יישומי GEOINT וצילומי לוויין אזרחיים בניטור זירות לחימה פעילות.",
+     "ערכי ההגנה האווירית בחוף הים השחור מול נחילי כטב״מי תקיפה בגובה נמוך.",
+     "שילוב אסטרטגי של חיישני לוויין אופטיים ומכ״ם (SAR) להערכת נזק מבצעית."
+    ]
+   },
+   "edition_key": "2026-12-13-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2026_09/thumb_files/630_360_1788674025-630.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damaged regional municipal infrastructure in Mykolaiv after a Russian drone strike.",
+     "caption_he": "תשתיות עירוניות במחוז מיקולאייב שניזוקו בעקבות תקיפת כטב״מים רוסיים.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקראינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Firefighters extinguishing a blaze at an industrial facility",
+     "context_reason": "The image depicts emergency responders dealing with the aftermath of a strike on infrastructure, which directly illustrates the consequences of the drone attack described in the story.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-13-1000/A1.jpg"
+    }
+   }
+  },
   "2026-12-13-0900": {
    "date": "2026-12-13",
    "slot": "0900",
@@ -67721,12 +67869,12 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "Security Report",
      "typeHe": "דיווח ביטחוני",
      "h": {
-      "en": "Briefly noted: Haaretz investigation highlights severe humanitarian conditions for 1.4 million Gazans in tent camps.",
-      "he": "בקצרה: תחקיר 'הארץ' מצביע על תנאים הומניטריים קשים של 1.4 מיליון עזתים השוהים במחנות אוהלים."
+      "en": "Aerial and Geospatial Survey Maps Structural Spatial Transformation in Gaza",
+      "he": "סקר אווירי וגיאוגרפי ממפה את השינויים המרחביים והמבניים ברצועת עזה"
      },
      "s": {
-      "en": "A detailed report maps the crowding and sanitation crisis facing displaced residents in Gaza after three years of conflict.",
-      "he": "דו״ח מפורט ממפה את משבר הצפיפות והתברואה שאליו נקלעו תושבים עקורים בעזה לאחר שלוש שנות לחימה."
+      "en": "Comprehensive aerial imagery and spatial analysis highlight the widespread physical reconfiguration of the Gaza Strip into dense tent infrastructure. The mapping tracks shifting spatial dynamics following extended multi-domain military operations.",
+      "he": "תצלומי אוויר מקיפים וניתוח מרחבי מדגישים את השינוי הפיזי הנרחב ברצועת עזה והפיכתה למתחמי אוהלים צפופים. המיפוי עוקב אחר הדינמיקה המרחבית המשתנה בעקבות פעילות צבאית רב-ממדית מתמשכת."
      },
      "src": [
       {
@@ -67752,7 +67900,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים.",
+      "item": "Geospatial Reconnaissance & Aerial Mapping"
      },
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
@@ -67760,15 +67909,18 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://img.haarets.co.il/bs/000001a2-4f96-d276-abae-dfd7dac60001/b9/54/144f6ac74db584ee4c044fd11dcd/392323-2-copy.jpg",
      "photo_outlet": "Haaretz",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-08-1400"
+      "2026-12-08-1400",
+      "2026-12-13-1000"
      ],
      "_all_countries": [
       "il"
      ],
      "_merged_facts": [
-      "A detailed report maps the crowding and sanitation crisis facing displaced residents in Gaza after three years of conflict."
+      "A detailed report maps the crowding and sanitation crisis facing displaced residents in Gaza after three years of conflict.",
+      "Comprehensive aerial imagery and spatial analysis highlight the widespread physical reconfiguration of the Gaza Strip into dense tent infrastructure. The mapping tracks shifting spatial dynamics following extended multi-domain military operations.",
+      "A detailed aerial and satellite imagery assessment published by Haaretz analyzes physical infrastructure changes across Gaza. The imagery analysis documents spatial density shifts and land-use updates across central and southern sectors of the operational thea"
      ],
      "geo": {
       "lat": 31.8892,
@@ -67779,8 +67931,8 @@ window.DEFENSE_BRIEF_FEED = {
      "systems": [
       {
        "id": "sys-2026-12-08-1130__d2",
-       "name_en": "Security Report",
-       "name_he": "דיווח ביטחוני",
+       "name_en": "Geospatial Reconnaissance & Aerial Mapping",
+       "name_he": "Geospatial Reconnaissance & Aerial Mapping (דיווח ביטחוני)",
        "manufacturer": "IL",
        "country": "IL",
        "category_en": "Naval Combat System",
