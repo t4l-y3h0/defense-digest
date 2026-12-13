@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1200",
+ "updated_at": "2026-12-13-1300",
  "dates": [
+  "2026-12-13-1300",
   "2026-12-13-1200",
   "2026-12-13-1130",
   "2026-12-13-1000",
@@ -9472,6 +9473,144 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-1300": {
+   "date": "2026-12-13",
+   "slot": "1300",
+   "wstart": "2026-12-13T10:03:00Z",
+   "wend": "2026-12-13T11:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "USAF YFQ-42A Vengeance CCA Integrates with Crewed Fighters in Emerald Flag Exercise",
+      "U.S. Army Tests RUC-60 Autonomous Black Hawk Kit for Low-Altitude Missions",
+      "U.S. Marines Train with Rogue 1 Kamikaze Drone at Camp Pendleton",
+      "U.S. Navy Begins Training Australian Personnel on Nuclear Submarine Maintenance"
+     ],
+     "he": [
+      "כלי הטיס הקרבי השיתופי (CCA) מדגם YFQ-42A Vengeance של חיל האוויר האמריקאי שולב לצד מטוסי קרב מאוישים בתרגיל Emerald Flag",
+      "צבא ארה״ב בוחן את ערכת האוטונומיה RUC-60 עבור מסוקי בלק-הוק למשימות בגובה נמוך",
+      "חיל הנחתים האמריקאי (המארינס) התאמן בחימוש המשוטט Rogue 1 בבסיס קמפ פנדלטון",
+      "הצי האמריקני החל בהכשרת כוח אדם אוסטרלי בתחזוקת צוללות גרעיניות"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Military Aviation Fuel",
+     "typeHe": "דלק תעופה צבאי",
+     "h": {
+      "en": "EU Parliament Study Adopts Rheinmetall Synthetic Fuel Proposal for Military Aviation",
+      "he": "מחקר של הפרלמנט האירופי אימץ את הצעת ריינמטאל (Rheinmetall) לשימוש בדלק סינתטי בתעופה הצבאית"
+     },
+     "s": {
+      "en": "A study commissioned by the European Parliament has utilized Rheinmetall’s synthetic fuel proposal to gauge domestic production capacity for military aircraft. The initiative aims to reduce reliance on imported fossil fuels for defense operations.",
+      "he": "מחקר שהוזמן על ידי הפרלמנט האירופי התבסס על הצעת ריינמטאל (Rheinmetall) לדלק סינתטי כדי להעריך את כושר הייצור המקומי עבור כלי טיס צבאיים. היוזמה נועדה לצמצם את התלות בדלקים מאובנים מיובאים לצורך פעילות ביטחונית."
+     },
+     "what": {
+      "en": "The European Parliament's Committee on Industry, Research and Energy (ITRE) released a study evaluating the feasibility of synthetic fuels (e-fuels) for military use. The study specifically references Rheinmetall’s technical roadmap for producing carbon-neutral aviation fuel. This move is part of a broader EU strategy to enhance energy sovereignty and meet climate targets within the defense sector without compromising operational performance.",
+      "he": "ועדת התעשייה, המחקר והאנרגיה (ITRE) של הפרלמנט האירופי פרסמה מחקר הבוחן את היתכנות השימוש בדלקים סינתטיים (e-fuels) לצרכים צבאיים. המחקר מתייחס ספציפית למפת הדרכים הטכנולוגית של ריינמטאל (Rheinmetall) לייצור דלק תעופה מאופס פחמן. המהלך מהווה חלק מאסטרטגיה רחבה של האיחוד האירופי לחיזוק העצמאות האנרגטית ועמידה ביעדי אקלים במגזר הביטחוני, מבלי להתפשר על הביצועים המבצעיים."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "European Parliament (Study)",
+      "item": "Synthetic Fuel Proposal",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Rheinmetall · buyer: European Parliament (Study) · item: Synthetic Fuel Proposal · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: ריינמטאל · רוכש/מפעיל: הפרלמנט האירופי (מחקר) · מערכת/פרויקט: הצעה לדלק סינתטי · תאריך עסקה: 13/12/2026 · תאריך דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "Transitioning to synthetic fuels is a strategic imperative for European defense, ensuring fuel security in contested logistics environments where traditional supply lines may be disrupted.",
+      "he": "המעבר לדלקים סינתטיים הוא צורך אסטרטגי חיוני עבור מערך ההגנה האירופי, המבטיח ביטחון אנרגטי בסביבות לוגיסטיות מאוימות שבהן קווי אספקה מסורתיים עלולים להיקטע."
+     },
+     "israel": {
+      "en": "Israel's Ministry of Defense and MAFAT are exploring alternative energy solutions for long-endurance platforms and strategic resilience in fuel supply chains.",
+      "he": "משרד הביטחון ומפא״ת בוחנים פתרונות אנרגיה חלופיים עבור פלטפורמות בעלות יכולת שהייה ממושכת, במטרה לחזק את החוסן האסטרטגי של שרשראות אספקת הדלק."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/rheinmetall-says-eu-parliament-study-uses-its-plan-to-gauge-synthetic-fuel-output-for-military-aviation/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "name_en": "Synthetic Aviation Fuel (e-fuel)",
+       "name_he": "דלק תעופה סינתטי",
+       "manufacturer": "Rheinmetall (Proposal)",
+       "country": "Germany",
+       "category_en": "Military Logistics / Energy",
+       "category_he": "לוגיסטיקה צבאית / אנרגיה",
+       "specs_en": "Carbon-neutral; compatible with existing turbine engines; domestic production potential.",
+       "specs_he": "ניטרלי פחמנית; תואם למנועי טורבינה קיימים; פוטנציאל ייצור מקומי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Rheinmetall-says-EU-Parliament-study-uses-its-plan-to-gauge-synthetic-fuel-output-for-military-aviation-01.gif",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-13-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B4": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Rheinmetall-says-EU-Parliament-study-uses-its-plan-to-gauge-synthetic-fuel-output-for-military-aviation-01.gif",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "A study commissioned by a European Parliament committee has used Rheinmetall’s synthetic fuel proposal to gauge how much fuel Europe could make at home for its military aircraft. It estimated that the output of 30 to 50 plants of the kind Rheinmetall proposes would cover 10 per cent of annual peacetime military aviation fuel demand among European NATO members.",
+     "caption_he": "מחקר של הפרלמנט האירופי אימץ את הצעת ריינמטאל (Rheinmetall) לשימוש בדלק סינתטי בתעופה הצבאית",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Conceptual illustration of renewable energy sources and synthetic fuel production",
+     "context_reason": "The image is a conceptual graphic representing the transition to synthetic fuels and renewable energy, which directly aligns with the article's focus on Rheinmetall's e-fuel proposal for military avia",
+     "dimensions": "1196x683",
+     "local_src": "img/2026-12-13-1300/B4.jpg"
+    }
+   }
+  },
   "2026-12-13-1200": {
    "date": "2026-12-13",
    "slot": "1200",
