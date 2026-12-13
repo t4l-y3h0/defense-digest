@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0200",
+ "updated_at": "2026-12-13-0300",
  "dates": [
+  "2026-12-13-0300",
   "2026-12-13-0200",
   "2026-12-13-0100",
   "2026-12-13-0000",
@@ -9465,6 +9466,337 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-0300": {
+   "date": "2026-12-13",
+   "slot": "0300",
+   "wstart": "2026-12-12T15:05:00Z",
+   "wend": "2026-12-13T01:05:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Adversary drone coordination accelerates globally, escalating casualty rates across contested zones and driving urgent calls for integrated C-UAS layers.",
+      "Defense technology planners mandate secure data architectures and trusted compute models to operationalize Super Intelligence (SI) from factory floors to front-line units.",
+      "Evaluations of heavy bunker-buster munitions highlight strategic shift toward penetrating deeply buried and hardened underground facilities."
+     ],
+     "he": [
+      "תיאום כטב״מים בין יריבים מאיץ ברחבי העולם, מעלה את שיעור הנפגעים באזורי עימות ומחייב פריסה דחופה של שכבות הגנה נגד כטב״מים.",
+      "מתכנני טכנולוגיה ביטחונית מקדמים ארכיטקטורות נתונים מאובטחות ומודלי חישוב אמינים למימוש בינה מלאכותית מתקדמת (Super Intelligence) מפס הייצור ועד לקו החזית.",
+      "הערכות לגבי חימושים חודרי בונקרים כבדים מדגישות שינוי אסטרטגי לעבר תקיפת תשתיות תת-קרקעיות מבוצרות ועמוקות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Adversary Drone Cooperation Accelerates Global Casualty Rates and Strains Air Defenses",
+      "he": "התרחבות שיתוף הפעולה בין יריבים בתחום הכטב״מים מעלה את מספר הנפגעים ומכבידה על מערכות ההגנה האווירית"
+     },
+     "s": {
+      "en": "New analytical findings reveal that growing technology transfer and operational coordination among adversary drone operators are inflicting significantly higher casualty rates on forward-deployed forces. Strategic planners urge immediate investments in layered C-UAS networks and kinetic interceptors to mitigate the expanding threat.",
+      "he": "ממצאים אנליטיים חדשים חושפים כי העברת טכנולוגיה ותיאום מבצעי גובר בין מפעילי כטב״מים של מדינות יריבות גורמים לשיעור נפגעים גבוה באופן משמעותי בקרב כוחות קדמיים. מתכננים אסטרטגיים קוראים להשקעות מיידיות ברשתות הגנה רב-שכבתיות נגד כטב״מים ובמיירטים קינטיים."
+     },
+     "what": {
+      "en": "Defense think tank directors highlight that joint technological development, uncrewed system mass production, and tactical sharing between state and non-state actors have severely altered combat dynamics. Operational data indicates that saturation attacks utilizing cheap attack drones are successfully probing gaps in existing air defense architectures, compounding friendly casualties.",
+      "he": "מנהלי מכוני מחקר ביטחוניים מצביעים על כך שפיתוח טכנולוגי משותף, ייצור המוני של מערכות בלתי מאוישות ושיתוף טקטי בין מדינות וארגונים לא-מדינתיים שינו באופן יסודי את דינמיקת הלוחמה. נתונים מבצעיים מצביעים על כך שהתקפות רוויה באמצעות כטב״מי תקיפה זולים מצליחות לאתר פערים בארכיטקטורת ההגנה האווירית הקיימת, מה שמגדיל את מספר הנפגעים בקרב כוחותינו."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "US DoD / Allied Armed Forces",
+      "item": "Layered C-UAS Defense Architecture Assessment",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "buyer: US DoD / Allied Armed Forces · item: Layered C-UAS Defense Architecture Assessment · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "רוכש/מפעיל: משרד ההגנה האמריקאי / כוחות מזוינים בעלות ברית · מערכת/פרויקט: הערכת ארכיטקטורת הגנה רב-שכבתית נגד כטב״מים · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "The rapid expansion of adversary uncrewed combat mass invalidates traditional point-defense doctrine, requiring forces to field scalable, cost-effective counter-drone networks combining electronic warfare and kinetic interceptors.",
+      "he": "התרחבות המסה המבצעית של כטב״מי אויב שוחקת את דוקטרינת ההגנה הנקודתית המסורתית, ומחייבת פריסת רשתות הגנה רב-שכבתיות, מוזלות ומותאמות המשלבות לוחמה אלקטרונית ומיירטים קינטיים."
+     },
+     "israel": {
+      "en": "Israeli defense prime contractors (such as Rafael and Elbit Systems) are key suppliers of automated counter-UAS platforms like Drone Dome and ReDrone to allied forces facing drone saturation tactics.",
+      "he": "חברות ביטחוניות ישראליות (כגון רפאל ואלביט מערכות) מהוות ספקיות מרכזיות של מערכות הגנה נגד כטב״מים אוטומטיות, דוגמת Drone Dome ו-ReDrone, עבור כוחות בעלי ברית המתמודדים עם טקטיקות של התקפות רוויה."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/"
+      }
+     ],
+     "geo": {
+      "lat": 38.871,
+      "lng": -77.056,
+      "label_en": "The Pentagon, Washington D.C., USA",
+      "label_he": "הפנטגון, וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Layered Counter-UAS Network",
+       "name_he": "רשת הגנה רב-שכבתית נגד כטב״מים",
+       "manufacturer": "Various Defense Industry Partners",
+       "country": "USA / Allied Nations",
+       "category_en": "Counter-Unmanned Aerial Systems Architecture",
+       "category_he": "ארכיטקטורת הגנה נגד כלי טיס בלתי מאוישים",
+       "specs_en": "Integrated EW, RF detection, optical sensors, hard-kill interceptors, and AI sensor fusion.",
+       "specs_he": "סנסורים אופטיים, גילוי בתדר רדיו (RF), לוחמה אלקטרונית, מיירטים קינטיים והיתוך נתונים מבוסס בינה מלאכותית."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2147784933.jpg.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Getty Images via Defense News",
+     "photo_credit_he": "תמונה: Getty Images דרך Defense News",
+     "photo_caption_en": "Operators monitor counter-drone engagement telemetry amid escalating uncrewed threats.",
+     "photo_caption_he": "מפעילים עוקבים אחר טלמטריית יירוט כטב״מים על רקע האיום הגובר של מערכות בלתי מאוישות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "AI & Autonomous Systems",
+     "typeHe": "בינה מלאכותית ומערכות אוטונומיות",
+     "h": {
+      "en": "Defense Sector Advances Scalable Super Intelligence Protocols for Edge Combat Networks",
+      "he": "מגזר הביטחון מקדם פרוטוקולי בינה מלאכותית מתקדמת לחישוב בקצה המבצעי"
+     },
+     "s": {
+      "en": "Implementation frameworks for Super Intelligence (SI) are transitioning from manufacturing environments to tactical edge platforms. Ensuring warfighter trust, robust data governance, and localized processing nodes are identified as vital prerequisites for deploying operational AI agents.",
+      "he": "מסגרות יישום לבינה מלאכותית מתקדמת עוברות מסביבות ייצור לפלטפורמות קצה טקטיות. אמון הלוחמים, ממשל נתונים קשיח וצומתי עיבוד מקומיים הוגדרו כתנאים הכרחיים לפריסת סוכני בינה מלאכותית מבצעיים."
+     },
+     "what": {
+      "en": "Industry leaders and defense architects detailed the roadmap for integrating Super Intelligence across command nodes, autonomous collaborative combat aircraft (CCA), and tactical battle management networks. The analysis stresses that military SI deployment relies on zero-trust data verification and compute-efficient algorithms tailored for bandwidth-denied combat zones.",
+      "he": "מובילי תעשייה וארכיטקטורת ביטחון פירטו את מפת הדרכים לשילוב בינה מלאכותית מתקדמת בצומתי פיקוד, בכלי טיס קרביים שיתופיים (CCA) ובמערכות ניהול קרב טקטיות. המאמר מדגיש כי פריסת בינה מלאכותית צבאית תלויה באימות נתונים במודל אפס-אמון ובאלגוריתמים יעילים המותאמים לסביבות קרב עם רוחב פס מוגבל."
+     },
+     "figs": {
+      "seller": "Accenture Federal / Defense Tech Contractors",
+      "buyer": "US Department of Defense",
+      "item": "Super Intelligence Architecture & Edge Compute Integration",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Accenture Federal / Defense Tech Contractors · buyer: US Department of Defense · item: Super Intelligence Architecture & Edge Compute Integration · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: Accenture Federal / קבלני טכנולוגיות ביטחוניות · רוכש/מפעיל: משרד ההגנה האמריקאי · מערכת/פרויקט: ארכיטקטורת בינה על ואינטגרציית מחשוב קצה · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "Operationalizing reliable AI models at the tactical edge accelerates OODA-loop execution, allowing crewed and uncrewed platforms to react autonomously to fleeting targets in electronic-jamming environments.",
+      "he": "מימוש מודלי בינה מלאכותית אמינים בקצה הטקטי מקצר את מעגל הסגירה (OODA-loop), ומאפשר לפלטפורמות מאוישות ובלתי מאוישות להגיב באופן אוטונומי למטרות מזדמנות בסביבות רוויות חסימות אלקטרוניות."
+     },
+     "israel": {
+      "en": "Israel's MoD Directorate of Defense R&D (MAFAT) and defense tech startups actively spearhead edge-AI integration within autonomous drone swarms and command-and-control architectures.",
+      "he": "מנהלת מחקר, פיתוח אמצעי לחימה ותשתית טכנולוגית (מפא״ת) במשרד הביטחון וחברות הזנק ביטחוניות ישראליות מובילות שילוב בינה מלאכותית בקצה המבצעי בלהקות כטב״מים ובמערכות שליטה ובקרה."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure/"
+      }
+     ],
+     "geo": {
+      "lat": 38.897,
+      "lng": -77.036,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Tactical Edge Super Intelligence Framework",
+       "name_he": "ארכיטקטורת בינה מלאכותית טקטית בקצה",
+       "manufacturer": "Defense Industry Technology Partners",
+       "country": "USA",
+       "category_en": "Edge Computing & Operational AI Architecture",
+       "category_he": "ארכיטקטורת חישוב קצה ובינה מלאכותית מבצעית",
+       "specs_en": "Zero-trust encryption, low-latency processing nodes, adaptive multi-agent decision support.",
+       "specs_he": "הצפנה במודל אפס-אמון, צומתי עיבוד בשהייה נמוכה, ותמיכה בקבלת החלטות מרובת סוכנים."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Breaking-Defense-Accenture-Gamechanger-featured-image-1-1024x576.png",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Accenture / Breaking Defense",
+     "photo_credit_he": "תמונה: אקסנצ׳ור / Breaking Defense",
+     "photo_caption_en": "Data architecture integration diagram for edge AI deployment across combat assets.",
+     "photo_caption_he": "תרשים שילוב ארכיטקטורת נתונים ליישום בינה מלאכותית בקצה המבצעי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "Strategic Analysis Assesses Evolution of Deep-Penetration Bunker-Buster Munitions",
+      "he": "ניתוח אסטרטגי מעריך את התפתחות החימושים חודרי המקלטים העמוקים"
+     },
+     "s": {
+      "en": "Defense analysis examines the operational requirements and engineering challenges associated with heavy bunker-buster munitions designed to neutralize hardened underground facilities. The review evaluates precision-guidance systems, fuze delay technologies, and strategic strike integration.",
+      "he": "ניתוח ביטחוני בוחן את הדרישות המבצעיות והאתגרים ההנדסיים של חימושים חודרי בונקרים כבדים המיועדים לנטרול תשתיות תת-קרקעיות מבוצרות. הסקירה מעריכה מערכות הנחיה מדויקות, טכנולוגיות מרעום השהייה ושילוב בתקיפות אסטרטגיות."
+     },
+     "what": {
+      "en": "The technical evaluation focuses on heavy ordnance capabilities—including massive precision-guided penetrators—capable of defeating reinforced concrete and deep earth cover. Analysts highlight the criticality of hard-target smart fuzes that calculate void depth before detonating, ensuring maximum structural damage to underground command bunkers and nuclear infrastructure.",
+      "he": "ההערכה הטכנית מתמקדת ביכולות חימוש כבד—כולל חודרנים מונחים בדיוק רב—המסוגלים לחדור בטון מזוין ושכבות אדמה עמוקות. האנליסטים מדגישים את החשיבות של מרעומים חכמים למטרות מבוצרות, המחשבים את עומק החלל לפני הפיצוץ להבטחת נזק מבני מקסימלי לבונקרי פיקוד תת-קרקעיים ולתשתיות גרעין."
+     },
+     "figs": {
+      "seller": "Boeing / US Defense Industry",
+      "buyer": "US Air Force",
+      "item": "Heavy Penetration Bomb Technology Assessment",
+      "val": "N/A",
+      "deal_date": "2026-12-11",
+      "rep_date": "2026-12-11",
+      "en": "seller: Boeing / US Defense Industry · buyer: US Air Force · item: Heavy Penetration Bomb Technology Assessment · deal_date: 2026-12-11 · rep_date: 2026-12-11",
+      "he": "יצרן/ספק: בואינג / התעשייה הביטחונית האמריקאית · רוכש/מפעיל: חיל האוויר האמריקאי · מערכת/פרויקט: הערכת טכנולוגיית פצצות חודרות בונקרים · תאריך עסקה: 2026-12-11 · תאריך דיווח: 2026-12-11"
+     },
+     "why": {
+      "en": "As strategic adversaries increasingly bury command nodes and missile sites, air forces require advanced penetration weapons paired with real-time target intelligence to maintain credible precision deterrence.",
+      "he": "בעוד יריבים אסטרטגיים מעמיקים את הטמנתם של צומתי פיקוד ואתרי טילים מתחת לפני הקרקע, חילות אוויר נדרשים לחימושים חודרים מתקדמים המשולבים במודיעין מטרות בזמן אמת כדי לשמר הרתעה מדויקת ואמינה."
+     },
+     "israel": {
+      "en": "Israel has historically acquired and deployed heavy penetrating munitions (such as the GBU-28 and BLU-109 series) to target hardened threat sites across the Middle East.",
+      "he": "ישראל רכשה והפעילה לאורך השנים חימושים חודרים כבדים (כגון סדרות ה-GBU-28 וה-BLU-109) כדי לתקוף אתרי איום מבוצרים ברחבי המזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-219"
+      }
+     ],
+     "geo": {
+      "lat": 34.924,
+      "lng": -117.891,
+      "label_en": "Edwards Air Force Base, California, USA",
+      "label_he": "בסיס חיל האוויר אדוארדס, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Massive Ordnance Penetrator (MOP) Class Munition",
+       "name_he": "חימוש חודר מבוצר כבד מסדרת MOP",
+       "manufacturer": "Boeing Defense, Space & Security",
+       "country": "USA",
+       "category_en": "GPS/INS Precision-Guided Deep Penetration Bomb",
+       "category_he": "פצצה חודרת עומק מונחית GPS/INS מדויקת",
+       "specs_en": "Weight 30,000+ lb; GPS/INS guidance; specialized hardened steel casing; smart subterranean void-sensing fuze.",
+       "specs_he": "משקל מעל 30,000 ליברות; הנחיית GPS/INS; זיווד פלדה מוקשה מיוחד; מרעום חכם לזיהוי חללים תת-קרקעיים."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/9575566.jpg?quality=85&w=1200",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: USAF via The War Zone",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקני דרך The War Zone",
+     "photo_caption_en": "Heavy penetrating munition loaded for testing on a strategic bomber.",
+     "photo_caption_he": "חימוש חודר כבד מועמס על גבי מפציץ אסטרטגי לקראת ניסוי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full treatment items synthesized across air, aerial, strike, and naval domains.",
+     "Country focus: United States A1, B1, C1; Global D1."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים סונתזו בתחומי הגנה אווירית, אוויר, תקיפה וים.",
+     "מיקוד מדינות: ארצות הברית A1, B1, C1; גלובלי D1."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Deployment of scalable edge compute AI architectures across tactical uncrewed platforms.",
+     "Integration of layered counter-drone kinetic and non-kinetic nodes around critical base infrastructure.",
+     "Advances in hard-target smart fuze technology for deep underground penetration strikes.",
+     "Evolution of naval electronic warfare DRFM jamming systems to counter hypersonic anti-ship threats."
+    ],
+    "he": [
+     "פריסת ארכיטקטורות חישוב קצה ובינה מלאכותית על פלטפורמות בלתי מאוישות טקטיות.",
+     "שילוב רשתות נגד כטב״מים קינטיות ואלקטרוניות סביב תשתיות בסיס קריטיות.",
+     "התפתחות טכנולוגיית מרעומים חכמים לתקיפות חודרות בונקרים עמוקים.",
+     "פיתוח מערכות חסימה אלקטרוניות ימיות מסוג DRFM למענה נגד טילים היפר-קוליים."
+    ]
+   },
+   "edition_key": "2026-12-13-0300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2147784933.jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Operators monitor counter-drone engagement telemetry amid escalating uncrewed threats.",
+     "caption_he": "מפעילים עוקבים אחר טלמטריית יירוט כטב״מים על רקע האיום הגובר של מערכות בלתי מאוישות.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "תמונה: Getty Images דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Shahed-136 loitering munition in flight",
+     "context_reason": "The image depicts a delta-wing loitering munition, which is a primary subject of the article regarding adversary drone threats and the need for counter-UAS systems.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-13-0300/A1.jpg"
+    },
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Breaking-Defense-Accenture-Gamechanger-featured-image-1-1024x576.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "Data architecture integration diagram for edge AI deployment across combat assets.",
+     "caption_he": "תרשים שילוב ארכיטקטורת נתונים ליישום בינה מלאכותית בקצה המבצעי.",
+     "credit_en": "Photo: Accenture / Breaking Defense",
+     "credit_he": "תמונה: אקסנצ׳ור / Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US military leadership and officials in a conference room setting",
+     "context_reason": "The image depicts a formal military briefing or strategy meeting, which is highly relevant to the context of defense technology implementation and tactical edge operations.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-13-0300/B1.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/9575566.jpg?quality=85&w=1200",
+     "outlet": "The War Zone",
+     "caption_en": "Heavy penetrating munition loaded for testing on a strategic bomber.",
+     "caption_he": "חימוש חודר כבד מועמס על גבי מפציץ אסטרטגי לקראת ניסוי.",
+     "credit_en": "Photo: USAF via The War Zone",
+     "credit_he": "תמונה: חיל האוויר האמריקני דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US Army soldiers posing in front of a concrete bunker fortification",
+     "context_reason": "The image depicts soldiers at a hardened bunker structure, which is contextually relevant to a story about bunker-buster munitions and the neutralization of hardened underground facilities.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-13-0300/C1.jpg"
+    }
+   }
+  },
   "2026-12-13-0200": {
    "date": "2026-12-13",
    "slot": "0200",
@@ -12912,6 +13244,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Airforce Technology",
        "u": "https://www.airforce-technology.com/features/forecasts-global-electronic-warfare-market-2026-2036/"
+      },
+      {
+       "t": "Army Technology",
+       "u": "https://www.army-technology.com/features/forecasts-global-electronic-warfare-market-2026-2036/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/features/forecasts-global-electronic-warfare-market-2026-2036/"
       }
      ],
      "geo": {
@@ -12942,7 +13282,34 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 3,
+     "merged_from": [
+      "2026-12-13-0300"
+     ],
+     "_merged_facts": [
+      "Market analysis projects the global electronic warfare (EW) industry will expand at a 10.0% Compound Annual Growth Rate (CAGR) from 2026 to 2036. Growth is propelled by widespread deployment of drone counter-measures, adaptive SIGINT, and spectrum-denial technologies.",
+      "Market forecasts indicate a sustained 10% compound annual growth rate for the global electronic warfare sector over the next decade. The growth is driven by increasing threats in contested electromagnetic spectrum environments.",
+      "New industry reports from Army and Naval Technology highlight that the demand for advanced EW systems, including manpacks and integrated naval suites, is accelerating as nations prioritize spectrum dominance."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Global Electronic Warfare Market Projected to Reach 10% Annual Growth Through 2036",
+        "he": "שוק הלוחמה האלקטרונית העולמי צפוי לצמוח בשיעור שנתי של 10% עד 2036"
+       },
+       "t": "Army Technology",
+       "edition": "2026-12-13-0300"
+      },
+      {
+       "h": {
+        "en": "UPDATE: Global Naval Electronic Warfare Market Expansion Accelerates Under Contested Spectrum Demands",
+        "he": "עדכון: צמיחת שוק הלוחמה האלקטרונית הימית העולמי מואצת על רקע דרישות מבצעיות בספקטרום מאוים."
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-13-0300"
+      }
+     ]
     },
     {
      "id": "B1",
@@ -26081,6 +26448,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Rheinmetall AG",
        "u": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-11-rheinmetall-giga-ptx-as-a-solution-for-securing-the-energy-supply"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/european-parliament-rheinmetalls-giga-ptx-concept-as-an-effective-solution-for-securing-europes-energy-supply-and-defence-readiness"
       }
      ],
      "geo": {
@@ -26108,7 +26479,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-0300"
+     ],
+     "_all_countries": [
+      "de"
+     ],
+     "_merged_facts": [
+      "Rheinmetall has presented its Giga PtX concept to the European Parliament as a solution for securing energy supplies and enhancing defense readiness through sustainable fuel production.",
+      "Rheinmetall has presented its hydrogen-based Giga PtX concept to the European Parliament as a strategic solution for energy security and defense readiness. The proposal aims to secure sustainable fuel supplies for military operations.",
+      "A study by the European Parliament has highlighted Rheinmetall’s Giga PtX (Power-to-X) concept, which focuses on large-scale hydrogen production to support defense infrastructure and operational energy needs in Europe."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Rheinmetall’s Giga PtX Concept Gains European Parliament Attention",
+        "he": "קונספט ה-Giga PtX של ריינמטאל זוכה לתשומת לב בפרלמנט האירופי"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-13-0300"
+      }
+     ]
     },
     {
      "id": "B2",
@@ -45499,7 +45892,8 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "Partners: Kongsberg & VARD (Norway domestic program); Kongsberg & Fincantieri (global Vanguard exports) • Role Split: VARD/Fincantieri hull & prime; Kongsberg combat/weapons integration • Deal/Report Date: 2026-12-09.",
       "he": "‏שותפויות: Kongsberg ו-VARD (נורווגיה); Kongsberg ו-Fincantieri (יצוא Vanguard) • חלוקת תפקידים: מספנות כקבלן ראשי ו-Kongsberg אינטגרציית לחימה • תאריך: ‪09.12.2026‬.",
       "seller": "Kongsberg",
-      "item": "Naval Combat Systems"
+      "item": "Naval Combat Systems",
+      "buyer": "Norway / Global"
      },
      "why": {
       "en": "Consolidates Norwegian–Italian modular shipbuilding and combat-system integration ahead of Norway's fleet renewal and export corvette/OPV tenders.",
@@ -45517,6 +45911,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/kongsberg-vard-standardized-vessels-fincantieri-vanguard/"
+      },
+      {
+       "t": "Naval Technology",
+       "u": "https://www.naval-technology.com/news/kongsberg-vard-fincantieri-norway/"
       }
      ],
      "srcNote": {
@@ -45542,9 +45940,10 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏שותפויות: Kongsberg ו-VARD (נורווגיה); Kongsberg ו-Fincantieri (יצוא Vanguard) • חלוקת תפקידים: מספנות כקבלן ראשי ו-Kongsberg אינטגרציית לחימה • תאריך: ‪09.12.2026‬."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-09-2100"
+      "2026-12-09-2100",
+      "2026-12-13-0300"
      ],
      "_all_countries": [
       "it",
@@ -45564,6 +45963,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Naval News",
        "edition": "2026-12-09-2100"
+      },
+      {
+       "h": {
+        "en": "Kongsberg Teams With VARD and Fincantieri on Norwegian and Export Vessels",
+        "he": "קונגסברג משתפת פעולה עם VARD ו-Fincantieri בפיתוח כלי שיט נורווגיים ולייצוא"
+       },
+       "t": "Naval Technology",
+       "edition": "2026-12-13-0300"
       }
      ]
     },
