@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1300",
+ "updated_at": "2026-12-13-1400",
  "dates": [
+  "2026-12-13-1400",
   "2026-12-13-1300",
   "2026-12-13-1200",
   "2026-12-13-1130",
@@ -9473,6 +9474,384 @@
   }
  ],
  "digests": {
+  "2026-12-13-1400": {
+   "date": "2026-12-13",
+   "slot": "1400",
+   "wstart": "2026-12-13T11:02:00Z",
+   "wend": "2026-12-13T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force YFQ-42A Vengeance CCA Executes First Major Exercise Flight at Emerald Flag",
+      "North Korea Threatens Strategic Strikes Against Japanese Long-Range Missile Bases",
+      "Pearl Harbor Naval Shipyard Begins Nuclear Propulsion Training for Australian Personnel",
+      "U.S. Army Successfully Tests RUC-60 Autonomous Black Hawk Kit in Alabama"
+     ],
+     "he": [
+      "כטב״ם ליווי קרבי מדגם YFQ-42A Vengeance של חיל האוויר האמריקאי ביצע טיסת בכורה במסגרת תרגיל Emerald Flag",
+      "קוריאה הצפונית מאיימת בתקיפות אסטרטגיות נגד בסיסי טילים ארוכי-טווח ביפן",
+      "מספנת הצי בפרל הארבור החלה בהכשרת כוח אדם אוסטרלי בתחום ההנעה הגרעינית",
+      "צבא ארה״ב בחן בהצלחה באלבמה ערכת אוטונומיה מדגם RUC-60 למסוקי בלק הוק"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KP",
+     "countryHe": "קוריאה הצפונית",
+     "type": "Strategic Threat",
+     "typeHe": "איום אסטרטגי",
+     "h": {
+      "en": "North Korea Threatens Strategic Strikes Against Japanese Long-Range Missile Bases",
+      "he": "קוריאה הצפונית מאיימת בתקיפות אסטרטגיות נגד בסיסי טילים ארוכי-טווח ביפן"
+     },
+     "s": {
+      "en": "Pyongyang warned that Japanese military sites hosting long-range strike weapons, including new glide missiles, will become primary targets for its strategic forces. The threat follows Japan's acceleration of counter-strike capabilities.",
+      "he": "פיונגיאנג הזהירה כי אתרים צבאיים ביפן המארחים אמצעי תקיפה ארוכי-טווח, לרבות טילי גלישה חדשים, יהפכו למטרות עדיפות עבור כוחותיה האסטרטגיים. האיום מגיע בעקבות האצת יכולות הנגד של יפן."
+     },
+     "what": {
+      "en": "North Korean state media issued a formal warning stating that Japan's deployment of long-range missiles, specifically those capable of reaching the peninsula, constitutes a direct provocation. Pyongyang asserted that its strategic missile units are prepared to neutralize these sites in the event of a conflict. This escalation coincides with Japan's recent successful tests of the upgraded Type 12 anti-ship missile and its pursuit of hypersonic glide vehicles.",
+      "he": "התקשורת הממלכתית של קוריאה הצפונית פרסמה אזהרה רשמית לפיה פריסת טילים ארוכי-טווח על ידי יפן, ובפרט כאלה המסוגלים להגיע לחצי האי הקוריאני, מהווה פרובוקציה ישירה. פיונגיאנג הבהירה כי יחידות הטילים האסטרטגיות שלה ערוכות לנטרל אתרים אלו במקרה של עימות. הסלמה זו חופפת לניסויים המוצלחים שביצעה יפן בטיל ה-Type 12 המשודרג ולחתירתה להצטיידות בכלי גלישה היפר-קוליים."
+     },
+     "figs": {
+      "item": "Strategic Missile Forces",
+      "rep_date": "2026-12-13",
+      "en": "item: Strategic Missile Forces · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Strategic Missile Forces · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The statement highlights the growing arms race in East Asia and the specific vulnerability of Japan's new 'counter-strike' infrastructure to preemptive North Korean missile doctrine.",
+      "he": "ההצהרה מדגישה את מרוץ החימוש הגובר במזרח אסיה ואת הפגיעות הספציפית של תשתית ה׳מכה הנגדית׳ החדשה של יפן לדוקטרינת הטילים המקדימה של קוריאה הצפונית."
+     },
+     "israel": {
+      "en": "The dynamics of long-range missile threats and preemptive posturing in East Asia mirror the strategic challenges Israel faces regarding Iranian missile sites and the necessity of multi-layered defense.",
+      "he": "הדינמיקה של איומי טילים ארוכי-טווח ועמדות מקדימות במזרח אסיה משקפת את האתגרים האסטרטגיים של ישראל מול אתרי הטילים האיראניים ואת הצורך בהגנה אווירית רב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/north-korea-threatens-to-aim-strategic-weapons-at-japans-glide-missile-bases/"
+      }
+     ],
+     "geo": {
+      "lat": 39.03,
+      "lng": 125.75,
+      "label_en": "Pyongyang, North Korea",
+      "label_he": "פיונגיאנג, קוריאה הצפונית"
+     },
+     "systems": [
+      {
+       "name_en": "Strategic Missile Forces",
+       "name_he": "כוחות הטילים האסטרטגיים",
+       "category_en": "Ballistic Missiles",
+       "category_he": "טילים בליסטיים",
+       "specs_en": "Includes Hwasong-series ICBMs and IRBMs capable of targeting regional and continental sites.",
+       "specs_he": "כולל טילים בליסטיים בין-יבשתיים וטילים לטווח בינוני מסדרת הוואסונג המסוגלים לפגוע במטרות אזוריות ויבשתיות."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/north-korea-japan-missiles.jpg",
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Defense Cooperation",
+     "typeHe": "שיתוף פעולה ביטחוני",
+     "h": {
+      "en": "India and Canada Formalize Defense Cooperation and Classified Information Security Pacts",
+      "he": "הודו וקנדה חתמו על הסכמי שיתוף פעולה ביטחוני ואבטחת מידע מסווג"
+     },
+     "s": {
+      "en": "During a prime ministerial visit to Ottawa, India and Canada signed a defense cooperation arrangement and a pact to protect classified information. The move signals a reset in bilateral security ties.",
+      "he": "במהלך ביקור ראש הממשלה באוטווה, חתמו הודו וקנדה על הסדר שיתוף פעולה ביטחוני ואמנה להגנה על מידע מסווג. המהלך מסמן אתחול ביחסים הביטחוניים הבילטרליים."
+     },
+     "what": {
+      "en": "India and Canada have established a formal framework for defense industrial cooperation and the exchange of sensitive military intelligence. The 'Classified Information Pact' is particularly significant, as it provides the legal basis for sharing high-level data on maritime security and counter-terrorism. This follows a period of diplomatic tension and indicates a mutual desire to focus on Indo-Pacific stability.",
+      "he": "הודו וקנדה הקימו מסגרת רשמית לשיתוף פעולה תעשייתי-ביטחוני וחילופי מודיעין צבאי רגיש. ׳אמנת המידע המסווג׳ משמעותית במיוחד, שכן היא מספקת את הבסיס המשפטי לשיתוף נתונים ברמה גבוהה בנושאי ביטחון ימי ומלחמה בטרור. מהלך זה מגיע לאחר תקופה של מתיחות דיפלומטית ומעיד על רצון הדדי להתמקד ביציבות האזור האינדו-פסיפי."
+     },
+     "figs": {
+      "buyer": "India / Canada",
+      "item": "Defense Cooperation Arrangement",
+      "rep_date": "2026-12-13",
+      "en": "buyer: India / Canada · item: Defense Cooperation Arrangement · rep_date: 2026-12-13",
+      "he": "רוכש/מפעיל: הודו / קנדה · פריט: הסדר שיתוף פעולה ביטחוני · תאריך דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The pacts enable deeper integration in defense R&D and supply chains, potentially involving Canadian aerospace tech and Indian manufacturing.",
+      "he": "ההסכמים מאפשרים שילוב עמוק יותר במו״פ ביטחוני ובשרשראות אספקה, מה שעשוי לכלול שיתוף פעולה בין טכנולוגיית תעופה וחלל קנדית לבין תעשיות ייצור הודיות."
+     },
+     "israel": {
+      "en": "India is Israel's largest defense market; any new Indian defense partnerships are monitored for potential trilateral cooperation or competition in the aerospace sector.",
+      "he": "הודו היא השוק הביטחוני הגדול ביותר של ישראל; כל שותפות ביטחונית הודית חדשה מנוטרת לבחינת פוטנציאל לשיתוף פעולה תלת-צדדי או תחרות במגזר התעופה והחלל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/india-canada-sign-defense-cooperation-and-classified-information-pacts/"
+      }
+     ],
+     "geo": {
+      "lat": 45.42,
+      "lng": -75.69,
+      "label_en": "Ottawa, Canada",
+      "label_he": "אוטווה, קנדה"
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1400__c2",
+       "name_en": "Defense Cooperation Arrangement",
+       "name_he": "Defense Cooperation Arrangement (שיתוף פעולה ביטחוני)",
+       "manufacturer": "IN",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: India / Canada · item: Defense Cooperation Arrangement · rep_date: 2026-12-13",
+       "specs_he": "רוכש/מפעיל: הודו / קנדה · פריט: הסדר שיתוף פעולה ביטחוני · תאריך דיווח: 2026-12-13"
+      }
+     ]
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IQ",
+     "countryHe": "עיראק",
+     "type": "Air Defense Procurement",
+     "typeHe": "רכש הגנה אווירית",
+     "h": {
+      "en": "Iraq Denies Intent to Procure Russian S-400 Air Defense Systems",
+      "he": "עיראק מכחישה את כוונתה לרכוש מערכות הגנה אווירית רוסיות מסוג S-400"
+     },
+     "s": {
+      "en": "An Iraqi military spokesman denied plans to purchase the Russian S-400 system, contradicting recent claims. Baghdad remains focused on diversifying its air defense through other international partners.",
+      "he": "דובר צבאי עיראקי הכחיש את התוכניות לרכישת מערכת ה-S-400 הרוסית, בניגוד לטענות שהועלו לאחרונה. בגדאד ממשיכה להתמקד בגיוון מערך ההגנה האווירית שלה באמצעות שותפים בינלאומיים אחרים."
+     },
+     "what": {
+      "en": "Following statements from Washington suggesting Iraq was eyeing Russian long-range air defenses, Baghdad issued a formal denial. The Iraqi Ministry of Defense clarified that while it seeks to upgrade its radar and interceptor networks, the S-400 is not currently under consideration. This denial is seen as an effort to avoid U.S. sanctions under CAATSA while maintaining a balanced procurement strategy.",
+      "he": "בעקבות הצהרות מוושינגטון שרמזו כי עיראק לוטשת עיניים למערכות הגנה אווירית רוסיות לטווח ארוך, פרסמה בגדאד הכחשה רשמית. משרד הביטחון העיראקי הבהיר כי על אף שאיפתו לשדרג את רשתות המכ״ם והמיירטים שלו, ה-S-400 אינו עומד כרגע על הפרק. הכחשה זו נתפסת כניסיון להימנע מסנקציות אמריקאיות תחת חוק CAATSA, תוך שמירה על אסטרטגיית רכש מאוזנת."
+     },
+     "figs": {
+      "item": "S-400 Triumf (Denial)",
+      "rep_date": "2026-12-13",
+      "en": "item: S-400 Triumf (Denial) · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: S-400 Triumf (Denial) · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The denial highlights the geopolitical pressure on Middle Eastern nations to avoid high-profile Russian defense contracts to maintain security ties with the West.",
+      "he": "ההכחשה מדגישה את הלחץ הגיאופוליטי המופעל על מדינות המזרח התיכון להימנע מעסקאות ביטחוניות בולטות עם רוסיה, במטרה לשמר את הקשרים הביטחוניים עם המערב."
+     },
+     "israel": {
+      "en": "Iraq's air defense choices directly impact the regional aerial balance; the absence of S-400 systems reduces potential complications for IAF operations in the region.",
+      "he": "החלטותיה של עיראק בנושא ההגנה האווירית משפיעות ישירות על המאזן האווירי האזורי; היעדרן של מערכות S-400 מצמצם סיבוכים פוטנציאליים עבור פעילות חיל האוויר באזור."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/iraq-denies-plans-to-buy-russian-s-400-air-defenses/"
+      }
+     ],
+     "geo": {
+      "lat": 33.31,
+      "lng": 44.36,
+      "label_en": "Baghdad, Iraq",
+      "label_he": "בגדאד, עיראק"
+     },
+     "systems": [
+      {
+       "name_en": "S-400 Triumf",
+       "name_he": "S-400 טריומף",
+       "manufacturer": "Almaz-Antey",
+       "country": "Russia",
+       "category_en": "Long-Range Surface-to-Air Missile System",
+       "category_he": "מערכת טילים נגד מטוסים לטווח ארוך",
+       "specs_en": "Range up to 400 km; capable of intercepting aircraft, cruise missiles, and ballistic missiles.",
+       "specs_he": "טווח של עד 400 ק״מ; מסוגלת ליירט מטוסים, טילי שיוט וטילים בליסטיים."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/mea-1-1280x720.jpg",
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Regional Conflict",
+     "typeHe": "סכסוך אזורי",
+     "tier": "brief",
+     "h": {
+      "en": "Sudan Accuses UAE of Supporting Military Buildup on Ethiopian Border",
+      "he": "סודאן מאשימה את איחוד האמירויות בתמיכה בריכוז כוחות צבאיים בגבול אתיופיה"
+     },
+     "s": {
+      "en": "Sudan informed the UN Security Council that the UAE is backing a Rapid Support Forces (RSF) buildup inside Ethiopia near the Sudanese border, potentially opening new fronts in the ongoing civil war.",
+      "he": "סודאן דיווחה למועצת הביטחון של האו״ם כי איחוד האמירויות תומכת בריכוז כוחות של 'כוחות הסיוע המהיר' (RSF) בתוך אתיופיה, סמוך לגבול עם סודאן – צעד שעלול לפתוח חזיתות חדשות במלחמת האזרחים המתמשכת."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/sudan-accuses-ethiopia-uae-at-un-of-backing-rsf-border-buildup/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט עיקרי כפי שדווח במקורות המצוטטים."
+     },
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/sudan-accuses-ethiopia-uae.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 24.5439,
+      "lng": 54.4723,
+      "label_en": "UAE (Abu Dhabi / EDGE Group)",
+      "label_he": "איחוד האמירויות (אבו דאבי / EDGE)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1400__c3",
+       "name_en": "Regional Conflict",
+       "name_he": "סכסוך אזורי",
+       "manufacturer": "AE",
+       "country": "AE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט עיקרי כפי שדווח במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 10 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 10 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-13-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/north-korea-japan-missiles.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "North Korea Threatens Strategic Strikes Against Japanese Long-Range Missile Bases",
+     "caption_he": "קוריאה הצפונית מאיימת בתקיפות אסטרטגיות נגד בסיסי טילים ארוכי-טווח ביפן",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "missile launch",
+     "context_reason": "The image depicts a missile launch, which is directly relevant to the story regarding North Korean strategic strike threats and missile capabilities.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-13-1400/C1.jpg"
+    },
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/mea-1-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "File photo of a Russian S-400 Triumf air defense missile system. Image: Russian Ministry of Defence",
+     "caption_he": "עיראק מכחישה את כוונתה לרכוש מערכות הגנה אווירית רוסיות מסוג S-400",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian S-400 Triumf air defense missile system",
+     "context_reason": "The image directly depicts the S-400 system, which is the primary subject of the news article.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-13-1400/A1.jpg"
+    },
+    "C3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/sudan-accuses-ethiopia-uae.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Sudan Accuses UAE of Supporting Military Buildup on Ethiopian Border",
+     "caption_he": "סודאן מאשימה את איחוד האמירויות בתמיכה בריכוז כוחות צבאיים בגבול אתיופיה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "United Nations Security Council chamber",
+     "context_reason": "The image depicts the UN Security Council chamber, which is the specific venue mentioned in the story summary where Sudan formally lodged its accusation against the UAE.",
+     "dimensions": "1600x802",
+     "local_src": "img/2026-12-13-1400/C3.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1793860339-979.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Russian drone strikes energy facility in Ternopil region",
+     "caption_he": "תקיפת כטב״ם רוסית הסבה נזק לתשתיות אנרגיה במחוז טרנופיל שבאוקראינה",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Firefighters at the scene of a burning industrial facility",
+     "context_reason": "The image depicts the aftermath of an attack on infrastructure, which directly illustrates the impact of the drone strike described in the story.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-13-1400/A2.jpg"
+    }
+   }
+  },
   "2026-12-13-1300": {
    "date": "2026-12-13",
    "slot": "1300",
@@ -10562,6 +10941,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4194672-russian-forces-attack-dnipropetrovsk-region-overnight-damaging-transport-and-energy-infrastructure.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194736-russian-drone-strikes-energy-facility-in-ternopil-region.html"
       }
      ],
      "geo": {
@@ -10592,7 +10975,29 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-1400"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Russian forces conducted overnight strikes on the Dnipropetrovsk region using drones and artillery. The attack damaged transport and energy infrastructure as well as an office building.",
+      "A Russian loitering munition struck an energy facility in the Ternopil region on Dec 13, causing localized power disruptions as part of a broader winter campaign against the grid.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Russian Drone Strike Damages Energy Infrastructure in Ukraine's Ternopil Region",
+        "he": "תקיפת כטב״ם רוסית הסבה נזק לתשתיות אנרגיה במחוז טרנופיל שבאוקראינה"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-13-1400"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
@@ -16523,8 +16928,8 @@
      "typeHe": "התרסקות מסוק צבאי",
      "date": "2026-12-12",
      "h": {
-      "en": "Briefly noted: Somali Army Bell 412 Helicopter Crash Near Baidoa Kills All 13 Aboard, Prompting Ugandan Aircrew Withdrawal",
-      "he": "בקצרה: התרסקות מסוק Bell 412 של צבא סומליה ליד באידואה גבתה 13 הרוגים והובילה לנסיגת צוותי האוויר מאוגנדה"
+      "en": "Uganda Withdraws Air Crew from Somalia Following Fatal Helicopter Crash",
+      "he": "אוגנדה מסיגה את צוותי האוויר שלה מסומליה בעקבות התרסקות מסוק קטלנית"
      },
      "s": {
       "en": "A Somali National Army Bell 412 (SAF-348) crashed ~30 km east of Baidoa on Dec 11 after reporting engine trouble, killing all 13 aboard including two Ugandan pilots and prompting Uganda to pull its aircrew support from Somalia on Dec 12.",
@@ -16536,7 +16941,8 @@
      },
      "figs": {
       "en": "Operator: Somali National Army / UPDF • Aircraft: Bell 412 (SAF-348) • Fatalities: 13 • Event: 2026-12-11 • Report: 2026-12-12.",
-      "he": "‏מפעיל: צבא סומליה / UPDF • כלי טיס: Bell 412 • הרוגים: 13 • דיווח: ‪12.12.2026‬."
+      "he": "‏מפעיל: צבא סומליה / UPDF • כלי טיס: Bell 412 • הרוגים: 13 • דיווח: ‪12.12.2026‬.",
+      "item": "Air Force Personnel Withdrawal"
      },
      "why": {
       "en": "Briefly noted in the digest as a military aviation loss with operational coalition impact.",
@@ -16548,16 +16954,20 @@
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/12/somali-army-helicopter-crash-kills-all-13-aboard/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/uganda-withdraws-remaining-military-air-crew-from-somalia/"
+      },
+      {
        "t": "Al Jazeera",
        "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
       },
       {
        "t": "Somali Guardian",
        "u": "https://www.somaliguardian.com/news/somalia-news/somalia-military-helicopter-crash-baidoa-13-killed/"
-      },
-      {
-       "t": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/12/somali-army-helicopter-crash-kills-all-13-aboard/"
       }
      ],
      "srcNote": {
@@ -16582,6 +16992,20 @@
        "specs_en": "Operator: Somali National Army / UPDF • Aircraft: Bell 412 (SAF-348) • Fatalities: 13 • Event: 2026-12-11 • Report: 2026-12-12.",
        "specs_he": "‏מפעיל: צבא סומליה / UPDF • כלי טיס: Bell 412 • הרוגים: 13 • דיווח: ‪12.12.2026‬."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-1400"
+     ],
+     "_all_countries": [
+      "somalia",
+      "ug",
+      "uganda"
+     ],
+     "_merged_facts": [
+      "A Somali National Army Bell 412 (SAF-348) crashed ~30 km east of Baidoa on Dec 11 after reporting engine trouble, killing all 13 aboard including two Ugandan pilots and prompting Uganda to pull its aircrew support from Somalia on Dec 12.",
+      "Uganda has ordered the immediate withdrawal of its remaining air force personnel from Somalia. The decision follows the Dec 11 crash of a Bell 412 helicopter near Baidoa that killed 13 people.",
+      "The Ugandan government has suspended its aviation support for the African Union mission in Somalia (ATMIS) and recalled all remaining aircrews. This move comes after a Somali National Army Bell 412, piloted by Ugandans, suffered engine failure and crashed. The"
      ]
     },
     {
