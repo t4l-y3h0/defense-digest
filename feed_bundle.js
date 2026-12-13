@@ -32300,6 +32300,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Osinttechnical",
        "u": "https://x.com/Osinttechnical/status/2131127108454039677"
+      },
+      {
+       "t": "manniefabian",
+       "u": "https://x.com/manniefabian/status/2132098051820949951"
+      },
+      {
+       "t": "AmiRojkes",
+       "u": "https://x.com/AmiRojkes/status/2132089030372413836"
       }
      ],
      "geo": {
@@ -32329,6 +32337,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "item: Prime Ministership · rep_date: 2026-12-10",
        "specs_he": "מערכת/פרויקט: Prime Ministership · דיווח: 2026-12-10"
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-1500"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "Former IDF Chief of Staff Gadi Eisenkot has been officially sworn in as Prime Minister following a Knesset vote, replacing Benjamin Netanyahu.",
+      "Prime Minister Gadi Eisenkot has appointed Rear Admiral Amir Farhi as his new Military Secretary, replacing Major General Guy Markizeno. The appointment was coordinated with Defense Minister Avigdor Liberman and IDF leadership amid key strategic transition steps.",
+      "Prime Minister Gadi Eisenkot formally selected Rear Adm. Amir Farhi to serve as Military Secretary to the Prime Minister, succeeding Maj. Gen. Guy Markizeno, who served under the prior administration. Eisenkot notified Defense Minister Avigdor Liberman and IDF"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Prime Minister Gadi Eisenkot Appoints Rear Adm. Amir Farhi as Military Secretary",
+        "he": "ראש הממשלה גדי איזנקוט מינה את תא״ל אמיר פרחי למזכירו הצבאי"
+       },
+       "t": "manniefabian",
+       "edition": "2026-12-13-1500"
       }
      ]
     },
