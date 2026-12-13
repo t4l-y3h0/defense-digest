@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0300",
+ "updated_at": "2026-12-13-0400",
  "dates": [
+  "2026-12-13-0400",
   "2026-12-13-0300",
   "2026-12-13-0200",
   "2026-12-13-0100",
@@ -9466,6 +9467,231 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-0400": {
+   "date": "2026-12-13",
+   "slot": "0400",
+   "wstart": "2026-12-13T01:05:00Z",
+   "wend": "2026-12-13T02:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Internal security instability in Israel following political transition protests.",
+      "New imagery confirms status of Chinese deep-sea research vessel Tan Suo Yi Hao."
+     ],
+     "he": [
+      "חוסר יציבות ביטחונית פנימית בישראל בעקבות הפגנות על רקע חילופי שלטון.",
+      "תיעוד חדש מאשר את הסטטוס של כלי השיט הסיני למחקר מעמקים Tan Suo Yi Hao."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Research",
+     "typeHe": "מחקר ימי",
+     "h": {
+      "en": "Imagery Confirms Status of Chinese Deep-Sea Research Vessel Tan Suo Yi Hao",
+      "he": "תיעוד מאשר את הסטטוס של כלי השיט הסיני למחקר מעמקים Tan Suo Yi Hao"
+     },
+     "s": {
+      "en": "New photographic evidence clarifies the operational status of the Chinese deep-sea research vessel Tan Suo Yi Hao. The imagery confirms long-standing reports regarding the vessel's deployment profile.",
+      "he": "תיעוד מצולם חדש מבהיר את הסטטוס המבצעי של כלי השיט הסיני למחקר מעמקים Tan Suo Yi Hao. התמונות מאשרות דיווחים ממושכים בנוגע לפרופיל הפריסה של הכלי."
+     },
+     "what": {
+      "en": "Open-source intelligence analysts have circulated verified imagery of the Tan Suo Yi Hao, a specialized Chinese deep-sea research vessel. The photos provide visual confirmation of the vessel's current configuration and presence, countering speculation regarding its recent activity.",
+      "he": "אנליסטים של מודיעין ממקורות גלויים (OSINT) הפיצו תיעוד מאומת של Tan Suo Yi Hao, כלי שיט סיני ייעודי למחקר מעמקים. התמונות מספקות אישור ויזואלי לתצורה הנוכחית של הכלי ולנוכחותו, ובכך מפריכות השערות בנוגע לפעילותו האחרונה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Tan Suo Yi Hao Research Vessel",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-12-13",
+      "en": "item: Tan Suo Yi Hao Research Vessel · rep_date: 2026-12-13",
+      "he": "פריט: כלי שיט למחקר Tan Suo Yi Hao · תאריך דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The vessel is frequently monitored for its potential dual-use capabilities in underwater mapping and seabed surveillance, which are critical for submarine warfare and maritime domain awareness.",
+      "he": "הכלי נמצא במעקב תדיר בשל יכולותיו הדו-שימושיות הפוטנציאליות במיפוי תת-ימי וניטור קרקעית הים, שהם קריטיים ללוחמה נגד צוללות ולמודעות למרחב הימי."
+     },
+     "israel": {
+      "en": "While not directly involving Israel, Chinese maritime expansion and dual-use research platforms are monitored by Israeli intelligence for their impact on global maritime security.",
+      "he": "אף שאין מעורבות ישירה, ההתפשטות הימית הסינית ופלטפורמות המחקר הדו-שימושיות נמצאות במעקב של גורמי המודיעין הישראלי בשל השפעתן על הביטחון הימי הגלובלי."
+     },
+     "src": [
+      {
+       "t": "CollinSLKoh via X",
+       "u": "https://x.com/CollinSLKoh/status/2131927613379908030"
+      }
+     ],
+     "geo": {
+      "lat": 18.25,
+      "lng": 109.5,
+      "label_en": "South China Sea",
+      "label_he": "ים סין הדרומי"
+     },
+     "photo_url": "",
+     "photo_outlet": "X",
+     "photo_credit_en": "Photo: CollinSLKoh via X",
+     "photo_credit_he": "תמונה: CollinSLKoh דרך X",
+     "photo_caption_en": "Tan Suo Yi Hao research vessel.",
+     "photo_caption_he": "כלי השיט למחקר Tan Suo Yi Hao.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-0400__d1",
+       "name_en": "Tan Suo Yi Hao Research Vessel",
+       "name_he": "Tan Suo Yi Hao Research Vessel (מחקר ימי)",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Tan Suo Yi Hao Research Vessel · rep_date: 2026-12-13",
+       "specs_he": "פריט: כלי שיט למחקר Tan Suo Yi Hao · תאריך דיווח: 2026-12-13"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Internal Security",
+     "typeHe": "ביטחון פנים",
+     "h": {
+      "en": "Violent Clashes Erupt in Tel Aviv Amid Political Transition Protests",
+      "he": "עימותים אלימים בתל אביב על רקע הפגנות בעקבות חילופי שלטון"
+     },
+     "s": {
+      "en": "Large-scale protests and violent clashes between demonstrators and police occurred in Tel Aviv today. The unrest follows political tensions surrounding the transition of power from Benjamin Netanyahu.",
+      "he": "הפגנות רחבות היקף ועימותים אלימים בין מפגינים למשטרה התרחשו היום בתל אביב. אי-השקט מגיע על רקע מתיחות פוליטית סביב חילופי השלטון של בנימין נתניהו."
+     },
+     "what": {
+      "en": "Protests escalated into violence in Tel Aviv, resulting in injuries to police officers. The demonstrations were reportedly fueled by rhetoric from former security minister Itamar Ben Gvir, following the departure of Benjamin Netanyahu from the premiership.",
+      "he": "ההפגנות בתל אביב הסלימו לאלימות, שהובילה לפציעת שוטרים. על פי הדיווחים, ההפגנות לובו על ידי רטוריקה של השר לביטחון לאומי לשעבר איתמר בן גביר, בעקבות סיום כהונתו של בנימין נתניהו כראש ממשלה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "N/A",
+      "val": "N/A",
+      "deal_date": "N/A",
+      "rep_date": "2026-12-13",
+      "en": "rep_date: 2026-12-13",
+      "he": "דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Internal security instability in Israel impacts the operational readiness of security forces and the focus of the defense establishment during a sensitive political transition.",
+      "he": "חוסר יציבות ביטחונית פנימית בישראל משפיע על המוכנות המבצעית של כוחות הביטחון ועל סדר העדיפויות של מערכת הביטחון בתקופת מעבר פוליטית רגישה."
+     },
+     "israel": {
+      "en": "This event directly concerns the internal security of the State of Israel and the stability of its law enforcement agencies.",
+      "he": "אירוע זה נוגע ישירות לביטחון הפנים של מדינת ישראל וליציבות גופי אכיפת החוק שלה."
+     },
+     "src": [
+      {
+       "t": "sentdefender via X",
+       "u": "https://x.com/sentdefender/status/2131925968138936464"
+      }
+     ],
+     "geo": {
+      "lat": 32.08,
+      "lng": 34.78,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZYemxgW4AAcmqz.jpg",
+     "photo_outlet": "X",
+     "photo_credit_en": "Photo: sentdefender via X",
+     "photo_credit_he": "תמונה: sentdefender דרך X",
+     "photo_caption_en": "Former security minister Itamar Ben Gvir during protests in Tel Aviv.",
+     "photo_caption_he": "השר לביטחון לאומי לשעבר איתמר בן גביר במהלך ההפגנות בתל אביב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-0400__d2",
+       "name_en": "Internal Security",
+       "name_he": "Internal Security (ביטחון פנים)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "rep_date: 2026-12-13",
+       "specs_he": "דיווח: 2026-12-13"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential escalation of civil unrest in Israel.",
+     "Track further movements of Tan Suo Yi Hao in the South China Sea.",
+     "Assess impact of political transition on IDF command continuity.",
+     "Observe regional reactions to Israeli internal political developments."
+    ],
+    "he": [
+     "מעקב אחר הסלמה אפשרית של אי-שקט אזרחי בישראל.",
+     "מעקב אחר תנועות נוספות של Tan Suo Yi Hao בים סין הדרומי.",
+     "הערכת השפעת חילופי השלטון על רציפות הפיקוד בצה״ל.",
+     "צפייה בתגובות אזוריות להתפתחויות הפוליטיות הפנימיות בישראל."
+    ]
+   },
+   "edition_key": "2026-12-13-0400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HZYemxgW4AAcmqz.jpg",
+     "outlet": "X",
+     "caption_en": "Former security minister Itamar Ben Gvir during protests in Tel Aviv.",
+     "caption_he": "השר לביטחון לאומי לשעבר איתמר בן גביר במהלך ההפגנות בתל אביב.",
+     "credit_en": "Photo: sentdefender via X",
+     "credit_he": "תמונה: sentdefender דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Protest scene in Israel featuring Itamar Ben-Gvir",
+     "context_reason": "The image depicts a political figure and crowd dynamics directly related to the civil unrest and political transition protests described in the story.",
+     "dimensions": "624x383",
+     "local_src": "img/2026-12-13-0400/D2.jpg"
+    }
+   }
+  },
   "2026-12-13-0300": {
    "date": "2026-12-13",
    "slot": "0300",
