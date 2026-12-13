@@ -11124,6 +11124,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/israel-uncovers-syria-arms-smuggling-ring-involving-soldiers/"
+      },
+      {
        "t": "Mannie Fabian",
        "u": "https://x.com/manniefabian/status/2132045276521124243"
       }
@@ -11144,6 +11148,18 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-2000"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "Israeli authorities dismantled a major weapons smuggling ring that utilized IDF soldiers to transport arms across the Syrian border into Israel. The joint operation revealed that soldiers exploited their operational access to facilitate the illicit transfers.",
+      "Israeli security forces dismantled a smuggling ring that utilized IDF soldiers to transport rifles and grenades from Syria. The operation involved family members and exploited military access to border zones.",
+      "A joint Shin Bet and Israel Police investigation revealed that a father and his two soldier sons facilitated the movement of weapons, including RPGs, from Syria into Israel. The soldiers used their operational access and military vehicles to bypass security ch"
+     ],
      "systems": [
       {
        "id": "sys-2026-12-13-1200__c1",
@@ -205013,7 +205029,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Participants: IAF 120th Squadron ('Desert Giants') Boeing 707 Re'em tanker & Hellenic Air Force F-16s (up to 30 jets reported by To Vima) • Area: Greek airspace / south of Crete • Focus: Long-range mission aerial refueling • Announced: 2026-11-18T17:39Z.",
-      "he": "משתתפים: טייסת 120 ('ענקי המדבר') עם מתדלק בואינג 707 'ראם' ומטוסי F-16 של חיל האוויר היווני (עד 30 מטוסים לפי To Vima) • גזרה: שמי יוון ומדרום לכרתים • מיקוד: תדלוק אווירי למבצעים ארוכי-טווח • פרסום: ‪18.11.2026‬."
+      "he": "משתתפים: טייסת 120 ('ענקי המדבר') עם מתדלק בואינג 707 'ראם' ומטוסי F-16 של חיל האוויר היווני (עד 30 מטוסים לפי To Vima) • גזרה: שמי יוון ומדרום לכרתים • מיקוד: תדלוק אווירי למבצעים ארוכי-טווח • פרסום: ‪18.11.2026‬.",
+      "item": "Joint Naval Drill"
      },
      "why": {
       "en": "Demonstrates high-tempo Eastern Mediterranean tanker-fighter interoperability while validating long-range force-projection readiness for both air forces ahead of Israel's eventual KC-46A transition.",
@@ -205029,6 +205046,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.idf.il/355626"
       },
       {
+       "t": "To Vima",
+       "u": "https://www.tovima.com/politics/greece-israel-air-forces-in-large-scale-exercise-south-of-crete/"
+      },
+      {
        "t": "X (@IAFsite)",
        "u": "https://x.com/IAFsite/status/2123110953646448841"
       },
@@ -205037,8 +205058,8 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://x.com/idfonline/status/2123108886223761908"
       },
       {
-       "t": "To Vima",
-       "u": "https://www.tovima.com/politics/greece-israel-air-forces-in-large-scale-exercise-south-of-crete/"
+       "t": "manniefabian",
+       "u": "https://x.com/manniefabian/status/2132171534680666410"
       }
      ],
      "note": {
@@ -205063,6 +205084,29 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Participants: IAF 120th Squadron ('Desert Giants') Boeing 707 Re'em tanker & Hellenic Air Force F-16s (up to 30 jets reported by To Vima) • Area: Greek airspace / south of Crete • Focus: Long-range mission aerial refueling • Announced: 2026-11-18T17:39Z.",
        "specs_he": "משתתפים: טייסת 120 ('ענקי המדבר') עם מתדלק בואינג 707 'ראם' ומטוסי F-16 של חיל האוויר היווני (עד 30 מטוסים לפי To Vima) • גזרה: שמי יוון ומדרום לכרתים • מיקוד: תדלוק אווירי למבצעים ארוכי-טווח • פרסום: ‪18.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-2000"
+     ],
+     "_all_countries": [
+      "gr",
+      "il"
+     ],
+     "_merged_facts": [
+      "The IDF announced Nov 18 that an IAF 120th Squadron Boeing 707 'Re'em' tanker completed joint long-range aerial refueling drills over Greece and south of Crete with up to 30 Hellenic Air Force F-16 fighter jets.",
+      "The Israeli Navy participated in a multinational naval exercise in the Mediterranean alongside the Hellenic Navy. The drill featured missile boats and patrol vessels from the 916th Squadron.",
+      "The exercise, held last week in the Mediterranean, included tactical maneuvers and coordination drills between Israeli missile boats and the Hellenic Navy. The 916th Patrol Squadron played a central role in the maritime security scenarios."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Israeli Navy Conducts Joint Multinational Drill with Hellenic Navy",
+        "he": "חיל הים הישראלי קיים תרגיל רב-לאומי משותף עם הצי היווני."
+       },
+       "t": "manniefabian",
+       "edition": "2026-12-13-2000"
       }
      ]
     },
