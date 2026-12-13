@@ -100860,6 +100860,10 @@
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194868-russian-drone-strikes-shopping-centre-car-park-in-sumy-injuring-two-people.html"
       }
      ],
      "geo": {
@@ -100889,12 +100893,35 @@
      "photo_caption_he": "נזק לתשתיות בעקבות תקיפה רוסית באוקראינה.",
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "Key specifications as reported in cited sources."
+      "he": "Key specifications as reported in cited sources.",
+      "item": "Drone Strike"
      },
      "note": {
       "en": "CONFLICT — Verified via cited open source(s).",
       "he": "CONFLICT — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-14-0100"
+     ],
+     "_all_countries": [
+      "ua"
+     ],
+     "_merged_facts": [
+      "Russian forces launched a series of strikes across Ukraine, damaging a dam in Kaniv and causing civilian casualties in Sumy and Kremenchuk.",
+      "Russian forces struck a shopping center car park in Sumy with a drone, resulting in two civilian injuries.",
+      "The attack on civilian infrastructure in Sumy highlights the ongoing threat posed by Russian loitering munitions to Ukrainian urban centers."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Russian drone strike in Sumy",
+        "he": "בקצרה: תקיפת כטב״ם רוסית בסומי."
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-14-0100"
+      }
+     ]
     }
    ],
    "runnotes": {
