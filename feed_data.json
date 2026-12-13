@@ -25043,10 +25043,11 @@
      },
      "photo_url": "https://pbs.twimg.com/media/HZP3WUAWUAAsumf.jpg",
      "photo_outlet": "IDF Official Website",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-13-0600",
-      "2026-12-13-0700"
+      "2026-12-13-0700",
+      "2026-12-13-0800"
      ],
      "_all_countries": [
       "il"
@@ -25064,6 +25065,14 @@
        },
        "t": "idfonline",
        "edition": "2026-12-13-0700"
+      },
+      {
+       "h": {
+        "en": "IDF Launches Multi-Domain Exercise in Northern Israel",
+        "he": "צה״ל פתח בתרגיל רב-זרועי במרחב הצפון"
+       },
+       "t": "idfonline",
+       "edition": "2026-12-13-0800"
       }
      ],
      "systems": [
