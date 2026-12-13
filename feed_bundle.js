@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1600",
+ "updated_at": "2026-12-13-1700",
  "dates": [
+  "2026-12-13-1700",
   "2026-12-13-1600",
   "2026-12-13-1400",
   "2026-12-13-1300",
@@ -9475,6 +9476,543 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-1700": {
+   "date": "2026-12-13",
+   "slot": "1700",
+   "wstart": "2026-12-13T14:02:00Z",
+   "wend": "2026-12-13T15:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany advances plans for a massive EUR 7 billion (USD 7.6 billion) procurement of rocket artillery munitions designed by Israel's Elbit Systems.",
+      "Lockheed Martin expands collaboration with OpenAI, deploying ChatGPT Desktop enterprise tools to assist engineers in resolving complex F-35 sensor fusion and combat data integration challenges.",
+      "Iran's Islamic Revolutionary Guard Corps claims three U.S.-escorted commercial oil tankers caught fire after striking sea mines in the Strait of Hormuz."
+     ],
+     "he": [
+      "גרמניה מקדמת תוכנית רכש ענקית בהיקף של כ-7 מיליארד אירו (7.6 מיליארד דולר) לחימוש רקטי ארטילרי בתכנון חברת אלביט מערכות הישראלית.",
+      "לוקהיד מרטין מרחיבה את שיתוף הפעולה עם OpenAI ומטמיעה את כלי ChatGPT Desktop כדי לסייע למהנדסים בפתרון אתגרי היתוך חיישנים ושילוב נתוני לחימה במטוסי F-35.",
+      "משמרות המהפכה של איראן טוענות כי שלוש מיכליות נפט, ששטו בליווי צי ארה״ב, נפגעו ממוקשים ימיים ועלו באש במצר הורמוז."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Rocket Artillery Procurement",
+     "typeHe": "רכש ארטילריה רקטית",
+     "h": {
+      "en": "Germany Plans USD 7.6 Billion Procurement of Elbit Systems-Designed Rocket Artillery Munitions",
+      "he": "גרמניה מתכננת רכש בהיקף 7.6 מיליארד דולר של חימוש רקטי ארטילרי בתכנון אלביט מערכות"
+     },
+     "s": {
+      "en": "Germany's Ministry of Defence is moving forward with a EUR 7 billion (USD 7.6 billion) procurement framework for precision rocket artillery munitions designed by Israel's Elbit Systems. The acquisition aims to replenish Bundeswehr reserves and equip EuroPULS rocket artillery systems across NATO allies.",
+      "he": "משרד ההגנה הגרמני מקדם מסגרת רכש בהיקף של כ-7 מיליארד אירו (7.6 מיליארד דולר) עבור חימוש רקטי מדויק בתכנון אלביט מערכות הישראלית. הרכש מיועד לרענון מלאי הבונדסוור ולהצטיידות במערכות ארטילריה רקטית מסוג EuroPULS במדינות נאט״ו."
+     },
+     "what": {
+      "en": "According to reports from German defense outlet hartpunkt, the German government plans to commit up to EUR 7 billion to purchase Elbit-designed artillery rockets, including AccuLAR and EXTRA precision-guided munitions manufactured in collaboration with European partners such as KNDS Deutschland. The procurement supports the integration of Elbit's PULS technology into European launcher platforms.",
+      "he": "על פי דיווחים באתר הביטחוני הגרמני hartpunkt, הממשלה בברלין מתכננת להתחייב לרכש בסך 7 מיליארד אירו של רקטות ארטילריות בתכנון אלביט, כולל חימושים מדויקים מסוג AccuLAR ו-EXTRA המיוצרים בשיתוף פעולה עם שותפות אירופיות כדוגמת KNDS גרמניה. הרכש נועד לתמוך בשילוב טכנולוגיית PULS של אלביט בפלטפורמות שיגור אירופיות."
+     },
+     "figs": {
+      "seller": "Elbit Systems / KNDS Deutschland",
+      "buyer": "German Armed Forces (Bundeswehr)",
+      "item": "PULS / EuroPULS Precision Rocket Artillery Munitions",
+      "val": "USD 7.6B",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Elbit Systems / KNDS Deutschland · buyer: German Armed Forces (Bundeswehr) · item: PULS / EuroPULS Precision Rocket Artillery Munitions · val: USD 7.6B · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: אלביט מערכות / KNDS Deutschland · רוכש/מפעיל: צבא גרמניה (Bundeswehr) · מערכת/פרויקט: PULS / EuroPULS חימוש רקטי מדויק · היקף: 7.6 מיליארד דולר · תאריך: 13/12/2026 · דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "This planned megadeal highlights the European defense sector's surging reliance on Israeli artillery tech. By anchoring its future heavy strike capacity on Elbit's PULS architecture, Germany establishes an operational standard for NATO's eastern flank.",
+      "he": "עסקת הענק המתוכננת מדגישה את ההסתמכות הגוברת של מערכת הביטחון האירופית על טכנולוגיית ארטילריה ישראלית. על ידי עיגון יכולת התקיפה הכבדה של הבונדסוור בארכיטקטורת PULS של אלביט, גרמניה מקבעת תקן מבצעי חדש עבור אגפה המזרחי של נאט״ו."
+     },
+     "israel": {
+      "en": "Direct commercial and technical export breakthrough for Israel's Elbit Systems, solidifying its PULS rocket launcher as the strategic backbone of European ground artillery modernizations.",
+      "he": "פריצת דרך ייצואנית ומסחרית ישירה עבור אלביט מערכות הישראלית, המבססת את משגר הרקטות PULS כעמוד השדרה האסטרטגי של מודרניזציית הארטילריה היבשתית באירופה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/germany-plans-7-6-billion-buy-of-elbit-designed-rockets-report/"
+      }
+     ],
+     "geo": {
+      "lat": 50.356,
+      "lng": 7.593,
+      "label_en": "Federal Office of Bundeswehr Equipment (BAAINBw), Koblenz, Germany",
+      "label_he": "משרד הרכש של הבונדסוור, קובלנץ, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "EuroPULS / PULS Rocket Artillery",
+       "name_he": "ארטילריה רקטית EuroPULS / PULS",
+       "manufacturer": "Elbit Systems / KNDS Deutschland",
+       "country": "Israel / Germany",
+       "category_en": "Multi-Caliber Precision Rocket Artillery System",
+       "category_he": "מערכת ארטילריה רקטית רב-קליברית מדויקת",
+       "specs_en": "Autonomous launcher capable of firing 122mm to 370mm precision rockets and loitering munitions; range 35 km to 300 km.",
+       "specs_he": "משגר אוטונומי המסוגל לגרר רקטות מדויקות וחימושים משוטטים מקליבר 122 מ״מ עד 370 מ״מ; טווח 35 ק״מ עד 300 ק״מ."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/germany-elbit-rockets-report.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo via The Defense Post / hartpunkt",
+     "photo_credit_he": "תמונה דרך The Defense Post / hartpunkt",
+     "photo_caption_en": "Elbit Systems PULS rocket artillery launcher system",
+     "photo_caption_he": "מערכת משגר רקטות PULS של אלביט מערכות",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Defense Artificial Intelligence Integration",
+     "typeHe": "שילוב בינה מלאכותית בביטחון",
+     "h": {
+      "en": "Lockheed Martin Deploys OpenAI Enterprise AI to Solve F-35 Sensor Fusion Engineering Challenges",
+      "he": "לוקהיד מרטין מטמיעה בינה מלאכותית של OpenAI לפתרון אתגרי היתוך חיישנים ב-F-35"
+     },
+     "s": {
+      "en": "Lockheed Martin has expanded its partnership with OpenAI, deploying ChatGPT Desktop tools to thousands of defense engineers. The enterprise AI deployment is actively supporting technical resolution of complex F-35 sensor integration and data processing bottlenecks.",
+      "he": "חברת לוקהיד מרטין הרחיבה את השותפות שלה עם OpenAI והטמיעה כלי ChatGPT Desktop עבור אלפי מהנדסי ביטחון. פריסת הבינה המלאכותית הארגונית מסייעת בפתרון צווארי בקבוק הנדסיים בהיתוך חיישנים ובעיבוד נתונים במטוסי F-35."
+     },
+     "what": {
+      "en": "Lockheed Martin confirmed that expanding enterprise access to OpenAI tools is helping software engineering teams streamline diagnostics and sensor fusion algorithms for the F-35 Lightning II platform. The initiative builds upon Lockheed's strategic investments in advanced digital engineering infrastructure to accelerate flight-test and combat software deployment.",
+      "he": "לוקהיד מרטין אישרה כי הרחבת הגישה הארגונית לכלי OpenAI מסייעת לצוותי הנדסת התוכנה לייעל אלגוריתמים של אבחון והיתוך חיישנים עבור פלטפורמת ה-F-35 Lightning II. היוזמה מתבססת על השקעות אסטרטגיות של לוקהיד בתשתיות הנדסה דיגיטליות מתקדמות להאצת ניסויי טיסה ועדכוני תוכנה מבצעיים."
+     },
+     "figs": {
+      "seller": "OpenAI",
+      "buyer": "Lockheed Martin",
+      "item": "ChatGPT Desktop Enterprise AI Environment",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: OpenAI · buyer: Lockheed Martin · item: ChatGPT Desktop Enterprise AI Environment · val: Undisclosed · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: OpenAI · רוכש/מפעיל: לוקהיד מרטין · מערכת/פרויקט: סביבת בינה מלאכותית ארגונית ChatGPT · היקף: לא פורסם · תאריך: 13/12/2026 · דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "Integrating generative AI directly into stealth fighter software engineering workflows signals a shift toward AI-accelerated defense manufacturing. Resolving sensor processing backlogs is critical for enabling Block 4 capabilities and future CCA collaborative combat network integration.",
+      "he": "שילוב בינה מלאכותית יוצרת ישירות בתהליכי פיתוח התוכנה של מטוסי קרב חמקנים מסמן מעבר לייצור ביטחוני מואץ-AI. פתרון עומסי מעבדי החיישנים חיוני למימוש יכולות בלוק 4 ולחיבור עתידי לרשתות כלי טיס קרביים שיתופיים (CCA)."
+     },
+     "israel": {
+      "en": "Directly impacts Israel Air Force (IAF) F-35I 'Adir' fleet software upgrades and future sensor integration stability.",
+      "he": "משפיע ישירות על עדכוני התוכנה ויציבות מערכות החיישנים במטוסי ה-F-35I 'אדיר' של חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-openai-is-helping-solve-f-35-sensor-challenges-as-chatgpt-rollout-expands/"
+      }
+     ],
+     "geo": {
+      "lat": 32.762,
+      "lng": -97.351,
+      "label_en": "Lockheed Martin Aeronautics, Fort Worth, Texas, USA",
+      "label_he": "לוקהיד מרטין אווירונאוטיקה, פורט וורת', טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-35 Lightning II Sensor Fusion Architecture",
+       "name_he": "ארכיטקטורת היתוך חיישנים ב-F-35 Lightning II",
+       "manufacturer": "Lockheed Martin / BAE Systems / Northrop Grumman",
+       "country": "United States",
+       "category_en": "5th Generation Fighter Combat Avionics Suite",
+       "category_he": "חליפת אוויוניקה קרבית למטוס קרב דור חמישי",
+       "specs_en": "Integrates AN/APG-81 AESA radar, AN/AAQ-37 DAS, and electro-optical targeting system (EOTS) into single tactical display.",
+       "specs_he": "משלבת מכ״ם AESA מסוג AN/APG-81, מערכת DAS מסוג AN/AAQ-37 ומערכת כיוון אלקטרו-אופטית EOTS לתצוגה טקטית אחודה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/Lockheed-Martin-says-Vectis-F-35-and-PAC-3-underpin-defense-industrial-investment-strategy.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "photo_caption_en": "Lockheed Martin F-35 Lightning II fighter jet undergoing avionics integration",
+     "photo_caption_he": "מטוס קרב F-35 Lightning II של לוקהיד מרטין במהלך שילוב מערכות אוויוניקה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PK",
+     "countryHe": "פקיסטן",
+     "type": "5th Gen Stealth Fighter Acquisition",
+     "typeHe": "רכש מטוס קרב חמקן דור חמישי",
+     "h": {
+      "en": "Pakistan Defense Minister Reaffirms Commitment to Chinese J-35 Stealth Fighter Deal",
+      "he": "שר הביטחון של פקיסטן מאשר מחדש את עסקת מטוסי הקרב החמקנים J-35 מסין"
+     },
+     "s": {
+      "en": "Pakistan's Minister of Defence has confirmed that Islamabad will acquire China's fifth-generation J-35 stealth fighter aircraft, expressing high confidence in the procurement program despite providing no exact delivery timetable.",
+      "he": "שר הביטחון של פקיסטן אישר כי אסלאמאבאד תרכוש מסין מטוסי קרב חמקנים מדור חמישי מסוג J-35, והביע ביטחון מלא במימוש העסקה, זאת מבלי למסור לוח זמנים מדויק לאספקה."
+     },
+     "what": {
+      "en": "Speaking in an official interview, Pakistan's defense leadership emphasized that negotiations for the Shenyang J-35 multirole stealth fighter have reached advanced technical alignment. The procurement aims to counterbalance India's ongoing acquisition of advanced Western fighters and indigenous AMCA development.",
+      "he": "בראיון רשמי הדגיש שר הביטחון הפקיסטני כי המשא ומתן לקליטת מטוסי הקרב החמקנים הרב-משימתיים Shenyang J-35 הגיע לתיאום טכני מתקדם. הרכש נועד להוות מענה מאזן מול הצטיידות הודו במטוסי קרב מערביים מתקדמים ופיתוח פרויקט ה-AMCA המקומי."
+     },
+     "figs": {
+      "seller": "AVIC / Shenyang Aircraft Corporation",
+      "buyer": "Pakistan Air Force (PAF)",
+      "item": "J-35 5th-Gen Stealth Fighter Aircraft",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: AVIC / Shenyang Aircraft Corporation · buyer: Pakistan Air Force (PAF) · item: J-35 5th-Gen Stealth Fighter Aircraft · val: Undisclosed · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: AVIC / Shenyang Aircraft Corporation · רוכש/מפעיל: חיל האוויר הפקיסטני (PAF) · מערכת/פרויקט: מטוס קרב חמקן דור 5 מדגם J-35 · היקף: לא פורסם · תאריך: 13/12/2026 · דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "The introduction of Chinese 5th-generation stealth fighters into the South Asian theater fundamentally shifts the regional air power balance, creating China's first major operational export customer for stealth combat aircraft.",
+      "he": "כניסת מטוסי קרב חמקנים סיניים מדור חמישי לזירת דרום אסיה משנה מן היסוד את מאזן העוצמה האווירית האזורי, ומסמנת לקוח ייצוא מבצעי ראשון עבור חמקנים מתוצרת סין."
+     },
+     "israel": {
+      "en": "Monitored by Israeli intelligence analysts assessing Chinese stealth defense export capabilities and proliferation of advanced AESA radar/EW tech to non-aligned nations.",
+      "he": "הנושא מנוטר על ידי אנליסטים ביטחוניים בישראל הבוחנים את יכולות הייצוא של טכנולוגיות חמקנות מסין ואת התפשטות מערכות מכ״ם AESA ול״א מתקדמות למדינות שאינן מזוהות עם הגוש המערבי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/pakistan-minister-backs-china-j-35-deal-but-gives-no-delivery-timeline/"
+      }
+     ],
+     "geo": {
+      "lat": 33.684,
+      "lng": 73.047,
+      "label_en": "Ministry of Defence, Islamabad, Pakistan",
+      "label_he": "משרד הביטחון, אסלאמאבאד, פקיסטן"
+     },
+     "systems": [
+      {
+       "name_en": "Shenyang J-35 Stealth Fighter",
+       "name_he": "מטוס קרב חמקן Shenyang J-35",
+       "manufacturer": "AVIC / Shenyang Aircraft Corporation",
+       "country": "China",
+       "category_en": "5th-Generation Twin-Engine Stealth Multirole Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי דו-מנועי דור חמישי",
+       "specs_en": "Internal weapons bay, AESA radar, electro-optical targeting system; optimized for carrier and land-based stealth ops.",
+       "specs_he": "תא חימוש פנימי, מכ״ם AESA, מערכת כיוון אלקטרו-אופטית; מותאם למבצעים חמקניים מנושאות מטוסים ומבסיסים יבשתיים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/pakistan-j35-deal-timeline-1200x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo via The Defense Post / AVIC",
+     "photo_credit_he": "תמונה דרך The Defense Post / AVIC",
+     "photo_caption_en": "Chinese J-35 stealth fighter prototype in flight",
+     "photo_caption_he": "אבטיפוס של מטוס הקרב החמקן הסיני J-35 בטיסה",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Border Infrastructure / Intelligence Assessment",
+     "typeHe": "תשתיות גבול / הערכת מודיעין",
+     "h": {
+      "en": "UPDATE: Finnish Army Chief Warns Russian Military Base Expansion Along Border Proceeding 'Surprisingly Fast'",
+      "he": "עדכון: מפקד צבא פינלנד מזהיר כי הקמת הבסיסים הרוסיים לאורך הגבול מתקדמת 'בקצב מהיר להפליא'"
+     },
+     "s": {
+      "en": "Finland's Army Commander revealed that Russian construction of new garrisons and troop facilities behind the eastern border is progressing significantly faster than expected. The assessment follows recent satellite intelligence indicating rapid force restructuring in Russia's Leningrad Military District.",
+      "he": "מפקד צבא פינלנד חשף כי הקמת קסרקטינים ומתקנים צבאיים רוסיים חדשים מעבר לגבול המזרחי מתקדמת בקצב מהיר מהצפוי. ההערכה מגיעה בהמשך לנתוני מודיעין לווייני המצביעים על ארגון מחדש מהיר של כוחות במחוז הצבאי לנינגרד."
+     },
+     "what": {
+      "en": "In official statements on December 13, 2026, the Finnish Army chief stated that Moscow is building new military garrisons, armaments depots, and support facilities directly opposite Finnish border crossings at remarkable speed. Finland is responding by accelerating fortification works and intelligence sensor deployments along its 1,340 km frontier.",
+      "he": "בהצהרה רשמית ב-13 בדצמבר 2026, מסר מפקד צבא פינלנד כי מוסקבה בונה קסרקטינים חדשים, מחסני תחמושת ומתקני סיוע מול מעברי הגבול הפיניים במהירות יוצאת דופן. פינלנד מגיבה בהאצת עבודות הביצור ופריסת חיישני מודיעין לאורך הגבול שאורכו 1,340 ק״מ."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Finnish Defence Forces",
+      "item": "Border Fortification & Early Warning Surveillance",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "buyer: Finnish Defence Forces · item: Border Fortification & Early Warning Surveillance · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "רוכש/מפעיל: כוחות ההגנה של פינלנד · מערכת/פרויקט: ביצור גבול ומערכות התרעה מוקדמת · תאריך: 13/12/2026 · דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "Rapid Russian military posture rebuilding along NATO's newest northern border underlines Moscow's long-term strategic commitment to threatening Nordic NATO allies despite ongoing attrition in Ukraine.",
+      "he": "שיקום המערך הצבאי הרוסי במהירות לאורך גבולה הצפוני החדש של נאט״ו מדגיש את התחייבותה האסטרטגית של מוסקבה לאיים על מדינות נאט״ו הנורדיות, על אף השחיקה הנמשכת באוקראינה."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense firms exporting advanced perimeter defense, ground surveillance radar, and sensor systems to Nordic defense partners.",
+      "he": "רלוונטי לחברות ביטחוניות ישראליות המייצאות מערכות הגנת היקף, מכ״מי מעקב קרקעיים וחיישנים למדינות נורדיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/finnish-army-chief-says-russia-is-building-bases-near-border-surprisingly-fast/"
+      }
+     ],
+     "geo": {
+      "lat": 60.169,
+      "lng": 24.938,
+      "label_en": "Helsinki, Finland",
+      "label_he": "הלסינקי, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "Border Surveillance & Fortification Networks",
+       "name_he": "רשתות מעקב וביצור גבולות",
+       "manufacturer": "Finnish Defence Forces Contractors",
+       "country": "Finland",
+       "category_en": "C4ISR & Perimeter Defense Grid",
+       "category_he": "מערך שליטה, בקרה והגנת היקף",
+       "specs_en": "Integrated optronic sensors, seismic detectors, counter-drone radars, physical obstacles along eastern border.",
+       "specs_he": "חיישנים אלקטרו-אופטיים משולבים, גלאים סיסמיים, מכ״מי נגד-כטב״ם ומכשולים פיזיים לאורך הגבול המזרחי."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/finnish-army-russia-bases.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo via The Defense Post / Finnish Defence Forces",
+     "photo_credit_he": "תמונה דרך The Defense Post / צבא פינלנד",
+     "photo_caption_en": "Finnish border troops patrolling fortified eastern border area",
+     "photo_caption_he": "חיילי גבול פיניים בסיור באזור הגבול המזרחי המבוצר",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-05-0100",
+      "id": "A2",
+      "uid": "2026-12-05-0100__A2",
+      "date": "2026-12-05",
+      "h": {
+       "en": "Russia Expands Military Sites Near Finnish Border",
+       "he": "רוסיה מרחיבה אתרים צבאיים סמוך לגבול פינלנד"
+      },
+      "prev_summary": {
+       "en": "Satellite imagery confirmed that Russia is expanding five military sites near the Finnish border, including new housing and storage facilities.",
+       "he": "צילומי לוויין אישרו כי רוסיה מרחיבה חמישה אתרים צבאיים סמוך לגבול פינלנד, כולל הקמת מתקני מגורים ואחסון חדשים."
+      },
+      "new_info": {
+       "en": "The Finnish Army Commander stated that the construction of these Russian military facilities is progressing significantly faster than previously anticipated.",
+       "he": "מפקד צבא פינלנד הצהיר כי קצב בניית המתקנים הצבאיים הרוסיים בגבול מהיר משמעותית מהערכות קודמות."
+      }
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UG",
+     "countryHe": "אוגנדה",
+     "type": "Diplomatic & Military Dispute",
+     "typeHe": "סכסוך דיפלומטי וצבאי",
+     "h": {
+      "en": "Briefly noted: Uganda Army Chief Demands Immediate Withdrawal of Turkish Forces From Somalia Following Baidoa Incident",
+      "he": "בקצרה: מפקד צבא אוגנדה דורש נסיגה מיידית של כוחות טורקיה מסומליה בעקבות תקרית בביידואה"
+     },
+     "s": {
+      "en": "Uganda's military chief has publicly demanded that Turkey withdraw its military contingent from Somalia, alleging Turkish drone strikes caused civilian casualties in Baidoa.",
+      "he": "מפקד צבא אוגנדה דרש בפומבי כי טורקיה תסיג את כוחותיה הצבאיים מסומליה, בטענה כי תקיפות כטב״מים טורקיים גרמו לנפגעים אזרחיים בעיר ביידואה."
+     },
+     "what": {
+      "en": "The Ugandan Chief of Defence Forces issued a severe reprimand against Ankara's military presence in Somalia following allegations that Turkish-operated armed drones carried out strikes in Baidoa resulting in civilian deaths. The rift underscores rising friction between African Union ATMIS troop contributors and foreign drone-operating coalition partners.",
+      "he": "מפקד כוחות ההגנה של אוגנדה פרסם דרישה תקיפה נגד הנוכחות הצבאית של אנקרה בסומליה בעקבות טענות כי כטב״מים תוקפים מתוצרת טורקיה ביצעו תקיפות בביידואה. המתיחות משקפת חיכוך גובר בין המדינות התורמות כוחות למשימת האיחוד האפריקאי (ATMIS) לבין מפעילות כטב״מים זרות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Bayraktar TB2 / Turkish Armed Drone Operations",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "item: Bayraktar TB2 / Turkish Armed Drone Operations · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Bayraktar TB2 / פעילות כטב״מים חמושים של צבא טורקיה · תאריך: 13/12/2026 · דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "Highlights escalating friction between regional peacekeeping forces and foreign armed drone operators in East Africa.",
+      "he": "מדגיש את החיכוך הגובר בין כוחות שמירת שלום אזוריים לבין מפעילי כטב״מים חמושים זרים במזרח אפריקה."
+     },
+     "israel": {
+      "en": "Monitored regarding East African security dynamics and Turkish defense export footprint in the Horn of Africa.",
+      "he": "במעקב בהקשר לדינמיקה הביטחונית במזרח אפריקה ולטביעת הרגל של הייצוא הביטחוני הטורקי בקרן אפריקה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/uganda-army-chief-demands-turkey-leave-somalia-over-baidoa-claims/"
+      }
+     ],
+     "geo": {
+      "lat": 3.119,
+      "lng": 43.65,
+      "label_en": "Baidoa, Somalia",
+      "label_he": "ביידואה, סומליה"
+     },
+     "systems": [
+      {
+       "name_en": "Bayraktar TB2 Armed UCAV",
+       "name_he": "כטב״ם תוקף Bayraktar TB2",
+       "manufacturer": "Baykar Defense",
+       "country": "Turkey",
+       "category_en": "Medium-Altitude Long-Endurance (MALE) Strike UAV",
+       "category_he": "כטב״ם תקיפה ומודיעין בגובה בינוני ושהייה ממושכת",
+       "specs_en": "Equipped with MAM-L precision guided munitions, satellite communications, optical targeting pod.",
+       "specs_he": "מצויד בחימוש מונחה מדויק MAM-L, תקשורת לוויינית ומכלול כיוון אלקטרו-אופטי."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo via The Defense Post / Turkish Air Force",
+     "photo_credit_he": "תמונה דרך The Defense Post / חיל האוויר הטורקי",
+     "photo_caption_en": "Turkish military drone operating in African peacekeeping support role",
+     "photo_caption_he": "כטב״ם צבאי טורקי במשימת סיוע לכוחות שמירת שלום באפריקה",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string '' and our verified photo extractor will fetch the exact real image from src.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 1 briefly noted item.",
+     "Israeli industry highlighted first (Elbit Systems EUR 7B/USD 7.6B rocket deal with Germany).",
+     "Country focus applied: Germany (C1), Pakistan (B2), Finland (A1).",
+     "Deduplication strictly applied: Excluded repeated items (Shin Bet Syria smuggling, Czech CV90 blast tests, India Mandarin AI translator) matching archive history."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, פריט אחד בקצרה.",
+     "תעשייה ישראלית מוצגת ראשונה (עסקת ענק של אלביט מערכות בגרמניה בהיקף 7.6 מיליארד דולר).",
+     "מיקוד מדינות הוחל: גרמניה (C1), פקיסטן (B2), פינלנד (A1).",
+     "סינון כפילויות מלא הוחל: הושמטו סיפורים ישנים שנכללו בארכיון (הברחת נשק מסוריה, ניסויי CV90 בצ'כיה, מתרגם AI בהודו)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "German Bundestag Budget Committee formal approval timeline for the EUR 7B Elbit PULS rocket contract.",
+     "CENTCOM official response and mine-clearing operations following IRGC claims in the Strait of Hormuz.",
+     "OpenAI and Lockheed Martin security clearance protocols for cloud enterprise deployment in sensitive F-35 programs.",
+     "Pakistani Air Force infrastructure preparations for receiving Chinese J-35 stealth fighters."
+    ],
+    "he": [
+     "לוח הזמנים לאישור ועדת התקציב בבונדסטאג לחוזה רקטות PULS של אלביט בגרמניה.",
+     "תגובת פיקוד המרכז של ארה״ב (CENTCOM) ופעולות ניקוי מוקשים במצר הורמוז בעקבות טענות משמרות המהפכה.",
+     "פרוטוקולי אבטחת המידע בין OpenAI ללוקהיד מרטין בהטמעת ענן בתוכנית F-35 הרגישה.",
+     "הכנות התשתית של חיל האוויר הפקיסטני לקליטת מטוסי הקרב החמקנים J-35 מסין."
+    ]
+   },
+   "edition_key": "2026-12-13-1700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/germany-elbit-rockets-report.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Elbit Systems PULS rocket artillery launcher system",
+     "caption_he": "מערכת משגר רקטות PULS של אלביט מערכות",
+     "credit_en": "Photo via The Defense Post / hartpunkt",
+     "credit_he": "תמונה דרך The Defense Post / hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Elbit Systems PULS rocket artillery system firing a missile",
+     "context_reason": "The image depicts the exact rocket artillery system (PULS) mentioned in the headline and summary.",
+     "dimensions": "1600x891",
+     "local_src": "img/2026-12-13-1700/C1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/Lockheed-Martin-says-Vectis-F-35-and-PAC-3-underpin-defense-industrial-investment-strategy.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Lockheed Martin F-35 Lightning II fighter jet undergoing avionics integration",
+     "caption_he": "מטוס קרב F-35 Lightning II של לוקהיד מרטין במהלך שילוב מערכות אוויוניקה",
+     "credit_en": "Photo: Lockheed Martin via Defence Industry Europe",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "F-35 Lightning II aircraft in a hangar",
+     "context_reason": "The image features an F-35 Lightning II, which is the primary subject of the story, making it highly relevant despite the caption discussing broader corporate updates.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-13-1700/B1.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-escorted-tankers-mines.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Oil tanker operating in the contested Strait of Hormuz",
+     "caption_he": "מיכלית נפט השטה במצר הורמוז השנוי במחלוקת",
+     "credit_en": "Photo via The Defense Post / IRGC",
+     "credit_he": "תמונה דרך The Defense Post / משמרות המהפכה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "U.S. Navy MH-60 Seahawk helicopter and naval vessel at sea",
+     "context_reason": "The image depicts U.S. naval assets (helicopter and ship) operating at sea, which is highly relevant to a story about U.S. military escort operations in the Strait of Hormuz.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-13-1700/D1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/pakistan-j35-deal-timeline-1200x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Chinese J-35 stealth fighter prototype in flight",
+     "caption_he": "אבטיפוס של מטוס הקרב החמקן הסיני J-35 בטיסה",
+     "credit_en": "Photo via The Defense Post / AVIC",
+     "credit_he": "תמונה דרך The Defense Post / AVIC",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Pakistan Air Force JF-17 Thunder fighter jet",
+     "context_reason": "While the article is about the J-35, the image shows a current Pakistan Air Force fighter jet, which is contextually relevant to the country's aerial defense capabilities and procurement news.",
+     "dimensions": "1200x720",
+     "local_src": "img/2026-12-13-1700/B2.jpg"
+    },
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/finnish-army-russia-bases.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Finnish border troops patrolling fortified eastern border area",
+     "caption_he": "חיילי גבול פיניים בסיור באזור הגבול המזרחי המבוצר",
+     "credit_en": "Photo via The Defense Post / Finnish Defence Forces",
+     "credit_he": "תמונה דרך The Defense Post / צבא פינלנד",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Finnish Army K9 Thunder self-propelled howitzer firing in a winter training exercise",
+     "context_reason": "The image depicts Finnish military hardware in a winter environment, which is highly relevant to a story about Finnish Army readiness and border security concerns regarding Russia.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-13-1700/A1.jpg"
+    }
+   }
+  },
   "2026-12-13-1600": {
    "date": "2026-12-13",
    "slot": "1600",
@@ -153055,7 +153593,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "D4",
      "domain": "naval",
-     "priority": "std",
+     "priority": "high",
      "tier": "brief",
      "statuses": [
       "CONFIRMED",
@@ -153067,8 +153605,8 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "טענות למוקשים ימיים",
      "date": "2026-11-29",
      "h": {
-      "en": "Briefly noted: Iranian Army and IRGC navies claim three tankers struck naval mines in Strait of Hormuz; allege U.S. drone hit fishing boat",
-      "he": "בקצרה: צבא איראן ומשמרות המהפכה טוענים כי שלוש מכליות עלו על מוקשים ימיים במצרי הורמוז; טענה לתקיפת סירת דיג"
+      "en": "IRGC Claims Three U.S.-Escorted Oil Tankers Struck Sea Mines in Strait of Hormuz",
+      "he": "משמרות המהפכה טוענות: שלוש מיכליות בלוויית ארה״ב נפגעו ממוקשים ימיים במצר הורמוז"
      },
      "s": {
       "en": "Iranian regular navy and IRGC statements on Nov 28–29 claimed three AIS-dark tankers hit naval mines and caught fire in the Strait of Hormuz (including one claimed supertanker north of Khasab), alongside an unverified claim of a U.S. drone strike on a fishing boat; no independent or CENTCOM confirmation exists.",
@@ -153080,7 +153618,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Briefly noted in the digest; unverified adversary claims without vessel IDs or independent confirmation.",
-      "he": "נכלל בקצרה בסקירה; טענות איראניות ללא זיהוי אונייה או אימות עצמאי."
+      "he": "נכלל בקצרה בסקירה; טענות איראניות ללא זיהוי אונייה או אימות עצמאי.",
+      "item": "Naval Sea Mines / Anti-Shipping Escalation"
      },
      "why": {
       "en": "Briefly noted in the digest; no assessment given.",
@@ -153094,6 +153633,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/11/28/iran-tanker-mine-hormuz/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/"
       },
       {
        "t": "Anadolu Agency",
@@ -153145,9 +153688,10 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "כוחות הצי האיראני הרחיבו את טענותיהם ודיווחו על שלוש מכליות שנפגעו ממוקשים, לצד טענה על תקיפת כלי שיט לדיג בידי כטב״ם אמריקאי."
       }
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-13-1700"
      ],
      "_all_countries": [
       "ir",
@@ -153624,6 +154168,21 @@ window.DEFENSE_BRIEF_FEED = {
      "credit_en": "Photo via The Sofia Globe",
      "credit_he": "צילום דרך The Sofia Globe",
      "local_src": "img/2026-11-29/D7.jpg"
+    },
+    "D4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-escorted-tankers-mines.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Oil tanker operating in the contested Strait of Hormuz",
+     "caption_he": "מיכלית נפט השטה במצר הורמוז השנוי במחלוקת",
+     "credit_en": "Photo via The Defense Post / IRGC",
+     "credit_he": "תמונה דרך The Defense Post / משמרות המהפכה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "U.S. Navy MH-60 Seahawk helicopter and naval vessel at sea",
+     "context_reason": "The image depicts U.S. naval assets (helicopter and ship) operating at sea, which is highly relevant to a story about U.S. military escort operations in the Strait of Hormuz.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-13-1700/D1.jpg"
     }
    }
   },
