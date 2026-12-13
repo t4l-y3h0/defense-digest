@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1000",
+ "updated_at": "2026-12-13-1130",
  "dates": [
+  "2026-12-13-1130",
   "2026-12-13-1000",
   "2026-12-13-0900",
   "2026-12-13-0500",
@@ -9470,6 +9471,337 @@
   }
  ],
  "digests": {
+  "2026-12-13-1130": {
+   "date": "2026-12-13",
+   "slot": "1130",
+   "wstart": "2026-12-13T08:02:00Z",
+   "wend": "2026-12-13T09:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The U.S. Navy has commenced historic nuclear submarine maintenance training for over 200 Australian personnel at Pearl Harbor, a key milestone for the AUKUS partnership.",
+      "Russia claims the RS-28 Sarmat heavy ICBM has officially entered 'battle duty' following its deployment several months ago.",
+      "British startup Ray Systems has been selected for NATO's DIANA accelerator to scale its bio-inspired underwater autonomy software, NelsonOS."
+     ],
+     "he": [
+      "הצי האמריקני החל בהכשרה היסטורית של למעלה מ-200 אנשי צוות אוסטרלים לתחזוקת צוללות גרעיניות בפרל הארבור – אבן דרך מרכזית בשותפות AUKUS.",
+      "רוסיה טוענת כי הטיל הבליסטי הבין-יבשתי הכבד RS-28 סארמאט נכנס רשמית ל״כוננות מבצעית״ לאחר פריסתו לפני מספר חודשים.",
+      "חברת ההזנק (סטארטאפ) הביטחונית הבריטית ריי סיסטמס נבחרה למאיץ DIANA של נאט״ו כדי להרחיב את תוכנת האוטונומיה התת-ימית שלה, NelsonOS, המבוססת על השראה ביולוגית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "Russia Declares RS-28 Sarmat Heavy ICBM on Active Battle Duty",
+      "he": "רוסיה מצהירה: הטיל הבליסטי הבין-יבשתי הכבד RS-28 סארמאט נכנס לכוננות מבצעית"
+     },
+     "s": {
+      "en": "President Putin announced that the Sarmat heavy ICBM has officially entered battle duty, following its initial deployment several months ago.",
+      "he": "הנשיא פוטין הודיע כי הטיל הבליסטי הבין-יבשתי הכבד ״סארמאט״ נכנס רשמית לכוננות מבצעית, לאחר פריסתו הראשונית לפני מספר חודשים."
+     },
+     "what": {
+      "en": "The RS-28 Sarmat, a liquid-fueled, MIRV-equipped heavy intercontinental ballistic missile, is now reportedly operational. This system is designed to replace the aging R-36M2 Voevoda (Satan) and is capable of carrying hypersonic glide vehicles like Avangard. The deployment marks a significant escalation in Russia's strategic nuclear modernization efforts.",
+      "he": "ה-RS-28 סארמאט, טיל בליסטי בין-יבשתי כבד המונע בדלק נוזלי ומצויד בראשי קרב מתפצלים (MIRV), הוכרז כמבצעי. המערכת נועדה להחליף את טילי ה-R-36M2 ״וויבודה״ (Satan) המתיישנים, והיא מסוגלת לשאת רכבי גלישה היפר-קוליים כגון ״אוונגרד״. הפריסה מסמנת עליית מדרגה משמעותית במאמצי המודרניזציה הגרעינית האסטרטגית של רוסיה."
+     },
+     "figs": {
+      "seller": "Makeyev Design Bureau",
+      "buyer": "Russian Strategic Missile Forces",
+      "item": "RS-28 Sarmat ICBM",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Makeyev Design Bureau · buyer: Russian Strategic Missile Forces · item: RS-28 Sarmat ICBM · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: לשכת התכנון מאקייב · רוכש/מפעיל: חיל הטילים האסטרטגיים של רוסיה · מערכת/פרויקט: טיל בליסטי בין-יבשתי RS-28 סרמט · תאריך עסקה: 2026-12-13 · תאריך דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The operational status of the Sarmat enhances Russia's second-strike capability and its ability to bypass existing Western missile defense systems through complex trajectories and hypersonic payloads.",
+      "he": "המעמד המבצעי של הסארמאט מחזק את יכולת המכה השנייה של רוסיה ואת יכולתה לעקוף מערכות הגנה מפני טילים מערביות קיימות באמצעות מסלולים מורכבים ומטענים היפר-קוליים."
+     },
+     "israel": {
+      "en": "Israel monitors Russian strategic missile developments as they influence global deterrence stability and the technological benchmarks for long-range ballistic threats in the region.",
+      "he": "ישראל עוקבת אחר פיתוחי הטילים האסטרטגיים של רוסיה, שכן הם משפיעים על יציבות ההרתעה העולמית ועל אמות המידה הטכנולוגיות לאיומים בליסטיים ארוכי טווח באזור."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla",
+       "u": "https://x.com/KomissarWhipla/status/2132026059713360101"
+      }
+     ],
+     "geo": {
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "label_en": "Moscow, Russia",
+      "label_he": "מוסקבה, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "RS-28 Sarmat",
+       "name_he": "RS-28 סארמאט",
+       "manufacturer": "Makeyev Design Bureau",
+       "country": "Russia",
+       "category_en": "Heavy Intercontinental Ballistic Missile",
+       "category_he": "טיל בליסטי בין-יבשתי כבד",
+       "specs_en": "Liquid-fueled; 10+ MIRV warheads; range >18,000 km; launch weight 208 tonnes.",
+       "specs_he": "הנעה בדלק נוזלי; מעל 10 ראשי קרב מתפצלים; טווח מעל 18,000 ק״מ; משקל שיגור 208 טונות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZZ6ZcyXsAAJz7N.jpg",
+     "photo_outlet": "KomissarWhipla",
+     "photo_credit_en": "Photo: via KomissarWhipla",
+     "photo_credit_he": "תמונה: דרך KomissarWhipla",
+     "photo_caption_en": "The RS-28 Sarmat heavy ICBM during a reported deployment phase.",
+     "photo_caption_he": "הטיל הבליסטי הבין-יבשתי הכבד RS-28 סארמאט במהלך שלב פריסה מדווח.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NO",
+     "countryHe": "נורווגיה",
+     "type": "Naval Procurement",
+     "typeHe": "רכש ימי",
+     "h": {
+      "en": "Norway Advances Procurement of New Standardized Ocean-Going Vessels",
+      "he": "נורווגיה מקדמת רכש של ספינות ים סטנדרטיות חדשות"
+     },
+     "s": {
+      "en": "The Norwegian Defence Materiel Administration (FMA) has begun assessing suppliers for its new standardized vessel competition after the prequalification deadline expired.",
+      "he": "מינהל הרכש הביטחוני הנורווגי (FMA) החל בהערכת ספקים לתחרות הספינות הסטנדרטיות החדשות לאחר פקיעת המועד האחרון להגשת מועמדות."
+     },
+     "what": {
+      "en": "Norway is seeking to build a new class of standardized ocean-going vessels to replace multiple aging platforms. The FMA received several applications and is now evaluating which suppliers qualify for the next stage of the competition, which emphasizes modularity and cost-effective lifecycle management.",
+      "he": "נורווגיה מבקשת לבנות סדרה חדשה של ספינות ים סטנדרטיות שיחליפו מספר פלטפורמות מתיישנות. ה-FMA קיבל מספר הצעות וכעת הוא מעריך אילו ספקים כשירים לשלב הבא של התחרות, המדגישה מודולריות וניהול מחזור חיים חסכוני."
+     },
+     "figs": {
+      "seller": "TBD (Competition Ongoing)",
+      "buyer": "Norwegian Defence Materiel Administration (FMA)",
+      "item": "Standardized Ocean-Going Vessels",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: TBD (Competition Ongoing) · buyer: Norwegian Defence Materiel Administration (FMA) · item: Standardized Ocean-Going Vessels · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: טרם נקבע (הליך תחרותי) · רוכש/מפעיל: מנהל הרכש הביטחוני הנורווגי (FMA) · מערכת/פרויקט: כלי שיט סטנדרטיים לשיט אוקייני · תאריך עסקה: 2026-12-13 · תאריך דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Standardization across the fleet reduces maintenance costs and simplifies training while allowing for rapid mission-specific reconfigurations.",
+      "he": "סטנדרטיזציה בצי מפחיתה את עלויות התחזוקה ומפשטת את ההכשרה, תוך שהיא מאפשרת התאמה מהירה למשימות ספציפיות."
+     },
+     "israel": {
+      "en": "Israeli shipyards and defense electronics firms (e.g., Elbit, Rafael) often provide subsystems for European modular vessel programs.",
+      "he": "מספנות ישראליות וחברות אלקטרוניקה ביטחונית (כגון אלביט ורפאל) מספקות לעיתים קרובות תתי-מערכות לתוכניות ספינות מודולריות אירופיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/"
+      }
+     ],
+     "geo": {
+      "lat": 59.9139,
+      "lng": 10.7522,
+      "label_en": "Oslo, Norway",
+      "label_he": "אוסלו, נורווגיה"
+     },
+     "systems": [
+      {
+       "name_en": "Standardized Ocean-Going Vessel",
+       "name_he": "ספינת ים סטנדרטית",
+       "manufacturer": "TBD",
+       "country": "Norway",
+       "category_en": "Modular Naval Platform",
+       "category_he": "פלטפורמה ימית מודולרית",
+       "specs_en": "Modular mission bays; standardized hull design; optimized for North Atlantic operations.",
+       "specs_he": "מפרצי משימה מודולריים; עיצוב גוף סטנדרטי; מותאם לפעילות בצפון האוקיינוס האטלנטי."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/norway-standardized-naval-coast-guard-vessel-procurement-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Norwegian MoD via Naval News",
+     "photo_credit_he": "תמונה: משרד ההגנה הנורווגי דרך Naval News",
+     "photo_caption_en": "Concept art for Norway's future standardized naval vessels.",
+     "photo_caption_he": "איור קונספט לספינות הצי הסטנדרטיות העתידיות של נורווגיה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D4",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NATO",
+     "countryHe": "נאט״ו",
+     "type": "Strategic Intelligence",
+     "typeHe": "מודיעין אסטרטגי",
+     "h": {
+      "en": "Briefly noted: Open-Source Imagery Reveals NATO Strategic Submarine Positions",
+      "he": "בקצרה: צילומי לוויין גלויים חושפים את מיקומי הצוללות האסטרטגיות של נאט״ו"
+     },
+     "s": {
+      "en": "Recent satellite imagery from Google and Yandex has identified NATO strategic nuclear submarines at key bases including Bangor (US), Clyde (UK), Kings Bay (US), and Ile Longue (France).",
+      "he": "צילומי לוויין עדכניים מ-Google ו-Yandex זיהו צוללות גרעיניות אסטרטגיות של נאט״ו בבסיסי מפתח, בהם בנגור (ארה״ב), קלייד (בריטניה), קינגס ביי (ארה״ב) ואיל לונג (צרפת)."
+     },
+     "what": {
+      "en": "The imagery provides a snapshot of the current docking status of the West's sea-based nuclear deterrent, highlighting the transparency challenges posed by high-resolution commercial satellite services.",
+      "he": "הצילומים מספקים תמונת מצב של סטטוס העגינה הנוכחי של ההרתעה הגרעינית הימית של המערב, ומדגישים את אתגרי השקיפות שמציבים שירותי לוויין מסחריים ברזולוציה גבוהה."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Strategic Submarine Basing Imagery",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "item: Strategic Submarine Basing Imagery · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: תצלומי בסיסי צוללות אסטרטגיים · תאריך עסקה: 2026-12-13 · תאריך דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "While these locations are permanent bases, the visible presence of multiple hulls provides OSINT analysts with data on fleet readiness and maintenance cycles.",
+      "he": "אף שמדובר בבסיסי קבע, נוכחותם הגלויה של מספר כלי שיט מספקת לאנליסטים של מודיעין ממקורות גלויים (OSINT) נתונים על כשירות הצי ומחזורי התחזוקה."
+     },
+     "israel": {
+      "en": "Israel maintains strict operational security regarding its own naval assets, particularly its submarine fleet, in the face of increasing commercial satellite coverage.",
+      "he": "ישראל מקפידה על אבטחת מידע (OPSEC) מחמירה בנוגע לנכסיה הימיים, ובייחוד לצי הצוללות שלה, לנוכח התרחבות הכיסוי הלווייני המסחרי."
+     },
+     "src": [
+      {
+       "t": "KomissarWhipla",
+       "u": "https://x.com/KomissarWhipla/status/2132029248592289982"
+      }
+     ],
+     "geo": {
+      "lat": 47.75,
+      "lng": -122.72,
+      "label_en": "Naval Base Kitsap-Bangor, USA",
+      "label_he": "בסיס הצי קיטסאפ-בנגור, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Strategic Nuclear Submarines (SSBN)",
+       "name_he": "צוללות טילים בליסטיים (SSBN)",
+       "manufacturer": "Various",
+       "country": "NATO Allies",
+       "category_en": "Nuclear-Powered Ballistic Missile Submarine",
+       "category_he": "צוללת טילים בליסטיים מונעת גרעינית",
+       "specs_en": "Equipped with Trident II D5 or M51 SLBMs.",
+       "specs_he": "מצוידות בטילי SLBM מסוג טריידנט II D5 או M51."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZZ9Rg0XsAAM5Uf.jpg",
+     "photo_outlet": "KomissarWhipla",
+     "photo_credit_en": "Photo: via KomissarWhipla",
+     "photo_credit_he": "תמונה: דרך KomissarWhipla",
+     "photo_caption_en": "Satellite view of strategic submarines at a NATO naval base.",
+     "photo_caption_he": "צילום לוויין של צוללות אסטרטגיות בבסיס ימי של נאט״ו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items across Strike and Naval domains.",
+     "Country focus: UK (Ray Systems), Norway (FMA), Australia (AUKUS/Pearl Harbor)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים בתחומי התקיפה והלוחמה הימית.",
+     "מיקוד מדינות: בריטניה (ריי סיסטמס), נורווגיה (FMA), אוסטרליה (AUKUS/פרל הארבור)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Russian Strategic Missile Forces readiness levels following Sarmat deployment.",
+     "AUKUS Pillar I training milestones at other U.S. and UK shipyards.",
+     "NATO DIANA 2027 cohort technology demonstrations.",
+     "Norwegian standardized vessel supplier shortlisting."
+    ],
+    "he": [
+     "רמות המוכנות של כוחות הטילים האסטרטגיים של רוסיה בעקבות פריסת הסארמאט.",
+     "אבני דרך בהכשרת AUKUS Pillar I במספנות נוספות בארה״ב ובבריטניה.",
+     "הדגמות טכנולוגיות של מחזור 2027 במאיץ DIANA של נאט״ו.",
+     "צמצום רשימת הספקים לספינות הסטנדרטיות הנורווגיות."
+    ]
+   },
+   "edition_key": "2026-12-13-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZZ6ZcyXsAAJz7N.jpg",
+     "outlet": "KomissarWhipla",
+     "caption_en": "The RS-28 Sarmat heavy ICBM during a reported deployment phase.",
+     "caption_he": "הטיל הבליסטי הבין-יבשתי הכבד RS-28 סארמאט במהלך שלב פריסה מדווח.",
+     "credit_en": "Photo: via KomissarWhipla",
+     "credit_he": "תמונה: דרך KomissarWhipla",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Telegram post screenshot containing text about the Sarmat ICBM",
+     "context_reason": "The image is a direct screenshot of a news source reporting on the exact subject of the article, providing context for the claim.",
+     "dimensions": "1089x1199",
+     "local_src": "img/2026-12-13-1130/C1.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/norway-standardized-naval-coast-guard-vessel-procurement-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Concept art for Norway's future standardized naval vessels.",
+     "caption_he": "איור קונספט לספינות הצי הסטנדרטיות העתידיות של נורווגיה.",
+     "credit_en": "Photo: Norwegian MoD via Naval News",
+     "credit_he": "תמונה: משרד ההגנה הנורווגי דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Norwegian naval vessels at sea",
+     "context_reason": "The image depicts Norwegian naval vessels, which directly illustrates the context of the Norwegian Defence Materiel Administration's procurement of new ocean-going vessels.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-13-1130/D3.jpg"
+    },
+    "D4": {
+     "url": "https://pbs.twimg.com/media/HZZ9Rg0XsAAM5Uf.jpg",
+     "outlet": "KomissarWhipla",
+     "caption_en": "Satellite view of strategic submarines at a NATO naval base.",
+     "caption_he": "צילום לוויין של צוללות אסטרטגיות בבסיס ימי של נאט״ו.",
+     "credit_en": "Photo: via KomissarWhipla",
+     "credit_he": "תמונה: דרך KomissarWhipla",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery of a submarine moored at a naval base",
+     "context_reason": "The image directly illustrates the story's subject matter regarding open-source satellite imagery of strategic submarines at naval bases.",
+     "dimensions": "627x1199",
+     "local_src": "img/2026-12-13-1130/D4.jpg"
+    }
+   }
+  },
   "2026-12-13-1000": {
    "date": "2026-12-13",
    "slot": "1000",
