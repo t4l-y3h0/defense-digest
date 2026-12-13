@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0100",
+ "updated_at": "2026-12-13-0200",
  "dates": [
+  "2026-12-13-0200",
   "2026-12-13-0100",
   "2026-12-13-0000",
   "2026-12-12-2300",
@@ -9464,6 +9465,261 @@
   }
  ],
  "digests": {
+  "2026-12-13-0200": {
+   "date": "2026-12-13",
+   "slot": "0200",
+   "wstart": "2026-12-12T23:02:00Z",
+   "wend": "2026-12-13T00:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force confirms first live-fire engagement of YFQ-44 Fury drone using AIM-120 missile during Emerald Flag exercise.",
+      "Russian forces deploy new Geran-5K jet-powered loitering munition with optical guidance in strikes near Kherson and Zaporizhzhia.",
+      "Ukraine faces critical Patriot interceptor shortages as Russian Kinzhal and ballistic missile strike frequency intensifies."
+     ],
+     "he": [
+      "חיל האוויר האמריקאי מאשר ביצוע שיגור חי ראשון של טיל AIM-120 מכטב״ם YFQ-44 Fury במהלך תרגיל Emerald Flag.",
+      "כוחות רוסיה מפעילים את החימוש המשוטט הסילוני החדש Geran-5K, בעל הנחיה אופטית, בתקיפות באזור חרסון וזפוריז׳יה.",
+      "אוקראינה מתמודדת עם מחסור קריטי במיירטי פטריוט, בעוד תדירות התקיפות הרוסיות בטילים בליסטיים ובטילי קינזאל גוברת."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "Russia Deploys New Geran-5K Jet-Powered Loitering Munition",
+      "he": "רוסיה מפעילה את החימוש המשוטט הסילוני החדש Geran-5K"
+     },
+     "s": {
+      "en": "Russia has introduced the Geran-5K, a jet-powered loitering munition equipped with a 200kg warhead and optical guidance. The system has been utilized in recent strikes against infrastructure near Kherson and Zaporizhzhia.",
+      "he": "רוסיה הציגה את ה-Geran-5K, חימוש משוטט סילוני המצויד ברש״ק של 200 ק״ג והנחיה אופטית. המערכת הופעלה בתקיפות אחרונות נגד תשתיות באזור חרסון וזפוריז׳יה."
+     },
+     "what": {
+      "en": "The Geran-5K is effectively a cruise missile capable of speeds up to 600 km/h with a range of 600 km. It features optical navigation and has been confirmed in strikes on the Antonivsky Bridge and the Dnipro hydroelectric power plant.",
+      "he": "ה-Geran-5K הוא למעשה טיל שיוט המסוגל להגיע למהירות של 600 קמ״ש לטווח של 600 ק״מ. הוא כולל ניווט אופטי, ושימוש בו אושר בתקיפות על גשר אנטוניבסקי ותחנת הכוח ההידרואלקטרית בדניפרו."
+     },
+     "figs": {
+      "seller": "Russian State Industry",
+      "buyer": "Russian MoD",
+      "item": "Geran-5K",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-13",
+      "en": "seller: Russian State Industry · buyer: Russian MoD · item: Geran-5K · deal_date: 2026-12-12 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: Russian State Industry · רוכש/מפעיל: Russian MoD · מערכת/פרויקט: Geran-5K · תאריך: 2026-12-12 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The shift to jet-powered, optically-guided munitions significantly reduces the reaction time for air defense systems compared to propeller-driven variants.",
+      "he": "המעבר לחימוש סילוני מונחה אופטית מקצר משמעותית את זמן התגובה של מערכות הגנה אווירית בהשוואה לגרסאות מונעות מדחף."
+     },
+     "israel": {
+      "en": "Highlights the evolving threat of high-speed, low-cost precision strike assets that challenge traditional C-UAS and air defense layers.",
+      "he": "הדבר מדגיש את האיום המתפתח של נכסי תקיפה מדויקים, מהירים וזולים המאתגרים את שכבות ההגנה האווירית והגנה נגד כטב״מים (C-UAS) המסורתיות."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2131898723978649865"
+      }
+     ],
+     "geo": {
+      "lat": 46.63,
+      "lng": 32.61,
+      "label_en": "Kherson, Ukraine",
+      "label_he": "חרסון, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Geran-5K",
+       "name_he": "Geran-5K",
+       "manufacturer": "Russian State Industry",
+       "country": "Russia",
+       "category_en": "Jet-Powered Loitering Munition",
+       "category_he": "חימוש משוטט סילוני",
+       "specs_en": "200kg warhead, 600 km/h speed, 600 km range, optical guidance.",
+       "specs_he": "רש״ק 200 ק״ג, מהירות 600 קמ״ש, טווח 600 ק״מ, הנחיה אופטית."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2131898704286101504/img/A8xOeYeFCJEcJh_z.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Patriot Interceptor Shortage Leaves Ukraine Exposed to Kinzhal Strikes",
+      "he": "מחסור במיירטי פטריוט מותיר את אוקראינה חשופה לתקיפות קינזאל"
+     },
+     "s": {
+      "en": "Ukraine is facing a critical shortage of Patriot interceptors as Russia intensifies the use of Kh-47M2 Kinzhal ballistic missiles. The lack of sufficient defensive inventory is creating significant gaps in protection for key strategic assets.",
+      "he": "אוקראינה מתמודדת עם מחסור קריטי במיירטי פטריוט בעוד רוסיה מגבירה את השימוש בטילים בליסטיים מסוג Kh-47M2 קינזאל. היעדר מלאי הגנתי מספיק יוצר פערים משמעותיים בהגנה על נכסים אסטרטגיים."
+     },
+     "what": {
+      "en": "Reports indicate that the frequency of Russian ballistic and hypersonic strikes has outpaced the replenishment rate of Patriot interceptor missiles. This exposure is forcing Ukrainian commanders to prioritize high-value targets, leaving other areas vulnerable.",
+      "he": "דיווחים מצביעים על כך שתדירות התקיפות הבליסטיות וההיפר-קוליות הרוסיות עולה על קצב חידוש המלאי של מיירטי הפטריוט. חשיפה זו מאלצת את המפקדים האוקראינים לתעדף מטרות בעלות ערך גבוה, מה שמותיר אזורים אחרים פגיעים."
+     },
+     "figs": {
+      "seller": "USA",
+      "buyer": "Ukraine",
+      "item": "Patriot Interceptors",
+      "val": "N/A",
+      "deal_date": "2026-12-12",
+      "rep_date": "2026-12-13",
+      "en": "seller: USA · buyer: Ukraine · item: Patriot Interceptors · deal_date: 2026-12-12 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: USA · רוכש/מפעיל: Ukraine · מערכת/פרויקט: Patriot Interceptors · תאריך: 2026-12-12 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The depletion of high-end interceptors highlights the sustainability challenges of modern air defense in high-intensity, long-duration conflicts.",
+      "he": "הידלדלות המיירטים המתקדמים מדגישה את אתגרי הקיימות של הגנה אווירית רב-שכבתית בסכסוכים בעצימות גבוהה וממושכים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense planners regarding the importance of deep interceptor stockpiles for multi-layered air defense architectures.",
+      "he": "רלוונטי למתכנני ההגנה בישראל בנוגע לחשיבות קיום מלאי מיירטים רחב עבור ארכיטקטורות הגנה אווירית רב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/patriot-interceptor-shortage-leaves-ukraine-exposed-as-russia-steps-up-kinzhal-and-ballistic-strikes/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot PAC-3",
+       "name_he": "פטריוט PAC-3",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילים קרקע-אוויר",
+       "specs_en": "Hit-to-kill interceptor, high-altitude ballistic missile defense.",
+       "specs_he": "מיירט Hit-to-Kill, הגנה מפני טילים בליסטיים בגובה רב."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/russias-fsb-claims-ukraine-tried-to-recruit-russian-pilot-to-hijack-mig-31-armed-with-kinzhal-missile.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Russian MiG-31 armed with Kinzhal missile.",
+     "photo_caption_he": "מטוס מיג-31 רוסי חמוש בטיל קינזאל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor YFQ-44 Fury production scaling for potential export to NATO partners.",
+     "Track Russian Geran-5K deployment patterns in the Kharkiv and Zaporizhzhia sectors.",
+     "Observe U.S. and European efforts to replenish Ukrainian Patriot interceptor stocks.",
+     "Watch for further political instability in Israel following the government transition."
+    ],
+    "he": [
+     "מעקב אחר הרחבת הייצור של YFQ-44 Fury לייצוא פוטנציאלי לשותפות נאט״ו.",
+     "מעקב אחר דפוסי הפריסה של Geran-5K הרוסי בגזרות חרקיב וזפוריז׳יה.",
+     "מעקב אחר מאמצי ארה״ב ואירופה לחידוש מלאי מיירטי הפטריוט של אוקראינה.",
+     "מעקב אחר חוסר יציבות פוליטית בישראל בעקבות חילופי הממשל."
+    ]
+   },
+   "edition_key": "2026-12-13-0200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-Fury-and-Vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-Emerald-Flag-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "YFQ-44 Fury during Emerald Flag testing.",
+     "caption_he": "YFQ-44 Fury במהלך בדיקת דגל אמרלד.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the head of the u.s. air force has used an f-15ex fighter to order a yfq-44 fury drone to fire an aim-120 air-to-air missile at a live target, the first time the drone has done so. gen. ken wilsbach, the air force chief of staff, flew the f-15ex during the emerald flag test event at eglin air force base in florida.",
+     "context_reason": "Article photo matched keywords: live-fire, fury, missile, air",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-13-0200/B1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131898704286101504/img/A8xOeYeFCJEcJh_z.jpg",
+     "outlet": "presamiga",
+     "caption_en": "רוסיה השיקה את \"Geran-5K Seeker\", כטב״מ סילוני עם רש״ק 200 ק\"ג מהירות של כ-600 קמ\"ש, לטווח של כ־600 ק\"מ (בעצם טיל שיוט פ.א) עם הנחיה אופטית. הוא נבחן בשתי תקיפות על שרידי גשר אנטוניבסקי ליד חרסון, (מכתש בקוטר 2.5 מ׳) ובתקיפת גשר בתחנת הכוח ",
+     "caption_he": "רוסיה מפעילה את החימוש המשוטט הסילוני החדש Geran-5K",
+     "credit_en": "Photo via presamiga",
+     "credit_he": "תמונה דרך presamiga",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Aerial view of the damaged Antonovsky Bridge",
+     "context_reason": "The image shows the specific location mentioned in the story summary as the site of the Geran-5K munition strike, providing visual context for the weapon's operational testing.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-13-0200/C1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/russias-fsb-claims-ukraine-tried-to-recruit-russian-pilot-to-hijack-mig-31-armed-with-kinzhal-missile.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Russian MiG-31 armed with Kinzhal missile.",
+     "caption_he": "מטוס מיג-31 רוסי חמוש בטיל קינזאל.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Russian MiG-31K interceptor carrying a Kh-47M2 Kinzhal missile",
+     "context_reason": "The image depicts the specific delivery platform (MiG-31K) for the Kinzhal missile mentioned in the story, which is the primary threat driving the Patriot interceptor shortage.",
+     "dimensions": "664x373",
+     "local_src": "img/2026-12-13-0200/A2.jpg"
+    }
+   }
+  },
   "2026-12-13-0100": {
    "date": "2026-12-13",
    "slot": "0100",
@@ -139853,6 +140109,10 @@
        "u": "https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-says-fury-and-vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-emerald-flag/"
+      },
+      {
        "t": "The Aviationist",
        "u": "https://theaviationist.com/2026/12/01/yfq-42-fires-amraam-from-internal-weapons-bay/"
       }
@@ -139885,7 +140145,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 12,
+     "merged_count": 13,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
@@ -139897,7 +140157,8 @@
       "2026-12-02-0800",
       "2026-12-02-0900",
       "2026-12-01-1900",
-      "2026-12-03-0200"
+      "2026-12-03-0200",
+      "2026-12-13-0200"
      ],
      "_all_countries": [
       "us"
