@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-2300",
+ "updated_at": "2026-12-14-0000",
  "dates": [
+  "2026-12-14-0000",
   "2026-12-13-2300",
   "2026-12-13-2200",
   "2026-12-13-1900",
@@ -9480,6 +9481,156 @@
   }
  ],
  "digests": {
+  "2026-12-14-0000": {
+   "date": "2026-12-14",
+   "slot": "0000",
+   "wstart": "2026-12-13T12:05:00Z",
+   "wend": "2026-12-13T22:05:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF confirms investigation into Iranian-launched drone intercepted over southern Syria.",
+      "U.S. Air Force integrates YFQ-42A Vengeance CCA into live-fire exercises.",
+      "Ukraine deploys AI-enabled ground robots for frontline supply missions."
+     ],
+     "he": [
+      "צה״ל מאשר כי הוא חוקר כטב״ם ששוגר מאיראן ויורט מעל דרום סוריה.",
+      "חיל האוויר האמריקאי משלב כטב״ם ליווי קרבי (CCA) מדגם YFQ-42A Vengeance בתרגילים באש חיה.",
+      "אוקראינה מפעילה רובוטים קרקעיים מבוססי בינה מלאכותית למשימות אספקה בקו החזית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Ground Robotics",
+     "typeHe": "רובוטיקה קרקעית",
+     "h": {
+      "en": "Ukraine Deploys AI-Enabled Ground Robots for Frontline Supply Missions",
+      "he": "אוקראינה מפעילה רובוטים קרקעיים מבוססי בינה מלאכותית למשימות אספקה בקו החזית"
+     },
+     "s": {
+      "en": "Ukrainian ground robots successfully completed autonomous supply missions, covering over 90% of a 20-kilometer route without human intervention.",
+      "he": "רובוטים קרקעיים אוקראיניים השלימו בהצלחה משימות אספקה אוטונומיות, תוך כיסוי של מעל 90% ממסלול באורך 20 ק״מ ללא התערבות אנושית."
+     },
+     "what": {
+      "en": "The Ukrainian Ministry of Defence reported that AI-enabled ground robots navigated a 20-kilometer supply route in October 2026, marking a world-first for autonomous frontline logistics.",
+      "he": "משרד ההגנה האוקראיני דיווח כי רובוטים קרקעיים מבוססי בינה מלאכותית ניווטו במסלול אספקה של 20 ק״מ באוקטובר 2026, הישג ראשון מסוגו בעולם ללוגיסטיקה אוטונומית בקו החזית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Ukraine",
+      "item": "Autonomous Ground Robots",
+      "val": "N/A",
+      "deal_date": "2026-10-01",
+      "rep_date": "2026-12-13",
+      "en": "buyer: Ukraine · item: Autonomous Ground Robots · deal_date: 2026-10-01 · rep_date: 2026-12-13",
+      "he": "רוכש/מפעיל: Ukraine · מערכת/פרויקט: Autonomous Ground Robots · תאריך: 2026-10-01 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Autonomous logistics reduce human exposure to frontline fire, significantly enhancing supply chain resilience in contested environments.",
+      "he": "לוגיסטיקה אוטונומית מפחיתה את חשיפת הלוחמים לאש בקו החזית ומשפרת משמעותית את חוסן שרשרת האספקה בסביבות לחימה."
+     },
+     "israel": {
+      "en": "Israeli defense firms are leaders in UGV technology, and this development underscores the global trend toward autonomous battlefield support.",
+      "he": "חברות ביטחוניות ישראליות מובילות בתחום כלי הרכב הבלתי מאוישים (UGV), ופיתוח זה מדגיש את המגמה העולמית למעבר לתמיכה אוטונומית בשדה הקרב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/ukraines-defence-ministry-says-ai-enabled-ground-robots-completed-frontline-missions-in-a-world-first/"
+      }
+     ],
+     "geo": {
+      "lat": 48.37,
+      "lng": 31.16,
+      "label_en": "Ukraine",
+      "label_he": "אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-0000__c1",
+       "name_en": "Autonomous Ground Robots",
+       "name_he": "Autonomous Ground Robots (רובוטיקה קרקעית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: Ukraine · item: Autonomous Ground Robots · deal_date: 2026-10-01 · rep_date: 2026-12-13",
+       "specs_he": "רוכש/מפעיל: Ukraine · מערכת/פרויקט: Autonomous Ground Robots · תאריך: 2026-10-01 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Ukraines-defence-ministry-says-AI-enabled-ground-robots-completed-frontline-missions-in-a-world-first.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Autonomous UGV deployment.",
+     "photo_caption_he": "פריסת כלי רכב קרקעי בלתי מאויש (UGV) אוטונומי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany B2, India N/A, UAE N/A, Azerbaijan N/A, Singapore N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה B2, הודו N/A, איחוד האמירויות N/A, אזרבייג'ן N/A, סינגפור N/A, מרוקו N/A."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Iranian response to drone interception in Syria.",
+     "Track further CCA integration tests in U.S. exercises.",
+     "Observe Russian military transport activity in Kaliningrad.",
+     "Follow Ukrainian autonomous ground robot deployment progress."
+    ],
+    "he": [
+     "מעקב אחר תגובה איראנית ליירוט הכטב״ם בסוריה.",
+     "מעקב אחר ניסויי שילוב CCA נוספים בתרגילים אמריקאיים.",
+     "מעקב אחר פעילות תובלה צבאית רוסית בקלינינגרד.",
+     "מעקב אחר התקדמות פריסת רובוטים קרקעיים אוטונומיים אוקראיניים."
+    ]
+   },
+   "edition_key": "2026-12-14-0000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Ukraines-defence-ministry-says-AI-enabled-ground-robots-completed-frontline-missions-in-a-world-first.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Autonomous UGV deployment.",
+     "caption_he": "פריסת כלי רכב קרקעי בלתי מאויש (UGV) אוטונומי.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Uncrewed ground vehicle (UGV) on a field test",
+     "context_reason": "The image depicts a tracked uncrewed ground vehicle, which directly corresponds to the subject matter of the article regarding AI-enabled ground robots used for supply missions.",
+     "dimensions": "1200x707",
+     "local_src": "img/2026-12-14-0000/C1.jpg"
+    }
+   }
+  },
   "2026-12-13-2300": {
    "date": "2026-12-13",
    "slot": "2300",
@@ -18014,8 +18165,8 @@
      "typeHe": "בינה מלאכותית מבצעית / הגנה מרחפנים וכלים אוטונומיים",
      "date": "2026-12-12",
      "h": {
-      "en": "Country Focus (India): Indian Army Deploys Offline Mandarin AI Translator 'DAO Bhasha Setu' on LAC and Showcases 'Sudarshan' C-UAS Gun Upgrade & 'Shaurya' USV",
-      "he": "מיקוד הודו: צבא הודו פרס מתרגם AI סיני לא-מקוון בגבול סין וחשף שדרוג נגד רחפנים 'Sudarshan' וכלי שיט אוטונומי 'Shaurya'"
+      "en": "India Deploys Offline AI Translator for Mandarin Along China Border",
+      "he": "הודו פורסת כלי תרגום מבוסס בינה מלאכותית למנדרינית הפועל ללא חיבור לרשת לאורך הגבול עם סין."
      },
      "s": {
       "en": "Reported Dec 12 by Economic Times and BW Businessworld following PIB's Inno-Yoddha showcase, the Indian Army deployed the offline Mandarin-to-English/Hindi AI translator DAO Bhasha Setu along the LAC while selecting 17 soldier innovations including the Sudarshan AI C-UAS gun upgrade and Shaurya USV.",
@@ -18027,7 +18178,9 @@
      },
      "figs": {
       "en": "Operator: Indian Army (HQ 2 Mountain Div / Sikkim LAC) • Systems: DAO Bhasha Setu offline AI translator; Sudarshan AI C-UAS gun upgrade; Shaurya USV; robotic-mule weapon trigger • Shortlisted: 17 of 87 entries • Report Date: 2026-12-11/12.",
-      "he": "‏מפעיל: צבא הודו (גזרת ה-LAC) • מערכות: DAO Bhasha Setu, שדרוג תותח Sudarshan C-UAS, כטב״ם ימי Shaurya ורובוט קרקעי חמוש • נבחרו לייצור: 17 מתוך 87 מיזמים • דיווח: ‪11–12.12.2026‬."
+      "he": "‏מפעיל: צבא הודו (גזרת ה-LAC) • מערכות: DAO Bhasha Setu, שדרוג תותח Sudarshan C-UAS, כטב״ם ימי Shaurya ורובוט קרקעי חמוש • נבחרו לייצור: 17 מתוך 87 מיזמים • דיווח: ‪11–12.12.2026‬.",
+      "buyer": "Indian Army",
+      "item": "AI Translator"
      },
      "why": {
       "en": "Shows India's rapid frontline fielding of air-gapped edge AI and grassroots C-UAS/unmanned retrofits tailored to high-altitude LAC border friction.",
@@ -18039,16 +18192,20 @@
      },
      "src": [
       {
+       "t": "PIB (Official)",
+       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348524&reg=3&lang=1"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/india-deploys-offline-ai-translator-for-mandarin-along-china-border/"
+      },
+      {
        "t": "Economic Times",
        "u": "https://economictimes.indiatimes.com/news/defence/indian-army-deploys-offline-ai-tool-to-translate-chinese-speech-near-lac-wi-fi-controlled-weapon-system-ai-gun-upgrade-among-innovations/articleshow/136674220.cms"
       },
       {
        "t": "BW Businessworld",
        "u": "https://www.businessworld.in/article/indian-army-deploys-offline-ai-tool-for-border-patrols-637998"
-      },
-      {
-       "t": "PIB (Official)",
-       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348524&reg=3&lang=1"
       }
      ],
      "srcNote": {
@@ -18073,6 +18230,18 @@
        "specs_en": "Operator: Indian Army (HQ 2 Mountain Div / Sikkim LAC) • Systems: DAO Bhasha Setu offline AI translator; Sudarshan AI C-UAS gun upgrade; Shaurya USV; robotic-mule weapon trigger • Shortlisted: 17 of 87 entries • Report Date: 2026-12-11/12.",
        "specs_he": "‏מפעיל: צבא הודו (גזרת ה-LAC) • מערכות: DAO Bhasha Setu, שדרוג תותח Sudarshan C-UAS, כטב״ם ימי Shaurya ורובוט קרקעי חמוש • נבחרו לייצור: 17 מתוך 87 מיזמים • דיווח: ‪11–12.12.2026‬."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-14-0000"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "Reported Dec 12 by Economic Times and BW Businessworld following PIB's Inno-Yoddha showcase, the Indian Army deployed the offline Mandarin-to-English/Hindi AI translator DAO Bhasha Setu along the LAC while selecting 17 soldier innovations including the Sudarshan AI C-UAS gun upgrade and Shaurya USV.",
+      "The Indian Army has deployed an AI-powered tool capable of translating spoken Mandarin offline for patrols operating along the Line of Actual Control (LAC).",
+      "The tool, designed for tactical use in remote border regions, allows Indian soldiers to communicate and interpret Mandarin in real-time without requiring internet connectivity. This initiative is part of a broader effort to enhance situational awareness and op"
      ]
     },
     {
@@ -159585,6 +159754,78 @@
      ]
     },
     {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
+      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
+     },
+     "s": {
+      "en": "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
+      "he": "מטוס הקרב הקל ההודי (LCA) Mk2 רשום כחלק מתצוגת הטיסה בתערוכת Aero India 2027 הקרובה. זהו אבן דרך משמעותית בלוח הזמנים של פיתוח התוכנית."
+     },
+     "what": {
+      "en": "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics.",
+      "he": "אתר Aero India 2027 אישר את הכללת ה-LCA Mk2 בתצוגה האווירית. ה-Mk2 הוא אבולוציה חזקה ובעלת יכולות גבוהות יותר של מטוס ה״טג'אס״, הכוללת קיבולת מטען משופרת ואוויוניקה מודרנית."
+     },
+     "figs": {
+      "seller": "HAL",
+      "buyer": "Indian Air Force",
+      "item": "LCA Mk2 Flight Display",
+      "val": "Development Milestone",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
+     },
+     "why": {
+      "en": "The flight display signals confidence in the Mk2's flight testing progress and its readiness for future induction into the Indian Air Force.",
+      "he": "תצוגת הטיסה מאותתת על אמון בהתקדמות ניסויי הטיסה של ה-Mk2 ועל מוכנותו לקליטה עתידית בחיל האוויר ההודי."
+     },
+     "israel": {
+      "en": "Israeli firms like Elta and Rafael provide critical subsystems for the LCA program, including radars and electronic warfare suites.",
+      "he": "חברות ישראליות כמו אלתא ורפאל מספקות תת-מערכות קריטיות לתוכנית ה-LCA, כולל מכ״מים וחליפות לוחמה אלקטרונית."
+     },
+     "src": [
+      {
+       "t": "Livefist via X",
+       "u": "https://x.com/livefist/status/2126693203126734976"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYOIMYMbgAEw3r2?format=webp&amp;name=large",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 28.6676,
+      "lng": 77.124,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-28-1800__b1",
+       "name_en": "LCA Mk2 Flight Display",
+       "name_he": "LCA Mk2 Flight Display (מטוסי קרב)",
+       "manufacturer": "HAL",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+       "specs_he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
+      }
+     ]
+    },
+    {
      "id": "A2",
      "domain": "air",
      "priority": "standard",
@@ -161950,8 +162191,8 @@
      "typeHe": "שילוב טיל שיוט על-קולי (מיקוד הודו)",
      "date": "2026-11-28",
      "h": {
-      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
-      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
+      "en": "Briefly noted: Country Focus (India) — ADA plans TEDBF carrier fighter display paired with BrahMos-NG missile at Aero India 2027",
+      "he": "בקצרה: מיקוד הודו — סוכנות ADA מתכננת להציג בתערוכת Aero India 2027 את מטוס הנושאת TEDBF חמוש בטיל BrahMos-NG"
      },
      "s": {
       "en": "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
@@ -161963,11 +162204,7 @@
      },
      "figs": {
       "en": "Briefly noted in the digest; exhibition integration concept without new flight-test milestone.",
-      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש.",
-      "val": "Development Milestone",
-      "seller": "HAL",
-      "buyer": "Indian Air Force",
-      "item": "LCA Mk2 Flight Display"
+      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש."
      },
      "why": {
       "en": "Briefly noted in the digest under India country focus.",
@@ -161981,10 +162218,6 @@
       {
        "t": "IDRW",
        "u": "https://idrw.org/tedbf-brahmos-ng-aero-india-2027-carrier-fighter/"
-      },
-      {
-       "t": "Livefist via X",
-       "u": "https://x.com/livefist/status/2126693203126734976"
       }
      ],
      "note": {
@@ -162009,18 +162242,6 @@
        "specs_en": "Mach 2.8–3.0 liquid-ramjet sea-skimming supersonic cruise missile; extended-range variants (450–800 km) deployable from land, ship, sub, and Su-30MKI.",
        "specs_he": "טיל שיוט על-קולי במהירות 2.8–3.0 מאך עם מנוע מגח-סילון, לשיגור מהיבשה, מצוללות, מספינות קרב וממטוסי קרב בטווח 450–800 ק״מ."
       }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-28-1800"
-     ],
-     "_all_countries": [
-      "in"
-     ],
-     "_merged_facts": [
-      "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
-      "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
-      "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics."
      ]
     },
     {
@@ -176880,6 +177101,73 @@
      ]
     },
     {
+     "id": "C6",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "India",
+     "countryHe": "הודו",
+     "type": "Anti-Radiation Missiles (Country Focus)",
+     "typeHe": "טילים נגד מכ\"ם (מיקוד מדינות)",
+     "date": "2026-11-25",
+     "h": {
+      "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
+      "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
+     },
+     "s": {
+      "en": "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
+      "he": "אתר IDRW דיווח ב-25 בנובמבר כי סוכנות DRDO השלימה את ניסויי הפיתוח של טיל האוויר-קרקע נגד מכ\"ם Rudram-1 ונערכת להדגמות סופיות לקראת הזמנת שלב א' של כ-500 טילים למטוסי Su-30MKI ורפאל."
+     },
+     "what": {
+      "en": "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-requested demonstrations and dual-pulse solid rocket motor envelope refinements before formal production clearance. The IAF plans an initial Phase 1 procurement of roughly 500 missiles for Su-30MKI and Rafale fighters, with Tejas Mk1A/Mk2 integration targeted from 2028 onward.",
+      "he": "לפי דיווח ב-IDRW מ-25 בנובמבר 2026, ארגון המו\"פ ההודי DRDO סיים את ניסויי הפיתוח המרכזיים של הטיל העל-קולי נגד מכ\"מים Rudram-1 (NGARM) ועובד כעת על הדגמות משלימות וליטוש מעטפת מנוע הדלק המוצק הדו-פולסי לקראת אישור הייצור הסדרתי. חיל האוויר ההודי מתכנן הזמנה ראשונה של כ-500 טילים עבור מטוסי Su-30MKI ורפאל, ושילוב במטוסי Tejas מ-2028."
+     },
+     "figs": {
+      "en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
+      "he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
+     },
+     "why": {
+      "en": "Advances India's indigenous SEAD/DEAD capability toward serial manufacturing alongside the longer-range Rudram-II and Rudram-III family.",
+      "he": "מקדם את יכולת דיכוי ההגנה האווירית (SEAD) העצמאית של הודו לייצור סדרתי, במקביל לפיתוח גרסאות Rudram-II/III."
+     },
+     "israel": {
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — single source (IDRW; Country Focus: India).",
+      "he": "לא מאומת — מקור יחיד (IDRW; מיקוד הודו)."
+     },
+     "geo": {
+      "lat": 28.7311,
+      "lng": 76.9983,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-25__c6",
+       "name_en": "Anti-Radiation Missiles (Country Focus)",
+       "name_he": "טילים נגד מכ\"ם (מיקוד מדינות)",
+       "manufacturer": "India",
+       "country": "India",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
+       "specs_he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
+      }
+     ]
+    },
+    {
      "id": "C7",
      "domain": "strike",
      "priority": "standard",
@@ -187759,7 +188047,9 @@
      },
      "figs": {
       "en": "Operator: Russian Strategic Missile Forces (62nd Missile Division, Uzhur, Silo 13C; Dombarovsky test site) • System: RS-28 Sarmat heavy liquid-fuel ICBM (up to 15 MIRVs or multiple HGVs per IISS) • Imagery Dates: 2026-06-06 (Uzhur) & 2026-10-22 (Dombarovsky) • Report Date: 2026-11-22.",
-      "he": "מפעיל: חיל הטילים האסטרטגיים הרוסי (דיביזיה 62 באוז'ור, סילו 13C; דומברובסקי) • מערכת: RS-28 סרמאט בדלק נוזלי (עד 15 ראשי נפץ או גלשונים היפרסוניים) • תאריכי לוויין: ‪06.06.2026‬ ו-‪22.10.2026‬ • תאריך דיווח: ‪22.11.2026‬."
+      "he": "מפעיל: חיל הטילים האסטרטגיים הרוסי (דיביזיה 62 באוז'ור, סילו 13C; דומברובסקי) • מערכת: RS-28 סרמאט בדלק נוזלי (עד 15 ראשי נפץ או גלשונים היפרסוניים) • תאריכי לוויין: ‪06.06.2026‬ ו-‪22.10.2026‬ • תאריך דיווח: ‪22.11.2026‬.",
+      "buyer": "Russia",
+      "item": "RS-28 Sarmat"
      },
      "why": {
       "en": "Confirms Moscow is pushing its next-generation heavy ICBM into initial silo deployment at Uzhur to replace legacy R-36M2 Voevoda missiles despite an uneven test record.",
@@ -187770,6 +188060,10 @@
       "he": "אין השלכה ישירה."
      },
      "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4194772-putin-says-russia-has-placed-sarmat-missile-system-on-combat-alert.html"
+      },
       {
        "t": "Militarnyi",
        "u": "https://militarnyi.com/en/news/russia-begins-combat-deployment-of-rs-28-sarmat-intercontinental-ballistic-missiles/"
@@ -187818,6 +188112,28 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Operator: Russian Strategic Missile Forces (62nd Missile Division, Uzhur, Silo 13C; Dombarovsky test site) • System: RS-28 Sarmat heavy liquid-fuel ICBM (up to 15 MIRVs or multiple HGVs per IISS) • Imagery Dates: 2026-06-06 (Uzhur) & 2026-10-22 (Dombarovsky) • Report Date: 2026-11-22.",
        "specs_he": "מפעיל: חיל הטילים האסטרטגיים הרוסי (דיביזיה 62 באוז'ור, סילו 13C; דומברובסקי) • מערכת: RS-28 סרמאט בדלק נוזלי (עד 15 ראשי נפץ או גלשונים היפרסוניים) • תאריכי לוויין: ‪06.06.2026‬ ו-‪22.10.2026‬ • תאריך דיווח: ‪22.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-14-0000"
+     ],
+     "_all_countries": [
+      "ru"
+     ],
+     "_merged_facts": [
+      "New IISS analysis of Vantor satellite imagery reported Nov 22 shows Russian Strategic Missile Forces preparing to load an RS-28 Sarmat heavy ICBM into Silo 13C of the 62nd Missile Division at Uzhur despite prior test failures.",
+      "Russian President Vladimir Putin announced that the RS-28 Sarmat intercontinental ballistic missile system has entered active combat duty.",
+      "The Sarmat system, capable of carrying nuclear warheads, has been placed on combat alert following successful testing earlier this year."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Putin Declares RS-28 Sarmat ICBM Operational",
+        "he": "פוטין מצהיר על ה-RS-28 Sarmat כמבצעי"
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-14-0000"
       }
      ]
     },
@@ -188016,10 +188332,6 @@
       {
        "t": "IDRW",
        "u": "https://idrw.org/mod-rudram-iii-production-partner-selection/"
-      },
-      {
-       "t": "IDRW",
-       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
       }
      ],
      "note": {
@@ -188043,28 +188355,6 @@
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Buyer / Program Lead: Indian MoD / DRDO (Country Focus: India) • Existing Prime: Bharat Dynamics Limited (BDL) • System: Rudram-III standoff anti-radiation missile (Su-30MKI integration) • Report Date: 2026-11-22.",
        "specs_he": "גוף מוביל: משרד ההגנה ההודי / DRDO (מיקוד מדינות: הודו) • יצרן קיים: BDL • מערכת: טיל Rudram-III נגד קרינה למטוסי Su-30MKI • תאריך דיווח: ‪22.11.2026‬."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-25"
-     ],
-     "_all_countries": [
-      "in"
-     ],
-     "_merged_facts": [
-      "IDRW reported Nov 22 that India's Ministry of Defence is preparing to select a private-sector manufacturing partner—with full technology transfer—to establish a second production line alongside Bharat Dynamics Limited for DRDO's Rudram-III standoff anti-radiation missile.",
-      "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
-      "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
-        "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
-       },
-       "t": "IDRW",
-       "edition": "2026-11-25"
       }
      ]
     },
