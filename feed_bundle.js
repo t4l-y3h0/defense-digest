@@ -14095,12 +14095,12 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "Industrial Sabotage",
      "typeHe": "חבלה תעשייתית",
      "h": {
-      "en": "UPDATE: Satellite Imagery Reveals Total Devastation of Serbian Explosives Plant",
-      "he": "עדכון: צילומי לוויין חושפים הרס מוחלט במפעל חומרי הנפץ בסרביה"
+      "en": "Catastrophic Explosions Destroy Key Serbian Explosives Plant",
+      "he": "פיצוצים עזים משמידים מפעל חומרי נפץ מרכזי בסרביה"
      },
      "s": {
-      "en": "New satellite and drone imagery confirm that the Prva Iskra–Namenska explosives plant in Baric has been almost entirely leveled following massive explosions.",
-      "he": "צילומי לוויין ורחפן חדשים מאשרים כי מפעל חומרי הנפץ Prva Iskra–Namenska בבאריץ' נמחק כמעט לחלוטין בעקבות סדרת פיצוצי ענק."
+      "en": "A massive explosion at the Prva Iskra explosives plant in Serbia has killed 13 people and injured nearly 1,800. The facility was a critical supplier of TNT for European defense production.",
+      "he": "פיצוץ אדיר במפעל חומרי הנפץ Prva Iskra בסרביה גרם למותם של 13 בני אדם ולפציעתם של כמעט 1,800. המתקן היווה ספק קריטי של TNT עבור התעשיות הביטחוניות באירופה."
      },
      "what": {
       "en": "Imagery from Planet and Reuters shows the magnitude of the destruction at the state-owned munitions facility. Very few structures remain standing, and the surrounding industrial area in Baric has sustained severe damage. The facility was a critical node for producing TNT, RDX, and HMX for European and global markets.",
@@ -14115,6 +14115,10 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "חברות ביטחוניות ישראליות עוקבות מקרוב אחר שרשראות האספקה העולמיות של חומרי נפץ; מחסור ב-RDX/HMX עלול להוביל לעליית מחירי רכיבי חימוש מונחה מדויק."
      },
      "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/explosions-in-serbia-destroy-one-of-europes-few-large-tnt-producers-killing-13-people/"
+      },
       {
        "t": "sentdefender",
        "u": "https://x.com/sentdefender/status/2131838811311055172"
@@ -14132,7 +14136,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
+      "he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים.",
+      "item": "TNT Production"
      },
      "note": {
       "en": "UPDATE — Verified via cited open source(s).",
@@ -14170,6 +14175,18 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "מפרטי המפתח כפי שדווחו במקורות המצוטטים."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-2100"
+     ],
+     "_all_countries": [
+      "rs"
+     ],
+     "_merged_facts": [
+      "New satellite and drone imagery confirm that the Prva Iskra–Namenska explosives plant in Baric has been almost entirely leveled following massive explosions.",
+      "A massive explosion at the Prva Iskra explosives plant in Serbia has killed 13 people and injured nearly 1,800. The facility was a critical supplier of TNT for European defense production.",
+      "The plant, one of the few large-scale TNT producers in Europe, was leveled by a series of blasts. Authorities are investigating the cause, with sabotage not being ruled out given the strategic importance of the site."
      ]
     },
     {
@@ -132959,6 +132976,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Airforce Technology",
        "u": "https://www.airforce-technology.com/news/yfq-42-cca-usaf/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/us-fighter-drone-fires-first-missile-at-live-target-on-f-15ex-command/"
       }
      ],
      "geo": {
@@ -132989,9 +133010,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-04-1000"
+      "2026-12-04-1000",
+      "2026-12-13-2100"
      ],
      "_all_countries": [
       "us"
@@ -133009,6 +133031,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Airforce Technology",
        "edition": "2026-12-04-1000"
+      },
+      {
+       "h": {
+        "en": "USAF Executes First Live-Fire Missile Engagement via Drone Wingman",
+        "he": "חיל האוויר האמריקאי מבצע לראשונה ירי טיל חי באמצעות כטב״ם ליווי קרבי"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-13-2100"
       }
      ]
     },
