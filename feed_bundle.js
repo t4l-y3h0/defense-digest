@@ -25043,9 +25043,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://pbs.twimg.com/media/HZP3WUAWUAAsumf.jpg",
      "photo_outlet": "IDF Official Website",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-13-0600"
+      "2026-12-13-0600",
+      "2026-12-13-0700"
      ],
      "_all_countries": [
       "il"
@@ -25054,6 +25055,16 @@ window.DEFENSE_BRIEF_FEED = {
       "The exercise, led by the National Ground Training Center, will involve heavy movement of naval vessels, aircraft, and drones across the Galilee and operational sectors in Lebanon.",
       "The IDF has launched a multi-day military exercise across the Western and Eastern Galilee regions. The drill involves significant movement of naval vessels, aircraft, and drones.",
       "The exercise, which began today and is scheduled to conclude on Wednesday, involves coordinated maneuvers across the Galilee. Residents are advised that explosive sounds and increased aerial and maritime activity are part of the planned training, with no secur"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IDF Launches Multi-Domain Military Exercise in Galilee Region",
+        "he": "צה״ל פתח בתרגיל צבאי רב-זרועי במרחב הגליל."
+       },
+       "t": "idfonline",
+       "edition": "2026-12-13-0700"
+      }
      ],
      "systems": [
       {
