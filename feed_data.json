@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1130",
+ "updated_at": "2026-12-13-1200",
  "dates": [
+  "2026-12-13-1200",
   "2026-12-13-1130",
   "2026-12-13-1000",
   "2026-12-13-0900",
@@ -9471,6 +9472,414 @@
   }
  ],
  "digests": {
+  "2026-12-13-1200": {
+   "date": "2026-12-13",
+   "slot": "1200",
+   "wstart": "2026-12-13T09:02:00Z",
+   "wend": "2026-12-13T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli security forces uncover a major gun-running network smuggling weapons from Syria involving IDF soldiers.",
+      "U.S. Air Force YFQ-42A Vengeance CCA executes first major exercise flights alongside crewed F-16s during Emerald Flag.",
+      "U.S. Army successfully tests RUC-60, an autonomous Black Hawk kit capable of pilotless low-altitude navigation and landing.",
+      "U.S. Marines demonstrate rapid 3D-printed drone manufacturing and Rogue 1 loitering munition training during Exercise Steel Knight 26."
+     ],
+     "he": [
+      "כוחות הביטחון חשפו רשת הברחת נשק ענפה מסוריה לישראל, שבה מעורבים חיילי צה״ל.",
+      "כלי טיס קרבי שיתופי (CCA) מדגם YFQ-42A Vengeance ביצע טיסות בכורה בתרגיל רחב היקף לצד מטוסי F-16.",
+      "צבא ארה״ב בחן בהצלחה את ערכת ה-RUC-60, המאפשרת למסוקי בלאק הוק טיסה אוטונומית מלאה ונחיתה ללא מגע יד אדם.",
+      "המארינס הציגו יכולות ייצור מהירות של כטב״מים בהדפסת תלת-ממד ואימוני חימוש משוטט מסוג Rogue 1."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Security",
+     "typeHe": "אבטחה וביטחון",
+     "h": {
+      "en": "Shin Bet and Israel Police Uncover Syrian Gun-Running Network Involving IDF Soldiers",
+      "he": "השב״כ ומשטרת ישראל חשפו רשת הברחת נשק מסוריה בה מעורבים חיילי צה״ל."
+     },
+     "s": {
+      "en": "Israeli authorities dismantled a major weapons smuggling ring that utilized IDF soldiers to transport arms across the Syrian border into Israel. The joint operation revealed that soldiers exploited their operational access to facilitate the illicit transfers.",
+      "he": "רשויות הביטחון בישראל פירקו רשת הברחת נשק משמעותית שהשתמשה בחיילי צה״ל להעברת אמצעי לחימה מעבר לגבול סוריה. המבצע המשותף חשף כי החיילים ניצלו את גישתם המבצעית כדי לסייע להברחות."
+     },
+     "what": {
+      "en": "The Shin Bet security agency and Israel Police announced the discovery of a sophisticated gun-running network operating from Syria. According to the investigation, several IDF soldiers are suspected of using their military positions and access to border zones to smuggle firearms into Israeli territory. The network was uncovered following a multi-agency intelligence effort, leading to multiple arrests and the seizure of various weapon types intended for criminal or militant use within Israel.",
+      "he": "שירות הביטחון הכללי ומשטרת ישראל הודיעו על חשיפת רשת הברחת נשק מתוחכמת שפעלה מסוריה. על פי החקירה, מספר חיילי צה״ל חשודים בניצול תפקידם הצבאי והגישה לאזורי הגבול כדי להבריח כלי ירייה לשטח ישראל. הרשת נחשפה בעקבות מאמץ מודיעיני רב-ארגוני, שהוביל למספר מעצרים ולתפיסת סוגי נשק שיועדו לשימוש פלילי או חבלני בתוך המדינה."
+     },
+     "figs": {
+      "seller": "Syrian Networks",
+      "buyer": "Israeli Criminal/Militant Elements",
+      "item": "Small Arms / Firearms",
+      "rep_date": "2026-12-13",
+      "en": "seller: Syrian Networks · buyer: Israeli Criminal/Militant Elements · item: Small Arms / Firearms · rep_date: 2026-12-13",
+      "he": "ספק: Syrian Networks · רוכש/מפעיל: גורמים פליליים/מיליטנטיים בישראל · פריט: נשק קל / כלי ירייה · תאריך דיווח: 13/12/2026"
+     },
+     "why": {
+      "en": "This incident highlights a critical vulnerability in border security where internal military access is compromised for smuggling. It underscores the ongoing challenge of preventing the flow of advanced small arms from conflict zones like Syria into Israel.",
+      "he": "אירוע זה מדגיש פגיעות קריטית באבטחת הגבולות, שבה גישה צבאית פנימית מנוצלת להברחות. הוא מחדד את האתגר המתמשך במניעת זרימת נשק קל מתקדם מאזורי סכסוך כמו סוריה לתוך ישראל."
+     },
+     "israel": {
+      "en": "Direct involvement of the Shin Bet, Israel Police, and IDF personnel in a domestic security breach.",
+      "he": "מעורבות ישירה של השב״כ, משטרת ישראל ואנשי צה״ל בפרצת אבטחה פנים-מדינתית."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian",
+       "u": "https://x.com/manniefabian/status/2132045276521124243"
+      }
+     ],
+     "geo": {
+      "lat": 33.0,
+      "lng": 35.8,
+      "label_en": "Israel-Syria Border",
+      "label_he": "גבול ישראל-סוריה"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZZ4AmqW8AAFTzg.jpg",
+     "photo_outlet": "Mannie Fabian",
+     "photo_credit_en": "Photo: Israel Police via Mannie Fabian",
+     "photo_credit_he": "תמונה: משטרת ישראל דרך מני פביאן",
+     "photo_caption_en": "Weapons seized during the joint Shin Bet and Police operation against the Syrian smuggling ring.",
+     "photo_caption_he": "כלי נשק שנתפסו במהלך המבצע המשותף של השב״כ והמשטרה נגד רשת ההברחה הסורית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1200__c1",
+       "name_en": "Small Arms / Firearms",
+       "name_he": "Small Arms / Firearms (אבטחה וביטחון)",
+       "manufacturer": "Syrian Networks",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Syrian Networks · buyer: Israeli Criminal/Militant Elements · item: Small Arms / Firearms · rep_date: 2026-12-13",
+       "specs_he": "ספק: Syrian Networks · רוכש/מפעיל: גורמים פליליים/מיליטנטיים בישראל · פריט: נשק קל / כלי ירייה · תאריך דיווח: 13/12/2026"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Radar Testbed",
+     "typeHe": "פלטפורמת ניסוי מכ״ם",
+     "h": {
+      "en": "New J-11B Prototype Spotted with Canted Radome as Potential Radar Testbed",
+      "he": "אב-טיפוס חדש של J-11B נצפה עם חרטום נטוי כפלטפורמת ניסוי למכ״ם."
+     },
+     "s": {
+      "en": "Imagery reveals a modified J-11B fighter prototype featuring a canted, flattened radome and high-mounted pitot tube, likely serving as a testbed for advanced Chinese radar systems.",
+      "he": "צילומים חושפים אב-טיפוס משופר של מטוס הקרב J-11B הכולל חרטום (ראדום) נטוי ושטוח וצינור פיטו מוגבה, המשמש ככל הנראה כפלטפורמת ניסוי למערכות מכ״ם סיניות מתקדמות."
+     },
+     "what": {
+      "en": "A new prototype of the Shenyang J-11B has been identified in China, featuring significant modifications to its nose section. The aircraft sports a canted and flattened radome, which is atypical for standard J-11 variants. Analysts suggest this modification, combined with a high-mounted pitot tube, indicates the aircraft is being used as a radar testbed, possibly for the SAC J-XDS or other next-generation AESA radar programs. This development points to ongoing Chinese efforts to refine airborne sensor technology.",
+      "he": "אב-טיפוס חדש של Shenyang J-11B זוהה בסין, כשהוא מציג שינויים משמעותיים בחלקו הקדמי. המטוס מצויד בחרטום (ראדום) נטוי ושטוח, שאינו אופייני לדגמי J-11 סטנדרטיים. אנליסטים מעריכים כי שינוי זה, בשילוב עם צינור פיטו מוגבה, מעיד על כך שהמטוס משמש כפלטפורמת ניסוי למכ״ם, ייתכן עבור ה-SAC J-XDS או תוכניות מכ״ם AESA אחרות מהדור הבא. פיתוח זה מצביע על המאמצים הסיניים המתמשכים לשכלול טכנולוגיית חיישנים מוטסים."
+     },
+     "figs": {
+      "item": "J-11B Radar Testbed Prototype",
+      "rep_date": "2026-12-13",
+      "en": "item: J-11B Radar Testbed Prototype · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: J-11B Radar Testbed Prototype · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "The use of dedicated fighter-sized testbeds allows for more realistic evaluation of advanced radar systems before they are integrated into frontline stealth platforms like the J-20.",
+      "he": "השימוש בפלטפורמות ניסוי ייעודיות בגודל מטוס קרב מאפשר הערכה מציאותית יותר של מערכות מכ״ם מתקדמות לפני שילובן בפלטפורמות חמקן בקו הראשון כמו ה-J-20."
+     },
+     "israel": {
+      "en": "Israeli intelligence and defense firms like Elta monitor Chinese radar advancements to understand the evolving threat landscape in regions where Chinese tech is exported.",
+      "he": "גופי מודיעין וחברות ביטחוניות בישראל, דוגמת אלתא, עוקבים אחר התקדמות המכ״ם הסינית כדי להבין את מפת האיומים המשתנה באזורים אליהם מיוצאת טכנולוגיה סינית."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2132039138668872059"
+      }
+     ],
+     "geo": {
+      "lat": 41.79,
+      "lng": 123.43,
+      "label_en": "Shenyang, China",
+      "label_he": "שניאנג, סין"
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZaFqYfXsAAfcLa.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: via RupprechtDeino",
+     "photo_credit_he": "תמונה: דרך RupprechtDeino",
+     "photo_caption_en": "The modified J-11B prototype showing the unique canted radome design.",
+     "photo_caption_he": "אב-הטיפוס המשופר של ה-J-11B המציג את עיצוב החרטום הנטוי הייחודי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1200__b4",
+       "name_en": "J-11B Radar Testbed Prototype",
+       "name_he": "J-11B Radar Testbed Prototype (פלטפורמת ניסוי מכ״ם)",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "item: J-11B Radar Testbed Prototype · rep_date: 2026-12-13",
+       "specs_he": "מערכת/פרויקט: J-11B Radar Testbed Prototype · דיווח: 2026-12-13"
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Security",
+     "typeHe": "אבטחה",
+     "h": {
+      "en": "Briefly noted: Israeli Citizen from Rahat Arrested in Gaza for Drug Smuggling",
+      "he": "בקצרה: אזרח ישראלי מרהט נעצר בעזה בחשד להברחת סמים."
+     },
+     "s": {
+      "en": "IDF troops arrested a resident of Rahat inside the Gaza Strip who was found in possession of 100 kilograms of Captagon and hashish.",
+      "he": "כוחות צה״ל עצרו בתוך רצועת עזה תושב רהט שברשותו נמצאו כ-100 קילוגרמים של סמים מסוג קפטגון וחשיש."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian",
+       "u": "https://x.com/manniefabian/status/2132053457666261066"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZaSqLuWIAASYLN.jpg",
+     "photo_outlet": "Mannie Fabian",
+     "geo": {
+      "lat": 31.8756,
+      "lng": 34.7633,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1200__c3",
+       "name_en": "Security",
+       "name_he": "אבטחה",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Missiles",
+     "typeHe": "טילים",
+     "h": {
+      "en": "Briefly noted: J-20A Handover Ceremony Reveals Potential New PL-16 Air-to-Air Missiles",
+      "he": "בקצרה: טקס מסירת מטוסי J-20A חשף מה שעשויים להיות טילי אוויר-אוויר חדשים מדגם PL-16"
+     },
+     "s": {
+      "en": "Imagery from a PLAAF J-20A handover ceremony shows new air-to-air missiles with canted seeker heads, possibly the long-rumored PL-16.",
+      "he": "תיעוד מטקס מסירת מטוסי J-20A של חיל האוויר הסיני חושף טילי אוויר-אוויר חדשים בעלי ראשי ביות נטויים, ייתכן שמדובר ב-PL-16 המדובר."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2132042584927391933"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZaG0QJWcAA_1ec.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "geo": {
+      "lat": 39.9904,
+      "lng": 116.5789,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1200__c4",
+       "name_en": "Missiles",
+       "name_he": "טילים",
+       "manufacturer": "CN",
+       "country": "CN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 2 briefly noted.",
+     "Israeli focus prioritized with gun-running network and Gaza arrest.",
+     "Country focus: US (CCA, Black Hawk, Marines), China (J-11B, J-20A), UK (Ray Systems), Australia (Pearl Harbor training).",
+     "Deduplicated German F-35 training as it was previously covered on Dec 11."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 2 בקצרה.",
+     "תעדוף ישראלי עם חשיפת רשת הברחת הנשק והמעצר בעזה.",
+     "מיקוד מדינות: ארה״ב (CCA, בלאק הוק, מארינס), סין (J-11B, J-20A), בריטניה (ריי סיסטמס), אוסטרליה (הכשרה בפרל הרבור).",
+     "בוצע ניכוי כפילויות לאימוני ה-F-35 הגרמניים שכן הם כוסו ב-11 בדצמבר."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Integration of YFQ-42A Vengeance into future multi-national exercises.",
+     "Expansion of RUC-60 autonomous kits to other rotary-wing platforms.",
+     "AUKUS personnel integration milestones at U.S. naval facilities.",
+     "Chinese AESA radar developments on J-11B and J-16 platforms."
+    ],
+    "he": [
+     "שילוב ה-YFQ-42A ונג׳נס בתרגילים רב-לאומיים עתידיים.",
+     "הרחבת ערכות האוטונומיה RUC-60 לפלטפורמות כנף סובבת נוספות.",
+     "אבני דרך בשילוב אנשי AUKUS במתקני הצי האמריקאי.",
+     "פיתוחי מכ״ם AESA סיניים על פלטפורמות J-11B ו-J-16."
+    ]
+   },
+   "edition_key": "2026-12-13-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZZ4AmqW8AAFTzg.jpg",
+     "outlet": "Mannie Fabian",
+     "caption_en": "Weapons seized during the joint Shin Bet and Police operation against the Syrian smuggling ring.",
+     "caption_he": "כלי נשק שנתפסו במהלך המבצע המשותף של השב״כ והמשטרה נגד רשת ההברחה הסורית.",
+     "credit_en": "Photo: Israel Police via Mannie Fabian",
+     "credit_he": "תמונה: משטרת ישראל דרך מני פביאן",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Seized RPG-7 projectiles",
+     "context_reason": "The image shows seized military munitions (RPG-7 projectiles) consistent with the report of a weapons smuggling ring being dismantled.",
+     "dimensions": "844x1125",
+     "local_src": "img/2026-12-13-1200/C1.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/media/HZaFqYfXsAAfcLa.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "The modified J-11B prototype showing the unique canted radome design.",
+     "caption_he": "אב-הטיפוס המשופר של ה-J-11B המציג את עיצוב החרטום הנטוי הייחודי.",
+     "credit_en": "Photo: via RupprechtDeino",
+     "credit_he": "תמונה: דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "J-11B fighter prototype with modified radome",
+     "context_reason": "The image clearly shows the specific J-11B prototype described in the headline, featuring the distinct canted radome and pitot tube configuration.",
+     "dimensions": "561x578",
+     "local_src": "img/2026-12-13-1200/B4.jpg"
+    },
+    "C3": {
+     "url": "https://pbs.twimg.com/media/HZaSqLuWIAASYLN.jpg",
+     "outlet": "Mannie Fabian",
+     "caption_en": "Briefly noted: Israeli Citizen from Rahat Arrested in Gaza for Drug Smuggling",
+     "caption_he": "בקצרה: אזרח ישראלי מרהט נעצר בעזה בחשד להברחת סמים.",
+     "credit_en": "Photo via Mannie Fabian",
+     "credit_he": "תמונה דרך Mannie Fabian",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Seized bags containing narcotics",
+     "context_reason": "The image directly depicts the seized contraband (Captagon and hashish) mentioned in the story summary.",
+     "dimensions": "1043x323",
+     "local_src": "img/2026-12-13-1200/C3.jpg"
+    },
+    "C4": {
+     "url": "https://pbs.twimg.com/media/HZaG0QJWcAA_1ec.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "Briefly noted: J-20A Handover Ceremony Reveals Potential New PL-16 Air-to-Air Missiles",
+     "caption_he": "בקצרה: טקס מסירת מטוסי J-20A חשף מה שעשויים להיות טילי אוויר-אוויר חדשים מדגם PL-16",
+     "credit_en": "Photo via RupprechtDeino",
+     "credit_he": "תמונה דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "PLAAF J-20A fighter jet at a handover ceremony with a pilot and air-to-air missiles in the background",
+     "context_reason": "The image shows the specific J-20A aircraft and the associated air-to-air missiles mentioned in the story headline and summary.",
+     "dimensions": "1200x610",
+     "local_src": "img/2026-12-13-1200/C4.jpg"
+    }
+   }
+  },
   "2026-12-13-1130": {
    "date": "2026-12-13",
    "slot": "1130",
