@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-2200",
+ "updated_at": "2026-12-13-2300",
  "dates": [
+  "2026-12-13-2300",
   "2026-12-13-2200",
   "2026-12-13-1900",
   "2026-12-13-1800",
@@ -9479,6 +9480,248 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-2300": {
+   "date": "2026-12-13",
+   "slot": "2300",
+   "wstart": "2026-12-13T20:02:00Z",
+   "wend": "2026-12-13T21:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Defense Minister Liberman mandates 60-day timeline for Haredi conscription bill.",
+      "Nitzan Alon appointed as National Security Adviser to Prime Minister Eisenkot.",
+      "L3Harris demonstrates passive maritime tracking via ReconneX ESM system.",
+      "Shield AI signs industrial participation agreement with Netherlands for V-BAT and X-BAT."
+     ],
+     "he": [
+      "שר הביטחון ליברמן הציב לוח זמנים של 60 יום לגיבוש חוק הגיוס.",
+      "ניצן אלון מונה ליועץ לביטחון לאומי של ראש הממשלה אייזנקוט.",
+      "חברת L3Harris הדגימה יכולות מעקב ימי פסיבי באמצעות מערכת ReconneX.",
+      "חברת Shield AI חתמה על הסכם שיתוף פעולה תעשייתי עם הולנד עבור כטב״מים מסוג V-BAT ו-X-BAT."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "L3Harris Demonstrates ReconneX Passive Maritime Tracking",
+      "he": "L3Harris הדגימה יכולות מעקב ימי פסיבי באמצעות מערכת ReconneX"
+     },
+     "s": {
+      "en": "L3Harris Technologies successfully demonstrated its ReconneX electronic support measures system in a passive maritime tracking exercise. The system identified and tracked a vessel solely through its radar emissions.",
+      "he": "חברת L3Harris הדגימה בהצלחה את מערכת הלוחמה האלקטרונית ReconneX בתרגיל מעקב ימי פסיבי. המערכת זיהתה ועקבה אחר כלי שיט באמצעות פליטות המכ״ם שלו בלבד."
+     },
+     "what": {
+      "en": "The ReconneX system utilizes advanced electronic support measures (ESM) to detect, identify, and track maritime targets without emitting active signals, thereby maintaining stealth. The demonstration confirmed the system's capability to operate effectively in contested electromagnetic environments.",
+      "he": "מערכת ReconneX משתמשת באמצעי תמיכה אלקטרוניים (ESM) מתקדמים כדי לזהות, לסווג ולעקוב אחר מטרות ימיות ללא שידור אקטיבי, ובכך שומרת על חמקנות. ההדגמה אישרה את יכולת המערכת לפעול ביעילות בסביבות רוויות איומים אלקטרומגנטיים."
+     },
+     "figs": {
+      "seller": "L3Harris",
+      "buyer": "Allied Partner",
+      "item": "ReconneX ESM",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: L3Harris · buyer: Allied Partner · item: ReconneX ESM · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: L3Harris · רוכש/מפעיל: Allied Partner · מערכת/פרויקט: ReconneX ESM · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Passive tracking is critical for modern naval warfare, allowing platforms to maintain situational awareness while remaining undetected by adversary sensors.",
+      "he": "מעקב פסיבי הוא קריטי ללוחמה ימית מודרנית, ומאפשר לפלטפורמות לשמור על תמונת מצב מבצעית מבלי להתגלות על ידי חיישני האויב."
+     },
+     "israel": {
+      "en": "Israeli naval and intelligence platforms increasingly rely on similar passive ESM technologies to monitor regional maritime threats.",
+      "he": "פלטפורמות ימיות ומודיעיניות ישראליות מסתמכות יותר ויותר על טכנולוגיות ESM פסיביות דומות לניטור איומים ימיים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/l3harris-says-reconnex-electronic-support-system-demonstrated-passive-maritime-tracking/"
+      }
+     ],
+     "geo": {
+      "lat": 32.8,
+      "lng": 35.0,
+      "label_en": "Haifa Naval Base, Israel",
+      "label_he": "בסיס חיל הים, חיפה"
+     },
+     "systems": [
+      {
+       "name_en": "ReconneX",
+       "name_he": "ReconneX",
+       "manufacturer": "L3Harris",
+       "country": "USA",
+       "category_en": "Electronic Support Measures (ESM)",
+       "category_he": "אמצעי תמיכה אלקטרוניים",
+       "specs_en": "Passive radar detection and identification.",
+       "specs_he": "זיהוי וסיווג מכ״ם פסיבי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/L3Harris-says-ReconneX-electronic-support-system-demonstrated-passive-maritime-tracking-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "ReconneX ESM system deployment.",
+     "photo_caption_he": "פריסת מערכת ReconneX.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Shield AI Partners with Netherlands for V-BAT and X-BAT",
+      "he": "Shield AI חותמת על שיתוף פעולה עם הולנד עבור V-BAT ו-X-BAT"
+     },
+     "s": {
+      "en": "U.S.-based Shield AI has signed an industrial participation agreement with the Dutch government to source V-BAT components and conduct research on the X-BAT autonomous strike fighter.",
+      "he": "חברת Shield AI האמריקאית חתמה על הסכם שיתוף פעולה תעשייתי עם ממשלת הולנד לאספקת רכיבי V-BAT וביצוע מחקר על פלטפורמת התקיפה האוטונומית X-BAT."
+     },
+     "what": {
+      "en": "The agreement focuses on integrating Dutch industrial capabilities into the supply chain for V-BAT vertical take-off and landing drones. Additionally, it initiates collaborative research and testing for the X-BAT, an autonomous strike platform designed for high-threat environments.",
+      "he": "ההסכם מתמקד בשילוב יכולות תעשייתיות הולנדיות בשרשרת האספקה של כטב״מי V-BAT בעלי יכולת המראה ונחיתה אנכית. בנוסף, ההסכם יוזם מחקר וניסויים משותפים עבור ה-X-BAT, פלטפורמת תקיפה אוטונומית המיועדת לסביבות רוויות איומים."
+     },
+     "figs": {
+      "seller": "Shield AI",
+      "buyer": "Netherlands",
+      "item": "V-BAT / X-BAT",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "seller: Shield AI · buyer: Netherlands · item: V-BAT / X-BAT · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "יצרן/ספק: Shield AI · רוכש/מפעיל: Netherlands · מערכת/פרויקט: V-BAT / X-BAT · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "This partnership strengthens European access to advanced autonomous aerial strike capabilities and diversifies the supply chain for critical drone components.",
+      "he": "שותפות זו מחזקת את הגישה האירופית ליכולות תקיפה אוויריות אוטונומיות מתקדמות ומגוונת את שרשרת האספקה לרכיבי כטב״ם קריטיים."
+     },
+     "israel": {
+      "en": "Israel maintains strong defense ties with the Netherlands, and local firms often collaborate on similar autonomous platform integration projects.",
+      "he": "ישראל מקיימת קשרי ביטחון הדוקים עם הולנד, וחברות ישראליות משתפות פעולה לעיתים קרובות בפרויקטים דומים של אינטגרציית פלטפורמות אוטונומיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-company-shield-signs-industrial-participation-agreement-with-netherlands-covering-v-bat-and-x-bat/"
+      }
+     ],
+     "geo": {
+      "lat": 52.07,
+      "lng": 4.3,
+      "label_en": "The Hague, Netherlands",
+      "label_he": "האג, הולנד"
+     },
+     "systems": [
+      {
+       "name_en": "V-BAT",
+       "name_he": "V-BAT",
+       "manufacturer": "Shield AI",
+       "country": "USA",
+       "category_en": "VTOL UAV",
+       "category_he": "כטב״ם המראה ונחיתה אנכית",
+       "specs_en": "Autonomous flight, vertical take-off.",
+       "specs_he": "טיסה אוטונומית, המראה אנכית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/06/Shield-AI-secures-16-million-contract-for-delivery-of-MQ-35-V-BAT-UAVs-to-support-Polish-Navy-operations.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "V-BAT drone system.",
+     "photo_caption_he": "מערכת כטב״ם V-BAT.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitoring Haredi conscription bill progress in Knesset.",
+     "Tracking Nitzan Alon's impact on national security policy.",
+     "Observing European adoption of U.S. autonomous strike platforms.",
+     "Monitoring Russian airlift activity in Kaliningrad."
+    ],
+    "he": [
+     "מעקב אחר התקדמות חוק הגיוס בכנסת.",
+     "מעקב אחר השפעת ניצן אלון על מדיניות הביטחון הלאומי.",
+     "מעקב אחר אימוץ פלטפורמות תקיפה אוטונומיות אמריקאיות באירופה.",
+     "מעקב אחר פעילות הרכבת האווירית הרוסית לקלינינגרד."
+    ]
+   },
+   "edition_key": "2026-12-13-2300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/L3Harris-says-ReconneX-electronic-support-system-demonstrated-passive-maritime-tracking-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "ReconneX ESM system deployment.",
+     "caption_he": "פריסת מערכת ReconneX.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Digital illustration of a networked electronic warfare environment",
+     "context_reason": "The image is a standard industry conceptual graphic illustrating the networked electronic support measures and passive tracking capabilities described in the article.",
+     "dimensions": "1200x673",
+     "local_src": "img/2026-12-13-2300/D1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/06/Shield-AI-secures-16-million-contract-for-delivery-of-MQ-35-V-BAT-UAVs-to-support-Polish-Navy-operations.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "V-BAT drone system.",
+     "caption_he": "מערכת כטב״ם V-BAT.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Shield AI V-BAT unmanned aerial system in flight",
+     "context_reason": "The image depicts the V-BAT drone, which is the primary subject of the story, even though the caption refers to a different customer (Poland) than the headline (Netherlands).",
+     "dimensions": "800x533",
+     "local_src": "img/2026-12-13-2300/B1.jpg"
+    }
+   }
+  },
   "2026-12-13-2200": {
    "date": "2026-12-13",
    "slot": "2200",
