@@ -23812,82 +23812,6 @@ window.DEFENSE_BRIEF_FEED = {
      }
     },
     {
-     "id": "B2",
-     "domain": "aerial",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "DE",
-     "countryHe": "גרמניה",
-     "type": "Maritime Patrol Aircraft",
-     "typeHe": "מטוס סיור ימי",
-     "h": {
-      "en": "Country Focus (Germany): Bundestag Budget Committee Clears Path for Four Additional P-8A Poseidon Aircraft",
-      "he": "מיקוד מדינה (גרמניה): ועדת התקציב של הבונדסטאג סללה את הדרך לרכישת 4 מטוסי P-8A Poseidon נוספים"
-     },
-     "s": {
-      "en": "German parliamentary budget lawmakers have created the financial prerequisites in the 2027 defense budget planning to expand the German Navy's maritime patrol fleet with four additional Boeing P-8A Poseidon aircraft. The expansion reinforces Baltic and North Sea anti-submarine warfare (ASW) capabilities.",
-      "he": "מחוקקי התקציב בפרלמנט הגרמני אישרו את התנאים הכספיים בדיוני תקציב 2027 להרחבת צי מטוסי הסיור הימיים של הצי הגרמני בארבעה מטוסי Boeing P-8A Poseidon נוספים. ההרחבה תחזק את יכולות לחימת נגד צוללות (ASW) בים הבלטי ובים הצפוני."
-     },
-     "what": {
-      "en": "During negotiations for the 2027 federal budget, the Bundestag Budget Committee approved dedicated financial allocations allowing the Ministry of Defense to procure four additional P-8A Poseidon maritime surveillance and anti-submarine warfare aircraft. This decision increases Germany's overall planned Poseidon fleet beyond the initial eight platforms ordered under US Foreign Military Sales (FMS).",
-      "he": "במהלך המשא ומתן על התקציב הפדרלי לשנת 2027, ועדת התקציב של הבונדסטאג אישרה הקצאות כספיות ייעודיות המאפשרות למשרד ההגנה לרכוש ארבעה מטוסי מעקב ימיים נוספים מסוג P-8A פוסידון ולוחמה נגד צוללות. החלטה זו מגדילה את צי הפוסידון המתוכנן הכולל של גרמניה מעבר לשמונה הפלטפורמות הראשוניות שהוזמנו במסגרת מכירות צבאיות חוץ אמריקאיות (FMS)."
-     },
-     "figs": {
-      "seller": "Boeing / US Navy (FMS)",
-      "buyer": "German Navy (Bundeswehr)",
-      "item": "4 P-8A Poseidon Maritime Patrol Aircraft",
-      "val": "Undisclosed (Multi-Billion EUR line item)",
-      "deal_date": "2026-12-11",
-      "rep_date": "2026-12-11",
-      "en": "seller: Boeing / US Navy (FMS) · buyer: German Navy (Bundeswehr) · item: 4 P-8A Poseidon Maritime Patrol Aircraft · val: Undisclosed (Multi-Billion EUR line item) · deal_date: 2026-12-11 · rep_date: 2026-12-11",
-      "he": "מוכר: בואינג / הצי האמריקאי (FMS) · קונה: הצי הגרמני (בונדסווהר) · פריט: 4 P-8A מטוסי סיור ימיים של פוסידון · ערך: לא ידוע (פריט שורה של מיליארדי אירו) · תאריך_עסקה: 2026-12-11 · תאריך תשובה: 2026-12"
-     },
-     "why": {
-      "en": "Expanding the P-8A fleet secures NATO's northern flank against Russian submarine activity and ensures continuous long-range maritime surveillance capability following the retirement of Germany's P-3C Orion fleet.",
-      "he": "הרחבת צי ה-P-8A מבטיחה את הגנת האגף הצפוני של נאט״ו מפני פעילות צוללות רוסיות ומבטיחה רציפות מבצעית בסיור ימי ארוך-טווח בעקבות הוצאת מטוסי ה-P-3C אוריון משירות."
-     },
-     "israel": {
-      "en": "Germany's expanded naval ASW sensors integrate advanced radar sub-components, reflecting wider European adoption of modern maritime patrol systems.",
-      "he": "הרחבת מערכי הסיור הימי של גרמניה משתלבת במגמה האירופית לחיזוק חיישנים ימיים וציוד לחימה נגד צוללות."
-     },
-     "src": [
-      {
-       "t": "Hartpunkt",
-       "u": "https://www.hartpunkt.de/kauf-von-vier-weiteren-p-8a-poseidon-fuer-die-deutsche-marine-rueckt-naeher/"
-      }
-     ],
-     "geo": {
-      "lat": 52.5186,
-      "lng": 13.3763,
-      "label_en": "Bundestag, Berlin, Germany",
-      "label_he": "בונדסטאג, ברלין, גרמניה"
-     },
-     "systems": [
-      {
-       "name_en": "P-8A Poseidon",
-       "name_he": "P-8A פוסידון",
-       "manufacturer": "Boeing",
-       "country": "USA",
-       "category_en": "Maritime Patrol & Anti-Submarine Warfare Aircraft",
-       "category_he": "מטוס סיור ימי ולחימה נגד צוללות",
-       "specs_en": "APY-10 multi-mission maritime radar; sonobuoy dispensers; Mk 54 torpedoes and Harpoon missiles.",
-       "specs_he": "מכ״ם ימי APY-10; משגרי מצופים אקוסטיים; טורפדו Mk 54 וטילי הרפון."
-      }
-     ],
-     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2025/10/Seefernaufklaerer-und-U-Boot-Jaeger-Poseidon-P-8A-der-Deutschen-Marine_Bild_Bundeswehr_Benny-Rudloff.jpg",
-     "photo_outlet": "Hartpunkt",
-     "photo_credit_en": "",
-     "photo_credit_he": "",
-     "photo_caption_en": "",
-     "photo_caption_he": "",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
      "id": "B3",
      "domain": "aerial",
      "priority": "standard",
@@ -25069,8 +24993,8 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "Military Exercise",
      "typeHe": "תרגיל צבאי",
      "h": {
-      "en": "Briefly noted: IDF Division 91 to Begin Multi-Day Combat Exercise in Northern Israel and Southern Lebanon",
-      "he": "בקצרה: אוגדה 91 תחל בתרגיל לחימה רב-יומי בצפון הארץ ובדרום לבנון"
+      "en": "IDF Initiates Large-Scale Military Exercise in Northern Israel",
+      "he": "צה״ל פותח בתרגיל צבאי רחב-היקף במרחב הצפון."
      },
      "s": {
       "en": "The exercise, led by the National Ground Training Center, will involve heavy movement of naval vessels, aircraft, and drones across the Galilee and operational sectors in Lebanon.",
@@ -25084,6 +25008,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IAF Official X",
        "u": "https://x.com/IAFsite/status/2131328866484384102"
+      },
+      {
+       "t": "IDF Online",
+       "u": "https://x.com/idfonline/status/2131962794593374676"
       }
      ],
      "geo": {
@@ -25106,7 +25034,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים.",
+      "item": "Military Exercise"
      },
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
@@ -25114,11 +25043,23 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://pbs.twimg.com/media/HZP3WUAWUAAsumf.jpg",
      "photo_outlet": "IDF Official Website",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-13-0600"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The exercise, led by the National Ground Training Center, will involve heavy movement of naval vessels, aircraft, and drones across the Galilee and operational sectors in Lebanon.",
+      "The IDF has launched a multi-day military exercise across the Western and Eastern Galilee regions. The drill involves significant movement of naval vessels, aircraft, and drones.",
+      "The exercise, which began today and is scheduled to conclude on Wednesday, involves coordinated maneuvers across the Galilee. Residents are advised that explosive sounds and increased aerial and maritime activity are part of the planned training, with no secur"
+     ],
      "systems": [
       {
        "id": "sys-2026-12-11-1200__a1",
        "name_en": "Military Exercise",
-       "name_he": "תרגיל צבאי",
+       "name_he": "Military Exercise (תרגיל צבאי)",
        "manufacturer": "IL",
        "country": "IL",
        "category_en": "Air & Missile Defense System",
@@ -106662,6 +106603,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/german-navy-takes-delivery-of-fifth-boeing-p-8a-poseidon-with-three-more-aircraft-due-by-2029/"
+      },
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/kauf-von-vier-weiteren-p-8a-poseidon-fuer-die-deutsche-marine-rueckt-naeher/"
       }
      ],
      "geo": {
@@ -106692,13 +106637,14 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 6,
+     "merged_count": 8,
      "merged_from": [
       "2026-12-04-2000",
       "2026-12-05-0500",
       "2026-12-05-1300",
       "2026-12-07-1900",
-      "2026-12-08-1500"
+      "2026-12-08-1500",
+      "2026-12-11-1400"
      ],
      "_all_countries": [
       "de"
