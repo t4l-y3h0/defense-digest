@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-1800",
+ "updated_at": "2026-12-13-1900",
  "dates": [
+  "2026-12-13-1900",
   "2026-12-13-1800",
   "2026-12-13-1700",
   "2026-12-13-1600",
@@ -9477,6 +9478,156 @@
   }
  ],
  "digests": {
+  "2026-12-13-1900": {
+   "date": "2026-12-13",
+   "slot": "1900",
+   "wstart": "2026-12-13T16:02:00Z",
+   "wend": "2026-12-13T17:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF forces neutralize three threats in northern Gaza following border crossing.",
+      "Oshkosh Defense secures U.S. Army contract for CAML-M autonomous mobility platforms.",
+      "Czech CV90 IFV deliveries delayed due to failed mine and IED blast testing."
+     ],
+     "he": [
+      "כוחות צה״ל נטרלו שלושה איומים בצפון רצועת עזה לאחר שחצו את ה״קו הצהוב״.",
+      "חברת Oshkosh Defense זכתה בחוזה של צבא ארה״ב לפיתוח פלטפורמות ניידות אוטונומיות מסוג CAML-M.",
+      "עיכוב באספקת נגמ״שי CV90 לצבא צ׳כיה עקב כישלון במבחני עמידות למטעני צד ומוקשים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Operational Engagement",
+     "typeHe": "פעילות מבצעית",
+     "h": {
+      "en": "IDF Neutralizes Three Suspects Crossing 'Yellow Line' in Northern Gaza",
+      "he": "צה״ל נטרל שלושה חשודים שחצו את ה״קו הצהוב״ בצפון רצועת עזה."
+     },
+     "s": {
+      "en": "IDF forces identified and engaged three suspects who crossed the security line and approached troops. The suspects were neutralized from the air after failing to heed warnings to distance themselves.",
+      "he": "כוחות צה״ל זיהו שלושה חשודים שחצו את קו האבטחה והתקרבו לעבר הכוחות. החשודים נטרלו מהאוויר לאחר שלא נענו לקריאות להתרחק."
+     },
+     "what": {
+      "en": "IDF troops operating in the northern Gaza Strip identified three individuals crossing the 'Yellow Line' and approaching military positions in a threatening manner. Following failed attempts to distance the suspects, the IDF conducted an aerial strike to remove the threat.",
+      "he": "כוחות צה״ל הפועלים בצפון רצועת עזה זיהו שלושה חשודים שחצו את ה״קו הצהוב״ והתקרבו לעבר עמדות צבאיות באופן מאיים. לאחר ניסיונות כושלים להרחיקם, ביצעו הכוחות תקיפה אווירית להסרת האיום."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Aerial Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "item: Aerial Strike · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Aerial Strike · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Maintains security perimeter integrity in the Gaza sector and prevents potential infiltration or ambush attempts against IDF ground units.",
+      "he": "שמירה על שלמות המרחב הביטחוני בגזרת עזה ומניעת ניסיונות חדירה או מארב נגד כוחות קרקעיים של צה״ל."
+     },
+     "israel": {
+      "en": "Direct IDF operational activity in the Gaza Strip.",
+      "he": "פעילות מבצעית ישירה של צה״ל ברצועת עזה."
+     },
+     "src": [
+      {
+       "t": "IDF Online",
+       "u": "https://x.com/idfonline/status/2132145584228192618"
+      }
+     ],
+     "geo": {
+      "lat": 31.5,
+      "lng": 34.46,
+      "label_en": "Northern Gaza Strip",
+      "label_he": "צפון רצועת עזה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-1900__a1",
+       "name_en": "Aerial Strike",
+       "name_he": "Aerial Strike (פעילות מבצעית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: Aerial Strike · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+       "specs_he": "מערכת/פרויקט: Aerial Strike · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential follow-up on the Syrian gun-running network investigation.",
+     "Track Russian airlift activity into Kaliningrad for further escalation indicators.",
+     "Observe U.S. Air Force RC-135W flight patterns near French maritime borders.",
+     "Follow developments in the Indian Army's deployment of Mandarin AI translation tools."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בחקירת רשת הברחת הנשק הסורית.",
+     "ניטור פעילות הרכבת האווירית הרוסית לקלינינגרד כאינדיקטור להסלמה.",
+     "מעקב אחר נתיבי הטיסה של מטוסי ה-RC-135W של חיל האוויר האמריקאי ליד גבולותיה הימיים של צרפת.",
+     "מעקב אחר הטמעת כלי תרגום ה-AI למנדרינית בצבא הודו."
+    ]
+   },
+   "edition_key": "2026-12-13-1900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/czech-cv90-blast-delay.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Czech Army CV90 Deliveries Delayed Following Blast Test Failures",
+     "caption_he": "עיכוב באספקת נגמ״שי CV90 לצבא צ׳כיה עקב כישלון במבחני פיצוץ.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "CV90 infantry fighting vehicles in a field environment",
+     "context_reason": "The image depicts the exact military platform (CV90) discussed in the article, making it highly relevant for illustrating the story.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-13-1900/C1.jpg"
+    }
+   }
+  },
   "2026-12-13-1800": {
    "date": "2026-12-13",
    "slot": "1800",
@@ -28617,6 +28768,10 @@
        "u": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-army-selects-oshkosh-defense-for-autonomous-mobility-platform-under-caml-medium-program/"
+      },
+      {
        "t": "Oshkosh Defense",
        "u": "https://oshkoshdefense.com/oshkosh-defense-selected-to-support-us-armys-common-autonomous-multi-domain-launcher-medium-program/"
       },
@@ -28653,9 +28808,10 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-11-2000",
+      "2026-12-13-1900",
       "2026-12-11-evening"
      ],
      "_all_countries": [
@@ -28674,6 +28830,14 @@
        },
        "t": "Breaking Defense",
        "edition": "2026-12-11-2000"
+      },
+      {
+       "h": {
+        "en": "U.S. Army Selects Oshkosh Defense for CAML-M Autonomous Mobility Platform",
+        "he": "צבא ארה״ב בחר ב-Oshkosh Defense לפיתוח פלטפורמת ניידות אוטונומית מסוג CAML-M."
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-13-1900"
       },
       {
        "h": {
@@ -164471,6 +164635,10 @@
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/litauen-soll-100-schuetzenpanzer-des-typs-cv90-nordic-edition-erhalten/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/blast-trial-flaws-force-czech-army-to-wait-longer-for-cv90s/"
       }
      ],
      "photo_url": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_3792.jpg",
@@ -164478,14 +164646,16 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-11-28-1130",
       "2026-11-29-0500",
       "2026-11-29-1000",
-      "2026-11-30-0600"
+      "2026-11-30-0600",
+      "2026-12-13-1900"
      ],
      "_all_countries": [
+      "cz",
       "eu",
       "lt",
       "se"
