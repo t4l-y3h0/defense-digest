@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-13-0500",
+ "updated_at": "2026-12-13-0900",
  "dates": [
+  "2026-12-13-0900",
   "2026-12-13-0500",
   "2026-12-13-0400",
   "2026-12-13-0300",
@@ -9468,6 +9469,171 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-13-0900": {
+   "date": "2026-12-13",
+   "slot": "0900",
+   "wstart": "2026-12-13T03:02:00Z",
+   "wend": "2026-12-13T07:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF announces multi-day military exercise in Northern Israel involving air and naval assets.",
+      "Ukrainian air defenses report successful interception of 80 Russian drones overnight.",
+      "Russian drone and artillery strikes cause infrastructure damage in Dnipropetrovsk region."
+     ],
+     "he": [
+      "צה״ל מודיע על תרגיל צבאי רב-יומי במרחב הצפון, הכולל כלי שיט וכלי טיס.",
+      "מערך ההגנה האווירית של אוקראינה מדווח על יירוט מוצלח של 80 כטב״מים רוסיים במהלך הלילה.",
+      "תקיפות כטב״מים וארטילריה רוסיות גרמו לנזק לתשתיות במחוז דניפרופטרובסק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strike",
+     "typeHe": "תקיפה",
+     "h": {
+      "en": "Russian Drone and Artillery Strikes Damage Dnipropetrovsk Infrastructure",
+      "he": "תקיפות כטב״מים וארטילריה רוסיות פגעו בתשתיות במחוז דניפרופטרובסק."
+     },
+     "s": {
+      "en": "Russian forces conducted overnight strikes on the Dnipropetrovsk region using drones and artillery. The attack damaged transport and energy infrastructure as well as an office building.",
+      "he": "כוחות רוסיים ביצעו תקיפות ליליות במחוז דניפרופטרובסק באמצעות כטב״מים וארטילריה. התקיפה גרמה נזק לתשתיות תחבורה ואנרגיה וכן לבניין משרדים."
+     },
+     "what": {
+      "en": "The strike targeted multiple civilian and industrial sites in the Dnipropetrovsk region. Local authorities confirmed damage to energy facilities and transport networks, marking a continued focus on degrading regional logistics.",
+      "he": "התקיפה כוונה למספר אתרים אזרחיים ותעשייתיים במחוז דניפרופטרובסק. הרשויות המקומיות אישרו נזק למתקני אנרגיה ורשתות תחבורה, דבר המעיד על התמקדות מתמשכת בפגיעה בלוגיסטיקה האזורית."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Infrastructure Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "item: Infrastructure Strike · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Infrastructure Strike · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Highlights the vulnerability of regional energy and transport grids to persistent drone-based attrition.",
+      "he": "מדגיש את פגיעות רשתות האנרגיה והתחבורה האזוריות ללוחמת התשה מתמשכת מבוססת כטב״מים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194672-russian-forces-attack-dnipropetrovsk-region-overnight-damaging-transport-and-energy-infrastructure.html"
+      }
+     ],
+     "geo": {
+      "lat": 48.46,
+      "lng": 35.04,
+      "label_en": "Dnipro, Ukraine",
+      "label_he": "דניפרו, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-13-0900__c1",
+       "name_en": "Infrastructure Strike",
+       "name_he": "Infrastructure Strike (תקיפה)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Infrastructure Strike · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+       "specs_he": "מערכת/פרויקט: Infrastructure Strike · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2024_05/thumb_files/630_360_1716022077-259.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Damage assessment in Dnipropetrovsk region.",
+     "photo_caption_he": "הערכת נזקים במחוז דניפרופטרובסק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Northern Israel exercise for potential escalation indicators.",
+     "Track Russian drone saturation rates in Ukraine.",
+     "Assess impact of infrastructure strikes on Ukrainian winter energy stability.",
+     "Observe Japanese missile testing developments."
+    ],
+    "he": [
+     "מעקב אחר התרגיל בצפון ישראל לאיתור אינדיקציות להסלמה.",
+     "מעקב אחר שיעורי הרוויה של כטב״מים רוסיים באוקראינה.",
+     "הערכת השפעת תקיפות התשתית על יציבות האנרגיה החורפית באוקראינה.",
+     "מעקב אחר התפתחויות בניסויי טילים יפניים."
+    ]
+   },
+   "edition_key": "2026-12-13-0900",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797142401-537.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukrainian air defense operations.",
+     "caption_he": "פעולות הגנה אווירית אוקראינית.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ukrainian soldier firing a heavy machine gun from a technical vehicle at night",
+     "context_reason": "The image depicts a mobile air defense unit, which is the standard method used by Ukrainian forces to intercept low-flying drones, directly supporting the story context.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-13-0900/B1.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2024_05/thumb_files/630_360_1716022077-259.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damage assessment in Dnipropetrovsk region.",
+     "caption_he": "הערכת נזקים במחוז דניפרופטרובסק.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Large plume of black smoke rising into the sky",
+     "context_reason": "The image depicts a large plume of smoke, which is a standard and relevant visual representation of the aftermath of a drone or artillery strike on infrastructure.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-13-0900/C1.jpg"
+    }
+   }
+  },
   "2026-12-13-0500": {
    "date": "2026-12-13",
    "slot": "0500",
@@ -25043,11 +25209,12 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://pbs.twimg.com/media/HZP3WUAWUAAsumf.jpg",
      "photo_outlet": "IDF Official Website",
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-13-0600",
       "2026-12-13-0700",
-      "2026-12-13-0800"
+      "2026-12-13-0800",
+      "2026-12-13-0900"
      ],
      "_all_countries": [
       "il"
@@ -25073,6 +25240,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "idfonline",
        "edition": "2026-12-13-0800"
+      },
+      {
+       "h": {
+        "en": "IDF Initiates Multi-Domain Military Exercise in Northern Israel",
+        "he": "צה״ל פותח בתרגיל צבאי רב-זרועי במרחב הגליל."
+       },
+       "t": "IDF Online",
+       "edition": "2026-12-13-0900"
       }
      ],
      "systems": [
@@ -87865,6 +88040,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html"
       }
      ],
      "geo": {
@@ -87896,11 +88075,12 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-07-0900",
       "2026-12-09-1000",
-      "2026-12-11-1400"
+      "2026-12-11-1400",
+      "2026-12-13-0900"
      ],
      "_all_countries": [
       "ua"
@@ -87934,6 +88114,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Ukrinform",
        "edition": "2026-12-11-1400"
+      },
+      {
+       "h": {
+        "en": "Ukrainian Air Defenses Neutralize 80 Russian Drones Overnight",
+        "he": "הגנה אווירית אוקראינית יירטה 80 כטב״מים רוסיים במהלך הלילה."
+       },
+       "t": "Ukrinform",
+       "edition": "2026-12-13-0900"
       }
      ]
     },
