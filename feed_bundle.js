@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-1200",
+ "updated_at": "2026-12-14-1300",
  "dates": [
+  "2026-12-14-1300",
   "2026-12-14-1200",
   "2026-12-14-1130",
   "2026-12-14-1000",
@@ -9487,6 +9488,416 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-14-1300": {
+   "date": "2026-12-14",
+   "slot": "1300",
+   "wstart": "2026-12-14T10:03:00Z",
+   "wend": "2026-12-14T11:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Israeli Air Force's Ofek 324 unit has commenced training proprietary AI models on classified operational data using new GPU-based infrastructure.",
+      "China's AVIC unveiled the PLFR-1, a reusable jet-powered drone interceptor that appears to be a direct copy of Anduril's Roadrunner.",
+      "Iran's IRGC claims to have struck a U.S. drone guidance center in Kuwait, while Kuwaiti air defenses report engaging hostile targets."
+     ],
+     "he": [
+      "יחידת אופק 324 של חיל האוויר החלה באימון מודלי בינה מלאכותית על בסיס נתונים מבצעיים מסווגים ותשתית מחשוב מבוססת GPU חדשה.",
+      "חברת AVIC הסינית חשפה את ה-PLFR-1, מיירט כטב״ם סילוני רב-פעמי שנראה כהעתק ישיר של ה-Roadrunner מבית Anduril.",
+      "משמרות המהפכה של איראן טוענים כי תקפו מרכז הנחיית כטב״מים אמריקאי בכווית; מערכות ההגנה האווירית של כווית הופעלו נגד מטרות עוינות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "AI & Computing",
+     "typeHe": "בינה מלאכותית ומחשוב",
+     "h": {
+      "en": "IAF Ofek 324 Unit Deploys GPU Infrastructure to Train AI on Classified Data",
+      "he": "יחידת אופק 324 של חיל האוויר פורסת תשתית GPU לאימון בינה מלאכותית על נתונים מסווגים"
+     },
+     "s": {
+      "en": "The Israeli Air Force has established a dedicated GPU-based computing environment to train artificial intelligence models on its most sensitive classified datasets. The initiative, led by the Ofek 324 development unit, aims to internalize AI capabilities for operational decision-making.",
+      "he": "חיל האוויר הישראלי הקים סביבת מחשוב ייעודית מבוססת GPU לאימון מודלי בינה מלאכותית על מאגרי הנתונים המסווגים ביותר שלו. היוזמה, בהובלת יחידת הפיתוח אופק 324, נועדה להטמיע יכולות בינה מלאכותית בתהליכי קבלת החלטות מבצעיים."
+     },
+     "what": {
+      "en": "The outgoing commander of Ofek 324 revealed that the unit is building its own high-performance computing infrastructure to avoid reliance on external cloud providers for sensitive tasks. By training models on internal classified data, the IAF seeks to enhance target recognition, predictive maintenance, and mission planning while maintaining strict data sovereignty.",
+      "he": "מפקד יחידת אופק 324 היוצא חשף כי היחידה בונה תשתית מחשוב עתירת ביצועים עצמאית כדי להימנע מתלות בספקי ענן חיצוניים למשימות רגישות. באמצעות אימון מודלים על נתונים מסווגים פנימיים, חיל האוויר שואף לשפר את זיהוי המטרות, התחזוקה החזויה ותכנון המשימות, תוך שמירה על ריבונות נתונים קפדנית."
+     },
+     "figs": {
+      "seller": "NVIDIA (implied)",
+      "buyer": "IAF Ofek 324",
+      "item": "GPU Computing Infrastructure",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: NVIDIA (implied) · buyer: IAF Ofek 324 · item: GPU Computing Infrastructure · val: Undisclosed · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: NVIDIA (משוער) · רוכש/מפעיל: טייסת 324 (אופק) בחיל האוויר · מערכת/פרויקט: תשתית מחשוב מבוססת מעבדים גרפיים (GPU) · היקף: לא פורסם · תאריך עסקה: 14/12/2026 · תאריך דיווח: 14/12/2026"
+     },
+     "why": {
+      "en": "This move represents a shift toward 'Sovereign AI' in defense, ensuring that the most critical military algorithms are developed in-house without exposure to commercial or foreign networks.",
+      "he": "מהלך זה מייצג מעבר ל-'בינה מלאכותית ריבונית' במערכת הביטחון, המבטיח כי האלגוריתמים הצבאיים הקריטיים ביותר יפותחו בתוך הארגון ללא חשיפה לרשתות מסחריות או זרות."
+     },
+     "israel": {
+      "en": "Direct development by the IAF's primary software and technology unit to support multi-domain operations.",
+      "he": "פיתוח ישיר של יחידת התוכנה והטכנולוגיה המרכזית של חיל האוויר לתמיכה במבצעים רב-זרועיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/14/israel-ai-classified-data/"
+      }
+     ],
+     "geo": {
+      "lat": 31.927,
+      "lng": 34.811,
+      "label_en": "Palmachim Airbase, Israel",
+      "label_he": "בסיס פלמחים, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Ofek 324 AI Infrastructure",
+       "name_he": "תשתית בינה מלאכותית אופק 324",
+       "manufacturer": "IAF Ofek 324",
+       "country": "Israel",
+       "category_en": "Defense Computing",
+       "category_he": "מחשוב ביטחוני",
+       "specs_en": "GPU-based high-performance computing (HPC) for training LLMs and computer vision on classified datasets.",
+       "specs_he": "מחשוב עתיר ביצועים (HPC) מבוסס GPU לאימון מודלי שפה גדולים וראייה ממוחשבת על נתונים מסווגים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-israeli-air-force-ai-classified.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED",
+      "CONFLICT"
+     ],
+     "country": "KW",
+     "countryHe": "כווית",
+     "type": "Missile/Drone Strike",
+     "typeHe": "תקיפת טילים/כטב״ם",
+     "h": {
+      "en": "Iran Claims Strike on U.S. Drone Center at Kuwaiti Air Base",
+      "he": "איראן טוענת לתקיפת מרכז כטב״מים אמריקאי בבסיס אווירי בכווית"
+     },
+     "s": {
+      "en": "Iran's Revolutionary Guards (IRGC) claim to have launched missile and drone strikes against a U.S. drone guidance center in Kuwait. Kuwaiti authorities confirmed their air defenses engaged hostile drones during the incident.",
+      "he": "משמרות המהפכה של איראן טוענים כי שיגרו תקיפות טילים וכטב״מים נגד מרכז הנחיית כטב״מים אמריקאי בכווית. רשויות כווית אישרו כי מערכות ההגנה האווירית שלהן פעלו נגד כטב״מים עוינים במהלך האירוע."
+     },
+     "what": {
+      "en": "The IRGC statement specified the target as a guidance facility at a Kuwaiti air base (likely Ali Al Salem). While Iran claims successful hits, Kuwaiti officials stated that projectiles were intercepted, though the extent of any ground damage remains unverified. This follows a period of heightened regional tension and reported Iranian drone activity in neighboring theaters.",
+      "he": "הצהרת משמרות המהפכה ציינה כי היעד היה מתקן הנחיה בבסיס אווירי כוויתי (ככל הנראה עלי אל-סאלם). בעוד איראן טוענת לפגיעות מוצלחות, גורמים כוויתיים מסרו כי הכלים יורטו, אם כי היקף הנזק על הקרקע טרם אומת. האירוע מגיע לאחר תקופה של מתיחות אזורית גוברת ודיווחים על פעילות כטב״מים איראנית בזירות סמוכות."
+     },
+     "figs": {
+      "seller": "Iran (Attacker)",
+      "buyer": "U.S./Kuwait (Target)",
+      "item": "Missiles and Loitering Munitions",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: Iran (Attacker) · buyer: U.S./Kuwait (Target) · item: Missiles and Loitering Munitions · val: Undisclosed · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: איראן (תוקף) · רוכש/מפעיל: ארה״ב/כווית (יעד) · מערכת/פרויקט: טילים וחימוש משוטט · היקף: לא פורסם · תאריך עסקה: 14/12/2026 · תאריך דיווח: 14/12/2026"
+     },
+     "why": {
+      "en": "A direct claim of responsibility for striking a U.S. facility in a Gulf state marks a significant escalation in Iran's regional kinetic operations.",
+      "he": "נטילת אחריות ישירה על תקיפת מתקן אמריקאי במדינת מפרץ מהווה הסלמה משמעותית בפעילות המבצעית של איראן באזור."
+     },
+     "israel": {
+      "en": "The use of long-range precision drones against hardened military infrastructure is a direct threat profile shared by Israel.",
+      "he": "השימוש בכטב״מים מדויקים לטווח רחוק נגד תשתית צבאית ממוגנת מהווה פרופיל איום ישיר המשותף גם לישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/14/iran-hit-us-drone-center/"
+      }
+     ],
+     "geo": {
+      "lat": 29.345,
+      "lng": 47.52,
+      "label_en": "Ali Al Salem Air Base, Kuwait",
+      "label_he": "בסיס חיל האוויר עלי אל-סאלם, כווית"
+     },
+     "systems": [
+      {
+       "name_en": "IRGC Loitering Munitions",
+       "name_he": "חימוש משוטט של משמרות המהפכה",
+       "manufacturer": "HESA / Shahed Aviation",
+       "country": "Iran",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Long-range autonomous strike capabilities; satellite-guided.",
+       "specs_he": "יכולות תקיפה אוטונומיות לטווח ארוך; הנחיית לוויין."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-guards-drone-center-kuwait-1.jpg",
+     "note": {
+      "en": "CONFIRMED/CONFLICT — Verified via cited open source(s).",
+      "he": "CONFIRMED/CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Unmanned Surface Vessel",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "U.S. Procures Additional Lyntris MV-20 USVs for Weapon Integration Trials",
+      "he": "ארה״ב רוכשת כשב״מים נוספים מדגם Lyntris MV-20 לניסויי שילוב חימוש"
+     },
+     "s": {
+      "en": "The United States has expanded its fleet of Lyntris MV-20 unmanned surface vessels (USVs), with plans to integrate precision-guided weapons for maritime strike missions.",
+      "he": "ארצות הברית הרחיבה את צי כלי השיט הבלתי מאוישים (כשב״מים) מדגם Lyntris MV-20, עם תוכניות לשילוב חימוש מונחה מדויק למשימות תקיפה ימית."
+     },
+     "what": {
+      "en": "The MV-20 is a high-speed, low-signature USV designed for intelligence, surveillance, and reconnaissance (ISR). The new procurement phase focuses on transforming the platform into a kinetic asset by equipping it with small-diameter missiles or loitering munitions to support distributed maritime operations.",
+      "he": "ה-MV-20 הוא כשב״ם מהיר בעל חתימה נמוכה המיועד למודיעין, תצפית וסיור (ISR). שלב הרכש החדש מתמקד בהפיכת הפלטפורמה לאמצעי תקיפה באמצעות הצטיידות בטילים קטנים או בחימוש משוטט לתמיכה במבצעים ימיים מבוזרים."
+     },
+     "figs": {
+      "seller": "Lyntris",
+      "buyer": "U.S. Navy / SOCOM",
+      "item": "MV-20 USVs",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: Lyntris · buyer: U.S. Navy / SOCOM · item: MV-20 USVs · val: Undisclosed · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: Lyntris · רוכש/מפעיל: U.S. Navy / SOCOM · מערכת/פרויקט: MV-20 USVs · היקף: Undisclosed · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "The shift toward armed USVs reflects the U.S. Navy's strategy to counter peer adversaries in contested waters using expendable, high-lethality autonomous systems.",
+      "he": "המעבר לכשב״מים חמושים משקף את אסטרטגיית הצי האמריקאי להתמודדות עם יריבים שווי-כוח במים במחלוקת באמצעות מערכות אוטונומיות מתכלות בעלות קטלניות גבוהה."
+     },
+     "israel": {
+      "en": "Israel is a global leader in armed USVs (e.g., Rafael Protector, Elbit Seagull); this U.S. move validates the operational concept pioneered by Israeli industry.",
+      "he": "ישראל היא מובילה עולמית בתחום הכשב״מים החמושים (למשל ה-Protector של רפאל וה-Seagull של אלביט); המהלך האמריקאי נותן תוקף לקונספט המבצעי שבו חלוצה התעשייה הישראלית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/14/us-lyntris-mv20-unmanned-boats/"
+      }
+     ],
+     "geo": {
+      "lat": 36.94,
+      "lng": -76.32,
+      "label_en": "Norfolk, Virginia, USA",
+      "label_he": "נורפוק, וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Lyntris MV-20",
+       "name_he": "Lyntris MV-20",
+       "manufacturer": "Lyntris",
+       "country": "USA",
+       "category_en": "Unmanned Surface Vessel (USV)",
+       "category_he": "כלי שיט בלתי מאויש (כשב״ם)",
+       "specs_en": "High-speed, low-profile hull; modular payload for ISR or kinetic strike.",
+       "specs_he": "גוף מהיר בעל פרופיל נמוך; מטען ייעודי מודולרי ל-ISR או תקיפה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/69e912c7255559ed3445b9c3_LYNTRIS-1-scaled.webp",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Targeted Strike",
+     "typeHe": "סיכול ממוקד",
+     "tier": "brief",
+     "h": {
+      "en": "IDF Eliminates Oct 7 Invaders in Targeted Gaza Strikes",
+      "he": "צה״ל חיסל בתקיפות ממוקדות ברצועת עזה מחבלים שהשתתפו בטבח ה-7 באוקטובר"
+     },
+     "s": {
+      "en": "The IDF confirmed that three terrorists killed in recent strikes in Khan Yunis, including Hamas anti-tank commander Tawfiq Abu Musa, had invaded Israel during the October 7 massacre.",
+      "he": "צה״ל אישר כי שלושה מחבלים שחוסלו בתקיפות האחרונות בחאן יונס, בהם מפקד מערך הנ״ט של חמאס תופיק אבו מוסא, פשטו לשטח ישראל במהלך טבח ה-7 באוקטובר"
+     },
+     "what": {
+      "en": "The joint IDF and Shin Bet operation targeted a group of eight Hamas operatives and a PIJ commander. Abu Musa was specifically identified as having participated in the raid on the Sufa military post.",
+      "he": "במבצע משותף של צה״ל ושב״כ הותקפה חוליה של שמונה פעילי חמאס ומפקד בגא״פ. אבו מוסא זוהה כמי שהשתתף בפשיטה על מוצב סופה"
+     },
+     "figs": {
+      "seller": "IDF",
+      "buyer": "Hamas (Target)",
+      "item": "Targeted Strike",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: IDF · buyer: Hamas (Target) · item: Targeted Strike · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: IDF · רוכש/מפעיל: Hamas (Target) · מערכת/פרויקט: Targeted Strike · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "Ongoing accountability for the October 7 attacks remains a primary operational objective for Israeli security forces.",
+      "he": "מיצוי הדין עם האחראים לטבח ה-7 באוקטובר נותר יעד מבצעי מרכזי של כוחות הביטחון"
+     },
+     "israel": {
+      "en": "Direct operational update from the IDF and Shin Bet.",
+      "he": "עדכון מבצעי מדוברות צה״ל ושב״כ"
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2132425423501898098"
+      }
+     ],
+     "geo": {
+      "lat": 31.34,
+      "lng": 34.3,
+      "label_en": "Khan Yunis, Gaza Strip",
+      "label_he": "חאן יונס, רצועת עזה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1300__c1",
+       "name_en": "Targeted Strike",
+       "name_he": "Targeted Strike (סיכול ממוקד)",
+       "manufacturer": "IDF",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: IDF · buyer: Hamas (Target) · item: Targeted Strike · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+       "specs_he": "יצרן/ספק: IDF · רוכש/מפעיל: Hamas (Target) · מערכת/פרויקט: Targeted Strike · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZflmQwWYAADg8V.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "IDF Official"
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 2 briefly noted.",
+     "Deduplicated stories: Oshkosh CAML-M, Airbus Tiger Mk III, and USAF Platform One (already in archive).",
+     "Country focus: Germany (Rohde & Schwarz), India (Vietnam Expo context), China (PLFR-1, CR500)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 2 בקצרה.",
+     "סיפורים שהוסרו עקב כפילות: Oshkosh CAML-M, Airbus Tiger Mk III, ו-USAF Platform One (כבר מופיעים בארכיון).",
+     "מיקוד מדינות: גרמניה (רודה ושוורץ), הודו (הקשר לתערוכת וייטנאם), סין (PLFR-1, CR500)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Iranian claims of strikes in Kuwait and potential U.S. retaliatory posture.",
+     "Further sightings of Chinese PLFR-1 and its operational testing status.",
+     "Deployment of CR500 drones in Burkina Faso and impact on Sahel insurgency.",
+     "IAF Ofek 324's progress in deploying AI-driven target recognition."
+    ],
+    "he": [
+     "טענות איראן לתקיפות בכווית ועמדת תגובה אמריקאית אפשרית.",
+     "תצפיות נוספות של ה-PLFR-1 הסיני וסטטוס הניסויים המבצעיים שלו.",
+     "פריסת כטב״מי CR500 בבורקינה פאסו והשפעתם על המרידה בסאהל.",
+     "התקדמות יחידת אופק 324 של חיל האוויר בפריסת זיהוי מטרות מבוסס בינה מלאכותית."
+    ]
+   },
+   "edition_key": "2026-12-14-1300",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-israeli-air-force-ai-classified.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "IAF Ofek 324 Unit Deploys GPU Infrastructure to Train AI on Classified Data",
+     "caption_he": "יחידת אופק 324 של חיל האוויר פורסת תשתית GPU לאימון בינה מלאכותית על נתונים מסווגים",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Israeli Air Force unmanned aerial vehicles (UAVs) in flight",
+     "context_reason": "The image depicts Israeli military drones, which are the primary operational assets managed by the IAF and relevant to the context of AI-driven operational decision-making.",
+     "dimensions": "1600x1132",
+     "local_src": "img/2026-12-14-1300/A1.jpg"
+    },
+    "A3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-guards-drone-center-kuwait-1.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Iran Claims Strike on U.S. Drone Center at Kuwaiti Air Base",
+     "caption_he": "איראן טוענת לתקיפת מרכז כטב״מים אמריקאי בבסיס אווירי בכווית",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Patriot missile battery firing in a desert environment",
+     "context_reason": "The image shows a surface-to-air missile system, which is highly relevant to the story regarding Kuwaiti air defenses engaging hostile drones.",
+     "dimensions": "1000x670",
+     "local_src": "img/2026-12-14-1300/A3.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/69e912c7255559ed3445b9c3_LYNTRIS-1-scaled.webp",
+     "outlet": "The Defense Post",
+     "caption_en": "U.S. Procures Additional Lyntris MV-20 USVs for Weapon Integration Trials",
+     "caption_he": "ארה״ב רוכשת כשב״מים נוספים מדגם Lyntris MV-20 לניסויי שילוב חימוש",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Lyntris MV-20 unmanned surface vessel",
+     "context_reason": "The image directly depicts the Lyntris MV-20 USV mentioned in the headline, confirming its relevance to the story.",
+     "dimensions": "1600x967",
+     "local_src": "img/2026-12-14-1300/D1.jpg"
+    },
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZflmQwWYAADg8V.jpg",
+     "outlet": "IDF Official",
+     "caption_en": "IDF Eliminates Oct 7 Invaders in Targeted Gaza Strikes",
+     "caption_he": "צה״ל חיסל בתקיפות ממוקדות ברצועת עזה מחבלים שהשתתפו בטבח ה-7 באוקטובר",
+     "credit_en": "Photo via IDF Official",
+     "credit_he": "תמונה דרך IDF Official",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IDF infographic showing photos of three eliminated Hamas commanders",
+     "context_reason": "The image is an official IDF graphic directly identifying the specific individuals mentioned in the story summary as having been eliminated.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-14-1300/C1.jpg"
+    }
+   }
+  },
   "2026-12-14-1200": {
    "date": "2026-12-14",
    "slot": "1200",
