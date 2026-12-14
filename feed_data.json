@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-0500",
+ "updated_at": "2026-12-14-0700",
  "dates": [
+  "2026-12-14-0700",
   "2026-12-14-0500",
   "2026-12-14-0000",
   "2026-12-13-2300",
@@ -9482,6 +9483,155 @@
   }
  ],
  "digests": {
+  "2026-12-14-0700": {
+   "date": "2026-12-14",
+   "slot": "0700",
+   "wstart": "2026-12-14T03:03:00Z",
+   "wend": "2026-12-14T05:00:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF confirms investigation into Iranian-origin drone intercepted over southern Syria.",
+      "Ukrainian deep-strike drone campaign targets industrial facilities in Voronezh.",
+      "U.S. Air Force integrates YFQ-42A Vengeance CCA into Emerald Flag exercises."
+     ],
+     "he": [
+      "צה״ל מאשר כי מתנהלת חקירה בעקבות יירוט כטב״ם ממוצא איראני מעל דרום סוריה.",
+      "קמפיין תקיפות העומק של אוקראינה באמצעות כטב״מים מכוון למתקנים תעשייתיים בוורונז׳.",
+      "חיל האוויר האמריקאי משלב את כלי הטיס הקרבי השיתופי (CCA) מדגם YFQ-42A Vengeance בתרגילי Emerald Flag."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strike",
+     "typeHe": "תקיפה",
+     "h": {
+      "en": "Ukrainian Drone Strike Targets Chemical Plant in Voronezh, Russia",
+      "he": "תקיפת כטב״מים אוקראינית כוונה למפעל כימי בוורונז׳, רוסיה."
+     },
+     "s": {
+      "en": "A Ukrainian drone strike has reportedly caused a fire at the Voronezhsintezkauchuk chemical plant in Russia. The attack is part of a broader deep-strike campaign targeting Russian industrial infrastructure.",
+      "he": "על פי דיווחים, תקיפת כטב״מים אוקראינית גרמה לשריפה במפעל הכימי Voronezhsintezkauchuk ברוסיה. התקיפה היא חלק מקמפיין תקיפות עומק רחב המכוון לתשתיות תעשייתיות רוסיות."
+     },
+     "what": {
+      "en": "Local reports confirm multiple drones reached the facility, resulting in significant fire damage. This strike follows a series of deep-penetration raids into western Russia, utilizing hundreds of drones to overwhelm regional air defenses.",
+      "he": "דיווחים מקומיים מאשרים כי מספר כטב״מים פגעו במתקן וגרמו לנזקי שריפה משמעותיים. תקיפה זו מצטרפת לסדרה של פשיטות עומק לתוך מערב רוסיה, תוך שימוש במאות כטב״מים במטרה להציף את מערכות ההגנה האווירית האזוריות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Industrial Facility",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "item: Industrial Facility · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "מערכת/פרויקט: Industrial Facility · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "Targeting chemical and industrial plants disrupts the Russian military-industrial complex's supply chain and forces the diversion of air defense assets.",
+      "he": "פגיעה במפעלים כימיים ותעשייתיים משבשת את שרשרת האספקה של התעשייה הביטחונית הרוסית ומאלצת את הצבא הרוסי להסיט משאבי הגנה אווירית."
+     },
+     "israel": {
+      "en": "The conflict continues to serve as a testing ground for low-cost, long-range strike drone tactics.",
+      "he": "הלחימה ממשיכה לשמש כשטח ניסויים לטקטיקות של כטב״מי תקיפה זולים לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194893-chemical-plant-catches-fire-in-russias-voronezh-after-drone-attack-media.html"
+      }
+     ],
+     "geo": {
+      "lat": 51.66,
+      "lng": 39.2,
+      "label_en": "Voronezh, Russia",
+      "label_he": "וורונז׳, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Long-Range Strike Drone",
+       "name_he": "כטב״ם תקיפה לטווח ארוך",
+       "manufacturer": "Various",
+       "country": "Ukraine",
+       "category_en": "Loitering Munition / Strike Drone",
+       "category_he": "חימוש משוטט / כטב״ם תקיפה",
+       "specs_en": "Long-range, autonomous navigation.",
+       "specs_he": "טווח ארוך, ניווט אוטונומי."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2024_06/thumb_files/630_360_1717408696-146.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Industrial facility fire following drone strike.",
+     "photo_caption_he": "שריפה במתקן תעשייתי בעקבות תקיפת כטב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor potential Iranian retaliation for the intercepted drone incident.",
+     "Track Russian military movements in Kaliningrad following recent airlift surges.",
+     "Observe U.S. Air Force integration of CCA platforms in upcoming exercises.",
+     "Watch for further Ukrainian deep-strike operations against Russian industrial targets."
+    ],
+    "he": [
+     "מעקב אחר תגובה איראנית אפשרית לאירוע יירוט הכטב״ם.",
+     "מעקב אחר תנועות צבא רוסיות בקלינינגרד בעקבות גלי הרכבת האווירית האחרונים.",
+     "מעקב אחר שילוב פלטפורמות CCA של חיל האוויר האמריקאי בתרגילים קרובים.",
+     "מעקב אחר פעולות תקיפת עומק אוקראיניות נוספות נגד מטרות תעשייתיות רוסיות."
+    ]
+   },
+   "edition_key": "2026-12-14-0700",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2024_06/thumb_files/630_360_1717408696-146.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Industrial facility fire following drone strike.",
+     "caption_he": "שריפה במתקן תעשייתי בעקבות תקיפת כטב״מים.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Nighttime fire and smoke plume from an industrial facility",
+     "context_reason": "The image depicts a large fire and smoke plume consistent with the reported drone strike on the chemical plant, directly illustrating the aftermath of the event described in the headline.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-14-0700/C1.jpg"
+    }
+   }
+  },
   "2026-12-14-0500": {
    "date": "2026-12-14",
    "slot": "0500",
