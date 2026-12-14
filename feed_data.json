@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-0700",
+ "updated_at": "2026-12-14-0800",
  "dates": [
+  "2026-12-14-0800",
   "2026-12-14-0700",
   "2026-12-14-0500",
   "2026-12-14-0000",
@@ -9483,6 +9484,156 @@
   }
  ],
  "digests": {
+  "2026-12-14-0800": {
+   "date": "2026-12-14",
+   "slot": "0800",
+   "wstart": "2026-12-14T05:00:00Z",
+   "wend": "2026-12-14T06:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Polish FM calls for NATO to intercept Russian missiles over Ukraine.",
+      "U.S. Air Force YFQ-42A Vengeance drone wingman completes first major exercise.",
+      "German pilots begin F-35A training in Arkansas."
+     ],
+     "he": [
+      "שר החוץ הפולני קורא לנאט״ו ליירט טילים רוסיים מעל אוקראינה.",
+      "כטב״ם הליווי הקרבי YFQ-42A Vengeance של חיל האוויר האמריקני השלים תרגיל מרכזי ראשון.",
+      "טייסים גרמנים החלו באימוני F-35A בארקנסו."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Polish FM Urges NATO Allies to Intercept Russian Missiles Over Ukraine",
+      "he": "שר החוץ הפולני קורא לבעלות הברית בנאט״ו ליירט טילים רוסיים מעל אוקראינה."
+     },
+     "s": {
+      "en": "Polish Foreign Minister Radosław Sikorski has formally requested that NATO allies intercept Russian missiles and drones while they are still over Ukrainian territory. This proposal aims to prevent potential incursions into Alliance airspace.",
+      "he": "שר החוץ הפולני רדוסלב סיקורסקי ביקש רשמית מבעלות הברית בנאט״ו ליירט טילים וכטב״מים רוסיים בעודם מעל שטח אוקראינה. הצעה זו נועדה למנוע חדירות פוטנציאליות למרחב האווירי של הברית."
+     },
+     "what": {
+      "en": "Minister Sikorski emphasized the need for a proactive air defense strategy, arguing that intercepting threats over Ukraine would significantly reduce the risk to NATO member states bordering the conflict zone.",
+      "he": "השר סיקורסקי הדגיש את הצורך באסטרטגיית הגנה אווירית אקטיבית, בטענה שיירוט איומים מעל אוקראינה יפחית משמעותית את הסיכון למדינות החברות בנאט״ו הגובלות באזור העימות."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "NATO Air Defense Policy",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "item: NATO Air Defense Policy · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "מערכת/פרויקט: NATO Air Defense Policy · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "This shift in policy would represent a major escalation in NATO's direct involvement in the air defense of Ukraine, potentially altering the regional security architecture.",
+      "he": "שינוי מדיניות זה יהווה הסלמה משמעותית במעורבות הישירה של נאט״ו בהגנה האווירית של אוקראינה, ועשוי לשנות את ארכיטקטורת הביטחון האזורית."
+     },
+     "israel": {
+      "en": "Israel monitors such policy shifts closely as they impact the global norms of air defense and rules of engagement in contested airspace.",
+      "he": "ישראל עוקבת מקרוב אחר שינויי מדיניות כאלו, שכן הם משפיעים על הנורמות הגלובליות של הגנה אווירית ועל כללי הפתיחה באש במרחב אווירי מאוים."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4194890-sikorski-urges-nato-allies-to-shoot-down-russian-missiles-over-ukraine.html"
+      }
+     ],
+     "geo": {
+      "lat": 52.22,
+      "lng": 21.01,
+      "label_en": "Warsaw, Poland",
+      "label_he": "ורשה, פולין"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-0800__a1",
+       "name_en": "NATO Air Defense Policy",
+       "name_he": "NATO Air Defense Policy (הגנה אווירית)",
+       "manufacturer": "PL",
+       "country": "PL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "item: NATO Air Defense Policy · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+       "specs_he": "מערכת/פרויקט: NATO Air Defense Policy · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1760098528-886.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: Ukrinform",
+     "photo_caption_en": "Polish Foreign Minister Radosław Sikorski.",
+     "photo_caption_he": "שר החוץ הפולני רדוסלב סיקורסקי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany B2, India N/A, UAE N/A, Azerbaijan N/A, Singapore N/A, Morocco N/A."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה B2, הודו לא רלוונטי, איחוד האמירויות לא רלוונטי, אזרבייג'ן לא רלוונטי, סינגפור לא רלוונטי, מרוקו לא רלוונטי."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor NATO response to Polish proposal for missile interception over Ukraine.",
+     "Track further YFQ-42A Vengeance flight test results.",
+     "Observe German F-35A training progress in Arkansas.",
+     "Watch for potential Russian reaction to increased NATO air activity."
+    ],
+    "he": [
+     "מעקב אחר תגובת נאט״ו להצעה הפולנית ליירוט טילים מעל אוקראינה.",
+     "מעקב אחר תוצאות נוספות של ניסויי הטיסה של ה-YFQ-42A Vengeance.",
+     "מעקב אחר התקדמות אימוני ה-F-35A הגרמניים בארקנסו.",
+     "מעקב אחר תגובה רוסית אפשרית להגברת הפעילות האווירית של נאט״ו."
+    ]
+   },
+   "edition_key": "2026-12-14-0800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static.ukrinform.com/photos/2025_10/thumb_files/630_360_1760098528-886.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Polish Foreign Minister Radosław Sikorski.",
+     "caption_he": "שר החוץ הפולני רדוסלב סיקורסקי.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Polish Foreign Minister Radosław Sikorski",
+     "context_reason": "The image features the primary subject of the article, Polish Foreign Minister Radosław Sikorski, who is the official making the policy proposal discussed in the headline.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-14-0800/A1.jpg"
+    }
+   }
+  },
   "2026-12-14-0700": {
    "date": "2026-12-14",
    "slot": "0700",
