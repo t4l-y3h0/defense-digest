@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-0000",
+ "updated_at": "2026-12-14-0500",
  "dates": [
+  "2026-12-14-0500",
   "2026-12-14-0000",
   "2026-12-13-2300",
   "2026-12-13-2200",
@@ -9481,6 +9482,162 @@
   }
  ],
  "digests": {
+  "2026-12-14-0500": {
+   "date": "2026-12-14",
+   "slot": "0500",
+   "wstart": "2026-12-13T23:04:00Z",
+   "wend": "2026-12-14T03:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF leadership transitions as PM Eisenkot appoints Nitzan Alon as National Security Adviser.",
+      "U.S. Air Force integrates YFQ-42A Vengeance CCA into Emerald Flag exercises.",
+      "Russian military transport surge into Kaliningrad reaches record levels.",
+      "UKMTO reports tanker strike off Oman coast; Kuwaiti air defenses activated against drone threats."
+     ],
+     "he": [
+      "חילופי הנהגה בדרג המדיני-ביטחוני: רה״מ אייזנקוט ממנה את ניצן אלון ליועץ לביטחון לאומי.",
+      "חיל האוויר האמריקאי משלב את כלי הטיס הקרבי השיתופי (CCA) מדגם YFQ-42A Vengeance בתרגילי Emerald Flag.",
+      "זינוק בטיסות התובלה הצבאיות הרוסיות לקלינינגרד לרמות שיא.",
+      "ה-UKMTO מדווח על פגיעה במכלית מול חופי עומאן; מערכות הגנה אווירית בכווית הופעלו נגד איומי כטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "OM",
+     "countryHe": "עומאן",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Tanker Struck by Projectile Off Oman Coast; Kuwaiti Air Defenses Activated",
+      "he": "מכלית נפגעה מחימוש מול חופי עומאן; מערכות הגנה אווירית בכווית הופעלו"
+     },
+     "s": {
+      "en": "UKMTO reported a tanker struck by an unknown projectile 11 nautical miles northeast of Limah, Oman, causing a fire. Simultaneously, Kuwaiti armed forces activated air defenses against hostile drone threats.",
+      "he": "ה-UKMTO דיווח כי מכלית נפגעה מחימוש לא מזוהה כ-11 מייל ימי צפונית-מזרחית ללימה שבעומאן, דבר שגרם לפריצת שריפה. במקביל, הכוחות המזוינים של כווית הפעילו מערכות הגנה אווירית נגד איומי כטב״מים עוינים."
+     },
+     "what": {
+      "en": "The maritime incident in the Gulf of Oman and the drone alerts in Kuwait suggest a coordinated or simultaneous escalation in regional maritime and aerial security threats.",
+      "he": "התקרית הימית במפרץ עומאן והתראות הכטב״מים בכווית מצביעים על הסלמה מתואמת או בו-זמנית באיומי הביטחון הימי והאווירי באזור."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "Maritime Security",
+      "val": "N/A",
+      "deal_date": "2026-12-13",
+      "rep_date": "2026-12-13",
+      "en": "item: Maritime Security · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+      "he": "מערכת/פרויקט: Maritime Security · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+     },
+     "why": {
+      "en": "Heightened risk to global shipping lanes and regional stability.",
+      "he": "סיכון מוגבר לנתיבי השיט העולמיים וליציבות האזורית."
+     },
+     "israel": {
+      "en": "Impacts regional maritime security environment critical to Israeli trade routes.",
+      "he": "השפעה על סביבת הביטחון הימי האזורית, הקריטית לנתיבי הסחר של ישראל."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2132295977906114625"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2132297579173933287"
+      }
+     ],
+     "geo": {
+      "lat": 25.9,
+      "lng": 56.5,
+      "label_en": "Gulf of Oman",
+      "label_he": "מפרץ עומאן"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-0500__d1",
+       "name_en": "Maritime Security",
+       "name_he": "Maritime Security (לוחמה ימית)",
+       "manufacturer": "OM",
+       "country": "OM",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: Maritime Security · deal_date: 2026-12-13 · rep_date: 2026-12-13",
+       "specs_he": "מערכת/פרויקט: Maritime Security · תאריך: 2026-12-13 · דיווח: 2026-12-13"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZdvaXpXkAA6XAf.png",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: UKMTO via sentdefender",
+     "photo_credit_he": "תמונה: UKMTO דרך sentdefender",
+     "photo_caption_en": "Incident location map.",
+     "photo_caption_he": "מפת מיקום התקרית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany (N/A), UAE (N/A), Azerbaijan (N/A), Singapore (N/A), India (N/A), Morocco (N/A)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה (לא רלוונטי), איחוד האמירויות (לא רלוונטי), אזרבייג'ן (לא רלוונטי), סינגפור (לא רלוונטי), הודו (לא רלוונטי), מרוקו (לא רלוונטי)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor G20 summit developments regarding Russia-Ukraine rhetoric.",
+     "Track potential follow-up on the tanker strike in the Gulf of Oman.",
+     "Observe Israeli government policy shifts under PM Eisenkot.",
+     "Watch for further Russian military transport activity in Kaliningrad."
+    ],
+    "he": [
+     "מעקב אחר התפתחויות בוועידת ה-G20 בנוגע לרטוריקה רוסיה-אוקראינה.",
+     "מעקב אחר המשך הדיווחים על תקיפת המכלית במפרץ עומאן.",
+     "מעקב אחר שינויי מדיניות הממשלה תחת רה״מ אייזנקוט.",
+     "מעקב אחר פעילות תובלה צבאית רוסית נוספת בקלינינגרד."
+    ]
+   },
+   "edition_key": "2026-12-14-0500",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HZdvaXpXkAA6XAf.png",
+     "outlet": "sentdefender",
+     "caption_en": "Incident location map.",
+     "caption_he": "מפת מיקום התקרית.",
+     "credit_en": "Photo: UKMTO via sentdefender",
+     "credit_he": "תמונה: UKMTO דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "UKMTO incident warning map",
+     "context_reason": "The image is an official UKMTO incident report graphic that directly illustrates the location and details of the maritime security event described in the story.",
+     "dimensions": "592x840",
+     "local_src": "img/2026-12-14-0500/D1.jpg"
+    }
+   }
+  },
   "2026-12-14-0000": {
    "date": "2026-12-14",
    "slot": "0000",
