@@ -2,12 +2,10 @@ name: Defense Digest Public Cloud Watchdog Dispatcher
 
 on:
   schedule:
-    # Backup watchdog check in Israel local windows (05:35, 11:35, 18:35, 22:35 IST in UTC+2)
-    # Never triggers 1800 outside the actual 18:xx IST window!
-    - cron: '35 3 * * *'
-    - cron: '35 9 * * *'
-    - cron: '35 16 * * *'
-    - cron: '35 20 * * *'
+    # Backup watchdog 35 min after each 5x/day Israel Time slot (06:00, 10:00, 14:00, 18:00, 22:00 IST/IDT)
+    - cron: '35 3,4,7,8,11,12,15,16,19,20 * * *'
+    # Thursday 19:35 Israel Time Weekly Executive Brief watchdog (winter UTC+2)
+    - cron: '35 17 * * 4'
   workflow_dispatch:
     inputs:
       mode:
@@ -33,19 +31,17 @@ jobs:
           IST_H=$(TZ="Asia/Jerusalem" date +'%H')
           IST_H_NUM=$((10#$IST_H))
           IST_H_PAD=$(printf "%02d00" "$IST_H_NUM")
+          IST_DOW=$(TZ="Asia/Jerusalem" date +'%u')
 
           SLOT="$INPUT_MODE"
           if [ -z "$SLOT" ] || [ "$SLOT" = "auto" ] || [ "$SLOT" = "null" ]; then
-            if [ "$IST_H_NUM" -eq 5 ]; then
-              SLOT="0500"
-            elif [ "$IST_H_NUM" -eq 11 ]; then
-              SLOT="1130"
-            elif [ "$IST_H_NUM" -eq 18 ]; then
-              SLOT="1800"
-            elif [ "$IST_H_NUM" -eq 22 ]; then
-              SLOT="2200"
-            else
+            if [ "$IST_H_NUM" -eq 6 ] || [ "$IST_H_NUM" -eq 10 ] || [ "$IST_H_NUM" -eq 14 ] || [ "$IST_H_NUM" -eq 18 ] || [ "$IST_H_NUM" -eq 22 ]; then
               SLOT="$IST_H_PAD"
+            elif [ "$IST_DOW" -eq 4 ] && [ "$IST_H_NUM" -eq 19 ]; then
+              SLOT="weekly"
+            else
+              echo "✅ [WATCHDOG] IST ${IST_H_PAD} is not a scheduled 5x/day slot. Exiting cleanly."
+              exit 0
             fi
           fi
 

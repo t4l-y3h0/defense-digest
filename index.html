@@ -1658,7 +1658,7 @@
                 if (manual) {
                   toast(state.lang === "he" ? "הפיד מעודכן לזמן אמת" : "Feed is up to date");
                 } else if (prevTop && sortedDates[0] !== prevTop) {
-                  toast(state.lang === "he" ? "נוספו דיווחים שעתיים חדשים" : "New hourly reports loaded");
+                  toast(state.lang === "he" ? "נוספו דיווחים חדשים" : "New reports loaded");
                 }
                 return;
               }
@@ -3366,7 +3366,7 @@ ${relatedContext || "None"}`;
 
         const latestMeta = editionsMeta[sortedDates[0]] || {};
         document.getElementById("hdr-eyebrow").textContent =
-          `${formatShortTime(latestMeta.wend, he)} · ${he ? "מתעדכן כל שעה" : "Hourly Live"}`;
+          `${formatShortTime(latestMeta.wend, he)} · ${he ? "5 עדכונים ביום" : "5x Daily Live"}`;
         document.getElementById("btn-lang-pill").textContent = he ? "EN" : "עב";
 
         const countryBtn = document.getElementById("btn-country-pill");
