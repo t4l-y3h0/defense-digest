@@ -20498,6 +20498,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/arleigh-burke-class-destroyer-uss-milius-back-in-japan-after-firing-tomahawks-pounding-iranian-missile-sites/"
       },
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navys-forward-deployed-aircraft-carrier-returns-after-unprecedented-seven-month-patrol/"
+      },
+      {
        "t": "Seapower Magazine",
        "u": "https://seapowermagazine.org/uss-milius-returns-to-yokosuka-concluding-operation-epic-fury-deployment/"
       }
@@ -20516,7 +20520,8 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Key specifications as reported in cited sources.",
-      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים.",
+      "item": "USS George Washington"
      },
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
@@ -20543,7 +20548,7 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
       }
      ],
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
       "2026-12-12"
      ],
