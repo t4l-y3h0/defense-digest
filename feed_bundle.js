@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-0800",
+ "updated_at": "2026-12-14-1000",
  "dates": [
+  "2026-12-14-1000",
   "2026-12-14-0800",
   "2026-12-14-0700",
   "2026-12-14-0500",
@@ -9484,6 +9485,155 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-14-1000": {
+   "date": "2026-12-14",
+   "slot": "1000",
+   "wstart": "2026-12-14T06:03:00Z",
+   "wend": "2026-12-14T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Prime Minister Gadi Eisenkot appoints Maj. Gen. (Res.) Nitzan Alon as National Security Adviser, signaling a strategic shift in hostage and security policy.",
+      "Iran claims a targeted strike against a U.S. drone communication center in Kuwait, marking a significant regional escalation.",
+      "France initiates development of a new 2,500 km range land-based ballistic missile, returning to a strategic capability abandoned decades ago.",
+      "The U.S. Air Force debuts the YFQ-42A Vengeance Collaborative Combat Aircraft (CCA) in the Emerald Flag exercise alongside crewed F-16s."
+     ],
+     "he": [
+      "ראש הממשלה גדי איזנקוט מינה את אלוף (במיל׳) ניצן אלון לתפקיד היועץ לביטחון לאומי — צעד המאותת על שינוי אסטרטגי במדיניות החטופים והביטחון.",
+      "איראן טוענת כי ביצעה תקיפה ממוקדת נגד מרכז תקשורת של כטב״מים אמריקניים בכווית, צעד המהווה הסלמה אזורית משמעותית.",
+      "צרפת החלה בפיתוח טיל בליסטי יבשתי חדש לטווח של 2,500 ק״מ — חזרה ליכולת אסטרטגית שנזנחה לפני עשרות שנים.",
+      "חיל האוויר האמריקני הציג לראשונה את כלי הטיס הקרבי השיתופי (CCA) מדגם YFQ-42A Vengeance בתרגיל Emerald Flag, לצד מטוסי F-16 מאוישים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Air Defense Impact",
+     "typeHe": "השפעת הגנה אווירית",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Russian drone debris damages food processing plant in Chernivtsi, Ukraine.",
+      "he": "מבזק: שברי כטב״ם רוסי גרמו נזק למפעל לעיבוד מזון בצ׳רנוביץ שבאוקראינה."
+     },
+     "s": {
+      "en": "Falling debris from an intercepted Russian attack drone struck a food industry facility in Chernivtsi on Monday morning.",
+      "he": "שברי יירוט מכטב״ם תקיפה רוסי פגעו במתקן של תעשיית המזון בצ׳רנוביץ ביום שני בבוקר."
+     },
+     "what": {
+      "en": "Falling debris from an intercepted Russian attack drone struck a food industry facility in Chernivtsi on Monday morning.",
+      "he": "שברי יירוט מכטב״ם תקיפה רוסי פגעו במתקן של תעשיית המזון בצ׳רנוביץ ביום שני בבוקר."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "why": {
+      "en": "Routine impact of ongoing Russian long-range drone strikes on Ukrainian civilian infrastructure.",
+      "he": "פגיעה שגרתית בתשתיות אזרחיות באוקראינה כתוצאה מתקיפות הכטב״מים ארוכות-הטווח המתמשכות של רוסיה."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194922-drone-debris-damages-food-processing-plant-in-chernivtsi.html"
+      }
+     ],
+     "geo": {
+      "lat": 48.2908,
+      "lng": 25.9345,
+      "label_en": "Chernivtsi, Ukraine",
+      "label_he": "צ׳רנוביץ, אוקראינה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1000__a3",
+       "name_en": "Air Defense Impact",
+       "name_he": "השפעת הגנה אווירית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ],
+     "photo_url": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1774370876-124.jpg",
+     "photo_outlet": "Ukrinform",
+     "photo_credit_en": "Photo: Ukrinform",
+     "photo_credit_he": "תמונה: אוקרינפורם",
+     "photo_caption_en": "Damage at the food processing plant in Chernivtsi.",
+     "photo_caption_he": "נזק במפעל לעיבוד מזון בצ׳רנוביץ.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 1 briefly noted.",
+     "Israeli Industry focus: Maj. Gen. (Res.) Nitzan Alon appointment listed first.",
+     "Country focus: France (C1), USA (B1, B2, B3, B4, C2), Iran (A2), Ukraine (A3)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 1 בקצרה.",
+     "מיקוד תעשייה ישראלית: מינוי אלוף (במיל׳) ניצן אלון מופיע ראשון.",
+     "מיקוד מדינות: צרפת (C1), ארה״ב (B1, B2, B3, B4, C2), איראן (A2), אוקראינה (A3)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "U.S. and Kuwaiti response to Iranian claims of a strike on a drone communication center.",
+     "Further details on the French 2,500 km ballistic missile program and its impact on the INF Treaty context.",
+     "Operational feedback from the YFQ-42A Vengeance debut in Exercise Emerald Flag.",
+     "Potential for the RUC-60 autonomy kit to be offered to international Black Hawk operators."
+    ],
+    "he": [
+     "תגובת ארה״ב וכווית לטענות איראן על תקיפת מרכז תקשורת כטב״מים.",
+     "פרטים נוספים על תוכנית הטילים הבליסטיים הצרפתית לטווח 2,500 ק״מ והשפעתה על הקשר הסכם ה-INF.",
+     "משוב מבצעי מהופעת הבכורה של ה-YFQ-42A Vengeance בתרגיל Emerald Flag.",
+     "פוטנציאל להצעת ערכת האוטונומיה RUC-60 למפעילי בלק הוק בינלאומיים."
+    ]
+   },
+   "edition_key": "2026-12-14-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A3": {
+     "url": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1774370876-124.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Damage at the food processing plant in Chernivtsi.",
+     "caption_he": "נזק במפעל לעיבוד מזון בצ׳רנוביץ.",
+     "credit_en": "Photo: Ukrinform",
+     "credit_he": "תמונה: אוקרינפורם",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Shattered window at a facility damaged by drone debris",
+     "context_reason": "The image shows physical damage consistent with the impact of drone debris described in the article.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-14-1000/A3.jpg"
+    }
+   }
+  },
   "2026-12-14-0800": {
    "date": "2026-12-14",
    "slot": "0800",
@@ -49660,7 +49810,8 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "‏מפתחת: ArianeGroup • קונה: סוכנות הרכש הצרפתית DGA • פריט: מחקר דו-שנתי (ELR) לטיל בליסטי קונבנציונלי דו-שלבי (>2,500 ק״מ) • שווי: לא פורסם • לו״ז: חוזה מימוש ב-‪2028‬, כשירות ב-‪2035–2036‬ • תאריך דיווח: ‪09.12.2026‬.",
       "seller": "ArianeGroup",
       "buyer": "France (DGA)",
-      "item": "Conventional Ballistic Missile Study"
+      "item": "Conventional Ballistic Missile Study",
+      "val": "TBD"
      },
      "why": {
       "en": "Formalizes France's sovereign >2,500 km conventional ballistic deep-strike program under DGA contract amid the parallel Franco-German 2,500 km vs. 1,000 km European ELSA debate.",
@@ -49698,6 +49849,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Anadolu Agency",
        "u": "https://aa.com.tr/en/europe/france-orders-study-on-land-based-ballistic-missile-with-2-500-kilometer-range/4153268"
+      },
+      {
+       "t": "KomissarWhipla via X",
+       "u": "https://x.com/KomissarWhipla/status/2132381404155552172"
       }
      ],
      "srcNote": {
@@ -49723,12 +49878,13 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "‏מפתחת: ArianeGroup • קונה: סוכנות הרכש הצרפתית DGA • פריט: מחקר דו-שנתי (ELR) לטיל בליסטי קונבנציונלי דו-שלבי (>2,500 ק״מ) • שווי: לא פורסם • לו״ז: חוזה מימוש ב-‪2028‬, כשירות ב-‪2035–2036‬ • תאריך דיווח: ‪09.12.2026‬."
       }
      ],
-     "merged_count": 6,
+     "merged_count": 7,
      "merged_from": [
       "2026-12-09-2100",
       "2026-12-09-2200",
       "2026-12-09-2300",
-      "2026-12-11-0900"
+      "2026-12-11-0900",
+      "2026-12-14-1000"
      ],
      "_all_countries": [
       "fr"
@@ -160244,78 +160400,6 @@ window.DEFENSE_BRIEF_FEED = {
      ]
     },
     {
-     "id": "B1",
-     "domain": "aerial",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IN",
-     "countryHe": "הודו",
-     "type": "Fighter Aircraft",
-     "typeHe": "מטוסי קרב",
-     "h": {
-      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
-      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
-     },
-     "s": {
-      "en": "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
-      "he": "מטוס הקרב הקל ההודי (LCA) Mk2 רשום כחלק מתצוגת הטיסה בתערוכת Aero India 2027 הקרובה. זהו אבן דרך משמעותית בלוח הזמנים של פיתוח התוכנית."
-     },
-     "what": {
-      "en": "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics.",
-      "he": "אתר Aero India 2027 אישר את הכללת ה-LCA Mk2 בתצוגה האווירית. ה-Mk2 הוא אבולוציה חזקה ובעלת יכולות גבוהות יותר של מטוס ה״טג'אס״, הכוללת קיבולת מטען משופרת ואוויוניקה מודרנית."
-     },
-     "figs": {
-      "seller": "HAL",
-      "buyer": "Indian Air Force",
-      "item": "LCA Mk2 Flight Display",
-      "val": "Development Milestone",
-      "deal_date": "2026-11-28",
-      "rep_date": "2026-11-28",
-      "en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
-      "he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
-     },
-     "why": {
-      "en": "The flight display signals confidence in the Mk2's flight testing progress and its readiness for future induction into the Indian Air Force.",
-      "he": "תצוגת הטיסה מאותתת על אמון בהתקדמות ניסויי הטיסה של ה-Mk2 ועל מוכנותו לקליטה עתידית בחיל האוויר ההודי."
-     },
-     "israel": {
-      "en": "Israeli firms like Elta and Rafael provide critical subsystems for the LCA program, including radars and electronic warfare suites.",
-      "he": "חברות ישראליות כמו אלתא ורפאל מספקות תת-מערכות קריטיות לתוכנית ה-LCA, כולל מכ״מים וחליפות לוחמה אלקטרונית."
-     },
-     "src": [
-      {
-       "t": "Livefist via X",
-       "u": "https://x.com/livefist/status/2126693203126734976"
-      }
-     ],
-     "photo_url": "https://pbs.twimg.com/media/HYOIMYMbgAEw3r2?format=webp&amp;name=large",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "geo": {
-      "lat": 28.6676,
-      "lng": 77.124,
-      "label_en": "India (DRDO / New Delhi)",
-      "label_he": "הודו (DRDO / ניו דלהי)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-28-1800__b1",
-       "name_en": "LCA Mk2 Flight Display",
-       "name_he": "LCA Mk2 Flight Display (מטוסי קרב)",
-       "manufacturer": "HAL",
-       "country": "IN",
-       "category_en": "Aerial & Uncrewed Platform",
-       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
-       "specs_en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
-       "specs_he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
-      }
-     ]
-    },
-    {
      "id": "A2",
      "domain": "air",
      "priority": "standard",
@@ -162681,8 +162765,8 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "שילוב טיל שיוט על-קולי (מיקוד הודו)",
      "date": "2026-11-28",
      "h": {
-      "en": "Briefly noted: Country Focus (India) — ADA plans TEDBF carrier fighter display paired with BrahMos-NG missile at Aero India 2027",
-      "he": "בקצרה: מיקוד הודו — סוכנות ADA מתכננת להציג בתערוכת Aero India 2027 את מטוס הנושאת TEDBF חמוש בטיל BrahMos-NG"
+      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
+      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
      },
      "s": {
       "en": "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
@@ -162694,7 +162778,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Briefly noted in the digest; exhibition integration concept without new flight-test milestone.",
-      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש."
+      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש.",
+      "val": "Development Milestone",
+      "seller": "HAL",
+      "buyer": "Indian Air Force",
+      "item": "LCA Mk2 Flight Display"
      },
      "why": {
       "en": "Briefly noted in the digest under India country focus.",
@@ -162708,6 +162796,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IDRW",
        "u": "https://idrw.org/tedbf-brahmos-ng-aero-india-2027-carrier-fighter/"
+      },
+      {
+       "t": "Livefist via X",
+       "u": "https://x.com/livefist/status/2126693203126734976"
       }
      ],
      "note": {
@@ -162732,6 +162824,18 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_en": "Mach 2.8–3.0 liquid-ramjet sea-skimming supersonic cruise missile; extended-range variants (450–800 km) deployable from land, ship, sub, and Su-30MKI.",
        "specs_he": "טיל שיוט על-קולי במהירות 2.8–3.0 מאך עם מנוע מגח-סילון, לשיגור מהיבשה, מצוללות, מספינות קרב וממטוסי קרב בטווח 450–800 ק״מ."
       }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-28-1800"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
+      "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
+      "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics."
      ]
     },
     {
@@ -177591,73 +177695,6 @@ window.DEFENSE_BRIEF_FEED = {
      ]
     },
     {
-     "id": "C6",
-     "domain": "strike",
-     "priority": "standard",
-     "tier": "full",
-     "statuses": [
-      "UNCONFIRMED"
-     ],
-     "country": "India",
-     "countryHe": "הודו",
-     "type": "Anti-Radiation Missiles (Country Focus)",
-     "typeHe": "טילים נגד מכ\"ם (מיקוד מדינות)",
-     "date": "2026-11-25",
-     "h": {
-      "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
-      "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
-     },
-     "s": {
-      "en": "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
-      "he": "אתר IDRW דיווח ב-25 בנובמבר כי סוכנות DRDO השלימה את ניסויי הפיתוח של טיל האוויר-קרקע נגד מכ\"ם Rudram-1 ונערכת להדגמות סופיות לקראת הזמנת שלב א' של כ-500 טילים למטוסי Su-30MKI ורפאל."
-     },
-     "what": {
-      "en": "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-requested demonstrations and dual-pulse solid rocket motor envelope refinements before formal production clearance. The IAF plans an initial Phase 1 procurement of roughly 500 missiles for Su-30MKI and Rafale fighters, with Tejas Mk1A/Mk2 integration targeted from 2028 onward.",
-      "he": "לפי דיווח ב-IDRW מ-25 בנובמבר 2026, ארגון המו\"פ ההודי DRDO סיים את ניסויי הפיתוח המרכזיים של הטיל העל-קולי נגד מכ\"מים Rudram-1 (NGARM) ועובד כעת על הדגמות משלימות וליטוש מעטפת מנוע הדלק המוצק הדו-פולסי לקראת אישור הייצור הסדרתי. חיל האוויר ההודי מתכנן הזמנה ראשונה של כ-500 טילים עבור מטוסי Su-30MKI ורפאל, ושילוב במטוסי Tejas מ-2028."
-     },
-     "figs": {
-      "en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
-      "he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
-     },
-     "why": {
-      "en": "Advances India's indigenous SEAD/DEAD capability toward serial manufacturing alongside the longer-range Rudram-II and Rudram-III family.",
-      "he": "מקדם את יכולת דיכוי ההגנה האווירית (SEAD) העצמאית של הודו לייצור סדרתי, במקביל לפיתוח גרסאות Rudram-II/III."
-     },
-     "israel": {
-      "en": "No direct implication.",
-      "he": "אין השלכה ישירה."
-     },
-     "src": [
-      {
-       "t": "IDRW",
-       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
-      }
-     ],
-     "note": {
-      "en": "UNCONFIRMED — single source (IDRW; Country Focus: India).",
-      "he": "לא מאומת — מקור יחיד (IDRW; מיקוד הודו)."
-     },
-     "geo": {
-      "lat": 28.7311,
-      "lng": 76.9983,
-      "label_en": "India (DRDO / New Delhi)",
-      "label_he": "הודו (DRDO / ניו דלהי)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-25__c6",
-       "name_en": "Anti-Radiation Missiles (Country Focus)",
-       "name_he": "טילים נגד מכ\"ם (מיקוד מדינות)",
-       "manufacturer": "India",
-       "country": "India",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
-       "specs_he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
-      }
-     ]
-    },
-    {
      "id": "C7",
      "domain": "strike",
      "priority": "standard",
@@ -188822,6 +188859,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IDRW",
        "u": "https://idrw.org/mod-rudram-iii-production-partner-selection/"
+      },
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
       }
      ],
      "note": {
@@ -188845,6 +188886,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Buyer / Program Lead: Indian MoD / DRDO (Country Focus: India) • Existing Prime: Bharat Dynamics Limited (BDL) • System: Rudram-III standoff anti-radiation missile (Su-30MKI integration) • Report Date: 2026-11-22.",
        "specs_he": "גוף מוביל: משרד ההגנה ההודי / DRDO (מיקוד מדינות: הודו) • יצרן קיים: BDL • מערכת: טיל Rudram-III נגד קרינה למטוסי Su-30MKI • תאריך דיווח: ‪22.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-25"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "IDRW reported Nov 22 that India's Ministry of Defence is preparing to select a private-sector manufacturing partner—with full technology transfer—to establish a second production line alongside Bharat Dynamics Limited for DRDO's Rudram-III standoff anti-radiation missile.",
+      "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
+      "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
+        "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
+       },
+       "t": "IDRW",
+       "edition": "2026-11-25"
       }
      ]
     },
