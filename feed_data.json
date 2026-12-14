@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-1000",
+ "updated_at": "2026-12-14-1130",
  "dates": [
+  "2026-12-14-1130",
   "2026-12-14-1000",
   "2026-12-14-0800",
   "2026-12-14-0700",
@@ -9485,6 +9486,293 @@
   }
  ],
  "digests": {
+  "2026-12-14-1130": {
+   "date": "2026-12-14",
+   "slot": "1130",
+   "wstart": "2026-12-14T08:02:00Z",
+   "wend": "2026-12-14T09:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IDF Commences Five-Day Comprehensive War Debriefings Led by Chief of Staff",
+      "Digital Traces Reveal U.S. Firm as Key Supplier for Israeli Spyware Maker Intellexa",
+      "Germany to Procure Raytheon LTAMDS Radar for Patriot Modernization",
+      "Romania to Procure Two Airbus SAMOC Systems via German BAAINBw"
+     ],
+     "he": [
+      "צה״ל פותח בסדרת תחקירים מקיפה בת חמישה ימים על המלחמה בראשות הרמטכ״ל",
+      "עקבות דיגיטליים חושפים חברה אמריקאית כספקית מפתח עבור יצרנית הרוגלות הישראלית Intellexa",
+      "גרמניה תרכוש את מכ״ם ה-LTAMDS של ריית׳און למודרניזציה של מערך הפטריוט",
+      "רומניה תרכוש שתי מערכות SAMOC של איירבוס באמצעות סוכנות הרכש הגרמנית BAAINBw"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Operational Debriefing",
+     "typeHe": "תחקיר מבצעי",
+     "h": {
+      "en": "IDF Commences Five-Day Comprehensive War Debriefings Led by Chief of Staff",
+      "he": "צה״ל פותח בסדרת תחקירים מקיפה בת חמישה ימים על המלחמה בראשות הרמטכ״ל"
+     },
+     "s": {
+      "en": "The Israeli military has launched a week-long series of high-level debriefings to analyze the entire war, with a specific focus on major ground offensives and battles.",
+      "he": "צה״ל פתח בסדרת תחקירים מבצעיים שתימשך שבוע, במטרה לנתח את המלחמה כולה תוך התמקדות בתמרונים הקרקעיים ובקרבות המרכזיים."
+     },
+     "what": {
+      "en": "The briefings are led by IDF Chief of Staff Lt. Gen. Eyal Zamir and attended by the General Staff Forum. The process aims to extract operational lessons from the ground maneuvers and strategic decision-making throughout the conflict. This follows the recent transition to the new government and the appointment of Zamir.",
+      "he": "התחקירים מובלים על ידי רמטכ״ל צה״ל, רב-אלוף הרצי הלוי, ובהשתתפות פורום המטה הכללי. התהליך נועד להפיק לקחים מבצעיים מהתמרונים הקרקעיים ומתהליכי קבלת ההחלטות האסטרטגיים לאורך העימות."
+     },
+     "figs": {
+      "duration": "5 days",
+      "leader": "Lt. Gen. Eyal Zamir",
+      "focus": "Ground offensives",
+      "rep_date": "2026-12-14",
+      "en": "duration: 5 days · leader: Lt. Gen. Eyal Zamir · focus: Ground offensives · rep_date: 2026-12-14",
+      "he": "משך: 5 ימים · מפקד: רב-אלוף אייל זמיר · מיקוד: תמרון קרקעי · תאריך דיווח: 14/12/2026"
+     },
+     "why": {
+      "en": "This represents a critical institutional effort to institutionalize lessons learned from the most significant conflict in decades, ensuring the IDF's doctrine evolves for future multi-domain threats.",
+      "he": "זהו מאמץ מוסדי קריטי להטמעת לקחים מהעימות המשמעותי ביותר מזה עשורים, המבטיח שתורת הלחימה של צה״ל תתפתח מול איומים רב-זירתיים עתידיים."
+     },
+     "israel": {
+      "en": "Direct internal IDF operational review following the conclusion of major combat phases.",
+      "he": "סקירה מבצעית פנימית של צה״ל בעקבות סיום שלבי הלחימה המרכזיים."
+     },
+     "src": [
+      {
+       "t": "Emanuel Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2132390216476270948"
+      }
+     ],
+     "geo": {
+      "lat": 32.05,
+      "lng": 34.76,
+      "label_en": "IDF Headquarters, Tel Aviv, Israel",
+      "label_he": "מפקדת צה״ל, תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1130__b1",
+       "name_en": "Operational Debriefing",
+       "name_he": "תחקיר מבצעי",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "duration: 5 days · leader: Lt. Gen. Eyal Zamir · focus: Ground offensives · rep_date: 2026-12-14",
+       "specs_he": "משך: 5 ימים · מפקד: רב-אלוף אייל זמיר · מיקוד: תמרון קרקעי · תאריך דיווח: 14/12/2026"
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Intelligence Technology",
+     "typeHe": "טכנולוגיית מודיעין",
+     "h": {
+      "en": "Digital Traces Reveal U.S. Firm as Key Supplier for Israeli Spyware Maker Intellexa",
+      "he": "עקבות דיגיטליים חושפים חברה אמריקאית כספקית מפתח עבור יצרנית הרוגלות הישראלית Intellexa"
+     },
+     "s": {
+      "en": "Investigation into digital traces and redaction errors has identified an unlisted Los Angeles-based firm as a critical supplier for the Israeli-founded spyware company Intellexa.",
+      "he": "חקירה של עקבות דיגיטליים ושגיאות השחרה זיהתה חברה לא מוכרת מלוס אנג׳לס כספקית קריטית עבור חברת הרוגלות Intellexa, שהוקמה על ידי ישראלים."
+     },
+     "what": {
+      "en": "Digital forensic analysis of sloppy redactions revealed the identity of a California firm providing essential infrastructure or components to Intellexa. This discovery highlights the complex global supply chain supporting high-end offensive cyber and surveillance tools, even amid increased international scrutiny.",
+      "he": "ניתוח פורנזי דיגיטלי של השחרות רשלניות חשף את זהותה של חברה מקליפורניה המספקת תשתית או רכיבים חיוניים ל-Intellexa. הגילוי מדגיש את שרשרת האספקה הגלובלית המורכבת התומכת בכלי סייבר התקפי ומעקב מתקדמים, גם תחת פיקוח בינלאומי מוגבר."
+     },
+     "figs": {
+      "supplier_location": "Los Angeles, CA",
+      "target_firm": "Intellexa",
+      "rep_date": "2026-12-14",
+      "en": "supplier_location: Los Angeles, CA · target_firm: Intellexa · rep_date: 2026-12-14",
+      "he": "מיקום ספק: לוס אנג'לס, קליפורניה · חברה יעד: Intellexa · תאריך דיווח: 14/12/2026"
+     },
+     "why": {
+      "en": "The identification of U.S.-based suppliers for controversial spyware entities complicates the regulatory landscape and highlights the difficulty of enforcing export controls on dual-use cyber technologies.",
+      "he": "זיהוי ספקים אמריקאים עבור ישויות רוגלה שנויות במחלוקת מסבך את הנוף הרגולטורי ומדגיש את הקושי באכיפת בקרת ייצוא על טכנולוגיות סייבר דו-שימושיות."
+     },
+     "israel": {
+      "en": "Intellexa is an Israeli-founded entity that remains a central player in the global offensive cyber industry.",
+      "he": "חברת Intellexa היא ישות שהוקמה על ידי ישראלים ונותרה שחקנית מרכזית בתעשיית הסייבר ההתקפי העולמית."
+     },
+     "src": [
+      {
+       "t": "Avi Scharf (Haaretz)",
+       "u": "https://x.com/avischarf/status/2132390060326592794"
+      }
+     ],
+     "geo": {
+      "lat": 34.05,
+      "lng": -118.24,
+      "label_en": "Los Angeles, California, USA",
+      "label_he": "לוס אנג׳לס, קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1130__b5",
+       "name_en": "Intelligence Technology",
+       "name_he": "טכנולוגיית מודיעין",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "supplier_location: Los Angeles, CA · target_firm: Intellexa · rep_date: 2026-12-14",
+       "specs_he": "מיקום ספק: לוס אנג'לס, קליפורניה · חברה יעד: Intellexa · תאריך דיווח: 14/12/2026"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/tweet_video_thumb/HZfFEc0XwAA22NL.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Avi Scharf (Haaretz)"
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Germany to Procure Raytheon LTAMDS Radar for Patriot Modernization",
+      "he": "גרמניה תרכוש את מכ״ם ה-LTAMDS של ריית׳און למודרניזציה של מערך הפטריוט"
+     },
+     "s": {
+      "en": "The German Bundeswehr plans to acquire the Lower Tier Air and Missile Defense Sensor (LTAMDS) to replace legacy radars in its Patriot air defense batteries.",
+      "he": "הבונדסוור הגרמני מתכנן לרכוש את מכ״ם ה-LTAMDS (חיישן הגנה אווירית וטילים מהדרג הנמוך) כדי להחליף מכ״מים מיושנים בסוללות הפטריוט שלו."
+     },
+     "what": {
+      "en": "Germany is moving to replace the AN/MPQ-65 multifunction radar with the Raytheon LTAMDS, a 360-degree Active Electronically Scanned Array (AESA) radar. The procurement also includes the integration of Northrop Grumman's Integrated Battle Command System (IBCS) to enhance multi-domain connectivity and mobility.",
+      "he": "גרמניה פועלת להחלפת מכ״ם ה-AN/MPQ-65 הרב-תכליתי ב-LTAMDS של ריית׳און, מכ״ם AESA בעל כיסוי של 360 מעלות. הרכש כולל גם את שילוב מערכת הניהול הקרבית המשולבת (IBCS) של נורת׳רופ גרומן לשיפור הקישוריות הרב-ממדית והניידות."
+     },
+     "figs": {
+      "manufacturer": "Raytheon",
+      "software": "Northrop Grumman IBCS",
+      "capability": "360-degree AESA",
+      "rep_date": "2026-12-14",
+      "en": "manufacturer: Raytheon · software: Northrop Grumman IBCS · capability: 360-degree AESA · rep_date: 2026-12-14",
+      "he": "יצרן: Raytheon · תוכנה: Northrop Grumman IBCS · יכולת: מכ״ם AESA בכיסוי 360 מעלות · תאריך דיווח: 14/12/2026"
+     },
+     "why": {
+      "en": "The LTAMDS provides significantly enhanced detection against hypersonic weapons and advanced cruise missiles, aligning Germany with the U.S. Army's next-generation air defense architecture.",
+      "he": "מכ״ם ה-LTAMDS מספק יכולות גילוי משופרות משמעותית נגד נשק היפר-קולי וטילי שיוט מתקדמים, ומיישר קו בין גרמניה לארכיטקטורת ההגנה האווירית מהדור הבא של צבא ארה״ב."
+     },
+     "israel": {
+      "en": "Israel's multi-layered air defense relies on similar AESA technology; German modernization enhances NATO interoperability in regions where Israeli systems are also deployed.",
+      "he": "מערך ההגנה האווירית הרב-שכבתית של ישראל מתבסס על טכנולוגיית AESA דומה; המודרניזציה הגרמנית משפרת את יכולת הפעולה המשותפת (interoperability) של נאט״ו באזורים שבהם פרוסות גם מערכות ישראליות."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/patriot-bundeswehr-will-offenbar-ein-ltamds-radar-beschaffen-und-mobilitaet-sicherstellen/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "LTAMDS",
+       "name_he": "LTAMDS",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "AESA Air Defense Radar",
+       "category_he": "מכ״ם הגנה אווירית AESA",
+       "specs_en": "360-degree coverage; Gallium Nitride (GaN) based; optimized for hypersonic and ballistic threats.",
+       "specs_he": "כיסוי של 360 מעלות; מבוסס גליום ניטריד (GaN); מותאם לאיומים היפר-קוליים ובליסטיים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Luftverteidigungssystem-Patriot_Bild_Bundeswehr_Jane-Schmidt-474x267.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt"
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-14-1130",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B5": {
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZfFEc0XwAA22NL.jpg",
+     "outlet": "Avi Scharf (Haaretz)",
+     "caption_en": "2/ Sloppy redaction and digital traces reveal how an unknown L.A. firm became the key supplier for Israeli spyware maker Intellexa, despite it being sanctioned by the U.S., and its spyware being used to hack politicians' and journalists' ph",
+     "caption_he": "עקבות דיגיטליים חושפים חברה אמריקאית כספקית מפתח עבור יצרנית הרוגלות הישראלית Intellexa",
+     "credit_en": "Photo via Avi Scharf (Haaretz)",
+     "credit_he": "תמונה דרך Avi Scharf (Haaretz)",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Redacted legal document excerpt",
+     "context_reason": "The image shows a redacted legal document detailing the business relationship and meetings between the parties involved in the spyware supply chain, which directly supports the article's investigation",
+     "dimensions": "755x694",
+     "local_src": "img/2026-12-14-1130/B5.jpg"
+    },
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Luftverteidigungssystem-Patriot_Bild_Bundeswehr_Jane-Schmidt-474x267.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Luftverteidigungssystem Patriot",
+     "caption_he": "גרמניה תרכוש את מכ״ם ה-LTAMDS של ריית׳און למודרניזציה של מערך הפטריוט",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Patriot air defense system components",
+     "context_reason": "The image shows a Patriot missile battery, which is the system being modernized by the LTAMDS radar mentioned in the article.",
+     "dimensions": "474x267",
+     "local_src": "img/2026-12-14-1130/A1.jpg"
+    }
+   }
+  },
   "2026-12-14-1000": {
    "date": "2026-12-14",
    "slot": "1000",
@@ -53627,6 +53915,10 @@
        "u": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/"
       },
       {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/baainbw-soll-zwei-samoc-systeme-von-airbus-fuer-die-luftverteidigung-rumaeniens-beschaffen/"
+      },
+      {
        "t": "Romanian MoD (MApN)",
        "u": "https://www.mapn.ro/cpresa/19516_comunicat-de-presa"
       },
@@ -53659,7 +53951,7 @@
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "The Defense Post",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-09-1600",
       "2026-12-09"
@@ -53684,8 +53976,8 @@
       },
       {
        "h": {
-        "en": "Country Focus (Germany): Romania Moves to Procure Two Airbus SAMOC Air-Defense Command Centers (~EUR 158.3M / USD 172M) via Germany's BAAINBw",
-        "he": "מיקוד גרמניה: רומניה רוכשת שני מרכזי שליטה אווירית Airbus SAMOC (~158.3 מיליון אירו) באמצעות BAAINBw הגרמני במסגרת ESSI"
+        "en": "Romania to Procure Two Airbus SAMOC Systems via German BAAINBw",
+        "he": "רומניה תרכוש שתי מערכות SAMOC מתוצרת איירבוס באמצעות מנהל הרכש הגרמני (BAAINBw)"
        },
        "t": "Defense News",
        "edition": "2026-12-09"
@@ -116662,6 +116954,10 @@
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/avic-eyes-emerging-market-for-affordable-stealth-fighters-foc/"
       }
      ],
      "geo": {
@@ -116687,7 +116983,29 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "The War Zone"
+     "photo_outlet": "The War Zone",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-14-1130"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "China has unveiled the LDMF concept, a lightweight stealth fighter designed for both crewed and uncrewed operations, aimed at the international market.",
+      "Aviation Industry Corporation of China (AVIC) showcased concept models of its Light Dual Mode Fighter (LDMF) at Airshow China, featuring both crewed and uncrewed variants.",
+      "The LDMF features a compact, single-engine airframe with trapezoidal swept wings and side-mounted diverterless supersonic inlets (DSI). Designed for the export market, the aircraft aims to provide an affordable fifth-generation capability to nations unable to "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "China's AVIC Unveils Light Dual Mode Fighter (LDMF) Stealth Concept",
+        "he": "תאגיד AVIC הסיני חשף קונספט למטוס קרב חמקן קל דו-מצבי (LDMF)"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-14-1130"
+      }
+     ]
     },
     {
      "id": "D1",
