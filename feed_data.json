@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-1130",
+ "updated_at": "2026-12-14-1200",
  "dates": [
+  "2026-12-14-1200",
   "2026-12-14-1130",
   "2026-12-14-1000",
   "2026-12-14-0800",
@@ -9486,6 +9487,650 @@
   }
  ],
  "digests": {
+  "2026-12-14-1200": {
+   "date": "2026-12-14",
+   "slot": "1200",
+   "wstart": "2026-12-14T09:03:00Z",
+   "wend": "2026-12-14T10:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany Establishes First Dedicated Drone Regiment Following Ukraine Lessons",
+      "China Unveils PLFR-1 Reusable Drone Interceptor, Mirroring Anduril Roadrunner",
+      "U.S. Navy Initiates Small Business Procurement for CH-53E and CH-53K Fleet Upgrades",
+      "Japan’s JS Izumo Reveals Squared-Off Bow Design for F-35B Integration"
+     ],
+     "he": [
+      "גרמניה מקימה רגימנט כטב״מים ייעודי ראשון בעקבות לקחי המלחמה באוקראינה",
+      "סין חושפת את ה-PLFR-1: מיירט כטב״מים רב-פעמי המזכיר את ה-Roadrunner של Anduril",
+      "הצי האמריקני יוזם רכש מעסקים קטנים עבור שדרוג צי מסוקי ה-CH-53E וה-CH-53K",
+      "יפן חושפת תכנון חרטום מרובע ל-JS Izumo לצורך שילוב מטוסי F-35B"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Force Structure",
+     "typeHe": "מבנה כוח",
+     "h": {
+      "en": "Germany Establishes First Dedicated Drone Regiment Following Ukraine Lessons",
+      "he": "גרמניה מקימה רגימנט כטב״מים ייעודי ראשון בעקבות לקחי המלחמה באוקראינה"
+     },
+     "s": {
+      "en": "Internal government documents reveal Germany is forming its first drone regiment to centralize uncrewed aerial capabilities. The move is a direct response to the tactical evolution of drone warfare observed in Ukraine.",
+      "he": "מסמכים ממשלתיים פנימיים חושפים כי גרמניה מקימה את רגימנט הכטב״מים הראשון שלה במטרה לרכז את היכולות האוויריות הבלתי מאוישות. המהלך מהווה תגובה ישירה לאבולוציה הטקטית של לוחמת הכטב״מים כפי שנצפתה באוקראינה."
+     },
+     "what": {
+      "en": "The German Bundeswehr is restructuring to include a specialized drone regiment. This unit will focus on the deployment of small and medium-sized uncrewed systems for reconnaissance and strike missions, moving away from decentralized drone assets. The regiment is expected to serve as a hub for developing new drone-centric doctrines and training protocols.",
+      "he": "הבונדסוור הגרמני מבצע ארגון מחדש הכולל הקמת רגימנט כטב״מים ייעודי. היחידה תתמקד בפריסת מערכות בלתי מאוישות קטנות ובינוניות למשימות סיור ותקיפה, תוך נטישת מודל נכסי הכטב״ם המבוזרים. הרגימנט צפוי לשמש כמרכז לפיתוח דוקטרינות חדשות מבוססות כטב״ם ופרוטוקולי אימון."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Germany",
+      "item": "Drone Regiment Establishment",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "buyer: Germany · item: Drone Regiment Establishment · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "רוכש/מפעיל: Germany · מערכת/פרויקט: Drone Regiment Establishment · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "This marks a significant shift in European military thinking, prioritizing mass-produced, low-cost uncrewed systems over traditional high-value platforms. It reflects the urgent need for NATO allies to adapt to contested environments where drone swarms and FPVs dominate the tactical landscape.",
+      "he": "זהו שינוי משמעותי בחשיבה הצבאית האירופית, המעניק עדיפות למערכות בלתי מאוישות בייצור המוני ובעלות נמוכה על פני פלטפורמות מסורתיות יקרות. המהלך משקף את הצורך הדחוף של בעלות ברית בנאט״ו להסתגל לסביבות לחימה שבהן נחילי כטב״מים וכטב״מי FPV שולטים בשדה הקרב הטקטי."
+     },
+     "israel": {
+      "en": "Germany's focus on drone integration often involves Israeli technology; the Bundeswehr already operates Heron TP drones and has shown interest in Israeli loitering munitions and C-UAS systems.",
+      "he": "ההתמקדות של גרמניה בשילוב כטב״מים כוללת לעיתים קרובות טכנולוגיה ישראלית; הבונדסוור כבר מפעיל כטב״מי Heron TP והביע עניין בחימוש משוטט ובמערכות הגנה נגד כטב״מים (C-UAS) ישראליות."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz via X",
+       "u": "https://x.com/Fab_Hinz/status/2132415801177289169"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Uncrewed Aerial Systems (UAS)",
+       "name_he": "מערכות כלי טיס בלתי מאוישים (כטב״ם)",
+       "manufacturer": "Various",
+       "country": "Germany",
+       "category_en": "Tactical UAS",
+       "category_he": "כטב״ם טקטי",
+       "specs_en": "Focus on reconnaissance and FPV strike capabilities.",
+       "specs_he": "התמקדות ביכולות סיור ותקיפת FPV."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZfTIQOXwAATp-w.png?name=orig",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Fabian Hinz via X"
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "Japan’s JS Izumo Reveals Squared-Off Bow Design for F-35B Integration",
+      "he": "יפן חושפת תכנון חרטום מרובע ל-JS Izumo לצורך שילוב מטוסי F-35B"
+     },
+     "s": {
+      "en": "New imagery of the JS Izumo (DDH-183) shows the completion of its squared-off flight deck bow, a major step in converting the helicopter carrier into a platform for F-35B stealth fighters.",
+      "he": "צילומים חדשים של ה-JS Izumo (DDH-183) מראים את השלמת החרטום המרובע של סיפון הטיסה, שלב מרכזי בהסבת נושאת המסוקים לפלטפורמה להפעלת מטוסי חמקן מסוג F-35B."
+     },
+     "what": {
+      "en": "The JS Izumo is undergoing its second phase of conversion at JMU Isogo. The redesign from a trapezoidal to a rectangular bow increases the flight deck area, reducing turbulence and providing more space for F-35B short takeoff and vertical landing (STOVL) operations. The imagery also confirmed progress on the second ASEV (Aegis System Equipped Vessel) hull block.",
+      "he": "ה-JS Izumo עוברת את השלב השני של ההסבה במספנות JMU Isogo. העיצוב מחדש מחרטום טרפזי למלבני מגדיל את שטח סיפון הטיסה, מפחית מערבולות ומספק יותר מקום למבצעי המראה קצרה ונחיתה אנכית (STOVL) של מטוסי F-35B. הצילומים אישרו גם התקדמות בבניית גוף ה-ASEV השני (ספינה מצוידת במערכת איג׳יס)."
+     },
+     "figs": {
+      "seller": "JMU",
+      "buyer": "JMSDF",
+      "item": "JS Izumo Conversion",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: JMU · buyer: JMSDF · item: JS Izumo Conversion · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: JMU · רוכש/מפעיל: JMSDF · מערכת/פרויקט: JS Izumo Conversion · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "This conversion effectively returns aircraft carrier capabilities to the Japanese Maritime Self-Defense Force for the first time since WWII, significantly enhancing Japan's power projection and air defense in the Indo-Pacific.",
+      "he": "הסבה זו מחזירה למעשה יכולות של נושאת מטוסים לכוח ההגנה העצמית הימי של יפן לראשונה מאז מלחמת העולם השנייה, ומשפרת משמעותית את יכולת הקרנת הכוח וההגנה האווירית של יפן באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israel operates the F-35A; while it does not have a naval variant, the technical integration of F-35 systems on diverse platforms is of high interest to the IAF for multi-domain connectivity.",
+      "he": "ישראל מפעילה את ה-F-35A; אמנם אין לה את הגרסה הימית, אך השילוב הטכני של מערכות F-35 על פלטפורמות מגוונות מעורר עניין רב בחיל האוויר לצורך קישוריות רב-ממדית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/japan-js-izumo-redesigned-bow-f-35b-operations/"
+      }
+     ],
+     "geo": {
+      "lat": 35.401,
+      "lng": 139.635,
+      "label_en": "JMU Isogo, Yokohama, Japan",
+      "label_he": "מספנות JMU איסוגו, יוקוהמה, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "F-35B Lightning II",
+       "name_he": "F-35B לייטנינג 2",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "STOVL Stealth Fighter",
+       "category_he": "מטוס קרב חמקן STOVL",
+       "specs_en": "Short takeoff and vertical landing capability.",
+       "specs_he": "יכולת המראה קצרה ונחיתה אנכית."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/js-izumo-redesigned-flight-deck-f35b-conversion-scaled.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Naval Propulsion",
+     "typeHe": "הנעה ימית",
+     "h": {
+      "en": "SCHOTTEL Launches SPJ-S Submersible Thruster for Manned and Unmanned Underwater Vehicles",
+      "he": "חברת SCHOTTEL משיקה את ה-SPJ-S: מדחף עזר צליל לכלי שיט מאוישים ובלתי מאוישים"
+     },
+     "s": {
+      "en": "SCHOTTEL has expanded its portfolio with the PumpJet Submersible SPJ-S, a compact auxiliary thruster designed for precise maneuvering of underwater platforms.",
+      "he": "חברת SCHOTTEL הרחיבה את פורטפוליו המוצרים שלה עם ה-PumpJet Submersible SPJ-S, מדחף עזר קומפקטי המיועד לתמרון מדויק של פלטפורמות תת-ימיות."
+     },
+     "what": {
+      "en": "The SPJ-S is a submersible version of the proven PumpJet technology, specifically developed for civil and military subsurface applications. It offers high availability and compact installation, making it suitable for integration into both manned submarines and large uncrewed underwater vehicles (UUVs) requiring precise station-keeping and low acoustic signatures.",
+      "he": "ה-SPJ-S הוא גרסה צלילה של טכנולוגיית ה-PumpJet המוכחת, שפותחה במיוחד ליישומים תת-ימיים אזרחיים וצבאיים. הוא מציע זמינות גבוהה והתקנה קומפקטית, מה שהופך אותו למתאים לשילוב הן בצוללות מאוישות והן בכלי שיט תת-ימיים בלתי מאוישים (UUV) גדולים הדורשים שמירת מיקום מדויקת וחתימה אקוסטית נמוכה."
+     },
+     "figs": {
+      "seller": "SCHOTTEL",
+      "buyer": "Global Market",
+      "item": "SPJ-S Submersible Thruster",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: SCHOTTEL · buyer: Global Market · item: SPJ-S Submersible Thruster · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: SCHOTTEL · רוכש/מפעיל: Global Market · מערכת/פרויקט: SPJ-S Submersible Thruster · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "As the demand for autonomous underwater operations grows, specialized propulsion systems like the SPJ-S are critical for the next generation of UUVs performing ISR and seabed warfare missions.",
+      "he": "ככל שהביקוש למבצעים תת-ימיים אוטונומיים גדל, מערכות הנעה ייעודיות כמו ה-SPJ-S הופכות לקריטיות עבור הדור הבא של UUVs המבצעים משימות מודיעין, סיור ואיסוף (ISR) ולוחמה בקרקעית הים."
+     },
+     "israel": {
+      "en": "The Israeli Navy's submarine fleet and emerging UUV programs rely on advanced European propulsion technology; such thrusters could enhance the maneuvering capabilities of future Israeli subsurface assets.",
+      "he": "צי הצוללות של זרוע הים ותוכניות כלי השיט התת-ימיים הבלתי מאוישים (UUV) המתהוות נשענים על טכנולוגיית הנעה אירופית מתקדמת; מדחפים אלו עשויים לשפר את יכולות התמרון של האמצעים התת-מימיים העתידיים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster/"
+      }
+     ],
+     "geo": {
+      "lat": 50.41,
+      "lng": 7.59,
+      "label_en": "Spay, Germany",
+      "label_he": "שפאי, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "SCHOTTEL PumpJet Submersible SPJ-S",
+       "name_he": "SCHOTTEL PumpJet Submersible SPJ-S",
+       "manufacturer": "SCHOTTEL",
+       "country": "Germany",
+       "category_en": "Submersible Auxiliary Thruster",
+       "category_he": "מדחף עזר צליל",
+       "specs_en": "Compact design; low noise; precise 360-degree thrust.",
+       "specs_he": "עיצוב קומפקטי; רעש נמוך; דחף מדויק ב-360 מעלות."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/SCHOTTEL_SPJ-S_2.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News"
+    },
+    {
+     "id": "B7",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "UAS Procurement",
+     "typeHe": "רכש כטב״ם",
+     "h": {
+      "en": "Schiebel CAMCOPTER S-100 Selected for European Collaborative CBRN Procurement",
+      "he": "ה-CAMCOPTER S-100 של חברת Schiebel נבחר לתוכנית רכש אב״כ אירופית משותפת"
+     },
+     "s": {
+      "en": "The CAMCOPTER S-100 UAS has been integrated into a European collaborative procurement program focused on Chemical, Biological, Radiological, and Nuclear (CBRN) detection.",
+      "he": "מערך הכטב״ם CAMCOPTER S-100 שולב בתוכנית רכש אירופית משותפת המתמקדת בזיהוי חומרים כימיים, ביולוגיים, רדיולוגיים וגרעיניים (אב״כ)."
+     },
+     "what": {
+      "en": "Schiebel announced that the S-100 will serve as a key aerial component for CBRN monitoring. The system will be equipped with specialized sensors to detect and map hazardous materials from a safe distance, providing real-time data to emergency responders and military units.",
+      "he": "חברת Schiebel הודיעה כי ה-S-100 ישמש כרכיב אווירי מרכזי לניטור אב״כ. המערכת תצויד בחיישנים ייעודיים לזיהוי ומיפוי חומרים מסוכנים ממרחק בטוח, ותספק נתונים בזמן אמת לכוחות הצלה ויחידות צבאיות."
+     },
+     "figs": {
+      "seller": "Schiebel",
+      "buyer": "European Defense Agencies",
+      "item": "CAMCOPTER S-100 CBRN Variant",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: Schiebel · buyer: European Defense Agencies · item: CAMCOPTER S-100 CBRN Variant · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: Schiebel · רוכש/מפעיל: סוכנויות ההגנה האירופיות · מערכת/פרויקט: CAMCOPTER S-100 בגרסת אב״כ · תאריך עסקה: 2026-12-14 · תאריך דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "Collaborative procurement reduces costs and ensures interoperability across EU member states for specialized capabilities like CBRN defense, which are increasingly prioritized in the current security climate.",
+      "he": "רכש משותף מפחית עלויות ומבטיח יכולת פעולה הדדית (Interoperability) בין המדינות החברות באיחוד האירופי בתחומים ייעודיים כמו הגנת אב״כ, הזוכים לעדיפות גוברת במציאות הביטחונית הנוכחי."
+     },
+     "israel": {
+      "en": "Israeli firms like Steadicopter and IAI offer competing VTOL UAS; the S-100's selection for a major EU program solidifies its position as a primary competitor in the European tactical market.",
+      "he": "חברות ישראליות דוגמת Steadicopter ותע״א מציעות כטב״מי המראה ונחיתה אנכית (VTOL) מתחרים; בחירת ה-S-100 לתוכנית דגל של האיחוד האירופי מבססת את מעמדו כמתחרה מוביל בשוק הטקטי האירופי."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/camcopter-s-100-part-of-european-cbrn-capability-selected-for-collabarotive-procurement"
+      }
+     ],
+     "geo": {
+      "lat": 48.208,
+      "lng": 16.373,
+      "label_en": "Vienna, Austria",
+      "label_he": "וינה, אוסטריה"
+     },
+     "systems": [
+      {
+       "name_en": "CAMCOPTER S-100",
+       "name_he": "קאמקופטר S-100",
+       "manufacturer": "Schiebel",
+       "country": "Austria",
+       "category_en": "VTOL UAS",
+       "category_he": "כטב״ם המראה ונחיתה אנכית",
+       "specs_en": "6-hour endurance; 50 kg payload; CBRN sensor integration.",
+       "specs_he": "שהייה של 6 שעות; מטען ייעודי של 50 ק״ג; שילוב חיישני אב״כ."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Schiebel-CAMCOPTER-S-100-CBRN-300x200.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Russian drone attack damages residential buildings in Ukraine's Vinnytsia region.",
+      "he": "מתקפת כטב״מים רוסית גרמה נזק למבני מגורים במחוז ויניצה שבאוקראינה."
+     },
+     "s": {
+      "en": "A nighttime strike by Russian loitering munitions targeted the Vinnytsia region, resulting in damage to private homes; no immediate casualties were reported.",
+      "he": "תקיפה לילית באמצעות חימושים משוטטים רוסיים במחוז ויניצה גרמה לנזק לבתי מגורים; לא דווח על נפגעים בשלב זה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194938-nighttime-drone-attack-damages-homes-in-vinnytsia-region.html"
+      }
+     ],
+     "tier": "brief",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797234601-837.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.343,
+      "lng": 30.5995,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1200__a2",
+       "name_en": "Briefly noted",
+       "name_he": "בקצרה",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ID",
+     "countryHe": "אינדונזיה",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Indonesian Army helicopter crash in West Java kills six soldiers during training.",
+      "he": "שישה חיילים נהרגו בהתרסקות מסוק של צבא אינדונזיה במהלך אימון במערב ג׳אווה."
+     },
+     "s": {
+      "en": "An Indonesian Army helicopter supporting a training exercise crashed in West Java, killing six of the seven personnel on board.",
+      "he": "מסוק של צבא אינדונזיה שהשתתף בתרגיל אימונים התרסק במערב ג׳אווה; שישה מתוך שבעת האנשים שהיו על הסיפון נהרגו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/14/indonesian-army-helicopter-crash/"
+      }
+     ],
+     "tier": "brief",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/indonesian-army-helicopter-crash.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 31.9959,
+      "lng": 34.6982,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1200__b5",
+       "name_en": "Briefly noted",
+       "name_he": "בקצרה",
+       "manufacturer": "ID",
+       "country": "ID",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Briefly noted",
+     "typeHe": "בקצרה",
+     "h": {
+      "en": "Ukrainian drone strike sparks fire near Beriev aviation plant in Taganrog.",
+      "he": "תקיפת כטב״ם אוקראינית הציתה שריפה בסמוך למפעל המטוסים ״ברייב״ בטאגאנרוג."
+     },
+     "s": {
+      "en": "A Ukrainian drone and missile attack targeted Taganrog, causing a fire near the Beriev Aviation Scientific and Technical Complex, a key facility for Russian special-mission aircraft.",
+      "he": "מתקפת כטב״מים וטילים אוקראינית לעבר טאגאנרוג גרמה לשריפה סמוך לקומפלקס המדעי-טכני לתעופה ״ברייב״, מתקן אסטרטגי לייצור ותחזוקת מטוסי משימה מיוחדים של רוסיה."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4194925-drone-attack-sparks-fire-near-aircraft-factory-in-taganrog-media-report.html"
+      }
+     ],
+     "tier": "brief",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797232701-732.png",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 55.6345,
+      "lng": 37.4581,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-14-1200__b6",
+       "name_en": "Briefly noted",
+       "name_he": "בקצרה",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 13 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 13 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-14-1200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZfTIQOXwAATp-w.png?name=orig",
+     "outlet": "Fabian Hinz via X",
+     "caption_en": "🔴 Germany is building its first drone regiment, drawing on lessons from the war in Ukraine\n\nInternal government documents reveal that the army wants to overhaul how it buys weapons to keep pace with modern warfare\n\nBut Germany’s procurement",
+     "caption_he": "גרמניה מקימה רגימנט כטב״מים ייעודי ראשון בעקבות לקחי המלחמה באוקראינה",
+     "credit_en": "Photo via Fabian Hinz via X",
+     "credit_he": "תמונה דרך Fabian Hinz via X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "German soldier operating a drone during a military exercise",
+     "context_reason": "The image shows a German soldier operating a drone, which directly illustrates the subject of the article regarding Germany's new drone regiment.",
+     "dimensions": "602x895",
+     "local_src": "img/2026-12-14-1200/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/js-izumo-redesigned-flight-deck-f35b-conversion-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Japan’s JS Izumo Reveals Squared-Off Bow Design for F-35B Integration",
+     "caption_he": "יפן חושפת תכנון חרטום מרובע ל-JS Izumo לצורך שילוב מטוסי F-35B",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "JS Izumo (DDH-183) with modified flight deck",
+     "context_reason": "The image clearly shows the JS Izumo in a shipyard, featuring the specific squared-off bow modification discussed in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-14-1200/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/SCHOTTEL_SPJ-S_2.jpg",
+     "outlet": "Naval News",
+     "caption_en": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
+     "caption_he": "חברת SCHOTTEL משיקה את ה-SPJ-S: מדחף עזר צליל לכלי שיט מאוישים ובלתי מאוישים",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "SCHOTTEL PumpJet Submersible SPJ-S thruster unit",
+     "context_reason": "The image directly depicts the specific naval hardware system described in the article headline and summary.",
+     "dimensions": "1600x903",
+     "local_src": "img/2026-12-14-1200/D2.jpg"
+    },
+    "B7": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Schiebel-CAMCOPTER-S-100-CBRN-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "CAMCOPTER® S-100 part of European CBRN capability selected for collabarotive procurement",
+     "caption_he": "ה-CAMCOPTER S-100 של חברת Schiebel נבחר לתוכנית רכש אב״כ אירופית משותפת",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Schiebel CAMCOPTER S-100 UAS in flight",
+     "context_reason": "The image clearly depicts the Schiebel CAMCOPTER S-100, which is the specific system identified in the story headline and summary.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-14-1200/B7.jpg"
+    },
+    "A2": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797234601-837.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Nighttime drone attack damages homes in Vinnytsia region",
+     "caption_he": "מתקפת כטב״מים רוסית גרמה נזק למבני מגורים במחוז ויניצה שבאוקראינה.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Damaged residential kitchen interior following a drone strike",
+     "context_reason": "The image shows the aftermath of a strike on a residential building, which directly illustrates the story summary regarding damage to private homes in the Vinnytsia region.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-14-1200/A2.jpg"
+    },
+    "B5": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/indonesian-army-helicopter-crash.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Indonesian Army helicopter crash in West Java kills six soldiers during training.",
+     "caption_he": "שישה חיילים נהרגו בהתרסקות מסוק של צבא אינדונזיה במהלך אימון במערב ג׳אווה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Bell 412 helicopter in flight",
+     "context_reason": "The image depicts a military-style utility helicopter, which is appropriate for a story regarding an Indonesian Army helicopter crash.",
+     "dimensions": "1600x893",
+     "local_src": "img/2026-12-14-1200/B5.jpg"
+    },
+    "B6": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797232701-732.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Drone attack sparks fire near aircraft factory in Taganrog, media report",
+     "caption_he": "תקיפת כטב״ם אוקראינית הציתה שריפה בסמוך למפעל המטוסים ״ברייב״ בטאגאנרוג.",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Nighttime fire at an industrial facility",
+     "context_reason": "The image depicts a large fire at an industrial site, which aligns with reports of a drone strike on the Beriev aviation plant.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-14-1200/B6.jpg"
+    }
+   }
+  },
   "2026-12-14-1130": {
    "date": "2026-12-14",
    "slot": "1130",
