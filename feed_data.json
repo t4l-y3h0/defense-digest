@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-14-1300",
+ "updated_at": "2026-12-15-1000",
  "dates": [
+  "2026-12-15-1000",
   "2026-12-14-1300",
   "2026-12-14-1200",
   "2026-12-14-1130",
@@ -9488,6 +9489,618 @@
   }
  ],
  "digests": {
+  "2026-12-15-1000": {
+   "date": "2026-12-15",
+   "slot": "1000",
+   "wstart": "2026-12-14T14:52:00Z",
+   "wend": "2026-12-15T08:52:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "IAF strikes underground Hezbollah missile production and storage facilities in Lebanon's Beqaa Valley to prevent capability reconstruction.",
+      "Saudi Arabia reportedly signs a USD 24.3 billion LOA for 48 F-35 stealth fighters, significantly impacting regional Qualitative Military Edge (QME).",
+      "NSPA awards COMLOG a EUR 2.42 billion contract for Patriot GEM-T interceptors for Germany, Netherlands, Romania, and Spain.",
+      "U.S. Air Force achieves a major CCA milestone as an F-15EX successfully commands an FQ-44 Fury to fire an AIM-120 missile."
+     ],
+     "he": [
+      "חיל האוויר תקף אתרי ייצור ואחסון טילים תת-קרקעיים של חיזבאללה בבקעא כדי למנוע שיקום יכולות.",
+      "דיווחים על חתימת מכתב הצעה (LOA) של סעודיה לרכישת 48 מטוסי חמקן F-35 בשווי 24.3 מיליארד דולר, עם השלכות משמעותיות על היתרון האיכותי הצבאי (QME) של ישראל באזור.",
+      "סוכנות הרכש של נאט״ו (NSPA) העניקה למיזם COMLOG חוזה בשווי 2.42 מיליארד אירו לאספקת מיירטי פטריוט GEM-T עבור גרמניה, הולנד, רומניה וספרד.",
+      "חיל האוויר האמריקאי רשם אבן דרך משמעותית בתוכנית ה-CCA כאשר מטוס F-15EX פיקד בהצלחה על כטב״ם ליווי קרבי מדגם FQ-44 Fury לשיגור טיל AIM-120."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "IAF Destroys Hezbollah Underground Missile Production and Storage Sites in Beqaa",
+      "he": "חיל האוויר השמיד אתרי ייצור ואחסון טילים תת-קרקעיים של חיזבאללה בבקעא."
+     },
+     "s": {
+      "en": "The Israeli Air Force targeted underground facilities in the Shmustar area used by Hezbollah for weapon storage and missile production.",
+      "he": "חיל האוויר תקף מתקנים תת-קרקעיים במרחב שמוסטאר ששימשו את חיזבאללה לאחסון אמצעי לחימה ולייצור טילים."
+     },
+     "what": {
+      "en": "Following intelligence from Aman, the IAF conducted airstrikes against underground sites in eastern Lebanon's Beqaa Valley. The targets included a site previously used for missile production and current weapon storage. The strike was initiated after identifying operative activity at the sites, aimed at preventing Hezbollah from rehabilitating its strategic manufacturing capabilities.",
+      "he": "בהכוונת אמ״ן, חיל האוויר ביצע תקיפות נגד אתרים תת-קרקעיים בבקעא שבמזרח לבנון. המטרות כללו אתר ששימש בעבר לייצור טילים ומשמש כיום לאחסון אמל״ח. התקיפה בוצעה לאחר זיהוי פעילות מבצעית באתרים, במטרה למנוע מחיזבאללה לשקם את יכולות הייצור האסטרטגיות שלו."
+     },
+     "figs": {
+      "seller": "IAF",
+      "buyer": "Hezbollah (Target)",
+      "item": "Underground Production/Storage Sites",
+      "val": "N/A",
+      "deal_date": "2026-12-15",
+      "rep_date": "2026-12-15",
+      "en": "seller: IAF · buyer: Hezbollah (Target) · item: Underground Production/Storage Sites · deal_date: 2026-12-15 · rep_date: 2026-12-15",
+      "he": "יצרן/ספק: IAF · רוכש/מפעיל: Hezbollah (Target) · מערכת/פרויקט: Underground Production/Storage Sites · תאריך: 2026-12-15 · דיווח: 2026-12-15"
+     },
+     "why": {
+      "en": "This operation signals a continued Israeli policy of 'active denial' regarding Hezbollah's attempts to rebuild its precision-guided munition (PGM) infrastructure post-conflict.",
+      "he": "מבצע זה מסמן את המשך המדיניות הישראלית של 'מניעה פעילה' בנוגע לניסיונות חיזבאללה לשקם את תשתית הטילים המדויקים שלו לאחר העימות."
+     },
+     "israel": {
+      "en": "Direct IDF operational activity to secure the northern border and degrade enemy strategic assets.",
+      "he": "פעילות מבצעית ישירה של צה״ל לאבטחת הגבול הצפוני ופגיעה בנכסים אסטרטגיים של האויב."
+     },
+     "src": [
+      {
+       "t": "IAF Official",
+       "u": "https://x.com/IAFsite/status/2132590309758435793"
+      },
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2132589707364127039"
+      }
+     ],
+     "geo": {
+      "lat": 33.9333,
+      "lng": 36.0833,
+      "label_en": "Shmustar, Lebanon",
+      "label_he": "שמוסטאר, לבנון"
+     },
+     "systems": [
+      {
+       "name_en": "Precision Guided Munitions",
+       "name_he": "חימוש מונחה מדויק",
+       "manufacturer": "Various",
+       "country": "Israel",
+       "category_en": "Air-to-Surface Munitions",
+       "category_he": "חימוש אוויר-קרקע",
+       "specs_en": "Used for deep penetration of hardened underground structures.",
+       "specs_he": "שימוש לחדירה עמוקה של מבנים תת-קרקעיים מבוצרים."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "NSPA Awards COMLOG EUR 2.42B Contract for Patriot GEM-T Missiles",
+      "he": "סוכנות NSPA העניקה ל-COMLOG חוזה בשווי 2.42 מיליארד אירו לאספקת טילי פטריוט GEM-T."
+     },
+     "s": {
+      "en": "The NATO Support and Procurement Agency (NSPA) has contracted COMLOG for the production of Patriot GEM-T interceptors for four European nations.",
+      "he": "סוכנות הרכש והתמיכה של נאט״ו (NSPA) חתמה עם COMLOG על חוזה לייצור מיירטי פטריוט GEM-T עבור ארבע מדינות אירופיות."
+     },
+     "what": {
+      "en": "COMLOG, a joint venture between Raytheon (RTX) and MBDA Germany, received a EUR 2.42 billion order from NSPA. The contract covers the production of Patriot Guidance Enhanced Missile-T (GEM-T) interceptors on behalf of Germany, the Netherlands, Romania, and Spain. This procurement aims to replenish and expand European air defense stocks amid heightened regional tensions.",
+      "he": "חברת COMLOG, מיזם משותף של ריית'און (RTX) ו-MBDA גרמניה, קיבלה הזמנה בשווי 2.42 מיליארד אירו מ-NSPA. החוזה כולל ייצור מיירטי פטריוט GEM-T עבור גרמניה, הולנד, רומניה וספרד. הרכש נועד לחדש ולהרחיב את מלאי ההגנה האווירית האירופי על רקע המתיחות האזורית הגוברת."
+     },
+     "figs": {
+      "seller": "COMLOG (Raytheon/MBDA Germany)",
+      "buyer": "NSPA (Germany, Netherlands, Romania, Spain)",
+      "item": "Patriot GEM-T Interceptors",
+      "val": "EUR 2.42B",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: COMLOG (Raytheon/MBDA Germany) · buyer: NSPA (Germany, Netherlands, Romania, Spain) · item: Patriot GEM-T Interceptors · val: EUR 2.42B · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: COMLOG (Raytheon/MBDA Germany) · רוכש/מפעיל: NSPA (גרמניה, הולנד, רומניה, ספרד) · מערכת/פרויקט: מיירטי Patriot GEM-T · היקף: 2.42 מיליארד אירו · תאריך עסקה: 14/12/2026 · תאריך דיווח: 14/12/2026"
+     },
+     "why": {
+      "en": "This massive order underscores the shift toward localized European production of U.S.-designed systems and the urgent prioritization of tactical ballistic missile defense.",
+      "he": "הזמנה מאסיבית זו מדגישה את המעבר לייצור אירופי מקומי של מערכות בתכנון אמריקאי ואת התעדוף הדחוף של הגנה מפני טילים בליסטיים טקטיים."
+     },
+     "israel": {
+      "en": "While Israel uses the Patriot (Yahalom), its industry (IAI/Rafael) competes with GEM-T for interceptor market share with systems like David's Sling and Barak MX.",
+      "he": "בעוד ישראל משתמשת במערכת הפטריוט (יהלום), התעשיות הביטחוניות שלה (תע״א/רפאל) מתחרות על נתח שוק המיירטים מול ה-GEM-T עם מערכות דוגמת 'קלע דוד' ו-'ברק MX'."
+     },
+     "src": [
+      {
+       "t": "MBDA Deutschland",
+       "u": "https://x.com/MBDAdeutschland/status/2132741375753900098"
+      }
+     ],
+     "geo": {
+      "lat": 48.5333,
+      "lng": 11.4333,
+      "label_en": "Schrobenhausen, Germany",
+      "label_he": "שרובנהאוזן, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot GEM-T",
+       "name_he": "פטריוט GEM-T",
+       "manufacturer": "COMLOG (Raytheon / MBDA)",
+       "country": "USA / Germany",
+       "category_en": "Surface-to-Air Missile",
+       "category_he": "טיל קרקע-אוויר",
+       "specs_en": "Optimized for defeating tactical ballistic missiles and cruise missiles.",
+       "specs_he": "מותאם ליירוט טילים בליסטיים טקטיים וטילי שיוט."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2132740289978589184/img/UEc4p-OfmeifjRFn.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "MBDA Deutschland"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Directed Energy",
+     "typeHe": "אנרגיה מכוונת",
+     "h": {
+      "en": "Lockheed Martin Delivers 300kW IFPC-High Energy Laser Prototype to U.S. Army",
+      "he": "לוקהיד מרטין מסרה אב-טיפוס של מערכת לייזר 300 קילו-וואט לצבא ארה״ב"
+     },
+     "s": {
+      "en": "The U.S. Army has received a 300-kilowatt class laser weapon designed to intercept drones, rockets, and cruise missiles.",
+      "he": "צבא ארה״ב קיבל נשק לייזר בעוצמה של 300 קילו-וואט המיועד ליירוט כטב״מים, רקטות וטילי שיוט."
+     },
+     "what": {
+      "en": "Lockheed Martin announced the final delivery of the 300kW-class Indirect Fire Protection Capability-High Energy Laser (IFPC-HEL) systems to the U.S. Army. This high-power laser prototype is intended for integration into the Army's layered defense architecture to provide a low-cost-per-shot solution against complex aerial threats.",
+      "he": "לוקהיד מרטין הודיעה על מסירה סופית של מערכות לייזר רב-עוצמה (300 קילו-וואט) מסוג IFPC-HEL לצבא ארה״ב. אב-טיפוס זה מיועד להשתלב בארכיטקטורת ההגנה האווירית הרב-שכבתית של הצבא כדי לספק פתרון בעלות נמוכה לכל ירייה נגד איומים אוויריים מורכבים."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "U.S. Army",
+      "item": "300kW IFPC-HEL Prototype",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "seller: Lockheed Martin · buyer: U.S. Army · item: 300kW IFPC-HEL Prototype · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: 300kW IFPC-HEL Prototype · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "The 300kW threshold is critical for engaging more robust targets like cruise missiles, moving beyond the C-UAS capabilities of lower-power systems.",
+      "he": "רף ה-300 קילו-וואט הוא קריטי להתמודדות עם מטרות חסונות יותר כמו טילי שיוט, מעבר ליכולות ההגנה נגד כטב״מים (C-UAS) של מערכות בעלות הספק נמוך יותר."
+     },
+     "israel": {
+      "en": "Israel's Iron Beam (Rafael) is a global leader in this field; the U.S. delivery highlights the parallel global race for operational high-energy lasers.",
+      "he": "מערכת 'מגן אור' (רפאל) היא מובילה עולמית בתחום זה; המסירה האמריקאית מדגישה את המרוץ העולמי המקביל לפיתוח לייזרים מבצעיים רב-עוצמה."
+     },
+     "src": [
+      {
+       "t": "National Security Ledger",
+       "u": "https://x.com/NatSecLedger/status/2132550259629068549"
+      }
+     ],
+     "geo": {
+      "lat": 38.895,
+      "lng": -77.036,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "IFPC-HEL (Valkyrie)",
+       "name_he": "IFPC-HEL (ולקירי)",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "High Energy Laser Weapon System",
+       "category_he": "מערכת נשק לייזר רב-עוצמה",
+       "specs_en": "300kW class power; scalable architecture; integrated with Army battle management systems.",
+       "specs_he": "הספק של 300 קילו-וואט; ארכיטקטורה ניתנת להרחבה; משולבת במערכות ניהול הקרב של הצבא."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZhSgSzWkAA5RbU.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "National Security Ledger",
+     "update_of": {
+      "edition": "2026-11-18",
+      "id": "A5",
+      "uid": "2026-11-18__A5",
+      "date": "2026-11-18",
+      "h": {
+       "en": "Lockheed Martin 300-kW IFPC-HEL 'Valkyrie' laser destroys surrogate cruise missile target for first time",
+       "he": "לייזר ה-300 קילוואט Valkyrie של לוקהיד מרטין הפיל לראשונה מטרת טיל שיוט ללא עזרי עקיבה"
+      },
+      "prev_summary": {
+       "en": "Lockheed Martin successfully tested its 300-kW Valkyrie laser by destroying a surrogate cruise missile target.",
+       "he": "חברת לוקהיד מרטין השלימה ניסוי מוצלח במערכת הלייזר ״וולקירי״ בהספק 300 קילו-ואט, במהלכו הושמדה מטרה המדמה טיל שיוט."
+      },
+      "new_info": {
+       "en": "Lockheed Martin has officially delivered the 300-kW IFPC-HEL prototype to the U.S. Army for operational evaluation.",
+       "he": "לוקהיד מרטין מסרה רשמית את אב-הטיפוס של מערכת הלייזר רבת-העוצמה לצבא ארצות הברית לצורך הערכה מבצעית."
+      }
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Destroyer",
+     "typeHe": "משחיתת טילים",
+     "h": {
+      "en": "Japan Delays Replacement of Aegis Destroyers to 2037 Due to Budget Pressures",
+      "he": "יפן דוחה את החלפת משחיתות ה-Aegis ל-2037 בשל לחצי תקציב"
+     },
+     "s": {
+      "en": "Japan will extend the service life of its current Aegis-equipped destroyers, delaying their replacement by five years.",
+      "he": "יפן תאריך את חיי השירות של משחיתות ה-Aegis הנוכחיות שלה, ותדחה את החלפתן בחמש שנים."
+     },
+     "what": {
+      "en": "Defense officials in Japan confirmed that the replacement of Aegis destroyers, originally earmarked for decommissioning starting in 2032, will now likely begin around 2037. The delay is attributed to severe budget pressures and the need to prioritize other defense investments, such as long-range missiles and space-based capabilities.",
+      "he": "גורמי ביטחון ביפן אישרו כי החלפת משחיתות ה-Aegis, שיועדו במקור להוצאה משירות החל מ-2032, תחל ככל הנראה רק בסביבות 2037. העיכוב מיוחס ללחצי תקציב כבדים ולצורך לתעדף השקעות ביטחוניות אחרות, כגון טילים ארוכי טווח ויכולות מבוססות חלל."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "Japan MSDF",
+      "item": "Aegis Destroyer Replacement",
+      "val": "N/A",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-14",
+      "en": "buyer: Japan MSDF · item: Aegis Destroyer Replacement · deal_date: 2026-12-14 · rep_date: 2026-12-14",
+      "he": "רוכש/מפעיל: Japan MSDF · מערכת/פרויקט: Aegis Destroyer Replacement · תאריך: 2026-12-14 · דיווח: 2026-12-14"
+     },
+     "why": {
+      "en": "The delay highlights the fiscal challenges faced by major powers attempting rapid military modernization in response to regional threats (China/North Korea).",
+      "he": "העיכוב מדגיש את האתגרים הפיסקליים העומדים בפני מעצמות המנסות לבצע מודרניזציה צבאית מהירה בתגובה לאיומים אזוריים (סין וצפון קוריאה)."
+     },
+     "israel": {
+      "en": "Israel's naval modernization (Sa'ar 6) is complete, but the Japanese delay reflects a global trend of balancing high-end platform costs with emerging tech.",
+      "he": "המודרניזציה הימית של ישראל (ספינות סער 6) הושלמה, אך העיכוב היפני משקף מגמה עולמית של איזון בין עלויות פלטפורמות יקרות לבין טכנולוגיות מתפתחות."
+     },
+     "src": [
+      {
+       "t": "WTAQ / Reuters",
+       "u": "https://wtaq.com/2026/12/14/exclusive-japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say/"
+      }
+     ],
+     "geo": {
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "label_en": "Tokyo, Japan",
+      "label_he": "טוקיו, יפן"
+     },
+     "systems": [
+      {
+       "name_en": "Aegis Combat System",
+       "name_he": "מערכת קרב Aegis",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Naval Integrated Combat System",
+       "category_he": "מערכת קרב ימית משולבת",
+       "specs_en": "Multi-function radar and fire control for air and missile defense.",
+       "specs_he": "מכ״ם רב-תכליתי ובקרת אש להגנה אווירית ומפני טילים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZjDcV0bgAAlYvt.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "WTAQ / Reuters"
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SD",
+     "countryHe": "סודאן",
+     "type": "UCAV Strike",
+     "typeHe": "תקיפת כטב״ם",
+     "h": {
+      "en": "Briefly noted: Sudanese SAF Akıncı drone strikes RSF training camp in Darfur, killing 50.",
+      "he": "בקצרה: כטב״ם Akıncı של צבא סודאן תקף מחנה אימונים של ה-RSF בדארפור; כ-50 הרוגים."
+     },
+     "s": {
+      "en": "A Turkish-made Akıncı drone operated by the Sudanese Armed Forces targeted a paramilitary training facility.",
+      "he": "כטב״ם Akıncı מתוצרת טורקיה המופעל על ידי צבא סודאן תקף מתקן אימונים של כוחות ה-RSF."
+     },
+     "src": [
+      {
+       "t": "Presamiga",
+       "u": "https://x.com/presamiga/status/2132603341545095457"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2132603322120966144/img/KcU3QFEODQX0yMCB.jpg",
+     "photo_outlet": "Presamiga",
+     "geo": {
+      "lat": 32.1749,
+      "lng": 34.9709,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "bayraktar-kizilelma",
+       "name_en": "Bayraktar Kizilelma / TB3 Carrier-Capable UCAV",
+       "name_he": "כטב״ם הקרב הסילוני Kizilelma / Bayraktar TB3",
+       "manufacturer": "Baykar Technologies / TAI",
+       "country": "Turkey",
+       "category_en": "Unmanned Fighter & Short-Deck Carrier UAV",
+       "category_he": "כטב״ם קרב סילוני וכטב״ם ימי לנושאות כלי טיס",
+       "specs_en": "Low-RCS turbofan unmanned fighter (Kizilelma) with Murad AESA radar and air-to-air missiles; TB3 features folding wings for TCG Anadolu deck operations.",
+       "specs_he": "כטב״ם קרב סילוני בעל חתימת מכ״ם נמוכה ומכ״ם AESA (Kizilelma), וכטב״ם ימי מתקפל-כנף להמראה מסיפון אוניות סער (TB3)."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Targeted Elimination",
+     "typeHe": "סיכול ממוקד",
+     "h": {
+      "en": "Briefly noted: IDF eliminates Hamas Naval Institute head Salam Halaq in Khan Younis.",
+      "he": "בקצרה: צה״ל חיסל את ראש המכון הימי של חמאס, סלאם חלאק, בחאן יונס."
+     },
+     "s": {
+      "en": "The strike targeted a key operative responsible for Hamas's naval training and weapon production workshops.",
+      "he": "התקיפה כוונה לעבר פעיל מרכזי האחראי על מערך ההכשרות הימיות וסדנאות ייצור האמל״ח של חמאס."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2132522682440679568"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZg-AtkWwAAzQ-e.jpg",
+     "photo_outlet": "IDF Official",
+     "geo": {
+      "lat": 31.7046,
+      "lng": 34.7883,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-15-1000__c2",
+       "name_en": "Targeted Elimination",
+       "name_he": "סיכול ממוקד",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 3 briefly noted.",
+     "Country focus: Germany (Patriot/CBRN), Saudi Arabia (F-35), Japan (Aegis).",
+     "Updates included for CCA (F-15EX control) and CB90 CX (First delivery)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
+     "מיקוד מדינות: גרמניה (פטריוט/אב״כ), ערב הסעודית (F-35), יפן (Aegis).",
+     "עדכונים נכללו עבור CCA (שליטת F-15EX) ו-CB90 CX (מסירה ראשונה)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Turkish S-400 sale to Indonesia as a condition for F-35 re-entry.",
+     "Hezbollah's attempts to relocate missile production to deeper underground sites.",
+     "U.S. Army integration of 300kW lasers into active air defense batteries.",
+     "Impact of Saudi F-35 acquisition on Israeli regional air superiority strategy."
+    ],
+    "he": [
+     "מכירת S-400 טורקיים לאינדונזיה כתנאי לחזרה לתוכנית ה-F-35.",
+     "ניסיונות חיזבאללה להעתיק את ייצור הטילים לאתרים תת-קרקעיים עמוקים יותר.",
+     "שילוב לייזרים של 300 קילו-וואט בסוללות הגנה אווירית פעילות של צבא ארה״ב.",
+     "השפעת רכישת ה-F-35 הסעודית על אסטרטגיית העליונות האווירית האזורית של ישראל."
+    ]
+   },
+   "edition_key": "2026-12-15-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZhGjIbWsAAJ5hj.jpg",
+     "outlet": "Presamiga",
+     "caption_en": "Saudi Arabia Reportedly Signs LOA for 48 F-35 Fighters in USD 24.3B Deal",
+     "caption_he": "דיווח: סעודיה חתמה על מכתב הצעה (LOA) לרכישת 48 מטוסי F-35 בעסקה של 24.3 מיליארד דולר.",
+     "credit_en": "Photo via Presamiga",
+     "credit_he": "תמונה דרך Presamiga",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two F-35 Lightning II fighter jets in flight",
+     "context_reason": "The image depicts the exact military aircraft system (F-35) discussed in the article headline and summary.",
+     "dimensions": "588x354",
+     "local_src": "img/2026-12-15-1000/B1.jpg"
+    },
+    "A1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132740289978589184/img/UEc4p-OfmeifjRFn.jpg",
+     "outlet": "MBDA Deutschland",
+     "caption_en": "PRESSEMITTEILUNG: Die @NSPA_NATO hat COMLOG einen Auftrag über 2,42 Milliarden Euro erteilt. COMLOG ist ein Gemeinschaftsunternehmen von @Raytheon (einem @RTX_News-Unternehmen) und der MBDA Deutschland GmbH. Die Patriot-GEM-T-Flugkörper wer",
+     "caption_he": "סוכנות NSPA העניקה ל-COMLOG חוזה בשווי 2.42 מיליארד אירו לאספקת טילי פטריוט GEM-T.",
+     "credit_en": "Photo via MBDA Deutschland",
+     "credit_he": "תמונה דרך MBDA Deutschland",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Patriot missile launch",
+     "context_reason": "The image shows a Patriot missile system launching an interceptor, which directly illustrates the subject matter of the contract for Patriot GEM-T missiles.",
+     "dimensions": "960x1200",
+     "local_src": "img/2026-12-15-1000/A1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/f-15ex-yfq-44-emerald-flag-aim-120-fired-live-target.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+     "caption_he": "מטוס F-15EX פיקד על כטב״ם ליווי קרבי (CCA) מדגם FQ-44 לביצוע ירי חי של טיל AIM-120",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-15EX Eagle II flying in formation with an FQ-44 Fury CCA",
+     "context_reason": "The image directly depicts the specific aircraft systems mentioned in the headline and summary, illustrating the F-15EX and the FQ-44 CCA in flight.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-15-1000/B2.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZhSgSzWkAA5RbU.jpg",
+     "outlet": "National Security Ledger",
+     "caption_en": "Lockheed Martin Delivers 300kW IFPC-High Energy Laser Prototype to U.S. Army",
+     "caption_he": "לוקהיד מרטין מסרה אב-טיפוס של מערכת לייזר 300 קילו-וואט לצבא ארה״ב",
+     "credit_en": "Photo via National Security Ledger",
+     "credit_he": "תמונה דרך National Security Ledger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Lockheed Martin high-energy laser weapon system prototype",
+     "context_reason": "The image depicts a high-energy laser weapon system mounted on a trailer, which directly illustrates the Lockheed Martin IFPC-HEL prototype mentioned in the article.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-15-1000/A2.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HZjDcV0bgAAlYvt.jpg",
+     "outlet": "WTAQ / Reuters",
+     "caption_en": "Japan Delays Replacement of Aegis Destroyers to 2037 Due to Budget Pressures",
+     "caption_he": "יפן דוחה את החלפת משחיתות ה-Aegis ל-2037 בשל לחצי תקציב",
+     "credit_en": "Photo via WTAQ / Reuters",
+     "credit_he": "תמונה דרך WTAQ / Reuters",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Sanae Takaichi, Japanese politician",
+     "context_reason": "The image features a prominent Japanese political figure, which is relevant for a story regarding government defense policy and budget decisions.",
+     "dimensions": "776x1200",
+     "local_src": "img/2026-12-15-1000/D2.jpg"
+    },
+    "B3": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132603322120966144/img/KcU3QFEODQX0yMCB.jpg",
+     "outlet": "Presamiga",
+     "caption_en": "סודאן: כטב״ם Akıncı של צבא סודאן (SAF) תוקף מסדר של לוחמי RSF במתקן אימונים במחנה מוראיה ג'נגי בדארפור הדרומית. כ-50 הרוגים...",
+     "caption_he": "בקצרה: כטב״ם Akıncı של צבא סודאן תקף מחנה אימונים של ה-RSF בדארפור; כ-50 הרוגים.",
+     "credit_en": "Photo via Presamiga",
+     "credit_he": "תמונה דרך Presamiga",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Thermal drone footage of a military formation under attack",
+     "context_reason": "The image shows thermal sensor footage consistent with drone-based targeting of a group of personnel, directly illustrating the reported strike.",
+     "dimensions": "636x358",
+     "local_src": "img/2026-12-15-1000/B3.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HZg-AtkWwAAzQ-e.jpg",
+     "outlet": "IDF Official",
+     "caption_en": "Briefly noted: IDF eliminates Hamas Naval Institute head Salam Halaq in Khan Younis.",
+     "caption_he": "בקצרה: צה״ל חיסל את ראש המכון הימי של חמאס, סלאם חלאק, בחאן יונס.",
+     "credit_en": "Photo via IDF Official",
+     "credit_he": "תמונה דרך IDF Official",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "IDF infographic showing portraits of eliminated Hamas operatives",
+     "context_reason": "The image is an official IDF graphic identifying the specific Hamas operative mentioned in the headline along with other targets, directly illustrating the subject of the news story.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-15-1000/C2.jpg"
+    }
+   }
+  },
   "2026-12-14-1300": {
    "date": "2026-12-14",
    "slot": "1300",
@@ -136952,6 +137565,14 @@
       {
        "t": "Al-Monitor",
        "u": "https://www.al-monitor.com/originals/2026/12/trump-floats-sanctions-waiver-buyer-turkeys-russian-s-400s"
+      },
+      {
+       "t": "Presamiga",
+       "u": "https://x.com/presamiga/status/2132531998342218199"
+      },
+      {
+       "t": "National Security Ledger",
+       "u": "https://x.com/NatSecLedger/status/2132512646893125895"
       }
      ],
      "note": {
@@ -136982,14 +137603,16 @@
        "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
       }
      ],
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-03-0400",
       "2026-12-05-1130",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-15-1000"
      ],
      "_all_countries": [
       "iraq",
+      "sa",
       "tr",
       "us"
      ],
@@ -137014,6 +137637,14 @@
        },
        "t": "Al-Monitor",
        "edition": "2026-12-11"
+      },
+      {
+       "h": {
+        "en": "Saudi Arabia Reportedly Signs LOA for 48 F-35 Fighters in USD 24.3B Deal",
+        "he": "דיווח: סעודיה חתמה על מכתב הצעה (LOA) לרכישת 48 מטוסי F-35 בעסקה של 24.3 מיליארד דולר."
+       },
+       "t": "Presamiga",
+       "edition": "2026-12-15-1000"
       }
      ]
     },
@@ -146348,6 +146979,10 @@
        "u": "https://defence-industry.eu/u-s-air-force-says-fury-and-vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-emerald-flag/"
       },
       {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program"
+      },
+      {
        "t": "The Aviationist",
        "u": "https://theaviationist.com/2026/12/01/yfq-42-fires-amraam-from-internal-weapons-bay/"
       }
@@ -146380,7 +147015,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 13,
+     "merged_count": 14,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
@@ -146393,7 +147028,8 @@
       "2026-12-02-0900",
       "2026-12-01-1900",
       "2026-12-03-0200",
-      "2026-12-13-0200"
+      "2026-12-13-0200",
+      "2026-12-15-1000"
      ],
      "_all_countries": [
       "us"
