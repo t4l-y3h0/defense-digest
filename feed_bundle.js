@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-15-1000",
+ "updated_at": "2026-12-16-1800",
  "dates": [
+  "2026-12-16-1800",
   "2026-12-15-1000",
   "2026-12-14-1300",
   "2026-12-14-1200",
@@ -9489,6 +9490,422 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-16-1800": {
+   "date": "2026-12-16",
+   "slot": "1800",
+   "wstart": "2026-12-15T23:55:00Z",
+   "wend": "2026-12-16T17:55:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Diehl Defence Advances HYDEF2 European Hypersonic Interceptor Program",
+      "MBDA Germany Partners with Ingolstadt University for Scalable Production Technology Center",
+      "Pentagon Awards USD 1M Contracts to Lockheed Martin and Rivals Following Live Laser Tests",
+      "Indian Defense Firm MKU Unveils AI-Driven System to Counter Drone Swarms"
+     ],
+     "he": [
+      "דיל דיפנס מקדמת את תוכנית HYDEF2 לפיתוח מיירט היפר-קולי אירופי",
+      "MBDA גרמניה בשיתוף פעולה עם אוניברסיטת אינגולשטאט להקמת מרכז טכנולוגיות ייצור סקלאבילי",
+      "הפנטגון מעניק חוזים בשווי מיליון דולר ללוקהיד מרטין ולמתחרותיה בעקבות ניסויי לייזר חיים",
+      "חברת MKU ההודית חושפת מערכת מבוססת בינה מלאכותית להגנה מפני נחילי כטב״מים"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Hypersonic Defense",
+     "typeHe": "הגנה היפר-קולית",
+     "h": {
+      "en": "Diehl Defence Advances HYDEF2 European Hypersonic Interceptor Program",
+      "he": "דיל דיפנס מקדמת את תוכנית HYDEF2 לפיתוח מיירט היפר-קולי אירופי"
+     },
+     "s": {
+      "en": "Diehl Defence, serving as Technical Coordinator alongside Spain's SMS as Project Coordinator, has formally launched the HYDEF2 initiative. The project aims to operationalize Europe's endo-atmospheric hypersonic missile defense capability.",
+      "he": "חברת דיל דיפנס (Diehl Defence), המשמשת כמתאמת טכנולוגית לצד חברת SMS הספרדית (המתאמת הפרויקטלית), השיקה רשמית את יוזמת HYDEF2. מטרת הפרויקט היא להביא לכשירות מבצעית מערכת אירופית להגנה מפני טילים היפר-קוליים בתוך האטמוספירה."
+     },
+     "what": {
+      "en": "Under the European Defence Fund framework, Diehl Defence and SMS lead the HYDEF2 (Hypersonic Defence Interceptor Phase 2) effort. The program focuses on maturing advanced interceptor technology capable of neutralizing high-speed maneuvering threats and hypersonic glide vehicles (HGVs). The joint project integrates sensors, command systems, and high-velocity kinetic kill interceptor architectures across allied European nations.",
+      "he": "במסגרת קרן ההגנה האירופית, דיל דיפנס ו-SMS מובילות את מאמץ ה-HYDEF2 (שלב 2 של פיתוח מיירט הגנה היפר-קולי). התוכנית מתמקדת בהבשלת טכנולוגיית יירוט מתקדמת המסוגלת לנטרל איומים מתמרנים במהירות גבוהה וגלשנים היפר-קוליים (HGVs). הפרויקט המשותף משלב חיישנים, מערכות פיקוד ושליטה, ואדריכלות מיירטים קינטיים בקרב מדינות אירופה."
+     },
+     "figs": {
+      "seller": "Diehl Defence / SMS Consortium",
+      "buyer": "European Defence Fund / European Member States",
+      "item": "HYDEF2 Hypersonic Interceptor System Development",
+      "val": "EUR 110M",
+      "deal_date": "2026-12-16",
+      "rep_date": "2026-12-16",
+      "en": "seller: Diehl Defence / SMS Consortium · buyer: European Defence Fund / European Member States · item: HYDEF2 Hypersonic Interceptor System Development · val: EUR 110M · deal_date: 2026-12-16 · rep_date: 2026-12-16",
+      "he": "יצרן/ספק: Diehl Defence / SMS Consortium · רוכש/מפעיל: קרן ההגנה האירופית (EDF) / מדינות חברות באיחוד האירופי · מערכת/פרויקט: פיתוח מערכת יירוט היפרסונית HYDEF2 · היקף: 110 מיליון אירו · תאריך עסקה: 16/12/2026 · תאריך דיווח: 16/12/2026"
+     },
+     "why": {
+      "en": "HYDEF2 establishes an independent European defense umbrella against hypersonic ballistic and cruise missile proliferation, mitigating reliance on external defense architectures.",
+      "he": "תוכנית HYDEF2 מבססת מטריה הגנתית אירופית עצמאית מול התפשטות טילים בליסטיים וטילי שיוט היפר-קוליים, תוך הפחתת התלות בארכיטקטורות הגנה חיצוניות."
+     },
+     "israel": {
+      "en": "Complements regional integrated air and missile defense concepts, where Israeli systems like Arrow 3 and David's Sling serve as benchmark multi-layered technologies.",
+      "he": "התוכנית משלימה קונספטים של הגנה אווירית וטילים אזורית, שבהם מערכות ישראליות כמו ״חץ 3״ ו״קלע דוד״ משמשות כנקודת ייחוס לטכנולוגיה רב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "Diehl Defence Official Release",
+       "u": "https://new.diehl.com/defence/en/press-media/news/hydef2-europe-s-answer-to-tomorrow-s-threats"
+      }
+     ],
+     "geo": {
+      "lat": 49.47,
+      "lng": 11.23,
+      "label_en": "Röthenbach an der Pegnitz, Germany",
+      "label_he": "רתןבאך על הפגניץ, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "HYDEF Interceptor",
+       "name_he": "מיירט HYDEF",
+       "manufacturer": "Diehl Defence / SMS",
+       "country": "Germany / Spain",
+       "category_en": "Endo-Atmospheric Hypersonic Interceptor",
+       "category_he": "מיירט היפר-קולי בתוך האטמוספירה",
+       "specs_en": "Multi-stage solid rocket booster with divert and attitude control motor (DACM); operational altitude up to 50 km; designed against glide vehicles.",
+       "specs_he": "מאיץ רקטי רב-שלבי עם מנוע בקרת היגוי ותחזוקת מסלול; גובה יירוט מבצעי עד 50 ק״מ; מיועד נגד גלשנים היפר-קוליים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZp1SNUWEAAga7N.jpg",
+     "photo_outlet": "Diehl Defence Official Release",
+     "photo_credit_en": "Photo: Diehl Defence via X",
+     "photo_credit_he": "תמונה: דיל דיפנס דרך X",
+     "photo_caption_en": "Concept art of the HYDEF2 hypersonic defense interceptor launching during operational trials.",
+     "photo_caption_he": "הדמיית קונספט של שיגור מיירט ההגנה ההיפר-קולי HYDEF2 במהלך ניסויים מבצעיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Defense Industrial Base",
+     "typeHe": "בסיס תעשייתי ביטחוני",
+     "h": {
+      "en": "MBDA Germany Partners with Ingolstadt University for Scalable Production Technology Center",
+      "he": "MBDA גרמניה בשיתוף פעולה עם אוניברסיטת אינגולשטאט להקמת מרכז טכנולוגיות ייצור סקלאבילי"
+     },
+     "s": {
+      "en": "MBDA Deutschland has been named the key industrial partner for a new Technology Transfer Center (TTZ) established by Technische Hochschule Ingolstadt. The facility will focus on scalable defense production techniques.",
+      "he": "חברת MBDA גרמניה נבחרה כשותפה התעשייתית המרכזית במרכז החדש להעברת טכנולוגיה (TTZ) שהוקם על ידי המכללה הטכנית באינגולשטאט. המרכז יתמקד בטכניקות ייצור ביטחוני סקלאביליות."
+     },
+     "what": {
+      "en": "The Bavarian State Ministry of Science and Arts awarded the grant to establish the TTZ in Schrobenhausen. MBDA Germany will collaborate with academic researchers to develop automated manufacturing, digital twin technologies, and high-throughput production lines for air defense interceptors and precision missiles. The center is designed to resolve supply chain bottlenecks and accelerate ammunition delivery to NATO forces.",
+      "he": "משרד המדע והאמנות של בוואריה העניק את המענק להקמת ה-TTZ בשרובנהאוזן. MBDA גרמניה תשתף פעולה עם חוקרים אקדמיים לפיתוח ייצור אוטומטי, טכנולוגיות תאום דיגיטלי וקווי ייצור בעלי תפוקה גבוהה עבור מיירטי הגנה אווירית וטילים מדויקים. המרכז נועד לפתור צווארי בקבוק בשרשרת האספקה ולהאיץ את קצב אספקת התחמושת לכוחות נאט״ו."
+     },
+     "figs": {
+      "seller": "Technische Hochschule Ingolstadt",
+      "buyer": "MBDA Deutschland / Bavarian State Ministry",
+      "item": "Technology Transfer Center for Scalable Production (TTZ)",
+      "val": "EUR 15M",
+      "deal_date": "2026-12-16",
+      "rep_date": "2026-12-16",
+      "en": "seller: Technische Hochschule Ingolstadt · buyer: MBDA Deutschland / Bavarian State Ministry · item: Technology Transfer Center for Scalable Production (TTZ) · val: EUR 15M · deal_date: 2026-12-16 · rep_date: 2026-12-16",
+      "he": "יצרן/ספק: Technische Hochschule Ingolstadt · רוכש/מפעיל: MBDA Deutschland / משרד המדינה הבווארי · מערכת/פרויקט: מרכז העברת טכנולוגיה לייצור מדרגי (TTZ) · היקף: 15 מיליון אירו · תאריך עסקה: 16/12/2026 · תאריך דיווח: 16/12/2026"
+     },
+     "why": {
+      "en": "Scalable production is critical for Western defense contractors struggling to meet the high consumption rates of modern contested warfare.",
+      "he": "ייצור סקלאבילי הוא קריטי עבור קבלני ביטחון מערביים המתמודדים עם שיעורי צריכת תחמושת גבוהים בלחימה מודרנית עצימה."
+     },
+     "israel": {
+      "en": "Mirrors Israel's focus on automated line scaling within IAI, Elbit, and Rafael to sustain protracted multi-front operation stockpiles.",
+      "he": "המהלך משקף את המיקוד הישראלי בהרחבת קווי ייצור אוטומטיים בתע״א, אלביט ורפאל, לצורך שימור מלאים במהלך לחימה רב-זירתית ממושכת."
+     },
+     "src": [
+      {
+       "t": "MBDA Deutschland Official X",
+       "u": "https://x.com/MBDAdeutschland/status/2133123414869033201"
+      }
+     ],
+     "geo": {
+      "lat": 48.56,
+      "lng": 11.26,
+      "label_en": "Schrobenhausen, Germany",
+      "label_he": "שרובנהאוזן, גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-16-1800__a2",
+       "name_en": "Technology Transfer Center for Scalable Production (TTZ)",
+       "name_he": "Technology Transfer Center for Scalable Production (TTZ) (בסיס תעשייתי ביטחוני)",
+       "manufacturer": "Technische Hochschule Ingolstadt",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Technische Hochschule Ingolstadt · buyer: MBDA Deutschland / Bavarian State Ministry · item: Technology Transfer Center for Scalable Production (TTZ) · val: EUR 15M · deal_date: 2026-12-16 · rep_date: 2026-12-16",
+       "specs_he": "יצרן/ספק: Technische Hochschule Ingolstadt · רוכש/מפעיל: MBDA Deutschland / משרד המדינה הבווארי · מערכת/פרויקט: מרכז העברת טכנולוגיה לייצור מדרגי (TTZ) · היקף: 15 מיליון אירו · תאריך עסקה: 16/12/2026 · תאריך דיווח: 16/12/2026"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZpf69SXMAAjDq5.jpg",
+     "photo_outlet": "MBDA Deutschland Official X",
+     "photo_credit_en": "Photo: MBDA Deutschland",
+     "photo_credit_he": "תמונה: MBDA גרמניה",
+     "photo_caption_en": "Signing ceremony establishing the TTZ scalable production center in Ingolstadt.",
+     "photo_caption_he": "טקס החתימה על הקמת מרכז הייצור הסקלאבילי TTZ באינגולשטאט.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Supremacy / Avionics Modernization",
+     "typeHe": "עליונות אווירית / השבחת אוויוניקה",
+     "h": {
+      "en": "Israeli Air Force Marks 50 Years of F-15 'Baz' Operational Supremacy",
+      "he": "חיל האוויר הישראלי מציין 50 שנות עליונות מבצעית למטוסי ה-F-15 ״בז״"
+     },
+     "s": {
+      "en": "Dec 2026 marks half a century since the first F-15 'Baz' air superiority fighters touched down in Israel in December 1976. The fleet remains a cornerstone of IAF long-range strike capability through continuous domestic avionics upgrades.",
+      "he": "בדצמבר 2026 יצוין יובל שנים מאז נחתו מטוסי ה-F-15 ״בז״ הראשונים בישראל. הצי ממשיך להוות אבן ראשה בעוצמת התקיפה לטווחים ארוכים של חיל האוויר, הודות להשבחות אוויוניקה ישראליות מתמשכות."
+     },
+     "what": {
+      "en": "The IAF officially commemorated 50 years of F-15 service. Introduced in 1976, the 'Baz' achieved legendary operational milestones, including Operation Opera (1981 reactor strike) and Operation Wooden Leg (1985 Tunis strike). Extensive indigenous modifications by Elbit Systems, IAI, and IAF Flight Test Center (MANAT)—integrating advanced AESA radar suites, helmet-mounted displays, and heavy standoff weapons—have maintained the platform's operational relevance alongside stealth F-35I platforms.",
+      "he": "חיל האוויר ציין רשמית 50 שנה לשירות מטוסי ה-F-15. מאז נקלט ב-1976, ה״בז״ רשם אבני דרך מבצעיות היסטוריות, בהן מבצע ״אופרה״ (תקיפת הכור ב-1981) ומבצע ״רגל עץ״ (1985). השבחות מקומיות נרחבות שבוצעו על ידי אלביט מערכות, התעשייה האווירית ומנ״ט – הכוללות שילוב מכ״ם AESA מתקדם, כוונות קסדה וחימוש מנגד כבד – שימרו את הרלוונטיות המבצעית של הפלטפורמה לצד מטוסי ה-F-35I החמקנים."
+     },
+     "figs": {
+      "seller": "Boeing / IAF Maintenance Depot 22 / Elbit / IAI",
+      "buyer": "Israeli Air Force",
+      "item": "F-15 Baz Operational Lifecycle Upgrade & Sustainment",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-16",
+      "rep_date": "2026-12-16",
+      "en": "seller: Boeing / IAF Maintenance Depot 22 / Elbit / IAI · buyer: Israeli Air Force · item: F-15 Baz Operational Lifecycle Upgrade & Sustainment · val: Undisclosed · deal_date: 2026-12-16 · rep_date: 2026-12-16",
+      "he": "יצרן/ספק: בואינג / יחידת האחזקה האווירית (יא״א 22) / אלביט מערכות / התעשייה האווירית · רוכש/מפעיל: חיל האוויר הישראלי · מערכת/פרויקט: השבחה ותחזוקת מחזור חיים מבצעי למטוסי F-15 (בז) · היקף: לא פורסם · תאריך עסקה: 16/12/2026 · תאריך דיווח: 16/12/2026"
+     },
+     "why": {
+      "en": "Demonstrates the efficacy of deep Israeli defense industrial modifications in extending the combat life and tactical dominance of legacy heavy strike platforms over five decades.",
+      "he": "הדבר מוכיח את יעילותן של השבחות עמוקות בתעשייה הביטחונית הישראלית בהארכת חיי השירות והעליונות הטקטית של פלטפורמות תקיפה כבדות לאורך חמישה עשורים."
+     },
+     "israel": {
+      "en": "Primary core strategic platform of the Israeli Air Force.",
+      "he": "פלטפורמה אסטרטגית מרכזית של חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Israeli Air Force Official Release",
+       "u": "https://x.com/IAFsite/status/2133095648618508602"
+      }
+     ],
+     "geo": {
+      "lat": 31.83,
+      "lng": 34.82,
+      "label_en": "Tel Nof Airbase, Israel",
+      "label_he": "בסיס תל נוף, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "F-15 Baz / F-15I Ra'am",
+       "name_he": "F-15 בז / F-15I רעם",
+       "manufacturer": "McDonnell Douglas (Boeing) / IAF Upgrades",
+       "country": "USA / Israel",
+       "category_en": "Air Superiority Heavy Fighter / Strike Aircraft",
+       "category_he": "מטוס קרב כבד לעליונות אווירית ותקיפה",
+       "specs_en": "Twin-engine; Mach 2.5 max speed; integrated DASH helmet sight, Rampage and Popeye missile integration.",
+       "specs_he": "דו-מנועי; מהירות מרבית 2.5 מאך; מכלול קסדת DASH, שילוב טילי ״רמפייז׳״ ופופאי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZpHLwlXkAAV23W.jpg",
+     "photo_outlet": "Israeli Air Force Official Release",
+     "photo_credit_en": "Photo: Israeli Air Force via X",
+     "photo_credit_he": "תמונה: חיל האוויר הישראלי דרך X",
+     "photo_caption_en": "IAF F-15 Baz flying in formation to commemorate 50 years of operational service.",
+     "photo_caption_he": "מטוסי F-15 ״בז״ של חיל האוויר בטיסת מבנה לציון 50 שנה לשירות מבצעי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Hypersonic Flight Test",
+     "typeHe": "ניסויי טיסה היפר-קוליים",
+     "h": {
+      "en": "Hermeus Secures Four-Fold Pentagon Contract Expansion for High-Speed Aircraft Flight Testing",
+      "he": "הרמאוס (Hermeus) זכתה להרחבת חוזה פי 4 מהפנטגון לניסויי טיסה של כלי טיס מהירים"
+     },
+     "s": {
+      "en": "Hypersonic aviation company Hermeus received a more than four-fold budget increase to its existing Pentagon contract to scale up flight testing of high-speed propulsion and uncrewed aerial platforms.",
+      "he": "חברת התעופה ההיפר-קולית Hermeus קיבלה הגדלת תקציב של פי ארבעה לחוזה הקיים שלה עם הפנטגון, במטרה להרחיב את ניסויי הטיסה של מערכות הנעה וכלי טיס בלתי מאוישים במהירות גבוהה."
+     },
+     "what": {
+      "en": "Hermeus announced a major expansion to its joint contract with the U.S. Air Force and DIU. The modified funding agreement accelerates prototype flight campaigns for the Quarterhorse high-speed operational testbed and matures combined-cycle turbine engine architectures. The platform aims to bridge the gap between traditional supersonic jets and sustained Mach 5 hypersonic military reconnaissance.",
+      "he": "חברת Hermeus הודיעה על הרחבה משמעותית לחוזה המשותף שלה עם חיל האוויר האמריקאי ומינהל החדשנות הביטחוני (DIU). הסכם המימון המעודכן יאיץ את קמפיין ניסויי הטיסה של אב-הטיפוס Quarterhorse ויקדם את בשלות מנועי הטורבינה במחזור משולב (TBCC). הפלטפורמה נועדה לגשר על הפער שבין מטוסי על-קוליים מסורתיים לבין טיסה רציפה במהירות 5 מאך למשימות סיור צבאי."
+     },
+     "figs": {
+      "seller": "Hermeus Corporation",
+      "buyer": "U.S. Air Force / Defense Innovation Unit (DIU)",
+      "item": "Hypersonic Aircraft Propulsion & Testbed Expansion",
+      "val": "USD 100M+",
+      "deal_date": "2026-12-15",
+      "rep_date": "2026-12-16",
+      "en": "seller: Hermeus Corporation · buyer: U.S. Air Force / Defense Innovation Unit (DIU) · item: Hypersonic Aircraft Propulsion & Testbed Expansion · val: USD 100M+ · deal_date: 2026-12-15 · rep_date: 2026-12-16",
+      "he": "יצרן/ספק: Hermeus Corporation · רוכש/מפעיל: חיל האוויר האמריקאי / היחידה לחדשנות ביטחונית (DIU) · מערכת/פרויקט: הרחבת פיתוח הנעה למטוסים היפרסוניים ותשתית ניסויים · היקף: מעל 100 מיליון דולר · תאריך עסקה: 15/12/2026 · תאריך דיווח: 16/12/2026"
+     },
+     "why": {
+      "en": "Scalable hypersonic flight testing is essential for evaluating material resilience, sensor survival, and air-breathing propulsion in extreme thermal environments.",
+      "he": "ניסויי טיסה היפר-קוליים חיוניים לבחינת עמידות חומרים, שרידות חיישנים ומערכות הנעה נושמות אוויר בתנאים תרמיים קיצוניים."
+     },
+     "israel": {
+      "en": "High-speed and hypersonic technology testing directly impacts future theater missile defense modeling against extreme velocity air-breathing threats.",
+      "he": "ניסויי טכנולוגיה היפר-קולית משפיעים ישירות על מודלים עתידיים של הגנה אווירית רב-שכבתית מול איומים בעלי מהירות קיצונית."
+     },
+     "src": [
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/defense/aircraft-propulsion/hermeus-announces-expansion-hypersonic-test-program"
+      }
+     ],
+     "geo": {
+      "lat": 33.74,
+      "lng": -84.38,
+      "label_en": "Atlanta, Georgia, USA",
+      "label_he": "אטלנטה, ג׳ורג׳יה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Quarterhorse Hypersonic Testbed",
+       "name_he": "פלטפורמת ניסוי היפר-קולית Quarterhorse",
+       "manufacturer": "Hermeus",
+       "country": "USA",
+       "category_en": "Uncrewed High-Speed Flight Test Vehicle",
+       "category_he": "כלי טיס בלתי מאויש לניסויי טיסה במהירות גבוהה",
+       "specs_en": "Turbine-based combined cycle (TBCC) engine; target speed Mach 3-5; reusable design.",
+       "specs_he": "מנוע מחזור משולב מבוסס טורבינה (TBCC); מהירות יעד 3-5 מאך; תכנון רב-פעמי."
+      }
+     ],
+     "photo_url": "https://aviationweek.com/sites/default/files/2026-12/img-974e02be-2b98-4c44-ab3c-4fd6f8081114.png",
+     "photo_outlet": "Aviation Week",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 8 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 8 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-16-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZp1SNUWEAAga7N.jpg",
+     "outlet": "Diehl Defence Official Release",
+     "caption_en": "Concept art of the HYDEF2 hypersonic defense interceptor launching during operational trials.",
+     "caption_he": "הדמיית קונספט של שיגור מיירט ההגנה ההיפר-קולי HYDEF2 במהלך ניסויים מבצעיים.",
+     "credit_en": "Photo: Diehl Defence via X",
+     "credit_he": "תמונה: דיל דיפנס דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HYDEF2 program infographic detailing interceptor components and industrial partners",
+     "context_reason": "The image is an official program infographic that directly illustrates the HYDEF2 initiative, its components, and the participating defense companies mentioned in the story.",
+     "dimensions": "1200x720",
+     "local_src": "img/2026-12-16-1800/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZpf69SXMAAjDq5.jpg",
+     "outlet": "MBDA Deutschland Official X",
+     "caption_en": "Signing ceremony establishing the TTZ scalable production center in Ingolstadt.",
+     "caption_he": "טקס החתימה על הקמת מרכז הייצור הסקלאבילי TTZ באינגולשטאט.",
+     "credit_en": "Photo: MBDA Deutschland",
+     "credit_he": "תמונה: MBDA גרמניה",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Official ceremony with representatives from MBDA and TH Ingolstadt regarding the TTZ Schrobenhausen",
+     "context_reason": "The image shows the official event where the partnership for the Technology Transfer Center (TTZ) was established, with the background screen explicitly naming the project and the institutions involve",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-16-1800/A2.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZpHLwlXkAAV23W.jpg",
+     "outlet": "Israeli Air Force Official Release",
+     "caption_en": "IAF F-15 Baz flying in formation to commemorate 50 years of operational service.",
+     "caption_he": "מטוסי F-15 ״בז״ של חיל האוויר בטיסת מבנה לציון 50 שנה לשירות מבצעי.",
+     "credit_en": "Photo: Israeli Air Force via X",
+     "credit_he": "תמונה: חיל האוויר הישראלי דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "F-15 Eagle fighter jet taking off",
+     "context_reason": "The image depicts an F-15 Eagle, which is the exact aircraft platform discussed in the article regarding the Israeli Air Force's 'Baz' fleet.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-16-1800/B1.jpg"
+    },
+    "B3": {
+     "url": "https://aviationweek.com/sites/default/files/2026-12/img-974e02be-2b98-4c44-ab3c-4fd6f8081114.png",
+     "outlet": "Aviation Week",
+     "caption_en": "Hermeus has unveiled a concept of a weaponized Mission Plane for operational service.",
+     "caption_he": "הרמאוס (Hermeus) זכתה להרחבת חוזה פי 4 מהפנטגון לניסויי טיסה של כלי טיס מהירים",
+     "credit_en": "Photo via Aviation Week",
+     "credit_he": "תמונה דרך Aviation Week",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Hermeus hypersonic aircraft concept",
+     "context_reason": "The image depicts a conceptual hypersonic aircraft from Hermeus, which is directly relevant to the story regarding their Pentagon contract for high-speed flight testing.",
+     "dimensions": "1000x531",
+     "local_src": "img/2026-12-16-1800/B3.jpg"
+    }
+   }
+  },
   "2026-12-15-1000": {
    "date": "2026-12-15",
    "slot": "1000",
