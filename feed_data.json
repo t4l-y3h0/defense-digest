@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-18-1800",
+ "updated_at": "2026-12-18-2200",
  "dates": [
+  "2026-12-18-2200",
   "2026-12-18-1800",
   "2026-12-18-1400",
   "2026-12-18-1000",
@@ -13581,6 +13582,453 @@
   }
  ],
  "digests": {
+  "2026-12-18-2200": {
+   "date": "2026-12-18",
+   "slot": "2200",
+   "wstart": "2026-12-18T16:02:00Z",
+   "wend": "2026-12-18T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "American Rheinmetall to establish first U.S. shipyard in Tampa for GMF140 frigate production.",
+      "Fincantieri selected as lead shipyard for U.S. Navy Landing Ship Medium (LSM) program.",
+      "Brazil expands Gripen E fleet with 16 additional aircraft in USD 2.1B deal.",
+      "Ukraine unveils smart rifle sight for corner-shooting capabilities."
+     ],
+     "he": [
+      "אמריקן ריינמטאל תקים מספנה ראשונה בארה״ב בטמפה לייצור פריגטות מסוג GMF140.",
+      "פינקנטיירי נבחרה כמספנה המובילה לתוכנית ה-LSM של הצי האמריקני.",
+      "ברזיל מרחיבה את צי מטוסי ה-Gripen E שלה עם 16 מטוסים נוספים בעסקה בשווי 2.1 מיליארד דולר.",
+      "אוקראינה חשפה כוונת חכמה המאפשרת ירי מעבר לפינות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Shipbuilding",
+     "typeHe": "בניית ספינות",
+     "h": {
+      "en": "Fincantieri Selected as Lead Shipyard for U.S. Navy Landing Ship Medium Program",
+      "he": "פינקנטיירי נבחרה כמספנה המובילה לתוכנית ספינות הנחיתה הבינוניות (LSM) של הצי האמריקני"
+     },
+     "s": {
+      "en": "Fincantieri Marine Group has been awarded a contract to lead the construction of four McClung-class Landing Ship Medium (LSM) vessels. The deal, managed by TOTE Services, is valued at approximately USD 1.2 billion.",
+      "he": "פינקנטיירי מרין גרופ זכתה בחוזה להובלת בנייתן של ארבע ספינות נחיתה בינוניות (LSM) מסדרת McClung. העסקה, המנוהלת על ידי חברת TOTE Services, מוערכת בכ-1.2 מיליארד דולר."
+     },
+     "what": {
+      "en": "The contract covers the production design and construction of the new LSM class, intended to enhance the U.S. Navy's littoral maneuver capabilities.",
+      "he": "החוזה כולל את תכנון הייצור והבנייה של סדרת ה-LSM החדשה, שנועדה לשפר את יכולות התמרון החופי של הצי האמריקני."
+     },
+     "figs": {
+      "seller": "Fincantieri",
+      "buyer": "U.S. Navy",
+      "item": "McClung-class LSM",
+      "val": "USD 1.2B",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Fincantieri · buyer: U.S. Navy · item: McClung-class LSM · val: USD 1.2B · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Fincantieri · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: McClung-class LSM · היקף: USD 1.2B · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This contract represents a major win for Fincantieri's U.S. subsidiary in the competitive naval shipbuilding sector.",
+      "he": "חוזה זה מהווה הישג משמעותי עבור החברה הבת האמריקנית של פינקנטיירי במגזר בניית הספינות התחרותי."
+     },
+     "israel": {
+      "en": "Fincantieri has previously collaborated with Israeli shipyards on various naval projects.",
+      "he": "פינקנטיירי שיתפה פעולה בעבר עם מספנות ישראליות בפרויקטים ימיים שונים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/"
+      }
+     ],
+     "geo": {
+      "lat": 45.8,
+      "lng": 13.5,
+      "label_en": "Trieste, Italy",
+      "label_he": "טריאסטה, איטליה"
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/us-navy-mcclung-class-lsm-fincantieri-landing-ship2-1.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "Artist impression of the McClung-class LSM.",
+     "photo_caption_he": "הדמיה של ספינת ה-LSM מסדרת McClung.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-2200__d2",
+       "name_en": "McClung-class LSM",
+       "name_he": "McClung-class LSM (בניית ספינות)",
+       "manufacturer": "Fincantieri",
+       "country": "IT",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Fincantieri · buyer: U.S. Navy · item: McClung-class LSM · val: USD 1.2B · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+       "specs_he": "יצרן/ספק: Fincantieri · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: McClung-class LSM · היקף: USD 1.2B · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Small Arms Technology",
+     "typeHe": "טכנולוגיית נשק קל",
+     "h": {
+      "en": "Ukraine Unveils Smart Rifle Sight Allowing Troops to Shoot Around Corners",
+      "he": "אוקראינה חשפה כוונת חכמה המאפשרת לחיילים לירות מעבר לפינות."
+     },
+     "s": {
+      "en": "A Ukrainian defense project has unveiled a new smart sighting system that streams horizon-stabilized thermal and day views to a helmet-mounted monocular. The system is designed to allow soldiers to engage targets while remaining behind cover.",
+      "he": "פרויקט ביטחוני אוקראיני חשף מערכת כוונת חכמה חדשה המזרימה תצוגה תרמית ויום מיוצבת אופק לעינית המותקנת על קסדה. המערכת נועדה לאפשר לחיילים להעסיק מטרות תוך שהם נותרים מאחורי מחסה."
+     },
+     "what": {
+      "en": "The system, priced at approximately USD 2,500, provides a significant tactical advantage in urban combat environments.",
+      "he": "המערכת, שמחירה כ-2,500 דולר, מספקת יתרון טקטי משמעותי בסביבות לחימה בשטח בנוי."
+     },
+     "figs": {
+      "seller": "Brave1 (Ukraine)",
+      "buyer": "Ukrainian Armed Forces",
+      "item": "Smart Sight",
+      "val": "USD 2,500 per unit",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Brave1 (Ukraine) · buyer: Ukrainian Armed Forces · item: Smart Sight · val: USD 2,500 per unit · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Brave1 (Ukraine) · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Smart Sight · היקף: USD 2,500 per unit · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This innovation highlights the rapid development of low-cost, high-impact technology in the ongoing conflict.",
+      "he": "חדשנות זו מדגישה את הפיתוח המהיר של טכנולוגיות בעלות נמוכה ובעלות השפעה גבוהה בסכסוך המתמשך."
+     },
+     "israel": {
+      "en": "Israeli firms are global leaders in similar smart-sight and fire-control technologies.",
+      "he": "חברות ישראליות הן מובילות עולמיות בטכנולוגיות דומות של כוונות חכמות ובקרת אש."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Spectator-toting-Soldier1.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: The War Zone",
+     "photo_credit_he": "תמונה: The War Zone",
+     "photo_caption_en": "Soldier testing the new smart sight system.",
+     "photo_caption_he": "חייל בוחן את מערכת הכוונת החכמה החדשה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-2200__c1",
+       "name_en": "Smart Sight",
+       "name_he": "Smart Sight (טכנולוגיית נשק קל)",
+       "manufacturer": "Brave1 (Ukraine)",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Brave1 (Ukraine) · buyer: Ukrainian Armed Forces · item: Smart Sight · val: USD 2,500 per unit · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+       "specs_he": "יצרן/ספק: Brave1 (Ukraine) · רוכש/מפעיל: Ukrainian Armed Forces · מערכת/פרויקט: Smart Sight · היקף: USD 2,500 per unit · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "HII Delivers USS Arkansas (SSN 800) to U.S. Navy",
+      "he": "HII מסרה את הצוללת USS Arkansas (SSN 800) לצי האמריקני."
+     },
+     "s": {
+      "en": "Huntington Ingalls Industries (HII) has delivered the Virginia-class fast-attack submarine USS Arkansas (SSN 800) to the U.S. Navy. This marks the final Block IV delivery for the Newport News Shipbuilding yard.",
+      "he": "חברת הנטינגטון אינגלס תעשיות (HII) מסרה לצי האמריקני את צוללת התקיפה המהירה מסדרת וירג'יניה, USS Arkansas (SSN 800). זוהי המסירה האחרונה של בלוק IV עבור מספנת ניופורט ניוז."
+     },
+     "what": {
+      "en": "The delivery follows successful sea trials, with the shipyard now transitioning its workforce to focus on Block V and VI production.",
+      "he": "המסירה בוצעה לאחר ניסויי ים מוצלחים, וכעת המספנה מעבירה את כוח האדם שלה להתמקד בייצור בלוק V ו-VI."
+     },
+     "figs": {
+      "seller": "HII",
+      "buyer": "U.S. Navy",
+      "item": "USS Arkansas (SSN 800)",
+      "val": "N/A",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: HII · buyer: U.S. Navy · item: USS Arkansas (SSN 800) · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: HII · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: USS Arkansas (SSN 800) · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The completion of the Block IV series is a milestone in the U.S. Navy's submarine modernization program.",
+      "he": "השלמת סדרת בלוק IV מהווה אבן דרך בתוכנית המודרניזציה של מערך הצוללות בצי האמריקני."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/"
+      }
+     ],
+     "geo": {
+      "lat": 36.98,
+      "lng": -76.43,
+      "label_en": "Newport News, Virginia, USA",
+      "label_he": "ניופורט ניוז, וירג'יניה, ארה״ב"
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/uss-arkansas-ssn-800-virginia-class-submarine-delivered-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "USS Arkansas (SSN 800) during sea trials.",
+     "photo_caption_he": "הצוללת USS Arkansas (SSN 800) במהלך ניסויי ים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-05-1400",
+      "id": "D1",
+      "uid": "2026-12-05-1400__D1",
+      "date": "2026-12-05",
+      "h": {
+       "en": "USS Arkansas (SSN 800) Completes First Round of Sea Trials",
+       "he": "הצוללת USS Arkansas (SSN 800) השלימה סבב ראשון של ניסויי ים"
+      },
+      "prev_summary": {
+       "en": "The Virginia-class submarine USS Arkansas (SSN 800) completed its initial sea trials ahead of its expected delivery.",
+       "he": "הצוללת מסדרת וירג׳יניה USS Arkansas (SSN 800) השלימה את סבב ניסויי הים הראשוניים שלה לקראת מסירתה הצפויה."
+      },
+      "new_info": {
+       "en": "Huntington Ingalls Industries has officially delivered the submarine to the U.S. Navy, marking the final Block IV delivery for the shipyard.",
+       "he": "חברת הנטינגטון אינגלס תעשיות מסרה רשמית את הצוללת לצי האמריקני, ובכך הושלמה מסירת כלי השיט האחרון מבלוק IV במספנה."
+      }
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-2200__d3",
+       "name_en": "USS Arkansas (SSN 800)",
+       "name_he": "USS Arkansas (SSN 800) (פלטפורמות ימיות)",
+       "manufacturer": "HII",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: HII · buyer: U.S. Navy · item: USS Arkansas (SSN 800) · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+       "specs_he": "יצרן/ספק: HII · רוכש/מפעיל: U.S. Navy · מערכת/פרויקט: USS Arkansas (SSN 800) · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Components",
+     "typeHe": "רכיבי טילים",
+     "h": {
+      "en": "RTX Awards Subcontract to GM Defense for Tomahawk Missile Components",
+      "he": "RTX העניקה חוזה משנה ל-GM Defense לייצור רכיבים לטיל ה-Tomahawk."
+     },
+     "s": {
+      "en": "RTX has awarded a subcontract to GM Defense to produce precision-engineered components for the Tomahawk cruise missile. This deal expands GM Defense's role in the U.S. defense industrial base.",
+      "he": "חברת RTX העניקה חוזה משנה ל-GM Defense לייצור רכיבים בהנדסה מדויקת עבור טיל השיוט Tomahawk. עסקה זו מרחיבה את תפקידה של GM Defense בבסיס התעשייתי-ביטחוני של ארה״ב."
+     },
+     "what": {
+      "en": "The components are essential to maintaining the long-range strike capabilities of the Tomahawk missile system.",
+      "he": "הרכיבים חיוניים לשימור יכולות התקיפה לטווח ארוך של מערכת טילי ה-Tomahawk."
+     },
+     "figs": {
+      "seller": "GM Defense",
+      "buyer": "RTX",
+      "item": "Tomahawk components",
+      "val": "N/A",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: GM Defense · buyer: RTX · item: Tomahawk components · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: GM Defense · רוכש/מפעיל: RTX · מערכת/פרויקט: Tomahawk components · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This partnership leverages automotive manufacturing expertise for defense production scaling.",
+      "he": "שותפות זו ממנפת מומחיות בייצור רכב לצורך הגדלת קצב הייצור הביטחוני."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/"
+      }
+     ],
+     "geo": {
+      "lat": 42.33,
+      "lng": -83.04,
+      "label_en": "Detroit, Michigan, USA",
+      "label_he": "דטרויט, מישיגן, ארה״ב"
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/11/241115_DVIDS_tomahawk_8198875-scaled-e1731684014664-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "Tomahawk missile launch.",
+     "photo_caption_he": "שיגור טיל Tomahawk.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-2200__c2",
+       "name_en": "Tomahawk components",
+       "name_he": "Tomahawk components (רכיבי טילים)",
+       "manufacturer": "GM Defense",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: GM Defense · buyer: RTX · item: Tomahawk components · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+       "specs_he": "יצרן/ספק: GM Defense · רוכש/מפעיל: RTX · מערכת/פרויקט: Tomahawk components · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 full items, 0 briefly noted.",
+     "Country focus: Germany D1, Brazil B1, Ukraine C1, Italy D2, USA D3/C2."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה D1, ברזיל B1, אוקראינה C1, איטליה D2, ארה״ב D3/C2."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor GMF140 shipyard construction progress in Tampa.",
+     "Track Fincantieri's LSM production timeline for the U.S. Navy.",
+     "Observe potential further expansion of Gripen E orders in South America.",
+     "Follow Ukrainian smart-sight deployment and battlefield performance."
+    ],
+    "he": [
+     "מעקב אחר התקדמות בניית המספנה ל-GMF140 בטמפה.",
+     "מעקב אחר לוח הזמנים של פינקנטיירי לייצור ה-LSM עבור הצי האמריקני.",
+     "מעקב אחר הרחבה פוטנציאלית נוספת של הזמנות Gripen E בדרום אמריקה.",
+     "מעקב אחר פריסת הכוונות החכמות האוקראיניות וביצועיהן בשדה הקרב."
+    ]
+   },
+   "edition_key": "2026-12-18-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/us-navy-mcclung-class-lsm-fincantieri-landing-ship2-1.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Artist impression of the McClung-class LSM.",
+     "caption_he": "הדמיה של ספינת ה-LSM מסדרת McClung.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Fincantieri Marine Group executives at a contract signing ceremony",
+     "context_reason": "The image shows a formal contract signing event involving Fincantieri Marine Group, which is directly relevant to the news of them being selected as the lead shipyard for the U.S. Navy LSM program.",
+     "dimensions": "1600x813",
+     "local_src": "img/2026-12-18-2200/D2.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Spectator-toting-Soldier1.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Soldier testing the new smart sight system.",
+     "caption_he": "חייל בוחן את מערכת הכוונת החכמה החדשה.",
+     "credit_en": "Photo: The War Zone",
+     "credit_he": "תמונה: The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Ukrainian soldier wearing a helmet-mounted monocular and using a rifle equipped with a smart sighting system",
+     "context_reason": "The image directly depicts the soldier using the specific smart sighting system described in the article.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-18-2200/C1.jpg"
+    },
+    "D3": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/uss-arkansas-ssn-800-virginia-class-submarine-delivered-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "USS Arkansas (SSN 800) during sea trials.",
+     "caption_he": "הצוללת USS Arkansas (SSN 800) במהלך ניסויי ים.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Virginia-class submarine at sea",
+     "context_reason": "The image depicts a Virginia-class fast-attack submarine, which directly corresponds to the subject of the news article regarding the delivery of the USS Arkansas (SSN 800).",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-18-2200/D3.jpg"
+    },
+    "C2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/11/241115_DVIDS_tomahawk_8198875-scaled-e1731684014664-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Tomahawk missile launch.",
+     "caption_he": "שיגור טיל Tomahawk.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Tomahawk cruise missile launch from a US Navy ship",
+     "context_reason": "The image depicts a Tomahawk cruise missile being launched, which is the exact weapon system discussed in the article.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-18-2200/C2.jpg"
+    }
+   }
+  },
   "2026-12-18-1800": {
    "date": "2026-12-18",
    "slot": "1800",
@@ -13875,6 +14323,10 @@
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/saab-says-brazil-has-ordered-16-more-gripen-e-fighters-worth-sek-22-6-billion-taking-fleet-to-52/"
       }
      ],
      "geo": {
@@ -13904,7 +14356,18 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-18-2200"
+     ],
+     "_all_countries": [
+      "br"
+     ],
+     "_merged_facts": [
+      "Brazil has signed a contract amendment with Saab for 16 more Gripen E fighters, bringing its total fleet order to 52 aircraft. The deal is valued at approximately SEK 22.6 billion (USD 2.1 billion).",
+      "The expansion of the Gripen E fleet underscores Brazil's commitment to modernizing its air force with advanced multi-role fighters."
+     ]
     },
     {
      "id": "D1",
@@ -13936,7 +14399,8 @@
       "location": "Tampa, Florida",
       "rep_date": "2026-12-18",
       "en": "seller: American Rheinmetall · partner: Port Tampa Bay · item: GMF140 Frigate Shipyard · location: Tampa, Florida · rep_date: 2026-12-18",
-      "he": "ספק: American Rheinmetall · שותף: נמל טמפה ביי · פריט: מספנת פריגטות GMF140 · מיקום: טמפה, פלורידה · תאריך דיווח: 18/12/2026"
+      "he": "ספק: American Rheinmetall · שותף: נמל טמפה ביי · פריט: מספנת פריגטות GMF140 · מיקום: טמפה, פלורידה · תאריך דיווח: 18/12/2026",
+      "buyer": "U.S. Navy (Potential)"
      },
      "why": {
       "en": "Establishing a domestic production line is a critical step for foreign defense firms seeking to compete for major U.S. Navy contracts, aligning with 'Buy American' requirements.",
@@ -13947,6 +14411,10 @@
       "he": "ריינמטאל משתפת פעולה לעיתים קרובות עם חברות ישראליות לצורך שילוב חיישנים ומערכות נשק בפלטפורמות הימיות שלה."
      },
      "src": [
+      {
+       "t": "Rheinmetall AG",
+       "u": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-rheinmetall-partners-with-port-tampa-bay-to-develop-a-shipyard"
+      },
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/"
@@ -13979,7 +14447,18 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-18-2200"
+     ],
+     "_all_countries": [
+      "de"
+     ],
+     "_merged_facts": [
+      "American Rheinmetall and Port Tampa Bay have signed an MOU to develop a shipyard in Florida dedicated to the serial production of GMF140-class frigates.",
+      "The partnership establishes a new industrial footprint in Florida to manufacture the GMF140, a German-designed frigate. The platform is marketed as a more heavily armed alternative to current U.S. frigate programs."
+     ]
     },
     {
      "id": "A1",
