@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-18-1000",
+ "updated_at": "2026-12-18-1400",
  "dates": [
+  "2026-12-18-1400",
   "2026-12-18-1000",
   "2026-12-16-1800",
   "2026-12-15-1000",
@@ -13579,6 +13580,884 @@
   }
  ],
  "digests": {
+  "2026-12-18-1400": {
+   "date": "2026-12-18",
+   "slot": "1400",
+   "wstart": "2026-12-18T11:02:00Z",
+   "wend": "2026-12-18T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems Awarded Historic USD 4.9B Missile Contract for Germany",
+      "EU Selects MBDA-led HYDIS2dp Consortium for Hypersonic Interceptor",
+      "Hellenic Navy Receives Third FDI Frigate HS Formion",
+      "Rheinmetall Receives EUR 1B+ Order for 155mm Artillery Ammunition"
+     ],
+     "he": [
+      "אלביט מערכות זכתה בחוזה טילים היסטורי בשווי 4.9 מיליארד דולר עבור גרמניה",
+      "האיחוד האירופי בחר בקונסורציום HYDIS2dp בהובלת MBDA לפיתוח מיירט היפר-קולי",
+      "הצי היווני קיבל את הפריגטה השלישית מסדרת FDI, ה-HS Formion",
+      "ריינמטאל קיבלה הזמנה בשווי למעלה ממיליארד אירו לאספקת תחמושת ארטילרית 155 מ״מ"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Precision Strike",
+     "typeHe": "תקיפה מדויקת",
+     "h": {
+      "en": "Elbit Systems Awarded Historic USD 4.9B Missile Contract for Germany",
+      "he": "אלביט מערכות זכתה בחוזה טילים היסטורי בשווי 4.9 מיליארד דולר עבור גרמניה"
+     },
+     "s": {
+      "en": "Elbit Systems has secured its largest-ever deal to supply precision surface-to-surface missiles to the German Armed Forces and establish a domestic production facility.",
+      "he": "אלביט מערכות הבטיחה את העסקה הגדולה בתולדותיה לאספקת טילי קרקע-קרקע מדויקים לצבא גרמניה והקמת מתקן ייצור מקומי."
+     },
+     "what": {
+      "en": "The Israeli Ministry of Defense and Elbit Systems announced the signing of contracts worth approximately USD 4.915 billion. The deal includes the supply of precision missiles for the Bundeswehr's artillery systems and the establishment of a dedicated missile production line in Germany in partnership with local industry. This follows a framework agreement previously discussed for the modernization of German long-range strike capabilities.",
+      "he": "משרד הביטחון ואלביט מערכות הודיעו על חתימת חוזים בשווי של כ-4.915 מיליארד דולר. העסקה כוללת אספקת טילים מדויקים עבור מערכות הארטילריה של הבונדסוור והקמת קו ייצור טילים ייעודי בגרמניה בשיתוף עם התעשייה המקומית. זאת בהמשך להסכם מסגרת שנדון בעבר למודרניזציה של יכולות התקיפה ארוכות הטווח של גרמניה."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Germany",
+      "item": "Precision Surface-to-Surface Missiles & Production Line",
+      "val": "USD 4.915B",
+      "deal_date": "2026-12-17",
+      "rep_date": "2026-12-18",
+      "en": "seller: Elbit Systems · buyer: Germany · item: Precision Surface-to-Surface Missiles & Production Line · val: USD 4.915B · deal_date: 2026-12-17 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: אלביט מערכות · רוכש/מפעיל: גרמניה · מערכת/פרויקט: טילי קרקע-קרקע מדויקים וקו ייצור · היקף: 4.915 מיליארד דולר · תאריך עסקה: 2026-12-17 · תאריך דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This contract represents a strategic shift in German defense procurement, favoring Israeli technology for deep-strike capabilities while ensuring industrial sovereignty through local production.",
+      "he": "חוזה זה מייצג שינוי אסטרטגי ברכש הביטחוני הגרמני, המעדיף טכנולוגיה ישראלית ליכולות תקיפה בעומק תוך הבטחת ריבונות תעשייתית באמצעות ייצור מקומי."
+     },
+     "israel": {
+      "en": "This is the largest defense export deal in Elbit Systems' history and one of the largest for the Israeli defense industry overall.",
+      "he": "זוהי עסקת הייצוא הביטחוני הגדולה ביותר בתולדות אלביט מערכות ואחת הגדולות ביותר עבור התעשייה הביטחונית הישראלית בכלל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/elbit-systems-awarded-contracts-totaling-approximately-5-billion-to-supply-surface-to-surface-missiles-to-the-german-armed-forces-and-establish-a-missile-production-line-in-germany"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "PULS / EuroPULS Missiles",
+       "name_he": "טילי PULS / EuroPULS",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Precision Surface-to-Surface Missiles",
+       "category_he": "טילי קרקע-קרקע מדויקים",
+       "specs_en": "Range up to 300km; GPS/INS guidance; compatible with EuroPULS launchers.",
+       "specs_he": "טווח של עד 300 ק״מ; הנחיית GPS/INS; תואם למשגרי EuroPULS."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/us-blocks-gmlrs-munition-integration-on-germanys-europuls-mlrs-system-euroactiv.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "Elbit Systems' precision rocket artillery systems are becoming a cornerstone of European long-range strike capabilities.",
+     "photo_caption_he": "מערכות הארטילריה הרקטית המדויקות של אלביט מערכות הופכות לאבן יסוד ביכולות התקיפה ארוכות הטווח של אירופה.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מטילים",
+     "h": {
+      "en": "EU Selects MBDA-led HYDIS2dp Consortium for Hypersonic Interceptor",
+      "he": "האיחוד האירופי בחר בקונסורציום HYDIS2dp בהובלת MBDA לפיתוח מיירט היפר-קולי"
+     },
+     "s": {
+      "en": "The European Commission has awarded a EUR 100 million grant to the MBDA-led consortium to develop the Aquila hypersonic interceptor.",
+      "he": "הנציבות האירופית העניקה מענק של 100 מיליון אירו לקונסורציום בהובלת MBDA לפיתוח המיירט ההיפר-קולי Aquila."
+     },
+     "what": {
+      "en": "The European Commission selected the HYDIS2dp (Hypersonic Defence Interceptor Study) consortium, led by MBDA, following a competitive call under the European Defence Fund (EDF). The project aims to design and demonstrate a European interceptor capable of neutralizing hypersonic and high-velocity ballistic threats. The Aquila interceptor is designed to engage targets at ranges up to 3,500 km, with a demonstrator flight targeted for 2030.",
+      "he": "הנציבות האירופית בחרה בקונסורציום HYDIS2dp (מחקר מיירט הגנה היפר-קולי), בהובלת MBDA, בעקבות קול קורא תחרותי במסגרת קרן ההגנה האירופית (EDF). הפרויקט נועד לתכנן ולהדגים מיירט אירופי המסוגל לנטרל איומים היפר-קוליים ובליסטיים במהירות גבוהה. המיירט Aquila מתוכנן ליירוט מטרות בטווחים של עד 3,500 ק״מ, כאשר טיסת מדגים מתוכננת לשנת 2030."
+     },
+     "figs": {
+      "seller": "MBDA Consortium",
+      "buyer": "European Union",
+      "item": "HYDIS2dp Hypersonic Interceptor Development",
+      "val": "EUR 100M",
+      "deal_date": "2026-12-17",
+      "rep_date": "2026-12-18",
+      "en": "seller: MBDA Consortium · buyer: European Union · item: HYDIS2dp Hypersonic Interceptor Development · val: EUR 100M · deal_date: 2026-12-17 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: קונסורציום MBDA · רוכש/מפעיל: האיחוד האירופי · מערכת/פרויקט: פיתוח מיירט היפר-סוני HYDIS2dp · היקף: 100 מיליון אירו · תאריך עסקה: 2026-12-17 · תאריך דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This selection solidifies MBDA's position as the lead for Europe's future multi-layered air defense against emerging hypersonic threats, competing with the HYDEF program.",
+      "he": "בחירה זו מבצרת את מעמדה של MBDA כמובילה בתחום ההגנה האווירית הרב-שכבתית העתידית של אירופה מפני איומים היפר-קוליים מתהווים, בתחרות מול תוכנית HYDEF."
+     },
+     "israel": {
+      "en": "Israel's Arrow 3 and David's Sling are current benchmarks for the capabilities the EU seeks to develop domestically through HYDIS.",
+      "he": "מערכות חץ 3 וקלע דוד הישראליות מהוות כיום את אמות המידה ליכולות שהאיחוד האירופי מבקש לפתח באופן עצמאי באמצעות HYDIS."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/mbda-says-hydis2-europes-largest-counter-hypersonic-consortium-wins-e100-million-eu-grant/"
+      }
+     ],
+     "geo": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "label_en": "Paris, France",
+      "label_he": "פריז, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Aquila Hypersonic Interceptor",
+       "name_he": "מיירט היפר-קולי Aquila",
+       "manufacturer": "MBDA Consortium",
+       "country": "European Union",
+       "category_en": "Endo-atmospheric Hypersonic Interceptor",
+       "category_he": "מיירט היפר-קולי בתוך האטמוספירה",
+       "specs_en": "Designed to intercept hypersonic gliders and ballistic missiles; range up to 3,500 km.",
+       "specs_he": "מתוכנן ליירוט דאונים היפר-קוליים וטילים בליסטיים; טווח של עד 3,500 ק״מ."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/06/IMG_5010-scaled-e1687262826163-1024x576.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Breaking Defense",
+     "photo_credit_he": "תמונה: Breaking Defense",
+     "photo_caption_en": "MBDA's Aquila concept aims to provide Europe with a sovereign defense against hypersonic weapons.",
+     "photo_caption_he": "קונספט ה-Aquila של MBDA נועד לספק לאירופה הגנה ריבונית מפני נשק היפר-קולי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "GR",
+     "countryHe": "יוון",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "Hellenic Navy Receives Third FDI Frigate HS Formion",
+      "he": "הצי היווני קיבל את הפריגטה השלישית מסדרת FDI, ה-HS Formion"
+     },
+     "s": {
+      "en": "Naval Group has delivered the third of four Defense and Intervention Frigates to Greece, marking three deliveries within a single year.",
+      "he": "חברת Naval Group מסרה את השלישית מתוך ארבע פריגטות הגנה והתערבות ליוון, הישג המציין שלוש מסירות בתוך שנה אחת."
+     },
+     "what": {
+      "en": "On December 17, 2026, Naval Group delivered the third FDI HN frigate, HS Formion (F603), to the Hellenic Navy in Lorient, France. The vessel was delivered in the initial Standard 1 configuration, similar to the lead ship HS Kimon. This delivery follows the arrival of the second ship, HS Nearchos, in Greek waters earlier this month, demonstrating an accelerated production and delivery schedule for the Greek fleet modernization.",
+      "he": "ב-17 בדצמבר 2026, מסרה חברת Naval Group את פריגטת ה-FDI HN השלישית, HS Formion (F603), לצי היווני בלוריאן, צרפת. הספינה נמסרה בתצורת Standard 1 הראשונית, בדומה לספינה המובילה בסדרה, HS Kimon. מסירה זו מגיעה בעקבות הגעת הספינה השנייה, HS Nearchos, למים הטריטוריאליים של יוון מוקדם יותר החודש, מה שמעיד על לוח זמנים מואץ של ייצור ומסירה במסגרת מודרניזציית הצי היווני."
+     },
+     "figs": {
+      "seller": "Naval Group",
+      "buyer": "Greece",
+      "item": "FDI HN Frigate (HS Formion)",
+      "deal_date": "2022-03-24",
+      "rep_date": "2026-12-18",
+      "en": "seller: Naval Group · buyer: Greece · item: FDI HN Frigate (HS Formion) · deal_date: 2022-03-24 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Naval Group · רוכש/מפעיל: Greece · מערכת/פרויקט: FDI HN Frigate (HS Formion) · תאריך: 2022-03-24 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The rapid induction of FDI frigates significantly enhances Greece's naval presence and anti-air/anti-submarine capabilities in the Eastern Mediterranean.",
+      "he": "הקליטה המהירה של פריגטות ה-FDI מחזקת משמעותית את הנוכחות הימית של יוון ואת יכולות ההגנה האווירית והלוחמה נגד צוללות שלה במזרח הים התיכון."
+     },
+     "israel": {
+      "en": "The Hellenic Navy frequently conducts joint exercises with the Israeli Navy, and these advanced platforms will likely participate in future bilateral drills.",
+      "he": "הצי היווני עורך לעיתים קרובות תרגילים משותפים עם חיל הים הישראלי, ופלטפורמות מתקדמות אלו צפויות להשתתף בתרגילים דו-צדדיים עתידיים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/naval-group-delivers-to-the-hellenic-navy-its-third-defence-and-intervention-frigate-fdi"
+      }
+     ],
+     "geo": {
+      "lat": 47.748,
+      "lng": -3.37,
+      "label_en": "Lorient, France",
+      "label_he": "לוריאן, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "FDI HN (Belharra-class)",
+       "name_he": "FDI HN (סדרת בלהארה)",
+       "manufacturer": "Naval Group",
+       "country": "France",
+       "category_en": "Defense and Intervention Frigate",
+       "category_he": "פריגטת הגנה והתערבות",
+       "specs_en": "4,500 tons; SeaFire digital radar; Aster 30 missiles; MU90 torpedoes.",
+       "specs_he": "4,500 טון; מכ״ם דיגיטלי SeaFire; טילי Aster 30; טורפדו MU90."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/FDI-HN-formion-delivery-ceremony-scaled.jpeg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval Group",
+     "photo_credit_he": "תמונה: Naval Group",
+     "photo_caption_en": "The delivery ceremony of HS Formion (F603) at the Naval Group shipyard in Lorient.",
+     "photo_caption_he": "טקס המסירה של HS Formion (F603) במספנת Naval Group בלוריאן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-11-30-1600",
+      "id": "D1",
+      "uid": "2026-11-30-1600__D1",
+      "date": "2026-11-30",
+      "h": {
+       "en": "Hellenic Navy's Second FDI HN Frigate HS Nearchos Arrives in Greece",
+       "he": "הפריגטה השנייה של הצי היווני מדגם FDI HN, ה-HS Nearchos, הגיעה ליוון"
+      },
+      "prev_summary": {
+       "en": "The Hellenic Navy welcomed its second FDI HN frigate, HS Nearchos, following its arrival in Greek waters.",
+       "he": "חיל הים היווני קיבל את פניה של הפריגטה השנייה מדגם FDI HN, ״אס-אייץ׳ ניארכוס״, עם הגעתה ליוון."
+      },
+      "new_info": {
+       "en": "Naval Group delivered the third FDI HN frigate, HS Formion, to Greece, marking three frigate deliveries within a single year.",
+       "he": "חברת נבאל גרופ מסרה ליוון את הפריגטה השלישית בסדרה, ״אס-אייץ׳ פורמיון״, ובכך השלימה מסירת שלוש פריגטות במהלך שנה אחת."
+      }
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Munitions",
+     "typeHe": "חימוש",
+     "h": {
+      "en": "Rheinmetall Receives EUR 1B+ Order for 155mm Artillery Ammunition",
+      "he": "ריינמטאל קיבלה הזמנה בשווי של למעלה ממיליארד אירו לתחמושת ארטילרית 155 מ״מ."
+     },
+     "s": {
+      "en": "The German Bundeswehr has placed a major call-off order for DM141 artillery shells under an existing framework agreement.",
+      "he": "הבונדסוור הגרמני ביצע הזמנת המשך (call-off) משמעותית לפגזי ארטילריה מסוג DM141 במסגרת הסכם מסגרת קיים."
+     },
+     "what": {
+      "en": "Rheinmetall announced a major order from the German Bundeswehr for 155mm artillery ammunition valued at over EUR 1 billion. The order, a call-off from a framework contract signed in June 2024, includes additional quantities of DM141 explosive shells. This procurement is part of Germany's ongoing effort to replenish its stockpiles and support long-term readiness.",
+      "he": "ריינמטאל הודיעה על הזמנה גדולה מהבונדסוור הגרמני לתחמושת ארטילרית 155 מ״מ בשווי של למעלה ממיליארד אירו. ההזמנה, המהווה מימוש מתוך חוזה מסגרת שנחתם ביוני 2024, כוללת כמויות נוספות של פגזי נפץ מסוג DM141. רכש זה הוא חלק מהמאמץ המתמשך של גרמניה לחדש את מלאיה ולתמוך במוכנות המבצעית לטווח ארוך."
+     },
+     "figs": {
+      "seller": "Rheinmetall",
+      "buyer": "Germany",
+      "item": "155mm DM141 Artillery Ammunition",
+      "val": "EUR 1B+",
+      "deal_date": "2026-12-17",
+      "rep_date": "2026-12-18",
+      "en": "seller: Rheinmetall · buyer: Germany · item: 155mm DM141 Artillery Ammunition · val: EUR 1B+ · deal_date: 2026-12-17 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Rheinmetall · רוכש/מפעיל: Germany · מערכת/פרויקט: 155mm DM141 Artillery Ammunition · היקף: EUR 1B+ · תאריך: 2026-12-17 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The scale of this order underscores the massive industrial ramp-up required to sustain modern high-intensity conflict requirements in Europe.",
+      "he": "היקף ההזמנה מדגיש את ההתעצמות התעשייתית המסיבית הנדרשת כדי לעמוד בדרישות של עימות מודרני בעצימות גבוהה באירופה."
+     },
+     "israel": {
+      "en": "Rheinmetall partners with Israeli firms like Elbit and Rafael on various systems, and the increased demand for 155mm production often involves shared supply chain components.",
+      "he": "ריינמטאל משתפת פעולה עם חברות ישראליות כמו אלביט ורפאל במערכות שונות, והביקוש הגובר לייצור פגזי 155 מ״מ כולל לעיתים קרובות רכיבי שרשרת אספקה משותפים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/bundeswehr-ruft-bei-rheinmetall-155mm-artilleriemunition-ab/"
+      }
+     ],
+     "geo": {
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "label_en": "Düsseldorf, Germany",
+      "label_he": "דיסלדורף, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "DM141 155mm Shell",
+       "name_he": "פגז DM141 155 מ״מ",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany",
+       "category_en": "High-Explosive Artillery Ammunition",
+       "category_he": "תחמושת ארטילרית נפיצה",
+       "specs_en": "Standard NATO 155mm caliber; optimized for range and fragmentation effect.",
+       "specs_he": "קליבר 155 מ״מ סטנדרטי של נאט״ו; מותאם לטווח ואפקט רסיסים."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/0G1A4561.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Rheinmetall",
+     "photo_credit_he": "תמונה: ריינמטאל",
+     "photo_caption_en": "Rheinmetall is significantly expanding its 155mm production capacity to meet European demand.",
+     "photo_caption_he": "ריינמטאל מרחיבה משמעותית את כושר הייצור שלה לפגזי 155 מ״מ כדי לענות על הביקוש האירופי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Platforms",
+     "typeHe": "פלטפורמות ימיות",
+     "h": {
+      "en": "India Commissions Fifth ASW Shallow Water Craft 'Amini'",
+      "he": "הודו חונכת את ספינת הלוחמה נגד צוללות החמישית מסדרת 'אמיני'."
+     },
+     "s": {
+      "en": "The Indian Navy has commissioned the Amini, the fifth in a series of eight anti-submarine warfare shallow water craft built by GRSE.",
+      "he": "הצי ההודי חנך את ה-'אמיני', החמישית בסדרה של שמונה ספינות לוחמה נגד צוללות במים רדודים שנבנו על ידי חברת GRSE."
+     },
+     "what": {
+      "en": "The Indian Navy commissioned the anti-submarine warfare (ASW) craft Amini at Visakhapatnam. Built by Garden Reach Shipbuilders & Engineers (GRSE), it is the fifth of eight vessels designed to replace the Abhay-class corvettes. The ship is optimized for coastal surveillance, sub-surface warfare, and mine-laying operations in shallow waters.",
+      "he": "הצי ההודי חנך את ספינת הלוחמה נגד צוללות (ASW) 'אמיני' בויסאקפאטנאם. הספינה, שנבנתה על ידי Garden Reach Shipbuilders & Engineers (GRSE), היא החמישית מתוך שמונה כלי שיט שנועדו להחליף את הקורבטות מסדרת Abhay. הספינה מותאמת למשימות מעקב חופי, לוחמה תת-מימית ומיקוש במים רדודים."
+     },
+     "figs": {
+      "seller": "GRSE",
+      "buyer": "India",
+      "item": "ASW Shallow Water Craft (Amini)",
+      "rep_date": "2026-12-18",
+      "en": "seller: GRSE · buyer: India · item: ASW Shallow Water Craft (Amini) · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: GRSE · רוכש/מפעיל: India · מערכת/פרויקט: ASW Shallow Water Craft (Amini) · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The commissioning strengthens India's coastal defense and anti-submarine capabilities in the Indian Ocean Region, a key area of strategic competition.",
+      "he": "החניכה מחזקת את ההגנה החופית ואת יכולות הלוחמה נגד צוללות של הודו באזור האוקיינוס ההודי, זירת מפתח בתחרות האסטרטגית."
+     },
+     "israel": {
+      "en": "Indian naval vessels frequently integrate Israeli sensors and electronic warfare suites, such as those from Elbit and IAI.",
+      "he": "כלי שיט של הצי ההודי משלבים לעיתים קרובות חיישנים ומערכות לוחמה אלקטרונית מתוצרת ישראל, כגון אלו של אלביט והתעשייה האווירית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/18/india-anti-submarine-craft/"
+      }
+     ],
+     "geo": {
+      "lat": 17.6868,
+      "lng": 83.2185,
+      "label_en": "Visakhapatnam, India",
+      "label_he": "ויסאקפאטנאם, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "ASW Shallow Water Craft (ASW SWC)",
+       "name_he": "ספינת ASW למים רדודים",
+       "manufacturer": "GRSE",
+       "country": "India",
+       "category_en": "Anti-Submarine Corvette",
+       "category_he": "קורבטה נגד צוללות",
+       "specs_en": "77.6m length; 25 knots speed; equipped with torpedoes and rockets.",
+       "specs_he": "אורך 77.6 מטר; מהירות 25 קשר; מצוידת בטורפדו ורקטות."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/india-anti-submarine-craft-1280x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Indian Navy",
+     "photo_credit_he": "תמונה: הצי ההודי",
+     "photo_caption_en": "The Amini is part of India's 'Make in India' initiative to modernize its coastal fleet.",
+     "photo_caption_he": "ה-'אמיני' היא חלק מיוזמת 'Make in India' למודרניזציה של הצי החופי ההודי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "French Navy Stands Up First Dedicated Aerial Drone Squadron Flottille 41F",
+      "he": "הצי הצרפתי מקים את טייסת הכטב״מים הייעודית הראשונה שלו, Flottille 41F."
+     },
+     "s": {
+      "en": "The French Navy has inaugurated its first squadron dedicated to operating a diverse fleet of aerial drones for maritime missions.",
+      "he": "הצי הצרפתי חנך את הטייסת הראשונה שלו המוקדשת להפעלת צי מגוון של כטב״מים למשימות ימיות."
+     },
+     "what": {
+      "en": "The French Navy officially inaugurated Flottille 41F at the Hyères Naval Air Base on December 15, 2026. This is the first unit dedicated exclusively to the operation of unmanned aerial vehicles (UAVs), including the Schiebel S-100, Capa-X, AR3, and U070. The squadron will provide organic surveillance and reconnaissance capabilities for French surface combatants.",
+      "he": "הצי הצרפתי חנך רשמית את שייטת 41F בבסיס האוויר הימי בייר (Hyères) ב-15 בדצמבר 2026. זוהי היחידה הראשונה המוקדשת בלעדית להפעלת כלי טיס בלתי מאוישים (כטב״מים), בהם ה-Schiebel S-100, Capa-X, AR3 ו-U070. הטייסת תספק יכולות מודיעין, איסוף וסיור (ISTAR) אורגניות עבור ספינות השטח של הצי הצרפתי."
+     },
+     "figs": {
+      "buyer": "French Navy",
+      "item": "Flottille 41F Drone Squadron",
+      "deal_date": "2026-12-15",
+      "rep_date": "2026-12-18",
+      "en": "buyer: French Navy · item: Flottille 41F Drone Squadron · deal_date: 2026-12-15 · rep_date: 2026-12-18",
+      "he": "רוכש/מפעיל: French Navy · מערכת/פרויקט: Flottille 41F Drone Squadron · תאריך: 2026-12-15 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The creation of a dedicated drone squadron reflects the increasing integration of unmanned systems into naval aviation and the need for specialized training and doctrine.",
+      "he": "הקמת טייסת כטב״מים ייעודית משקפת את השילוב הגובר של מערכות בלתי מאוישות בתעופה הימית ואת הצורך בדוקטרינה ובהכשרה מקצועית ייעודית."
+     },
+     "israel": {
+      "en": "The Israeli Navy has long integrated UAVs like the Orbiter and Heron into its operations, serving as a model for this type of organizational structure.",
+      "he": "חיל הים הישראלי משלב מזה זמן רב כטב״מים דוגמת ה-Orbiter וה-Heron בפעילותו המבצעית, ומשמש מודל למבנה ארגוני מסוג זה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/"
+      }
+     ],
+     "geo": {
+      "lat": 43.097,
+      "lng": 6.146,
+      "label_en": "Hyères Naval Air Base, France",
+      "label_he": "בסיס האוויר הימי Hyères, צרפת"
+     },
+     "systems": [
+      {
+       "name_en": "Schiebel CAMCOPTER S-100",
+       "name_he": "שיבל CAMCOPTER S-100",
+       "manufacturer": "Schiebel",
+       "country": "Austria",
+       "category_en": "VTOL UAV",
+       "category_he": "כטב״ם המראה ונחיתה אנכית",
+       "specs_en": "6-hour endurance; 50kg payload; maritime surveillance optimized.",
+       "specs_he": "שהייה של 6 שעות; מטען ייעודי של 50 ק״ג; מותאם לסיור ימי."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/DSC0395NN.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: French Navy",
+     "photo_credit_he": "תמונה: הצי הצרפתי",
+     "photo_caption_en": "The inauguration of Flottille 41F marks a new era for French naval aviation.",
+     "photo_caption_he": "חניכת שייטת 41F מסמנת עידן חדש עבור התעופה הימית הצרפתית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C4I / Air Defense",
+     "typeHe": "שו״ב / הגנה אווירית",
+     "h": {
+      "en": "Lockheed Martin to Prototype Integrated Battle Manager for Guam Defense",
+      "he": "לוקהיד מרטין תפתח אב-טיפוס למערכת ניהול קרב משולבת להגנת גואם"
+     },
+     "s": {
+      "en": "Lockheed Martin has won a US Army contract to develop a battle manager that will link 22 disparate weapon systems defending Guam.",
+      "he": "לוקהיד מרטין זכתה בחוזה של צבא ארה״ב לפיתוח מערכת ניהול קרב שתקשר בין 22 מערכות נשק שונות המגינות על גואם."
+     },
+     "what": {
+      "en": "The US Army awarded Lockheed Martin an agreement to prototype a battle manager designed to integrate 22 different weapon systems for the defense of Guam. This system will provide a unified command and control (C2) layer to coordinate responses against air and missile attacks, ensuring interoperability between Army, Navy, and Air Force assets on the strategic island.",
+      "he": "צבא ארה״ב העניק ללוקהיד מרטין חוזה לפיתוח אב-טיפוס של מערכת ניהול קרב שנועדה לשלב 22 מערכות נשק שונות להגנת גואם. המערכת תספק שכבת פיקוד ושליטה (שו״ב) מאוחדת לתיאום מענה נגד התקפות אוויר וטילים, ותבטיח קישוריות (Interoperability) בין נכסי הצבא, הצי וחיל האוויר באי האסטרטגי."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "US Army",
+      "item": "Guam Integrated Battle Manager Prototype",
+      "rep_date": "2026-12-18",
+      "en": "seller: Lockheed Martin · buyer: US Army · item: Guam Integrated Battle Manager Prototype · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: לוקהיד מרטין · רוכש/מפעיל: צבא ארה״ב · מערכת/פרויקט: אב-טיפוס למערכת ניהול קרב משולבת בגואם · תאריך דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "Guam is a critical hub for US operations in the Pacific; integrating its complex, multi-service defenses into a single battle manager is essential for countering advanced Chinese missile threats.",
+      "he": "גואם מהווה מוקד קריטי למבצעי ארה״ב באוקיינוס השקט; שילוב מערכי ההגנה המורכבים והרב-זרועיים שלה תחת מנהל קרב יחיד חיוני להתמודדות עם איומי טילים סיניים מתקדמים."
+     },
+     "israel": {
+      "en": "The concept of a multi-layered, integrated battle management system is central to Israel's air defense doctrine (e.g., the Citron Tree system).",
+      "he": "הקונספט של מערכת ניהול קרב משולבת ורב-שכבתית עומד בלב דוקטרינת ההגנה האווירית של ישראל (למשל, מערכת 'עץ לימון')."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/18/lockheed-guam-battle-manager/"
+      }
+     ],
+     "geo": {
+      "lat": 13.4443,
+      "lng": 144.7937,
+      "label_en": "Guam, USA",
+      "label_he": "גואם, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Integrated Battle Manager",
+       "name_he": "מנהל קרב משולב",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Command and Control (C2)",
+       "category_he": "פיקוד ושליטה (שו״ב)",
+       "specs_en": "Integrates 22 weapon systems; multi-service interoperability; real-time threat coordination.",
+       "specs_he": "משלב 22 מערכות נשק; קישוריות רב-זרועית; תיאום איומים בזמן אמת."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/lockheed-guam-battle-manager.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Lockheed Martin",
+     "photo_credit_he": "תמונה: לוקהיד מרטין",
+     "photo_caption_en": "The defense of Guam requires the seamless integration of diverse air defense assets.",
+     "photo_caption_he": "הגנת גואם דורשת שילוב חלק של נכסי הגנה אווירית מגוונים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Munitions Production",
+     "typeHe": "ייצור תחמושת",
+     "h": {
+      "en": "Poland Tightens TNT Production Security Following Serbian Blast",
+      "he": "פולין מהדקת את האבטחה על ייצור TNT בעקבות הפיצוץ בסרביה"
+     },
+     "s": {
+      "en": "Authorities in Poland are increasing security at Europe's only major TNT production facility in response to the recent catastrophic explosion in Serbia.",
+      "he": "הרשויות בפולין מגבירות את האבטחה במתקן ייצור ה-TNT הגדול היחיד באירופה בתגובה לפיצוץ הקטסטרופלי שאירע לאחרונה בסרביה."
+     },
+     "what": {
+      "en": "Following a massive explosion at a Serbian munitions plant earlier this month, Poland has tightened security and safety protocols at the Nitro-Chem plant in Bydgoszcz. As Europe's only major producer of trinitrotoluene (TNT), the facility is a critical node in the continent's ammunition supply chain, especially for 155mm shells destined for Ukraine.",
+      "he": "בעקבות פיצוץ עז במפעל תחמושת סרבי מוקדם יותר החודש, פולין הידקה את פרוטוקולי האבטחה והבטיחות במפעל Nitro-Chem בבידגושץ'. כיצרנית ה-TNT הגדולה היחידה באירופה, המתקן מהווה צומת קריטי בשרשרת אספקת התחמושת של היבשת, במיוחד עבור פגזי 155 מ״מ המיועדים לאוקראינה."
+     },
+     "figs": {
+      "item": "TNT Production Security Enhancement",
+      "rep_date": "2026-12-18",
+      "en": "item: TNT Production Security Enhancement · rep_date: 2026-12-18",
+      "he": "מערכת/פרויקט: שדרוג אבטחת ייצור TNT · תאריך דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The vulnerability of critical munitions infrastructure has become a top priority for NATO allies amid concerns over industrial accidents and potential sabotage.",
+      "he": "הפגיעות של תשתיות תחמושת קריטיות הפכה לעדיפות עליונה עבור בעלות הברית בנאט״ו על רקע החשש מתאונות תעשייתיות ומפעולות חבלה."
+     },
+     "israel": {
+      "en": "Israel's defense industry (e.g., Elbit/IMI) maintains high-security munitions production standards that serve as a global benchmark for safety and resilience.",
+      "he": "התעשייה הביטחונית הישראלית (למשל אלביט/תעש) מקפידה על סטנדרטים גבוהים של אבטחת ייצור תחמושת, המשמשים כמודל עולמי לבטיחות ולחוסן תעשייתי."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/"
+      }
+     ],
+     "geo": {
+      "lat": 53.1235,
+      "lng": 18.0084,
+      "label_en": "Bydgoszcz, Poland",
+      "label_he": "בידגושץ', פולין"
+     },
+     "systems": [
+      {
+       "name_en": "TNT Production Line",
+       "name_he": "קו ייצור TNT",
+       "manufacturer": "Nitro-Chem",
+       "country": "Poland",
+       "category_en": "Explosives Manufacturing",
+       "category_he": "ייצור חומרי נפץ",
+       "specs_en": "Primary European source for military-grade TNT.",
+       "specs_he": "מקור אירופי עיקרי ל-TNT בדרגה צבאית."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2309138753.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Getty Images via Defense News",
+     "photo_credit_he": "תמונה: Getty Images דרך Defense News",
+     "photo_caption_en": "The Nitro-Chem plant in Poland is a vital asset for European ammunition production.",
+     "photo_caption_he": "מפעל Nitro-Chem בפולין הוא נכס חיוני לייצור תחמושת אירופי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "Briefly noted: Israeli military probe blames data error for artillery strike that killed four UN peacekeepers in southern Syria.",
+      "he": "בקצרה: תחקיר צה״ל קובע כי טעות בנתוני ירי גרמה לירי ארטילרי שהוביל למותם של ארבעה משקיפי או״ם בדרום סוריה."
+     },
+     "s": {
+      "en": "An IDF investigation found that a firing data error sent a shell over a ridge into a UN post on Mount Hermon, killing four Nepalese peacekeepers.",
+      "he": "תחקיר צה״ל מצא כי טעות בנתוני ירי גרמה לפגז לחרוג ממסלולו מעל רכס ולפגוע בעמדת או״ם בהר חרמון, מה שהוביל למותם של ארבעה משקיפים נפאליים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/18/israeli-probe-shell-peacekeepers/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/israeli-probe-shell-peacekeepers.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 31.8342,
+      "lng": 34.8323,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1400__a3",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 10 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 10 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-18-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/us-blocks-gmlrs-munition-integration-on-germanys-europuls-mlrs-system-euroactiv.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Elbit Systems' precision rocket artillery systems are becoming a cornerstone of European long-range strike capabilities.",
+     "caption_he": "מערכות הארטילריה הרקטית המדויקות של אלביט מערכות הופכות לאבן יסוד ביכולות התקיפה ארוכות הטווח של אירופה.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "EuroPULS multiple launch rocket system on a military truck chassis",
+     "context_reason": "The image depicts the EuroPULS missile system, which is the exact subject of the contract mentioned in the story.",
+     "dimensions": "900x675",
+     "local_src": "img/2026-12-18-1400/C1.jpg"
+    },
+    "A1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/06/IMG_5010-scaled-e1687262826163-1024x576.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "MBDA's Aquila concept aims to provide Europe with a sovereign defense against hypersonic weapons.",
+     "caption_he": "קונספט ה-Aquila של MBDA נועד לספק לאירופה הגנה ריבונית מפני נשק היפר-קולי.",
+     "credit_en": "Photo: Breaking Defense",
+     "credit_he": "תמונה: Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MBDA Aquila hypersonic interceptor model on display",
+     "context_reason": "The image shows a physical model of the Aquila interceptor at an MBDA exhibition stand, which is directly relevant to the story about the HYDIS2 consortium.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-18-1400/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/FDI-HN-formion-delivery-ceremony-scaled.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "The delivery ceremony of HS Formion (F603) at the Naval Group shipyard in Lorient.",
+     "caption_he": "טקס המסירה של HS Formion (F603) במספנת Naval Group בלוריאן.",
+     "credit_en": "Photo: Naval Group",
+     "credit_he": "תמונה: Naval Group",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "FDI-HN class frigate docked at a shipyard",
+     "context_reason": "The image clearly shows an FDI-class frigate, which is the exact military system described in the article headline and summary.",
+     "dimensions": "1600x1205",
+     "local_src": "img/2026-12-18-1400/D1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/0G1A4561.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Rheinmetall is significantly expanding its 155mm production capacity to meet European demand.",
+     "caption_he": "ריינמטאל מרחיבה משמעותית את כושר הייצור שלה לפגזי 155 מ״מ כדי לענות על הביקוש האירופי.",
+     "credit_en": "Photo: Rheinmetall",
+     "credit_he": "תמונה: ריינמטאל",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Palletized 155mm artillery shells",
+     "context_reason": "The image shows 155mm artillery shells, which directly corresponds to the subject matter of the Rheinmetall ammunition order.",
+     "dimensions": "1600x1010",
+     "local_src": "img/2026-12-18-1400/C2.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/india-anti-submarine-craft-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "The Amini is part of India's 'Make in India' initiative to modernize its coastal fleet.",
+     "caption_he": "ה-'אמיני' היא חלק מיוזמת 'Make in India' למודרניזציה של הצי החופי ההודי.",
+     "credit_en": "Photo: Indian Navy",
+     "credit_he": "תמונה: הצי ההודי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Navy Anti-Submarine Warfare Shallow Water Craft (ASW SWC) at sea",
+     "context_reason": "The image depicts an Indian Navy ASW shallow water craft, which directly corresponds to the subject matter of the article.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-18-1400/D2.jpg"
+    },
+    "B1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/DSC0395NN.jpg",
+     "outlet": "Naval News",
+     "caption_en": "The inauguration of Flottille 41F marks a new era for French naval aviation.",
+     "caption_he": "חניכת שייטת 41F מסמנת עידן חדש עבור התעופה הימית הצרפתית.",
+     "credit_en": "Photo: French Navy",
+     "credit_he": "תמונה: הצי הצרפתי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "French Navy officers at a formal military ceremony",
+     "context_reason": "The image depicts a formal French Navy ceremony, which is appropriate for a story about the inauguration of a new naval squadron.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-18-1400/B1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/lockheed-guam-battle-manager.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "The defense of Guam requires the seamless integration of diverse air defense assets.",
+     "caption_he": "הגנת גואם דורשת שילוב חלק של נכסי הגנה אווירית מגוונים.",
+     "credit_en": "Photo: Lockheed Martin",
+     "credit_he": "תמונה: לוקהיד מרטין",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "THAAD missile defense system launcher",
+     "context_reason": "The image depicts a THAAD launcher, which is a key component of the air defense systems being integrated for the defense of Guam.",
+     "dimensions": "1600x1057",
+     "local_src": "img/2026-12-18-1400/A2.jpg"
+    },
+    "C3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2309138753.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "The Nitro-Chem plant in Poland is a vital asset for European ammunition production.",
+     "caption_he": "מפעל Nitro-Chem בפולין הוא נכס חיוני לייצור תחמושת אירופי.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "צילום: גטי אימג׳ס דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Satellite imagery of an industrial explosion site in Baric, Serbia",
+     "context_reason": "The image directly depicts the catastrophic explosion in Serbia mentioned in the story summary, which serves as the primary catalyst for the security measures being implemented in Poland.",
+     "dimensions": "1024x602",
+     "local_src": "img/2026-12-18-1400/C3.jpg"
+    },
+    "A3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/israeli-probe-shell-peacekeepers.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Israeli military probe blames data error for artillery strike that killed four UN peacekeepers in southern Syria.",
+     "caption_he": "בקצרה: תחקיר צה״ל קובע כי טעות בנתוני ירי גרמה לירי ארטילרי שהוביל למותם של ארבעה משקיפי או״ם בדרום סוריה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Landscape view of the Golan Heights/Mount Hermon region",
+     "context_reason": "The image depicts the geographical region (Golan Heights/Mount Hermon area) where the incident occurred, providing relevant context for the location of the artillery strike.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-18-1400/A3.jpg"
+    }
+   }
+  },
   "2026-12-18-1000": {
    "date": "2026-12-18",
    "slot": "1000",
