@@ -1,11 +1,119 @@
-name: Defense Pulse — Retired Hourly Clock (5x Daily Active)
+name: Defense Pulse — 5x Daily Cloud Precision Clock
 
 on:
+  schedule:
+    # Self-healing public-repo cron safety net (restarts the precision baton relay if ever interrupted)
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
+permissions:
+  actions: write
+  contents: read
+
 jobs:
-  retired-notice:
+  precision-5x-clock:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
-      - name: Notice
-        run: echo "Hourly polling has been retired in favor of the 5x/day Israel Time schedule (06:00, 10:00, 14:00, 18:00, 22:00 IST)."
+      - name: Run 4.5-Hour Precision 5x/Day Trigger Relay
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+          SELF_TOKEN: ${{ secrets.DISPATCH_TOKEN || github.token }}
+          CUR_RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "Notice: DISPATCH_TOKEN not yet provisioned; exiting cleanly."
+            exit 0
+          fi
+
+          # Singleton Guard: exit immediately if another active clock (< 255 min old) is already ticking
+          NOW_EPOCH=$(date -u +%s)
+          ACTIVE_COUNT=$(GH_TOKEN="$SELF_TOKEN" gh api "repos/${{ github.repository }}/actions/workflows/hourly_clock.yml/runs?status=in_progress&per_page=10" \
+            --jq "[.workflow_runs[] | select((.id | tostring) != \"$CUR_RUN_ID\") | select(($NOW_EPOCH - (.run_started_at | fromdateiso8601)) < 15300)] | length" 2>/dev/null || echo "0")
+
+          if [ "${ACTIVE_COUNT:-0}" -gt 0 ]; then
+            echo "✅ Another active Precision 5x/Day Clock is already running (<255m old). Exiting in 2s."
+            exit 0
+          fi
+
+          START_EPOCH=$(date -u +%s)
+          MAX_SHIFT_SEC=15600 # 260 minutes (~4h 20m)
+
+          trigger_current_slot_if_needed() {
+            IST_DATE=$(TZ="Asia/Jerusalem" date +'%Y-%m-%d')
+            PREV_IST_DATE=$(TZ="Asia/Jerusalem" date -d "yesterday" +'%Y-%m-%d')
+            IST_H=$(TZ="Asia/Jerusalem" date +'%H')
+            IST_H_NUM=$((10#$IST_H))
+            IST_H_PAD=$(printf "%02d00" "$IST_H_NUM")
+            IST_DOW=$(TZ="Asia/Jerusalem" date +'%u')
+
+            TARGET_DATE="$IST_DATE"
+            if [ "$IST_H_NUM" -ge 6 ] && [ "$IST_H_NUM" -le 9 ]; then
+              SLOT="0600"
+            elif [ "$IST_H_NUM" -ge 10 ] && [ "$IST_H_NUM" -le 13 ]; then
+              SLOT="1000"
+            elif [ "$IST_H_NUM" -ge 14 ] && [ "$IST_H_NUM" -le 17 ]; then
+              SLOT="1400"
+            elif [ "$IST_H_NUM" -ge 18 ] && [ "$IST_H_NUM" -le 21 ]; then
+              if [ "$IST_DOW" -eq 4 ] && [ "$IST_H_NUM" -ge 19 ] \
+                 && gh api "repos/t4l-y3h0/defense-digest-runner/contents/digest/${IST_DATE}-1800/sent_summary.json" --silent >/dev/null 2>&1 \
+                 && ! gh api "repos/t4l-y3h0/defense-digest-runner/contents/digest/${IST_DATE}-weekly/sent_summary.json" --silent >/dev/null 2>&1; then
+                SLOT="weekly"
+              else
+                SLOT="1800"
+              fi
+            elif [ "$IST_H_NUM" -ge 22 ]; then
+              SLOT="2200"
+            elif [ "$IST_H_NUM" -le 1 ]; then
+              TARGET_DATE="$PREV_IST_DATE"
+              SLOT="2200"
+            else
+              echo "[$(date -u +'%H:%M:%SZ')] Overnight quiet hours (IST=${IST_H_PAD}); next 5x/day slot is 06:00 IST."
+              return 0
+            fi
+
+            EDITION_KEY="${TARGET_DATE}-${SLOT}"
+            echo "[$(date -u +'%H:%M:%SZ')] Checking 5x/day bucket ${EDITION_KEY}..."
+
+            # 1. Skip if already delivered in defense-digest-runner
+            if gh api "repos/t4l-y3h0/defense-digest-runner/contents/digest/${EDITION_KEY}/sent_summary.json" --silent >/dev/null 2>&1; then
+              echo "  ✓ Slot ${EDITION_KEY} already delivered."
+              return 0
+            fi
+
+            # 2. Skip if daily_digest.yml is currently running or queued
+            RUNNING=$(gh run list -R t4l-y3h0/defense-digest-runner -w daily_digest.yml -s in_progress --json databaseId --jq 'length' 2>/dev/null || echo "0")
+            QUEUED=$(gh run list -R t4l-y3h0/defense-digest-runner -w daily_digest.yml -s queued --json databaseId --jq 'length' 2>/dev/null || echo "0")
+            if [ "${RUNNING:-0}" -gt 0 ] || [ "${QUEUED:-0}" -gt 0 ]; then
+              echo "  ⏳ daily_digest.yml is already active/queued."
+              return 0
+            fi
+
+            echo "  🚀 Dispatching daily_digest.yml for ${EDITION_KEY} (mode=auto)!"
+            gh workflow run daily_digest.yml -R t4l-y3h0/defense-digest-runner -f mode="auto" -f force="false" || true
+          }
+
+          while true; do
+            trigger_current_slot_if_needed
+
+            ELAPSED=$(( $(date -u +%s) - START_EPOCH ))
+            if [ "$ELAPSED" -ge "$MAX_SHIFT_SEC" ]; then
+              echo "🔄 Shift complete (${ELAPSED}s). Handing off baton to next Precision 5x/Day Clock..."
+              GH_TOKEN="$SELF_TOKEN" gh workflow run hourly_clock.yml -R "${{ github.repository }}" || true
+              exit 0
+            fi
+
+            # Sleep until exact minute :02:15 of the next hour (or wake at most every 30m for within-bucket catch-up)
+            CUR_MIN=$((10#$(date -u +%M)))
+            CUR_SEC=$((10#$(date -u +%S)))
+            SEC_TO_NEXT_H02=$(( 3600 - (CUR_MIN * 60 + CUR_SEC) + 135 ))
+            if [ "$SEC_TO_NEXT_H02" -gt 3735 ]; then
+              SEC_TO_NEXT_H02=$(( SEC_TO_NEXT_H02 - 3600 ))
+            fi
+            SLEEP_SEC="$SEC_TO_NEXT_H02"
+            if [ "$SLEEP_SEC" -gt 1800 ]; then
+              SLEEP_SEC=1800
+            fi
+            echo "  Sleeping ${SLEEP_SEC}s until next precision check..."
+            sleep "$SLEEP_SEC"
+          done
