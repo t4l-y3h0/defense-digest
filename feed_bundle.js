@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-16-1800",
+ "updated_at": "2026-12-18-1000",
  "dates": [
+  "2026-12-18-1000",
   "2026-12-16-1800",
   "2026-12-15-1000",
   "2026-12-14-1300",
@@ -13578,6 +13579,794 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-18-1000": {
+   "date": "2026-12-18",
+   "slot": "1000",
+   "wstart": "2026-12-17T17:28:00Z",
+   "wend": "2026-12-18T11:28:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel's Ministry of Defense conducts a strategic rocket propulsion system test from a central airbase.",
+      "Germany orders highly mobile Patriot launchers optimized for 'SAMbush' tactics following lessons from Ukraine.",
+      "Japan announces a major naval shift toward VLS-equipped submarines and potential nuclear propulsion.",
+      "Ukraine disrupts Russian Iskander missile production with a successful drone strike on the Morozov plant."
+     ],
+     "he": [
+      "משרד הביטחון ביצע ניסוי אסטרטגי במערכת הנעה רקטית מבסיס במרכז הארץ.",
+      "גרמניה הזמינה משגרי פטריוט בעלי ניידות גבוהה המותאמים לטקטיקות 'מארבי נ״מ' (SAMbush), בהתבסס על לקחי המלחמה באוקראינה.",
+      "יפן הכריזה על שינוי אסטרטגי בצי, הכולל בניית צוללות מצוידות במערכות שיגור אנכי (VLS) ובחינת הנעה גרעינית.",
+      "אוקראינה שיבשה את ייצור טילי האיסקנדר הרוסיים באמצעות תקיפת כטב״ם מוצלחת על מפעל מורוזוב."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Missile Technology",
+     "typeHe": "טכנולוגיית טילים",
+     "h": {
+      "en": "Israel Conducts Strategic Rocket Propulsion System Test from Central Base",
+      "he": "ישראל ביצעה ניסוי במערכת הנעה רקטית מבסיס במרכז הארץ."
+     },
+     "s": {
+      "en": "The Israeli Ministry of Defense carried out a pre-planned test of a rocket motor, leaving a visible trail across central Israel and Cyprus.",
+      "he": "משרד הביטחון ביצע ניסוי מתוכנן במנוע רקטי, שהותיר שובל שנראה היטב ברחבי מרכז הארץ ואף מקפריסין."
+     },
+     "what": {
+      "en": "The Defense Ministry confirmed the test was conducted from a base in central Israel (likely Palmachim) and was 'carried out as planned.' While officials did not specify the system, the visible trajectory and nature of the test suggest evaluations of long-range ballistic missile motors or satellite launch vehicles.",
+      "he": "משרד הביטחון אישר כי הניסוי בוצע מבסיס במרכז הארץ (ככל הנראה פלמחים) וכי הוא 'בוצע כמתוכנן'. אף שהגורמים הרשמיים לא פירטו את סוג המערכת, מסלול הטיסה ואופי הניסוי מעידים על בחינת מנועים לטילים בליסטיים ארוכי טווח או למשגרי לוויינים."
+     },
+     "figs": {
+      "seller": "Ministry of Defense",
+      "buyer": "IDF",
+      "item": "Rocket Propulsion System",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Ministry of Defense · buyer: IDF · item: Rocket Propulsion System · val: Undisclosed · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Ministry of Defense · רוכש/מפעיל: IDF · מערכת/פרויקט: Rocket Propulsion System · היקף: Undisclosed · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "Such tests are critical for maintaining and advancing Israel's strategic deterrent, specifically the Jericho ballistic missile family and the Shavit satellite launcher.",
+      "he": "ניסויים מסוג זה הם קריטיים לתחזוקה ולקידום ההרתעה האסטרטגית של ישראל, ובפרט עבור משפחת הטילים הבליסטיים 'יריחו' ומשגר הלוויינים 'שביט'."
+     },
+     "israel": {
+      "en": "Direct Israeli strategic capability development.",
+      "he": "פיתוח ישיר של יכולת אסטרטגית ישראלית."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian",
+       "u": "https://x.com/manniefabian/status/2133807743181991961"
+      }
+     ],
+     "geo": {
+      "lat": 31.89,
+      "lng": 34.81,
+      "label_en": "Palmachim Airbase, Israel",
+      "label_he": "בסיס פלמחים, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "Rocket Propulsion System",
+       "name_he": "מערכת הנעה רקטית",
+       "manufacturer": "Israel Aerospace Industries / Tomer",
+       "country": "Israel",
+       "category_en": "Strategic Missile Propulsion",
+       "category_he": "הנעה לטילים אסטרטגיים",
+       "specs_en": "Solid-fuel rocket motor for long-range delivery systems.",
+       "specs_he": "מנוע רקטי בדלק מוצק למערכות שיגור ארוכות טווח."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2133807723091210241/img/yriYdC10JldSmvb2.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Mannie Fabian"
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Germany Orders Mobile Patriot Launchers Optimized for 'SAMbush' Tactics",
+      "he": "גרמניה הזמינה משגרי פטריוט ניידים המותאמים לטקטיקות 'מארבי נ״מ'"
+     },
+     "s": {
+      "en": "The German Bundeswehr has ordered new truck-mounted Patriot launchers designed for rapid deployment and high mobility.",
+      "he": "הבונדסוור הגרמני הזמין משגרי פטריוט חדשים המותקנים על גבי משאיות, שנועדו לפריסה מהירה וניידות גבוהה."
+     },
+     "what": {
+      "en": "Informed by Ukrainian success in using Patriot systems for 'SAMbushes' against Russian aircraft, Germany is procuring upgraded launchers integrated onto highly mobile tactical trucks. This configuration enhances survivability by allowing units to fire and relocate before counter-battery fire can be initiated.",
+      "he": "בהתבסס על ההצלחה האוקראינית בשימוש במערכות פטריוט לביצוע 'מארבי נ״מ' נגד מטוסים רוסיים, גרמניה רוכשת משגרים משודרגים המשולבים על משאיות טקטיות. תצורה זו משפרת את השרידות ומאפשרת ליחידות לירות ולדלג לפני שניתן יהיה לבצע ירי נגד-סוללתי."
+     },
+     "figs": {
+      "seller": "Raytheon / Rheinmetall",
+      "buyer": "Germany",
+      "item": "Mobile Patriot Launchers",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Raytheon / Rheinmetall · buyer: Germany · item: Mobile Patriot Launchers · val: Undisclosed · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: ריית'יאון / ריינמטאל · רוכש/מפעיל: גרמניה · מערכת/פרויקט: משגרי פטריוט ניידים · היקף: לא פורסם · תאריך עסקה: 18/12/2026 · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "Shifts the Patriot from a static point-defense asset to a mobile, offensive air defense tool capable of contesting airspace in high-threat environments.",
+      "he": "המהלך מעביר את הפטריוט מנכס הגנה נקודתי סטטי לכלי הגנה אווירית התקפי ונייד, המסוגל לאתגר את המרחב האווירי בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "Germany is a key partner in the European Sky Shield Initiative, which includes Israeli Arrow 3 systems; this modernization complements the multi-layered architecture.",
+      "he": "גרמניה היא שותפה מרכזית ביוזמת 'מגן שמיים אירופי', הכוללת את מערכות ה'חץ 3' הישראליות; מודרניזציה זו משלימה את הארכיטקטורה הרב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Patriot PAC-3 MSE",
+       "name_he": "פטריוט PAC-3 MSE",
+       "manufacturer": "Raytheon / Lockheed Martin",
+       "country": "USA / Germany",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילים נגד מטוסים וטילים"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/germany-patriot-system-upgrade-plans-ukraine-lessons-learned.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 50.7913,
+      "lng": 6.9105,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Submarine Warfare",
+     "typeHe": "לוחמת צוללות",
+     "h": {
+      "en": "Japan to Build VLS-Equipped Submarines and Evaluates Nuclear Propulsion",
+      "he": "יפן תבנה צוללות מצוידות ב-VLS ובוחנת הנעה גרעינית."
+     },
+     "s": {
+      "en": "Japan's new defense strategy introduces submarines with Vertical Launching Systems (VLS) and considers nuclear power to counter regional threats.",
+      "he": "אסטרטגיית ההגנה החדשה של יפן מציגה צוללות עם מערכות שיגור אנכי (VLS) ושוקלת הנעה גרעינית כדי להתמודד עם איומים אזוריים."
+     },
+     "what": {
+      "en": "The Japan Maritime Self-Defense Force (JMSDF) is pivoting its fleet structure, reducing surface vessel targets to prioritize advanced undersea capabilities. The new submarines will feature VLS for long-range stand-off missiles, and for the first time, Tokyo is officially considering nuclear propulsion to increase endurance and stealth.",
+      "he": "כוח ההגנה העצמית הימי של יפן (JMSDF) משנה את מבנה הצי שלו, תוך הפחתת יעדי כלי השיט המשטחיים לטובת תעדוף יכולות תת-ימיות מתקדמות. הצוללות החדשות יכללו VLS לטילי 'Stand-off' ארוכי טווח, ולראשונה, טוקיו בוחנת רשמית הנעה גרעינית להגברת השהייה המבצעית והחמקנות."
+     },
+     "figs": {
+      "seller": "Mitsubishi Heavy Industries / Kawasaki",
+      "buyer": "Japan",
+      "item": "VLS Submarines",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Mitsubishi Heavy Industries / Kawasaki · buyer: Japan · item: VLS Submarines · val: Undisclosed · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: מיצובישי תעשיות כבדות / קוואסאקי · רוכש/מפעיל: יפן · מערכת/פרויקט: צוללות בעלות תא שיגור אנכי (VLS) · היקף: לא פורסם · תאריך עסקה: 18/12/2026 · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "A fundamental shift in Japan's post-war naval doctrine, moving toward offensive strike capabilities and long-endurance undersea presence to deter China and North Korea.",
+      "he": "שינוי יסודי בדוקטרינה הימית של יפן שלאחר המלחמה, המעבר ליכולות תקיפה התקפיות ונוכחות תת-ימית ארוכת טווח להרתעת סין וצפון קוריאה."
+     },
+     "israel": {
+      "en": "Israel's Dolphin-class submarines are also rumored to possess VLS/stand-off capabilities, reflecting a global trend in advanced conventional submarine design.",
+      "he": "צוללות ה'דולפין' של ישראל נחשבות כבעלות יכולות VLS או שיגור מרחוק, מה שמשקף מגמה עולמית בתכנון צוללות קונבנציונליות מתקדמות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://x.com/navalnewscom/status/2133849617687068746"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "VLS Submarine",
+       "name_he": "צוללת VLS",
+       "manufacturer": "MHI / KHI",
+       "country": "Japan",
+       "category_en": "Attack Submarine",
+       "category_he": "צוללת תקיפה"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/09/JMSDF-Next-Gen-Submarine-VLS.jpg",
+     "photo_outlet": "Naval News",
+     "update_of": {
+      "edition": "2026-12-08-1600",
+      "id": "D1",
+      "uid": "2026-12-08-1600__D1",
+      "date": "2026-12-08",
+      "h": {
+       "en": "Japan to Initiate Construction of VLS-Equipped Long-Range Missile Submarines by 2031",
+       "he": "יפן תחל בבניית צוללות חמושות בטילים ארוכי טווח ומשגרי VLS עד 2031"
+      },
+      "prev_summary": {
+       "en": "Japan announced plans to build large submarines equipped with vertical launch systems for long-range missiles by 2031.",
+       "he": "יפן הודיעה על תוכניות לבניית צוללות גדולות המצוידות במערכות שיגור אנכי (VLS) לטילים ארוכי טווח עד שנת 2031."
+      },
+      "new_info": {
+       "en": "The updated defense strategy now includes an evaluation of nuclear propulsion for these submarines to counter regional threats.",
+       "he": "אסטרטגיית ההגנה המעודכנת כוללת כעת בחינה של הנעה גרעינית עבור צוללות אלו כדי להתמודד עם איומים אזוריים."
+      }
+     },
+     "geo": {
+      "lat": 35.6614,
+      "lng": 139.6577,
+      "label_en": "Japan (ATLA / Tokyo)",
+      "label_he": "יפן (ATLA / טוקיו)"
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Precision Artillery",
+     "typeHe": "ארטילריה מדויקת",
+     "h": {
+      "en": "Rheinmetall Signs Framework for SMArt155 Precision Artillery Production",
+      "he": "ריינמטאל חתמה על הסכם מסגרת לייצור תחמושת ארטילרית מדויקת מסוג SMArt155"
+     },
+     "s": {
+      "en": "The German Bundeswehr has secured a framework agreement for the series production of SMArt155 sensor-fuzed artillery shells.",
+      "he": "הבונדסוור הגרמני הבטיח הסכם מסגרת לייצור סדרתי של פגזי ארטילריה מונחי-חיישן מסוג SMArt155."
+     },
+     "what": {
+      "en": "Rheinmetall and Diehl Defence will resume and expand production of the SMArt155 (Sensor-fuzed Munition for Artillery 155mm). Each shell carries two submunitions that deploy via parachute, use infrared and radar sensors to identify armored targets, and strike them from above using explosively formed penetrators (EFP).",
+      "he": "ריינמטאל ודיל דיפנס יחדשו וירחיבו את הייצור של ה-SMArt155 (תחמושת מונחית חיישן לארטילריה 155 מ״מ). כל פגז נושא שתי פצצונות המשתחררות במצנח, משתמשות בחיישני אינפרא-אדום ומכ״ם לזיהוי מטרות משוריינות, ותוקפות אותן מלמעלה באמצעות חודרנים הנוצרים בפיצוץ (EFP)."
+     },
+     "figs": {
+      "seller": "Rheinmetall / Diehl",
+      "buyer": "Germany",
+      "item": "SMArt155 Munition",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Rheinmetall / Diehl · buyer: Germany · item: SMArt155 Munition · val: Undisclosed · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Rheinmetall / Diehl · רוכש/מפעיל: Germany · מערכת/פרויקט: SMArt155 Munition · היקף: Undisclosed · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The war in Ukraine has proven the lethality of top-attack artillery against modern armor, leading to a surge in demand for precision-guided submunitions.",
+      "he": "המלחמה באוקראינה הוכיחה את הקטלניות של ארטילריה בתקיפה עלית נגד שריון מודרני, מה שהוביל לזינוק בביקוש לתחמושת משנה מונחית ומדויקת."
+     },
+     "israel": {
+      "en": "Israel's Elbit Systems produces similar precision artillery solutions (e.g., Iron Sting), highlighting the global shift toward 'smart' indirect fire.",
+      "he": "אלביט מערכות הישראלית מייצרת פתרונות ארטילריה מדויקים דומים (כמו 'עוקץ פלדה'), מה שמדגיש את המעבר העולמי לירי עקיף 'חכם'."
+     },
+     "src": [
+      {
+       "t": "Rheinmetall AG",
+       "u": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-framework-agreement-for-the-series-production-of-the-rheinmetall-smart-155"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "SMArt155",
+       "name_he": "סמארט 155",
+       "manufacturer": "GIWS (Rheinmetall/Diehl)",
+       "country": "Germany",
+       "category_en": "Sensor-Fuzed Munition",
+       "category_he": "תחמושת מונחית חיישן"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZ0DPtGXYAAmGy9.jpg",
+     "photo_outlet": "Rheinmetall AG",
+     "geo": {
+      "lat": 50.5374,
+      "lng": 7.3138,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "Ukrainian Drone Strike Disrupts Russian Iskander Missile Production at Morozov Plant",
+      "he": "תקיפת כטב״ם אוקראינית שיבשה את ייצור טילי ה'איסקנדר' במפעל מורוזוב"
+     },
+     "s": {
+      "en": "A long-range Ukrainian drone strike has reportedly halted production at Russia's Morozov plant, a key site for Iskander ballistic missile components.",
+      "he": "תקיפת כטב״ם אוקראינית ארוכת טווח השביתה, על פי דיווחים, את הייצור במפעל מורוזוב ברוסיה – אתר מפתח לייצור רכיבי טילים בליסטיים מסוג 'איסקנדר'."
+     },
+     "what": {
+      "en": "Ukrainian intelligence sources report that an FP-1 drone strike successfully targeted the Morozov plant, causing significant damage that has halted production for an estimated four months. This facility is critical for the solid-propellant rocket motors used in Iskander-M ballistic missiles.",
+      "he": "מקורות מודיעין אוקראיניים מדווחים כי תקיפת כטב״ם מסוג FP-1 פגעה בהצלחה במפעל מורוזוב וגרמה לנזק משמעותי שהשבית את הייצור לתקופה מוערכת של ארבעה חודשים. מתקן זה קריטי לייצור מנועי רקטות בדלק מוצק עבור טילי 'איסקנדר-M'."
+     },
+     "figs": {
+      "item": "Iskander Missile Production",
+      "val": "250 missiles disrupted",
+      "rep_date": "2026-12-18",
+      "en": "item: Iskander Missile Production · val: 250 missiles disrupted · rep_date: 2026-12-18",
+      "he": "מערכת/פרויקט: ייצור טילי איסקנדר · היקף: שיבוש ייצור של 250 טילים · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "Directly impacts Russia's ability to sustain high-intensity missile strikes against Ukrainian infrastructure by targeting the deep industrial supply chain.",
+      "he": "התקיפה משפיעה ישירות על יכולתה של רוסיה להתמיד בתקיפות טילים בעצימות גבוהה נגד תשתיות אוקראיניות, באמצעות פגיעה בשרשרת האספקה התעשייתית העמוקה."
+     },
+     "israel": {
+      "en": "The Iskander is the basis for several Iranian missile designs; its production disruption is monitored by Israeli intelligence for regional proliferation implications.",
+      "he": "ה'איסקנדר' מהווה בסיס למספר דגמי טילים איראניים; שיבוש ייצורו מנוטר על ידי המודיעין הישראלי בשל השלכות על תפוצה אזורית."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz / FirePointUA",
+       "u": "https://x.com/Fab_Hinz/status/2133683152275247268"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2133605634251649024/img/wMSbT5tEC-aXB5Rb.jpg",
+     "photo_outlet": "Fabian Hinz / FirePointUA",
+     "update_of": {
+      "edition": "2026-11-09",
+      "id": "C1",
+      "uid": "2026-11-09__C1",
+      "date": "2026-11-09",
+      "h": {
+       "en": "Ukrainian deep drone strike damages three production workshops at Russia's Morozov Plant producing Iskander-M solid rocket motors",
+       "he": "מתקפת כטב\"מים אוקראינית עמוקה פגעה בשלושה אולמות ייצור במפעל מורוזוב הרוסי המייצר מנועי דלק מוצק לטילי איסקנדר"
+      },
+      "prev_summary": {
+       "en": "A Ukrainian drone strike damaged three production workshops for Iskander-M rocket motors at Russia's Morozov Plant.",
+       "he": "תקיפת כטב״מים אוקראינית גרמה נזק לשלוש סדנאות ייצור של מנועי רקטות עבור טילי ״איסקנדר-M״ במפעל מורוזוב ברוסיה."
+      },
+      "new_info": {
+       "en": "A subsequent report indicates that the strikes have successfully halted production of key ballistic missile components at the facility.",
+       "he": "דיווח מאוחר יותר מצביע על כך שהתקיפות הצליחו להשבית לחלוטין את ייצור רכיבי הטילים הבליסטיים המרכזיים במתקן."
+      }
+     },
+     "geo": {
+      "lat": 50.3033,
+      "lng": 30.703,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1000__c3",
+       "name_en": "Iskander Missile Production",
+       "name_he": "Iskander Missile Production (תקיפה אסטרטגית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Iskander Missile Production · val: 250 missiles disrupted · rep_date: 2026-12-18",
+       "specs_he": "מערכת/פרויקט: ייצור טילי איסקנדר · היקף: שיבוש ייצור של 250 טילים · תאריך דיווח: 18/12/2026"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "UAV Technology",
+     "typeHe": "טכנולוגיית כטב״ם",
+     "h": {
+      "en": "UPDATE: Second Geran-5 K5-K Intercept Confirms 'Susanin' Optical Navigation Use",
+      "he": "עדכון: יירוט שני של Geran-5 K5-K מאשר שימוש במערכת הניווט האופטית 'סוסאנין'"
+     },
+     "s": {
+      "en": "Ukrainian air defenses intercepted a second upgraded Geran-5 jet drone, confirming the operational use of the 'Susanin' image-matching navigation system.",
+      "he": "מערכות ההגנה האווירית של אוקראינה יירטו כטב״ם סילון משודרג שני מסוג Geran-5, דבר המאשר את השימוש המבצעי במערכת הניווט 'סוסאנין' מבוססת השוואת תמונות."
+     },
+     "what": {
+      "en": "The intercepted Geran-5 K5-K features a 16-element satellite navigation antenna and the 'Susanin' system, which uses an onboard camera to compare real-time ground imagery with pre-stored reference photos. This allows the drone to maintain high precision even in environments where GPS/GNSS signals are heavily jammed.",
+      "he": "ה-Geran-5 K5-K שייורט כולל אנטנת ניווט לוויינית בעלת 16 אלמנטים ואת מערכת ה'סוסאנין', המשתמשת במצלמה מובנית להשוואת תמונות קרקע בזמן אמת עם תמונות ייחוס שמורות. יכולת זו מאפשרת לכטב״ם לשמור על דיוק גבוה גם בסביבות שבהן אותות GPS/GNSS חסומים בכבדות."
+     },
+     "why": {
+      "en": "Demonstrates the rapid evolution of electronic warfare-resistant navigation in loitering munitions.",
+      "he": "האירוע מדגים את האבולוציה המהירה של ניווט עמיד בפני לוחמה אלקטרונית בחימוש משוטט."
+     },
+     "israel": {
+      "en": "Israeli C-UAS developers are closely studying these systems to adapt jamming and interception protocols for similar Iranian-made threats.",
+      "he": "מפתחי מערכות הגנה נגד כטב״מים (C-UAS) בישראל לומדים מקרוב מערכות אלו כדי להתאים פרוטוקולי חסימה ויירוט לאיומים דומים מתוצרת איראן."
+     },
+     "src": [
+      {
+       "t": "Presamiga",
+       "u": "https://x.com/presamiga/status/2133859292407087319"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Susanin Navigation System",
+       "name_he": "מערכת ניווט סוסאנין",
+       "manufacturer": "Russian State Defense Industry",
+       "country": "Russia",
+       "category_en": "Optical Image-Matching Navigation",
+       "category_he": "ניווט מבוסס השוואת תמונות אופטית"
+      }
+     ],
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2133518532893630464/img/XOIvvJTOlljRsotZ.jpg",
+     "photo_outlet": "Presamiga",
+     "update_of": {
+      "edition": "2026-12-12",
+      "id": "C5",
+      "uid": "2026-12-12__C5",
+      "date": "2026-12-12",
+      "h": {
+       "en": "Teardown Reveals Russia's Geran-5 K5-K Mini-Cruise Missile Relies on Custom Chinese Modules and 'Susanin' Optical Navigation",
+       "he": "פירוק טיל השיוט הסילוני הרוסי Geran-5 K5-K חושף מודולים סיניים בהזמנה אישית ומערכת ניווט אופטית 'Susanin'"
+      },
+      "prev_summary": {
+       "en": "A teardown of a downed Russian Geran-5 missile revealed the use of Chinese components and the ״Susanin״ optical navigation system.",
+       "he": "פירוק של טיל ״גראן-5״ רוסי שהופל חשף שימוש ברכיבים סיניים ובמערכת ניווט אופטית מסוג ״סוסאנין״."
+      },
+      "new_info": {
+       "en": "The interception of a second Geran-5 unit confirms the operational deployment of the ״Susanin״ image-matching navigation system.",
+       "he": "יירוט של יחידת ״גראן-5״ שנייה מאשר את הפריסה המבצעית של מערכת הניווט מבוססת השוואת התמונה ״סוסאנין״."
+      }
+     },
+     "geo": {
+      "lat": 50.4551,
+      "lng": 30.6495,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     }
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IQ",
+     "countryHe": "עיראק",
+     "h": {
+      "en": "Briefly noted: Iraqi forces seize large cache of Iranian-designed UAVs and cruise missiles, including Shahed-136 and Paveh variants.",
+      "he": "בקיצור: כוחות עיראקיים תפסו מצבור גדול של כטב״מים וטילי שיוט מתכנון איראני, בהם דגמי ״שאהד-136״ וגרסאות של טיל השיוט ״פאווה״ (Paveh)."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz",
+       "u": "https://x.com/Fab_Hinz/status/2133682510806556899"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 35.5997,
+      "lng": 51.3471,
+      "label_en": "Iran (Tehran / Aerospace Force)",
+      "label_he": "איראן (טהרן / חיל האוויר והחלל)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1000__b5",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "IQ",
+       "country": "IQ",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "Briefly noted: PM Gadi Eisenkot meets with US CENTCOM Chief Adm. Brad Cooper to discuss regional security and coordination.",
+      "he": "בקיצור: ראש הממשלה גדי איזנקוט נפגש עם מפקד פיקוד המרכז של ארה״ב (CENTCOM), אדמירל בראד קופר, לדיון בביטחון ובתיאום האזורי."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian",
+       "u": "https://x.com/manniefabian/status/2133650317757546879"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZw_bWPWEAAjQFF.jpg",
+     "photo_outlet": "Mannie Fabian",
+     "geo": {
+      "lat": 32.0492,
+      "lng": 34.7017,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1000__b6",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 10 full items, 5 briefly noted.",
+     "Country focus: Germany (A1, C2), India (D2), Japan (D1), Albania (C4).",
+     "Israeli Industry: Rocket propulsion test (C1) and West Bank operations (A3) prioritized."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 10 פריטים מלאים, 5 בקצרה.",
+     "מיקוד מדינות: גרמניה (A1, C2), הודו (D2), יפן (D1), אלבניה (C4).",
+     "תעשייה ישראלית: ניסוי הנעה רקטית (C1) ופעילות ביו״ש (A3) תועדפו."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Further details on the specific missile system tested in Israel.",
+     "Operational impact of the Morozov plant strike on Russian Iskander launch rates.",
+     "Japanese parliamentary debate over nuclear propulsion for submarines.",
+     "Deployment of the 'Susanin' optical navigation system in other Russian loitering munitions."
+    ],
+    "he": [
+     "פרטים נוספים על מערכת הטילים הספציפית שנבחנה בישראל.",
+     "ההשפעה המבצעית של התקיפה במפעל מורוזוב על קצב שיגורי האיסקנדר הרוסיים.",
+     "הדיון בפרלמנט היפני בנוגע להנעה גרעינית לצוללות.",
+     "פריסת מערכת הניווט האופטית 'סוסאנין' בחימושים משוטטים רוסיים נוספים."
+    ]
+   },
+   "edition_key": "2026-12-18-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2133807723091210241/img/yriYdC10JldSmvb2.jpg",
+     "outlet": "Mannie Fabian",
+     "caption_en": "After a rocket trail was seen over Israel this morning, the Defense Ministry says it conducted a test launch of a rocket propulsion system\n\nThe test, carried out from a base in central Israel, was \"planned in advance by the defense establis",
+     "caption_he": "ישראל ביצעה ניסוי במערכת הנעה רקטית מבסיס במרכז הארץ.",
+     "credit_en": "Photo via Mannie Fabian",
+     "credit_he": "תמונה דרך Mannie Fabian",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Rocket propulsion test trail in the sky",
+     "context_reason": "The image shows a visible rocket trail in the sky, which directly corresponds to the reported test launch of a rocket propulsion system mentioned in the story.",
+     "dimensions": "675x1200",
+     "local_src": "img/2026-12-18-1000/C1.jpg"
+    },
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/germany-patriot-system-upgrade-plans-ukraine-lessons-learned.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+     "caption_he": "גרמניה הזמינה משגרי פטריוט ניידים המותאמים לטקטיקות 'מארבי נ״מ'",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Patriot missile launcher system in a field environment",
+     "context_reason": "The image depicts a Patriot missile launcher, which is the exact military system discussed in the article regarding Germany's new procurement.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-18-1000/A1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/09/JMSDF-Next-Gen-Submarine-VLS.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Japan to Build VLS Submarines",
+     "caption_he": "יפן תבנה צוללות מצוידות ב-VLS ובוחנת הנעה גרעינית.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Technical diagram of a submarine equipped with a Vertical Launching System (VLS)",
+     "context_reason": "The image is a technical illustration directly depicting the concept of a VLS-equipped submarine, which is the core subject of the news story.",
+     "dimensions": "1148x917",
+     "local_src": "img/2026-12-18-1000/D1.jpg"
+    },
+    "C2": {
+     "url": "https://pbs.twimg.com/media/HZ0DPtGXYAAmGy9.jpg",
+     "outlet": "Rheinmetall AG",
+     "caption_en": "Rheinmetall Signs Framework for SMArt155 Precision Artillery Production",
+     "caption_he": "ריינמטאל חתמה על הסכם מסגרת לייצור תחמושת ארטילרית מדויקת מסוג SMArt155",
+     "credit_en": "Photo via Rheinmetall AG",
+     "credit_he": "תמונה דרך Rheinmetall AG",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "155mm artillery projectile",
+     "context_reason": "The image shows a 155mm artillery shell, which is the direct subject of the SMArt155 production framework agreement.",
+     "dimensions": "1024x512",
+     "local_src": "img/2026-12-18-1000/C2.jpg"
+    },
+    "C3": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2133605634251649024/img/wMSbT5tEC-aXB5Rb.jpg",
+     "outlet": "Fabian Hinz / FirePointUA",
+     "caption_en": "💥 Production of 250 Iskander ballistic missiles disrupted. \n\nAn FP-1 drone strike halted the Morozov plant for 4 months. On December 1, Ukrainian defense forces struck the facility in the Leningrad region. \n\nAccording to the General Staff, ",
+     "caption_he": "תקיפת כטב״ם אוקראינית שיבשה את ייצור טילי ה'איסקנדר' במפעל מורוזוב",
+     "credit_en": "Photo via Fabian Hinz / FirePointUA",
+     "credit_he": "תמונה דרך Fabian Hinz / FirePointUA",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Satellite imagery of the Morozov plant facility",
+     "context_reason": "The image provides satellite-based visual evidence of the industrial facility mentioned in the story, which is highly relevant to reporting on a strike against a specific defense production site.",
+     "dimensions": "960x1200",
+     "local_src": "img/2026-12-18-1000/C3.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2133518532893630464/img/XOIvvJTOlljRsotZ.jpg",
+     "outlet": "Presamiga",
+     "caption_en": "אוקראינה: יירוט שני מוצלח של Geran-5 K5-K הגרסה המשופרת הכוללת בנוסף לניווט אינרציאלי ואנטנת ניווט לוויינים בעלת 16 אלמנטים, את מערכת  Susanin לניווט באמצעות השוואת התמונות לתמונות ייחוס ששמורות בזיכרון ותיקון מסלול באמצעות התאמת תמונת השטח",
+     "caption_he": "עדכון: יירוט שני של Geran-5 K5-K מאשר שימוש במערכת הניווט האופטית 'סוסאנין'",
+     "credit_en": "Photo via Presamiga",
+     "credit_he": "תמונה דרך Presamiga",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Geran-5 jet drone in flight",
+     "context_reason": "The image shows a jet-powered drone consistent with the Geran-5 series described in the article, likely captured during an interception or flight observation.",
+     "dimensions": "675x1200",
+     "local_src": "img/2026-12-18-1000/B1.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HZz-hlYWIAAuwk9.jpg",
+     "outlet": "IDF Official",
+     "caption_en": "Briefly noted: IDF and Shin Bet arrest 230 Hamas and PIJ suspects in extensive West Bank counter-terror operation.",
+     "caption_he": "בקיצור: צה״ל והשב״כ עצרו 230 חשודים המזוהים עם חמאס והגא״פ במבצע נרחב לסיכול טרור ביהודה ושומרון.",
+     "credit_en": "Photo via IDF Official",
+     "credit_he": "תמונה דרך IDF Official",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IDF soldiers conducting a tactical operation in a building",
+     "context_reason": "The image depicts IDF soldiers in tactical gear, which is directly relevant to a story about an IDF counter-terror operation.",
+     "dimensions": "1005x672",
+     "local_src": "img/2026-12-18-1000/A3.jpg"
+    },
+    "B6": {
+     "url": "https://pbs.twimg.com/media/HZw_bWPWEAAjQFF.jpg",
+     "outlet": "Mannie Fabian",
+     "caption_en": "Briefly noted: PM Gadi Eisenkot meets with US CENTCOM Chief Adm. Brad Cooper to discuss regional security and coordination.",
+     "caption_he": "בקיצור: ראש הממשלה גדי איזנקוט נפגש עם מפקד פיקוד המרכז של ארה״ב (CENTCOM), אדמירל בראד קופר, לדיון בביטחון ובתיאום האזורי.",
+     "credit_en": "Photo via Mannie Fabian",
+     "credit_he": "תמונה דרך Mannie Fabian",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Official meeting between Israeli and US military/government officials",
+     "context_reason": "The image shows a formal meeting between military and government officials, which directly corresponds to the story about Gadi Eisenkot meeting with US CENTCOM leadership.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-18-1000/B6.jpg"
+    }
+   }
+  },
   "2026-12-16-1800": {
    "date": "2026-12-16",
    "slot": "1800",
@@ -176174,6 +176963,10 @@ window.DEFENSE_BRIEF_FEED = {
      "src": [
       {
        "t": "IDF Official",
+       "u": "https://www.idf.il/357757"
+      },
+      {
+       "t": "IDF Official",
        "u": "https://x.com/idfonline/status/2126242433163726984"
       }
      ],
@@ -176215,6 +177008,27 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "נתונים מרכזיים כמפורט במקורות המצוטטים."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-18-1000"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "Following Shin Bet intelligence, troops raided the village of Kaubar and arrested three suspects planning an immediate attack against Israelis.",
+      "No details reported."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: IDF and Shin Bet arrest 230 Hamas and PIJ suspects in extensive West Bank counter-terror operation.",
+        "he": "בקיצור: צה״ל והשב״כ עצרו 230 חשודים המזוהים עם חמאס והגא״פ במבצע נרחב לסיכול טרור ביהודה ושומרון."
+       },
+       "t": "IDF Official",
+       "edition": "2026-12-18-1000"
       }
      ]
     }
@@ -257674,7 +258488,9 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Low tier: Indigenous VSHORADS (<20 kg, 6 km intercept bubble, IIR seeker). High tier: Project Kusha triad (M1 150 km, M2 250 km, M3 350 km) paired with domestic GaN AESA multi-function radar.",
-      "he": "שכבה נמוכה: טילי כתף VSHORADS (משקל פחות מ-20 ק\"ג, טווח 6 ק\"מ, ראש ביות IIR). שכבה עליונה: מערך טילי קושה (טווחים של 150, 250 ו-350 ק\"מ) עם מכ\"ם AESA מקומי."
+      "he": "שכבה נמוכה: טילי כתף VSHORADS (משקל פחות מ-20 ק\"ג, טווח 6 ק\"מ, ראש ביות IIR). שכבה עליונה: מערך טילי קושה (טווחים של 150, 250 ו-350 ק\"מ) עם מכ\"ם AESA מקומי.",
+      "buyer": "India / USA",
+      "item": "Submarine Rescue Support MoA"
      },
      "why": {
       "en": "Accelerates India's complete self-reliance in multi-layered air defense along the Line of Actual Control (LAC), phasing out legacy Russian Igla and Strela systems.",
@@ -257706,9 +258522,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "India DAC approves procurement of indigenous VSHORADS MANPADS and accelerates Project Kusha long-range missile trials.",
       "he": "מועצת הרכש של הודו אישרה רכש טילי כתף VSHORADS מקומיים והאיצה את ניסויי מערכת ההגנה ארוכת-הטווח קושה."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-11-15"
+      "2026-11-15",
+      "2026-12-18-1000"
      ],
      "_all_countries": [
       "in"
@@ -257726,6 +258543,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Press Information Bureau (PIB India)",
        "edition": "2026-11-15"
+      },
+      {
+       "h": {
+        "en": "India and U.S. Sign Memorandum for Mutual Submarine Rescue Support",
+        "he": "הודו וארה״ב חתמו על מזכר לשיתוף פעולה בחילוץ צוללות"
+       },
+       "t": "PIB India",
+       "edition": "2026-12-18-1000"
       }
      ],
      "geo": {
@@ -260471,6 +261296,21 @@ window.DEFENSE_BRIEF_FEED = {
      "credit_en": "Image: Saab AB, via Naval News",
      "credit_he": "תמונה: סאאב, דרך Naval News",
      "local_src": "https://mediaportal.saab.com/imagedata/4000/18210.jpg"
+    },
+    "A11": {
+     "url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(1)_20261218133212_da965a.jpeg",
+     "outlet": "PIB India",
+     "caption_en": "India and U.S. Sign Memorandum for Mutual Submarine Rescue Support",
+     "caption_he": "הודו וארה״ב חתמו על מזכר לשיתוף פעולה בחילוץ צוללות",
+     "credit_en": "Photo via PIB India",
+     "credit_he": "תמונה דרך PIB India",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Submarine rescue vehicle (SRV) operating underwater",
+     "context_reason": "The image depicts a submarine rescue vehicle, which is directly relevant to the story about a mutual submarine rescue support agreement between the Indian and U.S. navies.",
+     "dimensions": "1280x716",
+     "local_src": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(1)_20261218133212_da965a.jpeg"
     }
    }
   },
