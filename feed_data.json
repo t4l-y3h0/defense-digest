@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-18-1400",
+ "updated_at": "2026-12-18-1800",
  "dates": [
+  "2026-12-18-1800",
   "2026-12-18-1400",
   "2026-12-18-1000",
   "2026-12-16-1800",
@@ -13580,6 +13581,672 @@
   }
  ],
  "digests": {
+  "2026-12-18-1800": {
+   "date": "2026-12-18",
+   "slot": "1800",
+   "wstart": "2026-12-18T12:02:00Z",
+   "wend": "2026-12-18T16:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Finland Selects Elbit ATMOS for Coastal Defense Modernization",
+      "IDF Chief Halts Non-Operational Shelling Following Fatal UN Site Strike",
+      "Pentagon Expands Drone Dominance Program to 'Elite 8' Categories",
+      "Brazil Orders 16 Additional Gripen E Fighters in USD 2.1B Deal"
+     ],
+     "he": [
+      "פינלנד בחרה במערכת ה-ATMOS של אלביט למודרניזציה של מערך הגנת החופים",
+      "הרמטכ״ל הורה על עצירת ירי ארטילרי שאינו מבצעי בעקבות הפגיעה הקטלנית באתר האו״ם",
+      "הפנטגון מרחיב את תוכנית ״עליונות הכטב״מים״ לשמונה קטגוריות ״עילית״",
+      "ברזיל רכשה 16 מטוסי קרב נוספים מסוג Gripen E בעסקה בשווי 2.1 מיליארד דולר"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Artillery",
+     "typeHe": "ארטילריה",
+     "h": {
+      "en": "Finland Selects Elbit ATMOS for Coastal Defense Modernization",
+      "he": "פינלנד בחרה במערכת ה-ATMOS של אלביט למודרניזציה של מערך הגנת החופים"
+     },
+     "s": {
+      "en": "The Finnish Navy has selected Elbit Systems' ATMOS 155mm truck-mounted howitzer to replace its aging fixed coastal artillery. The decision follows a competitive tender where ATMOS was the only system to meet all military capability requirements.",
+      "he": "הצי הפיני בחר בתותח המתנייע ATMOS בקוטר 155 מ״מ מתוצרת אלביט מערכות להחלפת הארטילריה החופית הנייחת והמיושנת שברשותו. ההחלטה התקבלה לאחר מכרז תחרותי שבו ה-ATMOS הייתה המערכת היחידה שעמדה בכל הדרישות המבצעיות."
+     },
+     "what": {
+      "en": "Finnish Defense Minister Antti Häkkänen confirmed the selection, noting that the ATMOS system provides the mobility and precision required for modern coastal defense. The system will replace fixed 130mm coastal guns, shifting Finland's strategy toward a more flexible, mobile defense posture along its extensive coastline.",
+      "he": "שר ההגנה הפיני, אנטי הקאנן, אישר את הבחירה וציין כי מערכת ה-ATMOS מספקת את הניידות והדיוק הנדרשים להגנת חופים מודרנית. המערכת תחליף תותחי חוף נייחים בקוטר 130 מ״מ, ותעביר את האסטרטגיה הפינית למערך הגנה גמיש ונייד יותר לאורך קו החוף הנרחב של המדינה."
+     },
+     "figs": {
+      "seller": "Elbit Systems",
+      "buyer": "Finland",
+      "item": "ATMOS 155mm Howitzers",
+      "val": "USD 100M+",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Elbit Systems · buyer: Finland · item: ATMOS 155mm Howitzers · val: USD 100M+ · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Elbit Systems · רוכש/מפעיל: Finland · מערכת/פרויקט: ATMOS 155mm Howitzers · היקף: USD 100M+ · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This contract solidifies Elbit's position in the Nordic market and demonstrates the growing global trend of replacing static coastal fortifications with mobile, high-precision artillery systems.",
+      "he": "חוזה זה מבסס את מעמדה של אלביט בשוק הנורדי ומדגים את המגמה העולמית הגוברת של החלפת ביצורי חוף סטטיים במערכות ארטילריה ניידות ובעלות דיוק גבוה."
+     },
+     "israel": {
+      "en": "Major export win for Elbit Systems, further integrating Israeli defense technology into NATO's northern flank.",
+      "he": "זכייה משמעותית בייצוא עבור אלביט מערכות, המשלבת עוד יותר את הטכנולוגיה הביטחונית הישראלית באגף הצפוני של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/"
+      }
+     ],
+     "geo": {
+      "lat": 60.1695,
+      "lng": 24.941,
+      "label_en": "Helsinki, Finland",
+      "label_he": "הלסינקי, פינלנד"
+     },
+     "systems": [
+      {
+       "name_en": "ATMOS",
+       "name_he": "אטמוס",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Truck-Mounted Howitzer",
+       "category_he": "תותח מתנייע על גבי משאית",
+       "specs_en": "155mm/52 caliber; range up to 40km; rapid deployment and high rate of fire.",
+       "specs_he": "קוטר 155 מ״מ/52; טווח של עד 40 ק״מ; פריסה מהירה וקצב אש גבוה."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/atmos-scaled-e1797609053393-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Elbit Systems via Breaking Defense",
+     "photo_credit_he": "תמונה: אלביט מערכות דרך Breaking Defense",
+     "photo_caption_en": "The Elbit Systems ATMOS 155mm self-propelled howitzer.",
+     "photo_caption_he": "תותח מתנייע ATMOS 155 מ״מ מתוצרת אלביט מערכות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Operational Policy",
+     "typeHe": "מדיניות מבצעית",
+     "h": {
+      "en": "IDF Chief Halts Non-Operational Shelling Following Fatal UN Site Strike",
+      "he": "הרמטכ״ל הורה על עצירת ירי ארטילרי שאינו מבצעי בעקבות הפגיעה הקטלנית באתר האו״ם"
+     },
+     "s": {
+      "en": "Following a probe into an 'inadvertent' artillery strike on a UN site in southern Syria, IDF Chief of Staff Lt. Gen. Eyal Zamir ordered a halt to all shelling not directed at confirmed enemy targets.",
+      "he": "בעקבות תחקיר על ירי ארטילרי ״בשוגג״ לעבר אתר או״ם בדרום סוריה, הורה רמטכ״ל צה״ל, רב-אלוף אייל זמיר, להפסיק את כל הירי שאינו מכוון למטרות אויב מאושרות."
+     },
+     "what": {
+      "en": "The order applies to all fronts and covers both artillery and mortar fire. The IDF stated that only fire for operational purposes against a confirmed enemy is permitted, effectively suspending training or 'deterrence' fire that could risk civilian or neutral sites.",
+      "he": "הפקודה חלה על כלל החזיתות ומקיפה הן ירי ארטילרי והן ירי מרגמות. מצה״ל נמסר כי מותר לבצע ירי למטרות מבצעיות בלבד נגד אויב מאושר, ובכך הושעה למעשה ירי אימונים או ירי ״הרתעתי״ שעלול לסכן אתרים אזרחיים או ניטרליים."
+     },
+     "figs": {
+      "item": "Artillery/Mortar Fire Restriction",
+      "scope": "All Fronts",
+      "authority": "IDF Chief of Staff",
+      "rep_date": "2026-12-18",
+      "en": "item: Artillery/Mortar Fire Restriction · scope: All Fronts · authority: IDF Chief of Staff · rep_date: 2026-12-18",
+      "he": "פריט: הגבלת ירי ארטילריה/מרגמות · גזרה: כל החזיתות · סמכות: ראש המטה הכללי (צה״ל) · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "This move reflects a high-level strategic effort to mitigate diplomatic fallout and prevent further friction with international peacekeeping forces during ongoing regional tensions.",
+      "he": "מהלך זה משקף מאמץ אסטרטגי בדרג הבכיר לצמצם השלכות דיפלומטיות ולמנוע חיכוך נוסף עם כוחות שמירת שלום בינלאומיים על רקע המתיחות האזורית המתמשכת."
+     },
+     "israel": {
+      "en": "Direct operational directive from the IDF Chief of Staff affecting all combat units.",
+      "he": "הנחיה מבצעית ישירה של רמטכ״ל צה״ל המשפיעה על כלל היחידות הלוחמות."
+     },
+     "src": [
+      {
+       "t": "Emanuel Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2133909225269084638"
+      }
+     ],
+     "geo": {
+      "lat": 32.98,
+      "lng": 35.85,
+      "label_en": "Southern Syria Border",
+      "label_he": "גבול דרום סוריה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1800__c2",
+       "name_en": "Artillery/Mortar Fire Restriction",
+       "name_he": "Artillery/Mortar Fire Restriction (מדיניות מבצעית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Artillery/Mortar Fire Restriction · scope: All Fronts · authority: IDF Chief of Staff · rep_date: 2026-12-18",
+       "specs_he": "פריט: הגבלת ירי ארטילריה/מרגמות · גזרה: כל החזיתות · סמכות: ראש המטה הכללי (צה״ל) · תאריך דיווח: 18/12/2026"
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "UAV Strategy",
+     "typeHe": "אסטרטגיית כטב״ם",
+     "h": {
+      "en": "Pentagon Expands Drone Dominance Program to 'Elite 8' Categories",
+      "he": "הפנטגון מרחיב את תוכנית ״עליונות הכטב״מים״ לשמונה קטגוריות ״עילית״"
+     },
+     "s": {
+      "en": "Defense Secretary Pete Hegseth announced the expansion of the Drone Dominance program beyond small attack drones to eight distinct categories of unmanned systems.",
+      "he": "מזכיר ההגנה פיט הגסת׳ הודיע על הרחבת תוכנית ״עליונות הכטב״מים״ (Drone Dominance) מעבר לכטב״מי תקיפה קטנים לשמונה קטגוריות נפרדות של מערכות בלתי מאוישות."
+     },
+     "what": {
+      "en": "The 'Elite 8' categories will include a wide range of systems, from micro-drones to larger autonomous platforms, aimed at ensuring U.S. technological superiority in unmanned warfare. The program focuses on rapid procurement and integration of battle-proven technologies.",
+      "he": "קטגוריות ה-״Elite 8״ יכללו מגוון רחב של מערכות, ממיקרו-כטב״מים ועד פלטפורמות אוטונומיות גדולות, במטרה להבטיח את העליונות הטכנולוגית של ארה״ב בלוחמה בלתי מאוישת. התוכנית מתמקדת ברכש מהיר ושילוב של טכנולוגיות שהוכחו בשדה הקרב."
+     },
+     "figs": {
+      "program": "Drone Dominance",
+      "categories": "8 (Elite 8)",
+      "authority": "US Secretary of Defense",
+      "rep_date": "2026-12-18",
+      "en": "program: Drone Dominance · categories: 8 (Elite 8) · authority: US Secretary of Defense · rep_date: 2026-12-18",
+      "he": "תוכנית: עליונות כטב״מים · קטגוריות: 8 (Elite 8) · סמכות: שר ההגנה של ארה״ב · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "The expansion signals a shift in U.S. defense policy toward mass-produced, low-cost autonomous systems as a core component of future military readiness.",
+      "he": "ההרחבה מסמנת שינוי במדיניות הביטחון של ארה״ב לעבר מערכות אוטונומיות זולות בייצור המוני, כמרכיב ליבה במוכנות הצבאית העתידית."
+     },
+     "israel": {
+      "en": "U.S. drone dominance initiatives often involve collaboration with Israeli firms specializing in C-UAS and autonomous flight software.",
+      "he": "יוזמות עליונות הכטב״מים של ארה״ב כוללות לעיתים קרובות שיתוף פעולה עם חברות ישראליות המתמחות במערכות הגנה נגד כטב״מים (C-UAS) ובתוכנות טיסה אוטונומיות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://x.com/defense_news/status/2133955024132739334"
+      }
+     ],
+     "geo": {
+      "lat": 38.871,
+      "lng": -77.056,
+      "label_en": "The Pentagon, USA",
+      "label_he": "הפנטגון, ארה״ב"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1800__b1",
+       "name_en": "UAV Strategy",
+       "name_he": "אסטרטגיית כטב״ם",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "program: Drone Dominance · categories: 8 (Elite 8) · authority: US Secretary of Defense · rep_date: 2026-12-18",
+       "specs_he": "תוכנית: עליונות כטב״מים · קטגוריות: 8 (Elite 8) · סמכות: שר ההגנה של ארה״ב · תאריך דיווח: 18/12/2026"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ1UyNpWMAEvq1a.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "Defense Secretary Pete Hegseth outlines the 'Elite 8' drone categories.",
+     "photo_caption_he": "מזכיר ההגנה פיט הגסת׳ מפרט את שמונה קטגוריות הכטב״מים (Elite 8).",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BR",
+     "countryHe": "ברזיל",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Brazil Orders 16 Additional Gripen E Fighters in USD 2.1B Deal",
+      "he": "ברזיל הזמינה 16 מטוסי קרב נוספים מסוג Gripen E בעסקה בשווי 2.1 מיליארד דולר."
+     },
+     "s": {
+      "en": "Brazil has signed a contract amendment with Saab for 16 more Gripen E fighters, bringing its total fleet order to 52 aircraft. The deal is valued at approximately SEK 22.6 billion (USD 2.1 billion).",
+      "he": "ברזיל חתמה על תיקון לחוזה עם חברת Saab עבור 16 מטוסי קרב נוספים מסוג Gripen E, ובכך העלתה את סך ההזמנה ל-52 מטוסים. שווי העסקה מוערך בכ-22.6 מיליארד קרונות שוודיות (2.1 מיליארד דולר)."
+     },
+     "what": {
+      "en": "The new agreement extends deliveries until 2036 and includes significant technology transfer to Brazilian industry. The Gripen E, known as F-39 in Brazil, is the cornerstone of the Brazilian Air Force's modernization program.",
+      "he": "ההסכם החדש מאריך את לוחות הזמנים לאספקה עד שנת 2036 וכולל העברת טכנולוגיה משמעותית לתעשייה הברזילאית. ה-Gripen E, המכונה בברזיל F-39, מהווה את אבן הראשה של תוכנית המודרניזציה של חיל האוויר הברזילאי."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Brazil",
+      "item": "16 Gripen E Fighters",
+      "val": "USD 2.1B",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Saab · buyer: Brazil · item: 16 Gripen E Fighters · val: USD 2.1B · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Brazil · מערכת/פרויקט: 16 Gripen E Fighters · היקף: USD 2.1B · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "This expansion reinforces Saab's long-term partnership with Brazil and secures the Gripen's role as the primary air defense platform for South America's largest military.",
+      "he": "הרחבה זו מחזקת את השותפות ארוכת הטווח של Saab עם ברזיל ומבססת את מעמדו של הגריפן כפלטפורמת ההגנה האווירית העיקרית של הצבא הגדול ביותר בדרום אמריקה."
+     },
+     "israel": {
+      "en": "Israeli firms, including Elbit Systems, provide key avionics and displays for the Brazilian Gripen fleet.",
+      "he": "חברות ישראליות, ובהן אלביט מערכות, מספקות מערכות אוויוניקה ותצוגה מרכזיות עבור צי הגריפן הברזילאי."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/"
+      }
+     ],
+     "geo": {
+      "lat": -15.794,
+      "lng": -47.882,
+      "label_en": "Brasilia, Brazil",
+      "label_he": "ברזיליה, ברזיל"
+     },
+     "systems": [
+      {
+       "name_en": "Gripen E (F-39)",
+       "name_he": "גריפן E",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Mach 2 speed; advanced AESA radar; integrated electronic warfare suite.",
+       "specs_he": "מהירות מאך 2; מכ״ם AESA מתקדם; חליפת לוחמה אלקטרונית משולבת."
+      }
+     ],
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/sweden-brazil-1-scaled-e1780589556778-1024x575.jpeg",
+     "photo_outlet": "Breaking Defense",
+     "photo_credit_en": "Photo: Saab via Breaking Defense",
+     "photo_credit_he": "תמונה: Saab דרך Breaking Defense",
+     "photo_caption_en": "A Brazilian Air Force F-39 Gripen fighter.",
+     "photo_caption_he": "מטוס קרב F-39 גריפן של חיל האוויר הברזילאי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Shipbuilding",
+     "typeHe": "בניית ספינות",
+     "h": {
+      "en": "American Rheinmetall to Build First U.S. Shipyard for GMF140 Frigates",
+      "he": "ריינמטאל ארה״ב תקים מספנה ראשונה בארה״ב עבור פריגטות מסדרת GMF140."
+     },
+     "s": {
+      "en": "American Rheinmetall and Port Tampa Bay have signed an MOU to develop a shipyard in Florida dedicated to the serial production of GMF140-class frigates.",
+      "he": "חברת ריינמטאל ארה״ב ונמל טמפה ביי חתמו על מזכר הבנות להקמת מספנה בפלורידה, שתוקדש לייצור סדרתי של פריגטות מסדרת GMF140."
+     },
+     "what": {
+      "en": "The facility will focus on final assembly, integration, and delivery of the GMF140, a design Rheinmetall is marketing for future U.S. Navy and international requirements. The move marks Rheinmetall's first major foray into U.S. naval shipbuilding.",
+      "he": "המתקן יתמקד בהרכבה סופית, אינטגרציה ומסירה של ה-GMF140 – תכנון שריינמטאל משווקת עבור דרישות עתידיות של הצי האמריקאי ולקוחות בינלאומיים. מהלך זה מסמן את כניסתה המשמעותית הראשונה של ריינמטאל לתחום בניית הספינות עבור הצי האמריקאי."
+     },
+     "figs": {
+      "seller": "American Rheinmetall",
+      "partner": "Port Tampa Bay",
+      "item": "GMF140 Frigate Shipyard",
+      "location": "Tampa, Florida",
+      "rep_date": "2026-12-18",
+      "en": "seller: American Rheinmetall · partner: Port Tampa Bay · item: GMF140 Frigate Shipyard · location: Tampa, Florida · rep_date: 2026-12-18",
+      "he": "ספק: American Rheinmetall · שותף: נמל טמפה ביי · פריט: מספנת פריגטות GMF140 · מיקום: טמפה, פלורידה · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "Establishing a domestic production line is a critical step for foreign defense firms seeking to compete for major U.S. Navy contracts, aligning with 'Buy American' requirements.",
+      "he": "הקמת קו ייצור מקומי היא צעד קריטי עבור חברות ביטחוניות זרות המבקשות להתחרות על חוזים גדולים של הצי האמריקאי, בהתאם לדרישות ה-״Buy American״."
+     },
+     "israel": {
+      "en": "Rheinmetall often collaborates with Israeli firms for sensor and weapon integration on its naval platforms.",
+      "he": "ריינמטאל משתפת פעולה לעיתים קרובות עם חברות ישראליות לצורך שילוב חיישנים ומערכות נשק בפלטפורמות הימיות שלה."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/"
+      }
+     ],
+     "geo": {
+      "lat": 27.9506,
+      "lng": -82.4572,
+      "label_en": "Port Tampa Bay, Florida, USA",
+      "label_he": "נמל טמפה ביי, פלורידה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "GMF140 Frigate",
+       "name_he": "פריגטה GMF140",
+       "manufacturer": "Rheinmetall",
+       "country": "Germany / USA",
+       "category_en": "Guided Missile Frigate",
+       "category_he": "פריגטת טילים מונחים",
+       "specs_en": "Modular design; optimized for multi-domain operations; scalable sensor suite.",
+       "specs_he": "תכנון מודולרי; מותאמת למבצעים רב-זירתיים; חליפת חיישנים ניתנת להרחבה."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Rendering_Shipyard@Rheinemtall.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Rheinmetall via Naval News",
+     "photo_credit_he": "תמונה: ריינמטאל דרך Naval News",
+     "photo_caption_en": "Artist rendering of the GMF140-class frigate.",
+     "photo_caption_he": "הדמיית פריגטה מסדרת GMF140.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Space Defense",
+     "typeHe": "הגנה בחלל",
+     "h": {
+      "en": "Airbus to Build Infrared Missile-Warning Satellites for Bundeswehr",
+      "he": "איירבוס תבנה לווייני התרעה מפני טילים מבוססי אינפרא-אדום עבור הבונדסוור."
+     },
+     "s": {
+      "en": "The German Bundeswehr has awarded Airbus Defence and Space a contract for two geostationary satellites equipped with infrared sensors to detect ballistic missile launches.",
+      "he": "הבונדסוור הגרמני העניק לחטיבת ההגנה והחלל של איירבוס חוזה לשני לוויינים גיאו-סטציונריים המצוידים בחיישני אינפרא-אדום לזיהוי שיגורי טילים בליסטיים."
+     },
+     "what": {
+      "en": "The satellites will provide Germany with an independent space-based early warning capability. The infrared sensors are designed to track the heat signatures of missiles during their boost phase, significantly increasing reaction time for air defense systems.",
+      "he": "הלוויינים יספקו לגרמניה יכולת התרעה מוקדמת עצמאית מבוססת חלל. חיישני האינפרא-אדום נועדו לעקוב אחר חתימות החום של טילים במהלך שלב ההאצה שלהם, ובכך יגדילו משמעותית את זמן התגובה של מערכות ההגנה האווירית."
+     },
+     "figs": {
+      "seller": "Airbus Defence and Space",
+      "buyer": "Germany (Bundeswehr)",
+      "item": "2 Infrared Warning Satellites",
+      "orbit": "Geostationary",
+      "rep_date": "2026-12-18",
+      "en": "seller: Airbus Defence and Space · buyer: Germany (Bundeswehr) · item: 2 Infrared Warning Satellites · orbit: Geostationary · rep_date: 2026-12-18",
+      "he": "ספק: Airbus Defence and Space · רוכש/מפעיל: גרמניה (Bundeswehr) · פריט: 2 לווייני התרעה אינפרא-אדומים · מסלול: גיאוסטציונרי · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "This procurement marks a major step in Germany's strategic autonomy in space and enhances the overall integrated air and missile defense (IAMD) of the European Union.",
+      "he": "רכש זה מהווה צעד משמעותי בביסוס האוטונומיה האסטרטגית של גרמניה בחלל, ומשפר את מערך ההגנה האווירית והטילים המשולב (IAMD) של האיחוד האירופי."
+     },
+     "israel": {
+      "en": "Israel's Arrow 3 system, recently procured by Germany, will likely integrate with these space-based sensors for optimized interception.",
+      "he": "מערכת ״חץ 3״ הישראלית, שנרכשה לאחרונה על ידי גרמניה, צפויה להשתלב עם חיישנים מבוססי-חלל אלו לצורך יירוט אופטימלי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/airbus-wins-bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1800__a1",
+       "name_en": "2 Infrared Warning Satellites",
+       "name_he": "2 Infrared Warning Satellites (הגנה בחלל)",
+       "manufacturer": "Airbus Defence and Space",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: Airbus Defence and Space · buyer: Germany (Bundeswehr) · item: 2 Infrared Warning Satellites · orbit: Geostationary · rep_date: 2026-12-18",
+       "specs_he": "ספק: Airbus Defence and Space · רוכש/מפעיל: גרמניה (Bundeswehr) · פריט: 2 לווייני התרעה אינפרא-אדומים · מסלול: גיאוסטציונרי · תאריך דיווח: 18/12/2026"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Airbus-wins-Bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "R&D",
+     "typeHe": "מחקר ופיתוח",
+     "h": {
+      "en": "India's DRDO Approves 31 New Defense Research Projects",
+      "he": "הודו: ה-DRDO אישר 31 פרויקטי מחקר ביטחוניים חדשים"
+     },
+     "s": {
+      "en": "The 46th Apex Board Meeting of the Soldier Support System Research Board (SSSRB) at DRDO approved 31 research projects to be undertaken by academic institutions across India.",
+      "he": "הישיבה ה-46 של מועצת ה-SSSRB (מועצת המחקר למערכות תמיכה בחייל) ב-DRDO אישרה 31 פרויקטי מחקר שיבוצעו על ידי מוסדות אקדמיים ברחבי הודו."
+     },
+     "what": {
+      "en": "The projects focus on advanced soldier support systems, including materials, sensors, and health monitoring technologies. This initiative aims to leverage domestic academic expertise to accelerate innovation in the Indian defense sector.",
+      "he": "הפרויקטים מתמקדים במערכות תמיכה מתקדמות ללוחם, לרבות חומרים, חיישנים וטכנולוגיות לניטור רפואי. יוזמה זו נועדה למנף את המומחיות האקדמית המקומית כדי להאיץ את החדשנות במגזר הביטחוני ההודי."
+     },
+     "figs": {
+      "agency": "DRDO",
+      "projects_count": "31",
+      "partner": "Academic Institutions",
+      "rep_date": "2026-12-18",
+      "en": "agency: DRDO · projects_count: 31 · partner: Academic Institutions · rep_date: 2026-12-18",
+      "he": "סוכנות: DRDO · מספר פרויקטים: 31 · שותף: מוסדות אקדמיים · תאריך דיווח: 18/12/2026"
+     },
+     "why": {
+      "en": "Strengthening the link between academia and defense is a key pillar of India's 'Atmanirbhar Bharat' (Self-Reliant India) initiative.",
+      "he": "חיזוק הקשר בין האקדמיה למערכת הביטחון הוא נדבך מרכזי ביוזמת ״Atmanirbhar Bharat״ (הודו בהסתמכות עצמית)."
+     },
+     "israel": {
+      "en": "DRDO and Israeli defense firms maintain deep R&D partnerships, particularly in missile defense and sensor technology.",
+      "he": "ה-DRDO וחברות ביטחוניות ישראליות מקיימים שותפויות מו״פ עמוקות, בדגש על תחומי ההגנה מפני טילים וטכנולוגיות חיישנים."
+     },
+     "src": [
+      {
+       "t": "DRDO India",
+       "u": "https://x.com/DRDO_India/status/2133931231024935334"
+      }
+     ],
+     "geo": {
+      "lat": 28.6139,
+      "lng": 77.209,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1800__a2",
+       "name_en": "R&D",
+       "name_he": "מחקר ופיתוח",
+       "manufacturer": "IN",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "agency: DRDO · projects_count: 31 · partner: Academic Institutions · rep_date: 2026-12-18",
+       "specs_he": "סוכנות: DRDO · מספר פרויקטים: 31 · שותף: מוסדות אקדמיים · תאריך דיווח: 18/12/2026"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ0_HOmbwAA_6FQ.jpg",
+     "photo_outlet": "DRDO India",
+     "photo_credit_en": "Photo: DRDO India",
+     "photo_credit_he": "תמונה: DRDO הודו",
+     "photo_caption_en": "The 46th Apex Board Meeting at DRDO Bhawan.",
+     "photo_caption_he": "הישיבה ה-46 של מועצת ה-Apex בבניין ה-DRDO.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-18-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/atmos-scaled-e1797609053393-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "The Elbit Systems ATMOS 155mm self-propelled howitzer.",
+     "caption_he": "תותח מתנייע ATMOS 155 מ״מ מתוצרת אלביט מערכות.",
+     "credit_en": "Photo: Elbit Systems via Breaking Defense",
+     "credit_he": "תמונה: אלביט מערכות דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Elbit ATMOS 155mm truck-mounted howitzer",
+     "context_reason": "The image clearly depicts the ATMOS artillery system, which is the specific subject of the news article.",
+     "dimensions": "1024x577",
+     "local_src": "img/2026-12-18-1800/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZ1UyNpWMAEvq1a.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Defense Secretary Pete Hegseth outlines the 'Elite 8' drone categories.",
+     "caption_he": "מזכיר ההגנה פיט הגסת׳ מפרט את שמונה קטגוריות הכטב״מים (Elite 8).",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Defense Secretary Pete Hegseth speaking at a podium",
+     "context_reason": "The image shows the official mentioned in the story speaking at a relevant industry event, which directly supports the news context.",
+     "dimensions": "675x1200",
+     "local_src": "img/2026-12-18-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/sweden-brazil-1-scaled-e1780589556778-1024x575.jpeg",
+     "outlet": "Breaking Defense",
+     "caption_en": "A Brazilian Air Force F-39 Gripen fighter.",
+     "caption_he": "מטוס קרב F-39 גריפן של חיל האוויר הברזילאי.",
+     "credit_en": "Photo: Saab via Breaking Defense",
+     "credit_he": "תמונה: Saab דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Saab Gripen E fighter jet on display with Brazilian officials",
+     "context_reason": "The image shows a Saab Gripen E fighter jet in front of a Brazilian flag backdrop, directly illustrating the subject of the procurement deal.",
+     "dimensions": "1024x575",
+     "local_src": "img/2026-12-18-1800/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Rendering_Shipyard@Rheinemtall.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Artist rendering of the GMF140-class frigate.",
+     "caption_he": "הדמיית פריגטה מסדרת GMF140.",
+     "credit_en": "Photo: Rheinmetall via Naval News",
+     "credit_he": "תמונה: ריינמטאל דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Architectural rendering of a Rheinmetall shipyard facility",
+     "context_reason": "The image is a direct visual representation of the shipyard facility described in the article's headline and summary.",
+     "dimensions": "1600x893",
+     "local_src": "img/2026-12-18-1800/D1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Airbus-wins-Bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The Bundeswehr has ordered two satellites from Airbus Defence and Space that will use infrared sensors to watch for ballistic missiles from geostationary orbit. Airbus says it will be the first time Germany and Europe have this kind of early-warning capability in operation.",
+     "caption_he": "איירבוס תבנה לווייני התרעה מפני טילים מבוססי אינפרא-אדום עבור הבונדסוור.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Artist rendering of a satellite in orbit",
+     "context_reason": "The image depicts a satellite in orbit, which directly illustrates the subject matter of the article regarding the procurement of infrared missile-warning satellites.",
+     "dimensions": "1200x849",
+     "local_src": "img/2026-12-18-1800/A1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/media/HZ0_HOmbwAA_6FQ.jpg",
+     "outlet": "DRDO India",
+     "caption_en": "The 46th Apex Board Meeting at DRDO Bhawan.",
+     "caption_he": "הישיבה ה-46 של מועצת ה-Apex בבניין ה-DRDO.",
+     "credit_en": "Photo: DRDO India",
+     "credit_he": "תמונה: DRDO הודו",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-18-1800/A2.jpg"
+    }
+   }
+  },
   "2026-12-18-1400": {
    "date": "2026-12-18",
    "slot": "1400",
