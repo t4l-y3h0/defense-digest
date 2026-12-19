@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-18-2200",
+ "updated_at": "2026-12-19-0600",
  "dates": [
+  "2026-12-19-0600",
   "2026-12-18-2200",
   "2026-12-18-1800",
   "2026-12-18-1400",
@@ -13582,6 +13583,246 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-19-0600": {
+   "date": "2026-12-19",
+   "slot": "0600",
+   "wstart": "2026-12-18T20:02:00Z",
+   "wend": "2026-12-19T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "L3Harris breaks ground on USD 1B rocket motor facility to triple munitions output.",
+      "Germany and Raytheon finalize USD 1.9B deal for additional Patriot fire units.",
+      "IDF neutralizes three suspects crossing the 'Yellow Line' in northern Gaza."
+     ],
+     "he": [
+      "חברת L3Harris החלה בבניית מתקן מנועים רקטיים בהשקעה של מיליארד דולר, במטרה לשלש את כושר הייצור של חימושים.",
+      "גרמניה ורייתאון חתמו על עסקה בשווי 1.9 מיליארד דולר לרכש סוללות פטריוט נוספות.",
+      "צה״ל נטרל שלושה חשודים שחצו את ה״קו הצהוב״ בצפון רצועת עזה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Germany and RTX Raytheon Ink USD 1.9 Billion Deal for Patriot Fire Units",
+      "he": "גרמניה ורייתאון חתמו על עסקה בשווי 1.9 מיליארד דולר לרכש סוללות פטריוט."
+     },
+     "s": {
+      "en": "Germany has finalized a USD 1.9 billion contract with Raytheon to procure additional Patriot air defense fire units. This acquisition is part of a broader USD 22.16 billion defense initiative aimed at bolstering German military capabilities by 2039.",
+      "he": "גרמניה חתמה על חוזה בשווי 1.9 מיליארד דולר עם רייתאון לרכש סוללות הגנה אווירית מסוג פטריוט. הרכש הוא חלק מיוזמת ביטחון רחבה יותר בהיקף של 22.16 מיליארד דולר לחיזוק יכולות צבא גרמניה עד שנת 2039."
+     },
+     "what": {
+      "en": "The procurement of new Patriot fire units will enhance Germany's multi-layered air defense architecture. The deal is a cornerstone of the German government's effort to modernize its air defense capabilities amidst the ongoing security challenges in Europe.",
+      "he": "רכש סוללות הפטריוט החדשות ישפר את ארכיטקטורת ההגנה האווירית רב-השכבתית של גרמניה. העסקה מהווה נדבך מרכזי במאמצי הממשלה הגרמנית למודרניזציה של מערך ההגנה האווירית אל מול אתגרי הביטחון באירופה."
+     },
+     "figs": {
+      "seller": "RTX Raytheon",
+      "buyer": "Germany",
+      "item": "Patriot Fire Units",
+      "val": "USD 1.9B",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-19",
+      "en": "seller: RTX Raytheon · buyer: Germany · item: Patriot Fire Units · val: USD 1.9B · deal_date: 2026-12-18 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: RTX Raytheon · רוכש/מפעיל: Germany · מערכת/פרויקט: Patriot Fire Units · היקף: USD 1.9B · תאריך: 2026-12-18 · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "This deal significantly increases the density and reach of NATO's eastern flank air defense, directly addressing the need for advanced interceptors against modern missile threats.",
+      "he": "עסקה זו מגדילה משמעותית את צפיפות וטווח ההגנה האווירית של נאט״ו באגף המזרחי, ומעניקה מענה לצורך במיירטים מתקדמים נגד איומי טילים מודרניים."
+     },
+     "israel": {
+      "en": "The Patriot system remains a critical component of global air defense, with Israeli industry (Rafael/IAI) providing key components and integration expertise for similar systems worldwide.",
+      "he": "מערכת הפטריוט נותרה מרכיב קריטי בהגנה אווירית עולמית, כאשר התעשיות הביטחוניות בישראל (רפאל/תע״א) מספקות רכיבים מרכזיים ומומחיות אינטגרציה למערכות דומות ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.4,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Patriot PAC-3",
+       "name_he": "פטריוט PAC-3",
+       "manufacturer": "Raytheon",
+       "country": "USA",
+       "category_en": "Surface-to-Air Missile System",
+       "category_he": "מערכת טילים קרקע-אוויר",
+       "specs_en": "Advanced hit-to-kill interceptor for ballistic and cruise missiles.",
+       "specs_he": "מיירט מתקדם בשיטת Hit-to-Kill לטילים בליסטיים ושיוט."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "Patriot air defense system deployment.",
+     "photo_caption_he": "פריסת מערכת הגנה אווירית פטריוט.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Munitions Production",
+     "typeHe": "ייצור חימוש",
+     "h": {
+      "en": "L3Harris Breaks Ground on USD 1B Rocket Motor Campus",
+      "he": "L3Harris החלה בבניית מתקן מנועים רקטיים בהשקעה של מיליארד דולר."
+     },
+     "s": {
+      "en": "L3Harris has begun construction on a USD 1 billion expansion of its solid rocket motor campus in Virginia. The facility is designed to triple munitions manufacturing capacity to meet surging military demand.",
+      "he": "חברת L3Harris החלה בבניית הרחבה למתקן המנועים הרקטיים המוצקים שלה בווירג'יניה בהשקעה של מיליארד דולר. המתקן מתוכנן לשלש את כושר ייצור החימוש כדי לענות על הביקוש הצבאי הגובר."
+     },
+     "what": {
+      "en": "The expansion project aims to address critical bottlenecks in the U.S. defense industrial base regarding solid rocket motor production. The new campus will utilize advanced automation to accelerate output for various missile programs.",
+      "he": "פרויקט ההרחבה נועד לטפל בצווארי בקבוק קריטיים בבסיס התעשייתי הביטחוני של ארה״ב בכל הנוגע לייצור מנועים רקטיים מוצקים. המתקן החדש ישתמש באוטומציה מתקדמת כדי להאיץ את התפוקה עבור תוכניות טילים שונות."
+     },
+     "figs": {
+      "seller": "L3Harris",
+      "buyer": "U.S. Department of Defense",
+      "item": "Solid Rocket Motor Production",
+      "val": "USD 1B",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-19",
+      "en": "seller: L3Harris · buyer: U.S. Department of Defense · item: Solid Rocket Motor Production · val: USD 1B · deal_date: 2026-12-18 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: L3Harris · רוכש/מפעיל: משרד ההגנה האמריקאי · מערכת/פרויקט: ייצור מנועים רקטיים מוצקים · היקף: 1 מיליארד דולר · תאריך עסקה: 18/12/2026 · תאריך דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "Solid rocket motors are a critical component for modern precision-guided munitions; increasing domestic production is vital for maintaining strategic stockpiles.",
+      "he": "מנועים רקטיים מוצקים הם מרכיב קריטי בחימוש מונחה מדויק מודרני; הגדלת הייצור המקומי חיונית לשמירה על מלאים אסטרטגיים."
+     },
+     "israel": {
+      "en": "Israel maintains close cooperation with U.S. defense firms on propulsion technology, and this expansion may offer future supply chain opportunities for Israeli-developed missile systems.",
+      "he": "ישראל מקיימת שיתוף פעולה הדוק עם חברות ביטחוניות אמריקאיות בתחום טכנולוגיית ההנעה, והרחבה זו עשויה להציע הזדמנויות בשרשרת האספקה למערכות טילים מתוצרת ישראל."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/"
+      }
+     ],
+     "geo": {
+      "lat": 37.43,
+      "lng": -78.65,
+      "label_en": "Virginia, USA",
+      "label_he": "וירג'יניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Solid Rocket Motor (SRM)",
+       "name_he": "מנוע רקטי מוצק",
+       "manufacturer": "L3Harris",
+       "country": "USA",
+       "category_en": "Missile Propulsion",
+       "category_he": "הנעה רקטית",
+       "specs_en": "High-thrust solid propellant for tactical and strategic missiles.",
+       "specs_he": "דלק מוצק בעל דחף גבוה לטילים טקטיים ואסטרטגיים."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg",
+     "photo_outlet": "Defense News",
+     "photo_credit_en": "Photo: Defense News",
+     "photo_credit_he": "תמונה: Defense News",
+     "photo_caption_en": "L3Harris rocket motor facility groundbreaking.",
+     "photo_caption_he": "טקס הנחת אבן הפינה למתקן המנועים הרקטיים של L3Harris.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 3 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 3 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor German defense spending implementation.",
+     "Track U.S. munitions production ramp-up.",
+     "Observe Gaza border security developments.",
+     "Follow Japan's counterspace strategy updates."
+    ],
+    "he": [
+     "מעקב אחר יישום הוצאות הביטחון של גרמניה.",
+     "מעקב אחר הגברת ייצור החימוש בארה״ב.",
+     "מעקב אחר התפתחויות בביטחון גבול עזה.",
+     "מעקב אחר עדכונים באסטרטגיית החלל של יפן."
+    ]
+   },
+   "edition_key": "2026-12-19-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Patriot air defense system deployment.",
+     "caption_he": "פריסת מערכת הגנה אווירית פטריוט.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Patriot air defense missile system launcher",
+     "context_reason": "The image depicts a Patriot missile launcher, which is the exact military system mentioned in the article headline and summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-19-0600/A1.jpg"
+    },
+    "C1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg",
+     "outlet": "Defense News",
+     "caption_en": "L3Harris rocket motor facility groundbreaking.",
+     "caption_he": "טקס הנחת אבן הפינה למתקן המנועים הרקטיים של L3Harris.",
+     "credit_en": "Photo: Defense News",
+     "credit_he": "תמונה: Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "L3Harris executives at a groundbreaking ceremony for the Virginia Advanced Propulsion Facilities",
+     "context_reason": "The image shows the official groundbreaking ceremony for the specific facility mentioned in the article, including company branding and construction equipment.",
+     "dimensions": "1220x690",
+     "local_src": "img/2026-12-19-0600/C1.jpg"
+    }
+   }
+  },
   "2026-12-18-2200": {
    "date": "2026-12-18",
    "slot": "2200",
@@ -20049,6 +20290,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IDF Online",
        "u": "https://x.com/idfonline/status/2132145584228192618"
+      },
+      {
+       "t": "IDF Online",
+       "u": "https://x.com/idfonline/status/2134032202312696244"
+      },
+      {
+       "t": "Manny Fabian",
+       "u": "https://x.com/manniefabian/status/2134033850770538916"
       }
      ],
      "geo": {
@@ -20079,7 +20328,19 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-19-0600"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "IDF forces identified and engaged three suspects who crossed the security line and approached troops. The suspects were neutralized from the air after failing to heed warnings to distance themselves.",
+      "IDF forces engaged and neutralized three suspects who crossed the security 'Yellow Line' in the Shejaiya area of northern Gaza. The suspects were identified acting in a manner that posed an immediate threat to troops.",
+      "Following identification of the breach, IDF forces operating in the northern Gaza Strip utilized aerial and ground assets to neutralize the threat. The incident occurred in the Shejaiya sector, where troops remain deployed to enforce security protocols."
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
