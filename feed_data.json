@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-19-1800",
+ "updated_at": "2026-12-19-2200",
  "dates": [
+  "2026-12-19-2200",
   "2026-12-19-1800",
   "2026-12-19-1400",
   "2026-12-19-1000",
@@ -13586,6 +13587,675 @@
   }
  ],
  "digests": {
+  "2026-12-19-2200": {
+   "date": "2026-12-19",
+   "slot": "2200",
+   "wstart": "2026-12-19T16:02:00Z",
+   "wend": "2026-12-19T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Romanian F-16 Fighters Intercept and Shoot Down Russian Attack Drone Over National Airspace",
+      "Leonardo Demonstrates Falcon Shield Extended Range C-UAS System Using Flash-No-Frag Ammunition",
+      "Briefly noted: Poland elevates air defense alert level following mass Russian missile and drone launches toward western Ukraine.",
+      "Israeli Air Force Marks 50th Anniversary of Elite 253rd 'Negev' Fighter Squadron"
+     ],
+     "he": [
+      "מטוסי F-16 רומניים יירטו והפילו כטב״ם תקיפה רוסי שחדר למרחב האווירי של המדינה",
+      "לאונרדו מדגימה את מערכת Falcon Shield ER להגנה נגד כטב״מים באמצעות תחמושת קינטית ללא רסס",
+      "בקצרה: פולין העלתה את כוננות מערכות ההגנה האווירית בעקבות מטחי טילים וכטב״מים רוסיים לעבר מערב אוקראינה",
+      "חיל האוויר מציין יובל 50 לטייסת הקרב 253 ״הנגב״: מ״הנשר״ ועד ה״סופה״"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "C-UAS / Air Defense",
+     "typeHe": "הגנה אווירית / יירוט כטב״מים",
+     "h": {
+      "en": "Romanian F-16 Fighters Intercept and Shoot Down Russian Attack Drone Over National Airspace",
+      "he": "מטוסי F-16 רומניים יירטו והפילו כטב״ם תקיפה רוסי שחדר למרחב האווירי של המדינה"
+     },
+     "s": {
+      "en": "Romanian Air Force F-16 Fighting Falcons were scrambled on December 19 to intercept an unidentified aerial target approaching from the east. The aircraft engaged and downed a Russian one-way attack drone after it penetrated Romanian sovereign airspace.",
+      "he": "מטוסי קרב מדגם F-16 של חיל האוויר הרומני הוזנקו ב-19 בדצמבר ליירוט מטרה אווירית בלתי מזוהה שהתקרבה ממזרח. המטוסים יירטו והפילו כטב״ם תקיפה חד-כיווני רוסי לאחר שחדר למרחב האווירי הריבוני של רומניה"
+     },
+     "what": {
+      "en": "Following radar detection of an unauthorized track moving toward eastern Romania from the Black Sea corridor, NATO combined air operations vectored a Quick Reaction Alert (QRA) pair of Romanian Air Force F-16s. Visual identification confirmed the intruder as a Russian Geran-series one-way attack drone, likely off-course during a wider strike wave against Ukrainian river ports. The fighters engaged the platform kinetically, destroying it over Romanian territory without reported ground damage.",
+      "he": "בעקבות זיהוי מכ״ם של נתיב חדירה בלתי מורשה ממסדרון הים השחור לעבר מזרח רומניה, הזניק מערך השליטה האווירית של נאט״ו זוג מטוסי F-16 בכוננות יירוט מיידית (QRA) של חיל האוויר הרומני. זיהוי חזותי אימת כי מדובר בכטב״ם תקיפה חד-כיווני מסדרת 'גראן' (Geran) הרוסית, שסטה ממסלולו במהלך גל תקיפה על נמלי הדנובה באוקראינה. מטוסי הקרב ביצעו יירוט קינטי והפילו את הכלי בשטח רומניה ללא נזק בקרקע"
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "Romanian Air Force",
+      "item": "F-16 Fighting Falcon QRA Intercept",
+      "val": "N/A",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Lockheed Martin · buyer: Romanian Air Force · item: F-16 Fighting Falcon QRA Intercept · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: לוקהיד מרטין · רוכש/מפעיל: חיל האוויר הרומני · מערכת/פרויקט: יירוט מבצעי (QRA) של מטוסי F-16 · תאריך: 19/12/2026 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "This incident marks one of the few confirmed direct kinetic shootdowns of a Russian combat drone over sovereign NATO territory by a member nation's fighter patrol. It underscores tightening rules of engagement (ROE) along the alliance's eastern flank and reinforces pressure on NATO to deploy persistent low-altitude counter-UAS sensor grids along the Danube Delta.",
+      "he": "אירוע זה מהווה את אחד המקרים הבודדים שבהם מטוס קרב של נאט״ו מבצע יירוט קינטי ישיר של כטב״ם קרבי רוסי מעל שטח ריבוני של הברית. הדבר מעיד על החמרת הוראות הפתיחה באש (ROE) לאורך האגף המזרחי ומגביר את הלחץ על נאט״ו לפרוס מערכי גילוי ויירוט כטב״מים (C-UAS) בגובה נמוך לאורך דלתת הדנובה"
+     },
+     "israel": {
+      "en": "Israeli defense manufacturers (IAI, Rafael, Elbit) provide multi-mission radar systems and counter-drone systems deployed across Eastern Europe, highlighting the operational relevance of Israeli low-radar-cross-section tracking algorithms in NATO border defense.",
+      "he": "התעשיות הביטחוניות הישראליות (תע״א, רפאל ואלביט) מספקות מערכי מכ״ם והגנה נגד כטב״מים הפרוסים במזרח אירופה, ומקרה זה ממחיש את הרלוונטיות המבצעית של אלגוריתמי מעקב אחר מטרות בעלות חתימת מכ״ם נמוכה בהגנת גבולות נאט״ו"
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2134358673220661276"
+      }
+     ],
+     "geo": {
+      "lat": 44.4323,
+      "lng": 26.1063,
+      "label_en": "Eastern Romania / Black Sea Coastline",
+      "label_he": "מזרח רומניה / קו חוף הים השחור"
+     },
+     "systems": [
+      {
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 פייטינג פלקון",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "Multirole Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Mach 2 capable, equipped with APG-66/68 radar, AIM-9X / AIM-120 missiles, internal M61A1 Vulcan cannon.",
+       "specs_he": "מהירות מרבית מעל מאך 2, מכ״ם APG-66/68, טילי AIM-9X ו-AIM-120, תותח פנימי M61A1 וולקן 20 מ״מ."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ7D5urWwAAlBNS.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: Romanian MoD via sentdefender",
+     "photo_credit_he": "תמונה: משרד ההגנה הרומני דרך sentdefender",
+     "photo_caption_en": "Romanian Air Force F-16 scrambled on Quick Reaction Alert.",
+     "photo_caption_he": "מטוס F-16 של חיל האוויר הרומני בהזנקת יירוט מיידית",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "C-UAS / Directed Kinetic",
+     "typeHe": "הגנה אווירית / יירוט רחפנים",
+     "h": {
+      "en": "Leonardo Demonstrates Falcon Shield Extended Range C-UAS System Using Flash-No-Frag Ammunition",
+      "he": "לאונרדו מדגימה את מערכת Falcon Shield ER להגנה נגד כטב״מים באמצעות תחמושת קינטית ללא רסס"
+     },
+     "s": {
+      "en": "Defense contractor Leonardo successfully demonstrated its land-based Falcon Shield Extended Range (ER) C-UAS and VSHORAD solution. The live-fire trial eliminated three target drones simultaneously using flash-no-frag programmatic rounds to mitigate collateral damage.",
+      "he": "ענקית הביטחון לאונרדו השלימה בהצלחה ניסוי ירי חי במערכת Falcon Shield ER להגנה אווירית לטווחים קצרים מאוד (VSHORAD). במהלך הניסוי יורטו שלושה כטב״מים בו-זמנית באמצעות תחמושת קינטית נטולת רסס למניעת נזק אגבי"
+     },
+     "what": {
+      "en": "Leonardo conducted a comprehensive live demonstration of its expanded Falcon Shield architecture, incorporating electro-optical tracking, electronic warfare jammers, and remote kinetic weapon stations firing dedicated low-collateral 30mm/40mm ammunition. During the firing sequence, three target drones representing low-slow-small (LSS) threats were engaged and destroyed purely via kinetic shock and flash impulse rather than fragmentation, proving operational feasibility in densely populated civilian or base environments.",
+      "he": "חברת לאונרדו ערכה הדגמה מבצעית מקיפה של ארכיטקטורת Falcon Shield המורחבת, המשלבת גילוי אלקטרו-אופטי, לוחמה אלקטרונית ועמדות נשק קינטיות הנשלטות מרחוק ויורות פגזים נטולי רסס. במהלך הניסוי, שלושה מטרות דימויי כטב״ם קטנים ואיטיים (LSS) הושמדו באמצעות הדף קינטי ומבזק ללא פיזור רסיסים, מה שמוכיח היתכנות מבצעית לפריסה בתוך שטחים עירוניים ובסיסים צבאיים צפופים"
+     },
+     "figs": {
+      "seller": "Leonardo",
+      "buyer": "International Customers / Italian Armed Forces",
+      "item": "Falcon Shield Extended Range C-UAS",
+      "val": "Proprietary R&D Demo",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-19",
+      "en": "seller: Leonardo · buyer: International Customers / Italian Armed Forces · item: Falcon Shield Extended Range C-UAS · val: Proprietary R&D Demo · deal_date: 2026-12-18 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: לאונרדו · רוכש/מפעיל: לקוחות בינלאומיים / הכוחות המזוינים של איטליה · מערכת/פרויקט: מערכת הגנה נגד כטב״מים (C-UAS) מדגם Falcon Shield לטווח מורחב · היקף: הדגמת מו״פ קניינית · תאריך: 18/12/2026 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "As urban drone incursions and asymmetric loitering munition threats surge, militaries and infrastructure operators require kinetic C-UAS effectors that avoid scattering high-velocity steel shrapnel over populated areas. This flash-based defeat mechanism establishes a novel niche between high-power microwaves and conventional anti-air guns.",
+      "he": "עם העלייה באיומי כטב״מים וחימושים משוטטים בסביבה אורבנית, צבאות ומפעילי תשתיות נדרשים לאמצעי יירוט קינטיים שאינם מפזרים רסיסי מתכת במהירות גבוהה מעל אוכלוסייה אזרחית. מנגנון יירוט מבוסס הבזק והדף מייצר גשר מבצעי בין נשק אנרגיה ממוקדת לתותחי נ״מ קונבנציונליים"
+     },
+     "israel": {
+      "en": "Israeli companies such as Rafael (Drone Dome / Typhoon C-UAS) and Elbit (ReDrone) pioneer low-collateral drone interdiction concepts; Leonardo's integration of kinetic non-fragmenting rounds directly benchmarks against Rafael's directed kinetic and laser solutions.",
+      "he": "חברות ישראליות כמו רפאל (Drone Dome ומערכות טייפון) ואלביט (ReDrone) מובילות עולמית בפתרונות סיכול כטב״מים; שילוב תחמושת קינטית נטולת רסס של לאונרדו מתחרה ישירות בפתרונות הקינטיים והלייזריים הישראליים"
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/leonardo-demonstrates-its-falcon-shield-extended-range-land-based-c-uas-vshorad-solution-killing-three-drones-with-only-flash-no-frag-ammunition"
+      }
+     ],
+     "geo": {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "label_en": "Rome, Italy",
+      "label_he": "רומא, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "Falcon Shield ER",
+       "name_he": "פלקון שילד ER",
+       "manufacturer": "Leonardo",
+       "country": "Italy",
+       "category_en": "C-UAS / VSHORAD System",
+       "category_he": "מערכת הגנה אווירית לטווח קצר מאוד ויירוט כטב״מים",
+       "specs_en": "Integrated passive RF sensors, electro-optical director, EW jammer, automated gun turret firing non-fragmentation flash rounds.",
+       "specs_he": "חיישני RF פסיביים, מנהל ירי אלקטרו-אופטי, משבש ל״א, צריח תותח אוטומטי היורה תחמושת הבזק קינטית ללא רסס."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Leonardo-Falcon-Shield-ER_08-300x200.jpg",
+     "photo_outlet": "EDR Magazine",
+     "photo_credit_en": "Photo: Leonardo via EDR Magazine",
+     "photo_credit_he": "תמונה: לאונרדו דרך EDR Magazine",
+     "photo_caption_en": "Leonardo Falcon Shield ER conducting live counter-drone firing trials.",
+     "photo_caption_he": "מערכת Falcon Shield ER של לאונרדו במהלך ניסויי ירי חי ליירוט כטב״מים",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense Alert",
+     "typeHe": "התרעת הגנה אווירית",
+     "h": {
+      "en": "Briefly noted: Poland elevates air defense alert level following mass Russian missile and drone launches toward western Ukraine.",
+      "he": "בקצרה: פולין העלתה את כוננות מערכות ההגנה האווירית בעקבות מטחי טילים וכטב״מים רוסיים לעבר מערב אוקראינה"
+     },
+     "s": {
+      "en": "Poland placed its national and NATO-integrated air defense systems on heightened readiness across the Lublin and Subcarpathian Voivodeships after Russian strategic bombers and drone waves executed strikes in proximity to the Polish border.",
+      "he": "צבא פולין העלה את רמת המוכנות של מערכות ההגנה האווירית במחוזות לובלין ופודקרפצקיה במזרח המדינה, בעקבות זיהוי גלי תקיפה של מפציצים אסטרטגיים וכטב״מים רוסיים בסמוך לגבול"
+     },
+     "what": {
+      "en": "The Operational Command of the Polish Armed Forces activated combat aviation patrols and elevated the readiness of ground-based air defense units, issuing civil safety alerts in eastern border districts amid intense Russian kinetic operations across the border.",
+      "he": "הפיקוד המבצעי של צבא פולין הזניק פטרולי יירוט אוויריים והעלה את דריכות מערכי ההגנה האווירית הקרקעיים, תוך פרסום התרעות התגוננות לאזרחים במחוזות הגבול המזרחיים על רקע פעילות קינטית רוסית עצימה מעבר לגבול."
+     },
+     "figs": {
+      "seller": "Polish Armed Forces",
+      "buyer": "NATO Integrated Air Defense",
+      "item": "Air Defense Alert Readiness Elevation",
+      "val": "Operational Measure",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Polish Armed Forces · buyer: NATO Integrated Air Defense · item: Air Defense Alert Readiness Elevation · val: Operational Measure · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: הכוחות המזוינים של פולין · רוכש/מפעיל: מערך ההגנה האווירית המשולב של נאט״ו · מערכת/פרויקט: העלאת כוננות הגנה אווירית · היקף: צעד מבצעי · תאריך: 19/12/2026 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "The continuous spillover hazard from cruise missile guidance anomalies and low-altitude drone saturation near NATO frontiers maintains high operational friction along Poland's sovereign boundaries.",
+      "he": "הסיכון המתמשך לזליגת אירועים בעקבות כשלים בניווט טילי שיוט ורוויה של כטב״מים בגובה נמוך בקרבת גבולות נאט״ו, משמר חיכוך מבצעי גבוה לאורך גבולה הריבוני של פולין."
+     },
+     "israel": {
+      "en": "Poland operates Israeli-designed Spike missile variants and is integrating cutting-edge sensor integration architectures relevant to Israeli multilayered air and missile defense concepts.",
+      "he": "פולין מפעילה גרסאות של טיל ה״ספייק״ מתוצרת רפאל ומשלבת ארכיטקטורות חיישנים מתקדמות התואמות לתפיסות ההגנה האווירית הרב-שכבתית הישראלית."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2134375871293378833"
+      }
+     ],
+     "geo": {
+      "lat": 51.2465,
+      "lng": 22.5684,
+      "label_en": "Lublin Voivodeship, Poland",
+      "label_he": "מחוז לובלין, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "MIM-104 Patriot / Wisła System",
+       "name_he": "פטריוט / מערכת ויסלה",
+       "manufacturer": "Raytheon / HSW",
+       "country": "USA / Poland",
+       "category_en": "Long-Range Air and Missile Defense",
+       "category_he": "מערכת הגנה אווירית ונגד טילים לטווח ארוך",
+       "specs_en": "IBCS integration, PAC-3 MSE interceptors, phased array radar engagement against air and ballistic targets.",
+       "specs_he": "שילוב במערכת הפיקוד IBCS, מיירטי PAC-3 MSE, מכ״ם מערך מופע ליירוט מטרות אוויריות ובליסטיות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ7TiziXAAE345e.jpg",
+     "photo_outlet": "sentdefender",
+     "photo_credit_en": "Photo: sentdefender",
+     "photo_credit_he": "תמונה: sentdefender",
+     "photo_caption_en": "Polish air defense radar network tracks cross-border kinetic flight corridors.",
+     "photo_caption_he": "מערך המכ״ם של ההגנה האווירית הפולנית עוקב אחר נתיבי טיסה קינטיים החוצים את הגבול.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Fighter Fleet Milestone",
+     "typeHe": "ציוני דרך במערך הקרב",
+     "h": {
+      "en": "Israeli Air Force Marks 50th Anniversary of Elite 253rd 'Negev' Fighter Squadron",
+      "he": "חיל האוויר מציין יובל לטייסת הקרב 253 ״הנגב״: מ״הנשר״ ועד ה״סופה״."
+     },
+     "s": {
+      "en": "The Israeli Air Force is formally marking 50 years since the establishment of the 253rd 'Negev' Squadron, one of the IAF's premier frontline strike units. The squadron has operated four fighter generations throughout its combat history and became the inaugural operational F-16I Sufa unit in 2004.",
+      "he": "חיל האוויר מציין באופן רשמי 50 שנה להקמת טייסת 253 (״טייסת הנגב״), מעמודי התווך של מערך הקרב הישראלי. הטייסת הפעילה לאורך שנותיה ארבעה דורות של מטוסי קרב והפכה בשנת 2004 לטייסת הראשונה שקלטה והפעילה את מטוס ה״סופה״ (F-16I)."
+     },
+     "what": {
+      "en": "IAF leadership and veteran aircrews gathered to commemorate 50 years of continuous operational service for the 253rd Squadron. Originating with the IAI Nesher and Mirage III, transitioning through the Mirage 5 / Nesher and F-16A/B Netz, the squadron absorbed the first customized Lockheed Martin F-16I Sufa aircraft in 2004, outfitted with cutting-edge Israeli avionics, electronic warfare suites, and long-range conformal fuel tanks. The squadron notably produced prominent historic aviators, including Israel's first astronaut, the late Col. Ilan Ramon, and has spearheaded deep-strike missions across regional theaters during the current multi-front war.",
+      "he": "פיקוד חיל האוויר וצוותי אוויר לדורותיהם ציינו 50 שנות פעילות מבצעית רצופה של טייסת 253. מאז הקמתה עם מטוסי ה״נשר״ והמיראז׳, דרך תקופת מטוסי ה״נץ״ (F-16A/B), ועד לקליטת מטוסי ה״סופה״ (F-16I) הראשונים ב-2004 המצוידים במערכות אוויוניקה, לוחמה אלקטרונית ומכלי דלק תצורתיים ישראליים. בין לוחמי הטייסת הבולטים נמנה האסטרונאוט הישראלי הראשון, אל״ם אילן רמון ז״ל, והטייסת מובילה תקיפות עומק בכל זירות הלחימה במלחמה הרב-זירתית הנוכחית."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Israeli Defense Industries",
+      "buyer": "Israeli Air Force",
+      "item": "F-16I Sufa Fleet Operations",
+      "val": "Fleet Strategic Asset",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Lockheed Martin / Israeli Defense Industries · buyer: Israeli Air Force · item: F-16I Sufa Fleet Operations · val: Fleet Strategic Asset · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: לוקהיד מרטין / תעשיות ביטחוניות ישראליות · רוכש/מפעיל: חיל האוויר הישראלי · מערכת/פרויקט: תפעול מערך מטוסי F-16I סופה · היקף: נכס אסטרטגי · תאריך: 19/12/2026 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "The milestone underscores the longevity and unmatched combat adaptation of the IAF's strike backbone. Even as fifth-generation F-35I Adir jets expand, the extensively modified F-16I fleet carries the overwhelming mass of precision standoff ordnance, deep interdiction strikes, and counter-loitering munition interceptions across Lebanon, Gaza, and long-range operational vectors.",
+      "he": "ציון הדרך מדגיש את החיוניות וההתאמה המבצעית הבלתי פוסקת של עמוד השדרה של חיל האוויר. חרף התרחבות מערך מטוסי ה-F-35I ״אדיר״, מערך ה״סופה״ (F-16I) המשודרג נושא בנטל העיקרי של שיגור חימוש מדויק, תקיפות עומק ויירוט חימוש משוטט בגזרות לבנון, עזה ומעגלי פעולה רחוקים."
+     },
+     "israel": {
+      "en": "Direct domestic defense centerpiece: The F-16I Sufa integrates proprietary avionics from Elbit Systems, mission computers, self-protection and EW jammer pods from Rafael, and structure integration by Israel Aerospace Industries.",
+      "he": "ליבת התעשייה הביטחונית הישראלית: מטוסי ה״סופה״ משלבים מערכות אוויוניקה ומחשבי משימה מתוצרת אלביט מערכות, חליפות הגנה עצמית ומערכות ל״א מתוצרת רפאל, והרכבות מבניות של התעשייה האווירית."
+     },
+     "src": [
+      {
+       "t": "IAF Official",
+       "u": "https://x.com/IAFsite/status/2134332850648617251"
+      }
+     ],
+     "geo": {
+      "lat": 31.3361,
+      "lng": 34.6681,
+      "label_en": "Ramon Airbase, Negev, Israel",
+      "label_he": "בסיס רמון, הנגב, ישראל"
+     },
+     "systems": [
+      {
+       "name_en": "F-16I Sufa",
+       "name_he": "F-16I סופה",
+       "manufacturer": "Lockheed Martin / Elbit / Rafael / IAI",
+       "country": "USA / Israel",
+       "category_en": "Advanced Multirole Strike Fighter",
+       "category_he": "מטוס קרב רב-משימתי לתקיפה מדויקת בעומק",
+       "specs_en": "Pratt & Whitney F100-PW-229 engine, conformal fuel tanks extending range beyond 1,500 km, APG-68(V)9 radar, Israeli EW suite and Elbit DASH helmet.",
+       "specs_he": "מנוע F100-PW-229, מכלי דלק תצורתיים (CFT) להארכת טווח מעבר ל-1,500 ק״מ, מכ״ם APG-68(V)9, חליפת ל״א ישראלית וקסדת DASH של אלביט."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ6sahsW4AA9PSg.jpg",
+     "photo_outlet": "IAF Official",
+     "photo_credit_en": "Photo: Israeli Air Force Official",
+     "photo_credit_he": "תמונה: חיל האוויר הישראלי",
+     "photo_caption_en": "IAF 253rd 'Negev' Squadron F-16I Sufa aircraft marks 50 years of continuous air operations.",
+     "photo_caption_he": "מטוס F-16I ״סופה״ של טייסת 253 ״הנגב״ לרגל ציון 50 שנות פעילות מבצעית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Joint Air Power Integration",
+     "typeHe": "אינטגרציית כוח אווירי משותף",
+     "h": {
+      "en": "Nordic Nations Consolidate Combined 250-Fighter Fleet on NATO's Northern Flank",
+      "he": "מדינות סקנדינביה מגבשות צי אווירי משולב של 250 מטוסי קרב באגף הצפוני של נאט״ו."
+     },
+     "s": {
+      "en": "Air commanders from Denmark, Finland, Norway, and Sweden are formalizing a unified Nordic operational air command structure encompassing approximately 250 advanced combat aircraft. The force aggregates F-35A fifth-generation stealth fighters and JAS-39 Gripen aircraft under common tactical datalinks.",
+      "he": "מפקדי חילות האוויר של דנמרק, פינלנד, נורווגיה ושוודיה מגבשים מבנה פיקוד מבצעי אחוד שיכלול כ-250 מטוסי קרב מתקדמים. הכוח ימזג מטוסי חמקן מדור חמישי מסוג F-35A ומטוסי קרב מסוג גריפן (JAS-39) תחת רשתות נתונים טקטיות אחידות."
+     },
+     "what": {
+      "en": "Under the Nordic Air Operations initiative, the four Scandinavian air forces are harmonizing maintenance doctrines, cross-border base access, distributed logistics, and joint command and control protocols. The collective fleet—larger than the frontline fighter fleets of the United Kingdom, France, or Germany individually—allows unified theater-wide air policing, rapid Arctic dispersal from highway runways, and synchronized anti-access/area denial operations against Russian air assets in the High North and Baltic Sea regions.",
+      "he": "במסגרת יוזמת המבצעים האוויריים הנורדית, ארבעת חילות האוויר מתאמים תורות אחזקה, שימוש הדדי בבסיסי פריסה, לוגיסטיקה מבוזרת ופרוטוקולי שליטה ובקרה אחידים. הצי המשותף, הגדול מצי הקרב הסדיר של בריטניה, צרפת או גרמניה בנפרד, מאפשר הגנה אווירית אינטגרטיבית, פיזור כוחות מהיר וביצוע מבצעי שלילת גישה (A2/AD) כנגד כוחות רוסיים באזור הארקטי והים הבלטי."
+     },
+     "figs": {
+      "seller": "Lockheed Martin / Saab",
+      "buyer": "Denmark, Finland, Norway, Sweden",
+      "item": "Nordic Combined Air Force (F-35A / Gripen C/D/E)",
+      "val": "250 Combat Aircraft Coalition",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Lockheed Martin / Saab · buyer: Denmark, Finland, Norway, Sweden · item: Nordic Combined Air Force (F-35A / Gripen C/D/E) · val: 250 Combat Aircraft Coalition · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: לוקהיד מרטין / סאאב · רוכש/מפעיל: דנמרק, פינלנד, נורווגיה, שוודיה · מערכת/פרויקט: קואליציית חיל אוויר נורדי משולב (F-35A / Gripen C/D/E) · היקף: קואליציית 250 מטוסי קרב · תאריך: 19/12/2026 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "By fusing their sensor and weapons data into a single operational picture, the Nordic allies achieve unprecedented strategic depth and deterrence on Russia's Kola Peninsula and Baltic peripheries, eliminating national seams in NATO's northern aerospace surveillance.",
+      "he": "מיזוג נתוני החיישנים ורשתות הירי לתמונת קרב אחת מעניק לבעלות הברית הנורדיות עומק אסטרטגי והרתעה חסרת תקדים מול חצי האי קולה ואזור הים הבלטי, ומבטל נקודות תורפה לאומיות בהגנת המרחב האווירי של נאט״ו."
+     },
+     "israel": {
+      "en": "Israeli airborne electronic warfare suites, Rafael Litening/Reccelite sensor pods, and missile systems are heavily embedded across European air fleets, serving as key technical reference points for multi-platform network interoperability.",
+      "he": "חליפות לוחמה אלקטרונית ומערכי תצפית ואיכון ישראליים, כדוגמת פודי לייטנינג ורקילייט מתוצרת רפאל, מותקנים במטוסי קרב אירופיים רבים ומהווים נקודת ייחוס לשילוביות ברשתות קרב מרובות-פלטפורמות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/nordic-air-power-denmark-finland-norway-and-sweden-forge-a-250-fighter-force-on-natos-northern-flank/"
+      }
+     ],
+     "geo": {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "label_en": "Stockholm, Sweden / Nordic Baltic Rim",
+      "label_he": "שטוקהולם, שוודיה / המרחב הנורדי-בלטי"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II / JAS-39 Gripen E",
+       "name_he": "F-35A לייטנינג 2 / JAS-39 גריפן E",
+       "manufacturer": "Lockheed Martin / Saab",
+       "country": "USA / Sweden",
+       "category_en": "Fifth & 4.5-Generation Combat Aircraft",
+       "category_he": "מטוסי קרב מתקדמים מדור 5 ומדור 4.5",
+       "specs_en": "Stealth low observability, AESA radars (APG-81 / Raven ES-05), Meteor BVR missiles, Link 16 and MADL data-sharing.",
+       "specs_he": "חתימת מכ״ם נמוכה, מכ״מי AESA מתקדמים, טילי אוויר-אוויר מסוג מטאור לטווח מעבר לאופק, תקשורת Link 16 ו-MADL."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/denmark-deploys-f-35-lightning-ii-fighters-as-first-national-contribution-to-natos-arctic-sentry-activity.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Royal Danish Air Force via Defence Industry Europe",
+     "photo_credit_he": "תמונה: חיל האוויר המלכותי הדני דרך Defence Industry Europe",
+     "photo_caption_en": "Nordic allied combat aircraft conducting coordinated airspace maneuvers.",
+     "photo_caption_he": "מטוסי קרב נורדיים בפעילות מבצעית משולבת באגף הצפוני של נאט״ו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C-UAS Jet Procurement",
+     "typeHe": "רכש מטוסי יירוט כטב״מים",
+     "h": {
+      "en": "Ukraine Explores Acquisition of Aero L-39NG Skyfox Jets as Dedicated Drone Hunters",
+      "he": "אוקראינה בוחנת רכש מטוסי L-39NG Skyfox כמטוסי יירוט ייעודיים לכטב״מים."
+     },
+     "s": {
+      "en": "Defense reports indicate Ukraine is advancing plans to procure Czech-made Aero L-39NG Skyfox light attack aircraft to counter ongoing Russian Shahed and Geran drone swarms. The subsonic jets would act as cost-effective kinetic interceptors, preserving frontline fighter flight hours and surface-to-air missile stockpiles.",
+      "he": "דיווחים ביטחוניים מצביעים על כך שאוקראינה מקדמת מגעים לרכש מטוסי תקיפה קלים מדגם L-39NG Skyfox מתוצרת צ׳כיה לטובת יירוט נחילי כטב״מים רוסיים. המטוסים ישמשו כמיירטים קינטיים בעלות הפעלה נמוכה, כדי לחסוך שעות טיסה במטוסי קרב מתקדמים ומלאי טילי קרקע-אוויר יקרים."
+     },
+     "what": {
+      "en": "Faced with nightly waves of dozens of long-range attack drones, the Ukrainian Air Force is exploring lower-cost air interception platforms. The Aero Vodochody L-39NG 'Skyfox,' powered by an efficient Williams International FJ44-4M turbofan engine and equipped with modern Genesys avionics and gun pods/sidewinder missile hardpoints, offers an hourly operating cost a fraction of F-16s or MiG-29s while maintaining superior loiter endurance and speed necessary to catch low-altitude drones before they reach major cities.",
+      "he": "בהתמודדות עם גלי תקיפה ליליים של עשרות כטב״מים ארוכי-טווח, חיל האוויר האוקראיני בוחן פלטפורמות יירוט בעלות נמוכה. מטוס ה-L-39NG 'Skyfox' מתוצרת חברת ארו וודוכודי הצ׳כית, המצויד במנוע טורבו-מניפה יעיל של ויליאמס ובאוויוניקה מודרנית עם יכולת נשיאת פודי תותחים וטילי אוויר-אוויר, מציע עלות שעת טיסה נמוכה משמעותית מזו של מטוסי F-16 או מיג-29, לצד שהייה ממושכת באוויר ומהירות המאפשרת יירוט יעיל של כטב״מים בטרם הגעתם למרכזי אוכלוסייה."
+     },
+     "figs": {
+      "seller": "Aero Vodochody (Czech Republic)",
+      "buyer": "Air Force of Ukraine",
+      "item": "L-39NG Skyfox Light Attack/Trainer Jets",
+      "val": "TBD Tender Framework",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Aero Vodochody (Czech Republic) · buyer: Air Force of Ukraine · item: L-39NG Skyfox Light Attack/Trainer Jets · val: TBD Tender Framework · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "מוכר: Aero Vodochody (צ'כיה) · קונה: חיל האוויר של אוקראינה · פריט: L-39NG Skyfox Light Attack/Trainer Jets · ערך: TBD Tender Framework · תאריך_עסקה: 2026-12-19 · תאריך תשובה: 2026-12-19"
+     },
+     "why": {
+      "en": "Using multi-million dollar Patriot, NASAMS, or IRIS-T interceptors against mass-produced USD 20,000 Shahed drones is economically unsustainable. Deploying specialized light turbofan combat aircraft armed with cannon pods or guided 70mm rockets provides a sustainable layered intercept solution for strategic rear areas.",
+      "he": "שימוש בטילי יירוט בעלות מיליוני דולרים של מערכות פטריוט, נאסאמ״ס או IRIS-T כנגד כטב״מי שאהד זולים אינו בר-קיימא כלכלית. פריסת מטוסי סילון קלים חמושים בתותחים או ברקטות מונחות מהווה פתרון הגנה אווירית רב-שכבתית ובר-קיימא להגנת העורף האסטרטגי."
+     },
+     "israel": {
+      "en": "Israeli companies lead the development of guided 70mm rockets (such as Elbit's GATR) and compact radar/electro-optical targeting pods easily integrated onto light attack aircraft like the L-39NG for drone-hunting roles.",
+      "he": "התעשיות הביטחוניות הישראליות מובילות בפיתוח רקטות מונחות 70 מ״מ (כדוגמת GATR של אלביט) ומערכות תצפית ומכ״ם קומפקטיות הניתנות להתקנה על מטוסי תקיפה קלים מסוג זה למשימות ציד כטב״מים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/l-39ng-skyfox-jets-could-give-ukraine-a-critical-new-russian-drone-hunting-capability"
+      }
+     ],
+     "geo": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "Aero L-39NG Skyfox",
+       "name_he": "ארו L-39NG סקייפוקס",
+       "manufacturer": "Aero Vodochody",
+       "country": "Czech Republic",
+       "category_en": "Light Combat / Advanced Jet Trainer Aircraft",
+       "category_he": "מטוס קרב קל / אימון סילוני מתקדם",
+       "specs_en": "Williams International FJ44-4M engine, 5 hardpoints, up to 1,200 kg payload (gun pods, IR missiles, smart munitions), wet wings.",
+       "specs_he": "מנוע FJ44-4M מתוצרת ויליאמס, 5 נקודות תלייה, כושר נשיאה של עד 1,200 ק״ג (פודי תותחים, טילי א״א, חימוש מדויק), כנפיים בעלות מכלי דלק אינטגרליים."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/11/L39NG.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Deep Strike / Long-Range Missiles",
+     "typeHe": "טילים ארוכי-טווח / תקיפת עומק",
+     "h": {
+      "en": "Germany Decides Against Including France in Anglo-German Long-Range Precision Strike Missile Project",
+      "he": "גרמניה החליטה שלא לצרף את צרפת לפרויקט טילי התקיפה המדויקת ארוכי-הטווח עם בריטניה"
+     },
+     "s": {
+      "en": "Following extensive trilateral discussions, the German Ministry of Defense has formally decided against expanding its joint long-range deep strike missile development initiative with the United Kingdom to include France. The decision cements a strictly bilateral Anglo-German industrial development framework for a next-generation cruise missile with ranges exceeding 1,000 kilometers.",
+      "he": "בתום מגעים ממושכים בין ברלין, לונדון ופריז, משרד ההגנה הגרמני הכריע רשמית שלא להרחיב את פרויקט פיתוח טילי התקיפה המדויקת ארוכי-הטווח עם בריטניה כך שיכלול את צרפת. ההחלטה מעגנת ארכיטקטורה תעשייתית דו-צדדית גרמנית-בריטית בלבד לפיתוח טיל שיוט עתידי לטווח של מעל 1,000 ק״מ."
+     },
+     "what": {
+      "en": "Under the Trinity House Defense Agreement established earlier between Berlin and London, the two nations committed to field a sovereign European deep strike weapon to bridge NATO's severe standoff cruise missile capability gap. France had lobbied vigorously to merge its own Land Cruise Missile (LCM / FMAN/FMC) efforts with the program. However, German defense officials opted to exclude Paris to avoid protracted workshare negotiations, stringent French export control vetoes, and divergence in technical specifications, preserving a streamlined MBDA UK and MBDA Germany industrial pipeline.",
+      "he": "במסגרת הסכם הביטחון 'טריניטי האוס' שנחתם בין ברלין ללונדון, התחייבו שתי המדינות לפתח נשק תקיפת עומק אירופי עצמאי כדי לגשר על פער היכולת החמור של נאט״ו בטילי שיוט. צרפת לחצה למזג לתוך הפרויקט את תוכניות טילי השיוט היבשתיים שלה (LCM). עם זאת, גורמי ביטחון בברלין החליטו להשאיר את צרפת מחוץ לפרויקט במטרה למנוע סחבת בחלוקת עבודה תעשייתית, מגבלות ייצוא צרפתיות ופערים בדרישות הטכניות, תוך התבססות על שיתוף הפעולה הישיר בין חטיבות MBDA בריטניה ו-MBDA גרמניה."
+     },
+     "figs": {
+      "seller": "MBDA UK / MBDA Germany",
+      "buyer": "German Bundeswehr & UK MoD",
+      "item": "Deep Precision Strike Missile Program",
+      "val": "Multi-Billion EUR Joint Development",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: MBDA UK / MBDA Germany · buyer: German Bundeswehr & UK MoD · item: Deep Precision Strike Missile Program · val: Multi-Billion EUR Joint Development · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: MBDA בריטניה / MBDA גרמניה · רוכש/מפעיל: הבונדסוור הגרמני ומשרד ההגנה הבריטי · מערכת/פרויקט: תוכנית טיל תקיפה מדויקת לטווח רחוק · היקף: פיתוח משותף רב-מיליארדי אירו · תאריך: 19/12/2026 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "The strategic exclusion highlights growing friction between Berlin and Paris regarding leadership in European defense-industrial integration. Germany's bilateral alignment with Britain accelerates fielding a conventional deterrent capability capable of striking hardened strategic infrastructure deep inside adversary territory without reliance on U.S. Tomahawk or JASSM-ER export approvals.",
+      "he": "ההחלטה להדיר את פריז חושפת את המתח הגובר בין גרמניה לצרפת על הובלת התעשייה הביטחונית האירופית. הברית הישירה של גרמניה עם בריטניה מאיצה הצטיידות ביכולת הרתעה קונבנציונלית המסוגלת לפגוע בתשתיות אסטרטגיות מבוצרות בעומק שטח האויב, ללא תלות באישורי ייצוא אמריקאיים לטילי טומהוק או JASSM-ER."
+     },
+     "israel": {
+      "en": "Germany's major procurement partnerships with Israeli industries—most notably its historic USD 4.9B missile agreement with Elbit Systems and Arrow 3 integration with IAI—reflect Berlin's pragmatic approach of bypassing slow multinational European consensus in favor of rapid, specialized defense procurement tracks.",
+      "he": "עסקאות הענק של גרמניה עם התעשיות הביטחוניות הישראליות — ובראשן הסכם הרקטות ההיסטורי בסך 4.9 מיליארד דולר עם אלביט מערכות ורכש חץ 3 מהתעשייה האווירית — משקפות את המדיניות הגרמנית העדכנית: עקיפת מנגנונים אירופיים רב-לאומיים מסורבלים לטובת נתיבי רכש ישירים ומהירים."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz",
+       "u": "https://x.com/Fab_Hinz/status/2134337321671815468"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Anglo-German Deep Strike Missile",
+       "name_he": "טיל תקיפת עומק אנגלו-גרמני",
+       "manufacturer": "MBDA UK / MBDA Germany",
+       "country": "Germany / United Kingdom",
+       "category_en": "Ground/Air-Launched Long-Range Cruise Missile",
+       "category_he": "טיל שיוט ארוך-טווח לשיגור יבשתי ואווירי",
+       "specs_en": "Classified low-observable airframe, range >1,000 km, terrain-contour and GPS-denied terminal optical guidance, heavy penetrator warhead.",
+       "specs_he": "מבנה בעל חתימת מכ״ם נמוכה, טווח העולה על 1,000 ק״מ, ניווט עוקב-תוואי-קרקע וראש ביות אופטי חסין חסימות GPS, ראש קרב חודר בונקרים."
+      }
+     ],
+     "photo_url": "",
+     "photo_outlet": "",
+     "photo_credit_en": "",
+     "photo_credit_he": "",
+     "photo_caption_en": "",
+     "photo_caption_he": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-19-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://pbs.twimg.com/media/HZ7D5urWwAAlBNS.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Romanian Air Force F-16 scrambled on Quick Reaction Alert.",
+     "caption_he": "מטוס F-16 של חיל האוויר הרומני בהזנקת יירוט מיידית",
+     "credit_en": "Photo: Romanian MoD via sentdefender",
+     "credit_he": "תמונה: משרד ההגנה הרומני דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Romanian Air Force F-16 Fighting Falcon in flight",
+     "context_reason": "The image shows a Romanian Air Force F-16, which is the exact aircraft system mentioned in the story headline and summary.",
+     "dimensions": "1199x800",
+     "local_src": "img/2026-12-19-2200/A1.jpg"
+    },
+    "A2": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Leonardo-Falcon-Shield-ER_08-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Leonardo Falcon Shield ER conducting live counter-drone firing trials.",
+     "caption_he": "מערכת Falcon Shield ER של לאונרדו במהלך ניסויי ירי חי ליירוט כטב״מים",
+     "credit_en": "Photo: Leonardo via EDR Magazine",
+     "credit_he": "תמונה: לאונרדו דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Leonardo Falcon Shield C-UAS sensor suite tracking a drone",
+     "context_reason": "The image depicts the specific Leonardo Falcon Shield sensor and effector system described in the article, which is directly relevant to the C-UAS demonstration.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-19-2200/A2.jpg"
+    },
+    "A3": {
+     "url": "https://pbs.twimg.com/media/HZ7TiziXAAE345e.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Polish air defense radar network tracks cross-border kinetic flight corridors.",
+     "caption_he": "מערך המכ״ם של ההגנה האווירית הפולנית עוקב אחר נתיבי טיסה קינטיים החוצים את הגבול.",
+     "credit_en": "Photo: sentdefender",
+     "credit_he": "תמונה: sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Polish Government Security Centre (RCB) emergency alert graphic",
+     "context_reason": "The image is an official government emergency alert graphic specifically addressing the air defense readiness situation described in the story, including a map highlighting the affected regions.",
+     "dimensions": "1200x1200",
+     "local_src": "img/2026-12-19-2200/A3.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZ6sahsW4AA9PSg.jpg",
+     "outlet": "IAF Official",
+     "caption_en": "IAF 253rd 'Negev' Squadron F-16I Sufa aircraft marks 50 years of continuous air operations.",
+     "caption_he": "מטוס F-16I ״סופה״ של טייסת 253 ״הנגב״ לרגל ציון 50 שנות פעילות מבצעית.",
+     "credit_en": "Photo: Israeli Air Force Official",
+     "credit_he": "תמונה: חיל האוויר הישראלי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Two F-16 fighter jets in flight at sunset",
+     "context_reason": "The image depicts F-16 fighter aircraft, which are the primary subject of the story regarding the 253rd 'Negev' Squadron's history and its operation of the F-16I Sufa.",
+     "dimensions": "1199x589",
+     "local_src": "img/2026-12-19-2200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/denmark-deploys-f-35-lightning-ii-fighters-as-first-national-contribution-to-natos-arctic-sentry-activity.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Nordic allied combat aircraft conducting coordinated airspace maneuvers.",
+     "caption_he": "מטוסי קרב נורדיים בפעילות מבצעית משולבת באגף הצפוני של נאט״ו.",
+     "credit_en": "Photo: Royal Danish Air Force via Defence Industry Europe",
+     "credit_he": "תמונה: חיל האוויר המלכותי הדני דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Danish F-35A Lightning II fighter aircraft in flight over an Arctic landscape",
+     "context_reason": "The image depicts a Danish F-35A, which is one of the primary aircraft systems mentioned in the story regarding the consolidation of the Nordic fighter fleet.",
+     "dimensions": "751x448",
+     "local_src": "img/2026-12-19-2200/B2.jpg"
+    },
+    "B3": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/11/L39NG.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Aero Vodochody",
+     "caption_he": "אוקראינה בוחנת רכש מטוסי L-39NG Skyfox כמטוסי יירוט ייעודיים לכטב״מים.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aero L-39NG Skyfox trainer/light attack aircraft in flight",
+     "context_reason": "The image depicts the exact aircraft model discussed in the article headline and summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-19-2200/B3.jpg"
+    }
+   }
+  },
   "2026-12-19-1800": {
    "date": "2026-12-19",
    "slot": "1800",
