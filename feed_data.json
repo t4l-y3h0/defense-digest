@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-19-1000",
+ "updated_at": "2026-12-19-1400",
  "dates": [
+  "2026-12-19-1400",
   "2026-12-19-1000",
   "2026-12-19-0600",
   "2026-12-18-2200",
@@ -13584,6 +13585,601 @@
   }
  ],
  "digests": {
+  "2026-12-19-1400": {
+   "date": "2026-12-19",
+   "slot": "1400",
+   "wstart": "2026-12-19T08:02:00Z",
+   "wend": "2026-12-19T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Singapore marks a major milestone with the official rollout of its first F-35B stealth fighter at Lockheed Martin's Fort Worth facility.",
+      "Turkey signals a strategic pivot as the defense minister expresses intent to dispose of Russian-made S-400 air defense systems.",
+      "The U.S. Army prepares for the first operational deployment of the Epirus Leonidas high-power microwave counter-drone system."
+     ],
+     "he": [
+      "סינגפור מציינת אבן דרך משמעותית עם חשיפת מטוס ה-F-35B החמקן הראשון שלה במפעל לוקהיד מרטין בפורט וורת׳.",
+      "טורקיה מאותתת על שינוי אסטרטגי, כאשר שר ההגנה מביע כוונה להיפטר ממערכות ההגנה האווירית הרוסיות מסוג S-400.",
+      "צבא ארה״ב נערך לפריסה מבצעית ראשונה של מערכת ה-Leonidas מבית Epirus, המבוססת על מיקרוגל בעוצמה גבוהה (HPM) להגנה נגד כטב״מים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SG",
+     "countryHe": "סינגפור",
+     "type": "Stealth Fighter",
+     "typeHe": "מטוס קרב חמקן",
+     "h": {
+      "en": "Singapore Unveils First F-35B Stealth Fighter in Texas Rollout",
+      "he": "סינגפור חושפת את מטוס ה-F-35B החמקן הראשון בטקס בטקסס"
+     },
+     "s": {
+      "en": "The Republic of Singapore Air Force (RSAF) officially rolled out its first F-35B Lightning II at Lockheed Martin's Fort Worth facility. The aircraft will be assigned to the 416th Fighter Squadron 'Ghostriders' for initial training and evaluation.",
+      "he": "חיל האוויר של סינגפור (RSAF) חשף רשמית את מטוס ה-F-35B Lightning II הראשון שלו במפעל לוקהיד מרטין בפורט וורת׳. המטוס יוצב בטייסת הקרב 416 'Ghostriders' לצורך אימונים והערכה ראשוניים."
+     },
+     "what": {
+      "en": "The rollout ceremony marks the beginning of Singapore's transition to fifth-generation naval aviation capabilities. The F-35B, known for its short takeoff and vertical landing (STOVL) capability, is part of a larger order intended to replace the RSAF's aging F-16 fleet. Delivery to Singapore is expected by the end of 2026, following a period of pilot and maintainer training in the United States.",
+      "he": "טקס החשיפה מסמן את תחילת המעבר של סינגפור ליכולות תעופה ימית מהדור החמישי. מטוס ה-F-35B, המוכר בזכות יכולת ההמראה הקצרה והנחיתה האנכית (STOVL), הוא חלק מהזמנה רחבה יותר שנועדה להחליף את צי מטוסי ה-F-16 המתיישן של חיל האוויר הסינגפורי. האספקה לסינגפור צפויה עד סוף שנת 2026, לאחר תקופת אימונים של טייסים ואנשי תחזוקה בארה״ב."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "Singapore",
+      "item": "F-35B Lightning II",
+      "val": "USD 2.75B (Estimated for initial batch)",
+      "deal_date": "2020-01-01",
+      "rep_date": "2026-12-19",
+      "en": "seller: Lockheed Martin · buyer: Singapore · item: F-35B Lightning II · val: USD 2.75B (Estimated for initial batch) · deal_date: 2020-01-01 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: לוקהיד מרטין · רוכש/מפעיל: סינגפור · מערכת/פרויקט: F-35B Lightning II · היקף: 2.75 מיליארד דולר (הערכה למנה ראשונית) · תאריך עסקה: 01/01/2020 · תאריך דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "Singapore becomes the first country in Southeast Asia to operate the F-35, significantly altering the regional balance of power and enhancing interoperability with U.S. and allied forces in the Indo-Pacific.",
+      "he": "סינגפור הופכת למדינה הראשונה בדרום-מזרח אסיה המפעילה את ה-F-35, מה שמשנה משמעותית את מאזן הכוחות האזורי ומגביר את יכולת הפעולה המשותפת (Interoperability) עם כוחות ארה״ב ובעלות בריתה באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israel, as a primary operator of the F-35I 'Adir', maintains close defense ties with Singapore; the integration of the F-35 platform in Singapore offers potential for future bilateral training and technical cooperation.",
+      "he": "ישראל, כמפעילה מרכזית של ה-F-35I ׳אדיר׳, מקיימת קשרי ביטחון הדוקים עם סינגפור; שילוב פלטפורמת ה-F-35 בסינגפור פותח פתח לשיתוף פעולה טכני ואימונים דו-צדדיים בעתיד."
+     },
+     "src": [
+      {
+       "t": "National Security Ledger",
+       "u": "https://x.com/NatSecLedger/status/2134242111536931232"
+      }
+     ],
+     "geo": {
+      "lat": 32.77,
+      "lng": -97.44,
+      "label_en": "Fort Worth, Texas, USA",
+      "label_he": "פורט וורת׳, טקסס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-35B Lightning II",
+       "name_he": "F-35B לייטנינג 2",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "STOVL Stealth Fighter",
+       "category_he": "מטוס קרב חמקן בהמראה קצרה ונחיתה אנכית",
+       "specs_en": "Short Take-Off and Vertical Landing (STOVL); integrated sensor suite; internal weapons bays.",
+       "specs_he": "המראה קצרה ונחיתה אנכית (STOVL); חליפת חיישנים משולבת; תאי חימוש פנימיים."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4104.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: Lockheed Martin via Defence Blog",
+     "photo_credit_he": "תמונה: לוקהיד מרטין דרך Defence Blog",
+     "photo_caption_en": "Singapore's first F-35B stealth fighter during the rollout ceremony in Fort Worth.",
+     "photo_caption_he": "מטוס ה-F-35B החמקן הראשון של סינגפור במהלך טקס החשיפה בפורט וורת׳.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "Epirus Leonidas High-Power Microwave System Set for First U.S. Base Deployment",
+      "he": "מערכת המיקרוגל Leonidas של Epirus נערכת לפריסה ראשונה בבסיס צבאי בארה״ב"
+     },
+     "s": {
+      "en": "The Epirus Leonidas high-power microwave (HPM) counter-drone system is making its operational debut at a U.S. military base, providing a scalable solution against drone swarms.",
+      "he": "מערכת ה-Leonidas מבית Epirus, המבוססת על מיקרוגל בעוצמה גבוהה (HPM) להגנה נגד כטב״מים, עורכת בכורה מבצעית בבסיס צבאי בארה״ב ומספקת פתרון מודולרי נגד נחילי כטב״מים."
+     },
+     "what": {
+      "en": "Leonidas uses solid-state HPM technology to disable the electronics of incoming unmanned aerial systems (UAS) without physical projectiles. This deployment follows successful testing by the U.S. Army's Indirect Fire Protection Capability (IFPC) program. The system is designed to create a 'no-fly zone' for drones, capable of engaging multiple targets simultaneously across a wide field of view.",
+      "he": "מערכת ה-Leonidas משתמשת בטכנולוגיית HPM במצב מוצק כדי לנטרל את האלקטרוניקה של כלי טיס בלתי מאוישים (כטב״מים) מתקרבים ללא צורך במיירטים פיזיים. הפריסה מגיעה לאחר ניסויים מוצלחים בתוכנית ה-IFPC של צבא ארה״ב. המערכת תוכננה ליצור ׳אזור אסור לטיסה׳ לכטב״מים, עם יכולת להתמודד עם מספר מטרות במקביל בשדה ראייה רחב."
+     },
+     "figs": {
+      "seller": "Epirus",
+      "buyer": "U.S. Army",
+      "item": "Leonidas HPM System",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Epirus · buyer: U.S. Army · item: Leonidas HPM System · val: Undisclosed · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: Epirus · רוכש/מפעיל: U.S. Army · מערכת/פרויקט: Leonidas HPM System · היקף: Undisclosed · תאריך: 2026-12-19 · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "As drone swarm threats evolve, HPM technology offers a cost-effective, deep-magazine alternative to traditional kinetic interceptors, which are often overwhelmed by high-volume attacks.",
+      "he": "ככל שאיומי נחילי הכטב״מים מתפתחים, טכנולוגיית ה-HPM מציעה חלופה חסכונית ובעלת ׳מחסנית עמוקה׳ למיירטים קינטיים מסורתיים, שלעיתים קרובות קורסים תחת מתקפות בנפח גבוה."
+     },
+     "israel": {
+      "en": "Israeli defense firms like Rafael and IAI are also developing HPM and laser-based C-UAS solutions; the U.S. deployment of Leonidas provides critical operational data for the global C-UAS market.",
+      "he": "חברות ביטחוניות ישראליות כמו רפאל ותע״א מפתחות גם הן פתרונות הגנה נגד כטב״מים (C-UAS) מבוססי HPM ולייזר; הפריסה האמריקאית של Leonidas מספקת נתונים מבצעיים קריטיים לשוק ה-C-UAS העולמי."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment"
+      }
+     ],
+     "geo": {
+      "lat": 34.05,
+      "lng": -118.24,
+      "label_en": "Los Angeles, California (Epirus HQ)",
+      "label_he": "לוס אנג׳לס, קליפורניה (מטה Epirus)"
+     },
+     "systems": [
+      {
+       "name_en": "Leonidas",
+       "name_he": "ליאונידס",
+       "manufacturer": "Epirus",
+       "country": "USA",
+       "category_en": "High-Power Microwave (HPM) C-UAS",
+       "category_he": "מערכת C-UAS מבוססת מיקרוגל בעוצמה גבוהה",
+       "specs_en": "Solid-state HPM; software-defined waveforms; rapid firing rate; multi-target engagement.",
+       "specs_he": "HPM במצב מוצק; צורות גל מוגדרות תוכנה; קצב אש מהיר; תקיפת מטרות מרובות."
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Epirus-Leonidas-deployment.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "photo_credit_en": "Photo: Epirus via The War Zone",
+     "photo_credit_he": "תמונה: Epirus דרך The War Zone",
+     "photo_caption_en": "The Epirus Leonidas HPM system configured for base defense.",
+     "photo_caption_he": "מערכת ה-Leonidas HPM של Epirus בתצורה להגנת בסיסים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TW",
+     "countryHe": "טאיוואן",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "Taiwan's Upgraded Kang Ding-class Frigate Spotted with New Hua Yang VLS",
+      "he": "פריגטה טאיוואנית משודרגת מסדרת Kang Ding נצפתה עם מערכת שיגור אנכי (VLS) חדשה מסוג Hua Yang"
+     },
+     "s": {
+      "en": "An aerial photograph from the 2027 ROC Armed Forces calendar confirms the installation of the Hua Yang vertical launching system (VLS) on the upgraded frigate ROCS Cheng De.",
+      "he": "צילום אוויר מלוח השנה של צבא טאיוואן לשנת 2027 מאשר את התקנת מערכת השיגור האנכי (VLS) מסוג Hua Yang על הפריגטה המשודרגת ROCS Cheng De."
+     },
+     "what": {
+      "en": "The Hua Yang VLS is an 8-cell indigenous system capable of housing up to 32 TC-2N surface-to-air missiles (SAMs). This upgrade significantly enhances the air defense capabilities of the Kang Ding-class (formerly French La Fayette-class), which previously relied on the outdated Sea Chaparral system. The modernization program aims to improve the fleet's survivability against saturation attacks.",
+      "he": "מערכת ה-Hua Yang VLS היא מערכת מקומית בת 8 תאים המסוגלת להכיל עד 32 טילי קרקע-אוויר מסוג TC-2N. שדרוג זה משפר משמעותית את יכולות ההגנה האווירית של סדרת ה-Kang Ding (לשעבר סדרת La Fayette הצרפתית), שהסתמכה בעבר על מערכת ה-Sea Chaparral המיושנת. תוכנית המודרניזציה נועדה לשפר את שרידות הצי מול מתקפות רוויה."
+     },
+     "figs": {
+      "seller": "NCSIST",
+      "buyer": "Taiwan Navy",
+      "item": "Hua Yang VLS / TC-2N Missiles",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: NCSIST · buyer: Taiwan Navy · item: Hua Yang VLS / TC-2N Missiles · val: Undisclosed · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: NCSIST · רוכש/מפעיל: Taiwan Navy · מערכת/פרויקט: Hua Yang VLS / TC-2N Missiles · היקף: Undisclosed · תאריך: 2026-12-19 · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "The integration of modern VLS technology is critical for Taiwan's naval defense strategy, providing a more robust shield against Chinese aerial and missile threats in the Taiwan Strait.",
+      "he": "שילוב טכנולוגיית VLS מודרנית הוא קריטי לאסטרטגיית ההגנה הימית של טאיוואן, ומספק מענה איתן יותר מול איומי האוויר והטילים הסיניים במצר טאיוואן."
+     },
+     "israel": {
+      "en": "Taiwan often looks to Israeli naval defense concepts, such as multi-layered missile defense, for its own modernization efforts; the TC-2N shares tactical similarities with Israel's Barak family of missiles.",
+      "he": "טאיוואן בוחנת לעיתים קרובות תפיסות הגנה ימית ישראליות, כגון הגנה אווירית רב-שכבתית, כחלק ממאמצי המודרניזציה שלה; ה-TC-2N חולק מאפיינים טקטיים דומים לאלו של משפחת טילי ה״ברק״ הישראלית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/"
+      }
+     ],
+     "geo": {
+      "lat": 22.62,
+      "lng": 120.26,
+      "label_en": "Kaohsiung Naval Base, Taiwan",
+      "label_he": "בסיס חיל הים קאושיונג, טאיוואן"
+     },
+     "systems": [
+      {
+       "name_en": "Hua Yang VLS",
+       "name_he": "הואה יאנג VLS",
+       "manufacturer": "NCSIST",
+       "country": "Taiwan",
+       "category_en": "Vertical Launching System",
+       "category_he": "מערכת שיגור אנכי",
+       "specs_en": "8-cell configuration; quad-packed TC-2N missiles; cold-launch capability.",
+       "specs_he": "תצורה של 8 תאים; אריזה מרובעת של טילי TC-2N; יכולת שיגור קר."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Kang-Ding-class-frigate-Chengde-PFG-1208-with-the-new-VLS-installed.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: ROC Armed Forces via Naval News",
+     "photo_credit_he": "תמונה: צבא טאיוואן דרך Naval News",
+     "photo_caption_en": "Aerial view of ROCS Cheng De showing the newly installed Hua Yang VLS cells.",
+     "photo_caption_he": "מבט מהאוויר על ה-ROCS Cheng De, המציג את תאי השיגור האנכיים (VLS) מסוג Hua Yang שהותקנו לאחרונה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "Kraken Technology Group Opens First U.S. Factory for Uncrewed Surface Vessels",
+      "he": "קבוצת Kraken Technology פותחת מפעל ראשון בארה״ב לייצור כלי שיט בלתי מאוישים (כשב״מים)"
+     },
+     "s": {
+      "en": "Kraken Technology Group has inaugurated its first U.S. manufacturing facility in Florida, aimed at scaling the production of uncrewed surface vessels (USVs) for defense and commercial use.",
+      "he": "קבוצת Kraken Technology חנכה בפלורידה את מתקן הייצור הראשון שלה בארה״ב, במטרה להגדיל את קצב הייצור של כלי שיט בלתי מאוישים (כשב״מים) לשימושים ביטחוניים ומסחריים."
+     },
+     "what": {
+      "en": "The new facility is designed to produce up to 1,000 USVs annually. Kraken's portfolio includes high-speed, autonomous platforms capable of surveillance, electronic warfare, and strike missions. The expansion into the U.S. market is driven by increasing demand from the U.S. Navy and international partners for low-cost, attritable maritime systems.",
+      "he": "המתקן החדש מיועד לייצור של עד 1,000 כשב״מים בשנה. סל המוצרים של Kraken כולל פלטפורמות אוטונומיות מהירות למשימות איסוף מודיעין, לוחמה אלקטרונית (ל״א) ותקיפה. ההתרחבות לשוק האמריקאי נובעת מהביקוש הגובר של צי ארה״ב ושותפים בינלאומיים למערכות ימיות זולות ומתכלות (attritable)."
+     },
+     "figs": {
+      "seller": "Kraken Technology Group",
+      "buyer": "U.S. Navy / Commercial",
+      "item": "USV Manufacturing Facility",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-19",
+      "en": "seller: Kraken Technology Group · buyer: U.S. Navy / Commercial · item: USV Manufacturing Facility · val: Undisclosed · deal_date: 2026-12-18 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: Kraken Technology Group · רוכש/מפעיל: צי ארה״ב / מסחרי · מערכת/פרויקט: מתקן ייצור לכלי שיט בלתי מאוישים (כשב״ם) · היקף: לא פורסם · תאריך עסקה: 18/12/2026 · תאריך דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "The establishment of domestic USV production capacity is a key component of the Pentagon's Replicator initiative, which seeks to field thousands of autonomous systems to counter near-peer adversaries.",
+      "he": "הקמת יכולת ייצור מקומית לכשב״מים היא מרכיב מפתח ביוזמת ה-Replicator של הפנטגון, השואפת להצטייד באלפי מערכות אוטונומיות כדי להתמודד עם יריבים שווי-כוח."
+     },
+     "israel": {
+      "en": "Israel is a pioneer in USV technology (e.g., Elbit's Seagull); Kraken's expansion reflects the global trend toward autonomous naval warfare where Israeli firms are key competitors.",
+      "he": "ישראל היא חלוצה בטכנולוגיית כשב״מים (כדוגמת ה-Seagull של אלביט); ההתרחבות של Kraken משקפת את המגמה העולמית לעבר לוחמה ימית אוטונומית, תחום שבו חברות ישראליות מהוות שחקניות מפתח."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/18/kraken-us-drone-boat-factory/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/kraken-technology-group-opens-first-u-s-factory-in-florida-to-scale-uncrewed-vessel-output-toward-1000-a-year/"
+      }
+     ],
+     "geo": {
+      "lat": 27.95,
+      "lng": -82.45,
+      "label_en": "Tampa, Florida, USA",
+      "label_he": "טמפה, פלורידה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Kraken USV Platforms",
+       "name_he": "פלטפורמות כשב״ם Kraken",
+       "manufacturer": "Kraken Technology Group",
+       "country": "UK / USA",
+       "category_en": "Uncrewed Surface Vessel (USV)",
+       "category_he": "כלי שיט בלתי מאויש (כשב״ם)",
+       "specs_en": "High-speed hull designs; modular payload bays; autonomous navigation suite.",
+       "specs_he": "עיצובי גוף למהירות גבוהה; תאי מטען מודולריים; חליפת ניווט אוטונומית."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Kraken-Technology-Group-opens-first-U.S.-factory-in-Florida-to-scale-uncrewed-vessel-output-toward-1000-a-year-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Kraken Technology Group via Defence Industry Europe",
+     "photo_credit_he": "תמונה: Kraken Technology Group דרך Defence Industry Europe",
+     "photo_caption_en": "Kraken's new manufacturing facility in Florida dedicated to USV production.",
+     "photo_caption_he": "מתקן הייצור החדש של Kraken בפלורידה, המיועד לייצור כשב״מים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-Terrorism",
+     "typeHe": "לוחמה בטרור",
+     "h": {
+      "en": "IDF Bolsters West Bank Presence Following Shin Bet Alert of 'Complex' Attack",
+      "he": "צה״ל מתגבר כוחות ביהודה ושומרון בעקבות התרעת שב״כ על פיגוע ״מורכב״"
+     },
+     "s": {
+      "en": "The IDF has increased troop deployments across the West Bank after intelligence from the Shin Bet and Unit 8200 warned of an imminent and complex terror attack.",
+      "he": "צה״ל עיבה את פריסת הכוחות ביהודה ושומרון, לאחר שמידע מודיעיני מהשב״כ ומיחידה 8200 התריע על כוונה להוציא אל הפועל פיגוע טרור מורכב בטווח הזמן המיידי."
+     },
+     "tier": "brief",
+     "src": [
+      {
+       "t": "Emanuel Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2134256894374015322"
+      },
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2134250522014032026"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 31.9526,
+      "lng": 35.0077,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1400__c3",
+       "name_en": "Counter-Terrorism",
+       "name_he": "לוחמה בטרור",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "Ukraine Targets Kerch Bridge Rail Span in Fourth Attack This Month",
+      "he": "אוקראינה תקפה את קטע הרכבת בגשר קרץ׳; זוהי התקיפה הרביעית החודש"
+     },
+     "s": {
+      "en": "Ukrainian forces launched another strike against the railway section of the Kerch Bridge, the only remaining functional span connecting Russia to occupied Crimea.",
+      "he": "כוחות אוקראיניים תקפו פעם נוספת את מסילת הרכבת בגשר קרץ', המקטע השמיש האחרון שנותר המחבר בין רוסיה לחצי האי קרים הכבוש."
+     },
+     "tier": "brief",
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Kerch-Bridge-satellite.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 50.5136,
+      "lng": 30.3578,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1400__c4",
+       "name_en": "Strategic Strike",
+       "name_he": "תקיפה אסטרטגית",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 2 briefly noted.",
+     "Country focus: Singapore (B1), Turkey (A1), Croatia (C1), Latvia (C2)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: סינגפור (B1), טורקיה (A1), קרואטיה (C1), לטביה (C2)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Turkish negotiations with the U.S. regarding the return to the F-35 program.",
+     "Operational performance of the Epirus Leonidas system in its first base deployment.",
+     "Further Ukrainian attempts to completely sever the Kerch Bridge logistics link.",
+     "Integration progress of the Hua Yang VLS on additional Taiwanese Kang Ding-class frigates."
+    ],
+    "he": [
+     "משא ומתן טורקי עם ארה״ב בנוגע לחזרה לתוכנית ה-F-35.",
+     "ביצועים מבצעיים של מערכת ה-Leonidas בפריסת הבסיס הראשונה שלה.",
+     "ניסיונות אוקראיניים נוספים לנתק לחלוטין את הקשר הלוגיסטי של גשר קרץ׳.",
+     "התקדמות שילוב מערכת ה-Hua Yang VLS בפריגטות נוספות מסדרת Kang Ding הטאיוואנית."
+    ]
+   },
+   "edition_key": "2026-12-19-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4104.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Singapore's first F-35B stealth fighter during the rollout ceremony in Fort Worth.",
+     "caption_he": "מטוס ה-F-35B החמקן הראשון של סינגפור במהלך טקס החשיפה בפורט וורת׳.",
+     "credit_en": "Photo: Lockheed Martin via Defence Blog",
+     "credit_he": "תמונה: לוקהיד מרטין דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35B Lightning II stealth fighter at a hangar rollout ceremony",
+     "context_reason": "The image depicts an F-35B aircraft in a formal indoor rollout setting, which directly matches the story context of the Singapore F-35B unveiling.",
+     "dimensions": "1400x934",
+     "local_src": "img/2026-12-19-1400/B1.jpg"
+    },
+    "A2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Epirus-Leonidas-deployment.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "The Epirus Leonidas HPM system configured for base defense.",
+     "caption_he": "מערכת ה-Leonidas HPM של Epirus בתצורה להגנת בסיסים.",
+     "credit_en": "Photo: Epirus via The War Zone",
+     "credit_he": "צילום: Epirus, באדיבות The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Epirus Leonidas high-power microwave system",
+     "context_reason": "The image clearly depicts the Epirus Leonidas HPM system, which is the specific subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-19-1400/A2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Kang-Ding-class-frigate-Chengde-PFG-1208-with-the-new-VLS-installed.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Aerial view of ROCS Cheng De showing the newly installed Hua Yang VLS cells.",
+     "caption_he": "מבט מהאוויר על ה-ROCS Cheng De, המציג את תאי השיגור האנכיים (VLS) מסוג Hua Yang שהותקנו לאחרונה.",
+     "credit_en": "Photo: ROC Armed Forces via Naval News",
+     "credit_he": "תמונה: צבא טאיוואן דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial view of a Kang Ding-class frigate at sea",
+     "context_reason": "The image clearly shows the naval vessel described in the headline, providing visual confirmation of the platform discussed in the article.",
+     "dimensions": "1512x986",
+     "local_src": "img/2026-12-19-1400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Kraken-Technology-Group-opens-first-U.S.-factory-in-Florida-to-scale-uncrewed-vessel-output-toward-1000-a-year-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Kraken's new manufacturing facility in Florida dedicated to USV production.",
+     "caption_he": "מתקן הייצור החדש של Kraken בפלורידה, המיועד לייצור כשב״מים.",
+     "credit_en": "Photo: Kraken Technology Group via Defence Industry Europe",
+     "credit_he": "צילום: קראקן טכנולוג׳י גרופ באמצעות דיפנס אינדסטרי יורופ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial view of an industrial manufacturing facility",
+     "context_reason": "The image shows the industrial facility in Florida where Kraken Technology Group is establishing its U.S. manufacturing operations for uncrewed surface vessels.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-19-1400/D2.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/slovakia-signs-major-ammunition-framework-deal-as-zvs-targets-eu-supply-through-safe-programme-1.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "155mm artillery shells ready for transport.",
+     "caption_he": "פגזי ארטילריה בקוטר 155 מ״מ מוכנים לשינוע.",
+     "credit_en": "Photo: Latvian MoD",
+     "credit_he": "תמונה: משרד ההגנה הלטבי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Soldier handling a 155mm artillery shell",
+     "context_reason": "The image directly depicts a soldier handling a 155mm artillery shell, which is the exact subject matter of the ammunition procurement deal described in the article.",
+     "dimensions": "900x517",
+     "local_src": "img/2026-12-19-1400/C2.jpg"
+    },
+    "C4": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Kerch-Bridge-satellite.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+     "caption_he": "אוקראינה תקפה את קטע הרכבת בגשר קרץ׳; זוהי התקיפה הרביעית החודש",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery of the Kerch Bridge",
+     "context_reason": "The image shows a satellite view of the Kerch Bridge, which is the direct subject of the news story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-19-1400/C4.jpg"
+    }
+   }
+  },
   "2026-12-19-1000": {
    "date": "2026-12-19",
    "slot": "1000",
@@ -15541,6 +16137,10 @@
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/bundeswehr-ruft-bei-rheinmetall-155mm-artilleriemunition-ab/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/latvia-joins-slovak-ammunition-framework-deal-and-places-nearly-e160-million-delivery-order/"
       }
      ],
      "geo": {
@@ -15570,7 +16170,30 @@
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-19-1400"
+     ],
+     "_all_countries": [
+      "de",
+      "lv"
+     ],
+     "_merged_facts": [
+      "The German Bundeswehr has placed a major call-off order for DM141 artillery shells under an existing framework agreement.",
+      "Latvia has signed onto a Slovak-led framework agreement for 155mm artillery ammunition, placing an initial order worth nearly EUR 160 million.",
+      "The deal covers the procurement of 155mm shells and related components to bolster Latvia's national defense reserves and support ongoing military aid to Ukraine. This collaborative procurement model aims to lower costs and ensure supply chain stability across "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Latvia Joins Slovak Ammunition Framework with EUR 160M Order",
+        "he": "לטביה מצטרפת להסכם המסגרת הסלווקי להצטיידות בתחמושת עם הזמנה בשווי 160 מיליון אירו"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-19-1400"
+      }
+     ]
     },
     {
      "id": "D2",
