@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-19-0600",
+ "updated_at": "2026-12-19-1000",
  "dates": [
+  "2026-12-19-1000",
   "2026-12-19-0600",
   "2026-12-18-2200",
   "2026-12-18-1800",
@@ -13583,6 +13584,254 @@
   }
  ],
  "digests": {
+  "2026-12-19-1000": {
+   "date": "2026-12-19",
+   "slot": "1000",
+   "wstart": "2026-12-19T04:02:00Z",
+   "wend": "2026-12-19T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Singapore's First F-35B Stealth Fighter Rolls Out in Texas",
+      "U.S. Army Awards DZYNE Technologies USD 500M Counter-Drone Contract",
+      "Boeing Completes Dedicated MQ-28 Ghost Bat Factory in Australia",
+      "Italy Orders Two New Spy Ships from Fincantieri and Leonardo"
+     ],
+     "he": [
+      "מטוס ה-F-35B החמקן הראשון של סינגפור יצא מפס הייצור בטקסס",
+      "צבא ארה״ב העניק ל-DZYNE Technologies חוזה בסך 500 מיליון דולר למערכות הגנה נגד כטב״מים",
+      "בואינג השלימה את הקמת המפעל הייעודי ל-MQ-28 Ghost Bat באוסטרליה",
+      "איטליה הזמינה שתי ספינות ביון חדשות מ-Fincantieri ו-Leonardo"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Collaborative Combat Aircraft",
+     "typeHe": "כלי טיס קרבי שיתופי (CCA)",
+     "h": {
+      "en": "Boeing Completes Dedicated MQ-28 Ghost Bat Factory in Australia",
+      "he": "בואינג השלימה את הקמת המפעל הייעודי ל-MQ-28 Ghost Bat באוסטרליה"
+     },
+     "s": {
+      "en": "Boeing has finished construction of its first dedicated MQ-28 production facility in Toowoomba, Queensland. Serial production of the 'Loyal Wingman' drone is expected to begin in early 2027.",
+      "he": "בואינג סיימה את בניית מפעל הייצור הייעודי הראשון שלה עבור ה-MQ-28 בטוומבה, קווינסלנד. ייצור סדרתי של כטב״ם ה-'Loyal Wingman' צפוי להתחיל בתחילת 2027."
+     },
+     "what": {
+      "en": "Boeing Australia announced the completion of its new manufacturing facility in Toowoomba, Queensland, specifically designed for the MQ-28 Ghost Bat. This marks the first time in over 50 years that a military combat aircraft will be serially produced in Australia. The facility will utilize advanced robotics and digital engineering to scale production for the Royal Australian Air Force and potential international customers, including the U.S. Air Force.",
+      "he": "בואינג אוסטרליה הודיעה על השלמת מפעל הייצור החדש שלה בטוומבה, קווינסלנד, שתוכנן במיוחד עבור ה-MQ-28 Ghost Bat. זוהי הפעם הראשונה מזה למעלה מ-50 שנה שמטוס קרב צבאי ייוצר בייצור סדרתי באוסטרליה. המפעל ישתמש ברובוטיקה מתקדמת ובהנדסה דיגיטלית כדי להרחיב את הייצור עבור חיל האוויר המלכותי האוסטרלי ולקוחות בינלאומיים פוטנציאליים, כולל חיל האוויר האמריקאי."
+     },
+     "figs": {
+      "seller": "Boeing Australia",
+      "buyer": "RAAF / International",
+      "item": "MQ-28 Ghost Bat Production Facility",
+      "val": "Not disclosed",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: Boeing Australia · buyer: RAAF / International · item: MQ-28 Ghost Bat Production Facility · val: Not disclosed · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: בואינג אוסטרליה · רוכש/מפעיל: חיל האוויר המלכותי האוסטרלי (RAAF) / בינלאומי · מערכת/פרויקט: מתקן ייצור לכטב״ם ליווי קרבי MQ-28 Ghost Bat · היקף: לא פורסם · תאריך עסקה: 19/12/2026 · תאריך דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "The completion of the factory transitions the MQ-28 from a developmental prototype to a production-ready platform. It secures Australia's role as a global hub for autonomous combat aircraft technology and provides a scalable solution for the growing demand for Collaborative Combat Aircraft (CCA).",
+      "he": "השלמת המפעל מעבירה את ה-MQ-28 משלב של אב-טיפוס פיתוחי לפלטפורמה מוכנה לייצור. היא מבטיחה את תפקידה של אוסטרליה כמרכז עולמי לטכנולוגיית כלי טיס קרביים אוטונומיים ומספקת פתרון הניתן להרחבה עבור הביקוש הגובר לכלי טיס קרביים שיתופיים (CCA)."
+     },
+     "israel": {
+      "en": "Israel is a global leader in autonomous systems; the development of CCAs like the Ghost Bat is closely watched by the IAF and Israeli industry (IAI, Elbit) as they develop their own next-generation 'loyal wingman' concepts to support manned fighters.",
+      "he": "ישראל היא מובילה עולמית במערכות אוטונומיות; פיתוח כלי טיס קרביים שיתופיים (CCA) כמו ה-Ghost Bat נמצא תחת מעקב צמוד של חיל האוויר הישראלי והתעשיות הביטחוניות (תע״א, אלביט) בעודן מפתחות מושגי 'כטב״ם ליווי קרבי' מהדור הבא לתמיכה במטוסי קרב מאוישים."
+     },
+     "src": [
+      {
+       "t": "Boeing says Australian MQ-28 Ghost Bat factory is complete, with production to start in early 2027",
+       "u": "https://defence-industry.eu/boeing-says-australian-mq-28-ghost-bat-factory-is-complete-with-production-to-start-in-early-2027/"
+      }
+     ],
+     "geo": {
+      "lat": -27.56,
+      "lng": 151.95,
+      "label_en": "Toowoomba, Queensland, Australia",
+      "label_he": "טוומבה, קווינסלנד, אוסטרליה"
+     },
+     "systems": [
+      {
+       "name_en": "MQ-28 Ghost Bat",
+       "name_he": "MQ-28 גוסט באט",
+       "manufacturer": "Boeing Australia",
+       "country": "Australia",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כלי טיס קרבי שיתופי (CCA)",
+       "specs_en": "Autonomous 'Loyal Wingman'; modular nose for various payloads; range >3,700 km.",
+       "specs_he": "מטוס ליווי אוטונומי; חרטום מודולרי למטענים ייעודיים שונים; טווח מעל 3,700 ק״מ."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-Australian-MQ-28-Ghost-Bat-factory-is-complete-with-production-to-start-in-early-2027-02.jpeg",
+     "photo_outlet": "Boeing says Australian MQ-28 Ghost Bat factory is complete, with production to start in early 2027",
+     "photo_credit_en": "Photo: Boeing via Defence Industry Europe",
+     "photo_credit_he": "תמונה: בואינג דרך Defence Industry Europe",
+     "photo_caption_en": "The MQ-28 Ghost Bat will be the first combat aircraft produced in Australia in decades.",
+     "photo_caption_he": "ה-MQ-28 Ghost Bat יהיה מטוס הקרב הראשון שייוצר בייצור סדרתי באוסטרליה מזה עשורים.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-01-1200",
+      "id": "B2",
+      "uid": "2026-12-01-1200__B2",
+      "date": "2026-12-01",
+      "h": {
+       "en": "Boeing MQ-28 Ghost Bat Completes Autonomous Ground-Attack Weapon Engagement",
+       "he": "ה-MQ-28 Ghost Bat של בואינג משלים תקיפת קרקע אוטונומית באמצעות חישוק נשק מדויק"
+      },
+      "prev_summary": {
+       "en": "Boeing's MQ-28 Ghost Bat drone successfully demonstrated autonomous air-to-ground strike capabilities using a Small Diameter Bomb.",
+       "he": "כטב״ם ה-MQ-28 ״גוסט באט״ של בואינג ביצע בהצלחה תקיפה אוטונומית מהאוויר לקרקע באמצעות פצצת SDB."
+      },
+      "new_info": {
+       "en": "Boeing completed its first dedicated MQ-28 production facility in Australia, with serial production expected to start in early 2027.",
+       "he": "בואינג השלימה את הקמת מפעל הייצור הייעודי הראשון ל-MQ-28 באוסטרליה, לקראת תחילת ייצור סדרתי בראשית 2027."
+      }
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Spy Ship",
+     "typeHe": "ספינת ביון",
+     "h": {
+      "en": "Italy Orders Two New Spy Ships from Fincantieri and Leonardo",
+      "he": "איטליה הזמינה שתי ספינות ביון חדשות מ-Fincantieri ו-Leonardo"
+     },
+     "s": {
+      "en": "Fincantieri and Leonardo will design and build up to two new AGS (Auxiliary General Intelligence) vessels for the Italian Navy in a deal worth EUR 1.1 billion.",
+      "he": "Fincantieri ו-Leonardo יתכננו ויבנו עד שתי ספינות AGS (ביון כללי) חדשות עבור הצי האיטלקי בעסקה בשווי 1.1 מיליארד אירו."
+     },
+     "what": {
+      "en": "The Italian Ministry of Defence has awarded a contract to Orizzonte Sistemi Navali (a joint venture between Fincantieri and Leonardo) for the development and construction of two new intelligence-gathering vessels. These AGS ships will replace the aging 'Elettra' and will be equipped with advanced electronic surveillance (SIGINT/ELINT) and underwater monitoring systems. The vessels will be built at Fincantieri's Castellammare di Stabia shipyard.",
+      "he": "משרד ההגנה האיטלקי העניק חוזה ל-Orizzonte Sistemi Navali (מיזם משותף של Fincantieri ו-Leonardo) לפיתוח ובנייה של שתי ספינות חדשות לאיסוף מודיעין. ספינות ה-AGS הללו יחליפו את ה-'Elettra' המתיישנת ויצוידו במערכות מעקב אלקטרוניות מתקדמות (SIGINT/ELINT) ומערכות ניטור תת-ימיות. הספינות ייבנו במספנת Castellammare di Stabia של Fincantieri."
+     },
+     "figs": {
+      "seller": "Fincantieri / Leonardo",
+      "buyer": "Italian Navy",
+      "item": "2 AGS Intelligence Vessels",
+      "val": "EUR 1.1B",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-18",
+      "en": "seller: Fincantieri / Leonardo · buyer: Italian Navy · item: 2 AGS Intelligence Vessels · val: EUR 1.1B · deal_date: 2026-12-18 · rep_date: 2026-12-18",
+      "he": "יצרן/ספק: Fincantieri / Leonardo · רוכש/מפעיל: Italian Navy · מערכת/פרויקט: 2 AGS Intelligence Vessels · היקף: EUR 1.1B · תאריך: 2026-12-18 · דיווח: 2026-12-18"
+     },
+     "why": {
+      "en": "The procurement is part of Italy's broader naval modernization to enhance its strategic awareness in the Mediterranean and beyond. These ships are critical for monitoring underwater infrastructure and regional electronic signals in an increasingly contested maritime environment.",
+      "he": "הרכש הוא חלק מהמודרניזציה הימית הרחבה של איטליה לשיפור המודעות האסטרטגית שלה בים התיכון ומעבר לו. ספינות אלו קריטיות לניטור תשתיות תת-ימיות ואותות אלקטרוניים אזוריים בסביבה ימית מאותגרת יותר ויותר."
+     },
+     "israel": {
+      "en": "Leonardo is a frequent partner of Israeli defense firms in naval and electronic warfare projects. Italy's focus on protecting underwater infrastructure (cables/pipelines) aligns with Israel's own strategic priorities for its Mediterranean gas fields.",
+      "he": "לאונרדו היא שותפה קבועה של חברות ביטחוניות ישראליות בפרויקטים ימיים ובלוחמה אלקטרונית. ההתמקדות של איטליה בהגנה על תשתיות תת-ימיות (כבלים/צינורות) עולה בקנה אחד עם סדרי העדיפויות האסטרטגיים של ישראל עבור שדות הגז שלה בים התיכון."
+     },
+     "src": [
+      {
+       "t": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+       "u": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/"
+      }
+     ],
+     "geo": {
+      "lat": 40.69,
+      "lng": 14.48,
+      "label_en": "Castellammare di Stabia, Italy",
+      "label_he": "קסטלמארה די סטאביה, איטליה"
+     },
+     "systems": [
+      {
+       "name_en": "AGS Intelligence Vessel",
+       "name_he": "ספינת ביון AGS",
+       "manufacturer": "Fincantieri / Leonardo",
+       "country": "Italy",
+       "category_en": "Intelligence Gathering Ship",
+       "category_he": "ספינה לאיסוף מודיעין",
+       "specs_en": "SIGINT/ELINT suites; underwater monitoring capabilities; advanced cyber defense.",
+       "specs_he": "חליפות SIGINT/ELINT; יכולות ניטור תת-ימיות; הגנת סייבר מתקדמת."
+      }
+     ],
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302911860.jpg?w=1024",
+     "photo_outlet": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+     "photo_credit_en": "Photo: Getty Images via Defense News",
+     "photo_credit_he": "תמונה: Getty Images דרך Defense News",
+     "photo_caption_en": "Italy is investing heavily in naval intelligence capabilities.",
+     "photo_caption_he": "איטליה משקיעה רבות ביכולות מודיעין ימיות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 4 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 4 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-19-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Boeing-says-Australian-MQ-28-Ghost-Bat-factory-is-complete-with-production-to-start-in-early-2027-02.jpeg",
+     "outlet": "Boeing says Australian MQ-28 Ghost Bat factory is complete, with production to start in early 2027",
+     "caption_en": "The MQ-28 Ghost Bat will be the first combat aircraft produced in Australia in decades.",
+     "caption_he": "ה-MQ-28 Ghost Bat יהיה מטוס הקרב הראשון שייוצר בייצור סדרתי באוסטרליה מזה עשורים.",
+     "credit_en": "Photo: Boeing via Defence Industry Europe",
+     "credit_he": "תמונה: בואינג דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing executives at the new Toowoomba facility",
+     "context_reason": "The image shows the newly completed Boeing facility in Toowoomba, which is the direct subject of the news story.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-19-1000/B2.jpg"
+    },
+    "D1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302911860.jpg?w=1024",
+     "outlet": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+     "caption_en": "Italy is investing heavily in naval intelligence capabilities.",
+     "caption_he": "איטליה משקיעה רבות ביכולות מודיעין ימיות.",
+     "credit_en": "Photo: Getty Images via Defense News",
+     "credit_he": "צילום: גטי אימג'ס דרך דיפנס ניוז",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Fincantieri exhibition stand at Euronaval",
+     "context_reason": "The image shows the exhibition stand of Fincantieri, one of the primary contractors mentioned in the story, at a major naval defense trade show, which is contextually relevant for defense industry new",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-19-1000/D1.jpg"
+    }
+   }
+  },
   "2026-12-19-0600": {
    "date": "2026-12-19",
    "slot": "0600",
