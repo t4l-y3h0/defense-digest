@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-19-1400",
+ "updated_at": "2026-12-19-1800",
  "dates": [
+  "2026-12-19-1800",
   "2026-12-19-1400",
   "2026-12-19-1000",
   "2026-12-19-0600",
@@ -13585,6 +13586,764 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-19-1800": {
+   "date": "2026-12-19",
+   "slot": "1800",
+   "wstart": "2026-12-19T12:02:00Z",
+   "wend": "2026-12-19T16:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany's state bank KfW acquires a 50% stake in KNDS, aligning with French state ownership to create a European land defense champion.",
+      "Denmark and France sign an MOU to establish a domestic production facility for Aster-30 missiles to support the SAMP/T air defense system.",
+      "Lockheed Martin Skunk Works accelerates development of the 'Vectis' Collaborative Combat Aircraft (CCA) family with new hiring in Georgia.",
+      "A transportable military microreactor achieves criticality in Idaho, marking a milestone for forward-base nuclear power."
+     ],
+     "he": [
+      "הבנק הממשלתי הגרמני KfW רוכש 50% ממניות KNDS, במהלך שמשווה את אחזקותיו לאלו של ממשלת צרפת במטרה ליצור מובילה אירופית בתחום המערכות היבשתיות.",
+      "דנמרק וצרפת חתמו על מזכר הבנות (MOU) להקמת מתקן ייצור מקומי לטילי אסטר-30 (Aster-30) עבור מערכת ההגנה האווירית SAMP/T.",
+      "חטיבת Skunk Works של לוקהיד מרטין מאיצה את פיתוח משפחת כלי הטיס הקרביים השיתופיים (CCA) מדגם 'וקטיס' (Vectis), באמצעות גיוס עובדים חדשים בג'ורג'יה.",
+      "מיקרו-כור גרעיני צבאי נייד הגיע למצב קריטי (Criticality) באיידהו, אבן דרך משמעותית באספקת אנרגיה גרעינית לבסיסים קדמיים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Denmark and France to Establish Domestic Aster-30 Missile Production Facility",
+      "he": "דנמרק וצרפת יקימו מתקן ייצור מקומי לטילי אסטר-30"
+     },
+     "s": {
+      "en": "Denmark and France signed an MOU to build a large-scale missile production plant in Denmark for Aster-30 interceptors in collaboration with MBDA.",
+      "he": "דנמרק וצרפת חתמו על מזכר הבנות (MOU) להקמת מפעל ייצור טילים רחב היקף בדנמרק עבור מיירטי אסטר-30, בשיתוף עם חברת MBDA."
+     },
+     "what": {
+      "en": "Danish Defense Minister Jeppe Bruus and his French counterpart announced the initiative to support the SAMP/T air defense system. The facility aims to bolster European missile stocks and provide Denmark with a sovereign production capability for high-end interceptors.",
+      "he": "שר ההגנה הדני, יפה ברוס, ועמיתו הצרפתי הכריזו על היוזמה לתמיכה במערכת ההגנה האווירית SAMP/T. המתקן נועד לחזק את מלאי הטילים האירופי ולהעניק לדנמרק יכולת ייצור עצמאית של מיירטים מתקדמים."
+     },
+     "figs": {
+      "seller": "MBDA",
+      "buyer": "Denmark",
+      "item": "Aster-30 Production Facility",
+      "val": "TBD",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-19",
+      "en": "seller: MBDA · buyer: Denmark · item: Aster-30 Production Facility · val: TBD · deal_date: 2026-12-19 · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: MBDA · רוכש/מפעיל: Denmark · מערכת/פרויקט: Aster-30 Production Facility · היקף: TBD · תאריך: 2026-12-19 · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "This move signals a shift toward decentralized European defense manufacturing and reduces reliance on non-European interceptors for long-range air defense.",
+      "he": "מהלך זה מסמן מגמה של ביזור הייצור הביטחוני באירופה ומפחית את התלות במיירטים שאינם אירופיים להגנה אווירית לטווח ארוך."
+     },
+     "israel": {
+      "en": "The expansion of Aster-30 production infrastructure in Europe increases competition for Israeli systems like David's Sling in the NATO market.",
+      "he": "הרחבת תשתית הייצור של טילי האסטר-30 באירופה מגבירה את התחרות מול מערכות ישראליות, דוגמת 'קלע דוד', בשוק ה-נאט״ו (NATO)."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/luftverteidigungssystem-samp-t-daenemark-erhaelt-eigene-fertigungsstaette-fuer-aster-30-flugkoerper/"
+      }
+     ],
+     "systems": [
+      {
+       "name_en": "Aster-30",
+       "name_he": "אסטר-30",
+       "manufacturer": "MBDA",
+       "country": "France / Italy",
+       "category_en": "Surface-to-Air Missile",
+       "category_he": "טיל קרקע-אוויר",
+       "specs_en": "Range: 120 km; Speed: Mach 4.5; Active radar seeker.",
+       "specs_he": "טווח: 120 ק״מ; מהירות: 4.5 מאך; ראש ביות מכ״מי פעיל."
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2025/03/missile-Aster-30-B1NT_Bild_DGA.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 48.8628,
+      "lng": 2.5034,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Tactical Strike",
+     "typeHe": "תקיפה טקטית",
+     "h": {
+      "en": "IDF Drone Strike Eliminates Hezbollah Operatives on Motorcycle in Southern Lebanon",
+      "he": "תקיפת כטב״ם של צה״ל חיסלה פעילי חיזבאללה שרכבו על אופנוע בדרום לבנון"
+     },
+     "s": {
+      "en": "The IAF targeted and killed two Hezbollah operatives near Dimashqiyeh as they approached the military buffer zone.",
+      "he": "חיל האוויר תקף וחיסל שני פעילי חיזבאללה סמוך לא-דמשקיה, בעת שהתקרבו למרחב האבטחה."
+     },
+     "src": [
+      {
+       "t": "IAF Official",
+       "u": "https://x.com/IAFsite/status/2134270246206710013"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134270224908120065/img/Pwj-qCsx0C26eJDP.jpg",
+     "photo_outlet": "IAF Official",
+     "geo": {
+      "lat": 31.9636,
+      "lng": 34.9836,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1800__b4",
+       "name_en": "Tactical Strike",
+       "name_he": "תקיפה טקטית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Land Systems",
+     "typeHe": "מערכות יבשתיות",
+     "h": {
+      "en": "German State Becomes Equal Shareholder in Tank Maker KNDS",
+      "he": "ממשלת גרמניה הופכת לבעלת מניות שווה ביצרנית הטנקים KNDS"
+     },
+     "s": {
+      "en": "The German government, via KfW, acquired a 50% stake in KNDS from Wegmann & Co., matching the French state's ownership.",
+      "he": "ממשלת גרמניה, באמצעות הבנק הממשלתי KfW, רכשה 50% ממניות KNDS מחברת Wegmann & Co., ובכך השוותה את אחזקותיה לאלו של ממשלת צרפת."
+     },
+     "what": {
+      "en": "This strategic move consolidates KNDS as a Franco-German state-backed entity. The restructuring is seen as a precursor to a potential IPO and a way to ensure sovereign control over key land defense technologies like the Leopard 2 and the future MGCS tank.",
+      "he": "מהלך אסטרטגי זה מגבש את KNDS כיישות הנתמכת על ידי ממשלות גרמניה וצרפת. המבנה מחדש נתפס כצעד מקדים להנפקה פוטנציאלית וכדרך להבטיח שליטה ריבונית על טכנולוגיות יבשתיות מרכזיות, דוגמת טנק ה-Leopard 2 וטנק העתיד MGCS."
+     },
+     "figs": {
+      "buyer": "Germany (KfW)",
+      "seller": "Wegmann & Co",
+      "item": "50% Stake in KNDS",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-19",
+      "en": "buyer: Germany (KfW) · seller: Wegmann & Co · item: 50% Stake in KNDS · deal_date: 2026-12-18 · rep_date: 2026-12-19",
+      "he": "רוכש/מפעיל: Germany (KfW) · יצרן/ספק: Wegmann & Co · מערכת/פרויקט: 50% Stake in KNDS · תאריך: 2026-12-18 · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "Formalizes the 'European Defense Champion' model for land systems, potentially streamlining cross-border procurement but also centralizing European defense industrial power.",
+      "he": "המהלך ממסד את מודל 'האלופה הביטחונית האירופית' למערכות יבשתיות, מה שעשוי לייעל רכש חוצה גבולות אך גם לרכז את הכוח התעשייתי-ביטחוני באירופה."
+     },
+     "israel": {
+      "en": "KNDS is a primary competitor to Israeli land defense firms (Elbit, Rafael) in the European market; state backing may influence future tender outcomes.",
+      "he": "KNDS מהווה מתחרה מרכזית לחברות הביטחון הישראליות (אלביט, רפאל) בשוק האירופי; תמיכה ממשלתית עשויה להשפיע על תוצאות מכרזים עתידיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/germany-becomes-equal-co-owner-of-tank-maker-knds-with-france/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-leopard-2a8-rollout-1280x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.9471,
+      "lng": 7.1949,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1800__c1",
+       "name_en": "50% Stake in KNDS",
+       "name_he": "50% Stake in KNDS (מערכות יבשתיות)",
+       "manufacturer": "Wegmann & Co",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "buyer: Germany (KfW) · seller: Wegmann & Co · item: 50% Stake in KNDS · deal_date: 2026-12-18 · rep_date: 2026-12-19",
+       "specs_he": "רוכש/מפעיל: Germany (KfW) · יצרן/ספק: Wegmann & Co · מערכת/פרויקט: 50% Stake in KNDS · תאריך: 2026-12-18 · דיווח: 2026-12-19"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Land Systems",
+     "typeHe": "מערכות יבשתיות",
+     "h": {
+      "en": "Poland Plans 2028 Procurement of 'Niedźwiedź' Heavy Infantry Fighting Vehicle",
+      "he": "פולין מתכננת רכש של נגמ״ש לחימה כבד מסוג 'ניידז'ביידז'' בשנת 2028."
+     },
+     "s": {
+      "en": "Polish Defense Minister announced plans to procure the 'Niedźwiedź' (Bear) heavy IFV to bolster the army's heavy divisions on the eastern flank.",
+      "he": "שר ההגנה הפולני הכריז על תוכניות לרכישת נגמ״ש הלחימה הכבד 'ניידז'ביידז'' (דוב) במטרה לחזק את הדיוויזיות הכבדות של הצבא באגף המזרחי."
+     },
+     "what": {
+      "en": "The Niedźwiedź is a heavy tracked platform designed to operate alongside M1A2 Abrams and K2 Black Panther tanks. It features high levels of modular armor and is intended to replace aging Soviet-era platforms with a modern, high-survivability vehicle.",
+      "he": "ה'ניידז'ביידז'' הוא פלטפורמה זחלית כבדה שנועדה לפעול לצד טנקי M1A2 אברמס ו-K2 בלאק פנתר. הכלי כולל רמות מיגון מודולרי גבוהות ומיועד להחליף פלטפורמות מיושנות מהעידן הסובייטי בכלי רכב מודרני בעל שרידות גבוהה."
+     },
+     "figs": {
+      "buyer": "Poland",
+      "item": "Niedźwiedź Heavy IFV",
+      "deal_date": "2028 (Planned)",
+      "rep_date": "2026-12-19",
+      "en": "buyer: Poland · item: Niedźwiedź Heavy IFV · deal_date: 2028 (Planned) · rep_date: 2026-12-19",
+      "he": "רוכש/מפעיל: Poland · מערכת/פרויקט: Niedźwiedź Heavy IFV · תאריך: 2028 (Planned) · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "Poland continues its rapid military expansion, focusing on heavy armor to deter potential Russian aggression.",
+      "he": "פולין ממשיכה בהתעצמותה הצבאית המהירה, תוך התמקדות בשריון כבד להרתעת תוקפנות רוסית פוטנציאלית."
+     },
+     "israel": {
+      "en": "Israeli active protection systems (APS) like Trophy or Iron Fist are prime candidates for integration into Poland's new heavy vehicle fleet.",
+      "he": "מערכות הגנה אקטיבית (APS) ישראליות, כגון 'מעיל רוח' או 'חץ דורבן', הן מועמדות מובילות לשילוב בצי הרכב הכבד החדש של פולין."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/polen-will-schweren-schuetzenpanzer-niedzwiedz-beschaffen/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/09/Schwerer-Schuetzenpanzer_Bild_PGZ.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 52.3526,
+      "lng": 21.1632,
+      "label_en": "Poland (Warsaw / Armament Agency)",
+      "label_he": "פולין (ורשה / סוכנות החימוש)"
+     },
+     "systems": [
+      {
+       "id": "cheongung-lsam",
+       "name_en": "L-SAM / Cheongung-II (KM-SAM Block II)",
+       "name_he": "מערכות ההגנה האווירית L-SAM / Cheongung-II",
+       "manufacturer": "LIG Nex1 / Hanwha Aerospace / ADD",
+       "country": "South Korea",
+       "category_en": "Korean Layered Air & Ballistic Missile Defense (KAMD)",
+       "category_he": "מערך ההגנה האווירית והטילים הרב-שכבתי הדרום-קוריאני",
+       "specs_en": "Cold-launch active-radar homing hit-to-kill interceptors with side thrusters (PIF/DACS); Cheongung-II covers 15–40 km altitude, L-SAM covers 40–70 km.",
+       "specs_he": "שיגור קר ויירוט קינטי Hit-to-Kill עם מנועי דחף צדדיים לתמרון חריף; כיסוי שכבת גובה בינוני (Cheongung-II) וגבוה (L-SAM)."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missiles",
+     "typeHe": "טילים",
+     "h": {
+      "en": "Leidos Sensor for PrSM Increment 2 Successfully Tracks Moving Targets in Flight Tests",
+      "he": "חיישן של חברת Leidos עבור טיל ה-PrSM Increment 2 עקב בהצלחה אחר מטרות ניידות בניסויי טיסה."
+     },
+     "s": {
+      "en": "A new multi-mode seeker sensor designed by Leidos demonstrated the ability to detect and track moving targets for the PrSM Increment 2 missile.",
+      "he": "חיישן ראש ביות רב-מצבי חדש שפותח על ידי Leidos הוכיח יכולת לזהות ולעקוב אחר מטרות ניידות עבור טיל ה-PrSM Increment 2."
+     },
+     "what": {
+      "en": "The sensor was integrated into the Lockheed Martin PrSM Increment 2 seeker and underwent two flight tests in 2026. The data collected confirms the system's capability to engage mobile land and maritime targets at long ranges.",
+      "he": "החיישן שולב בראש הביות של טיל ה-PrSM Increment 2 מתוצרת לוקהיד מרטין ועבר שני ניסויי טיסה בשנת 2026. הנתונים שנאספו מאשרים את יכולת המערכת לתקוף מטרות יבשתיות וימיות ניידות בטווחים ארוכים."
+     },
+     "figs": {
+      "seller": "Leidos / Lockheed Martin",
+      "buyer": "US Army",
+      "item": "PrSM Increment 2 Seeker Sensor",
+      "rep_date": "2026-12-19",
+      "en": "seller: Leidos / Lockheed Martin · buyer: US Army · item: PrSM Increment 2 Seeker Sensor · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: Leidos / Lockheed Martin · רוכש/מפעיל: צבא ארה״ב · מערכת/פרויקט: חיישן ביות לטיל PrSM Increment 2 · דיווח: 19/12/2026"
+     },
+     "why": {
+      "en": "Moving target engagement is a critical upgrade for the PrSM, transforming it from a static-target ballistic missile into a versatile anti-ship and anti-mobile-launcher weapon.",
+      "he": "תקיפת מטרות ניידות מהווה שדרוג קריטי עבור ה-PrSM, ההופך אותו מטיל בליסטי למטרות נייחות לנשק ורסטילי נגד ספינות ומשגרים ניידים."
+     },
+     "israel": {
+      "en": "The IDF's long-range strike doctrine (e.g., LORA) shares similar requirements for high-precision engagement of mobile strategic assets.",
+      "he": "דוקטרינת התקיפה ארוכת הטווח של צה״ל (למשל, מערכת ה-LORA) חולקת דרישות מבצעיות דומות לתקיפה מדויקת של נכסים אסטרטגיים ניידים."
+     },
+     "src": [
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2134302542699876706"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZ6Q2UPW8AEhOLB.jpg",
+     "photo_outlet": "NatSecLedger",
+     "geo": {
+      "lat": 38.9069,
+      "lng": -76.8979,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1800__c3",
+       "name_en": "PrSM Increment 2 Seeker Sensor",
+       "name_he": "PrSM Increment 2 Seeker Sensor (טילים)",
+       "manufacturer": "Leidos / Lockheed Martin",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Leidos / Lockheed Martin · buyer: US Army · item: PrSM Increment 2 Seeker Sensor · rep_date: 2026-12-19",
+       "specs_he": "יצרן/ספק: Leidos / Lockheed Martin · רוכש/מפעיל: צבא ארה״ב · מערכת/פרויקט: חיישן ביות לטיל PrSM Increment 2 · דיווח: 19/12/2026"
+      }
+     ]
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Energy",
+     "typeHe": "אנרגיה",
+     "h": {
+      "en": "Transportable Military Microreactor Achieves Criticality in Idaho",
+      "he": "מיקרו-כור גרעיני צבאי נייד הגיע למצב קריטי באיידהו."
+     },
+     "s": {
+      "en": "A nuclear microreactor designed for rapid deployment to military bases has successfully switched on for the first time in Idaho.",
+      "he": "מיקרו-כור גרעיני שתוכנן לפריסה מהירה בבסיסים צבאיים הופעל בהצלחה לראשונה באיידהו."
+     },
+     "what": {
+      "en": "The reactor, part of a Pentagon effort to provide carbon-free, resilient power to forward operating bases, achieved a self-sustaining nuclear chain reaction. It is designed to be transportable via standard shipping containers and operate for years without refueling.",
+      "he": "הכור, חלק ממאמץ של הפנטגון לספק אנרגיה חסינה ונטולת פליטות פחמן לבסיסים קדמיים, הגיע לתגובת שרשרת גרעינית מקיימת. הוא תוכנן להיות נייד באמצעות מכולות סטנדרטיות ולפעול במשך שנים ללא צורך בתדלוק."
+     },
+     "figs": {
+      "item": "Transportable Microreactor",
+      "rep_date": "2026-12-19",
+      "en": "item: Transportable Microreactor · rep_date: 2026-12-19",
+      "he": "מערכת/פרויקט: Transportable Microreactor · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "Solves the 'tether of fuel' problem for remote bases, reducing the vulnerability of fuel convoys which are frequent targets in asymmetric warfare.",
+      "he": "הטכנולוגיה פותרת את בעיית 'תלות הדלק' בבסיסים מרוחקים ומפחיתה את הפגיעות של שיירות דלק, המהוות מטרות תכופות בלחימה א-סימטרית."
+     },
+     "israel": {
+      "en": "Israel's interest in small modular reactors (SMRs) for national energy resilience mirrors this military application for critical infrastructure protection.",
+      "he": "העניין של ישראל בכורים מודולריים קטנים (SMR) לטובת חוסן אנרגטי לאומי משקף את היישום הצבאי הזה להגנה על תשתיות קריטיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/transportable-microreactor-built-for-military-bases-goes-critical-in-idaho/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-microreactor-military-bases-idaho.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 38.8528,
+      "lng": -77.2325,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1800__c4",
+       "name_en": "Transportable Microreactor",
+       "name_he": "Transportable Microreactor (אנרגיה)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Transportable Microreactor · rep_date: 2026-12-19",
+       "specs_he": "מערכת/פרויקט: Transportable Microreactor · דיווח: 2026-12-19"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "Canada Names Second Protecteur-class Joint Support Ship HMCS Preserver",
+      "he": "קנדה העניקה את השם HMCS Preserver לאוניית הסיוע הלוגיסטי השנייה מסדרת Protecteur"
+     },
+     "s": {
+      "en": "Seaspan Shipyards officially named the future HMCS Preserver, the second of two Joint Support Ships (JSS) for the Royal Canadian Navy.",
+      "he": "מספנות Seaspan חנכו רשמית את ה-HMCS Preserver העתידית, השנייה מבין שתי אוניות סיוע לוגיסטי (JSS) עבור הצי המלכותי הקנדי."
+     },
+     "what": {
+      "en": "The 173.7-meter vessel is designed to provide fuel, ammunition, and medical support to naval task groups. Delivery is expected in early 2028, following the first-in-class HMCS Protecteur.",
+      "he": "כלי השיט, שאורכו 173.7 מטרים, תוכנן לספק דלק, תחמושת וסיוע רפואי לכוחות משימה ימיים. המסירה צפויה בתחילת 2028, לאחר מסירת האונייה הראשונה בסדרה, HMCS Protecteur."
+     },
+     "figs": {
+      "seller": "Seaspan Shipyards",
+      "buyer": "Canada",
+      "item": "Protecteur-class JSS",
+      "rep_date": "2026-12-19",
+      "en": "seller: Seaspan Shipyards · buyer: Canada · item: Protecteur-class JSS · rep_date: 2026-12-19",
+      "he": "יצרן/ספק: Seaspan Shipyards · רוכש/מפעיל: Canada · מערכת/פרויקט: Protecteur-class JSS · דיווח: 2026-12-19"
+     },
+     "why": {
+      "en": "The JSS program is vital for Canada's ability to project naval power globally and sustain long-duration deployments without relying on allied logistics.",
+      "he": "תוכנית ה-JSS חיונית ליכולתה של קנדה להקרין עוצמה ימית גלובלית ולקיים פריסות מבצעיות ממושכות ללא תלות בלוגיסטיקה של בעלות ברית."
+     },
+     "israel": {
+      "en": "While Israel focuses on smaller, high-firepower corvettes, the logistics of sustaining a blue-water navy remain a point of strategic study for the Israeli Navy's future expansion.",
+      "he": "בעוד שישראל מתמקדת בקורבטות קטנות בעלות כוח אש רב, הלוגיסטיקה הנדרשת לקיום 'צי מים כחולים' (Blue-water navy) נותרת נושא לבחינה אסטרטגית עבור התעצמותו העתידית של חיל הים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2019/02/Lockheed-Martin-Canada’s-CMS-330-Selected-for-RCN-Joint-Support-Ships.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 31.9827,
+      "lng": 34.696,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1800__d1",
+       "name_en": "Protecteur-class JSS",
+       "name_he": "Protecteur-class JSS (לוגיסטיקה ימית)",
+       "manufacturer": "Seaspan Shipyards",
+       "country": "CA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Seaspan Shipyards · buyer: Canada · item: Protecteur-class JSS · rep_date: 2026-12-19",
+       "specs_he": "יצרן/ספק: Seaspan Shipyards · רוכש/מפעיל: Canada · מערכת/פרויקט: Protecteur-class JSS · דיווח: 2026-12-19"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "Russian Drones Strike Three Merchant Ships in Romanian Territorial Waters",
+      "he": "כטב״מים רוסיים תקפו שלוש אוניות סוחר במים הטריטוריאליים של רומניה"
+     },
+     "s": {
+      "en": "Romania's president confirmed that Russian-launched drones struck three merchant ships off the coast near Sulina, causing fires on two vessels.",
+      "he": "נשיא רומניה אישר כי כטב״מים ששוגרו על ידי רוסיה פגעו בשלוש אוניות סוחר מול חופי סולינה, וגרמו לדליקות בשני כלי שיט."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים"
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/romania-f-16-balloon-tdp-1280x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 44.3974,
+      "lng": 25.9821,
+      "label_en": "Romania (Bucharest / MoD)",
+      "label_he": "רומניה (בוקרשט / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-19-1800__d2",
+       "name_en": "Maritime Security",
+       "name_he": "ביטחון ימי",
+       "manufacturer": "RO",
+       "country": "RO",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרט טכני מרכזי על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 11 full items, 3 briefly noted.",
+     "Israeli Industry/IDF items prioritized in brief section due to tactical nature.",
+     "Country focus: Germany (C1), Singapore (Archive skip), Canada (D1), Poland (C2), Denmark (A1)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 11 פריטים מלאים, 3 בקצרה.",
+     "פריטי תעשייה ישראלית/צה״ל תועדפו במדור 'בקצרה' בשל אופיים הטקטי.",
+     "מיקוד מדינות: גרמניה (C1), סינגפור (דילוג ארכיון), קנדה (D1), פולין (C2), דנמרק (A1)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Potential IPO of KNDS following German state investment.",
+     "Danish selection of specific Aster-30 variants for domestic production.",
+     "First flight of the Lockheed Martin Vectis CCA prototype.",
+     "NATO response to Russian drone strikes within Romanian territorial waters."
+    ],
+    "he": [
+     "הנפקה פוטנציאלית של KNDS בעקבות ההשקעה הממשלתית הגרמנית.",
+     "בחירה דנית בגרסאות ספציפיות של אסטר-30 לייצור מקומי.",
+     "טיסה ראשונה של אב-הטיפוס של כטב״ם ה-Vectis של לוקהיד מרטין.",
+     "תגובת נאט״ו לתקיפות הכטב״מים הרוסיים בתוך המים הטריטוריאליים של רומניה."
+    ]
+   },
+   "edition_key": "2026-12-19-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2025/03/missile-Aster-30-B1NT_Bild_DGA.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Aster 30 B1NT",
+     "caption_he": "דנמרק וצרפת יקימו מתקן ייצור מקומי לטילי אסטר-30",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aster-30 missile launch",
+     "context_reason": "The image depicts an Aster-30 missile launch, which is the exact system mentioned in the article regarding the new production facility.",
+     "dimensions": "792x445",
+     "local_src": "img/2026-12-19-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZ57HtgXIAEY0Cq.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "Lockheed Martin Skunk Works Accelerates 'Vectis' CCA Family Development",
+     "caption_he": "חטיבת Skunk Works של לוקהיד מרטין מאיצה את פיתוח משפחת כלי הטיס הקרביים השיתופיים (CCA) 'וקטיס'",
+     "credit_en": "Photo via NatSecLedger",
+     "credit_he": "תמונה דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Lockheed Martin job listings for the Vectis program",
+     "context_reason": "The image provides direct evidence of the hiring data mentioned in the story summary, specifically listing roles for the Vectis program at Lockheed Martin's Marietta facility.",
+     "dimensions": "1077x1103",
+     "local_src": "img/2026-12-19-1800/B1.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134270224908120065/img/Pwj-qCsx0C26eJDP.jpg",
+     "outlet": "IAF Official",
+     "caption_en": "חיל-האוויר זיהה אתמול שני מחבלים מארגון הטרור חיזבאללה נעים על אופנוע במרחב א-דמשקיה, סמוך למרחב הביטחוני בו פועלים כוחות צה\"ל בדרום לבנון.\n\nמיד לאחר הזיהוי, חיל-האוויר תקף מהאוויר וחיסל את המחבלים במטרה להסיר את האיום.\n\nצה״ל לא יאפשר לארגו",
+     "caption_he": "תקיפת כטב״ם של צה״ל חיסלה פעילי חיזבאללה שרכבו על אופנוע בדרום לבנון",
+     "credit_en": "Photo via IAF Official",
+     "credit_he": "תמונה דרך IAF Official",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Thermal footage of an IDF drone strike",
+     "context_reason": "The image shows standard thermal targeting footage consistent with IDF drone strike releases, directly illustrating the combat event described in the article.",
+     "dimensions": "848x480",
+     "local_src": "img/2026-12-19-1800/B4.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-leopard-2a8-rollout-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "File photo of a Leopard 2 A8 main battle tank during its rollout at KNDS in Munich, Germany, in November 2025. Image: Bundeswehr/Jana Neumann",
+     "caption_he": "ממשלת גרמניה הופכת לבעלת מניות שווה ביצרנית הטנקים KNDS",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Leopard 2 A8 main battle tank",
+     "context_reason": "The image depicts a Leopard 2 A8, which is a flagship product of KNDS, the company central to the story regarding German state ownership.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-19-1800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/09/Schwerer-Schuetzenpanzer_Bild_PGZ.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Die polnischen Streitkräfte beabsichtigen neben dem schwimmfähigen leichten Schützenpanzer des Typs Borsuk auch eine schwerere, besser geschützte Schützenpanzervariante einzuführen, von dem auf der MSPO 2026 im polnischen Kielce der erste Demonstrator gezeigt wurde.",
+     "caption_he": "פולין מתכננת רכש של נגמ״ש לחימה כבד מסוג 'ניידז'ביידז'' בשנת 2028.",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Polish heavy infantry fighting vehicle demonstrator",
+     "context_reason": "The image depicts the heavy infantry fighting vehicle demonstrator discussed in the article, which is directly relevant to the procurement news.",
+     "dimensions": "1082x720",
+     "local_src": "img/2026-12-19-1800/C2.jpg"
+    },
+    "C3": {
+     "url": "https://pbs.twimg.com/media/HZ6Q2UPW8AEhOLB.jpg",
+     "outlet": "NatSecLedger",
+     "caption_en": "Leidos Sensor for PrSM Increment 2 Successfully Tracks Moving Targets in Flight Tests",
+     "caption_he": "חיישן של חברת Leidos עבור טיל ה-PrSM Increment 2 עקב בהצלחה אחר מטרות ניידות בניסויי טיסה.",
+     "credit_en": "Photo via NatSecLedger",
+     "credit_he": "תמונה דרך NatSecLedger",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Close-up of a missile nose cone with sensor windows",
+     "context_reason": "The image shows the nose section of a missile, which is consistent with the context of a seeker sensor test for the PrSM Increment 2 program.",
+     "dimensions": "524x378",
+     "local_src": "img/2026-12-19-1800/C3.jpg"
+    },
+    "C4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-microreactor-military-bases-idaho.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Transportable Military Microreactor Achieves Criticality in Idaho",
+     "caption_he": "מיקרו-כור גרעיני צבאי נייד הגיע למצב קריטי באיידהו.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Radiant nuclear microreactor prototype",
+     "context_reason": "The image shows the actual hardware described in the article, specifically a Radiant nuclear microreactor prototype in a testing facility.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-19-1800/C4.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2019/02/Lockheed-Martin-Canada’s-CMS-330-Selected-for-RCN-Joint-Support-Ships.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Canada Names Second Joint Support Ship, Future HMCS Preserver",
+     "caption_he": "קנדה העניקה את השם HMCS Preserver לאוניית הסיוע הלוגיסטי השנייה מסדרת Protecteur",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Royal Canadian Navy Joint Support Ship and frigate at sea",
+     "context_reason": "The image depicts a Joint Support Ship, which is the exact class of vessel discussed in the article, providing relevant visual context for the subject matter.",
+     "dimensions": "770x512",
+     "local_src": "img/2026-12-19-1800/D1.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/romania-f-16-balloon-tdp-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "File photo of a Romanian Air Force F-16 Fighting Falcon landing at Borcea Air Base, Romania, during the Castle Forge exercise in October 2021. Image: Capt. Andrew Layton/US Air Force",
+     "caption_he": "כטב״מים רוסיים תקפו שלוש אוניות סוחר במים הטריטוריאליים של רומניה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Romanian Air Force F-16 fighter jet",
+     "context_reason": "The image shows a Romanian military asset, which is contextually relevant to a story about security incidents occurring in Romanian territorial waters, even though the specific aircraft is not the dro",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-19-1800/D2.jpg"
+    }
+   }
+  },
   "2026-12-19-1400": {
    "date": "2026-12-19",
    "slot": "1400",
@@ -13912,77 +14671,6 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      }
-    },
-    {
-     "id": "C3",
-     "domain": "strike",
-     "priority": "high",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IL",
-     "countryHe": "ישראל",
-     "type": "Counter-Terrorism",
-     "typeHe": "לוחמה בטרור",
-     "h": {
-      "en": "IDF Bolsters West Bank Presence Following Shin Bet Alert of 'Complex' Attack",
-      "he": "צה״ל מתגבר כוחות ביהודה ושומרון בעקבות התרעת שב״כ על פיגוע ״מורכב״"
-     },
-     "s": {
-      "en": "The IDF has increased troop deployments across the West Bank after intelligence from the Shin Bet and Unit 8200 warned of an imminent and complex terror attack.",
-      "he": "צה״ל עיבה את פריסת הכוחות ביהודה ושומרון, לאחר שמידע מודיעיני מהשב״כ ומיחידה 8200 התריע על כוונה להוציא אל הפועל פיגוע טרור מורכב בטווח הזמן המיידי."
-     },
-     "tier": "brief",
-     "src": [
-      {
-       "t": "Emanuel Fabian (Times of Israel)",
-       "u": "https://x.com/manniefabian/status/2134256894374015322"
-      },
-      {
-       "t": "IDF Official",
-       "u": "https://x.com/idfonline/status/2134250522014032026"
-      }
-     ],
-     "what": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים"
-     },
-     "why": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים"
-     },
-     "israel": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים"
-     },
-     "figs": {
-      "en": "Key specifications as reported in cited sources.",
-      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
-     },
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "",
-     "geo": {
-      "lat": 31.9526,
-      "lng": 35.0077,
-      "label_en": "Israel (Central Defense Corridor)",
-      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-12-19-1400__c3",
-       "name_en": "Counter-Terrorism",
-       "name_he": "לוחמה בטרור",
-       "manufacturer": "IL",
-       "country": "IL",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Key specifications as reported in cited sources.",
-       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
-      }
-     ]
     },
     {
      "id": "C4",
@@ -17275,6 +17963,109 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "high",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "IDF and Shin Bet Continue Extensive Operations Against Hamas and PIJ in West Bank",
+      "he": "צה״ל והשב״כ ממשיכים בפעילות נרחבת נגד חמאס והגא״פ ביהודה ושומרון"
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://www.idf.il/357757"
+      },
+      {
+       "t": "IDF Official",
+       "u": "https://www.idf.il/357774"
+      },
+      {
+       "t": "Emanuel Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2134256894374015322"
+      },
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2134250522014032026"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "Security forces conducted multiple raids to dismantle terror infrastructure and arrest suspects involved in planning attacks.",
+      "he": "כוחות הביטחון ביצעו מספר פשיטות להשמדת תשתיות טרור ולמעצר חשודים המעורבים בתכנון פיגועים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/media/HZz-hlYWIAAuwk9.jpg",
+     "photo_outlet": "IDF Official",
+     "merged_count": 3,
+     "merged_from": [
+      "2026-12-19-1800",
+      "2026-12-19-1400"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "No details reported.",
+      "Security forces conducted multiple raids to dismantle terror infrastructure and arrest suspects involved in planning attacks.",
+      "The IDF has increased troop deployments across the West Bank after intelligence from the Shin Bet and Unit 8200 warned of an imminent and complex terror attack."
+     ],
+     "geo": {
+      "lat": 31.9685,
+      "lng": 34.7161,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-18-1000__a3",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IDF Bolsters West Bank Presence Following Shin Bet Alert of 'Complex' Attack",
+        "he": "צה״ל מתגבר כוחות ביהודה ושומרון בעקבות התרעת שב״כ על פיגוע ״מורכב״"
+       },
+       "t": "Emanuel Fabian (Times of Israel)",
+       "edition": "2026-12-19-1400"
       }
      ]
     },
@@ -180121,10 +180912,6 @@ window.DEFENSE_BRIEF_FEED = {
      "src": [
       {
        "t": "IDF Official",
-       "u": "https://www.idf.il/357757"
-      },
-      {
-       "t": "IDF Official",
        "u": "https://x.com/idfonline/status/2126242433163726984"
       }
      ],
@@ -180166,27 +180953,6 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Key specifications as reported in cited sources.",
        "specs_he": "נתונים מרכזיים כמפורט במקורות המצוטטים."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-12-18-1000"
-     ],
-     "_all_countries": [
-      "il"
-     ],
-     "_merged_facts": [
-      "Following Shin Bet intelligence, troops raided the village of Kaubar and arrested three suspects planning an immediate attack against Israelis.",
-      "No details reported."
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Briefly noted: IDF and Shin Bet arrest 230 Hamas and PIJ suspects in extensive West Bank counter-terror operation.",
-        "he": "בקיצור: צה״ל והשב״כ עצרו 230 חשודים המזוהים עם חמאס והגא״פ במבצע נרחב לסיכול טרור ביהודה ושומרון."
-       },
-       "t": "IDF Official",
-       "edition": "2026-12-18-1000"
       }
      ]
     }
@@ -250444,7 +251210,9 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Fleet: 5 flyable prototypes under construction • Role: Air-to-air escort and offensive SEAD/DEAD • Configuration: Low-observable blended wing-body, high subsonic speed, enlarged internal bays for AIM-120 AMRAAM, AIM-260 JATM, and small precision strike munitions • Architecture: Modular Open Systems Architecture (MOSA) designed for direct MUM-T teaming with F-35 and F-22 • Report date: 2026-11-06.",
-      "he": "צי ניסוי: 5 אבות-טיפוס טסים בייצור • ייעוד: ליווי קרבות אוויר ודיכוי מערכי נ\"מ מתקדמים (SEAD/DEAD) • תצורה: כנף משולבת גוף חמקנית, מהירות תת-קולית גבוהה, תאי חימוש פנימיים מוגדלים לטילי אוויר-אוויר AMRAAM ו-JATM וחימושי מנגד • ארכיטקטורה: מערכות מחשוב פתוחות (MOSA) המותאמות לפעולה משותפת עם מטוסי F-35 ו-F-22 • תאריך דיווח: 2026-11-06."
+      "he": "צי ניסוי: 5 אבות-טיפוס טסים בייצור • ייעוד: ליווי קרבות אוויר ודיכוי מערכי נ\"מ מתקדמים (SEAD/DEAD) • תצורה: כנף משולבת גוף חמקנית, מהירות תת-קולית גבוהה, תאי חימוש פנימיים מוגדלים לטילי אוויר-אוויר AMRAAM ו-JATM וחימושי מנגד • ארכיטקטורה: מערכות מחשוב פתוחות (MOSA) המותאמות לפעולה משותפת עם מטוסי F-35 ו-F-22 • תאריך דיווח: 2026-11-06.",
+      "seller": "Lockheed Martin",
+      "item": "Vectis CCA Family"
      },
      "why": {
       "en": "Represents Lockheed Martin's aggressive strategy to leapfrog competitors after losing CCA Increment 1, deploying private capital to build flying iron optimized for the deeper range and stealth requirements of Increment 2.",
@@ -250458,6 +251226,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Israel Defense",
        "u": "https://www.israeldefense.co.il/en/node/72497"
+      },
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2134281089636004158"
       }
      ],
      "note": {
@@ -250514,6 +251286,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
        "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
        "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-19-1800"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Lockheed Martin self-funds five Vectis autonomous combat aircraft for CCA Increment 2",
+      "Hiring data reveals Lockheed Martin is ramping up engineering for the 'Vectis' family of Collaborative Combat Aircraft in Marietta, Georgia.",
+      "The Vectis program is an autonomous adjunct designed to fly alongside fifth and sixth-generation fighters. Recent job postings indicate a shift toward first-unit builds and production ramping, suggesting the design has matured beyond initial prototyping."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Lockheed Martin Skunk Works Accelerates 'Vectis' CCA Family Development",
+        "he": "חטיבת Skunk Works של לוקהיד מרטין מאיצה את פיתוח משפחת כלי הטיס הקרביים השיתופיים (CCA) 'וקטיס'"
+       },
+       "t": "NatSecLedger",
+       "edition": "2026-12-19-1800"
       }
      ]
     },
