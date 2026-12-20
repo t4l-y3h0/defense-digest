@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-20-1000",
+ "updated_at": "2026-12-20-1400",
  "dates": [
+  "2026-12-20-1400",
   "2026-12-20-1000",
   "2026-12-20-0600",
   "2026-12-19-2200",
@@ -13589,6 +13590,981 @@
   }
  ],
  "digests": {
+  "2026-12-20-1400": {
+   "date": "2026-12-20",
+   "slot": "1400",
+   "wstart": "2026-12-20T08:02:00Z",
+   "wend": "2026-12-20T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli Ministry of Defense to Construct New Naval Base in Eilat",
+      "Ukraine Unveils FP-5 'Flamingo' Cruise Missile Following Kerch Bridge Strike",
+      "Mystery Chinese VSTOL Fighter Jet Reportedly Conducts Maiden Flight",
+      "Russia Unveils 'Kholm' Radar Tower for Low-Flying Target Detection"
+     ],
+     "he": [
+      "משרד הביטחון יקים בסיס חדש לזרוע הים באילת",
+      "אוקראינה חושפת את טיל השיוט FP-5 'פלמינגו' לאחר התקיפה בגשר קרץ׳",
+      "דיווחים על טיסת בכורה של מטוס קרב סיני מסתורי בעל יכולת VSTOL",
+      "רוסיה חושפת את מגדל המכ״ם 'חולם' לגילוי מטרות מנמיכות טוס"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Naval Infrastructure",
+     "typeHe": "תשתית ימית",
+     "h": {
+      "en": "Israeli Ministry of Defense to Construct New Naval Base in Eilat",
+      "he": "משרד הביטחון יקים בסיס חדש לזרוע הים באילת"
+     },
+     "s": {
+      "en": "The Israeli Ministry of Defense has awarded a tender to a domestic construction firm to build a new naval base in the Red Sea port of Eilat. The project will modernize naval facilities and release approximately 100 dunams of land for civilian development.",
+      "he": "משרד הביטחון הודיע כי חברת בנייה ישראלית זכתה במכרז להקמת בסיס חדש עבור זרוע הים בנמל אילת. הפרויקט יחדש את המתקנים המבצעיים ויפנה כ-100 דונם לטובת פיתוח אזרחי."
+     },
+     "what": {
+      "en": "The Ministry of Defense announced that the construction of the new base is part of a strategic plan to relocate and upgrade military infrastructure. The new facility will provide advanced operational support for the Israeli Navy's Red Sea squadron, which has seen increased activity due to regional threats. The move is also expected to facilitate urban expansion in Eilat by vacating prime coastal land currently occupied by the old base.",
+      "he": "משרד הביטחון מסר כי הקמת הבסיס החדש היא חלק מתוכנית אסטרטגית להעתקה ושדרוג של תשתיות צבאיות. המתקן החדש יספק תמיכה מבצעית מתקדמת לפלגת זרוע הים במרחב ים סוף, שפעילותה גברה נוכח האיומים האזוריים. המהלך צפוי גם לסייע לפיתוח העירוני באילת על ידי פינוי קרקעות חוף יקרות ערך המוחזקות כיום על ידי הבסיס הישן."
+     },
+     "figs": {
+      "seller": "Israeli Construction Company",
+      "buyer": "Israel Ministry of Defense",
+      "item": "Naval Base Construction",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: Israeli Construction Company · buyer: Israel Ministry of Defense · item: Naval Base Construction · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "ספק: Israeli Construction Company · רוכש/מפעיל: משרד הביטחון · מערכת/פרויקט: בניית בסיס ימי · היקף: לא פורסם · תאריך עסקה: 20-12-2026 · תאריך דיווח: 20-12-2026"
+     },
+     "why": {
+      "en": "Modernizing the Eilat base is critical for maintaining maritime security in the Red Sea, a vital shipping lane under constant threat from Houthi and Iranian-backed forces. It also aligns with national goals of optimizing military land use.",
+      "he": "מודרניזציה של בסיס אילת חיונית לשמירה על הביטחון הימי בים האדום, נתיב שיט קריטי הנמצא תחת איום מתמיד מצד החות׳ים וכוחות הנתמכים על ידי איראן. המהלך תואם גם את היעדים הלאומיים לייעול השימוש בקרקעות צבאיות."
+     },
+     "israel": {
+      "en": "This is a direct Israeli Ministry of Defense project to bolster the Navy's southern capabilities.",
+      "he": "זהו פרויקט ישיר של משרד הביטחון לחיזוק היכולות הדרומיות של זרוע הים."
+     },
+     "src": [
+      {
+       "t": "manniefabian",
+       "u": "https://x.com/manniefabian/status/2134599792504275323"
+      }
+     ],
+     "geo": {
+      "lat": 29.54,
+      "lng": 34.94,
+      "label_en": "Eilat, Israel",
+      "label_he": "אילת, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__d1",
+       "name_en": "Naval Base Construction",
+       "name_he": "Naval Base Construction (תשתית ימית)",
+       "manufacturer": "Israeli Construction Company",
+       "country": "IL",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Israeli Construction Company · buyer: Israel Ministry of Defense · item: Naval Base Construction · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+       "specs_he": "ספק: Israeli Construction Company · רוכש/מפעיל: משרד הביטחון · מערכת/פרויקט: בניית בסיס ימי · היקף: לא פורסם · תאריך עסקה: 20-12-2026 · תאריך דיווח: 20-12-2026"
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Cruise Missile",
+     "typeHe": "טיל שיוט",
+     "h": {
+      "en": "Ukraine Unveils FP-5 'Flamingo' Cruise Missile Following Kerch Bridge Strike",
+      "he": "אוקראינה חושפת את טיל השיוט FP-5 'פלמינגו' לאחר התקיפה בגשר קרץ׳"
+     },
+     "s": {
+      "en": "The Ukrainian defense firm Fire Point has officially revealed its FP-5 'Flamingo' long-range, ground-launched cruise missile. Video evidence confirms the system was used to strike the rail portion of the Kerch Strait Bridge.",
+      "he": "חברת הביטחון האוקראינית Fire Point חשפה רשמית את ה-FP-5 'פלמינגו', טיל שיוט ארוך-טווח המשוגר מהקרקע. תיעוד וידאו מאשר כי המערכת שימשה לתקיפת קטע הרכבת של גשר קרץ׳."
+     },
+     "what": {
+      "en": "Footage released on December 20 shows multiple FP-5 'Flamingo' missiles being launched from an unidentified location in Eastern Ukraine. The missile, developed by Fire Point, is a ground-launched cruise missile designed for precision strikes against strategic infrastructure. The strike successfully impacted the rail span of the Kerch Bridge, disrupting Russian logistics to Crimea.",
+      "he": "תיעוד שפורסם ב-20 בדצמבר מציג שיגור של מספר טילי FP-5 'פלמינגו' ממיקום לא מזוהה במזרח אוקראינה. הטיל, שפותח על ידי חברת Fire Point, הוא טיל שיוט קרקעי המיועד לתקיפות דיוק נגד תשתיות אסטרטגיות. התקיפה פגעה בהצלחה בקטע הרכבת של גשר קרץ׳ ושיבשה את הלוגיסטיקה הרוסית לחצי האי קרים."
+     },
+     "figs": {
+      "seller": "Fire Point",
+      "buyer": "Armed Forces of Ukraine",
+      "item": "FP-5 Flamingo Cruise Missile",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: Fire Point · buyer: Armed Forces of Ukraine · item: FP-5 Flamingo Cruise Missile · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "ספק: Fire Point · רוכש/מפעיל: הכוחות המזוינים של אוקראינה · מערכת/פרויקט: טיל שיוט FP-5 Flamingo · היקף: לא פורסם · תאריך עסקה: 20-12-2026 · תאריך דיווח: 20-12-2026"
+     },
+     "why": {
+      "en": "The introduction of the FP-5 Flamingo represents a significant advancement in Ukraine's domestic missile production, reducing reliance on Western long-range systems and providing a persistent threat to Russian strategic rear assets.",
+      "he": "הצגת ה-FP-5 'פלמינגו' מהווה התקדמות משמעותית בייצור הטילים המקומי של אוקראינה, תוך הפחתת התלות במערכות מערביות ארוכות-טווח ואספקת איום מתמיד על נכסים אסטרטגיים בעורף הרוסי."
+     },
+     "israel": {
+      "en": "Israeli defense analysts are monitoring the proliferation of low-cost, ground-launched cruise missiles as a model for future regional conflicts.",
+      "he": "אנליסטים ביטחוניים בישראל עוקבים אחר התפוצה של טילי שיוט קרקעיים בעלות נמוכה כמודל לעימותים אזוריים עתידיים."
+     },
+     "src": [
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2134597493107138865"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2134599174180008273"
+      }
+     ],
+     "geo": {
+      "lat": 45.21,
+      "lng": 36.6,
+      "label_en": "Kerch Strait Bridge",
+      "label_he": "גשר מצר קרץ׳"
+     },
+     "systems": [
+      {
+       "name_en": "FP-5 Flamingo",
+       "name_he": "FP-5 פלמינגו",
+       "manufacturer": "Fire Point",
+       "country": "Ukraine",
+       "category_en": "Ground-Launched Cruise Missile",
+       "category_he": "טיל שיוט משוגר מהקרקע",
+       "specs_en": "Long-range, precision-guided, ground-launched.",
+       "specs_he": "טווח ארוך, הנחיה מדויקת, שיגור קרקעי."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134597479538495488/img/rH8c8W4Y6BT-taN2.jpg",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "sentdefender"
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Mystery Chinese VSTOL Fighter Jet Reportedly Conducts Maiden Flight",
+      "he": "דיווחים על טיסת בכורה של מטוס קרב סיני מסתורי בעל יכולת VSTOL"
+     },
+     "s": {
+      "en": "A new single-engine fighter jet, suspected to be China's answer to the F-35B, has been spotted during what appears to be its maiden flight in southwestern China. The aircraft features a design optimized for short takeoff and vertical landing (VSTOL).",
+      "he": "מטוס קרב חד-מנועי חדש, החשוד כמענה הסיני ל-F-35B, נצפה במהלך מה שנראה כטיסת הבכורה שלו בדרום-מערב סין. המטוס כולל תכנון המותאם להמראה קצרה ונחיתה אנכית (VSTOL)."
+     },
+     "what": {
+      "en": "Video footage emerged on Chinese social media showing a single-engine fighter jet with a squared-off air intake and a configuration consistent with VSTOL capabilities. Analysts suggest the aircraft is a technology demonstrator or prototype for the People's Liberation Army Navy (PLAN) to be used on Type 075 or Type 076 amphibious assault ships. The flight took place near a major aviation hub in southwestern China.",
+      "he": "תיעוד וידאו שעלה ברשתות החברתיות בסין מציג מטוס קרב חד-מנועי עם כונס אוויר מרובע ותצורה התואמת יכולות VSTOL. אנליסטים מעריכים כי המטוס הוא מדגים טכנולוגי או אב-טיפוס עבור הצי הסיני (PLAN) לשימוש על ספינות סער אמפיביות מדגם Type 075 או Type 076. הטיסה התקיימה סמוך למרכז תעופה מרכזי בדרום-מערב סין."
+     },
+     "figs": {
+      "seller": "AVIC / Guizhou Aviation Industry Group",
+      "buyer": "PLAN (Potential)",
+      "item": "VSTOL Fighter Prototype",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: AVIC / Guizhou Aviation Industry Group · buyer: PLAN (Potential) · item: VSTOL Fighter Prototype · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "ספק: AVIC / Guizhou Aviation Industry Group · רוכש/מפעיל: הצי הסיני (PLAN) (פוטנציאלי) · מערכת/פרויקט: אב-טיפוס למטוס קרב בעל יכולת המראה ונחיתה אנכית (VSTOL) · היקף: לא פורסם · תאריך עסקה: 20-12-2026 · תאריך דיווח: 20-12-2026"
+     },
+     "why": {
+      "en": "If confirmed, this aircraft would break the U.S. monopoly on modern VSTOL stealth fighters, significantly enhancing China's power projection capabilities from smaller flight decks and amphibious platforms.",
+      "he": "אם יאושר, מטוס זה ישבור את המונופול האמריקאי על מטוסי קרב חמקנים מסוג VSTOL, וישפר משמעותית את יכולות הקרנת הכוח של סין מסיפוני טיסה קטנים ופלטפורמות אמפיביות."
+     },
+     "israel": {
+      "en": "Israel monitors Chinese naval aviation developments due to their potential impact on global maritime security and technology transfer to regional actors.",
+      "he": "ישראל עוקבת אחר התפתחויות בתעופה הימית של סין בשל השפעתן הפוטנציאלית על הביטחון הימי העולמי והעברת טכנולוגיה לשחקנים אזוריים."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://www.linkedin.com/feed/update/urn:li:activity:7540358848633561088/"
+      }
+     ],
+     "geo": {
+      "lat": 26.58,
+      "lng": 106.71,
+      "label_en": "Guizhou, China",
+      "label_he": "גוויז׳ו, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Sino-VSTOL Fighter",
+       "name_he": "מטוס קרב VSTOL סיני",
+       "manufacturer": "AVIC",
+       "country": "China",
+       "category_en": "VSTOL Stealth Fighter",
+       "category_he": "מטוס קרב חמקן VSTOL",
+       "specs_en": "Single-engine, short takeoff and vertical landing capable.",
+       "specs_he": "חד-מנועי, בעל יכולת המראה קצרה ונחיתה אנכית."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4117.jpg",
+     "photo_outlet": "Defence Blog",
+     "photo_credit_en": "Photo: via Chinese Social Media",
+     "photo_credit_he": "תמונה: דרך הרשתות החברתיות בסין",
+     "photo_caption_en": "A blurry image of the mystery fighter jet during its reported maiden flight.",
+     "photo_caption_he": "תמונה מטושטשת של מטוס הקרב המסתורי במהלך טיסת הבכורה המדווחת שלו.",
+     "note": {
+      "en": "UPDATE/UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "QA",
+     "countryHe": "קטר",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Qatar Showcases Ukrainian 'Bullet' Interceptor Drone in Independence Day Parade",
+      "he": "קטר הציגה את רחפן היירוט האוקראיני 'Bullet' במצעד יום העצמאות"
+     },
+     "s": {
+      "en": "During its Independence Day parade in Doha, Qatar revealed it has equipped its forces with the 'Bullet' interceptor drone produced by the Ukrainian firm General Cherry.",
+      "he": "במהלך מצעד יום העצמאות בדוחה, חשפה קטר כי הצטיידה ברחפן היירוט 'Bullet' מתוצרת החברה האוקראינית General Cherry."
+     },
+     "what": {
+      "en": "The 'Bullet' is a high-speed interceptor drone designed to neutralize enemy UAVs through kinetic impact or proximity detonation. Its appearance in the Qatari parade marks a significant export success for Ukrainian defense technology in the Gulf region. The system is part of Qatar's broader effort to modernize its counter-UAS capabilities ahead of regional security challenges.",
+      "he": "ה-'Bullet' הוא רחפן יירוט מהיר המיועד לנטרול כטב״מים עוינים באמצעות פגיעה קינטית או פיצוץ קרבה. הופעתו במצעד הקטרי מסמנת הצלחת ייצוא משמעותית לטכנולוגיה ביטחונית אוקראינית באזור המפרץ. המערכת היא חלק ממאמץ רחב יותר של קטר למודרניזציה של יכולות ההגנה נגד כטב״מים שלה."
+     },
+     "figs": {
+      "seller": "General Cherry",
+      "buyer": "Qatar",
+      "item": "Bullet Interceptor Drone",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-20",
+      "en": "seller: General Cherry · buyer: Qatar · item: Bullet Interceptor Drone · val: Undisclosed · deal_date: 2026-12-18 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: General Cherry · רוכש/מפעיל: Qatar · מערכת/פרויקט: Bullet Interceptor Drone · היקף: Undisclosed · תאריך: 2026-12-18 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "The adoption of Ukrainian C-UAS technology by a major Gulf state highlights the combat-proven reputation of Ukrainian systems and the shifting dynamics of defense procurement in the Middle East.",
+      "he": "אימוץ טכנולוגיית הגנה נגד כטב״מים אוקראינית על ידי מדינה מרכזית במפרץ מדגיש את המוניטין המוכח בקרב של המערכות האוקראיניות ואת הדינמיקה המשתנה של הרכש הביטחוני במזרח התיכון."
+     },
+     "israel": {
+      "en": "Israel is a global leader in C-UAS technology (e.g., Rafael's Drone Dome); the entry of Ukrainian competitors into the Gulf market is a notable development for Israeli defense exporters.",
+      "he": "ישראל היא מובילה עולמית בטכנולוגיית הגנה נגד כטב״מים (למשל ה-Drone Dome של רפאל); כניסת מתחרים אוקראינים לשוק המפרץ היא התפתחות ראויה לציון עבור היצואנים הביטחוניים בישראל."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2134582129551962119"
+      }
+     ],
+     "geo": {
+      "lat": 25.28,
+      "lng": 51.53,
+      "label_en": "Doha, Qatar",
+      "label_he": "דוחה, קטר"
+     },
+     "systems": [
+      {
+       "name_en": "Bullet Interceptor Drone",
+       "name_he": "רחפן יירוט Bullet",
+       "manufacturer": "General Cherry",
+       "country": "Ukraine",
+       "category_en": "C-UAS Interceptor",
+       "category_he": "מיירט כטב״ם",
+       "specs_en": "High-speed, kinetic/proximity interceptor.",
+       "specs_he": "מהירות גבוהה, יירוט קינטי או באמצעות פיצוץ קרבה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134582055006572544/img/QnNVF9fY9q7-9-6o.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "presamiga"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "China's New Large Replenishment Oiler Commences Sea Trials",
+      "he": "מכלית התדלוק הגדולה החדשה של סין החלה בניסויי ים"
+     },
+     "s": {
+      "en": "A successor to the Type 901 very large replenishment oiler has reportedly commenced sea trials, marking a further expansion of the PLAN's blue-water logistical capabilities.",
+      "he": "יורשת למכלית התדלוק הגדולה מאוד מדגם Type 901 החלה על פי הדיווחים בניסויי ים, מה שמסמן הרחבה נוספת של היכולות הלוגיסטיות של הצי הסיני במים עמוקים (Blue-water navy)."
+     },
+     "what": {
+      "en": "The new vessel, which appears to be an improved version or successor to the Type 901 class, was spotted undergoing sea trials or relocation. These massive ships are designed to support carrier strike groups by providing fuel, ammunition, and supplies at sea, enabling long-duration deployments far from Chinese shores.",
+      "he": "הספינה החדשה, שנראית כגרסה משופרת או יורשת לסדרת ה-Type 901, נצפתה במהלך ניסויי ים או העתקה. ספינות ענק אלו מיועדות לתמוך בקבוצות תקיפה של נושאות מטוסים על ידי אספקת דלק, תחמושת וציוד בלב ים, מה שמאפשר פריסות ארוכות טווח הרחק מחופי סין."
+     },
+     "figs": {
+      "seller": "Chinese State Shipyard",
+      "buyer": "PLAN",
+      "item": "Large Replenishment Oiler",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: Chinese State Shipyard · buyer: PLAN · item: Large Replenishment Oiler · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "ספק: מספנה ממשלתית סינית · רוכש/מפעיל: הצי הסיני (PLAN) · מערכת/פרויקט: מכלית תדלוק ימית גדולה · היקף: לא פורסם · תאריך עסקה: 20-12-2026 · תאריך דיווח: 20-12-2026"
+     },
+     "why": {
+      "en": "Logistical support is the primary bottleneck for blue-water naval operations; the addition of more Type 901-class vessels is essential for China's ambition to maintain a persistent global naval presence.",
+      "he": "תמיכה לוגיסטית היא צוואר הבקבוק העיקרי למבצעים ימיים במים עמוקים; הוספת ספינות נוספות מסדרת ה-Type 901 חיונית לשאיפתה של סין לשמור על נוכחות ימית גלובלית רציפה."
+     },
+     "israel": {
+      "en": "Israel monitors the expansion of the PLAN's global reach, particularly as it relates to maritime security in the Indian Ocean and Red Sea.",
+      "he": "ישראל עוקבת אחר התרחבות הטווח הגלובלי של הצי הסיני, במיוחד בכל הנוגע לביטחון הימי באוקיינוס ההודי ובים האדום."
+     },
+     "src": [
+      {
+       "t": "AlexLuck9",
+       "u": "https://x.com/AlexLuck9/status/2134571095894442385"
+      }
+     ],
+     "geo": {
+      "lat": 31.23,
+      "lng": 121.47,
+      "label_en": "Shanghai, China",
+      "label_he": "שנגחאי, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Type 901 Successor",
+       "name_he": "יורשת ה-Type 901",
+       "manufacturer": "CSSC",
+       "country": "China",
+       "category_en": "Fast Combat Support Ship",
+       "category_he": "ספינת תמיכה קרבית מהירה",
+       "specs_en": "Displacement: ~45,000 tons; designed for carrier group support.",
+       "specs_he": "הדחק: כ-45,000 טון; מיועדת לתמיכה בקבוצות נושאות מטוסים."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ9qQVYbQAA4WIV.jpg?name=orig",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "AlexLuck9"
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Maritime Interdiction",
+     "typeHe": "יירוט ימי",
+     "h": {
+      "en": "Briefly noted: U.S. SOUTHCOM destroys narco-vessel in Caribbean, four operators killed.",
+      "he": "בקצרה: פיקוד הדרום של ארה״ב השמיד כלי שיט להברחת סמים בים הקריבי, ארבעה מפעילים חוסלו."
+     },
+     "s": {
+      "en": "U.S. SOUTHCOM forces intercepted and destroyed a narco-vessel in the Caribbean Sea during a storm; all four operators on board were killed.",
+      "he": "כוחות פיקוד הדרום של ארה״ב יירטו והשמידו כלי שיט להברחת סמים בים הקריבי במהלך סערה; ארבעת המפעילים שהיו על הסיפון חוסלו."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2134572485224038906"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134476542646362112/img/KODG0raX68ZwJA_g.jpg",
+     "photo_outlet": "presamiga",
+     "geo": {
+      "lat": 38.8198,
+      "lng": -77.2747,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__d3",
+       "name_en": "Maritime Interdiction",
+       "name_he": "יירוט ימי",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Industry News",
+     "typeHe": "חדשות התעשייה",
+     "h": {
+      "en": "Briefly noted: Hybrid Air Vehicles (HAV) enters insolvency proceedings.",
+      "he": "בקצרה: חברת Hybrid Air Vehicles (HAV) נכנסת להליכי חדלות פירעון."
+     },
+     "s": {
+      "en": "Hybrid Air Vehicles, the developer of the Airlander hybrid airship, is reportedly taking advice on insolvency proceedings.",
+      "he": "חברת Hybrid Air Vehicles, מפתחת ספינת האוויר ההיברידית Airlander, נועצת על פי הדיווחים לגבי הליכי חדלות פירעון."
+     },
+     "src": [
+      {
+       "t": "Rotorfocus",
+       "u": "https://x.com/Rotorfocus/status/2134596398654148804"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://makesaerosense.com/wp-content/uploads/2026/12/airlander-10-makes-historic-first-flight-hav-photo-aug16.jpg",
+     "photo_outlet": "Rotorfocus",
+     "geo": {
+      "lat": 51.5333,
+      "lng": 0.073,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__b3",
+       "name_en": "Industry News",
+       "name_he": "חדשות התעשייה",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Briefly noted: Ukrainian F-16 undergoing repairs in Belgium after debris damage.",
+      "he": "בקצרה: מטוס F-16 אוקראיני עובר תיקונים בבלגיה לאחר שנפגע מרסיסים."
+     },
+     "s": {
+      "en": "A Ukrainian F-16 fighter jet is being repaired in Belgium after sustaining damage from debris during operational activity.",
+      "he": "מטוס קרב F-16 אוקראיני עובר תיקונים בבלגיה לאחר שספג נזק מרסיסים במהלך פעילות מבצעית."
+     },
+     "src": [
+      {
+       "t": "Rotorfocus",
+       "u": "https://x.com/Rotorfocus/status/2134610321088315806"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134607022423228416/img/7DgbaFGqhRvwqdzG.jpg",
+     "photo_outlet": "Rotorfocus",
+     "geo": {
+      "lat": 50.5634,
+      "lng": 30.446,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__b4",
+       "name_en": "Fighter Aircraft",
+       "name_he": "מטוס קרב",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Armored Vehicles",
+     "typeHe": "רכב קרבי משוריין",
+     "h": {
+      "en": "Briefly noted: Babcock to build Patria 6x6 armored vehicles at Devonport Royal Dockyard.",
+      "he": "בקיצור: חברת Babcock תייצר רכבי רק״ם מסוג Patria 6x6 במספנת הצי המלכותי בדבונפורט."
+     },
+     "s": {
+      "en": "Babcock International plans to establish a production line for the Patria 6x6 armored vehicle at its Devonport facility in the UK.",
+      "he": "חברת Babcock International מתכננת להקים קו ייצור לרק״ם ה-Patria 6x6 במתקניה בדבונפורט, בריטניה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/britains-babcock-says-it-plans-to-build-patria-6x6-armoured-vehicles-at-devonport-royal-dockyard/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/KNDS-and-Patria-prepare-German-assembly-of-6x6-armored-vehicles-building-local-production-capacity-for-the-CAVS-program-in-Freisen.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 51.3333,
+      "lng": -0.3522,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__c3",
+       "name_en": "Armored Vehicles",
+       "name_he": "רכב קרבי משוריין",
+       "manufacturer": "UK",
+       "country": "UK",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Robotics",
+     "typeHe": "רובוטיקה",
+     "h": {
+      "en": "Briefly noted: South Korean firms showcase quadruped robots for ROKA TIGER+ program.",
+      "he": "בקיצור: חברות דרום קוריאניות מציגות רובוטים מרובעי רגליים עבור תוכנית TIGER+ של צבא דרום קוריאה (ROKA)."
+     },
+     "s": {
+      "en": "At K-DEX 2026, South Korean companies like Raion Robotics presented quadruped uncrewed ground vehicles (Q-UGVs) for the army's modernization requirements.",
+      "he": "בתערוכת K-DEX 2026, חברות דרום קוריאניות דוגמת Raion Robotics הציגו כרב״מים מרובעי רגליים (Q-UGVs) כמענה לדרישות המודרניזציה של הצבא."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-korean-companies-pursue-army-interest-in-quadruped-robots-foc/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/QUGV-1-scaled.jpg",
+     "photo_outlet": "Asian Military Review",
+     "geo": {
+      "lat": 37.5332,
+      "lng": 126.7889,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__a4",
+       "name_en": "Robotics",
+       "name_he": "רובוטיקה",
+       "manufacturer": "KR",
+       "country": "KR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "Briefly noted: U.S. Army MV-75 Cheyenne II tiltrotors to receive portable oxygen generators.",
+      "he": "בקיצור: מטוסי הרוטור המוטה MV-75 Cheyenne II של צבא ארה״ב יצוידו במחוללי חמצן ניידים."
+     },
+     "s": {
+      "en": "The addition of portable oxygen generators will allow unpressurized MV-75 crews to fly at higher altitudes for long-distance transits.",
+      "he": "הוספת מחוללי החמצן הניידים תאפשר לצוותי ה-MV-75, הטסים בכלי טיס ללא דיחוס, לטוס בגבהים רמים יותר בטיסות העברה לטווחים ארוכים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/mv-75-supplemental-oxygen-long-distance-self-deployment.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.8205,
+      "lng": -76.8809,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1400__b5",
+       "name_en": "Aerial Platforms",
+       "name_he": "פלטפורמות אוויריות",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 15 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 15 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-20-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134597479538495488/img/rH8c8W4Y6BT-taN2.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Video footage has been released showing the moment that a FP-5 “Flamingo” Long-Range, Ground-Launched Cruise Missile, produced by the Ukrainian defense firm Fire Point, struck the rail portion of the Kerch Strait Bridge last night during a ",
+     "caption_he": "אוקראינה חושפת את טיל השיוט FP-5 'פלמינגו' לאחר התקיפה בגשר קרץ׳",
+     "credit_en": "Photo via sentdefender",
+     "credit_he": "תמונה דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Thermal imaging of a cruise missile nose cone with a flamingo graphic",
+     "context_reason": "The image shows a thermal view of a missile nose cone, which aligns with the story about the FP-5 'Flamingo' cruise missile, including a visual nod to its name.",
+     "dimensions": "640x352",
+     "local_src": "img/2026-12-20-1400/C1.jpg"
+    },
+    "B1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4117.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "A blurry image of the mystery fighter jet during its reported maiden flight.",
+     "caption_he": "תמונה מטושטשת של מטוס הקרב המסתורי במהלך טיסת הבכורה המדווחת שלו.",
+     "credit_en": "Photo: via Chinese Social Media",
+     "credit_he": "תמונה: דרך הרשתות החברתיות בסין",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1400x917",
+     "local_src": "img/2026-12-20-1400/B1.jpg"
+    },
+    "A2": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134582055006572544/img/QnNVF9fY9q7-9-6o.jpg",
+     "outlet": "presamiga",
+     "caption_en": "קטר: מתוך המצעד הצבאי לרגל יום העצמאות של קטר בדוחה. נראה שהקטרים הצטיידו ברחפן יירוט Bullet מתוצרת General Cherry האוקראינית...",
+     "caption_he": "קטר הציגה את רחפן היירוט האוקראיני 'Bullet' במצעד יום העצמאות",
+     "credit_en": "Photo via presamiga",
+     "credit_he": "תמונה דרך presamiga",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Qatari military personnel carrying Bullet interceptor drones during a parade",
+     "context_reason": "The image clearly shows the specific military hardware (Bullet interceptor drone) mentioned in the headline being carried by personnel in a parade setting.",
+     "dimensions": "1200x665",
+     "local_src": "img/2026-12-20-1400/A2.jpg"
+    },
+    "D2": {
+     "url": "https://pbs.twimg.com/media/HZ9qQVYbQAA4WIV.jpg?name=orig",
+     "outlet": "AlexLuck9",
+     "caption_en": "ספינת האספקה והתדלוק המתקדמת בעולם יצאה להפלגה מבצעית.",
+     "caption_he": "מכלית התדלוק הגדולה החדשה של סין החלה בניסויי ים",
+     "credit_en": "Photo via AlexLuck9",
+     "credit_he": "תמונה דרך AlexLuck9",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Type 901 replenishment oiler at sea",
+     "context_reason": "The image depicts a large replenishment oiler consistent with the Type 901 class, which is the subject of the article regarding the PLAN's logistical capabilities.",
+     "dimensions": "1600x754",
+     "local_src": "img/2026-12-20-1400/D2.jpg"
+    },
+    "D3": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134476542646362112/img/KODG0raX68ZwJA_g.jpg",
+     "outlet": "presamiga",
+     "caption_en": "SOUTHCOM: עוד סירת סמים ירדה בסערה למצולות בים הקריבי. ארבעת המפעילים חוסלו...",
+     "caption_he": "בקצרה: פיקוד הדרום של ארה״ב השמיד כלי שיט להברחת סמים בים הקריבי, ארבעה מפעילים חוסלו.",
+     "credit_en": "Photo via presamiga",
+     "credit_he": "תמונה דרך presamiga",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Aerial surveillance footage of a narco-vessel",
+     "context_reason": "The image is an official unclassified surveillance capture showing a vessel at sea, which directly corresponds to the SOUTHCOM interdiction operation described in the story.",
+     "dimensions": "1118x630",
+     "local_src": "img/2026-12-20-1400/D3.jpg"
+    },
+    "B3": {
+     "url": "https://makesaerosense.com/wp-content/uploads/2026/12/airlander-10-makes-historic-first-flight-hav-photo-aug16.jpg",
+     "outlet": "Rotorfocus",
+     "caption_en": "Briefly noted: Hybrid Air Vehicles (HAV) enters insolvency proceedings.",
+     "caption_he": "בקצרה: חברת Hybrid Air Vehicles (HAV) נכנסת להליכי חדלות פירעון.",
+     "credit_en": "Photo via Rotorfocus",
+     "credit_he": "תמונה דרך Rotorfocus",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Airlander 10 hybrid airship in flight",
+     "context_reason": "The image directly depicts the Airlander 10, which is the specific system developed by the company mentioned in the story.",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-20-1400/B3.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134607022423228416/img/7DgbaFGqhRvwqdzG.jpg",
+     "outlet": "Rotorfocus",
+     "caption_en": "A clip from a VRT report showing one of Ukraine’s F-16s undergoing repairs in Belgium after being damaged by debris from an intercepted Russian drone.",
+     "caption_he": "בקצרה: מטוס F-16 אוקראיני עובר תיקונים בבלגיה לאחר שנפגע מרסיסים.",
+     "credit_en": "Photo via Rotorfocus",
+     "credit_he": "תמונה דרך Rotorfocus",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Close-up of damage to an F-16 aircraft panel",
+     "context_reason": "The image shows physical damage to an aircraft panel consistent with the report of an F-16 undergoing repairs due to debris.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-20-1400/B4.jpg"
+    },
+    "C3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/KNDS-and-Patria-prepare-German-assembly-of-6x6-armored-vehicles-building-local-production-capacity-for-the-CAVS-program-in-Freisen.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "KNDS and Patria are preparing to start final assembly of Patria 6x6 armored personnel carriers in Freisen, Germany, at the end of 2026. The first series vehicles will come from Finnish production, with specific equipment kits fitted and final assembly completed at the Saarland site.",
+     "caption_he": "בקיצור: חברת Babcock תייצר רכבי רק״ם מסוג Patria 6x6 במספנת הצי המלכותי בדבונפורט.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Patria 6x6 armored personnel carrier on display",
+     "context_reason": "The image depicts the exact vehicle model (Patria 6x6) discussed in the article, which is highly relevant for illustrating the technology despite the caption referencing a different production site.",
+     "dimensions": "900x675",
+     "local_src": "img/2026-12-20-1400/C3.jpg"
+    },
+    "A4": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/QUGV-1-scaled.jpg",
+     "outlet": "Asian Military Review",
+     "caption_en": "LIG Defense & Aerospace showcased armed and reconnaissance variants of the Ghost Robotics Vision 60 quadruped following its majority investment in the US company. (JR Ng)",
+     "caption_he": "בקיצור: חברות דרום קוריאניות מציגות רובוטים מרובעי רגליים עבור תוכנית TIGER+ של צבא דרום קוריאה (ROKA).",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ghost Robotics Vision 60 quadruped robots on display at a defense exhibition",
+     "context_reason": "The image directly depicts the quadruped uncrewed ground vehicles (Q-UGVs) mentioned in the story, shown at a defense exhibition booth.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-20-1400/A4.jpg"
+    },
+    "B5": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/mv-75-supplemental-oxygen-long-distance-self-deployment.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+     "caption_he": "בקיצור: מטוסי הרוטור המוטה MV-75 Cheyenne II של צבא ארה״ב יצוידו במחוללי חמצן ניידים.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Two MV-75 Cheyenne II tiltrotor aircraft in flight",
+     "context_reason": "The image directly depicts the specific military aircraft mentioned in the headline and summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-20-1400/B5.jpg"
+    }
+   }
+  },
   "2026-12-20-1000": {
    "date": "2026-12-20",
    "slot": "1000",
