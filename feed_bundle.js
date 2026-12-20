@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-20-1800",
+ "updated_at": "2026-12-20-2200",
  "dates": [
+  "2026-12-20-2200",
   "2026-12-20-1800",
   "2026-12-20-1400",
   "2026-12-20-1000",
@@ -13591,6 +13592,157 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-20-2200": {
+   "date": "2026-12-20",
+   "slot": "2200",
+   "wstart": "2026-12-20T16:02:00Z",
+   "wend": "2026-12-20T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel selects contractor for new Eilat naval base to bolster Red Sea security.",
+      "U.S. Air Force significantly expands F-15EX procurement target to 268 aircraft.",
+      "L3Harris breaks ground on USD 1 billion rocket motor facility in Virginia.",
+      "New mysterious single-engine fighter jet spotted in China."
+     ],
+     "he": [
+      "ישראל בחרה קבלן להקמת בסיס ימי חדש באילת לחיזוק הביטחון במרחב הים האדום.",
+      "חיל האוויר האמריקני מרחיב משמעותית את יעד הרכש של מטוסי F-15EX ל-268 יחידות.",
+      "חברת L3Harris החלה בהקמת מתקן לייצור מנועים רקטיים בווירג'יניה בהשקעה של מיליארד דולר.",
+      "מטוס קרב מסתורי בעל מנוע יחיד זוהה בסין."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "U.S. Air Force Sets F-15EX Target at 268 Jets",
+      "he": "חיל האוויר האמריקני קובע יעד של 268 מטוסי F-15EX."
+     },
+     "s": {
+      "en": "The U.S. Air Force has more than doubled its procurement target for the Boeing F-15EX Eagle II to 268 aircraft. This shift addresses shortfalls in F-35 acquisition and fleet aging.",
+      "he": "חיל האוויר האמריקני הכפיל את יעד הרכש של מטוסי F-15EX Eagle II מתוצרת בואינג ל-268 מטוסים. המהלך נועד לטפל בחוסרים ברכש מטוסי F-35 ובהתיישנות הצי הקיים."
+     },
+     "what": {
+      "en": "Facing delays in F-35 procurement and the rapid aging of its legacy fleet, the U.S. Air Force has officially increased its F-15EX Eagle II requirement to 268 jets. This represents a significant increase from the previous target of 129 aircraft.",
+      "he": "נוכח עיכובים ברכש מטוסי F-35 והתיישנות מהירה של הצי הקיים, חיל האוויר האמריקני העלה רשמית את דרישתו למטוסי F-15EX Eagle II ל-268 יחידות. מדובר בעלייה משמעותית מהיעד הקודם שעמד על 129 מטוסים."
+     },
+     "figs": {
+      "seller": "Boeing",
+      "buyer": "USAF",
+      "item": "F-15EX Eagle II",
+      "val": "N/A",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: Boeing · buyer: USAF · item: F-15EX Eagle II · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Boeing · רוכש/מפעיל: USAF · מערכת/פרויקט: F-15EX Eagle II · תאריך: 2026-12-20 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "The F-15EX provides a high-payload, long-range capability that complements the F-35's stealth, ensuring force capacity.",
+      "he": "ה-F-15EX מספק יכולת נשיאת חימוש כבדה וטווח ארוך, המשלימים את יכולות החמקנות של ה-F-35 ומבטיחים את עוצמת הכוח."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-sets-f-15ex-target-at-268-jets-more-than-doubling-earlier-plans-as-f-35-buys-keep-falling-short/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי., ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-15EX Eagle II",
+       "name_he": "F-15EX איגל 2",
+       "manufacturer": "Boeing",
+       "country": "USA",
+       "category_en": "4.5 Generation Fighter",
+       "category_he": "מטוס קרב דור 4.5",
+       "specs_en": "Advanced AESA radar, fly-by-wire, high payload capacity.",
+       "specs_he": "מכ״ם AESA מתקדם, מערכת בקרת טיסה דיגיטלית, יכולת נשיאת חימוש גבוהה."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/08/U.S.-signs-agreement-worth-more-than-131-billion-with-Boeing-for-F-15-production-upgrades-and-global-fleet-support-services.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Defence Industry Europe",
+     "photo_credit_he": "תמונה: Defence Industry Europe",
+     "photo_caption_en": "F-15EX Eagle II production line.",
+     "photo_caption_he": "קו הייצור של מטוסי F-15EX איגל 2.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 5 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 5 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Monitor Chinese VSTOL fighter development progress.",
+     "Track U.S. F-15EX production ramp-up.",
+     "Observe West Bank security situation following recent arson reports.",
+     "Follow KNDS integration progress under German state shareholding."
+    ],
+    "he": [
+     "מעקב אחר התקדמות פיתוח מטוס ה-VSTOL הסיני.",
+     "מעקב אחר הגברת קצב הייצור של מטוסי F-15EX בארה״ב.",
+     "מעקב אחר המצב הביטחוני ביהודה ושומרון בעקבות דיווחי ההצתות האחרונים.",
+     "מעקב אחר התקדמות השילוב של KNDS תחת בעלות המדינה הגרמנית."
+    ]
+   },
+   "edition_key": "2026-12-20-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/08/U.S.-signs-agreement-worth-more-than-131-billion-with-Boeing-for-F-15-production-upgrades-and-global-fleet-support-services.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "F-15EX Eagle II production line.",
+     "caption_he": "קו הייצור של מטוסי F-15EX איגל 2.",
+     "credit_en": "Photo: Defence Industry Europe",
+     "credit_he": "תמונה: Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing F-15EX Eagle II fighter aircraft in flight",
+     "context_reason": "The image depicts the exact military aircraft (F-15EX) discussed in the article headline and summary.",
+     "dimensions": "850x582",
+     "local_src": "img/2026-12-20-2200/A2.jpg"
+    }
+   }
+  },
   "2026-12-20-1800": {
    "date": "2026-12-20",
    "slot": "1800",
@@ -14370,6 +14522,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/israel-picks-builder-for-105-5-million-navy-base-in-eilat/"
+      },
+      {
        "t": "manniefabian",
        "u": "https://x.com/manniefabian/status/2134599792504275323"
       }
@@ -14397,7 +14553,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-20-2200"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The Israeli Ministry of Defense has awarded a tender to a domestic construction firm to build a new naval base in the Red Sea port of Eilat. The project will modernize naval facilities and release approximately 100 dunams of land for civilian development.",
+      "The Israeli Ministry of Defense has finalized the selection of a construction firm to build a new naval base in Eilat. The project aims to enhance operational response capabilities in the Red Sea.",
+      "The Israeli Ministry of Defense awarded a tender to a domestic construction firm for the development of a new naval base in Eilat. Valued at approximately USD 105.5 million, the facility is designed to modernize naval infrastructure and improve the IDF's strat"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Israel Selects Builder for USD 105.5 Million Navy Base in Eilat",
+        "he": "ישראל בחרה קבלן להקמת בסיס ימי באילת בעלות של 105.5 מיליון דולר."
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-20-2200"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -14481,8 +14659,8 @@ window.DEFENSE_BRIEF_FEED = {
      "domain": "aerial",
      "priority": "high",
      "statuses": [
-      "UPDATE",
-      "UNCONFIRMED"
+      "CONFIRMED",
+      "UPDATE"
      ],
      "country": "CN",
      "countryHe": "סין",
@@ -14520,6 +14698,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter"
+      },
+      {
        "t": "RupprechtDeino",
        "u": "https://www.linkedin.com/feed/update/urn:li:activity:7540358848633561088/"
       }
@@ -14551,7 +14733,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "UPDATE/UNCONFIRMED — Verified via cited open source(s).",
       "he": "UPDATE/UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-20-2200"
+     ],
+     "_all_countries": [
+      "cn"
+     ],
+     "_merged_facts": [
+      "A new single-engine fighter jet, suspected to be China's answer to the F-35B, has been spotted during what appears to be its maiden flight in southwestern China. The aircraft features a design optimized for short takeoff and vertical landing (VSTOL).",
+      "A new, previously unseen tactical jet has been spotted at a Chinese testing facility. Analysts speculate it may be a VSTOL-capable aircraft designed for short-runway operations.",
+      "Footage circulating on social media shows a mysterious single-engine fighter jet at a testing facility in southwestern China. Aviation experts are analyzing the design, noting features that suggest potential VSTOL capabilities, which would represent a signific"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Mystery Single-Engine Fighter Jet Spotted in China",
+        "he": "מטוס קרב מסתורי בעל מנוע יחיד זוהה בסין."
+       },
+       "t": "The War Zone",
+       "edition": "2026-12-20-2200"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -15277,6 +15481,21 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image directly depicts the specific military aircraft mentioned in the headline and summary.",
      "dimensions": "1600x900",
      "local_src": "img/2026-12-20-1400/B5.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-israel-navy-base-eilat.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Israel Selects Builder for USD 105.5 Million Navy Base in Eilat",
+     "caption_he": "ישראל בחרה קבלן להקמת בסיס ימי באילת בעלות של 105.5 מיליון דולר.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Israeli Navy patrol boat in the Red Sea",
+     "context_reason": "The image depicts an Israeli Navy patrol boat operating in the Red Sea, which is directly relevant to the context of enhancing naval capabilities in Eilat.",
+     "dimensions": "1600x898",
+     "local_src": "img/2026-12-20-1400/D1.jpg"
     }
    }
   },
@@ -15780,6 +15999,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/niederlande-bestellen-amphibienfahrzeug-m3-bei-gdels/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/netherlands-orders-gdels-m3-amphibious-bridges-for-its-army/"
       }
      ],
      "geo": {
@@ -15805,7 +16028,28 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "photo_outlet": "Hartpunkt"
+     "photo_outlet": "Hartpunkt",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-20-2200"
+     ],
+     "_all_countries": [
+      "nl"
+     ],
+     "_merged_facts": [
+      "The Dutch procurement agency COMMIT has signed a contract for M3 amphibious bridge and ferry systems from General Dynamics.",
+      "The Dutch Ministry of Defense has ordered M3 amphibious bridge and ferry systems from General Dynamics European Land Systems (GDELS) to enhance mobile river-crossing capabilities."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Netherlands Orders GDELS M3 Amphibious Bridge Systems",
+        "he": "הולנד מזמינה מערכות גישור אמפיביות מסוג M3 מ-GDELS"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-20-2200"
+      }
+     ]
     },
     {
      "id": "D3",
@@ -19024,6 +19268,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/l3harris-expands-on-two-fronts-1-billion-rocket-motor-campus-and-doubled-submarine-power-capacity/"
       }
      ],
      "geo": {
@@ -19053,7 +19301,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-20-2200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "L3Harris has begun construction on a USD 1 billion expansion of its solid rocket motor campus in Virginia. The facility is designed to triple munitions manufacturing capacity to meet surging military demand.",
+      "L3Harris has begun construction on a new USD 1 billion rocket motor facility in Virginia. The site aims to significantly increase production capacity for critical munitions.",
+      "L3Harris Technologies has officially broken ground on a USD 1 billion expansion of its solid rocket motor campus in Virginia. The facility will utilize advanced automation to nearly double production capacity for systems like the Javelin missile, addressing ur"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "L3Harris Breaks Ground on USD 1 Billion Rocket Motor Campus",
+        "he": "L3Harris החלה בהקמת מתקן מנועים רקטיים בהשקעה של מיליארד דולר"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-20-2200"
+      }
+     ]
     }
    ],
    "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
