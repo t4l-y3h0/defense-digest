@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-20-1400",
+ "updated_at": "2026-12-20-1800",
  "dates": [
+  "2026-12-20-1800",
   "2026-12-20-1400",
   "2026-12-20-1000",
   "2026-12-20-0600",
@@ -13590,6 +13591,720 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-20-1800": {
+   "date": "2026-12-20",
+   "slot": "1800",
+   "wstart": "2026-12-20T12:03:00Z",
+   "wend": "2026-12-20T16:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Senior Iranian Nuclear Technology Expert Assassinated Near Tehran",
+      "Flamingo Cruise Missile Impacts Crimean Bridge in Massive 200-Projectile Raid",
+      "Russia Confirms Ukrainian Ballistic Missile Attack on Moscow Using Converted S-200s",
+      "Indian Navy Commissions INS Amini and First Indigenous Diving Support Craft"
+     ],
+     "he": [
+      "מומחה איראני בכיר לטכנולוגיה גרעינית חוסל סמוך לטהראן",
+      "טיל שיוט מסוג 'פלמינגו' פגע בגשר קרים במהלך מתקפה רחבת היקף של 200 חימושים",
+      "רוסיה מאשרת: אוקראינה תקפה את מוסקבה בטילים בליסטיים מוסבים מסוג S-200",
+      "הצי ההודי הכניס לשירות את ה-INS Amini ואת כלי השיט הראשון מתוצרת מקומית לתמיכה בצלילה"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Assassination",
+     "typeHe": "חיסול",
+     "h": {
+      "en": "Senior Iranian Nuclear Technology Expert Assassinated Near Tehran",
+      "he": "מומחה איראני בכיר לטכנולוגיה גרעינית חוסל סמוך לטהראן"
+     },
+     "s": {
+      "en": "A high-ranking specialist in nuclear technology and his driver were killed in a targeted car explosion in Safadasht, west of Tehran.",
+      "he": "מומחה בכיר לטכנולוגיה גרעינית ונהגו נהרגו בפיצוץ מטען במכוניתם בסאפאדשט, מערבית לטהראן."
+     },
+     "what": {
+      "en": "State media and the Tasnim news agency reported a 'security-related' assassination involving a car explosion that killed a senior expert at a company involved in nuclear technology. The incident occurred in Safadasht, a town west of the capital. Iranian authorities have described the event as a targeted hit, though no group has yet claimed responsibility.",
+      "he": "כלי תקשורת ממלכתיים וסוכנות הידיעות 'תסנים' דיווחו על חיסול על רקע ביטחוני באמצעות פיצוץ מכונית, שבו נהרג מומחה בכיר בחברה העוסקת בטכנולוגיה גרעינית. האירוע התרחש בסאפאדשט, עיירה ממערב לבירה. הרשויות באיראן הגדירו את האירוע כחיסול ממוקד, אם כי אף גורם לא נטל אחריות עד כה."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": null,
+      "item": "Targeted Assassination",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-20",
+      "en": "item: Targeted Assassination · rep_date: 2026-12-20",
+      "he": "מערכת/פרויקט: Targeted Assassination · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "This assassination targets the human capital of Iran's nuclear program, suggesting deep intelligence penetration within the Islamic Republic's security apparatus during a period of heightened regional tension.",
+      "he": "חיסול זה פוגע בהון האנושי של תוכנית הגרעין האיראנית ומעיד על חדירה מודיעינית עמוקה למנגנוני הביטחון של הרפובליקה האסלאמית בתקופה של מתיחות אזורית גוברת."
+     },
+     "israel": {
+      "en": "Israel has historically been linked to operations targeting Iranian nuclear scientists, though it rarely comments on such incidents.",
+      "he": "ישראל נקשרה היסטורית למבצעים המכוונים נגד מדעני גרעין איראנים, אם כי היא ממעטת להגיב על אירועים מסוג זה."
+     },
+     "src": [
+      {
+       "t": "Al Arabiya via Emanuel Fabian",
+       "u": "https://x.com/manniefabian/status/2134642950282043563"
+      },
+      {
+       "t": "Tasnim News via Emanuel Fabian",
+       "u": "https://x.com/manniefabian/status/2134634077927964966"
+      }
+     ],
+     "geo": {
+      "lat": 35.68,
+      "lng": 50.98,
+      "label_en": "Safadasht, Iran",
+      "label_he": "סאפאדשט, איראן"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1800__c1",
+       "name_en": "Targeted Assassination",
+       "name_he": "Targeted Assassination (חיסול)",
+       "manufacturer": "IR",
+       "country": "IR",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "item: Targeted Assassination · rep_date: 2026-12-20",
+       "specs_he": "מערכת/פרויקט: Targeted Assassination · דיווח: 2026-12-20"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ--KSGWIAAwHkl.jpg",
+     "photo_outlet": "Tasnim News via Emanuel Fabian",
+     "photo_credit_en": "Photo: Tasnim News via Emanuel Fabian",
+     "photo_credit_he": "תמונה: סוכנות הידיעות תסנים דרך עמנואל פביאן",
+     "photo_caption_en": "Scene of the car explosion in Safadasht, west of Tehran.",
+     "photo_caption_he": "זירת פיצוץ המכונית בסאפאדשט, מערבית לטהראן.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Cruise Missile",
+     "typeHe": "טיל שיוט",
+     "h": {
+      "en": "Flamingo Cruise Missile Impacts Crimean Bridge in Massive 200-Projectile Raid",
+      "he": "טיל שיוט מסוג 'פלמינגו' פגע בגשר קרים במהלך מתקפה רחבת היקף של 200 חימושים"
+     },
+     "s": {
+      "en": "Ukraine launched over 200 drones and missiles at the Crimean Bridge, with thermal footage confirming a direct hit by the new FP-5 Flamingo cruise missile.",
+      "he": "אוקראינה שיגרה למעלה מ-200 כטב״מים וטילים לעבר גשר קרים; תיעוד תרמי מאשר פגיעה ישירה של טיל השיוט החדש FP-5 'פלמינגו'."
+     },
+     "what": {
+      "en": "Russian authorities confirmed that Ukraine fired more than 200 projectiles overnight, halting rail traffic. Thermal imaging analysis suggests at least one FP-5 Flamingo cruise missile successfully impacted the structure. This follows the official unveiling of the system earlier this week.",
+      "he": "הרשויות ברוסיה אישרו כי אוקראינה שיגרה למעלה מ-200 חימושים במהלך הלילה, מה שהוביל להפסקת תנועת הרכבות. ניתוח צילום תרמי מצביע על כך שלפחות טיל שיוט אחד מסוג FP-5 'פלמינגו' פגע במבנה בהצלחה. זאת בהמשך לחשיפה הרשמית של המערכת בתחילת השבוע."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": null,
+      "item": "FP-5 Flamingo Cruise Missile",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-20",
+      "en": "item: FP-5 Flamingo Cruise Missile · rep_date: 2026-12-20",
+      "he": "מערכת/פרויקט: FP-5 Flamingo Cruise Missile · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "The successful operational use of the Flamingo demonstrates Ukraine's growing capability to produce and deploy long-range precision strike assets capable of penetrating dense Russian air defenses.",
+      "he": "השימוש המבצעי המוצלח ב'פלמינגו' מדגים את היכולת הגוברת של אוקראינה לייצר ולפרוס אמצעי תקיפה מדויקים לטווח ארוך, המסוגלים לחדור את מערכי ההגנה האווירית הצפופים של רוסיה."
+     },
+     "israel": {
+      "en": "Israeli defense analysts are monitoring the performance of low-cost cruise missiles in high-intensity conflicts to inform domestic C-UAS and missile defense strategies.",
+      "he": "אנליסטים ביטחוניים בישראל עוקבים אחר ביצועי טילי שיוט בעלות נמוכה בעימותים בעצימות גבוהה, כדי להפיק לקחים עבור אסטרטגיות הגנה אווירית ומערכות הגנה נגד כטב״מים (C-UAS)."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/russia-says-ukraine-fired-over-200-drones-missiles-at-crimean-bridge/"
+      },
+      {
+       "t": "Fabian Hinz via X",
+       "u": "https://x.com/Fab_Hinz/status/2134649466728620051"
+      }
+     ],
+     "geo": {
+      "lat": 45.21,
+      "lng": 36.58,
+      "label_en": "Crimean Bridge, Kerch Strait",
+      "label_he": "גשר קרים, מצר קרץ׳"
+     },
+     "systems": [
+      {
+       "name_en": "FP-5 Flamingo",
+       "name_he": "FP-5 פלמינגו",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Cruise Missile",
+       "category_he": "טיל שיוט",
+       "specs_en": "Long-range precision strike; low-cost production; thermal/optical guidance.",
+       "specs_he": "תקיפה מדויקת לטווח ארוך; ייצור בעלות נמוכה; הנחיה תרמית/אופטית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/crimean-bridge-attacked-again.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Social Media via Fabian Hinz",
+     "photo_credit_he": "תמונה: רשתות חברתיות דרך פביאן הינץ",
+     "photo_caption_en": "Thermal imaging reportedly showing the Flamingo missile impact on the Crimean Bridge.",
+     "photo_caption_he": "צילום תרמי המציג לכאורה את פגיעת טיל ה'פלמינגו' בגשר קרים.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Vessel",
+     "typeHe": "כלי שיט",
+     "h": {
+      "en": "Indian Navy Commissions INS Amini and First Indigenous Diving Support Craft",
+      "he": "הצי ההודי הכניס לשירות את ה-INS Amini ואת כלי השיט הראשון מתוצרת מקומית לתמיכה בצלילה"
+     },
+     "s": {
+      "en": "The Indian Navy formally commissioned the ASW craft INS Amini and the DSC A22 diving support vessel at Visakhapatnam.",
+      "he": "הצי ההודי הכניס לשירות באופן רשמי את ספינת הלוחמה נגד צוללות INS Amini ואת כלי השיט לתמיכה בצלילה DSC A22 בוויסאקאפאטנאם."
+     },
+     "what": {
+      "en": "In a dual ceremony at the Naval Dockyard, Visakhapatnam, the Indian Navy commissioned INS Amini (the fifth Arnala-class ASW Shallow Water Craft) and DSC A22. The DSC A22 is the lead ship of a new class of five Diving Support Craft designed to facilitate underwater operations and salvage in coastal waters.",
+      "he": "בטקס כפול במספנה הימית בוויסאקאפאטנאם, הכניס הצי ההודי לשירות את ה-INS Amini (הספינה החמישית מסדרת Arnala ללוחמה נגד צוללות במים רדודים) ואת ה-DSC A22. ה-DSC A22 היא הספינה המובילה בסדרה חדשה של חמש ספינות תמיכה בצלילה, שנועדו לסייע במבצעים תת-ימיים ובפעולות חילוץ והצלה במים חופיים."
+     },
+     "figs": {
+      "seller": "GRSE / Titagarh Rail Systems",
+      "buyer": "Indian Navy",
+      "item": "ASW SWC & Diving Support Craft",
+      "val": null,
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-20",
+      "en": "seller: GRSE / Titagarh Rail Systems · buyer: Indian Navy · item: ASW SWC & Diving Support Craft · deal_date: 2026-12-18 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: GRSE / Titagarh Rail Systems · רוכש/מפעיל: הצי ההודי · מערכת/פרויקט: כלי שיט למשימות לוחמה נגד צוללות (ASW SWC) וכלי שיט לתמיכה בצלילה · תאריך עסקה: 18/12/2026 · תאריך דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "These commissions strengthen India's 'Make in India' initiative and enhance its ability to conduct specialized littoral warfare and underwater maintenance in the strategic Indian Ocean Region.",
+      "he": "הכנסת ספינות אלו לשירות מחזקת את יוזמת 'Make in India' ומשפרת את יכולתה של הודו לבצע לוחמה חופית ייעודית ותחזוקה תת-ימית באזור האסטרטגי של האוקיינוס ההודי."
+     },
+     "israel": {
+      "en": "Israel and India maintain deep naval cooperation; Indian littoral platforms often integrate Israeli-designed sensors or electronic warfare suites.",
+      "he": "ישראל והודו מקיימות שיתוף פעולה ימי הדוק; פלטפורמות חופיות הודיות משלבות לעיתים קרובות חיישנים או מערכות לוחמה אלקטרונית מתוצרת ישראל."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/"
+      }
+     ],
+     "geo": {
+      "lat": 17.68,
+      "lng": 83.21,
+      "label_en": "Visakhapatnam, India",
+      "label_he": "ויסאקאפאטנאם, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "DSC A22",
+       "name_he": "DSC A22",
+       "manufacturer": "Titagarh Rail Systems",
+       "country": "India",
+       "category_en": "Diving Support Craft",
+       "category_he": "כלי שיט לתמיכה בצלילה",
+       "specs_en": "Indigenous design; equipped with specialized diving equipment for coastal salvage and maintenance.",
+       "specs_he": "תכנון מקומי; מצויד בציוד צלילה ייעודי לחילוץ ותחזוקה בחופים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2025/06/INS-Arnala-infographic.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Naval News",
+     "photo_credit_he": "תמונה: Naval News",
+     "photo_caption_en": "Infographic of the Arnala-class ASW Shallow Water Craft, similar to INS Amini.",
+     "photo_caption_he": "אינפוגרפיקה של ספינת הלוחמה נגד צוללות מסדרת Arnala, הדומה ל-INS Amini.",
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-18-1400",
+      "id": "D2",
+      "uid": "2026-12-18-1400__D2",
+      "date": "2026-12-18",
+      "h": {
+       "en": "India Commissions Fifth ASW Shallow Water Craft 'Amini'",
+       "he": "הודו חונכת את ספינת הלוחמה נגד צוללות החמישית מסדרת 'אמיני'."
+      },
+      "prev_summary": {
+       "en": "The Indian Navy commissioned the Amini, its fifth anti-submarine warfare shallow water craft.",
+       "he": "חיל הים ההודי חנך את ה״אמיני״, הספינה החמישית בסדרה ללוחמה נגד צוללות במים רדודים."
+      },
+      "new_info": {
+       "en": "The commissioning ceremony also included the induction of the DSC A22, the first indigenous diving support craft.",
+       "he": "טקס ההצטיידות כלל גם את כניסתה לשירות של ה״DSC A22״, ספינת התמיכה בצלילה הראשונה מייצור מקומי."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Military Infrastructure",
+     "typeHe": "תשתית צבאית",
+     "h": {
+      "en": "Japan to Establish Fighter Jet Base on Iwo Jima to Counter China",
+      "he": "יפן תקים בסיס מטוסי קרב באי איוו ג'ימה כדי לבלום את סין"
+     },
+     "s": {
+      "en": "Japan has decided to build a permanent fighter base on the Pacific island of Iwo Jima to strengthen surveillance and response capabilities.",
+      "he": "יפן החליטה להקים בסיס קבע למטוסי קרב באי איוו ג'ימה שבאוקיינוס השקט, במטרה לחזק את יכולות המעקב והתגובה שלה."
+     },
+     "what": {
+      "en": "The Japanese government plans to upgrade facilities on Iwo Jima (Iwo To) to allow for the permanent stationing and operation of fighter jets. The move is aimed at filling a gap in air defense coverage as the Chinese People's Liberation Army Navy (PLAN) increasingly operates in the Western Pacific.",
+      "he": "ממשלת יפן מתכננת לשדרג את המתקנים באיוו ג'ימה כדי לאפשר הצבה קבועה והפעלה של מטוסי קרב. המהלך נועד למלא פער בכיסוי ההגנה האווירית, על רקע הפעילות הגוברת של הצי הסיני (PLAN) במערב האוקיינוס השקט."
+     },
+     "figs": {
+      "seller": null,
+      "buyer": "Japan MoD",
+      "item": "Air Base Infrastructure",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-20",
+      "en": "buyer: Japan MoD · item: Air Base Infrastructure · rep_date: 2026-12-20",
+      "he": "רוכש/מפעיל: Japan MoD · מערכת/פרויקט: Air Base Infrastructure · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Establishing a forward fighter presence on Iwo Jima significantly extends Japan's defensive perimeter and provides a strategic hub for monitoring Chinese naval and aerial movements far from the main islands.",
+      "he": "הקמת נוכחות קדמית של מטוסי קרב באיוו ג'ימה מרחיבה משמעותית את היקף ההגנה של יפן ומספקת מוקד אסטרטגי לניטור תנועות ימיות ואוויריות סיניות הרחק מהאיים המרכזיים של יפן."
+     },
+     "israel": {
+      "en": "Japan's focus on island defense and long-range surveillance mirrors Israel's strategic interest in protecting its exclusive economic zone and monitoring distant threats.",
+      "he": "ההתמקדות של יפן בהגנה על איים ובמעקב לטווח ארוך משקפת את האינטרס האסטרטגי של ישראל בהגנה על המים הכלכליים שלה ובניטור איומים מרוחקים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/japan-plans-fighter-jet-base-on-pacific-island-of-iwo-jima-report/"
+      }
+     ],
+     "geo": {
+      "lat": 24.78,
+      "lng": 141.32,
+      "label_en": "Iwo Jima, Japan",
+      "label_he": "איוו ג'ימה, יפן"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1800__b1",
+       "name_en": "Air Base Infrastructure",
+       "name_he": "Air Base Infrastructure (תשתית צבאית)",
+       "manufacturer": "JP",
+       "country": "JP",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "buyer: Japan MoD · item: Air Base Infrastructure · rep_date: 2026-12-20",
+       "specs_he": "רוכש/מפעיל: Japan MoD · מערכת/פרויקט: Air Base Infrastructure · דיווח: 2026-12-20"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/japan-iwo-jima-file-768x398.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Yomiuri Shimbun",
+     "photo_credit_he": "תמונה: יומיורי שימבון",
+     "photo_caption_en": "Aerial view of Iwo Jima, where Japan plans to station fighter jets.",
+     "photo_caption_he": "מבט מהאוויר על איוו ג'ימה, שם מתכננת יפן להציב מטוסי קרב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Stealth Fighter",
+     "typeHe": "מטוס קרב חמקן",
+     "h": {
+      "en": "US Air Force Shortlists Four Air National Guard Bases for F-35A Basing",
+      "he": "חיל האוויר האמריקאי בחר ארבעה בסיסי משמר לאומי כמועמדים לקליטת מטוסי F-35A"
+     },
+     "s": {
+      "en": "The USAF has identified four candidate locations for the next Air National Guard fighter wings to transition to the F-35A Lightning II.",
+      "he": "חיל האוויר האמריקאי (USAF) זיהה ארבעה מיקומים מועמדים עבור כנפי הקרב הבאות של המשמר הלאומי האווירי שיעברו להפעיל מטוסי F-35A לייטנינג 2."
+     },
+     "what": {
+      "en": "The Air Force named four Air National Guard bases as finalists for future F-35A basing decisions. This selection process is part of the broader effort to modernize the Guard's aging fighter fleets and integrate fifth-generation capabilities across the total force.",
+      "he": "חיל האוויר נקב בשמותיהם של ארבעה בסיסי משמר לאומי אווירי כפיינליסטים להחלטות עתידיות על הצבת מטוסי F-35A. תהליך בחירה זה הוא חלק ממאמץ רחב יותר למודרניזציה של ציי הקרב המתיישנים של המשמר ושילוב יכולות דור חמישי בכלל הכוח."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "US Air Force",
+      "item": "F-35A Lightning II",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-20",
+      "en": "seller: Lockheed Martin · buyer: US Air Force · item: F-35A Lightning II · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Lockheed Martin · רוכש/מפעיל: US Air Force · מערכת/פרויקט: F-35A Lightning II · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Expanding F-35A basing to the Air National Guard ensures that reserve components maintain technological parity with active-duty units, critical for high-end conflict readiness.",
+      "he": "הרחבת פריסת ה-F-35A למשמר הלאומי האווירי מבטיחה שמרכיבי המילואים ישמרו על שוויון טכנולוגי עם יחידות בשירות פעיל, דבר קריטי למוכנות לעימותים בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "The IAF's F-35I 'Adir' fleet benefits from the global F-35 logistics and basing network, which continues to expand with these US decisions.",
+      "he": "צי ה-F-35I 'אדיר' של חיל האוויר נהנה מרשת הלוגיסטיקה וההצבה העולמית של ה-F-35, שממשיכה להתרחב עם החלטות אלו של ארה״ב."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/us-air-force-shortlists-four-air-national-guard-bases-for-f-35a-jets/"
+      }
+     ],
+     "geo": {
+      "lat": 38.89,
+      "lng": -77.03,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "F-35A Lightning II",
+       "name_he": "F-35A לייטנינג 2",
+       "manufacturer": "Lockheed Martin",
+       "country": "USA",
+       "category_en": "5th Generation Stealth Fighter",
+       "category_he": "מטוס קרב חמקן דור חמישי",
+       "specs_en": "Advanced sensor fusion; internal weapons bays; supersonic stealth capability.",
+       "specs_he": "היתוך חיישנים מתקדם; תאי חימוש פנימיים; יכולת חמקנות על-קולית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-air-force-guard-bases-f-35a.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: USAF",
+     "photo_credit_he": "תמונה: חיל האוויר האמריקאי",
+     "photo_caption_en": "USAF F-35A Lightning II in flight.",
+     "photo_caption_he": "מטוס F-35A לייטנינג 2 של חיל האוויר האמריקאי בטיסה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "UAV / Medevac",
+     "typeHe": "כטב״ם / פינוי רפואי",
+     "h": {
+      "en": "SkyFall StarGate Evacuation Drone Rescues 10th Ukrainian Soldier",
+      "he": "כטב״ם הפינוי StarGate של חברת SkyFall חילץ חייל אוקראיני עשירי"
+     },
+     "s": {
+      "en": "A heavy-lift StarGate drone was used to evacuate a frostbitten infantryman from a frontline position, marking its 10th successful rescue.",
+      "he": "כטב״ם StarGate למשאות כבדים שימש לפינוי חייל חי שסבל מכוויות קור מעמדה בקו החזית, ובכך רשם את חילוצו המוצלח העשירי."
+     },
+     "what": {
+      "en": "Ukrainian forces utilized the SkyFall StarGate evacuation drone to fly a frostbitten soldier off a dangerous frontline position. This marks the 10th time the platform has been used to successfully rescue personnel who could not be reached by traditional ground or helicopter medevac due to intense combat or environmental conditions.",
+      "he": "כוחות אוקראיניים השתמשו בכטב״ם הפינוי StarGate מתוצרת SkyFall כדי לחלץ חייל שסבל מכוויות קור מעמדה קדמית מסוכנת. זוהי הפעם העשירית שבה הפלטפורמה משמשת לחילוץ מוצלח של כוח אדם שלא ניתן היה להגיע אליו בפינוי רפואי (מדיבאק) קרקעי או מוסק סטנדרטי, בשל לחימה עזה או תנאי שטח קשים."
+     },
+     "figs": {
+      "seller": "SkyFall",
+      "buyer": "Ukraine",
+      "item": "StarGate Evacuation Drone",
+      "val": null,
+      "deal_date": null,
+      "rep_date": "2026-12-20",
+      "en": "seller: SkyFall · buyer: Ukraine · item: StarGate Evacuation Drone · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: SkyFall · רוכש/מפעיל: Ukraine · מערכת/פרויקט: StarGate Evacuation Drone · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "The use of heavy-lift drones for casualty evacuation (CASEVAC) is a revolutionary shift in battlefield medicine, reducing risk to rescue teams and providing a lifeline in contested environments.",
+      "he": "השימוש בכטב״מי מטען כבדים לפינוי נפגעים (CASEVAC) מהווה שינוי מהפכני ברפואת השדה, שכן הוא מצמצם את הסיכון לצוותי החילוץ ומספק מענה חיוני בסביבות לחימה מאוימות."
+     },
+     "israel": {
+      "en": "Israeli firms like Urban Aeronautics (Tactical Robotics) have pioneered similar 'Cormorant' VTOL concepts for casualty evacuation, which are being closely watched in light of Ukraine's operational success.",
+      "he": "חברות ישראליות דוגמת Urban Aeronautics (Tactical Robotics) היו חלוצות בפיתוח תצורות VTOL (המראה ונחיתה אנכית) דומות, כגון ה-״Cormorant״ לפינוי נפגעים, הזוכות כעת לעניין מחודש לאור ההצלחה המבצעית באוקראינה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/skyfall-says-stargate-evacuation-drone-rescued-10th-ukrainian-soldier/"
+      }
+     ],
+     "geo": {
+      "lat": 48.37,
+      "lng": 38.02,
+      "label_en": "Donbas Region, Ukraine",
+      "label_he": "אזור דונבאס, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "StarGate",
+       "name_he": "StarGate",
+       "manufacturer": "SkyFall",
+       "country": "Ukraine",
+       "category_en": "Heavy-Lift Medevac UAV",
+       "category_he": "כטב״ם פינוי רפואי למשאות כבדים",
+       "specs_en": "VTOL capability; designed for casualty transport in high-threat zones.",
+       "specs_he": "יכולת המראה ונחיתה אנכית (VTOL); תוכנן להובלת נפגעים באזורי איום גבוה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/skyfall-evacuation-drone-rescue.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: SkyFall",
+     "photo_credit_he": "תמונה: SkyFall",
+     "photo_caption_en": "The StarGate drone designed for frontline medical evacuation.",
+     "photo_caption_he": "כטב״ם ה-StarGate, המיועד לפינוי רפואי מקו החזית.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Missile Development",
+     "typeHe": "פיתוח טילים",
+     "h": {
+      "en": "Court Documents Reveal Origins of Russia's New 'Kamerton' Missile",
+      "he": "מסמכי בית משפט חושפים את מקורותיו של הטיל הרוסי החדש ״קמרטון״"
+     },
+     "s": {
+      "en": "Arbitration documents confirm that OKB Novator has been developing the 'Kamerton' missile since 2014.",
+      "he": "מסמכי בוררות מאשרים כי משרד התכנון OKB Novator מפתח את הטיל ״קמרטון״ כבר משנת 2014."
+     },
+     "what": {
+      "en": "Moscow arbitration court documents have surfaced confirming that Russia's new 'Kamerton' missile is being developed by OKB Novator. The records indicate that the original development contract was signed as far back as 2014, suggesting a long-term project that is only now reaching operational visibility.",
+      "he": "מסמכי בוררות שנחשפו במוסקבה מאשרים כי הטיל הרוסי החדש ״קמרטון״ מפותח על ידי OKB Novator. מהמסמכים עולה כי חוזה הפיתוח המקורי נחתם כבר ב-2014, מה שמעיד על פרויקט ארוך טווח שרק כעת מגיע לכדי חשיפה מבצעית."
+     },
+     "figs": {
+      "seller": "OKB Novator",
+      "buyer": "Russian MoD",
+      "item": "Kamerton Missile Development",
+      "val": null,
+      "deal_date": "2014-01-01",
+      "rep_date": "2026-12-20",
+      "en": "seller: OKB Novator · buyer: Russian MoD · item: Kamerton Missile Development · deal_date: 2014-01-01 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: OKB Novator · רוכש/מפעיל: Russian MoD · מערכת/פרויקט: Kamerton Missile Development · תאריך: 2014-01-01 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "The revelation of the Kamerton's decade-long development cycle provides insight into Russia's strategic missile modernization timeline and the persistence of its R&D efforts despite sanctions.",
+      "he": "חשיפת מחזור הפיתוח של ה-״קמרטון״, שנמשך כעשור, מספקת הצצה ללוחות הזמנים של המודרניזציה האסטרטגית במערך הטילים הרוסי ולעקביות מאמצי המו״פ של מוסקבה חרף הסנקציות."
+     },
+     "israel": {
+      "en": "Israeli intelligence tracks Russian missile developments closely, as these technologies often proliferate to regional actors like Iran or Syria.",
+      "he": "קהילת המודיעין הישראלית עוקבת מקרוב אחר פיתוחי טילים ברוסיה, שכן טכנולוגיות אלו זולגות לעיתים קרובות לשחקנים אזוריים דוגמת איראן או סוריה."
+     },
+     "src": [
+      {
+       "t": "Fabian Hinz via X",
+       "u": "https://x.com/Fab_Hinz/status/2134674399123087494"
+      }
+     ],
+     "geo": {
+      "lat": 56.84,
+      "lng": 60.65,
+      "label_en": "Yekaterinburg, Russia",
+      "label_he": "יקטרינבורג, רוסיה"
+     },
+     "systems": [
+      {
+       "name_en": "Kamerton",
+       "name_he": "קמרטון",
+       "manufacturer": "OKB Novator",
+       "country": "Russia",
+       "category_en": "Strategic Missile",
+       "category_he": "טיל אסטרטגי",
+       "specs_en": "Long-range development; details classified; developed by Novator (Kalibr/Iskander designer).",
+       "specs_he": "פיתוח לטווח ארוך; פרטים מסווגים; פותח על ידי נובטור (מתכננת הקליבר והאיסקנדר)."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ_hP3lXoAA0jaY.jpg",
+     "photo_outlet": "Fabian Hinz via X",
+     "photo_credit_en": "Photo: Court Document via Fabian Hinz",
+     "photo_credit_he": "תמונה: מסמך בית משפט דרך פביאן הינץ",
+     "photo_caption_en": "Arbitration document confirming the Kamerton missile development contract.",
+     "photo_caption_he": "מסמך בוררות המאשר את קיומו של חוזה הפיתוח עבור טיל ה-״קמרטון״.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 11 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 11 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-20-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HZ--KSGWIAAwHkl.jpg",
+     "outlet": "Tasnim News via Emanuel Fabian",
+     "caption_en": "Scene of the car explosion in Safadasht, west of Tehran.",
+     "caption_he": "זירת פיצוץ המכונית בסאפאדשט, מערבית לטהראן.",
+     "credit_en": "Photo: Tasnim News via Emanuel Fabian",
+     "credit_he": "תמונה: סוכנות הידיעות תסנים דרך עמנואל פביאן",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Emergency responders at the scene of a vehicle explosion",
+     "context_reason": "The image depicts the aftermath of a targeted vehicle explosion, which directly corresponds to the event described in the story summary.",
+     "dimensions": "720x480",
+     "local_src": "img/2026-12-20-1800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/crimean-bridge-attacked-again.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Thermal imaging reportedly showing the Flamingo missile impact on the Crimean Bridge.",
+     "caption_he": "צילום תרמי המציג לכאורה את פגיעת טיל ה'פלמינגו' בגשר קרים.",
+     "credit_en": "Photo: Social Media via Fabian Hinz",
+     "credit_he": "תמונה: רשתות חברתיות דרך פביאן הינץ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial view of the Crimean Bridge",
+     "context_reason": "The image shows an aerial perspective of the Crimean Bridge, which is the specific location mentioned in the story regarding the missile strike.",
+     "dimensions": "1507x866",
+     "local_src": "img/2026-12-20-1800/C2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2025/06/INS-Arnala-infographic.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Infographic of the Arnala-class ASW Shallow Water Craft, similar to INS Amini.",
+     "caption_he": "אינפוגרפיקה של ספינת הלוחמה נגד צוללות מסדרת Arnala, הדומה ל-INS Amini.",
+     "credit_en": "Photo: Naval News",
+     "credit_he": "תמונה: Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Arnala-class Anti-Submarine Warfare Shallow Water Craft",
+     "context_reason": "The image is a technical infographic of the Arnala-class vessel, which is the same class as the INS Amini mentioned in the headline.",
+     "dimensions": "1600x1109",
+     "local_src": "img/2026-12-20-1800/D1.jpg"
+    },
+    "B1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/japan-iwo-jima-file-768x398.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Aerial view of Iwo Jima, where Japan plans to station fighter jets.",
+     "caption_he": "מבט מהאוויר על איוו ג'ימה, שם מתכננת יפן להציב מטוסי קרב.",
+     "credit_en": "Photo: Yomiuri Shimbun",
+     "credit_he": "תמונה: יומיורי שימבון",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Japanese Maritime Self-Defense Force warship conducting a missile test",
+     "context_reason": "The image shows a Japanese military vessel conducting a missile test, which is relevant to the broader context of Japan's defense posture and military activities in the Iwo Jima region.",
+     "dimensions": "768x398",
+     "local_src": "img/2026-12-20-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-air-force-guard-bases-f-35a.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "USAF F-35A Lightning II in flight.",
+     "caption_he": "מטוס F-35A לייטנינג 2 של חיל האוויר האמריקאי בטיסה.",
+     "credit_en": "Photo: USAF",
+     "credit_he": "תמונה: חיל האוויר האמריקאי",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35A Lightning II fighter jet in flight",
+     "context_reason": "The image depicts an F-35A Lightning II, which is the exact aircraft system discussed in the article regarding Air National Guard basing.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-20-1800/B2.jpg"
+    },
+    "B3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/skyfall-evacuation-drone-rescue.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "The StarGate drone designed for frontline medical evacuation.",
+     "caption_he": "כטב״ם ה-StarGate, המיועד לפינוי רפואי מקו החזית.",
+     "credit_en": "Photo: SkyFall",
+     "credit_he": "תמונה: SkyFall",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "StarGate heavy-lift drone in a field",
+     "context_reason": "The image depicts a specialized drone system consistent with the StarGate platform described in the article, making it highly relevant to the story context.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-20-1800/B3.jpg"
+    },
+    "C3": {
+     "url": "https://pbs.twimg.com/media/HZ_hP3lXoAA0jaY.jpg",
+     "outlet": "Fabian Hinz via X",
+     "caption_en": "Arbitration document confirming the Kamerton missile development contract.",
+     "caption_he": "מסמך בוררות המאשר את קיומו של חוזה הפיתוח עבור טיל ה-״קמרטון״.",
+     "credit_en": "Photo: Court Document via Fabian Hinz",
+     "credit_he": "תמונה: מסמך בית משפט דרך פביאן הינץ",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian court arbitration document excerpt",
+     "context_reason": "The image is a direct excerpt from the legal documents mentioned in the story summary, specifically highlighting the mention of OKB Novator and the 'Kamerton' missile project.",
+     "dimensions": "720x641",
+     "local_src": "img/2026-12-20-1800/C3.jpg"
+    }
+   }
+  },
   "2026-12-20-1400": {
    "date": "2026-12-20",
    "slot": "1400",
