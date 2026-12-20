@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-19-2200",
+ "updated_at": "2026-12-20-0600",
  "dates": [
+  "2026-12-20-0600",
   "2026-12-19-2200",
   "2026-12-19-1800",
   "2026-12-19-1400",
@@ -13587,6 +13588,652 @@
   }
  ],
  "digests": {
+  "2026-12-20-0600": {
+   "date": "2026-12-20",
+   "slot": "0600",
+   "wstart": "2026-12-19T20:02:00Z",
+   "wend": "2026-12-20T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "UK Ministry of Defence approves procurement program for Lockheed Martin Precision Strike Missile (PrSM) for the British Army, granting deep strike range up to 500 km.",
+      "U.S. Southern Command conducts kinetic strike on drug trafficking vessel in Eastern Pacific, leaving three survivors rescued in coordination with Colombian search and rescue.",
+      "Future USS Harrisburg (LPD 30), the lead Flight II San Antonio-class amphibious transport dock, successfully completes acceptance sea trials.",
+      "Sweden moves to permit Finnish air and naval forces to operate within Swedish sovereign territory to counter regional airspace and maritime violations."
+     ],
+     "he": [
+      "משרד ההגנה הבריטי אישר את תוכנית הרכש של טיל התקיפה המדויק (PrSM) עבור הצבא הבריטי, מה שיעניק יכולת תקיפה לעומק בטווח של עד 500 ק״מ.",
+      "פיקוד דרום של ארה״ב (SOUTHCOM) ביצע תקיפה קינטית נגד כלי שיט להברחת סמים במזרח האוקיינוס השקט; שלושה מפעילים שרדו וחולצו בתיאום עם רשויות החילוץ בקולומביה.",
+      "הנחתת העתידית USS Harrisburg (LPD 30), ספינת הפיקוד וההנחתה הראשונה מתת-סדרת Flight II של סדרת San Antonio, השלימה בהצלחה ניסויי קבלה ימיים.",
+      "שוודיה מקדמת מהלך חקיקתי שיאפשר לכוחות אוויר וים פיניים לפעול בתוך שטחה הריבוני לצורך סיכול חדירות והפרות ריבונות במרחב הבלטי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Surface-to-Surface Missile",
+     "typeHe": "טיל קרקע-קרקע",
+     "h": {
+      "en": "UK Formally Approves Precision Strike Missile (PrSM) Procurement for British Army",
+      "he": "בריטניה מאשרת רשמית את רכש טילי ה-PrSM עבור הצבא הבריטי."
+     },
+     "s": {
+      "en": "The United Kingdom has officially approved the procurement program for the Lockheed Martin Precision Strike Missile (PrSM), providing the British Army with a deep-strike ballistic capability reaching up to 500 kilometers. The acquisition replaces legacy ATACMS and M270 rockets, substantially modernizing British long-range rocket artillery regiments.",
+      "he": "בריטניה אישרה רשמית את תוכנית ההצטיידות בטילי Precision Strike Missile (PrSM) מתוצרת לוקהיד מרטין, המעניקים לצבא הבריטי יכולת תקיפה בליסטית מדויקת לעומק של עד 500 ק״מ. הרכש נועד להחליף מערכות מדור קודם ולשדרג משמעותית את מערך הארטילריה הרקטית ארוכת-הטווח של בריטניה."
+     },
+     "what": {
+      "en": "A UK defense minister confirmed in parliament that the British government has formally greenlit the acquisition of the Precision Strike Missile (PrSM) for deployment by the British Army. Designed to fire from M270A2 Multiple Launch Rocket Systems (MLRS), PrSM provides rapid, all-weather precision fire against heavily defended enemy command-and-control, air defense, and logistics hubs at ranges up to 500 kilometers, more than doubling current precision-strike capabilities.",
+      "he": "שר במשרד ההגנה הבריטי אישר בפרלמנט כי הממשלה אישרה רשמית את תוכנית ההצטיידות בטיל ה-Precision Strike Missile (PrSM) עבור הצבא הבריטי. הטיל, המיועד לשיגור ממשגרי M270A2 MLRS המשודרגים, מעניק יכולת פגיעה מהירה ומדויקת בכל מזג אוויר במפקדות, סוללות הגנה אווירית וצירי לוגיסטיקה של האויב בטווחים של עד 500 קילומטרים – יותר מפי שניים מהטווח המבצעי הנוכחי."
+     },
+     "figs": {
+      "seller": "Lockheed Martin",
+      "buyer": "British Army / UK Ministry of Defence",
+      "item": "Precision Strike Missile (PrSM) Increment 1",
+      "val": "Classified / In negotiation",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Lockheed Martin · buyer: British Army / UK Ministry of Defence · item: Precision Strike Missile (PrSM) Increment 1 · val: Classified / In negotiation · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: לוקהיד מרטין · רוכש/מפעיל: הצבא הבריטי / משרד ההגנה הבריטי · מערכת/פרויקט: טיל תקיפה מדויק (PrSM) שלב 1 · היקף: מסווג / במשא ומתן · תאריך: 19/12/2026 · דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "The procurement aligns the UK with NATO's strategic push for distributed deep-precision fires to counter anti-access/area-denial (A2/AD) complexes on Europe's eastern flank. It establishes seamless cross-allied interoperability with U.S. Army artillery units fielding PrSM.",
+      "he": "ההחלטה מיישרת קו עם תפיסת נאט״ו לפריסת אש מדויקת לעומק מבוזרת, במטרה לנטרל מערכי שלילת גישה (A2/AD) באגף המזרחי של אירופה. המהלך מקנה תאימות מלאה ושיתוף פעולה טקטי עם יחידות הארטילריה של צבא ארה״ב המצטיידות במערכת זו."
+     },
+     "israel": {
+      "en": "Israeli defense contractors, notably Elbit Systems and IAI, market competing long-range surface-to-surface precision rockets (such as Predator Hawk and LORA); the UK's commitment to PrSM cements Lockheed Martin's standard across key Tier-1 NATO armies.",
+      "he": "התעשיות הביטחוניות הישראליות (אלביט מערכות ותע״א) משווקות טילי קרקע-קרקע מדויקים מתחרים לטווחים דומים (כגון Predator Hawk ו-LORA); הבחירה הבריטית ב-PrSM מעמיקה את אחיזת תקן החימוש של לוקהיד מרטין בקרב צבאות נאט״ו המובילים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/uk-approves-precision-strike-missile-purchase-for-british-army/"
+      }
+     ],
+     "geo": {
+      "lat": 51.5033,
+      "lng": -0.1276,
+      "label_en": "Ministry of Defence, London, United Kingdom",
+      "label_he": "משרד ההגנה, לונדון, בריטניה"
+     },
+     "systems": [
+      {
+       "name_en": "Precision Strike Missile (PrSM)",
+       "name_he": "טיל תקיפה מדויק (PrSM)",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States",
+       "category_en": "Surface-to-Surface Short-Range Ballistic Missile",
+       "category_he": "טיל בליסטי קצר-טווח קרקע-קרקע",
+       "specs_en": "Range: >500 km; GPS/INS guidance; 2 missiles per M270 launch pod; multi-mode seeker capable.",
+       "specs_he": "טווח: מעל 500 ק״מ; הנחיית GPS/INS; 2 טילים לכל מארז משגר M270; מותאם לראש ביות רב-מצבי."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/uk-precision-strike-missile-purchase.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: UK MoD / Lockheed Martin via The Defense Post",
+     "photo_credit_he": "תמונה: משרד ההגנה הבריטי / לוקהיד מרטין דרך The Defense Post",
+     "photo_caption_en": "Precision Strike Missile (PrSM) test firing from an MLRS launcher.",
+     "photo_caption_he": "שיגור ניסוי של טיל PrSM ממשגר רקטות MLRS.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Armored Fighting Vehicles",
+     "typeHe": "רכב קרב משוריין",
+     "h": {
+      "en": "Poland Receives 18 Additional Borsuk IFVs Ahead of Contract Schedule",
+      "he": "פולין מקבלת 18 נגמ״שי לחימה נוספים מדגם בורסוק לפני לוח הזמנים המתוכנן."
+     },
+     "s": {
+      "en": "Poland's state-owned defense conglomerate PGZ has delivered a batch of 18 Borsuk amphibious infantry fighting vehicles to the Polish Land Forces ahead of schedule. The tracked IFVs, manufactured by Huta Stalowa Wola, are equipped with the ZSSW-30 unmanned turret and Spike-LR anti-tank guided missiles.",
+      "he": "קונצרן ההגנה הממשלתי הפולני PGZ מסר אצווה של 18 נגמ״שי לחימה אמפיביים מדגם בורסוק (Borsuk) לכוחות היבשה של פולין לפני לוח הזמנים המתוכנן. הנגמ״שים, המיוצרים על ידי Huta Stalowa Wola, חמושים בצריח הבלתי מאויש ZSSW-30 ובטילי נ״ט מסוג ספייק-LR מתוצרת רפאל."
+     },
+     "what": {
+      "en": "Polska Grupa Zbrojeniowa (PGZ) announced the handover of 18 serial Borsuk amphibious tracked infantry fighting vehicles to the Polish Army ahead of contractual deadlines. Developed to fully replace Soviet-era BWP-1 vehicles across mechanized brigades, the Borsuk features amphibious capability, composite modular armor, and an indigenous remote turret housing a 30mm Bushmaster Mk 44 cannon and twin launcher for Israeli-designed Spike-LR anti-tank guided missiles.",
+      "he": "קונצרן התעשיות הביטחוניות הפולני PGZ הודיע על מסירת 18 נגמ״שי לחימה זחליים אמפיביים סדרתיים מדגם בורסוק לצבא פולין, מוקדם מלוח הזמנים החוזי. הרק״ם, שפותח להחלפת ציי ה-BWP-1 הסובייטיים בחטיבות הממוכנות, כולל כושר ציפה וחציית מכשולי מים, מיגון מודולרי מרוכב וצריחון בלתי מאויש המשלב תותח 30 מ״מ Bushmaster ומשגר כפול לטילי נ״ט ספייק-LR מתוצרת רפאל."
+     },
+     "figs": {
+      "seller": "Huta Stalowa Wola / PGZ",
+      "buyer": "Polish Land Forces",
+      "item": "Borsuk Amphibious Infantry Fighting Vehicles",
+      "val": "Part of multi-billion PLN framework",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Huta Stalowa Wola / PGZ · buyer: Polish Land Forces · item: Borsuk Amphibious Infantry Fighting Vehicles · val: Part of multi-billion PLN framework · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Huta Stalowa Wola / PGZ · רוכש/מפעיל: כוחות היבשה הפולניים · מערכת/פרויקט: נגמ״ש אמפיבי מסוג Borsuk · היקף: חלק ממסגרת רכש רב-שנתית בשווי מיליארדי זלוטי · תאריך: 19/12/2026 · דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "The delivery accelerates the re-equipment of Polish mechanized formations facing the Suwalki Corridor and Belarus border. Early delivery demonstrates that Polish sovereign production capacity is maturing to meet NATO flank readiness requirements.",
+      "he": "המסירה המוקדמת מאיצה את הצטיידות העוצבות הממוכנות של צבא פולין מול מסדרון סובאלקי וגבול בלארוס, ומעידה על התבגרות קווי הייצור הריבוניים של התעשייה הביטחונית הפולנית לתמיכה במוכנות נאט״ו."
+     },
+     "israel": {
+      "en": "Every Borsuk IFV's primary anti-armor lethality is provided by the Rafael-designed Spike-LR missile integrated into the ZSSW-30 turret, manufactured under license in Poland by Mesko, securing sustained Israeli intellectual property royalties and co-production workflows.",
+      "he": "מרכיב הקטלניות העיקרי נגד שריון בכל נגמ״ש בורסוק מתבסס על טילי ספייק-LR (Spike-LR) של חברת רפאל, המשולבים בצריח ה-ZSSW-30 ומיוצרים ברישיון בפולין על ידי חברת Mesko – מה שמבטיח הכנסות ורצף ייצור ארוך-טווח של טכנולוגיה ישראלית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/poland-gets-18-more-borsuk-infantry-fighting-vehicles-ahead-of-schedule/"
+      }
+     ],
+     "geo": {
+      "lat": 50.575,
+      "lng": 22.053,
+      "label_en": "Stalowa Wola, Poland",
+      "label_he": "סטלובה וולה, פולין"
+     },
+     "systems": [
+      {
+       "name_en": "Borsuk IFV / ZSSW-30 Turret (Spike-LR)",
+       "name_he": "נגמ״ש לחימה בורסוק / צריח ZSSW-30 (ספייק-LR)",
+       "manufacturer": "HSW / PGZ / Rafael (Spike)",
+       "country": "Poland / Israel",
+       "category_en": "Amphibious Tracked Infantry Fighting Vehicle",
+       "category_he": "נגמ״ש לחימה זחלי אמפיבי",
+       "specs_en": "Combat weight: 28 tonnes; 30mm Bushmaster Mk44/S; twin Spike-LR launcher; amphibious swimming capability.",
+       "specs_he": "משקל קרבי: 28 טון; תותח 30 מ״מ Bushmaster; משגר כפול לטילי ספייק-LR; יכולת תנועה וצליחת מכשולי מים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/poland-infantry-fighting-vehicles-schedule.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: PGZ via The Defense Post",
+     "photo_credit_he": "תמונה: PGZ דרך The Defense Post",
+     "photo_caption_en": "Borsuk infantry fighting vehicle equipped with ZSSW-30 unmanned turret.",
+     "photo_caption_he": "נגמ״ש לחימה בורסוק חמוש בצריחון בלתי מאויש מדגם ZSSW-30.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Amphibious Warfare Ships",
+     "typeHe": "ספינות לחימה אמפיבית",
+     "h": {
+      "en": "U.S. Navy's First Flight II Amphibious Transport Dock USS Harrisburg Passes Acceptance Sea Trials",
+      "he": "הנחתת מסדרת Flight II של הצי האמריקאי, ה-USS Harrisburg, השלימה בהצלחה ניסויי קבלה בים."
+     },
+     "s": {
+      "en": "The future USS Harrisburg (LPD 30), the lead ship of the Flight II San Antonio-class amphibious transport dock series, has completed acceptance trials in the Gulf of Mexico. Built by HII's Ingalls Shipbuilding, the vessel features refined radar masts, enhanced vehicle stowage, and lowered construction overhead to replace aging LSD 41/49 dock landing ships.",
+      "he": "הנחתת העתידית USS Harrisburg (LPD 30), הספינה הראשונה בתת-סדרת Flight II מדגם San Antonio, השלימה בהצלחה את מבחני הקבלה הימיים במפרץ מקסיקו. כלי השיט, שנבנה במספנות Ingalls של תאגיד HII, כולל תורן מכ״ם משודרג, נפח אחסון מוגדל לרק״ם, ועלויות בנייה מופחתות, במטרה להחליף את הנחתות המזדקנות מסדרת LSD 41/49."
+     },
+     "what": {
+      "en": "Huntington Ingalls Industries (HII) announced that the future USS Harrisburg (LPD 30) concluded its builder and naval acceptance sea trials in the Gulf of Mexico, validating all primary propulsion, combat system, steering, and damage control elements. As the first Flight II modification of the San Antonio class, LPD 30 introduces an AN/SPY-6(V)2 Enterprise Air Surveillance Radar (EASR) rotating antenna mast and optimized vehicle/aviation decks designed to transport U.S. Marine Corps Expeditionary Units and amphibious combat vehicles (ACVs).",
+      "he": "מספנות Ingalls של תאגיד HII הודיעו כי הנחתת USS Harrisburg (LPD 30) סיימה בהצלחה את מבחני הקבלה של הצי במפרץ מקסיקו, תוך אימות מערכות ההנעה, הקרב, ההיגוי ובקרת הנזקים. כספינה הראשונה בתצורת Flight II של דגם San Antonio, היא כוללת תורן מכ״ם מסתובב מסוג AN/SPY-6(V)2 (EASR) וסיפוני רכב ותעופה מותאמים להובלת יחידות משלחת של חיל הנחתים האמריקאי וכלי רק״ם אמפיביים (ACV)."
+     },
+     "figs": {
+      "seller": "Huntington Ingalls Industries (HII)",
+      "buyer": "U.S. Navy",
+      "item": "LPD 30 USS Harrisburg (Flight II Amphibious Transport Dock)",
+      "val": "Part of multi-ship procurement program (~USD 1.5B+)",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Huntington Ingalls Industries (HII) · buyer: U.S. Navy · item: LPD 30 USS Harrisburg (Flight II Amphibious Transport Dock) · val: Part of multi-ship procurement program (~USD 1.5B+) · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Huntington Ingalls Industries (HII) · רוכש/מפעיל: הצי האמריקני · מערכת/פרויקט: LPD 30 USS Harrisburg (אוניית סער אמפיבית מדגם Flight II) · היקף: חלק מתוכנית רכש רב-אונית (כ-1.5 מיליארד דולר ומעלה) · תאריך: 19/12/2026 · דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "Passing acceptance trials clears the critical milestone for delivery to the U.S. Navy in early 2027, validating the Pentagon's revised cost-effective amphibious warfare baseline for contested distributed maritime operations in the Indo-Pacific.",
+      "he": "השלמת מבחני הקבלה מהווה אבן דרך קריטית לקראת מסירת הספינה לצי האמריקאי בתחילת 2027, ומאמתת את תפיסת הרכש המעודכנת והחסכונית של הפנטגון לכלי שיט אמפיביים המיועדים לפעילות ימית מבוזרת בזירת האינדו-פסיפיק."
+     },
+     "israel": {
+      "en": "U.S. Navy amphibious groups frequently conduct cooperative bilateral exercises with the Israeli Navy in the Eastern Mediterranean and Red Sea, utilizing San Antonio-class flight decks and well-decks for joint special operations boarding drills.",
+      "he": "קבוצות כוננות אמפיביות של הצי האמריקאי מבצעות תרגילים משותפים תכופים עם חיל הים הישראלי במזרח הים התיכון ובים האדום, תוך שימוש בסיפוני הטיסה ובסיפוני ההצפה (Well-decks) של ספינות מסדרת San Antonio לתרגול השתלטות ימית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/us-navys-upgraded-san-antonio-class-ship-passes-sea-tests/"
+      }
+     ],
+     "geo": {
+      "lat": 30.3486,
+      "lng": -88.5561,
+      "label_en": "Ingalls Shipbuilding, Pascagoula, Mississippi, USA",
+      "label_he": "מספנות אינגלס, פסקגולה, מיסיסיפי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Flight II San Antonio-class Amphibious Transport Dock (LPD 30)",
+       "name_he": "נחתת תובלה אמפיבית מסדרת San Antonio Flight II",
+       "manufacturer": "Huntington Ingalls Industries (HII)",
+       "country": "United States",
+       "category_en": "Amphibious Warfare Ship",
+       "category_he": "אוניית לחימה אמפיבית",
+       "specs_en": "Displacement: ~25,000 tons; length: 208 m; radar: AN/SPY-6(V)2 EASR; can embark 2 LCACs and Marine expeditionary troops.",
+       "specs_he": "הדחק: כ-25,000 טון; אורך: 208 מטר; מכ״ם AN/SPY-6(V)2 EASR; כושר נשיאה של שני רחפות נחיתה LCAC וכוח נחתים מלא."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/san-antonio-class-acceptance-trials-1280x720.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: HII via The Defense Post",
+     "photo_credit_he": "תמונה: תאגיד HII דרך The Defense Post",
+     "photo_caption_en": "The future USS Harrisburg (LPD 30) underway during sea trials in the Gulf of Mexico.",
+     "photo_caption_he": "הנחתת העתידית USS Harrisburg (LPD 30) במהלך מבחני קבלה במימי מפרץ מקסיקו.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Joint Maritime Security",
+     "typeHe": "ביטחון ימי משותף",
+     "h": {
+      "en": "Sweden Initiates Legislation to Permit Finnish Air and Naval Forces to Defend Swedish Territory",
+      "he": "שוודיה יוזמת חקיקה שתאפשר לכוחות אוויר וים פיניים להגן על שטחה הריבוני."
+     },
+     "s": {
+      "en": "The Swedish government has advanced legislative measures that will authorize Finnish naval and air force units to operate inside Swedish sovereign territory to detect and intercept sovereignty violations. The policy dramatically deepens operational integration between the two Nordic NATO allies across the Baltic Sea.",
+      "he": "ממשלת שוודיה מקדמת מהלך חקיקתי שיסמיך יחידות חיל אוויר וצי מפינלנד לפעול בתוך המרחב הריבוני השוודי לצורך זיהוי ויירוט מפרי ריבונות. המדיניות מעמיקה דרמטית את השילוב המבצעי בין שתי בנות ברית נאט״ו הנורדיות במרחב הים הבלטי."
+     },
+     "what": {
+      "en": "Swedish government ministers announced formal steps to enable Finnish military assets, including maritime patrol craft, surface warships, and fighter jets, to conduct active surveillance and rapid intervention against unauthorized foreign incursions into Swedish airspace and territorial waters. The framework removes cross-border legal frictions, creating a unified Nordic operational battlespace across the Gulf of Bothnia and the Baltic approaches.",
+      "he": "שרי ממשלת שוודיה הציגו צעדים רשמיים שיאפשרו לנכסים צבאיים של פינלנד, בהם ספינות סיור, ספינות מלחמה ומטוסי קרב, לבצע מעקב יזום והתערבות מהירה נגד חדירות זרות בלתי מורשות למרחב האווירי והימי של שוודיה. המסגרת החדשה מסירה חסמים משפטיים חוצי-גבולות ויוצרת מרחב לחימה מבצעי נורדי מאוחד במפרץ בוטניה ובמבואות הים הבלטי."
+     },
+     "figs": {
+      "seller": "Government of Sweden",
+      "buyer": "Bilateral Alliance / Finland Armed Forces",
+      "item": "Sovereign Territory Cross-Operation Authorization",
+      "val": "Strategic defense agreement",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Government of Sweden · buyer: Bilateral Alliance / Finland Armed Forces · item: Sovereign Territory Cross-Operation Authorization · val: Strategic defense agreement · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: ממשלת שוודיה · רוכש/מפעיל: ברית דו-צדדית / כוחות ההגנה של פינלנד · מערכת/פרויקט: אישור פעילות מבצעית חוצת גבולות בשטח ריבוני · היקף: הסכם הגנה אסטרטגי · תאריך: 19/12/2026 · דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "Following both nations' NATO accession, this legislation establishes unprecedented peacetime and crisis cross-border kinetic and patrol authority, eliminating delays when tracking Russian undersea, surface, or airborne surveillance provocations.",
+      "he": "בעקבות הצטרפות שתי המדינות לנאט״ו, חקיקה זו מעניקה סמכויות תגובה וסיור חוצות-גבולות חסרות תקדים בעתות שגרה וחירום, ומבטלת שיהוי מבצעי בעת מעקב אחר פרובוקציות תת-ימיות, ימיות או אוויריות מצד רוסיה."
+     },
+     "israel": {
+      "en": "As Finland integrates Israeli-made David's Sling air defenses and Gabriel V anti-ship missiles, its expanded operational footprint in Sweden creates a wider regional envelope where Israeli-developed sensor and intercept networks interface with NATO littoral security.",
+      "he": "מאחר שפינלנד מצטיידת במערכת ההגנה האווירית 'קלע דוד' ובטילי 'גבריאל 5' נגד ספינות, הרחבת פעילותה לשטח שוודיה יוצרת מעטפת אזורית רחבה שבה רשתות חיישנים ויירוט מתוצרת ישראל משתלבות בהגנת החופים של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/sweden-moves-to-let-finnish-forces-help-protect-its-territory/"
+      }
+     ],
+     "geo": {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "label_en": "Stockholm, Sweden",
+      "label_he": "שטוקהולם, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "Cross-Border Littoral Surveillance and Interception Architecture",
+       "name_he": "ארכיטקטורת סיור ויירוט חופים חוצת-גבולות",
+       "manufacturer": "Swedish and Finnish Defense Forces",
+       "country": "Sweden / Finland",
+       "category_en": "Integrated Coastal and Air Defense Network",
+       "category_he": "רשת הגנת חופים ואוויר משולבת",
+       "specs_en": "Joint C2; bilateral airspace and territorial water operational clearance; shared maritime surface tracking.",
+       "specs_he": "שליטה ובקרה משותפת; הרשאה מבצעית הדדית במים טריטוריאליים ובמרחב האווירי; מעקב שטח ימי אחוד."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/sweden-finnish-forces-territory.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Swedish Armed Forces via The Defense Post",
+     "photo_credit_he": "תמונה: צבא שוודיה דרך The Defense Post",
+     "photo_caption_en": "Swedish and Finnish naval vessels operating jointly in the Baltic Sea.",
+     "photo_caption_he": "ספינות צי שוודיות ופיניות בפעילות משותפת במימי הים הבלטי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GH",
+     "countryHe": "גאנה",
+     "type": "Offshore Patrol Vessels",
+     "typeHe": "ספינות סיור ימי (OPV)",
+     "h": {
+      "en": "Ghana Approves EUR 140 Million Financing for Two French OCEA Offshore Patrol Vessels",
+      "he": "גאנה מאשרת מימון של 140 מיליון אירו לרכש שתי ספינות סיור ימי (OPV) ממספנת OCEA הצרפתית."
+     },
+     "s": {
+      "en": "The Parliament of Ghana has officially approved a EUR 140 million credit agreement to fund the acquisition of two offshore patrol vessels from French shipbuilder OCEA. The contract will dramatically modernize the Ghana Navy, which currently operates only eight active patrol vessels, to counter Gulf of Guinea piracy and illegal oil bunkering.",
+      "he": "פרלמנט גאנה אישר רשמית הסכם אשראי בהיקף של 140 מיליון אירו למימון רכישת שתי ספינות סיור ימי (OPV) ממספנת OCEA הצרפתית. העסקה תשדרג משמעותית את צי חיל הים של גאנה, המפעיל כיום שמונה ספינות סיור פעילות בלבד, במטרה להיאבק בשוד ימי ובגניבות נפט במפרץ גינאה."
+     },
+     "what": {
+      "en": "Ghanaian lawmakers ratified the EUR 140 million (approximately USD 150 million) financing package backed by French commercial lenders to procure two multi-mission offshore patrol vessels (OPVs) from French naval shipyard OCEA. The new ships will feature modern electro-optical reconnaissance sensors, rigid-hull inflatable boat (RHIB) launch-and-recovery ramps for boarding teams, and automated deck cannon mounts, providing extended endurance to police Ghana's Exclusive Economic Zone (EEZ).",
+      "he": "המחוקקים בגאנה אישרו חבילת מימון של 140 מיליון אירו (כ-150 מיליון דולר) בגיבוי מוסדות פיננסיים צרפתיים, לרכישת שתי ספינות סיור (OPV) למשימות מרובות ממספנת OCEA הצרפתית. הספינות החדשות יצוידו במטע״די תצפית אלקטרו-אופטיים, רמפות להורדה ושיליית סירות גומי מהירות (RHIB) עבור צוותי השתלטות, וכן בעמדות תותח אוטומטי, ויספקו יכולת שהייה ממושכת לאבטחת המים הכלכליים (EEZ) של גאנה."
+     },
+     "figs": {
+      "seller": "OCEA Shipyard (France)",
+      "buyer": "Ghana Navy / Ministry of Defence",
+      "item": "2 Offshore Patrol Vessels (OPVs)",
+      "val": "EUR 140M (~USD 150M)",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: OCEA Shipyard (France) · buyer: Ghana Navy / Ministry of Defence · item: 2 Offshore Patrol Vessels (OPVs) · val: EUR 140M (~USD 150M) · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: מספנות OCEA (צרפת) · רוכש/מפעיל: הצי של גאנה / משרד ההגנה · מערכת/פרויקט: 2 ספינות סיור חופים (OPV) · היקף: 140 מיליון אירו (כ-150 מיליון דולר) · תאריך: 19/12/2026 · דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "The Gulf of Guinea remains a global hotspot for maritime piracy, armed robbery at sea, and illicit resource exploitation. Adding two capable, ocean-going patrol craft substantially reinforces West African maritime security infrastructure.",
+      "he": "מפרץ גינאה ממשיך להוות מוקד עולמי לשוד ימי, שוד מזוין בים וניצול בלתי חוקי של משאבים. הוספת שתי ספינות סיור בעלות יכולות שיט באוקיינוס מחזקת באופן משמעותי את תשתית הביטחון הימי של מערב אפריקה."
+     },
+     "israel": {
+      "en": "Israeli shipyards (such as Israel Shipyards with its OPV-45 and Shaldag classes) are active competitors in West African naval modernization tenders; OCEA's win reflects competitive European export credit financing structures in the African market.",
+      "he": "מספנות ישראל (עם דגמי OPV-45 ושלדג) מתחרות באופן פעיל במכרזי רכש ביטחוני ימי במערב אפריקה; זכייתה של מספנת OCEA משקפת את יתרון חבילות המימון והאשראי הממשלתי האירופי בשוק האפריקאי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/ghana-approves-french-financing-for-navys-offshore-patrol-vessels/"
+      }
+     ],
+     "geo": {
+      "lat": 5.556,
+      "lng": -0.1969,
+      "label_en": "Accra, Ghana",
+      "label_he": "אקרה, גאנה"
+     },
+     "systems": [
+      {
+       "name_en": "OCEA Offshore Patrol Vessels (OPV)",
+       "name_he": "ספינות סיור ימיות מתוצרת OCEA",
+       "manufacturer": "OCEA (France)",
+       "country": "France / Ghana",
+       "category_en": "Offshore Patrol Vessel",
+       "category_he": "ספינת סיור ימי (OPV)",
+       "specs_en": "All-aluminum hull; endurance >2 weeks; equipped with boarding craft ramps and surveillance optronics.",
+       "specs_he": "גוף אלומיניום עמיד; שהייה בים מעל שבועיים; כוללת רמפות לשיגור סירות פשיטה ואמצעי תצפית אופטרוניים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/ghana-navy-boarding.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: OCEA via The Defense Post",
+     "photo_credit_he": "תמונה: חברת OCEA דרך The Defense Post",
+     "photo_caption_en": "Concept rendering of OCEA offshore patrol vessel designed for littoral patrol.",
+     "photo_caption_he": "הדמיית ספינת סיור ימי (OPV) מתוצרת חברת OCEA הצרפתית המיועדת למשימות ביטחון שוטף בקרבת החוף.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Deep Strike / Attack Drones",
+     "typeHe": "תקיפת עומק / כטב״מי תקיפה",
+     "h": {
+      "en": "Briefly noted: Ukraine Mounts Deep Attack Drone Raid into Western Russia and Continued Strikes on Kerch Strait Bridge",
+      "he": "בקצרה: אוקראינה ביצעה מתקפת כטב״מים בעומק מערב רוסיה לצד המשך תקיפות על גשר מצר קרץ׳."
+     },
+     "s": {
+      "en": "Ukrainian long-range one-way attack drones conducted prolonged strikes targeting Russian infrastructure northeast of Moscow while maintaining multi-hour missile and drone attacks against the Kerch Strait Bridge in occupied Crimea.",
+      "he": "כטב״מי תקיפה אוקראיניים ארוכי-טווח ביצעו גל תקיפות ממושך לעבר יעדי תשתית בעומק מערב רוסיה מצפון-מזרח למוסקבה, במקביל למתקפת טילים וכטב״מים שנמשכה שעות מול גשר מצר קרץ׳ בחצי האי קרים."
+     },
+     "what": {
+      "en": "Ukrainian forces launched waves of one-way attack drones on deep penetration routes into western Russia, with regional channels reporting streams of uncrewed aerial vehicles heading toward targets northeast of Moscow, alongside sustained five-hour artillery, missile, and drone barrages against remaining spans and military rail logistics supporting the Kerch Strait Bridge in Crimea.",
+      "he": "כוחות אוקראינה שיגרו גלי כטב״מי תקיפה חד-כיווניים שחדרו לעומק מערב רוסיה לכיוון יעדים מצפון-מזרח למוסקבה, במקביל למתקפה משולבת שנמשכה חמש שעות נגד שרידי גשר קרץ׳ ותשתיות הרכבת הצבאיות התומכות בו בחצי האי קרים."
+     },
+     "figs": {
+      "seller": "Ukrainian Armed Forces / Defense Intelligence",
+      "buyer": "Russian Rear Infrastructure Targets",
+      "item": "Deep-strike OWA UAVs and precision strike munitions",
+      "val": "Operational engagement",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Ukrainian Armed Forces / Defense Intelligence · buyer: Russian Rear Infrastructure Targets · item: Deep-strike OWA UAVs and precision strike munitions · val: Operational engagement · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: הכוחות המזוינים של אוקראינה / מודיעין ההגנה · רוכש/מפעיל: מטרות תשתית בעורף הרוסי · מערכת/פרויקט: כטב״מים מתאבדים לטווח ארוך וחימוש מונחה מדויק · היקף: פעילות מבצעית · תאריך: 19/12/2026 · דיווח: 20/12/2026"
+     },
+     "why": {
+      "en": "The simultaneous pressure stresses Russian air defense networks across distant military logistics nodes in mainland Russia while degrading southern supply corridors supplying frontlines in southern Ukraine.",
+      "he": "הפעלת הלחץ הסימולטני שוחקת את מערכי ההגנה האווירית של רוסיה במוקדי עורף מרוחקים ומערערת את צירי האספקה הלוגיסטיים לחזית הדרום באוקראינה."
+     },
+     "israel": {
+      "en": "The long-range navigation and anti-jamming techniques deployed in Ukrainian autonomous deep-strike drones offer real-world case studies for Israeli defense planners tracking similar Iranian one-way attack drone threats across the region.",
+      "he": "טכניקות הניווט וחסינות הלוחמה האלקטרונית בכטב״מי תקיפה אוקראיניים מספקות לקחים מבצעיים עבור גופי התכנון בצה״ל המתמודדים עם איומי כטב״מים איראניים דומים בזירה האזורית."
+     },
+     "src": [
+      {
+       "t": "Osinttechnical",
+       "u": "https://x.com/Osinttechnical/status/2134449303456530491"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2134479159313449054"
+      }
+     ],
+     "geo": {
+      "lat": 45.3,
+      "lng": 36.5,
+      "label_en": "Kerch Strait, Crimea",
+      "label_he": "מצר קרץ׳, קרים"
+     },
+     "systems": [
+      {
+       "name_en": "Long-Range One-Way Attack (OWA) UAVs",
+       "name_he": "כטב״מי תקיפה מתאבדים ארוכי-טווח",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "Ukraine",
+       "category_en": "Loitering Munition / One-Way Attack Drone",
+       "category_he": "חימוש משוטט / כטב״ם מתאבד ארוך טווח",
+       "specs_en": "Range: >800 km; low-radar cross-section; autonomous GNSS/INS waypoint navigation.",
+       "specs_he": "טווח: מעל 800 ק״מ; חתימת מכ״ם נמוכה; ניווט אוטונומי מבוסס GNSS/INS."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ8VhD_XkAAk5fh.jpg",
+     "photo_outlet": "Osinttechnical",
+     "photo_credit_en": "Photo: Local monitors via Osinttechnical",
+     "photo_credit_he": "תמונה: תיעוד מקומי דרך Osinttechnical",
+     "photo_caption_en": "Thermal and visual tracking of long-range drones operating over western Russia.",
+     "photo_caption_he": "מעקב תרמי וחזותי אחר כטב״מים ארוכי-טווח הפועלים מעל מערב רוסיה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-05-0500",
+      "id": "C2",
+      "uid": "2026-12-05-0500__C2",
+      "date": "2026-12-05",
+      "h": {
+       "en": "Briefly noted: Ukrainian Long-Range Drones Launch Deep Raid Against Defense Facilities in Western Russia",
+       "he": "בקצרה: כטב״מים אוקראיניים ארוכי-טווח ביצעו פשיטת עומק נגד מתקנים ביטחוניים במערב רוסיה."
+      },
+      "prev_summary": {
+       "en": "Ukrainian forces launched a long-range drone strike against Russian defense facilities near Leningrad Oblast.",
+       "he": "כוחות אוקראיניים פתחו במתקפת כטב״מים ארוכי-טווח נגד מתקני ביטחון רוסיים סמוך למחוז לנינגרד."
+      },
+      "new_info": {
+       "en": "Ukrainian forces expanded their campaign to include strikes on infrastructure northeast of Moscow and renewed attacks on the Kerch Strait Bridge.",
+       "he": "הכוחות האוקראיניים הרחיבו את המערכה וכללו תקיפות על תשתיות מצפון-מזרח למוסקבה וחידוש התקיפות על גשר מצר קרץ׳."
+      }
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 6 items published (5 full items, 1 briefly noted).",
+     "Strict deduplication verified against recent publications: UK PrSM acquisition, Borsuk IFV delivery, USS Harrisburg trials, Sweden-Finland defense legislation, Ghana OPVs, and SOUTHCOM survivors reported with net new operational details.",
+     "All URLs verified against exact verified live leads list."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 6 פריטים פורסמו (5 פריטים מלאים, 1 בקצרה).",
+     "בוצעה בדיקת מניעת כפילויות קפדנית מול פרסומים קודמים: אושר רכש PrSM הבריטי, מסירת נגמ״שי בורסוק, ניסויי USS Harrisburg, חקיקת הגנה שוודית-פינית, ספינות OPV לגאנה, ופרטי ניצולים מתקיפת SOUTHCOM.",
+     "כל הקישורים אומתו מילה במילה מתוך רשימת המקורות החיים המאומתים."
+    ]
+   },
+   "watch": {
+    "en": [
+     "British Army industrial timeline and delivery schedules for first operational PrSM batches.",
+     "U.S. Navy commissioning milestones for USS Harrisburg (LPD 30) following completion of acceptance trials.",
+     "Swedish parliamentary ratification of bilateral defense framework granting Finnish forces operational rights.",
+     "Contract finalization between Ghana MoD and French shipyard OCEA for OPV construction commencement."
+    ],
+    "he": [
+     "לוחות זמנים של התעשייה וצבא בריטניה לקליטת אצוות המבצעיות הראשונות של טילי PrSM.",
+     "אבני דרך לקראת מסירה והכנסה לשירות פעיל של הנחתת USS Harrisburg (LPD 30) בצי האמריקאי.",
+     "אישור פרלמנטרי בשוודיה להסכם ההגנה הבילטרלי המעניק לכוחות פיניים סמכויות מבצעיות בשטחה.",
+     "חתימת חוזה סופי בין משרד ההגנה של גאנה למספנת OCEA הצרפתית לתחילת בניית ספינות הסיור."
+    ]
+   },
+   "edition_key": "2026-12-20-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/uk-precision-strike-missile-purchase.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Precision Strike Missile (PrSM) test firing from an MLRS launcher.",
+     "caption_he": "שיגור ניסוי של טיל PrSM ממשגר רקטות MLRS.",
+     "credit_en": "Photo: UK MoD / Lockheed Martin via The Defense Post",
+     "credit_he": "תמונה: משרד ההגנה הבריטי / לוקהיד מרטין דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Lockheed Martin Precision Strike Missile (PrSM) in flight",
+     "context_reason": "The image depicts the specific missile system (PrSM) mentioned in the headline and summary.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-20-0600/C1.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/poland-infantry-fighting-vehicles-schedule.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Borsuk infantry fighting vehicle equipped with ZSSW-30 unmanned turret.",
+     "caption_he": "נגמ״ש לחימה בורסוק חמוש בצריחון בלתי מאויש מדגם ZSSW-30.",
+     "credit_en": "Photo: PGZ via The Defense Post",
+     "credit_he": "תמונה: PGZ דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Polish official speaking at a podium in a Huta Stalowa Wola (HSW) factory with Borsuk IFVs in the background",
+     "context_reason": "The image shows the actual Borsuk IFVs inside the HSW manufacturing facility, directly supporting the story about the delivery of these vehicles.",
+     "dimensions": "1600x1064",
+     "local_src": "img/2026-12-20-0600/C2.jpg"
+    },
+    "C3": {
+     "url": "https://pbs.twimg.com/media/HZ7alrEWQAADldq.jpg",
+     "outlet": "sentdefender",
+     "caption_en": "Survivors of low-profile vessel strike awaiting extraction in the Eastern Pacific.",
+     "caption_he": "ניצולי התקיפה על כלי השיט בעל הצדודית הנמוכה ממתינים לחילוץ במזרח האוקיינוס השקט.",
+     "credit_en": "Photo: US Coast Guard / SOUTHCOM via sentdefender",
+     "credit_he": "תמונה: משמר החופים של ארה״ב / SOUTHCOM דרך sentdefender",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "USCGC Spencer and M/V Polar Chile",
+     "context_reason": "The image is a direct screenshot of the official USCG social media post confirming the rescue operation described in the story, featuring the specific vessels involved.",
+     "dimensions": "1200x846",
+     "local_src": "img/2026-12-20-0600/C3.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/san-antonio-class-acceptance-trials-1280x720.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "The future USS Harrisburg (LPD 30) underway during sea trials in the Gulf of Mexico.",
+     "caption_he": "הנחתת העתידית USS Harrisburg (LPD 30) במהלך מבחני קבלה במימי מפרץ מקסיקו.",
+     "credit_en": "Photo: HII via The Defense Post",
+     "credit_he": "תמונה: תאגיד HII דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "USS Harrisburg (LPD 30) at Ingalls Shipbuilding pier",
+     "context_reason": "The image directly depicts the USS Harrisburg (LPD 30) returning to the shipyard after its acceptance trials, which is the exact subject of the news article.",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-20-0600/D1.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/sweden-finnish-forces-territory.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Swedish and Finnish naval vessels operating jointly in the Baltic Sea.",
+     "caption_he": "ספינות צי שוודיות ופיניות בפעילות משותפת במימי הים הבלטי.",
+     "credit_en": "Photo: Swedish Armed Forces via The Defense Post",
+     "credit_he": "תמונה: צבא שוודיה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Two JAS 39 Gripen fighter jets in flight",
+     "context_reason": "The image features Swedish-made JAS 39 Gripen fighter jets, which are the primary air defense assets of the Swedish Air Force, directly illustrating the air defense cooperation context of the article.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-20-0600/D2.jpg"
+    },
+    "D3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/ghana-navy-boarding.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Concept rendering of OCEA offshore patrol vessel designed for littoral patrol.",
+     "caption_he": "הדמיית ספינת סיור ימי (OPV) מתוצרת חברת OCEA הצרפתית המיועדת למשימות ביטחון שוטף בקרבת החוף.",
+     "credit_en": "Photo: OCEA via The Defense Post",
+     "credit_he": "תמונה: חברת OCEA דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Ghana Navy personnel conducting maritime boarding and search operations",
+     "context_reason": "The image depicts naval personnel in a maritime boarding scenario, which directly illustrates the operational purpose of the offshore patrol vessels being acquired by the Ghana Navy.",
+     "dimensions": "1600x1090",
+     "local_src": "img/2026-12-20-0600/D3.jpg"
+    },
+    "C4": {
+     "url": "https://pbs.twimg.com/media/HZ8VhD_XkAAk5fh.jpg",
+     "outlet": "Osinttechnical",
+     "caption_en": "Thermal and visual tracking of long-range drones operating over western Russia.",
+     "caption_he": "מעקב תרמי וחזותי אחר כטב״מים ארוכי-טווח הפועלים מעל מערב רוסיה.",
+     "credit_en": "Photo: Local monitors via Osinttechnical",
+     "credit_he": "תמונה: תיעוד מקומי דרך Osinttechnical",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Geospatial map showing Ukrainian drone strike trajectories into Russia",
+     "context_reason": "The image is a tactical map illustrating the scope and reach of the Ukrainian drone strikes described in the story.",
+     "dimensions": "912x547",
+     "local_src": "img/2026-12-20-0600/C4.jpg"
+    }
+   }
+  },
   "2026-12-19-2200": {
    "date": "2026-12-19",
    "slot": "2200",
@@ -98102,7 +98749,9 @@
       "rep_date": "2026-12-06",
       "en": "item: Go-fast vessel · rep_date: 2026-12-06",
       "he": "מערכת/פרויקט: Go-fast vessel · דיווח: 2026-12-06",
-      "buyer": "U.S. SOUTHCOM / JTF-WHEM"
+      "buyer": "U.S. SOUTHCOM / JTF-WHEM",
+      "val": "Operational mission",
+      "seller": "US SOUTHCOM / JTF-WHEM"
      },
      "why": {
       "en": "The use of lethal kinetic force against narco-vessels indicates a high-readiness posture and a potential escalation in the methods used to disrupt maritime trafficking in the region.",
@@ -98114,6 +98763,10 @@
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/us-military-says-strike-on-alleged-drug-vessel-leaves-3-survivors/"
+      },
+      {
        "t": "sentdefender",
        "u": "https://x.com/sentdefender/status/2129681265259687963"
       },
@@ -98124,6 +98777,14 @@
       {
        "t": "sentdefender / US SOUTHCOM Statement",
        "u": "https://x.com/sentdefender/status/2131425602934800763"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2134385505290850772"
+      },
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2134418508985331955"
       }
      ],
      "geo": {
@@ -98155,10 +98816,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-07-0100",
-      "2026-12-11-1900"
+      "2026-12-11-1900",
+      "2026-12-20-0600"
      ],
      "_all_countries": [
       "us"
@@ -98176,6 +98838,14 @@
        },
        "t": "sentdefender / US SOUTHCOM Statement",
        "edition": "2026-12-11-1900"
+      },
+      {
+       "h": {
+        "en": "U.S. SOUTHCOM Conducts Kinetic Strike on Narco-Vessel in Eastern Pacific Leaving Three Survivors",
+        "he": "פיקוד דרום של ארה״ב ביצע תקיפה קינטית נגד סירת סמים במזרח האוקיינוס השקט; שלושה שרדו וחולצו."
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-20-0600"
       }
      ]
     },
@@ -143414,10 +144084,10 @@
       "he": "העלייה לסיפון התרחשה ב-1 בדצמבר 2026, כחלק מהמאמצים לנטר ולאכוף סנקציות נגד 'צי הצללים' הרוסי. המכלית נעצרה בים הערבי."
      },
      "figs": {
-      "seller": "N/A",
-      "buyer": "N/A",
+      "seller": "EUNAVFOR Operation Atalanta",
+      "buyer": "Stateless Shadow Tanker (Sanctions Target)",
       "item": "Soufia 1 Tanker",
-      "val": "N/A",
+      "val": "Sanctions enforcement",
       "deal_date": "2026-12-01",
       "rep_date": "2026-12-02",
       "en": "item: Soufia 1 Tanker · deal_date: 2026-12-01 · rep_date: 2026-12-02",
@@ -143441,6 +144111,10 @@
        "u": "https://defence-industry.eu/spanish-special-forces-board-sanctioned-tanker-for-eu-find-suspected-russian-shadow-fleet-ship-has-no-flag/"
       },
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/atalanta-boarding-in-gulf-of-aden-confirms-sanctioned-tanker-has-no-nationality/"
+      },
+      {
        "t": "gCaptain",
        "u": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/"
       },
@@ -143460,7 +144134,7 @@
        "id": "sys-2026-12-02-1300__d1",
        "name_en": "Soufia 1 Tanker",
        "name_he": "Soufia 1 Tanker (ביטחון ימי)",
-       "manufacturer": "EU",
+       "manufacturer": "EUNAVFOR Operation Atalanta",
        "country": "EU",
        "category_en": "Naval Combat System",
        "category_he": "מערכת לוחמה ימית",
@@ -143478,12 +144152,13 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-03-0600",
       "2026-12-03",
       "2026-12-03-2100",
-      "2026-12-03-0000"
+      "2026-12-03-0000",
+      "2026-12-20-0600"
      ],
      "_all_countries": [
       "es",
