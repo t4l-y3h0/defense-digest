@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-20-0600",
+ "updated_at": "2026-12-20-1000",
  "dates": [
+  "2026-12-20-1000",
   "2026-12-20-0600",
   "2026-12-19-2200",
   "2026-12-19-1800",
@@ -13588,6 +13589,764 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-20-1000": {
+   "date": "2026-12-20",
+   "slot": "1000",
+   "wstart": "2026-12-20T04:02:00Z",
+   "wend": "2026-12-20T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Turkey signals a major strategic shift by announcing plans to replace Russian S-400 systems with domestic and NATO-compatible alternatives.",
+      "Germany accelerates modernization with a contract for six Bombardier Global 8000 aircraft and the launch of a dedicated electronic warfare research hub.",
+      "New intelligence suggests China is testing a vertical/short takeoff and landing (VSTOL) fighter at the Guizhou facility."
+     ],
+     "he": [
+      "טורקיה מאותתת על שינוי אסטרטגי משמעותי בהודעתה על כוונתה להחליף את מערכות ה-S-400 הרוסיות בחלופות מקומיות ותואמות נאט״ו.",
+      "גרמניה מאיצה את תהליכי המודרניזציה שלה באמצעות חוזה לרכישת שישה מטוסי Bombardier Global 8000 והקמת מרכז מחקר ייעודי ללוחמה אלקטרונית.",
+      "מידע מודיעיני חדש מצביע על כך שסין בוחנת מטוס קרב בעל יכולת המראה ונחיתה אנכית/קצרה (VSTOL) במתקן בגוויג'ואו."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Border Security",
+     "typeHe": "אבטחת גבולות",
+     "tier": "brief",
+     "h": {
+      "en": "IDF Opens Strategic Route 10 for Hikers During 'Burning Bush' Phenomenon",
+      "he": "צה״ל פותח את ציר 10 למטיילים לרגל תופעת ׳הסנה הבוער׳"
+     },
+     "s": {
+      "en": "The IDF's Paran Brigade will open Route 10 along the western border for hikers on December 21, 2026, to observe a unique natural phenomenon.",
+      "he": "חטיבת פארן תפתח את ציר 10 לאורך הגבול המערבי למטיילים ב-21 בדצמבר 2026, לצורך צפייה בתופעת טבע ייחודית."
+     },
+     "what": {
+      "en": "The IDF announced that Route 10, a strategic road near the Egyptian border, will be open from Har Harif to Har Karkom between 08:30 and 16:30. Access to the Har Karkom firing zone will be permitted exclusively via this route. This opening is coordinated to allow civilians to witness the 'Burning Bush' light phenomenon at Har Karkom.",
+      "he": "צה״ל הודיע כי ציר 10, ציר אסטרטגי הסמוך לגבול מצרים, ייפתח לתנועה מהר חריף ועד הר כרכום בין השעות 08:30 ל-16:30. הכניסה לשטח האש של הר כרכום תתאפשר אך ורק דרך ציר זה. הפתיחה מתואמת כדי לאפשר לאזרחים לצפות בתופעת האור ׳הסנה הבוער׳ בהר כרכום."
+     },
+     "figs": {
+      "seller": "IDF",
+      "buyer": "Public",
+      "item": "Route 10 Access",
+      "val": "N/A",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: IDF · buyer: Public · item: Route 10 Access · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: IDF · רוכש/מפעיל: Public · מערכת/פרויקט: Route 10 Access · תאריך: 2026-12-20 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Demonstrates the IDF's ability to manage civilian access to sensitive border zones during periods of relative stability.",
+      "he": "המהלך מדגים את יכולתו של צה״ל לנהל גישת אזרחים לאזורי גבול רגישים בתקופות של יציבות יחסית."
+     },
+     "israel": {
+      "en": "Direct operational activity by the IDF Paran Brigade.",
+      "he": "פעילות מבצעית ישירה של חטיבת פארן בצה״ל."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2134514492784427486"
+      }
+     ],
+     "geo": {
+      "lat": 30.288,
+      "lng": 34.745,
+      "label_en": "Har Karkom, Israel",
+      "label_he": "הר כרכום, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1000__c1",
+       "name_en": "Route 10 Access",
+       "name_he": "Route 10 Access (אבטחת גבולות)",
+       "manufacturer": "IDF",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: IDF · buyer: Public · item: Route 10 Access · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+       "specs_he": "יצרן/ספק: IDF · רוכש/מפעיל: Public · מערכת/פרויקט: Route 10 Access · תאריך: 2026-12-20 · דיווח: 2026-12-20"
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Aerial Platform",
+     "typeHe": "פלטפורמה אווירית",
+     "h": {
+      "en": "Alleged Sino-VSTOL Fighter Spotted at Guizhou Testing Facility",
+      "he": "מטוס קרב סיני בתצורת VSTOL נצפה לכאורה במתקן הניסויים בגוויג'ואו"
+     },
+     "s": {
+      "en": "New imagery suggests China is developing a Vertical/Short Takeoff and Landing (VSTOL) fighter, potentially for its amphibious assault ships.",
+      "he": "צילומים חדשים מרמזים כי סין מפתחת מטוס קרב בעל יכולת המראה ונחיתה אנכית/קצרה (VSTOL), ככל הנראה עבור ספינות הסער האמפיביות שלה."
+     },
+     "what": {
+      "en": "A mysterious aircraft, possibly the rumored LDMF or a dedicated Sino-VSTOL fighter, was allegedly spotted at the Guizhou aviation facility. The design appears optimized for carrier or amphibious deck operations, mirroring the capabilities of the U.S. F-35B. This development would significantly enhance the power projection of the People's Liberation Army Navy (PLAN) Type 075 and Type 076 vessels.",
+      "he": "כלי טיס מסתורי, ייתכן שה-LDMF המדובר או מטוס קרב ייעודי בתצורת VSTOL, נצפה לכאורה במתקן התעופה בגוויג'ואו. העיצוב נראה מותאם לפעילות מסיפוני נושאות מטוסים או ספינות אמפיביות, בדומה ליכולות ה-F-35B האמריקאי. פיתוח זה עשוי להגביר משמעותית את יכולת הקרנת הכוח של ספינות ה-Type 075 וה-Type 076 של הצי הסיני."
+     },
+     "figs": {
+      "seller": "Guizhou Aviation Industry Group",
+      "buyer": "PLAN",
+      "item": "VSTOL Fighter Prototype",
+      "val": "Unknown",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: Guizhou Aviation Industry Group · buyer: PLAN · item: VSTOL Fighter Prototype · val: Unknown · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Guizhou Aviation Industry Group · רוכש/מפעיל: חיל הים של צבא השחרור העממי (PLAN) · מערכת/פרויקט: אב-טיפוס למטוס קרב בעל יכולת המראה ונחיתה אנכית (VSTOL) · היקף: לא ידוע · תאריך עסקה: 20-12-2026 · תאריך דיווח: 20-12-2026"
+     },
+     "why": {
+      "en": "If confirmed, this marks a major technological leap for China, breaking the U.S. monopoly on modern supersonic VSTOL combat aircraft.",
+      "he": "אם יאושר, הדבר יסמן קפיצת מדרגה טכנולוגית משמעותית עבור סין, שתשבור את המונופול האמריקאי על מטוסי קרב על-קוליים מודרניים בתצורת VSTOL."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense industries (IAI, Elbit) specializing in C-UAS and naval sensor suites designed to counter advanced carrier-based threats.",
+      "he": "רלוונטי לתעשיות הביטחוניות הישראליות (תע״א, אלביט) המתמחות במערכות הגנה נגד כטב״מים (C-UAS) וחליפות חיישנים ימיות שנועדו להתמודד עם איומים מתקדמים מבוססי נושאות מטוסים."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2134534113810112958"
+      }
+     ],
+     "geo": {
+      "lat": 26.583,
+      "lng": 106.716,
+      "label_en": "Guizhou, China",
+      "label_he": "גוויג'ואו, סין"
+     },
+     "systems": [
+      {
+       "name_en": "Sino-VSTOL Fighter",
+       "name_he": "מטוס קרב VSTOL סיני",
+       "manufacturer": "Guizhou / SAC",
+       "country": "China",
+       "category_en": "VSTOL Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי VSTOL",
+       "specs_en": "Vertical takeoff/landing capability; likely stealth-optimized airframe.",
+       "specs_he": "יכולת המראה ונחיתה אנכית; גוף מטוס מותאם ככל הנראה לחתימה נמוכה."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HZ9jXzZXsAA2Pgf.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: @RupprechtDeino via X",
+     "photo_credit_he": "תמונה: @RupprechtDeino דרך X",
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "h": {
+      "en": "BAE Systems Secures Naval Gun Contract for Sweden's Luleå-class Frigates",
+      "he": "BAE Systems זכתה בחוזה לאספקת תותחים ימיים עבור פריגטות מסדרת Luleå של שוודיה"
+     },
+     "s": {
+      "en": "BAE Systems was awarded a contract for eight naval gun systems to arm the Swedish Navy's new Luleå-class frigates.",
+      "he": "חברת BAE Systems זכתה בחוזה לאספקת שמונה מערכות תותחים ימיים לחימוש הפריגטות החדשות של הצי השוודי מסדרת Luleå."
+     },
+     "what": {
+      "en": "The contract, awarded by Naval Group, includes the delivery of four Bofors 57Mk3 and four Bofors 40Mk4 naval gun systems. These systems will provide the Luleå-class frigates with advanced multi-role capabilities against surface, air, and shore targets. The 57Mk3 is known for its high rate of fire and programmable 3P ammunition.",
+      "he": "החוזה, שהוענק על ידי Naval Group, כולל אספקת ארבע מערכות תותחים ימיים מדגם Bofors 57Mk3 וארבע מדגם Bofors 40Mk4. מערכות אלו יעניקו לפריגטות מסדרת Luleå יכולות רב-משימתיות מתקדמות נגד מטרות שטח, אוויר וחוף. ה-57Mk3 ידוע בקצב אש גבוה ובתחמושת 3P הניתנת לתכנות."
+     },
+     "figs": {
+      "seller": "BAE Systems",
+      "buyer": "Sweden (via Naval Group)",
+      "item": "8 Naval Gun Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-17",
+      "rep_date": "2026-12-20",
+      "en": "seller: BAE Systems · buyer: Sweden (via Naval Group) · item: 8 Naval Gun Systems · val: Undisclosed · deal_date: 2026-12-17 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: BAE Systems · רוכש/מפעיל: Sweden (via Naval Group) · מערכת/פרויקט: 8 Naval Gun Systems · היקף: Undisclosed · תאריך: 2026-12-17 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Strengthens Sweden's naval defense in the Baltic Sea with high-precision, rapid-response artillery systems.",
+      "he": "החוזה מחזק את ההגנה הימית של שוודיה בים הבלטי באמצעות מערכות ארטילריה בעלות דיוק גבוה ויכולת תגובה מהירה."
+     },
+     "israel": {
+      "en": "BAE's Bofors systems often compete with or complement Israeli naval defense solutions like Rafael's Typhoon or IAI's Gabriel V.",
+      "he": "מערכות ה-Bofors של BAE מתחרות לעיתים קרובות בפתרונות הגנה ימיים ישראליים, או משלימות אותם, דוגמת ה-Typhoon של רפאל או ה-Gabriel V של התעשייה האווירית (תע״א)."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/"
+      }
+     ],
+     "geo": {
+      "lat": 59.329,
+      "lng": 18.068,
+      "label_en": "Stockholm, Sweden",
+      "label_he": "שטוקהולם, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "Bofors 57Mk3",
+       "name_he": "בופורס 57Mk3",
+       "manufacturer": "BAE Systems Bofors",
+       "country": "Sweden",
+       "category_en": "Naval Gun System",
+       "category_he": "מערכת תותח ימי",
+       "specs_en": "Caliber: 57mm; Rate of fire: 4 rounds/sec; Range: 17 km.",
+       "specs_he": "קליבר: 57 מ״מ; קצב אש: 4 פגזים לשנייה; טווח: 17 ק״מ."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/08/FDI_SWN_Visuel-scaled.jpeg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Naval News"
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מפני טילים",
+     "h": {
+      "en": "Rocket Lab Executes First Missile Defense Mission Under $266M Contract",
+      "he": "רוקט לאב (Rocket Lab) ביצעה משימה ראשונה להגנה מפני טילים במסגרת חוזה בשווי 266 מיליון דולר"
+     },
+     "s": {
+      "en": "Rocket Lab successfully launched its first suborbital mission for the U.S. Space Force to support missile defense flight testing.",
+      "he": "חברת רוקט לאב שיגרה בהצלחה את המשימה התת-מסלולית הראשונה שלה עבור כוח החלל האמריקאי, לתמיכה בניסויי טיסה של מערכות הגנה מפני טילים."
+     },
+     "what": {
+      "en": "The mission is the first under a USD 266 million contract designed to provide frequent, low-cost flight testing for American missile defense programs. The suborbital launch allows the Pentagon to test interceptors and sensors against realistic target trajectories in a controlled environment.",
+      "he": "זוהי המשימה הראשונה במסגרת חוזה בשווי 266 מיליון דולר, שנועד לספק מענה לניסויי טיסה תכופים ובעלות נמוכה עבור תוכניות ההגנה מפני טילים של ארה״ב. השיגור התת-מסלולי מאפשר לפנטגון לבחון מיירטים וחיישנים מול מטרות במסלולים ריאליסטיים בסביבה מבוקרת."
+     },
+     "figs": {
+      "seller": "Rocket Lab",
+      "buyer": "U.S. Space Force",
+      "item": "Suborbital Launch Services",
+      "val": "USD 266M",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Rocket Lab · buyer: U.S. Space Force · item: Suborbital Launch Services · val: USD 266M · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Rocket Lab · רוכש/מפעיל: U.S. Space Force · מערכת/פרויקט: Suborbital Launch Services · היקף: USD 266M · תאריך: 2026-12-19 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Accelerates the development cycle for next-generation missile defense systems by providing a dedicated, rapid-response launch capability.",
+      "he": "המהלך מאיץ את מחזור הפיתוח של מערכות הגנה מפני טילים מהדור הבא באמצעות אספקת יכולת שיגור ייעודית ותגובה מהירה."
+     },
+     "israel": {
+      "en": "Israel utilizes similar suborbital test beds for the Arrow and David's Sling systems, often in collaboration with U.S. agencies.",
+      "he": "ישראל משתמשת בפלטפורמות ניסוי תת-מסלוליות דומות עבור מערכות ה״חץ״ ו״קלע דוד״, לעיתים קרובות בשיתוף פעולה עם סוכנויות אמריקאיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/rocket-lab-flies-first-missile-defense-mission-under-266m-us-space-force-deal/"
+      }
+     ],
+     "geo": {
+      "lat": 37.833,
+      "lng": -75.483,
+      "label_en": "Wallops Flight Facility, USA",
+      "label_he": "מתקן הטיסה וולופס, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Hypersonic Test Vehicle",
+       "name_he": "רכב ניסוי היפר-קולי",
+       "manufacturer": "Rocket Lab",
+       "country": "USA",
+       "category_en": "Suborbital Launch Vehicle",
+       "category_he": "משגר תת-מסלולי",
+       "specs_en": "Designed for rapid prototyping and sensor testing.",
+       "specs_he": "מיועד לאבטיפוס מהיר ובדיקת חיישנים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/rocket-lab-missile-defense.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "STARK Launches German Research Hub for Ground-to-Orbit Jamming",
+      "he": "חברת STARK משיקה מרכז מחקר בגרמניה לשיבוש מהקרקע למסלול (Ground-to-Orbit)"
+     },
+     "s": {
+      "en": "Defense tech firm STARK has opened a development center in Germany to advance next-generation electronic warfare systems.",
+      "he": "חברת הטכנולוגיה הביטחונית STARK פתחה מרכז פיתוח בגרמניה לקידום מערכות לוחמה אלקטרונית (לו״א) מהדור הבא."
+     },
+     "what": {
+      "en": "STARK invested approximately EUR 14 million in a new facility dedicated to sovereign electronic warfare (EW) capabilities. The systems under development are designed to detect, locate, and jam adversary signals across all domains, including terrestrial and orbital assets. This move aligns with Germany's push for technological sovereignty in EW.",
+      "he": "חברת STARK השקיעה כ-14 מיליון אירו במתקן חדש המוקדש ליכולות לוחמה אלקטרונית (לו״א) ריבוניות. המערכות שבפיתוח נועדו לזהות, לאתר ולשבש אותות אויב בכלל הממדים, כולל נכסים קרקעיים ומסלוליים (בחלל). המהלך עולה בקנה אחד עם השאיפה הגרמנית לריבונות טכנולוגית בתחום הלו״א."
+     },
+     "figs": {
+      "seller": "STARK",
+      "buyer": "Germany (Internal Investment)",
+      "item": "EW Development Center",
+      "val": "EUR 14M",
+      "deal_date": "2026-12-18",
+      "rep_date": "2026-12-20",
+      "en": "seller: STARK · buyer: Germany (Internal Investment) · item: EW Development Center · val: EUR 14M · deal_date: 2026-12-18 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: STARK · רוכש/מפעיל: Germany (Internal Investment) · מערכת/פרויקט: EW Development Center · היקף: EUR 14M · תאריך: 2026-12-18 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Addresses the growing threat of satellite interference and the need for integrated EW solutions in contested environments.",
+      "he": "המרכז נותן מענה לאיום הגובר של שיבוש לוויינים ולצורך בפתרונות לו״א משולבים בסביבות לחימה מאוימות."
+     },
+     "israel": {
+      "en": "Directly relates to the expertise of Israeli firms like Elbit Systems (Elisra) and IAI (ELTA) in the global EW market.",
+      "he": "הנושא נוגע ישירות למומחיות של חברות ישראליות כמו אלביט מערכות (אלישרא) והתעשייה האווירית (אלתא) בשוק הלו״א העולמי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/stark-launches-german-research-hub-for-jamming-from-ground-to-orbit/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Sovereign EW Suite",
+       "name_he": "חליפת לו״א ריבונית",
+       "manufacturer": "STARK",
+       "country": "Germany",
+       "category_en": "Electronic Warfare System",
+       "category_he": "מערכת לוחמה אלקטרונית",
+       "specs_en": "Multi-domain signal detection and jamming; orbital capability.",
+       "specs_he": "זיהוי ושיבוש אותות רב-ממדי; יכולת פעולה מול נכסי חלל."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/stark-research-hub-jamming.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Strike & Munitions",
+     "typeHe": "תקיפה וחימוש",
+     "h": {
+      "en": "Sweden Funds Gripen Ammunition for Ukraine in $68M Aid Package",
+      "he": "שוודיה מממנת תחמושת למטוסי גריפן עבור אוקראינה כחלק מחבילת סיוע בשווי 68 מיליון דולר"
+     },
+     "s": {
+      "en": "Sweden has committed USD 68 million to procure ammunition for Gripen C/D fighters being donated to Ukraine.",
+      "he": "שוודיה הקצתה 68 מיליון דולר לרכישת תחמושת עבור מטוסי הקרב גריפן (Gripen) מדגמי C/D המועברים לאוקראינה."
+     },
+     "what": {
+      "en": "The aid package, totaling 715 million kronor, is primarily focused on ensuring the operational readiness of the Gripen fighters in Ukrainian service. This includes air-to-air and air-to-ground munitions, as well as maintenance support. This move solidifies Sweden's role as a key provider of advanced aerial combat capabilities to Kyiv.",
+      "he": "חבילת הסיוע, בסך כולל של 715 מיליון קרונות, מתמקדת בהבטחת הכשירות המבצעית של מטוסי הגריפן בשירות אוקראינה. החבילה כוללת חימוש אוויר-אוויר ואוויר-קרקע, לצד תמיכה בתחזוקה. המהלך מבסס את מעמדה של שוודיה כספקית מרכזית של יכולות לחימה אוויריות מתקדמות לקייב."
+     },
+     "figs": {
+      "seller": "Saab / Various",
+      "buyer": "Ukraine (Funded by Sweden)",
+      "item": "Gripen Ammunition & Support",
+      "val": "USD 68M",
+      "deal_date": "2026-12-19",
+      "rep_date": "2026-12-20",
+      "en": "seller: Saab / Various · buyer: Ukraine (Funded by Sweden) · item: Gripen Ammunition & Support · val: USD 68M · deal_date: 2026-12-19 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: Saab ושותפים · רוכש/מפעיל: אוקראינה (במימון שוודיה) · מערכת/פרויקט: חימוש ותמיכה למטוסי גריפן · היקף: 68 מיליון דולר · תאריך עסקה: 19-12-2026 · תאריך דיווח: 20-12-2026"
+     },
+     "why": {
+      "en": "Critical for the effective integration of Western fighter jets into the Ukrainian Air Force's combat operations.",
+      "he": "חיוני לשילוב יעיל של מטוסי קרב מערביים במערך המבצעי של חיל האוויר האוקראיני."
+     },
+     "israel": {
+      "en": "Israeli munitions (e.g., Rafael's SPICE or Python) are often integrated into similar Western platforms, though not currently part of this specific package.",
+      "he": "חימושים ישראליים (כגון ה-SPICE או ה-Python של רפאל) משולבים לעיתים קרובות בפלטפורמות מערביות דומות, אם כי אינם נכללים בחבילת סיוע ספציפית זו בשלב זה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/sweden-funds-gripen-ammunition-for-ukraine-in-68m-aid-package/"
+      }
+     ],
+     "geo": {
+      "lat": 50.45,
+      "lng": 30.523,
+      "label_en": "Kyiv, Ukraine",
+      "label_he": "קייב, אוקראינה"
+     },
+     "systems": [
+      {
+       "name_en": "JAS 39 Gripen C/D",
+       "name_he": "JAS 39 גריפן C/D",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Multi-role Fighter Aircraft",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Lightweight single-engine fighter; optimized for austere base operations.",
+       "specs_he": "מטוס קרב קל חד-מנועי; מותאם לפעילות מבסיסים ארעיים."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/sweden-gripen-ammunition-ukraine.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "Amphibious Warfare",
+     "typeHe": "לוחמה אמפיבית",
+     "h": {
+      "en": "Netherlands Orders M3 Amphibious Bridge Systems from GDELS",
+      "he": "הולנד מזמינה מערכות גישור אמפיביות מדגם M3 מחברת GDELS"
+     },
+     "s": {
+      "en": "The Dutch procurement agency COMMIT has signed a contract for M3 amphibious bridge and ferry systems from General Dynamics.",
+      "he": "סוכנות הרכש ההולנדית COMMIT חתמה על חוזה לרכישת מערכות גישור ומעבורות אמפיביות מדגם M3 מחברת ג'נרל דיינמיקס (General Dynamics)."
+     },
+     "what": {
+      "en": "The contract covers the delivery of the M3 system, which can operate as a self-propelled bridge or a ferry for heavy armored vehicles. The M3 is the fastest and most capable system of its kind, allowing for rapid river crossings and amphibious maneuvers. This acquisition enhances the mobility of the Royal Netherlands Army's heavy units.",
+      "he": "החוזה כולל את אספקת מערכת ה-M3, המסוגלת לתפקד כגשר מתנייע או כמעבורת עבור רכב קרבי משוריין (רק״ם) כבד. ה-M3 נחשבת למערכת המהירה והמתקדמת ביותר מסוגה, המאפשרת צליחת נהרות מהירה ותמרונים אמפיביים. רכישה זו משדרגת את הניידות של היחידות הכבדות בצבא ההולנדי המלכותי."
+     },
+     "figs": {
+      "seller": "GDELS",
+      "buyer": "Netherlands",
+      "item": "M3 Amphibious Bridge Systems",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-17",
+      "rep_date": "2026-12-20",
+      "en": "seller: GDELS · buyer: Netherlands · item: M3 Amphibious Bridge Systems · val: Undisclosed · deal_date: 2026-12-17 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: GDELS · רוכש/מפעיל: Netherlands · מערכת/פרויקט: M3 Amphibious Bridge Systems · היקף: Undisclosed · תאריך: 2026-12-17 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Essential for maintaining high-tempo maneuver warfare in European terrain characterized by numerous water obstacles.",
+      "he": "חיוני לשימור קצב מבצעי גבוה של לוחמה תמרנית בתוואי שטח אירופי, המתאפיין במכשולי מים רבים."
+     },
+     "israel": {
+      "en": "The IDF Combat Engineering Corps utilizes similar bridging capabilities, though often based on different technical solutions.",
+      "he": "חיל ההנדסה הקרבית של צה״ל מפעיל יכולות גישור דומות, אם כי אלו מבוססות לרוב על פתרונות טכנולוגיים שונים."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/niederlande-bestellen-amphibienfahrzeug-m3-bei-gdels/"
+      }
+     ],
+     "geo": {
+      "lat": 52.09,
+      "lng": 5.122,
+      "label_en": "Utrecht, Netherlands",
+      "label_he": "אוטרכט, הולנד"
+     },
+     "systems": [
+      {
+       "name_en": "M3 Amphibious Rig",
+       "name_he": "M3 אמפיבי",
+       "manufacturer": "GDELS",
+       "country": "Germany/USA",
+       "category_en": "Amphibious Bridging Vehicle",
+       "category_he": "רכב גישור אמפיבי",
+       "specs_en": "Deployment time: 100m bridge in 15 mins; Payload: MLC 85 (Tracked).",
+       "specs_he": "זמן פריסה: גשר של 100 מטר ב-15 דקות; כושר נשיאה: MLC 85 (זחלי)."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Photo-M3-e1797523038705.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "Hartpunkt"
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Naval Warfare",
+     "typeHe": "לוחמה ימית",
+     "tier": "brief",
+     "h": {
+      "en": "Lost Explosive Drones Surpass Sea Mines as Primary Black Sea UXO Threat",
+      "he": "כטב״מי נפץ ״אבודים״ עוקפים את המוקשים הימיים כאיום הנפלים (UXO) המרכזי בים השחור"
+     },
+     "s": {
+      "en": "Maritime experts report that unexploded explosive-laden drones have become the most common hazard for Black Sea shipping.",
+      "he": "מומחים בתחום הימי מדווחים כי נפלי כטב״מי נפץ הפכו למפגע השכיח ביותר עבור נתיבי השיט בים השחור."
+     },
+     "what": {
+      "en": "While sea mines were the initial concern, the proliferation of one-way attack drones (both aerial and surface) has led to a surge in unexploded ordnance (UXO) floating in the Black Sea. These 'lost' drones pose a significant risk to merchant vessels and require specialized disposal efforts.",
+      "he": "בעוד שמוקשים ימיים היוו את מוקד הדאגה הראשוני, תפוצתם של כטב״מי תקיפה חד-כיווניים (הן אוויריים והן כשב״מים) הובילה לזינוק בכמות הנפלים (UXO) הצפים בים השחור. כטב״מים ״אבודים״ אלו מהווים סיכון משמעותי לכלי שיט אזרחיים ומחייבים מאמצי נטרול וסילוק פצצות ייעודיים."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "UXO Threat Assessment",
+      "val": "N/A",
+      "deal_date": "2026-12-17",
+      "rep_date": "2026-12-20",
+      "en": "item: UXO Threat Assessment · deal_date: 2026-12-17 · rep_date: 2026-12-20",
+      "he": "מערכת/פרויקט: UXO Threat Assessment · תאריך: 2026-12-17 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Highlights the long-term environmental and safety hazards of large-scale drone warfare in maritime corridors.",
+      "he": "מדגיש את הסיכונים הסביבתיים והבטיחותיים ארוכי הטווח של לוחמת כטב״מים רחבת היקף בנתיבי שיט ימיים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli Navy's protection of offshore gas rigs against similar asymmetric threats.",
+      "he": "רלוונטי למשימות ההגנה של זרוע הים על אסדות הגז בים התיכון מפני איומים א-סימטריים דומים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat"
+      }
+     ],
+     "geo": {
+      "lat": 44.173,
+      "lng": 28.658,
+      "label_en": "Black Sea",
+      "label_he": "הים השחור"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-20-1000__d3",
+       "name_en": "UXO Threat Assessment",
+       "name_he": "UXO Threat Assessment (לוחמה ימית)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "item: UXO Threat Assessment · deal_date: 2026-12-17 · rep_date: 2026-12-20",
+       "specs_he": "מערכת/פרויקט: UXO Threat Assessment · תאריך: 2026-12-17 · דיווח: 2026-12-20"
+      }
+     ],
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/Unexploded-aerial-drone.jpg?quality=85",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The War Zone"
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 10 full items, 2 briefly noted.",
+     "Country focus: Germany (Global 8000, STARK EW), Turkey (S-400), Sweden (Naval Guns, Gripen Ammo), China (VSTOL Fighter)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 10 פריטים מלאים, 2 בקצרה.",
+     "מיקוד מדינות: גרמניה (גלובל 8000, STARK לו״א), טורקיה (S-400), שוודיה (תותחים ימיים, תחמושת גריפן), סין (מטוס VSTOL)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Turkish parliamentary debates on the timeline for S-400 decommissioning.",
+     "Satellite confirmation of VSTOL flight testing at Guizhou.",
+     "Impact of Swedish Gripen ammunition on Ukrainian air superiority.",
+     "Deployment of STARK's new EW systems in NATO exercises."
+    ],
+    "he": [
+     "דיונים בפרלמנט הטורקי לגבי לוחות הזמנים להוצאת ה-S-400 משימוש.",
+     "אישור לווייני לניסויי טיסה של מטוס ה-VSTOL בגוויג'ואו.",
+     "השפעת התחמושת השוודית למטוסי הגריפן על העליונות האווירית האוקראינית.",
+     "פריסת מערכות הלו״א החדשות של STARK בתרגילי נאט״ו."
+    ]
+   },
+   "edition_key": "2026-12-20-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/turkey-parliament-s-400-systems.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Turkey Announces Intent to Replace Russian S-400 Systems",
+     "caption_he": "טורקיה מודיעה על כוונתה להחליף את מערכות ה-S-400 הרוסיות",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "S-400 Triumf air defense missile system",
+     "context_reason": "The image clearly depicts the S-400 Triumf missile system, which is the specific subject of the news article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-20-1000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HZ9jXzZXsAA2Pgf.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "Alleged Sino-VSTOL Fighter Spotted at Guizhou Testing Facility",
+     "caption_he": "מטוס קרב סיני בתצורת VSTOL נצפה לכאורה במתקן הניסויים בגוויג'ואו",
+     "credit_en": "Photo: @RupprechtDeino via X",
+     "credit_he": "תמונה: @RupprechtDeino דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "675x1200",
+     "local_src": "img/2026-12-20-1000/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/08/FDI_SWN_Visuel-scaled.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "BAE Systems Secures Naval Gun Contract for Sweden's Luleå-class Frigates",
+     "caption_he": "BAE Systems זכתה בחוזה לאספקת תותחים ימיים עבור פריגטות מסדרת Luleå של שוודיה",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Naval Group FDI-class frigate concept art",
+     "context_reason": "The image depicts a modern frigate, which is the correct vessel class for the Luleå-class program, making it a highly relevant illustrative file photo for the story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-20-1000/D1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/rocket-lab-missile-defense.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Rocket Lab Executes First Missile Defense Mission Under $266M Contract",
+     "caption_he": "רוקט לאב (Rocket Lab) ביצעה משימה ראשונה להגנה מפני טילים במסגרת חוזה בשווי 266 מיליון דולר",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rocket Lab Electron rocket launch",
+     "context_reason": "The image shows a Rocket Lab Electron rocket launching, which directly corresponds to the story about Rocket Lab executing a missile defense mission.",
+     "dimensions": "1600x1138",
+     "local_src": "img/2026-12-20-1000/A2.jpg"
+    },
+    "A3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/stark-research-hub-jamming.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "STARK Launches German Research Hub for Ground-to-Orbit Jamming",
+     "caption_he": "חברת STARK משיקה מרכז מחקר בגרמניה לשיבוש מהקרקע למסלול (Ground-to-Orbit)",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Abstract visualization of electromagnetic wave propagation or signal interference",
+     "context_reason": "The image depicts a scientific visualization of wave patterns, which is a standard and appropriate illustrative representation for electronic warfare and signal jamming technology news.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-20-1000/A3.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/sweden-gripen-ammunition-ukraine.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Sweden Funds Gripen Ammunition for Ukraine in $68M Aid Package",
+     "caption_he": "שוודיה מממנת תחמושת למטוסי גריפן עבור אוקראינה כחלק מחבילת סיוע בשווי 68 מיליון דולר",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Swedish JAS 39 Gripen fighter aircraft in flight",
+     "context_reason": "The image depicts a JAS 39 Gripen, which is the exact aircraft system mentioned in the story headline and summary.",
+     "dimensions": "1600x1032",
+     "local_src": "img/2026-12-20-1000/C2.jpg"
+    },
+    "D2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/Photo-M3-e1797523038705.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Amphibienfahrzeug",
+     "caption_he": "הולנד מזמינה מערכות גישור אמפיביות מדגם M3 מחברת GDELS",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "General Dynamics M3 Amphibious Rig",
+     "context_reason": "The image clearly depicts the M3 Amphibious Rig, which is the exact system mentioned in the story headline and summary.",
+     "dimensions": "1200x810",
+     "local_src": "img/2026-12-20-1000/D2.jpg"
+    },
+    "D3": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/Unexploded-aerial-drone.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+     "caption_he": "כטב״מי נפץ ״אבודים״ עוקפים את המוקשים הימיים כאיום הנפלים (UXO) המרכזי בים השחור",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A crashed aerial drone in shallow water",
+     "context_reason": "The image directly depicts an unexploded aerial drone in a maritime environment, which is the exact subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-20-1000/D3.jpg"
+    }
+   }
+  },
   "2026-12-20-0600": {
    "date": "2026-12-20",
    "slot": "0600",
@@ -14208,7 +14967,7 @@ window.DEFENSE_BRIEF_FEED = {
      "caption_en": "Concept rendering of OCEA offshore patrol vessel designed for littoral patrol.",
      "caption_he": "הדמיית ספינת סיור ימי (OPV) מתוצרת חברת OCEA הצרפתית המיועדת למשימות ביטחון שוטף בקרבת החוף.",
      "credit_en": "Photo: OCEA via The Defense Post",
-     "credit_he": "תמונה: חברת OCEA דרך The Defense Post",
+     "credit_he": "צילום: חברת OCEA באדיבות The Defense Post",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
      "context_confidence": 90,
@@ -39248,7 +40007,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "UPDATE"
      ],
@@ -39288,6 +40047,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/11/trump-iraq-eyeing-turkey-s400/"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/turkey-tells-parliament-it-wants-to-get-rid-of-russian-s-400-systems/"
       }
      ],
      "geo": {
@@ -39331,7 +40094,30 @@ window.DEFENSE_BRIEF_FEED = {
        "en": "Iraq has expressed interest in purchasing the S-400 systems from Turkey, potentially facilitating the deal with the United States.",
        "he": "עיראק הביעה עניין ברכישת מערכות ה-S-400 מטורקיה, צעד שעשוי לסלול את הדרך להשלמת העסקה מול ארצות הברית."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-20-1000"
+     ],
+     "_all_countries": [
+      "iq",
+      "tr"
+     ],
+     "_merged_facts": [
+      "President Trump stated that Iraq is interested in acquiring Turkey's S-400 air defenses, which could facilitate Turkey's return to the F-35 program.",
+      "Turkey's Defense Minister informed parliament of plans to remove Russian-made S-400 air defense systems from the national inventory.",
+      "In a significant policy reversal, Ankara has expressed its desire to replace the S-400 Triumf systems with alternative capabilities, likely domestic systems like the HISAR and SIPER families or NATO-compatible solutions. This move aims to resolve long-standing"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Turkey Announces Intent to Replace Russian S-400 Systems",
+        "he": "טורקיה מודיעה על כוונתה להחליף את מערכות ה-S-400 הרוסיות"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-20-1000"
+      }
+     ]
     },
     {
      "id": "C2",
