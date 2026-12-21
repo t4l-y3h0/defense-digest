@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-21-1400",
+ "updated_at": "2026-12-21-1800",
  "dates": [
+  "2026-12-21-1800",
   "2026-12-21-1400",
   "2026-12-21-1000",
   "2026-12-21-0600",
@@ -13595,6 +13596,859 @@
   }
  ],
  "digests": {
+  "2026-12-21-1800": {
+   "date": "2026-12-21",
+   "slot": "1800",
+   "wstart": "2026-12-21T12:02:00Z",
+   "wend": "2026-12-21T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israeli MoD Begins Construction of Atarot Court Complex for October 7 Terrorists",
+      "Marcurius Secures USD 28M USSOCOM Contract for Production USVs",
+      "Peru Procures Thales Ground Master 400 Alpha Long-Range Radar",
+      "EU Awards First EUR 61.2M in Joint Procurement Grants for Defense Systems"
+     ],
+     "he": [
+      "משרד הביטחון החל בהקמת מתחם בתי משפט בעטרות להעמדת מחבלי ה-7 באוקטובר לדין",
+      "חברת Marcurius זכתה בחוזה בסך 28 מיליון דולר לייצור כשב״מים עבור פיקוד המבצעים המיוחדים של ארה״ב (USSOCOM)",
+      "פרו רוכשת מכ״ם ארוך טווח מדגם Ground Master 400 Alpha של חברת Thales",
+      "האיחוד האירופי מעניק מענקים ראשונים בסך 61.2 מיליון אירו לרכש ביטחוני משותף"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Military Infrastructure",
+     "typeHe": "תשתית צבאית",
+     "h": {
+      "en": "Israeli MoD Begins Construction of Atarot Court Complex for October 7 Terrorists",
+      "he": "משרד הביטחון החל בהקמת מתחם בתי משפט בעטרות להעמדת מחבלי ה-7 באוקטובר לדין"
+     },
+     "s": {
+      "en": "The Israeli Ministry of Defense and IDF have commenced work on a specialized court facility in East Jerusalem's Atarot area. The complex is designed specifically for the legal proceedings against Palestinian terrorists involved in the October 7, 2023, attacks.",
+      "he": "משרד הביטחון וצה״ל החלו בעבודות להקמת מתקן בתי משפט ייעודי באזור עטרות שבמזרח ירושלים. המתחם תוכנן במיוחד עבור ההליכים המשפטיים נגד המחבלים הפלסטינים שהיו מעורבים במתקפת ה-7 באוקטובר 2023."
+     },
+     "what": {
+      "en": "Construction began today at a compound in the Atarot industrial zone in northern Jerusalem. The project is a joint effort between the Ministry of Defense and the IDF to create a secure, high-capacity legal environment for the complex and large-scale trials expected for the perpetrators of the October 7 massacre. The facility will include multiple courtrooms and high-security holding areas.",
+      "he": "העבודות החלו היום במתחם באזור התעשייה עטרות שבצפון ירושלים. הפרויקט הוא פרי שיתוף פעולה בין משרד הביטחון לצה״ל, במטרה ליצור סביבה משפטית מאובטחת ורחבת היקף עבור המשפטים המורכבים הצפויים למבצעי הטבח ב-7 באוקטובר. המתקן יכלול מספר אולמות דיונים ומתקני כליאה ברמת אבטחה גבוהה."
+     },
+     "figs": {
+      "seller": "Israeli MoD / IDF",
+      "buyer": "State of Israel",
+      "item": "Atarot Court Complex",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Israeli MoD / IDF · buyer: State of Israel · item: Atarot Court Complex · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Israeli MoD / IDF · רוכש/מפעיל: State of Israel · מערכת/פרויקט: Atarot Court Complex · היקף: Undisclosed · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "The scale of the legal proceedings requires a dedicated infrastructure that can handle hundreds of defendants while maintaining extreme security and public transparency. This move signals the transition toward the formal judicial phase of the post-war process.",
+      "he": "היקף ההליכים המשפטיים מחייב תשתית ייעודית המסוגלת לטפל במאות נאשמים, תוך שמירה על אבטחה קפדנית ושקיפות ציבורית. צעד זה מסמן את המעבר לשלב המשפטי הרשמי של התהליכים שלאחר המלחמה."
+     },
+     "israel": {
+      "en": "Direct Israeli government project to address the legal aftermath of the October 7 attacks.",
+      "he": "פרויקט ממשלתי ישיר לטיפול בהשלכות המשפטיות של מתקפת ה-7 באוקטובר."
+     },
+     "src": [
+      {
+       "t": "Mannie Fabian (Times of Israel)",
+       "u": "https://x.com/manniefabian/status/2135017213715152920"
+      }
+     ],
+     "geo": {
+      "lat": 31.863,
+      "lng": 35.221,
+      "label_en": "Atarot, Jerusalem",
+      "label_he": "עטרות, ירושלים"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1800__c1",
+       "name_en": "Atarot Court Complex",
+       "name_he": "Atarot Court Complex (תשתית צבאית)",
+       "manufacturer": "Israeli MoD / IDF",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "seller: Israeli MoD / IDF · buyer: State of Israel · item: Atarot Court Complex · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+       "specs_he": "יצרן/ספק: Israeli MoD / IDF · רוכש/מפעיל: State of Israel · מערכת/פרויקט: Atarot Court Complex · היקף: Undisclosed · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HaEa1bhWYAAbGv-.jpg",
+     "photo_outlet": "Mannie Fabian (Times of Israel)",
+     "photo_credit_en": "Photo: Mannie Fabian via X",
+     "photo_credit_he": "תמונה: מני פביאן דרך X",
+     "photo_caption_en": "Construction site of the new court complex in Atarot, East Jerusalem.",
+     "photo_caption_he": "אתר הבנייה של מתחם בתי המשפט החדש בעטרות, מזרח ירושלים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Uncrewed Surface Vessel",
+     "typeHe": "כשב״ם",
+     "h": {
+      "en": "Marcurius Secures USD 28M USSOCOM Contract for Production USVs",
+      "he": "חברת Marcurius זכתה בחוזה בסך 28 מיליון דולר לייצור כשב״מים עבור פיקוד המבצעים המיוחדים של ארה״ב (USSOCOM)"
+     },
+     "s": {
+      "en": "Marcurius has been awarded a USD 28 million contract through the APFIT program to produce uncrewed surface vessels (USVs) for USSOCOM. The Florida-built craft will enter serial production through 2027 following successful sea trials.",
+      "he": "חברת Marcurius זכתה בחוזה בסך 28 מיליון דולר במסגרת תוכנית APFIT לייצור כלי שיט בלתי מאוישים (כשב״מים) עבור פיקוד המבצעים המיוחדים של ארה״ב (USSOCOM). הכלים, המיוצרים בפלורידה, ייכנסו לייצור סדרתי עד שנת 2027 בעקבות ניסויים ימיים מוצלחים."
+     },
+     "what": {
+      "en": "The contract follows the completion of sea acceptance trials for the first variant of the Marcurius USV. The funding, provided via the Accelerate the Procurement and Fielding of Innovative Technologies (APFIT) program, aims to transition the prototype into a full production line to support special operations requirements for maritime ISR and strike capabilities.",
+      "he": "החוזה נחתם לאחר השלמת ניסויי קבלה ימיים לגרסה הראשונה של הכשב״ם מתוצרת Marcurius. המימון, שהוענק במסגרת תוכנית APFIT (האצת רכש והצטיידות בטכנולוגיות חדשניות), נועד להעביר את אב-הטיפוס לקו ייצור מלא כדי לתת מענה לדרישות המבצעים המיוחדים ליכולות מודיעין (ISR) ותקיפה ימית."
+     },
+     "figs": {
+      "seller": "Marcurius",
+      "buyer": "USSOCOM",
+      "item": "Production USVs",
+      "val": "USD 28M",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Marcurius · buyer: USSOCOM · item: Production USVs · val: USD 28M · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Marcurius · רוכש/מפעיל: USSOCOM · מערכת/פרויקט: Production USVs · היקף: USD 28M · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "This award highlights the U.S. military's push to rapidly field autonomous maritime systems that can operate in contested environments, reducing risk to personnel while expanding operational reach.",
+      "he": "הזכייה בחוזה מדגישה את המאמץ של צבא ארה״ב להצטייד במהירות במערכות ימיות אוטונומיות המסוגלות לפעול בסביבות לחימה מאוימות, תוך צמצום הסיכון לחיי אדם והרחבת הרדיוס המבצעי."
+     },
+     "israel": {
+      "en": "No direct connection, but reflects global trends in USV procurement relevant to Israeli naval defense firms like Rafael and Elbit.",
+      "he": "אין קשר ישיר, אך הדבר משקף מגמות עולמיות ברכש כשב״מים הרלוונטיות לחברות ביטחוניות ישראליות כמו רפאל ואלביט."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award/"
+      }
+     ],
+     "geo": {
+      "lat": 27.95,
+      "lng": -82.45,
+      "label_en": "Tampa, Florida, USA",
+      "label_he": "טמפה, פלורידה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Marcurius USV",
+       "name_he": "כשב״ם Marcurius",
+       "manufacturer": "Marcurius",
+       "country": "USA",
+       "category_en": "Uncrewed Surface Vessel",
+       "category_he": "כלי שיט בלתי מאויש",
+       "specs_en": "Autonomous maritime platform for ISR and tactical operations; production variant optimized for USSOCOM.",
+       "specs_he": "פלטפורמה ימית אוטונומית למשימות איסוף מודיעין ומבצעים טקטיים; גרסת הייצור מותאמת לפיקוד המבצעים המיוחדים."
+      }
+     ],
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Marcurius-Sea-Acceptance-Trial-2026_1-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "photo_credit_en": "Photo: Marcurius via Naval News",
+     "photo_credit_he": "תמונה: Marcurius דרך Naval News",
+     "photo_caption_en": "Marcurius USV during sea acceptance trials.",
+     "photo_caption_he": "כשב״ם Marcurius במהלך ניסויי קבלה ימיים.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "PE",
+     "countryHe": "פרו",
+     "type": "Radar Systems",
+     "typeHe": "מערכות מכ״ם",
+     "h": {
+      "en": "Peru Procures Thales Ground Master 400 Alpha Long-Range Radar",
+      "he": "פרו רוכשת מכ״ם ארוך טווח מדגם Ground Master 400 Alpha של חברת Thales"
+     },
+     "s": {
+      "en": "The Peruvian Air Force has signed a contract with Thales for the Ground Master 400 Alpha (GM400 Alpha) long-range surveillance radar. The system is capable of monitoring airspace up to 515 km away.",
+      "he": "חיל האוויר הפרואני חתם על חוזה עם חברת Thales לרכישת מכ״ם הגילוי ארוך הטווח Ground Master 400 Alpha. המערכת מסוגלת לנטר את המרחב האווירי בטווח של עד 515 ק״מ."
+     },
+     "what": {
+      "en": "The contract involves the delivery of the GM400 Alpha, a 3D digital long-range radar designed to detect a wide range of threats, including low-flying aircraft, drones, and missiles. The 'Alpha' version features enhanced processing power and range compared to previous models, providing Peru with a significant upgrade to its national air defense network.",
+      "he": "החוזה כולל אספקה של ה-GM400 Alpha, מכ״ם דיגיטלי תלת-ממדי ארוך טווח שנועד לזהות מגוון רחב של איומים, כולל כלי טיס מנמיכי טוס, כטב״מים וטילים. גרסת ה-'Alpha' כוללת עוצמת עיבוד וטווח משופרים לעומת דגמים קודמים, ומספקת לפרו שדרוג משמעותי לרשת ההגנה האווירית הלאומית שלה."
+     },
+     "figs": {
+      "seller": "Thales",
+      "buyer": "Peruvian Air Force",
+      "item": "Ground Master 400 Alpha",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Thales · buyer: Peruvian Air Force · item: Ground Master 400 Alpha · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Thales · רוכש/מפעיל: Peruvian Air Force · מערכת/פרויקט: Ground Master 400 Alpha · היקף: Undisclosed · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "Peru is modernizing its surveillance capabilities to counter illegal flights and improve territorial sovereignty. The GM400 Alpha is a market leader in the long-range radar segment, used by numerous NATO and global partners.",
+      "he": "פרו מחדשת את יכולות המעקב שלה כדי להתמודד עם טיסות לא חוקיות ולשפר את הריבונות הטריטוריאלית. ה-GM400 Alpha הוא מוביל שוק בסגמנט המכ״מים ארוכי הטווח, ונמצא בשימוש על ידי מדינות נאט״ו ושותפים גלובליים רבים."
+     },
+     "israel": {
+      "en": "No direct connection, though Thales competes globally with Israeli radar manufacturers like IAI/ELTA.",
+      "he": "אין קשר ישיר, אם כי Thales מתחרה גלובלית ביצרניות מכ״ם ישראליות כמו תע״א/אלתא."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/thales-signs-contract-with-peruvian-air-force-for-ground-master-400-alpha-long-range-surveillance-radar/"
+      }
+     ],
+     "geo": {
+      "lat": -12.046,
+      "lng": -77.042,
+      "label_en": "Lima, Peru",
+      "label_he": "לימה, פרו"
+     },
+     "systems": [
+      {
+       "name_en": "Ground Master 400 Alpha",
+       "name_he": "Ground Master 400 Alpha",
+       "manufacturer": "Thales",
+       "country": "France",
+       "category_en": "Long-Range 3D Surveillance Radar",
+       "category_he": "מכ״ם גילוי תלת-ממדי ארוך טווח",
+       "specs_en": "Detection range up to 515 km; high update rate; optimized for low-RCS targets.",
+       "specs_he": "טווח גילוי עד 515 ק״מ; קצב עדכון גבוה; מותאם למטרות בעלות שטח חתך מכ״ם נמוך."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Thales-signs-contract-with-Peruvian-Air-Force-for-Ground-Master-400-Alpha-long-range-surveillance-radar.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Thales",
+     "photo_credit_he": "תמונה: Thales",
+     "photo_caption_en": "Thales Ground Master 400 Alpha radar system.",
+     "photo_caption_he": "מערכת המכ״ם Ground Master 400 Alpha של Thales.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "EU",
+     "countryHe": "האיחוד האירופי",
+     "type": "Defense Procurement",
+     "typeHe": "רכש ביטחוני",
+     "h": {
+      "en": "EU Awards First EUR 61.2M in Joint Procurement Grants for Defense Systems",
+      "he": "האיחוד האירופי מעניק מענקים ראשונים בסך 61.2 מיליון אירו לרכש ביטחוני משותף"
+     },
+     "s": {
+      "en": "The European Commission has issued its first grants totaling EUR 61.2 million to support joint weapons procurement by member states. The initiative is expected to catalyze at least EUR 11.22 billion in total defense purchases.",
+      "he": "הנציבות האירופית העניקה את המענקים הראשונים שלה, בסך כולל של 61.2 מיליון אירו, לתמיכה ברכש נשק משותף על ידי המדינות החברות. היוזמה צפויה להניע רכש ביטחוני כולל בסך של לפחות 11.22 מיליארד אירו."
+     },
+     "what": {
+      "en": "The grants are part of the EDIRPA (European Defence Industry Reinforcement through common Procurement Act) program. They aim to incentivize EU countries to buy defense equipment together, focusing on critical areas like air defense, ammunition, and armored vehicles. This first batch of funding supports five selected projects involving multiple member states.",
+      "he": "המענקים הם חלק מתוכנית EDIRPA (חיזוק התעשייה הביטחונית האירופית באמצעות חוק רכש משותף). הם נועדו לתמרץ את מדינות האיחוד האירופי לקנות ציוד ביטחוני יחד, תוך התמקדות בתחומים קריטיים כמו הגנה אווירית, תחמושת ורכבים משוריינים. המנה הראשונה של המימון תומכת בחמישה פרויקטים נבחרים הכוללים מספר מדינות חברות."
+     },
+     "figs": {
+      "seller": "European Defense Industry",
+      "buyer": "EU Member States",
+      "item": "Joint Procurement Grants",
+      "val": "EUR 61.2M",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: European Defense Industry · buyer: EU Member States · item: Joint Procurement Grants · val: EUR 61.2M · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "מוכר: תעשיית ההגנה האירופית · קונה: מדינות חברות באיחוד האירופי · פריט: מענקי רכש משותפים · ערך: 61.2 מיליון אירו · תאריך_עסקה: 2026-12-21 · תאריך תגובה: 2026-12-21"
+     },
+     "why": {
+      "en": "The EU is pushing for greater industrial integration and interoperability among its militaries. By subsidizing joint procurement, the Commission hopes to reduce fragmentation in the European defense market and accelerate the replenishment of stockpiles.",
+      "he": "האיחוד האירופי דוחף לאינטגרציה תעשייתית גדולה יותר וליכולת פעולה משותפת בין צבאותיו. על ידי סבסוד רכש משותף, הנציבות מקווה לצמצם את הפיצול בשוק הביטחון האירופי ולהאיץ את חידוש המלאים."
+     },
+     "israel": {
+      "en": "Israeli firms often participate in European procurement as subcontractors or partners (e.g., Elbit, Rafael), and these grants could influence the structure of future tenders.",
+      "he": "חברות ישראליות משתתפות לעיתים קרובות ברכש אירופי כקבלניות משנה או שותפות (למשל אלביט, רפאל), ומענקים אלו עשויים להשפיע על מבנה המכרזים העתידיים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/eu-awards-first-e61-2-million-in-joint-procurement-grants-expecting-at-least-e11-22-billion-in-weapons-purchases/"
+      }
+     ],
+     "geo": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "label_en": "Brussels, Belgium",
+      "label_he": "בריסל, בלגיה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1800__a2",
+       "name_en": "Joint Procurement Grants",
+       "name_he": "Joint Procurement Grants (רכש ביטחוני)",
+       "manufacturer": "European Defense Industry",
+       "country": "EU",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "seller: European Defense Industry · buyer: EU Member States · item: Joint Procurement Grants · val: EUR 61.2M · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+       "specs_he": "מוכר: תעשיית ההגנה האירופית · קונה: מדינות חברות באיחוד האירופי · פריט: מענקי רכש משותפים · ערך: 61.2 מיליון אירו · תאריך_עסקה: 2026-12-21 · תאריך תגובה: 2026-12-21"
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/05/Kongsberg-and-Mesko-partner-to-integrate-Piorun-air-defence-missiles-with-Protector-remote-weapon-stations.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Kongsberg/Mesko via DIE",
+     "photo_credit_he": "תמונה: קונגסברג/מסקו דרך DIE",
+     "photo_caption_en": "Joint procurement initiatives aim to integrate systems like the Piorun missile with remote weapon stations.",
+     "photo_caption_he": "יוזמות רכש משותפות נועדו לשלב מערכות כמו טיל ה-Piorun עם עמדות נשק בשלט רחוק.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Military Personnel",
+     "typeHe": "כוח אדם צבאי",
+     "h": {
+      "en": "South Korea to Deploy Conscripts as Specialized Drone and AI Operators",
+      "he": "דרום קוריאה תאפשר למתגייסים לשרת כמפעילי כטב״ם ובינה מלאכותית מומחים"
+     },
+     "s": {
+      "en": "The South Korean government will allow conscripts to serve three years as noncommissioned officers specializing in drones, robots, and AI. The move aims to address personnel shortages while leveraging tech-savvy youth for advanced warfare.",
+      "he": "ממשלת דרום קוריאה תאפשר למתגייסים לשרת שלוש שנים כנגדים המתמחים בכטב״מים, רובוטים ובינה מלאכותית. המהלך נועד לטפל במחסור בכוח אדם תוך ניצול כישורי הצעירים ללוחמה מתקדמת."
+     },
+     "what": {
+      "en": "The ruling party and government agreed to create a new 'Tech Sergeant' track for conscripts. Instead of standard mandatory service, qualified individuals can opt for a longer three-year term focused on operating and maintaining high-tech systems like uncrewed platforms and AI-driven defense tools. This initiative is part of the broader ROKA TIGER+ modernization program.",
+      "he": "מפלגת השלטון והממשלה הסכימו ליצור מסלול חדש של 'נגד טכנולוגי' עבור מתגייסים. במקום שירות חובה סטנדרטי, אנשים מתאימים יוכלו לבחור בתקופת שירות ארוכה יותר של שלוש שנים המתמקדת בהפעלה ותחזוקה של מערכות היי-טק כמו פלטפורמות בלתי מאוישות וכלי הגנה מבוססי בינה מלאכותית. יוזמה זו היא חלק מתוכנית המודרניזציה הרחבה ROKA TIGER+."
+     },
+     "figs": {
+      "seller": "South Korean Government",
+      "buyer": "ROK Armed Forces",
+      "item": "Tech Sergeant Conscription Track",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: South Korean Government · buyer: ROK Armed Forces · item: Tech Sergeant Conscription Track · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "מוכר: ממשלת דרום קוריאה · קונה: ROK Armed Forces · פריט: Tech Sergeant Conscription Track · ערך: לא נמסר · תאריך_העסקה: 2026-12-21 · תאריך תשובה: 2026-12-21"
+     },
+     "why": {
+      "en": "As birth rates decline, South Korea is forced to transition from a manpower-heavy military to a technology-centric force. Training conscripts in specialized roles ensures a steady pipeline of operators for autonomous systems.",
+      "he": "עם הירידה בשיעורי הילודה, דרום קוריאה נאלצת לעבור מצבא מבוסס כוח אדם לצבא מבוסס טכנולוגיה. הכשרת מתגייסים לתפקידים מומחים מבטיחה זרם קבוע של מפעילים למערכות אוטונומיות."
+     },
+     "israel": {
+      "en": "Israel faces similar manpower and technology challenges; the South Korean model of specialized tech-conscription is of high interest to IDF human resources and MAFAT.",
+      "he": "ישראל מתמודדת עם אתגרי כוח אדם וטכנולוגיה דומים; המודל הדרום קוריאני של גיוס טכנולוגי מומחה מעורר עניין רב באגף כוח האדם בצה״ל ובמפא״ת."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/south-korea-conscripts-tech-sergeants-drones/"
+      }
+     ],
+     "geo": {
+      "lat": 37.566,
+      "lng": 126.978,
+      "label_en": "Seoul, South Korea",
+      "label_he": "סיאול, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1800__b2",
+       "name_en": "Tech Sergeant Conscription Track",
+       "name_he": "Tech Sergeant Conscription Track (כוח אדם צבאי)",
+       "manufacturer": "South Korean Government",
+       "country": "KR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: South Korean Government · buyer: ROK Armed Forces · item: Tech Sergeant Conscription Track · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+       "specs_he": "מוכר: ממשלת דרום קוריאה · קונה: ROK Armed Forces · פריט: Tech Sergeant Conscription Track · ערך: לא נמסר · תאריך_העסקה: 2026-12-21 · תאריך תשובה: 2026-12-21"
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/south-korea-conscripts-tech-sergeants-drones.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Yonhap",
+     "photo_credit_he": "תמונה: יונהאפ",
+     "photo_caption_en": "South Korean soldiers training with uncrewed systems.",
+     "photo_caption_he": "חיילים דרום קוריאנים מתאמנים עם מערכות בלתי מאוישות.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Soldier Systems",
+     "typeHe": "מערכות חייל",
+     "h": {
+      "en": "South Korea Commences Mass Production of Networked Rifle-Sight Soldier System",
+      "he": "דרום קוריאה החלה בייצור המוני של מערכת חייל מרושתת מבוססת כוונת רובה"
+     },
+     "s": {
+      "en": "South Korea has begun mass production of a USD 35 million soldier system that shares targets spotted through a rifle sight in real-time. The system plots enemies on a digital map shared across the squad.",
+      "he": "דרום קוריאה החלה בייצור המוני של מערכת חייל בשווי 35 מיליון דולר המשתפת מטרות שזוהו דרך כוונת הרובה בזמן אמת. המערכת ממפה אויבים על גבי מפה דיגיטלית המשותפת לכל המחלקה."
+     },
+     "what": {
+      "en": "The Defense Acquisition Program Administration (DAPA) announced the start of mass production for this advanced soldier system. It integrates a smart rifle sight with a networked communication unit, allowing a soldier to 'tag' a target which then appears on the digital displays of teammates and commanders. This significantly enhances situational awareness and coordination during urban and close-quarters combat.",
+      "he": "מינהל תוכנית הרכש הביטחוני (DAPA) הודיע על תחילת הייצור ההמוני של מערכת החייל המתקדמת. המערכת משלבת כוונת רובה חכמה עם יחידת תקשורת מרושתת, המאפשרת לחייל 'לתייג' מטרה המופיעה לאחר מכן בתצוגות הדיגיטליות של חבריו לצוות ומפקדיו. הדבר משפר משמעותית את המודעות המצבית והתיאום במהלך לחימה בשטח בנוי ובטווחים קרובים."
+     },
+     "figs": {
+      "seller": "South Korean Defense Industry",
+      "buyer": "ROK Army",
+      "item": "Networked Soldier System",
+      "val": "USD 35M",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: South Korean Defense Industry · buyer: ROK Army · item: Networked Soldier System · val: USD 35M · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "מוכר: תעשיית ההגנה הדרום קוריאנית · קונה: ROK Army · פריט: Networked Soldier System · ערך: 35 מיליון דולר · תאריך_עסקה: 2026-12-21 · תאריך תשובה: 2026-12-21"
+     },
+     "why": {
+      "en": "This system represents the 'digitization' of the individual infantryman, turning every soldier into a sensor node within a larger tactical network. It reduces the time from target detection to engagement.",
+      "he": "מערכת זו מייצגת את ה-'דיגיטציה' של חייל החי״ר הבודד, והופכת כל חייל לצומת חיישנים בתוך רשת טקטית רחבה יותר. היא מקצרת את הזמן מגילוי המטרה ועד להשמדתה."
+     },
+     "israel": {
+      "en": "Directly comparable to Elbit Systems' 'Digital Soldier' and 'Torch-X' programs; highlights intense competition in the networked lethality market.",
+      "he": "בר השוואה ישירה לתוכניות 'החייל הדיגיטלי' ו-'ציד' (Torch-X) של אלביט מערכות; מדגיש את התחרות העזה בשוק הקטלניות המרושתת."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/south-korea-soldier-system-rifle-sight-targets/"
+      }
+     ],
+     "geo": {
+      "lat": 36.35,
+      "lng": 127.38,
+      "label_en": "Daejeon, South Korea",
+      "label_he": "דג'ון, דרום קוריאה"
+     },
+     "systems": [
+      {
+       "name_en": "Networked Rifle-Sight System",
+       "name_he": "מערכת כוונת רובה מרושתת",
+       "manufacturer": "Undisclosed South Korean Firm",
+       "country": "South Korea",
+       "category_en": "Soldier Modernization System",
+       "category_he": "מערכת מודרניזציה לחייל",
+       "specs_en": "Real-time target sharing; digital mapping; integrated with squad communication.",
+       "specs_he": "שיתוף מטרות בזמן אמת; מיפוי דיגיטלי; משולב בתקשורת המחלקתית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/south-korea-soldier-system-rifle-sight-targets.jpg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: DAPA",
+     "photo_credit_he": "תמונה: DAPA",
+     "photo_caption_en": "South Korean soldier demonstrating the new networked sight system.",
+     "photo_caption_he": "חייל דרום קוריאני מדגים את מערכת הכוונת המרושתת החדשה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Sensors",
+     "typeHe": "חיישנים ימיים",
+     "h": {
+      "en": "Kongsberg to Supply Sonar for Canada's First Operational Autonomous Surface Vessel",
+      "he": "קונגסברג תספק סונאר עבור הכשב״ם המבצעי הראשון של הצי הקנדי"
+     },
+     "s": {
+      "en": "Kongsberg will provide the sonar system for 'Desolation', an uncrewed minehunting boat being developed by Dominion Dynamics for the Royal Canadian Navy. This marks Canada's first operational autonomous surface vessel project.",
+      "he": "קונגסברג תספק את מערכת הסונאר עבור ה-'Desolation', סירת ציד מוקשים בלתי מאוישת המפותחת על ידי Dominion Dynamics עבור הצי הקנדי המלכותי. זהו פרויקט הכשב״ם המבצעי הראשון של קנדה."
+     },
+     "what": {
+      "en": "The 'Desolation' USV is designed for high-resolution maritime mapping and mine countermeasures (MCM). Kongsberg's sonar technology will be the primary sensor for detecting and identifying underwater threats. The vessel is intended to operate autonomously or via remote control, providing the Canadian Navy with a safer way to clear naval mines.",
+      "he": "הכשב״ם 'Desolation' נועד למיפוי ימי ברזולוציה גבוהה ולנטרול מוקשים (MCM). טכנולוגיית הסונאר של קונגסברג תהיה החיישן העיקרי לגילוי וזיהוי איומים תת-ימיים. הכלי מיועד לפעול באופן אוטונומי או בשלט רחוק, ומספק לצי הקנדי דרך בטוחה יותר לניקוי מוקשים ימיים."
+     },
+     "figs": {
+      "seller": "Kongsberg",
+      "buyer": "Dominion Dynamics / Royal Canadian Navy",
+      "item": "Sonar System for Desolation USV",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Kongsberg · buyer: Dominion Dynamics / Royal Canadian Navy · item: Sonar System for Desolation USV · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "מוכר: Kongsberg · קונה: Dominion Dynamics / חיל הים המלכותי הקנדי · פריט: מערכת סונאר עבור Desolation USV · מחיר: לא פורסם · תאריך עסקה: 21/12/2026 · תאריך דיווח: 21/12/2026"
+     },
+     "why": {
+      "en": "The shift toward uncrewed minehunting is a global trend aimed at removing sailors from the 'minefield'. Canada's adoption of this technology signals its commitment to modernizing its naval capabilities with autonomous systems.",
+      "he": "המעבר לציד מוקשים בלתי מאויש הוא מגמה עולמית שנועדה להוציא את המלחים מ-'שדה המוקשים'. אימוץ הטכנולוגיה על ידי קנדה מסמן את מחויבותה למודרניזציה של יכולותיה הימיות באמצעות מערכות אוטונומיות."
+     },
+     "israel": {
+      "en": "No direct connection, but Kongsberg is a competitor to Israeli firms like DSIT (an Elbit subsidiary) in the underwater sonar market.",
+      "he": "אין קשר ישיר, אך קונגסברג היא מתחרה של חברות ישראליות כמו DSIT (חברת בת של אלביט) בשוק הסונאר התת-ימי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/kongsberg-says-it-will-supply-sonar-for-canadian-navys-first-operational-autonomous-surface-vessel/"
+      }
+     ],
+     "geo": {
+      "lat": 45.421,
+      "lng": -75.697,
+      "label_en": "Ottawa, Canada",
+      "label_he": "אוטווה, קנדה"
+     },
+     "systems": [
+      {
+       "name_en": "Kongsberg Sonar",
+       "name_he": "סונאר קונגסברג",
+       "manufacturer": "Kongsberg",
+       "country": "Norway",
+       "category_en": "Underwater Sonar System",
+       "category_he": "מערכת סונאר תת-ימית",
+       "specs_en": "High-resolution imaging; optimized for mine detection and maritime mapping.",
+       "specs_he": "דימות ברזולוציה גבוהה; מותאם לגילוי מוקשים ומיפוי ימי."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Kongsberg-says-it-will-supply-sonar-for-Canadian-navys-first-operational-autonomous-surface-vessel-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Kongsberg via DIE",
+     "photo_credit_he": "תמונה: קונגסברג דרך DIE",
+     "photo_caption_en": "Artist's impression of the Desolation USV equipped with Kongsberg sonar.",
+     "photo_caption_he": "הדמיית הכשב״ם Desolation מצויד בסונאר של קונגסברג.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "full",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Systems",
+     "typeHe": "מערכות חלל",
+     "h": {
+      "en": "Rocket Lab Completes Acquisition of Iridium Satellite Network",
+      "he": "רוקט לאב השלימה את רכישת רשת הלוויינים של אירידיום"
+     },
+     "s": {
+      "en": "Rocket Lab has finalized its acquisition of Iridium Communications, integrating a 66-satellite low Earth orbit (LEO) network. The move expands Rocket Lab's capabilities beyond launch services into satellite operations.",
+      "he": "רוקט לאב השלימה את רכישת אירידיום תקשורת, ושילבה רשת של 66 לוויינים במסלול לווייני נמוך (LEO). המהלך מרחיב את יכולותיה של רוקט לאב מעבר לשירותי שיגור אל עבר תפעול לוויינים."
+     },
+     "what": {
+      "en": "The acquisition gives Rocket Lab control over one of the world's most established LEO constellations, used for global voice and data communication. Rocket Lab, which already flies missions for the U.S. Space Force, now possesses a vertically integrated space business, from rocket manufacturing and launch to on-orbit satellite management and data services.",
+      "he": "הרכישה מעניקה לרוקט לאב שליטה על אחת מקבוצות הלוויינים המבוססות בעולם במסלול נמוך, המשמשת לתקשורת קול ונתונים גלובלית. רוקט לאב, שכבר מבצעת משימות עבור כוח החלל האמריקאי, מחזיקה כעת בעסק חלל משולב אנכית, מייצור רקטות ושיגור ועד לניהול לוויינים במסלול ושירותי נתונים."
+     },
+     "figs": {
+      "seller": "Iridium Communications",
+      "buyer": "Rocket Lab",
+      "item": "66-Satellite LEO Network",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Iridium Communications · buyer: Rocket Lab · item: 66-Satellite LEO Network · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "מוכר: Iridium Communications · קונה: Rocket Lab · פריט: 66-Satellite LEO Network · ערך: לא ידוע · תאריך_עסקה: 2026-12-21 · תאריך תשובה: 2026-12-21"
+     },
+     "why": {
+      "en": "This consolidation reflects the growing importance of LEO networks for both commercial and military applications. Rocket Lab is positioning itself as a major competitor to SpaceX's Starlink and other emerging satellite mega-constellations.",
+      "he": "מיזוג זה משקף את החשיבות הגוברת של רשתות לוויינים במסלול נמוך ליישומים מסחריים וצבאיים כאחד. רוקט לאב ממצבת את עצמה כמתחרה משמעותית ל-Starlink של SpaceX ולקבוצות לווייני ענק אחרות."
+     },
+     "israel": {
+      "en": "Iridium services are used by various Israeli defense and security entities for global communication; the change in ownership may impact future service agreements.",
+      "he": "שירותי אירידיום משמשים גופים ביטחוניים ישראליים שונים לתקשורת גלובלית; השינוי בבעלות עשוי להשפיע על הסכמי שירות עתידיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/rocket-lab-iridium-satellite-network/"
+      }
+     ],
+     "geo": {
+      "lat": 33.924,
+      "lng": -118.327,
+      "label_en": "Long Beach, California, USA",
+      "label_he": "לונג ביץ', קליפורניה, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "Iridium Satellite Constellation",
+       "name_he": "קבוצת לווייני אירידיום",
+       "manufacturer": "Thales Alenia Space (Original)",
+       "country": "USA",
+       "category_en": "LEO Communication Network",
+       "category_he": "רשת תקשורת במסלול נמוך",
+       "specs_en": "66 active satellites; global coverage; L-band communication.",
+       "specs_he": "66 לוויינים פעילים; כיסוי גלובלי; תקשורת בפס L."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/07/Launch-Complex-4-Render-lowres-1-v2-1024x683.jpeg",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: Rocket Lab",
+     "photo_credit_he": "תמונה: רוקט לאב",
+     "photo_caption_en": "Rocket Lab Electron rocket launch.",
+     "photo_caption_he": "שיגור רקטת Electron של רוקט לאב.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "tier": "brief",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Internal Security",
+     "typeHe": "ביטחון פנים",
+     "h": {
+      "en": "Briefly noted: IDF engineering vehicle vandalized by rioters near Esh Kodesh in West Bank.",
+      "he": "בקצרה: כלי הנדסי של צה״ל הושחת על ידי פורעים סמוך לאש קודש ביהודה ושומרון."
+     },
+     "s": {
+      "en": "An IDF military engineering vehicle was vandalized yesterday by violent rioters near the settlement of Esh Kodesh; police have opened an investigation.",
+      "he": "כלי הנדסי צבאי של צה״ל הושחת אתמול על ידי פורעים אלימים סמוך ליישוב אש קודש; המשטרה פתחה בחקירה."
+     },
+     "src": [
+      {
+       "t": "IDF Official",
+       "u": "https://x.com/idfonline/status/2135027916475949399"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא דווח על פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 31.9321,
+      "lng": 35.0338,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1800__c3",
+       "name_en": "Internal Security",
+       "name_he": "ביטחון פנים",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווח במקורות שצוטטו."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 10 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 10 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-21-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/media/HaEa1bhWYAAbGv-.jpg",
+     "outlet": "Mannie Fabian (Times of Israel)",
+     "caption_en": "Construction site of the new court complex in Atarot, East Jerusalem.",
+     "caption_he": "אתר הבנייה של מתחם בתי משפט החדש בעטרות, מזרח ירושלים.",
+     "credit_en": "Photo: Mannie Fabian via X",
+     "credit_he": "תמונה: מני פביאן דרך X",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "900x892",
+     "local_src": "img/2026-12-21-1800/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Marcurius-Sea-Acceptance-Trial-2026_1-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Marcurius USV during sea acceptance trials.",
+     "caption_he": "כשב״ם Marcurius במהלך ניסויי קבלה ימיים.",
+     "credit_en": "Photo: Marcurius via Naval News",
+     "credit_he": "תמונה: Marcurius דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "marcurius wins $28m award to build production usvs for ussocom",
+     "context_reason": "Article photo matched keywords: for, ussocom, 28m, usvs",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-21-1800/D1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Thales-signs-contract-with-Peruvian-Air-Force-for-Ground-Master-400-Alpha-long-range-surveillance-radar.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Thales Ground Master 400 Alpha radar system.",
+     "caption_he": "מערכת המכ״ם Ground Master 400 Alpha של Thales.",
+     "credit_en": "Photo: Thales",
+     "credit_he": "תמונה: Thales",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "peru's air force has signed a contract with thales for a ground master 400 alpha long-range radar, which can monitor airspace up to 515km away. according to the air force, the radar is designed to cope with peru's varied terrain: its coastline, the andes and the amazon.",
+     "context_reason": "Article photo matched keywords: ground, for, alpha, the",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-21-1800/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/05/Kongsberg-and-Mesko-partner-to-integrate-Piorun-air-defence-missiles-with-Protector-remote-weapon-stations.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Joint procurement initiatives aim to integrate systems like the Piorun missile with remote weapon stations.",
+     "caption_he": "יוזמות רכש משותפות נועדו לשלב מערכות כמו טיל ה-Piorun עם עמדות נשק בשלט רחוק.",
+     "credit_en": "Photo: Kongsberg/Mesko via DIE",
+     "credit_he": "תמונה: קונגסברג/מסקו דרך DIE",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "kongsberg and poland’s mesko s.a. have announced a strategic partnership to integrate the piorun man-portable air defence system with kongsberg’s protector remote weapon stations for international markets.",
+     "context_reason": "Article photo matched keywords: for, the",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-21-1800/A2.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/south-korea-conscripts-tech-sergeants-drones.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "South Korean soldiers training with uncrewed systems.",
+     "caption_he": "חיילים דרום קוריאנים מתאמנים עם מערכות בלתי מאוישות.",
+     "credit_en": "Photo: Yonhap",
+     "credit_he": "תמונה: יונהאפ",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: drones, the, conscripts, drone",
+     "dimensions": "1600x1068",
+     "local_src": "img/2026-12-21-1800/B2.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/south-korea-soldier-system-rifle-sight-targets.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "South Korean soldier demonstrating the new networked sight system.",
+     "caption_he": "חייל דרום קוריאני מדגים את מערכת הכוונת המרושתת החדשה.",
+     "credit_en": "Photo: DAPA",
+     "credit_he": "תמונה: DAPA",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Article photo matched keywords: the, korea, rifle, targets",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-21-1800/C2.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Kongsberg-says-it-will-supply-sonar-for-Canadian-navys-first-operational-autonomous-surface-vessel-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Artist's impression of the Desolation USV equipped with Kongsberg sonar.",
+     "caption_he": "הדמיית הכשב״ם Desolation מצויד בסונאר של קונגסברג.",
+     "credit_en": "Photo: Kongsberg via DIE",
+     "credit_he": "תמונה: קונגסברג דרך DIE",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "kongsberg will supply the sonar for desolation, an uncrewed minehunting boat that canadian defence company dominion dynamics is developing for the royal canadian navy. the norwegian firm",
+     "context_reason": "Article photo matched keywords: for, kongsberg, sonar, the",
+     "dimensions": "900x643",
+     "local_src": "img/2026-12-21-1800/D2.jpg"
+    },
+    "A3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/07/Launch-Complex-4-Render-lowres-1-v2-1024x683.jpeg",
+     "outlet": "The Defense Post",
+     "caption_en": "Rocket Lab Electron rocket launch.",
+     "caption_he": "שיגור רקטת Electron של רוקט לאב.",
+     "credit_en": "Photo: Rocket Lab",
+     "credit_he": "תמונה: רוקט לאב",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "rocket lab’s launch deck.",
+     "context_reason": "Article photo matched keywords: the, launch, lab, low",
+     "dimensions": "1024x683",
+     "local_src": "img/2026-12-21-1800/A3.jpg"
+    }
+   }
+  },
   "2026-12-21-1400": {
    "date": "2026-12-21",
    "slot": "1400",
