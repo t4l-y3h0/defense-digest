@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-20-2200",
+ "updated_at": "2026-12-21-0600",
  "dates": [
+  "2026-12-21-0600",
   "2026-12-20-2200",
   "2026-12-20-1800",
   "2026-12-20-1400",
@@ -13592,6 +13593,266 @@
   }
  ],
  "digests": {
+  "2026-12-21-0600": {
+   "date": "2026-12-21",
+   "slot": "0600",
+   "wstart": "2026-12-20T20:02:00Z",
+   "wend": "2026-12-21T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Ukrainian forces strike Kerch Strait Bridge rail span with new FP-5 Flamingo cruise missiles.",
+      "IDF eliminates two armed militants in southern Gaza near the security perimeter.",
+      "Japan's ruling parties advance new state-backed defense export promotion body."
+     ],
+     "he": [
+      "כוחות אוקראינה תקפו את מסילת הרכבת בגשר קרץ באמצעות טילי שיוט חדשים מסוג FP-5 Flamingo.",
+      "צה״ל חיסל שני מחבלים חמושים בדרום רצועת עזה סמוך למרחב המכשול.",
+      "מפלגות השלטון ביפן מקדמות הקמת גוף ממשלתי חדש לקידום ייצוא ביטחוני."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Cruise Missile",
+     "typeHe": "טיל שיוט",
+     "h": {
+      "en": "Ukraine Strikes Kerch Bridge Rail Span with FP-5 Flamingo Missiles",
+      "he": "אוקראינה תקפה את מסילת גשר קרץ באמצעות טילי FP-5 Flamingo."
+     },
+     "s": {
+      "en": "Ukrainian forces utilized a large-scale drone and missile raid to strike the rail span of the Kerch Strait Bridge. The attack featured the deployment of the new FP-5 Flamingo cruise missile.",
+      "he": "כוחות אוקראינה ביצעו מתקפת כטב״מים וטילים רחבת היקף שפגעה במסילת הרכבת על גשר קרץ. בתקיפה נעשה שימוש בטיל השיוט החדש FP-5 Flamingo."
+     },
+     "what": {
+      "en": "Overnight on December 20, Ukrainian forces launched a combined strike against the Kerch Strait Bridge. Open-source intelligence reports indicate that over 20 cruise missiles and drones were used, with the FP-5 Flamingo missile successfully impacting the rail infrastructure, leading to a suspension of train services.",
+      "he": "במהלך הלילה שבין ה-20 ל-21 בדצמבר, ביצעו כוחות אוקראינה תקיפה משולבת נגד גשר קרץ. דיווחי מודיעין ממקורות גלויים (OSINT) מצביעים על שימוש ביותר מ-20 טילים וכטב״מים, כאשר טיל ה-FP-5 Flamingo פגע בתשתית הרכבת והוביל להשבתת תנועת הרכבות על הגשר."
+     },
+     "figs": {
+      "seller": "Ukraine",
+      "buyer": "N/A",
+      "item": "FP-5 Flamingo Cruise Missile",
+      "val": "N/A",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Ukraine · item: FP-5 Flamingo Cruise Missile · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Ukraine · מערכת/פרויקט: FP-5 Flamingo Cruise Missile · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "The strike significantly disrupts Russian logistical supply lines into occupied Crimea, forcing the suspension of rail transport.",
+      "he": "התקיפה משבשת באופן משמעותי את קווי האספקה הלוגיסטיים הרוסיים לחצי האי קרים הכבוש ומאלצת את השבתת תנועת הרכבות."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2134778326833356931"
+      }
+     ],
+     "geo": {
+      "lat": 45.24,
+      "lng": 36.59,
+      "label_en": "Kerch Strait Bridge, Crimea",
+      "label_he": "גשר מצר קרץ, קרים"
+     },
+     "systems": [
+      {
+       "name_en": "FP-5 Flamingo",
+       "name_he": "FP-5 Flamingo",
+       "manufacturer": "Ukraine",
+       "country": "Ukraine",
+       "category_en": "Cruise Missile",
+       "category_he": "טיל שיוט",
+       "specs_en": "Long-range precision strike capability.",
+       "specs_he": "יכולת תקיפה מדויקת לטווח ארוך."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134778304569786368/img/K9EZvdMi4DDnnvV9.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: Osinttechnical via X",
+     "photo_credit_he": "תמונה: Osinttechnical דרך X",
+     "photo_caption_en": "Damage to the Kerch Bridge rail span.",
+     "photo_caption_he": "נזק למסילת הרכבת בגשר קרץ.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "update_of": {
+      "edition": "2026-12-19-1400",
+      "id": "C4",
+      "uid": "2026-12-19-1400__C4",
+      "date": "2026-12-19",
+      "h": {
+       "en": "Ukraine Targets Kerch Bridge Rail Span in Fourth Attack This Month",
+       "he": "אוקראינה תקפה את קטע הרכבת בגשר קרץ׳; זוהי התקיפה הרביעית החודש"
+      },
+      "prev_summary": {
+       "en": "Ukrainian forces conducted a strike against the railway section of the Kerch Bridge.",
+       "he": "כוחות אוקראיניים ביצעו תקיפה נגד קטע מסילת הברזל של גשר קרץ׳."
+      },
+      "new_info": {
+       "en": "The attack involved a large-scale raid utilizing the newly deployed FP-5 Flamingo cruise missile.",
+       "he": "התקיפה כללה פשיטה רחבת היקף שבה נעשה שימוש בטיל השיוט החדש מדגם FP-5 פלמינגו."
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Ground Operations",
+     "typeHe": "פעילות קרקעית",
+     "h": {
+      "en": "IDF Eliminates Two Armed Militants in Southern Gaza",
+      "he": "צה״ל חיסל שני מחבלים חמושים בדרום רצועת עזה."
+     },
+     "s": {
+      "en": "IDF forces operating in the southern Gaza Strip eliminated two armed militants who approached the security perimeter. The incident occurred overnight.",
+      "he": "כוחות צה״ל הפועלים בדרום רצועת עזה חיסלו שני מחבלים חמושים שהתקרבו למרחב המכשול. האירוע התרחש במהלך הלילה."
+     },
+     "what": {
+      "en": "During routine security operations in the southern Gaza sector, IDF troops identified two armed individuals approaching the security fence. The militants were engaged and eliminated before they could reach the perimeter.",
+      "he": "במהלך פעילות ביטחונית שוטפת בדרום רצועת עזה, זיהו כוחות צה״ל שני חמושים מתקרבים לגדר המערכת. הכוחות פתחו באש וחיסלו את המחבלים בטרם הצליחו להגיע למרחב המכשול."
+     },
+     "figs": {
+      "seller": "N/A",
+      "buyer": "N/A",
+      "item": "N/A",
+      "val": "N/A",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "Maintains the integrity of the security buffer zone and prevents infiltration attempts.",
+      "he": "שמירה על שלמות אזור החיץ ומניעת ניסיונות חדירה."
+     },
+     "israel": {
+      "en": "Direct IDF operational activity.",
+      "he": "פעילות מבצעית ישירה של צה״ל."
+     },
+     "src": [
+      {
+       "t": "presamiga",
+       "u": "https://x.com/presamiga/status/2134774441007808731"
+      }
+     ],
+     "geo": {
+      "lat": 31.35,
+      "lng": 34.33,
+      "label_en": "Southern Gaza Strip",
+      "label_he": "דרום רצועת עזה"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-0600__b1",
+       "name_en": "Ground Operations",
+       "name_he": "Ground Operations (פעילות קרקעית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "deal_date: 2026-12-21 · rep_date: 2026-12-21",
+       "specs_he": "תאריך: 2026-12-21 · דיווח: 2026-12-21"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/amplify_video_thumb/2134774422317740032/img/lr6cPcrS6AibCrMC.jpg",
+     "photo_outlet": "presamiga",
+     "photo_credit_en": "Photo: IDF Spokesperson",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "IDF operations in Gaza.",
+     "photo_caption_he": "פעילות צה״ל ברצועת עזה.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    }
+   ],
+   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 2 full items, 0 briefly noted.",
+     "Country focus: Germany A, UAE B, Azerbaijan C, Singapore D, India E, Morocco F."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 2 פריטים מלאים, 0 בקצרה.",
+     "מיקוד מדינות: גרמניה A, איחוד האמירויות B, אזרבייג'ן C, סינגפור D, הודו E, מרוקו F."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Status of Kerch Bridge rail repairs.",
+     "Further developments in the Japan defense export body.",
+     "Ongoing IDF operations in southern Gaza.",
+     "Updates on the Ukrainian FP-5 Flamingo missile program."
+    ],
+    "he": [
+     "סטטוס תיקוני מסילת גשר קרץ.",
+     "התפתחויות נוספות בגוף הייצוא הביטחוני היפני.",
+     "פעילות צה״ל המתמשכת בדרום רצועת עזה.",
+     "עדכונים על תוכנית טילי ה-FP-5 Flamingo האוקראינית."
+    ]
+   },
+   "edition_key": "2026-12-21-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134778304569786368/img/K9EZvdMi4DDnnvV9.jpg",
+     "outlet": "presamiga",
+     "caption_en": "Damage to the Kerch Bridge rail span.",
+     "caption_he": "נזק למסילת הרכבת בגשר קרץ.",
+     "credit_en": "Photo: Osinttechnical via X",
+     "credit_he": "תמונה: Osinttechnical דרך X",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "3D visualization of the Kerch Strait Bridge",
+     "context_reason": "The image provides a relevant 3D model visualization of the target location (Kerch Strait Bridge) mentioned in the story.",
+     "dimensions": "848x464",
+     "local_src": "img/2026-12-21-0600/C1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134774422317740032/img/lr6cPcrS6AibCrMC.jpg",
+     "outlet": "presamiga",
+     "caption_en": "IDF operations in Gaza.",
+     "caption_he": "פעילות צה״ל ברצועת עזה.",
+     "credit_en": "Photo: IDF Spokesperson",
+     "credit_he": "תמונה: דובר צה״ל",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial thermal/surveillance footage of a military operation",
+     "context_reason": "The image shows typical low-resolution aerial surveillance footage consistent with IDF operational releases documenting combat engagements in Gaza.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-21-0600/B1.jpg"
+    }
+   }
+  },
   "2026-12-20-2200": {
    "date": "2026-12-20",
    "slot": "2200",
