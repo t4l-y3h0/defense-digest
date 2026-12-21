@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-21-1800",
+ "updated_at": "2026-12-21-2200",
  "dates": [
+  "2026-12-21-2200",
   "2026-12-21-1800",
   "2026-12-21-1400",
   "2026-12-21-1000",
@@ -13596,6 +13597,493 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-21-2200": {
+   "date": "2026-12-21",
+   "slot": "2200",
+   "wstart": "2026-12-21T16:03:00Z",
+   "wend": "2026-12-21T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Switzerland Orders Two Additional IRIS-T SLM Fire Units via Germany",
+      "Brazil Orders 16 Additional Saab Gripen E Fighters in SEK 22.6B Deal",
+      "Germany is preparing a landmark EUR 7 billion contract with Israel's Elbit Systems for advanced rocket artillery systems, representing a major expansion of Israeli defense tech in Europe.",
+      "The U.S. Navy advanced its carrier-unmanned aerial integration as Boeing's MQ-25A Stingray completed its first 875-mile nonstop ferry flight ahead of 2027 carrier sea trials.",
+      "Fincantieri Marine Group secured a USD 1.2 billion lead-shipyard contract from the U.S. Navy for four McClung-class Landing Ship Medium (LSM) vessels."
+     ],
+     "he": [
+      "שוויץ רוכשת שתי יחידות אש נוספות של מערכת IRIS-T SLM באמצעות גרמניה",
+      "ברזיל רוכשת 16 מטוסי גריפן נוספים בעסקת ענק בשווי 22.6 מיליארד קרונה",
+      "גרמניה נערכת לחתימת עסקת ענק בהיקף של כ-7 מיליארד אירו מול אלביט מערכות לאספקת מערכות ארטילריה רקטית מתקדמות, צעד המבטא הרחבה משמעותית של נוכחות הטכנולוגיה הביטחונית הישראלית באירופה.",
+      "הצי האמריקאי רשם אבן דרך בשילוב כלי טיס בלתי מאוישים על נושאות מטוסים, לאחר שתדלוקית ה-MQ-25A סטינגריי השלימה טיסת העברה רציפה לטווח של 875 מיל לקראת ניסויי הים על נושאות המטוסים ב-2027.",
+      "מספנות פינקנטיירי (Fincantieri) זכו בחוזה בשווי 1.2 מיליארד דולר מהצי האמריקאי לבניית ארבע ספינות נחיתה בינוניות (LSM) מסדרת מקלונג."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Rocket Artillery",
+     "typeHe": "ארטילריית רקטות",
+     "h": {
+      "en": "Germany Prepares Record EUR 7 Billion Arms Contract with Israel's Elbit Systems for Rocket Artillery",
+      "he": "גרמניה נערכת לחתימת עסקת ענק בשווי 7 מיליארד אירו לרכש ארטילריה רקטית מאלביט מערכות"
+     },
+     "s": {
+      "en": "Germany is set to approve a record EUR 7 billion procurement contract with Elbit Systems for advanced rocket artillery launchers and precision munitions. A major portion of production and assembly will take place within Germany to support European rearmament.",
+      "he": "גרמניה עומדת לאשר עסקת רכש ביטחונית בהיקף שיא של כ-7 מיליארד אירו מול חברת אלביט מערכות לרכישת משגרי ארטילריה רקטית וחימושים מדויקים. חלק ניכר מהייצור וההרכבה יבוצע על אדמת גרמניה במסגרת המאמץ האירופי להתחמשות מחדש."
+     },
+     "what": {
+      "en": "The landmark deal encompasses Elbit Systems' rocket artillery capabilities, including PULS (Precise & Universal Launching System) platforms and associated long-range precision guided rockets and artillery systems. Substantial industrial participation and localized assembly are planned in Germany to meet Bundeswehr procurement timelines.",
+      "he": "העסקה ההיסטורית כוללת את יכולות הארטילריה הרקטית של אלביט מערכות, ובכללן משגרי PULS (מערכת שיגור אוניברסלית ומדויקת), רקטות מדויקות לטווחים ארוכים ומערכות ארטילריה נלוות. ההסכם כולל שיתוף פעולה תעשייתי נרחב והקמת קווי הרכבה מקומיים בגרמניה כדי לעמוד בלוחות הזמנים של הבונדסוור."
+     },
+     "figs": {
+      "en": "EUR 7 billion total contract value; includes launchers, precision rockets, and technical integration; multi-year production timeline.",
+      "he": "שווי חוזה כולל: 7 מיליארד אירו; כולל משגרים, רקטות מדויקות ושילוב טכנולוגי; לוח זמנים מרובה שנים.",
+      "val": "EUR 7,000,000,000",
+      "buyer": "German Ministry of Defence / Bundeswehr",
+      "seller": "Elbit Systems",
+      "item": "PULS Rocket Artillery Systems & Precision Munitions"
+     },
+     "why": {
+      "en": "The agreement marks one of the largest single export successes for the Israeli defense industry in NATO history, positioning Elbit's PULS as a primary heavy precision strike standard across Western European armies.",
+      "he": "העסקה מהווה את אחד מהישגי היצוא הביטחוני הגדולים בתולדות התעשייה הישראלית מול מדינות נאט״ו, ומבססת את מערכת ה-PULS של אלביט כתקן מרכזי לתקיפה מדויקת עבור צבאות מערב אירופה."
+     },
+     "israel": {
+      "en": "Direct strategic and financial milestone for Elbit Systems and the Israeli defense export sector, highlighting growing international demand for battle-proven Israeli strike technology.",
+      "he": "הישג אסטרטגי וכלכלי ראשון במעלה עבור אלביט מערכות והיצוא הביטחוני הישראלי, המדגיש את הגידול בביקוש העולמי לטכנולוגיות תקיפה ישראליות בעלות ניסיון מבצעי."
+     },
+     "src": [
+      {
+       "t": "ynetnews",
+       "u": "https://www.ynetnews.com/business/article/h1zkwcngxe"
+      },
+      {
+       "t": "The Jerusalem Post on MSN",
+       "u": "https://www.msn.com/en-gb/news/other/elbit-s-7-b-german-rocket-deal-highlights-cost-of-liberman-s-missile-corps-plan/ar-AA2k3ybs"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/12/r1F1B1QRMg/r1F1B1QRMg_1_56_801_451_0_large.jpg",
+     "photo_outlet": "ynetnews",
+     "geo": {
+      "lat": 32.0015,
+      "lng": 34.9858,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "puls-mlrs",
+       "name_en": "PULS / EuroPULS Precision Rocket Artillery",
+       "name_he": "מערכת ארטילריה רקטית מדויקת PULS (להב)",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Multi-Caliber Autonomous Precision Rocket & Missile Launcher",
+       "category_he": "משגר רקטות וטילים רב-קליברי מדויק",
+       "specs_en": "Fires Accular (40 km), EXTRA (150 km, CEP <10m), Predator Hawk (300 km), and SkyStriker loitering munitions from a single universal pod architecture.",
+       "specs_he": "יכולת שיגור רקטות רומח/Accular (40 ק״מ), כידון קסום/EXTRA (150 ק״מ), נץ דורס/Predator Hawk (300 ק״מ) וחימושים משוטטים SkyStriker."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Hypersonic Missiles",
+     "typeHe": "טילים היפר-קוליים",
+     "h": {
+      "en": "U.S. Air Force Awards Lockheed Martin USD 694 Million Contract to Revive Air-Launched Hypersonic Weapon",
+      "he": "חיל האוויר האמריקאי העניק ללוקהיד מרטין חוזה בהיקף 694 מיליון דולר לחידוש תוכנית הטילים ההיפר-קוליים הממוטסים."
+     },
+     "s": {
+      "en": "The U.S. Air Force has awarded Lockheed Martin a USD 694 million contract commitment to transition an air-launched hypersonic missile program into production following prior developmental delays. The contract accelerates air-launched high-speed strike capability deployment.",
+      "he": "חיל האוויר האמריקאי העניק לחברת לוקהיד מרטין חוזה בהיקף של 694 מיליון דולר להעברת תוכנית הטילים ההיפר-קוליים הממוטסים לשלב ייצור סדרתי, לאחר עיכובים בפיתוח. החוזה מאיץ את פריסת היכולת לתקיפה ממוטסת במהירות היפר-קולית."
+     },
+     "what": {
+      "en": "The Department of the Air Force contract provides funding to mature and produce Lockheed Martin's air-launched boost-glide hypersonic weapon architecture. The program was previously threatened with cancellation, but updated test data and strategic competition with Russia and China prompted full production commitments.",
+      "he": "חוזה משרד חיל האוויר מספק מימון להבשלה וייצור של ארכיטקטורת הטילים ההיפר-קוליים מתוצרת לוקהיד מרטין בתצורת דחף-גלישה (Boost-Glide). התוכנית עמדה בעבר בפני ביטול, אך נתוני ניסוי עדכניים ותחרות אסטרטגית מול רוסיה וסין הובילו להתחייבות לייצור מלא."
+     },
+     "figs": {
+      "en": "USD 694 million contract award; air-launched hypersonic precision missile system; Lockheed Martin Missiles and Fire Control.",
+      "he": "שווי חוזה: 694 מיליון דולר; מערכת טילים היפר-קולית ממוטסת; מבוצע על ידי לוקהיד מרטין.",
+      "val": "USD 694,000,000",
+      "buyer": "U.S. Department of the Air Force",
+      "seller": "Lockheed Martin",
+      "item": "Air-Launched Hypersonic Missile Systems"
+     },
+     "why": {
+      "en": "Re-establishes momentum in the Pentagon's air-launched hypersonic inventory build-up, ensuring American combat aircraft can engage high-value time-sensitive targets from stand-off ranges.",
+      "he": "המהלך מחדש את התנופה בבניית המלאי ההיפר-קולי הממוטס של הפנטגון, ומבטיח כי מטוסים אמריקאיים יוכלו לתקוף מטרות איכות רגישות לזמן מטווח מנגד בטוח."
+     },
+     "israel": {
+      "en": "Relevant for tracking U.S. long-range high-speed strike technology advancements and doctrine for potential future strategic coordination.",
+      "he": "רלוונטי למעקב אחר התקדמות הטכנולוגיה והדוקטרינה של ארה״ב בתחום התקיפה ההיפר-קולית ארוכת הטווח."
+     },
+     "src": [
+      {
+       "t": "MSN / General",
+       "u": "https://www.msn.com/en-us/money/general/lockheed-gets-694-million-for-air-force-hypersonic-missile-revival/ar-AA2ge8Um"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 38.8414,
+      "lng": -76.8405,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-2200__c2",
+       "name_en": "Air-Launched Hypersonic Missile Systems",
+       "name_he": "Air-Launched Hypersonic Missile Systems (טילים היפר-קוליים)",
+       "manufacturer": "Lockheed Martin",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "USD 694 million contract award; air-launched hypersonic precision missile system; Lockheed Martin Missiles and Fire Control.",
+       "specs_he": "שווי חוזה: 694 מיליון דולר; מערכת טילים היפר-קולית ממוטסת; מבוצע על ידי לוקהיד מרטין."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Armored Fighting Vehicles",
+     "typeHe": "רק״ם / טנקים",
+     "h": {
+      "en": "Israeli Ministry of Defense Initiates Complete Redesign of Future Main Battle Tank Architecture",
+      "he": "משרד הביטחון מתחיל בתכנון מחדש מלא של תצורת טנק המערכה העתידי להתמודדות עם איומים עדכניים."
+     },
+     "s": {
+      "en": "The Israeli MoD and Armored Corps have commenced a comprehensive redesign of Israel's future main battle tank for the first time in 30 years, incorporating a completely new hull and defense suite to counter cheap FPV drone proliferation.",
+      "he": "משרד הביטחון וחיל השריון החלו בתכנון מחדש מקיף של טנק המערכה העתידי של ישראל לראשונה מזה 30 שנה, הכולל תכנון תא לוחמים ומארז חדשים לחלוטין להתמודדות עם איום כטב״מי FPV זולים."
+     },
+     "what": {
+      "en": "Speaking at the DefenseTech Week conference, Head of the IDF Armored Corps Brig. Gen. Shai Amiel revealed that Israel is designing a new hull architecture for future MBTs. The initiative re-evaluates the economic and survivability viability of modern tanks, integrating top-attack armor protections, passive/active sensors, integrated C-UAS layers, and autonomous defensive suites directly into the core chassis rather than add-on kits.",
+      "he": "בנאומו בכנס DefenseTech Week, חשף קצין שריון ראשי, תא״ל שי עמיאל, כי מערכת הביטחון מתכננת תצורת תא לוחמים ומארז חדשים לחלוטין עבור טנק המערכה העתידי. היוזמה בוחנת מחדש את הכדאיות הכלכלית והשרידות של טנקים מול רחפנים וכטב״מים מתאבדים, ותשלב מיגון עליון היקפי, חיישנים אקטיביים ומערכות הגנה אוטונומיות כבר משלב התכנון הבסיסי."
+     },
+     "figs": {
+      "en": "First structural hull redesign in 30 years; addresses lessons from Merkava Mk 4 / Barak operational deployment and drone warfare in Gaza and Ukraine.",
+      "he": "תכנון מבני מחדש ראשון מזה 30 שנה; מבוסס על לקחי ההפעלה המבצעית של מרכבה סימן 4 וברק ומלחמת הכטב״מים בעזה ובאוקראינה.",
+      "val": "Not disclosed",
+      "buyer": "Israel Defense Forces (IDF)",
+      "seller": "MANTAK (Tank & APC Directorate) / Israeli Defense Industry",
+      "item": "Next-Generation Main Battle Tank Platform"
+     },
+     "why": {
+      "en": "Reflects a major shift in armored warfare doctrine, proving that heavy armor must evolve structurally to maintain survivability and cost-efficiency against asymmetrical precision-guided aerial threats.",
+      "he": "המהלך משקף שינוי תפיסתי עמוק בתורת לחימת השריון, ומלמד כי הרק״ם הכבד חייב לעבור שינוי מבני כדי לשמור על שרידות ויעילות כלכלית מול איומים אוויריים מדויקים ואסימטריים."
+     },
+     "israel": {
+      "en": "Core national defense development for IDF Ground Forces, directly impacting the long-term roadmap of MANTAK and Israeli MBT industrial capacity.",
+      "he": "פיתוח ליבה לאומי עבור זרוע היבשה בצה״ל, המשפיע ישירות על מפת הדרכים הארוכה של מנהלת המרכבה והרק״ם (מנת״ק) והתעשיות המלוות."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/end-of-merkava-era-israel-is-redesigning-its-future-tank-to-meet-new-realities"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/ffqyR-g6x-NL5EeV/i/1200x675/p/1/bb/4843e516883d6eba210ce8c8b7bcbbb1.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 32.0962,
+      "lng": 34.6134,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-2200__c3",
+       "name_en": "Next-Generation Main Battle Tank Platform",
+       "name_he": "Next-Generation Main Battle Tank Platform (רק״ם / טנקים)",
+       "manufacturer": "MANTAK (Tank & APC Directorate) / Israeli Defense Industry",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "First structural hull redesign in 30 years; addresses lessons from Merkava Mk 4 / Barak operational deployment and drone warfare in Gaza and Ukraine.",
+       "specs_he": "תכנון מבני מחדש ראשון מזה 30 שנה; מבוסס על לקחי ההפעלה המבצעית של מרכבה סימן 4 וברק ומלחמת הכטב״מים בעזה ובאוקראינה."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Carrier Unmanned Aviation",
+     "typeHe": "כטב״ם ימי מבוסס נושאת מטוסים",
+     "h": {
+      "en": "U.S. Navy MQ-25A Stingray Achieves First Nonstop 875-Mile Ferry Flight Ahead of Carrier Sea Trials",
+      "he": "הכטב״ם MQ-25A סטינגריי של הצי האמריקאי השלים טיסת העברה ראשונה ללא חנייה למרחק 875 מיל לקראת ניסויי הים על נושאת מטוסים."
+     },
+     "s": {
+      "en": "The Boeing MQ-25A Stingray unmanned aerial refueling aircraft completed its first long-range ferry flight on Dec. 20, flying 875 miles nonstop from Illinois to NAS Patuxent River, Maryland. Control of the autonomous aircraft was handed off mid-flight between ground stations via beyond-line-of-sight satellite links.",
+      "he": "מתדלק המל״ט Boeing MQ-25A Stingray השלים ב-20 בדצמבר טיסת העברה ראשונה לטווח ארוך, כשטס 875 מיל ללא חנייה מאילינוי לבסיס פטוקסנט ריבר במרילנד. שליטת המל״ט האוטונומי הועברה תוך כדי טיסה בין תחנות קרקעיות באמצעות תקשורת לוויינית מעבר לאופק."
+     },
+     "what": {
+      "en": "The 3-hour and 10-minute flight reached an altitude of 19,000 feet and a ground speed of 358 mph. Pilots from VX-23 and Boeing tested the MD-5 ground control system, executing seamless control handovers over beyond-line-of-sight communication links. The drone operates autonomously to provide airborne refueling for carrier-borne F/A-18 and F-35C fighters, expanding carrier air wing operational striking radius.",
+      "he": "הטיסה נמשכה 3 שעות ו-10 דקות בגובה 19,000 רגל ובמהירות קרקעית של 358 מייל לשעה. טייסי טייסת הניסוי VX-23 וחברת בואינג בחנו את מערכת השליטה הקרקעית MD-5 וביצעו העברת שליטה חלקה באמצעות ערוצי תקשורת מעבר לטווח הראייה. הכטב״ם פועל באופן אוטונומי ומיועד לתדלוק אווירי של מטוסי F/A-18 ו-F-35C, ובכך מאריך משמעותית את טווח התקיפה המבצעי של כנף האוויר בנושאת המטוסים."
+     },
+     "figs": {
+      "en": "875 miles nonstop flight distance; 3 hours 10 minutes duration; 19,000 ft altitude; 358 mph ground speed; carrier sea trials slated for spring 2027.",
+      "he": "מרחק טיסה: 875 מיל ללא חנייה; משך טיסה: 3 שעות ו-10 דקות; גובה: 19,000 רגל; מהירות: 358 מייל לשעה; ניסויי ים על נושאת מטוסים מתוכננים לאביב 2027.",
+      "val": "Not disclosed (Program contract value > USD 1.3B)",
+      "buyer": "U.S. Navy (NAVAIR / PMA-268)",
+      "seller": "Boeing / Lockheed Martin (MD-5 GCS team)",
+      "item": "MQ-25A Stingray Carrier-Based Unmanned Aerial Tanker"
+     },
+     "why": {
+      "en": "Validates autonomous carrier aviation architecture and removes strike fighters from organic tanker roles, effectively extending the carrier strike group's operational standoff range against Anti-Access/Area-Denial (A2/AD) threats.",
+      "he": "מאמת את ארכיטקטורת התעופה הבלתי מאוישת על נושאות מטוסים ומשחרר מטוסי קרב ממשימות תדלוק, דבר המאריך את טווח התקיפה של קבוצת ההסתערות הימית מול איומי מניעת גישה (A2/AD)."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense tech analysts tracking advanced autonomous BLOS command links and uncrewed aerial refueling concepts.",
+      "he": "רלוונטי למעקב אחר טכנולוגיות שליטה מרחוק מעבר לאופק (BLOS) ותפיסות תדלוק אוטונומי בכלי טיס בלתי מאוישים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-boeing-mq-25a-stingray-completes-first-ferry-flight-moving-closer-to-carrier-deck"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight"
+      },
+      {
+       "t": "NatSecLedger",
+       "u": "https://x.com/NatSecLedger/status/2135089191692513512"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-Boeing-MQ-25A-Stingray-completes-first-ferry-flight-moving-closer-to-carrier-deck-04.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.7691,
+      "lng": -77.1841,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Naval Aviation / Carrier Strike Group",
+     "typeHe": "תעופה ימית / קבוצת תקיפה ימית",
+     "h": {
+      "en": "China's Liaoning Aircraft Carrier Strike Group Concludes Record 60-Day Patrol Without Port Call",
+      "he": "קבוצת התקיפה של נושאת המטוסים הסינית ליאונינג הילמה פריסה מבצעית ללא עגינה בנמל במשך 60 ימים"
+     },
+     "s": {
+      "en": "The PLAN Liaoning Carrier Strike Group returned to its homeport of Qingdao after completing a record-breaking two-month deployment without intermediate port calls. The mission focused on extended high-intensity combat-oriented training in the Western Pacific.",
+      "he": "קבוצת התקיפה של נושאת המטוסים הסינית ליאונינג חזרה לנמל הבית בצ'ינגדאו לאחר שהשלימה פריסה מבצעית ששוברת שיא של חודשיים רצופים ללא עגינה בנמלי ביניים. המשימה התמקדה באימונים מבצעיים בעצימות גבוהה במערב האוקיינוס השקט."
+     },
+     "what": {
+      "en": "During the 60-day continuous deployment, the Liaoning strike group conducted intensive flight operations featuring J-15 carrier fighters and Z-18/Z-9 helicopters beyond the First Island Chain. The long endurance deployment demonstrated improved underway replenishment logistics and combat readiness for Chinese carrier operations.",
+      "he": "במהלך הפריסה הרצופה בת 60 הימים, ביצעה קבוצת התקיפה טיסות אינטנסיביות של מטוסי קרב מסוג J-15 ומסוקי Z-18/Z-9 מעבר לשרשרת האיים הראשונה. הטיסה והשיט הממושכים הציגו שיפור בלוגיסטיקת התדלוק והאספקה בים הפתוח וברמת המוכנות של צי נושאות המטוסים הסיני."
+     },
+     "figs": {
+      "en": "60 days (two months) continuous deployment without port call; Liaoning Carrier Strike Group; return port Qingdao.",
+      "he": "משך פריסה: 60 ימים רצופים ללא עגינה בנמל; קבוצת התקיפה ליאונינג; נמל חזרה: צ'ינגדאו.",
+      "val": "Not disclosed",
+      "buyer": "People's Liberation Army Navy (PLAN)",
+      "seller": "Dalian Shipbuilding Industry Company (Refurbishment/Maintenance)",
+      "item": "Liaoning Aircraft Carrier Strike Group Operations"
+     },
+     "why": {
+      "en": "Demonstrates the PLAN's transitioning carrier force capabilities from basic flight deck training toward sustained blue-water operational endurance and long-range force projection.",
+      "he": "מעיד על מעבר יכולות נושאות המטוסים של הצי הסיני מאימוני טיסה בסיסיים לשהייה מבצעית ממושכת בים הפתוח והקרנת עוצמה ארוכת טווח."
+     },
+     "israel": {
+      "en": "Relevant for analysts evaluating global carrier strike group endurance models and blue-water maritime power projection metrics.",
+      "he": "רלוונטי לניתוח מודלים עולמיים של שהיית קבוצות תקיפה ימיות והקרנת עוצמה ימית במרחב הימי הבינלאומי."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42582"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/screensho_1797853096.png",
+     "photo_outlet": "Defense Mirror",
+     "geo": {
+      "lat": 39.6826,
+      "lng": 116.3375,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-2200__d3",
+       "name_en": "Liaoning Aircraft Carrier Strike Group Operations",
+       "name_he": "Liaoning Aircraft Carrier Strike Group Operations (תעופה ימית / קבוצת תקיפה ימית)",
+       "manufacturer": "Dalian Shipbuilding Industry Company (Refurbishment/Maintenance)",
+       "country": "CN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "60 days (two months) continuous deployment without port call; Liaoning Carrier Strike Group; return port Qingdao.",
+       "specs_he": "משך פריסה: 60 ימים רצופים ללא עגינה בנמל; קבוצת התקיפה ליאונינג; נמל חזרה: צ'ינגדאו."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-21-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "C1": {
+     "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/12/r1F1B1QRMg/r1F1B1QRMg_1_56_801_451_0_large.jpg",
+     "outlet": "ynetnews",
+     "caption_en": "Germany set to approve record €7 billion arms deal with Israel’s Elbit despite domestic opposition",
+     "caption_he": "גרמניה נערכת לחתימת עסקת ענק בשווי 7 מיליארד אירו לרכש ארטילריה רקטית מאלביט מערכות",
+     "credit_en": "Photo via ynetnews",
+     "credit_he": "תמונה דרך ynetnews",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Elbit Systems PULS rocket artillery launcher",
+     "context_reason": "The image depicts a PULS (Precise and Universal Launching System) rocket artillery launcher, which is the specific system manufactured by Elbit Systems that is the subject of the procurement contract.",
+     "dimensions": "490x277",
+     "local_src": "img/2026-12-21-2200/C1.jpg"
+    },
+    "C3": {
+     "url": "https://s.militarnyi.com/ffqyR-g6x-NL5EeV/i/1200x675/p/1/bb/4843e516883d6eba210ce8c8b7bcbbb1.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "End of Merkava Era: Israel Is Redesigning Its Future Tank to Meet New Realities",
+     "caption_he": "משרד הביטחון מתחיל בתכנון מחדש מלא של תצורת טנק המערכה העתידי להתמודדות עם איומים עדכניים.",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Israeli Merkava main battle tank",
+     "context_reason": "The image depicts an Israeli Merkava tank, which is the subject of the article discussing the redesign of Israel's future main battle tank architecture.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-21-2200/C3.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-Boeing-MQ-25A-Stingray-completes-first-ferry-flight-moving-closer-to-carrier-deck-04.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The U.S. Navy",
+     "caption_he": "הכטב״ם MQ-25A סטינגריי של הצי האמריקאי השלים טיסת העברה ראשונה ללא חנייה למרחק 875 מיל לקראת ניסויי הים על נושאת מטוסים.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Boeing MQ-25A Stingray unmanned aerial vehicle on a runway",
+     "context_reason": "The image depicts the specific aircraft mentioned in the headline, which is the Boeing MQ-25A Stingray.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-21-2200/D2.jpg"
+    },
+    "D3": {
+     "url": "https://defensemirror.com/uploads//news/big/screensho_1797853096.png",
+     "outlet": "Defense Mirror",
+     "caption_en": "China’s Liaoning Carrier Completes Record Two-Month Deployment Without Port Call",
+     "caption_he": "קבוצת התקיפה של נושאת המטוסים הסינית ליאונינג הילמה פריסה מבצעית ללא עגינה בנמל במשך 60 ימים",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese aircraft carrier Liaoning (CV-16) at sea",
+     "context_reason": "The image shows the PLAN Liaoning aircraft carrier, which is the exact subject of the news story.",
+     "dimensions": "640x427",
+     "local_src": "img/2026-12-21-2200/D3.jpg"
+    },
+    "D1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2025/12/Seasons-Greetings.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "U.S. Navy Selects Fincantieri Marine Group for USD 1.2 Billion Landing Ship Medium (LSM) Construction Contract",
+     "caption_he": "הצי האמריקאי העניק לפינקנטיירי חוזה בשווי 1.2 מיליארד דולר לבניית ספינות נחיתה מסדרת מקלונג.",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "420x220",
+     "local_src": "img/2026-12-21-2200/D1.jpg"
+    }
+   }
+  },
   "2026-12-21-1800": {
    "date": "2026-12-21",
    "slot": "1800",
@@ -14361,7 +14849,7 @@ window.DEFENSE_BRIEF_FEED = {
      "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Thales-signs-contract-with-Peruvian-Air-Force-for-Ground-Master-400-Alpha-long-range-surveillance-radar.jpg",
      "outlet": "Defence Industry Europe",
      "caption_en": "Thales Ground Master 400 Alpha radar system.",
-     "caption_he": "מערכת המכ״ם Ground Master 400 Alpha של Thales.",
+     "caption_he": "מערכת המכ״ם Ground Master 400 Alpha מתוצרת חברת תאלס (Thales).",
      "credit_en": "Photo: Thales",
      "credit_he": "תמונה: Thales",
      "context_verified": true,
@@ -22793,7 +23281,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B2",
      "domain": "aerial",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -22833,12 +23321,28 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Saab Newsroom",
+       "u": "https://www.saab.com/newsroom/press-releases/2026/saab-signs-contract-amendment-for-gripen-for-brazil"
+      },
+      {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/"
       },
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/saab-says-brazil-has-ordered-16-more-gripen-e-fighters-worth-sek-22-6-billion-taking-fleet-to-52/"
+      },
+      {
+       "t": "AviationWeek",
+       "u": "https://aviationweek.com/defense/aircraft-propulsion/new-order-raise-brazils-gripen-fleet-52-aircraft"
+      },
+      {
+       "t": "The Aviationist",
+       "u": "https://theaviationist.com/2026/12/19/brazil-orders-16-more-gripen-e-fighters"
+      },
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters"
       }
      ],
      "geo": {
@@ -22869,16 +23373,28 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-18-2200"
+      "2026-12-18-2200",
+      "2026-12-21-2200"
      ],
      "_all_countries": [
       "br"
      ],
      "_merged_facts": [
       "Brazil has signed a contract amendment with Saab for 16 more Gripen E fighters, bringing its total fleet order to 52 aircraft. The deal is valued at approximately SEK 22.6 billion (USD 2.1 billion).",
-      "The expansion of the Gripen E fleet underscores Brazil's commitment to modernizing its air force with advanced multi-role fighters."
+      "The expansion of the Gripen E fleet underscores Brazil's commitment to modernizing its air force with advanced multi-role fighters.",
+      "The Brazilian Federal Government signed a contract amendment with Saab for 16 additional Gripen E fighters, expanding the planned fleet to 52 aircraft."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Brazil Orders 16 Additional Saab Gripen E Fighters in SEK 22.6B Deal",
+        "he": "ברזיל רוכשת 16 מטוסי גריפן נוספים בעסקת ענק בשווי 22.6 מיליארד קרונה"
+       },
+       "t": "Saab Newsroom",
+       "edition": "2026-12-21-2200"
+      }
      ]
     },
     {
@@ -123850,6 +124366,10 @@ window.DEFENSE_BRIEF_FEED = {
      "src": [
       {
        "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/iris-t-slm-bundeswehr-beschaffungsamt-baainbw-bestellt-zwei-weitere-feuereinheiten-fuer-die-schweiz"
+      },
+      {
+       "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/iris-t-slm-schweiz-beschafft-zwei-weitere-feuereinheiten-und-zusaetzliche-flugkoerper/"
       }
      ],
@@ -123871,10 +124391,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/10/IRIS-T-SLM-scharfer-Schuss-auf-Kreta_Bild_Diehl-Defence.jpg",
      "photo_outlet": "Hartpunkt",
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-04-evening",
-      "2026-12-05-1600"
+      "2026-12-05-1600",
+      "2026-12-21-2200"
      ],
      "_all_countries": [
       "ch",
@@ -123902,6 +124423,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Hartpunkt",
        "edition": "2026-12-05-1600"
+      },
+      {
+       "h": {
+        "en": "Switzerland Orders Two Additional IRIS-T SLM Fire Units via Germany",
+        "he": "שוויץ רוכשת שתי יחידות אש נוספות של מערכת IRIS-T SLM באמצעות גרמניה"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-21-2200"
       }
      ],
      "geo": {
@@ -281071,7 +281600,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Seller: Hanwha Defense USA / Hanwha Philly Shipyard (South Korean-owned, US-based). Buyer: US Navy/USMC via TOTE Services. What: 1 LSM plus options for 3 (design based on Damen LST-100, about 4,000 t, about 100 m). Value: USD 269M. Deal date: 30 Oct 2026 (as reported). Report date: 30 Oct 2026\\. Context: TOTE VCM contract USD 2.2B for up to 8 ships; 35 LSMs planned; build start Q4 2027, first delivery 2030\\.",
-      "he": "מוכר: Hanwha Defense USA / מספנת Hanwha Philly (בבעלות דרום קוריאנית, בארה\"ב). קונה: הצי האמריקאי/חיל הנחתים באמצעות TOTE Services. מה: LSM אחת ואופציה לשלוש (תכנון מבוסס Damen LST-100, כ-4,000 טון, כ-100 מטר). שווי: USD 269M. מועד העסקה: 30 באוקטובר 2026 (כפי שדווח). מועד הדיווח: 30 באוקטובר 2026\\. רקע: חוזה ה-VCM של TOTE בשווי USD 2.2B לעד 8 ספינות; 35 ספינות LSM מתוכננות; תחילת בנייה ברבעון הרביעי של 2027, מסירה ראשונה ב-2030."
+      "he": "מוכר: Hanwha Defense USA / מספנת Hanwha Philly (בבעלות דרום קוריאנית, בארה\"ב). קונה: הצי האמריקאי/חיל הנחתים באמצעות TOTE Services. מה: LSM אחת ואופציה לשלוש (תכנון מבוסס Damen LST-100, כ-4,000 טון, כ-100 מטר). שווי: USD 269M. מועד העסקה: 30 באוקטובר 2026 (כפי שדווח). מועד הדיווח: 30 באוקטובר 2026\\. רקע: חוזה ה-VCM של TOTE בשווי USD 2.2B לעד 8 ספינות; 35 ספינות LSM מתוכננות; תחילת בנייה ברבעון הרביעי של 2027, מסירה ראשונה ב-2030.",
+      "val": "USD 1,200,000,000",
+      "seller": "Fincantieri Marine Group (FMG)",
+      "buyer": "U.S. Navy / TOTE Services",
+      "item": "McClung-class Landing Ship Medium (LSM) Vessels"
      },
      "why": {
       "en": "It is the first US Navy newbuild won by a South Korean-owned yard and the first test of the Navy's commercial-style VCM acquisition route.",
@@ -281103,6 +281636,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.twz.com/sea/u-s-navy-selects-philly-shipyard-to-build-its-first-medium-landing-ship"
       },
       {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-fincantieri-selected-as-lead-shipyard-for-u-s-navy-landingship-program-awarded-1-2-billion-contract-for-four-vessels"
+      },
+      {
        "t": "gCaptain",
        "u": "https://gcaptain.com/hanwha-philly-shipyard-wins-269-million-u-s-navy-landing-ship-contract/"
       },
@@ -281119,9 +281656,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "TOTE Services, the US Navy's vessel construction manager (VCM) for the Landing Ship Medium, selected Hanwha Defense USA to build one LSM at Hanwha Philly Shipyard for USD 269M, with options for three more. It is the first shipyard award under the VCM model and HDUSA's first US Navy shipbuilding contract.",
       "he": "‏TOTE Services, מנהלת בניית כלי השיט (VCM) של הצי האמריקאי עבור ספינת הנחיתה הבינונית, בחרה ב-Hanwha Defense USA לבנות LSM אחת במספנת Hanwha Philly תמורת USD 269M, עם אופציה לשלוש נוספות. זו ההזמנה הראשונה למספנה במודל ה-VCM והחוזה הראשון של HDUSA לבניית ספינות לצי האמריקאי."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-21-2200"
      ],
      "_all_countries": [
       "kr",
@@ -281140,6 +281678,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "USNI News",
        "edition": "2026-11-03"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Selects Fincantieri Marine Group for USD 1.2 Billion Landing Ship Medium (LSM) Construction Contract",
+        "he": "הצי האמריקאי העניק לפינקנטיירי חוזה בשווי 1.2 מיליארד דולר לבניית ספינות נחיתה מסדרת מקלונג."
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-21-2200"
       }
      ],
      "geo": {
