@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-21-0600",
+ "updated_at": "2026-12-21-1000",
  "dates": [
+  "2026-12-21-1000",
   "2026-12-21-0600",
   "2026-12-20-2200",
   "2026-12-20-1800",
@@ -13593,6 +13594,849 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-21-1000": {
+   "date": "2026-12-21",
+   "slot": "1000",
+   "wstart": "2026-12-21T04:02:00Z",
+   "wend": "2026-12-21T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Receives 3,700 Tons of Military Equipment via Strategic Sea Lift",
+      "IAF Flight Course 193 Graduates 39 New Pilots After Wartime Training",
+      "Germany Orders Six Bombardier Global 8000 Jets for Government Transport",
+      "Indian Air Force to Formally Induct Indigenous HTT-40 Basic Trainer"
+     ],
+     "he": [
+      "ישראל קיבלה 3,700 טונות של ציוד צבאי באמצעות שינוע ימי אסטרטגי",
+      "39 בוגרי ובוגרות קורס טיס 193 יקבלו את כנפי הטיסה לאחר הכשרה בצל המלחמה",
+      "גרמניה הזמינה שישה מטוסי Bombardier Global 8000 למשימות תובלה ממשלתיות",
+      "חיל האוויר ההודי יקלוט רשמית את מטוס האימון הבסיסי מתוצרת מקומית HTT-40"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Logistics",
+     "typeHe": "לוגיסטיקה",
+     "h": {
+      "en": "Israel Receives 3,700 Tons of Military Equipment via Strategic Sea Lift",
+      "he": "ישראל קיבלה 3,700 טונות של ציוד צבאי באמצעות שינוע ימי אסטרטגי"
+     },
+     "s": {
+      "en": "Two cargo ships carrying munitions, a naval helicopter, and heavy engineering equipment arrived in Israel to bolster IDF stocks.",
+      "he": "שתי ספינות מטען הנושאות תחמושת, מסוק ימי וציוד הנדסי כבד הגיעו לישראל לחיזוק מלאי צה״ל."
+     },
+     "what": {
+      "en": "The Israeli Ministry of Defense announced the arrival and unloading of two cargo ships carrying approximately 3,700 tons of military equipment. The cargo includes diverse munitions, a naval helicopter, and D9 bulldozers. This shipment is part of a continuous effort to maintain operational readiness and replenish stocks depleted during ongoing combat operations.",
+      "he": "משרד הביטחון הודיע על הגעתן ופריקתן של שתי ספינות מטען הנושאות כ-3,700 טונות של ציוד צבאי. המטען כולל תחמושת מגוונת, מסוק ימי ודחפורי D9. משלוח זה הוא חלק ממאמץ רציף לשימור הכשירות המבצעית וחידוש המלאים שנצרכו במהלך הלחימה המתמשכת."
+     },
+     "figs": {
+      "seller": "Various",
+      "buyer": "Israel MoD",
+      "item": "Military Equipment (Munitions, Helicopter, Bulldozers)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: Various · buyer: Israel MoD · item: Military Equipment (Munitions, Helicopter, Bulldozers) · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: ספקים שונים · רוכש/מפעיל: משרד הביטחון · מערכת/פרויקט: ציוד צבאי (חימוש, מסוקים, דחפורים) · היקף: לא פורסם · תאריך עסקה: 2026-12-21 · תאריך דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "The arrival of heavy equipment and munitions via sea lift underscores the critical nature of maritime logistics in sustaining high-intensity conflict and long-term defense procurement.",
+      "he": "הגעת ציוד כבד ותחמושת בדרך הים מדגישה את החשיבות הקריטית של לוגיסטיקה ימית בשימור לחימה בעצימות גבוהה וברכש ביטחוני ארוך טווח."
+     },
+     "israel": {
+      "en": "Direct delivery to the IDF to support multi-front operations.",
+      "he": "אספקה ישירה לצה״ל לתמיכה בפעילות מבצעית רב-זירתית."
+     },
+     "src": [
+      {
+       "t": "manniefabian",
+       "u": "https://x.com/manniefabian/status/2134916269652541793"
+      }
+     ],
+     "geo": {
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "label_en": "Tel Aviv, Israel",
+      "label_he": "תל אביב, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1000__d1",
+       "name_en": "Military Equipment (Munitions, Helicopter, Bulldozers)",
+       "name_he": "Military Equipment (Munitions, Helicopter, Bulldozers) (לוגיסטיקה)",
+       "manufacturer": "Various",
+       "country": "IL",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "seller: Various · buyer: Israel MoD · item: Military Equipment (Munitions, Helicopter, Bulldozers) · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+       "specs_he": "יצרן/ספק: ספקים שונים · רוכש/מפעיל: משרד הביטחון · מערכת/פרויקט: ציוד צבאי (חימוש, מסוקים, דחפורים) · היקף: לא פורסם · תאריך עסקה: 2026-12-21 · תאריך דיווח: 2026-12-21"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HaC_Au8WgAAdR-G.jpg",
+     "photo_outlet": "manniefabian",
+     "photo_credit_en": "Photo: Israel MoD via Mannie Fabian",
+     "photo_credit_he": "תמונה: משרד הביטחון דרך מני פביאן",
+     "photo_caption_en": "Unloading of military cargo at an Israeli port.",
+     "photo_caption_he": "פריקת מטען צבאי בנמל ישראלי.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Personnel",
+     "typeHe": "כוח אדם",
+     "h": {
+      "en": "IAF Flight Course 193 Graduates 39 New Pilots After Wartime Training",
+      "he": "39 בוגרי ובוגרות קורס טיס 193 יקבלו את כנפי הטיסה לאחר הכשרה בצל המלחמה"
+     },
+     "s": {
+      "en": "The Israeli Air Force will award wings to 39 graduates who completed their three-year training during active combat operations.",
+      "he": "חיל האוויר יעניק כנפי טיסה ל-39 בוגרים ובוגרות שהשלימו את הכשרתם בת שלוש השנים תחת אש ובמהלך פעילות מבצעית."
+     },
+     "what": {
+      "en": "The IDF announced that 39 graduates of Flight Course 193 will receive their wings and officer ranks this week. The course was unique as it began shortly after the October 7 attacks, requiring instructors and cadets to balance rigorous training with operational duties in the ongoing war. The graduates will now be integrated into various IAF squadrons.",
+      "he": "צה״ל הודיע כי 39 בוגרי ובוגרות קורס טיס 193 יקבלו השבוע את כנפי הטיסה ודרגות הקצונה. הקורס היה ייחודי שכן החל זמן קצר לאחר מתקפת ה-7 באוקטובר, מה שחייב את המדריכים והחניכים לשלב הכשרה קפדנית עם פעילות מבצעית במלחמה. הבוגרים ישולבו כעת בטייסות חיל האוויר השונות."
+     },
+     "figs": {
+      "seller": "IAF",
+      "buyer": "IDF",
+      "item": "Flight Course Graduates",
+      "val": "39 Personnel",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: IAF · buyer: IDF · item: Flight Course Graduates · val: 39 Personnel · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: IAF · רוכש/מפעיל: IDF · מערכת/פרויקט: Flight Course Graduates · היקף: 39 Personnel · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "Maintaining the pilot pipeline during a multi-front war is essential for the long-term sustainability of the IAF's air superiority.",
+      "he": "שימור רצף הכשרת הטייסים במהלך מלחמה רב-זירתית חיוני להמשכיות העליונות האווירית של חיל האוויר בטווח הארוך."
+     },
+     "israel": {
+      "en": "Core personnel development for the Israeli Air Force.",
+      "he": "פיתוח כוח האדם המרכזי של חיל האוויר."
+     },
+     "src": [
+      {
+       "t": "IAF Official Site",
+       "u": "https://www.idf.il/357848"
+      }
+     ],
+     "geo": {
+      "lat": 31.2333,
+      "lng": 34.7833,
+      "label_en": "Hatzerim Airbase, Israel",
+      "label_he": "בסיס חצרים, ישראל"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1000__b1",
+       "name_en": "Flight Course Graduates",
+       "name_he": "Flight Course Graduates (כוח אדם)",
+       "manufacturer": "IAF",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: IAF · buyer: IDF · item: Flight Course Graduates · val: 39 Personnel · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+       "specs_he": "יצרן/ספק: IAF · רוכש/מפעיל: IDF · מערכת/פרויקט: Flight Course Graduates · היקף: 39 Personnel · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HaCrZuVXEAAHM2t.jpg",
+     "photo_outlet": "IAF Official Site",
+     "photo_credit_en": "Photo: IDF Spokesperson",
+     "photo_credit_he": "תמונה: דובר צה״ל",
+     "photo_caption_en": "Graduates of IAF Flight Course 193.",
+     "photo_caption_he": "בוגרי קורס טיס 193 של חיל האוויר.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Fixed Wing",
+     "typeHe": "כלי טיס כנף קבועה",
+     "h": {
+      "en": "Germany Orders Six Bombardier Global 8000 Jets for Government Transport",
+      "he": "גרמניה הזמינה שישה מטוסי Bombardier Global 8000 למשימות תובלה ממשלתיות"
+     },
+     "s": {
+      "en": "Lufthansa Technik will deliver six Bombardier Global 8000 business jets to the German Air Force starting in 2028 to replace aging VIP transport aircraft.",
+      "he": "חברת לופטהנזה טכניק תספק שישה מטוסי מנהלים מסוג Bombardier Global 8000 לחיל האוויר הגרמני החל משנת 2028, במטרה להחליף את מטוסי תובלת הבכירים המיושנים."
+     },
+     "what": {
+      "en": "The German government has signed a contract with Lufthansa Technik for the procurement and conversion of six Bombardier Global 8000 aircraft. These jets will serve the German Air Force's Special Air Mission Wing (Flugbereitschaft), which is responsible for transporting high-ranking government officials and lawmakers. Deliveries are scheduled to commence in 2028.",
+      "he": "ממשלת גרמניה חתמה על חוזה עם לופטהנזה טכניק לרכש והסבה של שישה מטוסי Bombardier Global 8000. המטוסים ישמשו את כנף התובלה המיוחדת של חיל האוויר הגרמני (Flugbereitschaft), האחראית על הטסת בכירים בממשל ובפרלמנט. האספקות צפויות להתחיל בשנת 2028."
+     },
+     "figs": {
+      "seller": "Lufthansa Technik / Bombardier",
+      "buyer": "Germany (Bundeswehr)",
+      "item": "Global 8000 Aircraft",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: Lufthansa Technik / Bombardier · buyer: Germany (Bundeswehr) · item: Global 8000 Aircraft · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: לופטהנזה טכניק / בומברדייה · רוכש/מפעיל: גרמניה (בונדסוור) · מערכת/פרויקט: מטוסי גלובל 8000 · היקף: לא פורסם · תאריך עסקה: 2026-12-20 · תאריך דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "Modernizing the government fleet ensures reliable long-range transport for diplomatic missions, reflecting Germany's commitment to maintaining high-readiness executive transport capabilities.",
+      "he": "מודרניזציה של הצי הממשלתי מבטיחה תובלה אמינה לטווח ארוך למשימות דיפלומטיות, ומשקפת את מחויבותה של גרמניה לשימור יכולות תובלת אח״מים בכשירות מבצעית גבוהה."
+     },
+     "israel": {
+      "en": "None direct; part of German defense modernization focus.",
+      "he": "אין קשר ישיר; מדובר בחלק ממאמצי המודרניזציה של מערך הביטחון הגרמני."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lufthansa-technik-to-deliver-six-bombardier-global-8000s-to-german-air-force-from-2028-under-new-contract/"
+      }
+     ],
+     "geo": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "label_en": "Berlin, Germany",
+      "label_he": "ברלין, גרמניה"
+     },
+     "systems": [
+      {
+       "name_en": "Bombardier Global 8000",
+       "name_he": "בומברדייה גלובל 8000",
+       "manufacturer": "Bombardier",
+       "country": "Canada",
+       "category_en": "Ultra-Long-Range Business Jet",
+       "category_he": "מטוס מנהלים לטווח ארוך במיוחד",
+       "specs_en": "Range: 8,000 nmi (14,816 km); Top speed: Mach 0.94.",
+       "specs_he": "טווח: 8,000 מייל ימי (14,816 ק״מ); מהירות מרבית: 0.94 מאך."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lufthansa-Technik-to-deliver-six-Bombardier-Global-8000s-to-German-Air-Force-from-2028-under-new-contract-03.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "photo_credit_en": "Photo: Lufthansa Technik",
+     "photo_credit_he": "תמונה: לופטהנזה טכניק",
+     "photo_caption_en": "A Bombardier Global 8000 in German Air Force livery (render).",
+     "photo_caption_he": "מטוס Bombardier Global 8000 בצביעת חיל האוויר הגרמני (הדמיה).",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fixed Wing",
+     "typeHe": "כלי טיס כנף קבועה",
+     "h": {
+      "en": "Indian Air Force to Formally Induct Indigenous HTT-40 Basic Trainer",
+      "he": "חיל האוויר ההודי יקלוט רשמית את מטוס האימון הבסיסי מתוצרת מקומית HTT-40"
+     },
+     "s": {
+      "en": "The Indian Air Force is set to induct the HTT-40 basic trainer, developed by Hindustan Aeronautics Limited (HAL), to train new pilots.",
+      "he": "חיל האוויר ההודי נערך לקליטה רשמית של מטוס האימון הבסיסי HTT-40, שפותח על ידי חברת HAL המקומית, לצורך הכשרת טייסים חדשים."
+     },
+     "what": {
+      "en": "India has announced the formal induction of the HTT-40 (Hindustan Turbo Trainer-40) into its air force. Built by HAL, the aircraft is designed to provide basic flight training, aerobatics, and night flying capabilities for rookie pilots. This move is part of India's 'Atmanirbhar Bharat' (Self-Reliant India) initiative to reduce dependence on foreign military hardware.",
+      "he": "הודו הודיעה על קליטה רשמית של ה-HTT-40 (Hindustan Turbo Trainer-40) לשורות חיל האוויר שלה. המטוס, מתוצרת HAL, תוכנן לספק מענה לאימון טיסה בסיסי, אווירובטיקה וטיסות לילה לטייסים בשלבי הכשרה. המהלך הוא חלק מיוזמת 'Atmanirbhar Bharat' (הודו עצמאית) לצמצום התלות בציוד צבאי זר."
+     },
+     "figs": {
+      "seller": "HAL",
+      "buyer": "Indian Air Force",
+      "item": "HTT-40 Basic Trainer",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-20",
+      "rep_date": "2026-12-20",
+      "en": "seller: HAL · buyer: Indian Air Force · item: HTT-40 Basic Trainer · val: Undisclosed · deal_date: 2026-12-20 · rep_date: 2026-12-20",
+      "he": "יצרן/ספק: HAL · רוכש/מפעיל: Indian Air Force · מערכת/פרויקט: HTT-40 Basic Trainer · היקף: Undisclosed · תאריך: 2026-12-20 · דיווח: 2026-12-20"
+     },
+     "why": {
+      "en": "The HTT-40 fills a critical gap in India's pilot training pipeline and represents a significant milestone for its domestic aerospace industry.",
+      "he": "ה-HTT-40 ממלא פער קריטי בשרשרת הכשרת הטייסים של הודו ומהווה אבן דרך משמעותית עבור תעשיית התעופה המקומית."
+     },
+     "israel": {
+      "en": "None direct; India is a major strategic partner for Israeli defense firms.",
+      "he": "אין קשר ישיר; הודו היא שותפה אסטרטגית מרכזית של התעשיות הביטחוניות בישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/india-to-induct-homegrown-htt-40-basic-trainer-into-air-force/"
+      }
+     ],
+     "geo": {
+      "lat": 28.6139,
+      "lng": 77.209,
+      "label_en": "New Delhi, India",
+      "label_he": "ניו דלהי, הודו"
+     },
+     "systems": [
+      {
+       "name_en": "HTT-40",
+       "name_he": "HTT-40",
+       "manufacturer": "HAL",
+       "country": "India",
+       "category_en": "Basic Trainer Aircraft",
+       "category_he": "מטוס אימון בסיסי",
+       "specs_en": "Turbo-prop engine; tandem seating; glass cockpit.",
+       "specs_he": "מנוע טורבו-פרופ; מושבי טנדם; קוקפיט זכוכית."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/themes/defensepost/img/ads/spectrum-control-aoc2026.webp",
+     "photo_outlet": "The Defense Post",
+     "photo_credit_en": "Photo: HAL",
+     "photo_credit_he": "תמונה: HAL",
+     "photo_caption_en": "The HTT-40 basic trainer aircraft.",
+     "photo_caption_he": "מטוס האימון הבסיסי HTT-40.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "USMC Selects Anduril, Heaviside, and Teledyne for OPF-M Program",
+      "he": "חיל הנחתים האמריקני בחר באנדוריל, Heaviside ו-Teledyne לתוכנית OPF-M"
+     },
+     "s": {
+      "en": "The U.S. Marine Corps awarded contracts to three companies to provide loitering munitions for the Organic Precision Fires - Medium program.",
+      "he": "חיל הנחתים האמריקני העניק חוזים לשלוש חברות לאספקת חימוש משוטט במסגרת תוכנית Organic Precision Fires - Medium."
+     },
+     "what": {
+      "en": "The U.S. Marine Corps has selected Anduril Industries, Heaviside Industries, and Teledyne Technologies for the next phase of the Organic Precision Fires - Medium (OPF-M) program. The companies will provide loitering munition systems for further testing and evaluation. The program aims to provide Marine units with organic, precision-strike capabilities at the tactical level.",
+      "he": "חיל הנחתים האמריקני בחר בחברות אנדוריל (Anduril Industries), Heaviside Industries ו-Teledyne Technologies לשלב הבא של תוכנית ה-Organic Precision Fires - Medium (OPF-M). החברות יספקו מערכות חימוש משוטט להמשך ניסויים והערכה. התוכנית נועדה לספק ליחידות המארינס יכולות תקיפה מדויקות ואורגניות ברמה הטקטית."
+     },
+     "figs": {
+      "seller": "Anduril, Heaviside, Teledyne",
+      "buyer": "USMC",
+      "item": "Loitering Munitions (OPF-M)",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-14",
+      "rep_date": "2026-12-21",
+      "en": "seller: Anduril, Heaviside, Teledyne · buyer: USMC · item: Loitering Munitions (OPF-M) · val: Undisclosed · deal_date: 2026-12-14 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: אנדוריל, הביסייד, טלדיין · רוכש/מפעיל: חיל הנחתים האמריקני (USMC) · מערכת/פרויקט: חימוש משוטט (OPF-M) · היקף: לא פורסם · תאריך עסקה: 2026-12-14 · תאריך דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "The selection highlights the shift toward low-cost, expendable precision munitions in modern ground warfare, a trend heavily influenced by lessons from the Ukraine conflict.",
+      "he": "הבחירה מדגישה את המעבר לחימוש מדויק, זול ומתכלה בלוחמה יבשתית מודרנית – מגמה המושפעת רבות מלקחי הלחימה באוקראינה."
+     },
+     "israel": {
+      "en": "Israeli firms like UVision and Elbit are major competitors in the global loitering munition market.",
+      "he": "חברות ישראליות כמו UVision ואלביט הן מתחרות מרכזיות בשוק החימוש המשוטט העולמי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/organic-precision-fires-medium-u-s-marine-corps-entscheidet-sich-fuer-anduril-heaviside-und-teledyne/"
+      }
+     ],
+     "geo": {
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "label_en": "Washington D.C., USA",
+      "label_he": "וושינגטון די.סי, ארה״ב"
+     },
+     "systems": [
+      {
+       "name_en": "OPF-M Loitering Munition",
+       "name_he": "חימוש משוטט OPF-M",
+       "manufacturer": "Anduril / Heaviside / Teledyne",
+       "country": "USA",
+       "category_en": "Loitering Munition",
+       "category_he": "חימוש משוטט",
+       "specs_en": "Tactical precision strike; man-portable or vehicle-launched.",
+       "specs_he": "תקיפה מדויקת טקטית; נישא על ידי אדם או משוגר מרכב."
+      }
+     ],
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/TYR-Loitering-Munition_Bild_Heaviside-Industries.jpg",
+     "photo_outlet": "Hartpunkt",
+     "photo_credit_en": "Photo: Anduril Industries",
+     "photo_credit_he": "תמונה: אנדוריל תעשיות",
+     "photo_caption_en": "Anduril's loitering munition solution.",
+     "photo_caption_he": "פתרון החימוש המשוטט של אנדוריל.",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Fixed Wing",
+     "typeHe": "כלי טיס כנף קבועה",
+     "h": {
+      "en": "UPDATE: Clearer Photos Reveal GAIC Origin of New Chinese Single-Engine Fighter",
+      "he": "עדכון: תמונות ברורות יותר חושפות את מקור מטוס הקרב הסיני החדש ב-GAIC"
+     },
+     "s": {
+      "en": "New high-resolution images confirm the existence of a mysterious single-engine fighter jet developed by Guizhou Aviation Industry Corporation (GAIC).",
+      "he": "תמונות חדשות ברזולוציה גבוהה מאשרות את קיומו של מטוס קרב חד-מנועי מסתורי שפותח על ידי תאגיד התעופה גוויג'ואו (GAIC)."
+     },
+     "what": {
+      "en": "Following reports of a maiden flight, clearer photographs have emerged on Chinese social media showing the unknown single-engine fighter. The images suggest the aircraft is a product of the Guizhou Aviation Industry Corporation (GAIC). Analysts are debating whether the design is intended for VSTOL (Vertical/Short Take-Off and Landing) operations or as a low-cost export fighter.",
+      "he": "בעקבות הדיווחים על טיסת בכורה, הופיעו ברשתות החברתיות הסיניות צילומים ברורים יותר המראים את מטוס הקרב החד-מנועי הלא מוכר. התמונות מרמזות כי המטוס הוא תוצר של תאגיד התעופה גוויג'ואו (GAIC). אנליסטים דנים האם התכנון מיועד למשימות VSTOL (המראה קצרה/נחיתה אנכית) או כמטוס קרב זול לייצוא."
+     },
+     "figs": {
+      "seller": "GAIC",
+      "buyer": "PLA (Potential)",
+      "item": "Single-Engine Fighter Jet",
+      "val": "Undisclosed",
+      "deal_date": "2026-12-21",
+      "rep_date": "2026-12-21",
+      "en": "seller: GAIC · buyer: PLA (Potential) · item: Single-Engine Fighter Jet · val: Undisclosed · deal_date: 2026-12-21 · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: GAIC · רוכש/מפעיל: PLA (Potential) · מערכת/פרויקט: Single-Engine Fighter Jet · היקף: Undisclosed · תאריך: 2026-12-21 · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "The emergence of a new fighter design from GAIC indicates continued diversification in China's aerospace sector and potential progress in VSTOL technology.",
+      "he": "הופעת תכנון מטוס קרב חדש מ-GAIC מעידה על המשך הגיוון במגזר התעופה והחלל של סין והתקדמות פוטנציאלית בטכנולוגיית VSTOL."
+     },
+     "israel": {
+      "en": "Israel tracks Chinese aerospace developments for potential technology proliferation to regional adversaries.",
+      "he": "ישראל עוקבת אחר פיתוחי תעופה וחלל סיניים בשל חשש מזליגת טכנולוגיה ליריבים אזוריים."
+     },
+     "src": [
+      {
+       "t": "RupprechtDeino",
+       "u": "https://x.com/RupprechtDeino/status/2134906086348165558"
+      }
+     ],
+     "geo": {
+      "lat": 26.5833,
+      "lng": 106.7167,
+      "label_en": "Guizhou, China",
+      "label_he": "גוויג'ואו, סין"
+     },
+     "systems": [
+      {
+       "name_en": "GAIC Single-Engine Fighter",
+       "name_he": "מטוס קרב חד-מנועי GAIC",
+       "manufacturer": "GAIC",
+       "country": "China",
+       "category_en": "Fighter Aircraft",
+       "category_he": "מטוס קרב",
+       "specs_en": "Single-engine; potential VSTOL capability; stealth-influenced design.",
+       "specs_he": "חד-מנועי; יכולת VSTOL פוטנציאלית; תכנון המושפע מטכנולוגיית חמקנות."
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HaC1bJvXQAApCGS.jpg",
+     "photo_outlet": "RupprechtDeino",
+     "photo_credit_en": "Photo: @琴石2022 via RupprechtDeino",
+     "photo_credit_he": "תמונה: @琴石2022 דרך RupprechtDeino",
+     "photo_caption_en": "Clearer view of the new Chinese single-engine fighter.",
+     "photo_caption_he": "מבט ברור יותר על מטוס הקרב הסיני החד-מנועי החדש.",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C4",
+     "domain": "strike",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "Briefly noted: IDF strike in Gaza City's Zeitoun neighborhood eliminates terror operative; three reported killed.",
+      "he": "בקצרה: תקיפת צה״ל בשכונת זייתון בעזה חיסלה פעיל טרור; דווח על שלושה הרוגים."
+     },
+     "src": [
+      {
+       "t": "manniefabian",
+       "u": "https://x.com/manniefabian/status/2134916903688667621"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 31.7412,
+      "lng": 34.7725,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1000__c4",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SA",
+     "countryHe": "ערב הסעודית",
+     "h": {
+      "en": "Briefly noted: Houthi drone strike hits liquefied petroleum gas facility in Jeddah, Saudi Arabia.",
+      "he": "בקצרה: תקיפת כטב״ם של החות'ים פגעה במתקן גז פחמימני מעובה בג'דה, ערב הסעודית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2017/10/jeddah-1024x766.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 24.9007,
+      "lng": 46.5539,
+      "label_en": "Saudi Arabia (Riyadh / GAMI)",
+      "label_he": "ערב הסעודית (ריאד)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1000__a2",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "SA",
+       "country": "SA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "tier": "brief",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Briefly noted: Virginia-class submarine USS Oregon (SSN 793) returns to Norfolk after first operational deployment.",
+      "he": "בקצרה: הצוללת מסדרת וירג'יניה USS Oregon (SSN 793) חזרה לנורפולק לאחר פריסה מבצעית ראשונה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-uss-oregon-maintained-stealthy-undersea-presence-on-first-deployment-returns-to-norfolk/"
+      }
+     ],
+     "type": "Defense Tech",
+     "typeHe": "טכנולוגיה ביטחונית",
+     "s": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-USS-Oregon-maintained-stealthy-undersea-presence-on-first-deployment-returns-to-Norfolk-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.9383,
+      "lng": -76.9025,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1000__d2",
+       "name_en": "Defense Tech",
+       "name_he": "טכנולוגיה ביטחונית",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 14 full items, 0 briefly noted."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 14 פריטים מלאים, 0 בקצרה."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "edition_key": "2026-12-21-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "D1": {
+     "url": "https://pbs.twimg.com/media/HaC_Au8WgAAdR-G.jpg",
+     "outlet": "manniefabian",
+     "caption_en": "Unloading of military cargo at an Israeli port.",
+     "caption_he": "פריקת מטען צבאי בנמל ישראלי.",
+     "credit_en": "Photo: Israel MoD via Mannie Fabian",
+     "credit_he": "תמונה: משרד הביטחון דרך מני פביאן",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Military helicopter being unloaded from a cargo ship at a port",
+     "context_reason": "The image directly depicts the unloading of military equipment (a helicopter) from a cargo ship, which perfectly matches the story summary regarding strategic sea lift operations.",
+     "dimensions": "1200x802",
+     "local_src": "img/2026-12-21-1000/D1.jpg"
+    },
+    "B1": {
+     "url": "https://pbs.twimg.com/media/HaCrZuVXEAAHM2t.jpg",
+     "outlet": "IAF Official Site",
+     "caption_en": "Graduates of IAF Flight Course 193.",
+     "caption_he": "בוגרי קורס טיס 193 של חיל האוויר.",
+     "credit_en": "Photo: IDF Spokesperson",
+     "credit_he": "תמונה: דובר צה״ל",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "Editorial source photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-21-1000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lufthansa-Technik-to-deliver-six-Bombardier-Global-8000s-to-German-Air-Force-from-2028-under-new-contract-03.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "A Bombardier Global 8000 in German Air Force livery (render).",
+     "caption_he": "מטוס Bombardier Global 8000 בצביעת חיל האוויר הגרמני (הדמיה).",
+     "credit_en": "Photo: Lufthansa Technik",
+     "credit_he": "תמונה: לופטהנזה טכניק",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Lufthansa Technik technician working on a business jet with German Air Force markings",
+     "context_reason": "The image shows a Lufthansa Technik technician and an aircraft tail section featuring German national markings, which directly illustrates the story about Lufthansa Technik's contract to maintain Germ",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-21-1000/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/TYR-Loitering-Munition_Bild_Heaviside-Industries.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Anduril's loitering munition solution.",
+     "caption_he": "פתרון החימוש המשוטט של אנדוריל.",
+     "credit_en": "Photo: Anduril Industries",
+     "credit_he": "תמונה: אנדוריל תעשיות",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Soldier holding a loitering munition drone",
+     "context_reason": "The image depicts a soldier handling a small, tactical loitering munition, which directly illustrates the subject matter of the OPF-M program.",
+     "dimensions": "1321x1200",
+     "local_src": "img/2026-12-21-1000/C1.jpg"
+    },
+    "B4": {
+     "url": "https://pbs.twimg.com/media/HaC1bJvXQAApCGS.jpg",
+     "outlet": "RupprechtDeino",
+     "caption_en": "Clearer view of the new Chinese single-engine fighter.",
+     "caption_he": "מבט ברור יותר על מטוס הקרב הסיני החד-מנועי החדש.",
+     "credit_en": "Photo: @琴石2022 via RupprechtDeino",
+     "credit_he": "תמונה: @琴石2022 דרך RupprechtDeino",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese single-engine fighter jet in flight",
+     "context_reason": "The image clearly shows the silhouette of the Chinese single-engine fighter jet discussed in the article, captured in flight near urban infrastructure.",
+     "dimensions": "623x1200",
+     "local_src": "img/2026-12-21-1000/B4.jpg"
+    },
+    "C3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/L3Harris-says-automated-Virginia-plant-will-nearly-double-Javelin-rocket-motor-capacity-from-2027-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "L3Harris's new automated rocket motor facility.",
+     "caption_he": "מתקן מנועי הרקטות האוטומטי החדש של L3Harris.",
+     "credit_en": "Photo: L3Harris",
+     "credit_he": "תמונה: L3Harris",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "L3Harris employees operating an automated robotic arm in a manufacturing facility",
+     "context_reason": "The image directly depicts the automated manufacturing process described in the article regarding the new L3Harris Javelin rocket motor plant.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-21-1000/C3.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2017/10/jeddah-1024x766.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Jeddah, Saudi Arabia. Image: Gregor Rom/Wikimedia/CC BY-SA 4.0",
+     "caption_he": "בקצרה: תקיפת כטב״ם של החות'ים פגעה במתקן גז פחמימני מעובה בג'דה, ערב הסעודית.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Cityscape of Jeddah, Saudi Arabia",
+     "context_reason": "The image provides a relevant geographical context for the location mentioned in the headline, serving as a legitimate file photo for the story.",
+     "dimensions": "1024x766",
+     "local_src": "img/2026-12-21-1000/A2.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-USS-Oregon-maintained-stealthy-undersea-presence-on-first-deployment-returns-to-Norfolk-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The Virginia-class fast-attack submarine USS Oregon (SSN 793) completed its first operational deployment when it returned to Naval Station Norfolk on Dec. 18. The deployment was the first for the submarine and its crew of about 140 sailors since it was commissioned in May 2022.",
+     "caption_he": "בקצרה: הצוללת מסדרת וירג'יניה USS Oregon (SSN 793) חזרה לנורפולק לאחר פריסה מבצעית ראשונה.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "the virginia-class fast-attack submarine uss oregon (ssn 793) completed its first operational deployment when it returned to naval station norfolk on dec. 18. the deployment was the first for the submarine and its crew of about 140 sailors since it was commissioned in may 2022.",
+     "context_reason": "Article photo matched keywords: uss, operational, virginia-class, oregon",
+     "dimensions": "900x1200",
+     "local_src": "img/2026-12-21-1000/D2.jpg"
+    },
+    "B3": {
+     "url": "https://thedefensepost.com/wp-content/themes/defensepost/img/ads/spectrum-control-aoc2026.webp",
+     "outlet": "The Defense Post",
+     "caption_en": "The HTT-40 basic trainer aircraft.",
+     "caption_he": "מטוס האימון הבסיסי HTT-40.",
+     "credit_en": "Photo: HAL",
+     "credit_he": "תמונה: HAL",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "spectrum control: see what matters. mission-configurable, multi-channel, wideband front ends for digital sampling. aoc 2026, booth 700, december 8 to 10, national harbor, maryland.",
+     "context_reason": "Article photo matched keywords: the",
+     "dimensions": "1600x840",
+     "local_src": "img/2026-12-21-1000/B3.jpg"
+    }
+   }
+  },
   "2026-12-21-0600": {
    "date": "2026-12-21",
    "slot": "0600",
@@ -19533,6 +20377,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/l3harris-expands-on-two-fronts-1-billion-rocket-motor-campus-and-doubled-submarine-power-capacity/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/l3harris-says-automated-virginia-plant-will-nearly-double-javelin-rocket-motor-capacity-from-2027/"
       }
      ],
      "geo": {
@@ -19563,9 +20411,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-20-2200"
+      "2026-12-20-2200",
+      "2026-12-21-1000"
      ],
      "_all_countries": [
       "us"
@@ -19583,6 +20432,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-20-2200"
+      },
+      {
+       "h": {
+        "en": "UPDATE: L3Harris Opens Automated Plant to Double Javelin Motor Capacity",
+        "he": "עדכון: L3Harris פתחה מפעל אוטומטי להכפלת כושר ייצור מנועי הג'אוולין"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-21-1000"
       }
      ]
     }
