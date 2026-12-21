@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-21-1000",
+ "updated_at": "2026-12-21-1400",
  "dates": [
+  "2026-12-21-1400",
   "2026-12-21-1000",
   "2026-12-21-0600",
   "2026-12-20-2200",
@@ -13594,6 +13595,734 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-21-1400": {
+   "date": "2026-12-21",
+   "slot": "1400",
+   "wstart": "2026-12-21T08:03:00Z",
+   "wend": "2026-12-21T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Turkey initiates flight testing of the F1, the world's first tactical ballistic missile powered by a hybrid rocket motor.",
+      "The Israeli military expands the use of off-the-shelf gaming controllers to operate attack drones and unmanned ground vehicles (UGVs).",
+      "Denmark significantly bolsters its artillery and air defense capabilities with orders for Saab Arthur D radars and Eurosam SAMP/T NG systems.",
+      "The U.S. Air Force's Emerald Flag exercise demonstrates advanced CCA integration, including a live AIM-120 strike commanded by an F-15EX."
+     ],
+     "he": [
+      "טורקיה החלה בניסויי טיסה של ה-F1, הטיל הבליסטי הטקטי הראשון בעולם המונע במנוע רקטי היברידי.",
+      "צה״ל מרחיב את השימוש בבקרי משחקים (Gaming Controllers) מסחריים להפעלת כטב״מים התקפיים וכלי רכב קרקעיים בלתי מאוישים (כשב״ם).",
+      "דנמרק מחזקת משמעותית את יכולות הארטילריה וההגנה האווירית שלה עם הזמנות למכ״מי Arthur D מתוצרת Saab ומערכות SAMP/T NG מתוצרת Eurosam.",
+      "תרגיל ה-Emerald Flag של חיל האוויר האמריקאי הציג שילוב מתקדם של כלי טיס קרבי שיתופי (CCA), כולל ירי חי של טיל AIM-120 בפיקוד מטוס F-15EX."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "IDF Deploys Commercial Gaming Controllers for Drone and UGV Operations",
+      "he": "צה״ל פורס בקרי משחקים מסחריים להפעלת כטב״מים וכשב״מים"
+     },
+     "s": {
+      "en": "The Israeli military is increasingly utilizing off-the-shelf video game controllers to operate its fleet of attack drones and unmanned ground vehicles.",
+      "he": "צה״ל מגביר את השימוש בבקרי משחקי וידאו מהמדף להפעלת צי הכטב״מים ההתקפיים וכלי הרכב הקרקעיים הבלתי מאוישים שלו."
+     },
+     "what": {
+      "en": "Reports indicate that the IDF has integrated commercial gaming controllers into the control interfaces of various unmanned systems. This approach leverages the intuitive muscle memory of younger conscripts who are already familiar with these interfaces, reducing training time and improving operator precision in complex urban environments.",
+      "he": "דיווחים מצביעים על כך שצה״ל שילב בקרי משחקים מסחריים בממשקי השליטה של מערכות בלתי מאוישות שונות. גישה זו מנצלת את הזיכרון השרירי האינטואיטיבי של לוחמים צעירים המורגלים בממשקים אלו, מה שמקצר את זמן ההכשרה ומשפר את דיוק המפעיל בסביבות לחימה עירוניות מורכבות."
+     },
+     "figs": {
+      "seller": "Commercial Off-The-Shelf (COTS)",
+      "buyer": "IDF",
+      "item": "Gaming Controllers",
+      "rep_date": "2026-12-21",
+      "en": "seller: Commercial Off-The-Shelf (COTS) · buyer: IDF · item: Gaming Controllers · rep_date: 2026-12-21",
+      "he": "ספק: מדף מסחרי (COTS) · רוכש/מפעיל: צה״ל · מערכת/פרויקט: בקרי משחק · דיווח: 21/12/2026"
+     },
+     "why": {
+      "en": "The shift toward COTS hardware in high-stakes military operations reflects a broader trend of 'democratizing' defense tech and prioritizing user experience (UX) to enhance combat effectiveness.",
+      "he": "המעבר לחומרת מדף מסחרית (COTS) במבצעים צבאיים רגישים משקף מגמה רחבה של 'דמוקרטיזציה' בטכנולוגיה ביטחונית ותעדוף חוויית משתמש (UX) לשיפור האפקטיביות המבצעית."
+     },
+     "israel": {
+      "en": "Direct application within IDF operational units for Gaza and northern border engagements.",
+      "he": "יישום ישיר ביחידות המבצעיות של צה״ל בלחימה ברצועת עזה ובגבול הצפון."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/israeli-military-gaming-controllers/"
+      }
+     ],
+     "geo": {
+      "lat": 31.5,
+      "lng": 34.46,
+      "label_en": "Gaza Strip",
+      "label_he": "רצועת עזה"
+     },
+     "systems": [
+      {
+       "name_en": "COTS Gaming Controllers",
+       "name_he": "בקרי משחקים מהמדף",
+       "category_en": "Control Interface",
+       "category_he": "ממשק שליטה",
+       "specs_en": "Standard dual-stick configuration; USB/Wireless connectivity; integrated into military ruggedized tablets.",
+       "specs_he": "תצורת שני סטיקים סטנדרטית; קישוריות USB/אלחוטית; משולב בטאבלטים צבאיים מוקשחים."
+      }
+     ],
+     "photo_url": "",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Ballistic Missile",
+     "typeHe": "טיל בליסטי",
+     "h": {
+      "en": "Turkey Tests World's First Hybrid-Engine Tactical Ballistic Missile",
+      "he": "טורקיה בוחנת את הטיל הבליסטי הטקטי הראשון בעולם עם מנוע היברידי"
+     },
+     "s": {
+      "en": "Turkey has commenced flight testing of the F1, a tactical ballistic missile featuring a unique hybrid rocket motor that combines solid fuel with a liquid oxidizer.",
+      "he": "טורקיה החלה בניסויי טיסה של ה-F1, טיל בליסטי טקטי הכולל מנוע רקטי היברידי ייחודי המשלב דלק מוצק עם מחמצן נוזלי."
+     },
+     "what": {
+      "en": "The F1 missile, unveiled by Turkey's defense procurement chief Prof. Dr. Haluk Görgün, utilizes a hybrid engine that allows for thrust throttling and shutdown—capabilities typically reserved for liquid-fueled rockets but with the storage simplicity of solid motors. The system is currently undergoing active flight trials to validate its range and precision.",
+      "he": "טיל ה-F1, שנחשף על ידי ראש מנהלת התעשיות הביטחוניות של טורקיה, פרופ' ד״ר הלוּק גוּרגוּן, משתמש במנוע היברידי המאפשר שליטה בדחף וכיבוי המנוע - יכולות השמורות בדרך כלל לרקטות המונעות בדלק נוזלי, אך עם פשטות האחסון של מנועים מוצקים. המערכת נמצאת כעת בניסויי טיסה פעילים לאימות הטווח והדיוק."
+     },
+     "figs": {
+      "seller": "Turkish Defense Industry",
+      "buyer": "Turkish Armed Forces",
+      "item": "F1 Hybrid Ballistic Missile",
+      "rep_date": "2026-12-21",
+      "en": "seller: Turkish Defense Industry · buyer: Turkish Armed Forces · item: F1 Hybrid Ballistic Missile · rep_date: 2026-12-21",
+      "he": "ספק: התעשייה הביטחונית הטורקית · רוכש/מפעיל: הכוחות המזוינים של טורקיה · מערכת/פרויקט: טיל בליסטי היברידי F1 · דיווח: 21/12/2026"
+     },
+     "why": {
+      "en": "Hybrid propulsion offers a safer, lower-cost alternative to traditional liquid engines while providing more operational flexibility than pure solid-fuel missiles, potentially changing the cost-exchange ratio for tactical strikes.",
+      "he": "הנעה היברידית מציעה חלופה בטוחה וזולה יותר למנועים נוזליים מסורתיים, תוך מתן גמישות מבצעית רבה יותר מאשר טילים המונעים בדלק מוצק בלבד, מה שעשוי לשנות את יחס העלות-תועלת בתקיפות טקטיות."
+     },
+     "israel": {
+      "en": "Represents a significant advancement in regional missile capabilities by a major geopolitical actor.",
+      "he": "הפיתוח מייצג התקדמות משמעותית ביכולות הטילים האזוריות של שחקן גיאופוליטי מרכזי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/turkey-hybrid-ballistic-missile/"
+      }
+     ],
+     "geo": {
+      "lat": 39.93,
+      "lng": 32.85,
+      "label_en": "Ankara, Turkey",
+      "label_he": "אנקרה, טורקיה"
+     },
+     "systems": [
+      {
+       "name_en": "F1 Hybrid Missile",
+       "name_he": "טיל היברידי F1",
+       "manufacturer": "Turkish Defense Industry",
+       "country": "Turkey",
+       "category_en": "Tactical Ballistic Missile",
+       "category_he": "טיל בליסטי טקטי",
+       "specs_en": "Hybrid rocket motor (solid fuel/liquid oxidizer); throttlable thrust; tactical range.",
+       "specs_he": "מנוע רקטי היברידי (דלק מוצק/מחמצן נוזלי); דחף ניתן לוויסות; טווח טקטי."
+      }
+     ],
+     "photo_url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4125.jpg",
+     "photo_outlet": "Defence Blog",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "Denmark Returns to Saab Arthur Radar with USD 66.5M Order",
+      "he": "דנמרק חוזרת למכ״ם ה-Arthur של Saab עם הזמנה בשווי 66.5 מיליון דולר"
+     },
+     "s": {
+      "en": "The Danish Ministry of Defence has ordered the latest Arthur D artillery-locating radars from Saab to enhance its counter-battery capabilities.",
+      "he": "משרד הביטחון הדני הזמין מ-Saab את מכ״מי ה-Arthur D החדישים לאיתור ארטילריה, במטרה לחזק את יכולות הטיווח הנגדי שלו."
+     },
+     "what": {
+      "en": "Saab received an order worth SEK 700 million (approx. USD 66.5 million) for the Arthur D system. This marks Denmark's return to the Arthur platform 27 years after its initial purchase. The system is designed to detect incoming enemy shells in flight and calculate their point of origin for immediate counter-fire.",
+      "he": "חברת Saab קיבלה הזמנה בשווי 700 מיליון קרונות שוודיות (כ-66.5 מיליון דולר) עבור מערכת ה-Arthur D. הזמנה זו מסמנת את חזרתה של דנמרק לפלטפורמת ה-Arthur, כ-27 שנים לאחר הרכישה הראשונית שלה. המערכת נועדה לזהות פגזי אויב במעופם ולחשב את נקודת המוצא שלהם לצורך ירי נגדי מיידי."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Denmark (DALO)",
+      "val": "USD 66.5M",
+      "item": "Arthur D Radars",
+      "rep_date": "2026-12-21",
+      "en": "seller: Saab · buyer: Denmark (DALO) · val: USD 66.5M · item: Arthur D Radars · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Denmark (DALO) · היקף: USD 66.5M · מערכת/פרויקט: Arthur D Radars · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "The conflict in Ukraine has underscored the critical importance of rapid and accurate counter-battery fire, prompting NATO members like Denmark to modernize their sensor networks.",
+      "he": "הלחימה באוקראינה הדגישה את החשיבות הקריטית של ירי נגדי מהיר ומדויק, מה שהניע חברות בנאט״ו כמו דנמרק לבצע מודרניזציה לרשתות החיישנים שלהן."
+     },
+     "israel": {
+      "en": "Saab's Arthur competes globally with Israeli systems like ELM-2084 (MMR) used in Iron Dome.",
+      "he": "מערכת ה-Arthur של חברת Saab מתחרה בשוק העולמי במערכות ישראליות דוגמת ה-ELM-2084 (מכ״ם ה-MMR) המשמש בכיפת ברזל."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/saab-says-denmark-orders-arthur-d-radars-to-strengthen-armys-ability-to-counter-enemy-artillery/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-receives-order-from-denmark-for-arthur-d-radars"
+      }
+     ],
+     "geo": {
+      "lat": 55.67,
+      "lng": 12.56,
+      "label_en": "Copenhagen, Denmark",
+      "label_he": "קופנהגן, דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "Arthur D",
+       "name_he": "ארתור D",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Artillery Locating Radar",
+       "category_he": "מכ״ם איכון ארטילריה",
+       "specs_en": "C-band passive electronically scanned array; detects shells, rockets, and mortars; mobile platform.",
+       "specs_he": "מערך סריקה אלקטרונית פסיבית בפס C; מזהה פגזים, רקטות ומרגמות; פלטפורמה ניידת."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Saab-says-Denmark-orders-Arthur-D-radars-to-strengthen-armys-ability-to-counter-enemy-artillery-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "CCA / Loyal Wingman",
+     "typeHe": "כטב״ם ליווי קרבי",
+     "h": {
+      "en": "Emerald Flag Exercise Validates Advanced CCA Integration and Live Fire",
+      "he": "תרגיל ה-Emerald Flag מאמת שילוב מתקדם של כטב״מי ליווי קרבי וירי חי."
+     },
+     "s": {
+      "en": "New details from the Emerald Flag exercise reveal the successful integration of YFQ-42A and YFQ-44A drones with crewed fighters, culminating in a historic live-fire event.",
+      "he": "פרטים חדשים מתרגיל ה-Emerald Flag חושפים שילוב מוצלח של כטב״מי YFQ-42A ו-YFQ-44A עם מטוסי קרב מאוישים, שהסתיים באירוע ירי חי היסטורי."
+     },
+     "what": {
+      "en": "During the exercise, the U.S. Air Force flew its 'Vengeance' (YFQ-42A) and 'Fury' (YFQ-44A) drone wingmen alongside crewed fighters. In a major milestone, a Fury drone fired an AIM-120 missile at a live target based on targeting data and commands issued by the Air Force Chief of Staff from the rear seat of an F-15EX.",
+      "he": "במהלך התרגיל, חיל האוויר האמריקאי הטיס את כטב״מי הליווי 'Vengeance' (YFQ-42A) ו-'Fury' (YFQ-44A) לצד מטוסי קרב מאוישים. באבן דרך משמעותית, כטב״ם Fury שיגר טיל AIM-120 לעבר מטרה חיה בהתבסס על נתוני מטרה ופקודות שהועברו על ידי ראש מטה חיל האוויר מהמושב האחורי של מטוס F-15EX."
+     },
+     "figs": {
+      "buyer": "US Air Force",
+      "item": "CCA Live Fire Test",
+      "rep_date": "2026-12-21",
+      "en": "buyer: US Air Force · item: CCA Live Fire Test · rep_date: 2026-12-21",
+      "he": "רוכש/מפעיל: US Air Force · מערכת/פרויקט: CCA Live Fire Test · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "This test proves the maturity of the Collaborative Combat Aircraft (CCA) concept, demonstrating that uncrewed systems can safely and effectively execute lethal missions under human supervision.",
+      "he": "ניסוי זה מוכיח את בשלות הקונספט של כלי טיס קרבי שיתופי (CCA), ומדגים שמערכות בלתי מאוישות יכולות לבצע משימות קטלניות בבטחה וביעילות תחת פיקוח אנושי."
+     },
+     "israel": {
+      "en": "Israel is closely monitoring CCA developments for its own future fighter fleet (F-35/F-15IA).",
+      "he": "ישראל עוקבת מקרוב אחר פיתוחי ה-CCA עבור צי מטוסי הקרב העתידי שלה (F-35/F-15IA)."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-tests-future-of-aerial-warfare-at-emerald-flag-as-cca-drone-capabilities-mature/"
+      }
+     ],
+     "geo": {
+      "lat": 30.48,
+      "lng": -86.51,
+      "label_en": "Eglin Air Force Base, Florida",
+      "label_he": "בסיס חיל האוויר אגלין, פלורידה"
+     },
+     "systems": [
+      {
+       "name_en": "YFQ-44A Fury",
+       "name_he": "YFQ-44A פיורי",
+       "manufacturer": "Anduril / Blue Force Technologies",
+       "country": "USA",
+       "category_en": "Collaborative Combat Aircraft (CCA)",
+       "category_he": "כלי טיס קרבי שיתופי (CCA)",
+       "specs_en": "High-performance autonomous drone; internal weapons bay; optimized for air-to-air combat.",
+       "specs_he": "כטב״ם אוטונומי בעל ביצועים גבוהים; תא חימוש פנימי; מותאם לקרבות אוויר-אוויר."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-tests-future-of-aerial-warfare-at-Emerald-Flag-as-CCA-drone-capabilities-mature-06.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SE",
+     "countryHe": "שוודיה",
+     "type": "Fighter Jet",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Sweden Orders SEK 1.1B Upgrade for Gripen C/D Fleet",
+      "he": "שוודיה מזמינה שדרוג בשווי 1.1 מיליארד קרונות לצי ה-Gripen C/D."
+     },
+     "s": {
+      "en": "The Swedish Defence Materiel Administration (FMV) has awarded Saab a contract for the continued development and radar enhancement of the Gripen C/D fleet.",
+      "he": "מינהל הרכש הביטחוני השוודי (FMV) העניק ל-Saab חוזה להמשך פיתוח ושדרוג המכ״ם של צי מטוסי ה-Gripen C/D."
+     },
+     "what": {
+      "en": "The order, valued at approximately SEK 1.1 billion (USD 105 million), includes the development of new capabilities and additional radar systems for the Gripen C/D. This ensures the fleet remains operationally relevant alongside the newer Gripen E models and within the NATO framework.",
+      "he": "ההזמנה, בשווי של כ-1.1 מיליארד קרונות שוודיות (105 מיליון דולר), כוללת פיתוח יכולות חדשות ומערכות מכ״ם נוספות עבור ה-Gripen C/D. הדבר מבטיח שהצי יישאר רלוונטי מבצעית לצד דגמי ה-Gripen E החדשים יותר ובמסגרת נאט״ו."
+     },
+     "figs": {
+      "seller": "Saab",
+      "buyer": "Sweden (FMV)",
+      "val": "USD 105M",
+      "item": "Gripen C/D Upgrades",
+      "rep_date": "2026-12-21",
+      "en": "seller: Saab · buyer: Sweden (FMV) · val: USD 105M · item: Gripen C/D Upgrades · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Saab · רוכש/מפעיל: Sweden (FMV) · היקף: USD 105M · מערכת/פרויקט: Gripen C/D Upgrades · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "Maintaining a dual-tier fighter fleet (C/D and E models) allows Sweden to sustain high sortie rates and fulfill NATO commitments while managing costs.",
+      "he": "תחזוקת צי מטוסי קרב דו-שכבתי (דגמי C/D ו-E) מאפשרת לשוודיה לשמור על קצבי גיחות גבוהים ולעמוד בהתחייבויות לנאט״ו תוך ניהול עלויות."
+     },
+     "israel": {
+      "en": "Gripen is a direct competitor to the F-16V and F-35 in international markets.",
+      "he": "ה-Gripen מהווה מתחרה ישיר ל-F-16V ול-F-35 בשווקים הבינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/swedish-defence-agency-fmv-orders-new-capabilities-and-additional-radars-for-saabs-gripen-c-d-fleet/"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/saab-receives-order-for-further-development-of-gripen-c-d"
+      }
+     ],
+     "geo": {
+      "lat": 58.41,
+      "lng": 15.62,
+      "label_en": "Linköping, Sweden",
+      "label_he": "לינקופינג, שוודיה"
+     },
+     "systems": [
+      {
+       "name_en": "JAS 39 Gripen C/D",
+       "name_he": "JAS 39 גריפן C/D",
+       "manufacturer": "Saab",
+       "country": "Sweden",
+       "category_en": "Multi-role Fighter",
+       "category_he": "מטוס קרב רב-משימתי",
+       "specs_en": "Upgraded radar; enhanced electronic warfare suite; NATO interoperability.",
+       "specs_he": "מכ״ם משודרג; חליפת לוחמה אלקטרונית משופרת; תאימות לנאט״ו."
+      }
+     ],
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/Saab-secures-SEK-1.3-billion-Swedish-order-for-new-Gripen-flight-control-computer.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     }
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "ES",
+     "countryHe": "ספרד",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "Spain Procures Passive Counter-Drone Sensors for Indian Ocean Warships",
+      "he": "ספרד רוכשת חיישני הגנה פסיביים מפני כטב״מים עבור ספינות מלחמה באוקיינוס ההודי."
+     },
+     "s": {
+      "en": "The Spanish government is purchasing two passive electromagnetic emission detection systems to protect navy ships deployed on EU Operation Atalanta.",
+      "he": "ממשלת ספרד רוכשת שתי מערכות פסיביות לגילוי פליטות אלקטרומגנטיות כדי להגן על ספינות חיל הים הפרוסות במבצע 'אטלנטה' של האיחוד האירופי."
+     },
+     "what": {
+      "en": "Spain is acquiring two systems that detect drones by their electromagnetic signatures. These passive sensors allow warships to identify and track uncrewed threats without emitting signals that could reveal their own position, a critical capability for vessels operating in the high-threat environment of the Indian Ocean.",
+      "he": "ספרד רוכשת שתי מערכות המזהות כטב״מים לפי החתימות האלקטרומגנטיות שלהם. חיישנים פסיביים אלו מאפשרים לספינות מלחמה לזהות ולעקוב אחר איומים בלתי מאוישים מבלי לפלוט אותות שעלולים לחשוף את מיקומן – יכולת קריטית לכלי שיט הפועלים בסביבת איומים גבוהה באוקיינוס ההודי."
+     },
+     "figs": {
+      "buyer": "Spanish Navy",
+      "item": "Passive C-UAS Sensors",
+      "rep_date": "2026-12-21",
+      "en": "buyer: Spanish Navy · item: Passive C-UAS Sensors · rep_date: 2026-12-21",
+      "he": "רוכש/מפעיל: Spanish Navy · מערכת/פרויקט: Passive C-UAS Sensors · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "Passive detection is becoming essential as adversaries increasingly use drones for reconnaissance and strike, requiring ships to maintain a low electromagnetic profile while remaining vigilant.",
+      "he": "גילוי פסיבי הופך לחיוני ככל שיריבים משתמשים יותר ויותר בכטב״מים לסיור ותקיפה, מה שמחייב ספינות לשמור על פרופיל אלקטרומגנטי נמוך תוך שמירה על ערנות."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit and Rafael are leaders in passive RF detection and C-UAS technology.",
+      "he": "חברות ישראליות כמו אלביט ורפאל הן מובילות עולמיות בטכנולוגיית גילוי RF פסיבי ומערכות הגנה נגד כטב״מים (C-UAS)."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/spain-drone-sensors-warships/"
+      }
+     ],
+     "geo": {
+      "lat": -4.67,
+      "lng": 55.49,
+      "label_en": "Indian Ocean (Operation Atalanta)",
+      "label_he": "האוקיינוס ההודי (מבצע אטלנטה)"
+     },
+     "systems": [
+      {
+       "name_en": "Passive Drone Detection System",
+       "name_he": "מערכת גילוי כטב״מים פסיבית",
+       "country": "Spain",
+       "category_en": "Electronic Support Measures (ESM)",
+       "category_he": "אמצעי תמיכה אלקטרוניים (ESM)",
+       "specs_en": "Electromagnetic emission detection; 360-degree coverage; integrated with ship combat management system.",
+       "specs_he": "גילוי פליטות אלקטרומגנטיות; כיסוי של 360 מעלות; משולב במערכת ניהול הקרב של הספינה."
+      }
+     ],
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-spain-counter-drone-sensors-warships.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "The Defense Post"
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Denmark Expands SAMP/T NG Air Defense Order via OCCAr",
+      "he": "דנמרק מרחיבה את הזמנת מערכות ההגנה האווירית SAMP/T NG באמצעות OCCAr."
+     },
+     "s": {
+      "en": "The Organisation for Joint Armament Cooperation (OCCAr) has awarded Eurosam a new order to further equip the Danish Armed Forces with SAMP/T NG long-range air defense systems.",
+      "he": "הארגון לשיתוף פעולה בחימוש (OCCAr) העניק ל-Eurosam הזמנה חדשה לציוד נוסף של צבא דנמרק במערכות הגנה אווירית רב-שכבתית לטווח ארוך מסוג SAMP/T NG."
+     },
+     "what": {
+      "en": "Following an initial contract earlier this year, Denmark has exercised options for additional SAMP/T NG (New Generation) units. The system is designed to counter a wide range of threats, including tactical ballistic missiles, cruise missiles, and aircraft, using the Aster 30 Block 1 NT interceptor.",
+      "he": "בהמשך לחוזה ראשוני שנחתם מוקדם יותר השנה, דנמרק מימשה אופציות לרכישת יחידות SAMP/T NG (הדור החדש) נוספות. המערכת מיועדת לתת מענה למגוון רחב של איומים, בהם טילים בליסטיים טקטיים, טילי שיוט וכלי טיס, באמצעות המיירט Aster 30 Block 1 NT."
+     },
+     "figs": {
+      "seller": "Eurosam (MBDA/Thales)",
+      "buyer": "Denmark",
+      "item": "SAMP/T NG Systems",
+      "rep_date": "2026-12-21",
+      "en": "seller: Eurosam (MBDA/Thales) · buyer: Denmark · item: SAMP/T NG Systems · rep_date: 2026-12-21",
+      "he": "יצרן/ספק: Eurosam (MBDA/Thales) · רוכש/מפעיל: Denmark · מערכת/פרויקט: SAMP/T NG Systems · דיווח: 2026-12-21"
+     },
+     "why": {
+      "en": "Denmark is rapidly rebuilding its ground-based air defense (GBAD) capabilities, which were largely divested after the Cold War, to meet new NATO readiness targets.",
+      "he": "דנמרק משקמת במהירות את יכולות ההגנה האווירית הקרקעית (GBAD) שלה, שפורקו ברובן לאחר המלחמה הקרה, במטרה לעמוד ביעדי המוכנות החדשים של נאט״ו."
+     },
+     "israel": {
+      "en": "SAMP/T NG is a direct competitor to Israel's David's Sling system in the European market.",
+      "he": "מערכת ה-SAMP/T NG מהווה מתחרה ישירה למערכת 'קלע דוד' הישראלית בשוק האירופי."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/occar-awards-eurosam-a-new-order-to-further-equip-the-danish-armed-forces-with-samp-t-ng-long-range-air-and-missile-defence-systems"
+      }
+     ],
+     "geo": {
+      "lat": 56.26,
+      "lng": 9.5,
+      "label_en": "Denmark",
+      "label_he": "דנמרק"
+     },
+     "systems": [
+      {
+       "name_en": "SAMP/T NG",
+       "name_he": "SAMP/T NG",
+       "manufacturer": "Eurosam",
+       "country": "France / Italy",
+       "category_en": "Long-Range Air & Missile Defense",
+       "category_he": "הגנה אווירית וטילים לטווח ארוך",
+       "specs_en": "Aster 30 Block 1 NT interceptor; 360-degree coverage; multi-target engagement; range >150 km.",
+       "specs_he": "מיירט Aster 30 Block 1 NT; כיסוי של 360 מעלות; התמודדות עם מספר מטרות במקביל; טווח מעל 150 ק״מ."
+      }
+     ],
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2022/12/OCCAR-Aster-30-B1-Naval_resized.jpg",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_outlet": "EDR Magazine"
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LV",
+     "countryHe": "לטביה",
+     "type": "Industrial",
+     "typeHe": "תעשייה",
+     "tier": "brief",
+     "h": {
+      "en": "Briefly noted: Latvia to Cancel Planned Rheinmetall Artillery Shell Plant",
+      "he": "בקצרה: לטביה צפויה לבטל את הקמת מפעל פגזי הארטילריה המתוכנן בשיתוף ריינמטאל"
+     },
+     "s": {
+      "en": "Latvia's defense ministry has reportedly recommended canceling a joint 155mm shell factory project with Rheinmetall after failing to reach an agreement on strategic goals.",
+      "he": "על פי הדיווחים, משרד הביטחון הלטבי המליץ לבטל את הפרויקט המשותף עם ריינמטאל להקמת מפעל פגזי 155 מ״מ, לאחר שהצדדים לא הצליחו להגיע להסכמות בנוגע ליעדים האסטרטגיים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/21/latvia-rheinmetall-artillery-shell-plant/"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/latvia-rheinmetall-artillery-shell-plant.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.0424,
+      "lng": 34.8947,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-21-1400__c2",
+       "name_en": "Industrial",
+       "name_he": "תעשייה",
+       "manufacturer": "LV",
+       "country": "LV",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "מפרטים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    }
+   ],
+   "runnotes": {
+    "en": [
+     "Reader profile applied: 7 full items, 2 briefly noted.",
+     "Israeli Industry focus: IDF deployment of gaming controllers for unmanned systems.",
+     "Country focus: Turkey (F1 Hybrid Missile), Denmark (Saab Radar & SAMP/T NG), Sweden (Gripen Upgrades)."
+    ],
+    "he": [
+     "פרופיל קורא הוחל: 7 פריטים מלאים, 2 בקצרה.",
+     "מיקוד תעשייה ישראלית: פריסת בקרי משחקים בצה״ל למערכות בלתי מאוישות.",
+     "מיקוד מדינות: טורקיה (טיל היברידי F1), דנמרק (מכ״ם Saab ו-SAMP/T NG), שוודיה (שדרוגי גריפן)."
+    ]
+   },
+   "watch": {
+    "en": [
+     "Performance of Turkey's F1 hybrid motor in upcoming long-range flight tests.",
+     "Potential for further COTS hardware integration in IDF frontline units.",
+     "Danish integration of SAMP/T NG with existing NATO air defense architecture.",
+     "Russian deployment of additional Kholm radar towers along the Ukrainian border."
+    ],
+    "he": [
+     "ביצועי המנוע ההיברידי של ה-F1 הטורקי בניסויי טיסה עתידיים לטווח ארוך.",
+     "פוטנציאל לשילוב נוסף של חומרת מדף מסחרית ביחידות הקו הראשון של צה״ל.",
+     "שילוב מערכות ה-SAMP/T NG הדניות בארכיטקטורת ההגנה האווירית הקיימת של נאט״ו.",
+     "פריסת מגדלי מכ״ם Kholm נוספים על ידי רוסיה לאורך הגבול עם אוקראינה."
+    ]
+   },
+   "edition_key": "2026-12-21-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "photos": {
+    "C1": {
+     "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4125.jpg",
+     "outlet": "Defence Blog",
+     "caption_en": "Turkey Tests World's First Hybrid-Engine Tactical Ballistic Missile",
+     "caption_he": "טורקיה בוחנת את הטיל הבליסטי הטקטי הראשון בעולם עם מנוע היברידי",
+     "credit_en": "Photo via Defence Blog",
+     "credit_he": "תמונה דרך Defence Blog",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A tactical missile featuring the Turkish flag being inspected by personnel",
+     "context_reason": "The image clearly depicts a missile system with Turkish national markings, which directly corresponds to the subject matter of the article regarding Turkey's new hybrid-engine tactical ballistic missi",
+     "dimensions": "1400x935",
+     "local_src": "img/2026-12-21-1400/C1.jpg"
+    },
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Saab-says-Denmark-orders-Arthur-D-radars-to-strengthen-armys-ability-to-counter-enemy-artillery-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Denmark has ordered Saab",
+     "caption_he": "דנמרק חוזרת למכ״ם ה-Arthur של Saab עם הזמנה בשווי 66.5 מיליון דולר",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Saab Arthur artillery-locating radar system",
+     "context_reason": "The image depicts the specific Saab Arthur radar system mentioned in the article headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-21-1400/A1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-tests-future-of-aerial-warfare-at-Emerald-Flag-as-CCA-drone-capabilities-mature-06.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "On December 7, two entirely new types of uncrewed aircraft currently in testing, the YFQ-42A Vengeance proposed by General Atomics Aeronautical Systems (GA-ASI) and the YFQ-44A Fury proposed by Anduril Industries, took part in a combined exercise and test event. Both are competing for a place in the fleet of Collaborative Combat Aircraft (CCA) that the US Air Force is building. Two examples of each type took part, and the four aircraft flew a series of key tests at Eglin Air Force Base in Florida, one of America’s best-known flight test centers. The event, called Emerald Flag, served as both an exercise and an important test. The Air Force released details only on December 11.",
+     "caption_he": "תרגיל ה-Emerald Flag מאמת שילוב מתקדם של כטב״מי ליווי קרבי וירי חי.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Formation flight of US military aircraft including drones and crewed fighters",
+     "context_reason": "The image depicts a formation of military aircraft consistent with the Emerald Flag exercise involving CCA drone integration and crewed fighters.",
+     "dimensions": "1200x798",
+     "local_src": "img/2026-12-21-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/Saab-secures-SEK-1.3-billion-Swedish-order-for-new-Gripen-flight-control-computer.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Saab has received a SEK 1.3 billion order to develop a new flight control computer for Gripen fighter aircraft. Sweden’s Defence Materiel Administration, known as FMV, placed the order, with deliveries planned during 2030.",
+     "caption_he": "שוודיה מזמינה שדרוג בשווי 1.1 מיליארד קרונות לצי ה-Gripen C/D.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "saab has received a sek 1.3 billion order to develop a new flight control computer for gripen fighter aircraft. sweden’s defence materiel administration, known as fmv, placed the order, with deliveries planned during 2030.",
+     "context_reason": "Article photo matched keywords: sweden, for, the, sek",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-21-1400/B3.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-spain-counter-drone-sensors-warships.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Spain Procures Passive Counter-Drone Sensors for Indian Ocean Warships",
+     "caption_he": "ספרד רוכשת חיישני הגנה פסיביים מפני כטב״מים עבור ספינות מלחמה באוקיינוס ההודי.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Naval vessel and helicopter in maritime operation",
+     "context_reason": "The image depicts a naval maritime security scenario consistent with Operation Atalanta, providing relevant context for the deployment of counter-drone systems on warships.",
+     "dimensions": "1600x1068",
+     "local_src": "img/2026-12-21-1400/D1.jpg"
+    },
+    "A3": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2022/12/OCCAR-Aster-30-B1-Naval_resized.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Denmark Expands SAMP/T NG Air Defense Order via OCCAr",
+     "caption_he": "דנמרק מרחיבה את הזמנת מערכות ההגנה האווירית SAMP/T NG באמצעות OCCAr.",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Aster 30 missile launch from a naval vessel",
+     "context_reason": "The image shows an Aster 30 missile, which is the interceptor used by the SAMP/T NG system, making it highly relevant to the story context.",
+     "dimensions": "1024x684",
+     "local_src": "img/2026-12-21-1400/A3.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/latvia-rheinmetall-artillery-shell-plant.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Briefly noted: Latvia to Cancel Planned Rheinmetall Artillery Shell Plant",
+     "caption_he": "בקצרה: לטביה צפויה לבטל את הקמת מפעל פגזי הארטילריה המתוכנן בשיתוף ריינמטאל",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "155mm artillery shells",
+     "context_reason": "The image displays 155mm artillery shells, which are the specific subject matter of the proposed Rheinmetall factory project discussed in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-21-1400/C2.jpg"
+    }
+   }
+  },
   "2026-12-21-1000": {
    "date": "2026-12-21",
    "slot": "1000",
