@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:43:14Z",
+  "model": "gemini-3-flash-preview",
+  "stats": {
+    "sources_ok": 12,
+    "sources_total": 12,
+    "raw_leads": 60,
+    "selected_leads": 41,
+    "items_published": 5,
+    "urls_dropped": 3
+  },
+  "summary": {
+    "he": "השבוע בלטו פריצות דרך בחיישנים קוונטיים לניווט ללא GPS וטכנולוגיות לייזר על-שבב להגנה אווירית. במקביל, פיתוחים באחסון אנרגיה ושיחזור סביבה ב-4D מקדמים אוטונומיה ממושכת לכטב״ם וכלים בלתי מאוישים.",
+    "en": "This week saw major breakthroughs in quantum magnetic sensors for GPS-denied navigation and chip-scale laser technologies for air defense. Concurrently, advancements in energy storage and 4D scene reconstruction are driving extended autonomy for UAS and unmanned platforms."
+  },
+  "pillars": {
+    "photonics_laser": {
+      "emoji": "⚡",
+      "he": "לייזר ופוטוניקה",
+      "en": "Lasers & Photonics"
+    },
+    "quantum_pnt": {
+      "emoji": "🧭",
+      "he": "קוונטום ו-PNT",
+      "en": "Quantum & PNT"
+    },
+    "materials_hypersonic": {
+      "emoji": "🔥",
+      "he": "חומרים והיפרסוניקה",
+      "en": "Hypersonics & Materials"
+    },
+    "semiconductors_radar": {
+      "emoji": "📡",
+      "he": "שבבים ומכ״ם",
+      "en": "Semiconductors & Radar"
+    },
+    "neuromorphic_autonomy": {
+      "emoji": "🤖",
+      "he": "AI ואוטונומיה",
+      "en": "Neuromorphic AI & Autonomy"
+    },
+    "power_propulsion": {
+      "emoji": "🔋",
+      "he": "אנרגיה והנעה",
+      "en": "Power & Propulsion"
+    }
+  },
+  "items": [
+    {
+      "id": "S1",
+      "pillar": "photonics_laser",
+      "domains": [
+        "air",
+        "strike"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "5–7 שנים",
+        "en": "5-7 yrs"
+      },
+      "source": "DARPA Official",
+      "url": "https://www.darpa.mil/news/2026/turning-up-power-amped",
+      "h": {
+        "he": "תוכנית AMPED: פריצת מחסום ההספק בלייזרים על-שבב",
+        "en": "DARPA AMPED: Breaking Power Barriers in Chip-Scale Lasers"
+      },
+      "discovery": {
+        "he": "פיתוח ארכיטקטורות חדשות ללייזרים זעירים ברמת השבב השואפים להגיע להספקים גבוהים ללא איבוד יעילות תרמית.",
+        "en": "Development of new architectures for chip-scale lasers aiming to achieve high power outputs without thermal efficiency loss."
+      },
+      "defense_app": {
+        "he": "מזעור מערכות הגנה מבוססות לייזר ומערכות ל״א אופטיות, המאפשר התקנתן על פלטפורמות קטנות וזולות.",
+        "en": "Miniaturization of laser-based defense and optical EW systems, enabling integration onto small, low-cost platforms."
+      },
+      "israel": {
+        "he": "משלים את מאמצי 'מגן אור' (Iron Beam) על ידי פוטנציאל למערכות יירוט טקטיות זעירות.",
+        "en": "Complements 'Iron Beam' efforts by potentially enabling miniaturized tactical interception systems."
+      }
+    },
+    {
+      "id": "S2",
+      "pillar": "power_propulsion",
+      "domains": [
+        "aerial",
+        "naval"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "6–8 שנים",
+        "en": "6-8 yrs"
+      },
+      "source": "DARPA Official",
+      "url": "https://www.darpa.mil/news/2026/batteries-without-baggage",
+      "h": {
+        "he": "תוכנית Promethean Clay: דור חדש של התקני אחסון אנרגיה",
+        "en": "Promethean Clay: A New Class of Energy Storage Devices"
+      },
+      "discovery": {
+        "he": "גישה חדשה לתכנון סוללות המפרידה בין קיבולת האנרגיה להספק, במטרה ליצור התקנים קלים ועמידים יותר.",
+        "en": "A new approach to battery design decoupling energy capacity from power, aiming for lighter and more durable storage devices."
+      },
+      "defense_app": {
+        "he": "הארכת זמן השהייה באוויר של כטב״ם ושיפור טווח הפעולה של צוללות אוטונומיות (UUV) ללא תוספת משקל משמעותית.",
+        "en": "Extending UAS loitering time and improving UUV operational range without significant weight penalties."
+      },
+      "israel": {
+        "he": "רלוונטי מאוד לפיתוח כטב״ם ארוך-טווח למשימות איסוף מודיעין בעומק האויב.",
+        "en": "Highly relevant for developing long-range UAS for deep-theater intelligence gathering."
+      }
+    },
+    {
+      "id": "S3",
+      "pillar": "neuromorphic_autonomy",
+      "domains": [
+        "aerial"
+      ],
+      "trl": "TRL 4-5",
+      "horizon": {
+        "he": "2–4 שנים",
+        "en": "2-4 yrs"
+      },
+      "source": "DARPA Official",
+      "url": "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality",
+      "h": {
+        "he": "טיסה דואה אוטונומית: הרחבת יכולות השרידות של כטב״ם",
+        "en": "Autonomous Soaring Flight: Expanding UAS Survivability"
+      },
+      "discovery": {
+        "he": "אלגוריתמים המאפשרים לכטב״ם לנצל זרמי אוויר תרמיים לטיסה ללא מנוע, תוך חיקוי התנהגות ציפורים.",
+        "en": "Algorithms enabling UAS to exploit thermal air currents for unpowered flight, mimicking avian behavior."
+      },
+      "defense_app": {
+        "he": "מאפשר משימות 'שקטות' ללא חתימה אקוסטית או תרמית, והארכת משך המשימה פי כמה מהקיבולת הנומינלית של הסוללה.",
+        "en": "Enables 'silent' missions without acoustic or thermal signatures, extending mission duration far beyond nominal battery capacity."
+      },
+      "israel": {
+        "he": "טכנולוגיה קריטית למשימות תצפית חרישיות מעל אזורים מאוישים.",
+        "en": "Critical technology for silent persistent surveillance missions over populated areas."
+      }
+    },
+    {
+      "id": "S4",
+      "pillar": "semiconductors_radar",
+      "domains": [
+        "air",
+        "aerial"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "4–6 שנים",
+        "en": "4-6 yrs"
+      },
+      "source": "ScienceDaily Physics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "h": {
+        "he": "מגבר מיקרוגל מבוסס יהלום להגברת אותות חלשים",
+        "en": "Diamond-Based Microwave Amplifier for Faint Signals"
+      },
+      "discovery": {
+        "he": "מגבר המבוסס על פגמים ביהלום המגביר אותות פי 1,000 עם רעש רקע מינימלי, ללא צורך בקירור קיצוני.",
+        "en": "An amplifier using diamond defects that boosts signals 1,000-fold with minimal noise, without requiring extreme cooling."
+      },
+      "defense_app": {
+        "he": "שיפור דרמטי ברגישות של מכ״ם ומערכות תקשורת קוונטית, המאפשר זיהוי מטרות בעלות חתימה נמוכה (חמקנים).",
+        "en": "Dramatic improvement in radar sensitivity and quantum comms, enabling detection of low-observable (stealth) targets."
+      },
+      "israel": {
+        "he": "יכול לשדרג את יכולות הגילוי של מערכות המכ״ם מתוצרת התעשייה האווירית נגד איומים מתקדמים.",
+        "en": "Could upgrade detection capabilities of IAI-produced radar systems against advanced threats."
+      }
+    },
+    {
+      "id": "S5",
+      "pillar": "neuromorphic_autonomy",
+      "domains": [
+        "aerial",
+        "naval"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "2–4 שנים",
+        "en": "2-4 yrs"
+      },
+      "source": "arXiv Robotics & Swarms",
+      "url": "https://arxiv.org/abs/2612.35513v1",
+      "h": {
+        "he": "Driving-LRM: שחזור סביבה ב-4D למערכות אוטונומיות",
+        "en": "Driving-LRM: 4D Scene Reconstruction for Autonomous Systems"
+      },
+      "discovery": {
+        "he": "מודל שחזור המייצר סביבות 4D (מרחב וזמן) פוטו-ריאליסטיות מנתוני חיישנים דלילים.",
+        "en": "Reconstruction model generating photo-realistic 4D (space and time) environments from sparse sensor data."
+      },
+      "defense_app": {
+        "he": "שיפור דרמטי ביכולת התמרון של כלים אוטונומיים בסביבות לא מוכרות ודינמיות, תוך גישור על הפער בין סימולציה למציאות.",
+        "en": "Dramatic improvement in autonomous platform maneuverability in unknown dynamic environments, bridging the sim-to-real gap."
+      },
+      "israel": {
+        "he": "מאיץ פיתוח יכולות ניווט אוטונומי לכטב״מים ורחפנים הפועלים בתוך מבנים או בשטח אורבני צפוף.",
+        "en": "Accelerates autonomous navigation development for UAS and drones operating inside buildings or dense urban terrain."
+      }
+    }
+  ]
+}
