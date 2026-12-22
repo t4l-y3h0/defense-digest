@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-22-0600",
+ "updated_at": "2026-12-22-1000",
  "dates": [
+  "2026-12-22-1000",
   "2026-12-22-0600",
   "2026-12-21-2200",
   "2026-12-21-1800",
@@ -13598,6 +13599,232 @@
   }
  ],
  "digests": {
+  "2026-12-22-1000": {
+   "date": "2026-12-22",
+   "slot": "1000",
+   "wstart": "2026-12-22T04:02:00Z",
+   "wend": "2026-12-22T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Elbit Systems secures a landmark USD 5 billion contract to supply surface-to-surface missiles and establish a production line in Germany.",
+      "Rheinmetall officially unveils the Boxer-based FlaRakPz air defense vehicle, integrating IRIS-T SLS missiles for the German Army.",
+      "Finland authorizes the procurement of Elbit Systems' ATMOS 155mm wheeled howitzers to modernize its coastal artillery capabilities.",
+      "Denmark re-enters the Arthur radar ecosystem with a SEK 700M contract for the latest Arthur D variant.",
+      "Bharat Electronics Limited (BEL) secures production licenses for Pralay and AnantShastra missiles alongside a new Indian Navy contract for Varuna Lite ESM."
+     ],
+     "he": [
+      "אלביט מערכות חתמה על חוזה היסטורי בהיקף של 5 מיליארד דולר לאספקת טילים קרקע-קרקע והקמת קו ייצור בגרמניה.",
+      "ריינמטאל חשפה רשמית את רכב ההגנה האווירית FlaRakPz מבוסס ה-Boxer, המשלב טילי IRIS-T SLS עבור צבא גרמניה.",
+      "פינלנד אישרה רכש של תותחים מתנייעים ATMOS 155 מ״מ מתוצרת אלביט מערכות לשדרוג מערך הארטילריה החופית שלה.",
+      "דנמרק חוזרת להשתמש במכ״ם ה-Arthur עם חוזה בשווי 700 מיליון קרונה שוודית עבור גרסת ה-Arthur D המתקדמת.",
+      "חברת BEL ההודית קיבלה רישיונות ייצור לטילי Pralay ו-AnantShastra וזכתה בחוזה של חיל הים ההודי למערכת לוחמה אלקטרונית (ESM) מסוג Varuna Lite."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Elbit Systems Awarded USD 5 Billion Contract for German Missile Production",
+      "he": "אלביט מערכות זכתה בחוזה בהיקף 5 מיליארד דולר לייצור טילים בגרמניה"
+     },
+     "s": {
+      "en": "Elbit Systems has signed a USD 5 billion agreement with the German Armed Forces to supply surface-to-surface missiles. The deal includes the establishment of a dedicated missile production facility within Germany.",
+      "he": "אלביט מערכות חתמה על הסכם בהיקף 5 מיליארד דולר עם צבא גרמניה לאספקת טילים קרקע-קרקע. העסקה כוללת הקמת מתקן ייצור טילים ייעודי בתוך גרמניה."
+     },
+     "what": {
+      "en": "The contract involves the supply of advanced surface-to-surface missiles and the transfer of technology to establish a local production line, enhancing Germany's sovereign missile manufacturing capacity.",
+      "he": "החוזה כולל אספקת טילים קרקע-קרקע מתקדמים והעברת טכנולוגיה להקמת קו ייצור מקומי, במטרה לחזק את יכולת הייצור העצמאית של גרמניה בתחום הטילים."
+     },
+     "figs": {
+      "en": "Contract value: USD 5 billion; Scope: Surface-to-surface missiles and local production line establishment.",
+      "he": "שווי חוזה: 5 מיליארד דולר; היקף: טילים קרקע-קרקע והקמת קו ייצור מקומי.",
+      "val": "5,000,000,000 USD",
+      "buyer": "German Armed Forces",
+      "seller": "Elbit Systems",
+      "item": "Surface-to-surface missiles"
+     },
+     "why": {
+      "en": "This deal represents a significant expansion of German-Israeli defense industrial cooperation, shifting from off-the-shelf procurement to localized production.",
+      "he": "עסקה זו מהווה הרחבה משמעותית של שיתוף הפעולה הביטחוני-תעשייתי בין ישראל לגרמניה, תוך מעבר מרכש מדף לייצור מקומי."
+     },
+     "israel": {
+      "en": "Reinforces Elbit Systems' position as a primary supplier for the Bundeswehr, surpassing previous IAI Arrow 3 procurement milestones.",
+      "he": "המהלך מחזק את מעמדה של אלביט מערכות כספקית מרכזית של הבונדסוור, תוך עקיפת אבני דרך קודמות של רכש טילי חץ 3 מהתעשייה האווירית."
+     },
+     "src": [
+      {
+       "t": "MSN / Jerusalem Post",
+       "u": "https://www.msn.com/en-ca/news/other/elbit-systems-secures-5-billion-missile-production-deal-with-germany/ar-AA2jMuwY"
+      },
+      {
+       "t": "MSN / UPI",
+       "u": "https://www.msn.com/en-us/news/other/germany-signs-historic-5b-deal-for-israeli-made-precision-missiles/ar-AA2jNOBM"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 50.8092,
+      "lng": 7.021,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1000__a1",
+       "name_en": "Surface-to-surface missiles",
+       "name_he": "Surface-to-surface missiles (הגנה אווירית)",
+       "manufacturer": "Elbit Systems",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Contract value: USD 5 billion; Scope: Surface-to-surface missiles and local production line establishment.",
+       "specs_he": "שווי חוזה: 5 מיליארד דולר; היקף: טילים קרקע-קרקע והקמת קו ייצור מקומי."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Counter-Battery Radar",
+     "typeHe": "מכ״ם איכון ארטילרי",
+     "h": {
+      "en": "Denmark Returns to Saab Arthur Radar with SEK 700M Order",
+      "he": "דנמרק חוזרת להצטייד במכ״ם ה-Arthur של סאאב בעסקה בשווי 700 מיליון קרונה שוודית"
+     },
+     "s": {
+      "en": "The Danish Ministry of Defence has awarded Saab a SEK 700 million contract for the latest Arthur D artillery-locating radar. Deliveries are scheduled to commence in 2028.",
+      "he": "משרד ההגנה הדני העניק לסאאב חוזה בשווי 700 מיליון קרונה שוודית עבור מכ״ם האיכון הארטילרי החדיש Arthur D. האספקות מתוכננות להתחיל בשנת 2028."
+     },
+     "what": {
+      "en": "The Arthur D is a digitized artillery reconnaissance system capable of simultaneously tracking multiple projectiles to calculate launch points for counter-battery operations. The contract includes technical support and options for additional units.",
+      "he": "ה-Arthur D היא מערכת איכון ארטילרית דיגיטלית המסוגלת לעקוב בו-זמנית אחר מספר רב של קליעים ולחשב את נקודות השיגור שלהם לצורך ביצוע אש נגד-סוללות. החוזה כולל תמיכה טכנית ואופציות לרכישת יחידות נוספות."
+     },
+     "figs": {
+      "en": "SEK 700 million (approx. USD 65 million); delivery start 2028.",
+      "he": "700 מיליון קרונה שוודית (כ-65 מיליון דולר ארה״ב); תחילת אספקה ב-2028.",
+      "val": "SEK 700M",
+      "buyer": "Danish Ministry of Defence",
+      "seller": "Saab",
+      "item": "Arthur D Artillery-Locating Radar"
+     },
+     "why": {
+      "en": "Enhances Danish counter-battery capabilities and interoperability within NATO, marking a return to the platform after 27 years.",
+      "he": "המערכת משדרגת את יכולות האש נגד-סוללות של דנמרק ואת התאימות המבצעית בתוך נאט״ו, ומסמנת את חזרתה לשימוש בפלטפורמה לאחר 27 שנים."
+     },
+     "israel": {
+      "en": "Not directly applicable, though highlights the continued global demand for advanced mobile counter-battery radar systems.",
+      "he": "אינו רלוונטי ישירות, אך מדגיש את הביקוש העולמי המתמשך למערכות מכ״ם ניידות ומתקדמות לאיכון ארטילרי."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/denmark-to-boost-counter-battery-capabilities-with-saabs-arthur-d-radars"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42584"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/OnHjgkM0-k-VBONg/i/1200x675/p/7/5a/1186d356437f75cac1ce43c4bc0795a7.png",
+     "photo_outlet": "Militarnyi",
+     "update_of": {
+      "edition": "2026-12-21-1400",
+      "id": "A1",
+      "uid": "2026-12-21-1400__A1",
+      "date": "2026-12-21",
+      "h": {
+       "en": "Denmark Returns to Saab Arthur Radar with USD 66.5M Order",
+       "he": "דנמרק חוזרת למכ״ם ה-Arthur של Saab עם הזמנה בשווי 66.5 מיליון דולר"
+      },
+      "prev_summary": {
+       "en": "Denmark ordered Arthur D artillery-locating radars from Saab in a deal valued at approximately $66.5 million.",
+       "he": "דנמרק הזמינה מכ״מי איכון ארטילריה מדגם Arthur D מחברת סאאב בעסקה ששוויה כ-66.5 מיליון דולר."
+      },
+      "new_info": {
+       "en": "The contract is valued at 700 million SEK, with deliveries officially scheduled to commence in 2028.",
+       "he": "שווי החוזה פורסם כ-700 מיליון קרונה שוודית, ונקבע כי האספקות יחלו בשנת 2028."
+      }
+     },
+     "geo": {
+      "lat": 32.0544,
+      "lng": 34.6054,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1000__c1",
+       "name_en": "Arthur D Artillery-Locating Radar",
+       "name_he": "Arthur D Artillery-Locating Radar (מכ״ם איכון ארטילרי)",
+       "manufacturer": "Saab",
+       "country": "DK",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "SEK 700 million (approx. USD 65 million); delivery start 2028.",
+       "specs_he": "700 מיליון קרונה שוודית (כ-65 מיליון דולר ארה״ב); תחילת אספקה ב-2028."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-22-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "C1": {
+     "url": "https://s.militarnyi.com/OnHjgkM0-k-VBONg/i/1200x675/p/7/5a/1186d356437f75cac1ce43c4bc0795a7.png",
+     "outlet": "Militarnyi",
+     "caption_en": "Denmark to Boost Counter-Battery Capabilities With Saab’s Arthur D Radars",
+     "caption_he": "דנמרק חוזרת להצטייד במכ״ם ה-Arthur של סאאב בעסקה בשווי 700 מיליון קרונה שוודית",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Saab Arthur artillery-locating radar system",
+     "context_reason": "The image depicts the specific military hardware (Arthur radar) mentioned in the article headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-22-1000/C1.jpg"
+    }
+   }
+  },
   "2026-12-22-0600": {
    "date": "2026-12-22",
    "slot": "0600",
@@ -13812,6 +14039,10 @@
        "u": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery"
       },
       {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/finnische-marine-beschafft-atmos-radhaubitzen-als-neue-kuestenartilleriesysteme"
+      },
+      {
        "t": "Defense Mirror",
        "u": "https://www.defensemirror.com/news/42579"
       },
@@ -13826,6 +14057,28 @@
      },
      "photo_url": "https://www.navalnews.com/wp-content/uploads/2024/06/FDF-coastal-artillery-130-TK-firing.jpg",
      "photo_outlet": "Naval News",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-22-1000"
+     ],
+     "_all_countries": [
+      "fi"
+     ],
+     "_merged_facts": [
+      "Finnish Defense Minister Antti Häkkänen authorized the procurement of Elbit Systems' ATMOS 155mm wheeled self-propelled howitzer following Ministerial Finance Committee clearance on December 17. The system was the sole candidate meeting all operational requirements to replace the Finnish Navy's legacy fixed 130mm 130 TK coastal artillery.",
+      "The Finnish Navy has authorized the procurement of Elbit Systems' ATMOS 155mm wheeled howitzers to replace its aging 130mm fixed coastal artillery systems.",
+      "The ATMOS system was selected for its mobility and operational effectiveness, mirroring its deployment in other Nordic nations like Denmark."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Finland Selects Elbit Systems' ATMOS Wheeled Howitzers for Coastal Defense",
+        "he": "פינלנד בחרה בתותחים מתנייעים ATMOS מתוצרת אלביט להגנה חופית"
+       },
+       "t": "Hartpunkt",
+       "edition": "2026-12-22-1000"
+      }
+     ],
      "geo": {
       "lat": 31.9066,
       "lng": 34.9122,
@@ -101101,6 +101354,14 @@
       {
        "t": "aero.de (DE)",
        "u": "https://www.aero.de/news-54346/Pistorius-gibt-Startschuss-fuer-neue-Heeresflugabwehr.html"
+      },
+      {
+       "t": "MSN / The National Interest",
+       "u": "https://www.msn.com/en-us/technology/aviation/rheinmetall-has-un-boxed-its-boxer-based-air-defense-system/ar-AA2jnmQD"
+      },
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/germany-boxer-iris-t-air-defense-flarakpz-rheinmetall"
       }
      ],
      "geo": {
@@ -101127,9 +101388,10 @@
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Hartpunkt",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-22-1000"
      ],
      "_all_countries": [
       "de"
@@ -101147,6 +101409,14 @@
        },
        "t": "hartpunkt (DE)",
        "edition": "2026-12-07"
+      },
+      {
+       "h": {
+        "en": "Rheinmetall Unveils Boxer-Based FlaRakPz Air Defense Vehicle",
+        "he": "ריינמטאל חשפה את רכב ההגנה האווירית FlaRakPz מבוסס ה-Boxer"
+       },
+       "t": "MSN / The National Interest",
+       "edition": "2026-12-22-1000"
       }
      ]
     },
