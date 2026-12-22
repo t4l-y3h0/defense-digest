@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-22-science",
  "dates": [
+  "2026-12-22-1400",
   "2026-12-22-1000",
   "2026-12-22-0600",
   "2026-12-22-science",
@@ -13600,6 +13601,748 @@
   }
  ],
  "digests": {
+  "2026-12-22-1400": {
+   "date": "2026-12-22",
+   "slot": "1400",
+   "wstart": "2026-12-22T08:02:00Z",
+   "wend": "2026-12-22T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Switzerland has officially contracted Rheinmetall for 32 Skyranger 35 mobile air defense systems to counter drone and cruise missile threats.",
+      "The Indian Air Force is seeking approval for a historic procurement of up to 200 Tejas Mk-2 fighter jets to modernize its frontline fleet.",
+      "The U.S. State Department approved a USD 1.3 billion sale of 16 UH-60M Black Hawk helicopters to Canada, including advanced infrared countermeasures.",
+      "German drone manufacturer Quantum Systems achieved a USD 11 billion valuation, signaling the rapid growth of AI-powered autonomous defense platforms.",
+      "Ukraine confirms the first successful combat strike using its domestically developed FP-7 tactical ballistic missile against a Russian military target."
+     ],
+     "he": [
+      "שוויץ חתמה על חוזה עם חברת ריינמטאל לאספקת 32 מערכות הגנה אווירית ניידות מסוג Skyranger 35 למענה נגד כטב״מים וטילי שיוט.",
+      "חיל האוויר ההודי פועל לקבלת אישור לרכש היסטורי של עד 200 מטוסי קרב מדגם Tejas Mk-2 לצורך מודרניזציה של מערך הקו הראשון.",
+      "מחלקת המדינה של ארה״ב אישרה מכירת 16 מסוקי בלק הוק (UH-60M) לקנדה בשווי 1.3 מיליארד דולר, כולל מערכות הגנה מתקדמות נגד איומי אינפרא-אדום.",
+      "יצרנית הכטב״מים הגרמנית קוונטום סיסטמס הגיעה לשווי שוק של 11 מיליארד דולר, נתון המעיד על הצמיחה המהירה של פלטפורמות אוטונומיות מבוססות בינה מלאכותית.",
+      "אוקראינה מאשרת תקיפה מבצעית מוצלחת ראשונה באמצעות הטיל הבליסטי הטקטי FP-7 מפיתוח עצמי נגד מטרה צבאית רוסית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED",
+      "CONFLICT"
+     ],
+     "country": "CH",
+     "countryHe": "שוויץ",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Switzerland Orders 32 Rheinmetall Skyranger 35 Mobile Air Defense Systems",
+      "he": "שוויץ הזמינה 32 מערכות הגנה אווירית ניידות Skyranger 35 מריינמטאל"
+     },
+     "s": {
+      "en": "Switzerland signed a contract for eight Skyranger 35 fire units (32 guns total) to protect critical infrastructure from drones and cruise missiles, with deliveries starting in 2028.",
+      "he": "שוויץ חתמה על חוזה לאספקת שמונה יחידות אש של מערכת Skyranger 35 (סה״כ 32 תותחים) להגנה על תשתיות קריטיות מפני כטב״מים וטילי שיוט; האספקה תחל ב-2028."
+     },
+     "what": {
+      "en": "The procurement agency armasuisse signed the contract with Rheinmetall Air Defence on December 16, 2026. Each of the eight fire units consists of four Skyranger 35 guns mounted on trucks and a command post. The system is designed to counter loitering munitions, cruise missiles, and low-flying aircraft. The package includes logistics support and an initial ammunition batch. Switzerland utilized urgent defense funds, including a CHF 250 million down-payment, to secure production slots. Full delivery is expected by early 2030.",
+      "he": "סוכנות הרכש armasuisse חתמה על החוזה עם חטיבת ההגנה האווירית של ריינמטאל ב-16 בדצמבר 2026. כל אחת משמונה יחידות האש כוללת ארבעה תותחי Skyranger 35 המותקנים על גבי משאיות ומרכז פיקוד. המערכת תוכננה ליירט חימושים משוטטים, טילי שיוט וכלי טיס הטסים בגובה נמוך. העסקה כוללת תמיכה לוגיסטית ומנה ראשונה של תחמושת. שוויץ השתמשה בתקציבי חירום ביטחוניים, כולל מקדמה של 250 מיליון פרנק שוויצרי, כדי להבטיח את מקומה בקו הייצור. האספקה המלאה צפויה להסתיים בתחילת 2030."
+     },
+     "figs": {
+      "en": "Mid-three-digit million range (Conflict: Rheinmetall cites EUR, armasuisse cites CHF); 8 fire units (32 guns); Delivery 2028-2030.",
+      "he": "טווח מאות מיליוני (קונפליקט: ריינמטאל מציינת אירו, armasuisse מציינת פרנק שוויצרי); 8 יחידות אש (32 תותחים); אספקה 2028-2030.",
+      "val": "mid-300M+ EUR/CHF",
+      "buyer": "armasuisse (Switzerland)",
+      "seller": "Rheinmetall Air Defence AG",
+      "item": "Skyranger 35 TM"
+     },
+     "why": {
+      "en": "This marks a significant shift toward mobile, gun-based C-UAS solutions for European national defense, prioritizing the protection of power plants and airfields.",
+      "he": "זוהי נקודת מפנה משמעותית לעבר פתרונות הגנה נגד כטב״מים (C-UAS) ניידים מבוססי תותחים עבור הגנה לאומית באירופה, תוך מתן עדיפות להגנה על תחנות כוח ושדות תעופה."
+     },
+     "israel": {
+      "en": "Rheinmetall's Skyranger competes in the same market segment as Israeli mobile short-range air defense solutions like Elbit's Red Sky or IAI's various C-UAS offerings.",
+      "he": "מערכת ה-Skyranger של ריינמטאל מתחרה באותו פלח שוק של פתרונות הגנה אווירית ישראליים ניידים לטווח קצר, כגון Red Sky של אלביט או פתרונות ה-C-UAS השונים של תע״א."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/rheinmetall-says-it-will-supply-switzerland-with-skyranger-35-to-counter-drones-and-cruise-missiles"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/rheinmetall-receives-contract-to-supply-skyranger-35-air-defence-systems-to-the-swiss-armed-forces-contract-value-in-the-mid-three-digit-million-euro-range"
+      },
+      {
+       "t": "Rheinmetall AG",
+       "u": "https://x.com/RheinmetallAG/status/2135292851902693609"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED/CONFLICT — Verified via cited open source(s).",
+      "he": "CONFIRMED/CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Rheinmetall-says-Switzerland-has-ordered-eight-Skyranger-35-fire-units-to-protect-against-drones-and-missiles-02.avif",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 32.09,
+      "lng": 34.9774,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "skyranger-30",
+       "name_en": "Skyranger 30 / Skynex Mobile C-UAS Air Defense",
+       "name_he": "מערכת תותח וטילי הגנה אווירית Skyranger 30 / Skynex",
+       "manufacturer": "Rheinmetall Air Defence",
+       "country": "Germany / Switzerland",
+       "category_en": "Mobile Gun-Missile Short-Range C-UAS Turret",
+       "category_he": "צריח הגנה אווירית ונגד-כטב״מים משולב תותח וטילים",
+       "specs_en": "30mmx173 KCE revolver cannon firing AHEAD programmable airburst ammunition (1,200 rpm) + 360° AESA radar + short-range SAM pod.",
+       "specs_he": "תותח 30 מ״מ בקצב אש 1,200 כדורים לדקה היורה תחמושת רסס מתוכנתת AHEAD נגד נחילי רחפנים, בשילוב מכ״ם AESA וטילי יירוט."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "Israeli Magos Systems Radar Deployed at Miami's 'Billionaire Bunker'",
+      "he": "מכ״ם של חברת מאגוס מערכות הישראלית נפרס ב-'בונקר המיליארדרים' במיאמי"
+     },
+     "s": {
+      "en": "Radar systems from Israeli company Magos Systems have been identified protecting Indian Creek island in Miami, a high-security residential enclave.",
+      "he": "מערכות מכ״ם של החברה הישראלית מאגוס מערכות זוהו כחלק ממערך ההגנה על האי אינדיאן קריק במיאמי, מתחם מגורים מאובטח במיוחד."
+     },
+     "what": {
+      "en": "Visual evidence confirms the use of Magos' high-resolution perimeter security radars to monitor the artificial island. Magos specializes in solid-state, low-power radars for civilian and critical infrastructure protection.",
+      "he": "ראיות חזותיות מאשרות את השימוש במכ״מי אבטחת היקף ברזולוציה גבוהה של מאגוס לניטור האי המלאכותי. מאגוס מתמחה במכ״מים במצב מוצק (Solid-state) ובהספק נמוך להגנה על תשתיות אזרחיות וקריטיות."
+     },
+     "figs": {
+      "en": "None disclosed.",
+      "he": "לא פורסם.",
+      "val": "None disclosed",
+      "buyer": "Indian Creek Security / Private",
+      "seller": "Magos Systems",
+      "item": "Perimeter Security Radar"
+     },
+     "why": {
+      "en": "Demonstrates the successful transition of Israeli military-grade sensor technology into the high-end global civilian security market.",
+      "he": "הדבר מדגים את המעבר המוצלח של טכנולוגיית חיישנים ישראלית ברמה צבאית לשוק האבטחה האזרחי היוקרתי בעולם."
+     },
+     "israel": {
+      "en": "Magos Systems is an Israeli firm leveraging IDF-origin expertise in radar miniaturization for global export.",
+      "he": "מאגוס מערכות היא חברה ישראלית המנצלת מומחיות שמקורה בצה״ל במזעור מכ״מים לצורך ייצוא עולמי."
+     },
+     "src": [
+      {
+       "t": "Globes EN",
+       "u": "https://en.globes.co.il/en/article-1001568158#utm_source=RSS"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797753631/shutterstock_2463592807_femvhw.jpg",
+     "photo_outlet": "Globes EN",
+     "geo": {
+      "lat": 31.9063,
+      "lng": 35.0213,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1400__a2",
+       "name_en": "Perimeter Security Radar",
+       "name_he": "Perimeter Security Radar (מכ״ם)",
+       "manufacturer": "Magos Systems",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "None disclosed.",
+       "specs_he": "לא פורסם."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Jet",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Indian Air Force Eyes Historic Order for 200 Tejas Mk-2 Fighter Jets",
+      "he": "חיל האוויר ההודי בוחן הזמנה היסטורית של 200 מטוסי קרב מדגם Tejas Mk-2"
+     },
+     "s": {
+      "en": "The IAF is preparing to seek Ministry of Defence approval for up to 200 indigenous Tejas Mk-2 aircraft to replace aging Mirage 2000 and MiG-29 fleets.",
+      "he": "חיל האוויר ההודי נערך לבקשת אישור ממשרד ההגנה לרכש של עד 200 מטוסי Tejas Mk-2 מייצור עצמי, במטרה להחליף את ציי ה-Mirage 2000 וה-MiG-29 המתיישנים."
+     },
+     "what": {
+      "en": "The Tejas Mk-2 is an evolution of the Light Combat Aircraft (LCA), featuring a more powerful GE F414 engine, increased payload capacity, and advanced indigenously developed avionics. The potential order of 200 units represents a significant scale-up from previous procurement plans, aimed at maintaining squadron strength amid regional tensions.",
+      "he": "ה-Tejas Mk-2 הוא אבולוציה של מטוס הקרב הקל (LCA), הכולל מנוע GE F414 חזק יותר, קיבולת מטען מוגדלת ואוויוניקה מתקדמת מפיתוח עצמי. ההזמנה הפוטנציאלית של 200 יחידות מהווה הגדלה משמעותית לעומת תוכניות הרכש הקודמות, ומטרתה לשמר את כוח הטייסות בצל המתיחות האזורית."
+     },
+     "figs": {
+      "en": "Up to 200 aircraft; GE F414 engine integration.",
+      "he": "עד 200 כלי טיס; שילוב מנועי GE F414.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "Hindustan Aeronautics Limited (HAL)",
+      "item": "Tejas Mk-2"
+     },
+     "why": {
+      "en": "This move underscores India's 'Atmanirbhar Bharat' (Self-Reliant India) initiative, shifting reliance away from foreign OEMs toward domestic aerospace manufacturing.",
+      "he": "מהלך זה מדגיש את יוזמת 'Atmanirbhar Bharat' (הודו בהסתמכות עצמית), המעבירה את הדגש מהסתמכות על יצרנים זרים לייצור תעופתי מקומי."
+     },
+     "israel": {
+      "en": "Israeli defense firms (IAI, Elbit, Rafael) are major suppliers of radars, EW suites, and precision munitions for the Tejas program; a 200-unit order would significantly expand their potential market share.",
+      "he": "חברות ביטחוניות ישראליות (תע״א, אלביט, רפאל) הן ספקיות מרכזיות של מכ״מים, מערכות ל״א וחימוש מדויק עבור תוכנית ה-Tejas; הזמנה של 200 יחידות תרחיב משמעותית את נתח השוק הפוטנציאלי שלהן."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/update-iaf-now-eyes-historic-order-up.html"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.6705,
+      "lng": 77.2657,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1400__b1",
+       "name_en": "Tejas Mk-2",
+       "name_he": "Tejas Mk-2 (מטוס קרב)",
+       "manufacturer": "Hindustan Aeronautics Limited (HAL)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Up to 200 aircraft; GE F414 engine integration.",
+       "specs_he": "עד 200 כלי טיס; שילוב מנועי GE F414."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "UAV/AI",
+     "typeHe": "כטב״ם/בינה מלאכותית",
+     "h": {
+      "en": "Quantum Systems Reaches $11 Billion Valuation in Series D Extension",
+      "he": "קוונטום סיסטמס (Quantum Systems) הגיעה לשווי של 11 מיליארד דולר בסבב גיוס D"
+     },
+     "s": {
+      "en": "German drone maker Quantum Systems secured additional capital at an $11 billion valuation to accelerate AI-powered autonomous multi-domain technology.",
+      "he": "יצרנית הכטב״מים הגרמנית קוונטום סיסטמס גייסה הון נוסף לפי שווי של 11 מיליארד דולר, במטרה להאיץ פיתוח טכנולוגיה אוטונומית רב-זרועית מבוססת בינה מלאכותית."
+     },
+     "what": {
+      "en": "The funding extension will support international expansion and the industrialization of software-defined, AI-powered systems for air, land, and sea. The company's core offering includes the MOSAIC UXS mission combat system, which enables faster sensor-to-shooter cycles. Quantum Systems positions itself as a 'defense neo-prime,' challenging traditional defense giants with deep-tech integration.",
+      "he": "הרחבת הגיוס תתמוך בהתרחבות בינלאומית ובתיעוש של מערכות מוגדרות תוכנה ומבוססות בינה מלאכותית לזירות האוויר, היבשה והים. היצע הליבה של החברה כולל את מערכת הקרב MOSAIC UXS, המאפשרת סגירת מעגלי חיישן-תוקף מהירים יותר. קוונטום סיסטמס ממצבת את עצמה כ-'Defense Neo-Prime', המאתגרת את ענקיות הביטחון המסורתיות באמצעות שילוב טכנולוגיה עמוקה (Deep-tech)."
+     },
+     "figs": {
+      "en": "USD 11 billion valuation; Series D funding round.",
+      "he": "שווי של 11 מיליארד דולר; סבב גיוס Series D.",
+      "val": "11B USD",
+      "buyer": "Private Investors",
+      "seller": "Quantum Systems",
+      "item": "AI-enabled autonomous systems"
+     },
+     "why": {
+      "en": "The valuation reflects the massive investor confidence in AI-driven autonomous warfare as the primary growth engine for the next generation of defense contractors.",
+      "he": "הערכת השווי משקפת את אמון המשקיעים האדיר בלוחמה אוטונומית מונעת בינה מלאכותית כמנוע הצמיחה המרכזי עבור הדור הבא של קבלנים ביטחוניים."
+     },
+     "israel": {
+      "en": "Quantum Systems' growth mirrors the trajectory of Israeli defense startups focusing on AI and autonomy, such as Shield AI (with Israeli roots) or SpearUAV, competing for global market dominance.",
+      "he": "הצמיחה של קוונטום סיסטמס משקפת את מסלולן של חברות הזנק (סטארטאפים) ביטחוניות ישראליות המתמקדות בבינה מלאכותית ואוטונומיה, דוגמת Shield AI (בעלת שורשים ישראליים) או SpearUAV, המתחרות על דומיננטיות בשוק העולמי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/german-drone-maker-quantum-systems-raises-additional-capital-at-11-billion-valuation-in-series-d-extension"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/11/Quantum-Systems-Apex-Recordhunter-sets-727-km_h-world-record-for-battery-electric-flight.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 50.6566,
+      "lng": 6.9602,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1400__b2",
+       "name_en": "AI-enabled autonomous systems",
+       "name_he": "AI-enabled autonomous systems (כטב״ם/בינה מלאכותית)",
+       "manufacturer": "Quantum Systems",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "USD 11 billion valuation; Series D funding round.",
+       "specs_he": "שווי של 11 מיליארד דולר; סבב גיוס Series D."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Helicopter",
+     "typeHe": "מסוקים",
+     "h": {
+      "en": "U.S. Approves USD 1.3 Billion Black Hawk Sale to Canada",
+      "he": "ארה״ב אישרה מכירת מסוקי בלק הוק לקנדה בשווי 1.3 מיליארד דולר"
+     },
+     "s": {
+      "en": "The U.S. State Department cleared the sale of 16 UH-60M Black Hawk helicopters and advanced defensive suites to Canada for an estimated USD 1.3 billion.",
+      "he": "מחלקת המדינה של ארה״ב אישרה מכירה של 16 מסוקי UH-60M בלק הוק וחליפות הגנה מתקדמות לקנדה בשווי מוערך של 1.3 מיליארד דולר."
+     },
+     "what": {
+      "en": "The package includes 16 UH-60M helicopters, 38 T700-GE-701D engines, and a comprehensive defensive suite: 20 AN/AAR-57(V)3 Counter Missile Warning Systems, 20 Common Infrared Countermeasures (CIRCM) systems, and 20 AN/APR-39E(V)2 Radar Warning Receivers. The aircraft will support Canada's special operations forces. Lockheed Martin Sikorsky is the principal contractor.",
+      "he": "החבילה כוללת 16 מסוקי UH-60M, 38 מנועי T700-GE-701D, וחליפת הגנה מקיפה: 20 מערכות התרעת טילים AN/AAR-57(V)3, 20 מערכות הגנה בתת-אדום (CIRCM), ו-20 מקלטי התרעת מכ״ם AN/APR-39E(V)2. המסוקים יתמכו בכוחות המבצעים המיוחדים של קנדה. לוקהיד מרטין סיקורסקי היא הקבלן הראשי."
+     },
+     "figs": {
+      "en": "USD 1.3 billion (approx. CAD 1.8 billion); 16 UH-60M helicopters; 38 engines.",
+      "he": "1.3 מיליארד דולר (כ-1.8 מיליארד דולר קנדי); 16 מסוקי UH-60M; 38 מנועים.",
+      "val": "1.3B USD",
+      "buyer": "Government of Canada",
+      "seller": "Lockheed Martin Sikorsky",
+      "item": "UH-60M Black Hawk"
+     },
+     "why": {
+      "en": "This procurement significantly upgrades Canada's tactical transport and special ops insertion capabilities with modern, survivable platforms.",
+      "he": "רכש זה משדרג משמעותית את יכולות התובלה הטקטית והחדרת הכוחות המיוחדים של קנדה באמצעות פלטפורמות מודרניות בעלות שרידות גבוהה."
+     },
+     "israel": {
+      "en": "The UH-60M is the same advanced variant operated by the IAF (Yanshuf); Israeli firms often provide secondary systems or maintenance for global Black Hawk fleets.",
+      "he": "ה-UH-60M הוא הדגם המתקדם המופעל גם על ידי חיל האוויר הישראלי (ינשוף); חברות ישראליות מספקות לעיתים קרובות מערכות משניות או שירותי תחזוקה לציי בלק הוק ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42586"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/max1200_1797918203.jpg",
+     "photo_outlet": "Defense Mirror",
+     "geo": {
+      "lat": 32.2523,
+      "lng": 34.9117,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1400__b3",
+       "name_en": "UH-60M Black Hawk",
+       "name_he": "UH-60M Black Hawk (מסוקים)",
+       "manufacturer": "Lockheed Martin Sikorsky",
+       "country": "CA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "USD 1.3 billion (approx. CAD 1.8 billion); 16 UH-60M helicopters; 38 engines.",
+       "specs_he": "1.3 מיליארד דולר (כ-1.8 מיליארד דולר קנדי); 16 מסוקי UH-60M; 38 מנועים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Ballistic Missile",
+     "typeHe": "טיל בליסטי",
+     "h": {
+      "en": "Ukraine Executes First Successful Combat Strike with Indigenous FP-7 Ballistic Missile",
+      "he": "אוקראינה ביצעה תקיפה מבצעית מוצלחת ראשונה עם הטיל הבליסטי המקומי FP-7"
+     },
+     "s": {
+      "en": "President Zelenskyy confirmed the first 100% effective hit by the domestically produced FP-7 ballistic missile against a Russian military facility.",
+      "he": "הנשיא זלנסקי אישר פגיעה מוצלחת ראשונה של הטיל הבליסטי FP-7 מייצור עצמי במתקן צבאי רוסי, ופרסם תיעוד של התקיפה."
+     },
+     "what": {
+      "en": "The FP-7 is a tactical ballistic missile developed by Ukraine's defense industry. President Zelenskyy released video footage of the strike, thanking the developers and manufacturers for achieving a fully successful operational hit. This follows previous reports of the missile's first combat use, now validated with a confirmed target destruction. The missile is part of Ukraine's 'Fire Point' program aimed at reducing reliance on Western long-range munitions for strikes deep behind enemy lines.",
+      "he": "ה-FP-7 הוא טיל בליסטי טקטי שפותח על ידי התעשייה הביטחונית האוקראינית. הנשיא זלנסקי פרסם תיעוד וידאו של התקיפה והודה למפתחים וליצרנים על השגת פגיעה מבצעית מוצלחת. זהו המשך לדיווחים קודמים על שימוש קרבי ראשון בטיל, שכעת מתוקף עם השמדת מטרה מאושרת. הטיל הוא חלק מתוכנית 'Fire Point' האוקראינית שמטרתה לצמצם את התלות בחימוש מערבי ארוך טווח לתקיפות בעומק שטח האויב."
+     },
+     "figs": {
+      "en": "Quantity: 1 confirmed successful strike; Range/Payload: Not disclosed; Program: Fire Point.",
+      "he": "כמות: תקיפה מוצלחת אחת מאושרת; טווח/רש״ק: לא פורסם; תוכנית: Fire Point.",
+      "val": null,
+      "buyer": "Ukraine",
+      "seller": "Ukrainian Defense Industry",
+      "item": "FP-7 Ballistic Missile"
+     },
+     "why": {
+      "en": "Represents a major milestone in Ukraine's strategic autonomy, providing a domestic long-range strike capability that is not subject to Western usage restrictions on Russian territory.",
+      "he": "מהלך זה מהווה אבן דרך משמעותית באוטונומיה האסטרטגית של אוקראינה, ומספק יכולת תקיפה ארוכת טווח מקומית שאינה כפופה למגבלות השימוש המערביות בשטח רוסיה."
+     },
+     "israel": {
+      "en": "Demonstrates the rapid maturation of tactical ballistic missile technology in high-intensity conflict zones, a trend monitored by Israeli intelligence regarding regional proliferation.",
+      "he": "האירוע מדגים את ההבשלה המהירה של טכנולוגיית טילים בליסטיים טקטיים באזורי סכסוך בעצימות גבוהה, מגמה המנוטרת על ידי המודיעין הישראלי בהקשר של תפוצה אזורית."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4197794-zelensky-ukraine-uses-fp7-ballistic-missile-for-first-time-to-strike-russian-target.html"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/fp-7-in-action-zelensky-shows-footage-of-russian-target-being-hit-by-ballistic-missile-for-the-first-time"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797930151-806.png",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.4213,
+      "lng": 30.5458,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1400__c1",
+       "name_en": "FP-7 Ballistic Missile",
+       "name_he": "FP-7 Ballistic Missile (טיל בליסטי)",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Quantity: 1 confirmed successful strike; Range/Payload: Not disclosed; Program: Fire Point.",
+       "specs_he": "כמות: תקיפה מוצלחת אחת מאושרת; טווח/רש״ק: לא פורסם; תוכנית: Fire Point."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Main Battle Tank",
+     "typeHe": "טנק מערכה",
+     "h": {
+      "en": "Germany Orders 75 Additional Leopard 2 A8 Tanks Equipped with Trophy APS",
+      "he": "גרמניה הזמינה 75 טנקי לאופרד 2 A8 נוספים המצוידים במערכת 'מעיל רוח'"
+     },
+     "s": {
+      "en": "The German Bundeswehr exercised a call-off option for 75 Leopard 2 A8 tanks from KNDS Deutschland in a deal valued at approximately EUR 2 billion.",
+      "he": "הבונדסוור הגרמני מימש אופציית רכש ל-75 טנקי לאופרד 2 A8 מחברת KNDS Deutschland בעסקה ששוויה נאמד בכ-2 מיליארד אירו."
+     },
+     "what": {
+      "en": "The procurement includes 75 Leopard 2 A8 main battle tanks, the latest variant featuring the Israeli-made Trophy Active Protection System (APS) to defeat incoming anti-tank guided missiles and RPGs. The contract covers the full system package: tanks, training, simulators, spare parts, and logistical support. The Leopard 2 A8 also features improved passive protection and advanced sensors, serving as the backbone for European armored forces.",
+      "he": "הרכש כולל 75 טנקי מערכה לאופרד 2 A8, הגרסה החדישה ביותר הכוללת את מערכת ההגנה האקטיבית הישראלית 'מעיל רוח' (Trophy) ליירוט טילי נ״ט ורקטות RPG. החוזה כולל חבילת מערכת מלאה: טנקים, הכשרות, סימולטורים, חלקי חילוף ותמיכה לוגיסטית. הלאופרד 2 A8 כולל גם מיגון פסיבי משופר וחיישנים מתקדמים, ומשמש כעמוד השדרה של כוחות השריון באירופה."
+     },
+     "figs": {
+      "en": "Value: ~EUR 2 billion; Quantity: 75 tanks; Delivery: Commencing post-2026; Protection: Trophy APS.",
+      "he": "שווי: כ-2 מיליארד אירו; כמות: 75 טנקים; אספקה: החל מפוסט-2026; הגנה: מערכת 'מעיל רוח'.",
+      "val": "2000000000 EUR",
+      "buyer": "German Bundeswehr (BAAINBw)",
+      "seller": "KNDS Deutschland",
+      "item": "Leopard 2 A8 Main Battle Tanks"
+     },
+     "why": {
+      "en": "Strengthens Germany's heavy armored capabilities and standardizes the Leopard 2 A8 as the primary platform for NATO's continental defense.",
+      "he": "המהלך מחזק את יכולות השריון הכבד של גרמניה ומבסס את הלאופרד 2 A8 כפלטפורמה העיקרית להגנה היבשתית של נאט״ו."
+     },
+     "israel": {
+      "en": "Directly benefits Israeli defense industry as the Leopard 2 A8 integrates Rafael's Trophy APS as a standard component.",
+      "he": "מדובר בתועלת ישירה לתעשייה הביטחונית הישראלית, שכן הלאופרד 2 A8 משלב את מערכת 'מעיל רוח' של רפאל כרכיב סטנדרטי."
+     },
+     "src": [
+      {
+       "t": "Hartpunkt",
+       "u": "https://www.hartpunkt.de/bundeswehr-bestellt-weitere-kampfpanzer-leopard-2-a8-bei-knds-deutschland"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/bundeswehr-orders-additional-leopard-2-a8-main-battle-tanks"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/05/Kampfpanzer-Leopard-2-A8_Bild_Bundesewehr_Jana-Neumann.jpg",
+     "photo_outlet": "Hartpunkt",
+     "geo": {
+      "lat": 50.71,
+      "lng": 6.8742,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "trophy-aps",
+       "name_en": "Trophy / Iron Fist Active Protection System (APS)",
+       "name_he": "מערכת הגנה אקטיבית לרק״ם (מעיל רוח / חץ דורבן)",
+       "manufacturer": "Rafael / Elbit Systems",
+       "country": "Israel",
+       "category_en": "Hard-Kill Armored Vehicle Active Protection & C-UAS",
+       "category_he": "מערכת הגנה אקטיבית (Hard-Kill) לטנקים ונגמ״שים",
+       "specs_en": "360-degree 4-panel AESA radar coverage with instantaneous MEFP / blast interceptor neutralizing ATGMs, RPGs, and top-attack FPV drones.",
+       "specs_he": "כיסוי מכ״ם AESA היקפי 360 מעלות ויירוט פיזי מיידי של טילי נ״ט, רקטות RPG ורחפני FPV תוקפים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Naval VLS",
+     "typeHe": "מערכת שיגור אנכית",
+     "h": {
+      "en": "U.S. Approves USD 115 Million Sale of Mk 41 VLS to United Kingdom",
+      "he": "ארה״ב אישרה מכירת מערכות שיגור Mk 41 לבריטניה בשווי 115 מיליון דולר."
+     },
+     "s": {
+      "en": "The U.S. State Department greenlit the sale of 10 Mark 41 Vertical Launching Systems to the UK for integration into Type 26 and Type 31 frigates.",
+      "he": "מחלקת המדינה של ארה״ב אישרה מכירת 10 מערכות שיגור אנכיות (VLS) מדגם Mark 41 לבריטניה, לצורך שילובן בפריגטות מסוג Type 26 ו-Type 31."
+     },
+     "what": {
+      "en": "The proposed Foreign Military Sale (FMS) includes 10 Mk 41 VLS units, technical assistance, spares, and software support. The Mk 41 is a multi-missile launcher capable of firing air-defense, anti-surface, anti-submarine, and land-attack missiles (such as Tomahawk or CAMM). This will provide the Royal Navy's future frigate fleet with significantly broader weapon integration options compared to existing systems like the Sylver A50.",
+      "he": "עסקת המכירה הצבאית (FMS) המוצעת כוללת 10 יחידות Mk 41 VLS, סיוע טכני, חלקי חילוף ותמיכת תוכנה. ה-Mk 41 הוא משגר רב-טילים המסוגל לשגר טילי הגנה אווירית, טילי נגד ספינות, טילי נגד צוללות וטילי תקיפה קרקעית (כגון טומהוק או CAMM). המערכת תספק לצי הפריגטות העתידי של הצי המלכותי אפשרויות שילוב חימוש רחבות משמעותית בהשוואה למערכות קיימות כמו ה-Sylver A50."
+     },
+     "figs": {
+      "en": "Value: USD 115 million; Quantity: 10 VLS units; Principal Contractor: Lockheed Martin.",
+      "he": "שווי: 115 מיליון דולר; כמות: 10 יחידות VLS; קבלן ראשי: לוקהיד מרטין.",
+      "val": "115000000 USD",
+      "buyer": "United Kingdom Royal Navy",
+      "seller": "Lockheed Martin (via US Government)",
+      "item": "Mark 41 Vertical Launching Systems (VLS)"
+     },
+     "why": {
+      "en": "Standardizes the Royal Navy's strike capability with US and NATO allies, enabling the use of a wider array of standardized munitions.",
+      "he": "המהלך מבצע סטנדרטיזציה של יכולת התקיפה של הצי המלכותי עם בעלות הברית בארה״ב ובנאט״ו, ומאפשר שימוש במגוון רחב יותר של תחמושת סטנדרטית."
+     },
+     "israel": {
+      "en": "The Mk 41 is a global standard for naval vertical launch; its adoption by the UK reinforces the dominance of this architecture in Western naval design.",
+      "he": "ה-Mk 41 הוא תקן עולמי לשיגור אנכי ימי; אימוצו על ידי בריטניה מחזק את הדומיננטיות של ארכיטקטורה זו בתכנון ימי מערבי."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/britain-cleared-for-new-mk41-missile-launchers-for-warships"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42588"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/7277584-1024x578-1.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 51.6096,
+      "lng": -0.2959,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1400__d1",
+       "name_en": "Mark 41 Vertical Launching Systems (VLS)",
+       "name_he": "Mark 41 Vertical Launching Systems (VLS) (מערכת שיגור אנכית)",
+       "manufacturer": "Lockheed Martin (via US Government)",
+       "country": "GB",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Value: USD 115 million; Quantity: 10 VLS units; Principal Contractor: Lockheed Martin.",
+       "specs_he": "שווי: 115 מיליון דולר; כמות: 10 יחידות VLS; קבלן ראשי: לוקהיד מרטין."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-22-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Rheinmetall-says-Switzerland-has-ordered-eight-Skyranger-35-fire-units-to-protect-against-drones-and-missiles-02.avif",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Switzerland has ordered eight Skyranger 35 air defence fire units from Rheinmetall and is using money set aside for urgent defence purchases to pay part of the bill up front. The truck-mounted systems will guard sites such as power plants, airfields and military logistics centres against attack drones, cruise missiles and other threats from the air.",
+     "caption_he": "שוויץ הזמינה 32 מערכות הגנה אווירית ניידות Skyranger 35 מריינמטאל",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rheinmetall Skyranger 35 mobile air defense system",
+     "context_reason": "The image depicts the exact military hardware (Skyranger 35) described in the headline and summary.",
+     "dimensions": "981x550",
+     "local_src": "img/2026-12-22-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797753631/shutterstock_2463592807_femvhw.jpg",
+     "outlet": "Globes EN",
+     "caption_en": "Israel’s Magos Systems secures Miami’s ‘Billionaire Bunker’",
+     "caption_he": "מכ״ם של חברת מאגוס מערכות הישראלית נפרס ב-'בונקר המיליארדרים' במיאמי",
+     "credit_en": "Photo via Globes EN",
+     "credit_he": "תמונה דרך Globes EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial view of Indian Creek island residential properties",
+     "context_reason": "The image depicts the specific location mentioned in the story ('Billionaire Bunker' / Indian Creek island) where the security technology is deployed.",
+     "dimensions": "800x392",
+     "local_src": "img/2026-12-22-1400/A2.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/11/Quantum-Systems-Apex-Recordhunter-sets-727-km_h-world-record-for-battery-electric-flight.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "German drone maker Quantum Systems raises additional capital at $11 billion valuation in Series D extension",
+     "caption_he": "קוונטום סיסטמס (Quantum Systems) הגיעה לשווי של 11 מיליארד דולר בסבב גיוס D",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Quantum Systems Apex Recordhunter drone",
+     "context_reason": "The image depicts a specific drone platform developed by Quantum Systems, directly illustrating the company's technology mentioned in the article.",
+     "dimensions": "1200x815",
+     "local_src": "img/2026-12-22-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://defensemirror.com/uploads//news/big/max1200_1797918203.jpg",
+     "outlet": "Defense Mirror",
+     "caption_en": "U.S. Approves Potential $1.375B Military Sales to Canada, Including Black Hawk Helicopters",
+     "caption_he": "ארה״ב אישרה מכירת מסוקי בלק הוק לקנדה בשווי 1.3 מיליארד דולר",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "u.s. approves potential $1.375b military sales to canada, including black hawk helicopters",
+     "context_reason": "Article photo matched keywords: helicopters, black, hawk, approves",
+     "dimensions": "640x427",
+     "local_src": "img/2026-12-22-1400/B3.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797930151-806.png",
+     "outlet": "Ukrinform",
+     "caption_en": "Zelensky: Ukraine uses FP-7 ballistic missile for first time to strike Russian target",
+     "caption_he": "אוקראינה ביצעה תקיפה מבצעית מוצלחת ראשונה עם הטיל הבליסטי המקומי FP-7",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "ballistic missile launch",
+     "context_reason": "The image depicts a missile launch, which directly illustrates the subject matter of a successful ballistic missile strike.",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-22-1400/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.hartpunkt.de/wp-content/uploads/2026/05/Kampfpanzer-Leopard-2-A8_Bild_Bundesewehr_Jana-Neumann.jpg",
+     "outlet": "Hartpunkt",
+     "caption_en": "Bundeswehr bestellt weitere Kampfpanzer Leopard 2 A8 bei KNDS Deutschland",
+     "caption_he": "גרמניה הזמינה 75 טנקי לאופרד 2 A8 נוספים המצוידים במערכת 'מעיל רוח'",
+     "credit_en": "Photo via Hartpunkt",
+     "credit_he": "תמונה דרך Hartpunkt",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Leopard 2 A8 main battle tank",
+     "context_reason": "The image depicts a Leopard 2 A8 main battle tank, which is the exact subject of the news article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-22-1400/C2.jpg"
+    },
+    "D1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/7277584-1024x578-1.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Britain cleared for new MK41 missile launchers for warships",
+     "caption_he": "ארה״ב אישרה מכירת מערכות שיגור Mk 41 לבריטניה בשווי 115 מיליון דולר.",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Missile launch from a ship-based Vertical Launching System (VLS)",
+     "context_reason": "The image depicts a missile being fired from a vertical launching system on a naval vessel, which directly illustrates the Mk 41 VLS technology discussed in the article.",
+     "dimensions": "1280x724",
+     "local_src": "img/2026-12-22-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-22-1000": {
    "date": "2026-12-22",
    "slot": "1000",
@@ -26040,6 +26783,14 @@
      },
      "src": [
       {
+       "t": "finanzen.at",
+       "u": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-aktie-schwachelt-munitions-deal-mit-der-bundeswehr-nach-hensoldt-renk-und-tkms-fester-1036847121"
+      },
+      {
+       "t": "MSN / Finanzen.net",
+       "u": "https://www.msn.com/de-de/nachrichten/other/rheinmetall-aktie-rot-bundeswehr-rahmenvereinbarung-hensoldt-renk-und-tkms-uneins/ar-AA2jSBIo"
+      },
+      {
        "t": "Rheinmetall AG",
        "u": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-framework-agreement-for-the-series-production-of-the-rheinmetall-smart-155"
       }
@@ -26060,6 +26811,28 @@
      },
      "photo_url": "https://pbs.twimg.com/media/HZ0DPtGXYAAmGy9.jpg",
      "photo_outlet": "Rheinmetall AG",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-22-1400"
+     ],
+     "_all_countries": [
+      "de"
+     ],
+     "_merged_facts": [
+      "The German Bundeswehr has secured a framework agreement for the series production of SMArt155 sensor-fuzed artillery shells.",
+      "Germany signed a framework agreement with GIWS for the mass production of SMArt155 sensor-fuzed artillery shells, with a potential value in the high single-digit billions of euros.",
+      "The contract was signed with GIWS (a joint venture of Rheinmetall and Diehl Defence). It establishes a framework for the serial production of SMArt155 (Sensor-fuzed Munition for Artillery 155mm). An initial call-off worth several hundred million euros has been"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Rheinmetall and Diehl Secure Multi-Billion Euro Framework for SMArt155 Smart Munitions",
+        "he": "ריינמטאל ודיל הבטיחו הסכם מסגרת במיליארדי אירו לאספקת תחמושת חכמה מסוג SMArt155."
+       },
+       "t": "finanzen.at",
+       "edition": "2026-12-22-1400"
+      }
+     ],
      "geo": {
       "lat": 50.5374,
       "lng": 7.3138,
