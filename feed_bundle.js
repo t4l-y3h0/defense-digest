@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-21-2200",
+ "updated_at": "2026-12-22-0600",
  "dates": [
+  "2026-12-22-0600",
   "2026-12-21-2200",
   "2026-12-21-1800",
   "2026-12-21-1400",
@@ -13597,6 +13598,498 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-22-0600": {
+   "date": "2026-12-22",
+   "slot": "0600",
+   "wstart": "2026-12-21T20:03:00Z",
+   "wend": "2026-12-22T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Lockheed Martin rolls out Singapore’s first F-35B STOVL stealth fighter at Fort Worth, Texas, the first of 20 fifth-generation jets ordered to replace the RSAF F-16 fleet.",
+      "The Indian Air Force awards a USD 14 million contract to domestic startup Threye Interactive for Mirage 2000 part-task combat and tactical radar simulators.",
+      "Former U.S. Air Force Secretary Frank Kendall categorizes the B-21 Raider as a 'medium-range' bomber and calls for expanding procurement well beyond the planned 100 airframes ahead of 2027 fielding.",
+      "Finland has officially selected Elbit Systems' ATMOS 155mm wheeled self-propelled howitzer to modernize its coastal artillery and replace legacy fixed 130mm batteries.",
+      "Ukrainian manufacturer Fire Point unveiled dedicated cutting-charge warheads on its FP-1/2 one-way attack drones engineered specifically to sever reinforced concrete and steel bridge spans."
+     ],
+     "he": [
+      "לוקהיד מרטין גללה את מטוס ה-F-35B החמקן הראשון של סינגפור במפעלה בפורט וורת׳, טקסס; זהו המטוס הראשון מתוך 20 מטוסי דור חמישי שהוזמנו להחלפת צי מטוסי ה-F-16 של חיל האוויר הסינגפורי.",
+      "חיל האוויר ההודי העניק חוזה בשווי 14 מיליון דולר לחברת ההזנק הביטחונית המקומית Threye Interactive לפיתוח מאמני משימה טקטיים למטוסי מיראז׳ 2000.",
+      "מזכיר חיל האוויר האמריקאי לשעבר, פרנק קנדל, הגדיר את ה-B-21 ריידר כ״מפציץ לטווח בינוני״ וקרא להרחיב את הרכש מעבר ל-100 המטוסים המתוכננים לקראת הגעה לכשירות מבצעית ראשונית (IOC) ב-2027.",
+      "פינלנד בחרה רשמית בתותח המתנייע 155 מ״מ ATMOS מתוצרת אלביט מערכות למודרניזציה של מערך הארטילריה החופית שלה ולהחלפת סוללות ה-130 מ״מ המיושנות.",
+      "יצרנית הנשק האוקראינית Fire Point חשפה ראשי קרב ייעודיים לחיתוך בטון ופלדה עבור חימוש משוטט מסדרת FP-1/2, שתוכננו במיוחד לפגיעה במבני גשרים מחוזקים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Flight Simulation / Training",
+     "typeHe": "מאמני טיסה והדרכה",
+     "h": {
+      "en": "Indian Air Force Awards USD 14 Million Simulator Contract to Startup Threye for Mirage 2000 Fleet",
+      "he": "חיל האוויר ההודי העניק חוזה מאמנים בשווי 14 מיליון דולר לחברת ההזנק Threye למערך מטוסי המיראז׳ 2000"
+     },
+     "s": {
+      "en": "The Indian Air Force signed a USD 14 million (INR 135 crore) contract with domestic defense startup Threye Interactive to develop part-task simulators for its Mirage 2000 fighter fleet. The simulators will train pilots in high-stress tactical operations, including radar target acquisition, weapon delivery, and Large Force Employment combat drills without burning airframe flight hours.",
+      "he": "חיל האוויר ההודי חתם על חוזה בשווי 14 מיליון דולר (135 קרוֹר רופי) עם חברת ההזנק הביטחונית המקומית Threye Interactive לפיתוח מאמני משימה ייעודיים לצי מטוסי המיראז׳ 2000. המאמנים יאפשרו תרגול נוהלי קרב מורכבים, הפעלת מכ״ם, שיגור חימושים ואימוני מבנה מרובה-מטוסים מבלי לשחוק שעות טיסה במטוסים המבצעיים."
+     },
+     "what": {
+      "en": "The Indian Air Force contracted Threye Interactive, a subsidiary of Indian autonomous systems firm NewSpace Research & Technologies, to build specialized part-task simulators for the service's Dassault Mirage 2000 fleet. Unlike full-mission simulators that replicate standard flight regimes from takeoff to landing, part-task simulators isolate critical combat procedures—such as radar target classification, electronic warfare response, weapon release algorithms, and large force tactical coordination—allowing pilots to execute high-repetition scenarios and immediate post-run review without expending airframe fatigue life or aviation fuel.",
+      "he": "חיל האוויר ההודי התקשר עם חברת Threye Interactive, חברת-בת של חברת המערכות האוטונומיות ההודית NewSpace Research & Technologies, לפיתוח מאמני משימה ייעודיים למערך מטוסי הדאסו מיראז׳ 2000. בניגוד למאמני טיסה מלאים המדמים טיסה שגרתית מהמראה ועד נחיתה, מאמני משימה מתמקדים ברכיבים טקטיים קריטיים — הפעלת מכ״ם, סיווג מטרות, התמודדות עם איומי לוחמה אלקטרונית, אלגוריתמי שיגור חימוש וניהול קרבות מרובי-משתתפים — ומאפשרים חזרות ותרגול אינטנסיבי תוך חיסכון בשעות טיסה ושחיקת שלדת המטוסים הוותיקים."
+     },
+     "figs": {
+      "en": "Contract value: USD 14 million (INR 135 crore); Target fleet: IAF Mirage 2000 multirole fighters; Primary application: Part-task mission and Large Force Employment (LFE) simulation.",
+      "he": "שווי חוזה: 14 מיליון דולר (135 קרוֹר רופי); מערך יעד: מטוסי מיראז׳ 2000 של חיל האוויר ההודי; ייעוד מרכזי: סימולציית משימה ותרגול מבנים טקטיים נרחבים.",
+      "val": "USD 14 million (INR 135 crore)",
+      "buyer": "Indian Air Force (IAF)",
+      "seller": "Threye Interactive (subsidiary of NewSpace Research & Technologies)",
+      "item": "Mirage 2000 part-task combat training simulators"
+     },
+     "why": {
+      "en": "The award highlights the Indian military's increasing confidence in indigenous deep-tech defense startups for mission-critical combat readiness programs under the 'Make in India' initiative, while preserving airframe life on legacy frontline fighter fleets undergoing intensive operational deployments.",
+      "he": "החוזה מדגים את העלייה באמון שמערכת הביטחון ההודית רוחשת לחברות הזנק טכנולוגיות מקומיות במסגרת מדיניות 'Make in India', לצד מתן מענה מבצעי לשימור שעות טיסה בצי מטוסי קרב וותיק שנמצא בכוננות מבצעית אינטנסיבית."
+     },
+     "israel": {
+      "en": "Indian Mirage 2000 fighters are heavily integrated with Israeli avionics, Litening targeting pods, and precision-guided weapons (such as Rafael Spice 2000 kits used in the Balakot strike). Modernizing tactical training on these aircraft directly supports the operational deployment of Israeli-supplied airborne systems.",
+      "he": "מטוסי המיראז׳ 2000 של הודו משלבים מערכות אוויוניקה ישראליות, פודי ניווט וציון מסוג 'לייטנינג' וחימושים מונחי-דיוק (דוגמת ערכות Spice 2000 מתוצרת רפאל). שדרוג מערך ההדרכה והמאמנים למטוסים אלה תומך ישירות בהפעלה המבצעית של המערכות הישראליות המותקנות עליהם."
+     },
+     "src": [
+      {
+       "t": "Livefist",
+       "u": "https://www.livefistdefence.com/indian-startup-wins-14m-iaf-deal-for-mirage-simulators"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.livefistdefence.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-26-at-6.28.45-PM.jpeg",
+     "photo_outlet": "Livefist",
+     "geo": {
+      "lat": 28.4633,
+      "lng": 77.066,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-0600__b2",
+       "name_en": "Mirage 2000 part-task combat training simulators",
+       "name_he": "Mirage 2000 part-task combat training simulators (מאמני טיסה והדרכה)",
+       "manufacturer": "Threye Interactive (subsidiary of NewSpace Research & Technologies)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Contract value: USD 14 million (INR 135 crore); Target fleet: IAF Mirage 2000 multirole fighters; Primary application: Part-task mission and Large Force Employment (LFE) simulation.",
+       "specs_he": "שווי חוזה: 14 מיליון דולר (135 קרוֹר רופי); מערך יעד: מטוסי מיראז׳ 2000 של חיל האוויר ההודי; ייעוד מרכזי: סימולציית משימה ותרגול מבנים טקטיים נרחבים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Strategic Bomber",
+     "typeHe": "מפציץ אסטרטגי חמקן",
+     "h": {
+      "en": "Former Air Force Secretary Defines B-21 Raider as 'Medium-Range' Bomber, Urges Fleet Expansion Beyond 100",
+      "he": "מזכיר חיל האוויר האמריקאי לשעבר מגדיר את ה-B-21 ריידר כ'מפציץ לטווח בינוני' וקורא להרחיב את הצי מעבר ל-100 מטוסים"
+     },
+     "s": {
+      "en": "In a detailed technical assessment, former U.S. Air Force Secretary Frank Kendall revealed the B-21 Raider was engineered as a 'medium-range' bomber derived from the canceled Next-Generation Bomber program rather than a true intercontinental platform. Kendall advocated expanding USAF procurement substantially past the current 100-aircraft program of record ahead of its projected 2027 initial fielding.",
+      "he": "בהערכה טכנית מפורטת, חשף מזכיר חיל האוויר האמריקאי לשעבר, פרנק קנדל, כי מפציץ ה-B-21 ריידר תוכנן כ'מפציץ לטווח בינוני' על בסיס לקחי פרויקט המפציץ הבין-יבשתי שבוטל, ולא כפלטפורמה בין-יבשתית מלאה. קנדל קרא לחיל האוויר להגדיל את היקף ההצטיידות באופן ניכר מעבר ל-100 המטוסים המתוכננים לקראת כניסתו לשירות מבצעי ב-2027."
+     },
+     "what": {
+      "en": "Former Air Force Secretary Frank Kendall addressed the operational design envelope of the Northrop Grumman B-21 Raider, clarifying that the stealth flying wing is fundamentally a medium-range penetrating strike platform. The design originated after former Defense Secretary Robert Gates terminated the expensive 2018 Next-Generation Bomber (NGB) program, which had sought unrefueled intercontinental endurance. Kendall emphasized that while the B-21 incorporates cutting-edge broadband low observability and digital mission systems, its range requires dedicated tanker support for deep theater penetration, underscoring why the service should aggressively budget for more than the currently mandated 100 aircraft to support dual-theater deterrence against China and Russia.",
+      "he": "מזכיר חיל האוויר של ארה״ב לשעבר, פרנק קנדל, התייחס למעטפת התכנון המבצעי של מפציץ ה-B-21 ריידר מתוצרת נורת׳רופ גרומן, והבהיר כי תצורת הכנף המעופפת החמקנית נבנתה במקורה כפלטפורמת חדירה לטווח בינוני. התכנון נולד לאחר שמזכיר ההגנה לשעבר רוברט גייטס ביטל את תוכנית המפציץ הבין-יבשתי (NGB) ב-2018, ששאפה לטווח בין-יבשתי ללא תדלוק. קנדל הדגיש כי חרף יכולות החמקנות רחבות-הספקטרום ומערכות המשימה הדיגיטליות, טווח הפעולה מחייב תמיכת מטוסי תדלוק לחדירה עמוקה, ולכן על החיל להגדיל את היקף הרכש הרבה מעבר ל-100 המטוסים המתוכננים כדי לעמוד בדרישות ההרתעה בשתי חזיתות מול סין ורוסיה."
+     },
+     "figs": {
+      "en": "Program of record: 100 B-21 aircraft; Initial operational fielding target: 2027; Flight-test status: Active pre-fielding flight test program.",
+      "he": "תוכנית רכש רשמית נוכחית: 100 מטוסי B-21; יעד מבצעיות ראשוני: 2027; סטטוס ניסויים: ניסויי טיסה מתקדמים לקראת מסירה ראשונה.",
+      "val": "None disclosed",
+      "buyer": "United States Air Force (USAF)",
+      "seller": "Northrop Grumman",
+      "item": "B-21 Raider stealth bomber"
+     },
+     "why": {
+      "en": "Kendall's technical classification highlights the structural operational dependency of next-generation U.S. long-range strike architectures on aerial refueling assets and standoff weapon pairing in the Indo-Pacific theater, reinforcing growing congressional momentum to expand procurement quotas to ensure sufficient mass against peer adversaries.",
+      "he": "סיווגו המקצועי של קנדל חושף את התלות המבצעית המובנית של מערך התקיפה ארוכת-הטווח האמריקאי במטוסי תדלוק אווירי ובחימושים מנגד (Standoff) בזירת הודו-פסיפיק, ומחזק את הלחץ הגובר בקונגרס להרחיב את יעדי הרכש כדי לבסס מסה קריטית מול מעצמות יריבות."
+     },
+     "israel": {
+      "en": "The technical architecture, low-observable shaping, and long-range penetrating strike doctrine of the B-21 serve as foundational references for Israeli strategic planners assessing long-range deep strike options and aerial tanker coordination against fortified, heavily defended nuclear infrastructure in Iran.",
+      "he": "התפיסה המבצעית, שיטות החמקנות המתקדמות ותורת הלחימה של חדירה עמוקה המגולמות ב-B-21 מהוות מוקד עניין עבור מתכנני המבצעים האסטרטגיים בצה״ל, בבואם לבחון תרחישי תקיפה מורכבים וארוכי-טווח מול אתרי גרעין מבוצרים ומוגנים באיראן."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/B21-refueling-copy.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.9818,
+      "lng": -76.9454,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-0600__b3",
+       "name_en": "B-21 Raider stealth bomber",
+       "name_he": "B-21 Raider stealth bomber (מפציץ אסטרטגי חמקן)",
+       "manufacturer": "Northrop Grumman",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Program of record: 100 B-21 aircraft; Initial operational fielding target: 2027; Flight-test status: Active pre-fielding flight test program.",
+       "specs_he": "תוכנית רכש רשמית נוכחית: 100 מטוסי B-21; יעד מבצעיות ראשוני: 2027; סטטוס ניסויים: ניסויי טיסה מתקדמים לקראת מסירה ראשונה."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Artillery",
+     "typeHe": "ארטילריה שפתית",
+     "h": {
+      "en": "Finland Selects Elbit Systems' ATMOS 155mm Wheeled Howitzer for Coastal Defense",
+      "he": "פינלנד בחרה בתותח המתנייע 155 מ״מ ATMOS מתוצרת אלביט מערכות עבור מערך הגנת החוף"
+     },
+     "s": {
+      "en": "Finnish Defense Minister Antti Häkkänen authorized the procurement of Elbit Systems' ATMOS 155mm wheeled self-propelled howitzer following Ministerial Finance Committee clearance on December 17. The system was the sole candidate meeting all operational requirements to replace the Finnish Navy's legacy fixed 130mm 130 TK coastal artillery.",
+      "he": "שר ההגנה של פינלנד, אנטי האקאנן, אישר את רכש מערכת התותח המתנייע גלגלי 155 מ״מ ATMOS של אלביט מערכות לאחר אישור ועדת הכספים הממשלתית ב-17 בדצמבר. המערכת נבחרה כמענה היחיד שעמד בכלל הדרישות המבצעיות להחלפת תותחי החוף הנייחים המיושנים מדגם 130 TK של הצי הפיני."
+     },
+     "what": {
+      "en": "Finland has officially selected the Autonomous Truck Mounted Ordnance System (ATMOS) manufactured by Elbit Systems Land. The 155mm/52-caliber wheeled howitzer will replace the Finnish Navy's ageing coastal artillery inventory, specifically the static 130 TK (130mm) turret installations. The Finnish Ministry of Defense stated that ATMOS emerged as the sole contender capable of fulfilling all military capability specifications in a competitive evaluation, while also delivering the most economically advantageous tender. In addition to ease of operation by military reservists—a vital requirement for Finland's defense model—the procurement leverages Nordic interoperability with Denmark, which already operates the platform. The Finnish government also authorized exercising existing procurement options for Israeli systems to ensure materiel readiness and security of supply, with domestic industrial participation and maintenance support under study.",
+      "he": "משרד ההגנה הפיני בחר רשמית במערכת הארטילריה המתנייעת ATMOS (תותח 155 מ״מ / 52 קליברים על גבי משאית) מתוצרת אלביט מערכות יבשה. התותחים יחליפו את מערך תותחי החוף הנייחים הוותיקים של הצי הפיני מדגם 130 TK בקוטר 130 מ״מ. בהודעת משרד ההגנה הובהר כי ה-ATMOS הייתה המערכת היחידה שעמדה במלוא הדרישות המבצעיות במכרז התחרותי, ודורגה גם כהצעה המשתלמת ביותר כלכלית. המערכת הותאמה במיוחד להפעלה מהירה על ידי כוחות מילואים ומציעה תאימות מבצעית אזורית לדנמרק, שכבר מפעילה את המערכת. במקביל, ממשלת פינלנד החליטה לממש אופציות רכש נוספות של מערכות נשק ישראליות במטרה לחזק את מוכנות המלאים וביטחון האספקה, תוך בחינת אפשרויות להקמת תשתית תמיכה ותחזוקה מקומית."
+     },
+     "figs": {
+      "en": "Contract value: Not officially disclosed; Buyer: Finnish Defense Forces / Ministry of Defense; Seller: Elbit Systems Land; System: ATMOS 155mm/52 cal wheeled howitzers; Replaces: 130 TK 130mm fixed coastal guns; Operational role: Coastal artillery defense.",
+      "he": "היקף כספי: טרם פורסם רשמית; רוכש: צבא פינלנד / משרד ההגנה הפיני; ספק: אלביט מערכות יבשה; פריט: תותחים מתנייעים גלגליים ATMOS בקוטר 155 מ״מ / 52 קליברים; מחליף: עמדות תותחי חוף נייחות 130 TK בקוטר 130 מ״מ; ייעוד: הגנת חוף שפתית.",
+      "val": "TBD",
+      "buyer": "Finland Ministry of Defense",
+      "seller": "Elbit Systems Land",
+      "item": "ATMOS 155mm Wheeled Self-Propelled Howitzers"
+     },
+     "why": {
+      "en": "Transitioning from fixed coastal artillery fortifications to mobile, precision-guided 155mm wheeled artillery addresses severe vulnerabilities exposed by modern precision-strike doctrine and drone reconnaissance in the Baltic Sea theater. The purchase cements Elbit Systems' dominant presence in Nordic artillery modernization following Denmark's selection.",
+      "he": "המעבר מביצורי חוף נייחים למערכי ארטילריה גלגלית ניידת ומדויקת בקוטר 155 מ״מ מנטרל נקודות תורפה קריטיות אל מול איומי חימוש מדויק וכטב״מים בזירת הים הבלטי. ההחלטה מבססת את מעמדה המוביל של אלביט מערכות בחידוש מערכי האש במדינות הנורדיות בעקבות עסקת דנמרק."
+     },
+     "israel": {
+      "en": "Major export milestone for Elbit Systems in Europe, confirming deep defense ties with Finland following earlier procurement of Rafael's David's Sling air defense system, despite political scrutiny in Helsinki.",
+      "he": "הישג ייצוא משמעותי עבור אלביט מערכות באירופה, הממשיך את העמקת היחסים הביטחוניים עם פינלנד (שרכשה בעבר את מערכת ׳קלע דוד׳ מרפאל), חרף ביקורת פוליטית מקומית."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42579"
+      },
+      {
+       "t": "The Jerusalem Post",
+       "u": "https://www.msn.com/en-gb/news/other/finland-turns-to-israel-s-elbit-for-coastal-defense-against-russia-despite-political-opposition/ar-AA2jYdjh"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2024/06/FDF-coastal-artillery-130-TK-firing.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 31.9066,
+      "lng": 34.9122,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-0600__c1",
+       "name_en": "ATMOS 155mm Wheeled Self-Propelled Howitzers",
+       "name_he": "ATMOS 155mm Wheeled Self-Propelled Howitzers (ארטילריה שפתית)",
+       "manufacturer": "Elbit Systems Land",
+       "country": "FI",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Contract value: Not officially disclosed; Buyer: Finnish Defense Forces / Ministry of Defense; Seller: Elbit Systems Land; System: ATMOS 155mm/52 cal wheeled howitzers; Replaces: 130 TK 130mm fixed coastal guns; Operational role: Coastal artillery defense.",
+       "specs_he": "היקף כספי: טרם פורסם רשמית; רוכש: צבא פינלנד / משרד ההגנה הפיני; ספק: אלביט מערכות יבשה; פריט: תותחים מתנייעים גלגליים ATMOS בקוטר 155 מ״מ / 52 קליברים; מחליף: עמדות תותחי חוף נייחות 130 TK בקוטר 130 מ״מ; ייעוד: הגנת חוף שפתית."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט וכטב״ם תקיפה",
+     "h": {
+      "en": "Ukraine's Fire Point Reveals Specialized Structural-Cutting Warheads for Kerch Bridge Strikes",
+      "he": "חברת Fire Point האוקראינית חשפה ראשי קרב ייעודיים לחיתוך מבני בטון ופלדה עבור תקיפת גשר קרים"
+     },
+     "s": {
+      "en": "Ukrainian defense manufacturer Fire Point unveiled a dedicated variant of its FP-1 and FP-2 attack drones featuring specialized warheads engineered to slice reinforced concrete and steel structures. The munitions were validated against 1:1 scale mock targets built using original technical schematics of the Kerch Bridge.",
+      "he": "יצרנית הנשק האוקראינית Fire Point חשפה גרסה ייעודית של כטב״מי התקיפה מסדרת FP-1 ו-FP-2 המצוידת בראשי קרב מיוחדים שנועדו לחתוך קורות בטון מזוין ומבני פלדה. החימושים נוסו בהצלחה מול מטרות דמה בקנה מידה מלא שנבנו על פי השרטוטים ההנדסיים המקוריים של גשר קרים."
+     },
+     "what": {
+      "en": "Ukrainian defense enterprise Fire Point has introduced custom penetrator and cutting-charge warhead designs adapted to its FP-series long-range one-way attack drones. According to manufacturer disclosures, the warhead geometry and charge physics were explicitly configured to fracture reinforced concrete pillars and sever heavy structural steel framework rather than relying purely on standard blast-fragmentation effects. The company conducted full-scale destructive testing against replica bridge sections fabricated according to captured or procured Russian engineering documentation. The technical revelation follows renewed intensive strikes on the Kerch Strait corridor, where repeated combined strikes disabled the vehicular highway spans and severely degraded rail transit across the strait.",
+      "he": "יצרנית הביטחון האוקראינית Fire Point הציגה תצורת ראש קרב ייעודית המבוססת על מטעני חיתוך ורסס חודר, אשר פותחה במיוחד עבור כטב״מי התקיפה החד-כיווניים מסדרת FP. על פי דיווחי החברה, הפיזיקה ומבנה ראש הקרב תוכננו במדויק כדי לקטום עמודי בטון מזוין ולחתוך קורות פלדה כבדות, במקום להסתמך על הדף ורסס סטנדרטיים שאינם מסבים נזק מבני מספק לגשרים. החברה ביצעה ניסויי פיצוץ מבוקרים על דגמי גשר בגודל מלא שנבנו בהתאם לתיעוד הנדסי רוסי מקורי. חשיפת הפיתוח מגיעה על רקע גל תקיפות מרוכז לעבר גשר מצר קרץ׳, אשר הוביל להשבתת מקטעי הכביש ופגיעה קשה בתנועת הרכבות."
+     },
+     "figs": {
+      "en": "Manufacturer: Fire Point (Ukraine); Platform: FP-1/FP-2 attack drone family; Warhead: Specialized linear/shaped cutting charge for reinforced concrete and steel; Testing: Validated against 1:1 structural replicas; Target: Kerch Bridge road and rail spans.",
+      "he": "יצרן: Fire Point (אוקראינה); פלטפורמה: משפחת כטב״מי תקיפה FP-1/FP-2; ראש קרב: מטען חלול/חיתוך ייעודי לבטון מזוין ומבני מתכת; ניסויים: הוכחו על גבי מטרות דמה ביחס 1:1; יעד מבצעי: מסעות הכביש והרכבת של גשר קרים.",
+      "val": "None disclosed",
+      "buyer": "Armed Forces of Ukraine",
+      "seller": "Fire Point",
+      "item": "FP-1/FP-2 Specialized Anti-Infrastructure Warheads"
+     },
+     "why": {
+      "en": "Illustrates the rapid maturation of bespoke anti-infrastructure drone payloads in peer warfare, moving beyond opportunistic attacks with generic explosive warheads to precision structural engineering defeat mechanisms aimed at cutting strategic supply lines.",
+      "he": "ממחיש את ההתפתחות הטכנולוגית המהירה של חימושי כטב״ם ייעודיים נגד תשתיות קריטיות, ממעבר מראשי נפץ מאולתרים לפיתוח ראשי קרב ייעודיים מבוססי הנדסת מבנים לניתוק עורקי אספקה אסטרטגיים."
+     },
+     "israel": {
+      "en": "Provides critical data for Israeli technical intelligence and civil infrastructure defense regarding the threat posed by specialized anti-structure warheads deployed by adversary loitering munitions against bridges, ports, and hardened fortifications.",
+      "he": "מספק מידע טכנולוגי חיוני עבור מודיעין צה״ל ומערכי ההגנה על תשתיות חיוניות בישראל, באשר לאיום הנשקף מחימושים משוטטים בעלי ראשי קרב הנדסיים ממוקדים נגד גשרים, נמלים ומבנים מבוצרים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge"
+      },
+      {
+       "t": "The War Zone / Aviation Intel",
+       "u": "https://x.com/Aviation_Intel/status/2135172262181630067"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/drones-with-special-warheads-kerch-bridge-strikes.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 50.4686,
+      "lng": 30.6281,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-0600__c2",
+       "name_en": "FP-1/FP-2 Specialized Anti-Infrastructure Warheads",
+       "name_he": "FP-1/FP-2 Specialized Anti-Infrastructure Warheads (חימוש משוטט וכטב״ם תקיפה)",
+       "manufacturer": "Fire Point",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Manufacturer: Fire Point (Ukraine); Platform: FP-1/FP-2 attack drone family; Warhead: Specialized linear/shaped cutting charge for reinforced concrete and steel; Testing: Validated against 1:1 structural replicas; Target: Kerch Bridge road and rail spans.",
+       "specs_he": "יצרן: Fire Point (אוקראינה); פלטפורמה: משפחת כטב״מי תקיפה FP-1/FP-2; ראש קרב: מטען חלול/חיתוך ייעודי לבטון מזוין ומבני מתכת; ניסויים: הוכחו על גבי מטרות דמה ביחס 1:1; יעד מבצעי: מסעות הכביש והרכבת של גשר קרים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית / מספנות",
+     "h": {
+      "en": "American Rheinmetall and Port Tampa Bay Partner to Establish Florida Frigate Shipyard for U.S. Navy Bid",
+      "he": "אמריקן ריינמטאל ונמל טמפה ביי חתמו על שותפות להקמת מספנה בפלורידה לבניית פריגטות עבור צי ארה״ב"
+     },
+     "s": {
+      "en": "American Rheinmetall and Port Tampa Bay entered a memorandum of understanding to establish a dedicated shipyard in Florida to construct the GMF 140 guided-missile frigate. The venture is positioned to bid on the U.S. Navy's emerging FF(X) program utilizing a distributed domestic shipbuilding model.",
+      "he": "חברת אמריקן ריינמטאל ונמל טמפה ביי חתמו על מזכר הבנות להקמת מספנה ייעודית בפלורידה לבניית פריגטת הטילים המונחים GMF 140. המיזם מיועד להתמודד במכרז העתידי של תוכנית FF(X) בצי ארה״ב תוך שימוש במודל בנייה מבוזר בארה״ב."
+     },
+     "what": {
+      "en": "American Rheinmetall, the U.S. arm of Germany's Rheinmetall AG, has signed a Memorandum of Understanding (MOU) with Port Tampa Bay in Florida to develop an initial U.S.-based final assembly and systems integration shipyard. The planned facility is tailored specifically to manufacture Rheinmetall's GMF 140 (Guided Missile Frigate 140), a design unveiled earlier in 2026. Contingent on defense procurement selection, the venture adopts a distributed manufacturing model to tap nationwide naval supply chains and accelerate hull deliveries. The move directly targets the U.S. Navy's requirement for a follow-on frigate class (designated FF(X)) following the cancellation of the troubled Constellation-class program. While U.S. leadership has advocated drawing upon allied shipyard designs to relieve severe domestic shipyard bottlenecks, Rheinmetall's Florida footprint is structured to satisfy congressional requirements for domestic industrial investment and domestic warship production.",
+      "he": "אמריקן ריינמטאל, החברה-הבת האמריקאית של קונצרן ריינמטאל הגרמני, חתמה על מזכר הבנות עם הנהלת נמל טמפה ביי בפלורידה להקמת מספנה מקומית להרכבה סופית ושילוב מערכות ימיות. המתקן המתוכנן מיועד לבניית פריגטת הטילים GMF 140, תכנון אותו חשפה החברה מוקדם יותר השנה. בהנחה ותזכה בחוזה רכש, התוכנית תופעל במודל ייצור מבוזר הנשען על ספקים אמריקאיים במטרה להאיץ את קצב מסירת כלי השיט לצי ארה״ב. המהלך נועד להתמודד ישירות על תוכנית הפריגטות העתידית FF(X), שהוקמה בעקבות ביטול פרויקט פריגטות ה-Constellation. על אף קריאות בממשל האמריקאי להסתייע במספנות זרות לפתרון צווארי הבקבוק במספנות הצבאיות, הקמת המתקן בפלורידה נועדה לעמוד בדרישות הקונגרס לייצור ורכש מקומי בארה״ב."
+     },
+     "figs": {
+      "en": "Parties: American Rheinmetall and Port Tampa Bay; Ship design: GMF 140 Guided Missile Frigate; Facility role: Final assembly, systems integration, and sea trial outfitting; Target program: U.S. Navy FF(X) frigate requirement.",
+      "he": "צדדים להסכם: אמריקן ריינמטאל ונמל טמפה ביי; דגם ספינה: פריגטת טילים מונחים GMF 140; ייעוד המתקן: הרכבה סופית, שילוב מערכות והכנה לניסויי ים; תוכנית יעד: דרישת צי ארה״ב לפריגטות מדגם FF(X).",
+      "val": "None disclosed",
+      "buyer": "U.S. Navy (prospective)",
+      "seller": "American Rheinmetall / Port Tampa Bay",
+      "item": "GMF 140 Guided Missile Frigate Production Facility"
+     },
+     "why": {
+      "en": "Highlights the intense international commercial maneuvering among European and allied shipbuilders to enter the lucrative U.S. naval combatant market by establishing onshore production bases to overcome Buy American legislative hurdles.",
+      "he": "מדגיש את התחרות הבינלאומית הגוברת בקרב מספנות אירופיות ומספנות של מדינות בעלות ברית לחדירה לשוק ספינות הקרב של צי ארה״ב, באמצעות הקמת תשתיות ייצור מקומיות כדי להתגבר על מגבלות חקיקת הרכש האמריקאי."
+     },
+     "israel": {
+      "en": "Relevant to Israeli naval mission systems and radar suppliers (IAI Elta, Rafael), which frequently team with Tier-1 shipbuilders like Rheinmetall to supply combat suites, electronic warfare, and missile defense interceptors for international frigate programs.",
+      "he": "רלוונטי ליצרניות מערכות הלחימה והמכ״מים של התעשיות הביטחוניות בישראל (אלתא/תע״א, רפאל), המשתפות פעולה לעיתים קרובות עם מספנות מערביות מובילות בשילוב מערכות ל״א, מכ״מי משימה ומערכות הגנה מפני טילים בפריגטות קרב."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/Capture-decran-le-2026-08-03-a-16.54.25-1024x565.png",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.6909,
+      "lng": -77.2706,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-0600__d1",
+       "name_en": "GMF 140 Guided Missile Frigate Production Facility",
+       "name_he": "GMF 140 Guided Missile Frigate Production Facility (פלטפורמה ימית / מספנות)",
+       "manufacturer": "American Rheinmetall / Port Tampa Bay",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Parties: American Rheinmetall and Port Tampa Bay; Ship design: GMF 140 Guided Missile Frigate; Facility role: Final assembly, systems integration, and sea trial outfitting; Target program: U.S. Navy FF(X) frigate requirement.",
+       "specs_he": "צדדים להסכם: אמריקן ריינמטאל ונמל טמפה ביי; דגם ספינה: פריגטת טילים מונחים GMF 140; ייעוד המתקן: הרכבה סופית, שילוב מערכות והכנה לניסויי ים; תוכנית יעד: דרישת צי ארה״ב לפריגטות מדגם FF(X)."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-22-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B2": {
+     "url": "https://www.livefistdefence.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-26-at-6.28.45-PM.jpeg",
+     "outlet": "Livefist",
+     "caption_en": "Indian Startup Wins $14M IAF Deal For Mirage Simulators",
+     "caption_he": "חיל האוויר ההודי העניק חוזה מאמנים בשווי 14 מיליון דולר לחברת ההזנק Threye למערך מטוסי המיראז׳ 2000",
+     "credit_en": "Photo via Livefist",
+     "credit_he": "תמונה דרך Livefist",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Air Force pilot using a Mirage 2000 part-task flight simulator",
+     "context_reason": "The image directly depicts the specific technology (Mirage 2000 part-task simulator) and the user (Indian Air Force pilot) described in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-22-0600/B2.jpg"
+    },
+    "B3": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/B21-refueling-copy.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
+     "caption_he": "מזכיר חיל האוויר האמריקאי לשעבר מגדיר את ה-B-21 ריידר כ'מפציץ לטווח בינוני' וקורא להרחיב את הצי מעבר ל-100 מטוסים",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "B-21 Raider bomber in flight during aerial refueling",
+     "context_reason": "The image depicts the B-21 Raider, which is the primary subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-22-0600/B3.jpg"
+    },
+    "C1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2024/06/FDF-coastal-artillery-130-TK-firing.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Finland Orders ATMOS Self-Propelled Guns for Coastal Defence",
+     "caption_he": "פינלנד בחרה בתותח המתנייע 155 מ״מ ATMOS מתוצרת אלביט מערכות עבור מערך הגנת החוף",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Finnish 130 TK coastal artillery firing",
+     "context_reason": "The image depicts the legacy 130mm coastal artillery system that the new ATMOS howitzers are intended to replace, providing relevant context to the procurement story.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-22-0600/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/drones-with-special-warheads-kerch-bridge-strikes.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+     "caption_he": "חברת Fire Point האוקראינית חשפה ראשי קרב ייעודיים לחיתוך מבני בטון ופלדה עבור תקיפת גשר קרים",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian personnel preparing attack drones with specialized warheads",
+     "context_reason": "The image depicts military personnel handling drone systems consistent with the article's description of specialized Ukrainian strike munitions.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-22-0600/C2.jpg"
+    },
+    "D1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/Capture-decran-le-2026-08-03-a-16.54.25-1024x565.png",
+     "outlet": "Breaking Defense",
+     "caption_en": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
+     "caption_he": "אמריקן ריינמטאל ונמל טמפה ביי חתמו על שותפות להקמת מספנה בפלורידה לבניית פריגטות עבור צי ארה״ב",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Digital rendering of a guided-missile frigate firing missiles at sea",
+     "context_reason": "The image depicts a naval frigate, which is the specific class of vessel discussed in the article regarding the U.S. Navy's FF(X) program bid.",
+     "dimensions": "1024x565",
+     "local_src": "img/2026-12-22-0600/D1.jpg"
+    }
+   }
+  },
   "2026-12-21-2200": {
    "date": "2026-12-21",
    "slot": "2200",
@@ -21594,6 +22087,22 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/singapore-unveils-first-f-35b-stealth-fighter-at-lockheed-plant"
+      },
+      {
+       "t": "Aviation Week",
+       "u": "https://aviationweek.com/defense/aircraft-propulsion/lockheed-martin-rolls-out-singapores-first-f-35b"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/singapore-rolls-out-its-first-f-35b-fighter"
+      },
+      {
+       "t": "The Aviationist",
+       "u": "https://theaviationist.com/2026/12/19/singapore-rolls-out-its-first-f-35b-lightning-ii"
+      },
+      {
        "t": "National Security Ledger",
        "u": "https://x.com/NatSecLedger/status/2134242111536931232"
       }
@@ -21625,7 +22134,28 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-22-0600"
+     ],
+     "_all_countries": [
+      "sg"
+     ],
+     "_merged_facts": [
+      "The Republic of Singapore Air Force (RSAF) officially rolled out its first F-35B Lightning II at Lockheed Martin's Fort Worth facility. The aircraft will be assigned to the 416th Fighter Squadron 'Ghostriders' for initial training and evaluation.",
+      "Lockheed Martin rolled out the Republic of Singapore Air Force's first F-35B Lightning II at Fort Worth, marking Singapore as the first Southeast Asian operator of the stealth jet. The aircraft is the lead unit in Singapore's 20-aircraft acquisition plan (12 F-35Bs and eight F-35As) intended to replace its aging F-16 fleet by the mid-2030s."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Singapore Unveils First F-35B STOVL Stealth Fighter at Lockheed Martin Plant",
+        "he": "סינגפור חשפה מטוס קרב חמקן F-35B ראשון במתקן לוקהיד מרטין בטקסס"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-22-0600"
+      }
+     ]
     },
     {
      "id": "A2",
