@@ -1403,7 +1403,6 @@
         weeklyDealSort: "score",
         weeklyCompareIds: [],
         sciencePillar: "all",
-        scienceDate: null,
         scienceData: null,
         scienceLoading: false,
         scienceError: false
@@ -3136,12 +3135,6 @@ ${relatedContext || "None"}`;
         render();
       };
 
-      window.setScienceDate = function(d) {
-        state.scienceDate = d;
-        state.sciencePillar = "all";
-        render();
-      };
-
       function renderScienceView(he) {
         if (!state.scienceData && !state.scienceLoading && !state.scienceError) {
           loadScienceRadar();
@@ -3150,13 +3143,9 @@ ${relatedContext || "None"}`;
           return `<div class="sci-hero"><h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2><p>${he ? "טוען פריצות דרך מדעיות..." : "Loading breakthroughs..."}</p></div>`;
         }
         if (state.scienceError || !state.scienceData || !state.scienceData.latest) {
-          return `<div class="sci-hero"><h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2><p>${he ? "סקירה יומית · מתעדכן מדי יום (בסבב 10:00) ותופיע כאן בקרוב." : "Daily Review · updated every day (10:00 IST) and will appear here shortly."}</p></div>`;
+          return `<div class="sci-hero"><h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2><p>${he ? "המהדורה הראשונה מופקת בענן ותופיע כאן בקרוב (מתעדכן אוטומטית מדי יום שישי)." : "The first edition is being generated in the cloud and will appear here shortly (auto-updates every Friday)."}</p></div>`;
         }
-        const editions = Array.isArray(state.scienceData.editions) && state.scienceData.editions.length ? state.scienceData.editions : [state.scienceData.latest];
-        const ed = (state.scienceDate && editions.find(x => x.date === state.scienceDate)) || state.scienceData.latest;
-        const datePickerHtml = editions.length > 1
-          ? ` <select onchange="setScienceDate(this.value)" style="background:rgba(15,23,42,0.7);color:#f1f5f9;border:1px solid rgba(148,163,184,0.4);border-radius:8px;padding:2px 8px;font-size:.78rem;margin-inline-start:6px">${editions.map(e => `<option value="${esc(e.date)}" ${e.date === ed.date ? "selected" : ""}>${esc(e.date)}</option>`).join("")}</select>`
-          : "";
+        const ed = state.scienceData.latest;
         const pillars = ed.pillars || state.scienceData.pillars || {};
         const domLbl = he ? { air: "הגנ״א", aerial: "אווירי", strike: "תקיפה", naval: "ימי" } : { air: "Air Def", aerial: "Aerial", strike: "Strike", naval: "Naval" };
         const sumTxt = ed.summary ? (he ? ed.summary.he : ed.summary.en) : "";
@@ -3202,8 +3191,8 @@ ${relatedContext || "None"}`;
         return `<section>
           <div class="sci-hero">
             <h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2>
-            <p>${esc(sumTxt || (he ? "פריצות דרך מדעיות בסיסיות (TRL 2–7) התומכות בתחומי ההגנ״א, האוויר, התקיפה והים · סקירה יומית (בסבב 10:00)." : "Foundational scientific breakthroughs (TRL 2-7) enabling air, aerial, strike, and naval defense · daily review (10:00 IST)."))}</p>
-            <div style="margin-top:8px;font-size:.78rem;opacity:.8">${he ? "סקירה יומית · מהדורה:" : "Daily Review · Edition:"} ${esc(ed.date || "")}${datePickerHtml} · ${allItems.length} ${he ? "פריצות דרך מאומתות" : "verified breakthroughs"}</div>
+            <p>${esc(sumTxt || (he ? "פריצות דרך מדעיות בסיסיות (TRL 2–7) התומכות בתחומי ההגנ״א, האוויר, התקיפה והים · מתעדכן מדי יום שישי." : "Foundational scientific breakthroughs (TRL 2-7) enabling air, aerial, strike, and naval defense · updated weekly on Fridays."))}</p>
+            <div style="margin-top:8px;font-size:.78rem;opacity:.75">${he ? "מהדורה:" : "Edition:"} ${esc(ed.date || "")} · ${allItems.length} ${he ? "פריצות דרך מאומתות" : "verified breakthroughs"}</div>
           </div>
           <div class="sci-pills">${pillsHtml}</div>
           ${cardsHtml}

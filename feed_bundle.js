@@ -2,6 +2,7 @@ window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-22-science",
  "dates": [
+  "2026-12-22-1800",
   "2026-12-22-1400",
   "2026-12-22-1000",
   "2026-12-22-0600",
@@ -13601,6 +13602,611 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-22-1800": {
+   "date": "2026-12-22",
+   "slot": "1800",
+   "wstart": "2026-12-22T12:02:00Z",
+   "wend": "2026-12-22T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Indian Air Force formally inducted the indigenous HTT-40 'Ankur' basic trainer aircraft into service at Air Force Station Tambaram.",
+      "Israeli Prime Minister Gadi Eisenkot met with President Trump at Mar-a-Lago to discuss a strategic USD 7 billion arms package.",
+      "Analysis of China's Shiyan-33 orbital missile test labels the event a 'Sputnik moment' for space-based weaponry.",
+      "The U.S. 'Golden Dome' missile defense initiative faces critical challenges regarding interceptor production capacity and cost-efficiency.",
+      "Australia becomes the first international operator of the P-8A Poseidon Increment 3 Block 2 maritime upgrade."
+     ],
+     "he": [
+      "חיל האוויר ההודי חנך רשמית את מטוס האימון הבסיסי המקומי HTT-40 \"אנקור\" בבסיס חיל האוויר טמבאראם.",
+      "ראש הממשלה גדי איזנקוט נפגש עם הנשיא טראמפ במאר-א-לאגו לדיון בחבילת נשק אסטרטגית בשווי 7 מיליארד דולר.",
+      "ניתוח של ניסוי הטיל המסלולי מהלוויין הסיני שיאן-33 מגדיר את האירוע כ\"רגע ספוטניק\" בתחום החימוש בחלל.",
+      "יוזמת \"כיפת הזהב\" האמריקאית להגנה מפני טילים ניצבת בפני אתגרים קריטיים בכושר ייצור המיירטים וביעילות כלכלית.",
+      "אוסטרליה הופכת למפעילה הבינלאומית הראשונה של שדרוג ה-Increment 3 Block 2 למטוסי ה-P-8A פוסידון."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "U.S. 'Golden Dome' Faces Interceptor Supply and Cost Hurdles",
+      "he": "תוכנית \"כיפת הזהב\" האמריקאית מתמודדת עם מכשולי עלות ואספקת מיירטים"
+     },
+     "s": {
+      "en": "The Pentagon's proposed 'Golden Dome' missile defense shield is confronting practical limits in interceptor manufacturing capacity and the high cost of neutralizing massed missile salvos, drawing lessons from recent Israel-Iran conflicts.",
+      "he": "מגן הגנת הטילים המוצע של הפנטגון, \"כיפת הזהב\", מתמודד עם מגבלות מעשיות בכושר ייצור המיירטים ובעלות הגבוהה של נטרול מטחי טילים מאסיביים, תוך הפקת לקחים מהעימותים האחרונים בין ישראל לאיראן."
+     },
+     "what": {
+      "en": "Yinon Yavor of Afeka Academic College highlighted that the volume of incoming threats is becoming a greater challenge than their sophistication. The Golden Dome, established by executive order in January 2025, aims to integrate sensors and weapons for multi-stage interception. However, the cost-exchange ratio and the months-long lead times for replacing advanced interceptors remain significant vulnerabilities compared to the relatively low cost of adversary saturation strikes.",
+      "he": "ינון יבור ממכללת אפקה הדגיש כי נפח האיומים הנכנסים הופך לאתגר גדול יותר מתחכומם. \"כיפת הזהב\", שהוקמה בצו נשיאותי בינואר 2025, שואפת לשלב חיישנים ואמצעי לחימה ליירוט רב-שלבי. עם זאת, יחס העלות-תועלת וזמני האספקה הארוכים (חודשים) להחלפת מיירטים מתקדמים נותרו נקודות תורפה משמעותיות מול העלות הנמוכה יחסית של מתקפות רוויה מצד האויב."
+     },
+     "figs": {
+      "en": "Program Status: Integrated network development; Key Challenge: Interceptor manufacturing lead times.",
+      "he": "סטטוס תוכנית: פיתוח רשת משולבת; אתגר מרכזי: זמני אספקה לייצור מיירטים.",
+      "val": null,
+      "buyer": "U.S. Department of Defense",
+      "seller": "U.S. Defense Industry",
+      "item": "Golden Dome Missile Defense Shield"
+     },
+     "why": {
+      "en": "The analysis underscores a shift in air defense doctrine from focusing solely on technical intercept probability to addressing industrial-scale sustainability and economic attrition.",
+      "he": "הניתוח מדגיש שינוי בדוקטרינת ההגנה האווירית, מהתמקדות בלעדית בהסתברות יירוט טכנית לטיפול בקיימות בקנה מידה תעשייתי ושחיקה כלכלית."
+     },
+     "israel": {
+      "en": "The U.S. program is explicitly drawing on Israeli operational data from Iron Dome and Arrow systems to model its homeland defense architecture.",
+      "he": "התוכנית האמריקאית מסתמכת במפורש על נתונים מבצעיים ישראליים ממערכות \"כיפת ברזל\" ו\"חץ\" לצורך מידול ארכיטקטורת ההגנה על המולדת שלה."
+     },
+     "src": [
+      {
+       "t": "Military.com",
+       "u": "https://www.military.com/israels-missile-battles-reveal-supply-and-cost-hurdles-for-us-golden-dome"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static0.mltimages.com/wordpress/wp-content/uploads/2025-06/ApNewsroom_APTOPIX_Israel_Iran_Mideast_Wars_18300.jpg?w=1600&h=900&fit=crop",
+     "photo_outlet": "Military.com",
+     "geo": {
+      "lat": 38.8773,
+      "lng": -77.2418,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1800__a1",
+       "name_en": "Golden Dome Missile Defense Shield",
+       "name_he": "Golden Dome Missile Defense Shield (הגנה אווירית)",
+       "manufacturer": "U.S. Defense Industry",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Program Status: Integrated network development; Key Challenge: Interceptor manufacturing lead times.",
+       "specs_he": "סטטוס תוכנית: פיתוח רשת משולבת; אתגר מרכזי: זמני אספקה לייצור מיירטים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Strategic Procurement",
+     "typeHe": "רכש אסטרטגי",
+     "h": {
+      "en": "PM Eisenkot Meets Trump at Mar-a-Lago to Finalize USD 7 Billion Arms Deal",
+      "he": "רה״מ איזנקוט נפגש עם טראמפ במאר-א-לאגו לסיכום עסקת נשק בשווי 7 מיליארד דולר"
+     },
+     "s": {
+      "en": "Israeli Prime Minister Gadi Eisenkot arrived in Florida for his first in-person meeting with President Trump to discuss a USD 7 billion defense package. The deal is being fast-tracked through Congress before a projected transition to a Democrat majority in January.",
+      "he": "ראש ממשלת ישראל גדי איזנקוט הגיע לפלורידה לפגישתו הראשונה פנים אל פנים עם הנשיא טראמפ לדיון בחבילת סיוע ביטחוני בשווי 7 מיליארד דולר. העסקה מקודמת בהליך מזורז בקונגרס לפני המעבר הצפוי לרוב דמוקרטי בינואר."
+     },
+     "what": {
+      "en": "The meeting at Mar-a-Lago focuses on securing a massive arms deal intended to bolster Israeli capabilities. The package is reported to include advanced aerial platforms and munitions, aimed at ensuring long-term qualitative military edge (QME) amid regional tensions. This marks Eisenkot's first diplomatic mission to the U.S. since taking office on December 10th.",
+      "he": "הפגישה במאר-א-לאגו מתמקדת באבטחת עסקת נשק מאסיבית שנועדה לחזק את יכולות ישראל. הדיווחים מצביעים על כך שהחבילה כוללת פלטפורמות אוויריות מתקדמות וחימוש, במטרה להבטיח יתרון צבאי איכותי (QME) לטווח ארוך בצל המתיחות האזורית. זוהי המשימה הדיפלומטית הראשונה של איזנקוט בארה״ב מאז כניסתו לתפקיד ב-10 בדצמבר."
+     },
+     "figs": {
+      "en": "Value: USD 7 billion; Timeline: Pre-January Congressional approval target.",
+      "he": "שווי: 7 מיליארד דולר; לוח זמנים: יעד לאישור הקונגרס לפני ינואר.",
+      "val": "7000000000",
+      "buyer": "Israel",
+      "seller": "United States",
+      "item": "Strategic Arms Package"
+     },
+     "why": {
+      "en": "The deal represents a critical strategic alignment between the Trump administration and the new Israeli government, focusing on rapid capability enhancement before potential legislative shifts in Washington.",
+      "he": "העסקה מייצגת יישור קו אסטרטגי קריטי בין ממשל טראמפ לממשלה הישראלית החדשה, תוך התמקדות בשדרוג יכולות מהיר לפני שינויים חקיקתיים אפשריים בוושינגטון."
+     },
+     "israel": {
+      "en": "Direct involvement of the Israeli Prime Minister in high-stakes defense procurement to secure advanced U.S. technology and funding.",
+      "he": "מעורבות ישירה של ראש ממשלת ישראל ברכש ביטחוני בעל חשיבות עליונה להבטחת טכנולוגיה ומימון אמריקאי מתקדם."
+     },
+     "src": [
+      {
+       "t": "Globes EN",
+       "u": "https://en.globes.co.il/en/article-1001568274#utm_source=RSS"
+      },
+      {
+       "t": "sentdefender",
+       "u": "https://x.com/sentdefender/status/2135380589180051935"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1781200316/direct/shutterstock_2429741167_nklzdx.jpg",
+     "photo_outlet": "Globes EN",
+     "geo": {
+      "lat": 31.9378,
+      "lng": 34.9701,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1800__b1",
+       "name_en": "Strategic Arms Package",
+       "name_he": "Strategic Arms Package (רכש אסטרטגי)",
+       "manufacturer": "United States",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Value: USD 7 billion; Timeline: Pre-January Congressional approval target.",
+       "specs_he": "שווי: 7 מיליארד דולר; לוח זמנים: יעד לאישור הקונגרס לפני ינואר."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Space Weaponry",
+     "typeHe": "חימוש חלל",
+     "h": {
+      "en": "Analysis: Chinese Shiyan-33 Satellite Missile Test Marks 'Sputnik Moment' in Space Race",
+      "he": "ניתוח: ניסוי הטיל מלוויין ה-Shiyan-33 הסיני מסמן \"רגע ספוטניק\" במרוץ לחלל"
+     },
+     "s": {
+      "en": "A secretive Chinese satellite, Shiyan-33, successfully launched a missile from orbit in October, demonstrating a breakthrough in space weaponization. Analysts suggest this capability puts Beijing ahead of the U.S. in orbital interceptor technology.",
+      "he": "לוויין סיני סודי, Shiyan-33, שיגר בהצלחה טיל מהמסלול בחודש אוקטובר, ובכך הדגים פריצת דרך בחימוש החלל. אנליסטים מעריכים כי יכולת זו מציבה את בייג'ינג לפני ארה״ב בטכנולוגיית מיירטים מסלוליים."
+     },
+     "what": {
+      "en": "The Shiyan-33 satellite fired a missile that re-entered the atmosphere after a test sequence. While it did not strike a target, the demonstration of orbital launch capability is viewed as a direct challenge to the U.S. 'Golden Dome' missile defense program. U.S. defense firm True Anomaly, which holds a Pentagon contract for space interceptors, characterized the event as a 'Sputnik moment' exposing a technological gap in orbital defense.",
+      "he": "הלוויין Shiyan-33 שיגר טיל שנכנס מחדש לאטמוספירה לאחר סדרת ניסויים. למרות שהטיל לא פגע במטרה, הדגמת יכולת השיגור המסלולית נתפסת כאתגר ישיר לתוכנית הגנת הטילים האמריקאית \"כיפת הזהב\". חברת הביטחון האמריקאית True Anomaly, המחזיקה בחוזה של הפנטגון למיירטי חלל, הגדירה את האירוע כ\"רגע ספוטניק\" החושף פער טכנולוגי בהגנה מסלולית."
+     },
+     "figs": {
+      "en": "Test Date: October 2026; Platform: Shiyan-33 Satellite; U.S. Counter-Program Budget: USD 185 billion (Golden Dome).",
+      "he": "תאריך ניסוי: אוקטובר 2026; פלטפורמה: לוויין Shiyan-33; תקציב תוכנית נגד אמריקאית: 185 מיליארד דולר (כיפת הזהב).",
+      "val": null,
+      "buyer": "China (Internal Test)",
+      "seller": "Chinese State Defense Industry",
+      "item": "Orbital Missile Launch System"
+     },
+     "why": {
+      "en": "The test confirms China's ability to deploy kinetic weapons from orbit, potentially bypassing traditional ground-based early warning radars and complicating global missile defense architectures.",
+      "he": "הניסוי מאשר את יכולתה של סין לפרוס נשק קינטי מהמסלול, מה שמאפשר פוטנציאלית לעקוף מכ״מי התרעה מוקדמת קרקעיים מסורתיים ומסבך את ארכיטקטורות הגנת הטילים העולמיות."
+     },
+     "israel": {
+      "en": "Israeli experts, including those from Afeka College, are closely monitoring these developments as they redefine the requirements for multi-layered defense systems against non-traditional orbital threats.",
+      "he": "מומחים ישראלים, כולל ממכללת אפקה, עוקבים מקרוב אחר התפתחויות אלו שכן הן מגדירות מחדש את הדרישות למערכות הגנה רב-שכבתיות מפני איומים מסלוליים לא מסורתיים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/battlefield-tech/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-22T060323Z_1_LYNXMPEMBL0AH_RTROPTP_4_CHINA-SPACE-ARMS.jpg?w=1024",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 39.9928,
+      "lng": 116.6302,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1800__b2",
+       "name_en": "Orbital Missile Launch System",
+       "name_he": "Orbital Missile Launch System (חימוש חלל)",
+       "manufacturer": "Chinese State Defense Industry",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Test Date: October 2026; Platform: Shiyan-33 Satellite; U.S. Counter-Program Budget: USD 185 billion (Golden Dome).",
+       "specs_he": "תאריך ניסוי: אוקטובר 2026; פלטפורמה: לוויין Shiyan-33; תקציב תוכנית נגד אמריקאית: 185 מיליארד דולר (כיפת הזהב)."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Trainer Aircraft",
+     "typeHe": "מטוס אימון",
+     "h": {
+      "en": "IAF Formally Inducts Indigenous HTT-40 'Ankur' Basic Trainer",
+      "he": "חיל האוויר ההודי חנך רשמית את מטוס האימון הבסיסי HTT-40 \"אנקור\""
+     },
+     "s": {
+      "en": "The Indian Air Force (IAF) officially entered the HAL-developed HTT-40 basic trainer into service during a ceremony at Tambaram on December 22, 2026. The aircraft, named 'Ankur', will serve at the Flight Instructors' School supported by a new integrated synthetic training simulator.",
+      "he": "חיל האוויר ההודי הכניס רשמית לשירות את מטוס האימון הבסיסי HTT-40 מתוצרת HAL בטקס שנערך בטמבאראם ב-22 בדצמבר 2026. המטוס, שזכה לשם \"אנקור\", ישרת בבית הספר למדריכי טיסה וייתמך על ידי סימולטור אימון סינתטי חדש."
+     },
+     "what": {
+      "en": "The HTT-40 'Ankur' is a modern basic trainer aircraft designed and developed indigenously by Hindustan Aeronautics Limited (HAL). The induction ceremony featured an aerial display with Chetak helicopters, PC-7, and Kiran aircraft, culminating in a formation flight of two Ankur aircraft led by a PC-7. Air Chief Marshal Ashutosh Dixit and Air Marshal S Shrinivas personally piloted the Ankur aircraft during the event. The program emphasizes the IAF's 'VAYU' vision (Vigilance, Victory, Readiness, Aatmanirbharta, Yukti, and Unity).",
+      "he": "ה-HTT-40 \"אנקור\" הוא מטוס אימון בסיסי מודרני שתוכנן ופותח באופן עצמאי על ידי חברת HAL. טקס החניכה כלל מפגן אווירי של מסוקי צ'טאק ומטוסי PC-7 וקיראן, שהסתיים במבנה של שני מטוסי אנקור בהובלת PC-7. מפקד חיל האוויר אשוטוש דיקסיט ומרשל האוויר ס. שריניבאס הטיסו אישית את מטוסי האנקור במהלך האירוע. התוכנית מדגישה את חזון ה-VAYU של חיל האוויר ההודי (ערנות, ניצחון, מוכנות, עצמאות טכנולוגית, תחבולה ואחדות)."
+     },
+     "figs": {
+      "en": "Quantity: Initial batch for Flight Instructors' School; Program focus: Integrated synthetic training via new simulator.",
+      "he": "כמות: סדרה ראשונית לבית הספר למדריכי טיסה; דגש תוכניתי: אימון סינתטי משולב באמצעות סימולטור חדש.",
+      "val": null,
+      "buyer": "Indian Air Force",
+      "seller": "Hindustan Aeronautics Limited (HAL)",
+      "item": "HTT-40 'Ankur' Basic Trainer Aircraft"
+     },
+     "why": {
+      "en": "The induction marks a major milestone in India's 'Aatmanirbharta' (self-reliance) initiative, reducing dependence on foreign trainer platforms like the PC-7 for primary pilot training.",
+      "he": "החניכה מהווה אבן דרך משמעותית ביוזמת ה\"אטמנירבהארטה\" (עצמאות) של הודו, תוך צמצום התלות בפלטפורמות אימון זרות כמו ה-PC-7 להכשרת טייסים ראשונית."
+     },
+     "israel": {
+      "en": "India remains a primary strategic partner for Israeli defense firms; the shift toward indigenous trainers may influence future requirements for Israeli-integrated avionics or simulation subsystems in Indian platforms.",
+      "he": "הודו נותרת שותפה אסטרטגית מרכזית עבור חברות ביטחוניות ישראליות; המעבר למטוסי אימון מקומיים עשוי להשפיע על דרישות עתידיות למערכות אוויוניקה או תתי-מערכות סימולציה ישראליות בפלטפורמות הודיות."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-inducts-indigenous-htt-40-ankur-basic-trainer-at-tambaram"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/iaf-chief-ashutosh-dixit-takes-to-skies.html"
+      },
+      {
+       "t": "Rotorfocus",
+       "u": "https://x.com/Rotorfocus/status/2135400193541525596"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Photo2(3)_20261222163908_e87587.jpeg",
+     "photo_outlet": "IDRW",
+     "update_of": {
+      "edition": "2026-12-21-1000",
+      "id": "B3",
+      "uid": "2026-12-21-1000__B3",
+      "date": "2026-12-21",
+      "h": {
+       "en": "Indian Air Force to Formally Induct Indigenous HTT-40 Basic Trainer",
+       "he": "חיל האוויר ההודי יקלוט רשמית את מטוס האימון הבסיסי מתוצרת מקומית HTT-40"
+      },
+      "prev_summary": {
+       "en": "The Indian Air Force announced plans to formally induct the HAL-developed HTT-40 basic trainer aircraft into service.",
+       "he": "חיל האוויר ההודי הודיע על כוונתו לקלוט רשמית את מטוס האימון הבסיסי HTT-40 מתוצרת HAL."
+      },
+      "new_info": {
+       "en": "The aircraft, named 'Ankur', was officially inducted during a ceremony at Tambaram and will be supported by a new synthetic training simulator.",
+       "he": "המטוס, שזכה לשם ״אנקור״, נקלט רשמית בשירות במהלך טקס בטמבאראם ויופעל לצד סימולטור אימון סינתטי חדש."
+      }
+     },
+     "geo": {
+      "lat": 28.6062,
+      "lng": 77.115,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1800__b3",
+       "name_en": "HTT-40 'Ankur' Basic Trainer Aircraft",
+       "name_he": "HTT-40 'Ankur' Basic Trainer Aircraft (מטוס אימון)",
+       "manufacturer": "Hindustan Aeronautics Limited (HAL)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Quantity: Initial batch for Flight Instructors' School; Program focus: Integrated synthetic training via new simulator.",
+       "specs_he": "כמות: סדרה ראשונית לבית הספר למדריכי טיסה; דגש תוכניתי: אימון סינתטי משולב באמצעות סימולטור חדש."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Ballistic Missile",
+     "typeHe": "טיל בליסטי",
+     "h": {
+      "en": "Ukraine Developing FP-9 Ballistic Missile with 1,000-km Range",
+      "he": "אוקראינה מפתחת את הטיל הבליסטי FP-9 בעל טווח של 1,000 ק״מ"
+     },
+     "s": {
+      "en": "Following the successful combat debut of the FP-7, President Zelensky announced that Ukraine is developing the FP-9 ballistic missile. The new system is expected to reach targets at ranges of up to 1,000 kilometers.",
+      "he": "בעקבות הופעת הבכורה המבצעית המוצלחת של ה-FP-7, הנשיא זלנסקי הודיע כי אוקראינה מפתחת את הטיל הבליסטי FP-9. המערכת החדשה צפויה להגיע למטרות בטווחים של עד 1,000 קילומטרים."
+     },
+     "what": {
+      "en": "The FP-9 represents a significant escalation in Ukraine's indigenous long-range strike capabilities. Zelensky noted that despite Russian strikes on production facilities, manufacturing capabilities have been restored to support the new missile program.",
+      "he": "ה-FP-9 מייצג עליית מדרגה משמעותית ביכולות התקיפה ארוכות הטווח של אוקראינה בייצור עצמי. זלנסקי ציין כי למרות תקיפות רוסיות על מתקני ייצור, יכולות הייצור שוקמו כדי לתמוך בתוכנית הטילים החדשה."
+     },
+     "figs": {
+      "en": "Range: 1,000 km.",
+      "he": "טווח: 1,000 ק״מ.",
+      "val": "None disclosed",
+      "buyer": "Armed Forces of Ukraine",
+      "seller": "Ukrainian Defense Industry",
+      "item": "FP-9 Ballistic Missile"
+     },
+     "why": {
+      "en": "A 1,000-km range ballistic missile would allow Ukraine to strike deep into Russian territory, including strategic logistics hubs and command centers far beyond the current frontline.",
+      "he": "טיל בליסטי לטווח של 1,000 ק״מ יאפשר לאוקראינה לתקוף בעומק השטח הרוסי, כולל מרכזים לוגיסטיים אסטרטגיים ומפקדות הרחק מעבר לקו החזית הנוכחי."
+     },
+     "israel": {
+      "en": "The rapid evolution of long-range ballistic missiles in active conflict zones provides critical performance data for Israeli missile defense systems like Arrow and David's Sling.",
+      "he": "האבולוציה המהירה של טילים בליסטיים ארוכי טווח באזורי עימות פעילים מספקת נתוני ביצועים קריטיים למערכות ההגנה הישראליות מפני טילים, כגון 'חץ' ו'קלע דוד'."
+     },
+     "src": [
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4197855-ukraine-developing-new-1000kmrange-ballistic-missile.html"
+      },
+      {
+       "t": "X (sentdefender)",
+       "u": "https://x.com/sentdefender/status/2135371821885071405"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797940127-876.jpg",
+     "photo_outlet": "Ukrinform",
+     "geo": {
+      "lat": 50.4025,
+      "lng": 30.3118,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1800__c1",
+       "name_en": "FP-9 Ballistic Missile",
+       "name_he": "FP-9 Ballistic Missile (טיל בליסטי)",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Range: 1,000 km.",
+       "specs_he": "טווח: 1,000 ק״מ."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Maritime Patrol",
+     "typeHe": "סיור ימי",
+     "h": {
+      "en": "Australia Inducts First P-8A Poseidon Increment 3 Block 2 Upgrades",
+      "he": "אוסטרליה קולטת שדרוגי Increment 3 Block 2 ראשונים למטוסי ה-P-8A פוסידון"
+     },
+     "s": {
+      "en": "The Royal Australian Air Force (RAAF) has returned its first two P-8A aircraft to service featuring the U.S. Navy's latest sensor and networking suite. Australia is the first international partner to receive the Increment 3 Block 2 configuration.",
+      "he": "חיל האוויר המלכותי האוסטרלי החזיר לשירות את שני מטוסי ה-P-8A הראשונים הכוללים את חליפת החיישנים והקישוריות העדכנית ביותר של הצי האמריקני. אוסטרליה היא השותפה הבינלאומית הראשונה שמקבלת את תצורת ה-Increment 3 Block 2."
+     },
+     "what": {
+      "en": "The upgrade includes advanced sensors, enhanced processing power, and improved networking capabilities to boost search, detection, and targeting in maritime environments. While the first two aircraft were modified at Boeing’s Jacksonville facility in Florida, the remainder of the fleet will be upgraded at the Deep Maintenance and Modification Facility (DMMF) near RAAF Base Edinburgh in South Australia, involving over 300,000 maintenance hours.",
+      "he": "השדרוג כולל חיישנים מתקדמים, כוח עיבוד משופר ויכולות רשת משודרגות לחיזוק יכולות החיפוש, הגילוי והתקיפה בזירה הימית. בעוד ששני המטוסים הראשונים הוסבו במתקן בואינג בג'קסונוויל, פלורידה, שאר הצי ישודרג במתקן התחזוקה והשינויים העמוק (DMMF) ליד בסיס אדינבורו בדרום אוסטרליה, בתהליך שיכלול למעלה מ-300,000 שעות תחזוקה."
+     },
+     "figs": {
+      "en": "Increment 3 Block 2 upgrade; 2 aircraft delivered; 300,000+ maintenance hours over 4 years.",
+      "he": "שדרוג Increment 3 Block 2; 2 מטוסים נמסרו; למעלה מ-300,000 שעות תחזוקה לאורך 4 שנים.",
+      "val": "None disclosed",
+      "buyer": "Royal Australian Air Force",
+      "seller": "Boeing",
+      "item": "P-8A Poseidon Upgrade"
+     },
+     "why": {
+      "en": "This upgrade ensures interoperability with the U.S. Navy's maritime patrol fleet and significantly enhances Australia's anti-submarine warfare (ASW) and ISR capabilities in the Indo-Pacific.",
+      "he": "שדרוג זה מבטיח תאימות (interoperability) עם צי הסיור הימי של ארה״ב ומשפר משמעותית את יכולות הלוחמה נגד צוללות (ASW) וה-ISR של אוסטרליה באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Boeing's maritime patrol technologies are of strategic interest to the IAF and Israeli Navy for long-range ISR, as Israel continues to evolve its own maritime domain awareness platforms.",
+      "he": "טכנולוגיות הסיור הימי של בואינג מהוות עניין אסטרטגי עבור חיל האוויר וחיל הים הישראלי למשימות ISR ארוכות טווח, בעוד ישראל ממשיכה לפתח את פלטפורמות המודעות הימית שלה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/22/australia-p-8a-poseidon-upgrade"
+      },
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/australia-brings-p-8a-poseidon-upgrades-home-as-boeing-grows-its-local-workforce"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/australia-p-8a-poseidon-upgrade-tdp.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": -35.1864,
+      "lng": 149.3106,
+      "label_en": "Australia (Canberra / ADF)",
+      "label_he": "אוסטרליה (קנברה / צבא אוסטרליה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-22-1800__d1",
+       "name_en": "P-8A Poseidon Upgrade",
+       "name_he": "P-8A Poseidon Upgrade (סיור ימי)",
+       "manufacturer": "Boeing",
+       "country": "AU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Increment 3 Block 2 upgrade; 2 aircraft delivered; 300,000+ maintenance hours over 4 years.",
+       "specs_he": "שדרוג Increment 3 Block 2; 2 מטוסים נמסרו; למעלה מ-300,000 שעות תחזוקה לאורך 4 שנים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-22-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://static0.mltimages.com/wordpress/wp-content/uploads/2025-06/ApNewsroom_APTOPIX_Israel_Iran_Mideast_Wars_18300.jpg?w=1600&h=900&fit=crop",
+     "outlet": "Military.com",
+     "caption_en": "Israel's Missile Battles Reveal Supply and Cost Hurdles for US Golden Dome",
+     "caption_he": "תוכנית \"כיפת הזהב\" האמריקאית מתמודדת עם מכשולי עלות ואספקת מיירטים",
+     "credit_en": "Photo via Military.com",
+     "credit_he": "תמונה דרך Military.com",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "israel's missile battles reveal supply and cost hurdles for us golden dome",
+     "context_reason": "Article photo matched keywords: and, golden, supply, hurdles",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-22-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1781200316/direct/shutterstock_2429741167_nklzdx.jpg",
+     "outlet": "Globes EN",
+     "caption_en": "Trump and Eisenkot to discuss $7b arms deal in first meeting",
+     "caption_he": "רה״מ איזנקוט נפגש עם טראמפ במאר-א-לאגו לסיכום עסקת נשק בשווי 7 מיליארד דולר",
+     "credit_en": "Photo via Globes EN",
+     "credit_he": "תמונה דרך Globes EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Donald Trump",
+     "context_reason": "The image features a key political figure involved in the arms deal negotiations described in the story.",
+     "dimensions": "800x392",
+     "local_src": "img/2026-12-22-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-22T060323Z_1_LYNXMPEMBL0AH_RTROPTP_4_CHINA-SPACE-ARMS.jpg?w=1024",
+     "outlet": "Defense News",
+     "caption_en": "U.S. Space Force Guardians assigned to Space Delta 5 monitor computer workstations at Vandenberg Space Force Base, California, U.S., Dec. 18, 2025. (U.S. Space Forces/David Dozoretz/Handout via Reuters/File Photo)",
+     "caption_he": "ניתוח: ניסוי הטיל מלוויין ה-Shiyan-33 הסיני מסמן \"רגע ספוטניק\" במרוץ לחלל",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 71,
+     "context_visual": "u.s. space force guardians assigned to space delta 5 monitor computer workstations at vandenberg space force base, california, u.s., dec. 18, 2025. (u.s. space forces/david dozoretz/handout via reuters/file photo)",
+     "context_reason": "Article photo matched keywords: space",
+     "dimensions": "1024x682",
+     "local_src": "img/2026-12-22-1800/B2.jpg"
+    },
+    "B3": {
+     "url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Photo2(3)_20261222163908_e87587.jpeg",
+     "outlet": "IDRW",
+     "caption_en": "IAF Inducts Indigenous HTT-40 ‘Ankur’ Basic Trainer at Tambaram",
+     "caption_he": "חיל האוויר ההודי חנך רשמית את מטוס האימון הבסיסי HTT-40 \"אנקור\"",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HAL HTT-40 basic trainer aircraft taking off",
+     "context_reason": "The image clearly depicts the HAL HTT-40 aircraft, which is the specific subject of the news story regarding its induction into the Indian Air Force.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-22-1800/B3.jpg"
+    },
+    "C1": {
+     "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797940127-876.jpg",
+     "outlet": "Ukrinform",
+     "caption_en": "Ukraine developing new 1,000-km-range ballistic missile",
+     "caption_he": "אוקראינה מפתחת את הטיל הבליסטי FP-9 בעל טווח של 1,000 ק״מ",
+     "credit_en": "Photo via Ukrinform",
+     "credit_he": "תמונה דרך Ukrinform",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "ukraine developing new 1,000-km-range ballistic missile",
+     "context_reason": "Article photo matched keywords: 000, 000-km, range, developing",
+     "dimensions": "630x360",
+     "local_src": "img/2026-12-22-1800/C1.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/australia-p-8a-poseidon-upgrade-tdp.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Australia Becomes First Foreign User of Latest P-8A Poseidon Upgrade",
+     "caption_he": "אוסטרליה קולטת שדרוגי Increment 3 Block 2 ראשונים למטוסי ה-P-8A פוסידון",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "RAAF P-8A Poseidon aircraft undergoing maintenance in a hangar",
+     "context_reason": "The image shows a P-8A Poseidon aircraft in a hangar, which directly corresponds to the story about the RAAF upgrading its P-8A fleet.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-22-1800/D1.jpg"
+    }
+   }
+  },
   "2026-12-22-1400": {
    "date": "2026-12-22",
    "slot": "1400",
@@ -24614,7 +25220,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "HII",
       "buyer": "U.S. Navy",
       "item": "USS Arkansas (SSN 800)",
-      "val": "N/A",
+      "val": "None disclosed",
       "deal_date": "2026-12-18",
       "rep_date": "2026-12-18",
       "en": "seller: HII · buyer: U.S. Navy · item: USS Arkansas (SSN 800) · deal_date: 2026-12-18 · rep_date: 2026-12-18",
@@ -24632,6 +25238,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/"
+      },
+      {
+       "t": "European Security & Defence",
+       "u": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800"
       }
      ],
      "geo": {
@@ -24668,6 +25278,28 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "חברת הנטינגטון אינגלס תעשיות מסרה רשמית את הצוללת לצי האמריקני, ובכך הושלמה מסירת כלי השיט האחרון מבלוק IV במספנה."
       }
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-22-1800"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Huntington Ingalls Industries (HII) has delivered the Virginia-class fast-attack submarine USS Arkansas (SSN 800) to the U.S. Navy. This marks the final Block IV delivery for the Newport News Shipbuilding yard.",
+      "Newport News Shipbuilding has delivered the future USS Arkansas (SSN 800) to the U.S. Navy. The delivery comes three years behind the original schedule following the completion of builder's trials earlier this month.",
+      "The Arkansas is a Block IV Virginia-class nuclear-powered attack submarine. The delivery marks a critical addition to the U.S. Navy's undersea fleet, despite the significant industrial delays that have plagued the program."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "HII Delivers Virginia-Class Submarine USS Arkansas (SSN 800) to U.S. Navy",
+        "he": "HII מסרה את הצוללת מסדרת וירג'יניה USS Arkansas (SSN 800) לצי האמריקני"
+       },
+       "t": "European Security & Defence",
+       "edition": "2026-12-22-1800"
+      }
+     ],
      "systems": [
       {
        "id": "sys-2026-12-18-2200__d3",
