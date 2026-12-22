@@ -1030,6 +1030,35 @@
       pointer-events: none;
     }
     #ios-toast.show { transform: translateX(-50%) translateY(0); }
+    /* Frontier Science & Deep-Tech Radar (#science) */
+    .sci-hero {
+      background: linear-gradient(135deg, rgba(30,58,138,0.28), rgba(15,23,42,0.55));
+      border: 1px solid rgba(96,165,250,0.35);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .sci-hero h2 { margin: 0 0 6px; font-size: 1.18rem; font-weight: 800; }
+    .sci-hero p { margin: 0; font-size: 0.9rem; opacity: 0.88; line-height: 1.48; }
+    .sci-pills { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0 12px; -webkit-overflow-scrolling: touch; }
+    .sci-pill {
+      white-space: nowrap; border-radius: 999px; border: 1px solid rgba(148,163,184,0.35);
+      background: transparent; color: inherit; padding: 5px 12px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .sci-pill.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .sci-card {
+      border: 1px solid rgba(148,163,184,0.25); border-radius: 15px; padding: 14px 15px; margin-bottom: 12px;
+      background: rgba(148,163,184,0.06);
+    }
+    .sci-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; align-items: center; }
+    .sci-badge { font-size: 0.75rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(37,99,235,0.18); color: #60a5fa; }
+    .sci-badge.trl { background: rgba(245,158,11,0.18); color: #fbbf24; }
+    .sci-badge.dom { background: rgba(16,185,129,0.16); color: #34d399; }
+    .sci-card h3 { margin: 0 0 8px; font-size: 1.02rem; font-weight: 800; line-height: 1.38; }
+    .sci-row { font-size: 0.88rem; line-height: 1.5; margin: 5px 0; }
+    .sci-row strong { opacity: 0.95; }
+    .sci-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(148,163,184,0.18); font-size: 0.82rem; }
+    .sci-link { color: #60a5fa; text-decoration: none; font-weight: 700; }
   </style>
 </head>
 <body>
@@ -1069,6 +1098,7 @@
       <button type="button" class="topic-pill" data-domain="strike" id="pill-strike">תקיפה וטילים</button>
       <button type="button" class="topic-pill" data-domain="naval" id="pill-naval">זירה ימית</button>
       <button type="button" class="topic-pill" data-domain="weekly" id="pill-weekly">סיכום שבועי</button>
+      <button type="button" class="topic-pill" data-domain="science" id="pill-science">🔬 מדע עמוק</button>
       <button type="button" class="topic-pill" data-domain="archive" id="pill-archive">מהדורות</button>
     </div>
 
@@ -1348,7 +1378,7 @@
       let userProfile = loadProfile();
       let state = {
         lang: localStorage.getItem("defense_pulse_lang") || "he",
-        tab: (window.location.hash === "#weekly" ? "weekly" : "today"), // 'today' | 'weekly' | 'map'
+        tab: (window.location.hash === "#weekly" ? "weekly" : (window.location.hash === "#science" ? "science" : "today")), // 'today' | 'weekly' | 'science' | 'map'
         domain: "all", // 'all' | 'personal' | 'air' | 'aerial' | 'strike' | 'naval'
         country: null, // canonical country code, e.g. 'IL', 'US', 'DE', or null
         searchQuery: "",
@@ -1371,7 +1401,11 @@
         weeklyDay: null,
         weeklyDealSearch: "",
         weeklyDealSort: "score",
-        weeklyCompareIds: []
+        weeklyCompareIds: [],
+        sciencePillar: "all",
+        scienceData: null,
+        scienceLoading: false,
+        scienceError: false
       };
 
       // ========================================================================
@@ -1750,14 +1784,20 @@
         document.querySelectorAll("#domain-pills .topic-pill").forEach(b => {
           if (tabName === "weekly") {
             b.classList.toggle("active", b.getAttribute("data-domain") === "weekly");
+          } else if (tabName === "science") {
+            b.classList.toggle("active", b.getAttribute("data-domain") === "science");
           } else if (tabName === "today") {
             b.classList.toggle("active", b.getAttribute("data-domain") === state.domain);
           }
         });
         try {
           if (tabName === "weekly") history.replaceState(null, "", "#weekly");
-          else if (window.location.hash === "#weekly") history.replaceState(null, "", window.location.pathname + window.location.search);
+          else if (tabName === "science") history.replaceState(null, "", "#science");
+          else if (window.location.hash === "#weekly" || window.location.hash === "#science") history.replaceState(null, "", window.location.pathname + window.location.search);
         } catch (e) {}
+        if (tabName === "science" && !state.scienceData && !state.scienceLoading) {
+          loadScienceRadar();
+        }
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
       };
@@ -1765,6 +1805,8 @@
       window.addEventListener("hashchange", () => {
         if (window.location.hash === "#weekly" && state.tab !== "weekly") {
           window.switchPrimaryTab("weekly");
+        } else if (window.location.hash === "#science" && state.tab !== "science") {
+          window.switchPrimaryTab("science");
         }
       });
 
@@ -1779,6 +1821,10 @@
             window.switchPrimaryTab("weekly");
             return;
           }
+          if (dom === "science") {
+            window.switchPrimaryTab("science");
+            return;
+          }
           state.tab = "today";
           state.domain = dom;
           state.renderedCount = 25;
@@ -1787,7 +1833,7 @@
           const nw = document.getElementById("nav-weekly");
           if (nw) nw.classList.remove("active");
           document.getElementById("nav-map").classList.remove("active");
-          try { if (window.location.hash === "#weekly") history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) {}
+          try { if (window.location.hash === "#weekly" || window.location.hash === "#science") history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) {}
           render();
           window.scrollTo({ top: 0, behavior: "smooth" });
         });
@@ -3069,6 +3115,90 @@ ${relatedContext || "None"}`;
         try { await navigator.clipboard.writeText(`${title}\n${url}`); toast(he ? "קישור הסיכום השבועי הועתק" : "Weekly brief link copied"); } catch (e) {}
       };
 
+      async function loadScienceRadar() {
+        state.scienceLoading = true;
+        state.scienceError = false;
+        try {
+          const resp = await fetch(`./science/science_radar.json?v=${Date.now()}`);
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          state.scienceData = await resp.json();
+        } catch (e) {
+          state.scienceError = true;
+        } finally {
+          state.scienceLoading = false;
+          if (state.tab === "science") render();
+        }
+      }
+
+      window.setSciencePillar = function(p) {
+        state.sciencePillar = p;
+        render();
+      };
+
+      function renderScienceView(he) {
+        if (!state.scienceData && !state.scienceLoading && !state.scienceError) {
+          loadScienceRadar();
+        }
+        if (state.scienceLoading) {
+          return `<div class="sci-hero"><h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2><p>${he ? "טוען פריצות דרך מדעיות..." : "Loading breakthroughs..."}</p></div>`;
+        }
+        if (state.scienceError || !state.scienceData || !state.scienceData.latest) {
+          return `<div class="sci-hero"><h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2><p>${he ? "המהדורה הראשונה מופקת בענן ותופיע כאן בקרוב (מתעדכן אוטומטית מדי יום שישי)." : "The first edition is being generated in the cloud and will appear here shortly (auto-updates every Friday)."}</p></div>`;
+        }
+        const ed = state.scienceData.latest;
+        const pillars = ed.pillars || state.scienceData.pillars || {};
+        const domLbl = he ? { air: "הגנ״א", aerial: "אווירי", strike: "תקיפה", naval: "ימי" } : { air: "Air Def", aerial: "Aerial", strike: "Strike", naval: "Naval" };
+        const sumTxt = ed.summary ? (he ? ed.summary.he : ed.summary.en) : "";
+        const pillKeys = [
+          ["all", he ? "הכל" : "All"],
+          ["photonics_laser", he ? "⚡ לייזר ופוטוניקה" : "⚡ Lasers"],
+          ["quantum_pnt", he ? "🧭 קוונטום ו-PNT" : "🧭 Quantum PNT"],
+          ["materials_hypersonic", he ? "🔥 חומרים והיפרסוניקה" : "🔥 Materials"],
+          ["semiconductors_radar", he ? "📡 שבבים ומכ״ם" : "📡 Chips & Radar"],
+          ["neuromorphic_autonomy", he ? "🤖 AI ואוטונומיה" : "🤖 Edge AI"],
+          ["power_propulsion", he ? "🔋 אנרגיה והנעה" : "🔋 Power"]
+        ];
+        const pillsHtml = pillKeys.map(([k, lbl]) =>
+          `<button type="button" class="sci-pill ${state.sciencePillar === k ? "active" : ""}" onclick="setSciencePillar('${k}')">${lbl}</button>`
+        ).join("");
+        const allItems = ed.items || [];
+        const items = state.sciencePillar === "all" ? allItems : allItems.filter(x => x.pillar === state.sciencePillar);
+        const cardsHtml = items.length ? items.map(it => {
+          const pm = pillars[it.pillar] || { emoji: "🔬", he: "מדע עמוק", en: "Deep Science" };
+          const hTxt = it.h ? (he ? it.h.he : it.h.en) : "";
+          const dTxt = it.discovery ? (he ? it.discovery.he : it.discovery.en) : "";
+          const aTxt = it.defense_app ? (he ? it.defense_app.he : it.defense_app.en) : "";
+          const ilTxt = it.israel ? (he ? it.israel.he : it.israel.en) : "";
+          const hzTxt = it.horizon ? (he ? it.horizon.he : it.horizon.en) : "";
+          const domTags = (it.domains || []).map(d => `<span class="sci-badge dom">${esc(domLbl[d] || d)}</span>`).join("");
+          return `<article class="sci-card">
+            <div class="sci-badges">
+              <span class="sci-badge">${esc(pm.emoji)} ${esc(he ? pm.he : pm.en)}</span>
+              ${it.trl ? `<span class="sci-badge trl">${esc(it.trl)}</span>` : ""}
+              ${domTags}
+            </div>
+            <h3>${esc(hTxt)}</h3>
+            ${dTxt ? `<div class="sci-row"><strong>${he ? "מה התגלה:" : "Discovery:"}</strong> ${esc(dTxt)}</div>` : ""}
+            ${aTxt ? `<div class="sci-row"><strong>${he ? "יישום ביטחוני עתידי:" : "Defense impact:"}</strong> ${esc(aTxt)}</div>` : ""}
+            ${ilTxt ? `<div class="sci-row"><strong>${he ? "רלוונטיות לישראל:" : "Israel angle:"}</strong> ${esc(ilTxt)}</div>` : ""}
+            <div class="sci-foot">
+              <a class="sci-link" href="${esc(it.url || "#")}" target="_blank" rel="noopener">${esc(it.source || (he ? "מקור" : "Source"))} ↗</a>
+              <span>${hzTxt ? `${he ? "אופק:" : "Horizon:"} ${esc(hzTxt)}` : ""}</span>
+            </div>
+          </article>`;
+        }).join("") : `<div class="sci-card"><p style="margin:0;opacity:.8">${he ? "אין פריטים בקטגוריה זו במהדורה האחרונה." : "No items in this pillar in the latest edition."}</p></div>`;
+
+        return `<section>
+          <div class="sci-hero">
+            <h2>${he ? "🔬 רדאר מדע וטכנולוגיה עמוקה" : "🔬 Frontier Science & Deep-Tech Radar"}</h2>
+            <p>${esc(sumTxt || (he ? "פריצות דרך מדעיות בסיסיות (TRL 2–7) התומכות בתחומי ההגנ״א, האוויר, התקיפה והים · מתעדכן מדי יום שישי." : "Foundational scientific breakthroughs (TRL 2-7) enabling air, aerial, strike, and naval defense · updated weekly on Fridays."))}</p>
+            <div style="margin-top:8px;font-size:.78rem;opacity:.75">${he ? "מהדורה:" : "Edition:"} ${esc(ed.date || "")} · ${allItems.length} ${he ? "פריצות דרך מאומתות" : "verified breakthroughs"}</div>
+          </div>
+          <div class="sci-pills">${pillsHtml}</div>
+          ${cardsHtml}
+        </section>`;
+      }
+
       function renderWeeklyView(he) {
         const { dates, currentKey, data } = getActiveWeeklyData();
         const syn = data.synthesis || {};
@@ -3390,6 +3520,8 @@ ${relatedContext || "None"}`;
         document.getElementById("pill-naval").textContent = he ? "זירה ימית" : "Naval";
         const pillWk = document.getElementById("pill-weekly");
         if (pillWk) pillWk.textContent = he ? "סיכום שבועי" : "Weekly Brief";
+        const pillSci = document.getElementById("pill-science");
+        if (pillSci) pillSci.textContent = he ? "🔬 מדע עמוק" : "🔬 Deep Science";
         document.getElementById("pill-archive").textContent = he ? "מהדורות" : "Editions";
 
         document.getElementById("nav-lbl-today").textContent = he ? "היום" : "Today";
@@ -3409,6 +3541,12 @@ ${relatedContext || "None"}`;
         if (state.tab === "weekly") {
           if (leafletMap) { leafletMap.remove(); leafletMap = null; }
           main.innerHTML = renderWeeklyView(he);
+          renderMiniplayer();
+          return;
+        }
+        if (state.tab === "science") {
+          if (leafletMap) { leafletMap.remove(); leafletMap = null; }
+          main.innerHTML = renderScienceView(he);
           renderMiniplayer();
           return;
         }
