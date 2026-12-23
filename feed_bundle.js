@@ -1,9 +1,10 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-23-1000",
+ "updated_at": "2026-12-23-science",
  "dates": [
   "2026-12-23-1000",
   "2026-12-23-0600",
+  "2026-12-23-science",
   "2026-12-22-2200",
   "2026-12-22-1800",
   "2026-12-22-1400",
@@ -14969,6 +14970,209 @@ window.DEFENSE_BRIEF_FEED = {
      "local_src": "img/2026-12-23-0600/D1.jpg"
     }
    }
+  },
+  "2026-12-23-science": {
+   "date": "2026-12-23",
+   "generated_at": "2026-12-23T08:21:42Z",
+   "model": "gemini-3-flash-preview",
+   "stats": {
+    "sources_ok": 12,
+    "sources_total": 12,
+    "raw_leads": 59,
+    "skipped_already_covered": 4,
+    "selected_leads": 40,
+    "items_published": 3,
+    "urls_dropped": 3
+   },
+   "summary": {
+    "he": "הסקירה היום מתמקדת בפריצות דרך בתחום הניווט הקוונטי והחזותי ללא GPS, לצד האצה דרמטית בפיתוח לייזרים רבי-עוצמה באמצעות בינה מלאכותית. טכנולוגיות אלו מבטיחות עליונות מבצעית בסביבות רוויות ל״א ובזירות לחימה מרוחקות.",
+    "en": "Today's review highlights breakthroughs in quantum and visual navigation for GPS-denied environments, alongside a dramatic acceleration in high-power laser development via AI. These technologies ensure operational superiority in EW-saturated environments and remote combat theaters."
+   },
+   "pillars": {
+    "photonics_laser": {
+     "emoji": "⚡",
+     "he": "לייזר ופוטוניקה",
+     "en": "Lasers & Photonics"
+    },
+    "quantum_pnt": {
+     "emoji": "🧭",
+     "he": "קוונטום ו-PNT",
+     "en": "Quantum & PNT"
+    },
+    "materials_hypersonic": {
+     "emoji": "🔥",
+     "he": "חומרים והיפרסוניקה",
+     "en": "Hypersonics & Materials"
+    },
+    "semiconductors_radar": {
+     "emoji": "📡",
+     "he": "שבבים ומכ״ם",
+     "en": "Semiconductors & Radar"
+    },
+    "neuromorphic_autonomy": {
+     "emoji": "🤖",
+     "he": "AI ואוטונומיה",
+     "en": "Neuromorphic AI & Autonomy"
+    },
+    "power_propulsion": {
+     "emoji": "🔋",
+     "he": "אנרגיה והנעה",
+     "en": "Power & Propulsion"
+    }
+   },
+   "items": [
+    {
+     "id": "S1",
+     "pillar": "photonics_laser",
+     "domains": [
+      "air",
+      "aerial"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "5–8 שנים",
+      "en": "5-8 yrs"
+     },
+     "source": "arXiv Lasers & Photonics",
+     "url": "https://arxiv.org/abs/2612.37027v1",
+     "h": {
+      "he": "סימולציית פילמנטציה של לייזר מהחלל לקרקע לטווחים ארוכים",
+      "en": "Simulation of Long-Distance Spaceborne Laser Filaments"
+     },
+     "discovery": {
+      "he": "הדמיה מלאה של התפשטות פולסי לייזר פמטו-שנייה ממסלול של 400 ק״מ עד ליצירת פילמנטים באטמוספירה התחתונה.",
+      "en": "Full-link simulation of femtosecond laser pulse propagation from a 400km orbit to generate filaments in the lower troposphere."
+     },
+     "defense_app": {
+      "he": "מאפשר פיתוח מערכות LIDAR מבוססות חלל ברזולוציה קיצונית ואפשרות להעברת אנרגיה מכוונת מהחלל לקרקע.",
+      "en": "Enables development of space-based LIDAR with extreme resolution and potential for space-to-ground directed energy applications."
+     },
+     "israel": {
+      "he": "תומך במחקר הלאומי בתחום הלייזר והלוויינות (מפא״ת) ליצירת יכולות איסוף מודיעין אקטיביות מהחלל.",
+      "en": "Supports national R&D in lasers and satellites (MAFAT) for creating active space-based ISR capabilities."
+     },
+     "geo": {
+      "lat": 32.1534,
+      "lng": 34.9606,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-science__s1",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "pillar": "neuromorphic_autonomy",
+     "domains": [
+      "aerial",
+      "strike"
+     ],
+     "trl": "TRL 4-5",
+     "horizon": {
+      "he": "2–3 שנים",
+      "en": "2-3 yrs"
+     },
+     "source": "arXiv Robotics & Swarms",
+     "url": "https://arxiv.org/abs/2612.36778v1",
+     "h": {
+      "he": "ניווט חזותי מבוסס גרף בזמן אמת ללא מפה או GPS",
+      "en": "Navigate on the Fly: Mapless Visual Navigation from Monocular Video"
+     },
+     "discovery": {
+      "he": "שיטה לניווט אוטונומי המבוססת על וידאו מונוקולרי בלבד, המשלבת התאמת נקודות עניין עם הערכת עומק נוירו-אנליטית ללא צורך במידול תלת-ממדי מראש.",
+      "en": "A method for autonomous navigation using only monocular video, combining keypoint matching with neuro-analytical depth estimation without pre-existing maps or 3D reconstruction."
+     },
+     "defense_app": {
+      "he": "מאפשר לכטב״ם מתאבד או רחפן סיור לפעול בתוך מבנים או בשטח לא מוכר ללא תלות בתקשורת או בלוויינים.",
+      "en": "Enables loitering munitions or ISR drones to operate inside buildings or unknown terrain without reliance on data links or satellites."
+     },
+     "israel": {
+      "he": "יכולת ליבה עבור רחפנים טקטיים הפועלים בשטח בנוי וצפוף (לוט״ר).",
+      "en": "Core capability for tactical drones operating in dense urban environments (CT operations)."
+     },
+     "geo": {
+      "lat": 31.9908,
+      "lng": 34.6309,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-science__s2",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "pillar": "semiconductors_radar",
+     "domains": [
+      "air",
+      "aerial"
+     ],
+     "trl": "TRL 2-3",
+     "horizon": {
+      "he": "7–10 שנים",
+      "en": "7-10 yrs"
+     },
+     "source": "arXiv Hypersonic Materials & UWBG",
+     "url": "https://arxiv.org/abs/2612.36897v1",
+     "h": {
+      "he": "שליטה אטומית בנקעים בגליום ניטריד (GaN)",
+      "en": "Atomic-Scale Dislocation Tailoring in Gallium Nitride"
+     },
+     "discovery": {
+      "he": "שימוש באלומת אלקטרונים ממוקדת לשינוי מבנה הנקעים בגבישי GaN, מה שמאפשר שליטה בתכונות החשמליות ברמה האטומית.",
+      "en": "Using focused electron beams to switch dislocation configurations in GaN crystals, allowing atomic-level control over electrical properties."
+     },
+     "defense_app": {
+      "he": "שיפור משמעותי באמינות ובהספק של רכיבי מכ״ם ולוחמה אלקטרונית (ל״א) מבוססי GaN.",
+      "en": "Significant improvement in the reliability and power density of GaN-based radar and Electronic Warfare (EW) components."
+     },
+     "israel": {
+      "he": "תשתית טכנולוגית למכ״מים עתידיים של אלתא ורכיבי תקשורת חסינים.",
+      "en": "Technological foundation for future ELTA radars and resilient communication components."
+     },
+     "geo": {
+      "lat": 31.9234,
+      "lng": 34.7572,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-science__s3",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    }
+   ],
+   "photos": {}
   },
   "2026-12-22-2200": {
    "date": "2026-12-22",
