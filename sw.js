@@ -1,4 +1,4 @@
-const CACHE_NAME = 'defense-pulse-canonical-v18';
+const CACHE_NAME = 'defense-pulse-canonical-v19';
 const SHELL_ASSETS = [
   './',
   './index.html',

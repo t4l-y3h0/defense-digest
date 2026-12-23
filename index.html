@@ -3227,19 +3227,18 @@ ${relatedContext || "None"}`;
         const pillars = ed.pillars || state.scienceData.pillars || {};
         const domLbl = he ? { air: "הגנ״א", aerial: "אווירי", strike: "תקיפה", naval: "ימי" } : { air: "Air Def", aerial: "Aerial", strike: "Strike", naval: "Naval" };
         const sumTxt = ed.summary ? (he ? ed.summary.he : ed.summary.en) : "";
-        const pillKeys = [
-          ["all", he ? "הכל" : "All"],
-          ["photonics_laser", he ? "⚡ לייזר ופוטוניקה" : "⚡ Lasers"],
-          ["quantum_pnt", he ? "🧭 קוונטום ו-PNT" : "🧭 Quantum PNT"],
-          ["materials_hypersonic", he ? "🔥 חומרים והיפרסוניקה" : "🔥 Materials"],
-          ["semiconductors_radar", he ? "📡 שבבים ומכ״ם" : "📡 Chips & Radar"],
-          ["neuromorphic_autonomy", he ? "🤖 AI ואוטונומיה" : "🤖 Edge AI"],
-          ["power_propulsion", he ? "🔋 אנרגיה והנעה" : "🔋 Power"]
-        ];
-        const pillsHtml = pillKeys.map(([k, lbl]) =>
-          `<button type="button" class="sci-pill ${state.sciencePillar === k ? "active" : ""}" onclick="setSciencePillar('${k}')">${lbl}</button>`
-        ).join("");
         const allItems = ed.items || [];
+        const pillKeys = [
+          ["all", `${he ? "הכל" : "All"} (${allItems.length})`, allItems.length],
+          ...Object.entries(pillars).map(([k, pm]) => {
+            const cnt = allItems.filter(x => x.pillar === k).length;
+            const name = he ? (pm.he || k) : (pm.en || k);
+            return [k, `${pm.emoji || "🔬"} ${name}${cnt ? ` (${cnt})` : ""}`, cnt];
+          })
+        ];
+        const pillsHtml = pillKeys.map(([k, lbl, cnt]) =>
+          `<button type="button" class="sci-pill ${state.sciencePillar === k ? "active" : ""}" style="${cnt ? "" : "opacity:.55"}" onclick="setSciencePillar('${esc(k)}')">${esc(lbl)}</button>`
+        ).join("");
         const items = state.sciencePillar === "all" ? allItems : allItems.filter(x => x.pillar === state.sciencePillar);
         const cardsHtml = items.length ? items.map(it => {
           const pm = pillars[it.pillar] || { emoji: "🔬", he: "מדע עמוק", en: "Deep Science" };
