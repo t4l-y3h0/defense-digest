@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-23-science",
  "dates": [
+  "2026-12-23-1800",
   "2026-12-23-1400",
   "2026-12-23-1000",
   "2026-12-23-0600",
@@ -13607,6 +13608,509 @@
   }
  ],
  "digests": {
+  "2026-12-23-1800": {
+   "date": "2026-12-23",
+   "slot": "1800",
+   "wstart": "2026-12-23T12:02:00Z",
+   "wend": "2026-12-23T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Four NATO allies have placed a major order for Patriot GEM-T interceptors to be produced at a new facility in Germany.",
+      "A former HAL executive warns that India's indigenous 5th-generation fighter (AMCA) may not be operational until 2045, citing the 2018 exit from the FGFA program.",
+      "The Indian Air Force has issued a tender for digital VHF communication sets to standardize hardware at the Hasimara airbase.",
+      "South Korea has inducted its second KDX-III Batch-II Aegis destroyer, the ROKS Dasan Jeong Yak-yong, ahead of schedule to bolster regional maritime defense.",
+      "Italy has expanded its next-generation minehunter program, signing a contract addendum for a sixth CNG-C vessel with Leonardo and Intermarine."
+     ],
+     "he": [
+      "ארבע בעלות ברית בנאט״ו חתמו על הזמנה משמעותית למיירטי פטריוט מדגם GEM-T שייוצרו במפעל חדש בגרמניה.",
+      "בכיר לשעבר ב-HAL מזהיר כי מטוס הקרב ההודי מהדור החמישי (AMCA) עלול להתעכב עד שנת 2045, על רקע הפרישה מפרויקט ה-FGFA ב-2018.",
+      "חיל האוויר ההודי פרסם מכרז להצטיידות במערכות קשר VHF דיגיטליות לסטנדרטיזציה של חומרת הקשר בבסיס הסימארה.",
+      "דרום קוריאה חנכה את משחטת ה-Aegis השנייה מסדרת KDX-III Batch-II, ה-ROKS Dasan Jeong Yak-yong, לפני המועד המתוכנן לחיזוק ההגנה הימית האזורית.",
+      "איטליה הרחיבה את תוכנית שולות המוקשים מהדור הבא, עם חתימת נספח לחוזה עבור ספינה שישית מסדרת CNG-C מתוצרת לאונרדו ואינטרמרין."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Jets",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Former HAL Executive Warns of AMCA Delays Until 2045, Criticizes FGFA Exit",
+      "he": "בכיר לשעבר ב-HAL מזהיר: מטוס הקרב AMCA עלול להתעכב עד 2045; ביקורת על הפרישה מפרויקט ה-FGFA"
+     },
+     "s": {
+      "en": "Syam Nath G., former Executive Director of HAL, warned that India's 5th-gen AMCA project faces severe delays and may not be ready until 2045, leaving a critical capability gap compared to China.",
+      "he": "סיאם נאת׳ ג׳י, לשעבר מנהל בכיר ב-HAL, הזהיר כי פרויקט ה-AMCA מהדור החמישי סובל מעיכובים קשים וייתכן שלא יהיה מוכן לפני 2045, מה שיוצר פער יכולות קריטי מול סין."
+     },
+     "what": {
+      "en": "Nath argued that India's 2018 withdrawal from the Indo-Russian Fifth Generation Fighter Aircraft (FGFA) collaboration was a strategic error, claiming the aircraft could have been in service by 2030. He also criticized the decision to assign the AMCA prototype project to a private sector-led group while excluding HAL, expressing doubt that private firms can overcome the complex challenges of stealth fighter development alone.",
+      "he": "נאת׳ טען כי פרישת הודו ב-2018 מהפרויקט המשותף עם רוסיה (FGFA) הייתה טעות אסטרטגית, וטען כי המטוס יכול היה להיכנס לשירות כבר ב-2030. הוא מתח ביקורת גם על ההחלטה להטיל את פיתוח אב-הטיפוס של ה-AMCA על קבוצה בהובלת המגזר הפרטי תוך הדרת HAL, והביע ספק ביכולתן של חברות פרטיות להתגבר לבדן על האתגרים המורכבים של פיתוח מטוס חמקן."
+     },
+     "figs": {
+      "en": "AMCA projected readiness: 2045; FGFA exit year: 2018; Original FGFA service target: 2030.",
+      "he": "צפי מוכנות AMCA: שנת 2045; שנת פרישה מ-FGFA: 2018; יעד שירות מקורי ל-FGFA: שנת 2030.",
+      "val": null,
+      "buyer": "Indian Air Force",
+      "seller": "HAL / Private Sector Group",
+      "item": "AMCA 5th Gen Fighter"
+     },
+     "why": {
+      "en": "Highlights the industrial and strategic risks in India's 'Atmanirbhar Bharat' (self-reliance) drive, specifically the tension between state-owned giants and emerging private defense firms.",
+      "he": "מדגיש את הסיכונים התעשייתיים והאסטרטגיים במאמצי השירות העצמי של הודו (Atmanirbhar Bharat), ובמיוחד את המתח בין ענקיות ממשלתיות לחברות ביטחוניות פרטיות צומחות."
+     },
+     "israel": {
+      "en": "Delays in India's indigenous fighter programs often increase the window for Israeli defense firms to provide advanced avionics, radars (ELM-2052/2060), and EW suites for interim platforms like the Tejas or Rafale.",
+      "he": "עיכובים בתוכניות מטוסי הקרב המקומיות של הודו מגדילים לרוב את ההזדמנויות עבור חברות ביטחוניות ישראליות לספק אוויוניקה מתקדמת, מכ״מים (ELM-2052/2060) ומערכות ל״א לפלטפורמות ביניים כמו ה-Tejas או ה-Rafale."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/ex-hal-executive-fgfa-amca-2045-warning"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/gap-with-china-too-large-former-hal.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/10/AMCA-stealth-jet-for-India.jpeg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.6571,
+      "lng": 77.085,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1800__b1",
+       "name_en": "AMCA 5th Gen Fighter",
+       "name_he": "AMCA 5th Gen Fighter (מטוסי קרב)",
+       "manufacturer": "HAL / Private Sector Group",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "AMCA projected readiness: 2045; FGFA exit year: 2018; Original FGFA service target: 2030.",
+       "specs_he": "צפי מוכנות AMCA: שנת 2045; שנת פרישה מ-FGFA: 2018; יעד שירות מקורי ל-FGFA: שנת 2030."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Communications",
+     "typeHe": "מערכות קשר",
+     "h": {
+      "en": "IAF Issues Tender for 11 Digital VHF Transceiver Sets for Hasimara Airbase",
+      "he": "חיל האוויר ההודי פרסם מכרז ל-11 מערכות קשר VHF דיגיטליות לבסיס הסימארה"
+     },
+     "s": {
+      "en": "The Indian Air Force is procuring 11 digital VHF base and mobile transceiver sets for its 16 Wing station in Hasimara, West Bengal, with a 60-day delivery timeline.",
+      "he": "חיל האוויר ההודי רוכש 11 מערכות קשר VHF דיגיטליות (בסיסיות וניידות) עבור כנף 16 בבסיס הסימארה, עם לוח זמנים לאספקה תוך 60 יום."
+     },
+     "what": {
+      "en": "The tender (GEM/2026/B/8121864) specifies hardware conforming to Ministry of Home Affairs (MHA) standards, requiring a channel capacity of 750–800 channels and low audio distortion (2-3%).",
+      "he": "המכרז (GEM/2026/B/8121864) מגדיר חומרה העומדת בתקני משרד הפנים ההודי (MHA), עם דרישה לקיבולת של 750–800 ערוצים ועיוות שמע נמוך (2-3%)."
+     },
+     "figs": {
+      "en": "Qty: 11 units; Delivery: 60 days; Channel capacity: 750-800.",
+      "he": "כמות: 11 יחידות; אספקה: 60 יום; קיבולת ערוצים: 750-800.",
+      "val": null,
+      "buyer": "Indian Air Force (16 Wing)",
+      "seller": "TBD",
+      "item": "Digital VHF Transceiver Sets"
+     },
+     "why": {
+      "en": "Standardization of communication hardware across military and home affairs specifications to improve inter-agency interoperability.",
+      "he": "סטנדרטיזציה של חומרת קשר בין מפרטי צה״ל למשרד לביטחון לאומי לשיפור הקישוריות הבין-ארגונית."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit Systems are major suppliers of software-defined radios (SDR) to India; standardized tenders provide benchmarks for future high-end comms requirements.",
+      "he": "חברות ישראליות כמו אלביט מערכות הן ספקיות מרכזיות של מכשירי קשר מבוססי תוכנה (SDR) להודו; מכרזים סטנדרטיים מהווים נקודת ייחוס לדרישות קשר עתידיות מתקדמות."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-11-digital-vhf-radio-tender-has-imara"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/11/images-69.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5986,
+      "lng": 77.419,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1800__b2",
+       "name_en": "Digital VHF Transceiver Sets",
+       "name_he": "Digital VHF Transceiver Sets (מערכות קשר)",
+       "manufacturer": "TBD",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Qty: 11 units; Delivery: 60 days; Channel capacity: 750-800.",
+       "specs_he": "כמות: 11 יחידות; אספקה: 60 יום; קיבולת ערוצים: 750-800."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "South Korea Inducts Second KDX-III Batch-II Aegis Destroyer Ahead of Schedule",
+      "he": "דרום קוריאה חונכת את משחתת ה-Aegis השנייה מסדרת KDX-III Batch-II לפני המועד המתוכנן."
+     },
+     "s": {
+      "en": "The ROK Navy received the ROKS Dasan Jeong Yak-yong (DDG-996), an 11,000-ton Aegis-equipped destroyer, following successful sea trials by HD Hyundai Heavy Industries.",
+      "he": "הצי הדרום קוריאני קיבל את ה-ROKS Dasan Jeong Yak-yong (DDG-996), משחתת Aegis במשקל 11,000 טון, לאחר ניסויים ימיים מוצלחים שביצעה חברת HD Hyundai Heavy Industries."
+     },
+     "what": {
+      "en": "The vessel is the second of three destroyers in the KDX-III Batch-II (Jeongjo the Great-class) program. It features the Aegis combat system, a length of 170 meters, and a full-load displacement of up to 12,000 metric tons. Propulsion is provided by four gas turbines and two auxiliary electric units, enabling high-speed and efficient transit. The ship was launched in September 2025 and delivered ahead of its original 2027 target.",
+      "he": "הספינה היא השנייה מתוך שלוש משחתות בתוכנית KDX-III Batch-II (סדרת Jeongjo the Great). היא מצוידת במערכת הקרב Aegis, אורכה 170 מטרים, והדחק מלא שלה מגיע ל-12,000 טון. מערכת ההנעה מבוססת על ארבע טורבינות גז ושתי יחידות חשמליות עזר, המאפשרות מהירות גבוהה ושיוט יעיל. הספינה הושקה בספטמבר 2025 ונמסרה לפני מועד היעד המקורי שנקבע ל-2027."
+     },
+     "figs": {
+      "en": "Qty: 2nd of 3; Displacement: 8,200t (empty) / 11,000-12,000t (full); Length: 170m; Width: 21m.",
+      "he": "כמות: 2 מתוך 3; הדחק: 8,200 טון (ריק) / 11,000-12,000 טון (מלא); אורך: 170 מטר; רוחב: 21 מטר.",
+      "val": "None disclosed",
+      "buyer": "Republic of Korea Navy",
+      "seller": "HD Hyundai Heavy Industries",
+      "item": "KDX-III Batch-II Aegis Destroyer"
+     },
+     "why": {
+      "en": "Strengthens South Korea's blue-water naval capabilities and ballistic missile defense integration within the Aegis network.",
+      "he": "המהלך מחזק את יכולות הצי של דרום קוריאה במים עמוקים (Blue-water navy) ואת שילוב ההגנה מפני טילים בליסטיים בתוך רשת ה-Aegis."
+     },
+     "israel": {
+      "en": "South Korea is a key strategic defense partner for Israel; the integration of advanced Aegis systems on large surface combatants serves as a benchmark for regional naval power shifts.",
+      "he": "דרום קוריאה היא שותפה ביטחונית אסטרטגית של ישראל; שילוב מערכות Aegis מתקדמות על כלי שיט גדולים מהווה מדד לשינויים במאזן הכוחות הימי האזורי."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42600"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/ROKS-Dasan-Delivery_1-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 37.5681,
+      "lng": 127.0628,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1800__d1",
+       "name_en": "KDX-III Batch-II Aegis Destroyer",
+       "name_he": "KDX-III Batch-II Aegis Destroyer (פלטפורמה ימית)",
+       "manufacturer": "HD Hyundai Heavy Industries",
+       "country": "KR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Qty: 2nd of 3; Displacement: 8,200t (empty) / 11,000-12,000t (full); Length: 170m; Width: 21m.",
+       "specs_he": "כמות: 2 מתוך 3; הדחק: 8,200 טון (ריק) / 11,000-12,000 טון (מלא); אורך: 170 מטר; רוחב: 21 מטר."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Naval Platform",
+     "typeHe": "פלטפורמה ימית",
+     "h": {
+      "en": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+      "he": "איטליה חותמת על נספח לחוזה לרכש שולת מוקשים שישית מהדור הבא."
+     },
+     "s": {
+      "en": "Intermarine and Leonardo have finalized an agreement for a sixth CNG-C vessel for the Italian Navy, leaving two options remaining from the 2024 framework.",
+      "he": "חברות אינטרמרין (Intermarine) ולאונרדו (Leonardo) חתמו על הסכם לאספקת ספינת CNG-C שישית עבור הצי האיטלקי, מה שמותיר שתי אופציות נוספות במסגרת ההסכם מ-2024."
+     },
+     "what": {
+      "en": "The addendum covers the supply of the sixth Next-Generation Coastal Minehunter (CNG-C), including logistics support and essential equipment for full operational capability. The CNG-C program is designed for mine detection and clearance operations using advanced sensors and autonomous systems. This follows the initial July 2024 contract for five units plus options for three more.",
+      "he": "הנספח מכסה את אספקת שולת המוקשים החופית השישית מהדור הבא (CNG-C), כולל תמיכה לוגיסטית וציוד חיוני להשגת כשירות מבצעית מלאה (FOC). תוכנית ה-CNG-C מיועדת למבצעי גילוי ונטרול מוקשים באמצעות חיישנים מתקדמים ומערכות אוטונומיות. זאת בהמשך לחוזה המקורי מיולי 2024 לחמש יחידות ואופציות לשלוש נוספות."
+     },
+     "figs": {
+      "en": "Qty: 1 additional vessel (6th total); Options: 2 remaining.",
+      "he": "כמות: ספינה אחת נוספת (6 בסך הכל); אופציות: 2 נותרו.",
+      "val": "None disclosed",
+      "buyer": "Italian Navy (NAVARM)",
+      "seller": "Intermarine (IMMSI Group) & Leonardo",
+      "item": "Next-Generation Coastal Minehunter (CNG-C)"
+     },
+     "why": {
+      "en": "Ensures the Italian Navy maintains a modern, high-tech capability for securing vital sea lines of communication against evolving underwater threats.",
+      "he": "המהלך מבטיח שהצי האיטלקי ישמור על יכולת מודרנית וטכנולוגית לאבטחת נתיבי שיט חיוניים מפני איומים תת-ימיים מתפתחים."
+     },
+     "israel": {
+      "en": "Leonardo is a major global defense player and partner in several Israeli programs; advancements in mine warfare tech are relevant to Mediterranean maritime security.",
+      "he": "לאונרדו היא שחקנית ביטחונית גלובלית מרכזית ושותפה במספר תוכניות ישראליות; התפתחויות בטכנולוגיית לוחמת מוקשים רלוונטיות לביטחון הימי בים התיכון."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter"
+      },
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/intermarine-immsi-group-and-leonardo-addenum-signed-with-navram-for-the-procurement-of-the-sixth-next-generation-coastal-minehunter-for-the-italian-navy"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/CNG-C.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 41.7927,
+      "lng": 12.2844,
+      "label_en": "Italy (Rome / Leonardo)",
+      "label_he": "איטליה (רומא / לאונרדו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1800__d2",
+       "name_en": "Next-Generation Coastal Minehunter (CNG-C)",
+       "name_he": "Next-Generation Coastal Minehunter (CNG-C) (פלטפורמה ימית)",
+       "manufacturer": "Intermarine (IMMSI Group) & Leonardo",
+       "country": "IT",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Qty: 1 additional vessel (6th total); Options: 2 remaining.",
+       "specs_he": "כמות: ספינה אחת נוספת (6 בסך הכל); אופציות: 2 נותרו."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Munitions",
+     "typeHe": "חימוש",
+     "h": {
+      "en": "Leonardo Reports 12 Global Customers for 76mm HE-MOM-A1 Naval Ammunition",
+      "he": "לאונרדו מדווחת על 12 לקוחות גלובליים לתחמושת הימית 76 מ״מ HE-MOM-A1."
+     },
+     "s": {
+      "en": "The combat-proven 76 HE-MOM-A1 ammunition, featuring a 4AP multi-function fuse, has been adopted by 12 navies for defense against drones and missiles.",
+      "he": "התחמושת המוכחת מבצעית 76 HE-MOM-A1, הכוללת מרעום רב-תכליתי 4AP, אומצה על ידי 12 ציים להגנה מפני כטב״מים וטילים."
+     },
+     "what": {
+      "en": "Developed with KNDS Ammo Italy, the 76 HE-MOM-A1 is designed for Leonardo's 76/62 mm naval guns. It utilizes the 4AP Multi-Function Programmable Fuse (MFPF) and a High Explosive Pre-Formed Fragmentation (PFF) warhead. The system has demonstrated high reliability in recent operations in the Red Sea and Gulf of Aden, effectively engaging low-radar cross-section targets like drones and high-speed missiles.",
+      "he": "התחמושת, שפותחה בשיתוף עם KNDS Ammo Italy, מיועדת לתותחי 76/62 מ״מ של לאונרדו. היא משתמשת במרעום רב-תכליתי ניתן לתכנות (MFPF) מסוג 4AP ובראש קרב רסס (PFF). המערכת הוכיחה אמינות גבוהה במבצעים אחרונים בים האדום ובמפרץ עדן, תוך פגיעה יעילה במטרות בעלות חתימת מכ״ם נמוכה כמו כטב״מים וטילים מהירים."
+     },
+     "figs": {
+      "en": "Qty: 12 end users; Fuse: 4AP Multi-Function Programmable; Caliber: 76/62 mm.",
+      "he": "כמות: 12 משתמשי קצה; מרעום: 4AP רב-תכליתי ניתן לתכנות; קליבר: 76/62 מ״מ.",
+      "val": "None disclosed",
+      "buyer": "12 International Navies (including Italy)",
+      "seller": "Leonardo / KNDS Ammo Italy",
+      "item": "76 HE-MOM-A1 Ammunition"
+     },
+     "why": {
+      "en": "Highlights the shift toward programmable, multi-role naval munitions to counter asymmetric threats like USVs and loitering munitions.",
+      "he": "הנתונים מדגישים את המעבר לשימוש בתחמושת ימית רב-תכליתית וניתנת לתכנות כדי להתמודד עם איומים אסימטריים כמו כשב״מים וחימוש משוטט."
+     },
+     "israel": {
+      "en": "Relevant to the IDF Navy's Sa'ar 6 and Sa'ar 4.5 fleets, which utilize 76mm guns; combat data from the Red Sea against Houthi threats directly informs Israeli naval defense strategies.",
+      "he": "הנושא רלוונטי לצי ספינות הסער 6 והסער 4.5 של חיל הים, המשתמשות בתותחי 76 מ״מ; נתונים מבצעיים מהים האדום נגד איומי החות׳ים משפיעים ישירות על אסטרטגיות ההגנה הימית של ישראל."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/leonardo-details-munitions-for-medium-and-heavy-guns-a-key-support-to-naval-missions"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Leonardo-76-127-mm-ammo_01-300x200.jpg",
+     "photo_outlet": "EDR Magazine",
+     "geo": {
+      "lat": 41.9586,
+      "lng": 12.7213,
+      "label_en": "Italy (Rome / Leonardo)",
+      "label_he": "איטליה (רומא / לאונרדו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1800__d3",
+       "name_en": "76 HE-MOM-A1 Ammunition",
+       "name_he": "76 HE-MOM-A1 Ammunition (חימוש)",
+       "manufacturer": "Leonardo / KNDS Ammo Italy",
+       "country": "IT",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Qty: 12 end users; Fuse: 4AP Multi-Function Programmable; Caliber: 76/62 mm.",
+       "specs_he": "כמות: 12 משתמשי קצה; מרעום: 4AP רב-תכליתי ניתן לתכנות; קליבר: 76/62 מ״מ."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-23-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2024/01/240103-patriot01.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Four allies order Patriot GEM-T missiles through NATO",
+     "caption_he": "בעלות ברית בנאט״ו מזמינות מיירטי פטריוט מדגם GEM-T מייצור גרמני",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Patriot missile system launch",
+     "context_reason": "The image depicts a Patriot missile system firing, which is the exact military hardware discussed in the article.",
+     "dimensions": "1600x909",
+     "local_src": "img/2026-12-23-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/10/AMCA-stealth-jet-for-India.jpeg",
+     "outlet": "IDRW",
+     "caption_en": "AMCA May Not Be Ready Even by 2045, Former HAL Executive Warns",
+     "caption_he": "בכיר לשעבר ב-HAL מזהיר: מטוס הקרב AMCA עלול להתעכב עד 2045; ביקורת על הפרישה מפרויקט ה-FGFA",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the Indian AMCA stealth fighter jet on display at an exhibition",
+     "context_reason": "The image shows a physical model of the AMCA, which is the direct subject of the article.",
+     "dimensions": "1200x898",
+     "local_src": "img/2026-12-23-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/11/images-69.jpg",
+     "outlet": "IDRW",
+     "caption_en": "IAF Procurement Targets New VHF Communication Sets in North Bengal",
+     "caption_he": "חיל האוויר ההודי פרסם מכרז ל-11 מערכות קשר VHF דיגיטליות לבסיס הסימארה",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Military-grade digital VHF transceiver radio set",
+     "context_reason": "The image depicts a tactical military radio transceiver, which directly corresponds to the procurement of digital VHF transceiver sets mentioned in the article.",
+     "dimensions": "701x438",
+     "local_src": "img/2026-12-23-1800/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/ROKS-Dasan-Delivery_1-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer",
+     "caption_he": "דרום קוריאה חונכת את משחתת ה-Aegis השנייה מסדרת KDX-III Batch-II לפני המועד המתוכנן.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Official handover ceremony of the ROKS Dasan Jeong Yak-yong destroyer",
+     "context_reason": "The image shows military and industry officials at the official delivery ceremony for the specific vessel mentioned in the article.",
+     "dimensions": "1600x940",
+     "local_src": "img/2026-12-23-1800/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/CNG-C.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+     "caption_he": "איטליה חותמת על נספח לחוזה לרכש שולת מוקשים שישית מהדור הבא.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "italy signs contract addendum for sixth next-generation coastal minehunter",
+     "context_reason": "Article photo matched keywords: coastal, signs, contract, for",
+     "dimensions": "1600x1093",
+     "local_src": "img/2026-12-23-1800/D2.jpg"
+    },
+    "D3": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Leonardo-76-127-mm-ammo_01-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Leonardo details munitions for medium and heavy guns: a key support to naval missions",
+     "caption_he": "לאונרדו מדווחת על 12 לקוחות גלובליים לתחמושת הימית 76 מ״מ HE-MOM-A1.",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Leonardo naval gun system firing ammunition",
+     "context_reason": "The image depicts a naval gun system firing, which directly illustrates the context of Leonardo's naval ammunition mentioned in the article.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-23-1800/D3.jpg"
+    }
+   }
+  },
   "2026-12-23-1400": {
    "date": "2026-12-23",
    "slot": "1400",
@@ -84368,6 +84872,10 @@
        "u": "https://militarnyi.com/en/news/swedish-patriot-batteries-deployed-to-defend-polish-logistics-hub-used-to-deliver-aid-to-ukraine/"
       },
       {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato"
+      },
+      {
        "t": "Swedish Armed Forces",
        "u": "https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-patriot-air-defence-system-deployed-to-poland-3486476"
       },
@@ -84404,12 +84912,14 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-08-2300",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-23-1800"
      ],
      "_all_countries": [
+      "de",
       "pl",
       "se"
      ],
@@ -84434,6 +84944,14 @@
        },
        "t": "Swedish Armed Forces",
        "edition": "2026-12-09"
+      },
+      {
+       "h": {
+        "en": "NATO Allies Order Patriot GEM-T Interceptors via New German Production Facility",
+        "he": "בעלות ברית בנאט״ו מזמינות מיירטי פטריוט מדגם GEM-T מייצור גרמני"
+       },
+       "t": "UK Defence Journal",
+       "edition": "2026-12-23-1800"
       }
      ]
     },
