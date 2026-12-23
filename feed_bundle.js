@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-23-0600",
+ "updated_at": "2026-12-23-1000",
  "dates": [
+  "2026-12-23-1000",
   "2026-12-23-0600",
   "2026-12-22-2200",
   "2026-12-22-1800",
@@ -13604,6 +13605,595 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-23-1000": {
+   "date": "2026-12-23",
+   "slot": "1000",
+   "wstart": "2026-12-23T04:02:00Z",
+   "wend": "2026-12-23T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Conducts Maiden Flight Test of Arrow 4 Interceptor Amid Massive Logistics Surge",
+      "Indian Air Force Formally Inducts Indigenous HTT-40 'Ankur' Basic Trainer",
+      "Former HAL Official Slams Exclusion of State Giant from AMCA Stealth Fighter Prototype Program",
+      "India's Coratia Technologies begins delivery of indigenous JalaSimha ROVs to the Navy under a landmark INR 66 crore contract.",
+      "Iran initiates UN Security Council action against the UAE following claims by a former air chief regarding deep-strike operations on Tehran."
+     ],
+     "he": [
+      "ישראל ביצעה ניסוי טיסה ראשון במיירט 'חץ 4' במקביל למאמץ לוגיסטי רחב היקף",
+      "חיל האוויר ההודי חנך רשמית את מטוס האימון הבסיסי 'אנקור' (HTT-40) מתוצרת מקומית",
+      "בכיר לשעבר ב-HAL תוקף את הרחקת ענקית התעופה מתוכנית אב-הטיפוס של מטוס החמקן AMCA",
+      "חברת Coratia Technologies ההודית החלה באספקת רכבים תת-ימיים (ROV) מדגם JalaSimha לצי ההודי במסגרת חוזה היסטורי בשווי 66 קרוֹר רופי.",
+      "איראן הגישה תלונה למועצת הביטחון של האו״ם בעקבות טענות של בכיר לשעבר בחיל האוויר של איחוד האמירויות על תקיפות עומק בטהראן."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Missile Defense",
+     "typeHe": "הגנה מפני טילים",
+     "h": {
+      "en": "Israel Conducts Maiden Flight Test of Arrow 4 Interceptor Amid Massive Logistics Surge",
+      "he": "ישראל ביצעה ניסוי טיסה ראשון במיירט 'חץ 4' במקביל למאמץ לוגיסטי רחב היקף"
+     },
+     "s": {
+      "en": "The Israeli Ministry of Defense successfully conducted the first flight test of the Arrow 4 next-generation missile defense system, designed to counter advanced ballistic threats. The milestone coincided with the arrival of 3,700 tons of equipment, including a Seahawk helicopter and tactical vehicles.",
+      "he": "משרד הביטחון ביצע בהצלחה ניסוי טיסה ראשון במערכת 'חץ 4', המיועדת להתמודד עם איומים בליסטיים מתקדמים. הניסוי נערך במקביל להשלמת פריקת 3,700 טונות של ציוד צבאי בנמלי חיפה ואשדוד, הכולל מסוק סיהוק, רכבים טקטיים וחלפים."
+     },
+     "what": {
+      "en": "The Arrow 4 program, led by the MoD's Homa Administration and Israel Aerospace Industries (IAI), aims to replace the Arrow 2 system with enhanced interception capabilities against evolving long-range threats. The recent logistics operation involved the simultaneous unloading of two cargo ships at Ashdod and Haifa ports, coordinated by the Defense Procurement Directorate (DPD) and international delegations from the U.S. and Germany. Since the start of the conflict, Israel has received over 341,000 tons of equipment via 1,218 aircraft and 201 ships.",
+      "he": "תוכנית 'חץ 4', בהובלת מנהלת 'חומה' במפא״ת והתעשייה האווירית (תע״א), נועדה להחליף את מערכת 'חץ 2' ולספק יכולות יירוט משופרות מול איומים ארוכי-טווח מתפתחים. המבצע הלוגיסטי כלל פריקה סימולטנית של שתי אוניות מטען בנמלי אשדוד וחיפה, בתיאום משלחות הרכש של ארה״ב וגרמניה. מתחילת המלחמה הגיעו לישראל מעל 341,000 טונות של ציוד באמצעות 1,218 מטוסים ו-201 אוניות."
+     },
+     "figs": {
+      "en": "3,700 tons of equipment in current shipment; 1 Seahawk helicopter; 1,218 aircraft and 201 ships total since start of war.",
+      "he": "3,700 טונות ציוד במשלוח הנוכחי; מסוק סיהוק אחד; 1,218 מטוסים ו-201 אוניות סה״כ מתחילת המלחמה.",
+      "val": null,
+      "buyer": "Israel Ministry of Defense",
+      "seller": "International Suppliers (U.S., Germany)",
+      "item": "Arrow 4 Flight Test / Military Logistics"
+     },
+     "why": {
+      "en": "The Arrow 4 test marks a critical strategic milestone in maintaining Israel's qualitative edge in exo-atmospheric defense, while the sustained logistics surge ensures IDF operational readiness across multiple fronts.",
+      "he": "ניסוי ה-'חץ 4' מהווה אבן דרך אסטרטגית בשימור היתרון האיכותי של ישראל בהגנה מחוץ לאטמוספירה, בעוד שהרכבת הלוגיסטית הרציפה מבטיחה את המוכנות המבצעית של צה״ל בכלל הגזרות."
+     },
+     "israel": {
+      "en": "Directly involves IAI and the MoD's Homa Administration; critical for national multi-layered air defense architecture.",
+      "he": "מעורבות ישירה של התעשייה האווירית ומנהלת 'חומה' במשרד הביטחון; קריטי למערך ההגנה האווירית הרב-שכבתי הלאומי."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42590"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/screensho_1797930277.png",
+     "photo_outlet": "Defense Mirror",
+     "update_of": {
+      "edition": "2026-12-21-1000",
+      "id": "D1",
+      "uid": "2026-12-21-1000__D1",
+      "date": "2026-12-21",
+      "h": {
+       "en": "Israel Receives 3,700 Tons of Military Equipment via Strategic Sea Lift",
+       "he": "ישראל קיבלה 3,700 טונות של ציוד צבאי באמצעות שינוע ימי אסטרטגי"
+      },
+      "prev_summary": {
+       "en": "Israel received 3,700 tons of military equipment, including munitions and a naval helicopter, via a strategic sea lift.",
+       "he": "ישראל קיבלה 3,700 טונות של ציוד צבאי, כולל תחמושת ומסוק ימי, באמצעות רכבת ימית אסטרטגית."
+      },
+      "new_info": {
+       "en": "The Israeli Ministry of Defense successfully conducted the first flight test of the Arrow 4 next-generation missile defense system.",
+       "he": "משרד הביטחון ביצע בהצלחה ניסוי טיסה ראשון במערכת ההגנה מפני טילים ״חץ 4״."
+      }
+     },
+     "geo": {
+      "lat": 31.8286,
+      "lng": 34.8903,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "arrow-3",
+       "name_en": "Arrow 3 / Arrow 4 Interceptor",
+       "name_he": "מערכת היירוט חץ 3 / חץ 4",
+       "manufacturer": "IAI (MLM Division) & Boeing",
+       "country": "Israel / USA",
+       "category_en": "Exo-Atmospheric Anti-Ballistic Missile Defense",
+       "category_he": "יירוט טילים בליסטיים מחוץ לאטמוספירה",
+       "specs_en": "Two-stage solid-propellant booster with swiveling hit-to-kill kinetic kill vehicle (KKV); range >2,400 km; engagement altitude >100 km.",
+       "specs_he": "מיירט דו-שלבי עם ראש קרב קינטי מתמרן (Hit-to-Kill) בחלל; טווח מעל 2,400 ק״מ; גובה יירוט מעל 100 ק״מ."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Former HAL Official Slams Exclusion of State Giant from AMCA Stealth Fighter Prototype Program",
+      "he": "בכיר לשעבר ב-HAL תוקף את הרחקת ענקית התעופה מתוכנית אב-הטיפוס של מטוס החמקן AMCA"
+     },
+     "s": {
+      "en": "A retired HAL veteran criticized the Indian government's decision to bypass the state-run manufacturer for the Rs 15,000-crore AMCA prototype development, calling it a high-risk technical move. The program is currently open to private consortia led by Tata, L&T, and Bharat Forge.",
+      "he": "בכיר בדימוס ב-HAL מתח ביקורת חריפה על החלטת ממשלת הודו לעקוף את היצרנית הממשלתית בפיתוח אב-הטיפוס של ה-AMCA בעלות של 15,000 קרוֹר רופי, וכינה זאת מהלך טכני בעל סיכון גבוה. התוכנית פתוחה כעת לקונסורציומים פרטיים בהובלת טאטא, L&T ובהאראט פורג'."
+     },
+     "what": {
+      "en": "The controversy follows the elimination of HAL from the contest to build prototypes for India's 5th-generation Advanced Medium Combat Aircraft (AMCA). Syam Nath, a former HAL program manager, argued that sidelining the company carries unmanageable technical risk, as private industry lacks the established design and manufacturing infrastructure for a stealth jet. The Ministry of Defence previously stated HAL failed to qualify on 'routine technical grounds' but remains eligible for future series production.",
+      "he": "המחלוקת התעוררה בעקבות הדחת HAL מהמכרז לבניית אבות-טיפוס למטוס הקרב מהדור החמישי של הודו (AMCA). סיאם נאת', מנהל תוכניות לשעבר ב-HAL, טען כי דחיקת החברה הצידה כרוכה בסיכון טכני בלתי סביר, שכן לתעשייה הפרטית חסרה תשתית התכנון והייצור הנדרשת למטוס חמקן. משרד הביטחון ההודי טען בעבר כי HAL נפסלה מסיבות טכניות שגרתיות, אך תוכל להתמודד על הייצור הסדרתי בעתיד."
+     },
+     "figs": {
+      "en": "Rs 15,000-crore (approx. USD 1.8B) prototype program; 3 private consortia qualified.",
+      "he": "תוכנית אב-טיפוס בעלות 15,000 קרוֹר רופי (כ-1.8 מיליארד דולר); 3 קונסורציומים פרטיים עלו לשלב הבא.",
+      "val": "150000000000",
+      "buyer": "Indian Ministry of Defence",
+      "seller": "Tata Advanced Systems, L&T, Bharat Forge (Consortia)",
+      "item": "AMCA Prototype Development"
+     },
+     "why": {
+      "en": "The shift toward private-sector leadership in strategic aerospace programs represents a major policy change in India, aimed at building industrial capacity beyond state-run entities, despite concerns over technical maturity.",
+      "he": "המעבר להובלת המגזר הפרטי בתוכניות תעופה אסטרטגיות מייצג שינוי מדיניות משמעותי בהודו, שנועד לבנות יכולת תעשייתית מעבר לחברות הממשלתיות, למרות חששות לגבי בשלות טכנולוגית."
+     },
+     "israel": {
+      "en": "Israeli defense firms (IAI, Elbit) are potential partners for AMCA subsystems, regardless of whether HAL or private firms lead the platform development.",
+      "he": "חברות ביטחוניות ישראליות (תע״א, אלביט) הן שותפות פוטנציאליות לאספקת תתי-מערכות ל-AMCA, ללא קשר לזהות החברה שתוביל את פיתוח הפלטפורמה."
+     },
+     "src": [
+      {
+       "t": "Livefist",
+       "u": "https://www.livefistdefence.com/amca-without-hal-folly-of-the-highest-order-ex-hal-biggie"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.livefistdefence.com/wp-content/uploads/2026/12/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-LIBYA-2011-Youtube-Banner-6.jpg",
+     "photo_outlet": "Livefist",
+     "geo": {
+      "lat": 28.456,
+      "lng": 77.0395,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1000__b2",
+       "name_en": "AMCA Prototype Development",
+       "name_he": "AMCA Prototype Development (מטוס קרב)",
+       "manufacturer": "Tata Advanced Systems, L&T, Bharat Forge (Consortia)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Rs 15,000-crore (approx. USD 1.8B) prototype program; 3 private consortia qualified.",
+       "specs_he": "תוכנית אב-טיפוס בעלות 15,000 קרוֹר רופי (כ-1.8 מיליארד דולר); 3 קונסורציומים פרטיים עלו לשלב הבא."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "AE",
+     "countryHe": "איחוד האמירויות",
+     "type": "Aerial Strike",
+     "typeHe": "תקיפה אווירית",
+     "h": {
+      "en": "Iran Protests to UN Over Claims of UAE Air Strikes on Tehran",
+      "he": "איראן מוחה באו״ם על טענות לתקיפות אוויריות של איחוד האמירויות בטהראן"
+     },
+     "s": {
+      "en": "Iran is taking the UAE to the UN Security Council after a former Emirati air chief claimed UAE jets struck targets as far as Tehran. The claims, though unverified, suggest a period of direct kinetic engagement between the two nations prior to a 2026 ceasefire.",
+      "he": "איראן פנתה למועצת הביטחון של האו״ם בעקבות הצהרות של מפקד חיל האוויר של איחוד האמירויות לשעבר, שטען כי מטוסי המדינה תקפו מטרות בעומק איראן, כולל טהראן. הטענות, שטרם אומתו, מצביעות על עימות קינטי ישיר בין המדינות לפני הפסקת האש של 2026."
+     },
+     "what": {
+      "en": "Retired Maj. Gen. Khalid Abdullah Al Buainain Al Mazrouei, former UAE Air Force commander, claimed in a podcast that UAE President Mohamed bin Zayed authorized repeated air operations against Iran reaching Tehran. Iran's Deputy Foreign Minister Kazem Gharibabadi stated these remarks constitute an 'explicit admission' of aggression. The UAE government has not confirmed the operations, and the podcast interview has since been removed.",
+      "he": "האלוף (במיל') ח'אלד עבדאללה אל-בואיניין אל-מזרועי, לשעבר מפקד חיל האוויר של איחוד האמירויות, טען בפודקאסט כי הנשיא מוחמד בן זאיד אישר מבצעים אוויריים חוזרים ונשנים נגד איראן שהגיעו עד טהראן. סגן שר החוץ של איראן, קאזם ע'ריבאבאדי, הצהיר כי דברים אלו מהווים 'הודאה מפורשת' בתוקפנות. ממשלת איחוד האמירויות לא אישרה את המבצעים, והראיון הוסר מאז מהרשת."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": "",
+      "buyer": "UAE",
+      "seller": "N/A",
+      "item": "Air Strike Operations"
+     },
+     "why": {
+      "en": "If verified, these claims represent a significant shift in regional strike capabilities and the willingness of Gulf states to engage Iran directly on its own soil.",
+      "he": "אם יאומתו, טענות אלו מייצגות שינוי משמעותי ביכולות התקיפה האזוריות ובנכונותן של מדינות המפרץ להתעמת עם איראן ישירות על אדמתה."
+     },
+     "israel": {
+      "en": "High relevance as it pertains to regional escalation against Iran and the precedent of Arab nations conducting kinetic operations on Iranian soil.",
+      "he": "רלוונטיות גבוהה בשל ההשלכות על הדינמיקה האזורית מול איראן והתקדים של מדינה ערבית המבצעת פעילות קינטית ישירה בשטח איראן."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/22/iran-uae-security-council"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-uae-security-council-tdp.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 24.4218,
+      "lng": 54.3339,
+      "label_en": "UAE (Abu Dhabi / EDGE Group)",
+      "label_he": "איחוד האמירויות (אבו דאבי / EDGE)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1000__c1",
+       "name_en": "Air Strike Operations",
+       "name_he": "Air Strike Operations (תקיפה אווירית)",
+       "manufacturer": "AE",
+       "country": "AE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UUV/ROV",
+     "typeHe": "כטב״ם תת-ימי",
+     "h": {
+      "en": "Coratia Technologies Commences Delivery of JalaSimha ROVs to Indian Navy",
+      "he": "חברת Coratia Technologies החלה באספקת כלי שיט תת-ימיים בלתי מאוישים מדגם JalaSimha לצי ההודי"
+     },
+     "s": {
+      "en": "Indian deep-tech firm Coratia Technologies has begun delivering indigenous 'JalaSimha' Remotely Operated Vehicles (ROVs) following successful naval trials. The INR 66 crore contract is the largest indigenous order for military-grade underwater robots in India to date.",
+      "he": "חברת הדיפ-טק ההודית Coratia Technologies החלה באספקת כלי שיט תת-ימיים בלתי מאוישים (UUV) מדגם JalaSimha לאחר ניסויים ימיים מוצלחים. החוזה, בשווי 66 קרוֹר רופי, הוא ההזמנה המקומית הגדולה ביותר עד כה לרובוטים תת-ימיים צבאיים בהודו."
+     },
+     "what": {
+      "en": "The JalaSimha ROV is a military-grade underwater robotics platform designed for deep-sea operations. The delivery follows rigorous field tests conducted by the Indian Navy, marking a milestone for India's domestic defense deep-tech ecosystem and self-reliance in underwater robotics.",
+      "he": "ה-JalaSimha הוא פלטפורמה רובוטית תת-ימית בדרגה צבאית המיועדת למבצעים במים עמוקים. האספקה מגיעה לאחר ניסויי שדה קפדניים שבוצעו על ידי הצי ההודי, ומסמנת אבן דרך עבור אקוסיסטם הדיפ-טק הביטחוני המקומי של הודו ועצמאות ברובוטיקה תת-ימית."
+     },
+     "figs": {
+      "en": "INR 66 crore contract value",
+      "he": "שווי חוזה של 66 קרוֹר רופי",
+      "val": "INR 660,000,000",
+      "buyer": "Indian Navy",
+      "seller": "Coratia Technologies",
+      "item": "JalaSimha ROVs"
+     },
+     "why": {
+      "en": "Establishes a domestic capability for underwater ISR and maintenance, reducing reliance on foreign underwater robotics platforms.",
+      "he": "מבסס יכולת מקומית למודיעין, סיור ואיסוף (ISR) ותחזוקה תת-ימית, תוך צמצום התלות בפלטפורמות רובוטיקה תת-ימית זרות."
+     },
+     "israel": {
+      "en": "General interest in naval robotics and the growth of the Indian defense tech sector, a key partner for Israeli industries.",
+      "he": "עניין כללי ברובוטיקה ימית ובצמיחת המגזר הטכנולוגי-ביטחוני ההודי, המהווה שותף מרכזי לתעשיות הישראליות."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/coratia-technologies-delivery-military-grade-rovs-indian-navy"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/coratia-technologies-begins-deliveries.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/1797937204014.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5169,
+      "lng": 77.0827,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1000__d1",
+       "name_en": "JalaSimha ROVs",
+       "name_he": "JalaSimha ROVs (כטב״ם תת-ימי)",
+       "manufacturer": "Coratia Technologies",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "INR 66 crore contract value",
+       "specs_he": "שווי חוזה של 66 קרוֹר רופי"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "U.S. Navy Schedules Industry Day for MH-60 Seahawk Modernization",
+      "he": "צי ארה״ב קבע יום תעשייה למודרניזציה של מסוקי ה-MH-60 Seahawk"
+     },
+     "s": {
+      "en": "Naval Air Systems Command (NAVAIR) will hold a virtual industry day on Feb. 10 to discuss capability development and sustainment for the MH-60 family, focusing on TALON open systems and MSWS mission architectures.",
+      "he": "פיקוד המערכות האוויריות של הצי (NAVAIR) יקיים יום תעשייה וירטואלי ב-10 בפברואר לדון בפיתוח יכולות ותחזוקה עבור משפחת מסוקי ה-MH-60, תוך התמקדות במערכות פתוחות (TALON) וארכיטקטורות משימה (MSWS)."
+     },
+     "what": {
+      "en": "The event aims to align technical capabilities with program requirements for the Sikorsky-made MH-60 Seahawk. Key initiatives include Tailorable Architecture Leveraging Open systems for Navy (TALON), Mission Systems and Weapons Segment (MSWS), and Modular Architecture for Survivability and Targeting (MAST).",
+      "he": "האירוע נועד להתאים יכולות טכניות לדרישות התוכנית עבור מסוקי ה-MH-60 Seahawk מתוצרת סיקורסקי. יוזמות מרכזיות כוללות ארכיטקטורה מותאמת המנצלת מערכות פתוחות עבור הצי (TALON), מקטע מערכות משימה ונשק (MSWS), וארכיטקטורה מודולרית לשרידות ורכישת מטרות (MAST)."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": "",
+      "buyer": "U.S. Navy",
+      "seller": "N/A",
+      "item": "MH-60 Modernization"
+     },
+     "why": {
+      "en": "Modernizing the Seahawk fleet with open architectures ensures long-term sustainability and rapid integration of new sensors and weapons.",
+      "he": "מודרניזציה של צי ה-Seahawk באמצעות ארכיטקטורות פתוחות מבטיחה קיימות לטווח ארוך ושילוב מהיר של חיישנים וכלי נשק חדשים."
+     },
+     "israel": {
+      "en": "The IDF operates Seahawk and Blackhawk variants; U.S. Navy modernization paths often influence Israeli upgrade cycles.",
+      "he": "צה״ל מפעיל גרסאות של מסוקי ה-Seahawk וה-Blackhawk; נתיבי המודרניזציה של צי ארה״ב משפיעים לעיתים קרובות על מחזורי השדרוג הישראליים."
+     },
+     "src": [
+      {
+       "t": "Inside Defense",
+       "u": "https://insidedefense.com/insider/navy-planning-february-industry-day-mh-60-program"
+      },
+      {
+       "t": "Defense Daily",
+       "u": "https://www.defensedaily.com/navy-plans-mh-60-industry-day/navy-usmc"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.defensedaily.com/wp-content/uploads/2020/09/archerfish-on-mh60s.jpg",
+     "photo_outlet": "Defense Daily",
+     "geo": {
+      "lat": 39.0257,
+      "lng": -76.9688,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1000__d2",
+       "name_en": "MH-60 Modernization",
+       "name_he": "MH-60 Modernization (תעופה ימית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Manufacturing",
+     "typeHe": "ייצור ימי",
+     "h": {
+      "en": "Mazagon Dock Shipbuilders Integrates AI and Robotics for Naval Construction",
+      "he": "מספנות מזאגון (MDL) מטמיעות בינה מלאכותית ורובוטיקה בבניית כלי שיט"
+     },
+     "s": {
+      "en": "India's state-owned Mazagon Dock Shipbuilders Limited (MDL) is expanding the use of AI and robotics for automated weld inspection in warship construction to enhance structural integrity.",
+      "he": "מספנת MDL הממשלתית מהודו מרחיבה את השימוש בבינה מלאכותית וברובוטיקה לביצוע בדיקות ריתוך אוטומטיות בבניית ספינות מלחמה, במטרה לשפר את השלמות המבנית."
+     },
+     "what": {
+      "en": "MDL is adopting AI-driven robotic systems to perform non-destructive testing and weld inspections on naval hulls. This shift aims to reduce human error, accelerate production timelines, and meet the stringent quality standards required for modern naval combatants.",
+      "he": "MDL מאמצת מערכות רובוטיות מבוססות בינה מלאכותית לביצוע בדיקות אל-הרס (NDT) ובדיקות ריתוך בגופי כלי שיט. המעבר נועד לצמצם טעויות אנוש, לקצר את לוחות הזמנים של הייצור ולעמוד בתקני האיכות המחמירים הנדרשים עבור כלי שיט קרביים מודרניים."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": "",
+      "buyer": "Indian Navy",
+      "seller": "Mazagon Dock Shipbuilders Limited (MDL)",
+      "item": "AI/Robotic Weld Inspection"
+     },
+     "why": {
+      "en": "Represents the increasing role of Industry 4.0 technologies in maintaining naval readiness and production efficiency.",
+      "he": "הדבר משקף את התפקיד הגובר של טכנולוגיות 'תעשייה 4.0' בשימור הכשירות הימית וביעילות הייצור."
+     },
+     "israel": {
+      "en": "General interest in AI-driven manufacturing for naval platforms, relevant to Israeli shipyards and defense contractors.",
+      "he": "עניין כללי בייצור מבוסס בינה מלאכותית עבור פלטפורמות ימיות, נושא הרלוונטי למספנות ולתעשיות הביטחוניות בישראל."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/mazagon-dock-ai-robotic-weld-inspection-naval-shipbuilding"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/531d1b52-ba6a-4a0f-b7cf-ed13e0b37ad5.png",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5561,
+      "lng": 77.0062,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1000__d3",
+       "name_en": "AI/Robotic Weld Inspection",
+       "name_he": "AI/Robotic Weld Inspection (ייצור ימי)",
+       "manufacturer": "Mazagon Dock Shipbuilders Limited (MDL)",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-23-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defensemirror.com/uploads//news/big/screensho_1797930277.png",
+     "outlet": "Defense Mirror",
+     "caption_en": "Israel Completes Unloading of Two Cargo Ships Carrying Over 3,700 Tons of Military Supplies",
+     "caption_he": "ישראל ביצעה ניסוי טיסה ראשון במיירט 'חץ 4' במקביל למאמץ לוגיסטי רחב היקף",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Military personnel unloading a large piece of equipment wrapped in blue plastic from a cargo ship at a port.",
+     "context_reason": "The image directly depicts the logistics operation described in the story summary, specifically the arrival of military equipment at a port.",
+     "dimensions": "640x427",
+     "local_src": "img/2026-12-23-1000/A1.jpg"
+    },
+    "B2": {
+     "url": "https://www.livefistdefence.com/wp-content/uploads/2026/12/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-LIBYA-2011-Youtube-Banner-6.jpg",
+     "outlet": "Livefist",
+     "caption_en": "AMCA Without HAL “Folly Of The Highest Order”: Ex-HAL Biggie",
+     "caption_he": "בכיר לשעבר ב-HAL תוקף את הרחקת ענקית התעופה מתוכנית אב-הטיפוס של מטוס החמקן AMCA",
+     "credit_en": "Photo via Livefist",
+     "credit_he": "תמונה דרך Livefist",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "AMCA stealth fighter model at a defense exhibition",
+     "context_reason": "The image features a scale model of the AMCA stealth fighter, which is the central subject of the article, and includes a graphic overlay directly referencing the HAL exclusion controversy.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-23-1000/B2.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-uae-security-council-tdp.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Iran to Take UAE to UN Security Council Over Ex-Air Chief’s Strike Claims",
+     "caption_he": "איראן מוחה באו״ם על טענות לתקיפות אוויריות של איחוד האמירויות בטהראן",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "United Arab Emirates Air Force F-16 Fighting Falcon",
+     "context_reason": "The image depicts a UAE Air Force F-16, which is the specific type of military hardware central to the claims of air strikes mentioned in the article.",
+     "dimensions": "1000x590",
+     "local_src": "img/2026-12-23-1000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/1797937204014.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Coratia Technologies Begins Delivery of Military-Grade ROVs to Indian Navy",
+     "caption_he": "חברת Coratia Technologies החלה באספקת כלי שיט תת-ימיים בלתי מאוישים מדגם JalaSimha לצי ההודי",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "coratia technologies begins delivery of military-grade rovs to indian navy",
+     "context_reason": "Article photo matched keywords: indian, coratia, rovs, navy",
+     "dimensions": "800x500",
+     "local_src": "img/2026-12-23-1000/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.defensedaily.com/wp-content/uploads/2020/09/archerfish-on-mh60s.jpg",
+     "outlet": "Defense Daily",
+     "caption_en": "An MH-60S with the AN/ASQ-235 Airborne Mine Neutralization System (AMNS), loaded with four Archerfish Destructor mine neutralizers. (Photo: BAE Systems)",
+     "caption_he": "צי ארה״ב קבע יום תעשייה למודרניזציה של מסוקי ה-MH-60 Seahawk",
+     "credit_en": "Photo via Defense Daily",
+     "credit_he": "תמונה דרך Defense Daily",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Navy MH-60S Seahawk helicopter",
+     "context_reason": "The image depicts an MH-60S Seahawk, which is the exact platform mentioned in the story headline and summary regarding modernization efforts.",
+     "dimensions": "1000x800",
+     "local_src": "img/2026-12-23-1000/D2.jpg"
+    },
+    "D3": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/531d1b52-ba6a-4a0f-b7cf-ed13e0b37ad5.png",
+     "outlet": "IDRW",
+     "caption_en": "MDL Turns to AI and Robotics for Warship Construction",
+     "caption_he": "מספנות מזאגון (MDL) מטמיעות בינה מלאכותית ורובוטיקה בבניית כלי שיט",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "AI-driven robotic arm performing welding on a warship hull in a shipyard",
+     "context_reason": "The image directly illustrates the integration of robotics and AI in naval ship construction, which is the core subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-23-1000/D3.jpg"
+    }
+   }
+  },
   "2026-12-23-0600": {
    "date": "2026-12-23",
    "slot": "0600",
@@ -19069,6 +19659,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/20/india-to-induct-homegrown-htt-40-basic-trainer-into-air-force/"
+      },
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/iaf-inducts-indigenous-htt-40-ankur-trainer-air-chief-eyes-more-pilot-graduates"
       }
      ],
      "geo": {
@@ -19098,7 +19692,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-23-1000"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "The Indian Air Force is set to induct the HTT-40 basic trainer, developed by Hindustan Aeronautics Limited (HAL), to train new pilots.",
+      "The IAF officially inducted the HAL-developed HTT-40 'Ankur' at Air Force Station Tambaram, marking a transition toward indigenous pilot training. The service will operate 70 HTT-40s alongside its existing fleet of Swiss-origin PC-7 Mk II trainers.",
+      "The HTT-40 is an indigenous basic trainer designed to modernize the IAF's pilot training infrastructure. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit confirmed that the existing fleet of over 70 PC-7 aircraft will be augmented by 70 HTT-40s. The PC-"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Indian Air Force Formally Inducts Indigenous HTT-40 'Ankur' Basic Trainer",
+        "he": "חיל האוויר ההודי חנך רשמית את מטוס האימון הבסיסי 'אנקור' (HTT-40) מתוצרת מקומית"
+       },
+       "t": "Bharat Shakti",
+       "edition": "2026-12-23-1000"
+      }
+     ]
     },
     {
      "id": "C1",
@@ -181502,6 +182118,78 @@ window.DEFENSE_BRIEF_FEED = {
      ]
     },
     {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
+      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
+     },
+     "s": {
+      "en": "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
+      "he": "מטוס הקרב הקל ההודי (LCA) Mk2 רשום כחלק מתצוגת הטיסה בתערוכת Aero India 2027 הקרובה. זהו אבן דרך משמעותית בלוח הזמנים של פיתוח התוכנית."
+     },
+     "what": {
+      "en": "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics.",
+      "he": "אתר Aero India 2027 אישר את הכללת ה-LCA Mk2 בתצוגה האווירית. ה-Mk2 הוא אבולוציה חזקה ובעלת יכולות גבוהות יותר של מטוס ה״טג'אס״, הכוללת קיבולת מטען משופרת ואוויוניקה מודרנית."
+     },
+     "figs": {
+      "seller": "HAL",
+      "buyer": "Indian Air Force",
+      "item": "LCA Mk2 Flight Display",
+      "val": "Development Milestone",
+      "deal_date": "2026-11-28",
+      "rep_date": "2026-11-28",
+      "en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+      "he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
+     },
+     "why": {
+      "en": "The flight display signals confidence in the Mk2's flight testing progress and its readiness for future induction into the Indian Air Force.",
+      "he": "תצוגת הטיסה מאותתת על אמון בהתקדמות ניסויי הטיסה של ה-Mk2 ועל מוכנותו לקליטה עתידית בחיל האוויר ההודי."
+     },
+     "israel": {
+      "en": "Israeli firms like Elta and Rafael provide critical subsystems for the LCA program, including radars and electronic warfare suites.",
+      "he": "חברות ישראליות כמו אלתא ורפאל מספקות תת-מערכות קריטיות לתוכנית ה-LCA, כולל מכ״מים וחליפות לוחמה אלקטרונית."
+     },
+     "src": [
+      {
+       "t": "Livefist via X",
+       "u": "https://x.com/livefist/status/2126693203126734976"
+      }
+     ],
+     "photo_url": "https://pbs.twimg.com/media/HYOIMYMbgAEw3r2?format=webp&amp;name=large",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "geo": {
+      "lat": 28.6676,
+      "lng": 77.124,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-28-1800__b1",
+       "name_en": "LCA Mk2 Flight Display",
+       "name_he": "LCA Mk2 Flight Display (מטוסי קרב)",
+       "manufacturer": "HAL",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "seller: HAL · buyer: Indian Air Force · item: LCA Mk2 Flight Display · val: Development Milestone · deal_date: 2026-11-28 · rep_date: 2026-11-28",
+       "specs_he": "יצרן/ספק: HAL · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: תצוגת טיסה LCA Mk2 · היקף: Development Milestone · תאריך: 2026-11-28 · דיווח: 2026-11-28"
+      }
+     ]
+    },
+    {
      "id": "A2",
      "domain": "air",
      "priority": "standard",
@@ -183867,8 +184555,8 @@ window.DEFENSE_BRIEF_FEED = {
      "typeHe": "שילוב טיל שיוט על-קולי (מיקוד הודו)",
      "date": "2026-11-28",
      "h": {
-      "en": "LCA Mk2 Slated for Flight Display at Aero India 2027",
-      "he": "מטוס ה-LCA Mk2 מיועד לתצוגת טיסה ב-Aero India 2027"
+      "en": "Briefly noted: Country Focus (India) — ADA plans TEDBF carrier fighter display paired with BrahMos-NG missile at Aero India 2027",
+      "he": "בקצרה: מיקוד הודו — סוכנות ADA מתכננת להציג בתערוכת Aero India 2027 את מטוס הנושאת TEDBF חמוש בטיל BrahMos-NG"
      },
      "s": {
       "en": "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
@@ -183880,11 +184568,7 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Briefly noted in the digest; exhibition integration concept without new flight-test milestone.",
-      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש.",
-      "val": "Development Milestone",
-      "seller": "HAL",
-      "buyer": "Indian Air Force",
-      "item": "LCA Mk2 Flight Display"
+      "he": "נכלל בקצרה בסקירה; קונספט תצוגה עתידי ללא ניסוי טיסה חדש."
      },
      "why": {
       "en": "Briefly noted in the digest under India country focus.",
@@ -183898,10 +184582,6 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IDRW",
        "u": "https://idrw.org/tedbf-brahmos-ng-aero-india-2027-carrier-fighter/"
-      },
-      {
-       "t": "Livefist via X",
-       "u": "https://x.com/livefist/status/2126693203126734976"
       }
      ],
      "note": {
@@ -183926,18 +184606,6 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_en": "Mach 2.8–3.0 liquid-ramjet sea-skimming supersonic cruise missile; extended-range variants (450–800 km) deployable from land, ship, sub, and Su-30MKI.",
        "specs_he": "טיל שיוט על-קולי במהירות 2.8–3.0 מאך עם מנוע מגח-סילון, לשיגור מהיבשה, מצוללות, מספינות קרב וממטוסי קרב בטווח 450–800 ק״מ."
       }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-28-1800"
-     ],
-     "_all_countries": [
-      "in"
-     ],
-     "_merged_facts": [
-      "IDRW reported Nov 28 that India's Aeronautical Development Agency plans to display its Twin Engine Deck Based Fighter (TEDBF) model paired with the compact BrahMos-NG supersonic cruise missile at Aero India 2027.",
-      "The indigenous Indian Light Combat Aircraft (LCA) Mk2 is listed as part of the flight display for the upcoming Aero India 2027 exhibition. This marks a major milestone for the program's development timeline.",
-      "The Aero India 2027 website confirmed the inclusion of the LCA Mk2 in the aerial display. The Mk2 is a more powerful and capable evolution of the Tejas fighter, featuring enhanced payload capacity and modern avionics."
      ]
     },
     {
@@ -198797,6 +199465,73 @@ window.DEFENSE_BRIEF_FEED = {
      ]
     },
     {
+     "id": "C6",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "India",
+     "countryHe": "הודו",
+     "type": "Anti-Radiation Missiles (Country Focus)",
+     "typeHe": "טילים נגד מכ\"ם (מיקוד מדינות)",
+     "date": "2026-11-25",
+     "h": {
+      "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
+      "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
+     },
+     "s": {
+      "en": "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
+      "he": "אתר IDRW דיווח ב-25 בנובמבר כי סוכנות DRDO השלימה את ניסויי הפיתוח של טיל האוויר-קרקע נגד מכ\"ם Rudram-1 ונערכת להדגמות סופיות לקראת הזמנת שלב א' של כ-500 טילים למטוסי Su-30MKI ורפאל."
+     },
+     "what": {
+      "en": "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-requested demonstrations and dual-pulse solid rocket motor envelope refinements before formal production clearance. The IAF plans an initial Phase 1 procurement of roughly 500 missiles for Su-30MKI and Rafale fighters, with Tejas Mk1A/Mk2 integration targeted from 2028 onward.",
+      "he": "לפי דיווח ב-IDRW מ-25 בנובמבר 2026, ארגון המו\"פ ההודי DRDO סיים את ניסויי הפיתוח המרכזיים של הטיל העל-קולי נגד מכ\"מים Rudram-1 (NGARM) ועובד כעת על הדגמות משלימות וליטוש מעטפת מנוע הדלק המוצק הדו-פולסי לקראת אישור הייצור הסדרתי. חיל האוויר ההודי מתכנן הזמנה ראשונה של כ-500 טילים עבור מטוסי Su-30MKI ורפאל, ושילוב במטוסי Tejas מ-2028."
+     },
+     "figs": {
+      "en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
+      "he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
+     },
+     "why": {
+      "en": "Advances India's indigenous SEAD/DEAD capability toward serial manufacturing alongside the longer-range Rudram-II and Rudram-III family.",
+      "he": "מקדם את יכולת דיכוי ההגנה האווירית (SEAD) העצמאית של הודו לייצור סדרתי, במקביל לפיתוח גרסאות Rudram-II/III."
+     },
+     "israel": {
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — single source (IDRW; Country Focus: India).",
+      "he": "לא מאומת — מקור יחיד (IDRW; מיקוד הודו)."
+     },
+     "geo": {
+      "lat": 28.7311,
+      "lng": 76.9983,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-25__c6",
+       "name_en": "Anti-Radiation Missiles (Country Focus)",
+       "name_he": "טילים נגד מכ\"ם (מיקוד מדינות)",
+       "manufacturer": "India",
+       "country": "India",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Developer/Buyer: DRDO / Indian Air Force • System: Rudram-1 (NGARM) anti-radiation missile • Planned Phase 1 Order: ~500 units (Su-30MKI, Rafale; Tejas 2028+) • Report Date: 2026-11-25.",
+       "specs_he": "מפתח/רוכש: DRDO / חיל האוויר ההודי • מערכת: Rudram-1 (NGARM) • היקף מתוכנן שלב א': כ-500 טילים • תאריך דיווח: ‪25.11.2026‬."
+      }
+     ]
+    },
+    {
      "id": "C7",
      "domain": "strike",
      "priority": "standard",
@@ -209961,10 +210696,6 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "IDRW",
        "u": "https://idrw.org/mod-rudram-iii-production-partner-selection/"
-      },
-      {
-       "t": "IDRW",
-       "u": "https://idrw.org/drdo-rudram-1-ngarm-production-clearance/"
       }
      ],
      "note": {
@@ -209988,28 +210719,6 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת תקיפה וטילים",
        "specs_en": "Buyer / Program Lead: Indian MoD / DRDO (Country Focus: India) • Existing Prime: Bharat Dynamics Limited (BDL) • System: Rudram-III standoff anti-radiation missile (Su-30MKI integration) • Report Date: 2026-11-22.",
        "specs_he": "גוף מוביל: משרד ההגנה ההודי / DRDO (מיקוד מדינות: הודו) • יצרן קיים: BDL • מערכת: טיל Rudram-III נגד קרינה למטוסי Su-30MKI • תאריך דיווח: ‪22.11.2026‬."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-25"
-     ],
-     "_all_countries": [
-      "in"
-     ],
-     "_merged_facts": [
-      "IDRW reported Nov 22 that India's Ministry of Defence is preparing to select a private-sector manufacturing partner—with full technology transfer—to establish a second production line alongside Bharat Dynamics Limited for DRDO's Rudram-III standoff anti-radiation missile.",
-      "IDRW reported Nov 25 that DRDO has completed developmental trials of the Rudram-1 air-launched anti-radiation missile and is addressing final IAF baseline demonstrations ahead of an initial ~500-unit order for Su-30MKI and Rafale jets.",
-      "According to IDRW on November 25, 2026, India's Defence Research and Development Organisation (DRDO) has wrapped up core developmental flight trials for the Mach 2 Rudram-1 New Generation Anti-Radiation Missile (NGARM) and is completing minor Indian Air Force-"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Country Focus (India): DRDO moves Rudram-1 anti-radiation missile toward production clearance as IAF plans ~500-unit Phase 1 order",
-        "he": "מיקוד הודו: DRDO מקדם אישור ייצור לטיל Rudram-1 נגד מכ\"ם לקראת הזמנה ראשונית של כ-500 טילים לחיל האוויר ההודי"
-       },
-       "t": "IDRW",
-       "edition": "2026-11-25"
       }
      ]
     },
