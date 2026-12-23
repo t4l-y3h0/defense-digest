@@ -44,7 +44,9 @@
       "skipped_already_covered": 4,
       "selected_leads": 40,
       "items_published": 3,
-      "urls_dropped": 3
+      "urls_dropped": 3,
+      "photos_verified": 2,
+      "share_previews": 3
     },
     "summary": {
       "he": "הסקירה היום מתמקדת בפריצות דרך בתחום הניווט הקוונטי והחזותי ללא GPS, לצד האצה דרמטית בפיתוח לייזרים רבי-עוצמה באמצעות בינה מלאכותית. טכנולוגיות אלו מבטיחות עליונות מבצעית בסביבות רוויות ל״א ובזירות לחימה מרוחקות.",
@@ -112,7 +114,11 @@
         "israel": {
           "he": "תומך במחקר הלאומי בתחום הלייזר והלוויינות (מפא״ת) ליצירת יכולות איסוף מודיעין אקטיביות מהחלל.",
           "en": "Supports national R&D in lasers and satellites (MAFAT) for creating active space-based ISR capabilities."
-        }
+        },
+        "photo_local": "img/2026-12-23-science/S1.jpg",
+        "photo_url": "https://arxiv.org/html/2612.37027v1/fig1.png",
+        "photo_credit_en": "Figure / Photo: arXiv Lasers & Photonics",
+        "photo_credit_he": "איור / תמונה: arXiv Lasers & Photonics"
       },
       {
         "id": "S2",
@@ -143,7 +149,11 @@
         "israel": {
           "he": "יכולת ליבה עבור רחפנים טקטיים הפועלים בשטח בנוי וצפוף (לוט״ר).",
           "en": "Core capability for tactical drones operating in dense urban environments (CT operations)."
-        }
+        },
+        "photo_local": "img/2026-12-23-science/S2.jpg",
+        "photo_url": "https://arxiv.org/html/2612.36778v1/imgs/main-figure.jpg",
+        "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+        "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
       },
       {
         "id": "S3",
@@ -174,7 +184,8 @@
         "israel": {
           "he": "תשתית טכנולוגית למכ״מים עתידיים של אלתא ורכיבי תקשורת חסינים.",
           "en": "Technological foundation for future ELTA radars and resilient communication components."
-        }
+        },
+        "photo_local": ""
       }
     ]
   },
@@ -190,7 +201,9 @@
         "skipped_already_covered": 4,
         "selected_leads": 40,
         "items_published": 3,
-        "urls_dropped": 3
+        "urls_dropped": 3,
+        "photos_verified": 2,
+        "share_previews": 3
       },
       "summary": {
         "he": "הסקירה היום מתמקדת בפריצות דרך בתחום הניווט הקוונטי והחזותי ללא GPS, לצד האצה דרמטית בפיתוח לייזרים רבי-עוצמה באמצעות בינה מלאכותית. טכנולוגיות אלו מבטיחות עליונות מבצעית בסביבות רוויות ל״א ובזירות לחימה מרוחקות.",
@@ -258,7 +271,11 @@
           "israel": {
             "he": "תומך במחקר הלאומי בתחום הלייזר והלוויינות (מפא״ת) ליצירת יכולות איסוף מודיעין אקטיביות מהחלל.",
             "en": "Supports national R&D in lasers and satellites (MAFAT) for creating active space-based ISR capabilities."
-          }
+          },
+          "photo_local": "img/2026-12-23-science/S1.jpg",
+          "photo_url": "https://arxiv.org/html/2612.37027v1/fig1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Lasers & Photonics",
+          "photo_credit_he": "איור / תמונה: arXiv Lasers & Photonics"
         },
         {
           "id": "S2",
@@ -289,7 +306,11 @@
           "israel": {
             "he": "יכולת ליבה עבור רחפנים טקטיים הפועלים בשטח בנוי וצפוף (לוט״ר).",
             "en": "Core capability for tactical drones operating in dense urban environments (CT operations)."
-          }
+          },
+          "photo_local": "img/2026-12-23-science/S2.jpg",
+          "photo_url": "https://arxiv.org/html/2612.36778v1/imgs/main-figure.jpg",
+          "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+          "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
         },
         {
           "id": "S3",
@@ -320,7 +341,8 @@
           "israel": {
             "he": "תשתית טכנולוגית למכ״מים עתידיים של אלתא ורכיבי תקשורת חסינים.",
             "en": "Technological foundation for future ELTA radars and resilient communication components."
-          }
+          },
+          "photo_local": ""
         }
       ]
     },
@@ -334,7 +356,9 @@
         "raw_leads": 60,
         "selected_leads": 41,
         "items_published": 5,
-        "urls_dropped": 3
+        "urls_dropped": 3,
+        "photos_verified": 5,
+        "share_previews": 5
       },
       "summary": {
         "he": "השבוע בלטו פריצות דרך בחיישנים קוונטיים לניווט ללא GPS וטכנולוגיות לייזר על-שבב להגנה אווירית. במקביל, פיתוחים באחסון אנרגיה ושיחזור סביבה ב-4D מקדמים אוטונומיה ממושכת לכטב״ם וכלים בלתי מאוישים.",
@@ -402,7 +426,11 @@
           "israel": {
             "he": "משלים את מאמצי 'מגן אור' (Iron Beam) על ידי פוטנציאל למערכות יירוט טקטיות זעירות.",
             "en": "Complements 'Iron Beam' efforts by potentially enabling miniaturized tactical interception systems."
-          }
+          },
+          "photo_local": "img/2026-12-22-science/S1.jpg",
+          "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-12/program-amped-logo-2026.png",
+          "photo_credit_en": "Figure / Photo: DARPA Official",
+          "photo_credit_he": "איור / תמונה: DARPA Official"
         },
         {
           "id": "S2",
@@ -433,7 +461,11 @@
           "israel": {
             "he": "רלוונטי מאוד לפיתוח כטב״ם ארוך-טווח למשימות איסוף מודיעין בעומק האויב.",
             "en": "Highly relevant for developing long-range UAS for deep-theater intelligence gathering."
-          }
+          },
+          "photo_local": "img/2026-12-22-science/S2.jpg",
+          "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-12/darpa-program-promethean-clay-logo.jpg",
+          "photo_credit_en": "Figure / Photo: DARPA Official",
+          "photo_credit_he": "איור / תמונה: DARPA Official"
         },
         {
           "id": "S3",
@@ -463,7 +495,11 @@
           "israel": {
             "he": "טכנולוגיה קריטית למשימות תצפית חרישיות מעל אזורים מאוישים.",
             "en": "Critical technology for silent persistent surveillance missions over populated areas."
-          }
+          },
+          "photo_local": "img/2026-12-22-science/S3.jpg",
+          "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-11/program-albatross-2026.jpg",
+          "photo_credit_en": "Figure / Photo: DARPA Official",
+          "photo_credit_he": "איור / תמונה: DARPA Official"
         },
         {
           "id": "S4",
@@ -494,7 +530,11 @@
           "israel": {
             "he": "יכול לשדרג את יכולות הגילוי של מערכות המכ״ם מתוצרת התעשייה האווירית נגד איומים מתקדמים.",
             "en": "Could upgrade detection capabilities of IAI-produced radar systems against advanced threats."
-          }
+          },
+          "photo_local": "img/2026-12-22-science/S4.jpg",
+          "photo_url": "https://www.sciencedaily.com/images/1920/quantum-computer-processor-with-superconducting-circuits.webp",
+          "photo_credit_en": "Figure / Photo: ScienceDaily Physics",
+          "photo_credit_he": "איור / תמונה: ScienceDaily Physics"
         },
         {
           "id": "S5",
@@ -525,7 +565,11 @@
           "israel": {
             "he": "מאיץ פיתוח יכולות ניווט אוטונומי לכטב״מים ורחפנים הפועלים בתוך מבנים או בשטח אורבני צפוף.",
             "en": "Accelerates autonomous navigation development for UAS and drones operating inside buildings or dense urban terrain."
-          }
+          },
+          "photo_local": "img/2026-12-22-science/S5.jpg",
+          "photo_url": "https://arxiv.org/html/2612.35513v1/fig1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+          "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
         }
       ]
     }

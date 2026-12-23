@@ -1048,7 +1048,21 @@
     .sci-pill.active { background: #2563eb; border-color: #2563eb; color: #fff; }
     .sci-card {
       border: 1px solid rgba(148,163,184,0.25); border-radius: 15px; padding: 14px 15px; margin-bottom: 12px;
-      background: rgba(148,163,184,0.06);
+      background: rgba(148,163,184,0.06); overflow: hidden;
+    }
+    .sci-card.sci-highlight {
+      border-color: #60a5fa;
+      box-shadow: 0 0 0 3px rgba(96,165,250,0.35);
+    }
+    .sci-photo-wrap {
+      margin: -14px -15px 12px -15px; overflow: hidden; border-radius: 14px 14px 0 0;
+      background: #0f172a; position: relative;
+    }
+    .sci-photo {
+      width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block;
+    }
+    .sci-photo-credit {
+      font-size: 0.7rem; opacity: 0.72; padding: 4px 12px; background: rgba(15,23,42,0.62); color: #cbd5e1;
     }
     .sci-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; align-items: center; }
     .sci-badge { font-size: 0.75rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(37,99,235,0.18); color: #60a5fa; }
@@ -1057,7 +1071,14 @@
     .sci-card h3 { margin: 0 0 8px; font-size: 1.02rem; font-weight: 800; line-height: 1.38; }
     .sci-row { font-size: 0.88rem; line-height: 1.5; margin: 5px 0; }
     .sci-row strong { opacity: 0.95; }
-    .sci-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(148,163,184,0.18); font-size: 0.82rem; }
+    .sci-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(148,163,184,0.18); font-size: 0.82rem; }
+    .sci-foot-actions { display: inline-flex; align-items: center; gap: 10px; }
+    .sci-share-btn {
+      background: rgba(37,99,235,0.18); color: #60a5fa; border: 1px solid rgba(96,165,250,0.35);
+      border-radius: 999px; padding: 4px 11px; font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; font-family: inherit;
+    }
+    .sci-share-btn:active { opacity: 0.75; }
     .sci-link { color: #60a5fa; text-decoration: none; font-weight: 700; }
   </style>
 </head>
@@ -1375,10 +1396,18 @@
         try { localStorage.setItem("defense_pulse_profile_v2", JSON.stringify(p)); } catch (e) {}
       }
 
+      const _initParams = new URLSearchParams(window.location.search || "");
+      const _initSciDate = _initParams.get("sci_date");
+      const _initSciId = _initParams.get("sci_id");
+      const _initLang = _initParams.get("lang");
+      if (_initLang === "he" || _initLang === "en") {
+        try { localStorage.setItem("defense_pulse_lang", _initLang); } catch (e) {}
+      }
+
       let userProfile = loadProfile();
       let state = {
-        lang: localStorage.getItem("defense_pulse_lang") || "he",
-        tab: (window.location.hash === "#weekly" ? "weekly" : (window.location.hash === "#science" ? "science" : "today")), // 'today' | 'weekly' | 'science' | 'map'
+        lang: (_initLang === "he" || _initLang === "en") ? _initLang : (localStorage.getItem("defense_pulse_lang") || "he"),
+        tab: (window.location.hash === "#weekly" ? "weekly" : ((window.location.hash === "#science" || _initSciId) ? "science" : "today")), // 'today' | 'weekly' | 'science' | 'map'
         domain: "all", // 'all' | 'personal' | 'air' | 'aerial' | 'strike' | 'naval'
         country: null, // canonical country code, e.g. 'IL', 'US', 'DE', or null
         searchQuery: "",
@@ -1403,7 +1432,8 @@
         weeklyDealSort: "score",
         weeklyCompareIds: [],
         sciencePillar: "all",
-        scienceDate: null,
+        scienceDate: _initSciDate || null,
+        scienceTargetId: _initSciId || null,
         scienceData: null,
         scienceLoading: false,
         scienceError: false
@@ -3127,9 +3157,46 @@ ${relatedContext || "None"}`;
           state.scienceError = true;
         } finally {
           state.scienceLoading = false;
-          if (state.tab === "science") render();
+          if (state.tab === "science") {
+            render();
+            if (state.scienceTargetId) {
+              const targetDate = state.scienceDate || (state.scienceData && state.scienceData.latest_date) || "";
+              const targetEl = document.getElementById(`sci-card-${targetDate}-${state.scienceTargetId}`);
+              if (targetEl) {
+                targetEl.classList.add("sci-highlight");
+                setTimeout(() => targetEl.scrollIntoView({ behavior: "smooth", block: "center" }), 120);
+                setTimeout(() => targetEl.classList.remove("sci-highlight"), 3500);
+              }
+              state.scienceTargetId = null;
+            }
+          }
         }
       }
+
+      window.shareScienceCard = async function(edDate, itemId) {
+        const he = state.lang === "he";
+        const edList = (state.scienceData && Array.isArray(state.scienceData.editions) && state.scienceData.editions.length)
+          ? state.scienceData.editions
+          : (state.scienceData && state.scienceData.latest ? [state.scienceData.latest] : []);
+        const edObj = edList.find(x => x.date === edDate) || (state.scienceData && state.scienceData.latest);
+        const it = edObj && (edObj.items || []).find(x => x.id === itemId);
+        if (!it) return;
+        const hTxt = (it.h && (he ? it.h.he : it.h.en)) || "";
+        const appTxt = (it.defense_app && (he ? it.defense_app.he : it.defense_app.en)) || "";
+        const title = `🔬 ${hTxt}`;
+        const shareText = appTxt ? `${title}\n${appTxt}` : title;
+        const previewUrl = `https://t4l-y3h0.github.io/defense-digest/s/${encodeURIComponent(edDate + "-science")}/${encodeURIComponent(itemId)}-${state.lang}.html`;
+        if (navigator.share) {
+          try {
+            await navigator.share({ title, text: shareText, url: previewUrl });
+            return;
+          } catch (e) { if (e.name === "AbortError") return; }
+        }
+        try {
+          await navigator.clipboard.writeText(`${shareText}\n${previewUrl}`);
+          toast(he ? "קישור השיתוף הועתק (מוכן לווצאפ)" : "Share link copied (ready for WhatsApp)");
+        } catch (e) {}
+      };
 
       window.setSciencePillar = function(p) {
         state.sciencePillar = p;
@@ -3182,7 +3249,13 @@ ${relatedContext || "None"}`;
           const ilTxt = it.israel ? (he ? it.israel.he : it.israel.en) : "";
           const hzTxt = it.horizon ? (he ? it.horizon.he : it.horizon.en) : "";
           const domTags = (it.domains || []).map(d => `<span class="sci-badge dom">${esc(domLbl[d] || d)}</span>`).join("");
-          return `<article class="sci-card">
+          const imgSrc = it.photo_local || it.photo_url || "";
+          const creditTxt = he ? (it.photo_credit_he || "") : (it.photo_credit_en || "");
+          const photoHtml = imgSrc
+            ? `<div class="sci-photo-wrap"><img class="sci-photo" src="${esc(imgSrc)}" alt="${esc(hTxt)}" loading="lazy" onerror="this.closest('.sci-photo-wrap').style.display='none'">${creditTxt ? `<div class="sci-photo-credit">${esc(creditTxt)}</div>` : ""}</div>`
+            : "";
+          return `<article class="sci-card" id="sci-card-${esc(ed.date)}-${esc(it.id)}">
+            ${photoHtml}
             <div class="sci-badges">
               <span class="sci-badge">${esc(pm.emoji)} ${esc(he ? pm.he : pm.en)}</span>
               ${it.trl ? `<span class="sci-badge trl">${esc(it.trl)}</span>` : ""}
@@ -3194,7 +3267,10 @@ ${relatedContext || "None"}`;
             ${ilTxt ? `<div class="sci-row"><strong>${he ? "רלוונטיות לישראל:" : "Israel angle:"}</strong> ${esc(ilTxt)}</div>` : ""}
             <div class="sci-foot">
               <a class="sci-link" href="${esc(it.url || "#")}" target="_blank" rel="noopener">${esc(it.source || (he ? "מקור" : "Source"))} ↗</a>
-              <span>${hzTxt ? `${he ? "אופק:" : "Horizon:"} ${esc(hzTxt)}` : ""}</span>
+              <span class="sci-foot-actions">
+                ${hzTxt ? `<span>${he ? "אופק:" : "Horizon:"} ${esc(hzTxt)}</span>` : ""}
+                <button type="button" class="sci-share-btn" onclick="shareScienceCard('${esc(ed.date)}', '${esc(it.id)}')">📤 ${he ? "שתף" : "Share"}</button>
+              </span>
             </div>
           </article>`;
         }).join("") : `<div class="sci-card"><p style="margin:0;opacity:.8">${he ? "אין פריטים בקטגוריה זו במהדורה האחרונה." : "No items in this pillar in the latest edition."}</p></div>`;

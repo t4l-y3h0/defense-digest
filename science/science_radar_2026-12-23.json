@@ -9,7 +9,9 @@
     "skipped_already_covered": 4,
     "selected_leads": 40,
     "items_published": 3,
-    "urls_dropped": 3
+    "urls_dropped": 3,
+    "photos_verified": 2,
+    "share_previews": 3
   },
   "summary": {
     "he": "הסקירה היום מתמקדת בפריצות דרך בתחום הניווט הקוונטי והחזותי ללא GPS, לצד האצה דרמטית בפיתוח לייזרים רבי-עוצמה באמצעות בינה מלאכותית. טכנולוגיות אלו מבטיחות עליונות מבצעית בסביבות רוויות ל״א ובזירות לחימה מרוחקות.",
@@ -77,7 +79,11 @@
       "israel": {
         "he": "תומך במחקר הלאומי בתחום הלייזר והלוויינות (מפא״ת) ליצירת יכולות איסוף מודיעין אקטיביות מהחלל.",
         "en": "Supports national R&D in lasers and satellites (MAFAT) for creating active space-based ISR capabilities."
-      }
+      },
+      "photo_local": "img/2026-12-23-science/S1.jpg",
+      "photo_url": "https://arxiv.org/html/2612.37027v1/fig1.png",
+      "photo_credit_en": "Figure / Photo: arXiv Lasers & Photonics",
+      "photo_credit_he": "איור / תמונה: arXiv Lasers & Photonics"
     },
     {
       "id": "S2",
@@ -108,7 +114,11 @@
       "israel": {
         "he": "יכולת ליבה עבור רחפנים טקטיים הפועלים בשטח בנוי וצפוף (לוט״ר).",
         "en": "Core capability for tactical drones operating in dense urban environments (CT operations)."
-      }
+      },
+      "photo_local": "img/2026-12-23-science/S2.jpg",
+      "photo_url": "https://arxiv.org/html/2612.36778v1/imgs/main-figure.jpg",
+      "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+      "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
     },
     {
       "id": "S3",
@@ -139,7 +149,8 @@
       "israel": {
         "he": "תשתית טכנולוגית למכ״מים עתידיים של אלתא ורכיבי תקשורת חסינים.",
         "en": "Technological foundation for future ELTA radars and resilient communication components."
-      }
+      },
+      "photo_local": ""
     }
   ]
 }

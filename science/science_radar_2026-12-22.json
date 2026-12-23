@@ -8,7 +8,9 @@
     "raw_leads": 60,
     "selected_leads": 41,
     "items_published": 5,
-    "urls_dropped": 3
+    "urls_dropped": 3,
+    "photos_verified": 5,
+    "share_previews": 5
   },
   "summary": {
     "he": "השבוע בלטו פריצות דרך בחיישנים קוונטיים לניווט ללא GPS וטכנולוגיות לייזר על-שבב להגנה אווירית. במקביל, פיתוחים באחסון אנרגיה ושיחזור סביבה ב-4D מקדמים אוטונומיה ממושכת לכטב״ם וכלים בלתי מאוישים.",
@@ -76,7 +78,11 @@
       "israel": {
         "he": "משלים את מאמצי 'מגן אור' (Iron Beam) על ידי פוטנציאל למערכות יירוט טקטיות זעירות.",
         "en": "Complements 'Iron Beam' efforts by potentially enabling miniaturized tactical interception systems."
-      }
+      },
+      "photo_local": "img/2026-12-22-science/S1.jpg",
+      "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-12/program-amped-logo-2026.png",
+      "photo_credit_en": "Figure / Photo: DARPA Official",
+      "photo_credit_he": "איור / תמונה: DARPA Official"
     },
     {
       "id": "S2",
@@ -107,7 +113,11 @@
       "israel": {
         "he": "רלוונטי מאוד לפיתוח כטב״ם ארוך-טווח למשימות איסוף מודיעין בעומק האויב.",
         "en": "Highly relevant for developing long-range UAS for deep-theater intelligence gathering."
-      }
+      },
+      "photo_local": "img/2026-12-22-science/S2.jpg",
+      "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-12/darpa-program-promethean-clay-logo.jpg",
+      "photo_credit_en": "Figure / Photo: DARPA Official",
+      "photo_credit_he": "איור / תמונה: DARPA Official"
     },
     {
       "id": "S3",
@@ -137,7 +147,11 @@
       "israel": {
         "he": "טכנולוגיה קריטית למשימות תצפית חרישיות מעל אזורים מאוישים.",
         "en": "Critical technology for silent persistent surveillance missions over populated areas."
-      }
+      },
+      "photo_local": "img/2026-12-22-science/S3.jpg",
+      "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-11/program-albatross-2026.jpg",
+      "photo_credit_en": "Figure / Photo: DARPA Official",
+      "photo_credit_he": "איור / תמונה: DARPA Official"
     },
     {
       "id": "S4",
@@ -168,7 +182,11 @@
       "israel": {
         "he": "יכול לשדרג את יכולות הגילוי של מערכות המכ״ם מתוצרת התעשייה האווירית נגד איומים מתקדמים.",
         "en": "Could upgrade detection capabilities of IAI-produced radar systems against advanced threats."
-      }
+      },
+      "photo_local": "img/2026-12-22-science/S4.jpg",
+      "photo_url": "https://www.sciencedaily.com/images/1920/quantum-computer-processor-with-superconducting-circuits.webp",
+      "photo_credit_en": "Figure / Photo: ScienceDaily Physics",
+      "photo_credit_he": "איור / תמונה: ScienceDaily Physics"
     },
     {
       "id": "S5",
@@ -199,7 +217,11 @@
       "israel": {
         "he": "מאיץ פיתוח יכולות ניווט אוטונומי לכטב״מים ורחפנים הפועלים בתוך מבנים או בשטח אורבני צפוף.",
         "en": "Accelerates autonomous navigation development for UAS and drones operating inside buildings or dense urban terrain."
-      }
+      },
+      "photo_local": "img/2026-12-22-science/S5.jpg",
+      "photo_url": "https://arxiv.org/html/2612.35513v1/fig1.png",
+      "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+      "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
     }
   ]
 }
