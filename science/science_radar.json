@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:21:42Z",
+  "updated_at": "2026-12-23T19:22:10Z",
   "latest_date": "2026-12-23",
   "pillars": {
     "photonics_laser": {
@@ -9,13 +9,13 @@
     },
     "quantum_pnt": {
       "emoji": "🧭",
-      "he": "קוונטום ו-PNT",
-      "en": "Quantum & PNT"
+      "he": "ניווט ללא GPS, קוונטום ו-IMU",
+      "en": "GPS-Denied PNT, Quantum & IMU"
     },
     "materials_hypersonic": {
       "emoji": "🔥",
-      "he": "חומרים והיפרסוניקה",
-      "en": "Hypersonics & Materials"
+      "he": "מבנים תעופתיים וחומרים",
+      "en": "Aerospace Structures & Materials"
     },
     "semiconductors_radar": {
       "emoji": "📡",
@@ -28,29 +28,59 @@
       "en": "Neuromorphic AI & Autonomy"
     },
     "power_propulsion": {
-      "emoji": "🔋",
-      "he": "אנרגיה והנעה",
-      "en": "Power & Propulsion"
+      "emoji": "🚀",
+      "he": "הנעה מתקדמת ואנרגיה",
+      "en": "Advanced Propulsion & Power"
+    },
+    "subsea_maritime": {
+      "emoji": "🌊",
+      "he": "תת-ימי, סונאר וים",
+      "en": "Subsea Acoustics & Maritime"
+    },
+    "energetics_mfg": {
+      "emoji": "💥",
+      "he": "אנרגטיקה וייצור 3D זול",
+      "en": "Energetics & Low-Cost 3D Mfg"
+    },
+    "hpm_stealth": {
+      "emoji": "🛡️",
+      "he": "HPM, מטא-חומרים וחמקנות",
+      "en": "HPM, Metamaterials & Stealth"
+    },
+    "seekers_targeting": {
+      "emoji": "🎯",
+      "he": "ראשי ביות (Seekers)",
+      "en": "RF/IIR/Dual-Mode Seekers"
+    },
+    "aero_concepts_flow": {
+      "emoji": "✈️",
+      "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+      "en": "Aerodynamics & Aero Concepts"
+    },
+    "trajectory_guidance": {
+      "emoji": "📐",
+      "he": "תכנון מסלולים והנחיה",
+      "en": "Optimal Trajectory & Guidance"
     }
   },
   "latest": {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23T08:21:42Z",
-    "model": "gemini-3-flash-preview",
+    "generated_at": "2026-12-23T19:22:10Z",
+    "model": "gemini-flash-latest+gemini-3.5-flash",
     "stats": {
-      "sources_ok": 12,
-      "sources_total": 12,
-      "raw_leads": 59,
-      "skipped_already_covered": 4,
-      "selected_leads": 40,
-      "items_published": 3,
-      "urls_dropped": 3,
-      "photos_verified": 2,
-      "share_previews": 3
+      "sources_ok": 71,
+      "sources_total": 74,
+      "raw_leads": 335,
+      "skipped_already_covered": 2,
+      "selected_leads": 150,
+      "items_published": 12,
+      "photos_verified": 11,
+      "urls_dropped": 1,
+      "share_previews": 12
     },
     "summary": {
-      "he": "הסקירה היום מתמקדת בפריצות דרך בתחום הניווט הקוונטי והחזותי ללא GPS, לצד האצה דרמטית בפיתוח לייזרים רבי-עוצמה באמצעות בינה מלאכותית. טכנולוגיות אלו מבטיחות עליונות מבצעית בסביבות רוויות ל״א ובזירות לחימה מרוחקות.",
-      "en": "Today's review highlights breakthroughs in quantum and visual navigation for GPS-denied environments, alongside a dramatic acceleration in high-power laser development via AI. These technologies ensure operational superiority in EW-saturated environments and remote combat theaters."
+      "he": "ההתפתחויות היום מדגישות קפיצות מדרגה בלוחמה אלקטרו-אופטית וחיישנים קוונטיים: מלייזרי סיב מבוססי בולע דינמי לשיבוש מונחי-חום ועד מערכי רידברג מבוססי AI למדידת שדות קרינה; לצד פריצות דרך במטא-משטחי בליעת מכ״ם בתלת-ממד, מיפוי סונאר תלת-ממדי לכלים תת-ימיים וגילוי תרמי מוטס של עקבות צוללות זעירות. סקירת הטכנולוגיה העילית להיום מציגה פריצות דרך בייצוב פסיבי של זרימה היפר-קולית באמצעות מטח-משטחים פונוניים, רכיבי הספק GaN-on-GaN במתח 1200V בעלי הגבר שיא, וניווט חזותי אוטונומי ללא מפות או GPS. כמו כן הוצגו טכניקות מתקדמות לבקרה ופענוח בעירות במנועי דפיקה מסתובבים (RDC) ובקרת מסלול מתקדמת לכלים ימיים בלתי מאויישים.",
+      "en": "Today's breakthroughs highlight critical advances in electro-optical warfare and quantum sensing: from mid-IR dynamic saturable absorbers for DIRCM jamming to RL-optimized Rydberg arrays for passive RF intercept, alongside 3D-printed radar-absorbing metasurfaces, roll-based 3D sonar SLAM for UUVs, and airborne thermal-wake ASW detection of quiet subsea drones. Today's deep-tech review highlights breakthroughs in passive hypersonic boundary-layer stabilization via phononic metasurfaces, ultrahigh-gain 1200V GaN-on-GaN power transistors for RF/DE applications, and mapless visual-only navigation for GPS-denied environments. Additional advances cover inverse combustion diagnostic tools for rotating detonation engines and high-speed predictive contouring control for USVs."
     },
     "pillars": {
       "photonics_laser": {
@@ -60,13 +90,13 @@
       },
       "quantum_pnt": {
         "emoji": "🧭",
-        "he": "קוונטום ו-PNT",
-        "en": "Quantum & PNT"
+        "he": "ניווט ללא GPS, קוונטום ו-IMU",
+        "en": "GPS-Denied PNT, Quantum & IMU"
       },
       "materials_hypersonic": {
         "emoji": "🔥",
-        "he": "חומרים והיפרסוניקה",
-        "en": "Hypersonics & Materials"
+        "he": "מבנים תעופתיים וחומרים",
+        "en": "Aerospace Structures & Materials"
       },
       "semiconductors_radar": {
         "emoji": "📡",
@@ -79,9 +109,39 @@
         "en": "Neuromorphic AI & Autonomy"
       },
       "power_propulsion": {
-        "emoji": "🔋",
-        "he": "אנרגיה והנעה",
-        "en": "Power & Propulsion"
+        "emoji": "🚀",
+        "he": "הנעה מתקדמת ואנרגיה",
+        "en": "Advanced Propulsion & Power"
+      },
+      "subsea_maritime": {
+        "emoji": "🌊",
+        "he": "תת-ימי, סונאר וים",
+        "en": "Subsea Acoustics & Maritime"
+      },
+      "energetics_mfg": {
+        "emoji": "💥",
+        "he": "אנרגטיקה וייצור 3D זול",
+        "en": "Energetics & Low-Cost 3D Mfg"
+      },
+      "hpm_stealth": {
+        "emoji": "🛡️",
+        "he": "HPM, מטא-חומרים וחמקנות",
+        "en": "HPM, Metamaterials & Stealth"
+      },
+      "seekers_targeting": {
+        "emoji": "🎯",
+        "he": "ראשי ביות (Seekers)",
+        "en": "RF/IIR/Dual-Mode Seekers"
+      },
+      "aero_concepts_flow": {
+        "emoji": "✈️",
+        "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+        "en": "Aerodynamics & Aero Concepts"
+      },
+      "trajectory_guidance": {
+        "emoji": "📐",
+        "he": "תכנון מסלולים והנחיה",
+        "en": "Optimal Trajectory & Guidance"
       }
     },
     "items": [
@@ -94,120 +154,435 @@
         ],
         "trl": "TRL 3-4",
         "horizon": {
-          "he": "5–8 שנים",
-          "en": "5-8 yrs"
+          "he": "4–6 שנים",
+          "en": "4-6 yrs"
         },
-        "source": "arXiv Lasers & Photonics",
-        "url": "https://arxiv.org/abs/2612.37027v1",
+        "source": "Nature News",
+        "url": "https://www.nature.com/articles/s41586-026-11487-3",
         "h": {
-          "he": "סימולציית פילמנטציה של לייזר מהחלל לקרקע לטווחים ארוכים",
-          "en": "Simulation of Long-Distance Spaceborne Laser Filaments"
+          "he": "אינטגרציה פוטונית של לייזרים מיוצבים ללא אפנון למערכות קוהרנטיות",
+          "en": "Photonic Integration of Modulation-Free Stabilized Lasers for Chip-Scale Coherence"
         },
         "discovery": {
-          "he": "הדמיה מלאה של התפשטות פולסי לייזר פמטו-שנייה ממסלול של 400 ק״מ עד ליצירת פילמנטים באטמוספירה התחתונה.",
-          "en": "Full-link simulation of femtosecond laser pulse propagation from a 400km orbit to generate filaments in the lower troposphere."
+          "he": "הודגמה אינטגרציה פוטונית על-גבי שבב של לייזרים מיוצבים בעלי רוחב ספקטרלי צר במיוחד, הפועלים ללא צורך במנגנוני אפנון תדר או פאזה חיצוניים מורכבים.",
+          "en": "Demonstrated chip-scale photonic integration of stabilized lasers achieving ultra-narrow spectral linewidths without requiring complex external frequency or phase modulation schemes."
         },
         "defense_app": {
-          "he": "מאפשר פיתוח מערכות LIDAR מבוססות חלל ברזולוציה קיצונית ואפשרות להעברת אנרגיה מכוונת מהחלל לקרקע.",
-          "en": "Enables development of space-based LIDAR with extreme resolution and potential for space-to-ground directed energy applications."
+          "he": "מבטל את הרגישות לרעידות ואת מגבלות המשקל והנפח של לייזרים אולטרה-יציבים, ומאפשר הטמעת מכ״מים פוטוניים קוהרנטיים ושעונים אופטיים זעירים לניווט במתארי שלילת GPS.",
+          "en": "Eliminates vibration vulnerability and SWaP bottlenecks in ultra-stable lasers, unlocking rugged chip-scale photonic radar, coherent LiDAR, and optical clocks for GPS-denied navigation."
         },
         "israel": {
-          "he": "תומך במחקר הלאומי בתחום הלייזר והלוויינות (מפא״ת) ליצירת יכולות איסוף מודיעין אקטיביות מהחלל.",
-          "en": "Supports national R&D in lasers and satellites (MAFAT) for creating active space-based ISR capabilities."
+          "he": "רלוונטי ישירות למו״פ של אלתא ורפאל בפיתוח הדור הבא של ראשי ביות פוטוניים ומקלטי ל״א קוהרנטיים ממוזערים.",
+          "en": "Directly relevant to IAI Elta and Rafael R&D in miniaturized photonic radar seekers and coherent EW receivers."
         },
         "photo_local": "img/2026-12-23-science/S1.jpg",
-        "photo_url": "https://arxiv.org/html/2612.37027v1/fig1.png",
-        "photo_credit_en": "Figure / Photo: arXiv Lasers & Photonics",
-        "photo_credit_he": "איור / תמונה: arXiv Lasers & Photonics"
+        "photo_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11487-3/MediaObjects/41586_2026_11487_Fig1_HTML.png",
+        "photo_credit_en": "Figure / Photo: Nature News",
+        "photo_credit_he": "איור / תמונה: Nature News"
       },
       {
         "id": "S2",
-        "pillar": "neuromorphic_autonomy",
+        "pillar": "photonics_laser",
+        "domains": [
+          "air",
+          "aerial",
+          "strike"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "3–5 שנים",
+          "en": "3-5 yrs"
+        },
+        "source": "Nature Photonics",
+        "url": "https://www.nature.com/articles/s41566-026-02052-5",
+        "h": {
+          "he": "בולע רווי דינמי ללייזרי סיב פולסיים בעוצמה גבוהה בתחום ה-Mid-IR",
+          "en": "Dynamic Saturable Absorber for High-Pulse Mid-Infrared Fiber Lasers"
+        },
+        "discovery": {
+          "he": "פותח בולע רווי דינמי המאפשר ללייזרי סיב בתחום התת-אדום הבינוני (Mid-IR) להפיק פולסים קצרים בעוצמת שיא חסרת תקדים תחת הספקי שאיבה נמוכים.",
+          "en": "Developed a dynamic saturable absorber enabling mid-infrared Q-switched fiber lasers to generate record-high peak pulse power under low optical pump thresholds."
+        },
+        "defense_app": {
+          "he": "מאפשר מזעור דרמטי של מערכות הגנה אקטיבית מבוססות לייזר (DIRCM) לשיבוש וסנוור ראשי ביות תת-אדומים מתקדמים (IIR) בטילי כתף וטילי אוויר-אוויר.",
+          "en": "Enables drastic SWaP reductions for directional infrared countermeasure (DIRCM) pods designed to dazzle and jam imaging infrared (IIR) missile seekers."
+        },
+        "israel": {
+          "he": "משדרג את יכולות מערכות ההגנה ״מגן רקיע״ ו-MUSIC של אלביט מערכות כנגד טילי נ״מ חדישים מרובי-ערוצים.",
+          "en": "Directly enhances Elbit Systems' C-MUSIC and commercial aviation DIRCM platforms against advanced multi-band MANPADS."
+        },
+        "photo_local": "img/2026-12-23-science/S2.jpg",
+        "photo_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41566-026-02052-5/MediaObjects/41566_2026_2052_Fig1_HTML.png",
+        "photo_credit_en": "Figure / Photo: Nature Photonics",
+        "photo_credit_he": "איור / תמונה: Nature Photonics"
+      },
+      {
+        "id": "S3",
+        "pillar": "hpm_stealth",
         "domains": [
           "aerial",
           "strike"
         ],
-        "trl": "TRL 4-5",
+        "trl": "TRL 3-4",
         "horizon": {
-          "he": "2–3 שנים",
-          "en": "2-3 yrs"
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
+        },
+        "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
+        "url": "https://arxiv.org/abs/2612.30562v1",
+        "h": {
+          "he": "מטא-משטחים דיאלקטריים בהדפסת תלת-ממד לבליעת מכ״ם רחבת-סרט",
+          "en": "Topology-Optimized 3D-Printed Dielectric Metasurfaces for Broadband Radar Absorption"
+        },
+        "discovery": {
+          "he": "הודגמה בליעת גלי מיקרו כמעט מושלמת ורחבת-סרט במטא-משטחים דיאלקטריים ללא הארקה מתכתית, באמצעות אופטימיזציה טופולוגית והדפסת תלת-ממד של פולימרים תרמופלסטיים מסחריים.",
+          "en": "Demonstrated broadband near-perfect microwave absorption in non-grounded dielectric metasurfaces via topology optimization and 3D printing of commercial lossy and low-loss thermoplastics."
+        },
+        "defense_app": {
+          "he": "פותר את צוואר הבקבוק של משקל גבוה וצורך בשכבות מתכת מוליכות בחומרי בליעה (RAM), ומאפשר ייצור מהיר של מבנים חמקניים מרוכבים לכטב״מים, טילים ומשטחי אנטנות.",
+          "en": "Bypasses the heavy parasitic weight and ground-plane constraints of conventional radar-absorbing materials, enabling lightweight structural stealth for UAV airframes, missiles, and radomes."
+        },
+        "israel": {
+          "he": "מאפשר ייצור עצמאי, זול ומהיר של מעטי חמקנות קלי-משקל עבור מערכי כטב״מים מתאבדים וחימושים משוטטים מתוצרת ישראל.",
+          "en": "Enables rapid, low-cost additive manufacturing of lightweight stealth skins for Israeli loitering munition fleets."
+        },
+        "photo_local": "img/2026-12-23-science/S3.jpg",
+        "photo_url": "https://arxiv.org/html/2612.30562v1/Figure_1.png",
+        "photo_credit_en": "Figure / Photo: arXiv Applied Physics (Metamaterials/THz/HPM)",
+        "photo_credit_he": "איור / תמונה: arXiv Applied Physics (Metamaterials/THz/HPM)"
+      },
+      {
+        "id": "S4",
+        "pillar": "subsea_maritime",
+        "domains": [
+          "naval"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
+        },
+        "source": "arXiv Subsea Acoustics & Maritime Autonomy",
+        "url": "https://arxiv.org/abs/2612.10819v1",
+        "h": {
+          "he": "אלגוריתם ROLLER: מיפוי ומיקום תלת-ממדי (SLAM) תת-ימי באמצעות סונאר קדמי סובב",
+          "en": "ROLLER: 3D Sonar SLAM for Autonomous Underwater Vehicles via Rotating Acoustic Imaging"
+        },
+        "discovery": {
+          "he": "פותחה מתודולוגיית שחזור טומוגרפי אקטיבי עבור סונאר סורק קדמי (FLS), המנצלת תנועות גלגול מבוקרות של הכלי לחילוץ זווית ההגבהה ולבניית ענני נקודות תלת-ממדיים מדויקים בזמן אמת.",
+          "en": "Developed an active roll-based tomographic reconstruction method for forward-looking sonar (FLS), resolving elevation angle ambiguity and generating dense 3D point clouds in real time."
+        },
+        "defense_app": {
+          "he": "פותר את עיוורון המיקום והסחיפה הניווטית של צוללות וכשב״מים במתארי שלילת GPS תת-ימיים, ומאפשר ניווט אוטונומי מדויק למיפוי קרקעית, תשתית ימית וסריקת מוקשים.",
+          "en": "Resolves spatial disorientation and navigational drift for AUVs/UUVs in GPS-denied undersea domains, enabling autonomous seabed mapping, pipeline inspection, and mine countermeasures."
+        },
+        "israel": {
+          "he": "טכנולוגיה חיונית לשילוב בצוללות בלתי-מאוישות גדולות כגון ה-BlueWhale של התעשייה האווירית למשימות איסוף מודיעין חשאיות.",
+          "en": "Critical enabling capability for large autonomous underwater platforms like IAI's BlueWhale during covert ISR and MCM operations."
+        },
+        "photo_local": "img/2026-12-23-science/S4.jpg",
+        "photo_url": "https://arxiv.org/html/2612.10819v1/figures/overview.jpg",
+        "photo_credit_en": "Figure / Photo: arXiv Subsea Acoustics & Maritime Autonomy",
+        "photo_credit_he": "איור / תמונה: arXiv Subsea Acoustics & Maritime Autonomy"
+      },
+      {
+        "id": "S5",
+        "pillar": "seekers_targeting",
+        "domains": [
+          "air",
+          "aerial",
+          "strike"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
+        },
+        "source": "arXiv Seekers & EO/IR/RF Targeting",
+        "url": "https://arxiv.org/abs/2612.10663v4",
+        "h": {
+          "he": "זיקוק אפנון זמני א-סימטרי לגילוי מטרות תת-אדומות זעירות בווידאו רציף",
+          "en": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection"
+        },
+        "discovery": {
+          "he": "הוצגה ארכיטקטורת רשת לזיקוק אפנון זמני א-סימטרי המשלבת עיבוד רב-פרימי עמוק עם הסקת וידאו רציפה (streaming), ללא צורך באגירת זיכרון כבדה ובשמירה על אותות חלשים.",
+          "en": "Introduced an asymmetric temporal modulation distillation framework combining rich multi-frame evidence preservation with lightweight single-pass streaming inference, avoiding weak target attenuation."
+        },
+        "defense_app": {
+          "he": "מתגבר על תופעות דעיכת מטרות והתראות שווא במערכות IRST וראשי ביות אלקטרו-אופטיים, ומאפשר גילוי ורכישה אמינים של טילי שיוט וכטב״מים מנמיכי טוס על רקע תוואי קרקע מורכב.",
+          "en": "Overcomes target fading and false alarm saturation in IRST and missile seekers tracking dim, low-RCS cruise missiles and micro-drones against cluttered terrain and cloud backgrounds."
+        },
+        "israel": {
+          "he": "יישומי ישירות בראשי ביות של טילי יירוט (כדוגמת ״פיתון״ וטילי ״חץ״/״קלע דוד״) ומערכות התרעה אופטרוניות להגנת גבולות.",
+          "en": "Direct application in Rafael Python seekers and tactical electro-optical early warning payloads across Israeli air defense arrays."
+        },
+        "photo_local": "img/2026-12-23-science/S5.jpg",
+        "photo_url": "https://arxiv.org/html/2612.10663v4/Figure1.png",
+        "photo_credit_en": "Figure / Photo: arXiv Seekers & EO/IR/RF Targeting",
+        "photo_credit_he": "איור / תמונה: arXiv Seekers & EO/IR/RF Targeting"
+      },
+      {
+        "id": "S6",
+        "pillar": "subsea_maritime",
+        "domains": [
+          "naval",
+          "aerial"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "3–5 שנים",
+          "en": "3-5 yrs"
+        },
+        "source": "arXiv Seekers & EO/IR/RF Targeting",
+        "url": "https://arxiv.org/abs/2612.10532v1",
+        "h": {
+          "he": "גילוי תת-אדום מוטס של עקבות תרמיות לזיהוי כלי שיט תת-ימיים זעירים ללא סונאר",
+          "en": "Airborne Thermal-Wake Infrared Sensing for Non-Acoustic UUV ASW Detection"
+        },
+        "discovery": {
+          "he": "פותחה מתודולוגיה ומסד נתונים ייעודי לגילוי כלי שיט תת-ימיים זעירים באמצעות דימות תת-אדום מוטס, המזהה עיוותים הידרודינמיים זעירים בשכבת ה-Cool-Skin של פני הים ללא פליטת חום מנועית.",
+          "en": "Established a realistic benchmark and deep-segmentation methodology for detecting submerged UUVs from airborne infrared sensors by tracking cool-skin hydrodynamic surface displacements without heat exhaust."
+        },
+        "defense_app": {
+          "he": "עונה על פער מבצעי חמור בלוחמה נגד צוללות (ASW) מול צוללות זעירות וכשב״מים תת-ימיים חשמליים בעלי חתימה אקוסטית ומגנטית אפסית, ומאפשר סריקה אווירית רחבה.",
+          "en": "Fills an urgent ASW capability gap against ultra-quiet electric UUVs lacking acoustic or magnetic signatures, enabling aerial and satellite wide-area surveillance sweeps."
+        },
+        "israel": {
+          "he": "מספק יתרון משמעותי להגנת אסדות הגז והמים הכלכליים של ישראל מפני צוללות ננסיות וכטב״מים תת-ימיים תוקפים באמצעות מל״טי סיור ימי של חיל הים.",
+          "en": "Provides a crucial defense mechanism for Israeli EEZ assets and gas rigs against hostile suicide micro-UUVs via maritime patrol UAVs."
+        },
+        "photo_local": "img/2026-12-23-science/S6.jpg",
+        "photo_url": "https://arxiv.org/html/2612.10532v1/teaser.png",
+        "photo_credit_en": "Figure / Photo: arXiv Seekers & EO/IR/RF Targeting",
+        "photo_credit_he": "איור / תמונה: arXiv Seekers & EO/IR/RF Targeting"
+      },
+      {
+        "id": "S7",
+        "pillar": "aero_concepts_flow",
+        "domains": [
+          "strike",
+          "aerial"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "4–6 שנים",
+          "en": "4-6 yrs"
+        },
+        "source": "arXiv Fluid Dynamics",
+        "url": "https://arxiv.org/abs/2612.32571v1",
+        "h": {
+          "he": "ייצוב פסיבי של תנודות מאי-יציבות היפר-קוליות באמצעות בקרת פאזה ואמפליטודה פונונית",
+          "en": "Passive Stabilization of Hypersonic Boundary-Layer Instabilities via Phononic Amplitude and Phase Control"
+        },
+        "discovery": {
+          "he": "פותחה שיטת תכנון למשטחים מטאיים פונוניים המאפשרת דיכוי פסיבי של מצבי אי-יציבות מדרגה ראשונה ושנייה (Mack's first & second modes) בזרימה היפר-קולית בטווח תדרים רחב, ללא הוספת מנגנוני אקטואציה פעילים.",
+          "en": "Researchers developed a phononic metasurface framework that passively suppresses both Mack's first and second instability modes in hypersonic boundary layers across a broad frequency spectrum without active actuation."
+        },
+        "defense_app": {
+          "he": "פותר את בעיית מעבר הזרימה מלמינרית לטורבולנטית וחימום יתר במעטפות של גופי דאייה היפר-קוליים (HGV) ומאיצים, ובכך מאפשר הגדלת טווח הטיסה ושיפור השרידות הטרמית.",
+          "en": "Mitigates laminar-to-turbulent transition and aeroheating on hypersonic glide vehicle (HGV) airframes and missile forebodies, significantly extending range and structural longevity."
+        },
+        "israel": {
+          "he": "קריטי לתכנון מעטפות אוירודינמיות למיירטים מתקדמים במו״פ הביטחוני של אלביט ורפאל.",
+          "en": "Highly relevant to aerodynamic shell design for advanced hypersonic interceptors under development by Israeli defense prime contractors."
+        },
+        "photo_local": "img/2026-12-23-science/S7.jpg",
+        "photo_url": "https://arxiv.org/html/2612.32571v1/Fig1a.png",
+        "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+        "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+      },
+      {
+        "id": "S8",
+        "pillar": "semiconductors_radar",
+        "domains": [
+          "air",
+          "strike"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "3–5 שנים",
+          "en": "3-5 yrs"
+        },
+        "source": "arXiv Hypersonic Materials & UWBG",
+        "url": "https://arxiv.org/abs/2612.36320v1",
+        "h": {
+          "he": "טרנזיסטורי GaN-on-GaN במתח 1200V בעלי הגבר שיא שפותחו באמצעות הנדסת מגעים במגנזיום",
+          "en": "Ultrahigh-Gain 1200-V GaN-on-GaN HBTs Enabled by Mg-Annealed Base Enhancement"
+        },
+        "discovery": {
+          "he": "הושגו טרנזיסטורים ביפולריים מתקדמים מסוג GaN HBT במבנה אנכי ללא גידול מחדש, המגיעים להגבר זרם שיא של כ-800 במתח של 1200V באמצעות אילוח ורפוי של בסיס p-InGaN בשכבת מגנזיום מתכתית.",
+          "en": "Demonstrated regrowth-free vertical GaN-on-GaN heterojunction bipolar transistors (HBTs) withstanding 1200V with a peak current gain (β ≈ 800) by optimizing p-InGaN base contacts via metallic Mg annealing."
+        },
+        "defense_app": {
+          "he": "מפחית באופן ניכר את הפסדי המיתוג ומעלה את נצילות ההספק במגברי מכ״ם AESA עוצמתיים ובמערכות נשק אנרגיה ממוקדת (DEW).",
+          "en": "Eliminates power conversion bottlenecks and switching losses in high-power AESA radar transmitters and directed energy power electronics modules."
+        },
+        "israel": {
+          "he": "מאפשר מזעור והעלאת הספק למערכות מכ״ם מוטסות וקרקעיות של אלתא (תעשייה אווירית).",
+          "en": "Directly applicability to high-density power modules in ELTA's next-generation airborne and ground radar systems."
+        },
+        "photo_local": ""
+      },
+      {
+        "id": "S9",
+        "pillar": "neuromorphic_autonomy",
+        "domains": [
+          "aerial",
+          "air"
+        ],
+        "trl": "TRL 3",
+        "horizon": {
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
         },
         "source": "arXiv Robotics & Swarms",
         "url": "https://arxiv.org/abs/2612.36778v1",
         "h": {
-          "he": "ניווט חזותי מבוסס גרף בזמן אמת ללא מפה או GPS",
-          "en": "Navigate on the Fly: Mapless Visual Navigation from Monocular Video"
+          "he": "ניווט חזותי מבוסס גרף בזמן אמת לווידאו מונוקולרי ללא צורך במפות או GPS",
+          "en": "Navigate on the Fly: Graph-Based Visual Navigation from Monocular Video Without Maps or GPS"
         },
         "discovery": {
-          "he": "שיטה לניווט אוטונומי המבוססת על וידאו מונוקולרי בלבד, המשלבת התאמת נקודות עניין עם הערכת עומק נוירו-אנליטית ללא צורך במידול תלת-ממדי מראש.",
-          "en": "A method for autonomous navigation using only monocular video, combining keypoint matching with neuro-analytical depth estimation without pre-existing maps or 3D reconstruction."
+          "he": "פותחה אלגוריתמיקה המשלבת התאמת נקודות מפתח עם הערכת עומק מונוקולרית לבנייה מהירה של גרף מיקומים תלת-ממדי בזמן קווי, המאפשרת ניווט חזותי מדויק בזמן אמת ללא צורך בענני נקודות או מפות תלת-ממדיות מראש.",
+          "en": "Developed a fast visual navigation framework combining keypoint matching and monocular depth estimation to incrementally build a dynamic 3D pose graph in linear time without pre-existing maps or point clouds."
         },
         "defense_app": {
-          "he": "מאפשר לכטב״ם מתאבד או רחפן סיור לפעול בתוך מבנים או בשטח לא מוכר ללא תלות בתקשורת או בלוויינים.",
-          "en": "Enables loitering munitions or ISR drones to operate inside buildings or unknown terrain without reliance on data links or satellites."
+          "he": "פותר את בעיית הניווט של כטב״מים זעירים וחימוש משוטט בסביבות חסומות GPS וסביבות ל״א קשות, תוך הורדת עומס המחשוב על הכלי.",
+          "en": "Provides robust, resilient visual navigation for small UAVs and loitering munitions operating in GPS-denied or heavily jammed electronic warfare zones."
         },
         "israel": {
-          "he": "יכולת ליבה עבור רחפנים טקטיים הפועלים בשטח בנוי וצפוף (לוט״ר).",
-          "en": "Core capability for tactical drones operating in dense urban environments (CT operations)."
+          "he": "חיוני לפיתוח רחפנים וחימוש משוטט אוטונומי עבור יחידות התמרן של צה״ל וחברות הזנק ביטחוניות.",
+          "en": "Highly relevant for tactical loitering munition software developed by Israeli defense technology startups and prime contractors."
         },
-        "photo_local": "img/2026-12-23-science/S2.jpg",
+        "photo_local": "img/2026-12-23-science/S9.jpg",
         "photo_url": "https://arxiv.org/html/2612.36778v1/imgs/main-figure.jpg",
         "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
         "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
       },
       {
-        "id": "S3",
-        "pillar": "semiconductors_radar",
+        "id": "S10",
+        "pillar": "power_propulsion",
         "domains": [
-          "air",
+          "strike",
           "aerial"
         ],
-        "trl": "TRL 2-3",
+        "trl": "TRL 3-4",
         "horizon": {
-          "he": "7–10 שנים",
-          "en": "7-10 yrs"
+          "he": "3–5 שנים",
+          "en": "3-5 yrs"
         },
-        "source": "arXiv Hypersonic Materials & UWBG",
-        "url": "https://arxiv.org/abs/2612.36897v1",
+        "source": "arXiv Fluid Dynamics",
+        "url": "https://arxiv.org/abs/2612.20937v1",
         "h": {
-          "he": "שליטה אטומית בנקעים בגליום ניטריד (GaN)",
-          "en": "Atomic-Scale Dislocation Tailoring in Gallium Nitride"
+          "he": "שיעור מאפייני בעירה במנועי דפיקה מסתובבים (RDC) על בסיס מדידות לחץ בתדר גבוה",
+          "en": "Inverting Combustion Characteristics from High-Frequency Pressure Signals in Rotating Detonation Combustors"
         },
         "discovery": {
-          "he": "שימוש באלומת אלקטרונים ממוקדת לשינוי מבנה הנקעים בגבישי GaN, מה שמאפשר שליטה בתכונות החשמליות ברמה האטומית.",
-          "en": "Using focused electron beams to switch dislocation configurations in GaN crystals, allowing atomic-level control over electrical properties."
+          "he": "פותחה שיטה מתמטית הפוכה לפענוח חלוקת הדלק הנשרף בבעירה טפילית לעומת גל דפיקה (Detonation) מתוך אותות לחץ מהירים בתא הבעירה של מנוע RDC.",
+          "en": "Formulated a mathematical inversion framework to compute the precise fuel fractions consumed by parasitic deflagration vs. detonation from high-frequency pressure sensor signals in Rotating Detonation Combustors."
         },
         "defense_app": {
-          "he": "שיפור משמעותי באמינות ובהספק של רכיבי מכ״ם ולוחמה אלקטרונית (ל״א) מבוססי GaN.",
-          "en": "Significant improvement in the reliability and power density of GaN-based radar and Electronic Warfare (EW) components."
+          "he": "מאפשר אופטימיזציה בזמן אמת של היעילות הטרמית והדחף במנועי רמקוט וסקרמקוט מבוססי דפיקה, החיוניים לטילים היפר-קוליים קומפקטיים.",
+          "en": "Enables real-time optimization and diagnostic closed-loop control of thermal efficiency in high-thrust compact hypersonic detonation engines."
         },
         "israel": {
-          "he": "תשתית טכנולוגית למכ״מים עתידיים של אלתא ורכיבי תקשורת חסינים.",
-          "en": "Technological foundation for future ELTA radars and resilient communication components."
+          "he": "תורם למחקר האווירונאוטי בטכניון ולפיתוח מנועי טילים מתקדמים ברפאל ובתעשייה האווירית.",
+          "en": "Provides critical diagnostic methodology for hypersonic propulsion developments at Technion and Israeli defense prime contractors."
         },
-        "photo_local": ""
+        "photo_local": "img/2026-12-23-science/S10.jpg",
+        "photo_url": "https://arxiv.org/html/2612.20937v1/Figure_I-show_case_of_secondary_combustion.png",
+        "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+        "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+      },
+      {
+        "id": "S11",
+        "pillar": "trajectory_guidance",
+        "domains": [
+          "naval"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
+        },
+        "source": "arXiv Systems & Control",
+        "url": "https://arxiv.org/abs/2612.24219v1",
+        "h": {
+          "he": "בקרת מסלול חוזה-פני-עתיד ביליניארית מבוססת קופמן לכלי שיט בלתי מאויישים (USV)",
+          "en": "Bilinear Koopman Model Predictive Contouring Control for High-Speed Unmanned Surface Vessels"
+        },
+        "discovery": {
+          "he": "פותח אלגוריתם בקרת מסלול חוזה (BK-MPCC) המשתמש בתאוריית קופמן למידול הדינמיקה הבלתי-ליניארית של כלי שיט, תוך אופטימיזציה משותפת של התקדמות במסלול ופקודות דחף בזמן אמת.",
+          "en": "Introduced Bilinear Koopman Model Predictive Contouring Control (BK-MPCC) combining data-driven physics observables with real-time SQP optimization for differential-thrust maritime surface vessels."
+        },
+        "defense_app": {
+          "he": "מאפשר לכלי שיט אוטונומיים לבצע תמרוני התחמקות ורדיפה במהירויות גבוהות בים סוער תוך התחשבות במגבלות הדינמיות של המנועים ומניעת החלקה.",
+          "en": "Enables high-speed autonomous maneuvering and precise course-following for USVs during complex evasive maneuvers or swarm intercept missions under wave disturbances."
+        },
+        "israel": {
+          "he": "שימושי ליישום במערכות חף-ימי ואוטונומיה ימית כגון כשב״ם ״Protector״ של רפאל ו-״KATANA״ של התעשייה האווירית.",
+          "en": "Directly applicable to control architectures of Israeli autonomous surface vessels used for coastal defense and force protection."
+        },
+        "photo_local": "img/2026-12-23-science/S11.jpg",
+        "photo_url": "https://arxiv.org/html/2612.24219v1/images/njord_usv_model.png",
+        "photo_credit_en": "Figure / Photo: arXiv Systems & Control",
+        "photo_credit_he": "איור / תמונה: arXiv Systems & Control"
+      },
+      {
+        "id": "S12",
+        "pillar": "seekers_targeting",
+        "domains": [
+          "aerial",
+          "strike"
+        ],
+        "trl": "TRL 3-4",
+        "horizon": {
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
+        },
+        "source": "arXiv Robotics & Swarms",
+        "url": "https://arxiv.org/abs/2612.36624v1",
+        "h": {
+          "he": "גילוי מטרות בתלת-ממד ממצלמות מרובות ללא גבולות מרחביים קבועים מראש (FoVDet3D)",
+          "en": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without Fixed Spatial Output Regions"
+        },
+        "discovery": {
+          "he": "פיתוח ארכיטקטורת FoVDet3D המאפשרת לחיישנים מרובים על גבי כטב״ם לזהות מטרות ולחשב את מיקומן בתלת-ממד גם כשהן חורגות מתחום הזווית הסטנדרטי של המצלמה, באמצעות היטלי קרניים וכייל חיווי גובה.",
+          "en": "Created FoVDet3D, a multi-camera 3D detection model for aerial platforms that predicts 3D target coordinates along viewing rays without being constrained by fixed bounding-box search spaces."
+        },
+        "defense_app": {
+          "he": "פתרון לבעיית אובדן מטרות בעת טיסה בגובה רב או בזוויות צפייה חדות, המאפשר סריקה רציפה של שטח נרחב ואיכון מטרות מדויק עבור חימוש מונחה.",
+          "en": "Prevents target tracking losses during extreme oblique angle UAV maneuvers, significantly expanding the effective operational field-of-view for autonomous target identification."
+        },
+        "israel": {
+          "he": "משדרג את יכולות עיבוד התמונה והאיכון של מטולי מודיעין ומערכות איסוף מוטסות בצה״ל.",
+          "en": "Enhances target acquisition capabilities for tactical UAV payloads and real-time processing units deployed by the IDF."
+        },
+        "photo_local": "img/2026-12-23-science/S12.jpg",
+        "photo_url": "https://arxiv.org/html/2612.36624v1/fig1.png",
+        "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+        "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
       }
     ]
   },
   "editions": [
     {
       "date": "2026-12-23",
-      "generated_at": "2026-12-23T08:21:42Z",
-      "model": "gemini-3-flash-preview",
+      "generated_at": "2026-12-23T19:22:10Z",
+      "model": "gemini-flash-latest+gemini-3.5-flash",
       "stats": {
-        "sources_ok": 12,
-        "sources_total": 12,
-        "raw_leads": 59,
-        "skipped_already_covered": 4,
-        "selected_leads": 40,
-        "items_published": 3,
-        "urls_dropped": 3,
-        "photos_verified": 2,
-        "share_previews": 3
+        "sources_ok": 71,
+        "sources_total": 74,
+        "raw_leads": 335,
+        "skipped_already_covered": 2,
+        "selected_leads": 150,
+        "items_published": 12,
+        "photos_verified": 11,
+        "urls_dropped": 1,
+        "share_previews": 12
       },
       "summary": {
-        "he": "הסקירה היום מתמקדת בפריצות דרך בתחום הניווט הקוונטי והחזותי ללא GPS, לצד האצה דרמטית בפיתוח לייזרים רבי-עוצמה באמצעות בינה מלאכותית. טכנולוגיות אלו מבטיחות עליונות מבצעית בסביבות רוויות ל״א ובזירות לחימה מרוחקות.",
-        "en": "Today's review highlights breakthroughs in quantum and visual navigation for GPS-denied environments, alongside a dramatic acceleration in high-power laser development via AI. These technologies ensure operational superiority in EW-saturated environments and remote combat theaters."
+        "he": "ההתפתחויות היום מדגישות קפיצות מדרגה בלוחמה אלקטרו-אופטית וחיישנים קוונטיים: מלייזרי סיב מבוססי בולע דינמי לשיבוש מונחי-חום ועד מערכי רידברג מבוססי AI למדידת שדות קרינה; לצד פריצות דרך במטא-משטחי בליעת מכ״ם בתלת-ממד, מיפוי סונאר תלת-ממדי לכלים תת-ימיים וגילוי תרמי מוטס של עקבות צוללות זעירות. סקירת הטכנולוגיה העילית להיום מציגה פריצות דרך בייצוב פסיבי של זרימה היפר-קולית באמצעות מטח-משטחים פונוניים, רכיבי הספק GaN-on-GaN במתח 1200V בעלי הגבר שיא, וניווט חזותי אוטונומי ללא מפות או GPS. כמו כן הוצגו טכניקות מתקדמות לבקרה ופענוח בעירות במנועי דפיקה מסתובבים (RDC) ובקרת מסלול מתקדמת לכלים ימיים בלתי מאויישים.",
+        "en": "Today's breakthroughs highlight critical advances in electro-optical warfare and quantum sensing: from mid-IR dynamic saturable absorbers for DIRCM jamming to RL-optimized Rydberg arrays for passive RF intercept, alongside 3D-printed radar-absorbing metasurfaces, roll-based 3D sonar SLAM for UUVs, and airborne thermal-wake ASW detection of quiet subsea drones. Today's deep-tech review highlights breakthroughs in passive hypersonic boundary-layer stabilization via phononic metasurfaces, ultrahigh-gain 1200V GaN-on-GaN power transistors for RF/DE applications, and mapless visual-only navigation for GPS-denied environments. Additional advances cover inverse combustion diagnostic tools for rotating detonation engines and high-speed predictive contouring control for USVs."
       },
       "pillars": {
         "photonics_laser": {
@@ -217,13 +592,13 @@
         },
         "quantum_pnt": {
           "emoji": "🧭",
-          "he": "קוונטום ו-PNT",
-          "en": "Quantum & PNT"
+          "he": "ניווט ללא GPS, קוונטום ו-IMU",
+          "en": "GPS-Denied PNT, Quantum & IMU"
         },
         "materials_hypersonic": {
           "emoji": "🔥",
-          "he": "חומרים והיפרסוניקה",
-          "en": "Hypersonics & Materials"
+          "he": "מבנים תעופתיים וחומרים",
+          "en": "Aerospace Structures & Materials"
         },
         "semiconductors_radar": {
           "emoji": "📡",
@@ -236,9 +611,39 @@
           "en": "Neuromorphic AI & Autonomy"
         },
         "power_propulsion": {
-          "emoji": "🔋",
-          "he": "אנרגיה והנעה",
-          "en": "Power & Propulsion"
+          "emoji": "🚀",
+          "he": "הנעה מתקדמת ואנרגיה",
+          "en": "Advanced Propulsion & Power"
+        },
+        "subsea_maritime": {
+          "emoji": "🌊",
+          "he": "תת-ימי, סונאר וים",
+          "en": "Subsea Acoustics & Maritime"
+        },
+        "energetics_mfg": {
+          "emoji": "💥",
+          "he": "אנרגטיקה וייצור 3D זול",
+          "en": "Energetics & Low-Cost 3D Mfg"
+        },
+        "hpm_stealth": {
+          "emoji": "🛡️",
+          "he": "HPM, מטא-חומרים וחמקנות",
+          "en": "HPM, Metamaterials & Stealth"
+        },
+        "seekers_targeting": {
+          "emoji": "🎯",
+          "he": "ראשי ביות (Seekers)",
+          "en": "RF/IIR/Dual-Mode Seekers"
+        },
+        "aero_concepts_flow": {
+          "emoji": "✈️",
+          "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+          "en": "Aerodynamics & Aero Concepts"
+        },
+        "trajectory_guidance": {
+          "emoji": "📐",
+          "he": "תכנון מסלולים והנחיה",
+          "en": "Optimal Trajectory & Guidance"
         }
       },
       "items": [
@@ -251,98 +656,413 @@
           ],
           "trl": "TRL 3-4",
           "horizon": {
-            "he": "5–8 שנים",
-            "en": "5-8 yrs"
+            "he": "4–6 שנים",
+            "en": "4-6 yrs"
           },
-          "source": "arXiv Lasers & Photonics",
-          "url": "https://arxiv.org/abs/2612.37027v1",
+          "source": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-11487-3",
           "h": {
-            "he": "סימולציית פילמנטציה של לייזר מהחלל לקרקע לטווחים ארוכים",
-            "en": "Simulation of Long-Distance Spaceborne Laser Filaments"
+            "he": "אינטגרציה פוטונית של לייזרים מיוצבים ללא אפנון למערכות קוהרנטיות",
+            "en": "Photonic Integration of Modulation-Free Stabilized Lasers for Chip-Scale Coherence"
           },
           "discovery": {
-            "he": "הדמיה מלאה של התפשטות פולסי לייזר פמטו-שנייה ממסלול של 400 ק״מ עד ליצירת פילמנטים באטמוספירה התחתונה.",
-            "en": "Full-link simulation of femtosecond laser pulse propagation from a 400km orbit to generate filaments in the lower troposphere."
+            "he": "הודגמה אינטגרציה פוטונית על-גבי שבב של לייזרים מיוצבים בעלי רוחב ספקטרלי צר במיוחד, הפועלים ללא צורך במנגנוני אפנון תדר או פאזה חיצוניים מורכבים.",
+            "en": "Demonstrated chip-scale photonic integration of stabilized lasers achieving ultra-narrow spectral linewidths without requiring complex external frequency or phase modulation schemes."
           },
           "defense_app": {
-            "he": "מאפשר פיתוח מערכות LIDAR מבוססות חלל ברזולוציה קיצונית ואפשרות להעברת אנרגיה מכוונת מהחלל לקרקע.",
-            "en": "Enables development of space-based LIDAR with extreme resolution and potential for space-to-ground directed energy applications."
+            "he": "מבטל את הרגישות לרעידות ואת מגבלות המשקל והנפח של לייזרים אולטרה-יציבים, ומאפשר הטמעת מכ״מים פוטוניים קוהרנטיים ושעונים אופטיים זעירים לניווט במתארי שלילת GPS.",
+            "en": "Eliminates vibration vulnerability and SWaP bottlenecks in ultra-stable lasers, unlocking rugged chip-scale photonic radar, coherent LiDAR, and optical clocks for GPS-denied navigation."
           },
           "israel": {
-            "he": "תומך במחקר הלאומי בתחום הלייזר והלוויינות (מפא״ת) ליצירת יכולות איסוף מודיעין אקטיביות מהחלל.",
-            "en": "Supports national R&D in lasers and satellites (MAFAT) for creating active space-based ISR capabilities."
+            "he": "רלוונטי ישירות למו״פ של אלתא ורפאל בפיתוח הדור הבא של ראשי ביות פוטוניים ומקלטי ל״א קוהרנטיים ממוזערים.",
+            "en": "Directly relevant to IAI Elta and Rafael R&D in miniaturized photonic radar seekers and coherent EW receivers."
           },
           "photo_local": "img/2026-12-23-science/S1.jpg",
-          "photo_url": "https://arxiv.org/html/2612.37027v1/fig1.png",
-          "photo_credit_en": "Figure / Photo: arXiv Lasers & Photonics",
-          "photo_credit_he": "איור / תמונה: arXiv Lasers & Photonics"
+          "photo_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11487-3/MediaObjects/41586_2026_11487_Fig1_HTML.png",
+          "photo_credit_en": "Figure / Photo: Nature News",
+          "photo_credit_he": "איור / תמונה: Nature News"
         },
         {
           "id": "S2",
-          "pillar": "neuromorphic_autonomy",
+          "pillar": "photonics_laser",
+          "domains": [
+            "air",
+            "aerial",
+            "strike"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "3–5 שנים",
+            "en": "3-5 yrs"
+          },
+          "source": "Nature Photonics",
+          "url": "https://www.nature.com/articles/s41566-026-02052-5",
+          "h": {
+            "he": "בולע רווי דינמי ללייזרי סיב פולסיים בעוצמה גבוהה בתחום ה-Mid-IR",
+            "en": "Dynamic Saturable Absorber for High-Pulse Mid-Infrared Fiber Lasers"
+          },
+          "discovery": {
+            "he": "פותח בולע רווי דינמי המאפשר ללייזרי סיב בתחום התת-אדום הבינוני (Mid-IR) להפיק פולסים קצרים בעוצמת שיא חסרת תקדים תחת הספקי שאיבה נמוכים.",
+            "en": "Developed a dynamic saturable absorber enabling mid-infrared Q-switched fiber lasers to generate record-high peak pulse power under low optical pump thresholds."
+          },
+          "defense_app": {
+            "he": "מאפשר מזעור דרמטי של מערכות הגנה אקטיבית מבוססות לייזר (DIRCM) לשיבוש וסנוור ראשי ביות תת-אדומים מתקדמים (IIR) בטילי כתף וטילי אוויר-אוויר.",
+            "en": "Enables drastic SWaP reductions for directional infrared countermeasure (DIRCM) pods designed to dazzle and jam imaging infrared (IIR) missile seekers."
+          },
+          "israel": {
+            "he": "משדרג את יכולות מערכות ההגנה ״מגן רקיע״ ו-MUSIC של אלביט מערכות כנגד טילי נ״מ חדישים מרובי-ערוצים.",
+            "en": "Directly enhances Elbit Systems' C-MUSIC and commercial aviation DIRCM platforms against advanced multi-band MANPADS."
+          },
+          "photo_local": "img/2026-12-23-science/S2.jpg",
+          "photo_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41566-026-02052-5/MediaObjects/41566_2026_2052_Fig1_HTML.png",
+          "photo_credit_en": "Figure / Photo: Nature Photonics",
+          "photo_credit_he": "איור / תמונה: Nature Photonics"
+        },
+        {
+          "id": "S3",
+          "pillar": "hpm_stealth",
           "domains": [
             "aerial",
             "strike"
           ],
-          "trl": "TRL 4-5",
+          "trl": "TRL 3-4",
           "horizon": {
-            "he": "2–3 שנים",
-            "en": "2-3 yrs"
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
+          "url": "https://arxiv.org/abs/2612.30562v1",
+          "h": {
+            "he": "מטא-משטחים דיאלקטריים בהדפסת תלת-ממד לבליעת מכ״ם רחבת-סרט",
+            "en": "Topology-Optimized 3D-Printed Dielectric Metasurfaces for Broadband Radar Absorption"
+          },
+          "discovery": {
+            "he": "הודגמה בליעת גלי מיקרו כמעט מושלמת ורחבת-סרט במטא-משטחים דיאלקטריים ללא הארקה מתכתית, באמצעות אופטימיזציה טופולוגית והדפסת תלת-ממד של פולימרים תרמופלסטיים מסחריים.",
+            "en": "Demonstrated broadband near-perfect microwave absorption in non-grounded dielectric metasurfaces via topology optimization and 3D printing of commercial lossy and low-loss thermoplastics."
+          },
+          "defense_app": {
+            "he": "פותר את צוואר הבקבוק של משקל גבוה וצורך בשכבות מתכת מוליכות בחומרי בליעה (RAM), ומאפשר ייצור מהיר של מבנים חמקניים מרוכבים לכטב״מים, טילים ומשטחי אנטנות.",
+            "en": "Bypasses the heavy parasitic weight and ground-plane constraints of conventional radar-absorbing materials, enabling lightweight structural stealth for UAV airframes, missiles, and radomes."
+          },
+          "israel": {
+            "he": "מאפשר ייצור עצמאי, זול ומהיר של מעטי חמקנות קלי-משקל עבור מערכי כטב״מים מתאבדים וחימושים משוטטים מתוצרת ישראל.",
+            "en": "Enables rapid, low-cost additive manufacturing of lightweight stealth skins for Israeli loitering munition fleets."
+          },
+          "photo_local": "img/2026-12-23-science/S3.jpg",
+          "photo_url": "https://arxiv.org/html/2612.30562v1/Figure_1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Applied Physics (Metamaterials/THz/HPM)",
+          "photo_credit_he": "איור / תמונה: arXiv Applied Physics (Metamaterials/THz/HPM)"
+        },
+        {
+          "id": "S4",
+          "pillar": "subsea_maritime",
+          "domains": [
+            "naval"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Subsea Acoustics & Maritime Autonomy",
+          "url": "https://arxiv.org/abs/2612.10819v1",
+          "h": {
+            "he": "אלגוריתם ROLLER: מיפוי ומיקום תלת-ממדי (SLAM) תת-ימי באמצעות סונאר קדמי סובב",
+            "en": "ROLLER: 3D Sonar SLAM for Autonomous Underwater Vehicles via Rotating Acoustic Imaging"
+          },
+          "discovery": {
+            "he": "פותחה מתודולוגיית שחזור טומוגרפי אקטיבי עבור סונאר סורק קדמי (FLS), המנצלת תנועות גלגול מבוקרות של הכלי לחילוץ זווית ההגבהה ולבניית ענני נקודות תלת-ממדיים מדויקים בזמן אמת.",
+            "en": "Developed an active roll-based tomographic reconstruction method for forward-looking sonar (FLS), resolving elevation angle ambiguity and generating dense 3D point clouds in real time."
+          },
+          "defense_app": {
+            "he": "פותר את עיוורון המיקום והסחיפה הניווטית של צוללות וכשב״מים במתארי שלילת GPS תת-ימיים, ומאפשר ניווט אוטונומי מדויק למיפוי קרקעית, תשתית ימית וסריקת מוקשים.",
+            "en": "Resolves spatial disorientation and navigational drift for AUVs/UUVs in GPS-denied undersea domains, enabling autonomous seabed mapping, pipeline inspection, and mine countermeasures."
+          },
+          "israel": {
+            "he": "טכנולוגיה חיונית לשילוב בצוללות בלתי-מאוישות גדולות כגון ה-BlueWhale של התעשייה האווירית למשימות איסוף מודיעין חשאיות.",
+            "en": "Critical enabling capability for large autonomous underwater platforms like IAI's BlueWhale during covert ISR and MCM operations."
+          },
+          "photo_local": "img/2026-12-23-science/S4.jpg",
+          "photo_url": "https://arxiv.org/html/2612.10819v1/figures/overview.jpg",
+          "photo_credit_en": "Figure / Photo: arXiv Subsea Acoustics & Maritime Autonomy",
+          "photo_credit_he": "איור / תמונה: arXiv Subsea Acoustics & Maritime Autonomy"
+        },
+        {
+          "id": "S5",
+          "pillar": "seekers_targeting",
+          "domains": [
+            "air",
+            "aerial",
+            "strike"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Seekers & EO/IR/RF Targeting",
+          "url": "https://arxiv.org/abs/2612.10663v4",
+          "h": {
+            "he": "זיקוק אפנון זמני א-סימטרי לגילוי מטרות תת-אדומות זעירות בווידאו רציף",
+            "en": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection"
+          },
+          "discovery": {
+            "he": "הוצגה ארכיטקטורת רשת לזיקוק אפנון זמני א-סימטרי המשלבת עיבוד רב-פרימי עמוק עם הסקת וידאו רציפה (streaming), ללא צורך באגירת זיכרון כבדה ובשמירה על אותות חלשים.",
+            "en": "Introduced an asymmetric temporal modulation distillation framework combining rich multi-frame evidence preservation with lightweight single-pass streaming inference, avoiding weak target attenuation."
+          },
+          "defense_app": {
+            "he": "מתגבר על תופעות דעיכת מטרות והתראות שווא במערכות IRST וראשי ביות אלקטרו-אופטיים, ומאפשר גילוי ורכישה אמינים של טילי שיוט וכטב״מים מנמיכי טוס על רקע תוואי קרקע מורכב.",
+            "en": "Overcomes target fading and false alarm saturation in IRST and missile seekers tracking dim, low-RCS cruise missiles and micro-drones against cluttered terrain and cloud backgrounds."
+          },
+          "israel": {
+            "he": "יישומי ישירות בראשי ביות של טילי יירוט (כדוגמת ״פיתון״ וטילי ״חץ״/״קלע דוד״) ומערכות התרעה אופטרוניות להגנת גבולות.",
+            "en": "Direct application in Rafael Python seekers and tactical electro-optical early warning payloads across Israeli air defense arrays."
+          },
+          "photo_local": "img/2026-12-23-science/S5.jpg",
+          "photo_url": "https://arxiv.org/html/2612.10663v4/Figure1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Seekers & EO/IR/RF Targeting",
+          "photo_credit_he": "איור / תמונה: arXiv Seekers & EO/IR/RF Targeting"
+        },
+        {
+          "id": "S6",
+          "pillar": "subsea_maritime",
+          "domains": [
+            "naval",
+            "aerial"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "3–5 שנים",
+            "en": "3-5 yrs"
+          },
+          "source": "arXiv Seekers & EO/IR/RF Targeting",
+          "url": "https://arxiv.org/abs/2612.10532v1",
+          "h": {
+            "he": "גילוי תת-אדום מוטס של עקבות תרמיות לזיהוי כלי שיט תת-ימיים זעירים ללא סונאר",
+            "en": "Airborne Thermal-Wake Infrared Sensing for Non-Acoustic UUV ASW Detection"
+          },
+          "discovery": {
+            "he": "פותחה מתודולוגיה ומסד נתונים ייעודי לגילוי כלי שיט תת-ימיים זעירים באמצעות דימות תת-אדום מוטס, המזהה עיוותים הידרודינמיים זעירים בשכבת ה-Cool-Skin של פני הים ללא פליטת חום מנועית.",
+            "en": "Established a realistic benchmark and deep-segmentation methodology for detecting submerged UUVs from airborne infrared sensors by tracking cool-skin hydrodynamic surface displacements without heat exhaust."
+          },
+          "defense_app": {
+            "he": "עונה על פער מבצעי חמור בלוחמה נגד צוללות (ASW) מול צוללות זעירות וכשב״מים תת-ימיים חשמליים בעלי חתימה אקוסטית ומגנטית אפסית, ומאפשר סריקה אווירית רחבה.",
+            "en": "Fills an urgent ASW capability gap against ultra-quiet electric UUVs lacking acoustic or magnetic signatures, enabling aerial and satellite wide-area surveillance sweeps."
+          },
+          "israel": {
+            "he": "מספק יתרון משמעותי להגנת אסדות הגז והמים הכלכליים של ישראל מפני צוללות ננסיות וכטב״מים תת-ימיים תוקפים באמצעות מל״טי סיור ימי של חיל הים.",
+            "en": "Provides a crucial defense mechanism for Israeli EEZ assets and gas rigs against hostile suicide micro-UUVs via maritime patrol UAVs."
+          },
+          "photo_local": "img/2026-12-23-science/S6.jpg",
+          "photo_url": "https://arxiv.org/html/2612.10532v1/teaser.png",
+          "photo_credit_en": "Figure / Photo: arXiv Seekers & EO/IR/RF Targeting",
+          "photo_credit_he": "איור / תמונה: arXiv Seekers & EO/IR/RF Targeting"
+        },
+        {
+          "id": "S7",
+          "pillar": "aero_concepts_flow",
+          "domains": [
+            "strike",
+            "aerial"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "4–6 שנים",
+            "en": "4-6 yrs"
+          },
+          "source": "arXiv Fluid Dynamics",
+          "url": "https://arxiv.org/abs/2612.32571v1",
+          "h": {
+            "he": "ייצוב פסיבי של תנודות מאי-יציבות היפר-קוליות באמצעות בקרת פאזה ואמפליטודה פונונית",
+            "en": "Passive Stabilization of Hypersonic Boundary-Layer Instabilities via Phononic Amplitude and Phase Control"
+          },
+          "discovery": {
+            "he": "פותחה שיטת תכנון למשטחים מטאיים פונוניים המאפשרת דיכוי פסיבי של מצבי אי-יציבות מדרגה ראשונה ושנייה (Mack's first & second modes) בזרימה היפר-קולית בטווח תדרים רחב, ללא הוספת מנגנוני אקטואציה פעילים.",
+            "en": "Researchers developed a phononic metasurface framework that passively suppresses both Mack's first and second instability modes in hypersonic boundary layers across a broad frequency spectrum without active actuation."
+          },
+          "defense_app": {
+            "he": "פותר את בעיית מעבר הזרימה מלמינרית לטורבולנטית וחימום יתר במעטפות של גופי דאייה היפר-קוליים (HGV) ומאיצים, ובכך מאפשר הגדלת טווח הטיסה ושיפור השרידות הטרמית.",
+            "en": "Mitigates laminar-to-turbulent transition and aeroheating on hypersonic glide vehicle (HGV) airframes and missile forebodies, significantly extending range and structural longevity."
+          },
+          "israel": {
+            "he": "קריטי לתכנון מעטפות אוירודינמיות למיירטים מתקדמים במו״פ הביטחוני של אלביט ורפאל.",
+            "en": "Highly relevant to aerodynamic shell design for advanced hypersonic interceptors under development by Israeli defense prime contractors."
+          },
+          "photo_local": "img/2026-12-23-science/S7.jpg",
+          "photo_url": "https://arxiv.org/html/2612.32571v1/Fig1a.png",
+          "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+          "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+        },
+        {
+          "id": "S8",
+          "pillar": "semiconductors_radar",
+          "domains": [
+            "air",
+            "strike"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "3–5 שנים",
+            "en": "3-5 yrs"
+          },
+          "source": "arXiv Hypersonic Materials & UWBG",
+          "url": "https://arxiv.org/abs/2612.36320v1",
+          "h": {
+            "he": "טרנזיסטורי GaN-on-GaN במתח 1200V בעלי הגבר שיא שפותחו באמצעות הנדסת מגעים במגנזיום",
+            "en": "Ultrahigh-Gain 1200-V GaN-on-GaN HBTs Enabled by Mg-Annealed Base Enhancement"
+          },
+          "discovery": {
+            "he": "הושגו טרנזיסטורים ביפולריים מתקדמים מסוג GaN HBT במבנה אנכי ללא גידול מחדש, המגיעים להגבר זרם שיא של כ-800 במתח של 1200V באמצעות אילוח ורפוי של בסיס p-InGaN בשכבת מגנזיום מתכתית.",
+            "en": "Demonstrated regrowth-free vertical GaN-on-GaN heterojunction bipolar transistors (HBTs) withstanding 1200V with a peak current gain (β ≈ 800) by optimizing p-InGaN base contacts via metallic Mg annealing."
+          },
+          "defense_app": {
+            "he": "מפחית באופן ניכר את הפסדי המיתוג ומעלה את נצילות ההספק במגברי מכ״ם AESA עוצמתיים ובמערכות נשק אנרגיה ממוקדת (DEW).",
+            "en": "Eliminates power conversion bottlenecks and switching losses in high-power AESA radar transmitters and directed energy power electronics modules."
+          },
+          "israel": {
+            "he": "מאפשר מזעור והעלאת הספק למערכות מכ״ם מוטסות וקרקעיות של אלתא (תעשייה אווירית).",
+            "en": "Directly applicability to high-density power modules in ELTA's next-generation airborne and ground radar systems."
+          },
+          "photo_local": ""
+        },
+        {
+          "id": "S9",
+          "pillar": "neuromorphic_autonomy",
+          "domains": [
+            "aerial",
+            "air"
+          ],
+          "trl": "TRL 3",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
           },
           "source": "arXiv Robotics & Swarms",
           "url": "https://arxiv.org/abs/2612.36778v1",
           "h": {
-            "he": "ניווט חזותי מבוסס גרף בזמן אמת ללא מפה או GPS",
-            "en": "Navigate on the Fly: Mapless Visual Navigation from Monocular Video"
+            "he": "ניווט חזותי מבוסס גרף בזמן אמת לווידאו מונוקולרי ללא צורך במפות או GPS",
+            "en": "Navigate on the Fly: Graph-Based Visual Navigation from Monocular Video Without Maps or GPS"
           },
           "discovery": {
-            "he": "שיטה לניווט אוטונומי המבוססת על וידאו מונוקולרי בלבד, המשלבת התאמת נקודות עניין עם הערכת עומק נוירו-אנליטית ללא צורך במידול תלת-ממדי מראש.",
-            "en": "A method for autonomous navigation using only monocular video, combining keypoint matching with neuro-analytical depth estimation without pre-existing maps or 3D reconstruction."
+            "he": "פותחה אלגוריתמיקה המשלבת התאמת נקודות מפתח עם הערכת עומק מונוקולרית לבנייה מהירה של גרף מיקומים תלת-ממדי בזמן קווי, המאפשרת ניווט חזותי מדויק בזמן אמת ללא צורך בענני נקודות או מפות תלת-ממדיות מראש.",
+            "en": "Developed a fast visual navigation framework combining keypoint matching and monocular depth estimation to incrementally build a dynamic 3D pose graph in linear time without pre-existing maps or point clouds."
           },
           "defense_app": {
-            "he": "מאפשר לכטב״ם מתאבד או רחפן סיור לפעול בתוך מבנים או בשטח לא מוכר ללא תלות בתקשורת או בלוויינים.",
-            "en": "Enables loitering munitions or ISR drones to operate inside buildings or unknown terrain without reliance on data links or satellites."
+            "he": "פותר את בעיית הניווט של כטב״מים זעירים וחימוש משוטט בסביבות חסומות GPS וסביבות ל״א קשות, תוך הורדת עומס המחשוב על הכלי.",
+            "en": "Provides robust, resilient visual navigation for small UAVs and loitering munitions operating in GPS-denied or heavily jammed electronic warfare zones."
           },
           "israel": {
-            "he": "יכולת ליבה עבור רחפנים טקטיים הפועלים בשטח בנוי וצפוף (לוט״ר).",
-            "en": "Core capability for tactical drones operating in dense urban environments (CT operations)."
+            "he": "חיוני לפיתוח רחפנים וחימוש משוטט אוטונומי עבור יחידות התמרן של צה״ל וחברות הזנק ביטחוניות.",
+            "en": "Highly relevant for tactical loitering munition software developed by Israeli defense technology startups and prime contractors."
           },
-          "photo_local": "img/2026-12-23-science/S2.jpg",
+          "photo_local": "img/2026-12-23-science/S9.jpg",
           "photo_url": "https://arxiv.org/html/2612.36778v1/imgs/main-figure.jpg",
           "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
           "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
         },
         {
-          "id": "S3",
-          "pillar": "semiconductors_radar",
+          "id": "S10",
+          "pillar": "power_propulsion",
           "domains": [
-            "air",
+            "strike",
             "aerial"
           ],
-          "trl": "TRL 2-3",
+          "trl": "TRL 3-4",
           "horizon": {
-            "he": "7–10 שנים",
-            "en": "7-10 yrs"
+            "he": "3–5 שנים",
+            "en": "3-5 yrs"
           },
-          "source": "arXiv Hypersonic Materials & UWBG",
-          "url": "https://arxiv.org/abs/2612.36897v1",
+          "source": "arXiv Fluid Dynamics",
+          "url": "https://arxiv.org/abs/2612.20937v1",
           "h": {
-            "he": "שליטה אטומית בנקעים בגליום ניטריד (GaN)",
-            "en": "Atomic-Scale Dislocation Tailoring in Gallium Nitride"
+            "he": "שיעור מאפייני בעירה במנועי דפיקה מסתובבים (RDC) על בסיס מדידות לחץ בתדר גבוה",
+            "en": "Inverting Combustion Characteristics from High-Frequency Pressure Signals in Rotating Detonation Combustors"
           },
           "discovery": {
-            "he": "שימוש באלומת אלקטרונים ממוקדת לשינוי מבנה הנקעים בגבישי GaN, מה שמאפשר שליטה בתכונות החשמליות ברמה האטומית.",
-            "en": "Using focused electron beams to switch dislocation configurations in GaN crystals, allowing atomic-level control over electrical properties."
+            "he": "פותחה שיטה מתמטית הפוכה לפענוח חלוקת הדלק הנשרף בבעירה טפילית לעומת גל דפיקה (Detonation) מתוך אותות לחץ מהירים בתא הבעירה של מנוע RDC.",
+            "en": "Formulated a mathematical inversion framework to compute the precise fuel fractions consumed by parasitic deflagration vs. detonation from high-frequency pressure sensor signals in Rotating Detonation Combustors."
           },
           "defense_app": {
-            "he": "שיפור משמעותי באמינות ובהספק של רכיבי מכ״ם ולוחמה אלקטרונית (ל״א) מבוססי GaN.",
-            "en": "Significant improvement in the reliability and power density of GaN-based radar and Electronic Warfare (EW) components."
+            "he": "מאפשר אופטימיזציה בזמן אמת של היעילות הטרמית והדחף במנועי רמקוט וסקרמקוט מבוססי דפיקה, החיוניים לטילים היפר-קוליים קומפקטיים.",
+            "en": "Enables real-time optimization and diagnostic closed-loop control of thermal efficiency in high-thrust compact hypersonic detonation engines."
           },
           "israel": {
-            "he": "תשתית טכנולוגית למכ״מים עתידיים של אלתא ורכיבי תקשורת חסינים.",
-            "en": "Technological foundation for future ELTA radars and resilient communication components."
+            "he": "תורם למחקר האווירונאוטי בטכניון ולפיתוח מנועי טילים מתקדמים ברפאל ובתעשייה האווירית.",
+            "en": "Provides critical diagnostic methodology for hypersonic propulsion developments at Technion and Israeli defense prime contractors."
           },
-          "photo_local": ""
+          "photo_local": "img/2026-12-23-science/S10.jpg",
+          "photo_url": "https://arxiv.org/html/2612.20937v1/Figure_I-show_case_of_secondary_combustion.png",
+          "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+          "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+        },
+        {
+          "id": "S11",
+          "pillar": "trajectory_guidance",
+          "domains": [
+            "naval"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Systems & Control",
+          "url": "https://arxiv.org/abs/2612.24219v1",
+          "h": {
+            "he": "בקרת מסלול חוזה-פני-עתיד ביליניארית מבוססת קופמן לכלי שיט בלתי מאויישים (USV)",
+            "en": "Bilinear Koopman Model Predictive Contouring Control for High-Speed Unmanned Surface Vessels"
+          },
+          "discovery": {
+            "he": "פותח אלגוריתם בקרת מסלול חוזה (BK-MPCC) המשתמש בתאוריית קופמן למידול הדינמיקה הבלתי-ליניארית של כלי שיט, תוך אופטימיזציה משותפת של התקדמות במסלול ופקודות דחף בזמן אמת.",
+            "en": "Introduced Bilinear Koopman Model Predictive Contouring Control (BK-MPCC) combining data-driven physics observables with real-time SQP optimization for differential-thrust maritime surface vessels."
+          },
+          "defense_app": {
+            "he": "מאפשר לכלי שיט אוטונומיים לבצע תמרוני התחמקות ורדיפה במהירויות גבוהות בים סוער תוך התחשבות במגבלות הדינמיות של המנועים ומניעת החלקה.",
+            "en": "Enables high-speed autonomous maneuvering and precise course-following for USVs during complex evasive maneuvers or swarm intercept missions under wave disturbances."
+          },
+          "israel": {
+            "he": "שימושי ליישום במערכות חף-ימי ואוטונומיה ימית כגון כשב״ם ״Protector״ של רפאל ו-״KATANA״ של התעשייה האווירית.",
+            "en": "Directly applicable to control architectures of Israeli autonomous surface vessels used for coastal defense and force protection."
+          },
+          "photo_local": "img/2026-12-23-science/S11.jpg",
+          "photo_url": "https://arxiv.org/html/2612.24219v1/images/njord_usv_model.png",
+          "photo_credit_en": "Figure / Photo: arXiv Systems & Control",
+          "photo_credit_he": "איור / תמונה: arXiv Systems & Control"
+        },
+        {
+          "id": "S12",
+          "pillar": "seekers_targeting",
+          "domains": [
+            "aerial",
+            "strike"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Robotics & Swarms",
+          "url": "https://arxiv.org/abs/2612.36624v1",
+          "h": {
+            "he": "גילוי מטרות בתלת-ממד ממצלמות מרובות ללא גבולות מרחביים קבועים מראש (FoVDet3D)",
+            "en": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without Fixed Spatial Output Regions"
+          },
+          "discovery": {
+            "he": "פיתוח ארכיטקטורת FoVDet3D המאפשרת לחיישנים מרובים על גבי כטב״ם לזהות מטרות ולחשב את מיקומן בתלת-ממד גם כשהן חורגות מתחום הזווית הסטנדרטי של המצלמה, באמצעות היטלי קרניים וכייל חיווי גובה.",
+            "en": "Created FoVDet3D, a multi-camera 3D detection model for aerial platforms that predicts 3D target coordinates along viewing rays without being constrained by fixed bounding-box search spaces."
+          },
+          "defense_app": {
+            "he": "פתרון לבעיית אובדן מטרות בעת טיסה בגובה רב או בזוויות צפייה חדות, המאפשר סריקה רציפה של שטח נרחב ואיכון מטרות מדויק עבור חימוש מונחה.",
+            "en": "Prevents target tracking losses during extreme oblique angle UAV maneuvers, significantly expanding the effective operational field-of-view for autonomous target identification."
+          },
+          "israel": {
+            "he": "משדרג את יכולות עיבוד התמונה והאיכון של מטולי מודיעין ומערכות איסוף מוטסות בצה״ל.",
+            "en": "Enhances target acquisition capabilities for tactical UAV payloads and real-time processing units deployed by the IDF."
+          },
+          "photo_local": "img/2026-12-23-science/S12.jpg",
+          "photo_url": "https://arxiv.org/html/2612.36624v1/fig1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+          "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
         }
       ]
     },
