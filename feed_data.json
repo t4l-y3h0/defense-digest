@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-23-science",
  "dates": [
+  "2026-12-23-2200",
   "2026-12-23-1800",
   "2026-12-23-1400",
   "2026-12-23-1000",
@@ -13608,6 +13609,407 @@
   }
  ],
  "digests": {
+  "2026-12-23-2200": {
+   "date": "2026-12-23",
+   "slot": "2200",
+   "wstart": "2026-12-23T16:03:00Z",
+   "wend": "2026-12-23T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "SpaceX officially acknowledged capping Starlink terminal speeds at 129 km/h (80 mph) in Ukraine to block USAF-funded satellite connections from guiding long-range combat drones.",
+      "Finnish Air Force F/A-18 Hornet fighter jets shot down an unidentified drone crossing from Russian airspace using a radar-guided missile over Northern Ostrobothnia.",
+      "French aerospace giant Safran agreed to acquire Triumph Group's Geared Solutions business for USD 570 million to strengthen its U.S. military engine and gearbox manufacturing base.",
+      "SpaceX demonstrated full orbital launch reusability by executing the first successful 'double catch' of both the Super Heavy booster and Starship upper stage at Starbase, Texas.",
+      "The milestone positions the heavy-lift architecture for rapid-turnaround strategic logistics, responsive space launch, and defense-related orbital deployments."
+     ],
+     "he": [
+      "חברת SpaceX אישרה רשמית כי הגבילה את מהירות מסופי Starlink באוקראינה ל-129 קמ״ש (80 מייל/שעה) כדי למנוע שימוש בחיבורים במימון חיל האוויר האמריקאי להנחיית כטב״מים תוקפים.",
+      "מטוסי קרב מסוג F/A-18 הורנט של חיל האוויר הפיני יירטו כלי טיס בלתי מאויש שחדר מהמרחב האווירי של רוסיה באמצעות טיל מונחה מכ״ם מעל צפון אוסטרובוטניה.",
+      "ענקית התעופה הצרפתית ספראן (Safran) חתמה על הסכם לרכישת חטיבת Geared Solutions של קבוצת טריומף תמורת 570 מיליון דולר, במטרה לחזק את בסיס הייצור של מנועים ותמסורות למערכות ביטחוניות בארה״ב.",
+      "חברת SpaceX הדגימה שימוש חוזר מלא במשגר מסלולי כבד לאחר שלכדה בהצלחה חסרת תקדים הן את מאיץ ה-Super Heavy והן את חללית ה-Starship באמצעות זרועות מגדל השיגור בטקסס.",
+      "הישג זה סולל את הדרך ללוגיסטיקה אסטרטגית מהירה, שיגור לוויינים צבאיים בהתרעה קצרה ופריסות מסלוליות עבור מערכת הביטחון האמריקאית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Finnish F/A-18 Hornet Shoots Down Intruding Drone from Russia Over Northern Finland",
+      "he": "מטוס F/A-18 הורנט פיני יירט כטב״ם שחדר מרוסיה מעל צפון פינלנד"
+     },
+     "s": {
+      "en": "A Finnish Air Force F/A-18 Hornet fighter jet engaged and destroyed an unidentified drone that crossed the border from Russia on December 23. The intruder was tracked for 35 minutes across Finnish airspace before being targeted with a radar-guided missile over a low-density area near Havukkamäki.",
+      "he": "מטוס קרב מסוג F/A-18 הורנט של חיל האוויר הפיני יירט והשמיד כטב״ם בלתי מזוהה שחדר מהגבול הרוסי ב-23 בדצמבר. המטרה הייתה במעקב במשך 35 דקות במרחב האווירי הפיני עד ליירוטה באמצעות טיל מונחה מכ״ם מעל אזור דל אוכלוסין סמוך להבוקמאקי."
+     },
+     "what": {
+      "en": "The Finnish Defence Forces detected the incoming unmanned target approaching the eastern border and scrambled F/A-18 Hornet interceptors. Under Section 34 of Finland's Territorial Surveillance Act, the Hornets maintained continuous visual and radar track for extended duration to assess ground risk before firing defensive weaponry at 11:55 local time (UTC+2), approximately 20 kilometers northeast of Pihtipudas. Security forces sealed off the crash site to conduct wreckage recovery and forensic identification of the aerial vehicle.",
+      "he": "כוחות ההגנה של פינלנד זיהו את המטרה הבלתי מאוישת מתקרבת מהגבול המזרחי והזניקו מטוסי יירוט מסוג F/A-18 הורנט. בהתאם לסעיף 34 לחוק הפיקוח הטריטוריאלי הפיני, צוותי האוויר שמרו על קשר עין ומעקב מכ״ם רציף כדי להעריך את הסיכון על הקרקע בטרם שיגרו אש הגנתית בשעה 11:55 (שעון מקומי), כ-20 ק״מ צפון-מזרחית לפיחטיפודאס. כוחות הביטחון סגרו את אזור הנפילה לצורך איסוף שרידים וזיהוי פורנזי של כלי הטיס."
+     },
+     "figs": {
+      "en": "1 F/A-18 Hornet interceptor flight, 1 radar-guided missile fired, 35-minute airspace intrusion track, 20 km distance from Pihtipudas.",
+      "he": "מבנה מטוסי F/A-18 הורנט, טיל מונחה מכ״ם אחד ששוגר, מעקב של 35 דקות במרחב האווירי, יירוט במרחק 20 ק״מ מפיחטיפודאס.",
+      "val": "None disclosed",
+      "buyer": "Finnish Air Force",
+      "seller": "Boeing (F/A-18 aircraft platform)",
+      "item": "F/A-18 Hornet aerial intercept and drone destruction"
+     },
+     "why": {
+      "en": "Marks a live kinetic engagement by a NATO member state against an intruding aerial vector originating from Russian territory, reflecting heightened European air defense readiness following frequent Baltic and Nordic airspace violations.",
+      "he": "אירוע זה מסמן מעורבות קינטית פעילה של מדינה חברה בנאט״ו נגד כלי טיס שחדר משטח רוסיה, ומשקף את רמת הכוננות המוגברת של מערכי ההגנה האווירית באירופה לנוכח חדירות חוזרות למרחב האווירי הנורדי והבלטי."
+     },
+     "israel": {
+      "en": "Relevant to IDF Air Force tactics regarding fast-jet C-UAS interceptions using medium-range radar-guided missiles in heavily monitored border zones.",
+      "he": "רלוונטי לתורת הלחימה של חיל האוויר הישראלי ביירוט כטב״מים באמצעות מטוסי קרב וטילי אוויר-אוויר מונחי מכ״ם באזורי ספר מתוחים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/finnish-air-force-engages-drone-in-finnish-airspace-after-tracking-it-with-f-a-18-hornet-fighters"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Finnish-Air-Force-engages-drone-in-Finnish-airspace-after-tracking-it-with-F_A-18-Hornet-fighters-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 55.6147,
+      "lng": 37.4024,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-2200__a1",
+       "name_en": "F/A-18 Hornet aerial intercept and drone destruction",
+       "name_he": "F/A-18 Hornet aerial intercept and drone destruction (הגנה אווירית)",
+       "manufacturer": "Boeing (F/A-18 aircraft platform)",
+       "country": "FI",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "1 F/A-18 Hornet interceptor flight, 1 radar-guided missile fired, 35-minute airspace intrusion track, 20 km distance from Pihtipudas.",
+       "specs_he": "מבנה מטוסי F/A-18 הורנט, טיל מונחה מכ״ם אחד ששוגר, מעקב של 35 דקות במרחב האווירי, יירוט במרחק 20 ק״מ מפיחטיפודאס."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Satellite Communications & Drone C2",
+     "typeHe": "תקשורת לוויינית ושליטה בכטב״מים",
+     "h": {
+      "en": "SpaceX Confirms Restricting Starlink Speeds in Ukraine to Prevent Unauthorized Combat Drone Guidance",
+      "he": "חברת SpaceX אישרה: הגבלנו את מהירות Starlink באוקראינה כדי למנוע הנחיית כטב״מים תוקפים"
+     },
+     "s": {
+      "en": "SpaceX officially stated that it imposed a 129 km/h (80 mph) speed cap on Starlink satellite internet terminals across Ukraine in October 2026. The restriction was triggered after discovering that satellite bandwidth procured under a U.S. Air Force contract was being integrated into long-range strike drones.",
+      "he": "חברת SpaceX הודיעה רשמית כי השיתה מגבלת מהירות של 129 קמ״ש (80 מייל/שעה) על מסופי האינטרנט הלווייני Starlink באוקראינה בחודש אוקטובר 2026. המגבלה הופעלה לאחר שהתגלה כי רוחב פס לווייני שנרכש במסגרת חוזה עם חיל האוויר האמריקאי שולב בכטב״מים לתקיפה מרחוק."
+     },
+     "what": {
+      "en": "The speed threshold effectively prevents high-velocity autonomous or remotely piloted UAVs from utilizing Starlink data links for real-time video telemetry and over-the-horizon flight control during strikes against Russian targets. Ukrainian defense officials noted the restriction severely degraded combat drone navigation and interception of Russian attack UAVs, triggering political friction between Kyiv, the U.S. Department of Defense, and SpaceX management regarding service terms under military procurement agreements.",
+      "he": "סף המהירות מונע בפועל מכטב״מים אוטונומיים או מונחים מרחוק להשתמש בתקשורת הנתונים של Starlink לצורך שידור וידאו בזמן אמת ושליטה מעבר לאופק בעת תקיפת מטרות. גורמים ביטחוניים באוקראינה ציינו כי המגבלה פגעה קשות ביכולות הניווט של כטב״מי תקיפה וביירוט כלי טיס רוסיים, מה שעורר מחלוקת מדינית-טכנולוגית בין קייב, הפנטגון והנהלת SpaceX לגבי תנאי השימוש בחוזי הרכש הצבאיים."
+     },
+     "figs": {
+      "en": "129 km/h (80 mph) maximum velocity cap on terminal movement, October 2026 enforcement date, USAF contract source.",
+      "he": "מגבלת מהירות מרבית של 129 קמ״ש (80 מייל/שעה) בתנועת מסופים, החלה מאוקטובר 2026, חוזה מימון של חיל האוויר האמריקאי.",
+      "val": "None disclosed",
+      "buyer": "U.S. Air Force / Ukrainian Armed Forces",
+      "seller": "SpaceX",
+      "item": "Starlink Satellite Internet Services & Velocity Capping Software"
+     },
+     "why": {
+      "en": "Highlights commercial dual-use vulnerability and software kill-switches in satellite constellation backbones, forcing militaries to establish sovereign satellite communications or defense-dedicated encrypted links for drone swarm operation.",
+      "he": "אירוע זה מדגיש את הפגיעות של תשתיות תקשורת אזרחיות בשימוש כפול (Dual-Use) ואת קיומם של מנגנוני השבתה בתוכנה, ומחייב צבאות לפתח תקשורת לוויינית ריבונית או ערוצים מוצפנים ייעודיים להפעלת נחילי כטב״מים."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli defense drone developers relying on commercial satellite datalinks for long-range beyond-visual-line-of-sight (BVLOS) UAV operations.",
+      "he": "משפיע ישירות על מפתחי כטב״מים בתעשייה הביטחונית הישראלית המתבססים על תקשורת לוויינית אזרחית למבצעים ארוכי טווח מעבר לטווח ראייה (BVLOS)."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/635575232590175335-494548555jpg.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.8272,
+      "lng": -77.0385,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-2200__b1",
+       "name_en": "Starlink Satellite Internet Services & Velocity Capping Software",
+       "name_he": "Starlink Satellite Internet Services & Velocity Capping Software (תקשורת לוויינית ושליטה בכטב״מים)",
+       "manufacturer": "SpaceX",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "129 km/h (80 mph) maximum velocity cap on terminal movement, October 2026 enforcement date, USAF contract source.",
+       "specs_he": "מגבלת מהירות מרבית של 129 קמ״ש (80 מייל/שעה) בתנועת מסופים, החלה מאוקטובר 2026, חוזה מימון של חיל האוויר האמריקאי."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Aircraft Propulsion",
+     "typeHe": "הנעה אווירית",
+     "h": {
+      "en": "Safran Acquires Triumph Geared Solutions for USD 570 Million to Boost Military Engine Capacity",
+      "he": "ספראן תרכוש את Triumph Geared Solutions תמורת 570 מיליון דולר להרחבת ייצור תמסורות מנוע צבאיות"
+     },
+     "s": {
+      "en": "French aerospace manufacturer Safran has reached a definitive agreement to acquire Triumph Group's Geared Solutions business for USD 570 million in cash. The acquisition expands Safran's propulsion technology footprint in the United States across military fighter jet and helicopter transmission systems.",
+      "he": "יצרנית התעופה הצרפתית ספראן (Safran) הגיעה להסכם מחייב לרכישת חטיבת Geared Solutions של קבוצת טריומף תמורת 570 מיליון דולר במזומן. הרכישה מרחיבה את אחיזתה של ספראן בטכנולוגיות הנעה בארה״ב עבור מערכות תמסורת למטוסי קרב ומסוקים צבאיים."
+     },
+     "what": {
+      "en": "Triumph Geared Solutions (TGS) operates major manufacturing sites in Park City, Utah, and Macomb, Michigan, employing approximately 400 specialized aerospace personnel. TGS designs and builds complex gearing components and integrated gearboxes for military fighters, rotorcraft, and LEAP civil turbofans, generating over USD 230 million in projected 2026 revenue predominantly from defense programs. TGS will be merged into Safran's Propulsion division alongside Safran Transmission Systems.",
+      "he": "חטיבת Triumph Geared Solutions מפעילה אתרי ייצור מרכזיים בפארק סיטי (יוטה) ומקומב (מישיגן), ומעסיקה כ-400 עובדים מתמחים בתעופה. החטיבה מתכננת ומייצרת רכיבי תמסורת מורכבים ותיבות הילוכים עבור מטוסי קרב, מסוקים ומנועי סילון אזרחיים, עם הכנסות צפויות של מעל 230 מיליון דולר ב-2026, שרובן מגיעות מתוכניות ביטחוניות. החטיבה תמוזג לתוך חטיבת ההנעה של ספראן לצד Safran Transmission Systems."
+     },
+     "figs": {
+      "en": "USD 570 million purchase price, ~11x 2027 EBITDA multiple, USD 230M+ 2026 expected revenue, ~400 workforce, mid-2027 transaction closing.",
+      "he": "שווי עסקה של 570 מיליון דולר, מכפיל EBITDA 11 לשנת 2027, הכנסות צפויות של מעל 230 מיליון דולר ב-2026, כ-400 עובדים, סגירה מתוכננת באמצע 2027.",
+      "val": "USD 570 million",
+      "buyer": "Safran",
+      "seller": "Triumph Group",
+      "item": "Triumph Geared Solutions business (aircraft engine gearbox & gearing manufacturing)"
+     },
+     "why": {
+      "en": "Consolidates transatlantic defense supply chains for critical aircraft engine gearboxes and mechanical power transmissions, mitigating bottlenecks in fighter jet and rotorcraft propulsion lines.",
+      "he": "מבצע קונסולידציה בשרשרת האספקה הביטחונית הטרנס-אטלנטית לרכיבי תמסורת קריטיים למנועי סילון ומסוקים, ובכך מצמצם צווארי בקבוק בייצור מנועי מטוסי קרב וכלי טיס מסוקיים."
+     },
+     "israel": {
+      "en": "Relevant to IAF platform engine sustainment programs (F-15, F-16, Apache) utilizing U.S. and European engine gearboxes and power transmission hardware.",
+      "he": "רלוונטי לתוכניות התחזוקה של מנועי חיל האוויר (מטוסי F-15, F-16 ומסוקי אפאצ׳י), המבוססות על תמסורות ומכלולי הנעה אמריקאיים ואירופיים."
+     },
+     "src": [
+      {
+       "t": "Defense Daily",
+       "u": "https://www.defensedaily.com/safran-to-acquire-triumphs-geared-solutions-business-for-570-million/business-financial"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/frances-safran-says-it-will-buy-triumph-geared-solutions-for-570-million-to-grow-u-s-propulsion-footprint"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.defensedaily.com/wp-content/uploads/2026/12/a-craftsman-is-repairing-industrial-tape-at-a-factory-troubleshoot-manufacturing-issues-man-master-repairs-the-production-line-2x-ece19dcead.png",
+     "photo_outlet": "Defense Daily",
+     "geo": {
+      "lat": 48.6615,
+      "lng": 2.2364,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-2200__b2",
+       "name_en": "Triumph Geared Solutions business (aircraft engine gearbox & gearing manufacturing)",
+       "name_he": "Triumph Geared Solutions business (aircraft engine gearbox & gearing manufacturing) (הנעה אווירית)",
+       "manufacturer": "Triumph Group",
+       "country": "FR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "USD 570 million purchase price, ~11x 2027 EBITDA multiple, USD 230M+ 2026 expected revenue, ~400 workforce, mid-2027 transaction closing.",
+       "specs_he": "שווי עסקה של 570 מיליון דולר, מכפיל EBITDA 11 לשנת 2027, הכנסות צפויות של מעל 230 מיליון דולר ב-2026, כ-400 עובדים, סגירה מתוכננת באמצע 2027."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Heavy Space Launch / Strategic Delivery",
+     "typeHe": "משגר כבד לחלל / שיגור אסטרטגי",
+     "h": {
+      "en": "SpaceX Achieves Historic 'Double Catch' Milestone with Full Starship and Super Heavy Recovery",
+      "he": "אבן דרך היסטורית: SpaceX לכדה לראשונה הן את מאיץ ה-Super Heavy והן את חללית ה-Starship."
+     },
+     "s": {
+      "en": "SpaceX successfully validated complete system reusability by catching both the Super Heavy booster and the Starship spacecraft using mechanical tower arms at Starbase, Texas. The booster was caught 6 minutes and 30 seconds into the mission, while Starship returned and was caught after 14 orbits and 22 hours in space.",
+      "he": "חברת SpaceX אימתה יכולת מלאה של שימוש חוזר במערך שיגור כבד, כאשר לכדה לראשונה הן את מאיץ ה-Super Heavy והן את חללית ה-Starship באמצעות זרועות מגדל השיגור בטקסס. המאיץ נלכד 6 דקות ו-30 שניות לאחר ההמראה, ואילו ה-Starship נלכדה בתום שהייה של 22 שעות בחלל ו-14 הקפות מסלוליות."
+     },
+     "what": {
+      "en": "During the test flight from Starbase, Texas, the Super Heavy booster separated from Starship and returned to the launch site, executing a powered deceleration before being captured by the mechanical arms ('chopsticks') of the launch tower 6 minutes and 30 seconds after launch. Starship achieved orbit, successfully deployed 24 Starlink satellites, and circled Earth 14 times over approximately 22 hours. While Starship was in orbit, ground crews cleared and repositioned the booster to clear the launch mount. Starship subsequently re-entered over the Gulf of Mexico, executed an aerodynamic flip, and descended vertically under Raptor engine thrust into the same tower arms. This marks the first time both stages of an orbital rocket have been physically caught and recovered intact on the same mission.",
+      "he": "במהלך ניסוי טיסה מסטארבייס, טקסס, נפרד מאיץ ה-Super Heavy מחללית ה-Starship וחזר לאתר השיגור. המאיץ ביצע בלימה ממונעת ונלכד על ידי זרועות המגדל המכניות ('צ'ופסטיקס') 6 דקות ו-30 שניות לאחר ההמראה. ה-Starship הגיעה למסלול, פרסה בהצלחה 24 לווייני סטארלינק והקיפה את כדור הארץ 14 פעמים במשך כ-22 שעות. בזמן שהותה במסלול, פינו צוותי הקרקע את המאיץ מכן השיגור. לאחר מכן, ה-Starship ביצעה כניסה לאטמוספירה מעל מפרץ מקסיקו, תמרון היפוך אווירודינמי ונחיתה אנכית ממונעת באמצעות מנועי Raptor היישר לתוך זרועות המגדל. זהו המקרה הראשון בהיסטוריה שבו שני שלבי משגר מסלולי נלכדים פיזית ומשוקמים בשלמותם באותה משימה."
+     },
+     "figs": {
+      "en": "Flight duration: 22 hours; Booster catch time: 6 min 30 sec post-liftoff; Orbits completed: 14; Payload deployed: 24 Starlink satellites; Location: Starbase, South Texas.",
+      "he": "משך שהייה בחלל: כ-22 שעות; זמן לכידת מאיץ: 6 דקות ו-30 שניות מהשיגור; הקפות סביב כדור הארץ: 14; מטען שנפרס: 24 לווייני סטארלינק; אתר שיגור: סטארבייס, דרום טקסס.",
+      "val": "None disclosed",
+      "buyer": "Commercial / US Space Force (USSF) / NASA",
+      "seller": "SpaceX",
+      "item": "Starship & Super Heavy Fully Reusable Launch Vehicle"
+     },
+     "why": {
+      "en": "Validating full system recovery radically reduces orbital launch costs and operational turnaround cycles, establishing a foundation for ultra-rapid global point-to-point cargo delivery under the U.S. Space Force's Rocket Cargo vanguard program. The architecture enables massive, responsive military payload deployments and deep-space strategic capability.",
+      "he": "אימות יכולת שיקום מלאה של המערכת מפחית דרמטית את עלויות השיגור לחלל ומקצר את מחזורי ההכנה המבצעיים. עבור חיל החלל האמריקאי (USSF), ארכיטקטורה זו מניחה תשתית לתוכנית Rocket Cargo לתובלה אסטרטגית מהירה של מטענים צבאיים מכל נקודה לכל נקודה בעולם, ומאפשרת פריסה מסיבית ומהירה של יכולות אסטרטגיות בחלל העמוק."
+     },
+     "israel": {
+      "en": "While Israel relies on domestic Shavit launchers and foreign commercial rideshares for Ofeq reconnaissance satellites, the maturation of fully reusable mega-launchers significantly drives down deployment barriers for distributed resilient constellations and responsive military space reconstitution.",
+      "he": "בעוד ישראל נשענת על משגרי 'שביט' ושיגורים מסחריים מחו״ל עבור לווייני 'אופק', הבשלת טכנולוגיית משגרי ענק לשימוש חוזר מלא מורידה משמעותית את חסמי הכניסה לפריסת מערכי לוויינים מבוזרים ועמידים, ומאפשרת יכולת התאוששות מבצעית מהירה בחלל."
+     },
+     "src": [
+      {
+       "t": "Defense Daily",
+       "u": "https://www.defensedaily.com/spacex-achieves-historic-double-catch-milestone-in-starship-launch/space"
+      },
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/spacex-starship-super-heavy-first-double-catch"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.defensedaily.com/wp-content/uploads/2026/12/starship-double-catch.jpg",
+     "photo_outlet": "Defense Daily",
+     "geo": {
+      "lat": 38.8415,
+      "lng": -77.0784,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-2200__c1",
+       "name_en": "Starship & Super Heavy Fully Reusable Launch Vehicle",
+       "name_he": "Starship & Super Heavy Fully Reusable Launch Vehicle (משגר כבד לחלל / שיגור אסטרטגי)",
+       "manufacturer": "SpaceX",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Flight duration: 22 hours; Booster catch time: 6 min 30 sec post-liftoff; Orbits completed: 14; Payload deployed: 24 Starlink satellites; Location: Starbase, South Texas.",
+       "specs_he": "משך שהייה בחלל: כ-22 שעות; זמן לכידת מאיץ: 6 דקות ו-30 שניות מהשיגור; הקפות סביב כדור הארץ: 14; מטען שנפרס: 24 לווייני סטארלינק; אתר שיגור: סטארבייס, דרום טקסס."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-23-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Finnish-Air-Force-engages-drone-in-Finnish-airspace-after-tracking-it-with-F_A-18-Hornet-fighters-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Finnish Air Force engages drone in Finnish airspace after tracking it with F/A-18 Hornet fighters",
+     "caption_he": "מטוס F/A-18 הורנט פיני יירט כטב״ם שחדר מרוסיה מעל צפון פינלנד",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Finnish Air Force F/A-18 Hornet fighter jet on a snowy runway",
+     "context_reason": "The image depicts an F/A-18 Hornet, which is the specific aircraft type mentioned in the story, operating in a winter environment consistent with the Finnish context.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-23-2200/A1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/635575232590175335-494548555jpg.jpg",
+     "outlet": "Defense News",
+     "caption_en": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+     "caption_he": "חברת SpaceX אישרה: הגבלנו את מהירות Starlink באוקראינה כדי למנוע הנחיית כטב״מים תוקפים",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Elon Musk at a SpaceX event",
+     "context_reason": "The image features the CEO of the company central to the story, which is standard practice for illustrating corporate policy decisions in defense news.",
+     "dimensions": "1600x1069",
+     "local_src": "img/2026-12-23-2200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.defensedaily.com/wp-content/uploads/2026/12/a-craftsman-is-repairing-industrial-tape-at-a-factory-troubleshoot-manufacturing-issues-man-master-repairs-the-production-line-2x-ece19dcead.png",
+     "outlet": "Defense Daily",
+     "caption_en": "A_craftsman_is_repairing_industrial_tape_at_a_factory_Troubleshoot_manufacturing_issues_Man_master_repairs_the_production_line_2x_ece19dcead",
+     "caption_he": "ספראן תרכוש את Triumph Geared Solutions תמורת 570 מיליון דולר להרחבת ייצור תמסורות מנוע צבאיות",
+     "credit_en": "Photo via Defense Daily",
+     "credit_he": "תמונה דרך Defense Daily",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerospace transmission gear assembly",
+     "context_reason": "The image depicts a high-precision mechanical gear assembly, which is directly relevant to the acquisition of Triumph Geared Solutions and Safran's focus on military engine and transmission systems.",
+     "dimensions": "958x872",
+     "local_src": "img/2026-12-23-2200/B2.jpg"
+    },
+    "C1": {
+     "url": "https://www.defensedaily.com/wp-content/uploads/2026/12/starship-double-catch.jpg",
+     "outlet": "Defense Daily",
+     "caption_en": "Starship Double Catch",
+     "caption_he": "אבן דרך היסטורית: SpaceX לכדה לראשונה הן את מאיץ ה-Super Heavy והן את חללית ה-Starship.",
+     "credit_en": "Photo via Defense Daily",
+     "credit_he": "תמונה דרך Defense Daily",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "SpaceX Starship and Super Heavy booster being caught by launch tower arms",
+     "context_reason": "The image directly depicts the specific event described in the headline: the successful mechanical catch of both the Super Heavy booster and the Starship spacecraft.",
+     "dimensions": "1600x800",
+     "local_src": "img/2026-12-23-2200/C1.jpg"
+    }
+   }
+  },
   "2026-12-23-1800": {
    "date": "2026-12-23",
    "slot": "1800",
