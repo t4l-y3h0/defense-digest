@@ -2,6 +2,7 @@
  "app_name": "Defense Tech Pulse",
  "updated_at": "2026-12-23-science",
  "dates": [
+  "2026-12-23-1400",
   "2026-12-23-1000",
   "2026-12-23-0600",
   "2026-12-23-science",
@@ -13606,6 +13607,610 @@
   }
  ],
  "digests": {
+  "2026-12-23-1400": {
+   "date": "2026-12-23",
+   "slot": "1400",
+   "wstart": "2026-12-23T08:03:00Z",
+   "wend": "2026-12-23T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Royal Air Force confirmed the first loss of an MQ-9B Protector RG1 following a controlled ditching off the coast of Cyprus due to a technical fault.",
+      "India's Rafale production roadmap targets 2032 for the first locally-assembled airframe by TASL, with indigenous content expected to reach 80%.",
+      "Switzerland's Skyranger 35 procurement is confirmed as the truck-mounted (TM) variant, with a contract value in the mid-three-digit million-euro range.",
+      "BAE Systems secured a U.S. Air Force contract to develop Rydberg quantum sensors, enabling wide-band radio signal detection without traditional antennas.",
+      "Germany expands Leopard 2 A8 main battle tank fleet with 75 additional units."
+     ],
+     "he": [
+      "חיל האוויר המלכותי (RAF) אישר אובדן ראשון של כטב״ם מסוג MQ-9B Protector RG1 לאחר נחיתה מבוקרת בים מול חופי קפריסין עקב תקלה טכנית.",
+      "מפת הדרכים לייצור מטוסי הראפאל בהודו קובעת את שנת 2032 כיעד להשלמת המטוס הראשון שייבנה מקומית על ידי TASL, עם שיעור רכיבים מקומיים הצפוי להגיע ל-80%.",
+      "רכש מערכות ה-Skyranger 35 של שווייץ אושר בגרסה המותקנת על גבי משאיות (TM), בשווי חוזה המוערך במאות מיליוני אירו.",
+      "חברת BAE Systems זכתה בחוזה של חיל האוויר האמריקני לפיתוח חיישני קוונטום מסוג Rydberg, המאפשרים גילוי אותות רדיו בטווח רחב ללא אנטנות מסורתיות.",
+      "גרמניה מרחיבה את צי טנקי המערכה Leopard 2 A8 עם 75 יחידות נוספות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "CH",
+     "countryHe": "שווייץ",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Switzerland Confirms Truck-Mounted Variant and Mid-Range Value for Skyranger 35 Order",
+      "he": "שווייץ מאשרת את גרסת המשאית ושווי החוזה עבור הזמנת מערכות ה-Skyranger 35"
+     },
+     "s": {
+      "en": "The Swiss procurement agency armasuisse confirmed the selection of the Skyranger 35 TM (Truck Mounted) variant for its eight fire units. The contract, valued in the mid-three-digit million-euro range, includes logistics and initial ammunition with deliveries spanning 2028 to 2030.",
+      "he": "סוכנות הרכש השווייצרית armasuisse אישרה את בחירת גרסת ה-Skyranger 35 TM (מותקנת על משאית) עבור שמונה יחידות האש שלה. החוזה, שערכו נאמד במאות מיליוני אירו, כולל לוגיסטיקה ומלאי תחמושת ראשוני, כאשר האספקה תתבצע בין השנים 2028 ל-2030."
+     },
+     "what": {
+      "en": "The Skyranger 35 TM system is designed to protect mobile troops and critical infrastructure against drones, cruise missiles, and RAM (rocket, artillery, mortar) threats. Each of the eight fire units consists of four 35mm guns and a command post. The TM version utilizes a truck chassis as the mobility platform, distinguishing it from tracked or Boxer-based variants used by other nations.",
+      "he": "מערכת ה-Skyranger 35 TM נועדה להגן על כוחות מתמרנים ותשתיות קריטיות מפני כטב״מים, טילי שיוט ואיומי תלול-מסלול (RAM). כל אחת משמונה יחידות האש מורכבת מארבעה תותחי 35 מ״מ ועמדת פיקוד. גרסת ה-TM משתמשת בשלדת משאית כפלטפורמת הניידות, מה שמבדיל אותה מהגרסאות הזחליות או מבוססות ה-Boxer שבשימוש מדינות אחרות."
+     },
+     "figs": {
+      "en": "Value: Mid-three-digit million EUR; Qty: 8 fire units (32 guns total); Timeline: 2028-2030.",
+      "he": "שווי: מאות מיליוני אירו; כמות: 8 יחידות אש (32 תותחים סה״כ); לוח זמנים: 2028-2030.",
+      "val": "EUR 400M-600M (estimated)",
+      "buyer": "armasuisse",
+      "seller": "Rheinmetall Air Defence AG",
+      "item": "Skyranger 35 TM"
+     },
+     "why": {
+      "en": "The selection of a truck-mounted platform emphasizes Switzerland's requirement for a versatile, road-mobile air defense solution that can be integrated into existing logistics chains while providing high-volume fire against modern aerial threats.",
+      "he": "בחירת פלטפורמה מבוססת משאית מדגישה את הצורך השווייצרי בפתרון הגנה אווירית ורסטילי ונייד, שניתן לשלבו בשרשראות הלוגיסטיקה הקיימות תוך מתן מענה של אש בנפח גבוה נגד איומים אוויריים מודרניים."
+     },
+     "israel": {
+      "en": "The Skyranger 35 competes in the same global market as Israeli C-UAS solutions (e.g., Rafael's Typhoon or IAI's various gun/missile hybrids), representing a significant European preference for gun-based kinetic interception.",
+      "he": "מערכת ה-Skyranger 35 מתחרה באותו שוק עולמי של פתרונות הגנה נגד כטב״מים ישראליים (כמו ה-Typhoon של רפאל או מערכות היברידיות של תע״א), ומייצגת העדפה אירופית משמעותית ליירוט קינטי מבוסס תותחים."
+     },
+     "src": [
+      {
+       "t": "Joint-Forces",
+       "u": "https://www.joint-forces.com/defence-equipment-news/96374-rheinmetall-skyranger-35-air-defence-system-for-switzerland"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42597"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.joint-forces.com/wp-content/uploads/2026/12/Skyranger-35-TM.jpg",
+     "photo_outlet": "Joint-Forces",
+     "update_of": {
+      "edition": "2026-12-22-1400",
+      "id": "A1",
+      "uid": "2026-12-22-1400__A1",
+      "date": "2026-12-22",
+      "h": {
+       "en": "Switzerland Orders 32 Rheinmetall Skyranger 35 Mobile Air Defense Systems",
+       "he": "שוויץ הזמינה 32 מערכות הגנה אווירית ניידות Skyranger 35 מריינמטאל"
+      },
+      "prev_summary": {
+       "en": "Switzerland signed a contract for eight Skyranger 35 fire units to protect critical infrastructure, with deliveries starting in 2028.",
+       "he": "שוויץ חתמה על חוזה לרכישת שמונה יחידות אש מסוג Skyranger 35 להגנה על תשתיות קריטיות, כאשר האספקה צפויה להתחיל ב-2028."
+      },
+      "new_info": {
+       "en": "The procurement agency confirmed the specific truck-mounted variant, provided a refined delivery timeline of 2028-2030, and disclosed the inclusion of logistics and ammunition.",
+       "he": "סוכנות הרכש אישרה את בחירת הגרסה המותקנת על משאית, סיפקה לוח זמנים מעודכן לאספקה בין 2028 ל-2030, וחשפה כי העסקה כוללת לוגיסטיקה ותחמושת."
+      }
+     },
+     "geo": {
+      "lat": 32.2736,
+      "lng": 34.8819,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "skyranger-30",
+       "name_en": "Skyranger 30 / Skynex Mobile C-UAS Air Defense",
+       "name_he": "מערכת תותח וטילי הגנה אווירית Skyranger 30 / Skynex",
+       "manufacturer": "Rheinmetall Air Defence",
+       "country": "Germany / Switzerland",
+       "category_en": "Mobile Gun-Missile Short-Range C-UAS Turret",
+       "category_he": "צריח הגנה אווירית ונגד-כטב״מים משולב תותח וטילים",
+       "specs_en": "30mmx173 KCE revolver cannon firing AHEAD programmable airburst ammunition (1,200 rpm) + 360° AESA radar + short-range SAM pod.",
+       "specs_he": "תותח 30 מ״מ בקצב אש 1,200 כדורים לדקה היורה תחמושת רסס מתוכנתת AHEAD נגד נחילי רחפנים, בשילוב מכ״ם AESA וטילי יירוט."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "RAF Protector RG1 Drone Ditches in Mediterranean Following Technical Fault",
+      "he": "כטב״ם Protector RG1 של חיל האוויר המלכותי נחת נחיתת חירום בים התיכון עקב תקלה טכנית"
+     },
+     "s": {
+      "en": "A Royal Air Force MQ-9B Protector RG1 conducted a controlled descent into the sea off Cyprus on December 21, 2026, after experiencing a technical failure during a surveillance mission. This marks the first operational loss of the Protector type since its induction in June 2025.",
+      "he": "כטב״ם MQ-9B Protector RG1 של חיל האוויר המלכותי ביצע נחיתה מבוקרת בים מול חופי קפריסין ב-21 בדצמבר 2026, לאחר שחווה תקלה טכנית במהלך משימת איסוף מודיעין. זהו האובדן המבצעי הראשון של דגם ה-Protector מאז כניסתו לשירות ביוני 2025."
+     },
+     "what": {
+      "en": "The aircraft, which was unarmed at the time, transmitted a general emergency squawk code (7700) before the controlled descent. Coordination involved crews from RAF Waddington, RAF Akrotiri, and local authorities. The airframe is likely beyond economic repair due to saltwater immersion. The Protector RG1 is the UK-specific variant of General Atomics' MQ-9B SkyGuardian, intended to replace the older MQ-9A Reaper fleet.",
+      "he": "הכלי, שהיה לא חמוש באותה עת, שידר קוד חירום כללי (7700) לפני הנחיתה המבוקרת. התיאום בוצע על ידי צוותים מבסיסי Waddington ו-Akrotiri ורשויות מקומיות. גוף המטוס ככל הנראה אינו כדאי לתיקון עקב הטבילה במי מלח. ה-Protector RG1 הוא הגרסה הבריטית הייעודית של ה-MQ-9B SkyGuardian מבית ג'נרל אטומיקס, שנועדה להחליף את צי ה-MQ-9A Reaper הישן."
+     },
+     "figs": {
+      "en": "Qty: 1 airframe lost; Total Fleet: 16 ordered; Service Entry: June 2025.",
+      "he": "כמות: כלי טיס אחד אבד; סך הצי: 16 הוזמנו; כניסה לשירות: יוני 2025.",
+      "val": "None disclosed",
+      "buyer": "Royal Air Force",
+      "seller": "General Atomics Aeronautical Systems",
+      "item": "MQ-9B Protector RG1"
+     },
+     "why": {
+      "en": "The loss of a high-value ISR asset early in its operational life highlights potential teething issues with the MQ-9B platform or its specific UK configuration, though the MoD has ruled out hostile action.",
+      "he": "אובדן נכס איסוף (ISR) יקר ערך בשלב מוקדם של חייו המבצעיים מדגיש בעיות פוטנציאליות בפלטפורמת ה-MQ-9B או בתצורה הבריטית הספציפית שלה, אם כי משרד ההגנה שלל פעילות עוינת."
+     },
+     "israel": {
+      "en": "The MQ-9B is a direct competitor to IAI's Heron TP in the international MALE UAV market; operational reliability data from this incident will be closely monitored by global procurement agencies.",
+      "he": "ה-MQ-9B הוא מתחרה ישיר של ה-Heron TP (איתן) של תע״א בשוק הכטב״מים הבינלאומי מסוג MALE; נתוני אמינות מבצעית מאירוע זה ינוטרו מקרוב על ידי סוכנויות רכש עולמיות."
+     },
+     "src": [
+      {
+       "t": "The Aviationist",
+       "u": "https://theaviationist.com/2026/12/23/raf-protector-rg1-ditching-reports"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/raf-protector-drone-ditches-in-sea-off-cyprus"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://theaviationist.com/wp-content/uploads/2026/12/ProtectorRG1Ditches_1.jpg",
+     "photo_outlet": "The Aviationist",
+     "geo": {
+      "lat": 51.3312,
+      "lng": -0.023,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1400__b1",
+       "name_en": "MQ-9B Protector RG1",
+       "name_he": "MQ-9B Protector RG1 (כטב״ם)",
+       "manufacturer": "General Atomics Aeronautical Systems",
+       "country": "GB",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Qty: 1 airframe lost; Total Fleet: 16 ordered; Service Entry: June 2025.",
+       "specs_he": "כמות: כלי טיס אחד אבד; סך הצי: 16 הוזמנו; כניסה לשירות: יוני 2025."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Jet",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "First Indian-Made Rafale Slated for 2032 Completion via TASL Joint Venture",
+      "he": "מטוס הראפאל הראשון בייצור הודי מתוכנן להשלמה בשנת 2032 באמצעות מיזם משותף עם TASL"
+     },
+     "s": {
+      "en": "India plans to commence local production of Rafale fighter jets at a Tata Advanced Systems Limited (TASL) facility in Hyderabad, with the first airframe expected in 2032. The program involves an initial batch of 18 French-built two-seaters starting in 2030, followed by Indian-made single-seaters.",
+      "he": "הודו מתכננת להתחיל בייצור מקומי של מטוסי קרב מסוג ראפאל במתקן של Tata Advanced Systems Limited (TASL) בהיידראבאד, כאשר המטוס הראשון צפוי ב-2032. התוכנית כוללת מנה ראשונה של 18 מטוסים דו-מושביים שייבנו בצרפת החל מ-2030, ולאחריהם מטוסים חד-מושביים בייצור הודי."
+     },
+     "what": {
+      "en": "The production unit is expected to come online by 2030. Unlike simple assembly, the Indian facility will manufacture the entire airframe. Indigenous content is projected to start at 60% and scale to 80% for the final production lots. The formal contract with Dassault Aviation is anticipated in March 2027.",
+      "he": "יחידת הייצור צפויה להתחיל לפעול עד 2030. בניגוד להרכבה פשוטה, המתקן ההודי ייצר את גוף המטוס כולו. שיעור הרכיבים המקומיים צפוי להתחיל ב-60% ולעלות ל-80% בסדרות הייצור האחרונות. החוזה הרשמי עם דאסו תעופה צפוי להיחתם במרץ 2027."
+     },
+     "figs": {
+      "en": "Timeline: First delivery 2030 (French), First Indian-made 2032; Indigenous Content: 60-80%.",
+      "he": "לוח זמנים: אספקה ראשונה ב-2030 (צרפת), מטוס הודי ראשון ב-2032; רכיבים מקומיים: 60-80%.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "Dassault Aviation / TASL JV",
+      "item": "Rafale (Single-seater)"
+     },
+     "why": {
+      "en": "This move represents a major step in India's 'Aatmanirbhar Bharat' (Self-Reliant India) initiative, shifting from direct purchase to deep industrial technology transfer for a front-line 4.5-generation fighter.",
+      "he": "מהלך זה מהווה צעד משמעותי ביוזמת 'Aatmanirbhar Bharat' (הודו לעצמאות) של הודו, במעבר מרכש ישיר להעברת טכנולוגיה תעשייתית עמוקה עבור מטוס קרב מדור 4.5."
+     },
+     "israel": {
+      "en": "Israeli defense firms (Elbit, Rafael) are major suppliers of avionics and munitions for the Indian Rafale fleet; local production will likely require these firms to establish further joint ventures or local manufacturing lines in India.",
+      "he": "חברות ביטחוניות ישראליות (אלביט, רפאל) הן ספקיות מרכזיות של אוויוניקה וחימוש עבור צי הראפאל ההודי; ייצור מקומי ידרוש ככל הנראה מחברות אלו להקים מיזמים משותפים נוספים או קווי ייצור מקומיים בהודו."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/india-rafale-production-tasl-hyderabad-2032"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/11/rafale-fighter-jets-story_647_100716072531.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.6065,
+      "lng": 77.1584,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1400__b2",
+       "name_en": "Rafale (Single-seater)",
+       "name_he": "Rafale (Single-seater) (מטוס קרב)",
+       "manufacturer": "Dassault Aviation / TASL JV",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Timeline: First delivery 2030 (French), First Indian-made 2032; Indigenous Content: 60-80%.",
+       "specs_he": "לוח זמנים: אספקה ראשונה ב-2030 (צרפת), מטוס הודי ראשון ב-2032; רכיבים מקומיים: 60-80%."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Quantum Sensing",
+     "typeHe": "חימוש קוונטי / חיישנים",
+     "h": {
+      "en": "BAE Systems Wins USAF Contract for Rydberg Quantum Sensing Research",
+      "he": "BAE Systems זכתה בחוזה של חיל האוויר האמריקני למחקר חיישני קוונטום מסוג Rydberg"
+     },
+     "s": {
+      "en": "BAE Systems' FAST Labs will develop a Rydberg quantum sensor for the U.S. Air Force to enhance battlefield awareness. The technology uses lasers to excite gas atoms, enabling highly sensitive radio signal reception across a wide frequency range without conventional antennas.",
+      "he": "מעבדות FAST של BAE Systems יפתחו עבור חיל האוויר האמריקני חיישן קוונטום מסוג Rydberg לשיפור המודעות המבצעית בשדה הקרב. הטכנולוגיה משתמשת בלייזרים לעירור אטומי גז, המאפשרים קליטת אותות רדיו ברגישות גבוהה בטווח תדרים רחב, ללא צורך באנטנות קונבנציונליות."
+     },
+     "what": {
+      "en": "Rydberg atoms are neutral atoms with an electron in a high principal quantum number state, making them extremely sensitive to electric fields. This allows the sensor to act as a receiver for radio signals across vast bandwidths that would typically require multiple differently-sized antennas. The work will be conducted at BAE facilities in New Hampshire and New York.",
+      "he": "אטומי Rydberg הם אטומים ניטרליים בעלי אלקטרון במצב קוונטי גבוה, המקנה להם רגישות קיצונית לשדות חשמליים. תכונה זו מאפשרת לחיישן לשמש כמקלט לאותות רדיו ברוחב פס עצום, שבדרך כלל היה דורש מספר אנטנות בגדלים שונים. העבודה תבוצע במתקני BAE בניו המפשייר ובניו יורק."
+     },
+     "figs": {
+      "en": "Contractor: BAE Systems FAST Labs; Technology: Rydberg Quantum Sensor; Client: AFRL.",
+      "he": "קבלן: BAE Systems FAST Labs; טכנולוגיה: חיישן קוונטום Rydberg; לקוח: AFRL.",
+      "val": "None disclosed",
+      "buyer": "U.S. Air Force Research Laboratory (AFRL)",
+      "seller": "BAE Systems",
+      "item": "Rydberg Quantum Sensor"
+     },
+     "why": {
+      "en": "Quantum sensing offers a paradigm shift in electronic warfare and ISR, providing a 'size, weight, and power' (SWaP) advantage by replacing bulky antenna arrays with compact, ultra-sensitive atomic receivers.",
+      "he": "חישה קוונטית מציעה שינוי פרדיגמה בלוחמה אלקטרונית וב-ISR, ומספקת יתרון של 'גודל, משקל והספק' (SWaP) על ידי החלפת מערכי אנטנות מגושמים במקלטים אטומיים קומפקטיים ורגישים במיוחד."
+     },
+     "israel": {
+      "en": "Israel's MAFAT is known to be investing heavily in quantum technologies; this U.S. milestone serves as a benchmark for the maturity of Rydberg-based sensing in military applications.",
+      "he": "מפא״ת משקיעה רבות בטכנולוגיות קוונטום; אבן דרך אמריקנית זו משמשת כנקודת ייחוס לבשלות של חיישנים מבוססי Rydberg ביישומים צבאיים."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/bae-wins-us-air-force-quantum-sensing-research-deal"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2025/09/b21.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 38.8097,
+      "lng": -77.2063,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1400__b3",
+       "name_en": "Rydberg Quantum Sensor",
+       "name_he": "Rydberg Quantum Sensor (חימוש קוונטי / חיישנים)",
+       "manufacturer": "BAE Systems",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Contractor: BAE Systems FAST Labs; Technology: Rydberg Quantum Sensor; Client: AFRL.",
+       "specs_he": "קבלן: BAE Systems FAST Labs; טכנולוגיה: חיישן קוונטום Rydberg; לקוח: AFRL."
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Trainer Aircraft",
+     "typeHe": "מטוס אימון",
+     "h": {
+      "en": "IAF Sets January 2028 for HTT-40 'Ankur' Training Deployment",
+      "he": "חיל האוויר ההודי קבע את ינואר 2028 לתחילת אימונים על ה-HTT-40 'Ankur'"
+     },
+     "s": {
+      "en": "Following its formal induction, the HTT-40 basic trainer will begin active pilot training in January 2028, featuring 61% indigenous content.",
+      "he": "לאחר חניכתו הרשמית, מטוס האימון הבסיסי HTT-40 יחל באימוני טייסים פעילים בינואר 2028, כאשר הוא כולל 61% רכיבים מתוצרת מקומית."
+     },
+     "figs": {
+      "en": "Indigenous Content: 61%; Deployment: Jan 2028.",
+      "he": "רכיבים מקומיים: 61%; פריסה: ינואר 2028.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "HAL",
+      "item": "HTT-40 Ankur"
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-to-begin-basic-flying-training-on-htt-40-ankur-in-january-2028"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797925477-6455.jpg?im=FitAndFill=(826,465)",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.3927,
+      "lng": 77.1849,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1400__b4",
+       "name_en": "HTT-40 Ankur",
+       "name_he": "HTT-40 Ankur (מטוס אימון)",
+       "manufacturer": "HAL",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Indigenous Content: 61%; Deployment: Jan 2028.",
+       "specs_he": "רכיבים מקומיים: 61%; פריסה: ינואר 2028."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Naval Recycling",
+     "typeHe": "מיחזור ימי",
+     "h": {
+      "en": "UK Completes World-First Dismantling of Nuclear Submarine Swiftsure",
+      "he": "בריטניה השלימה את פירוק הצוללת הגרעינית Swiftsure – לראשונה בעולם"
+     },
+     "s": {
+      "en": "Babcock has completed the structural dismantling of the retired Royal Navy submarine HMS Swiftsure at Rosyth. Up to 90% of the vessel's weight is being recycled, including 380 tons of steel for future submarine programs.",
+      "he": "חברת Babcock השלימה את הפירוק המבני של הצוללת HMS Swiftsure, שהוצאה משירות מהצי המלכותי, במספנות רוזית. עד 90% ממשקל כלי השיט ממוחזר, כולל 380 טונות פלדה עבור תוכניות צוללות עתידיות."
+     },
+     "what": {
+      "en": "This project marks the first time a nuclear-powered submarine's reactor compartment has been fully dismantled for recycling. The initiative serves as a demonstrator for the sustainable disposal of the UK's nuclear fleet.",
+      "he": "פרויקט זה מציין את הפעם הראשונה שבה תא כור של צוללת גרעינית פורק במלואו לצורך מיחזור. היוזמה משמשת כמודל להדגמת גריטה בת-קיימא של צי הצוללות הגרעיניות של בריטניה."
+     },
+     "figs": {
+      "en": "90% material recycling rate; 380 tons of steel recovered; 500 specialists involved.",
+      "he": "90% שיעור מיחזור חומרים; 380 טון פלדה הושבו; 500 מומחים מעורבים.",
+      "val": "N/A",
+      "buyer": "UK Ministry of Defence",
+      "seller": "Babcock",
+      "item": "Submarine dismantling/recycling"
+     },
+     "why": {
+      "en": "Sets a new standard for nuclear submarine decommissioning and circular defense economy.",
+      "he": "מציב סטנדרט חדש להוצאה משירות של צוללות גרעיניות ולכלכלה ביטחונית מעגלית."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "Joint-Forces",
+       "u": "https://www.joint-forces.com/uk-news/96380-first-uk-nuclear-submarine-dismantled"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.joint-forces.com/wp-content/uploads/2026/12/Swiftsure-Dismantling.jpg",
+     "photo_outlet": "Joint-Forces",
+     "geo": {
+      "lat": 51.5951,
+      "lng": -0.0768,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-23-1400__d1",
+       "name_en": "Submarine dismantling/recycling",
+       "name_he": "Submarine dismantling/recycling (מיחזור ימי)",
+       "manufacturer": "Babcock",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "90% material recycling rate; 380 tons of steel recovered; 500 specialists involved.",
+       "specs_he": "90% שיעור מיחזור חומרים; 380 טון פלדה הושבו; 500 מומחים מעורבים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-23-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.joint-forces.com/wp-content/uploads/2026/12/Skyranger-35-TM.jpg",
+     "outlet": "Joint-Forces",
+     "caption_en": "Rheinmetall Skyranger 35 Air Defence System for Switzerland",
+     "caption_he": "שווייץ מאשרת את גרסת המשאית ושווי החוזה עבור הזמנת מערכות ה-Skyranger 35",
+     "credit_en": "Photo via Joint-Forces",
+     "credit_he": "תמונה דרך Joint-Forces",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Rheinmetall Skyranger 35 air defense system mounted on a military truck",
+     "context_reason": "The image directly depicts the Skyranger 35 TM (Truck Mounted) system, which is the specific subject of the news article.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-23-1400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://theaviationist.com/wp-content/uploads/2026/12/ProtectorRG1Ditches_1.jpg",
+     "outlet": "The Aviationist",
+     "caption_en": "RAF Protector Drone Ditches in the Mediterranean Sea",
+     "caption_he": "כטב״ם Protector RG1 של חיל האוויר המלכותי נחת נחיתת חירום בים התיכון עקב תקלה טכנית",
+     "credit_en": "Photo via The Aviationist",
+     "credit_he": "תמונה דרך The Aviationist",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "MQ-9B Protector RG1 drone taking off",
+     "context_reason": "The image depicts the specific military aircraft (MQ-9B Protector RG1) mentioned in the story, serving as a relevant file photo for the report.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-23-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/11/rafale-fighter-jets-story_647_100716072531.jpg",
+     "outlet": "IDRW",
+     "caption_en": "First Indian-Made Rafale Expected in 2032, Will be all Single Seater Variant",
+     "caption_he": "מטוס הראפאל הראשון בייצור הודי מתוכנן להשלמה בשנת 2032 באמצעות מיזם משותף עם TASL",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A line of Rafale fighter jets parked on an airfield tarmac",
+     "context_reason": "The image depicts the specific aircraft (Rafale) discussed in the article, making it highly relevant for illustrating the story.",
+     "dimensions": "647x404",
+     "local_src": "img/2026-12-23-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2025/09/b21.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "BAE wins US Air Force quantum sensing research deal",
+     "caption_he": "BAE Systems זכתה בחוזה של חיל האוויר האמריקני למחקר חיישני קוונטום מסוג Rydberg",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "B-21 Raider stealth bomber in flight",
+     "context_reason": "The image depicts a B-21 Raider, a major U.S. Air Force aerial platform. While the article is about quantum sensing research, the B-21 is a relevant U.S. military asset often used as a representative ",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-23-1400/B3.jpg"
+    },
+    "B4": {
+     "url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797925477-6455.jpg?im=FitAndFill=(826,465)",
+     "outlet": "IDRW",
+     "caption_en": "IAF to Begin Basic Flying Training on HTT-40 Ankur in January 2028",
+     "caption_he": "חיל האוויר ההודי קבע את ינואר 2028 לתחילת אימונים על ה-HTT-40 'Ankur'",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HAL HTT-40 basic trainer aircraft",
+     "context_reason": "The image clearly depicts the HAL HTT-40 aircraft, which is the specific subject of the news story.",
+     "dimensions": "826x465",
+     "local_src": "img/2026-12-23-1400/B4.jpg"
+    },
+    "C1": {
+     "url": "https://esut.de/wp-content/uploads/2026/12/LEOPARD-2-A8-b_KNDS-Deutschland-300x200.jpg",
+     "outlet": "ESUT",
+     "caption_en": "Der Kampfpanzer Leopard 2 A8 ist der erste Neubau seit 1992 und erreicht eines der höchsten Schutzniveaus weltweit. (Foto: KNDS Deutschland)",
+     "caption_he": "הבונדסוור מזמין 75 טנקי מערכה נוספים מדגם Leopard 2 A8",
+     "credit_en": "Photo via ESUT",
+     "credit_he": "תמונה דרך ESUT",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "der kampfpanzer leopard 2 a8 ist der erste neubau seit 1992 und erreicht eines der höchsten schutzniveaus weltweit. (foto: knds deutschland)",
+     "context_reason": "Article photo matched keywords: knds, leopard, deutschland, and",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-23-1400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.joint-forces.com/wp-content/uploads/2026/12/Swiftsure-Dismantling.jpg",
+     "outlet": "Joint-Forces",
+     "caption_en": "First UK Nuclear Submarine Dismantled",
+     "caption_he": "בריטניה השלימה את פירוק הצוללת הגרעינית Swiftsure – לראשונה בעולם",
+     "credit_en": "Photo via Joint-Forces",
+     "credit_he": "תמונה דרך Joint-Forces",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HMS Swiftsure submarine undergoing dismantling in a dry dock",
+     "context_reason": "The image shows a nuclear submarine in a dry dock facility, which directly corresponds to the story about the dismantling of HMS Swiftsure at Rosyth.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-23-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-23-1000": {
    "date": "2026-12-23",
    "slot": "1000",
@@ -16567,6 +17172,14 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/germany-orders-75-more-leopard-2a8-main-battle-tanks-from-knds-in-deal-worth-about-e2-billion"
+      },
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77847/bundeswehr-75-panzer-leopard-2-a8"
+      },
+      {
+       "t": "Joint-Forces",
+       "u": "https://www.joint-forces.com/defence-equipment-news/96377-bundeswehr-orders-additional-leopard-2-a8-tanks"
       }
      ],
      "note": {
@@ -16575,9 +17188,10 @@
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/05/Kampfpanzer-Leopard-2-A8_Bild_Bundesewehr_Jana-Neumann.jpg",
      "photo_outlet": "Hartpunkt",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-23-0600"
+      "2026-12-23-0600",
+      "2026-12-23-1400"
      ],
      "_all_countries": [
       "de"
@@ -16595,6 +17209,14 @@
        },
        "t": "Defense News",
        "edition": "2026-12-23-0600"
+      },
+      {
+       "h": {
+        "en": "Bundeswehr Orders 75 Additional Leopard 2 A8 Main Battle Tanks",
+        "he": "הבונדסוור מזמין 75 טנקי מערכה נוספים מדגם Leopard 2 A8"
+       },
+       "t": "ESUT",
+       "edition": "2026-12-23-1400"
       }
      ],
      "geo": {
@@ -224625,77 +225247,6 @@
      ]
     },
     {
-     "id": "A13",
-     "domain": "air",
-     "priority": "std",
-     "tier": "brief",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "South Korea / Romania",
-     "countryHe": "דרום קוריאה / רומניה",
-     "type": "C-UAS & UGV Field Demonstration",
-     "typeHe": "הדגמת שדה C-UAS ורכב בלתי מאויש",
-     "date": "2026-11-19",
-     "h": {
-      "en": "Briefly noted: Hanwha demonstrates short-range AESA C-UAS suite and GRUNT UGV on Romanian C2 networks",
-      "he": "בקצרה: Hanwha הדגימה ברומניה אינטגרציית מכ\"ם AESA נגד כטב\"מים ורכב בלתי מאויש GRUNT ברשת השו\"ב המקומית"
-     },
-     "s": {
-      "en": "Briefly noted: Hanwha Aerospace Romania disclosed results from Romanian Land Forces Experiment 26.2, demonstrating its M-SAM-derived AESA C-UAS radar, EO/IR, jammer, and GRUNT UGV feeding live NATO-standard data into Romanian C2.",
-      "he": "בקצרה: Hanwha פרסמה ממצאי תרגיל Experiment 26.2 ברומניה, שבו מכ\"ם AESA קצר-טווח נגד כטב\"מים וכלי הרכב הבלתי מאויש GRUNT העבירו נתונים חיים לרשתות השו\"ב הרומניות."
-     },
-     "what": {
-      "en": "Briefly noted in the digest — Hanwha Aerospace Romania released results on November 19 from Romanian Land Forces Experiment 26.2 at the Prislop range (Oct 26–30), showing Hanwha Systems' short-range AESA counter-drone radar, TAS-815K EO/IR tracker, RF scanner, and jammer forcing target drones down in heavy rain and fog while sharing NATO-standard C2 tracks alongside the GRUNT unmanned ground vehicle.",
-      "he": "בקצרה בדוח — Hanwha רומניה דיווחה ב-19 בנובמבר על תוצאות ניסוי Experiment 26.2 של צבא היבשה הרומני, שבו פעלה חבילת ה-C-UAS של Hanwha Systems (מכ\"ם AESA, מצלמת TAS-815K ומשבש RF) בגשם ובערפל לצד הכלי הקרקעי הבלתי מאויש GRUNT תוך שידור תמונת מצב בתקן נאט\"ו."
-     },
-     "figs": {
-      "en": "Systems: Hanwha Systems short-range AESA C-UAS suite (M-SAM MFR tech) + GRUNT UGV • Venue: Experiment 26.2, Prislop Range, Romania.",
-      "he": "מערכות: מכ\"ם ‏AESA C-UAS של Hanwha Systems + כלי ‏GRUNT UGV • זירה: רומניה."
-     },
-     "why": {
-      "en": "Briefly noted in the digest — reinforces Hanwha's European localization push following its U.S. C-UAS radar export breakthrough.",
-      "he": "בקצרה בדוח — מחזק את מאמצי החדירה של Hanwha לשוק האירופי במערכות נ\"מ וכלים בלתי מאוישים."
-     },
-     "israel": {
-      "en": "No direct implication.",
-      "he": "אין השלכה ישירה."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-Romanian-military-networks-in-exercise/"
-      },
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/south-korean-firm-wants-to-sell-romania-unmanned-army-vehicles/"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED — Hanwha field exercise disclosure corroborated by Defence Industry Europe and Defence Blog.",
-      "he": "מאומת — הודעת Hanwha על תרגיל השדה אומתה ב-Defence Industry Europe ו-Defence Blog."
-     },
-     "geo": {
-      "lat": 37.367,
-      "lng": 127.0974,
-      "label_en": "South Korea (DAPA / Seoul)",
-      "label_he": "דרום קוריאה (DAPA / סיאול)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-19__a13",
-       "name_en": "C-UAS & UGV Field Demonstration",
-       "name_he": "הדגמת שדה C-UAS ורכב בלתי מאויש",
-       "manufacturer": "South Korea / Romania",
-       "country": "South Korea / Romania",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "Systems: Hanwha Systems short-range AESA C-UAS suite (M-SAM MFR tech) + GRUNT UGV • Venue: Experiment 26.2, Prislop Range, Romania.",
-       "specs_he": "מערכות: מכ\"ם ‏AESA C-UAS של Hanwha Systems + כלי ‏GRUNT UGV • זירה: רומניה."
-      }
-     ]
-    },
-    {
      "id": "B1",
      "domain": "aerial",
      "priority": "std",
@@ -230079,16 +230630,24 @@
      },
      "src": [
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-systems-signs-u-s-counter-drone-radar-export-deal-with-rebellion-industries-with-deliveries-due-by-early-2027/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-Romanian-military-networks-in-exercise/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/south-korean-firm-wants-to-sell-romania-unmanned-army-vehicles/"
+      },
+      {
        "t": "The Korea Times",
        "u": "https://www.koreatimes.co.kr/business/companies/20261118/hanwha-systems-wins-1st-us-deal-for-short-range-aesa-radar"
       },
       {
        "t": "The Korea Herald",
        "u": "https://www.koreaherald.com/article/10940939"
-      },
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/hanwha-systems-signs-u-s-counter-drone-radar-export-deal-with-rebellion-industries-with-deliveries-due-by-early-2027/"
       }
      ],
      "note": {
@@ -230112,6 +230671,30 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Seller: Hanwha Systems (South Korea) • Buyer: Rebellion Industries (USA) • System: Short-range AESA C-UAS radar (~10 km range) + Sensor OS integration • Value: Undisclosed (pilot contract) • Delivery: Through early 2027 • Deal/Report Date: 2026-11-18.",
        "specs_he": "מוכר: Hanwha Systems • רוכש: Rebellion Industries (ארה\"ב) • מערכת: מכ\"ם AESA קצר-טווח נגד כטב\"מים (~10 ק\"מ) + שילוב Sensor OS • שווי: לא פורסם • אספקה: עד תחילת 2027 • תאריך דיווח: ‪18.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-19"
+     ],
+     "_all_countries": [
+      "kr",
+      "ro",
+      "us"
+     ],
+     "_merged_facts": [
+      "South Korea's Hanwha Systems signed a pilot supply contract with U.S. defense tech firm Rebellion Industries for compact short-range AESA C-UAS radars integrated with Sensor OS software, with deliveries running through early 2027.",
+      "Briefly noted: Hanwha Aerospace Romania disclosed results from Romanian Land Forces Experiment 26.2, demonstrating its M-SAM-derived AESA C-UAS radar, EO/IR, jammer, and GRUNT UGV feeding live NATO-standard data into Romanian C2.",
+      "Briefly noted in the digest — Hanwha Aerospace Romania released results on November 19 from Romanian Land Forces Experiment 26.2 at the Prislop range (Oct 26–30), showing Hanwha Systems' short-range AESA counter-drone radar, TAS-815K EO/IR tracker, RF scanner,"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Hanwha demonstrates short-range AESA C-UAS suite and GRUNT UGV on Romanian C2 networks",
+        "he": "בקצרה: Hanwha הדגימה ברומניה אינטגרציית מכ\"ם AESA נגד כטב\"מים ורכב בלתי מאויש GRUNT ברשת השו\"ב המקומית"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-11-19"
       }
      ]
     },
@@ -265486,7 +266069,11 @@
      },
      "figs": {
       "en": "System: Aselsan Containerized Naval Air Defense Suite • Armament: Gökdeniz 35mm twin automatic cannon (ATOM programmable airburst ammunition) + Göksur point-defense missile cells • Footprint: ISO 20/40ft shipping container module with autonomous generator, radar, and electro-optical fire control • Deployment: Merchant vessels, sealift ships, amphibious logistics • Delivery schedule: First deliveries commencing 2027",
-      "he": "מערכת: מערך הגנה אווירית ימי במכולה של Aselsan • חימוש: תותח כפול 35 מ\"מ Gökdeniz (תחמושת רסיסים חכמה ATOM) ותאי שיגור טילי הגנה אווירית Göksur • תצורה: מכולת ISO תקנית הכוללת גנרטור עצמאי, מכ\"ם גילוי ומערכת בקרת אש אלקטרו-אופטית • ייעוד: אוניות סוחר, ספינות אספקה וצי עזר • לוח זמנים: אספקות ראשונות ללקוח החל מ-2027"
+      "he": "מערכת: מערך הגנה אווירית ימי במכולה של Aselsan • חימוש: תותח כפול 35 מ\"מ Gökdeniz (תחמושת רסיסים חכמה ATOM) ותאי שיגור טילי הגנה אווירית Göksur • תצורה: מכולת ISO תקנית הכוללת גנרטור עצמאי, מכ\"ם גילוי ומערכת בקרת אש אלקטרו-אופטית • ייעוד: אוניות סוחר, ספינות אספקה וצי עזר • לוח זמנים: אספקות ראשונות ללקוח החל מ-2027",
+      "val": "Tens of millions of ILS",
+      "seller": "Tomer",
+      "buyer": "Israel Ministry of Defense",
+      "item": "Rocket propulsion production line"
      },
      "why": {
       "en": "Houthi anti-ship missile and one-way drone strikes in the Red Sea and Gulf of Aden demonstrated that navies lack sufficient escort destroyers to shield global commercial shipping lanes. Modular containerized air-defense packages allow merchant vessels to carry organic kinetic defense without requiring multimillion-dollar drydock warship conversions.",
@@ -265514,6 +266101,14 @@
        "u": "https://www.israeldefense.co.il/node/73230"
       },
       {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/%e2%96%ba-israel-mod-director-general-maj-gen-res-amir-baram-inaugurates-advanced-tomer-plant-strengthening-israels-munitions-independence"
+      },
+      {
+       "t": "Bizportal",
+       "u": "https://www.bizportal.co.il/capitalmarket/news/article/20049962"
+      },
+      {
        "t": "The Jerusalem Post",
        "u": "https://www.jpost.com/business-and-innovation/article-916026"
       },
@@ -265528,10 +266123,6 @@
       {
        "t": "Calcalistech",
        "u": "https://www.calcalistech.com/ctechnews/article/7zezntk35"
-      },
-      {
-       "t": "Bizportal",
-       "u": "https://www.bizportal.co.il/capitalmarket/news/article/20049962"
       }
      ],
      "s": {
@@ -265542,11 +266133,12 @@
       "en": "CONFIRMED: Official corporate signing announcement by Aselsan at Euronaval 2026 reported by Janes.",
       "he": "מאומת: הודעת החתימה הרשמית של חברת אסלסאן בתערוכת Euronaval 2026 בגיבוי דיווח ב-Janes."
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-23-1400"
      ],
      "_all_countries": [
       "il",
@@ -265581,6 +266173,14 @@
        },
        "t": "IsraelDefense",
        "edition": "2026-11-25"
+      },
+      {
+       "h": {
+        "en": "Israel MOD Inaugurates Advanced Tomer Rocket Propulsion Plant",
+        "he": "משרד הביטחון חנך מפעל מתקדם של חברת 'תומר' להנעה רקטית"
+       },
+       "t": "EDR Magazine",
+       "edition": "2026-12-23-1400"
       }
      ],
      "geo": {
@@ -268078,8 +268678,16 @@
        "u": "https://www.mbda-systems.com/press-releases/mbda-unveils-sea-warden/"
       },
       {
+       "t": "Naval Group Release",
+       "u": "https://www.naval-group.com/en/news/euronaval-2024-naval-group-unveils-mpls"
+      },
+      {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2024/11/euronaval-2024-mbda-unveils-sea-warden-naval-c-uas-system/"
+      },
+      {
+       "t": "Jane's Defence Weekly",
+       "u": "https://www.janes.com/defence-news/news-detail/euronaval-2024-naval-group-debuts-mpls"
       }
      ],
      "note": {
@@ -268107,6 +268715,29 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Architecture: Open, scalable C2 with integrated AI threat prioritizing. Hard-kill: Mistral 3 SAM (up to 8 km aerial), Akeron MP (anti-USV surface strike), and CILAS HELMA-P 2 kW+ laser weapon. Sensor integration: 360-degree radar, passive RF, EO/IR turrets. Unveil date: 2026-11-04.",
        "specs_he": "ארכיטקטורה: שו\"ב פתוח ומודולרי עם תיעדוף איומים מבוסס בינה מלאכותית. אמצעי סיכול: טילי מיסטרל 3 (יירוט אווירי עד 8 ק\"מ), טילי אקרון MP (נגד כשב\"מים ימיים) ולייזר HELMA-P מתוצרת CILAS. חיישנים: מכ\"ם 360 מעלות, גילוי RF פסיבי ומטע\"דים אלקטרו-אופטיים. תאריך חשיפה: 2026-11-04."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-04"
+     ],
+     "_all_countries": [
+      "eu",
+      "fr"
+     ],
+     "_merged_facts": [
+      "MBDA unveils 'Sea Warden' modular naval C-UAS and multi-layer surface defense suite at Euronaval 2026",
+      "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
+      "Naval Group showcased its production-standard Multi-Purpose Modular Launching System (MPLS) at Euronaval 2026, formalizing teaming agreements with European missile and munition primes. Breaking the 'one launcher, one weapon' paradigm, MPLS is a dual-axis train"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
+        "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
+       },
+       "t": "Naval Group Release",
+       "edition": "2026-11-04"
       }
      ]
     },
@@ -268178,77 +268809,6 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Armament: 6 to 8 ready-to-fire Mistral 3 missiles per launcher (16 missiles in standard twin-launcher warship fit) alongside decoy mortars. Interceptor: Mach 2.7, 8 km range, fire-and-forget IIR seeker. Primary fleet operators: French Navy (FDI, FREMM) and Republic of Singapore Navy (Formidable-class frigates).",
        "specs_he": "חימוש: 6 עד 8 טילי מיסטרל 3 למשגר (16 טילים בהתקנה זוגית תקנית בספינה) לצד מרגמות הטעיה. טיל: מהירות 2.7 מאך, טווח 8 ק\"מ, ביות תת-אדום הדמייתי. ציים מפעילים: הצי הצרפתי (FDI ו-FREMM) וצי סינגפור (פריגטות מדגם Formidable)."
-      }
-     ]
-    },
-    {
-     "id": "A5",
-     "domain": "air",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "France / Europe",
-     "countryHe": "צרפת / אירופה",
-     "type": "New Capability / Naval Air Defense",
-     "typeHe": "יכולת חדשה / הגנה אווירית ימית",
-     "date": "2026-11-04",
-     "h": {
-      "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
-      "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
-     },
-     "what": {
-      "en": "Naval Group showcased its production-standard Multi-Purpose Modular Launching System (MPLS) at Euronaval 2026, formalizing teaming agreements with European missile and munition primes. Breaking the 'one launcher, one weapon' paradigm, MPLS is a dual-axis trainable turret utilizing four interchangeable modular pods reconfigurable at sea. MoUs were signed with MBDA (Mistral 3 SAM and Akeron MP missiles), Thales (70mm laser-guided rockets and LMMs), and KNDS (guided loitering ammunition).",
-      "he": "חברת Naval Group הציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית הרב-משימתית MPLS, וחתמה על הסכמי שיתוף פעולה עם יצרניות חימוש מובילות באירופה. המערכת שוברת את התפיסה של משגר ייעודי לחימוש יחיד באמצעות צריח מיוצב דו-צירי הכולל ארבעה מארזים מודולריים הניתנים להחלפה בים. נחתמו הסכמים עם MBDA (טילי מיסטרל ואקרון), תאלס (רקטות מונחות 70 מ\"מ) ו-KNDS (חימושים משוטטים)."
-     },
-     "figs": {
-      "en": "Loaded weight: <3,500 kg (compatible with corvettes and light OPVs like Gowind-class). Payload capacity: 1,000 kg across four modules. Range: Up to 8 km for aerial/surface point defense. Multi-role loadout: Mistral 3 SAM, Akeron MP, C-UAS rockets, and CANTO anti-torpedo decoys.",
-      "he": "משקל כולל: פחות מ-3,500 ק\"ג (מתאים לקורבטות ולספינות סיור קלות מדגם Gowind). כושר נשיאה: 1,000 ק\"ג בארבעה מארזים. טווח: עד 8 ק\"מ ליירוט אווירי ושטחי. מגוון חימוש: טילי נ\"מ מיסטרל 3, טילי אקרון MP, רקטות נגד רחפנים ומטעני הטעיה נגד טורפדו CANTO."
-     },
-     "why": {
-      "en": "Addresses the severe deck-space and weight limitations of modern corvettes and light combatants, providing adaptable multi-threat point defense against saturating missile, drone, and surface craft attacks.",
-      "he": "פותרת את מגבלות המשקל והמקום החמורות בספינות קרב קלות ובקורבטות, ומספקת מענה גמיש ורב-ממדי נגד מתקפות רוויה משולבות של טילים, רחפנים וסירות תקיפה."
-     },
-     "israel": {
-      "en": "Competes in the international naval weapon station market against Rafael's Typhoon and integrated C-Dome remote naval weapon stations.",
-      "he": "מתחרה בשוק עמדות הנשק הימיות מול עמדות הטייפון של רפאל ומערכות C-Dome המשולבות בספינות סיור וקורבטות."
-     },
-     "src": [
-      {
-       "t": "Naval Group Release",
-       "u": "https://www.naval-group.com/en/news/euronaval-2024-naval-group-unveils-mpls"
-      },
-      {
-       "t": "Jane's Defence Weekly",
-       "u": "https://www.janes.com/defence-news/news-detail/euronaval-2024-naval-group-debuts-mpls"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED — formal prime manufacturer unveiling and industrial teaming at Euronaval.",
-      "he": "מאומת — חשיפה רשמית של היצרן והסכמי שיתוף פעולה ב-Euronaval."
-     },
-     "s": {
-      "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
-      "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
-     },
-     "geo": {
-      "lat": 48.8765,
-      "lng": 2.2211,
-      "label_en": "France (DGA / Paris)",
-      "label_he": "צרפת (DGA / פריז)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-04__a5",
-       "name_en": "New Capability / Naval Air Defense",
-       "name_he": "יכולת חדשה / הגנה אווירית ימית",
-       "manufacturer": "France / Europe",
-       "country": "France / Europe",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "Loaded weight: <3,500 kg (compatible with corvettes and light OPVs like Gowind-class). Payload capacity: 1,000 kg across four modules. Range: Up to 8 km for aerial/surface point defense. Multi-role loadout: Mistral 3 SAM, Akeron MP, C-UAS rockets, and CANTO anti-torpedo decoys.",
-       "specs_he": "משקל כולל: פחות מ-3,500 ק\"ג (מתאים לקורבטות ולספינות סיור קלות מדגם Gowind). כושר נשיאה: 1,000 ק\"ג בארבעה מארזים. טווח: עד 8 ק\"מ ליירוט אווירי ושטחי. מגוון חימוש: טילי נ\"מ מיסטרל 3, טילי אקרון MP, רקטות נגד רחפנים ומטעני הטעיה נגד טורפדו CANTO."
       }
      ]
     },
