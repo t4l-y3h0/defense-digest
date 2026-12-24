@@ -3,6 +3,7 @@ window.DEFENSE_BRIEF_FEED = {
  "updated_at": "2026-H2-science-deepdive",
  "dates": [
   "2026-H2-science-deepdive",
+  "2026-12-24-1800",
   "2026-12-24-1400",
   "2026-12-24-1000",
   "2026-12-24-0600",
@@ -14095,6 +14096,683 @@ window.DEFENSE_BRIEF_FEED = {
     }
    ],
    "photos": {}
+  },
+  "2026-12-24-1800": {
+   "date": "2026-12-24",
+   "slot": "1800",
+   "wstart": "2026-12-24T12:02:00Z",
+   "wend": "2026-12-24T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Bangladesh formalizes a USD 2.3 billion G2G agreement with China for 20 J-10CE multirole fighter jets.",
+      "Shield AI's Hivemind software achieves a historic milestone by executing the first AIM-120 missile launch from a Collaborative Combat Aircraft (CCA).",
+      "China unveils major J-20 stealth fighter upgrades, reportedly tripling radar range and integrating AI-driven sensor fusion.",
+      "Japan has officially commenced the first operational deployment of its Type 25 High-Speed Gliding Projectile (25HGP) in Hokkaido, marking a major milestone in its hypersonic counterstrike capability.",
+      "The U.S. Navy achieved its 201st successful test launch of the Trident II D5 SLBM, reinforcing the reliability of the Ohio-class sea-based nuclear deterrent."
+     ],
+     "he": [
+      "בנגלדש חתמה על הסכם ממשלתי (G2G) עם סין לרכישת 20 מטוסי קרב רב-משימתיים מסוג J-10CE בשווי מוערך של כ-2.3 מיליארד דולר.",
+      "תוכנת ה-Hivemind של חברת Shield AI רשמה הישג היסטורי עם שיגור ראשון של טיל AIM-120 מכלי טיס קרבי שיתופי (CCA).",
+      "סין חשפה שדרוגים משמעותיים למטוס הקרב החמקן J-20, הכוללים על פי דיווחים שילוש של טווח המכ״ם ושילוב בינה מלאכותית בהיתוך חיישנים.",
+      "יפן החלה רשמית בפריסה המבצעית הראשונה של הקליע הגליש המהיר Type 25 (25HGP) בהוקאידו, אבן דרך משמעותית ביכולות התקיפה ההיפר-סוניות שלה.",
+      "הצי האמריקני רשם את השיגור המוצלח ה-201 של טיל ה-Trident II D5, מהלך המאשש את אמינות מערך ההרתעה הגרעיני המבוסס על צוללות מסדרת Ohio."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "STARK to Establish Tactical Electronic Warfare Center in Germany",
+      "he": "חברת STARK תקים מרכז לוחמה אלקטרונית טקטי בגרמניה"
+     },
+     "s": {
+      "en": "STARK is opening a 2,500 sqm facility in Germany to develop affordable, tactical EW systems for drones and uncrewed platforms.",
+      "he": "חברת STARK פותחת מתקן בשטח 2,500 מ״ר בגרמניה לפיתוח מערכות ל״א טקטיות וזולות לכטב״מים ופלטפורמות בלתי מאוישות."
+     },
+     "what": {
+      "en": "The facility will house 100 specialists in RF engineering, signal processing, and AI by 2027. STARK aims to democratize EW capabilities, moving away from large, expensive equipment to tactical packages that combine reconnaissance, jamming, and communications. The systems are designed to detect and jam satellite links from the ground and will be deployable on drones, loitering munitions, and UGVs.",
+      "he": "המתקן יאכלס 100 מומחים בהנדסת RF, עיבוד אותות ובינה מלאכותית עד שנת 2027. STARK שואפת להנגיש יכולות ל״א, תוך מעבר מציוד גדול ויקר לחבילות טקטיות המשלבות סיור, שיבוש ותקשורת. המערכות מתוכננות לזהות ולשבש קישורי לוויין מהקרקע ויהיו ניתנות לפריסה על כטב״מים, חימוש משוטט וכלי רכב קרקעיים בלתי מאוישים (UGV)."
+     },
+     "figs": {
+      "en": "2,500 sqm facility, 100 specialists by 2027.",
+      "he": "מתקן בשטח 2,500 מ״ר, 100 מומחים עד 2027.",
+      "val": "None disclosed",
+      "buyer": "Internal Investment",
+      "seller": "STARK",
+      "item": "Tactical EW Development Center"
+     },
+     "why": {
+      "en": "Shifts EW from a specialized strategic asset to a ubiquitous tactical capability for small-unit drone operations.",
+      "he": "מעביר את הלוחמה האלקטרונית מנכס אסטרטגי ייעודי ליכולת טקטית נפוצה עבור יחידות קטנות המפעילות כטב״מים."
+     },
+     "israel": {
+      "en": "Represents growing European competition in the tactical EW market, a sector where Israeli firms like Elbit and Rafael are global leaders.",
+      "he": "מייצג תחרות אירופית גוברת בשוק הל״א הטקטי, מגזר שבו חברות ישראליות כמו אלביט ורפאל הן מובילות עולמיות."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/stark-to-open-electronic-warfare-centre-in-germany"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/Heimdall_-11-238x178.webp",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 50.8747,
+      "lng": 7.229,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1800__a1",
+       "name_en": "Tactical EW Development Center",
+       "name_he": "Tactical EW Development Center (לוחמה אלקטרונית)",
+       "manufacturer": "STARK",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "2,500 sqm facility, 100 specialists by 2027.",
+       "specs_he": "מתקן בשטח 2,500 מ״ר, 100 מומחים עד 2027."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BD",
+     "countryHe": "בנגלדש",
+     "type": "Fighter Jets",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Bangladesh Signs USD 2.3B Deal for 20 Chinese J-10CE Fighters",
+      "he": "בנגלדש חתמה על עסקה בשווי 2.3 מיליארד דולר לרכישת 20 מטוסי קרב סיניים מסוג J-10CE"
+     },
+     "s": {
+      "en": "Bangladesh has finalized a government-to-government deal with China's CATIC to acquire 20 J-10CE multirole combat aircraft to modernize its air force.",
+      "he": "בנגלדש חתמה על הסכם G2G עם תאגיד CATIC הסיני לרכישת 20 מטוסי קרב רב-משימתיים מדגם J-10CE לצורך מודרניזציה של חיל האוויר שלה."
+     },
+     "what": {
+      "en": "The contract, signed between the Bangladesh Air Force and China National Aero-Technology Import & Export Corporation (CATIC), marks a significant shift in regional defense ties. The J-10CE is a 4.5-generation multirole fighter capable of air superiority and precision ground strikes. The deal follows the 2024 political shifts in Dhaka and reinforces China's position as Bangladesh's primary arms supplier.",
+      "he": "החוזה, שנחתם בין חיל האוויר של בנגלדש לתאגיד CATIC, מסמן שינוי משמעותי בקשרים הביטחוניים באזור. ה-J-10CE הוא מטוס קרב רב-משימתי מדור 4.5 המסוגל לבצע משימות עליונות אווירית ותקיפה קרקעית מדויקת. העסקה מגיעה בעקבות התמורות הפוליטיות בדאקה ב-2024 ומחזקת את מעמדה של סין כספקית הנשק העיקרית של המדינה."
+     },
+     "figs": {
+      "en": "USD 2.3 billion (estimated), 20 aircraft, G2G framework.",
+      "he": "כ-2.3 מיליארד דולר (הערכה), 20 מטוסים, מסגרת G2G.",
+      "val": "2,300,000,000 USD",
+      "buyer": "Bangladesh Air Force",
+      "seller": "CATIC (China)",
+      "item": "J-10CE Multirole Fighter Jets"
+     },
+     "why": {
+      "en": "Signifies deepening China-Bangladesh defense integration and a major procurement milestone for the Bangladesh Air Force.",
+      "he": "מעיד על העמקת האינטגרציה הביטחונית בין סין לבנגלדש ומהווה אבן דרך משמעותית בהצטיידות חיל האוויר הבנגלדשי."
+     },
+     "israel": {
+      "en": "Reflects the expansion of Chinese defense technology exports in South Asia, a region of strategic interest for Israeli defense exports.",
+      "he": "משקף את התרחבות ייצוא הטכנולוגיה הביטחונית הסינית בדרום אסיה, אזור בעל עניין אסטרטגי לייצוא הביטחוני הישראלי."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/bangladesh-places-orders-for-20-j-10ce-with-china"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/bangladesh-air-force-signs-landmark-g2g.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/bangladesh-prime-minister-tarique-rahman-led-inset-government-is-all-set-to-buy-chinese-j-10ce-fig-274043237-16x9_0.webp",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 31.9131,
+      "lng": 34.8261,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1800__b1",
+       "name_en": "J-10CE Multirole Fighter Jets",
+       "name_he": "J-10CE Multirole Fighter Jets (מטוסי קרב)",
+       "manufacturer": "CATIC (China)",
+       "country": "BD",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "USD 2.3 billion (estimated), 20 aircraft, G2G framework.",
+       "specs_he": "כ-2.3 מיליארד דולר (הערכה), 20 מטוסים, מסגרת G2G."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "UAV/CCA",
+     "typeHe": "כטב״ם/CCA",
+     "h": {
+      "en": "Shield AI Hivemind Software Executes First AIM-120 Missile Launch from CCA Drone",
+      "he": "תוכנת ה-Hivemind של Shield AI ביצעה שיגור ראשון של טיל AIM-120 מכלי טיס קרבי שיתופי (CCA)"
+     },
+     "s": {
+      "en": "During the Emerald Flag exercise, a YFQ-44A Fury CCA controlled by Hivemind software successfully fired an AIM-120 missile at a live target drone.",
+      "he": "במהלך תרגיל Emerald Flag, כטב״ם ליווי קרבי (CCA) מסוג YFQ-44A Fury המופעל על ידי תוכנת Hivemind שיגר בהצלחה טיל AIM-120 לעבר מטרה חיה."
+     },
+     "what": {
+      "en": "The test involved an F-15EX Eagle II, piloted by USAF Chief of Staff Gen. Ken Wilsbach, acting as the 'quarterback' to direct the uncrewed YFQ-44A Fury. The Hivemind autonomy software calculated the intercept, positioned the aircraft, and executed the shot. This marks the first time a Collaborative Combat Aircraft (CCA) has employed an AIM-120 against a live target using independent mission autonomy software.",
+      "he": "הניסוי כלל מטוס F-15EX Eagle II, שהוטס על ידי ראש מטה חיל האוויר האמריקאי גנרל קן וילסבאך, אשר שימש כ'קוורטרבק' והנחה את ה-YFQ-44A Fury הבלתי מאויש. תוכנת האוטונומיה Hivemind חישבה את היירוט, מיקמה את הכלי וביצעה את הירי. זוהי הפעם הראשונה שכלי טיס קרבי שיתופי (CCA) עושה שימוש בטיל AIM-120 נגד מטרה חיה באמצעות תוכנת אוטונומיה עצמאית."
+     },
+     "figs": {
+      "en": "1 AIM-120 missile, YFQ-44A Fury platform, Hivemind software.",
+      "he": "טיל AIM-120 אחד, פלטפורמת YFQ-44A Fury, תוכנת Hivemind.",
+      "val": "None disclosed",
+      "buyer": "U.S. Air Force",
+      "seller": "Shield AI",
+      "item": "Hivemind Mission Autonomy Software"
+     },
+     "why": {
+      "en": "Validates the capability of autonomous software to manage complex air-to-air engagements and weapon employment within a crewed-uncrewed teaming framework.",
+      "he": "מתקף את יכולת התוכנה האוטונומית לנהל קרבות אוויר-אוויר מורכבים והפעלת חימוש במסגרת צוותי מאויש-בלתי מאויש (MUM-T)."
+     },
+     "israel": {
+      "en": "Directly relevant to IDF's future air combat concepts involving autonomous wingmen and AI-driven mission management.",
+      "he": "רלוונטי ישירות לתפיסות קרב האוויר העתידיות של צה״ל, הכוללות כטב״מי ליווי קרבי וניהול משימה מבוסס בינה מלאכותית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/shield-says-its-hivemind-software-fired-first-missile-from-an-u-s-air-force-collaborative-combat-aircraft"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-Fury-and-Vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-Emerald-Flag-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "update_of": {
+      "edition": "2026-12-01-0100",
+      "id": "A1",
+      "uid": "2026-12-01-0100__A1",
+      "date": "2026-12-01",
+      "h": {
+       "en": "U.S. Air Force Fires AIM-120 from Uncrewed YFQ-42A Vengeance at Digital Target",
+       "he": "חיל האוויר האמריקאי שיגר טיל AIM-120 מפלטפורמת YFQ-42A Vengeance בלתי מאוישת לעבר מטרה דיגיטלית"
+      },
+      "prev_summary": {
+       "en": "The U.S. Air Force conducted a test launch of an AIM-120 missile from an uncrewed YFQ-42A Vengeance against a digital target.",
+       "he": "חיל האוויר האמריקני ביצע ניסוי שיגור של טיל AIM-120 מכלי טיס בלתי מאויש מסוג YFQ-42A Vengeance לעבר מטרה דיגיטלית."
+      },
+      "new_info": {
+       "en": "Shield AI's Hivemind software executed an AIM-120 missile launch from a YFQ-44A Fury drone against a live target drone during the Emerald Flag exercise.",
+       "he": "תוכנת Hivemind של Shield AI ביצעה בהצלחה שיגור של טיל AIM-120 מכטב״ם מסוג YFQ-44A Fury לעבר מטרת דמי חיה במסגרת תרגיל Emerald Flag."
+      }
+     },
+     "geo": {
+      "lat": 39.0463,
+      "lng": -77.1646,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Fighter Jets",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "China Upgrades J-20 Stealth Fighter with Tripled Radar Range and AI Integration",
+      "he": "סין משדרגת את מטוס החמקן J-20: שילוש טווח המכ״ם ושילוב בינה מלאכותית."
+     },
+     "s": {
+      "en": "A new J-20 upgrade focuses on silicon carbide semiconductors to triple radar range and AI tools for sensor-to-shooter fusion.",
+      "he": "שדרוג חדש למטוס ה-J-20 מתמקד במוליכים למחצה מסוג סיליקון קרביד לשילוש טווח המכ״ם, ובכלי בינה מלאכותית להיתוך חיישנים (Sensor-to-Shooter)."
+     },
+     "what": {
+      "en": "The upgrade positions the J-20 as a central node in a 'kill web' rather than an isolated platform. Key enhancements include more powerful engines, AI-assisted beyond-visual-range (BVR) engagement management, and hardware improvements using silicon carbide (SiC) for advanced avionics. The aircraft is designed to operate in networked formation with GJ-11 stealth UCAVs and J-16D EW aircraft.",
+      "he": "השדרוג ממצב את ה-J-20 כצומת מרכזי ברשת תקיפה (Kill Web) ולא כפלטפורמה מבודדת. שיפורים מרכזיים כוללים מנועים חזקים יותר, ניהול קרבות מעבר לטווח הראייה (BVR) בסיוע בינה מלאכותית, ושיפורי חומרה המבוססים על סיליקון קרביד (SiC) לאוויוניקה מתקדמת. המטוס מתוכנן לפעול במבנה רשתי עם כטב״מי תקיפה חמקנים מסוג GJ-11 ומטוסי ל״א מסוג J-16D."
+     },
+     "figs": {
+      "en": "3x radar range increase, SiC semiconductor integration.",
+      "he": "הגדלת טווח המכ״ם פי 3, שילוב מוליכים למחצה SiC.",
+      "val": "None disclosed",
+      "buyer": "PLAAF",
+      "seller": "AVIC",
+      "item": "J-20 Upgrade Package"
+     },
+     "why": {
+      "en": "Demonstrates China's rapid advancement in stealth avionics and networked warfare, potentially narrowing the gap with Western 5th-generation platforms.",
+      "he": "מדגים את ההתקדמות המהירה של סין באוויוניקה חמקנית ובלוחמה רשתית, מה שעלול לצמצם את הפער מול פלטפורמות הדור החמישי המערביות."
+     },
+     "israel": {
+      "en": "Critical benchmark for Israeli intelligence and defense industries monitoring adversary stealth and sensor capabilities.",
+      "he": "מדד קריטי עבור גופי המודיעין והתעשיות הביטחוניות בישראל, המנטרים את יכולות החמקנות והחיישנים של יריבים."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/24/j-20-china-kill-web-tripled-radar-range"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2024/12/air-force-j-20.webp",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 40.1034,
+      "lng": 116.3653,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1800__b3",
+       "name_en": "J-20 Upgrade Package",
+       "name_he": "J-20 Upgrade Package (מטוסי קרב)",
+       "manufacturer": "AVIC",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "3x radar range increase, SiC semiconductor integration.",
+       "specs_he": "הגדלת טווח המכ״ם פי 3, שילוב מוליכים למחצה SiC."
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV/Doctrine",
+     "typeHe": "כטב״ם/דוקטרינה",
+     "h": {
+      "en": "Indian Air Force Outlines 'Ghost Squadron' MUM-T Doctrine for 2035",
+      "he": "חיל האוויר ההודי מתווה את דוקטרינת ה-'Ghost Squadron' לצוותי מאויש-בלתי מאויש עד 2035."
+     },
+     "s": {
+      "en": "The IAF plans to integrate 60-80 Ghatak stealth UCAVs into a Manned-Unmanned Teaming (MUM-T) framework by 2035.",
+      "he": "חיל האוויר ההודי מתכנן לשלב 60-80 כטב״מי תקיפה חמקנים מסוג Ghatak במסגרת צוותי מאויש-בלתי מאויש (MUM-T) עד שנת 2035."
+     },
+     "what": {
+      "en": "The 'Ghost Squadron' concept involves a manned aircraft (AMCA or Tejas Mk2) acting as a battlefield HQ, directing groups of autonomous drones. Each Ghatak UCAV will be supported by two 'loyal wingman' drones. The Ghatak will handle high-risk SEAD/DEAD missions, while the wingmen provide protection and ISR data to the pilot, who remains outside the high-threat zone.",
+      "he": "קונספט ה-'Ghost Squadron' כולל מטוס מאויש (AMCA או Tejas Mk2) המשמש כמפקדה אווירית ומנחה קבוצות של כטב״מים אוטונומיים. כל כטב״ם Ghatak ייתמך על ידי שני כטב״מי ליווי קרבי. ה-Ghatak יבצע משימות SEAD/DEAD בסיכון גבוה, בעוד כטב״מי הליווי יספקו הגנה ונתוני מודיעין (ISR) לטייס, שיישאר מחוץ לאזור האיום הגבוה."
+     },
+     "figs": {
+      "en": "60-80 Ghatak UCAVs (initial), up to 150 total requirement.",
+      "he": "60-80 כטב״מי Ghatak (ראשוני), דרישה כוללת של עד 150 יחידות.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "DRDO/ADE",
+      "item": "Ghatak UCAV & MUM-T Framework"
+     },
+     "why": {
+      "en": "Formalizes India's transition toward autonomous air warfare and reduces pilot exposure in contested environments.",
+      "he": "ממסד את המעבר של הודו לעבר לוחמה אווירית אוטונומית ומפחית את חשיפת הטייסים בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "India is a major partner for Israeli aerospace tech; this doctrine creates opportunities for Israeli AI and data-link integration.",
+      "he": "הודו היא שותפה מרכזית לטכנולוגיה אווירית ישראלית; דוקטרינה זו מייצרת הזדמנויות לשילוב מערכות בינה מלאכותית ועורקי נתונים ישראליים."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-manned-unmanned-teaming-ghost-squadron-2035"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/2be850f0-2678-45ca-85b0-834fb2ad98cc.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5839,
+      "lng": 77.4258,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Research Aircraft",
+     "typeHe": "מטוסי מחקר",
+     "h": {
+      "en": "NASA Requests SR-71 Blackbird Components from Museums for Potential Revival",
+      "he": "נאס״א מבקשת רכיבי SR-71 Blackbird ממוזיאונים לצורך החייאה פוטנציאלית."
+     },
+     "s": {
+      "en": "NASA is coordinating with the National Museum of the USAF to identify and evaluate SR-71 components and ground support equipment for a potential research project.",
+      "he": "נאס״א מתאמת עם המוזיאון הלאומי של חיל האוויר האמריקאי זיהוי והערכה של רכיבי SR-71 וציוד תמיכה קרקעי עבור פרויקט מחקר פוטנציאלי."
+     },
+     "what": {
+      "en": "Official confirmation from the National Museum of the U.S. Air Force indicates NASA is seeking specific parts from museum-grade Blackbirds, hinting at a revival of the platform for high-speed flight testing or atmospheric research.",
+      "he": "אישור רשמי מהמוזיאון הלאומי של חיל האוויר האמריקאי מעיד על כך שנאס״א מחפשת חלקים ספציפיים ממטוסי Blackbird המוצגים במוזיאונים, מה שמרמז על החייאת הפלטפורמה לניסויי טיסה במהירות גבוהה או למחקר אטמוספרי."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": "None disclosed",
+      "buyer": "NASA",
+      "seller": "National Museum of the USAF",
+      "item": "SR-71 Components"
+     },
+     "why": {
+      "en": "Suggests a gap in current high-speed testbeds that the legacy SR-71 platform may still uniquely fill.",
+      "he": "מרמז על פער בפלטפורמות ניסוי נוכחיות למהירות גבוהה, שפלטפורמת ה-SR-71 הוותיקה עשויה עדיין למלא באופן ייחודי."
+     },
+     "israel": {
+      "en": "Technical interest in high-speed/hypersonic flight research benchmarks.",
+      "he": "עניין טכני במדדי מחקר של טיסה במהירות גבוהה/היפר-סונית."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request"
+      },
+      {
+       "t": "Aviation_Intel (X)",
+       "u": "https://x.com/Aviation_Intel/status/2136126481445376038"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.9229,
+      "lng": -77.0124,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1800__b5",
+       "name_en": "SR-71 Components",
+       "name_he": "SR-71 Components (מטוסי מחקר)",
+       "manufacturer": "National Museum of the USAF",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Hypersonic Weapons",
+     "typeHe": "נשק היפר-סוני",
+     "h": {
+      "en": "Japan Deploys First Type 25 High-Speed Gliding Projectile (25HGP) for Operational Service",
+      "he": "יפן פורסת מבצעית לראשונה את הקליע הגליש המהיר (HGP) מדגם Type 25."
+     },
+     "s": {
+      "en": "The Japan Ground Self-Defense Force (JGSDF) completed the first full operational deployment of the 25HGP hypersonic glide vehicle at Kamifurano, Hokkaido, on December 11, 2026.",
+      "he": "כוחות היבשה של צבא יפן (JGSDF) השלימו ב-11 בדצמבר 2026 את הפריסה המבצעית המלאה הראשונה של הטיל ההיפר-סוני מדגם 25HGP בבסיס קמיפוראנו שבהוקאידו."
+     },
+     "what": {
+      "en": "The Type 25 High-Speed Gliding Projectile (25HGP) is a surface-to-ship and surface-to-surface hypersonic weapon designed to strike adversary bases or naval platforms participating in a blockade or attack. The deployment follows the establishment of a dedicated unit at Camp Kengun in March 2026. The system utilizes a mobile launcher, unveiled in October 2026, capable of rapid repositioning to enhance survivability. This deployment is a direct implementation of Japan's 2022 National Security Strategy, which authorizes counterstrike capabilities against imminent threats.",
+      "he": "הקליע הגליש המהיר Type 25 (25HGP) הוא אמצעי לחימה היפר-סוני מסוג קרקע-ים וקרקע-קרקע, המיועד לתקיפת בסיסי אויב או פלטפורמות ימיות המשתתפות במצור או במתקפה. הפריסה בוצעה בהמשך להקמת יחידה ייעודית במחנה קנגון במרץ 2026. המערכת עושה שימוש במשגר נייד, שנחשף באוקטובר 2026, המסוגל לשנות מיקום במהירות כדי לשפר את שרידותו. פריסה זו מהווה יישום ישיר של אסטרטגיית הביטחון הלאומי של יפן משנת 2022, המאשרת פיתוח יכולות תקיפת-נגד מול איומים מיידיים."
+     },
+     "figs": {
+      "en": "First operational unit established March 31, 2026; Deployment completed December 11, 2026; Platform: Mobile Launcher.",
+      "he": "הקמת יחידה מבצעית ראשונה ב-31 במרץ 2026; השלמת פריסה ב-11 בדצמבר 2026; פלטפורמה: משגר נייד.",
+      "val": null,
+      "buyer": "Japan Ground Self-Defense Force (JGSDF)",
+      "seller": "Japanese Defense Industry (ATLA)",
+      "item": "Type 25 High-Speed Gliding Projectile (25HGP)"
+     },
+     "why": {
+      "en": "This marks Japan's transition from a purely defensive posture to possessing credible hypersonic counterstrike capabilities to deter regional adversaries, specifically addressing increased PLA naval and air activity.",
+      "he": "מהלך זה מסמן את המעבר של יפן מעמדה הגנתית בלבד להחזקת יכולות תקיפת-נגד היפר-סוניות אמינות להרתעת יריבים אזוריים, תוך מתן מענה ספציפי לפעילות הגוברת של צבא השחרור העממי (PLA) בזירות הים והאוויר."
+     },
+     "israel": {
+      "en": "The operationalization of hypersonic glide vehicles (HGVs) by a major Western ally provides a technical and doctrinal benchmark for Israel's own long-range precision strike and missile defense developments.",
+      "he": "הפיכתם של כלי טיס גלישים היפר-סוניים (HGV) למבצעיים בידי בעלת ברית מערבית מרכזית מספקת אמת מידה טכנית ודוקטרינרית עבור פיתוחי התקיפה המדויקת לטווח ארוך ומערכות ההגנה מפני טילים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/24/japan-25hgp-hypersonic-first-operational-deployment"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2026/12/Japan_HVGP_test_ATLA-e1774617289482-1536x866-1.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 35.6684,
+      "lng": 139.6224,
+      "label_en": "Japan (ATLA / Tokyo)",
+      "label_he": "יפן (ATLA / טוקיו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1800__c1",
+       "name_en": "Type 25 High-Speed Gliding Projectile (25HGP)",
+       "name_he": "Type 25 High-Speed Gliding Projectile (25HGP) (נשק היפר-סוני)",
+       "manufacturer": "Japanese Defense Industry (ATLA)",
+       "country": "JP",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "First operational unit established March 31, 2026; Deployment completed December 11, 2026; Platform: Mobile Launcher.",
+       "specs_he": "הקמת יחידה מבצעית ראשונה ב-31 במרץ 2026; השלמת פריסה ב-11 בדצמבר 2026; פלטפורמה: משגר נייד."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-24-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/Heimdall_-11-238x178.webp",
+     "outlet": "UK Defence Journal",
+     "caption_en": "STARK to Establish Tactical Electronic Warfare Center in Germany",
+     "caption_he": "חברת STARK תקים מרכז לוחמה אלקטרונית טקטי בגרמניה",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Uncrewed aerial vehicle (drone) in flight over a snowy landscape",
+     "context_reason": "The image depicts an uncrewed aerial platform, which is directly relevant to the story regarding the development of tactical EW systems for drones.",
+     "dimensions": "238x178",
+     "local_src": "img/2026-12-24-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/bangladesh-prime-minister-tarique-rahman-led-inset-government-is-all-set-to-buy-chinese-j-10ce-fig-274043237-16x9_0.webp",
+     "outlet": "IDRW",
+     "caption_en": "Bangladesh Places orders for 20 J-10CE with China",
+     "caption_he": "בנגלדש חתמה על עסקה בשווי 2.3 מיליארד דולר לרכישת 20 מטוסי קרב סיניים מסוג J-10CE",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Chinese J-10CE fighter aircraft on display with armaments",
+     "context_reason": "The image features the specific military aircraft mentioned in the headline, which is appropriate for illustrating a defense procurement story.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-24-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-Fury-and-Vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-Emerald-Flag-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The head of the U.S. Air Force has used an F-15EX fighter to order a YFQ-44 Fury drone to fire an AIM-120 air-to-air missile at a live target, the first time the drone has done so. Gen. Ken Wilsbach, the Air Force chief of staff, flew the F-15EX during the Emerald Flag test event at Eglin Air Force Base in Florida.",
+     "caption_he": "תוכנת ה-Hivemind של Shield AI ביצעה שיגור ראשון של טיל AIM-120 מכלי טיס קרבי שיתופי (CCA)",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US Air Force F-15EX fighter jet flying in formation with a YFQ-44 Fury drone",
+     "context_reason": "The image directly depicts the specific aircraft mentioned in the story (F-15EX and YFQ-44 Fury) participating in a flight test, which is highly relevant to the context of the Emerald Flag exercise.",
+     "dimensions": "1200x857",
+     "local_src": "img/2026-12-24-1800/B2.jpg"
+    },
+    "B3": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2024/12/air-force-j-20.webp",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "J-20 fighter becomes the heart of China's kill web with tripled radar range",
+     "caption_he": "סין משדרגת את מטוס החמקן J-20: שילוש טווח המכ״ם ושילוב בינה מלאכותית.",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chengdu J-20 stealth fighter aircraft",
+     "context_reason": "The image depicts the J-20 stealth fighter, which is the exact subject of the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-24-1800/B3.jpg"
+    },
+    "B4": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/2be850f0-2678-45ca-85b0-834fb2ad98cc.jpg",
+     "outlet": "IDRW",
+     "caption_en": "The Ghost Squadron: How Manned-Unmanned Teaming Will Rewrite IAF Doctrine by 2035",
+     "caption_he": "חיל האוויר ההודי מתווה את דוקטרינת ה-'Ghost Squadron' לצוותי מאויש-בלתי מאויש עד 2035.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Digital illustration of Indian Air Force manned fighter jets operating in a Manned-Unmanned Teaming (MUM-T) formation with UCAVs",
+     "context_reason": "The image is a thematic illustration directly depicting the concept of Manned-Unmanned Teaming (MUM-T) involving Indian Air Force assets, which aligns perfectly with the article's subject matter.",
+     "dimensions": "1024x559",
+     "local_src": "img/2026-12-24-1800/B4.jpg"
+    },
+    "B5": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow",
+     "caption_he": "נאס״א מבקשת רכיבי SR-71 Blackbird ממוזיאונים לצורך החייאה פוטנציאלית.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "SR-71 Blackbird aircraft on display in a museum",
+     "context_reason": "The image shows an SR-71 Blackbird in a museum setting, which directly aligns with the story about NASA sourcing components from museum collections.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-24-1800/B5.jpg"
+    },
+    "C1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2026/12/Japan_HVGP_test_ATLA-e1774617289482-1536x866-1.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "Japan’s 25HGP hypersonic projectile begins its first operational deployment",
+     "caption_he": "יפן פורסת מבצעית לראשונה את הקליע הגליש המהיר (HGP) מדגם Type 25.",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Hypersonic glide vehicle test launch",
+     "context_reason": "The image depicts a missile launch consistent with the development and testing of Japan's hypersonic glide vehicle technology, making it highly relevant to the story.",
+     "dimensions": "1536x866",
+     "local_src": "img/2026-12-24-1800/C1.jpg"
+    }
+   }
   },
   "2026-12-24-1400": {
    "date": "2026-12-24",
