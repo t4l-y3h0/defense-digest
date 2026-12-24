@@ -3,6 +3,7 @@ window.DEFENSE_BRIEF_FEED = {
  "updated_at": "2026-H2-science-deepdive",
  "dates": [
   "2026-H2-science-deepdive",
+  "2026-12-24-1400",
   "2026-12-24-1000",
   "2026-12-24-0600",
   "2026-12-24-science",
@@ -14095,6 +14096,490 @@ window.DEFENSE_BRIEF_FEED = {
    ],
    "photos": {}
   },
+  "2026-12-24-1400": {
+   "date": "2026-12-24",
+   "slot": "1400",
+   "wstart": "2026-12-24T08:03:00Z",
+   "wend": "2026-12-24T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Bangladesh has finalized a major USD 2 billion acquisition of 20 Chinese J-10CE multirole fighter jets to modernize its air force.",
+      "The U.S. Air Force reactivated the 394th Bomb Squadron at Ellsworth AFB to serve as the formal training unit for the B-21 Raider stealth bomber.",
+      "Raytheon is proposing the integration of AN/SPY-6 family radars onto Japan's Mogami-class frigates and Aegis destroyers.",
+      "Italy officially retired its specialized Tornado ECR electronic warfare and SEAD fleet after 29 years of service.",
+      "Poland has procured Vector VTOL reconnaissance drones from Quantum Systems to bolster border security against Russian airspace violations."
+     ],
+     "he": [
+      "בנגלדש חתמה על עסקה בשווי של למעלה מ-2 מיליארד דולר לרכישת 20 מטוסי קרב סיניים מדגם J-10CE, במטרה למודרניזציה של חיל האוויר שלה.",
+      "חיל האוויר של ארה״ב הקים מחדש את טייסת ההפצצה ה-394 בבסיס אלסוורת׳, שתשמש כיחידת ההדרכה הרשמית למפציץ החמקן B-21 ריידר.",
+      "חברת ריית׳און מקדמת את שילוב משפחת מכ״מי ה-AN/SPY-6 בספינות הצי היפני, לרבות בפריגטות מסדרת מוגאמי.",
+      "איטליה הוציאה משירות את מערך מטוסי הטורנדו ECR הייעודיים ללוחמה אלקטרונית ודיכוי הגנה אווירית (SEAD) לאחר 29 שנות פעילות.",
+      "פולין רכשה כטב״מי סיור מסוג Vector בעלי יכולת המראה ונחיתה אנכית (VTOL) מחברת קוונטום סיסטמס לחיזוק אבטחת הגבולות מפני חדירות רוסיות למרחב האווירי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "Raytheon Proposes SPY-6 Radar Integration for Japan's Mogami-Class Frigates",
+      "he": "ריית׳און מציעה לשלב את מכ״מי ה-SPY-6 בפריגטות מסדרת מוגאמי של יפן"
+     },
+     "s": {
+      "en": "Raytheon has revealed that its AN/SPY-6 family of radars could be integrated onto both Aegis and non-Aegis warships of the Japan Maritime Self-Defense Force (JMSDF). The proposal includes a JPY 949 million investment in local suppliers to support the integration.",
+      "he": "חברת ריית׳און חשפה כי משפחת מכ״מי ה-AN/SPY-6 שלה עשויה להשתלב הן בספינות המצוידות במערכת איג׳יס (Aegis) והן בספינות שאינן כאלה בצי היפני (JMSDF). ההצעה כוללת השקעה של 949 מיליון ין בספקים מקומיים לתמיכה בשילוב המערכות."
+     },
+     "what": {
+      "en": "The AN/SPY-6(V) family is designed to provide simultaneous defense against ballistic missiles, cruise missiles, and surface threats. Raytheon is specifically eyeing the Mogami-class frigates for potential integration, alongside existing and future Aegis destroyers. The investment in Japanese suppliers aims to strengthen the local industrial base and ensure long-term sustainment of the radar systems within Japan.",
+      "he": "משפחת ה-AN/SPY-6(V) תוכננה לספק הגנה סימולטנית מפני טילים בליסטיים, טילי שיוט ואיומים על-מימיים. ריית׳און בוחנת ספציפית את הפריגטות מסדרת מוגאמי לשילוב פוטנציאלי, לצד משחתות איג׳יס קיימות ועתידיות. ההשקעה בספקים יפניים נועדה לחזק את הבסיס התעשייתי המקומי ולהבטיח תחזוקה ארוכת טווח של מערכות המכ״ם ביפן."
+     },
+     "figs": {
+      "en": "Supplier Investment: JPY 949 Million; Radar Family: AN/SPY-6; Target Platforms: Mogami-class, Aegis Destroyers",
+      "he": "השקעה בספקים: 949 מיליון ין; משפחת מכ״ם: AN/SPY-6; פלטפורמות יעד: סדרת מוגאמי, משחתות איג׳יס",
+      "val": null,
+      "buyer": "Japan Maritime Self-Defense Force (JMSDF)",
+      "seller": "Raytheon",
+      "item": "AN/SPY-6 Radar Integration"
+     },
+     "why": {
+      "en": "Integrating SPY-6 across a wider range of Japanese vessels would significantly enhance the JMSDF's integrated air and missile defense (IAMD) network, providing superior detection ranges and sensitivity compared to legacy systems.",
+      "he": "שילוב ה-SPY-6 במגוון רחב יותר של כלי שיט יפניים ישפר משמעותית את רשת ההגנה האווירית והטילים המשולבת (IAMD) של הצי היפני, ויספק טווחי גילוי ורגישות עדיפים בהשוואה למערכות מורשת."
+     },
+     "israel": {
+      "en": "Raytheon is a key strategic partner for Israeli defense firms in missile defense (e.g., Iron Dome, David's Sling). The expansion of SPY-6 technology in the Pacific reflects global trends in high-end sensor procurement that Israeli radar manufacturers (like IAI/ELTA) monitor closely.",
+      "he": "ריית׳און היא שותפה אסטרטגית מרכזית של חברות ביטחוניות ישראליות בתחום ההגנה מטילים (למשל ב'כיפת ברזל' ו'קלע דוד'). התרחבות טכנולוגיית ה-SPY-6 באזור הפסיפי משקפת מגמות גלובליות ברכש חיישנים מתקדמים, אותן יצרניות מכ״ם ישראליות (כמו תע״א/אלתא) בוחנות מקרוב."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/mogami-ffm-jmsdf-spy-6-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 35.7842,
+      "lng": 139.7639,
+      "label_en": "Japan (ATLA / Tokyo)",
+      "label_he": "יפן (ATLA / טוקיו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1400__a1",
+       "name_en": "AN/SPY-6 Radar Integration",
+       "name_he": "AN/SPY-6 Radar Integration (מכ״ם)",
+       "manufacturer": "Raytheon",
+       "country": "JP",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Supplier Investment: JPY 949 Million; Radar Family: AN/SPY-6; Target Platforms: Mogami-class, Aegis Destroyers",
+       "specs_he": "השקעה בספקים: 949 מיליון ין; משפחת מכ״ם: AN/SPY-6; פלטפורמות יעד: סדרת מוגאמי, משחתות איג׳יס"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Indian Navy Issues RFP for SHAKTI EW System Trials on INS Betwa",
+      "he": "הצי ההודי פרסם בקשה להצעות (RFP) לניסויי מערכת הל״א SHAKTI על אח״י בטווה"
+     },
+     "s": {
+      "en": "The Indian Navy has issued a request for proposals for test and acceptance exercises for the SHAKTI electronic warfare (EW) system on board the frigate INS Betwa. The work includes harbour and sea acceptance trials (HATs/SATs) over a 180-day period.",
+      "he": "הצי ההודי פרסם בקשה להצעות לתרגילי בדיקה וקבלה עבור מערכת הלוחמה האלקטרונית (ל״א) SHAKTI המותקנת על הפריגטה אח״י בטווה (INS Betwa). העבודה כוללת ניסויי קבלה בנמל ובים (HATs/SATs) לאורך תקופה של 180 יום."
+     },
+     "what": {
+      "en": "The RFP, issued by the Naval Dockyard Mumbai, covers four categories: System Test and Work-up (STW), Harbour Acceptance Trials (HATs), Sea Acceptance Trials (SATs), and system interface work. The SHAKTI EW system is an indigenous Indian development designed to enhance the electronic defense capabilities of naval platforms against modern threats.",
+      "he": "ה-RFP, שפורסם על ידי מספנת הצי במומבאי, מכסה ארבע קטגוריות: בדיקת מערכת והכנה (STW), ניסויי קבלה בנמל (HATs), ניסויי קבלה בים (SATs) ועבודות ממשק מערכת. מערכת הל״א SHAKTI היא פיתוח הודי עצמי שנועד לשפר את יכולות ההגנה האלקטרונית של פלטפורמות ימיות מפני איומים מודרניים."
+     },
+     "figs": {
+      "en": "Trial Duration: 180 days; RFP Date: Dec 16, 2026; Platform: INS Betwa",
+      "he": "משך הניסויים: 180 יום; תאריך ה-RFP: 16 בדצמבר 2026; פלטפורמה: אח״י בטווה",
+      "val": null,
+      "buyer": "Indian Navy",
+      "seller": "Indigenous (DRDO/BEL)",
+      "item": "SHAKTI EW System Trials"
+     },
+     "why": {
+      "en": "These trials are essential for validating the integration of indigenous EW suites into the Indian Navy's frontline combatants, reducing reliance on foreign electronic warfare technology.",
+      "he": "ניסויים אלו חיוניים לתיקוף השילוב של חליפות ל״א מתוצרת עצמית בכלי השיט הקדמיים של הצי ההודי, תוך הפחתת התלות בטכנולוגיית לוחמה אלקטרונית זרה."
+     },
+     "israel": {
+      "en": "India is a major strategic partner for Israeli defense technology; the development of indigenous EW capabilities like SHAKTI may impact future export opportunities for Israeli EW specialists like Elbit and Rafael.",
+      "he": "הודו היא שותפה אסטרטגית מרכזית לטכנולוגיה ביטחונית ישראלית; פיתוח יכולות ל״א עצמיות כמו SHAKTI עשוי להשפיע על הזדמנויות ייצוא עתידיות עבור חברות ל״א ישראליות כמו אלביט ורפאל."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/navy-tender-shakti-ew-trials-ins-betwa"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-23T105712.651.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.4517,
+      "lng": 77.041,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1400__a2",
+       "name_en": "SHAKTI EW System Trials",
+       "name_he": "SHAKTI EW System Trials (לוחמה אלקטרונית)",
+       "manufacturer": "Indigenous (DRDO/BEL)",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Trial Duration: 180 days; RFP Date: Dec 16, 2026; Platform: INS Betwa",
+       "specs_he": "משך הניסויים: 180 יום; תאריך ה-RFP: 16 בדצמבר 2026; פלטפורמה: אח״י בטווה"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Platforms",
+     "typeHe": "פלטפורמות אוויריות",
+     "h": {
+      "en": "USAF Reactivates 394th Bomb Squadron as B-21 Raider Formal Training Unit",
+      "he": "חיל האוויר האמריקאי מקים מחדש את טייסת 394 כיחידת ההדרכה למפציצי B-21 ריידר"
+     },
+     "s": {
+      "en": "The U.S. Air Force reactivated the 394th Bomb Squadron at Ellsworth AFB on December 11 to establish the training foundation for the B-21 Raider stealth bomber. The unit will set technical standards and expertise for future 6th-generation bomber crews.",
+      "he": "חיל האוויר של ארה״ב הקים מחדש את טייסת ההפצצה ה-394 בבסיס אלסוורת׳ ב-11 בדצמבר, במטרה להוות את תשתית ההדרכה למפציץ החמקן B-21 ריידר. היחידה תקבע את הסטנדרטים הטכניים והמבצעיים עבור צוותי המפציץ מהדור השישי."
+     },
+     "what": {
+      "en": "The 394th Bomb Squadron, which previously operated B-17s, has been designated as the focal point for B-21 combat power foundation. Ellsworth AFB will serve as the first main operating base and home to the formal training unit (FTU). Pilots and maintainers have been integrated into the program since its inception to shape capability and maintainability requirements. The B-21 is designed as a long-range penetrating strike aircraft capable of both conventional and nuclear missions in high-threat environments.",
+      "he": "טייסת ההפצצה ה-394, שהפעילה בעבר מטוסי B-17, הוגדרה כמרכז להקמת כוח הלחימה של ה-B-21. בסיס אלסוורת׳ ישמש כבסיס המבצעי הראשון וכביתה של יחידת ההדרכה הרשמית (FTU). טייסים ואנשי תחזוקה שולבו בתוכנית מראשיתה כדי לעצב את דרישות היכולת והתחזוקה. ה-B-21 תוכנן כמטוס תקיפה חודר לטווח ארוך המסוגל לבצע משימות קונבנציונליות וגרעיניות בסביבות מאוימות מאוד."
+     },
+     "figs": {
+      "en": "1st Main Operating Base: Ellsworth AFB; Squadron Reactivation: Dec 11, 2026; Aircraft Gen: 6th Generation",
+      "he": "בסיס מבצעי ראשון: אלסוורת׳; הקמת הטייסת מחדש: 11 בדצמבר 2026; דור המטוס: דור שישי",
+      "val": null,
+      "buyer": "US Air Force",
+      "seller": "Northrop Grumman",
+      "item": "B-21 Raider Training Infrastructure"
+     },
+     "why": {
+      "en": "Establishing a formal training unit is a critical milestone toward achieving Initial Operational Capability (IOC) for the B-21, ensuring the organizational structure is ready as airframes are delivered.",
+      "he": "הקמת יחידת הדרכה רשמית היא אבן דרך קריטית לקראת השגת כשירות מבצעית ראשונית (IOC) עבור ה-B-21, המבטיחה שהמבנה הארגוני יהיה ערוך לקראת מסירת המטוסים."
+     },
+     "israel": {
+      "en": "Progress in the strategic bomber program of Israel's key ally strengthens the global deterrence and strike capability of the USAF, which is vital for regional stability.",
+      "he": "התקדמות בתוכנית המפציץ האסטרטגי של בעלת הברית המרכזית של ישראל מחזקת את יכולת ההרתעה והתקיפה הגלובלית של חיל האוויר האמריקאי (USAF), דבר החיוני ליציבות האזורית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-builds-training-foundation-for-b-21-raider-stealth-bomber-with-reactivated-394th-squadron"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/24/us-bomb-squadron-b-21"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/U.S.-Air-Force-says-it-plans-2-billion-in-infrastructure-investment-for-B-21-Raider-stealth-bombers-at-Dyess.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.9172,
+      "lng": -77.1172,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1400__b1",
+       "name_en": "B-21 Raider Training Infrastructure",
+       "name_he": "B-21 Raider Training Infrastructure (פלטפורמות אוויריות)",
+       "manufacturer": "Northrop Grumman",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "1st Main Operating Base: Ellsworth AFB; Squadron Reactivation: Dec 11, 2026; Aircraft Gen: 6th Generation",
+       "specs_he": "בסיס מבצעי ראשון: אלסוורת׳; הקמת הטייסת מחדש: 11 בדצמבר 2026; דור המטוס: דור שישי"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Italy Retires Tornado ECR Fleet After 29 Years of SEAD Operations",
+      "he": "איטליה מוציאה משירות את צי מטוסי הטורנדו ECR לאחר 29 שנות פעילות במשימות SEAD"
+     },
+     "s": {
+      "en": "The Italian Air Force has retired its specialized Tornado ECR (Electronic Combat Reconnaissance) aircraft, which were designed for suppressing enemy air defenses (SEAD). The last two operational jets flew to Cameri Air Base on December 16 for decommissioning.",
+      "he": "חיל האוויר האיטלקי הוציא משירות את מטוסי הטורנדו ECR הייעודיים, שתוכננו לדיכוי הגנה אווירית של האויב (SEAD). שני המטוסים המבצעיים האחרונים נחתו בבסיס קאמרי ב-16 בדצמבר לצורך גריטתם."
+     },
+     "what": {
+      "en": "The Tornado ECR variant served for nearly 29 years, participating in NATO operations in Kosovo and Libya using AGM-88 HARM anti-radar missiles. Italy plans to transition these specialized electronic warfare missions to its fleet of fifth-generation F-35A Lightning II fighters, although it currently lacks a direct specialized EW replacement airframe.",
+      "he": "גרסת הטורנדו ECR שירתה כמעט 29 שנים והשתתפה במבצעי נאט״ו בקוסובו ובלוב תוך שימוש בטילי AGM-88 HARM נגד מכ״ם. איטליה מתכננת להעביר את משימות הלוחמה האלקטרונית הייעודיות הללו לצי מטוסי ה-F-35A מהדור החמישי, אף שכרגע חסר לה מטוס ייעודי מחליף ללוחמה אלקטרונית."
+     },
+     "figs": {
+      "en": "Service Duration: 29 years; Last Flight: Dec 16, 2026; Primary Weapon: AGM-88 HARM",
+      "he": "משך שירות: 29 שנים; טיסה אחרונה: 16 בדצמבר 2026; חימוש עיקרי: AGM-88 HARM",
+      "val": null,
+      "buyer": null,
+      "seller": null,
+      "item": "Tornado ECR Retirement"
+     },
+     "why": {
+      "en": "The retirement marks the end of a dedicated SEAD capability for Italy, shifting the burden of electronic intelligence and suppression to multirole stealth platforms.",
+      "he": "הפרישה מסמלת את סיום יכולת ה-SEAD הייעודית של איטליה, תוך העברת נטל המודיעין האלקטרוני והדיכוי לפלטפורמות חמקן רב-משימתיות."
+     },
+     "israel": {
+      "en": "The transition from legacy specialized EW platforms to integrated 5th-gen capabilities is a trend mirrored by the Israeli Air Force's adoption of the F-35I 'Adir'.",
+      "he": "המעבר מפלטפורמות ל״א ייעודיות ותיקות ליכולות משולבות בדור 5 הוא מגמה המקבילה לאימוץ ה-F-35I 'אדיר' על ידי חיל האוויר הישראלי."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/after-29-years-of-service-italy-has-retired-its-tornado-ecr-aircraft-designed-for-air-defense-suppression"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/qUq3Ax5aFIRkpkR2/i/1200x675/p/a/64/acf289e4b541000691dec3b2739ca64a.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 41.9962,
+      "lng": 12.6383,
+      "label_en": "Italy (Rome / Leonardo)",
+      "label_he": "איטליה (רומא / לאונרדו)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IT",
+     "countryHe": "איטליה",
+     "type": "Frigate",
+     "typeHe": "פריגטה",
+     "h": {
+      "en": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
+      "he": "פינקנטיירי הניחה את השדרית לפריגטת ה-FREMM EVO השנייה של הצי האיטלקי"
+     },
+     "s": {
+      "en": "Fincantieri has officially started construction on the second next-generation FREMM EVO frigate at the Riva Trigoso shipyard, with delivery expected in June 2030.",
+      "he": "חברת פינקנטיירי החלה רשמית בבניית פריגטת ה-FREMM EVO השנייה מהדור הבא במספנת ריבה טריגוסו; מסירת הספינה צפויה ביוני 2030."
+     },
+     "what": {
+      "en": "The FREMM EVO (Evolution) represents an upgraded variant of the Bergamini-class frigates. These vessels feature enhanced dual-band radar systems, improved electronic warfare suites, and optimized propulsion for reduced acoustic signatures. The keel-laying ceremony marks the formal start of hull assembly for the second of two currently ordered EVO-standard ships.",
+      "he": "גרסת ה-FREMM EVO מהווה שדרוג לפריגטות מסדרת ברגמיני (Bergamini). ספינות אלו מצוידות במערכות מכ״ם דו-פס (Dual-band) משופרות, חליפות לוחמה אלקטרונית (ל״א) מתקדמות ומערכות הנעה מותאמות להפחתת חתימה אקוסטית. טקס הנחת השדרית מסמן את תחילת הרכבת גוף הספינה השנייה מתוך שתיים שהוזמנו בתקן ה-EVO."
+     },
+     "figs": {
+      "en": "Delivery Date: June 2030; Shipyard: Riva Trigoso; Quantity: 2 ships in class.",
+      "he": "תאריך מסירה: יוני 2030; מספנה: ריבה טריגוסו; כמות: 2 ספינות בסדרה.",
+      "val": null,
+      "buyer": "Italian Navy",
+      "seller": "Fincantieri",
+      "item": "FREMM EVO Frigate"
+     },
+     "why": {
+      "en": "The FREMM EVO program ensures the Italian Navy maintains technological parity in the Mediterranean, focusing on multi-mission capabilities including anti-submarine and anti-air warfare.",
+      "he": "תוכנית ה-FREMM EVO מבטיחה כי הצי האיטלקי ישמור על עליונות טכנולוגית בים התיכון, תוך התמקדות ביכולות רב-משימתיות הכוללות לוחמה נגד צוללות והגנה אווירית."
+     },
+     "israel": {
+      "en": "The evolution of European frigate designs, particularly in sensor integration and EW, provides a benchmark for the Israeli Navy's future surface fleet requirements and regional maritime cooperation.",
+      "he": "התפתחות תכנוני הפריגטות האירופיות, בדגש על שילוב חיישנים ול״א, מהווה אמת מידה לדרישות העתידיות של צי השטח של חיל הים הישראלי ולשיתוף פעולה ימי אזורי."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate"
+      },
+      {
+       "t": "X (Naval News)",
+       "u": "https://x.com/navalnewscom/status/2136045059308982712"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/FREMM-EVO-AAW-ASW.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 42.123,
+      "lng": 12.5492,
+      "label_en": "Italy (Rome / Leonardo)",
+      "label_he": "איטליה (רומא / לאונרדו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1400__d1",
+       "name_en": "FREMM EVO Frigate",
+       "name_he": "FREMM EVO Frigate (פריגטה)",
+       "manufacturer": "Fincantieri",
+       "country": "IT",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Delivery Date: June 2030; Shipyard: Riva Trigoso; Quantity: 2 ships in class.",
+       "specs_he": "תאריך מסירה: יוני 2030; מספנה: ריבה טריגוסו; כמות: 2 ספינות בסדרה."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-24-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/mogami-ffm-jmsdf-spy-6-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Raytheon Proposes SPY-6 Radar Integration for Japan's Mogami-Class Frigates",
+     "caption_he": "ריית׳און מציעה לשלב את מכ״מי ה-SPY-6 בפריגטות מסדרת מוגאמי של יפן",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "JMSDF Mogami-class frigate at sea",
+     "context_reason": "The image depicts a Mogami-class frigate, which is the specific subject of the Raytheon radar integration proposal discussed in the article.",
+     "dimensions": "1600x1141",
+     "local_src": "img/2026-12-24-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-23T105712.651.jpg",
+     "outlet": "IDRW",
+     "caption_en": "INS Betwa to Undergo SHAKTI Electronic Warfare Trials",
+     "caption_he": "הצי ההודי פרסם בקשה להצעות (RFP) לניסויי מערכת הל״א SHAKTI על אח״י בטווה",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Indian Navy Brahmaputra-class frigate",
+     "context_reason": "The image shows an Indian Navy frigate, which is the correct class of vessel for the INS Betwa mentioned in the article.",
+     "dimensions": "602x445",
+     "local_src": "img/2026-12-24-1400/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/U.S.-Air-Force-says-it-plans-2-billion-in-infrastructure-investment-for-B-21-Raider-stealth-bombers-at-Dyess.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Dyess Air Force Base in Texas is preparing for approximately $2 billion in infrastructure investments to support the arrival of the B-21 Raider stealth bomber, the U.S. Air Force said. Officials outlined the plans at an October 8 summit in Abilene, where construction capacity, workforce availability and the need to maintain current combat readiness shaped discussions.",
+     "caption_he": "חיל האוויר האמריקאי מקים מחדש את טייסת 394 כיחידת ההדרכה למפציצי B-21 ריידר",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "B-21 Raider stealth bomber at its unveiling ceremony",
+     "context_reason": "The image depicts the B-21 Raider, which is the central subject of the story, despite the caption referencing a different base infrastructure project.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-24-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://s.militarnyi.com/qUq3Ax5aFIRkpkR2/i/1200x675/p/a/64/acf289e4b541000691dec3b2739ca64a.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "After 29 Years of Service, Italy Has Retired Its Tornado ECR Aircraft, Designed for Air Defense Suppression",
+     "caption_he": "איטליה מוציאה משירות את צי מטוסי הטורנדו ECR לאחר 29 שנות פעילות במשימות SEAD",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Italian Air Force Panavia Tornado ECR aircraft on the tarmac",
+     "context_reason": "The image clearly depicts a Panavia Tornado ECR aircraft, which is the exact subject of the news story regarding the Italian Air Force's fleet retirement.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-24-1400/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/FREMM-EVO-AAW-ASW.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Rendering of the FREMM EVO frigate underway. Screencapture from Fincantieri video.",
+     "caption_he": "פינקנטיירי הניחה את השדרית לפריגטת ה-FREMM EVO השנייה של הצי האיטלקי",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Digital rendering of a FREMM EVO frigate",
+     "context_reason": "The image is a direct visual representation of the specific naval vessel discussed in the article.",
+     "dimensions": "1128x607",
+     "local_src": "img/2026-12-24-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-24-1000": {
    "date": "2026-12-24",
    "slot": "1000",
@@ -20720,6 +21205,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "AeroTime",
        "u": "https://www.aerotime.aero/articles/fp-7-ballistic-missile-hits-russian-target-in-first-100-effective-strike"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42602"
       }
      ],
      "note": {
@@ -20728,9 +21217,10 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797930151-806.png",
      "photo_outlet": "Ukrinform",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-22-2200"
+      "2026-12-22-2200",
+      "2026-12-24-1400"
      ],
      "_all_countries": [
       "ua"
@@ -20748,6 +21238,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Defence24 EN",
        "edition": "2026-12-22-2200"
+      },
+      {
+       "h": {
+        "en": "Ukraine Claims First Combat Strike with Domestically Developed FP-7 Ballistic Missile",
+        "he": "אוקראינה מדווחת על תקיפה מבצעית ראשונה באמצעות הטיל הבליסטי המקומי FP-7"
+       },
+       "t": "Defense Mirror",
+       "edition": "2026-12-24-1400"
       }
      ],
      "geo": {
@@ -41577,12 +42075,12 @@ window.DEFENSE_BRIEF_FEED = {
      "type": "UAV",
      "typeHe": "כטב״ם",
      "h": {
-      "en": "Country Focus (Germany): Poland Procures Vector AI Reconnaissance Drones from Quantum Systems",
-      "he": "מיקוד מדינה (גרמניה): פולין רוכשת כטב״מי איסוף מודיעין מסוג Vector AI מחברת Quantum Systems"
+      "en": "Poland Procures Vector VTOL Reconnaissance Drones from Quantum Systems",
+      "he": "פולין רוכשת כטב״מי סיור מסוג Vector מחברת קוונטום סיסטמס"
      },
      "s": {
-      "en": "The Polish Armament Agency has signed a contract with Germany's Quantum Systems for the delivery of Vector AI vertical take-off and landing (VTOL) drones.",
-      "he": "סוכנות החימוש הפולנית חתמה על חוזה עם חברת Quantum Systems הגרמנית לאספקת כטב״מי Vector AI בעלי יכולת המראה ונחיתה אנכית (VTOL)."
+      "en": "Poland has signed a contract to acquire Vector reconnaissance drones from Germany's Quantum Systems to enhance border security and surveillance. The deal includes training, support, and MOSAIC UXS mission planning software.",
+      "he": "פולין חתמה על חוזה לרכישת כטב״מי סיור מסוג Vector מחברת קוונטום סיסטמס הגרמנית לחיזוק אבטחת הגבולות והתצפית. העסקה כוללת הדרכה, תמיכה ותוכנת תכנון משימות MOSAIC UXS."
      },
      "what": {
       "en": "The Polish Ministry of Defense confirmed the procurement of the Vector AI system to bolster tactical reconnaissance. The Vector AI is known for its modular design, allowing it to be reconfigured as the Scorpion multicopter, and features advanced AI-driven edge processing for target detection and tracking.",
@@ -41608,6 +42106,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Hartpunkt",
        "u": "https://www.hartpunkt.de/vector-ai-polen-beschafft-deutsche-aufklaerungsdrohnen/"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/poland-buys-vector-reconnaissance-drones-used-in-ukraine"
       }
      ],
      "geo": {
@@ -41633,7 +42135,19 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/12/VECTOR-AI-Aufklaerungsdrohne-Polen_Bild_Agencja-Uzbrojenia.jpg",
-     "photo_outlet": "Hartpunkt"
+     "photo_outlet": "Hartpunkt",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-24-1400"
+     ],
+     "_all_countries": [
+      "pl"
+     ],
+     "_merged_facts": [
+      "The Polish Armament Agency has signed a contract with Germany's Quantum Systems for the delivery of Vector AI vertical take-off and landing (VTOL) drones.",
+      "Poland has signed a contract to acquire Vector reconnaissance drones from Germany's Quantum Systems to enhance border security and surveillance. The deal includes training, support, and MOSAIC UXS mission planning software.",
+      "The Vector is a fixed-wing VTOL drone that has been extensively used in Ukraine, completing over 20,000 missions annually. It features day and night surveillance cameras and can be integrated into existing command and control systems. The procurement is a resp"
+     ]
     },
     {
      "id": "B2",
@@ -63846,6 +64360,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://defence-industry.eu/lockheed-martin-says-quadstar-beats-legacy-stinger-in-accuracy-and-cost-after-first-guided-flight-test/"
       },
       {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/rocket-lab-to-launch-lockheed-missile-defence-test"
+      },
+      {
        "t": "Army Recognition",
        "u": "https://www.armyrecognition.com/news/army-news/2026/lockheeds-quadstar-guided-flight-test-advances-u-s-army-next-generation-short-range-interceptor"
       },
@@ -63890,7 +64408,7 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-11-0100",
       "2026-12-11"
@@ -63909,7 +64427,7 @@ window.DEFENSE_BRIEF_FEED = {
         "en": "Lockheed Martin Prepares New Kill Vehicle Flight Test",
         "he": "לוקהיד מרטין נערכת לניסוי טיסה של רכב השמדה (Kill Vehicle) חדש"
        },
-       "t": "NatSecLedger",
+       "t": "UK Defence Journal",
        "edition": "2026-12-11-0100"
       },
       {
