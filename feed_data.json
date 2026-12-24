@@ -1,7 +1,9 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-23-science",
+ "updated_at": "2026-H2-science-deepdive",
  "dates": [
+  "2026-H2-science-deepdive",
+  "2026-12-24-0600",
   "2026-12-23-2200",
   "2026-12-23-1800",
   "2026-12-23-1400",
@@ -13609,6 +13611,805 @@
   }
  ],
  "digests": {
+  "2026-H2-science-deepdive": {
+   "title": "H2 2026 Frontier Science & Deep-Tech Deep Dive (June–December 2026)",
+   "generated_at": "2026-12-23T21:15:00Z",
+   "window": "2026-06-23..2026-12-23",
+   "header": "🔬 *Defense Tech Pulse — סקירה מיוחדת: 10 פריצות הדרך הגדולות של חצי השנה האחרונה (יוני–דצמבר 2026)*\nחידושים מובילים ומאומתים במדע וטכנולוגיה עמוקה (TRL 3–8) בכל 10 התחומים שבחרת — בנפרד מהסקירה היומית:",
+   "footer": "לשונית מדע עמוק באפליקציה: https://t4l-y3h0.github.io/defense-digest/#science\nט.י בשימוש ב-Antigravity",
+   "items": [
+    {
+     "id": "S1",
+     "pillar": "subsea_maritime",
+     "pillar_he": "אקוסטיקה תת-ימית, סונאר ואוטונומיה ימית",
+     "emoji": "🌊",
+     "date": "2026-07-23",
+     "trl": "TRL 6-7",
+     "domains": [
+      "naval"
+     ],
+     "source": "Anduril / Ultra Maritime (US Navy Lanternfish 2026)",
+     "url": "https://www.anduril.com/news/anduril-tracks-underwater-threats-at-us-navy-lanternfish-exercise",
+     "img_url": "https://cdn.sanity.io/images/61nocsj5/production/6efebb3ef3832700ebe4e50ec8af017506e15717-8608x6456.jpg?rect=0,969,8608,4519&w=1200&h=630&fit=min&auto=format",
+     "h": {
+      "he": "שרשרת גילוי ומעקב אקוסטית אוטונומית נגד צוללות וכלי שיט תת-ימיים (UUV) בתרגיל Lanternfish 2026",
+      "en": "Ultra Maritime Sea Spear & Anduril Seabed Sentry Validate Autonomous Counter-UUV Acoustic Kill Chain at Lanternfish 2026"
+     },
+     "discovery": {
+      "he": "בניסוי הצי האמריקאי שילבו Anduril ו-Ultra Maritime מערך סונאר פסיבי-אקטיבי נפרש (Sea Spear) עם חיישני קרקעית Seabed Sentry ורשת שו״ב אוטונומית Lattice לזיהוי, סיווג ומעקב בזמן אמת אחר UUVs שקטים ללא מפעיל אנושי.",
+      "en": "Paired deployable passive/active sonar arrays with seabed sensors and autonomous Lattice C2 to detect, track, and classify quiet UUVs in real time without human operators."
+     },
+     "defense_app": {
+      "he": "מאפשר הגנה רציפה וזולה על נמלים, אסדות וכבלים תת-ימיים מפני חדירות צוללות זעירות וכלי שיט תת-ימיים אוטונומיים.",
+      "en": "Enables persistent, operator-free subsea acoustic defense of ports and critical seabed infrastructure against quiet autonomous intruders."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S1.jpg",
+     "geo": {
+      "lat": 31.9981,
+      "lng": 35.0024,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s1",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "pillar": "energetics_mfg",
+     "pillar_he": "חומרים אנרגטיים, הדפסת 3D וייצור המוני בזול",
+     "emoji": "💥",
+     "date": "2026-10-05",
+     "trl": "TRL 6-7",
+     "domains": [
+      "air",
+      "naval",
+      "strike"
+     ],
+     "source": "Ursa Major / U.S. Navy",
+     "url": "https://ursamajor.com/media/press-release/us-navy-awards-ursa-major-137m-for-srm-caam-nmm/",
+     "img_url": "https://ursamajor.com/wp-content/uploads/2026/10/UrsaMajor_CAAM_NMM.png",
+     "h": {
+      "he": "הסמכה מבצעית ב-137 מיליון דולר למנועי רקטה מוצקים מודפסים ב-3D (Lynx) עבור מיירטי הצי האמריקאי",
+      "en": "U.S. Navy Awards Ursa Major $137M to Qualify Lynx 3D-Printed Solid Rocket Motors for CAAM & NMM"
+     },
+     "discovery": {
+      "he": "לאחר ניסויי אש מוצלחים, הצי האמריקאי העניק ל-Ursa Major חוזי הסמכה לייצור מנועי רקטה מוצקים עתירי-דלק בקוטר 7 ו-10 אינץ׳ בטכנולוגיית הדפסת תלת-ממד מודולרית (Lynx) במקום יציקה מסורתית איטית.",
+      "en": "Following pathfinder static-fire validation, the U.S. Navy funded qualification of 7-inch CAAM and 10-inch NMM solid rocket motors built with Lynx additive manufacturing."
+     },
+     "defense_app": {
+      "he": "שובר את צוואר הבקבוק התעשייתי הכבד ביותר בעולם החימוש — מאפשר ייצור המוני, מהיר וגמיש של מיירטים וטילי אוויר-אוויר/ים-אוויר בעלות מופחתת.",
+      "en": "Breaks the legacy batch-casting solid rocket motor bottleneck to enable rapid, high-rate, affordable production of air- and ship-launched interceptors."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S2.jpg",
+     "geo": {
+      "lat": 32.148,
+      "lng": 34.6656,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s2",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "pillar": "hpm_stealth",
+     "pillar_he": "מיקרוגל עתיר-הספק (HPM), מטא-חומרים וחמקנות",
+     "emoji": "🛡️",
+     "date": "2026-12-10",
+     "trl": "TRL 7-8",
+     "domains": [
+      "air",
+      "aerial"
+     ],
+     "source": "Epirus / Pentagon JIATF-401",
+     "url": "https://www.epirusinc.com/press-releases/epirus-leonidas-selected-for-department-of-war-directed-energy-pilot-program",
+     "img_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Epirus-Microwave-weapon.jpg",
+     "h": {
+      "he": "מערכת ה-HPM Leonidas (GaN) מפילה 29 רחפנים בניסוי אש — כולל נחיל של 18 רחפנים וכטב״ם סיב-אופטי",
+      "en": "Epirus Leonidas Solid-State HPM Defeats 29 Drones Including 18-Drone Swarm & Fiber-Optic Drone Under JIATF-401 Pilot"
+     },
+     "discovery": {
+      "he": "מערכת המיקרוגל עתיר-ההספק מבוססת שבבי GaN נבחרה כמערכת ה-HPM הבלעדית לפיילוט JIATF-401 של הפנטגון, והוכיחה ב-Camp Atterbury הפלה של נחיל 18 רחפנים, זיהוי עמית-טורף ונטרול כטב״ם מונחה סיב-אופטי.",
+      "en": "Selected as the sole HPM system for JIATF-401, Leonidas defeated 29 drones including an 18-drone swarm and a jam-proof fiber-optic drone in live-fire trials."
+     },
+     "defense_app": {
+      "he": "פותר את האיום החריף ביותר בהגנ״א טקטית — כטב״מים אוטונומיים וכטב״מי סיב-אופטי חסיני ל״א — באמצעות פגיעה פיזית באלקטרוניקה במחסנית כמעט אינסופית.",
+      "en": "Solves autonomous and fiber-optic C-UAS threats immune to RF jamming via deep-magazine, speed-of-light electronic disruption."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S3.jpg",
+     "geo": {
+      "lat": 31.9996,
+      "lng": 34.9761,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s3",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S4",
+     "pillar": "quantum_pnt",
+     "pillar_he": "ניווט ללא GPS ומדידי ניווט אינרציאליים אולטרה מדויקים",
+     "emoji": "🧭",
+     "date": "2026-10-14",
+     "trl": "TRL 4",
+     "domains": [
+      "air",
+      "aerial",
+      "naval",
+      "strike"
+     ],
+     "source": "UC Santa Barbara / Optica",
+     "url": "https://www.optica.org/about/newsroom/news_releases/2026/new_chip-scale_gyroscope_measures_rotation_with_unprecedented_sensitivity/",
+     "img_url": "https://opticaorg-dev-cac7d2csctagc8bm.z01.azurefd.net/$web/optica/media/files/about/newsroom/2026/packaged_chip.png?ext=.png",
+     "h": {
+      "he": "ג׳יירוסקופ לייזר-טבעתי אופטי (Brillouin) על שבב CMOS ברגישות שיא של 37° לשעה",
+      "en": "CMOS Chip-Scale Silicon-Nitride Brillouin Optical Ring-Laser Gyroscope Achieves Record 37 deg/hr Sensitivity"
+     },
+     "discovery": {
+      "he": "חוקרי אוניברסיטת קליפורניה סנטה ברברה הדגימו ג׳יירוסקופ אופטי משולב על שבב סיליקון-ניטריד בייצור CMOS סטנדרטי, המזהה סיבוב זעיר של 37° לשעה (קרוב לקצב סיבוב כדור הארץ) בצריכת הספק של מיליוואטים בלבד.",
+      "en": "UCSB researchers demonstrated an integrated CMOS silicon-nitride optical Brillouin ring-laser gyro detecting 37 deg/hr rotation on milliwatts of optical power."
+     },
+     "defense_app": {
+      "he": "ממזער ביצועי ג׳יירוסקופ לייזר-טבעתי כבד ויקר לשבב פוטוני זעיר — פורץ דרך לניווט אינרציאלי מדויק ללא GPS בכטב״מים טקטיים, חימושים משוטטים ו-UUVs.",
+      "en": "Shrinks navigation-grade optical gyro performance onto a photonic chip, unlocking ultra-low-SWaP GPS-denied inertial navigation for drones, munitions, and UUVs."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S4.jpg",
+     "geo": {
+      "lat": 32.1628,
+      "lng": 34.7125,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s4",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S5",
+     "pillar": "power_propulsion",
+     "pillar_he": "טכנולוגיות הנעה מתקדמות",
+     "emoji": "🚀",
+     "date": "2026-09-09",
+     "trl": "TRL 4-5",
+     "domains": [
+      "strike",
+      "air"
+     ],
+     "source": "TU Dresden / DLR Lampoldshausen / ArianeGroup (NEDSERD)",
+     "url": "https://tu-dresden.de/ing/maschinenwesen/die-fakultaet/news/forschende-der-tu-dresden-und-des-dlr-testen-erfolgreich-erste-aktiv-gekuehlte-wasserstoff-sauerstoff-umlauf-detonationsraketenbrennkammer-europas?set_language=en",
+     "img_url": "https://tu-dresden.de/ing/maschinenwesen/ressourcen/bilder/news/news-2026/Bild2.png/@@images/cbc5d384-6cd8-47d9-bd54-cc016021cac4.png",
+     "h": {
+      "he": "ניסוי אש ראשון באירופה למבער רקטי בדטונציה מסתובבת (RDC) מודפס ב-3D ומקורר-מים",
+      "en": "TU Dresden, DLR & ArianeGroup Hot-Fire Europe's First Actively Water-Cooled 3D-Printed Rotating Detonation Rocket Combustor"
+     },
+     "discovery": {
+      "he": "במסגרת תוכנית NEDSERD במתקן DLR Lampoldshausen (גרמניה), בוצעו 9 הפעלות חמות יציבות (~80 שניות מצטברות, עד 10 שניות ברצף) במבער דטונציה מסתובבת מודפס ב-3D עם קירור מים אקטיבי.",
+      "en": "Completed nine stable hot-fire runs (~80 s cumulative, up to 10 s per burn) of Europe's first actively water-cooled additively manufactured rotating detonation rocket combustor."
+     },
+     "defense_app": {
+      "he": "פותר את מחסום העומס התרמי המתמשך בהנעת דטונציה מסתובבת (Pressure-Gain Combustion), ומקרב מנועי טילים קומפקטיים, קלים ובעלי טווח מוגדל משמעותית.",
+      "en": "Solves steady-state thermal-flux management for compact, higher-efficiency rotating detonation propulsion in high-speed missiles and upper stages."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S5.jpg",
+     "geo": {
+      "lat": 50.9818,
+      "lng": 4.1271,
+      "label_en": "European Defense Agency (Brussels)",
+      "label_he": "אירופה (סוכנות ההגנה האירופית)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s5",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S6",
+     "pillar": "materials_hypersonic",
+     "pillar_he": "מבנים תעופתיים מתקדמים",
+     "emoji": "🔥",
+     "date": "2026-09-03",
+     "trl": "TRL 4-5",
+     "domains": [
+      "air",
+      "strike"
+     ],
+     "source": "Johns Hopkins University Applied Physics Laboratory (JHU APL)",
+     "url": "https://www.jhuapl.edu/news/news-releases/260903-apl-breakthrough-put-carbon-carbon-material-on-faster-track",
+     "img_url": "https://www.jhuapl.edu/sites/default/files/2026-09/20260903-FASTCAR2-Carbon-Samples.jpg",
+     "h": {
+      "he": "תהליך FAST CAR² של JHU APL: קיצור ייצור מבני Carbon-Carbon היפרסוניים מחודשים לימים בודדים",
+      "en": "Johns Hopkins APL FAST CAR2 Breakthrough Compresses Hypersonic Carbon-Carbon Fabrication from Months to Days"
+     },
+     "discovery": {
+      "he": "מהנדסי מעבדת הפיזיקה היישומית של ג׳ונס הופקינס פיתחו תהליך סינטור מואץ-שדה חד-שלבי (FAST CAR²) לייצור חומרים מרוכבים מסוג פחמן-פחמן בצפיפות גבוהה יותר, אחידות משופרת ופחות נקבוביות — תוך ימים במקום חודשים.",
+      "en": "JHU APL unveiled single-step field-assisted sintering (FAST CAR2) cutting carbon-carbon composite densification from months to days with superior microstructural uniformity."
+     },
+     "defense_app": {
+      "he": "מסיר את חסם הייצור המרכזי למבני שפת-התקפה, חרטומים ונחירי טילים היפרסוניים העמידים בטיסה מעל מאך 5 ובטמפרטורות קיצון.",
+      "en": "Removes the primary industrial bottleneck limiting high-volume production of Mach 5+ hypersonic aeroshells, leading edges, and rocket nozzles."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S6.jpg",
+     "geo": {
+      "lat": 32.1609,
+      "lng": 34.7778,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s6",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S7",
+     "pillar": "seekers_targeting",
+     "pillar_he": "ראשי ביות (Seekers)",
+     "emoji": "🎯",
+     "date": "2026-12-08",
+     "trl": "TRL 6-7",
+     "domains": [
+      "air",
+      "aerial",
+      "naval"
+     ],
+     "source": "L3Harris / U.S. Navy (via The War Zone)",
+     "url": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+     "img_url": "https://www.twz.com/wp-content/uploads/2026/12/l3harris-rf-guided-anti-air-interceptor.jpg?w=1200",
+     "h": {
+      "he": "הדגמת ירי חי למיירט אוויר-אוויר זול עם ראש ביות RF אקטיבי הדחוס לקוטר 70 מ״מ",
+      "en": "L3Harris & U.S. Navy Demonstrate Compact Active RF-Guided Anti-Air Interceptor Fitting 70mm Rocket Pods"
+     },
+     "discovery": {
+      "he": "L3Harris והצי האמריקאי השלימו ב-Yuma ניסוי ירי מוצלח ממשגר VAMPIRE של מיירט נ״מ שדוחס ראש ביות מכ״ם (RF) עצמאי למארז סטנדרטי של רקטת 70 מ״מ (2.75 אינץ׳) — במקום תלות בהארת לייזר רציפה.",
+      "en": "L3Harris and the U.S. Navy live-fired a 70mm-envelope anti-air interceptor packing a proprietary autonomous RF seeker from a VAMPIRE launcher against an aerial target."
+     },
+     "defense_app": {
+      "he": "מאפשר יירוט שגר-ושכח בכל מזג אוויר, עשן ועננות ומעסיק מספר מטרות בו-זמנית במחסנית רקטות עמוקה וזולה להגנ״א ו-C-UAS.",
+      "en": "Unlocks all-weather, fire-and-forget simultaneous multi-target C-UAS engagement from high-capacity 70mm rocket pods without continuous laser designation."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S7.jpg",
+     "geo": {
+      "lat": 31.8634,
+      "lng": 34.7852,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s7",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S8",
+     "pillar": "aero_concepts_flow_concepts",
+     "pillar_he": "קונספטים אווירונאוטיים מתקדמים",
+     "emoji": "✈️",
+     "date": "2026-12-16",
+     "trl": "TRL 7-8",
+     "domains": [
+      "air"
+     ],
+     "source": "NASA Armstrong / Lockheed Martin Skunk Works",
+     "url": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+     "img_url": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-0268-05.jpg",
+     "h": {
+      "he": "מטוס הניסוי העל-קולי השקט X-59 משלים טיסה 50 לאחר הרחבת מעטפת למהירות מאך 1.53",
+      "en": "NASA's X-59 Quiet Supersonic X-Plane Completes Historic 50th Flight Following Mach 1.53 Envelope Expansion"
+     },
+     "discovery": {
+      "he": "מטוס הניסוי X-59 של NASA ו-Skunk Works השלים 50 טיסות ניסוי (כולל קצב של 6 טיסות בשבוע והגעה למאך 1.53), כשהתצורה האווירונאוטית הייחודית עם חרטום מחט ארוך ומנוע עליון מפזרת גלי הלם ל״חבטה שקטה״.",
+      "en": "NASA's X-59 completed its 50th flight after hitting Mach 1.53, validating its elongated needle-nose, top-mounted-engine shock-shaping aerodynamic configuration."
+     },
+     "defense_app": {
+      "he": "מוכיח תצורה אווירונאוטית בוגרת להפחתה דרמטית של חתימה אקוסטית על-קולית ושליטה בגלי הלם — רלוונטי לכלי טיס מהירים, סיור וטיסה על-קולית מעל שטח יבשתי.",
+      "en": "Validates mature shock-shaping aerodynamics for low-signature overland supersonic flight and acoustic-signature reduction."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S8.jpg",
+     "geo": {
+      "lat": 31.9463,
+      "lng": 34.6316,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s8",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S9",
+     "pillar": "aero_concepts_flow_physics",
+     "pillar_he": "אווירודינמיקה וזרימה מתקדמת",
+     "emoji": "🌪️",
+     "date": "2026-11-10",
+     "trl": "TRL 3-4",
+     "domains": [
+      "air",
+      "strike"
+     ],
+     "source": "Purdue University / Boeing-AFOSR Mach-6 Quiet Tunnel (arXiv:2611.14753)",
+     "url": "https://arxiv.org/abs/2611.14753",
+     "img_url": "https://arxiv.org/html/2611.14753v1/Tunnel_Schematic.png",
+     "h": {
+      "he": "ניסוי מנהרת מאך 6 השקטה: חשיפת מנגנון התהודה של גל-הלם/שכבת-גבול (SWBLI) באמצעות פולסי פלזמה",
+      "en": "Mach-6 Quiet Tunnel Experiment Uncovers Hypersonic SWBLI Resonant Oscillator Dynamics via Plasma Discharges"
+     },
+     "discovery": {
+      "he": "באמצעות פריקות פלזמה בננו-שניות וצילום Schlieren במנהרת מאך 6 השקטה ב-Purdue (בתמיכת AFOSR), הוכח כי אינטראקציית גל-הלם ושכבת-גבול היפרסונית מתנהגת כמתנד גלובלי בתדר תהודה מדוד של 1,464 הרץ.",
+      "en": "Nanosecond pulsed plasma discharges and schlieren imaging in Purdue's Mach-6 Quiet Tunnel proved transitional hypersonic SWBLI acts as a global oscillator resonating at 1,464 Hz."
+     },
+     "defense_app": {
+      "he": "מספק תשתית פיזיקלית מדויקת לבקרת זרימה אקטיבית בפלזמה ולמניעת עייפות מבנית ועומסי חום קיצוניים במשטחי היגוי וכונסי אוויר היפרסוניים.",
+      "en": "Provides an actionable physics basis for active plasma flow control and mitigating structural fatigue on hypersonic inlets and control surfaces."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S9.jpg",
+     "geo": {
+      "lat": 32.2972,
+      "lng": 34.833,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s9",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S10",
+     "pillar": "trajectory_guidance",
+     "pillar_he": "תכנון מסלולים אופטימליים והנחיה",
+     "emoji": "📐",
+     "date": "2026-11-30",
+     "trl": "TRL 6-7",
+     "domains": [
+      "air",
+      "aerial"
+     ],
+     "source": "DARPA (Program Albatross)",
+     "url": "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality",
+     "img_url": "https://www.darpa.mil/sites/default/files/gallery/2026-11/program-albatross-2026.jpg",
+     "h": {
+      "he": "DARPA Albatross: תכנון מסלול דאייה אוטונומי בזמן אמת המכפיל פי 2 טווח ושהייה של כטב״מים",
+      "en": "DARPA Albatross Demonstrates Real-Time Autonomous Soaring Trajectory Guidance Doubling UAS Endurance"
+     },
+     "discovery": {
+      "he": "בניסויי טיסה חיים בניו מקסיקו, אלגוריתמי תכנון המסלול האופטימלי של DARPA הטיסו אוטונומית כטב״מים (2 ו-4 מטר) תוך ניצול תרמיקות ורוחות רכס — הכפלת הטווח והשהייה בביצועים השקולים לטייס דאון מיומן.",
+      "en": "In live New Mexico flight tests, DARPA's Albatross real-time trajectory guidance steered 2m and 4m UAS through thermals and ridge lift to more than double range and endurance."
+     },
+     "defense_app": {
+      "he": "עוקף את מגבלת צפיפות האנרגיה של סוללות ומאפשר שהייה ממושכת וטווח כפול לכטב״מי איסוף, ממסר וחימושים משוטטים קלים ללא תוספת משקל.",
+      "en": "Overcomes battery-limited endurance for small tactical ISR, relay, and loitering platforms by harvesting ambient atmospheric energy along optimal flight paths."
+     },
+     "photo_rel": "digest/2026-H2-science-deepdive/img/S10.jpg",
+     "geo": {
+      "lat": 32.2518,
+      "lng": 34.9912,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-h2-science-deepdive__s10",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    }
+   ],
+   "photos": {}
+  },
+  "2026-12-24-0600": {
+   "date": "2026-12-24",
+   "slot": "0600",
+   "wstart": "2026-12-23T20:03:00Z",
+   "wend": "2026-12-24T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Finnish F/A-18 Hornet conducts first air-to-air shootdown since 1944 against unidentified drone violating airspace.",
+      "India selects Bharat Forge-led consortium for AMCA fifth-generation fighter prototype development, bypassing HAL.",
+      "SpaceX confirms Starlink speed restrictions in Ukraine to prevent unauthorized combat drone guidance.",
+      "Israel initiates comprehensive redesign of future Merkava MBT as an autonomous 'mothership' for drones and robotic systems.",
+      "U.S. Navy MQ-25A Stingray reaches NAS Patuxent River to commence core carrier-based tanker testing."
+     ],
+     "he": [
+      "מטוס F/A-18 הורנט פיני ביצע הפלה אווירית ראשונה מאז 1944 נגד כטב״ם בלתי מזוהה שחדר למרחב האווירי.",
+      "הודו בחרה בקונסורציום בהובלת Bharat Forge לפיתוח אב-טיפוס למטוס הקרב מהדור החמישי AMCA, תוך עקיפת התעשייה האווירית הממשלתית HAL.",
+      "חברת SpaceX אישרה כי הטילה מגבלות מהירות על שירות Starlink באוקראינה כדי למנוע שימוש לא מורשה בהנחיית כטב״מים קרביים.",
+      "ישראל יוזמת תכנון מחדש מקיף לטנק המרכבה העתידי כ״ספינת אם״ אוטונומית לכטב״מים ומערכות רובוטיות.",
+      "כטב״ם התדלוק MQ-25A Stingray של הצי האמריקאי הגיע לבסיס NAS Patuxent River לתחילת ניסויי ליבה של תדלוק אווירי מנושאת מטוסים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Combat Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Bharat Forge-led Consortium Selected for AMCA Prototype Development",
+      "he": "קונסורציום בהובלת Bharat Forge נבחר לפיתוח אב-טיפוס למטוס ה-AMCA"
+     },
+     "s": {
+      "en": "An industry consortium led by Bharat Forge, including BEML and Data Patterns, has been selected to develop prototypes for India's fifth-generation AMCA fighter. The program has a total outlay of approximately USD 1.6 billion.",
+      "he": "קונסורציום תעשייתי בהובלת Bharat Forge, הכולל את BEML ו-Data Patterns, נבחר לפתח אבות-טיפוס למטוס הקרב מהדור החמישי AMCA של הודו. היקף התוכנית נאמד בכ-1.6 מיליארד דולר."
+     },
+     "what": {
+      "en": "This marks the first time a fighter aircraft project in India is being developed outside of the state-owned HAL. The consortium will handle prototype manufacturing, systems integration, and testing support, while the ADA retains design authority.",
+      "he": "זו הפעם הראשונה שפרויקט מטוס קרב בהודו מפותח מחוץ לחברת HAL הממשלתית. הקונסורציום יטפל בייצור אבות-טיפוס, אינטגרציית מערכות ותמיכה בניסויים, בעוד ה-ADA שומרת על סמכות התכנון."
+     },
+     "figs": {
+      "en": "USD 1.6 billion (INR 15 billion) total program outlay.",
+      "he": "היקף תוכנית כולל של 1.6 מיליארד דולר (15 מיליארד רופי).",
+      "val": "USD 1.6B",
+      "buyer": "Indian Ministry of Defence",
+      "seller": "Bharat Forge Consortium",
+      "item": "AMCA Prototype Development"
+     },
+     "why": {
+      "en": "Significant shift in Indian defense industrial policy, prioritizing private sector participation in high-end stealth fighter development.",
+      "he": "שינוי משמעותי במדיניות התעשייה הביטחונית ההודית, המעניק עדיפות להשתתפות המגזר הפרטי בפיתוח מטוסי קרב חמקניים מתקדמים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense firms seeking industrial partnerships in India's expanding aerospace sector.",
+      "he": "רלוונטי לחברות ביטחוניות ישראליות המחפשות שותפויות תעשייתיות במגזר התעופה והחלל המתרחב של הודו."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/bharat-forge-led-consortium-is-selected-for-amca-prototype-development"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/AMCA.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "geo": {
+      "lat": 28.444,
+      "lng": 77.2248,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-0600__b2",
+       "name_en": "AMCA Prototype Development",
+       "name_he": "AMCA Prototype Development (מטוס קרב)",
+       "manufacturer": "Bharat Forge Consortium",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "USD 1.6 billion (INR 15 billion) total program outlay.",
+       "specs_he": "היקף תוכנית כולל של 1.6 מיליארד דולר (15 מיליארד רופי)."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Land Systems",
+     "typeHe": "מערכות יבשה",
+     "h": {
+      "en": "Israel Plans Next-Generation Merkava Tank as Drone and Robot-Controlled Mothership",
+      "he": "ישראל מתכננת את הדור הבא של טנק המרכבה כספינת אם לכטב״מים ומערכות רובוטיות"
+     },
+     "s": {
+      "en": "The IDF is redesigning the Merkava MBT to function as a command platform for unmanned systems, enabling drone deployment and robotic coordination beyond the range of the main gun.",
+      "he": "צה״ל מתכנן מחדש את טנק המרכבה כפלטפורמת פיקוד למערכות בלתי מאוישות, המאפשרת הפעלת כטב״מים ותיאום מערכות רובוטיות מעבר לטווח התותח הראשי."
+     },
+     "what": {
+      "en": "The redesign, announced by Brig. Gen. Shai Amiel, includes a new hull, hybrid propulsion, and modular equipment. The initiative addresses threats from anti-tank missiles in southern Lebanon with ranges exceeding 5 km.",
+      "he": "התכנון מחדש, עליו הכריז תא״ל שי עמיאל, כולל גוף טנק חדש, הנעה היברידית וציוד מודולרי. היוזמה נועדה להתמודד עם איומי נ״ט בדרום לבנון בטווחים העולים על 5 ק״מ."
+     },
+     "figs": {
+      "en": "Effective range of main gun: 3-4 km; Threat range: >5 km.",
+      "he": "טווח אפקטיבי של תותח ראשי: 3-4 ק״מ; טווח איום: מעל 5 ק״מ.",
+      "val": "N/A",
+      "buyer": "IDF",
+      "seller": "MOD/Merkava Directorate",
+      "item": "Next-Gen Merkava"
+     },
+     "why": {
+      "en": "Strategic shift to network-centric armored warfare, integrating autonomous assets to counter long-range anti-tank threats.",
+      "he": "שינוי אסטרטגי ללוחמה משוריינת מבוססת רשת, תוך שילוב נכסים אוטונומיים להתמודדות עם איומי נ״ט ארוכי טווח."
+     },
+     "israel": {
+      "en": "Major IDF/MOD program to modernize the Merkava platform.",
+      "he": "תוכנית מרכזית של משרד הביטחון וצה״ל למודרניזציה של פלטפורמת המרכבה."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42601"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/screensho_1798038695.png",
+     "photo_outlet": "Defense Mirror",
+     "geo": {
+      "lat": 31.6944,
+      "lng": 34.9535,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-0600__c1",
+       "name_en": "Next-Gen Merkava",
+       "name_he": "Next-Gen Merkava (מערכות יבשה)",
+       "manufacturer": "MOD/Merkava Directorate",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Effective range of main gun: 3-4 km; Threat range: >5 km.",
+       "specs_he": "טווח אפקטיבי של תותח ראשי: 3-4 ק״מ; טווח איום: מעל 5 ק״מ."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Vessels",
+     "typeHe": "כלי שיט",
+     "h": {
+      "en": "GRSE Emerges L1 for 22 Indian Coast Guard Interceptor Boats",
+      "he": "GRSE נבחרה כספקית מועדפת ל-22 סירות יירוט עבור משמר החופים ההודי"
+     },
+     "s": {
+      "en": "Garden Reach Shipbuilders & Engineers (GRSE) has been named the L1 bidder for a contract to supply 22 interceptor boats. The project is valued at approximately ₹1,028.80 crore.",
+      "he": "חברת Garden Reach Shipbuilders & Engineers (GRSE) הוכרזה כספקית המועדפת (L1) במכרז לאספקת 22 סירות יירוט. שווי הפרויקט מוערך בכ-1,028.80 מיליארד רופי."
+     },
+     "what": {
+      "en": "The interceptor boats are designed for coastal surveillance, fast boarding, search and rescue, and medical evacuations in shallow waters. The project received Acceptance of Necessity (AoN) on 29 July 2024.",
+      "he": "סירות היירוט מיועדות למשימות סיור חופי, השתלטות מהירה, חיפוש והצלה ופינוי רפואי במים רדודים. הפרויקט קיבל אישור עקרוני (AoN) ב-29 ביולי 2024."
+     },
+     "figs": {
+      "en": "Value: ₹1,028.80 crore; Quantity: 22 boats.",
+      "he": "שווי: 1,028.80 מיליארד רופי; כמות: 22 סירות.",
+      "val": "1,028.80 crore INR",
+      "buyer": "Indian Coast Guard",
+      "seller": "GRSE",
+      "item": "Interceptor Boats"
+     },
+     "why": {
+      "en": "Enhances maritime security and rapid response capabilities in inaccessible coastal regions.",
+      "he": "שיפור הביטחון הימי ויכולות המענה המהיר באזורי חוף שאינם נגישים."
+     },
+     "israel": {
+      "en": "N/A",
+      "he": "לא רלוונטי"
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/grse-l1-22-coast-guard-interceptor-boats"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/1797942229960.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.7953,
+      "lng": 77.426,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-0600__d2",
+       "name_en": "Interceptor Boats",
+       "name_he": "Interceptor Boats (כלי שיט)",
+       "manufacturer": "GRSE",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Value: ₹1,028.80 crore; Quantity: 22 boats.",
+       "specs_he": "שווי: 1,028.80 מיליארד רופי; כמות: 22 סירות."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-24-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/AMCA.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "Bharat Forge-led consortium is selected for AMCA prototype development",
+     "caption_he": "קונסורציום בהובלת Bharat Forge נבחר לפיתוח אב-טיפוס למטוס ה-AMCA",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Scale model of the Indian AMCA fifth-generation fighter aircraft",
+     "context_reason": "The image shows a detailed scale model of the AMCA fighter jet, which is the direct subject of the news article.",
+     "dimensions": "1600x782",
+     "local_src": "img/2026-12-24-0600/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defensemirror.com/uploads//news/big/screensho_1798038695.png",
+     "outlet": "Defense Mirror",
+     "caption_en": "Israel Plans Next-Generation Merkava Tank as Drone and Robot-Controlled ‘Mothership’",
+     "caption_he": "ישראל מתכננת את הדור הבא של טנק המרכבה כספינת אם לכטב״מים ומערכות רובוטיות",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Israeli Merkava main battle tank",
+     "context_reason": "The image depicts an Israeli Merkava tank, which is the specific subject of the article regarding its development into a drone-controlled mothership.",
+     "dimensions": "640x427",
+     "local_src": "img/2026-12-24-0600/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/9641126-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
+     "caption_he": "כטב״ם התדלוק MQ-25A Stingray של הצי האמריקאי הגיע לבסיס NAS Patuxent River לניסויי ליבה",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "MQ-25A Stingray unmanned aerial vehicle",
+     "context_reason": "The image clearly depicts the MQ-25A Stingray, which is the exact subject of the news article.",
+     "dimensions": "1600x1012",
+     "local_src": "img/2026-12-24-0600/D1.jpg"
+    },
+    "D2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/1797942229960.jpg",
+     "outlet": "IDRW",
+     "caption_en": "GRSE Emerges L1 for 22 Coast Guard Interceptor Boats",
+     "caption_he": "GRSE נבחרה כספקית מועדפת ל-22 סירות יירוט עבור משמר החופים ההודי",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Coast Guard interceptor boat",
+     "context_reason": "The image shows an Indian Coast Guard interceptor boat, which is directly relevant to the story about the procurement of such vessels.",
+     "dimensions": "1175x960",
+     "local_src": "img/2026-12-24-0600/D2.jpg"
+    }
+   }
+  },
   "2026-12-23-2200": {
    "date": "2026-12-23",
    "slot": "2200",
@@ -13636,7 +14437,7 @@
     {
      "id": "A1",
      "domain": "air",
-     "priority": "standard",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -13677,6 +14478,18 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/finnish-air-force-engages-drone-in-finnish-airspace-after-tracking-it-with-f-a-18-hornet-fighters"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/finnish-fa-18s-shoot-down-unidentified-aircraft-over-finland-for-the-first-time-since-1944"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
+      },
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2135948514643566803"
       }
      ],
      "note": {
@@ -13685,6 +14498,28 @@
      },
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Finnish-Air-Force-engages-drone-in-Finnish-airspace-after-tracking-it-with-F_A-18-Hornet-fighters-01.jpg",
      "photo_outlet": "Defence Industry Europe",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-24-0600"
+     ],
+     "_all_countries": [
+      "fi"
+     ],
+     "_merged_facts": [
+      "A Finnish Air Force F/A-18 Hornet fighter jet engaged and destroyed an unidentified drone that crossed the border from Russia on December 23. The intruder was tracked for 35 minutes across Finnish airspace before being targeted with a radar-guided missile over a low-density area near Havukkamäki.",
+      "A Finnish F/A-18 Hornet fighter jet successfully intercepted and destroyed an unidentified aerial target, likely a drone, after a 35-minute airspace violation. This marks the first air-to-air engagement by the Finnish Air Force since 1944.",
+      "The target was tracked for 35 minutes before being engaged at 11:55 a.m. local time on December 23, 2026, using a radar-guided missile. The engagement was authorized under Section 34 of the Territorial Surveillance Act to minimize civilian risk."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Finnish F/A-18 Hornet Shoots Down Unidentified Drone Over Finland",
+        "he": "מטוס F/A-18 הורנט פיני הפיל כטב״ם בלתי מזוהה מעל פינלנד"
+       },
+       "t": "Militarnyi",
+       "edition": "2026-12-24-0600"
+      }
+     ],
      "geo": {
       "lat": 55.6147,
       "lng": 37.4024,
@@ -13753,6 +14588,14 @@
       {
        "t": "C4ISRNET",
        "u": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/spacex-says-it-limited-starlink-in-ukraine-to-prevent-unauthorized-use-of-the-service-for-drone-warfare"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones"
       }
      ],
      "note": {
@@ -13761,6 +14604,29 @@
      },
      "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/635575232590175335-494548555jpg.jpg",
      "photo_outlet": "Defense News",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-24-0600"
+     ],
+     "_all_countries": [
+      "ua",
+      "us"
+     ],
+     "_merged_facts": [
+      "SpaceX officially stated that it imposed a 129 km/h (80 mph) speed cap on Starlink satellite internet terminals across Ukraine in October 2026. The restriction was triggered after discovering that satellite bandwidth procured under a U.S. Air Force contract was being integrated into long-range strike drones.",
+      "SpaceX confirmed it capped Starlink speeds at 129 km/h (80 mph) in October 2026 to prevent unauthorized use of terminals for combat drone guidance.",
+      "The restriction affected 3,500 Starshield Roaming connections provided under a U.S. Air Force contract. SpaceX stated the contract explicitly prohibits use on aircraft, and the restriction was implemented after discovering extensive unauthorized drone-based us"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "SpaceX Confirms Starlink Speed Restrictions in Ukraine",
+        "he": "SpaceX מאשרת מגבלות מהירות על Starlink באוקראינה"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-24-0600"
+      }
+     ],
      "geo": {
       "lat": 38.8272,
       "lng": -77.0385,
@@ -16243,6 +17109,14 @@
       {
        "t": "Defense Daily",
        "u": "https://www.defensedaily.com/first-mq-25a-moves-from-boeing-to-nas-patuxent-river-for-tests-before-2027-carrier-tests/navy-usmc"
+      },
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river"
+      },
+      {
+       "t": "Twitter/X",
+       "u": "https://x.com/navalnewscom/status/2135870174947332239"
       }
      ],
      "note": {
@@ -16286,6 +17160,28 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Initial EMD contract: USD 805 million (2018); Flight distance: 875 miles.",
        "specs_he": "חוזה EMD ראשוני: 805 מיליון דולר (2018); מרחק טיסה: 875 מייל."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-24-0600"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The Boeing MQ-25A Stingray unmanned carrier-based tanker successfully completed an 875-mile ferry flight from Illinois to NAS Patuxent River, Maryland. This flight marks a critical milestone ahead of scheduled 2027 carrier sea trials.",
+      "The first MQ-25A Stingray unmanned carrier-based tanker arrived at NAS Patuxent River on December 20, 2026. This marks the transition to core testing ahead of future carrier trials.",
+      "The MQ-25A is designed to provide aerial refueling to carrier-based aircraft. The arrival at Patuxent River follows successful envelope expansion flights at MidAmerica Airport."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River for Core Testing",
+        "he": "כטב״ם התדלוק MQ-25A Stingray של הצי האמריקאי הגיע לבסיס NAS Patuxent River לניסויי ליבה"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-24-0600"
       }
      ]
     },
