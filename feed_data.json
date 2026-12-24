@@ -5,6 +5,7 @@
   "2026-H2-science-deepdive",
   "2026-12-24-1000",
   "2026-12-24-0600",
+  "2026-12-24-science",
   "2026-12-23-2200",
   "2026-12-23-1800",
   "2026-12-23-1400",
@@ -14964,6 +14965,671 @@
     }
    }
   },
+  "2026-12-24-science": {
+   "date": "2026-12-24",
+   "generated_at": "2026-12-24T08:22:39Z",
+   "model": "gemini-3-flash-preview",
+   "stats": {
+    "sources_ok": 69,
+    "sources_total": 74,
+    "raw_leads": 318,
+    "skipped_already_covered": 14,
+    "selected_leads": 150,
+    "items_published": 11,
+    "photos_verified": 7,
+    "urls_dropped": 1,
+    "share_previews": 11
+   },
+   "summary": {
+    "he": "הסקירה היום מדגישה פריצות דרך במניפולציה פסיבית של גלים אלקטרומגנטיים ללוחמה אלקטרונית אורבנית והתקדמות משמעותית בתכנון אקוסטי תת-ימי מבוסס דינמיקת אוקיינוס. פיתוחים אלו מקרבים אותנו לרשתות קוונטיות מוטסות חסינות ולתקשורת תת-ימית רחבת פס ועמידה. הסקירה היום מתמקדת בפריצות דרך בניהול תרמי להיפר-סאונד, ניווט אוטונומי מבוסס חזון ללא GPS, ואלגוריתמי הנחיה מוכחים מבצעית. פיתוחים אלו מקצרים את הדרך לחימוש מדויק השורד בתנאי קיצון ופועל בסביבות מנותקות קשר.",
+    "en": "Today's review highlights breakthroughs in passive EM wave manipulation for urban EW and significant advances in underwater acoustic planning using ocean dynamics. These developments move us closer to unhackable airborne quantum networks and resilient, high-bandwidth subsea communication. Today's review highlights breakthroughs in hypersonic thermal management, GPS-denied vision-based navigation, and flight-proven guidance algorithms. These advancements accelerate the deployment of resilient precision munitions and autonomous platforms in contested environments."
+   },
+   "pillars": {
+    "photonics_laser": {
+     "emoji": "⚡",
+     "he": "לייזר ופוטוניקה",
+     "en": "Lasers & Photonics"
+    },
+    "quantum_pnt": {
+     "emoji": "🧭",
+     "he": "ניווט ללא GPS, קוונטום ו-IMU",
+     "en": "GPS-Denied PNT, Quantum & IMU"
+    },
+    "materials_hypersonic": {
+     "emoji": "🔥",
+     "he": "מבנים תעופתיים וחומרים",
+     "en": "Aerospace Structures & Materials"
+    },
+    "semiconductors_radar": {
+     "emoji": "📡",
+     "he": "שבבים ומכ״ם",
+     "en": "Semiconductors & Radar"
+    },
+    "neuromorphic_autonomy": {
+     "emoji": "🤖",
+     "he": "AI ואוטונומיה",
+     "en": "Neuromorphic AI & Autonomy"
+    },
+    "power_propulsion": {
+     "emoji": "🚀",
+     "he": "הנעה מתקדמת ואנרגיה",
+     "en": "Advanced Propulsion & Power"
+    },
+    "subsea_maritime": {
+     "emoji": "🌊",
+     "he": "תת-ימי, סונאר וים",
+     "en": "Subsea Acoustics & Maritime"
+    },
+    "energetics_mfg": {
+     "emoji": "💥",
+     "he": "אנרגטיקה וייצור 3D זול",
+     "en": "Energetics & Low-Cost 3D Mfg"
+    },
+    "hpm_stealth": {
+     "emoji": "🛡️",
+     "he": "HPM, מטא-חומרים וחמקנות",
+     "en": "HPM, Metamaterials & Stealth"
+    },
+    "seekers_targeting": {
+     "emoji": "🎯",
+     "he": "ראשי ביות (Seekers)",
+     "en": "RF/IIR/Dual-Mode Seekers"
+    },
+    "aero_concepts_flow": {
+     "emoji": "✈️",
+     "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+     "en": "Aerodynamics & Aero Concepts"
+    },
+    "trajectory_guidance": {
+     "emoji": "📐",
+     "he": "תכנון מסלולים והנחיה",
+     "en": "Optimal Trajectory & Guidance"
+    }
+   },
+   "items": [
+    {
+     "id": "S1",
+     "pillar": "quantum_pnt",
+     "domains": [
+      "aerial",
+      "air"
+     ],
+     "trl": "TRL 4-5",
+     "horizon": {
+      "he": "5–7 שנים",
+      "en": "5-7 yrs"
+     },
+     "source": "NASA Aeronautics",
+     "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "h": {
+      "he": "תקשורת קוונטית מוטסת: שידור פוטונים בודדים בין מטוס לתחנה קרקעית",
+      "en": "Airborne Quantum Communications: Single Photon Transmission Between Aircraft and Ground"
+     },
+     "discovery": {
+      "he": "הדגמה ראשונה של שידור חלקיקי אור בודדים ממערכת מוטסת לתחנה קרקעית, המהווה צעד קריטי לקראת רשתות קוונטיות לאומיות.",
+      "en": "First demonstration of sending individual particles of light between an aircraft and a ground station, a critical step toward nationwide quantum networks."
+     },
+     "defense_app": {
+      "he": "יצירת ערוצי תקשורת חסיני ציתות לחלוטין עבור כטב״ם ופלטפורמות מאוישות, המבוססים על חוקי הפיזיקה ולא על הצפנה מתמטית.",
+      "en": "Creation of completely unhackable communication channels for UAVs and manned platforms, based on physical laws rather than mathematical encryption."
+     },
+     "israel": {
+      "he": "רלוונטי מאוד למאמצי מפא״ת בתחום המחשוב והתקשורת הקוונטית להגנה על נכסים אסטרטגיים.",
+      "en": "Highly relevant to DDR&D (MAFAT) efforts in quantum computing and communications for protecting strategic assets."
+     },
+     "photo_local": "img/2026-12-24-science/S1.jpg",
+     "photo_url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg",
+     "photo_credit_en": "Figure / Photo: NASA Aeronautics",
+     "photo_credit_he": "איור / תמונה: NASA Aeronautics",
+     "geo": {
+      "lat": 32.0341,
+      "lng": 34.7639,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s1",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "pillar": "hpm_stealth",
+     "domains": [
+      "air",
+      "aerial"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "4–6 שנים",
+      "en": "4-6 yrs"
+     },
+     "source": "arXiv Applied Physics",
+     "url": "https://arxiv.org/abs/2612.35251v1",
+     "h": {
+      "he": "מטא-משטח קונפורמי פסיבי להולכת גלים מסביב לפינות מבנים",
+      "en": "Passive Conformal Metasurface for Wave Transport Around Building Corners"
+     },
+     "discovery": {
+      "he": "תכנון ואימות ניסיוני של מטא-משטח פסיבי לחלוטין המסוגל ללכוד גל אלקטרומגנטי, להוליכו כגל שטח מסביב לפינה, ולהקרינו מחדש בצד השני.",
+      "en": "Design and experimental validation of a completely passive metasurface capable of capturing an EM wave, guiding it as a surface wave around a corner, and reradiating it."
+     },
+     "defense_app": {
+      "he": "מאפשר תקשורת ולוחמה אלקטרונית (ל״א) בקו ראייה חסום (NLOS) בסביבה אורבנית ללא צורך במקורות כוח חיצוניים או ממסרים פעילים.",
+      "en": "Enables Non-Line-of-Sight (NLOS) communications and EW in urban environments without the need for external power sources or active relays."
+     },
+     "israel": {
+      "he": "טכנולוגיה קריטית לשיפור הקישוריות של כוחות חי״ר ויחידות מיוחדות בלוחמה בשטח בנוי.",
+      "en": "Critical technology for improving connectivity for infantry and special forces in urban warfare (CQB) scenarios."
+     },
+     "photo_local": "",
+     "geo": {
+      "lat": 31.8994,
+      "lng": 34.9282,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s2",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "pillar": "subsea_maritime",
+     "domains": [
+      "naval"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "3–5 שנים",
+      "en": "3-5 yrs"
+     },
+     "source": "arXiv Subsea Acoustics & Maritime Autonomy",
+     "url": "https://arxiv.org/abs/2612.11612v1",
+     "h": {
+      "he": "TIDE ACOMMs: תכנון ערוצי תקשורת תת-ימיים מבוסס חיזוי דינמיקת האוקיינוס",
+      "en": "TIDE ACOMMs: Ocean Dynamics-Based Underwater Acoustic Channel Planning"
+     },
+     "discovery": {
+      "he": "מעבר מהערכת ערוץ ריאקטיבית לתכנון ערוץ פרואקטיבי על ידי הסקת מצב התפשטות האקוסטיקה מהמצב הפיזיקלי של האוקיינוס (טורבולנציה) לפני השידור.",
+      "en": "Shift from reactive channel estimation to proactive planning by inferring acoustic propagation from the physical state of the ocean (turbulence) before transmission."
+     },
+     "defense_app": {
+      "he": "שיפור דרמטי באמינות ורוחב הפס של תקשורת בין צוללות לכטב״מים תת-ימיים (UUVs) במים רדודים וסוערים.",
+      "en": "Dramatic improvement in reliability and bandwidth for submarine-to-UUV communications in shallow, turbulent littoral waters."
+     },
+     "israel": {
+      "he": "חיוני להפעלה מבצעית של נחילי כשב״מים (UUVs) בזירה הימית הצפונית והדרומית.",
+      "en": "Essential for the operational deployment of UUV swarms in Israel's northern and southern maritime arenas."
+     },
+     "photo_local": "",
+     "geo": {
+      "lat": 31.9365,
+      "lng": 34.7408,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s3",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S5",
+     "pillar": "photonics_laser",
+     "domains": [
+      "air"
+     ],
+     "trl": "TRL 2-3",
+     "horizon": {
+      "he": "8–10 שנים",
+      "en": "8-10 yrs"
+     },
+     "source": "Nature Photonics",
+     "url": "https://www.nature.com/articles/s41566-026-02057-0",
+     "h": {
+      "he": "מבזק גמא (Gamma Flash) ננומטרי מונע לייזר",
+      "en": "Laser-Driven Nano-Size Gamma Flash Demonstration"
+     },
+     "discovery": {
+      "he": "יצירת פרץ קרינת גמא בעוצמה גבוהה בקנה מידה ננומטרי באמצעות דחיפת לייזר, המאפשרת מחקר של אינטראקציות חומר-אור קיצוניות.",
+      "en": "Creation of a high-intensity gamma-ray burst at the nano-scale using laser driving, enabling study of extreme light-matter interactions."
+     },
+     "defense_app": {
+      "he": "סימולציה של השפעות קרינה גרעינית על אלקטרוניקה צבאית ובחינת עמידות (Rad-Hard) של רכיבים קריטיים במעבדה.",
+      "en": "Simulation of nuclear radiation effects on military electronics and testing the radiation hardness (Rad-Hard) of critical components in a lab setting."
+     },
+     "israel": {
+      "he": "תשתית מדעית חשובה למעבדות הלאומיות ולבחינת שרידות מערכות נגד פולס אלקטרומגנטי (EMP).",
+      "en": "Important scientific infrastructure for national labs and testing system survivability against EMP effects."
+     },
+     "photo_local": "img/2026-12-24-science/S5.jpg",
+     "photo_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41566-026-02057-0/MediaObjects/41566_2026_2057_Fig1_HTML.png",
+     "photo_credit_en": "Figure / Photo: Nature Photonics",
+     "photo_credit_he": "איור / תמונה: Nature Photonics",
+     "geo": {
+      "lat": 32.0963,
+      "lng": 34.5874,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s5",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S6",
+     "pillar": "semiconductors_radar",
+     "domains": [
+      "air",
+      "strike"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "4–5 שנים",
+      "en": "4-5 yrs"
+     },
+     "source": "ScienceDaily Physics",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+     "h": {
+      "he": "שבב פוטוני זעיר להמרת צבעי לייזר ללא כוונון אקטיבי",
+      "en": "Tiny Photonic Chip for Passive Laser Color Transformation"
+     },
+     "discovery": {
+      "he": "שבב המבוסס על טבעות מיקרוסקופיות הממיר צבע לייזר יחיד לשלושה צבעים חדשים באופן פסיבי, ללא צורך בחימום או כוונון חשמלי.",
+      "en": "A chip using microscopic rings that passively transforms a single laser color into three new colors without active tuning or heating."
+     },
+     "defense_app": {
+      "he": "מזעור דרמטי של מכ״מים פוטוניים וחיישנים רב-ספקטרליים לטילים, תוך הפחתת צריכת האנרגיה והחתימה התרמית.",
+      "en": "Dramatic miniaturization of photonic radars and multi-spectral sensors for missiles, reducing power consumption and thermal signature."
+     },
+     "israel": {
+      "he": "טכנולוגיה מאפשרת לדור הבא של מכ״מים קומפקטיים לכטב״מים קטנים וחימוש משוטט.",
+      "en": "Enabling technology for the next generation of compact radars for small UAVs and loitering munitions."
+     },
+     "photo_local": "img/2026-12-24-science/S6.jpg",
+     "photo_url": "https://www.sciencedaily.com/images/1920/new-chip-unlocks-color-conversion.webp",
+     "photo_credit_en": "Figure / Photo: ScienceDaily Physics",
+     "photo_credit_he": "איור / תמונה: ScienceDaily Physics",
+     "geo": {
+      "lat": 32.0143,
+      "lng": 34.9908,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s6",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S7",
+     "pillar": "materials_hypersonic",
+     "domains": [
+      "strike"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "5–7 שנים",
+      "en": "5-7 yrs"
+     },
+     "source": "arXiv Fluid Dynamics (Hypersonics/Scramjet)",
+     "url": "https://arxiv.org/abs/2612.25412v1",
+     "h": {
+      "he": "קירור צינורות חום לקצוות תקיפה היפר-סאוניים",
+      "en": "Heat-Pipe-Cooled Hypersonic Leading Edges"
+     },
+     "discovery": {
+      "he": "מתודולוגיה מאוחדת המשלבת זרימה, תרמיקה ומבנה להערכת קצוות תקיפה מקוררים בצינורות חום, המאפשרת פיזור חום קיצוני בנקודות הסטגנציה.",
+      "en": "A unified fluid-thermal-structural methodology for evaluating heat-pipe-cooled hypersonic leading edges, enabling extreme heat dissipation at stagnation points."
+     },
+     "defense_app": {
+      "he": "מניעת כשל מבני בטילים היפר-סאוניים עקב עומסים תרמיים מקומיים, מה שמאפשר טיסה ממושכת במהירויות גבוהות ללא שחיקת המעטפת.",
+      "en": "Prevents structural failure in hypersonic missiles due to localized aeroheating, allowing sustained high-speed flight without airframe ablation."
+     },
+     "israel": {
+      "he": "קריטי לפיתוח מיירטים היפר-סאוניים ומערכות תקיפה ארוכות טווח של רפא״ל והתעשייה האווירית.",
+      "en": "Critical for the development of hypersonic interceptors and long-range strike systems by Rafael and IAI."
+     },
+     "photo_local": "img/2026-12-24-science/S7.jpg",
+     "photo_url": "https://arxiv.org/html/2612.25412v1/Fig8.png",
+     "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics (Hypersonics/Scramjet)",
+     "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics (Hypersonics/Scramjet)",
+     "geo": {
+      "lat": 32.2441,
+      "lng": 34.6725,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s7",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S8",
+     "pillar": "neuromorphic_autonomy",
+     "domains": [
+      "aerial",
+      "strike"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "3–5 שנים",
+      "en": "3-5 yrs"
+     },
+     "source": "arXiv Robotics & Swarms",
+     "url": "https://arxiv.org/abs/2612.38689v1",
+     "h": {
+      "he": "ניווט כטב״ם מבוסס תמונת-יעד ללא מפות או GPS",
+      "en": "IC2: Aerial Image-Goal Navigation via World Models"
+     },
+     "discovery": {
+      "he": "מסגרת IC2 המשתמשת במודלי עולם כדי לדמיין, להשוות ולתקן מסלולי טיסה בזמן אמת על בסיס תמונת יעד בודדת בלבד.",
+      "en": "The IC2 framework uses world models to imagine, compare, and correct flight trajectories in real-time based on a single goal image."
+     },
+     "defense_app": {
+      "he": "מאפשר לכטב״ם מתאבד או רחפן סיור להגיע ליעד בסביבה חסומה אלקטרונית (GPS-denied) ללא צורך בתקשורת או במפות מוקדמות.",
+      "en": "Enables loitering munitions or ISR drones to reach targets in GPS-denied environments without needing communication or pre-loaded maps."
+     },
+     "israel": {
+      "he": "רלוונטי מאוד ליחידות המפעילות כטב״ם טקטי באזורי ל״א אינטנסיביים.",
+      "en": "Highly relevant for units operating tactical UAVs in intense EW environments."
+     },
+     "photo_local": "img/2026-12-24-science/S8.jpg",
+     "photo_url": "https://arxiv.org/html/2612.38689v1/fig1_teaser.png",
+     "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+     "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms",
+     "geo": {
+      "lat": 32.0028,
+      "lng": 34.6357,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s8",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S9",
+     "pillar": "trajectory_guidance",
+     "domains": [
+      "strike"
+     ],
+     "trl": "TRL 7-8",
+     "horizon": {
+      "he": "1–2 שנים",
+      "en": "1-2 yrs"
+     },
+     "source": "arXiv Systems & Control (Guidance/Swarms)",
+     "url": "https://arxiv.org/abs/2612.34011v1",
+     "h": {
+      "he": "אלגוריתם הנחיה פולינומי חסין וחסכוני בדלק",
+      "en": "Robust Polynomial Guidance for Precision Landing"
+     },
+     "discovery": {
+      "he": "פורמולציה של הנחיה פולינומית אנליטית בחוג סגור שהוכחה מבצעית במשימת Chandrayaan-3, המבטיחה דיוק נחיתה גבוה תחת אי-ודאות.",
+      "en": "A closed-loop analytical polynomial guidance formulation flight-proven on Chandrayaan-3, ensuring high landing precision under uncertainty."
+     },
+     "defense_app": {
+      "he": "שיפור הדיוק הסופי (CEP) של טילים בליסטיים ומערכות נחיתה אוטונומיות לאספקה בהיטס.",
+      "en": "Improves the Circular Error Probable (CEP) of ballistic missiles and autonomous aerial delivery landing systems."
+     },
+     "israel": {
+      "he": "יכול לשדרג את יכולות הדיוק של טילי הקרקע-קרקע של צה״ל.",
+      "en": "Can upgrade the precision capabilities of IDF surface-to-surface missiles."
+     },
+     "photo_local": "img/2026-12-24-science/S9.jpg",
+     "photo_url": "https://arxiv.org/html/2612.34011v1/pd_profile.png",
+     "photo_credit_en": "Figure / Photo: arXiv Systems & Control (Guidance/Swarms)",
+     "photo_credit_he": "איור / תמונה: arXiv Systems & Control (Guidance/Swarms)",
+     "geo": {
+      "lat": 32.1722,
+      "lng": 34.8705,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s9",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S10",
+     "pillar": "aero_concepts_flow",
+     "domains": [
+      "aerial"
+     ],
+     "trl": "TRL 3-4",
+     "horizon": {
+      "he": "4–6 שנים",
+      "en": "4-6 yrs"
+     },
+     "source": "arXiv Aerodynamics, Flow Control & Aero Concepts",
+     "url": "https://arxiv.org/abs/2612.36470v1",
+     "h": {
+      "he": "הנעת פלזמה DBD בלחצים תת-אטמוספריים",
+      "en": "DBD Plasma Thrust at Sub-Atmospheric Pressures"
+     },
+     "discovery": {
+      "he": "מודל חצי-אמפירי המאפיין את דחף הפלזמה בלחצים נמוכים (עד 11 קילו-פסקל), המאפשר שליטה בזרימה בגבהים רב.",
+      "en": "A semi-empirical model characterizing plasma thrust at low pressures (down to 11 kPa), enabling flow control at high altitudes."
+     },
+     "defense_app": {
+      "he": "שליטה בטיסה ללא הגאים מכניים (Stealthy Control) עבור כטב״מים הפועלים בגובה רב (HAPS) ומזל״טים חמקנים.",
+      "en": "Flight control without mechanical actuators (stealthy control) for High-Altitude Pseudo-Satellites (HAPS) and stealth UAVs."
+     },
+     "israel": {
+      "he": "רלוונטי לפיתוח פלטפורמות שהייה ממושכת בגובה רב לאיסוף מודיעין.",
+      "en": "Relevant for developing high-altitude long-endurance (HALE) platforms for ISR."
+     },
+     "photo_local": "",
+     "geo": {
+      "lat": 31.8771,
+      "lng": 34.7245,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s10",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    },
+    {
+     "id": "S11",
+     "pillar": "photonics_laser",
+     "domains": [
+      "air",
+      "aerial"
+     ],
+     "trl": "TRL 2-3",
+     "horizon": {
+      "he": "6–8 שנים",
+      "en": "6-8 yrs"
+     },
+     "source": "arXiv Plasma Physics (EP/Laser-Plasma/HPM)",
+     "url": "https://arxiv.org/abs/2612.18005v1",
+     "h": {
+      "he": "יצירת אלומות וורטקס (Vortex Beams) מרובות מצבים",
+      "en": "Vortex Beams with Multiple Topological Charge Modes"
+     },
+     "discovery": {
+      "he": "שימוש במניפת אור פלזמה רב-טבעתית ליצירת אלומות לייזר בעלות מומנט זוויתי מסלולי (OAM) מרובה.",
+      "en": "Using a multi-ring plasma light fan to generate laser beams with multiple orbital angular momentum (OAM) modes."
+     },
+     "defense_app": {
+      "he": "תקשורת לייזר חסינת שיבוש ברוחב פס עצום ושיפור רזולוציית מכ״ם אופטי (LIDAR) לזיהוי מטרות מורכבות.",
+      "en": "Jam-resistant laser communications with massive bandwidth and improved LIDAR resolution for complex target identification."
+     },
+     "israel": {
+      "he": "פוטנציאל לשדרוג מערכות תקשורת בין לוויינים וכטב״מים אסטרטגיים.",
+      "en": "Potential for upgrading communication systems between satellites and strategic UAVs."
+     },
+     "photo_local": "",
+     "geo": {
+      "lat": 32.0882,
+      "lng": 34.6498,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-science__s11",
+       "name_en": "Defense Technology System",
+       "name_he": "מערכת טכנולוגיה צבאית",
+       "manufacturer": "Defense Industry",
+       "country": "Global",
+       "category_en": "Defense Technology System",
+       "category_he": "מערכת טכנולוגיה צבאית",
+       "specs_en": "",
+       "specs_he": ""
+      }
+     ]
+    }
+   ],
+   "photos": {
+    "S1": {
+     "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg",
+     "local_src": "img/2026-12-24-science/S1.jpg",
+     "outlet": "NASA Aeronautics",
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_verified": true,
+     "bytes": 414515
+    },
+    "S4": {
+     "url": "https://arxiv.org/html/2612.38237v1/figures/overview.png",
+     "local_src": "img/2026-12-24-science/S4.jpg",
+     "outlet": "arXiv Computer Vision",
+     "context_method": "arxiv_html_figure",
+     "context_verified": true,
+     "bytes": 105113
+    },
+    "S5": {
+     "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41566-026-02057-0/MediaObjects/41566_2026_2057_Fig1_HTML.png",
+     "local_src": "img/2026-12-24-science/S5.jpg",
+     "outlet": "Nature Photonics",
+     "context_method": "heuristic",
+     "context_verified": true,
+     "bytes": 95934
+    },
+    "S6": {
+     "url": "https://www.sciencedaily.com/images/1920/new-chip-unlocks-color-conversion.webp",
+     "local_src": "img/2026-12-24-science/S6.jpg",
+     "outlet": "ScienceDaily Physics",
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_verified": true,
+     "bytes": 236884
+    },
+    "S7": {
+     "url": "https://arxiv.org/html/2612.25412v1/Fig8.png",
+     "local_src": "img/2026-12-24-science/S7.jpg",
+     "outlet": "arXiv Fluid Dynamics (Hypersonics/Scramjet)",
+     "context_method": "arxiv_html_figure",
+     "context_verified": true,
+     "bytes": 48896
+    },
+    "S8": {
+     "url": "https://arxiv.org/html/2612.38689v1/fig1_teaser.png",
+     "local_src": "img/2026-12-24-science/S8.jpg",
+     "outlet": "arXiv Robotics & Swarms",
+     "context_method": "arxiv_html_figure",
+     "context_verified": true,
+     "bytes": 48429
+    },
+    "S9": {
+     "url": "https://arxiv.org/html/2612.34011v1/pd_profile.png",
+     "local_src": "img/2026-12-24-science/S9.jpg",
+     "outlet": "arXiv Systems & Control (Guidance/Swarms)",
+     "context_method": "arxiv_html_figure",
+     "context_verified": true,
+     "bytes": 76782
+    }
+   }
+  },
   "2026-12-23-2200": {
    "date": "2026-12-23",
    "slot": "2200",
@@ -18282,6 +18948,22 @@
        "category_he": "מערכת טכנולוגיה צבאית",
        "specs_en": "",
        "specs_he": ""
+      }
+     ],
+     "src": [],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-24-science"
+     ],
+     "_merged_facts": [],
+     "also": [
+      {
+       "h": {
+        "he": "למידה מצטברת חוצת-פלטפורמות לזיהוי מטרות אינפרה-אדום קטנות (IRSTD)",
+        "en": "Cross-Platform Domain-Incremental Learning for Infrared Small Target Detection"
+       },
+       "t": "",
+       "edition": "2026-12-24-science"
       }
      ]
     },
