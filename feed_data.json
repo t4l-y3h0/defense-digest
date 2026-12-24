@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-24-1800",
+ "updated_at": "2026-12-24-2200",
  "dates": [
+  "2026-12-24-2200",
   "2026-12-24-1800",
   "2026-12-24-1400",
   "2026-12-24-1000",
@@ -17572,6 +17573,134 @@
   }
  ],
  "digests": {
+  "2026-12-24-2200": {
+   "date": "2026-12-24",
+   "slot": "2200",
+   "wstart": "2026-12-24T16:03:00Z",
+   "wend": "2026-12-24T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "No breaking defense-technology developments in Domains A (Air & Missile Defense) or B (Aerial Platforms & UAVs) met inclusion thresholds during this reporting window.",
+      "Major items processed during this period were either land-domain systems (Estonian K9 howitzer deliveries, Spanish RMMV military logistics trucks), civil aviation updates, corporate policy pages, or direct duplicates of previously reported stories (Bangladesh J-10CE procurement).",
+      "Intelligence monitoring continues for verified aerial platform unveilings, air defense developments, counter-UAS systems, and military sensor advancements.",
+      "The U.S. Navy achieved its 201st successful flight test of the Trident II D5 submarine-launched ballistic missile (SLBM) following launches from an Ohio-class SSBN off the coast of California.",
+      "Kongsberg Gruppen was selected to supply advanced sonar technology for the Royal Canadian Navy's naval mine countermeasures (MCM) program."
+     ],
+     "he": [
+      "לא נרשמו התפתחויות טכנולוגיות-ביטחוניות משמעותיות בתחומי ההגנה האווירית (תחום A) או הכלים המוטסים והכטב״מים (תחום B) שעמדו ברף הדיווח בחלון הזמן הנוכחי.",
+      "הדיווחים שנסקרו בחלון זה עוסקים במערכות יבשתיות (אספקת תותחי K9 לאסטוניה, משאיות לוגיסטיקה עבור ספרד), תעופה אזרחית, עדכונים תאגידיים או דיווחים כפולים שכבר כוסו במהדורות קודמות (עסקת מטוסי J-10CE לבנגלדש).",
+      "המערך ממשיך במעקב רציף אחר חשיפות טכנולוגיות, ניסויים מבצעיים וחוזים מאומתים בתחומי התעופה וההגנה האווירית.",
+      "הצי האמריקני ביצע בהצלחה את ניסוי הטיסה ה-201 של הטיל הבליסטי מבוסס-הצוללות Trident II D5, ששוגר מצוללת מסדרת אוהיו מול חופי קליפורניה.",
+      "חברת קונגסברג (Kongsberg Gruppen) נבחרה לאספקת טכנולוגיית סונאר מתקדמת עבור תוכנית לוחמת המוקשים הימית (MCM) של הצי המלכותי הקנדי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Mine Countermeasures / Sonar",
+     "typeHe": "לוחמת מוקשים ימית / סונאר",
+     "h": {
+      "en": "Kongsberg Selected to Provide Advanced Sonar Systems for Canadian Mine Countermeasures Program",
+      "he": "קונגסברג נבחרה לאספקת מערכות סונאר מתקדמות לתוכנית לוחמת המוקשים הימית של קנדה"
+     },
+     "s": {
+      "en": "Kongsberg Gruppen has been awarded a contract to supply advanced sonar technology for the Royal Canadian Navy's mine countermeasures (MCM) program. The systems will deliver high-resolution underwater mapping and target classification capabilities for naval mine warfare.",
+      "he": "חברת קונגסברג הנורווגית זכתה בחוזה לאספקת טכנולוגיית סונאר מתקדמת עבור תוכנית לוחמת המוקשים הימית (MCM) של הצי המלכותי הקנדי. המערכות יספקו יכולות מיפוי תת-ימי ברזולוציה גבוהה וסיווג מטרות לצרכי לוחמת מוקשים ימית."
+     },
+     "what": {
+      "en": "Under the agreement, Kongsberg will equip the Royal Canadian Navy with its specialized acoustic sonar suite tailored for naval mine countermeasures operations. The system enhances high-resolution subsea detection, classification, and tracking of sea mines and underwater hazards, improving operational efficiency in shallow and littoral environments.",
+      "he": "במסגרת ההסכם, קונגסברג תצייד את הצי המלכותי הקנדי בחליפת סונאר אקוסטית ייעודית למבצעי לוחמת מוקשים. המערכת משפרת את יכולות הגילוי, הסיווג והאיכון של מוקשים ימיים ואיומים תת-ימיים, ובכך מייעלת את הפעילות המבצעית במים רדודים ובאזורי חוף."
+     },
+     "figs": {
+      "en": "Contract value and unit numbers undisclosed; end-user: Royal Canadian Navy; application: Mine Countermeasures (MCM) Sonar.",
+      "he": "שווי חוזה וכמויות לא פורסמו; משתמש קצה: הצי המלכותי הקנדי; יישום: סונאר ללוחמת מוקשים ימית (MCM).",
+      "val": "",
+      "buyer": "Royal Canadian Navy",
+      "seller": "Kongsberg Gruppen",
+      "item": "Advanced Naval Mine Countermeasures Sonar Technology"
+     },
+     "why": {
+      "en": "Integrating advanced sonar suites into Canadian naval platforms enhances NATO's collective mine warfare, seabed intelligence, and maritime domain awareness capabilities across key Arctic and Atlantic choke points.",
+      "he": "הטמעת חליפות סונאר מתקדמות בפלטפורמות הצי הקנדי מחזקת את יכולות לוחמת המוקשים, המודיעין התת-ימי והשליטה הימית של ברית נאט״ו בנתיבים אסטרטגיים באוקיינוס האטלנטי ובאזור הארקטי."
+     },
+     "israel": {
+      "en": "The integration of advanced subsea sensing technology reflects global procurement trends in naval MCM, where Israeli defense firms (including Elbit Systems and DSIT Solutions) active in autonomous MCM and underwater sonar platforms compete for global contracts.",
+      "he": "ההצטיידות בטכנולוגיות חישה תת-ימיות מתקדמות משקפת מגמה עולמית בתחום לוחמת המוקשים הימית, שבו חברות ביטחוניות ישראליות (בהן אלביט מערכות ו-DSIT) מתחרות על חוזים בינלאומיים עם פלטפורמות סונאר וכלי שיט אוטונומיים."
+     },
+     "src": [
+      {
+       "t": "Kongsberg Gruppen",
+       "u": "https://www.kongsberg.com/news/news-archive/2026/kongsberg-selected-to-supply-advanced-sonar-technology-for-canadian-naval-mine-countermeasures-program"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.kongsberg.com/globalassets/kongsberg/news-and-events/news/2026/dominion-dynamics/hisas2020_3_1693x952.jpg?width=1000&rxy=0.5,0.5",
+     "photo_outlet": "Kongsberg Gruppen",
+     "geo": {
+      "lat": 31.9644,
+      "lng": 34.583,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-2200__d1",
+       "name_en": "Advanced Naval Mine Countermeasures Sonar Technology",
+       "name_he": "Advanced Naval Mine Countermeasures Sonar Technology (לוחמת מוקשים ימית / סונאר)",
+       "manufacturer": "Kongsberg Gruppen",
+       "country": "CA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Contract value and unit numbers undisclosed; end-user: Royal Canadian Navy; application: Mine Countermeasures (MCM) Sonar.",
+       "specs_he": "שווי חוזה וכמויות לא פורסמו; משתמש קצה: הצי המלכותי הקנדי; יישום: סונאר ללוחמת מוקשים ימית (MCM)."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-24-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.kongsberg.com/globalassets/kongsberg/news-and-events/news/2026/dominion-dynamics/hisas2020_3_1693x952.jpg?width=1000&rxy=0.5,0.5",
+     "outlet": "Kongsberg Gruppen",
+     "caption_en": "Kongsberg Selected to Provide Advanced Sonar Systems for Canadian Mine Countermeasures Program",
+     "caption_he": "קונגסברג נבחרה לאספקת מערכות סונאר מתקדמות לתוכנית לוחמת המוקשים הימית של קנדה",
+     "credit_en": "Photo via Kongsberg Gruppen",
+     "credit_he": "תמונה דרך Kongsberg Gruppen",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Synthetic Aperture Sonar (SAS) imagery of a shipwreck",
+     "context_reason": "The image displays high-resolution sonar output, which directly illustrates the capabilities of the Kongsberg HISAS (High-Resolution Synthetic Aperture Sonar) technology mentioned in the article.",
+     "dimensions": "1000x562",
+     "local_src": "img/2026-12-24-2200/D1.jpg"
+    }
+   }
+  },
   "2026-12-24-1800": {
    "date": "2026-12-24",
    "slot": "1800",
