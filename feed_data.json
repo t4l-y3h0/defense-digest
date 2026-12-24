@@ -3,6 +3,7 @@
  "updated_at": "2026-H2-science-deepdive",
  "dates": [
   "2026-H2-science-deepdive",
+  "2026-12-24-1000",
   "2026-12-24-0600",
   "2026-12-23-2200",
   "2026-12-23-1800",
@@ -14092,6 +14093,559 @@
     }
    ],
    "photos": {}
+  },
+  "2026-12-24-1000": {
+   "date": "2026-12-24",
+   "slot": "1000",
+   "wstart": "2026-12-24T04:02:00Z",
+   "wend": "2026-12-24T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany has formalized its first sovereign space-based missile warning capability with a contract for Airbus-led geostationary satellites.",
+      "Bangladesh signed a landmark agreement exceeding USD 2 billion for 20 Chinese J-10CE multirole fighter jets.",
+      "India's HAL has commenced assembly of the CATS Warrior UCAV prototype, targeting taxi trials in late 2027 for its 'Loyal Wingman' program.",
+      "U.S. Navy achieves a historic milestone of 201 successful test launches of the Trident II D5 submarine-launched ballistic missile following recent Pacific trials.",
+      "Turkish shipyard DESAN partners with U.S. firm ECR via MoU to bid for U.S. Navy frigate production contracts."
+     ],
+     "he": [
+      "גרמניה חתמה על חוזה רשמי לרכישת לווייני התרעה מפני טילים במסלול גיאו-סטציונרי בהובלת איירבוס, ובכך ביססה יכולת ריבונית ראשונה מסוגה עבורה.",
+      "בנגלדש חתמה על הסכם היסטורי בשווי של למעלה מ-2 מיליארד דולר לרכישת 20 מטוסי קרב סיניים מדגם J-10CE.",
+      "חברת HAL ההודית החלה בהרכבת אב-הטיפוס של הכטב״ם CATS Warrior, עם צפי לניסויי הסעה בסוף 2027 כחלק מתוכנית ה-״כטב״ם ליווי קרבי״.",
+      "צי ארה״ב רשם ציון דרך אסטרטגי עם השיגור ה-201 המוצלח של הטיל הבליסטי Trident II D5 מצוללת, לאחר סדרת ניסויים אחרונה באוקיינוס השקט.",
+      "מספנת DESAN הטורקית וחברת ECR האמריקנית חתמו על מזכר הבנות להתמודדות משותפת על חוזי ייצור פריגטות עבור צי ארה״ב."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Pentagon Releases New Counter-Drone Fundamentals Handbook",
+      "he": "הפנטגון פרסם מדריך יסודות חדש למערכות הגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "The U.S. military has published a comprehensive handbook for defending against Groups 1-3 small UAS, emphasizing a layered defense strategy.",
+      "he": "צבא ארה״ב פרסם מדריך מקיף להגנה מפני כטב״מים קטנים (קבוצות 1-3), תוך הדגשת אסטרטגיית הגנה רב-שכבתית."
+     },
+     "what": {
+      "en": "Released by the Joint Interagency Task Force 401 (JIATF-401), the handbook provides practical guidance for countering drones weighing between 20 and 1,320 pounds. It incorporates lessons from the Russia-Ukraine war, described as a 'data-rich operational laboratory.' The doctrine stresses that no single system is a 'silver bullet,' requiring a combination of detection, tracking, identification, and defeat capabilities (kinetic and non-kinetic) integrated with trained personnel and appropriate authorities.",
+      "he": "המדריך, שפורסם על ידי כוח המשימה הבין-סוכנותי המשותף 401 (JIATF-401), מספק הנחיות מעשיות להתמודדות עם כטב״מים במשקל שבין 20 ל-1,320 פאונד. הוא משלב לקחים ממלחמת רוסיה-אוקראינה, המתוארת כ-״מעבדה מבצעית עשירה בנתונים״. הדוקטרינה מדגישה כי אין מערכת אחת המהווה ״פתרון קסם״, ונדרש שילוב של יכולות גילוי, עקיבה, זיהוי ונטרול (קינטי ולא-קינטי) המשולבות עם כוח אדם מיומן וסמכויות מתאימות."
+     },
+     "figs": {
+      "en": "Target Groups: 1-3 (20 to 1,320 lbs); Chapters: 8; Lead Agency: JIATF-401.",
+      "he": "קבוצות יעד: 1-3 (20 עד 1,320 פאונד); פרקים: 8; סוכנות מובילה: JIATF-401.",
+      "val": "None disclosed",
+      "buyer": "U.S. Armed Forces",
+      "seller": "Pentagon / JIATF-401",
+      "item": "Counter-sUAS Fundamentals Handbook"
+     },
+     "why": {
+      "en": "Standardizes C-UAS doctrine across the force to address the proliferation of cheap, lethal drones in modern conflict.",
+      "he": "המדריך מבצע סטנדרטיזציה לדוקטרינת ההגנה נגד כטב״מים בכלל הצבא כדי לתת מענה לתפוצה של כטב״מים זולים וקטלניים בעימותים מודרניים."
+     },
+     "israel": {
+      "en": "Directly aligns with IDF's ongoing efforts to formalize C-UAS doctrine following lessons from the 'Iron Swords' war and northern border threats.",
+      "he": "המדריך תואם ישירות למאמצי צה״ל לגבש דוקטרינת הגנה נגד כטב״מים בעקבות לקחי מלחמת ״חרבות ברזל״ והאיומים בגבול הצפון."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/counter-drone-cover.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.672,
+      "lng": -77.0485,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1000__a1",
+       "name_en": "Counter-sUAS Fundamentals Handbook",
+       "name_he": "Counter-sUAS Fundamentals Handbook (לוחמה בכטב״ם)",
+       "manufacturer": "Pentagon / JIATF-401",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Target Groups: 1-3 (20 to 1,320 lbs); Chapters: 8; Lead Agency: JIATF-401.",
+       "specs_he": "קבוצות יעד: 1-3 (20 עד 1,320 פאונד); פרקים: 8; סוכנות מובילה: JIATF-401."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Space-Based ISR",
+     "typeHe": "מודיעין וסיור מבוסס חלל",
+     "h": {
+      "en": "Germany Formalizes Order for Sovereign Missile Warning Satellites from Airbus",
+      "he": "גרמניה חתמה על חוזה רשמי להזמנת לווייני התרעה מפני טילים מאיירבוס"
+     },
+     "s": {
+      "en": "Airbus will serve as prime contractor for Germany's first geostationary missile-warning satellites, with OHB as subcontractor, targeting initial capability by the early 2030s.",
+      "he": "איירבוס תשמש כקבלן ראשי עבור לווייני ההתרעה הראשונים של גרמניה במסלול גיאו-סטציונרי, כאשר חברת OHB תשמש כקבלן משנה, במטרה להגיע לכשירות מבצעית בתחילת שנות ה-2030."
+     },
+     "what": {
+      "en": "The satellites will utilize advanced infrared (IR) sensors to detect the thermal signatures of ballistic missiles and other aerial threats from geostationary orbit. This sovereign capability will end European reliance on the U.S. SBIRS and Next-Gen OPIR constellations. Data will be integrated into national and allied networks via the Franco-German JEWEL initiative and coordinated with ground-based air defense for rapid fire control. The project is also supported by the European Defence Fund (EDF) to anchor a broader European early-warning architecture.",
+      "he": "הלוויינים יעשו שימוש בחיישני אינפרא-אדום (IR) מתקדמים לזיהוי חתימות חום של טילים בליסטיים ואיומים אוויריים אחרים ממסלול גיאו-סטציונרי. יכולת ריבונית זו תסיים את ההסתמכות האירופית על מערכות SBIRS ו-Next-Gen OPIR האמריקאיות. הנתונים יוזנו לרשתות לאומיות ושל בעלות ברית באמצעות יוזמת JEWEL הצרפתית-גרמנית ויסונכרנו עם מערכות הגנה אווירית קרקעיות לבקרת אש מהירה. הפרויקט נתמך גם על ידי קרן ההגנה האירופית (EDF) כעוגן לארכיטקטורת התרעה מוקדמת אירופית רחבה יותר."
+     },
+     "figs": {
+      "en": "IOC: Early 2030s; Orbit: Geostationary (GEO); Prime: Airbus Defence and Space; Sub: OHB.",
+      "he": "יכולת מבצעית ראשונית: תחילת שנות ה-2030; מסלול: גיאו-סטציונרי (GEO); קבלן ראשי: Airbus Defence and Space; קבלן משנה: OHB.",
+      "val": "None disclosed",
+      "buyer": "Bundeswehr",
+      "seller": "Airbus Defence and Space",
+      "item": "Missile Warning Satellites"
+     },
+     "why": {
+      "en": "Establishes European strategic autonomy in space-based early warning, critical for countering hypersonic and ballistic threats without total reliance on U.S. assets.",
+      "he": "הפרויקט מבסס אוטונומיה אסטרטגית אירופית בהתרעה מוקדמת מהחלל, החיונית להתמודדות עם איומים היפר-סוניים ובליסטיים ללא תלות מוחלטת בנכסים אמריקאיים."
+     },
+     "israel": {
+      "en": "Relevant to Israel's Arrow and David's Sling interoperability with NATO/European missile defense architectures and potential industrial cooperation in IR sensor technology.",
+      "he": "הנושא רלוונטי ליכולות הקישוריות של מערכות ״חץ״ ו״קלע דוד״ עם ארכיטקטורות הגנה מטילים של נאט״ו ואירופה, וכן לשיתוף פעולה תעשייתי פוטנציאלי בטכנולוגיית חיישני IR."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/germany-orders-missile-warning-satellites-from-airbus"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2025/11/SPACE2.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "update_of": {
+      "edition": "2026-11-17",
+      "id": "A7",
+      "uid": "2026-11-17__A7",
+      "date": "2026-11-17",
+      "h": {
+       "en": "Germany nears EUR 25M+ parliamentary green light for two GEO missile-detection satellites with Airbus and OHB",
+       "he": "גרמניה לקראת אישור פרלמנטרי לרכש שני לווייני התרעה גיאוסטציונריים לגילוי טילים של איירבוס ו-OHB"
+      },
+      "prev_summary": {
+       "en": "Germany was nearing parliamentary approval and concluding negotiations for two geostationary missile-detection satellites from Airbus and OHB.",
+       "he": "גרמניה התקרבה לאישור הפרלמנט ולסיום המשא ומתן לרכישת שני לווייני גילוי טילים במסלול גאוסטציונרי מאיירבוס ומ-OHB."
+      },
+      "new_info": {
+       "en": "Germany has officially formalized the order with Airbus as the prime contractor and OHB as the subcontractor for the missile-warning satellite system.",
+       "he": "גרמניה חתמה רשמית על ההזמנה, כאשר חברת איירבוס תשמש כקבלנית ראשית ו-OHB כקבלנית משנה עבור מערכת לווייני ההתרעה."
+      }
+     },
+     "geo": {
+      "lat": 50.7617,
+      "lng": 7.0797,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1000__b1",
+       "name_en": "Missile Warning Satellites",
+       "name_he": "Missile Warning Satellites (מודיעין וסיור מבוסס חלל)",
+       "manufacturer": "Airbus Defence and Space",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "IOC: Early 2030s; Orbit: Geostationary (GEO); Prime: Airbus Defence and Space; Sub: OHB.",
+       "specs_he": "יכולת מבצעית ראשונית: תחילת שנות ה-2030; מסלול: גיאו-סטציונרי (GEO); קבלן ראשי: Airbus Defence and Space; קבלן משנה: OHB."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UCAV",
+     "typeHe": "כטב״ם תקיפה",
+     "h": {
+      "en": "HAL Commences Assembly of CATS Warrior Loyal Wingman Prototype",
+      "he": "חברת HAL החלה בהרכבת אב-הטיפוס של הכטב״ם CATS Warrior"
+     },
+     "s": {
+      "en": "Hindustan Aeronautics Limited has begun assembling the 2.2-ton CATS Warrior UCAV, with ground-based taxi trials scheduled for the second half of 2027.",
+      "he": "חברת Hindustan Aeronautics Limited החלה בהרכבת הכטב״ם החמוש CATS Warrior במשקל 2.2 טון, כאשר ניסויי הסעה קרקעיים מתוכננים למחצית השנייה של שנת 2027."
+     },
+     "what": {
+      "en": "The CATS Warrior is a stealthy unmanned loyal wingman designed to operate alongside Tejas Mk1A, MkII, and AMCA fighters. It is powered by twin PTAE-W turbojet engines, each producing 3.7 kN of thrust, derived from the Lakshya program. A major milestone was reached with the delivery of a center-fuselage assembly jig by Tata Elxsi, designed for a complex section comprising over 435 components, many made of advanced composites. The UCAV is intended for high-risk strike, ISR, electronic warfare, and decoy missions.",
+      "he": "ה-CATS Warrior הוא כטב״ם ליווי קרבי חמקן שנועד לפעול לצד מטוסי הקרב Tejas Mk1A, MkII ו-AMCA. הוא מונע על ידי צמד מנועי טורבו-סילון PTAE-W, המפיקים 3.7 קילו-ניוטון דחף כל אחד, ונגזרים מתוכנית ה-Lakshya. אבן דרך משמעותית הושגה עם אספקת מתקן הרכבה לגוף המרכזי על ידי Tata Elxsi, המיועד למקטע מורכב הכולל מעל 435 רכיבים, רבים מהם מחומרים מרוכבים מתקדמים. הכטב״ם מיועד למשימות תקיפה בסיכון גבוה, איסוף מודיעין, לוחמה אלקטרונית והטעיה."
+     },
+     "figs": {
+      "en": "Weight: 2.2 tons; Propulsion: 2x PTAE-W turbojets (3.7 kN each); Taxi Trials: H2 2027; Components: 435+ in center fuselage.",
+      "he": "משקל: 2.2 טון; הנעה: 2 מנועי PTAE-W (3.7 קילו-ניוטון כל אחד); ניסויי הסעה: מחצית שנייה 2027; רכיבים: 435+ בגוף המרכזי.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "HAL",
+      "item": "CATS Warrior UCAV"
+     },
+     "why": {
+      "en": "Represents India's entry into the Manned-Unmanned Teaming (MUM-T) domain, reducing pilot risk in contested environments.",
+      "he": "מייצג את כניסתה של הודו לתחום ה-MUM-T (צוותי מאויש-בלתי מאויש), תוך הפחתת הסיכון לטייסים בסביבות מאוימות."
+     },
+     "israel": {
+      "en": "Direct technological parallel to Israeli UCAV and MUM-T developments by IAI and Elbit; highlights growing Indian self-reliance in advanced aerial composites.",
+      "he": "מקבילה טכנולוגית ישירה לפיתוחי כטב״ם ו-MUM-T ישראליים של תע״א ואלביט; מדגיש את העצמאות ההודית הגוברת בתחום החומרים המרוכבים לתעופה."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/hal-cats-warrior-prototype-taxi-trials-2027"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/cats.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.571,
+      "lng": 77.3304,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Stealth Technology",
+     "typeHe": "טכנולוגיית חמקנות",
+     "h": {
+      "en": "DRDO Develops Indigenous Radar-Absorbing Paint for Su-30MKI Upgrade",
+      "he": "ה-DRDO ההודי פיתח צבע בולע מכ״ם עבור שדרוג מטוסי ה-Su-30MKI"
+     },
+     "s": {
+      "en": "India's DRDO has reportedly developed a domestic radar-absorbing paint to enhance the survivability of Su-30MKI fighters under the 'Super Sukhoi' upgrade program.",
+      "he": "ה-DRDO ההודי פיתח צבע בולע מכ״ם מייצור מקומי לשיפור השרידות של מטוסי ה-Su-30MKI במסגרת תוכנית השדרוג ״סופר סוחוי״."
+     },
+     "what": {
+      "en": "The indigenous radar-absorbing material (RAM) paint is designed to reduce the Radar Cross Section (RCS) of the Su-30MKI, a non-stealthy platform, as part of a broader modernization effort to keep the fleet viable against modern air defenses.",
+      "he": "הצבע בולע המכ״ם (RAM) מפיתוח מקומי נועד להקטין את שטח חתך המכ״ם (שח״ם) של מטוס ה-Su-30MKI, פלטפורמה שאינה חמקנית במקור, כחלק ממאמץ מודרניזציה רחב לשמירה על רלוונטיות הצי מול מערכות הגנה אווירית מודרניות."
+     },
+     "figs": {
+      "en": "Platform: Su-30MKI; Program: Super Sukhoi Upgrade; Developer: DRDO.",
+      "he": "פלטפורמה: Su-30MKI; תוכנית: שדרוג סופר סוחוי; מפתח: DRDO.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "DRDO",
+      "item": "Radar-Absorbing Paint"
+     },
+     "why": {
+      "en": "Enhances the survivability of legacy 4th-generation platforms through low-observable material science.",
+      "he": "משפר את השרידות של פלטפורמות דור רביעי ותיקות באמצעות מדע חומרים להפחתת חתימה."
+     },
+     "israel": {
+      "en": "Relevant to Israeli expertise in RAM and stealth coatings; potential for future collaboration or competition in the global fighter upgrade market.",
+      "he": "רלוונטי למומחיות הישראלית בחומרי RAM וציפויים חמקנים; פוטנציאל לשיתוף פעולה או תחרות עתידית בשוק שדרוגי מטוסי הקרב העולמי."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/drdos-indigenous-radar-absorbing-paint.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.462,
+      "lng": 77.2296,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1000__b3",
+       "name_en": "Radar-Absorbing Paint",
+       "name_he": "Radar-Absorbing Paint (טכנולוגיית חמקנות)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Platform: Su-30MKI; Program: Super Sukhoi Upgrade; Developer: DRDO.",
+       "specs_he": "פלטפורמה: Su-30MKI; תוכנית: שדרוג סופר סוחוי; מפתח: DRDO."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Main Battle Tanks / Land Systems",
+     "typeHe": "טנקי מערכה / מערכות יבשה",
+     "h": {
+      "en": "India Fast-Tracks Future Ready Combat Vehicle Program via Private Industry",
+      "he": "הודו מאיצה את תוכנית רכב הקרב העתידי (FRCV) בשילוב התעשייה הפרטית"
+     },
+     "s": {
+      "en": "Lessons learned from the indigenous Arjun MBT program have highlighted the urgent need to fast-track India's Future Ready Combat Vehicle (FRCV) initiative. Defense authorities are pushing to increase private sector participation to deliver next-generation armored combat platforms.",
+      "he": "לקחים מבצעיים שנצברו מפרויקט טנק המערכה ארג׳ון (Arjun MBT) הדגישו את הצורך הדחוף בהאצת תוכנית רכב הקרב העתידי (FRCV) של הודו. רשויות הביטחון מקדמות את הרחבת שילוב התעשייה הפרטית לפיתוח פלטפורמות קרב משוריינות מהדור הבא."
+     },
+     "what": {
+      "en": "Evaluations of the Arjun MBT's operational integration and heavy footprint have underscored critical design shifts required for India's armored forces. The Future Ready Combat Vehicle (FRCV) program seeks to replace aging T-72 fleets with modern, networked, and lightweight main battle tanks. To avoid production bottlenecks, the Indian Ministry of Defence is shifting strategy toward private defense primes to codevelop and scale FRCV manufacturing rapidly.",
+      "he": "הערכות מבצעיות לגבי שילובו ומשקלו הכבד של טנק הארג׳ון הצביעו על שינויים תפיסתיים נדרשים במערך המשוריין של הודו. תוכנית FRCV מיועדת להחליף את צי טנקי ה-T-72 המתיישן בטנקי מערכה מודרניים, רשתיתיים וקלים יותר. כדי למנוע צווארי בקבוק בייצור, משרד הביטחון ההודי משנה אסטרטגיה ומגביר את שילובן של חברות ביטחוניות פרטיות בפיתוח ובייצור הסדרתי המואץ."
+     },
+     "figs": {
+      "en": "Target replacement for T-72 fleet; values and quantities not disclosed in source excerpt.",
+      "he": "מיועד להחלפת צי טנקי ה-T-72; היקפים כספיים וכמויות מדויקות לא צוינו במקור.",
+      "val": "Not disclosed",
+      "buyer": "Indian Army",
+      "seller": "Indian Private Defense Industry / DRDO",
+      "item": "Future Ready Combat Vehicle (FRCV)"
+     },
+     "why": {
+      "en": "Shifting armored vehicle procurement to private defense firms marks a structural transformation in Indian defense manufacturing, aimed at expediting modern armor deployment along contested borders.",
+      "he": "העברת כובד המשקל ברכש רק״ם לתעשיות פרטיות מהווה שינוי מבני בתעשייה הביטחונית ההודית, שמטרתו להאיץ את הצטיידות הכוחות ברק״ם מתקדם לאורך גבולות שנויים במחלוקת."
+     },
+     "israel": {
+      "en": "Israeli defense vendors (such as Elbit Systems and Rafael) active in Indian armored vehicle modernization programs, situational awareness, and active protection systems (APS) could see subcontracting opportunities in the FRCV effort.",
+      "he": "חברות ביטחוניות ישראליות (כגון אלביט מערכות ורפאל) הפעילות בשדרוג רק״ם, מערכות מודעות מצבית ומערכות הגנה אקטיבית (כגון ״מעיל רוח״) בהודו, עשויות למצוא הזדמנויות שילוב כקבלניות משנה בתוכנית FRCV."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/arjun-mbt-tank-lessons-highlight-urgent.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.3893,
+      "lng": 77.2882,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1000__c1",
+       "name_en": "Future Ready Combat Vehicle (FRCV)",
+       "name_he": "Future Ready Combat Vehicle (FRCV) (טנקי מערכה / מערכות יבשה)",
+       "manufacturer": "Indian Private Defense Industry / DRDO",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Target replacement for T-72 fleet; values and quantities not disclosed in source excerpt.",
+       "specs_he": "מיועד להחלפת צי טנקי ה-T-72; היקפים כספיים וכמויות מדויקות לא צוינו במקור."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית / טורקיה",
+     "type": "Frigate Construction / Naval Procurement",
+     "typeHe": "בניית פריגטות / רכש ימי",
+     "h": {
+      "en": "Türkiye's DESAN and U.S. Firm ECR Sign MoU for U.S. Navy Frigate Bidding",
+      "he": "מספנת DESAN הטורקית וחברת ECR האמריקנית חתמו על מזכר הבנות להתמודדות על פריגטות עבור צי ארה״ב"
+     },
+     "s": {
+      "en": "Turkish shipyard DESAN and U.S. defense firm ECR signed a Memorandum of Understanding to pursue a U.S. Navy frigate contract. The proposal entails building the initial two ships in Türkiye before transitioning work to shipyards in the United States.",
+      "he": "מספנת DESAN הטורקית וחברת ECR האמריקנית חתמו על מזכר הבנות להתמודדות על חוזה לייצור פריגטות עבור צי ארה״ב. ההצעה כוללת בניית שני הכלים הראשונים בטורקיה ולאחר מכן העברת תהליך הייצור למספנות בארה״ב."
+     },
+     "what": {
+      "en": "The partnership between DESAN and ECR aims to leverage Turkish naval shipbuilding capacity to address build-rate constraints in U.S. naval shipyards. Under the proposed structure, initial hull construction and block assembly for the first two frigates would take place at DESAN's facility in Türkiye, after which production facilities and technology transfer would establish full production within the U.S.",
+      "he": "השותפות בין DESAN לבין ECR נועדה לנצל את קיבולת המספנות הטורקיות כדי להתגבר על צווארי בקבוק בייצור כלי שיט עבור צי ארה״ב. לפי הצעת החברות, בניית גוף הכלי והרכבת המודולים עבור שתי הפריגטות הראשונות יבוצעו במתקני DESAN בטורקיה, ולאחר מכן יועברו הייצור והטכנולוגיה להקמת קווי ייצור מלאים בארה״ב."
+     },
+     "figs": {
+      "en": "MoU signed; proposes building 2 hulls in Türkiye followed by U.S. production transfer.",
+      "he": "נחתם מזכר הבנות; הצעה לבניית 2 ספינות ראשונות בטורקיה והעברת הייצור בהמשך לארה״ב.",
+      "val": "Not disclosed",
+      "buyer": "U.S. Navy (Target)",
+      "seller": "DESAN Shipyard / ECR",
+      "item": "Frigate Construction Partnership"
+     },
+     "why": {
+      "en": "Reflects U.S. defense sector exploration of international ally shipbuilding capacity to relieve severe backlogs across domestic U.S. naval shipyards.",
+      "he": "משקף את נכונות תעשיית הביטחון בארה״ב לבחון שילוב קיבולת ייצור במספנות זרות כדי להתגבר על העומסים הכבדים במספנות האמריקניות."
+     },
+     "israel": {
+      "en": "Highlights the global naval supply chain dynamics and Turkish defense export ambitions within NATO partner acquisition channels.",
+      "he": "מדגיש את הדינמיקה בשרשרת האספקה הימית הגלובלית ואת שאיפות הייצוא הביטחוני של טורקיה במסגרת מנגנוני רכש של בעלות ברית ב-NATO."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/desan-ecr-us-navy-frigate-partnership.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 38.8581,
+      "lng": -77.0169,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-24-1000__d1",
+       "name_en": "Frigate Construction Partnership",
+       "name_he": "Frigate Construction Partnership (בניית פריגטות / רכש ימי)",
+       "manufacturer": "DESAN Shipyard / ECR",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "MoU signed; proposes building 2 hulls in Türkiye followed by U.S. production transfer.",
+       "specs_he": "נחתם מזכר הבנות; הצעה לבניית 2 ספינות ראשונות בטורקיה והעברת הייצור בהמשך לארה״ב."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-24-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/counter-drone-cover.jpg",
+     "outlet": "Defense News",
+     "caption_en": "The US military just released a new counter-drone handbook. Here are the highlights.",
+     "caption_he": "הפנטגון פרסם מדריך יסודות חדש למערכות הגנה נגד כטב״מים",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 89,
+     "context_visual": "the us military just released a new counter-drone handbook. here are the highlights.",
+     "context_reason": "Article photo matched keywords: handbook, counter-drone, the",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-24-1000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2025/11/SPACE2.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Germany orders missile warning satellites from Airbus",
+     "caption_he": "גרמניה חתמה על חוזה רשמי להזמנת לווייני התרעה מפני טילים מאיירבוס",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Satellite view of Europe at night",
+     "context_reason": "The image provides a relevant contextual backdrop for a story about space-based surveillance and missile warning systems covering the European region.",
+     "dimensions": "1200x674",
+     "local_src": "img/2026-12-24-1000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/cats.jpg",
+     "outlet": "IDRW",
+     "caption_en": "CATS Warrior Prototype Assembly Underway at HAL",
+     "caption_he": "חברת HAL החלה בהרכבת אב-הטיפוס של הכטב״ם CATS Warrior",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "HAL CATS Warrior UCAV scale model/prototype",
+     "context_reason": "The image depicts the CATS Warrior UCAV, which is the specific subject of the article.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-24-1000/B2.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/desan-ecr-us-navy-frigate-partnership.jpg",
+     "outlet": "Naval News",
+     "caption_en": "East Coast Repair's shipyard facility in Newport News, Virginia. Photo credit: East Coast Repair & Fabrication.",
+     "caption_he": "מספנת DESAN הטורקית וחברת ECR האמריקנית חתמו על מזכר הבנות להתמודדות על פריגטות עבור צי ארה״ב",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Aerial view of East Coast Repair & Fabrication shipyard facility in Newport News, Virginia",
+     "context_reason": "The image shows the shipyard facility of one of the key partners (ECR) involved in the U.S. Navy frigate bidding project described in the article.",
+     "dimensions": "1430x804",
+     "local_src": "img/2026-12-24-1000/D1.jpg"
+    }
+   }
   },
   "2026-12-24-0600": {
    "date": "2026-12-24",
