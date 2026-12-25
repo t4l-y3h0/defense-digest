@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-25-1400",
+ "updated_at": "2026-12-25-1800",
  "dates": [
+  "2026-12-25-1800",
   "2026-12-25-1400",
   "2026-12-25-1000",
   "2026-12-25-0600",
@@ -17576,6 +17577,403 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-25-1800": {
+   "date": "2026-12-25",
+   "slot": "1800",
+   "wstart": "2026-12-25T12:03:00Z",
+   "wend": "2026-12-25T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Germany formally initiates the re-establishment of its Army Air Defense (Heeresflugabwehr) branch, integrating IRIS-T SLM systems for organic force protection.",
+      "Indian Air Force leadership signals a requirement for over 400 additional combat aircraft to reach a revised target of 42+ squadrons to counter evolving regional threats.",
+      "India's Tejas Mk-2 program reaches a milestone with 10 GE F414 engines secured for the prototype phase ahead of 2027 flight trials.",
+      "DRDO's Electronics and Radar Development Establishment (LRDE) issues a tender for advanced radome characterization and testing support to optimize aircraft radar performance.",
+      "Finland confirmed its Air Force shot down a Russian Kh-101 cruise missile carrying an explosive warhead after a 35-minute airspace violation."
+     ],
+     "he": [
+      "גרמניה מתחילה רשמית בהקמה מחדש של מערך ההגנה האווירית של כוחות היבשה (Heeresflugabwehr), תוך שילוב מערכות IRIS-T SLM להגנה אורגנית על הכוחות.",
+      "הנהגת חיל האוויר ההודי מאותתת על צורך בלמעלה מ-400 מטוסי קרב נוספים כדי להגיע ליעד מעודכן של 42 טייסות ומעלה מול האיומים האזוריים המתפתחים.",
+      "תוכנית ה-Tejas Mk-2 ההודית רושמת אבן דרך עם הבטחת 10 מנועי GE F414 עבור שלב אבות-הטיפוס לקראת טיסות ניסוי ב-2027.",
+      "המעבדה לפיתוח אלקטרוניקה ומכ״ם (LRDE) של ה-DRDO פרסמה מכרז לאפיון ובדיקת כיסויי מכ״ם (Radomes) מתקדמים לשיפור ביצועי המכ״ם המוטס.",
+      "פינלנד אישרה כי חיל האוויר שלה הפיל טיל שיוט רוסי מדגם Kh-101 שנשא ראש קרב נפץ לאחר שחדר למרחב האווירי למשך 35 דקות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "DRDO LRDE Issues Tender for Radome Characterization and Testing Support",
+      "he": "LRDE של ה-DRDO פרסמה מכרז לאפיון ובדיקת כיסויי מכ״ם (Radomes)"
+     },
+     "s": {
+      "en": "The Electronics and Radar Development Establishment (LRDE) is seeking technical support for radome analysis to ensure minimal signal interference for advanced aircraft radars.",
+      "he": "המעבדה לפיתוח אלקטרוניקה ומכ״ם (LRDE) מבקשת תמיכה טכנית לניתוח כיסויי מכ״ם כדי להבטיח הפרעת אות מינימלית למכ״מים מוטסים מתקדמים."
+     },
+     "what": {
+      "en": "The tender covers 'Radome characterisation setup and testing support' in Bengaluru. It focuses on analyzing how radomes interact with radio waves, specifically measuring transmission loss, signal phase changes, and dielectric properties to optimize antenna functionality in tough environments.",
+      "he": "המכרז מכסה 'הקמת מערך אפיון ותמיכה בבדיקות כיסויי מכ״ם' בבנגלור. הוא מתמקד בניתוח האופן שבו כיסויי המכ״ם (Radomes) מגיבים עם גלי רדיו, ובמיוחד במדידת אובדן שידור, שינויי פאזה של האות ותכונות דיאלקטריות כדי לייעל את תפקוד האנטנה בסביבות קשות."
+     },
+     "figs": {
+      "en": "Service: Radome characterization and testing support; Location: Bengaluru",
+      "he": "שירות: אפיון ותמיכה בבדיקות כיסויי מכ״ם; מיקום: בנגלור",
+      "val": "",
+      "buyer": "DRDO LRDE",
+      "seller": "TBD (Limited tender)",
+      "item": "Radome Testing Support"
+     },
+     "why": {
+      "en": "Precise radome characterization is essential for the performance of AESA radars used in modern fighter jets and AEW&C platforms.",
+      "he": "אפיון מדויק של כיסויי מכ״ם חיוני לביצועי מכ״מי AESA המשמשים במטוסי קרב מודרניים ובפלטפורמות בקרה אווירית (AEW&C)."
+     },
+     "israel": {
+      "en": "Israeli firms like Elta are global leaders in radome technology and radar integration, often collaborating with DRDO on such technical requirements.",
+      "he": "חברות ישראליות כמו אלתא הן מובילות עולמיות בטכנולוגיית כיסויי מכ״ם ושילוב מכ״מים, ולעיתים קרובות משתפות פעולה עם ה-DRDO בדרישות טכניות דומות."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-lrde-radome-characterisation-testing-support"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/commercial-radome-test-528x402-1.webp",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.752,
+      "lng": 77.2646,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1800__a2",
+       "name_en": "Radome Testing Support",
+       "name_he": "Radome Testing Support (מכ״ם)",
+       "manufacturer": "TBD (Limited tender)",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Service: Radome characterization and testing support; Location: Bengaluru",
+       "specs_he": "שירות: אפיון ותמיכה בבדיקות כיסויי מכ״ם; מיקום: בנגלור"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "IAF Chief Outlines Requirement for 400 Additional Combat Aircraft",
+      "he": "מפקד חיל האוויר ההודי מציג דרישה ל-400 מטוסי קרב נוספים"
+     },
+     "s": {
+      "en": "Air Chief Marshal Amar Preet Singh stated the IAF needs to expand beyond the current 31 squadrons to a target of 42 to meet evolving threats.",
+      "he": "מרשל האוויר הראשי אמר פריט סינג הצהיר כי חיל האוויר ההודי צריך להתרחב מעבר ל-31 הטייסות הנוכחיות ליעד של 42 טייסות כדי לעמוד באיומים המתפתחים."
+     },
+     "what": {
+      "en": "The Indian Air Force (IAF), currently the world's fifth-largest air force with nearly 600 combat aircraft, is facing a capability gap following the retirement of MiG-21 and MiG-27 fleets. Air Chief Marshal Amar Preet Singh has indicated that the previous target of 42 squadrons may need to be revised upward. To reach this operational readiness, the IAF requires approximately 400 additional combat aircraft to fill the 11-squadron deficit and replace aging platforms.",
+      "he": "חיל האוויר ההודי (IAF), כיום חיל האוויר החמישי בגודלו בעולם עם כמעט 600 מטוסי קרב, ניצב בפני פער יכולות בעקבות פרישת ציי ה-MiG-21 וה-MiG-27. מרשל האוויר הראשי אמר פריט סינג ציין כי ייתכן שיהיה צורך לעדכן כלפי מעלה את היעד הקודם של 42 טייסות. כדי להגיע למוכנות מבצעית זו, ה-IAF זקוק לכ-400 מטוסי קרב נוספים כדי למלא את הגירעון של 11 טייסות ולהחליף פלטפורמות מתיישנות."
+     },
+     "figs": {
+      "en": "Requirement: 400+ aircraft; Target: 42+ squadrons; Current: 31 squadrons",
+      "he": "דרישה: 400+ מטוסים; יעד: 42+ טייסות; מצב נוכחי: 31 טייסות",
+      "val": "",
+      "buyer": "Indian Air Force",
+      "seller": "Multiple (HAL, International OEMs)",
+      "item": "Combat Aircraft"
+     },
+     "why": {
+      "en": "This requirement underscores the massive procurement scale India must undertake to maintain a two-front deterrent against China and Pakistan.",
+      "he": "דרישה זו מדגישה את היקף הרכש העצום שהודו נדרשת לבצע כדי לשמר הרתעה בשתי חזיתות מול סין ופקיסטן."
+     },
+     "israel": {
+      "en": "A massive IAF expansion provides long-term opportunities for Israeli avionics, EW suites, and precision munitions integrated across various platforms.",
+      "he": "התרחבות מאסיבית של חיל האוויר ההודי מספקת הזדמנויות ארוכות טווח עבור אוויוניקה, מערכות ל״א וחימוש מדויק מתוצרת ישראל, שישולבו במגוון פלטפורמות."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/25/indian-air-force-400-additional-combat-aircraft"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2020/04/IAF-indian-air-force-jaguar-su30.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 28.4542,
+      "lng": 76.9982,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1800__b1",
+       "name_en": "Combat Aircraft",
+       "name_he": "Combat Aircraft (מטוס קרב)",
+       "manufacturer": "Multiple (HAL, International OEMs)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Requirement: 400+ aircraft; Target: 42+ squadrons; Current: 31 squadrons",
+       "specs_he": "דרישה: 400+ מטוסים; יעד: 42+ טייסות; מצב נוכחי: 31 טייסות"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Missile Intercept",
+     "typeHe": "יירוט טילים",
+     "h": {
+      "en": "Finnish Air Force Intercepts and Destroys Russian Kh-101 Cruise Missile Over Central Finland",
+      "he": "חיל האוויר הפיני יירט והשמיד טיל שיוט רוסי מדגם Kh-101 מעל מרכז המדינה"
+     },
+     "s": {
+      "en": "Finnish President Alexander Stubb confirmed that an object shot down on December 23 was a Russian Kh-101 air-launched cruise missile carrying explosives. The missile violated Finnish airspace for 35 minutes before being engaged by fighter jets.",
+      "he": "נשיא פינלנד, אלכסנדר סטוב, אישר כי העצם שהופל ב-23 בדצמבר היה טיל שיוט רוסי מדגם Kh-101 חמוש בראש קרב. הטיל חדר למרחב האווירי הפיני ושהה בו במשך 35 דקות לפני שיירטו אותו מטוסי קרב."
+     },
+     "what": {
+      "en": "The incident involved a Kh-101, a stealthy Russian air-launched cruise missile (ALCM), which entered Finnish airspace from the southeast at approximately 11:18 AM local time. Finnish fighter jets (F/A-18 Hornets) were scrambled to intercept the threat over central Finland. An official investigation concluded the missile was carrying a live explosive warhead. While the Finnish government described the violation as 'very serious and exceptional,' President Stubb noted there is currently no evidence that the missile was deliberately targeted at Finland or that the country faces a direct military threat.",
+      "he": "התקרית כללה טיל Kh-101, טיל שיוט רוסי חמקן המשוגר מהאוויר (ALCM), שחדר למרחב האווירי של פינלנד מדרום-מזרח בסביבות השעה 11:18 (זמן מקומי). מטוסי קרב פיניים (F/A-18 הורנט) הוזנקו ויירטו את האיום מעל מרכז פינלנד. חקירה רשמית קבעה כי הטיל נשא ראש קרב (רש״ק) פעיל. בעוד הממשלה הפינית הגדירה את ההפרה כ'חמורה וחריגה מאוד', הנשיא סטוב ציין כי נכון לעכשיו אין ראיות לכך שהטיל כוון במכוון נגד פינלנד או שהמדינה עומדת בפני איום צבאי ישיר."
+     },
+     "figs": {
+      "en": "1 Kh-101 cruise missile intercepted; 35-minute flight duration in NATO airspace; Intercept date: 2026-12-23.",
+      "he": "טיל שיוט אחד מדגם Kh-101 יורט; 35 דקות שהייה במרחב אווירי של נאט״ו; תאריך היירוט: 23.12.2026.",
+      "val": null,
+      "buyer": "N/A",
+      "seller": "N/A",
+      "item": "Kh-101 Cruise Missile"
+     },
+     "why": {
+      "en": "This marks a significant escalation in regional tensions and represents one of the first kinetic intercepts of a Russian strategic missile by a new NATO member. It validates the high readiness of Finland's integrated air defense and quick-reaction alert (QRA) capabilities.",
+      "he": "אירוע זה מהווה הסלמה משמעותית במתיחות האזורית ומייצג את אחד היירוטים הקינטיים הראשונים של טיל אסטרטגי רוסי על ידי חברה חדשה בנאט״ו. האירוע מתקף את המוכנות הגבוהה של מערך ההגנה האווירית המשולב של פינלנד ויכולות ההזנקה המהירה (QRA)."
+     },
+     "israel": {
+      "en": "The intercept of a stealthy cruise missile is of high interest to Israel's MoD (MAFAT) and air defense commanders, as Israel faces similar threats from long-range cruise missiles launched by Iranian proxies. The performance of Western-integrated sensors against the Kh-101 provides critical data for multi-tier defense modeling.",
+      "he": "יירוט טיל שיוט חמקן מעורר עניין רב במפא״ת ובפיקוד ההגנה האווירית, שכן ישראל מתמודדת עם איומים דומים של טילי שיוט ארוכי טווח המשוגרים על ידי שלוחיה של איראן. ביצועי החיישנים המערביים מול ה-Kh-101 מספקים נתונים קריטיים למודלים של הגנה אווירית רב-שכבתית."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/finland-says-object-its-jets-shot-down-was-likely-a-russian-kh-101-cruise-missile-with-a-warhead"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/25/finland-says-downed-object-was-likely-a-russian-kh-101-cruise-missile"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2023/09/WAD-20230920-0554-EX_CW-RCAF-F18-night.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 55.7593,
+      "lng": 37.7645,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1800__c1",
+       "name_en": "Kh-101 Cruise Missile",
+       "name_he": "Kh-101 Cruise Missile (יירוט טילים)",
+       "manufacturer": "FI",
+       "country": "FI",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "1 Kh-101 cruise missile intercepted; 35-minute flight duration in NATO airspace; Intercept date: 2026-12-23.",
+       "specs_he": "טיל שיוט אחד מדגם Kh-101 יורט; 35 דקות שהייה במרחב אווירי של נאט״ו; תאריך היירוט: 23.12.2026."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "Indian Navy Formally Rules Out Naval LCA, Shifts Focus to Twin-Engine TEDBF",
+      "he": "הצי ההודי פוסל רשמית את ה-LCA הימי ומעביר את המיקוד למטוס הדו-מנועי TEDBF"
+     },
+     "s": {
+      "en": "The Indian Navy has officially terminated interest in the single-engine Naval Light Combat Aircraft (NLCA) for operational carrier use, prioritizing the indigenous Twin-Engine Deck-Based Fighter (TEDBF) program.",
+      "he": "הצי ההודי הפסיק רשמית את התעניינותו במטוס הקרב הקל הימי החד-מנועי (NLCA) לשימוש מבצעי על נושאות מטוסים, ומתעדף את תוכנית מטוס הקרב הדו-מנועי המקומי (TEDBF)."
+     },
+     "what": {
+      "en": "The decision confirms that the NLCA will remain a technology demonstrator, while the TEDBF is designated as the primary future multi-role combat aircraft for India's STOBAR carriers (INS Vikrant and INS Vikramaditya).",
+      "he": "ההחלטה מאשרת כי ה-NLCA יישאר כמדגים טכנולוגי בלבד, בעוד ה-TEDBF מוגדר כמטוס הקרב הרב-משימתי העתידי העיקרי עבור נושאות המטוסים של הודו בתצורת STOBAR."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": null,
+      "buyer": "Indian Navy",
+      "seller": "HAL / ADA",
+      "item": "TEDBF Fighter Program"
+     },
+     "why": {
+      "en": "Consolidates resources into a platform with higher payload, range, and twin-engine safety margins required for blue-water naval operations.",
+      "he": "המהלך מרכז משאבים בפלטפורמה בעלת כושר נשיאה, טווח ושולי בטיחות של שני מנועים הנדרשים למבצעים ימיים במים עמוקים."
+     },
+     "israel": {
+      "en": "Israeli defense firms (Elbit, IAI) are major suppliers for Indian fighter programs; this shift clarifies the long-term integration roadmap for Israeli avionics and EW suites on Indian naval platforms.",
+      "he": "חברות ביטחוניות ישראליות (אלביט, תע״א) הן ספקיות מרכזיות לתוכניות מטוסי הקרב ההודיות; שינוי זה מבהיר את מפת הדרכים ארוכת הטווח לשילוב מערכות אוויוניקה ול״א ישראליות בפלטפורמות ימיות הודיות."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/indian-navy-rules-out-nlca-induction.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_P6hGMGoRKtY6HoX0XjtA2qsyvo2ZErflX_xb0oTKo7NJ8jgo-blmu2yFWVOFpTJYr8vMH1IUQgGgPpecGBTb823fbQpTjSZ2u_08-EP7-bKhcN8fbEt0QjkwwfXE4eLRcA0wJHyEnZztgmw1RElxjPEH7ru2xBYh3sn_QppeYf4ETUKTcwptXj_P1-o/s1600/LCA_Tejas_Air_Foace_TEDBF_Fighter_Jets_Details.jpg",
+     "photo_outlet": "Indian Defence News",
+     "geo": {
+      "lat": 28.461,
+      "lng": 77.4058,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1800__d1",
+       "name_en": "TEDBF Fighter Program",
+       "name_he": "TEDBF Fighter Program (תעופה ימית)",
+       "manufacturer": "HAL / ADA",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-25-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/commercial-radome-test-528x402-1.webp",
+     "outlet": "IDRW",
+     "caption_en": "DRDO’s LRDE Floats Tender for Radome Testing Support",
+     "caption_he": "LRDE של ה-DRDO פרסמה מכרז לאפיון ובדיקת כיסויי מכ״ם (Radomes)",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Radar system undergoing testing in an anechoic chamber",
+     "context_reason": "The image depicts a radar antenna and radome assembly inside an anechoic chamber, which is the standard environment for the radome characterization and testing mentioned in the article.",
+     "dimensions": "528x402",
+     "local_src": "img/2026-12-25-1800/A2.jpg"
+    },
+    "B1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2020/04/IAF-indian-air-force-jaguar-su30.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "The Indian Air Force needs 400 additional combat aircraft to face future threats",
+     "caption_he": "מפקד חיל האוויר ההודי מציג דרישה ל-400 מטוסי קרב נוספים",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Air Force Su-30MKI and Jaguar aircraft in flight",
+     "context_reason": "The image depicts actual Indian Air Force combat aircraft, which is directly relevant to a story about the IAF's requirement for additional combat aircraft.",
+     "dimensions": "900x365",
+     "local_src": "img/2026-12-25-1800/B1.jpg"
+    },
+    "C1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2023/09/WAD-20230920-0554-EX_CW-RCAF-F18-night.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Finnish jets shot down likely Russian cruise missile",
+     "caption_he": "חיל האוויר הפיני יירט והשמיד טיל שיוט רוסי מדגם Kh-101 מעל מרכז המדינה",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "F/A-18 Hornet fighter jets on a flight line",
+     "context_reason": "The Finnish Air Force operates F/A-18 Hornets, which are the aircraft type used for the interception described in the story.",
+     "dimensions": "1200x707",
+     "local_src": "img/2026-12-25-1800/C1.jpg"
+    },
+    "D1": {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_P6hGMGoRKtY6HoX0XjtA2qsyvo2ZErflX_xb0oTKo7NJ8jgo-blmu2yFWVOFpTJYr8vMH1IUQgGgPpecGBTb823fbQpTjSZ2u_08-EP7-bKhcN8fbEt0QjkwwfXE4eLRcA0wJHyEnZztgmw1RElxjPEH7ru2xBYh3sn_QppeYf4ETUKTcwptXj_P1-o/s1600/LCA_Tejas_Air_Foace_TEDBF_Fighter_Jets_Details.jpg",
+     "outlet": "Indian Defence News",
+     "caption_en": "Indian Navy Formally Rules Out Naval LCA, Shifts Focus to Twin-Engine TEDBF",
+     "caption_he": "הצי ההודי פוסל רשמית את ה-LCA הימי ומעביר את המיקוד למטוס הדו-מנועי TEDBF",
+     "credit_en": "Photo via Indian Defence News",
+     "credit_he": "תמונה דרך Indian Defence News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Infographic comparing Tejas Mk1A and TEDBF fighter jets",
+     "context_reason": "The image is an educational infographic that directly compares the Tejas Mk1A and the TEDBF, which are the central subjects of the article.",
+     "dimensions": "675x900",
+     "local_src": "img/2026-12-25-1800/D1.jpg"
+    }
+   }
+  },
   "2026-12-25-1400": {
    "date": "2026-12-25",
    "slot": "1400",
@@ -106847,6 +107245,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat"
       },
       {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/76991/heeresflugabwehr-neue-waffensystem"
+      },
+      {
        "t": "Ukrinform",
        "u": "https://www.ukrinform.net/rubric-ato/4192764-germany-revives-army-air-defense-units-drawing-on-lessons-from-ukraine.html"
       }
@@ -106879,9 +107281,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-09-2000"
+      "2026-12-09-2000",
+      "2026-12-25-1800"
      ],
      "_all_countries": [
       "de"
@@ -106899,6 +107302,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The War Zone",
        "edition": "2026-12-09-2000"
+      },
+      {
+       "h": {
+        "en": "Germany Re-establishes Army Air Defense Branch with New Weapon Systems",
+        "he": "גרמניה מקימה מחדש את מערך ההגנה האווירית היבשתי עם מערכות נשק חדשות"
+       },
+       "t": "ESUT",
+       "edition": "2026-12-25-1800"
       }
      ]
     },
