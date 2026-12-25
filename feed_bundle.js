@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-24-2200",
+ "updated_at": "2026-12-25-0600",
  "dates": [
+  "2026-12-25-0600",
   "2026-12-24-2200",
   "2026-12-24-1800",
   "2026-12-24-1400",
@@ -17573,6 +17574,310 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-25-0600": {
+   "date": "2026-12-25",
+   "slot": "0600",
+   "wstart": "2026-12-24T20:02:00Z",
+   "wend": "2026-12-25T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Navy begins DDG MOD 2.0 refit on USS Pinckney, integrating AN/SPY-6(V)4 radar and SEWIP Block III EW suite.",
+      "India's HAL powers on Tejas Mk2 prototype cockpit electronics, securing 10 GE F414 engines ahead of planned 2027 ground runs.",
+      "GTRE targets 90 kN Kaveri 2.0 engine derivative to potentially replace GE F404 on India's Tejas Mk1A fleet.",
+      "U.S. Navy completes test flight series off California coast, bringing cumulative successful Trident II (D5) SLBM launches to 201."
+     ],
+     "he": [
+      "הצי האמריקני החל בביצוע שדרוג DDG MOD 2.0 למשחתת USS Pinckney, הכולל שילוב מכ״ם AN/SPY-6(V)4 ומערכת ל״ח SEWIP Block III.",
+      "חברת HAL ההודית ביצעה הפעלה חשמלית ראשונה לקוקפיט של אב-הטיפוס Tejas Mk2 ושריינה 10 מנועי GE F414 לקראת ניסויי הרצה על הקרקע ב-2027.",
+      "מנהלת GTRE ההודית מכוונת לפיתוח מנוע Kaveri 2.0 בדחף של 90 קילוניוטון כתחליף עתידי אפשרי למנועי GE F404 בצי מטוסי ה-Tejas Mk1A.",
+      "צי ארה״ב השלים סדרת שיגורי ניסוי מול חופי קליפורניה, והעלה את מניין השיגורים המוצלחים המצטבר של טילי טריידנט 2 (D5) ל-201."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Radar / Electronic Warfare",
+     "typeHe": "מכ״ם / לוחמה אלקטרונית",
+     "h": {
+      "en": "U.S. Navy Initiates DDG MOD 2.0 Refit on USS Pinckney Integrating AN/SPY-6(V)4 Radar and SEWIP Block III EW",
+      "he": "הצי האמריקני מתחיל בשדרוג DDG MOD 2.0 למשחתת USS Pinckney הכולל מכ״ם AN/SPY-6(V)4 ומערכת ל״ח SEWIP Block III."
+     },
+     "s": {
+      "en": "General Dynamics NASSCO has begun removing AN/SPY-1D radar arrays from Arleigh Burke-class destroyer USS Pinckney to install the active electronically scanned AN/SPY-6(V)4. The upgrade forms part of the U.S. Navy's Destroyer Modernization 2.0 program, coupling advanced radar sensing with the ship's previously fitted AN/SLQ-32(V)7 SEWIP Block III EW suite.",
+      "he": "מספנת General Dynamics NASSCO החלה בהסרת אנטנות המכ״ם מסוג AN/SPY-1D מהמשחתת USS Pinckney מסדרת ארלי ברק לצורך התקנת מכ״ם AN/SPY-6(V)4. השדרוג מבוצע במסגרת תוכנית DDG MOD 2.0 של הצי האמריקני וממזג בין יכולות הגילוי של המכ״ם החדש למערכת הלוחמה האלקטרונית AN/SLQ-32(V)7 SEWIP Block III שהותקנה בספינה."
+     },
+     "what": {
+      "en": "The Depot Modernization Period (DMP) for USS Pinckney (DDG-91) in San Diego involves replacing four legacy passive AN/SPY-1D planar arrays with scaled-down 24-RMA variants of Raytheon's AN/SPY-6(V)4 Air and Missile Defense Radar (AMDR). The refit incorporates High Efficiency Super-Capacity (HESC) air conditioning chillers to handle increased power and thermal loads, fully integrating the Aegis Combat System with the flagship SEWIP Block III solid-state active digital EW architecture.",
+      "he": "מהלך השדרוג התקופתי (DMP) במספנת סן דיאגו עבור המשחתת USS Pinckney (DDG-91) כולל פירוק ארבעת פאנלי המכ״ם הישנים AN/SPY-1D והתקנת גרסת AN/SPY-6(V)4 בעלת 24 מודולי RMA מבית ריית'און. הפרויקט כולל התקנת מערכות קירור מים בעלות קיבולת גבוהה (HESC) להתמודדות עם עומסי החשמל והחום, לצד שילוב מלא של מערכת הניהול שו״ב Aegis עם ארכיטקטורת הלוחמה האלקטרונית הפעילה מבוססת מוליכים למחצה SEWIP Block III."
+     },
+     "figs": {
+      "en": "Platform: USS Pinckney (DDG-91 Flight IIA); Radar: 4-array AN/SPY-6(V)4 AMDR replacing AN/SPY-1D; EW: AN/SLQ-32(V)7 SEWIP Block III; Infrastructure: High Efficiency Super-Capacity (HESC) chillers.",
+      "he": "פלטפורמה: המשחתת USS Pinckney (תצורת Flight IIA); מכ״ם: AN/SPY-6(V)4 בתצורת 4 מערכים במקום AN/SPY-1D; ל״ח: AN/SLQ-32(V)7 SEWIP Block III; תשתיות: מקררי מים מתקדמים מסוג HESC.",
+      "val": "None disclosed",
+      "buyer": "U.S. Navy",
+      "seller": "General Dynamics NASSCO / Raytheon / Northrop Grumman",
+      "item": "AN/SPY-6(V)4 Radar & SEWIP Block III DDG MOD 2.0 Integration"
+     },
+     "why": {
+      "en": "Establishes the operational template for upgrading Flight IIA Arleigh Burke destroyers with active electronically scanned array (AESA) radar technology and ultra-high-power directed-energy EW jammer capability to counter advanced cruise missiles and saturated drone threats.",
+      "he": "קובע את התקן המבצעי לשדרוג מקיף של משחתות מסדרת ארלי ברק (Flight IIA) באמצעות מכ״ם סריקה אלקטרונית פעילה (AESA) ויכולות חסימה אלקטרונית מתקדמות בהספק גבוה נגד טילי שיוט ונחילי כטב״מים."
+     },
+     "israel": {
+      "en": "Demonstrates the practical integration of combined AESA radar and high-power digital EW attack suites on surface combatants, an operational concept closely evaluated by the Israeli Navy for Reshef-class and Sa'ar 6 corvette suite evolutions.",
+      "he": "מדגים שילוב מבצעי של מכ״ם AESA ומערכת התקפה אלקטרונית דיגיטלית רבת-עוצמה על ספינות קרב, מושג שנבחן מקרוב על ידי חיל הים הישראלי עבור תוכניות השדרוג של ספינות הסער 6 והסער 7 (רשף)."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+      },
+      {
+       "t": "X (Aviation_Intel)",
+       "u": "https://x.com/Aviation_Intel/status/2136253354787721420"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/USS-Pinckney-radar-refit-underway.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.8056,
+      "lng": -77.1983,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-0600__a1",
+       "name_en": "AN/SPY-6(V)4 Radar & SEWIP Block III DDG MOD 2.0 Integration",
+       "name_he": "AN/SPY-6(V)4 Radar & SEWIP Block III DDG MOD 2.0 Integration (מכ״ם / לוחמה אלקטרונית)",
+       "manufacturer": "General Dynamics NASSCO / Raytheon / Northrop Grumman",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Platform: USS Pinckney (DDG-91 Flight IIA); Radar: 4-array AN/SPY-6(V)4 AMDR replacing AN/SPY-1D; EW: AN/SLQ-32(V)7 SEWIP Block III; Infrastructure: High Efficiency Super-Capacity (HESC) chillers.",
+       "specs_he": "פלטפורמה: המשחתת USS Pinckney (תצורת Flight IIA); מכ״ם: AN/SPY-6(V)4 בתצורת 4 מערכים במקום AN/SPY-1D; ל״ח: AN/SLQ-32(V)7 SEWIP Block III; תשתיות: מקררי מים מתקדמים מסוג HESC."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft / Avionics",
+     "typeHe": "מטוס קרב / אוויוניקה",
+     "h": {
+      "en": "Indian Air Force Leadership Inspects Powered-On Tejas Mk2 Cockpit Ahead of 2027 Ground Trials",
+      "he": "פיקוד חיל האוויר ההודי בחן את קוקפיט אב-הטיפוס של ה-Tejas Mk2 בעת הפעלה חשמלית ראשונה."
+     },
+     "s": {
+      "en": "The Indian Air Force Chief and Deputy Chief have inspected the prototype cockpit of the Tejas Mk2 medium-weight fighter following successful initial electrical power-on. Manufacturer HAL currently holds 10 General Electric F414 engines dedicated to the development program, with first ground runs slated for early 2027.",
+      "he": "מפקד חיל האוויר ההודי וסגנו סקרו את תא הטייס של אב-הטיפוס למטוס הקרב Tejas Mk2 בעקבות הפעלה חשמלית ראשונית מוצלחת. חברת HAL מחזיקה כעת ב-10 מנועי GE F414 המיועדים לתוכנית הפיתוח, כאשר ניסויי הרצה ראשונים על הקרקע מתוכננים לתחילת 2027."
+     },
+     "what": {
+      "en": "The Tejas Mk2 prototype reached a systems integration milestone with external electrical power energizing onboard mission computers and display electronics. The revised human-machine interface (HMI) features a wide single-area display and side-stick controller layout inspired by modern 4.5-generation architectures, combined with Hands On Throttle-And-Stick (HOTAS) controls. HAL plans a maiden flight before the end of 2027.",
+      "he": "אב-הטיפוס של ה-Tejas Mk2 הגיע לאבן דרך בשילוב המערכות עם חיבור מתח חשמלי חיצוני להפעלת מחשבי המשימה ומסכי התצוגה. ממשק האדם-מכונה (HMI) המעודכן כולל מסך רחב אחיד ומקל סטיק צדי בהשראת מטוסי דור 4.5 מודרניים, בשילוב תצורת HOTAS. חברת HAL מתכננת לבצע טיסת בכורה לפני תום שנת 2027."
+     },
+     "figs": {
+      "en": "Engines on hand: 10 GE F414 developmental turbofans; Cockpit: Wide display screen & side control stick; Milestones: First ground run targeted for Aero India 2027, maiden flight targeted for late 2027.",
+      "he": "מנועים זמינים: 10 מנועי טורבו-מפה GE F414 לפיתוח; קוקפיט: תצוגת מסך רחב וסטיק צדי; לוח זמנים: הרצת קרקע ראשונה מתוכננת ל-Aero India 2027, טיסת בכורה בסוף 2027.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "Hindustan Aeronautics Limited (HAL) / General Electric",
+      "item": "Tejas Mk2 Fighter Prototype & GE F414 Engine Integration"
+     },
+     "why": {
+      "en": "Marks concrete technical progress for India's 17.5-tonne medium combat aircraft (MWCA) program, designed to form the core of IAF force structure replenishment to offset retiring MiG-21 and Jaguar fleets.",
+      "he": "מסמן התקדמות טכנית ממשית בתוכנית מטוס הקרב הבינוני (MWCA) במשקל 17.5 טונות של הודו, שאמור להוות את עמוד השדרה להתחדשות חיל האוויר ההודי ולהחליף את צי מטוסי ה-MiG-21 וה-Jaguar הוותיקים."
+     },
+     "israel": {
+      "en": "Israeli defense contractors (Elbit Systems, IAI/ELTA) are key radar (EL/M-2052/2062 AESA) and EW suppliers to Indian Tejas programs; progress on Mk2 infrastructure paves the way for advanced sensor integration packages.",
+      "he": "חברות ביטחוניות ישראליות (אלביט מערכות, התעשייה האווירית/אלתא) מהוות ספקיות מפתח של מערכות מכ״ם AESA ול״ח עבור פרויקטי ה-Tejas; התקדמות בתשתיות ה-Mk2 סוללת דרך לשילוב חבילות חיישנים מתקדמות."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-chief-reviews-tejas-mk2-first-ground-run-2027"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-24T132150.460.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.7751,
+      "lng": 77.2905,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-0600__b1",
+       "name_en": "Tejas Mk2 Fighter Prototype & GE F414 Engine Integration",
+       "name_he": "Tejas Mk2 Fighter Prototype & GE F414 Engine Integration (מטוס קרב / אוויוניקה)",
+       "manufacturer": "Hindustan Aeronautics Limited (HAL) / General Electric",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Engines on hand: 10 GE F414 developmental turbofans; Cockpit: Wide display screen & side control stick; Milestones: First ground run targeted for Aero India 2027, maiden flight targeted for late 2027.",
+       "specs_he": "מנועים זמינים: 10 מנועי טורבו-מפה GE F414 לפיתוח; קוקפיט: תצוגת מסך רחב וסטיק צדי; לוח זמנים: הרצת קרקע ראשונה מתוכננת ל-Aero India 2027, טיסת בכורה בסוף 2027."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Propulsion / Military Aviation",
+     "typeHe": "הנעה / תעופה צבאית",
+     "h": {
+      "en": "GTRE Pursues 90 kN Kaveri 2.0 Turbofan Target as Long-Term Replacement Candidate for Indian Tejas Fleet",
+      "he": "מנהלת GTRE ההודית מקדמת תכנון מנוע Kaveri 2.0 בדחף 90 קילוניוטון כתחליף עתידי לצי מטוסי ה-Tejas."
+     },
+     "s": {
+      "en": "India's Gas Turbine Research Establishment (GTRE) is leveraging ongoing Tejas LSP integration trials to prepare development of a 90 kN Kaveri 2.0 engine. The Indian Air Force has indicated that adoption to replace General Electric F404 engines on Tejas Mk1A fighters will require proven gains in reliability, maintenance costs, and fuel efficiency.",
+      "he": "מנהלת פיתוח טורבינות הגז של הודו (GTRE) מנצלת ניסויי שילוב על מטוס Tejas מסדרת LSP כדי להתכונן לפיתוח מנוע Kaveri 2.0 בדחף 90 קילוניוטון. חיל האוויר ההודי הבהיר כי החלפת מנועי GE F404 במטוסי ה-Tejas Mk1A תותנה בהוכחת שיפור ניכר באמינות, בעלויות תחזוקה ובייעול צריכת הדלק."
+     },
+     "what": {
+      "en": "Following integration of a Kaveri dry/de-rated prototype on a Tejas LSP airframe for flight testing, GTRE aims to launch the Kaveri 2.0 program aimed at achieving 90 kN afterburning thrust. This exceeds the 84 kN provided by the GE F404-IN20 currently equipping Tejas Mk1 and Mk1A aircraft, addressing long-term supply chain vulnerabilities highlighted by recent GE production delays.",
+      "he": "בעקבות שילוב אב-טיפוס של מנוע ה-Kaveri על גוף מטוס Tejas LSP לצורך ניסויי טיסה, מנהלת GTRE שואפת להזניק את תוכנית Kaveri 2.0 להשגת דחף של 90 קילוניוטון עם מבער אחורי. נתון זה עולה על הדחף של 84 קילוניוטון שמספק מנוע ה-GE F404-IN20 המותקן כיום במטוסי ה-Tejas Mk1 ו-Mk1A, ומיועד לצמצם תלות בשרשרת האספקה האמריקנית בעקבות עיכובי אספקה בחברת GE."
+     },
+     "figs": {
+      "en": "Engine thrust target: 90 kN (Kaveri 2.0) vs 84 kN (GE F404-IN20); Testbed platform: Tejas Limited Series Production (LSP) airframe; Target deployment timeline: 15 years down the line for Tejas Mk1A fleet.",
+      "he": "יעד דחף מנוע: 90 קילוניוטון (Kaveri 2.0) מול 84 קילוניוטון (GE F404-IN20); פלטפורמת ניסוי: גוף מטוס Tejas LSP; לוח זמנים מיועד: כ-15 שנה קדימה עבור צי ה-Tejas Mk1A.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force / DRDO",
+      "seller": "Gas Turbine Research Establishment (GTRE)",
+      "item": "Kaveri 2.0 90 kN Turbofan Engine Development Project"
+     },
+     "why": {
+      "en": "Reflects India's strategic push to establish indigenous military jet engine manufacturing self-reliance, mitigating operational risks stemming from foreign OEM supply bottlenecks during fleet expansions.",
+      "he": "משקף את המאמץ האסטרטגי של הודו להשיג עצמאות תעשייתית בייצור מנועי סילון צבאיים, תוך צמצום סיכונים מבצעיים הנובעים מצוארי בקבוק בשרשרת האספקה הבינלאומית."
+     },
+     "israel": {
+      "en": "Engine availability directly affects delivery timelines of IAF fighters carrying Israeli radar, EW, and precision-guided munition payloads (such as SPICE-2000 and Derby/Python missiles).",
+      "he": "זמינות מנועים משפיעה ישירות על לוחות הזמנים לאספקת מטוסי קרב לחיל האוויר ההודי, הנושאים מערכות מכ״ם, ל״א וחימוש מונחה מדויק מתוצרת ישראל (כגון פצצות SPICE-2000 וטילי דרבי/פיתון)."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-kaveri-2-engine-tejas-f404-replacement"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/08/KAVERI-ENGINE-22.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.8358,
+      "lng": 77.1938,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-0600__b2",
+       "name_en": "Kaveri 2.0 90 kN Turbofan Engine Development Project",
+       "name_he": "Kaveri 2.0 90 kN Turbofan Engine Development Project (הנעה / תעופה צבאית)",
+       "manufacturer": "Gas Turbine Research Establishment (GTRE)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Engine thrust target: 90 kN (Kaveri 2.0) vs 84 kN (GE F404-IN20); Testbed platform: Tejas Limited Series Production (LSP) airframe; Target deployment timeline: 15 years down the line for Tejas Mk1A fleet.",
+       "specs_he": "יעד דחף מנוע: 90 קילוניוטון (Kaveri 2.0) מול 84 קילוניוטון (GE F404-IN20); פלטפורמת ניסוי: גוף מטוס Tejas LSP; לוח זמנים מיועד: כ-15 שנה קדימה עבור צי ה-Tejas Mk1A."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-25-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/USS-Pinckney-radar-refit-underway.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+     "caption_he": "הצי האמריקני מתחיל בשדרוג DDG MOD 2.0 למשחתת USS Pinckney הכולל מכ״ם AN/SPY-6(V)4 ומערכת ל״ח SEWIP Block III.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Arleigh Burke-class destroyer undergoing radar array replacement",
+     "context_reason": "The image directly depicts the maintenance process described in the article, showing the removal/installation of radar arrays on a U.S. Navy destroyer.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-25-0600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-24T132150.460.jpg",
+     "outlet": "IDRW",
+     "caption_en": "IAF Chief and Deputy Inspect Tejas Mk2 Prototype, Sit in its Cockpit",
+     "caption_he": "פיקוד חיל האוויר ההודי בחן את קוקפיט אב-הטיפוס של ה-Tejas Mk2 בעת הפעלה חשמלית ראשונה.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Artist rendering of the Tejas Mk2 fighter aircraft",
+     "context_reason": "The image depicts the Tejas Mk2 fighter, which is the specific subject of the article, serving as a relevant illustrative graphic for the development program.",
+     "dimensions": "678x452",
+     "local_src": "img/2026-12-25-0600/B1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/08/KAVERI-ENGINE-22.jpg",
+     "outlet": "IDRW",
+     "caption_en": "IAF Likely to Set High Bar for Kaveri 2.0 to Replace Tejas F404",
+     "caption_he": "מנהלת GTRE ההודית מקדמת תכנון מנוע Kaveri 2.0 בדחף 90 קילוניוטון כתחליף עתידי לצי מטוסי ה-Tejas.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "GTRE Kaveri turbofan engine on display",
+     "context_reason": "The image shows the Kaveri engine, which is the specific subject of the article regarding its development and potential integration into the Tejas fleet.",
+     "dimensions": "1067x800",
+     "local_src": "img/2026-12-25-0600/B2.jpg"
+    }
+   }
+  },
   "2026-12-24-2200": {
    "date": "2026-12-24",
    "slot": "2200",
