@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-25-1800",
+ "updated_at": "2026-12-25-2200",
  "dates": [
+  "2026-12-25-2200",
   "2026-12-25-1800",
   "2026-12-25-1400",
   "2026-12-25-1000",
@@ -17577,6 +17578,223 @@
   }
  ],
  "digests": {
+  "2026-12-25-2200": {
+   "date": "2026-12-25",
+   "slot": "2200",
+   "wstart": "2026-12-25T16:03:00Z",
+   "wend": "2026-12-25T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Canadian Department of National Defence awards CAD 7.6M (USD 5.4M) contract to AVSS to deliver 840 tactical FPV drones for operational field trials.",
+      "Testing integrates AVSS's 'Flying Beehive' mothership architecture, evaluating airborne carriage and launch of autonomous sub-drones under the Canadian Army's MINERVA Initiative.",
+      "Finnish investigation confirms F-18 intercepted a live Russian Kh-101 cruise missile flying directly toward military ammunition depots near Pyhäjärvi.",
+      "Former Indian Navy Chief reveals Navy has not been invited to join the 5th-gen AMCA fighter program, urging joint carrier-land platform design."
+     ],
+     "he": [
+      "משרד ההגנה הקנדי העניק חוזה בשווי 7.6 מיליון דולר קנדי (כ-5.4 מיליון דולר ארה״ב) לחברת AVSS לאספקת 840 רחפני FPV לניסויים מבצעיים בשטח.",
+      "הניסויים ישלבו את ארכיטקטורת 'Flying Beehive' של AVSS – פלטפורמת-אם אווירית המשגרת נחילי רחפנים קטנים למשימות אוטונומיות במסגרת תוכנית MINERVA של צבא קנדה.",
+      "חקירה רשמית בפינלנד אישרה כי מטוס F-18 יירט טיל שיוט רוסי חי מסוג Kh-101 שטס בנתיב ישיר לעבר מחסני תחמושת צבאיים ליד פיהאיארבי.",
+      "מפקד חיל הים ההודי לשעבר חושף כי חיל הים לא הוזמן להצטרף לפרויקט מטוס הקרב מדור חמישי AMCA, וקורא לפיתוח פלטפורמה אחודה המותאמת לשימוש ימי ויבשתי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "UAS & Swarming",
+     "typeHe": "כטב״מים ולהקות",
+     "h": {
+      "en": "Canada Orders 840 FPV Drones and AVSS Flying Beehive Drone-Mother Platform for Military Trials",
+      "he": "קנדה רוכשת 840 רחפני FPV ומערכת 'כוורת מעופפת' מתוצרת AVSS לניסויי שדה מבצעיים"
+     },
+     "s": {
+      "en": "The Canadian Department of National Defence awarded Fredericton-based Aerial Vehicle Safety Solutions (AVSS) a CAD 7.6 million (~USD 5.4 million) contract to acquire 840 domestically produced FPV drones. The procurement evaluates tactical swarming and the 'Flying Beehive' mothership carrier capable of airborne deployment of autonomous micro-UAS.",
+      "he": "משרד ההגנה הלאומי של קנדה העניק לחברת Aerial Vehicle Safety Solutions (AVSS) חוזה בשווי 7.6 מיליון דולר קנדי (כ-5.4 מיליון דולר ארה״ב) לרכישת 840 רחפני FPV מייצור מקומי. הרכש נועד לבחון לחימת נחילי כטב״ם טקטיים ואת מערכת 'Flying Beehive' – פלטפורמת-אם מוטסת המסוגלת לשגר רחפנים אוטונומיים קטנים בעת טיסה."
+     },
+     "what": {
+      "en": "Awarded via the Innovative Solutions Canada mechanism, the contract funds testing by the Canadian Armed Forces under combat-simulating conditions. The trial centers on AVSS-manufactured FPV systems and the proprietary 'Flying Beehive' delivery platform, an uncrewed aerial carrier that hauls multiple smaller sub-drones into the operating area and deploys them mid-air. Once released, the sub-drones execute independent or coordinated pre-programmed and autonomous tasks, including tactical intelligence, surveillance, reconnaissance (ISR), and direct-action simulated strikes. The testing directly supports the Canadian Army's MINERVA Initiative—a force development program created to accelerate operational adoption of expendable and general-purpose autonomous aerial systems—as well as Canada's broader Defence Drone Initiative.",
+      "he": "החוזה, שנחתם במסגרת מנגנון 'Innovative Solutions Canada', מממן ניסויי הערכה של הכוחות המזוינים של קנדה בתנאי דימוי קרב. מוקד הניסוי הוא רחפני FPV מתוצרת AVSS לצד מערכת 'Flying Beehive' – פלטפורמת-אם בלתי-מאוישת הנושאת מספר רחפנים קטנים ומשגרת אותם באוויר בגזרת הפעולה. לאחר ההטלה, הרחפנים מבצעים משימות עצמאיות או מתואמות (מתוכנתות מראש או אוטונומיות), בהן איסוף מודיעין טקטי, תצפית, וביצוע תקיפות מדומות. הניסוי מתבצע במסגרת תוכנית MINERVA של צבא קנדה להאצת ההטמעה של מערכות אוטונומיות מתכלות, וכחלק מיוזמת הרחפנים הלאומית (Defence Drone Initiative)."
+     },
+     "figs": {
+      "en": "Contract value: CAD 7.6M (approx. USD 5.4M). Quantity: 840 FPV drones and Flying Beehive mothership carrier units. Contractor: Aerial Vehicle Safety Solutions (AVSS), HQ in Fredericton with manufacturing in Ottawa. Customer: Canadian Department of National Defence / Canadian Army MINERVA Initiative.",
+      "he": "שווי חוזה: 7.6 מיליון דולר קנדי (כ-5.4 מיליון דולר ארה״ב). כמות: 840 רחפני FPV ויחידות נשיאה מוטסות מסוג 'Flying Beehive'. ספק: חברת Aerial Vehicle Safety Solutions (AVSS) מפרדריקטון (ייצור באוטווה). לקוח: משרד ההגנה הלאומי של קנדה במסגרת תוכנית MINERVA.",
+      "val": "CAD 7.6M (~USD 5.4M)",
+      "buyer": "Canadian Department of National Defence",
+      "seller": "Aerial Vehicle Safety Solutions (AVSS)",
+      "item": "840 FPV Drones & Flying Beehive Airborne Carrier Platforms"
+     },
+     "why": {
+      "en": "The trial highlights NATO militaries' pivot toward industrializing low-cost attritable FPV swarms launched from airborne motherships. Airborne release circumvents ground-launch RF and line-of-sight propagation limitations, dramatically extending the combat radius and penetration depth of lightweight commercial-off-the-shelf and tactical FPVs against electronic warfare contested positions.",
+      "he": "הניסוי ממחיש את המעבר המואץ של צבאות נאט״ו לאימוץ נחילי FPV זולים ומתכלים המשוגרים מפלטפורמת-אם אווירית. שיגור מוטס עוקף את מגבלות קו הראייה (LOS) וההנחתה האלקטרומגנטית האופייניות לשיגור קרקעי, ומאפשר הרחבה דרמטית של רדיוס הפעולה ויכולת החדירה של רחפנים טקטיים בסביבה רוויית חסימות ל״א."
+     },
+     "israel": {
+      "en": "Directly mirrors IDF operational requirements and R&D programs spearheaded by MAFAT, Rafael, and Elbit Systems regarding autonomous aerial motherships and canister-launched loitering drone swarms (e.g., SpearUAV, Robotican). The Canadian architecture validates operational doctrine for launching disposable sub-drones behind hostile jamming envelopes.",
+      "he": "המהלך משקף ישירות את כיווני המו״פ והדרישות המבצעיות של מפא״ת, רפאל, אלביט מערכות וחברות הזנק ישראליות (כגון SpearUAV ורובוטיקאן) בתחום כלי טיס משגרים ונחילי חימוש משוטט מוטסים. התפיסה הקנדית מתקפת דוקטרינת הפעלה של שיגור רחפנים מתכלים מעבר לקווי חסימות הל״א של האויב."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/canada-will-purchase-840-fpv-drones-for-military-testing"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2025/11/ukrainedrone555.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 32.1308,
+      "lng": 34.7766,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-2200__b1",
+       "name_en": "840 FPV Drones & Flying Beehive Airborne Carrier Platforms",
+       "name_he": "840 FPV Drones & Flying Beehive Airborne Carrier Platforms (כטב״מים ולהקות)",
+       "manufacturer": "Aerial Vehicle Safety Solutions (AVSS)",
+       "country": "CA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Contract value: CAD 7.6M (approx. USD 5.4M). Quantity: 840 FPV drones and Flying Beehive mothership carrier units. Contractor: Aerial Vehicle Safety Solutions (AVSS), HQ in Fredericton with manufacturing in Ottawa. Customer: Canadian Department of National Defence / Canadian Army MINERVA Initiative.",
+       "specs_he": "שווי חוזה: 7.6 מיליון דולר קנדי (כ-5.4 מיליון דולר ארה״ב). כמות: 840 רחפני FPV ויחידות נשיאה מוטסות מסוג 'Flying Beehive'. ספק: חברת Aerial Vehicle Safety Solutions (AVSS) מפרדריקטון (ייצור באוטווה). לקוח: משרד ההגנה הלאומי של קנדה במסגרת תוכנית MINERVA."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "Former Indian Navy Chief Reveals Navy Omitted from AMCA 5th-Gen Fighter Program",
+      "he": "מפקד חיל הים ההודי לשעבר חושף: חיל הים לא שולב בפרויקט מטוס הקרב מדור חמישי AMCA"
+     },
+     "s": {
+      "en": "Former Indian Navy Chief Admiral Arun Prakash revealed the Navy has not been invited to join the Advanced Medium Combat Aircraft (AMCA) 5th-gen fighter project. He urged establishing a unified program to develop a carrier-capable platform that could later be adapted for land-based operations.",
+      "he": "מפקד חיל הים ההודי לשעבר, אדמירל ארון פרקאש, חשף כי חיל הים לא הוזמן להצטרף לפרויקט מטוס הקרב מדור חמישי AMCA. הוא קרא לאיחוד משאבים ופיתוח פלטפורמה ימית מותאמת לנושאות מטוסים שתוסב לאחר מכן לשימוש יבשתי."
+     },
+     "what": {
+      "en": "Speaking on defence platform coordination, Admiral Prakash (Retd) confirmed discussions with former IAF Chief Air Chief Marshal AP Singh regarding joint fighter procurement. He emphasized that India lacks the specialized personnel and technical resources to simultaneously maintain two separate advanced stealth fighter developments (IAF AMCA and Navy TEDBF). Prakash advocated designing carrier-capable aircraft first—incorporating heavy landing gear, arrestor hook structures, and marine corrosion proofing—before scaling down structural mass for air force variants.",
+      "he": "בשיחה על תכנון רכש ביטחוני, אישר אדמירל (בדימוס) פרקאש כי שוחח עם מפקד חיל האוויר ההודי לשעבר במטרה לבחון פיתוח משותף. הוא הבהיר כי להודו אין מספיק כוח אדם ומשאבים טכנולוגיים להרמת שני פרויקטים נפרדים למטוסי קרב מתקדמים במקביל (AMCA לחיל האוויר ו-TEDBF לחיל הים). פרקאש המליץ לתכנן תחילה פלטפורמה עבור נושאות מטוסים — הכוללת כני נחיתה מחוזקים, וו עצירה ועמידות לאוויר ימי — ולהתאימה בהמשך לדרישות חיל האוויר."
+     },
+     "figs": {
+      "en": "Program in focus: AMCA (5th-generation stealth fighter); Proposed structure: Unified Carrier/Land Baseline Platform; Alternative programs: Naval LCA / TEDBF.",
+      "he": "תוכנית נדונה: AMCA (מטוס קרב חמקן מדור חמישי); במתווה המוצע: פלטפורמה אחודה לנושאות מטוסים ולחיל האוויר; תוכניות חלופיות: Naval LCA / TEDBF.",
+      "val": "",
+      "buyer": "Indian Navy",
+      "seller": "ADA / DRDO",
+      "item": "AMCA / Carrier-based 5th-Gen Fighter"
+     },
+     "why": {
+      "en": "Highlights persistent institutional friction and resource fragmentation between India's naval and air services in developing indigenous 5th-generation aviation, impacting future carrier strike group combat capability and project timelines.",
+      "he": "הדברים מבליטים את החיכוך המוסדי והביזור התקציבי בין חיל האוויר לחיל הים ההודי בפיתוח מטוסי קרב מדור חמישי, דבר המשפיע על לוחות הזמנים והכשירות המבצעית של זרוע האוויר הימית."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense exporters (IAI, Elbit, Rafael) that supply avionics, EW suites, and radar systems for Indian tactical aircraft, monitoring potential shifts toward unified air-naval radar and self-protection architectures.",
+      "he": "רלוונטי ליצואניות ביטחוניות ישראליות (תע״א, אלביט, רפאל) המספקות מערכות אוויוניקה, ל״ח ומכ״ם למטוסי קרב הודיים, ועוקבות אחר מגמות של מעבר לארכיטקטורות אחודות של מכ״ם אוויר-ים ומערכות הגנה עצמית."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/admiral-arun-prakash-navy-iaf-amca-merger"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/amca.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5345,
+      "lng": 77.2649,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-2200__d1",
+       "name_en": "AMCA / Carrier-based 5th-Gen Fighter",
+       "name_he": "AMCA / Carrier-based 5th-Gen Fighter (תעופה ימית)",
+       "manufacturer": "ADA / DRDO",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Program in focus: AMCA (5th-generation stealth fighter); Proposed structure: Unified Carrier/Land Baseline Platform; Alternative programs: Naval LCA / TEDBF.",
+       "specs_he": "תוכנית נדונה: AMCA (מטוס קרב חמקן מדור חמישי); במתווה המוצע: פלטפורמה אחודה לנושאות מטוסים ולחיל האוויר; תוכניות חלופיות: Naval LCA / TEDBF."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-25-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2025/11/ukrainedrone555.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Canada buys hundreds of FPV drones for Army testing",
+     "caption_he": "קנדה רוכשת 840 רחפני FPV ומערכת 'כוורת מעופפת' מתוצרת AVSS לניסויי שדה מבצעיים",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "FPV drone strike footage",
+     "context_reason": "The image shows a typical FPV drone strike view, which is relevant to the procurement of FPV drones for military testing, even if the specific footage is generic or from a different conflict.",
+     "dimensions": "1320x838",
+     "local_src": "img/2026-12-25-2200/B1.jpg"
+    },
+    "D1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/amca.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Navy Still Not Invited to Join India’s AMCA Programme, Says Admiral Prakash",
+     "caption_he": "מפקד חיל הים ההודי לשעבר חושף: חיל הים לא שולב בפרויקט מטוס הקרב מדור חמישי AMCA",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "AMCA 5th-gen fighter aircraft model on display at a defense exhibition",
+     "context_reason": "The image shows a physical model of the AMCA fighter jet, which is the central subject of the article.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-25-2200/D1.jpg"
+    }
+   }
+  },
   "2026-12-25-1800": {
    "date": "2026-12-25",
    "slot": "1800",
@@ -17773,8 +17991,8 @@
       "en": "1 Kh-101 cruise missile intercepted; 35-minute flight duration in NATO airspace; Intercept date: 2026-12-23.",
       "he": "טיל שיוט אחד מדגם Kh-101 יורט; 35 דקות שהייה במרחב אווירי של נאט״ו; תאריך היירוט: 23.12.2026.",
       "val": null,
-      "buyer": "N/A",
-      "seller": "N/A",
+      "buyer": "Finland",
+      "seller": "Russia",
       "item": "Kh-101 Cruise Missile"
      },
      "why": {
@@ -17797,6 +18015,14 @@
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/25/finland-says-downed-object-was-likely-a-russian-kh-101-cruise-missile"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russian-kh-101-shot-down-over-finland-was-heading-toward-ammunition-depots"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/unidentified-object-shot-down-in-finland-turned-out-to-be-a-kh-101-cruise-missile"
       }
      ],
      "note": {
@@ -17805,6 +18031,28 @@
      },
      "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2023/09/WAD-20230920-0554-EX_CW-RCAF-F18-night.jpg",
      "photo_outlet": "UK Defence Journal",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-25-2200"
+     ],
+     "_all_countries": [
+      "fi"
+     ],
+     "_merged_facts": [
+      "Finnish President Alexander Stubb confirmed that an object shot down on December 23 was a Russian Kh-101 air-launched cruise missile carrying explosives. The missile violated Finnish airspace for 35 minutes before being engaged by fighter jets.",
+      "Finnish President Alexander Stubb confirmed that the threat intercepted on Dec 23 by F-18 fighters was a live Russian Kh-101 cruise missile. The missile traversed Finnish airspace for 35 minutes directly toward a major military ammunition depot near Pyhäjärvi.",
+      "Official findings released by Finnish President Alexander Stubb and Air Force Commander Major General Timo Herranen confirm the missile entered Finnish airspace from the Lake Ladoga region in Russia. Flying in a straight trajectory for 35 minutes, the Kh-101 c"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Finnish Investigation Confirms Intercepted Missile Was Live Russian Kh-101 Targeting Ammunition Depots",
+        "he": "חקירה פינית מאשרת: הטיל שיוֹרט מעל המדינה היה טיל שיוט רוסי חי מסוג Kh-101 שטס לעבר מחסני תחמושת"
+       },
+       "t": "Militarnyi",
+       "edition": "2026-12-25-2200"
+      }
+     ],
      "geo": {
       "lat": 55.7593,
       "lng": 37.7645,
@@ -17816,7 +18064,7 @@
        "id": "sys-2026-12-25-1800__c1",
        "name_en": "Kh-101 Cruise Missile",
        "name_he": "Kh-101 Cruise Missile (יירוט טילים)",
-       "manufacturer": "FI",
+       "manufacturer": "Russia",
        "country": "FI",
        "category_en": "Precision Strike & Missile System",
        "category_he": "מערכת תקיפה וטילים",
