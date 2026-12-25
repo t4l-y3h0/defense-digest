@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-25-1000",
+ "updated_at": "2026-12-25-1400",
  "dates": [
+  "2026-12-25-1400",
   "2026-12-25-1000",
   "2026-12-25-0600",
   "2026-12-24-2200",
@@ -17575,6 +17576,524 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-25-1400": {
+   "date": "2026-12-25",
+   "slot": "1400",
+   "wstart": "2026-12-25T08:03:00Z",
+   "wend": "2026-12-25T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Poland has finalized a major 8.3 billion PLN contract for 46 indigenous Sajna AESA fire-control radars to support its Narew and Wisła air defense tiers.",
+      "Turkey's KAAN fifth-generation fighter program achieved a milestone with the first flight of the P1 pre-production prototype, featuring significant airframe and sensor integration upgrades.",
+      "The Pentagon has designated a U.S. Navy engineering lead for the Joint Laser Weapon System (JLWS) program, aiming to scale directed energy capabilities to 500 kW for cross-service defense.",
+      "Turkey has officially initiated the process of relinquishing its Russian-made S-400 systems, a strategic move intended to lift U.S. CAATSA sanctions and clear the path for F-35 procurement.",
+      "Japan approves a record 13.39 trillion yen ($82.7 billion) defense budget for FY2027, prioritizing VLS-equipped submarines and hypersonic missile R&D."
+     ],
+     "he": [
+      "פולין חתמה על חוזה ענק בשווי 8.3 מיליארד זלוטי לאספקת 46 מכ״מי בקרת אש מסוג Sajna מפיתוח מקומי עבור מערכי ההגנה האווירית Narew ו-Wisła.",
+      "תוכנית מטוס הקרב מהדור החמישי של טורקיה, ה-KAAN, רשמה אבן דרך משמעותית עם טיסת הבכורה של אב-הטיפוס P1 הכולל שיפורים במבנה ושילוב חיישנים מתקדם.",
+      "הפנטגון מינה את הצי האמריקאי להוביל את הנדסת מערכת הלייזר המשותפת (JLWS), במטרה להגיע להספק של 500 קילו-וואט להגנה רב-זרועית מפני טילים וכטב״מים.",
+      "טורקיה החלה רשמית בתהליך הוויתור על מערכות ה-S-400 מתוצרת רוסיה, צעד אסטרטגי שנועד להביא להסרת סנקציות ה-CAATSA האמריקאיות ולאפשר חזרה לתוכנית ה-F-35.",
+      "יפן אישרה תקציב ביטחון שובר שיאים של 13.39 טריליון ין (82.7 מיליארד דולר) לשנת 2027, עם דגש על צוללות מצוידות במשגרי VLS ומו״פ של טילים היפר-סוניים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense Radar",
+     "typeHe": "מכ״ם הגנה אווירית",
+     "h": {
+      "en": "Poland Orders 46 Sajna AESA Radars in 8.3B PLN Air Defense Modernization Deal",
+      "he": "פולין הזמינה 46 מכ״מי AESA מסוג Sajna בעסקת ענק בשווי 8.3 מיליארד זלוטי"
+     },
+     "s": {
+      "en": "Poland's Armaments Agency signed a contract with the PGZ-NAREW consortium for 46 Sajna multifunctional fire-control radars to be delivered between 2030 and 2036. The deal, worth approximately 8.3 billion PLN (approx. 2 billion USD), marks the culmination of 14 years of indigenous development.",
+      "he": "סוכנות החימוש הפולנית חתמה על חוזה עם קונסורציום PGZ-NAREW לאספקת 46 מכ״מי בקרת אש רב-תכליתיים מסוג Sajna בין השנים 2030 ל-2036. העסקה, בשווי כ-8.3 מיליארד זלוטי, מהווה את שיא הפיתוח המקומי שנמשך 14 שנים."
+     },
+     "what": {
+      "en": "The Sajna is an Active Electronically Scanned Array (AESA) multifunction fire-control radar capable of 360-degree or sector surveillance with a detection range of up to 180 km. It is designed to detect and track aircraft, helicopters, UAVs, and ballistic missiles. The contract includes radar decoys, operator training, and full integration into the U.S.-developed Integrated Battle Command System (IBCS). The system will provide target designation for the Narew (short-range) and Wisła (medium-range) air defense systems.",
+      "he": "ה-Sajna הוא מכ״ם בקרת אש רב-תכליתי בטכנולוגיית AESA, המסוגל לפעול בסריקה של 360 מעלות או בגזרה מוגדרת עם טווח גילוי של עד 180 ק״מ. המערכת מיועדת לגילוי ומעקב אחר מטוסים, מסוקים, כטב״מים וטילים בליסטיים. החוזה כולל דמויי-מכ״ם (decoys), הכשרת צוותים ושילוב מלא במערכת הניהול האמריקאית IBCS. המערכת תספק ציון מטרות עבור סוללות ההגנה האווירית Narew ו-Wisła."
+     },
+     "figs": {
+      "en": "8.3 billion PLN; 46 units; 180 km range; Delivery 2030-2036.",
+      "he": "8.3 מיליארד זלוטי; 46 יחידות; טווח 180 ק״מ; אספקה 2030-2036.",
+      "val": "8,300,000,000 PLN",
+      "buyer": "Poland Armaments Agency",
+      "seller": "PGZ-NAREW Consortium (PIT-RADWAR)",
+      "item": "Sajna AESA Radar"
+     },
+     "why": {
+      "en": "This procurement solidifies Poland's multi-layered air defense architecture and reduces reliance on foreign radar technology while ensuring interoperability with NATO standards via IBCS.",
+      "he": "רכש זה מבסס את ארכיטקטורת ההגנה האווירית הרב-שכבתית של פולין ומפחית את התלות בטכנולוגיית מכ״ם זרה, תוך הבטחת תאימות לתקני נאט״ו באמצעות מערכת ה-IBCS."
+     },
+     "israel": {
+      "en": "The integration of indigenous AESA technology into a national air defense grid mirrors Israel's strategy with the ELM-2084 MMR, highlighting a global trend toward high-mobility, multi-mission radar systems.",
+      "he": "שילוב טכנולוגיית AESA מקומית ברשת הגנה אווירית לאומית משקף את האסטרטגיה הישראלית עם מכ״ם ה-MMR (רז״ם), ומדגיש מגמה עולמית של מעבר למערכות מכ״ם רב-משימתיות בעלות ניידות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/after-14-years-of-development-poland-has-ordered-46-sajna-radars-for-air-defense"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42611"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/a8g29TOMjXvyygxG/i/1200x675/p/f/ca/67dd56f651d713e27be775ede7a78caf.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 52.0477,
+      "lng": 21.1609,
+      "label_en": "Poland (Warsaw / Armament Agency)",
+      "label_he": "פולין (ורשה / סוכנות החימוש)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1400__a1",
+       "name_en": "Sajna AESA Radar",
+       "name_he": "Sajna AESA Radar (מכ״ם הגנה אווירית)",
+       "manufacturer": "PGZ-NAREW Consortium (PIT-RADWAR)",
+       "country": "PL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "8.3 billion PLN; 46 units; 180 km range; Delivery 2030-2036.",
+       "specs_he": "8.3 מיליארד זלוטי; 46 יחידות; טווח 180 ק״מ; אספקה 2030-2036."
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Directed Energy Weapon",
+     "typeHe": "נשק אנרגיה מכוונת",
+     "h": {
+      "en": "Pentagon Taps Navy Team to Lead 500 kW Joint Laser Weapon System (JLWS) Engineering",
+      "he": "הפנטגון מינה צוות של הצי להוביל את הנדסת מערכת הלייזר המשותפת (JLWS) בהספק 500 קילו-וואט"
+     },
+     "s": {
+      "en": "The U.S. Department of Defense has selected the Naval Surface Warfare Center (NSWC) Port Hueneme Division to lead engineering and logistics for the Joint Laser Weapon System (JLWS). The program aims to scale laser power from 150 kW to 500 kW to defend against cruise missiles and drone swarms.",
+      "he": "משרד ההגנה האמריקאי בחר בחטיבת פורט הוניימי של מרכז לוחמת השטח של הצי (NSWC) להוביל את ההנדסה והלוגיסטיקה של מערכת הלייזר המשותפת (JLWS). התוכנית שואפת להגדיל את הספק הלייזר מ-150 קילו-וואט ל-500 קילו-וואט לצורך הגנה מפני טילי שיוט ונחילי כטב״מים."
+     },
+     "what": {
+      "en": "The JLWS is designed as a containerized, modular system for use across all military branches. Lockheed Martin and nLIGHT are the primary designers under agreements worth up to 847 million USD. The system will evolve from current 150 kW demonstrators to a 500 kW operational capability, significantly exceeding the power of the Navy's current Solid State Laser Technology Maturation (SSL-TM) demonstrator.",
+      "he": "מערכת ה-JLWS מתוכננת כמערכת מודולרית במכולות לשימוש בכל זרועות הצבא. לוקהיד מרטין וחברת nLIGHT הן המתכננות העיקריות תחת הסכמים בשווי של עד 847 מיליון דולר. המערכת תתפתח מהדגמות נוכחיות של 150 קילו-וואט ליכולת מבצעית של 500 קילו-וואט, עוצמה הגבוהה משמעותית ממדגים ה-SSL-TM הנוכחי של הצי."
+     },
+     "figs": {
+      "en": "500 kW target power; 847 million USD total potential value; 150 kW initial prototypes.",
+      "he": "הספק יעד של 500 קילו-וואט; שווי פוטנציאלי כולל של 847 מיליון דולר; אבות-טיפוס ראשוניים של 150 קילו-וואט.",
+      "val": "847,000,000 USD",
+      "buyer": "U.S. Department of Defense",
+      "seller": "Lockheed Martin, nLIGHT",
+      "item": "Joint Laser Weapon System (JLWS)"
+     },
+     "why": {
+      "en": "Scaling to 500 kW is critical for defeating high-speed cruise missiles, providing a cost-effective 'infinite magazine' alternative to expensive kinetic interceptors.",
+      "he": "הגדלת ההספק ל-500 קילו-וואט היא קריטית להפלת טילי שיוט מהירים, ומספקת חלופה חסכונית של 'מחסנית אינסופית' לעומת מיירטים קינטיים יקרים."
+     },
+     "israel": {
+      "en": "The U.S. push for 500 kW systems complements Israel's Iron Beam development, suggesting a shared strategic priority in high-power directed energy for integrated air defense.",
+      "he": "המאמץ האמריקאי למערכות של 500 קילו-וואט משלים את פיתוח 'מגן אור' (Iron Beam) הישראלי, ומצביע על עדיפות אסטרטגית משותפת באנרגיה מכוונת בעלת הספק גבוה להגנה אווירית משולבת."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-department-of-war-says-navy-team-will-lead-engineering-for-joint-laser-weapons-scaling-to-500-kw"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-laser-weapons-are-ready-for-the-battlefield-with-systems-from-50-kW-to-500-kW-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.73,
+      "lng": -77.0668,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1400__a3",
+       "name_en": "Joint Laser Weapon System (JLWS)",
+       "name_he": "Joint Laser Weapon System (JLWS) (נשק אנרגיה מכוונת)",
+       "manufacturer": "Lockheed Martin, nLIGHT",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "500 kW target power; 847 million USD total potential value; 150 kW initial prototypes.",
+       "specs_he": "הספק יעד של 500 קילו-וואט; שווי פוטנציאלי כולל של 847 מיליון דולר; אבות-טיפוס ראשוניים של 150 קילו-וואט."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Turkey Flight-Tests KAAN P1 Pre-Production Prototype with Combat System Integration",
+      "he": "טורקיה ביצעה טיסת בכורה לאב-הטיפוס P1 של מטוס ה-KAAN הכולל שילוב מערכות לחימה"
+     },
+     "s": {
+      "en": "Turkish Aerospace Industries (TUSAŞ) successfully flew the KAAN-1 (P1) prototype on December 24, 2026. Unlike the earlier P0 aerodynamic demonstrator, the P1 features a redesigned nose for AESA radar and will serve as the primary platform for testing sensors, EW suites, and weapons fusion.",
+      "he": "התעשייה האווירית הטורקית (TUSAŞ) הטיסה בהצלחה את אב-הטיפוס KAAN-1 (P1) ב-24 בדצמבר 2026. בניגוד לאב-הטיפוס P0 ששימש להוכחה אווירודינמית, ה-P1 כולל חרטום שעוצב מחדש עבור מכ״ם AESA וישמש כפלטפורמה העיקרית לבחינת חיישנים, מערכות לוחמה אלקטרונית ושילוב חימוש."
+     },
+     "what": {
+      "en": "The P1 prototype reached an altitude of 10,000 feet and a speed of 230 knots (approx. 426 km/h) during its 15-20 minute maiden flight from Mürted air base. Technical modifications from the P0 include air intakes moved further back, engines set further apart, and a strengthened landing gear with a wider track. The P1 is equipped with faceted sensor housings and is designed to test the full combat suite, including radar, electro-optical sensors, and data fusion capabilities.",
+      "he": "אב-הטיפוס P1 הגיע לגובה של 10,000 רגל ומהירות של 230 קשר (כ-426 קמ״ש) במהלך טיסת בכורה שנמשכה 15-20 דקות מבסיס Mürted. השינויים הטכניים לעומת ה-P0 כוללים כונסי אוויר שהוזזו לאחור, מנועים המרוחקים יותר זה מזה, וכני נסע מחוזקים עם מפסק רחב יותר. ה-P1 מצויד בתושבות חיישנים ייעודיות ומיועד לבחון את חליפת הלחימה המלאה, כולל מכ״ם, חיישנים אלקטרו-אופטיים ויכולות היתוך נתונים."
+     },
+     "figs": {
+      "en": "10,000 ft altitude; 230 knots speed; 15-20 min flight duration; P1 designation.",
+      "he": "גובה 10,000 רגל; מהירות 230 קשר; משך טיסה 15-20 דקות; סימון P1.",
+      "val": "None disclosed",
+      "buyer": "Turkish Air Force",
+      "seller": "Turkish Aerospace Industries (TUSAŞ)",
+      "item": "KAAN Fifth-Generation Fighter (P1 Prototype)"
+     },
+     "why": {
+      "en": "The flight of the P1 marks the transition of the KAAN program from basic flight physics to complex combat systems integration, bringing Turkey closer to its goal of indigenous fifth-generation air superiority.",
+      "he": "טיסת ה-P1 מסמנת את מעבר תוכנית ה-KAAN מפיזיקת טיסה בסיסית לשילוב מערכות לחימה מורכבות, מה שמקרב את טורקיה ליעדה להשגת עליונות אווירית באמצעות מטוס דור חמישי תוצרת פיתוח מקומי."
+     },
+     "israel": {
+      "en": "The rapid progress of the KAAN program represents a significant shift in regional air power dynamics, potentially challenging the qualitative edge currently held by F-35 operators in the Middle East.",
+      "he": "ההתקדמות המהירה של תוכנית ה-KAAN מייצגת שינוי משמעותי בדינמיקת הכוח האווירי האזורי, ועשויה לאתגר את היתרון האיכותי שבו מחזיקות כיום מפעילות ה-F-35 במזרח התיכון."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/turkey-flight-tests-pre-production-prototype-of-the-fifth-generation-kaan-fighter-jet"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/turkeys-kaan-fighter-begins-combat-systems-testing-as-first-near-production-prototype-flies"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/iTz2njhxnfLkG1Oy/i/1200x675/p/6/67/fb46a1f6a2a3a66eb5847324cdc31676.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 40.0308,
+      "lng": 32.7604,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "bayraktar-kizilelma",
+       "name_en": "Bayraktar Kizilelma / TB3 Carrier-Capable UCAV",
+       "name_he": "כטב״ם הקרב הסילוני Kizilelma / Bayraktar TB3",
+       "manufacturer": "Baykar Technologies / TAI",
+       "country": "Turkey",
+       "category_en": "Unmanned Fighter & Short-Deck Carrier UAV",
+       "category_he": "כטב״ם קרב סילוני וכטב״ם ימי לנושאות כלי טיס",
+       "specs_en": "Low-RCS turbofan unmanned fighter (Kizilelma) with Murad AESA radar and air-to-air missiles; TB3 features folding wings for TCG Anadolu deck operations.",
+       "specs_he": "כטב״ם קרב סילוני בעל חתימת מכ״ם נמוכה ומכ״ם AESA (Kizilelma), וכטב״ם ימי מתקפל-כנף להמראה מסיפון אוניות סער (TB3)."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UUV",
+     "typeHe": "כלי שיט תת-מימי אוטונומי",
+     "h": {
+      "en": "DRDO Completes Deep-Dive Trials of Indigenous High-Endurance Autonomous Underwater Vehicle",
+      "he": "ה-DRDO השלים ניסויי צלילה עמוקה ברכב תת-מימי אוטונומי לשהייה ארוכה מפיתוח מקומי"
+     },
+     "s": {
+      "en": "India's DRDO concluded three-day deep-sea trials of the HEAUV in the Arabian Sea, validating autonomous navigation and indigenous sonar systems.",
+      "he": "ארגון ה-DRDO ההודי סיכם שלושה ימי ניסויים בים הערבי עבור הרכב התת-מימי האוטונומי (HEAUV), במהלכם הוכחו יכולות ניווט אוטונומי ומערכות סונאר מקומיות."
+     },
+     "what": {
+      "en": "The High Endurance Autonomous Underwater Vehicle (HEAUV) underwent trials conducted by the Naval Science & Technological Laboratory (NSTL). The tests validated the indigenously developed autopilot, guidance, and control systems. Additionally, the vehicle utilized sonar systems from the Naval Physical & Oceanographic Laboratory (NPOL) to successfully map the seabed and detect underwater targets. The project is a collaboration between NSTL, NPOL, and the Centre for Artificial Intelligence & Robotics (CAIR), supported by the Indian Navy and Cochin Shipyard Limited.",
+      "he": "הרכב התת-מימי האוטונומי למשימות ארוכות (HEAUV) עבר סדרת ניסויים בהובלת המעבדה למדע וטכנולוגיה ימית (NSTL). הניסויים תיקפו את מערכות הטייס האוטומטי, ההנחיה והבקרה שפותחו בהודו. בנוסף, הכלי עשה שימוש במערכות סונאר של המעבדה לפיזיקה ואוקיינוגרפיה ימית (NPOL) למיפוי קרקעית הים וזיהוי מטרות תת-מימיות. הפרויקט מהווה שיתוף פעולה בין מעבדות NSTL, NPOL ומרכז הבינה המלאכותית והרובוטיקה (CAIR), בתמיכת הצי ההודי ומספנות קוצ׳ין."
+     },
+     "figs": {
+      "en": "Duration: 3-day trials; Location: Arabian Sea; Developers: NSTL, NPOL, CAIR; Partners: Indian Navy, Cochin Shipyard Limited.",
+      "he": "משך הניסוי: 3 ימים; מיקום: הים הערבי; מפתחים: NSTL, NPOL, CAIR; שותפים: הצי ההודי, מספנות קוצ׳ין.",
+      "val": null,
+      "buyer": "Indian Navy",
+      "seller": "DRDO",
+      "item": "High Endurance Autonomous Underwater Vehicle (HEAUV)"
+     },
+     "why": {
+      "en": "This milestone advances India's indigenous underwater surveillance and oceanographic mission capabilities, reducing reliance on foreign autonomous maritime technology.",
+      "he": "אבן דרך זו מקדמת את יכולות המעקב התת-מימי והמשימות האוקיינוגרפיות העצמאיות של הודו, תוך צמצום התלות בטכנולוגיה ימית אוטונומית זרה."
+     },
+     "israel": {
+      "en": "As Israel is a key strategic partner for India in naval electronics and sensors, the development of indigenous Indian UUVs may create opportunities for integrating Israeli mission payloads or represent future competition in the global autonomous systems market.",
+      "he": "מכיוון שישראל היא שותפה אסטרטגית מרכזית של הודו באלקטרוניקה וחיישנים ימיים, פיתוח כלי שיט תת-מימיים בלתי מאוישים הודיים עשוי לייצר הזדמנויות לשילוב מערכות משימה ישראליות או להוות תחרות עתידית בשוק המערכות האוטונומיות העולמי."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle"
+      },
+      {
+       "t": "Livefist",
+       "u": "https://x.com/livefist/status/2136373490181890055"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2026/12/Autonomous-underwater-vehicle-.jpg",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 28.5823,
+      "lng": 77.0864,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1400__d2",
+       "name_en": "High Endurance Autonomous Underwater Vehicle (HEAUV)",
+       "name_he": "High Endurance Autonomous Underwater Vehicle (HEAUV) (כלי שיט תת-מימי אוטונומי)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Duration: 3-day trials; Location: Arabian Sea; Developers: NSTL, NPOL, CAIR; Partners: Indian Navy, Cochin Shipyard Limited.",
+       "specs_he": "משך הניסוי: 3 ימים; מיקום: הים הערבי; מפתחים: NSTL, NPOL, CAIR; שותפים: הצי ההודי, מספנות קוצ׳ין."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Aviation Logistics",
+     "typeHe": "לוגיסטיקה של תעופה ימית",
+     "h": {
+      "en": "Indian Navy Issues Tender for Indigenous MiG-29K Carrier-Based Aircraft Tires",
+      "he": "הצי ההודי פרסם מכרז לייצור מקומי של צמיגים למטוסי MiG-29K הפועלים מנושאות מטוסים"
+     },
+     "s": {
+      "en": "The Indian Navy's logistics unit in Goa has requested proposals for 30 indigenous tires (size 300x125) for its MiG-29K/KUB fleet to reduce foreign dependency.",
+      "he": "יחידת הלוגיסטיקה של הצי ההודי בגואה פרסמה בקשה להצעות (RfP) לייצור 30 צמיגים מתוצרת מקומית (במידה 300x125) עבור מערך מטוסי ה-MiG-29K/KUB, במטרה לצמצם את התלות בספקים זרים."
+     },
+     "what": {
+      "en": "The Request for Proposals (RfP GEM/2026/R/794494) seeks the development of 30 tires capable of withstanding the high-stress 'hook and arrest' landings on the INS Vikramaditya. This effort aims to establish a local manufacturing capability for critical spares, moving away from reliance on Russian OEMs.",
+      "he": "הבקשה להצעות (RfP GEM/2026/R/794494) עוסקת בפיתוח 30 צמיגים המסוגלים לעמוד בעומסים הגבוהים של נחיתות באמצעות וו עצירה (hook and arrest) על נושאת המטוסים INS Vikramaditya. המהלך נועד לבסס יכולת ייצור מקומית של חלפים קריטיים ולצמצם את ההסתמכות על יצרני ציוד מקורי (OEM) מרוסיה."
+     },
+     "figs": {
+      "en": "Quantity: 30 tires; Size: 300x125; RfP ID: GEM/2026/R/794494; Location: Goa (DLOGOP.HANSA).",
+      "he": "כמות: 30 צמיגים; מידה: 300x125; מזהה מכרז: GEM/2026/R/794494; מיקום: גואה (DLOGOP.HANSA).",
+      "val": null,
+      "buyer": "Indian Navy",
+      "seller": "TBD (Indigenous Bidders)",
+      "item": "MiG-29K/KUB Aircraft Tires"
+     },
+     "why": {
+      "en": "Strengthening the domestic supply chain for carrier-based aviation is vital for maintaining the operational readiness of India's naval strike wing.",
+      "he": "חיזוק שרשרת האספקה המקומית עבור מערך התעופה הפועל מנושאות מטוסים חיוני לשימור הכשירות המבצעית של זרוע התקיפה הימית של הודו."
+     },
+     "israel": {
+      "en": "While a routine logistics item, it underscores the 'Make in India' trend which Israeli firms must navigate by establishing local joint ventures for even minor components.",
+      "he": "אף שמדובר בפריט לוגיסטי שגרתי, המהלך ממחיש את מגמת ה-״Make in India״, המחייבת חברות ישראליות לפעול באמצעות הקמת מיזמים משותפים מקומיים, גם עבור רכיבים משניים."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/indian-navy-indigenous-mig29k-aircraft-tyre-development"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/MiG-29K-India-034.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.6564,
+      "lng": 77.3346,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1400__d3",
+       "name_en": "MiG-29K/KUB Aircraft Tires",
+       "name_he": "MiG-29K/KUB Aircraft Tires (לוגיסטיקה של תעופה ימית)",
+       "manufacturer": "TBD (Indigenous Bidders)",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Quantity: 30 tires; Size: 300x125; RfP ID: GEM/2026/R/794494; Location: Goa (DLOGOP.HANSA).",
+       "specs_he": "כמות: 30 צמיגים; מידה: 300x125; מזהה מכרז: GEM/2026/R/794494; מיקום: גואה (DLOGOP.HANSA)."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-25-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://s.militarnyi.com/a8g29TOMjXvyygxG/i/1200x675/p/f/ca/67dd56f651d713e27be775ede7a78caf.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "After 14 Years of Development, Poland Has Ordered 46 Sajna Radars for Air Defense",
+     "caption_he": "פולין הזמינה 46 מכ״מי AESA מסוג Sajna בעסקת ענק בשווי 8.3 מיליארד זלוטי",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Sajna AESA radar system on a military vehicle",
+     "context_reason": "The image depicts the Sajna radar system, which is the specific subject of the news article regarding Poland's air defense modernization.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-25-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Turkiyes-defense-ministry-says-it-has-started-giving-up-S-400-systems-which-could-clear-way-for-F-35-purchase.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Türkiye’s defense ministry says it has started giving up S-400 systems, which could clear way for F-35 purchase",
+     "caption_he": "טורקיה החלה בתהליך הוויתור על ה-S-400 כדי לסלול את הדרך לחזרה לתוכנית ה-F-35",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "türkiye’s defense ministry says it has started giving up s-400 systems, which could clear way for f-35 purchase",
+     "context_reason": "Article photo matched keywords: for, f-35, started, s-400",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-25-1400/A2.jpg"
+    },
+    "A3": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-laser-weapons-are-ready-for-the-battlefield-with-systems-from-50-kW-to-500-kW-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Lockheed Martin said laser weapon technology has been demonstrated and integrated, and that its focus is now on getting directed energy systems to military operators. The company set out its position in a statement describing a path \"from test range to warfighter.\"",
+     "caption_he": "הפנטגון מינה צוות של הצי להוביל את הנדסת מערכת הלייזר המשותפת (JLWS) בהספק 500 קילו-וואט",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Directed energy laser weapon system mounted on a military truck",
+     "context_reason": "The image depicts a high-energy laser weapon system, which directly illustrates the subject matter of the article regarding the Joint Laser Weapon System (JLWS).",
+     "dimensions": "1200x703",
+     "local_src": "img/2026-12-25-1400/A3.jpg"
+    },
+    "B1": {
+     "url": "https://s.militarnyi.com/iTz2njhxnfLkG1Oy/i/1200x675/p/6/67/fb46a1f6a2a3a66eb5847324cdc31676.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "Turkey Flight-Tests Pre-Production Prototype of the Fifth-Generation KAAN Fighter Jet",
+     "caption_he": "טורקיה ביצעה טיסת בכורה לאב-הטיפוס P1 של מטוס ה-KAAN הכולל שילוב מערכות לחימה",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "turkey flight-tests pre-production prototype of the fifth-generation kaan fighter jet",
+     "context_reason": "Article photo matched keywords: pre-production, prototype, turkey, kaan",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-25-1400/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/hypersonic-missile.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+     "caption_he": "יפן אישרה תקציב ביטחון שובר שיאים של 82.7 מיליארד דולר לשנת הכספים 2027 הכולל צוללות בעלות מערכת שיגור אנכית (VLS)",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "hypersonic missile concept art",
+     "context_reason": "The image depicts a hypersonic missile, which is explicitly mentioned in the story summary as a key component of the defense budget R&D.",
+     "dimensions": "1099x432",
+     "local_src": "img/2026-12-25-1400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2026/12/Autonomous-underwater-vehicle-.jpg",
+     "outlet": "Bharat Shakti",
+     "caption_en": "DRDO Completes Deep-Dive Trials of Indigenous High-Endurance Autonomous Underwater Vehicle",
+     "caption_he": "ה-DRDO השלים ניסויי צלילה עמוקה ברכב תת-מימי אוטונומי לשהייה ארוכה מפיתוח מקומי",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "drdo completes deep-dive trials of indigenous high-endurance autonomous underwater vehicle",
+     "context_reason": "Article photo matched keywords: autonomous, underwater, high-endurance, trials",
+     "dimensions": "900x1200",
+     "local_src": "img/2026-12-25-1400/D2.jpg"
+    },
+    "D3": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/MiG-29K-India-034.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Indian Navy Floats Tender for MiG-29K/KUB Tyre Development",
+     "caption_he": "הצי ההודי פרסם מכרז לייצור מקומי של צמיגים למטוסי MiG-29K הפועלים מנושאות מטוסים",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Navy MiG-29K fighter jet landing on an aircraft carrier",
+     "context_reason": "The image depicts the exact aircraft model (MiG-29K) mentioned in the headline, which is the subject of the procurement tender.",
+     "dimensions": "1600x654",
+     "local_src": "img/2026-12-25-1400/D3.jpg"
+    }
+   }
+  },
   "2026-12-25-1000": {
    "date": "2026-12-25",
    "slot": "1000",
@@ -56927,7 +57446,8 @@ window.DEFENSE_BRIEF_FEED = {
       "item": "S-400 Triumf Systems",
       "rep_date": "2026-12-11",
       "en": "seller: Turkey · buyer: Iraq · item: S-400 Triumf Systems · rep_date: 2026-12-11",
-      "he": "יצרן/ספק: Turkey · רוכש/מפעיל: Iraq · מערכת/פרויקט: S-400 Triumf Systems · דיווח: 2026-12-11"
+      "he": "יצרן/ספק: Turkey · רוכש/מפעיל: Iraq · מערכת/פרויקט: S-400 Triumf Systems · דיווח: 2026-12-11",
+      "val": "None disclosed"
      },
      "why": {
       "en": "This potential three-way deal could reshape Middle Eastern air superiority dynamics and resolve a major NATO-Turkey friction point.",
@@ -56945,6 +57465,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/19/turkey-tells-parliament-it-wants-to-get-rid-of-russian-s-400-systems/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/turkiyes-defense-ministry-says-it-has-started-giving-up-s-400-systems-which-could-clear-way-for-f-35-purchase"
+      },
+      {
+       "t": "presamiga (X)",
+       "u": "https://x.com/presamiga/status/2136413872122708126"
       }
      ],
      "geo": {
@@ -56989,9 +57517,10 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "עיראק הביעה עניין ברכישת מערכות ה-S-400 מטורקיה, צעד שעשוי לסלול את הדרך להשלמת העסקה מול ארצות הברית."
       }
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-20-1000"
+      "2026-12-20-1000",
+      "2026-12-25-1400"
      ],
      "_all_countries": [
       "iq",
@@ -57010,6 +57539,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "The Defense Post",
        "edition": "2026-12-20-1000"
+      },
+      {
+       "h": {
+        "en": "Turkey Initiates S-400 Divestment to Clear Path for F-35 Re-entry",
+        "he": "טורקיה החלה בתהליך הוויתור על ה-S-400 כדי לסלול את הדרך לחזרה לתוכנית ה-F-35"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-12-25-1400"
       }
      ]
     },
@@ -223681,7 +224218,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "D5",
      "domain": "naval",
-     "priority": "std",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "CONFIRMED"
@@ -223705,7 +224242,11 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "figs": {
       "en": "Source: Congressional Budget Office (CBO) • Annual Avg Cost: USD 53.8B–54B (2026 USD; +41% vs. USD 38.1B 5-yr avg) • 30-Yr New Construction: USD 1.47T (CBO) vs. USD 1.23T (Navy) • Target Fleet: ~400 ships by 2056 • Report Date: 2026-11-20.",
-      "he": "גוף: משרד התקציבים בקונגרס (CBO) • עלות שנתית ממוצעת: ‏53.8–54 מיליארד דולר (+41% מול ממוצע 5 שנים) • בנייה חדשה ל-30 שנה: ‏1.47 טריליון דולר • יעד צי: ~400 כלי שיט עד 2056 • תאריך דיווח: ‪20.11.2026‬."
+      "he": "גוף: משרד התקציבים בקונגרס (CBO) • עלות שנתית ממוצעת: ‏53.8–54 מיליארד דולר (+41% מול ממוצע 5 שנים) • בנייה חדשה ל-30 שנה: ‏1.47 טריליון דולר • יעד צי: ~400 כלי שיט עד 2056 • תאריך דיווח: ‪20.11.2026‬.",
+      "val": "82700000000",
+      "seller": "Japanese Defense Industry",
+      "buyer": "Japan Ministry of Defense",
+      "item": "FY2027 Defense Budget"
      },
      "why": {
       "en": "Sets up intense Capitol Hill FY2027 appropriations trade-offs between expanding shipyards/munitions and funding high-cost surface combatants.",
@@ -223721,8 +224262,16 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://breakingdefense.com/2026/11/navys-shipbuilding-plan-would-require-massive-hike-in-annual-appropriations-cbo/"
       },
       {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine"
+      },
+      {
        "t": "Navy Times",
        "u": "https://www.navytimes.com/news/your-navy/2026/11/20/navys-2027-shipbuilding-plan-would-cost-54b-a-year-federal-agency-says/"
+      },
+      {
+       "t": "Naval News (X)",
+       "u": "https://x.com/navalnewscom/status/2136410917533311246"
       }
      ],
      "note": {
@@ -223746,6 +224295,29 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Source: Congressional Budget Office (CBO) • Annual Avg Cost: USD 53.8B–54B (2026 USD; +41% vs. USD 38.1B 5-yr avg) • 30-Yr New Construction: USD 1.47T (CBO) vs. USD 1.23T (Navy) • Target Fleet: ~400 ships by 2056 • Report Date: 2026-11-20.",
        "specs_he": "גוף: משרד התקציבים בקונגרס (CBO) • עלות שנתית ממוצעת: ‏53.8–54 מיליארד דולר (+41% מול ממוצע 5 שנים) • בנייה חדשה ל-30 שנה: ‏1.47 טריליון דולר • יעד צי: ~400 כלי שיט עד 2056 • תאריך דיווח: ‪20.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-25-1400"
+     ],
+     "_all_countries": [
+      "jp",
+      "us"
+     ],
+     "_merged_facts": [
+      "A Congressional Budget Office report released Nov 19–20 projects the U.S. Navy's FY2027 30-year shipbuilding plan will average USD 53.8B–54B per year in 2026 dollars (18% above the Navy's own figure and 41% above the 5-year average).",
+      "The Japanese cabinet approved a 13.39 trillion yen budget to fund Vertical Launch System (VLS) submarines, hypersonic missile R&D, and three new JMSDF ships.",
+      "The FY2027 draft budget, approved by Prime Minister Sanae Takaichi's cabinet, represents a record high. Key naval components include the integration of VLS into future submarine designs to enhance strike capabilities. The budget also allocates significant fund"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Japan Approves Record $82.7B Defense Budget for FY2027 Featuring VLS Submarines",
+        "he": "יפן אישרה תקציב ביטחון שובר שיאים של 82.7 מיליארד דולר לשנת הכספים 2027 הכולל צוללות בעלות מערכת שיגור אנכית (VLS)"
+       },
+       "t": "Naval News",
+       "edition": "2026-12-25-1400"
       }
      ]
     },
