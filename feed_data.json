@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-25-0600",
+ "updated_at": "2026-12-25-1000",
  "dates": [
+  "2026-12-25-1000",
   "2026-12-25-0600",
   "2026-12-24-2200",
   "2026-12-24-1800",
@@ -17574,6 +17575,730 @@
   }
  ],
  "digests": {
+  "2026-12-25-1000": {
+   "date": "2026-12-25",
+   "slot": "1000",
+   "wstart": "2026-12-25T04:02:00Z",
+   "wend": "2026-12-25T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel's BIRD Aerosystems secured a USD 60M contract for protected surveillance aircraft from a European NATO member.",
+      "India's Tejas Mk-2 program formalizes a four-prototype development roadmap, bypassing the technology demonstrator phase to accelerate first flight.",
+      "Turkey's Baykar inducts two additional Kizilelma unmanned fighter aircraft into operational service, expanding its autonomous combat fleet.",
+      "India's DRDO has officially commenced development of a 1,500-km range hypersonic cruise missile targeted for induction by 2035 across naval and air platforms.",
+      "The Defence Research and Development Laboratory (DRDL) is advancing triple-pulse solid rocket motor technology to provide missiles with terminal-phase energy management."
+     ],
+     "he": [
+      "חברת בירד אירוסיסטמס (BIRD Aerosystems) הישראלית זכתה בחוזה בשווי 60 מיליון דולר לאספקת מטוסי משימה מוגנים למדינה אירופית החברה בנאט״ו.",
+      "תוכנית ה-Tejas Mk-2 ההודית מגבשת מפת דרכים הכוללת ארבעה אבות-טיפוס, תוך ויתור על שלב המדגים הטכנולוגי לטובת האצת טיסת הבכורה.",
+      "חברת באייקר הטורקית הכניסה לשירות מבצעי שני כטב״מי קרב נוספים מדגם קיזילאלמה (Kizilelma), המרחיבים את הצי האוטונומי של החברה.",
+      "ארגון ה-DRDO ההודי החל רשמית בפיתוח טיל שיוט היפר-סוני לטווח של 1,500 ק״מ, המיועד להצטיידות עד שנת 2035 בפלטפורמות ימיות ואוויריות.",
+      "מעבדת ה-DRDL מקדמת טכנולוגיית מנוע רקטי מוצק בעל שלושה פולסים (Triple-Pulse), שתאפשר לטילים ניהול אנרגיה מתקדם בשלב הסופי של הטיסה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״מים",
+     "h": {
+      "en": "Royal Thai Army Delegation Evaluates Indian Counter-UAS and GBAD Integration",
+      "he": "משלחת מצבא תאילנד בחנה את יכולות ההגנה נגד כטב״מים (C-UAS) ושילוב מערכות הגנה אווירית קרקעיות של הודו."
+     },
+     "s": {
+      "en": "A Thai military delegation completed a four-day exchange at India's Army Air Defence College focusing on adapting GBAD systems for drone defense.",
+      "he": "משלחת צבאית מתאילנד השלימה חילופי ידע בני ארבעה ימים במכללה להגנה אווירית של הודו, תוך התמקדות בהתאמת מערכות הגנה אווירית קרקעיות (GBAD) להגנה מפני כטב״מים."
+     },
+     "what": {
+      "en": "The Subject Matter Expert Exchange (SMEE) held from December 21-24, 2026, involved a five-man Thai delegation. Discussions focused on the evolving UAS threat, C-UAS philosophy, and the development of a roadmap to employ existing Ground Based Air Defence (GBAD) weapon systems against reconnaissance and strike drones. The Indian Army shared its experience in developing integrated air defense capabilities to counter swarms and electronic warfare-enabled UAS.",
+      "he": "תוכנית חילופי המומחים (SMEE) שנערכה בין ה-21 ל-24 בדצמבר 2026, כללה משלחת תאילנדית בת חמישה נציגים. הדיונים התמקדו באיום הכטב״מים המתפתח, בתפיסת ההגנה נגד כטב״מים (C-UAS) ובגיבוש מפת דרכים לשימוש במערכות הגנה אווירית קרקעיות (GBAD) קיימות נגד כטב״מי איסוף ותקיפה. צבא הודו שיתף מניסיונו בפיתוח יכולות הגנה אווירית משולבות נגד נחילי כטב״מים וכטב״מים המצוידים באמצעי לוחמה אלקטרונית."
+     },
+     "figs": {
+      "en": "5-man delegation; 4-day exchange (Dec 21-24).",
+      "he": "משלחת של 5 אנשים; חילופי ידע של 4 ימים (21-24 בדצמבר).",
+      "val": "None disclosed",
+      "buyer": "Royal Thai Army (Knowledge Exchange)",
+      "seller": "Indian Army",
+      "item": "C-UAS Training & Doctrine"
+     },
+     "why": {
+      "en": "Highlights India's emerging role as a regional hub for C-UAS expertise, leveraging lessons learned from its own border security challenges.",
+      "he": "הדבר מדגיש את תפקידה המתהווה של הודו כמרכז אזורי לידע בתחום ה-C-UAS, תוך ניצול לקחים שהופקו מאתגרי אבטחת הגבולות שלה."
+     },
+     "israel": {
+      "en": "India's integrated GBAD often utilizes Israeli-origin sensors and missiles (e.g., MRSAM/Barak-8), making these tactical exchanges relevant to the operational footprint of Israeli tech.",
+      "he": "מערך ה-GBAD המשולב של הודו עושה שימוש רב בחיישנים ובטילים ממקור ישראלי (כגון MRSAM/ברק-8), מה שהופך את חילופי הידע הללו לרלוונטיים לפריסה המבצעית של טכנולוגיה ישראלית."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/india-thailand-army-counter-uas-air-defence-cooperation"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/HaSh1OmbgAA4rxJ.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.606,
+      "lng": 77.1399,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1000__a1",
+       "name_en": "C-UAS Training & Doctrine",
+       "name_he": "C-UAS Training & Doctrine (לוחמה בכטב״מים)",
+       "manufacturer": "Indian Army",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "5-man delegation; 4-day exchange (Dec 21-24).",
+       "specs_he": "משלחת של 5 אנשים; חילופי ידע של 4 ימים (21-24 בדצמבר)."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Jet",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Tejas Mk-2 Program Formalizes Four-Prototype Plan; Bypasses Technology Demonstrator Phase",
+      "he": "תוכנית ה-Tejas Mk-2 מגבשת תוכנית לארבעה אבות-טיפוס; תדלג על שלב המדגים הטכנולוגי."
+     },
+     "s": {
+      "en": "India's Tejas Mk-2 development will proceed directly to four full-scale prototypes, skipping the technology demonstrator stage to meet urgent induction timelines.",
+      "he": "פיתוח מטוס הטג'אס מארק 2 ההודי ימשיך ישירות לבניית ארבעה אבות-טיפוס בקנה מידה מלא, תוך דילוג על שלב המדגים הטכנולוגי כדי לעמוד בלוחות זמנים דחופים."
+     },
+     "what": {
+      "en": "The Aeronautical Development Agency (ADA) has finalized a plan to build four prototypes for the Tejas Mk-2 medium-weight fighter. By eliminating the Technology Demonstrator (TD) phase, which was used in the original LCA Tejas program, the MoD aims to compress the testing cycle. The prototypes will be used for flight envelope expansion, weapon integration, and sensor validation.",
+      "he": "הסוכנות לפיתוח אווירונאוטי (ADA) סיכמה תוכנית לבניית ארבעה אבות-טיפוס עבור מטוס הקרב הבינוני Tejas Mk-2. באמצעות ביטול שלב המדגים הטכנולוגי (TD), ששימש בתוכנית ה-LCA המקורית, משרד ההגנה שואף לצמצם את מחזור הניסויים. אבות-הטיפוס ישמשו להרחבת מעטפת הטיסה, שילוב חימוש ותיקוף חיישנים."
+     },
+     "figs": {
+      "en": "4 prototypes planned; 0 technology demonstrators.",
+      "he": "4 אבות-טיפוס מתוכננים; 0 מדגימים טכנולוגיים.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "HAL / ADA",
+      "item": "Tejas Mk-2 Prototypes"
+     },
+     "why": {
+      "en": "Skipping the TD phase indicates high confidence in the underlying design and an urgent strategic need to replace aging Mirage 2000 and MiG-29 fleets.",
+      "he": "הדילוג על שלב ה-TD מעיד על ביטחון גבוה בתכנון הבסיסי ועל צורך אסטרטגי דחוף להחלפת ציי המיראז' 2000 והמיג-29 המתיישנים."
+     },
+     "israel": {
+      "en": "The Tejas Mk-2 is expected to integrate significant Israeli avionics and EW systems, similar to the Mk-1A variant.",
+      "he": "ה-Tejas Mk-2 צפוי לשלב מערכות אוויוניקה ולוחמה אלקטרונית ישראליות משמעותיות, בדומה לגרסת ה-Mk-1A."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/tejas-mk-2-advances-towards-first.html"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.6101,
+      "lng": 77.2412,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1000__b1",
+       "name_en": "Tejas Mk-2 Prototypes",
+       "name_he": "Tejas Mk-2 Prototypes (מטוס קרב)",
+       "manufacturer": "HAL / ADA",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "4 prototypes planned; 0 technology demonstrators.",
+       "specs_he": "4 אבות-טיפוס מתוכננים; 0 מדגימים טכנולוגיים."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Propulsion",
+     "typeHe": "הנעה",
+     "h": {
+      "en": "D-Propulse Secures ₹25 Crore for Rotating Detonation Engine Development",
+      "he": "חברת D-Propulse זכתה ב-25 קרוֹר רופי לפיתוח מנוע דטונציה סיבובית."
+     },
+     "s": {
+      "en": "The Indian government awarded ₹25 crore to D-Propulse Aerospace to develop indigenous Rotating Detonation Engine (RDE) technology for high-speed missiles.",
+      "he": "ממשלת הודו העניקה 25 קרוֹר רופי לחברת D-Propulse Aerospace לפיתוח טכנולוגיית מנוע דטונציה סיבובית (RDE) מקומית עבור טילים מהירים."
+     },
+     "what": {
+      "en": "D-Propulse is developing RDEs which generate thrust through a continuous sequence of detonations rather than steady combustion. This technology offers higher thermodynamic efficiency and fewer moving parts compared to traditional turbofans or rockets. The funding is part of a larger ₹1,214 crore deep-tech initiative. The project targets propulsion for high supersonic missiles and future space launch systems.",
+      "he": "חברת D-Propulse מפתחת מנועי RDE המייצרים דחף באמצעות רצף מתמשך של דטונציות במקום בעירה קבועה. טכנולוגיה זו מציעה יעילות תרמודינמית גבוהה יותר ופחות חלקים נעים בהשוואה למנועי טורבו-מניפה או רקטות מסורתיים. המימון הוא חלק מיוזמת דיפ-טק רחבה יותר בסך 1,214 קרוֹר רופי. הפרויקט מכוון להנעה עבור טילים על-קוליים ומערכות שיגור לחלל בעתיד."
+     },
+     "figs": {
+      "en": "₹25 Crore (approx. USD 3M) funding; part of ₹1,214 Crore deep-tech fund.",
+      "he": "מימון של 25 קרוֹר רופי (כ-3 מיליון דולר); חלק מקרן דיפ-טק בסך 1,214 קרוֹר רופי.",
+      "val": "3,000,000 USD",
+      "buyer": "Government of India",
+      "seller": "D-Propulse Aerospace",
+      "item": "Rotating Detonation Engine (RDE) R&D"
+     },
+     "why": {
+      "en": "RDE technology is a critical frontier for hypersonic and high-supersonic weapons, potentially providing a simpler and more efficient alternative to scramjets.",
+      "he": "טכנולוגיית RDE מהווה חזית קריטית בפיתוח חימוש היפר-סוני ועל-קולי, ועשויה לספק חלופה פשוטה ויעילה יותר למנועי סקראמג'ט (Scramjet)."
+     },
+     "israel": {
+      "en": "Israeli propulsion experts (e.g., Rafael, Tomer) monitor global RDE developments as they relate to next-generation interceptor and missile performance.",
+      "he": "מומחי הנעה ישראלים (למשל ברפאל ובתומר) עוקבים אחר פיתוחי RDE בעולם בשל השפעתם על ביצועי מיירטים וטילים מהדור הבא."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/d-propulse-rdi-fund-rotating-detonation-engine"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/HEo-dWYbEAA5r5E.jpg",
+     "photo_outlet": "IDRW",
+     "update_of": {
+      "edition": "2026-11-15-evening",
+      "id": "C1",
+      "uid": "2026-11-15-evening__C1",
+      "date": "2026-11-15",
+      "h": {
+       "en": "Indian startup D-Propulse Aerospace hot-fires indigenous 5 kN Rotating Detonation Engine with aerospike nozzle reaching TRL-5 at DRDO",
+       "he": "חברת ההזנק ההודית D-Propulse השלימה ניסוי בערה חיה במנוע דטונציה סיבובית (RDE) בעוצמת 5 קילו-ניוטון עם נחיר אירוספייק ברמת TRL-5"
+      },
+      "prev_summary": {
+       "en": "Indian startup D-Propulse Aerospace successfully hot-fired its indigenous 5 kN Rotating Detonation Engine at DRDO, reaching TRL-5.",
+       "he": "חברת ההזנק ההודית D-Propulse Aerospace ביצעה בהצלחה ניסוי שריפה חמה במנוע דטונציה מסתובב מתוצרתה בהספק 5 קילוניוטון ב-DRDO, והגיעה לרמת מוכנות טכנולוגית TRL-5."
+      },
+      "new_info": {
+       "en": "The Indian government awarded D-Propulse Aerospace ₹25 crore in funding to develop its Rotating Detonation Engine technology for high-speed missiles.",
+       "he": "ממשלת הודו העניקה ל-D-Propulse Aerospace מימון בסך 25 קרוֹר רופי לפיתוח טכנולוגיית מנוע הדטונציה המסתובב עבור טילים מהירים."
+      }
+     },
+     "geo": {
+      "lat": 28.6407,
+      "lng": 77.1195,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1000__b2",
+       "name_en": "Rotating Detonation Engine (RDE) R&D",
+       "name_he": "Rotating Detonation Engine (RDE) R&D (הנעה)",
+       "manufacturer": "D-Propulse Aerospace",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "₹25 Crore (approx. USD 3M) funding; part of ₹1,214 Crore deep-tech fund.",
+       "specs_he": "מימון של 25 קרוֹר רופי (כ-3 מיליון דולר); חלק מקרן דיפ-טק בסך 1,214 קרוֹר רופי."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "UCAV",
+     "typeHe": "כטב״ם תקיפה",
+     "h": {
+      "en": "Baykar Inducts Two Additional Kizilelma Unmanned Fighters into Service",
+      "he": "באייקר הכניסה לשירות שני כטב״מי קרב נוספים מדגם קיזילאלמה"
+     },
+     "s": {
+      "en": "Turkey's Baykar Technologies confirmed that two more units of the Kizilelma low-observable unmanned fighter have entered operational service.",
+      "he": "חברת באייקר טכנולוגיות הטורקית אישרה כי שתי יחידות נוספות של כטב״ם הקרב בעל חתימת המכ״ם הנמוכה, קיזילאלמה, נכנסו לשירות מבצעי."
+     },
+     "what": {
+      "en": "The Kizilelma is a carrier-capable, supersonic-ready unmanned combat aerial vehicle (UCAV) designed for air-to-air and air-to-ground missions with low observability features.",
+      "he": "הקיזילאלמה הוא כלי טיס קרבי בלתי מאויש (UCAV) בעל יכולת המראה מנושאות מטוסים, מוכנות לטיסה על-קולית ותכונות חמקנות, המיועד למשימות אוויר-אוויר ואוויר-קרקע."
+     },
+     "figs": {
+      "en": "2 additional units inducted.",
+      "he": "2 יחידות נוספות הוכנסו לשירות.",
+      "val": "None disclosed",
+      "buyer": "Turkish Armed Forces",
+      "seller": "Baykar Technologies",
+      "item": "Kizilelma UCAV"
+     },
+     "why": {
+      "en": "Rapid induction of the Kizilelma signals Turkey's transition toward a drone-centric naval and air doctrine, reducing reliance on manned fifth-generation platforms.",
+      "he": "הכנסתו המהירה לשירות של הקיזילאלמה מסמנת את המעבר של טורקיה לדוקטרינה ימית ואווירית מבוססת כטב״מים, תוך הפחתת התלות בפלטפורמות מאוישות מהדור החמישי."
+     },
+     "israel": {
+      "en": "Represents a significant regional capability leap in autonomous aerial warfare by a major industrial competitor.",
+      "he": "המהלך מייצג קפיצת מדרגה משמעותית ביכולות האזוריות של לוחמה אווירית אוטונומית מצד מתחרה תעשייתי מרכזי."
+     },
+     "src": [
+      {
+       "t": "Baykar Technologies",
+       "u": "https://baykartech.com/en/press/two-more-kizilelmas-enter-service"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.baykartech.com/media/eraMOyaae5oypd72X0lMGPmJ5MdubHRb.jpg",
+     "photo_outlet": "Baykar Technologies",
+     "geo": {
+      "lat": 39.8272,
+      "lng": 32.7782,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "bayraktar-kizilelma",
+       "name_en": "Bayraktar Kizilelma / TB3 Carrier-Capable UCAV",
+       "name_he": "כטב״ם הקרב הסילוני Kizilelma / Bayraktar TB3",
+       "manufacturer": "Baykar Technologies / TAI",
+       "country": "Turkey",
+       "category_en": "Unmanned Fighter & Short-Deck Carrier UAV",
+       "category_he": "כטב״ם קרב סילוני וכטב״ם ימי לנושאות כלי טיס",
+       "specs_en": "Low-RCS turbofan unmanned fighter (Kizilelma) with Murad AESA radar and air-to-air missiles; TB3 features folding wings for TCG Anadolu deck operations.",
+       "specs_he": "כטב״ם קרב סילוני בעל חתימת מכ״ם נמוכה ומכ״ם AESA (Kizilelma), וכטב״ם ימי מתקפל-כנף להמראה מסיפון אוניות סער (TB3)."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Hypersonic Weapons",
+     "typeHe": "נשק היפר-סוני",
+     "h": {
+      "en": "DRDO Initiates 1,500-km Hypersonic Cruise Missile Program for 2035 Induction",
+      "he": "הודו: ה-DRDO החל בפיתוח טיל שיוט היפר-סוני לטווח 1,500 ק״מ"
+     },
+     "s": {
+      "en": "India has launched a strategic program to develop a hypersonic cruise missile with a range exceeding 1,500 km, with initial testing slated for the early 2030s.",
+      "he": "הודו השיקה תוכנית אסטרטגית לפיתוח טיל שיוט היפר-סוני לטווח העולה על 1,500 ק״מ, כאשר ניסויי טיסה ראשונים מתוכננים לתחילת שנות ה-30."
+     },
+     "what": {
+      "en": "The Defence Research and Development Organisation (DRDO) has begun work on a new hypersonic cruise missile. The program targets mass production by 2035. Initial development focuses on ship-borne and submarine-launched variants, specifically identified for future Project-18 class destroyers and Project-77 nuclear attack submarines (SSNs). An air-launched version is not planned for the immediate term due to the requirement for a smaller airframe and distinct development cycle. Propulsion technology testing is currently underway at the Defence Research and Development Laboratory (DRDL).",
+      "he": "ארגון המחקר והפיתוח הביטחוני (DRDO) החל בעבודה על טיל שיוט היפר-סוני חדש, עם יעד לייצור המוני בשנת 2035. הפיתוח הראשוני מתמקד בגרסאות לשיגור מספינות ומצוללות, המיועדות ספציפית למשחתות העתידיות ממיזם Project-18 ולצוללות התקיפה הגרעיניות ממיזם Project-77. גרסה לשיגור מהאוויר אינה מתוכננת בטווח הקצר בשל הצורך במבנה קטן יותר ותהליך פיתוח נפרד. ניסויים בטכנולוגיית ההנעה מתבצעים כעת במעבדת ה-DRDL."
+     },
+     "figs": {
+      "en": "Range: 1,500+ km; Testing Start: Early 2030s; Induction Target: 2035; Platforms: Project-18 Destroyers, Project-77 SSNs.",
+      "he": "טווח: 1,500+ ק״מ; תחילת ניסויים: תחילת שנות ה-30; יעד הצטיידות: 2035; פלטפורמות: משחתות Project-18, צוללות גרעיניות Project-77.",
+      "val": "None disclosed",
+      "buyer": "Indian Armed Forces",
+      "seller": "DRDO",
+      "item": "Hypersonic Cruise Missile"
+     },
+     "why": {
+      "en": "This program represents India's long-term commitment to matching the hypersonic capabilities of regional rivals China and Russia, providing a high-speed, long-range precision strike capability for the blue-water navy.",
+      "he": "תוכנית זו מייצגת את המחויבות ארוכת הטווח של הודו להשתוות ליכולות ההיפר-סוניות של יריבותיה האזוריות, סין ורוסיה, תוך אספקת יכולת תקיפה מדויקת ומהירה לטווחים ארוכים עבור הצי."
+     },
+     "israel": {
+      "en": "While an indigenous Indian project, the development of hypersonic propulsion often involves international subsystems; Israeli firms like Rafael or IAI, which specialize in advanced interceptors and propulsion, may find future collaborative or counter-measure opportunities.",
+      "he": "למרות שמדובר בפרויקט הודי מקומי, פיתוח הנעה היפר-סונית כולל לעיתים קרובות תתי-מערכות בינלאומיות; חברות ישראליות כמו רפאל או תע״א, המתמחות במיירטים מתקדמים ובהנעה, עשויות למצוא הזדמנויות לשיתוף פעולה או לפיתוח מענה הגנתי בעתיד."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-1500-km-hypersonic-cruise-missile-2035"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/220524_hypersonic_missile_concept_GettyImages-1391247339-scaled-1024x576-1.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.4998,
+      "lng": 77.2726,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1000__c1",
+       "name_en": "Hypersonic Cruise Missile",
+       "name_he": "Hypersonic Cruise Missile (נשק היפר-סוני)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Range: 1,500+ km; Testing Start: Early 2030s; Induction Target: 2035; Platforms: Project-18 Destroyers, Project-77 SSNs.",
+       "specs_he": "טווח: 1,500+ ק״מ; תחילת ניסויים: תחילת שנות ה-30; יעד הצטיידות: 2035; פלטפורמות: משחתות Project-18, צוללות גרעיניות Project-77."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Missile Propulsion",
+     "typeHe": "הנעה רקטית",
+     "h": {
+      "en": "DRDO Develops Triple-Pulse Solid Rocket Motor Technology for Future Missiles",
+      "he": "הודו: ה-DRDO מפתח מנוע רקטי מוצק בעל שלושה פולסים לטילים עתידיים"
+     },
+     "s": {
+      "en": "The DRDL has initiated work on a triple-pulse solid rocket motor using metallic barriers to enhance energy management and terminal maneuverability for next-generation missiles.",
+      "he": "מעבדת ה-DRDL החלה בעבודה על מנוע רקטי מוצק בעל שלושה פולסים המשתמש במחיצות מתכתיות, במטרה לשפר את ניהול האנרגיה ויכולת התמרון הסופית של טילים מהדור הבא."
+     },
+     "what": {
+      "en": "Building on existing dual-pulse technology used in the Astra MkII and Akash-NG, the DRDO is developing a triple-pulse motor. This technology uses internal metallic barriers to separate three distinct propellant segments. Unlike conventional motors that burn continuously, this allows the missile to ignite pulses at specific intervals, preserving kinetic energy for the terminal phase to counter evasive maneuvers or re-target mid-flight. The project is led by the Defence Research and Development Laboratory (DRDL) in Hyderabad.",
+      "he": "בהתבסס על טכנולוגיית ה-Dual-Pulse הקיימת בטילי Astra MkII ו-Akash-NG, ה-DRDO מפתח מנוע תלת-פולסי. טכנולוגיה זו משתמשת במחיצות מתכתיות פנימיות להפרדת שלושה מקטעי הודף שונים. בניגוד למנועים קונבנציונליים הבוערים ברצף, פיתוח זה מאפשר לטיל להצית פולסים במרווחי זמן מוגדרים, ובכך לשמר אנרגיה קינטית לשלב הסופי של הטיסה כדי להתמודד עם תמרוני התחמקות או שינוי מטרה תוך כדי טיסה. הפרויקט מובל על ידי מעבדת DRDL בהיידראבאד."
+     },
+     "figs": {
+      "en": "Technology: Triple-pulse solid rocket motor; Barrier Material: Metallic; Predecessor Tech: Dual-pulse (Astra MkII, MR-SAM, Akash-NG).",
+      "he": "טכנולוגיה: מנוע רקטי מוצק תלת-פולסי; חומר מחיצה: מתכתי; טכנולוגיה קודמת: פולס כפול (Astra MkII, MR-SAM, Akash-NG).",
+      "val": "None disclosed",
+      "buyer": "DRDO (Internal Development)",
+      "seller": "DRDL Hyderabad",
+      "item": "Triple-Pulse Rocket Motor"
+     },
+     "why": {
+      "en": "Triple-pulse propulsion is a critical enabler for long-range air-to-air and surface-to-air missiles, ensuring the interceptor maintains a high 'no-escape zone' (NEZ) even at the edge of its range.",
+      "he": "הנעה תלת-פולסית היא גורם מאפשר קריטי עבור טילי אוויר-אוויר וקרקע-אוויר לטווחים ארוכים, המבטיחה שהמיירט ישמור על 'אזור ללא מילוט' (NEZ) אפקטיבי גם בקצה הטווח שלו."
+     },
+     "israel": {
+      "en": "Israel's Rafael utilizes advanced pulse-motor technology in the Stunner (David's Sling) and Python/Derby families; Indian progress in this field reflects a narrowing gap in propulsion sophistication between the two strategic partners.",
+      "he": "רפאל הישראלית משתמשת בטכנולוגיית מנוע פולסים מתקדמת בטילי ה'סטאנר' (קלע דוד) ובמשפחות הפיתון/דרבי; ההתקדמות ההודית בתחום זה משקפת את צמצום הפער הטכנולוגי בהנעה בין שתי השותפות האסטרטגיות."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-three-pulse-solid-rocket-motor-metallic-barrier"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/original.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.775,
+      "lng": 77.4107,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "brahmos",
+       "name_en": "BrahMos / DRDO Strategic & Tactical Missile Suite",
+       "name_he": "מערך טילי השיוט והיירוט BrahMos / DRDO",
+       "manufacturer": "DRDO / BrahMos Aerospace",
+       "country": "India",
+       "category_en": "Supersonic Ramjet Cruise & Tactical Ballistic Missiles",
+       "category_he": "טילי שיוט על-קוליים וטילים טקטיים",
+       "specs_en": "Mach 2.8–3.0 liquid-ramjet sea-skimming supersonic cruise missile; extended-range variants (450–800 km) deployable from land, ship, sub, and Su-30MKI.",
+       "specs_he": "טיל שיוט על-קולי במהירות 2.8–3.0 מאך עם מנוע מגח-סילון, לשיגור מהיבשה, מצוללות, מספינות קרב וממטוסי קרב בטווח 450–800 ק״מ."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Maritime ISR",
+     "typeHe": "ISR ימי",
+     "h": {
+      "en": "Indian Navy Evaluates GalaxEye OptoSAR Hybrid Satellite Imaging Technology",
+      "he": "חיל הים ההודי בוחן טכנולוגיית לוויין היברידית OptoSAR של חברת GalaxEye"
+     },
+     "s": {
+      "en": "The Deputy Chief of the Naval Staff visited GalaxEye to review its integrated Optical and Synthetic Aperture Radar (SAR) satellite technology for maritime domain awareness.",
+      "he": "סגן מפקד חיל הים ההודי ביקר בחברת GalaxEye כדי לבחון את טכנולוגיית הלוויינים של החברה, המשלבת מכ״ם מפתח סינתטי (SAR) וחיישן אופטי לשיפור המודעות המרחבית הימית."
+     },
+     "what": {
+      "en": "Vice Admiral AN Pramod was briefed on GalaxEye's OptoSAR technology, which integrates optical imaging and SAR on a single satellite platform. This hybrid approach allows for high-resolution visual data (optical) to be cross-referenced with all-weather, day/night radar data (SAR), overcoming limitations caused by cloud cover or darkness. The firm is developing a constellation of these multi-sensor satellites to meet national security requirements for persistent maritime surveillance.",
+      "he": "סגן האדמירל א.נ. פראמוד קיבל סקירה על טכנולוגיית ה-OptoSAR של GalaxEye, המשלבת צילום אופטי ומכ״ם SAR על פלטפורמת לוויין אחת. גישה היברידית זו מאפשרת הצלבת נתונים חזותיים ברזולוציה גבוהה עם נתוני מכ״ם הפועלים בכל מזג אוויר ובכל שעות היממה, ובכך מתגברת על מגבלות עננות או חשיכה. החברה מפתחת מערך (קונסטלציה) של לוויינים מרובי-חיישנים אלו כדי לענות על צורכי הביטחון הלאומי לניטור ימי רציף."
+     },
+     "figs": {
+      "en": "Technology: Integrated Optical + SAR (OptoSAR); Developer: GalaxEye (Bengaluru-based); Target: National ISR requirements.",
+      "he": "טכנולוגיה: שילוב אופטי + SAR (OptoSAR); מפתח: GalaxEye (בנגלור); יעד: צרכי ISR לאומיים.",
+      "val": "None disclosed",
+      "buyer": "Indian Navy (Evaluation)",
+      "seller": "GalaxEye",
+      "item": "OptoSAR Satellite Technology"
+     },
+     "why": {
+      "en": "Integrating SAR and optical sensors on a single bus reduces latency in target identification and provides a more robust ISR capability for tracking naval movements in the Indian Ocean Region (IOR).",
+      "he": "שילוב חיישני SAR וחיישנים אופטיים על גבי פלטפורמה אחת מפחית את השיהוי בזיהוי מטרות ומספק יכולת ISR חסונה יותר למעקב אחר תנועות ימיות באזור האוקיינוס ההודי (IOR)."
+     },
+     "israel": {
+      "en": "Israel is a world leader in SAR (IAI TecSAR) and high-resolution optical satellites (Ofek series); GalaxEye's hybrid approach mirrors global trends where Israeli industry often provides the benchmark for sensor miniaturization and integration.",
+      "he": "ישראל היא מובילה עולמית בתחום לווייני ה-SAR (טקסאר של תע״א) ולוויינים אופטיים ברזולוציה גבוהה (סדרת אופק); הגישה ההיברידית של GalaxEye משקפת מגמות עולמיות שבהן התעשייה הישראלית מהווה לעיתים קרובות את אמת המידה למזעור ושילוב חיישנים."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/indian-navy-deputy-chief-visits-galaxeye-optosar-facility"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/1798116082618.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5894,
+      "lng": 77.3896,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1000__d1",
+       "name_en": "OptoSAR Satellite Technology",
+       "name_he": "OptoSAR Satellite Technology (ISR ימי)",
+       "manufacturer": "GalaxEye",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Technology: Integrated Optical + SAR (OptoSAR); Developer: GalaxEye (Bengaluru-based); Target: National ISR requirements.",
+       "specs_he": "טכנולוגיה: שילוב אופטי + SAR (OptoSAR); מפתח: GalaxEye (בנגלור); יעד: צרכי ISR לאומיים."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Submarine Systems",
+     "typeHe": "מערכות צוללות",
+     "h": {
+      "en": "Paras Defence Commences Induction of Indigenous DRDO Submarine Periscope",
+      "he": "הודו: חברת Paras Defence החלה בהצטיידות בפריסקופ צוללות מתוצרת מקומית שפותח על ידי ה-DRDO"
+     },
+     "s": {
+      "en": "Paras Defence has announced the induction of an indigenous optronic submarine periscope developed by DRDO for the Indian Navy.",
+      "he": "חברת Paras Defence הודיעה על תחילת הצטיידות בפריסקופ אופטרוני לצוללות, שפותח על ידי ה-DRDO עבור חיל הים ההודי."
+     },
+     "what": {
+      "en": "The Indian defense firm Paras Defence confirmed that the indigenous submarine periscope, developed in collaboration with DRDO, is now entering the induction phase. This system replaces or augments foreign-sourced optical masts with domestic optronic capabilities.",
+      "he": "חברת Paras Defence אישרה כי פריסקופ הצוללות המקומי, שפותח בשיתוף פעולה עם ה-DRDO, נכנס כעת לשלב ההצטיידות. מערכת זו מחליפה או מעבה תרנים אופטיים ממקור זר ביכולות אופטרוניות מתוצרת הודו."
+     },
+     "figs": {
+      "en": "Status: Induction commenced; Developer: DRDO; Manufacturer: Paras Defence.",
+      "he": "סטטוס: החלה הצטיידות; מפתח: DRDO; יצרן: Paras Defence.",
+      "val": "None disclosed",
+      "buyer": "Indian Navy",
+      "seller": "Paras Defence",
+      "item": "Optronic Submarine Periscope"
+     },
+     "why": {
+      "en": "This marks a significant step in India's 'Atmanirbhar Bharat' (self-reliance) initiative for critical underwater sensors, reducing dependency on European OEMs for submarine maintenance and upgrades.",
+      "he": "זהו צעד משמעותי ביוזמת 'Atmanirbhar Bharat' (עצמאות ביטחונית) של הודו בתחום החיישנים התת-ימיים הקריטיים, המפחית את התלות ביצרנים אירופאים לצורכי תחזוקה ושדרוג של צוללות."
+     },
+     "israel": {
+      "en": "Israeli companies like Elbit Systems provide advanced optronic masts globally; the shift toward indigenous Indian periscopes may impact future upgrade tenders for the Indian conventional submarine fleet.",
+      "he": "חברות ישראליות כמו אלביט מערכות מספקות תרנים אופטרוניים מתקדמים ברחבי העולם; המעבר לפריסקופים מתוצרת הודו עשוי להשפיע על מכרזי שדרוג עתידיים עבור צי הצוללות הקונבנציונלי של הודו."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/paras-defence-says-indigenous-drdo.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.5801,
+      "lng": 77.1844,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-25-1000__d2",
+       "name_en": "Optronic Submarine Periscope",
+       "name_he": "Optronic Submarine Periscope (מערכות צוללות)",
+       "manufacturer": "Paras Defence",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Status: Induction commenced; Developer: DRDO; Manufacturer: Paras Defence.",
+       "specs_he": "סטטוס: החלה הצטיידות; מפתח: DRDO; יצרן: Paras Defence."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-25-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/HaSh1OmbgAA4rxJ.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Royal Thai Army Studies India’s Counter-Drone Capabilities",
+     "caption_he": "משלחת מצבא תאילנד בחנה את יכולות ההגנה נגד כטב״מים (C-UAS) ושילוב מערכות הגנה אווירית קרקעיות של הודו.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Thai military delegation inspecting drone technology at an Indian defense facility",
+     "context_reason": "The image shows military personnel in uniform examining a drone model, which directly corresponds to the story about a Thai delegation evaluating Indian counter-UAS capabilities.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-25-1000/A1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/HEo-dWYbEAA5r5E.jpg",
+     "outlet": "IDRW",
+     "caption_en": "D-Propulse Gets ₹25 Crore for Detonation Engine Development from Government",
+     "caption_he": "חברת D-Propulse זכתה ב-25 קרוֹר רופי לפיתוח מנוע דטונציה סיבובית.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "D-Propulse Aerospace Rotating Detonation Engine prototype",
+     "context_reason": "The image displays the actual hardware (Rotating Detonation Engine) being developed by the company mentioned in the headline.",
+     "dimensions": "1600x1140",
+     "local_src": "img/2026-12-25-1000/B2.jpg"
+    },
+    "B3": {
+     "url": "https://cdn.baykartech.com/media/eraMOyaae5oypd72X0lMGPmJ5MdubHRb.jpg",
+     "outlet": "Baykar Technologies",
+     "caption_en": "Baykar Inducts Two Additional Kizilelma Unmanned Fighters into Service",
+     "caption_he": "באייקר הכניסה לשירות שני כטב״מי קרב נוספים מדגם קיזילאלמה",
+     "credit_en": "Photo via Baykar Technologies",
+     "credit_he": "תמונה דרך Baykar Technologies",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Five Baykar Kizilelma unmanned combat aerial vehicles parked in a hangar",
+     "context_reason": "The image directly depicts the specific military system mentioned in the headline and summary.",
+     "dimensions": "1508x848",
+     "local_src": "img/2026-12-25-1000/B3.jpg"
+    },
+    "C1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/220524_hypersonic_missile_concept_GettyImages-1391247339-scaled-1024x576-1.jpg",
+     "outlet": "IDRW",
+     "caption_en": "DRDO Targets 1,500-Km Hypersonic Cruise Missile Induction by 2035",
+     "caption_he": "הודו: ה-DRDO החל בפיתוח טיל שיוט היפר-סוני לטווח 1,500 ק״מ",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Hypersonic cruise missile concept in flight",
+     "context_reason": "The image depicts a conceptual hypersonic cruise missile, which directly illustrates the subject matter of the article regarding DRDO's new missile program.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-25-1000/C1.jpg"
+    },
+    "C2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/original.jpg",
+     "outlet": "IDRW",
+     "caption_en": "DRDO Begins Work on Triple-Pulse Rocket Motor Technology for Future Missiles",
+     "caption_he": "הודו: ה-DRDO מפתח מנוע רקטי מוצק בעל שלושה פולסים לטילים עתידיים",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Rocket motor static test stand",
+     "context_reason": "The image depicts a rocket motor mounted on a static test stand, which is directly relevant to the development and testing of solid rocket motor technology mentioned in the article.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-25-1000/C2.jpg"
+    },
+    "D1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/1798116082618.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Indian Navy Deputy Chief Visits GalaxEye’s OptoSAR Facility",
+     "caption_he": "חיל הים ההודי בוחן טכנולוגיית לוויין היברידית OptoSAR של חברת GalaxEye",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "A presentation at GalaxEye facility welcoming the Deputy Chief of the Naval Staff",
+     "context_reason": "The image shows a corporate presentation explicitly welcoming the Indian Navy Deputy Chief, directly supporting the story about the visit to GalaxEye.",
+     "dimensions": "800x600",
+     "local_src": "img/2026-12-25-1000/D1.jpg"
+    }
+   }
+  },
   "2026-12-25-0600": {
    "date": "2026-12-25",
    "slot": "0600",
