@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:24:20Z",
-  "latest_date": "2026-12-25",
+  "updated_at": "2026-12-26T08:23:53Z",
+  "latest_date": "2026-12-26",
   "pillars": {
     "photonics_laser": {
       "emoji": "⚡",
@@ -64,23 +64,23 @@
     }
   },
   "latest": {
-    "date": "2026-12-25",
-    "generated_at": "2026-12-25T08:24:20Z",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T08:23:53Z",
     "model": "gemini-3-flash-preview",
     "stats": {
-      "sources_ok": 65,
+      "sources_ok": 62,
       "sources_total": 74,
-      "raw_leads": 294,
-      "skipped_already_covered": 23,
-      "selected_leads": 149,
-      "items_published": 8,
-      "photos_verified": 6,
-      "urls_dropped": 4,
-      "share_previews": 8
+      "raw_leads": 279,
+      "skipped_already_covered": 30,
+      "selected_leads": 143,
+      "items_published": 9,
+      "photos_verified": 8,
+      "urls_dropped": 5,
+      "share_previews": 9
     },
     "summary": {
-      "he": "סקירת היום מתמקדת בפריצות דרך במערכות חישה קוונטיות (Rydberg), בינה מלאכותית אינטראקטיבית לביות טילים (IRST), וטכנולוגיות משטחים חכמים (RIS) ללוחמה תת-מימית. פיתוחים אלו מקדמים יכולות גילוי מטרות קטנות בתנאי רעש קיצוניים וניווט מדויק בסביבה נטולת GPS. הסקירה היום מתמקדת בפריצות דרך בתחום הניהול התרמי למערכות היפר-סוניות באמצעות מבני סריג מתקדמים, ומחשוב נוירומורפי מבוסס גבישים לצריכת אנרגיה מזערית. בנוסף, מוצגות שיטות חדשות לאופטימיזציית מסלולים בזמן אמת לנחיתה אנכית מדויקת ותיאום נחילי כטב״ם מבוסס שפה.",
-      "en": "Today's review highlights breakthroughs in Rydberg-based quantum RF sensing, interactive AI agents for IRST missile seekers, and Reconfigurable Intelligent Surfaces (RIS) for subsea acoustics. These advancements push the boundaries of small-target detection in high-clutter environments and precision PNT in GPS-denied domains. Today's review highlights breakthroughs in thermal management for hypersonic systems using advanced lattice structures and crystal-based neuromorphic computing for ultra-low-power edge AI. Additionally, it covers new methods for real-time trajectory optimization for precision vertical landing and language-based swarm coordination."
+      "he": "הסקירה מתמקדת בפריצות דרך במכשירי מדידה בתדר THz על שבב, כיול לייזרים לשעונים אטומיים ושיטות עיבוד SAR מתקדמות. טכנולוגיות אלו מאפשרות מזעור מערכות מכ״ם ושיפור שרידות כטב״מים וצוללות אוטונומיות בסביבות רוויות ל״א. סקירה זו מתמקדת בפריצות דרך בתחום המבנים ההיפרסוניים, הנעה מתקדמת ואוטונומיה מבוזרת לנחילי כטב״ם. דגש מיוחד ניתן למודלים של אינטראקציית מבנה-זרימה במאך גבוה ולתכנון מולקולרי של חומרי נפץ והנעה.",
+      "en": "Today's review highlights breakthroughs in chip-scale THz signal analysis, quantum-referenced laser calibration for PNT, and efficient SAR processing architectures. These advancements enable miniaturized high-resolution radar and enhanced autonomy for platforms in GPS-denied and contested environments. This review focuses on breakthroughs in hypersonic structures, advanced propulsion, and decentralized autonomy for UAV swarms. Special emphasis is placed on high-Mach fluid-structure interaction models and molecular inverse design for energetics and propellants."
     },
     "pillars": {
       "photonics_laser": {
@@ -147,9 +147,43 @@
     "items": [
       {
         "id": "S1",
+        "pillar": "subsea_maritime",
+        "domains": [
+          "naval"
+        ],
+        "trl": "TRL 4-5",
+        "horizon": {
+          "he": "2–4 שנים",
+          "en": "2-4 yrs"
+        },
+        "source": "arXiv Subsea Acoustics & Maritime Autonomy",
+        "url": "https://arxiv.org/abs/2612.38246v1",
+        "h": {
+          "he": "דחיית חריגים לסונאר הדמיה בתלת-ממד באמצעות רגרסיה איזוטונית",
+          "en": "Outlier Rejection for 3D Imaging Sonar via Isotonic Regression"
+        },
+        "discovery": {
+          "he": "שיטה חדשה לדחיית רעשים וחריגים (Outliers) בסונאר הדמיה 3D המבוססת על מבט בודד, ללא צורך באודומטריה מדויקת.",
+          "en": "A novel single-view method for rejecting noise and outliers in 3D imaging sonar, functioning without the need for precise odometry."
+        },
+        "defense_app": {
+          "he": "שיפור משמעותי ביכולת הניווט והמיפוי האוטונומי של צוללות (UUV) בסביבות תת-ימיות מורכבות ורועשות.",
+          "en": "Significantly improves autonomous navigation and mapping for UUVs in complex, noisy underwater environments."
+        },
+        "israel": {
+          "he": "קריטי להפעלה מבצעית של כלים תת-ימיים אוטונומיים להגנת תשתיות אסטרטגיות בים התיכון.",
+          "en": "Critical for the operational deployment of AUVs protecting strategic Mediterranean infrastructure."
+        },
+        "photo_local": "img/2026-12-26-science/S1.jpg",
+        "photo_url": "https://arxiv.org/html/2612.38246v1/figure1_double_col.png",
+        "photo_credit_en": "Figure / Photo: arXiv Subsea Acoustics & Maritime Autonomy",
+        "photo_credit_he": "איור / תמונה: arXiv Subsea Acoustics & Maritime Autonomy"
+      },
+      {
+        "id": "S2",
         "pillar": "seekers_targeting",
         "domains": [
-          "air",
+          "aerial",
           "strike"
         ],
         "trl": "TRL 3-4",
@@ -157,97 +191,167 @@
           "he": "3–5 שנים",
           "en": "3-5 yrs"
         },
-        "source": "arXiv Seekers & EO/IR/RF Targeting",
-        "url": "https://arxiv.org/abs/2612.16212v2",
+        "source": "arXiv Computer Vision (SAR/ATR/IR)",
+        "url": "https://arxiv.org/abs/2612.41051v1",
         "h": {
-          "he": "IRST-Agent: סוכן בינה מלאכותית אינטראקטיבי לזיהוי וניתוח מטרות אינפרה-אדום קטנות",
-          "en": "IRST-Agent: Interactive AI Cognition for Infrared Small Target Detection"
+          "he": "Mamba-oil: רשת מצב-מרחב (SSM) קומפקטית לעיבוד תמונות מכ״ם מפתח סינתטי (SAR)",
+          "en": "Mamba-oil: Compact State-Space Network for SAR Imagery Segmentation"
         },
         "discovery": {
-          "he": "פיתוח ארכיטקטורת סוכן (Agent) המבוססת על מודלי שפה רב-מודאליים המאפשרת לא רק זיהוי ויזואלי של מטרות IR קטנות, אלא גם פרשנות סמנטית וניתוח אדפטיבי של המטרה בזמן אמת.",
-          "en": "Developed an agentic architecture using multimodal LLMs that moves beyond static visual detection of IR small targets to enable semantic interpretation and adaptive reasoning based on diverse task requirements."
+          "he": "ארכיטקטורת רשת נוירונים קומפקטית המבוססת על מודלי מצב-מרחב (SSM) המשיגה ביצועי סגמנטציה גבוהים ב-SAR עם תקציב פרמטרים נמוך.",
+          "en": "A compact neural network architecture based on State-Space Models (SSM) achieving high SAR segmentation performance with a small parameter budget."
         },
         "defense_app": {
-          "he": "פתרון צוואר הבקבוק של 'קופסה שחורה' במערכות ביות; מאפשר לראש הביות להבדיל בין מטרות דומות בסביבה רועשת ולבצע תיעדוף מטרות חכם המבוסס על הקשר מבצעי.",
-          "en": "Solves the 'black box' bottleneck in seeker systems; enables missile seekers to differentiate between similar targets in cluttered backgrounds and perform context-aware target prioritization."
+          "he": "מאפשר עיבוד בזמן אמת של נתוני מכ״ם SAR על גבי לוויינים זעירים וכטב״מים, תוך חיסכון באנרגיה ומשאבי מחשוב.",
+          "en": "Enables real-time SAR radar data processing on CubeSats and UAVs, saving energy and computational resources."
         },
         "israel": {
-          "he": "רלוונטי מאוד לשיפור יכולות ההתמודדות של טילי 'פיתון' ו'ספייס' עם מטרות בעלות חתימה נמוכה ושיבושי ל״א.",
-          "en": "Highly relevant for enhancing the capability of Python and SPICE missiles to engage low-signature targets and counter-EW measures."
+          "he": "רלוונטי לדור הבא של לווייני ה-SAR הישראליים ויכולות פענוח אוטומטיות (ATR).",
+          "en": "Relevant to the next generation of Israeli SAR satellites and automated target recognition (ATR) capabilities."
         },
-        "photo_local": "img/2026-12-25-science/S1.jpg",
-        "photo_url": "https://arxiv.org/html/2612.16212v2/IRST-Agent.png",
-        "photo_credit_en": "Figure / Photo: arXiv Seekers & EO/IR/RF Targeting",
-        "photo_credit_he": "איור / תמונה: arXiv Seekers & EO/IR/RF Targeting"
-      },
-      {
-        "id": "S2",
-        "pillar": "subsea_maritime",
-        "domains": [
-          "naval"
-        ],
-        "trl": "TRL 2-3",
-        "horizon": {
-          "he": "5–8 שנים",
-          "en": "5-8 yrs"
-        },
-        "source": "arXiv Subsea Acoustics & Maritime Autonomy",
-        "url": "https://arxiv.org/abs/2612.27137v1",
-        "h": {
-          "he": "משטחים אקוסטיים חכמים (UARIS) לשליטה בהחזרי קול תת-מימיים",
-          "en": "Underwater Acoustic Reconfigurable Intelligent Surfaces (UARIS)"
-        },
-        "discovery": {
-          "he": "מסגרת תיאורטית ואופטימיזציה למשטחים חכמים המסוגלים לשנות את עכבת המשטח שלהם כדי לכוון, למקד או לספוג גלים אקוסטיים מתחת למים.",
-          "en": "A theoretical and optimization framework for reconfigurable surfaces capable of modulating surface impedance to steer, focus, or absorb underwater acoustic waves."
-        },
-        "defense_app": {
-          "he": "מאפשר יצירת 'מסדרונות תקשורת' חסינים לגילוי עבור צוללות וכטב״מים תת-מימיים (UUVs), או לחילופין יצירת החזרים מטעים לשיבוש סונאר אויב (Acoustic Cloaking).",
-          "en": "Enables the creation of detection-resistant communication corridors for submarines and UUVs, or generating deceptive reflections to jam enemy sonar (Acoustic Cloaking)."
-        },
-        "israel": {
-          "he": "טכנולוגיה קריטית לשמירה על העליונות החשאית של שייטת 7 ופיתוח כלי שיט בלתי מאוישים מתקדמים.",
-          "en": "Critical technology for maintaining the stealth superiority of the Israeli Navy's submarine fleet and developing advanced UUVs."
-        },
-        "photo_local": "img/2026-12-25-science/S2.jpg",
-        "photo_url": "https://arxiv.org/html/2612.27137v1/tonpilz2.png",
-        "photo_credit_en": "Figure / Photo: arXiv Subsea Acoustics & Maritime Autonomy",
-        "photo_credit_he": "איור / תמונה: arXiv Subsea Acoustics & Maritime Autonomy"
+        "photo_local": ""
       },
       {
         "id": "S3",
         "pillar": "hpm_stealth",
         "domains": [
           "air",
+          "strike"
+        ],
+        "trl": "TRL 2-3",
+        "horizon": {
+          "he": "6–10 שנים",
+          "en": "6-10 yrs"
+        },
+        "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
+        "url": "https://arxiv.org/abs/2612.29197v2",
+        "h": {
+          "he": "הגברה פרמטרית במטא-חומרים משתנים בזמן ליישומי HPM",
+          "en": "Parametric Amplification in Time-Varying Split-Ring Resonators"
+        },
+        "discovery": {
+          "he": "הדגמת הגברה פרמטרית וערבוב תדרים במטא-חומרים (SRR) המשתנים בזמן, תוך ניצול נקודות חריגות (Exceptional Points).",
+          "en": "Demonstration of parametric amplification and frequency mixing in time-varying metamaterials (SRRs) by leveraging exceptional points of degeneracy."
+        },
+        "defense_app": {
+          "he": "תשתית מדעית למערכות מיקרוגל בעוצמה גבוהה (HPM) ושיפור יכולות הסוואה אקטיבית (Active Stealth) על ידי שליטה דינמית בהחזרי מכ״ם.",
+          "en": "Scientific foundation for High-Power Microwave (HPM) systems and enhanced active stealth capabilities through dynamic radar reflection control."
+        },
+        "israel": {
+          "he": "מחקר בסיסי קריטי לפיתוח נשק אנרגיה מכוונת ומערכות הגנה מפני רחפנים.",
+          "en": "Critical basic research for developing directed-energy weapons and C-UAS defense systems."
+        },
+        "photo_local": "img/2026-12-26-science/S3.jpg",
+        "photo_url": "https://arxiv.org/html/2612.29197v2/fast_mod_leg_new2.png",
+        "photo_credit_en": "Figure / Photo: arXiv Applied Physics (Metamaterials/THz/HPM)",
+        "photo_credit_he": "איור / תמונה: arXiv Applied Physics (Metamaterials/THz/HPM)"
+      },
+      {
+        "id": "S4",
+        "pillar": "aero_concepts_flow",
+        "domains": [
+          "strike",
           "aerial"
         ],
         "trl": "TRL 3-4",
         "horizon": {
+          "he": "5–7 שנים",
+          "en": "5-7 yrs"
+        },
+        "source": "arXiv Fluid Dynamics",
+        "url": "https://arxiv.org/abs/2612.25568v1",
+        "h": {
+          "he": "סימולציה מצומדת של תנודות פאנל בהשראת גלי הלם בזרימה היפרסונית",
+          "en": "Fully Coupled Aero-Thermo-Elastic Investigation of Shock-Induced Panel Oscillations"
+        },
+        "discovery": {
+          "he": "פיתוח מסגרת חישובית המצמדת זרימה דחיסה, מעבר חום ומכניקה של מבנים גמישים תחת אינטראקציית גל הלם-שכבת גבול (STBLI) במאך 2 ומעלה.",
+          "en": "Development of a partitioned fluid-thermal-structure interaction framework that couples compressible flow, heat transfer, and thermoelastic solvers to simulate panel responses under shock-wave/turbulent-boundary-layer interactions."
+        },
+        "defense_app": {
+          "he": "מניעת כשל מבני ועייפות תרמית-אקוסטית בגופי טילים היפרסוניים וכלי טיס מהירים, המאפשרת תכנון שלדות קלות ועמידות יותר.",
+          "en": "Prevents structural failure and thermo-acoustic fatigue in hypersonic missile airframes and high-speed aircraft, enabling the design of lighter and more resilient structures."
+        },
+        "israel": {
+          "he": "קריטי עבור פיתוח מיירטים היפרסוניים וטילים ארוכי טווח של רפאל והתעשייה האווירית.",
+          "en": "Critical for the development of hypersonic interceptors and long-range missiles by Rafael and IAI."
+        },
+        "photo_local": "img/2026-12-26-science/S4.jpg",
+        "photo_url": "https://arxiv.org/html/2612.25568v1/Fig1.png",
+        "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+        "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+      },
+      {
+        "id": "S5",
+        "pillar": "neuromorphic_autonomy",
+        "domains": [
+          "aerial",
+          "air"
+        ],
+        "trl": "TRL 4",
+        "horizon": {
           "he": "3–5 שנים",
           "en": "3-5 yrs"
         },
-        "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
-        "url": "https://arxiv.org/abs/2612.39871v1",
+        "source": "arXiv Robotics & Swarms",
+        "url": "https://arxiv.org/abs/2612.40599v1",
         "h": {
-          "he": "מוליכי גל מפותלים בהדפסת תלת-ממד לניהול נפיצה בתדרי THz",
-          "en": "3D-Printed Curved Serpentine Waveguides for THz Dispersion Engineering"
+          "he": "הנחיה מבוזרת לנחילי כטב״ם כנף קבועה באמצעות עיוות מסלול",
+          "en": "Distributed Guidance for Fixed-Wing Drone Coordination via Path Deformation"
         },
         "discovery": {
-          "he": "הוכחת יכולת לשלוט בעיכובי התפשטות תלויי-תדר (Dispersion) באמצעות גיאומטריה של מוליכי גל מפותלים המודפסים בתלת-ממד, מה שמונע עיוות פולסים ברוחב פס רחב.",
-          "en": "Demonstrated control over frequency-dependent propagation delays (dispersion) using 3D-printed serpentine waveguide geometries, preventing pulse broadening in ultra-broadband links."
+          "he": "אלגוריתם הנחיה המאפשר תיאום נחיל כטב״מים הטסים במהירות קבועה על ידי שינוי גיאומטריית המסלול במקום שינוי מהירות המנוע.",
+          "en": "A distributed guidance law that regulates swarm formation for fixed-wing drones flying at constant speeds by deforming the tracked path instead of adjusting throttle."
         },
         "defense_app": {
-          "he": "מאפשר תקשורת נתונים בקצב טרה-ביט (THz) לטווחים קצרים ומכ״מים ברזולוציה תת-מילימטרית לזיהוי עצמים זעירים או מוסתרים.",
-          "en": "Enables Terabit-rate data communications (THz) for short ranges and sub-millimeter resolution radars for detecting tiny or concealed objects."
+          "he": "מאפשר הפעלת נחילי כטב״ם גדולים ויעילים אנרגטית למשימות ל״א ותקיפה, תוך שמירה על מבנה טיסה הדוק ללא שחיקת מנועים.",
+          "en": "Enables energy-efficient operation of large UAV swarms for EW and strike missions, maintaining tight formations without excessive engine wear or throttle lag."
         },
         "israel": {
-          "he": "רלוונטי לפיתוח ערוצי נתונים חסינים בין כטב״מים בלהק (Swarm) ומערכות מכ״ם לטווח קצר.",
-          "en": "Relevant for developing secure data links between UAV swarms and short-range radar systems."
+          "he": "רלוונטי ישירות ליכולות הלהק והנחילים של צה״ל ומערכות ה-SkyStriker.",
+          "en": "Directly relevant to the IDF's swarm capabilities and systems like SkyStriker."
         },
-        "photo_local": ""
+        "photo_local": "img/2026-12-26-science/S5.jpg",
+        "photo_url": "https://arxiv.org/html/2612.40599v1/figures/4Sonic2.jpg",
+        "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+        "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
       },
       {
-        "id": "S4",
+        "id": "S6",
+        "pillar": "energetics_mfg",
+        "domains": [
+          "strike"
+        ],
+        "trl": "TRL 3",
+        "horizon": {
+          "he": "5–8 שנים",
+          "en": "5-8 yrs"
+        },
+        "source": "arXiv Advanced Propulsion & Energetics",
+        "url": "https://arxiv.org/abs/2612.25761v2",
+        "h": {
+          "he": "תכנון מולקולרי גנרטיבי לחומרי נפץ והנעה באמצעות אופטימיזציה מרובת יעדים",
+          "en": "Multi-objective Molecular Inverse Design for Energetics via Weighted Preference Optimization"
+        },
+        "discovery": {
+          "he": "שימוש במודלים גנרטיביים (AI) לתכנון מולקולות של חומרי אנרגיה גבוהה תוך איזון אוטונומי בין צפיפות אנרגיה, יציבות תרמית ובטיחות.",
+          "en": "Use of generative AI models for inverse design of high-energy molecules, autonomously balancing competing properties like energy density, thermal stability, and sensitivity."
+        },
+        "defense_app": {
+          "he": "האצה דרמטית של פיתוח הודפים (Propellants) וחומרי נפץ חזקים יותר (כגון תחליפי CL-20) להגדלת טווח וקטלניות של חימוש.",
+          "en": "Dramatically accelerates the development of more powerful propellants and explosives (e.g., CL-20 alternatives) to increase munition range and lethality."
+        },
+        "israel": {
+          "he": "תומך במאמצי המו״פ של תומר ורפאל בשיפור ביצועי מנועים רקטיים וראשי קרב.",
+          "en": "Supports R&D efforts by Tomer and Rafael in enhancing rocket motor and warhead performance."
+        },
+        "photo_local": "img/2026-12-26-science/S6.jpg",
+        "photo_url": "https://arxiv.org/html/2612.25761v2/si_pharma_umap_full.png",
+        "photo_credit_en": "Figure / Photo: arXiv Advanced Propulsion & Energetics",
+        "photo_credit_he": "איור / תמונה: arXiv Advanced Propulsion & Energetics"
+      },
+      {
+        "id": "S7",
         "pillar": "materials_hypersonic",
         "domains": [
           "strike",
@@ -255,169 +359,495 @@
         ],
         "trl": "TRL 3-4",
         "horizon": {
-          "he": "4–7 שנים",
-          "en": "4-7 yrs"
+          "he": "4–6 שנים",
+          "en": "4-6 yrs"
         },
         "source": "arXiv Hypersonic Materials & UWBG",
-        "url": "https://arxiv.org/abs/2612.39349v1",
+        "url": "https://arxiv.org/abs/2612.39340v1",
         "h": {
-          "he": "תכנון תרמי רב-סקאלתי למבני סריג TPMS עבור כלי טיס היפר-סוניים",
-          "en": "Multiscale Thermal Design Framework for TPMS Lattice Structures"
+          "he": "מסגרת הומוגניזציה מאוחדת למטא-חומרים מבוססי TPMS למבני תעופה",
+          "en": "Unified Homogenization Framework for TPMS Metamaterials in Aerospace Structures"
         },
         "discovery": {
-          "he": "פיתוח מסגרת הומוגניזציה מאוחדת המבוססת על אלמנטים סופיים (FEA) לתכנון מבני סריג מסוג TPMS, המאפשרת חיזוי מדויק של תכונות תרמיות ומכניות במבנים מורכבים.",
-          "en": "Development of a unified homogenization framework based on finite element analysis (FEA) for designing TPMS lattice structures, enabling accurate prediction of thermal and mechanical properties in complex geometries."
+          "he": "שיטה מתמטית וחישובית חדשה לחיזוי תכונות מכניות של מבני סריג מורכבים (TPMS) המיוצרים בהדפסת תלת-ממד, המבטיחה דיוק בתכנון מבנים קלי משקל.",
+          "en": "A new mathematical and computational framework for predicting the effective mechanical properties of 3D-printed TPMS lattice structures, ensuring design accuracy for lightweight aerospace components."
         },
         "defense_app": {
-          "he": "פתרון צוואר הבקבוק של ניהול חום קיצוני במערכות היפר-סוניות; מאפשר ייצור של מערכות הגנה תרמית (TPS) קלות משקל וחזקות יותר עבור טילים ומחליקים היפר-סוניים.",
-          "en": "Addresses the bottleneck of extreme heat management in hypersonic systems; enables the production of lightweight, robust thermal protection systems (TPS) for hypersonic missiles and gliders."
+          "he": "מאפשר ייצור המוני של שלדות טילים ומיירטים בעלות חוזק גבוה ומשקל נמוך, עם יכולות ניהול תרמי מובנות בתוך המבנה.",
+          "en": "Enables mass production of high-strength, low-weight missile and interceptor airframes with integrated thermal management capabilities within the lattice structure."
         },
         "israel": {
-          "he": "רלוונטי ישירות למאמצי המו״פ של רפאל והתעשייה האווירית בפיתוח מיירטים היפר-סוניים ומבנים עמידים לחום.",
-          "en": "Directly relevant to R&D efforts by Rafael and IAI in developing hypersonic interceptors and heat-resistant structures."
+          "he": "חיוני לייצור רכיבים מודפסים עבור כטב״מים וחימוש משוטט מתקדם.",
+          "en": "Essential for manufacturing printed components for advanced UAVs and loitering munitions."
         },
-        "photo_local": "img/2026-12-25-science/S4.jpg",
-        "photo_url": "https://arxiv.org/html/2612.39349v1/figures/fig_tpms_balanced_s.png",
+        "photo_local": "img/2026-12-26-science/S7.jpg",
+        "photo_url": "https://arxiv.org/html/2612.39340v1/Fig_TPMS_Overal.png",
         "photo_credit_en": "Figure / Photo: arXiv Hypersonic Materials & UWBG",
         "photo_credit_he": "איור / תמונה: arXiv Hypersonic Materials & UWBG"
       },
       {
-        "id": "S5",
-        "pillar": "aero_concepts_flow",
-        "domains": [
-          "strike"
-        ],
-        "trl": "TRL 3-4",
-        "horizon": {
-          "he": "3–5 שנים",
-          "en": "3-5 yrs"
-        },
-        "source": "arXiv Fluid Dynamics (Hypersonics/Scramjet)",
-        "url": "https://arxiv.org/abs/2612.38832v1",
-        "h": {
-          "he": "סכימה קינטית-גזית תלת-ממדית לזרימה היפר-סונית באי-שוויון תרמוכימי",
-          "en": "3D Gas-Kinetic Scheme for Hypersonic Flow in Thermochemical Nonequilibrium"
-        },
-        "discovery": {
-          "he": "פיתוח אלגוריתם R2T-GKS המשלב כימיית אוויר, הרפיה ויברציונית ושינוע חלקיקים לסימולציה מדויקת של זרימות היפר-סוניות תלת-ממדיות.",
-          "en": "Development of the R2T-GKS algorithm coupling air chemistry, vibrational relaxation, and species transport for high-fidelity 3D hypersonic flow simulations."
-        },
-        "defense_app": {
-          "he": "שיפור הדיוק בתכנון מנועי סקראמג'ט (Scramjet) וחיזוי עומסים תרמיים על ראשי קרב, מה שמפחית את הצורך בניסויי מנהרת רוח יקרים.",
-          "en": "Improves accuracy in scramjet engine design and thermal load prediction on warheads, reducing the reliance on costly wind tunnel testing."
-        },
-        "israel": {
-          "he": "מחזק את יכולות הסימולציה של הטכניון ומפא״ת בתכנון טילים ארוכי טווח ומהירים במיוחד.",
-          "en": "Strengthens Technion and MAFAT simulation capabilities in designing long-range, ultra-high-speed missiles."
-        },
-        "photo_local": "img/2026-12-25-science/S5.jpg",
-        "photo_url": "https://arxiv.org/html/2612.38832v1/heg_grid_geometry.png",
-        "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics (Hypersonics/Scramjet)",
-        "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics (Hypersonics/Scramjet)"
-      },
-      {
-        "id": "S6",
+        "id": "S8",
         "pillar": "trajectory_guidance",
         "domains": [
-          "strike",
           "aerial"
         ],
-        "trl": "TRL 4-5",
+        "trl": "TRL 5",
         "horizon": {
           "he": "2–4 שנים",
           "en": "2-4 yrs"
         },
         "source": "arXiv Optimal Trajectory & Guidance",
-        "url": "https://arxiv.org/abs/2612.32729v1",
+        "url": "https://arxiv.org/abs/2612.16983v1",
         "h": {
-          "he": "שיטת ניוטון דואלית (FC-DSSN) לאופטימיזציית נחיתה אנכית בזמן אמת",
-          "en": "Fully Condensed Dual Semismooth Newton Method for Vertical Landing"
+          "he": "מתכנן מסלולכוון (Attitude) אוטונומי ללוויינים זעירים מבוסס ALTRO",
+          "en": "Feasibility-Aware Attitude Trajectory Planner for Small Satellites"
         },
         "discovery": {
-          "he": "אלגוריתם אופטימיזציה חדש המאפשר חישוב מהיר של וקטורי דחף וזמני בעירה עבור משימות נחיתה אנכית והכנסה למסלול, תוך עמידה במגבלות דחף מקומיות.",
-          "en": "A new optimization algorithm enabling rapid computation of thrust vectors and burn durations for vertical landing and orbit insertion, respecting local thrust constraints."
+          "he": "אלגוריתם אופטימיזציה המאפשר ללוויינים לתכנן מסלולי כיוון מורכבים בזמן אמת, תוך התחשבות במגבלות מומנט ודינמיקה משתנה.",
+          "en": "An optimization algorithm enabling satellites to plan complex attitude trajectories in real-time, accounting for torque constraints and evolving dynamics via a digital twin."
         },
         "defense_app": {
-          "he": "קריטי עבור טילים רב-פעמיים, מיירטים הדורשים דיוק נחיתה גבוה, ומערכות תקיפה מדויקות המבצעות תמרונים סופיים מורכבים.",
-          "en": "Critical for reusable missiles, interceptors requiring high landing precision, and precision strike systems performing complex terminal maneuvers."
+          "he": "שיפור השרידות והגמישות המבצעית של קונסטלציות לווייני ISR, המאפשר שינוי כיוון מהיר לצילום מטרות או התחמקות מאיומים ללא התערבות קרקעית.",
+          "en": "Enhances survivability and operational agility of ISR satellite constellations, allowing rapid re-pointing for target imaging or threat avoidance without ground intervention."
         },
         "israel": {
-          "he": "רלוונטי לתוכניות החלל הביטחוניות ולפיתוח יכולות נחיתה מדויקת עבור משגרים עתידיים.",
-          "en": "Relevant to defense space programs and the development of precision landing capabilities for future launchers."
+          "he": "רלוונטי מאוד לדור הבא של לווייני ה-OPTSAT והננו-לוויינים הביטחוניים.",
+          "en": "Highly relevant to the next generation of OPTSAT and defense nano-satellites."
         },
-        "photo_local": ""
+        "photo_local": "img/2026-12-26-science/S8.jpg",
+        "photo_url": "https://arxiv.org/html/2612.16983v1/images/fig_multigoal_3p1.png",
+        "photo_credit_en": "Figure / Photo: arXiv Optimal Trajectory & Guidance",
+        "photo_credit_he": "איור / תמונה: arXiv Optimal Trajectory & Guidance"
       },
       {
-        "id": "S7",
-        "pillar": "neuromorphic_autonomy",
+        "id": "S9",
+        "pillar": "aero_concepts_flow",
         "domains": [
-          "aerial"
+          "strike"
         ],
-        "trl": "TRL 3-4",
+        "trl": "TRL 3",
         "horizon": {
-          "he": "3–5 שנים",
-          "en": "3-5 yrs"
+          "he": "4–6 שנים",
+          "en": "4-6 yrs"
         },
-        "source": "arXiv Robotics & Swarms",
-        "url": "https://arxiv.org/abs/2612.40565v1",
+        "source": "arXiv Fluid Dynamics",
+        "url": "https://arxiv.org/abs/2612.20214v1",
         "h": {
-          "he": "MAC-Nav: ניווט שיתופי רב-סוכני באמצעות שיתוף עקבות חשיבה מבוססי טקסט",
-          "en": "MAC-Nav: Multi-Agent Collaborative Navigation via Reasoning Trace Sharing"
+          "he": "ניתוח רגישות של חיישני לחץ דופן בזרימה היפרסונית במאך 6",
+          "en": "Sensitivity of Wall-Pressure Sensors in Separated Flow at Mach 6"
         },
         "discovery": {
-          "he": "שימוש בעקבות חשיבה (Chain-of-Thought) כערוץ תקשורת בין סוכנים אוטונומיים, המאפשר שיתוף הבנה סמנטית של הסביבה ללא צורך במפות מובנות מראש.",
-          "en": "Utilizing Chain-of-Thought (CoT) reasoning traces as a communication channel between autonomous agents, enabling shared semantic understanding without pre-built maps."
+          "he": "שימוש בשיטות אדג'וינט (Adjoint) למיפוי הרגישות של חיישנים להפרעות במעלה הזרם, מה שמאפשר חיזוי מדויק של מצב שכבת הגבול.",
+          "en": "Application of adjoint-variational methods to map sensor sensitivity to upstream disturbances, enabling precise prediction of boundary-layer states in Mach 6 flows."
         },
         "defense_app": {
-          "he": "שיפור משמעותי ביכולת התיאום של נחילי כטב״ם בסביבות עירוניות מורכבות ודינמיות, תוך הפחתת התלות בתקשורת רחבת פס.",
-          "en": "Significantly improves coordination in UAV swarms within complex, dynamic urban environments while reducing dependence on high-bandwidth communication."
+          "he": "אופטימיזציה של מיקום חיישנים בראשי ביות היפרסוניים לשיפור הדיוק והשליטה בטיסה, ומניעת כשלים עקב מעבר זרימה לא צפוי.",
+          "en": "Optimizes sensor placement on hypersonic seekers to improve flight control and accuracy, preventing failures due to unexpected flow transitions."
         },
         "israel": {
-          "he": "תואם את חזון 'יחידת רפאים' של צה״ל להפעלה אוטונומית של נחילים בשטח בנוי.",
-          "en": "Aligns with the IDF 'Ghost' unit vision for autonomous swarm operations in urban terrain."
+          "he": "תשתית ידע קריטית למעבדות האירודינמיקה בטכניון ובחברות הביטחוניות.",
+          "en": "Critical knowledge infrastructure for aerodynamics labs at the Technion and defense companies."
         },
-        "photo_local": "img/2026-12-25-science/S7.jpg",
-        "photo_url": "https://arxiv.org/html/2612.40565v1/figures/fig_map_and_plan.png",
-        "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
-        "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
-      },
-      {
-        "id": "S8",
-        "pillar": "power_propulsion",
-        "domains": [
-          "aerial"
-        ],
-        "trl": "TRL 5-6",
-        "horizon": {
-          "he": "2–3 שנים",
-          "en": "2-3 yrs"
-        },
-        "source": "NASA Technology",
-        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-        "h": {
-          "he": "משימת LOXSAT: ניהול דלק קריוגני במסלול לטווח ארוך",
-          "en": "LOXSAT Mission: Long-Term On-Orbit Cryogenic Propellant Management"
-        },
-        "discovery": {
-          "he": "הדגמת טכנולוגיות לניהול נוזלים קריוגניים (חמצן נוזלי) בתנאי מיקרו-כבידה למשך תשעה חודשים, כולל אחסון ושינוע ללא אובדן.",
-          "en": "Demonstration of cryogenic fluid management (LOX) in microgravity for nine months, including zero-loss storage and transfer technologies."
-        },
-        "defense_app": {
-          "he": "מאפשר שהייה ממושכת של נכסי חלל במסלול (ISR) ויכולת תמרון גבוהה (Orbital Maneuvering) הנדרשת להגנה על לוויינים ותגובה מהירה.",
-          "en": "Enables extended orbital persistence for space assets (ISR) and high-maneuverability capabilities required for satellite defense and rapid response."
-        },
-        "israel": {
-          "he": "חיוני לשיפור השרידות והגמישות המבצעית של לווייני הביון הישראליים מהדור הבא.",
-          "en": "Essential for improving the survivability and operational flexibility of next-generation Israeli reconnaissance satellites."
-        },
-        "photo_local": "img/2026-12-25-science/S8.jpg",
-        "photo_url": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-        "photo_credit_en": "Figure / Photo: NASA Technology",
-        "photo_credit_he": "איור / תמונה: NASA Technology"
+        "photo_local": "img/2026-12-26-science/S9.jpg",
+        "photo_url": "https://arxiv.org/html/2612.20214v1/Fig1_ForAdjDualitySchematic.png",
+        "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+        "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
       }
     ]
   },
   "editions": [
+    {
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T08:23:53Z",
+      "model": "gemini-3-flash-preview",
+      "stats": {
+        "sources_ok": 62,
+        "sources_total": 74,
+        "raw_leads": 279,
+        "skipped_already_covered": 30,
+        "selected_leads": 143,
+        "items_published": 9,
+        "photos_verified": 8,
+        "urls_dropped": 5,
+        "share_previews": 9
+      },
+      "summary": {
+        "he": "הסקירה מתמקדת בפריצות דרך במכשירי מדידה בתדר THz על שבב, כיול לייזרים לשעונים אטומיים ושיטות עיבוד SAR מתקדמות. טכנולוגיות אלו מאפשרות מזעור מערכות מכ״ם ושיפור שרידות כטב״מים וצוללות אוטונומיות בסביבות רוויות ל״א. סקירה זו מתמקדת בפריצות דרך בתחום המבנים ההיפרסוניים, הנעה מתקדמת ואוטונומיה מבוזרת לנחילי כטב״ם. דגש מיוחד ניתן למודלים של אינטראקציית מבנה-זרימה במאך גבוה ולתכנון מולקולרי של חומרי נפץ והנעה.",
+        "en": "Today's review highlights breakthroughs in chip-scale THz signal analysis, quantum-referenced laser calibration for PNT, and efficient SAR processing architectures. These advancements enable miniaturized high-resolution radar and enhanced autonomy for platforms in GPS-denied and contested environments. This review focuses on breakthroughs in hypersonic structures, advanced propulsion, and decentralized autonomy for UAV swarms. Special emphasis is placed on high-Mach fluid-structure interaction models and molecular inverse design for energetics and propellants."
+      },
+      "pillars": {
+        "photonics_laser": {
+          "emoji": "⚡",
+          "he": "לייזר ופוטוניקה",
+          "en": "Lasers & Photonics"
+        },
+        "quantum_pnt": {
+          "emoji": "🧭",
+          "he": "ניווט ללא GPS, קוונטום ו-IMU",
+          "en": "GPS-Denied PNT, Quantum & IMU"
+        },
+        "materials_hypersonic": {
+          "emoji": "🔥",
+          "he": "מבנים תעופתיים וחומרים",
+          "en": "Aerospace Structures & Materials"
+        },
+        "semiconductors_radar": {
+          "emoji": "📡",
+          "he": "שבבים ומכ״ם",
+          "en": "Semiconductors & Radar"
+        },
+        "neuromorphic_autonomy": {
+          "emoji": "🤖",
+          "he": "AI ואוטונומיה",
+          "en": "Neuromorphic AI & Autonomy"
+        },
+        "power_propulsion": {
+          "emoji": "🚀",
+          "he": "הנעה מתקדמת ואנרגיה",
+          "en": "Advanced Propulsion & Power"
+        },
+        "subsea_maritime": {
+          "emoji": "🌊",
+          "he": "תת-ימי, סונאר וים",
+          "en": "Subsea Acoustics & Maritime"
+        },
+        "energetics_mfg": {
+          "emoji": "💥",
+          "he": "אנרגטיקה וייצור 3D זול",
+          "en": "Energetics & Low-Cost 3D Mfg"
+        },
+        "hpm_stealth": {
+          "emoji": "🛡️",
+          "he": "HPM, מטא-חומרים וחמקנות",
+          "en": "HPM, Metamaterials & Stealth"
+        },
+        "seekers_targeting": {
+          "emoji": "🎯",
+          "he": "ראשי ביות (Seekers)",
+          "en": "RF/IIR/Dual-Mode Seekers"
+        },
+        "aero_concepts_flow": {
+          "emoji": "✈️",
+          "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+          "en": "Aerodynamics & Aero Concepts"
+        },
+        "trajectory_guidance": {
+          "emoji": "📐",
+          "he": "תכנון מסלולים והנחיה",
+          "en": "Optimal Trajectory & Guidance"
+        }
+      },
+      "items": [
+        {
+          "id": "S1",
+          "pillar": "subsea_maritime",
+          "domains": [
+            "naval"
+          ],
+          "trl": "TRL 4-5",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Subsea Acoustics & Maritime Autonomy",
+          "url": "https://arxiv.org/abs/2612.38246v1",
+          "h": {
+            "he": "דחיית חריגים לסונאר הדמיה בתלת-ממד באמצעות רגרסיה איזוטונית",
+            "en": "Outlier Rejection for 3D Imaging Sonar via Isotonic Regression"
+          },
+          "discovery": {
+            "he": "שיטה חדשה לדחיית רעשים וחריגים (Outliers) בסונאר הדמיה 3D המבוססת על מבט בודד, ללא צורך באודומטריה מדויקת.",
+            "en": "A novel single-view method for rejecting noise and outliers in 3D imaging sonar, functioning without the need for precise odometry."
+          },
+          "defense_app": {
+            "he": "שיפור משמעותי ביכולת הניווט והמיפוי האוטונומי של צוללות (UUV) בסביבות תת-ימיות מורכבות ורועשות.",
+            "en": "Significantly improves autonomous navigation and mapping for UUVs in complex, noisy underwater environments."
+          },
+          "israel": {
+            "he": "קריטי להפעלה מבצעית של כלים תת-ימיים אוטונומיים להגנת תשתיות אסטרטגיות בים התיכון.",
+            "en": "Critical for the operational deployment of AUVs protecting strategic Mediterranean infrastructure."
+          },
+          "photo_local": "img/2026-12-26-science/S1.jpg",
+          "photo_url": "https://arxiv.org/html/2612.38246v1/figure1_double_col.png",
+          "photo_credit_en": "Figure / Photo: arXiv Subsea Acoustics & Maritime Autonomy",
+          "photo_credit_he": "איור / תמונה: arXiv Subsea Acoustics & Maritime Autonomy"
+        },
+        {
+          "id": "S2",
+          "pillar": "seekers_targeting",
+          "domains": [
+            "aerial",
+            "strike"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "3–5 שנים",
+            "en": "3-5 yrs"
+          },
+          "source": "arXiv Computer Vision (SAR/ATR/IR)",
+          "url": "https://arxiv.org/abs/2612.41051v1",
+          "h": {
+            "he": "Mamba-oil: רשת מצב-מרחב (SSM) קומפקטית לעיבוד תמונות מכ״ם מפתח סינתטי (SAR)",
+            "en": "Mamba-oil: Compact State-Space Network for SAR Imagery Segmentation"
+          },
+          "discovery": {
+            "he": "ארכיטקטורת רשת נוירונים קומפקטית המבוססת על מודלי מצב-מרחב (SSM) המשיגה ביצועי סגמנטציה גבוהים ב-SAR עם תקציב פרמטרים נמוך.",
+            "en": "A compact neural network architecture based on State-Space Models (SSM) achieving high SAR segmentation performance with a small parameter budget."
+          },
+          "defense_app": {
+            "he": "מאפשר עיבוד בזמן אמת של נתוני מכ״ם SAR על גבי לוויינים זעירים וכטב״מים, תוך חיסכון באנרגיה ומשאבי מחשוב.",
+            "en": "Enables real-time SAR radar data processing on CubeSats and UAVs, saving energy and computational resources."
+          },
+          "israel": {
+            "he": "רלוונטי לדור הבא של לווייני ה-SAR הישראליים ויכולות פענוח אוטומטיות (ATR).",
+            "en": "Relevant to the next generation of Israeli SAR satellites and automated target recognition (ATR) capabilities."
+          },
+          "photo_local": ""
+        },
+        {
+          "id": "S3",
+          "pillar": "hpm_stealth",
+          "domains": [
+            "air",
+            "strike"
+          ],
+          "trl": "TRL 2-3",
+          "horizon": {
+            "he": "6–10 שנים",
+            "en": "6-10 yrs"
+          },
+          "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
+          "url": "https://arxiv.org/abs/2612.29197v2",
+          "h": {
+            "he": "הגברה פרמטרית במטא-חומרים משתנים בזמן ליישומי HPM",
+            "en": "Parametric Amplification in Time-Varying Split-Ring Resonators"
+          },
+          "discovery": {
+            "he": "הדגמת הגברה פרמטרית וערבוב תדרים במטא-חומרים (SRR) המשתנים בזמן, תוך ניצול נקודות חריגות (Exceptional Points).",
+            "en": "Demonstration of parametric amplification and frequency mixing in time-varying metamaterials (SRRs) by leveraging exceptional points of degeneracy."
+          },
+          "defense_app": {
+            "he": "תשתית מדעית למערכות מיקרוגל בעוצמה גבוהה (HPM) ושיפור יכולות הסוואה אקטיבית (Active Stealth) על ידי שליטה דינמית בהחזרי מכ״ם.",
+            "en": "Scientific foundation for High-Power Microwave (HPM) systems and enhanced active stealth capabilities through dynamic radar reflection control."
+          },
+          "israel": {
+            "he": "מחקר בסיסי קריטי לפיתוח נשק אנרגיה מכוונת ומערכות הגנה מפני רחפנים.",
+            "en": "Critical basic research for developing directed-energy weapons and C-UAS defense systems."
+          },
+          "photo_local": "img/2026-12-26-science/S3.jpg",
+          "photo_url": "https://arxiv.org/html/2612.29197v2/fast_mod_leg_new2.png",
+          "photo_credit_en": "Figure / Photo: arXiv Applied Physics (Metamaterials/THz/HPM)",
+          "photo_credit_he": "איור / תמונה: arXiv Applied Physics (Metamaterials/THz/HPM)"
+        },
+        {
+          "id": "S4",
+          "pillar": "aero_concepts_flow",
+          "domains": [
+            "strike",
+            "aerial"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "5–7 שנים",
+            "en": "5-7 yrs"
+          },
+          "source": "arXiv Fluid Dynamics",
+          "url": "https://arxiv.org/abs/2612.25568v1",
+          "h": {
+            "he": "סימולציה מצומדת של תנודות פאנל בהשראת גלי הלם בזרימה היפרסונית",
+            "en": "Fully Coupled Aero-Thermo-Elastic Investigation of Shock-Induced Panel Oscillations"
+          },
+          "discovery": {
+            "he": "פיתוח מסגרת חישובית המצמדת זרימה דחיסה, מעבר חום ומכניקה של מבנים גמישים תחת אינטראקציית גל הלם-שכבת גבול (STBLI) במאך 2 ומעלה.",
+            "en": "Development of a partitioned fluid-thermal-structure interaction framework that couples compressible flow, heat transfer, and thermoelastic solvers to simulate panel responses under shock-wave/turbulent-boundary-layer interactions."
+          },
+          "defense_app": {
+            "he": "מניעת כשל מבני ועייפות תרמית-אקוסטית בגופי טילים היפרסוניים וכלי טיס מהירים, המאפשרת תכנון שלדות קלות ועמידות יותר.",
+            "en": "Prevents structural failure and thermo-acoustic fatigue in hypersonic missile airframes and high-speed aircraft, enabling the design of lighter and more resilient structures."
+          },
+          "israel": {
+            "he": "קריטי עבור פיתוח מיירטים היפרסוניים וטילים ארוכי טווח של רפאל והתעשייה האווירית.",
+            "en": "Critical for the development of hypersonic interceptors and long-range missiles by Rafael and IAI."
+          },
+          "photo_local": "img/2026-12-26-science/S4.jpg",
+          "photo_url": "https://arxiv.org/html/2612.25568v1/Fig1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+          "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+        },
+        {
+          "id": "S5",
+          "pillar": "neuromorphic_autonomy",
+          "domains": [
+            "aerial",
+            "air"
+          ],
+          "trl": "TRL 4",
+          "horizon": {
+            "he": "3–5 שנים",
+            "en": "3-5 yrs"
+          },
+          "source": "arXiv Robotics & Swarms",
+          "url": "https://arxiv.org/abs/2612.40599v1",
+          "h": {
+            "he": "הנחיה מבוזרת לנחילי כטב״ם כנף קבועה באמצעות עיוות מסלול",
+            "en": "Distributed Guidance for Fixed-Wing Drone Coordination via Path Deformation"
+          },
+          "discovery": {
+            "he": "אלגוריתם הנחיה המאפשר תיאום נחיל כטב״מים הטסים במהירות קבועה על ידי שינוי גיאומטריית המסלול במקום שינוי מהירות המנוע.",
+            "en": "A distributed guidance law that regulates swarm formation for fixed-wing drones flying at constant speeds by deforming the tracked path instead of adjusting throttle."
+          },
+          "defense_app": {
+            "he": "מאפשר הפעלת נחילי כטב״ם גדולים ויעילים אנרגטית למשימות ל״א ותקיפה, תוך שמירה על מבנה טיסה הדוק ללא שחיקת מנועים.",
+            "en": "Enables energy-efficient operation of large UAV swarms for EW and strike missions, maintaining tight formations without excessive engine wear or throttle lag."
+          },
+          "israel": {
+            "he": "רלוונטי ישירות ליכולות הלהק והנחילים של צה״ל ומערכות ה-SkyStriker.",
+            "en": "Directly relevant to the IDF's swarm capabilities and systems like SkyStriker."
+          },
+          "photo_local": "img/2026-12-26-science/S5.jpg",
+          "photo_url": "https://arxiv.org/html/2612.40599v1/figures/4Sonic2.jpg",
+          "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+          "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
+        },
+        {
+          "id": "S6",
+          "pillar": "energetics_mfg",
+          "domains": [
+            "strike"
+          ],
+          "trl": "TRL 3",
+          "horizon": {
+            "he": "5–8 שנים",
+            "en": "5-8 yrs"
+          },
+          "source": "arXiv Advanced Propulsion & Energetics",
+          "url": "https://arxiv.org/abs/2612.25761v2",
+          "h": {
+            "he": "תכנון מולקולרי גנרטיבי לחומרי נפץ והנעה באמצעות אופטימיזציה מרובת יעדים",
+            "en": "Multi-objective Molecular Inverse Design for Energetics via Weighted Preference Optimization"
+          },
+          "discovery": {
+            "he": "שימוש במודלים גנרטיביים (AI) לתכנון מולקולות של חומרי אנרגיה גבוהה תוך איזון אוטונומי בין צפיפות אנרגיה, יציבות תרמית ובטיחות.",
+            "en": "Use of generative AI models for inverse design of high-energy molecules, autonomously balancing competing properties like energy density, thermal stability, and sensitivity."
+          },
+          "defense_app": {
+            "he": "האצה דרמטית של פיתוח הודפים (Propellants) וחומרי נפץ חזקים יותר (כגון תחליפי CL-20) להגדלת טווח וקטלניות של חימוש.",
+            "en": "Dramatically accelerates the development of more powerful propellants and explosives (e.g., CL-20 alternatives) to increase munition range and lethality."
+          },
+          "israel": {
+            "he": "תומך במאמצי המו״פ של תומר ורפאל בשיפור ביצועי מנועים רקטיים וראשי קרב.",
+            "en": "Supports R&D efforts by Tomer and Rafael in enhancing rocket motor and warhead performance."
+          },
+          "photo_local": "img/2026-12-26-science/S6.jpg",
+          "photo_url": "https://arxiv.org/html/2612.25761v2/si_pharma_umap_full.png",
+          "photo_credit_en": "Figure / Photo: arXiv Advanced Propulsion & Energetics",
+          "photo_credit_he": "איור / תמונה: arXiv Advanced Propulsion & Energetics"
+        },
+        {
+          "id": "S7",
+          "pillar": "materials_hypersonic",
+          "domains": [
+            "strike",
+            "aerial"
+          ],
+          "trl": "TRL 3-4",
+          "horizon": {
+            "he": "4–6 שנים",
+            "en": "4-6 yrs"
+          },
+          "source": "arXiv Hypersonic Materials & UWBG",
+          "url": "https://arxiv.org/abs/2612.39340v1",
+          "h": {
+            "he": "מסגרת הומוגניזציה מאוחדת למטא-חומרים מבוססי TPMS למבני תעופה",
+            "en": "Unified Homogenization Framework for TPMS Metamaterials in Aerospace Structures"
+          },
+          "discovery": {
+            "he": "שיטה מתמטית וחישובית חדשה לחיזוי תכונות מכניות של מבני סריג מורכבים (TPMS) המיוצרים בהדפסת תלת-ממד, המבטיחה דיוק בתכנון מבנים קלי משקל.",
+            "en": "A new mathematical and computational framework for predicting the effective mechanical properties of 3D-printed TPMS lattice structures, ensuring design accuracy for lightweight aerospace components."
+          },
+          "defense_app": {
+            "he": "מאפשר ייצור המוני של שלדות טילים ומיירטים בעלות חוזק גבוה ומשקל נמוך, עם יכולות ניהול תרמי מובנות בתוך המבנה.",
+            "en": "Enables mass production of high-strength, low-weight missile and interceptor airframes with integrated thermal management capabilities within the lattice structure."
+          },
+          "israel": {
+            "he": "חיוני לייצור רכיבים מודפסים עבור כטב״מים וחימוש משוטט מתקדם.",
+            "en": "Essential for manufacturing printed components for advanced UAVs and loitering munitions."
+          },
+          "photo_local": "img/2026-12-26-science/S7.jpg",
+          "photo_url": "https://arxiv.org/html/2612.39340v1/Fig_TPMS_Overal.png",
+          "photo_credit_en": "Figure / Photo: arXiv Hypersonic Materials & UWBG",
+          "photo_credit_he": "איור / תמונה: arXiv Hypersonic Materials & UWBG"
+        },
+        {
+          "id": "S8",
+          "pillar": "trajectory_guidance",
+          "domains": [
+            "aerial"
+          ],
+          "trl": "TRL 5",
+          "horizon": {
+            "he": "2–4 שנים",
+            "en": "2-4 yrs"
+          },
+          "source": "arXiv Optimal Trajectory & Guidance",
+          "url": "https://arxiv.org/abs/2612.16983v1",
+          "h": {
+            "he": "מתכנן מסלולכוון (Attitude) אוטונומי ללוויינים זעירים מבוסס ALTRO",
+            "en": "Feasibility-Aware Attitude Trajectory Planner for Small Satellites"
+          },
+          "discovery": {
+            "he": "אלגוריתם אופטימיזציה המאפשר ללוויינים לתכנן מסלולי כיוון מורכבים בזמן אמת, תוך התחשבות במגבלות מומנט ודינמיקה משתנה.",
+            "en": "An optimization algorithm enabling satellites to plan complex attitude trajectories in real-time, accounting for torque constraints and evolving dynamics via a digital twin."
+          },
+          "defense_app": {
+            "he": "שיפור השרידות והגמישות המבצעית של קונסטלציות לווייני ISR, המאפשר שינוי כיוון מהיר לצילום מטרות או התחמקות מאיומים ללא התערבות קרקעית.",
+            "en": "Enhances survivability and operational agility of ISR satellite constellations, allowing rapid re-pointing for target imaging or threat avoidance without ground intervention."
+          },
+          "israel": {
+            "he": "רלוונטי מאוד לדור הבא של לווייני ה-OPTSAT והננו-לוויינים הביטחוניים.",
+            "en": "Highly relevant to the next generation of OPTSAT and defense nano-satellites."
+          },
+          "photo_local": "img/2026-12-26-science/S8.jpg",
+          "photo_url": "https://arxiv.org/html/2612.16983v1/images/fig_multigoal_3p1.png",
+          "photo_credit_en": "Figure / Photo: arXiv Optimal Trajectory & Guidance",
+          "photo_credit_he": "איור / תמונה: arXiv Optimal Trajectory & Guidance"
+        },
+        {
+          "id": "S9",
+          "pillar": "aero_concepts_flow",
+          "domains": [
+            "strike"
+          ],
+          "trl": "TRL 3",
+          "horizon": {
+            "he": "4–6 שנים",
+            "en": "4-6 yrs"
+          },
+          "source": "arXiv Fluid Dynamics",
+          "url": "https://arxiv.org/abs/2612.20214v1",
+          "h": {
+            "he": "ניתוח רגישות של חיישני לחץ דופן בזרימה היפרסונית במאך 6",
+            "en": "Sensitivity of Wall-Pressure Sensors in Separated Flow at Mach 6"
+          },
+          "discovery": {
+            "he": "שימוש בשיטות אדג'וינט (Adjoint) למיפוי הרגישות של חיישנים להפרעות במעלה הזרם, מה שמאפשר חיזוי מדויק של מצב שכבת הגבול.",
+            "en": "Application of adjoint-variational methods to map sensor sensitivity to upstream disturbances, enabling precise prediction of boundary-layer states in Mach 6 flows."
+          },
+          "defense_app": {
+            "he": "אופטימיזציה של מיקום חיישנים בראשי ביות היפרסוניים לשיפור הדיוק והשליטה בטיסה, ומניעת כשלים עקב מעבר זרימה לא צפוי.",
+            "en": "Optimizes sensor placement on hypersonic seekers to improve flight control and accuracy, preventing failures due to unexpected flow transitions."
+          },
+          "israel": {
+            "he": "תשתית ידע קריטית למעבדות האירודינמיקה בטכניון ובחברות הביטחוניות.",
+            "en": "Critical knowledge infrastructure for aerodynamics labs at the Technion and defense companies."
+          },
+          "photo_local": "img/2026-12-26-science/S9.jpg",
+          "photo_url": "https://arxiv.org/html/2612.20214v1/Fig1_ForAdjDualitySchematic.png",
+          "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+          "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "generated_at": "2026-12-25T08:24:20Z",
