@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-26-0600",
+ "updated_at": "2026-12-26-1000",
  "dates": [
+  "2026-12-26-1000",
   "2026-12-26-0600",
   "2026-12-25-2200",
   "2026-12-25-1800",
@@ -17579,6 +17580,1031 @@
   }
  ],
  "digests": {
+  "2026-12-26-1000": {
+   "date": "2026-12-26",
+   "slot": "1000",
+   "wstart": "2026-12-26T04:03:00Z",
+   "wend": "2026-12-26T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India accelerates aerospace industrialization with a 96-unit Rafale assembly line in Hyderabad and a strategic Reliance/Rolls-Royce fighter engine complex in Andhra Pradesh.",
+      "Germany's 6th-generation fighter roadmap remains fragmented following its June 2026 exit from the SCAF program, while France consolidates the Rafale F5 ecosystem with UAE cooperation.",
+      "Israel is significantly expanding its military space capabilities, focusing on reconnaissance and orbital defense following operational lessons from the recent conflict with Iran.",
+      "Finland reveals the Russian Kh-101 cruise missile downed on Dec 23 was targeting the Haapajärvi ammunition depot and was intercepted by an F/A-18 using an AIM-120 AMRAAM.",
+      "Israel's Defense Minister requests a criminal probe into a last-minute order by former PM Netanyahu to prepare for a strike on Iran within 72 hours."
+     ],
+     "he": [
+      "הודו מאיצה את התיעוש הביטחוני-אווירי עם קו הרכבה ל-96 מטוסי רפאל בהיידראבאד והקמת קומפלקס אסטרטגי לייצור מנועי סילון של Reliance ו-Rolls-Royce באנדרה פרדש.",
+      "מפת הדרכים של גרמניה למטוס קרב מהדור השישי נותרה מפוצלת לאחר פרישתה מתוכנית SCAF ביוני 2026, בעוד צרפת מגבשת את המערכת האקולוגית של ה-Rafale F5 בשיתוף פעולה עם איחוד האמירויות.",
+      "ישראל מרחיבה משמעותית את יכולותיה בחלל הצבאי, תוך התמקדות במודיעין ובהגנה מסלולית בעקבות לקחים מבצעיים מהעימות האחרון עם איראן.",
+      "פינלנד חושפת כי טיל השיוט הרוסי Kh-101 שהופל ב-23 בדצמבר כוון למחסן התחמושת בהאפאיירווי ויורט על ידי מטוס F/A-18 באמצעות טיל AIM-120 AMRAAM.",
+      "שר הביטחון דורש חקירה פלילית בעקבות פקודה חריגה שניתנה ברגע האחרון על ידי רה״מ לשעבר נתניהו להיערך לתקיפה באיראן בתוך 72 שעות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Air Defense",
+     "typeHe": "הגנה אווירית ימית",
+     "h": {
+      "en": "Adani CROSSHAIR-N Naval Air Defense System Undergoes Pokhran Trials",
+      "he": "מערכת ההגנה האווירית הימית CROSSHAIR-N של אדאני עוברת ניסויים בפוקראן"
+     },
+     "s": {
+      "en": "The CROSSHAIR-N naval air defense system, developed by Adani, has commenced trials at the Pokhran range, demonstrating 8-missile simultaneous protection capabilities.",
+      "he": "מערכת ההגנה האווירית הימית CROSSHAIR-N, שפותחה על ידי חברת אדאני, החלה בניסויים בשדה הניסויים פוקראן, תוך הצגת יכולות הגנה סימולטניות נגד 8 טילים."
+     },
+     "what": {
+      "en": "The CROSSHAIR-N is designed to provide point defense for naval vessels against aerial threats including drones and cruise missiles. The system features an 8-missile launcher configuration and is undergoing land-based validation of its tracking and interception algorithms before maritime integration.",
+      "he": "מערכת ה-CROSSHAIR-N תוכננה לספק הגנה נקודתית לכלי שיט מפני איומים אוויריים, כולל כטב״מים וטילי שיוט. המערכת כוללת משגר של 8 טילים ועוברת כעת תיקוף יבשתי של אלגוריתמי המעקב והיירוט שלה לפני שילוב ימי."
+     },
+     "figs": {
+      "en": "Capacity: 8 missiles; Trial Location: Pokhran",
+      "he": "קיבולת: 8 טילים; מיקום הניסוי: פוקראן",
+      "val": null,
+      "buyer": "Indian Navy (Potential)",
+      "seller": "Adani Defence & Aerospace",
+      "item": "CROSSHAIR-N Naval Air Defence System"
+     },
+     "why": {
+      "en": "Represents the growing role of India's private sector in developing critical tier-1 naval defense hardware, traditionally reserved for state-owned entities.",
+      "he": "הפרויקט משקף את התפקיד הגובר של המגזר הפרטי בהודו בפיתוח חומרה קריטית להגנה ימית, תחום שהיה שמור מסורתית לגופים ממשלתיים."
+     },
+     "israel": {
+      "en": "Adani has extensive joint ventures with Israeli firms (Elbit, IAI); this system may incorporate Israeli-derived sensor or seeker technology.",
+      "he": "לחברת אדאני מיזמים משותפים נרחבים עם חברות ישראליות (אלביט, תע״א); ייתכן שמערכת זו משלבת טכנולוגיית חיישנים או ביות ממקור ישראלי."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/indias-reported-crosshair-n-naval-air.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.4645,
+      "lng": 77.1919,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__a1",
+       "name_en": "CROSSHAIR-N Naval Air Defence System",
+       "name_he": "CROSSHAIR-N Naval Air Defence System (הגנה אווירית ימית)",
+       "manufacturer": "Adani Defence & Aerospace",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Capacity: 8 missiles; Trial Location: Pokhran",
+       "specs_he": "קיבולת: 8 טילים; מיקום הניסוי: פוקראן"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "STARK Unveils Minerva AI C-UAS for Cost-Optimized Drone Interception",
+      "he": "חברת STARK חושפת את Minerva: מערכת הגנה נגד כטב״מים (C-UAS) מבוססת בינה מלאכותית ליירוט בעלות אופטימלית"
+     },
+     "s": {
+      "en": "German firm STARK has introduced 'Minerva,' an agentic C2 software that automatically selects the most cost-effective effector to neutralize incoming drone threats.",
+      "he": "החברה הגרמנית STARK הציגה את 'Minerva', תוכנת פו״ש סוכנותית הבוחרת אוטומטית את האמצעי המשתלם ביותר לנטרול איומי כטב״ם נכנסים."
+     },
+     "what": {
+      "en": "Minerva is a networked 'system of systems' using a Modular Open Systems Approach (MOSA). It integrates multi-manufacturer sensors (radar, EO, RF) and effectors into a single common operating picture. The AI assesses threat priority and coordinates the response, specifically choosing the lowest-cost effector (e.g., jammer vs. kinetic) for each specific drone class to counter swarm economics.",
+      "he": "Minerva היא 'מערכת של מערכות' מרושתת המשתמשת בארכיטקטורה פתוחה (MOSA). היא משלבת חיישנים (מכ״ם, אופטיקה, RF) ואמצעי תקיפה מיצרנים שונים לתמונת מצב אחת. הבינה המלאכותית מעריכה את עדיפות האיום ומתאמת את התגובה, תוך בחירת האמצעי הזול ביותר (למשל, שיבוש מול יירוט קינטי) לכל סוג כטב״ם כדי להתמודד עם כלכלת הנחילים."
+     },
+     "figs": {
+      "en": "Architecture: MOSA; Software: Minerva Agentic C2",
+      "he": "ארכיטקטורה: MOSA; תוכנה: Minerva Agentic C2",
+      "val": null,
+      "buyer": "None disclosed",
+      "seller": "STARK",
+      "item": "Minerva AI C-UAS Software"
+     },
+     "why": {
+      "en": "Addresses the 'cost-per-kill' asymmetry in modern drone warfare, where expensive missiles are often used against cheap FPV or loitering munitions.",
+      "he": "המערכת נותנת מענה לאסימטריה של 'עלות מול יירוט' בלוחמת הכטב״מים המודרנית, שבה טילים יקרים משמשים לעיתים קרובות נגד רחפני FPV או חימוש משוטט זול."
+     },
+     "israel": {
+      "en": "Directly competes with or complements Israeli C-UAS solutions (e.g., Rafael Drone Dome) in the European market.",
+      "he": "המערכת מתחרה ישירות או משלימה פתרונות הגנה נגד כטב״מים ישראליים (כמו Drone Dome של רפאל) בשוק האירופי."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Germanys-STARK-unveils-AI-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 50.672,
+      "lng": 7.0245,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__a2",
+       "name_en": "Minerva AI C-UAS Software",
+       "name_he": "Minerva AI C-UAS Software (הגנה נגד כטב״מים)",
+       "manufacturer": "STARK",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Architecture: MOSA; Software: Minerva Agentic C2",
+       "specs_he": "ארכיטקטורה: MOSA; תוכנה: Minerva Agentic C2"
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "EW/Avionics",
+     "typeHe": "לוחמה אלקטרונית/אויוניקה",
+     "h": {
+      "en": "DRDO Initiates Feasibility Study for Fighter-Integrated Missile Approach Warning Systems",
+      "he": "DRDO יוזם בדיקת היתכנות לשילוב מערכות התרעת התקרבות טילים (MAWS) במטוסי קרב"
+     },
+     "s": {
+      "en": "India's DRDO has issued a tender for a 450-day feasibility study to integrate advanced IR/UV Missile Approach Warning Systems (MAWS) into fighter platforms.",
+      "he": "ארגון ה-DRDO ההודי פרסם מכרז לבדיקת היתכנות בת 450 יום לשילוב מערכות התרעת התקרבות טילים (MAWS) מתקדמות מבוססות IR/UV במטוסי קרב."
+     },
+     "what": {
+      "en": "The study (Tender 2026_DRDO_803906_1) by the Instruments Research and Development Establishment (IRDE) explores 360-degree sensor coverage to detect incoming missiles via infrared and ultraviolet signatures. The project includes a fixed EMD of ₹11.47 lakh and aims to enhance survivability against beyond-visual-range (BVR) threats.",
+      "he": "המחקר (מכרז 2026_DRDO_803906_1) של המכון למחקר ופיתוח מכשירים (IRDE) בוחן כיסוי חיישנים של 360 מעלות לזיהוי טילים נכנסים באמצעות חתימות אינפרא-אדום ואולטרה-סגול. הפרויקט כולל פיקדון של 11.47 לאק רופי ונועד לשפר את שרידות המטוסים מול איומים מעבר לטווח הראייה (BVR)."
+     },
+     "figs": {
+      "en": "Study Duration: 450 days; EMD: ₹11.47 lakh; Proposals Due: Jan 11, 2027",
+      "he": "משך המחקר: 450 יום; פיקדון: 11.47 לאק רופי; הגשת הצעות עד: 11 בינואר 2027",
+      "val": null,
+      "buyer": "DRDO IRDE",
+      "seller": "TBD",
+      "item": "MAWS Feasibility Study"
+     },
+     "why": {
+      "en": "Enhancing passive defense suites is critical for maintaining fighter relevance in high-threat environments where active radar may be jammed or detected.",
+      "he": "שדרוג חליפות ההגנה הפסיביות הוא קריטי לשמירה על רלוונטיות מטוסי הקרב בסביבות מאוימות, שבהן מכ״ם פעיל עלול להיות משובש או מזוהה."
+     },
+     "israel": {
+      "en": "Elbit Systems is a global leader in MAWS technology (e.g., PAWS family); this tender represents a potential partnership or competitive requirement in the Indian market.",
+      "he": "אלביט מערכות היא מובילה עולמית בטכנולוגיית MAWS (למשל משפחת PAWS); מכרז זה מייצג פוטנציאל לשותפות או דרישה תחרותית בשוק ההודי."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-maws-fighter-aircraft-integration-feasibility-study"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/CH-53_-_Front_MAWS_Sensor_Balikatan_2016-scaled.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.4867,
+      "lng": 77.4162,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__a3",
+       "name_en": "MAWS Feasibility Study",
+       "name_he": "MAWS Feasibility Study (לוחמה אלקטרונית/אויוניקה)",
+       "manufacturer": "TBD",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Study Duration: 450 days; EMD: ₹11.47 lakh; Proposals Due: Jan 11, 2027",
+       "specs_he": "משך המחקר: 450 יום; פיקדון: 11.47 לאק רופי; הגשת הצעות עד: 11 בינואר 2027"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Space Warfare",
+     "typeHe": "לוחמת חלל",
+     "h": {
+      "en": "Israel Accelerates Expansion of Military Space Capabilities Following Conflict with Iran",
+      "he": "ישראל מאיצה את הרחבת יכולות החלל הצבאיות בעקבות העימות עם איראן."
+     },
+     "s": {
+      "en": "The Israeli Ministry of Defense is prioritizing the expansion of orbital reconnaissance and defense systems to counter evolving long-range threats identified during the recent war.",
+      "he": "משרד הביטחון מתעדף את הרחבת מערכות הסיור וההגנה המסלוליות כדי להתמודד עם איומים ארוכי-טווח שזוהו במהלך המלחמה האחרונה."
+     },
+     "what": {
+      "en": "Based on operational experiences from the conflict with Iran, Israel is investing in enhanced satellite-based intelligence, surveillance, and reconnaissance (ISR) and space-based missile defense integration. The focus includes increasing the revisit rate of imaging satellites and hardening space assets against electronic and kinetic interference.",
+      "he": "בהתבסס על לקחים מבצעיים מהעימות עם איראן, ישראל משקיעה במודיעין, איסוף וסיור (ISR) מבוסס לוויין משופר ובשילוב הגנה מפני טילים מהחלל. המיקוד כולל הגדלת קצב הביקור החוזר של לווייני צילום ומיגון נכסי חלל מפני הפרעות אלקטרוניות וקינטיות."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": null,
+      "buyer": "Israel MoD",
+      "seller": "Israeli Defense Industry (IAI/Rafael)",
+      "item": "Military Space Systems"
+     },
+     "why": {
+      "en": "The move signals Israel's transition toward a multi-domain defense strategy where space is treated as a primary operational theater for early warning and strategic depth.",
+      "he": "המהלך מסמן את המעבר של ישראל לאסטרטגיית הגנה רב-ממדית, שבה החלל נתפס כזירה מבצעית מרכזית להתרעה מוקדמת ולעומק אסטרטגי."
+     },
+     "israel": {
+      "en": "Directly involves IAI and other Israeli space tech firms in developing next-generation Ofek and Arrow-integrated space assets.",
+      "he": "המהלך מערב ישירות את התעשייה האווירית וחברות טכנולוגיית חלל ישראליות אחרות בפיתוח הדור הבא של לווייני 'אופק' ונכסי חלל משולבי 'חץ'."
+     },
+     "src": [
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77913/israel-ruestet-fuer-krieg-weltraum"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://esut.de/wp-content/uploads/2026/08/Israels-neue-Raketenabwehr-zielt-auf-den-Weltraum-300x167.jpg",
+     "photo_outlet": "ESUT",
+     "geo": {
+      "lat": 31.7869,
+      "lng": 34.8341,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__b1",
+       "name_en": "Military Space Systems",
+       "name_he": "Military Space Systems (לוחמת חלל)",
+       "manufacturer": "Israeli Defense Industry (IAI/Rafael)",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "India-France Rafale Deal Nears Finalization with 96-Unit Hyderabad Assembly Line",
+      "he": "עסקת הרפאל בין הודו לצרפת לקראת סיכום: קו ייצור ל-96 מטוסים יוקם בהיידראבאד."
+     },
+     "s": {
+      "en": "India and France are finalizing a deal for 96 Rafale fighters to be manufactured domestically in Hyderabad under the 'Make in India' initiative.",
+      "he": "הודו וצרפת נמצאות בשלבי סיכום סופיים של עסקת 96 מטוסי קרב מסוג רפאל, שייוצרו בהודו (בהיידראבאד) במסגרת יוזמת 'Make in India'."
+     },
+     "what": {
+      "en": "The agreement involves the establishment of a full assembly line in Hyderabad to produce 96 Rafale multirole fighters. This follows previous direct purchases and aims to bolster the Indian Air Force's squadron strength while ensuring technology transfer and local industrial growth.",
+      "he": "ההסכם כולל הקמת קו הרכבה מלא בהיידראבאד לייצור 96 מטוסי קרב רב-משימתיים מסוג רפאל. המהלך מגיע בהמשך לרכישות ישירות קודמות ונועד לחזק את מצבת הטייסות של חיל האוויר ההודי תוך הבטחת העברת טכנולוגיה וצמיחה תעשייתית מקומית."
+     },
+     "figs": {
+      "en": "Quantity: 96 fighters; Location: Hyderabad, India",
+      "he": "כמות: 96 מטוסי קרב; מיקום: היידראבאד, הודו",
+      "val": null,
+      "buyer": "Indian Air Force",
+      "seller": "Dassault Aviation / Indian Partners",
+      "item": "Rafale Multirole Fighter"
+     },
+     "why": {
+      "en": "This deal cements France as India's primary strategic aerospace partner and significantly reduces India's reliance on Russian aviation technology.",
+      "he": "עסקה זו מקבעת את מעמדה של צרפת כשותפה האסטרטגית המרכזית של הודו בתחום התעופה והחלל, ומפחיתה משמעותית את התלות ההודית בטכנולוגיה תעופתית רוסית."
+     },
+     "israel": {
+      "en": "Israeli defense firms (Elbit, Rafael) often provide sub-systems (EW, pods, missiles) for Indian Rafales; a local production line increases integration opportunities.",
+      "he": "חברות ביטחוניות ישראליות (אלביט, רפאל) מספקות לעיתים קרובות תתי-מערכות (לוחמה אלקטרונית, פודים, טילים) למטוסי הרפאל ההודיים; קו ייצור מקומי מגדיל את הזדמנויות השילוב."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.4637,
+      "lng": 77.1143,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__b2",
+       "name_en": "Rafale Multirole Fighter",
+       "name_he": "Rafale Multirole Fighter (מטוס קרב)",
+       "manufacturer": "Dassault Aviation / Indian Partners",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Quantity: 96 fighters; Location: Hyderabad, India",
+       "specs_he": "כמות: 96 מטוסי קרב; מיקום: היידראבאד, הודו"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "6th-Gen Fighter",
+     "typeHe": "מטוס קרב דור שישי",
+     "h": {
+      "en": "Germany's Post-SCAF Fighter Strategy Fragmented Amid Industrial and Political Divide",
+      "he": "אסטרטגיית מטוסי הקרב של גרמניה לאחר הפרישה מ-SCAF נותרה מפוצלת בשל מחלוקות פוליטיות ותעשייתיות."
+     },
+     "s": {
+      "en": "Following Germany's June 2026 exit from the SCAF program with France and Spain, Berlin remains undecided on a partner or architecture for its Eurofighter successor due to internal friction between the Chancellery, MoD, and Airbus.",
+      "he": "בעקבות פרישת גרמניה מתוכנית SCAF ביוני 2026, ברלין טרם הכריעה לגבי שותפה או ארכיטקטורה ליורש של היורופייטר, בשל חילוקי דעות בין לשכת הקנצלר, משרד ההגנה וחברת איירבוס."
+     },
+     "what": {
+      "en": "The collapse of Franco-German cooperation on SCAF (9 June 2026) was driven by disputes over design authority and technology access. While France has pivoted to its national ACF program and secured an agreement (21 October 2026) with the UAE for Rafale F5 components (engines, conformal tanks, and laser pods), Germany's leadership is split. Chancellor Merz, Minister Pistorius, and Airbus representatives are advocating for different industrial paths for a successor required by 2040.",
+      "he": "קריסת שיתוף הפעולה הצרפתי-גרמני בתוכנית SCAF (9 ביוני 2026) נבעה ממחלוקות על סמכויות תכנון וגישה לטכנולוגיה. בעוד צרפת עברה לתוכנית ה-ACF הלאומית וחתמה על הסכם (21 באוקטובר 2026) עם איחוד האמירויות לרכיבי Rafale F5 (מנועים, מכלי דלק תואמים וציוני לייזר), ההנהגה הגרמנית חלוקה. הקנצלר מרץ, השר פיסטוריוס ונציגי איירבוס מקדמים נתיבים תעשייתיים שונים ליורש המתוכנן לשנת 2040."
+     },
+     "figs": {
+      "en": "Successor required by: 2040; SCAF Exit Date: June 9, 2026; UAE-France Agreement: Oct 21, 2026",
+      "he": "דרישה למחליף עד: 2040; תאריך פרישה מ-SCAF: 9 ביוני 2026; הסכם צרפת-איחוד האמירויות: 21 באוקטובר 2026",
+      "val": null,
+      "buyer": "Germany",
+      "seller": "TBD",
+      "item": "Next-Generation Fighter"
+     },
+     "why": {
+      "en": "The fragmentation of European 6th-generation fighter efforts increases the likelihood of competing platforms (ACF vs. potential German-led or UK-led initiatives), impacting NATO interoperability and industrial scale.",
+      "he": "הפיצול במאמצי הדור השישי באירופה מגביר את הסבירות לפלטפורמות מתחרות (ACF מול יוזמות בהובלת גרמניה או בריטניה), מה שמשפיע על יכולת הפעולה המשותפת בנאט״ו ועל קנה המידה התעשייתי."
+     },
+     "israel": {
+      "en": "Germany's shift in fighter procurement and industrial alliances directly affects Israeli defense exports to Germany, particularly in sensors and EW systems integrated into European platforms.",
+      "he": "השינוי ברכש מטוסי הקרב ובבריתות התעשייתיות של גרמניה משפיע ישירות על הייצוא הביטחוני הישראלי לגרמניה, במיוחד בתחומי החיישנים ומערכות הלוחמה האלקטרונית המשולבות בפלטפורמות אירופיות."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/26/germany-eurofighter-successor-merz-pistorius-airbus"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2020/07/Tempest-3D.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 50.6907,
+      "lng": 7.2883,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__b3",
+       "name_en": "Next-Generation Fighter",
+       "name_he": "Next-Generation Fighter (מטוס קרב דור שישי)",
+       "manufacturer": "TBD",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Successor required by: 2040; SCAF Exit Date: June 9, 2026; UAE-France Agreement: Oct 21, 2026",
+       "specs_he": "דרישה למחליף עד: 2040; תאריך פרישה מ-SCAF: 9 ביוני 2026; הסכם צרפת-איחוד האמירויות: 21 באוקטובר 2026"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Propulsion",
+     "typeHe": "הנעה",
+     "h": {
+      "en": "Reliance and Rolls-Royce Propose Major Fighter Engine Manufacturing Complex in Andhra Pradesh",
+      "he": "Reliance ו-Rolls-Royce מציעות להקים קומפלקס ענק לייצור מנועי סילון באנדרה פרדש."
+     },
+     "s": {
+      "en": "Reliance has proposed a strategic partnership with Rolls-Royce to establish a manufacturing hub for advanced fighter jet engines in Andhra Pradesh.",
+      "he": "חברת Reliance הציעה שותפות אסטרטגית עם Rolls-Royce להקמת מרכז ייצור למנועי סילון מתקדמים למטוסי קרב במדינת אנדרה פרדש."
+     },
+     "what": {
+      "en": "The proposal aims to create a domestic manufacturing ecosystem for high-thrust turbofan engines, potentially supporting India's AMCA and Tejas Mk2 programs. The complex would focus on full-cycle production, from component forging to final assembly and testing, leveraging Rolls-Royce's technology transfer.",
+      "he": "ההצעה שואפת ליצור מערכת אקולוגית לייצור מקומי של מנועי טורבו-מניפה בעלי דחף גבוה, שעשויים לתמוך בתוכניות ה-AMCA והטג'אס Mk2 של הודו. הקומפלקס יתמקד בייצור במחזור מלא, מחישול רכיבים ועד הרכבה סופית ובדיקות, תוך ניצול העברת טכנולוגיה מ-Rolls-Royce."
+     },
+     "figs": {
+      "en": "Location: Andhra Pradesh, India; Partners: Reliance, Rolls-Royce",
+      "he": "מיקום: אנדרה פרדש, הודו; שותפים: Reliance, Rolls-Royce",
+      "val": null,
+      "buyer": "Indian MoD (Potential)",
+      "seller": "Reliance / Rolls-Royce JV",
+      "item": "Fighter Jet Engine Manufacturing Complex"
+     },
+     "why": {
+      "en": "Engine technology remains the final frontier for India's aerospace self-reliance (Atmanirbhar Bharat); this complex could bypass decades of delays in indigenous engine development.",
+      "he": "טכנולוגיית מנועים נותרה החסם האחרון לעצמאות התעופה והחלל של הודו; קומפלקס זה עשוי לעקוף עשורים של עיכובים בפיתוח מנועים מקומיים."
+     },
+     "israel": {
+      "en": "Israel's Bet Shemesh Engines and others could find supply chain opportunities or face competition from this massive new industrial hub.",
+      "he": "חברת מנועי בית שמש וחברות ישראליות אחרות עשויות למצוא הזדמנויות בשרשרת האספקה או להתמודד עם תחרות מצד מרכז תעשייתי ענק זה."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/reliance-proposes-major-fighter-jet.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.7505,
+      "lng": 77.3539,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__b4",
+       "name_en": "Fighter Jet Engine Manufacturing Complex",
+       "name_he": "Fighter Jet Engine Manufacturing Complex (הנעה)",
+       "manufacturer": "Reliance / Rolls-Royce JV",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Location: Andhra Pradesh, India; Partners: Reliance, Rolls-Royce",
+       "specs_he": "מיקום: אנדרה פרדש, הודו; שותפים: Reliance, Rolls-Royce"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Strategic Command",
+     "typeHe": "פיקוד אסטרטגי",
+     "h": {
+      "en": "Israeli Defense Minister Requests Probe into Netanyahu's Last-Minute Iran Strike Order",
+      "he": "שר הביטחון ליברמן דורש חקירה פלילית נגד נתניהו בשל פקודה לתקיפה באיראן ערב חילופי הממשלה."
+     },
+     "s": {
+      "en": "Defense Minister Liberman alleges former PM Netanyahu ordered a strike on Iran within 72 hours on Dec 9, bypassing the security cabinet. The military reportedly refused the order, citing a lack of diplomatic and operational readiness.",
+      "he": "שר הביטחון ליברמן טוען כי רה״מ לשעבר נתניהו הורה ב-9 בדצמבר להיערך לתקיפה באיראן בתוך 72 שעות, ללא אישור הקבינט. הצבא סירב לפקודה בטענה לחוסר מוכנות מדינית ומבצעית."
+     },
+     "what": {
+      "en": "Defense Minister Avigdor Liberman has requested Attorney General Gali Baharav-Miara to open a criminal investigation into an order issued by Benjamin Netanyahu on December 9, 2026. The order directed the IDF to prepare for an offensive against Iran within three days, allegedly without the required approval from the government or the security cabinet as mandated by Israel's Basic Law. On December 10, military leadership informed Netanyahu that the timeline was unfeasible and required coordination with the United States. Liberman, who took office on December 11, stated he instructed IDF Chief Lt. Gen. Eyal Zamir that the directive ran counter to strategic interests and could have endangered hundreds of soldiers.",
+      "he": "שר הביטחון אביגדור ליברמן ביקש מהיועצת המשפטית לממשלה, גלי בהרב-מיארה, לפתוח בחקירה פלילית בנוגע לפקודה שהוציא בנימין נתניהו ב-9 בדצמבר 2026. הפקודה הנחתה את צה״ל להיערך למתקפה נגד איראן בתוך שלושה ימים, לכאורה ללא האישור הנדרש מהממשלה או מהקבינט המדיני-ביטחוני כפי שמתחייב מחוק יסוד: הממשלה. ב-10 בדצמבר הודיעה הנהגת הצבא לנתניהו כי לוח הזמנים אינו בר-ביצוע ודורש תיאום עם ארה״ב. ליברמן, שנכנס לתפקידו ב-11 בדצמבר, הצהיר כי הנחה את הרמטכ״ל אייל זמיר שההנחיה מנוגדת לאינטרסים האסטרטגיים ועלולה הייתה לסכן מאות חיילים."
+     },
+     "figs": {
+      "en": "Order Date: 2026-12-09; Execution Window: 72 hours; Legal Basis: Israel's Basic Law on Government.",
+      "he": "תאריך הפקודה: 2026-12-09; חלון ביצוע: 72 שעות; בסיס משפטי: חוק יסוד: הממשלה.",
+      "val": null,
+      "buyer": null,
+      "seller": null,
+      "item": "Iran Strike Readiness"
+     },
+     "why": {
+      "en": "Highlights a major internal conflict regarding the legal authority to initiate high-stakes regional conflict and the military's role in vetting political directives for operational feasibility.",
+      "he": "הפרשה מדגישה עימות פנימי חריף בנוגע לסמכות החוקית לפתיחה בעימות אזורי בעל סיכון גבוה, ותפקיד הצבא בבחינת היתכנות מבצעית של הנחיות הדרג המדיני."
+     },
+     "israel": {
+      "en": "Directly concerns the highest levels of Israeli national security decision-making and the operational readiness of the IDF for long-range strike missions.",
+      "he": "הנושא נוגע ישירות לדרגים הגבוהים ביותר של קבלת החלטות בביטחון הלאומי של ישראל ולמוכנות המבצעית של צה״ל למשימות תקיפה ארוכות טווח."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/25/israels-defense-minister-seeks-criminal-probe-of-netanyahus-iran-strike-order"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/israel-defense-minister-missile.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 31.7156,
+      "lng": 34.7004,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__c2",
+       "name_en": "Iran Strike Readiness",
+       "name_he": "Iran Strike Readiness (פיקוד אסטרטגי)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Order Date: 2026-12-09; Execution Window: 72 hours; Legal Basis: Israel's Basic Law on Government.",
+       "specs_he": "תאריך הפקודה: 2026-12-09; חלון ביצוע: 72 שעות; בסיס משפטי: חוק יסוד: הממשלה."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Artillery Ammunition",
+     "typeHe": "תחמושת ארטילרית",
+     "h": {
+      "en": "Poland Explores Procurement of Indian 155mm Artillery Ammunition",
+      "he": "פולין בוחנת רכש תחמושת ארטילרית 155 מ״מ מהודו."
+     },
+     "s": {
+      "en": "Poland is evaluating Indian-made 155mm shells as part of a broader effort to strengthen defense industrial cooperation between the two nations.",
+      "he": "פולין בוחנת רכישת פגזי 155 מ״מ מתוצרת הודו כחלק ממאמץ רחב יותר לחיזוק שיתוף הפעולה התעשייתי-ביטחוני בין המדינות."
+     },
+     "figs": {
+      "en": "Ammunition Caliber: 155mm.",
+      "he": "קליבר תחמושת: 155 מ״מ.",
+      "val": null,
+      "buyer": "Poland",
+      "seller": "India",
+      "item": "155mm Artillery Ammunition"
+     },
+     "why": {
+      "en": "Reflects Poland's strategy to diversify its ammunition supply chains amid ongoing regional security challenges.",
+      "he": "מהלך זה משקף את האסטרטגיה של פולין לגוון את שרשראות האספקה של תחמושת על רקע האתגרים הביטחוניים האזוריים."
+     },
+     "israel": {
+      "en": "India's emergence as a global exporter of heavy artillery ammunition competes with Israeli defense firms in the European market.",
+      "he": "עלייתה של הודו כיצואנית עולמית של תחמושת ארטילרית כבדה מהווה תחרות לחברות ביטחוניות ישראליות בשוק האירופי."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/poland-eyes-indian-155-mm-artillery.html"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 52.0446,
+      "lng": 20.9411,
+      "label_en": "Poland (Warsaw / Armament Agency)",
+      "label_he": "פולין (ורשה / סוכנות החימוש)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__c3",
+       "name_en": "155mm Artillery Ammunition",
+       "name_he": "155mm Artillery Ammunition (תחמושת ארטילרית)",
+       "manufacturer": "India",
+       "country": "PL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Ammunition Caliber: 155mm.",
+       "specs_he": "קליבר תחמושת: 155 מ״מ."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CA",
+     "countryHe": "קנדה",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "Canada Christens HMCS Preserver, the Largest Naval Vessel Ever Built in the Country",
+      "he": "קנדה חנכה את HMCS Preserver, כלי השיט הצבאי הגדול ביותר שנבנה במדינה"
+     },
+     "s": {
+      "en": "Seaspan Shipyards named the second Joint Support Ship (JSS), a 173.7-meter auxiliary oiler replenishment vessel. The ship is expected to be fully operational by 2029, restoring Canada's independent at-sea resupply capability.",
+      "he": "מספנות Seaspan חנכו את ספינת הסיוע המשותפת (JSS) השנייה, כלי שיט באורך 173.7 מטרים לאספקה ותדלוק. הספינה צפויה להפוך למבצעית מלאה עד 2029 ולהשיב לקנדה יכולת אספקה עצמאית בלב ים."
+     },
+     "what": {
+      "en": "The future HMCS Preserver was christened at Vancouver Shipyards as the second of two Protecteur-class Joint Support Ships. At 173.7 meters, it is the longest naval vessel ever built in Canada. The ship is designed to provide fuel, food, ammunition, and medical supplies to warships at sea, and can carry up to two maritime helicopters. It will also provide limited combat support. Preserver will be based in Halifax with the Atlantic Fleet, while its sister ship, HMCS Protecteur, will be based in Esquimalt on the Pacific coast.",
+      "he": "הספינה העתידית HMCS Preserver נחנכה במספנות ונקובר כספינה השנייה מתוך שתי ספינות סיוע משותפות (JSS) מסדרת Protecteur. באורך 173.7 מטרים, זהו כלי השיט הצבאי הארוך ביותר שנבנה אי פעם בקנדה. הספינה תוכננה לספק דלק, מזון, תחמושת וציוד רפואי לספינות מלחמה בלב ים, והיא יכולה לשאת עד שני מסוקים ימיים. היא תספק גם תמיכה קרבית מוגבלת. ה-Preserver תוצב בהליפקס עם הצי האטלנטי, בעוד אחותה, HMCS Protecteur, תוצב באסקווימלט בחוף השקט."
+     },
+     "figs": {
+      "en": "Length: 173.7 meters; Operational Date: 2029; Capacity: 2 maritime helicopters; Class: Protecteur-class JSS.",
+      "he": "אורך: 173.7 מטרים; תאריך מבצעיות: 2029; קיבולת: 2 מסוקים ימיים; סדרה: Protecteur-class JSS.",
+      "val": null,
+      "buyer": "Royal Canadian Navy",
+      "seller": "Seaspan Shipyards",
+      "item": "HMCS Preserver (Joint Support Ship)"
+     },
+     "why": {
+      "en": "Restores a critical sovereign capability for the Royal Canadian Navy, which has relied on leased commercial vessels for at-sea replenishment since the retirement of its previous supply ships.",
+      "he": "משיב יכולת ריבונית קריטית לצי המלכותי הקנדי, שהסתמך על כלי שיט אזרחיים חכורים לאספקה בלב ים מאז פרישת ספינות האספקה הקודמות שלו."
+     },
+     "israel": {
+      "en": "Relevant for monitoring global trends in naval logistics and the construction of large-scale auxiliary vessels for blue-water operations.",
+      "he": "רלוונטי למעקב אחר מגמות עולמיות בלוגיסטיקה ימית ובניית כלי שיט עזר רחבי היקף למבצעים בלב ים."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/canada-names-second-new-navy-supply-ship-preserver"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/seaspan-christens-hmcs-preserver-canadas-longest-warship-as-joint-support-ship-programme-nears-end"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/PhotoSeaspan.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 32.3058,
+      "lng": 34.6507,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__d1",
+       "name_en": "HMCS Preserver (Joint Support Ship)",
+       "name_he": "HMCS Preserver (Joint Support Ship) (לוגיסטיקה ימית)",
+       "manufacturer": "Seaspan Shipyards",
+       "country": "CA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Length: 173.7 meters; Operational Date: 2029; Capacity: 2 maritime helicopters; Class: Protecteur-class JSS.",
+       "specs_he": "אורך: 173.7 מטרים; תאריך מבצעיות: 2029; קיבולת: 2 מסוקים ימיים; סדרה: Protecteur-class JSS."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Nuclear Propulsion",
+     "typeHe": "הנעה גרעינית",
+     "h": {
+      "en": "India Develops 190 MW CLWR-B2 Nuclear Reactor for Next-Gen SSN and SSBN Submarines",
+      "he": "הודו מפתחת כור גרעיני CLWR-B2 בהספק 190 מגה-ואט עבור צוללות התקיפה והטילים מהדור הבא"
+     },
+     "s": {
+      "en": "The new CLWR-B2 reactor will power the 10,000-tonne Project-77 attack submarines and 13,000-tonne S-5 ballistic missile submarines. The 190 MW design offers a significant upgrade over the 83 MW thermal reactors used in the Arihant-class.",
+      "he": "הכור החדש CLWR-B2 יניע את צוללות התקיפה מפרויקט 77 (10,000 טון) וצוללות הטילים הבליסטיים S-5 (13,000 טון). התכנון בהספק 190 מגה-ואט מהווה שדרוג משמעותי לעומת כורי ה-83 מגה-ואט של סדרת אריהאנט."
+     },
+     "what": {
+      "en": "India is developing the CLWR-B2 naval nuclear reactor, designed to generate approximately 190 megawatts of electrical power, comparable to the reactors used in the Russian Akula-class. The reactor will be configured in two variants: one for the Project-77 nuclear-powered attack submarine (SSN), which displaces 10,000 tonnes and requires high-speed agility, and another for the S-5 ballistic missile submarine (SSBN), a 13,000-tonne vessel prioritized for long-term deterrent patrols. The design is reportedly scalable up to 220 MW for future requirements.",
+      "he": "הודו מפתחת את הכור הגרעיני הימי CLWR-B2, המתוכנן לייצר כ-190 מגה-ואט של חשמל, הספק הדומה לכורים המשמשים את צוללות ה-Akula הרוסיות. הכור יוגדר בשתי תצורות: אחת עבור צוללת התקיפה הגרעינית (SSN) מפרויקט 77, בעלת הדחק של 10,000 טון הדורשת מהירות ותמרון גבוהים, והשנייה עבור צוללת הטילים הבליסטיים (SSBN) מדגם S-5, כלי שיט של 13,000 טון המיועד לסיורי הרתעה ארוכים. התכנון ניתן להרחבה עד ל-220 מגה-ואט עבור דרישות עתידיות."
+     },
+     "figs": {
+      "en": "Reactor Power: 190 MW (scalable to 220 MW); Project-77 Displacement: 10,000 tonnes; S-5 Displacement: 13,000 tonnes; Previous Reactor: 83 MW thermal.",
+      "he": "הספק כור: 190 מגה-ואט (ניתן להרחבה ל-220); הדחק פרויקט 77: 10,000 טון; הדחק S-5: 13,000 טון; כור קודם: 83 מגה-ואט תרמי.",
+      "val": null,
+      "buyer": "Indian Navy",
+      "seller": "Indian Indigenous Development",
+      "item": "CLWR-B2 Naval Nuclear Reactor"
+     },
+     "why": {
+      "en": "This development represents a major leap in India's naval power projection, moving from small-scale nuclear propulsion to high-performance reactors capable of powering large, modern attack and deterrent fleets.",
+      "he": "פיתוח זה מייצג זינוק משמעותי בהקרנת הכוח הימית של הודו, במעבר מהנעה גרעינית בקנה מידה קטן לכורים בעלי ביצועים גבוהים המסוגלים להניע ציי תקיפה והרתעה מודרניים וגדולים."
+     },
+     "israel": {
+      "en": "India is a key strategic partner for Israel; advancements in its blue-water navy capabilities influence the regional balance of power in the Indian Ocean, a critical maritime route for Israeli trade.",
+      "he": "הודו היא שותפה אסטרטגית מרכזית של ישראל; התקדמות ביכולות הצי שלה משפיעה על מאזן הכוחות באוקיינוס ההודי, נתיב ימי קריטי לסחר הישראלי."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/india-plans-different-reactor-configurations-for-ssn-and-ssbn"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/25f4dd2e-dafd-49b5-8d7b-aee24c2f9150.png",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.7404,
+      "lng": 76.9939,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__d2",
+       "name_en": "CLWR-B2 Naval Nuclear Reactor",
+       "name_he": "CLWR-B2 Naval Nuclear Reactor (הנעה גרעינית)",
+       "manufacturer": "Indian Indigenous Development",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Reactor Power: 190 MW (scalable to 220 MW); Project-77 Displacement: 10,000 tonnes; S-5 Displacement: 13,000 tonnes; Previous Reactor: 83 MW thermal.",
+       "specs_he": "הספק כור: 190 מגה-ואט (ניתן להרחבה ל-220); הדחק פרויקט 77: 10,000 טון; הדחק S-5: 13,000 טון; כור קודם: 83 מגה-ואט תרמי."
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Unmanned Systems",
+     "typeHe": "מערכות בלתי מאוישות",
+     "h": {
+      "en": "HII Achieves Record 750 REMUS UUV Deliveries; Secures US Navy Contract for 10 ROMULUS USVs",
+      "he": "שיא של 750 מסירות כטב״מים תת-ימיים מסדרת REMUS; חוזה ל-10 כלי שיט בלתי מאוישים ROMULUS לצי ארה״ב"
+     },
+     "s": {
+      "en": "HII expanded its unmanned systems facilities in 2026, delivering over 750 REMUS units to 30 countries. Recent milestones include a US Navy contract for 10 ROMULUS Medium USVs and increasing Lionfish UUV orders to 175 units.",
+      "he": "חברת HII הרחיבה את מתקני המערכות הבלתי מאוישות שלה ב-2026, עם מסירה של מעל 750 יחידות REMUS ל-30 מדינות. ציוני דרך אחרונים כוללים חוזה ל-10 כלי שיט בלתי מאוישים ROMULUS והגדלת הזמנות ה-Lionfish ל-175 יחידות."
+     },
+     "what": {
+      "en": "HII's Unmanned Systems business group reported a record year in 2026, surpassing 750 deliveries of the REMUS autonomous underwater vehicle (AUV) to more than 30 countries, including 14 NATO members. Key achievements include a new U.S. Navy contract for 10 ROMULUS uncrewed surface vessels (USVs) under the Medium Unmanned Surface Vessel (MUSV) program. Additionally, the company expanded its Lionfish small UUV order book to 175 units and demonstrated the 'Sea Launcher' system for recovering REMUS vehicles at sea. HII also doubled the size of its Portchester facility to support international sustainment.",
+      "he": "חטיבת המערכות הבלתי מאוישות של HII דיווחה על שנת שיא ב-2026, עם חציית רף 750 המסירות של הכטב״ם התת-ימי (AUV) מסדרת REMUS ליותר מ-30 מדינות, כולל 14 חברות בנאט״ו. הישגים מרכזיים כוללים חוזה חדש של הצי האמריקאי ל-10 כלי שיט בלתי מאוישים (USV) מסוג ROMULUS במסגרת תוכנית ה-MUSV. בנוסף, החברה הגדילה את צבר ההזמנות של ה-Lionfish (UUV קטן) ל-175 יחידות והציגה את מערכת ה-'Sea Launcher' להחזרת כלי REMUS מהים. HII גם הכפילה את גודל המתקן שלה בפורטצ'סטר לתמיכה בלקוחות בינלאומיים."
+     },
+     "figs": {
+      "en": "REMUS Deliveries: 750+; ROMULUS USV Qty: 10; Lionfish UUV Qty: 175; NATO Customers: 14.",
+      "he": "מסירות REMUS: מעל 750; כמות ROMULUS USV: 10; כמות Lionfish UUV: 175; לקוחות נאט״ו: 14.",
+      "val": null,
+      "buyer": "US Navy, International Partners",
+      "seller": "HII (Huntington Ingalls Industries)",
+      "item": "REMUS, ROMULUS, Lionfish Unmanned Systems"
+     },
+     "why": {
+      "en": "Demonstrates the rapid scaling of autonomous maritime systems and their integration into standard naval operations for both surface and sub-surface domains.",
+      "he": "מדגים את ההתרחבות המהירה של מערכות ימיות אוטונומיות ושילובן בפעילות ימית סטנדרטית הן בממד העילי והן בתת-ימי."
+     },
+     "israel": {
+      "en": "The proliferation of REMUS and Lionfish UUVs among NATO allies and the US Navy reflects the growing importance of seabed warfare and mine countermeasures, areas where Israel also maintains significant interest.",
+      "he": "תפוצת ה-REMUS וה-Lionfish בקרב בעלות ברית בנאט״ו וצי ארה״ב משקפת את החשיבות הגוברת של לוחמה בקרקעית הים ונטרול מוקשים, תחומים שבהם גם לישראל עניין רב."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/01/featured-REMUS-300-IN-WATER_gray-1024x576-1.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 38.6838,
+      "lng": -76.962,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1000__d3",
+       "name_en": "REMUS, ROMULUS, Lionfish Unmanned Systems",
+       "name_he": "REMUS, ROMULUS, Lionfish Unmanned Systems (מערכות בלתי מאוישות)",
+       "manufacturer": "HII (Huntington Ingalls Industries)",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "REMUS Deliveries: 750+; ROMULUS USV Qty: 10; Lionfish UUV Qty: 175; NATO Customers: 14.",
+       "specs_he": "מסירות REMUS: מעל 750; כמות ROMULUS USV: 10; כמות Lionfish UUV: 175; לקוחות נאט״ו: 14."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-26-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Germanys-STARK-unveils-AI-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Germany’s STARK unveils AI counter-drone system that matches each threat with the cheapest way to stop it",
+     "caption_he": "חברת STARK חושפת את Minerva: מערכת הגנה נגד כטב״מים (C-UAS) מבוססת בינה מלאכותית ליירוט בעלות אופטימלית",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Digital interface visualization of the Minerva C-UAS system",
+     "context_reason": "The image displays a tactical software interface labeled with the system name 'Minerva' and 'STARK', directly illustrating the C2 software's function of selecting effectors for drone interception.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-26-1000/A2.jpg"
+    },
+    "A3": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/CH-53_-_Front_MAWS_Sensor_Balikatan_2016-scaled.jpg",
+     "outlet": "IDRW",
+     "caption_en": "DRDO’s IRDE Seeks Feasibility Report for Aircraft MAWS",
+     "caption_he": "DRDO יוזם בדיקת היתכנות לשילוב מערכות התרעת התקרבות טילים (MAWS) במטוסי קרב",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Missile Approach Warning System (MAWS) sensor mounted on an aircraft",
+     "context_reason": "The image directly depicts a Missile Approach Warning System (MAWS) sensor, which is the specific technology discussed in the article regarding DRDO's feasibility study.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-26-1000/A3.jpg"
+    },
+    "B1": {
+     "url": "https://esut.de/wp-content/uploads/2026/08/Israels-neue-Raketenabwehr-zielt-auf-den-Weltraum-300x167.jpg",
+     "outlet": "ESUT",
+     "caption_en": "Für die Raketenabwehr wäre der Eingriff in der Startphase am sinnvollsten, was allerdings in vielen Fällen neue Systeme und eine Stationierungen beispielsweise im Weltraum erfordern würde. (Bild: KI-generiert by Nano Banana 2)",
+     "caption_he": "ישראל מאיצה את הרחבת יכולות החלל הצבאיות בעקבות העימות עם איראן.",
+     "credit_en": "Photo via ESUT",
+     "credit_he": "תמונה דרך ESUT",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "AI-generated illustration of a rocket launch into space",
+     "context_reason": "The image is an illustrative representation of space-based defense capabilities, which directly aligns with the article's focus on Israel's expansion of orbital reconnaissance and missile defense syst",
+     "dimensions": "300x167",
+     "local_src": "img/2026-12-26-1000/B1.jpg"
+    },
+    "B3": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2020/07/Tempest-3D.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "In Germany, the Eurofighter’s successor divides the Chancellery, Defence Ministry and Airbus",
+     "caption_he": "אסטרטגיית מטוסי הקרב של גרמניה לאחר הפרישה מ-SCAF נותרה מפוצלת בשל מחלוקות פוליטיות ותעשייתיות.",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "BAE Systems Tempest concept model on a runway",
+     "context_reason": "The image depicts the Tempest fighter concept, which is a primary alternative and competitor to the SCAF program, making it highly relevant to a discussion about Germany's search for a Eurofighter suc",
+     "dimensions": "714x401",
+     "local_src": "img/2026-12-26-1000/B3.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/israel-defense-minister-missile.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Israel’s Defense Minister Seeks Criminal Probe of Netanyahu’s Iran Strike Order",
+     "caption_he": "שר הביטחון ליברמן דורש חקירה פלילית נגד נתניהו בשל פקודה לתקיפה באיראן ערב חילופי הממשלה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Avigdor Liberman speaking at the Munich Security Conference",
+     "context_reason": "The image features Avigdor Liberman, the Defense Minister mentioned in the story, speaking at a high-level security forum, which is highly relevant to the context of defense policy and leadership.",
+     "dimensions": "1280x827",
+     "local_src": "img/2026-12-26-1000/C2.jpg"
+    },
+    "D1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/PhotoSeaspan.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Canada names second new navy supply ship Preserver",
+     "caption_he": "קנדה חנכה את HMCS Preserver, כלי השיט הצבאי הגדול ביותר שנבנה במדינה",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HMCS Preserver Joint Support Ship at Seaspan Shipyards",
+     "context_reason": "The image shows the actual naval vessel mentioned in the headline at the shipyard where it is being constructed.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-26-1000/D1.jpg"
+    },
+    "D2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/25f4dd2e-dafd-49b5-8d7b-aee24c2f9150.png",
+     "outlet": "IDRW",
+     "caption_en": "India Plans Different Reactor Configurations for SSN and SSBN",
+     "caption_he": "הודו מפתחת כור גרעיני CLWR-B2 בהספק 190 מגה-ואט עבור צוללות התקיפה והטילים מהדור הבא",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Infographic showing Indian Navy submarine silhouettes and conceptual nuclear reactor designs",
+     "context_reason": "The image is a relevant infographic that directly illustrates the subject matter of the article, specifically comparing the reactor configurations for Indian SSN and SSBN submarines.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-26-1000/D2.jpg"
+    },
+    "D3": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/01/featured-REMUS-300-IN-WATER_gray-1024x576-1.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Royal Navy order tops record year for HII underwater drones",
+     "caption_he": "שיא של 750 מסירות כטב״מים תת-ימיים מסדרת REMUS; חוזה ל-10 כלי שיט בלתי מאוישים ROMULUS לצי ארה״ב",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "REMUS unmanned underwater vehicle (UUV) in the water",
+     "context_reason": "The image directly depicts a REMUS UUV, which is the primary subject of the article's headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-26-1000/D3.jpg"
+    }
+   }
+  },
   "2026-12-26-0600": {
    "date": "2026-12-26",
    "slot": "0600",
@@ -18150,6 +19176,10 @@
       {
        "t": "Militarnyi",
        "u": "https://militarnyi.com/en/news/unidentified-object-shot-down-in-finland-turned-out-to-be-a-kh-101-cruise-missile"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42615"
       }
      ],
      "note": {
@@ -18158,9 +19188,10 @@
      },
      "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2023/09/WAD-20230920-0554-EX_CW-RCAF-F18-night.jpg",
      "photo_outlet": "UK Defence Journal",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-25-2200"
+      "2026-12-25-2200",
+      "2026-12-26-1000"
      ],
      "_all_countries": [
       "fi"
@@ -18178,6 +19209,14 @@
        },
        "t": "Militarnyi",
        "edition": "2026-12-25-2200"
+      },
+      {
+       "h": {
+        "en": "Finland Reveals Russian Kh-101 Targeted Ammunition Depots; Intercepted by F/A-18 with AMRAAM",
+        "he": "פינלנד חושפת: טיל שיוט רוסי מדגם Kh-101 כוון למחסני תחמושת; יורט על ידי F/A-18 באמצעות טיל AMRAAM."
+       },
+       "t": "Defense Mirror",
+       "edition": "2026-12-26-1000"
       }
      ],
      "geo": {
