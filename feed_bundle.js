@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-26-1800",
+ "updated_at": "2026-12-26-2200",
  "dates": [
+  "2026-12-26-2200",
   "2026-12-26-1800",
   "2026-12-26-1400",
   "2026-12-26-1000",
@@ -17582,6 +17583,481 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-26-2200": {
+   "date": "2026-12-26",
+   "slot": "2200",
+   "wstart": "2026-12-26T16:02:00Z",
+   "wend": "2026-12-26T20:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Polish Air Force fighters intercepted a Russian Il-20 reconnaissance aircraft operating without transponders over the Baltic Sea.",
+      "Finland launched a formal inquiry into a 2-minute airspace breach by a Russian An-124 heavy transport over the Gulf of Finland.",
+      "India's BonV Aero successfully demonstrated its APM heavy-lift drone carrying a 30 kg payload to Kargil's high-altitude Tololing Peak.",
+      "Russia launched North Korean-made KN-23 ballistic missiles during a large-scale strike targeting Ukrainian energy, water, and logistics infrastructure.",
+      "Raytheon subcontracted GM Defense to fabricate precision-engineered components for Tomahawk cruise missiles to relieve supply chain bottlenecks under a $22.9 billion missile production framework."
+     ],
+     "he": [
+      "מטוסי קרב של חיל האוויר הפולני יירטו מטוס איסוף מודיעין רוסי מסוג Il-20 שטס ללא משיב (טרנספונדר) פעיל מעל הים הבלטי.",
+      "פינלנד פתחה בחקירה רשמית בעקבות חדירת מטוס תובלה רוסי מסוג An-124 למרחב האווירי שלה במפרץ פינלנד למשך שתי דקות.",
+      "חברת ההזנק הביטחונית ההודית BonV Aero השלימה בהצלחה ניסוי נשיאת מטען של 30 ק״ג באמצעות כטב״ם תובלה כבד בפסגת טולולינג שבקרגיל.",
+      "רוסיה שיגרה טילים בליסטיים מתוצרת צפון קוריאה מסוג KN-23 במסגרת מתקפה נרחבת שפגעה בתשתיות אנרגיה, מים ולוגיסטיקה באוקראינה.",
+      "ריית'און התקשרה עם GM Defense לייצור רכיבים מדויקים לטילי שיוט מסוג טומהוק במטרה להסיר צווארי בקבוק בשרשרת האספקה במסגרת תוכנית ייצור בהיקף 22.9 מיליארד דולר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Airspace Violation",
+     "typeHe": "חדירת מרחב אווירי",
+     "h": {
+      "en": "Finland Probes Suspected Russian An-124 Airspace Violation Off Porvoo",
+      "he": "פינלנד חוקרת חשד לחדירת מטוס תובלה רוסי מסוג An-124 למרחבה האווירי מול פורבו."
+     },
+     "s": {
+      "en": "The Finnish Border Guard and Air Force have initiated an investigation into a suspected two-minute airspace violation by a Russian An-124 heavy transport aircraft over the Gulf of Finland. The incident occurred near Porvoo, just days after Finnish fighter jets intercepted a Russian Kh-101 cruise missile.",
+      "he": "משמר הגבול וחיל האוויר של פינלנד פתחו בחקירה בעקבות חשד לחדירת מטוס תובלה רוסי כבד מסוג An-124 למרחב האווירי במפרץ פינלנד למשך שתי דקות. האירוע התרחש מול חופי פורבו, ימים ספורים לאחר שמטוסי חיל האוויר הפיני יירטו טיל שיוט רוסי מסוג Kh-101."
+     },
+     "what": {
+      "en": "Finland's Defense Minister Antti Häkkänen confirmed the launching of a formal investigation into the suspected airspace infringement that occurred on Friday evening at around 21:00 local time. The Finnish Border Guard confirmed the aircraft involved was a Russian Armed Forces An-124 strategic airlifter en route to the Kaliningrad exclave, which breached Finnish sovereign airspace for approximately two minutes. A Finnish Air Force fighter jet scrambled to visually identify the aircraft.",
+      "he": "שר הביטחון הפיני אנטי הקנן אישר את פתיחתה של חקירה רשמית בנוגע להפרת המרחב האווירי שאירעה ביום שישי בערב בסביבות השעה 21:00. משמר הגבול הפיני אישר כי כלי הטיס המעורב הוא מטוס תובלה אסטרטגי מסוג An-124 של צבא רוסיה שהיה בדרכו למובלעת קלינינגרד, ושהה במרחב הריבוני הפיני למשך שתי דקות. מטוס קרב של חיל האוויר הפיני הוזנק לביצוע זיהוי חזותי."
+     },
+     "figs": {
+      "en": "Duration: ~2 minutes; Platform: Russian An-124 heavy transport; Location: Gulf of Finland off Porvoo.",
+      "he": "משך החדירה: כ-2 דקות; פלטפורמה: מטוס תובלה כבד An-124; מיקום: מפרץ פינלנד מול פורבו.",
+      "val": "",
+      "buyer": "Finnish Air Force",
+      "seller": "N/A",
+      "item": "Airspace defense monitoring and visual identification"
+     },
+     "why": {
+      "en": "Demonstrates heightened Nordic border vigilance following Finland's historic operational missile engagement of a Russian Kh-101 cruise missile.",
+      "he": "משקף את הגברת הדריכות בגבול הצפוני של נאט״ו לאחר היירוט המבצעי של טיל שיוט רוסי מסוג Kh-101 בשמי פינלנד."
+     },
+     "israel": {
+      "en": "Relevant to continuous radar tracking and rapid scrambled interception procedures along tight maritime border corridors.",
+      "he": "רלוונטי למעקב מכ״מי רציף ולנהלי הזנקה מהירה בגבולות ימיים ואוויריים צפופים."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/finland-launches-investigation-into-possible-airspace-violation-by-russian-aircraft"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/finland-hornet-kh101.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 55.6123,
+      "lng": 37.4259,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-2200__a1",
+       "name_en": "Airspace defense monitoring and visual identification",
+       "name_he": "Airspace defense monitoring and visual identification (חדירת מרחב אווירי)",
+       "manufacturer": "FI",
+       "country": "FI",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Duration: ~2 minutes; Platform: Russian An-124 heavy transport; Location: Gulf of Finland off Porvoo.",
+       "specs_he": "משך החדירה: כ-2 דקות; פלטפורמה: מטוס תובלה כבד An-124; מיקום: מפרץ פינלנד מול פורבו."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "High-Altitude Reconnaissance",
+     "typeHe": "סיור ואיסוף בגובה רב",
+     "h": {
+      "en": "NASA Audits Museum Fleet of SR-71 Blackbirds for Flight-Worthy Spare Parts",
+      "he": "נאס״א בוחנת חלפים מצי מטוסי ה-SR-71 במוזיאונים להערכת שיקום טיסה."
+     },
+     "s": {
+      "en": "NASA Administrator Jared Isaacman publicly corroborated reports that the agency is auditing museum-displayed SR-71 Blackbird aircraft to inventory flight-worthy components and ground support equipment. The initiative points to potential feasibility studies regarding high-altitude supersonic testbed restoration.",
+      "he": "מנהל נאס״א, ג׳ארד אייזקמן, אישר פומבית דיווחים לפיהם הסוכנות עורכת סקר רכיבים וציוד תמיכה קרקעי בצי מטוסי ה-SR-71 בלאקבירד המוצגים במוזיאונים. היוזמה מעידה על בחינת היתכנות להחזרת פלטפורמה על-קולית בגובה רב לשימוש כמעבדה מעופפת."
+     },
+     "what": {
+      "en": "Following confirmations from the National Museum of the United States Air Force, NASA leadership acknowledged active efforts to inspect preserved SR-71 airframes and ground support gear. NASA Administrator Jared Isaacman referenced ongoing technical evaluations aimed at identifying usable structural, propulsion, or avionics spares across static display aircraft.",
+      "he": "בהמשך לאישורים ממוזיאון חיל האוויר של ארה״ב, הנהלת נאס״א אישרה מאמצים פעילים לסריקה ובדיקה של גופי מטוסי SR-71 וציוד תמיכה קרקעי המאוחסנים במוזיאונים. מנהל נאס״א ג׳ארד אייזקמן התייחס להערכות הנדסיות שנועדו לאתר רכיבים מבניים, מכלולי הנעה ואלקטרוניקה השמישים לטיסה."
+     },
+     "figs": {
+      "en": "Platform: Lockheed SR-71 Blackbird; Lead Agency: NASA; Status: Museum spare parts audit.",
+      "he": "פלטפורמה: לוקהיד SR-71 בלאקבירד; סוכנות מובילה: נאס״א; סטטוס: סקר חלפים במוזיאונים.",
+      "val": "",
+      "buyer": "NASA",
+      "seller": "USAF Museums / Heritage Sites",
+      "item": "SR-71 component audit and equipment inventory"
+     },
+     "why": {
+      "en": "Demonstrates interest in ultra-high-altitude flight testbeds for hypersonic dynamics and advanced sensor research.",
+      "he": "מעיד על עניין גובר במעבדות טיסה לבחינת דינמיקה של טיסה היפרסונית ומחקר חיישנים מתקדמים בגובה רב."
+     },
+     "israel": {
+      "en": "Relevant to high-altitude intelligence gathering platforms and extreme atmospheric sensor testing.",
+      "he": "רלוונטי לפלטפורמות איסוף מודיעין בגובה רב ולניסויי חיישנים בתנאים אטמוספריים קיצוניים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report"
+      },
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2136895090740322435"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA-ISAACMAN-Star-Wars.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "update_of": {
+      "edition": "2026-12-24-1800",
+      "id": "B5",
+      "uid": "2026-12-24-1800__B5",
+      "date": "2026-12-24",
+      "h": {
+       "en": "NASA Requests SR-71 Blackbird Components from Museums for Potential Revival",
+       "he": "נאס״א מבקשת רכיבי SR-71 Blackbird ממוזיאונים לצורך החייאה פוטנציאלית."
+      },
+      "prev_summary": {
+       "en": "NASA is coordinating with the National Museum of the USAF to evaluate SR-71 components for a potential research project.",
+       "he": "נאס״א מתאמת עם המוזיאון הלאומי של חיל האוויר האמריקאי הערכת רכיבי מטוס ה-SR-71 לצורך פרויקט מחקר פוטנציאלי."
+      },
+      "new_info": {
+       "en": "NASA Administrator Jared Isaacman officially confirmed the audit of museum-held SR-71 assets to assess the feasibility of restoring a high-altitude supersonic testbed.",
+       "he": "מנהל נאס״א ג׳ארד אייזקמן אישר רשמית את ביצוע הביקורת על רכיבי ה-SR-71 במוזיאונים כדי לבחון היתכנות להשמשת פלטפורמת ניסוי על-קולית בגובה רב."
+      }
+     },
+     "geo": {
+      "lat": 38.6779,
+      "lng": -76.9161,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-2200__b1",
+       "name_en": "SR-71 component audit and equipment inventory",
+       "name_he": "SR-71 component audit and equipment inventory (סיור ואיסוף בגובה רב)",
+       "manufacturer": "USAF Museums / Heritage Sites",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Platform: Lockheed SR-71 Blackbird; Lead Agency: NASA; Status: Museum spare parts audit.",
+       "specs_he": "פלטפורמה: לוקהיד SR-71 בלאקבירד; סוכנות מובילה: נאס״א; סטטוס: סקר חלפים במוזיאונים."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV / Logistics",
+     "typeHe": "כטב״ם / לוגיסטיקה",
+     "h": {
+      "en": "BonV Aero Demonstrates APM Heavy-Lift Drone with 30 kg Cargo Delivery in Kargil",
+      "he": "חברת BonV Aero ההודית הדגימה כטב״ם תובלה כבד מסוג APM בנשיאת מטען של 30 ק״ג בקרגיל."
+     },
+     "s": {
+      "en": "Indian defense startup BonV Aero successfully validated its APM heavy-lift drone by delivering a 30 kg payload to Tololing Peak in Kargil. The high-altitude flight trial confirms operational capability for logistics resupply in extreme mountain warfare terrain.",
+      "he": "חברת ההזנק הביטחונית ההודית BonV Aero השלימה בהצלחה ניסוי טיסה של כטב״ם התובלה הכבד APM, שבמסגרתו הועבר מטען במשקל 30 ק״ג לפסגת טולולינג שבחבל קרגיל. הניסוי מאשש יכולת אספקה לוגיסטית מוטסת בתנאי גובה קיצוניים ולחימה הררית."
+     },
+     "what": {
+      "en": "BonV Aero conducted high-altitude trial flights of its APM autonomous multirotor heavy-lift drone platform, transporting and deploying a 30 kg cargo payload at Tololing Peak in the Kargil sector. The validation underlines indigenous Indian advancements in high-altitude unmanned cargo resupply for front-line mountain posts.",
+      "he": "חברת BonV Aero ביצעה ניסויי טיסה בגובה רב של פלטפורמת ה-APM — כטב״ם תובלה כבד רב-רוטורי אוטונומי — שבמהלכם נישא והונחת מטען של 30 ק״ג בפסגת טולולינג בגזרת קרגיל. הניסוי ממחיש את ההתקדמות ההודית בפיתוח כטב״מי אספקה אוטונומיים למוצבים הרריים מבודדים."
+     },
+     "figs": {
+      "en": "Payload: 30 kg; Location: Tololing Peak, Kargil; Platform: BonV Aero APM.",
+      "he": "משקל מטען: 30 ק״ג; מיקום: פסגת טולולינג, קרגיל; פלטפורמה: BonV Aero APM.",
+      "val": "",
+      "buyer": "Indian Armed Forces (trials)",
+      "seller": "BonV Aero",
+      "item": "APM Heavy-Lift Logistics Drone"
+     },
+     "why": {
+      "en": "Highlights the rapid adoption of tactical unmanned logistics platforms for extreme-altitude resupply, reducing soldier exposure in contested mountain environments.",
+      "he": "מבליט את ההטמעה המהירה של כטב״מי תובלה טקטיים לאספקה בגבהים קיצוניים, המפחיתה את חשיפת הלוחמים באזורי לחימה הרריים."
+     },
+     "israel": {
+      "en": "Parallels IDF interest in heavy-payload tactical logistics multicopters for last-mile battlefield resupply.",
+      "he": "משקף את העניין הגובר בצה״ל ברחפני תובלה כבדים לאספקה לוגיסטית בקו המגע (הקילומטר האחרון)."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/bonv-aeros-heavy-lift-apm-drone.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.8359,
+      "lng": 77.0496,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-2200__b2",
+       "name_en": "APM Heavy-Lift Logistics Drone",
+       "name_he": "APM Heavy-Lift Logistics Drone (כטב״ם / לוגיסטיקה)",
+       "manufacturer": "BonV Aero",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Payload: 30 kg; Location: Tololing Peak, Kargil; Platform: BonV Aero APM.",
+       "specs_he": "משקל מטען: 30 ק״ג; מיקום: פסגת טולולינג, קרגיל; פלטפורמה: BonV Aero APM."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Ballistic Missiles",
+     "typeHe": "טילים בליסטיים",
+     "h": {
+      "en": "Russia Deploys North Korean KN-23 Ballistic Missiles in Mass Infrastructure Strike on Ukraine",
+      "he": "רוסיה משגרת טילים בליסטיים מתוצרת צפון קוריאה מסוג KN-23 במתקפה נרחבת על תשתיות באוקראינה."
+     },
+     "s": {
+      "en": "Russian forces launched a large-scale strike against Ukrainian energy, water, and logistics infrastructure using 11 ballistic missiles, including North Korean KN-23 systems. The strikes damaged power generation facilities, grid transmission infrastructure, and a key water pumping station supplying Kyiv.",
+      "he": "כוחות רוסיים שיגרו מתקפה נרחבת שפגעה בתשתיות אנרגיה, מים ולוגיסטיקה באוקראינה תוך שימוש ב-11 טילים בליסטיים, בהם טילים מתוצרת צפון קוריאה מדגם KN-23. התקיפות גרמו לנזק כבד לתחנות כוח, למערכת הולכת החשמל ולתחנת שאיבת מים המשרתת את קייב."
+     },
+     "what": {
+      "en": "During a massive aerial offensive targeting critical utilities across Ukraine, Russian forces employed a mix of jet-powered drones and 11 ballistic missiles, featuring North Korean KN-23 operational-tactical missiles. Defense Intelligence of Ukraine reported that Moscow receives dozens of North Korean ballistic missiles monthly and is stockpiling weapons for additional end-of-year strikes.",
+      "he": "במהלך מתקפה אווירית נרחבת שכוונתה הייתה לפגוע בתשתיות קריטיות ברחבי אוקראינה, השתמשו הכוחות הרוסיים בשילוב של כטב״מים בעלי מנועי סילון ו-11 טילים בליסטיים, כולל טילי KN-23 טקטיים-מבצעיים מתוצרת צפון קוריאה. מודיעין ההגנה האוקראיני דיווח כי מוסקבה מקבלת עשרות טילים בליסטיים מדי חודש מצפון קוריאה ואוגרת חימושים לקראת תקיפות נוספות."
+     },
+     "figs": {
+      "en": "11 ballistic missiles launched; dozens of jet-powered drones; monthly deliveries of dozens of KN-23 missiles to Russia reported",
+      "he": "שיגור 11 טילים בליסטיים; עשרות כטב״מי סילון; אספקה חודשית של עשרות טילי KN-23 לרוסיה",
+      "val": "None disclosed",
+      "buyer": "Russia",
+      "seller": "North Korea",
+      "item": "KN-23 Operational-Tactical Ballistic Missiles"
+     },
+     "why": {
+      "en": "Demonstrates the deep operational integration of North Korean ballistic missile supplies into Russian long-range strike operations, sustaining Moscow's offensive capacity despite Western sanctions.",
+      "he": "משקף את השילוב המבצעי העמוק של טילים בליסטיים מצפון קוריאה במערך התקיפה לטווח רחוק של רוסיה, המסייע לשימור קיבולת ההתקפה של מוסקבה חרף הסנקציות המערביות."
+     },
+     "israel": {
+      "en": "Provides operational performance data on North Korean tactical ballistic missiles (KN-23) in dense air defense environments, offering relevant intelligence for Israeli ballistic missile defense strategy.",
+      "he": "מספק נתונים מבצעיים על ביצועי טילים בליסטיים טקטיים מצפון קוריאה (KN-23) בסביבת הגנה אווירית צפופה, ומספק מודיעין רלוונטי לאסטרטגיית ההגנה מפני טילים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russia-strikes-ukraines-energy-facilities-with-north-korean-made-ballistic-missiles"
+      },
+      {
+       "t": "Fabian Hinz (X)",
+       "u": "https://x.com/Fab_Hinz/status/2136888692094509360"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/H6xJ4zqtzK8WP68t/i/1200x675/p/5/ba/58322b813214edcb1ba3d15fbe7d3ba5.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 55.5678,
+      "lng": 37.7334,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-2200__c1",
+       "name_en": "KN-23 Operational-Tactical Ballistic Missiles",
+       "name_he": "KN-23 Operational-Tactical Ballistic Missiles (טילים בליסטיים)",
+       "manufacturer": "North Korea",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "11 ballistic missiles launched; dozens of jet-powered drones; monthly deliveries of dozens of KN-23 missiles to Russia reported",
+       "specs_he": "שיגור 11 טילים בליסטיים; עשרות כטב״מי סילון; אספקה חודשית של עשרות טילי KN-23 לרוסיה"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Submarines / SSBN",
+     "typeHe": "צוללות / צוללות גרעיניות",
+     "h": {
+      "en": "India Plans Fleet Expansion for S5-Class Nuclear Ballistic Missile Submarines",
+      "he": "הודו מתכננת להרחיב את צי הצוללות הגרעיניות מנושאות הטילים מסדרת S5."
+     },
+     "s": {
+      "en": "India's Ministry of Defence is planning to expand the next-generation S5-class nuclear ballistic missile submarine (SSBN) program beyond its initial four-boat plan. The S5 class features significantly greater displacement and payload capacity over the preceding Arihant class.",
+      "he": "משרד ההגנה ההודי מתכנן להרחיב את תוכנית הצוללות הגרעיניות נושאות הטילים הבליסטיים (SSBN) מסדרת S5 מעבר לתוכנית המקורית שכללה ארבע צוללות. סדרת S5 מתאפיינת בהדחק ובקיבולת חימוש הגדולים משמעותית מאלו של סדרת 'אריהאנט' שקדמה לה."
+     },
+     "what": {
+      "en": "India is pursuing an expanded force structure for its S5-class nuclear-powered ballistic missile submarines to reinforce its strategic naval triad. The S5 program represents India's long-term blue-water nuclear deterrence capability, providing continuous at-sea deterrence with extended missile range and higher warhead capacity.",
+      "he": "הודו פועלת להרחבת מבנה הכוח של צי הצוללות הגרעיניות נושאות הטילים מסדרת S5, במטרה לחזק את שילוש ההרתעה הימי שלה. תוכנית ה-S5 מהווה את נדבך ההרתעה הגרעינית האסטרטגית ארוכת הטווח של הודו במים עמוקים, ומספקת יכולת הרתעה רציפה בים עם טווחי טילים מוגדלים וקיבולת ראשי קרב גבוהה יותר."
+     },
+     "figs": {
+      "en": "Expansion beyond the initial 4 S5-class SSBN fleet structure",
+      "he": "הרחבה מעבר למבנה הצי הראשוני של ארבע צוללות SSBN מסדרת S5",
+      "val": "None disclosed",
+      "buyer": "Indian Navy",
+      "seller": "Shipbuilding Centre (SBC) / Indian Shipbuilding Industry",
+      "item": "S5-Class Nuclear Ballistic Missile Submarines (SSBN)"
+     },
+     "why": {
+      "en": "Reflects India's aggressive expansion of its sea-based nuclear deterrence capabilities to offset regional strategic maritime challenges in the Indo-Pacific.",
+      "he": "מהלך המשקף את הרחבת יכולות ההרתעה הגרעינית הימית של הודו, שנועדה לתת מענה לאתגרים אסטרטגיים ימיים במרחב האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Highlights the naval strategic expansion of India, a major strategic defense customer and joint technology development partner of Israeli defense industries.",
+      "he": "המהלך מדגיש את ההתעצמות הימית האסטרטגית של הודו, לקוחה ביטחונית מרכזית ושותפה לפיתוח טכנולוגי משותף עם התעשיות הביטחוניות בישראל."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/india-plans-expanded-s5-class-nuclear.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.4809,
+      "lng": 77.3093,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-2200__d1",
+       "name_en": "S5-Class Nuclear Ballistic Missile Submarines (SSBN)",
+       "name_he": "S5-Class Nuclear Ballistic Missile Submarines (SSBN) (צוללות / צוללות גרעיניות)",
+       "manufacturer": "Shipbuilding Centre (SBC) / Indian Shipbuilding Industry",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Expansion beyond the initial 4 S5-class SSBN fleet structure",
+       "specs_he": "הרחבה מעבר למבנה הצי הראשוני של ארבע צוללות SSBN מסדרת S5"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-26-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/finland-hornet-kh101.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Finland Probes Suspected Russian Military Aircraft Airspace Violation Off Porvoo",
+     "caption_he": "פינלנד חוקרת חשד לחדירת מטוס תובלה רוסי מסוג An-124 למרחבה האווירי מול פורבו.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Finnish Air Force F/A-18 Hornet fighter jet in flight",
+     "context_reason": "The image depicts a Finnish F/A-18 Hornet, which is the primary interceptor aircraft used by the Finnish Air Force to monitor and respond to airspace violations as described in the article.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-26-2200/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA-ISAACMAN-Star-Wars.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report",
+     "caption_he": "נאס״א בוחנת חלפים מצי מטוסי ה-SR-71 במוזיאונים להערכת שיקום טיסה.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "NASA SR-71 Blackbird and NASA Administrator Jared Isaacman",
+     "context_reason": "The image features the SR-71 Blackbird and the NASA Administrator mentioned in the story, despite the inclusion of pop-culture elements.",
+     "dimensions": "1440x810",
+     "local_src": "img/2026-12-26-2200/B1.jpg"
+    },
+    "C1": {
+     "url": "https://s.militarnyi.com/H6xJ4zqtzK8WP68t/i/1200x675/p/5/ba/58322b813214edcb1ba3d15fbe7d3ba5.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "Russia Strikes Ukraine’s Energy Facilities With North Korean-Made Ballistic Missiles",
+     "caption_he": "רוסיה משגרת טילים בליסטיים מתוצרת צפון קוריאה מסוג KN-23 במתקפה נרחבת על תשתיות באוקראינה.",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "North Korean KN-23 ballistic missile launch",
+     "context_reason": "The image depicts the launch of a KN-23 ballistic missile, which is the specific weapon system identified in the story headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-26-2200/C1.jpg"
+    }
+   }
+  },
   "2026-12-26-1800": {
    "date": "2026-12-26",
    "slot": "1800",
@@ -38218,7 +38694,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "C2",
      "domain": "strike",
-     "priority": "standard",
+     "priority": "high",
      "statuses": [
       "CONFIRMED"
      ],
@@ -38242,7 +38718,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "GM Defense",
       "buyer": "RTX",
       "item": "Tomahawk components",
-      "val": "N/A",
+      "val": "USD 22.9 billion (wider missile contract)",
       "deal_date": "2026-12-18",
       "rep_date": "2026-12-18",
       "en": "seller: GM Defense · buyer: RTX · item: Tomahawk components · deal_date: 2026-12-18 · rep_date: 2026-12-18",
@@ -38260,6 +38736,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Breaking Defense",
        "u": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/raytheon-brings-in-general-motors-to-build-tomahawk-parts"
       }
      ],
      "geo": {
@@ -38278,6 +38758,28 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-26-2200"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "RTX has awarded a subcontract to GM Defense to produce precision-engineered components for the Tomahawk cruise missile. This deal expands GM Defense's role in the U.S. defense industrial base.",
+      "RTX's Raytheon segment has subcontracted GM Defense to manufacture precision-engineered components for the Tomahawk long-range cruise missile. The agreement leverages automotive scale and advanced manufacturing to expand capacity within a $22.9 billion missile production framework.",
+      "GM Defense will bring automated high-precision automotive manufacturing and scalable quality control to manufacture essential Tomahawk missile subcomponents. This initiative aligns with the U.S. Department of War's effort to shorten lead times and rebuild long"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Raytheon Partners with GM Defense to Produce Tomahawk Cruise Missile Components",
+        "he": "ריית'און מתקשרת עם GM Defense לייצור רכיבים עבור טילי שיוט מסוג טומהוק."
+       },
+       "t": "UK Defence Journal",
+       "edition": "2026-12-26-2200"
+      }
+     ],
      "systems": [
       {
        "id": "sys-2026-12-18-2200__c2",
@@ -162413,12 +162915,16 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
-       "t": "Ukrinform",
-       "u": "https://www.ukrinform.net/rubric-ato/4190766-polish-fighter-jets-intercept-russian-il20-reconnaissance-aircraft-over-baltic-sea.html"
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/26/poland-says-its-jets-intercepted-russian-il-20-spy-plane-over-baltic-sea"
       },
       {
        "t": "X - Rotorfocus / Polish MoD",
        "u": "https://x.com/Rotorfocus/status/2128168787270672615"
+      },
+      {
+       "t": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4190766-polish-fighter-jets-intercept-russian-il20-reconnaissance-aircraft-over-baltic-sea.html"
       }
      ],
      "geo": {
@@ -162449,9 +162955,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-03-0500"
+      "2026-12-03-0500",
+      "2026-12-26-2200"
      ],
      "_all_countries": [
       "pl"
@@ -162469,6 +162976,14 @@ window.DEFENSE_BRIEF_FEED = {
        },
        "t": "Ukrinform",
        "edition": "2026-12-03-0500"
+      },
+      {
+       "h": {
+        "en": "Polish Fighter Jets Intercept Russian Il-20 Spy Plane Over Baltic Sea",
+        "he": "מטוסי קרב פולניים יירטו מטוס ריגול רוסי מסוג Il-20 מעל הים הבלטי."
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-26-2200"
       }
      ]
     },
@@ -236320,77 +236835,6 @@ window.DEFENSE_BRIEF_FEED = {
      ]
     },
     {
-     "id": "A13",
-     "domain": "air",
-     "priority": "std",
-     "tier": "brief",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "South Korea / Romania",
-     "countryHe": "דרום קוריאה / רומניה",
-     "type": "C-UAS & UGV Field Demonstration",
-     "typeHe": "הדגמת שדה C-UAS ורכב בלתי מאויש",
-     "date": "2026-11-19",
-     "h": {
-      "en": "Briefly noted: Hanwha demonstrates short-range AESA C-UAS suite and GRUNT UGV on Romanian C2 networks",
-      "he": "בקצרה: Hanwha הדגימה ברומניה אינטגרציית מכ\"ם AESA נגד כטב\"מים ורכב בלתי מאויש GRUNT ברשת השו\"ב המקומית"
-     },
-     "s": {
-      "en": "Briefly noted: Hanwha Aerospace Romania disclosed results from Romanian Land Forces Experiment 26.2, demonstrating its M-SAM-derived AESA C-UAS radar, EO/IR, jammer, and GRUNT UGV feeding live NATO-standard data into Romanian C2.",
-      "he": "בקצרה: Hanwha פרסמה ממצאי תרגיל Experiment 26.2 ברומניה, שבו מכ\"ם AESA קצר-טווח נגד כטב\"מים וכלי הרכב הבלתי מאויש GRUNT העבירו נתונים חיים לרשתות השו\"ב הרומניות."
-     },
-     "what": {
-      "en": "Briefly noted in the digest — Hanwha Aerospace Romania released results on November 19 from Romanian Land Forces Experiment 26.2 at the Prislop range (Oct 26–30), showing Hanwha Systems' short-range AESA counter-drone radar, TAS-815K EO/IR tracker, RF scanner, and jammer forcing target drones down in heavy rain and fog while sharing NATO-standard C2 tracks alongside the GRUNT unmanned ground vehicle.",
-      "he": "בקצרה בדוח — Hanwha רומניה דיווחה ב-19 בנובמבר על תוצאות ניסוי Experiment 26.2 של צבא היבשה הרומני, שבו פעלה חבילת ה-C-UAS של Hanwha Systems (מכ\"ם AESA, מצלמת TAS-815K ומשבש RF) בגשם ובערפל לצד הכלי הקרקעי הבלתי מאויש GRUNT תוך שידור תמונת מצב בתקן נאט\"ו."
-     },
-     "figs": {
-      "en": "Systems: Hanwha Systems short-range AESA C-UAS suite (M-SAM MFR tech) + GRUNT UGV • Venue: Experiment 26.2, Prislop Range, Romania.",
-      "he": "מערכות: מכ\"ם ‏AESA C-UAS של Hanwha Systems + כלי ‏GRUNT UGV • זירה: רומניה."
-     },
-     "why": {
-      "en": "Briefly noted in the digest — reinforces Hanwha's European localization push following its U.S. C-UAS radar export breakthrough.",
-      "he": "בקצרה בדוח — מחזק את מאמצי החדירה של Hanwha לשוק האירופי במערכות נ\"מ וכלים בלתי מאוישים."
-     },
-     "israel": {
-      "en": "No direct implication.",
-      "he": "אין השלכה ישירה."
-     },
-     "src": [
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-Romanian-military-networks-in-exercise/"
-      },
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/south-korean-firm-wants-to-sell-romania-unmanned-army-vehicles/"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED — Hanwha field exercise disclosure corroborated by Defence Industry Europe and Defence Blog.",
-      "he": "מאומת — הודעת Hanwha על תרגיל השדה אומתה ב-Defence Industry Europe ו-Defence Blog."
-     },
-     "geo": {
-      "lat": 37.367,
-      "lng": 127.0974,
-      "label_en": "South Korea (DAPA / Seoul)",
-      "label_he": "דרום קוריאה (DAPA / סיאול)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-19__a13",
-       "name_en": "C-UAS & UGV Field Demonstration",
-       "name_he": "הדגמת שדה C-UAS ורכב בלתי מאויש",
-       "manufacturer": "South Korea / Romania",
-       "country": "South Korea / Romania",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "Systems: Hanwha Systems short-range AESA C-UAS suite (M-SAM MFR tech) + GRUNT UGV • Venue: Experiment 26.2, Prislop Range, Romania.",
-       "specs_he": "מערכות: מכ\"ם ‏AESA C-UAS של Hanwha Systems + כלי ‏GRUNT UGV • זירה: רומניה."
-      }
-     ]
-    },
-    {
      "id": "B1",
      "domain": "aerial",
      "priority": "std",
@@ -241774,16 +242218,24 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "src": [
       {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-systems-signs-u-s-counter-drone-radar-export-deal-with-rebellion-industries-with-deliveries-due-by-early-2027/"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-Romanian-military-networks-in-exercise/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/south-korean-firm-wants-to-sell-romania-unmanned-army-vehicles/"
+      },
+      {
        "t": "The Korea Times",
        "u": "https://www.koreatimes.co.kr/business/companies/20261118/hanwha-systems-wins-1st-us-deal-for-short-range-aesa-radar"
       },
       {
        "t": "The Korea Herald",
        "u": "https://www.koreaherald.com/article/10940939"
-      },
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/hanwha-systems-signs-u-s-counter-drone-radar-export-deal-with-rebellion-industries-with-deliveries-due-by-early-2027/"
       }
      ],
      "note": {
@@ -241807,6 +242259,30 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Seller: Hanwha Systems (South Korea) • Buyer: Rebellion Industries (USA) • System: Short-range AESA C-UAS radar (~10 km range) + Sensor OS integration • Value: Undisclosed (pilot contract) • Delivery: Through early 2027 • Deal/Report Date: 2026-11-18.",
        "specs_he": "מוכר: Hanwha Systems • רוכש: Rebellion Industries (ארה\"ב) • מערכת: מכ\"ם AESA קצר-טווח נגד כטב\"מים (~10 ק\"מ) + שילוב Sensor OS • שווי: לא פורסם • אספקה: עד תחילת 2027 • תאריך דיווח: ‪18.11.2026‬."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-19"
+     ],
+     "_all_countries": [
+      "kr",
+      "ro",
+      "us"
+     ],
+     "_merged_facts": [
+      "South Korea's Hanwha Systems signed a pilot supply contract with U.S. defense tech firm Rebellion Industries for compact short-range AESA C-UAS radars integrated with Sensor OS software, with deliveries running through early 2027.",
+      "Briefly noted: Hanwha Aerospace Romania disclosed results from Romanian Land Forces Experiment 26.2, demonstrating its M-SAM-derived AESA C-UAS radar, EO/IR, jammer, and GRUNT UGV feeding live NATO-standard data into Romanian C2.",
+      "Briefly noted in the digest — Hanwha Aerospace Romania released results on November 19 from Romanian Land Forces Experiment 26.2 at the Prislop range (Oct 26–30), showing Hanwha Systems' short-range AESA counter-drone radar, TAS-815K EO/IR tracker, RF scanner,"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Briefly noted: Hanwha demonstrates short-range AESA C-UAS suite and GRUNT UGV on Romanian C2 networks",
+        "he": "בקצרה: Hanwha הדגימה ברומניה אינטגרציית מכ\"ם AESA נגד כטב\"מים ורכב בלתי מאויש GRUNT ברשת השו\"ב המקומית"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2026-11-19"
       }
      ]
     },
@@ -279790,8 +280266,16 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.mbda-systems.com/press-releases/mbda-unveils-sea-warden/"
       },
       {
+       "t": "Naval Group Release",
+       "u": "https://www.naval-group.com/en/news/euronaval-2024-naval-group-unveils-mpls"
+      },
+      {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2024/11/euronaval-2024-mbda-unveils-sea-warden-naval-c-uas-system/"
+      },
+      {
+       "t": "Jane's Defence Weekly",
+       "u": "https://www.janes.com/defence-news/news-detail/euronaval-2024-naval-group-debuts-mpls"
       }
      ],
      "note": {
@@ -279819,6 +280303,29 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Architecture: Open, scalable C2 with integrated AI threat prioritizing. Hard-kill: Mistral 3 SAM (up to 8 km aerial), Akeron MP (anti-USV surface strike), and CILAS HELMA-P 2 kW+ laser weapon. Sensor integration: 360-degree radar, passive RF, EO/IR turrets. Unveil date: 2026-11-04.",
        "specs_he": "ארכיטקטורה: שו\"ב פתוח ומודולרי עם תיעדוף איומים מבוסס בינה מלאכותית. אמצעי סיכול: טילי מיסטרל 3 (יירוט אווירי עד 8 ק\"מ), טילי אקרון MP (נגד כשב\"מים ימיים) ולייזר HELMA-P מתוצרת CILAS. חיישנים: מכ\"ם 360 מעלות, גילוי RF פסיבי ומטע\"דים אלקטרו-אופטיים. תאריך חשיפה: 2026-11-04."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-11-04"
+     ],
+     "_all_countries": [
+      "eu",
+      "fr"
+     ],
+     "_merged_facts": [
+      "MBDA unveils 'Sea Warden' modular naval C-UAS and multi-layer surface defense suite at Euronaval 2026",
+      "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
+      "Naval Group showcased its production-standard Multi-Purpose Modular Launching System (MPLS) at Euronaval 2026, formalizing teaming agreements with European missile and munition primes. Breaking the 'one launcher, one weapon' paradigm, MPLS is a dual-axis train"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
+        "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
+       },
+       "t": "Naval Group Release",
+       "edition": "2026-11-04"
       }
      ]
     },
@@ -279890,77 +280397,6 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Armament: 6 to 8 ready-to-fire Mistral 3 missiles per launcher (16 missiles in standard twin-launcher warship fit) alongside decoy mortars. Interceptor: Mach 2.7, 8 km range, fire-and-forget IIR seeker. Primary fleet operators: French Navy (FDI, FREMM) and Republic of Singapore Navy (Formidable-class frigates).",
        "specs_he": "חימוש: 6 עד 8 טילי מיסטרל 3 למשגר (16 טילים בהתקנה זוגית תקנית בספינה) לצד מרגמות הטעיה. טיל: מהירות 2.7 מאך, טווח 8 ק\"מ, ביות תת-אדום הדמייתי. ציים מפעילים: הצי הצרפתי (FDI ו-FREMM) וצי סינגפור (פריגטות מדגם Formidable)."
-      }
-     ]
-    },
-    {
-     "id": "A5",
-     "domain": "air",
-     "priority": "high",
-     "tier": "full",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "France / Europe",
-     "countryHe": "צרפת / אירופה",
-     "type": "New Capability / Naval Air Defense",
-     "typeHe": "יכולת חדשה / הגנה אווירית ימית",
-     "date": "2026-11-04",
-     "h": {
-      "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
-      "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
-     },
-     "what": {
-      "en": "Naval Group showcased its production-standard Multi-Purpose Modular Launching System (MPLS) at Euronaval 2026, formalizing teaming agreements with European missile and munition primes. Breaking the 'one launcher, one weapon' paradigm, MPLS is a dual-axis trainable turret utilizing four interchangeable modular pods reconfigurable at sea. MoUs were signed with MBDA (Mistral 3 SAM and Akeron MP missiles), Thales (70mm laser-guided rockets and LMMs), and KNDS (guided loitering ammunition).",
-      "he": "חברת Naval Group הציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית הרב-משימתית MPLS, וחתמה על הסכמי שיתוף פעולה עם יצרניות חימוש מובילות באירופה. המערכת שוברת את התפיסה של משגר ייעודי לחימוש יחיד באמצעות צריח מיוצב דו-צירי הכולל ארבעה מארזים מודולריים הניתנים להחלפה בים. נחתמו הסכמים עם MBDA (טילי מיסטרל ואקרון), תאלס (רקטות מונחות 70 מ\"מ) ו-KNDS (חימושים משוטטים)."
-     },
-     "figs": {
-      "en": "Loaded weight: <3,500 kg (compatible with corvettes and light OPVs like Gowind-class). Payload capacity: 1,000 kg across four modules. Range: Up to 8 km for aerial/surface point defense. Multi-role loadout: Mistral 3 SAM, Akeron MP, C-UAS rockets, and CANTO anti-torpedo decoys.",
-      "he": "משקל כולל: פחות מ-3,500 ק\"ג (מתאים לקורבטות ולספינות סיור קלות מדגם Gowind). כושר נשיאה: 1,000 ק\"ג בארבעה מארזים. טווח: עד 8 ק\"מ ליירוט אווירי ושטחי. מגוון חימוש: טילי נ\"מ מיסטרל 3, טילי אקרון MP, רקטות נגד רחפנים ומטעני הטעיה נגד טורפדו CANTO."
-     },
-     "why": {
-      "en": "Addresses the severe deck-space and weight limitations of modern corvettes and light combatants, providing adaptable multi-threat point defense against saturating missile, drone, and surface craft attacks.",
-      "he": "פותרת את מגבלות המשקל והמקום החמורות בספינות קרב קלות ובקורבטות, ומספקת מענה גמיש ורב-ממדי נגד מתקפות רוויה משולבות של טילים, רחפנים וסירות תקיפה."
-     },
-     "israel": {
-      "en": "Competes in the international naval weapon station market against Rafael's Typhoon and integrated C-Dome remote naval weapon stations.",
-      "he": "מתחרה בשוק עמדות הנשק הימיות מול עמדות הטייפון של רפאל ומערכות C-Dome המשולבות בספינות סיור וקורבטות."
-     },
-     "src": [
-      {
-       "t": "Naval Group Release",
-       "u": "https://www.naval-group.com/en/news/euronaval-2024-naval-group-unveils-mpls"
-      },
-      {
-       "t": "Jane's Defence Weekly",
-       "u": "https://www.janes.com/defence-news/news-detail/euronaval-2024-naval-group-debuts-mpls"
-      }
-     ],
-     "note": {
-      "en": "CONFIRMED — formal prime manufacturer unveiling and industrial teaming at Euronaval.",
-      "he": "מאומת — חשיפה רשמית של היצרן והסכמי שיתוף פעולה ב-Euronaval."
-     },
-     "s": {
-      "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
-      "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
-     },
-     "geo": {
-      "lat": 48.8765,
-      "lng": 2.2211,
-      "label_en": "France (DGA / Paris)",
-      "label_he": "צרפת (DGA / פריז)"
-     },
-     "systems": [
-      {
-       "id": "sys-2026-11-04__a5",
-       "name_en": "New Capability / Naval Air Defense",
-       "name_he": "יכולת חדשה / הגנה אווירית ימית",
-       "manufacturer": "France / Europe",
-       "country": "France / Europe",
-       "category_en": "Air & Missile Defense System",
-       "category_he": "מערכת הגנה אווירית ויירוט",
-       "specs_en": "Loaded weight: <3,500 kg (compatible with corvettes and light OPVs like Gowind-class). Payload capacity: 1,000 kg across four modules. Range: Up to 8 km for aerial/surface point defense. Multi-role loadout: Mistral 3 SAM, Akeron MP, C-UAS rockets, and CANTO anti-torpedo decoys.",
-       "specs_he": "משקל כולל: פחות מ-3,500 ק\"ג (מתאים לקורבטות ולספינות סיור קלות מדגם Gowind). כושר נשיאה: 1,000 ק\"ג בארבעה מארזים. טווח: עד 8 ק\"מ ליירוט אווירי ושטחי. מגוון חימוש: טילי נ\"מ מיסטרל 3, טילי אקרון MP, רקטות נגד רחפנים ומטעני הטעיה נגד טורפדו CANTO."
       }
      ]
     },
