@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-26-1400",
+ "updated_at": "2026-12-26-1800",
  "dates": [
+  "2026-12-26-1800",
   "2026-12-26-1400",
   "2026-12-26-1000",
   "2026-12-26-0600",
@@ -17581,6 +17582,553 @@
   }
  ],
  "digests": {
+  "2026-12-26-1800": {
+   "date": "2026-12-26",
+   "slot": "1800",
+   "wstart": "2026-12-26T12:03:00Z",
+   "wend": "2026-12-26T16:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel Aerospace Industries (IAI) is competing against Turkey's Baykar for a major Bulgarian UAV procurement contract.",
+      "India achieves a milestone in directed energy weapons (DEW) with a successful 51 kW laser test using indigenous precision gimbals.",
+      "Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft over the Baltic Sea following a surge in non-identified flights.",
+      "Turkey's Baykar AKINCI UCAV successfully integrated and flight-tested the ŞAHİN-SOM-B1 cruise missile, achieving a direct hit.",
+      "India's Munitions India Limited (MIL) has blacklisted SMPP Defence for one year following a major bribery investigation involving gunpowder procurement."
+     ],
+     "he": [
+      "התעשייה האווירית (תע״א) מתמודדת מול חברת בייקאר הטורקית על חוזה הצטיידות משמעותי בכטב״מים עבור בולגריה.",
+      "הודו רשמה אבן דרך בתחום נשק האנרגיה המכוונת (DEW) עם ניסוי מוצלח בלייזר בעוצמה של 51 קילו-וואט, המצויד במערכות ייצוב (גימבלים) מתוצרת מקומית.",
+      "מטוסי קרב פולניים יירטו מטוס ביון רוסי מדגם אילושין Il-20 מעל הים הבלטי, על רקע עלייה חדה בטיסות לא מזוהות.",
+      "הכטב״ם הטורקי AKINCI השלים בהצלחה ניסוי ירי בטיל השיוט ŞAHİN-SOM-B1, שהסתיים בפגיעה ישירה במטרה.",
+      "חברת Munitions India Limited (MIL) ההודית הכניסה את חברת SMPP Defence ל״רשימה שחורה״ למשך שנה, בעקבות חקירת שוחד בפרשת רכש אבק שריפה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Laser Weapon",
+     "typeHe": "נשק לייזר",
+     "h": {
+      "en": "India Validates 51 kW Laser Weapon with Precision Gimbal Integration",
+      "he": "הודו תיקפה נשק לייזר בעוצמה של 51 קילו-וואט עם שילוב גימבלים מדויקים"
+     },
+     "s": {
+      "en": "Zetatek Technologies supplied high-precision gimbals for a 51 kW Directed Energy Weapon (DEW) that successfully intercepted a drone during 'First Light' testing.",
+      "he": "חברת זטאטק טכנולוגיות (Zetatek Technologies) סיפקה גימבלים בעלי דיוק גבוה עבור נשק אנרגיה מכוונת (DEW) בעוצמה של 51 קילו-וואט, שיירט בהצלחה כטב״ם במהלך ניסוי 'אור ראשון'."
+     },
+     "what": {
+      "en": "The 51 kW DEW, developed in collaboration with Olee Space, utilized Zetatek's dual-axis precision gimbals to maintain a continuous lock on airborne targets. The system is designed to overcome platform vibrations and target movement, ensuring the laser beam remains focused long enough to achieve a hard kill. Zetatek also confirmed the supply of smaller 3kW/6kW gimbals for vehicle-based laser systems.",
+      "he": "מערכת ה-DEW בעוצמה של 51 קילו-וואט, שפותחה בשיתוף עם Olee Space, עשתה שימוש בגימבלים דו-ציריים מדויקים מתוצרת זטאטק כדי לשמור על נעילה רציפה על מטרות אוויריות. המערכת תוכננה להתגבר על רעידות פלטפורמה ותנועת מטרה, מה שמבטיח שקרן הלייזר תישאר ממוקדת מספיק זמן להשמדה פיזית (Hard Kill). זטאטק אישרה גם אספקת גימבלים קטנים יותר (3-6 קילו-וואט) למערכות לייזר רכובות."
+     },
+     "figs": {
+      "en": "Laser Power: 51 kW; Gimbal Type: Dual-axis precision; Test: First Light; Target: Drone",
+      "he": "עוצמת לייזר: 51 קילו-וואט; סוג גימבל: דו-צירי מדויק; ניסוי: First Light; מטרה: כטב״ם",
+      "val": "None disclosed",
+      "buyer": "India (MoD/Olee Space)",
+      "seller": "Zetatek Technologies",
+      "item": "51 kW DEW Gimbal System"
+     },
+     "why": {
+      "en": "This test marks a significant leap in India's indigenous DEW capabilities, moving from low-power demonstrators to high-power systems capable of neutralizing tactical threats.",
+      "he": "ניסוי זה מסמן קפיצת מדרגה משמעותית ביכולות ה-DEW המקומיות של הודו, במעבר ממדגימים בעוצמה נמוכה למערכות בעוצמה גבוהה המסוגלות לנטרל איומים טקטיים."
+     },
+     "israel": {
+      "en": "India's progress in high-power lasers mirrors Israel's 'Iron Beam' development, indicating a global shift toward cost-effective directed energy interception.",
+      "he": "התקדמותה של הודו בתחום הלייזרים בעוצמה גבוהה מקבילה לפיתוח מערכת 'מגן אור' (Iron Beam) הישראלית, ומצביעה על מגמה עולמית של מעבר ליירוט מבוסס אנרגיה מכוונת בעלות נמוכה."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/zetatek-precision-gimbals-india-51kw-laser-dew"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/1798106660413.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.6636,
+      "lng": 77.2001,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1800__a1",
+       "name_en": "51 kW DEW Gimbal System",
+       "name_he": "51 kW DEW Gimbal System (נשק לייזר)",
+       "manufacturer": "Zetatek Technologies",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Laser Power: 51 kW; Gimbal Type: Dual-axis precision; Test: First Light; Target: Drone",
+       "specs_he": "עוצמת לייזר: 51 קילו-וואט; סוג גימבל: דו-צירי מדויק; ניסוי: First Light; מטרה: כטב״ם"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Radar",
+     "typeHe": "מכ״ם",
+     "h": {
+      "en": "India's UTTAM AESA Radar Surpasses Rafale's RBE2-AA in Module Count",
+      "he": "מכ״ם ה-UTTAM AESA ההודי עוקף את ה-RBE2-AA של הראפאל במספר המודולים"
+     },
+     "s": {
+      "en": "Technical benchmarks indicate that India's indigenous UTTAM AESA radar features a higher Transmit/Receive (T/R) module count compared to the French Rafale's RBE2-AA radar.",
+      "he": "נתונים טכניים מצביעים על כך שמכ״ם ה-UTTAM AESA המקומי של הודו כולל מספר גבוה יותר של מודולי שידור-קליטה (T/R) בהשוואה למכ״ם ה-RBE2-AA של מטוס הראפאל הצרפתי."
+     },
+     "what": {
+      "en": "The UTTAM AESA radar, developed by DRDO's LRDE, is being integrated into the Tejas Mk1A and Mk2 fleets. While the higher module count theoretically offers better range and resolution, analysts emphasize that software maturity and electronic counter-countermeasure (ECCM) capabilities remain the critical operational benchmarks where the French system is currently more proven.",
+      "he": "מכ״ם ה-UTTAM AESA, שפותח על ידי מעבדת LRDE של ה-DRDO, משולב בצי מטוסי הטג'אס (Tejas) מדגמי Mk1A ו-Mk2. בעוד שמספר מודולים גבוה יותר מציע תיאורטית טווח ורזולוציה טובים יותר, אנליסטים מדגישים כי בשלות התוכנה ויכולות הלוחמה האלקטרונית (ECCM) נותרו המדדים המבצעיים הקריטיים שבהם המערכת הצרפתית מוכחת יותר כרגע."
+     },
+     "figs": {
+      "en": "Radar Type: AESA; Platform: Tejas Mk1A/Mk2; Comparison: Dassault Rafale RBE2-AA",
+      "he": "סוג מכ״ם: AESA; פלטפורמה: טג'אס Mk1A/Mk2; השוואה: Dassault Rafale RBE2-AA",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "DRDO (LRDE)",
+      "item": "UTTAM AESA Radar"
+     },
+     "why": {
+      "en": "The achievement underscores India's growing capability to design high-end sensor hardware, reducing reliance on foreign radar technology for its fighter fleet.",
+      "he": "ההישג מדגיש את היכולת הגוברת של הודו לתכנן חומרת חיישנים מתקדמת, תוך צמצום התלות בטכנולוגיית מכ״ם זרה עבור צי מטוסי הקרב שלה."
+     },
+     "israel": {
+      "en": "Israel's ELTA (IAI) has historically collaborated with India on radar technology; the maturation of UTTAM may shift the nature of future joint sensor development.",
+      "he": "אלתא (תע״א) שיתפה פעולה היסטורית עם הודו בטכנולוגיית מכ״ם; הבשלת ה-UTTAM עשויה לשנות את אופי הפיתוח המשותף של חיישנים בעתיד."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/uttam-aesa-radar-edges-ahead-of-rafale.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.7072,
+      "lng": 77.0352,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1800__a2",
+       "name_en": "UTTAM AESA Radar",
+       "name_he": "UTTAM AESA Radar (מכ״ם)",
+       "manufacturer": "DRDO (LRDE)",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Radar Type: AESA; Platform: Tejas Mk1A/Mk2; Comparison: Dassault Rafale RBE2-AA",
+       "specs_he": "סוג מכ״ם: AESA; פלטפורמה: טג'אס Mk1A/Mk2; השוואה: Dassault Rafale RBE2-AA"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "IAI Competes with Turkey's Baykar for Bulgarian Drone Contract",
+      "he": "התעשייה האווירית מתחרה מול בייקאר הטורקית על עסקת כטב״מים בבולגריה"
+     },
+     "s": {
+      "en": "Israel Aerospace Industries (IAI) is positioning its Heron MK 2 against Turkish Baykar platforms for a strategic Bulgarian defense tender.",
+      "he": "התעשייה האווירית (תע״א) מציעה את ה-Heron MK 2 במכרז אסטרטגי של משרד הביטחון הבולגרי, מול תחרות עזה מצד חברת בייקאר הטורקית."
+     },
+     "what": {
+      "en": "A competitive landscape has emerged in Bulgaria for the procurement of advanced unmanned aerial systems. IAI is offering the Heron MK 2, a medium-altitude long-endurance (MALE) platform, while Baykar is competing with its combat-proven drone lineup. The deal represents a significant entry point into the Eastern European market for the winning manufacturer.",
+      "he": "תחרות עזה התפתחה בבולגריה סביב רכש מערכות כטב״ם מתקדמות. תע״א מציעה את ה-Heron MK 2, פלטפורמת MALE (גובה בינוני, שהייה ממושכת), בעוד בייקאר הטורקית מתמודדת עם ליין הכטב״מים המבצעיים שלה. העסקה מהווה נקודת כניסה אסטרטגית לשוק מזרח אירופה עבור היצרן שיזכה."
+     },
+     "figs": {
+      "en": "Platform: Heron MK 2 (IAI); Competitor: Baykar (Turkey); Target: Bulgarian Ministry of Defense",
+      "he": "פלטפורמה: הרון MK 2 (תע״א); מתחרה: בייקאר (טורקיה); לקוח פוטנציאלי: משרד הביטחון הבולגרי",
+      "val": "None disclosed",
+      "buyer": "Bulgaria",
+      "seller": "IAI",
+      "item": "Heron MK 2 UAV"
+     },
+     "why": {
+      "en": "The competition highlights the intensifying rivalry between Israeli and Turkish defense industries in the European UAV market, particularly as NATO members seek to modernize ISR capabilities.",
+      "he": "התחרות מדגישה את היריבות הגוברת בין התעשיות הביטחוניות של ישראל וטורקיה בשוק הכטב״מים האירופי, במיוחד על רקע מאמצי מדינות נאט״ו למודרניזציה של יכולות האיסוף והתקיפה (ISR)."
+     },
+     "israel": {
+      "en": "IAI is a primary Israeli state-owned defense firm; securing this contract would bolster Israel's defense exports to NATO's eastern flank.",
+      "he": "התעשייה האווירית היא חברה ממשלתית מרכזית; זכייה בחוזה זה תחזק את הייצוא הביטחוני הישראלי לאגף המזרחי של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77916/israel-tuerkei-bulgarien-drohnen"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://esut.de/wp-content/uploads/2026/12/HERON-MK-2-IAI-300x177.jpg",
+     "photo_outlet": "ESUT",
+     "geo": {
+      "lat": 31.7119,
+      "lng": 34.8343,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "hermes-heron",
+       "name_en": "Hermes 900 / Heron TP MALE UAV",
+       "name_he": "כטב״ם הרמס 900 (כוכב) / הרון TP (איתן)",
+       "manufacturer": "Elbit Systems / IAI Malat",
+       "country": "Israel",
+       "category_en": "Medium/High-Altitude Long-Endurance Multi-Mission UAV",
+       "category_he": "כטב״ם שהייה ארוכה רב-משימתי (MALE / HALE)",
+       "specs_en": "30–36 hour endurance, SATCOM beyond-line-of-sight control, multi-spectral EO/IR, SAR/GMTI radar, SIGINT, and precision strike capability.",
+       "specs_he": "שהייה באוויר של 30–36 שעות, תקשורת לוויינית מעבר לקו ראייה, מטע״די תצפית אלקטרו-אופטיים, מכ״ם SAR, מודיעין אותות ותקיפה מדויקת."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Aerospace Components",
+     "typeHe": "רכיבי תעופה",
+     "h": {
+      "en": "Indian Firm Raphe mPhibr Initiates Feasibility Study for Indigenous Ejection Seats",
+      "he": "חברת Raphe mPhibr ההודית החלה בבחינת היתכנות לייצור מקומי של כיסאות מפלט."
+     },
+     "s": {
+      "en": "Raphe mPhibr is researching the technology required to develop indigenous fighter ejection seats, aiming to break the global monopoly in this specialized sector.",
+      "he": "חברת Raphe mPhibr בוחנת את הטכנולוגיה הנדרשת לפיתוח מקומי של כיסאות מפלט למטוסי קרב, במטרה לשבור את המונופול העולמי בתחום ייחודי זה."
+     },
+     "what": {
+      "en": "The firm is currently in the analysis phase, identifying critical components that are not yet available in India and must be sourced internationally. The Indian Air Force has expressed a strong requirement for domestic ejection seat production to ensure supply chain security for its future fighter programs.",
+      "he": "החברה נמצאת כעת בשלב הניתוח, תוך זיהוי רכיבים קריטיים שטרם זמינים בהודו ודורשים רכש בינלאומי. חיל האוויר ההודי הביע דרישה נחרצת לייצור מקומי של כיסאות מפלט כדי להבטיח את חוסן שרשרת האספקה לתוכניות מטוסי הקרב העתידיות שלו."
+     },
+     "figs": {
+      "en": "Status: Research/Feasibility; Target: Indigenous fighter fleet",
+      "he": "סטטוס: מחקר/היתכנות; יעד: צי מטוסי הקרב המקומי",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force (Potential)",
+      "seller": "Raphe mPhibr",
+      "item": "Ejection Seat Technology"
+     },
+     "why": {
+      "en": "Developing ejection seats is a high-barrier-to-entry field; success would significantly enhance India's aerospace self-reliance (Atmanirbhar Bharat).",
+      "he": "פיתוח כיסאות מפלט הוא תחום בעל חסמי כניסה גבוהים במיוחד; הצלחה בו תחזק משמעותית את העצמאות התעופתית של הודו (Atmanirbhar Bharat)."
+     },
+     "israel": {
+      "en": "Israeli firms like Elbit Systems provide advanced avionics and helmets that integrate with ejection systems; a shift in Indian seat technology could impact future integration projects.",
+      "he": "חברות ישראליות כמו אלביט מערכות מספקות אוויוניקה וקסדות מתקדמות המתממשקות עם מערכות מפלט; שינוי בטכנולוגיית הכיסאות ההודית עשוי להשפיע על פרויקטי אינטגרציה עתידיים."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/raphe-mphibr-indigenous-fighter-ejection-seat-technology"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/Mk14-NACES-Product-Image_resized.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.4652,
+      "lng": 77.3957,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1800__b2",
+       "name_en": "Ejection Seat Technology",
+       "name_he": "Ejection Seat Technology (רכיבי תעופה)",
+       "manufacturer": "Raphe mPhibr",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Status: Research/Feasibility; Target: Indigenous fighter fleet",
+       "specs_he": "סטטוס: מחקר/היתכנות; יעד: צי מטוסי הקרב המקומי"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "UCAV / Cruise Missile",
+     "typeHe": "כטב״ם תקיפה / טיל שיוט",
+     "h": {
+      "en": "Baykar AKINCI UCAV Successfully Tests ŞAHİN-SOM-B1 Cruise Missile",
+      "he": "כטב״ם ה-AKINCI הטורקי השלים ניסוי ירי מוצלח בטיל השיוט ŞAHİN-SOM-B1."
+     },
+     "s": {
+      "en": "Turkey's AKINCI unmanned combat aerial vehicle achieved a direct hit during its first firing test of the indigenous ŞAHİN-SOM-B1 cruise missile at the Karapınar range.",
+      "he": "כטב״ם התקיפה (UCAV) מסוג AKINCI מתוצרת Baykar רשם פגיעה ישירה בניסוי ירי ראשון של טיל השיוט המקומי ŞAHİN-SOM-B1 בשדה הניסויים קאראפינאר."
+     },
+     "what": {
+      "en": "The AKINCI UCAV, developed by Baykar, conducted its first firing test with the ŞAHİN-SOM-B1 cruise missile, a joint development by TÜBİTAK SAGE and Roketsan. The aircraft took off from the Çorlu Flight Training and Test Center and engaged a target at the Karapınar Firing Test Range in Konya. This integration allows the AKINCI to engage critical targets from standoff distances, remaining outside the effective range of enemy air defense systems. The SOM-B1 joins an extensive list of integrated munitions for the platform, including the MAM series, TOLUN, and supersonic missiles like the İHA-230.",
+      "he": "הכטב״ם AKINCI, שפותח על ידי חברת Baykar, ביצע ניסוי ירי ראשון בטיל השיוט ŞAHİN-SOM-B1, פיתוח משותף של TÜBİTAK SAGE ו-Roketsan. כלי הטיס המריא ממרכז הניסויים בצ'ורלו ותקף מטרה בשדה הניסויים קאראפינאר שבקוניה. שילוב זה מאפשר ל-AKINCI לתקוף מטרות קריטיות ממרחקי עמידה (Standoff), מחוץ לטווח היעיל של מערכות הגנה אווירית של האויב. טיל ה-SOM-B1 מצטרף לרשימה ארוכה של חימושים שכבר שולבו בפלטפורמה, בהם סדרת ה-MAM, פצצות TOLUN וטילים על-קוליים מדגם İHA-230."
+     },
+     "figs": {
+      "en": "Munition: ŞAHİN-SOM-B1 Cruise Missile; Platform: AKINCI UCAV; Test Location: Karapınar Range, Konya; Developers: TÜBİTAK SAGE & Roketsan.",
+      "he": "חימוש: טיל שיוט ŞAHİN-SOM-B1; פלטפורמה: כטב״ם AKINCI; מיקום הניסוי: שדה הניסויים קאראפינאר, קוניה; מפתחים: TÜBİTAK SAGE ו-Roketsan.",
+      "val": null,
+      "buyer": "Turkey",
+      "seller": "Baykar / Roketsan / TÜBİTAK SAGE",
+      "item": "ŞAHİN-SOM-B1 Cruise Missile"
+     },
+     "why": {
+      "en": "This test validates the maturity of Turkey's indigenous cruise missile technology for unmanned platforms, significantly increasing the strategic reach and lethality of its drone fleet against high-value, defended targets.",
+      "he": "הניסוי מתקף את הבשלות של טכנולוגיית טילי השיוט המקומית של טורקיה עבור פלטפורמות בלתי מאוישות, מה שמעלה משמעותית את הטווח האסטרטגי ואת קטלניות צי הכטב״מים שלה מול מטרות איכות מוגנות."
+     },
+     "israel": {
+      "en": "The proliferation of long-range cruise missile capabilities on UCAVs in the region, particularly from Turkey, represents a shift in the aerial threat landscape that Israeli defense systems (such as Iron Dome and David's Sling) must account for in regional escalation scenarios.",
+      "he": "תפוצת יכולות של טילי שיוט ארוכי טווח על כטב״מי תקיפה באזור, ובמיוחד מתוצרת טורקיה, מייצגת שינוי במפת האיומים האווירית שמערכות ההגנה הישראליות (כמו כיפת ברזל וקלע דוד) נדרשות לתת להן מענה בתרחישי הסלמה אזוריים."
+     },
+     "src": [
+      {
+       "t": "Baykar Technologies",
+       "u": "https://baykartech.com/en/press/akinci-scores-a-direct-hit-with-the-sahin-som-b1-cruise-missile"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://baykartech.com/_next/image?url=https%3A%2F%2Fcdn.baykartech.com%2Fmedia%2Fe0pKKqAAhV1F41tx5l23ds03yM3JrfNY.jpg&w=3840&q=75",
+     "photo_outlet": "Baykar Technologies",
+     "geo": {
+      "lat": 39.7895,
+      "lng": 32.8307,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "bayraktar-kizilelma",
+       "name_en": "Bayraktar Kizilelma / TB3 Carrier-Capable UCAV",
+       "name_he": "כטב״ם הקרב הסילוני Kizilelma / Bayraktar TB3",
+       "manufacturer": "Baykar Technologies / TAI",
+       "country": "Turkey",
+       "category_en": "Unmanned Fighter & Short-Deck Carrier UAV",
+       "category_he": "כטב״ם קרב סילוני וכטב״ם ימי לנושאות כלי טיס",
+       "specs_en": "Low-RCS turbofan unmanned fighter (Kizilelma) with Murad AESA radar and air-to-air missiles; TB3 features folding wings for TCG Anadolu deck operations.",
+       "specs_he": "כטב״ם קרב סילוני בעל חתימת מכ״ם נמוכה ומכ״ם AESA (Kizilelma), וכטב״ם ימי מתקפל-כנף להמראה מסיפון אוניות סער (TB3)."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Ammunition / Procurement",
+     "typeHe": "תחמושת / רכש",
+     "h": {
+      "en": "India's MIL Blacklists SMPP Defence Over 500-Crore Gunpowder Bribery Case",
+      "he": "הודו: חברת SMPP הוכנסה ל״רשימה שחורה״ בעקבות חשד לשוחד במכרז אבק שריפה."
+     },
+     "s": {
+      "en": "State-owned Munitions India Limited (MIL) has barred SMPP Limited and its associates from tender participation for one year following a CBI probe into a 500-crore gunpowder procurement bribe.",
+      "he": "חברת Munitions India Limited (MIL) הממשלתית השעתה את חברת SMPP Limited ושותפותיה מהשתתפות במכרזים למשך שנה בעקבות חקירת ה-CBI בפרשת שוחד במכרז רכש אבק שריפה בשווי 500 קרוֹר רופי."
+     },
+     "what": {
+      "en": "The Department of Defence Production approved the blacklisting of SMPP Limited, SMPP Ammunition Private Limited, and Innovative Tech Tex Private Limited until November 26, 2027. The action follows the October arrest of SMPP's Managing Director, Ashish Kansal, and MIL Executive Director Anil Kumar. The Central Bureau of Investigation (CBI) is investigating allegations of bribery and the unauthorized disclosure of confidential details regarding MIL's defense manufacturing and procurement processes related to a 500-crore (approx. USD 60M) gunpowder contract.",
+      "he": "האגף לייצור ביטחוני אישר את הכנסתן לרשימה השחורה של SMPP Limited וחברות הבת שלה עד ל-26 בנובמבר 2027. הצעד ננקט בעקבות מעצרם באוקטובר של מנכ״ל SMPP, אשיש קנסאל, וסמנכ״ל MIL, אניל קומאר. הלשכה המרכזית לחקירות (CBI) חוקרת חשדות לשוחד וחשיפה לא מורשית של פרטים חסויים הנוגעים לייצור ורכש ביטחוני של MIL במסגרת חוזה אבק שריפה בשווי 500 קרוֹר רופי (כ-60 מיליון דולר)."
+     },
+     "figs": {
+      "en": "Contract Value: 500 crore INR (approx. USD 60M); Ban Duration: 1 year (until Nov 2027); Entities Barred: 3 (SMPP Ltd and associates).",
+      "he": "שווי החוזה: 500 קרוֹר רופי (כ-60 מיליון דולר); משך ההשעיה: שנה אחת (עד נובמבר 2027); ישויות מושעות: 3 (SMPP Ltd ושותפותיה).",
+      "val": "60000000",
+      "buyer": "Munitions India Limited (MIL)",
+      "seller": "SMPP Limited",
+      "item": "Gunpowder"
+     },
+     "why": {
+      "en": "The blacklisting of a major private sector ammunition and armor manufacturer like SMPP disrupts the Indian defense supply chain and highlights ongoing anti-corruption efforts within the Ministry of Defence's procurement agencies.",
+      "he": "הכנסת יצרנית תחמושת ומיגון מרכזית מהמגזר הפרטי כמו SMPP לרשימה השחורה משבשת את שרשרת האספקה הביטחונית ההודית ומדגישה את מאמצי המלחמה בשחיתות בתוך גופי הרכש של משרד ההגנה ההודי."
+     },
+     "israel": {
+      "en": "SMPP has historically been a player in the Indian defense market where Israeli firms also operate; disruptions in local Indian manufacturing partnerships or supply chains for ammunition can impact joint ventures or competitive bidding landscapes.",
+      "he": "חברת SMPP הייתה שחקנית בשוק הביטחוני ההודי שבו פועלות גם חברות ישראליות; שיבושים בשותפויות ייצור מקומיות או בשרשראות אספקה של תחמושת בהודו עשויים להשפיע על מיזמים משותפים או על נוף המכרזים התחרותי."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/smpp-blacklisted-munitions-india-bribery-case"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-08T190855.609.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5158,
+      "lng": 77.329,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1800__c2",
+       "name_en": "Gunpowder",
+       "name_he": "Gunpowder (תחמושת / רכש)",
+       "manufacturer": "SMPP Limited",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Contract Value: 500 crore INR (approx. USD 60M); Ban Duration: 1 year (until Nov 2027); Entities Barred: 3 (SMPP Ltd and associates).",
+       "specs_he": "שווי החוזה: 500 קרוֹר רופי (כ-60 מיליון דולר); משך ההשעיה: שנה אחת (עד נובמבר 2027); ישויות מושעות: 3 (SMPP Ltd ושותפותיה)."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-26-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/1798106660413.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Zetatek Supplies Precision Gimbals for India’s 51 kW Laser",
+     "caption_he": "הודו תיקפה נשק לייזר בעוצמה של 51 קילו-וואט עם שילוב גימבלים מדויקים",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Zetatek precision gimbal hardware for directed energy weapons",
+     "context_reason": "The image is a technical infographic directly showcasing the specific gimbal hardware mentioned in the story, including labels for the 51 kW DEW system.",
+     "dimensions": "800x1000",
+     "local_src": "img/2026-12-26-1800/A1.jpg"
+    },
+    "B1": {
+     "url": "https://esut.de/wp-content/uploads/2026/12/HERON-MK-2-IAI-300x177.jpg",
+     "outlet": "ESUT",
+     "caption_en": "Die Drohne Heron Mk II von Israel Aerospace Industries (IAI) im Flug. (Foto IAI)",
+     "caption_he": "התעשייה האווירית מתחרה מול בייקאר הטורקית על עסקת כטב״מים בבולגריה",
+     "credit_en": "Photo via ESUT",
+     "credit_he": "תמונה דרך ESUT",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "IAI Heron MK 2 drone in flight",
+     "context_reason": "The image directly depicts the specific military hardware mentioned in the headline and summary.",
+     "dimensions": "300x177",
+     "local_src": "img/2026-12-26-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/Mk14-NACES-Product-Image_resized.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Raphe mPhibr Studies Indigenous Fighter Ejection Seat Technology",
+     "caption_he": "חברת Raphe mPhibr ההודית החלה בבחינת היתכנות לייצור מקומי של כיסאות מפלט.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Martin-Baker Mk14 NACES ejection seat",
+     "context_reason": "The image depicts a fighter aircraft ejection seat, which is the exact subject matter of the article regarding the development of indigenous ejection seat technology.",
+     "dimensions": "1021x1600",
+     "local_src": "img/2026-12-26-1800/B2.jpg"
+    },
+    "C1": {
+     "url": "https://baykartech.com/_next/image?url=https%3A%2F%2Fcdn.baykartech.com%2Fmedia%2Fe0pKKqAAhV1F41tx5l23ds03yM3JrfNY.jpg&w=3840&q=75",
+     "outlet": "Baykar Technologies",
+     "caption_en": "AKINCI SCORES A DIRECT HIT WITH THE ŞAHİN-SOM-B1 CRUISE MISSILE!",
+     "caption_he": "כטב״ם ה-AKINCI הטורקי השלים ניסוי ירי מוצלח בטיל השיוט ŞAHİN-SOM-B1.",
+     "credit_en": "Photo via Baykar Technologies",
+     "credit_he": "תמונה דרך Baykar Technologies",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Baykar AKINCI UCAV in flight",
+     "context_reason": "The image features the specific UCAV mentioned in the headline and includes text confirming the test event, making it highly relevant to the story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-26-1800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-08T190855.609.jpg",
+     "outlet": "IDRW",
+     "caption_en": "SMPP Defence Firm Blacklisted by Munitions India for One Year",
+     "caption_he": "הודו: חברת SMPP הוכנסה ל״רשימה שחורה״ בעקבות חשד לשוחד במכרז אבק שריפה.",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "SMPP Limited corporate exhibition booth",
+     "context_reason": "The image shows the corporate booth of the company (SMPP) that is the subject of the blacklisting news, which is standard practice for illustrating corporate-related defense news.",
+     "dimensions": "640x480",
+     "local_src": "img/2026-12-26-1800/C2.jpg"
+    }
+   }
+  },
   "2026-12-26-1400": {
    "date": "2026-12-26",
    "slot": "1400",
