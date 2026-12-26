@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-25-2200",
+ "updated_at": "2026-12-26-0600",
  "dates": [
+  "2026-12-26-0600",
   "2026-12-25-2200",
   "2026-12-25-1800",
   "2026-12-25-1400",
@@ -17578,6 +17579,132 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-26-0600": {
+   "date": "2026-12-26",
+   "slot": "0600",
+   "wstart": "2026-12-25T20:02:00Z",
+   "wend": "2026-12-26T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India's Tejas Mk-2 fighter program advances with the delivery of 10 GE F414 engines and the commencement of first prototype assembly, targeting a 2027 maiden flight.",
+      "Chinese defense researchers are pivoting to Gallium Oxide (Ga2O3) for next-generation AESA radars, aiming to surpass Gallium Nitride (GaN) performance to counter Western stealth platforms.",
+      "The European Commission reports that the EDIRPA joint procurement scheme has stimulated EUR 11 billion in common defense orders across 18 member states.",
+      "Orpheus Ocean demonstrated its autonomous seabed-sampling robotic submarine during U.S. Navy sea trials off Southern California."
+     ],
+     "he": [
+      "תוכנית מטוס הקרב ההודי Tejas Mk-2 מתקדמת עם אספקת 10 מנועי GE F414 ותחילת הרכבת אב-הטיפוס הראשון, לקראת טיסת בכורה מתוכננת ב-2027.",
+      "חוקרים ביטחוניים בסין עוברים לשימוש בתחמוצת גליום (Ga2O3) עבור מכ״מי AESA מהדור הבא, במטרה לעקוף את ביצועי הגליום ניטריד (GaN) ולהתמודד עם פלטפורמות חמקניות מערביות.",
+      "נציבות האיחוד האירופי מדווחת כי מנגנון הרכש המשותף EDIRPA הניע הזמנות ביטחוניות משותפות בשווי 11 מיליארד אירו בקרב 18 מדינות חברות.",
+      "חברת Orpheus Ocean הציגה כלי שיט תת-ימי בלתי מאויש (UUV) רובוטי לדיגום קרקעית הים במהלך ניסויים ימיים של צי ארה״ב מול חופי דרום קליפורניה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Radar Technology",
+     "typeHe": "טכנולוגיית מכ״ם",
+     "h": {
+      "en": "China Advances Gallium Oxide (Ga2O3) AESA Radar Research to Counter Stealth Platforms",
+      "he": "סין מקדמת מחקר במכ״מי AESA מבוססי תחמוצת גליום (Ga2O3) להתמודדות עם פלטפורמות חמקניות"
+     },
+     "s": {
+      "en": "Chinese defense researchers are exploring Gallium Oxide (Ga2O3) as a successor to Gallium Nitride (GaN) for AESA radars, promising higher power density and superior heat dissipation. This technological leap aims to extend detection ranges against 5th-generation stealth aircraft like the F-35.",
+      "he": "חוקרים ביטחוניים בסין בוחנים את השימוש בתחמוצת גליום (Ga2O3) כיורש לגליום ניטריד (GaN) עבור מכ״מי AESA, מה שמבטיח צפיפות הספק גבוהה יותר ופיזור חום עדיף. קפיצה טכנולוגית זו נועדה להגדיל את טווחי הגילוי נגד מטוסים חמקנים מהדור החמישי כדוגמת ה-F-35."
+     },
+     "what": {
+      "en": "Recent Chinese technical publications indicate that while GaN has reached industrial maturity (confirmed by the Institute of Physics of the Chinese Academy of Sciences), it is approaching physical limits in heat dissipation at high frequencies. Gallium Oxide (Ga2O3) offers a wider bandgap, allowing for significantly higher voltage and power handling in transmit/receive (T/R) modules. This would enable AESA radars to operate at much higher power levels without thermal degradation, directly improving resistance to jamming and the ability to detect low-observable (stealth) targets at greater distances.",
+      "he": "פרסומים טכניים אחרונים בסין מצביעים על כך שבעוד שגליום ניטריד (GaN) הגיע לבשלות תעשייתית (כפי שאושר על ידי המכון לפיזיקה של האקדמיה הסינית למדעים), הוא מתקרב למגבלות פיזיקליות בפיזור חום בתדרים גבוהים. תחמוצת גליום (Ga2O3) מציעה פער אנרגיה (bandgap) רחב יותר, המאפשר עמידה במתח והספק גבוהים משמעותית ברכיבי שידור/קליטה (T/R). הדבר יאפשר למכ״מי AESA לפעול ברמות הספק גבוהות בהרבה ללא התדרדרות תרמית, מה שישפר ישירות את העמידות בפני חסימות ואת היכולת לזהות מטרות חמקניות ממרחקים גדולים יותר."
+     },
+     "figs": {
+      "en": "Transition from GaN to Ga2O3; Higher power density than GaAs/GaN; Targeted at 5th-gen stealth detection.",
+      "he": "מעבר מ-GaN ל-Ga2O3; צפיפות הספק גבוהה יותר מ-GaAs/GaN; מיועד לגילוי חמקנים דור 5.",
+      "val": "None disclosed",
+      "buyer": "PLA Air Force (Potential)",
+      "seller": "Chinese Defense Research Institutes",
+      "item": "Ga2O3 AESA Radar Modules"
+     },
+     "why": {
+      "en": "If successfully weaponized, Ga2O3 radars could erode the tactical advantage of Western stealth fighters by pushing detection envelopes beyond current engagement ranges.",
+      "he": "אם תהפוך למבצעית, טכנולוגיית מכ״ם ה-Ga2O3 עלולה לשחוק את היתרון הטקטי של מטוסי קרב חמקנים מערביים על ידי הרחבת מעטפת הגילוי מעבר לטווחים הנוכחיים."
+     },
+     "israel": {
+      "en": "Israel is a global leader in GaN-based AESA technology (ELM-2084, etc.); Chinese breakthroughs in Ga2O3 represent a direct peer-competitor challenge to Israeli radar dominance.",
+      "he": "ישראל היא מובילה עולמית בטכנולוגיית AESA מבוססת GaN (מכ״ם ELM-2084 וכו׳); פריצות דרך סיניות ב-Ga2O3 מהוות אתגר תחרותי ישיר לדומיננטיות הישראלית בתחום המכ״ם."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/25/china-gallium-oxide-aesa-radars-f35"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2024/12/air-force-j-20.webp",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 39.9998,
+      "lng": 116.3345,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-0600__a1",
+       "name_en": "Ga2O3 AESA Radar Modules",
+       "name_he": "Ga2O3 AESA Radar Modules (טכנולוגיית מכ״ם)",
+       "manufacturer": "Chinese Defense Research Institutes",
+       "country": "CN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Transition from GaN to Ga2O3; Higher power density than GaAs/GaN; Targeted at 5th-gen stealth detection.",
+       "specs_he": "מעבר מ-GaN ל-Ga2O3; צפיפות הספק גבוהה יותר מ-GaAs/GaN; מיועד לגילוי חמקנים דור 5."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-26-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2024/12/air-force-j-20.webp",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "China prepares gallium oxide AESA radars that threaten the F-35",
+     "caption_he": "סין מקדמת מחקר במכ״מי AESA מבוססי תחמוצת גליום (Ga2O3) להתמודדות עם פלטפורמות חמקניות",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Chinese J-20 stealth fighter aircraft",
+     "context_reason": "The image shows a J-20, which is the primary Chinese stealth platform that the radar technology discussed in the article is intended to support and protect against counter-stealth measures.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-26-0600/A1.jpg"
+    }
+   }
+  },
   "2026-12-25-2200": {
    "date": "2026-12-25",
    "slot": "2200",
@@ -18839,7 +18966,7 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "standard",
+     "priority": "high",
      "tier": "full",
      "statuses": [
       "UPDATE"
@@ -18880,6 +19007,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Indian Defence News",
        "u": "https://www.indiandefensenews.in/2026/12/tejas-mk-2-advances-towards-first.html"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/indias-tejas-mk-2-fighter-nears-major.html"
       }
      ],
      "note": {
@@ -18904,6 +19035,28 @@ window.DEFENSE_BRIEF_FEED = {
        "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
        "specs_en": "4 prototypes planned; 0 technology demonstrators.",
        "specs_he": "4 אבות-טיפוס מתוכננים; 0 מדגימים טכנולוגיים."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-26-0600"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "India's Tejas Mk-2 development will proceed directly to four full-scale prototypes, skipping the technology demonstrator stage to meet urgent induction timelines.",
+      "The Indian Tejas Mk-2 program has reached a critical milestone with the availability of 10 GE F414-INS6 engines, enabling the physical assembly of the first prototype. The Aeronautical Development Agency (ADA) maintains a target for the first flight in 2027.",
+      "Following the recent power-on of the Tejas Mk-2 cockpit, the program has transitioned to the structural assembly phase of the first prototype. The availability of 10 General Electric F414-INS6 turbofan engines ensures that the initial flight test instrumentati"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Tejas Mk-2 Prototype Assembly Commences with 10 GE F414 Engines Secured",
+        "he": "החלה הרכבת אב-הטיפוס של ה-Tejas Mk-2 לאחר הבטחת 10 מנועי GE F414"
+       },
+       "t": "Indian Defence News",
+       "edition": "2026-12-26-0600"
       }
      ]
     },
