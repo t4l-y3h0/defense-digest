@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-26-1000",
+ "updated_at": "2026-12-26-1400",
  "dates": [
+  "2026-12-26-1400",
   "2026-12-26-1000",
   "2026-12-26-0600",
   "2026-12-25-2200",
@@ -17580,6 +17581,410 @@
   }
  ],
  "digests": {
+  "2026-12-26-1400": {
+   "date": "2026-12-26",
+   "slot": "1400",
+   "wstart": "2026-12-26T08:02:00Z",
+   "wend": "2026-12-26T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "German-Ukrainian joint venture Quantum Frontline Industries completes delivery of 10,000 Linza 3.0 drones, planning a fivefold production increase for 2027.",
+      "India's DRDO initiates industry partnership for the BHEDAK High Power Microwave (HPM) system designed to neutralize drone swarms via electronic disruption.",
+      "The Indian aerospace sector advances with 28 companies bidding for a 350 kgf expendable turbojet program and the unveiling of the Tejas Mk-2's advanced digital cockpit."
+     ],
+     "he": [
+      "המיזם המשותף הגרמני-אוקראיני Quantum Frontline Industries השלים אספקת 10,000 כטב״מים מדגם Linza 3.0, עם תוכנית להגדלת כושר הייצור פי חמישה במהלך שנת 2027.",
+      "ארגון ה-DRDO ההודי החל בחיפוש שותפים תעשייתיים לפיתוח וייצור מערכת BHEDAK, נשק מיקרוגל בעוצמה גבוהה (HPM) המיועד לנטרול נחילי כטב״מים באמצעות שיבוש אלקטרוני.",
+      "מגזר התעופה הביטחונית בהודו מתקדם עם 28 חברות המתמודדות על פרויקט מנוע טורבו-סילון מתכלה (350 ק״ג דחף) וחשיפת תא הטייס הדיגיטלי המתקדם של ה-Tejas Mk-2."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "C-UAS / HPM",
+     "typeHe": "לוחמה בכטב״ם / HPM",
+     "h": {
+      "en": "DRDO Initiates Industry Partnership for BHEDAK High Power Microwave C-UAS System",
+      "he": "ה-DRDO ההודי מחפש שותפים תעשייתיים למערכת BHEDAK - נשק מיקרוגל להגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "The Microwave Tube Research and Development Centre (MTRDC) issued an EOI for a development-cum-production partner for the BHEDAK 'smart' microwave weapon.",
+      "he": "מרכז MTRDC של ה-DRDO פרסם בקשה להבעת עניין (EOI) לשותף פיתוח וייצור עבור BHEDAK, נשק מיקרוגל 'חכם' לנטרול אלקטרוני של כטב״מים."
+     },
+     "what": {
+      "en": "BHEDAK is a non-kinetic directed energy weapon designed to disable or destroy the electronic components of drones and other precision-guided munitions without using physical projectiles. The MTRDC (under DRDO) is seeking a partner to handle system design, assembly, and testing to prepare for large-scale manufacture. The system utilizes pulsed power and high-frequency microwave technology to counter drone swarms. The initial Expression of Interest (EOI) deadline was recently extended to mid-December 2026 to accommodate more industry applicants.",
+      "he": "BHEDAK היא מערכת אנרגיה מכוונת לא-קינטית המיועדת לנטרל או להשמיד רכיבים אלקטרוניים של כטב״מים וחימוש מדויק אחר ללא שימוש במיירטים פיזיים. מרכז MTRDC (תחת ה-DRDO) מחפש שותף לניהול התכנון, ההרכבה והניסויים לקראת ייצור המוני. המערכת עושה שימוש בטכנולוגיית הספק פולסי ומיקרוגל בתדר גבוה להתמודדות עם נחילי כטב״מים. המועד האחרון להגשת הצעות הוארך לאחרונה לאמצע דצמבר 2026 כדי לאפשר ליותר חברות להגיש מועמדות."
+     },
+     "figs": {
+      "en": "Tender Ref: 2026_DRDO_798379_1; EOI issued Nov 12, 2026; Deadline extended to Dec 17, 2026.",
+      "he": "סימוכין מכרז: 2026_DRDO_798379_1; פרסום EOI ב-12 בנובמבר 2026; המועד הוארך ל-17 בדצמבר 2026.",
+      "val": "None disclosed",
+      "buyer": "DRDO MTRDC",
+      "seller": "TBD (Development cum Production Partner)",
+      "item": "BHEDAK HPM System"
+     },
+     "why": {
+      "en": "Represents India's shift toward directed energy weapons (DEW) as a cost-effective solution for the high-volume threat of drone swarms, reducing reliance on expensive kinetic interceptors.",
+      "he": "מהלך זה מייצג את המעבר של הודו לעבר נשק אנרגיה מכוונת (DEW) כפתרון חסכוני לאיום נחילי הכטב״מים, תוך הפחתת התלות במיירטים קינטיים יקרים."
+     },
+     "israel": {
+      "en": "Directly parallels Israeli HPM developments like Rafael's Scorpius and IAI's electronic warfare suites; indicates a growing global market for non-kinetic C-UAS solutions where Israel holds a technological lead.",
+      "he": "הפיתוח מקביל ישירות למיזמי HPM ישראליים כמו מערכת Scorpius של רפאל וחליפות הלוחמה האלקטרונית של התעשייה האווירית; הדבר מעיד על שוק עולמי צומח לפתרונות הגנה נגד כטב״מים לא-קינטיים, תחום שבו לישראל יש יתרון טכנולוגי."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-24T130903.004.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5822,
+      "lng": 77.4065,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1400__a1",
+       "name_en": "BHEDAK HPM System",
+       "name_he": "BHEDAK HPM System (לוחמה בכטב״ם / HPM)",
+       "manufacturer": "TBD (Development cum Production Partner)",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Tender Ref: 2026_DRDO_798379_1; EOI issued Nov 12, 2026; Deadline extended to Dec 17, 2026.",
+       "specs_he": "סימוכין מכרז: 2026_DRDO_798379_1; פרסום EOI ב-12 בנובמבר 2026; המועד הוארך ל-17 בדצמבר 2026."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "UAV Production",
+     "typeHe": "ייצור כטב״ם",
+     "h": {
+      "en": "German-Ukrainian JV Delivers 10,000 Drones; Plans 5x Capacity Expansion for 2027",
+      "he": "המיזם המשותף הגרמני-אוקראיני סיפק 10,000 כטב״מים; מתכנן הגדלת כושר הייצור פי 5 ב-2027"
+     },
+     "s": {
+      "en": "Quantum Frontline Industries completed its initial 10,000-unit order of Linza 3.0 drones in ten months and secured a follow-on contract for 2027.",
+      "he": "מיזם Quantum Frontline Industries השלים הזמנה ראשונית של 10,000 כטב״מי Linza 3.0 תוך עשרה חודשים וחתם על חוזה המשך לאספקה בשנת 2027."
+     },
+     "what": {
+      "en": "The joint venture between Germany's Quantum Systems and Ukraine's Frontline Robotics established a factory in Lower Saxony in early 2026. The facility produced 10,000 Linza 3.0 multipurpose drones within its first ten months of operation. A new contract for 2027 involves supplying the National Guard of Ukraine with additional Linza 3.0 units and Zoom 3.0 reconnaissance drones. The venture aims to quintuple its production capacity to meet rising demand for Ukrainian-developed, German-manufactured tactical systems.",
+      "he": "המיזם המשותף בין Quantum Systems הגרמנית ל-Frontline Robotics האוקראינית הקים מפעל בסקסוניה התחתונה בתחילת 2026. המפעל ייצר 10,000 כטב״מים רב-תכליתיים מדגם Linza 3.0 בעשרת חודשי פעילותו הראשונים. חוזה חדש לשנת 2027 כולל אספקת יחידות Linza 3.0 נוספות וכטב״מי סיור מדגם Zoom 3.0 למשמר הלאומי של אוקראינה. המיזם שואף להגדיל את כושר הייצור פי חמישה כדי לענות על הביקוש הגובר למערכות טקטיות בפיתוח אוקראיני וייצור גרמני."
+     },
+     "figs": {
+      "en": "10,000 drones delivered; 5x production increase planned for 2027; Models: Linza 3.0, Zoom 3.0.",
+      "he": "10,000 כטב״מים סופקו; תכנון להגדלת ייצור פי 5 ב-2027; דגמים: Linza 3.0, Zoom 3.0.",
+      "val": "None disclosed",
+      "buyer": "National Guard of Ukraine",
+      "seller": "Quantum Frontline Industries (Quantum Systems & Frontline Robotics)",
+      "item": "Linza 3.0 & Zoom 3.0 UAVs"
+     },
+     "why": {
+      "en": "Demonstrates the successful scaling of Ukrainian combat-proven designs using German industrial manufacturing standards, creating a sustainable pipeline for high-attrition tactical UAVs.",
+      "he": "הפרויקט מדגים את ההצלחה בשילוב תכנונים אוקראיניים מוכחי קרב עם סטנדרטים של ייצור תעשייתי גרמני, תוך יצירת צינור אספקה בר-קיימא לכטב״מים טקטיים בעלי שיעור שחיקה גבוה."
+     },
+     "israel": {
+      "en": "Quantum Systems is a direct competitor to Israeli tactical UAV manufacturers (e.g., Elbit, BlueBird) in the European and global markets; this JV model sets a precedent for rapid industrialization of loitering and ISR platforms.",
+      "he": "חברת Quantum Systems מהווה מתחרה ישירה ליצרניות כטב״מים טקטיים ישראליות (כגון אלביט ובלובירד) בשוק האירופי והעולמי; מודל המיזם המשותף הזה מהווה תקדים לתיעוש מהיר של פלטפורמות חימוש משוטט וסיור."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/04-drone-production.webp",
+     "photo_outlet": "UK Defence Journal",
+     "update_of": {
+      "edition": "2026-11-20",
+      "id": "B4",
+      "uid": "2026-11-20__B4",
+      "date": "2026-11-20",
+      "h": {
+       "en": "Quantum Frontline Industries plans fivefold German drone production expansion in 2027 after repeat Ukraine order",
+       "he": "Quantum Frontline Industries מתכננת להגדיל פי 5 את ייצור הכטב\"מים בגרמניה ב-2027 בעקבות הזמנה חוזרת מאוקראינה"
+      },
+      "prev_summary": {
+       "en": "Quantum Frontline Industries announced a fivefold production expansion in Germany following a new drone order from Ukraine.",
+       "he": "חברת Quantum Frontline Industries הודיעה על הרחבת כושר הייצור בגרמניה פי חמישה בעקבות הזמנה חדשה של כטב״מים מאוקראינה."
+      },
+      "new_info": {
+       "en": "The company completed the delivery of the initial 10,000 Linza 3.0 drones and confirmed the follow-on contract for 2027.",
+       "he": "החברה השלימה את מסירת המשלוח הראשוני של 10,000 כטב״מי Linza 3.0 ואישרה את חוזה ההמשך לשנת 2027."
+      }
+     },
+     "geo": {
+      "lat": 50.8765,
+      "lng": 7.0394,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1400__b1",
+       "name_en": "Linza 3.0 & Zoom 3.0 UAVs",
+       "name_he": "Linza 3.0 & Zoom 3.0 UAVs (ייצור כטב״ם)",
+       "manufacturer": "Quantum Frontline Industries (Quantum Systems & Frontline Robotics)",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "10,000 drones delivered; 5x production increase planned for 2027; Models: Linza 3.0, Zoom 3.0.",
+       "specs_he": "10,000 כטב״מים סופקו; תכנון להגדלת ייצור פי 5 ב-2027; דגמים: Linza 3.0, Zoom 3.0."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Propulsion",
+     "typeHe": "הנעה",
+     "h": {
+      "en": "28 Indian Firms Express Interest in GTRE 350 kgf Expendable Turbojet Engine",
+      "he": "28 חברות הודיות הביעו עניין במנוע טורבו-סילון מתכלה (350 ק״ג דחף) של GTRE"
+     },
+     "s": {
+      "en": "DRDO's Gas Turbine Research Establishment (GTRE) identified 28 companies, including Bharat Forge and Tata Advanced Systems, for a pre-tender to produce small expendable turbojet engines.",
+      "he": "מנהלת GTRE של ה-DRDO זיהתה 28 חברות, ביניהן Bharat Forge ו-Tata Advanced Systems, למכרז מוקדם לייצור מנועי טורבו-סילון קטנים ומתכלים."
+     },
+     "what": {
+      "en": "The project aims to boost indigenous production of 350 kgf thrust class turbojet engines for disposable applications such as cruise missiles or target drones. Participating firms include major players like HAL, Godrej & Boyce, and PTC Industries, alongside specialized startups like Sagar Defence Engineering. The tenders (GTRE/27DCT002/CMS I and 2026_DRDO_782637_1) focus on metal working, aeronautics, and systems integration for high-volume engine manufacturing.",
+      "he": "הפרויקט נועד להגביר את הייצור המקומי של מנועי טורבו-סילון בקטגוריית דחף של 350 ק״ג עבור יישומים חד-פעמיים כמו טילי שיוט או כטב״מי מטרה. החברות המשתתפות כוללות שחקניות גדולות כמו HAL ו-PTC Industries לצד חברות הזנק (סטארטאפים) מתמחות. המכרזים מתמקדים בעיבוד שבבי, אווירונאוטיקה ואינטגרציית מערכות לייצור מנועים בכמויות גדולות."
+     },
+     "figs": {
+      "en": "350 kgf thrust; 28 companies identified; Tenders: GTRE/27DCT002/CMS I, 2026_DRDO_782637_1.",
+      "he": "דחף של 350 ק״ג; 28 חברות זוהו; מכרזים: GTRE/27DCT002/CMS I, 2026_DRDO_782637_1.",
+      "val": "None disclosed",
+      "buyer": "DRDO GTRE",
+      "seller": "28 Indian Companies (Candidates)",
+      "item": "350 kgf Expendable Turbojet Engine"
+     },
+     "why": {
+      "en": "Strengthens India's domestic supply chain for missile propulsion, reducing reliance on imported small engines for tactical strike platforms.",
+      "he": "מהלך זה מחזק את שרשרת האספקה המקומית של הודו להנעת טילים, תוך הפחתת התלות במנועים קטנים מיובאים עבור פלטפורמות תקיפה טקטיות."
+     },
+     "israel": {
+      "en": "The expansion of India's indigenous engine capability may impact future joint ventures or export opportunities for Israeli propulsion systems used in similar classes of loitering munitions.",
+      "he": "התרחבות יכולת ייצור המנועים העצמית של הודו עשויה להשפיע על מיזמים משותפים עתידיים או על הזדמנויות ייצוא של מערכות הנעה ישראליות המשמשות בחימושים משוטטים דומים."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-gtre-expendable-engine-28-indian-companies"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-25T164931.857.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.7559,
+      "lng": 77.1979,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1400__b2",
+       "name_en": "350 kgf Expendable Turbojet Engine",
+       "name_he": "350 kgf Expendable Turbojet Engine (הנעה)",
+       "manufacturer": "28 Indian Companies (Candidates)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "350 kgf thrust; 28 companies identified; Tenders: GTRE/27DCT002/CMS I, 2026_DRDO_782637_1.",
+       "specs_he": "דחף של 350 ק״ג; 28 חברות זוהו; מכרזים: GTRE/27DCT002/CMS I, 2026_DRDO_782637_1."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Avionics",
+     "typeHe": "אווירוניקה למטוסי קרב",
+     "h": {
+      "en": "Tejas Mk-2 Advanced Digital Cockpit Unveiled as Major Leap Over Mk-1A",
+      "he": "נחשף תא הטייס הדיגיטלי המתקדם של ה-Tejas Mk-2: קפיצת מדרגה משמעותית לעומת ה-Mk-1A"
+     },
+     "s": {
+      "en": "The Tejas Mk-2 fighter program has integrated a new advanced digital cockpit featuring enhanced situational awareness and pilot-vehicle interface improvements.",
+      "he": "תוכנית מטוס הקרב Tejas Mk-2 שילבה תא טייס דיגיטלי חדש ומתקדם, המציע מודעות מצבית משופרת ושיפורים בממשק אדם-מכונה."
+     },
+     "what": {
+      "en": "The Tejas Mk-2's cockpit represents a significant technological evolution from the Mk-1A variant, incorporating large area displays (LAD) and advanced avionics suites to support multi-role combat operations. This digital architecture is designed to reduce pilot workload and integrate seamlessly with future indigenous sensors and weapons.",
+      "he": "תא הטייס של ה-Tejas Mk-2 מהווה אבולוציה טכנולוגית משמעותית בהשוואה לגרסת ה-Mk-1A, וכולל מסכי תצוגה רחבי שטח (LAD) וחליפות אווירוניקה מתקדמות התומכות במשימות קרב רב-זירתיות. הארכיטקטורה הדיגיטלית תוכננה להפחתת עומס העבודה על הטייס ולאינטגרציה חלקה עם חיישנים וחימושים עתידיים מתוצרת מקומית."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "HAL / ADA",
+      "item": "Tejas Mk-2 Digital Cockpit"
+     },
+     "why": {
+      "en": "Critical milestone for India's 4.5-generation fighter program, ensuring the platform remains competitive with modern Western and Chinese counterparts.",
+      "he": "אבן דרך קריטית בתוכנית מטוס הקרב מדור 4.5 של הודו, המבטיחה כי הפלטפורמה תישאר תחרותית אל מול מקבילותיה המערביות והסיניות המודרניות."
+     },
+     "israel": {
+      "en": "Israeli defense firms (e.g., Elbit Systems) have historically provided avionics and HUDs for the Tejas program; the shift to a more advanced indigenous digital cockpit may change the scope of future Israeli industrial participation.",
+      "he": "חברות ביטחוניות ישראליות (דוגמת אלביט מערכות) סיפקו בעבר אווירוניקה ומערכות תצוגה עילית (HUD) לתוכנית ה-Tejas; המעבר לתא טייס דיגיטלי מקומי מתקדם עשוי להשפיע על היקף השתתפותן של התעשיות הישראליות בעתיד."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/tejas-mk-2s-advanced-digital-cockpit.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8HxKHRtUSN-cn1738lI-7bsCLHM0zKHxTHfmI5p8y7PHTI2Wwkjrq9TtIs8_iFGLEKq-Ym6fTbDPz_0_Aj_gJnEMdYDeIK5pdGEgXNvT1gDt5fSlfUbOvuTgeIWfztle8uFuF3Ap8csL7xorOZ2OgkQMXVsPkU5siXDhE6SJ9TmVxvJZMycpkXclfza4/s1600/LCA_Tejas_MK-1A_MK-2_Cockpits_1.jpg",
+     "photo_outlet": "Indian Defence News",
+     "geo": {
+      "lat": 28.5301,
+      "lng": 77.3835,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-26-1400__b3",
+       "name_en": "Tejas Mk-2 Digital Cockpit",
+       "name_he": "Tejas Mk-2 Digital Cockpit (אווירוניקה למטוסי קרב)",
+       "manufacturer": "HAL / ADA",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-26-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-24T130903.004.jpg",
+     "outlet": "IDRW",
+     "caption_en": "BHEDAK: DRDO’s New Weapon Against Drone Swarms",
+     "caption_he": "ה-DRDO ההודי מחפש שותפים תעשייתיים למערכת BHEDAK - נשק מיקרוגל להגנה נגד כטב״מים",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "High-power microwave (HPM) directed energy weapon system mounted on a military truck",
+     "context_reason": "The image depicts a mobile high-power microwave directed energy system, which is the exact technology class described in the article regarding the BHEDAK C-UAS project.",
+     "dimensions": "783x392",
+     "local_src": "img/2026-12-26-1400/A1.jpg"
+    },
+    "B1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/04-drone-production.webp",
+     "outlet": "UK Defence Journal",
+     "caption_en": "German-Ukrainian factory finishes ten thousand drone order",
+     "caption_he": "המיזם המשותף הגרמני-אוקראיני סיפק 10,000 כטב״מים; מתכנן הגדלת כושר הייצור פי 5 ב-2027",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A large batch of assembled tactical drones in a production facility",
+     "context_reason": "The image directly depicts a large quantity of military-style drones, which aligns perfectly with the story about a factory completing a 10,000-unit drone order.",
+     "dimensions": "1591x1080",
+     "local_src": "img/2026-12-26-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-25T164931.857.jpg",
+     "outlet": "IDRW",
+     "caption_en": "GTRE’s 350 kgf Turbojet Draws Interest from 28 Companies",
+     "caption_he": "28 חברות הודיות הביעו עניין במנוע טורבו-סילון מתכלה (350 ק״ג דחף) של GTRE",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Small expendable turbojet engine on a test stand",
+     "context_reason": "The image depicts a small turbojet engine, which is the exact subject matter of the article regarding GTRE's 350 kgf expendable engine project.",
+     "dimensions": "516x387",
+     "local_src": "img/2026-12-26-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8HxKHRtUSN-cn1738lI-7bsCLHM0zKHxTHfmI5p8y7PHTI2Wwkjrq9TtIs8_iFGLEKq-Ym6fTbDPz_0_Aj_gJnEMdYDeIK5pdGEgXNvT1gDt5fSlfUbOvuTgeIWfztle8uFuF3Ap8csL7xorOZ2OgkQMXVsPkU5siXDhE6SJ9TmVxvJZMycpkXclfza4/s1600/LCA_Tejas_MK-1A_MK-2_Cockpits_1.jpg",
+     "outlet": "Indian Defence News",
+     "caption_en": "Tejas Mk-2 Advanced Digital Cockpit Unveiled as Major Leap Over Mk-1A",
+     "caption_he": "נחשף תא הטייס הדיגיטלי המתקדם של ה-Tejas Mk-2: קפיצת מדרגה משמעותית לעומת ה-Mk-1A",
+     "credit_en": "Photo via Indian Defence News",
+     "credit_he": "תמונה דרך Indian Defence News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Side-by-side comparison of Tejas Mk-1A and Mk-2 fighter aircraft cockpits",
+     "context_reason": "The image directly illustrates the subject of the article by providing a visual comparison between the cockpit configurations of the Tejas Mk-1A and the newer Mk-2.",
+     "dimensions": "675x276",
+     "local_src": "img/2026-12-26-1400/B3.jpg"
+    }
+   }
+  },
   "2026-12-26-1000": {
    "date": "2026-12-26",
    "slot": "1000",
@@ -235367,6 +235772,77 @@
      ]
     },
     {
+     "id": "A13",
+     "domain": "air",
+     "priority": "std",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "South Korea / Romania",
+     "countryHe": "דרום קוריאה / רומניה",
+     "type": "C-UAS & UGV Field Demonstration",
+     "typeHe": "הדגמת שדה C-UAS ורכב בלתי מאויש",
+     "date": "2026-11-19",
+     "h": {
+      "en": "Briefly noted: Hanwha demonstrates short-range AESA C-UAS suite and GRUNT UGV on Romanian C2 networks",
+      "he": "בקצרה: Hanwha הדגימה ברומניה אינטגרציית מכ\"ם AESA נגד כטב\"מים ורכב בלתי מאויש GRUNT ברשת השו\"ב המקומית"
+     },
+     "s": {
+      "en": "Briefly noted: Hanwha Aerospace Romania disclosed results from Romanian Land Forces Experiment 26.2, demonstrating its M-SAM-derived AESA C-UAS radar, EO/IR, jammer, and GRUNT UGV feeding live NATO-standard data into Romanian C2.",
+      "he": "בקצרה: Hanwha פרסמה ממצאי תרגיל Experiment 26.2 ברומניה, שבו מכ\"ם AESA קצר-טווח נגד כטב\"מים וכלי הרכב הבלתי מאויש GRUNT העבירו נתונים חיים לרשתות השו\"ב הרומניות."
+     },
+     "what": {
+      "en": "Briefly noted in the digest — Hanwha Aerospace Romania released results on November 19 from Romanian Land Forces Experiment 26.2 at the Prislop range (Oct 26–30), showing Hanwha Systems' short-range AESA counter-drone radar, TAS-815K EO/IR tracker, RF scanner, and jammer forcing target drones down in heavy rain and fog while sharing NATO-standard C2 tracks alongside the GRUNT unmanned ground vehicle.",
+      "he": "בקצרה בדוח — Hanwha רומניה דיווחה ב-19 בנובמבר על תוצאות ניסוי Experiment 26.2 של צבא היבשה הרומני, שבו פעלה חבילת ה-C-UAS של Hanwha Systems (מכ\"ם AESA, מצלמת TAS-815K ומשבש RF) בגשם ובערפל לצד הכלי הקרקעי הבלתי מאויש GRUNT תוך שידור תמונת מצב בתקן נאט\"ו."
+     },
+     "figs": {
+      "en": "Systems: Hanwha Systems short-range AESA C-UAS suite (M-SAM MFR tech) + GRUNT UGV • Venue: Experiment 26.2, Prislop Range, Romania.",
+      "he": "מערכות: מכ\"ם ‏AESA C-UAS של Hanwha Systems + כלי ‏GRUNT UGV • זירה: רומניה."
+     },
+     "why": {
+      "en": "Briefly noted in the digest — reinforces Hanwha's European localization push following its U.S. C-UAS radar export breakthrough.",
+      "he": "בקצרה בדוח — מחזק את מאמצי החדירה של Hanwha לשוק האירופי במערכות נ\"מ וכלים בלתי מאוישים."
+     },
+     "israel": {
+      "en": "No direct implication.",
+      "he": "אין השלכה ישירה."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-Romanian-military-networks-in-exercise/"
+      },
+      {
+       "t": "Defence Blog",
+       "u": "https://defence-blog.com/south-korean-firm-wants-to-sell-romania-unmanned-army-vehicles/"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Hanwha field exercise disclosure corroborated by Defence Industry Europe and Defence Blog.",
+      "he": "מאומת — הודעת Hanwha על תרגיל השדה אומתה ב-Defence Industry Europe ו-Defence Blog."
+     },
+     "geo": {
+      "lat": 37.367,
+      "lng": 127.0974,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-19__a13",
+       "name_en": "C-UAS & UGV Field Demonstration",
+       "name_he": "הדגמת שדה C-UAS ורכב בלתי מאויש",
+       "manufacturer": "South Korea / Romania",
+       "country": "South Korea / Romania",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Systems: Hanwha Systems short-range AESA C-UAS suite (M-SAM MFR tech) + GRUNT UGV • Venue: Experiment 26.2, Prislop Range, Romania.",
+       "specs_he": "מערכות: מכ\"ם ‏AESA C-UAS של Hanwha Systems + כלי ‏GRUNT UGV • זירה: רומניה."
+      }
+     ]
+    },
+    {
      "id": "B1",
      "domain": "aerial",
      "priority": "std",
@@ -240750,24 +241226,16 @@
      },
      "src": [
       {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/hanwha-systems-signs-u-s-counter-drone-radar-export-deal-with-rebellion-industries-with-deliveries-due-by-early-2027/"
-      },
-      {
-       "t": "Defence Industry Europe",
-       "u": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-Romanian-military-networks-in-exercise/"
-      },
-      {
-       "t": "Defence Blog",
-       "u": "https://defence-blog.com/south-korean-firm-wants-to-sell-romania-unmanned-army-vehicles/"
-      },
-      {
        "t": "The Korea Times",
        "u": "https://www.koreatimes.co.kr/business/companies/20261118/hanwha-systems-wins-1st-us-deal-for-short-range-aesa-radar"
       },
       {
        "t": "The Korea Herald",
        "u": "https://www.koreaherald.com/article/10940939"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/hanwha-systems-signs-u-s-counter-drone-radar-export-deal-with-rebellion-industries-with-deliveries-due-by-early-2027/"
       }
      ],
      "note": {
@@ -240791,30 +241259,6 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Seller: Hanwha Systems (South Korea) • Buyer: Rebellion Industries (USA) • System: Short-range AESA C-UAS radar (~10 km range) + Sensor OS integration • Value: Undisclosed (pilot contract) • Delivery: Through early 2027 • Deal/Report Date: 2026-11-18.",
        "specs_he": "מוכר: Hanwha Systems • רוכש: Rebellion Industries (ארה\"ב) • מערכת: מכ\"ם AESA קצר-טווח נגד כטב\"מים (~10 ק\"מ) + שילוב Sensor OS • שווי: לא פורסם • אספקה: עד תחילת 2027 • תאריך דיווח: ‪18.11.2026‬."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-19"
-     ],
-     "_all_countries": [
-      "kr",
-      "ro",
-      "us"
-     ],
-     "_merged_facts": [
-      "South Korea's Hanwha Systems signed a pilot supply contract with U.S. defense tech firm Rebellion Industries for compact short-range AESA C-UAS radars integrated with Sensor OS software, with deliveries running through early 2027.",
-      "Briefly noted: Hanwha Aerospace Romania disclosed results from Romanian Land Forces Experiment 26.2, demonstrating its M-SAM-derived AESA C-UAS radar, EO/IR, jammer, and GRUNT UGV feeding live NATO-standard data into Romanian C2.",
-      "Briefly noted in the digest — Hanwha Aerospace Romania released results on November 19 from Romanian Land Forces Experiment 26.2 at the Prislop range (Oct 26–30), showing Hanwha Systems' short-range AESA counter-drone radar, TAS-815K EO/IR tracker, RF scanner,"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Briefly noted: Hanwha demonstrates short-range AESA C-UAS suite and GRUNT UGV on Romanian C2 networks",
-        "he": "בקצרה: Hanwha הדגימה ברומניה אינטגרציית מכ\"ם AESA נגד כטב\"מים ורכב בלתי מאויש GRUNT ברשת השו\"ב המקומית"
-       },
-       "t": "Defence Industry Europe",
-       "edition": "2026-11-19"
       }
      ]
     },
@@ -278798,16 +279242,8 @@
        "u": "https://www.mbda-systems.com/press-releases/mbda-unveils-sea-warden/"
       },
       {
-       "t": "Naval Group Release",
-       "u": "https://www.naval-group.com/en/news/euronaval-2024-naval-group-unveils-mpls"
-      },
-      {
        "t": "Naval News",
        "u": "https://www.navalnews.com/naval-news/2024/11/euronaval-2024-mbda-unveils-sea-warden-naval-c-uas-system/"
-      },
-      {
-       "t": "Jane's Defence Weekly",
-       "u": "https://www.janes.com/defence-news/news-detail/euronaval-2024-naval-group-debuts-mpls"
       }
      ],
      "note": {
@@ -278835,29 +279271,6 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Architecture: Open, scalable C2 with integrated AI threat prioritizing. Hard-kill: Mistral 3 SAM (up to 8 km aerial), Akeron MP (anti-USV surface strike), and CILAS HELMA-P 2 kW+ laser weapon. Sensor integration: 360-degree radar, passive RF, EO/IR turrets. Unveil date: 2026-11-04.",
        "specs_he": "ארכיטקטורה: שו\"ב פתוח ומודולרי עם תיעדוף איומים מבוסס בינה מלאכותית. אמצעי סיכול: טילי מיסטרל 3 (יירוט אווירי עד 8 ק\"מ), טילי אקרון MP (נגד כשב\"מים ימיים) ולייזר HELMA-P מתוצרת CILAS. חיישנים: מכ\"ם 360 מעלות, גילוי RF פסיבי ומטע\"דים אלקטרו-אופטיים. תאריך חשיפה: 2026-11-04."
-      }
-     ],
-     "merged_count": 2,
-     "merged_from": [
-      "2026-11-04"
-     ],
-     "_all_countries": [
-      "eu",
-      "fr"
-     ],
-     "_merged_facts": [
-      "MBDA unveils 'Sea Warden' modular naval C-UAS and multi-layer surface defense suite at Euronaval 2026",
-      "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
-      "Naval Group showcased its production-standard Multi-Purpose Modular Launching System (MPLS) at Euronaval 2026, formalizing teaming agreements with European missile and munition primes. Breaking the 'one launcher, one weapon' paradigm, MPLS is a dual-axis train"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
-        "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
-       },
-       "t": "Naval Group Release",
-       "edition": "2026-11-04"
       }
      ]
     },
@@ -278929,6 +279342,77 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "Armament: 6 to 8 ready-to-fire Mistral 3 missiles per launcher (16 missiles in standard twin-launcher warship fit) alongside decoy mortars. Interceptor: Mach 2.7, 8 km range, fire-and-forget IIR seeker. Primary fleet operators: French Navy (FDI, FREMM) and Republic of Singapore Navy (Formidable-class frigates).",
        "specs_he": "חימוש: 6 עד 8 טילי מיסטרל 3 למשגר (16 טילים בהתקנה זוגית תקנית בספינה) לצד מרגמות הטעיה. טיל: מהירות 2.7 מאך, טווח 8 ק\"מ, ביות תת-אדום הדמייתי. ציים מפעילים: הצי הצרפתי (FDI ו-FREMM) וצי סינגפור (פריגטות מדגם Formidable)."
+      }
+     ]
+    },
+    {
+     "id": "A5",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "France / Europe",
+     "countryHe": "צרפת / אירופה",
+     "type": "New Capability / Naval Air Defense",
+     "typeHe": "יכולת חדשה / הגנה אווירית ימית",
+     "date": "2026-11-04",
+     "h": {
+      "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
+      "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
+     },
+     "what": {
+      "en": "Naval Group showcased its production-standard Multi-Purpose Modular Launching System (MPLS) at Euronaval 2026, formalizing teaming agreements with European missile and munition primes. Breaking the 'one launcher, one weapon' paradigm, MPLS is a dual-axis trainable turret utilizing four interchangeable modular pods reconfigurable at sea. MoUs were signed with MBDA (Mistral 3 SAM and Akeron MP missiles), Thales (70mm laser-guided rockets and LMMs), and KNDS (guided loitering ammunition).",
+      "he": "חברת Naval Group הציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית הרב-משימתית MPLS, וחתמה על הסכמי שיתוף פעולה עם יצרניות חימוש מובילות באירופה. המערכת שוברת את התפיסה של משגר ייעודי לחימוש יחיד באמצעות צריח מיוצב דו-צירי הכולל ארבעה מארזים מודולריים הניתנים להחלפה בים. נחתמו הסכמים עם MBDA (טילי מיסטרל ואקרון), תאלס (רקטות מונחות 70 מ\"מ) ו-KNDS (חימושים משוטטים)."
+     },
+     "figs": {
+      "en": "Loaded weight: <3,500 kg (compatible with corvettes and light OPVs like Gowind-class). Payload capacity: 1,000 kg across four modules. Range: Up to 8 km for aerial/surface point defense. Multi-role loadout: Mistral 3 SAM, Akeron MP, C-UAS rockets, and CANTO anti-torpedo decoys.",
+      "he": "משקל כולל: פחות מ-3,500 ק\"ג (מתאים לקורבטות ולספינות סיור קלות מדגם Gowind). כושר נשיאה: 1,000 ק\"ג בארבעה מארזים. טווח: עד 8 ק\"מ ליירוט אווירי ושטחי. מגוון חימוש: טילי נ\"מ מיסטרל 3, טילי אקרון MP, רקטות נגד רחפנים ומטעני הטעיה נגד טורפדו CANTO."
+     },
+     "why": {
+      "en": "Addresses the severe deck-space and weight limitations of modern corvettes and light combatants, providing adaptable multi-threat point defense against saturating missile, drone, and surface craft attacks.",
+      "he": "פותרת את מגבלות המשקל והמקום החמורות בספינות קרב קלות ובקורבטות, ומספקת מענה גמיש ורב-ממדי נגד מתקפות רוויה משולבות של טילים, רחפנים וסירות תקיפה."
+     },
+     "israel": {
+      "en": "Competes in the international naval weapon station market against Rafael's Typhoon and integrated C-Dome remote naval weapon stations.",
+      "he": "מתחרה בשוק עמדות הנשק הימיות מול עמדות הטייפון של רפאל ומערכות C-Dome המשולבות בספינות סיור וקורבטות."
+     },
+     "src": [
+      {
+       "t": "Naval Group Release",
+       "u": "https://www.naval-group.com/en/news/euronaval-2024-naval-group-unveils-mpls"
+      },
+      {
+       "t": "Jane's Defence Weekly",
+       "u": "https://www.janes.com/defence-news/news-detail/euronaval-2024-naval-group-debuts-mpls"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — formal prime manufacturer unveiling and industrial teaming at Euronaval.",
+      "he": "מאומת — חשיפה רשמית של היצרן והסכמי שיתוף פעולה ב-Euronaval."
+     },
+     "s": {
+      "en": "Naval Group showcases Multi-Purpose Modular Launching System (MPLS) with interchangeable Mistral 3, Akeron, and C-UAS rocket pods at Euronaval 2026",
+      "he": "חברת Naval Group מציגה בתערוכת Euronaval 2026 את מערכת השיגור המודולרית MPLS המשלבת טילי מיסטרל 3, אקרון ורקטות C-UAS"
+     },
+     "geo": {
+      "lat": 48.8765,
+      "lng": 2.2211,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-11-04__a5",
+       "name_en": "New Capability / Naval Air Defense",
+       "name_he": "יכולת חדשה / הגנה אווירית ימית",
+       "manufacturer": "France / Europe",
+       "country": "France / Europe",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Loaded weight: <3,500 kg (compatible with corvettes and light OPVs like Gowind-class). Payload capacity: 1,000 kg across four modules. Range: Up to 8 km for aerial/surface point defense. Multi-role loadout: Mistral 3 SAM, Akeron MP, C-UAS rockets, and CANTO anti-torpedo decoys.",
+       "specs_he": "משקל כולל: פחות מ-3,500 ק\"ג (מתאים לקורבטות ולספינות סיור קלות מדגם Gowind). כושר נשיאה: 1,000 ק\"ג בארבעה מארזים. טווח: עד 8 ק\"מ ליירוט אווירי ושטחי. מגוון חימוש: טילי נ\"מ מיסטרל 3, טילי אקרון MP, רקטות נגד רחפנים ומטעני הטעיה נגד טורפדו CANTO."
       }
      ]
     },
