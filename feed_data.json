@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-27-1000",
+ "updated_at": "2026-12-27-1400",
  "dates": [
+  "2026-12-27-1400",
   "2026-12-27-1000",
   "2026-12-27-0600",
   "2026-12-26-2200",
@@ -17585,6 +17586,576 @@
   }
  ],
  "digests": {
+  "2026-12-27-1400": {
+   "date": "2026-12-27",
+   "slot": "1400",
+   "wstart": "2026-12-27T08:03:00Z",
+   "wend": "2026-12-27T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "France establishes industrial 'red lines' for the UAE's participation in the Rafale F5 program to protect sovereign stealth and EW technologies.",
+      "Lithuanian firm Nocturn unveils the NO-02, the country's first indigenous long-range delta-wing loitering munition modeled after the Shahed series.",
+      "New disclosures reveal the collapse of the SCAF (FCAS) program in June 2026 has driven France toward a more protective stance on its independent fighter development.",
+      "Taiwan's first indigenous submarine, Hai Kun (SS-711), has commenced critical deep-submergence trials following successful shallow-water testing.",
+      "South Korea officially initiates construction and detailed design of its first nuclear-powered attack submarine (SSN), pending US fuel agreements."
+     ],
+     "he": [
+      "צרפת קובעת \"קווים אדומים\" לשיתוף הפעולה התעשייתי עם איחוד האמירויות בתוכנית ה-Rafale F5, במטרה להגן על טכנולוגיות חמקנות ולוחמה אלקטרונית ריבוניות.",
+      "חברת Nocturn הליטאית חושפת את ה-NO-02, החימוש המשוטט ארוך-הטווח הראשון מפיתוח מקומי בתצורת כנף-דלתא המבוסס על סדרת ה'שהאד'.",
+      "חשיפות חדשות מלמדות כי קריסת תוכנית ה-SCAF (הדור הבא של מטוס הקרב האירופי) ביוני 2026 דחפה את צרפת לעמדה מגוננת יותר על פיתוח מטוס הקרב העצמאי שלה.",
+      "צוללת ה\"האי קון\" (SS-711), הצוללת הראשונה מייצור עצמי של טאיוואן, החלה בניסויי צלילה עמוקה קריטיים לאחר השלמת בדיקות המים הרדודים.",
+      "דרום קוריאה הכריזה רשמית על תחילת בנייתה ותכנונה המפורט של צוללת התקיפה הגרעינית (SSN) הראשונה שלה, בכפוף להסכמי דלק מול ארה״ב."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "France Defines Industrial Boundaries for UAE Participation in Rafale F5 Program",
+      "he": "צרפת מגדירה גבולות תעשייתיים להשתתפות איחוד האמירויות בתוכנית ה-Rafale F5"
+     },
+     "s": {
+      "en": "New details presented to the French parliament clarify that UAE industrial workshare will exclude core sovereign technologies, including the T-REX radar/EW suite and conformal fuel tanks.",
+      "he": "פרטים חדשים שהוצגו לפרלמנט הצרפתי מבהירים כי חלק העבודה התעשייתי של איחוד האמירויות ב-Rafale F5 לא יכלול טכנולוגיות ליבה ריבוניות, בהן מכ\"ם ה-T-REX ומכלי דלק תצורתיים."
+     },
+     "what": {
+      "en": "The industrial agreement, originally signed on October 21, 2026, has been clarified following months of negotiations over technology transfer. Dassault Aviation has maintained 'red lines' regarding the Rafale's core expertise, specifically excluding the UAE from development or production of the T-REX (Talios-derived Radar/EW eXcellence) system, conformal fuel tanks, and advanced sensor pods. This protective stance follows the definitive end of the French-German-Spanish SCAF (FCAS) program in June 2026, after Phase 1B expired without a follow-on contract, leading France to pursue its future combat aircraft independently.",
+      "he": "ההסכם התעשייתי, שנחתם במקור ב-21 באוקטובר 2026, הובהר לאחר חודשים של משא ומתן על העברת טכנולוגיה. חברת דאסו (Dassault Aviation) שמרה על \"קווים אדומים\" בנוגע למומחיות הליבה של הרפאל, והחריגה ספציפית את איחוד האמירויות מפיתוח או ייצור של מערכת ה-T-REX (מכ\"ם ולוחמה אלקטרונית), מכלי דלק תצורתיים (conformal tanks) ופודים מתקדמים. עמדה מגוננת זו מגיעה בעקבות הסיום הסופי של תוכנית ה-SCAF (הפרויקט המשותף עם גרמניה וספרד) ביוני 2026, לאחר ששלב 1B פג ללא חוזה המשך, מה שהוביל את צרפת להמשיך בפיתוח מטוס הקרב העתידי שלה באופן עצמאי."
+     },
+     "figs": {
+      "en": "Agreement signed Oct 21, 2026; Core exclusions: T-REX, Conformal Tanks, Sensor Pods.",
+      "he": "הסכם נחתם ב-21 באוקטובר 2026; החרגות ליבה: T-REX, מכלי דלק תצורתיים, פודי חיישנים.",
+      "val": null,
+      "buyer": "United Arab Emirates",
+      "seller": "Dassault Aviation",
+      "item": "Rafale F5 Industrial Workshare"
+     },
+     "why": {
+      "en": "The move ensures France retains sovereign control over its most advanced aerospace technologies while securing the UAE as a strategic partner and financier for the F5 standard.",
+      "he": "המהלך מבטיח שצרפת תשמור על שליטה ריבונית בטכנולוגיות התעופה והחלל המתקדמות ביותר שלה, תוך הבטחת איחוד האמירויות כשותפה אסטרטגית ומממנת לתקן ה-F5."
+     },
+     "israel": {
+      "en": "The Rafale F5 is a direct competitor to Israeli-enhanced F-15 and F-35 variants in the regional market; the exclusion of UAE from core EW tech may limit the platform's indigenous capability growth in a key Abraham Accords partner nation.",
+      "he": "ה-Rafale F5 מהווה מתחרה ישיר לגרסאות ה-F-15 וה-F-35 המשודרגות בטכנולוגיה ישראלית בשוק האזורי; החרגת איחוד האמירויות מטכנולוגיות לוחמה אלקטרונית ליבתיות עשויה להגביל את צמיחת היכולות העצמאיות של שותפה מרכזית בהסכמי אברהם."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/27/rafale-f5-uae-dassault-red-lines"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2025/06/Rafale-coforme-2001.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 48.8618,
+      "lng": 2.3251,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1400__b1",
+       "name_en": "Rafale F5 Industrial Workshare",
+       "name_he": "Rafale F5 Industrial Workshare (מטוס קרב)",
+       "manufacturer": "Dassault Aviation",
+       "country": "FR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Agreement signed Oct 21, 2026; Core exclusions: T-REX, Conformal Tanks, Sensor Pods.",
+       "specs_he": "הסכם נחתם ב-21 באוקטובר 2026; החרגות ליבה: T-REX, מכלי דלק תצורתיים, פודי חיישנים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Rocket Technology",
+     "typeHe": "טכנולוגיית רקטות",
+     "h": {
+      "en": "ISRO Advances ADMIRE Reusable Rocket Test Vehicle Development",
+      "he": "סוכנות החלל ההודית מקדמת את פיתוח רכב הניסוי לרקטות רב-פעמיות ADMIRE"
+     },
+     "s": {
+      "en": "Progress reported on key structures and landing systems for India's reusable rocket technology demonstrator.",
+      "he": "דיווח על התקדמות במבנים מרכזיים ובמערכות נחיתה עבור מדגים הטכנולוגיה לרקטות רב-פעמיות של הודו."
+     },
+     "what": {
+      "en": "ISRO has reported advancements in the ADMIRE (Advanced Mission for Indian Reusable Enterprise) test vehicle, focusing on structural integrity and landing gear systems necessary for vertical recovery of rocket stages.",
+      "he": "סוכנות החלל ההודית (ISRO) דיווחה על התקדמות ברכב הניסוי ADMIRE, תוך התמקדות בשלמות מבנית ומערכות כני נחיתה הנחוצות להחזרה אנכית של שלבי רקטה."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": null,
+      "buyer": "ISRO",
+      "seller": "Indian Defence Industry",
+      "item": "ADMIRE Test Vehicle"
+     },
+     "why": {
+      "en": "Reusable launch technology is a critical step for India to reduce costs for both civilian space missions and potential long-range strike applications.",
+      "he": "טכנולוגיית שיגור רב-פעמית היא צעד קריטי עבור הודו להפחתת עלויות הן למשימות חלל אזרחיות והן ליישומי תקיפה ארוכי טווח פוטנציאליים."
+     },
+     "israel": {
+      "en": "Israel and India maintain deep cooperation in missile and space technology; advancements in Indian propulsion often have collaborative potential.",
+      "he": "ישראל והודו מקיימות שיתוף פעולה עמוק בטכנולוגיית טילים וחלל; להתקדמות בהנעה הודית יש לעיתים קרובות פוטנציאל לשיתוף פעולה."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/isro-advances-admire-reusable-rocket.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.8102,
+      "lng": 77.1171,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1400__c1",
+       "name_en": "ADMIRE Test Vehicle",
+       "name_he": "ADMIRE Test Vehicle (טכנולוגיית רקטות)",
+       "manufacturer": "Indian Defence Industry",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "None disclosed",
+       "specs_he": "לא פורסם"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TW",
+     "countryHe": "טאיוואן",
+     "type": "Submarine",
+     "typeHe": "צוללת",
+     "h": {
+      "en": "Taiwan’s First Indigenous Submarine Hai Kun Begins Deep-Submergence Trials",
+      "he": "הצוללת הראשונה מייצור עצמי של טאיוואן, ה\"האי קון\", החלה בניסויי צלילה עמוקה"
+     },
+     "s": {
+      "en": "The Hai Kun (SS-711) commenced its first deep-submergence trial on December 24, 2026, marking a major milestone for the Indigenous Defence Submarine (IDS) program.",
+      "he": "צוללת ה\"האי קון\" (SS-711) החלה בניסוי צלילה עמוקה ראשון ב-24 בדצמבר 2026, אבן דרך משמעותית בתוכנית הצוללות המקומית (IDS)."
+     },
+     "what": {
+      "en": "Taiwan Shipbuilding Corporation (CSBC) confirmed that the Hai Kun, also known as Narwhal, successfully completed shallow submerged sea trials before transitioning to deep-water testing. This phase validates the pressure hull integrity and system performance at operational depths. The submarine is the lead vessel of a planned fleet intended to modernize Taiwan's aging undersea capabilities and deter regional maritime threats.",
+      "he": "תאגיד בניית הספינות של טאיוואן (CSBC) אישר כי ה\"האי קון\", המכונה גם \"נארוואל\", השלימה בהצלחה ניסויי ים במים רדודים לפני המעבר לבדיקות במים עמוקים. שלב זה נועד לאמת את שלמות גוף הלחץ ותפקוד המערכות בעומקים מבצעיים. הצוללת היא כלי השיט המוביל בצי מתוכנן שנועד למודרניזציה של היכולות התת-ימיות של טאיוואן והרתעת איומים ימיים אזוריים."
+     },
+     "figs": {
+      "en": "1 unit (SS-711); Trial start: Dec 24, 2026",
+      "he": "יחידה אחת (SS-711); תחילת ניסויים: 24 בדצמבר 2026",
+      "val": null,
+      "buyer": "Taiwan Navy",
+      "seller": "CSBC Corporation",
+      "item": "Hai Kun-class IDS Submarine"
+     },
+     "why": {
+      "en": "The transition to deep-submergence trials indicates the submarine has met basic safety and buoyancy requirements, moving Taiwan closer to an operational indigenous undersea deterrent.",
+      "he": "המעבר לניסויי צלילה עמוקה מעיד על כך שהצוללת עמדה בדרישות הבטיחות והציפה הבסיסיות, מה שמקרב את טאיוואן להשגת כוח הרתעה תת-ימי מבצעי מייצור עצמי."
+     },
+     "israel": {
+      "en": "Israel maintains interest in global conventional submarine developments due to its own strategic reliance on the Dolphin and Dakar-class fleets.",
+      "he": "ישראל עוקבת אחר התפתחויות גלובליות בתחום הצוללות הקונבנציונליות בשל הסתמכותה האסטרטגית על ציי ה״דולפין״ וה״דקר״."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial"
+      },
+      {
+       "t": "Naval News (X)",
+       "u": "https://x.com/navalnewscom/status/2137121238459818240"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-hai-kun-submarine-deep-sea-trials-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 25.2442,
+      "lng": 121.6367,
+      "label_en": "Taiwan (NCSIST / Taipei)",
+      "label_he": "טייוואן (NCSIST / טאיפיי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1400__d1",
+       "name_en": "Hai Kun-class IDS Submarine",
+       "name_he": "Hai Kun-class IDS Submarine (צוללת)",
+       "manufacturer": "CSBC Corporation",
+       "country": "TW",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "1 unit (SS-711); Trial start: Dec 24, 2026",
+       "specs_he": "יחידה אחת (SS-711); תחילת ניסויים: 24 בדצמבר 2026"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Nuclear Submarine",
+     "typeHe": "צוללת גרעינית",
+     "h": {
+      "en": "South Korea Commences Construction of First Nuclear-Powered Attack Submarine",
+      "he": "דרום קוריאה החלה בבניית צוללת התקיפה הגרעינית הראשונה שלה."
+     },
+     "s": {
+      "en": "President Lee Jae Myung confirmed the start of the construction process and detailed design for South Korea's first SSN, while negotiating with the U.S. for enriched uranium fuel.",
+      "he": "הנשיא לי ג'ה-מיונג אישר את תחילת תהליך הבנייה והתכנון המפורט של צוללת ה-SSN הראשונה של דרום קוריאה, במקביל לניהול משא ומתן עם ארה״ב לאספקת אורניום מועשר כדלק."
+     },
+     "what": {
+      "en": "South Korea has officially moved into the detailed design and budget securing phase for its indigenous nuclear submarine program. While the country possesses the technology to build the hull and reactor, it remains bound by a nuclear agreement with Washington that requires the import of enriched uranium for fuel. President Lee discussed accelerating fuel procurement consultations with President Trump during their December 18 summit at Mar-a-Lago, following a broad agreement reached in October 2025.",
+      "he": "דרום קוריאה עברה רשמית לשלב התכנון המפורט ואבטחת התקציב עבור תוכנית הצוללות הגרעיניות המקומית שלה. בעוד שלמדינה יש את הטכנולוגיה לבניית גוף הצוללת והכור, היא נותרת כבולה להסכם גרעין עם וושינגטון המחייב ייבוא של אורניום מועשר לדלק. הנשיא לי דן בהאצת ההתייעצויות לרכש הדלק עם הנשיא טראמפ במהלך פסגתם ב-18 בדצמבר במאר-א-לאגו, בהמשך להסכם רחב שהושג באוקטובר 2025."
+     },
+     "figs": {
+      "en": "Fuel procurement: Pending U.S. negotiation; Summit date: Dec 18, 2026",
+      "he": "רכש דלק: ממתין למשא ומתן עם ארה״ב; תאריך פסגה: 18 בדצמבר 2026",
+      "val": null,
+      "buyer": "Republic of Korea Navy",
+      "seller": "South Korean Industry (Indigenous)",
+      "item": "Nuclear-Powered Attack Submarine (SSN)"
+     },
+     "why": {
+      "en": "The move signals South Korea's intent to achieve long-endurance undersea capabilities to counter North Korean SLBM threats and regional naval expansion.",
+      "he": "המהלך מסמן את כוונתה של דרום קוריאה להשיג יכולות תת-ימיות לשהייה ממושכת כדי להתמודד עם איומי ה-SLBM של צפון קוריאה וההתעצמות הימית האזורית."
+     },
+     "israel": {
+      "en": "The shift toward nuclear propulsion in non-P5 nations is a significant precedent for middle-power naval strategy, which Israel monitors closely.",
+      "he": "המעבר להנעה גרעינית במדינות שאינן חברות קבועות במועצת הביטחון מהווה תקדים משמעותי באסטרטגיה ימית של מעצמות ביניים, שישראל עוקבת אחריו מקרוב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/south-korea-says-it-has-begun-building-first-nuclear-powered-submarine-but-still-needs-u-s-uranium"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/Hanwha-Ocean-offers-KSS-III-submarine-and-industry-cooperation-to-Poland.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "update_of": {
+      "edition": "2026-12-04-0900",
+      "id": "D2",
+      "uid": "2026-12-04-0900__D2",
+      "date": "2026-12-04",
+      "h": {
+       "en": "South Korea Advances Jang Bogo N Nuclear-Powered Attack Submarine Concept",
+       "he": "דרום קוריאה מקדמת את קונספט צוללת התקיפה הגרעינית מסדרת ג׳אנג בוגו N"
+      },
+      "prev_summary": {
+       "en": "South Korea announced the strategic concept for its Jang Bogo N nuclear-powered attack submarine program.",
+       "he": "דרום קוריאה הציגה את הקונספט האסטרטגי לתוכנית הצוללות התוקפות המונעות בגרעין מדגם Jang Bogo N."
+      },
+      "new_info": {
+       "en": "South Korea officially commenced the construction and detailed design phase of the first submarine, including fuel negotiations with the U.S.",
+       "he": "דרום קוריאה החלה רשמית בשלב הבנייה והתכנון המפורט של הצוללת הראשונה, לצד ניהול משא ומתן עם ארה״ב על דלק גרעיני."
+      }
+     },
+     "geo": {
+      "lat": 37.4742,
+      "lng": 127.0904,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1400__d2",
+       "name_en": "Nuclear-Powered Attack Submarine (SSN)",
+       "name_he": "Nuclear-Powered Attack Submarine (SSN) (צוללת גרעינית)",
+       "manufacturer": "South Korean Industry (Indigenous)",
+       "country": "KR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Fuel procurement: Pending U.S. negotiation; Summit date: Dec 18, 2026",
+       "specs_he": "רכש דלק: ממתין למשא ומתן עם ארה״ב; תאריך פסגה: 18 בדצמבר 2026"
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Training Aircraft",
+     "typeHe": "מטוס אימון",
+     "h": {
+      "en": "UK Inducts Upgraded King Air Avenger Trainers for Naval ISTAR Crews",
+      "he": "בריטניה קלטה מטוסי אימון \"אוונג'ר\" משודרגים עבור צוותי ISTAR ימיים."
+     },
+     "s": {
+      "en": "Four upgraded King Air Avenger aircraft have entered service at RNAS Culdrose under a GBP 140 million program to expand ISTAR training.",
+      "he": "ארבעה מטוסי King Air Avenger משודרגים נכנסו לשירות בבסיס RNAS Culdrose במסגרת תוכנית בשווי 140 מיליון ליש״ט להרחבת אימוני ה-ISTAR."
+     },
+     "what": {
+      "en": "The Royal Navy and RAF have received four upgraded Avenger trainers designed to prepare rear-seat mission aircrew for ISTAR (Intelligence, Surveillance, Target Acquisition, and Reconnaissance) roles. The upgrade is part of a broader effort to quadruple the number of mission aircrew trained annually, supporting platforms like the P-8A Poseidon and future autonomous systems.",
+      "he": "הצי המלכותי וחיל האוויר המלכותי קיבלו ארבעה מטוסי אימון משודרגים מדגם \"אוונג'ר\", שנועדו להכשיר צוותי משימה אחוריים לתפקידי ISTAR (מודיעין, תצפית, רכישת מטרות וסיור). השדרוג הוא חלק ממאמץ רחב יותר להכפיל פי ארבעה את מספר אנשי צוות המשימה המוכשרים מדי שנה, כחלק מתמיכה בפלטפורמות כגון ה-P-8A Poseidon ומערכות אוטונומיות עתידיות."
+     },
+     "figs": {
+      "en": "Value: GBP 140 million; Qty: 4 aircraft",
+      "he": "שווי: 140 מיליון ליש״ט; כמות: 4 מטוסים",
+      "val": "140000000 GBP",
+      "buyer": "UK Ministry of Defence",
+      "seller": "Not specified",
+      "item": "Upgraded King Air Avenger"
+     },
+     "why": {
+      "en": "Modernizing training infrastructure is critical for maintaining high-end maritime patrol and surveillance capabilities in the North Atlantic.",
+      "he": "מודרניזציה של תשתית האימונים היא קריטית לשמירה על יכולות סיור ובקרה ימית מתקדמות בצפון האוקיינוס האטלנטי."
+     },
+     "israel": {
+      "en": "The IAF and Israeli Navy utilize similar mission-crew training paradigms for their maritime patrol and ISR aircraft (e.g., Oron, Eitam).",
+      "he": "חיל האוויר וחיל הים הישראלי משתמשים בפרדיגמות דומות להכשרת צוותי משימה עבור מטוסי הסיור הימי וה-ISR שלהם (כגון ה\"אורון\" וה\"עיטם\")."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/royal-navy-and-raf-rear-crew-get-upgraded-avenger-trainers"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/IMG_3635.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 51.4684,
+      "lng": -0.2538,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1400__d3",
+       "name_en": "Upgraded King Air Avenger",
+       "name_he": "Upgraded King Air Avenger (מטוס אימון)",
+       "manufacturer": "Not specified",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Value: GBP 140 million; Qty: 4 aircraft",
+       "specs_he": "שווי: 140 מיליון ליש״ט; כמות: 4 מטוסים"
+      }
+     ]
+    },
+    {
+     "id": "D4",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Destroyer Operations",
+     "typeHe": "פעילות משחתות",
+     "h": {
+      "en": "USS Higgins Completes Record 316-Day Combat Deployment",
+      "he": "המשחתת USS Higgins השלימה פריסה מבצעית שוברת שיאים של 316 ימים."
+     },
+     "s": {
+      "en": "The Arleigh Burke-class destroyer returned to Yokosuka after covering 75,000 nautical miles and conducting missile defense and blockade operations.",
+      "he": "המשחתת מסדרת ארלי ברק שבה ליוקוסוקה לאחר שגמאה 75,000 מיילים ימיים וביצעה פעילויות הגנה מטילים ומצור ימי."
+     },
+     "what": {
+      "en": "USS Higgins (DDG 76) returned to Japan on Dec 18 after an 11-month deployment across the 5th and 7th Fleet areas. The ship conducted 38 underway replenishments, taking on 7 million gallons of fuel and hundreds of pallets of ammunition. Operations included enforcing a maritime blockade under U.S. Central Command and missile defense duties in the Pacific. A historic mid-deployment change of command occurred on Oct 23, 2026, while the ship was in the combat zone.",
+      "he": "המשחתת USS Higgins (DDG 76) שבה ליפן ב-18 בדצמבר לאחר פריסה של 11 חודשים בגזרות הצי ה-5 וה-7. הספינה ביצעה 38 תדלוקים ואספקות בלב ים, קלטה 7 מיליון גלונים של דלק ומאות משטחי תחמושת. הפעילות כללה אכיפת מצור ימי תחת פיקוד המרכז האמריקני ומשימות הגנה מטילים באוקיינוס השקט. חילופי פיקוד היסטוריים התקיימו ב-23 באוקטובר 2026, בעת שהספינה שהתה באזור לחימה."
+     },
+     "figs": {
+      "en": "Deployment length: 316 days; Distance: 75,000 nautical miles; Fuel: 7M gallons",
+      "he": "אורך פריסה: 316 ימים; מרחק: 75,000 מיילים ימיים; דלק: 7 מיליון גלונים",
+      "val": null,
+      "buyer": "US Navy",
+      "seller": null,
+      "item": "USS Higgins (DDG 76)"
+     },
+     "why": {
+      "en": "The deployment highlights the extreme operational tempo and logistical endurance required for sustained maritime presence in contested zones.",
+      "he": "הפריסה מדגישה את הקצב המבצעי הקיצוני והעמידות הלוגיסטית הנדרשת לנוכחות ימית מתמשכת באזורי עימות."
+     },
+     "israel": {
+      "en": "The USS Higgins' operations under CENTCOM directly support regional stability and maritime security relevant to Israeli interests in the Red Sea and Gulf.",
+      "he": "פעילות ה-USS Higgins תחת פיקוד המרכז (CENTCOM) תומכת ישירות ביציבות האזורית ובביטחון הימי הרלוונטי לאינטרסים ישראליים בים האדום ובמפרץ."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-destroyer-uss-higgins-completed-missile-defense-and-combat-duty-on-316-day-deployment"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-destroyer-USS-Higgins-completed-missile-defense-and-combat-duty-on-316-day-deployment-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.7434,
+      "lng": -77.1088,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1400__d4",
+       "name_en": "USS Higgins (DDG 76)",
+       "name_he": "USS Higgins (DDG 76) (פעילות משחתות)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Deployment length: 316 days; Distance: 75,000 nautical miles; Fuel: 7M gallons",
+       "specs_he": "אורך פריסה: 316 ימים; מרחק: 75,000 מיילים ימיים; דלק: 7 מיליון גלונים"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-27-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2025/06/Rafale-coforme-2001.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "T-REX, conformal tanks and POD: Emirati participation in the Rafale F5 respects Dassault’s red lines",
+     "caption_he": "צרפת מגדירה גבולות תעשייתיים להשתתפות איחוד האמירויות בתוכנית ה-Rafale F5",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Close-up of a Dassault Rafale fighter jet showing air intake and fuselage details",
+     "context_reason": "The image shows the specific military aircraft (Rafale) discussed in the article, providing visual context for the technical components mentioned in the headline.",
+     "dimensions": "800x600",
+     "local_src": "img/2026-12-27-1400/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-hai-kun-submarine-deep-sea-trials-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Hai Kun submarine during sea trials (Taiwan MoD picture)",
+     "caption_he": "הצוללת הראשונה מייצור עצמי של טאיוואן, ה\"האי קון\", החלה בניסויי צלילה עמוקה",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Taiwan's Hai Kun (SS-711) submarine during sea trials",
+     "context_reason": "The image clearly depicts the Hai Kun submarine at sea, which directly corresponds to the subject matter of the article.",
+     "dimensions": "1600x908",
+     "local_src": "img/2026-12-27-1400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/Hanwha-Ocean-offers-KSS-III-submarine-and-industry-cooperation-to-Poland.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "South Korea says it has begun building first nuclear-powered submarine but still needs U.S. uranium",
+     "caption_he": "דרום קוריאה החלה בבניית צוללת התקיפה הגרעינית הראשונה שלה.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "South Korean KSS-III class submarine",
+     "context_reason": "The image depicts a South Korean KSS-III submarine, which is the relevant naval platform class for the story regarding South Korea's submarine development program.",
+     "dimensions": "900x673",
+     "local_src": "img/2026-12-27-1400/D2.jpg"
+    },
+    "D3": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/IMG_3635.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "UK Inducts Upgraded King Air Avenger Trainers for Naval ISTAR Crews",
+     "caption_he": "בריטניה קלטה מטוסי אימון \"אוונג'ר\" משודרגים עבור צוותי ISTAR ימיים.",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Interior cockpit and mission systems console of a King Air Avenger aircraft",
+     "context_reason": "The image shows the specialized ISTAR mission equipment and cockpit interior of the King Air Avenger, which is directly relevant to the story about upgraded training aircraft.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-27-1400/D3.jpg"
+    },
+    "D4": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-destroyer-USS-Higgins-completed-missile-defense-and-combat-duty-on-316-day-deployment-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The U.S. Navy destroyer USS Higgins (DDG 76) has returned to Yokosuka, Japan, after 316 days at sea that included missile defense operations in the Pacific and combat operations under U.S. Central Command. The forward-deployed Arleigh Burke-class guided-missile destroyer arrived at Commander, Fleet Activities Yokosuka on Dec. 18.",
+     "caption_he": "המשחתת USS Higgins השלימה פריסה מבצעית שוברת שיאים של 316 ימים.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "USS Higgins (DDG 76) Arleigh Burke-class destroyer",
+     "context_reason": "The image clearly shows the USS Higgins (DDG 76) arriving at port, which directly corresponds to the story about the ship completing its 316-day deployment.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-27-1400/D4.jpg"
+    }
+   }
+  },
   "2026-12-27-1000": {
    "date": "2026-12-27",
    "slot": "1000",
