@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-27-1800",
+ "updated_at": "2026-12-27-2200",
  "dates": [
+  "2026-12-27-2200",
   "2026-12-27-1800",
   "2026-12-27-1400",
   "2026-12-27-1000",
@@ -17587,6 +17588,572 @@
   }
  ],
  "digests": {
+  "2026-12-27-2200": {
+   "date": "2026-12-27",
+   "slot": "2200",
+   "wstart": "2026-12-27T16:03:00Z",
+   "wend": "2026-12-27T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Lithuanian defense developer Nocturn released flight-test footage of the NO-02, the nation's first indigenous delta-wing one-way attack drone modeled on Shahed designs.",
+      "Portugal allocated up to €20 million to prepare Beja Air Base as the European final assembly hub for Embraer's NATO-standard A-29N Super Tucano aircraft.",
+      "India's defense and aerospace manufacturing sector reached a strategic milestone, achieving over USD 2.5 billion in annual aircraft component exports.",
+      "Finnish authorities confirmed that the cruise missile that crashed in Pyhäjärvi on December 23 was a Russian Kh-101; technical analysis of recovered electronics and warhead components is underway.",
+      "The U.S. Navy took delivery of the Virginia-class attack submarine USS Arkansas (SSN 785) from Huntington Ingalls Industries, marking the final Block IV submarine delivery from the Newport News yard."
+     ],
+     "he": [
+      "חברת הטכנולוגיה הביטחונית הליטאית Nocturn חשפה תיעוד מניסוי טיסה של ה-NO-02, כטב״ם תקיפה חד-כיווני ראשון מפיתוח מקומי במבנה כנף דלתא, המבוסס על תכנוני השאהד.",
+      "ממשלת פורטוגל אישרה תקציב של עד 20 מיליון אירו להקמת קו הרכבה סופי אירופי למטוסי Embraer A-29N Super Tucano בבסיס חיל האוויר באז׳ה.",
+      "תעשיית הייצור האווירונאוטי והביטחוני של הודו רשמה אבן דרך אסטרטגית עם יצוא רכיבי תעופה בהיקף של למעלה מ-2.5 מיליארד דולר בשנה.",
+      "רשויות פינלנד אישרו רשמית כי טיל השיוט שהתרסק בשטח המדינה ב-23 בדצמבר הוא טיל רוסי מסוג Kh-101; ניתוח טכני של רכיבי האלקטרוניקה והרש״ק שנאספו נמצא בעיצומו.",
+      "צי ארה״ב קיבל לידיו את צוללת התקיפה מסדרת וירג׳יניה, ה-USS Arkansas (SSN 785), ממספנות הנטינגטון אינגלס; זוהי הצוללת האחרונה מתקן בלוק IV שנמסרה ממספנת ניופורט ניוז."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PT",
+     "countryHe": "פורטוגל",
+     "type": "Aircraft Manufacturing",
+     "typeHe": "ייצור כלי טיס",
+     "h": {
+      "en": "Portugal Commits Up to €20 Million to Establish European Assembly Line for Embraer A-29N Super Tucano in Beja",
+      "he": "פורטוגל מקצה עד 20 מיליון אירו להקמת קו הרכבה אירופי למטוסי Embraer A-29N Super Tucano בבסיס באז׳ה"
+     },
+     "s": {
+      "en": "The Portuguese government agreed to allocate up to EUR 20 million to prepare facilities at Beja Air Base for a European final assembly line for Embraer's A-29N Super Tucano. The NATO-configured variant of the light attack and turboprop trainer aircraft aims to serve European and Allied defense export markets.",
+      "he": "ממשלת פורטוגל אישרה הקצאת תקציב של עד 20 מיליון אירו להכשרת תשתיות בבסיס חיל האוויר באז׳ה לטובת הקמת קו הרכבה סופי אירופי למטוסי A-29N Super Tucano מתוצרת אמבראייר. התצורה המותאמת לתקני נאט״ו מיועדת לספק מענה לשוק הביטחון האירופי ובעלות הברית."
+     },
+     "what": {
+      "en": "The investment will establish the final assembly line and flight-testing hub for the A-29N, a specialized NATO variant of the combat-proven A-29 Super Tucano light attack, ISR, and advanced flight training platform. Embraer and the Portuguese defense ministry are co-funding infrastructure adaptations to meet strict military airworthiness and security protocols required for NATO operations.",
+      "he": "ההשקעה תממן את הקמת קו ההרכבה הסופי ומוקד ניסויי הטיסה עבור ה-A-29N, גרסה ייעודית לתקני נאט״ו של מטוס התקיפה הקל, האיסוף והאימון A-29 Super Tucano. חברת Embraer ומשרד הביטחון הפורטוגלי משתפים פעולה בהתאמת התשתיות לעמידה בתקני כשירות אווירית ואבטחה מחמירים הנדרשים לפעילות נאט״ו."
+     },
+     "figs": {
+      "en": "Government commitment: Up to EUR 20 million; Location: Beja Air Base, Portugal; Platform variant: Embraer A-29N Super Tucano (NATO configuration).",
+      "he": "התחייבות ממשלתית: עד 20 מיליון אירו; מיקום: בסיס חיל האוויר באז׳ה, פורטוגל; דגם מטוס: Embraer A-29N Super Tucano (תצורת נאט״ו).",
+      "val": "EUR 20,000,000",
+      "buyer": "Portuguese Air Force / NATO & European allies",
+      "seller": "Embraer (Brazil / Portugal)",
+      "item": "A-29N Super Tucano European Assembly Facility"
+     },
+     "why": {
+      "en": "Establishes a strategic European manufacturing anchor for Embraer, enabling rapid delivery of NATO-interoperable light attack and C-UAS/COIN turboprop aircraft directly within the European Union.",
+      "he": "המהלך מבסס עוגן ייצור אסטרטגי עבור אמבראייר באירופה, ומאפשר אספקה מהירה של מטוסי תקיפה קלים ומטוסי הגנה נגד כטב״מים (C-UAS) ומלחמה בלוחמת גרילה (COIN) המותאמים לתקני נאט״ו ישירות מתחומי האיחוד האירופי."
+     },
+     "israel": {
+      "en": "Presents potential integration opportunities for Israeli defense electronics contractors (such as Elbit Systems) providing advanced avionics, helmet-mounted displays, and electro-optical targeting payloads for Super Tucano platforms worldwide.",
+      "he": "המהלך מציג הזדמנויות לשילוב מערכות אלקטרוניקה ביטחונית ישראליות (כגון אלביט מערכות), המספקת תצוגות קסדה, אוויוניקה מתקדמת ומערכות אלקטרו-אופטיות למטוסי סופר טוקאנו ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/super-tucanos-to-be-assembled-in-europe-as-portugal-commits-up-to-e20-million-to-embraer-plant-in-beja"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/03/embraer-and-valkyrie-aero-partner-to-integrate-ai-driven-gunslinger-system-into-a-29-super-tucano-for-counter-drone-missions.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 50.7812,
+      "lng": 4.1591,
+      "label_en": "European Defense Agency (Brussels)",
+      "label_he": "אירופה (סוכנות ההגנה האירופית)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-2200__b1",
+       "name_en": "A-29N Super Tucano European Assembly Facility",
+       "name_he": "A-29N Super Tucano European Assembly Facility (ייצור כלי טיס)",
+       "manufacturer": "Embraer (Brazil / Portugal)",
+       "country": "PT",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Government commitment: Up to EUR 20 million; Location: Beja Air Base, Portugal; Platform variant: Embraer A-29N Super Tucano (NATO configuration).",
+       "specs_he": "התחייבות ממשלתית: עד 20 מיליון אירו; מיקום: בסיס חיל האוויר באז׳ה, פורטוגל; דגם מטוס: Embraer A-29N Super Tucano (תצורת נאט״ו)."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Aerospace Manufacturing",
+     "typeHe": "ייצור תעופתי",
+     "h": {
+      "en": "India Achieves Milestone $2.5 Billion in Annual Aerospace Component Exports",
+      "he": "הודו רושמת שיא של 2.5 מיליארד דולר ביצוא רכיבי תעופה וחלל בשנה"
+     },
+     "s": {
+      "en": "India's defense and civil aerospace manufacturing sector has surpassed USD 2.5 billion in annual component exports, establishing the country as a major global hub for precision structural and subsystem manufacturing. The milestone reflects expanding Tier-1 supply chain contracts with major international aerospace OEMs.",
+      "he": "מגזר הייצור האווירונאוטי והביטחוני של הודו חצה את רף ה-2.5 מיליארד דולר ביצוא רכיבי תעופה בשנה, מה שמבסס את המדינה כמרכז עולמי לייצור רכיבים תעופתיים מדויקים. אבן דרך זו משקפת התרחבות בחוזי אספקה בדרג-1 (Tier-1) עם יצרניות תעופה בינלאומיות מובילות."
+     },
+     "what": {
+      "en": "The growth in Indian aerospace exports is driven by increased local production of complex aerostructures, engine components, precision avionics subassemblies, and composite materials for leading defense and commercial aircraft programs. Government initiatives under the 'Make in India' defense policy have accelerated private sector technology transfer and joint venture manufacturing hubs.",
+      "he": "הצמיחה ביצוא האווירונאוטי ההודי מונעת מגידול בייצור המקומי של מבנים אוויריים מורכבים, רכיבי מנוע, תת-מערכות אוויוניקה מדויקות וחומרים מורכבים עבור תוכניות תעופה אזרחיות וביטחוניות מובילות. יוזמות ממשלתיות במסגרת מדיניות 'Make in India' האיצו העברת טכנולוגיה לצידו של המגזר הפרטי והקמת מיזמים משותפים."
+     },
+     "figs": {
+      "en": "Annual aerospace component exports: USD 2.5+ billion; Scope: Structural components, engine assemblies, avionics, composites.",
+      "he": "יצוא רכיבי תעופה שנתי: מעל 2.5 מיליארד דולר; היקף: רכיבים מבניים, חלקי מנוע, אוויוניקה וחומרים מורכבים.",
+      "val": "USD 2,500,000,000",
+      "buyer": "Global Aerospace OEMs (Lockheed Martin, Boeing, Airbus, Safran, etc.)",
+      "seller": "Indian Aerospace & Defense Industry",
+      "item": "Aerospace Components & Subsystems"
+     },
+     "why": {
+      "en": "Demonstrates India's rapid elevation into global defense tier-1 manufacturing chains, diversifying supply options away from traditional manufacturing hubs and enhancing domestic industrial self-reliance.",
+      "he": "המהלך משקף את עלייתה המהירה של הודו בשרשרת האספקה הביטחונית העולמית, תוך גיוון מקורות האספקה וחיזוק העצמאות התעשייתית המקומית."
+     },
+     "israel": {
+      "en": "Directly affects Israeli defense majors (IAI, Elbit Systems, Rafael) engaged in extensive joint ventures and offset production programs in India, creating broader capacity for co-producing aerostructures and sensors.",
+      "he": "ההתפתחות משפיעה ישירות על חברות הביטחון הישראליות (תע״א, אלביט מערכות, רפאל) המנהלות מיזמים משותפים נרחבים וייצור אופסט בהודו, ומאפשרת הרחבת יכולות הייצור המשותף של רכיבי מבנה וחיישנים."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/india-emerges-as-global-aerospace.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.4985,
+      "lng": 77.2885,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-2200__b2",
+       "name_en": "Aerospace Components & Subsystems",
+       "name_he": "Aerospace Components & Subsystems (ייצור תעופתי)",
+       "manufacturer": "Indian Aerospace & Defense Industry",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Annual aerospace component exports: USD 2.5+ billion; Scope: Structural components, engine assemblies, avionics, composites.",
+       "specs_he": "יצוא רכיבי תעופה שנתי: מעל 2.5 מיליארד דולר; היקף: רכיבים מבניים, חלקי מנוע, אוויוניקה וחומרים מורכבים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Cruise Missile / Airspace Violation",
+     "typeHe": "טיל שיוט / חדירת מרחב אווירי",
+     "h": {
+      "en": "Finland Confirms Ordnance Downed in Pyhäjärvi Was Russian Kh-101 Stealth Cruise Missile",
+      "he": "פינלנד מאשרת: הטיל שהתרסק בפיאיארבי הוא טיל שיוט חמקן רוסי מסוג Kh-101"
+     },
+     "s": {
+      "en": "Finnish Police and the National Bureau of Investigation confirmed that the missile that breached Finnish airspace and crashed in Pyhäjärvi on December 23 was a Russian Kh-101 cruise missile. Authorities completed site recovery on Boxing Day and are executing forensic analysis on recovered guidance electronics and explosive remnants.",
+      "he": "משטרת פינלנד והלשכה המרכזית לחקירות (NBI) אישרו כי הטיל שחדר למרחב האווירי הפיני והתרסק בפיאיארבי ב-23 בדצמבר הוא טיל שיוט רוסי מסוג Kh-101. פינוי השטח הושלם ורשויות האכיפה והביטחון מבצעות ניתוח פורנזי של הרכיבים האלקטרוניים ושרידי חומר הנפץ."
+     },
+     "what": {
+      "en": "Technical examination of the crash site in Pyhäjärvi, Northern Ostrobothnia, concluded on December 26, allowing access restrictions to be lifted. Joint investigation by the NBI and the Finnish Border Guard confirmed the identity of the weapon as a Russian Kh-101 air-launched cruise missile. Current laboratory analysis focuses on extracting telemetry and target designation data from recovered onboard microelectronics to ascertain the missile's intended target and cause of failure, alongside identifying explosive composition and payload weight.",
+      "he": "הבדיקה הטכנית בזירת ההתרסקות בפיאיארבי שבצפון אוסטרובוטניה הושלמה ב-26 בדצמבר. חקירה משותפת של ה-NBI ומשמר הגבול הפיני אישרה כי החימוש הוא טיל שיוט מונחה רוסי מסוג Kh-101 המשוגר מהאוויר. הבדיקות המעבדתיות המתנהלות כעת מתמקדות בחילוץ נתוני טלמטריה ויעדי ניווט מתוך רכיבי האלקטרוניקה שנאספו, כדי לקבוע את היעד המקורי של הטיל, סיבת הנפילה, והרכב חומר הנפץ ברש״ק."
+     },
+     "figs": {
+      "en": "Incident date: 23 Dec 2026; Ordnance type: Russian Kh-101 air-launched cruise missile; Site clearance: 26 Dec 2026; Investigation led by: Finnish NBI & Border Guard.",
+      "he": "תאריך אירוע: 23 בדצמבר 2026; סוג חימוש: טיל שיוט רוסי משוגר מהאוויר Kh-101; סיום זיכוי זירה: 26 בדצמבר 2026; גופי חקירה: NBI ומשמר הגבול הפיני.",
+      "val": "",
+      "buyer": "",
+      "seller": "",
+      "item": "Kh-101 Cruise Missile Debris"
+     },
+     "why": {
+      "en": "The crash of a long-range Russian stealth cruise missile inside a NATO member state highlights persistent risks of Russian navigation failures or deliberate routing near NATO borders during strikes on Ukrainian targets. Technical exploitation of intact guidance electronics could yield intelligence on Russian countermeasures and component sourcing.",
+      "he": "התרסקות טיל שיוט רוסי ארוך-טווח בעל חתימה נמוכה בתוך שטח מדינה חברה בנאט״ו מדגישה את הסיכון הנמשך של כשלים ניווטיים רוסיים או מסלולי טיסה מכוונים ליד גבולות נאט״ו במהלך תקיפות על יעדים אוקראיניים. ניתוח טכנולוגי של רכיבי ההנחיות והאלקטרוניקה ששרדו עשוי לספק מודיעין על אמצעי הנגד הרוסיים ומקורות אספקת הרכיבים שלהם."
+     },
+     "israel": {
+      "en": "Forensic intelligence extracted from Russian Kh-101 guidance microelectronics and anti-jamming GPS/GLONASS receivers informs IDF and defense industry assessments regarding Russian precision munition resilience and electronic warfare countermeasures.",
+      "he": "מיצוי מודיעין פורנזי מרכיבי המיקרו-אלקטרוניקה להנחיה ומקלטי GPS/GLONASS חסיני חסימות של טילי שיוט רוסיים מספק לצה״ל ולתעשיות הביטחוניות הערכות מצב לגבי עמידות החימוש המדויק הרוסי ומערכות הלוחמה האלקטרונית שלו."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/Kh101.png",
+     "photo_outlet": "UK Defence Journal",
+     "update_of": {
+      "edition": "2026-12-25-1800",
+      "id": "C1",
+      "uid": "2026-12-25-1800__C1",
+      "date": "2026-12-25",
+      "h": {
+       "en": "Finnish Air Force Intercepts and Destroys Russian Kh-101 Cruise Missile Over Central Finland",
+       "he": "חיל האוויר הפיני יירט והשמיד טיל שיוט רוסי מדגם Kh-101 מעל מרכז המדינה"
+      },
+      "prev_summary": {
+       "en": "The Finnish President confirmed that the Finnish Air Force intercepted and destroyed a Russian Kh-101 cruise missile that violated Finnish airspace on December 23.",
+       "he": "נשיא פינלנד אישר כי חיל האוויר הפיני יירט והשמיד טיל שיוט רוסי מסוג Kh-101 שחדר למרחב האווירי של המדינה ב-23 בדצמבר."
+      },
+      "new_info": {
+       "en": "Finnish authorities recovered the missile wreckage in Pyhäjärvi and have commenced forensic analysis of the guidance electronics and explosive components.",
+       "he": "הרשויות בפינלנד איתרו את שרידי הטיל באזור פיהייארבי והחלו בביצוע ניתוח פורנזי של רכיבי ההנחיה ושרידי חומר הנפץ."
+      }
+     },
+     "geo": {
+      "lat": 55.8913,
+      "lng": 37.6962,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-2200__c1",
+       "name_en": "Kh-101 Cruise Missile Debris",
+       "name_he": "Kh-101 Cruise Missile Debris (טיל שיוט / חדירת מרחב אווירי)",
+       "manufacturer": "FI",
+       "country": "FI",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Incident date: 23 Dec 2026; Ordnance type: Russian Kh-101 air-launched cruise missile; Site clearance: 26 Dec 2026; Investigation led by: Finnish NBI & Border Guard.",
+       "specs_he": "תאריך אירוע: 23 בדצמבר 2026; סוג חימוש: טיל שיוט רוסי משוגר מהאוויר Kh-101; סיום זיכוי זירה: 26 בדצמבר 2026; גופי חקירה: NBI ומשמר הגבול הפיני."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "C4ISR / Data Integration API",
+     "typeHe": "שליטה ובקרה / ממשק אינטגרציית נתונים",
+     "h": {
+      "en": "British Army Demonstrates Rapid Targeting and Air Picture Fusion via ZODIAC API in Exercise FUSION STRIKE",
+      "he": "צבא בריטניה הדגים סגירת מעגל תקיפה מהירה ומיזוג תמונה אווירית באמצעות ממשק ZODIAC API במסגרת תרגיל FUSION STRIKE"
+     },
+     "s": {
+      "en": "During Exercise FUSION STRIKE (Nov 9–20), Roke (a Chemring company) demonstrated the ZODIAC ISTAR REST API to connect land, air, and tactical targeting platforms. The open-interface sovereign integration layer reduced multi-system integration timelines from months to days while enabling two-way data sharing with the NEXUS cloud command system.",
+      "he": "במהלך תרגיל FUSION STRIKE (9–20 בנובמבר), חברת Roke (מקבוצת Chemring) הדגימה את ממשק ה-REST API של מערכת ZODIAC לחיבור בין פלטפורמות תקיפה יבשתיות, אוויריות וטקטיות. שכבת האינטגרציה הממשקית הפתוחה קיצרה את משך שילוב המערכות מחדשים לימים ספורים, ואפשרה שיתוף נתונים דו-כיווני עם מערכת השליטה והבקרה העננית NEXUS."
+     },
+     "what": {
+      "en": "Roke, developing the British Army's ZODIAC Digital and Data project, validated three sovereign system integrations during Exercise FUSION STRIKE. In the primary test, an experimental targeting platform was integrated into ZODIAC after a two-day workshop. A second link connected ZODIAC directly to NEXUS—a cloud-based C2 program—feeding the recognized air picture into tactical targeting workflows and enabling real-time two-way sensor-to-shooter data transfer across multi-vendor land and air systems.",
+      "he": "חברת Roke, המפתחת את פרויקט הנתונים והדיגיטל ZODIAC של צבא בריטניה, אימתה שלוש אינטגרציות של מערכות ריבוניות במהלך תרגיל FUSION STRIKE. בניסוי המרכזי, פלטפורמת תקיפה ניסיונית שולבה ב-ZODIAC לאחר סדנה בת יומיים. קישור שני חיבר את ZODIAC ישירות ל-NEXUS — מערכת שליטה ובקרה מבוססת ענן — מה שהזרים את התמונה האווירית המוכרת אל מעגלי התקיפה הטקטיים ואפשר העברת נתונים דו-כיוונית בזמן אמת בין חיישן ליורה במערכות יבשתיות ואוויריות של ספקים שונים."
+     },
+     "figs": {
+      "en": "Exercise dates: 9–20 Nov 2026; Integration efficiency: Cut setup time from months to 2 days; Core tech: ZODIAC ISTAR REST API & NEXUS cloud C2.",
+      "he": "תאריכי תרגיל: 9–20 בנובמבר 2026; יעילות אינטגרציה: קיצור זמן החיבור מחודשים ל-2 ימים; טכנולוגיית ליבה: ZODIAC ISTAR REST API ומערכת ענן NEXUS.",
+      "val": "",
+      "buyer": "British Army",
+      "seller": "Roke (Chemring)",
+      "item": "ZODIAC ISTAR REST API Layer"
+     },
+     "why": {
+      "en": "Open REST API data layers break proprietary defense vendor silos, allowing armed forces to dynamically plug novel targeting sensors, autonomous platforms, and air defense feeds into existing C2 networks without costly bespoke software gateways.",
+      "he": "שכבות נתונים בממשק REST API פתוח שוברות את חומות האש של ספקי הביטחון הקנייניים, ומאפשרות לכוחות מזוינים לחבר באופן דינמי חיישני תקיפה חדשים, פלטפורמות אוטונומיות ומערכות הגנה אווירית לרשתות שו״ב קיימות ללא צורך בשערֵי תוכנה ייעודיים ויקרים."
+     },
+     "israel": {
+      "en": "The transition to open API data architectures for sensor-to-shooter networks closely mirrors IDF 'Digital Army Program' (צי״ד) and MAFAT multi-domain C4I modernization efforts aimed at accelerating strike cycle timelines.",
+      "he": "המעבר לארכיטקטורות נתונים מבוססות API פתוח עבור רשתות חיישן-יורה משקף מקרוב את מאמצי המודרניזציה של תוכנית 'הצבא הדיגיטלי' (צי״ד) בצה״ל ומפא״ת בתחום השו״ק״ט (C4I) הרב-זרועי, שמטרתם להאיץ את לוחות הזמנים של מעגלי התקיפה."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/army-data-network-links-targeting-and-air-picture-in-trial"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2020/12/cyber2.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 51.4928,
+      "lng": 0.0869,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-2200__c2",
+       "name_en": "ZODIAC ISTAR REST API Layer",
+       "name_he": "ZODIAC ISTAR REST API Layer (שליטה ובקרה / ממשק אינטגרציית נתונים)",
+       "manufacturer": "Roke (Chemring)",
+       "country": "GB",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Exercise dates: 9–20 Nov 2026; Integration efficiency: Cut setup time from months to 2 days; Core tech: ZODIAC ISTAR REST API & NEXUS cloud C2.",
+       "specs_he": "תאריכי תרגיל: 9–20 בנובמבר 2026; יעילות אינטגרציה: קיצור זמן החיבור מחודשים ל-2 ימים; טכנולוגיית ליבה: ZODIAC ISTAR REST API ומערכת ענן NEXUS."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Nuclear Attack Submarine",
+     "typeHe": "צוללת תקיפה גרעינית",
+     "h": {
+      "en": "U.S. Navy Accepts Virginia-Class Attack Submarine USS Arkansas (SSN 785) from Newport News",
+      "he": "צי ארה״ב קיבל לידיו את צוללת התקיפה מסדרת וירג׳יניה USS Arkansas (SSN 785) ממספנת Newport News"
+     },
+     "s": {
+      "en": "Huntington Ingalls Industries' Newport News Shipbuilding has delivered the Virginia-class nuclear attack submarine USS Arkansas (SSN 785) to the U.S. Navy. USS Arkansas represents the final Block IV configuration boat built at the Newport News shipyard and its second submarine delivery within a 13-month timeframe.",
+      "he": "מספנת Newport News Shipbuilding של חברת Huntington Ingalls Industries מסרה לצי ארה״ב את צוללת התקיפה הגרעינית מסדרת וירג׳יניה USS Arkansas (SSN 785). הצוללת מסמלת את הספינה האחרונה בתצורת בלוק IV שנבנתה במספנת ניופורט ניוז, ואת מסירת הצוללת השנייה מתוצרתה בתוך פרק זמן של 13 חודשים."
+     },
+     "what": {
+      "en": "Newport News Shipbuilding officially handed over the Virginia-class fast attack submarine USS Arkansas (SSN 785) following successful builder and acceptance sea trials. The vessel is the 27th overall submarine in the Virginia class and marks the conclusion of the Block IV construction run at Newport News before the facility fully transitions to building Block V submarines equipped with the Virginia Payload Module (VPM).",
+      "he": "מספנת Newport News Shipbuilding העבירה רשמית לידי צי ארה״ב את צוללת התקיפה המהירה מסדרת וירג׳יניה USS Arkansas (SSN 785) בעקבות ניסויי ים מוצלחים של המספנה והקבלה. כלי השיט הוא הצוללת ה-27 בסך הכל בסדרת וירג׳יניה, והוא מציין את סיום ייצור דגם בלוק IV בניופורט ניוז בטרם המעבר המלא של המתקן לבניית צוללות בלוק V המצוידות במודול החימוש של וירג׳יניה (VPM)."
+     },
+     "figs": {
+      "en": "Submarine: USS Arkansas (SSN 785); Class: Virginia-class (Block IV); Yard: Newport News Shipbuilding (HII); Delivery pace: 2nd submarine in 13 months.",
+      "he": "צוללת: USS Arkansas (SSN 785); סדרה: וירג׳יניה (בלוק IV); מספנה: ניופורט ניוז (HII); קצב מסירה: צוללת שנייה בתוך 13 חודשים.",
+      "val": "",
+      "buyer": "U.S. Navy",
+      "seller": "Huntington Ingalls Industries (Newport News Shipbuilding)",
+      "item": "USS Arkansas (SSN 785) Virginia-class Submarine"
+     },
+     "why": {
+      "en": "The delivery of SSN 785 reinforces U.S. Navy undersea strike capability and operational availability amidst global undersea power projection demands. It also marks the transition of major U.S. naval shipyards to the larger Block V standard, which significantly increases acoustic secrecy and missile capacity via vertical launch tubes.",
+      "he": "מסירת SSN 785 מחזקת את יכולת התקיפה התת-ימית של צי ארה״ב ואת הזמינות המבצעית שלו לנוכח דרישות להקרנת עוצמה תת-ימית גלובלית. היא גם מסמנת את המעבר של מספנות הצי המרכזיות בארה״ב לתקן בלוק V המוגדל, המגדיל משמעותית את החשאירות האקוסטית ואת קיבולת הטילים באמצעות צינורות שיגור אנכיים."
+     },
+     "israel": {
+      "en": "Strengthening U.S. Navy undersea warfare capacity in key operational theaters reinforces strategic deterrence and regional maritime stability supporting shared U.S.-Israeli security objectives in multi-theater maritime routes.",
+      "he": "עיבוד והרחבת צי צוללות התקיפה הגרעיניות של ארה״ב מחזקים את ההרתעה האסטרטגית והיציבות בימים, התומכות בביטחון נתיבי השיט הבינלאומיים והאינטרסים המשותפים של ישראל וארה״ב."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/new-powerful-american-submarine-joins-u-s-fleet"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2025/12/virginia-stock.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 38.7995,
+      "lng": -76.8349,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-2200__d1",
+       "name_en": "USS Arkansas (SSN 785) Virginia-class Submarine",
+       "name_he": "USS Arkansas (SSN 785) Virginia-class Submarine (צוללת תקיפה גרעינית)",
+       "manufacturer": "Huntington Ingalls Industries (Newport News Shipbuilding)",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Submarine: USS Arkansas (SSN 785); Class: Virginia-class (Block IV); Yard: Newport News Shipbuilding (HII); Delivery pace: 2nd submarine in 13 months.",
+       "specs_he": "צוללת: USS Arkansas (SSN 785); סדרה: וירג׳יניה (בלוק IV); מספנה: ניופורט ניוז (HII); קצב מסירה: צוללת שנייה בתוך 13 חודשים."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "type": "Submarine Cruise Missile Upgrade",
+     "typeHe": "שדרוג טילי שיוט לצוללות",
+     "h": {
+      "en": "UK Advances Royal Navy Astute-Class Tomahawk Fleet Upgrade to Block V Standard",
+      "he": "בריטניה מאיצה את שדרוג צי טילי הטומאהוק בצוללות מסדרת Astute של הצי המלכותי לתקן בלוק V"
+     },
+     "s": {
+      "en": "The UK Ministry of Defence confirmed that the Royal Navy is actively modernizing its Tomahawk Land Attack Missile (TLAM) inventory to the Block V standard in cooperation with Raytheon and the U.S. government. The upgrades introduce improved navigation, communications, and anti-ship seeker options for torpedo-tube deployment on Astute-class submarines.",
+      "he": "משרד ההגנה הבריטי אישר כי הצי המלכותי ממשיך במודרניזציה של מלאי טילי התקיפה היבשתיים מסוג טומאהוק (TLAM) לתקן בלוק V בשיתוף פעולה עם ריית׳און וממשלת ארה״ב. השדרוגים כוללים יכולות משופרות של ניווט, תקשורת ואפשרויות ביות נגד ספינות לשיגור מצינורות טורפדו בצוללות מסדרת אסטיוט."
+     },
+     "what": {
+      "en": "In a parliamentary response, Defence Readiness Minister Luke Pollard reaffirmed the ongoing conversion of Royal Navy Tomahawk missiles from Block IV to Block V. The upgrade program incorporates recertification, extended range, modernized guidance/communications, and multi-effects warhead integration. Furthermore, Raytheon was cited as receiving a USD 349 million contract for Maritime Strike Tomahawk (MST) developments, enabling Royal Navy Astute-class SSNs to strike moving naval targets at long distances.",
+      "he": "בתשובה פרלמנטרית, אישר שר מוכנות ההגנה לוק פולארד את הסבת טילי הטומאהוק של הצי המלכותי מבלוק IV לבלוק V. תוכנית השדרוג משלבת חידוש הסמכה, טווח מוגדל, מערכות הנחיה ותקשורת מודרניות, ושילוב ראש קרבי רב-אפקטים. נוסף על כך, צוין כי ריית׳און קיבלה חוזה בסך 349 מיליון דולר לפיתוח גרסת תקיפת כלי שיט ימיים (MST), המאפשרת לצוללות תקיפה מסדרת אסטיוט של הצי המלכותי לפגוע במטרות ימיות נעות בטווחים ארוכים."
+     },
+     "figs": {
+      "en": "Contract value (MST development): USD 349M (Raytheon); Upgrade target: Block IV to Block V standard; Launch platform: Royal Navy Astute-class SSN torpedo tubes.",
+      "he": "שווי חוזה (פיתוח דגם ימי): 349 מיליון דולר (ריית׳און); יעד שדרוג: מבלוק IV לבלוק V; פלטפורמת שיגור: צינורות טורפדו בצוללות מסדרת אסטיוט.",
+      "val": "USD 349M",
+      "buyer": "UK Ministry of Defence / Royal Navy",
+      "seller": "Raytheon / U.S. Government",
+      "item": "Tomahawk Block V & Maritime Strike Upgrades"
+     },
+     "why": {
+      "en": "Upgrading to Tomahawk Block V restores long-range strike capability against both heavily defended land targets and moving surface combatants, retaining Royal Navy submarine relevance in high-intensity anti-access/area-denial (A2/AD) maritime environments.",
+      "he": "השדרוג לטומאהוק בלוק V מחזיר על כנו את יכולת התקיפה ארוכת-הטווח נגד מטרות יבשתיות מוגנות היטב וגם נגד כוחות שטח נעים, ובכך משמר את הרלוונטיות של צוללות הצי המלכותי בסביבות ימיות מורכבות של מניעת גישה ושלילת מרחב (A2/AD)."
+     },
+     "israel": {
+      "en": "Lessons from submarine-launched precision cruise missile recertification and multi-effects warhead integration provide technical reference for Israeli naval intelligence and submarine force long-range strike concepts.",
+      "he": "הלקחים המופקים מתהליכי חידוש ההסמכה של טילי שיוט מדויקים משוגרי-צוללות ושילוב ראשי קרב רב-אפקטים מספקים בסיס טכנולוגי לתפיסות התקיפה ארוכת-הטווח של זרוע הים ושייטת הצוללות בישראל."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/TOMAHAWK-scaled.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 51.29,
+      "lng": -0.0103,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-2200__d2",
+       "name_en": "Tomahawk Block V & Maritime Strike Upgrades",
+       "name_he": "Tomahawk Block V & Maritime Strike Upgrades (שדרוג טילי שיוט לצוללות)",
+       "manufacturer": "Raytheon / U.S. Government",
+       "country": "GB",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Contract value (MST development): USD 349M (Raytheon); Upgrade target: Block IV to Block V standard; Launch platform: Royal Navy Astute-class SSN torpedo tubes.",
+       "specs_he": "שווי חוזה (פיתוח דגם ימי): 349 מיליון דולר (ריית׳און); יעד שדרוג: מבלוק IV לבלוק V; פלטפורמת שיגור: צינורות טורפדו בצוללות מסדרת אסטיוט."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-27-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/03/embraer-and-valkyrie-aero-partner-to-integrate-ai-driven-gunslinger-system-into-a-29-super-tucano-for-counter-drone-missions.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Embraer and Valkyrie Aero have announced a partnership to expand the counter-unmanned aerial systems (C-UAS) capabilities of the A-29 Super Tucano. The collaboration will integrate Valkyrie Aero’s Artificial Intelligence-enabled Gunslinger system with the aircraft’s existing sensors and weapons used to counter unmanned aerial systems.",
+     "caption_he": "פורטוגל מקצה עד 20 מיליון אירו להקמת קו הרכבה אירופי למטוסי Embraer A-29N Super Tucano בבסיס באז׳ה",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Embraer A-29 Super Tucano aircraft in flight",
+     "context_reason": "The image depicts the correct aircraft model (A-29 Super Tucano) discussed in the article, which is highly relevant for illustrating the subject matter despite the caption focusing on a specific sub-c",
+     "dimensions": "900x507",
+     "local_src": "img/2026-12-27-2200/B1.jpg"
+    },
+    "C1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/Kh101.png",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Finland confirms downed cruise missile was Russian",
+     "caption_he": "פינלנד מאשרת: הטיל שהתרסק בפיאיארבי הוא טיל שיוט חמקן רוסי מסוג Kh-101",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Russian Kh-101 cruise missile in flight",
+     "context_reason": "The image depicts a Kh-101 cruise missile, which is the specific weapon system identified in the article as having crashed in Finland.",
+     "dimensions": "1600x903",
+     "local_src": "img/2026-12-27-2200/C1.jpg"
+    },
+    "C2": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2020/12/cyber2.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Army data network links targeting and air picture in trial",
+     "caption_he": "צבא בריטניה הדגים סגירת מעגל תקיפה מהירה ומיזוג תמונה אווירית באמצעות ממשק ZODIAC API במסגרת תרגיל FUSION STRIKE",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "British soldier in camouflage uniform viewing a computer terminal displaying command-line network ping data",
+     "context_reason": "The image depicts a military operator interacting with digital network systems, which directly illustrates the story's focus on the ZODIAC API and data integration in a defense context.",
+     "dimensions": "1600x747",
+     "local_src": "img/2026-12-27-2200/C2.jpg"
+    },
+    "D1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2025/12/virginia-stock.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "FILE PHOTO",
+     "caption_he": "צי ארה״ב קיבל לידיו את צוללת התקיפה מסדרת וירג׳יניה USS Arkansas (SSN 785) ממספנת Newport News",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 62,
+     "context_visual": "file photo",
+     "context_reason": "Authentic editorial image from cited article (visual check unavailable)",
+     "dimensions": "1200x710",
+     "local_src": "img/2026-12-27-2200/D1.jpg"
+    },
+    "D2": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/TOMAHAWK-scaled.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "UK won’t say if Navy still holds older Tomahawks",
+     "caption_he": "בריטניה מאיצה את שדרוג צי טילי הטומאהוק בצוללות מסדרת Astute של הצי המלכותי לתקן בלוק V",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Tomahawk cruise missile in flight",
+     "context_reason": "The image depicts a Tomahawk cruise missile, which is the direct subject of the article regarding the Royal Navy's Block V upgrade program.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-27-2200/D2.jpg"
+    }
+   }
+  },
   "2026-12-27-1800": {
    "date": "2026-12-27",
    "slot": "1800",
