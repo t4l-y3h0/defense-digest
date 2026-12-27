@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-27-0600",
+ "updated_at": "2026-12-27-1000",
  "dates": [
+  "2026-12-27-1000",
   "2026-12-27-0600",
   "2026-12-26-2200",
   "2026-12-26-1800",
@@ -17584,6 +17585,395 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-27-1000": {
+   "date": "2026-12-27",
+   "slot": "1000",
+   "wstart": "2026-12-27T04:02:00Z",
+   "wend": "2026-12-27T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The MBDA-led HYDIS2dp consortium secured a grant exceeding 100 million EUR to develop the AQUILA hypersonic interceptor, targeting a 2030 demonstrator flight.",
+      "Reliance Industries and Rolls-Royce finalized plans for a 440-acre aerospace propulsion complex in Andhra Pradesh to manufacture and certify AMCA 5th-gen fighter engines.",
+      "The Indian Air Force is transitioning to AI-driven 'Condition-Based Maintenance' for its Su-30MKI and Tejas fleets using digital twin technology developed with IIT Bombay.",
+      "Germany, Spain, and Sweden are finalizing a joint procurement for the Taurus Neo cruise missile, with Germany allocating over EUR 450M for development and production preparation.",
+      "India's DRDO is transitioning the indigenous NASM-SR anti-ship missile from Sea King testbeds to the MH-60R Seahawk and ALH Dhruv Mk-III fleets to enhance maritime strike capabilities."
+     ],
+     "he": [
+      "קונסורציום HYDIS2dp בהובלת MBDA זכה במענק של למעלה מ-100 מיליון אירו לפיתוח המיירט ההיפרסוני AQUILA, לקראת טיסת הדגמה בשנת 2030.",
+      "חברת Reliance ורולס-רויס (Rolls-Royce) סיכמו על הקמת קומפלקס הנעה אווירית בשטח של כ-1,780 דונם באנדרה פרדש לייצור והסמכת מנועי מטוס הקרב מהדור החמישי AMCA.",
+      "חיל האוויר ההודי עובר לתחזוקה מבוססת מצב (CBM) מונעת בינה מלאכותית עבור ציי ה-Su-30MKI והטג'אס (Tejas) באמצעות טכנולוגיית 'תאומים דיגיטליים' שפותחה בשיתוף עם IIT Bombay.",
+      "גרמניה, ספרד ושוודיה מגבשות הסכם רכש משותף לטילי השיוט Taurus Neo, כאשר גרמניה הקצתה למעלה מ-450 מיליון אירו לפיתוח והכנות לייצור.",
+      "ארגון ה-DRDO ההודי מעביר את טיל הנ״ט הימי NASM-SR משלב הניסויים במסוקי ה-Sea King לשילוב מבצעי בצי מסוקי ה-MH-60R Seahawk וה-ALH Dhruv Mk-III לשיפור יכולות התקיפה הימית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "AI Maintenance",
+     "typeHe": "תחזוקה מבוססת בינה מלאכותית",
+     "h": {
+      "en": "IAF Implements AI 'Digital Twin' Maintenance for Su-30MKI and Tejas Fleets",
+      "he": "חיל האוויר ההודי מטמיע תחזוקת 'תאום דיגיטלי' מבוססת בינה מלאכותית לציי ה-Su-30MKI והטג'אס"
+     },
+     "s": {
+      "en": "The Indian Air Force is deploying a three-level AI system to predict engine failures and optimize the remaining useful life of combat aircraft components.",
+      "he": "חיל האוויר ההודי פורס מערכת בינה מלאכותית תלת-שכבתית לחיזוי תקלות מנוע ואופטימיזציה של אורך החיים השימושי של רכיבים במטוסי קרב."
+     },
+     "what": {
+      "en": "Developed in collaboration with IIT Bombay, the system utilizes 'AI digital twins'—sophisticated computerized replicas of aircraft engines. The system operates on three levels: 1) Predictive (recognizing potential problems before failure), 2) Prognostic (estimating Remaining Useful Life based on deterioration models), and 3) Prescriptive (advising maintenance personnel on specific actions like repair or postponement). This shifts the IAF from 'time-based' to 'condition-based' maintenance (CBM) for its 260 Su-30MKI aircraft and the Tejas fleet.",
+      "he": "המערכת, שפותחה בשיתוף עם IIT Bombay, עושה שימוש ב-'תאומים דיגיטליים' מבוססי בינה מלאכותית - העתקים ממוחשבים מתוחכמים של מנועי המטוסים. המערכת פועלת בשלוש רמות: 1) חזויה (זיהוי בעיות פוטנציאליות לפני התרחשותן), 2) פרוגנוסטית (הערכת אורך חיים שימושי שנותר), ו-3) פרסקריפטיבית (ייעוץ לאנשי התחזוקה על פעולות לביצוע). המהלך מעביר את חיל האוויר ההודי מתחזוקה מבוססת זמן לתחזוקה מבוססת מצב (CBM) עבור 260 מטוסי ה-Su-30MKI וצי הטג'אס."
+     },
+     "figs": {
+      "en": "Fleet Size: ~260 Su-30MKI; Partners: IAF, IIT Bombay; Tech: AI Digital Twins",
+      "he": "גודל צי: כ-260 מטוסי Su-30MKI; שותפים: חיל האוויר ההודי, IIT Bombay; טכנולוגיה: תאומים דיגיטליים מבוססי בינה מלאכותית",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "IIT Bombay (Development Partner)",
+      "item": "AI Predictive Maintenance System"
+     },
+     "why": {
+      "en": "Maximizes combat readiness of existing airframes without requiring new procurement by reducing unexpected groundings and optimizing spare parts logistics.",
+      "he": "מקסום המוכנות המבצעית של שלדות אוויר קיימות ללא צורך ברכש חדש, באמצעות צמצום השבתות בלתי צפויות ואופטימיזציה של לוגיסטיקת חלקי החילוף."
+     },
+     "israel": {
+      "en": "Directly parallels IDF/IAI efforts in predictive maintenance for F-15/F-16 fleets; potential for Israeli AI defense startups to offer specialized prognostic algorithms.",
+      "he": "מקביל ישירות למאמצי צה״ל והתעשייה האווירית בתחום התחזוקה החזויה לציי ה-F-15 וה-F-16; פוטנציאל לחברות הזנק (סטארטאפ) ביטחוניות ישראליות בתחום הבינה המלאכותית להציע אלגוריתמים ייעודיים."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/iaf-ai-predictive-maintenance-su30mki-tejas-amca"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/5f24ea70-83ba-4388-b2e1-463110ccb233.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.8131,
+      "lng": 77.1479,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1000__b2",
+       "name_en": "AI Predictive Maintenance System",
+       "name_he": "AI Predictive Maintenance System (תחזוקה מבוססת בינה מלאכותית)",
+       "manufacturer": "IIT Bombay (Development Partner)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Fleet Size: ~260 Su-30MKI; Partners: IAF, IIT Bombay; Tech: AI Digital Twins",
+       "specs_he": "גודל צי: כ-260 מטוסי Su-30MKI; שותפים: חיל האוויר ההודי, IIT Bombay; טכנולוגיה: תאומים דיגיטליים מבוססי בינה מלאכותית"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "MRO",
+     "typeHe": "תחזוקה ושיפוץ",
+     "h": {
+      "en": "AIESL Partners with US-based FTAI for CFM56 Engine MRO in India",
+      "he": "AIESL משתפת פעולה עם FTAI האמריקאית לתחזוקת מנועי CFM56 בהודו"
+     },
+     "s": {
+      "en": "AI Engineering Services Limited (AIESL) and FTAI Aviation will provide repair and overhaul for CFM56-5B and -7B engines at facilities in Delhi, Mumbai, and Nagpur.",
+      "he": "חברת AIESL ו-FTAI Aviation יספקו שירותי תיקון ושיפוץ למנועי CFM56-5B ו-7B במתקנים בדלהי, מומבאי ונאגפור."
+     },
+     "what": {
+      "en": "The partnership leverages AIESL's engine maintenance platform and FTAI's global aftermarket experience to service engines used in Airbus A320ceo and Boeing 737NG fleets. AIESL's test cells can accommodate engines generating up to 100,000 lbf of thrust.",
+      "he": "השותפות מנצלת את פלטפורמת תחזוקת המנועים של AIESL ואת הניסיון של FTAI בשוק החלפים העולמי לטיפול במנועים המשמשים את ציי ה-Airbus A320ceo וה-Boeing 737NG. תאי הבדיקה של AIESL מסוגלים לטפל במנועים המפיקים דחף של עד 100,000 ליברות."
+     },
+     "figs": {
+      "en": "Engine Types: CFM56-5B, CFM56-7B; Max Thrust Test Capacity: 100,000 lbf",
+      "he": "סוגי מנועים: CFM56-5B, CFM56-7B; קיבולת בדיקת דחף מקסימלית: 100,000 ליברות",
+      "val": "None disclosed",
+      "buyer": "Commercial/Military Operators",
+      "seller": "AIESL / FTAI Aviation",
+      "item": "CFM56 MRO Services"
+     },
+     "why": {
+      "en": "Strengthens India's position as a regional hub for aerospace maintenance, reducing the need to send engines abroad for major overhauls.",
+      "he": "מהלך המחזק את מעמדה של הודו כמרכז אזורי לתחזוקה תעופתית, ומפחית את הצורך בשליחת מנועים לחו״ל לשיפוצים כלליים."
+     },
+     "israel": {
+      "en": "Relevant for Israeli MRO providers like IAI Bedek who compete in the global CFM56 engine service market.",
+      "he": "רלוונטי לספקי MRO ישראליים כמו חטיבת 'בדק' של התעשייה האווירית, המתחרים בשוק העולמי לשירותי מנועי CFM56."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/aiesl-ftai-cfm56-engine-mro-india"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/HaZeZBxbwAA8-Fv.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.4479,
+      "lng": 77.286,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1000__b3",
+       "name_en": "CFM56 MRO Services",
+       "name_he": "CFM56 MRO Services (תחזוקה ושיפוץ)",
+       "manufacturer": "AIESL / FTAI Aviation",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Engine Types: CFM56-5B, CFM56-7B; Max Thrust Test Capacity: 100,000 lbf",
+       "specs_he": "סוגי מנועים: CFM56-5B, CFM56-7B; קיבולת בדיקת דחף מקסימלית: 100,000 ליברות"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Cruise Missile",
+     "typeHe": "טיל שיוט",
+     "h": {
+      "en": "Germany, Spain, and Sweden to Procure Taurus Neo Cruise Missiles via OCCAR",
+      "he": "גרמניה, ספרד ושוודיה ירכשו את טילי השיוט Taurus Neo באמצעות ארגון OCCAR"
+     },
+     "s": {
+      "en": "Germany, Spain, and Sweden are preparing a joint acquisition of the Taurus Neo cruise missile, with the German Bundestag already approving EUR 450M in funding.",
+      "he": "גרמניה, ספרד ושוודיה נערכות לרכש משותף של טיל השיוט Taurus Neo, לאחר שהבונדסטאג הגרמני אישר מימון של כ-450 מיליון אירו לתוכנית."
+     },
+     "what": {
+      "en": "The procurement will be managed by the Organisation for Joint Armament Co-operation (OCCAR). Taurus Systems GmbH, a joint venture between MBDA Deutschland and Saab, will lead production. The program aims to modernize the existing KEPD 350 capabilities. Germany has specifically allocated EUR 415M for series production preparation and EUR 35M for ongoing development. The agreement is expected to be finalized by the end of 2026.",
+      "he": "הרכש ינוהל על ידי הארגון לשיתוף פעולה בחימוש (OCCAR). חברת Taurus Systems GmbH, מיזם משותף של MBDA גרמניה ו-Saab השוודית, תוביל את הייצור. התוכנית נועדה למודרניזציה של יכולות ה-KEPD 350 הקיימות. גרמניה הקצתה 415 מיליון אירו להכנות לייצור סדרתי ו-35 מיליון אירו להמשך עבודות הפיתוח. ההסכם צפוי להיחתם סופית עד סוף שנת 2026."
+     },
+     "figs": {
+      "en": "EUR 415M for production prep; EUR 35M for development; Total German allocation ~EUR 450M.",
+      "he": "415 מיליון אירו להכנות לייצור; 35 מיליון אירו לפיתוח; סך הקצאה גרמנית כ-450 מיליון אירו.",
+      "val": "450000000",
+      "buyer": "Germany, Spain, Sweden",
+      "seller": "Taurus Systems GmbH (MBDA Deutschland & Saab)",
+      "item": "Taurus Neo Cruise Missiles"
+     },
+     "why": {
+      "en": "Strengthens European deep-strike capabilities and consolidates the industrial base between Germany, Spain, and Sweden, potentially influencing future 6th-generation fighter partnerships.",
+      "he": "חיזוק יכולות התקיפה בעומק של אירופה ואיחוד הבסיס התעשייתי בין גרמניה, ספרד ושוודיה, מה שעשוי להשפיע על שותפויות עתידיות במטוסי קרב מהדור השישי."
+     },
+     "israel": {
+      "en": "Relevant for monitoring European long-range precision strike trends and MBDA/Saab industrial cooperation, which competes with Israeli systems like the Rampage or Ice Breaker in international markets.",
+      "he": "רלוונטי למעקב אחר מגמות תקיפה מדויקת ארוכת טווח באירופה ושיתוף הפעולה התעשייתי של MBDA ו-Saab, המתחרות במערכות ישראליות כמו ה-Rampage או ה-Ice Breaker בשווקים הבינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/27/taurus-neo-germany-spain-sweden-mbda"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2026/11/taurus-neo.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 50.8319,
+      "lng": 7.2934,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1000__c1",
+       "name_en": "Taurus Neo Cruise Missiles",
+       "name_he": "Taurus Neo Cruise Missiles (טיל שיוט)",
+       "manufacturer": "Taurus Systems GmbH (MBDA Deutschland & Saab)",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "EUR 415M for production prep; EUR 35M for development; Total German allocation ~EUR 450M.",
+       "specs_he": "415 מיליון אירו להכנות לייצור; 35 מיליון אירו לפיתוח; סך הקצאה גרמנית כ-450 מיליון אירו."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Anti-Ship Missile",
+     "typeHe": "טיל נגד ספינות",
+     "h": {
+      "en": "India to Integrate Indigenous NASM-SR Anti-Ship Missiles on MH-60R Seahawk Fleet",
+      "he": "הודו תשלב את טילי הנ״ט הימיים NASM-SR מתוצרת מקומית בצי מסוקי ה-MH-60R Seahawk"
+     },
+     "s": {
+      "en": "DRDO's Naval Anti-Ship Missile-Short Range (NASM-SR) will be certified for the MH-60R Seahawk and ALH Dhruv Mk-III after successful trials on Sea King helicopters.",
+      "he": "טיל הנ״ט הימי לטווח קצר (NASM-SR) של ה-DRDO יוסמך לשימוש במסוקי ה-MH-60R Seahawk וה-ALH Dhruv Mk-III לאחר ניסויים מוצלחים במסוקי Sea King."
+     },
+     "what": {
+      "en": "The NASM-SR is an indigenous short-range anti-ship missile developed by DRDO. Recent tests on the aging Sea King Mk.42B validated guidance, propulsion, and launch mechanisms. The missile is now slated for integration into the Indian Navy's primary multi-role helicopters, the Lockheed Martin MH-60R Seahawk and the HAL ALH Dhruv Mk-III, to provide enhanced Anti-Surface Warfare (ASuW) capabilities.",
+      "he": "ה-NASM-SR הוא טיל נגד ספינות לטווח קצר מפיתוח מקומי של ה-DRDO. ניסויים אחרונים במסוקי Sea King Mk.42B הוותיקים תיקפו את מערכות ההנחיה, ההנעה ומנגנוני השיגור. הטיל מיועד כעת לשילוב בצי המסוקים הרב-משימתיים העיקרי של הצי ההודי, ה-MH-60R Seahawk של לוקהיד מרטין וה-ALH Dhruv Mk-III של HAL, כדי לספק יכולות לוחמת שטח (ASuW) משופרות."
+     },
+     "figs": {
+      "en": "None disclosed; integration targets MH-60R and ALH Dhruv Mk-III platforms.",
+      "he": "לא פורסם; השילוב מיועד לפלטפורמות MH-60R ו-ALH Dhruv Mk-III.",
+      "val": null,
+      "buyer": "Indian Navy",
+      "seller": "DRDO",
+      "item": "NASM-SR Anti-Ship Missile"
+     },
+     "why": {
+      "en": "Reduces reliance on foreign-made short-range naval munitions and enhances the organic strike capability of the Indian Navy's carrier-borne and frigate-based helicopter wings.",
+      "he": "צמצום התלות בחימוש ימי לטווח קצר מתוצרת חוץ וחיזוק יכולת התקיפה האורגנית של כנפות המסוקים הפועלות מנושאות מטוסים ופריגטות של הצי ההודי."
+     },
+     "israel": {
+      "en": "India is a strategic defense partner; the development of indigenous naval missiles reflects India's 'Atmanirbhar Bharat' policy, which impacts the market for Israeli naval systems like the Sea Breaker or Gabriel V.",
+      "he": "הודו היא שותפה אסטרטגית; פיתוח טילים ימיים מקומיים משקף את מדיניות ה-'Atmanirbhar Bharat' (עצמאות הודית), המשפיעה על השוק של מערכות ימיות ישראליות כמו ה-Sea Breaker או ה-Gabriel V."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-nasm-sr-mh-60r-seahawk-integration"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/12/India-conducts-first-salvo-launch-of-new-NASM-SR-Missile.jpg",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.8195,
+      "lng": 77.2803,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1000__d1",
+       "name_en": "NASM-SR Anti-Ship Missile",
+       "name_he": "NASM-SR Anti-Ship Missile (טיל נגד ספינות)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "None disclosed; integration targets MH-60R and ALH Dhruv Mk-III platforms.",
+       "specs_he": "לא פורסם; השילוב מיועד לפלטפורמות MH-60R ו-ALH Dhruv Mk-III."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-27-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B2": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/5f24ea70-83ba-4388-b2e1-463110ccb233.jpg",
+     "outlet": "IDRW",
+     "caption_en": "From Reactive Repairs to Predictive Power: The IAF’s AI Maintenance Revolution for Su-30MKI, Tejas and AMCA",
+     "caption_he": "חיל האוויר ההודי מטמיע תחזוקת 'תאום דיגיטלי' מבוססת בינה מלאכותית לציי ה-Su-30MKI והטג'אס",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Infographic illustrating the Indian Air Force AI-based predictive maintenance system for Su-30MKI aircraft",
+     "context_reason": "The image is a detailed technical infographic that directly illustrates the AI-driven maintenance and predictive engine monitoring systems described in the article.",
+     "dimensions": "1024x559",
+     "local_src": "img/2026-12-27-1000/B2.jpg"
+    },
+    "B3": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/HaZeZBxbwAA8-Fv.jpg",
+     "outlet": "IDRW",
+     "caption_en": "AIESL Partners FTAI for CFM56 Engine MRO in India",
+     "caption_he": "AIESL משתפת פעולה עם FTAI האמריקאית לתחזוקת מנועי CFM56 בהודו",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Technicians working on a CFM56 aircraft engine in an MRO facility",
+     "context_reason": "The image directly depicts the subject of the article, showing technicians performing maintenance on a CFM56 engine in an industrial setting.",
+     "dimensions": "1600x1200",
+     "local_src": "img/2026-12-27-1000/B3.jpg"
+    },
+    "C1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2026/11/taurus-neo.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "Taurus Neo: Berlin, Madrid and Stockholm agree to acquire MBDA’s cruise missile, and perhaps more..",
+     "caption_he": "גרמניה, ספרד ושוודיה ירכשו את טילי השיוט Taurus Neo באמצעות ארגון OCCAR",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Taurus cruise missile mounted on a fighter aircraft",
+     "context_reason": "The image shows a Taurus cruise missile, which is the specific subject of the procurement news story.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-27-1000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/India-conducts-first-salvo-launch-of-new-NASM-SR-Missile.jpg",
+     "outlet": "IDRW",
+     "caption_en": "DRDO’s NASM-SR to Arm Indian Navy’s MH-60R Seahawks After Sea King Trials",
+     "caption_he": "הודו תשלב את טילי הנ״ט הימיים NASM-SR מתוצרת מקומית בצי מסוקי ה-MH-60R Seahawk",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Indian Navy Sea King helicopter conducting a test launch of the NASM-SR missile",
+     "context_reason": "The image depicts the actual test firing of the NASM-SR missile from an Indian Navy helicopter, which is directly relevant to the article's subject matter regarding the missile's development and integ",
+     "dimensions": "1066x600",
+     "local_src": "img/2026-12-27-1000/D1.jpg"
+    }
+   }
+  },
   "2026-12-27-0600": {
    "date": "2026-12-27",
    "slot": "0600",
@@ -19791,7 +20181,7 @@ window.DEFENSE_BRIEF_FEED = {
      "figs": {
       "en": "Location: Andhra Pradesh, India; Partners: Reliance, Rolls-Royce",
       "he": "מיקום: אנדרה פרדש, הודו; שותפים: Reliance, Rolls-Royce",
-      "val": null,
+      "val": "None disclosed",
       "buyer": "Indian MoD (Potential)",
       "seller": "Reliance / Rolls-Royce JV",
       "item": "Fighter Jet Engine Manufacturing Complex"
@@ -19808,6 +20198,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Indian Defence News",
        "u": "https://www.indiandefensenews.in/2026/12/reliance-proposes-major-fighter-jet.html"
+      },
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/reliance-bharat-propulsion-complex-andhra-pradesh-amca-engine"
       }
      ],
      "note": {
@@ -19815,6 +20209,28 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-27-1000"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "Reliance has proposed a strategic partnership with Rolls-Royce to establish a manufacturing hub for advanced fighter jet engines in Andhra Pradesh.",
+      "Reliance Industries will build a massive propulsion center in Andhra Pradesh to co-develop, certify, and mass-produce 5th-gen fighter engines with Rolls-Royce.",
+      "The 'Aerospace Gas Turbine Centre' will occupy 440 acres in Andhra Pradesh, consolidating design, development, test beds, certification, and mass production into a single facility. The primary focus is the engine for India's Advanced Medium Combat Aircraft (AM"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Reliance & Rolls-Royce to Establish 440-Acre Aero-Engine Complex for AMCA Program",
+        "he": "רליאנס ורולס-רויס יקימו קומפלקס מנועי תעופה בשטח 440 אקר עבור תוכנית ה-AMCA"
+       },
+       "t": "IDRW",
+       "edition": "2026-12-27-1000"
+      }
+     ],
      "geo": {
       "lat": 28.7505,
       "lng": 77.3539,
@@ -20332,6 +20748,21 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image directly depicts a REMUS UUV, which is the primary subject of the article's headline and summary.",
      "dimensions": "1200x675",
      "local_src": "img/2026-12-26-1000/D3.jpg"
+    },
+    "B4": {
+     "url": "https://idrw.org/wp-content/uploads/2026/12/images-2026-12-26T164654.689.jpg",
+     "outlet": "IDRW",
+     "caption_en": "Reliance Plans Multi-Engine Development Facility in Andhra Pradesh, Not limit it to AMCA Program",
+     "caption_he": "רליאנס ורולס-רויס יקימו קומפלקס מנועי תעופה בשטח 440 אקר עבור תוכנית ה-AMCA",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "AMCA fighter jet concept and jet engine with Reliance and Rolls-Royce logos",
+     "context_reason": "The image directly illustrates the subject of the article by featuring the AMCA fighter jet and a jet engine alongside the logos of the two companies involved in the partnership.",
+     "dimensions": "739x415",
+     "local_src": "img/2026-12-26-1000/B4.jpg"
     }
    }
   },
@@ -40103,6 +40534,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/mbda-says-hydis2-europes-largest-counter-hypersonic-consortium-wins-e100-million-eu-grant/"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant"
       }
      ],
      "geo": {
@@ -40132,7 +40567,29 @@ window.DEFENSE_BRIEF_FEED = {
      "note": {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-27-1000"
+     ],
+     "_all_countries": [
+      "eu"
+     ],
+     "_merged_facts": [
+      "The European Commission has awarded a EUR 100 million grant to the MBDA-led consortium to develop the Aquila hypersonic interceptor.",
+      "A consortium of 50 participants from 17 countries will develop the AQUILA endo-atmospheric interceptor to counter hypersonic glide vehicles and cruise missiles by 2035.",
+      "The HYDIS2dp (Hypersonic Defence Interceptor Study) program has entered its design and demonstration phase. MBDA serves as the architect for the AQUILA, a multi-stage hypersonic missile designed to intercept ballistic missiles with ranges up to 3,500 km, maneu"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "MBDA-Led HYDIS2dp Consortium Wins €100M+ Grant for AQUILA Hypersonic Interceptor",
+        "he": "קונסורציום HYDIS2dp בהובלת MBDA זכה במענק של מעל 100 מיליון אירו לפיתוח מיירט היפרסוני מדגם AQUILA"
+       },
+       "t": "UK Defence Journal",
+       "edition": "2026-12-27-1000"
+      }
+     ]
     },
     {
      "id": "D1",
