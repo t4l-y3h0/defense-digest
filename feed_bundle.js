@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-26-2200",
+ "updated_at": "2026-12-27-0600",
  "dates": [
+  "2026-12-27-0600",
   "2026-12-26-2200",
   "2026-12-26-1800",
   "2026-12-26-1400",
@@ -17583,6 +17584,306 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-27-0600": {
+   "date": "2026-12-27",
+   "slot": "0600",
+   "wstart": "2026-12-26T20:02:00Z",
+   "wend": "2026-12-27T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "DRDO identifies the 'Dry Kaveri' engine as the primary powerplant for India's Futuristic Unmanned Fighter Aircraft (FUFA) program.",
+      "IDF forces successfully neutralized five Hezbollah tunnel routes in the Zibqin valley, South Lebanon, following a two-week operation.",
+      "Swan Defence and Heavy Industries (SDHI) secures a contract from Norway's Wilson ASA for four 9,000 DWT dry cargo vessels.",
+      "French shipbuilder Naval Group is positioning its Blacksword Barracuda conventionally powered submarine for decisive procurement milestones in Greece and Egypt targeted for 2027."
+     ],
+     "he": [
+      "ה-DRDO זיהה את מנוע ה-'Dry Kaveri' כמנוע העיקרי עבור פרויקט כלי הטיס הקרבי הבלתי מאויש העתידני (FUFA) של הודו.",
+      "כוחות צה״ל השמידו חמישה נתיבי מנהרות של חיזבאללה בעמק זבקין שבדרום לבנון, בתום מבצע שנמשך שבועיים.",
+      "חברת Swan Defence and Heavy Industries (SDHI) זכתה בחוזה מחברת Wilson ASA הנורווגית לבניית ארבע אוניות מטען יבש בנפח 9,000 DWT.",
+      "מספנת Naval Group הצרפתית מקדמת את צוללת ה-Blacksword Barracuda בעלת ההנעה הקונבנציונלית לקראת אבני דרך מכריעות במכרזי רכש ביוון ובמצרים במהלך שנת 2027."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Counter-Tunnel Operations",
+     "typeHe": "פעילות נגד מנהרות",
+     "h": {
+      "en": "IDF Destroys 5 Hezbollah Tunnel Routes in South Lebanon",
+      "he": "צה״ל השמיד 5 נתיבי מנהרות של חיזבאללה בדרום לבנון"
+     },
+     "s": {
+      "en": "IDF forces, including Egoz commandos and Yahalom engineers, destroyed five Hezbollah tunnel routes in the Zibqin valley. The operation lasted two weeks and uncovered weapons, living quarters, and combat positions.",
+      "he": "כוחות צה״ל, בהם לוחמי אגוז ויהל״ם, השמידו חמישה נתיבי מנהרות של חיזבאללה בעמק זבקין. המבצע נמשך שבועיים וחשף אמצעי לחימה, מגורים ועמדות לחימה."
+     },
+     "what": {
+      "en": "The tunnels, spanning hundreds of meters, contained beds, medical supplies, mine pits, motorcycles, and RPG launchers. The largest tunnel reached 150 meters in length. The demolition was conducted by the 300th Regional Brigade.",
+      "he": "המנהרות, שנפרסו על פני מאות מטרים, הכילו מיטות, ציוד רפואי, בורות מוקשים, אופנועים ומשגרי RPG. המנהרה הגדולה ביותר הגיעה לאורך של 150 מטרים. ההשמדה בוצעה על ידי חטיבה 300."
+     },
+     "figs": {
+      "en": "5 tunnel routes destroyed; 150m max length.",
+      "he": "5 נתיבי מנהרות הושמדו; אורך מקסימלי של 150 מטרים.",
+      "val": "N/A",
+      "buyer": "N/A",
+      "seller": "N/A",
+      "item": "Counter-tunnel demolition"
+     },
+     "why": {
+      "en": "Demonstrates ongoing efforts to dismantle Hezbollah's military infrastructure in the buffer zone prior to the expiration of the UN peacekeeping mandate.",
+      "he": "מדגים את המאמצים המתמשכים לפירוק התשתית הצבאית של חיזבאללה באזור החיץ לפני סיום המנדט של כוח שמירת השלום של האו״ם."
+     },
+     "israel": {
+      "en": "Direct IDF operational activity in South Lebanon to neutralize threats to northern Israeli communities.",
+      "he": "פעילות מבצעית ישירה של צה״ל בדרום לבנון לנטרול איומים על יישובי צפון ישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/26/israel-says-troops-destroyed-5-hezbollah-tunnels-in-south-lebanon"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/mea_1.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.1156,
+      "lng": 34.8543,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-0600__a1",
+       "name_en": "Counter-tunnel demolition",
+       "name_he": "Counter-tunnel demolition (פעילות נגד מנהרות)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "5 tunnel routes destroyed; 150m max length.",
+       "specs_he": "5 נתיבי מנהרות הושמדו; אורך מקסימלי של 150 מטרים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "DRDO Selects Dry Kaveri Engine for Futuristic Unmanned Fighter Aircraft (FUFA)",
+      "he": "ה-DRDO בחר במנוע ה-Dry Kaveri עבור כלי הטיס הקרבי הבלתי מאויש העתידני (FUFA)"
+     },
+     "s": {
+      "en": "The Indian DRDO has reportedly selected the indigenous Dry Kaveri engine to power its upcoming stealth UCAV, the Futuristic Unmanned Fighter Aircraft (FUFA). The platform is designed to operate as an air force multiplier alongside 5th and 6th generation manned fighters.",
+      "he": "ה-DRDO ההודי בחר על פי הדיווחים במנוע ה-Dry Kaveri מתוצרת מקומית להנעה של כטב״ם הקרב החמקני העתידי (FUFA). הפלטפורמה מתוכננת לפעול כמכפיל כוח אווירי לצד מטוסי קרב מאוישים מדור 5 ו-6."
+     },
+     "what": {
+      "en": "The FUFA program aims to develop a highly autonomous, tailless flying-wing UCAV capable of SEAD/DEAD missions and BVR aerial combat. The Dry Kaveri engine, originally a test-bed project, will provide the necessary thrust for this larger, more capable platform compared to the existing SWiFT test-bed.",
+      "he": "פרויקט FUFA נועד לפתח כטב״ם קרב חמקני בעל כנף מעופפת ללא זנב, בעל יכולות אוטונומיות גבוהות לביצוע משימות דיכוי והשמדת הגנה אווירית (SEAD/DEAD) וקרבות אוויר מעבר לטווח הראייה (BVR). מנוע ה-Dry Kaveri יספק את הדחף הנדרש לפלטפורמה גדולה ומתקדמת יותר בהשוואה ל-SWiFT."
+     },
+     "figs": {
+      "en": "None disclosed; program in development phase.",
+      "he": "לא פורסם; הפרויקט בשלבי פיתוח.",
+      "val": "N/A",
+      "buyer": "Indian Air Force",
+      "seller": "DRDO/ADA",
+      "item": "Dry Kaveri Engine / FUFA UCAV"
+     },
+     "why": {
+      "en": "Represents a significant milestone in India's indigenous propulsion and stealth UCAV development, aiming to reduce reliance on foreign engine technology.",
+      "he": "מהווה אבן דרך משמעותית בפיתוח הנעה מקומית וכטב״מי קרב חמקניים בהודו, במטרה להפחית את התלות בטכנולוגיית מנועים זרה."
+     },
+     "israel": {
+      "en": "India's push for indigenous UCAV propulsion and stealth platforms impacts the competitive landscape for Israeli defense exports in the region.",
+      "he": "הדחיפה של הודו לפיתוח הנעה מקומית ופלטפורמות חמקניות משפיעה על הנוף התחרותי של ייצוא ביטחוני ישראלי באזור."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-dry-kaveri-engine-ghatak-unmanned-fighter"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://idrw.org/wp-content/uploads/2026/07/indias_fufa_program_2_0.webp",
+     "photo_outlet": "IDRW",
+     "geo": {
+      "lat": 28.5556,
+      "lng": 77.1953,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-0600__b1",
+       "name_en": "Dry Kaveri Engine / FUFA UCAV",
+       "name_he": "Dry Kaveri Engine / FUFA UCAV (כטב״ם)",
+       "manufacturer": "DRDO/ADA",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "None disclosed; program in development phase.",
+       "specs_he": "לא פורסם; הפרויקט בשלבי פיתוח."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Submarine Procurement",
+     "typeHe": "רכש צוללות",
+     "h": {
+      "en": "Naval Group Targets 2027 Decision Milestones for Blacksword Barracuda Submarine Sales to Greece and Egypt",
+      "he": "מספנת Naval Group סימנה את 2027 כשנת הכרעה עבור שיווק צוללת ה-Blacksword Barracuda ליוון ולמצרים"
+     },
+     "s": {
+      "en": "Naval Group's Blacksword Barracuda conventionally powered submarine (SSK) enters a critical phase as decisions in potential export contracts with Greece and Egypt loom for 2027. The platform leverages design elements from the Suffren-class nuclear attack submarine tailored for export markets.",
+      "he": "צוללת ה-Blacksword Barracuda בעלת ההנעה הקונבנציונלית מתוצרת Naval Group נכנסת לשלב קריטי, כאשר עסקאות יצוא פוטנציאליות עם יוון ומצרים צפויות להגיע להכרעה בשנת 2027. הפלטפורמה מבוססת על תכנון צוללת התקיפה הגרעינית מסדרת Suffren והותאמה לשוק הבינלאומי."
+     },
+     "what": {
+      "en": "The Blacksword Barracuda is Naval Group's diesel-electric derivative of the French Navy's Suffren-class nuclear submarine. Optimized for ocean-going operational endurance, low acoustic signature, and advanced strike capabilities (including capability to launch cruise missiles and heavy torpedoes), the platform is being aggressively marketed to satisfy Eastern Mediterranean naval balance requirements in Athens and Cairo, both of which are evaluating fleet modernization timelines extending into 2027.",
+      "he": "ה-Blacksword Barracuda היא גרסת דיזל-חשמל שפותחה על ידי Naval Group בהתבסס על צוללת התקיפה הגרעינית מסדרת Suffren של הצי הצרפתי. הצוללת מותאמת לשהייה ממושכת בים הפתוח, בעלת חתימה אקוסטית נמוכה ויכולות תקיפה מתקדמות (כולל שיגור טילי שיוט וטורפדו כבד). הפלטפורמה משווקת כמענה למאזן הכוחות הימי במזרח התיכון עבור אתונה וקהיר, אשר בוחנות שתיהן את לוחות הזמנים למודרניזציית צי הצוללות שלהן לקראת 2027."
+     },
+     "figs": {
+      "en": "Targeting decision timelines in 2027; specific contract figures and vessel quantities under evaluation remain undisclosed.",
+      "he": "לוחות זמנים להכרעה במהלך 2027; שווי החוזים ומספר הצוללות הנבחנות טרם פורסמו.",
+      "val": "None disclosed",
+      "buyer": "Greece, Egypt",
+      "seller": "Naval Group (France)",
+      "item": "Blacksword Barracuda Conventionally Powered Submarines (SSK)"
+     },
+     "why": {
+      "en": "Securing export customers in Greece and Egypt would establish Naval Group's Blacksword Barracuda as a major international contender against German (TKMS) and Asian submarine builders, reshaping naval strike capability and undersea power balance across the Mediterranean basin.",
+      "he": "זכייה במכרזים ביוון ובמצרים תבסס את צוללת ה-Blacksword Barracuda של Naval Group כמתחרה מפתח בינלאומית מול המספנות הגרמניות (TKMS) והאסיאתיות, ותשפיע על מאזן העוצמה והתקיפה התת-ימית באגן המזרחי של הים התיכון."
+     },
+     "israel": {
+      "en": "Modernization of Egyptian and Greek submarine fleets directly impacts the naval strategic environment in the Eastern Mediterranean, affecting IDF Naval Arms race dynamics, underwater domain awareness, and Israel's regional maritime security architecture.",
+      "he": "תהליכי המודרניזציה של ציי הצוללות במצרים וביוון משפיעים ישירות על הסביבה האסטרטגית הימית במזרח הים התיכון, ומשליכים על דינמיקת מרוץ החימוש הימי של זרוע הים, על תמונת המצב התת-ימית ועל ארכיטקטורת הביטחון הימי האזורי של ישראל."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense",
+       "u": "https://meta-defense.fr/en/2026/12/26/blacksword-barracuda-2027-greece-egypt"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2026/05/blacksword-barracuda.webp",
+     "photo_outlet": "Meta-Defense",
+     "geo": {
+      "lat": 48.7098,
+      "lng": 2.3241,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-0600__d1",
+       "name_en": "Blacksword Barracuda Conventionally Powered Submarines (SSK)",
+       "name_he": "Blacksword Barracuda Conventionally Powered Submarines (SSK) (רכש צוללות)",
+       "manufacturer": "Naval Group (France)",
+       "country": "FR",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Targeting decision timelines in 2027; specific contract figures and vessel quantities under evaluation remain undisclosed.",
+       "specs_he": "לוחות זמנים להכרעה במהלך 2027; שווי החוזים ומספר הצוללות הנבחנות טרם פורסמו."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-27-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/mea_1.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Israel Says Troops Destroyed 5 Hezbollah Tunnels in South Lebanon",
+     "caption_he": "צה״ל השמיד 5 נתיבי מנהרות של חיזבאללה בדרום לבנון",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "israel says troops destroyed 5 hezbollah tunnels in south lebanon",
+     "context_reason": "Article photo matched keywords: hezbollah, destroyed, south, the",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-27-0600/A1.jpg"
+    },
+    "B1": {
+     "url": "https://idrw.org/wp-content/uploads/2026/07/indias_fufa_program_2_0.webp",
+     "outlet": "IDRW",
+     "caption_en": "Exclusive: DRDO’s Dry Kaveri Engine Emerges as Leading Powerplant for India’s Futuristic Unmanned Fighter Aircraft (FUFA)",
+     "caption_he": "ה-DRDO בחר במנוע ה-Dry Kaveri עבור כלי הטיס הקרבי הבלתי מאויש העתידני (FUFA)",
+     "credit_en": "Photo via IDRW",
+     "credit_he": "תמונה דרך IDRW",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Conceptual rendering of a stealth unmanned combat aerial vehicle (UCAV)",
+     "context_reason": "The image depicts a conceptual stealth drone consistent with the description of the Futuristic Unmanned Fighter Aircraft (FUFA) discussed in the article.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-27-0600/B1.jpg"
+    },
+    "D1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2026/05/blacksword-barracuda.webp",
+     "outlet": "Meta-Defense",
+     "caption_en": "Blacksword Barracuda",
+     "caption_he": "מספנת Naval Group סימנה את 2027 כשנת הכרעה עבור שיווק צוללת ה-Blacksword Barracuda ליוון ולמצרים",
+     "credit_en": "Photo via Meta-Defense",
+     "credit_he": "תמונה דרך Meta-Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Blacksword Barracuda submarine concept",
+     "context_reason": "The image depicts a submarine consistent with the Blacksword Barracuda design, which is the direct subject of the article.",
+     "dimensions": "1360x840",
+     "local_src": "img/2026-12-27-0600/D1.jpg"
+    }
+   }
+  },
   "2026-12-26-2200": {
    "date": "2026-12-26",
    "slot": "2200",
