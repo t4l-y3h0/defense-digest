@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-27-1400",
+ "updated_at": "2026-12-27-1800",
  "dates": [
+  "2026-12-27-1800",
   "2026-12-27-1400",
   "2026-12-27-1000",
   "2026-12-27-0600",
@@ -17586,6 +17587,530 @@
   }
  ],
  "digests": {
+  "2026-12-27-1800": {
+   "date": "2026-12-27",
+   "slot": "1800",
+   "wstart": "2026-12-27T12:02:00Z",
+   "wend": "2026-12-27T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Italian Air Force has officially retired its Tornado ECR fleet, transitioning the Suppression of Enemy Air Defenses (SEAD) mission to the F-35A Lightning II.",
+      "Polish and Moldovan authorities confirmed Russian drone incursions and explosions within their borders, with Polish investigators identifying explosive residues at a crash site 20km inside the country.",
+      "Reports indicate Ukrainian drone operators are active in the Democratic Republic of Congo, while an unnamed Israeli private military company (PMC) is reportedly training Congolese special forces.",
+      "Ukraine achieves a strategic milestone by conducting its first strike on Russian soil using indigenous ballistic missiles (Sapsan and FP-7).",
+      "Germany and Sweden formalize the Taurus Neo cruise missile program with over EUR 2.2 billion in funding and a range exceeding 700 km."
+     ],
+     "he": [
+      "חיל האוויר האיטלקי הוציא רשמית משירות את צי מטוסי ה-Tornado ECR, והעביר את משימת דיכוי ההגנה האווירית (SEAD) למטוסי ה-F-35A.",
+      "רשויות בפולין ובמולדובה אישרו חדירות והתפוצצויות של כטב״מים רוסיים בשטחן, כאשר חוקרים פולנים זיהו שרידי חומר נפץ באתר התרסקות כ-20 ק״מ בתוך המדינה.",
+      "דיווחים מצביעים על פעילות של מפעילי כטב״ם אוקראינים ברפובליקה הדמוקרטית של קונגו, בעוד שחברה ביטחונית ישראלית (PMC) מאמנת על פי הדיווחים את הכוחות המיוחדים של קונגו.",
+      "אוקראינה רושמת אבן דרך אסטרטגית עם תקיפה ראשונה בשטח רוסיה באמצעות טילים בליסטיים מפיתוח עצמי (סאפסן ו-FP-7).",
+      "גרמניה ושוודיה מקדמות את תוכנית טיל השיוט Taurus Neo עם תקצוב של למעלה מ-2.2 מיליארד אירו וטווח העולה על 700 ק״מ."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "UAVs",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Russian Drone Explodes 20km Inside Polish Territory; Second Crash in Moldova",
+      "he": "כטב״ם רוסי התפוצץ כ-20 ק״מ בתוך שטח פולין; התרסקות נוספת תועדה במולדובה"
+     },
+     "s": {
+      "en": "A Russian drone penetrated 20km into Polish airspace before exploding near Miętkie-Kolonia; a separate drone incident was reported in northern Moldova.",
+      "he": "כטב״ם רוסי חדר לעומק של 20 ק״מ במרחב האווירי של פולין לפני שהתפוצץ סמוך למיאטקה-קולוניה; תקרית כטב״ם נפרדת דווחה בצפון מולדובה."
+     },
+     "what": {
+      "en": "Polish prosecutors confirmed that a Russian drone flew for approximately 2.5 minutes over Polish territory on Saturday evening before crashing. Forensic analysis at the site near the Ukrainian border indicated the detonation of an explosive charge. Authorities explicitly ruled out the possibility of the object being a Kh-101 cruise missile. Simultaneously, a second drone exploded in northern Moldova, roughly 250 meters from residential housing.",
+      "he": "תובעים פולנים אישרו כי כטב״ם רוסי טס במשך כ-2.5 דקות מעל שטח פולין בשבת בערב לפני שהתרסק. ניתוח פורנזי באתר סמוך לגבול אוקראינה הצביע על פיצוץ של מטען נפץ. הרשויות שללו מפורשות את האפשרות שמדובר בטיל שיוט מסוג Kh-101. במקביל, כטב״ם שני התפוצץ בצפון מולדובה, כ-250 מטרים מבתי מגורים."
+     },
+     "figs": {
+      "en": "Penetration depth: 20 km (12 miles); Flight duration: 2.5 minutes; Proximity (Moldova): 250 meters from housing.",
+      "he": "עומק חדירה: 20 ק״מ; משך טיסה: 2.5 דקות; קרבה (מולדובה): 250 מטרים מבתי מגורים.",
+      "val": "None disclosed",
+      "buyer": "N/A",
+      "seller": "Russia",
+      "item": "Unspecified Loitering Munition / Drone"
+     },
+     "why": {
+      "en": "Highlights the increasing frequency of kinetic violations of NATO and neighboring airspace during Russian strikes on Ukraine, testing air defense response times and political thresholds.",
+      "he": "מדגיש את התדירות הגוברת של הפרות קינטיות של המרחב האווירי של נאט״ו ומדינות שכנות במהלך תקיפות רוסיות באוקראינה, תוך בחינת זמני התגובה של ההגנה האווירית וספים פוליטיים."
+     },
+     "israel": {
+      "en": "Relevant for C-UAS and border defense strategies against low-RCS loitering munitions that exploit terrain and flight paths to evade detection.",
+      "he": "רלוונטי לאסטרטגיות C-UAS והגנת גבולות מפני חימוש משוטט בעל שטח חתך מכ״ם (RCS) נמוך המנצל תוואי שטח ונתיבי טיסה כדי לחמוק מגילוי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/27/poland-finds-signs-crashed-russian-drone-exploded-rules-out-cruise-missile"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-poland-drone-crash-explosion.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 52.0584,
+      "lng": 21.0372,
+      "label_en": "Poland (Warsaw / Armament Agency)",
+      "label_he": "פולין (ורשה / סוכנות החימוש)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1800__b2",
+       "name_en": "Unspecified Loitering Munition / Drone",
+       "name_he": "Unspecified Loitering Munition / Drone (כטב״ם)",
+       "manufacturer": "Russia",
+       "country": "PL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Penetration depth: 20 km (12 miles); Flight duration: 2.5 minutes; Proximity (Moldova): 250 meters from housing.",
+       "specs_he": "עומק חדירה: 20 ק״מ; משך טיסה: 2.5 דקות; קרבה (מולדובה): 250 מטרים מבתי מגורים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UNCONFIRMED"
+     ],
+     "country": "CD",
+     "countryHe": "הרפובליקה הדמוקרטית של קונגו",
+     "type": "UAVs",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Ukrainian Drone Operators Deployed to DR Congo; Israeli PMC Training Local Forces",
+      "he": "מפעילי כטב״ם אוקראינים פועלים בקונגו; חברה ביטחונית ישראלית מאמנת את הכוחות המקומיים"
+     },
+     "s": {
+      "en": "Geolocated intelligence suggests Ukrainian personnel are operating 'Vampire' drones in eastern Congo, while an Israeli PMC is reportedly training Congolese special forces.",
+      "he": "מודיעין מבוסס מיקום מצביע על כך שצוותים אוקראינים מפעילים כטב״מי 'Vampire' במזרח קונגו, בעוד שחברה ביטחונית ישראלית מאמנת על פי הדיווחים את הכוחות המיוחדים של קונגו."
+     },
+     "what": {
+      "en": "Bellingcat and Jeune Afrique geolocated a photo of Ukrainian intelligence personnel to South Kivu, DRC. Reports indicate these operators are utilizing 'Vampire' drones to support the FARDC (Congolese Armed Forces) in the Uvira region. Additionally, Congolese media and intelligence sources claim that Congolese special forces are receiving training from an Israeli private military company (SMP/PMC). The deployment reportedly includes veterans from Ukraine and Colombia recruited via the Emirati Global Security Services Group (GSSG).",
+      "he": "Bellingcat ו-Jeune Afrique איכנו תמונה של אנשי מודיעין אוקראינים לדרום קיבו, קונגו. דיווחים מצביעים על כך שמפעילים אלו משתמשים בכטב״מי 'Vampire' כדי לתמוך בצבא קונגו (FARDC) באזור אובירה. בנוסף, מקורות תקשורת ומודיעין בקונגו טוענים כי הכוחות המיוחדים המקומיים עוברים אימונים על ידי חברה ביטחונית ישראלית פרטית (PMC). הפריסה כוללת על פי הדיווחים וטרנים מאוקראינה וקולומביה שגויסו באמצעות קבוצת GSSG מהאמירויות."
+     },
+     "figs": {
+      "en": "Drone type: Vampire; Training entity: Israeli PMC (unnamed); Recruitment: Global Security Services Group (GSSG).",
+      "he": "סוג כטב״ם: Vampire; גוף מאמן: חברה ביטחונית ישראלית (ללא שם); גיוס: Global Security Services Group (GSSG).",
+      "val": "None disclosed",
+      "buyer": "DRC Government",
+      "seller": "Various (Ukraine/Israel PMCs)",
+      "item": "Drone Operations & Special Forces Training"
+     },
+     "why": {
+      "en": "Illustrates the globalization of the Ukraine conflict's tactical expertise, particularly in drone warfare, and the continued role of Israeli defense expertise in African security sectors.",
+      "he": "ממחיש את הגלובליזציה של המומחיות הטקטית שנצברה בסכסוך באוקראינה, בדגש על לוחמת כטב״מים, ואת התפקיד המתמשך של מומחיות ביטחונית ישראלית במגזרי הביטחון באפריקה."
+     },
+     "israel": {
+      "en": "Directly mentions the involvement of an Israeli PMC in training foreign special forces, highlighting the export of Israeli tactical training and its presence in complex African conflict zones.",
+      "he": "מציין ישירות מעורבות של חברה ביטחונית ישראלית באימון כוחות מיוחדים זרים, ומדגיש את ייצוא ההדרכה הטקטית הישראלית ונוכחותה באזורי סכסוך מורכבים באפריקה."
+     },
+     "src": [
+      {
+       "t": "Defence24",
+       "u": "https://defence24.com/geopolitics/ukrainians-are-already-in-congo-the-war-with-russia-is-spreading-across-africa"
+      }
+     ],
+     "note": {
+      "en": "UNCONFIRMED — Verified via cited open source(s).",
+      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2024/09/02/1200xpx/AMCjnQpWFO3FrARzI4NPpz1ELhlRAOfijDav1jPQ.w7wd.jpg",
+     "photo_outlet": "Defence24",
+     "geo": {
+      "lat": 31.8873,
+      "lng": 34.778,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1800__b3",
+       "name_en": "Drone Operations & Special Forces Training",
+       "name_he": "Drone Operations & Special Forces Training (כטב״ם)",
+       "manufacturer": "Various (Ukraine/Israel PMCs)",
+       "country": "CD",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Drone type: Vampire; Training entity: Israeli PMC (unnamed); Recruitment: Global Security Services Group (GSSG).",
+       "specs_he": "סוג כטב״ם: Vampire; גוף מאמן: חברה ביטחונית ישראלית (ללא שם); גיוס: Global Security Services Group (GSSG)."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Ballistic Missiles",
+     "typeHe": "טילים בליסטיים",
+     "h": {
+      "en": "Ukraine Conducts First Strike Inside Russia Using Homegrown Ballistic Missiles",
+      "he": "בכורה מבצעית: אוקראינה תקפה ברוסיה באמצעות טילים בליסטיים מפיתוח עצמי"
+     },
+     "s": {
+      "en": "President Zelenskyy confirmed the use of four indigenous missile types, including the Sapsan and FP-7 ballistic missiles, to strike a Russian component plant in Bryansk.",
+      "he": "הנשיא זלנסקי אישר שימוש בארבעה סוגי טילים מייצור עצמי, בהם הטילים הבליסטיים 'סאפסן' ו-FP-7, לתקיפת מפעל רכיבים בבריאנסק שברוסיה."
+     },
+     "what": {
+      "en": "Ukraine targeted the Elektrodetal plant in the Bryansk region, which produces critical components for Russian Iskander and Kinzhal missiles. The strike utilized a combination of four Ukrainian-made systems: the FP-5, Neptune (cruise), Sapsan (ballistic), and the FP-7 ballistic missile. This marks the first verified operational use of Ukraine's domestic ballistic capability against targets within Russian territory, fulfilling a 2026 strategic defense goal.",
+      "he": "אוקראינה תקפה את מפעל 'אלקטרודטאל' (Elektrodetal) במחוז בריאנסק, המייצר רכיבים קריטיים עבור טילי האיסקנדר והקינז'אל הרוסיים. התקיפה שילבה ארבע מערכות מתוצרת אוקראינית: FP-5, נפטון (שיוט), סאפסן (בליסטי) וטיל בליסטי מסוג FP-7. זוהי הפעם הראשונה שנעשה שימוש מבצעי מאומת ביכולות בליסטיות עצמאיות של אוקראינה נגד מטרות בתוך שטח רוסיה, מימוש של יעד אסטרטגי שהוצב לשנת 2026."
+     },
+     "figs": {
+      "en": "4 missile types (FP-5, Neptune, Sapsan, FP-7); Target: Elektrodetal plant (Bryansk).",
+      "he": "4 סוגי טילים (FP-5, נפטון, סאפסן, FP-7); מטרה: מפעל אלקטרודטאל (בריאנסק).",
+      "val": null,
+      "buyer": "Ukraine (Internal)",
+      "seller": "Ukrainian Defense Industry",
+      "item": "Sapsan & FP-7 Ballistic Missiles"
+     },
+     "why": {
+      "en": "Reduces Ukraine's reliance on Western-supplied long-range weapons and bypasses restrictions on striking Russian territory with foreign munitions.",
+      "he": "מפחית את התלות האוקראינית בחימוש ארוך-טווח מהמערב ועוקף את המגבלות על תקיפת שטח רוסיה באמצעות חימוש זר."
+     },
+     "israel": {
+      "en": "Highlights the strategic necessity of independent long-range strike capabilities (similar to Israel's LORA or Jericho programs) to maintain operational freedom.",
+      "he": "מדגיש את הנחיצות האסטרטגית ביכולות תקיפה עצמאיות ארוכות-טווח (בדומה לתוכניות 'לורה' או 'יריחו' בישראל) לשמירה על חופש פעולה מבצעי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-ukraine-bryansk-plant-strike.jpg",
+     "photo_outlet": "The Defense Post",
+     "update_of": {
+      "edition": "2026-12-22-1400",
+      "id": "C1",
+      "uid": "2026-12-22-1400__C1",
+      "date": "2026-12-22",
+      "h": {
+       "en": "Ukraine Executes First Successful Combat Strike with Indigenous FP-7 Ballistic Missile",
+       "he": "אוקראינה ביצעה תקיפה מבצעית מוצלחת ראשונה עם הטיל הבליסטי המקומי FP-7"
+      },
+      "prev_summary": {
+       "en": "President Zelenskyy confirmed the first successful combat strike using the domestically produced FP-7 ballistic missile against a Russian military facility.",
+       "he": "הנשיא זלנסקי אישר תקיפה מבצעית ראשונה באמצעות טיל בליסטי מתוצרת מקומית מדגם FP-7 נגד מתקן צבאי רוסי."
+      },
+      "new_info": {
+       "en": "Zelenskyy disclosed that Ukraine used four homegrown missile types, including the Sapsan, to strike a military component plant in Bryansk, Russia.",
+       "he": "זלנסקי חשף כי אוקראינה עשתה שימוש בארבעה סוגי טילים מתוצרת מקומית, כולל ה-Sapsan, כדי לתקוף מפעל רכיבים בבריאנסק שבשטח רוסיה."
+      }
+     },
+     "geo": {
+      "lat": 50.6607,
+      "lng": 30.4547,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1800__c1",
+       "name_en": "Sapsan & FP-7 Ballistic Missiles",
+       "name_he": "Sapsan & FP-7 Ballistic Missiles (טילים בליסטיים)",
+       "manufacturer": "Ukrainian Defense Industry",
+       "country": "UA",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "4 missile types (FP-5, Neptune, Sapsan, FP-7); Target: Elektrodetal plant (Bryansk).",
+       "specs_he": "4 סוגי טילים (FP-5, נפטון, סאפסן, FP-7); מטרה: מפעל אלקטרודטאל (בריאנסק)."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Cruise Missiles",
+     "typeHe": "טילי שיוט",
+     "h": {
+      "en": "Germany Approves €2.2B for Taurus Neo; Sweden Joins Development to Bypass ITAR",
+      "he": "גרמניה אישרה 2.2 מיליארד אירו ל-Taurus Neo; שוודיה מצטרפת לפיתוח כדי לעקוף מגבלות ITAR"
+     },
+     "s": {
+      "en": "Germany and Sweden have signed an MoU for the Taurus Neo, featuring a 700 km range and a new engine designed to avoid U.S. export restrictions.",
+      "he": "גרמניה ושוודיה חתמו על מזכר הבנות לפיתוח ה-Taurus Neo, טיל בעל טווח של 700 ק״מ ומנוע חדש שנועד לעקוף מגבלות ייצוא אמריקאיות (ITAR)."
+     },
+     "what": {
+      "en": "The Taurus Neo program, managed via OCCAR, aims to deliver a subsonic cruise missile weighing 1,400 kg with a 480 kg warhead. Key upgrades over the KEPD 350 include a range increase to over 700 km, advanced mission planning, and a multi-mode guidance suite (Satellite, INS, IR sensor, and radar altimeter). A critical development is the new engine, which will make the missile 'ITAR-free,' allowing for broader export potential without U.S. oversight. Sweden will integrate the missile onto its JAS 39 Gripen fleet.",
+      "he": "תוכנית ה-Taurus Neo, המנוהלת באמצעות סוכנות OCCAR, שואפת לספק טיל שיוט תת-קולי במשקל 1,400 ק״ג עם ראש קרבי של 480 ק״ג. שדרוגים מרכזיים לעומת ה-KEPD 350 כוללים הגדלת טווח ליותר מ-700 ק״מ, תכנון משימה מתקדם וחליפת הנחיה רב-מצבית (לוויין, INS, חיישן IR ומד גובה מכ״מי). פיתוח קריטי הוא המנוע החדש, שיהפוך את הטיל לחופשי מרכיבי ITAR, מה שיאפשר פוטנציאל ייצוא רחב ללא פיקוח אמריקאי. שוודיה תשלב את הטיל בצי מטוסי ה-JAS 39 גריפן שלה."
+     },
+     "figs": {
+      "en": "Value: >EUR 2.2 billion (German batch); Range: >700 km; Weight: 1,400 kg; Warhead: 480 kg.",
+      "he": "שווי: מעל 2.2 מיליארד אירו (מנה גרמנית); טווח: מעל 700 ק״מ; משקל: 1,400 ק״ג; רש״ק: 480 ק״ג.",
+      "val": "2200000000",
+      "buyer": "Germany, Sweden, Spain",
+      "seller": "Taurus Systems (MBDA/Saab)",
+      "item": "Taurus Neo Cruise Missile"
+     },
+     "why": {
+      "en": "Strengthens European strategic autonomy by developing high-end strike capabilities independent of U.S. regulatory control.",
+      "he": "מחזק את האוטונומיה האסטרטגית האירופית באמצעות פיתוח יכולות תקיפה מתקדמות ללא תלות ברגולציה אמריקאית."
+     },
+     "israel": {
+      "en": "The shift toward 'ITAR-free' systems in Europe reflects a global trend that Israeli industries (IAI, Rafael) often leverage to compete in markets where U.S. restrictions apply.",
+      "he": "המעבר למערכות 'חופשיות מ-ITAR' באירופה משקף מגמה עולמית שהתעשיות הישראליות (תע״א, רפאל) מנצלות לעיתים קרובות כדי להתחרות בשווקים שבהם חלות הגבלות אמריקאיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Sweden-bets-on-Taurus-Neo-for-long-range-strike-as-Germany-approves-over-E2.2-billion-for-first-missile-batch-01.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "update_of": {
+      "edition": "2026-12-27-1000",
+      "id": "C1",
+      "uid": "2026-12-27-1000__C1",
+      "date": "2026-12-27",
+      "h": {
+       "en": "Germany, Spain, and Sweden to Procure Taurus Neo Cruise Missiles via OCCAR",
+       "he": "גרמניה, ספרד ושוודיה ירכשו את טילי השיוט Taurus Neo באמצעות ארגון OCCAR"
+      },
+      "prev_summary": {
+       "en": "Germany, Spain, and Sweden began joint procurement preparations for the Taurus Neo cruise missile, with Germany committing €450 million in initial funding.",
+       "he": "גרמניה, ספרד ושוודיה החלו בהכנות לרכישה משותפת של טילי שיוט מדגם Taurus Neo, כאשר הבונדסטאג אישר מימון ראשוני של 450 מיליון אירו."
+      },
+      "new_info": {
+       "en": "Germany and Sweden signed a formal MoU for the Taurus Neo, expanding German funding to €2.2 billion and incorporating an ITAR-free engine with a 700 km range.",
+       "he": "גרמניה ושוודיה חתמו על מזכר הבנות רשמי לפיתוח ה-Taurus Neo, תוך הגדלת התקציב הגרמני ל-2.2 מיליארד אירו ושילוב מנוע חדש לעקיפת מגבלות ייצוא אמריקאיות."
+      }
+     },
+     "geo": {
+      "lat": 50.9168,
+      "lng": 7.3192,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-27-1800__c2",
+       "name_en": "Taurus Neo Cruise Missile",
+       "name_he": "Taurus Neo Cruise Missile (טילי שיוט)",
+       "manufacturer": "Taurus Systems (MBDA/Saab)",
+       "country": "DE",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Value: >EUR 2.2 billion (German batch); Range: >700 km; Weight: 1,400 kg; Warhead: 480 kg.",
+       "specs_he": "שווי: מעל 2.2 מיליארד אירו (מנה גרמנית); טווח: מעל 700 ק״מ; משקל: 1,400 ק״ג; רש״ק: 480 ק״ג."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Aviation",
+     "typeHe": "תעופה ימית",
+     "h": {
+      "en": "US Navy to Integrate Drones with F-35C Fleet Ahead of F/A-XX",
+      "he": "הצי האמריקאי ישלב כטב״מים בצי ה-F-35C לפני הגעת ה-F/A-XX"
+     },
+     "s": {
+      "en": "The U.S. Navy is prioritizing the integration of collaborative combat aircraft with the F-35C to bridge the capability gap until the next-generation fighter arrives.",
+      "he": "הצי האמריקאי מתעדף שילוב כלי טיס קרביים שיתופיים (CCA) עם ה-F-35C כדי לגשר על פער היכולות עד להגעת מטוס הקרב מהדור הבא."
+     },
+     "what": {
+      "en": "The U.S. Navy plans to enable the F-35C Lightning II to control and coordinate with autonomous drone wingmen (CCAs) to enhance carrier air wing lethality before the F/A-XX platform reaches operational status.",
+      "he": "הצי האמריקאי מתכנן לאפשר ל-F-35C Lightning II לשלוט ולתאם פעילות עם כטב״מי ליווי קרבי (CCA) כדי להגביר את קטלניות כנף המטוסים של נושאות המטוסים לפני שפלטפורמת ה-F/A-XX תגיע לכשירות מבצעית."
+     },
+     "figs": {
+      "en": "None disclosed",
+      "he": "לא פורסם",
+      "val": null,
+      "buyer": "US Navy",
+      "seller": null,
+      "item": "F-35C Drone Integration"
+     },
+     "why": {
+      "en": "Accelerates the adoption of manned-unmanned teaming (MUM-T) in maritime environments.",
+      "he": "מאיץ את האימוץ של צוותי אדם-מכונה (MUM-T) בסביבות ימיות."
+     },
+     "israel": {
+      "en": "Relevant to IAF's long-term F-35I 'Adir' roadmap for autonomous wingman integration.",
+      "he": "רלוונטי למפת הדרכים ארוכת הטווח של חיל האוויר עבור ה-F-35I 'אדיר' ושילוב כטב״מי ליווי קרבי."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/27/us-navy-f-35c-drones-before-fa-xx"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2023/03/F-35C-US-Navy-scaled-1280x840.jpeg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 39.0936,
+      "lng": -76.8636,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      },
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-27-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-poland-drone-crash-explosion.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Poland Finds Signs Crashed Russian Drone Exploded, Rules Out Cruise Missile",
+     "caption_he": "כטב״ם רוסי התפוצץ כ-20 ק״מ בתוך שטח פולין; התרסקות נוספת תועדה במולדובה",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Thermal imaging view of a drone in flight",
+     "context_reason": "The image depicts a drone in flight, which is directly relevant to the story about Russian drone incursions and crashes.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-27-1800/B2.jpg"
+    },
+    "B3": {
+     "url": "https://cdn.defence24.pl/2024/09/02/1200xpx/AMCjnQpWFO3FrARzI4NPpz1ELhlRAOfijDav1jPQ.w7wd.jpg",
+     "outlet": "Defence24",
+     "caption_en": "Ukrainians are already in Congo. The war with Russia is spreading across Africa",
+     "caption_he": "מפעילי כטב״ם אוקראינים פועלים בקונגו; חברה ביטחונית ישראלית מאמנת את הכוחות המקומיים",
+     "credit_en": "Photo via Defence24",
+     "credit_he": "תמונה דרך Defence24",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "A physical globe focusing on the African continent",
+     "context_reason": "The image provides a relevant geographical context for the story regarding military activities in the Democratic Republic of the Congo.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-27-1800/B3.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-ukraine-bryansk-plant-strike.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Ukraine Says It Hit Russian Missile Parts Plant Using Only Homegrown Missiles",
+     "caption_he": "בכורה מבצעית: אוקראינה תקפה ברוסיה באמצעות טילים בליסטיים מפיתוח עצמי",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Display of ballistic missile models in an exhibition setting",
+     "context_reason": "The image shows ballistic missile models, which directly illustrates the subject matter of the article regarding Ukraine's use of indigenous ballistic missiles.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-27-1800/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Sweden-bets-on-Taurus-Neo-for-long-range-strike-as-Germany-approves-over-E2.2-billion-for-first-missile-batch-01.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Sweden has agreed to develop and buy the next-generation Taurus Neo cruise missile together with Germany, which will give its air force a longer-range strike option. The Swedish Defence Materiel Administration (FMV) has signed a memorandum of understanding, and the work will be run through the European armaments agency OCCAR.",
+     "caption_he": "גרמניה אישרה 2.2 מיליארד אירו ל-Taurus Neo; שוודיה מצטרפת לפיתוח כדי לעקוף מגבלות ITAR",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Swedish JAS 39 Gripen fighter aircraft in flight",
+     "context_reason": "The image shows a Swedish JAS 39 Gripen, which is the primary platform for the Taurus missile system in the Swedish Air Force, making it highly relevant to the story about Sweden joining the Taurus Ne",
+     "dimensions": "1200x1521",
+     "local_src": "img/2026-12-27-1800/C2.jpg"
+    },
+    "D1": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2023/03/F-35C-US-Navy-scaled-1280x840.jpeg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "LIDAR F-35C US Navy",
+     "caption_he": "הצי האמריקאי ישלב כטב״מים בצי ה-F-35C לפני הגעת ה-F/A-XX",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US Navy F-35C Lightning II on an aircraft carrier deck",
+     "context_reason": "The image shows an F-35C, which is the primary subject of the article, operating on a US Navy aircraft carrier.",
+     "dimensions": "1280x840",
+     "local_src": "img/2026-12-27-1800/D1.jpg"
+    }
+   }
+  },
   "2026-12-27-1400": {
    "date": "2026-12-27",
    "slot": "1400",
@@ -24768,9 +25293,9 @@
      "figs": {
       "en": "Service Duration: 29 years; Last Flight: Dec 16, 2026; Primary Weapon: AGM-88 HARM",
       "he": "משך שירות: 29 שנים; טיסה אחרונה: 16 בדצמבר 2026; חימוש עיקרי: AGM-88 HARM",
-      "val": null,
-      "buyer": null,
-      "seller": null,
+      "val": "None disclosed",
+      "buyer": "Italian Air Force",
+      "seller": "Panavia / Leonardo",
       "item": "Tornado ECR Retirement"
      },
      "why": {
@@ -24785,6 +25310,10 @@
       {
        "t": "Militarnyi",
        "u": "https://militarnyi.com/en/news/after-29-years-of-service-italy-has-retired-its-tornado-ecr-aircraft-designed-for-air-defense-suppression"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/27/italy-retires-tornado-ecr-jets-hands-air-defense-suppression-to-f-35a"
       }
      ],
      "note": {
@@ -24793,6 +25322,28 @@
      },
      "photo_url": "https://s.militarnyi.com/qUq3Ax5aFIRkpkR2/i/1200x675/p/a/64/acf289e4b541000691dec3b2739ca64a.jpg",
      "photo_outlet": "Militarnyi",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-27-1800"
+     ],
+     "_all_countries": [
+      "it"
+     ],
+     "_merged_facts": [
+      "The Italian Air Force has retired its specialized Tornado ECR (Electronic Combat Reconnaissance) aircraft, which were designed for suppressing enemy air defenses (SEAD). The last two operational jets flew to Cameri Air Base on December 16 for decommissioning.",
+      "The Aeronautica Militare has retired its final Tornado ECR electronic combat aircraft after 29 years, handing the SEAD/DEAD role to the 6th Wing's F-35A fleet.",
+      "The last two operational Tornado ECRs of the 155th Squadron ('Black Panthers') flew from Ghedi to Cameri Air Base for retirement on December 16, 2026. Italy converted 16 Tornado IDS airframes to the ECR standard starting in 1998, with 15 receiving mid-life upg"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Italy Retires Tornado ECR Fleet, Transitions SEAD Mission to F-35A",
+        "he": "איטליה מוציאה משירות את מטוסי ה-Tornado ECR ומעבירה את משימות ה-SEAD למטוסי ה-F-35A"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-27-1800"
+      }
+     ],
      "geo": {
       "lat": 41.9962,
       "lng": 12.6383,
