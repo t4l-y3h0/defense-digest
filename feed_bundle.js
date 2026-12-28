@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-28-1800",
+ "updated_at": "2026-12-28-2200",
  "dates": [
+  "2026-12-28-2200",
   "2026-12-28-1800",
   "2026-12-28-1400",
   "2026-12-28-1000",
@@ -17592,6 +17593,486 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-28-2200": {
+   "date": "2026-12-28",
+   "slot": "2200",
+   "wstart": "2026-12-28T16:03:00Z",
+   "wend": "2026-12-28T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The U.S. military confirmed the deployment of F-35A Lightning II stealth fighters and Small Diameter Bombs (SDB) in precision strikes against Cuban drone and missile facilities in Havana.",
+      "India's state-owned HAL faces a critical shortage of engineers and technicians, threatening the production of Tejas Mk-1A fighters and the modernization of the Su-30MKI fleet.",
+      "InsideFPV signed a strategic agreement to establish a major drone manufacturing hub in Gujarat, India, capable of producing 25,000 EW-resilient unmanned systems annually.",
+      "Sagar Defence Engineering selected to equip 20 Indian Coast Guard patrol vessels with shipborne maritime drone systems across two shipbuilding programs worth Rs 2,685.36 crore.",
+      "U.S. Navy selects Arleigh Burke Flight IIA destroyer USS Pinckney (DDG 91) as the lead ship to receive RTX's AN/SPY-6(V)4 AESA radar retrofit."
+     ],
+     "he": [
+      "צבא ארה״ב אישר את פריסת מטוסי החמקן F-35A Lightning II ושימוש בפצצות קטנות קוטר (SDB) בתקיפות מדויקות נגד מתקני כטב״מים וטילים בהוואנה.",
+      "חברת HAL ההודית מדווחת על מחסור קריטי במהנדסים ובטכנאים, המאיים על קצב הייצור של מטוסי ה-Tejas Mk-1A ועל מודרניזציית צי ה-Su-30MKI.",
+      "חברת InsideFPV חתמה על הסכם אסטרטגי להקמת מרכז ייצור כטב״מים בגוג׳ראט, הודו, בעל כושר ייצור של 25,000 מערכות בלתי מאוישות חסינות לוחמה אלקטרונית (ל״א) בשנה.",
+      "חברת Sagar Defence Engineering נבחרה לצייד 20 ספינות סיור של משמר החופים ההודי במערכות כטב״ם ימיות, במסגרת תוכניות רכש בשווי 2,685.36 קרוֹר רופי.",
+      "צי ארה״ב בחר במשחתת USS Pinckney (DDG 91) מסדרת ארלי ברק Flight IIA ככלי השיט הראשון שישודרג במכ״ם AN/SPY-6(V)4 מתוצרת RTX, במקום מכ״ם ה-AN/SPY-1D(V) הוותיק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Aerial Strike",
+     "typeHe": "תקיפה אווירית",
+     "h": {
+      "en": "U.S. Confirms F-35A Stealth Fighters and SDB Munitions Used in Havana Precision Strikes",
+      "he": "ארה״ב מאשרת: מטוסי חמקן F-35A וחימוש SDB שימשו בתקיפות המדויקות בהוואנה."
+     },
+     "s": {
+      "en": "The Pentagon detailed the overnight operation against Cuba's unmanned weapons program, confirming that four F-35A Lightning II jets dropped Small Diameter Bombs (SDB) on a facility in Havana at 01:57 EST.",
+      "he": "הפנטגון פירט את המבצע הלילי נגד תוכנית הנשק הבלתי מאויש של קובה, ואישר כי ארבעה מטוסי F-35A Lightning II הטילו פצצות קטנות קוטר (SDB) על מתקן בהוואנה בשעה 01:57 (שעון מזרח ארה״ב)."
+     },
+     "what": {
+      "en": "The strike was led by U.S. Southern Command (SOUTHCOM) and executed during night hours in poor weather to minimize civilian risk. Intelligence and refueling support were provided by KC-135 Stratotankers and KC-46 Pegasus tankers. While no defensive fire was encountered, A-10 Warthogs and F-15E Strike Eagles remain on overwatch in the region to respond to potential follow-on threats.",
+      "he": "התקיפה הובלה על ידי פיקוד הדרום של ארה״ב (SOUTHCOM) ובוצעה בשעות הלילה בתנאי מזג אוויר מורכבים כדי לצמצם פגיעה באזרחים. סיוע מודיעיני ותדלוק סופקו על ידי מטוסי KC-135 ו-KC-46. למרות שלא נרשם ירי נ״מ לעבר המטוסים, מטוסי A-10 ו-F-15E נותרו בסיור מעל האזור כדי להגיב לאיומים אפשריים."
+     },
+     "figs": {
+      "en": "4 F-35A fighters, SDB munitions, 1 weapons facility targeted, 0 U.S. casualties/losses.",
+      "he": "4 מטוסי F-35A, חימוש SDB, מתקן נשק אחד שהותקף, 0 אבדות לכוחות ארה״ב.",
+      "val": "None disclosed",
+      "buyer": "U.S. Government",
+      "seller": "Lockheed Martin (F-35), Boeing/Raytheon (SDB)",
+      "item": "F-35A Lightning II & Small Diameter Bombs"
+     },
+     "why": {
+      "en": "Marks a significant combat validation of the F-35A's stealth and precision capabilities in a regional suppression role against emerging drone threats.",
+      "he": "מהווה תיקוף מבצעי משמעותי ליכולות החמקנות והדיוק של ה-F-35A בתפקיד דיכוי איומים אזוריים נגד תשתיות כטב״מים מתפתחות."
+     },
+     "israel": {
+      "en": "Directly relevant to IDF operations using the F-35I (Adir) and SDBs for precision strikes against similar threats in complex environments.",
+      "he": "רלוונטיות ישירה לפעילות צה״ל המשתמש במטוסי ה-F-35I (אדיר) ובחימוש SDB לתקיפות מדויקות נגד איומים דומים בזירות מורכבות."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/why-has-the-us-attacked-cuba-and-what-could-happen-next"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-92.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.7847,
+      "lng": -77.0399,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Industrial/Production",
+     "typeHe": "תעשייה וייצור",
+     "h": {
+      "en": "HAL Recruitment Crisis Threatens Indian Air Force Modernization and Tejas Production",
+      "he": "משבר גיוס ב-HAL מאיים על מודרניזציית חיל האוויר ההודי ועל ייצור ה-Tejas."
+     },
+     "s": {
+      "en": "Hindustan Aeronautics Limited (HAL) is facing a severe shortage of engineers and designers, jeopardizing the production of Tejas Mk-1A and the upgrade of Su-30MKI fleets.",
+      "he": "חברת Hindustan Aeronautics Limited (HAL) מתמודדת עם מחסור חמור במהנדסים ובמתכננים, דבר המעמיד בסכנה את ייצור ה-Tejas Mk-1A ואת שדרוג צי מטוסי ה-Su-30MKI."
+     },
+     "what": {
+      "en": "The Indian Air Force (IAF) currently operates only 29 fighter squadrons against an authorized strength of 42. The shortfall of approximately 400 aircraft is exacerbated by the retirement of MiG-21s in 2025. HAL's inability to scale its workforce impacts the indigenous Tejas program and the establishment of new Rafale assembly lines.",
+      "he": "חיל האוויר ההודי מפעיל כיום 29 טייסות קרב בלבד לעומת תקן מאושר של 42. המחסור של כ-400 מטוסים הוחמר עם פרישת מטוסי המיג-21 בשנת 2025. חוסר היכולת של HAL להגדיל את כוח האדם משפיע על תוכנית ה-Tejas המקומית ועל הקמת קווי הרכבה חדשים למטוסי הראפאל."
+     },
+     "figs": {
+      "en": "29 operational squadrons (target 42), 400-aircraft shortfall, 1,200 Chinese J-20/J-35 projected by 2030.",
+      "he": "29 טייסות מבצעיות (יעד של 42), מחסור של 400 מטוסים, צפי ל-1,200 מטוסי J-20/J-35 סיניים עד 2030.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force",
+      "seller": "HAL",
+      "item": "Tejas Mk-1A, Su-30MKI Upgrades"
+     },
+     "why": {
+      "en": "Industrial bottlenecks in India's state-owned defense sector are widening the capability gap relative to China and Pakistan.",
+      "he": "צווארי בקבוק תעשייתיים במגזר הביטחוני הממשלתי של הודו מרחיבים את פער היכולות מול סין ופקיסטן."
+     },
+     "israel": {
+      "en": "Israeli defense firms (IAI, Elbit) are major suppliers of avionics and radars for HAL platforms; production delays directly impact Israeli export revenue and program timelines.",
+      "he": "חברות ביטחוניות ישראליות (תע״א, אלביט) הן ספקיות מרכזיות של אוויוניקה ומכ״ם עבור פלטפורמות HAL; עיכובי ייצור משפיעים ישירות על הכנסות הייצוא הישראלי ועל לוחות הזמנים של הפרויקטים."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/28/india-hal-tejas-recruitment-shortage"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2026/12/Tejas-Mk1A-HAL.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 28.5273,
+      "lng": 77.1278,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-2200__b2",
+       "name_en": "Tejas Mk-1A, Su-30MKI Upgrades",
+       "name_he": "Tejas Mk-1A, Su-30MKI Upgrades (תעשייה וייצור)",
+       "manufacturer": "HAL",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "29 operational squadrons (target 42), 400-aircraft shortfall, 1,200 Chinese J-20/J-35 projected by 2030.",
+       "specs_he": "29 טייסות מבצעיות (יעד של 42), מחסור של 400 מטוסים, צפי ל-1,200 מטוסי J-20/J-35 סיניים עד 2030."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV Production",
+     "typeHe": "ייצור כטב״ם",
+     "h": {
+      "en": "InsideFPV to Build 25,000-Unit Annual Capacity Drone Hub in Gujarat",
+      "he": "חברת InsideFPV תקים מרכז ייצור כטב״מים בגוג׳ראט עם כושר ייצור של 25,000 יחידות בשנה."
+     },
+     "s": {
+      "en": "InsideFPV signed a 50-crore INR MoU with the Gujarat government to establish a 100,000-sq-ft facility for FPV combat drones and ISR platforms.",
+      "he": "חברת InsideFPV חתמה על מזכר הבנות בשווי 50 קרוֹר רופי עם ממשלת גוג׳ראט להקמת מתקן בשטח 100,000 רגל רבוע לייצור כטב״מי תקיפה (FPV) ופלטפורמות איסוף מודיעין (ISR)."
+     },
+     "what": {
+      "en": "The facility will integrate design, airframe fabrication, and EW testing. It will produce Advik tactical drones, Trikaal/Elevate ISR platforms, and Rakshak counter-drone interceptors, all featuring EW-resilient communications. The company aims for 70% indigenous content.",
+      "he": "המתקן יכלול תכנון, ייצור גופי כלי טיס ובדיקות לוחמה אלקטרונית (ל״א). הוא ייצר כטב״מים טקטיים מסוג Advik, פלטפורמות ISR מסוג Trikaal/Elevate, ומיירטי כטב״מים מסוג Rakshak, כולם בעלי מערכות תקשורת חסינות ל״א. החברה שואפת ל-70% רכיבים מייצור מקומי."
+     },
+     "figs": {
+      "en": "50 crore INR (approx. USD 6M) investment, 100,000 sq ft facility, 25,000 units/year capacity, 70% indigenous content target.",
+      "he": "השקעה של 50 קרוֹר רופי (כ-6 מיליון דולר), מתקן בשטח 100,000 רגל רבוע, כושר ייצור של 25,000 יחידות בשנה, יעד של 70% ייצור מקומי.",
+      "val": "500,000,000 INR",
+      "buyer": "Indian Armed Forces (Target)",
+      "seller": "InsideFPV",
+      "item": "FPV Combat Drones, ISR Platforms, Counter-Drone Interceptors"
+     },
+     "why": {
+      "en": "Scales India's ability to mass-produce low-cost, EW-resistant attrition-based aerial systems for modern battlefield requirements.",
+      "he": "מגדיל את יכולתה של הודו לייצור המוני של מערכות אוויריות זולות וחסינות ל״א, המותאמות לדרישות שדה הקרב המודרני."
+     },
+     "israel": {
+      "en": "The push for 70% indigenization in Indian drone production creates competitive pressure on Israeli manufacturers to transition from direct sales to local joint ventures.",
+      "he": "הדחיפה ל-70% ייצור מקומי בתחום הכטב״מים בהודו יוצרת לחץ תחרותי על יצרנים ישראלים לעבור ממכירה ישירה למיזמים משותפים מקומיים."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/gujarat-to-develop-defence-drone-manufacturing-hub"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2026/12/Drone.jpg",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 28.5663,
+      "lng": 77.0378,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-2200__b3",
+       "name_en": "FPV Combat Drones, ISR Platforms, Counter-Drone Interceptors",
+       "name_he": "FPV Combat Drones, ISR Platforms, Counter-Drone Interceptors (ייצור כטב״ם)",
+       "manufacturer": "InsideFPV",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "50 crore INR (approx. USD 6M) investment, 100,000 sq ft facility, 25,000 units/year capacity, 70% indigenous content target.",
+       "specs_he": "השקעה של 50 קרוֹר רופי (כ-6 מיליון דולר), מתקן בשטח 100,000 רגל רבוע, כושר ייצור של 25,000 יחידות בשנה, יעד של 70% ייצור מקומי."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Shipborne UAS / Maritime ISR",
+     "typeHe": "כטב״ם ימי / מודיעין ימי",
+     "h": {
+      "en": "Sagar Defence Engineering Selected to Equip 20 Indian Coast Guard Patrol Vessels with Maritime Drones",
+      "he": "חברת Sagar Defence Engineering תספק מערכות כטב״ם ל-20 ספינות סיור של משמר החופים ההודי."
+     },
+     "s": {
+      "en": "Indian firm Sagar Defence Engineering was chosen by Mazagon Dock Shipbuilders to supply shipborne drone systems for 14 Fast Patrol Vessels and a training ship for the Indian Coast Guard. The selection builds on a previous contract for six Next Generation Offshore Patrol Vessels, extending drone integration across 20 patrol vessels under combined shipbuilding contracts valued at Rs 2,685.36 crore.",
+      "he": "חברת Sagar Defence Engineering ההודית נבחרה על ידי מספנות מזגון דוק (MDL) לספק מערכות כטב״ם ימיות עבור 14 ספינות סיור מהירות (FPV) וספינת אימונים עבור משמר החופים ההודי. בחירה זו מצטרפת לחוזה קודם עבור שש ספינות סיור מהדור החדש (NGOPV), ובכך מטמיעה יכולות כטב״ם ב-20 ספינות סיור במסגרת תוכניות בנייה בשווי כולל של 2,685.36 קרואר רופי."
+     },
+     "what": {
+      "en": "Sagar Defence Engineering has been selected to integrate shipborne unmanned aerial systems (UAS) across 14 Fast Patrol Vessels (FPVs) and one training ship under construction by Mazagon Dock Shipbuilders Limited (MDL) for the Indian Coast Guard (ICG). This builds on the company's prior selection for all six Next Generation Offshore Patrol Vessels (NGOPVs). The total shipbuilding initiative covers 20 patrol vessels valued at Rs 2,685.36 crore (Rs 1,070.47 crore for the FPV program and Rs 1,614.89 crore for the NGOPV program). The 55-meter FPVs feature a top speed exceeding 33 knots and an operational range of approximately 1,500 nautical miles, with shipborne drones extending real-time over-the-horizon aerial ISR and maritime surveillance capability.",
+      "he": "חברת Sagar Defence Engineering נבחרה לשלב מערכות כטב״ם ימיות על גבי 14 ספינות סיור מהירות (FPV) וספינת אימונים אחת שנבנות על ידי מספנות Mazagon Dock Shipbuilders Limited (MDL) עבור משמר החופים ההודי (ICG). מהלך זה מתווסף לבחירתה הקודמת לציוד שש ספינות סיור מהדור החדש (NGOPV). שתי תוכניות הבנייה מקיפות 20 ספינות סיור בשווי כולל של 2,685.36 קרואר רופי (1,070.47 קרואר רופי לתוכנית ה-FPV ו-1,614.89 קרואר רופי לתוכנית ה-NGOPV). ספינות ה-FPV, באורך 55 מטרים, בעלות מהירות מרבית העולה על 33 קשר וטווח מבצעי של כ-1,500 מיל ימי, כאשר כלי הטיס הבלתי מאוישים ירחיבו את טווח התצפית המבצעית ואיסוף המודיעין בזמן אמת מעבר לאופק."
+     },
+     "figs": {
+      "en": "Contract values: Rs 2,685.36 crore combined (FPV program: Rs 1,070.47 crore; NGOPV program: Rs 1,614.89 crore); Scope: 20 patrol vessels (14 FPVs + 6 NGOPVs) + 1 training ship; FPV specs: ~55m length, >33 knots speed, ~1,500 nmi range.",
+      "he": "שווי חוזים: 2,685.36 קרואר רופי משולב (תוכנית FPV: 1,070.47 קרואר רופי; תוכנית NGOPV: 1,614.89 קרואר רופי); היקף: 20 ספינות סיור (14 FPV ו-6 NGOPV) + ספינת אימונים אחת; מפרט FPV: אורך ~55 מטר, מהירות >33 קשר, טווח ~1,500 מיל ימי.",
+      "val": "Rs 2,685.36 crore (total vessel program)",
+      "buyer": "Indian Coast Guard / Mazagon Dock Shipbuilders Limited (MDL)",
+      "seller": "Sagar Defence Engineering",
+      "item": "Shipborne Maritime UAS for FPV & NGOPV Fleets"
+     },
+     "why": {
+      "en": "Standardizing shipborne UAV integration across patrol fleets provides organic, real-time over-the-horizon ISR for coastal security and maritime enforcement, reflecting India's push for indigenous naval technology.",
+      "he": "סטנדרטיזציה של שילוב כטב״מים אורגניים על גבי ספינות סיור מעניקה יכולת מודיעין ותצפית בזמן אמת מעבר לאופק עבור ביטחון שוטף ואכיפה ימית, וממחישה את מדיניות הודו לקידום עצמאות טכנולוגית בתחום הימי."
+     },
+     "israel": {
+      "en": "Demonstrates the expanding market for operational maritime drone integration on naval patrol craft, a domain where Israeli defense firms (e.g., Elbit Systems, IAI) offer competing shipborne VTOL and ISR UAS capabilities to global naval forces.",
+      "he": "מדגיש את התרחבות השוק לשילוב כטב״מים ימיים מבצעיים על גבי כלי שיט מלחמתיים, תחום שבו חברות ביטחוניות ישראליות (כדוגמת אלביט מערכות והתעשייה האווירית) מציעות מערכות כטב״ם וממריאים אנכית (VTOL) מתחרות לציים זרים."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/indigenous-drones-to-equip-20-coast-guard-patrol-vessels-under-mdl-programmes"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2026/12/Coast-Guard-vessel-1.jpeg",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 28.7961,
+      "lng": 77.3425,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-2200__d1",
+       "name_en": "Shipborne Maritime UAS for FPV & NGOPV Fleets",
+       "name_he": "Shipborne Maritime UAS for FPV & NGOPV Fleets (כטב״ם ימי / מודיעין ימי)",
+       "manufacturer": "Sagar Defence Engineering",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Contract values: Rs 2,685.36 crore combined (FPV program: Rs 1,070.47 crore; NGOPV program: Rs 1,614.89 crore); Scope: 20 patrol vessels (14 FPVs + 6 NGOPVs) + 1 training ship; FPV specs: ~55m length, >33 knots speed, ~1,500 nmi range.",
+       "specs_he": "שווי חוזים: 2,685.36 קרואר רופי משולב (תוכנית FPV: 1,070.47 קרואר רופי; תוכנית NGOPV: 1,614.89 קרואר רופי); היקף: 20 ספינות סיור (14 FPV ו-6 NGOPV) + ספינת אימונים אחת; מפרט FPV: אורך ~55 מטר, מהירות >33 קשר, טווח ~1,500 מיל ימי."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Radar Upgrade",
+     "typeHe": "שדרוג מכ״ם ימי",
+     "h": {
+      "en": "U.S. Navy Selects USS Pinckney as First Flight IIA Destroyer to Receive SPY-6(V)4 Radar Retrofit",
+      "he": "צי ארה״ב בחר ב-USS Pinckney כמשחתת ה-Flight IIA הראשונה שתשודרג במכ״ם SPY-6(V)4."
+     },
+     "s": {
+      "en": "The U.S. Navy has commenced replacing the AN/SPY-1D(V) radar on the Arleigh Burke-class destroyer USS Pinckney (DDG 91) with RTX's AN/SPY-6(V)4 AESA radar. This installation marks the first SPY-6 radar retrofit performed on a Flight IIA variant of the Arleigh Burke destroyer fleet.",
+      "he": "צי ארה״ב החל בהחלפת מכ״ם ה-AN/SPY-1D(V) על המשחתת מסדרת ארלי ברק USS Pinckney (DDG 91) במכ״ם AN/SPY-6(V)4 מתוצרת RTX. התקנה זו מהווה את שדרוג ה-SPY-6 הראשון המבוצע על משחתת מגרסת Flight IIA של צי המשחתות האמריקאי."
+     },
+     "what": {
+      "en": "The U.S. Navy has selected the Arleigh Burke-class Flight IIA guided-missile destroyer USS Pinckney (DDG 91) as the initial platform to receive the RTX AN/SPY-6(V)4 active electronically scanned array (AESA) radar upgrade. The new system replaces legacy AN/SPY-1D(V) passive electronically scanned array radars, enhancing integrated air and missile defense (IAMD) detection ranges, target tracking density, and electronic protection capability across legacy surface combatants.",
+      "he": "צי ארה״ב בחר במשחתת הטילים מסדרת ארלי ברק Flight IIA, ה-USS Pinckney (DDG 91), כפלטפורמה הראשונה שתזכה לשדרוג מכ״ם AESA מתוצרת RTX מדגם AN/SPY-6(V)4. המערכת החדשה מחליפה את מכ״ם ה-AN/SPY-1D(V) הוותיק ומספקת שיפור ניכר בטווח הגילוי של הגנה אווירית וטילים (IAMD), בצפיפות מעקב המטרות וביכולות ההגנה האלקטרונית עבור כלי שיט שטח קיימים."
+     },
+     "figs": {
+      "en": "Platform: USS Pinckney (DDG 91), Arleigh Burke Flight IIA destroyer; Upgrade: AN/SPY-1D(V) replaced with RTX AN/SPY-6(V)4; Value: Not disclosed in statement.",
+      "he": "פלטפורמה: USS Pinckney (DDG 91), משחתת ארלי ברק Flight IIA; שדרוג: החלפת AN/SPY-1D(V) במכ״ם RTX AN/SPY-6(V)4; שווי: לא פורסם בהודעה.",
+      "val": "Not disclosed",
+      "buyer": "U.S. Navy",
+      "seller": "RTX (Raytheon)",
+      "item": "AN/SPY-6(V)4 AESA Radar Upgrade"
+     },
+     "why": {
+      "en": "The backfit program extends SPY-6 AESA technology from Flight III new-build destroyers to existing Flight IIA hulls, substantially enhancing the fleet's integrated air and missile defense capabilities against advanced saturation and hypersonic threats.",
+      "he": "תוכנית השדרוג מרחיבה את טכנולוגיית מכ״מי ה-AESA מסדרת SPY-6 מספינות חדשות מסדרת Flight III אל גוף ספינות קיים מסדרת Flight IIA, ובכך משדרגת משמעותית את יכולות ההגנה האווירית והטילים של הצי אל מול איומים מתקדמים ורוויי מטרות."
+     },
+     "israel": {
+      "en": "Relevant to Israel's naval air defense posture, where modern naval AESA radars (such as IAI Elta's MF-STAR / EL/M-2248) on Sa'ar 6 corvettes serve analogous integrated air defense roles against complex missile threats.",
+      "he": "רלוונטי למערך ההגנה האווירית הימית של ישראל, שבו מכ״מי AESA מתקדמים (כדוגמת ה-MF-STAR / EL/M-2248 של אלתא/תע״א) על גבי ספינות סער 6 ממלאים תפקיד מקביל של הגנה שטחית משולבת מפני איומי טילים."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-uss-pinckney-will-be-first-arleigh-burke-flight-iia-destroyer-to-get-spy-6v4-radar"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-USS-Pinckney-will-be-first-Arleigh-Burke-Flight-IIA-destroyer-to-get-SPY-6V4-radar.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.9513,
+      "lng": -77.1897,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-2200__d2",
+       "name_en": "AN/SPY-6(V)4 AESA Radar Upgrade",
+       "name_he": "AN/SPY-6(V)4 AESA Radar Upgrade (שדרוג מכ״ם ימי)",
+       "manufacturer": "RTX (Raytheon)",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Platform: USS Pinckney (DDG 91), Arleigh Burke Flight IIA destroyer; Upgrade: AN/SPY-1D(V) replaced with RTX AN/SPY-6(V)4; Value: Not disclosed in statement.",
+       "specs_he": "פלטפורמה: USS Pinckney (DDG 91), משחתת ארלי ברק Flight IIA; שדרוג: החלפת AN/SPY-1D(V) במכ״ם RTX AN/SPY-6(V)4; שווי: לא פורסם בהודעה."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-28-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-92.jpg",
+     "outlet": "Defense News",
+     "caption_en": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+     "caption_he": "ארה״ב מאשרת: מטוסי חמקן F-35A וחימוש SDB שימשו בתקיפות המדויקות בהוואנה.",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "F-35A Lightning II stealth fighters in flight",
+     "context_reason": "The image depicts F-35A aircraft, which are the primary weapon system mentioned in the story headline and summary.",
+     "dimensions": "1000x667",
+     "local_src": "img/2026-12-28-2200/B1.jpg"
+    },
+    "B2": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2026/12/Tejas-Mk1A-HAL.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "India’s HAL reports recruitment difficulties for the Tejas programme, threatening the country’s wider ambitions",
+     "caption_he": "משבר גיוס ב-HAL מאיים על מודרניזציית חיל האוויר ההודי ועל ייצור ה-Tejas.",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HAL Tejas fighter aircraft in flight",
+     "context_reason": "The image depicts the HAL Tejas, which is the primary subject of the article regarding production and recruitment challenges.",
+     "dimensions": "1600x1203",
+     "local_src": "img/2026-12-28-2200/B2.jpg"
+    },
+    "B3": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2026/12/Drone.jpg",
+     "outlet": "Bharat Shakti",
+     "caption_en": "Gujarat to Develop Defence Drone Manufacturing Hub",
+     "caption_he": "חברת InsideFPV תקים מרכז ייצור כטב״מים בגוג׳ראט עם כושר ייצור של 25,000 יחידות בשנה.",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "FPV combat drone",
+     "context_reason": "The image depicts an FPV drone, which is the primary subject of the article regarding InsideFPV's new manufacturing facility.",
+     "dimensions": "900x900",
+     "local_src": "img/2026-12-28-2200/B3.jpg"
+    },
+    "D1": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2026/12/Coast-Guard-vessel-1.jpeg",
+     "outlet": "Bharat Shakti",
+     "caption_en": "Indigenous Drones to Equip 20 Coast Guard Patrol Vessels Under MDL Programmes",
+     "caption_he": "חברת Sagar Defence Engineering תספק מערכות כטב״ם ל-20 ספינות סיור של משמר החופים ההודי.",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Indian Coast Guard patrol vessel with a drone in flight",
+     "context_reason": "The image directly depicts an Indian Coast Guard vessel, which is the primary subject of the article regarding the integration of maritime drone systems.",
+     "dimensions": "900x507",
+     "local_src": "img/2026-12-28-2200/D1.jpg"
+    },
+    "D2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Navy-says-USS-Pinckney-will-be-first-Arleigh-Burke-Flight-IIA-destroyer-to-get-SPY-6V4-radar.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The U.S. Navy destroyer USS Pinckney (DDG 91) is having its AN/SPY-1D(V) radar replaced with RTX",
+     "caption_he": "צי ארה״ב בחר ב-USS Pinckney כמשחתת ה-Flight IIA הראשונה שתשודרג במכ״ם SPY-6(V)4.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Installation of an AN/SPY-6 radar array onto the USS Pinckney",
+     "context_reason": "The image directly depicts the specific military hardware installation described in the article, showing a radar array being lifted onto the USS Pinckney.",
+     "dimensions": "442x840",
+     "local_src": "img/2026-12-28-2200/D2.jpg"
+    }
+   }
+  },
   "2026-12-28-1800": {
    "date": "2026-12-28",
    "slot": "1800",
