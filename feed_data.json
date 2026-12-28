@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-27-2200",
+ "updated_at": "2026-12-28-0600",
  "dates": [
+  "2026-12-28-0600",
   "2026-12-27-2200",
   "2026-12-27-1800",
   "2026-12-27-1400",
@@ -17588,6 +17589,450 @@
   }
  ],
  "digests": {
+  "2026-12-28-0600": {
+   "date": "2026-12-28",
+   "slot": "0600",
+   "wstart": "2026-12-27T20:03:00Z",
+   "wend": "2026-12-28T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Shield AI and L3Harris demonstrate Hivemind AI autonomy on Green Wolf EW drones for automated SEAD operations.",
+      "Indian Air Force grants formal clearance for operational induction of the indigenous Tejas Mk-1A light combat aircraft.",
+      "Lockheed Martin Australia advances Aegis Baseline 9 upgrades to integrate BMD capabilities across Royal Australian Navy Hobart-class destroyers.",
+      "Indian Army advances long-range precision strike capabilities with new smart artillery shells exceeding 100 km range.",
+      "GAO report reveals U.S. Navy submarine production crisis, with Columbia-class programs facing 18-month delays."
+     ],
+     "he": [
+      "חברות Shield AI ו-L3Harris הדגימו את תוכנת האוטונומיה Hivemind על כטב״מי ל״א מסוג Green Wolf למשימות דיכוי הגנה אווירית (SEAD).",
+      "חיל האוויר ההודי מעניק אישור רשמי לקליטה מבצעית של מטוס הקרב הקל מתוצרת מקומית, Tejas Mk-1A.",
+      "לוקהיד מרטין אוסטרליה מקדמת את שדרוג מערכת Aegis לתקן Baseline 9 להטמעת יכולות הגנה מפני טילים בליסטיים (BMD) במשחתות מסדרת Hobart של הצי המלכותי האוסטרלי.",
+      "צבא הודו משפר את יכולות התקיפה המדויקת לטווח ארוך באמצעות פגזי ארטילריה חכמים חדשים בעלי טווח העולה על 100 ק״מ.",
+      "דו״ח ה-GAO חושף משבר בייצור צוללות בצי האמריקאי, כאשר תוכניות ה-Columbia מתמודדות עם עיכובים של 18 חודשים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "EW / SEAD Autonomy",
+     "typeHe": "לוחמה אלקטרונית / אוטונומיית SEAD",
+     "h": {
+      "en": "Shield AI and L3Harris Demonstrate Hivemind AI Autonomy on Green Wolf EW Drones for Automated SEAD Operations",
+      "he": "Shield AI ו-L3Harris מדגימות אוטונומיית בינה מלאכותית מסוג Hivemind בכטב״מי ל״א Green Wolf למשימות SEAD."
+     },
+     "s": {
+      "en": "Shield AI and L3Harris successfully integrated and flight-tested the Hivemind AI pilot software aboard Green Wolf electronic warfare drones to autonomously detect and localize air defense radars. Live-flight trials demonstrated real-time path re-planning in under one second when tactical search sectors were updated.",
+      "he": "החברות Shield AI ו-L3Harris שילבו והדגימו בהצלחה את תוכנת הטייס האוטונומי Hivemind על גבי כטב״מי לוחמה אלקטרונית מסוג Green Wolf לאיתור ואיכון אוטונומי של מכ״מי הגנה אווירית. ניסויי הטיסה הדגימו תכנון מסלול מחדש בזמן אמת בתוך פחות משנייה בעת עדכון גזרות הסריקה הטקטיות."
+     },
+     "what": {
+      "en": "During live air-sea military exercises, Hivemind flew two Green Wolf aircraft (part of L3Harris' Wolf Pack family) on multiple one-hour flights to hunt a simulated naval RF air defense emitter. The aircraft utilized L3Harris' Deceptor payload to intercept RF signals, streaming direction-of-arrival data into the cloud-based DiSCO electromagnetic battle management system to pinpoint target coordinates. In parallel hardware-in-the-loop simulations under high electronic jamming, Hivemind coordinated a four-drone, two-wave strike chain with real-time relay links to engage re-located or unidentified air defense nodes.",
+      "he": "במהלך תרגיל צבאי משולב באוויר ובים, תוכנת Hivemind הטיסה שני כטב״מי Green Wolf (ממשפחת Wolf Pack של L3Harris) במספר גיחות בנות שעה לאיתור קורן מכ״ם ימי המדמה מערכת הגנה אווירית. המטוסים השתמשו במטול הל״א Deceptor של L3Harris לקליטת אותות רדיו והזרמת נתוני זווית הגעה למערכת ניהול הקרב האלקטרומגנטית DiSCO בענן לצורך איכון מדויק. במקביל, בניסויי סימולציה עם חומרה בלולאה (HIL) תחת חסימות אלקטרוניות כבדות, תוכנת Hivemind תיאמה מבנה של ארבעה כטב״מים בשני גלי תקיפה תוך שימוש בקישור נתונים רציף עם מערכת DiSCO."
+     },
+     "figs": {
+      "en": "Flown on 2 live aircraft for multiple 1-hour sorties; route re-planning in <1 sec; coordinated 4 drones across 2 waves in simulated jammed EW environment.",
+      "he": "הוטס על גבי 2 כלי טיס בגיחות חיות של שעה; תכנון מסלול מחדש בפחות משנייה אחת; תיאום 4 כטב״מים ב-2 גלי תקיפה בסביבת חסימות ל״א מדומה.",
+      "val": "None disclosed",
+      "buyer": "US Military",
+      "seller": "Shield AI / L3Harris",
+      "item": "Hivemind AI Autonomy & Green Wolf EW UAS Integration"
+     },
+     "why": {
+      "en": "Automates the critical Suppression of Enemy Air Defenses (SEAD) kill chain, enabling uncrewed tactical UAS to autonomously localize, jam, and target adversary radars in contested electromagnetic environments without continuous pilot oversight.",
+      "he": "הטכנולוגיה מאוטמת את מעגל הסגירה המבצעי במשימות דיכוי הגנה אווירית (SEAD), ומאפשרת לכטב״מים טקטיים לאתר, לחסום ולהתביית באופן אוטונומי על מכ״מי אויב בסביבה אלקטרומגנטית רוויית חסימות ללא צורך בשליטה אנושית רציפה."
+     },
+     "israel": {
+      "en": "Directly relevant to IDF/IAF doctrine for autonomous suppression of enemy air defenses (SEAD/DEAD) in high-threat arenas like Lebanon and Syria, highlighting the trend toward cloud-linked AI swarms for EW targeting.",
+      "he": "לפיתוח רלוונטיות ישירה לתפיסת ההפעלה של חיל האוויר וצה״ל בתחומי דיכוי הגנה אווירית (SEAD/DEAD) בזירות עתירות איומים, תוך הדגשת המגמה העולמית של נחילי כטב״מים אוטונומיים המקושרים לענן לצורכי איכון ול״א."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://shield.ai/wp-content/uploads/2026/12/2026_Dec_14_Greenwolf_Case_Study_SM_3-1024x576.png",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 38.9449,
+      "lng": -76.9913,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-0600__a1",
+       "name_en": "Hivemind AI Autonomy & Green Wolf EW UAS Integration",
+       "name_he": "Hivemind AI Autonomy & Green Wolf EW UAS Integration (לוחמה אלקטרונית / אוטונומיית SEAD)",
+       "manufacturer": "Shield AI / L3Harris",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Flown on 2 live aircraft for multiple 1-hour sorties; route re-planning in <1 sec; coordinated 4 drones across 2 waves in simulated jammed EW environment.",
+       "specs_he": "הוטס על גבי 2 כלי טיס בגיחות חיות של שעה; תכנון מסלול מחדש בפחות משנייה אחת; תיאום 4 כטב״מים ב-2 גלי תקיפה בסביבת חסימות ל״א מדומה."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Naval Air & Missile Defense",
+     "typeHe": "הגנה אווירית ונגד טילים ימית",
+     "h": {
+      "en": "Lockheed Martin Australia Advances Aegis Baseline 9 BMD Upgrades for Royal Australian Navy Destroyers",
+      "he": "לוקהיד מרטין אוסטרליה מקדמת שדרוג מערכת Aegis לתקן Baseline 9 והגנה בליסטית עבור משחתות הצי האוסטרלי."
+     },
+     "s": {
+      "en": "Lockheed Martin Australia is executing the Aegis Combat System upgrade program across the Royal Australian Navy's three Hobart-class destroyers to integrate Aegis Baseline 9 capabilities. The modernization adds integrated air and ballistic missile defense (BMD) capabilities to align interoperability with US Navy fleets in the Indo-Pacific.",
+      "he": "חברת לוקהיד מרטין אוסטרליה מבצעת את תוכנית השדרוג של מערכת הקרב Aegis בשלוש המשחתות מסדרת Hobart של הצי המלכותי האוסטרלי לשילוב יכולות Baseline 9. המודרניזציה מוסיפה יכולות הגנה משולבות נגד מטוסים וטילים בליסטיים (BMD) להבטחת תאימות מבצעית עם צי ארה״ב באזור האינדו-פסיפי."
+     },
+     "what": {
+      "en": "Following the completion of the SEA 4000 Phase 6 Combat System Design Agent contract, engineers updated the physical configuration and architecture of the Hobart-class destroyers. The program utilized a 3D virtual model of the Combat Information Centre to enable operators to validate compartment layouts for Baseline 9 integration. Lockheed Martin Australia is collaborating with BAE Systems Maritime Australia and Saab Australia to implement the physical and software updates.",
+      "he": "בהמשך להשלמת חוזה תכנון מערכת הקרב במסגרת פרויקט SEA 4000 Phase 6, מהנדסי החברה עדכנו את התצורה הפיזית והארכיטקטורה של משחתות סדרת Hobart. התוכנית עשתה שימוש במודל תלת-ממדי וירטואלי של מרכז ידיעות הקרב (מי״ק) על מנת לאפשר למפעילי הצי לוודא את סידור התאים לקראת השילוב. לוקהיד מרטין אוסטרליה משתפת פעולה עם BAE Systems Maritime Australia ו-Saab Australia ליישום השדרוגים הפיזיים והתוכנתיים."
+     },
+     "figs": {
+      "en": "Upgrades target 3 Hobart-class destroyers; integrates Aegis Baseline 9 with BMD capability; SEA 4000 Phase 6 design milestone completed.",
+      "he": "שדרוג מיועד ל-3 משחתות מסדרת Hobart; שילוב Aegis Baseline 9 עם יכולת BMD; השלמת אבן הדרך התכנונית SEA 4000 Phase 6.",
+      "val": "None disclosed",
+      "buyer": "Royal Australian Navy (RAN)",
+      "seller": "Lockheed Martin Australia / BAE Systems Maritime Australia / Saab Australia",
+      "item": "Aegis Baseline 9 Combat System & BMD Upgrade Package"
+     },
+     "why": {
+      "en": "Significantly enhances the Royal Australian Navy's surface fleet air-and-missile defense capability, closing critical air defense gaps against advanced anti-ship ballistic missiles and high-speed threat vectors in the Indo-Pacific theater.",
+      "he": "השדרוג משפר באופן משמעותי את יכולות ההגנה האווירית והנגד-טילית של ספינות השטח של הצי האוסטרלי, ומספק מענה קריטי לאיומי טילים בליסטיים נגד ספינות באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Highlights global naval air defense trends in integrating ballistic missile defense into fleet combat systems, parallel to IDF Navy Barak MX and C-Dome integrations on Sa'ar 6 corvettes.",
+      "he": "הפרויקט מדגיש מגמות עולמיות בהגנה אווירית ימית ובשילוב רכיבי הגנה נגד טילים בליסטיים במערכות קרב של ספינות שטח, במקביל למערכות ברק MX וכיפת מגן (C-Dome) של זרוע הים בסטי״לים מסדרת סער 6."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-aegis-system-upgrades-will-keep-australias-destroyers-in-step-with-u-s-navy"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-Aegis-system-upgrades-will-keep-Australias-destroyers-in-step-with-U.S.-Navy-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": -35.1897,
+      "lng": 149.3405,
+      "label_en": "Australia (Canberra / ADF)",
+      "label_he": "אוסטרליה (קנברה / צבא אוסטרליה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-0600__a2",
+       "name_en": "Aegis Baseline 9 Combat System & BMD Upgrade Package",
+       "name_he": "Aegis Baseline 9 Combat System & BMD Upgrade Package (הגנה אווירית ונגד טילים ימית)",
+       "manufacturer": "Lockheed Martin Australia / BAE Systems Maritime Australia / Saab Australia",
+       "country": "AU",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Upgrades target 3 Hobart-class destroyers; integrates Aegis Baseline 9 with BMD capability; SEA 4000 Phase 6 design milestone completed.",
+       "specs_he": "שדרוג מיועד ל-3 משחתות מסדרת Hobart; שילוב Aegis Baseline 9 עם יכולת BMD; השלמת אבן הדרך התכנונית SEA 4000 Phase 6."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Indian Air Force Formally Clears Indigenous Tejas Mk-1A Light Combat Aircraft for Fleet Induction",
+      "he": "חיל האוויר ההודי מעניק אישור רשמי לקליטת מטוסי הקרב הלאומיים Tejas Mk-1A."
+     },
+     "s": {
+      "en": "The Indian Air Force (IAF) has officially granted final clearance for the induction of the indigenous Tejas Mk-1A light combat aircraft into active service. The milestone represents a major step forward in India's fighter fleet modernization and domestic aerospace manufacturing strategy.",
+      "he": "חיל האוויר ההודי (IAF) העניק אישור סופי ורשמי לקליטת מטוסי הקרב הקלים מסוג Tejas Mk-1A לשירות מבצעי פעיל. אבן דרך זו מהווה צעד מרכזי במודרניזציית צי מטוסי הקרב של הודו וביעד העצמאות הייצורית של תעשיית התעופה המקומית."
+     },
+     "what": {
+      "en": "The formal induction clearance authorizes the IAF to begin operational fielding of the Tejas Mk-1A variant. Upgrades over the baseline Mk-1 include an indigenous UTTAM AESA radar, advanced electronic warfare suite, mid-air refueling capability, expanded smart weapons integration, and improved maintainability to replace aging MiG-21 squadrons.",
+      "he": "אישור הקליטה הרשמי מאפשר לחיל האוויר ההודי להתחיל בהצטיידות מבצעית של דגם Tejas Mk-1A. השדרוגים לעומת דגם Mk-1 המקורי כוללים מכ״ם AESA מתוצרת הודו (UTTAM), חליפת לוחמה אלקטרונית מתקדמת, יכולת תדלוק באוויר, שילוב חימוש חכם מורחב ושיפורי תחזוקתיות לצורך החלפת טייסות ה-MiG-21 הוותיקות."
+     },
+     "figs": {
+      "en": "Formal induction clearance granted; Tejas Mk-1A equipped with UTTAM AESA radar and expanded EW suite.",
+      "he": "אישור קליטה רשמי הוענק; דגם Tejas Mk-1A מצויד במכ״ם AESA מסוג UTTAM וחליפת ל״א מורחבת.",
+      "val": "None disclosed",
+      "buyer": "Indian Air Force (IAF)",
+      "seller": "Hindustan Aeronautics Limited (HAL)",
+      "item": "Tejas Mk-1A Light Combat Aircraft (LCA)"
+     },
+     "why": {
+      "en": "Secures operational clearance for India's primary indigenous fighter project, enhancing squadron strength while driving local defense industrial autonomy under the 'Make in India' initiative.",
+      "he": "מעניק אישור מבצעי לפרויקט מטוסי הקרב הלאומי המרכזי של הודו, מחזק את סד״כ הטייסות ומקדם את העצמאות התעשייתית-ביטחונית של המדינה במסגרת יוזמת 'Make in India'."
+     },
+     "israel": {
+      "en": "India is a primary strategic export partner for Israel's defense industry; Israeli defense firms (including Elbit and IAI) supply critical avionics, EW systems, and missiles integrated into Indian fighter platforms.",
+      "he": "הודו מהווה שותפה אסטרטגית מרכזית ליצוא הביטחוני הישראלי; חברות ביטחוניות ישראליות (בהן אלביט מערכות והתעשייה האווירית) מספקות מערכות אוויוניקה, ל״א וחימוש קריטיות המוטמעות בפלטפורמות הקרב ההודיות."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/iaf-has-formally-cleared-indigenous.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.658,
+      "lng": 77.1382,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-0600__b1",
+       "name_en": "Tejas Mk-1A Light Combat Aircraft (LCA)",
+       "name_he": "Tejas Mk-1A Light Combat Aircraft (LCA) (מטוסי קרב)",
+       "manufacturer": "Hindustan Aeronautics Limited (HAL)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Formal induction clearance granted; Tejas Mk-1A equipped with UTTAM AESA radar and expanded EW suite.",
+       "specs_he": "אישור קליטה רשמי הוענק; דגם Tejas Mk-1A מצויד במכ״ם AESA מסוג UTTAM וחליפת ל״א מורחבת."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Artillery",
+     "typeHe": "ארטילריה",
+     "h": {
+      "en": "Indian Army Targets Artillery Strikes Beyond 100 Km With Advanced Smart Shells",
+      "he": "צבא הודו שואף לתקיפות ארטילריות לטווח של מעל 100 ק״מ באמצעות פגזים חכמים מתקדמים"
+     },
+     "s": {
+      "en": "The Indian Army is pursuing a strategic upgrade to its artillery arsenal to engage targets beyond 100 km. This initiative focuses on the integration of advanced smart munitions to enhance precision at extended ranges.",
+      "he": "צבא הודו מקדם שדרוג אסטרטגי למערך הארטילריה שלו כדי להעסיק מטרות בטווחים העולים על 100 ק״מ. היוזמה מתמקדת בשילוב חימושים חכמים לשיפור הדיוק בטווחים מורחבים."
+     },
+     "what": {
+      "en": "The Indian Army is actively developing and testing smart artillery shells designed to extend operational reach beyond the 100 km threshold, significantly increasing the standoff capability of its current K9 Vajra and indigenous artillery platforms.",
+      "he": "צבא הודו מפתח ומנסה באופן פעיל פגזי ארטילריה חכמים שנועדו להרחיב את הטווח המבצעי מעבר לרף ה-100 ק״מ, ובכך להגדיל משמעותית את יכולת התקיפה מרחוק (Standoff) של פלטפורמות ה-K9 Vajra והארטילריה המקומית שלו."
+     },
+     "figs": {
+      "en": "Range: >100 km; Platform: K9 Vajra and indigenous artillery.",
+      "he": "טווח: מעל 100 ק\"מ; פלטפורמה: K9 Vajra וארטילריה מקומית.",
+      "val": "None disclosed",
+      "buyer": "Indian Army",
+      "seller": "DRDO/Indian Industry",
+      "item": "Smart Artillery Shells"
+     },
+     "why": {
+      "en": "Enhances deep-strike capability against high-value targets in contested border regions.",
+      "he": "משפר את יכולת התקיפה לעומק נגד מטרות בעלות ערך גבוה באזורי גבול מאוימים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli precision-guided artillery developments and long-range fire support doctrines.",
+      "he": "רלוונטי לפיתוחי ארטילריה מונחית מדויקת בישראל ולדוקטרינות סיוע באש לטווח ארוך."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/indian-army-targets-artillery-strikes.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.7266,
+      "lng": 77.3546,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-0600__c1",
+       "name_en": "Smart Artillery Shells",
+       "name_he": "Smart Artillery Shells (ארטילריה)",
+       "manufacturer": "DRDO/Indian Industry",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Range: >100 km; Platform: K9 Vajra and indigenous artillery.",
+       "specs_he": "טווח: מעל 100 ק\"מ; פלטפורמה: K9 Vajra וארטילריה מקומית."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "type": "Submarines",
+     "typeHe": "צוללות",
+     "h": {
+      "en": "U.S. Navy Submarine Programs Face Production Delays and Cost Overruns",
+      "he": "תוכניות הצוללות של הצי האמריקאי מתמודדות עם עיכובים בייצור וחריגות תקציביות"
+     },
+     "s": {
+      "en": "A GAO report indicates the U.S. Navy is producing Virginia-class submarines at half the required rate, with Columbia-class boats delayed by at least 18 months. The total program cost is projected to exceed 276 billion USD.",
+      "he": "דו״ח ה-GAO מצביע על כך שהצי האמריקאי מייצר צוללות מסדרת וירג'יניה בחצי מהקצב הנדרש, בעוד צוללות מסדרת קולומביה מתעכבות ב-18 חודשים לפחות. עלות התוכנית הכוללת צפויה לעלות על 276 מיליארד דולר."
+     },
+     "what": {
+      "en": "The GAO report highlights that despite 10 billion USD in industrial base investment since 2018, production remains stagnant. The Columbia-class, the top acquisition priority, is 18 months behind schedule, threatening the replacement timeline for Ohio-class ballistic missile submarines.",
+      "he": "דו״ח ה-GAO מדגיש כי למרות השקעה של 10 מיליארד דולר בבסיס התעשייתי מאז 2018, הייצור נותר סטטי. סדרת הקולומביה, הנמצאת בראש סדר העדיפויות לרכש, נמצאת בפיגור של 18 חודשים בלוח הזמנים, דבר המאיים על לוח הזמנים להחלפת צוללות הטילים הבליסטיים מסדרת אוהיו."
+     },
+     "figs": {
+      "en": "Program cost: >276 billion USD; Columbia delay: 18 months; Investment: 10 billion USD.",
+      "he": "עלות תוכנית: מעל 276 מיליארד דולר; עיכוב קולומביה: 18 חודשים; השקעה: 10 מיליארד דולר.",
+      "val": "276 billion USD",
+      "buyer": "U.S. Navy",
+      "seller": "General Dynamics Electric Boat / HII",
+      "item": "Virginia & Columbia-class Submarines"
+     },
+     "why": {
+      "en": "Critical impact on U.S. nuclear deterrence and maritime power projection capabilities.",
+      "he": "השפעה קריטית על ההרתעה הגרעינית של ארה״ב ויכולות הקרנת הכוח הימי."
+     },
+     "israel": {
+      "en": "Highlights industrial base challenges relevant to global naval procurement and maintenance strategies.",
+      "he": "מדגיש את האתגרים בבסיס התעשייתי הרלוונטיים לאסטרטגיות רכש ותחזוקה ימיות גלובליות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-falls-behind-on-submarines-virginia-at-half-target-rate-columbia-at-least-18-months-late-gao-says"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/HII-says-Virginia-class-submarine-Arkansas-completes-first-round-of-sea-trials-is-on-track-for-U.S.-Navy-delivery-01.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.7048,
+      "lng": -77.0904,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-0600__d1",
+       "name_en": "Virginia & Columbia-class Submarines",
+       "name_he": "Virginia & Columbia-class Submarines (צוללות)",
+       "manufacturer": "General Dynamics Electric Boat / HII",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Program cost: >276 billion USD; Columbia delay: 18 months; Investment: 10 billion USD.",
+       "specs_he": "עלות תוכנית: מעל 276 מיליארד דולר; עיכוב קולומביה: 18 חודשים; השקעה: 10 מיליארד דולר."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-28-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://shield.ai/wp-content/uploads/2026/12/2026_Dec_14_Greenwolf_Case_Study_SM_3-1024x576.png",
+     "outlet": "UK Defence Journal",
+     "caption_en": "AI pilot flies Green Wolf radar hunting drones",
+     "caption_he": "Shield AI ו-L3Harris מדגימות אוטונומיית בינה מלאכותית מסוג Hivemind בכטב״מי ל״א Green Wolf למשימות SEAD.",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Infographic illustrating Hivemind AI autonomous drone swarm operations",
+     "context_reason": "The image is a technical infographic directly explaining the operational concept of the Green Wolf drones and Hivemind AI described in the article.",
+     "dimensions": "1024x576",
+     "local_src": "img/2026-12-28-0600/A1.jpg"
+    },
+    "A2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Lockheed-Martin-says-Aegis-system-upgrades-will-keep-Australias-destroyers-in-step-with-U.S.-Navy-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Lockheed Martin Australia is helping upgrade the Aegis Combat System on the Royal Australian Navy",
+     "caption_he": "לוקהיד מרטין אוסטרליה מקדמת שדרוג מערכת Aegis לתקן Baseline 9 והגנה בליסטית עבור משחתות הצי האוסטרלי.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "lockheed martin australia is helping upgrade the aegis combat system on the royal australian navy",
+     "context_reason": "Article photo matched keywords: upgrade, martin, lockheed, destroyers",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-28-0600/A2.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/HII-says-Virginia-class-submarine-Arkansas-completes-first-round-of-sea-trials-is-on-track-for-U.S.-Navy-delivery-01.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "The newest Virginia-class attack submarine, the future USS Arkansas (SSN 800), has finished its first round of sea trials and is on course to be handed to the U.S. Navy before the end of the year. HII",
+     "caption_he": "תוכניות הצוללות של הצי האמריקאי מתמודדות עם עיכובים בייצור וחריגות תקציביות",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Virginia-class attack submarine at sea",
+     "context_reason": "The image depicts a Virginia-class submarine, which is the specific military hardware discussed in the article regarding production and program status.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-28-0600/D1.jpg"
+    }
+   }
+  },
   "2026-12-27-2200": {
    "date": "2026-12-27",
    "slot": "2200",
