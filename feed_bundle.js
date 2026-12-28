@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-28-0600",
+ "updated_at": "2026-12-28-1000",
  "dates": [
+  "2026-12-28-1000",
   "2026-12-28-0600",
   "2026-12-27-2200",
   "2026-12-27-1800",
@@ -17589,6 +17590,640 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-28-1000": {
+   "date": "2026-12-28",
+   "slot": "1000",
+   "wstart": "2026-12-28T04:03:00Z",
+   "wend": "2026-12-28T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Hanwha Systems secures a USD 124M follow-on contract for South Korea's Cheongwang laser air defense weapon production.",
+      "British firm SatVu signs NATO deals for 3.5-meter resolution thermal satellite intelligence to monitor critical infrastructure.",
+      "Romania deploys the Merops interceptor drone system to the Danube Delta to counter escalating Black Sea aerial threats.",
+      "India expands defense cooperation with Tanzania and Kenya, targeting joint drone production and military training.",
+      "U.S. forces conducted kinetic strikes against a naval shipyard and drone production facilities in Havana, Cuba, targeting offensive capabilities."
+     ],
+     "he": [
+      "חברת Hanwha Systems זכתה בחוזה המשך בסך 124 מיליון דולר לייצור מערכת הלייזר להגנה אווירית Cheongwang בדרום קוריאה.",
+      "חברת SatVu הבריטית חתמה על הסכמים עם נאט״ו לאספקת מודיעין לווייני תרמי ברזולוציה של 3.5 מטרים לניטור תשתיות קריטיות.",
+      "רומניה מטמיעה את מערכת הכטב״ם המיירט Merops בשפך הדנובה למענה מול איומים אוויריים גוברים בגזרת הים השחור.",
+      "הודו מעמיקה את הקשרים הביטחוניים עם טנזניה וקניה, עם דגש על ייצור כטב״מים משותף והרחבת אימונים צבאיים.",
+      "כוחות ארה״ב ביצעו תקיפות קינטיות נגד מספנה צבאית ומתקני ייצור כטב״מים בהוואנה שבקובה, במטרה לפגוע ביכולות ההתקפיות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Directed Energy Weapon",
+     "typeHe": "נשק אנרגיה מכוונת",
+     "h": {
+      "en": "Hanwha Systems Awarded USD 124M Follow-on Production Contract for Cheongwang Laser Weapon",
+      "he": "חברת Hanwha Systems זכתה בחוזה ייצור המשך בסך 124 מיליון דולר עבור מערכת הלייזר Cheongwang"
+     },
+     "s": {
+      "en": "Hanwha Systems has secured a follow-on production contract worth approximately USD 124 million for the Cheongwang laser air defense system.",
+      "he": "חברת Hanwha Systems הבטיחה חוזה ייצור המשך בשווי של כ-124 מיליון דולר עבור מערכת הלייזר להגנה אווירית Cheongwang."
+     },
+     "what": {
+      "en": "The contract covers the continued production of the Cheongwang laser weapon, a directed energy system designed to neutralize small unmanned aerial vehicles (UAVs) and other low-tier aerial threats. The system utilizes high-precision laser beams to disable targets at a significantly lower cost-per-shot compared to traditional kinetic interceptors.",
+      "he": "החוזה מכסה את המשך הייצור של נשק הלייזר Cheongwang, מערכת אנרגיה מכוונת המיועדת לנטרל כלי טיס בלתי מאוישים (כטב״מים) קטנים ואיומים אוויריים אחרים בשכבה הנמוכה. המערכת עושה שימוש בקרני לייזר בעלות דיוק גבוה כדי להשבית מטרות בעלות נמוכה משמעותית לכל ירייה בהשוואה למיירטים קינטיים מסורתיים."
+     },
+     "figs": {
+      "en": "USD 124M contract value; follow-on production phase.",
+      "he": "שווי חוזה של 124 מיליון דולר; שלב ייצור המשך.",
+      "val": "124000000",
+      "buyer": "South Korean Ministry of National Defense",
+      "seller": "Hanwha Systems",
+      "item": "Cheongwang Laser Air Defense Weapon"
+     },
+     "why": {
+      "en": "This contract signals South Korea's commitment to operationalizing directed energy weapons as a primary defense against drone swarms and asymmetric aerial threats.",
+      "he": "חוזה זה מסמן את מחויבותה של דרום קוריאה לשלב נשק אנרגיה מכוונת במבצעיות כאמצעי הגנה עיקרי נגד נחילי כטב״מים ואיומים אוויריים אסימטריים."
+     },
+     "israel": {
+      "en": "The Cheongwang system is a direct technological parallel to Israel's Rafael-developed 'Iron Beam' (Magen Or), highlighting a global trend in which South Korea and Israel lead in high-power laser defense.",
+      "he": "מערכת Cheongwang מהווה מקבילה טכנולוגית ישירה למערכת 'מגן אור' (Iron Beam) שפיתחה רפאל בישראל, ומדגישה מגמה עולמית שבה דרום קוריאה וישראל מובילות בתחום ההגנה בלייזר רב-עוצמה."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Hanwha-Cheongwang-laser-air-defense-weapon_01-300x200.jpg",
+     "photo_outlet": "EDR Magazine",
+     "geo": {
+      "lat": 37.6134,
+      "lng": 126.9709,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__a1",
+       "name_en": "Cheongwang Laser Air Defense Weapon",
+       "name_he": "Cheongwang Laser Air Defense Weapon (נשק אנרגיה מכוונת)",
+       "manufacturer": "Hanwha Systems",
+       "country": "KR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "USD 124M contract value; follow-on production phase.",
+       "specs_he": "שווי חוזה של 124 מיליון דולר; שלב ייצור המשך."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RO",
+     "countryHe": "רומניה",
+     "type": "C-UAS",
+     "typeHe": "הגנה נגד כטב״מים",
+     "h": {
+      "en": "Romania Reviews Merops Interceptor Drone System for Black Sea Border Defense",
+      "he": "רומניה בוחנת את מערכת הכטב״ם המיירט Merops להגנת גבול הים השחור"
+     },
+     "s": {
+      "en": "The Romanian Ministry of National Defense reviewed the operational integration of the Merops interceptor drone system at the Danube mouths following multiple radar alerts.",
+      "he": "משרד ההגנה הלאומי של רומניה בחן את השילוב המבצעי של מערכת הכטב״ם המיירט Merops בשפך הדנובה בעקבות התראות מכ״ם מרובות."
+     },
+     "what": {
+      "en": "Defense Minister Ștefan-Radu Oprea conducted a site visit to Sulina to analyze the effectiveness of the Merops system in detecting and defeating aerial threats. The review focused on the system's ability to intercept drones near the Black Sea border, where fighter jets have recently been scrambled to investigate unidentified radar contacts.",
+      "he": "שר ההגנה סטפן-ראדו אופראה ערך סיור באתר בסולינה כדי לנתח את יעילות מערכת Merops בגילוי ובנטרול איומים אוויריים. הבחינה התמקדה ביכולת המערכת ליירט כטב״מים סמוך לגבול הים השחור, שם הוזנקו לאחרונה מטוסי קרב כדי לבדוק מגעים לא מזוהים במכ״ם."
+     },
+     "figs": {
+      "en": "Operational review at Sulina lighthouse and Tulcea military port.",
+      "he": "סקירה מבצעית במגדלור סולינה ובנמל הצבאי טולצ'אה.",
+      "val": null,
+      "buyer": "Romanian Ministry of National Defense",
+      "seller": "Merops (System Provider)",
+      "item": "Merops Interceptor Drone System"
+     },
+     "why": {
+      "en": "Romania is accelerating the deployment of specialized C-UAS systems to secure its eastern border against spillover from the conflict in Ukraine and unidentified aerial incursions.",
+      "he": "רומניה מאיצה את פריסת מערכות ההגנה נגד כטב״מים (C-UAS) הייעודיות כדי לאבטח את גבולה המזרחי מפני זליגות מהסכסוך באוקראינה וחדירות אוויריות בלתי מזוהות."
+     },
+     "israel": {
+      "en": "Romania is a key market for Israeli defense technology; the deployment of non-Israeli C-UAS systems like Merops represents the competitive landscape for Israeli firms like Elbit and IAI in the region.",
+      "he": "רומניה מהווה שוק מרכזי לטכנולוגיה ביטחונית ישראלית; פריסת מערכות C-UAS שאינן תוצרת ישראל כמו Merops משקפת את זירת התחרות הניצבת בפני חברות ישראליות כגון אלביט ותע״א באזור."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-romania-merops-interceptor-drone.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 44.3746,
+      "lng": 26.0455,
+      "label_en": "Romania (Bucharest / MoD)",
+      "label_he": "רומניה (בוקרשט / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__a2",
+       "name_en": "Merops Interceptor Drone System",
+       "name_he": "Merops Interceptor Drone System (הגנה נגד כטב״מים)",
+       "manufacturer": "Merops (System Provider)",
+       "country": "RO",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Operational review at Sulina lighthouse and Tulcea military port.",
+       "specs_he": "סקירה מבצעית במגדלור סולינה ובנמל הצבאי טולצ'אה."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Space/ISR",
+     "typeHe": "חלל/ISR",
+     "h": {
+      "en": "SatVu Signs NATO Defense Deals for High-Resolution Thermal Satellite Intelligence",
+      "he": "חברת SatVu חתמה על חוזי הגנה עם נאט״ו לאספקת מודיעין לווייני תרמי ברזולוציה גבוהה"
+     },
+     "s": {
+      "en": "British firm SatVu has secured contracts with NATO and allied defense organizations to provide 3.5-meter resolution mid-wave infrared (MWIR) imagery from its HotSat constellation.",
+      "he": "חברת SatVu הבריטית הבטיחה חוזים עם נאט״ו וארגוני הגנה בעלי ברית לאספקת צילומי אינפרא-אדום בגל בינוני (MWIR) ברזולוציה של 3.5 מטרים מקבוצת הלוויינים HotSat שבפעילותה."
+     },
+     "what": {
+      "en": "The agreements grant NATO customers access to SatVu's HotSat satellites, which offer thermal imagery nine times sharper than existing commercial alternatives. This fidelity allows analysts to monitor industrial activity, such as flaring at the Russian Vysotsk LNG plant, and detect operational changes at critical infrastructure sites that are otherwise invisible to optical or SAR sensors.",
+      "he": "ההסכמים מעניקים ללקוחות נאט״ו גישה ללווייני ה-HotSat של SatVu, המציעים דימות תרמי חד פי תשעה מהחלופות המסחריות הקיימות. רמת דיוק זו מאפשרת לאנליסטים לנטר פעילות תעשייתית, כגון פעילות לפידים במפעל ה-LNG הרוסי בויסוצק, ולזהות שינויים מבצעיים באתר תשתיות קריטיות שאינם גלויים לחיישנים אופטיים או למכ״ם מפתח סינתטי (SAR)."
+     },
+     "figs": {
+      "en": "3.5-meter thermal resolution; HotSat constellation; monitoring of Vysotsk LNG and Lukoil-II terminals.",
+      "he": "רזולוציה תרמית של 3.5 מטרים; קבוצת לווייני HotSat; ניטור מסופי LNG בויסוצק ו-Lukoil-II.",
+      "val": null,
+      "buyer": "NATO and Allied Defense Organizations",
+      "seller": "SatVu",
+      "item": "HotSat Thermal Imagery Access"
+     },
+     "why": {
+      "en": "High-resolution thermal intelligence provides a critical 'activity layer' for geospatial intelligence, enabling the verification of sanctions compliance and real-time monitoring of adversary industrial output.",
+      "he": "מודיעין תרמי ברזולוציה גבוהה מספק 'שכבת פעילות' קריטית למודיעין גיאו-מרחבי, המאפשרת אימות עמידה בסנקציות וניטור בזמן אמת של תפוקה תעשייתית של יריבים."
+     },
+     "israel": {
+      "en": "The advancement of commercial thermal ISR at this resolution is highly relevant to Israeli intelligence efforts in monitoring Iranian infrastructure and proxy logistics, areas where Israeli firms like ISI also compete.",
+      "he": "ההתקדמות ב-ISR תרמי מסחרי ברזולוציה כזו רלוונטית מאוד למאמצי המודיעין הישראליים בניטור תשתיות איראניות ולוגיסטיקה של שלוחיה – תחומים שבהם גם חברות ישראליות כמו ISI מתחרות."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/british-thermal-satellite-firm-satvu-signs-nato-defence-deals"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/satvu-scaled.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 51.3581,
+      "lng": -0.0034,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__b1",
+       "name_en": "HotSat Thermal Imagery Access",
+       "name_he": "HotSat Thermal Imagery Access (חלל/ISR)",
+       "manufacturer": "SatVu",
+       "country": "UK",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "3.5-meter thermal resolution; HotSat constellation; monitoring of Vysotsk LNG and Lukoil-II terminals.",
+       "specs_he": "רזולוציה תרמית של 3.5 מטרים; קבוצת לווייני HotSat; ניטור מסופי LNG בויסוצק ו-Lukoil-II."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "India Eyes Joint Drone Production with Tanzania and Kenya",
+      "he": "הודו בוחנת ייצור כטב״מים משותף עם טנזניה וקניה"
+     },
+     "s": {
+      "en": "India is deepening defense ties with Tanzania and Kenya, focusing on joint drone manufacturing and expanded military training programs.",
+      "he": "הודו מעמיקה את הקשרים הביטחוניים עם טנזניה וקניה, תוך התמקדות בייצור כטב״מים משותף ובהרחבת תוכניות אימונים צבאיים."
+     },
+     "what": {
+      "en": "The initiative aims to establish local production lines for unmanned systems in East Africa, leveraging Indian aerospace expertise to bolster regional security capabilities.",
+      "he": "היוזמה שואפת להקים קווי ייצור מקומיים למערכות בלתי מאוישות במזרח אפריקה, תוך ניצול המומחיות ההודית בתחומי התעופה והחלל לחיזוק יכולות הביטחון האזוריות."
+     },
+     "figs": {
+      "en": "Joint production feasibility; military training expansion.",
+      "he": "היתכנות לייצור משותף; הרחבת אימונים צבאיים.",
+      "val": null,
+      "buyer": "Tanzania, Kenya",
+      "seller": "Indian Defense Industry",
+      "item": "Joint Drone Production Program"
+     },
+     "why": {
+      "en": "India is positioning itself as a primary defense partner for African nations, challenging traditional suppliers through technology transfer and joint ventures.",
+      "he": "הודו ממצבת את עצמה כשותפה ביטחונית מרכזית עבור מדינות אפריקה, תוך קריאת תיגר על ספקים מסורתיים באמצעות העברת טכנולוגיה ומיזמים משותפים."
+     },
+     "israel": {
+      "en": "India's expansion of drone exports and production in Africa directly intersects with Israeli defense interests, as both nations view the continent as a strategic market for unmanned systems.",
+      "he": "התרחבות יצוא וייצור הכטב״מים של הודו באפריקה מצטלבת ישירות עם האינטרסים הביטחוניים של ישראל, שכן שתי המדינות רואות ביבשת שוק אסטרטגי למערכות בלתי מאוישות."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/india-deepens-defence-ties-with.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.4322,
+      "lng": 77.396,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__b2",
+       "name_en": "Joint Drone Production Program",
+       "name_he": "Joint Drone Production Program (כטב״ם)",
+       "manufacturer": "Indian Defense Industry",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Joint production feasibility; military training expansion.",
+       "specs_he": "היתכנות לייצור משותף; הרחבת אימונים צבאיים."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Kinetic Strike",
+     "typeHe": "תקיפה קינטית",
+     "h": {
+      "en": "U.S. Conducts Precision Strikes Against Cuban Naval Shipyard and Drone Facilities",
+      "he": "ארה״ב ביצעה תקיפות מדויקות נגד מספנה צבאית ומתקני כטב״מים בקובה"
+     },
+     "s": {
+      "en": "American forces destroyed a military facility and naval shipyard in the Port of Havana, identified as the hub for Cuba's offensive drone and missile programs.",
+      "he": "כוחות אמריקאיים השמידו מתקן צבאי ומספנה בנמל הוואנה, שזוהו כמרכז תוכניות הכטב״מים והטילים ההתקפיות של קובה."
+     },
+     "what": {
+      "en": "The strike, ordered by President Trump, targeted specific infrastructure within the Port of Havana. The operation focused on neutralizing a naval shipyard and associated military facilities that the U.S. administration claims are central to Cuba's development of offensive unmanned systems and missile technology. This kinetic action represents a significant escalation in regional tensions and a direct strike on Cuban maritime and aerospace industrial capacity.",
+      "he": "התקיפה, שבוצעה בהוראת הנשיא טראמפ, כוונה לתשתיות ספציפיות בנמל הוואנה. המבצע התמקד בנטרול מספנה צבאית ומתקנים נלווים, שלטענת הממשל האמריקאי מהווים מוקד מרכזי לפיתוח מערכות בלתי מאוישות התקפיות וטכנולוגיית טילים בקובה. פעולה קינטית זו מהווה הסלמה משמעותית במתיחות האזורית ופגיעה ישירה ביכולת התעשייתית הימית והאווירית של קובה."
+     },
+     "figs": {
+      "en": "Targets: 1 military facility, 1 naval shipyard; Location: Port of Havana",
+      "he": "מטרות: מתקן צבאי אחד, מספנה אחת; מיקום: נמל הוואנה",
+      "val": null,
+      "buyer": "USA",
+      "seller": null,
+      "item": "Kinetic Strike"
+     },
+     "why": {
+      "en": "To degrade Cuba's emerging offensive capabilities in unmanned systems and prevent the proliferation of drone/missile technology in the Caribbean.",
+      "he": "פגיעה ביכולות ההתקפיות המתהוות של קובה בתחום המערכות הבלתי מאוישות ומניעת הפצת טכנולוגיית כטב״מים וטילים באזור הקריבי."
+     },
+     "israel": {
+      "en": "Relevant as a demonstration of U.S. willingness to use kinetic force against state-sponsored drone production hubs, a doctrine closely watched by the IDF regarding regional adversaries.",
+      "he": "רלוונטי כהדגמה לנכונות ארה״ב להפעיל כוח קינטי נגד מרכזי ייצור כטב״מים בחסות מדינה – דוקטרינה הנבחנת מקרוב על ידי צה״ל בהקשר של אויבים אזוריים."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/united-states-launches-military-strikes-against-cuba"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/03/F15gen.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 38.8171,
+      "lng": -77.084,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__c1",
+       "name_en": "Kinetic Strike",
+       "name_he": "Kinetic Strike (תקיפה קינטית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Targets: 1 military facility, 1 naval shipyard; Location: Port of Havana",
+       "specs_he": "מטרות: מתקן צבאי אחד, מספנה אחת; מיקום: נמל הוואנה"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Undersea Warfare",
+     "typeHe": "לוחמה תת-מימית",
+     "h": {
+      "en": "Australia and U.S. Establish 15-Year Partnership for MK 54 Lightweight Torpedo Production",
+      "he": "אוסטרליה וארה״ב מכוננות שותפות ל-15 שנה לייצור טורפדו MK 54"
+     },
+     "s": {
+      "en": "The 15-year agreement focuses on the joint development and production of the MK 54 lightweight torpedo to enhance anti-submarine warfare capabilities for both nations.",
+      "he": "ההסכם ל-15 שנה מתמקד בפיתוח וייצור משותף של הטורפדו קל המשקל MK 54 לחיזוק יכולות הלוחמה נגד צוללות של שתי המדינות."
+     },
+     "what": {
+      "en": "Australia and the United States have formalized a long-term industrial and military partnership centered on the MK 54 lightweight torpedo. The MK 54 is the primary anti-submarine warfare (ASW) weapon for both the Royal Australian Navy and the U.S. Navy, deployable from surface ships, helicopters, and fixed-wing aircraft like the P-8A Poseidon. The partnership aims to ensure supply chain security, accelerate technical upgrades, and maintain a qualitative edge in undersea warfare over the next 15 years.",
+      "he": "אוסטרליה וארה״ב מיסדו שותפות תעשייתית וצבאית ארוכת טווח המתמקדת בטורפדו קל המשקל MK 54. ה-MK 54 הוא אמצעי הלחימה העיקרי נגד צוללות (ASW) של הצי המלכותי האוסטרלי וצי ארה״ב, וניתן לשיגור מספינות שטח, ממסוקים וממטוסים כגון ה-P-8A פוסידון. השותפות נועדה להבטיח את ביטחון שרשרת האספקה, להאיץ שדרוגים טכניים ולשמור על יתרון איכותי בלוחמה תת-מימית במהלך 15 השנים הבאות."
+     },
+     "figs": {
+      "en": "Duration: 15 years; Weapon: MK 54 Lightweight Torpedo",
+      "he": "משך ההסכם: 15 שנה; אמצעי לחימה: טורפדו קל משקל MK 54",
+      "val": null,
+      "buyer": "Australia / USA",
+      "seller": "Joint Production",
+      "item": "MK 54 Lightweight Torpedo"
+     },
+     "why": {
+      "en": "To secure long-term ASW capabilities and industrial cooperation in response to increasing submarine activity in the Indo-Pacific region.",
+      "he": "הבטחת יכולות ASW לטווח ארוך ושיתוף פעולה תעשייתי בתגובה לפעילות צוללות גוברת באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israel maintains its own advanced torpedo capabilities; however, the MK 54 is a global standard, and its evolution impacts the broader ASW technology landscape.",
+      "he": "ישראל מחזיקה ביכולות טורפדו מתקדמות משלה; עם זאת, ה-MK 54 הוא תקן עולמי, והתפתחותו משפיעה על נוף טכנולוגיית ה-ASW הרחב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/australia-and-u-s-deepen-undersea-warfare-ties-with-new-15-year-mk-54-lightweight-torpedo-partnership"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australia-and-U.S.-deepen-undersea-warfare-ties-with-new-15-year-MK-54-lightweight-torpedo-partnership.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": -35.2896,
+      "lng": 149.0384,
+      "label_en": "Australia (Canberra / ADF)",
+      "label_he": "אוסטרליה (קנברה / צבא אוסטרליה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__d1",
+       "name_en": "MK 54 Lightweight Torpedo",
+       "name_he": "MK 54 Lightweight Torpedo (לוחמה תת-מימית)",
+       "manufacturer": "Joint Production",
+       "country": "AU",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Duration: 15 years; Weapon: MK 54 Lightweight Torpedo",
+       "specs_he": "משך ההסכם: 15 שנה; אמצעי לחימה: טורפדו קל משקל MK 54"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "Germany Consolidates Baltic Naval Command via CTF Baltic in Rostock",
+      "he": "גרמניה מבססת את הפיקוד הימי בים הבלטי באמצעות מפקדת CTF Baltic ברוסטוק"
+     },
+     "s": {
+      "en": "Germany's Commander Task Force Baltic (CTF Baltic) is now coordinating allied naval activities and the protection of critical maritime infrastructure in the Baltic Sea.",
+      "he": "מפקדת כוח המשימה הבלטי (CTF Baltic) של גרמניה מתאמת כעת את הפעילות הימית של בעלות הברית ואת ההגנה על תשתיות ימיות קריטיות בים הבלטי."
+     },
+     "what": {
+      "en": "As part of a broader commitment to NATO's eastern flank, Germany has established the Commander Task Force Baltic (CTF Baltic) in Rostock. This command center is responsible for coordinating allied naval operations and monitoring critical maritime infrastructure (CMI) against hybrid threats and Russian activity. The initiative aligns with Germany's increased military presence in the region, which includes the deployment of Eurofighters to Estonia and the planned permanent stationing of the 45th Armoured Brigade in Lithuania by 2027.",
+      "he": "כחלק מהתחייבות רחבה יותר לאגף המזרחי של נאט״ו, הקימה גרמניה את מפקדת כוח המשימה הבלטי (CTF Baltic) ברוסטוק. מרכז פיקוד זה אחראי על תיאום מבצעים ימיים של בעלות הברית ועל ניטור תשתיות ימיות קריטיות (CMI) מפני איומים היברידיים ופעילות רוסית. היוזמה עולה בקנה אחד עם הנוכחות הצבאית המוגברת של גרמניה באזור, הכוללת פריסת מטוסי יורופייטר באסטוניה ואת הצבתה הקבועה המתוכננת של חטיבת השריון ה-45 בליטא עד שנת 2027."
+     },
+     "figs": {
+      "en": "Command Center: CTF Baltic (Rostock); Target Personnel (Lithuania): 5,000 by 2027",
+      "he": "מרכז פיקוד: CTF Baltic (רוסטוק); יעד כוח אדם (ליטא): 5,000 עד 2027",
+      "val": null,
+      "buyer": "Germany / NATO",
+      "seller": null,
+      "item": "Naval Command & Coordination"
+     },
+     "why": {
+      "en": "To provide a centralized naval command structure for NATO in the Baltic Sea, countering Russian maritime influence and securing energy/data cables.",
+      "he": "אספקת מבנה פיקוד ימי מרכזי עבור נאט״ו בים הבלטי, בלימת ההשפעה הימית הרוסית ואבטחת כבלי אנרגיה ותקשורת."
+     },
+     "israel": {
+      "en": "The protection of critical maritime infrastructure (cables/pipelines) is a high priority for Israel in the Mediterranean, making the German CTF Baltic model a relevant case study for maritime security.",
+      "he": "ההגנה על תשתיות ימיות קריטיות (כבלים וצינורות) ניצבת בראש סדר העדיפויות של ישראל בים התיכון, עובדה ההופכת את מודל ה-CTF Baltic הגרמני למקרה בוחן רלוונטי בתחום הביטחון הימי."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/defence-policy/germany-is-taking-on-greater-responsibility-for-the-defence-of-the-baltic-states"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2020/11/04/1200xpx/2020/11/04/originals/Z6z9rseLTuBeJi8TFCoIZc5tMAijGk5PIdbBkINo.avjm.jpg",
+     "photo_outlet": "Defence24 EN",
+     "geo": {
+      "lat": 50.6561,
+      "lng": 6.8955,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1000__d2",
+       "name_en": "Naval Command & Coordination",
+       "name_he": "Naval Command & Coordination (ביטחון ימי)",
+       "manufacturer": "DE",
+       "country": "DE",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Command Center: CTF Baltic (Rostock); Target Personnel (Lithuania): 5,000 by 2027",
+       "specs_he": "מרכז פיקוד: CTF Baltic (רוסטוק); יעד כוח אדם (ליטא): 5,000 עד 2027"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-28-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.edrmagazine.eu/wp-content/uploads/2026/12/Hanwha-Cheongwang-laser-air-defense-weapon_01-300x200.jpg",
+     "outlet": "EDR Magazine",
+     "caption_en": "Hanwha Systems secures $124m follow-on production contract for Cheongwang laser weapon",
+     "caption_he": "חברת Hanwha Systems זכתה בחוזה ייצור המשך בסך 124 מיליון דולר עבור מערכת הלייזר Cheongwang",
+     "credit_en": "Photo via EDR Magazine",
+     "credit_he": "תמונה דרך EDR Magazine",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Hanwha Cheongwang laser air defense system container unit",
+     "context_reason": "The image depicts the actual Cheongwang laser air defense system container and personnel, directly illustrating the subject of the news article.",
+     "dimensions": "300x200",
+     "local_src": "img/2026-12-28-1000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-romania-merops-interceptor-drone.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Romania Reviews Merops Interceptor Drone System at Danube Mouths",
+     "caption_he": "רומניה בוחנת את מערכת הכטב״ם המיירט Merops להגנת גבול הים השחור",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "romania reviews merops interceptor drone system at danube mouths",
+     "context_reason": "Article photo matched keywords: drone, romania, merops, danube",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-28-1000/A2.jpg"
+    },
+    "B1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/satvu-scaled.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "British thermal satellite firm SatVu signs NATO defence deals",
+     "caption_he": "חברת SatVu חתמה על חוזי הגנה עם נאט״ו לאספקת מודיעין לווייני תרמי ברזולוציה גבוהה",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Thermal satellite imagery sample from SatVu HotSat constellation",
+     "context_reason": "The image directly demonstrates the high-resolution thermal satellite intelligence capabilities described in the article.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-28-1000/B1.jpg"
+    },
+    "C1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/03/F15gen.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "U.S. Conducts Precision Strikes Against Cuban Naval Shipyard and Drone Facilities",
+     "caption_he": "ארה״ב ביצעה תקיפות מדויקות נגד מספנה צבאית ומתקני כטב״מים בקובה",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US Air Force F-15 fighter jet in flight",
+     "context_reason": "The image depicts a US military fighter aircraft, which is highly relevant to a story about US precision strikes.",
+     "dimensions": "1600x1065",
+     "local_src": "img/2026-12-28-1000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australia-and-U.S.-deepen-undersea-warfare-ties-with-new-15-year-MK-54-lightweight-torpedo-partnership.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Australia and the United States have agreed to work together for 15 years on developing and producing the MK 54 lightweight torpedo, an anti-submarine weapon used by both countries. As part of the deal, Australia will set up its own facility to maintain the torpedoes at HMAS Stirling, the naval base in Western Australia.",
+     "caption_he": "אוסטרליה וארה״ב מכוננות שותפות ל-15 שנה לייצור טורפדו MK 54",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Naval vessel launching a lightweight torpedo",
+     "context_reason": "The image depicts a naval vessel conducting a torpedo launch, which is directly relevant to the article's focus on the MK 54 lightweight torpedo partnership.",
+     "dimensions": "1200x740",
+     "local_src": "img/2026-12-28-1000/D1.jpg"
+    },
+    "D2": {
+     "url": "https://cdn.defence24.pl/2020/11/04/1200xpx/2020/11/04/originals/Z6z9rseLTuBeJi8TFCoIZc5tMAijGk5PIdbBkINo.avjm.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "Germany is taking on greater responsibility for the defence of the Baltic states",
+     "caption_he": "גרמניה מבססת את הפיקוד הימי בים הבלטי באמצעות מפקדת CTF Baltic ברוסטוק",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "German flag on a boat in a maritime environment",
+     "context_reason": "The image features a German flag in a maritime setting, which serves as a relevant symbolic representation for a story about German naval command and maritime security in the Baltic Sea.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-28-1000/D2.jpg"
+    }
+   }
+  },
   "2026-12-28-0600": {
    "date": "2026-12-28",
    "slot": "0600",
