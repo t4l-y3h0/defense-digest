@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-28-1400",
+ "updated_at": "2026-12-28-1800",
  "dates": [
+  "2026-12-28-1800",
   "2026-12-28-1400",
   "2026-12-28-1000",
   "2026-12-28-0600",
@@ -17591,6 +17592,296 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-28-1800": {
+   "date": "2026-12-28",
+   "slot": "1800",
+   "wstart": "2026-12-28T12:03:00Z",
+   "wend": "2026-12-28T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The U.S. confirmed F-35 stealth fighters were the primary platform used in the precision strikes against Cuban drone and missile facilities in Havana.",
+      "India has finalized negotiations for the procurement of 114 Rafale fighters, with a formal contract signing expected in March 2027 involving local production of 96 units.",
+      "Lithuania's AForce successfully tested the Nocturn NO-02, a domestically produced long-range strike UAV modeled after the Shahed-136 with a 1,500 km range.",
+      "Ukrainian precision missiles struck the Smolensk Aviation Plant, a critical hub for Russian cruise missile production.",
+      "The facility is responsible for manufacturing Kh-101, Kh-59, and the newer Kh-69 stealthy cruise missiles."
+     ],
+     "he": [
+      "ארה״ב אישרה כי מטוסי חמקן מסוג F-35 היו הפלטפורמה המרכזית ששימשה בתקיפות המדויקות נגד מתקני הכטב״מים והטילים של קובה בהוואנה.",
+      "הודו השלימה את המשא ומתן לרכישת 114 מטוסי קרב מסוג רפאל (Rafale); חתימת החוזה הרשמית צפויה במרץ 2027 ותכלול ייצור מקומי של 96 יחידות.",
+      "חברת AForce הליטאית בחנה בהצלחה את ה-Nocturn NO-02, כטב״ם תקיפה לטווח ארוך בייצור עצמי המבוסס על תצורת השאהד-136, בעל טווח של 1,500 ק״מ.",
+      "טילי דיוק אוקראיניים פגעו במפעל התעופה בסמולנסק, מוקד קריטי לייצור טילי שיוט רוסיים.",
+      "המתקן אחראי על ייצור טילי Kh-101, Kh-59 וטילי השיוט החמקניים החדישים מסוג Kh-69."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "Loitering Munition",
+     "typeHe": "חימוש משוטט",
+     "h": {
+      "en": "Lithuania Tests Nocturn NO-02 Long-Range Strike UAV",
+      "he": "ליטא בחנה את ה-Nocturn NO-02: כטב״ם תקיפה לטווח של 1,500 ק״מ"
+     },
+     "s": {
+      "en": "Lithuanian company AForce tested its first Shahed-type strike UAV, featuring a 1,500 km range and a 50 kg payload capacity.",
+      "he": "חברת AForce הליטאית בחנה את כטב״ם התקיפה הראשון שלה בתצורת שאהד, בעל טווח של 1,500 ק״מ ויכולת נשיאת מטען של 50 ק״ג."
+     },
+     "what": {
+      "en": "The Nocturn NO-02 is a delta-wing one-way attack UAV with a 3.5m length and 2.5m wingspan. It is powered by a 550cc piston engine and has a maximum takeoff weight (MTOW) of 200 kg. The recent test involved a vehicle-mounted rail launch, though the company is developing rocket-assisted takeoff (RATO) capabilities to eliminate the need for runways, with full-scale RATO tests planned for January 2027.",
+      "he": "ה-Nocturn NO-02 הוא כטב״ם תקיפה חד-כיווני בתצורת כנף דלתא, באורך 3.5 מטר ומוטת כנפיים של 2.5 מטר. הוא מונע על ידי מנוע בוכנה בנפח 550 סמ״ק ובעל משקל המראה מרבי (MTOW) של 200 ק״ג. הניסוי האחרון כלל שיגור ממסילה המותקנת על רכב, אך החברה מפתחת יכולות שיגור מאיץ רקטי (RATO) כדי לייתר את הצורך במסלולי המראה, כאשר ניסויי RATO מלאים מתוכננים לינואר 2027."
+     },
+     "figs": {
+      "en": "1,500 km range, 50 kg payload, 200 kg MTOW, 3.5m length, 2.5m wingspan.",
+      "he": "טווח של 1,500 ק״מ, מטען ייעודי של 50 ק״ג, משקל המראה מרבי 200 ק״ג, אורך 3.5 מטר, מוטת כנפיים 2.5 מטר.",
+      "val": "None disclosed",
+      "buyer": "Lithuanian Armed Forces (Observer)",
+      "seller": "AForce",
+      "item": "Nocturn NO-02 Strike UAV"
+     },
+     "why": {
+      "en": "The development of a domestic 'Shahed-style' capability in Lithuania reflects a broader European trend toward low-cost, long-range mass-producible strike munitions for territorial defense.",
+      "he": "פיתוח יכולת 'בסגנון שאהד' בייצור עצמי בליטא משקף מגמה אירופית רחבה יותר של הצטיידות בחימוש תקיפה זול לטווח ארוך הניתן לייצור המוני לצורכי הגנה טריטוריאלית."
+     },
+     "israel": {
+      "en": "The proliferation of Shahed-136 clones globally increases the technical baseline for such threats, which Israel's defense industries (Rafael, Elbit) must counter with C-UAS and Iron Beam systems.",
+      "he": "תפוצת שיבוטי השאהד-136 בעולם מעלה את רף האיום הטכני, שעל התעשיות הביטחוניות בישראל (רפאל, אלביט) לתת לו מענה באמצעות מערכות הגנה נגד כטב״מים (C-UAS) ומערכת 'מגן אור'."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/lithuania-tests-its-own-shahed-type-drone"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42620"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/Cith3OJW-83U7ULG/i/1200x675/p/2/40/3153ec538a58d8ac667d7ec82d406402.png",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 31.9464,
+      "lng": 34.9409,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1800__b2",
+       "name_en": "Nocturn NO-02 Strike UAV",
+       "name_he": "Nocturn NO-02 Strike UAV (חימוש משוטט)",
+       "manufacturer": "AForce",
+       "country": "LT",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "1,500 km range, 50 kg payload, 200 kg MTOW, 3.5m length, 2.5m wingspan.",
+       "specs_he": "טווח של 1,500 ק״מ, מטען ייעודי של 50 ק״ג, משקל המראה מרבי 200 ק״ג, אורך 3.5 מטר, מוטת כנפיים 2.5 מטר."
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV Payload",
+     "typeHe": "מטע״ד לכטב״ם",
+     "h": {
+      "en": "Pixel Vault Unveils 220-Gram AI-Powered Drone Imaging Payload",
+      "he": "חברת Pixel Vault חשפה מטע״ד צילום מבוסס בינה מלאכותית במשקל 220 גרם"
+     },
+     "s": {
+      "en": "Kanpur-based Pixel Vault has developed an ultra-lightweight 220-gram imaging payload for drones featuring integrated AI processing.",
+      "he": "חברת Pixel Vault מקאנפור פיתחה מטע״ד צילום קל משקל (220 גרם) לכטב״מים הכולל עיבוד בינה מלאכותית מובנה."
+     },
+     "what": {
+      "en": "The payload is designed for small tactical UAVs, providing high-resolution imaging and real-time AI-driven target recognition within a minimal weight envelope.",
+      "he": "המטע״ד מיועד לכטב״מים טקטיים קטנים ומספק צילום ברזולוציה גבוהה וזיהוי מטרות מבוסס בינה מלאכותית בזמן אמת, תוך שמירה על מעטפת משקל מינימלית."
+     },
+     "figs": {
+      "en": "220 grams weight.",
+      "he": "משקל של 220 גרם.",
+      "val": "None disclosed",
+      "buyer": "None disclosed",
+      "seller": "Pixel Vault",
+      "item": "AI Drone Imaging Payload"
+     },
+     "why": {
+      "en": "Advances in low-SWaP (Size, Weight, and Power) AI payloads enable smaller, cheaper drones to perform complex ISR tasks previously reserved for larger platforms.",
+      "he": "התקדמות במטע״די בינה מלאכותית בעלי צריכת הספק ומשקל נמוכים (SWaP) מאפשרת לכטב״מים קטנים וזולים לבצע משימות איסוף ומודיעין מורכבות שהיו שמורות בעבר לפלטפורמות גדולות."
+     },
+     "israel": {
+      "en": "Israeli companies like NextVision are global leaders in this niche; new Indian competition highlights the rapid commoditization of high-end micro-gimbal technology.",
+      "he": "חברות ישראליות כמו נקסט-ויז'ן (NextVision) הן מובילות עולמיות בנישה זו; תחרות הודית חדשה מדגישה את הפיכת טכנולוגיית המיקרו-גימבל המתקדמת למוצר מדף נפוץ."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/kanpur-based-pixel-vault-develops-220.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.8039,
+      "lng": 77.1647,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1800__b4",
+       "name_en": "AI Drone Imaging Payload",
+       "name_he": "AI Drone Imaging Payload (מטע״ד לכטב״ם)",
+       "manufacturer": "Pixel Vault",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "220 grams weight.",
+       "specs_he": "משקל של 220 גרם."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Missile Production Facility",
+     "typeHe": "מתקן לייצור טילים",
+     "h": {
+      "en": "Ukrainian Missile Strike Targets Strategic Russian Cruise Missile Plant in Smolensk",
+      "he": "תקיפת טילים אוקראינית נגד מפעל אסטרטגי לייצור טילי שיוט בסמולנסק"
+     },
+     "s": {
+      "en": "Ukrainian forces conducted a precision strike on the Smolensk Aviation Plant, causing a major fire at the facility responsible for Kh-101 and Kh-59/69 cruise missile production.",
+      "he": "כוחות אוקראיניים ביצעו תקיפה מדויקת על מפעל התעופה בסמולנסק, שגרמה לשריפה גדולה במתקן האחראי על ייצור טילי שיוט מסוג Kh-101 ו-Kh-59/69."
+     },
+     "what": {
+      "en": "Overnight missile strikes targeted the Smolensk Aviation Plant (SmAZ) in western Russia. Geolocation of footage by OSINT analysts confirmed a fire within the facility's premises. The plant is a primary site for the serial production of Kh-101 and Kh-59/69 cruise missiles, which are frequently used in stand-off strikes against Ukrainian infrastructure. Additionally, the facility provides maintenance, restoration, and repair services for Su-25 ground-attack aircraft and Kh-55/Kh-555 cruise missiles. The extent of the damage to the production lines remains under assessment, but the fire was geolocated to critical manufacturing areas.",
+      "he": "תקיפות טילים במהלך הלילה כוונו למפעל התעופה בסמולנסק (SmAZ) במערב רוסיה. איכון גיאוגרפי של תיעוד על ידי אנליסטים אישר שריפה בתוך תחומי המתקן. המפעל הוא אתר מרכזי לייצור סדרתי של טילי שיוט מסוג Kh-101 ו-Kh-59/69, המשמשים בתדירות גבוהה לתקיפות מנגד נגד תשתיות אוקראיניות. בנוסף, המתקן מספק שירותי תחזוקה, שיקום ותיקון למטוסי תקיפה מסוג Su-25 וטילי שיוט מסוג Kh-55/Kh-555. היקף הנזק לקווי הייצור נמצא בבחינה, אך השריפה אוקנה באזורי ייצור קריטיים."
+     },
+     "figs": {
+      "en": "Target: Smolensk Aviation Plant; Missile Types: Kh-101, Kh-59, Kh-69, Kh-55/555; Aircraft: Su-25; Date: 2026-12-28.",
+      "he": "יעד: מפעל התעופה בסמולנסק; סוגי טילים: Kh-101, Kh-59, Kh-69, Kh-55/555; כלי טיס: Su-25; תאריך: 28.12.2026.",
+      "val": "None disclosed",
+      "buyer": "N/A",
+      "seller": "N/A",
+      "item": "Cruise Missile Production Facility"
+     },
+     "why": {
+      "en": "This strike directly targets Russia's industrial capacity to replenish its long-range precision munition inventory. Disrupting the production of Kh-69 missiles is particularly significant as they represent a newer, more difficult-to-intercept threat to Ukrainian air defenses.",
+      "he": "תקיפה זו פוגעת ישירות ביכולת התעשייתית של רוסיה לחדש את מלאי החימוש המדויק ארוך הטווח שלה. שיבוש ייצור טילי ה-Kh-69 משמעותי במיוחד, שכן הם מייצגים איום חדיש וקשה יותר ליירוט עבור מערכות ההגנה האווירית של אוקראינה."
+     },
+     "israel": {
+      "en": "The degradation of Russian missile production is monitored by Israel due to the technological exchange between Russia and Iran. Furthermore, the operational success of long-range strikes against hardened industrial targets provides relevant data for IDF strategic planning regarding adversary missile manufacturing hubs.",
+      "he": "הפגיעה בייצור הטילים הרוסי מנוטרת על ידי ישראל בשל חילופי הטכנולוגיה בין רוסיה לאיראן. יתרה מכך, ההצלחה המבצעית של תקיפות ארוכות טווח נגד מטרות תעשייתיות מבוצרות מספקת נתונים רלוונטיים לתכנון האסטרטגי של צה״ל בנוגע למוקדי ייצור טילים של האויב."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/ukrainian-missiles-strike-smolensk-aviation-plant-producing-kh-101-and-kh-59-missiles"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/wkx558kftGwlROz6/i/1200x675/p/1/1f/fe6cec6665436545d92e24070835f1f1.jpeg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 55.6813,
+      "lng": 37.4928,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1800__c1",
+       "name_en": "Cruise Missile Production Facility",
+       "name_he": "Cruise Missile Production Facility (מתקן לייצור טילים)",
+       "manufacturer": "RU",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Target: Smolensk Aviation Plant; Missile Types: Kh-101, Kh-59, Kh-69, Kh-55/555; Aircraft: Su-25; Date: 2026-12-28.",
+       "specs_he": "יעד: מפעל התעופה בסמולנסק; סוגי טילים: Kh-101, Kh-59, Kh-69, Kh-55/555; כלי טיס: Su-25; תאריך: 28.12.2026."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-28-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B2": {
+     "url": "https://s.militarnyi.com/Cith3OJW-83U7ULG/i/1200x675/p/2/40/3153ec538a58d8ac667d7ec82d406402.png",
+     "outlet": "Militarnyi",
+     "caption_en": "Lithuania Tests Its Own Shahed-Type Drone",
+     "caption_he": "ליטא בחנה את ה-Nocturn NO-02: כטב״ם תקיפה לטווח של 1,500 ק״מ",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Nocturn NO-02 strike UAV mounted on a vehicle",
+     "context_reason": "The image shows the specific drone system described in the article during a test or transport phase.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-28-1800/B2.jpg"
+    },
+    "C1": {
+     "url": "https://s.militarnyi.com/wkx558kftGwlROz6/i/1200x675/p/1/1f/fe6cec6665436545d92e24070835f1f1.jpeg",
+     "outlet": "Militarnyi",
+     "caption_en": "Ukrainian Missiles Strike Smolensk Aviation Plant Producing Kh-101 and Kh-59 Missiles",
+     "caption_he": "תקיפת טילים אוקראינית נגד מפעל אסטרטגי לייצור טילי שיוט בסמולנסק",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Nighttime fire at an industrial facility",
+     "context_reason": "The image depicts a large fire at an industrial site, which directly corresponds to the reported strike on the Smolensk Aviation Plant.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-28-1800/C1.jpg"
+    }
+   }
+  },
   "2026-12-28-1400": {
    "date": "2026-12-28",
    "slot": "1400",
@@ -17732,7 +18023,7 @@ window.DEFENSE_BRIEF_FEED = {
      "figs": {
       "en": "F-35 Lightning II platform; Targets: Havana Naval Shipyard; Command: SOUTHCOM.",
       "he": "פלטפורמה: F-35 לייטנינג 2; מטרות: מספנת הוואנה; פיקוד: SOUTHCOM.",
-      "val": "None",
+      "val": "None disclosed",
       "buyer": "US Government",
       "seller": "Lockheed Martin (Manufacturer)",
       "item": "F-35 Lightning II Strike Mission"
@@ -17757,6 +18048,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+      },
+      {
+       "t": "Inside Defense",
+       "u": "https://insidedefense.com/insider/f-35s-strike-cuban-military-facilities-democrats-condemn-trump-over-war-powers"
       }
      ],
      "note": {
@@ -17783,6 +18078,28 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "הפנטגון אישר רשמית כי מטוסי חמקן מסוג F-35 לייטנינג 2 הם הכלים ששימשו את פיקוד הדרום של ארה״ב לביצוע התקיפות."
       }
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-28-1800"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "Secretary of War Pete Hegseth identified F-35 Lightning II jets as the aircraft used by SOUTHCOM to destroy Cuban drone and missile facilities.",
+      "U.S. Secretary of Defense Pete Hegseth identified F-35 fighter jets as the platform used in the overnight strikes against Cuban drone and missile facilities in Havana.",
+      "The F-35s utilized stand-off munitions to target the La Habana Naval Shipyard. The operation, led by U.S. Southern Command, targeted facilities allegedly used for assembling and testing amphibious and aerial attack drones. While the specific F-35 variant (A, B"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Pentagon Confirms F-35 Stealth Jets Conducted Precision Strikes in Cuba",
+        "he": "הפנטגון מאשר: מטוסי חמקן F-35 ביצעו את התקיפות המדויקות בקובה"
+       },
+       "t": "Inside Defense",
+       "edition": "2026-12-28-1800"
+      }
+     ],
      "geo": {
       "lat": 38.9316,
       "lng": -76.947,
@@ -23442,7 +23759,7 @@ window.DEFENSE_BRIEF_FEED = {
      "figs": {
       "en": "Quantity: 96 fighters; Location: Hyderabad, India",
       "he": "כמות: 96 מטוסי קרב; מיקום: היידראבאד, הודו",
-      "val": null,
+      "val": "None disclosed",
       "buyer": "Indian Air Force",
       "seller": "Dassault Aviation / Indian Partners",
       "item": "Rafale Multirole Fighter"
@@ -23459,6 +23776,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Indian Defence News",
        "u": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html"
+      },
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/28/india-114-rafale-order-march-2027"
       }
      ],
      "note": {
@@ -23466,6 +23787,28 @@ window.DEFENSE_BRIEF_FEED = {
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_url": "",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-28-1800"
+     ],
+     "_all_countries": [
+      "in"
+     ],
+     "_merged_facts": [
+      "India and France are finalizing a deal for 96 Rafale fighters to be manufactured domestically in Hyderabad under the 'Make in India' initiative.",
+      "India and France have concluded industrial negotiations for 114 Rafale fighters, with 96 aircraft to be manufactured locally in India by Dassault and Tata.",
+      "The acquisition follows the Acceptance of Necessity granted in February 2026 under the Multi-Role Fighter Aircraft (MRFA) program. A Dassault Aviation team is scheduled to visit India in January 2027 to finalize remaining contractual details before presenting "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "India Finalizes 114 Rafale Fighter Deal for March 2027 Signing",
+        "he": "הודו השלימה את המשא ומתן לרכישת 114 מטוסי רפאל; החתימה צפויה במרץ 2027"
+       },
+       "t": "Meta-Defense EN",
+       "edition": "2026-12-28-1800"
+      }
+     ],
      "geo": {
       "lat": 28.4637,
       "lng": 77.1143,
@@ -24167,6 +24510,21 @@ window.DEFENSE_BRIEF_FEED = {
      "context_reason": "The image directly illustrates the subject of the article by featuring the AMCA fighter jet and a jet engine alongside the logos of the two companies involved in the partnership.",
      "dimensions": "739x415",
      "local_src": "img/2026-12-26-1000/B4.jpg"
+    },
+    "B2": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2024/07/Rafale-inde.jpeg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "With negotiations complete, India's 114 Rafale fighters are expected to be ordered in March 2027",
+     "caption_he": "הודו השלימה את המשא ומתן לרכישת 114 מטוסי רפאל; החתימה צפויה במרץ 2027",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "with negotiations complete, india's 114 rafale fighters are expected to be ordered in march 2027",
+     "context_reason": "Article photo matched keywords: india, march, 114, fighter",
+     "dimensions": "1280x720",
+     "local_src": "img/2026-12-26-1000/B2.jpg"
     }
    }
   },
