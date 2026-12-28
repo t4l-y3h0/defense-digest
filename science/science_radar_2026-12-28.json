@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:24:19Z",
+  "model": "gemini-3-flash-preview",
+  "stats": {
+    "sources_ok": 62,
+    "sources_total": 74,
+    "raw_leads": 253,
+    "skipped_already_covered": 50,
+    "selected_leads": 125,
+    "items_published": 8,
+    "photos_verified": 5,
+    "urls_dropped": 6,
+    "share_previews": 8
+  },
+  "summary": {
+    "he": "סקירת היום מתמקדת בפריצות דרך בתזמון אופטי למערכי מופע, חישוב קוונטי מבוסס סיבים ושיטות חדשות להסוואה אקוסטית תת-ימית. טכנולוגיות אלו מקדמות משמעותית את יכולות הל״א, הניווט בסביבה רועשת והגילוי מרחוק. הסקירה מתמקדת בפריצות דרך באוטונומיה קצה לרחפנים זעירים, חומרים כיראליים לבקרת גלים במבנים היפרסוניים, ושיטות חישוב רקורסיביות לאופטימיזציית מסלול בזמן אמת. פיתוחים אלו מאפשרים שרידות גבוהה יותר של פלטפורמות אוויריות ודיוק משופר בחימוש מונחה.",
+    "en": "Today's review highlights breakthroughs in optical timing for phased arrays, fiber-based quantum networking, and novel methods for subsea acoustic stealth. These advancements significantly enhance EW capabilities, navigation in contested environments, and remote sensing fidelity. This review highlights breakthroughs in edge autonomy for micro-UAVs, chiral materials for wave control in hypersonic structures, and recursive computational methods for real-time trajectory optimization. These advancements enable higher survivability for aerial platforms and enhanced precision for guided munitions."
+  },
+  "pillars": {
+    "photonics_laser": {
+      "emoji": "⚡",
+      "he": "לייזר ופוטוניקה",
+      "en": "Lasers & Photonics"
+    },
+    "quantum_pnt": {
+      "emoji": "🧭",
+      "he": "ניווט ללא GPS, קוונטום ו-IMU",
+      "en": "GPS-Denied PNT, Quantum & IMU"
+    },
+    "materials_hypersonic": {
+      "emoji": "🔥",
+      "he": "מבנים תעופתיים וחומרים",
+      "en": "Aerospace Structures & Materials"
+    },
+    "semiconductors_radar": {
+      "emoji": "📡",
+      "he": "שבבים ומכ״ם",
+      "en": "Semiconductors & Radar"
+    },
+    "neuromorphic_autonomy": {
+      "emoji": "🤖",
+      "he": "AI ואוטונומיה",
+      "en": "Neuromorphic AI & Autonomy"
+    },
+    "power_propulsion": {
+      "emoji": "🚀",
+      "he": "הנעה מתקדמת ואנרגיה",
+      "en": "Advanced Propulsion & Power"
+    },
+    "subsea_maritime": {
+      "emoji": "🌊",
+      "he": "תת-ימי, סונאר וים",
+      "en": "Subsea Acoustics & Maritime"
+    },
+    "energetics_mfg": {
+      "emoji": "💥",
+      "he": "אנרגטיקה וייצור 3D זול",
+      "en": "Energetics & Low-Cost 3D Mfg"
+    },
+    "hpm_stealth": {
+      "emoji": "🛡️",
+      "he": "HPM, מטא-חומרים וחמקנות",
+      "en": "HPM, Metamaterials & Stealth"
+    },
+    "seekers_targeting": {
+      "emoji": "🎯",
+      "he": "ראשי ביות (Seekers)",
+      "en": "RF/IIR/Dual-Mode Seekers"
+    },
+    "aero_concepts_flow": {
+      "emoji": "✈️",
+      "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+      "en": "Aerodynamics & Aero Concepts"
+    },
+    "trajectory_guidance": {
+      "emoji": "📐",
+      "he": "תכנון מסלולים והנחיה",
+      "en": "Optimal Trajectory & Guidance"
+    }
+  },
+  "items": [
+    {
+      "id": "S1",
+      "pillar": "subsea_maritime",
+      "domains": [
+        "naval"
+      ],
+      "trl": "TRL 4",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "arXiv Subsea Acoustics & Maritime Autonomy",
+      "url": "https://arxiv.org/abs/2612.31029v1",
+      "h": {
+        "he": "פרוטוקול בקרה ובנצ'מרק לאימות איכון אקוסטי תת-ימי מבוסס למידה",
+        "en": "Control Protocol and Benchmarks for Learned Underwater Acoustic Localization"
+      },
+      "discovery": {
+        "he": "שיטה להבחנה בין מודלים שלומדים איכון אקוסטי אמיתי לבין מודלים המנצלים 'קיצורי דרך' בנתוני האימון (כמו זיהוי מסלולים מוכרים).",
+        "en": "A method to distinguish between models that perform true acoustic localization and those that exploit 'shortcuts' in training data (like recognizing known trajectories)."
+      },
+      "defense_app": {
+        "he": "הבטחת האמינות של מערכות ASW (לוחמה נגד צוללות) מבוססות בינה מלאכותית וניווט אוטונומי של כטב״מים תת-ימיים בסביבות אקוסטיות מורכבות.",
+        "en": "Ensures the reliability of AI-driven ASW systems and autonomous UUV navigation in complex acoustic environments."
+      },
+      "israel": {
+        "he": "חיוני למערכות ההגנה על המים הכלכליים והאסדות הדורשות זיהוי מטרות תת-ימיות אמין.",
+        "en": "Essential for defense systems protecting EEZ and offshore rigs requiring reliable subsea target identification."
+      },
+      "photo_local": "img/2026-12-28-science/S1.jpg",
+      "photo_url": "https://arxiv.org/html/2612.31029v1/fig_regions.png",
+      "photo_credit_en": "Figure / Photo: arXiv Subsea Acoustics & Maritime Autonomy",
+      "photo_credit_he": "איור / תמונה: arXiv Subsea Acoustics & Maritime Autonomy"
+    },
+    {
+      "id": "S2",
+      "pillar": "hpm_stealth",
+      "domains": [
+        "air",
+        "aerial"
+      ],
+      "trl": "TRL 3",
+      "horizon": {
+        "he": "4–6 שנים",
+        "en": "4-6 yrs"
+      },
+      "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
+      "url": "https://arxiv.org/abs/2612.38159v1",
+      "h": {
+        "he": "תכנון הפוך של משטחי-מטא דו-ממדיים למיתוג אלומות בשליטה תרמית",
+        "en": "Inverse Design of 2D Beam-Switching Metasurfaces under Global Control"
+      },
+      "discovery": {
+        "he": "משטחי-מטא המסוגלים למתג אלומות ב-2D באמצעות מתח שער גלובלי יחיד, תוך שימוש בתכנון הפוך לייעול השליטה התרמו-אופטית.",
+        "en": "Metasurfaces capable of 2D beam switching using a single global gate voltage, leveraging inverse design to optimize thermo-optic control."
+      },
+      "defense_app": {
+        "he": "מערכות LiDAR ותקשורת אופטית במרחב חופשי (FSOC) בעלות משקל וצריכת אנרגיה נמוכים (Low-SWaP) ללא צורך במערכי אלקטרודות מורכבים.",
+        "en": "Low-SWaP LiDAR and Free-Space Optical Communication (FSOC) systems without the need for complex, independently addressed electrode arrays."
+      },
+      "israel": {
+        "he": "רלוונטי למערכות הנחיית לייזר ותקשורת חסינה בין כטב״מים.",
+        "en": "Relevant for laser guidance systems and jam-resistant communication between UAVs."
+      },
+      "photo_local": ""
+    },
+    {
+      "id": "S3",
+      "pillar": "quantum_pnt",
+      "domains": [
+        "aerial"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "8–12 שנים",
+        "en": "8-12 yrs"
+      },
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+      "h": {
+        "he": "ממשק קוונטי המחבר מעל 100 אטומים לסיב אופטי יחיד",
+        "en": "Quantum Interface Linking 100+ Atoms to a Single Optical Fiber"
+      },
+      "discovery": {
+        "he": "פיתוח ממשק המצמד מעל 100 אטומי צזיום הניתנים למען בנפרד לסיב אופטי ננומטרי, תוך הארכת זמן הלכידה פי 10.",
+        "en": "Development of an interface coupling over 100 individually addressable cesium atoms to a single optical nanofiber, increasing trapping times tenfold."
+      },
+      "defense_app": {
+        "he": "תשתית לרשתות קוונטיות מבוזרות, המאפשרות מחשוב קוונטי מוטס וחיישנים קוונטיים מרושתים לניווט ללא GPS.",
+        "en": "Infrastructure for distributed quantum networks, enabling airborne quantum computing and networked quantum sensors for GPS-denied navigation."
+      },
+      "israel": {
+        "he": "בסיס מדעי קריטי למאמצי המרכז למדע וטכנולוגיה קוונטית במופא״ת.",
+        "en": "Critical scientific foundation for the efforts of the Quantum Science and Technology Center at DDR&D (Mapat)."
+      },
+      "photo_local": "img/2026-12-28-science/S3.jpg",
+      "photo_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Infographic-scaled-1-1024x576.jpg",
+      "photo_credit_en": "Figure / Photo: The Quantum Insider",
+      "photo_credit_he": "איור / תמונה: The Quantum Insider"
+    },
+    {
+      "id": "S4",
+      "pillar": "seekers_targeting",
+      "domains": [
+        "strike",
+        "aerial"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "arXiv Computer Vision (SAR/ATR/IR)",
+      "url": "https://arxiv.org/abs/2612.32626v1",
+      "h": {
+        "he": "HyperSense-GS: שחזור סצנה היפר-ספקטרלית מודע-חיישן",
+        "en": "HyperSense-GS: Sensor-Aware Hyperspectral Scene Synthesis"
+      },
+      "discovery": {
+        "he": "מסגרת המשלבת Gaussian Splatting עם מודל למידה של תגובת המצלמה להפרדת ארטיפקטים של המדידה מחתימות ספקטרליות אמיתיות.",
+        "en": "A framework combining Gaussian Splatting with a learned camera response model to distinguish measurement artifacts from true spectral signatures."
+      },
+      "defense_app": {
+        "he": "שיפור דרמטי בזיהוי מטרות (ATR) עבור ראשים בייתיים היפר-ספקטרליים בתנאי תאורה ואטמוספירה משתנים.",
+        "en": "Dramatic improvement in Automatic Target Recognition (ATR) for hyperspectral seekers under varying lighting and atmospheric conditions."
+      },
+      "israel": {
+        "he": "רלוונטי מאוד לשיפור יכולות ההנחיה של טילי 'ספייק' ומערכות תצפית אוויריות.",
+        "en": "Highly relevant for enhancing the guidance capabilities of Spike missiles and aerial observation systems."
+      },
+      "photo_local": "img/2026-12-28-science/S4.jpg",
+      "photo_url": "https://arxiv.org/html/2612.32626v1/fig/overview_v3/train_views.png",
+      "photo_credit_en": "Figure / Photo: arXiv Computer Vision (SAR/ATR/IR)",
+      "photo_credit_he": "איור / תמונה: arXiv Computer Vision (SAR/ATR/IR)"
+    },
+    {
+      "id": "S5",
+      "pillar": "materials_hypersonic",
+      "domains": [
+        "air",
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "5–8 שנים",
+        "en": "5-8 yrs"
+      },
+      "source": "arXiv Hypersonic Materials",
+      "url": "https://arxiv.org/abs/2612.29094v1",
+      "h": {
+        "he": "תיאוריה מיקרומורפית לבקרת גלים במבנים כיראליים היפרסוניים",
+        "en": "Micromorphic Theory for Wave Propagation in Chiral Beams"
+      },
+      "discovery": {
+        "he": "פיתוח מסגרת רציפה מסדר גבוה לחיזוי התפשטות גלים אלסטיים במבנים בעלי מיקרו-סטרוקטורה גרנולרית כיראלית, המאפשרת שליטה בתדרים ושיכוך רעידות.",
+        "en": "Development of a higher-order continuum framework to predict elastic wave propagation in chiral granular microstructures, enabling frequency control and vibration damping."
+      },
+      "defense_app": {
+        "he": "שיפור השרידות המבנית של טילים היפרסוניים ומטוסי קרב על ידי הפחתת עייפות חומרים הנגרמת מרעידות אקוסטיות ואווירודינמיות קיצוניות.",
+        "en": "Improves structural survivability of hypersonic missiles and fighter jets by mitigating material fatigue caused by extreme acoustic and aerodynamic vibrations."
+      },
+      "israel": {
+        "he": "רלוונטי לפיתוח מיירטים מהירים ומבנים תעופתיים מתקדמים העומדים בעומסים דינמיים גבוהים.",
+        "en": "Relevant for developing high-speed interceptors and advanced aerospace structures subject to high dynamic loads."
+      },
+      "photo_local": ""
+    },
+    {
+      "id": "S6",
+      "pillar": "power_propulsion",
+      "domains": [
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "4–6 שנים",
+        "en": "4-6 yrs"
+      },
+      "source": "arXiv Fluid Dynamics",
+      "url": "https://arxiv.org/abs/2612.26492v1",
+      "h": {
+        "he": "SootViz: מדידה סטטיסטית של תאי דטונציה לאופטימיזציית מנועים",
+        "en": "SootViz: Statistical Measurement of Detonation Cells for Engine Optimization"
+      },
+      "discovery": {
+        "he": "הוכחה כי גודל תא הדטונציה הוא התפלגות סטטיסטית ולא ערך יחיד, ופיתוח כלי קוד פתוח (SootViz) לניתוח מדויק של רשמי פיח מניסויי פיצוץ.",
+        "en": "Demonstrated that detonation cell size is a statistical distribution rather than a single value, and developed an open-source tool (SootViz) for precise analysis of soot-foil records from blast experiments."
+      },
+      "defense_app": {
+        "he": "מפתח קריטי לתכנון מנועי דטונציה מסתובבת (RDE) יציבים ויעילים יותר עבור טילים ארוכי טווח וחימוש היפרסוני.",
+        "en": "A critical enabler for designing more stable and efficient Rotating Detonation Engines (RDE) for long-range missiles and hypersonic munitions."
+      },
+      "israel": {
+        "he": "תורם ישירות למחקר ופיתוח של הנעה רקטית וסילונית מתקדמת במעבדות ההנעה הלאומיות.",
+        "en": "Directly contributes to R&D of advanced rocket and jet propulsion in national propulsion laboratories."
+      },
+      "photo_local": "img/2026-12-28-science/S6.jpg",
+      "photo_url": "https://arxiv.org/html/2612.26492v1/fig_steps_synth.png",
+      "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+      "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+    },
+    {
+      "id": "S7",
+      "pillar": "aero_concepts_flow",
+      "domains": [
+        "strike"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "5–7 שנים",
+        "en": "5-7 yrs"
+      },
+      "source": "arXiv Fluid Dynamics",
+      "url": "https://arxiv.org/abs/2612.19447v2",
+      "h": {
+        "he": "טיפול בקרן-קרה (Cold-beam) בגלי הלם חזקים לסימולציות היפרסוניות",
+        "en": "Cold-beam Treatment of Strong Shock Waves in Boltzmann Solvers"
+      },
+      "discovery": {
+        "he": "שיטה חישובית חדשה לפתרון משוואת בולצמן המפרידה בין אוכלוסיות חלקיקים קרות וחמות בגלי הלם חזקים, מה שמפחית את המשאבים החישובים הנדרשים בשיעור ניכר.",
+        "en": "A new computational method for solving the Boltzmann equation that separates cold and hot particle populations in strong shock waves, significantly reducing required computational resources."
+      },
+      "defense_app": {
+        "he": "מאפשר סימולציות מדויקות ומהירות יותר של זרימה סביב כלי רכב היפרסוניים בשכבות האטמוספירה העליונות, היכן ששיטות רציפות קלאסיות נכשלות.",
+        "en": "Enables more accurate and faster simulations of flow around hypersonic vehicles in the upper atmosphere, where classical continuum methods fail."
+      },
+      "israel": {
+        "he": "חיוני לתכנון אווירודינמי של מיירטים אקסו-אטמוספריים ומערכות חדירה.",
+        "en": "Essential for the aerodynamic design of exo-atmospheric interceptors and re-entry systems."
+      },
+      "photo_local": "img/2026-12-28-science/S7.jpg",
+      "photo_url": "https://arxiv.org/html/2612.19447v2/fig_schematic.png",
+      "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+      "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+    },
+    {
+      "id": "S8",
+      "pillar": "trajectory_guidance",
+      "domains": [
+        "strike",
+        "aerial"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "2–4 שנים",
+        "en": "2-4 yrs"
+      },
+      "source": "arXiv Optimal Trajectory",
+      "url": "https://arxiv.org/abs/2612.17758v1",
+      "h": {
+        "he": "נגזרות דינמיקה מסדר שני: אלגוריתם רקורסיבי לאופטימיזציית מסלול",
+        "en": "Second-Order Dynamics Derivatives: Recursive Method for Trajectory Optimization"
+      },
+      "discovery": {
+        "he": "אלגוריתם רקורסיבי יעיל לחישוב מכפלות וקטור-טנזור של נגזרות דינמיקה מסדר שני עבור גופים קשיחים מפרקיים, המאפשר אופטימיזציה מהירה תחת אילוצים.",
+        "en": "An efficient recursive algorithm for computing vector-tensor products of second-order dynamics derivatives for articulated rigid bodies, enabling fast optimization under constraints."
+      },
+      "defense_app": {
+        "he": "שיפור יכולת התמרון בזמן אמת של פלטפורמות מורכבות (כמו כטב״מים עם זרועות או טילים בעלי משטחי היגוי מרובים) ודיוק פגיעה במטרות מתמרנות.",
+        "en": "Improves real-time maneuverability of complex platforms (like UAVs with manipulators or missiles with multiple control surfaces) and hit precision against maneuvering targets."
+      },
+      "israel": {
+        "he": "יכול לשפר את אלגוריתמי ההנחיה והבקרה במערכות טילים טקטיות ובכטב״מים תוקפים.",
+        "en": "Can enhance guidance and control algorithms in tactical missile systems and strike UAVs."
+      },
+      "photo_local": ""
+    }
+  ]
+}
