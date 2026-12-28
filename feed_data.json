@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-28-1000",
+ "updated_at": "2026-12-28-1400",
  "dates": [
+  "2026-12-28-1400",
   "2026-12-28-1000",
   "2026-12-28-0600",
   "2026-12-27-2200",
@@ -17590,6 +17591,632 @@
   }
  ],
  "digests": {
+  "2026-12-28-1400": {
+   "date": "2026-12-28",
+   "slot": "1400",
+   "wstart": "2026-12-28T08:03:00Z",
+   "wend": "2026-12-28T12:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "South Korea expands its directed-energy umbrella with a $124M follow-on production contract for Hanwha's Cheongwang laser air defense system.",
+      "U.S. Southern Command confirms F-35 Lightning II stealth fighters conducted the unprecedented precision strikes against Cuban drone and missile facilities in Havana.",
+      "The Pentagon awards Aurelius Systems a $1M contract to advance the Archimedes high-energy laser as part of a broader surge in operational C-UAS directed-energy fielding.",
+      "U.S. Southern Command expanded details on the Havana strike, confirming F-35 jets destroyed four warehouse units housing Cuban drone and missile assets.",
+      "Turkey successfully conducted a salvo test of the Tayfun Block-2 and completed testing of the Block-3 ship-hunting ballistic missile variant."
+     ],
+     "he": [
+      "דרום קוריאה מרחיבה את מערך הגנת הלייזר שלה עם חוזה ייצור המשך בשווי 124 מיליון דולר למערכת ה-Cheongwang של חברת Hanwha.",
+      "פיקוד הדרום של ארה״ב מאשר כי מטוסי חמקן מסוג F-35 לייטנינג 2 ביצעו את תקיפות הדיוק חסרות התקדים נגד תשתיות כטב״מים וטילים של קובה בהוואנה.",
+      "הפנטגון העניק לחברת Aurelius Systems חוזה בשווי מיליון דולר לקידום לייזר ה-Archimedes, כחלק ממאמץ רחב להצבת מערכות אנרגיה מכוונת מבצעיות להגנה נגד כטב״מים.",
+      "פיקוד הדרום של ארה״ב חשף פרטים נוספים על התקיפה בהוואנה, ואישר כי מטוסי F-35 השמידו ארבעה מחסנים שהכילו מערכי כטב״מים וטילים קובניים.",
+      "טורקיה ביצעה בהצלחה מטח ניסוי של הטיל הבליסטי ״טייפון״ (Tayfun) בגרסת בלוק 2, והשלימה את בחינת גרסת בלוק 3 של הטיל הבליסטי נגד ספינות."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "South Korea Orders Additional Cheongwang Laser Weapons in $124M Deal",
+      "he": "דרום קוריאה הזמינה מערכות לייזר נוספות מסוג Cheongwang בעסקה בשווי 124 מיליון דולר"
+     },
+     "s": {
+      "en": "Hanwha Systems secured a 165.3 billion won ($124M) follow-on contract from DAPA for the Laser Air Defense Weapon Block-I.",
+      "he": "חברת Hanwha Systems זכתה בחוזה המשך ממינהל הרכש הביטחוני (DAPA) בשווי 165.3 מיליארד וון לייצור מערכות לייזר להגנה אווירית (בלוק-1)."
+     },
+     "what": {
+      "en": "The contract covers the production of additional Cheongwang (Laser Air Defense Weapon Block-I) units, designed to neutralize small drones and unmanned aircraft. The system, which has been operationally deployed since 2024, utilizes a fiber laser to destroy targets at a cost of approximately $1.50 (2,000 won) per shot. The new units are scheduled for delivery to the South Korean military by the end of 2029. Hanwha claims the system is the world's first laser weapon to reach operational status.",
+      "he": "החוזה כולל ייצור יחידות נוספות של מערכת ה-Cheongwang (בלוק-1), המיועדת לנטרול כטב״מים קטנים וכלי טיס בלתי מאוישים. המערכת, שנמצאת בשימוש מבצעי מאז 2024, עושה שימוש בלייזר סיב להשמדת מטרות בעלות של כ-1.5 דולר (2,000 וון) לירייה. היחידות החדשות מיועדות למסירה לצבא דרום קוריאה עד סוף שנת 2029. חברת Hanwha טוענת כי זוהי מערכת הלייזר הראשונה בעולם שהגיעה לכשירות מבצעית מלאה (FOC)."
+     },
+     "figs": {
+      "en": "USD 124M (165.3B KRW) contract value; Delivery by end of 2029; $1.50 per shot cost.",
+      "he": "שווי חוזה: 124 מיליון דולר (165.3 מיליארד וון); אספקה עד סוף 2029; עלות של 1.5 דולר לירייה.",
+      "val": "124000000",
+      "buyer": "South Korea DAPA",
+      "seller": "Hanwha Systems",
+      "item": "Cheongwang Laser Air Defense Weapon Block-I"
+     },
+     "why": {
+      "en": "Solidifies South Korea's lead in operational directed-energy weapons, providing a high-capacity, low-cost solution to the growing North Korean drone threat.",
+      "he": "המהלך מבסס את ההובלה של דרום קוריאה בתחום נשק האנרגיה המכוונת המבצעי, ומספק פתרון בעל קיבולת גבוהה ועלות נמוכה לאיום הכטב״מים הגובר מצד צפון קוריאה."
+     },
+     "israel": {
+      "en": "Direct technological peer to Israel's Rafael Iron Beam; highlights the global shift toward laser-based C-UAS solutions with minimal cost-per-interception.",
+      "he": "מדובר במקבילה טכנולוגית ישירה למערכת ״מגן אור״ (Iron Beam) של רפאל; המהלך מדגיש את המגמה העולמית למעבר לפתרונות הגנה נגד כטב״מים מבוססי לייזר בעלות מזערית לכל יירוט."
+     },
+     "src": [
+      {
+       "t": "Joint-Forces",
+       "u": "https://www.joint-forces.com/defence-equipment-news/96434-hanwha-cheongwang-laser-weapon-production-contract"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.joint-forces.com/wp-content/uploads/2026/12/Hanwha-Cheongwang-Laser-1.jpg",
+     "photo_outlet": "Joint-Forces",
+     "update_of": {
+      "edition": "2026-11-02",
+      "id": "A9",
+      "uid": "2026-11-02__A9",
+      "date": "2026-11-02",
+      "h": {
+       "en": "South Korea demonstrates Hanwha Cheongwang mobile laser ($1.50/shot) as India's DRDO floats airborne laser tenders",
+       "he": "דרום קוריאה הדגימה מערכת לייזר ניידת Cheongwang של האנווה (כ-1.5 דולר לירייה) בעוד DRDO ההודית מפרסמת מכרזי לייזר מוטס"
+      },
+      "prev_summary": {
+       "en": "South Korea demonstrated the Hanwha Cheongwang mobile laser system while India explored airborne laser tenders.",
+       "he": "דרום קוריאה הציגה את מערכת הלייזר הניידת ״צ'אונגוואנג״, בעוד הודו בוחנת מכרזים למערכות לייזר מוטסות."
+      },
+      "new_info": {
+       "en": "Hanwha Systems secured a $124 million follow-on contract from DAPA for the production of the Laser Air Defense Weapon Block-I.",
+       "he": "חברת האנווה סיסטמס זכתה בחוזה המשך בשווי 124 מיליון דולר ממנהל הרכש הביטחוני הקוריאני (DAPA) לייצור מערכת הגנה אווירית בלייזר מדגם Block-I."
+      }
+     },
+     "geo": {
+      "lat": 37.3457,
+      "lng": 127.0321,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1400__a1",
+       "name_en": "Cheongwang Laser Air Defense Weapon Block-I",
+       "name_he": "Cheongwang Laser Air Defense Weapon Block-I (הגנה אווירית)",
+       "manufacturer": "Hanwha Systems",
+       "country": "KR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "USD 124M (165.3B KRW) contract value; Delivery by end of 2029; $1.50 per shot cost.",
+       "specs_he": "שווי חוזה: 124 מיליון דולר (165.3 מיליארד וון); אספקה עד סוף 2029; עלות של 1.5 דולר לירייה."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "U.S. Confirms F-35 Stealth Fighters Conducted Cuba Precision Strikes",
+      "he": "ארה״ב מאשרת: מטוסי חמקן F-35 ביצעו את תקיפות הדיוק בקובה"
+     },
+     "s": {
+      "en": "Secretary of War Pete Hegseth identified F-35 Lightning II jets as the aircraft used by SOUTHCOM to destroy Cuban drone and missile facilities.",
+      "he": "מזכיר המלחמה פיט הגסת' זיהה את מטוסי ה-F-35 לייטנינג 2 ככלי הטיס ששימשו את פיקוד הדרום (SOUTHCOM) להשמדת מתקני הכטב״מים והטילים בקובה."
+     },
+     "what": {
+      "en": "The overnight strikes targeted a naval shipyard in Havana identified as a hub for assembling and stockpiling offensive unmanned aerial and maritime vehicles. Secretary Hegseth stated the operation was led by U.S. Southern Command (SOUTHCOM) and utilized F-35 aircraft to ensure precision and stealth. The strikes were ordered to neutralize a growing threat of Cuban-assembled strike drones within reach of the U.S. coast. President Trump characterized the mission as limited to Cuba's offensive drone and missile programs.",
+      "he": "התקיפות הליליות כוונו נגד מספנה צבאית בהוואנה שזוהתה כמרכז להרכבה ואחסון של כלי טיס וכלי שיט בלתי מאוישים התקפיים. המזכיר הגסת' ציין כי המבצע הובל על ידי פיקוד הדרום (SOUTHCOM) ועשה שימוש במטוסי F-35 כדי להבטיח דיוק וחמקנות. התקיפות בוצעו כדי לנטרל איום גובר של כטב״מי תקיפה המורכבים בקובה בטווח הגעה לחופי ארה״ב. הנשיא טראמפ הגדיר את המשימה כמוגבלת לתוכניות הכטב״מים והטילים ההתקפיות של קובה."
+     },
+     "figs": {
+      "en": "F-35 Lightning II platform; Targets: Havana Naval Shipyard; Command: SOUTHCOM.",
+      "he": "פלטפורמה: F-35 לייטנינג 2; מטרות: מספנת הוואנה; פיקוד: SOUTHCOM.",
+      "val": "None",
+      "buyer": "US Government",
+      "seller": "Lockheed Martin (Manufacturer)",
+      "item": "F-35 Lightning II Strike Mission"
+     },
+     "why": {
+      "en": "Marks a significant operational use of the F-35 in a high-stakes regional strike, signaling zero tolerance for adversary drone proliferation in the Caribbean.",
+      "he": "מסמן שימוש מבצעי משמעותי ב-F-35 בתקיפה אזורית בעלת סיכון גבוה, ומאותת על אפס סובלנות להפצת כטב״מים של יריבים במרחב הקריבי."
+     },
+     "israel": {
+      "en": "Validates the F-35's role in precision strikes against drone infrastructure, a core mission profile for the IAF's 'Adir' fleet against regional threats.",
+      "he": "מתקף את תפקידו של ה-F-35 בתקיפות דיוק נגד תשתיות כטב״מים, פרופיל משימה מרכזי עבור מערך ה״אדיר״ של חיל האוויר נגד איומים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/geopolitics/secretary-hegseth-details-f-35-strikes-on-cuba"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-launches-precision-strikes-against-military-targets-in-havana-with-f-35-lightning-ii-stealth-fighters"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2021/05/23/1200xpx/2017/11/09/originals/3BMkNyiChyK4DT8Worch9lIfLtrth719NuesVFtb.3cvf.jpg",
+     "photo_outlet": "Defence24 EN",
+     "update_of": {
+      "edition": "2026-12-28-1000",
+      "id": "C1",
+      "uid": "2026-12-28-1000__C1",
+      "date": "2026-12-28",
+      "h": {
+       "en": "U.S. Conducts Precision Strikes Against Cuban Naval Shipyard and Drone Facilities",
+       "he": "ארה״ב ביצעה תקיפות מדויקות נגד מספנה צבאית ומתקני כטב״מים בקובה"
+      },
+      "prev_summary": {
+       "en": "U.S. forces conducted precision strikes against a military facility and naval shipyard in Havana linked to drone and missile programs.",
+       "he": "כוחות ארה״ב ביצעו תקיפות מדויקות נגד מתקן צבאי ומספנה בהוואנה, המקושרים לתוכניות כטב״מים וטילים."
+      },
+      "new_info": {
+       "en": "The Pentagon officially confirmed that F-35 Lightning II stealth fighters were the aircraft utilized by SOUTHCOM to execute the strikes.",
+       "he": "הפנטגון אישר רשמית כי מטוסי חמקן מסוג F-35 לייטנינג 2 הם הכלים ששימשו את פיקוד הדרום של ארה״ב לביצוע התקיפות."
+      }
+     },
+     "geo": {
+      "lat": 38.9316,
+      "lng": -76.947,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Interception",
+     "typeHe": "יירוט",
+     "h": {
+      "en": "Finnish F/A-18 Confirmed as Platform in Russian Missile Downfall",
+      "he": "אושר: מטוס F/A-18 פיני הוא שהפיל את הטיל הרוסי."
+     },
+     "s": {
+      "en": "Updated reports confirm a Finnish F/A-18 Hornet fighter jet intercepted the Russian Kh-101 cruise missile over central Finland.",
+      "he": "דיווחים מעודכנים מאשרים כי מטוס קרב פיני מסוג F/A-18 הורנט יירט טיל שיוט רוסי מדגם Kh-101 מעל מרכז פינלנד."
+     },
+     "src": [
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/finnish-f-a-18-fighter-shoots-down-unidentified-aircraft-over-central-finland"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "figs": {
+      "en": "Key specifications as reported in cited sources.",
+      "he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+     },
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.aerotime.aero/images/2025/05/Finnish-Hornet-fighter-jet-in-Rovaniemi-airport.jpg",
+     "photo_outlet": "AeroTime",
+     "geo": {
+      "lat": 55.8989,
+      "lng": 37.6363,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1400__b2",
+       "name_en": "Interception",
+       "name_he": "יירוט",
+       "manufacturer": "FI",
+       "country": "FI",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Key specifications as reported in cited sources.",
+       "specs_he": "נתונים טכניים עיקריים כפי שדווחו במקורות המצוטטים."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "JP",
+     "countryHe": "יפן",
+     "type": "Hypersonic Weapons",
+     "typeHe": "נשק היפר-סוני",
+     "h": {
+      "en": "Japan Funds Submarine-Launched Hypersonic Missile Program",
+      "he": "יפן מתקצבת תוכנית לפיתוח טיל היפר-סוני לשיגור מצוללות."
+     },
+     "s": {
+      "en": "Japan has allocated funding to adapt its hypersonic missile program for underwater launch from submarines.",
+      "he": "יפן הקצתה תקציב להתאמת תוכנית הטילים ההיפר-סוניים שלה לשיגור תת-ימי מצוללות."
+     },
+     "what": {
+      "en": "Japan is expanding its hypersonic missile capabilities by funding a program specifically designed for launch from beneath the sea. This move aims to enhance the survivability and standoff range of Japan's strike assets amid regional tensions.",
+      "he": "יפן מרחיבה את יכולות הטילים ההיפר-סוניים שלה באמצעות תקצוב תוכנית המיועדת ספציפית לשיגור מתחת לפני הים. המהלך נועד לשפר את שרידות ויכולת התקיפה ממרחק של יפן לנוכח המתיחות האזורית."
+     },
+     "figs": {
+      "en": "Platform: Submarine-launched; Technology: Hypersonic.",
+      "he": "פלטפורמה: שיגור מצוללת; טכנולוגיה: היפר-סונית.",
+      "val": null,
+      "buyer": "Japan Ministry of Defense",
+      "seller": "N/A",
+      "item": "Submarine-Launched Hypersonic Missile"
+     },
+     "why": {
+      "en": "Strategic shift toward offensive standoff capabilities to counter regional threats from China and North Korea.",
+      "he": "שינוי אסטרטגי לעבר יכולות תקיפה ממרחק (Standoff) כדי להתמודד עם איומים אזוריים מצד סין וצפון קוריאה."
+     },
+     "israel": {
+      "en": "Israel monitors global trends in submarine-launched precision and hypersonic weapons for its own naval strategic depth.",
+      "he": "ישראל עוקבת אחר מגמות עולמיות בנשק היפר-סוני ומדויק המשוגר מצוללות עבור העומק האסטרטגי הימי שלה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/japan-submarine-hypersonic-missile"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-japan-submarine-hypersonic-missile.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 35.4785,
+      "lng": 139.4407,
+      "label_en": "Japan (ATLA / Tokyo)",
+      "label_he": "יפן (ATLA / טוקיו)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1400__c2",
+       "name_en": "Submarine-Launched Hypersonic Missile",
+       "name_he": "Submarine-Launched Hypersonic Missile (נשק היפר-סוני)",
+       "manufacturer": "JP",
+       "country": "JP",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Platform: Submarine-launched; Technology: Hypersonic.",
+       "specs_he": "פלטפורמה: שיגור מצוללת; טכנולוגיה: היפר-סונית."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "Naval Vessel",
+     "typeHe": "כלי שיט",
+     "h": {
+      "en": "UK Investigates Flooding Incident on First Type 26 Frigate HMS Glasgow",
+      "he": "בריטניה חוקרת אירוע הצפה בפריגטה הראשונה מסדרת Type 26, ה-HMS Glasgow."
+     },
+     "s": {
+      "en": "The Royal Navy's first Type 26 anti-submarine frigate took on water overnight at BAE Systems' Scotstoun shipyard; an investigation is underway.",
+      "he": "הפריגטה הראשונה נגד צוללות מסדרת Type 26 של הצי המלכותי הוצפה במהלך הלילה במספנת Scotstoun של חברת BAE Systems; חקירה נפתחה בנושא."
+     },
+     "what": {
+      "en": "HMS Glasgow, currently in the fitting-out phase, experienced water ingress overnight into Saturday at the River Clyde shipyard. BAE Systems and Scottish Fire and Rescue pumped out the water. The Ministry of Defence is investigating the cause, which follows a 2023 incident where cables on the ship were intentionally damaged. HMS Glasgow is the first of eight City-class frigates intended to replace the Type 23 fleet.",
+      "he": "ה-HMS Glasgow, הנמצאת כעת בשלב ההתקנות, חוותה חדירת מים במהלך הלילה שבין שישי לשבת במספנה על נהר הקלייד. חברת BAE Systems ושירותי הכבאות וההצלה הסקוטיים שאבו את המים. משרד ההגנה חוקר את הסיבה, זאת בהמשך לאירוע מ-2023 שבו ניזוקו כבלים בספינה במכוון. ה-HMS Glasgow היא הראשונה מתוך שמונה פריגטות מסדרת City שנועדו להחליף את צי ה-Type 23."
+     },
+     "figs": {
+      "en": "Vessel: HMS Glasgow (Type 26); Shipyard: BAE Systems Scotstoun; Planned Service Entry: 2028.",
+      "he": "כלי שיט: HMS Glasgow (Type 26); מספנה: BAE Systems Scotstoun; כניסה מתוכננת לשירות: 2028.",
+      "val": null,
+      "buyer": "Royal Navy",
+      "seller": "BAE Systems",
+      "item": "Type 26 Frigate"
+     },
+     "why": {
+      "en": "Potential delays to the UK's primary anti-submarine warfare (ASW) modernization program and concerns over shipyard security/safety.",
+      "he": "עיכובים פוטנציאליים בתוכנית המודרניזציה העיקרית של בריטניה ללוחמה נגד צוללות (ASW) וחששות לגבי אבטחה ובטיחות במספנות."
+     },
+     "israel": {
+      "en": "The Type 26 design is a global standard for ASW; technical issues in its lead ship are monitored by naval planners worldwide.",
+      "he": "דגם ה-Type 26 מהווה סטנדרט עולמי לנצ״ל (לוחמה נגד צוללות); תקלות טכניות בספינה הראשונה בסדרה נמצאות תחת מעקב של מתכנני כוח ימי ברחבי העולם."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/uk-hms-glasgow-frigate-flooding"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-hms-glasgow-flooding.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 51.563,
+      "lng": 0.0971,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1400__d1",
+       "name_en": "Type 26 Frigate",
+       "name_he": "Type 26 Frigate (כלי שיט)",
+       "manufacturer": "BAE Systems",
+       "country": "UK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Vessel: HMS Glasgow (Type 26); Shipyard: BAE Systems Scotstoun; Planned Service Entry: 2028.",
+       "specs_he": "כלי שיט: HMS Glasgow (Type 26); מספנה: BAE Systems Scotstoun; כניסה מתוכננת לשירות: 2028."
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PH",
+     "countryHe": "פיליפינים",
+     "type": "Naval Exercise",
+     "typeHe": "תרגיל ימי",
+     "h": {
+      "en": "Philippine Navy Conducts First Contemporary Minelaying Drill off Subic Bay",
+      "he": "הצי הפיליפיני ערך את תרגיל המיקוש הימי המודרני הראשון שלו מול מפרץ סוביק"
+     },
+     "s": {
+      "en": "The Philippine Navy deployed dummy sea mines from BRP Waray during Exercise Pagbubuklod to test archipelagic defense capabilities.",
+      "he": "הצי הפיליפיני פרס מוקשי ים מדומים מהספינה BRP Waray במהלך תרגיל Pagbubuklod, במטרה לבחון יכולות הגנה על ארכיפלג."
+     },
+     "what": {
+      "en": "During Exercise Pagbubuklod, the Philippine Navy conducted its first contemporary foray into minelaying. Dummy mines were deployed from the BRP Waray off Subic Bay, focusing on area denial within strategic archipelagic waterways to counter potential maritime incursions.",
+      "he": "במהלך תרגיל Pagbubuklod, הצי הפיליפיני התנסה לראשונה בעידן המודרני במיקוש ימי. מוקשי דמה נפרסו מהספינה BRP Waray מול מפרץ סוביק, תוך התמקדות במניעת גישה (Area Denial) בנתיבי מים ארכיפלגיים אסטרטגיים כדי לבלום חדירות ימיות פוטנציאליות."
+     },
+     "figs": {
+      "en": "Exercise: Pagbubuklod; Vessel: BRP Waray; Location: Subic Bay.",
+      "he": "תרגיל: Pagbubuklod; כלי שיט: BRP Waray; מיקום: מפרץ סוביק.",
+      "val": null,
+      "buyer": "N/A",
+      "seller": "N/A",
+      "item": "Sea Mine Deployment Drill"
+     },
+     "why": {
+      "en": "Strengthening territorial defense and area denial capabilities in response to regional maritime disputes.",
+      "he": "חיזוק ההגנה הטריטוריאלית ויכולות מניעת הגישה (Area Denial) כמענה לסכסוכים ימיים אזוריים."
+     },
+     "israel": {
+      "en": "Minelaying remains a critical low-cost area denial tool relevant to protecting strategic maritime chokepoints.",
+      "he": "מיקוש ימי נותר כלי קריטי ובעלות נמוכה למניעת גישה, הרלוונטי להגנה על נקודות חנק (Chokepoints) ימיות אסטרטגיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay"
+      },
+      {
+       "t": "X (Naval News)",
+       "u": "https://x.com/navalnewscom/status/2137482024986259752"
+      },
+      {
+       "t": "X (Alex Luck)",
+       "u": "https://x.com/AlexLuck9/status/2137482474741776426"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Aldovino-Mines-2.jpeg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 31.9508,
+      "lng": 34.7225,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-28-1400__d2",
+       "name_en": "Sea Mine Deployment Drill",
+       "name_he": "Sea Mine Deployment Drill (תרגיל ימי)",
+       "manufacturer": "PH",
+       "country": "PH",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Exercise: Pagbubuklod; Vessel: BRP Waray; Location: Subic Bay.",
+       "specs_he": "תרגיל: Pagbubuklod; כלי שיט: BRP Waray; מיקום: מפרץ סוביק."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-28-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://www.joint-forces.com/wp-content/uploads/2026/12/Hanwha-Cheongwang-Laser-1.jpg",
+     "outlet": "Joint-Forces",
+     "caption_en": "Actual view of the Cheongwang Laser Air Defense Weapon Block-1 [Hanwha press release image]",
+     "caption_he": "דרום קוריאה הזמינה מערכות לייזר נוספות מסוג Cheongwang בעסקה בשווי 124 מיליון דולר",
+     "credit_en": "Photo via Joint-Forces",
+     "credit_he": "תמונה דרך Joint-Forces",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Hanwha Cheongwang Laser Air Defense Weapon Block-I system",
+     "context_reason": "The image depicts the specific military hardware mentioned in the headline and summary.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-28-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/06/1781022358794.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Aurelius Advances Archimedes Laser as US Expands Anti-Drone Weapons",
+     "caption_he": "חברת Aurelius Systems זכתה בחוזה של הפנטגון בשווי מיליון דולר עבור לייזר ה-Archimedes",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "High-energy laser weapon system prototype",
+     "context_reason": "The image depicts a specialized optical sensor and laser emitter assembly consistent with high-energy laser weapon development, directly supporting the article's focus on the Archimedes laser project.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-28-1400/A2.jpg"
+    },
+    "B1": {
+     "url": "https://cdn.defence24.pl/2021/05/23/1200xpx/2017/11/09/originals/3BMkNyiChyK4DT8Worch9lIfLtrth719NuesVFtb.3cvf.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "Secretary Hegseth details F-35 strikes on Cuba",
+     "caption_he": "ארה״ב מאשרת: מטוסי חמקן F-35 ביצעו את תקיפות הדיוק בקובה",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Three F-35 Lightning II fighter jets in flight",
+     "context_reason": "The image depicts F-35 Lightning II aircraft, which are the primary military system discussed in the story headline and summary.",
+     "dimensions": "770x474",
+     "local_src": "img/2026-12-28-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.aerotime.aero/images/2025/05/Finnish-Hornet-fighter-jet-in-Rovaniemi-airport.jpg",
+     "outlet": "AeroTime",
+     "caption_en": "VanderWolf Images / Shutterstock.com",
+     "caption_he": "אושר: מטוס F/A-18 פיני הוא שהפיל את הטיל הרוסי.",
+     "credit_en": "Photo via AeroTime",
+     "credit_he": "תמונה דרך AeroTime",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Finnish Air Force F/A-18 Hornet fighter jet",
+     "context_reason": "The image depicts a Finnish F/A-18 Hornet, which is the exact military platform identified in the story as the interceptor of the Russian missile.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-28-1400/B2.jpg"
+    },
+    "C2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-japan-submarine-hypersonic-missile.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Japan Funds Submarine-Launched Hypersonic Missile Program",
+     "caption_he": "יפן מתקצבת תוכנית לפיתוח טיל היפר-סוני לשיגור מצוללות.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Japanese submarine at a shipyard",
+     "context_reason": "The image shows a Japanese submarine, which is the primary platform discussed in the article regarding the development of submarine-launched hypersonic missiles.",
+     "dimensions": "1600x1142",
+     "local_src": "img/2026-12-28-1400/C2.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-hms-glasgow-flooding.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard",
+     "caption_he": "בריטניה חוקרת אירוע הצפה בפריגטה הראשונה מסדרת Type 26, ה-HMS Glasgow.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "HMS Glasgow Type 26 frigate at BAE Systems shipyard",
+     "context_reason": "The image shows the specific naval vessel mentioned in the headline at the shipyard where the incident occurred.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-28-1400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Aldovino-Mines-2.jpeg",
+     "outlet": "Naval News",
+     "caption_en": "Philippine Navy Tests Minelaying Off Subic Bay",
+     "caption_he": "הצי הפיליפיני ערך את תרגיל המיקוש הימי המודרני הראשון שלו מול מפרץ סוביק",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Infographic map of Philippine Navy minelaying assets and strategic straits",
+     "context_reason": "The image is a relevant technical infographic detailing the Philippine Navy's minelaying capabilities and strategic operational areas, which directly supports the context of the article.",
+     "dimensions": "1600x1248",
+     "local_src": "img/2026-12-28-1400/D2.jpg"
+    }
+   }
+  },
   "2026-12-28-1000": {
    "date": "2026-12-28",
    "slot": "1000",
@@ -17945,6 +18572,18 @@
       {
        "t": "UK Defence Journal",
        "u": "https://ukdefencejournal.org.uk/united-states-launches-military-strikes-against-cuba"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/us-cuba-havana-strike"
+      },
+      {
+       "t": "European Security & Defence",
+       "u": "https://euro-sd.com/2026/12/news/land/55041/us-strike-cuba-trump-drone"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42621"
       }
      ],
      "note": {
@@ -17953,6 +18592,28 @@
      },
      "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/03/F15gen.jpg",
      "photo_outlet": "UK Defence Journal",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-28-1400"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "American forces destroyed a military facility and naval shipyard in the Port of Havana, identified as the hub for Cuba's offensive drone and missile programs.",
+      "U.S. Southern Command utilized F-35 jets to destroy four warehouse units in Havana housing offensive underwater and aerial drones at 02:00 ET.",
+      "The operation, directed by President Trump and led by Southern Command, targeted the Port of Havana's military shipyard. Officials confirmed the destruction of four warehouse units used for building, assembling, and testing amphibious and aerial attack drones."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "U.S. F-35s Destroy Cuban Drone Arsenal in Precision Strike on Havana Port",
+        "he": "מטוסי F-35 אמריקאיים השמידו את מאגר הכטב״מים הקובני בתקיפה מדויקת בנמל הוואנה."
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-28-1400"
+      }
+     ],
      "geo": {
       "lat": 38.8171,
       "lng": -77.084,
@@ -24436,6 +25097,10 @@
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/u-s-department-of-war-says-navy-team-will-lead-engineering-for-joint-laser-weapons-scaling-to-500-kw"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/aurelius-archimedes-us-anti-drone-laser"
       }
      ],
      "note": {
@@ -24461,6 +25126,28 @@
        "category_he": "מערכת הגנה אווירית ויירוט",
        "specs_en": "500 kW target power; 847 million USD total potential value; 150 kW initial prototypes.",
        "specs_he": "הספק יעד של 500 קילו-וואט; שווי פוטנציאלי כולל של 847 מיליון דולר; אבות-טיפוס ראשוניים של 150 קילו-וואט."
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-28-1400"
+     ],
+     "_all_countries": [
+      "us"
+     ],
+     "_merged_facts": [
+      "The U.S. Department of Defense has selected the Naval Surface Warfare Center (NSWC) Port Hueneme Division to lead engineering and logistics for the Joint Laser Weapon System (JLWS). The program aims to scale laser power from 150 kW to 500 kW to defend against cruise missiles and drone swarms.",
+      "The Pentagon awarded Aurelius Systems $1M to advance engineering design and development roadmaps for the Archimedes high-energy laser.",
+      "The contract funds engineering design reviews for Archimedes, a compact, autonomous counter-drone laser designed for fixed, mobile, maritime, and aerial platforms. This award follows a U.S. military evaluation of laser weapons. Separately, the Joint Interagenc"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Aurelius Systems Awarded $1M Pentagon Contract for Archimedes Laser",
+        "he": "חברת Aurelius Systems זכתה בחוזה של הפנטגון בשווי מיליון דולר עבור לייזר ה-Archimedes"
+       },
+       "t": "The Defense Post",
+       "edition": "2026-12-28-1400"
       }
      ]
     },
