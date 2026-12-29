@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-29-0600",
+ "updated_at": "2026-12-29-1000",
  "dates": [
+  "2026-12-29-1000",
   "2026-12-29-0600",
   "2026-12-28-2200",
   "2026-12-28-1800",
@@ -17594,6 +17595,506 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-29-1000": {
+   "date": "2026-12-29",
+   "slot": "1000",
+   "wstart": "2026-12-29T04:02:00Z",
+   "wend": "2026-12-29T08:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. intelligence assessments following strikes in Cuba reveal an \"unbelievably sophisticated\" arsenal of covertly developed aerial drones and underwater attack systems.",
+      "MBDA advances the Counter Mass Interceptor (CMI) for Poland, targeting a 2027 firing campaign to defeat drone swarms with supersonic missiles.",
+      "SpaceX's confirmation of a 130 km/h speed cap on Starlink terminals in Ukraine highlights critical sovereign risks for military UAV command and control.",
+      "Mazagon Dock Shipbuilders Limited has completed the first two indigenously designed Fast Patrol Vessels for the Indian Coast Guard, bringing them to launch readiness under a INR 1,070.47-crore (USD 100M) 14-ship program featuring AI predictive maintenance and organic drones."
+     ],
+     "he": [
+      "הערכות מודיעין של ארה״ב בעקבות התקיפות בקובה חושפות ארסנל \"מתוחכם באופן בלתי יאומן\" של כטב״מים ומערכות תקיפה תת-ימיות שפותחו בחשאי.",
+      "חברת MBDA מקדמת מול פולין את מיירט ה-Counter Mass Interceptor (CMI), לקראת קמפיין ניסויים ב-2027 ליירוט נחילי כטב״מים באמצעות טילים על-קוליים.",
+      "אישור SpaceX בדבר הגבלת מהירות של 130 קמ״ש לטרמינלי Starlink באוקראינה מדגיש סיכוני ריבונות קריטיים בשליטה ובבקרה על כטב״מים צבאיים.",
+      "מספנות מזגון (MDL) השלימו לקראת השקה את שתי ספינות הסיור המהירות (FPV) הראשונות מתכנון הודי עצמאי עבור משמר החופים, במסגרת פרויקט לבניית 14 ספינות בהיקף 1,070.47 קרוֹר רופי (כ-100 מיליון דולר) הכולל מערכות חיזוי מבוססות בינה מלאכותית ורחפנים אורגניים."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PL",
+     "countryHe": "פולין",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "MBDA Briefs Poland on Counter Mass Interceptor for Drone Swarm Defense",
+      "he": "MBDA מציגה לפולין את ה-Counter Mass Interceptor להגנה מפני נחילי כטב״מים"
+     },
+     "s": {
+      "en": "MBDA presented the Counter Mass Interceptor (CMI) to the Polish MoD, a supersonic missile designed to engage mass threats at ranges exceeding 6 km.",
+      "he": "חברת MBDA הציגה למשרד ההגנה הפולני את מיירט ה-CMI, טיל על-קולי המיועד להשמדת מטרות בטווחים של מעל 6 ק״מ."
+     },
+     "what": {
+      "en": "The CMI is a supersonic interceptor specifically designed to counter 'mass' threats such as drone swarms. MBDA and the Polish Military Institute of Armament Technology (WITU) are cooperating on the program, with an initial firing campaign scheduled for 2027. The system aims to provide a cost-effective yet high-performance solution compared to traditional air defense missiles. Additionally, the Polish delegation received updates on the DragonFire laser weapon, which is currently entering production for the UK.",
+      "he": "ה-CMI הוא מיירט על-קולי שתוכנן במיוחד להתמודדות עם איומי \"מסה\" כגון נחילי כטב״מים. MBDA והמכון הטכנולוגי הצבאי לחימוש של פולין (WITU) משתפים פעולה בתוכנית, כאשר קמפיין ירי ראשוני מתוכנן ל-2027. המערכת שואפת לספק פתרון יעיל וכלכלי בהשוואה לטילי הגנה אווירית מסורתיים. בנוסף, המשלחת הפולנית קיבלה עדכונים על נשק הלייזר DragonFire, שנמצא כעת בשלבי ייצור עבור בריטניה."
+     },
+     "figs": {
+      "en": "Range and altitude: > 6 km; Initial firing campaign: 2027; Speed: Supersonic",
+      "he": "טווח וגובה: מעל 6 ק״מ; קמפיין ירי ראשוני: 2027; מהירות: על-קולית",
+      "val": null,
+      "buyer": "Poland",
+      "seller": "MBDA",
+      "item": "Counter Mass Interceptor (CMI)"
+     },
+     "why": {
+      "en": "The CMI addresses the critical gap in defending against low-cost, high-volume drone attacks using high-speed, precision interceptors.",
+      "he": "ה-CMI נותן מענה לפער הקריטי בהגנה מפני התקפות כטב״מים זולות ורבות-נפח באמצעות מיירטים מהירים ומדויקים."
+     },
+     "israel": {
+      "en": "The CMI system competes with Israeli C-UAS solutions like Rafael's Drone Dome or Elbit's ReDrone in the European market.",
+      "he": "מערכת ה-CMI מתחרה בפתרונות הגנה נגד כטב״מים ישראליים כמו Drone Dome של רפאל או ReDrone של אלביט בשוק האירופי."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/mbda-briefs-polish-minister-on-counter-mass-interceptor"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2024/05/0q1nZhzV-2024-05-08-Photo-cropped-MBDA_successful-qualification-firing-of-GRIFO-system-with-CAMM-ER-missile.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 52.0469,
+      "lng": 21.1974,
+      "label_en": "Poland (Warsaw / Armament Agency)",
+      "label_he": "פולין (ורשה / סוכנות החימוש)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1000__a1",
+       "name_en": "Counter Mass Interceptor (CMI)",
+       "name_he": "Counter Mass Interceptor (CMI) (הגנה אווירית)",
+       "manufacturer": "MBDA",
+       "country": "PL",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Range and altitude: > 6 km; Initial firing campaign: 2027; Speed: Supersonic",
+       "specs_he": "טווח וגובה: מעל 6 ק״מ; קמפיין ירי ראשוני: 2027; מהירות: על-קולית"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "CU",
+     "countryHe": "קובה",
+     "type": "UAV/Unmanned Systems",
+     "typeHe": "כטב״ם ומערכות בלתי מאוישות",
+     "h": {
+      "en": "U.S. Assessment Reveals 'Unbelievably Sophisticated' Cuban Drone and Underwater Arsenal",
+      "he": "הערכת איום לאחר התקיפה בקובה: חשיפת כטב״מים ומערכות תקיפה תת-ימיות \"מתוחכמות באופן בלתי יאומן\""
+     },
+     "s": {
+      "en": "Following precision strikes, U.S. officials confirmed Cuba was covertly developing advanced aerial drones and unmanned underwater attack systems, with intelligence confirmed two months ago.",
+      "he": "בעקבות תקיפות הדיוק, גורמים רשמיים בארה״ב אישרו כי קובה פיתחה בחשאי כטב״מי תקיפה מתקדמים ומערכות תקיפה תת-ימיות, כאשר המודיעין בנושא אומת לפני כחודשיים."
+     },
+     "what": {
+      "en": "President Trump and Southern Command officials detailed that the Cuban regime had been building a sophisticated weapons program involving aerial drones, menacing missiles, and unmanned underwater attack systems (including advanced torpedoes). The scale of the program was described as surprising to U.S. intelligence, which had been monitoring the development for months before obtaining definitive proof approximately 60 days ago. The strikes targeted these facilities to eliminate the threat before it reached full operational capacity.",
+      "he": "הנשיא טראמפ ובכירי פיקוד הדרום פירטו כי המשטר בקובה בנה תוכנית נשק מתוחכמת הכוללת כטב״מי תקיפה, טילים ומערכות תקיפה תת-ימיות (כולל טורפדות מתקדמים). היקף התוכנית תואר כמפתיע עבור המודיעין האמריקאי, שעקב אחר הפיתוח במשך חודשים לפני שהשיג הוכחות חותכות לפני כ-60 יום. התקיפות כוונו למתקנים אלו כדי לנטרל את האיום לפני שיגיע לכשירות מבצעית מלאה (FOC)."
+     },
+     "figs": {
+      "en": "Intelligence confirmation: ~2 months prior; Platforms: Aerial drones, missiles, UUVs, torpedoes",
+      "he": "אימות מודיעיני: כחודשיים לפני המבצע; פלטפורמות: כטב״מי תקיפה, טילים, כלי שיט תת-ימיים בלתי מאוישים, טורפדות",
+      "val": null,
+      "buyer": "Cuba (Developer)",
+      "seller": "Internal/Covert",
+      "item": "Unmanned Weapons Program"
+     },
+     "why": {
+      "en": "The revelation marks a significant shift in the threat landscape of the Western Hemisphere, suggesting potential high-end technology transfer from external adversaries to Cuba.",
+      "he": "החשיפה מסמנת שינוי משמעותי במפת האיומים בחצי הכדור המערבי, ומצביעה על פוטנציאל להעברת טכנולוגיה מתקדמת מיריבים חיצוניים לקובה."
+     },
+     "israel": {
+      "en": "The discovery of sophisticated unmanned systems in Cuba, potentially linked to adversary technology transfer (e.g., Iran/Russia), mirrors threats faced by Israel from regional proxies.",
+      "he": "גילוי מערכות בלתי מאוישות מתוחכמות בקובה, שייתכן וקשורות להעברת טכנולוגיה מיריבים (כגון איראן או רוסיה), משקף את האיומים מולם מתמודדת ישראל מצד שלוחיה באזור."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+      },
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2137762746091573491"
+      }
+     ],
+     "note": {
+      "en": "UPDATE/CONFIRMED — Verified via cited open source(s).",
+      "he": "UPDATE/CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/cuba-drone-threat-assessment.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "update_of": {
+      "edition": "2026-12-28-2200",
+      "id": "B1",
+      "uid": "2026-12-28-2200__B1",
+      "date": "2026-12-28",
+      "h": {
+       "en": "U.S. Confirms F-35A Stealth Fighters and SDB Munitions Used in Havana Precision Strikes",
+       "he": "ארה״ב מאשרת: מטוסי חמקן F-35A וחימוש SDB שימשו בתקיפות המדויקות בהוואנה."
+      },
+      "prev_summary": {
+       "en": "The Pentagon confirmed that four F-35A fighters used Small Diameter Bombs in overnight precision strikes against an unmanned weapons facility in Havana.",
+       "he": "הפנטגון אישר שארבעה מטוסי F-35A השתמשו בפצצות קוטר קטן בתקיפות מדויקות ליליות נגד מתקן נשק בלתי מאויש בהוואנה."
+      },
+      "new_info": {
+       "en": "U.S. officials revealed that post-strike assessments uncovered an advanced, sophisticated Cuban arsenal of covert aerial and underwater attack drones.",
+       "he": "גורמים אמריקאיים חשפו כי הערכות לאחר התקיפה חשפו ארסנל קובני מתקדמות ומתוחכם של כטב״מים וכלים תת-ימיים בלתי מאוישים."
+      }
+     },
+     "geo": {
+      "lat": 32.0375,
+      "lng": 34.6152,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1000__b1",
+       "name_en": "Unmanned Weapons Program",
+       "name_he": "Unmanned Weapons Program (כטב״ם ומערכות בלתי מאוישות)",
+       "manufacturer": "Internal/Covert",
+       "country": "CU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Intelligence confirmation: ~2 months prior; Platforms: Aerial drones, missiles, UUVs, torpedoes",
+       "specs_he": "אימות מודיעיני: כחודשיים לפני המבצע; פלטפורמות: כטב״מי תקיפה, טילים, כלי שיט תת-ימיים בלתי מאוישים, טורפדות"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "C2/Satcom",
+     "typeHe": "שו״ב ותקשורת לוויינית",
+     "h": {
+      "en": "SpaceX Confirms 130 km/h Speed Cap on Starlink Terminals in Ukraine",
+      "he": "מגבלת המהירות של Starlink: לקחים לריבונות תקשורתית בהפעלת כטב״מים"
+     },
+     "s": {
+      "en": "SpaceX confirmed it capped Starlink terminal speeds at 130 km/h (80 mph) in Ukraine to prevent drone integration, causing operational failures for Ukrainian UAVs.",
+      "he": "חברת SpaceX אישרה כי הגבילה את מהירות הטרמינלים של Starlink באוקראינה ל-130 קמ״ש כדי למנוע אינטגרציה בכלי טיס, מה שגרם לכשלים מבצעיים בהפעלת כטב״מים אוקראיניים."
+     },
+     "what": {
+      "en": "SpaceX implemented a software-defined speed limit of 80 mph (approx. 130 km/h) on Starlink terminals used in Ukraine. This cap caused Ukrainian drones to lose satellite links mid-flight, preventing them from intercepting faster Russian jet-powered drones. SpaceX claims the terms of service for the ~3,500 lines purchased by the U.S. Air Force exclude use on aircraft. The cap has reportedly been lifted except over Russian-held territories, but the incident highlights the vulnerability of military operations to commercial vendor software settings.",
+      "he": "חברת SpaceX הטילה מגבלת מהירות מבוססת תוכנה של 80 מייל לשעה (כ-130 קמ״ש) על טרמינלי Starlink בשימוש אוקראינה. המגבלה גרמה לכטב״מים אוקראיניים לאבד קישוריות לוויינית באמצע טיסה, מה שמנע מהם ליירט כטב״מי סילון רוסיים מהירים יותר. SpaceX טוענת כי תנאי השירות עבור כ-3,500 הקווים שנרכשו על ידי חיל האוויר האמריקאי מחריגים שימוש בכלי טיס. המגבלה הוסרה לכאורה למעט מעל שטחים בשליטה רוסית, אך האירוע מדגיש את הפגיעות של מבצעים צבאיים להגדרות תוכנה של ספקים אזרחיים."
+     },
+     "figs": {
+      "en": "Speed cap: 130 km/h (80 mph); USAF purchase: ~3,500 lines",
+      "he": "מגבלת מהירות: 130 קמ״ש; רכש חיל האוויר האמריקאי: כ-3,500 קווים",
+      "val": null,
+      "buyer": "US Air Force / Ukraine",
+      "seller": "SpaceX",
+      "item": "Starlink Satcom Terminals"
+     },
+     "why": {
+      "en": "The incident underscores the strategic risk of 'vendor-controlled' battlefield capabilities, where a commercial provider can disable military functions via software updates.",
+      "he": "האירוע מדגיש את הסיכון האסטרטגי של יכולות שדה קרב הנשלטות על ידי ספקים, שבהן ספק מסחרי יכול להשבית פונקציות צבאיות באמצעות עדכוני תוכנה."
+     },
+     "israel": {
+      "en": "The IDF's use of Starlink for operational connectivity makes the risk of vendor-imposed performance caps a critical consideration for Israeli defense planners.",
+      "he": "השימוש של צה״ל ב-Starlink לקישוריות מבצעית הופך את הסיכון של מגבלות ביצועים מצד הספק לשיקול קריטי עבור מתכנני ההגנה בישראל."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/ukraines-starlink-lesson-for-indias-satellite-communications-sovereignty"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2026/12/Satellite-.jpg",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 50.3886,
+      "lng": 30.4032,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1000__b2",
+       "name_en": "Starlink Satcom Terminals",
+       "name_he": "Starlink Satcom Terminals (שו״ב ותקשורת לוויינית)",
+       "manufacturer": "SpaceX",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Speed cap: 130 km/h (80 mph); USAF purchase: ~3,500 lines",
+       "specs_he": "מגבלת מהירות: 130 קמ״ש; רכש חיל האוויר האמריקאי: כ-3,500 קווים"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Manufacturing",
+     "typeHe": "ייצור",
+     "h": {
+      "en": "DRDO Transfers Large-Scale Metal 3D Printer to DRDL for Missile Production",
+      "he": "הודו: ה-DRDO העביר מדפסת תלת-ממד מתכתית ענקית לייצור טילים וכלי טיס"
+     },
+     "s": {
+      "en": "DRDO transferred an indigenous Large Area Additive Manufacturing (LAAM) system to DRDL to boost advanced missile and aerospace manufacturing.",
+      "he": "ארגון ה-DRDO העביר מערכת ייצור תוספי בשטח גדול (LAAM) מתוצרת מקומית למעבדת DRDL לשיפור ייצור טילים ורכיבי תעופה וחלל מתקדמים."
+     },
+     "what": {
+      "en": "The DRDO has officially transferred a giant indigenous metal 3D printer, known as the Large Area Additive Manufacturing (LAAM) system, to the Defence Research and Development Laboratory (DRDL). This system is designed to accelerate the production of complex aerospace components and advanced missile structures, enhancing India's sovereign manufacturing capabilities in the defense sector.",
+      "he": "ארגון ה-DRDO העביר רשמית מדפסת תלת-ממד מתכתית ענקית מפיתוח עצמי, המכונה מערכת LAAM (ייצור תוספי בשטח גדול), למעבדת DRDL. המערכת נועדה להאיץ את הייצור של רכיבי תעופה וחלל מורכבים ומבני טילים מתקדמים, תוך שיפור יכולות הייצור הריבוניות של הודו במגזר הביטחוני."
+     },
+     "figs": {
+      "en": "System: Large Area Additive Manufacturing (LAAM)",
+      "he": "מערכת: ייצור תוספי בשטח גדול (LAAM)",
+      "val": null,
+      "buyer": "DRDL",
+      "seller": "DRDO",
+      "item": "Metal 3D Printer"
+     },
+     "why": {
+      "en": "The transfer signifies India's progress in indigenous high-tech manufacturing for strategic missile programs.",
+      "he": "ההעברה מעידה על התקדמותה של הודו בייצור היי-טק מקומי עבור תוכניות טילים אסטרטגיות."
+     },
+     "israel": {
+      "en": "General monitoring of Indian aerospace manufacturing advancements, given the deep defense industrial partnership between Israel and India.",
+      "he": "מעקב כללי אחר התקדמות הייצור האווירי בהודו, לאור השותפות התעשייתית-ביטחונית העמוקה בין ישראל להודו."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/drdo-transfers-giant-indigenous-metal.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.4722,
+      "lng": 77.3856,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1000__b3",
+       "name_en": "Metal 3D Printer",
+       "name_he": "Metal 3D Printer (ייצור)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "System: Large Area Additive Manufacturing (LAAM)",
+       "specs_he": "מערכת: ייצור תוספי בשטח גדול (LAAM)"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Naval Surface Vessels",
+     "typeHe": "כלי שיט קרביים / ספינות משמר",
+     "h": {
+      "en": "MDL Readies First Two Indigenously Designed Fast Patrol Vessels for Indian Coast Guard",
+      "he": "מספנות מזגון השלימו לקראת השקה שני סטי״לי סיור מהירים ראשונים עבור משמר החופים של הודו"
+     },
+     "s": {
+      "en": "Mazagon Dock Shipbuilders Limited has completed construction and prepared the first two indigenously designed Fast Patrol Vessels (FPVs) for launch under a INR 1,070.47-crore contract. The 55-meter vessels achieve speeds above 33 knots using waterjet propulsion and integrate AI-driven predictive maintenance alongside shipboard multipurpose drones.",
+      "he": "מספנות מזגון (MDL) השלימו את הבנייה והכינו לקראת השקה את שני סטי״לי הסיור המהירים (FPV) הראשונים מפיתוח עצמי עבור משמר החופים ההודי, במסגרת חוזה של 1,070.47 קרוֹר רופי. הספינות, באורך 55 מטרים, מגיעות למהירות של מעל 33 קשר באמצעות הנעת סילוני מים ומשלבות תחזוקה חזויה מבוססת בינה מלאכותית ורחפנים רב-משימתיים."
+     },
+     "what": {
+      "en": "Mazagon Dock Shipbuilders Limited (MDL) announced that the first two indigenously designed Fast Patrol Vessels (FPVs) for the Indian Coast Guard are ready for launch. The program encompasses 14 FPVs contracted in January 2024 for INR 1,070.47 crore (approximately USD 100M) under the Buy (Indian-IDDM) procurement framework, requiring over 60% indigenous content across a 63-month delivery timeline. The vessels measure approximately 55 meters in length, displace 300 to 340 tons, and achieve a maximum speed exceeding 33 knots. The platforms are powered by waterjet propulsion systems supplied by MJP India paired with Triveni gearboxes. Technology additions include AI-based predictive maintenance systems, multipurpose drones for extended ISR, and integrated bridge and platform management systems. During 2026, MDL achieved multiple serial production milestones: laying the keel for Yard 16506 (vessel 6) on November 30, Yard 16505 (vessel 5) on October 16, Yard 16504 (vessel 4) on April 6, while cutting steel for vessels 7 and 8 (Yards 16507 and 16508).",
+      "he": "מספנות מזגון (MDL) הודיעו כי שתי ספינות הסיור המהירות (FPV) הראשונות מתכנון הודי עצמאי מוכנות להשקה עבור משמר החופים של הודו. התוכנית כוללת 14 ספינות שנרכשו בינואר 2024 תמורת 1,070.47 קרוֹר רופי (כ-100 מיליון דולר) תחת מסגרת הרכש Buy (Indian-IDDM), המחייבת מעל 60% רכיבים מתוצרת מקומית ולוח זמנים כולל של 63 חודשים למסירה. אורך הספינות כ-55 מטרים, הדחקן נע בין 300 ל-340 טון, ומהירותן המרבית עולה על 33 קשר. מערך ההנעה כולל מנועי סילון מים (waterjets) מתוצרת MJP הודו בשילוב תמסורות מתוצרת Triveni. מפרט הטכנולוגיה כולל מערכות תחזוקה חזויה מבוססות בינה מלאכותית, רחפנים רב-משימתיים אינטגרליים לאיסוף מודיעין, ומערכות ניהול גשר ופלטפורמה אחודות. במהלך שנת 2026 רשמה המספנה שורת אבני דרך בייצור הסדרתי: הנחת שדרית לכלי השיט השישי (Yard 16506) ב-30 בנובמבר, לחמישי ב-16 באוקטובר, לרביעי באפריל, ותחילת חיתוך לוחות עבור כלי השיט השביעי והשמיני."
+     },
+     "figs": {
+      "en": "Contract: INR 1,070.47 crore (~USD 100M); Quantity: 14 Fast Patrol Vessels; Length: ~55 m; Displacement: 300–340 t; Speed: >33 kt; Indigenous content: >60%; Delivery window: 63 months.",
+      "he": "שווי חוזה: 1,070.47 קרוֹר רופי (כ-100 מיליון דולר); כמות: 14 ספינות סיור מהירות; אורך: כ-55 מטר; הדחק: 300–340 טון; מהירות: מעל 33 קשר; שיעור רכיבים מקומיים: מעל 60%; לוח זמנים לאספקה: 63 חודשים.",
+      "val": "INR 1,070.47 crore (~USD 100M)",
+      "buyer": "Indian Coast Guard",
+      "seller": "Mazagon Dock Shipbuilders Limited (MDL)",
+      "item": "14 Fast Patrol Vessels (FPVs)"
+     },
+     "why": {
+      "en": "The milestone demonstrates steady serial execution under India's IDDM mandate while bolstering the Coast Guard's rapid littoral interception, anti-smuggling, and EEZ surveillance capabilities across the Indian Ocean. Incorporating integrated shipboard drones and AI predictive maintenance into sub-400-ton patrol craft marks an operational evolution toward edge autonomy in routine maritime security assets.",
+      "he": "אבן הדרך מוכיחה התקדמות מהירה בייצור סדרתי מקומי תחת מדיניות ה-IDDM ההודית ומחזקת משמעותית את כושר היירוט המהיר, המאבק בהברחות ואבטחת המים הכלכליים באוקיינוס ההודי. שילוב רחפנים אורגניים ומערכות חיזוי תקלות מבוססות בינה מלאכותית בספינות קטנות מהדחק של 400 טון משקף מגמה מבצעית ברורה של ירידת אוטונומיה מתקדמת לדרגי ביטחון שוטף."
+     },
+     "israel": {
+      "en": "Highly relevant to Israeli naval systems suppliers: Indian Coast Guard and Navy patrol craft frequently integrate Israeli remote-controlled weapon stations (such as Rafael Typhoon/Mini-Typhoon) and electro-optical surveillance systems (such as Elbit Systems CoMPASS). Continued expansion of India's fast patrol fleet expands direct subcontracting and technology-licensing opportunities for Israeli maritime sensors and defensive suites.",
+      "he": "רלוונטיות ישירה לתעשיות הביטחוניות הישראליות: משמר החופים וחיל הים ההודי משלבים באופן תדיר בספינות הסיור שלהם עמדות נשק נשלטות מרחוק (דוגמת טייפון ומיני-טייפון מתוצרת רפאל) ומטע״די תצפית אלקטרו-אופטיים מתקדמים (דוגמת CoMPASS מתוצרת אלביט מערכות). התרחבות צי ספינות הסיור המהירות של הודו פותחת הזדמנויות לשילוב מערכות משנה, חיישנים ימיים ואמצעי הגנה ישראליים."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42623"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/screensho_1798519983.png",
+     "photo_outlet": "Defense Mirror",
+     "update_of": {
+      "edition": "2026-12-28-2200",
+      "id": "D1",
+      "uid": "2026-12-28-2200__D1",
+      "date": "2026-12-28",
+      "h": {
+       "en": "Sagar Defence Engineering Selected to Equip 20 Indian Coast Guard Patrol Vessels with Maritime Drones",
+       "he": "חברת Sagar Defence Engineering תספק מערכות כטב״ם ל-20 ספינות סיור של משמר החופים ההודי."
+      },
+      "prev_summary": {
+       "en": "Sagar Defence Engineering was selected to supply shipborne maritime drones for 20 Indian Coast Guard patrol vessels under a broader shipbuilding contract.",
+       "he": "חברת סאגאר דיפנס אנג׳יניירינג נבחרה לספק רחפנים ימיים עבור 20 ספינות סיור של משמר החופים ההודי במסגרת חוזה בניית ספינות רחב יותר."
+      },
+      "new_info": {
+       "en": "Mazagon Dock Shipbuilders completed construction and readied the first two indigenously designed Fast Patrol Vessels for launch under a specific INR 1,070.47-crore contract.",
+       "he": "מספנות מזאגון דוק סיימו את בנייתן והכינו להשקה את שתי ספינות הסיור המהירות הראשונות שתוכננו בימים מקומיים במסגרת חוזה בסך 1,070.47 קרוֹר רופי."
+      }
+     },
+     "geo": {
+      "lat": 28.6742,
+      "lng": 77.2801,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1000__d1",
+       "name_en": "14 Fast Patrol Vessels (FPVs)",
+       "name_he": "14 Fast Patrol Vessels (FPVs) (כלי שיט קרביים / ספינות משמר)",
+       "manufacturer": "Mazagon Dock Shipbuilders Limited (MDL)",
+       "country": "IN",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Contract: INR 1,070.47 crore (~USD 100M); Quantity: 14 Fast Patrol Vessels; Length: ~55 m; Displacement: 300–340 t; Speed: >33 kt; Indigenous content: >60%; Delivery window: 63 months.",
+       "specs_he": "שווי חוזה: 1,070.47 קרוֹר רופי (כ-100 מיליון דולר); כמות: 14 ספינות סיור מהירות; אורך: כ-55 מטר; הדחק: 300–340 טון; מהירות: מעל 33 קשר; שיעור רכיבים מקומיים: מעל 60%; לוח זמנים לאספקה: 63 חודשים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-29-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2024/05/0q1nZhzV-2024-05-08-Photo-cropped-MBDA_successful-qualification-firing-of-GRIFO-system-with-CAMM-ER-missile.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "MBDA briefs Polish minister on Counter Mass Interceptor",
+     "caption_he": "MBDA מציגה לפולין את ה-Counter Mass Interceptor להגנה מפני נחילי כטב״מים",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "MBDA CAMM-ER missile in flight",
+     "context_reason": "The image shows an MBDA missile system, which is relevant to the context of MBDA's defense technology offerings, even if it depicts a different specific missile (CAMM-ER) than the CMI mentioned in the",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-29-1000/A1.jpg"
+    },
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/cuba-drone-threat-assessment.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Were Cuba’s Drones Really A Threat?",
+     "caption_he": "הערכת איום לאחר התקיפה בקובה: חשיפת כטב״מים ומערכות תקיפה תת-ימיות \"מתוחכמות באופן בלתי יאומן\"",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "A small, fixed-wing unmanned aerial vehicle (drone) being weighed on a digital scale.",
+     "context_reason": "The image depicts a drone, which directly corresponds to the story's focus on Cuba's development of advanced aerial drone technology.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-29-1000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2026/12/Satellite-.jpg",
+     "outlet": "Bharat Shakti",
+     "caption_en": "Ukraine’s Starlink Lesson for India’s Satellite Communications Sovereignty",
+     "caption_he": "מגבלת המהירות של Starlink: לקחים לריבונות תקשורתית בהפעלת כטב״מים",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Conceptual illustration of a satellite-linked military network",
+     "context_reason": "The image depicts a satellite-based communication network connecting aerial and maritime assets, which directly illustrates the concept of satellite-linked drone operations discussed in the article.",
+     "dimensions": "900x465",
+     "local_src": "img/2026-12-29-1000/B2.jpg"
+    },
+    "D1": {
+     "url": "https://defensemirror.com/uploads//news/big/screensho_1798519983.png",
+     "outlet": "Defense Mirror",
+     "caption_en": "India’s Mazagon Dock Readies First Two Indigenous Fast Patrol Vessels for Coast Guard",
+     "caption_he": "מספנות מזגון השלימו לקראת השקה שני סטי״לי סיור מהירים ראשונים עבור משמר החופים של הודו",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Infographic featuring an Indian Coast Guard Fast Patrol Vessel",
+     "context_reason": "The image is an informative graphic that explicitly depicts the Fast Patrol Vessel class discussed in the article, including relevant technical specifications.",
+     "dimensions": "640x427",
+     "local_src": "img/2026-12-29-1000/D1.jpg"
+    }
+   }
+  },
   "2026-12-29-0600": {
    "date": "2026-12-29",
    "slot": "0600",
