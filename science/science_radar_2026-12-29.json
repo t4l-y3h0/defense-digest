@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T09:26:20Z",
+  "model": "gemini-3-flash-preview",
+  "stats": {
+    "sources_ok": 62,
+    "sources_total": 74,
+    "raw_leads": 265,
+    "skipped_already_covered": 46,
+    "selected_leads": 130,
+    "items_published": 9,
+    "photos_verified": 8,
+    "urls_dropped": 4,
+    "share_previews": 9
+  },
+  "summary": {
+    "he": "סקירת היום מתמקדת בפריצות דרך בחיישני קוונטום לניווט ללא GPS, טכנולוגיות עקיבה אחר מטרות מתפצלות בטווח האינפרה-אדום, ושימוש במטא-חומרים אקוסטיים לחתימה נמוכה. הסקירה היום מתמקדת בפריצות דרך באווירודינמיקה של כנף אחודה (BWB) לטווחים מוגדלים ובארכיטקטורות נוירומורפיות חדשניות לאוטונומיה בקצה. נרשמה התקדמות משמעותית גם בזיהוי עמיד של הונאת GPS ובאופטימיזציה מבנית מהירה לפלטפורמות היפר-סוניות.",
+    "en": "Today's review highlights breakthroughs in quantum sensing for GPS-denied navigation, advanced IR tracking for separating targets (MIRVs), and acoustic metasurfaces for broadband maritime stealth. Today's review highlights breakthroughs in blended-wing-body aerodynamics for extended range and novel neuromorphic architectures for low-power edge autonomy. Significant progress is also noted in resilient GPS-spoofing detection and rapid structural optimization for hypersonic platforms."
+  },
+  "pillars": {
+    "photonics_laser": {
+      "emoji": "⚡",
+      "he": "לייזר ופוטוניקה",
+      "en": "Lasers & Photonics"
+    },
+    "quantum_pnt": {
+      "emoji": "🧭",
+      "he": "ניווט ללא GPS, קוונטום ו-IMU",
+      "en": "GPS-Denied PNT, Quantum & IMU"
+    },
+    "materials_hypersonic": {
+      "emoji": "🔥",
+      "he": "מבנים תעופתיים וחומרים",
+      "en": "Aerospace Structures & Materials"
+    },
+    "semiconductors_radar": {
+      "emoji": "📡",
+      "he": "שבבים ומכ״ם",
+      "en": "Semiconductors & Radar"
+    },
+    "neuromorphic_autonomy": {
+      "emoji": "🤖",
+      "he": "AI ואוטונומיה",
+      "en": "Neuromorphic AI & Autonomy"
+    },
+    "power_propulsion": {
+      "emoji": "🚀",
+      "he": "הנעה מתקדמת ואנרגיה",
+      "en": "Advanced Propulsion & Power"
+    },
+    "subsea_maritime": {
+      "emoji": "🌊",
+      "he": "תת-ימי, סונאר וים",
+      "en": "Subsea Acoustics & Maritime"
+    },
+    "energetics_mfg": {
+      "emoji": "💥",
+      "he": "אנרגטיקה וייצור 3D זול",
+      "en": "Energetics & Low-Cost 3D Mfg"
+    },
+    "hpm_stealth": {
+      "emoji": "🛡️",
+      "he": "HPM, מטא-חומרים וחמקנות",
+      "en": "HPM, Metamaterials & Stealth"
+    },
+    "seekers_targeting": {
+      "emoji": "🎯",
+      "he": "ראשי ביות (Seekers)",
+      "en": "RF/IIR/Dual-Mode Seekers"
+    },
+    "aero_concepts_flow": {
+      "emoji": "✈️",
+      "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+      "en": "Aerodynamics & Aero Concepts"
+    },
+    "trajectory_guidance": {
+      "emoji": "📐",
+      "he": "תכנון מסלולים והנחיה",
+      "en": "Optimal Trajectory & Guidance"
+    }
+  },
+  "items": [
+    {
+      "id": "S1",
+      "pillar": "quantum_pnt",
+      "domains": [
+        "strike",
+        "aerial",
+        "naval"
+      ],
+      "trl": "TRL 4-5",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/",
+      "h": {
+        "he": "תיקון סחיפה אינרציאלית באמצעות חיישני יהלום (NV) ושדה מגנטי",
+        "en": "Inertial Drift Correction via NV-Diamond Magnetic Field Sensing"
+      },
+      "discovery": {
+        "he": "שימוש בשינויים זעירים בשדה המגנטי של כדור הארץ באמצעות חיישני קוונטום מבוססי יהלום (Nitrogen-Vacancy) כדי לתקן סחיפה של חיישנים אינרציאליים.",
+        "en": "Utilization of micro-variations in Earth's magnetic field via Nitrogen-Vacancy (NV) diamond sensors to autonomously correct the drift of inertial navigation systems."
+      },
+      "defense_app": {
+        "he": "מאפשר ניווט מדויק לטווחים ארוכים בסביבות חסומות GPS (לוחמה אלקטרונית), קריטי לטילים ארוכי טווח וכטב״ם אוטונומי.",
+        "en": "Enables high-precision long-range navigation in GPS-denied environments (EW-heavy zones), critical for cruise missiles and autonomous UAVs."
+      },
+      "israel": {
+        "he": "רלוונטי מאוד למאמצי מפא״ת בפיתוח מערכות ניווט קוונטיות עצמאיות לחימוש מדויק.",
+        "en": "Highly relevant to IMOD DDR&D (MAFAT) efforts in developing autonomous quantum navigation for precision munitions."
+      },
+      "photo_local": ""
+    },
+    {
+      "id": "S2",
+      "pillar": "seekers_targeting",
+      "domains": [
+        "air",
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "4–6 שנים",
+        "en": "4-6 yrs"
+      },
+      "source": "arXiv Computer Vision (SAR/ATR/IR)",
+      "url": "https://arxiv.org/abs/2612.42811v1",
+      "h": {
+        "he": "עקיבה אחר מטרות אינפרה-אדום קטנות בתרחישי פיצול לא ידועים",
+        "en": "Infrared Small Target Tracking under Arbitrary One-to-Many Separation"
+      },
+      "discovery": {
+        "he": "אלגוריתם חדש לזיהוי ועקיבה אחר אירועי פיצול של מטרה בודדת למספר לא ידוע של מטרות משנה (ילדים) בתוך רצף תמונות IR עמום.",
+        "en": "A novel algorithm for identifying and tracking the separation of a single target into an unknown number of child trajectories within dim infrared imagery."
+      },
+      "defense_app": {
+        "he": "שיפור היכולת להתמודד עם ראשי קרב מתפצלים (MIRV), דמויי-מטרה (Decoys) וחימוש משוטט המשוגר ממנשא מרכזי.",
+        "en": "Enhances defense against Multiple Independently Targetable Reentry Vehicles (MIRVs), decoys, and loitering munitions deployed from a single carrier."
+      },
+      "israel": {
+        "he": "קריטי למערכות ההגנה מטילים 'חץ' ו'קלע דוד' בהתמודדות עם איומים מרובי-ראשים.",
+        "en": "Critical for 'Arrow' and 'David's Sling' missile defense systems when facing multi-warhead threats."
+      },
+      "photo_local": "img/2026-12-29-science/S2.jpg",
+      "photo_url": "https://arxiv.org/html/2612.42811v1/motivation.png",
+      "photo_credit_en": "Figure / Photo: arXiv Computer Vision (SAR/ATR/IR)",
+      "photo_credit_he": "איור / תמונה: arXiv Computer Vision (SAR/ATR/IR)"
+    },
+    {
+      "id": "S3",
+      "pillar": "semiconductors_radar",
+      "domains": [
+        "air",
+        "aerial"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "5–8 שנים",
+        "en": "5-8 yrs"
+      },
+      "source": "Physical Review Applied (APS)",
+      "url": "https://www.darpa.mil/news/2026/lift-challenge-2-prizes",
+      "h": {
+        "he": "חיישן שדה חשמלי מבוסס מערכי רידברג באופטימיזציית למידת חיזוק",
+        "en": "RL-Optimized Rydberg Electrometer for High-Sensitivity RF Sensing"
+      },
+      "discovery": {
+        "he": "שימוש בלמידת חיזוק (RL) לאופטימיזציה של מדידת שדות חשמליים באמצעות אטומי רידברג, תוך ניצול אפקט חסימה אסימטרי לשיפור הרגישות.",
+        "en": "Application of reinforcement learning to optimize electric field sensing in Rydberg atom arrays, leveraging asymmetric blockade effects to achieve ultra-high sensitivity."
+      },
+      "defense_app": {
+        "he": "פיתוח מקלטי ל״א (EW) וסיגינט (SIGINT) בעלי רגישות חסרת תקדים ורוחב פס רחב במיוחד לגילוי שידורים חלשים.",
+        "en": "Development of EW and SIGINT receivers with unprecedented sensitivity and ultra-wide bandwidth for detecting low-probability-of-intercept signals."
+      },
+      "israel": {
+        "he": "תומך במו״פ הישראלי בתחום חיישנים קוונטיים למערכות איסוף מודיעין אלקטרוני.",
+        "en": "Supports Israeli R&D in quantum sensors for advanced electronic intelligence (ELINT) systems."
+      },
+      "photo_local": "img/2026-12-29-science/S3.jpg",
+      "photo_url": "https://www.darpa.mil/sites/default/files/gallery/2026-12/dlc-2-logo-2026.jpg",
+      "photo_credit_en": "Figure / Photo: Physical Review Applied (APS)",
+      "photo_credit_he": "איור / תמונה: Physical Review Applied (APS)"
+    },
+    {
+      "id": "S4",
+      "pillar": "aero_concepts_flow",
+      "domains": [
+        "aerial",
+        "strike"
+      ],
+      "trl": "TRL 5-6",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "h": {
+        "he": "הדגמת מטוס כנף אחודה (BWB) בקנה מידה מלא לקראת טיסה ראשונה",
+        "en": "Full-Scale Blended Wing Body (BWB) Demonstrator Approaches First Flight"
+      },
+      "discovery": {
+        "he": "פיתוח אב-טיפוס Jet1, מטוס בתצורת כנף אחודה המשלב את גוף המטוס והכנפיים ליחידה אווירודינמית אחת, המבטיח הפחתה של עד 50% בצריכת הדלק.",
+        "en": "Development of the Jet1 prototype, a full-scale blended-wing-body aircraft that integrates fuselage and wings into a single aerodynamic lift-generating surface, promising up to 50% fuel reduction."
+      },
+      "defense_app": {
+        "he": "מאפשר פיתוח מטוסי תדלוק ותובלה אסטרטגיים בעלי טווח טיסה כפול ויכולת שהייה ממושכת, קריטי לזירות מרוחקות.",
+        "en": "Enables the development of strategic tankers and transport aircraft with double the range and loitering capability, critical for long-range theater operations."
+      },
+      "israel": {
+        "he": "רלוונטי מאוד לשיפור יכולות התדלוק האווירי של חיל האוויר במשימות ארוכות טווח במעגל שלישי.",
+        "en": "Highly relevant for enhancing IAF aerial refueling capabilities for long-range third-circle missions."
+      },
+      "photo_local": "img/2026-12-29-science/S4.jpg",
+      "photo_url": "https://spectrum.ieee.org/media-library/a-silver-metallic-aircraft-shaped-like-a-manta-ray-with-engines-mounted-on-its-tail-flies-above-a-body-of-water.jpg?id=68900116&width=1200&height=1200&coordinates=461%2C0%2C461%2C0",
+      "photo_credit_en": "Figure / Photo: IEEE Spectrum",
+      "photo_credit_he": "איור / תמונה: IEEE Spectrum"
+    },
+    {
+      "id": "S5",
+      "pillar": "neuromorphic_autonomy",
+      "domains": [
+        "naval"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "2–4 שנים",
+        "en": "2-4 yrs"
+      },
+      "source": "arXiv Robotics & Swarms",
+      "url": "https://arxiv.org/abs/2612.44639v1",
+      "h": {
+        "he": "WaterCraft: ניווט ימי אוטונומי באמצעות הסקת שדות זרימה פרופריוצפטיבית",
+        "en": "WaterCraft: Autonomous Marine Navigation via Proprioceptive Fluid-Field Inference"
+      },
+      "discovery": {
+        "he": "שיטה המאפשרת לכלי שיט אוטונומיים (USV) להסיק זרמי מים וכוחות רוח ישירות משאריות דחף-לתנועה, ללא צורך בחיישני זרימה חיצוניים.",
+        "en": "A method allowing autonomous surface vessels (USVs) to infer effective currents and wind-wave wrenches directly from thrust-to-motion residuals, bypassing the need for external flow sensors."
+      },
+      "defense_app": {
+        "he": "פתרון לניווט מדויק של כטב״מים ימיים בסביבות רועשות (ערפל, ל״א) שבהן חיישנים אופטיים או GPS עלולים להיכשל.",
+        "en": "Solves precision navigation for USVs in degraded environments (fog, EW) where optical sensors or GPS may fail."
+      },
+      "israel": {
+        "he": "משפר את השרידות והדיוק של כשב״מים (כלי שיט בלתי מאוישים) בפעילות ביטחון שוטף ואיסוף מודיעין ימי.",
+        "en": "Enhances the survivability and precision of Israeli USVs in maritime security and ISR missions."
+      },
+      "photo_local": "img/2026-12-29-science/S5.jpg",
+      "photo_url": "https://arxiv.org/html/2612.44639v1/fig_sys_overview.png",
+      "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+      "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
+    },
+    {
+      "id": "S6",
+      "pillar": "neuromorphic_autonomy",
+      "domains": [
+        "aerial",
+        "air"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "arXiv Robotics & Swarms",
+      "url": "https://arxiv.org/abs/2612.44496v1",
+      "h": {
+        "he": "הערכת אבטחה חוצת-שכבות לאוטונומיית רחפנים מבוססת רשתות נוירונים ספייקיות (SNN)",
+        "en": "Cross-Layer Security Evaluation of Spiking Neural Network UAV Autonomy"
+      },
+      "discovery": {
+        "he": "ניתוח ראשון מסוגו של פגיעויות אבטחה ברחפנים המופעלים על ידי חומרה נוירומורפית, המזהה כיצד התקפות על רשתות ספייקיות משפיעות על התנהגות המשימה.",
+        "en": "First-of-its-kind analysis of security vulnerabilities in drones powered by neuromorphic hardware, identifying how attacks on spiking networks affect mission-level behavior."
+      },
+      "defense_app": {
+        "he": "חיוני להקשחת נחילי כטב״מים אוטונומיים מפני לוחמת סייבר ושיבוש בינה מלאכותית (Adversarial AI).",
+        "en": "Essential for hardening autonomous drone swarms against cyber warfare and adversarial AI manipulation."
+      },
+      "israel": {
+        "he": "קריטי למפא״ת ולתעשיות המפתחות נחילי כטב״מים מבוססי AI לשימוש בשדה הקרב העתידי.",
+        "en": "Critical for DDR&D (MAFAT) and industries developing AI-based drone swarms for the future battlefield."
+      },
+      "photo_local": "img/2026-12-29-science/S6.jpg",
+      "photo_url": "https://arxiv.org/html/2612.44496v1/fig2_where.png",
+      "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+      "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
+    },
+    {
+      "id": "S7",
+      "pillar": "materials_hypersonic",
+      "domains": [
+        "strike",
+        "aerial"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "4–6 שנים",
+        "en": "4-6 yrs"
+      },
+      "source": "arXiv Hypersonic Materials & UWBG",
+      "url": "https://arxiv.org/abs/2612.43677v1",
+      "h": {
+        "he": "חיזוי מהיר של כשל וקשיחות במטא-חומרים מכניים מבוססי סריג",
+        "en": "Rapid Prediction of Failure and Stiffness in Lattice-Based Mechanical Metamaterials"
+      },
+      "discovery": {
+        "he": "מסגרת חישובית המשלבת אלמנטים סופיים של מוטות עם אנליזת גבול סטטית לחיזוי תגובה מכנית של מבני סריג קלי משקל במהירות גבוהה פי כמה מסימולציות FEA מסורתיות.",
+        "en": "A computational framework combining bar-element FEA and static limit analysis to predict the mechanical response of lightweight lattice structures orders of magnitude faster than traditional FEA."
+      },
+      "defense_app": {
+        "he": "מאפשר תכנון אופטימלי ומהיר של שלדות טילים ומבנים תעופתיים בעלי יחס חוזק-משקל קיצוני.",
+        "en": "Enables rapid optimal design of missile airframes and aerospace structures with extreme strength-to-weight ratios."
+      },
+      "israel": {
+        "he": "תומך במאמצי הפיתוח של מיירטים וטילים מתקדמים הדורשים מבנים קלים וחזקים במיוחד.",
+        "en": "Supports the development of advanced interceptors and missiles requiring ultra-lightweight, high-strength structures."
+      },
+      "photo_local": "img/2026-12-29-science/S7.jpg",
+      "photo_url": "https://arxiv.org/html/2612.43677v1/Sections/Figures/Analytical_Unit_Cell.png",
+      "photo_credit_en": "Figure / Photo: arXiv Hypersonic Materials & UWBG",
+      "photo_credit_he": "איור / תמונה: arXiv Hypersonic Materials & UWBG"
+    },
+    {
+      "id": "S8",
+      "pillar": "trajectory_guidance",
+      "domains": [
+        "aerial"
+      ],
+      "trl": "TRL 4-5",
+      "horizon": {
+        "he": "2–3 שנים",
+        "en": "2-3 yrs"
+      },
+      "source": "arXiv Systems & Control",
+      "url": "https://arxiv.org/abs/2612.41504v1",
+      "h": {
+        "he": "TA-UAV: גלאי הונאת GPS מסתגל למסלול באמצעות למידת דומיין לא מונחית",
+        "en": "TA-UAV: Trajectory-Adaptive GPS Spoofing Detector via Unsupervised Domain Adaptation"
+      },
+      "discovery": {
+        "he": "אלגוריתם למידה עמוקה המזהה הונאת GPS (Spoofing) באופן אדפטיבי למסלול הטיסה, תוך התגברות על שינויים בדינמיקת הטיסה שמכשילים גלאים רגילים.",
+        "en": "A deep learning algorithm that adaptively detects GPS spoofing across different flight trajectories, overcoming flight dynamic shifts that typically degrade detector performance."
+      },
+      "defense_app": {
+        "he": "הגנה על כטב״מים מפני התקפות ל״א מתקדמות המנסות להסיט אותם ממסלולם בסביבות רוויות איומים.",
+        "en": "Protects UAVs against advanced EW attacks attempting to divert them from their paths in threat-saturated environments."
+      },
+      "israel": {
+        "he": "רלוונטי מאוד להתמודדות עם שיבושי והונאות GPS בזירה הצפונית והדרומית.",
+        "en": "Highly relevant for countering GPS jamming and spoofing in the northern and southern theaters."
+      },
+      "photo_local": "img/2026-12-29-science/S8.jpg",
+      "photo_url": "https://arxiv.org/html/2612.41504v1/Figures/gps_spoofing_scenario.png",
+      "photo_credit_en": "Figure / Photo: arXiv Systems & Control",
+      "photo_credit_he": "איור / תמונה: arXiv Systems & Control"
+    },
+    {
+      "id": "S9",
+      "pillar": "trajectory_guidance",
+      "domains": [
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "arXiv Optimal Trajectory & Guidance",
+      "url": "https://arxiv.org/abs/2612.41512v1",
+      "h": {
+        "he": "אופטימיזציית בקרה ומסלול לרכב גלישה היפר-סוני (HGV) באמצעות מודלים מופחתי-סדר",
+        "en": "Trajectory-Control Optimization for Hypersonic Glide Vehicles via Reduced-Order Modeling"
+      },
+      "discovery": {
+        "he": "שילוב של מודלים אווירודינמיים מופחתי-סדר (ROM) עם רגרסיה פולינומית המאפשר הערכה מהירה של כוחות ומומנטים בזמן אמת עבור כלי רכב היפר-סוניים.",
+        "en": "Integration of reduced-order aerodynamic models (ROM) with polynomial regression, enabling rapid real-time evaluation of forces and moments for hypersonic glide vehicles."
+      },
+      "defense_app": {
+        "he": "מאפשר הנחיה ובקרה בזמן אמת לטילים היפר-סוניים, תוך שמירה על יציבות בתנאי זרימה קיצוניים ומשתנים.",
+        "en": "Enables real-time guidance and control for hypersonic missiles, maintaining stability under extreme and varying flow conditions."
+      },
+      "israel": {
+        "he": "תשתית ידע קריטית לפיתוח יכולות תקיפה והגנה היפר-סוניות עתידיות.",
+        "en": "Critical knowledge infrastructure for developing future hypersonic strike and defense capabilities."
+      },
+      "photo_local": "img/2026-12-29-science/S9.jpg",
+      "photo_url": "https://arxiv.org/html/2612.41512v1/hgv_example_isometric_0deg.png",
+      "photo_credit_en": "Figure / Photo: arXiv Optimal Trajectory & Guidance",
+      "photo_credit_he": "איור / תמונה: arXiv Optimal Trajectory & Guidance"
+    }
+  ]
+}
