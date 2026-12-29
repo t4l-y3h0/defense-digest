@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-29-1000",
+ "updated_at": "2026-12-29-1400",
  "dates": [
+  "2026-12-29-1400",
   "2026-12-29-1000",
   "2026-12-29-0600",
   "2026-12-28-2200",
@@ -17595,6 +17596,588 @@
   }
  ],
  "digests": {
+  "2026-12-29-1400": {
+   "date": "2026-12-29",
+   "slot": "1400",
+   "wstart": "2026-12-29T09:03:00Z",
+   "wend": "2026-12-29T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Shield AI's Hivemind autonomy successfully executed a live-fire AIM-120 intercept using a YFQ-44A Fury CCA, authorized by a piloted F-15EX.",
+      "Germany reports record 20.71 billion EUR in 2026 arms export approvals, with Israel ranking as the 6th largest recipient at 976 million EUR.",
+      "The U.S. State Department has expanded ITAR re-export exemptions for NATO+5 allies, including Israel, to streamline the transfer of foreign-made systems containing U.S. parts.",
+      "Lockheed Martin secured a 100 million USD contract for F-35 ODIN software modernization, while Kratos received an 84.6 million USD extension for BQM-167A target drone production.",
+      "Elbit Systems and Diehl Defence establish a domestic German production line for EXTRA precision rockets and EuroPULS launchers."
+     ],
+     "he": [
+      "מערכת האוטונומיה Hivemind של חברת Shield AI ביצעה בהצלחה יירוט חי בטיל AIM-120 באמצעות כטב״ם ליווי קרבי (CCA) מדגם YFQ-44A Fury, באישור טייס F-15EX.",
+      "גרמניה מדווחת על שיא של 20.71 מיליארד אירו באישורי ייצוא ביטחוני בשנת 2026, כאשר ישראל מדורגת כיעד השישי בגודלו עם 976 מיליון אירו.",
+      "מחלקת המדינה של ארה״ב הרחיבה את הפטורים לייצוא מחדש (ITAR) עבור בעלות ברית בפורמט NATO+5, כולל ישראל, במטרה לייעל העברת מערכות מתוצרת זרה המכילות רכיבים אמריקאיים.",
+      "לוקהיד מרטין זכתה בחוזה של 100 מיליון דולר למודרניזציה של תוכנת ה-ODIN עבור ה-F-35, בעוד קראטוס קיבלה הרחבה של 84.6 מיליון דולר לייצור מטרות מעופפות מדגם BQM-167A.",
+      "אלביט מערכות ו-Diehl Defence מקימות קו ייצור גרמני מקומי לרקטות EXTRA מדויקות ומשגרי EuroPULS."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Procurement",
+     "typeHe": "רכש ביטחוני",
+     "h": {
+      "en": "Germany Approves Record 20.7B EUR in Arms Exports; Israel Ranks 6th with 976M EUR",
+      "he": "גרמניה אישרה שיא של 20.7 מיליארד אירו בייצוא ביטחוני; ישראל מדורגת במקום ה-6 עם 976 מיליון אירו."
+     },
+     "s": {
+      "en": "Germany's 2026 arms export approvals jumped 55% to an all-time high, with Israel receiving 976 million EUR in licenses, primarily for naval and joint industrial projects.",
+      "he": "אישורי הייצוא הביטחוני של גרמניה לשנת 2026 זינקו ב-55% לשיא כל הזמנים, כאשר ישראל קיבלה רישיונות בשווי 976 מיליון אירו, בעיקר עבור פרויקטים ימיים ושיתופי פעולה תעשייתיים."
+     },
+     "what": {
+      "en": "Preliminary figures for 2026 (up to Dec 3) show Ukraine as the top recipient (6.23B EUR), followed by the US, Netherlands, Czech Republic, and Lithuania. Israel's 976M EUR total marks its return to the top 10 recipients after several years. The German government noted that a significant portion of the Israeli total relates to a large naval project and cooperation between German and Israeli firms on behalf of the Bundeswehr. This follows the lifting of a partial export halt by Chancellor Friedrich Merz in late 2025.",
+      "he": "נתונים ראשוניים לשנת 2026 (עד 3 בדצמבר) מראים כי אוקראינה היא היעד המרכזי (6.23 מיליארד אירו), ואחריה ארה״ב, הולנד, צ׳כיה וליטא. הסכום של 976 מיליון אירו לישראל מסמן את חזרתה לעשירייה הראשונה לאחר מספר שנים. הממשלה הגרמנית ציינה כי חלק משמעותי מהסכום הישראלי קשור לפרויקט ימי גדול ולשיתוף פעולה בין חברות גרמניות וישראליות עבור הבונדסוור. זאת לאחר הסרת הקפאת הייצוא החלקית על ידי הקנצלר פרידריך מרץ בסוף 2025."
+     },
+     "figs": {
+      "en": "Total Approvals: 20.71B EUR; Israel Share: 976M EUR; Ukraine Share: 6.23B EUR.",
+      "he": "סה״כ אישורים: 20.71 מיליארד אירו; נתח ישראל: 976 מיליון אירו; נתח אוקראינה: 6.23 מיליארד אירו.",
+      "val": "20710000000 EUR",
+      "buyer": "Multiple (Israel, Ukraine, NATO)",
+      "seller": "Germany",
+      "item": "Defense Export Licenses"
+     },
+     "why": {
+      "en": "Reflects Germany's shift toward a more robust defense export policy ('Zeitenwende') and the restoration of strategic defense ties with Israel.",
+      "he": "משקף את השינוי במדיניות הייצוא הביטחוני של גרמניה (Zeitenwende) ואת שיקום הקשרים הביטחוניים האסטרטגיים עם ישראל."
+     },
+     "israel": {
+      "en": "Significant increase in procurement approvals from Germany, supporting major naval and industrial programs.",
+      "he": "עלייה משמעותית באישורי הרכש מגרמניה, התומכת בתוכניות ימיות ותעשייתיות מרכזיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-leopard-2a8-rollout.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.6872,
+      "lng": 7.2549,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1400__b2",
+       "name_en": "Defense Export Licenses",
+       "name_he": "Defense Export Licenses (רכש ביטחוני)",
+       "manufacturer": "Germany",
+       "country": "DE",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Total Approvals: 20.71B EUR; Israel Share: 976M EUR; Ukraine Share: 6.23B EUR.",
+       "specs_he": "סה״כ אישורים: 20.71 מיליארד אירו; נתח ישראל: 976 מיליון אירו; נתח אוקראינה: 6.23 מיליארד אירו."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Policy",
+     "typeHe": "מדיניות ביטחונית",
+     "h": {
+      "en": "U.S. Widens ITAR Re-Export Exemptions for Israel and NATO+5 Allies",
+      "he": "ארה״ב מרחיבה את הפטורים לייצוא מחדש (ITAR) עבור ישראל ובעלות ברית NATO+5."
+     },
+     "s": {
+      "en": "A new State Department rule allows foreign-made weapons containing U.S. parts to be transferred to Israel and other key allies without a new U.S. license, effective February 2027.",
+      "he": "תקנה חדשה של מחלקת המדינה מאפשרת להעביר נשק מתוצרת חוץ הכולל רכיבים אמריקאיים לישראל ולבעלות ברית מרכזיות ללא צורך ברישיון אמריקאי חדש, החל מפברואר 2027."
+     },
+     "what": {
+      "en": "The interim final rule expands existing exemptions to cover both parts and components built into foreign defense articles. It applies to the 'NATO +5' group: NATO members, Japan, South Korea, Australia, Israel, and New Zealand. The rule excludes items controlled under the Missile Technology Control Regime (MTCR) and major defense equipment valued over 25 million USD (or 100 million USD for other defense articles). Users must notify the State Department within 30 days of transfer via the DECCS portal.",
+      "he": "התקנה הסופית הזמנית מרחיבה פטורים קיימים כך שיכסו גם חלקים וגם רכיבים המשולבים במוצרי הגנה זרים. היא חלה על קבוצת 'NATO +5': חברות נאט״ו, יפן, דרום קוריאה, אוסטרליה, ישראל וניו זילנד. הפטור אינו חל על פריטים תחת משטר הפיקוח על טכנולוגיית טילים (MTCR) או ציוד הגנה מרכזי בשווי של מעל 25 מיליון דולר (או 100 מיליון דולר למוצרי הגנה אחרים). המשתמשים נדרשים לדווח למחלקת המדינה תוך 30 יום מההעברה דרך פורטל DECCS."
+     },
+     "figs": {
+      "en": "Effective Date: 2027-02-22; Thresholds: <25M USD (Major Equipment), <100M USD (Other).",
+      "he": "תאריך כניסה לתוקף: 2027-02-22; רף כספי: <25 מיליון דולר (ציוד מרכזי), <100 מיליון דולר (אחר).",
+      "val": null,
+      "buyer": "Israel, NATO+5",
+      "seller": "US State Department (Regulatory)",
+      "item": "ITAR Re-export Exemption"
+     },
+     "why": {
+      "en": "Reduces bureaucratic 'red tape' for international defense supply chains and enhances the competitiveness of U.S. components in foreign systems.",
+      "he": "מפחית את ה״בירוקרטיה״ בשרשראות אספקה ביטחוניות בינלאומיות ומגביר את התחרותיות של רכיבים אמריקאיים במערכות זרות."
+     },
+     "israel": {
+      "en": "Eases the integration of U.S. technology into Israeli-developed platforms intended for export to approved allies, and vice versa.",
+      "he": "מקל על שילוב טכנולוגיה אמריקאית בפלטפורמות מתוצרת ישראל המיועדות לייצוא לבעלות ברית מאושרות, ולהיפך."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/29/us-arms-reexport-exemption"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-arms-reexport-exemption.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 38.8771,
+      "lng": -77.1702,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1400__b3",
+       "name_en": "ITAR Re-export Exemption",
+       "name_he": "ITAR Re-export Exemption (מדיניות ביטחונית)",
+       "manufacturer": "US State Department (Regulatory)",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Effective Date: 2027-02-22; Thresholds: <25M USD (Major Equipment), <100M USD (Other).",
+       "specs_he": "תאריך כניסה לתוקף: 2027-02-22; רף כספי: <25 מיליון דולר (ציוד מרכזי), <100 מיליון דולר (אחר)."
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Fighter",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Russia Receives Fourth and Final 2026 Batch of Su-35S Fighter Jets",
+      "he": "רוסיה קיבלה את המנה הרביעית והאחרונה לשנת 2026 של מטוסי קרב מדגם Su-35S"
+     },
+     "s": {
+      "en": "Rostec's United Aircraft Corporation (UAC) delivered a new batch of Su-35S multirole fighters to the Russian Aerospace Forces, estimated at two aircraft.",
+      "he": "תאגיד המטוסים המאוחד (UAC) של רוסטק מסר מנה חדשה של מטוסי קרב רב-משימתיים מדגם Su-35S לחיל האוויר הרוסי, המוערכת בשני מטוסים."
+     },
+     "what": {
+      "en": "This marks the fourth Su-35S delivery in 2026. While the exact number was not disclosed, visual evidence suggests two aircraft. This follows recent December deliveries of Su-30SM2 and Su-34 batches.",
+      "he": "זוהי המסירה הרביעית של מטוסי Su-35S בשנת 2026. אף שהמספר המדויק לא פורסם, עדויות חזותיות מצביעות על שני מטוסים. זאת בהמשך למסירות של מטוסי Su-30SM2 ו-Su-34 שנערכו מוקדם יותר בדצמבר."
+     },
+     "figs": {
+      "en": "Batch Qty: Estimated 2 units; Total 2026 Batches: 4.",
+      "he": "כמות במנה: מוערך ב-2 יחידות; סה״כ מנות ב-2026: 4.",
+      "val": null,
+      "buyer": "Russian Aerospace Forces (VKS)",
+      "seller": "UAC / Rostec",
+      "item": "Su-35S Multirole Fighter"
+     },
+     "why": {
+      "en": "Indicates sustained, albeit limited, production capacity for advanced multirole fighters despite international sanctions.",
+      "he": "מעיד על יכולת ייצור מתמשכת, אם כי מוגבלת, של מטוסי קרב רב-משימתיים מתקדמים למרות הסנקציות הבינלאומיות."
+     },
+     "israel": {
+      "en": "Monitoring Russian fighter production is relevant due to potential technology transfers to regional adversaries.",
+      "he": "מעקב אחר ייצור מטוסי קרב רוסיים רלוונטי בשל הפוטנציאל להעברת טכנולוגיה ליריבים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/industry/russia-ends-the-year-on-a-high-note-more-su-35s-aircraft-delivered-to-the-military"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2026/12/29/1200xpx/ZbGz4rnMWeJceUCtFC0ERJh31H2MXHrSlGwMKL4d.n70i.png",
+     "photo_outlet": "Defence24 EN",
+     "geo": {
+      "lat": 55.8917,
+      "lng": 37.5494,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1400__b5",
+       "name_en": "Su-35S Multirole Fighter",
+       "name_he": "Su-35S Multirole Fighter (מטוס קרב)",
+       "manufacturer": "UAC / Rostec",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Batch Qty: Estimated 2 units; Total 2026 Batches: 4.",
+       "specs_he": "כמות במנה: מוערך ב-2 יחידות; סה״כ מנות ב-2026: 4."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BD",
+     "countryHe": "בנגלדש",
+     "type": "Attack Helicopters",
+     "typeHe": "מסוקי קרב",
+     "h": {
+      "en": "Bangladesh Signs Contract for Six Turkish T129 ATAK Attack Helicopters",
+      "he": "בנגלדש חתמה על חוזה לרכישת שישה מסוקי קרב טורקיים מדגם T129 ATAK"
+     },
+     "s": {
+      "en": "Bangladesh has finalized a deal with Turkish Aerospace for six T129 ATAK twin-engine attack and reconnaissance helicopters.",
+      "he": "בנגלדש חתמה על חוזה מול התעשייה האווירית הטורקית (TUSAŞ) לאספקת שישה מסוקי קרב וסיור דו-מנועיים מדגם T129 ATAK."
+     },
+     "what": {
+      "en": "The agreement was signed in Dhaka by a Turkish delegation led by the Presidency of Defense Industries (SSB). The T129 ATAK is a tandem-seat, twin-engine helicopter designed for attack and reconnaissance missions in hot and high environments. This procurement follows a 2024 shift in Bangladesh's defense ties and represents the first dedicated attack helicopter in the Bangladesh Air Force's history.",
+      "he": "ההסכם נחתם בדאקה על ידי משלחת טורקית בראשות סגן יו״ר נשיאות התעשיות הביטחוניות (SSB). ה-T129 ATAK הוא מסוק דו-מושבי ודו-מנועי המיועד למשימות תקיפה וסיור בתנאי סביבה קשים. רכישה זו מגיעה בעקבות שינוי במדיניות הביטחונית של בנגלדש מאז יולי 2024, ומייצגת את מסוק הקרב הייעודי הראשון בתולדות חיל האוויר של המדינה."
+     },
+     "figs": {
+      "en": "6 units; twin-engine configuration; contract signed 2026-12-29",
+      "he": "6 יחידות; תצורת דו-מנוע; חוזה נחתם ב-29 בדצמבר 2026",
+      "val": null,
+      "buyer": "Bangladesh Air Force",
+      "seller": "Turkish Aerospace (TUSAŞ)",
+      "item": "T129 ATAK Attack Helicopters"
+     },
+     "why": {
+      "en": "Strengthens Bangladesh's offensive aerial capabilities and deepens strategic defense industrial ties with Türkiye as an alternative to traditional suppliers.",
+      "he": "חיזוק היכולות ההתקפיות האוויריות של בנגלדש והעמקת הקשרים האסטרטגיים עם טורקיה כחלופה לספקי נשק מסורתיים."
+     },
+     "israel": {
+      "en": "None; direct competition between Turkish and Israeli rotorcraft solutions in Asian markets.",
+      "he": "ללא; מדובר בתחרות ישירה בין פתרונות תעופה טורקיים לישראליים בשווקים באסיה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/29/bangladesh-turkish-t129-helicopters"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2018/02/t129-atak-helicopter-turkey.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 32.0883,
+      "lng": 34.7541,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1400__c1",
+       "name_en": "T129 ATAK Attack Helicopters",
+       "name_he": "T129 ATAK Attack Helicopters (מסוקי קרב)",
+       "manufacturer": "Turkish Aerospace (TUSAŞ)",
+       "country": "BD",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "6 units; twin-engine configuration; contract signed 2026-12-29",
+       "specs_he": "6 יחידות; תצורת דו-מנוע; חוזה נחתם ב-29 בדצמבר 2026"
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "Rocket Artillery",
+     "typeHe": "ארטילריה רקטית",
+     "h": {
+      "en": "Germany Restarts Domestic Production of Elbit EXTRA Precision Rockets via Diehl Partnership",
+      "he": "גרמניה מחדשת ייצור מקומי של רקטות EXTRA של אלביט באמצעות שיתוף פעולה עם Diehl"
+     },
+     "s": {
+      "en": "Diehl Defence and Elbit Systems are establishing a German production base for EXTRA precision rockets (100km+ range) and 122mm training rounds.",
+      "he": "חברות Diehl Defence ואלביט מערכות מקימות בסיס ייצור בגרמניה עבור רקטות EXTRA מדויקות (לטווח של 100+ ק״מ) ורקטות אימון בקוטר 122 מ״מ."
+     },
+     "what": {
+      "en": "The strategic cooperation involves technology transfer to German industry (Diehl Metall and Elbit Systems Deutschland). The program focuses on the EXTRA precision rocket and the EuroPULS launcher, a European variant of Elbit's PULS developed with KNDS Deutschland. It also includes a 122mm training rocket with a 15km range and a practice warhead producing a visible impact signal for use on German ranges.",
+      "he": "שיתוף הפעולה האסטרטגי כולל העברת טכנולוגיה לתעשייה הגרמנית (Diehl Metall ואלביט מערכות גרמניה). התוכנית מתמקדת ברקטה המדויקת EXTRA ובמשגר ה-EuroPULS, גרסה אירופית למשגר ה-PULS שפותחה בשיתוף עם KNDS Deutschland. בנוסף, התוכנית כוללת רקטת אימון בקוטר 122 מ״מ לטווח של 15 ק״מ, המצוידת בראש קרבי לתרגול המפיק אות פגיעה ויזואלי לשימוש במטווחי אימונים בגרמניה."
+     },
+     "figs": {
+      "en": "EXTRA range: 100km+; Training rocket range: 15km; Launcher: EuroPULS",
+      "he": "טווח EXTRA: מעל 100 ק״מ; טווח רקטת אימון: 15 ק״מ; משגר: EuroPULS",
+      "val": null,
+      "buyer": "Bundeswehr (Germany)",
+      "seller": "Diehl Defence / Elbit Systems",
+      "item": "EXTRA Precision Rockets & EuroPULS"
+     },
+     "why": {
+      "en": "Ensures German operational readiness and reduces international supply dependencies by localizing production of high-precision long-range strike assets.",
+      "he": "המהלך מבטיח את המוכנות המבצעית של גרמניה ומצמצם את התלות בשרשראות אספקה בינלאומיות באמצעות לוקליזציה של ייצור אמצעי תקיפה מדויקים לטווח ארוך."
+     },
+     "israel": {
+      "en": "Major strategic win for Elbit Systems, cementing the PULS/EXTRA ecosystem as a primary rocket artillery standard for the Bundeswehr and European NATO partners.",
+      "he": "מדובר בהישג אסטרטגי משמעותי לאלביט מערכות, המקבע את המערכת האקולוגית של PULS/EXTRA כסטנדרט ארטילרי מרכזי עבור הבונדסוור ושותפות נאט״ו באירופה."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/germany-restarts-home-production-of-artillery-rockets"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/germanyrocket12.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 50.7173,
+      "lng": 7.3225,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "puls-mlrs",
+       "name_en": "PULS / EuroPULS Precision Rocket Artillery",
+       "name_he": "מערכת ארטילריה רקטית מדויקת PULS (להב)",
+       "manufacturer": "Elbit Systems",
+       "country": "Israel",
+       "category_en": "Multi-Caliber Autonomous Precision Rocket & Missile Launcher",
+       "category_he": "משגר רקטות וטילים רב-קליברי מדויק",
+       "specs_en": "Fires Accular (40 km), EXTRA (150 km, CEP <10m), Predator Hawk (300 km), and SkyStriker loitering munitions from a single universal pod architecture.",
+       "specs_he": "יכולת שיגור רקטות רומח/Accular (40 ק״מ), כידון קסום/EXTRA (150 ק״מ), נץ דורס/Predator Hawk (300 ק״מ) וחימושים משוטטים SkyStriker."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "SLBM",
+     "typeHe": "טילים בליסטיים מצוללות",
+     "h": {
+      "en": "U.S. Navy Surpasses 200 Successful Trident II D5 Launches in FCET-8 Test",
+      "he": "צי ארה״ב חצה את רף 200 השיגורים המוצלחים של טילי Trident II D5 במסגרת ניסוי FCET-8"
+     },
+     "s": {
+      "en": "The U.S. Navy successfully conducted the 201st launch of the Trident II D5 strategic weapon system during a scheduled evaluation test off California.",
+      "he": "צי ארה״ב ביצע בהצלחה את השיגור ה-201 של מערכת הנשק האסטרטגית Trident II D5 במהלך ניסוי הערכה מתוזמן מול חופי קליפורניה."
+     },
+     "what": {
+      "en": "The launches were part of Follow-on Commander Evaluation Test-8 (FCET-8), managed by the Strategic Systems Programs (SSP). The Trident II D5, originally developed in the 1980s and life-extended in 2017, remains the primary sea-based leg of the U.S. nuclear triad. The test validated the continued reliability and accuracy of the system, which accounts for approximately 70% of the U.S. deployed strategic nuclear capability.",
+      "he": "השיגורים בוצעו כחלק מניסוי FCET-8 (Follow-on Commander Evaluation Test-8), בניהול תוכניות המערכות האסטרטגיות (SSP). טיל ה-Trident II D5, שפותח במקור בשנות ה-80 ועבר הארכת חיים ב-2017, נותר הזרוע הימית המרכזית של הטריאדה הגרעינית האמריקאית. הניסוי תיקף את המשך האמינות והדיוק של המערכת, המהווה כ-70% מהיכולת הגרעינית האסטרטגית הפרוסה של ארה״ב."
+     },
+     "figs": {
+      "en": "201 successful launches to date; Service life extended to 2040s; 70% of U.S. nuclear triad",
+      "he": "201 שיגורים מוצלחים עד כה; חיי שירות הוארכו עד שנות ה-2040; 70% מהטריאדה הגרעינית של ארה״ב",
+      "val": null,
+      "buyer": "U.S. Navy",
+      "seller": "Lockheed Martin (Original OEM)",
+      "item": "Trident II D5 SLBM"
+     },
+     "why": {
+      "en": "Demonstrates the continued viability and deterrence value of the most survivable leg of the U.S. nuclear triad amid global tensions.",
+      "he": "הניסוי מדגים את החיוניות והרתעה המתמשכת של הזרוע השרידה ביותר בטריאדה הגרעינית האמריקאית בצל המתיחות העולמית."
+     },
+     "israel": {
+      "en": "None; strategic nuclear capability oversight.",
+      "he": "ללא; פיקוח על יכולות גרעיניות אסטרטגיות."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/american-submarine-fires-trident-missiles-off-california"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/u-s-navy-passes-milestone-of-two-hundred-trident-launches"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/10176267-scaled.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 39.0034,
+      "lng": -77.0336,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1400__d1",
+       "name_en": "Trident II D5 SLBM",
+       "name_he": "Trident II D5 SLBM (טילים בליסטיים מצוללות)",
+       "manufacturer": "Lockheed Martin (Original OEM)",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "201 successful launches to date; Service life extended to 2040s; 70% of U.S. nuclear triad",
+       "specs_he": "201 שיגורים מוצלחים עד כה; חיי שירות הוארכו עד שנות ה-2040; 70% מהטריאדה הגרעינית של ארה״ב"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-29-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://cdn.defence24.pl/2026/06/18/1200xpx/60sGRodng3IHk4hINgeII0qSCu9ugmppLLWMNCeM.p2df.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "The first test of its kind for an unmanned wingman. Fury fired an AIM-120",
+     "caption_he": "מערכת האוטונומיה Hivemind של Shield AI ביצעה שיגור אוטונומי ראשון של טיל AIM-120 מכטב״ם ליווי קרבי מדגם Fury.",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "YFQ-44A Fury uncrewed aircraft",
+     "context_reason": "The image depicts the specific YFQ-44A Fury aircraft mentioned in the headline, which is the subject of the autonomous missile test.",
+     "dimensions": "1200x649",
+     "local_src": "img/2026-12-29-1400/B1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/tdp-leopard-2a8-rollout.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "German Weapons Sales Approvals Jump 55 Percent to All-Time High: Report",
+     "caption_he": "גרמניה אישרה שיא של 20.7 מיליארד אירו בייצוא ביטחוני; ישראל מדורגת במקום ה-6 עם 976 מיליון אירו.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "German Leopard 2A8 main battle tank",
+     "context_reason": "The image features a prominent German-made Leopard 2A8 tank, which is highly relevant to a story about German arms export approvals and defense industry output.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-29-1400/B2.jpg"
+    },
+    "B3": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/us-arms-reexport-exemption.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies",
+     "caption_he": "ארה״ב מרחיבה את הפטורים לייצוא מחדש (ITAR) עבור ישראל ובעלות ברית NATO+5.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "US and Japanese military personnel interacting with a munitions loader",
+     "context_reason": "The image depicts military personnel from the US and a key ally (Japan) working with defense equipment, which directly illustrates the context of international defense cooperation and arms transfer po",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-29-1400/B3.jpg"
+    },
+    "B5": {
+     "url": "https://cdn.defence24.pl/2026/12/29/1200xpx/ZbGz4rnMWeJceUCtFC0ERJh31H2MXHrSlGwMKL4d.n70i.png",
+     "outlet": "Defence24 EN",
+     "caption_en": "Russia ends the year on a high note. More Su-35S aircraft delivered to the military",
+     "caption_he": "רוסיה קיבלה את המנה הרביעית והאחרונה לשנת 2026 של מטוסי קרב מדגם Su-35S",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Russian Su-35S fighter jet undergoing maintenance or pre-flight checks by UAC personnel",
+     "context_reason": "The image shows a Russian Su-35S fighter jet with UAC (United Aircraft Corporation) personnel, directly illustrating the delivery and maintenance context of the story.",
+     "dimensions": "1200x862",
+     "local_src": "img/2026-12-29-1400/B5.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2018/02/t129-atak-helicopter-turkey.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Bangladesh to Sign Deal for Turkish T129 Attack Helicopters: Report",
+     "caption_he": "בנגלדש חתמה על חוזה לרכישת שישה מסוקי קרב טורקיים מדגם T129 ATAK",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Turkish T129 ATAK attack helicopter in flight",
+     "context_reason": "The image depicts the exact military hardware (T129 ATAK helicopter) discussed in the article headline and summary.",
+     "dimensions": "1516x1000",
+     "local_src": "img/2026-12-29-1400/C1.jpg"
+    },
+    "C2": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/germanyrocket12.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Germany restarts home production of artillery rockets",
+     "caption_he": "גרמניה מחדשת ייצור מקומי של רקטות EXTRA של אלביט באמצעות שיתוף פעולה עם Diehl",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Elbit EXTRA precision rocket and training round",
+     "context_reason": "The image depicts the specific precision rocket system mentioned in the headline and summary.",
+     "dimensions": "1200x721",
+     "local_src": "img/2026-12-29-1400/C2.jpg"
+    },
+    "D1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/10176267-scaled.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "American submarine fires Trident missiles off California",
+     "caption_he": "צי ארה״ב חצה את רף 200 השיגורים המוצלחים של טילי Trident II D5 במסגרת ניסוי FCET-8",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Trident II D5 missile launch",
+     "context_reason": "The image depicts a submarine-launched ballistic missile, which directly corresponds to the Trident II D5 missile system mentioned in the story.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-29-1400/D1.jpg"
+    }
+   }
+  },
   "2026-12-29-1000": {
    "date": "2026-12-29",
    "slot": "1000",
@@ -24009,6 +24592,10 @@
       {
        "t": "Baykar Technologies",
        "u": "https://baykartech.com/en/press/akinci-scores-a-direct-hit-with-the-sahin-som-b1-cruise-missile"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42627"
       }
      ],
      "note": {
@@ -24017,6 +24604,28 @@
      },
      "photo_url": "https://baykartech.com/_next/image?url=https%3A%2F%2Fcdn.baykartech.com%2Fmedia%2Fe0pKKqAAhV1F41tx5l23ds03yM3JrfNY.jpg&w=3840&q=75",
      "photo_outlet": "Baykar Technologies",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-29-1400"
+     ],
+     "_all_countries": [
+      "tr"
+     ],
+     "_merged_facts": [
+      "Turkey's AKINCI unmanned combat aerial vehicle achieved a direct hit during its first firing test of the indigenous ŞAHİN-SOM-B1 cruise missile at the Karapınar range.",
+      "The Baykar AKINCI UCAV scored a direct hit during its first firing test with the indigenous ŞAHİN-SOM-B1 cruise missile at the Karapınar range.",
+      "The ŞAHİN-SOM-B1 was developed through cooperation between TÜBİTAK SAGE and Roketsan. The AKINCI took off from Çorlu, conducted the strike in Konya, and returned to base. This adds to the AKINCI's growing arsenal, which already includes MAM-series munitions, T"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Turkish AKINCI UCAV Successfully Tests ŞAHİN-SOM-B1 Cruise Missile",
+        "he": "כטב״ם ה-AKINCI הטורקי השלים בהצלחה ניסוי בטיל השיוט ŞAHİN-SOM-B1"
+       },
+       "t": "Defense Mirror",
+       "edition": "2026-12-29-1400"
+      }
+     ],
      "geo": {
       "lat": 39.7895,
       "lng": 32.8307,
@@ -184867,6 +185476,10 @@
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program"
+      },
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/industry/the-first-test-of-its-kind-for-an-unmanned-wingman-fury-fired-an-aim-120"
       }
      ],
      "geo": {
@@ -184897,7 +185510,7 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 14,
+     "merged_count": 15,
      "merged_from": [
       "2026-12-01-1200",
       "2026-12-01-1300",
@@ -184911,7 +185524,8 @@
       "2026-12-01-1900",
       "2026-12-03-0200",
       "2026-12-13-0200",
-      "2026-12-15-1000"
+      "2026-12-15-1000",
+      "2026-12-29-1400"
      ],
      "_all_countries": [
       "us"
