@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-29-1400",
+ "updated_at": "2026-12-29-1800",
  "dates": [
+  "2026-12-29-1800",
   "2026-12-29-1400",
   "2026-12-29-1000",
   "2026-12-29-0600",
@@ -17596,6 +17597,292 @@
   }
  ],
  "digests": {
+  "2026-12-29-1800": {
+   "date": "2026-12-29",
+   "slot": "1800",
+   "wstart": "2026-12-29T12:02:00Z",
+   "wend": "2026-12-29T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "U.S. Air Force F-35A stealth fighters utilized 32 GBU-39 Small Diameter Bombs in a precision strike against Cuba's drone and missile infrastructure in Havana.",
+      "Lockheed Martin secured a $100 million contract for the modernization of the F-35's ODIN maintenance software as the U.S. pressures Belgium to finalize an 11-jet follow-on order.",
+      "Intelligence assessments indicate China is scaling combat aircraft production toward 400 units annually by 2027, significantly outpacing Western delivery rates.",
+      "India's Astra Mk-2 air-to-air missile, targeting a 250-km range, is scheduled for final trials in March 2027.",
+      "The U.S. Air Force extended Kratos' BQM-167A target drone production with an $84.6 million contract ceiling increase."
+     ],
+     "he": [
+      "מטוסי F-35A של חיל האוויר האמריקני הטילו 32 פצצות מסוג GBU-39 (SDB) בתקיפה מדויקת נגד תשתיות כטב״ם וטילים של קובה בנמל הוואנה.",
+      "לוקהיד מרטין זכתה בחוזה של 100 מיליון דולר למודרניזציה של תוכנת התחזוקה ODIN עבור מערך ה-F-35, במקביל ללחץ אמריקני על בלגיה לאישור רכש של 11 מטוסים נוספים.",
+      "הערכות מודיעין מצביעות על כך שסין מרחיבה את כושר הייצור של מטוסי קרב לכ-400 יחידות בשנה עד 2027, קצב העולה משמעותית על זה של המערב.",
+      "טיל האוויר-אוויר ההודי Astra Mk-2, המיועד לטווח של 250 ק״מ, צפוי להיכנס לסדרת ניסויים סופית במרץ 2027.",
+      "חיל האוויר האמריקני הרחיב את ייצור כטב״מי המטרה מסוג BQM-167A של חברת קראטוס בתוספת תקציבית של 84.6 מיליון דולר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Air-to-Air Missiles",
+     "typeHe": "טילי אוויר-אוויר",
+     "h": {
+      "en": "India's Astra Mk-2 Nears Final Trials with 250-Km Range Target",
+      "he": "טיל ה-Astra Mk-2 ההודי מתקרב לניסויים סופיים עם יעד טווח של 250 ק״מ"
+     },
+     "s": {
+      "en": "India is preparing for final trials of the Astra Mk-2 air-to-air missile in March 2027, aiming for a 250-km engagement range.",
+      "he": "הודו נערכת לניסויים סופיים בטיל האוויר-אוויר Astra Mk-2 במרץ 2027, במטרה להגיע לטווח תקיפה של 250 ק״מ."
+     },
+     "what": {
+      "en": "The Astra Mk-2 is an indigenous beyond-visual-range (BVR) missile. The upcoming trials in March 2027 are a critical milestone before fleet induction.",
+      "he": "ה-Astra Mk-2 הוא טיל מעבר לטווח הראייה (BVR) מפיתוח עצמי. הניסויים הקרובים במרץ 2027 הם אבן דרך קריטית לפני כניסה לשירות בצי."
+     },
+     "figs": {
+      "en": "250-km range; Trials scheduled for March 2027.",
+      "he": "טווח של 250 ק״מ; ניסויים מתוכננים למרץ 2027.",
+      "val": "None",
+      "buyer": "Indian Air Force",
+      "seller": "DRDO",
+      "item": "Astra Mk-2 Missile"
+     },
+     "why": {
+      "en": "Enhances India's long-range aerial combat capabilities and reduces reliance on foreign missile systems.",
+      "he": "מחזק את יכולות קרב האוויר ארוכות הטווח של הודו ומפחית את התלות במערכות טילים זרות."
+     },
+     "israel": {
+      "en": "India frequently integrates Israeli sensors and electronics into its indigenous missile programs.",
+      "he": "הודו משלבת לעיתים קרובות חיישנים ואלקטרוניקה ישראלית בתוכניות הטילים העצמאיות שלה."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/astra-mk-2-nears-final-trials-in-march.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.6635,
+      "lng": 77.0505,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1800__a1",
+       "name_en": "Astra Mk-2 Missile",
+       "name_he": "Astra Mk-2 Missile (טילי אוויר-אוויר)",
+       "manufacturer": "DRDO",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "250-km range; Trials scheduled for March 2027.",
+       "specs_he": "טווח של 250 ק״מ; ניסויים מתוכננים למרץ 2027."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Fighter Software & Procurement",
+     "typeHe": "תוכנה ורכש מטוסי קרב",
+     "h": {
+      "en": "Lockheed Martin Awarded $100M for F-35 ODIN Modernization; US Urges Belgium to Buy 11 More Jets",
+      "he": "לוקהיד מרטין זכתה ב-100 מיליון דולר למודרניזציה של מערכת ה-ODIN; ארה״ב לוחצת על בלגיה לרכוש 11 מטוסים נוספים"
+     },
+     "s": {
+      "en": "Lockheed Martin received a USD 100 million contract to modernize the F-35's Operational Data Integrated Network (ODIN), while the U.S. Ambassador to Belgium urged the caretaker government to approve a multi-billion euro purchase of 11 additional F-35A fighters.",
+      "he": "לוקהיד מרטין קיבלה חוזה בשווי 100 מיליון דולר למודרניזציה של רשת הנתונים המבצעית המשולבת (ODIN) של ה-F-35, בעוד שגריר ארה״ב בבלגיה דוחק בממשלת המעבר לאשר רכישת 11 מטוסי F-35A נוספים במיליארדי אירו."
+     },
+     "what": {
+      "en": "The contract covers development and modernization services for ODIN, the cloud-based successor to the ALIS maintenance system. Simultaneously, U.S. Ambassador Bill White is pressuring Belgium's caretaker government to finalize a pending order for 11 F-35s, arguing that previous caretaker governments have approved similar defense contracts despite political deadlock.",
+      "he": "החוזה כולל שירותי פיתוח ומודרניזציה עבור ODIN, היורשת מבוססת הענן של מערכת התחזוקה ALIS. במקביל, שגריר ארה״ב ביל וייט מפעיל לחץ על ממשלת המעבר בבלגיה להשלים הזמנה תלויה ועומדת של 11 מטוסי F-35, בטענה שממשלות מעבר קודמות אישרו חוזים ביטחוניים דומים למרות המבוי הסתום הפוליטי."
+     },
+     "figs": {
+      "en": "USD 100M for ODIN software; 11 additional F-35A jets proposed for Belgium.",
+      "he": "100 מיליון דולר עבור תוכנת ODIN; 11 מטוסי F-35A נוספים שהוצעו לבלגיה.",
+      "val": "100000000",
+      "buyer": "US Department of War / Belgium (Proposed)",
+      "seller": "Lockheed Martin",
+      "item": "F-35 ODIN Modernization / F-35A Fighters"
+     },
+     "why": {
+      "en": "Ensuring the reliability of the F-35's logistics backbone (ODIN) is critical for fleet readiness, while expanding the European F-35 user base strengthens NATO interoperability.",
+      "he": "הבטחת האמינות של עמוד השדרה הלוגיסטי של ה-F-35 (מערכת ה-ODIN) קריטית למוכנות הצי, בעוד שהרחבת בסיס המשתמשים האירופי ב-F-35 מחזקת את הקישוריות בנאט״ו."
+     },
+     "israel": {
+      "en": "As an F-35 operator, Israel benefits from ODIN software stability and the continued expansion of the global F-35 supply chain and user community.",
+      "he": "כמפעילת F-35, ישראל נהנית מהיציבות של תוכנת ה-ODIN ומהמשך ההתרחבות של שרשרת האספקה וקהילת המשתמשים העולמית במטוס."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-ambassador-urges-belgiums-government-to-purchase-new-batch-of-lockheed-martin-f-35-lightning-ii-fighters"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/German-Air-Force-completes-its-first-F-35A-Lightning-II-flights-at-U.S.-training-base-in-Arkansas-02.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.9033,
+      "lng": -77.2288,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Industrial Intelligence",
+     "typeHe": "מודיעין תעשייתי",
+     "h": {
+      "en": "China Scales Fighter Production Toward 400 Units Annually by 2027",
+      "he": "סין מרחיבה את ייצור מטוסי הקרב לכ-400 יחידות בשנה עד 2027"
+     },
+     "s": {
+      "en": "China is rapidly expanding its aerospace manufacturing capacity, aiming to produce up to 400 J-20, J-35, and J-16 fighters per year by 2027, surpassing the current U.S. F-35 delivery rate.",
+      "he": "סין מרחיבה במהירות את כושר הייצור האווירי שלה, במטרה לייצר עד 400 מטוסי קרב מדגמי J-20, J-35 ו-J-16 בשנה עד 2027, קצב העולה על שיעור האספקה הנוכחי של מטוסי F-35 בארה״ב."
+     },
+     "what": {
+      "en": "The J-20 fleet is estimated at 320-350 units as of mid-2025, with annual production reaching 70-80 units. Expansion at Chengdu and three other sites is expected to drive this to 400 units across multiple platforms (J-20, J-35A, J-16) by 2027. This industrial surge mirrors China's previous naval expansion and focuses on replacing 700 legacy third-generation fighters.",
+      "he": "צי מטוסי ה-J-20 נאמד ב-320 עד 350 יחידות נכון לאמצע 2025, כאשר הייצור השנתי הגיע ל-70 עד 80 יחידות. התרחבות במפעלי צ'נגדו ובשלושה אתרים נוספים צפויה להביא את הייצור ל-400 יחידות על פני מספר פלטפורמות (J-20, J-35A, J-16) עד שנת 2027. זינוק תעשייתי זה משקף את ההתרחבות הימית הקודמת של סין ומתמקד בהחלפת 700 מטוסי דור שלישי מיושנים."
+     },
+     "figs": {
+      "en": "400 fighters/year target; 320-350 J-20s currently in service; 70-80 J-20s produced annually in 2024.",
+      "he": "יעד של 400 מטוסי קרב בשנה; 320-350 מטוסי J-20 בשירות כיום; 70-80 מטוסי J-20 יוצרו בשנה ב-2024.",
+      "val": "400",
+      "buyer": "People's Liberation Army Air Force (PLAAF)",
+      "seller": "Chengdu Aircraft Industry Group / Shenyang Aircraft Corporation",
+      "item": "J-20, J-35, J-16 Fighters"
+     },
+     "why": {
+      "en": "The ability to mass-produce fifth-generation and advanced fourth-generation fighters at this scale threatens to erode the qualitative and quantitative edge of Western air forces in the Pacific.",
+      "he": "היכולת לייצר בהמונים מטוסי קרב מהדור החמישי ודור רביעי מתקדם בקנה מידה כזה מאיימת לשחוק את היתרון האיכותי והכמותי של חילות האוויר המערביים באוקיינוס השקט."
+     },
+     "israel": {
+      "en": "While focused on the Pacific, China's industrial scaling influences global arms markets and the technological benchmarks Israel must meet to maintain air superiority.",
+      "he": "למרות המיקוד באוקיינוס השקט, קנה המידה התעשייתי של סין משפיע על שוקי הנשק העולמיים ועל המדדים הטכנולוגיים שישראל חייבת לעמוד בהם כדי לשמור על עליונות אווירית."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/29/china-400-j20-j35-j16-production"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2024/12/air-force-j-20.webp",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 39.8471,
+      "lng": 116.3161,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-1800__b2",
+       "name_en": "J-20, J-35, J-16 Fighters",
+       "name_he": "J-20, J-35, J-16 Fighters (מודיעין תעשייתי)",
+       "manufacturer": "Chengdu Aircraft Industry Group / Shenyang Aircraft Corporation",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "400 fighters/year target; 320-350 J-20s currently in service; 70-80 J-20s produced annually in 2024.",
+       "specs_he": "יעד של 400 מטוסי קרב בשנה; 320-350 מטוסי J-20 בשירות כיום; 70-80 מטוסי J-20 יוצרו בשנה ב-2024."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-29-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/German-Air-Force-completes-its-first-F-35A-Lightning-II-flights-at-U.S.-training-base-in-Arkansas-02.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "German Air Force pilots completed the first flights of a German F-35A Lightning II on Dec. 9, 2026, at Ebbing Air National Guard Base in Fort Smith, Arkansas. The flights were carried out under the U.S. Foreign Military Sales program and mark a milestone in Germany",
+     "caption_he": "לוקהיד מרטין זכתה ב-100 מיליון דולר למודרניזציה של מערכת ה-ODIN; ארה״ב לוחצת על בלגיה לרכוש 11 מטוסים נוספים",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "german air force pilots completed the first flights of a german f-35a lightning ii on dec. 9, 2026, at ebbing air national guard base in fort smith, arkansas. the flights were carried out under the u.s. foreign military sales program and mark a milestone in germany",
+     "context_reason": "Article photo matched keywords: f-35a, f-35, the, for",
+     "dimensions": "1200x798",
+     "local_src": "img/2026-12-29-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2024/12/air-force-j-20.webp",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "With 400 J-20, J-35, and J-16 produced each year, China is set to replicate its naval strategy with combat aircraft",
+     "caption_he": "סין מרחיבה את ייצור מטוסי הקרב לכ-400 יחידות בשנה עד 2027",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Chinese J-20 stealth fighter aircraft on a runway",
+     "context_reason": "The image depicts a J-20 fighter, which is explicitly mentioned in the article as one of the primary aircraft being produced in the context of China's aerospace manufacturing expansion.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-29-1800/B2.jpg"
+    }
+   }
+  },
   "2026-12-29-1400": {
    "date": "2026-12-29",
    "slot": "1400",
@@ -19805,6 +20092,10 @@
      },
      "src": [
       {
+       "t": "DoD News",
+       "u": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat"
+      },
+      {
        "t": "Defence24 EN",
        "u": "https://defence24.com/geopolitics/secretary-hegseth-details-f-35-strikes-on-cuba"
       },
@@ -19819,6 +20110,14 @@
       {
        "t": "Inside Defense",
        "u": "https://insidedefense.com/insider/f-35s-strike-cuban-military-facilities-democrats-condemn-trump-over-war-powers"
+      },
+      {
+       "t": "Air & Space Forces",
+       "u": "https://www.airandspaceforces.com/us-strikes-cuba-drone-site"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-f-35-fighters-hit-havana-with-32-gbu-39-small-diameter-bombs-released-nine-minutes-before-impact"
       }
      ],
      "note": {
@@ -19845,9 +20144,10 @@
        "he": "הפנטגון אישר רשמית כי מטוסי חמקן מסוג F-35 לייטנינג 2 הם הכלים ששימשו את פיקוד הדרום של ארה״ב לביצוע התקיפות."
       }
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-12-28-1800"
+      "2026-12-28-1800",
+      "2026-12-29-1800"
      ],
      "_all_countries": [
       "us"
@@ -19865,6 +20165,14 @@
        },
        "t": "Inside Defense",
        "edition": "2026-12-28-1800"
+      },
+      {
+       "h": {
+        "en": "F-35A Stealth Fighters Deploy 32 SDB Munitions in Havana Precision Strike",
+        "he": "מטוסי F-35A הטילו 32 חימושי SDB בתקיפה מדויקת בהוואנה"
+       },
+       "t": "Air & Space Forces",
+       "edition": "2026-12-29-1800"
       }
      ],
      "geo": {
@@ -45349,6 +45657,10 @@
       {
        "t": "Defense Mirror",
        "u": "https://www.defensemirror.com/news/42579"
+      },
+      {
+       "t": "Armada International",
+       "u": "https://www.armadainternational.com/2026/12/atmos-truck-howitzers-will-replace-finlands-coast-artillery-foc"
       }
      ],
      "geo": {
@@ -45380,9 +45692,29 @@
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "merged_from": [
-      "2026-12-22-0600"
+      "2026-12-22-0600",
+      "2026-12-29-1800"
      ],
-     "merged_count": 3
+     "merged_count": 4,
+     "_all_countries": [
+      "fi",
+      "il"
+     ],
+     "_merged_facts": [
+      "The Finnish Navy has selected Elbit Systems' ATMOS 155mm truck-mounted howitzer to replace its aging fixed coastal artillery. The decision follows a competitive tender where ATMOS was the only system to meet all military capability requirements.",
+      "The Finnish Ministry of Defence selected the Elbit Systems ATMOS 155 mm/52 calibre self-propelled howitzer to replace legacy 130 mm fixed-turret guns. The system enables 'shoot-and-scoot' capabilities with a 40 km range and 8 rounds per minute fire rate.",
+      "The ATMOS system features an integrated navigation and computerized fire control system with automatic laying and assisted loading. It is designed to replace 1984-era 53TK guns, providing enhanced survivability through rapid displacement. While exact quantitie"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Finland Selects Elbit Systems ATMOS 155 mm Howitzers for Coastal Defense",
+        "he": "פינלנד בחרה בתותחי ATMOS 155 מ״מ מתוצרת אלביט מערכות להגנת חופים"
+       },
+       "t": "Armada International",
+       "edition": "2026-12-29-1800"
+      }
+     ]
     },
     {
      "id": "C2",
