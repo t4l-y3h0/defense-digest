@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-28-2200",
+ "updated_at": "2026-12-29-0600",
  "dates": [
+  "2026-12-29-0600",
   "2026-12-28-2200",
   "2026-12-28-1800",
   "2026-12-28-1400",
@@ -17593,6 +17594,134 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-29-0600": {
+   "date": "2026-12-29",
+   "slot": "0600",
+   "wstart": "2026-12-28T20:03:00Z",
+   "wend": "2026-12-29T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Pentagon's Defense Innovation Unit (DIU) launched a competition offering USD 300,000 for high-speed, autonomous interceptors designed to counter turbojet-powered Group 3 strike drones.",
+      "Bangladesh finalized a USD 2.3 billion government-to-government contract with China's CATIC for 20 Chengdu J-10CE multirole fighters, backed by a 10-year financing arrangement.",
+      "No verified Domain C (strike) or Domain D (naval) developments qualified under the strict 24-hour freshness, deduplication, and technology-only gating criteria for the 0600 run window."
+     ],
+     "he": [
+      "מנהלת החדשנות הביטחונית של הפנטגון (DIU) השיקה תחרות בהיקף של עד 300,000 דולר לפיתוח מיירטים מהירים ואוטונומיים לסיכול כטב״מים תוקפים מונעי טורבו-סילון מקטגוריה 3.",
+      "בנגלדש חתמה על עסקת רכש ממשלתית מול תאגיד CATIC הסיני בהיקף 2.3 מיליארד דולר לאספקת 20 מטוסי קרב רב-משימתיים מדגם J-10CE בפריסת תשלומים לעשור.",
+      "לא זוהו פיתוחים ביטחוניים-טכנולוגיים מאומתים בתחומי התקיפה (תחום C) או הימי (תחום D) שעמדו בקריטריוני סף העדכניות (24 שעות), מניעת הכפילויות והמיקוד הטכנולוגי הנדרשים עבור חלון זמן זה."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Counter-UAS",
+     "typeHe": "לוחמה נגד כטב״מים",
+     "h": {
+      "en": "Pentagon DIU Launches Challenge for Autonomous Interceptors Against Jet-Powered Drones",
+      "he": "הפנטגון השיק אתגר לפיתוח מיירטים אוטונומיים נגד כטב״מים מונעי טורבו-סילון"
+     },
+     "s": {
+      "en": "The Defense Innovation Unit is offering up to USD 300,000 in prize money for high-speed interceptors capable of neutralizing turbojet-powered Group 3 drones. Solicitations require fully automated engagement and rapid production scalability to 100 interceptors per month within two months of award.",
+      "he": "מנהלת החדשנות הביטחונית (DIU) מקצה פרס של עד 300,000 דולר לפיתוח מיירטים מהירים המסוגלים להשמיד כטב״מים מונעי טורבו-סילון מקטגוריה 3. הדרישה כוללת מעגל יירוט אוטונומי מקצה לקצה ויכולת ייצור סדרתי של 100 מיירטים בחודש בתוך חודשיים מההתקשרות."
+     },
+     "what": {
+      "en": "The Defense Innovation Unit (DIU) issued a solicitation targeting Group 3 unmanned aerial systems (56 to 1,320 lbs), specifically addressing low-cost turbojet-powered platforms like recent Shahed variants deployed by Russia and Iran. Interceptors must engage targets flying at 500 to 600 km/h at altitudes between 600 and 30,000 feet. The Pentagon prioritizes end-to-end machine-to-machine (M2M) automated fire-control architectures capable of acquiring external sensor cues and engaging targets without human pilot intervention. Desired performance parameters include rapid cold-start-to-fire timelines, low-RCS/infrared signature tracking, and resilience against GPS denial, heavy electronic jamming, and degraded weather. Demonstrations are slated for April 2027 following a January 22, 2027 submission deadline.",
+      "he": "מנהלת החדשנות הביטחונית של הפנטגון (DIU) פרסמה קול קורא ייעודי לסיכול כטב״מים מקטגוריה 3 (משקל 56 עד 1,320 ליברות), במטרה לתת מענה לאיום הגובר של חימושים משוטטים וכטב״מים זולים מונעי טורבו-סילון דוגמת דגמי השאהד האחרונים של רוסיה ואיראן. המיירטים נדרשים להשמיד מטרות הנעות במהירויות של 500 עד 600 קמ״ש וברום טיסה של 600 עד 30,000 רגל. הפנטגון מעניק עדיפות מובהקת לארכיטקטורת תקשורת מכונה-למכונה (M2M) אוטונומית מקצה לקצה, הקולטת נתוני מכ״ם וחיישנים חיצוניים ומבצעת רכישה ונעילה מבלי צורך בהתערבות אנושית. המפרט מחייב מעבר מהיר ממצב כבוי לשיגור, עמידות בפני חסימות ל״א ושיבושי GPS, יכולת התמודדות עם תנאי מזג אוויר קשים ויירוט מטרות בעלות חתימת מכ״ם ותרמית נמוכה. מועד הגשת ההצעות נקבע ל-22 בינואר 2027, לקראת הדגמות שטח באפריל 2027."
+     },
+     "figs": {
+      "en": "Prize pool: up to USD 300,000; Target flight envelope: 500–600 km/h at 600–30,000 ft altitude; Target mass: 56–1,320 lbs (Group 3); Production ramp: 100 interceptors/month within 60 days post-contract; Demo milestone: April 2027.",
+      "he": "סך הפרס: עד 300,000 דולר; מעטפת טיסה למטרה: 500–600 קמ״ש ברום 600–30,000 רגל; משקל מטרה: 56–1,320 ליברות (קטגוריה 3); קצב ייצור מבוקש: 100 מיירטים בחודש תוך 60 יום מחתימת חוזה; מועד הדגמה מבצעית: אפריל 2027.",
+      "val": "USD 300,000",
+      "buyer": "U.S. Department of War / Defense Innovation Unit (DIU)",
+      "seller": "Open commercial competition",
+      "item": "Low-cost high-speed autonomous C-UAS interceptor system"
+     },
+     "why": {
+      "en": "Turbojet-powered one-way attack drones break legacy C-UAS paradigms by outrunning slow prop-driven counter-drone platforms while remaining excessively cheap compared to high-end surface-to-air missiles like Patriot or NASAMS. DIU is driving an asymmetric cost-per-kill solution with high-rate industrial manufacturing to absorb mass saturation raids.",
+      "he": "כטב״מים מונעי טורבו-סילון מערערים את מערכי ההגנה האווירית הטקטיים: הם מהירים מכדי שייורטו על ידי מיירטים מונעי מדחף, אך זולים מכדי להצדיק שיגור טילי נ״מ מתקדמים כדוגמת פטריוט או NASAMS. היוזמה של DIU מבקשת לגבש מענה אסימטרי בעלות נמוכה ובקצבי ייצור המוניים המסוגלים לבלום מתקפות רוויה."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli air defense doctrine facing Iranian jet-propelled Shahed-238 and derivative attack drones. Israeli defense primes (Rafael, Elbit, IAI) developing hard-kill C-UAS interceptors and low-SWaP automated seekers could find direct export and co-development opportunities under U.S. DIU and irregular warfare rapid-fielding pathways.",
+      "he": "בעל השלכות ישירות על תפיסת ההגנה האווירית של צה״ל מול חדירת כטב״מים איראניים מונעי סילון דוגמת שאהד-238. התעשיות הביטחוניות הישראליות (רפאל, אלביט ותע״א) המפתחות מיירטים קינטיים קלי-משקל וראשי ביות אוטונומיים עשויות להשתלב בתוכניות אלו במסגרת שת״פ מול משרד ההגנה האמריקאי."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302684337.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.9711,
+      "lng": -77.1835,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-29-0600__a1",
+       "name_en": "Low-cost high-speed autonomous C-UAS interceptor system",
+       "name_he": "Low-cost high-speed autonomous C-UAS interceptor system (לוחמה נגד כטב״מים)",
+       "manufacturer": "Open commercial competition",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Prize pool: up to USD 300,000; Target flight envelope: 500–600 km/h at 600–30,000 ft altitude; Target mass: 56–1,320 lbs (Group 3); Production ramp: 100 interceptors/month within 60 days post-contract; Demo milestone: April 2027.",
+       "specs_he": "סך הפרס: עד 300,000 דולר; מעטפת טיסה למטרה: 500–600 קמ״ש ברום 600–30,000 רגל; משקל מטרה: 56–1,320 ליברות (קטגוריה 3); קצב ייצור מבוקש: 100 מיירטים בחודש תוך 60 יום מחתימת חוזה; מועד הדגמה מבצעית: אפריל 2027."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-29-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302684337.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+     "caption_he": "הפנטגון השיק אתגר לפיתוח מיירטים אוטונומיים נגד כטב״מים מונעי טורבו-סילון",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Wreckage of a Shahed-136 drone on display in a museum setting",
+     "context_reason": "The image depicts a jet-powered or similar high-speed drone, which is the specific subject matter of the DIU interceptor challenge described in the article.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-29-0600/A1.jpg"
+    }
+   }
+  },
   "2026-12-28-2200": {
    "date": "2026-12-28",
    "slot": "2200",
@@ -27662,6 +27791,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Indian Defence News",
        "u": "https://www.indiandefensenews.in/2026/12/bangladesh-air-force-signs-landmark-g2g.html"
+      },
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/bangladesh-signs-on-the-dotted-line-for-j-10-fighters"
       }
      ],
      "note": {
@@ -27670,6 +27803,28 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://idrw.org/wp-content/uploads/2026/12/bangladesh-prime-minister-tarique-rahman-led-inset-government-is-all-set-to-buy-chinese-j-10ce-fig-274043237-16x9_0.webp",
      "photo_outlet": "IDRW",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-29-0600"
+     ],
+     "_all_countries": [
+      "bd"
+     ],
+     "_merged_facts": [
+      "Bangladesh has finalized a government-to-government deal with China's CATIC to acquire 20 J-10CE multirole combat aircraft to modernize its air force.",
+      "The Bangladesh Air Force signed a government-to-government contract valued at USD 2.3 billion with China's CATIC for 20 Chengdu J-10CE 4.5-generation multirole fighters. The contract includes pilot training, logistics, external fuel tanks, and ancillary infrastructure, with initial deliveries expected in 2027 under a 10-year financing schedule.",
+      "The contract was concluded at Air Headquarters in Dhaka between the Bangladeshi interim government and China National Aero-Technology Import & Export Corporation (CATIC). The financial structure allocates USD 1.25 billion directly for the airframes (averaging "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Bangladesh Signs USD 2.3 Billion Contract for 20 Chinese J-10CE Multirole Fighters",
+        "he": "בנגלדש חתמה על עסקת ענק בסך 2.3 מיליארד דולר לרכש 20 מטוסי קרב סיניים מדגם J-10CE"
+       },
+       "t": "Asian Military Review",
+       "edition": "2026-12-29-0600"
+      }
+     ],
      "geo": {
       "lat": 31.9131,
       "lng": 34.8261,
