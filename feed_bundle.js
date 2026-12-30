@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-30-1400",
+ "updated_at": "2026-12-30-1800",
  "dates": [
+  "2026-12-30-1800",
   "2026-12-30-1400",
   "2026-12-30-1000",
   "2026-12-30-0600",
@@ -17594,6 +17595,138 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-30-1800": {
+   "date": "2026-12-30",
+   "slot": "1800",
+   "wstart": "2026-12-30T12:02:00Z",
+   "wend": "2026-12-30T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Turkey confirms removal of Russian S-400 systems, seeking F-35 program re-entry.",
+      "Norway activates first Lockheed Martin TPY-4 radar for NATO northern air surveillance.",
+      "Two Taiwanese F-16s collide during ground taxiing at Tucson, Arizona training base.",
+      "The US Navy has initiated the development of 'Silent Anvil' (SAA-LT), a new 250 lb-class air-launched standoff weapon for anti-submarine warfare (ASW).",
+      "The program seeks to provide both manned patrol aircraft and unmanned aerial systems (UAS) with a cost-effective capability to engage subsurface threats from safe distances."
+     ],
+     "he": [
+      "טורקיה מאשרת את הוצאת מערכות ה-S-400 הרוסיות במטרה לחזור לתוכנית ה-F-35.",
+      "נורווגיה מפעילה את מכ״ם ה-TPY-4 הראשון מתוצרת לוקהיד מרטין לניטור אווירי של נאט״ו בצפון.",
+      "שני מטוסי F-16 טייוואניים התנגשו במהלך הסעה על הקרקע בבסיס אימונים בטוסון, אריזונה.",
+      "הצי האמריקני מתניע את פיתוח מערכת ה-'Silent Anvil' (SAA-LT), חימוש גלישה מנגד חדש במשקל 250 ליברות המיועד ללוחמה נגד צוללות (ASW).",
+      "התוכנית נועדה לצייד מטוסי סיור מאוישים וכטב״מים ביכולת תקיפה מנגד של איומים תת-מימיים בעלות נמוכה וממרחק בטוח."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "ASW Weaponry",
+     "typeHe": "חימוש נגד צוללות",
+     "h": {
+      "en": "US Navy Issues RFI for Silent Anvil Standoff ASW Glide Weapon",
+      "he": "הצי האמריקני פרסם בקשה לקבלת מידע (RFI) עבור Silent Anvil: חימוש גלישה מנגד ללוחמה נגד צוללות (ASW)"
+     },
+     "s": {
+      "en": "The US Navy is seeking industry input for the Silent Anvil (SAA-LT), a 250 lb-class air-launched standoff glide weapon designed for anti-submarine warfare (ASW) from manned and unmanned platforms.",
+      "he": "הצי האמריקני מבקש מהתעשייה מידע על ה-Silent Anvil (SAA-LT), חימוש גלישה מנגד בשיגור אווירי בקטגוריית 250 ליברות, המיועד ללוחמה נגד צוללות (ASW) מפלטפורמות מאוישות ובלתי מאוישות."
+     },
+     "what": {
+      "en": "The Silent Anvil (SAA-LT) program focuses on the fast-track development, testing, and prototyping of a cost-effective, lightweight standoff ASW delivery system. The weapon is intended to be compatible with manned aircraft like the P-8A Poseidon and various unmanned aerial systems (UAS). Categorized in the 250 lb-class, the system aims to allow aircraft to engage subsurface targets without entering the immediate threat envelope of enemy anti-air defenses.",
+      "he": "תוכנית ה-Silent Anvil (SAA-LT) מתמקדת בפיתוח מואץ, בניסויים ובבניית אבות-טיפוס של מערכת שיגור ASW קלת-משקל ובעלת כדאיות כלכלית. החימוש מיועד להתאמה למטוסים מאוישים דוגמת ה-P-8A פוסידון ולמגוון כטב״מים. המערכת, המסווגת בקטגוריית ה-250 ליברות, נועדה לאפשר לכלי טיס לתקוף מטרות תת-מימיות מבלי להיכנס למעטפת האיום של מערכות ההגנה האווירית של האויב."
+     },
+     "figs": {
+      "en": "250 lb-class weapon; RFI issued for fast-track prototyping",
+      "he": "חימוש בקטגוריית 250 ליברות; פורסם RFI לפיתוח אבות-טיפוס מואץ",
+      "val": "None disclosed",
+      "buyer": "US Navy",
+      "seller": "Industry (RFI stage)",
+      "item": "Silent Anvil (SAA-LT)"
+     },
+     "why": {
+      "en": "This initiative reflects a strategic shift toward standoff ASW capabilities, reducing the vulnerability of maritime patrol assets while increasing the engagement envelope against modern, quiet submarine threats.",
+      "he": "יוזמה זו משקפת תפנית אסטרטגית לעבר יכולות ASW מנגד, המצמצמת את פגיעותם של מערכי הסיור הימי תוך הרחבת מעטפת התקיפה מול איומי צוללות מודרניות ושקטות."
+     },
+     "israel": {
+      "en": "The development of lightweight standoff ASW weapons is highly relevant to Israel's naval strategy, particularly for potential integration with Israeli-made UAS (like the Hermes 900) or maritime patrol assets facing regional subsurface threats in the Mediterranean and Red Seas.",
+      "he": "פיתוח חימוש ASW קל-משקל מנגד רלוונטי ביותר לאסטרטגיה הימית של ישראל, ובמיוחד לשילוב פוטנציאלי בכטב״מים מתוצרת ישראלית (כגון ה״הרמס 900״) או במטוסי סיור ימי המתמודדים עם איומים תת-מימיים אזוריים בים התיכון ובים סוף."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery"
+      },
+      {
+       "t": "navalnewscom",
+       "u": "https://x.com/navalnewscom/status/2138304524984918048"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2025/07/An-artists-rendering-depicts-a-High-Altitude-Anti-Submarine-Warfare-Weapon-Capability-or-HAAWC-in-flight-Boeing-image-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 38.6909,
+      "lng": -76.9908,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1800__d1",
+       "name_en": "Silent Anvil (SAA-LT)",
+       "name_he": "Silent Anvil (SAA-LT) (חימוש נגד צוללות)",
+       "manufacturer": "Industry (RFI stage)",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "250 lb-class weapon; RFI issued for fast-track prototyping",
+       "specs_he": "חימוש בקטגוריית 250 ליברות; פורסם RFI לפיתוח אבות-טיפוס מואץ"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-30-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2025/07/An-artists-rendering-depicts-a-High-Altitude-Anti-Submarine-Warfare-Weapon-Capability-or-HAAWC-in-flight-Boeing-image-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+     "caption_he": "הצי האמריקני פרסם בקשה לקבלת מידע (RFI) עבור Silent Anvil: חימוש גלישה מנגד ללוחמה נגד צוללות (ASW)",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Artist rendering of an air-launched anti-submarine glide weapon in flight",
+     "context_reason": "The image depicts a standoff anti-submarine glide weapon, which is the specific subject of the article regarding the US Navy's Silent Anvil program.",
+     "dimensions": "1600x1237",
+     "local_src": "img/2026-12-30-1800/D1.jpg"
+    }
+   }
+  },
   "2026-12-30-1400": {
    "date": "2026-12-30",
    "slot": "1400",
@@ -18127,6 +18260,14 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/30/two-taiwan-air-force-f-16s-collide-while-taxiing-at-arizona-training-base"
+      },
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/taiwanese-f-16-fighters-collide-fire-tucson-airport"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42632"
       }
      ],
      "note": {
@@ -18135,6 +18276,18 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://www.airandspaceforces.com/app/uploads/2024/05/8335324-900x600.jpg",
      "photo_outlet": "Air & Space Forces",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-30-1800"
+     ],
+     "_all_countries": [
+      "tw"
+     ],
+     "_merged_facts": [
+      "Two F-16 Fighting Falcons from the Taiwan Air Force collided and caught fire on the ground at a Tucson, Arizona training base; both pilots escaped safely.",
+      "Two Taiwanese F-16 Block 20 fighters collided on the ground at Tucson International Airport, Arizona, during routine taxiing. No injuries were reported, but both aircraft sustained damage.",
+      "The incident occurred on December 29, 2026, when a trailing F-16 struck the tail of a lead aircraft under air traffic control instructions. The jets are part of the 162nd Wing’s pilot training program. Both pilots escaped safely."
+     ],
      "geo": {
       "lat": 25.1671,
       "lng": 121.5838,
@@ -18711,6 +18864,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence Industry Europe",
        "u": "https://defence-industry.eu/norway-says-first-of-11-lockheed-martin-tpy-4-radars-installed-strengthening-natos-eyes-in-the-north"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/norway-installs-first-new-radar-to-watch-russian-aircraft"
       }
      ],
      "typeHe": "מכ״ם הגנה אווירית",
@@ -18720,6 +18877,18 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Norway-says-first-of-11-Lockheed-Martin-TPY-4-radars-installed-strengthening-NATOs-eyes-in-the-north-01.jpg",
      "photo_outlet": "Defence Industry Europe",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-30-1800"
+     ],
+     "_all_countries": [
+      "no"
+     ],
+     "_merged_facts": [
+      "Norway has installed the first of 11 Lockheed Martin TPY-4 air surveillance radars at Vågsøy. The deployment is part of a 15.9 billion NOK program to modernize the national radar network by 2030.",
+      "Norway has deployed the first of 11 planned TPY-4 long-range air surveillance radars at Vågsøy. This radar chain is designed to enhance NATO's situational awareness in the High North.",
+      "The TPY-4 is a software-defined, ground-based radar capable of detecting advanced aerial threats. The installation at Vågsøy marks the beginning of a strategic radar network aimed at monitoring Russian aircraft activity in the Arctic region."
+     ],
      "geo": {
       "lat": 60.0842,
       "lng": 10.8494,
@@ -67901,6 +68070,18 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.defensemirror.com/news/42633"
       },
       {
+       "t": "Meta-Defense",
+       "u": "https://meta-defense.fr/en/2026/12/30/turkey-s400-removal-f35-return"
+      },
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35"
+      },
+      {
+       "t": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/turkey-russian-s-400-defense-systems-f-35-access"
+      },
+      {
        "t": "presamiga (X)",
        "u": "https://x.com/presamiga/status/2136413872122708126"
       }
@@ -67947,7 +68128,7 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "עיראק הביעה עניין ברכישת מערכות ה-S-400 מטורקיה, צעד שעשוי לסלול את הדרך להשלמת העסקה מול ארצות הברית."
       }
      },
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-20-1000",
       "2026-12-25-1400",
