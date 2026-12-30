@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-30-1000",
+ "updated_at": "2026-12-30-1400",
  "dates": [
+  "2026-12-30-1400",
   "2026-12-30-1000",
   "2026-12-30-0600",
   "2026-12-29-2200",
@@ -17593,6 +17594,323 @@
   }
  ],
  "digests": {
+  "2026-12-30-1400": {
+   "date": "2026-12-30",
+   "slot": "1400",
+   "wstart": "2026-12-30T08:02:00Z",
+   "wend": "2026-12-30T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Turkey officially confirms the complete removal of Russian-made S-400 long-range air defense systems from its territory, sending formal notification to U.S. Defense Secretary Pete Hegseth.",
+      "The departure of the S-400 batteries eliminates the main statutory and political obstacle under U.S. law, clearing a path for Ankara's potential reinstatement into the F-35 Joint Strike Fighter program.",
+      "While the system's exact destination remains undisclosed following Indonesia's denial of procurement, the relocation reshapes Eastern Mediterranean and NATO integrated air defense dynamics.",
+      "North Korea will deploy two new strategic missile units equipped with mobile ICBMs for combat duty starting January 2027.",
+      "Denmark has finalized a USD 38.87 million deal to procure U.S.-built Combatant Craft Medium (CCM) boats for its naval special forces."
+     ],
+     "he": [
+      "טורקיה אישרה רשמית את הוצאתן המלאה של מערכות ההגנה האווירית לטווח ארוך מדגם S-400 מתוצרת רוסיה משטחה, ושיגרה הודעה רשמית לשר ההגנה האמריקני פיט הגסת׳.",
+      "פינוי סוללות ה-S-400 מסיר את המכשול המשפטי והפוליטי המרכזי תחת החוק האמריקני, ומכשיר את הדרך להחזרתה האפשרית של אנקרה לתוכנית מטוסי הקרב F-35.",
+      "אף שיעד העברת המערכות נותר חסוי לאחר שהאינדונזים הכחישו את רכישתן, הצעד משנה את מאזן ההגנה האווירית והמערך המוכלל במזרח הים התיכון ובנאט״ו.",
+      "צפון קוריאה תציב שתי יחידות טילים אסטרטגיות חדשות המצוידות בטילים בליסטיים בין-יבשתיים (ICBM) ניידים בכוננות מבצעית החל מינואר 2027.",
+      "דנמרק חתמה על עסקה בשווי 38.87 מיליון דולר לרכישת סירות פשיטה מהירות מדגם Combatant Craft Medium (CCM) עבור הכוחות המיוחדים של הצי."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KP",
+     "countryHe": "צפון קוריאה",
+     "type": "Strategic Missiles",
+     "typeHe": "טילים אסטרטגיים",
+     "h": {
+      "en": "North Korea to Deploy New Mobile ICBM Units in January 2027",
+      "he": "צפון קוריאה תכניס יחידות טילים בליסטיים בין-יבשתיים (ICBM) ניידים לשירות מבצעי בינואר 2027"
+     },
+     "s": {
+      "en": "Leader Kim Jong Un announced that two newly organized strategic missile units will place mobile ICBMs on combat duty starting next month.",
+      "he": "המנהיג קים ג'ונג און הודיע כי שתי יחידות טילים אסטרטגיות חדשות יציבו טילים בליסטיים בין-יבשתיים ניידים בכוננות מבצעית החל מינואר 2027."
+     },
+     "what": {
+      "en": "The expansion involves two newly formed units within the strategic missile forces. These units are equipped with mobile intercontinental ballistic missiles (ICBMs), enhancing the survivability and reach of North Korea's nuclear-capable force. The move is framed as a direct expansion of the country's strategic deterrence capabilities.",
+      "he": "ההתרחבות כוללת שתי יחידות חדשות שהוקמו במסגרת כוחות הטילים האסטרטגיים. יחידות אלו מצוידות בטילים בליסטיים בין-יבשתיים (ICBM) על משגרים ניידים, מה שמשפר את שרידות המערך ואת טווח הפעולה של הכוח הגרעיני הצפון קוריאני. המהלך מוצג כהרחבה ישירה של יכולות ההרתעה האסטרטגיות של המדינה."
+     },
+     "figs": {
+      "en": "2 new strategic units; Mobile ICBM platforms; Combat duty start: January 2027",
+      "he": "2 יחידות אסטרטגיות חדשות; פלטפורמות ICBM ניידות; תחילת כוננות: ינואר 2027",
+      "val": null,
+      "buyer": "North Korea",
+      "seller": "Domestic production",
+      "item": "Mobile ICBM Units"
+     },
+     "why": {
+      "en": "Signifies a material increase in North Korea's operational nuclear-capable missile inventory and a shift toward higher readiness for mobile strategic assets.",
+      "he": "המהלך מעיד על גידול משמעותי במלאי המבצעי של טילים בעלי יכולת גרעינית בצפון קוריאה ומעבר למוכנות גבוהה יותר של נכסים אסטרטגיים ניידים."
+     },
+     "israel": {
+      "en": "North Korean missile advancements often correlate with technology transfers to Iran, impacting the long-range threat landscape for Israel.",
+      "he": "התקדמות בטכנולוגיית הטילים של צפון קוריאה קשורה לעיתים קרובות להעברות טכנולוגיה לאיראן, מה שמשפיע על איום הטילים ארוכי הטווח על ישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2025/08/AFP__20230218__AR-20230218192445_KINQ1_JK3_0450-1_192442636__v1__HighRes__NKoreaFire-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 38.9994,
+      "lng": 125.6998,
+      "label_en": "North Korea (Pyongyang / Missile General Bureau)",
+      "label_he": "צפון קוריאה (פיונגיאנג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1400__c1",
+       "name_en": "Mobile ICBM Units",
+       "name_he": "Mobile ICBM Units (טילים אסטרטגיים)",
+       "manufacturer": "Domestic production",
+       "country": "KP",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "2 new strategic units; Mobile ICBM platforms; Combat duty start: January 2027",
+       "specs_he": "2 יחידות אסטרטגיות חדשות; פלטפורמות ICBM ניידות; תחילת כוננות: ינואר 2027"
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DK",
+     "countryHe": "דנמרק",
+     "type": "Special Operations Craft",
+     "typeHe": "כלי שיט לכוחות מיוחדים",
+     "h": {
+      "en": "Denmark Orders ReconCraft Combatant Craft Medium Boats for Naval Special Forces",
+      "he": "דנמרק רוכשת סירות פשיטה מדגם Combatant Craft Medium (CCM) עבור הקומנדו הימי"
+     },
+     "s": {
+      "en": "Denmark follows Norway in procuring U.S.-built Combatant Craft Medium (CCM) boats in a deal valued at approximately USD 38.87 million.",
+      "he": "דנמרק מצטרפת לנורווגיה ורוכשת סירות פשיטה מהירות מדגם CCM מתוצרת ארה״ב בעסקה ששוויה נאמד בכ-38.87 מיליון דולר."
+     },
+     "what": {
+      "en": "Denmark is acquiring fast combatant boats built by ReconCraft LLC in the United States. These Combatant Craft Medium (CCM) vessels are designed for naval special operations forces, providing high-speed insertion, extraction, and maritime interdiction capabilities. The CCM is a stealthy, reconfigurable platform capable of operating in high-threat environments.",
+      "he": "דנמרק רוכשת סירות קרב מהירות שנבנו על ידי חברת ReconCraft LLC בארה״ב. כלי שיט אלו, מדגם Combatant Craft Medium (CCM), מיועדים לכוחות המיוחדים של הצי ומספקים יכולות חדירה, חילוץ וחסימה ימית במהירות גבוהה. ה-CCM היא פלטפורמה חשאית בעלת יכולת שינוי תצורה המותאמת לפעולה בסביבות מאוימות."
+     },
+     "figs": {
+      "en": "USD 38.87 million contract value; Seller: ReconCraft LLC",
+      "he": "שווי חוזה: 38.87 מיליון דולר; מוכרת: ReconCraft LLC",
+      "val": "38,870,000 USD",
+      "buyer": "Denmark",
+      "seller": "ReconCraft LLC",
+      "item": "Combatant Craft Medium (CCM) boats"
+     },
+     "why": {
+      "en": "Standardizes special operations maritime mobility across key NATO Nordic allies, enhancing interoperability during Baltic and North Sea operations.",
+      "he": "מביא לסטנדרטיזציה של ניידות ימית לכוחות מיוחדים בקרב בעלות ברית מרכזיות בנאט״ו באזור המדינות הנורדיות, ומשפר את יכולת הפעולה המשותפת (Interoperability) במבצעים בים הבלטי ובים הצפוני."
+     },
+     "israel": {
+      "en": "The CCM platform represents the high-end of special operations maritime technology, relevant to Israeli naval commando (Shayetet 13) capability benchmarks.",
+      "he": "פלטפורמת ה-CCM מייצגת את קצה הטכנולוגיה הימית לכוחות מיוחדים, ומהווה אמת מידה ליכולות הקומנדו הימי (שייטת 13)."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/denmark-follows-norway-in-buying-reconcraft-llc-combatant-craft-medium-boats-for-special-operations-forces"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Denmark-follows-Norway-in-buying-ReconCraft-LLC-Combatant-Craft-Medium-boats-for-special-operations-forces-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 32.2395,
+      "lng": 34.5782,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1400__d1",
+       "name_en": "Combatant Craft Medium (CCM) boats",
+       "name_he": "Combatant Craft Medium (CCM) boats (כלי שיט לכוחות מיוחדים)",
+       "manufacturer": "ReconCraft LLC",
+       "country": "DK",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "USD 38.87 million contract value; Seller: ReconCraft LLC",
+       "specs_he": "שווי חוזה: 38.87 מיליון דולר; מוכרת: ReconCraft LLC"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Naval Logistics",
+     "typeHe": "לוגיסטיקה ימית",
+     "h": {
+      "en": "Sikorsky Awarded $57.7M for CH-53K Naval Transport and Maintenance Equipment",
+      "he": "סיקורסקי זכתה בחוזה בהיקף 57.7 מיליון דולר לאספקת ציוד תובלה ותחזוקה עבור מסוקי ה-CH-53K."
+     },
+     "s": {
+      "en": "The U.S. Navy awarded Sikorsky a USD 57.7 million contract to provide specialized support equipment for the Marine Corps' CH-53K King Stallion fleet through 2031.",
+      "he": "הצי האמריקאי העניק לסיקורסקי חוזה בשווי 57.7 מיליון דולר לאספקת ציוד תמיכה ייעודי למערך מסוקי ה-CH-53K של חיל הנחתים (המארינס), שייפרס עד שנת 2031."
+     },
+     "what": {
+      "en": "The contract covers air transport support equipment and technical data packages. Specific items include 64 main rotor stands, tail rotor stands, pylon struts, main landing gear kneeling actuators, engine supports, tie-down sets, and 192 low-profile jack sets. This equipment is critical for the preparation, loading, and maintenance of the heavy-lift helicopters during naval expeditionary air transport.",
+      "he": "החוזה כולל ציוד תמיכה לתובלה אווירית וחבילות נתונים טכניים. הפריטים כוללים 64 מעמדים לרוטור ראשי, מעמדים לרוטור זנב, תומכי פיילון, מפעילים הידראוליים לכני נחיתה, תומכי מנוע, ערכות קשירה ו-192 ערכות ג'קים בעלי פרופיל נמוך. ציוד זה חיוני להכנה, להעמסה ולתחזוקה של מסוקי התובלה הכבדה במהלך משימות שינוע ימיות."
+     },
+     "figs": {
+      "en": "USD 57.7 million total value; 64 main rotor stands; 192 jack sets; Timeline: through September 2031",
+      "he": "שווי כולל: 57.7 מיליון דולר; 64 מעמדי רוטור ראשי; 192 ערכות ג'קים; לוח זמנים: עד ספטמבר 2031",
+      "val": "57,700,000 USD",
+      "buyer": "US Navy",
+      "seller": "Sikorsky (Lockheed Martin)",
+      "item": "CH-53K Support Equipment"
+     },
+     "why": {
+      "en": "Ensures the operational readiness and deployability of the CH-53K fleet, which is central to the U.S. Marine Corps' Force Design 2030 expeditionary capabilities.",
+      "he": "החוזה מבטיח את המוכנות המבצעית ויכולת הפריסה של מערך ה-CH-53K, המהווה מרכיב מרכזי ביכולות המשלח של חיל הנחתים במסגרת תוכנית Force Design 2030."
+     },
+     "israel": {
+      "en": "Israel is a primary operator of the CH-53K (King Stallion); maintenance and transport equipment standards established by the U.S. Navy directly influence IAF logistics for the platform.",
+      "he": "ישראל היא מפעילה מרכזית של ה-CH-53K (״יסעור 2025״/״פרא״); תקני ציוד התחזוקה והתובלה שקובע הצי האמריקאי משפיעים ישירות על הלוגיסטיקה של חיל האוויר עבור פלטפורמה זו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/sikorsky-ch53k-transport-equipment-us"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2022/09/usmc-ch53k-king-stallion.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 39.02,
+      "lng": -76.9867,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1400__d2",
+       "name_en": "CH-53K Support Equipment",
+       "name_he": "CH-53K Support Equipment (לוגיסטיקה ימית)",
+       "manufacturer": "Sikorsky (Lockheed Martin)",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "USD 57.7 million total value; 64 main rotor stands; 192 jack sets; Timeline: through September 2031",
+       "specs_he": "שווי כולל: 57.7 מיליון דולר; 64 מעמדי רוטור ראשי; 192 ערכות ג'קים; לוח זמנים: עד ספטמבר 2031"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-30-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-1189941869.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+     "caption_he": "טורקיה פינתה את מערכות ה-S-400 הרוסיות משטחה כדי לסלול את הדרך לחזרתה לתוכנית ה-F-35",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Russian S-400 Triumf air defense radar system",
+     "context_reason": "The image depicts the distinct radar component of the S-400 air defense system, which is the central subject of the article regarding Turkey's removal of the hardware.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-30-1400/A1.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2025/08/AFP__20230218__AR-20230218192445_KINQ1_JK3_0450-1_192442636__v1__HighRes__NKoreaFire-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "North Korea to Deploy New Mobile ICBM Units in January 2027",
+     "caption_he": "צפון קוריאה תכניס יחידות טילים בליסטיים בין-יבשתיים (ICBM) ניידים לשירות מבצעי בינואר 2027",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "North Korean leader Kim Jong Un on a television broadcast",
+     "context_reason": "The image shows the North Korean leader, who is the central figure mentioned in the story regarding the deployment of ICBM units.",
+     "dimensions": "1600x1061",
+     "local_src": "img/2026-12-30-1400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Denmark-follows-Norway-in-buying-ReconCraft-LLC-Combatant-Craft-Medium-boats-for-special-operations-forces-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Denmark is buying fast boats built in the United States for its naval special forces, in a deal worth about $38.87 million. The U.S. Department of War said on Dec. 23 that it had signed the contract with ReconCraft LLC, a boatbuilder in Clackamas, Oregon, for Combatant Craft Medium (CCM) boats.",
+     "caption_he": "דנמרק רוכשת סירות פשיטה מדגם Combatant Craft Medium (CCM) עבור הקומנדו הימי",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Combatant Craft Medium (CCM) boat",
+     "context_reason": "The image depicts a Combatant Craft Medium (CCM) boat, which is the exact military hardware system discussed in the article.",
+     "dimensions": "1200x673",
+     "local_src": "img/2026-12-30-1400/D1.jpg"
+    },
+    "D2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2022/09/usmc-ch53k-king-stallion.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Sikorsky Wins $57.7M US Navy Contract for CH-53K Transport Equipment",
+     "caption_he": "סיקורסקי זכתה בחוזה בהיקף 57.7 מיליון דולר לאספקת ציוד תובלה ותחזוקה עבור מסוקי ה-CH-53K.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "CH-53K King Stallion helicopter performing an external lift",
+     "context_reason": "The image depicts the exact military aircraft (CH-53K) mentioned in the headline and summary, illustrating its transport capabilities.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-30-1400/D2.jpg"
+    }
+   }
+  },
   "2026-12-30-1000": {
    "date": "2026-12-30",
    "slot": "1000",
@@ -67575,6 +67893,14 @@
        "u": "https://defence-industry.eu/turkiyes-defense-ministry-says-it-has-started-giving-up-s-400-systems-which-could-clear-way-for-f-35-purchase"
       },
       {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42633"
+      },
+      {
        "t": "presamiga (X)",
        "u": "https://x.com/presamiga/status/2136413872122708126"
       }
@@ -67621,10 +67947,11 @@
        "he": "עיראק הביעה עניין ברכישת מערכות ה-S-400 מטורקיה, צעד שעשוי לסלול את הדרך להשלמת העסקה מול ארצות הברית."
       }
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-20-1000",
-      "2026-12-25-1400"
+      "2026-12-25-1400",
+      "2026-12-30-1400"
      ],
      "_all_countries": [
       "iq",
@@ -67651,6 +67978,14 @@
        },
        "t": "Defence Industry Europe",
        "edition": "2026-12-25-1400"
+      },
+      {
+       "h": {
+        "en": "Turkey Removes Russian S-400 SAM Systems to Pave Way for F-35 Re-admission",
+        "he": "טורקיה פינתה את מערכות ה-S-400 הרוסיות משטחה כדי לסלול את הדרך לחזרתה לתוכנית ה-F-35"
+       },
+       "t": "Defense News",
+       "edition": "2026-12-30-1400"
       }
      ]
     },
