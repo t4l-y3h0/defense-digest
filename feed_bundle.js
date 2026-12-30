@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-30-1800",
+ "updated_at": "2026-12-30-2200",
  "dates": [
+  "2026-12-30-2200",
   "2026-12-30-1800",
   "2026-12-30-1400",
   "2026-12-30-1000",
@@ -17595,6 +17596,610 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-30-2200": {
+   "date": "2026-12-30",
+   "slot": "2200",
+   "wstart": "2026-12-30T16:03:00Z",
+   "wend": "2026-12-30T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Lockheed Martin secures a massive USD 58.62 billion multiyear contract to triple PAC-3 MSE production capacity to 2,000 interceptors annually.",
+      "Neros begins shipping its 'Bandit' autonomous drone-killer, capable of 300 km/h speeds, to the U.S. Marine Corps, SOCOM, and Ukraine to counter Shahed-class threats.",
+      "India advances a ₹3.25 Lakh Crore (approx. USD 39B) deal for 96 TATA-manufactured Rafale fighters, with French negotiators returning in January 2027.",
+      "Anduril's Fury CCA spotted with a new unidentified air-to-surface weapon, signaling an expansion of its mission set beyond air-to-air combat.",
+      "German authorities investigate a Russian-linked arson plot targeting a critical drone interceptor component manufacturer in Baden-Württemberg."
+     ],
+     "he": [
+      "לוקהיד מרטין הבטיחה חוזה רב-שנתי בהיקף של 58.62 מיליארד דולר לשילוש כושר הייצור של מיירטי PAC-3 MSE ל-2,000 יחידות בשנה.",
+      "חברת Neros החלה באספקת מיירט הכטב״מים האוטונומי 'Bandit', המגיע למהירות של 300 קמ״ש, למארינס, לפיקוד המבצעים המיוחדים (SOCOM) ולאוקראינה, במטרה להתמודד עם איומי כטב״מים מסוג שאהד.",
+      "הודו מקדמת עסקת ענק בשווי 3.25 לאק קרוֹר רופי (כ-39 מיליארד דולר) לרכישת 96 מטוסי רפאל בייצור מקומי של חברת TATA, כאשר המשלחת הצרפתית צפויה לשוב להמשך מגעים בינואר 2027.",
+      "כטב״ם הליווי הקרבי (CCA) מדגם Fury של חברת אנדוריל נצפה כשהוא נושא חימוש אוויר-קרקע חדש ולא מזוהה, דבר המעיד על הרחבת משימותיו מעבר לקרבות אוויר-אוויר.",
+      "רשויות גרמניה חוקרות ניסיון הצתה בחסות רוסיה שכוונה נגד יצרן רכיבים קריטיים למיירטי כטב״מים במדינת באדן-וירטמברג."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Lockheed Martin Secures $58.6B Multiyear Contract to Triple PAC-3 MSE Production",
+      "he": "לוקהיד מרטין זכתה בחוזה רב-שנתי בשווי 58.6 מיליארד דולר לשילוש ייצור מיירטי PAC-3 MSE"
+     },
+     "s": {
+      "en": "Lockheed Martin will increase annual production of PAC-3 MSE interceptors from 600 to 2,000 units under a new 7-year framework agreement with the U.S. Department of War.",
+      "he": "לוקהיד מרטין תגדיל את הייצור השנתי של מיירטי PAC-3 MSE מ-600 ל-2,000 יחידות במסגרת הסכם מסגרת חדש ל-7 שנים עם משרד ההגנה האמריקני."
+     },
+     "what": {
+      "en": "The USD 58.62 billion deal utilizes the Pentagon's new Acquisition Transformation Strategy, providing steady multiyear orders to de-risk industry investment. Lockheed Martin has already increased output by 60% over the last two years, delivering 620 missiles in 2025. The contract includes a shared-savings financing model and covers the adaptation of the interceptor for U.S. Navy warships and the development of cheaper and longer-range variants.",
+      "he": "העסקה, בשווי 58.62 מיליארד דולר, מבוססת על אסטרטגיית הרכש החדשה של הפנטגון, המספקת הזמנות רב-שנתיות יציבות להפחתת סיכוני השקעה בתעשייה. לוקהיד מרטין כבר הגדילה את התפוקה ב-60% בשנתיים האחרונות, עם אספקה של 620 טילים בשנת 2025. החוזה כולל מודל מימון של חיסכון משותף ומכסה את התאמת המיירט לספינות מלחמה של הצי האמריקני ופיתוח גרסאות זולות יותר וארוכות טווח."
+     },
+     "figs": {
+      "en": "USD 58.62B contract; 2,000 units/year target; 7-year framework.",
+      "he": "חוזה בשווי 58.62 מיליארד דולר; יעד של 2,000 יחידות בשנה; מסגרת ל-7 שנים.",
+      "val": "58.62B USD",
+      "buyer": "U.S. Department of War",
+      "seller": "Lockheed Martin",
+      "item": "PAC-3 MSE Interceptors"
+     },
+     "why": {
+      "en": "Addresses critical global shortages in air defense interceptors driven by combat usage in Ukraine and the Middle East, while stabilizing the defense industrial base.",
+      "he": "המהלך מהווה מענה למחסור עולמי קריטי במיירטי הגנה אווירית הנובע מהשימוש המבצעי באוקראינה ובמזרח התיכון, תוך ייצוב הבסיס התעשייתי הביטחוני."
+     },
+     "israel": {
+      "en": "Israel operates Patriot systems; increased global production capacity ensures interceptor availability for U.S. allies amid regional tensions.",
+      "he": "ישראל מפעילה מערכות פטריוט; הגדלת כושר הייצור העולמי מבטיחה זמינות מיירטים לבעלות ברית של ארה״ב בצל המתיחות האזורית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/Lockheed-Martin-receives-first-GM-Defense-made-PAC-3-MSE-components-just-22-days-after-signing-production-contract.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "update_of": {
+      "edition": "2026-11-17",
+      "id": "A6",
+      "uid": "2026-11-17__A6",
+      "date": "2026-11-17",
+      "h": {
+       "en": "Northrop Grumman lands USD 1.6B Lockheed Martin order for Patriot PAC-3 MSE rocket motors",
+       "he": "נורת'רופ גראמן זוכה בהזמנה של 1.6 מיליארד דולר מלוקהיד מרטין לייצור מנועים רקטיים לטילי פטריוט PAC-3 MSE"
+      },
+      "prev_summary": {
+       "en": "Lockheed Martin announced plans to triple PAC-3 MSE production capacity and target the first flight of the PAC-3 ACE variant in 2027.",
+       "he": "לוקהיד מרטין הודיעה על תוכניות לשילוש כושר הייצור של מיירטי PAC-3 MSE ועל טיסת בכורה מתוכננת לגרסת ה-PAC-3 ACE בשנת 2027."
+      },
+      "new_info": {
+       "en": "Lockheed Martin secured a specific $58.6 billion, 7-year framework contract to increase annual PAC-3 MSE production from 600 to 2,000 units.",
+       "he": "לוקהיד מרטין חתמה על חוזה מסגרת לשבע שנים בשווי 58.6 מיליארד דולר להגדלת הייצור השנתי של מיירטי PAC-3 MSE מ-600 ל-2,000 יחידות."
+      }
+     },
+     "geo": {
+      "lat": 39.0834,
+      "lng": -76.8926,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "patriot-pac3",
+       "name_en": "Patriot PAC-3 MSE / LTAMDS",
+       "name_he": "מערכת פטריוט PAC-3 MSE ומכ״ם LTAMDS",
+       "manufacturer": "RTX (Raytheon) & Lockheed Martin",
+       "country": "United States",
+       "category_en": "Long-Range Air & Ballistic Missile Defense",
+       "category_he": "מערכת הגנה אווירית ויירוט טילים בליסטיים",
+       "specs_en": "Dual-pulse solid rocket motor with 180 attitude control motors (ACMs) for hit-to-kill kinetic intercept against TBM, aeroballistic, and cruise missiles.",
+       "specs_he": "מיירט Hit-to-Kill דו-פולסי עם 180 מנועי ניהוג זעירים ליירוט טילים בליסטיים טקטיים, טילי שיוט ומטרות מתמרנות."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "C-UAS",
+     "typeHe": "לוחמה בכטב״ם",
+     "h": {
+      "en": "Neros Ships 'Bandit' Autonomous Drone-Killer to US Marines and Ukraine",
+      "he": "חברת Neros מספקת את מיירט הכטב״מים האוטונומי 'Bandit' למארינס ולאוקראינה"
+     },
+     "s": {
+      "en": "Neros has begun deliveries of its Bandit interceptor, a high-speed drone designed to collide with and destroy Shahed-class loitering munitions.",
+      "he": "חברת Neros החלה באספקת מיירט ה-Bandit, כטב״ם מהיר שנועד להתנגש בחימושים משוטטים ממשפחת השאהד ולהשמידם."
+     },
+     "what": {
+      "en": "The Bandit interceptor reaches speeds of 300 km/h (186 mph) with an engagement range of 15 kilometers. It was developed from a 'blank sheet' to delivery in less than nine months. The system is designed to provide a low-cost kinetic solution against Iranian-made Shahed drones. Future iterations aim for 400 km/h to intercept jet-powered variants.",
+      "he": "מיירט ה-Bandit מגיע למהירות של 300 קמ״ש עם טווח יירוט של 15 קילומטרים. הוא פותח מ'דף חלק' והגיע לשלב האספקה תוך פחות מתשעה חודשים. המערכת נועדה לספק פתרון קינטי בעלות נמוכה נגד כטב״מי שאהד מתוצרת איראן. גרסאות עתידיות שואפות להגיע למהירות של 400 קמ״ש כדי ליירט גם גרסאות מונעות סילון."
+     },
+     "figs": {
+      "en": "300 km/h speed; 15 km range; <9 month development cycle.",
+      "he": "מהירות 300 קמ״ש; טווח 15 ק״מ; מחזור פיתוח של פחות מ-9 חודשים.",
+      "val": "None disclosed",
+      "buyer": "USMC, SOCOM, Ukraine",
+      "seller": "Neros",
+      "item": "Bandit Interceptor Drone"
+     },
+     "why": {
+      "en": "Provides a scalable, autonomous counter-UAS capability to protect ground forces from mass-produced loitering munitions.",
+      "he": "המערכת מספקת יכולת אוטונומית וניתנת להרחבה להגנה נגד כטב״מים (C-UAS) עבור כוחות קרקעיים מפני חימושים משוטטים בייצור המוני."
+     },
+     "israel": {
+      "en": "High-speed, low-cost interceptor technology is highly relevant to the IDF's ongoing challenges with Hezbollah and Iranian loitering munitions.",
+      "he": "טכנולוגיית מיירטים מהירה וזולה רלוונטית מאוד לאתגרי צה״ל מול חימושים משוטטים של חזבאללה ואיראן."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 38.682,
+      "lng": -77.0076,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-2200__a2",
+       "name_en": "Bandit Interceptor Drone",
+       "name_he": "Bandit Interceptor Drone (לוחמה בכטב״ם)",
+       "manufacturer": "Neros",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "300 km/h speed; 15 km range; <9 month development cycle.",
+       "specs_he": "מהירות 300 קמ״ש; טווח 15 ק״מ; מחזור פיתוח של פחות מ-9 חודשים."
+      }
+     ]
+    },
+    {
+     "id": "A3",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "type": "CBRN Defense",
+     "typeHe": "הגנת אב״כ",
+     "h": {
+      "en": "UK MoD Seeks £38.7M Support for Biological Weapons Detection Systems",
+      "he": "משרד ההגנה הבריטי מבקש תמיכה בשווי 38.7 מיליון ליש״ט למערכות גילוי נשק ביולוגי"
+     },
+     "s": {
+      "en": "The UK is seeking in-service support for its C-CBRN capabilities, including the SPINNAKER-based Biological Surveillance and Collector System (BSCS).",
+      "he": "בריטניה מבקשת תמיכה טכנית עבור יכולות ה-C-CBRN שלה, כולל מערכת המעקב והאיסוף הביולוגית (BSCS) המבוססת על מערכת SPINNAKER."
+     },
+     "what": {
+      "en": "The contract covers calibration, maintenance, and repair of CBRN equipment for the Reconnaissance and Exploitation Team. The BSCS is a deployable Class 3 containment system used for detecting Biological Warfare Agents (BWA). The potential 10-year deal is estimated at £38.7M excluding VAT.",
+      "he": "החוזה מכסה כיול, תחזוקה ותיקון של ציוד אב״כ עבור צוות הסיור והניצול. ה-BSCS היא מערכת הכלה ניידת מסוג Class 3 המשמשת לגילוי סוכני לוחמה ביולוגית (BWA). העסקה הפוטנציאלית ל-10 שנים מוערכת ב-38.7 מיליון ליש״ט ללא מע״מ."
+     },
+     "figs": {
+      "en": "£38.7M value; 10-year potential duration (2028-2038).",
+      "he": "שווי 38.7 מיליון ליש״ט; משך פוטנציאלי של 10 שנים (2028-2038).",
+      "val": "38.7M GBP",
+      "buyer": "UK Defence Equipment and Support",
+      "seller": "TBD (Thales manufactures SPINNAKER)",
+      "item": "C-CBRN DIM Support"
+     },
+     "why": {
+      "en": "Ensures long-term operational readiness for detecting and identifying chemical and biological threats.",
+      "he": "מבטיח מוכנות מבצעית ארוכת טווח לגילוי וזיהוי איומים כימיים וביולוגיים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli CBRN defense standards and potential industrial cooperation in detection technologies.",
+      "he": "רלוונטי לתקני הגנת אב״כ ישראליים ולשיתוף פעולה תעשייתי פוטנציאלי בטכנולוגיות גילוי."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/britain-seeks-support-for-biological-weapons-detection-kit"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/10/cbrn.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 51.6074,
+      "lng": -0.2155,
+      "label_en": "United Kingdom (MoD / London)",
+      "label_he": "בריטניה (משרד ההגנה / לונדון)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-2200__a3",
+       "name_en": "C-CBRN DIM Support",
+       "name_he": "C-CBRN DIM Support (הגנת אב״כ)",
+       "manufacturer": "TBD (Thales manufactures SPINNAKER)",
+       "country": "UK",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "£38.7M value; 10-year potential duration (2028-2038).",
+       "specs_he": "שווי 38.7 מיליון ליש״ט; משך פוטנציאלי של 10 שנים (2028-2038)."
+      }
+     ]
+    },
+    {
+     "id": "A4",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "type": "C-UAS Supply Chain",
+     "typeHe": "שרשרת אספקה נגד כטב״ם",
+     "h": {
+      "en": "Germany Probes Russian Sabotage Plot Against Drone Interceptor Supplier",
+      "he": "גרמניה חוקרת מזימת חבלה רוסית נגד ספק של מיירטי כטב״מים."
+     },
+     "s": {
+      "en": "Federal prosecutors have taken over an investigation into two Latvian nationals suspected of planning an arson attack on a defense facility in Baden-Württemberg.",
+      "he": "תובעים פדרליים נטלו לידיהם את החקירה בעניינם של שני אזרחים לטבים החשודים בתכנון פיגוע הצתה במתקן ביטחוני בבאדן-וירטמברג."
+     },
+     "what": {
+      "en": "The targeted company manufactures critical components for interceptor drones used by Germany, NATO, and Ukraine. Authorities believe the suspects received instructions from Russian state agencies. Sabotage incidents against European defense infrastructure have reportedly increased by 16% in the last year.",
+      "he": "החברה שהייתה יעד למתקפה מייצרת רכיבים קריטיים למיירטי כטב״מים המשמשים את גרמניה, נאט״ו ואוקראינה. הרשויות מעריכות כי החשודים פעלו בהנחיית סוכנויות ממשלתיות רוסיות. על פי הדיווחים, מקרי החבלה נגד תשתיות ביטחוניות באירופה עלו ב-16% בשנה האחרונה."
+     },
+     "figs": {
+      "en": "2 suspects detained; 16% increase in sabotage incidents reported.",
+      "he": "2 חשודים נעצרו; דווח על עלייה של 16% במקרי החבלה.",
+      "val": "None disclosed",
+      "buyer": "N/A",
+      "seller": "Unnamed Baden-Württemberg Defense Firm",
+      "item": "Interceptor Drone Components"
+     },
+     "why": {
+      "en": "Highlights the vulnerability of the European defense industrial base to covert Russian operations aimed at disrupting aid to Ukraine.",
+      "he": "האירוע מדגיש את פגיעות הבסיס התעשייתי-ביטחוני האירופי למבצעים רוסיים חשאיים שמטרתם לשבש את הסיוע לאוקראינה."
+     },
+     "israel": {
+      "en": "Israel faces similar hybrid threats to its defense supply chain; underscores the need for enhanced industrial security.",
+      "he": "ישראל מתמודדת עם איומים היברידיים דומים על שרשרת האספקה הביטחונית שלה; הדבר מדגיש את הצורך בהידוק האבטחה התעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/germany-russia-drone-supplier"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2025/03/AFP__20250303__marquardt-cduweekl250303_np5od__v1__HighRes__CduWeeklyPressConference-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 50.7269,
+      "lng": 6.8884,
+      "label_en": "Germany (BAAINBw / Bundeswehr)",
+      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-2200__a4",
+       "name_en": "Interceptor Drone Components",
+       "name_he": "Interceptor Drone Components (שרשרת אספקה נגד כטב״ם)",
+       "manufacturer": "Unnamed Baden-Württemberg Defense Firm",
+       "country": "DE",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "2 suspects detained; 16% increase in sabotage incidents reported.",
+       "specs_he": "2 חשודים נעצרו; דווח על עלייה של 16% במקרי החבלה."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "CCA",
+     "typeHe": "כטב״ם ליווי קרבי",
+     "h": {
+      "en": "Anduril Fury CCA Spotted with New Unidentified Air-to-Surface Weapon",
+      "he": "כטב״ם ה-Fury של אנדוריל נצפה נושא חימוש אוויר-קרקע חדש ולא מזוהה."
+     },
+     "s": {
+      "en": "A YFQ-44A Fury Collaborative Combat Aircraft was observed flying with a mystery store on its wing pylon during the Emerald Flag 26-3 exercise.",
+      "he": "כלי טיס קרבי שיתופי (CCA) מדגם YFQ-44A Fury נצפה בטיסה כשעל מתלה הכנף שלו מותקן חימוש מסתורי, וזאת במהלך תרגיל Emerald Flag 26-3."
+     },
+     "what": {
+      "en": "The aircraft was spotted near Mexico Beach, Florida, carrying an unidentified weapon on a BRU-78 Dual Carriage System rack. This marks a departure from previous tests which focused exclusively on AIM-120 AMRAAM air-to-air missiles. Anduril has previously indicated plans to integrate the Barracuda 500M cruise missile into the Fury's arsenal.",
+      "he": "המטוס נצפה ליד מקסיקו ביץ', פלורידה, כשהוא נושא חימוש לא מזוהה על מתלה מסוג BRU-78. מדובר בשינוי מניסויים קודמים שהתמקדו אך ורק בטילי אוויר-אוויר מסוג AIM-120 AMRAAM. אנדוריל ציינה בעבר תוכניות לשילוב טיל השיוט Barracuda 500M בארסנל של ה-Fury."
+     },
+     "figs": {
+      "en": "YFQ-44A platform; BRU-78 rack; Emerald Flag 26-3 exercise.",
+      "he": "פלטפורמת YFQ-44A; מתלה BRU-78; תרגיל Emerald Flag 26-3.",
+      "val": "None disclosed",
+      "buyer": "U.S. Air Force (Testing)",
+      "seller": "Anduril",
+      "item": "Fury CCA Weapon Integration"
+     },
+     "why": {
+      "en": "Demonstrates the evolving multi-mission capability of CCAs, moving from pure air superiority roles to air-to-surface strike missions.",
+      "he": "הניסוי מדגים את היכולת הרב-משימתית המתפתחת של כטב״מי ליווי קרביים, העוברים מתפקידי עליונות אווירית טהורים למשימות תקיפה אוויר-קרקע."
+     },
+     "israel": {
+      "en": "The development of multi-role CCAs is a key area of interest for the IAF and Israeli industries like IAI and Elbit as they define future combat structures.",
+      "he": "פיתוח כטב״מי ליווי רב-משימתיים הוא תחום עניין מרכזי עבור חיל האוויר והתעשיות הישראליות, דוגמת תע״א ואלביט, בבואן להגדיר את מבני הקרב העתידיים."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/fury-drone-flying-with-mystery-store.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 39.0411,
+      "lng": -76.92,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "ICBM",
+     "typeHe": "טיל בין-יבשתי",
+     "h": {
+      "en": "U.S. Air Force Conducts Minuteman III ICBM Test Launch 'Glory Trip 257'",
+      "he": "חיל האוויר האמריקני ביצע שיגור ניסוי של טיל בליסטי בין-יבשתי מדגם מינוטמן 3 במסגרת 'Glory Trip 257'."
+     },
+     "s": {
+      "en": "A Minuteman III ICBM flew 4,000 miles at 15,000 mph from California to a Pacific test range to validate system reliability.",
+      "he": "טיל בליסטי בין-יבשתי מדגם מינוטמן 3 גמא מרחק של 4,000 מייל במהירות של 15,000 מייל לשעה, בטיסה מקליפורניה לשטח ניסויים באוקיינוס השקט, וזאת לצורך אימות אמינות המערכת."
+     },
+     "what": {
+      "en": "The launch, designated Glory Trip 257, was conducted by Air Force Global Strike Command. The missile was randomly selected from the 91st Missile Wing in North Dakota and transported 1,800 miles to Vandenberg for the test. This was the third Minuteman III test of 2026.",
+      "he": "השיגור, שסומן כ-Glory Trip 257, בוצע על ידי פיקוד התקיפה הגלובלית של חיל האוויר האמריקני. הטיל נבחר באקראי מכנף הטילים ה-91 המוצבת בצפון דקוטה והועבר למרחק של 1,800 מייל לבסיס ונדנברג לצורך הניסוי. מדובר בניסוי השלישי של טיל מינוטמן 3 בשנת 2026."
+     },
+     "figs": {
+      "en": "4,000 mile range; 15,000 mph speed; 3rd test of 2026.",
+      "he": "טווח 4,000 מייל; מהירות 15,000 מייל לשעה; ניסוי שלישי לשנת 2026.",
+      "val": "None disclosed",
+      "buyer": "U.S. Air Force",
+      "seller": "Boeing (Original Manufacturer)",
+      "item": "Minuteman III ICBM"
+     },
+     "why": {
+      "en": "Routine validation of the U.S. nuclear triad's land-based leg to ensure deterrent readiness.",
+      "he": "אימות שגרתי של הזרוע היבשתית בשילוש הגרעיני האמריקני, שנועד להבטיח את מוכנות ההרתעה."
+     },
+     "israel": {
+      "en": "Strategic context of U.S. nuclear readiness and global deterrence posture.",
+      "he": "ההקשר האסטרטגי של המוכנות הגרעינית האמריקנית ותפיסת ההרתעה הגלובלית."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2025/02/minutemaniii-scaled.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "update_of": {
+      "edition": "2026-11-17",
+      "id": "C10",
+      "uid": "2026-11-17__C10",
+      "date": "2026-11-17",
+      "h": {
+       "en": "U.S. Air Force schedules unarmed Minuteman III ICBM test (Glory Trip 257) overlapping APEC summit",
+       "he": "חיל האוויר האמריקאי קובע ניסוי שיגור של טיל בין-יבשתי Minuteman III במקביל לפסגת APEC"
+      },
+      "prev_summary": {
+       "en": "The U.S. Air Force announced a scheduled launch window for an unarmed Minuteman III ICBM test flight designated Glory Trip 257.",
+       "he": "חיל האוויר האמריקאי הודיע על חלון שיגור מתוכנן לניסוי בטיל בליסטי בין-יבשתי מסוג מיניטמן 3, המכונה Glory Trip 257."
+      },
+      "new_info": {
+       "en": "The U.S. Air Force successfully executed the Glory Trip 257 test launch, with the missile traveling 4,000 miles to a Pacific test range.",
+       "he": "חיל האוויר האמריקאי ביצע בהצלחה את ניסוי השיגור Glory Trip 257, במסגרתו גמע הטיל מרחק של 4,000 מיילים לעבר טווח ניסוי באוקיינוס השקט."
+      }
+     },
+     "geo": {
+      "lat": 38.7795,
+      "lng": -76.9839,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-2200__b3",
+       "name_en": "Minuteman III ICBM",
+       "name_he": "Minuteman III ICBM (טיל בין-יבשתי)",
+       "manufacturer": "Boeing (Original Manufacturer)",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "4,000 mile range; 15,000 mph speed; 3rd test of 2026.",
+       "specs_he": "טווח 4,000 מייל; מהירות 15,000 מייל לשעה; ניסוי שלישי לשנת 2026."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-30-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/Lockheed-Martin-receives-first-GM-Defense-made-PAC-3-MSE-components-just-22-days-after-signing-production-contract.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Lockheed Martin has received the first PAC-3 Missile Segment Enhancement components made by GM Defense, just 22 days after the companies signed a formal contract. The delivery shows how commercial manufacturing capacity is being brought into U.S. missile production at a time of rising demand.",
+     "caption_he": "לוקהיד מרטין זכתה בחוזה רב-שנתי בשווי 58.6 מיליארד דולר לשילוש ייצור מיירטי PAC-3 MSE",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "PAC-3 MSE missile launch",
+     "context_reason": "The image depicts a PAC-3 MSE missile launch, which is the exact system mentioned in the headline and summary regarding production increases.",
+     "dimensions": "800x469",
+     "local_src": "img/2026-12-30-2200/A1.jpg"
+    },
+    "A2": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png",
+     "outlet": "Defense News",
+     "caption_en": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+     "caption_he": "חברת Neros מספקת את מיירט הכטב״מים האוטונומי 'Bandit' למארינס ולאוקראינה",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Neros Bandit interceptor drone on a launch pad in a desert environment",
+     "context_reason": "The image depicts the specific military hardware (Bandit drone) discussed in the article.",
+     "dimensions": "1098x724",
+     "local_src": "img/2026-12-30-2200/A2.jpg"
+    },
+    "A3": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/10/cbrn.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Britain seeks support for biological weapons detection kit",
+     "caption_he": "משרד ההגנה הבריטי מבקש תמיכה בשווי 38.7 מיליון ליש״ט למערכות גילוי נשק ביולוגי",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "British soldier in CBRN protective gear",
+     "context_reason": "The image depicts a soldier wearing CBRN (Chemical, Biological, Radiological, and Nuclear) protective equipment, which is directly relevant to the story about biological weapons detection systems.",
+     "dimensions": "1200x802",
+     "local_src": "img/2026-12-30-2200/A3.jpg"
+    },
+    "A4": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2025/03/AFP__20250303__marquardt-cduweekl250303_np5od__v1__HighRes__CduWeeklyPressConference-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Germany Widens Probe Into Suspected Russian Plot Against Drone Supplier",
+     "caption_he": "גרמניה חוקרת מזימת חבלה רוסית נגד ספק של מיירטי כטב״מים.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Friedrich Merz at a CDU press conference",
+     "context_reason": "The image shows a prominent German political figure at a press conference, which is contextually relevant for a story regarding federal investigations into national security and sabotage plots in Germ",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-30-2200/A4.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/fury-drone-flying-with-mystery-store.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+     "caption_he": "כטב״ם ה-Fury של אנדוריל נצפה נושא חימוש אוויר-קרקע חדש ולא מזוהה.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Anduril YFQ-44A Fury drone in flight with an external store",
+     "context_reason": "The image directly depicts the YFQ-44A Fury drone mentioned in the headline, showing the specific configuration described in the story.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-30-2200/B2.jpg"
+    },
+    "B3": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2025/02/minutemaniii-scaled.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "American nuclear missile flies four thousand miles in test",
+     "caption_he": "חיל האוויר האמריקני ביצע שיגור ניסוי של טיל בליסטי בין-יבשתי מדגם מינוטמן 3 במסגרת 'Glory Trip 257'.",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Minuteman III ICBM launch",
+     "context_reason": "The image depicts a Minuteman III intercontinental ballistic missile during a test launch, which directly corresponds to the story headline and summary.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-30-2200/B3.jpg"
+    }
+   }
+  },
   "2026-12-30-1800": {
    "date": "2026-12-30",
    "slot": "1800",
@@ -33680,6 +34285,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Meta-Defense EN",
        "u": "https://meta-defense.fr/en/2026/12/28/india-114-rafale-order-march-2027"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/french-dassault-team-to-return-in.html"
       }
      ],
      "note": {
@@ -33707,7 +34316,7 @@ window.DEFENSE_BRIEF_FEED = {
        "specs_he": "לוח זמנים: אספקה ראשונה ב-2030 (צרפת), מטוס הודי ראשון ב-2032; רכיבים מקומיים: 60-80%."
       }
      ],
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-26-1000"
      ],
