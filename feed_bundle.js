@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-30-0600",
+ "updated_at": "2026-12-30-1000",
  "dates": [
+  "2026-12-30-1000",
   "2026-12-30-0600",
   "2026-12-29-2200",
   "2026-12-29-1800",
@@ -17592,6 +17593,739 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-30-1000": {
+   "date": "2026-12-30",
+   "slot": "1000",
+   "wstart": "2026-12-30T04:03:00Z",
+   "wend": "2026-12-30T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Egypt finalizes a USD 692.5 million contract with RTX for NASAMS air defense systems to modernize its multi-layered missile shield.",
+      "Finland initiates a multi-million-pound procurement of Dutch radar systems to enhance C-UAS capabilities following recent airspace violations.",
+      "Two Taiwanese F-16 fighter jets sustained significant damage in a ground collision during a training mission in Arizona, USA.",
+      "Russia's Kalashnikov Group completes 2026 deliveries of SKAT-series UAVs, featuring a high-speed variant designed to evade FPV interceptors.",
+      "The U.S. Pentagon issues a solicitation for X-ray-equipped drone swarms capable of standoff WMD detection at ranges of five kilometers."
+     ],
+     "he": [
+      "מצרים חתמה על חוזה סופי בשווי 692.5 מיליון דולר עם חברת RTX לאספקת מערכות הגנה אווירית מסוג NASAMS, במטרה למודרניזציה של מערך ההגנה האווירית רב-שכבתית שלה.",
+      "פינלנד החלה ברכש של מערכות מכ״ם הולנדיות בעלות של מיליוני פאונד לחיזוק יכולות הגנה נגד כטב״מים (C-UAS) בעקבות חדירות למרחב האווירי.",
+      "שני מטוסי קרב מסוג F-16 של חיל האוויר הטאיוואני ניזוקו קשות בהתנגשות קרקעית במהלך אימון באריזונה, ארה״ב.",
+      "קבוצת קלצ'ניקוב הרוסית השלימה את משלוחי כטב״מי ה-SKAT לשנת 2026, כולל גרסה מהירה המיועדת להתחמקות מכטב״מי יירוט (FPV).",
+      "הפנטגון פרסם מכרז לפיתוח נחילי כטב״מים המצוידים בסורקי רנטגן (X-ray) לזיהוי נשק להשמדה המונית ממרחק של 5 ק״מ."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "EG",
+     "countryHe": "מצרים",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Egypt Finalizes USD 692.5M Contract for NASAMS Air Defense Systems",
+      "he": "מצרים חתמה על חוזה סופי בשווי 692.5 מיליון דולר לרכישת מערכות הגנה אווירית מסוג NASAMS"
+     },
+     "s": {
+      "en": "The U.S. Department of Defense awarded RTX a USD 692.5 million contract to supply NASAMS systems to Egypt, with completion expected by January 2031.",
+      "he": "משרד ההגנה האמריקאי העניק לחברת RTX חוזה בסך 692.5 מיליון דולר לאספקת מערכות NASAMS למצרים, עם צפי סיום בינואר 2031."
+     },
+     "what": {
+      "en": "The contract follows a 2025 State Department approval for a larger potential sale. The NASAMS (National Advanced Surface-to-Air Missile System) is a medium-range solution developed by Raytheon and Kongsberg. It utilizes AIM-120 AMRAAM missiles (range up to 25km, or 80km for AMRAAM-ER) and AIM-9X Sidewinder heat-seeking missiles. The systems will integrate into Egypt's diverse air defense network, which currently includes U.S. MIM-23 Hawk, Soviet-era Buk and Pechora, and German IRIS-T systems.",
+      "he": "החוזה מגיע בהמשך לאישור מחלקת המדינה מ-2025 לעסקה רחבה יותר. מערכת ה-NASAMS היא פתרון להגנה אווירית לטווח בינוני שפותח על ידי ריית'יאון וקונגסברג. המערכת עושה שימוש בטילי AIM-120 AMRAAM (טווח של עד 25 ק״מ, או 80 ק״מ בגרסת ה-ER) ובטילי AIM-9X סיידוויינדר מונחי חום. המערכות ישולבו במערך ההגנה האווירית רב-שכבתית של מצרים, הכולל כיום מערכות MIM-23 הוק אמריקאיות, מערכות בוק ופצ'ורה סובייטיות ומערכות IRIS-T גרמניות."
+     },
+     "figs": {
+      "en": "USD 692.5M contract value; Completion date: Jan 31, 2031; Missiles: AIM-120, AIM-9X.",
+      "he": "שווי חוזה: 692.5 מיליון דולר; תאריך סיום: 31 בינואר 2031; טילים: AIM-120, AIM-9X.",
+      "val": "692,500,000 USD",
+      "buyer": "Egypt MoD",
+      "seller": "RTX (Raytheon)",
+      "item": "NASAMS Air Defense Systems"
+     },
+     "why": {
+      "en": "This procurement significantly modernizes Egypt's short-to-medium range defense, providing high-interoperability with NATO-standard munitions and enhancing protection against cruise missiles and drones.",
+      "he": "הרכש משדרג משמעותית את מערך ההגנה לטווח קצר-בינוני של מצרים, ומספק תאימות גבוהה לחימושים בתקן נאט״ו והגנה משופרת מפני טילי שיוט וכטב״מים."
+     },
+     "israel": {
+      "en": "The expansion of Egypt's advanced air defense capabilities is a key factor in the regional military balance, though the system is primarily defensive in nature.",
+      "he": "התרחבות יכולות ההגנה האווירית המתקדמות של מצרים היא גורם משמעותי במאזן הצבאי האזורי, אם כי המערכת היא הגנתית במהותה."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/armed-forces/nasams-system-to-be-delivered-to-africa-contract-worth-nearly-700-million"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2024/12/17/1200xpx/9jwSoiSIhzW3BO7DO2Z6RhNeBmMFaIzfwLG7TwHX.zpqw.jpg",
+     "photo_outlet": "Defence24 EN",
+     "geo": {
+      "lat": 31.8957,
+      "lng": 34.6493,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "iris-t-slm",
+       "name_en": "IRIS-T SLM / SLX Air Defense System",
+       "name_he": "מערכת הגנה אווירית IRIS-T SLM / SLX",
+       "manufacturer": "Diehl Defence",
+       "country": "Germany",
+       "category_en": "Medium-Range Surface-to-Air Missile System",
+       "category_he": "מערכת הגנה אווירית לטווח בינוני",
+       "specs_en": "TRML-4D AESA radar (250 km detection) + thrust-vectoring imaging-IR homing interceptor; SLM range 40 km / altitude 20 km (SLX up to 80 km).",
+       "specs_he": "מכ״ם Hensoldt TRML-4D AESA ומיירט מונחה הדמאה תרמית (IIR) בעל ניהוג וקטורי; טווח SLM עד 40 ק״מ וגובה 20 ק״מ (SLX עד 80 ק״מ)."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "type": "Radar/C-UAS",
+     "typeHe": "מכ״ם/C-UAS",
+     "h": {
+      "en": "Finland Orders Dutch Radars to Bolster Drone Defenses Following Airspace Violations",
+      "he": "פינלנד הזמינה מכ״מים הולנדיים לחיזוק ההגנה נגד כטב״מים בעקבות חדירות למרחב האווירי"
+     },
+     "s": {
+      "en": "Finland's Defence Minister Antti Häkkänen announced a multi-million-pound contract for Dutch radar systems to improve detection and neutralization of military drones.",
+      "he": "שר ההגנה הפיני, אנטי האקנן, הודיע על חוזה בשווי מיליוני פאונד לרכישת מערכות מכ״ם הולנדיות לשיפור הזיהוי והנטרול של כטב״מים צבאיים."
+     },
+     "what": {
+      "en": "The procurement aims to address repeated drone violations of Finnish airspace in 2026. The Dutch systems (likely Thales-manufactured) are designed for rapid deployment and high-resolution tracking of small aerial targets. This follows the Dec 23 incident where a Finnish F/A-18 Hornet intercepted a Russian Kh-101 cruise missile, the first such intercept over NATO territory.",
+      "he": "הרכש נועד לתת מענה לחדירות חוזרות ונשנות של כטב״מים למרחב האווירי הפיני במהלך שנת 2026. המערכות ההולנדיות (ככל הנראה מתוצרת Thales) מיועדות לפריסה מהירה ומעקב ברזולוציה גבוהה אחר מטרות אוויריות קטנות. זאת בהמשך לאירוע מה-23 בדצמבר בו מטוס F/A-18 פיני יירט טיל שיוט רוסי מסוג Kh-101, היירוט הראשון מסוגו מעל שטח נאט״ו."
+     },
+     "figs": {
+      "en": "Multi-million-pound value; Supplier: Dutch (Thales); Focus: Drone detection.",
+      "he": "שווי של מיליוני פאונד; ספק: הולנדי (Thales); מיקוד: גילוי כטב״מים.",
+      "val": "Millions of GBP",
+      "buyer": "Finnish Defence Forces",
+      "seller": "Dutch Supplier (Thales)",
+      "item": "C-UAS Radar Systems"
+     },
+     "why": {
+      "en": "Strengthens NATO's eastern flank surveillance and provides a dedicated layer for low-RCS (Radar Cross Section) threats that traditional air defense might miss.",
+      "he": "המהלך מחזק את המעקב באגף המזרחי של נאט״ו ומספק שכבת הגנה ייעודית לאיומים בעלי שטח חתך מכ״ם (שח״ם) נמוך, שמערכות הגנה אווירית מסורתיות עלולות להחמיץ."
+     },
+     "israel": {
+      "en": "Reflects the global surge in demand for C-UAS and radar technology, a sector where Israeli firms like ELTA and RADA are primary competitors.",
+      "he": "המהלך משקף את הזינוק העולמי בביקוש לטכנולוגיות הגנה נגד כטב״מים (C-UAS) ומכ״ם, מגזר שבו חברות ישראליות כמו אלתא וראדא הן מתחרות מרכזיות."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/defence-policy/multi-million-pound-radar-contract-russias-neighbour-strengthens-its-defences-against-drones"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2026/03/27/1200xpx/RxHdbv0NSBbPhhkSucoYb5M68wxvlR9fTwHL6Ux8.o68a.jpg",
+     "photo_outlet": "Defence24 EN",
+     "geo": {
+      "lat": 32.2639,
+      "lng": 34.6978,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1000__a2",
+       "name_en": "C-UAS Radar Systems",
+       "name_he": "C-UAS Radar Systems (מכ״ם/C-UAS)",
+       "manufacturer": "Dutch Supplier (Thales)",
+       "country": "FI",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Multi-million-pound value; Supplier: Dutch (Thales); Focus: Drone detection.",
+       "specs_he": "שווי של מיליוני פאונד; ספק: הולנדי (Thales); מיקוד: גילוי כטב״מים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TW",
+     "countryHe": "טאיוואן",
+     "type": "Fighter Jets",
+     "typeHe": "מטוסי קרב",
+     "h": {
+      "en": "Two Taiwanese F-16s Collide During Taxiing at Arizona Training Base",
+      "he": "שני מטוסי F-16 טאיוואניים התנגשו במהלך הסעה בבסיס אימונים באריזונה"
+     },
+     "s": {
+      "en": "Two F-16 Fighting Falcons from the Taiwan Air Force collided and caught fire on the ground at a Tucson, Arizona training base; both pilots escaped safely.",
+      "he": "שני מטוסי F-16 של חיל האוויר הטאיוואני התנגשו ועלו באש על הקרקע בבסיס אימונים בטוסון, אריזונה; שני הטייסים נחלצו בשלום."
+     },
+     "what": {
+      "en": "The incident occurred on December 29 while the aircraft were taxiing for a training flight. One jet reportedly ran into the tail of the other, causing a fire that required emergency response. The aircraft involved included one single-seat and one two-seat variant. Significant damage was reported to both airframes.",
+      "he": "האירוע התרחש ב-29 בדצמבר בזמן שהמטוסים היו בהסעה לקראת טיסת אימון. מטוס אחד פגע בזנבו של השני, מה שגרם לשריפה שהצריכה התערבות של כוחות חירום. המטוסים המעורבים כללו גרסה חד-מושבית וגרסה דו-מושבית. נזק משמעותי דווח לשני גופי המטוס."
+     },
+     "figs": {
+      "en": "2 aircraft damaged (F-16); Location: Tucson, Arizona; No casualties.",
+      "he": "2 מטוסים ניזוקו (F-16); מיקום: טוסון, אריזונה; ללא נפגעים.",
+      "val": "None disclosed",
+      "buyer": "Taiwan Air Force",
+      "seller": "Lockheed Martin (Original Manufacturer)",
+      "item": "F-16 Fighting Falcon"
+     },
+     "why": {
+      "en": "The loss or long-term grounding of two airframes impacts Taiwan's pilot training pipeline in the U.S., a critical component of its defense readiness against China.",
+      "he": "אובדן או קרקוע ארוך טווח של שני גופי מטוס משפיע על מערך הכשרת הטייסים של טאיוואן בארה״ב, מרכיב קריטי במוכנות ההגנתית שלה מול סין."
+     },
+     "israel": {
+      "en": "Israel operates a large F-16 fleet; ground safety protocols and training incident reports are often shared among global operators.",
+      "he": "ישראל מפעילה צי גדול של מטוסי F-16; פרוטוקולי בטיחות קרקע ודיווחים על תקריות אימונים משותפים לעיתים קרובות בין מפעילים גלובליים."
+     },
+     "src": [
+      {
+       "t": "Air & Space Forces",
+       "u": "https://www.airandspaceforces.com/two-f-16-involved-in-fiery-ground-collision-arizona-training-base"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/two-taiwan-air-force-f-16s-collide-while-taxiing-at-arizona-training-base"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.airandspaceforces.com/app/uploads/2024/05/8335324-900x600.jpg",
+     "photo_outlet": "Air & Space Forces",
+     "geo": {
+      "lat": 25.1671,
+      "lng": 121.5838,
+      "label_en": "Taiwan (NCSIST / Taipei)",
+      "label_he": "טייוואן (NCSIST / טאיפיי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1000__b1",
+       "name_en": "F-16 Fighting Falcon",
+       "name_he": "F-16 Fighting Falcon (מטוסי קרב)",
+       "manufacturer": "Lockheed Martin (Original Manufacturer)",
+       "country": "TW",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "2 aircraft damaged (F-16); Location: Tucson, Arizona; No casualties.",
+       "specs_he": "2 מטוסים ניזוקו (F-16); מיקום: טוסון, אריזונה; ללא נפגעים."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Kalashnikov Completes 2026 Deliveries of SKAT 350M and High-Speed SKAT 220 UAVs",
+      "he": "קלצ'ניקוב השלימה את משלוחי כטב״מי ה-SKAT 350M וה-SKAT 220 המהיר לשנת 2026"
+     },
+     "s": {
+      "en": "Russia's Kalashnikov Group delivered the final 2026 batches of SKAT reconnaissance drones, including the SKAT 220 variant capable of 200 km/h.",
+      "he": "קבוצת קלצ'ניקוב הרוסית סיפקה את המנות האחרונות לשנת 2026 של כטב״מי הסיור מסוג SKAT, כולל דגם ה-SKAT 220 המסוגל להגיע למהירות של 200 קמ״ש."
+     },
+     "what": {
+      "en": "The SKAT 220 is a high-speed evolution of the SKAT 350M, featuring a reduced wingspan of 2.2 meters and a weight of 12 kg. Its increased speed (upgraded from 160 km/h to 200 km/h) is specifically intended to outpace Ukrainian FPV interceptor drones. The system is catapult-launched, parachute-recovered, and has an endurance of over 150 minutes.",
+      "he": "ה-SKAT 220 הוא פיתוח מהיר של ה-SKAT 350M, בעל מוטת כנפיים מצומצמת של 2.2 מטר ומשקל של 12 ק״ג. מהירותו המוגברת (שודרגה מ-160 קמ״ש ל-200 קמ״ש) נועדה ספציפית לעקוף כטב״מי יירוט FPV אוקראיניים. המערכת משוגרת באמצעות קטפולטה, נחיתה באמצעות מצנח, ובעלת שהות באוויר של מעל 150 דקות."
+     },
+     "figs": {
+      "en": "Max speed: 200 km/h; Wingspan: 2.2m; Weight: 12kg; Endurance: 150+ min.",
+      "he": "מהירות מרבית: 200 קמ״ש; מוטת כנפיים: 2.2 מטר; משקל: 12 ק״ג; שהות באוויר: 150+ דקות.",
+      "val": "None disclosed",
+      "buyer": "Russian Armed Forces",
+      "seller": "Kalashnikov Group",
+      "item": "SKAT 220 / SKAT 350M UAVs"
+     },
+     "why": {
+      "en": "The emphasis on speed for reconnaissance UAVs highlights the evolving 'cat-and-mouse' game between ISR platforms and FPV interceptors in high-intensity conflict zones.",
+      "he": "הדגש על מהירות עבור כטב״מי סיור מדגיש את משחק ה'חתול ועכבר' המתפתח בין פלטפורמות ISR לבין כטב״מי יירוט FPV באזורי לחימה בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "Adversary developments in high-speed tactical UAVs are relevant for IDF C-UAS doctrine, particularly regarding the interception of fast-moving reconnaissance assets.",
+      "he": "פיתוחי אויב בכטב״מים טקטיים מהירים רלוונטיים לתורת ה-C-UAS של צה״ל, במיוחד בנוגע ליירוט נכסי סיור הנעים במהירות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42628"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/OUZCWSB-nGm1iomh/i/1200x675/p/d/67/1f4e4f7461ef82999871325a190b767d.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 55.7429,
+      "lng": 37.5458,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1000__b2",
+       "name_en": "SKAT 220 / SKAT 350M UAVs",
+       "name_he": "SKAT 220 / SKAT 350M UAVs (כטב״ם)",
+       "manufacturer": "Kalashnikov Group",
+       "country": "RU",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Max speed: 200 km/h; Wingspan: 2.2m; Weight: 12kg; Endurance: 150+ min.",
+       "specs_he": "מהירות מרבית: 200 קמ״ש; מוטת כנפיים: 2.2 מטר; משקל: 12 ק״ג; שהות באוויר: 150+ דקות."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "UAV/C-WMD",
+     "typeHe": "כטב״ם/C-WMD",
+     "h": {
+      "en": "Pentagon Seeks X-Ray Drone Swarms for Standoff Nuclear Bomb Detection",
+      "he": "הפנטגון מחפש נחילי כטב״מים עם יכולת רנטגן לזיהוי פצצות גרעיניות ממרחק"
+     },
+     "s": {
+      "en": "The Defense Threat Reduction Agency (DTRA) issued a solicitation for drones equipped with X-ray scanners to inspect suspicious WMD devices from a 5km standoff distance.",
+      "he": "הסוכנות להפחתת איומי הגנה (DTRA) פרסמה מכרז לכטב״מים המצוידים בסורקי רנטגן לבדיקת מטעני נשק להשמדה המונית חשודים ממרחק של 5 ק״מ."
+     },
+     "what": {
+      "en": "Current X-ray technology requires proximity, posing risks to EOD teams. The DTRA's Small Business Innovation Research (SBIR) solicitation seeks a solution that generates high-resolution transmission images (penetrating ordnance casings to see wires/fuses) without ground contact. The goal is a swarm of drones capable of scanning objects in the field at 5km distances. Deadline for proposals is Jan 6.",
+      "he": "טכנולוגיית רנטגן נוכחית דורשת קרבה למטרה, מה שמסכן צוותי סילוק פצצות. מכרז ה-SBIR של DTRA מחפש פתרון המייצר תמונות שידור ברזולוציה גבוהה (חדירת מעטפת החימוש לצפייה בחוטים/מרעומים) ללא מגע קרקעי. המטרה היא נחיל כטב״מים המסוגל לסרוק עצמים בשטח ממרחק של 5 ק״מ. המועד האחרון להגשת הצעות הוא ה-6 בינואר."
+     },
+     "figs": {
+      "en": "Standoff range: 5km; Deadline: Jan 6, 2027; Program: SBIR.",
+      "he": "טווח עמידה מנגד: 5 ק״מ; מועד אחרון: 6 בינואר 2027; תוכנית: SBIR.",
+      "val": "None disclosed",
+      "buyer": "Defense Threat Reduction Agency (DTRA)",
+      "seller": "TBD (SBIR Solicitation)",
+      "item": "X-ray Drone Swarm"
+     },
+     "why": {
+      "en": "This technology would revolutionize EOD and WMD response by removing personnel from the immediate contamination or blast zone while providing diagnostic-grade intelligence.",
+      "he": "טכנולוגיה זו עשויה לחולל מהפכה בתגובה לסילוק פצצות ונשק להשמדה המונית על ידי הרחקת כוח אדם מאזור הזיהום או הפיצוץ המיידי, תוך אספקת מודיעין ברמה אבחנתית."
+     },
+     "israel": {
+      "en": "Israel's Yahalom unit and security agencies have a high interest in standoff detection technologies for IEDs and unconventional threats.",
+      "he": "ליחידת יהל״ם ולגופי הביטחון בישראל עניין רב בטכנולוגיות זיהוי מרחוק של מטענים ואיומים בלתי קונבנציונליים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 39.0953,
+      "lng": -76.8847,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1000__b3",
+       "name_en": "X-ray Drone Swarm",
+       "name_he": "X-ray Drone Swarm (כטב״ם/C-WMD)",
+       "manufacturer": "TBD (SBIR Solicitation)",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Standoff range: 5km; Deadline: Jan 6, 2027; Program: SBIR.",
+       "specs_he": "טווח עמידה מנגד: 5 ק״מ; מועד אחרון: 6 בינואר 2027; תוכנית: SBIR."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "type": "Strategic Threat",
+     "typeHe": "איום אסטרטגי",
+     "h": {
+      "en": "Russia Threatens Strikes on Israeli-German TRL-4D Radars in Poland and Romania",
+      "he": "רוסיה מאיימת בתקיפת מכ\"מי TRL-4D (פיתוח ישראלי-גרמני) בפולין ורומניה"
+     },
+     "s": {
+      "en": "Russia's Foreign Intelligence Service (SVR) warned that German-Israeli TRL-4D LR radars deployed on NATO's eastern flank would be priority targets for retaliatory strikes.",
+      "he": "שירות הביון החוץ של רוסיה (SVR) הזהיר כי מכ\"מי TRL-4D LR מפיתוח גרמני-ישראלי שיוצבו באגף המזרחי של נאט\"ו יהיו מטרות בעדיפות עליונה לתקיפות תגמול."
+     },
+     "what": {
+      "en": "The TRL-4D LR radar systems are jointly developed by Germany's Hensoldt and Israel's ELTA Systems (IAI). Germany is negotiating the deployment of 4 to 10 of these long-range ballistic missile detection radars in Poland and Romania as part of the FREYJA anti-ballistic missile project. Russia claims these deployments use Eastern European allies as a 'human shield' to protect German territory by extending the detection line further from its borders.",
+      "he": "מערכות המכ\"ם TRL-4D LR פותחו במשותף על ידי הנסולדת' (Hensoldt) הגרמנית ואלתא מערכות (תע\"א) הישראלית. גרמניה מנהלת מגעים להצבת 4 עד 10 מכ\"מים ארוכי טווח לגילוי טילים בליסטיים בפולין ורומניה כחלק מפרויקט FREYJA. רוסיה טוענת כי הצבה זו משתמשת בבעלות הברית במזרח אירופה כ'מגן אנושי' להגנת שטח גרמניה על ידי הרחקת קו הגילוי מגבולותיה."
+     },
+     "figs": {
+      "en": "Quantity: 4 to 10 radar systems; Project: FREYJA; Developers: Hensoldt (Germany) & ELTA Systems (Israel).",
+      "he": "כמות: 4 עד 10 מערכות מכ\"ם; פרויקט: FREYJA; מפתחות: הנסולדת' (גרמניה) ואלתא מערכות (ישראל).",
+      "val": "10",
+      "buyer": "Germany (for deployment in Poland/Romania)",
+      "seller": "Hensoldt / ELTA Systems",
+      "item": "TRL-4D LR Radar"
+     },
+     "why": {
+      "en": "The threat highlights the strategic importance of Israeli sensor technology in NATO's integrated air and missile defense architecture and the increasing Russian sensitivity to long-range detection capabilities near its borders.",
+      "he": "האיום מדגיש את החשיבות האסטרטגית של טכנולוגיית החישה הישראלית במערך ההגנה האווירית והטילים המשולב של נאט\"ו, ואת הרגישות הרוסית הגוברת ליכולות גילוי ארוכות טווח סמוך לגבולותיה."
+     },
+     "israel": {
+      "en": "Direct involvement of IAI/ELTA technology in a high-stakes European defense project; the TRL-4D is a critical export variant of Israeli radar expertise now at the center of NATO-Russia tensions.",
+      "he": "מעורבות ישירה של טכנולוגיית תע\"א/אלתא בפרויקט הגנה אירופי בעל חשיבות עליונה; ה-TRL-4D הוא גרסת ייצוא קריטית של הידע הישראלי במכ\"ם, הנמצאת כעת במרכז המתיחות בין נאט\"ו לרוסיה."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russia-threatens-to-attack-radars-in-poland-and-romania-that-support-ukraine"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/7ocK0oXKcnDxKC0s/i/1200x675/p/d/01/60a74affd8676ebe65580054adfc801d.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 55.6508,
+      "lng": 37.6418,
+      "label_en": "Russia (Moscow / MoD)",
+      "label_he": "רוסיה (מוסקבה / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1000__c1",
+       "name_en": "TRL-4D LR Radar",
+       "name_he": "TRL-4D LR Radar (איום אסטרטגי)",
+       "manufacturer": "Hensoldt / ELTA Systems",
+       "country": "RU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Quantity: 4 to 10 radar systems; Project: FREYJA; Developers: Hensoldt (Germany) & ELTA Systems (Israel).",
+       "specs_he": "כמות: 4 עד 10 מערכות מכ\"ם; פרויקט: FREYJA; מפתחות: הנסולדת' (גרמניה) ואלתא מערכות (ישראל)."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Hypersonic Technology",
+     "typeHe": "טכנולוגיה היפר-סונית",
+     "h": {
+      "en": "ISRO Achieves Breakthrough in HAVA Hypersonic Scramjet and Thermal Protection",
+      "he": "פריצת דרך של ISRO בטכנולוגיית מנוע על-סילוני (Scramjet) והגנה תרמית היפר-סונית"
+     },
+     "s": {
+      "en": "India's space agency ISRO successfully tested scramjet propulsion and thermal protection systems for its Hypersonic Air-breathing Vehicle (HAVA).",
+      "he": "סוכנות החלל ההודית (ISRO) ביצעה בהצלחה ניסויים במערכות הנעה מסוג Scramjet ובמיגון תרמי עבור כלי הטיס ההיפר-סוני (HAVA) מתוצרתה."
+     },
+     "what": {
+      "en": "The tests focused on the HAVA (Hypersonic Air-breathing Vehicle with Air-frame integration) technology, validating critical components for sustained hypersonic flight, including scramjet engine ignition at high Mach numbers and the integrity of advanced thermal protection materials.",
+      "he": "הניסויים התמקדו בטכנולוגיית HAVA (כלי טיס היפר-סוני מונע אוויר בעל אינטגרציית גוף), ותיקפו רכיבים קריטיים לטיסה היפר-סונית מתמשכת, לרבות הצתת מנוע על-סילוני (Scramjet) במספרי מאך גבוהים ועמידות של חומרי הגנה תרמיים מתקדמים."
+     },
+     "figs": {
+      "en": "Program: HAVA; Technology: Scramjet propulsion & Thermal Protection Systems (TPS).",
+      "he": "תוכנית: HAVA; טכנולוגיה: הנעת Scramjet ומערכות הגנה תרמית (TPS).",
+      "val": "None disclosed",
+      "buyer": "Indian Ministry of Defence / ISRO",
+      "seller": "ISRO (Internal Development)",
+      "item": "HAVA Hypersonic Vehicle"
+     },
+     "why": {
+      "en": "This breakthrough positions India among a select group of nations capable of developing air-breathing hypersonic cruise missiles, significantly enhancing its long-range precision strike capabilities.",
+      "he": "פריצת דרך זו מציבה את הודו בקבוצה מצומצמת של מדינות המסוגלות לפתח טילי שיוט היפר-סוניים מונעי אוויר, יכולת המשפרת משמעותית את עוצמת התקיפה המדויקת שלה לטווחים ארוכים."
+     },
+     "israel": {
+      "en": "India is a strategic defense partner of Israel; advancements in Indian hypersonic tech may lead to future collaborative research or requirements for Israeli-developed hypersonic defense interceptors.",
+      "he": "הודו היא שותפה אסטרטגית-ביטחונית של ישראל; התקדמות בטכנולוגיה היפר-סונית הודית עשויה להוביל למחקר משותף בעתיד או להגדרת דרישות למיירטים נגד טילים היפר-סוניים מפיתוח ישראלי."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/isro-achieves-major-breakthrough-in.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.437,
+      "lng": 77.2875,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-1000__c2",
+       "name_en": "HAVA Hypersonic Vehicle",
+       "name_he": "HAVA Hypersonic Vehicle (טכנולוגיה היפר-סונית)",
+       "manufacturer": "ISRO (Internal Development)",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Program: HAVA; Technology: Scramjet propulsion & Thermal Protection Systems (TPS).",
+       "specs_he": "תוכנית: HAVA; טכנולוגיה: הנעת Scramjet ומערכות הגנה תרמית (TPS)."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "קוריאה הדרומית",
+     "type": "Naval Modernization",
+     "typeHe": "מודרניזציה ימית",
+     "h": {
+      "en": "South Korea Orders K2 Tanks for Marines and Delivers Third Ulsan-class Batch-III Frigate",
+      "he": "קוריאה הדרומית: הזמנת טנקי K2 עבור חיל הנחתים ומסירת פריגטה שלישית מסדרת Ulsan Batch-III"
+     },
+     "s": {
+      "en": "South Korea signed a 372.9 billion won (USD 280M) contract for K2 Black Panther tanks modified for Marine Corps use and delivered the 3,600-ton frigate ROKS Jeonnam to the Navy.",
+      "he": "קוריאה הדרומית חתמה על חוזה בשווי 372.9 מיליארד וון (280 מיליון דולר) לאספקת טנקי K2 'בלאק פנתר' מותאמים לחיל הנחתים, ובמקביל מסרה לצי את הפריגטה ROKS Jeonnam במשקל 3,600 טון."
+     },
+     "what": {
+      "en": "The Marine Corps contract with Hyundai Rotem involves K2 tanks modified with specialized tie-down points for secure shipboard transport. Simultaneously, DAPA delivered the ROKS Jeonnam, the third of six planned Ulsan-class Batch-III frigates, featuring a 4-faced fixed multifunction phased array radar and an integrated sensor mast. Additionally, the lead fast combat craft 'Cheongsaechi' was delivered to the Marine Corps to bolster island defense capabilities.",
+      "he": "החוזה של חיל הנחתים עם חברת יונדאי רוטם כולל טנקי K2 שעברו התאמות עם נקודות עיגון ייעודיות להובלה ימית בטוחה. במקביל, סוכנות הרכש DAPA מסרה את ה-ROKS Jeonnam, הפריגטה השלישית מתוך שש מתוכננות מסדרת Ulsan Batch-III, הכוללת מכ״ם מערך מופע (AESA) קבוע בעל ארבע פאות ותורן חיישנים משולב. בנוסף, נמסר כלי השיט המהיר הראשון 'Cheongsaechi' לחיל הנחתים לחיזוק ההגנה על איים."
+     },
+     "figs": {
+      "en": "Contract value: USD 280M (372.9B won); Frigate tonnage: 3,600 tons; Length: 129 meters; Armament: 5-inch gun, tactical surface-to-surface missiles, anti-submarine torpedoes.",
+      "he": "שווי חוזה הטנקים: 280 מיליון דולר; הדחק פריגטה: 3,600 טון; אורך: 129 מטרים; חימוש: תותח 5 אינץ', טילים טקטיים קרקע-קרקע, וטורפדו נגד צוללות.",
+      "val": "280000000",
+      "buyer": "South Korean Marine Corps / Navy",
+      "seller": "Hyundai Rotem / SK Oceanplant",
+      "item": "K2 Black Panther Tanks & Ulsan-class Batch-III Frigate"
+     },
+     "why": {
+      "en": "This dual delivery strengthens South Korea's amphibious assault capabilities and replaces aging frigates and corvettes with domestically-produced, high-tech multi-role warships capable of advanced anti-submarine and air defense operations.",
+      "he": "מסירה כפולה זו מחזקת את יכולות ההחפה והתקיפה האמפיבית של קוריאה הדרומית ומחליפה פריגטות וקורבטות מתיישנות בכלי שיט רב-תכליתיים מייצור עצמי, בעלי יכולות מתקדמות ללוחמה נגד צוללות והגנה אווירית."
+     },
+     "israel": {
+      "en": "South Korea's rapid naval and armored modernization mirrors Israel's focus on integrated sensor masts and high-mobility armored platforms; Hyundai Rotem and South Korean shipbuilders are key global competitors and potential partners for Israeli defense electronics.",
+      "he": "המודרניזציה המהירה של קוריאה הדרומית בתחומי השריון והצי משקפת את המיקוד הישראלי בתרני חיישנים משולבים ובפלטפורמות משוריינות בעלות ניידות גבוהה; יונדאי רוטם והמספנות הקוריאניות הן מתחרות גלובליות מרכזיות ושותפות פוטנציאליות לתעשיות האלקטרוניקה הביטחונית בישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2025/06/7784684-scaled.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 37.7189,
+      "lng": 126.8439,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "cheongung-lsam",
+       "name_en": "L-SAM / Cheongung-II (KM-SAM Block II)",
+       "name_he": "מערכות ההגנה האווירית L-SAM / Cheongung-II",
+       "manufacturer": "LIG Nex1 / Hanwha Aerospace / ADD",
+       "country": "South Korea",
+       "category_en": "Korean Layered Air & Ballistic Missile Defense (KAMD)",
+       "category_he": "מערך ההגנה האווירית והטילים הרב-שכבתי הדרום-קוריאני",
+       "specs_en": "Cold-launch active-radar homing hit-to-kill interceptors with side thrusters (PIF/DACS); Cheongung-II covers 15–40 km altitude, L-SAM covers 40–70 km.",
+       "specs_he": "שיגור קר ויירוט קינטי Hit-to-Kill עם מנועי דחף צדדיים לתמרון חריף; כיסוי שכבת גובה בינוני (Cheongung-II) וגבוה (L-SAM)."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-30-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://cdn.defence24.pl/2024/12/17/1200xpx/9jwSoiSIhzW3BO7DO2Z6RhNeBmMFaIzfwLG7TwHX.zpqw.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "NASAMS system to be delivered to Africa. Contract worth nearly $700 million",
+     "caption_he": "מצרים חתמה על חוזה סופי בשווי 692.5 מיליון דולר לרכישת מערכות הגנה אווירית מסוג NASAMS",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "NASAMS air defense missile launcher",
+     "context_reason": "The image depicts a NASAMS missile launcher, which is the exact military system mentioned in the article headline and summary.",
+     "dimensions": "1200x801",
+     "local_src": "img/2026-12-30-1000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://cdn.defence24.pl/2026/03/27/1200xpx/RxHdbv0NSBbPhhkSucoYb5M68wxvlR9fTwHL6Ux8.o68a.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "Multi-million-pound radar contract. Russia’s neighbour strengthens its defences against drones",
+     "caption_he": "פינלנד הזמינה מכ״מים הולנדיים לחיזוק ההגנה נגד כטב״מים בעקבות חדירות למרחב האווירי",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Robin Radar system deployed in a field with military aircraft",
+     "context_reason": "The image shows a portable radar system, which is the specific technology discussed in the article regarding Finland's drone defense contract.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-30-1000/A2.jpg"
+    },
+    "B1": {
+     "url": "https://www.airandspaceforces.com/app/uploads/2024/05/8335324-900x600.jpg",
+     "outlet": "Air & Space Forces",
+     "caption_en": "Two F-16s Collide on Ground at Arizona Training Base",
+     "caption_he": "שני מטוסי F-16 טאיוואניים התנגשו במהלך הסעה בבסיס אימונים באריזונה",
+     "credit_en": "Photo via Air & Space Forces",
+     "credit_he": "תמונה דרך Air & Space Forces",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Formation of F-16 Fighting Falcon aircraft in flight",
+     "context_reason": "The image depicts the correct aircraft type (F-16) mentioned in the story, serving as a relevant file photo for a report on F-16 operations.",
+     "dimensions": "900x600",
+     "local_src": "img/2026-12-30-1000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://s.militarnyi.com/OUZCWSB-nGm1iomh/i/1200x675/p/d/67/1f4e4f7461ef82999871325a190b767d.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "Kalashnikov Group Completes Delivery of SKAT UAVs, Including New High-Speed SKAT 220 Variant",
+     "caption_he": "קלצ'ניקוב השלימה את משלוחי כטב״מי ה-SKAT 350M וה-SKAT 220 המהיר לשנת 2026",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Kalashnikov SKAT 220 and SKAT 350M reconnaissance UAVs",
+     "context_reason": "The image directly depicts the specific drone models mentioned in the headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-30-1000/B2.jpg"
+    },
+    "B3": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg",
+     "outlet": "Defense News",
+     "caption_en": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+     "caption_he": "הפנטגון מחפש נחילי כטב״מים עם יכולת רנטגן לזיהוי פצצות גרעיניות ממרחק",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "dod wants swarms of x-ray drones to detect nuclear bombs",
+     "context_reason": "Article photo matched keywords: nuclear, swarms, bomb, drone",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-30-1000/B3.jpg"
+    },
+    "C1": {
+     "url": "https://s.militarnyi.com/7ocK0oXKcnDxKC0s/i/1200x675/p/d/01/60a74affd8676ebe65580054adfc801d.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "Russia Threatens to Attack Radars in Poland and Romania That Support Ukraine",
+     "caption_he": "רוסיה מאיימת בתקיפת מכ\"מי TRL-4D (פיתוח ישראלי-גרמני) בפולין ורומניה",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "TRML-4D air defense radar system",
+     "context_reason": "The image depicts the exact radar system (TRML-4D) mentioned in the headline and summary as the subject of the Russian threat.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-30-1000/C1.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2025/06/7784684-scaled.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "South Korea Delivers New Frigate to Navy, First-Ever Vessel to Marine Corps",
+     "caption_he": "קוריאה הדרומית: הזמנת טנקי K2 עבור חיל הנחתים ומסירת פריגטה שלישית מסדרת Ulsan Batch-III",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "South Korean naval vessels in formation",
+     "context_reason": "The image depicts a formation of South Korean naval warships, which is directly relevant to the story regarding the delivery of a new Ulsan-class frigate to the ROK Navy.",
+     "dimensions": "1600x1143",
+     "local_src": "img/2026-12-30-1000/D1.jpg"
+    }
+   }
+  },
   "2026-12-30-0600": {
    "date": "2026-12-30",
    "slot": "0600",
@@ -211134,7 +211868,7 @@ window.DEFENSE_BRIEF_FEED = {
       "seller": "MBDA",
       "buyer": "Italian Navy",
       "item": "Aster 30",
-      "val": "N/A",
+      "val": "None disclosed",
       "deal_date": "2026-11-25",
       "rep_date": "2026-11-25",
       "en": "seller: MBDA · buyer: Italian Navy · item: Aster 30 · deal_date: 2026-11-25 · rep_date: 2026-11-25",
@@ -211154,6 +211888,10 @@ window.DEFENSE_BRIEF_FEED = {
        "u": "https://www.navalnews.com/naval-news/2026/11/italian-navy-bmd-ppa-bande-nere/"
       },
       {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/italian-warship-shoots-down-ballistic-missile"
+      },
+      {
        "t": "navalnewscom",
        "u": "https://x.com/navalnewscom/status/2125635382028943652"
       }
@@ -211168,9 +211906,10 @@ window.DEFENSE_BRIEF_FEED = {
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2026-11-26-1130"
+      "2026-11-26-1130",
+      "2026-12-30-1000"
      ],
      "_all_countries": [
       "it"
@@ -211179,6 +211918,16 @@ window.DEFENSE_BRIEF_FEED = {
       "The Italian Navy successfully intercepted a high-speed ballistic missile using the Aster 30 missile system. This marks a major milestone for the Thaon di Revel-class MPCS/PPA vessels.",
       "The Italian Navy's first 'Full' configuration PPA successfully intercepted a high-speed ballistic missile using the Aster 30 missile system. This marks a significant milestone in the Italian Navy's Ballistic Missile Defense (BMD) capabilities.",
       "During a recent test, the PPA Giovanni delle Bande Nere utilized its advanced Multi-Purpose Combat System (MPCS) to track and engage a high-speed ballistic target. The successful intercept validates the PPA's role as a key asset in Italy's maritime air defense"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Italian PPA Frigate Achieves First Autonomous Ballistic Missile Interception",
+        "he": "פריגטת PPA איטלקית ביצעה יירוט אוטונומי ראשון של טיל בליסטי"
+       },
+       "t": "UK Defence Journal",
+       "edition": "2026-12-30-1000"
+      }
      ],
      "geo": {
       "lat": 41.881,
