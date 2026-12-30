@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-29-2200",
+ "updated_at": "2026-12-30-0600",
  "dates": [
+  "2026-12-30-0600",
   "2026-12-29-2200",
   "2026-12-29-1800",
   "2026-12-29-1400",
@@ -17591,6 +17592,229 @@
   }
  ],
  "digests": {
+  "2026-12-30-0600": {
+   "date": "2026-12-30",
+   "slot": "0600",
+   "wstart": "2026-12-29T20:03:00Z",
+   "wend": "2026-12-30T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Bangladesh finalizes contract for six Turkish T129 ATAK attack helicopters.",
+      "Norway installs first of 11 Lockheed Martin TPY-4 air surveillance radars to bolster NATO northern coverage.",
+      "U.S. Air Force increases Kratos BQM-167A target drone contract by USD 84.6M.",
+      "The U.S. Army has accepted the first M1E3 Abrams prototype from General Dynamics Land Systems, marking a major milestone for the next-generation main battle tank program.",
+      "The M1E3 features a modular 'plug-and-play' architecture designed for rapid technology insertion and enhanced protection against drones and long-range precision munitions."
+     ],
+     "he": [
+      "בנגלדש חתמה על חוזה לרכישת שישה מסוקי קרב טורקיים מדגם T129 ATAK.",
+      "נורווגיה התקינה את מכ״ם ה-TPY-4 הראשון מתוך 11 מתוצרת לוקהיד מרטין לחיזוק ההגנה האווירית של נאט״ו בצפון.",
+      "חיל האוויר האמריקאי הגדיל את חוזה כטב״מי המטרה BQM-167A של חברת Kratos ב-84.6 מיליון דולר.",
+      "צבא ארה״ב קיבל את אב-הטיפוס הראשון של טנק ה-M1E3 אברמס מחברת ג'נרל דיינמיקס לנד סיסטמס, צעד המהווה אבן דרך מרכזית בתוכנית טנק המערכה מהדור הבא.",
+      "ה-M1E3 כולל ארכיטקטורה מודולרית בשיטת 'חבר והפעל' (Plug-and-Play) המיועדת להטמעה מהירה של טכנולוגיות והגנה משופרת מפני כטב״מים וחימוש מדויק לטווח רחוק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NO",
+     "countryHe": "נורווגיה",
+     "type": "מכ״ם הגנה אווירית",
+     "h": {
+      "en": "Norway Installs First Lockheed Martin TPY-4 Radar for NATO Air Surveillance",
+      "he": "נורווגיה התקינה את מכ״ם ה-TPY-4 הראשון מתוצרת לוקהיד מרטין לניטור אווירי של נאט״ו"
+     },
+     "s": {
+      "en": "Norway has installed the first of 11 Lockheed Martin TPY-4 air surveillance radars at Vågsøy. The deployment is part of a 15.9 billion NOK program to modernize the national radar network by 2030.",
+      "he": "נורווגיה התקינה את מכ״ם הניטור האווירי הראשון מתוך 11 מדגם TPY-4 של לוקהיד מרטין באתר Vågsøy. הפריסה היא חלק מתוכנית בהיקף 15.9 מיליארד כתר נורווגי למודרניזציה של רשת המכ״מים הלאומית עד שנת 2030."
+     },
+     "what": {
+      "en": "The TPY-4 is a software-defined, ground-based air surveillance radar designed for enhanced detection, tracking, and electronic warfare resistance. It will form a new chain of sensors across Norway to improve NATO's situational awareness in the High North.",
+      "he": "ה-TPY-4 הוא מכ״ם ניטור אווירי קרקעי מבוסס תוכנה, המתוכנן לשיפור יכולות הגילוי, המעקב ועמידות בפני לוחמה אלקטרונית. המכ״ם יהווה חלק משרשרת חיישנים חדשה ברחבי נורווגיה לשיפור התמונה המבצעית של נאט״ו בצפון הרחוק."
+     },
+     "figs": {
+      "en": "Quantity: 11 radars; Program Value: 15.9 billion NOK; Manufacturer: Lockheed Martin.",
+      "he": "כמות: 11 מכ״מים; שווי תוכנית: 15.9 מיליארד כתר נורווגי; יצרן: לוקהיד מרטין.",
+      "val": "15.9B NOK",
+      "buyer": "Norwegian Defence Materiel Administration",
+      "seller": "Lockheed Martin",
+      "item": "TPY-4 Radar"
+     },
+     "why": {
+      "en": "Significantly upgrades NATO's early warning and air surveillance capabilities in the Arctic region against modern aerial threats.",
+      "he": "משדרג משמעותית את יכולות ההתרעה המוקדמת והניטור האווירי של נאט״ו באזור הארקטי אל מול איומים אוויריים מודרניים."
+     },
+     "israel": {
+      "en": "None.",
+      "he": "אין."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/norway-says-first-of-11-lockheed-martin-tpy-4-radars-installed-strengthening-natos-eyes-in-the-north"
+      }
+     ],
+     "typeHe": "מכ״ם הגנה אווירית",
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Norway-says-first-of-11-Lockheed-Martin-TPY-4-radars-installed-strengthening-NATOs-eyes-in-the-north-01.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 60.0842,
+      "lng": 10.8494,
+      "label_en": "Norway (Oslo / Kongsberg)",
+      "label_he": "נורווגיה (אוסלו / קונגסברג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-0600__a1",
+       "name_en": "TPY-4 Radar",
+       "name_he": "TPY-4 Radar (מכ״ם הגנה אווירית)",
+       "manufacturer": "Lockheed Martin",
+       "country": "NO",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Quantity: 11 radars; Program Value: 15.9 billion NOK; Manufacturer: Lockheed Martin.",
+       "specs_he": "כמות: 11 מכ״מים; שווי תוכנית: 15.9 מיליארד כתר נורווגי; יצרן: לוקהיד מרטין."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Main Battle Tank",
+     "typeHe": "טנק מערכה",
+     "h": {
+      "en": "U.S. Army Accepts First M1E3 Abrams Next-Generation Tank Prototype from GDLS",
+      "he": "צבא ארה״ב קיבל אב-טיפוס ראשון של טנק המערכה מהדור הבא M1E3 אברמס מ-GDLS"
+     },
+     "s": {
+      "en": "General Dynamics Land Systems delivered the first M1E3 prototype approximately one year ahead of schedule to facilitate early integration of modular mission systems and digital survivability suites.",
+      "he": "חברת ג'נרל דיינמיקס לנד סיסטמס (GDLS) מסרה את אב-הטיפוס הראשון של ה-M1E3 כשנה לפני המועד המתוכנן, במטרה לאפשר שילוב מוקדם של מערכות משימה מודולריות וחליפות שרידות דיגיטליות."
+     },
+     "what": {
+      "en": "The M1E3 Abrams represents a fundamental redesign of the U.S. Army's primary armored platform, moving away from the M1A2 SEPv4 path toward a lighter, more modular architecture. This first prototype serves as an engineering asset to test 'plug-and-play' hardware and software capabilities before the full prototype fleet arrives. The design specifically targets emerging battlefield threats, including FPV drones and top-attack munitions, while prioritizing weight reduction to improve operational and tactical mobility. Formal testing in early 2027 will focus on vehicle mobility and risk reduction for key subsystem hardware.",
+      "he": "ה-M1E3 אברמס מייצג תכנון מחדש יסודי של פלטפורמת השריון המרכזית של צבא ארה״ב, תוך זניחת נתיב ה-M1A2 SEPv4 לטובת ארכיטקטורה קלה ומודולרית יותר. אב-טיפוס ראשון זה משמש כנכס הנדסי לבחינת יכולות חומרה ותוכנה בשיטת 'חבר והפעל' לפני הגעת צי אבות-הטיפוס המלא. התכנון מתמקד ספציפית באיומים מתהווים בשדה הקרב, כולל כטב״מים מתאבדים (FPV) וחימוש תוקף-עליון, תוך מתן עדיפות להפחתת משקל לשיפור הניידות המבצעית והטקטית. ניסויים רשמיים בתחילת 2027 יתמקדו בניידות הכלי ובהפחתת סיכונים עבור חומרת תתי-מערכות מרכזיות."
+     },
+     "figs": {
+      "en": "Delivery: 1 year ahead of schedule; Formal testing start: Early 2027; Manufacturer: General Dynamics Land Systems (GDLS); Program focus: Modular mission capabilities and weight reduction.",
+      "he": "מסירה: כשנה לפני לוח הזמנים; תחילת ניסויים רשמיים: תחילת 2027; יצרן: ג'נרל דיינמיקס לנד סיסטמס (GDLS); מיקוד התוכנית: יכולות משימה מודולריות והפחתת משקל.",
+      "val": "None disclosed",
+      "buyer": "U.S. Army",
+      "seller": "General Dynamics Land Systems",
+      "item": "M1E3 Abrams Prototype"
+     },
+     "why": {
+      "en": "The M1E3 program is a strategic response to lessons learned from high-intensity conflicts in Ukraine and elsewhere, where heavy armor has faced increased vulnerability to cheap drones and precision strikes. By adopting a modular approach, the Army ensures the Abrams can evolve rapidly without requiring decade-long redesign cycles.",
+      "he": "תוכנית ה-M1E3 מהווה מענה אסטרטגי ללקחי העימותים בעצימות גבוהה באוקראינה ובאזורים נוספים, שבהם נחשף השריון הכבד לפגיעות גוברת מצד כטב״מים זולים ותקיפות מדויקות. באמצעות אימוץ גישה מודולרית, הצבא מבטיח שטנק האברמס יוכל להתפתח במהירות ללא צורך במחזורי תכנון מחדש הנמשכים עשור."
+     },
+     "israel": {
+      "en": "The M1E3's design philosophy aligns closely with the IDF's 'Barak' (Merkava Mk 4) modernization, which emphasizes digital networking and active protection. Israeli defense firms like Rafael and Elbit, which already provide subsystems for the Abrams (e.g., Trophy APS), will likely compete for integration roles within the M1E3's new modular architecture.",
+      "he": "פילוסופיית התכנון של ה-M1E3 עולה בקנה אחד עם תוכנית המודרניזציה 'ברק' (מרכבה סימן 4) של צה״ל, המדגישה קישוריות דיגיטלית והגנה אקטיבית. חברות ביטחוניות ישראליות כמו רפאל ואלביט, שכבר מספקות תת-מערכות לאברמס (כדוגמת מערכת 'מעיל רוח' - Trophy APS), צפויות להתמודד על תפקידי אינטגרציה במסגרת הארכיטקטורה המודולרית החדשה של ה-M1E3."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-army-says-it-accepted-first-general-dynamics-land-systems-m1e3-abrams-prototype-for-testing"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/original.png",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 39.0049,
+      "lng": -76.9575,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-30-0600__c1",
+       "name_en": "M1E3 Abrams Prototype",
+       "name_he": "M1E3 Abrams Prototype (טנק מערכה)",
+       "manufacturer": "General Dynamics Land Systems",
+       "country": "US",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Delivery: 1 year ahead of schedule; Formal testing start: Early 2027; Manufacturer: General Dynamics Land Systems (GDLS); Program focus: Modular mission capabilities and weight reduction.",
+       "specs_he": "מסירה: כשנה לפני לוח הזמנים; תחילת ניסויים רשמיים: תחילת 2027; יצרן: ג'נרל דיינמיקס לנד סיסטמס (GDLS); מיקוד התוכנית: יכולות משימה מודולריות והפחתת משקל."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-30-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Norway-says-first-of-11-Lockheed-Martin-TPY-4-radars-installed-strengthening-NATOs-eyes-in-the-north-01.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Norway has installed the first of 11 new Lockheed Martin TPY-4 air surveillance radars, a big step in its 15.9 billion kroner plan to overhaul its military radar network by 2030. The radar went up on Dec. 12 at Vågsøy, an existing radar station in Kinn municipality on the country",
+     "caption_he": "נורווגיה התקינה את מכ״ם ה-TPY-4 הראשון מתוצרת לוקהיד מרטין לניטור אווירי של נאט״ו",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Installation of a radar radome at a military site",
+     "context_reason": "The image shows the physical installation of a large radar radome, which directly corresponds to the story about the deployment of the TPY-4 radar system in Norway.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-30-0600/A1.jpg"
+    },
+    "C1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/original.png",
+     "outlet": "UK Defence Journal",
+     "caption_en": "U.S. Army takes delivery of first new powerful Abrams tank",
+     "caption_he": "צבא ארה״ב קיבל אב-טיפוס ראשון של טנק המערכה מהדור הבא M1E3 אברמס מ-GDLS",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "General Dynamics Land Systems AbramsX technology demonstrator tank",
+     "context_reason": "The image depicts the AbramsX demonstrator, which is the platform used by GDLS to showcase the technologies and design concepts being integrated into the M1E3 Abrams program.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-30-0600/C1.jpg"
+    }
+   }
+  },
   "2026-12-29-2200": {
    "date": "2026-12-29",
    "slot": "2200",
@@ -18452,7 +18676,7 @@
      "figs": {
       "en": "6 units; twin-engine configuration; contract signed 2026-12-29",
       "he": "6 יחידות; תצורת דו-מנוע; חוזה נחתם ב-29 בדצמבר 2026",
-      "val": null,
+      "val": "Not disclosed",
       "buyer": "Bangladesh Air Force",
       "seller": "Turkish Aerospace (TUSAŞ)",
       "item": "T129 ATAK Attack Helicopters"
@@ -18469,6 +18693,10 @@
       {
        "t": "The Defense Post",
        "u": "https://thedefensepost.com/2026/12/29/bangladesh-turkish-t129-helicopters"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/bangladesh-signs-deal-for-six-turkish.html"
       }
      ],
      "note": {
@@ -18477,6 +18705,28 @@
      },
      "photo_url": "https://thedefensepost.com/wp-content/uploads/2018/02/t129-atak-helicopter-turkey.jpg",
      "photo_outlet": "The Defense Post",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-30-0600"
+     ],
+     "_all_countries": [
+      "bd"
+     ],
+     "_merged_facts": [
+      "Bangladesh has finalized a deal with Turkish Aerospace for six T129 ATAK twin-engine attack and reconnaissance helicopters.",
+      "Bangladesh has signed a contract with Turkish Aerospace for the acquisition of six T129 ATAK twin-engine attack and reconnaissance helicopters. This marks the first time the Bangladesh Air Force will operate this specific platform.",
+      "The T129 ATAK is a twin-engine, tandem-seat, multi-role attack helicopter optimized for high-altitude and high-temperature environments. It features advanced avionics, targeting systems, and a diverse weapons suite including 20mm cannons and guided rockets."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Bangladesh Procures Six Turkish T129 ATAK Attack Helicopters",
+        "he": "בנגלדש רוכשת שישה מסוקי קרב טורקיים מדגם T129 ATAK"
+       },
+       "t": "Indian Defence News",
+       "edition": "2026-12-30-0600"
+      }
+     ],
      "geo": {
       "lat": 32.0883,
       "lng": 34.7541,
