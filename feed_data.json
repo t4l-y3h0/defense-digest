@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-31-0600",
+ "updated_at": "2026-12-31-1000",
  "dates": [
+  "2026-12-31-1000",
   "2026-12-31-0600",
   "2026-12-30-2200",
   "2026-12-30-1800",
@@ -17597,6 +17598,701 @@
   }
  ],
  "digests": {
+  "2026-12-31-1000": {
+   "date": "2026-12-31",
+   "slot": "1000",
+   "wstart": "2026-12-31T04:02:00Z",
+   "wend": "2026-12-31T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon report reveals a collapse in Russian arms exports to 6.8% market share, with China poised to become the world's second-largest supplier.",
+      "Turkey successfully completed a critical night-time vertical launch test of the GÖKSUR close-in air defense system (CIWS).",
+      "Lithuania has received its first batch of Polish-made Piorun MANPADS, following a rapid procurement cycle initiated in early December.",
+      "A fatal drone strike on a commercial vessel in the Strait of Hormuz highlights the escalating risk of loitering munitions to maritime logistics.",
+      "The IDF has established two new maintenance battalions to address an armored vehicle repair backlog, successfully restoring 82% of damaged platforms to operational status."
+     ],
+     "he": [
+      "דו״ח של הפנטגון חושף קריסה בייצוא הנשק הרוסי לנתח שוק של 6.8% בלבד, כאשר סין צפויה להפוך לספקית השנייה בגודלה בעולם.",
+      "טורקיה השלימה בהצלחה ניסוי קריטי בשיגור אנכי לילי של מערכת ההגנה האווירית לטווח קצר GÖKSUR.",
+      "ליטא קיבלה את המשלוח הראשון של טילי כתף מסוג Piorun מתוצרת פולין, בעקבות עסקת רכש מהירה שנחתמה בתחילת דצמבר.",
+      "תקיפת כטב״ם קטלנית על ספינה מסחרית במצר הורמוז מדגישה את הסיכון הגובר של חימושים משוטטים לנתיבי הלוגיסטיקה הימיים.",
+      "צה״ל הקים שני גדודי אחזקה חדשים לטיפול בפיגור בשיקום הרק״ם; כ-82% מהכלים שניזוקו הוחזרו לכשירות מבצעית."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Turkey Conducts Successful Night Vertical Launch of GÖKSUR Air Defense Missile",
+      "he": "טורקיה ביצעה שיגור אנכי לילי מוצלח של טיל ההגנה האווירית GÖKSUR"
+     },
+     "s": {
+      "en": "Turkey's GÖKSUR close-in air defense system (CIWS) achieved a milestone with a successful vertical launch test conducted at night in Sinop.",
+      "he": "מערכת ההגנה האווירית לטווח קצר (CIWS) מדגם GÖKSUR של טורקיה עברה אבן דרך משמעותית עם ניסוי שיגור אנכי לילי מוצלח בסינופ."
+     },
+     "what": {
+      "en": "The GÖKSUR system, designed for close-in defense against aerial threats, performed a vertical launch in darkness on the Black Sea coast. Minister Mehmet Fatih Kacır confirmed the test crossed a 'critical threshold' for the system's operational maturity. The system is intended to provide point defense for naval platforms and potentially land-based assets against missiles and drones.",
+      "he": "מערכת ה-GÖKSUR, המיועדת להגנה קרובה מפני איומים אוויריים, ביצעה שיגור אנכי בחשיכה בחוף הים השחור. השר מהמט פאטיה קאג'יר אישר כי הניסוי חצה 'סף קריטי' בבשלות המבצעית של המערכת. המערכת נועדה לספק הגנת נקודה לפלטפורמות ימיות וייתכן שגם לנכסים קרקעיים מפני טילים וכטב״מים."
+     },
+     "figs": {
+      "en": "Location: Sinop, Black Sea coast; Launch Type: Vertical; Time: Night-time",
+      "he": "מיקום: סינופ, חוף הים השחור; סוג שיגור: אנכי; זמן: לילה",
+      "val": null,
+      "buyer": "Turkey",
+      "seller": "Turkish Defense Industry (ASELSAN/Roketsan)",
+      "item": "GÖKSUR CIWS"
+     },
+     "why": {
+      "en": "Vertical launch capability is essential for 360-degree coverage and rapid reaction times in naval environments, reducing the mechanical complexity of traditional swiveling launchers.",
+      "he": "יכולת שיגור אנכי חיונית לכיסוי של 360 מעלות וזמני תגובה מהירים בסביבה ימית, תוך הפחתת המורכבות המכנית של משגרים מסתובבים מסורתיים."
+     },
+     "israel": {
+      "en": "The development of indigenous Turkish CIWS systems like GÖKSUR competes with Israeli solutions like the C-Dome (Rafael) in the global naval defense market.",
+      "he": "פיתוח מערכות CIWS טורקיות עצמאיות כמו ה-GÖKSUR מהווה תחרות לפתרונות ישראליים כגון 'כיפה ימית' (רפאל) בשוק ההגנה הימית העולמי."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/turkeys-goksur-air-defense-missile-fires-straight-up-in-the-dark-for-night-test"
+      },
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/armed-forces/turkiye-tests-siper-at-sea-when-can-its-frigates-defend-a-task-group"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-turkey-goksur-night-test-1.jpg",
+     "photo_outlet": "The Defense Post",
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-31-1000"
+     ],
+     "_all_countries": [
+      "tr"
+     ],
+     "_merged_facts": [
+      "Turkey's GÖKSUR close-in air defense system (CIWS) achieved a milestone with a successful vertical launch test conducted at night in Sinop.",
+      "The Turkish Navy successfully intercepted an aerial target over the Black Sea using a SİPER 1-D surface-to-air missile launched from the frigate TCG İstanbul.",
+      "The test validates the integration of the SİPER long-range air defense system onto naval platforms. Concurrently, Turkey launched its seventh İstif-class frigate and completed harbor acceptance tests for combat systems on three additional ships of the class."
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Turkey Conducts First Sea-Based Test of SİPER 1-D Missile",
+        "he": "טורקיה ביצעה ניסוי ימי ראשון בטיל ה-SİPER 1-D"
+       },
+       "t": "Defence24 EN",
+       "edition": "2026-12-31-1000"
+      }
+     ],
+     "geo": {
+      "lat": 40.1194,
+      "lng": 32.865,
+      "label_en": "Turkey (SSB / Ankara)",
+      "label_he": "טורקיה (SSB / אנקרה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__a1",
+       "name_en": "GÖKSUR CIWS",
+       "name_he": "GÖKSUR CIWS (הגנה אווירית)",
+       "manufacturer": "Turkish Defense Industry (ASELSAN/Roketsan)",
+       "country": "TR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Location: Sinop, Black Sea coast; Launch Type: Vertical; Time: Night-time",
+       "specs_he": "מיקום: סינופ, חוף הים השחור; סוג שיגור: אנכי; זמן: לילה"
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "LT",
+     "countryHe": "ליטא",
+     "type": "MANPADS",
+     "typeHe": "טיל כתף",
+     "h": {
+      "en": "Lithuania Receives First Batch of Polish Piorun Air Defense Systems",
+      "he": "ליטא קיבלה משלוח ראשון של מערכות הגנה אווירית מסוג Piorun מפולין"
+     },
+     "s": {
+      "en": "The Lithuanian Ministry of Defence announced the arrival of the first Piorun MANPADS units, delivered less than a month after the contract was signed.",
+      "he": "משרד ההגנה הליטאי הודיע על הגעת היחידות הראשונות של טילי הכתף Piorun, שסופקו פחות מחודש לאחר חתימת החוזה."
+     },
+     "what": {
+      "en": "Lithuania has integrated the first batch of Piorun short-range air defense systems into its armed forces. The systems, manufactured by Poland's Mesko, were procured to bolster low-altitude air defense capabilities following a contract signed in early December 2026.",
+      "he": "ליטא קלטה את המנה הראשונה של מערכות ההגנה האווירית לטווח קצר Piorun לצבאה. המערכות, המיוצרות על ידי חברת Mesko הפולנית, נרכשו כדי לחזק את יכולות ההגנה האווירית בגובה נמוך, בעקבות חוזה שנחתם בתחילת דצמבר 2026."
+     },
+     "figs": {
+      "en": "Contract Date: Early December 2026; Delivery: First batch received Dec 30, 2026",
+      "he": "תאריך חוזה: תחילת דצמבר 2026; אספקה: מנה ראשונה התקבלה ב-30 בדצמבר 2026",
+      "val": null,
+      "buyer": "Lithuanian Ministry of Defence",
+      "seller": "Mesko (Poland)",
+      "item": "Piorun MANPADS"
+     },
+     "why": {
+      "en": "The rapid delivery underscores the urgency of Baltic states to enhance air defense against low-flying threats and drones in the current regional security climate.",
+      "he": "האספקה המהירה מדגישה את הדחיפות של המדינות הבלטיות לחזק את ההגנה האווירית מפני איומים הטסים בגובה נמוך וכטב״מים באקלים הביטחוני האזורי הנוכחי."
+     },
+     "israel": {
+      "en": "The Piorun is a direct competitor to Israeli MANPADS and short-range interceptors in the Eastern European market.",
+      "he": "מערכת ה-Piorun מהווה מתחרה ישירה לטילי כתף ומיירטים לטווח קצר ישראליים בשוק של מזרח אירופה."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/armed-forces/lithuania-receives-its-first-piorun-systems-swift-delivery-of-polish-equipment"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2025/09/09/1200xpx/3vJLEqQivHN36NWdwDCsT7qzLz0P5NiiKHpM4soD.jyg1.jpg",
+     "photo_outlet": "Defence24 EN",
+     "update_of": {
+      "edition": "2026-12-04-1700",
+      "id": "A1",
+      "uid": "2026-12-04-1700__A1",
+      "date": "2026-12-04",
+      "h": {
+       "en": "Lithuania Procures Polish Piorun Air Defense Missiles via EU SAFE Program",
+       "he": "ליטא רוכשת טילי הגנה אווירית פולניים מסוג Piorun במסגרת תוכנית SAFE של האיחוד האירופי"
+      },
+      "prev_summary": {
+       "en": "Lithuania signed a contract to purchase Polish Piorun MANPADS through a joint EU procurement program.",
+       "he": "ליטא חתמה על חוזה לרכישת מערכות נ״מ ניידות מסוג Piorun מתוצרת פולין במסגרת תוכנית רכש אירופית משותפת."
+      },
+      "new_info": {
+       "en": "The Lithuanian Ministry of Defence confirmed the arrival and delivery of the first batch of Piorun systems.",
+       "he": "משרד ההגנה הליטאי הודיע על הגעת המשלוח הראשון של מערכות ה-Piorun, פחות מחודש לאחר חתימת החוזה."
+      }
+     },
+     "geo": {
+      "lat": 32.2376,
+      "lng": 34.5653,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__a2",
+       "name_en": "Piorun MANPADS",
+       "name_he": "Piorun MANPADS (טיל כתף)",
+       "manufacturer": "Mesko (Poland)",
+       "country": "LT",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Contract Date: Early December 2026; Delivery: First batch received Dec 30, 2026",
+       "specs_he": "תאריך חוזה: תחילת דצמבר 2026; אספקה: מנה ראשונה התקבלה ב-30 בדצמבר 2026"
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Defense Industry",
+     "typeHe": "תעשייה ביטחונית",
+     "h": {
+      "en": "Pentagon: China Set to Overtake Russia in Global Arms Exports as Moscow's Share Plummets",
+      "he": "פנטגון: סין צפויה לעקוף את רוסיה בייצוא נשק עולמי בעוד נתח השוק של מוסקבה צונח"
+     },
+     "s": {
+      "en": "A new Pentagon report indicates Russia's global arms export share fell from 21% to 6.8%, allowing China to capture traditional Russian markets in Asia and the Middle East.",
+      "he": "דו״ח חדש של הפנטגון מצביע על כך שנתח שוק ייצוא הנשק העולמי של רוסיה צנח מ-21% ל-6.8%, מה שמאפשר לסין להשתלט על שווקים רוסיים מסורתיים באסיה ובמזרח התיכון."
+     },
+     "what": {
+      "en": "The annual China Military Power Report states that China is capturing Russia's customer base in Asia, Africa, and the Middle East. Russia was the only top-10 supplier to see a decline between 2021 and 2025, dropping to 6.8% market share from 21% in the 2016-2020 period. China's share stood at 5.6% in 2025 but is trending upward as it expands its domestic defense industrial base and markets advanced platforms outside U.S. ecosystems.",
+      "he": "הדו״ח השנתי על עוצמתה הצבאית של סין קובע כי בייג'ינג משתלטת על בסיס הלקוחות של רוסיה באסיה, אפריקה והמזרח התיכון. רוסיה הייתה הספקית היחידה בעשירייה הראשונה שרשמה ירידה בין 2021 ל-2025, כשנתח השוק שלה צנח ל-6.8% לעומת 21% בתקופה שבין 2016 ל-2020. נתח השוק של סין עמד על 5.6% ב-2025, אך הוא נמצא במגמת עלייה ככל שהיא מרחיבה את הבסיס התעשייתי-ביטחוני שלה ומשווקת פלטפורמות מתקדמות מחוץ למערכות האקולוגיות של ארה״ב."
+     },
+     "figs": {
+      "en": "Russia Export Share (2016-2020): 21%; Russia Export Share (2021-2025): 6.8%; China Export Share (2025): 5.6%; US Export Share: ~42%",
+      "he": "נתח ייצוא רוסי (2016-2020): 21%; נתח ייצוא רוסי (2021-2025): 6.8%; נתח ייצוא סיני (2025): 5.6%; נתח ייצוא ארה״ב: כ-42%",
+      "val": null,
+      "buyer": "Global Markets (Asia, Africa, Middle East)",
+      "seller": "China, Russia",
+      "item": "Global Arms Exports"
+     },
+     "why": {
+      "en": "The shift represents a structural change in the international arms trade, driven by Russia's inability to supply foreign customers during the war in Ukraine and China's aggressive expansion into high-tech military platforms.",
+      "he": "השינוי משקף תמורה מבנית בסחר הנשק הבינלאומי, הנובעת מחוסר יכולתה של רוסיה לספק מענה ללקוחות זרים במהלך המלחמה באוקראינה, ומההתרחבות האגרסיבית של סין לתחום הפלטפורמות הצבאיות עתירות הטכנולוגיה."
+     },
+     "israel": {
+      "en": "China's penetration of Middle Eastern defense markets directly impacts Israel's strategic environment, as advanced Chinese systems (drones, missiles) are increasingly acquired by regional actors.",
+      "he": "חדירתה של סין לשווקי הביטחון במזרח התיכון משפיעה ישירות על הסביבה האסטרטגית של ישראל, שכן שחקנים אזוריים רוכשים יותר ויותר מערכות סיניות מתקדמות (כטב״מים וטילים)."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/china-set-to-overtake-russia-in-global-arms-exports-as-moscow-loses-traditional-customers-pentagon"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2025/07/PLAC-.png",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 39.9158,
+      "lng": 116.2768,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__b1",
+       "name_en": "Global Arms Exports",
+       "name_he": "Global Arms Exports (תעשייה ביטחונית)",
+       "manufacturer": "China, Russia",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Russia Export Share (2016-2020): 21%; Russia Export Share (2021-2025): 6.8%; China Export Share (2025): 5.6%; US Export Share: ~42%",
+       "specs_he": "נתח ייצוא רוסי (2016-2020): 21%; נתח ייצוא רוסי (2021-2025): 6.8%; נתח ייצוא סיני (2025): 5.6%; נתח ייצוא ארה״ב: כ-42%"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "UAV",
+     "typeHe": "כטב״ם",
+     "h": {
+      "en": "Indian Sailor Killed in Drone Attack on Cargo Ship in Strait of Hormuz",
+      "he": "מלח הודי נהרג בתקיפת כטב״ם על ספינת מטען במצרי הורמוז"
+     },
+     "s": {
+      "en": "An Indian sailor died from injuries sustained when a drone struck the MV Ocean Freedom in the Strait of Hormuz.",
+      "he": "מלח הודי מת מפצעיו לאחר שכטב״ם פגע באונייה MV Ocean Freedom במצרי הורמוז."
+     },
+     "what": {
+      "en": "The MV Ocean Freedom, an Antigua and Barbuda-flagged vessel with 17 Indian crew members, was hit by a drone on Monday. The Indian shipping minister confirmed the death of sailor Tudar Bellarmine Fernando due to injuries from the strike.",
+      "he": "האונייה MV Ocean Freedom, המניפה את דגל אנטיגואה וברבודה ועל סיפונה 17 אנשי צוות הודים, נפגעה מכטב״ם ביום שני. שר הספנות ההודי אישר את מותו של המלח טודאר בלרמין פרננדו בעקבות פציעותיו מהתקיפה."
+     },
+     "figs": {
+      "en": "Vessel: MV Ocean Freedom; Crew: 17 Indians; Casualties: 1 KIA",
+      "he": "כלי שיט: MV Ocean Freedom; צוות: 17 הודיים; אבדות: 1 הרוג",
+      "val": null,
+      "buyer": null,
+      "seller": null,
+      "item": "Loitering Munition / Drone"
+     },
+     "why": {
+      "en": "The incident demonstrates the continued use of low-cost loitering munitions to disrupt global shipping in strategic chokepoints.",
+      "he": "האירוע ממחיש את המשך השימוש בחימוש משוטט זול לשיבוש נתיבי הסחר הימי העולמי בנקודות חנק אסטרטגיות."
+     },
+     "israel": {
+      "en": "Drone threats in the Strait of Hormuz are often linked to Iranian-backed proxies, posing a direct threat to Israeli-linked shipping and regional stability.",
+      "he": "איומי הכטב״מים במצרי הורמוז קשורים לעיתים קרובות למיליציות בגיבוי איראני, ומהווים איום ישיר על כלי שיט בעלי זיקה ישראלית ועל היציבות האזורית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/drone-attack-kills-indian-sailor-on-cargo-ship-in-strait-of-hormuz-india-says"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-india-sailor-hormuz-drone-1.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 28.4,
+      "lng": 77.1452,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__b2",
+       "name_en": "Loitering Munition / Drone",
+       "name_he": "Loitering Munition / Drone (כטב״ם)",
+       "manufacturer": "IN",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Vessel: MV Ocean Freedom; Crew: 17 Indians; Casualties: 1 KIA",
+       "specs_he": "כלי שיט: MV Ocean Freedom; צוות: 17 הודיים; אבדות: 1 הרוג"
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Land Systems Maintenance",
+     "typeHe": "אחזקת מערכות יבשה",
+     "h": {
+      "en": "IDF Forms New Maintenance Battalions to Restore 900 Armored Vehicles",
+      "he": "צה״ל מקים גדודי אחזקה חדשים לשיקום כ-900 רק״מים"
+     },
+     "s": {
+      "en": "The IDF has established two dedicated maintenance battalions at Camp Natan and Camp Shimshon to streamline the restoration of armored vehicles, achieving an 82% recovery rate for damaged platforms.",
+      "he": "צה״ל הקים שני גדודי אחזקה ייעודיים במחנות נתן ושמשון לייעול תהליך שיקום הרק״ם, והשיג שיעור שיקום של 82% מהפלטפורמות שניזוקו."
+     },
+     "what": {
+      "en": "The reorganization shifts maintenance from regional units to centralized battalions to handle long-term campaign wear. Priorities have been adjusted to focus on critical electronics, active protection systems, and generators. Reports indicate that while 82% of damaged vehicles were restored, approximately 70% of the total fleet is currently assessed as mission-ready due to urgent repairs displacing scheduled overhauls.",
+      "he": "הארגון מחדש מעביר את מערך האחזקה מיחידות מרחביות לגדודים ריכוזיים, במטרה להתמודד עם השחיקה במערכה מתמשכת. סדרי העדיפויות עודכנו ומתמקדים כעת במערכות אלקטרוניקה קריטיות, מערכות הגנה אקטיבית וגנרטורים. מהדיווחים עולה כי בעוד ש-82% מהכלים שניזוקו שוקמו, כ-70% מכלל הצי מוערך כעת ככשיר למשימה, וזאת בשל תיקונים דחופים שבאו על חשבון טיפולים תקופתיים מתוכננים."
+     },
+     "figs": {
+      "en": "Qty: ~900 vehicles restored; Recovery Rate: 82%; Locations: Camp Natan (South), Camp Shimshon (North).",
+      "he": "כמות: כ-900 כלים שוקמו; שיעור שיקום: 82%; מיקומים: מחנה נתן (דרום), מחנה שמשון (צפון).",
+      "val": null,
+      "buyer": "IDF",
+      "seller": "IDF Maintenance Corps",
+      "item": "Armored Vehicle Restoration"
+     },
+     "why": {
+      "en": "Ensures sustained combat readiness for armored formations across multiple fronts by professionalizing field and depot-level repairs.",
+      "he": "המהלך מבטיח כשירות מבצעית רציפה של עוצבות השריון במספר חזיתות, באמצעות מקצוע של תיקוני השטח ודרג האחזקה הגבוה."
+     },
+     "israel": {
+      "en": "Direct operational update regarding IDF ground force readiness and logistical restructuring during ongoing conflict.",
+      "he": "עדכון מבצעי ישיר בנוגע לכשירות כוחות היבשה של צה״ל ולארגון הלוגיסטי מחדש במהלך הלחימה."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/armed-forces/israel-has-restored-some-900-armoured-vehicles-why-the-repair-backlog"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2026/02/02/1200xpx/uqjOGVpeUgWNySPiPp8zPRmoqX3IjMB8dWeIA2Hi.yjmk.jpg",
+     "photo_outlet": "Defence24 EN",
+     "geo": {
+      "lat": 31.768,
+      "lng": 34.9798,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__c1",
+       "name_en": "Armored Vehicle Restoration",
+       "name_he": "Armored Vehicle Restoration (אחזקת מערכות יבשה)",
+       "manufacturer": "IDF Maintenance Corps",
+       "country": "IL",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Qty: ~900 vehicles restored; Recovery Rate: 82%; Locations: Camp Natan (South), Camp Shimshon (North).",
+       "specs_he": "כמות: כ-900 כלים שוקמו; שיעור שיקום: 82%; מיקומים: מחנה נתן (דרום), מחנה שמשון (צפון)."
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "type": "Missiles",
+     "typeHe": "טילים",
+     "h": {
+      "en": "Australia Accelerates Domestic PrSM Production to 2028",
+      "he": "אוסטרליה מאיצה את הייצור המקומי של טילי PrSM ל-2028"
+     },
+     "s": {
+      "en": "Australia plans to begin manufacturing Lockheed Martin’s Precision Strike Missile (PrSM) at Port Wakefield in 2028, four years ahead of the original schedule.",
+      "he": "אוסטרליה מתכננת להתחיל בייצור טילי ה-PrSM של לוקהיד מרטין בפורט וייקפילד בשנת 2028, ארבע שנים לפני המועד המתוכנן המקורי."
+     },
+     "what": {
+      "en": "The acceleration is part of the 2026 Australian Guided Weapons and Explosive Ordnance (GWEO) Plan. The PrSM is a ground-launched missile with a current range of 500 km, with future increments targeted at 1,000 km+. Production will occur at the same facility currently producing GMLRS rockets.",
+      "he": "האצת הייצור היא חלק מתוכנית החימוש המונחה והתחמושת (GWEO) של אוסטרליה לשנת 2026. ה-PrSM הוא טיל קרקע-קרקע בעל טווח נוכחי של 500 ק״מ, כאשר דגמים עתידיים מיועדות לטווח של מעל 1,000 ק״מ. הייצור יתבצע באותו מתקן המייצר כיום רקטות GMLRS."
+     },
+     "figs": {
+      "en": "Value: A$26B-A$36B (10-year GWEO budget); Range: 500 km to 1,000 km+; Timeline: Production start 2028.",
+      "he": "שווי: 26-36 מיליארד דולר אוסטרלי (תקציב GWEO ל-10 שנים); טווח: 500 ק״מ עד 1,000+ ק״מ; לוח זמנים: תחילת ייצור ב-2028.",
+      "val": "36000000000",
+      "buyer": "Australian Defence Force",
+      "seller": "Lockheed Martin / Australian Industry",
+      "item": "Precision Strike Missile (PrSM)"
+     },
+     "why": {
+      "en": "Reduces reliance on global supply chains and provides Australia with sovereign long-range strike capabilities amid rising Indo-Pacific tensions.",
+      "he": "המהלך מפחית את התלות בשרשראות אספקה עולמיות ומקנה לאוסטרליה יכולות תקיפה ארוכות טווח עצמאיות, על רקע המתיחות הגוברת באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Relevant as a major export success for Lockheed Martin and a model for sovereign missile production partnerships that Israel often pursues.",
+      "he": "הנושא רלוונטי כהצלחת ייצוא משמעותית עבור לוקהיד מרטין, וכמודל לשותפויות לייצור טילים עצמאי, מהסוג שישראל שואפת לקדם לעיתים קרובות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/australia-says-prsm-missile-production-could-begin-in-2028-at-lockheed-martins-gmlrs-plant"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australia-says-PrSM-missile-production-could-begin-in-2028-at-Lockheed-Martins-GMLRS-plant-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": -35.2634,
+      "lng": 149.1917,
+      "label_en": "Australia (Canberra / ADF)",
+      "label_he": "אוסטרליה (קנברה / צבא אוסטרליה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__c2",
+       "name_en": "Precision Strike Missile (PrSM)",
+       "name_he": "Precision Strike Missile (PrSM) (טילים)",
+       "manufacturer": "Lockheed Martin / Australian Industry",
+       "country": "AU",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Value: A$26B-A$36B (10-year GWEO budget); Range: 500 km to 1,000 km+; Timeline: Production start 2028.",
+       "specs_he": "שווי: 26-36 מיליארד דולר אוסטרלי (תקציב GWEO ל-10 שנים); טווח: 500 ק״מ עד 1,000+ ק״מ; לוח זמנים: תחילת ייצור ב-2028."
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "type": "Artillery",
+     "typeHe": "ארטילריה",
+     "h": {
+      "en": "South Korean K9A2 Howitzer Clears Final Combat Suitability Test",
+      "he": "התומ״ת הדרום קוריאני K9A2 עבר בהצלחה את מבחן הכשירות המבצעית הסופי"
+     },
+     "s": {
+      "en": "The upgraded K9A2 self-propelled howitzer has successfully passed its final development and combat suitability tests, clearing the path for full-rate production.",
+      "he": "התותח המתנייע (תומ״ת) המשודרג K9A2 עבר בהצלחה את מבחני הפיתוח וההתאמה המבצעית הסופיים, ובכך נסללה הדרך לייצור סדרתי מלא."
+     },
+     "figs": {
+      "en": "Item: K9A2 SPH; Status: Final combat suitability test cleared.",
+      "he": "פריט: תומ״ת K9A2; סטטוס: עבר מבחן כשירות מבצעית סופי.",
+      "val": null,
+      "buyer": "Republic of Korea Army",
+      "seller": "Hanwha Aerospace",
+      "item": "K9A2 Self-Propelled Howitzer"
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42634"
+      }
+     ],
+     "what": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "why": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "israel": {
+      "en": "No details reported.",
+      "he": "לא נמסרו פרטים."
+     },
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/screensho_1798694302.png",
+     "photo_outlet": "Defense Mirror",
+     "geo": {
+      "lat": 37.4965,
+      "lng": 127.0988,
+      "label_en": "South Korea (DAPA / Seoul)",
+      "label_he": "דרום קוריאה (DAPA / סיאול)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1000__c3",
+       "name_en": "K9A2 Self-Propelled Howitzer",
+       "name_he": "K9A2 Self-Propelled Howitzer (ארטילריה)",
+       "manufacturer": "Hanwha Aerospace",
+       "country": "KR",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Item: K9A2 SPH; Status: Final combat suitability test cleared.",
+       "specs_he": "פריט: תומ״ת K9A2; סטטוס: עבר מבחן כשירות מבצעית סופי."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-31-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-turkey-goksur-night-test-1.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Turkey’s GÖKSUR Air Defense Missile Fires Straight Up in the Dark for Night Test",
+     "caption_he": "טורקיה ביצעה שיגור אנכי לילי מוצלח של טיל ההגנה האווירית GÖKSUR",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "GÖKSUR air defense missile system during a test launch",
+     "context_reason": "The image clearly depicts the GÖKSUR air defense system conducting a missile launch, which directly corresponds to the story's subject matter.",
+     "dimensions": "1599x899",
+     "local_src": "img/2026-12-31-1000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://cdn.defence24.pl/2025/09/09/1200xpx/3vJLEqQivHN36NWdwDCsT7qzLz0P5NiiKHpM4soD.jyg1.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "Lithuania receives its first Piorun systems. Swift delivery of Polish equipment",
+     "caption_he": "ליטא קיבלה משלוח ראשון של מערכות הגנה אווירית מסוג Piorun מפולין",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Soldier operating a Piorun MANPADS",
+     "context_reason": "The image depicts a soldier equipped with a Piorun MANPADS, which is the exact military system mentioned in the article headline and summary.",
+     "dimensions": "1200x794",
+     "local_src": "img/2026-12-31-1000/A2.jpg"
+    },
+    "B1": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2025/07/PLAC-.png",
+     "outlet": "Bharat Shakti",
+     "caption_en": "China Set to Overtake Russia in Global Arms Exports as Moscow Loses Traditional Customers: Pentagon",
+     "caption_he": "פנטגון: סין צפויה לעקוף את רוסיה בייצוא נשק עולמי בעוד נתח השוק של מוסקבה צונח",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Vladimir Putin inspecting Russian military drone technology at an exhibition",
+     "context_reason": "The image shows Russian leadership inspecting military hardware, which is directly relevant to a story discussing the decline of Russia's global arms export market share.",
+     "dimensions": "1200x620",
+     "local_src": "img/2026-12-31-1000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-india-sailor-hormuz-drone-1.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Drone Attack Kills Indian Sailor on Cargo Ship in Strait of Hormuz, India Says",
+     "caption_he": "מלח הודי נהרג בתקיפת כטב״ם על ספינת מטען במצרי הורמוז",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Military helicopter operating over a naval vessel at sea",
+     "context_reason": "The image depicts naval aviation and maritime operations, which is contextually relevant to a story about a drone attack on a cargo ship in the Strait of Hormuz.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-31-1000/B2.jpg"
+    },
+    "C1": {
+     "url": "https://cdn.defence24.pl/2026/02/02/1200xpx/uqjOGVpeUgWNySPiPp8zPRmoqX3IjMB8dWeIA2Hi.yjmk.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "Israel has restored some 900 armoured vehicles. Why the repair backlog?",
+     "caption_he": "צה״ל מקים גדודי אחזקה חדשים לשיקום כ-900 רק״מים",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "IDF Namer armored personnel carrier in a field",
+     "context_reason": "The image depicts an IDF armored vehicle, which is directly relevant to a story about the maintenance and restoration of IDF armored platforms.",
+     "dimensions": "1200x803",
+     "local_src": "img/2026-12-31-1000/C1.jpg"
+    },
+    "C2": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Australia-says-PrSM-missile-production-could-begin-in-2028-at-Lockheed-Martins-GMLRS-plant-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Australia may start building Lockheed Martin’s Precision Strike Missile (PrSM) in 2028, up to four years sooner than it first planned. The work would be done at Port Wakefield in South Australia, where Lockheed began producing GMLRS missiles a year ago.",
+     "caption_he": "אוסטרליה מאיצה את הייצור המקומי של טילי PrSM ל-2028",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Precision Strike Missile (PrSM) test launch",
+     "context_reason": "The image depicts a missile launch, which directly illustrates the subject matter of the article regarding the production of the Precision Strike Missile (PrSM).",
+     "dimensions": "602x900",
+     "local_src": "img/2026-12-31-1000/C2.jpg"
+    },
+    "C3": {
+     "url": "https://defensemirror.com/uploads//news/big/screensho_1798694302.png",
+     "outlet": "Defense Mirror",
+     "caption_en": "South Korea’s Upgraded K9A2 Howitzer Clears Final Combat Suitability Test",
+     "caption_he": "התומ״ת הדרום קוריאני K9A2 עבר בהצלחה את מבחן הכשירות המבצעית הסופי",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Hanwha K9A2 self-propelled howitzer on display at a defense exhibition",
+     "context_reason": "The image shows the actual K9A2 system at a trade show, which is highly relevant to a story about the system's development and production status.",
+     "dimensions": "640x427",
+     "local_src": "img/2026-12-31-1000/C3.jpg"
+    }
+   }
+  },
   "2026-12-31-0600": {
    "date": "2026-12-31",
    "slot": "0600",
@@ -110714,6 +111410,10 @@
       {
        "t": "Defense News",
        "u": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/u-s-navy-fires-seasparrow-missile-from-new-launcher"
       }
      ],
      "geo": {
@@ -110740,10 +111440,11 @@
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
      "photo_outlet": "Naval News",
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-09-1400",
       "2026-12-09-1800",
+      "2026-12-31-1000",
       "2026-12-08"
      ],
      "_all_countries": [
@@ -110770,6 +111471,14 @@
        },
        "t": "Defense News",
        "edition": "2026-12-09-1800"
+      },
+      {
+       "h": {
+        "en": "U.S. Navy Tests New Deck-Mounted ESSM Launcher to Double Missile Load",
+        "he": "הצי האמריקני בחן משגר ESSM חדש המותקן על הסיפון ומכפיל את קיבולת הטילים"
+       },
+       "t": "UK Defence Journal",
+       "edition": "2026-12-31-1000"
       },
       {
        "h": {
