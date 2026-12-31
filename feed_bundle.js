@@ -447,12 +447,3887 @@ window.DEFENSE_BRIEF_FEED = {
   "2026-10-31"
  ],
  "weekly_dates": [
+  "2026-12-31",
   "2026-12-24",
   "2026-12-17",
   "2026-12-10",
   "2026-12-04"
  ],
  "weekly_editions": {
+  "2026-12-31": {
+   "week_key": "2026-12-31-weekly",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-31",
+   "generated_utc": "2026-12-31T17:04:00Z",
+   "kpis": {
+    "editions_scanned": 41,
+    "raw_reports": 163,
+    "distinct_stories": 159,
+    "merged_duplicates": 4,
+    "high_priority": 47,
+    "deals_tracked": 37,
+    "israel_stories": 16,
+    "domains": {
+     "air": 37,
+     "aerial": 58,
+     "strike": 28,
+     "naval": 36
+    }
+   },
+   "daily_timeline": [
+    {
+     "date": "2026-12-25",
+     "total": 24,
+     "high": 8,
+     "air": 6,
+     "aerial": 8,
+     "strike": 3,
+     "naval": 7
+    },
+    {
+     "date": "2026-12-26",
+     "total": 28,
+     "high": 9,
+     "air": 8,
+     "aerial": 11,
+     "strike": 5,
+     "naval": 4
+    },
+    {
+     "date": "2026-12-27",
+     "total": 24,
+     "high": 5,
+     "air": 1,
+     "aerial": 8,
+     "strike": 6,
+     "naval": 9
+    },
+    {
+     "date": "2026-12-28",
+     "total": 26,
+     "high": 5,
+     "air": 6,
+     "aerial": 10,
+     "strike": 4,
+     "naval": 6
+    },
+    {
+     "date": "2026-12-29",
+     "total": 20,
+     "high": 9,
+     "air": 4,
+     "aerial": 10,
+     "strike": 3,
+     "naval": 3
+    },
+    {
+     "date": "2026-12-30",
+     "total": 19,
+     "high": 6,
+     "air": 7,
+     "aerial": 4,
+     "strike": 4,
+     "naval": 4
+    },
+    {
+     "date": "2026-12-31",
+     "total": 18,
+     "high": 5,
+     "air": 5,
+     "aerial": 7,
+     "strike": 3,
+     "naval": 3
+    }
+   ],
+   "deals": [
+    {
+     "story_id": "2026-12-30-2200:A1",
+     "date": "2026-12-30",
+     "domain": "air",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "buyer_en": "U.S. Department of War",
+     "buyer_he": "משרד ההגנה האמריקאי",
+     "seller_en": "Lockheed Martin",
+     "seller_he": "לוקהיד מרטין",
+     "system_en": "PAC-3 MSE Interceptors",
+     "system_he": "מיירטי PAC-3 MSE",
+     "value_en": "58.62B USD",
+     "value_he": "58.62B USD",
+     "usd_est_m": 58600.0,
+     "headline_en": "Lockheed Martin Secures $58.6B Multiyear Contract to Triple PAC-3 MSE Production",
+     "headline_he": "לוקהיד מרטין זכתה בחוזה רב-שנתי בשווי 58.6 מיליארד דולר לשילוש ייצור מיירטי PAC-3 MSE",
+     "impact_en": "Addresses critical global shortages in air defense interceptors driven by combat usage in Ukraine and the Middle East, while stabilizing the defense industrial base.",
+     "impact_he": "המהלך מהווה מענה למחסור עולמי קריטי במיירטי הגנה אווירית הנובע מהשימוש המבצעי באוקראינה ובמזרח התיכון, תוך ייצוב הבסיס התעשייתי הביטחוני.",
+     "source_title": "Defence Industry Europe",
+     "source_url": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape",
+     "sources_count": 1,
+     "score": 312.7
+    },
+    {
+     "story_id": "2026-12-25-1400:D1",
+     "date": "2026-12-25",
+     "domain": "naval",
+     "country": "JP",
+     "countryHe": "יפן",
+     "buyer_en": "Japan Ministry of Defense",
+     "buyer_he": "משרד ההגנה של יפן",
+     "seller_en": "Japanese Defense Industry",
+     "seller_he": "תעשייה ביטחונית",
+     "system_en": "FY2027 Defense Budget",
+     "system_he": "תקציב הביטחון ל-2027",
+     "value_en": "82700000000",
+     "value_he": "82700000000",
+     "usd_est_m": 82700.0,
+     "headline_en": "Japan Approves Record $82.7B Defense Budget for FY2027 Featuring VLS Submarines",
+     "headline_he": "יפן אישרה תקציב ביטחון שובר שיאים של 82.7 מיליארד דולר לשנת הכספים 2027 הכולל צוללות בעלות מערכת שיגור אנכית (VLS)",
+     "impact_en": "Japan is rapidly pivoting toward 'counterstrike capabilities' to deter regional threats, shifting from a purely defensive posture to one capable of long-range precision engagement.",
+     "impact_he": "יפן עוברת במהירות לעבר 'יכולות מתקפת נגד' כדי להרתיע איומים אזוריים, תוך שינוי מעמדה הגנתית טהורה לעמדה המסוגלת לבצע תקיפות מדויקות לטווח רחוק.",
+     "source_title": "Naval News",
+     "source_url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine",
+     "sources_count": 2,
+     "score": 217.2
+    },
+    {
+     "story_id": "2026-12-28-0600:D1",
+     "date": "2026-12-28",
+     "domain": "naval",
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "buyer_en": "U.S. Navy",
+     "buyer_he": "הצי האמריקאי",
+     "seller_en": "General Dynamics Electric Boat / HII",
+     "seller_he": "ג׳נרל דיינמיקס",
+     "system_en": "Virginia & Columbia-class Submarines",
+     "system_he": "צוללות מסוג וירג'יניה וקולומביה",
+     "value_en": "$276B",
+     "value_he": "276 מיליארד דולר",
+     "usd_est_m": 276000.0,
+     "headline_en": "U.S. Navy Submarine Programs Face Production Delays and Cost Overruns",
+     "headline_he": "תוכניות הצוללות של הצי האמריקאי מתמודדות עם עיכובים בייצור וחריגות תקציביות",
+     "impact_en": "Critical impact on U.S. nuclear deterrence and maritime power projection capabilities.",
+     "impact_he": "השפעה קריטית על ההרתעה הגרעינית של ארה״ב ויכולות הקרנת הכוח הימי.",
+     "source_title": "Defence Industry Europe",
+     "source_url": "https://defence-industry.eu/u-s-navy-falls-behind-on-submarines-virginia-at-half-target-rate-columbia-at-least-18-months-late-gao-says",
+     "sources_count": 1,
+     "score": 187.7
+    },
+    {
+     "story_id": "2026-12-29-2200:D1",
+     "date": "2026-12-29",
+     "domain": "naval",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "buyer_en": "U.S. Navy",
+     "buyer_he": "הצי האמריקאי",
+     "seller_en": "Over 30 Defense Contractors",
+     "seller_he": "מעל 30 קבלני הגנה",
+     "system_en": "Service Craft and Boat Multiple Award Contract (MAC)",
+     "system_he": "חוזה פרס מרובים במלאכת שירות וסירות (MAC)",
+     "value_en": "$3.5B",
+     "value_he": "3.5 מיליארד דולר",
+     "usd_est_m": 3500.0,
+     "headline_en": "U.S. Navy Awards Over 30 Defense Contractors Spots on $3.5 Billion Service Craft and Boat Contract",
+     "headline_he": "הצי האמריקאי מעניק ללמעלה מ-30 חברות ביטחוניות חוזים במסגרת מכרז רכש כלי שיט שירות וסירות בשווי 3.5 מיליארד דולר",
+     "impact_en": "Ensures long-term support infrastructure and small-boat combat readiness for U.S. Navy littoral operations and distributed maritime logistics.",
+     "impact_he": "המהלך מבטיח תשתית תמיכה לטווח ארוך ומוכנות מבצעית של כלי שיט קטנים עבור פעילויות הצי האמריקאי במים חופיים ולוגיסטיקה ימית מבוזרת.",
+     "source_title": "Defense Daily",
+     "source_url": "https://www.defensedaily.com/navy-picks-over-30-companies-to-compete-in-service-craft-and-boat-orders/navy-usmc",
+     "sources_count": 1,
+     "score": 233.7
+    },
+    {
+     "story_id": "2026-12-29-2200:A1",
+     "date": "2026-12-29",
+     "domain": "air",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "buyer_en": "German Air Force / Bundeswehr",
+     "buyer_he": "הבונדסוור (גרמניה)",
+     "seller_en": "Airbus (sensors) / OHB (platform)",
+     "seller_he": "איירבאס",
+     "system_en": "Satellite Based Missile Detection System (2 GEO IR Satellites)",
+     "system_he": "מערכת זיהוי טילים מבוססת לווין (2 לווייני GEO IR)",
+     "value_en": "€2.7B",
+     "value_he": "2.7 מיליארד אירו",
+     "usd_est_m": 2700.0,
+     "headline_en": "Germany Orders €2.7B Space-Based Early Warning Satellites to Cue Arrow 3 Radars",
+     "headline_he": "גרמניה מזמינה זוג לווייני התרעה מוקדמת מהחלל ב-2.7 מיליארד אירו לגיבוי מכ״מי ״חץ 3״",
+     "impact_en": "Significantly strengthens European missile defense layers by mitigating line-of-sight limitations inherent to ground radars, giving air defense commanders double the reaction time against high-speed ballistic threats.",
+     "impact_he": "המהלך משפר משמעותית את שכבתיות ההגנה האווירית באירופה על ידי עקיפת מגבלות קו הראייה של מכ״מים קרקעיים, ומעניק למפקדי ההגנה האווירית חלון זמן כפול לתגובה נגד איומים בליסטיים.",
+     "source_title": "Defence24 EN",
+     "source_url": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch",
+     "sources_count": 1,
+     "score": 277.7
+    },
+    {
+     "story_id": "2026-12-27-2200:B2",
+     "date": "2026-12-27",
+     "domain": "aerial",
+     "country": "IN",
+     "countryHe": "הודו",
+     "buyer_en": "Global Aerospace OEMs (Lockheed Martin, Boeing, Airbus, Safran, etc.)",
+     "buyer_he": "לוקהיד מרטין",
+     "seller_en": "Indian Aerospace & Defense Industry",
+     "seller_he": "תעשייה ביטחונית",
+     "system_en": "Aerospace Components & Subsystems",
+     "system_he": "רכיבים ותתי מערכות תעופה וחלל",
+     "value_en": "$2500000000",
+     "value_he": "2500000000 דולר",
+     "usd_est_m": 2500.0,
+     "headline_en": "India Achieves Milestone $2.5 Billion in Annual Aerospace Component Exports",
+     "headline_he": "הודו רושמת שיא של 2.5 מיליארד דולר ביצוא רכיבי תעופה וחלל בשנה",
+     "impact_en": "Demonstrates India's rapid elevation into global defense tier-1 manufacturing chains, diversifying supply options away from traditional manufacturing hubs and enhancing domestic industrial self-reliance.",
+     "impact_he": "המהלך משקף את עלייתה המהירה של הודו בשרשרת האספקה הביטחונית העולמית, תוך גיוון מקורות האספקה וחיזוק העצמאות התעשייתית המקומית.",
+     "source_title": "Indian Defence News",
+     "source_url": "https://www.indiandefensenews.in/2026/12/india-emerges-as-global-aerospace.html",
+     "sources_count": 1,
+     "score": 158.7
+    },
+    {
+     "story_id": "2026-12-27-1800:C2",
+     "date": "2026-12-27",
+     "domain": "strike",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "buyer_en": "Germany, Sweden, Spain",
+     "buyer_he": "הבונדסוור (גרמניה)",
+     "seller_en": "Taurus Systems (MBDA/Saab)",
+     "seller_he": "סאאב",
+     "system_en": "Taurus Neo Cruise Missile",
+     "system_he": "Taurus Neo טיל שיוט",
+     "value_en": "2200000000",
+     "value_he": "2200000000",
+     "usd_est_m": 2200.0,
+     "headline_en": "Germany Approves €2.2B for Taurus Neo; Sweden Joins Development to Bypass ITAR",
+     "headline_he": "גרמניה אישרה 2.2 מיליארד אירו ל-Taurus Neo; שוודיה מצטרפת לפיתוח כדי לעקוף מגבלות ITAR",
+     "impact_en": "Strengthens European strategic autonomy by developing high-end strike capabilities independent of U.S. regulatory control.",
+     "impact_he": "מחזק את האוטונומיה האסטרטגית האירופית באמצעות פיתוח יכולות תקיפה מתקדמות ללא תלות ברגולציה אמריקאית.",
+     "source_title": "Defence Industry Europe",
+     "source_url": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch",
+     "sources_count": 1,
+     "score": 342.7
+    },
+    {
+     "story_id": "2026-12-29-1000:A1",
+     "date": "2026-12-29",
+     "domain": "air",
+     "country": "PL",
+     "countryHe": "פולין",
+     "buyer_en": "Poland (Potential)",
+     "buyer_he": "צבא פולין",
+     "seller_en": "MBDA",
+     "seller_he": "MBDA",
+     "system_en": "Counter Mass Interceptor (CMI)",
+     "system_he": "מיירט מסה נגדי (CMI)",
+     "value_en": "£1.9B",
+     "value_he": "1.9 מיליארד ליש״ט",
+     "usd_est_m": 1900.0,
+     "headline_en": "MBDA Briefs Poland on Supersonic Counter Mass Interceptor (CMI)",
+     "headline_he": "MBDA הציגה לפולין את המיירט העל-קולי Counter Mass Interceptor (CMI)",
+     "impact_en": "Strengthens Polish and European sovereignty in air defense against evolving low-cost, high-volume aerial threats.",
+     "impact_he": "המהלך מחזק את הריבונות הפולנית והאירופית בהגנה אווירית מפני איומים אוויריים מתפתחים בעלות נמוכה ובכמות גדולה.",
+     "source_title": "UK Defence Journal",
+     "source_url": "https://ukdefencejournal.org.uk/mbda-briefs-polish-minister-on-counter-mass-interceptor",
+     "sources_count": 1,
+     "score": 295.7
+    },
+    {
+     "story_id": "2026-12-30-1000:A1",
+     "date": "2026-12-30",
+     "domain": "air",
+     "country": "EG",
+     "countryHe": "מצרים",
+     "buyer_en": "Egypt MoD",
+     "buyer_he": "מצרים MoD",
+     "seller_en": "RTX (Raytheon)",
+     "seller_he": "ריית׳און",
+     "system_en": "NASAMS Air Defense Systems",
+     "system_he": "NASAMS מערכות הגנה אווירית",
+     "value_en": "692,500,000 USD",
+     "value_he": "692,500,000 USD",
+     "usd_est_m": 692.5,
+     "headline_en": "Egypt Finalizes USD 692.5M Contract for NASAMS Air Defense Systems",
+     "headline_he": "מצרים חתמה על חוזה סופי בשווי 692.5 מיליון דולר לרכישת מערכות הגנה אווירית מסוג NASAMS",
+     "impact_en": "This procurement significantly modernizes Egypt's short-to-medium range defense, providing high-interoperability with NATO-standard munitions and enhancing protection against cruise missiles and drones.",
+     "impact_he": "הרכש משדרג משמעותית את מערך ההגנה לטווח קצר-בינוני של מצרים, ומספק תאימות גבוהה לחימושים בתקן נאט״ו והגנה משופרת מפני טילי שיוט וכטב״מים.",
+     "source_title": "Defence24 EN",
+     "source_url": "https://defence24.com/armed-forces/nasams-system-to-be-delivered-to-africa-contract-worth-nearly-700-million",
+     "sources_count": 1,
+     "score": 143.7
+    },
+    {
+     "story_id": "2026-12-31-1400:A2",
+     "date": "2026-12-31",
+     "domain": "air",
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "buyer_en": "U.S. Navy",
+     "buyer_he": "הצי האמריקאי",
+     "seller_en": "Raytheon (RTX)",
+     "seller_he": "ריית׳און",
+     "system_en": "Next Generation Jammer Mid-Band Extended (NGJ-MBX)",
+     "system_he": "משבש תדרים מהדור הבא בטווח ביניים מורחב (NGJ-MBX)",
+     "value_en": "548,500,000 USD",
+     "value_he": "548,500,000 USD",
+     "usd_est_m": 548.5,
+     "headline_en": "U.S. Navy Awards Raytheon $548.5M for EA-18G Next Generation Jammer Mid-Band Extended",
+     "headline_he": "צי ארה״ב העניק לריית'און חוזה בסך 548.5 מיליון דולר עבור פודי חסימה NGJ-MBX למטוסי ה-EA-18G Growler",
+     "impact_en": "The NGJ-MBX is critical for maintaining electromagnetic spectrum superiority against near-peer adversaries with advanced radar and sensor networks.",
+     "impact_he": "מערכת ה-NGJ-MBX קריטית לשימור העליונות בספקטרום האלקטרומגנטי מול יריבים בעלי רשתות מכ\"ם וחיישנים מתקדמות.",
+     "source_title": "The Defense Post",
+     "source_url": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer",
+     "sources_count": 1,
+     "score": 223.7
+    },
+    {
+     "story_id": "2026-12-27-2200:D2",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "buyer_en": "UK Ministry of Defence / Royal Navy",
+     "buyer_he": "משרד ההגנה / הצבא הבריטי",
+     "seller_en": "Raytheon / U.S. Government",
+     "seller_he": "ריית׳און",
+     "system_en": "Tomahawk Block V & Maritime Strike Upgrades",
+     "system_he": "Tomahawk Block V ושדרוגי סטרייק ימיים",
+     "value_en": "$349M",
+     "value_he": "349 מיליון דולר",
+     "usd_est_m": 349.0,
+     "headline_en": "UK Advances Royal Navy Astute-Class Tomahawk Fleet Upgrade to Block V Standard",
+     "headline_he": "בריטניה מאיצה את שדרוג צי טילי הטומאהוק בצוללות מסדרת Astute של הצי המלכותי לתקן בלוק V",
+     "impact_en": "Upgrading to Tomahawk Block V restores long-range strike capability against both heavily defended land targets and moving surface combatants, retaining Royal Navy submarine relevance in high-intensity anti-access/area-denial (A2/AD) maritime environments.",
+     "impact_he": "השדרוג לטומאהוק בלוק V מחזיר על כנו את יכולת התקיפה ארוכת-הטווח נגד מטרות יבשתיות מוגנות היטב וגם נגד כוחות שטח נעים, ובכך משמר את הרלוונטיות של צוללות הצי המלכותי בסביבות ימיות מורכבות של מניעת גישה ושלילת מרחב (A2/AD).",
+     "source_title": "UK Defence Journal",
+     "source_url": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks",
+     "sources_count": 1,
+     "score": 264.7
+    },
+    {
+     "story_id": "2026-12-28-1000:A1",
+     "date": "2026-12-28",
+     "domain": "air",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "buyer_en": "South Korean Ministry of National Defense",
+     "buyer_he": "משרד ההגנה הלאומי של דרום קוריאה",
+     "seller_en": "Hanwha Systems",
+     "seller_he": "Hanwha Systems",
+     "system_en": "Cheongwang Laser Air Defense Weapon",
+     "system_he": "נשק להגנה אווירית בלייזר צ'ונגואנג",
+     "value_en": "124000000",
+     "value_he": "124000000",
+     "usd_est_m": 124.0,
+     "headline_en": "Hanwha Systems Awarded USD 124M Follow-on Production Contract for Cheongwang Laser Weapon",
+     "headline_he": "חברת Hanwha Systems זכתה בחוזה ייצור המשך בסך 124 מיליון דולר עבור מערכת הלייזר Cheongwang",
+     "impact_en": "This contract signals South Korea's commitment to operationalizing directed energy weapons as a primary defense against drone swarms and asymmetric aerial threats.",
+     "impact_he": "חוזה זה מסמן את מחויבותה של דרום קוריאה לשלב נשק אנרגיה מכוונת במבצעיות כאמצעי הגנה עיקרי נגד נחילי כטב״מים ואיומים אוויריים אסימטריים.",
+     "source_title": "EDR Magazine",
+     "source_url": "https://www.edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon",
+     "sources_count": 1,
+     "score": 276.7
+    },
+    {
+     "story_id": "2026-12-28-1400:A1",
+     "date": "2026-12-28",
+     "domain": "air",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "buyer_en": "South Korea DAPA",
+     "buyer_he": "דרום קוריאה DAPA",
+     "seller_en": "Hanwha Systems",
+     "seller_he": "Hanwha Systems",
+     "system_en": "Cheongwang Laser Air Defense Weapon Block-I",
+     "system_he": "נשק הגנה אווירית בלייזר צ'ונגוואנג בלוק-I",
+     "value_en": "124000000",
+     "value_he": "124000000",
+     "usd_est_m": 124.0,
+     "headline_en": "South Korea Orders Additional Cheongwang Laser Weapons in $124M Deal",
+     "headline_he": "דרום קוריאה הזמינה מערכות לייזר נוספות מסוג Cheongwang בעסקה בשווי 124 מיליון דולר",
+     "impact_en": "Solidifies South Korea's lead in operational directed-energy weapons, providing a high-capacity, low-cost solution to the growing North Korean drone threat.",
+     "impact_he": "המהלך מבסס את ההובלה של דרום קוריאה בתחום נשק האנרגיה המכוונת המבצעי, ומספק פתרון בעל קיבולת גבוהה ועלות נמוכה לאיום הכטב״מים הגובר מצד צפון קוריאה.",
+     "source_title": "Joint-Forces",
+     "source_url": "https://www.joint-forces.com/defence-equipment-news/96434-hanwha-cheongwang-laser-weapon-production-contract",
+     "sources_count": 1,
+     "score": 275.7
+    },
+    {
+     "story_id": "2026-12-29-1000:D1",
+     "date": "2026-12-29",
+     "domain": "naval",
+     "country": "IN",
+     "countryHe": "הודו",
+     "buyer_en": "Indian Coast Guard",
+     "buyer_he": "משמר החופים ההודי",
+     "seller_en": "Mazagon Dock Shipbuilders Limited (MDL)",
+     "seller_he": "חברת מזגון דוק לבניית ספינות בע״מ (MDL)",
+     "system_en": "Fast Patrol Vessels (FPVs)",
+     "system_he": "ספינות סיור מהירים (FPV)",
+     "value_en": "100,000,000 USD",
+     "value_he": "100,000,000 USD",
+     "usd_est_m": 100.0,
+     "headline_en": "India’s Mazagon Dock to Launch First Two Indigenous Fast Patrol Vessels Under $100M Program",
+     "headline_he": "מספנת מזאגון דוק ההודית נערכת להשקת שתי ספינות סיור מהירות (FPV) ראשונות במסגרת פרויקט של 100 מיליון דולר",
+     "impact_en": "The FPV program enhances India's maritime security infrastructure, focusing on coastal surveillance, anti-smuggling, and search and rescue, while advancing domestic naval manufacturing capabilities through high indigenous content requirements.",
+     "impact_he": "תוכנית ה-FPV מחזקת את תשתית הביטחון הימי של הודו, תוך התמקדות בסיור חופי, מניעת הברחות וחיפוש והצלה, במקביל לקידום יכולות הייצור הימי המקומי.",
+     "source_title": "Defense Mirror",
+     "source_url": "https://www.defensemirror.com/news/42623",
+     "sources_count": 1,
+     "score": 194.7
+    },
+    {
+     "story_id": "2026-12-29-1800:B1",
+     "date": "2026-12-29",
+     "domain": "aerial",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "buyer_en": "US Department of War / Belgium (Proposed)",
+     "buyer_he": "משרד ההגנה האמריקאי",
+     "seller_en": "Lockheed Martin",
+     "seller_he": "לוקהיד מרטין",
+     "system_en": "F-35 ODIN Modernization / F-35A Fighters",
+     "system_he": "מודרניזציה של F-35 ODIN / מטוסי קרב F-35A",
+     "value_en": "100000000",
+     "value_he": "100000000",
+     "usd_est_m": 100.0,
+     "headline_en": "Lockheed Martin Awarded $100M for F-35 ODIN Modernization; US Urges Belgium to Buy 11 More Jets",
+     "headline_he": "לוקהיד מרטין זכתה ב-100 מיליון דולר למודרניזציה של מערכת ה-ODIN; ארה״ב לוחצת על בלגיה לרכוש 11 מטוסים נוספים",
+     "impact_en": "Ensuring the reliability of the F-35's logistics backbone (ODIN) is critical for fleet readiness, while expanding the European F-35 user base strengthens NATO interoperability.",
+     "impact_he": "הבטחת האמינות של עמוד השדרה הלוגיסטי של ה-F-35 (מערכת ה-ODIN) קריטית למוכנות הצי, בעוד שהרחבת בסיס המשתמשים האירופי ב-F-35 מחזקת את הקישוריות בנאט״ו.",
+     "source_title": "Defence Industry Europe",
+     "source_url": "https://defence-industry.eu/u-s-ambassador-urges-belgiums-government-to-purchase-new-batch-of-lockheed-martin-f-35-lightning-ii-fighters",
+     "sources_count": 1,
+     "score": 182.7
+    },
+    {
+     "story_id": "2026-12-30-1400:D2",
+     "date": "2026-12-30",
+     "domain": "naval",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "buyer_en": "US Navy",
+     "buyer_he": "הצי האמריקאי",
+     "seller_en": "Sikorsky (Lockheed Martin)",
+     "seller_he": "לוקהיד מרטין",
+     "system_en": "CH-53K Support Equipment",
+     "system_he": "ציוד תמיכה CH-53K",
+     "value_en": "57,700,000 USD",
+     "value_he": "57,700,000 USD",
+     "usd_est_m": 57.7,
+     "headline_en": "Sikorsky Awarded $57.7M for CH-53K Naval Transport and Maintenance Equipment",
+     "headline_he": "סיקורסקי זכתה בחוזה בהיקף 57.7 מיליון דולר לאספקת ציוד תובלה ותחזוקה עבור מסוקי ה-CH-53K",
+     "impact_en": "Ensures the operational readiness and deployability of the CH-53K fleet, which is central to the U.S. Marine Corps' Force Design 2030 expeditionary capabilities.",
+     "impact_he": "החוזה מבטיח את המוכנות המבצעית ויכולת הפריסה של מערך ה-CH-53K, המהווה מרכיב מרכזי ביכולות המשלח של חיל הנחתים במסגרת תוכנית Force Design 2030.",
+     "source_title": "The Defense Post",
+     "source_url": "https://thedefensepost.com/2026/12/30/sikorsky-ch53k-transport-equipment-us",
+     "sources_count": 1,
+     "score": 164.7
+    },
+    {
+     "story_id": "2026-12-27-2200:B1",
+     "date": "2026-12-27",
+     "domain": "aerial",
+     "country": "PT",
+     "countryHe": "פורטוגל",
+     "buyer_en": "Portuguese Air Force / NATO & European allies",
+     "buyer_he": "חיל האוויר הפורטוגזי / נאט״ו ובעלות ברית אירופה",
+     "seller_en": "Embraer (Brazil / Portugal)",
+     "seller_he": "Embraer (ברזיל / פורטוגל)",
+     "system_en": "A-29N Super Tucano European Assembly Facility",
+     "system_he": "A-29N Super Tucano מתקן הרכבה אירופאי",
+     "value_en": "€20000000",
+     "value_he": "20000000 אירו",
+     "usd_est_m": 20.0,
+     "headline_en": "Portugal Commits Up to €20 Million to Establish European Assembly Line for Embraer A-29N Super Tucano in Beja",
+     "headline_he": "פורטוגל מקצה עד 20 מיליון אירו להקמת קו הרכבה אירופי למטוסי Embraer A-29N Super Tucano בבסיס באז׳ה",
+     "impact_en": "Establishes a strategic European manufacturing anchor for Embraer, enabling rapid delivery of NATO-interoperable light attack and C-UAS/COIN turboprop aircraft directly within the European Union.",
+     "impact_he": "המהלך מבסס עוגן ייצור אסטרטגי עבור אמבראייר באירופה, ומאפשר אספקה מהירה של מטוסי תקיפה קלים ומטוסי הגנה נגד כטב״מים (C-UAS) ומלחמה בלוחמת גרילה (COIN) המותאמים לתקני נאט״ו ישירות מתחומי האיחוד האירופי.",
+     "source_title": "Defence Industry Europe",
+     "source_url": "https://defence-industry.eu/super-tucanos-to-be-assembled-in-europe-as-portugal-commits-up-to-e20-million-to-embraer-plant-in-beja",
+     "sources_count": 1,
+     "score": 132.7
+    },
+    {
+     "story_id": "2026-12-31-1800:B1",
+     "date": "2026-12-31",
+     "domain": "aerial",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "buyer_en": "IDF",
+     "buyer_he": "צה״ל",
+     "seller_en": "Israeli Defense Industry",
+     "seller_he": "התעשיות הביטחוניות הישראליות",
+     "system_en": "Autonomous Systems Swarm",
+     "system_he": "נחיל מערכות אוטונומיות",
+     "value_en": "$1M",
+     "value_he": "1 מיליון דולר",
+     "usd_est_m": 1.0,
+     "headline_en": "IDF to Procure 1 Million Drones and 1,000 Autonomous Vessels by 2028",
+     "headline_he": "צה״ל ירכוש מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד סוף 2028",
+     "impact_en": "This represents a strategic shift toward 'mass' as a decisive factor in modern warfare, leveraging Israel's domestic tech base to counter asymmetric threats and high-intensity conflict requirements.",
+     "impact_he": "זהו שינוי אסטרטגי לעבר 'מסה' כגורם מכריע בלוחמה מודרנית, תוך ניצול הבסיס הטכנולוגי המקומי של ישראל למענה לאיומים אסימטריים ודרישות עימות בעצימות גבוהה.",
+     "source_title": "ESUT",
+     "source_url": "https://esut.de/2026/12/meldungen/77983/1-million-drohnen-israel-robotik",
+     "sources_count": 1,
+     "score": 228.7
+    },
+    {
+     "story_id": "2026-12-28-1400:A2",
+     "date": "2026-12-28",
+     "domain": "air",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "buyer_en": "US Department of Defense",
+     "buyer_he": "משרד ההגנה האמריקאי",
+     "seller_en": "Aurelius Systems",
+     "seller_he": "אורליוס מערכות",
+     "system_en": "Archimedes High-Energy Laser (HEL)",
+     "system_he": "ארכימדס לייזר באנרגיה גבוהה (HEL)",
+     "value_en": "1000000",
+     "value_he": "1000000",
+     "usd_est_m": 1.0,
+     "headline_en": "Aurelius Systems Awarded $1M Pentagon Contract for Archimedes Laser",
+     "headline_he": "חברת Aurelius Systems זכתה בחוזה של הפנטגון בשווי מיליון דולר עבור לייזר ה-Archimedes",
+     "impact_en": "Reflects the U.S. military's urgent push to transition directed-energy prototypes into scalable, operationally relevant C-UAS solutions.",
+     "impact_he": "המהלך משקף את הדחיפה הדחופה של צבא ארה״ב להעביר אבות-טיפוס של אנרגיה מכוונת לפתרונות הגנה נגד כטב״מים ניתנים להרחבה ורלוונטיים מבצעית.",
+     "source_title": "The Defense Post",
+     "source_url": "https://thedefensepost.com/2026/12/28/aurelius-archimedes-us-anti-drone-laser",
+     "sources_count": 1,
+     "score": 212.7
+    },
+    {
+     "story_id": "2026-12-29-0600:A1",
+     "date": "2026-12-29",
+     "domain": "air",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "buyer_en": "U.S. Department of War / Defense Innovation Unit (DIU)",
+     "buyer_he": "משרד ההגנה האמריקאי",
+     "seller_en": "Open commercial competition",
+     "seller_he": "תחרות מסחרית פתוחה",
+     "system_en": "Low-cost high-speed autonomous C-UAS interceptor system",
+     "system_he": "מערכת מיירט C-UAS אוטונומית במהירות גבוהה בעלות נמוכה",
+     "value_en": "$300000",
+     "value_he": "300000 דולר",
+     "usd_est_m": 0.3,
+     "headline_en": "Pentagon DIU Launches Challenge for Autonomous Interceptors Against Jet-Powered Drones",
+     "headline_he": "הפנטגון השיק אתגר לפיתוח מיירטים אוטונומיים נגד כטב״מים מונעי טורבו-סילון",
+     "impact_en": "Turbojet-powered one-way attack drones break legacy C-UAS paradigms by outrunning slow prop-driven counter-drone platforms while remaining excessively cheap compared to high-end surface-to-air missiles like Patriot or NASAMS. DIU is driving an asymmetric cost-per-kill solution with high-rate industrial manufacturing to absorb mass saturation raids.",
+     "impact_he": "כטב״מים מונעי טורבו-סילון מערערים את מערכי ההגנה האווירית הטקטיים: הם מהירים מכדי שייורטו על ידי מיירטים מונעי מדחף, אך זולים מכדי להצדיק שיגור טילי נ״מ מתקדמים כדוגמת פטריוט או NASAMS. היוזמה של DIU מבקשת לגבש מענה אסימטרי בעלות נמוכה ובקצבי ייצור המוניים המסוגלים לבלום מתקפות רוויה.",
+     "source_title": "Defense News",
+     "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+     "sources_count": 2,
+     "score": 226.2
+    }
+   ],
+   "israel_spotlight": {
+    "count": 16,
+    "items": [
+     {
+      "headline_en": "Germany Orders €2.7B Space-Based Early Warning Satellites to Cue Arrow 3 Radars",
+      "headline_he": "גרמניה מזמינה זוג לווייני התרעה מוקדמת מהחלל ב-2.7 מיליארד אירו לגיבוי מכ״מי ״חץ 3״",
+      "summary_en": "Germany has awarded a EUR 2.7 billion contract to Airbus and OHB for two geostationary missile early warning satellites designed to detect ballistic missile launches. The space-based infrared sensors will cue ground-based Green Pine radars used by Germany's Arrow 3 missile defense system, doubling the available threat reaction time.",
+      "summary_he": "גרמניה התקשרה בחוזה בשווי 2.7 מיליארד אירו עם חברות איירבאס ו-OHB לאספקת שני לווייני התרעה מוקדמת במסלול גאוסטציונרי לגילוי שיגורי טילים בליסטיים. החיישנים האינפרא-אדומים בחלל יספקו איכון מוקדם למכ״מי ״אורן ירוק״ של מערכת ״חץ 3״, ויכפילו את חלון הזמן הקיים לתגובה.",
+      "why_en": "Significantly strengthens European missile defense layers by mitigating line-of-sight limitations inherent to ground radars, giving air defense commanders double the reaction time against high-speed ballistic threats.",
+      "why_he": "המהלך משפר משמעותית את שכבתיות ההגנה האווירית באירופה על ידי עקיפת מגבלות קו הראייה של מכ״מים קרקעיים, ומעניק למפקדי ההגנה האווירית חלון זמן כפול לתגובה נגד איומים בליסטיים.",
+      "date": "2026-12-29",
+      "source_title": "Defence24 EN",
+      "source_url": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch",
+      "sources_count": 1,
+      "local_src": "img/2026-12-29-2200/A1.jpg"
+     },
+     {
+      "headline_en": "IDF to Procure 1 Million Drones and 1,000 Autonomous Vessels by 2028",
+      "headline_he": "צה״ל ירכוש מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד סוף 2028",
+      "summary_en": "The Israeli Defense Forces (IDF) have established a new robotics branch with a mandate to procure 1 million drones, 10,000 ground robots, and 1,000 autonomous marine vessels within the next two years.",
+      "summary_he": "צה״ל הקים תת-זרוע רובוטיקה חדשה עם מנדט לרכש של מיליון כטב״מים, 10,000 רובוטים קרקעיים ו-1,000 כלי שיט אוטונומיים בשנתיים הקרובות.",
+      "why_en": "This represents a strategic shift toward 'mass' as a decisive factor in modern warfare, leveraging Israel's domestic tech base to counter asymmetric threats and high-intensity conflict requirements.",
+      "why_he": "זהו שינוי אסטרטגי לעבר 'מסה' כגורם מכריע בלוחמה מודרנית, תוך ניצול הבסיס הטכנולוגי המקומי של ישראל למענה לאיומים אסימטריים ודרישות עימות בעצימות גבוהה.",
+      "date": "2026-12-31",
+      "source_title": "ESUT",
+      "source_url": "https://esut.de/2026/12/meldungen/77983/1-million-drohnen-israel-robotik",
+      "sources_count": 1,
+      "local_src": "img/2026-12-31-1800/B1.jpg"
+     },
+     {
+      "headline_en": "Israel Tests Upgraded Iron Dome with War-Derived Enhancements Against Advanced Threats",
+      "headline_he": "ישראל בחנה גרסה משודרגת של \"כיפת ברזל\" הכוללת לקחים מהלחימה ושיפור יכולות נגד טילי שיוט",
+      "summary_en": "The Israel Missile Defense Organization (IMDO) and Rafael completed a successful test series of the Iron Dome, validating new technologies and software updates drawn from recent combat data.",
+      "summary_he": "מנהלת \"חומה\" במפא״ת וחברת רפאל השלימו סדרת ניסויים מוצלחת במערכת \"כיפת ברזל\", שנועדה לתקף טכנולוגיות חדשות ועדכוני תוכנה שהוטמעו בעקבות לקחי הלחימה.",
+      "why_en": "This milestone ensures Iron Dome remains capable of countering the evolving Iranian-led threat landscape, specifically the increased use of cruise missiles and coordinated drone swarms in the regional theater.",
+      "why_he": "אבן דרך זו מבטיחה ש״כיפת ברזל\" תישאר רלוונטית מול זירת האיומים המתפתחת בהובלת איראן, ובמיוחד מול השימוש הגובר בטילי שיוט ובנחילי כטב״מים מתואמים.",
+      "date": "2026-12-31",
+      "source_title": "Israel MOD LinkedIn",
+      "source_url": "https://lnkd.in/p/dXKktEvj",
+      "sources_count": 3,
+      "local_src": "img/2026-12-31-1400/A1.jpg"
+     },
+     {
+      "headline_en": "Russia Threatens Strikes on Israeli-German TRL-4D Radars in Poland and Romania",
+      "headline_he": "רוסיה מאיימת בתקיפת מכ\"מי TRL-4D (פיתוח ישראלי-גרמני) בפולין ורומניה",
+      "summary_en": "Russia's Foreign Intelligence Service (SVR) warned that German-Israeli TRL-4D LR radars deployed on NATO's eastern flank would be priority targets for retaliatory strikes.",
+      "summary_he": "שירות הביון החוץ של רוסיה (SVR) הזהיר כי מכ\"מי TRL-4D LR מפיתוח גרמני-ישראלי שיוצבו באגף המזרחי של נאט\"ו יהיו מטרות בעדיפות עליונה לתקיפות תגמול.",
+      "why_en": "The threat highlights the strategic importance of Israeli sensor technology in NATO's integrated air and missile defense architecture and the increasing Russian sensitivity to long-range detection capabilities near its borders.",
+      "why_he": "האיום מדגיש את החשיבות האסטרטגית של טכנולוגיית החישה הישראלית במערך ההגנה האווירית והטילים המשולב של נאט\"ו, ואת הרגישות הרוסית הגוברת ליכולות גילוי ארוכות טווח סמוך לגבולותיה.",
+      "date": "2026-12-30",
+      "source_title": "Militarnyi",
+      "source_url": "https://militarnyi.com/en/news/russia-threatens-to-attack-radars-in-poland-and-romania-that-support-ukraine",
+      "sources_count": 1,
+      "local_src": "img/2026-12-30-1000/C1.jpg"
+     },
+     {
+      "headline_en": "Germany Approves Record 20.7B EUR in Arms Exports; Israel Ranks 6th with 976M EUR",
+      "headline_he": "גרמניה אישרה שיא של 20.7 מיליארד אירו בייצוא ביטחוני; ישראל מדורגת במקום ה-6 עם 976 מיליון אירו",
+      "summary_en": "Germany's 2026 arms export approvals jumped 55% to an all-time high, with Israel receiving 976 million EUR in licenses, primarily for naval and joint industrial projects.",
+      "summary_he": "אישורי הייצוא הביטחוני של גרמניה לשנת 2026 זינקו ב-55% לשיא כל הזמנים, כאשר ישראל קיבלה רישיונות בשווי 976 מיליון אירו, בעיקר עבור פרויקטים ימיים ושיתופי פעולה תעשייתיים.",
+      "why_en": "Reflects Germany's shift toward a more robust defense export policy ('Zeitenwende') and the restoration of strategic defense ties with Israel.",
+      "why_he": "משקף את השינוי במדיניות הייצוא הביטחוני של גרמניה (Zeitenwende) ואת שיקום הקשרים הביטחוניים האסטרטגיים עם ישראל.",
+      "date": "2026-12-29",
+      "source_title": "The Defense Post",
+      "source_url": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals",
+      "sources_count": 1,
+      "local_src": "img/2026-12-29-1400/B2.jpg"
+     }
+    ]
+   },
+   "focus_countries": [
+    {
+     "code": "DE",
+     "name_en": "Germany",
+     "name_he": "גרמניה",
+     "count": 11,
+     "items": [
+      {
+       "headline_en": "Germany Approves €2.2B for Taurus Neo; Sweden Joins Development to Bypass ITAR",
+       "headline_he": "גרמניה אישרה 2.2 מיליארד אירו ל-Taurus Neo; שוודיה מצטרפת לפיתוח כדי לעקוף מגבלות ITAR",
+       "summary_en": "Germany and Sweden have signed an MoU for the Taurus Neo, featuring a 700 km range and a new engine designed to avoid U.S. export restrictions.",
+       "summary_he": "גרמניה ושוודיה חתמו על מזכר הבנות לפיתוח ה-Taurus Neo, טיל בעל טווח של 700 ק״מ ומנוע חדש שנועד לעקוף מגבלות ייצוא אמריקאיות (ITAR).",
+       "date": "2026-12-27",
+       "source_title": "Defence Industry Europe",
+       "source_url": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch",
+       "sources_count": 1,
+       "is_domestic": true
+      },
+      {
+       "headline_en": "Germany Orders €2.7B Space-Based Early Warning Satellites to Cue Arrow 3 Radars",
+       "headline_he": "גרמניה מזמינה זוג לווייני התרעה מוקדמת מהחלל ב-2.7 מיליארד אירו לגיבוי מכ״מי ״חץ 3״",
+       "summary_en": "Germany has awarded a EUR 2.7 billion contract to Airbus and OHB for two geostationary missile early warning satellites designed to detect ballistic missile launches. The space-based infrared sensors will cue ground-based Green Pine radars used by Germany's Arrow 3 missile defense system, doubling the available threat reaction time.",
+       "summary_he": "גרמניה התקשרה בחוזה בשווי 2.7 מיליארד אירו עם חברות איירבאס ו-OHB לאספקת שני לווייני התרעה מוקדמת במסלול גאוסטציונרי לגילוי שיגורי טילים בליסטיים. החיישנים האינפרא-אדומים בחלל יספקו איכון מוקדם למכ״מי ״אורן ירוק״ של מערכת ״חץ 3״, ויכפילו את חלון הזמן הקיים לתגובה.",
+       "date": "2026-12-29",
+       "source_title": "Defence24 EN",
+       "source_url": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch",
+       "sources_count": 1,
+       "is_domestic": true
+      },
+      {
+       "headline_en": "Germany, Spain, and Sweden to Procure Taurus Neo Cruise Missiles via OCCAR",
+       "headline_he": "גרמניה, ספרד ושוודיה ירכשו את טילי השיוט Taurus Neo באמצעות ארגון OCCAR",
+       "summary_en": "Germany, Spain, and Sweden are preparing a joint acquisition of the Taurus Neo cruise missile, with the German Bundestag already approving EUR 450M in funding.",
+       "summary_he": "גרמניה, ספרד ושוודיה נערכות לרכש משותף של טיל השיוט Taurus Neo, לאחר שהבונדסטאג הגרמני אישר מימון של כ-450 מיליון אירו לתוכנית.",
+       "date": "2026-12-27",
+       "source_title": "Meta-Defense EN",
+       "source_url": "https://meta-defense.fr/en/2026/12/27/taurus-neo-germany-spain-sweden-mbda",
+       "sources_count": 1,
+       "is_domestic": true
+      },
+      {
+       "headline_en": "German-Ukrainian JV Delivers 10,000 Drones; Plans 5x Capacity Expansion for 2027",
+       "headline_he": "המיזם המשותף הגרמני-אוקראיני סיפק 10,000 כטב״מים; מתכנן הגדלת כושר הייצור פי 5 ב-2027",
+       "summary_en": "Quantum Frontline Industries completed its initial 10,000-unit order of Linza 3.0 drones in ten months and secured a follow-on contract for 2027.",
+       "summary_he": "מיזם Quantum Frontline Industries השלים הזמנה ראשונית של 10,000 כטב״מי Linza 3.0 תוך עשרה חודשים וחתם על חוזה המשך לאספקה בשנת 2027.",
+       "date": "2026-12-26",
+       "source_title": "UK Defence Journal",
+       "source_url": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order",
+       "sources_count": 1,
+       "is_domestic": true
+      }
+     ]
+    },
+    {
+     "code": "IN",
+     "name_en": "India",
+     "name_he": "הודו",
+     "count": 51,
+     "items": [
+      {
+       "headline_en": "DRDO Completes Deep-Dive Trials of Indigenous High-Endurance Autonomous Underwater Vehicle",
+       "headline_he": "ה-DRDO השלים ניסויי צלילה עמוקה ברכב תת-מימי אוטונומי לשהייה ארוכה מפיתוח מקומי",
+       "summary_en": "India's DRDO concluded three-day deep-sea trials of the HEAUV in the Arabian Sea, validating autonomous navigation and indigenous sonar systems.",
+       "summary_he": "ארגון ה-DRDO ההודי סיכם שלושה ימי ניסויים בים הערבי עבור הרכב התת-מימי האוטונומי (HEAUV), במהלכם הוכחו יכולות ניווט אוטונומי ומערכות סונאר מקומיות.",
+       "date": "2026-12-25",
+       "source_title": "Bharat Shakti",
+       "source_url": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle",
+       "sources_count": 2,
+       "is_domestic": true
+      },
+      {
+       "headline_en": "India’s Mazagon Dock to Launch First Two Indigenous Fast Patrol Vessels Under $100M Program",
+       "headline_he": "מספנת מזאגון דוק ההודית נערכת להשקת שתי ספינות סיור מהירות (FPV) ראשונות במסגרת פרויקט של 100 מיליון דולר",
+       "summary_en": "Mazagon Dock Shipbuilders Limited (MDL) has readied the first two of 14 Fast Patrol Vessels (FPVs) for the Indian Coast Guard. The ₹1,070.47-crore program features vessels with waterjet propulsion and AI-based predictive maintenance systems.",
+       "summary_he": "מספנת מזאגון דוק (MDL) השלימה את בנייתן של שתי הספינות הראשונות מתוך 14 ספינות סיור מהירות (FPV) עבור משמר החופים ההודי. הפרויקט, שערכו כ-1,070.47 קרוֹר רופי, כולל כלי שיט עם הנעת סילון מים ומערכות תחזוקה חזויות מבוססות בינה מלאכותית.",
+       "date": "2026-12-29",
+       "source_title": "Defense Mirror",
+       "source_url": "https://www.defensemirror.com/news/42623",
+       "sources_count": 1,
+       "is_domestic": true
+      },
+      {
+       "headline_en": "India-France Rafale Deal Nears Finalization with 96-Unit Hyderabad Assembly Line",
+       "headline_he": "עסקת הרפאל בין הודו לצרפת לקראת סיכום: קו ייצור ל-96 מטוסים יוקם בהיידראבאד",
+       "summary_en": "India and France are finalizing a deal for 96 Rafale fighters to be manufactured domestically in Hyderabad under the 'Make in India' initiative.",
+       "summary_he": "הודו וצרפת נמצאות בשלבי סיכום סופיים של עסקת 96 מטוסי קרב מסוג רפאל, שייוצרו בהודו (בהיידראבאד) במסגרת יוזמת 'Make in India'.",
+       "date": "2026-12-26",
+       "source_title": "Indian Defence News",
+       "source_url": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html",
+       "sources_count": 3,
+       "is_domestic": true
+      },
+      {
+       "headline_en": "DRDO Initiates Industry Partnership for BHEDAK High Power Microwave C-UAS System",
+       "headline_he": "ה-DRDO ההודי מחפש שותפים תעשייתיים למערכת BHEDAK - נשק מיקרוגל להגנה נגד כטב״מים",
+       "summary_en": "The Microwave Tube Research and Development Centre (MTRDC) issued an EOI for a development-cum-production partner for the BHEDAK 'smart' microwave weapon.",
+       "summary_he": "מרכז MTRDC של ה-DRDO פרסם בקשה להבעת עניין (EOI) לשותף פיתוח וייצור עבור BHEDAK, נשק מיקרוגל 'חכם' לנטרול אלקטרוני של כטב״מים.",
+       "date": "2026-12-26",
+       "source_title": "IDRW",
+       "source_url": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon",
+       "sources_count": 1,
+       "is_domestic": true
+      }
+     ]
+    },
+    {
+     "code": "AE",
+     "name_en": "UAE",
+     "name_he": "איחוד האמירויות",
+     "count": 2,
+     "items": [
+      {
+       "headline_en": "France Defines Industrial Boundaries for UAE Participation in Rafale F5 Program",
+       "headline_he": "צרפת מגדירה גבולות תעשייתיים להשתתפות איחוד האמירויות בתוכנית ה-Rafale F5",
+       "summary_en": "New details presented to the French parliament clarify that UAE industrial workshare will exclude core sovereign technologies, including the T-REX radar/EW suite and conformal fuel tanks.",
+       "summary_he": "פרטים חדשים שהוצגו לפרלמנט הצרפתי מבהירים כי חלק העבודה התעשייתי של איחוד האמירויות ב-Rafale F5 לא יכלול טכנולוגיות ליבה ריבוניות, בהן מכ\"ם ה-T-REX ומכלי דלק תצורתיים.",
+       "date": "2026-12-27",
+       "source_title": "Meta-Defense EN",
+       "source_url": "https://meta-defense.fr/en/2026/12/27/rafale-f5-uae-dassault-red-lines",
+       "sources_count": 1,
+       "is_domestic": false
+      },
+      {
+       "headline_en": "Car Carrier 'YT Victory' Set Ablaze by Projectile off Fujairah",
+       "headline_he": "אוניית הובלת הרכבים YT Victory נפגעה מחימוש והוצתה מול חופי פוג'יירה",
+       "summary_en": "The Panama-flagged vehicle carrier YT Victory was struck by an unidentified projectile 5 nautical miles east of Fujairah, UAE, resulting in a hull breach and a significant fire. The attack, occurring on December 30, is part of a surge in regional maritime strikes, with 49 vessels reportedly targeted by Iranian forces in December 2026 alone.",
+       "summary_he": "אוניית הובלת הרכבים YT Victory, הנושאת דגל פנמה, נפגעה מחימוש לא מזוהה כ-5 מיילים ימיים מזרחית לפוג'יירה, איחוד האמירויות. התקיפה, שהתרחשה ב-30 בדצמבר, גרמה לפריצה בגוף האונייה ולשריפה משמעותית; זהו כלי השיט ה-49 שדווח כי הותקף על ידי כוחות איראניים במהלך חודש דצמבר 2026 בלבד.",
+       "date": "2026-12-31",
+       "source_title": "The Defense Post",
+       "source_url": "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah",
+       "sources_count": 1,
+       "is_domestic": false
+      }
+     ]
+    },
+    {
+     "code": "AZ",
+     "name_en": "Azerbaijan",
+     "name_he": "אזרבייג׳ן",
+     "count": 0,
+     "items": []
+    },
+    {
+     "code": "MA",
+     "name_en": "Morocco",
+     "name_he": "מרוקו",
+     "count": 0,
+     "items": []
+    },
+    {
+     "code": "SG",
+     "name_en": "Singapore",
+     "name_he": "סינגפור",
+     "count": 0,
+     "items": []
+    }
+   ],
+   "adversary_radar": [
+    {
+     "code": "RU",
+     "name_en": "Russia",
+     "name_he": "רוסיה",
+     "count": 11,
+     "items": [
+      {
+       "headline_en": "Russia Threatens Strikes on Israeli-German TRL-4D Radars in Poland and Romania",
+       "headline_he": "רוסיה מאיימת בתקיפת מכ\"מי TRL-4D (פיתוח ישראלי-גרמני) בפולין ורומניה",
+       "summary_en": "Russia's Foreign Intelligence Service (SVR) warned that German-Israeli TRL-4D LR radars deployed on NATO's eastern flank would be priority targets for retaliatory strikes.",
+       "summary_he": "שירות הביון החוץ של רוסיה (SVR) הזהיר כי מכ\"מי TRL-4D LR מפיתוח גרמני-ישראלי שיוצבו באגף המזרחי של נאט\"ו יהיו מטרות בעדיפות עליונה לתקיפות תגמול.",
+       "date": "2026-12-30",
+       "source_title": "Militarnyi",
+       "source_url": "https://militarnyi.com/en/news/russia-threatens-to-attack-radars-in-poland-and-romania-that-support-ukraine",
+       "sources_count": 1
+      },
+      {
+       "headline_en": "Russia Deploys North Korean KN-23 Ballistic Missiles in Mass Infrastructure Strike on Ukraine",
+       "headline_he": "רוסיה משגרת טילים בליסטיים מתוצרת צפון קוריאה מסוג KN-23 במתקפה נרחבת על תשתיות באוקראינה",
+       "summary_en": "Russian forces launched a large-scale strike against Ukrainian energy, water, and logistics infrastructure using 11 ballistic missiles, including North Korean KN-23 systems. The strikes damaged power generation facilities, grid transmission infrastructure, and a key water pumping station supplying Kyiv.",
+       "summary_he": "כוחות רוסיים שיגרו מתקפה נרחבת שפגעה בתשתיות אנרגיה, מים ולוגיסטיקה באוקראינה תוך שימוש ב-11 טילים בליסטיים, בהם טילים מתוצרת צפון קוריאה מדגם KN-23. התקיפות גרמו לנזק כבד לתחנות כוח, למערכת הולכת החשמל ולתחנת שאיבת מים המשרתת את קייב.",
+       "date": "2026-12-26",
+       "source_title": "Militarnyi",
+       "source_url": "https://militarnyi.com/en/news/russia-strikes-ukraines-energy-facilities-with-north-korean-made-ballistic-missiles",
+       "sources_count": 2
+      }
+     ]
+    },
+    {
+     "code": "CN",
+     "name_en": "China",
+     "name_he": "סין",
+     "count": 5,
+     "items": [
+      {
+       "headline_en": "China Advances Gallium Oxide (Ga2O3) AESA Radar Research to Counter Stealth Platforms",
+       "headline_he": "סין מקדמת מחקר במכ״מי AESA מבוססי תחמוצת גליום (Ga2O3) להתמודדות עם פלטפורמות חמקניות",
+       "summary_en": "Chinese defense researchers are exploring Gallium Oxide (Ga2O3) as a successor to Gallium Nitride (GaN) for AESA radars, promising higher power density and superior heat dissipation. This technological leap aims to extend detection ranges against 5th-generation stealth aircraft like the F-35.",
+       "summary_he": "חוקרים ביטחוניים בסין בוחנים את השימוש בתחמוצת גליום (Ga2O3) כיורש לגליום ניטריד (GaN) עבור מכ״מי AESA, מה שמבטיח צפיפות הספק גבוהה יותר ופיזור חום עדיף. קפיצה טכנולוגית זו נועדה להגדיל את טווחי הגילוי נגד מטוסים חמקנים מהדור החמישי כדוגמת ה-F-35.",
+       "date": "2026-12-26",
+       "source_title": "Meta-Defense EN",
+       "source_url": "https://meta-defense.fr/en/2026/12/25/china-gallium-oxide-aesa-radars-f35",
+       "sources_count": 1
+      },
+      {
+       "headline_en": "Pentagon Report Confirms China Developing Sixth-Generation Naval Fighter",
+       "headline_he": "דו״ח הפנטגון מאשר: סין מפתחת מטוס קרב ימי מדור שישי",
+       "summary_en": "The Pentagon's 2026 China Military Power Report confirms the PLA Navy is evaluating a naval variant of a sixth-generation fighter. At least one prototype features a three-engine configuration for enhanced range and speed.",
+       "summary_he": "דו״ח העוצמה הצבאית של סין לשנת 2026 של הפנטגון מאשר כי הצי הסיני בוחן גרסה ימית למטוס קרב מדור שישי. לפחות אב-טיפוס אחד כולל תצורה של שלושה מנועים לשיפור הטווח והמהירות.",
+       "date": "2026-12-31",
+       "source_title": "The War Zone",
+       "source_url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+       "sources_count": 2
+      }
+     ]
+    },
+    {
+     "code": "IR",
+     "name_en": "Iran & Proxies",
+     "name_he": "איראן ושלוחיה",
+     "count": 2,
+     "items": [
+      {
+       "headline_en": "Israel Accelerates Expansion of Military Space Capabilities Following Conflict with Iran",
+       "headline_he": "ישראל מאיצה את הרחבת יכולות החלל הצבאיות בעקבות העימות עם איראן",
+       "summary_en": "The Israeli Ministry of Defense is prioritizing the expansion of orbital reconnaissance and defense systems to counter evolving long-range threats identified during the recent war.",
+       "summary_he": "משרד הביטחון מתעדף את הרחבת מערכות הסיור וההגנה המסלוליות כדי להתמודד עם איומים ארוכי-טווח שזוהו במהלך המלחמה האחרונה.",
+       "date": "2026-12-26",
+       "source_title": "ESUT",
+       "source_url": "https://esut.de/2026/12/meldungen/77913/israel-ruestet-fuer-krieg-weltraum",
+       "sources_count": 1
+      },
+      {
+       "headline_en": "Israeli Defense Minister Requests Probe into Netanyahu's Last-Minute Iran Strike Order",
+       "headline_he": "שר הביטחון ליברמן דורש חקירה פלילית נגד נתניהו בשל פקודה לתקיפה באיראן ערב חילופי הממשלה",
+       "summary_en": "Defense Minister Liberman alleges former PM Netanyahu ordered a strike on Iran within 72 hours on Dec 9, bypassing the security cabinet. The military reportedly refused the order, citing a lack of diplomatic and operational readiness.",
+       "summary_he": "שר הביטחון ליברמן טוען כי רה״מ לשעבר נתניהו הורה ב-9 בדצמבר להיערך לתקיפה באיראן בתוך 72 שעות, ללא אישור הקבינט. הצבא סירב לפקודה בטענה לחוסר מוכנות מדינית ומבצעית.",
+       "date": "2026-12-26",
+       "source_title": "The Defense Post",
+       "source_url": "https://thedefensepost.com/2026/12/25/israels-defense-minister-seeks-criminal-probe-of-netanyahus-iran-strike-order",
+       "sources_count": 1
+      }
+     ]
+    },
+    {
+     "code": "KP",
+     "name_en": "North Korea",
+     "name_he": "צפון קוריאה",
+     "count": 1,
+     "items": [
+      {
+       "headline_en": "North Korea to Deploy New Mobile ICBM Units in January 2027",
+       "headline_he": "צפון קוריאה תכניס יחידות טילים בליסטיים בין-יבשתיים (ICBM) ניידים לשירות מבצעי בינואר 2027",
+       "summary_en": "Leader Kim Jong Un announced that two newly organized strategic missile units will place mobile ICBMs on combat duty starting next month.",
+       "summary_he": "המנהיג קים ג'ונג און הודיע כי שתי יחידות טילים אסטרטגיות חדשות יציבו טילים בליסטיים בין-יבשתיים ניידים בכוננות מבצעית החל מינואר 2027.",
+       "date": "2026-12-30",
+       "source_title": "The Defense Post",
+       "source_url": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat",
+       "sources_count": 1
+      }
+     ]
+    }
+   ],
+   "domain_highlights": {
+    "air": [
+     {
+      "edition": "2026-12-30-2200",
+      "id": "A1",
+      "country": "US",
+      "countryHe": "ארה״ב",
+      "headline_en": "Lockheed Martin Secures $58.6B Multiyear Contract to Triple PAC-3 MSE Production",
+      "headline_he": "לוקהיד מרטין זכתה בחוזה רב-שנתי בשווי 58.6 מיליארד דולר לשילוש ייצור מיירטי PAC-3 MSE",
+      "summary_en": "Lockheed Martin will increase annual production of PAC-3 MSE interceptors from 600 to 2,000 units under a new 7-year framework agreement with the U.S. Department of War.",
+      "summary_he": "לוקהיד מרטין תגדיל את הייצור השנתי של מיירטי PAC-3 MSE מ-600 ל-2,000 יחידות במסגרת הסכם מסגרת חדש ל-7 שנים עם משרד ההגנה האמריקני.",
+      "why_en": "Addresses critical global shortages in air defense interceptors driven by combat usage in Ukraine and the Middle East, while stabilizing the defense industrial base.",
+      "why_he": "המהלך מהווה מענה למחסור עולמי קריטי במיירטי הגנה אווירית הנובע מהשימוש המבצעי באוקראינה ובמזרח התיכון, תוך ייצוב הבסיס התעשייתי הביטחוני.",
+      "source_title": "Defence Industry Europe",
+      "source_url": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape",
+      "sources_count": 1,
+      "local_src": "img/2026-12-30-2200/A1.jpg"
+     },
+     {
+      "edition": "2026-12-29-1000",
+      "id": "A1",
+      "country": "PL",
+      "countryHe": "פולין",
+      "headline_en": "MBDA Briefs Poland on Supersonic Counter Mass Interceptor (CMI)",
+      "headline_he": "MBDA הציגה לפולין את המיירט העל-קולי Counter Mass Interceptor (CMI)",
+      "summary_en": "MBDA briefed the Polish Ministry of Defence on its new supersonic Counter Mass Interceptor (CMI) designed to engage drone swarms.",
+      "summary_he": "חברת MBDA הציגה למשרד ההגנה הפולני את המיירט העל-קולי החדש שלה, CMI, המיועד להתמודדות עם נחילי כטב״מים.",
+      "why_en": "Strengthens Polish and European sovereignty in air defense against evolving low-cost, high-volume aerial threats.",
+      "why_he": "המהלך מחזק את הריבונות הפולנית והאירופית בהגנה אווירית מפני איומים אוויריים מתפתחים בעלות נמוכה ובכמות גדולה.",
+      "source_title": "UK Defence Journal",
+      "source_url": "https://ukdefencejournal.org.uk/mbda-briefs-polish-minister-on-counter-mass-interceptor",
+      "sources_count": 1,
+      "local_src": "img/2026-12-29-1000/A1.jpg"
+     },
+     {
+      "edition": "2026-12-29-2200",
+      "id": "A1",
+      "country": "DE",
+      "countryHe": "גרמניה",
+      "headline_en": "Germany Orders €2.7B Space-Based Early Warning Satellites to Cue Arrow 3 Radars",
+      "headline_he": "גרמניה מזמינה זוג לווייני התרעה מוקדמת מהחלל ב-2.7 מיליארד אירו לגיבוי מכ״מי ״חץ 3״",
+      "summary_en": "Germany has awarded a EUR 2.7 billion contract to Airbus and OHB for two geostationary missile early warning satellites designed to detect ballistic missile launches. The space-based infrared sensors will cue ground-based Green Pine radars used by Germany's Arrow 3 missile defense system, doubling the available threat reaction time.",
+      "summary_he": "גרמניה התקשרה בחוזה בשווי 2.7 מיליארד אירו עם חברות איירבאס ו-OHB לאספקת שני לווייני התרעה מוקדמת במסלול גאוסטציונרי לגילוי שיגורי טילים בליסטיים. החיישנים האינפרא-אדומים בחלל יספקו איכון מוקדם למכ״מי ״אורן ירוק״ של מערכת ״חץ 3״, ויכפילו את חלון הזמן הקיים לתגובה.",
+      "why_en": "Significantly strengthens European missile defense layers by mitigating line-of-sight limitations inherent to ground radars, giving air defense commanders double the reaction time against high-speed ballistic threats.",
+      "why_he": "המהלך משפר משמעותית את שכבתיות ההגנה האווירית באירופה על ידי עקיפת מגבלות קו הראייה של מכ״מים קרקעיים, ומעניק למפקדי ההגנה האווירית חלון זמן כפול לתגובה נגד איומים בליסטיים.",
+      "source_title": "Defence24 EN",
+      "source_url": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch",
+      "sources_count": 1,
+      "local_src": "img/2026-12-29-2200/A1.jpg"
+     }
+    ],
+    "aerial": [
+     {
+      "edition": "2026-12-27-1400",
+      "id": "B1",
+      "country": "FR",
+      "countryHe": "צרפת",
+      "headline_en": "France Defines Industrial Boundaries for UAE Participation in Rafale F5 Program",
+      "headline_he": "צרפת מגדירה גבולות תעשייתיים להשתתפות איחוד האמירויות בתוכנית ה-Rafale F5",
+      "summary_en": "New details presented to the French parliament clarify that UAE industrial workshare will exclude core sovereign technologies, including the T-REX radar/EW suite and conformal fuel tanks.",
+      "summary_he": "פרטים חדשים שהוצגו לפרלמנט הצרפתי מבהירים כי חלק העבודה התעשייתי של איחוד האמירויות ב-Rafale F5 לא יכלול טכנולוגיות ליבה ריבוניות, בהן מכ\"ם ה-T-REX ומכלי דלק תצורתיים.",
+      "why_en": "The move ensures France retains sovereign control over its most advanced aerospace technologies while securing the UAE as a strategic partner and financier for the F5 standard.",
+      "why_he": "המהלך מבטיח שצרפת תשמור על שליטה ריבונית בטכנולוגיות התעופה והחלל המתקדמות ביותר שלה, תוך הבטחת איחוד האמירויות כשותפה אסטרטגית ומממנת לתקן ה-F5.",
+      "source_title": "Meta-Defense EN",
+      "source_url": "https://meta-defense.fr/en/2026/12/27/rafale-f5-uae-dassault-red-lines",
+      "sources_count": 1,
+      "local_src": "img/2026-12-27-1400/B1.jpg"
+     },
+     {
+      "edition": "2026-12-26-1400",
+      "id": "B1",
+      "country": "DE",
+      "countryHe": "גרמניה",
+      "headline_en": "German-Ukrainian JV Delivers 10,000 Drones; Plans 5x Capacity Expansion for 2027",
+      "headline_he": "המיזם המשותף הגרמני-אוקראיני סיפק 10,000 כטב״מים; מתכנן הגדלת כושר הייצור פי 5 ב-2027",
+      "summary_en": "Quantum Frontline Industries completed its initial 10,000-unit order of Linza 3.0 drones in ten months and secured a follow-on contract for 2027.",
+      "summary_he": "מיזם Quantum Frontline Industries השלים הזמנה ראשונית של 10,000 כטב״מי Linza 3.0 תוך עשרה חודשים וחתם על חוזה המשך לאספקה בשנת 2027.",
+      "why_en": "Demonstrates the successful scaling of Ukrainian combat-proven designs using German industrial manufacturing standards, creating a sustainable pipeline for high-attrition tactical UAVs.",
+      "why_he": "הפרויקט מדגים את ההצלחה בשילוב תכנונים אוקראיניים מוכחי קרב עם סטנדרטים של ייצור תעשייתי גרמני, תוך יצירת צינור אספקה בר-קיימא לכטב״מים טקטיים בעלי שיעור שחיקה גבוה.",
+      "source_title": "UK Defence Journal",
+      "source_url": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order",
+      "sources_count": 1,
+      "local_src": "img/2026-12-26-1400/B1.jpg"
+     },
+     {
+      "edition": "2026-12-25-2200",
+      "id": "B1",
+      "country": "CA",
+      "countryHe": "קנדה",
+      "headline_en": "Canada Orders 840 FPV Drones and AVSS Flying Beehive Drone-Mother Platform for Military Trials",
+      "headline_he": "קנדה רוכשת 840 רחפני FPV ומערכת 'כוורת מעופפת' מתוצרת AVSS לניסויי שדה מבצעיים",
+      "summary_en": "The Canadian Department of National Defence awarded Fredericton-based Aerial Vehicle Safety Solutions (AVSS) a CAD 7.6 million (~USD 5.4 million) contract to acquire 840 domestically produced FPV drones. The procurement evaluates tactical swarming and the 'Flying Beehive' mothership carrier capable of airborne deployment of autonomous micro-UAS.",
+      "summary_he": "משרד ההגנה הלאומי של קנדה העניק לחברת Aerial Vehicle Safety Solutions (AVSS) חוזה בשווי 7.6 מיליון דולר קנדי (כ-5.4 מיליון דולר ארה״ב) לרכישת 840 רחפני FPV מייצור מקומי. הרכש נועד לבחון לחימת נחילי כטב״ם טקטיים ואת מערכת 'Flying Beehive' – פלטפורמת-אם מוטסת המסוגלת לשגר רחפנים אוטונומיים קטנים בעת טיסה.",
+      "why_en": "The trial highlights NATO militaries' pivot toward industrializing low-cost attritable FPV swarms launched from airborne motherships. Airborne release circumvents ground-launch RF and line-of-sight propagation limitations, dramatically extending the combat radius and penetration depth of lightweight commercial-off-the-shelf and tactical FPVs against electronic warfare contested positions.",
+      "why_he": "הניסוי ממחיש את המעבר המואץ של צבאות נאט״ו לאימוץ נחילי FPV זולים ומתכלים המשוגרים מפלטפורמת-אם אווירית. שיגור מוטס עוקף את מגבלות קו הראייה (LOS) וההנחתה האלקטרומגנטית האופייניות לשיגור קרקעי, ומאפשר הרחבה דרמטית של רדיוס הפעולה ויכולת החדירה של רחפנים טקטיים בסביבה רוויית חסימות ל״א.",
+      "source_title": "UK Defence Journal",
+      "source_url": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing",
+      "sources_count": 2,
+      "local_src": "img/2026-12-25-2200/B1.jpg"
+     }
+    ],
+    "strike": [
+     {
+      "edition": "2026-12-26-1800",
+      "id": "C1",
+      "country": "TR",
+      "countryHe": "טורקיה",
+      "headline_en": "Baykar AKINCI UCAV Successfully Tests ŞAHİN-SOM-B1 Cruise Missile",
+      "headline_he": "כטב״ם ה-AKINCI הטורקי השלים ניסוי ירי מוצלח בטיל השיוט ŞAHİN-SOM-B1",
+      "summary_en": "Turkey's AKINCI unmanned combat aerial vehicle achieved a direct hit during its first firing test of the indigenous ŞAHİN-SOM-B1 cruise missile at the Karapınar range.",
+      "summary_he": "כטב״ם התקיפה (UCAV) מסוג AKINCI מתוצרת Baykar רשם פגיעה ישירה בניסוי ירי ראשון של טיל השיוט המקומי ŞAHİN-SOM-B1 בשדה הניסויים קאראפינאר.",
+      "why_en": "This test validates the maturity of Turkey's indigenous cruise missile technology for unmanned platforms, significantly increasing the strategic reach and lethality of its drone fleet against high-value, defended targets.",
+      "why_he": "הניסוי מתקף את הבשלות של טכנולוגיית טילי השיוט המקומית של טורקיה עבור פלטפורמות בלתי מאוישות, מה שמעלה משמעותית את הטווח האסטרטגי ואת קטלניות צי הכטב״מים שלה מול מטרות איכות מוגנות.",
+      "source_title": "Baykar Technologies",
+      "source_url": "https://baykartech.com/en/press/akinci-scores-a-direct-hit-with-the-sahin-som-b1-cruise-missile",
+      "sources_count": 2,
+      "local_src": "img/2026-12-26-1800/C1.jpg"
+     },
+     {
+      "edition": "2026-12-25-1000",
+      "id": "C1",
+      "country": "IN",
+      "countryHe": "הודו",
+      "headline_en": "DRDO Initiates 1,500-km Hypersonic Cruise Missile Program for 2035 Induction",
+      "headline_he": "הודו: ה-DRDO החל בפיתוח טיל שיוט היפר-סוני לטווח 1,500 ק״מ",
+      "summary_en": "India has launched a strategic program to develop a hypersonic cruise missile with a range exceeding 1,500 km, with initial testing slated for the early 2030s.",
+      "summary_he": "הודו השיקה תוכנית אסטרטגית לפיתוח טיל שיוט היפר-סוני לטווח העולה על 1,500 ק״מ, כאשר ניסויי טיסה ראשונים מתוכננים לתחילת שנות ה-30.",
+      "why_en": "This program represents India's long-term commitment to matching the hypersonic capabilities of regional rivals China and Russia, providing a high-speed, long-range precision strike capability for the blue-water navy.",
+      "why_he": "תוכנית זו מייצגת את המחויבות ארוכת הטווח של הודו להשתוות ליכולות ההיפר-סוניות של יריבותיה האזוריות, סין ורוסיה, תוך אספקת יכולת תקיפה מדויקת ומהירה לטווחים ארוכים עבור הצי.",
+      "source_title": "IDRW",
+      "source_url": "https://idrw.org/drdo-1500-km-hypersonic-cruise-missile-2035",
+      "sources_count": 1,
+      "local_src": "img/2026-12-25-1000/C1.jpg"
+     },
+     {
+      "edition": "2026-12-29-1400",
+      "id": "C1",
+      "country": "BD",
+      "countryHe": "בנגלדש",
+      "headline_en": "Bangladesh Signs Contract for Six Turkish T129 ATAK Attack Helicopters",
+      "headline_he": "בנגלדש חתמה על חוזה לרכישת שישה מסוקי קרב טורקיים מדגם T129 ATAK",
+      "summary_en": "Bangladesh has finalized a deal with Turkish Aerospace for six T129 ATAK twin-engine attack and reconnaissance helicopters.",
+      "summary_he": "בנגלדש חתמה על חוזה מול התעשייה האווירית הטורקית (TUSAŞ) לאספקת שישה מסוקי קרב וסיור דו-מנועיים מדגם T129 ATAK.",
+      "why_en": "Strengthens Bangladesh's offensive aerial capabilities and deepens strategic defense industrial ties with Türkiye as an alternative to traditional suppliers.",
+      "why_he": "חיזוק היכולות ההתקפיות האוויריות של בנגלדש והעמקת הקשרים האסטרטגיים עם טורקיה כחלופה לספקי נשק מסורתיים.",
+      "source_title": "The Defense Post",
+      "source_url": "https://thedefensepost.com/2026/12/29/bangladesh-turkish-t129-helicopters",
+      "sources_count": 2,
+      "local_src": "img/2026-12-29-1400/C1.jpg"
+     }
+    ],
+    "naval": [
+     {
+      "edition": "2026-12-30-1000",
+      "id": "D1",
+      "country": "KR",
+      "countryHe": "קוריאה הדרומית",
+      "headline_en": "South Korea Orders K2 Tanks for Marines and Delivers Third Ulsan-class Batch-III Frigate",
+      "headline_he": "קוריאה הדרומית: הזמנת טנקי K2 עבור חיל הנחתים ומסירת פריגטה שלישית מסדרת Ulsan Batch-III",
+      "summary_en": "South Korea signed a 372.9 billion won (USD 280M) contract for K2 Black Panther tanks modified for Marine Corps use and delivered the 3,600-ton frigate ROKS Jeonnam to the Navy.",
+      "summary_he": "קוריאה הדרומית חתמה על חוזה בשווי 372.9 מיליארד וון (280 מיליון דולר) לאספקת טנקי K2 'בלאק פנתר' מותאמים לחיל הנחתים, ובמקביל מסרה לצי את הפריגטה ROKS Jeonnam במשקל 3,600 טון.",
+      "why_en": "This dual delivery strengthens South Korea's amphibious assault capabilities and replaces aging frigates and corvettes with domestically-produced, high-tech multi-role warships capable of advanced anti-submarine and air defense operations.",
+      "why_he": "מסירה כפולה זו מחזקת את יכולות ההחפה והתקיפה האמפיבית של קוריאה הדרומית ומחליפה פריגטות וקורבטות מתיישנות בכלי שיט רב-תכליתיים מייצור עצמי, בעלי יכולות מתקדמות ללוחמה נגד צוללות והגנה אווירית.",
+      "source_title": "The Defense Post",
+      "source_url": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps",
+      "sources_count": 1,
+      "local_src": "img/2026-12-30-1000/D1.jpg"
+     },
+     {
+      "edition": "2026-12-29-2200",
+      "id": "D1",
+      "country": "US",
+      "countryHe": "ארצות הברית",
+      "headline_en": "U.S. Navy Awards Over 30 Defense Contractors Spots on $3.5 Billion Service Craft and Boat Contract",
+      "headline_he": "הצי האמריקאי מעניק ללמעלה מ-30 חברות ביטחוניות חוזים במסגרת מכרז רכש כלי שיט שירות וסירות בשווי 3.5 מיליארד דולר",
+      "summary_en": "The U.S. Navy selected more than 30 defense companies to compete for task orders under a USD 3.5 billion multiple-award contract vehicle. The awards cover procurement, construction, modernization, and outfitting of small boats, service craft, and auxiliary floating dry docks.",
+      "summary_he": "הצי האמריקאי בחר בלמעלה מ-30 חברות ביטחוניות להתמודדות על הזמנות עבודה במסגרת חוזה מסגרת רב-זוכה בהיקף 3.5 מיליארד דולר. החוזים יכסו רכש, בנייה, מודרניזציה וציוד לסירות, כלי שיט שירות וממספנות צפות.",
+      "why_en": "Ensures long-term support infrastructure and small-boat combat readiness for U.S. Navy littoral operations and distributed maritime logistics.",
+      "why_he": "המהלך מבטיח תשתית תמיכה לטווח ארוך ומוכנות מבצעית של כלי שיט קטנים עבור פעילויות הצי האמריקאי במים חופיים ולוגיסטיקה ימית מבוזרת.",
+      "source_title": "Defense Daily",
+      "source_url": "https://www.defensedaily.com/navy-picks-over-30-companies-to-compete-in-service-craft-and-boat-orders/navy-usmc",
+      "sources_count": 1,
+      "local_src": "img/2026-12-29-2200/D1.jpg"
+     },
+     {
+      "edition": "2026-12-27-1400",
+      "id": "D2",
+      "country": "KR",
+      "countryHe": "דרום קוריאה",
+      "headline_en": "South Korea Commences Construction of First Nuclear-Powered Attack Submarine",
+      "headline_he": "דרום קוריאה החלה בבניית צוללת התקיפה הגרעינית הראשונה שלה",
+      "summary_en": "President Lee Jae Myung confirmed the start of the construction process and detailed design for South Korea's first SSN, while negotiating with the U.S. for enriched uranium fuel.",
+      "summary_he": "הנשיא לי ג'ה-מיונג אישר את תחילת תהליך הבנייה והתכנון המפורט של צוללת ה-SSN הראשונה של דרום קוריאה, במקביל לניהול משא ומתן עם ארה״ב לאספקת אורניום מועשר כדלק.",
+      "why_en": "The move signals South Korea's intent to achieve long-endurance undersea capabilities to counter North Korean SLBM threats and regional naval expansion.",
+      "why_he": "המהלך מסמן את כוונתה של דרום קוריאה להשיג יכולות תת-ימיות לשהייה ממושכת כדי להתמודד עם איומי ה-SLBM של צפון קוריאה וההתעצמות הימית האזורית.",
+      "source_title": "Defence Industry Europe",
+      "source_url": "https://defence-industry.eu/south-korea-says-it-has-begun-building-first-nuclear-powered-submarine-but-still-needs-u-s-uranium",
+      "sources_count": 1,
+      "local_src": "img/2026-12-27-1400/D2.jpg"
+     }
+    ]
+   },
+   "stories": [
+    {
+     "uid": "2026-12-27-1800:C2",
+     "edition": "2026-12-27-1800",
+     "id": "C2",
+     "date": "2026-12-27",
+     "domain": "strike",
+     "priority": "high",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Germany Approves €2.2B for Taurus Neo; Sweden Joins Development to Bypass ITAR",
+      "he": "גרמניה אישרה 2.2 מיליארד אירו ל-Taurus Neo; שוודיה מצטרפת לפיתוח כדי לעקוף מגבלות ITAR"
+     },
+     "s": {
+      "en": "Germany and Sweden have signed an MoU for the Taurus Neo, featuring a 700 km range and a new engine designed to avoid U.S. export restrictions.",
+      "he": "גרמניה ושוודיה חתמו על מזכר הבנות לפיתוח ה-Taurus Neo, טיל בעל טווח של 700 ק״מ ומנוע חדש שנועד לעקוף מגבלות ייצוא אמריקאיות (ITAR)."
+     },
+     "why": {
+      "en": "Strengthens European strategic autonomy by developing high-end strike capabilities independent of U.S. regulatory control.",
+      "he": "מחזק את האוטונומיה האסטרטגית האירופית באמצעות פיתוח יכולות תקיפה מתקדמות ללא תלות ברגולציה אמריקאית."
+     },
+     "israel": {
+      "en": "The shift toward 'ITAR-free' systems in Europe reflects a global trend that Israeli industries (IAI, Rafael) often leverage to compete in markets where U.S. restrictions apply.",
+      "he": "המעבר למערכות 'חופשיות מ-ITAR' באירופה משקף מגמה עולמית שהתעשיות הישראליות (תע״א, רפאל) מנצלות לעיתים קרובות כדי להתחרות בשווקים שבהם חלות הגבלות אמריקאיות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch"
+     },
+     "photo_src": "img/2026-12-27-1800/C2.jpg",
+     "score": 342.7
+    },
+    {
+     "uid": "2026-12-30-2200:A1",
+     "edition": "2026-12-30-2200",
+     "id": "A1",
+     "date": "2026-12-30",
+     "domain": "air",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Lockheed Martin Secures $58.6B Multiyear Contract to Triple PAC-3 MSE Production",
+      "he": "לוקהיד מרטין זכתה בחוזה רב-שנתי בשווי 58.6 מיליארד דולר לשילוש ייצור מיירטי PAC-3 MSE"
+     },
+     "s": {
+      "en": "Lockheed Martin will increase annual production of PAC-3 MSE interceptors from 600 to 2,000 units under a new 7-year framework agreement with the U.S. Department of War.",
+      "he": "לוקהיד מרטין תגדיל את הייצור השנתי של מיירטי PAC-3 MSE מ-600 ל-2,000 יחידות במסגרת הסכם מסגרת חדש ל-7 שנים עם משרד ההגנה האמריקני."
+     },
+     "why": {
+      "en": "Addresses critical global shortages in air defense interceptors driven by combat usage in Ukraine and the Middle East, while stabilizing the defense industrial base.",
+      "he": "המהלך מהווה מענה למחסור עולמי קריטי במיירטי הגנה אווירית הנובע מהשימוש המבצעי באוקראינה ובמזרח התיכון, תוך ייצוב הבסיס התעשייתי הביטחוני."
+     },
+     "israel": {
+      "en": "Israel operates Patriot systems; increased global production capacity ensures interceptor availability for U.S. allies amid regional tensions.",
+      "he": "ישראל מפעילה מערכות פטריוט; הגדלת כושר הייצור העולמי מבטיחה זמינות מיירטים לבעלות ברית של ארה״ב בצל המתיחות האזורית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape"
+     },
+     "photo_src": "img/2026-12-30-2200/A1.jpg",
+     "score": 312.7
+    },
+    {
+     "uid": "2026-12-30-1000:D1",
+     "edition": "2026-12-30-1000",
+     "id": "D1",
+     "date": "2026-12-30",
+     "domain": "naval",
+     "priority": "high",
+     "country": "KR",
+     "countryHe": "קוריאה הדרומית",
+     "h": {
+      "en": "South Korea Orders K2 Tanks for Marines and Delivers Third Ulsan-class Batch-III Frigate",
+      "he": "קוריאה הדרומית: הזמנת טנקי K2 עבור חיל הנחתים ומסירת פריגטה שלישית מסדרת Ulsan Batch-III"
+     },
+     "s": {
+      "en": "South Korea signed a 372.9 billion won (USD 280M) contract for K2 Black Panther tanks modified for Marine Corps use and delivered the 3,600-ton frigate ROKS Jeonnam to the Navy.",
+      "he": "קוריאה הדרומית חתמה על חוזה בשווי 372.9 מיליארד וון (280 מיליון דולר) לאספקת טנקי K2 'בלאק פנתר' מותאמים לחיל הנחתים, ובמקביל מסרה לצי את הפריגטה ROKS Jeonnam במשקל 3,600 טון."
+     },
+     "why": {
+      "en": "This dual delivery strengthens South Korea's amphibious assault capabilities and replaces aging frigates and corvettes with domestically-produced, high-tech multi-role warships capable of advanced anti-submarine and air defense operations.",
+      "he": "מסירה כפולה זו מחזקת את יכולות ההחפה והתקיפה האמפיבית של קוריאה הדרומית ומחליפה פריגטות וקורבטות מתיישנות בכלי שיט רב-תכליתיים מייצור עצמי, בעלי יכולות מתקדמות ללוחמה נגד צוללות והגנה אווירית."
+     },
+     "israel": {
+      "en": "South Korea's rapid naval and armored modernization mirrors Israel's focus on integrated sensor masts and high-mobility armored platforms; Hyundai Rotem and South Korean shipbuilders are key global competitors and potential partners for Israeli defense electronics.",
+      "he": "המודרניזציה המהירה של קוריאה הדרומית בתחומי השריון והצי משקפת את המיקוד הישראלי בתרני חיישנים משולבים ובפלטפורמות משוריינות בעלות ניידות גבוהה; יונדאי רוטם והמספנות הקוריאניות הן מתחרות גלובליות מרכזיות ושותפות פוטנציאליות לתעשיות האלקטרוניקה הביטחונית בישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps"
+     },
+     "photo_src": "img/2026-12-30-1000/D1.jpg",
+     "score": 296.7
+    },
+    {
+     "uid": "2026-12-29-1000:A1",
+     "edition": "2026-12-29-1000",
+     "id": "A1",
+     "date": "2026-12-29",
+     "domain": "air",
+     "priority": "standard",
+     "country": "PL",
+     "countryHe": "פולין",
+     "h": {
+      "en": "MBDA Briefs Poland on Supersonic Counter Mass Interceptor (CMI)",
+      "he": "MBDA הציגה לפולין את המיירט העל-קולי Counter Mass Interceptor (CMI)"
+     },
+     "s": {
+      "en": "MBDA briefed the Polish Ministry of Defence on its new supersonic Counter Mass Interceptor (CMI) designed to engage drone swarms.",
+      "he": "חברת MBDA הציגה למשרד ההגנה הפולני את המיירט העל-קולי החדש שלה, CMI, המיועד להתמודדות עם נחילי כטב״מים."
+     },
+     "why": {
+      "en": "Strengthens Polish and European sovereignty in air defense against evolving low-cost, high-volume aerial threats.",
+      "he": "המהלך מחזק את הריבונות הפולנית והאירופית בהגנה אווירית מפני איומים אוויריים מתפתחים בעלות נמוכה ובכמות גדולה."
+     },
+     "israel": {
+      "en": "The CMI competes in the same market segment as Israeli solutions like Rafael's Iron Beam or specialized Tamir interceptors for C-UAS.",
+      "he": "ה-CMI מתחרה באותו פלח שוק של פתרונות ישראליים כמו 'מגן אור' (Iron Beam) של רפאל או מיירטי 'טמיר' ייעודיים להגנה נגד כטב״מים (C-UAS)."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/mbda-briefs-polish-minister-on-counter-mass-interceptor"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/mbda-briefs-polish-minister-on-counter-mass-interceptor"
+     },
+     "photo_src": "img/2026-12-29-1000/A1.jpg",
+     "score": 295.7
+    },
+    {
+     "uid": "2026-12-29-2200:A1",
+     "edition": "2026-12-29-2200",
+     "id": "A1",
+     "date": "2026-12-29",
+     "domain": "air",
+     "priority": "high",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Germany Orders €2.7B Space-Based Early Warning Satellites to Cue Arrow 3 Radars",
+      "he": "גרמניה מזמינה זוג לווייני התרעה מוקדמת מהחלל ב-2.7 מיליארד אירו לגיבוי מכ״מי ״חץ 3״"
+     },
+     "s": {
+      "en": "Germany has awarded a EUR 2.7 billion contract to Airbus and OHB for two geostationary missile early warning satellites designed to detect ballistic missile launches. The space-based infrared sensors will cue ground-based Green Pine radars used by Germany's Arrow 3 missile defense system, doubling the available threat reaction time.",
+      "he": "גרמניה התקשרה בחוזה בשווי 2.7 מיליארד אירו עם חברות איירבאס ו-OHB לאספקת שני לווייני התרעה מוקדמת במסלול גאוסטציונרי לגילוי שיגורי טילים בליסטיים. החיישנים האינפרא-אדומים בחלל יספקו איכון מוקדם למכ״מי ״אורן ירוק״ של מערכת ״חץ 3״, ויכפילו את חלון הזמן הקיים לתגובה."
+     },
+     "why": {
+      "en": "Significantly strengthens European missile defense layers by mitigating line-of-sight limitations inherent to ground radars, giving air defense commanders double the reaction time against high-speed ballistic threats.",
+      "he": "המהלך משפר משמעותית את שכבתיות ההגנה האווירית באירופה על ידי עקיפת מגבלות קו הראייה של מכ״מים קרקעיים, ומעניק למפקדי ההגנה האווירית חלון זמן כפול לתגובה נגד איומים בליסטיים."
+     },
+     "israel": {
+      "en": "Directly enhances the operational coverage of Germany's Israeli-supplied Arrow 3 (Hetz 3) air defense system by using space-based IR sensors to cue the Green Pine (Oren Yarok) fire-control radars.",
+      "he": "המהלך משפר ישירות את האפקטיביות המבצעית של מערכת ״חץ 3״ הישראלית שנרכשה על ידי גרמניה, באמצעות שימוש בחיישני אינפרא-אדום מהחלל להזנת נתוני איכון למכ״מי ״אורן ירוק״."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch"
+      }
+     ],
+     "best_src": {
+      "t": "Defence24 EN",
+      "u": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch"
+     },
+     "photo_src": "img/2026-12-29-2200/A1.jpg",
+     "score": 277.7
+    },
+    {
+     "uid": "2026-12-28-1000:A1",
+     "edition": "2026-12-28-1000",
+     "id": "A1",
+     "date": "2026-12-28",
+     "domain": "air",
+     "priority": "high",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "h": {
+      "en": "Hanwha Systems Awarded USD 124M Follow-on Production Contract for Cheongwang Laser Weapon",
+      "he": "חברת Hanwha Systems זכתה בחוזה ייצור המשך בסך 124 מיליון דולר עבור מערכת הלייזר Cheongwang"
+     },
+     "s": {
+      "en": "Hanwha Systems has secured a follow-on production contract worth approximately USD 124 million for the Cheongwang laser air defense system.",
+      "he": "חברת Hanwha Systems הבטיחה חוזה ייצור המשך בשווי של כ-124 מיליון דולר עבור מערכת הלייזר להגנה אווירית Cheongwang."
+     },
+     "why": {
+      "en": "This contract signals South Korea's commitment to operationalizing directed energy weapons as a primary defense against drone swarms and asymmetric aerial threats.",
+      "he": "חוזה זה מסמן את מחויבותה של דרום קוריאה לשלב נשק אנרגיה מכוונת במבצעיות כאמצעי הגנה עיקרי נגד נחילי כטב״מים ואיומים אוויריים אסימטריים."
+     },
+     "israel": {
+      "en": "The Cheongwang system is a direct technological parallel to Israel's Rafael-developed 'Iron Beam' (Magen Or), highlighting a global trend in which South Korea and Israel lead in high-power laser defense.",
+      "he": "מערכת Cheongwang מהווה מקבילה טכנולוגית ישירה למערכת 'מגן אור' (Iron Beam) שפיתחה רפאל בישראל, ומדגישה מגמה עולמית שבה דרום קוריאה וישראל מובילות בתחום ההגנה בלייזר רב-עוצמה."
+     },
+     "src": [
+      {
+       "t": "EDR Magazine",
+       "u": "https://www.edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon"
+      }
+     ],
+     "best_src": {
+      "t": "EDR Magazine",
+      "u": "https://www.edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon"
+     },
+     "photo_src": "img/2026-12-28-1000/A1.jpg",
+     "score": 276.7
+    },
+    {
+     "uid": "2026-12-28-1400:A1",
+     "edition": "2026-12-28-1400",
+     "id": "A1",
+     "date": "2026-12-28",
+     "domain": "air",
+     "priority": "high",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "h": {
+      "en": "South Korea Orders Additional Cheongwang Laser Weapons in $124M Deal",
+      "he": "דרום קוריאה הזמינה מערכות לייזר נוספות מסוג Cheongwang בעסקה בשווי 124 מיליון דולר"
+     },
+     "s": {
+      "en": "Hanwha Systems secured a 165.3 billion won ($124M) follow-on contract from DAPA for the Laser Air Defense Weapon Block-I.",
+      "he": "חברת Hanwha Systems זכתה בחוזה המשך ממינהל הרכש הביטחוני (DAPA) בשווי 165.3 מיליארד וון לייצור מערכות לייזר להגנה אווירית (בלוק-1)."
+     },
+     "why": {
+      "en": "Solidifies South Korea's lead in operational directed-energy weapons, providing a high-capacity, low-cost solution to the growing North Korean drone threat.",
+      "he": "המהלך מבסס את ההובלה של דרום קוריאה בתחום נשק האנרגיה המכוונת המבצעי, ומספק פתרון בעל קיבולת גבוהה ועלות נמוכה לאיום הכטב״מים הגובר מצד צפון קוריאה."
+     },
+     "israel": {
+      "en": "Direct technological peer to Israel's Rafael Iron Beam; highlights the global shift toward laser-based C-UAS solutions with minimal cost-per-interception.",
+      "he": "מדובר במקבילה טכנולוגית ישירה למערכת ״מגן אור״ (Iron Beam) של רפאל; המהלך מדגיש את המגמה העולמית למעבר לפתרונות הגנה נגד כטב״מים מבוססי לייזר בעלות מזערית לכל יירוט."
+     },
+     "src": [
+      {
+       "t": "Joint-Forces",
+       "u": "https://www.joint-forces.com/defence-equipment-news/96434-hanwha-cheongwang-laser-weapon-production-contract"
+      }
+     ],
+     "best_src": {
+      "t": "Joint-Forces",
+      "u": "https://www.joint-forces.com/defence-equipment-news/96434-hanwha-cheongwang-laser-weapon-production-contract"
+     },
+     "photo_src": "img/2026-12-28-1400/A1.jpg",
+     "score": 275.7
+    },
+    {
+     "uid": "2026-12-27-2200:D2",
+     "edition": "2026-12-27-2200",
+     "id": "D2",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "GB",
+     "countryHe": "בריטניה",
+     "h": {
+      "en": "UK Advances Royal Navy Astute-Class Tomahawk Fleet Upgrade to Block V Standard",
+      "he": "בריטניה מאיצה את שדרוג צי טילי הטומאהוק בצוללות מסדרת Astute של הצי המלכותי לתקן בלוק V"
+     },
+     "s": {
+      "en": "The UK Ministry of Defence confirmed that the Royal Navy is actively modernizing its Tomahawk Land Attack Missile (TLAM) inventory to the Block V standard in cooperation with Raytheon and the U.S. government. The upgrades introduce improved navigation, communications, and anti-ship seeker options for torpedo-tube deployment on Astute-class submarines.",
+      "he": "משרד ההגנה הבריטי אישר כי הצי המלכותי ממשיך במודרניזציה של מלאי טילי התקיפה היבשתיים מסוג טומאהוק (TLAM) לתקן בלוק V בשיתוף פעולה עם ריית׳און וממשלת ארה״ב. השדרוגים כוללים יכולות משופרות של ניווט, תקשורת ואפשרויות ביות נגד ספינות לשיגור מצינורות טורפדו בצוללות מסדרת אסטיוט."
+     },
+     "why": {
+      "en": "Upgrading to Tomahawk Block V restores long-range strike capability against both heavily defended land targets and moving surface combatants, retaining Royal Navy submarine relevance in high-intensity anti-access/area-denial (A2/AD) maritime environments.",
+      "he": "השדרוג לטומאהוק בלוק V מחזיר על כנו את יכולת התקיפה ארוכת-הטווח נגד מטרות יבשתיות מוגנות היטב וגם נגד כוחות שטח נעים, ובכך משמר את הרלוונטיות של צוללות הצי המלכותי בסביבות ימיות מורכבות של מניעת גישה ושלילת מרחב (A2/AD)."
+     },
+     "israel": {
+      "en": "Lessons from submarine-launched precision cruise missile recertification and multi-effects warhead integration provide technical reference for Israeli naval intelligence and submarine force long-range strike concepts.",
+      "he": "הלקחים המופקים מתהליכי חידוש ההסמכה של טילי שיוט מדויקים משוגרי-צוללות ושילוב ראשי קרב רב-אפקטים מספקים בסיס טכנולוגי לתפיסות התקיפה ארוכת-הטווח של זרוע הים ושייטת הצוללות בישראל."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks"
+     },
+     "photo_src": "img/2026-12-27-2200/D2.jpg",
+     "score": 264.7
+    },
+    {
+     "uid": "2026-12-25-1400:A1",
+     "edition": "2026-12-25-1400",
+     "id": "A1",
+     "date": "2026-12-25",
+     "domain": "air",
+     "priority": "high",
+     "country": "PL",
+     "countryHe": "פולין",
+     "h": {
+      "en": "Poland Orders 46 Sajna AESA Radars in 8.3B PLN Air Defense Modernization Deal",
+      "he": "פולין הזמינה 46 מכ״מי AESA מסוג Sajna בעסקת ענק בשווי 8.3 מיליארד זלוטי"
+     },
+     "s": {
+      "en": "Poland's Armaments Agency signed a contract with the PGZ-NAREW consortium for 46 Sajna multifunctional fire-control radars to be delivered between 2030 and 2036. The deal, worth approximately 8.3 billion PLN (approx. 2 billion USD), marks the culmination of 14 years of indigenous development.",
+      "he": "סוכנות החימוש הפולנית חתמה על חוזה עם קונסורציום PGZ-NAREW לאספקת 46 מכ״מי בקרת אש רב-תכליתיים מסוג Sajna בין השנים 2030 ל-2036. העסקה, בשווי כ-8.3 מיליארד זלוטי, מהווה את שיא הפיתוח המקומי שנמשך 14 שנים."
+     },
+     "why": {
+      "en": "This procurement solidifies Poland's multi-layered air defense architecture and reduces reliance on foreign radar technology while ensuring interoperability with NATO standards via IBCS.",
+      "he": "רכש זה מבסס את ארכיטקטורת ההגנה האווירית הרב-שכבתית של פולין ומפחית את התלות בטכנולוגיית מכ״ם זרה, תוך הבטחת תאימות לתקני נאט״ו באמצעות מערכת ה-IBCS."
+     },
+     "israel": {
+      "en": "The integration of indigenous AESA technology into a national air defense grid mirrors Israel's strategy with the ELM-2084 MMR, highlighting a global trend toward high-mobility, multi-mission radar systems.",
+      "he": "שילוב טכנולוגיית AESA מקומית ברשת הגנה אווירית לאומית משקף את האסטרטגיה הישראלית עם מכ״ם ה-MMR (רז״ם), ומדגיש מגמה עולמית של מעבר למערכות מכ״ם רב-משימתיות בעלות ניידות גבוהה."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/after-14-years-of-development-poland-has-ordered-46-sajna-radars-for-air-defense"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42611"
+      }
+     ],
+     "best_src": {
+      "t": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/after-14-years-of-development-poland-has-ordered-46-sajna-radars-for-air-defense"
+     },
+     "photo_src": "img/2026-12-25-1400/A1.jpg",
+     "score": 248.2
+    },
+    {
+     "uid": "2026-12-27-1400:B1",
+     "edition": "2026-12-27-1400",
+     "id": "B1",
+     "date": "2026-12-27",
+     "domain": "aerial",
+     "priority": "standard",
+     "country": "FR",
+     "countryHe": "צרפת",
+     "h": {
+      "en": "France Defines Industrial Boundaries for UAE Participation in Rafale F5 Program",
+      "he": "צרפת מגדירה גבולות תעשייתיים להשתתפות איחוד האמירויות בתוכנית ה-Rafale F5"
+     },
+     "s": {
+      "en": "New details presented to the French parliament clarify that UAE industrial workshare will exclude core sovereign technologies, including the T-REX radar/EW suite and conformal fuel tanks.",
+      "he": "פרטים חדשים שהוצגו לפרלמנט הצרפתי מבהירים כי חלק העבודה התעשייתי של איחוד האמירויות ב-Rafale F5 לא יכלול טכנולוגיות ליבה ריבוניות, בהן מכ\"ם ה-T-REX ומכלי דלק תצורתיים."
+     },
+     "why": {
+      "en": "The move ensures France retains sovereign control over its most advanced aerospace technologies while securing the UAE as a strategic partner and financier for the F5 standard.",
+      "he": "המהלך מבטיח שצרפת תשמור על שליטה ריבונית בטכנולוגיות התעופה והחלל המתקדמות ביותר שלה, תוך הבטחת איחוד האמירויות כשותפה אסטרטגית ומממנת לתקן ה-F5."
+     },
+     "israel": {
+      "en": "The Rafale F5 is a direct competitor to Israeli-enhanced F-15 and F-35 variants in the regional market; the exclusion of UAE from core EW tech may limit the platform's indigenous capability growth in a key Abraham Accords partner nation.",
+      "he": "ה-Rafale F5 מהווה מתחרה ישיר לגרסאות ה-F-15 וה-F-35 המשודרגות בטכנולוגיה ישראלית בשוק האזורי; החרגת איחוד האמירויות מטכנולוגיות לוחמה אלקטרונית ליבתיות עשויה להגביל את צמיחת היכולות העצמאיות של שותפה מרכזית בהסכמי אברהם."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/27/rafale-f5-uae-dassault-red-lines"
+      }
+     ],
+     "best_src": {
+      "t": "Meta-Defense EN",
+      "u": "https://meta-defense.fr/en/2026/12/27/rafale-f5-uae-dassault-red-lines"
+     },
+     "photo_src": "img/2026-12-27-1400/B1.jpg",
+     "score": 234.7
+    },
+    {
+     "uid": "2026-12-29-2200:D1",
+     "edition": "2026-12-29-2200",
+     "id": "D1",
+     "date": "2026-12-29",
+     "domain": "naval",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "h": {
+      "en": "U.S. Navy Awards Over 30 Defense Contractors Spots on $3.5 Billion Service Craft and Boat Contract",
+      "he": "הצי האמריקאי מעניק ללמעלה מ-30 חברות ביטחוניות חוזים במסגרת מכרז רכש כלי שיט שירות וסירות בשווי 3.5 מיליארד דולר"
+     },
+     "s": {
+      "en": "The U.S. Navy selected more than 30 defense companies to compete for task orders under a USD 3.5 billion multiple-award contract vehicle. The awards cover procurement, construction, modernization, and outfitting of small boats, service craft, and auxiliary floating dry docks.",
+      "he": "הצי האמריקאי בחר בלמעלה מ-30 חברות ביטחוניות להתמודדות על הזמנות עבודה במסגרת חוזה מסגרת רב-זוכה בהיקף 3.5 מיליארד דולר. החוזים יכסו רכש, בנייה, מודרניזציה וציוד לסירות, כלי שיט שירות וממספנות צפות."
+     },
+     "why": {
+      "en": "Ensures long-term support infrastructure and small-boat combat readiness for U.S. Navy littoral operations and distributed maritime logistics.",
+      "he": "המהלך מבטיח תשתית תמיכה לטווח ארוך ומוכנות מבצעית של כלי שיט קטנים עבור פעילויות הצי האמריקאי במים חופיים ולוגיסטיקה ימית מבוזרת."
+     },
+     "israel": {
+      "en": "Reflects large-scale U.S. naval spending on auxiliary and littoral surface craft, representing potential tier-2 supply opportunities for Israeli defense electronics, C4I, and naval weapon systems integration.",
+      "he": "משקף השקעה רחבת היקף של הצי האמריקאי בספינות עזר ובכלי שיט חופיים, המהווה הזדמנות פוטנציאלית לאספקה בדרג שני (Tier-2) לשילוב מערכות אלקטרוניקה ביטחונית, תקשוב (C4I) ומערכות נשק ימיות תוצרת ישראל."
+     },
+     "src": [
+      {
+       "t": "Defense Daily",
+       "u": "https://www.defensedaily.com/navy-picks-over-30-companies-to-compete-in-service-craft-and-boat-orders/navy-usmc"
+      }
+     ],
+     "best_src": {
+      "t": "Defense Daily",
+      "u": "https://www.defensedaily.com/navy-picks-over-30-companies-to-compete-in-service-craft-and-boat-orders/navy-usmc"
+     },
+     "photo_src": "img/2026-12-29-2200/D1.jpg",
+     "score": 233.7
+    },
+    {
+     "uid": "2026-12-27-1000:C1",
+     "edition": "2026-12-27-1000",
+     "id": "C1",
+     "date": "2026-12-27",
+     "domain": "strike",
+     "priority": "high",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Germany, Spain, and Sweden to Procure Taurus Neo Cruise Missiles via OCCAR",
+      "he": "גרמניה, ספרד ושוודיה ירכשו את טילי השיוט Taurus Neo באמצעות ארגון OCCAR"
+     },
+     "s": {
+      "en": "Germany, Spain, and Sweden are preparing a joint acquisition of the Taurus Neo cruise missile, with the German Bundestag already approving EUR 450M in funding.",
+      "he": "גרמניה, ספרד ושוודיה נערכות לרכש משותף של טיל השיוט Taurus Neo, לאחר שהבונדסטאג הגרמני אישר מימון של כ-450 מיליון אירו לתוכנית."
+     },
+     "why": {
+      "en": "Strengthens European deep-strike capabilities and consolidates the industrial base between Germany, Spain, and Sweden, potentially influencing future 6th-generation fighter partnerships.",
+      "he": "חיזוק יכולות התקיפה בעומק של אירופה ואיחוד הבסיס התעשייתי בין גרמניה, ספרד ושוודיה, מה שעשוי להשפיע על שותפויות עתידיות במטוסי קרב מהדור השישי."
+     },
+     "israel": {
+      "en": "Relevant for monitoring European long-range precision strike trends and MBDA/Saab industrial cooperation, which competes with Israeli systems like the Rampage or Ice Breaker in international markets.",
+      "he": "רלוונטי למעקב אחר מגמות תקיפה מדויקת ארוכת טווח באירופה ושיתוף הפעולה התעשייתי של MBDA ו-Saab, המתחרות במערכות ישראליות כמו ה-Rampage או ה-Ice Breaker בשווקים הבינלאומיים."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/27/taurus-neo-germany-spain-sweden-mbda"
+      }
+     ],
+     "best_src": {
+      "t": "Meta-Defense EN",
+      "u": "https://meta-defense.fr/en/2026/12/27/taurus-neo-germany-spain-sweden-mbda"
+     },
+     "photo_src": "img/2026-12-27-1000/C1.jpg",
+     "score": 232.7
+    },
+    {
+     "uid": "2026-12-31-1800:B1",
+     "edition": "2026-12-31-1800",
+     "id": "B1",
+     "date": "2026-12-31",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "IDF to Procure 1 Million Drones and 1,000 Autonomous Vessels by 2028",
+      "he": "צה״ל ירכוש מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד סוף 2028"
+     },
+     "s": {
+      "en": "The Israeli Defense Forces (IDF) have established a new robotics branch with a mandate to procure 1 million drones, 10,000 ground robots, and 1,000 autonomous marine vessels within the next two years.",
+      "he": "צה״ל הקים תת-זרוע רובוטיקה חדשה עם מנדט לרכש של מיליון כטב״מים, 10,000 רובוטים קרקעיים ו-1,000 כלי שיט אוטונומיים בשנתיים הקרובות."
+     },
+     "why": {
+      "en": "This represents a strategic shift toward 'mass' as a decisive factor in modern warfare, leveraging Israel's domestic tech base to counter asymmetric threats and high-intensity conflict requirements.",
+      "he": "זהו שינוי אסטרטגי לעבר 'מסה' כגורם מכריע בלוחמה מודרנית, תוך ניצול הבסיס הטכנולוגי המקומי של ישראל למענה לאיומים אסימטריים ודרישות עימות בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "Direct procurement program for the IDF, likely benefiting major Israeli firms (Elbit, IAI, Rafael) and numerous defense startups.",
+      "he": "תוכנית רכש ישירה עבור צה״ל, שצפויה להועיל לחברות הביטחוניות הגדולות (אלביט, תע״א, רפאל) ולסטארטאפים ביטחוניים רבים."
+     },
+     "src": [
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77983/1-million-drohnen-israel-robotik"
+      }
+     ],
+     "best_src": {
+      "t": "ESUT",
+      "u": "https://esut.de/2026/12/meldungen/77983/1-million-drohnen-israel-robotik"
+     },
+     "photo_src": "img/2026-12-31-1800/B1.jpg",
+     "score": 228.7
+    },
+    {
+     "uid": "2026-12-29-0600:A1",
+     "edition": "2026-12-29-0600",
+     "id": "A1",
+     "date": "2026-12-29",
+     "domain": "air",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "h": {
+      "en": "Pentagon DIU Launches Challenge for Autonomous Interceptors Against Jet-Powered Drones",
+      "he": "הפנטגון השיק אתגר לפיתוח מיירטים אוטונומיים נגד כטב״מים מונעי טורבו-סילון"
+     },
+     "s": {
+      "en": "The Defense Innovation Unit is offering up to USD 300,000 in prize money for high-speed interceptors capable of neutralizing turbojet-powered Group 3 drones. Solicitations require fully automated engagement and rapid production scalability to 100 interceptors per month within two months of award.",
+      "he": "מנהלת החדשנות הביטחונית (DIU) מקצה פרס של עד 300,000 דולר לפיתוח מיירטים מהירים המסוגלים להשמיד כטב״מים מונעי טורבו-סילון מקטגוריה 3. הדרישה כוללת מעגל יירוט אוטונומי מקצה לקצה ויכולת ייצור סדרתי של 100 מיירטים בחודש בתוך חודשיים מההתקשרות."
+     },
+     "why": {
+      "en": "Turbojet-powered one-way attack drones break legacy C-UAS paradigms by outrunning slow prop-driven counter-drone platforms while remaining excessively cheap compared to high-end surface-to-air missiles like Patriot or NASAMS. DIU is driving an asymmetric cost-per-kill solution with high-rate industrial manufacturing to absorb mass saturation raids.",
+      "he": "כטב״מים מונעי טורבו-סילון מערערים את מערכי ההגנה האווירית הטקטיים: הם מהירים מכדי שייורטו על ידי מיירטים מונעי מדחף, אך זולים מכדי להצדיק שיגור טילי נ״מ מתקדמים כדוגמת פטריוט או NASAMS. היוזמה של DIU מבקשת לגבש מענה אסימטרי בעלות נמוכה ובקצבי ייצור המוניים המסוגלים לבלום מתקפות רוויה."
+     },
+     "israel": {
+      "en": "Directly impacts Israeli air defense doctrine facing Iranian jet-propelled Shahed-238 and derivative attack drones. Israeli defense primes (Rafael, Elbit, IAI) developing hard-kill C-UAS interceptors and low-SWaP automated seekers could find direct export and co-development opportunities under U.S. DIU and irregular warfare rapid-fielding pathways.",
+      "he": "בעל השלכות ישירות על תפיסת ההגנה האווירית של צה״ל מול חדירת כטב״מים איראניים מונעי סילון דוגמת שאהד-238. התעשיות הביטחוניות הישראליות (רפאל, אלביט ותע״א) המפתחות מיירטים קינטיים קלי-משקל וראשי ביות אוטונומיים עשויות להשתלב בתוכניות אלו במסגרת שת״פ מול משרד ההגנה האמריקאי."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones"
+      }
+     ],
+     "best_src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones"
+     },
+     "photo_src": "img/2026-12-29-0600/A1.jpg",
+     "score": 226.2
+    },
+    {
+     "uid": "2026-12-26-1400:B1",
+     "edition": "2026-12-26-1400",
+     "id": "B1",
+     "date": "2026-12-26",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "German-Ukrainian JV Delivers 10,000 Drones; Plans 5x Capacity Expansion for 2027",
+      "he": "המיזם המשותף הגרמני-אוקראיני סיפק 10,000 כטב״מים; מתכנן הגדלת כושר הייצור פי 5 ב-2027"
+     },
+     "s": {
+      "en": "Quantum Frontline Industries completed its initial 10,000-unit order of Linza 3.0 drones in ten months and secured a follow-on contract for 2027.",
+      "he": "מיזם Quantum Frontline Industries השלים הזמנה ראשונית של 10,000 כטב״מי Linza 3.0 תוך עשרה חודשים וחתם על חוזה המשך לאספקה בשנת 2027."
+     },
+     "why": {
+      "en": "Demonstrates the successful scaling of Ukrainian combat-proven designs using German industrial manufacturing standards, creating a sustainable pipeline for high-attrition tactical UAVs.",
+      "he": "הפרויקט מדגים את ההצלחה בשילוב תכנונים אוקראיניים מוכחי קרב עם סטנדרטים של ייצור תעשייתי גרמני, תוך יצירת צינור אספקה בר-קיימא לכטב״מים טקטיים בעלי שיעור שחיקה גבוה."
+     },
+     "israel": {
+      "en": "Quantum Systems is a direct competitor to Israeli tactical UAV manufacturers (e.g., Elbit, BlueBird) in the European and global markets; this JV model sets a precedent for rapid industrialization of loitering and ISR platforms.",
+      "he": "חברת Quantum Systems מהווה מתחרה ישירה ליצרניות כטב״מים טקטיים ישראליות (כגון אלביט ובלובירד) בשוק האירופי והעולמי; מודל המיזם המשותף הזה מהווה תקדים לתיעוש מהיר של פלטפורמות חימוש משוטט וסיור."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order"
+     },
+     "photo_src": "img/2026-12-26-1400/B1.jpg",
+     "score": 225.7
+    },
+    {
+     "uid": "2026-12-31-1400:A2",
+     "edition": "2026-12-31-1400",
+     "id": "A2",
+     "date": "2026-12-31",
+     "domain": "air",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "h": {
+      "en": "U.S. Navy Awards Raytheon $548.5M for EA-18G Next Generation Jammer Mid-Band Extended",
+      "he": "צי ארה״ב העניק לריית'און חוזה בסך 548.5 מיליון דולר עבור פודי חסימה NGJ-MBX למטוסי ה-EA-18G Growler"
+     },
+     "s": {
+      "en": "Raytheon secured a contract for 12 shipsets of the NGJ-MBX, including 10 for the U.S. Navy and 2 for the Royal Australian Air Force.",
+      "he": "חברת ריית'און זכתה בחוזה לייצור 12 מערכות של פוד החסימה NGJ-MBX, מתוכן 10 עבור צי ארה\"ב ו-2 עבור חיל האוויר המלכותי האוסטרלי."
+     },
+     "why": {
+      "en": "The NGJ-MBX is critical for maintaining electromagnetic spectrum superiority against near-peer adversaries with advanced radar and sensor networks.",
+      "he": "מערכת ה-NGJ-MBX קריטית לשימור העליונות בספקטרום האלקטרומגנטי מול יריבים בעלי רשתות מכ\"ם וחיישנים מתקדמות."
+     },
+     "israel": {
+      "en": "Relevant as a benchmark for high-end airborne EW capabilities, though Israel utilizes indigenous Elbit/IAI EW suites for its fighter fleet.",
+      "he": "רלוונטי כנקודת ייחוס ליכולות לוחמה אלקטרונית מוטסות מתקדמות, אם כי ישראל משתמשת בחליפות ל״א מתוצרת אלביט ותע״א עבור מטוסי הקרב שלה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer"
+     },
+     "photo_src": "img/2026-12-31-1400/A2.jpg",
+     "score": 223.7
+    },
+    {
+     "uid": "2026-12-27-1400:D2",
+     "edition": "2026-12-27-1400",
+     "id": "D2",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "KR",
+     "countryHe": "דרום קוריאה",
+     "h": {
+      "en": "South Korea Commences Construction of First Nuclear-Powered Attack Submarine",
+      "he": "דרום קוריאה החלה בבניית צוללת התקיפה הגרעינית הראשונה שלה"
+     },
+     "s": {
+      "en": "President Lee Jae Myung confirmed the start of the construction process and detailed design for South Korea's first SSN, while negotiating with the U.S. for enriched uranium fuel.",
+      "he": "הנשיא לי ג'ה-מיונג אישר את תחילת תהליך הבנייה והתכנון המפורט של צוללת ה-SSN הראשונה של דרום קוריאה, במקביל לניהול משא ומתן עם ארה״ב לאספקת אורניום מועשר כדלק."
+     },
+     "why": {
+      "en": "The move signals South Korea's intent to achieve long-endurance undersea capabilities to counter North Korean SLBM threats and regional naval expansion.",
+      "he": "המהלך מסמן את כוונתה של דרום קוריאה להשיג יכולות תת-ימיות לשהייה ממושכת כדי להתמודד עם איומי ה-SLBM של צפון קוריאה וההתעצמות הימית האזורית."
+     },
+     "israel": {
+      "en": "The shift toward nuclear propulsion in non-P5 nations is a significant precedent for middle-power naval strategy, which Israel monitors closely.",
+      "he": "המעבר להנעה גרעינית במדינות שאינן חברות קבועות במועצת הביטחון מהווה תקדים משמעותי באסטרטגיה ימית של מעצמות ביניים, שישראל עוקבת אחריו מקרוב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/south-korea-says-it-has-begun-building-first-nuclear-powered-submarine-but-still-needs-u-s-uranium"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/south-korea-says-it-has-begun-building-first-nuclear-powered-submarine-but-still-needs-u-s-uranium"
+     },
+     "photo_src": "img/2026-12-27-1400/D2.jpg",
+     "score": 221.7
+    },
+    {
+     "uid": "2026-12-30-1000:A2",
+     "edition": "2026-12-30-1000",
+     "id": "A2",
+     "date": "2026-12-30",
+     "domain": "air",
+     "priority": "high",
+     "country": "FI",
+     "countryHe": "פינלנד",
+     "h": {
+      "en": "Finland Orders Dutch Radars to Bolster Drone Defenses Following Airspace Violations",
+      "he": "פינלנד הזמינה מכ״מים הולנדיים לחיזוק ההגנה נגד כטב״מים בעקבות חדירות למרחב האווירי"
+     },
+     "s": {
+      "en": "Finland's Defence Minister Antti Häkkänen announced a multi-million-pound contract for Dutch radar systems to improve detection and neutralization of military drones.",
+      "he": "שר ההגנה הפיני, אנטי האקנן, הודיע על חוזה בשווי מיליוני פאונד לרכישת מערכות מכ״ם הולנדיות לשיפור הזיהוי והנטרול של כטב״מים צבאיים."
+     },
+     "why": {
+      "en": "Strengthens NATO's eastern flank surveillance and provides a dedicated layer for low-RCS (Radar Cross Section) threats that traditional air defense might miss.",
+      "he": "המהלך מחזק את המעקב באגף המזרחי של נאט״ו ומספק שכבת הגנה ייעודית לאיומים בעלי שטח חתך מכ״ם (שח״ם) נמוך, שמערכות הגנה אווירית מסורתיות עלולות להחמיץ."
+     },
+     "israel": {
+      "en": "Reflects the global surge in demand for C-UAS and radar technology, a sector where Israeli firms like ELTA and RADA are primary competitors.",
+      "he": "המהלך משקף את הזינוק העולמי בביקוש לטכנולוגיות הגנה נגד כטב״מים (C-UAS) ומכ״ם, מגזר שבו חברות ישראליות כמו אלתא וראדא הן מתחרות מרכזיות."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/defence-policy/multi-million-pound-radar-contract-russias-neighbour-strengthens-its-defences-against-drones"
+      }
+     ],
+     "best_src": {
+      "t": "Defence24 EN",
+      "u": "https://defence24.com/defence-policy/multi-million-pound-radar-contract-russias-neighbour-strengthens-its-defences-against-drones"
+     },
+     "photo_src": "img/2026-12-30-1000/A2.jpg",
+     "score": 221.7
+    },
+    {
+     "uid": "2026-12-27-0600:D1",
+     "edition": "2026-12-27-0600",
+     "id": "D1",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "FR",
+     "countryHe": "צרפת",
+     "h": {
+      "en": "Naval Group Targets 2027 Decision Milestones for Blacksword Barracuda Submarine Sales to Greece and Egypt",
+      "he": "מספנת Naval Group סימנה את 2027 כשנת הכרעה עבור שיווק צוללת ה-Blacksword Barracuda ליוון ולמצרים"
+     },
+     "s": {
+      "en": "Naval Group's Blacksword Barracuda conventionally powered submarine (SSK) enters a critical phase as decisions in potential export contracts with Greece and Egypt loom for 2027. The platform leverages design elements from the Suffren-class nuclear attack submarine tailored for export markets.",
+      "he": "צוללת ה-Blacksword Barracuda בעלת ההנעה הקונבנציונלית מתוצרת Naval Group נכנסת לשלב קריטי, כאשר עסקאות יצוא פוטנציאליות עם יוון ומצרים צפויות להגיע להכרעה בשנת 2027. הפלטפורמה מבוססת על תכנון צוללת התקיפה הגרעינית מסדרת Suffren והותאמה לשוק הבינלאומי."
+     },
+     "why": {
+      "en": "Securing export customers in Greece and Egypt would establish Naval Group's Blacksword Barracuda as a major international contender against German (TKMS) and Asian submarine builders, reshaping naval strike capability and undersea power balance across the Mediterranean basin.",
+      "he": "זכייה במכרזים ביוון ובמצרים תבסס את צוללת ה-Blacksword Barracuda של Naval Group כמתחרה מפתח בינלאומית מול המספנות הגרמניות (TKMS) והאסיאתיות, ותשפיע על מאזן העוצמה והתקיפה התת-ימית באגן המזרחי של הים התיכון."
+     },
+     "israel": {
+      "en": "Modernization of Egyptian and Greek submarine fleets directly impacts the naval strategic environment in the Eastern Mediterranean, affecting IDF Naval Arms race dynamics, underwater domain awareness, and Israel's regional maritime security architecture.",
+      "he": "תהליכי המודרניזציה של ציי הצוללות במצרים וביוון משפיעים ישירות על הסביבה האסטרטגית הימית במזרח הים התיכון, ומשליכים על דינמיקת מרוץ החימוש הימי של זרוע הים, על תמונת המצב התת-ימית ועל ארכיטקטורת הביטחון הימי האזורי של ישראל."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense",
+       "u": "https://meta-defense.fr/en/2026/12/26/blacksword-barracuda-2027-greece-egypt"
+      }
+     ],
+     "best_src": {
+      "t": "Meta-Defense",
+      "u": "https://meta-defense.fr/en/2026/12/26/blacksword-barracuda-2027-greece-egypt"
+     },
+     "photo_src": "img/2026-12-27-0600/D1.jpg",
+     "score": 218.7
+    },
+    {
+     "uid": "2026-12-25-1400:D1",
+     "edition": "2026-12-25-1400",
+     "id": "D1",
+     "date": "2026-12-25",
+     "domain": "naval",
+     "priority": "high",
+     "country": "JP",
+     "countryHe": "יפן",
+     "h": {
+      "en": "Japan Approves Record $82.7B Defense Budget for FY2027 Featuring VLS Submarines",
+      "he": "יפן אישרה תקציב ביטחון שובר שיאים של 82.7 מיליארד דולר לשנת הכספים 2027 הכולל צוללות בעלות מערכת שיגור אנכית (VLS)"
+     },
+     "s": {
+      "en": "The Japanese cabinet approved a 13.39 trillion yen budget to fund Vertical Launch System (VLS) submarines, hypersonic missile R&D, and three new JMSDF ships.",
+      "he": "ממשלת יפן אישרה תקציב של 13.39 טריליון ין למימון צוללות החמושות במערכת שיגור אנכית (VLS), מו״פ של טילים היפר-סוניים ובניית שלוש ספינות חדשות עבור הצי היפני."
+     },
+     "why": {
+      "en": "Japan is rapidly pivoting toward 'counterstrike capabilities' to deter regional threats, shifting from a purely defensive posture to one capable of long-range precision engagement.",
+      "he": "יפן עוברת במהירות לעבר 'יכולות מתקפת נגד' כדי להרתיע איומים אזוריים, תוך שינוי מעמדה הגנתית טהורה לעמדה המסוגלת לבצע תקיפות מדויקות לטווח רחוק."
+     },
+     "israel": {
+      "en": "Japan's focus on hypersonic defense and advanced naval platforms aligns with areas where Israeli defense giants (Rafael, IAI) hold significant expertise, potentially opening doors for subsystem exports or joint R&D in missile defense.",
+      "he": "ההתמקדות של יפן בהגנה היפר-סונית ופלטפורמות ימיות מתקדמות תואמת תחומים שבהם לענקיות הביטחון הישראליות (רפאל, תע״א) יש מומחיות משמעותית, מה שעשוי לפתוח דלתות לייצוא תתי-מערכות או מו״פ משותף בהגנה מפני טילים."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine"
+      },
+      {
+       "t": "Naval News (X)",
+       "u": "https://x.com/navalnewscom/status/2136410917533311246"
+      }
+     ],
+     "best_src": {
+      "t": "Naval News",
+      "u": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine"
+     },
+     "photo_src": "img/2026-12-25-1400/D1.jpg",
+     "score": 217.2
+    },
+    {
+     "uid": "2026-12-28-1400:A2",
+     "edition": "2026-12-28-1400",
+     "id": "A2",
+     "date": "2026-12-28",
+     "domain": "air",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Aurelius Systems Awarded $1M Pentagon Contract for Archimedes Laser",
+      "he": "חברת Aurelius Systems זכתה בחוזה של הפנטגון בשווי מיליון דולר עבור לייזר ה-Archimedes"
+     },
+     "s": {
+      "en": "The Pentagon awarded Aurelius Systems $1M to advance engineering design and development roadmaps for the Archimedes high-energy laser.",
+      "he": "הפנטגון העניק לחברת Aurelius Systems מיליון דולר לקידום תכנון הנדסי ומפת דרכים לפיתוח לייזר ה-Archimedes בעל האנרגיה הגבוהה."
+     },
+     "why": {
+      "en": "Reflects the U.S. military's urgent push to transition directed-energy prototypes into scalable, operationally relevant C-UAS solutions.",
+      "he": "המהלך משקף את הדחיפה הדחופה של צבא ארה״ב להעביר אבות-טיפוס של אנרגיה מכוונת לפתרונות הגנה נגד כטב״מים ניתנים להרחבה ורלוונטיים מבצעית."
+     },
+     "israel": {
+      "en": "Highlights the competitive landscape for Israeli laser systems (like Iron Beam and Lite Beam) in the U.S. market as the Pentagon diversifies its DE portfolio.",
+      "he": "הדבר מדגיש את הנוף התחרותי עבור מערכות לייזר ישראליות (כמו ״מגן אור״ ו-Lite Beam) בשוק האמריקאי, בעוד הפנטגון מגוון את פורטפוליו האנרגיה המכוונת שלו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/aurelius-archimedes-us-anti-drone-laser"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/28/aurelius-archimedes-us-anti-drone-laser"
+     },
+     "photo_src": "img/2026-12-28-1400/A2.jpg",
+     "score": 212.7
+    },
+    {
+     "uid": "2026-12-31-1400:A1",
+     "edition": "2026-12-31-1400",
+     "id": "A1",
+     "date": "2026-12-31",
+     "domain": "air",
+     "priority": "high",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "Israel Tests Upgraded Iron Dome with War-Derived Enhancements Against Advanced Threats",
+      "he": "ישראל בחנה גרסה משודרגת של \"כיפת ברזל\" הכוללת לקחים מהלחימה ושיפור יכולות נגד טילי שיוט"
+     },
+     "s": {
+      "en": "The Israel Missile Defense Organization (IMDO) and Rafael completed a successful test series of the Iron Dome, validating new technologies and software updates drawn from recent combat data.",
+      "he": "מנהלת \"חומה\" במפא״ת וחברת רפאל השלימו סדרת ניסויים מוצלחת במערכת \"כיפת ברזל\", שנועדה לתקף טכנולוגיות חדשות ועדכוני תוכנה שהוטמעו בעקבות לקחי הלחימה."
+     },
+     "why": {
+      "en": "This milestone ensures Iron Dome remains capable of countering the evolving Iranian-led threat landscape, specifically the increased use of cruise missiles and coordinated drone swarms in the regional theater.",
+      "he": "אבן דרך זו מבטיחה ש״כיפת ברזל\" תישאר רלוונטית מול זירת האיומים המתפתחת בהובלת איראן, ובמיוחד מול השימוש הגובר בטילי שיוט ובנחילי כטב״מים מתואמים."
+     },
+     "israel": {
+      "en": "Direct upgrade to Israel's primary short-range defense layer, developed by Rafael and IAI.",
+      "he": "שדרוג ישיר לשכבת ההגנה הקצרה המרכזית של ישראל, פרי פיתוח של רפאל והתעשייה האווירית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/israel-says-upgraded-iron-dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test"
+      },
+      {
+       "t": "Israel MOD LinkedIn",
+       "u": "https://lnkd.in/p/dXKktEvj"
+      },
+      {
+       "t": "Rafael Defense X",
+       "u": "https://x.com/RafaelDefense/status/2138575323696599295"
+      }
+     ],
+     "best_src": {
+      "t": "Israel MOD LinkedIn",
+      "u": "https://lnkd.in/p/dXKktEvj"
+     },
+     "photo_src": "img/2026-12-31-1400/A1.jpg",
+     "score": 208.7
+    },
+    {
+     "uid": "2026-12-25-2200:B1",
+     "edition": "2026-12-25-2200",
+     "id": "B1",
+     "date": "2026-12-25",
+     "domain": "aerial",
+     "priority": "standard",
+     "country": "CA",
+     "countryHe": "קנדה",
+     "h": {
+      "en": "Canada Orders 840 FPV Drones and AVSS Flying Beehive Drone-Mother Platform for Military Trials",
+      "he": "קנדה רוכשת 840 רחפני FPV ומערכת 'כוורת מעופפת' מתוצרת AVSS לניסויי שדה מבצעיים"
+     },
+     "s": {
+      "en": "The Canadian Department of National Defence awarded Fredericton-based Aerial Vehicle Safety Solutions (AVSS) a CAD 7.6 million (~USD 5.4 million) contract to acquire 840 domestically produced FPV drones. The procurement evaluates tactical swarming and the 'Flying Beehive' mothership carrier capable of airborne deployment of autonomous micro-UAS.",
+      "he": "משרד ההגנה הלאומי של קנדה העניק לחברת Aerial Vehicle Safety Solutions (AVSS) חוזה בשווי 7.6 מיליון דולר קנדי (כ-5.4 מיליון דולר ארה״ב) לרכישת 840 רחפני FPV מייצור מקומי. הרכש נועד לבחון לחימת נחילי כטב״ם טקטיים ואת מערכת 'Flying Beehive' – פלטפורמת-אם מוטסת המסוגלת לשגר רחפנים אוטונומיים קטנים בעת טיסה."
+     },
+     "why": {
+      "en": "The trial highlights NATO militaries' pivot toward industrializing low-cost attritable FPV swarms launched from airborne motherships. Airborne release circumvents ground-launch RF and line-of-sight propagation limitations, dramatically extending the combat radius and penetration depth of lightweight commercial-off-the-shelf and tactical FPVs against electronic warfare contested positions.",
+      "he": "הניסוי ממחיש את המעבר המואץ של צבאות נאט״ו לאימוץ נחילי FPV זולים ומתכלים המשוגרים מפלטפורמת-אם אווירית. שיגור מוטס עוקף את מגבלות קו הראייה (LOS) וההנחתה האלקטרומגנטית האופייניות לשיגור קרקעי, ומאפשר הרחבה דרמטית של רדיוס הפעולה ויכולת החדירה של רחפנים טקטיים בסביבה רוויית חסימות ל״א."
+     },
+     "israel": {
+      "en": "Directly mirrors IDF operational requirements and R&D programs spearheaded by MAFAT, Rafael, and Elbit Systems regarding autonomous aerial motherships and canister-launched loitering drone swarms (e.g., SpearUAV, Robotican). The Canadian architecture validates operational doctrine for launching disposable sub-drones behind hostile jamming envelopes.",
+      "he": "המהלך משקף ישירות את כיווני המו״פ והדרישות המבצעיות של מפא״ת, רפאל, אלביט מערכות וחברות הזנק ישראליות (כגון SpearUAV ורובוטיקאן) בתחום כלי טיס משגרים ונחילי חימוש משוטט מוטסים. התפיסה הקנדית מתקפת דוקטרינת הפעלה של שיגור רחפנים מתכלים מעבר לקווי חסימות הל״א של האויב."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/canada-will-purchase-840-fpv-drones-for-military-testing"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing"
+     },
+     "photo_src": "img/2026-12-25-2200/B1.jpg",
+     "score": 208.2
+    },
+    {
+     "uid": "2026-12-25-1400:A3",
+     "edition": "2026-12-25-1400",
+     "id": "A3",
+     "date": "2026-12-25",
+     "domain": "air",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Pentagon Taps Navy Team to Lead 500 kW Joint Laser Weapon System (JLWS) Engineering",
+      "he": "הפנטגון מינה צוות של הצי להוביל את הנדסת מערכת הלייזר המשותפת (JLWS) בהספק 500 קילו-וואט"
+     },
+     "s": {
+      "en": "The U.S. Department of Defense has selected the Naval Surface Warfare Center (NSWC) Port Hueneme Division to lead engineering and logistics for the Joint Laser Weapon System (JLWS). The program aims to scale laser power from 150 kW to 500 kW to defend against cruise missiles and drone swarms.",
+      "he": "משרד ההגנה האמריקאי בחר בחטיבת פורט הוניימי של מרכז לוחמת השטח של הצי (NSWC) להוביל את ההנדסה והלוגיסטיקה של מערכת הלייזר המשותפת (JLWS). התוכנית שואפת להגדיל את הספק הלייזר מ-150 קילו-וואט ל-500 קילו-וואט לצורך הגנה מפני טילי שיוט ונחילי כטב״מים."
+     },
+     "why": {
+      "en": "Scaling to 500 kW is critical for defeating high-speed cruise missiles, providing a cost-effective 'infinite magazine' alternative to expensive kinetic interceptors.",
+      "he": "הגדלת ההספק ל-500 קילו-וואט היא קריטית להפלת טילי שיוט מהירים, ומספקת חלופה חסכונית של 'מחסנית אינסופית' לעומת מיירטים קינטיים יקרים."
+     },
+     "israel": {
+      "en": "The U.S. push for 500 kW systems complements Israel's Iron Beam development, suggesting a shared strategic priority in high-power directed energy for integrated air defense.",
+      "he": "המאמץ האמריקאי למערכות של 500 קילו-וואט משלים את פיתוח 'מגן אור' (Iron Beam) הישראלי, ומצביע על עדיפות אסטרטגית משותפת באנרגיה מכוונת בעלת הספק גבוה להגנה אווירית משולבת."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-department-of-war-says-navy-team-will-lead-engineering-for-joint-laser-weapons-scaling-to-500-kw"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/u-s-department-of-war-says-navy-team-will-lead-engineering-for-joint-laser-weapons-scaling-to-500-kw"
+     },
+     "photo_src": "img/2026-12-25-1400/A3.jpg",
+     "score": 207.7
+    },
+    {
+     "uid": "2026-12-30-1000:C1",
+     "edition": "2026-12-30-1000",
+     "id": "C1",
+     "date": "2026-12-30",
+     "domain": "strike",
+     "priority": "high",
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "h": {
+      "en": "Russia Threatens Strikes on Israeli-German TRL-4D Radars in Poland and Romania",
+      "he": "רוסיה מאיימת בתקיפת מכ\"מי TRL-4D (פיתוח ישראלי-גרמני) בפולין ורומניה"
+     },
+     "s": {
+      "en": "Russia's Foreign Intelligence Service (SVR) warned that German-Israeli TRL-4D LR radars deployed on NATO's eastern flank would be priority targets for retaliatory strikes.",
+      "he": "שירות הביון החוץ של רוסיה (SVR) הזהיר כי מכ\"מי TRL-4D LR מפיתוח גרמני-ישראלי שיוצבו באגף המזרחי של נאט\"ו יהיו מטרות בעדיפות עליונה לתקיפות תגמול."
+     },
+     "why": {
+      "en": "The threat highlights the strategic importance of Israeli sensor technology in NATO's integrated air and missile defense architecture and the increasing Russian sensitivity to long-range detection capabilities near its borders.",
+      "he": "האיום מדגיש את החשיבות האסטרטגית של טכנולוגיית החישה הישראלית במערך ההגנה האווירית והטילים המשולב של נאט\"ו, ואת הרגישות הרוסית הגוברת ליכולות גילוי ארוכות טווח סמוך לגבולותיה."
+     },
+     "israel": {
+      "en": "Direct involvement of IAI/ELTA technology in a high-stakes European defense project; the TRL-4D is a critical export variant of Israeli radar expertise now at the center of NATO-Russia tensions.",
+      "he": "מעורבות ישירה של טכנולוגיית תע\"א/אלתא בפרויקט הגנה אירופי בעל חשיבות עליונה; ה-TRL-4D הוא גרסת ייצוא קריטית של הידע הישראלי במכ\"ם, הנמצאת כעת במרכז המתיחות בין נאט\"ו לרוסיה."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russia-threatens-to-attack-radars-in-poland-and-romania-that-support-ukraine"
+      }
+     ],
+     "best_src": {
+      "t": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/russia-threatens-to-attack-radars-in-poland-and-romania-that-support-ukraine"
+     },
+     "photo_src": "img/2026-12-30-1000/C1.jpg",
+     "score": 207.7
+    },
+    {
+     "uid": "2026-12-26-1000:D3",
+     "edition": "2026-12-26-1000",
+     "id": "D3",
+     "date": "2026-12-26",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "HII Achieves Record 750 REMUS UUV Deliveries; Secures US Navy Contract for 10 ROMULUS USVs",
+      "he": "שיא של 750 מסירות כטב״מים תת-ימיים מסדרת REMUS; חוזה ל-10 כלי שיט בלתי מאוישים ROMULUS לצי ארה״ב"
+     },
+     "s": {
+      "en": "HII expanded its unmanned systems facilities in 2026, delivering over 750 REMUS units to 30 countries. Recent milestones include a US Navy contract for 10 ROMULUS Medium USVs and increasing Lionfish UUV orders to 175 units.",
+      "he": "חברת HII הרחיבה את מתקני המערכות הבלתי מאוישות שלה ב-2026, עם מסירה של מעל 750 יחידות REMUS ל-30 מדינות. ציוני דרך אחרונים כוללים חוזה ל-10 כלי שיט בלתי מאוישים ROMULUS והגדלת הזמנות ה-Lionfish ל-175 יחידות."
+     },
+     "why": {
+      "en": "Demonstrates the rapid scaling of autonomous maritime systems and their integration into standard naval operations for both surface and sub-surface domains.",
+      "he": "מדגים את ההתרחבות המהירה של מערכות ימיות אוטונומיות ושילובן בפעילות ימית סטנדרטית הן בממד העילי והן בתת-ימי."
+     },
+     "israel": {
+      "en": "The proliferation of REMUS and Lionfish UUVs among NATO allies and the US Navy reflects the growing importance of seabed warfare and mine countermeasures, areas where Israel also maintains significant interest.",
+      "he": "תפוצת ה-REMUS וה-Lionfish בקרב בעלות ברית בנאט״ו וצי ארה״ב משקפת את החשיבות הגוברת של לוחמה בקרקעית הים ונטרול מוקשים, תחומים שבהם גם לישראל עניין רב."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones"
+     },
+     "photo_src": "img/2026-12-26-1000/D3.jpg",
+     "score": 204.7
+    },
+    {
+     "uid": "2026-12-27-1400:D1",
+     "edition": "2026-12-27-1400",
+     "id": "D1",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "high",
+     "country": "TW",
+     "countryHe": "טאיוואן",
+     "h": {
+      "en": "Taiwan’s First Indigenous Submarine Hai Kun Begins Deep-Submergence Trials",
+      "he": "הצוללת הראשונה מייצור עצמי של טאיוואן, ה\"האי קון\", החלה בניסויי צלילה עמוקה"
+     },
+     "s": {
+      "en": "The Hai Kun (SS-711) commenced its first deep-submergence trial on December 24, 2026, marking a major milestone for the Indigenous Defence Submarine (IDS) program.",
+      "he": "צוללת ה\"האי קון\" (SS-711) החלה בניסוי צלילה עמוקה ראשון ב-24 בדצמבר 2026, אבן דרך משמעותית בתוכנית הצוללות המקומית (IDS)."
+     },
+     "why": {
+      "en": "The transition to deep-submergence trials indicates the submarine has met basic safety and buoyancy requirements, moving Taiwan closer to an operational indigenous undersea deterrent.",
+      "he": "המעבר לניסויי צלילה עמוקה מעיד על כך שהצוללת עמדה בדרישות הבטיחות והציפה הבסיסיות, מה שמקרב את טאיוואן להשגת כוח הרתעה תת-ימי מבצעי מייצור עצמי."
+     },
+     "israel": {
+      "en": "Israel maintains interest in global conventional submarine developments due to its own strategic reliance on the Dolphin and Dakar-class fleets.",
+      "he": "ישראל עוקבת אחר התפתחויות גלובליות בתחום הצוללות הקונבנציונליות בשל הסתמכותה האסטרטגית על ציי ה״דולפין״ וה״דקר״."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial"
+      },
+      {
+       "t": "Naval News (X)",
+       "u": "https://x.com/navalnewscom/status/2137121238459818240"
+      }
+     ],
+     "best_src": {
+      "t": "Naval News",
+      "u": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial"
+     },
+     "photo_src": "img/2026-12-27-1400/D1.jpg",
+     "score": 201.2
+    },
+    {
+     "uid": "2026-12-29-1400:B1",
+     "edition": "2026-12-29-1400",
+     "id": "B1",
+     "date": "2026-12-29",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Shield AI Hivemind Autonomy Executes First Autonomous AIM-120 Missile Launch from Fury CCA",
+      "he": "מערכת האוטונומיה Hivemind של Shield AI ביצעה שיגור אוטונומי ראשון של טיל AIM-120 מכטב״ם ליווי קרבי מדגם Fury"
+     },
+     "s": {
+      "en": "During Exercise Emerald Flag, a YFQ-44A Fury uncrewed wingman utilized Hivemind software to autonomously intercept and fire an AIM-120 missile at a target drone after authorization from a piloted F-15EX.",
+      "he": "במהלך תרגיל Emerald Flag, כטב״ם ליווי קרבי מדגם YFQ-44A Fury השתמש בתוכנת Hivemind כדי ליירט ולשגר באופן אוטונומי טיל AIM-120 לעבר מטרה, לאחר קבלת אישור מטייס F-15EX."
+     },
+     "why": {
+      "en": "Validates the 'human-on-the-loop' concept for CCAs, where pilots manage tactical decisions while autonomous systems execute complex flight and engagement tasks.",
+      "he": "מתקף את קונספט ה-'human-on-the-loop' עבור כטב״מי ליווי קרבי, שבו טייסים מנהלים החלטות טקטיות בעוד מערכות אוטונומיות מבצעות משימות טיסה ותקיפה מורכבות."
+     },
+     "israel": {
+      "en": "Directly relevant to IAF's future force structure planning regarding uncrewed wingmen and autonomous air-to-air capabilities.",
+      "he": "רלוונטי ישירות לתכנון בניין הכוח העתידי של חיל האוויר הישראלי בנוגע לכטב״מי ליווי קרבי ויכולות אוויר-אוויר אוטונומיות."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/industry/the-first-test-of-its-kind-for-an-unmanned-wingman-fury-fired-an-aim-120"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing"
+      }
+     ],
+     "best_src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing"
+     },
+     "photo_src": "img/2026-12-29-1400/B1.jpg",
+     "score": 201.2
+    },
+    {
+     "uid": "2026-12-25-1400:D2",
+     "edition": "2026-12-25-1400",
+     "id": "D2",
+     "date": "2026-12-25",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "DRDO Completes Deep-Dive Trials of Indigenous High-Endurance Autonomous Underwater Vehicle",
+      "he": "ה-DRDO השלים ניסויי צלילה עמוקה ברכב תת-מימי אוטונומי לשהייה ארוכה מפיתוח מקומי"
+     },
+     "s": {
+      "en": "India's DRDO concluded three-day deep-sea trials of the HEAUV in the Arabian Sea, validating autonomous navigation and indigenous sonar systems.",
+      "he": "ארגון ה-DRDO ההודי סיכם שלושה ימי ניסויים בים הערבי עבור הרכב התת-מימי האוטונומי (HEAUV), במהלכם הוכחו יכולות ניווט אוטונומי ומערכות סונאר מקומיות."
+     },
+     "why": {
+      "en": "This milestone advances India's indigenous underwater surveillance and oceanographic mission capabilities, reducing reliance on foreign autonomous maritime technology.",
+      "he": "אבן דרך זו מקדמת את יכולות המעקב התת-מימי והמשימות האוקיינוגרפיות העצמאיות של הודו, תוך צמצום התלות בטכנולוגיה ימית אוטונומית זרה."
+     },
+     "israel": {
+      "en": "As Israel is a key strategic partner for India in naval electronics and sensors, the development of indigenous Indian UUVs may create opportunities for integrating Israeli mission payloads or represent future competition in the global autonomous systems market.",
+      "he": "מכיוון שישראל היא שותפה אסטרטגית מרכזית של הודו באלקטרוניקה וחיישנים ימיים, פיתוח כלי שיט תת-מימיים בלתי מאוישים הודיים עשוי לייצר הזדמנויות לשילוב מערכות משימה ישראליות או להוות תחרות עתידית בשוק המערכות האוטונומיות העולמי."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle"
+      },
+      {
+       "t": "Livefist",
+       "u": "https://x.com/livefist/status/2136373490181890055"
+      }
+     ],
+     "best_src": {
+      "t": "Bharat Shakti",
+      "u": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle"
+     },
+     "photo_src": "img/2026-12-25-1400/D2.jpg",
+     "score": 199.2
+    },
+    {
+     "uid": "2026-12-29-1000:D1",
+     "edition": "2026-12-29-1000",
+     "id": "D1",
+     "date": "2026-12-29",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "India’s Mazagon Dock to Launch First Two Indigenous Fast Patrol Vessels Under $100M Program",
+      "he": "מספנת מזאגון דוק ההודית נערכת להשקת שתי ספינות סיור מהירות (FPV) ראשונות במסגרת פרויקט של 100 מיליון דולר"
+     },
+     "s": {
+      "en": "Mazagon Dock Shipbuilders Limited (MDL) has readied the first two of 14 Fast Patrol Vessels (FPVs) for the Indian Coast Guard. The ₹1,070.47-crore program features vessels with waterjet propulsion and AI-based predictive maintenance systems.",
+      "he": "מספנת מזאגון דוק (MDL) השלימה את בנייתן של שתי הספינות הראשונות מתוך 14 ספינות סיור מהירות (FPV) עבור משמר החופים ההודי. הפרויקט, שערכו כ-1,070.47 קרוֹר רופי, כולל כלי שיט עם הנעת סילון מים ומערכות תחזוקה חזויות מבוססות בינה מלאכותית."
+     },
+     "why": {
+      "en": "The FPV program enhances India's maritime security infrastructure, focusing on coastal surveillance, anti-smuggling, and search and rescue, while advancing domestic naval manufacturing capabilities through high indigenous content requirements.",
+      "he": "תוכנית ה-FPV מחזקת את תשתית הביטחון הימי של הודו, תוך התמקדות בסיור חופי, מניעת הברחות וחיפוש והצלה, במקביל לקידום יכולות הייצור הימי המקומי."
+     },
+     "israel": {
+      "en": "The integration of multipurpose drones and AI-based predictive maintenance on these vessels reflects broader technological trends where Indian shipyards frequently collaborate with Israeli defense firms for sensors, autonomy, and data analytics.",
+      "he": "שילוב כטב״מים רב-תכליתיים ותחזוקה חזויה מבוססת בינה מלאכותית בספינות אלו משקף מגמות טכנולוגיות רחבות שבהן מספנות הודיות משתפות פעולה לעיתים קרובות עם חברות ביטחוניות ישראליות בתחומי החישה, האוטונומיה וניתוח הנתונים."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42623"
+      }
+     ],
+     "best_src": {
+      "t": "Defense Mirror",
+      "u": "https://www.defensemirror.com/news/42623"
+     },
+     "photo_src": "img/2026-12-29-1000/D1.jpg",
+     "score": 194.7
+    },
+    {
+     "uid": "2026-12-26-1000:B2",
+     "edition": "2026-12-26-1000",
+     "id": "B2",
+     "date": "2026-12-26",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "India-France Rafale Deal Nears Finalization with 96-Unit Hyderabad Assembly Line",
+      "he": "עסקת הרפאל בין הודו לצרפת לקראת סיכום: קו ייצור ל-96 מטוסים יוקם בהיידראבאד"
+     },
+     "s": {
+      "en": "India and France are finalizing a deal for 96 Rafale fighters to be manufactured domestically in Hyderabad under the 'Make in India' initiative.",
+      "he": "הודו וצרפת נמצאות בשלבי סיכום סופיים של עסקת 96 מטוסי קרב מסוג רפאל, שייוצרו בהודו (בהיידראבאד) במסגרת יוזמת 'Make in India'."
+     },
+     "why": {
+      "en": "This deal cements France as India's primary strategic aerospace partner and significantly reduces India's reliance on Russian aviation technology.",
+      "he": "עסקה זו מקבעת את מעמדה של צרפת כשותפה האסטרטגית המרכזית של הודו בתחום התעופה והחלל, ומפחיתה משמעותית את התלות ההודית בטכנולוגיה תעופתית רוסית."
+     },
+     "israel": {
+      "en": "Israeli defense firms (Elbit, Rafael) often provide sub-systems (EW, pods, missiles) for Indian Rafales; a local production line increases integration opportunities.",
+      "he": "חברות ביטחוניות ישראליות (אלביט, רפאל) מספקות לעיתים קרובות תתי-מערכות (לוחמה אלקטרונית, פודים, טילים) למטוסי הרפאל ההודיים; קו ייצור מקומי מגדיל את הזדמנויות השילוב."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html"
+      },
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/28/india-114-rafale-order-march-2027"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/french-dassault-team-to-return-in.html"
+      }
+     ],
+     "best_src": {
+      "t": "Indian Defence News",
+      "u": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html"
+     },
+     "photo_src": "img/2026-12-26-1000/B2.jpg",
+     "score": 191.7
+    },
+    {
+     "uid": "2026-12-26-1800:C1",
+     "edition": "2026-12-26-1800",
+     "id": "C1",
+     "date": "2026-12-26",
+     "domain": "strike",
+     "priority": "high",
+     "country": "TR",
+     "countryHe": "טורקיה",
+     "h": {
+      "en": "Baykar AKINCI UCAV Successfully Tests ŞAHİN-SOM-B1 Cruise Missile",
+      "he": "כטב״ם ה-AKINCI הטורקי השלים ניסוי ירי מוצלח בטיל השיוט ŞAHİN-SOM-B1"
+     },
+     "s": {
+      "en": "Turkey's AKINCI unmanned combat aerial vehicle achieved a direct hit during its first firing test of the indigenous ŞAHİN-SOM-B1 cruise missile at the Karapınar range.",
+      "he": "כטב״ם התקיפה (UCAV) מסוג AKINCI מתוצרת Baykar רשם פגיעה ישירה בניסוי ירי ראשון של טיל השיוט המקומי ŞAHİN-SOM-B1 בשדה הניסויים קאראפינאר."
+     },
+     "why": {
+      "en": "This test validates the maturity of Turkey's indigenous cruise missile technology for unmanned platforms, significantly increasing the strategic reach and lethality of its drone fleet against high-value, defended targets.",
+      "he": "הניסוי מתקף את הבשלות של טכנולוגיית טילי השיוט המקומית של טורקיה עבור פלטפורמות בלתי מאוישות, מה שמעלה משמעותית את הטווח האסטרטגי ואת קטלניות צי הכטב״מים שלה מול מטרות איכות מוגנות."
+     },
+     "israel": {
+      "en": "The proliferation of long-range cruise missile capabilities on UCAVs in the region, particularly from Turkey, represents a shift in the aerial threat landscape that Israeli defense systems (such as Iron Dome and David's Sling) must account for in regional escalation scenarios.",
+      "he": "תפוצת יכולות של טילי שיוט ארוכי טווח על כטב״מי תקיפה באזור, ובמיוחד מתוצרת טורקיה, מייצגת שינוי במפת האיומים האווירית שמערכות ההגנה הישראליות (כמו כיפת ברזל וקלע דוד) נדרשות לתת להן מענה בתרחישי הסלמה אזוריים."
+     },
+     "src": [
+      {
+       "t": "Baykar Technologies",
+       "u": "https://baykartech.com/en/press/akinci-scores-a-direct-hit-with-the-sahin-som-b1-cruise-missile"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42627"
+      }
+     ],
+     "best_src": {
+      "t": "Baykar Technologies",
+      "u": "https://baykartech.com/en/press/akinci-scores-a-direct-hit-with-the-sahin-som-b1-cruise-missile"
+     },
+     "photo_src": "img/2026-12-26-1800/C1.jpg",
+     "score": 189.6
+    },
+    {
+     "uid": "2026-12-29-1400:B2",
+     "edition": "2026-12-29-1400",
+     "id": "B2",
+     "date": "2026-12-29",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Germany Approves Record 20.7B EUR in Arms Exports; Israel Ranks 6th with 976M EUR",
+      "he": "גרמניה אישרה שיא של 20.7 מיליארד אירו בייצוא ביטחוני; ישראל מדורגת במקום ה-6 עם 976 מיליון אירו"
+     },
+     "s": {
+      "en": "Germany's 2026 arms export approvals jumped 55% to an all-time high, with Israel receiving 976 million EUR in licenses, primarily for naval and joint industrial projects.",
+      "he": "אישורי הייצוא הביטחוני של גרמניה לשנת 2026 זינקו ב-55% לשיא כל הזמנים, כאשר ישראל קיבלה רישיונות בשווי 976 מיליון אירו, בעיקר עבור פרויקטים ימיים ושיתופי פעולה תעשייתיים."
+     },
+     "why": {
+      "en": "Reflects Germany's shift toward a more robust defense export policy ('Zeitenwende') and the restoration of strategic defense ties with Israel.",
+      "he": "משקף את השינוי במדיניות הייצוא הביטחוני של גרמניה (Zeitenwende) ואת שיקום הקשרים הביטחוניים האסטרטגיים עם ישראל."
+     },
+     "israel": {
+      "en": "Significant increase in procurement approvals from Germany, supporting major naval and industrial programs.",
+      "he": "עלייה משמעותית באישורי הרכש מגרמניה, התומכת בתוכניות ימיות ותעשייתיות מרכזיות."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals"
+     },
+     "photo_src": "img/2026-12-29-1400/B2.jpg",
+     "score": 188.7
+    },
+    {
+     "uid": "2026-12-28-0600:D1",
+     "edition": "2026-12-28-0600",
+     "id": "D1",
+     "date": "2026-12-28",
+     "domain": "naval",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "h": {
+      "en": "U.S. Navy Submarine Programs Face Production Delays and Cost Overruns",
+      "he": "תוכניות הצוללות של הצי האמריקאי מתמודדות עם עיכובים בייצור וחריגות תקציביות"
+     },
+     "s": {
+      "en": "A GAO report indicates the U.S. Navy is producing Virginia-class submarines at half the required rate, with Columbia-class boats delayed by at least 18 months. The total program cost is projected to exceed 276 billion USD.",
+      "he": "דו״ח ה-GAO מצביע על כך שהצי האמריקאי מייצר צוללות מסדרת וירג'יניה בחצי מהקצב הנדרש, בעוד צוללות מסדרת קולומביה מתעכבות ב-18 חודשים לפחות. עלות התוכנית הכוללת צפויה לעלות על 276 מיליארד דולר."
+     },
+     "why": {
+      "en": "Critical impact on U.S. nuclear deterrence and maritime power projection capabilities.",
+      "he": "השפעה קריטית על ההרתעה הגרעינית של ארה״ב ויכולות הקרנת הכוח הימי."
+     },
+     "israel": {
+      "en": "Highlights industrial base challenges relevant to global naval procurement and maintenance strategies.",
+      "he": "מדגיש את האתגרים בבסיס התעשייתי הרלוונטיים לאסטרטגיות רכש ותחזוקה ימיות גלובליות."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-falls-behind-on-submarines-virginia-at-half-target-rate-columbia-at-least-18-months-late-gao-says"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/u-s-navy-falls-behind-on-submarines-virginia-at-half-target-rate-columbia-at-least-18-months-late-gao-says"
+     },
+     "photo_src": "img/2026-12-28-0600/D1.jpg",
+     "score": 187.7
+    },
+    {
+     "uid": "2026-12-31-0600:D2",
+     "edition": "2026-12-31-0600",
+     "id": "D2",
+     "date": "2026-12-31",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "US and Indian Navies Sign 10-Year Submarine Rescue Agreement for Indo-Pacific Interoperability",
+      "he": "צי ארה״ב והצי ההודי חתמו על הסכם 10-שנתי לתמיכה והצלת צוללות לחיזוק השילוב התת-ימי"
+     },
+     "s": {
+      "en": "The Indian Navy and US Navy executed a 10-year bilateral Memorandum of Arrangement on Mutual Submarine Rescue Support to standardize operational protocols and rescue system integration. The agreement ensures direct interfacing between US and Indian Deep Submergence Rescue Vehicles (DSRVs) and submarines without technical configuration delays during deep-sea emergencies.",
+      "he": "הצי ההודי וצי ארה״ב חתמו בוושינגטון על מזכר הבנות דו-צדדי ל-10 שנים לתמיכה והצלה הדדית של צוללות, במטרה לתקנן פרוטוקולים מבצעיים ושילוב מערכות חילוץ. ההסכם מבטיח חיבור טכני ישיר בין רכבי חילוץ בצלילה עמוקה (DSRV) לבין צוללות של שתי המדינות ללא עיכובי התאמה במקרי חירום."
+     },
+     "why": {
+      "en": "Deepens Indo-US naval integration in the Indo-Pacific undersea theater, eliminating operational bottlenecks during critical submarine search-and-rescue events and laying groundwork for joint undersea domain awareness.",
+      "he": "מעמיק את האינטגרציה הימית בין ארה״ב להודו בזירה התת-ימית במרחב ההודו-פסיפי, מסיר חסמים מבצעיים באירועי חילוץ צוללות קריטיים ומניח תשתית למודעות מרחבית תת-ימית משותפת."
+     },
+     "israel": {
+      "en": "Demonstrates the expanding technical standardization of Western deep-sea submarine rescue architectures, relevant to the Israeli Navy Dolphin-class submarine fleet which relies on NATO-standardized rescue docking interfaces.",
+      "he": "מדגים את הרחבת הסטנדרטיזציה הטכנית של ארכיטקטורות חילוץ צוללות מערביות, הרלוונטית לשייטת הצוללות של חיל הים (סדרת דולפין) המסתמכת על ממשקי עגינה וחילוץ בתקני נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/india-usa-sign-ten-year-submarine-rescue-support-arrangement"
+      }
+     ],
+     "best_src": {
+      "t": "Asian Military Review",
+      "u": "https://www.asianmilitaryreview.com/2026/12/india-usa-sign-ten-year-submarine-rescue-support-arrangement"
+     },
+     "photo_src": "img/2026-12-31-0600/D2.jpg",
+     "score": 185.7
+    },
+    {
+     "uid": "2026-12-26-1800:B1",
+     "edition": "2026-12-26-1800",
+     "id": "B1",
+     "date": "2026-12-26",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "IAI Competes with Turkey's Baykar for Bulgarian Drone Contract",
+      "he": "התעשייה האווירית מתחרה מול בייקאר הטורקית על עסקת כטב״מים בבולגריה"
+     },
+     "s": {
+      "en": "Israel Aerospace Industries (IAI) is positioning its Heron MK 2 against Turkish Baykar platforms for a strategic Bulgarian defense tender.",
+      "he": "התעשייה האווירית (תע״א) מציעה את ה-Heron MK 2 במכרז אסטרטגי של משרד הביטחון הבולגרי, מול תחרות עזה מצד חברת בייקאר הטורקית."
+     },
+     "why": {
+      "en": "The competition highlights the intensifying rivalry between Israeli and Turkish defense industries in the European UAV market, particularly as NATO members seek to modernize ISR capabilities.",
+      "he": "התחרות מדגישה את היריבות הגוברת בין התעשיות הביטחוניות של ישראל וטורקיה בשוק הכטב״מים האירופי, במיוחד על רקע מאמצי מדינות נאט״ו למודרניזציה של יכולות האיסוף והתקיפה (ISR)."
+     },
+     "israel": {
+      "en": "IAI is a primary Israeli state-owned defense firm; securing this contract would bolster Israel's defense exports to NATO's eastern flank.",
+      "he": "התעשייה האווירית היא חברה ממשלתית מרכזית; זכייה בחוזה זה תחזק את הייצוא הביטחוני הישראלי לאגף המזרחי של נאט״ו."
+     },
+     "src": [
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77916/israel-tuerkei-bulgarien-drohnen"
+      }
+     ],
+     "best_src": {
+      "t": "ESUT",
+      "u": "https://esut.de/2026/12/meldungen/77916/israel-tuerkei-bulgarien-drohnen"
+     },
+     "photo_src": "img/2026-12-26-1800/B1.jpg",
+     "score": 142.7
+    },
+    {
+     "uid": "2026-12-26-1400:A1",
+     "edition": "2026-12-26-1400",
+     "id": "A1",
+     "date": "2026-12-26",
+     "domain": "air",
+     "priority": "standard",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "DRDO Initiates Industry Partnership for BHEDAK High Power Microwave C-UAS System",
+      "he": "ה-DRDO ההודי מחפש שותפים תעשייתיים למערכת BHEDAK - נשק מיקרוגל להגנה נגד כטב״מים"
+     },
+     "s": {
+      "en": "The Microwave Tube Research and Development Centre (MTRDC) issued an EOI for a development-cum-production partner for the BHEDAK 'smart' microwave weapon.",
+      "he": "מרכז MTRDC של ה-DRDO פרסם בקשה להבעת עניין (EOI) לשותף פיתוח וייצור עבור BHEDAK, נשק מיקרוגל 'חכם' לנטרול אלקטרוני של כטב״מים."
+     },
+     "why": {
+      "en": "Represents India's shift toward directed energy weapons (DEW) as a cost-effective solution for the high-volume threat of drone swarms, reducing reliance on expensive kinetic interceptors.",
+      "he": "מהלך זה מייצג את המעבר של הודו לעבר נשק אנרגיה מכוונת (DEW) כפתרון חסכוני לאיום נחילי הכטב״מים, תוך הפחתת התלות במיירטים קינטיים יקרים."
+     },
+     "israel": {
+      "en": "Directly parallels Israeli HPM developments like Rafael's Scorpius and IAI's electronic warfare suites; indicates a growing global market for non-kinetic C-UAS solutions where Israel holds a technological lead.",
+      "he": "הפיתוח מקביל ישירות למיזמי HPM ישראליים כמו מערכת Scorpius של רפאל וחליפות הלוחמה האלקטרונית של התעשייה האווירית; הדבר מעיד על שוק עולמי צומח לפתרונות הגנה נגד כטב״מים לא-קינטיים, תחום שבו לישראל יש יתרון טכנולוגי."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon"
+      }
+     ],
+     "best_src": {
+      "t": "IDRW",
+      "u": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon"
+     },
+     "photo_src": "img/2026-12-26-1400/A1.jpg",
+     "score": 169.7
+    },
+    {
+     "uid": "2026-12-31-1800:D1",
+     "edition": "2026-12-31-1800",
+     "id": "D1",
+     "date": "2026-12-31",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "PA",
+     "countryHe": "פנמה",
+     "h": {
+      "en": "Car Carrier 'YT Victory' Set Ablaze by Projectile off Fujairah",
+      "he": "אוניית הובלת הרכבים YT Victory נפגעה מחימוש והוצתה מול חופי פוג'יירה"
+     },
+     "s": {
+      "en": "The Panama-flagged vehicle carrier YT Victory was struck by an unidentified projectile 5 nautical miles east of Fujairah, UAE, resulting in a hull breach and a significant fire. The attack, occurring on December 30, is part of a surge in regional maritime strikes, with 49 vessels reportedly targeted by Iranian forces in December 2026 alone.",
+      "he": "אוניית הובלת הרכבים YT Victory, הנושאת דגל פנמה, נפגעה מחימוש לא מזוהה כ-5 מיילים ימיים מזרחית לפוג'יירה, איחוד האמירויות. התקיפה, שהתרחשה ב-30 בדצמבר, גרמה לפריצה בגוף האונייה ולשריפה משמעותית; זהו כלי השיט ה-49 שדווח כי הותקף על ידי כוחות איראניים במהלך חודש דצמבר 2026 בלבד."
+     },
+     "why": {
+      "en": "The attack underscores the persistent threat to commercial shipping outside the Strait of Hormuz, specifically targeting non-tanker vessels which were previously less frequent targets. It highlights the failure of regional de-escalation efforts as maritime interdictions reach record monthly highs.",
+      "he": "התקיפה מדגישה את האיום המתמשך על הספנות המסחרית מחוץ למצרי הורמוז, תוך התמקדות בכלי שיט שאינם מכליות, שהיו בעבר מטרות פחות שכיחות. האירוע מבליט את כישלון מאמצי ההרגעה האזוריים, בעוד מספר התקיפות הימיות מגיע לשיא חודשי חדש."
+     },
+     "israel": {
+      "en": "Directly impacts regional maritime insurance and security for trade routes utilized by Israeli-linked entities, especially given Fujairah's role as a strategic hub for bypassing the Strait of Hormuz.",
+      "he": "האירוע משפיע ישירות על מחירי הביטוח הימי ועל הביטחון בנתיבי הסחר המשמשים גופים הקשורים לישראל, במיוחד לאור תפקידה של פוג'יירה כצומת אסטרטגי לעקיפת מצרי הורמוז."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah"
+     },
+     "photo_src": "img/2026-12-31-1800/D1.jpg",
+     "score": 91.7
+    },
+    {
+     "uid": "2026-12-26-2200:C1",
+     "edition": "2026-12-26-2200",
+     "id": "C1",
+     "date": "2026-12-26",
+     "domain": "strike",
+     "priority": "high",
+     "country": "RU",
+     "countryHe": "רוסיה",
+     "h": {
+      "en": "Russia Deploys North Korean KN-23 Ballistic Missiles in Mass Infrastructure Strike on Ukraine",
+      "he": "רוסיה משגרת טילים בליסטיים מתוצרת צפון קוריאה מסוג KN-23 במתקפה נרחבת על תשתיות באוקראינה"
+     },
+     "s": {
+      "en": "Russian forces launched a large-scale strike against Ukrainian energy, water, and logistics infrastructure using 11 ballistic missiles, including North Korean KN-23 systems. The strikes damaged power generation facilities, grid transmission infrastructure, and a key water pumping station supplying Kyiv.",
+      "he": "כוחות רוסיים שיגרו מתקפה נרחבת שפגעה בתשתיות אנרגיה, מים ולוגיסטיקה באוקראינה תוך שימוש ב-11 טילים בליסטיים, בהם טילים מתוצרת צפון קוריאה מדגם KN-23. התקיפות גרמו לנזק כבד לתחנות כוח, למערכת הולכת החשמל ולתחנת שאיבת מים המשרתת את קייב."
+     },
+     "why": {
+      "en": "Demonstrates the deep operational integration of North Korean ballistic missile supplies into Russian long-range strike operations, sustaining Moscow's offensive capacity despite Western sanctions.",
+      "he": "משקף את השילוב המבצעי העמוק של טילים בליסטיים מצפון קוריאה במערך התקיפה לטווח רחוק של רוסיה, המסייע לשימור קיבולת ההתקפה של מוסקבה חרף הסנקציות המערביות."
+     },
+     "israel": {
+      "en": "Provides operational performance data on North Korean tactical ballistic missiles (KN-23) in dense air defense environments, offering relevant intelligence for Israeli ballistic missile defense strategy.",
+      "he": "מספק נתונים מבצעיים על ביצועי טילים בליסטיים טקטיים מצפון קוריאה (KN-23) בסביבת הגנה אווירית צפופה, ומספק מודיעין רלוונטי לאסטרטגיית ההגנה מפני טילים של ישראל."
+     },
+     "src": [
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/russia-strikes-ukraines-energy-facilities-with-north-korean-made-ballistic-missiles"
+      },
+      {
+       "t": "Fabian Hinz (X)",
+       "u": "https://x.com/Fab_Hinz/status/2136888692094509360"
+      }
+     ],
+     "best_src": {
+      "t": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/russia-strikes-ukraines-energy-facilities-with-north-korean-made-ballistic-missiles"
+     },
+     "photo_src": "img/2026-12-26-2200/C1.jpg",
+     "score": 107.2
+    },
+    {
+     "uid": "2026-12-26-0600:A1",
+     "edition": "2026-12-26-0600",
+     "id": "A1",
+     "date": "2026-12-26",
+     "domain": "air",
+     "priority": "high",
+     "country": "CN",
+     "countryHe": "סין",
+     "h": {
+      "en": "China Advances Gallium Oxide (Ga2O3) AESA Radar Research to Counter Stealth Platforms",
+      "he": "סין מקדמת מחקר במכ״מי AESA מבוססי תחמוצת גליום (Ga2O3) להתמודדות עם פלטפורמות חמקניות"
+     },
+     "s": {
+      "en": "Chinese defense researchers are exploring Gallium Oxide (Ga2O3) as a successor to Gallium Nitride (GaN) for AESA radars, promising higher power density and superior heat dissipation. This technological leap aims to extend detection ranges against 5th-generation stealth aircraft like the F-35.",
+      "he": "חוקרים ביטחוניים בסין בוחנים את השימוש בתחמוצת גליום (Ga2O3) כיורש לגליום ניטריד (GaN) עבור מכ״מי AESA, מה שמבטיח צפיפות הספק גבוהה יותר ופיזור חום עדיף. קפיצה טכנולוגית זו נועדה להגדיל את טווחי הגילוי נגד מטוסים חמקנים מהדור החמישי כדוגמת ה-F-35."
+     },
+     "why": {
+      "en": "If successfully weaponized, Ga2O3 radars could erode the tactical advantage of Western stealth fighters by pushing detection envelopes beyond current engagement ranges.",
+      "he": "אם תהפוך למבצעית, טכנולוגיית מכ״ם ה-Ga2O3 עלולה לשחוק את היתרון הטקטי של מטוסי קרב חמקנים מערביים על ידי הרחבת מעטפת הגילוי מעבר לטווחים הנוכחיים."
+     },
+     "israel": {
+      "en": "Israel is a global leader in GaN-based AESA technology (ELM-2084, etc.); Chinese breakthroughs in Ga2O3 represent a direct peer-competitor challenge to Israeli radar dominance.",
+      "he": "ישראל היא מובילה עולמית בטכנולוגיית AESA מבוססת GaN (מכ״ם ELM-2084 וכו׳); פריצות דרך סיניות ב-Ga2O3 מהוות אתגר תחרותי ישיר לדומיננטיות הישראלית בתחום המכ״ם."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/25/china-gallium-oxide-aesa-radars-f35"
+      }
+     ],
+     "best_src": {
+      "t": "Meta-Defense EN",
+      "u": "https://meta-defense.fr/en/2026/12/25/china-gallium-oxide-aesa-radars-f35"
+     },
+     "photo_src": "img/2026-12-26-0600/A1.jpg",
+     "score": 177.7
+    },
+    {
+     "uid": "2026-12-31-0600:B1",
+     "edition": "2026-12-31-0600",
+     "id": "B1",
+     "date": "2026-12-31",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "CN",
+     "countryHe": "סין",
+     "h": {
+      "en": "Pentagon Report Confirms China Developing Sixth-Generation Naval Fighter",
+      "he": "דו״ח הפנטגון מאשר: סין מפתחת מטוס קרב ימי מדור שישי"
+     },
+     "s": {
+      "en": "The Pentagon's 2026 China Military Power Report confirms the PLA Navy is evaluating a naval variant of a sixth-generation fighter. At least one prototype features a three-engine configuration for enhanced range and speed.",
+      "he": "דו״ח העוצמה הצבאית של סין לשנת 2026 של הפנטגון מאשר כי הצי הסיני בוחן גרסה ימית למטוס קרב מדור שישי. לפחות אב-טיפוס אחד כולל תצורה של שלושה מנועים לשיפור הטווח והמהירות."
+     },
+     "why": {
+      "en": "Represents a significant leap in Chinese naval power projection and carrier-based air superiority capabilities.",
+      "he": "הפיתוח מהווה קפיצת מדרגה משמעותית ביכולות הקרנת הכוח הימי של סין ובעליונות האווירית מנושאות מטוסים."
+     },
+     "israel": {
+      "en": "Strategic monitoring of Chinese aerospace advancements impacting global military balance.",
+      "he": "ניטור אסטרטגי של התקדמות טכנולוגית אווירית סינית המשפיעה על מאזן הכוחות העולמי."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+      },
+      {
+       "t": "DefenseScoop",
+       "u": "https://defensescoop.com/2026/12/30/2026-china-military-power-report"
+      }
+     ],
+     "best_src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+     },
+     "photo_src": "img/2026-12-31-0600/B1.jpg",
+     "score": 134.2
+    },
+    {
+     "uid": "2026-12-26-1000:B1",
+     "edition": "2026-12-26-1000",
+     "id": "B1",
+     "date": "2026-12-26",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "Israel Accelerates Expansion of Military Space Capabilities Following Conflict with Iran",
+      "he": "ישראל מאיצה את הרחבת יכולות החלל הצבאיות בעקבות העימות עם איראן"
+     },
+     "s": {
+      "en": "The Israeli Ministry of Defense is prioritizing the expansion of orbital reconnaissance and defense systems to counter evolving long-range threats identified during the recent war.",
+      "he": "משרד הביטחון מתעדף את הרחבת מערכות הסיור וההגנה המסלוליות כדי להתמודד עם איומים ארוכי-טווח שזוהו במהלך המלחמה האחרונה."
+     },
+     "why": {
+      "en": "The move signals Israel's transition toward a multi-domain defense strategy where space is treated as a primary operational theater for early warning and strategic depth.",
+      "he": "המהלך מסמן את המעבר של ישראל לאסטרטגיית הגנה רב-ממדית, שבה החלל נתפס כזירה מבצעית מרכזית להתרעה מוקדמת ולעומק אסטרטגי."
+     },
+     "israel": {
+      "en": "Directly involves IAI and other Israeli space tech firms in developing next-generation Ofek and Arrow-integrated space assets.",
+      "he": "המהלך מערב ישירות את התעשייה האווירית וחברות טכנולוגיית חלל ישראליות אחרות בפיתוח הדור הבא של לווייני 'אופק' ונכסי חלל משולבי 'חץ'."
+     },
+     "src": [
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77913/israel-ruestet-fuer-krieg-weltraum"
+      }
+     ],
+     "best_src": {
+      "t": "ESUT",
+      "u": "https://esut.de/2026/12/meldungen/77913/israel-ruestet-fuer-krieg-weltraum"
+     },
+     "photo_src": "img/2026-12-26-1000/B1.jpg",
+     "score": 111.7
+    },
+    {
+     "uid": "2026-12-26-1000:C2",
+     "edition": "2026-12-26-1000",
+     "id": "C2",
+     "date": "2026-12-26",
+     "domain": "strike",
+     "priority": "high",
+     "country": "IL",
+     "countryHe": "ישראל",
+     "h": {
+      "en": "Israeli Defense Minister Requests Probe into Netanyahu's Last-Minute Iran Strike Order",
+      "he": "שר הביטחון ליברמן דורש חקירה פלילית נגד נתניהו בשל פקודה לתקיפה באיראן ערב חילופי הממשלה"
+     },
+     "s": {
+      "en": "Defense Minister Liberman alleges former PM Netanyahu ordered a strike on Iran within 72 hours on Dec 9, bypassing the security cabinet. The military reportedly refused the order, citing a lack of diplomatic and operational readiness.",
+      "he": "שר הביטחון ליברמן טוען כי רה״מ לשעבר נתניהו הורה ב-9 בדצמבר להיערך לתקיפה באיראן בתוך 72 שעות, ללא אישור הקבינט. הצבא סירב לפקודה בטענה לחוסר מוכנות מדינית ומבצעית."
+     },
+     "why": {
+      "en": "Highlights a major internal conflict regarding the legal authority to initiate high-stakes regional conflict and the military's role in vetting political directives for operational feasibility.",
+      "he": "הפרשה מדגישה עימות פנימי חריף בנוגע לסמכות החוקית לפתיחה בעימות אזורי בעל סיכון גבוה, ותפקיד הצבא בבחינת היתכנות מבצעית של הנחיות הדרג המדיני."
+     },
+     "israel": {
+      "en": "Directly concerns the highest levels of Israeli national security decision-making and the operational readiness of the IDF for long-range strike missions.",
+      "he": "הנושא נוגע ישירות לדרגים הגבוהים ביותר של קבלת החלטות בביטחון הלאומי של ישראל ולמוכנות המבצעית של צה״ל למשימות תקיפה ארוכות טווח."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/25/israels-defense-minister-seeks-criminal-probe-of-netanyahus-iran-strike-order"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/25/israels-defense-minister-seeks-criminal-probe-of-netanyahus-iran-strike-order"
+     },
+     "photo_src": "img/2026-12-26-1000/C2.jpg",
+     "score": 7.7
+    },
+    {
+     "uid": "2026-12-30-1400:C1",
+     "edition": "2026-12-30-1400",
+     "id": "C1",
+     "date": "2026-12-30",
+     "domain": "strike",
+     "priority": "standard",
+     "country": "KP",
+     "countryHe": "צפון קוריאה",
+     "h": {
+      "en": "North Korea to Deploy New Mobile ICBM Units in January 2027",
+      "he": "צפון קוריאה תכניס יחידות טילים בליסטיים בין-יבשתיים (ICBM) ניידים לשירות מבצעי בינואר 2027"
+     },
+     "s": {
+      "en": "Leader Kim Jong Un announced that two newly organized strategic missile units will place mobile ICBMs on combat duty starting next month.",
+      "he": "המנהיג קים ג'ונג און הודיע כי שתי יחידות טילים אסטרטגיות חדשות יציבו טילים בליסטיים בין-יבשתיים ניידים בכוננות מבצעית החל מינואר 2027."
+     },
+     "why": {
+      "en": "Signifies a material increase in North Korea's operational nuclear-capable missile inventory and a shift toward higher readiness for mobile strategic assets.",
+      "he": "המהלך מעיד על גידול משמעותי במלאי המבצעי של טילים בעלי יכולת גרעינית בצפון קוריאה ומעבר למוכנות גבוהה יותר של נכסים אסטרטגיים ניידים."
+     },
+     "israel": {
+      "en": "North Korean missile advancements often correlate with technology transfers to Iran, impacting the long-range threat landscape for Israel.",
+      "he": "התקדמות בטכנולוגיית הטילים של צפון קוריאה קשורה לעיתים קרובות להעברות טכנולוגיה לאיראן, מה שמשפיע על איום הטילים ארוכי הטווח על ישראל."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat"
+     },
+     "photo_src": "img/2026-12-30-1400/C1.jpg",
+     "score": 49.7
+    },
+    {
+     "uid": "2026-12-30-1800:D1",
+     "edition": "2026-12-30-1800",
+     "id": "D1",
+     "date": "2026-12-30",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "US Navy Issues RFI for Silent Anvil Standoff ASW Glide Weapon",
+      "he": "הצי האמריקני פרסם בקשה לקבלת מידע (RFI) עבור Silent Anvil: חימוש גלישה מנגד ללוחמה נגד צוללות (ASW)"
+     },
+     "s": {
+      "en": "The US Navy is seeking industry input for the Silent Anvil (SAA-LT), a 250 lb-class air-launched standoff glide weapon designed for anti-submarine warfare (ASW) from manned and unmanned platforms.",
+      "he": "הצי האמריקני מבקש מהתעשייה מידע על ה-Silent Anvil (SAA-LT), חימוש גלישה מנגד בשיגור אווירי בקטגוריית 250 ליברות, המיועד ללוחמה נגד צוללות (ASW) מפלטפורמות מאוישות ובלתי מאוישות."
+     },
+     "why": {
+      "en": "This initiative reflects a strategic shift toward standoff ASW capabilities, reducing the vulnerability of maritime patrol assets while increasing the engagement envelope against modern, quiet submarine threats.",
+      "he": "יוזמה זו משקפת תפנית אסטרטגית לעבר יכולות ASW מנגד, המצמצמת את פגיעותם של מערכי הסיור הימי תוך הרחבת מעטפת התקיפה מול איומי צוללות מודרניות ושקטות."
+     },
+     "israel": {
+      "en": "The development of lightweight standoff ASW weapons is highly relevant to Israel's naval strategy, particularly for potential integration with Israeli-made UAS (like the Hermes 900) or maritime patrol assets facing regional subsurface threats in the Mediterranean and Red Seas.",
+      "he": "פיתוח חימוש ASW קל-משקל מנגד רלוונטי ביותר לאסטרטגיה הימית של ישראל, ובמיוחד לשילוב פוטנציאלי בכטב״מים מתוצרת ישראלית (כגון ה״הרמס 900״) או במטוסי סיור ימי המתמודדים עם איומים תת-מימיים אזוריים בים התיכון ובים סוף."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery"
+      },
+      {
+       "t": "navalnewscom",
+       "u": "https://x.com/navalnewscom/status/2138304524984918048"
+      }
+     ],
+     "best_src": {
+      "t": "Naval News",
+      "u": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery"
+     },
+     "photo_src": "img/2026-12-30-1800/D1.jpg",
+     "score": 183.2
+    },
+    {
+     "uid": "2026-12-29-1800:B1",
+     "edition": "2026-12-29-1800",
+     "id": "B1",
+     "date": "2026-12-29",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Lockheed Martin Awarded $100M for F-35 ODIN Modernization; US Urges Belgium to Buy 11 More Jets",
+      "he": "לוקהיד מרטין זכתה ב-100 מיליון דולר למודרניזציה של מערכת ה-ODIN; ארה״ב לוחצת על בלגיה לרכוש 11 מטוסים נוספים"
+     },
+     "s": {
+      "en": "Lockheed Martin received a USD 100 million contract to modernize the F-35's Operational Data Integrated Network (ODIN), while the U.S. Ambassador to Belgium urged the caretaker government to approve a multi-billion euro purchase of 11 additional F-35A fighters.",
+      "he": "לוקהיד מרטין קיבלה חוזה בשווי 100 מיליון דולר למודרניזציה של רשת הנתונים המבצעית המשולבת (ODIN) של ה-F-35, בעוד שגריר ארה״ב בבלגיה דוחק בממשלת המעבר לאשר רכישת 11 מטוסי F-35A נוספים במיליארדי אירו."
+     },
+     "why": {
+      "en": "Ensuring the reliability of the F-35's logistics backbone (ODIN) is critical for fleet readiness, while expanding the European F-35 user base strengthens NATO interoperability.",
+      "he": "הבטחת האמינות של עמוד השדרה הלוגיסטי של ה-F-35 (מערכת ה-ODIN) קריטית למוכנות הצי, בעוד שהרחבת בסיס המשתמשים האירופי ב-F-35 מחזקת את הקישוריות בנאט״ו."
+     },
+     "israel": {
+      "en": "As an F-35 operator, Israel benefits from ODIN software stability and the continued expansion of the global F-35 supply chain and user community.",
+      "he": "כמפעילת F-35, ישראל נהנית מהיציבות של תוכנת ה-ODIN ומהמשך ההתרחבות של שרשרת האספקה וקהילת המשתמשים העולמית במטוס."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-ambassador-urges-belgiums-government-to-purchase-new-batch-of-lockheed-martin-f-35-lightning-ii-fighters"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/u-s-ambassador-urges-belgiums-government-to-purchase-new-batch-of-lockheed-martin-f-35-lightning-ii-fighters"
+     },
+     "photo_src": "img/2026-12-29-1800/B1.jpg",
+     "score": 182.7
+    },
+    {
+     "uid": "2026-12-25-0600:A1",
+     "edition": "2026-12-25-0600",
+     "id": "A1",
+     "date": "2026-12-25",
+     "domain": "air",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "h": {
+      "en": "U.S. Navy Initiates DDG MOD 2.0 Refit on USS Pinckney Integrating AN/SPY-6(V)4 Radar and SEWIP Block III EW",
+      "he": "הצי האמריקני מתחיל בשדרוג DDG MOD 2.0 למשחתת USS Pinckney הכולל מכ״ם AN/SPY-6(V)4 ומערכת ל״ח SEWIP Block III"
+     },
+     "s": {
+      "en": "General Dynamics NASSCO has begun removing AN/SPY-1D radar arrays from Arleigh Burke-class destroyer USS Pinckney to install the active electronically scanned AN/SPY-6(V)4. The upgrade forms part of the U.S. Navy's Destroyer Modernization 2.0 program, coupling advanced radar sensing with the ship's previously fitted AN/SLQ-32(V)7 SEWIP Block III EW suite.",
+      "he": "מספנת General Dynamics NASSCO החלה בהסרת אנטנות המכ״ם מסוג AN/SPY-1D מהמשחתת USS Pinckney מסדרת ארלי ברק לצורך התקנת מכ״ם AN/SPY-6(V)4. השדרוג מבוצע במסגרת תוכנית DDG MOD 2.0 של הצי האמריקני וממזג בין יכולות הגילוי של המכ״ם החדש למערכת הלוחמה האלקטרונית AN/SLQ-32(V)7 SEWIP Block III שהותקנה בספינה."
+     },
+     "why": {
+      "en": "Establishes the operational template for upgrading Flight IIA Arleigh Burke destroyers with active electronically scanned array (AESA) radar technology and ultra-high-power directed-energy EW jammer capability to counter advanced cruise missiles and saturated drone threats.",
+      "he": "קובע את התקן המבצעי לשדרוג מקיף של משחתות מסדרת ארלי ברק (Flight IIA) באמצעות מכ״ם סריקה אלקטרונית פעילה (AESA) ויכולות חסימה אלקטרונית מתקדמות בהספק גבוה נגד טילי שיוט ונחילי כטב״מים."
+     },
+     "israel": {
+      "en": "Demonstrates the practical integration of combined AESA radar and high-power digital EW attack suites on surface combatants, an operational concept closely evaluated by the Israeli Navy for Reshef-class and Sa'ar 6 corvette suite evolutions.",
+      "he": "מדגים שילוב מבצעי של מכ״ם AESA ומערכת התקפה אלקטרונית דיגיטלית רבת-עוצמה על ספינות קרב, מושג שנבחן מקרוב על ידי חיל הים הישראלי עבור תוכניות השדרוג של ספינות הסער 6 והסער 7 (רשף)."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-navy-says-uss-pinckney-will-be-first-arleigh-burke-flight-iia-destroyer-to-get-spy-6v4-radar"
+      },
+      {
+       "t": "X (Aviation_Intel)",
+       "u": "https://x.com/Aviation_Intel/status/2136253354787721420"
+      }
+     ],
+     "best_src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+     },
+     "photo_src": "img/2026-12-25-0600/A1.jpg",
+     "score": 178.7
+    },
+    {
+     "uid": "2026-12-30-0600:C1",
+     "edition": "2026-12-30-0600",
+     "id": "C1",
+     "date": "2026-12-30",
+     "domain": "strike",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "U.S. Army Accepts First M1E3 Abrams Next-Generation Tank Prototype from GDLS",
+      "he": "צבא ארה״ב קיבל אב-טיפוס ראשון של טנק המערכה מהדור הבא M1E3 אברמס מ-GDLS"
+     },
+     "s": {
+      "en": "General Dynamics Land Systems delivered the first M1E3 prototype approximately one year ahead of schedule to facilitate early integration of modular mission systems and digital survivability suites.",
+      "he": "חברת ג'נרל דיינמיקס לנד סיסטמס (GDLS) מסרה את אב-הטיפוס הראשון של ה-M1E3 כשנה לפני המועד המתוכנן, במטרה לאפשר שילוב מוקדם של מערכות משימה מודולריות וחליפות שרידות דיגיטליות."
+     },
+     "why": {
+      "en": "The M1E3 program is a strategic response to lessons learned from high-intensity conflicts in Ukraine and elsewhere, where heavy armor has faced increased vulnerability to cheap drones and precision strikes. By adopting a modular approach, the Army ensures the Abrams can evolve rapidly without requiring decade-long redesign cycles.",
+      "he": "תוכנית ה-M1E3 מהווה מענה אסטרטגי ללקחי העימותים בעצימות גבוהה באוקראינה ובאזורים נוספים, שבהם נחשף השריון הכבד לפגיעות גוברת מצד כטב״מים זולים ותקיפות מדויקות. באמצעות אימוץ גישה מודולרית, הצבא מבטיח שטנק האברמס יוכל להתפתח במהירות ללא צורך במחזורי תכנון מחדש הנמשכים עשור."
+     },
+     "israel": {
+      "en": "The M1E3's design philosophy aligns closely with the IDF's 'Barak' (Merkava Mk 4) modernization, which emphasizes digital networking and active protection. Israeli defense firms like Rafael and Elbit, which already provide subsystems for the Abrams (e.g., Trophy APS), will likely compete for integration roles within the M1E3's new modular architecture.",
+      "he": "פילוסופיית התכנון של ה-M1E3 עולה בקנה אחד עם תוכנית המודרניזציה 'ברק' (מרכבה סימן 4) של צה״ל, המדגישה קישוריות דיגיטלית והגנה אקטיבית. חברות ביטחוניות ישראליות כמו רפאל ואלביט, שכבר מספקות תת-מערכות לאברמס (כדוגמת מערכת 'מעיל רוח' - Trophy APS), צפויות להתמודד על תפקידי אינטגרציה במסגרת הארכיטקטורה המודולרית החדשה של ה-M1E3."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-army-says-it-accepted-first-general-dynamics-land-systems-m1e3-abrams-prototype-for-testing"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/u-s-army-says-it-accepted-first-general-dynamics-land-systems-m1e3-abrams-prototype-for-testing"
+     },
+     "photo_src": "img/2026-12-30-0600/C1.jpg",
+     "score": 178.7
+    },
+    {
+     "uid": "2026-12-27-2200:D1",
+     "edition": "2026-12-27-2200",
+     "id": "D1",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "h": {
+      "en": "U.S. Navy Accepts Virginia-Class Attack Submarine USS Arkansas (SSN 785) from Newport News",
+      "he": "צי ארה״ב קיבל לידיו את צוללת התקיפה מסדרת וירג׳יניה USS Arkansas (SSN 785) ממספנת Newport News"
+     },
+     "s": {
+      "en": "Huntington Ingalls Industries' Newport News Shipbuilding has delivered the Virginia-class nuclear attack submarine USS Arkansas (SSN 785) to the U.S. Navy. USS Arkansas represents the final Block IV configuration boat built at the Newport News shipyard and its second submarine delivery within a 13-month timeframe.",
+      "he": "מספנת Newport News Shipbuilding של חברת Huntington Ingalls Industries מסרה לצי ארה״ב את צוללת התקיפה הגרעינית מסדרת וירג׳יניה USS Arkansas (SSN 785). הצוללת מסמלת את הספינה האחרונה בתצורת בלוק IV שנבנתה במספנת ניופורט ניוז, ואת מסירת הצוללת השנייה מתוצרתה בתוך פרק זמן של 13 חודשים."
+     },
+     "why": {
+      "en": "The delivery of SSN 785 reinforces U.S. Navy undersea strike capability and operational availability amidst global undersea power projection demands. It also marks the transition of major U.S. naval shipyards to the larger Block V standard, which significantly increases acoustic secrecy and missile capacity via vertical launch tubes.",
+      "he": "מסירת SSN 785 מחזקת את יכולת התקיפה התת-ימית של צי ארה״ב ואת הזמינות המבצעית שלו לנוכח דרישות להקרנת עוצמה תת-ימית גלובלית. היא גם מסמנת את המעבר של מספנות הצי המרכזיות בארה״ב לתקן בלוק V המוגדל, המגדיל משמעותית את החשאירות האקוסטית ואת קיבולת הטילים באמצעות צינורות שיגור אנכיים."
+     },
+     "israel": {
+      "en": "Strengthening U.S. Navy undersea warfare capacity in key operational theaters reinforces strategic deterrence and regional maritime stability supporting shared U.S.-Israeli security objectives in multi-theater maritime routes.",
+      "he": "עיבוד והרחבת צי צוללות התקיפה הגרעיניות של ארה״ב מחזקים את ההרתעה האסטרטגית והיציבות בימים, התומכות בביטחון נתיבי השיט הבינלאומיים והאינטרסים המשותפים של ישראל וארה״ב."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/new-powerful-american-submarine-joins-u-s-fleet"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/new-powerful-american-submarine-joins-u-s-fleet"
+     },
+     "photo_src": "img/2026-12-27-2200/D1.jpg",
+     "score": 173.7
+    },
+    {
+     "uid": "2026-12-28-1000:D1",
+     "edition": "2026-12-28-1000",
+     "id": "D1",
+     "date": "2026-12-28",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "AU",
+     "countryHe": "אוסטרליה",
+     "h": {
+      "en": "Australia and U.S. Establish 15-Year Partnership for MK 54 Lightweight Torpedo Production",
+      "he": "אוסטרליה וארה״ב מכוננות שותפות ל-15 שנה לייצור טורפדו MK 54"
+     },
+     "s": {
+      "en": "The 15-year agreement focuses on the joint development and production of the MK 54 lightweight torpedo to enhance anti-submarine warfare capabilities for both nations.",
+      "he": "ההסכם ל-15 שנה מתמקד בפיתוח וייצור משותף של הטורפדו קל המשקל MK 54 לחיזוק יכולות הלוחמה נגד צוללות של שתי המדינות."
+     },
+     "why": {
+      "en": "To secure long-term ASW capabilities and industrial cooperation in response to increasing submarine activity in the Indo-Pacific region.",
+      "he": "הבטחת יכולות ASW לטווח ארוך ושיתוף פעולה תעשייתי בתגובה לפעילות צוללות גוברת באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Israel maintains its own advanced torpedo capabilities; however, the MK 54 is a global standard, and its evolution impacts the broader ASW technology landscape.",
+      "he": "ישראל מחזיקה ביכולות טורפדו מתקדמות משלה; עם זאת, ה-MK 54 הוא תקן עולמי, והתפתחותו משפיעה על נוף טכנולוגיית ה-ASW הרחב."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/australia-and-u-s-deepen-undersea-warfare-ties-with-new-15-year-mk-54-lightweight-torpedo-partnership"
+      }
+     ],
+     "best_src": {
+      "t": "Defence Industry Europe",
+      "u": "https://defence-industry.eu/australia-and-u-s-deepen-undersea-warfare-ties-with-new-15-year-mk-54-lightweight-torpedo-partnership"
+     },
+     "photo_src": "img/2026-12-28-1000/D1.jpg",
+     "score": 173.7
+    },
+    {
+     "uid": "2026-12-30-2200:A2",
+     "edition": "2026-12-30-2200",
+     "id": "A2",
+     "date": "2026-12-30",
+     "domain": "air",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Neros Ships 'Bandit' Autonomous Drone-Killer to US Marines and Ukraine",
+      "he": "חברת Neros מספקת את מיירט הכטב״מים האוטונומי 'Bandit' למארינס ולאוקראינה"
+     },
+     "s": {
+      "en": "Neros has begun deliveries of its Bandit interceptor, a high-speed drone designed to collide with and destroy Shahed-class loitering munitions.",
+      "he": "חברת Neros החלה באספקת מיירט ה-Bandit, כטב״ם מהיר שנועד להתנגש בחימושים משוטטים ממשפחת השאהד ולהשמידם."
+     },
+     "why": {
+      "en": "Provides a scalable, autonomous counter-UAS capability to protect ground forces from mass-produced loitering munitions.",
+      "he": "המערכת מספקת יכולת אוטונומית וניתנת להרחבה להגנה נגד כטב״מים (C-UAS) עבור כוחות קרקעיים מפני חימושים משוטטים בייצור המוני."
+     },
+     "israel": {
+      "en": "High-speed, low-cost interceptor technology is highly relevant to the IDF's ongoing challenges with Hezbollah and Iranian loitering munitions.",
+      "he": "טכנולוגיית מיירטים מהירה וזולה רלוונטית מאוד לאתגרי צה״ל מול חימושים משוטטים של חזבאללה ואיראן."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds"
+      }
+     ],
+     "best_src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds"
+     },
+     "photo_src": "img/2026-12-30-2200/A2.jpg",
+     "score": 169.2
+    },
+    {
+     "uid": "2026-12-25-1000:B2",
+     "edition": "2026-12-25-1000",
+     "id": "B2",
+     "date": "2026-12-25",
+     "domain": "aerial",
+     "priority": "standard",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "D-Propulse Secures ₹25 Crore for Rotating Detonation Engine Development",
+      "he": "חברת D-Propulse זכתה ב-25 קרוֹר רופי לפיתוח מנוע דטונציה סיבובית"
+     },
+     "s": {
+      "en": "The Indian government awarded ₹25 crore to D-Propulse Aerospace to develop indigenous Rotating Detonation Engine (RDE) technology for high-speed missiles.",
+      "he": "ממשלת הודו העניקה 25 קרוֹר רופי לחברת D-Propulse Aerospace לפיתוח טכנולוגיית מנוע דטונציה סיבובית (RDE) מקומית עבור טילים מהירים."
+     },
+     "why": {
+      "en": "RDE technology is a critical frontier for hypersonic and high-supersonic weapons, potentially providing a simpler and more efficient alternative to scramjets.",
+      "he": "טכנולוגיית RDE מהווה חזית קריטית בפיתוח חימוש היפר-סוני ועל-קולי, ועשויה לספק חלופה פשוטה ויעילה יותר למנועי סקראמג'ט (Scramjet)."
+     },
+     "israel": {
+      "en": "Israeli propulsion experts (e.g., Rafael, Tomer) monitor global RDE developments as they relate to next-generation interceptor and missile performance.",
+      "he": "מומחי הנעה ישראלים (למשל ברפאל ובתומר) עוקבים אחר פיתוחי RDE בעולם בשל השפעתם על ביצועי מיירטים וטילים מהדור הבא."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/d-propulse-rdi-fund-rotating-detonation-engine"
+      }
+     ],
+     "best_src": {
+      "t": "IDRW",
+      "u": "https://idrw.org/d-propulse-rdi-fund-rotating-detonation-engine"
+     },
+     "photo_src": "img/2026-12-25-1000/B2.jpg",
+     "score": 166.7
+    },
+    {
+     "uid": "2026-12-27-1400:D3",
+     "edition": "2026-12-27-1400",
+     "id": "D3",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "UK",
+     "countryHe": "בריטניה",
+     "h": {
+      "en": "UK Inducts Upgraded King Air Avenger Trainers for Naval ISTAR Crews",
+      "he": "בריטניה קלטה מטוסי אימון \"אוונג'ר\" משודרגים עבור צוותי ISTAR ימיים"
+     },
+     "s": {
+      "en": "Four upgraded King Air Avenger aircraft have entered service at RNAS Culdrose under a GBP 140 million program to expand ISTAR training.",
+      "he": "ארבעה מטוסי King Air Avenger משודרגים נכנסו לשירות בבסיס RNAS Culdrose במסגרת תוכנית בשווי 140 מיליון ליש״ט להרחבת אימוני ה-ISTAR."
+     },
+     "why": {
+      "en": "Modernizing training infrastructure is critical for maintaining high-end maritime patrol and surveillance capabilities in the North Atlantic.",
+      "he": "מודרניזציה של תשתית האימונים היא קריטית לשמירה על יכולות סיור ובקרה ימית מתקדמות בצפון האוקיינוס האטלנטי."
+     },
+     "israel": {
+      "en": "The IAF and Israeli Navy utilize similar mission-crew training paradigms for their maritime patrol and ISR aircraft (e.g., Oron, Eitam).",
+      "he": "חיל האוויר וחיל הים הישראלי משתמשים בפרדיגמות דומות להכשרת צוותי משימה עבור מטוסי הסיור הימי וה-ISR שלהם (כגון ה\"אורון\" וה\"עיטם\")."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/royal-navy-and-raf-rear-crew-get-upgraded-avenger-trainers"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/royal-navy-and-raf-rear-crew-get-upgraded-avenger-trainers"
+     },
+     "photo_src": "img/2026-12-27-1400/D3.jpg",
+     "score": 164.7
+    },
+    {
+     "uid": "2026-12-30-1400:D2",
+     "edition": "2026-12-30-1400",
+     "id": "D2",
+     "date": "2026-12-30",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "Sikorsky Awarded $57.7M for CH-53K Naval Transport and Maintenance Equipment",
+      "he": "סיקורסקי זכתה בחוזה בהיקף 57.7 מיליון דולר לאספקת ציוד תובלה ותחזוקה עבור מסוקי ה-CH-53K"
+     },
+     "s": {
+      "en": "The U.S. Navy awarded Sikorsky a USD 57.7 million contract to provide specialized support equipment for the Marine Corps' CH-53K King Stallion fleet through 2031.",
+      "he": "הצי האמריקאי העניק לסיקורסקי חוזה בשווי 57.7 מיליון דולר לאספקת ציוד תמיכה ייעודי למערך מסוקי ה-CH-53K של חיל הנחתים (המארינס), שייפרס עד שנת 2031."
+     },
+     "why": {
+      "en": "Ensures the operational readiness and deployability of the CH-53K fleet, which is central to the U.S. Marine Corps' Force Design 2030 expeditionary capabilities.",
+      "he": "החוזה מבטיח את המוכנות המבצעית ויכולת הפריסה של מערך ה-CH-53K, המהווה מרכיב מרכזי ביכולות המשלח של חיל הנחתים במסגרת תוכנית Force Design 2030."
+     },
+     "israel": {
+      "en": "Israel is a primary operator of the CH-53K (King Stallion); maintenance and transport equipment standards established by the U.S. Navy directly influence IAF logistics for the platform.",
+      "he": "ישראל היא מפעילה מרכזית של ה-CH-53K (״יסעור 2025״/״פרא״); תקני ציוד התחזוקה והתובלה שקובע הצי האמריקאי משפיעים ישירות על הלוגיסטיקה של חיל האוויר עבור פלטפורמה זו."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/sikorsky-ch53k-transport-equipment-us"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/30/sikorsky-ch53k-transport-equipment-us"
+     },
+     "photo_src": "img/2026-12-30-1400/D2.jpg",
+     "score": 164.7
+    },
+    {
+     "uid": "2026-12-28-0600:A1",
+     "edition": "2026-12-28-0600",
+     "id": "A1",
+     "date": "2026-12-28",
+     "domain": "air",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "h": {
+      "en": "Shield AI and L3Harris Demonstrate Hivemind AI Autonomy on Green Wolf EW Drones for Automated SEAD Operations",
+      "he": "Shield AI ו-L3Harris מדגימות אוטונומיית בינה מלאכותית מסוג Hivemind בכטב״מי ל״א Green Wolf למשימות SEAD"
+     },
+     "s": {
+      "en": "Shield AI and L3Harris successfully integrated and flight-tested the Hivemind AI pilot software aboard Green Wolf electronic warfare drones to autonomously detect and localize air defense radars. Live-flight trials demonstrated real-time path re-planning in under one second when tactical search sectors were updated.",
+      "he": "החברות Shield AI ו-L3Harris שילבו והדגימו בהצלחה את תוכנת הטייס האוטונומי Hivemind על גבי כטב״מי לוחמה אלקטרונית מסוג Green Wolf לאיתור ואיכון אוטונומי של מכ״מי הגנה אווירית. ניסויי הטיסה הדגימו תכנון מסלול מחדש בזמן אמת בתוך פחות משנייה בעת עדכון גזרות הסריקה הטקטיות."
+     },
+     "why": {
+      "en": "Automates the critical Suppression of Enemy Air Defenses (SEAD) kill chain, enabling uncrewed tactical UAS to autonomously localize, jam, and target adversary radars in contested electromagnetic environments without continuous pilot oversight.",
+      "he": "הטכנולוגיה מאוטמת את מעגל הסגירה המבצעי במשימות דיכוי הגנה אווירית (SEAD), ומאפשרת לכטב״מים טקטיים לאתר, לחסום ולהתביית באופן אוטונומי על מכ״מי אויב בסביבה אלקטרומגנטית רוויית חסימות ללא צורך בשליטה אנושית רציפה."
+     },
+     "israel": {
+      "en": "Directly relevant to IDF/IAF doctrine for autonomous suppression of enemy air defenses (SEAD/DEAD) in high-threat arenas like Lebanon and Syria, highlighting the trend toward cloud-linked AI swarms for EW targeting.",
+      "he": "לפיתוח רלוונטיות ישירה לתפיסת ההפעלה של חיל האוויר וצה״ל בתחומי דיכוי הגנה אווירית (SEAD/DEAD) בזירות עתירות איומים, תוך הדגשת המגמה העולמית של נחילי כטב״מים אוטונומיים המקושרים לענן לצורכי איכון ול״א."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones"
+      }
+     ],
+     "best_src": {
+      "t": "UK Defence Journal",
+      "u": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones"
+     },
+     "photo_src": "img/2026-12-28-0600/A1.jpg",
+     "score": 159.7
+    },
+    {
+     "uid": "2026-12-28-1000:A2",
+     "edition": "2026-12-28-1000",
+     "id": "A2",
+     "date": "2026-12-28",
+     "domain": "air",
+     "priority": "standard",
+     "country": "RO",
+     "countryHe": "רומניה",
+     "h": {
+      "en": "Romania Reviews Merops Interceptor Drone System for Black Sea Border Defense",
+      "he": "רומניה בוחנת את מערכת הכטב״ם המיירט Merops להגנת גבול הים השחור"
+     },
+     "s": {
+      "en": "The Romanian Ministry of National Defense reviewed the operational integration of the Merops interceptor drone system at the Danube mouths following multiple radar alerts.",
+      "he": "משרד ההגנה הלאומי של רומניה בחן את השילוב המבצעי של מערכת הכטב״ם המיירט Merops בשפך הדנובה בעקבות התראות מכ״ם מרובות."
+     },
+     "why": {
+      "en": "Romania is accelerating the deployment of specialized C-UAS systems to secure its eastern border against spillover from the conflict in Ukraine and unidentified aerial incursions.",
+      "he": "רומניה מאיצה את פריסת מערכות ההגנה נגד כטב״מים (C-UAS) הייעודיות כדי לאבטח את גבולה המזרחי מפני זליגות מהסכסוך באוקראינה וחדירות אוויריות בלתי מזוהות."
+     },
+     "israel": {
+      "en": "Romania is a key market for Israeli defense technology; the deployment of non-Israeli C-UAS systems like Merops represents the competitive landscape for Israeli firms like Elbit and IAI in the region.",
+      "he": "רומניה מהווה שוק מרכזי לטכנולוגיה ביטחונית ישראלית; פריסת מערכות C-UAS שאינן תוצרת ישראל כמו Merops משקפת את זירת התחרות הניצבת בפני חברות ישראליות כגון אלביט ותע״א באזור."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths"
+     },
+     "photo_src": "img/2026-12-28-1000/A2.jpg",
+     "score": 159.7
+    },
+    {
+     "uid": "2026-12-30-2200:A4",
+     "edition": "2026-12-30-2200",
+     "id": "A4",
+     "date": "2026-12-30",
+     "domain": "air",
+     "priority": "standard",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Germany Probes Russian Sabotage Plot Against Drone Interceptor Supplier",
+      "he": "גרמניה חוקרת מזימת חבלה רוסית נגד ספק של מיירטי כטב״מים"
+     },
+     "s": {
+      "en": "Federal prosecutors have taken over an investigation into two Latvian nationals suspected of planning an arson attack on a defense facility in Baden-Württemberg.",
+      "he": "תובעים פדרליים נטלו לידיהם את החקירה בעניינם של שני אזרחים לטבים החשודים בתכנון פיגוע הצתה במתקן ביטחוני בבאדן-וירטמברג."
+     },
+     "why": {
+      "en": "Highlights the vulnerability of the European defense industrial base to covert Russian operations aimed at disrupting aid to Ukraine.",
+      "he": "האירוע מדגיש את פגיעות הבסיס התעשייתי-ביטחוני האירופי למבצעים רוסיים חשאיים שמטרתם לשבש את הסיוע לאוקראינה."
+     },
+     "israel": {
+      "en": "Israel faces similar hybrid threats to its defense supply chain; underscores the need for enhanced industrial security.",
+      "he": "ישראל מתמודדת עם איומים היברידיים דומים על שרשרת האספקה הביטחונית שלה; הדבר מדגיש את הצורך בהידוק האבטחה התעשייתית."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/germany-russia-drone-supplier"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/30/germany-russia-drone-supplier"
+     },
+     "photo_src": "img/2026-12-30-2200/A4.jpg",
+     "score": 159.7
+    },
+    {
+     "uid": "2026-12-27-2200:B2",
+     "edition": "2026-12-27-2200",
+     "id": "B2",
+     "date": "2026-12-27",
+     "domain": "aerial",
+     "priority": "standard",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "India Achieves Milestone $2.5 Billion in Annual Aerospace Component Exports",
+      "he": "הודו רושמת שיא של 2.5 מיליארד דולר ביצוא רכיבי תעופה וחלל בשנה"
+     },
+     "s": {
+      "en": "India's defense and civil aerospace manufacturing sector has surpassed USD 2.5 billion in annual component exports, establishing the country as a major global hub for precision structural and subsystem manufacturing. The milestone reflects expanding Tier-1 supply chain contracts with major international aerospace OEMs.",
+      "he": "מגזר הייצור האווירונאוטי והביטחוני של הודו חצה את רף ה-2.5 מיליארד דולר ביצוא רכיבי תעופה בשנה, מה שמבסס את המדינה כמרכז עולמי לייצור רכיבים תעופתיים מדויקים. אבן דרך זו משקפת התרחבות בחוזי אספקה בדרג-1 (Tier-1) עם יצרניות תעופה בינלאומיות מובילות."
+     },
+     "why": {
+      "en": "Demonstrates India's rapid elevation into global defense tier-1 manufacturing chains, diversifying supply options away from traditional manufacturing hubs and enhancing domestic industrial self-reliance.",
+      "he": "המהלך משקף את עלייתה המהירה של הודו בשרשרת האספקה הביטחונית העולמית, תוך גיוון מקורות האספקה וחיזוק העצמאות התעשייתית המקומית."
+     },
+     "israel": {
+      "en": "Directly affects Israeli defense majors (IAI, Elbit Systems, Rafael) engaged in extensive joint ventures and offset production programs in India, creating broader capacity for co-producing aerostructures and sensors.",
+      "he": "ההתפתחות משפיעה ישירות על חברות הביטחון הישראליות (תע״א, אלביט מערכות, רפאל) המנהלות מיזמים משותפים נרחבים וייצור אופסט בהודו, ומאפשרת הרחבת יכולות הייצור המשותף של רכיבי מבנה וחיישנים."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/india-emerges-as-global-aerospace.html"
+      }
+     ],
+     "best_src": {
+      "t": "Indian Defence News",
+      "u": "https://www.indiandefensenews.in/2026/12/india-emerges-as-global-aerospace.html"
+     },
+     "photo_src": "",
+     "score": 158.7
+    },
+    {
+     "uid": "2026-12-25-1000:C1",
+     "edition": "2026-12-25-1000",
+     "id": "C1",
+     "date": "2026-12-25",
+     "domain": "strike",
+     "priority": "high",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "DRDO Initiates 1,500-km Hypersonic Cruise Missile Program for 2035 Induction",
+      "he": "הודו: ה-DRDO החל בפיתוח טיל שיוט היפר-סוני לטווח 1,500 ק״מ"
+     },
+     "s": {
+      "en": "India has launched a strategic program to develop a hypersonic cruise missile with a range exceeding 1,500 km, with initial testing slated for the early 2030s.",
+      "he": "הודו השיקה תוכנית אסטרטגית לפיתוח טיל שיוט היפר-סוני לטווח העולה על 1,500 ק״מ, כאשר ניסויי טיסה ראשונים מתוכננים לתחילת שנות ה-30."
+     },
+     "why": {
+      "en": "This program represents India's long-term commitment to matching the hypersonic capabilities of regional rivals China and Russia, providing a high-speed, long-range precision strike capability for the blue-water navy.",
+      "he": "תוכנית זו מייצגת את המחויבות ארוכת הטווח של הודו להשתוות ליכולות ההיפר-סוניות של יריבותיה האזוריות, סין ורוסיה, תוך אספקת יכולת תקיפה מדויקת ומהירה לטווחים ארוכים עבור הצי."
+     },
+     "israel": {
+      "en": "While an indigenous Indian project, the development of hypersonic propulsion often involves international subsystems; Israeli firms like Rafael or IAI, which specialize in advanced interceptors and propulsion, may find future collaborative or counter-measure opportunities.",
+      "he": "למרות שמדובר בפרויקט הודי מקומי, פיתוח הנעה היפר-סונית כולל לעיתים קרובות תתי-מערכות בינלאומיות; חברות ישראליות כמו רפאל או תע״א, המתמחות במיירטים מתקדמים ובהנעה, עשויות למצוא הזדמנויות לשיתוף פעולה או לפיתוח מענה הגנתי בעתיד."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/drdo-1500-km-hypersonic-cruise-missile-2035"
+      }
+     ],
+     "best_src": {
+      "t": "IDRW",
+      "u": "https://idrw.org/drdo-1500-km-hypersonic-cruise-missile-2035"
+     },
+     "photo_src": "img/2026-12-25-1000/C1.jpg",
+     "score": 156.7
+    },
+    {
+     "uid": "2026-12-26-1800:A1",
+     "edition": "2026-12-26-1800",
+     "id": "A1",
+     "date": "2026-12-26",
+     "domain": "air",
+     "priority": "high",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "India Validates 51 kW Laser Weapon with Precision Gimbal Integration",
+      "he": "הודו תיקפה נשק לייזר בעוצמה של 51 קילו-וואט עם שילוב גימבלים מדויקים"
+     },
+     "s": {
+      "en": "Zetatek Technologies supplied high-precision gimbals for a 51 kW Directed Energy Weapon (DEW) that successfully intercepted a drone during 'First Light' testing.",
+      "he": "חברת זטאטק טכנולוגיות (Zetatek Technologies) סיפקה גימבלים בעלי דיוק גבוה עבור נשק אנרגיה מכוונת (DEW) בעוצמה של 51 קילו-וואט, שיירט בהצלחה כטב״ם במהלך ניסוי 'אור ראשון'."
+     },
+     "why": {
+      "en": "This test marks a significant leap in India's indigenous DEW capabilities, moving from low-power demonstrators to high-power systems capable of neutralizing tactical threats.",
+      "he": "ניסוי זה מסמן קפיצת מדרגה משמעותית ביכולות ה-DEW המקומיות של הודו, במעבר ממדגימים בעוצמה נמוכה למערכות בעוצמה גבוהה המסוגלות לנטרל איומים טקטיים."
+     },
+     "israel": {
+      "en": "India's progress in high-power lasers mirrors Israel's 'Iron Beam' development, indicating a global shift toward cost-effective directed energy interception.",
+      "he": "התקדמותה של הודו בתחום הלייזרים בעוצמה גבוהה מקבילה לפיתוח מערכת 'מגן אור' (Iron Beam) הישראלית, ומצביעה על מגמה עולמית של מעבר ליירוט מבוסס אנרגיה מכוונת בעלות נמוכה."
+     },
+     "src": [
+      {
+       "t": "IDRW",
+       "u": "https://idrw.org/zetatek-precision-gimbals-india-51kw-laser-dew"
+      }
+     ],
+     "best_src": {
+      "t": "IDRW",
+      "u": "https://idrw.org/zetatek-precision-gimbals-india-51kw-laser-dew"
+     },
+     "photo_src": "img/2026-12-26-1800/A1.jpg",
+     "score": 156.7
+    },
+    {
+     "uid": "2026-12-31-1800:B3",
+     "edition": "2026-12-31-1800",
+     "id": "B3",
+     "date": "2026-12-31",
+     "domain": "aerial",
+     "priority": "standard",
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "h": {
+      "en": "Ukrainian Strike on Khanskaya Air Base Likely Destroys Russian Su-34",
+      "he": "תקיפה אוקראינית על בסיס חנסקאיה השמידה ככל הנראה מטוס Su-34 רוסי"
+     },
+     "s": {
+      "en": "Satellite imagery confirms damage to the aircraft parking area and protective structures at Russia's Khanskaya air base following a December 30 strike.",
+      "he": "תצלומי לוויין מאשרים נזק לאזור חניית המטוסים ולמבני מיגון בבסיס חיל האוויר חנסקאיה ברוסיה בעקבות תקיפה ב-30 בדצמבר."
+     },
+     "why": {
+      "en": "Demonstrates Ukraine's sustained capability to strike high-value Russian aviation assets deep within sovereign Russian territory to degrade glide-bomb launch capacity.",
+      "he": "מדגים את היכולת המתמשכת של אוקראינה לפגוע בנכסי תעופה רוסיים יקרי ערך בעומק השטח הריבוני של רוסיה, במטרה לשחוק את יכולת שיגור פצצות הגלישה."
+     },
+     "israel": {
+      "en": "The use of long-range strike UAVs against hardened airbase infrastructure is a key area of study for Israeli defense planners regarding regional adversaries.",
+      "he": "השימוש בכטב״מי תקיפה ארוכי טווח נגד תשתיות בסיסי טיסה ממוגנות הוא תחום לימוד מרכזי עבור מתכנני ההגנה בישראל בהקשר ליריבים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42635"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/aircraft-parking-area-damaged-at-khanskaya-air-base-su-34-possibly-hit-satellite-imagery"
+      }
+     ],
+     "best_src": {
+      "t": "Defense Mirror",
+      "u": "https://www.defensemirror.com/news/42635"
+     },
+     "photo_src": "img/2026-12-31-1800/B3.jpg",
+     "score": 154.2
+    },
+    {
+     "uid": "2026-12-26-1000:B3",
+     "edition": "2026-12-26-1000",
+     "id": "B3",
+     "date": "2026-12-26",
+     "domain": "aerial",
+     "priority": "standard",
+     "country": "DE",
+     "countryHe": "גרמניה",
+     "h": {
+      "en": "Germany's Post-SCAF Fighter Strategy Fragmented Amid Industrial and Political Divide",
+      "he": "אסטרטגיית מטוסי הקרב של גרמניה לאחר הפרישה מ-SCAF נותרה מפוצלת בשל מחלוקות פוליטיות ותעשייתיות"
+     },
+     "s": {
+      "en": "Following Germany's June 2026 exit from the SCAF program with France and Spain, Berlin remains undecided on a partner or architecture for its Eurofighter successor due to internal friction between the Chancellery, MoD, and Airbus.",
+      "he": "בעקבות פרישת גרמניה מתוכנית SCAF ביוני 2026, ברלין טרם הכריעה לגבי שותפה או ארכיטקטורה ליורש של היורופייטר, בשל חילוקי דעות בין לשכת הקנצלר, משרד ההגנה וחברת איירבוס."
+     },
+     "why": {
+      "en": "The fragmentation of European 6th-generation fighter efforts increases the likelihood of competing platforms (ACF vs. potential German-led or UK-led initiatives), impacting NATO interoperability and industrial scale.",
+      "he": "הפיצול במאמצי הדור השישי באירופה מגביר את הסבירות לפלטפורמות מתחרות (ACF מול יוזמות בהובלת גרמניה או בריטניה), מה שמשפיע על יכולת הפעולה המשותפת בנאט״ו ועל קנה המידה התעשייתי."
+     },
+     "israel": {
+      "en": "Germany's shift in fighter procurement and industrial alliances directly affects Israeli defense exports to Germany, particularly in sensors and EW systems integrated into European platforms.",
+      "he": "השינוי ברכש מטוסי הקרב ובבריתות התעשייתיות של גרמניה משפיע ישירות על הייצוא הביטחוני הישראלי לגרמניה, במיוחד בתחומי החיישנים ומערכות הלוחמה האלקטרונית המשולבות בפלטפורמות אירופיות."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/26/germany-eurofighter-successor-merz-pistorius-airbus"
+      }
+     ],
+     "best_src": {
+      "t": "Meta-Defense EN",
+      "u": "https://meta-defense.fr/en/2026/12/26/germany-eurofighter-successor-merz-pistorius-airbus"
+     },
+     "photo_src": "img/2026-12-26-1000/B3.jpg",
+     "score": 153.7
+    },
+    {
+     "uid": "2026-12-29-1400:C1",
+     "edition": "2026-12-29-1400",
+     "id": "C1",
+     "date": "2026-12-29",
+     "domain": "strike",
+     "priority": "high",
+     "country": "BD",
+     "countryHe": "בנגלדש",
+     "h": {
+      "en": "Bangladesh Signs Contract for Six Turkish T129 ATAK Attack Helicopters",
+      "he": "בנגלדש חתמה על חוזה לרכישת שישה מסוקי קרב טורקיים מדגם T129 ATAK"
+     },
+     "s": {
+      "en": "Bangladesh has finalized a deal with Turkish Aerospace for six T129 ATAK twin-engine attack and reconnaissance helicopters.",
+      "he": "בנגלדש חתמה על חוזה מול התעשייה האווירית הטורקית (TUSAŞ) לאספקת שישה מסוקי קרב וסיור דו-מנועיים מדגם T129 ATAK."
+     },
+     "why": {
+      "en": "Strengthens Bangladesh's offensive aerial capabilities and deepens strategic defense industrial ties with Türkiye as an alternative to traditional suppliers.",
+      "he": "חיזוק היכולות ההתקפיות האוויריות של בנגלדש והעמקת הקשרים האסטרטגיים עם טורקיה כחלופה לספקי נשק מסורתיים."
+     },
+     "israel": {
+      "en": "None; direct competition between Turkish and Israeli rotorcraft solutions in Asian markets.",
+      "he": "ללא; מדובר בתחרות ישירה בין פתרונות תעופה טורקיים לישראליים בשווקים באסיה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/29/bangladesh-turkish-t129-helicopters"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/bangladesh-signs-deal-for-six-turkish.html"
+      }
+     ],
+     "best_src": {
+      "t": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/29/bangladesh-turkish-t129-helicopters"
+     },
+     "photo_src": "img/2026-12-29-1400/C1.jpg",
+     "score": 152.2
+    },
+    {
+     "uid": "2026-12-25-1000:B1",
+     "edition": "2026-12-25-1000",
+     "id": "B1",
+     "date": "2026-12-25",
+     "domain": "aerial",
+     "priority": "high",
+     "country": "IN",
+     "countryHe": "הודו",
+     "h": {
+      "en": "Tejas Mk-2 Program Formalizes Four-Prototype Plan; Bypasses Technology Demonstrator Phase",
+      "he": "תוכנית ה-Tejas Mk-2 מגבשת תוכנית לארבעה אבות-טיפוס; תדלג על שלב המדגים הטכנולוגי"
+     },
+     "s": {
+      "en": "India's Tejas Mk-2 development will proceed directly to four full-scale prototypes, skipping the technology demonstrator stage to meet urgent induction timelines.",
+      "he": "פיתוח מטוס הטג'אס מארק 2 ההודי ימשיך ישירות לבניית ארבעה אבות-טיפוס בקנה מידה מלא, תוך דילוג על שלב המדגים הטכנולוגי כדי לעמוד בלוחות זמנים דחופים."
+     },
+     "why": {
+      "en": "Skipping the TD phase indicates high confidence in the underlying design and an urgent strategic need to replace aging Mirage 2000 and MiG-29 fleets.",
+      "he": "הדילוג על שלב ה-TD מעיד על ביטחון גבוה בתכנון הבסיסי ועל צורך אסטרטגי דחוף להחלפת ציי המיראז' 2000 והמיג-29 המתיישנים."
+     },
+     "israel": {
+      "en": "The Tejas Mk-2 is expected to integrate significant Israeli avionics and EW systems, similar to the Mk-1A variant.",
+      "he": "ה-Tejas Mk-2 צפוי לשלב מערכות אוויוניקה ולוחמה אלקטרונית ישראליות משמעותיות, בדומה לגרסת ה-Mk-1A."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/tejas-mk-2-advances-towards-first.html"
+      },
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/indias-tejas-mk-2-fighter-nears-major.html"
+      }
+     ],
+     "best_src": {
+      "t": "Indian Defence News",
+      "u": "https://www.indiandefensenews.in/2026/12/tejas-mk-2-advances-towards-first.html"
+     },
+     "photo_src": "",
+     "score": 151.2
+    },
+    {
+     "uid": "2026-12-27-1800:D1",
+     "edition": "2026-12-27-1800",
+     "id": "D1",
+     "date": "2026-12-27",
+     "domain": "naval",
+     "priority": "standard",
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "h": {
+      "en": "US Navy to Integrate Drones with F-35C Fleet Ahead of F/A-XX",
+      "he": "הצי האמריקאי ישלב כטב״מים בצי ה-F-35C לפני הגעת ה-F/A-XX"
+     },
+     "s": {
+      "en": "The U.S. Navy is prioritizing the integration of collaborative combat aircraft with the F-35C to bridge the capability gap until the next-generation fighter arrives.",
+      "he": "הצי האמריקאי מתעדף שילוב כלי טיס קרביים שיתופיים (CCA) עם ה-F-35C כדי לגשר על פער היכולות עד להגעת מטוס הקרב מהדור הבא."
+     },
+     "why": {
+      "en": "Accelerates the adoption of manned-unmanned teaming (MUM-T) in maritime environments.",
+      "he": "מאיץ את האימוץ של צוותי אדם-מכונה (MUM-T) בסביבות ימיות."
+     },
+     "israel": {
+      "en": "Relevant to IAF's long-term F-35I 'Adir' roadmap for autonomous wingman integration.",
+      "he": "רלוונטי למפת הדרכים ארוכת הטווח של חיל האוויר עבור ה-F-35I 'אדיר' ושילוב כטב״מי ליווי קרבי."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/27/us-navy-f-35c-drones-before-fa-xx"
+      }
+     ],
+     "best_src": {
+      "t": "Meta-Defense EN",
+      "u": "https://meta-defense.fr/en/2026/12/27/us-navy-f-35c-drones-before-fa-xx"
+     },
+     "photo_src": "img/2026-12-27-1800/D1.jpg",
+     "score": 143.7
+    }
+   ],
+   "synthesis": {
+    "executive_thesis": {
+     "en": "Global defense spending is pivoting toward sovereign long-range strike and space-based early warning systems to counter high-intensity A2/AD threats.",
+     "he": "ההוצאה הביטחונית העולמית עוברת להתמקדות ביכולות תקיפה ארוכות טווח ריבוניות ומערכות התרעה מבוססות חלל כמענה לאיומי מניעת גישה."
+    },
+    "bluf": [
+     {
+      "title_en": "Germany Accelerates European Strategic Autonomy",
+      "title_he": "גרמניה מאיצה את האוטונומיה האסטרטגית האירופית",
+      "body_en": "Germany has committed billions to space-based missile detection and independent cruise missile development. These moves signal a decisive shift away from reliance on U.S. ITAR-restricted technologies.",
+      "body_he": "גרמניה הקצתה מיליארדים לפיתוח מערכות התרעה מבוססות חלל וטילי שיוט עצמאיים. מהלכים אלו מסמנים נטישה מכוונת של התלות בטכנולוגיות אמריקאיות הכפופות למגבלות ייצוא.",
+      "implication_en": "European defense primes will gain significant market share at the expense of U.S. export-controlled platforms.",
+      "implication_he": "חברות ביטחוניות אירופיות יגדילו את נתח השוק שלהן על חשבון פלטפורמות אמריקאיות מוגבלות ייצוא.",
+      "source_title": "Defence Industry Europe",
+      "source_url": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch"
+     },
+     {
+      "title_en": "Massive Scaling of Air Defense Interceptors",
+      "title_he": "הגדלה מאסיבית של ייצור מיירטי הגנה אווירית",
+      "body_en": "The U.S. is tripling PAC-3 MSE production to address global shortages. This industrial surge reflects the high consumption rates observed in recent regional conflicts.",
+      "body_he": "ארה״ב משלשת את קצב ייצור מיירטי ה-PAC-3 MSE כדי לענות על מחסור עולמי. זינוק תעשייתי זה משקף את קצב הצריכה הגבוה שנצפה בעימותים אזוריים לאחרונה.",
+      "implication_en": "Supply chain stability for high-end interceptors will remain the primary bottleneck for global defense readiness.",
+      "implication_he": "יציבות שרשרת האספקה של מיירטים מתקדמים תישאר צוואר הבקבוק העיקרי של המוכנות הביטחונית העולמית.",
+      "source_title": "Defence Industry Europe",
+      "source_url": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape"
+     },
+     {
+      "title_en": "India Elevates Domestic Aerospace Manufacturing",
+      "title_he": "הודו מעלה הילוך בייצור תעופתי מקומי",
+      "body_en": "India is finalizing a 96-unit Rafale assembly deal while expanding its indigenous naval patrol vessel program. These initiatives solidify India's role as a tier-1 manufacturing hub.",
+      "body_he": "הודו מסכמת עסקה להרכבת 96 מטוסי רפאל מקומית ומרחיבה את תוכנית ספינות הסיור הימיות. יוזמות אלו מבססות את מעמדה של הודו כמרכז ייצור ביטחוני מהדרג הראשון.",
+      "implication_en": "Global OEMs must integrate into the 'Make in India' ecosystem to maintain access to the Indian market.",
+      "implication_he": "יצרניות ביטחוניות גלובליות חייבות להשתלב באקו-סיסטם של 'Make in India' כדי לשמור על גישה לשוק ההודי.",
+      "source_title": "Indian Defence News",
+      "source_url": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html"
+     },
+     {
+      "title_en": "Directed Energy Weapons Enter Operational Service",
+      "title_he": "נשק אנרגיה מכוונת נכנס לשירות מבצעי",
+      "body_en": "South Korea has awarded follow-on contracts for laser air defense systems to counter drone swarms. This marks a transition from prototype testing to full-scale operational deployment.",
+      "body_he": "דרום קוריאה העניקה חוזי המשך למערכות הגנה אווירית מבוססות לייזר נגד נחילי כטב״מים. זהו מעבר מניסויי אב-טיפוס לפריסה מבצעית מלאה.",
+      "implication_en": "Directed energy is now a viable, cost-effective solution for C-UAS requirements.",
+      "implication_he": "אנרגיה מכוונת היא כעת פתרון ישים וחסכוני לדרישות הגנה נגד כטב״מים.",
+      "source_title": "EDR Magazine",
+      "source_url": "https://www.edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon"
+     },
+     {
+      "title_en": "Maritime Security Under Asymmetric Threat",
+      "title_he": "ביטחון ימי תחת איום אסימטרי",
+      "body_en": "Recent strikes on commercial vessels in the UAE highlight the vulnerability of maritime logistics. Regional actors are increasingly using low-cost projectiles to disrupt global trade.",
+      "body_he": "תקיפות אחרונות על כלי שיט מסחריים באיחוד האמירויות מדגישות את הפגיעות של הלוגיסטיקה הימית. שחקנים אזוריים משתמשים יותר ויותר בקליעים זולים לשיבוש הסחר העולמי.",
+      "implication_en": "Increased demand for littoral defense and autonomous surveillance systems is expected in the Middle East.",
+      "implication_he": "צפויה עלייה בביקוש למערכות הגנה חופית ומערכות מעקב אוטונומיות במזרח התיכון.",
+      "source_title": "The Defense Post",
+      "source_url": "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah"
+     }
+    ],
+    "curated_deals": [
+     {
+      "buyer_en": "U.S. Department of War",
+      "buyer_he": "משרד המלחמה האמריקאי",
+      "seller_en": "Lockheed Martin",
+      "seller_he": "לוקהיד מרטין",
+      "system_en": "PAC-3 MSE Interceptors (Tripled production capacity)",
+      "system_he": "הגדלת כושר ייצור מיירטי PAC-3 MSE",
+      "value_en": "$58.6B",
+      "value_he": "58.6 מיליארד דולר",
+      "impact_en": "Stabilizes global air defense interceptor supply chain.",
+      "impact_he": "מייצב את שרשרת האספקה העולמית של מיירטי הגנה אווירית.",
+      "source_title": "Defence Industry Europe",
+      "source_url": "https://defence-industry.eu/lockheed-martin-says-58-6-billion-deal-will-triple-pac-3-mse-production-capacity-as-new-variants-take-shape"
+     },
+     {
+      "buyer_en": "Germany",
+      "buyer_he": "גרמניה",
+      "seller_en": "Airbus and OHB",
+      "seller_he": "איירבוס ו-OHB",
+      "system_en": "2 Geostationary missile early warning satellites",
+      "system_he": "2 לווייני התרעה מוקדמת מפני טילים במסלול גיאוסטציונרי",
+      "value_en": "€2.7B",
+      "value_he": "2.7 מיליארד אירו",
+      "impact_en": "Doubles reaction time for Arrow 3 missile defense.",
+      "impact_he": "מכפיל את זמן התגובה של מערכת ההגנה חץ 3.",
+      "source_title": "Defence24 EN",
+      "source_url": "https://defence24.com/defence-policy/germany-orders-two-satellites-to-spot-missiles-at-launch"
+     },
+     {
+      "buyer_en": "Germany, Spain, Sweden",
+      "buyer_he": "גרמניה, ספרד ושוודיה",
+      "seller_en": "Taurus Systems (MBDA/Saab)",
+      "seller_he": "טאורוס מערכות (MBDA/סאאב)",
+      "system_en": "Taurus Neo cruise missile batch",
+      "system_he": "מלאי טילי שיוט מסוג טאורוס ניאו",
+      "value_en": "€2.2B",
+      "value_he": "2.2 מיליארד אירו",
+      "impact_en": "Ensures long-range strike capability independent of ITAR.",
+      "impact_he": "מבטיח יכולת תקיפה ארוכת טווח ללא תלות במגבלות ייצוא אמריקאיות.",
+      "source_title": "Defence Industry Europe",
+      "source_url": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch"
+     },
+     {
+      "buyer_en": "Poland",
+      "buyer_he": "פולין",
+      "seller_en": "PGZ-NAREW Consortium",
+      "seller_he": "קונסורציום PGZ-NAREW",
+      "system_en": "46 Sajna AESA fire-control radars",
+      "system_he": "46 מכ״מי בקרת אש מסוג Sajna AESA",
+      "value_en": "$2.0B",
+      "value_he": "2 מיליארד דולר",
+      "impact_en": "Culmination of indigenous air defense modernization.",
+      "impact_he": "שיא המודרניזציה של מערך ההגנה האווירית המקומי.",
+      "source_title": "Militarnyi",
+      "source_url": "https://militarnyi.com/en/news/after-14-years-of-development-poland-has-ordered-46-sajna-radars-for-air-defense"
+     },
+     {
+      "buyer_en": "U.S. Navy",
+      "buyer_he": "צי ארה״ב",
+      "seller_en": "Raytheon (RTX)",
+      "seller_he": "ריית׳און (RTX)",
+      "system_en": "12 shipsets of NGJ-MBX jammers",
+      "system_he": "12 מערכות שיבוש מסוג NGJ-MBX",
+      "value_en": "$548.5M",
+      "value_he": "548.5 מיליון דולר",
+      "impact_en": "Maintains electromagnetic spectrum superiority.",
+      "impact_he": "שומר על עליונות בספקטרום האלקטרומגנטי.",
+      "source_title": "The Defense Post",
+      "source_url": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer"
+     },
+     {
+      "buyer_en": "South Korea DAPA",
+      "buyer_he": "מנהל הרכש הביטחוני הקוריאני",
+      "seller_en": "Hanwha Systems",
+      "seller_he": "הנווה מערכות",
+      "system_en": "Cheongwang Laser Air Defense Weapon Block-I",
+      "system_he": "מערכת הגנה אווירית מבוססת לייזר צ׳אונג-וואנג בלוק-1",
+      "value_en": "$124M",
+      "value_he": "124 מיליון דולר",
+      "impact_en": "Operationalizes directed energy against drone swarms.",
+      "impact_he": "מבצעיזציה של אנרגיה מכוונת נגד נחילי כטב״מים.",
+      "source_title": "Joint-Forces",
+      "source_url": "https://www.joint-forces.com/defence-equipment-news/96434-hanwha-cheongwang-laser-weapon-production-contract"
+     },
+     {
+      "buyer_en": "Indian Coast Guard",
+      "buyer_he": "משמר החופים ההודי",
+      "seller_en": "Mazagon Dock Shipbuilders",
+      "seller_he": "מזגון דוק לבניית ספינות",
+      "system_en": "2 Fast Patrol Vessels (FPVs)",
+      "system_he": "2 ספינות סיור מהירות",
+      "value_en": "$100M",
+      "value_he": "100 מיליון דולר",
+      "impact_en": "Enhances coastal surveillance and indigenous naval capacity.",
+      "impact_he": "משפר את המעקב החופי ואת היכולת הימית המקומית.",
+      "source_title": "Defense Mirror",
+      "source_url": "https://www.defensemirror.com/news/42623"
+     },
+     {
+      "buyer_en": "UK Ministry of Defence",
+      "buyer_he": "משרד ההגנה הבריטי",
+      "seller_en": "Raytheon / U.S. Government",
+      "seller_he": "ריית׳און / ממשלת ארה״ב",
+      "system_en": "Tomahawk Block V & Maritime Strike upgrades",
+      "system_he": "שדרוג טילי טומהוק לגרסת Block V ויכולת תקיפה ימית",
+      "value_en": "$349M",
+      "value_he": "349 מיליון דולר",
+      "impact_en": "Restores long-range strike against surface combatants.",
+      "impact_he": "משחזר יכולת תקיפה ארוכת טווח נגד כלי שיט שטח.",
+      "source_title": "UK Defence Journal",
+      "source_url": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks"
+     }
+    ],
+    "israel_summary": {
+     "en": "Israel is aggressively scaling its robotic and autonomous capabilities, with a mandate to procure 1 million drones and 1,000 autonomous vessels by 2028. Concurrently, the IMDO successfully validated combat-derived software updates for the Iron Dome, while the defense industry continues to secure major export licenses, notably with Germany.",
+     "he": "ישראל מגדילה באגרסיביות את יכולותיה הרובוטיות והאוטונומיות, עם מנדט לרכש מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד 2028. במקביל, מפא״ת אימתה בהצלחה עדכוני תוכנה לכיפת ברזל המבוססים על לקחי קרב, בעוד התעשייה הביטחונית ממשיכה להבטיח רישיונות ייצוא משמעותיים, בדגש על גרמניה."
+    },
+    "adversary_summary": {
+     "en": "Russia has escalated its use of North Korean KN-23 ballistic missiles in strikes against Ukrainian critical infrastructure. Meanwhile, China is advancing Gallium Oxide AESA radar research to neutralize 5th-generation stealth, and North Korea is preparing to deploy new mobile ICBM units in January 2027.",
+     "he": "רוסיה הגבירה את השימוש בטילים בליסטיים צפון-קוריאניים מסוג KN-23 בתקיפות נגד תשתיות קריטיות באוקראינה. במקביל, סין מקדמת מחקר במכ״מי AESA מבוססי גליום-אוקסיד לנטרול חמקנות דור 5, וצפון קוריאה נערכת לפריסת יחידות טילים בליסטיים בין-יבשתיים ניידים בינואר 2027."
+    },
+    "next_week_watch": [
+     {
+      "en": "Deployment of North Korean mobile ICBM units to combat duty.",
+      "he": "פריסת יחידות טילים בליסטיים בין-יבשתיים ניידים של צפון קוריאה לכוננות מבצעית.",
+      "source_url": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat"
+     },
+     {
+      "en": "Finalization of the India-France 96-unit Rafale assembly deal.",
+      "he": "סגירת עסקת הרכבת 96 מטוסי רפאל בהודו.",
+      "source_url": "https://www.indiandefensenews.in/2026/12/india-france-rafale-deal-nears.html"
+     },
+     {
+      "en": "Initiation of industry partnerships for India's BHEDAK microwave weapon.",
+      "he": "תחילת שותפויות תעשייתיות לפיתוח נשק המיקרוגל ההודי BHEDAK.",
+      "source_url": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon"
+     },
+     {
+      "en": "Pentagon DIU evaluation of autonomous interceptor proposals.",
+      "he": "בחינת הצעות למיירטים אוטונומיים על ידי יחידת החדשנות של הפנטגון (DIU).",
+      "source_url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones"
+     }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+   },
+   "deliverables": {
+    "html_he": "weekly/Weekly_Executive_Brief_2026-12-31_HE.html",
+    "pdf_he": "weekly/Weekly_Executive_Brief_2026-12-31_HE.pdf",
+    "html_en": "weekly/Weekly_Executive_Brief_2026-12-31_EN.html",
+    "pdf_en": "weekly/Weekly_Executive_Brief_2026-12-31_EN.pdf"
+   }
+  },
   "2026-12-24": {
    "week_key": "2026-12-24-weekly",
    "start_date": "2026-12-18",
