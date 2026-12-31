@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-31-1800",
+ "updated_at": "2026-12-31-2200",
  "dates": [
+  "2026-12-31-2200",
   "2026-12-31-1800",
   "2026-12-31-1400",
   "2026-12-31-1000",
@@ -21475,6 +21476,339 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-31-2200": {
+   "date": "2026-12-31",
+   "slot": "2200",
+   "wstart": "2026-12-31T16:02:00Z",
+   "wend": "2026-12-31T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Russia has deployed at least five new types of electronic warfare systems in southeastern Ukraine specifically designed to jam Starshield satellite terminals, severely impacting drone operations.",
+      "DARPA has issued a request for information regarding the mining of near-Earth asteroids to produce rocket propellant in space, aiming to reduce Earth-to-orbit launch costs.",
+      "The ongoing degradation of Starlink/Starshield reliability is accelerating European efforts to develop an independent sovereign satellite communications constellation.",
+      "Lockheed Martin successfully conducted the inaugural flight test of a ramjet-powered maritime strike Precision Strike Missile (PrSM) variant for the U.S. Army, extending surface-to-surface naval engagement range to 539 nautical miles.",
+      "U.S. Marine Corps F-35B STOVL fighters demonstrated external loading of AGM-158C LRASM anti-ship missiles at MCAS Iwakuni in Japan, expanding expeditionary maritime strike options in the Western Pacific."
+     ],
+     "he": [
+      "רוסיה פרסה בדרום-מזרח אוקראינה לפחות חמישה סוגים חדשים של מערכות לוחמה אלקטרונית (ל״א), שתוכננו ספציפית לשיבוש טרמינלי הלוויין מסוג סטארשילד (Starshield), דבר הפוגע קשות בהפעלת כטב״מים.",
+      "סוכנות DARPA פרסמה בקשה לקבלת מידע (RFI) בנושא כריית אסטרואידים קרובי-ארץ לצורך ייצור הודף בחלל, במטרה להוזיל את עלויות השיגור מהקרקע למסלול.",
+      "הירידה המתמשכת באמינות רשתות סטארלינק/סטארשילד מאיצה את המאמצים האירופיים לפיתוח קונסטלציית תקשורת לוויינית ריבונית ועצמאית.",
+      "חברת לוקהיד מרטין ביצעה ניסוי טיסה ראשון בגרסה מונעת מנוע רם-סילוני של טיל ה-PrSM לתקיפת כלי שיט עבור צבא ארה״ב, המרחיבה את טווח התקיפה הימית ל-539 מיילים ימיים.",
+      "חיל הנחתים האמריקאי תרגל טעינת טילי שיוט נגד ספינות מסוג AGM-158C LRASM על מטוסי F-35B בבסיס איוואקוני ביפן, לביסוס יכולת תקיפה ימית מתקדמת בזירת האוקיינוס השקט."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Russian EW Breakthrough Jams Starshield Terminals in Ukraine",
+      "he": "פריצת דרך בלוחמה אלקטרונית רוסית: שיבוש טרמינלי סטארשילד באוקראינה"
+     },
+     "s": {
+      "en": "Russian forces have introduced approximately five new electronic warfare systems, including man-portable units, capable of severing the satellite links used by Ukrainian drones.",
+      "he": "כוחות רוסיים הציגו כחמש מערכות לוחמה אלקטרונית חדשות, כולל יחידות נישאות, המסוגלות לנתק את הקישורים הלווייניים המשמשים את הכטב״מים האוקראיניים."
+     },
+     "what": {
+      "en": "Ukrainian officials from the 7th Air Assault Corps and presidential adviser Serhii 'Flash' Beskrestnov report that Starshield (the military version of Starlink) has become unstable on the southeastern front. The jamming causes immediate link drops, leading to the loss of tactical drones. The Russian systems identified include at least five distinct types, ranging from large-scale installations to individual soldier-carried jammers. This development follows previous concerns regarding SpaceX-imposed throttling and highlights a critical vulnerability in Ukraine's primary beyond-line-of-sight (BLOS) communication infrastructure.",
+      "he": "גורמים רשמיים באוקראינה, בהם קורפוס התקיפה האווירית ה-7 והיועץ הנשיאותי סרהי 'פלאש' בסקרסטנוב, מדווחים כי רשת סטארשילד (הגרסה הצבאית של סטארלינק) הפכה לבלתי יציבה בחזית הדרום-מזרחית. השיבושים גורמים לניתוק מיידי של התקשורת, מה שמוביל לאובדן כטב״מים טקטיים. המערכות הרוסיות שזוהו כוללות לפחות חמישה סוגים שונים, החל ממתקנים רחבי היקף ועד לשבשים נישאים המופעלים על ידי חיילים בודדים. התפתחות זו מגיעה בהמשך לחששות קודמים לגבי הגבלת רוחב פס מצד SpaceX ומדגישה פגיעות קריטית בתשתית התקשורת מעבר לקו הראייה (BLOS) של אוקראינה."
+     },
+     "figs": {
+      "en": "5 distinct Russian EW system types identified; 2 consecutive days of major link instability reported.",
+      "he": "5 סוגים שונים של מערכות ל״א רוסיות זוהו; דווח על יומיים רצופים של חוסר יציבות משמעותי בקישוריות.",
+      "val": "None disclosed",
+      "buyer": "N/A",
+      "seller": "Russian Defense Industry",
+      "item": "Satellite Jamming Systems"
+     },
+     "why": {
+      "en": "This represents a significant tactical shift, as Russia successfully targets the previously resilient Starlink architecture, forcing Ukraine and its European allies to accelerate the development of alternative sovereign satellite constellations.",
+      "he": "זהו שינוי טקטי משמעותי, שכן רוסיה מצליחה לפגוע בארכיטקטורת סטארלינק שנחשבה בעבר לעמידה, מה שמאלץ את אוקראינה ובעלות בריתה באירופה להאיץ פיתוח חלופות לווייניות ריבוניות."
+     },
+     "israel": {
+      "en": "The IDF, which increasingly relies on satellite-linked autonomous systems, must analyze these Russian jamming techniques to harden its own BLOS communication protocols against similar high-tier EW threats.",
+      "he": "צה״ל, המסתמך יותר ויותר על מערכות אוטונומיות מבוססות תקשורת לוויינית, נדרש לנתח את טכניקות השיבוש הרוסיות כדי להקשיח את פרוטוקולי התקשורת מעבר לקו הראייה שלו מול איומי ל״א מתקדמים דומים."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2300466871.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 50.5302,
+      "lng": 30.5038,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-2200__a1",
+       "name_en": "Satellite Jamming Systems",
+       "name_he": "Satellite Jamming Systems (לוחמה אלקטרונית)",
+       "manufacturer": "Russian Defense Industry",
+       "country": "UA",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "5 distinct Russian EW system types identified; 2 consecutive days of major link instability reported.",
+       "specs_he": "5 סוגים שונים של מערכות ל״א רוסיות זוהו; דווח על יומיים רצופים של חוסר יציבות משמעותי בקישוריות."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Technology",
+     "typeHe": "טכנולוגיית חלל",
+     "h": {
+      "en": "DARPA Explores Asteroid Mining for In-Situ Rocket Propellant Production",
+      "he": "DARPA בוחנת כריית אסטרואידים לייצור הודף טילים בחלל"
+     },
+     "s": {
+      "en": "DARPA is seeking technical proposals for In-Situ Resource Utilization (ISRU) to extract water and carbon from asteroids for orbital fuel manufacturing.",
+      "he": "סוכנות DARPA מחפשת הצעות טכנולוגיות לניצול משאבים מקומיים (ISRU) להפקת מים ופחמן מאסטרואידים לצורך ייצור דלק במסלול."
+     },
+     "what": {
+      "en": "DARPA's new initiative focuses on carbonaceous near-Earth asteroids as accessible sources for water and carbon-bearing materials. The goal is to establish distributed propellant depots in space, allowing spacecraft to refuel after escaping Earth's gravity. This process, known as In-Situ Resource Utilization (ISRU), was inspired by the success of NASA's MOXIE experiment, which produced oxygen from the Martian atmosphere in 2021. By producing fuel in space, DARPA aims to significantly reduce the mass and energy requirements for initial launches from Earth, potentially lowering the cost of deep-space and cislunar missions.",
+      "he": "היוזמה החדשה של DARPA מתמקדת באסטרואידים פחמניים קרובי-ארץ כמקורות נגישים למים וחומרים נושאי פחמן. המטרה היא להקים מאגרי הודף מבוזרים בחלל, שיאפשרו לחלליות לתדלק לאחר היציאה מכוח הכבידה של כדור הארץ. התהליך, המכונה ניצול משאבים מקומיים (ISRU), נשא השראה מהצלחת ניסוי MOXIE של נאס״א, שהפיק חמצן מהאטמוספירה של מאדים בשנת 2021. באמצעות ייצור דלק בחלל, DARPA שואפת להפחית משמעותית את דרישות המסה והאנרגיה לשיגורים ראשוניים מהארץ, מה שעשוי להוזיל את עלות המשימות בחלל העמוק ובמרחב שבין כדור הארץ לירח (Cislunar)."
+     },
+     "figs": {
+      "en": "Focus on carbonaceous near-Earth asteroids; inspired by 2021 MOXIE experiment.",
+      "he": "התמקדות באסטרואידים פחמניים קרובי-ארץ; בהשראת ניסוי MOXIE משנת 2021.",
+      "val": "None disclosed",
+      "buyer": "DARPA",
+      "seller": "N/A",
+      "item": "ISRU Propellant Production Technology"
+     },
+     "why": {
+      "en": "Establishing orbital refueling capabilities is a prerequisite for sustained military and commercial operations in cislunar space, aligning with the U.S. National Space Security Strategy.",
+      "he": "ביסוס יכולות תדלוק במסלול הוא תנאי מוקדם לפעילות צבאית ומסחרית מתמשכת במרחב שבין כדור הארץ לירח, בהתאם לאסטרטגיית ביטחון החלל הלאומית של ארה״ב."
+     },
+     "israel": {
+      "en": "Israeli space startups and the Israel Space Agency (ISA) could leverage expertise in miniaturized sensors and autonomous robotics to participate in future ISRU supply chains.",
+      "he": "חברות הזנק ישראליות בתחום החלל וסוכנות החלל הישראלית (ISA) יכולות לנצל מומחיות בחיישנים ממוזערים ורובוטיקה אוטונומית כדי להשתלב בשרשראות אספקה עתידיות של ISRU."
+     },
+     "src": [
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant"
+      },
+      {
+       "t": "C4ISRNET",
+       "u": "https://www.c4isrnet.com/battlefield-tech/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg",
+     "photo_outlet": "Defense News",
+     "geo": {
+      "lat": 39.0285,
+      "lng": -77.1454,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-2200__b1",
+       "name_en": "ISRU Propellant Production Technology",
+       "name_he": "ISRU Propellant Production Technology (טכנולוגיית חלל)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Focus on carbonaceous near-Earth asteroids; inspired by 2021 MOXIE experiment.",
+       "specs_he": "התמקדות באסטרואידים פחמניים קרובי-ארץ; בהשראת ניסוי MOXIE משנת 2021."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארצות הברית",
+     "type": "Naval Aviation / Anti-Ship Missile",
+     "typeHe": "תעופה ימית / טיל נגד ספינות",
+     "h": {
+      "en": "US Marine Corps Demonstrates AGM-158C LRASM Loading on F-35B Fighters in Japan",
+      "he": "חיל הנחתים האמריקאי תרגל טעינת טילי נגד ספינות AGM-158C LRASM על מטוסי F-35B ביפן"
+     },
+     "s": {
+      "en": "The U.S. Marine Corps conducted the first publicized loading exercise of AGM-158C Long-Range Anti-Ship Missiles (LRASM) on F-35B Lightning II STOVL aircraft at Marine Corps Air Station Iwakuni, Japan. The demonstration saw ground ordnance crews mount two external AGM-158C standoff anti-ship munitions onto the short takeoff/vertical landing fighters.",
+      "he": "חיל הנחתים האמריקאי (USMC) ביצע לראשונה תרגיל פומבי של טעינת טילי שיוט נגד ספינות לטווח ארוך מסוג AGM-158C LRASM על מטוסי F-35B בתחנת האוויר איוואקוני ביפן. הצוותים הקרקעיים התקינו שני טילי LRASM חיצוניים על מטוסי ההמראה הקצרה והנחיתה האנכית."
+     },
+     "what": {
+      "en": "Ground ordnance crews at MCAS Iwakuni mounted two AGM-158C LRASM air-launched anti-ship missiles onto the underwing hardpoints of deployed USMC F-35B short takeoff and vertical landing strike fighters. This marks the operational integration of heavy anti-ship standoff munitions onto forward-deployed STOVL platforms operating under the USMC Expeditionary Advanced Base Operations (EABO) concept.",
+      "he": "צוותי חימוש קרקעיים בתחנת איוואקוני התקינו שני טילי נגד ספינות AGM-158C LRASM על נקודות התלייה התת-כנפיות של מטוסי F-35B. הניסוי מסמן את הרחבת היכולת המבצעית של חימוש נגד ספינות כבד וארוך-טווח לפלטפורמות המראה קצרה ונחיתה אנכית שפרוסות קדימה בזירת האוקיינוס השקט במסגרת תפיסת ההפעלה הקדמית (EABO)."
+     },
+     "figs": {
+      "en": "Loadout: 2x AGM-158C LRASM per F-35B aircraft. Location: MCAS Iwakuni, Japan. Platform: F-35B Lightning II STOVL.",
+      "he": "תצורת חימוש: 2 טילי AGM-158C LRASM למטוס F-35B. מיקום: בסיס איוואקוני, יפן. פלטפורמה: F-35B Lightning II STOVL.",
+      "val": "None disclosed",
+      "buyer": "U.S. Marine Corps",
+      "seller": "Lockheed Martin",
+      "item": "AGM-158C Long-Range Anti-Ship Missile (LRASM)"
+     },
+     "why": {
+      "en": "Enhances maritime strike lethality of amphibious units operating from austere forward locations, allowing F-35B squadrons operating from short or unimproved runways to engage surface combatants at long standoff distances.",
+      "he": "משפר את קטלניות התקיפה הימית של כוחות אמפיביים הפועלים ממיקומים קדמיים מאולתרים, ומאפשר לטייסות F-35B הפועלות ממסלולים קצרים או לא ערוכים לתקוף כלי שיט שטח מטווחים רחוקים."
+     },
+     "israel": {
+      "en": "Highlights operational integration of advanced standoff anti-ship strike capabilities within the F-35 family, providing relevant concepts for long-range precision strike employment on stealth platforms.",
+      "he": "מדגיש את האינטגרציה המבצעית של יכולות תקיפה ימית מתקדמות מנגד (Standoff) במשפחת מטוסי ה-F-35, ומספק תפיסות הפעלה רלוונטיות לשימוש בחימוש מדויק ארוך-טווח על גבי פלטפורמות חמקניות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan"
+      },
+      {
+       "t": "navalnewscom (X)",
+       "u": "https://x.com/navalnewscom/status/2138695501591834865"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/10179638-scaled.jpg",
+     "photo_outlet": "Naval News",
+     "update_of": {
+      "edition": "2026-12-01-2300",
+      "id": "C1",
+      "uid": "2026-12-01-2300__C1",
+      "date": "2026-12-01",
+      "h": {
+       "en": "U.S. Navy Receives 500th AGM-158C LRASM as Integration Expands to F-15E and F-15EX",
+       "he": "הצי האמריקאי קיבל את טיל ה-AGM-158C LRASM ה-500 בזמן שהאינטגרציה מורחבת למטוסי F-15E ו-F-15EX"
+      },
+      "prev_summary": {
+       "en": "The U.S. Navy received its 500th AGM-158C LRASM missile while expanding integration efforts to USAF F-15E and F-15EX strike fighters.",
+       "he": "צי ארה״ב קיבל את טיל ה-AGM-158C LRASM ה-500 והרחיב את מאמצי שילובו במטוסי הקרב F-15E ו-F-15EX."
+      },
+      "new_info": {
+       "en": "The U.S. Marine Corps conducted the first publicized loading exercise of AGM-158C LRASM missiles on F-35B STOVL fighters at MCAS Iwakuni in Japan.",
+       "he": "חיל הנחתים של ארה״ב ביצע לראשונה תרגיל העמסה פומבי של טילי AGM-158C LRASM על מטוסי F-35B בתחנת האוויר איוואקוני ביפן."
+      }
+     },
+     "geo": {
+      "lat": 39.0523,
+      "lng": -76.8596,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "f35-lightning",
+       "name_en": "F-35 Lightning II / F-35I Adir",
+       "name_he": "מטוס הקרב החמקן F-35 / F-35I אדיר",
+       "manufacturer": "Lockheed Martin",
+       "country": "United States / Israel",
+       "category_en": "5th-Generation Multirole Stealth Fighter",
+       "category_he": "מטוס קרב חמקן רב-משימתי מדור 5",
+       "specs_en": "AN/APG-81/85 AESA radar, DAS 360° EO/IR sensor fusion, AN/ASQ-239 EW suite, internal weapons bays, Block 4 TR-3 computing architecture.",
+       "specs_he": "מכ״ם AN/APG-81/85 AESA, היתוך חיישנים היקפי DAS, חליפת ל״א מתקדמת ותאי חימוש פנימיים בחתימת מכ״ם נמוכה."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-31-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2300466871.jpg",
+     "outlet": "Defense News",
+     "caption_en": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+     "caption_he": "פריצת דרך בלוחמה אלקטרונית רוסית: שיבוש טרמינלי סטארשילד באוקראינה",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Ukrainian soldiers operating a Starlink satellite terminal in the field",
+     "context_reason": "The image depicts soldiers handling a Starlink terminal, which is directly relevant to the story about Russian electronic warfare systems targeting these specific satellite links in Ukraine.",
+     "dimensions": "1600x1067",
+     "local_src": "img/2026-12-31-2200/A1.jpg"
+    },
+    "B1": {
+     "url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg",
+     "outlet": "Defense News",
+     "caption_en": "DARPA explores mining asteroids for rocket propellant",
+     "caption_he": "DARPA בוחנת כריית אסטרואידים לייצור הודף טילים בחלל",
+     "credit_en": "Photo via Defense News",
+     "credit_he": "תמונה דרך Defense News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Spacecraft operating near an asteroid surface",
+     "context_reason": "The image depicts a spacecraft performing proximity operations near an asteroid, which directly illustrates the concept of asteroid mining and ISRU technology discussed in the article.",
+     "dimensions": "1080x720",
+     "local_src": "img/2026-12-31-2200/B1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/10179638-scaled.jpg",
+     "outlet": "Naval News",
+     "caption_en": "U.S. Marine Corps F-35B Loads LRASM in Japan",
+     "caption_he": "חיל הנחתים האמריקאי תרגל טעינת טילי נגד ספינות AGM-158C LRASM על מטוסי F-35B ביפן",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "US Marine Corps personnel inspecting an AGM-158C LRASM mounted on an F-35B fighter",
+     "context_reason": "The image directly depicts the specific military hardware and activity described in the headline and summary.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-31-2200/D1.jpg"
+    }
+   }
+  },
   "2026-12-31-1800": {
    "date": "2026-12-31",
    "slot": "1800",
