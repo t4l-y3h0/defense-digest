@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-31-1400",
+ "updated_at": "2026-12-31-1800",
  "dates": [
+  "2026-12-31-1800",
   "2026-12-31-1400",
   "2026-12-31-1000",
   "2026-12-31-0600",
@@ -17599,6 +17600,474 @@
   }
  ],
  "digests": {
+  "2026-12-31-1800": {
+   "date": "2026-12-31",
+   "slot": "1800",
+   "wstart": "2026-12-31T12:02:00Z",
+   "wend": "2026-12-31T16:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The IDF has announced a massive procurement goal of 1 million drones and 1,000 autonomous marine vessels by 2028 to establish a dedicated robotics branch.",
+      "The Trump administration released a new National Space Security Strategy (NSSS) extending military protection to commercial lunar and Mars operations against Russian and Chinese threats.",
+      "Satellite imagery confirms a Ukrainian long-range strike on Russia's Khanskaya air base, likely destroying at least one Su-34 fighter-bomber.",
+      "Lockheed Martin successfully flight-tested a ramjet-powered PrSM variant, extending the U.S. Army's maritime strike range to 539 nautical miles.",
+      "The car carrier YT Victory was struck and set ablaze off the coast of Fujairah, marking the 49th maritime attack attributed to Iran in December 2026."
+     ],
+     "he": [
+      "צה״ל הכריז על יעד רכש מאסיבי של מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד שנת 2028, כחלק מהקמת זרוע רובוטיקה ייעודית.",
+      "ממשל טראמפ פרסם אסטרטגיית ביטחון חלל לאומית (NSSS) חדשה המרחיבה את ההגנה הצבאית על פעילות מסחרית בירח ובמאדים מפני איומים מצד רוסיה וסין.",
+      "תצלומי לוויין מאשרים תקיפה אוקראינית ארוכת טווח על בסיס חיל האוויר חנסקאיה ברוסיה, שהובילה ככל הנראה להשמדת מטוס קרב-הפצצה מסוג Su-34.",
+      "לוקהיד מרטין ביצעה ניסוי טיסה מוצלח בגרסת רמג'ט של טיל ה-PrSM, המרחיבה את טווח התקיפה הימית של צבא ארה״ב ל-539 מייל ימי.",
+      "אוניית הובלת הרכבים YT Victory נפגעה והוצתה מול חופי פוג'יירה; זוהי התקיפה הימית ה-49 המיוחסת לאיראן במהלך חודש דצמבר 2026."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "Hyderabad Firm Unveils SUCHI False Target Injection System",
+      "he": "חברה מהיידראבאד חושפת את מערכת SUCHI להזרקת מטרות שווא"
+     },
+     "s": {
+      "en": "The SUCHI system enables a single drone to generate eight 'ghost' fighter jet signatures on enemy radar screens.",
+      "he": "מערכת SUCHI מאפשרת לכטב״ם בודד לייצר שמונה חתימות 'רפאים' של מטוסי קרב על מסכי המכ״ם של האויב."
+     },
+     "what": {
+      "en": "Developed by a Hyderabad-based firm, the SUCHI system utilizes False Target Injection (FTI) technology to rewrite the enemy's radar picture, creating multiple decoy signatures to overwhelm air defense operators.",
+      "he": "המערכת, שפותחה על ידי חברה מהיידראבאד, משתמשת בטכנולוגיית הזרקת מטרות שווא (FTI) כדי לשכתב את תמונת המכ״ם של האויב, ויוצרת חתימות דמה מרובות כדי להציף את מפעילי ההגנה האווירית."
+     },
+     "figs": {
+      "en": "1 drone generates 8 ghost targets.",
+      "he": "כטב״ם אחד מייצר 8 מטרות רפאים.",
+      "val": null,
+      "buyer": null,
+      "seller": "Hyderabad-based firm",
+      "item": "SUCHI False Target Injection System"
+     },
+     "why": {
+      "en": "Advances in low-cost electronic deception systems are complicating the task of radar discrimination and target prioritization in modern air defense.",
+      "he": "התקדמות במערכות הטעיה אלקטרוניות בעלות נמוכה מסבכת את משימת ההפרדה במכ״ם ותעדוף המטרות במערכי הגנה אווירית מודרניים."
+     },
+     "israel": {
+      "en": "Israel is a global leader in EW and decoy technology; monitoring Indian advancements in this field is relevant for industrial cooperation and threat assessment.",
+      "he": "ישראל היא מובילה עולמית בטכנולוגיות ל״א והטעיה; ניטור התקדמות הודית בתחום זה רלוונטי לשיתוף פעולה תעשייתי ולהערכת איומים."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2026/12/one-drone-eight-ghost-jets-hyderabad.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.515,
+      "lng": 77.0418,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1800__a1",
+       "name_en": "SUCHI False Target Injection System",
+       "name_he": "SUCHI False Target Injection System (לוחמה אלקטרונית)",
+       "manufacturer": "Hyderabad-based firm",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "1 drone generates 8 ghost targets.",
+       "specs_he": "כטב״ם אחד מייצר 8 מטרות רפאים."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "UAV/Robotics",
+     "typeHe": "כטב״ם ורובוטיקה",
+     "h": {
+      "en": "IDF to Procure 1 Million Drones and 1,000 Autonomous Vessels by 2028",
+      "he": "צה״ל ירכוש מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד סוף 2028"
+     },
+     "s": {
+      "en": "The Israeli Defense Forces (IDF) have established a new robotics branch with a mandate to procure 1 million drones, 10,000 ground robots, and 1,000 autonomous marine vessels within the next two years.",
+      "he": "צה״ל הקים תת-זרוע רובוטיקה חדשה עם מנדט לרכש של מיליון כטב״מים, 10,000 רובוטים קרקעיים ו-1,000 כלי שיט אוטונומיים בשנתיים הקרובות."
+     },
+     "what": {
+      "en": "The procurement plan, announced on December 28, aims to fundamentally transform the IDF's operational structure by integrating mass-scale autonomous systems across all domains. The initiative focuses on high-volume, low-cost attrition capabilities and autonomous logistics. The 'Robotics Branch' will oversee the integration of these systems into existing combat units to enhance situational awareness and strike precision while reducing risk to personnel.",
+      "he": "תוכנית הרכש, שהוכרזה ב-28 בדצמבר, שואפת לשנות מהיסוד את המבנה המבצעי של צה״ל באמצעות שילוב מערכות אוטונומיות בקנה מידה רחב בכלל הממדים. היוזמה מתמקדת ביכולות שחיקה בעלות נמוכה ובנפח גבוה, לצד לוגיסטיקה אוטונומית. 'זרוע הרובוטיקה' תפקח על הטמעת המערכות ביחידות הלוחמות לשיפור המודעות המצבית ודיוק התקיפה תוך צמצום הסיכון לחיי אדם."
+     },
+     "figs": {
+      "en": "1,000,000 drones; 10,000 ground robots; 1,000 autonomous watercraft. Timeline: Completion by end of 2028.",
+      "he": "1,000,000 כטב״מים; 10,000 רובוטים קרקעיים; 1,000 כלי שיט אוטונומיים. לוח זמנים: סיום עד סוף 2028.",
+      "val": null,
+      "buyer": "IDF",
+      "seller": "Israeli Defense Industry",
+      "item": "Autonomous Systems Swarm"
+     },
+     "why": {
+      "en": "This represents a strategic shift toward 'mass' as a decisive factor in modern warfare, leveraging Israel's domestic tech base to counter asymmetric threats and high-intensity conflict requirements.",
+      "he": "זהו שינוי אסטרטגי לעבר 'מסה' כגורם מכריע בלוחמה מודרנית, תוך ניצול הבסיס הטכנולוגי המקומי של ישראל למענה לאיומים אסימטריים ודרישות עימות בעצימות גבוהה."
+     },
+     "israel": {
+      "en": "Direct procurement program for the IDF, likely benefiting major Israeli firms (Elbit, IAI, Rafael) and numerous defense startups.",
+      "he": "תוכנית רכש ישירה עבור צה״ל, שצפויה להועיל לחברות הביטחוניות הגדולות (אלביט, תע״א, רפאל) ולסטארטאפים ביטחוניים רבים."
+     },
+     "src": [
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2026/12/meldungen/77983/1-million-drohnen-israel-robotik"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://esut.de/wp-content/uploads/2026/12/Israel-IDF-Neue-Teilstreitkraft-Robotik.jpg",
+     "photo_outlet": "ESUT",
+     "geo": {
+      "lat": 31.8455,
+      "lng": 34.6664,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1800__b1",
+       "name_en": "Autonomous Systems Swarm",
+       "name_he": "Autonomous Systems Swarm (כטב״ם ורובוטיקה)",
+       "manufacturer": "Israeli Defense Industry",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "1,000,000 drones; 10,000 ground robots; 1,000 autonomous watercraft. Timeline: Completion by end of 2028.",
+       "specs_he": "1,000,000 כטב״מים; 10,000 רובוטים קרקעיים; 1,000 כלי שיט אוטונומיים. לוח זמנים: סיום עד סוף 2028."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Space Policy",
+     "typeHe": "מדיניות חלל",
+     "h": {
+      "en": "Trump Administration Issues National Space Security Strategy Targeting Cislunar Superiority",
+      "he": "ממשל טראמפ מפרסם אסטרטגיית ביטחון חלל לאומית המכוונת לעליונות במרחב שבין כדור הארץ לירח"
+     },
+     "s": {
+      "en": "The new NSSS defines commercial exploitation of the Moon and Mars as critical national interests, mandating military protection for U.S. enterprises in deep space.",
+      "he": "ה-NSSS החדש מגדיר ניצול מסחרי של הירח והמאדים כאינטרסים לאומיים קריטיים, ומחייב הגנה צבאית על מיזמים אמריקאיים בחלל העמוק."
+     },
+     "what": {
+      "en": "The strategy, released under Executive Order 14369, outlines seven lines of effort to ensure space superiority. It explicitly directs agencies to extend national security missions and infrastructure to cislunar space (the region between Earth and the Moon). The document emphasizes the need to counter Chinese and Russian threats to commercial space industry assets, which are now viewed as essential to U.S. territorial integrity and economic vitality. It also reaffirms the goal of establishing a permanent lunar outpost by 2030 via the Artemis Program.",
+      "he": "האסטרטגיה, שפורסמה תחת צו נשיאותי 14369, מתווה שבעה קווי פעולה להבטחת עליונות בחלל. היא מנחה במפורש סוכנויות להרחיב משימות ותשתיות ביטחון לאומי למרחב ה-Cislunar (האזור שבין כדור הארץ לירח). המסמך מדגיש את הצורך להתמודד עם איומים סיניים ורוסיים על נכסי תעשיית החלל המסחרית, הנתפסים כעת כחיוניים לשלמות הטריטוריאלית ולחיוניות הכלכלית של ארה״ב. כמו כן, היא מאשררת את היעד להקמת מאחז ירח קבוע עד 2030 באמצעות תוכנית ארטמיס."
+     },
+     "figs": {
+      "en": "Lunar return by 2028; Permanent lunar outpost by 2030.",
+      "he": "חזרה לירח עד 2028; מאחז ירח קבוע עד 2030.",
+      "val": null,
+      "buyer": "US Government",
+      "seller": null,
+      "item": "National Space Security Strategy (NSSS)"
+     },
+     "why": {
+      "en": "Shifts the U.S. military's area of responsibility from Earth orbit to deep space, signaling a new era of 'space warfighting' focused on resource protection and logistics lines in the solar system.",
+      "he": "מעתיק את תחום האחריות של צבא ארה״ב ממסלול סביב כדור הארץ לחלל העמוק, ומסמן עידן חדש של 'לוחמת חלל' המתמקדת בהגנה על משאבים ועל נתיבים לוגיסטיים במערכת השמש."
+     },
+     "israel": {
+      "en": "Israel's growing space sector and participation in the Artemis Accords may see increased integration with U.S. space security frameworks.",
+      "he": "מגזר החלל הצומח של ישראל והשתתפותה בהסכמי ארטמיס עשויים להוביל לשילוב מוגבר במסגרות ביטחון החלל של ארה״ב."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond"
+      },
+      {
+       "t": "Defense Daily",
+       "u": "https://www.defensedaily.com/trumps-national-space-security-strategy-aims-to-lead-the-world-in-space-domain/space"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2012/02/138507594.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 38.9914,
+      "lng": -76.8419,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1800__b2",
+       "name_en": "National Space Security Strategy (NSSS)",
+       "name_he": "National Space Security Strategy (NSSS) (מדיניות חלל)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Lunar return by 2028; Permanent lunar outpost by 2030.",
+       "specs_he": "חזרה לירח עד 2028; מאחז ירח קבוע עד 2030."
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "UA",
+     "countryHe": "אוקראינה",
+     "type": "Airbase Strike",
+     "typeHe": "תקיפת בסיס טיסה",
+     "h": {
+      "en": "Ukrainian Strike on Khanskaya Air Base Likely Destroys Russian Su-34",
+      "he": "תקיפה אוקראינית על בסיס חנסקאיה השמידה ככל הנראה מטוס Su-34 רוסי."
+     },
+     "s": {
+      "en": "Satellite imagery confirms damage to the aircraft parking area and protective structures at Russia's Khanskaya air base following a December 30 strike.",
+      "he": "תצלומי לוויין מאשרים נזק לאזור חניית המטוסים ולמבני מיגון בבסיס חיל האוויר חנסקאיה ברוסיה בעקבות תקיפה ב-30 בדצמבר."
+     },
+     "what": {
+      "en": "The strike targeted the Khanskaya air base in the Republic of Adygea, approximately 300 km from the Ukrainian border. Satellite analysis by AviVector indicates the probable destruction of one Su-34 fighter-bomber and damage to protective blast walls. The airfield hosts Su-30, Su-34, and Su-35 aircraft and serves as a launch point for guided aerial bomb attacks against Ukraine. Explosions and secondary detonations were reported during the overnight operation.",
+      "he": "התקיפה כוונה לבסיס חנסקאיה ברפובליקת אדיגיה, כ-300 ק״מ מגבול אוקראינה. ניתוח לווייני של AviVector מצביע על השמדה סבירה של מטוס קרב-הפצצה מסוג Su-34 ועל נזק לקירות מיגון. שדה התעופה מארח מטוסי Su-30, Su-34 ו-Su-35 ומשמש כנקודת יציאה לתקיפות באמצעות פצצות גלישה נגד אוקראינה. במהלך המבצע הלילי דווח על פיצוצים ועל פיצוצי משנה."
+     },
+     "figs": {
+      "en": "1 Su-34 likely destroyed; Unit cost: USD 30M+; Distance: 300km from border.",
+      "he": "Su-34 אחד הושמד ככל הנראה; עלות יחידה: מעל 30 מיליון דולר; מרחק: 300 ק״מ מהגבול.",
+      "val": "30000000",
+      "buyer": "Russia (Loss)",
+      "seller": null,
+      "item": "Su-34 Fighter-Bomber"
+     },
+     "why": {
+      "en": "Demonstrates Ukraine's sustained capability to strike high-value Russian aviation assets deep within sovereign Russian territory to degrade glide-bomb launch capacity.",
+      "he": "מדגים את היכולת המתמשכת של אוקראינה לפגוע בנכסי תעופה רוסיים יקרי ערך בעומק השטח הריבוני של רוסיה, במטרה לשחוק את יכולת שיגור פצצות הגלישה."
+     },
+     "israel": {
+      "en": "The use of long-range strike UAVs against hardened airbase infrastructure is a key area of study for Israeli defense planners regarding regional adversaries.",
+      "he": "השימוש בכטב״מי תקיפה ארוכי טווח נגד תשתיות בסיסי טיסה ממוגנות הוא תחום לימוד מרכזי עבור מתכנני ההגנה בישראל בהקשר ליריבים אזוריים."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42635"
+      },
+      {
+       "t": "Militarnyi",
+       "u": "https://militarnyi.com/en/news/aircraft-parking-area-damaged-at-khanskaya-air-base-su-34-possibly-hit-satellite-imagery"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://s.militarnyi.com/SsXpAfu2Tclc87xe/i/1200x675/p/0/07/e10efb53633d1375c359c0aa5300e070.jpg",
+     "photo_outlet": "Militarnyi",
+     "geo": {
+      "lat": 50.383,
+      "lng": 30.3868,
+      "label_en": "Ukraine (Kyiv Defense Theater)",
+      "label_he": "אוקראינה (זירת קייב)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1800__b3",
+       "name_en": "Su-34 Fighter-Bomber",
+       "name_he": "Su-34 Fighter-Bomber (תקיפת בסיס טיסה)",
+       "manufacturer": "UA",
+       "country": "UA",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "1 Su-34 likely destroyed; Unit cost: USD 30M+; Distance: 300km from border.",
+       "specs_he": "Su-34 אחד הושמד ככל הנראה; עלות יחידה: מעל 30 מיליון דולר; מרחק: 300 ק״מ מהגבול."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "PA",
+     "countryHe": "פנמה",
+     "type": "Maritime Security",
+     "typeHe": "ביטחון ימי",
+     "h": {
+      "en": "Car Carrier 'YT Victory' Set Ablaze by Projectile off Fujairah",
+      "he": "אוניית הובלת הרכבים YT Victory נפגעה מחימוש והוצתה מול חופי פוג'יירה."
+     },
+     "s": {
+      "en": "The Panama-flagged vehicle carrier YT Victory was struck by an unidentified projectile 5 nautical miles east of Fujairah, UAE, resulting in a hull breach and a significant fire. The attack, occurring on December 30, is part of a surge in regional maritime strikes, with 49 vessels reportedly targeted by Iranian forces in December 2026 alone.",
+      "he": "אוניית הובלת הרכבים YT Victory, הנושאת דגל פנמה, נפגעה מחימוש לא מזוהה כ-5 מיילים ימיים מזרחית לפוג'יירה, איחוד האמירויות. התקיפה, שהתרחשה ב-30 בדצמבר, גרמה לפריצה בגוף האונייה ולשריפה משמעותית; זהו כלי השיט ה-49 שדווח כי הותקף על ידי כוחות איראניים במהלך חודש דצמבר 2026 בלבד."
+     },
+     "what": {
+      "en": "UKMTO reported the incident at 0700 UTC on Wednesday. The vessel, formerly the Grande Italia, was recently sold to Chinese interests and was carrying approximately 3,000 vehicles from Fuzhou. Imagery from the scene confirmed a large hole in the port side of the hull and heavy smoke emanating from the bridge area. The crew was successfully evacuated by helicopter, though their condition remains unconfirmed. No group has officially claimed responsibility, but the attack fits the pattern of recent Iranian interdiction efforts.",
+      "he": "מרכז ה-UKMTO דיווח על האירוע ביום רביעי בשעה 07:00 UTC. האונייה, שנקראה בעבר Grande Italia, נמכרה לאחרונה לגורמים סיניים והובילה כ-3,000 רכבים מפוג'ואו. צילומים מהזירה אישרו חור גדול בדופן השמאלית של האונייה ועשן כבד העולה מאזור הגשר. הצוות פונה במסוק, אך מצבם טרם אושר סופית. אף ארגון לא נטל אחריות רשמית, אך התקיפה תואמת את דפוס הפעולה האיראני האחרון."
+     },
+     "figs": {
+      "en": "Distance: 5nm east of Fujairah; Cargo: ~3,000 cars; Incident Count: 49th ship hit in Dec 2026.",
+      "he": "מרחק: 5 מייל ימי מזרחית לפוג'יירה; מטען: כ-3,000 רכבים; נתון תקופתי: האונייה ה-49 שנפגעה בדצמבר 2026.",
+      "val": "None disclosed",
+      "buyer": "None",
+      "seller": "None",
+      "item": "YT Victory (Vehicle Carrier)"
+     },
+     "why": {
+      "en": "The attack underscores the persistent threat to commercial shipping outside the Strait of Hormuz, specifically targeting non-tanker vessels which were previously less frequent targets. It highlights the failure of regional de-escalation efforts as maritime interdictions reach record monthly highs.",
+      "he": "התקיפה מדגישה את האיום המתמשך על הספנות המסחרית מחוץ למצרי הורמוז, תוך התמקדות בכלי שיט שאינם מכליות, שהיו בעבר מטרות פחות שכיחות. האירוע מבליט את כישלון מאמצי ההרגעה האזוריים, בעוד מספר התקיפות הימיות מגיע לשיא חודשי חדש."
+     },
+     "israel": {
+      "en": "Directly impacts regional maritime insurance and security for trade routes utilized by Israeli-linked entities, especially given Fujairah's role as a strategic hub for bypassing the Strait of Hormuz.",
+      "he": "האירוע משפיע ישירות על מחירי הביטוח הימי ועל הביטחון בנתיבי הסחר המשמשים גופים הקשורים לישראל, במיוחד לאור תפקידה של פוג'יירה כצומת אסטרטגי לעקיפת מצרי הורמוז."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/projectile-vehicle-carrier-fujairah.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 31.9633,
+      "lng": 34.7758,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1800__d1",
+       "name_en": "YT Victory (Vehicle Carrier)",
+       "name_he": "YT Victory (Vehicle Carrier) (ביטחון ימי)",
+       "manufacturer": "PA",
+       "country": "PA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Distance: 5nm east of Fujairah; Cargo: ~3,000 cars; Incident Count: 49th ship hit in Dec 2026.",
+       "specs_he": "מרחק: 5 מייל ימי מזרחית לפוג'יירה; מטען: כ-3,000 רכבים; נתון תקופתי: האונייה ה-49 שנפגעה בדצמבר 2026."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-31-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://esut.de/wp-content/uploads/2026/12/Israel-IDF-Neue-Teilstreitkraft-Robotik.jpg",
+     "outlet": "ESUT",
+     "caption_en": "Das Logo der neuen Teilstreitkraft Robotik der israelischen Streitkräfte (Israel Defense Forces – IDF), in der Drohnen, Roboter und unbemannte Schiffe zusammengeführt werden. (Logo: IDF, Collage: ES&T / KI-generiert mit Nanobanana 2)",
+     "caption_he": "צה״ל ירכוש מיליון כטב״מים ו-1,000 כלי שיט אוטונומיים עד סוף 2028",
+     "credit_en": "Photo via ESUT",
+     "credit_he": "תמונה דרך ESUT",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 80,
+     "context_visual": "das logo der neuen teilstreitkraft robotik der israelischen streitkräfte (israel defense forces – idf), in der drohnen, roboter und unbemannte schiffe zusammengeführt werden. (logo: idf, collage: es&t / ki-generiert mit nanobanana 2)",
+     "context_reason": "Article photo matched keywords: israeli, idf",
+     "dimensions": "1376x768",
+     "local_src": "img/2026-12-31-1800/B1.jpg"
+    },
+    "B2": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2012/02/138507594.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+     "caption_he": "ממשל טראמפ מפרסם אסטרטגיית ביטחון חלל לאומית המכוונת לעליונות במרחב שבין כדור הארץ לירח",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "heuristic",
+     "context_confidence": 90,
+     "context_visual": "trump’s national space security strategy aims to protect commercial efforts on moon, mars and beyond",
+     "context_reason": "Article photo matched keywords: moon, commercial, security, and",
+     "dimensions": "640x360",
+     "local_src": "img/2026-12-31-1800/B2.jpg"
+    },
+    "B3": {
+     "url": "https://s.militarnyi.com/SsXpAfu2Tclc87xe/i/1200x675/p/0/07/e10efb53633d1375c359c0aa5300e070.jpg",
+     "outlet": "Militarnyi",
+     "caption_en": "Aircraft Parking Area Damaged at Khanskaya Air Base, Su-34 Possibly Hit — Satellite Imagery",
+     "caption_he": "תקיפה אוקראינית על בסיס חנסקאיה השמידה ככל הנראה מטוס Su-34 רוסי.",
+     "credit_en": "Photo via Militarnyi",
+     "credit_he": "תמונה דרך Militarnyi",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Satellite imagery of Khanskaya air base showing damage to an aircraft parking area",
+     "context_reason": "The image provides direct satellite evidence of the specific military location and damage described in the article headline and summary.",
+     "dimensions": "1200x675",
+     "local_src": "img/2026-12-31-1800/B3.jpg"
+    },
+    "D1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/projectile-vehicle-carrier-fujairah.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Projectile Sets Vehicle Carrier Ablaze off UAE’s Fujairah, UKMTO Says",
+     "caption_he": "אוניית הובלת הרכבים YT Victory נפגעה מחימוש והוצתה מול חופי פוג'יירה.",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Commercial shipping port with container vessels and cranes",
+     "context_reason": "The image depicts a maritime port environment consistent with the Fujairah location mentioned in the story, serving as a relevant contextual file photo for maritime security reporting.",
+     "dimensions": "1600x1066",
+     "local_src": "img/2026-12-31-1800/D1.jpg"
+    }
+   }
+  },
   "2026-12-31-1400": {
    "date": "2026-12-31",
    "slot": "1400",
