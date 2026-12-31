@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-31-1000",
+ "updated_at": "2026-12-31-1400",
  "dates": [
+  "2026-12-31-1400",
   "2026-12-31-1000",
   "2026-12-31-0600",
   "2026-12-30-2200",
@@ -17598,6 +17599,339 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2026-12-31-1400": {
+   "date": "2026-12-31",
+   "slot": "1400",
+   "wstart": "2026-12-31T08:02:00Z",
+   "wend": "2026-12-31T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel successfully tested an upgraded Iron Dome configuration incorporating combat lessons against cruise missiles and drone swarms.",
+      "The U.S. Navy awarded Raytheon USD 548.5 million for Lot 6 production of Next Generation Jammer Mid-Band Extended (NGJ-MBX) pods.",
+      "Lithuania received its first batch of Polish Piorun air defense systems under a USD 127.2 million contract facilitated by the EU SAFE program.",
+      "The U.S. Air Force achieved software parity between the T-7A Red Hawk aircraft and its simulators to eliminate 'negative training' risks.",
+      "No new defense-technology developments in the Strike (Domain C) or Naval (Domain D) sectors were verified within the current 24-hour window that have not been previously reported."
+     ],
+     "he": [
+      "ישראל השלימה סדרת ניסויים מוצלחת בתצורה משודרגת של מערכת \"כיפת ברזל\", הכוללת לקחים מבצעיים מהלחימה נגד טילי שיוט ונחילי כטב״מים.",
+      "צי ארה\"ב העניק לריית'און חוזה בסך 548.5 מיליון דולר לייצור מנה 6 של פודי חסימה מהדור הבא (NGJ-MBX) עבור מטוסי ה-Growler.",
+      "ליטא קיבלה משלוח ראשון של מערכות הגנה אווירית פולניות מסוג Piorun במסגרת חוזה בשווי 127.2 מיליון דולר במימון תוכנית SAFE של האיחוד האירופי.",
+      "חיל האוויר האמריקאי השיג תאימות תוכנה מלאה בין מטוס האימון T-7A Red Hawk לסימולטורים שלו במטרה למנוע סיכונים של \"אימון שלילי\".",
+      "לא אומתו פיתוחים טכנולוגיים-ביטחוניים חדשים בתחומי התקיפה (דומיין C) או הלוחמה הימית (דומיין D) בחלון הזמן הנוכחי שטרם דווחו."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Israel Tests Upgraded Iron Dome with War-Derived Enhancements Against Advanced Threats",
+      "he": "ישראל בחנה גרסה משודרגת של \"כיפת ברזל\" הכוללת לקחים מהלחימה ושיפור יכולות נגד טילי שיוט"
+     },
+     "s": {
+      "en": "The Israel Missile Defense Organization (IMDO) and Rafael completed a successful test series of the Iron Dome, validating new technologies and software updates drawn from recent combat data.",
+      "he": "מנהלת \"חומה\" במפא״ת וחברת רפאל השלימו סדרת ניסויים מוצלחת במערכת \"כיפת ברזל\", שנועדה לתקף טכנולוגיות חדשות ועדכוני תוכנה שהוטמעו בעקבות לקחי הלחימה."
+     },
+     "what": {
+      "en": "The test, led by the DDR&D (MAFAT), simulated complex scenarios involving simultaneous threats from rockets, cruise missiles, and unmanned aerial vehicles (UAVs). The upgrades focus on increasing operational effectiveness and expanding the system's interception envelope against low-signature, maneuvering targets. The trial involved the full system architecture, including the Multi-Mission Radar (MMR) developed by IAI ELTA and the command-and-control system developed by mPrest.",
+      "he": "הניסוי, בהובלת מפא״ת, דימה תרחישים מורכבים הכוללים איומים סימולטניים של רקטות, טילי שיוט וכלי טיס בלתי מאוישים (כטב״מים). השדרוגים מתמקדים בהגברת היעילות המבצעית והרחבת מעטפת היירוט נגד מטרות מתמרנות בעלות חתימה נמוכה. בניסוי השתתפה הארכיטקטורה המלאה של המערכת, כולל מכ״ם ה-MMR של אלתא (תע״א) ומערכת השליטה והבקרה של mPrest."
+     },
+     "figs": {
+      "en": "Targets: Rockets, Cruise Missiles, UAVs; Developers: Rafael (Prime), IAI ELTA (Radar), mPrest (C2).",
+      "he": "מטרות: רקטות, טילי שיוט, כטב\"מים; מפתחות: רפאל (קבלן ראשי), אלתא (מכ\"ם), mPrest (שו\"ב).",
+      "val": null,
+      "buyer": "Israel MoD",
+      "seller": "Rafael Advanced Defense Systems",
+      "item": "Iron Dome Upgraded Configuration"
+     },
+     "why": {
+      "en": "This milestone ensures Iron Dome remains capable of countering the evolving Iranian-led threat landscape, specifically the increased use of cruise missiles and coordinated drone swarms in the regional theater.",
+      "he": "אבן דרך זו מבטיחה ש״כיפת ברזל\" תישאר רלוונטית מול זירת האיומים המתפתחת בהובלת איראן, ובמיוחד מול השימוש הגובר בטילי שיוט ובנחילי כטב״מים מתואמים."
+     },
+     "israel": {
+      "en": "Direct upgrade to Israel's primary short-range defense layer, developed by Rafael and IAI.",
+      "he": "שדרוג ישיר לשכבת ההגנה הקצרה המרכזית של ישראל, פרי פיתוח של רפאל והתעשייה האווירית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/israel-says-upgraded-iron-dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test"
+      },
+      {
+       "t": "Israel MOD LinkedIn",
+       "u": "https://lnkd.in/p/dXKktEvj"
+      },
+      {
+       "t": "Rafael Defense X",
+       "u": "https://x.com/RafaelDefense/status/2138575323696599295"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-says-upgraded-Iron-Dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test-03.jpeg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 32.0424,
+      "lng": 34.6516,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "iron-dome",
+       "name_en": "Iron Dome / Tamir Interceptor",
+       "name_he": "כיפת ברזל / מיירט טמיר",
+       "manufacturer": "Rafael Advanced Defense Systems & IAI Elta",
+       "country": "Israel",
+       "category_en": "All-Weather Short-Range Air & C-RAM Defense",
+       "category_he": "מערכת הגנה אווירית ויירוט רקטות וכטב״מים",
+       "specs_en": "EL/M-2084 MMR AESA radar + electro-optical/RF proximity-fuzed Tamir interceptor; 4–70 km intercept envelope; >90% combat intercept rate.",
+       "specs_he": "מכ״ם אלתא EL/M-2084 AESA ומיירט טמיר עם מרעום קרבה וראש ביות אלקטרו-אופטי/מכ״מי; טווח הגנה 4–70 ק״מ."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "type": "Electronic Warfare",
+     "typeHe": "לוחמה אלקטרונית",
+     "h": {
+      "en": "U.S. Navy Awards Raytheon $548.5M for EA-18G Next Generation Jammer Mid-Band Extended",
+      "he": "צי ארה״ב העניק לריית'און חוזה בסך 548.5 מיליון דולר עבור פודי חסימה NGJ-MBX למטוסי ה-EA-18G Growler"
+     },
+     "s": {
+      "en": "Raytheon secured a contract for 12 shipsets of the NGJ-MBX, including 10 for the U.S. Navy and 2 for the Royal Australian Air Force.",
+      "he": "חברת ריית'און זכתה בחוזה לייצור 12 מערכות של פוד החסימה NGJ-MBX, מתוכן 10 עבור צי ארה\"ב ו-2 עבור חיל האוויר המלכותי האוסטרלי."
+     },
+     "what": {
+      "en": "The contract covers full-rate production Lot 6 of the Next Generation Jammer Mid-Band Extended (NGJ-MBX) pods for the EA-18G Growler. The system is designed to augment and eventually replace the legacy AN/ALQ-99 Tactical Jamming System. It provides advanced capabilities to disrupt modern integrated air defense systems (IADS), communications, and non-traditional RF threats. The award includes spares, nonrecurring engineering, and technical data support.",
+      "he": "החוזה מכסה את מנת הייצור השישית (Lot 6) של פודי ה-Next Generation Jammer Mid-Band Extended עבור מטוסי הלוחמה האלקטרונית EA-18G Growler. המערכת נועדה לתגבר ובהמשך להחליף את מערכת ה-AN/ALQ-99 המיושנת, ומספקת יכולות מתקדמות לשיבוש מערכות הגנה אווירית משולבות (IADS), תקשורת ואיומי RF לא מסורתיים. החוזה כולל חלפים, הנדסה חד-פעמית ותמיכה בנתונים טכניים."
+     },
+     "figs": {
+      "en": "Value: USD 548.5M; Qty: 12 shipsets (24 pods); Funding: USD 371.3M FY26 Navy procurement, USD 87M partner funds.",
+      "he": "שווי: 548.5 מיליון דולר; כמות: 12 מערכות (24 פודים); מימון: 371.3 מיליון דולר מתקציב הרכש של הצי ל-2026, 87 מיליון דולר משותפות בינלאומיות.",
+      "val": "548,500,000 USD",
+      "buyer": "U.S. Navy",
+      "seller": "Raytheon (RTX)",
+      "item": "Next Generation Jammer Mid-Band Extended (NGJ-MBX)"
+     },
+     "why": {
+      "en": "The NGJ-MBX is critical for maintaining electromagnetic spectrum superiority against near-peer adversaries with advanced radar and sensor networks.",
+      "he": "מערכת ה-NGJ-MBX קריטית לשימור העליונות בספקטרום האלקטרומגנטי מול יריבים בעלי רשתות מכ\"ם וחיישנים מתקדמות."
+     },
+     "israel": {
+      "en": "Relevant as a benchmark for high-end airborne EW capabilities, though Israel utilizes indigenous Elbit/IAI EW suites for its fighter fleet.",
+      "he": "רלוונטי כנקודת ייחוס ליכולות לוחמה אלקטרונית מוטסות מתקדמות, אם כי ישראל משתמשת בחליפות ל״א מתוצרת אלביט ותע״א עבור מטוסי הקרב שלה."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/raytheon-navy-growler-jammer.jpg",
+     "photo_outlet": "The Defense Post",
+     "update_of": {
+      "edition": "2026-11-15-evening",
+      "id": "B5",
+      "uid": "2026-11-15-evening__B5",
+      "date": "2026-11-15",
+      "h": {
+       "en": "U.S. Navy awards Raytheon USD 42.1M contract modification converting Next Generation Jammer Mid-Band Lot 5 to extended frequency architecture",
+       "he": "הצי האמריקאי העניק לריית'און הרחבת חוזה בסך 42.1 מיליון דולר לשדרוג פודי הלוחמה האלקטרונית NGJ-MB לתצורת טווח תדרים מורחב"
+      },
+      "prev_summary": {
+       "en": "Raytheon received a $42.1 million contract modification to convert the Next Generation Jammer Mid-Band to an extended frequency architecture.",
+       "he": "חברת ריית'יאון קיבלה הרחבת חוזה בשווי 42.1 מיליון דולר להסבת מערכת ה-NGJ-MB לארכיטקטורת תדרים מורחבת."
+      },
+      "new_info": {
+       "en": "The U.S. Navy awarded a $548.5 million contract for the production of 12 NGJ-MBX shipsets for the U.S. and Australia.",
+       "he": "הצי האמריקאי העניק חוזה בשווי 548.5 מיליון דולר לייצור 12 מערכות NGJ-MBX עבור ארצות הברית ואוסטרליה."
+      }
+     },
+     "geo": {
+      "lat": 38.8938,
+      "lng": -76.8372,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1400__a2",
+       "name_en": "Next Generation Jammer Mid-Band Extended (NGJ-MBX)",
+       "name_he": "Next Generation Jammer Mid-Band Extended (NGJ-MBX) (לוחמה אלקטרונית)",
+       "manufacturer": "Raytheon (RTX)",
+       "country": "US",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Value: USD 548.5M; Qty: 12 shipsets (24 pods); Funding: USD 371.3M FY26 Navy procurement, USD 87M partner funds.",
+       "specs_he": "שווי: 548.5 מיליון דולר; כמות: 12 מערכות (24 פודים); מימון: 371.3 מיליון דולר מתקציב הרכש של הצי ל-2026, 87 מיליון דולר משותפות בינלאומיות."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה\"ב",
+     "type": "Training Systems",
+     "typeHe": "מערכות אימון",
+     "h": {
+      "en": "U.S. Air Force Integrates Shared Software Architecture for T-7A Red Hawk and Simulators",
+      "he": "חיל האוויר האמריקאי מטמיע ארכיטקטורת תוכנה משותפת למטוס ה-T-7A ולסימולטורים שלו."
+     },
+     "s": {
+      "en": "The T-7A Red Hawk and its ground-based training systems now run identical Operational Flight Program (OFP) software to eliminate training discrepancies.",
+      "he": "מטוס ה-T-7A Red Hawk ומערכות האימון הקרקעיות שלו מריצים כעת תוכנת טיסה מבצעית (OFP) זהה, במטרה למנוע פערים באימון."
+     },
+     "what": {
+      "en": "By using a single binary flight and mission software across both the aircraft and simulators, the Air Education and Training Command (AETC) aims to prevent 'negative training'—where pilots learn habits based on simulator quirks that do not match the real aircraft's behavior. This addresses a legacy issue from the T-38 Talon program where simulators often lagged behind aircraft avionics upgrades.",
+      "he": "באמצעות שימוש בתוכנת טיסה ומשימה בינארית אחודה במטוס ובסימולטורים, פיקוד החינוך והאימונים של חיל האוויר (AETC) שואף למנוע \"אימון שלילי\" – מצב שבו טייסים מסגלים הרגלים המבוססים על מאפיינים ייחודיים לסימולטור שאינם תואמים את התנהגות המטוס בפועל. צעד זה פותר בעיה מורשת מתוכנית ה-T-38 Talon, שבה הסימולטורים פיגרו לעיתים קרובות אחר שדרוגי האוויוניקה במטוסים."
+     },
+     "figs": {
+      "en": "Platform: T-7A Red Hawk; Unit: 12th Flying Training Wing; Location: Joint Base San Antonio-Randolph.",
+      "he": "פלטפורמה: T-7A Red Hawk; יחידה: כנף אימוני טיסה 12; מיקום: בסיס סן אנטוניו-רנדולף.",
+      "val": null,
+      "buyer": "U.S. Air Force",
+      "seller": "Boeing / Saab",
+      "item": "T-7A Ground-Based Training System (GBTS)"
+     },
+     "why": {
+      "en": "This digital-first approach reduces the time and cost of pilot conversion and ensures that ground-based training is 100% representative of flight operations.",
+      "he": "גישה דיגיטלית זו מקצרת את זמני הסבת הטייסים ומפחיתה עלויות, תוך הבטחה שהאימון הקרקעי משקף באופן מלא את פעילות הטיסה המבצעית."
+     },
+     "israel": {
+      "en": "Relevant to the IAF's future pilot training pipeline considerations as it evaluates next-generation trainers.",
+      "he": "רלוונטי לשיקולי מערך הדרכת הטיסה של חיל האוויר הישראלי במסגרת בחינת מטוסי אימון מהדור הבא."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/u-s-air-force-says-t-7a-red-hawk-pilots-now-train-on-simulators-running-the-jets-exact-flight-and-mission-software"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42637"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-T-7A-Red-Hawk-pilots-now-train-on-simulators-running-the-jets-exact-software-02.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 38.8975,
+      "lng": -77.0041,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-1400__b1",
+       "name_en": "T-7A Ground-Based Training System (GBTS)",
+       "name_he": "T-7A Ground-Based Training System (GBTS) (מערכות אימון)",
+       "manufacturer": "Boeing / Saab",
+       "country": "US",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Platform: T-7A Red Hawk; Unit: 12th Flying Training Wing; Location: Joint Base San Antonio-Randolph.",
+       "specs_he": "פלטפורמה: T-7A Red Hawk; יחידה: כנף אימוני טיסה 12; מיקום: בסיס סן אנטוניו-רנדולף."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-31-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-says-upgraded-Iron-Dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test-03.jpeg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Israel",
+     "caption_he": "ישראל בחנה גרסה משודרגת של \"כיפת ברזל\" הכוללת לקחים מהלחימה ושיפור יכולות נגד טילי שיוט",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Iron Dome missile interceptor launch",
+     "context_reason": "The image depicts an Iron Dome battery launching an interceptor, which directly illustrates the subject matter of the article regarding the system's testing and upgrades.",
+     "dimensions": "1200x1233",
+     "local_src": "img/2026-12-31-1400/A1.jpg"
+    },
+    "A2": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/raytheon-navy-growler-jammer.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "Raytheon Wins $548M US Navy Deal for 12 Growler Jammer Shipsets",
+     "caption_he": "צי ארה״ב העניק לריית'און חוזה בסך 548.5 מיליון דולר עבור פודי חסימה NGJ-MBX למטוסי ה-EA-18G Growler",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "U.S. Navy EA-18G Growler on an aircraft carrier deck",
+     "context_reason": "The image depicts an EA-18G Growler, which is the specific aircraft platform for the Next Generation Jammer mentioned in the article.",
+     "dimensions": "1600x899",
+     "local_src": "img/2026-12-31-1400/A2.jpg"
+    },
+    "B1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/12/U.S.-Air-Force-says-T-7A-Red-Hawk-pilots-now-train-on-simulators-running-the-jets-exact-software-02.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Pilots training on the U.S. Air Force",
+     "caption_he": "חיל האוויר האמריקאי מטמיע ארכיטקטורת תוכנה משותפת למטוס ה-T-7A ולסימולטורים שלו.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Pilot in a T-7A Red Hawk flight simulator",
+     "context_reason": "The image directly depicts a pilot inside a T-7A Red Hawk simulator, which is the exact subject of the article regarding shared software architecture.",
+     "dimensions": "1200x800",
+     "local_src": "img/2026-12-31-1400/B1.jpg"
+    }
+   }
+  },
   "2026-12-31-1000": {
    "date": "2026-12-31",
    "slot": "1000",
@@ -17748,7 +18082,7 @@ window.DEFENSE_BRIEF_FEED = {
      "figs": {
       "en": "Contract Date: Early December 2026; Delivery: First batch received Dec 30, 2026",
       "he": "תאריך חוזה: תחילת דצמבר 2026; אספקה: מנה ראשונה התקבלה ב-30 בדצמבר 2026",
-      "val": null,
+      "val": "127,200,000 USD",
       "buyer": "Lithuanian Ministry of Defence",
       "seller": "Mesko (Poland)",
       "item": "Piorun MANPADS"
@@ -17765,6 +18099,10 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "Defence24 EN",
        "u": "https://defence24.com/armed-forces/lithuania-receives-its-first-piorun-systems-swift-delivery-of-polish-equipment"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/lithuania-piorun-air-defense-systems"
       }
      ],
      "note": {
@@ -17791,6 +18129,18 @@ window.DEFENSE_BRIEF_FEED = {
        "he": "משרד ההגנה הליטאי הודיע על הגעת המשלוח הראשון של מערכות ה-Piorun, פחות מחודש לאחר חתימת החוזה."
       }
      },
+     "merged_count": 2,
+     "merged_from": [
+      "2026-12-31-1400"
+     ],
+     "_all_countries": [
+      "lt"
+     ],
+     "_merged_facts": [
+      "The Lithuanian Ministry of Defence announced the arrival of the first Piorun MANPADS units, delivered less than a month after the contract was signed.",
+      "Lithuania's Ministry of Defense confirmed the arrival of the first Piorun MANPADS units under a USD 127.2 million procurement deal.",
+      "The Piorun (Thunderbolt) is a man-portable air-defense system (MANPADS) produced by Mesko. It is designed to engage low-flying aircraft, helicopters, and UAVs. This delivery follows a joint procurement framework involving Poland, Lithuania, Latvia, Norway, and"
+     ],
      "geo": {
       "lat": 32.2376,
       "lng": 34.5653,
