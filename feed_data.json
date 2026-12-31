@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-30-2200",
+ "updated_at": "2026-12-31-0600",
  "dates": [
+  "2026-12-31-0600",
   "2026-12-30-2200",
   "2026-12-30-1800",
   "2026-12-30-1400",
@@ -17596,6 +17597,320 @@
   }
  ],
  "digests": {
+  "2026-12-31-0600": {
+   "date": "2026-12-31",
+   "slot": "0600",
+   "wstart": "2026-12-30T20:03:00Z",
+   "wend": "2026-12-31T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Pentagon report confirms China is actively developing a sixth-generation naval fighter with a three-engine prototype.",
+      "Indian sailor killed in drone attack on commercial vessel in the Strait of Hormuz.",
+      "India accelerates fighter modernization programs including Tejas Mk-1A, Mk-2, and AMCA.",
+      "A commercial oil tanker moored near Saudi Aramco's Jazan refinery was hit by an unidentified projectile on the Red Sea coast, as Yemen's Houthi movement claimed four standoff attacks against Saudi infrastructure.",
+      "The United States Navy and Indian Navy signed a 10-year bilateral agreement on mutual submarine rescue support, establishing technical standards for deep submergence rescue vehicle (DSRV) interoperability in the Indo-Pacific."
+     ],
+     "he": [
+      "דו״ח הפנטגון מאשר כי סין מפתחת באופן פעיל מטוס קרב ימי מדור שישי, הכולל אב-טיפוס בעל שלושה מנועים.",
+      "מלח הודי נהרג בתקיפת כטב״ם על כלי שיט מסחרי במצר הורמוז.",
+      "הודו מאיצה את תוכניות המודרניזציה של מערך הקרב שלה, כולל פרויקטי Tejas Mk-1A, Mk-2 ו-AMCA.",
+      "מיכלית נפט מסחרית שעגנה סמוך לבית הזיקוק של סעודי ארמקו בג'אזאן נפגעה משיגור בלתי מזוהה לחופי הים האדום, במקביל להודעת החות'ים על ארבע תקיפות נגד תשתיות בסעודיה.",
+      "צי ארה״ב והצי ההודי חתמו על הסכם דו-צדדי ל-10 שנים לתמיכה והצלה הדדית של צוללות, המכונן תקנים טכניים אחידים לתאימות רכבי חילוץ לעומק רב (DSRV) במרחב ההודו-פסיפיק."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Fighter Aircraft",
+     "typeHe": "מטוס קרב",
+     "h": {
+      "en": "Pentagon Report Confirms China Developing Sixth-Generation Naval Fighter",
+      "he": "דו״ח הפנטגון מאשר: סין מפתחת מטוס קרב ימי מדור שישי"
+     },
+     "s": {
+      "en": "The Pentagon's 2026 China Military Power Report confirms the PLA Navy is evaluating a naval variant of a sixth-generation fighter. At least one prototype features a three-engine configuration for enhanced range and speed.",
+      "he": "דו״ח העוצמה הצבאית של סין לשנת 2026 של הפנטגון מאשר כי הצי הסיני בוחן גרסה ימית למטוס קרב מדור שישי. לפחות אב-טיפוס אחד כולל תצורה של שלושה מנועים לשיפור הטווח והמהירות."
+     },
+     "what": {
+      "en": "The report highlights that China conducted multiple flight tests of sixth-generation prototypes in 2025. The three-engined design, unofficially designated J-36, is being studied for carrier-based operations to improve stealth and maneuverability.",
+      "he": "הדו״ח מדגיש כי סין ביצעה מספר טיסות ניסוי של אבות-טיפוס מדור שישי במהלך 2025. התכנון בעל שלושת המנועים, המכונה באופן לא רשמי J-36, נבחן עבור פעילות מנושאות מטוסים במטרה לשפר את יכולות החמקנות והתמרון."
+     },
+     "figs": {
+      "en": "Prototype status: Multiple flight tests conducted in 2025; three-engine configuration confirmed.",
+      "he": "סטטוס אב-טיפוס: בוצעו מספר טיסות ניסוי ב-2025; אושרה תצורה של שלושה מנועים.",
+      "val": "N/A",
+      "buyer": "PLA Navy",
+      "seller": "Domestic Chinese Industry",
+      "item": "6th Gen Naval Fighter"
+     },
+     "why": {
+      "en": "Represents a significant leap in Chinese naval power projection and carrier-based air superiority capabilities.",
+      "he": "הפיתוח מהווה קפיצת מדרגה משמעותית ביכולות הקרנת הכוח הימי של סין ובעליונות האווירית מנושאות מטוסים."
+     },
+     "israel": {
+      "en": "Strategic monitoring of Chinese aerospace advancements impacting global military balance.",
+      "he": "ניטור אסטרטגי של התקדמות טכנולוגית אווירית סינית המשפיעה על מאזן הכוחות העולמי."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+      },
+      {
+       "t": "DefenseScoop",
+       "u": "https://defensescoop.com/2026/12/30/2026-china-military-power-report"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-carrier-naval-fighter-developments.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 39.7722,
+      "lng": 116.228,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-0600__b1",
+       "name_en": "6th Gen Naval Fighter",
+       "name_he": "6th Gen Naval Fighter (מטוס קרב)",
+       "manufacturer": "Domestic Chinese Industry",
+       "country": "CN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Prototype status: Multiple flight tests conducted in 2025; three-engine configuration confirmed.",
+       "specs_he": "סטטוס אב-טיפוס: בוצעו מספר טיסות ניסוי ב-2025; אושרה תצורה של שלושה מנועים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "SA",
+     "countryHe": "סעודיה",
+     "type": "Maritime Security",
+     "typeHe": "אבטחה ימית",
+     "h": {
+      "en": "Tanker Struck by Unidentified Projectile Near Saudi Aramco's Jazan Refinery on Red Sea",
+      "he": "מיכלית נפט נפגעה משיגור בלתי מזוהה סמוך לבית הזיקוק של סעודי ארמקו בג'אזאן שבים האדום"
+     },
+     "s": {
+      "en": "A commercial oil tanker anchored near Saudi Aramco's Jazan refinery on the Red Sea was struck by an unidentified projectile, causing no crew casualties or environmental damage. The strike coincided with claims by Yemen's Houthi movement of four coordinated standoff attacks targeting Saudi energy infrastructure and Abha International Airport.",
+      "he": "מיכלית נפט מסחרית שעגנה סמוך לבית הזיקוק של סעודי ארמקו בג'אזאן שבים האדום נפגעה משיגור בלתי מזוהה, ללא נפגעים בקרב הצוות או נזק סביבתי. התקרית התרחשה במקביל להודעת החות'ים בתימן על ארבע פעולות תקיפה מתוזמנות נגד תשתיות אנרגיה בסעודיה ונמל התעופה אבהא."
+     },
+     "what": {
+      "en": "According to the United Kingdom Maritime Trade Operations (UKMTO), the incident occurred near the Jazan refinery complex, which has a processing capacity of 400,000 barrels of crude oil per day and is located 70 km north of the border with Yemen. Houthi military spokesman Yahya Saree claimed responsibility for four operations using standoff missiles and drones, alleging strikes on energy storage facilities in Najran and Al-Madaya, an Aramco pumping station east of Yanbu, and Abha International Airport in response to coalition air operations.",
+      "he": "לפי דיווח של ארגון הסחר הימי הבריטי (UKMTO), האירוע התרחש סמוך לקומפלקס הזיקוק בג'אזאן, בעל קיבולת זיקוק של 400,000 חביות נפט גולמי ביום, הממוקם כ-70 ק״מ מצפון לגבול תימן. דובר הצבא החות'י, יחיא סריע, נטל אחריות לארבע פעולות משולבות באמצעות טילים וכטב״מים נגד מתקני אגירת אנרגיה בנג'ראן ואל-מדאיה, תחנת שאיבה של ארמקו ממזרח לינבוע, ונמל התעופה הבינלאומי אבהא."
+     },
+     "figs": {
+      "en": "Refinery processing capacity: 400,000 barrels/day; Location: 70 km north of Yemen border; Claimed Houthi strikes: 4 operational targets",
+      "he": "קיבולת זיקוק: 400,000 חביות ביום; מיקום: 70 ק״מ מצפון לגבול תימן; תקיפות מדווחות: 4 יעדים מבצעיים",
+      "val": "",
+      "buyer": "",
+      "seller": "",
+      "item": "Unidentified Standoff Projectile / Maritime Strike Munition"
+     },
+     "why": {
+      "en": "Highlights the persistent vulnerability of Red Sea commercial maritime traffic and critical energy refining infrastructure to asymmetric standoff strike capabilities, maintaining pressure on regional maritime chokepoints.",
+      "he": "האירוע מדגיש את פגיעותם המתמשכת של נתיבי השיט המסחרי בים האדום ותשתיות הזיקוק האסטרטגיות לתקיפות מנגד אסימטריות, וממחיש את האיום הקיים על נתיבי השיט האזוריים."
+     },
+     "israel": {
+      "en": "Red Sea maritime insecurity directly affects Israeli commercial shipping pathways to Eilat and the Bab el-Mandeb strait, underlining the necessity for continued Israeli Navy and international coalition naval C-UAS and missile defense readiness.",
+      "he": "ערעור הביטחון הימי בים האדום משפיע ישירות על נתיבי השיט המסחרי של ישראל לאילת ולמצרי באב אל-מנדב, ומדגיש את הצורך בהמשך היערכות מבצעית של חיל הים הישראלי והקואליציה הבינלאומית להגנה מפני טילים וכטב״מים."
+     },
+     "src": [
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/geopolitics/a-tanker-hit-near-a-saudi-refinery-tensions-are-rising-in-the-red-sea"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says"
+      },
+      {
+       "t": "Maritime Executive",
+       "u": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://cdn.defence24.pl/2026/07/07/1200xpx/llX9yAQ3FOG35YdaYmLq60DGYFrNYUYhXRVwm1QI.qobb.jpg",
+     "photo_outlet": "Defence24 EN",
+     "geo": {
+      "lat": 24.6087,
+      "lng": 46.6713,
+      "label_en": "Saudi Arabia (Riyadh / GAMI)",
+      "label_he": "ערב הסעודית (ריאד)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-0600__d1",
+       "name_en": "Unidentified Standoff Projectile / Maritime Strike Munition",
+       "name_he": "Unidentified Standoff Projectile / Maritime Strike Munition (אבטחה ימית)",
+       "manufacturer": "SA",
+       "country": "SA",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Refinery processing capacity: 400,000 barrels/day; Location: 70 km north of Yemen border; Claimed Houthi strikes: 4 operational targets",
+       "specs_he": "קיבולת זיקוק: 400,000 חביות ביום; מיקום: 70 ק״מ מצפון לגבול תימן; תקיפות מדווחות: 4 יעדים מבצעיים"
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US",
+     "countryHe": "ארה״ב",
+     "type": "Undersea Warfare",
+     "typeHe": "לוחמה תת-ימית",
+     "h": {
+      "en": "US and Indian Navies Sign 10-Year Submarine Rescue Agreement for Indo-Pacific Interoperability",
+      "he": "צי ארה״ב והצי ההודי חתמו על הסכם 10-שנתי לתמיכה והצלת צוללות לחיזוק השילוב התת-ימי"
+     },
+     "s": {
+      "en": "The Indian Navy and US Navy executed a 10-year bilateral Memorandum of Arrangement on Mutual Submarine Rescue Support to standardize operational protocols and rescue system integration. The agreement ensures direct interfacing between US and Indian Deep Submergence Rescue Vehicles (DSRVs) and submarines without technical configuration delays during deep-sea emergencies.",
+      "he": "הצי ההודי וצי ארה״ב חתמו בוושינגטון על מזכר הבנות דו-צדדי ל-10 שנים לתמיכה והצלה הדדית של צוללות, במטרה לתקנן פרוטוקולים מבצעיים ושילוב מערכות חילוץ. ההסכם מבטיח חיבור טכני ישיר בין רכבי חילוץ בצלילה עמוקה (DSRV) לבין צוללות של שתי המדינות ללא עיכובי התאמה במקרי חירום."
+     },
+     "what": {
+      "en": "The bilateral agreement was signed in Washington, DC by Rear Adm. Andrew Miller, Director of the US Navy Undersea Warfare Division, and Cdre. Amit Sood, India’s Naval Attaché to the US. The arrangement establishes standardized protocols and technical interoperability frameworks to enable the rapid deployment of submarine rescue assets to assist distressed US or Indian Navy submarines across the Indo-Pacific region, expanding both navies' undersea domain awareness roadmaps.",
+      "he": "ההסכם הדו-צדדי נחתם בוושינגטון על ידי אדמירל אחורי אנדרו מילר, מנהל חטיבת הלוחמה התת-ימית בצי ארה״ב, וקומודור עמית סוד, נספח הצי ההודי בארה״ב. ההסכם מקבע נהלים מבצעיים ותשתיות תאימות טכניות המאפשרות פריסה מהירה של אמצעי חילוץ להצלת צוותי צוללות במצוקה ברחבי אזור ההודו-פסיפיק, כחלק מהרחבת תוכניות העבודה של שני הציים בתחום המודעות התת-ימית."
+     },
+     "figs": {
+      "en": "Agreement duration: 10 years; Execution date: December 17, 2026; Operational focus: Deep Submergence Rescue Vehicle (DSRV) compatibility",
+      "he": "תוקף ההסכם: 10 שנים; תאריך חתימה: 17 בדצמבר 2026; דגש מבצעי: תאימות מערכות חילוץ בצלילה עמוקה (DSRV)",
+      "val": "",
+      "buyer": "",
+      "seller": "",
+      "item": "Deep Submergence Rescue Vehicle (DSRV) Interoperability Framework"
+     },
+     "why": {
+      "en": "Deepens Indo-US naval integration in the Indo-Pacific undersea theater, eliminating operational bottlenecks during critical submarine search-and-rescue events and laying groundwork for joint undersea domain awareness.",
+      "he": "מעמיק את האינטגרציה הימית בין ארה״ב להודו בזירה התת-ימית במרחב ההודו-פסיפי, מסיר חסמים מבצעיים באירועי חילוץ צוללות קריטיים ומניח תשתית למודעות מרחבית תת-ימית משותפת."
+     },
+     "israel": {
+      "en": "Demonstrates the expanding technical standardization of Western deep-sea submarine rescue architectures, relevant to the Israeli Navy Dolphin-class submarine fleet which relies on NATO-standardized rescue docking interfaces.",
+      "he": "מדגים את הרחבת הסטנדרטיזציה הטכנית של ארכיטקטורות חילוץ צוללות מערביות, הרלוונטית לשייטת הצוללות של חיל הים (סדרת דולפין) המסתמכת על ממשקי עגינה וחילוץ בתקני נאט״ו."
+     },
+     "src": [
+      {
+       "t": "Asian Military Review",
+       "u": "https://www.asianmilitaryreview.com/2026/12/india-usa-sign-ten-year-submarine-rescue-support-arrangement"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/DSRV-scaled.jpeg",
+     "photo_outlet": "Asian Military Review",
+     "geo": {
+      "lat": 38.7577,
+      "lng": -77.168,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2026-12-31-0600__d2",
+       "name_en": "Deep Submergence Rescue Vehicle (DSRV) Interoperability Framework",
+       "name_he": "Deep Submergence Rescue Vehicle (DSRV) Interoperability Framework (לוחמה תת-ימית)",
+       "manufacturer": "US",
+       "country": "US",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "Agreement duration: 10 years; Execution date: December 17, 2026; Operational focus: Deep Submergence Rescue Vehicle (DSRV) compatibility",
+       "specs_he": "תוקף ההסכם: 10 שנים; תאריך חתימה: 17 בדצמבר 2026; דגש מבצעי: תאימות מערכות חילוץ בצלילה עמוקה (DSRV)"
+      }
+     ]
+    }
+   ],
+   "edition_key": "2026-12-31-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-carrier-naval-fighter-developments.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+     "caption_he": "דו״ח הפנטגון מאשר: סין מפתחת מטוס קרב ימי מדור שישי",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Aerial view of a Chinese aircraft carrier under construction in a dry dock",
+     "context_reason": "The image shows a Chinese aircraft carrier, which is the primary platform for the naval fighter discussed in the article, making it highly relevant context for naval aviation developments.",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-31-0600/B1.jpg"
+    },
+    "D1": {
+     "url": "https://cdn.defence24.pl/2026/07/07/1200xpx/llX9yAQ3FOG35YdaYmLq60DGYFrNYUYhXRVwm1QI.qobb.jpg",
+     "outlet": "Defence24 EN",
+     "caption_en": "A tanker hit near a Saudi refinery. Tensions are rising in the Red Sea",
+     "caption_he": "מיכלית נפט נפגעה משיגור בלתי מזוהה סמוך לבית הזיקוק של סעודי ארמקו בג'אזאן שבים האדום",
+     "credit_en": "Photo via Defence24 EN",
+     "credit_he": "תמונה דרך Defence24 EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Commercial oil tanker at sea",
+     "context_reason": "The image depicts a large commercial oil tanker, which is the primary subject of the news story regarding the projectile strike near the Jazan refinery.",
+     "dimensions": "1200x900",
+     "local_src": "img/2026-12-31-0600/D1.jpg"
+    },
+    "D2": {
+     "url": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/DSRV-scaled.jpeg",
+     "outlet": "Asian Military Review",
+     "caption_en": "India-USA sign ten-year submarine rescue support arrangement",
+     "caption_he": "צי ארה״ב והצי ההודי חתמו על הסכם 10-שנתי לתמיכה והצלת צוללות לחיזוק השילוב התת-ימי",
+     "credit_en": "Photo via Asian Military Review",
+     "credit_he": "תמונה דרך Asian Military Review",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Deep Submergence Rescue Vehicle (DSRV) on a support vessel deck",
+     "context_reason": "The image depicts a Deep Submergence Rescue Vehicle (DSRV) on the deck of a support ship, which is the exact technology and subject matter discussed in the article regarding the US-India submarine res",
+     "dimensions": "1600x900",
+     "local_src": "img/2026-12-31-0600/D2.jpg"
+    }
+   }
+  },
   "2026-12-30-2200": {
    "date": "2026-12-30",
    "slot": "2200",
