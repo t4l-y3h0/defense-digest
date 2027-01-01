@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2027-01-01-1800",
+ "updated_at": "2027-01-01-2200",
  "dates": [
+  "2027-01-01-2200",
   "2027-01-01-1800",
   "2027-01-01-1000",
   "2027-01-01-0600",
@@ -21479,6 +21480,184 @@
   }
  ],
  "digests": {
+  "2027-01-01-2200": {
+   "date": "2027-01-01",
+   "slot": "2200",
+   "wstart": "2027-01-01T16:03:00Z",
+   "wend": "2027-01-01T20:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "India formally greenlights the development of 'Mission Sudarshan Chakra', an advanced national air and missile defense shield moving toward critical flight trials.",
+      "New Delhi advances procurement proceedings to acquire five additional Russian-made S-400 Triumf long-range surface-to-air missile systems.",
+      "Ukrainian drone manufacturer SkyFall previews a high-speed, missile-like autonomous drone interceptor platform designed for C-UAS engagements."
+     ],
+     "he": [
+      "הודו אישרה רשמית את פיתוח פרויקט ״סודארשאן צ׳אקרה״, מגן טילים לאומי מתקדם הנמצא לקראת ניסויי טיסה קריטיים.",
+      "ניו דלהי מקדמת מהלכי רכש להצטיידות בחמש סוללות נוספות של מערכת ההגנה האווירית לטווח ארוך S-400 מתוצרת רוסיה.",
+      "חברת הכטב״מים האוקראינית SkyFall חשפה מיירט כטב״מים אוטונומי בעל תצורה דמוית-טיל המיועד למשימות הגנה נגד כטב״מים (C-UAS)."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "India Greenlights Development of Mission Sudarshan Chakra Air Defense Shield",
+      "he": "הודו מאשרת את פיתוח ״משימת סודארשאן צ׳אקרה״ להקמת מגן טילים מתקדם"
+     },
+     "s": {
+      "en": "India's Ministry of Defence has approved the development of Mission Sudarshan Chakra, a comprehensive multi-layered air and missile defense architecture. The system is preparing to transition into critical integrated flight and interception trials.",
+      "he": "משרד הביטחון ההודי אישר את פיתוח ״משימת סודארשאן צ׳אקרה״, ארכיטקטורת הגנה אווירית ונגד טילים רב-שכבתית. המערכת נערכת למעבר לניסויי טיסה ויירוט משולבים קריטיים."
+     },
+     "what": {
+      "en": "Mission Sudarshan Chakra represents India's initiative to establish a unified, multi-layered air and missile defense umbrella integrated with indigenous command, control, and radar networks. The system moves toward critical trials aimed at validating long-range threat interception capabilities against ballistic, cruise missile, and aerial saturation attacks.",
+      "he": "״משימת סודארשאן צ׳אקרה״ היא יוזמה הודית להקמת מטריית הגנה אווירית ונגד טילים רב-שכבתית, המשתלבת עם רשתות פיקוד, שליטה ומכ״ם מקומיות. המערכת מתקדמת לקראת ניסויים קריטיים שנועדו לאמת יכולות יירוט לטווחים ארוכים נגד טילים בליסטיים, טילי שיוט והתקפות רוויה אוויריות."
+     },
+     "figs": {
+      "en": "Contract value and technical specifications not fully disclosed; program advancing to critical trial phase.",
+      "he": "שווי החוזה והמפרט הטכני אינם מפורטים במלואם; התוכנית מתקדמת לשלב ניסויים קריטי.",
+      "val": "",
+      "buyer": "Indian Ministry of Defence",
+      "seller": "DRDO / Indian Defense Industry",
+      "item": "Mission Sudarshan Chakra Air Defense System"
+     },
+     "why": {
+      "en": "Reflects India's effort to accelerate native integrated air-defense capabilities amid rising regional threat vectors from adversary ballistic and hypersonic missile inventories.",
+      "he": "המהלך משקף את המאמץ ההודי להאיץ את פיתוח יכולות ההגנה האווירית המשולבות מתוצרת מקומית, על רקע התרחבות איומי הטילים הבליסטיים וההיפר-קוליים במרחב."
+     },
+     "israel": {
+      "en": "India's push for advanced indigenous air defense often incorporates ongoing joint ventures and sensor/radar partnerships with Israeli defense major IAI (Barak-8 program).",
+      "he": "הדחף ההודי להגנה אווירית מתקדמת מתבסס לעיתים קרובות על שיתופי פעולה מתמשכים וטכנולוגיות מכ״ם וחיישנים עם התעשייה האווירית לישראל (כגון פרויקט ברק-8)."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2027/01/india-greenlights-mission-sudarshan.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.7748,
+      "lng": 77.1755,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-01-2200__a1",
+       "name_en": "Mission Sudarshan Chakra Air Defense System",
+       "name_he": "Mission Sudarshan Chakra Air Defense System (הגנה אווירית)",
+       "manufacturer": "DRDO / Indian Defense Industry",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Contract value and technical specifications not fully disclosed; program advancing to critical trial phase.",
+       "specs_he": "שווי החוזה והמפרט הטכני אינם מפורטים במלואם; התוכנית מתקדמת לשלב ניסויים קריטי."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Missile Defense",
+     "typeHe": "מערכות נ״מ",
+     "h": {
+      "en": "India Moves to Procure Five Additional Russian S-400 Air Defense Regiments",
+      "he": "הודו מקדמת רכישת חמש סוללות נוספות של מערכת ההגנה האווירית S-400 מרוסיה"
+     },
+     "s": {
+      "en": "India is advancing procurement negotiations to acquire five additional regiments of the Russian-made S-400 Triumf long-range surface-to-air missile system. The deal aims to expand coverage along critical northern and western border sectors.",
+      "he": "הודו מקדמת מגעים להצטיידות בחמש סוללות נוספות של מערכת טילי הקרקע-אוויר לטווח ארוך S-400 טריומף מתוצרת רוסיה. העסקה נועדה להרחיב את הכיסוי האווירי לאורך גבולותיה הצפוניים והמערביים."
+     },
+     "what": {
+      "en": "The Indian Armed Forces are seeking to supplement their existing S-400 deployments with five additional regiments. The S-400 Triumf utilizes long-range acquisition radars and a mix of interceptors (including 40N6 and 48N6 series) capable of engaging airborne targets, stealth aircraft, and ballistic missiles at ranges up to 400 km.",
+      "he": "צבא הודו פועל לתגבר את פריסת מערכות ה-S-400 הקיימות שלו בחמש סוללות נוספות. מערכת ה-S-400 טריומף עושה שימוש במכ״מי גילוי לטווח ארוך ובשילוב מיירטים (כולל סדרות 40N6 ו-48N6) המסוגלים ליירט מטרות אוויריות, כלי טיס חמקניים וטילים בליסטיים בטווחים של עד 400 ק״מ."
+     },
+     "figs": {
+      "en": "Quantity: 5 S-400 regiments; contract value pending final commercial terms.",
+      "he": "כמות: 5 סוללות S-400; שווי החוזה כפוף לסגירת תנאים מסחריים סופיים.",
+      "val": "",
+      "buyer": "Indian Armed Forces",
+      "seller": "Rosoboronexport / Almaz-Antey",
+      "item": "S-400 Triumf Air Defense Systems"
+     },
+     "why": {
+      "en": "Reinforces India's reliance on dual-track procurement—combining Russian high-end strategic SAMs with domestic developmental projects like Kusha and Sudarshan Chakra.",
+      "he": "המהלך מחזק את אסטרטגיית ההצטיידות הדו-מסלולית של הודו — שילוב מערכות נ״מ אסטרטגיות מרוסיה לצד פיתוחים עצמאיים כמו פרויקט ״קושא״ ו״סודארשאן צ׳אקרה״."
+     },
+     "israel": {
+      "en": "The operational integration of Russian S-400 units alongside Israeli-designed C2 and radar networks in the Indian Air Force highlights complex multi-vendor interoperability requirements.",
+      "he": "השילוב המבצעי של סוללות S-400 רוסיות לצד מערכות שליטה ומכ״ם מתוצרת ישראל בחיל האוויר ההודי מדגיש את מורכבות הדרישות לשילוב מערכות (Interoperability) בין יצרנים שונים."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2027/01/india-moves-towards-acquiring-five-more.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "",
+     "geo": {
+      "lat": 28.5517,
+      "lng": 77.1336,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-01-2200__a2",
+       "name_en": "S-400 Triumf Air Defense Systems",
+       "name_he": "S-400 Triumf Air Defense Systems (מערכות נ״מ)",
+       "manufacturer": "Rosoboronexport / Almaz-Antey",
+       "country": "IN",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Quantity: 5 S-400 regiments; contract value pending final commercial terms.",
+       "specs_he": "כמות: 5 סוללות S-400; שווי החוזה כפוף לסגירת תנאים מסחריים סופיים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2027-01-01-2200",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {}
+  },
   "2027-01-01-1800": {
    "date": "2027-01-01",
    "slot": "1800",
